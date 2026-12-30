@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/ivobul"><img src="https://avatars.githubusercontent.com/u/24499940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivobul"><b>ivobul</b></a><br><sub>&#64;ivobul</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">44</td>
 <td><sub>Bulgaria</sub></td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../seychelles.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 195</sub> | <a href="../contributors/seychelles.md">🔥<br><sub>Contributors</sub><br><sub>🟢 53</sub></a> |
+| <a href="../seychelles.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 196</sub> | <a href="../contributors/seychelles.md">🔥<br><sub>Contributors</sub><br><sub>🟡 53</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;470 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>196</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;470 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
 
 </div>
 
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/lauval"><img src="https://avatars.githubusercontent.com/u/63460706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauval"><b>Laurent Valentin</b></a><br><sub>&#64;lauval</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">16</td>
+<td align="right">14</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
@@ -402,70 +402,70 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/nidhogg-1"><img src="https://avatars.githubusercontent.com/u/80361127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nidhogg-1"><b>nidhogg-1</b></a><br><sub>&#64;nidhogg-1</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/davidshank"><img src="https://avatars.githubusercontent.com/u/57906278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidshank"><b>David Shank</b></a><br><sub>&#64;davidshank</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Ebixx-Dracion"><img src="https://avatars.githubusercontent.com/u/192394520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ebixx-Dracion"><b>Ebixx</b></a><br><sub>&#64;Ebixx-Dracion</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/perifinance-team"><img src="https://avatars.githubusercontent.com/u/80229965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perifinance-team"><b>perifinance-team</b></a><br><sub>&#64;perifinance-team</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Room 5, 2nd Floor, Olivier Maradan Building, Ol…</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/dhxhxx"><img src="https://avatars.githubusercontent.com/u/199784239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhxhxx"><b>dhu</b></a><br><sub>&#64;dhxhxx</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/ebooNick"><img src="https://avatars.githubusercontent.com/u/159126615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebooNick"><b>ebooNick</b></a><br><sub>&#64;ebooNick</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Victoria, Mahe, Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Fkinsendit"><img src="https://avatars.githubusercontent.com/u/164670262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fkinsendit"><b>Fkinsend.it</b></a><br><sub>&#64;Fkinsendit</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/kostodo"><img src="https://avatars.githubusercontent.com/u/7247933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostodo"><b>kostodo</b></a><br><sub>&#64;kostodo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/LouysBelleJr"><img src="https://avatars.githubusercontent.com/u/156012476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LouysBelleJr"><b>Louys Belle</b></a><br><sub>&#64;LouysBelleJr</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/miguelrevera"><img src="https://avatars.githubusercontent.com/u/22612429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelrevera"><b>miguelrevera</b></a><br><sub>&#64;miguelrevera</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td><sub>Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/nidhogg-1"><img src="https://avatars.githubusercontent.com/u/80361127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nidhogg-1"><b>nidhogg-1</b></a><br><sub>&#64;nidhogg-1</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Seychelles</sub></td>
@@ -689,35 +689,35 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/z3tssu"><img src="https://avatars.githubusercontent.com/u/80673253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z3tssu"><b>乙3ｲ丂丂ひ</b></a><br><sub>&#64;z3tssu</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/apvg"><img src="https://avatars.githubusercontent.com/u/52395797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apvg"><b>APV</b></a><br><sub>&#64;apvg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/claude38715"><img src="https://avatars.githubusercontent.com/u/26138996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claude38715"><b>Claude Runolfsson</b></a><br><sub>&#64;claude38715</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/deanh248"><img src="https://avatars.githubusercontent.com/u/1035798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deanh248"><b>Dean H</b></a><br><sub>&#64;deanh248</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><a href="https://github.com/DefiBullWorld"><img src="https://avatars.githubusercontent.com/u/206049137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefiBullWorld"><b>DefiBullWorld Ltd</b></a><br><sub>&#64;DefiBullWorld</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Seychelles</sub></td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Harkiella"><img src="https://avatars.githubusercontent.com/u/74614564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Harkiella"><b>Joella Maria</b></a><br><sub>&#64;Harkiella</sub></td>
+<td><a href="https://github.com/DefiBullWorld"><img src="https://avatars.githubusercontent.com/u/206049137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefiBullWorld"><b>DefiBullWorld Ltd</b></a><br><sub>&#64;DefiBullWorld</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Seychelles</sub></td>
@@ -725,22 +725,22 @@
 </tbody>
 </table>
 
-### Ranks 101–195
+### Ranks 101–196
 
 <details>
-<summary><b>Ranks 101–195</b></summary>
+<summary><b>Ranks 101–196</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [KEERTHIVASAN RAVICHANDRAN](https://github.com/Keerthii-r) <sub>&#64;Keerthii-r</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 102 | [LocalUSDT](https://github.com/localusdt-hq) <sub>&#64;localusdt-hq</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 103 | [QTX Labs](https://github.com/QTXLabs) <sub>&#64;QTXLabs</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 104 | [Samuel Gonzalves](https://github.com/Sambbg) <sub>&#64;Sambbg</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 105 | [Tahira Dufrense](https://github.com/TahiraD27) <sub>&#64;TahiraD27</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 106 | [Veloz Network](https://github.com/VelozNetwork) <sub>&#64;VelozNetwork</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 107 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 108 | [Michel](https://github.com/Xcommet) <sub>&#64;Xcommet</sub> | **0** | 2 | <sub>Seychelles</sub> |
-| 109 | [乙3ｲ丂丂ひ](https://github.com/z3tssu) <sub>&#64;z3tssu</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 101 | [Joella Maria](https://github.com/Harkiella) <sub>&#64;Harkiella</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 102 | [KEERTHIVASAN RAVICHANDRAN](https://github.com/Keerthii-r) <sub>&#64;Keerthii-r</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 103 | [LocalUSDT](https://github.com/localusdt-hq) <sub>&#64;localusdt-hq</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 104 | [QTX Labs](https://github.com/QTXLabs) <sub>&#64;QTXLabs</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 105 | [Samuel Gonzalves](https://github.com/Sambbg) <sub>&#64;Sambbg</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 106 | [Tahira Dufrense](https://github.com/TahiraD27) <sub>&#64;TahiraD27</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 107 | [Veloz Network](https://github.com/VelozNetwork) <sub>&#64;VelozNetwork</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 108 | [VertEXchange.pro - Crypto Exchange](https://github.com/vertexchange-pro) <sub>&#64;vertexchange-pro</sub> | **0** | 2 | <sub>Seychelles</sub> |
+| 109 | [Michel](https://github.com/Xcommet) <sub>&#64;Xcommet</sub> | **0** | 2 | <sub>Seychelles</sub> |
 | 110 | [Air Seychelles Roblox](https://github.com/airseychellesroblox) <sub>&#64;airseychellesroblox</sub> | **0** | 1 | <sub>Victoria, Seychelles</sub> |
 | 111 | [Alice Chionni](https://github.com/alisez02) <sub>&#64;alisez02</sub> | **0** | 1 | <sub>Seychelles</sub> |
 | 112 | [Apollonia Sandel](https://github.com/ApolloniaSandel) <sub>&#64;ApolloniaSandel</sub> | **0** | 1 | <sub>Suite C, 2nd Floor, Orion Mall,…</sub> |
@@ -826,19 +826,21 @@
 | 192 | [Tarah Padayachy](https://github.com/tarahp) <sub>&#64;tarahp</sub> | **0** | 0 | <sub>Seychelles</sub> |
 | 193 | [Daniel](https://github.com/thegameroomnl) <sub>&#64;thegameroomnl</sub> | **0** | 0 | <sub>Victoria, Seychelles</sub> |
 | 194 | [Unity Networks](https://github.com/unitynet) <sub>&#64;unitynet</sub> | **0** | 0 | <sub>Seychelles</sub> |
-| 195 | [Dwayne Delorie](https://github.com/ZroSpcter) <sub>&#64;ZroSpcter</sub> | **0** | 0 | <sub>Seychelles</sub> |
+| 195 | [XOIBIT](https://github.com/xoibit13) <sub>&#64;xoibit13</sub> | **0** | 0 | <sub>Mahe, Seychelles</sub> |
+| 196 | [Dwayne Delorie](https://github.com/ZroSpcter) <sub>&#64;ZroSpcter</sub> | **0** | 0 | <sub>Seychelles</sub> |
 
 </details>
 
 ## 📍 By city
 
 <details>
-<summary><b>Top 2 cities</b> — from the location developers write on their profiles</summary>
+<summary><b>Top 3 cities</b> — from the location developers write on their profiles</summary>
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Victoria | 16 | ████████ | #5 <a href="https://github.com/smichalowski">&#64;smichalowski</a> |
 | Republic of Seychelles | 4 | ██ | #25 <a href="https://github.com/threemonkeys">&#64;threemonkeys</a> |
+| Mahe | 3 | █▌ | #51 <a href="https://github.com/Williams-Ituen">&#64;Williams-Ituen</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -849,7 +851,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 195 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 196 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 16 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

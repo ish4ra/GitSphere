@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;492k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;493k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UZ.json">JSON</a>
 
 </div>
 
@@ -957,41 +957,41 @@
 | 121 | [Omar](https://github.com/omarmdv) <sub>&#64;omarmdv</sub> | **517** | 402 | 94 | 0 | 1 |
 | 122 | [Diyorbek Asatullayev](https://github.com/asatullayev-diyorbek) <sub>&#64;asatullayev-diyorbek</sub> | **515** | 426 | 23 | 0 | 0 |
 | 123 | [Jakharbek](https://github.com/jakharbek) <sub>&#64;jakharbek</sub> | **511** | 263 | 240 | 0 | 0 |
-| 124 | [Muhammadsodiq](https://github.com/xikmatullayevmuhammadsodiq21-ai) <sub>&#64;xikmatullayevmuhammadsodiq21-ai</sub> | **498** | 353 | 50 | 0 | 0 |
-| 125 | [Botirjon Sobirov](https://github.com/botir-dev) <sub>&#64;botir-dev</sub> | **495** | 469 | 0 | 0 | 0 |
-| 126 | [Mohirjon To&#39;ychiboyev](https://github.com/Mohirjon013) <sub>&#64;Mohirjon013</sub> | **495** | 373 | 41 | 2 | 10 |
-| 127 | [Ro&#39;zimuhammad Artikov](https://github.com/Artikov-dev) <sub>&#64;Artikov-dev</sub> | **491** | 451 | 3 | 1 | 1 |
-| 128 | [𝑩𝒐𝒃𝒖𝒓 𝑱𝒐𝒗𝒍𝒊𝒚𝒆𝒗](https://github.com/JovliyevBobur) <sub>&#64;JovliyevBobur</sub> | **490** | 450 | 0 | 0 | 0 |
-| 129 | [Obloqulov Shoyim](https://github.com/shoyim) <sub>&#64;shoyim</sub> | **490** | 441 | 21 | 0 | 0 |
-| 130 | [Ulugbek Umaraliyev](https://github.com/ulugbek101) <sub>&#64;ulugbek101</sub> | **488** | 479 | 0 | 0 | 0 |
-| 131 | [Mukhammad Bobur Pakhriev](https://github.com/Bobstyle23) <sub>&#64;Bobstyle23</sub> | **485** | 470 | 4 | 0 | 0 |
-| 132 | [Asilbek Bekmurodov](https://github.com/Asilbek-Bekmurodov) <sub>&#64;Asilbek-Bekmurodov</sub> | **479** | 413 | 22 | 0 | 18 |
-| 133 | [Ahmadjon Qudratov](https://github.com/sisharpchi) <sub>&#64;sisharpchi</sub> | **476** | 296 | 83 | 0 | 79 |
-| 134 | [Okiljon Dadakhonov](https://github.com/OkiljonDadakhanov) <sub>&#64;OkiljonDadakhanov</sub> | **468** | 445 | 16 | 0 | 0 |
-| 135 | [Ziyodullo Aliyev](https://github.com/Ziyodullodev) <sub>&#64;Ziyodullodev</sub> | **466** | 445 | 4 | 0 | 0 |
-| 136 | [Iqbolshoh Ilhomjonov](https://github.com/Iqbolshoh) <sub>&#64;Iqbolshoh</sub> | **466** | 401 | 0 | 0 | 0 |
-| 137 | [Akbarshoh](https://github.com/Akbarshoh404) <sub>&#64;Akbarshoh404</sub> | **463** | 417 | 19 | 0 | 0 |
-| 138 | [bunyod-abdulloh](https://github.com/bunyod-abdulloh) <sub>&#64;bunyod-abdulloh</sub> | **462** | 432 | 0 | 0 | 0 |
-| 139 | [Islom Pardaboyev](https://github.com/islom-pardaboyev) <sub>&#64;islom-pardaboyev</sub> | **458** | 436 | 15 | 0 | 0 |
-| 140 | [Abdurazzoq Abdusalomov](https://github.com/abdul-rozzaq) <sub>&#64;abdul-rozzaq</sub> | **455** | 426 | 13 | 1 | 0 |
-| 141 | [Javohirbek Asqarov (Jasper)](https://github.com/jaskarov) <sub>&#64;jaskarov</sub> | **451** | 387 | 10 | 0 | 2 |
-| 142 | [Sardor Razikov](https://github.com/SRKRZ23) <sub>&#64;SRKRZ23</sub> | **450** | 388 | 6 | 0 | 7 |
-| 143 | [kudratov26](https://github.com/kudratov26) <sub>&#64;kudratov26</sub> | **435** | 317 | 50 | 0 | 34 |
-| 144 | [Tillayev Xusniddin](https://github.com/Tillayevxusniddin) <sub>&#64;Tillayevxusniddin</sub> | **430** | 259 | 128 | 3 | 29 |
-| 145 | [Otamurod Safarov](https://github.com/otamurod) <sub>&#64;otamurod</sub> | **428** | 315 | 82 | 0 | 0 |
-| 146 | [Abbos Khamidov](https://github.com/abbos-khamidov) <sub>&#64;abbos-khamidov</sub> | **427** | 349 | 17 | 0 | 26 |
-| 147 | [Nurjon](https://github.com/erkinovnurjon) <sub>&#64;erkinovnurjon</sub> | **425** | 419 | 1 | 0 | 0 |
-| 148 | [Rahimjonov Javohirbek](https://github.com/rahimjonov-j) <sub>&#64;rahimjonov-j</sub> | **421** | 361 | 7 | 0 | 0 |
-| 149 | [Shokhzod](https://github.com/ShokhzodKhazratkulov) <sub>&#64;ShokhzodKhazratkulov</sub> | **417** | 393 | 0 | 0 | 0 |
-| 150 | [Dostonbek Solijonov](https://github.com/soliyevdoston) <sub>&#64;soliyevdoston</sub> | **416** | 379 | 0 | 0 | 0 |
-| 151 | [HunterDev](https://github.com/Xayrulloh) <sub>&#64;Xayrulloh</sub> | **415** | 302 | 67 | 4 | 41 |
-| 152 | [Shahzod Abdukahhar](https://github.com/AbdukahharS) <sub>&#64;AbdukahharS</sub> | **413** | 386 | 9 | 0 | 4 |
-| 153 | [Umarov Rahmatillo](https://github.com/rahmatillodev) <sub>&#64;rahmatillodev</sub> | **409** | 333 | 69 | 0 | 0 |
-| 154 | [Quvonchbek777](https://github.com/quvonch-dev) <sub>&#64;quvonch-dev</sub> | **408** | 305 | 1 | 0 | 0 |
-| 155 | [Aliyev Axmadillo](https://github.com/thisisal1yev) <sub>&#64;thisisal1yev</sub> | **407** | 393 | 0 | 0 | 0 |
-| 156 | [Muxammedyar](https://github.com/muxammedyar03) <sub>&#64;muxammedyar03</sub> | **407** | 342 | 58 | 0 | 0 |
-| 157 | [Qobulov Asror](https://github.com/qobulovasror) <sub>&#64;qobulovasror</sub> | **407** | 333 | 45 | 0 | 0 |
-| 158 | [Fathulla Latipov](https://github.com/FathullaLatipov) <sub>&#64;FathullaLatipov</sub> | **403** | 334 | 52 | 0 | 0 |
+| 124 | [Fathulla Latipov](https://github.com/FathullaLatipov) <sub>&#64;FathullaLatipov</sub> | **508** | 435 | 56 | 0 | 0 |
+| 125 | [Muhammadsodiq](https://github.com/xikmatullayevmuhammadsodiq21-ai) <sub>&#64;xikmatullayevmuhammadsodiq21-ai</sub> | **498** | 353 | 50 | 0 | 0 |
+| 126 | [Botirjon Sobirov](https://github.com/botir-dev) <sub>&#64;botir-dev</sub> | **495** | 469 | 0 | 0 | 0 |
+| 127 | [Mohirjon To&#39;ychiboyev](https://github.com/Mohirjon013) <sub>&#64;Mohirjon013</sub> | **495** | 373 | 41 | 2 | 10 |
+| 128 | [Ro&#39;zimuhammad Artikov](https://github.com/Artikov-dev) <sub>&#64;Artikov-dev</sub> | **491** | 451 | 3 | 1 | 1 |
+| 129 | [𝑩𝒐𝒃𝒖𝒓 𝑱𝒐𝒗𝒍𝒊𝒚𝒆𝒗](https://github.com/JovliyevBobur) <sub>&#64;JovliyevBobur</sub> | **490** | 450 | 0 | 0 | 0 |
+| 130 | [Obloqulov Shoyim](https://github.com/shoyim) <sub>&#64;shoyim</sub> | **490** | 441 | 21 | 0 | 0 |
+| 131 | [Ulugbek Umaraliyev](https://github.com/ulugbek101) <sub>&#64;ulugbek101</sub> | **488** | 479 | 0 | 0 | 0 |
+| 132 | [Mukhammad Bobur Pakhriev](https://github.com/Bobstyle23) <sub>&#64;Bobstyle23</sub> | **485** | 470 | 4 | 0 | 0 |
+| 133 | [Asilbek Bekmurodov](https://github.com/Asilbek-Bekmurodov) <sub>&#64;Asilbek-Bekmurodov</sub> | **479** | 413 | 22 | 0 | 18 |
+| 134 | [Ahmadjon Qudratov](https://github.com/sisharpchi) <sub>&#64;sisharpchi</sub> | **476** | 296 | 83 | 0 | 79 |
+| 135 | [Okiljon Dadakhonov](https://github.com/OkiljonDadakhanov) <sub>&#64;OkiljonDadakhanov</sub> | **468** | 445 | 16 | 0 | 0 |
+| 136 | [Ziyodullo Aliyev](https://github.com/Ziyodullodev) <sub>&#64;Ziyodullodev</sub> | **466** | 445 | 4 | 0 | 0 |
+| 137 | [Iqbolshoh Ilhomjonov](https://github.com/Iqbolshoh) <sub>&#64;Iqbolshoh</sub> | **466** | 401 | 0 | 0 | 0 |
+| 138 | [Akbarshoh](https://github.com/Akbarshoh404) <sub>&#64;Akbarshoh404</sub> | **463** | 417 | 19 | 0 | 0 |
+| 139 | [bunyod-abdulloh](https://github.com/bunyod-abdulloh) <sub>&#64;bunyod-abdulloh</sub> | **462** | 432 | 0 | 0 | 0 |
+| 140 | [Islom Pardaboyev](https://github.com/islom-pardaboyev) <sub>&#64;islom-pardaboyev</sub> | **458** | 436 | 15 | 0 | 0 |
+| 141 | [Abdurazzoq Abdusalomov](https://github.com/abdul-rozzaq) <sub>&#64;abdul-rozzaq</sub> | **455** | 426 | 13 | 1 | 0 |
+| 142 | [Javohirbek Asqarov (Jasper)](https://github.com/jaskarov) <sub>&#64;jaskarov</sub> | **451** | 387 | 10 | 0 | 2 |
+| 143 | [Sardor Razikov](https://github.com/SRKRZ23) <sub>&#64;SRKRZ23</sub> | **450** | 388 | 6 | 0 | 7 |
+| 144 | [kudratov26](https://github.com/kudratov26) <sub>&#64;kudratov26</sub> | **435** | 317 | 50 | 0 | 34 |
+| 145 | [Tillayev Xusniddin](https://github.com/Tillayevxusniddin) <sub>&#64;Tillayevxusniddin</sub> | **430** | 259 | 128 | 3 | 29 |
+| 146 | [Otamurod Safarov](https://github.com/otamurod) <sub>&#64;otamurod</sub> | **428** | 315 | 82 | 0 | 0 |
+| 147 | [Abbos Khamidov](https://github.com/abbos-khamidov) <sub>&#64;abbos-khamidov</sub> | **427** | 349 | 17 | 0 | 26 |
+| 148 | [Nurjon](https://github.com/erkinovnurjon) <sub>&#64;erkinovnurjon</sub> | **425** | 419 | 1 | 0 | 0 |
+| 149 | [Rahimjonov Javohirbek](https://github.com/rahimjonov-j) <sub>&#64;rahimjonov-j</sub> | **421** | 361 | 7 | 0 | 0 |
+| 150 | [Shokhzod](https://github.com/ShokhzodKhazratkulov) <sub>&#64;ShokhzodKhazratkulov</sub> | **417** | 393 | 0 | 0 | 0 |
+| 151 | [Dostonbek Solijonov](https://github.com/soliyevdoston) <sub>&#64;soliyevdoston</sub> | **416** | 379 | 0 | 0 | 0 |
+| 152 | [HunterDev](https://github.com/Xayrulloh) <sub>&#64;Xayrulloh</sub> | **415** | 302 | 67 | 4 | 41 |
+| 153 | [Shahzod Abdukahhar](https://github.com/AbdukahharS) <sub>&#64;AbdukahharS</sub> | **413** | 386 | 9 | 0 | 4 |
+| 154 | [Umarov Rahmatillo](https://github.com/rahmatillodev) <sub>&#64;rahmatillodev</sub> | **409** | 333 | 69 | 0 | 0 |
+| 155 | [Quvonchbek777](https://github.com/quvonch-dev) <sub>&#64;quvonch-dev</sub> | **408** | 305 | 1 | 0 | 0 |
+| 156 | [Aliyev Axmadillo](https://github.com/thisisal1yev) <sub>&#64;thisisal1yev</sub> | **407** | 393 | 0 | 0 | 0 |
+| 157 | [Muxammedyar](https://github.com/muxammedyar03) <sub>&#64;muxammedyar03</sub> | **407** | 342 | 58 | 0 | 0 |
+| 158 | [Qobulov Asror](https://github.com/qobulovasror) <sub>&#64;qobulovasror</sub> | **407** | 333 | 45 | 0 | 0 |
 | 159 | [Frozzen1337](https://github.com/DanyaNextgen) <sub>&#64;DanyaNextgen</sub> | **402** | 225 | 88 | 0 | 83 |
 | 160 | [Rivojiddin](https://github.com/Rivojiddincode) <sub>&#64;Rivojiddincode</sub> | **397** | 336 | 10 | 0 | 0 |
 | 161 | [Mukhammadsharif](https://github.com/Mukhammadsharif) <sub>&#64;Mukhammadsharif</sub> | **396** | 395 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,329 discovered developers (1,029 awaiting measurement).
+- **Measured:** 1,300 of 2,422 discovered developers (1,122 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 14 of 147 in round 1.
+- **Location discovery:** term 15 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

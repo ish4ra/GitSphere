@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/blaszorrilla"><img src="https://avatars.githubusercontent.com/u/37028794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaszorrilla"><b>Blas Zorrilla</b></a><br><sub>&#64;blaszorrilla</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>404</b></td>
 <td align="right">26</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -916,7 +916,7 @@
 | 274 | [Ricardo Saucedo](https://github.com/Richardopy) <sub>&#64;Richardopy</sub> | **22** | 6 | <sub>Paraguay</sub> |
 | 275 | [Ivan Benitez](https://github.com/IvanBenitez85) <sub>&#64;IvanBenitez85</sub> | **22** | 5 | <sub>Paraguay</sub> |
 | 276 | [Steven Ayala](https://github.com/stevenayal) <sub>&#64;stevenayal</sub> | **21** | 157 | <sub>Asunción, Paraguay</sub> |
-| 277 | [Martin Medina](https://github.com/MacroHEX) <sub>&#64;MacroHEX</sub> | **21** | 66 | <sub>Paraguay</sub> |
+| 277 | [Martin Medina](https://github.com/MacroHEX) <sub>&#64;MacroHEX</sub> | **21** | 67 | <sub>Paraguay</sub> |
 | 278 | [Isaias S. Silva](https://github.com/ssisaias) <sub>&#64;ssisaias</sub> | **21** | 63 | <sub>Paraguay</sub> |
 | 279 | [Lucas Isaias Casco](https://github.com/isaias-alt) <sub>&#64;isaias-alt</sub> | **21** | 58 | <sub>Paraguay</sub> |
 | 280 | [Matías Salomón](https://github.com/MatiasSalomon01) <sub>&#64;MatiasSalomon01</sub> | **21** | 40 | <sub>Paraguay</sub> |

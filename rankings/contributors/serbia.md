@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/igorskyflyer"><img src="https://avatars.githubusercontent.com/u/20957750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorskyflyer"><b>Igor Dimitrijević</b></a><br><sub>&#64;igorskyflyer · 95 followers</sub></td>
-<td align="right"><b>9,389</b></td>
-<td align="right">9,298</td>
+<td align="right"><b>9,386</b></td>
+<td align="right">9,296</td>
 <td align="right">5</td>
 <td align="right">10</td>
-<td align="right">60</td>
+<td align="right">59</td>
 </tr>
 <tr>
 <td align="right">7</td>

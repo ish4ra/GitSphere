@@ -1132,21 +1132,21 @@
 | 288 | [Marko Skilla](https://github.com/M-Skilla) <sub>&#64;M-Skilla</sub> | **175** | 166 | 0 | 0 | 0 |
 | 289 | [Victor Asel Kabugumila](https://github.com/aselvicta) <sub>&#64;aselvicta</sub> | **175** | 159 | 3 | 0 | 0 |
 | 290 | [yusosadick](https://github.com/yusosadick) <sub>&#64;yusosadick</sub> | **175** | 155 | 1 | 0 | 0 |
-| 291 | [Moshiro](https://github.com/juliustm) <sub>&#64;juliustm</sub> | **173** | 140 | 33 | 0 | 0 |
-| 292 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **173** | 136 | 24 | 0 | 5 |
-| 293 | [Emerson Kiondo](https://github.com/Emersonhacker029233) <sub>&#64;Emersonhacker029233</sub> | **172** | 166 | 0 | 0 | 0 |
-| 294 | [Goodluck Prosper](https://github.com/Goodluck9191) <sub>&#64;Goodluck9191</sub> | **172** | 107 | 45 | 0 | 0 |
-| 295 | [Esther Joseph Ndosi](https://github.com/Ndosie) <sub>&#64;Ndosie</sub> | **171** | 152 | 0 | 0 | 1 |
-| 296 | [Kassim Sheghembe](https://github.com/gosso22) <sub>&#64;gosso22</sub> | **168** | 90 | 38 | 6 | 27 |
-| 297 | [David Francis](https://github.com/DAV-cloud764) <sub>&#64;DAV-cloud764</sub> | **167** | 129 | 7 | 1 | 7 |
-| 298 | [Simon Ernest](https://github.com/sernienaki) <sub>&#64;sernienaki</sub> | **163** | 118 | 25 | 0 | 0 |
-| 299 | [Blessed Rafael Saigarai](https://github.com/Masai2005) <sub>&#64;Masai2005</sub> | **163** | 97 | 20 | 0 | 37 |
-| 300 | [Charity Aron Saul](https://github.com/casaron14) <sub>&#64;casaron14</sub> | **162** | 150 | 1 | 0 | 0 |
-| 301 | [Majuto Lazaro Njola](https://github.com/loprice-stack) <sub>&#64;loprice-stack</sub> | **162** | 134 | 0 | 0 | 0 |
-| 302 | [Kevin James](https://github.com/iam-kevin) <sub>&#64;iam-kevin</sub> | **161** | 158 | 0 | 0 | 1 |
-| 303 | [William Perry Evans](https://github.com/WilliamPerryEvans) <sub>&#64;WilliamPerryEvans</sub> | **161** | 148 | 5 | 0 | 0 |
-| 304 | [Banyenzachi Mpanda Thomas](https://github.com/BenyThomas) <sub>&#64;BenyThomas</sub> | **160** | 63 | 91 | 0 | 0 |
-| 305 | [HEKIMA MWALA](https://github.com/mwala400) <sub>&#64;mwala400</sub> | **159** | 146 | 0 | 0 | 0 |
+| 291 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **173** | 136 | 24 | 0 | 5 |
+| 292 | [Emerson Kiondo](https://github.com/Emersonhacker029233) <sub>&#64;Emersonhacker029233</sub> | **172** | 166 | 0 | 0 | 0 |
+| 293 | [Goodluck Prosper](https://github.com/Goodluck9191) <sub>&#64;Goodluck9191</sub> | **172** | 107 | 45 | 0 | 0 |
+| 294 | [Esther Joseph Ndosi](https://github.com/Ndosie) <sub>&#64;Ndosie</sub> | **171** | 152 | 0 | 0 | 1 |
+| 295 | [Kassim Sheghembe](https://github.com/gosso22) <sub>&#64;gosso22</sub> | **168** | 90 | 38 | 6 | 27 |
+| 296 | [David Francis](https://github.com/DAV-cloud764) <sub>&#64;DAV-cloud764</sub> | **167** | 129 | 7 | 1 | 7 |
+| 297 | [Simon Ernest](https://github.com/sernienaki) <sub>&#64;sernienaki</sub> | **163** | 118 | 25 | 0 | 0 |
+| 298 | [Blessed Rafael Saigarai](https://github.com/Masai2005) <sub>&#64;Masai2005</sub> | **163** | 97 | 20 | 0 | 37 |
+| 299 | [Charity Aron Saul](https://github.com/casaron14) <sub>&#64;casaron14</sub> | **162** | 150 | 1 | 0 | 0 |
+| 300 | [Majuto Lazaro Njola](https://github.com/loprice-stack) <sub>&#64;loprice-stack</sub> | **162** | 134 | 0 | 0 | 0 |
+| 301 | [Kevin James](https://github.com/iam-kevin) <sub>&#64;iam-kevin</sub> | **161** | 158 | 0 | 0 | 1 |
+| 302 | [William Perry Evans](https://github.com/WilliamPerryEvans) <sub>&#64;WilliamPerryEvans</sub> | **161** | 148 | 5 | 0 | 0 |
+| 303 | [Banyenzachi Mpanda Thomas](https://github.com/BenyThomas) <sub>&#64;BenyThomas</sub> | **160** | 63 | 91 | 0 | 0 |
+| 304 | [HEKIMA MWALA](https://github.com/mwala400) <sub>&#64;mwala400</sub> | **159** | 146 | 0 | 0 | 0 |
+| 305 | [Moshiro](https://github.com/juliustm) <sub>&#64;juliustm</sub> | **159** | 126 | 33 | 0 | 0 |
 | 306 | [Norman Leonard kita](https://github.com/Normankita) <sub>&#64;Normankita</sub> | **158** | 126 | 1 | 0 | 18 |
 | 307 | [Haroon Ahmed](https://github.com/haroon-ahmedy92) <sub>&#64;haroon-ahmedy92</sub> | **157** | 141 | 7 | 0 | 0 |
 | 308 | [Athumani Mfaume (Ochu Tech)](https://github.com/athumaniMfaume) <sub>&#64;athumaniMfaume</sub> | **156** | 148 | 1 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,371 of 2,346 discovered developers (975 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 68 of 145 in round 1.
+- **Location discovery:** term 71 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

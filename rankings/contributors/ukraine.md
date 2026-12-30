@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/koorchik"><img src="https://avatars.githubusercontent.com/u/189374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koorchik"><b>Viktor Turskyi</b></a><br><sub>&#64;koorchik · 406 followers</sub></td>
+<td><a href="https://github.com/koorchik"><img src="https://avatars.githubusercontent.com/u/189374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koorchik"><b>Viktor Turskyi</b></a><br><sub>&#64;koorchik · 407 followers</sub></td>
 <td align="right"><b>2,461</b></td>
 <td align="right">2,351</td>
 <td align="right">61</td>
@@ -1598,8 +1598,8 @@
 | 746 | [Volodymyr Pivtoranis](https://github.com/PivtoranisV) <sub>&#64;PivtoranisV</sub> | **44** | 13 | 1 | 30 | 0 |
 | 747 | [Solitude](https://github.com/SolitudeSF) <sub>&#64;SolitudeSF</sub> | **44** | 10 | 4 | 0 | 28 |
 | 748 | [Serhii Honchar](https://github.com/pochiniaiu-primus) <sub>&#64;pochiniaiu-primus</sub> | **43** | 40 | 0 | 0 | 0 |
-| 749 | [Oleg Novitskiy](https://github.com/olegnovitskiy) <sub>&#64;olegnovitskiy</sub> | **43** | 34 | 0 | 0 | 0 |
-| 750 | [Mykola](https://github.com/handicraftsman) <sub>&#64;handicraftsman</sub> | **43** | 21 | 2 | 0 | 15 |
+| 749 | [Roman Cheplyaka](https://github.com/UnkindPartition) <sub>&#64;UnkindPartition</sub> | **43** | 35 | 2 | 0 | 1 |
+| 750 | [Oleg Novitskiy](https://github.com/olegnovitskiy) <sub>&#64;olegnovitskiy</sub> | **43** | 34 | 0 | 0 | 0 |
 
 </details>
 
@@ -1608,20 +1608,20 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Igor Kreshchenko](https://github.com/Igor-Kreshchenko) <sub>&#64;Igor-Kreshchenko</sub> | **42** | 38 | 0 | 0 | 0 |
-| 752 | [Iryna Shevchenko](https://github.com/ByeByeSyrena) <sub>&#64;ByeByeSyrena</sub> | **42** | 33 | 2 | 3 | 0 |
-| 753 | [Джон, просто Джон](https://github.com/sudodoki) <sub>&#64;sudodoki</sub> | **42** | 25 | 15 | 0 | 0 |
-| 754 | [Alex Halkin](https://github.com/alexgalkin) <sub>&#64;alexgalkin</sub> | **42** | 21 | 1 | 1 | 1 |
-| 755 | [Victor Gavro](https://github.com/vgavro) <sub>&#64;vgavro</sub> | **41** | 32 | 5 | 0 | 1 |
-| 756 | [Oleksandr Roskovynskyi](https://github.com/oleksandr-roskovynskyi) <sub>&#64;oleksandr-roskovynskyi</sub> | **41** | 20 | 9 | 0 | 3 |
-| 757 | [kkpagaev](https://github.com/kkpagaev) <sub>&#64;kkpagaev</sub> | **40** | 40 | 0 | 0 | 0 |
-| 758 | [&#64;sanyabeast](https://github.com/sanyabeast) <sub>&#64;sanyabeast</sub> | **40** | 37 | 0 | 0 | 0 |
-| 759 | [Vladislav Shtrikun](https://github.com/m0o0n) <sub>&#64;m0o0n</sub> | **40** | 36 | 1 | 0 | 0 |
-| 760 | [Yevhen S.](https://github.com/eresid) <sub>&#64;eresid</sub> | **39** | 38 | 0 | 0 | 0 |
-| 761 | [Dima Tytenko](https://github.com/dimatytenko) <sub>&#64;dimatytenko</sub> | **39** | 37 | 0 | 0 | 0 |
-| 762 | [Andriy Poznakhovskyy](https://github.com/Andrulko) <sub>&#64;Andrulko</sub> | **39** | 26 | 5 | 0 | 0 |
-| 763 | [Maksym-Zyza](https://github.com/Maksym-Zyza) <sub>&#64;Maksym-Zyza</sub> | **39** | 20 | 11 | 0 | 0 |
-| 764 | [Roman Cheplyaka](https://github.com/UnkindPartition) <sub>&#64;UnkindPartition</sub> | **38** | 35 | 0 | 0 | 1 |
+| 751 | [Mykola](https://github.com/handicraftsman) <sub>&#64;handicraftsman</sub> | **43** | 21 | 2 | 0 | 15 |
+| 752 | [Igor Kreshchenko](https://github.com/Igor-Kreshchenko) <sub>&#64;Igor-Kreshchenko</sub> | **42** | 38 | 0 | 0 | 0 |
+| 753 | [Iryna Shevchenko](https://github.com/ByeByeSyrena) <sub>&#64;ByeByeSyrena</sub> | **42** | 33 | 2 | 3 | 0 |
+| 754 | [Джон, просто Джон](https://github.com/sudodoki) <sub>&#64;sudodoki</sub> | **42** | 25 | 15 | 0 | 0 |
+| 755 | [Alex Halkin](https://github.com/alexgalkin) <sub>&#64;alexgalkin</sub> | **42** | 21 | 1 | 1 | 1 |
+| 756 | [Victor Gavro](https://github.com/vgavro) <sub>&#64;vgavro</sub> | **41** | 32 | 5 | 0 | 1 |
+| 757 | [Oleksandr Roskovynskyi](https://github.com/oleksandr-roskovynskyi) <sub>&#64;oleksandr-roskovynskyi</sub> | **41** | 20 | 9 | 0 | 3 |
+| 758 | [kkpagaev](https://github.com/kkpagaev) <sub>&#64;kkpagaev</sub> | **40** | 40 | 0 | 0 | 0 |
+| 759 | [&#64;sanyabeast](https://github.com/sanyabeast) <sub>&#64;sanyabeast</sub> | **40** | 37 | 0 | 0 | 0 |
+| 760 | [Vladislav Shtrikun](https://github.com/m0o0n) <sub>&#64;m0o0n</sub> | **40** | 36 | 1 | 0 | 0 |
+| 761 | [Yevhen S.](https://github.com/eresid) <sub>&#64;eresid</sub> | **39** | 38 | 0 | 0 | 0 |
+| 762 | [Dima Tytenko](https://github.com/dimatytenko) <sub>&#64;dimatytenko</sub> | **39** | 37 | 0 | 0 | 0 |
+| 763 | [Andriy Poznakhovskyy](https://github.com/Andrulko) <sub>&#64;Andrulko</sub> | **39** | 26 | 5 | 0 | 0 |
+| 764 | [Maksym-Zyza](https://github.com/Maksym-Zyza) <sub>&#64;Maksym-Zyza</sub> | **39** | 20 | 11 | 0 | 0 |
 | 765 | [Oleksandr Podolskyi](https://github.com/podolskyi) <sub>&#64;podolskyi</sub> | **38** | 34 | 0 | 0 | 0 |
 | 766 | [skynowa](https://github.com/skynowa) <sub>&#64;skynowa</sub> | **38** | 33 | 3 | 0 | 1 |
 | 767 | [Pavlo Blazhchuk](https://github.com/gios) <sub>&#64;gios</sub> | **37** | 36 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,497 discovered developers (1,197 awaiting measurement).
+- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

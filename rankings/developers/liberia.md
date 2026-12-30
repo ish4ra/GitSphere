@@ -933,22 +933,22 @@
 | 291 | [mpaykai](https://github.com/mpaykai) <sub>&#64;mpaykai</sub> | **0** | 8 | <sub>Monrovia-Liberia</sub> |
 | 292 | [Michael Khan](https://github.com/NeutranKhan) <sub>&#64;NeutranKhan</sub> | **0** | 8 | <sub>Liberia</sub> |
 | 293 | [paul miki](https://github.com/paulmikirhotel-ops) <sub>&#64;paulmikirhotel-ops</sub> | **0** | 8 | <sub>Congo town Monrovia Liberia</sub> |
-| 294 | [Rich-coder](https://github.com/123Richard-Programer) <sub>&#64;123Richard-Programer</sub> | **0** | 7 | <sub>Liberia</sub> |
-| 295 | [aboubacar8961](https://github.com/aboubacar8961) <sub>&#64;aboubacar8961</sub> | **0** | 7 | <sub>Monrovia</sub> |
-| 296 | [titus cheabow](https://github.com/Cheabo) <sub>&#64;Cheabo</sub> | **0** | 7 | <sub>Liberia Elwa</sub> |
-| 297 | [cjiohukbigcarl](https://github.com/cjiohukbigcarl) <sub>&#64;cjiohukbigcarl</sub> | **0** | 7 | <sub>Liberia (LR)</sub> |
-| 298 | [crazymenpatootie](https://github.com/crazymenpatootie) <sub>&#64;crazymenpatootie</sub> | **0** | 7 | <sub>Liberia (LR)</sub> |
-| 299 | [Edmond B. Dennis](https://github.com/edmonddennis100) <sub>&#64;edmonddennis100</sub> | **0** | 7 | <sub>Paynesville City, Monrovia Libe…</sub> |
-| 300 | [Abraham E. Bedell](https://github.com/Elvis100-bedell) <sub>&#64;Elvis100-bedell</sub> | **0** | 7 | <sub>Liberia</sub> |
-| 301 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **0** | 7 | <sub>Liberia</sub> |
-| 302 | [Manfred Dossen](https://github.com/jonesdossen) <sub>&#64;jonesdossen</sub> | **0** | 7 | <sub>18th street Monrovia Liberia</sub> |
-| 303 | [Matthias B E Luogon](https://github.com/melomatt) <sub>&#64;melomatt</sub> | **0** | 7 | <sub>Liberia</sub> |
-| 304 | [Ezekiel L Queh Jr.](https://github.com/Mighty-man) <sub>&#64;Mighty-man</sub> | **0** | 7 | <sub>Liberia</sub> |
-| 305 | [Mohammed Kromah](https://github.com/Mohkromah) <sub>&#64;Mohkromah</sub> | **0** | 7 | <sub>Liberia</sub> |
-| 306 | [Morris L. Dorley Jr](https://github.com/Moriis21) <sub>&#64;Moriis21</sub> | **0** | 7 | <sub>Liberia</sub> |
-| 307 | [Omaru Sheriff](https://github.com/Omaru-001) <sub>&#64;Omaru-001</sub> | **0** | 7 | <sub>Monrovia, Liberia</sub> |
-| 308 | [Nathan F. Morris](https://github.com/Righteousexperience) <sub>&#64;Righteousexperience</sub> | **0** | 7 | <sub>Monrovia-Liberia</sub> |
-| 309 | [Turvon](https://github.com/sessenon) <sub>&#64;sessenon</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 294 | [Turvon](https://github.com/sessenon) <sub>&#64;sessenon</sub> | **0** | 8 | <sub>Liberia</sub> |
+| 295 | [Rich-coder](https://github.com/123Richard-Programer) <sub>&#64;123Richard-Programer</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 296 | [aboubacar8961](https://github.com/aboubacar8961) <sub>&#64;aboubacar8961</sub> | **0** | 7 | <sub>Monrovia</sub> |
+| 297 | [titus cheabow](https://github.com/Cheabo) <sub>&#64;Cheabo</sub> | **0** | 7 | <sub>Liberia Elwa</sub> |
+| 298 | [cjiohukbigcarl](https://github.com/cjiohukbigcarl) <sub>&#64;cjiohukbigcarl</sub> | **0** | 7 | <sub>Liberia (LR)</sub> |
+| 299 | [crazymenpatootie](https://github.com/crazymenpatootie) <sub>&#64;crazymenpatootie</sub> | **0** | 7 | <sub>Liberia (LR)</sub> |
+| 300 | [Edmond B. Dennis](https://github.com/edmonddennis100) <sub>&#64;edmonddennis100</sub> | **0** | 7 | <sub>Paynesville City, Monrovia Libe…</sub> |
+| 301 | [Abraham E. Bedell](https://github.com/Elvis100-bedell) <sub>&#64;Elvis100-bedell</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 302 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 303 | [Manfred Dossen](https://github.com/jonesdossen) <sub>&#64;jonesdossen</sub> | **0** | 7 | <sub>18th street Monrovia Liberia</sub> |
+| 304 | [Matthias B E Luogon](https://github.com/melomatt) <sub>&#64;melomatt</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 305 | [Ezekiel L Queh Jr.](https://github.com/Mighty-man) <sub>&#64;Mighty-man</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 306 | [Mohammed Kromah](https://github.com/Mohkromah) <sub>&#64;Mohkromah</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 307 | [Morris L. Dorley Jr](https://github.com/Moriis21) <sub>&#64;Moriis21</sub> | **0** | 7 | <sub>Liberia</sub> |
+| 308 | [Omaru Sheriff](https://github.com/Omaru-001) <sub>&#64;Omaru-001</sub> | **0** | 7 | <sub>Monrovia, Liberia</sub> |
+| 309 | [Nathan F. Morris](https://github.com/Righteousexperience) <sub>&#64;Righteousexperience</sub> | **0** | 7 | <sub>Monrovia-Liberia</sub> |
 | 310 | [Cerio S Gbedee Sr.](https://github.com/shieldultimate17-maker) <sub>&#64;shieldultimate17-maker</sub> | **0** | 7 | <sub>monrovia</sub> |
 | 311 | [Jonathan Weedor](https://github.com/21joeweed) <sub>&#64;21joeweed</sub> | **0** | 6 | <sub>Liberia</sub> |
 | 312 | [Alvin Christian Moulton](https://github.com/alvincmoulton8) <sub>&#64;alvincmoulton8</sub> | **0** | 6 | <sub>Liberia</sub> |
@@ -1565,7 +1565,7 @@
 | Paynesville City | 7 | ▏ | #100 <a href="https://github.com/Rolandzogbay">&#64;Rolandzogbay</a> |
 | West Africa | 6 | ▏ | #14 <a href="https://github.com/boakaidorborkamara">&#64;boakaidorborkamara</a> |
 | Monrovia-Liberia | 6 | ▏ | #43 <a href="https://github.com/mysterioux">&#64;mysterioux</a> |
-| Liberia (LR) | 6 | ▏ | #297 <a href="https://github.com/cjiohukbigcarl">&#64;cjiohukbigcarl</a> |
+| Liberia (LR) | 6 | ▏ | #298 <a href="https://github.com/cjiohukbigcarl">&#64;cjiohukbigcarl</a> |
 | Montserrado | 4 | ▏ | #334 <a href="https://github.com/edwardkerkulagithub">&#64;edwardkerkulagithub</a> |
 | Liberia Monrovia | 3 | ▏ | #28 <a href="https://github.com/dixon-kun">&#64;dixon-kun</a> |
 | Oldest Congo Town | 3 | ▏ | #114 <a href="https://github.com/TammaCorporation">&#64;TammaCorporation</a> |

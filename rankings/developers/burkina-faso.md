@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Kidchris"><img src="https://avatars.githubusercontent.com/u/71444843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kidchris"><b>Kidchris</b></a><br><sub>&#64;Kidchris</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">88</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
@@ -1214,13 +1214,13 @@
 | 564 | [hilairesanou](https://github.com/hilairesanou) <sub>&#64;hilairesanou</sub> | **0** | 15 | <sub>Ouagadougou</sub> |
 | 565 | [YAMEOGO Narcisse](https://github.com/Narcisse-gif) <sub>&#64;Narcisse-gif</sub> | **0** | 15 | <sub>Koudougou, Burkina Faso</sub> |
 | 566 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **0** | 15 | <sub>Ouagadougou (BURKINA FASO)</sub> |
-| 567 | [Betsaleel Dakuyo](https://github.com/DevBlock777) <sub>&#64;DevBlock777</sub> | **0** | 14 | <sub>Burkina Faso/Bobo-dioulasso</sub> |
-| 568 | [BONKOUNGOU Djemilatou](https://github.com/djemila-programmer) <sub>&#64;djemila-programmer</sub> | **0** | 14 | <sub>BURKINA FASO</sub> |
-| 569 | [kafando Joël](https://github.com/joelkafando) <sub>&#64;joelkafando</sub> | **0** | 14 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 570 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **0** | 14 | <sub>Burkina Faso</sub> |
-| 571 | [Ouindbark Rodrigue](https://github.com/RODRIGGUE) <sub>&#64;RODRIGGUE</sub> | **0** | 14 | <sub>Burkina Faso</sub> |
-| 572 | [Salif Tonde](https://github.com/Tonde-salif) <sub>&#64;Tonde-salif</sub> | **0** | 14 | <sub>burkina Faso ,koudougou,palogo</sub> |
-| 573 | [zabel10](https://github.com/zabel10) <sub>&#64;zabel10</sub> | **0** | 14 | <sub>Burkina Faso</sub> |
+| 567 | [zabel10](https://github.com/zabel10) <sub>&#64;zabel10</sub> | **0** | 15 | <sub>Burkina Faso</sub> |
+| 568 | [Betsaleel Dakuyo](https://github.com/DevBlock777) <sub>&#64;DevBlock777</sub> | **0** | 14 | <sub>Burkina Faso/Bobo-dioulasso</sub> |
+| 569 | [BONKOUNGOU Djemilatou](https://github.com/djemila-programmer) <sub>&#64;djemila-programmer</sub> | **0** | 14 | <sub>BURKINA FASO</sub> |
+| 570 | [kafando Joël](https://github.com/joelkafando) <sub>&#64;joelkafando</sub> | **0** | 14 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 571 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **0** | 14 | <sub>Burkina Faso</sub> |
+| 572 | [Ouindbark Rodrigue](https://github.com/RODRIGGUE) <sub>&#64;RODRIGGUE</sub> | **0** | 14 | <sub>Burkina Faso</sub> |
+| 573 | [Salif Tonde](https://github.com/Tonde-salif) <sub>&#64;Tonde-salif</sub> | **0** | 14 | <sub>burkina Faso ,koudougou,palogo</sub> |
 | 574 | [Barry Oumarou](https://github.com/oumbarry3000-create) <sub>&#64;oumbarry3000-create</sub> | **0** | 13 | <sub>Bobo dioulasso</sub> |
 | 575 | [bencohero](https://github.com/bencohero) <sub>&#64;bencohero</sub> | **0** | 12 | <sub>Burkina Faso</sub> |
 | 576 | [OUMAR](https://github.com/newton20com-ui) <sub>&#64;newton20com-ui</sub> | **0** | 12 | <sub>BURKINA FASO</sub> |

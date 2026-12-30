@@ -1002,7 +1002,7 @@
 | 360 | [Peter Viszt](https://github.com/passatgt) <sub>&#64;passatgt</sub> | **45** | 64 | <sub>Hungary</sub> |
 | 361 | [LGB](https://github.com/lgblgblgb) <sub>&#64;lgblgblgb</sub> | **45** | 37 | <sub>Hungary</sub> |
 | 362 | [Adam Granicz](https://github.com/granicz) <sub>&#64;granicz</sub> | **45** | 21 | <sub>Budapest, Hungary</sub> |
-| 363 | [Győrvári Gábor](https://github.com/scr34m) <sub>&#64;scr34m</sub> | **44** | 114 | <sub>Vép/Hungary</sub> |
+| 363 | [Győrvári Gábor](https://github.com/scr34m) <sub>&#64;scr34m</sub> | **44** | 119 | <sub>Vép/Hungary</sub> |
 | 364 | [Hegyi Áron Ferenc](https://github.com/Rettend) <sub>&#64;Rettend</sub> | **44** | 107 | <sub>Hungary</sub> |
 | 365 | [You-Wei (Adam) Chang](https://github.com/adamteddychang) <sub>&#64;adamteddychang</sub> | **44** | 70 | <sub>Hungary</sub> |
 | 366 | [Akos Kiss](https://github.com/akosthekiss) <sub>&#64;akosthekiss</sub> | **44** | 30 | <sub>Szeged, Hungary</sub> |

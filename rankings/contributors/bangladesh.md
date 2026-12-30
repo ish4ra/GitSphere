@@ -987,18 +987,18 @@
 | 151 | [Parmita](https://github.com/0xparomita) <sub>&#64;0xparomita</sub> | **1,039** | 933 | 4 | 0 | 1 |
 | 152 | [Md Jihanur Rahman](https://github.com/jihanurrahman33) <sub>&#64;jihanurrahman33</sub> | **1,039** | 892 | 92 | 0 | 6 |
 | 153 | [Dhrupo](https://github.com/dhrupo) <sub>&#64;dhrupo</sub> | **1,039** | 709 | 197 | 8 | 26 |
-| 154 | [Rakesh Biswas](https://github.com/Rakesh01999) <sub>&#64;Rakesh01999</sub> | **1,028** | 1,007 | 0 | 0 | 0 |
-| 155 | [Asibul Alam](https://github.com/asifalam515) <sub>&#64;asifalam515</sub> | **995** | 877 | 82 | 0 | 0 |
-| 156 | [NAJIM](https://github.com/najim2004) <sub>&#64;najim2004</sub> | **991** | 932 | 41 | 0 | 0 |
-| 157 | [Mahin Ahmed](https://github.com/XenonTheInertG) <sub>&#64;XenonTheInertG</sub> | **988** | 973 | 0 | 0 | 0 |
-| 158 | [Tamal Chowdhury](https://github.com/tamalchowdhury) <sub>&#64;tamalchowdhury</sub> | **980** | 776 | 114 | 73 | 1 |
-| 159 | [IQBAL HASAN](https://github.com/iqbalhasandev) <sub>&#64;iqbalhasandev</sub> | **979** | 770 | 177 | 5 | 1 |
-| 160 | [Md. Nafiz Ahmed](https://github.com/Nafiz001) <sub>&#64;Nafiz001</sub> | **978** | 907 | 17 | 9 | 1 |
-| 161 | [Adib Mohsin](https://github.com/pacifio) <sub>&#64;pacifio</sub> | **973** | 842 | 53 | 1 | 36 |
-| 162 | [Md Raihan](https://github.com/kingRayhan) <sub>&#64;kingRayhan</sub> | **973** | 836 | 47 | 6 | 56 |
-| 163 | [Shafi](https://github.com/shafi-) <sub>&#64;shafi-</sub> | **967** | 922 | 33 | 0 | 0 |
-| 164 | [Amadul Haque](https://github.com/AmadulHaque) <sub>&#64;AmadulHaque</sub> | **965** | 888 | 39 | 0 | 0 |
-| 165 | [Mahmud Ridwan](https://github.com/hjr265) <sub>&#64;hjr265</sub> | **949** | 938 | 3 | 3 | 0 |
+| 154 | [Mahmud Ridwan](https://github.com/hjr265) <sub>&#64;hjr265</sub> | **1,038** | 1,026 | 3 | 3 | 0 |
+| 155 | [Rakesh Biswas](https://github.com/Rakesh01999) <sub>&#64;Rakesh01999</sub> | **1,028** | 1,007 | 0 | 0 | 0 |
+| 156 | [Asibul Alam](https://github.com/asifalam515) <sub>&#64;asifalam515</sub> | **995** | 877 | 82 | 0 | 0 |
+| 157 | [NAJIM](https://github.com/najim2004) <sub>&#64;najim2004</sub> | **991** | 932 | 41 | 0 | 0 |
+| 158 | [Mahin Ahmed](https://github.com/XenonTheInertG) <sub>&#64;XenonTheInertG</sub> | **988** | 973 | 0 | 0 | 0 |
+| 159 | [Tamal Chowdhury](https://github.com/tamalchowdhury) <sub>&#64;tamalchowdhury</sub> | **980** | 776 | 114 | 73 | 1 |
+| 160 | [IQBAL HASAN](https://github.com/iqbalhasandev) <sub>&#64;iqbalhasandev</sub> | **979** | 770 | 177 | 5 | 1 |
+| 161 | [Md. Nafiz Ahmed](https://github.com/Nafiz001) <sub>&#64;Nafiz001</sub> | **978** | 907 | 17 | 9 | 1 |
+| 162 | [Adib Mohsin](https://github.com/pacifio) <sub>&#64;pacifio</sub> | **973** | 842 | 53 | 1 | 36 |
+| 163 | [Md Raihan](https://github.com/kingRayhan) <sub>&#64;kingRayhan</sub> | **973** | 836 | 47 | 6 | 56 |
+| 164 | [Shafi](https://github.com/shafi-) <sub>&#64;shafi-</sub> | **967** | 922 | 33 | 0 | 0 |
+| 165 | [Amadul Haque](https://github.com/AmadulHaque) <sub>&#64;AmadulHaque</sub> | **965** | 888 | 39 | 0 | 0 |
 | 166 | [Hasin Hayder](https://github.com/hasinhayder) <sub>&#64;hasinhayder</sub> | **947** | 932 | 2 | 0 | 1 |
 | 167 | [Shuaib Hasan Akib](https://github.com/MeAkib) <sub>&#64;MeAkib</sub> | **946** | 352 | 498 | 28 | 34 |
 | 168 | [Md Asif Iqbal](https://github.com/asifdotpy) <sub>&#64;asifdotpy</sub> | **936** | 636 | 197 | 13 | 75 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,391 of 2,498 discovered developers (1,107 awaiting measurement).
+- **Measured:** 1,391 of 2,500 discovered developers (1,109 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 172 in round 2.

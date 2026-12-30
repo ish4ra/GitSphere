@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/kikito"><img src="https://avatars.githubusercontent.com/u/63131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kikito"><b>Enrique García Cota</b></a><br><sub>&#64;kikito</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">152</td>
 <td><sub>Madrid, Spain</sub></td>
 </tr>
@@ -838,7 +838,7 @@
 | 204 | [Victor Bjelkholm](https://github.com/victorb) <sub>&#64;victorb</sub> | **478** | 352 | <sub>Barcelona, Spain</sub> |
 | 205 | [Yuri Mutti](https://github.com/yurimutti) <sub>&#64;yurimutti</sub> | **473** | 66 | <sub>Spain</sub> |
 | 206 | [Cristina Fernández Sanz](https://github.com/cristinafsanz) <sub>&#64;cristinafsanz</sub> | **470** | 56 | <sub>Madrid, Spain</sub> |
-| 207 | [Xabier Lameiro Cardama](https://github.com/xabierlameiro) <sub>&#64;xabierlameiro</sub> | **468** | 18 | <sub>Galicia, Spain</sub> |
+| 207 | [Xabier Lameiro Cardama](https://github.com/xabierlameiro) <sub>&#64;xabierlameiro</sub> | **467** | 18 | <sub>Galicia, Spain</sub> |
 | 208 | [Cesar De la Torre](https://github.com/CESARDELATORRE) <sub>&#64;CESARDELATORRE</sub> | **466** | 147 | <sub>Spain</sub> |
 | 209 | [Alejandro Patiño](https://github.com/Bitxo92) <sub>&#64;Bitxo92</sub> | **466** | 44 | <sub>Galicia, Spain</sub> |
 | 210 | [David Stainton](https://github.com/david415) <sub>&#64;david415</sub> | **464** | 158 | <sub>Vigo, Spain</sub> |
@@ -847,7 +847,7 @@
 | 213 | [Carlos Roso](https://github.com/caroso1222) <sub>&#64;caroso1222</sub> | **452** | 78 | <sub>Spain</sub> |
 | 214 | [Yanis Zafirópulos](https://github.com/drkameleon) <sub>&#64;drkameleon</sub> | **451** | 147 | <sub>Granada, Spain</sub> |
 | 215 | [Giampaolo Bellavite](https://github.com/gpbl) <sub>&#64;gpbl</sub> | **447** | 32 | <sub>Spain</sub> |
-| 216 | [Chad M. Crowell](https://github.com/chadmcrowell) <sub>&#64;chadmcrowell</sub> | **446** | 253 | <sub>Valencia, Spain</sub> |
+| 216 | [Chad M. Crowell](https://github.com/chadmcrowell) <sub>&#64;chadmcrowell</sub> | **445** | 253 | <sub>Valencia, Spain</sub> |
 | 217 | [Slimbook](https://github.com/slimbook) <sub>&#64;slimbook</sub> | **441** | 2 | <sub>Spain</sub> |
 | 218 | [Guille Gonzalez](https://github.com/gonzalezreal) <sub>&#64;gonzalezreal</sub> | **440** | 31 | <sub>Madrid, Spain</sub> |
 | 219 | [Gerardo Fernández Moreno](https://github.com/ger86) <sub>&#64;ger86</sub> | **438** | 77 | <sub>Madrid</sub> |

@@ -1580,21 +1580,21 @@
 | 728 | [Bence Piatrik](https://github.com/bencepiatrik) <sub>&#64;bencepiatrik</sub> | **41** | 35 | 0 | 0 | 0 |
 | 729 | [PK](https://github.com/archfiend700) <sub>&#64;archfiend700</sub> | **41** | 32 | 1 | 0 | 0 |
 | 730 | [Laco Pápay](https://github.com/lacop) <sub>&#64;lacop</sub> | **41** | 28 | 11 | 0 | 0 |
-| 731 | [Michal Slovík](https://github.com/Mishco) <sub>&#64;Mishco</sub> | **40** | 39 | 0 | 0 | 0 |
-| 732 | [Michal Bínovský](https://github.com/binovsky) <sub>&#64;binovsky</sub> | **40** | 35 | 3 | 0 | 1 |
-| 733 | [Michal Kovac](https://github.com/mirelon) <sub>&#64;mirelon</sub> | **40** | 34 | 3 | 0 | 0 |
-| 734 | [David Kizivat](https://github.com/kizivat) <sub>&#64;kizivat</sub> | **40** | 31 | 7 | 0 | 0 |
-| 735 | [Patrik Mihalčin](https://github.com/pmihalcin) <sub>&#64;pmihalcin</sub> | **40** | 26 | 2 | 0 | 10 |
-| 736 | [Lubomir Herko](https://github.com/herko) <sub>&#64;herko</sub> | **39** | 38 | 0 | 0 | 0 |
-| 737 | [Michal Chvila](https://github.com/Electry) <sub>&#64;Electry</sub> | **39** | 31 | 5 | 1 | 1 |
-| 738 | [Tomáš Belák](https://github.com/tomasbelak24) <sub>&#64;tomasbelak24</sub> | **39** | 31 | 0 | 0 | 0 |
-| 739 | [Peter Šuňa](https://github.com/PeterSuna) <sub>&#64;PeterSuna</sub> | **39** | 26 | 4 | 2 | 0 |
-| 740 | [Roman Roštár](https://github.com/raethlo) <sub>&#64;raethlo</sub> | **39** | 17 | 9 | 8 | 2 |
-| 741 | [Erik Slovák](https://github.com/effektsvk) <sub>&#64;effektsvk</sub> | **39** | 9 | 15 | 2 | 1 |
-| 742 | [Jozef-Virag](https://github.com/Jozef-Virag) <sub>&#64;Jozef-Virag</sub> | **38** | 31 | 3 | 0 | 0 |
-| 743 | [pistej](https://github.com/pistej) <sub>&#64;pistej</sub> | **38** | 28 | 7 | 0 | 1 |
-| 744 | [Martin](https://github.com/trojanmartin) <sub>&#64;trojanmartin</sub> | **38** | 26 | 6 | 2 | 1 |
-| 745 | [Patrik Nagy](https://github.com/Patrik-OM1EPT) <sub>&#64;Patrik-OM1EPT</sub> | **38** | 23 | 8 | 0 | 0 |
+| 731 | [Michal Bínovský](https://github.com/binovsky) <sub>&#64;binovsky</sub> | **40** | 35 | 3 | 0 | 1 |
+| 732 | [Michal Kovac](https://github.com/mirelon) <sub>&#64;mirelon</sub> | **40** | 34 | 3 | 0 | 0 |
+| 733 | [David Kizivat](https://github.com/kizivat) <sub>&#64;kizivat</sub> | **40** | 31 | 7 | 0 | 0 |
+| 734 | [Patrik Mihalčin](https://github.com/pmihalcin) <sub>&#64;pmihalcin</sub> | **40** | 26 | 2 | 0 | 10 |
+| 735 | [Lubomir Herko](https://github.com/herko) <sub>&#64;herko</sub> | **39** | 38 | 0 | 0 | 0 |
+| 736 | [Michal Chvila](https://github.com/Electry) <sub>&#64;Electry</sub> | **39** | 31 | 5 | 1 | 1 |
+| 737 | [Tomáš Belák](https://github.com/tomasbelak24) <sub>&#64;tomasbelak24</sub> | **39** | 31 | 0 | 0 | 0 |
+| 738 | [Peter Šuňa](https://github.com/PeterSuna) <sub>&#64;PeterSuna</sub> | **39** | 26 | 4 | 2 | 0 |
+| 739 | [Roman Roštár](https://github.com/raethlo) <sub>&#64;raethlo</sub> | **39** | 17 | 9 | 8 | 2 |
+| 740 | [Erik Slovák](https://github.com/effektsvk) <sub>&#64;effektsvk</sub> | **39** | 9 | 15 | 2 | 1 |
+| 741 | [Jozef-Virag](https://github.com/Jozef-Virag) <sub>&#64;Jozef-Virag</sub> | **38** | 31 | 3 | 0 | 0 |
+| 742 | [pistej](https://github.com/pistej) <sub>&#64;pistej</sub> | **38** | 28 | 7 | 0 | 1 |
+| 743 | [Martin](https://github.com/trojanmartin) <sub>&#64;trojanmartin</sub> | **38** | 26 | 6 | 2 | 1 |
+| 744 | [Patrik Nagy](https://github.com/Patrik-OM1EPT) <sub>&#64;Patrik-OM1EPT</sub> | **38** | 23 | 8 | 0 | 0 |
+| 745 | [Michal Slovík](https://github.com/Mishco) <sub>&#64;Mishco</sub> | **37** | 36 | 0 | 0 | 0 |
 | 746 | [Michael Bardoň](https://github.com/mikeb2k) <sub>&#64;mikeb2k</sub> | **37** | 35 | 1 | 0 | 0 |
 | 747 | [Valerii Medvezhonkov](https://github.com/ValeriiMedvezhonkov) <sub>&#64;ValeriiMedvezhonkov</sub> | **37** | 31 | 2 | 0 | 0 |
 | 748 | [Orest Klymko](https://github.com/OrestKlymko) <sub>&#64;OrestKlymko</sub> | **37** | 23 | 5 | 0 | 2 |
@@ -1674,20 +1674,20 @@
 | 814 | [Patrik](https://github.com/p4tezyyy) <sub>&#64;p4tezyyy</sub> | **25** | 17 | 0 | 0 | 0 |
 | 815 | [Niza Toshpulatov](https://github.com/nizamiza) <sub>&#64;nizamiza</sub> | **25** | 16 | 1 | 0 | 1 |
 | 816 | [Oleksandr Mahdybor](https://github.com/zaksid) <sub>&#64;zaksid</sub> | **25** | 13 | 10 | 0 | 0 |
-| 817 | [Dominik Roman](https://github.com/DominikSLK) <sub>&#64;DominikSLK</sub> | **25** | 9 | 1 | 0 | 1 |
-| 818 | [Martin Mlynek](https://github.com/mycroftsk) <sub>&#64;mycroftsk</sub> | **25** | 9 | 6 | 0 | 1 |
-| 819 | [Dmytro Makhanok](https://github.com/Dima23-ops5) <sub>&#64;Dima23-ops5</sub> | **25** | 2 | 10 | 0 | 0 |
-| 820 | [Anton Lieskovsky](https://github.com/liesko) <sub>&#64;liesko</sub> | **24** | 22 | 0 | 0 | 0 |
-| 821 | [Olha Dolzhenko](https://github.com/OlhaDolzhenko) <sub>&#64;OlhaDolzhenko</sub> | **24** | 20 | 0 | 0 | 0 |
-| 822 | [Štefan Melicher](https://github.com/MoonSoD) <sub>&#64;MoonSoD</sub> | **24** | 18 | 3 | 0 | 0 |
-| 823 | [Santiago Gonzalez Cuellar](https://github.com/Santiago244) <sub>&#64;Santiago244</sub> | **24** | 14 | 1 | 0 | 0 |
-| 824 | [Tomas Vince](https://github.com/tomique34) <sub>&#64;tomique34</sub> | **24** | 14 | 2 | 0 | 0 |
-| 825 | [Marek8299](https://github.com/Marek8299) <sub>&#64;Marek8299</sub> | **23** | 21 | 0 | 0 | 0 |
-| 826 | [its](https://github.com/itsgoingd) <sub>&#64;itsgoingd</sub> | **23** | 19 | 4 | 0 | 0 |
-| 827 | [Somushkin Maksym](https://github.com/Makiss) <sub>&#64;Makiss</sub> | **23** | 19 | 1 | 0 | 0 |
-| 828 | [Pawel Kruszewski](https://github.com/ktor) <sub>&#64;ktor</sub> | **23** | 18 | 2 | 1 | 0 |
-| 829 | [Alex Mizerak](https://github.com/Alemiz112) <sub>&#64;Alemiz112</sub> | **23** | 14 | 0 | 3 | 5 |
-| 830 | [Amos Bastian](https://github.com/amosbastian) <sub>&#64;amosbastian</sub> | **23** | 11 | 3 | 0 | 3 |
+| 817 | [Martin Mlynek](https://github.com/mycroftsk) <sub>&#64;mycroftsk</sub> | **25** | 9 | 6 | 0 | 1 |
+| 818 | [Dmytro Makhanok](https://github.com/Dima23-ops5) <sub>&#64;Dima23-ops5</sub> | **25** | 2 | 10 | 0 | 0 |
+| 819 | [Anton Lieskovsky](https://github.com/liesko) <sub>&#64;liesko</sub> | **24** | 22 | 0 | 0 | 0 |
+| 820 | [Olha Dolzhenko](https://github.com/OlhaDolzhenko) <sub>&#64;OlhaDolzhenko</sub> | **24** | 20 | 0 | 0 | 0 |
+| 821 | [Štefan Melicher](https://github.com/MoonSoD) <sub>&#64;MoonSoD</sub> | **24** | 18 | 3 | 0 | 0 |
+| 822 | [Santiago Gonzalez Cuellar](https://github.com/Santiago244) <sub>&#64;Santiago244</sub> | **24** | 14 | 1 | 0 | 0 |
+| 823 | [Tomas Vince](https://github.com/tomique34) <sub>&#64;tomique34</sub> | **24** | 14 | 2 | 0 | 0 |
+| 824 | [Marek8299](https://github.com/Marek8299) <sub>&#64;Marek8299</sub> | **23** | 21 | 0 | 0 | 0 |
+| 825 | [its](https://github.com/itsgoingd) <sub>&#64;itsgoingd</sub> | **23** | 19 | 4 | 0 | 0 |
+| 826 | [Somushkin Maksym](https://github.com/Makiss) <sub>&#64;Makiss</sub> | **23** | 19 | 1 | 0 | 0 |
+| 827 | [Pawel Kruszewski](https://github.com/ktor) <sub>&#64;ktor</sub> | **23** | 18 | 2 | 1 | 0 |
+| 828 | [Alex Mizerak](https://github.com/Alemiz112) <sub>&#64;Alemiz112</sub> | **23** | 14 | 0 | 3 | 5 |
+| 829 | [Amos Bastian](https://github.com/amosbastian) <sub>&#64;amosbastian</sub> | **23** | 11 | 3 | 0 | 3 |
+| 830 | [Dominik Roman](https://github.com/DominikSLK) <sub>&#64;DominikSLK</sub> | **23** | 9 | 1 | 0 | 1 |
 | 831 | [Kurt Grell](https://github.com/KurtGrell-cyber) <sub>&#64;KurtGrell-cyber</sub> | **23** | 1 | 0 | 0 | 0 |
 | 832 | [Jaroslav Louma](https://github.com/loumadev) <sub>&#64;loumadev</sub> | **22** | 22 | 0 | 0 | 0 |
 | 833 | [mbodis](https://github.com/mbodis) <sub>&#64;mbodis</sub> | **22** | 22 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,371 of 2,500 discovered developers (1,129 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 24 of 150 in round 1.
+- **Location discovery:** term 26 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

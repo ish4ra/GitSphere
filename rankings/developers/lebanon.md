@@ -813,7 +813,7 @@
 | 179 | [Jawad Choucair](https://github.com/SilverLucFox) <sub>&#64;SilverLucFox</sub> | **23** | 8 | <sub>lebanon</sub> |
 | 180 | [Waleed Chayeb](https://github.com/WaleedChayeb) <sub>&#64;WaleedChayeb</sub> | **23** | 7 | <sub>Beirut, Lebanon</sub> |
 | 181 | [Adam](https://github.com/AdamHarb) <sub>&#64;AdamHarb</sub> | **23** | 4 | <sub>Beirut, Lebanon</sub> |
-| 182 | [Sal Hasan](https://github.com/MrPancakes39) <sub>&#64;MrPancakes39</sub> | **22** | 67 | <sub>Aley, Lebanon</sub> |
+| 182 | [Sal Hasan](https://github.com/MrPancakes39) <sub>&#64;MrPancakes39</sub> | **22** | 68 | <sub>Aley, Lebanon</sub> |
 | 183 | [Hussein Al Mawla](https://github.com/hmawla) <sub>&#64;hmawla</sub> | **22** | 56 | <sub>Lebanon</sub> |
 | 184 | [Nassir Ghraizi](https://github.com/nassirGH) <sub>&#64;nassirGH</sub> | **22** | 50 | <sub>Beirut</sub> |
 | 185 | [Mohamad Mrad](https://github.com/mhmdmrad) <sub>&#64;mhmdmrad</sub> | **22** | 30 | <sub>lebanon</sub> |
@@ -872,7 +872,7 @@
 | 238 | [Jihad Ftouny](https://github.com/jihadftouny) <sub>&#64;jihadftouny</sub> | **19** | 5 | <sub>Lebanon</sub> |
 | 239 | [Ibrahim Hussein](https://github.com/devibrahimhussein) <sub>&#64;devibrahimhussein</sub> | **19** | 3 | <sub>Beirut</sub> |
 | 240 | [Marwa Al-Shahal](https://github.com/marwa-shahal) <sub>&#64;marwa-shahal</sub> | **18** | 120 | <sub>Tripoli, Lebanon</sub> |
-| 241 | [Antoine Rebeiz](https://github.com/rebeizantoine) <sub>&#64;rebeizantoine</sub> | **18** | 67 | <sub>Lebanon 🇱🇧</sub> |
+| 241 | [Antoine Rebeiz](https://github.com/rebeizantoine) <sub>&#64;rebeizantoine</sub> | **18** | 68 | <sub>Lebanon 🇱🇧</sub> |
 | 242 | [Jean-Paul Bassil](https://github.com/JeanPaulBassil) <sub>&#64;JeanPaulBassil</sub> | **18** | 62 | <sub>Lebanon</sub> |
 | 243 | [Joe Moussally](https://github.com/Joe-Moussally) <sub>&#64;Joe-Moussally</sub> | **18** | 37 | <sub>Beirut - Lebanon</sub> |
 | 244 | [Ali Alrida Shouman](https://github.com/aliShouman0) <sub>&#64;aliShouman0</sub> | **18** | 29 | <sub>Beirut-Lebanon</sub> |

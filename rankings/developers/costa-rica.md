@@ -1188,7 +1188,7 @@
 | 538 | [José Carrillo](https://github.com/jcarrill0) <sub>&#64;jcarrill0</sub> | **12** | 142 | <sub>Alajuela, Costa Rica</sub> |
 | 539 | [Carolina Cordero](https://github.com/ccalvarez) <sub>&#64;ccalvarez</sub> | **12** | 117 | <sub>San José, Costa Rica</sub> |
 | 540 | [Carlos Ortiz](https://github.com/cortiz) <sub>&#64;cortiz</sub> | **12** | 101 | <sub>Costa Rica</sub> |
-| 541 | [Carlos Andres Mata Calderon](https://github.com/Carlos12001) <sub>&#64;Carlos12001</sub> | **12** | 94 | <sub>Costa Rica</sub> |
+| 541 | [Carlos Andres Mata Calderon](https://github.com/Carlos12001) <sub>&#64;Carlos12001</sub> | **12** | 95 | <sub>Costa Rica</sub> |
 | 542 | [s4mma3l](https://github.com/S4mma3l) <sub>&#64;S4mma3l</sub> | **12** | 92 | <sub>Costa Rica</sub> |
 | 543 | [James](https://github.com/James-Gamboa) <sub>&#64;James-Gamboa</sub> | **12** | 90 | <sub>Costa rica</sub> |
 | 544 | [Eisner López Acevedo](https://github.com/eisnerh) <sub>&#64;eisnerh</sub> | **12** | 86 | <sub>Costa Rica</sub> |
@@ -1555,9 +1555,9 @@
 | 897 | [Esteban Daniel Secaida Vargas](https://github.com/EstDan09) <sub>&#64;EstDan09</sub> | **8** | 31 | <sub>San José, Costa Rica</sub> |
 | 898 | [Rodolfo Villarreal Rivera](https://github.com/rodriveracr) <sub>&#64;rodriveracr</sub> | **8** | 31 | <sub>Costa Rica</sub> |
 | 899 | [Jeremy Elizondo](https://github.com/seth0992) <sub>&#64;seth0992</sub> | **8** | 29 | <sub>Costa Rica</sub> |
-| 900 | [Jorge Rojas](https://github.com/jr0jas) <sub>&#64;jr0jas</sub> | **8** | 28 | <sub>Costa Rica</sub> |
-| 901 | [Haneen Ahemed A](https://github.com/ahemed-haneen) <sub>&#64;ahemed-haneen</sub> | **8** | 27 | <sub>Heredia, Costa Rica</sub> |
-| 902 | [Daniel Serrano Cañas](https://github.com/dansecan25) <sub>&#64;dansecan25</sub> | **8** | 27 | <sub>Costa Rica</sub> |
+| 900 | [Haneen Ahemed A](https://github.com/ahemed-haneen) <sub>&#64;ahemed-haneen</sub> | **8** | 27 | <sub>Heredia, Costa Rica</sub> |
+| 901 | [Daniel Serrano Cañas](https://github.com/dansecan25) <sub>&#64;dansecan25</sub> | **8** | 27 | <sub>Costa Rica</sub> |
+| 902 | [Jorge Rojas](https://github.com/jr0jas) <sub>&#64;jr0jas</sub> | **8** | 27 | <sub>Costa Rica</sub> |
 | 903 | [Daniel Mora](https://github.com/crantodev) <sub>&#64;crantodev</sub> | **8** | 26 | <sub>Costa Rica</sub> |
 | 904 | [Sammy Arburola](https://github.com/vainillaGlasses) <sub>&#64;vainillaGlasses</sub> | **8** | 26 | <sub>Costa Rica</sub> |
 | 905 | [Fabian A. Solano Madriz](https://github.com/dutsuwak) <sub>&#64;dutsuwak</sub> | **8** | 25 | <sub>Costa Rica</sub> |

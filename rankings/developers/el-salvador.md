@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/auguwu"><img src="https://avatars.githubusercontent.com/u/27751995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auguwu"><b>Chris (Noel)</b></a><br><sub>&#64;auguwu</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">20</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -388,16 +388,16 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hherzl"><b>HH</b></a><br><sub>&#64;hherzl</sub></td>
+<td><a href="https://github.com/MiPrimerBitcoin"><img src="https://avatars.githubusercontent.com/u/113369254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiPrimerBitcoin"><b>Mi Primer Bitcoin El Salvador</b></a><br><sub>&#64;MiPrimerBitcoin</sub></td>
 <td align="right"><b>95</b></td>
-<td align="right">36</td>
+<td align="right">4</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/MiPrimerBitcoin"><img src="https://avatars.githubusercontent.com/u/113369254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiPrimerBitcoin"><b>Mi Primer Bitcoin El Salvador</b></a><br><sub>&#64;MiPrimerBitcoin</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hherzl"><b>HH</b></a><br><sub>&#64;hherzl</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">36</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
@@ -1013,7 +1013,7 @@
 | 371 | [Fernando Hernández](https://github.com/FernandoDevSV) <sub>&#64;FernandoDevSV</sub> | **13** | 5 | <sub>El Salvador</sub> |
 | 372 | [Edwin Fajardo](https://github.com/Edwin-Fajardo) <sub>&#64;Edwin-Fajardo</sub> | **13** | 4 | <sub>El Salvador</sub> |
 | 373 | [Brandon William Gomez](https://github.com/Will1184) <sub>&#64;Will1184</sub> | **12** | 102 | <sub>El Salvador</sub> |
-| 374 | [Danny Sequeira](https://github.com/dannysequeira-dev) <sub>&#64;dannysequeira-dev</sub> | **12** | 88 | <sub>San José Costa Rica</sub> |
+| 374 | [Danny Sequeira](https://github.com/dannysequeira-dev) <sub>&#64;dannysequeira-dev</sub> | **12** | 90 | <sub>San José Costa Rica</sub> |
 | 375 | [Bryan Mendoza](https://github.com/b-mendoza) <sub>&#64;b-mendoza</sub> | **12** | 80 | <sub>San Salvador, El Salvador</sub> |
 | 376 | [Alvaro Corpeño](https://github.com/aacm13) <sub>&#64;aacm13</sub> | **12** | 55 | <sub>El Salvador</sub> |
 | 377 | [Nestor Rodriguez](https://github.com/Nestor-Adonay-Rodriguez-Alberto) <sub>&#64;Nestor-Adonay-Rodriguez-Alberto</sub> | **12** | 49 | <sub>El Salvador</sub> |

@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/SireenWadi"><img src="https://avatars.githubusercontent.com/u/228326614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SireenWadi"><b>Sireen Wadi</b></a><br><sub>&#64;SireenWadi</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">20</td>
 <td><sub>serbia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/valentinajemuovic"><img src="https://avatars.githubusercontent.com/u/677159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentinajemuovic"><b>Valentina Jemuović</b></a><br><sub>&#64;valentinajemuovic</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">18</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/valignatev"><img src="https://avatars.githubusercontent.com/u/7038954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valignatev"><b>Valentin Ignatev</b></a><br><sub>&#64;valignatev</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">85</td>
 <td><sub>Serbia</sub></td>
 </tr>

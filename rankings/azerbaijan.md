@@ -59,22 +59,22 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/lisastepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisastepanov/east-west-silk-world"><b>lisastepanov/east-west-silk-world</b></a><br><sub>East West Silk World; sample library for the Windows desktop; silk road instrument phrases, loop-based textures, and mu…</sub></td>
+<td align="right"><b>710</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/rasadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasadov/EcommerceAPI"><b>rasadov/EcommerceAPI</b></a><br><sub>Modular e-commerce backend with a GraphQL gateway and gRPC microservices for accounts, products, orders, payments, and…</sub></td>
 <td align="right"><b>695</b></td>
 <td align="right">108</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
 <td align="right"><b>607</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/lisastepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisastepanov/east-west-silk-world"><b>lisastepanov/east-west-silk-world</b></a><br><sub>East West Silk World; sample library for the Windows desktop; silk road instrument phrases, loop-based textures, and mu…</sub></td>
-<td align="right"><b>605</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -94,43 +94,43 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/reporockgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reporockgrey/izotope-rx-11-elements"><b>reporockgrey/izotope-rx-11-elements</b></a><br><sub>iZotope Rx 11 Elements is an audio repair toolkit for Windows editors. Includes Breath Control, Repair Assistant and Mu…</sub></td>
+<td align="right"><b>531</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/Adelcarvalho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adelcarvalho/u-he-zebra-2"><b>Adelcarvalho/u-he-zebra-2</b></a><br><sub>u-he Zebra 2 is the German company&#39;s modular synthesiser for sound designers, pairing wired comb-based oscillators with…</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/corefastrain507.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corefastrain507/arturia-prophet-v"><b>corefastrain507/arturia-prophet-v</b></a><br><sub>Arturia Prophet V is a software synthesizer that combines emulations of the Prophet-5 and Prophet-VS into one instrumen…</sub></td>
 <td align="right"><b>514</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/logicclient9921.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logicclient9921/valhalla-ubermod"><b>logicclient9921/valhalla-ubermod</b></a><br><sub>Valhalla Ubermod is a multi-effects plugin for Windows audio production. Includes modulated delay, chorus and reverb al…</sub></td>
 <td align="right"><b>507</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/NIVOS"><b>theahmadov/NIVOS</b></a><br><sub>NIVOS is a hacking tool that allows you to scan deeply , crack wifi, see people on your network. It applies to all linu…</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/qiangc3lik16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qiangc3lik16/waves-abbey-road-chambers"><b>qiangc3lik16/waves-abbey-road-chambers</b></a><br><sub>Waves Abbey Road Chambers; convolution reverb plugin for the Windows desktop; Studio Two echo chamber impulse response,…</sub></td>
 <td align="right"><b>436</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/reporockgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reporockgrey/izotope-rx-11-elements"><b>reporockgrey/izotope-rx-11-elements</b></a><br><sub>iZotope Rx 11 Elements is an audio repair toolkit for Windows editors. Includes Breath Control, Repair Assistant and Mu…</sub></td>
-<td align="right"><b>435</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 5.6k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| Rust | 10 | ███▌ | 4.7k | #7 <a href="https://github.com/lopezgalina21/sqlwave-12">lopezgalina21/sqlwave-12</a> |
+| Rust | 10 | ███▌ | 4.9k | #6 <a href="https://github.com/lisastepanov/east-west-silk-world">lisastepanov/east-west-silk-world</a> |
 | C# | 9 | ███▏ | 898 | #21 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | TypeScript | 8 | ██▊ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▊ | 873 | #24 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
@@ -742,7 +742,7 @@
 | Swift | 5 | █▊ | 432 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | C | 5 | █▊ | 335 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
-| Go | 3 | █ | 945 | #6 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
+| Go | 3 | █ | 945 | #7 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 3 | █ | 479 | #23 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Java | 3 | █ | 319 | #25 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | PHP | 1 | ▍ | 384 | #19 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

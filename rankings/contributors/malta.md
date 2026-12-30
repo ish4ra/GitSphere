@@ -845,15 +845,6 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/fajouri"><img src="https://avatars.githubusercontent.com/u/7399626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fajouri"><b>Yamil Emmanuel Fajouri</b></a><br><sub>&#64;fajouri · 11 followers</sub></td>
-<td align="right"><b>311</b></td>
-<td align="right">206</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">75</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/hellhoundsx"><img src="https://avatars.githubusercontent.com/u/10956282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellhoundsx"><b>Ricardo Gomes</b></a><br><sub>&#64;hellhoundsx · 0 followers</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">300</td>
@@ -862,13 +853,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/linucs"><img src="https://avatars.githubusercontent.com/u/154261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linucs"><b>Lino Moretto</b></a><br><sub>&#64;linucs · 8 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">263</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">4</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/fajouri"><img src="https://avatars.githubusercontent.com/u/7399626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fajouri"><b>Yamil Emmanuel Fajouri</b></a><br><sub>&#64;fajouri · 11 followers</sub></td>
+<td align="right"><b>278</b></td>
+<td align="right">173</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">75</td>
 </tr>
 <tr>
 <td align="right">95</td>

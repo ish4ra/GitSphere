@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/AbasThomas"><img src="https://avatars.githubusercontent.com/u/126991828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbasThomas"><b>ThomasTheGuy</b></a><br><sub>&#64;AbasThomas</sub></td>
-<td align="right"><b>491</b></td>
-<td align="right">86</td>
+<td align="right"><b>489</b></td>
+<td align="right">89</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/codetesla51"><img src="https://avatars.githubusercontent.com/u/149274873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codetesla51"><b>OLADELE Usman</b></a><br><sub>&#64;codetesla51</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">84</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/DataScienceNigeria"><img src="https://avatars.githubusercontent.com/u/40419106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DataScienceNigeria"><b>DataScience Nigeria</b></a><br><sub>&#64;DataScienceNigeria</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">71</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -806,10 +806,10 @@
 | 172 | [Weyinmi Madamedon](https://github.com/weyinmi-dev) <sub>&#64;weyinmi-dev</sub> | **215** | 32 | <sub>Lekki, Lagos</sub> |
 | 173 | [WILLIAMS EZE](https://github.com/mysticwillz) <sub>&#64;mysticwillz</sub> | **213** | 39 | <sub>Lagos, Nigeria</sub> |
 | 174 | [Oluwatoyurc](https://github.com/olucode) <sub>&#64;olucode</sub> | **212** | 12 | <sub>Lagos, Nigeria</sub> |
-| 175 | [Ayomide Ayodele-Soyebo](https://github.com/AyomideA-S) <sub>&#64;AyomideA-S</sub> | **211** | 73 | <sub>Lagos, Nigeria.</sub> |
-| 176 | [Oluwole Adebiyi](https://github.com/kingflamez) <sub>&#64;kingflamez</sub> | **210** | 75 | <sub>Lagos</sub> |
-| 177 | [Ibrahim Adeyemi](https://github.com/IbrahimAdey) <sub>&#64;IbrahimAdey</sub> | **210** | 33 | <sub>Nigeria</sub> |
-| 178 | [ArkhAngelLifeJiggy](https://github.com/LifeJiggy) <sub>&#64;LifeJiggy</sub> | **209** | 836 | <sub>Nigeria</sub> |
+| 175 | [ArkhAngelLifeJiggy](https://github.com/LifeJiggy) <sub>&#64;LifeJiggy</sub> | **211** | 836 | <sub>Nigeria</sub> |
+| 176 | [Ayomide Ayodele-Soyebo](https://github.com/AyomideA-S) <sub>&#64;AyomideA-S</sub> | **211** | 73 | <sub>Lagos, Nigeria.</sub> |
+| 177 | [Oluwole Adebiyi](https://github.com/kingflamez) <sub>&#64;kingflamez</sub> | **210** | 75 | <sub>Lagos</sub> |
+| 178 | [Ibrahim Adeyemi](https://github.com/IbrahimAdey) <sub>&#64;IbrahimAdey</sub> | **210** | 33 | <sub>Nigeria</sub> |
 | 179 | [Oyefolu Toyyib Adeyemi](https://github.com/Oyefolu-CodeWizard) <sub>&#64;Oyefolu-CodeWizard</sub> | **208** | 33 | <sub>Lagos State, Nigeria</sub> |
 | 180 | [Abdulhameed Abdulhakeem eneye](https://github.com/abduleneye) <sub>&#64;abduleneye</sub> | **208** | 14 | <sub>Nigeria, FCTA Abuja</sub> |
 | 181 | [clodd007](https://github.com/clodd007) <sub>&#64;clodd007</sub> | **208** | 6 | <sub>Ibadan</sub> |

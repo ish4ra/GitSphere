@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/ykro"><img src="https://avatars.githubusercontent.com/u/398169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykro"><b>Adrián Catalán</b></a><br><sub>&#64;ykro</sub></td>
 <td align="right"><b>438</b></td>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -763,12 +763,12 @@
 | 129 | [Erick Díaz Saborio](https://github.com/ErickDiaz) <sub>&#64;ErickDiaz</sub> | **32** | 97 | <sub>Guatemala</sub> |
 | 130 | [Christian O. Arana Navas](https://github.com/COANelmejor) <sub>&#64;COANelmejor</sub> | **32** | 81 | <sub>Guatemala</sub> |
 | 131 | [Andree Avalos](https://github.com/AndreeAvalos) <sub>&#64;AndreeAvalos</sub> | **32** | 52 | <sub>Guatemala</sub> |
-| 132 | [Josue Ortega](https://github.com/noahfx) <sub>&#64;noahfx</sub> | **31** | 52 | <sub>Guatemala</sub> |
-| 133 | [Luis Vasquez](https://github.com/lvasquez) <sub>&#64;lvasquez</sub> | **31** | 41 | <sub>Guatemala</sub> |
-| 134 | [Gerardo Chay](https://github.com/gerchay) <sub>&#64;gerchay</sub> | **31** | 39 | <sub>Guatemala</sub> |
-| 135 | [Pavel](https://github.com/PvasquezF) <sub>&#64;PvasquezF</sub> | **31** | 37 | <sub>Guatemala</sub> |
-| 136 | [Rolando Osorio](https://github.com/Ragosorio) <sub>&#64;Ragosorio</sub> | **31** | 17 | <sub>Guatemala, guatemala city</sub> |
-| 137 | [Joao Castillo](https://github.com/bcastillo-2022474) <sub>&#64;bcastillo-2022474</sub> | **30** | 99 | <sub>Guatemala</sub> |
+| 132 | [Joao Castillo](https://github.com/bcastillo-2022474) <sub>&#64;bcastillo-2022474</sub> | **31** | 99 | <sub>Guatemala</sub> |
+| 133 | [Josue Ortega](https://github.com/noahfx) <sub>&#64;noahfx</sub> | **31** | 52 | <sub>Guatemala</sub> |
+| 134 | [Luis Vasquez](https://github.com/lvasquez) <sub>&#64;lvasquez</sub> | **31** | 41 | <sub>Guatemala</sub> |
+| 135 | [Gerardo Chay](https://github.com/gerchay) <sub>&#64;gerchay</sub> | **31** | 39 | <sub>Guatemala</sub> |
+| 136 | [Pavel](https://github.com/PvasquezF) <sub>&#64;PvasquezF</sub> | **31** | 37 | <sub>Guatemala</sub> |
+| 137 | [Rolando Osorio](https://github.com/Ragosorio) <sub>&#64;Ragosorio</sub> | **31** | 17 | <sub>Guatemala, guatemala city</sub> |
 | 138 | [Rodolfo Robles](https://github.com/Chofito) <sub>&#64;Chofito</sub> | **30** | 90 | <sub>Guatemala City</sub> |
 | 139 | [Fernanda Esquivel](https://github.com/FerEsq) <sub>&#64;FerEsq</sub> | **30** | 69 | <sub>Guatemala</sub> |
 | 140 | [Francisco Rosal](https://github.com/FR98) <sub>&#64;FR98</sub> | **30** | 40 | <sub>Guatemala</sub> |

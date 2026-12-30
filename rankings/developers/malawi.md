@@ -199,45 +199,45 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/DominicKingsleyNzundah"><img src="https://avatars.githubusercontent.com/u/87375637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicKingsleyNzundah"><b>Dominic Nzundah</b></a><br><sub>&#64;DominicKingsleyNzundah</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">9</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/Pitson3"><img src="https://avatars.githubusercontent.com/u/38654407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pitson3"><b>Pitson Mwakabila</b></a><br><sub>&#64;Pitson3</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">80</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Cod3ddy"><img src="https://avatars.githubusercontent.com/u/97362835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3ddy"><b>Edward Chirwa</b></a><br><sub>&#64;Cod3ddy</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">33</td>
 <td><sub>Mzuzu Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Kimberley-saka"><img src="https://avatars.githubusercontent.com/u/98763503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kimberley-saka"><b>Kimberley saka</b></a><br><sub>&#64;Kimberley-saka</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">30</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/jmziya"><img src="https://avatars.githubusercontent.com/u/4973188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmziya"><b>Jacob Mziya</b></a><br><sub>&#64;jmziya</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">4</td>
 <td><sub>Blantyre, Malawi, Central Africa</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/ntumbuka"><img src="https://avatars.githubusercontent.com/u/14844142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntumbuka"><b>Walter Kaunda</b></a><br><sub>&#64;ntumbuka</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">45</td>
 <td><sub>Zomba, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/DominicKingsleyNzundah"><img src="https://avatars.githubusercontent.com/u/87375637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicKingsleyNzundah"><b>Dominic Nzundah</b></a><br><sub>&#64;DominicKingsleyNzundah</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">9</td>
+<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1669,10 +1669,10 @@
 | Lilongwe | 278 | ████████ | #5 <a href="https://github.com/zikani03">&#64;zikani03</a> |
 | Blantyre | 155 | ████▌ | #3 <a href="https://github.com/ACT91">&#64;ACT91</a> |
 | Mzuzu | 33 | █ | #12 <a href="https://github.com/i-christian">&#64;i-christian</a> |
-| Zomba | 27 | ▊ | #31 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
+| Zomba | 27 | ▊ | #30 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
 | Lilongwe Malawi | 23 | ▋ | #16 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
 | Blantyre Malawi | 12 | ▍ | #79 <a href="https://github.com/kosimasi">&#64;kosimasi</a> |
-| Mzuzu Malawi | 5 | ▏ | #28 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
+| Mzuzu Malawi | 5 | ▏ | #27 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
 | University of Malawi | 3 | ▏ | #226 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |
 | Rumphi | 3 | ▏ | #245 <a href="https://github.com/panjie116">&#64;panjie116</a> |
 | Kasungu | 3 | ▏ | #324 <a href="https://github.com/Chizaso">&#64;Chizaso</a> |

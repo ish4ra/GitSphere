@@ -603,11 +603,11 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/enmanuelmag"><img src="https://avatars.githubusercontent.com/u/7991036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enmanuelmag"><b>Enmanuel Magallanes Pinargote</b></a><br><sub>&#64;enmanuelmag · 31 followers</sub></td>
-<td align="right"><b>844</b></td>
-<td align="right">798</td>
-<td align="right">17</td>
+<td align="right"><b>837</b></td>
+<td align="right">782</td>
+<td align="right">21</td>
 <td align="right">1</td>
-<td align="right">7</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">66</td>

@@ -6,9 +6,9 @@
 "terms": {"count":98,"fingerprint":"98:a1ab058f"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"UAE","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T00:05:05.515Z","stats":{"splits":24,"leaves":23,"pages":56}},
+"active": {"term":"UAE","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T00:05:05.515Z","stats":{"splits":25,"leaves":24,"pages":61}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":499,"pages":406,"accounts":16896},
+"stats": {"requests":505,"pages":411,"accounts":17145},
 "updatedAt": "2026-12-28T00:05:05.515Z"
 }

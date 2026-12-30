@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/TheAndreyZakharov"><img src="https://avatars.githubusercontent.com/u/184459733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheAndreyZakharov"><b>Andrey Zakharov</b></a><br><sub>&#64;TheAndreyZakharov</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">26</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -662,14 +662,14 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/Ra1nz0r"><img src="https://avatars.githubusercontent.com/u/140400459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ra1nz0r"><b>Artem Rylskii &#124; Go Backend Developer</b></a><br><sub>&#64;Ra1nz0r</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>433</b></td>
 <td align="right">21</td>
 <td><sub>Nizhniy Novgorod</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/Maximoff"><img src="https://avatars.githubusercontent.com/u/10343690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maximoff"><b>Андрей</b></a><br><sub>&#64;Maximoff</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">35</td>
 <td><sub>Россия, Великие Луки</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

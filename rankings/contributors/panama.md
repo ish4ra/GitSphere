@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 828</sub> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 828</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>828</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;148k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>828</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;148k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PA.json">JSON</a>
 
 </div>
 
@@ -1152,11 +1152,11 @@
 | 308 | [Victoria Bazán](https://github.com/VictoriaBazan) <sub>&#64;VictoriaBazan</sub> | **47** | 38 | 7 | 0 | 0 |
 | 309 | [Alejandro Alberto Carrasco Ruiz](https://github.com/QuantumDevGlitcher) <sub>&#64;QuantumDevGlitcher</sub> | **47** | 34 | 8 | 0 | 0 |
 | 310 | [Cesar Villamil](https://github.com/Villamil0128) <sub>&#64;Villamil0128</sub> | **47** | 27 | 4 | 0 | 4 |
-| 311 | [Kisscale.com](https://github.com/artyz) <sub>&#64;artyz</sub> | **46** | 44 | 0 | 0 | 0 |
-| 312 | [Javier Reyes](https://github.com/Jxvier5) <sub>&#64;Jxvier5</sub> | **46** | 39 | 0 | 0 | 0 |
-| 313 | [Yusuf Rawat](https://github.com/Yusuf007R) <sub>&#64;Yusuf007R</sub> | **46** | 34 | 5 | 0 | 3 |
-| 314 | [Hjupter Cerrud](https://github.com/hjupter) <sub>&#64;hjupter</sub> | **46** | 20 | 21 | 0 | 0 |
-| 315 | [Matthew Riddell](https://github.com/MattRiddell) <sub>&#64;MattRiddell</sub> | **46** | 10 | 22 | 1 | 11 |
+| 311 | [Matthew Riddell](https://github.com/MattRiddell) <sub>&#64;MattRiddell</sub> | **47** | 10 | 23 | 1 | 11 |
+| 312 | [Kisscale.com](https://github.com/artyz) <sub>&#64;artyz</sub> | **46** | 44 | 0 | 0 | 0 |
+| 313 | [Javier Reyes](https://github.com/Jxvier5) <sub>&#64;Jxvier5</sub> | **46** | 39 | 0 | 0 | 0 |
+| 314 | [Yusuf Rawat](https://github.com/Yusuf007R) <sub>&#64;Yusuf007R</sub> | **46** | 34 | 5 | 0 | 3 |
+| 315 | [Hjupter Cerrud](https://github.com/hjupter) <sub>&#64;hjupter</sub> | **46** | 20 | 21 | 0 | 0 |
 | 316 | [Jaime Ortega-Meléndez](https://github.com/jaime27ortega) <sub>&#64;jaime27ortega</sub> | **45** | 44 | 0 | 0 | 0 |
 | 317 | [Ivan Argote](https://github.com/iargotes) <sub>&#64;iargotes</sub> | **45** | 41 | 0 | 0 | 0 |
 | 318 | [Dherux](https://github.com/Evandher) <sub>&#64;Evandher</sub> | **45** | 34 | 3 | 0 | 0 |
@@ -1748,8 +1748,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 1,407 of 1,407 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 1,407 of 1,408 discovered developers (1 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

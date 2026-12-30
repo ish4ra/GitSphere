@@ -983,7 +983,7 @@
 | 147 | [Jorge Nicolau](https://github.com/georgsmeinung) <sub>&#64;georgsmeinung</sub> | **975** | 965 | 0 | 3 | 0 |
 | 148 | [Lucas Hoz](https://github.com/hozlucas28) <sub>&#64;hozlucas28</sub> | **975** | 905 | 31 | 10 | 14 |
 | 149 | [Maximiliano Jabase](https://github.com/maxijabase) <sub>&#64;maxijabase</sub> | **967** | 873 | 62 | 7 | 9 |
-| 150 | [Santiago Botta](https://github.com/sgobotta) <sub>&#64;sgobotta</sub> | **952** | 895 | 50 | 0 | 0 |
+| 150 | [Santiago Botta](https://github.com/sgobotta) <sub>&#64;sgobotta</sub> | **958** | 899 | 52 | 0 | 0 |
 | 151 | [Javier Viola](https://github.com/pepoviola) <sub>&#64;pepoviola</sub> | **948** | 512 | 245 | 133 | 54 |
 | 152 | [Lucas Colombo](https://github.com/lucas-labs) <sub>&#64;lucas-labs</sub> | **948** | 319 | 169 | 34 | 419 |
 | 153 | [Iaroslav Mineev](https://github.com/cebem1nt) <sub>&#64;cebem1nt</sub> | **944** | 847 | 52 | 2 | 15 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,413 of 2,498 discovered developers (1,085 awaiting measurement).
+- **Measured:** 1,413 of 2,500 discovered developers (1,087 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

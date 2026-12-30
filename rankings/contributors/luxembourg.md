@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/fxmartin"><img src="https://avatars.githubusercontent.com/u/7264390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fxmartin"><b>François-Xavier Martin</b></a><br><sub>&#64;fxmartin · 4 followers</sub></td>
-<td align="right"><b>3,188</b></td>
-<td align="right">1,838</td>
-<td align="right">774</td>
+<td align="right"><b>3,200</b></td>
+<td align="right">1,843</td>
+<td align="right">780</td>
 <td align="right">25</td>
-<td align="right">538</td>
+<td align="right">539</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -791,21 +791,21 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/thdurante"><img src="https://avatars.githubusercontent.com/u/6700642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thdurante"><b>Thiago Durante</b></a><br><sub>&#64;thdurante · 24 followers</sub></td>
+<td align="right"><b>748</b></td>
+<td align="right">656</td>
+<td align="right">64</td>
+<td align="right">20</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/andrudebaran7"><img src="https://avatars.githubusercontent.com/u/282543117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrudebaran7"><b>Sergio Duarte</b></a><br><sub>&#64;andrudebaran7 · 0 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">721</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/thdurante"><img src="https://avatars.githubusercontent.com/u/6700642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thdurante"><b>Thiago Durante</b></a><br><sub>&#64;thdurante · 24 followers</sub></td>
-<td align="right"><b>720</b></td>
-<td align="right">630</td>
-<td align="right">62</td>
-<td align="right">20</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -1872,7 +1872,7 @@
 | 🥈 | [CedricHerzog](https://github.com/CedricHerzog) <sub>&#64;CedricHerzog</sub> | **1,336** | #2 |
 | 🥉 | [Twisto](https://github.com/EuphoriaLux) <sub>&#64;EuphoriaLux</sub> | **1,124** | #7 |
 | 4 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **992** | #8 |
-| 5 | [François-Xavier Martin](https://github.com/fxmartin) <sub>&#64;fxmartin</sub> | **774** | #13 |
+| 5 | [François-Xavier Martin](https://github.com/fxmartin) <sub>&#64;fxmartin</sub> | **780** | #13 |
 | 6 | [ArmenSL](https://github.com/ArmenSl) <sub>&#64;ArmenSl</sub> | **726** | #3 |
 | 7 | [Yannis Rousochatzakis](https://github.com/rousso) <sub>&#64;rousso</sub> | **692** | #22 |
 | 8 | [Didier Barzin](https://github.com/dbarzin) <sub>&#64;dbarzin</sub> | **682** | #9 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Abdallah IBRAHIM](https://github.com/AbdallahCoptan) <sub>&#64;AbdallahCoptan</sub> | **4,144** | #6 |
 | 🥈 | [Alex](https://github.com/Sashimee) <sub>&#64;Sashimee</sub> | **956** | #8 |
 | 🥉 | [CedricHerzog](https://github.com/CedricHerzog) <sub>&#64;CedricHerzog</sub> | **556** | #2 |
-| 4 | [François-Xavier Martin](https://github.com/fxmartin) <sub>&#64;fxmartin</sub> | **538** | #13 |
+| 4 | [François-Xavier Martin](https://github.com/fxmartin) <sub>&#64;fxmartin</sub> | **539** | #13 |
 | 5 | [Eugeniu Costetchi](https://github.com/costezki) <sub>&#64;costezki</sub> | **532** | #4 |
 | 6 | [Bruno Pacheco](https://github.com/brunopacheco1) <sub>&#64;brunopacheco1</sub> | **455** | #14 |
 | 7 | [Alexandru Dan](https://github.com/danlex) <sub>&#64;danlex</sub> | **359** | #15 |

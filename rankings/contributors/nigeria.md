@@ -1072,11 +1072,11 @@
 | 236 | [Maugost (MG)](https://github.com/mtellect) <sub>&#64;mtellect</sub> | **686** | 660 | 5 | 0 | 3 |
 | 237 | [Ayomide Oladiipo](https://github.com/Haryomidey) <sub>&#64;Haryomidey</sub> | **683** | 658 | 0 | 0 | 1 |
 | 238 | [Damilola Afolabi](https://github.com/boiyelove) <sub>&#64;boiyelove</sub> | **683** | 585 | 21 | 0 | 17 |
-| 239 | [Mapelujo Abdulkareem](https://github.com/Lansa-18) <sub>&#64;Lansa-18</sub> | **680** | 518 | 103 | 0 | 0 |
-| 240 | [Tomiwa Adelae](https://github.com/tomiwa-adelae) <sub>&#64;tomiwa-adelae</sub> | **678** | 639 | 4 | 0 | 0 |
-| 241 | [Emmanuel Olivia](https://github.com/0xOlivanode) <sub>&#64;0xOlivanode</sub> | **677** | 503 | 147 | 5 | 0 |
-| 242 | [Blaxk](https://github.com/Blaxk-C137) <sub>&#64;Blaxk-C137</sub> | **666** | 448 | 126 | 1 | 1 |
-| 243 | [Hamza Muhammad](https://github.com/Hamza1610) <sub>&#64;Hamza1610</sub> | **661** | 594 | 28 | 9 | 6 |
+| 239 | [Tomiwa Adelae](https://github.com/tomiwa-adelae) <sub>&#64;tomiwa-adelae</sub> | **678** | 639 | 4 | 0 | 0 |
+| 240 | [Emmanuel Olivia](https://github.com/0xOlivanode) <sub>&#64;0xOlivanode</sub> | **677** | 503 | 147 | 5 | 0 |
+| 241 | [Blaxk](https://github.com/Blaxk-C137) <sub>&#64;Blaxk-C137</sub> | **666** | 448 | 126 | 1 | 1 |
+| 242 | [Hamza Muhammad](https://github.com/Hamza1610) <sub>&#64;Hamza1610</sub> | **661** | 594 | 28 | 9 | 6 |
+| 243 | [Mapelujo Abdulkareem](https://github.com/Lansa-18) <sub>&#64;Lansa-18</sub> | **661** | 500 | 103 | 0 | 0 |
 | 244 | [Peace Oloruntoba](https://github.com/PeaceOloruntoba) <sub>&#64;PeaceOloruntoba</sub> | **651** | 618 | 8 | 1 | 0 |
 | 245 | [Fasakin Henry](https://github.com/fasakinhenry) <sub>&#64;fasakinhenry</sub> | **651** | 608 | 0 | 2 | 0 |
 | 246 | [Miracle Anyanwu](https://github.com/pyth0nkod3r) <sub>&#64;pyth0nkod3r</sub> | **649** | 566 | 34 | 0 | 0 |
@@ -1183,8 +1183,8 @@
 | 339 | [Olanrewaju Williams](https://github.com/ttylanre) <sub>&#64;ttylanre</sub> | **449** | 430 | 0 | 0 | 0 |
 | 340 | [Felicia Udosen](https://github.com/Liciacodes) <sub>&#64;Liciacodes</sub> | **449** | 400 | 25 | 0 | 3 |
 | 341 | [MobileMage](https://github.com/MobileMage) <sub>&#64;MobileMage</sub> | **449** | 302 | 110 | 11 | 12 |
-| 342 | [Caleb Adewole Erioluwa](https://github.com/caleberi) <sub>&#64;caleberi</sub> | **448** | 424 | 11 | 0 | 0 |
-| 343 | [roncloud](https://github.com/roncloud20) <sub>&#64;roncloud20</sub> | **445** | 424 | 2 | 4 | 0 |
+| 342 | [roncloud](https://github.com/roncloud20) <sub>&#64;roncloud20</sub> | **445** | 424 | 2 | 4 | 0 |
+| 343 | [Caleb Adewole Erioluwa](https://github.com/caleberi) <sub>&#64;caleberi</sub> | **440** | 417 | 11 | 0 | 0 |
 | 344 | [Benjamin Faruna](https://github.com/BenFaruna) <sub>&#64;BenFaruna</sub> | **437** | 429 | 2 | 0 | 0 |
 | 345 | [Stephen Adeniji](https://github.com/Praizee) <sub>&#64;Praizee</sub> | **435** | 369 | 45 | 3 | 1 |
 | 346 | [0xcf2f](https://github.com/Abdulrasheed1729) <sub>&#64;Abdulrasheed1729</sub> | **433** | 395 | 9 | 0 | 2 |
@@ -1263,13 +1263,13 @@
 | 419 | [Emmanuel Adebayo](https://github.com/esteemayo) <sub>&#64;esteemayo</sub> | **331** | 325 | 0 | 0 | 0 |
 | 420 | [Omotayo Ishola](https://github.com/isholaomotayo) <sub>&#64;isholaomotayo</sub> | **330** | 312 | 9 | 2 | 0 |
 | 421 | [Emmanuel C. Jemeni](https://github.com/Jemeni11) <sub>&#64;Jemeni11</sub> | **329** | 301 | 5 | 0 | 4 |
-| 422 | [Oluyemi Paul](https://github.com/Ol-create) <sub>&#64;Ol-create</sub> | **328** | 262 | 14 | 4 | 26 |
-| 423 | [Favour Max-Oti](https://github.com/kellslte) <sub>&#64;kellslte</sub> | **326** | 291 | 9 | 5 | 0 |
-| 424 | [vicSystems](https://github.com/vicsystems55) <sub>&#64;vicsystems55</sub> | **325** | 310 | 0 | 0 | 0 |
-| 425 | [Favour Okafor](https://github.com/Fahyvor) <sub>&#64;Fahyvor</sub> | **325** | 305 | 2 | 0 | 0 |
-| 426 | [Eric Alfred](https://github.com/Ealfred1) <sub>&#64;Ealfred1</sub> | **323** | 303 | 7 | 0 | 0 |
-| 427 | [Afekhide Gbadamosi](https://github.com/daaef) <sub>&#64;daaef</sub> | **323** | 275 | 16 | 1 | 27 |
-| 428 | [Michael Orji](https://github.com/mjavason) <sub>&#64;mjavason</sub> | **321** | 303 | 4 | 0 | 0 |
+| 422 | [Favour Max-Oti](https://github.com/kellslte) <sub>&#64;kellslte</sub> | **326** | 291 | 9 | 5 | 0 |
+| 423 | [vicSystems](https://github.com/vicsystems55) <sub>&#64;vicsystems55</sub> | **325** | 310 | 0 | 0 | 0 |
+| 424 | [Favour Okafor](https://github.com/Fahyvor) <sub>&#64;Fahyvor</sub> | **325** | 305 | 2 | 0 | 0 |
+| 425 | [Eric Alfred](https://github.com/Ealfred1) <sub>&#64;Ealfred1</sub> | **323** | 303 | 7 | 0 | 0 |
+| 426 | [Afekhide Gbadamosi](https://github.com/daaef) <sub>&#64;daaef</sub> | **323** | 275 | 16 | 1 | 27 |
+| 427 | [Michael Orji](https://github.com/mjavason) <sub>&#64;mjavason</sub> | **321** | 303 | 4 | 0 | 0 |
+| 428 | [Oluyemi Paul](https://github.com/Ol-create) <sub>&#64;Ol-create</sub> | **321** | 259 | 14 | 0 | 26 |
 | 429 | [Alex Oyebamiji](https://github.com/Lex043) <sub>&#64;Lex043</sub> | **320** | 270 | 34 | 0 | 0 |
 | 430 | [Uchechukwu Obasi](https://github.com/thisisobate) <sub>&#64;thisisobate</sub> | **320** | 111 | 76 | 15 | 84 |
 | 431 | [Knowledgeable Brokeman](https://github.com/dumbdevss) <sub>&#64;dumbdevss</sub> | **318** | 160 | 82 | 0 | 38 |

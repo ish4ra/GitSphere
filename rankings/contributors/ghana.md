@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Lixtic"><img src="https://avatars.githubusercontent.com/u/72960660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lixtic"><b>Ray Gyapanin</b></a><br><sub>&#64;Lixtic · 28 followers</sub></td>
+<td><a href="https://github.com/Lixtic"><img src="https://avatars.githubusercontent.com/u/72960660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lixtic"><b>Ray Gyapanin</b></a><br><sub>&#64;Lixtic · 29 followers</sub></td>
 <td align="right"><b>3,229</b></td>
 <td align="right">2,867</td>
 <td align="right">350</td>
@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23 · 441 followers</sub></td>
+<td><a href="https://github.com/Burkifa23"><img src="https://avatars.githubusercontent.com/u/97257798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Burkifa23"><b>Frank Kwizera</b></a><br><sub>&#64;Burkifa23 · 439 followers</sub></td>
 <td align="right"><b>1,134</b></td>
 <td align="right">1,030</td>
 <td align="right">61</td>

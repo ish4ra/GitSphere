@@ -6,9 +6,9 @@
 "terms": {"count":80,"fingerprint":"80:547a2d31"},
 "termIndex": 12,
 "specIndex": 0,
-"active": {"term":"Montevideo","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:05:58.324Z","stats":{"splits":27,"leaves":27,"pages":87}},
+"active": {"term":"Montevideo","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-31T12:27:45Z","2026-12-26T21:05:58Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2022-03-06T03:49:30Z","2024-07-31T12:27:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-14T10:33:00Z","2022-03-06T03:49:29Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:05:58.324Z","stats":{"splits":30,"leaves":27,"pages":90}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":498,"pages":408,"accounts":15658},
+"stats": {"requests":504,"pages":411,"accounts":15808},
 "updatedAt": "2026-12-26T10:07:39.042Z"
 }

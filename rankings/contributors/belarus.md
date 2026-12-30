@@ -1228,10 +1228,10 @@
 | 384 | [Anastasia Shakura](https://github.com/anastshak) <sub>&#64;anastshak</sub> | **56** | 51 | 4 | 0 | 0 |
 | 385 | [Maxim Zhiburt](https://github.com/zhiburt) <sub>&#64;zhiburt</sub> | **56** | 47 | 5 | 1 | 3 |
 | 386 | [Yanush Margo](https://github.com/Delsanoh) <sub>&#64;Delsanoh</sub> | **56** | 40 | 0 | 0 | 0 |
-| 387 | [Vladislav](https://github.com/wAkExGOD) <sub>&#64;wAkExGOD</sub> | **55** | 46 | 1 | 1 | 0 |
-| 388 | [SiarheiKazakevich](https://github.com/SiarheiKazakevich) <sub>&#64;SiarheiKazakevich</sub> | **55** | 29 | 14 | 0 | 0 |
-| 389 | [Talai Sergei](https://github.com/tsaminsk) <sub>&#64;tsaminsk</sub> | **55** | 29 | 19 | 0 | 0 |
-| 390 | [Aleksei Harus](https://github.com/23Boom23) <sub>&#64;23Boom23</sub> | **55** | 3 | 10 | 0 | 0 |
+| 387 | [Aleksei Harus](https://github.com/23Boom23) <sub>&#64;23Boom23</sub> | **56** | 3 | 10 | 0 | 0 |
+| 388 | [Vladislav](https://github.com/wAkExGOD) <sub>&#64;wAkExGOD</sub> | **55** | 46 | 1 | 1 | 0 |
+| 389 | [SiarheiKazakevich](https://github.com/SiarheiKazakevich) <sub>&#64;SiarheiKazakevich</sub> | **55** | 29 | 14 | 0 | 0 |
+| 390 | [Talai Sergei](https://github.com/tsaminsk) <sub>&#64;tsaminsk</sub> | **55** | 29 | 19 | 0 | 0 |
 | 391 | [VnuckDima](https://github.com/VnuckDima) <sub>&#64;VnuckDima</sub> | **54** | 19 | 15 | 0 | 0 |
 | 392 | [Aliaksei Mukavozchyk](https://github.com/KriSWhitch) <sub>&#64;KriSWhitch</sub> | **53** | 50 | 0 | 0 | 0 |
 | 393 | [Игнат](https://github.com/NTsundere) <sub>&#64;NTsundere</sub> | **53** | 37 | 0 | 0 | 0 |

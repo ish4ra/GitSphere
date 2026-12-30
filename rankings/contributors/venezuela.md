@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/ehiber"><img src="https://avatars.githubusercontent.com/u/56272634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehiber"><b>Ehiber Graterol</b></a><br><sub>&#64;ehiber · 39 followers</sub></td>
+<td align="right"><b>1,199</b></td>
+<td align="right">1,087</td>
+<td align="right">88</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/devzucca"><img src="https://avatars.githubusercontent.com/u/11578518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devzucca"><b>David Zuccarini</b></a><br><sub>&#64;devzucca · 28 followers</sub></td>
 <td align="right"><b>1,188</b></td>
 <td align="right">868</td>
@@ -412,7 +421,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/systemgregorypc666"><img src="https://avatars.githubusercontent.com/u/12870864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/systemgregorypc666"><b>jose gregorio hernandez calderon</b></a><br><sub>&#64;systemgregorypc666 · 0 followers</sub></td>
 <td align="right"><b>1,098</b></td>
 <td align="right">1,086</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/maxsteeel"><img src="https://avatars.githubusercontent.com/u/109047395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxsteeel"><b>Max</b></a><br><sub>&#64;maxsteeel · 131 followers</sub></td>
 <td align="right"><b>1,084</b></td>
 <td align="right">1,021</td>
@@ -430,22 +439,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/pauloconde"><img src="https://avatars.githubusercontent.com/u/15816942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pauloconde"><b>Paulo Conde</b></a><br><sub>&#64;pauloconde · 2 followers</sub></td>
 <td align="right"><b>1,072</b></td>
 <td align="right">994</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/ehiber"><img src="https://avatars.githubusercontent.com/u/56272634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehiber"><b>Ehiber Graterol</b></a><br><sub>&#64;ehiber · 39 followers</sub></td>
-<td align="right"><b>1,036</b></td>
-<td align="right">961</td>
-<td align="right">51</td>
-<td align="right">0</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,341 discovered developers (1,041 awaiting measurement).
+- **Measured:** 1,300 of 2,354 discovered developers (1,054 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 8 of 127 in round 1.
+- **Location discovery:** term 11 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

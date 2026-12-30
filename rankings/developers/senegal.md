@@ -1504,12 +1504,12 @@
 | 846 | [amadou tidiane Kassa diallo](https://github.com/kassa96) <sub>&#64;kassa96</sub> | **3** | 17 | <sub>Dakar Sénégal</sub> |
 | 847 | [NaZiir](https://github.com/Mohamed-Nazir) <sub>&#64;Mohamed-Nazir</sub> | **3** | 17 | <sub>Dakar</sub> |
 | 848 | [Ousmane Elhadji](https://github.com/ousmane12) <sub>&#64;ousmane12</sub> | **3** | 17 | <sub>Dakar</sub> |
-| 849 | [Moustapha LO](https://github.com/taphalow) <sub>&#64;taphalow</sub> | **3** | 17 | <sub>Dakar\Senegal</sub> |
-| 850 | [El Hadji Birane Cisse Thiam](https://github.com/BiraneThiam2) <sub>&#64;BiraneThiam2</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
-| 851 | [Moustapha Mbaye](https://github.com/mus-ta-fah) <sub>&#64;mus-ta-fah</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
-| 852 | [EL HADJI SY](https://github.com/syelhadjij314) <sub>&#64;syelhadjij314</sub> | **3** | 16 | <sub>Dakar</sub> |
-| 853 | [skynesys teams](https://github.com/evilsmil) <sub>&#64;evilsmil</sub> | **3** | 15 | <sub>Dakar Senegal</sub> |
-| 854 | [Sadio Sangharé](https://github.com/sadiosandev) <sub>&#64;sadiosandev</sub> | **3** | 15 | <sub>Dakar</sub> |
+| 849 | [Sadio Sangharé](https://github.com/sadiosandev) <sub>&#64;sadiosandev</sub> | **3** | 17 | <sub>Dakar</sub> |
+| 850 | [Moustapha LO](https://github.com/taphalow) <sub>&#64;taphalow</sub> | **3** | 17 | <sub>Dakar\Senegal</sub> |
+| 851 | [El Hadji Birane Cisse Thiam](https://github.com/BiraneThiam2) <sub>&#64;BiraneThiam2</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
+| 852 | [Moustapha Mbaye](https://github.com/mus-ta-fah) <sub>&#64;mus-ta-fah</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
+| 853 | [EL HADJI SY](https://github.com/syelhadjij314) <sub>&#64;syelhadjij314</sub> | **3** | 16 | <sub>Dakar</sub> |
+| 854 | [skynesys teams](https://github.com/evilsmil) <sub>&#64;evilsmil</sub> | **3** | 15 | <sub>Dakar Senegal</sub> |
 | 855 | [Seydina Cissé](https://github.com/seydinah) <sub>&#64;seydinah</sub> | **3** | 15 | <sub>Sacré Coeur 3, Dakar</sub> |
 | 856 | [Serigne Mbacké Diakhaté](https://github.com/Mouhameth) <sub>&#64;Mouhameth</sub> | **3** | 14 | <sub>Dakar</sub> |
 | 857 | [VLM Tech](https://github.com/amadoulaminembengue2014) <sub>&#64;amadoulaminembengue2014</sub> | **3** | 13 | <sub>Dakar, Senegal</sub> |

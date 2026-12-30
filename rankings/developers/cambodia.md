@@ -1368,8 +1368,8 @@
 | 718 | [Setha Thay](https://github.com/sethathay) <sub>&#64;sethathay</sub> | **8** | 21 | <sub>Phnom Penh</sub> |
 | 719 | [GODDA](https://github.com/sovansela) <sub>&#64;sovansela</sub> | **8** | 21 | <sub>Cambodia</sub> |
 | 720 | [Brahim Man](https://github.com/brahimkh) <sub>&#64;brahimkh</sub> | **8** | 20 | <sub>PhnomPenh, Cambodia</sub> |
-| 721 | [sr3ang](https://github.com/lymeansreang) <sub>&#64;lymeansreang</sub> | **8** | 19 | <sub>Phnom Penh, Cambodia</sub> |
-| 722 | [Ry Satya](https://github.com/SatyaRy) <sub>&#64;SatyaRy</sub> | **8** | 19 | <sub>Cambodia</sub> |
+| 721 | [Ry Satya](https://github.com/SatyaRy) <sub>&#64;SatyaRy</sub> | **8** | 20 | <sub>Cambodia</sub> |
+| 722 | [sr3ang](https://github.com/lymeansreang) <sub>&#64;lymeansreang</sub> | **8** | 19 | <sub>Phnom Penh, Cambodia</sub> |
 | 723 | [Hai](https://github.com/sokhai-cambodia) <sub>&#64;sokhai-cambodia</sub> | **8** | 18 | <sub>Phnom Penh</sub> |
 | 724 | [Lyheang](https://github.com/SrunLyheang) <sub>&#64;SrunLyheang</sub> | **8** | 18 | <sub>Cambodia</sub> |
 | 725 | [Vireak](https://github.com/Vireak-Sok) <sub>&#64;Vireak-Sok</sub> | **8** | 18 | <sub>Phnom Penh, Cambodia</sub> |

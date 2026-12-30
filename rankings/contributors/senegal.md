@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mkcdigitallab"><img src="https://avatars.githubusercontent.com/u/228384707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkcdigitallab"><b>Malang Kiya Cissé</b></a><br><sub>&#64;mkcdigitallab · 1 followers</sub></td>
-<td align="right"><b>1,298</b></td>
-<td align="right">1,123</td>
+<td align="right"><b>1,302</b></td>
+<td align="right">1,125</td>
 <td align="right">105</td>
 <td align="right">0</td>
 <td align="right">31</td>

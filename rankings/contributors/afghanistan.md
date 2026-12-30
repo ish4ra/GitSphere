@@ -1141,10 +1141,10 @@
 | 297 | [Waliullah Rahimee](https://github.com/WRahimee1999) <sub>&#64;WRahimee1999</sub> | **80** | 77 | 0 | 0 | 0 |
 | 298 | [zxcnoheme](https://github.com/zxcnoheme) <sub>&#64;zxcnoheme</sub> | **80** | 70 | 4 | 0 | 0 |
 | 299 | [Somaya Ataie](https://github.com/somayaataee) <sub>&#64;somayaataee</sub> | **80** | 68 | 4 | 0 | 0 |
-| 300 | [jawadebrahimi1400-pixel](https://github.com/jawadebrahimi1400-pixel) <sub>&#64;jawadebrahimi1400-pixel</sub> | **79** | 76 | 0 | 0 | 0 |
-| 301 | [Najeebullah Sadiq](https://github.com/NajeebullahSadiq) <sub>&#64;NajeebullahSadiq</sub> | **79** | 72 | 2 | 0 | 0 |
-| 302 | [Sajjad Nowrozi](https://github.com/sajadnowroozi2003) <sub>&#64;sajadnowroozi2003</sub> | **79** | 66 | 0 | 0 | 0 |
-| 303 | [Somaya](https://github.com/somaya369) <sub>&#64;somaya369</sub> | **79** | 65 | 0 | 0 | 0 |
+| 300 | [Somaya](https://github.com/somaya369) <sub>&#64;somaya369</sub> | **80** | 66 | 0 | 0 | 0 |
+| 301 | [jawadebrahimi1400-pixel](https://github.com/jawadebrahimi1400-pixel) <sub>&#64;jawadebrahimi1400-pixel</sub> | **79** | 76 | 0 | 0 | 0 |
+| 302 | [Najeebullah Sadiq](https://github.com/NajeebullahSadiq) <sub>&#64;NajeebullahSadiq</sub> | **79** | 72 | 2 | 0 | 0 |
+| 303 | [Sajjad Nowrozi](https://github.com/sajadnowroozi2003) <sub>&#64;sajadnowroozi2003</sub> | **79** | 66 | 0 | 0 | 0 |
 | 304 | [Liaqat](https://github.com/Liaqat-Paindah) <sub>&#64;Liaqat-Paindah</sub> | **79** | 37 | 38 | 0 | 0 |
 | 305 | [ZahraGhafoory](https://github.com/ZahraGhafoory) <sub>&#64;ZahraGhafoory</sub> | **78** | 66 | 0 | 0 | 0 |
 | 306 | [Abdullah Safi](https://github.com/Abdullah-Safi-8656) <sub>&#64;Abdullah-Safi-8656</sub> | **78** | 62 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,539 of 2,045 discovered developers (506 awaiting measurement).
+- **Measured:** 1,539 of 2,046 discovered developers (507 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 123 of 171 in round 1.
+- **Location discovery:** term 126 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

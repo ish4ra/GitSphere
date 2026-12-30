@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo · 399 followers</sub></td>
+<td><a href="https://github.com/Langageneo"><img src="https://avatars.githubusercontent.com/u/215563629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Langageneo"><b>Parfait Guiri</b></a><br><sub>&#64;Langageneo · 398 followers</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">284</td>
 <td align="right">0</td>
@@ -936,7 +936,7 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Sana Yasfp](https://github.com/sanayasfp) <sub>&#64;sanayasfp</sub> | **273** | 96 | 80 | 0 | 80 |
 | 102 | [Beugré Israël Degni](https://github.com/thewhite2255dev) <sub>&#64;thewhite2255dev</sub> | **271** | 260 | 2 | 1 | 0 |
-| 103 | [Agoua Moua](https://github.com/DPYTHA) <sub>&#64;DPYTHA</sub> | **262** | 246 | 0 | 0 | 0 |
+| 103 | [Agoua Moua](https://github.com/DPYTHA) <sub>&#64;DPYTHA</sub> | **266** | 250 | 0 | 0 | 0 |
 | 104 | [Christian Guei](https://github.com/yalatif0210) <sub>&#64;yalatif0210</sub> | **262** | 221 | 1 | 0 | 26 |
 | 105 | [Cedric Herve Youan](https://github.com/alzeph) <sub>&#64;alzeph</sub> | **257** | 211 | 19 | 0 | 0 |
 | 106 | [Pascal Kouadio](https://github.com/PascalK29) <sub>&#64;PascalK29</sub> | **253** | 241 | 9 | 0 | 0 |
@@ -997,7 +997,7 @@
 | 161 | [AMADOU YAO FRANKIE GEOFFROY](https://github.com/amadougeoffroy) <sub>&#64;amadougeoffroy</sub> | **176** | 174 | 0 | 0 | 0 |
 | 162 | [SYLLA YOUSSOUF](https://github.com/Syllayoussoufdev) <sub>&#64;Syllayoussoufdev</sub> | **176** | 159 | 5 | 0 | 0 |
 | 163 | [Martial Anouman](https://github.com/martialanouman) <sub>&#64;martialanouman</sub> | **176** | 100 | 67 | 0 | 3 |
-| 164 | [BlackSun225](https://github.com/BlackSun225) <sub>&#64;BlackSun225</sub> | **171** | 159 | 0 | 0 | 0 |
+| 164 | [BlackSun225](https://github.com/BlackSun225) <sub>&#64;BlackSun225</sub> | **173** | 160 | 1 | 0 | 0 |
 | 165 | [Dagbo Kady](https://github.com/dagbokady) <sub>&#64;dagbokady</sub> | **169** | 149 | 9 | 0 | 0 |
 | 166 | [Christ Amien](https://github.com/ChristAmien) <sub>&#64;ChristAmien</sub> | **166** | 138 | 7 | 0 | 0 |
 | 167 | [museigen](https://github.com/GreyCoderK) <sub>&#64;GreyCoderK</sub> | **165** | 162 | 0 | 0 | 0 |
@@ -1549,23 +1549,23 @@
 | 697 | [Lanciné TOURE](https://github.com/Lancine) <sub>&#64;Lancine</sub> | **15** | 5 | 7 | 0 | 0 |
 | 698 | [neocode](https://github.com/neocodesupport) <sub>&#64;neocodesupport</sub> | **15** | 5 | 0 | 5 | 0 |
 | 699 | [Niambélé Moustapha](https://github.com/8moustapha8) <sub>&#64;8moustapha8</sub> | **15** | 0 | 0 | 0 | 0 |
-| 700 | [Magara Etchien N&#39;gouan](https://github.com/ngouan19) <sub>&#64;ngouan19</sub> | **14** | 13 | 0 | 0 | 0 |
-| 701 | [N&#39;deye Djeneba TRAORE](https://github.com/Djeneba-Analyst) <sub>&#64;Djeneba-Analyst</sub> | **14** | 11 | 0 | 0 | 0 |
-| 702 | [Dauda Fawaz Adebayo](https://github.com/fawazdaud99-sys) <sub>&#64;fawazdaud99-sys</sub> | **14** | 11 | 0 | 0 | 0 |
-| 703 | [KOUASSI AUGUSTIN DONALD](https://github.com/Moralescode) <sub>&#64;Moralescode</sub> | **14** | 10 | 0 | 0 | 0 |
-| 704 | [ajgouan](https://github.com/ajgouan) <sub>&#64;ajgouan</sub> | **14** | 10 | 2 | 0 | 0 |
-| 705 | [Mr.Tech](https://github.com/mrtechserviceinfo-kso) <sub>&#64;mrtechserviceinfo-kso</sub> | **14** | 10 | 0 | 0 | 0 |
-| 706 | [Are abraham Junior](https://github.com/juniorare-KING) <sub>&#64;juniorare-KING</sub> | **14** | 9 | 0 | 0 | 0 |
-| 707 | [Godspeed Sun](https://github.com/SuccessFact) <sub>&#64;SuccessFact</sub> | **14** | 0 | 0 | 0 | 0 |
-| 708 | [Nelson Kokora](https://github.com/NelsonKokora) <sub>&#64;NelsonKokora</sub> | **13** | 12 | 0 | 0 | 0 |
-| 709 | [Serge Amon](https://github.com/vibes225) <sub>&#64;vibes225</sub> | **13** | 12 | 0 | 0 | 0 |
-| 710 | [Cedric Kouakou](https://github.com/cedric-kouakou) <sub>&#64;cedric-kouakou</sub> | **13** | 11 | 0 | 0 | 0 |
-| 711 | [DevPro33](https://github.com/dev2025-dart) <sub>&#64;dev2025-dart</sub> | **13** | 11 | 0 | 0 | 0 |
-| 712 | [SILUE ABDOUL MALICK DOUATA](https://github.com/Douata) <sub>&#64;Douata</sub> | **13** | 10 | 0 | 0 | 0 |
-| 713 | [transcolici/index.html](https://github.com/gohoredonatien-eng) <sub>&#64;gohoredonatien-eng</sub> | **13** | 8 | 0 | 0 | 0 |
-| 714 | [Welfa323](https://github.com/Welfa323) <sub>&#64;Welfa323</sub> | **13** | 7 | 1 | 0 | 0 |
-| 715 | [Marx N&#39;Guessan](https://github.com/emkey-dev) <sub>&#64;emkey-dev</sub> | **13** | 6 | 0 | 0 | 0 |
-| 716 | [Désiré-Lévi Kouablan](https://github.com/vnkomv) <sub>&#64;vnkomv</sub> | **12** | 11 | 1 | 0 | 0 |
+| 700 | [N&#39;deye Djeneba TRAORE](https://github.com/Djeneba-Analyst) <sub>&#64;Djeneba-Analyst</sub> | **14** | 11 | 0 | 0 | 0 |
+| 701 | [Dauda Fawaz Adebayo](https://github.com/fawazdaud99-sys) <sub>&#64;fawazdaud99-sys</sub> | **14** | 11 | 0 | 0 | 0 |
+| 702 | [KOUASSI AUGUSTIN DONALD](https://github.com/Moralescode) <sub>&#64;Moralescode</sub> | **14** | 10 | 0 | 0 | 0 |
+| 703 | [ajgouan](https://github.com/ajgouan) <sub>&#64;ajgouan</sub> | **14** | 10 | 2 | 0 | 0 |
+| 704 | [Mr.Tech](https://github.com/mrtechserviceinfo-kso) <sub>&#64;mrtechserviceinfo-kso</sub> | **14** | 10 | 0 | 0 | 0 |
+| 705 | [Are abraham Junior](https://github.com/juniorare-KING) <sub>&#64;juniorare-KING</sub> | **14** | 9 | 0 | 0 | 0 |
+| 706 | [Godspeed Sun](https://github.com/SuccessFact) <sub>&#64;SuccessFact</sub> | **14** | 0 | 0 | 0 | 0 |
+| 707 | [Nelson Kokora](https://github.com/NelsonKokora) <sub>&#64;NelsonKokora</sub> | **13** | 12 | 0 | 0 | 0 |
+| 708 | [Serge Amon](https://github.com/vibes225) <sub>&#64;vibes225</sub> | **13** | 12 | 0 | 0 | 0 |
+| 709 | [Cedric Kouakou](https://github.com/cedric-kouakou) <sub>&#64;cedric-kouakou</sub> | **13** | 11 | 0 | 0 | 0 |
+| 710 | [DevPro33](https://github.com/dev2025-dart) <sub>&#64;dev2025-dart</sub> | **13** | 11 | 0 | 0 | 0 |
+| 711 | [SILUE ABDOUL MALICK DOUATA](https://github.com/Douata) <sub>&#64;Douata</sub> | **13** | 10 | 0 | 0 | 0 |
+| 712 | [transcolici/index.html](https://github.com/gohoredonatien-eng) <sub>&#64;gohoredonatien-eng</sub> | **13** | 8 | 0 | 0 | 0 |
+| 713 | [Welfa323](https://github.com/Welfa323) <sub>&#64;Welfa323</sub> | **13** | 7 | 1 | 0 | 0 |
+| 714 | [Marx N&#39;Guessan](https://github.com/emkey-dev) <sub>&#64;emkey-dev</sub> | **13** | 6 | 0 | 0 | 0 |
+| 715 | [Désiré-Lévi Kouablan](https://github.com/vnkomv) <sub>&#64;vnkomv</sub> | **12** | 11 | 1 | 0 | 0 |
+| 716 | [Magara Etchien N&#39;gouan](https://github.com/ngouan19) <sub>&#64;ngouan19</sub> | **12** | 11 | 0 | 0 | 0 |
 | 717 | [Angevald14](https://github.com/angevald14) <sub>&#64;angevald14</sub> | **12** | 11 | 0 | 0 | 0 |
 | 718 | [Lionel Alla](https://github.com/Lionel510) <sub>&#64;Lionel510</sub> | **12** | 11 | 0 | 0 | 0 |
 | 719 | [Adamou](https://github.com/Adamsco51) <sub>&#64;Adamsco51</sub> | **12** | 9 | 1 | 0 | 0 |

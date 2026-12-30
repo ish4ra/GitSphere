@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cosmohacker"><img src="https://avatars.githubusercontent.com/u/25702402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmohacker"><b>Yagizcan Yevgeny Yavuz</b></a><br><sub>&#64;cosmohacker</sub></td>
-<td align="right"><b>3,373</b></td>
+<td align="right"><b>3,374</b></td>
 <td align="right">42</td>
 <td><sub>Ukraine, Lviv</sub></td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/Top-coin"><img src="https://avatars.githubusercontent.com/u/237757115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Top-coin"><b>Valeriy Kostyuk</b></a><br><sub>&#64;Top-coin</sub></td>
-<td align="right"><b>499</b></td>
+<td align="right"><b>497</b></td>
 <td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/webtopcoder"><img src="https://avatars.githubusercontent.com/u/115404686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webtopcoder"><b>AI &#124; Full Stack Engineer &#124; DevOps</b></a><br><sub>&#64;webtopcoder</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">26</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/koorchik"><img src="https://avatars.githubusercontent.com/u/189374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koorchik"><b>Viktor Turskyi</b></a><br><sub>&#64;koorchik</sub></td>
+<td align="right"><b>407</b></td>
+<td align="right">121</td>
+<td><sub>Kyiv, Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/Snawoot"><img src="https://avatars.githubusercontent.com/u/3524671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snawoot"><b>Vladislav Yarmak</b></a><br><sub>&#64;Snawoot</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">42</td>
 <td><sub>Odesa, Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/koorchik"><img src="https://avatars.githubusercontent.com/u/189374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koorchik"><b>Viktor Turskyi</b></a><br><sub>&#64;koorchik</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">121</td>
-<td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/anton-martyniuk"><img src="https://avatars.githubusercontent.com/u/13573181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anton-martyniuk"><b>Anton Martyniuk</b></a><br><sub>&#64;anton-martyniuk</sub></td>
-<td align="right"><b>396</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">7</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -1129,8 +1129,8 @@
 | 487 | [Vitalii Kryvenko](https://github.com/Veetaha) <sub>&#64;Veetaha</sub> | **94** | 155 | <sub>Ukraine, Kyiv</sub> |
 | 488 | [nfedyashev](https://github.com/nfedyashev) <sub>&#64;nfedyashev</sub> | **94** | 102 | <sub>Kyiv, Ukraine</sub> |
 | 489 | [Evgeny Ukhanov](https://github.com/mrLSD) <sub>&#64;mrLSD</sub> | **94** | 88 | <sub>Ukraine, Kharkov</sub> |
-| 490 | [Igor Nosovsky](https://github.com/Goralive) <sub>&#64;Goralive</sub> | **94** | 85 | <sub>Kiev, Ukraine</sub> |
-| 491 | [Daniil-SV](https://github.com/Daniil-SV) <sub>&#64;Daniil-SV</sub> | **94** | 25 | <sub>Ukraine</sub> |
+| 490 | [Daniil-SV](https://github.com/Daniil-SV) <sub>&#64;Daniil-SV</sub> | **94** | 25 | <sub>Ukraine</sub> |
+| 491 | [Igor Nosovsky](https://github.com/Goralive) <sub>&#64;Goralive</sub> | **93** | 85 | <sub>Kiev, Ukraine</sub> |
 | 492 | [Boxiu Lee](https://github.com/Chronostasys) <sub>&#64;Chronostasys</sub> | **93** | 79 | <sub>HUST</sub> |
 | 493 | [Vadym Okun](https://github.com/cbmd) <sub>&#64;cbmd</sub> | **93** | 0 | <sub>Ukraine</sub> |
 | 494 | [Philip Vasilchenko](https://github.com/ArtFeel) <sub>&#64;ArtFeel</sub> | **92** | 54 | <sub>Ukraine, Kyiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

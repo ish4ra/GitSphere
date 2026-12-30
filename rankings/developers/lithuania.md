@@ -1361,7 +1361,7 @@
 | 711 | [Andrius](https://github.com/andriussev) <sub>&#64;andriussev</sub> | **13** | 0 | <sub>Lithuania</sub> |
 | 712 | [Audrius Kažukauskas](https://github.com/audriusk) <sub>&#64;audriusk</sub> | **13** | 0 | <sub>Klaipėda, Lithuania</sub> |
 | 713 | [Andrius K](https://github.com/akrisiun) <sub>&#64;akrisiun</sub> | **12** | 144 | <sub>Kaunas, Lithuania</sub> |
-| 714 | [Den](https://github.com/denisix) <sub>&#64;denisix</sub> | **12** | 79 | <sub>Lithuania, Vilnius</sub> |
+| 714 | [Den](https://github.com/denisix) <sub>&#64;denisix</sub> | **12** | 80 | <sub>Lithuania, Vilnius</sub> |
 | 715 | [Sigita](https://github.com/Si-ghub) <sub>&#64;Si-ghub</sub> | **12** | 66 | <sub>Vilnius, Lithuania</sub> |
 | 716 | [Paulius Rimgaila](https://github.com/user1990) <sub>&#64;user1990</sub> | **12** | 66 | <sub>Kaunas, Lithuania</sub> |
 | 717 | [Andrey](https://github.com/jekyll2014) <sub>&#64;jekyll2014</sub> | **12** | 65 | <sub>Lithuania, Vilnius</sub> |

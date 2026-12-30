@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 396 followers</sub></td>
+<td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot · 398 followers</sub></td>
 <td align="right"><b>278</b></td>
 <td align="right">236</td>
 <td align="right">15</td>
@@ -935,7 +935,7 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Bilegt Amartuvshin](https://github.com/bilegt6969) <sub>&#64;bilegt6969</sub> | **253** | 246 | 1 | 0 | 0 |
-| 102 | [Tuguldur Tuvshintugs](https://github.com/tuguldur0) <sub>&#64;tuguldur0</sub> | **247** | 207 | 6 | 0 | 0 |
+| 102 | [Tuguldur Tuvshintugs](https://github.com/tuguldur0) <sub>&#64;tuguldur0</sub> | **252** | 210 | 6 | 0 | 0 |
 | 103 | [Batmend Batsaikhan](https://github.com/batmendbar) <sub>&#64;batmendbar</sub> | **247** | 157 | 74 | 2 | 10 |
 | 104 | [Kur1](https://github.com/Kur1qq) <sub>&#64;Kur1qq</sub> | **245** | 193 | 49 | 0 | 0 |
 | 105 | [Khuselbayar Enkhmunkh](https://github.com/kusule1351-hue) <sub>&#64;kusule1351-hue</sub> | **242** | 169 | 54 | 0 | 4 |
@@ -1161,7 +1161,7 @@
 | 317 | [Zolbayar](https://github.com/EZolbayar) <sub>&#64;EZolbayar</sub> | **39** | 35 | 0 | 0 | 0 |
 | 318 | [ᠮᠥᠩᢈᠡᠮᠠᠩᠯᠠᠢ](https://github.com/manlaingelo) <sub>&#64;manlaingelo</sub> | **39** | 32 | 2 | 0 | 0 |
 | 319 | [Gantulga U](https://github.com/semmganaa-gif) <sub>&#64;semmganaa-gif</sub> | **39** | 24 | 13 | 0 | 0 |
-| 320 | [duk](https://github.com/dgduksict) <sub>&#64;dgduksict</sub> | **39** | 16 | 14 | 0 | 0 |
+| 320 | [duk](https://github.com/dgduksict) <sub>&#64;dgduksict</sub> | **39** | 17 | 15 | 0 | 0 |
 | 321 | [tscoj](https://github.com/tscoj) <sub>&#64;tscoj</sub> | **38** | 33 | 0 | 0 | 0 |
 | 322 | [Usukhbayar B.](https://github.com/usuhbayarb) <sub>&#64;usuhbayarb</sub> | **38** | 29 | 5 | 0 | 0 |
 | 323 | [Түмээ Х.](https://github.com/TumeeKh) <sub>&#64;TumeeKh</sub> | **38** | 21 | 0 | 0 | 0 |

@@ -101,7 +101,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 439 | <sub>turkbull/FutureClient-v3.1 · ★ 38</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 94 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
 | 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 293 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
-| 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 279 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
+| 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 281 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
 | 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 100 | 158 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
 | 53 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 100 | 150 | <sub>tecmie/rettiwt · ★ 71</sub> |
 | 54 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 100 | 137 | <sub>Gabegi/entity-framework-core-reposi… · ★ 34</sub> |
@@ -322,7 +322,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 17 | 🇼🇸 [Samoa](./samoa.md) | 🟢 100 | 79 | <sub>njustup70/Reactor70 · ★ 8</sub> |
 | 18 | 🇨🇰 [Cook Islands](./cook-islands.md) | 🟢 100 | 61 | <sub>cacamelio/fatality-source-fixed · ★ 23</sub> |
 | 19 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟢 96 | 56 | <sub>maid-zone/soundcloak · ★ 27</sub> |
-| 20 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟢 100 | 54 | <sub>alfnitacoder/FB-AutoPasswordGen-Bru… · ★ 31</sub> |
+| 20 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟢 100 | 55 | <sub>alfnitacoder/FB-AutoPasswordGen-Bru… · ★ 31</sub> |
 | 21 | 🇵🇼 [Palau](./palau.md) | 🟢 86 | 36 | <sub>tekinged/missing · ★ 8</sub> |
 | 22 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 66 | 33 | <sub>rohwid/auto-nvidia-cuda-driver · ★ 6</sub> |
 | 23 | 🇰🇮 [Kiribati](./kiribati.md) | 🟢 100 | 31 | <sub>PAJO-egg/Line22&#95;gamejam-team-01 · ★ 4</sub> |

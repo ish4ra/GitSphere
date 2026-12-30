@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">66</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -971,7 +971,7 @@
 | 329 | [Muhammad Hamizi Jaminan](https://github.com/hymns) <sub>&#64;hymns</sub> | **63** | 113 | <sub>Johor, Malaysia</sub> |
 | 330 | [Lim Ting Wei](https://github.com/tylerlim) <sub>&#64;tylerlim</sub> | **63** | 45 | <sub>Pulau Penang, Malaysia</sub> |
 | 331 | [Shahadan Bin Saad](https://github.com/addff) <sub>&#64;addff</sub> | **63** | 34 | <sub>Jasin, Malaysia</sub> |
-| 332 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **62** | 147 | <sub>Malaysia</sub> |
+| 332 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **62** | 148 | <sub>Malaysia</sub> |
 | 333 | [Dev Mowlid Haibe](https://github.com/mawlid1431) <sub>&#64;mawlid1431</sub> | **62** | 136 | <sub>malaysia</sub> |
 | 334 | [fyezool](https://github.com/fyezool) <sub>&#64;fyezool</sub> | **62** | 109 | <sub>Malaysia</sub> |
 | 335 | [Dafne Kiyui](https://github.com/kiyui) <sub>&#64;kiyui</sub> | **62** | 108 | <sub>Sarawak, Malaysia</sub> |

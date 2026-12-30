@@ -928,8 +928,8 @@
 | 286 | [Sully Mancia](https://github.com/sullymancia) <sub>&#64;sullymancia</sub> | **9** | 0 | <sub>Honduras</sub> |
 | 287 | [Oscar Sánchez](https://github.com/Oscarluiis) <sub>&#64;Oscarluiis</sub> | **8** | 79 | <sub>Honduras</sub> |
 | 288 | [Cristian Turcios](https://github.com/CristianTurcios) <sub>&#64;CristianTurcios</sub> | **8** | 68 | <sub>Tegucigalpa, Honduras</sub> |
-| 289 | [Renan Alberto Zelaya](https://github.com/renanz) <sub>&#64;renanz</sub> | **8** | 68 | <sub>Honduras</sub> |
-| 290 | [Hector Aguilar Herdocia](https://github.com/Haguilar91) <sub>&#64;Haguilar91</sub> | **8** | 66 | <sub>San Pedro Sula, Honduras</sub> |
+| 289 | [Hector Aguilar Herdocia](https://github.com/Haguilar91) <sub>&#64;Haguilar91</sub> | **8** | 68 | <sub>San Pedro Sula, Honduras</sub> |
+| 290 | [Renan Alberto Zelaya](https://github.com/renanz) <sub>&#64;renanz</sub> | **8** | 68 | <sub>Honduras</sub> |
 | 291 | [Estiven J. Mejia](https://github.com/estvn) <sub>&#64;estvn</sub> | **8** | 62 | <sub>Tegucigalpa, Honduras</sub> |
 | 292 | [Christopher Ortiz](https://github.com/crist-12) <sub>&#64;crist-12</sub> | **8** | 60 | <sub>Honduras</sub> |
 | 293 | [Mario Galindo Mejia](https://github.com/mario-galindo) <sub>&#64;mario-galindo</sub> | **8** | 56 | <sub>Honduras</sub> |

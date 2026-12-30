@@ -1009,9 +1009,9 @@
 | 173 | [3aemon](https://github.com/TheerasakPing) <sub>&#64;TheerasakPing</sub> | **902** | 534 | 291 | 3 | 45 |
 | 174 | [Keng Susumpow](https://github.com/kengggg) <sub>&#64;kengggg</sub> | **895** | 687 | 133 | 3 | 27 |
 | 175 | [KanonKC](https://github.com/KanonKC) <sub>&#64;KanonKC</sub> | **894** | 724 | 155 | 0 | 0 |
-| 176 | [Apinan Woratrakun](https://github.com/iamapinan) <sub>&#64;iamapinan</sub> | **893** | 863 | 15 | 0 | 0 |
-| 177 | [Utharn Buranasaksee](https://github.com/utarn) <sub>&#64;utarn</sub> | **892** | 592 | 48 | 0 | 213 |
-| 178 | [Kowit C.](https://github.com/kowito) <sub>&#64;kowito</sub> | **890** | 859 | 20 | 0 | 0 |
+| 176 | [Utharn Buranasaksee](https://github.com/utarn) <sub>&#64;utarn</sub> | **892** | 592 | 48 | 0 | 213 |
+| 177 | [Kowit C.](https://github.com/kowito) <sub>&#64;kowito</sub> | **890** | 859 | 20 | 0 | 0 |
+| 178 | [Apinan Woratrakun](https://github.com/iamapinan) <sub>&#64;iamapinan</sub> | **888** | 857 | 15 | 0 | 1 |
 | 179 | [Anatolii Kosorukov](https://github.com/rustkas) <sub>&#64;rustkas</sub> | **887** | 848 | 5 | 0 | 2 |
 | 180 | [&#39;ELL](https://github.com/ellipszist) <sub>&#64;ellipszist</sub> | **887** | 547 | 0 | 0 | 287 |
 | 181 | [Yacine Petitprez](https://github.com/anykeyh) <sub>&#64;anykeyh</sub> | **883** | 797 | 43 | 33 | 5 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,383 of 2,486 discovered developers (1,103 awaiting measurement).
+- **Measured:** 1,383 of 2,496 discovered developers (1,113 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

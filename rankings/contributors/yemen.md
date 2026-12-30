@@ -468,11 +468,11 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/ws-rush"><img src="https://avatars.githubusercontent.com/u/37883750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ws-rush"><b>Rasheed</b></a><br><sub>&#64;ws-rush · 22 followers</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">360</td>
-<td align="right">57</td>
+<td align="right"><b>517</b></td>
+<td align="right">363</td>
+<td align="right">54</td>
 <td align="right">0</td>
-<td align="right">74</td>
+<td align="right">75</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1912,7 +1912,7 @@
 | 6 | [Mohammed Hashim Bin Yahya](https://github.com/Mohammed-Hashim18) <sub>&#64;Mohammed-Hashim18</sub> | **93** | #83 |
 | 7 | [Hisham Bin Ateya](https://github.com/hishamco) <sub>&#64;hishamco</sub> | **79** | #19 |
 | 8 | [AL-zabidi](https://github.com/user-hasan) <sub>&#64;user-hasan</sub> | **78** | #154 |
-| 9 | [Rasheed](https://github.com/ws-rush) <sub>&#64;ws-rush</sub> | **74** | #50 |
+| 9 | [Rasheed](https://github.com/ws-rush) <sub>&#64;ws-rush</sub> | **75** | #50 |
 | 10 | [Eng Mubarak Saeed](https://github.com/mubarak-saeed) <sub>&#64;mubarak-saeed</sub> | **47** | #41 |
 
 </details>

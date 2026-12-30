@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/ElaMoscicka"><img src="https://avatars.githubusercontent.com/u/12166779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElaMoscicka"><b>ElaMoscicka</b></a><br><sub>&#64;ElaMoscicka</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">16</td>
 <td><sub>Prague</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/nijel"><img src="https://avatars.githubusercontent.com/u/212189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nijel"><b>Michal Čihař</b></a><br><sub>&#64;nijel</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">118</td>
 <td><sub>Czechia</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/Youssef1313"><img src="https://avatars.githubusercontent.com/u/31348972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Youssef1313"><b>Youssef Fahmy</b></a><br><sub>&#64;Youssef1313</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">450</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/czechboy0"><img src="https://avatars.githubusercontent.com/u/2182121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/czechboy0"><b>Honza Dvorsky</b></a><br><sub>&#64;czechboy0</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">70</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -806,7 +806,7 @@
 | 172 | [Juraj Michálek](https://github.com/georgik) <sub>&#64;georgik</sub> | **184** | 244 | <sub>Czech republic, Brno</sub> |
 | 173 | [Michal Altair Valášek](https://github.com/ridercz) <sub>&#64;ridercz</sub> | **184** | 85 | <sub>Prague</sub> |
 | 174 | [Yauhen Babakhin](https://github.com/ybabakhin) <sub>&#64;ybabakhin</sub> | **184** | 11 | <sub>Prague, Czech Republic</sub> |
-| 175 | [Daniel Alder (formerly Hnyk)](https://github.com/hnykda) <sub>&#64;hnykda</sub> | **182** | 81 | <sub>Czech Republic</sub> |
+| 175 | [Daniel Alder (formerly Hnyk)](https://github.com/hnykda) <sub>&#64;hnykda</sub> | **183** | 81 | <sub>Czech Republic</sub> |
 | 176 | [Petr Gotthard](https://github.com/gotthardp) <sub>&#64;gotthardp</sub> | **181** | 53 | <sub>Brno, Czech Republic</sub> |
 | 177 | [Jaromir Hamala](https://github.com/jerrinot) <sub>&#64;jerrinot</sub> | **180** | 237 | <sub>Brno, Czechia</sub> |
 | 178 | [sepezho](https://github.com/sepezho) <sub>&#64;sepezho</sub> | **180** | 76 | <sub>Czech Republic</sub> |

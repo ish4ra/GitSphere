@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eonist"><b>André J</b></a><br><sub>&#64;eonist</sub></td>
 <td align="right"><b>500</b></td>
-<td align="right">108</td>
+<td align="right">111</td>
 <td><sub>Norway, Oslo</sub></td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/ninnivictoria"><img src="https://avatars.githubusercontent.com/u/25737281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ninnivictoria"><b>Ninni Victoria Bergquist</b></a><br><sub>&#64;ninnivictoria</sub></td>
-<td align="right"><b>479</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">64</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -1449,7 +1449,7 @@
 | 791 | [Kåre Halvorsen](https://github.com/Zenta) <sub>&#64;Zenta</sub> | **56** | 6 | <sub>Norway, Stavanger</sub> |
 | 792 | [Erik Nymo Bohne](https://github.com/erikbohne) <sub>&#64;erikbohne</sub> | **56** | 0 | <sub>Trondheim</sub> |
 | 793 | [Joar Heimonen](https://github.com/Slenderman00) <sub>&#64;Slenderman00</sub> | **56** | 0 | <sub>Oslo</sub> |
-| 794 | [Bjørn Reppen](https://github.com/bjornreppen) <sub>&#64;bjornreppen</sub> | **55** | 134 | <sub>Trondheim, Norway</sub> |
+| 794 | [Bjørn Reppen](https://github.com/bjornreppen) <sub>&#64;bjornreppen</sub> | **55** | 135 | <sub>Trondheim, Norway</sub> |
 | 795 | [Prakhar Srivastav](https://github.com/PrakharSrivastav) <sub>&#64;PrakharSrivastav</sub> | **55** | 122 | <sub>Oslo, Norway</sub> |
 | 796 | [Eivind Norling](https://github.com/EwyBoy) <sub>&#64;EwyBoy</sub> | **55** | 121 | <sub>Norway</sub> |
 | 797 | [Kent Daleng](https://github.com/chinatsu) <sub>&#64;chinatsu</sub> | **55** | 98 | <sub>Oslo, Norway</sub> |

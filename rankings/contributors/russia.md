@@ -939,8 +939,8 @@
 | 103 | [maruki00](https://github.com/maruki00) <sub>&#64;maruki00</sub> | **1,260** | 1,253 | 5 | 0 | 0 |
 | 104 | [Wladimir Donskoj](https://github.com/j0schihatake) <sub>&#64;j0schihatake</sub> | **1,254** | 1,227 | 8 | 0 | 0 |
 | 105 | [Leskin Maksim](https://github.com/Quper24) <sub>&#64;Quper24</sub> | **1,224** | 1,214 | 4 | 0 | 0 |
-| 106 | [Sergey Kluchkovsky](https://github.com/kaineer) <sub>&#64;kaineer</sub> | **1,224** | 1,183 | 21 | 0 | 1 |
-| 107 | [IgorTimofeev](https://github.com/IgorTimofeev) <sub>&#64;IgorTimofeev</sub> | **1,223** | 1,194 | 7 | 0 | 0 |
+| 106 | [IgorTimofeev](https://github.com/IgorTimofeev) <sub>&#64;IgorTimofeev</sub> | **1,223** | 1,194 | 7 | 0 | 0 |
+| 107 | [Sergey Kluchkovsky](https://github.com/kaineer) <sub>&#64;kaineer</sub> | **1,218** | 1,177 | 21 | 0 | 1 |
 | 108 | [iakov](https://github.com/iakov) <sub>&#64;iakov</sub> | **1,196** | 560 | 424 | 174 | 21 |
 | 109 | [Danya Generalov](https://github.com/danya02) <sub>&#64;danya02</sub> | **1,195** | 1,155 | 8 | 1 | 11 |
 | 110 | [RD AAOW Free development lab](https://github.com/adslbarxatov) <sub>&#64;adslbarxatov</sub> | **1,165** | 1,152 | 0 | 0 | 4 |
@@ -995,12 +995,12 @@
 | 159 | [Kostya Churakov](https://github.com/vertoker) <sub>&#64;vertoker</sub> | **850** | 829 | 3 | 0 | 2 |
 | 160 | [Renat Suleymanov](https://github.com/Al-Muhandis) <sub>&#64;Al-Muhandis</sub> | **847** | 795 | 44 | 1 | 0 |
 | 161 | [Dmitry Smagin](https://github.com/dmitrysmagin) <sub>&#64;dmitrysmagin</sub> | **846** | 810 | 24 | 0 | 0 |
-| 162 | [Никита Арипов](https://github.com/Oxotka) <sub>&#64;Oxotka</sub> | **836** | 740 | 54 | 1 | 35 |
-| 163 | [Andrey Zharkikh](https://github.com/Peccopa) <sub>&#64;Peccopa</sub> | **825** | 686 | 42 | 48 | 29 |
-| 164 | [Dhananjay Senday](https://github.com/Dhananjay-JSR) <sub>&#64;Dhananjay-JSR</sub> | **815** | 713 | 75 | 0 | 1 |
-| 165 | [Oleg Jakunin](https://github.com/JakuninOleg) <sub>&#64;JakuninOleg</sub> | **805** | 668 | 115 | 0 | 0 |
-| 166 | [Ruslan R. Laishev](https://github.com/SysMan-One) <sub>&#64;SysMan-One</sub> | **792** | 758 | 3 | 0 | 4 |
-| 167 | [Andrew Perminov](https://github.com/dronperminov) <sub>&#64;dronperminov</sub> | **790** | 770 | 11 | 4 | 0 |
+| 162 | [Andrew Perminov](https://github.com/dronperminov) <sub>&#64;dronperminov</sub> | **839** | 817 | 12 | 3 | 0 |
+| 163 | [Никита Арипов](https://github.com/Oxotka) <sub>&#64;Oxotka</sub> | **836** | 740 | 54 | 1 | 35 |
+| 164 | [Andrey Zharkikh](https://github.com/Peccopa) <sub>&#64;Peccopa</sub> | **825** | 686 | 42 | 48 | 29 |
+| 165 | [Dhananjay Senday](https://github.com/Dhananjay-JSR) <sub>&#64;Dhananjay-JSR</sub> | **815** | 713 | 75 | 0 | 1 |
+| 166 | [Oleg Jakunin](https://github.com/JakuninOleg) <sub>&#64;JakuninOleg</sub> | **805** | 668 | 115 | 0 | 0 |
+| 167 | [Ruslan R. Laishev](https://github.com/SysMan-One) <sub>&#64;SysMan-One</sub> | **792** | 758 | 3 | 0 | 4 |
 | 168 | [Иван Плесских](https://github.com/Amareis) <sub>&#64;Amareis</sub> | **785** | 737 | 27 | 3 | 1 |
 | 169 | [Vladislav Khr](https://github.com/xTCry) <sub>&#64;xTCry</sub> | **779** | 755 | 12 | 0 | 1 |
 | 170 | [Dmitry](https://github.com/autowp) <sub>&#64;autowp</sub> | **778** | 764 | 1 | 0 | 11 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,356 of 2,499 discovered developers (1,143 awaiting measurement).
+- **Measured:** 1,356 of 2,500 discovered developers (1,144 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 200 in round 1.

@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/enthusiastdev121"><img src="https://avatars.githubusercontent.com/u/122592934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enthusiastdev121"><b>Paco✨</b></a><br><sub>&#64;enthusiastdev121</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>466</b></td>
 <td align="right">129</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>

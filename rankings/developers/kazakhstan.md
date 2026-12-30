@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/andreikhromushin"><img src="https://avatars.githubusercontent.com/u/101836717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreikhromushin"><b>Andrei Khromushin</b></a><br><sub>&#64;andreikhromushin</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">4</td>
 <td><sub>Kazakhstan, Astana</sub></td>
 </tr>
@@ -762,10 +762,10 @@
 | 128 | [Alibek Manabayev](https://github.com/minmaxmean) <sub>&#64;minmaxmean</sub> | **63** | 96 | <sub>Almaty, Kazakhstan</sub> |
 | 129 | [Mikhail Menshikov](https://github.com/ixth) <sub>&#64;ixth</sub> | **63** | 45 | <sub>Almaty, Kazakhstan</sub> |
 | 130 | [Alua Kinzhebayeva](https://github.com/Alua-Kinzhebayeva) <sub>&#64;Alua-Kinzhebayeva</sub> | **62** | 0 | <sub>Almaty</sub> |
-| 131 | [Adilyam Tilegenova](https://github.com/Adilyam) <sub>&#64;Adilyam</sub> | **61** | 12 | <sub>Astana/Kazakhstan</sub> |
-| 132 | [Amanbek Faizolla](https://github.com/Rahugg) <sub>&#64;Rahugg</sub> | **61** | 0 | <sub>Almaty</sub> |
-| 133 | [Nano](https://github.com/nanoqsh) <sub>&#64;nanoqsh</sub> | **60** | 82 | <sub>Kazakhstan</sub> |
-| 134 | [Dmitrii Kuvaiskii](https://github.com/dimakuv) <sub>&#64;dimakuv</sub> | **60** | 15 | <sub>Almaty, Kazakhstan</sub> |
+| 131 | [Amanbek Faizolla](https://github.com/Rahugg) <sub>&#64;Rahugg</sub> | **61** | 0 | <sub>Almaty</sub> |
+| 132 | [Nano](https://github.com/nanoqsh) <sub>&#64;nanoqsh</sub> | **60** | 82 | <sub>Kazakhstan</sub> |
+| 133 | [Dmitrii Kuvaiskii](https://github.com/dimakuv) <sub>&#64;dimakuv</sub> | **60** | 15 | <sub>Almaty, Kazakhstan</sub> |
+| 134 | [Adilyam Tilegenova](https://github.com/Adilyam) <sub>&#64;Adilyam</sub> | **60** | 12 | <sub>Astana/Kazakhstan</sub> |
 | 135 | [Olzhas ADIYATOV](https://github.com/olzhas) <sub>&#64;olzhas</sub> | **59** | 115 | <sub>Astana, Kazakhstan</sub> |
 | 136 | [Adil Zhapar](https://github.com/adilzhapar) <sub>&#64;adilzhapar</sub> | **59** | 59 | <sub>Almaty, Kazakhstan</sub> |
 | 137 | [Kory](https://github.com/Koryandr) <sub>&#64;Koryandr</sub> | **59** | 8 | <sub>Kazakhstan</sub> |

@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02 · 482 followers</sub></td>
+<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02 · 481 followers</sub></td>
 <td align="right"><b>7,836</b></td>
 <td align="right">7,813</td>
 <td align="right">0</td>
@@ -224,21 +224,21 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/teemingc"><img src="https://avatars.githubusercontent.com/u/54401897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teemingc"><b>Tee Ming</b></a><br><sub>&#64;teemingc · 62 followers</sub></td>
+<td align="right"><b>3,671</b></td>
+<td align="right">1,562</td>
+<td align="right">838</td>
+<td align="right">999</td>
+<td align="right">202</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/tan-yong-sheng"><img src="https://avatars.githubusercontent.com/u/64836390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tan-yong-sheng"><b>Tan Yong Sheng</b></a><br><sub>&#64;tan-yong-sheng · 23 followers</sub></td>
 <td align="right"><b>3,436</b></td>
 <td align="right">2,316</td>
 <td align="right">637</td>
 <td align="right">9</td>
 <td align="right">433</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/teemingc"><img src="https://avatars.githubusercontent.com/u/54401897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teemingc"><b>Tee Ming</b></a><br><sub>&#64;teemingc · 62 followers</sub></td>
-<td align="right"><b>3,417</b></td>
-<td align="right">1,476</td>
-<td align="right">755</td>
-<td align="right">943</td>
-<td align="right">174</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1871,8 +1871,8 @@
 | 🥇 | [Mohd Elfie Nieshaem Juferi](https://github.com/menj) <sub>&#64;menj</sub> | **1,446** | #26 |
 | 🥈 | [c2pig](https://github.com/c2pig) <sub>&#64;c2pig</sub> | **892** | #49 |
 | 🥉 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **866** | #43 |
-| 4 | [wms2537](https://github.com/wms2537) <sub>&#64;wms2537</sub> | **775** | #21 |
-| 5 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **755** | #24 |
+| 4 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **838** | #23 |
+| 5 | [wms2537](https://github.com/wms2537) <sub>&#64;wms2537</sub> | **775** | #21 |
 | 6 | [Ang Chin Han](https://github.com/angch) <sub>&#64;angch</sub> | **744** | #74 |
 | 7 | [Harisfazillah Jamel](https://github.com/linuxmalaysia) <sub>&#64;linuxmalaysia</sub> | **699** | #15 |
 | 8 | [Season Saw](https://github.com/season179) <sub>&#64;season179</sub> | **680** | #16 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Siak Hooi](https://github.com/siakhooi) <sub>&#64;siakhooi</sub> | **1,772** | #20 |
-| 🥈 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **943** | #24 |
+| 🥈 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **999** | #23 |
 | 🥉 | [kosiew](https://github.com/kosiew) <sub>&#64;kosiew</sub> | **691** | #61 |
 | 4 | [Bjorn Lu](https://github.com/bluwy) <sub>&#64;bluwy</sub> | **580** | #60 |
 | 5 | [Shahmir Varqha](https://github.com/Light2Dark) <sub>&#64;Light2Dark</sub> | **528** | #43 |
@@ -1906,13 +1906,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [wms2537](https://github.com/wms2537) <sub>&#64;wms2537</sub> | **607** | #21 |
 | 🥈 | [Season Saw](https://github.com/season179) <sub>&#64;season179</sub> | **542** | #16 |
-| 🥉 | [Tan Yong Sheng](https://github.com/tan-yong-sheng) <sub>&#64;tan-yong-sheng</sub> | **433** | #23 |
+| 🥉 | [Tan Yong Sheng](https://github.com/tan-yong-sheng) <sub>&#64;tan-yong-sheng</sub> | **433** | #24 |
 | 4 | [Jens Tirsvad Nielsen](https://github.com/Tirsvad) <sub>&#64;Tirsvad</sub> | **402** | #8 |
 | 5 | [WJH](https://github.com/wongjiahau) <sub>&#64;wongjiahau</sub> | **308** | #27 |
 | 6 | [Azahari Zaman](https://github.com/azaharizaman) <sub>&#64;azaharizaman</sub> | **266** | #9 |
 | 7 | [Khairi Adnan](https://github.com/mkhairi) <sub>&#64;mkhairi</sub> | **232** | #69 |
-| 8 | [Ariff Azman](https://github.com/opariffazman) <sub>&#64;opariffazman</sub> | **188** | #28 |
-| 9 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **174** | #24 |
+| 8 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **202** | #23 |
+| 9 | [Ariff Azman](https://github.com/opariffazman) <sub>&#64;opariffazman</sub> | **188** | #28 |
 | 10 | [Fares Hasan](https://github.com/farisology) <sub>&#64;farisology</sub> | **169** | #296 |
 
 </details>

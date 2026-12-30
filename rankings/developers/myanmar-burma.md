@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/datalandtechnology"><img src="https://avatars.githubusercontent.com/u/59293572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datalandtechnology"><b>Data Land Technology</b></a><br><sub>&#64;datalandtechnology</sub></td>
 <td align="right"><b>406</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Mandalay</sub></td>
 </tr>
 <tr>
@@ -940,7 +940,7 @@
 | 298 | [Zin Ko Ko](https://github.com/zinkoko-dev) <sub>&#64;zinkoko-dev</sub> | **24** | 13 | <sub>Yangon</sub> |
 | 299 | [Kyaw Nyein ( KN Metal Fabrication )](https://github.com/kyawnyein8-sudo) <sub>&#64;kyawnyein8-sudo</sub> | **24** | 12 | <sub>Yangon, Myanmar</sub> |
 | 300 | [rgn4652638rgn9536903rgn5075169](https://github.com/rgn9536903tun) <sub>&#64;rgn9536903tun</sub> | **24** | 0 | <sub>myanmar</sub> |
-| 301 | [Thet Htoo San](https://github.com/taikkyithar) <sub>&#64;taikkyithar</sub> | **23** | 91 | <sub>Myanmar</sub> |
+| 301 | [Thet Htoo San](https://github.com/taikkyithar) <sub>&#64;taikkyithar</sub> | **23** | 94 | <sub>Myanmar</sub> |
 | 302 | [Pyae Sone Khant](https://github.com/zeroboycoder) <sub>&#64;zeroboycoder</sub> | **23** | 79 | <sub>Myanmar</sub> |
 | 303 | [Sai Yan Naing ( Leon )](https://github.com/SaiYanNaing23) <sub>&#64;SaiYanNaing23</sub> | **23** | 65 | <sub>Yangon/Myanmar</sub> |
 | 304 | [Swan Yee Tun](https://github.com/developedBySwan) <sub>&#64;developedBySwan</sub> | **23** | 56 | <sub>Yangon, Myanmar</sub> |

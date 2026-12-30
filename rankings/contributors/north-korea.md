@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/PookiePepelsss"><img src="https://avatars.githubusercontent.com/u/125786325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PookiePepelsss"><b>Pookie</b></a><br><sub>&#64;PookiePepelsss · 7 followers</sub></td>
+<td><a href="https://github.com/PookiePepelsss"><img src="https://avatars.githubusercontent.com/u/125786325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PookiePepelsss"><b>Pookie</b></a><br><sub>&#64;PookiePepelsss · 8 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">381</td>
 <td align="right">1</td>

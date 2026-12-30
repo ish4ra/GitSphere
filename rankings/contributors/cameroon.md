@@ -1023,8 +1023,8 @@
 | 187 | [Grai Ngong Douore Rudulf](https://github.com/grairudolf) <sub>&#64;grairudolf</sub> | **405** | 351 | 30 | 0 | 0 |
 | 188 | [Beleke Ian](https://github.com/Roamer15) <sub>&#64;Roamer15</sub> | **404** | 322 | 66 | 0 | 1 |
 | 189 | [Ankain lesly](https://github.com/ankain-lesly) <sub>&#64;ankain-lesly</sub> | **400** | 343 | 39 | 0 | 0 |
-| 190 | [Njila Boris](https://github.com/NjilaBoris) <sub>&#64;NjilaBoris</sub> | **397** | 316 | 42 | 0 | 0 |
-| 191 | [ᶜᴿᴬᶻᵞ𝙺𝙴𝚁𝙼 𝚃𝙴𝙲𝙷✖‿✖•](https://github.com/kermtech6) <sub>&#64;kermtech6</sub> | **394** | 374 | 0 | 0 | 0 |
+| 190 | [ᶜᴿᴬᶻᵞ𝙺𝙴𝚁𝙼 𝚃𝙴𝙲𝙷✖‿✖•](https://github.com/kermtech6) <sub>&#64;kermtech6</sub> | **394** | 374 | 0 | 0 | 0 |
+| 191 | [Njila Boris](https://github.com/NjilaBoris) <sub>&#64;NjilaBoris</sub> | **391** | 312 | 41 | 0 | 0 |
 | 192 | [Ndang Essi Pierre Junior](https://github.com/EssiJunior) <sub>&#64;EssiJunior</sub> | **387** | 376 | 7 | 0 | 0 |
 | 193 | [Tchankoumi Usher](https://github.com/USHER-PB) <sub>&#64;USHER-PB</sub> | **387** | 339 | 21 | 14 | 3 |
 | 194 | [Emmanuel Zenderock](https://github.com/zenderock) <sub>&#64;zenderock</sub> | **375** | 302 | 54 | 0 | 0 |

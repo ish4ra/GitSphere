@@ -528,31 +528,31 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/MazinSalih"><img src="https://avatars.githubusercontent.com/u/94775839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MazinSalih"><b>Mazin Salih</b></a><br><sub>&#64;MazinSalih</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">33</td>
-<td><sub>Sudan, Earth</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/pato-code"><img src="https://avatars.githubusercontent.com/u/29265675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pato-code"><b>Albraa Hesham</b></a><br><sub>&#64;pato-code</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">23</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/YahyaAtta"><img src="https://avatars.githubusercontent.com/u/109026844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YahyaAtta"><b>YAHYA ATTA</b></a><br><sub>&#64;YahyaAtta</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">20</td>
 <td><sub>Sudan Khartoum</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/gatchang-stephen"><img src="https://avatars.githubusercontent.com/u/64915155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatchang-stephen"><b>Gatchang Stephen</b></a><br><sub>&#64;gatchang-stephen</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
 <td><sub>Khartoum, Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/MazinSalih"><img src="https://avatars.githubusercontent.com/u/94775839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MazinSalih"><b>Mazin Salih</b></a><br><sub>&#64;MazinSalih</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">33</td>
+<td><sub>Sudan, Earth</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

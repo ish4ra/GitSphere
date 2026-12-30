@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/richie1988"><img src="https://avatars.githubusercontent.com/u/97953658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richie1988"><b>RICHARD-SIKAONGA</b></a><br><sub>&#64;richie1988</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">73</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/Tobinchilongo"><img src="https://avatars.githubusercontent.com/u/88584398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tobinchilongo"><b>Tobin</b></a><br><sub>&#64;Tobinchilongo</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">60</td>
 <td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/richie1988"><img src="https://avatars.githubusercontent.com/u/97953658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richie1988"><b>RICHARD-SIKAONGA</b></a><br><sub>&#64;richie1988</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">73</td>
-<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

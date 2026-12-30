@@ -654,38 +654,38 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/LuisaMora"><img src="https://avatars.githubusercontent.com/u/79343096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisaMora"><b>Luisa Mora</b></a><br><sub>&#64;LuisaMora</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">25</td>
-<td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/yamir84"><img src="https://avatars.githubusercontent.com/u/47259596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamir84"><b>IOTHOST</b></a><br><sub>&#64;yamir84</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">19</td>
 <td><sub>La Paz/Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Dup1n"><img src="https://avatars.githubusercontent.com/u/34430120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dup1n"><b>Mauricio Elian Delgadillo Garcia</b></a><br><sub>&#64;Dup1n</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">14</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/tecnocrata"><img src="https://avatars.githubusercontent.com/u/709446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tecnocrata"><b>Enrique Ortuño</b></a><br><sub>&#64;tecnocrata</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">94</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/oliverSCZ"><img src="https://avatars.githubusercontent.com/u/87836464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliverSCZ"><b>J. Oliver Coimbra</b></a><br><sub>&#64;oliverSCZ</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">65</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/LuisaMora"><img src="https://avatars.githubusercontent.com/u/79343096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisaMora"><b>Luisa Mora</b></a><br><sub>&#64;LuisaMora</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">25</td>
+<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>

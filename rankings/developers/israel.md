@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/barakplasma"><img src="https://avatars.githubusercontent.com/u/62937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barakplasma"><b>Michael Salaverry</b></a><br><sub>&#64;barakplasma</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">272</td>
+<td align="right"><b>399</b></td>
+<td align="right">273</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>

@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DrAbdulmalek"><img src="https://avatars.githubusercontent.com/u/101952860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrAbdulmalek"><b>Dr Abdulmalek Al-Husseini</b></a><br><sub>&#64;DrAbdulmalek · 13 followers</sub></td>
-<td align="right"><b>2,407</b></td>
-<td align="right">1,803</td>
-<td align="right">489</td>
-<td align="right">9</td>
-<td align="right">63</td>
+<td align="right"><b>2,445</b></td>
+<td align="right">1,800</td>
+<td align="right">530</td>
+<td align="right">12</td>
+<td align="right">68</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **489** | #4 |
+| 🥇 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **530** | #4 |
 | 🥈 | [Abdo](https://github.com/abdnh) <sub>&#64;abdnh</sub> | **330** | #5 |
 | 🥉 | [Ahmed Al-Hatem](https://github.com/ahmed-al-hatem) <sub>&#64;ahmed-al-hatem</sub> | **317** | #10 |
 | 4 | [Adnan Ahmad Al Barakat](https://github.com/adnan118) <sub>&#64;adnan118</sub> | **254** | #6 |
@@ -1893,9 +1893,9 @@
 | 5 | [Ola Morad](https://github.com/OlaMorad) <sub>&#64;OlaMorad</sub> | **26** | #214 |
 | 6 | [Majd Alkatan](https://github.com/MajdAlkatan) <sub>&#64;MajdAlkatan</sub> | **20** | #348 |
 | 7 | [Heba Abbas](https://github.com/Heba-Abbas) <sub>&#64;Heba-Abbas</sub> | **13** | #366 |
-| 8 | [Ali Asaad](https://github.com/AliAsaad715) <sub>&#64;AliAsaad715</sub> | **12** | #83 |
-| 9 | [Enass Al-Kadree](https://github.com/EnassKadree) <sub>&#64;EnassKadree</sub> | **12** | #379 |
-| 10 | [Yassmin Ibrahim](https://github.com/Yasmine772) <sub>&#64;Yasmine772</sub> | **11** | #115 |
+| 8 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **12** | #4 |
+| 9 | [Ali Asaad](https://github.com/AliAsaad715) <sub>&#64;AliAsaad715</sub> | **12** | #83 |
+| 10 | [Enass Al-Kadree](https://github.com/EnassKadree) <sub>&#64;EnassKadree</sub> | **12** | #379 |
 
 </details>
 
@@ -1912,7 +1912,7 @@
 | 6 | [Ahmad Jumaa Zabadneh](https://github.com/ahmadjz) <sub>&#64;ahmadjz</sub> | **73** | #48 |
 | 7 | [Khadijhe Hassoun](https://github.com/khadijheh) <sub>&#64;khadijheh</sub> | **72** | #94 |
 | 8 | [Sam Ghazaleh](https://github.com/sam-a1a) <sub>&#64;sam-a1a</sub> | **71** | #38 |
-| 9 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **63** | #4 |
+| 9 | [Dr Abdulmalek Al-Husseini](https://github.com/DrAbdulmalek) <sub>&#64;DrAbdulmalek</sub> | **68** | #4 |
 | 10 | [Nidal Bakir](https://github.com/Nidal-Bakir) <sub>&#64;Nidal-Bakir</sub> | **36** | #37 |
 
 </details>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,419 of 1,938 discovered developers (519 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 132 of 136 in round 1.
+- **Location discovery:** term 135 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
