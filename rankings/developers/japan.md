@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,398</b></td>
+<td align="right"><b>41,399</b></td>
 <td align="right">393</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/hassenbrahim"><img src="https://avatars.githubusercontent.com/u/284676581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassenbrahim"><b>Hiroshi</b></a><br><sub>&#64;hassenbrahim</sub></td>
-<td align="right"><b>1,601</b></td>
+<td align="right"><b>1,600</b></td>
 <td align="right">60</td>
 <td><sub>Yokohama, Japan</sub></td>
 </tr>
@@ -791,7 +791,7 @@
 | 157 | [Kia King](https://github.com/kiaking) <sub>&#64;kiaking</sub> | **892** | 26 | <sub>Kanagawa, Japan</sub> |
 | 158 | [Hlaing Tin Htun](https://github.com/HlaingTinHtun) <sub>&#64;HlaingTinHtun</sub> | **890** | 112 | <sub>Osaka</sub> |
 | 159 | [Masahiro Wakame](https://github.com/vvakame) <sub>&#64;vvakame</sub> | **888** | 204 | <sub>Tokyo, Japan</sub> |
-| 160 | [Francisco Presencia](https://github.com/franciscop) <sub>&#64;franciscop</sub> | **883** | 95 | <sub>Tokyo, Japan</sub> |
+| 160 | [Francisco Presencia](https://github.com/franciscop) <sub>&#64;franciscop</sub> | **884** | 95 | <sub>Tokyo, Japan</sub> |
 | 161 | [Tatsuya Fujisaki](https://github.com/tatsuyafujisaki) <sub>&#64;tatsuyafujisaki</sub> | **878** | 54 | <sub>Japan</sub> |
 | 162 | [九条 春(Kujo Haru)](https://github.com/harukujo227) <sub>&#64;harukujo227</sub> | **878** | 33 | <sub>静岡, 日本</sub> |
 | 163 | [Masaaki Goshima](https://github.com/goccy) <sub>&#64;goccy</sub> | **875** | 111 | <sub>Japan</sub> |
@@ -1409,12 +1409,12 @@
 | 751 | [Fumiaki Kinoshita](https://github.com/fumieval) <sub>&#64;fumieval</sub> | **285** | 224 | <sub>Tokyo</sub> |
 | 752 | [Toshiki Teramura](https://github.com/termoshtt) <sub>&#64;termoshtt</sub> | **285** | 160 | <sub>Japan</sub> |
 | 753 | [ktr](https://github.com/ktr0731) <sub>&#64;ktr0731</sub> | **285** | 136 | <sub>Tokyo, Japan</sub> |
-| 754 | [Masashi Sakurai](https://github.com/kiwanami) <sub>&#64;kiwanami</sub> | **285** | 47 | <sub>Fukuoka, Japan</sub> |
-| 755 | [Michael Paquier](https://github.com/michaelpq) <sub>&#64;michaelpq</sub> | **285** | 5 | <sub>Japan</sub> |
-| 756 | [tuian](https://github.com/tuian) <sub>&#64;tuian</sub> | **284** | 1,663 | <sub>tokyo</sub> |
-| 757 | [Shizuo Fujita](https://github.com/Watson1978) <sub>&#64;Watson1978</sub> | **284** | 292 | <sub>Japan</sub> |
-| 758 | [yvt](https://github.com/yvt) <sub>&#64;yvt</sub> | **284** | 115 | <sub>Japan</sub> |
-| 759 | [Tatsuya Kawano](https://github.com/tatsuya6502) <sub>&#64;tatsuya6502</sub> | **284** | 110 | <sub>Japan</sub> |
+| 754 | [Tatsuya Kawano](https://github.com/tatsuya6502) <sub>&#64;tatsuya6502</sub> | **285** | 110 | <sub>Japan</sub> |
+| 755 | [Masashi Sakurai](https://github.com/kiwanami) <sub>&#64;kiwanami</sub> | **285** | 47 | <sub>Fukuoka, Japan</sub> |
+| 756 | [Michael Paquier](https://github.com/michaelpq) <sub>&#64;michaelpq</sub> | **285** | 5 | <sub>Japan</sub> |
+| 757 | [tuian](https://github.com/tuian) <sub>&#64;tuian</sub> | **284** | 1,663 | <sub>tokyo</sub> |
+| 758 | [Shizuo Fujita](https://github.com/Watson1978) <sub>&#64;Watson1978</sub> | **284** | 292 | <sub>Japan</sub> |
+| 759 | [yvt](https://github.com/yvt) <sub>&#64;yvt</sub> | **284** | 115 | <sub>Japan</sub> |
 | 760 | [xor](https://github.com/xororz) <sub>&#64;xororz</sub> | **284** | 15 | <sub>秋葉原</sub> |
 | 761 | [Keisuke Miyako](https://github.com/miyako) <sub>&#64;miyako</sub> | **283** | 1,208 | <sub>Tokyo, Japan</sub> |
 | 762 | [OKURA Masafumi](https://github.com/okuramasafumi) <sub>&#64;okuramasafumi</sub> | **283** | 386 | <sub>Tokyo, Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 229 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 229 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Dilshod Murtazoyev](https://github.com/Murtazoyev) <sub>&#64;Murtazoyev</sub> | **120** | 16 | <sub>Uzbekistan, Bukhara, Tashkent</sub> |
 | 102 | [zilola](https://github.com/Zilola-Nazarova) <sub>&#64;Zilola-Nazarova</sub> | **119** | 102 | <sub>Tashkent, Uzbekistan</sub> |
-| 103 | [UMIDBEK](https://github.com/Matyoqubov2010) <sub>&#64;Matyoqubov2010</sub> | **119** | 83 | <sub>Uzbekistan</sub> |
+| 103 | [UMIDBEK](https://github.com/Matyoqubov2010) <sub>&#64;Matyoqubov2010</sub> | **118** | 83 | <sub>Uzbekistan</sub> |
 | 104 | [Jumabek Alikhan](https://github.com/Jumabek) <sub>&#64;Jumabek</sub> | **118** | 38 | <sub>Namangan, Uzbekistan</sub> |
 | 105 | [asad](https://github.com/Acadbek) <sub>&#64;Acadbek</sub> | **117** | 91 | <sub>Fergana, Uzbekistan</sub> |
 | 106 | [Keylase](https://github.com/keylase) <sub>&#64;keylase</sub> | **117** | 64 | <sub>Tashkent</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,357 attributed developers are tracked; the cutoff is 18 followers.
-- **Location discovery:** term 8 of 147 in round 1.
+- Organizations are excluded. 2,349 attributed developers are tracked; the cutoff is 18 followers.
+- **Location discovery:** term 11 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

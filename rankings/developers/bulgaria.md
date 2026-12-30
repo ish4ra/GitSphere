@@ -809,7 +809,7 @@
 | 175 | [Georgi Terziev](https://github.com/GeorgiTerziev02) <sub>&#64;GeorgiTerziev02</sub> | **117** | 28 | <sub>Sofia, Bulgaria</sub> |
 | 176 | [Kiril Vladimirov](https://github.com/vladimiroff) <sub>&#64;vladimiroff</sub> | **116** | 36 | <sub>Sofia, Bulgaria</sub> |
 | 177 | [Diyan Apostolov](https://github.com/DiyanApostolov) <sub>&#64;DiyanApostolov</sub> | **116** | 33 | <sub>Varna, Bulgaria</sub> |
-| 178 | [Kaloyan Ivanov](https://github.com/kaloyan-dev) <sub>&#64;kaloyan-dev</sub> | **115** | 19 | <sub>Varna, Bulgaria</sub> |
+| 178 | [Kaloyan Ivanov](https://github.com/kaloyan-dev) <sub>&#64;kaloyan-dev</sub> | **114** | 19 | <sub>Varna, Bulgaria</sub> |
 | 179 | [Kliment Petrov](https://github.com/KleoPetroff) <sub>&#64;KleoPetroff</sub> | **113** | 47 | <sub>Sofia, Bulgaria</sub> |
 | 180 | [Мартин Симеонов](https://github.com/martinsimeonov) <sub>&#64;martinsimeonov</sub> | **113** | 4 | <sub>София, България</sub> |
 | 181 | [Itay Grudev](https://github.com/itay-grudev) <sub>&#64;itay-grudev</sub> | **112** | 79 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

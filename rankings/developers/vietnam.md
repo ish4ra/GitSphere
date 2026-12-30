@@ -1045,12 +1045,12 @@
 | 403 | [Dinh Quoc Han](https://github.com/dinhquochan) <sub>&#64;dinhquochan</sub> | **117** | 16 | <sub>Ho Chi Minh City, Viet Nam</sub> |
 | 404 | [Nguyễn Trọng Tấn](https://github.com/TrongTan124) <sub>&#64;TrongTan124</sub> | **116** | 193 | <sub>Hà Nội, Việt Nam</sub> |
 | 405 | [James Au](https://github.com/autruonggiang) <sub>&#64;autruonggiang</sub> | **116** | 53 | <sub>Tien Giang, Viet Nam.</sub> |
-| 406 | [Simon Pham](https://github.com/simonpham) <sub>&#64;simonpham</sub> | **115** | 118 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 406 | [Simon Pham](https://github.com/simonpham) <sub>&#64;simonpham</sub> | **115** | 119 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 407 | [Nguyễn Trần Chung](https://github.com/nguyentranchung) <sub>&#64;nguyentranchung</sub> | **115** | 76 | <sub>Việt Nam</sub> |
 | 408 | [David Tran](https://github.com/davidtran) <sub>&#64;davidtran</sub> | **115** | 56 | <sub>Vietnam</sub> |
 | 409 | [Vietnam Blockchain Developers](https://github.com/Vietnam-Blockchain-Developers) <sub>&#64;Vietnam-Blockchain-Developers</sub> | **115** | 20 | <sub>VietNam</sub> |
-| 410 | [Cuong-Tran](https://github.com/cuong-tran) <sub>&#64;cuong-tran</sub> | **114** | 72 | <sub>Hanoi, Vietnam</sub> |
-| 411 | [trgtanhh04](https://github.com/trgtanhh04) <sub>&#64;trgtanhh04</sub> | **114** | 71 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 410 | [trgtanhh04](https://github.com/trgtanhh04) <sub>&#64;trgtanhh04</sub> | **114** | 73 | <sub>Ho Chi Minh City, Viet Nam</sub> |
+| 411 | [Cuong-Tran](https://github.com/cuong-tran) <sub>&#64;cuong-tran</sub> | **114** | 72 | <sub>Hanoi, Vietnam</sub> |
 | 412 | [Triet Pham](https://github.com/trietphm) <sub>&#64;trietphm</sub> | **114** | 62 | <sub>HCMC, Vietnam</sub> |
 | 413 | [Ngô Thanh Tùng](https://github.com/ngothanhtung) <sub>&#64;ngothanhtung</sub> | **113** | 240 | <sub>Danang, Vietnam</sub> |
 | 414 | [Duc](https://github.com/vanducng) <sub>&#64;vanducng</sub> | **113** | 98 | <sub>Ho Chi Minh, Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1222,16 +1222,16 @@
 | 378 | [Norval Bullock](https://github.com/norvbul) <sub>&#64;norvbul</sub> | **8** | 5 | 0 | 0 | 0 |
 | 379 | [Jermaine McFarlane](https://github.com/jermainemcfarlane) <sub>&#64;jermainemcfarlane</sub> | **8** | 4 | 0 | 0 | 0 |
 | 380 | [RACKELL COKE](https://github.com/nitinnajkani777-prog) <sub>&#64;nitinnajkani777-prog</sub> | **8** | 4 | 0 | 0 | 0 |
-| 381 | [alistan-dev](https://github.com/byronalistan1-a11y) <sub>&#64;byronalistan1-a11y</sub> | **8** | 3 | 0 | 0 | 0 |
-| 382 | [XfinityTools](https://github.com/XfinityTools) <sub>&#64;XfinityTools</sub> | **7** | 7 | 0 | 0 | 0 |
-| 383 | [Oswald A Smith](https://github.com/oswaldasmith) <sub>&#64;oswaldasmith</sub> | **7** | 6 | 0 | 0 | 0 |
-| 384 | [Charleson Gilbert](https://github.com/charleson-g) <sub>&#64;charleson-g</sub> | **7** | 6 | 0 | 0 | 0 |
-| 385 | [Mikarlo Francis](https://github.com/Arcanesky21) <sub>&#64;Arcanesky21</sub> | **7** | 5 | 2 | 0 | 0 |
-| 386 | [Jermaine Byfield](https://github.com/wabamonsta) <sub>&#64;wabamonsta</sub> | **7** | 4 | 2 | 0 | 1 |
-| 387 | [Aaron Samuels](https://github.com/asamuels2102043) <sub>&#64;asamuels2102043</sub> | **7** | 4 | 0 | 0 | 0 |
-| 388 | [Kiima Kelson](https://github.com/kiimakelson) <sub>&#64;kiimakelson</sub> | **7** | 4 | 0 | 0 | 0 |
-| 389 | [Christopher Edmonds](https://github.com/tunecrew) <sub>&#64;tunecrew</sub> | **7** | 3 | 0 | 0 | 3 |
-| 390 | [Marc Gayle](https://github.com/marcamillion) <sub>&#64;marcamillion</sub> | **7** | 2 | 1 | 0 | 2 |
+| 381 | [Marc Gayle](https://github.com/marcamillion) <sub>&#64;marcamillion</sub> | **8** | 3 | 1 | 0 | 2 |
+| 382 | [alistan-dev](https://github.com/byronalistan1-a11y) <sub>&#64;byronalistan1-a11y</sub> | **8** | 3 | 0 | 0 | 0 |
+| 383 | [XfinityTools](https://github.com/XfinityTools) <sub>&#64;XfinityTools</sub> | **7** | 7 | 0 | 0 | 0 |
+| 384 | [Oswald A Smith](https://github.com/oswaldasmith) <sub>&#64;oswaldasmith</sub> | **7** | 6 | 0 | 0 | 0 |
+| 385 | [Charleson Gilbert](https://github.com/charleson-g) <sub>&#64;charleson-g</sub> | **7** | 6 | 0 | 0 | 0 |
+| 386 | [Mikarlo Francis](https://github.com/Arcanesky21) <sub>&#64;Arcanesky21</sub> | **7** | 5 | 2 | 0 | 0 |
+| 387 | [Jermaine Byfield](https://github.com/wabamonsta) <sub>&#64;wabamonsta</sub> | **7** | 4 | 2 | 0 | 1 |
+| 388 | [Aaron Samuels](https://github.com/asamuels2102043) <sub>&#64;asamuels2102043</sub> | **7** | 4 | 0 | 0 | 0 |
+| 389 | [Kiima Kelson](https://github.com/kiimakelson) <sub>&#64;kiimakelson</sub> | **7** | 4 | 0 | 0 | 0 |
+| 390 | [Christopher Edmonds](https://github.com/tunecrew) <sub>&#64;tunecrew</sub> | **7** | 3 | 0 | 0 | 3 |
 | 391 | [Garwin4j](https://github.com/Garwin4j) <sub>&#64;Garwin4j</sub> | **7** | 2 | 0 | 0 | 1 |
 | 392 | [XHEMMINGS](https://github.com/xhemmings) <sub>&#64;xhemmings</sub> | **7** | 2 | 0 | 0 | 0 |
 | 393 | [kristoff howell](https://github.com/krys-anto) <sub>&#64;krys-anto</sub> | **7** | 1 | 0 | 0 | 2 |

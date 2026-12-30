@@ -956,27 +956,27 @@
 | 120 | [Jahir Campos](https://github.com/JahirCDev) <sub>&#64;JahirCDev</sub> | **197** | 153 | 41 | 0 | 0 |
 | 121 | [Jeffrey Cedeno](https://github.com/JeffreyCq) <sub>&#64;JeffreyCq</sub> | **195** | 181 | 1 | 0 | 0 |
 | 122 | [patriciavong](https://github.com/patriciavong) <sub>&#64;patriciavong</sub> | **187** | 183 | 0 | 0 | 0 |
-| 123 | [Joseph Rosas](https://github.com/josephr04) <sub>&#64;josephr04</sub> | **181** | 170 | 0 | 0 | 0 |
-| 124 | [jonathan vergara](https://github.com/jonny0702) <sub>&#64;jonny0702</sub> | **180** | 151 | 21 | 2 | 0 |
-| 125 | [Lior Gefen](https://github.com/arookieds) <sub>&#64;arookieds</sub> | **180** | 141 | 39 | 0 | 0 |
-| 126 | [Adriana F](https://github.com/adrifok) <sub>&#64;adrifok</sub> | **180** | 140 | 27 | 0 | 0 |
-| 127 | [Abdiel Pinzón Carrera](https://github.com/AbdielP) <sub>&#64;AbdielP</sub> | **179** | 176 | 0 | 0 | 0 |
-| 128 | [Pablo Sánchez](https://github.com/pablo2611) <sub>&#64;pablo2611</sub> | **178** | 143 | 24 | 0 | 1 |
-| 129 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **175** | 165 | 10 | 0 | 0 |
-| 130 | [Chainfunded](https://github.com/Mezfinance) <sub>&#64;Mezfinance</sub> | **174** | 162 | 4 | 0 | 0 |
-| 131 | [Luis Viera](https://github.com/levieraf) <sub>&#64;levieraf</sub> | **174** | 159 | 15 | 0 | 0 |
-| 132 | [Victor Flores](https://github.com/victorcode1) <sub>&#64;victorcode1</sub> | **173** | 157 | 7 | 0 | 1 |
-| 133 | [Martin Irigaray](https://github.com/martinib77) <sub>&#64;martinib77</sub> | **172** | 171 | 0 | 0 | 1 |
-| 134 | [Beltazar](https://github.com/Meowty7) <sub>&#64;Meowty7</sub> | **169** | 155 | 6 | 0 | 0 |
+| 123 | [Beltazar](https://github.com/Meowty7) <sub>&#64;Meowty7</sub> | **184** | 170 | 6 | 0 | 0 |
+| 124 | [Joseph Rosas](https://github.com/josephr04) <sub>&#64;josephr04</sub> | **181** | 170 | 0 | 0 | 0 |
+| 125 | [Victor Flores](https://github.com/victorcode1) <sub>&#64;victorcode1</sub> | **180** | 164 | 7 | 0 | 1 |
+| 126 | [jonathan vergara](https://github.com/jonny0702) <sub>&#64;jonny0702</sub> | **180** | 151 | 21 | 2 | 0 |
+| 127 | [Lior Gefen](https://github.com/arookieds) <sub>&#64;arookieds</sub> | **180** | 141 | 39 | 0 | 0 |
+| 128 | [Adriana F](https://github.com/adrifok) <sub>&#64;adrifok</sub> | **180** | 140 | 27 | 0 | 0 |
+| 129 | [Abdiel Pinzón Carrera](https://github.com/AbdielP) <sub>&#64;AbdielP</sub> | **179** | 176 | 0 | 0 | 0 |
+| 130 | [Pablo Sánchez](https://github.com/pablo2611) <sub>&#64;pablo2611</sub> | **178** | 143 | 24 | 0 | 1 |
+| 131 | [Sergio Barria](https://github.com/sergiobarria) <sub>&#64;sergiobarria</sub> | **175** | 165 | 10 | 0 | 0 |
+| 132 | [Chainfunded](https://github.com/Mezfinance) <sub>&#64;Mezfinance</sub> | **174** | 162 | 4 | 0 | 0 |
+| 133 | [Luis Viera](https://github.com/levieraf) <sub>&#64;levieraf</sub> | **174** | 159 | 15 | 0 | 0 |
+| 134 | [Juanra Núñez](https://github.com/juanra) <sub>&#64;juanra</sub> | **168** | 113 | 13 | 1 | 33 |
 | 135 | [Waldo Marais](https://github.com/MantisWare) <sub>&#64;MantisWare</sub> | **166** | 56 | 22 | 0 | 8 |
-| 136 | [Juanra Núñez](https://github.com/juanra) <sub>&#64;juanra</sub> | **163** | 113 | 11 | 1 | 31 |
-| 137 | [Hector J. Degracia](https://github.com/hecjav1992) <sub>&#64;hecjav1992</sub> | **159** | 145 | 0 | 0 | 0 |
-| 138 | [Yohan Gaitan](https://github.com/yohangaitan) <sub>&#64;yohangaitan</sub> | **158** | 156 | 1 | 0 | 0 |
-| 139 | [Pedro Salazar](https://github.com/SalazarPaulo) <sub>&#64;SalazarPaulo</sub> | **156** | 142 | 1 | 0 | 0 |
-| 140 | [Brand to Revenue](https://github.com/marioquirosr) <sub>&#64;marioquirosr</sub> | **155** | 135 | 16 | 0 | 0 |
-| 141 | [Alexandros Philopoulos](https://github.com/aphilop) <sub>&#64;aphilop</sub> | **155** | 49 | 38 | 0 | 68 |
-| 142 | [Giovanny Jované](https://github.com/Gi0Gio) <sub>&#64;Gi0Gio</sub> | **154** | 151 | 1 | 0 | 0 |
-| 143 | [Alvin Gil Saldaña](https://github.com/alvinphp) <sub>&#64;alvinphp</sub> | **151** | 140 | 0 | 0 | 0 |
+| 136 | [Martin Irigaray](https://github.com/martinib77) <sub>&#64;martinib77</sub> | **164** | 163 | 0 | 0 | 1 |
+| 137 | [Giovanny Jované](https://github.com/Gi0Gio) <sub>&#64;Gi0Gio</sub> | **162** | 159 | 1 | 0 | 0 |
+| 138 | [Hector J. Degracia](https://github.com/hecjav1992) <sub>&#64;hecjav1992</sub> | **160** | 145 | 0 | 0 | 0 |
+| 139 | [Yohan Gaitan](https://github.com/yohangaitan) <sub>&#64;yohangaitan</sub> | **158** | 156 | 1 | 0 | 0 |
+| 140 | [Pedro Salazar](https://github.com/SalazarPaulo) <sub>&#64;SalazarPaulo</sub> | **156** | 142 | 1 | 0 | 0 |
+| 141 | [Brand to Revenue](https://github.com/marioquirosr) <sub>&#64;marioquirosr</sub> | **155** | 135 | 16 | 0 | 0 |
+| 142 | [Alexandros Philopoulos](https://github.com/aphilop) <sub>&#64;aphilop</sub> | **155** | 49 | 38 | 0 | 68 |
+| 143 | [Alvin Gil Saldaña](https://github.com/alvindev29) <sub>&#64;alvindev29</sub> | **151** | 138 | 0 | 0 | 2 |
 | 144 | [Miguel Escobar](https://github.com/ptyx507x) <sub>&#64;ptyx507x</sub> | **147** | 144 | 1 | 1 | 0 |
 | 145 | [Ahmed Alonso](https://github.com/ahmedalonsoi) <sub>&#64;ahmedalonsoi</sub> | **145** | 101 | 8 | 6 | 28 |
 | 146 | [Marcos Rodolfo Ramos Lopez](https://github.com/Marcuslopez) <sub>&#64;Marcuslopez</sub> | **143** | 136 | 0 | 0 | 0 |

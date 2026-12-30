@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/haileys"><img src="https://avatars.githubusercontent.com/u/179065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haileys"><b>Hailey Somerville</b></a><br><sub>&#64;haileys</sub></td>
-<td align="right"><b>9,487</b></td>
+<td align="right"><b>9,486</b></td>
 <td align="right">389</td>
 <td><sub>Naarm / Melbourne</sub></td>
 </tr>
@@ -1281,10 +1281,10 @@
 | 631 | [Will Thames](https://github.com/willthames) <sub>&#64;willthames</sub> | **235** | 179 | <sub>Brisbane, QLD, Australia</sub> |
 | 632 | [Callum Alpass](https://github.com/callumalpass) <sub>&#64;callumalpass</sub> | **234** | 59 | <sub>Melbourne, Australia</sub> |
 | 633 | [Jason Morrissey](https://github.com/jasonmorrissey) <sub>&#64;jasonmorrissey</sub> | **234** | 8 | <sub>Australia</sub> |
-| 634 | [Andreas Marek](https://github.com/andimarek) <sub>&#64;andimarek</sub> | **232** | 67 | <sub>Australia</sub> |
-| 635 | [Julio Cesar Ody](https://github.com/juliocesar) <sub>&#64;juliocesar</sub> | **232** | 66 | <sub>South Brazil. Used to live in A…</sub> |
-| 636 | [Daniel Hart &#124; ALifeInArtifyAI](https://github.com/projectedanx) <sub>&#64;projectedanx</sub> | **232** | 49 | <sub>Australia</sub> |
-| 637 | [Sam](https://github.com/SamG-Coder) <sub>&#64;SamG-Coder</sub> | **231** | 189 | <sub>Australia</sub> |
+| 634 | [Sam](https://github.com/SamG-Coder) <sub>&#64;SamG-Coder</sub> | **233** | 189 | <sub>Australia</sub> |
+| 635 | [Andreas Marek](https://github.com/andimarek) <sub>&#64;andimarek</sub> | **232** | 67 | <sub>Australia</sub> |
+| 636 | [Julio Cesar Ody](https://github.com/juliocesar) <sub>&#64;juliocesar</sub> | **232** | 66 | <sub>South Brazil. Used to live in A…</sub> |
+| 637 | [Daniel Hart &#124; ALifeInArtifyAI](https://github.com/projectedanx) <sub>&#64;projectedanx</sub> | **232** | 49 | <sub>Australia</sub> |
 | 638 | [Justin Mclean](https://github.com/justinmclean) <sub>&#64;justinmclean</sub> | **231** | 134 | <sub>Sydney Australia</sub> |
 | 639 | [Luca Modenese](https://github.com/modenaxe) <sub>&#64;modenaxe</sub> | **231** | 129 | <sub>Sydney</sub> |
 | 640 | [Francois Wouts](https://github.com/fwouts) <sub>&#64;fwouts</sub> | **230** | 131 | <sub>Sydney, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

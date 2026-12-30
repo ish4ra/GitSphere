@@ -540,8 +540,8 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/J0su3Code"><img src="https://avatars.githubusercontent.com/u/255941878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/J0su3Code"><b>J0su3Code</b></a><br><sub>&#64;J0su3Code · 4 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">182</td>
+<td align="right"><b>199</b></td>
+<td align="right">183</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -603,7 +603,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/NeoArtemis37"><img src="https://avatars.githubusercontent.com/u/270854248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoArtemis37"><b>Jacob Evariste Tapsoba · Artemis</b></a><br><sub>&#64;NeoArtemis37 · 7 followers</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">129</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -737,15 +737,6 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/hkatoze"><img src="https://avatars.githubusercontent.com/u/141915215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkatoze"><b>Harouna Kinda</b></a><br><sub>&#64;hkatoze · 4 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">133</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/zong57"><img src="https://avatars.githubusercontent.com/u/261260174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zong57"><b>Abdoulk Diodoi</b></a><br><sub>&#64;zong57 · 1 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">122</td>
@@ -754,10 +745,19 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/en-999"><img src="https://avatars.githubusercontent.com/u/170377784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-999"><b>BITIBALY Marc enzo</b></a><br><sub>&#64;en-999 · 2 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">135</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/hkatoze"><img src="https://avatars.githubusercontent.com/u/141915215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkatoze"><b>Harouna Kinda</b></a><br><sub>&#64;hkatoze · 4 followers</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">130</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

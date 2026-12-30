@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 753</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 313</sub> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 753</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 312</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>313</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>312</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–313
+### Ranks 101–312
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–313</b></summary>
+<summary><b>Ranks 251–312</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1148,13 +1148,12 @@
 | 304 | [Roland&#95;V](https://github.com/rvara) <sub>&#64;rvara</sub> | **1** | 0 | 0 | 0 | 0 |
 | 305 | [SaiLee](https://github.com/simonluke621-maker) <sub>&#64;simonluke621-maker</sub> | **1** | 0 | 0 | 0 | 0 |
 | 306 | [Smith KULINA](https://github.com/sksmith990-cyber) <sub>&#64;sksmith990-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [ENDLESSAKI NATURE](https://github.com/snipermalakai-ux) <sub>&#64;snipermalakai-ux</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [Sherolyne Hinamwai Kalabus](https://github.com/sskalabus-tech) <sub>&#64;sskalabus-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 309 | [KAIJU](https://github.com/stevekarapakblvd) <sub>&#64;stevekarapakblvd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 310 | [Vincent Mala](https://github.com/vincentmala) <sub>&#64;vincentmala</sub> | **1** | 0 | 0 | 0 | 0 |
-| 311 | [Von](https://github.com/Walizopa) <sub>&#64;Walizopa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 312 | [Chris](https://github.com/yagichris06-lab) <sub>&#64;yagichris06-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 313 | [ZP Creatives](https://github.com/zechariahpery53-a11y) <sub>&#64;zechariahpery53-a11y</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Sherolyne Hinamwai Kalabus](https://github.com/sskalabus-tech) <sub>&#64;sskalabus-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [KAIJU](https://github.com/stevekarapakblvd) <sub>&#64;stevekarapakblvd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 309 | [Vincent Mala](https://github.com/vincentmala) <sub>&#64;vincentmala</sub> | **1** | 0 | 0 | 0 | 0 |
+| 310 | [Von](https://github.com/Walizopa) <sub>&#64;Walizopa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 311 | [Chris](https://github.com/yagichris06-lab) <sub>&#64;yagichris06-lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 312 | [ZP Creatives](https://github.com/zechariahpery53-a11y) <sub>&#64;zechariahpery53-a11y</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

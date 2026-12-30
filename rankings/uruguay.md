@@ -234,59 +234,59 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/Softpatchtree70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softpatchtree70/gb-studio"><b>Softpatchtree70/gb-studio</b></a><br><sub>Gb Studio is a retro adventure game creator that lets you build Game Boy-style RPGs with a visual scripting interface a…</sub></td>
+<td align="right"><b>477</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/HorusSoftwareUY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton"><b>HorusSoftwareUY/Xamarin.Forms.Skeleton</b></a><br><sub>The new loading approach for cool apps in Xamarin Forms</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">55</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Dhruv-alvarez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhruv-alvarez/tone2-electra-x3"><b>Dhruv-alvarez/tone2-electra-x3</b></a><br><sub>Tone2 Electra X3; hybrid wavetable and FM synth for the Windows desktop; multi-layer oscillators, analog-modelled filte…</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/kofingo6701.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kofingo6701/trulens"><b>kofingo6701/trulens</b></a><br><sub>Trulens is an LLM observability and evaluation library for Python applications. Supports tracing LLM calls, feedback fu…</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/colinsystems8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colinsystems8/exponential-audio-phoenixverb"><b>colinsystems8/exponential-audio-phoenixverb</b></a><br><sub>Exponential Audio Phoenixverb is a reverb plugin for Windows audio production. Includes algorithmic room simulation, in…</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/Tag"><b>titoBouzout/Tag</b></a><br><sub>Collection of packages about HTML/XML tags.</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/CreateThrive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CreateThrive/react-firebase-admin"><b>CreateThrive/react-firebase-admin</b></a><br><sub>React ⚛️ starter kit with Firebase 🔥 and Bulma for setting up an admin dashboard - Highly scalable, PWA, Serverless</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">99</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/simonsanchezart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonsanchezart/textract"><b>simonsanchezart/textract</b></a><br><sub>An application to extract textures from photos.</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/Softpatchtree70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softpatchtree70/gb-studio"><b>Softpatchtree70/gb-studio</b></a><br><sub>Gb Studio is a retro adventure game creator that lets you build Game Boy-style RPGs with a visual scripting interface a…</sub></td>
-<td align="right"><b>396</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -735,10 +735,10 @@
 | TypeScript | 18 | ████████ | 29k | #1 <a href="https://github.com/diegomura/react-pdf">diegomura/react-pdf</a> |
 | Python | 17 | ███████▌ | 13k | #3 <a href="https://github.com/omab/python-social-auth">omab/python-social-auth</a> |
 | JavaScript | 14 | ██████▎ | 5.5k | #14 <a href="https://github.com/hernansartorio/react-nice-dates">hernansartorio/react-nice-dates</a> |
-| Rust | 11 | ████▉ | 4.8k | #21 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
+| Rust | 11 | ████▉ | 4.9k | #21 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
 | Ruby | 4 | █▊ | 2.3k | #9 <a href="https://github.com/ElMassimo/vite_ruby">ElMassimo/vite&#95;ruby</a> |
 | Shell | 4 | █▊ | 2.0k | #11 <a href="https://github.com/pote/gpm">pote/gpm</a> |
-| C# | 4 | █▊ | 1.3k | #31 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
+| C# | 4 | █▊ | 1.3k | #32 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
 | Swift | 3 | █▍ | 2.8k | #6 <a href="https://github.com/itaybre/CameraController">itaybre/CameraController</a> |
 | No language detected | 3 | █▍ | 1.3k | #19 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
 | HTML | 3 | █▍ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
@@ -766,7 +766,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 162 stars; 150 attributed candidates are tracked.
-- 80 multi-repository owners are queued for expansion.
+- 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

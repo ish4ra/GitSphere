@@ -1155,19 +1155,19 @@
 | 311 | [Dragan Doncic](https://github.com/Dado211207) <sub>&#64;Dado211207</sub> | **26** | 19 | 5 | 0 | 0 |
 | 312 | [Vladislav](https://github.com/ya-boiko) <sub>&#64;ya-boiko</sub> | **26** | 16 | 4 | 0 | 0 |
 | 313 | [Alter-Victor](https://github.com/alter-victor) <sub>&#64;alter-victor</sub> | **26** | 14 | 1 | 0 | 6 |
-| 314 | [Ivan Popovic](https://github.com/voi99) <sub>&#64;voi99</sub> | **25** | 19 | 0 | 0 | 3 |
-| 315 | [Maxim Portnyagin](https://github.com/prtngn) <sub>&#64;prtngn</sub> | **25** | 13 | 5 | 1 | 3 |
-| 316 | [Kirill Pokidov](https://github.com/pokidov) <sub>&#64;pokidov</sub> | **25** | 6 | 8 | 0 | 0 |
-| 317 | [Nikola Pekovic](https://github.com/Pekonije1) <sub>&#64;Pekonije1</sub> | **24** | 23 | 0 | 0 | 0 |
-| 318 | [Nikola Perisic](https://github.com/perisicnikola37) <sub>&#64;perisicnikola37</sub> | **24** | 20 | 2 | 0 | 1 |
-| 319 | [Konstantin Kozhanov](https://github.com/Begemot34) <sub>&#64;Begemot34</sub> | **24** | 20 | 1 | 1 | 0 |
-| 320 | [Andjelko Fustic](https://github.com/Andjelko28) <sub>&#64;Andjelko28</sub> | **24** | 18 | 0 | 0 | 0 |
-| 321 | [Nikola Goranovic](https://github.com/Venalicius) <sub>&#64;Venalicius</sub> | **24** | 13 | 4 | 0 | 5 |
-| 322 | [Sergey Krivtsov](https://github.com/siarheikryutsou) <sub>&#64;siarheikryutsou</sub> | **23** | 21 | 0 | 0 | 0 |
-| 323 | [Georgiy Gorbachevskyy](https://github.com/georgecodesmith) <sub>&#64;georgecodesmith</sub> | **23** | 21 | 0 | 0 | 0 |
-| 324 | [Aleksandar](https://github.com/Bravo6Delta2) <sub>&#64;Bravo6Delta2</sub> | **23** | 19 | 0 | 0 | 3 |
-| 325 | [Dmytro Tuzov](https://github.com/2zovd) <sub>&#64;2zovd</sub> | **23** | 18 | 0 | 0 | 1 |
-| 326 | [Elmaz Feratovic](https://github.com/feratovic) <sub>&#64;feratovic</sub> | **23** | 17 | 2 | 0 | 0 |
+| 314 | [Elmaz Feratovic](https://github.com/feratovic) <sub>&#64;feratovic</sub> | **25** | 19 | 2 | 0 | 0 |
+| 315 | [Ivan Popovic](https://github.com/voi99) <sub>&#64;voi99</sub> | **25** | 19 | 0 | 0 | 3 |
+| 316 | [Maxim Portnyagin](https://github.com/prtngn) <sub>&#64;prtngn</sub> | **25** | 13 | 5 | 1 | 3 |
+| 317 | [Kirill Pokidov](https://github.com/pokidov) <sub>&#64;pokidov</sub> | **25** | 6 | 8 | 0 | 0 |
+| 318 | [Nikola Pekovic](https://github.com/Pekonije1) <sub>&#64;Pekonije1</sub> | **24** | 23 | 0 | 0 | 0 |
+| 319 | [Nikola Perisic](https://github.com/perisicnikola37) <sub>&#64;perisicnikola37</sub> | **24** | 20 | 2 | 0 | 1 |
+| 320 | [Konstantin Kozhanov](https://github.com/Begemot34) <sub>&#64;Begemot34</sub> | **24** | 20 | 1 | 1 | 0 |
+| 321 | [Dmytro Tuzov](https://github.com/2zovd) <sub>&#64;2zovd</sub> | **24** | 19 | 0 | 0 | 1 |
+| 322 | [Andjelko Fustic](https://github.com/Andjelko28) <sub>&#64;Andjelko28</sub> | **24** | 18 | 0 | 0 | 0 |
+| 323 | [Nikola Goranovic](https://github.com/Venalicius) <sub>&#64;Venalicius</sub> | **24** | 13 | 4 | 0 | 5 |
+| 324 | [Sergey Krivtsov](https://github.com/siarheikryutsou) <sub>&#64;siarheikryutsou</sub> | **23** | 21 | 0 | 0 | 0 |
+| 325 | [Georgiy Gorbachevskyy](https://github.com/georgecodesmith) <sub>&#64;georgecodesmith</sub> | **23** | 21 | 0 | 0 | 0 |
+| 326 | [Aleksandar](https://github.com/Bravo6Delta2) <sub>&#64;Bravo6Delta2</sub> | **23** | 19 | 0 | 0 | 3 |
 | 327 | [Alex Kanatev](https://github.com/kanatev) <sub>&#64;kanatev</sub> | **22** | 21 | 0 | 0 | 0 |
 | 328 | [Nikita Samokhvalov](https://github.com/nikanikanikaa98-byte) <sub>&#64;nikanikanikaa98-byte</sub> | **22** | 17 | 0 | 0 | 0 |
 | 329 | [Dmitrii Gorokhov](https://github.com/gorohovDM) <sub>&#64;gorohovDM</sub> | **22** | 13 | 4 | 0 | 4 |

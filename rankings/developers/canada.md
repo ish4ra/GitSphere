@@ -743,7 +743,7 @@
 | 109 | [Denis Astahov](https://github.com/adv4000) <sub>&#64;adv4000</sub> | **1,522** | 60 | <sub>Canada, Vancouver</sub> |
 | 110 | [Andriy Burkov](https://github.com/aburkov) <sub>&#64;aburkov</sub> | **1,513** | 29 | <sub>Quebec City, Canada</sub> |
 | 111 | [Alec Kazakova](https://github.com/AlecKazakova) <sub>&#64;AlecKazakova</sub> | **1,490** | 33 | <sub>Kitchener, Ontario</sub> |
-| 112 | [chris1111](https://github.com/chris1111) <sub>&#64;chris1111</sub> | **1,476** | 279 | <sub>Montreal Canada</sub> |
+| 112 | [chris1111](https://github.com/chris1111) <sub>&#64;chris1111</sub> | **1,477** | 279 | <sub>Montreal Canada</sub> |
 | 113 | [John Capobianco](https://github.com/automateyournetwork) <sub>&#64;automateyournetwork</sub> | **1,474** | 247 | <sub>Val-des-Monts, Quebec, Canada</sub> |
 | 114 | [Luis Serrano](https://github.com/luisguiserrano) <sub>&#64;luisguiserrano</sub> | **1,468** | 35 | <sub>Toronto, Canada</sub> |
 | 115 | [Princess Charming](https://github.com/PrinceGoblinTech) <sub>&#64;PrinceGoblinTech</sub> | **1,458** | 15 | <sub>Canada</sub> |
@@ -1113,8 +1113,8 @@
 | 471 | [bomberfish](https://github.com/bomberfish) <sub>&#64;bomberfish</sub> | **468** | 127 | <sub>Waterloo, Canada</sub> |
 | 472 | [Anthony Calandra](https://github.com/AnthonyCalandra) <sub>&#64;AnthonyCalandra</sub> | **467** | 26 | <sub>Canada</sub> |
 | 473 | [Nick Germaine](https://github.com/nickgermaine) <sub>&#64;nickgermaine</sub> | **466** | 34 | <sub>Canada</sub> |
-| 474 | [Antonio Cangiano](https://github.com/acangiano) <sub>&#64;acangiano</sub> | **464** | 6 | <sub>Canada</sub> |
-| 475 | [Evan Prodromou](https://github.com/evanp) <sub>&#64;evanp</sub> | **463** | 84 | <sub>Montreal, Quebec, Canada</sub> |
+| 474 | [Evan Prodromou](https://github.com/evanp) <sub>&#64;evanp</sub> | **464** | 84 | <sub>Montreal, Quebec, Canada</sub> |
+| 475 | [Antonio Cangiano](https://github.com/acangiano) <sub>&#64;acangiano</sub> | **464** | 6 | <sub>Canada</sub> |
 | 476 | [Jason Lyu](https://github.com/xjasonlyu) <sub>&#64;xjasonlyu</sub> | **463** | 83 | <sub>Greater Toronto Area</sub> |
 | 477 | [Aleksei Magusev](https://github.com/lexmag) <sub>&#64;lexmag</sub> | **463** | 37 | <sub>Canada</sub> |
 | 478 | [zhuzhuor](https://github.com/zhuzhuor) <sub>&#64;zhuzhuor</sub> | **463** | 14 | <sub>Waterloo, Canada</sub> |

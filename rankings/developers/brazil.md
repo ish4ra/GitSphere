@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/falvojr"><img src="https://avatars.githubusercontent.com/u/730492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falvojr"><b>Venilton FalvoJr</b></a><br><sub>&#64;falvojr</sub></td>
-<td align="right"><b>6,877</b></td>
+<td align="right"><b>6,880</b></td>
 <td align="right">78</td>
 <td><sub>Araraquara-SP, Brazil</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/diegosouzapw"><img src="https://avatars.githubusercontent.com/u/8016841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegosouzapw"><b>Diego Rodrigues de Sa e Souza</b></a><br><sub>&#64;diegosouzapw</sub></td>
-<td align="right"><b>3,348</b></td>
+<td align="right"><b>3,352</b></td>
 <td align="right">70</td>
 <td><sub>São Paulo - Brasil</sub></td>
 </tr>
@@ -771,7 +771,7 @@
 | 137 | [Sérgio Lopes](https://github.com/sergiolopes) <sub>&#64;sergiolopes</sub> | **1,638** | 46 | <sub>São Paulo, Brazil</sub> |
 | 138 | [Rafael Gonzaga](https://github.com/RafaelGSS) <sub>&#64;RafaelGSS</sub> | **1,632** | 238 | <sub>Brazil</sub> |
 | 139 | [Dalton Menezes](https://github.com/daltonmenezes) <sub>&#64;daltonmenezes</sub> | **1,623** | 45 | <sub>Cansanção, Bahia, Brazil</sub> |
-| 140 | [Igor Luiz Halfeld](https://github.com/IgorHalfeld) <sub>&#64;IgorHalfeld</sub> | **1,592** | 108 | <sub>Sao Paulo, Brazil</sub> |
+| 140 | [Igor Luiz Halfeld](https://github.com/IgorHalfeld) <sub>&#64;IgorHalfeld</sub> | **1,593** | 108 | <sub>Sao Paulo, Brazil</sub> |
 | 141 | [Rafael Gomes](https://github.com/gomex) <sub>&#64;gomex</sub> | **1,585** | 219 | <sub>Salvador-BA-Brasil</sub> |
 | 142 | [Athos F. Bernardo](https://github.com/AthosFB) <sub>&#64;AthosFB</sub> | **1,575** | 13 | <sub>Campinas</sub> |
 | 143 | [Luiz Batanero](https://github.com/luizbatanero) <sub>&#64;luizbatanero</sub> | **1,568** | 26 | <sub>São Paulo, SP</sub> |
@@ -809,7 +809,7 @@
 | 175 | [Simara Conceição](https://github.com/simaraconceicao) <sub>&#64;simaraconceicao</sub> | **1,337** | 204 | <sub>São Paulo</sub> |
 | 176 | [Cibele Russo](https://github.com/cibelerusso) <sub>&#64;cibelerusso</sub> | **1,331** | 26 | <sub>São Carlos, Brazil</sub> |
 | 177 | [Elias Gabriel](https://github.com/EliasGcf) <sub>&#64;EliasGcf</sub> | **1,329** | 59 | <sub>Bahia - Brazil</sub> |
-| 178 | [Pirata](https://github.com/bmorcelli) <sub>&#64;bmorcelli</sub> | **1,327** | 78 | <sub>Foz do Iguaçu - PR - Brasil</sub> |
+| 178 | [Pirata](https://github.com/bmorcelli) <sub>&#64;bmorcelli</sub> | **1,328** | 78 | <sub>Foz do Iguaçu - PR - Brasil</sub> |
 | 179 | [Cassiano Scheidemantel](https://github.com/Cassianosch) <sub>&#64;Cassianosch</sub> | **1,323** | 43 | <sub>Brazil</sub> |
 | 180 | [Octo](https://github.com/FeynmanDaUSP) <sub>&#64;FeynmanDaUSP</sub> | **1,322** | 2 | <sub>Brazil</sub> |
 | 181 | [Rodrigo da Silva Ferreira Caneppele](https://github.com/rcaneppele) <sub>&#64;rcaneppele</sub> | **1,321** | 43 | <sub>Brasília</sub> |
@@ -1349,7 +1349,7 @@
 | 699 | [Gustavo do Vale Ferreira](https://github.com/gugs881) <sub>&#64;gugs881</sub> | **482** | 30 | <sub>Brasilia, Brazil</sub> |
 | 700 | [Kayuã Oleques](https://github.com/kayua) <sub>&#64;kayua</sub> | **482** | 26 | <sub>Brazil, Porto Alegre</sub> |
 | 701 | [Proxy&#95;go](https://github.com/proxygo) <sub>&#64;proxygo</sub> | **482** | 20 | <sub>Brasil</sub> |
-| 702 | [Rafael Benevides](https://github.com/rafabene) <sub>&#64;rafabene</sub> | **480** | 202 | <sub>Brazil</sub> |
+| 702 | [Rafael Benevides](https://github.com/rafabene) <sub>&#64;rafabene</sub> | **481** | 202 | <sub>Brazil</sub> |
 | 703 | [George Marques](https://github.com/vnen) <sub>&#64;vnen</sub> | **480** | 40 | <sub>São Paulo - Brazil</sub> |
 | 704 | [Roberto Achar](https://github.com/robertoachar) <sub>&#64;robertoachar</sub> | **479** | 100 | <sub>São Paulo, Brazil</sub> |
 | 705 | [DevMasterTeam](https://github.com/DevMasterTeam) <sub>&#64;DevMasterTeam</sub> | **478** | 7 | <sub>Brazil</sub> |

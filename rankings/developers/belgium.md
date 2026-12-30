@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/KevinDockx"><img src="https://avatars.githubusercontent.com/u/2431035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinDockx"><b>Kevin Dockx</b></a><br><sub>&#64;KevinDockx</sub></td>
-<td align="right"><b>3,181</b></td>
+<td align="right"><b>3,182</b></td>
 <td align="right">102</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -1025,9 +1025,9 @@
 | 383 | [ChatDisabled](https://github.com/ChatDisabled) <sub>&#64;ChatDisabled</sub> | **115** | 2 | <sub>België</sub> |
 | 384 | [iTitou](https://github.com/titouanc) <sub>&#64;titouanc</sub> | **114** | 95 | <sub>Belgium</sub> |
 | 385 | [Louis Jacomet](https://github.com/ljacomet) <sub>&#64;ljacomet</sub> | **114** | 87 | <sub>Brussels, Belgium</sub> |
-| 386 | [Irakoze Darlo](https://github.com/massirr) <sub>&#64;massirr</sub> | **114** | 38 | <sub>Brussels</sub> |
-| 387 | [Éloi Strée](https://github.com/EloiStree) <sub>&#64;EloiStree</sub> | **113** | 1,283 | <sub>Belgium</sub> |
-| 388 | [Corentin Leruth](https://github.com/tatchi) <sub>&#64;tatchi</sub> | **113** | 191 | <sub>Belgium</sub> |
+| 386 | [Éloi Strée](https://github.com/EloiStree) <sub>&#64;EloiStree</sub> | **113** | 1,283 | <sub>Belgium</sub> |
+| 387 | [Corentin Leruth](https://github.com/tatchi) <sub>&#64;tatchi</sub> | **113** | 191 | <sub>Belgium</sub> |
+| 388 | [Irakoze Darlo](https://github.com/massirr) <sub>&#64;massirr</sub> | **113** | 38 | <sub>Brussels</sub> |
 | 389 | [Oswaldo Ludwig](https://github.com/oswaldoludwig) <sub>&#64;oswaldoludwig</sub> | **113** | 31 | <sub>Ghent, Belgium.</sub> |
 | 390 | [Oya Canli](https://github.com/OyaCanli) <sub>&#64;OyaCanli</sub> | **113** | 16 | <sub>Belgium</sub> |
 | 391 | [Sebastien Deleersnyder](https://github.com/SebaDele) <sub>&#64;SebaDele</sub> | **113** | 16 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,453 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

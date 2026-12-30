@@ -640,38 +640,38 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/ahmedmansoor"><img src="https://avatars.githubusercontent.com/u/53648329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedmansoor"><b>Ahmed Mansoor</b></a><br><sub>&#64;ahmedmansoor</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">32</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/hammaadhrasheedh"><img src="https://avatars.githubusercontent.com/u/28826211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammaadhrasheedh"><b>Hammaadh Rasheedh</b></a><br><sub>&#64;hammaadhrasheedh</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">15</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/mbting"><img src="https://avatars.githubusercontent.com/u/1910765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbting"><b>Ibrahim Naeem</b></a><br><sub>&#64;mbting</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">10</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/dunkerbunker"><img src="https://avatars.githubusercontent.com/u/76224462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunkerbunker"><b>Yoosuf Sayyid</b></a><br><sub>&#64;dunkerbunker</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">36</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/amambe"><img src="https://avatars.githubusercontent.com/u/55146802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amambe"><b>Ahmed Aman Ibrahim</b></a><br><sub>&#64;amambe</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">35</td>
 <td><sub>Male&#39;, Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/ahmedmansoor"><img src="https://avatars.githubusercontent.com/u/53648329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedmansoor"><b>Ahmed Mansoor</b></a><br><sub>&#64;ahmedmansoor</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">32</td>
+<td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>

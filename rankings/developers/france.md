@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,990</b></td>
+<td align="right"><b>25,991</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/enjoy-digital"><img src="https://avatars.githubusercontent.com/u/1450143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enjoy-digital"><b>enjoy-digital</b></a><br><sub>&#64;enjoy-digital</sub></td>
-<td align="right"><b>1,785</b></td>
+<td align="right"><b>1,786</b></td>
 <td align="right">79</td>
 <td><sub>France</sub></td>
 </tr>
@@ -756,7 +756,7 @@
 | 122 | [Dimitri Fontaine](https://github.com/dimitri) <sub>&#64;dimitri</sub> | **1,235** | 75 | <sub>Paris, France</sub> |
 | 123 | [Gabriel Vergnaud](https://github.com/gvergnaud) <sub>&#64;gvergnaud</sub> | **1,214** | 58 | <sub>Paris</sub> |
 | 124 | [Luong NGUYEN](https://github.com/luongnv89) <sub>&#64;luongnv89</sub> | **1,203** | 180 | <sub>Paris, France</sub> |
-| 125 | [Charlie Bromberg](https://github.com/ShutdownRepo) <sub>&#64;ShutdownRepo</sub> | **1,198** | 36 | <sub>France</sub> |
+| 125 | [Charlie Bromberg](https://github.com/ShutdownRepo) <sub>&#64;ShutdownRepo</sub> | **1,199** | 36 | <sub>France</sub> |
 | 126 | [Science étonnante](https://github.com/scienceetonnante) <sub>&#64;scienceetonnante</sub> | **1,197** | 32 | <sub>Paris</sub> |
 | 127 | [Émilie](https://github.com/SarahSMR) <sub>&#64;SarahSMR</sub> | **1,167** | 52 | <sub>Lyon, France</sub> |
 | 128 | [TRS](https://github.com/TheRobotStudio) <sub>&#64;TheRobotStudio</sub> | **1,145** | 26 | <sub>France</sub> |
@@ -816,9 +816,9 @@
 | 182 | [Marc](https://github.com/ritanurwahyuni) <sub>&#64;ritanurwahyuni</sub> | **897** | 40 | <sub>Lyon, France</sub> |
 | 183 | [Steven K](https://github.com/Xyl2k) <sub>&#64;Xyl2k</sub> | **889** | 83 | <sub>France</sub> |
 | 184 | [Johann-S](https://github.com/Johann-S) <sub>&#64;Johann-S</sub> | **887** | 37 | <sub>France</sub> |
-| 185 | [Furrtek](https://github.com/furrtek) <sub>&#64;furrtek</sub> | **871** | 52 | <sub>France</sub> |
-| 186 | [Alexandre Défossez](https://github.com/adefossez) <sub>&#64;adefossez</sub> | **871** | 33 | <sub>France</sub> |
-| 187 | [Xavier Leroy](https://github.com/xavierleroy) <sub>&#64;xavierleroy</sub> | **871** | 30 | <sub>Paris, France</sub> |
+| 185 | [Xavier Leroy](https://github.com/xavierleroy) <sub>&#64;xavierleroy</sub> | **872** | 30 | <sub>Paris, France</sub> |
+| 186 | [Furrtek](https://github.com/furrtek) <sub>&#64;furrtek</sub> | **871** | 52 | <sub>France</sub> |
+| 187 | [Alexandre Défossez](https://github.com/adefossez) <sub>&#64;adefossez</sub> | **871** | 33 | <sub>France</sub> |
 | 188 | [HTH](https://github.com/imhth) <sub>&#64;imhth</sub> | **870** | 56 | <sub>France</sub> |
 | 189 | [Bastien](https://github.com/bzg) <sub>&#64;bzg</sub> | **869** | 74 | <sub>Paris</sub> |
 | 190 | [ask0ldd](https://github.com/ask0ldd) <sub>&#64;ask0ldd</sub> | **867** | 101 | <sub>Paris, France</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 219 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 219 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

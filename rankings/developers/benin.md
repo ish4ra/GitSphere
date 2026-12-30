@@ -1064,11 +1064,11 @@
 | 422 | [wachiousylla](https://github.com/wachiousylla) <sub>&#64;wachiousylla</sub> | **4** | 7 | <sub>Cotonou, Bénin</sub> |
 | 423 | [HOUNHOZOUNKOU Prisca (La Diva)](https://github.com/HPRISCA) <sub>&#64;HPRISCA</sub> | **4** | 6 | <sub>Cotonou</sub> |
 | 424 | [Prosper Degue](https://github.com/Prosper1107) <sub>&#64;Prosper1107</sub> | **4** | 6 | <sub>Cotonou</sub> |
-| 425 | [Aris HAZOUME](https://github.com/aris-etek1-git) <sub>&#64;aris-etek1-git</sub> | **4** | 5 | <sub>Benin</sub> |
-| 426 | [Suleiman Kelany](https://github.com/suleimankelany) <sub>&#64;suleimankelany</sub> | **4** | 5 | <sub>Cotonou, Bénin</sub> |
-| 427 | [M Ange Calvias Hountondji](https://github.com/angecalvias27) <sub>&#64;angecalvias27</sub> | **4** | 4 | <sub>Ganhi, Cotonou, Bénin.</sub> |
-| 428 | [Régis IBITOKOUN](https://github.com/Cadorregis) <sub>&#64;Cadorregis</sub> | **4** | 4 | <sub>Cotonou, Benin</sub> |
-| 429 | [Arthur ASSOGBA](https://github.com/AdminSemdOr) <sub>&#64;AdminSemdOr</sub> | **4** | 3 | <sub>Benin,Cotonou</sub> |
+| 425 | [Suleiman Kelany](https://github.com/suleimankelany) <sub>&#64;suleimankelany</sub> | **4** | 5 | <sub>Cotonou, Bénin</sub> |
+| 426 | [M Ange Calvias Hountondji](https://github.com/angecalvias27) <sub>&#64;angecalvias27</sub> | **4** | 4 | <sub>Ganhi, Cotonou, Bénin.</sub> |
+| 427 | [Régis IBITOKOUN](https://github.com/Cadorregis) <sub>&#64;Cadorregis</sub> | **4** | 4 | <sub>Cotonou, Benin</sub> |
+| 428 | [Arthur ASSOGBA](https://github.com/AdminSemdOr) <sub>&#64;AdminSemdOr</sub> | **4** | 3 | <sub>Benin,Cotonou</sub> |
+| 429 | [Aris HAZOUME](https://github.com/aris-etek1-git) <sub>&#64;aris-etek1-git</sub> | **4** | 3 | <sub>Benin</sub> |
 | 430 | [OGOUBIYI Camus Ismael Kareem](https://github.com/IsmaelOGB) <sub>&#64;IsmaelOGB</sub> | **4** | 3 | <sub>Abomey-Calavi, Bénin</sub> |
 | 431 | [Abdoul Rachid](https://github.com/Abdoul104) <sub>&#64;Abdoul104</sub> | **4** | 2 | <sub>Abomey-Calavi</sub> |
 | 432 | [GBESSEMEHLAN David](https://github.com/DevGBSS) <sub>&#64;DevGBSS</sub> | **4** | 2 | <sub>COTONOU</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,470 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,469 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

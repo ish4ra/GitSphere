@@ -744,10 +744,10 @@
 | 110 | [Attila Bagossy](https://github.com/battila7) <sub>&#64;battila7</sub> | **122** | 79 | <sub>Hungary</sub> |
 | 111 | [Timur Kristóf](https://github.com/Venemo) <sub>&#64;Venemo</sub> | **120** | 26 | <sub>Budapest, Hungary</sub> |
 | 112 | [Laszlo Fogas](https://github.com/laszlocph) <sub>&#64;laszlocph</sub> | **118** | 108 | <sub>Budapest</sub> |
-| 113 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |
-| 114 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **117** | 16 | <sub>Hungary</sub> |
+| 113 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **118** | 16 | <sub>Hungary</sub> |
+| 114 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |
 | 115 | [Péter Magyar](https://github.com/Relintai) <sub>&#64;Relintai</sub> | **115** | 120 | <sub>Hungary</sub> |
-| 116 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **115** | 56 | <sub>Budapest, Hungary</sub> |
+| 116 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **114** | 56 | <sub>Budapest, Hungary</sub> |
 | 117 | [Englert Ervin Brunó](https://github.com/englert) <sub>&#64;englert</sub> | **113** | 141 | <sub>Budapest</sub> |
 | 118 | [ImreSamu](https://github.com/ImreSamu) <sub>&#64;ImreSamu</sub> | **112** | 70 | <sub>Budapest, Hungary</sub> |
 | 119 | [Ömer Halit Cinar](https://github.com/omerhalid) <sub>&#64;omerhalid</sub> | **112** | 67 | <sub>Budapest</sub> |
@@ -1552,10 +1552,10 @@
 | 894 | [Kex (David)](https://github.com/Kex1016) <sub>&#64;Kex1016</sub> | **19** | 58 | <sub>Hungary</sub> |
 | 895 | [Yelshat Duskaliyev](https://github.com/Semior001) <sub>&#64;Semior001</sub> | **19** | 48 | <sub>Budapest, Hungary</sub> |
 | 896 | [Tibor Lipusz](https://github.com/lipusz) <sub>&#64;lipusz</sub> | **19** | 43 | <sub>Budapest, Hungary</sub> |
-| 897 | [Terkál Róbert](https://github.com/terkalma) <sub>&#64;terkalma</sub> | **19** | 37 | <sub>Budapest, Hungary</sub> |
-| 898 | [Norbert Bátfai](https://github.com/nbatfai) <sub>&#64;nbatfai</sub> | **19** | 36 | <sub>Debrecen, Hungary</sub> |
-| 899 | [Rix Beck](https://github.com/rixbeck) <sub>&#64;rixbeck</sub> | **19** | 36 | <sub>Budapest, Hungary</sub> |
-| 900 | [Gábor Pichner](https://github.com/95gabor) <sub>&#64;95gabor</sub> | **19** | 35 | <sub>Hungary</sub> |
+| 897 | [Gábor Pichner](https://github.com/95gabor) <sub>&#64;95gabor</sub> | **19** | 37 | <sub>Hungary</sub> |
+| 898 | [Terkál Róbert](https://github.com/terkalma) <sub>&#64;terkalma</sub> | **19** | 37 | <sub>Budapest, Hungary</sub> |
+| 899 | [Norbert Bátfai](https://github.com/nbatfai) <sub>&#64;nbatfai</sub> | **19** | 36 | <sub>Debrecen, Hungary</sub> |
+| 900 | [Rix Beck](https://github.com/rixbeck) <sub>&#64;rixbeck</sub> | **19** | 36 | <sub>Budapest, Hungary</sub> |
 | 901 | [Jetkin](https://github.com/cagdasyetkin) <sub>&#64;cagdasyetkin</sub> | **19** | 34 | <sub>Budapest Hungary</sub> |
 | 902 | [Berdó Tamás](https://github.com/mcitomi) <sub>&#64;mcitomi</sub> | **19** | 33 | <sub>Hungary</sub> |
 | 903 | [Muhammad Hassan Raza](https://github.com/MuhammadHassanRazaa) <sub>&#64;MuhammadHassanRazaa</sub> | **19** | 33 | <sub>Budapest, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,409 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

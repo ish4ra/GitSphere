@@ -1079,25 +1079,25 @@
 | 437 | [Michael](https://github.com/meanxson) <sub>&#64;meanxson</sub> | **22** | 51 | <sub>Kazakhstan, Almaty</sub> |
 | 438 | [Sultan Sailaubayev](https://github.com/desali) <sub>&#64;desali</sub> | **22** | 42 | <sub>Almaty, Kazakhstan</sub> |
 | 439 | [Sultan Kadyrkesh](https://github.com/sultanlive) <sub>&#64;sultanlive</sub> | **22** | 41 | <sub>Astana, Kazakhstan</sub> |
-| 440 | [Alexey Golovnya](https://github.com/ztsu) <sub>&#64;ztsu</sub> | **22** | 32 | <sub>Karaganda, Kazakhstan</sub> |
-| 441 | [Yaskhan](https://github.com/yaskhan) <sub>&#64;yaskhan</sub> | **22** | 31 | <sub>Kazakhstan</sub> |
-| 442 | [Sati](https://github.com/Sati-prog) <sub>&#64;Sati-prog</sub> | **22** | 30 | <sub>Kazahstan</sub> |
-| 443 | [Nurkhan Esenbek](https://github.com/kok-o) <sub>&#64;kok-o</sub> | **22** | 26 | <sub>Kazakhstan</sub> |
-| 444 | [Yerkebulan](https://github.com/Yerkon) <sub>&#64;Yerkon</sub> | **22** | 26 | <sub>Kazakhstan, Almaty</sub> |
-| 445 | [Yeldos Nurymov](https://github.com/ye1dos) <sub>&#64;ye1dos</sub> | **22** | 25 | <sub>Kazakhstan</sub> |
-| 446 | [Yerzhan Serikbay](https://github.com/yerzhanserikbay) <sub>&#64;yerzhanserikbay</sub> | **22** | 22 | <sub>Nur-Sultan, Kazakhstan</sub> |
-| 447 | [Ermuhamet Bekbosynov](https://github.com/ermuhamett) <sub>&#64;ermuhamett</sub> | **22** | 15 | <sub>Oskemen, Kazakhstan</sub> |
-| 448 | [alqzow](https://github.com/alqzowskiy) <sub>&#64;alqzowskiy</sub> | **22** | 9 | <sub>Kazakhstan, Astana</sub> |
-| 449 | [swifty8bit](https://github.com/swifty8bit) <sub>&#64;swifty8bit</sub> | **22** | 3 | <sub>Almaty, Kazakhstan</sub> |
-| 450 | [Andrei Dmitriev](https://github.com/DmitrievAnAn) <sub>&#64;DmitrievAnAn</sub> | **22** | 1 | <sub>Almaty, Kazakhstan</sub> |
-| 451 | [Rassulzhan](https://github.com/rasult22) <sub>&#64;rasult22</sub> | **21** | 107 | <sub>Almaty, Kazakhstan</sub> |
-| 452 | [BoBkiNN&#95;](https://github.com/BoBkiNN) <sub>&#64;BoBkiNN</sub> | **21** | 76 | <sub>Kazakhstan</sub> |
-| 453 | [Konstantin Aleksandrov](https://github.com/koalex) <sub>&#64;koalex</sub> | **21** | 73 | <sub>Astana, Kazakhstan</sub> |
-| 454 | [Kakimbek Nyssanov](https://github.com/kakimnsnv) <sub>&#64;kakimnsnv</sub> | **21** | 42 | <sub>Almaty, Kazakhstan</sub> |
-| 455 | [Ray Mayemir](https://github.com/raymayemir) <sub>&#64;raymayemir</sub> | **21** | 34 | <sub>Almaty, Kazakhstan</sub> |
-| 456 | [Danil](https://github.com/MrDoni98) <sub>&#64;MrDoni98</sub> | **21** | 33 | <sub>Kazakhstan</sub> |
-| 457 | [Rymbek Nazerke](https://github.com/nazek52) <sub>&#64;nazek52</sub> | **21** | 32 | <sub>Astana, Kazakhstan</sub> |
-| 458 | [purrfect](https://github.com/nurislamaibekuly) <sub>&#64;nurislamaibekuly</sub> | **21** | 31 | <sub>Kazakhstan, Kyzylorda</sub> |
+| 440 | [purrfect](https://github.com/nurislamaibekuly) <sub>&#64;nurislamaibekuly</sub> | **22** | 34 | <sub>Kazakhstan, Kyzylorda</sub> |
+| 441 | [Alexey Golovnya](https://github.com/ztsu) <sub>&#64;ztsu</sub> | **22** | 32 | <sub>Karaganda, Kazakhstan</sub> |
+| 442 | [Yaskhan](https://github.com/yaskhan) <sub>&#64;yaskhan</sub> | **22** | 31 | <sub>Kazakhstan</sub> |
+| 443 | [Sati](https://github.com/Sati-prog) <sub>&#64;Sati-prog</sub> | **22** | 30 | <sub>Kazahstan</sub> |
+| 444 | [Nurkhan Esenbek](https://github.com/kok-o) <sub>&#64;kok-o</sub> | **22** | 26 | <sub>Kazakhstan</sub> |
+| 445 | [Yerkebulan](https://github.com/Yerkon) <sub>&#64;Yerkon</sub> | **22** | 26 | <sub>Kazakhstan, Almaty</sub> |
+| 446 | [Yeldos Nurymov](https://github.com/ye1dos) <sub>&#64;ye1dos</sub> | **22** | 25 | <sub>Kazakhstan</sub> |
+| 447 | [Yerzhan Serikbay](https://github.com/yerzhanserikbay) <sub>&#64;yerzhanserikbay</sub> | **22** | 22 | <sub>Nur-Sultan, Kazakhstan</sub> |
+| 448 | [Ermuhamet Bekbosynov](https://github.com/ermuhamett) <sub>&#64;ermuhamett</sub> | **22** | 15 | <sub>Oskemen, Kazakhstan</sub> |
+| 449 | [alqzow](https://github.com/alqzowskiy) <sub>&#64;alqzowskiy</sub> | **22** | 9 | <sub>Kazakhstan, Astana</sub> |
+| 450 | [swifty8bit](https://github.com/swifty8bit) <sub>&#64;swifty8bit</sub> | **22** | 3 | <sub>Almaty, Kazakhstan</sub> |
+| 451 | [Andrei Dmitriev](https://github.com/DmitrievAnAn) <sub>&#64;DmitrievAnAn</sub> | **22** | 1 | <sub>Almaty, Kazakhstan</sub> |
+| 452 | [Rassulzhan](https://github.com/rasult22) <sub>&#64;rasult22</sub> | **21** | 107 | <sub>Almaty, Kazakhstan</sub> |
+| 453 | [BoBkiNN&#95;](https://github.com/BoBkiNN) <sub>&#64;BoBkiNN</sub> | **21** | 76 | <sub>Kazakhstan</sub> |
+| 454 | [Konstantin Aleksandrov](https://github.com/koalex) <sub>&#64;koalex</sub> | **21** | 73 | <sub>Astana, Kazakhstan</sub> |
+| 455 | [Kakimbek Nyssanov](https://github.com/kakimnsnv) <sub>&#64;kakimnsnv</sub> | **21** | 42 | <sub>Almaty, Kazakhstan</sub> |
+| 456 | [Ray Mayemir](https://github.com/raymayemir) <sub>&#64;raymayemir</sub> | **21** | 34 | <sub>Almaty, Kazakhstan</sub> |
+| 457 | [Danil](https://github.com/MrDoni98) <sub>&#64;MrDoni98</sub> | **21** | 33 | <sub>Kazakhstan</sub> |
+| 458 | [Rymbek Nazerke](https://github.com/nazek52) <sub>&#64;nazek52</sub> | **21** | 32 | <sub>Astana, Kazakhstan</sub> |
 | 459 | [Daniil Kalts](https://github.com/DaniilKalts) <sub>&#64;DaniilKalts</sub> | **21** | 30 | <sub>Almaty, Kazakhstan</sub> |
 | 460 | [Tolegen Izbassar](https://github.com/t-izbassar) <sub>&#64;t-izbassar</sub> | **21** | 30 | <sub>Astana, Kazakhstan</sub> |
 | 461 | [Symbat](https://github.com/sbashkeyeva) <sub>&#64;sbashkeyeva</sub> | **21** | 28 | <sub>Almaty, Kazakhstan</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 17 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

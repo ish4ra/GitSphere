@@ -6,9 +6,9 @@
 "terms": {"count":148,"fingerprint":"148:31f6f0b7"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Serbia","kind":"organizations","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T00:29:43.012Z","stats":{"splits":3,"leaves":3,"pages":3}},
+"active": {"term":"Serbia","kind":"organizations","queue":[{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T00:29:43.012Z","stats":{"splits":6,"leaves":6,"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":450,"pages":399,"accounts":18293},
+"stats": {"requests":456,"pages":402,"accounts":18293},
 "updatedAt": "2026-12-29T21:52:57.875Z"
 }

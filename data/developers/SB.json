@@ -5,7 +5,7 @@
 "country": {"code":"SB","name":"Solomon Islands","slug":"solomon-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":97,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":37,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":97,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":37,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE1ODI4MDI2","login":"anikwai","name":"Watson Cyrus Anikwai","url":"https://github.com/anikwai","avatarUrl":"https://avatars.githubusercontent.com/u/15828026?s=80&v=4","followers":30,"publicRepos":219,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjE2MDU4ODA0","login":"masachi","name":"YukinoshitaKyaru","url":"https://github.com/masachi","avatarUrl":"https://avatars.githubusercontent.com/u/16058804?s=80&v=4","followers":26,"publicRepos":82,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -105,8 +105,8 @@
   {"rank":96,"id":"MDQ6VXNlcjc1NjU4NTA1","login":"tokenteamhub","name":"Token","url":"https://github.com/tokenteamhub","avatarUrl":"https://avatars.githubusercontent.com/u/75658505?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":97,"id":"MDQ6VXNlcjkyOTExNTg=","login":"wanikwai","name":"wanikwai","url":"https://github.com/wanikwai","avatarUrl":"https://avatars.githubusercontent.com/u/9291158?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "52e5bbf1dfb377c8",
-"updatedAt": "2026-12-30T01:25:46.879Z",
+"contentHash": "58c3fdf5113cbac1",
+"updatedAt": "2026-12-30T02:44:57.363Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T01:25:46.879Z"
+"generatedAt": "2026-12-30T02:44:57.363Z"
 }

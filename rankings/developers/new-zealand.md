@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/ashmind"><img src="https://avatars.githubusercontent.com/u/166396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashmind"><b>Andrey Shchekin</b></a><br><sub>&#64;ashmind</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>551</b></td>
 <td align="right">117</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -755,11 +755,11 @@
 | 121 | [Jeremy Cook](https://github.com/jeremycook123) <sub>&#64;jeremycook123</sub> | **224** | 124 | <sub>New Zealand</sub> |
 | 122 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **221** | 106 | <sub>Christchurch, New Zealand</sub> |
 | 123 | [Chris Forbes](https://github.com/chrisforbes) <sub>&#64;chrisforbes</sub> | **221** | 83 | <sub>Wellington, New Zealand</sub> |
-| 124 | [Michael Yin](https://github.com/layerssss) <sub>&#64;layerssss</sub> | **220** | 128 | <sub>Auckland, New Zealand</sub> |
-| 125 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **220** | 31 | <sub>Auckland, New Zealand</sub> |
-| 126 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
-| 127 | [Anthony Blaom, PhD](https://github.com/ablaom) <sub>&#64;ablaom</sub> | **219** | 97 | <sub>Auckland</sub> |
-| 128 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **219** | 22 | <sub>Auckland, New Zealand</sub> |
+| 124 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **221** | 22 | <sub>Auckland, New Zealand</sub> |
+| 125 | [Michael Yin](https://github.com/layerssss) <sub>&#64;layerssss</sub> | **220** | 128 | <sub>Auckland, New Zealand</sub> |
+| 126 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **220** | 31 | <sub>Auckland, New Zealand</sub> |
+| 127 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **219** | 107 | <sub>Christchurch, New Zealand</sub> |
+| 128 | [Anthony Blaom, PhD](https://github.com/ablaom) <sub>&#64;ablaom</sub> | **219** | 97 | <sub>Auckland</sub> |
 | 129 | [CyberFlame](https://github.com/CyberFlameGO) <sub>&#64;CyberFlameGO</sub> | **218** | 10,441 | <sub>Wellington, New Zealand</sub> |
 | 130 | [ShinChven ✨](https://github.com/ShinChven) <sub>&#64;ShinChven</sub> | **218** | 219 | <sub>Auckland, New Zealand</sub> |
 | 131 | [Zane Hambly](https://github.com/Zaneham) <sub>&#64;Zaneham</sub> | **218** | 110 | <sub>Auckland, New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,435 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

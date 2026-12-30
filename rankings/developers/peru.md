@@ -741,21 +741,21 @@
 | 107 | [Diego Matienzo](https://github.com/diegomc365) <sub>&#64;diegomc365</sub> | **124** | 13 | <sub>Lima-Perú</sub> |
 | 108 | [Jose Mascaro](https://github.com/JoseMascaros) <sub>&#64;JoseMascaros</sub> | **124** | 10 | <sub>Lima, Peru</sub> |
 | 109 | [Nilton pv](https://github.com/NPollito) <sub>&#64;NPollito</sub> | **123** | 3 | <sub>Perú</sub> |
-| 110 | [Alex Christian](https://github.com/alexchristianqr) <sub>&#64;alexchristianqr</sub> | **121** | 61 | <sub>Perú</sub> |
-| 111 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **121** | 21 | <sub>Lima, Peru</sub> |
-| 112 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **121** | 14 | <sub>Chincha - Perú</sub> |
-| 113 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **120** | 108 | <sub>Perú</sub> |
-| 114 | [Jaime Tarazona](https://github.com/JaimeTR) <sub>&#64;JaimeTR</sub> | **119** | 386 | <sub>Lima - Perú</sub> |
-| 115 | [Luis Alberto Correa Yancel](https://github.com/luiscorrea8) <sub>&#64;luiscorrea8</sub> | **119** | 31 | <sub>Cercado Lima - Lima - Perú</sub> |
-| 116 | [Gerald Moreno Morales](https://github.com/geraldmoreno993) <sub>&#64;geraldmoreno993</sub> | **117** | 41 | <sub>Lima, Peru</sub> |
-| 117 | [Jesus Angulo](https://github.com/jesulink2514) <sub>&#64;jesulink2514</sub> | **116** | 221 | <sub>Lima, Peru</sub> |
+| 110 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **121** | 21 | <sub>Lima, Peru</sub> |
+| 111 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **121** | 14 | <sub>Chincha - Perú</sub> |
+| 112 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **120** | 108 | <sub>Perú</sub> |
+| 113 | [Jaime Tarazona](https://github.com/JaimeTR) <sub>&#64;JaimeTR</sub> | **119** | 386 | <sub>Lima - Perú</sub> |
+| 114 | [Luis Alberto Correa Yancel](https://github.com/luiscorrea8) <sub>&#64;luiscorrea8</sub> | **119** | 31 | <sub>Cercado Lima - Lima - Perú</sub> |
+| 115 | [Gerald Moreno Morales](https://github.com/geraldmoreno993) <sub>&#64;geraldmoreno993</sub> | **117** | 41 | <sub>Lima, Peru</sub> |
+| 116 | [Jesus Angulo](https://github.com/jesulink2514) <sub>&#64;jesulink2514</sub> | **116** | 221 | <sub>Lima, Peru</sub> |
+| 117 | [Alex Christian](https://github.com/alexchristianqr) <sub>&#64;alexchristianqr</sub> | **116** | 61 | <sub>Perú</sub> |
 | 118 | [Juan Carlos Ramón Condezo](https://github.com/rcjuancarlosuwu) <sub>&#64;rcjuancarlosuwu</sub> | **116** | 37 | <sub>Perú</sub> |
 | 119 | [Carlos Eduardo Piñán Indacochea](https://github.com/cpinan) <sub>&#64;cpinan</sub> | **115** | 104 | <sub>LIMA</sub> |
 | 120 | [Rivaldo Esteban](https://github.com/RivaldoEsteban) <sub>&#64;RivaldoEsteban</sub> | **115** | 87 | <sub>Perú</sub> |
 | 121 | [Erick Orlando ©](https://github.com/erickorlando) <sub>&#64;erickorlando</sub> | **115** | 78 | <sub>Peru</sub> |
 | 122 | [Moisés Cachay Tello](https://github.com/Xpktro) <sub>&#64;Xpktro</sub> | **115** | 70 | <sub>Lima - Perú</sub> |
-| 123 | [Codigo Cristo](https://github.com/CodigoCristo) <sub>&#64;CodigoCristo</sub> | **114** | 56 | <sub>Peru</sub> |
-| 124 | [Angel Chávez](https://github.com/angelchavez19) <sub>&#64;angelchavez19</sub> | **114** | 11 | <sub>Perú</sub> |
+| 123 | [Codigo Cristo](https://github.com/CodigoCristo) <sub>&#64;CodigoCristo</sub> | **114** | 57 | <sub>Peru</sub> |
+| 124 | [Angel Chávez](https://github.com/angelchavez19) <sub>&#64;angelchavez19</sub> | **113** | 11 | <sub>Perú</sub> |
 | 125 | [Danilo Britto](https://github.com/dbritto-dev) <sub>&#64;dbritto-dev</sub> | **111** | 177 | <sub>Lima, Perú</sub> |
 | 126 | [⏣ CIP N.° 310710](https://github.com/Omar-Tello) <sub>&#64;Omar-Tello</sub> | **111** | 74 | <sub>Perú</sub> |
 | 127 | [Gorky](https://github.com/GorkyFlorez) <sub>&#64;GorkyFlorez</sub> | **108** | 237 | <sub>Puerto Maldonado - Peru</sub> |
@@ -809,7 +809,7 @@
 | 175 | [Leví Arista](https://github.com/leviarista) <sub>&#64;leviarista</sub> | **81** | 0 | <sub>Perú</sub> |
 | 176 | [Xenda](https://github.com/xenda) <sub>&#64;xenda</sub> | **80** | 122 | <sub>Lima, Peru</sub> |
 | 177 | [Juni0rH](https://github.com/Juni0r007) <sub>&#64;Juni0r007</sub> | **80** | 0 | <sub>Perú</sub> |
-| 178 | [Luis Eduardo](https://github.com/lperezp) <sub>&#64;lperezp</sub> | **80** | 0 | <sub>Perú</sub> |
+| 178 | [Luis Eduardo](https://github.com/lperezp) <sub>&#64;lperezp</sub> | **79** | 0 | <sub>Perú</sub> |
 | 179 | [Pedro Carrillo](https://github.com/PedroCarrillo) <sub>&#64;PedroCarrillo</sub> | **79** | 0 | <sub>Lima, Perú</sub> |
 | 180 | [Rafael Escala](https://github.com/rafaesc) <sub>&#64;rafaesc</sub> | **78** | 60 | <sub>Peru</sub> |
 | 181 | [Ignacior](https://github.com/Jibaru) <sub>&#64;Jibaru</sub> | **78** | 0 | <sub>Lima, Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,264 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 9 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

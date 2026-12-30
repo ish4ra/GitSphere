@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">69</td>
+<td align="right">72</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | 101 | [Matrix Foundation](https://github.com/THE-MATRIX-777) <sub>&#64;THE-MATRIX-777</sub> | **8** | 3 | <sub>Burkina Faso</sub> |
 | 102 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **7** | 44 | <sub>OUAGADOUGOU</sub> |
 | 103 | [Landry Ouarma](https://github.com/Killmonger27) <sub>&#64;Killmonger27</sub> | **7** | 36 | <sub>Burkina Faso</sub> |
-| 104 | [Jacob Evariste Tapsoba · Artemis](https://github.com/NeoArtemis37) <sub>&#64;NeoArtemis37</sub> | **7** | 31 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 104 | [Jacob Evariste Tapsoba · Artemis](https://github.com/NeoArtemis37) <sub>&#64;NeoArtemis37</sub> | **7** | 32 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 105 | [Nemmata SANFO](https://github.com/NemmaDev) <sub>&#64;NemmaDev</sub> | **7** | 22 | <sub>Ouagadougou , Burkina Faso</sub> |
 | 106 | [Gerald BARY](https://github.com/geraldbary) <sub>&#64;geraldbary</sub> | **7** | 21 | <sub>Ouagadougou</sub> |
 | 107 | [Donald179](https://github.com/Donald179) <sub>&#64;Donald179</sub> | **7** | 19 | <sub>Burkina Faso</sub> |

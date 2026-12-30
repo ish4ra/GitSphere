@@ -944,10 +944,10 @@
 | 108 | [Liandro](https://github.com/Arrrosec) <sub>&#64;Arrrosec</sub> | **75** | 72 | 0 | 0 | 0 |
 | 109 | [Anselmo Martins](https://github.com/anselmo-martins) <sub>&#64;anselmo-martins</sub> | **75** | 58 | 2 | 0 | 0 |
 | 110 | [Leon CodeZilla Matota](https://github.com/codezilla91) <sub>&#64;codezilla91</sub> | **74** | 73 | 0 | 0 | 0 |
-| 111 | [Denilson](https://github.com/DenilsonUariua) <sub>&#64;DenilsonUariua</sub> | **72** | 53 | 12 | 0 | 5 |
-| 112 | [Wilka Igulu](https://github.com/wilkaigulu) <sub>&#64;wilkaigulu</sub> | **71** | 69 | 0 | 0 | 0 |
-| 113 | [Panduleni Paulus](https://github.com/PanduOseven) <sub>&#64;PanduOseven</sub> | **71** | 65 | 0 | 0 | 0 |
-| 114 | [Simeon Shileka](https://github.com/SimeonShileka) <sub>&#64;SimeonShileka</sub> | **71** | 65 | 0 | 0 | 0 |
+| 111 | [Simeon Shileka](https://github.com/SimeonShileka) <sub>&#64;SimeonShileka</sub> | **73** | 66 | 0 | 0 | 0 |
+| 112 | [Denilson](https://github.com/DenilsonUariua) <sub>&#64;DenilsonUariua</sub> | **72** | 53 | 12 | 0 | 5 |
+| 113 | [Wilka Igulu](https://github.com/wilkaigulu) <sub>&#64;wilkaigulu</sub> | **71** | 69 | 0 | 0 | 0 |
+| 114 | [Panduleni Paulus](https://github.com/PanduOseven) <sub>&#64;PanduOseven</sub> | **71** | 65 | 0 | 0 | 0 |
 | 115 | [Sebulon David](https://github.com/nghi007) <sub>&#64;nghi007</sub> | **71** | 31 | 0 | 0 | 0 |
 | 116 | [Scott Young](https://github.com/sc0tty101) <sub>&#64;sc0tty101</sub> | **70** | 35 | 31 | 0 | 0 |
 | 117 | [Revaldo Gertze](https://github.com/RG-theLink) <sub>&#64;RG-theLink</sub> | **69** | 67 | 0 | 0 | 0 |

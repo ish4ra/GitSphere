@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,351</b></td>
+<td align="right"><b>4,354</b></td>
 <td align="right">107</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/notthebee"><img src="https://avatars.githubusercontent.com/u/30384331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notthebee"><b>Wolfgang</b></a><br><sub>&#64;notthebee</sub></td>
-<td align="right"><b>4,248</b></td>
+<td align="right"><b>4,247</b></td>
 <td align="right">37</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -801,7 +801,7 @@
 | 167 | [Julien Schmidt](https://github.com/julienschmidt) <sub>&#64;julienschmidt</sub> | **1,387** | 55 | <sub>Cologne, Germany</sub> |
 | 168 | [Aleksey Shipilëv](https://github.com/shipilev) <sub>&#64;shipilev</sub> | **1,378** | 76 | <sub>Potsdam, Germany</sub> |
 | 169 | [WESAM OTHMAN](https://github.com/wisamosman) <sub>&#64;wisamosman</sub> | **1,378** | 67 | <sub>Germany</sub> |
-| 170 | [Antonin RAFFIN](https://github.com/araffin) <sub>&#64;araffin</sub> | **1,375** | 91 | <sub>Munich</sub> |
+| 170 | [Antonin RAFFIN](https://github.com/araffin) <sub>&#64;araffin</sub> | **1,376** | 91 | <sub>Munich</sub> |
 | 171 | [Prepakis Georgios](https://github.com/kernelstub) <sub>&#64;kernelstub</sub> | **1,370** | 44 | <sub>Munich, Germany</sub> |
 | 172 | [Dat Tran](https://github.com/datitran) <sub>&#64;datitran</sub> | **1,366** | 68 | <sub>Berlin</sub> |
 | 173 | [Kevin Jahns](https://github.com/dmonad) <sub>&#64;dmonad</sub> | **1,363** | 46 | <sub>Berlin, Germany</sub> |
@@ -852,7 +852,7 @@
 | 218 | [Carmine Paolino](https://github.com/crmne) <sub>&#64;crmne</sub> | **1,139** | 168 | <sub>Berlin, Germany</sub> |
 | 219 | [Anna](https://github.com/annaveth) <sub>&#64;annaveth</sub> | **1,137** | 58 | <sub>Berlin</sub> |
 | 220 | [Lilith Wittmann](https://github.com/LilithWittmann) <sub>&#64;LilithWittmann</sub> | **1,132** | 47 | <sub>Berlin, Germany</sub> |
-| 221 | [Tim Schneeberger](https://github.com/timschneeb) <sub>&#64;timschneeb</sub> | **1,129** | 141 | <sub>Heidelberg, Germany</sub> |
+| 221 | [Tim Schneeberger](https://github.com/timschneeb) <sub>&#64;timschneeb</sub> | **1,130** | 141 | <sub>Heidelberg, Germany</sub> |
 | 222 | [Iliass Alami Qammouri](https://github.com/Anteste) <sub>&#64;Anteste</sub> | **1,128** | 26 | <sub>Germany</sub> |
 | 223 | [DevElevate](https://github.com/Zid95) <sub>&#64;Zid95</sub> | **1,126** | 1 | <sub>Germany</sub> |
 | 224 | [Aurelio Jargas](https://github.com/aureliojargas) <sub>&#64;aureliojargas</sub> | **1,121** | 88 | <sub>Ulm, Germany</sub> |
@@ -1313,8 +1313,8 @@
 | 663 | [Sasha Denisov](https://github.com/DenisovAV) <sub>&#64;DenisovAV</sub> | **482** | 81 | <sub>Berlin, Germany</sub> |
 | 664 | [Eugene W Myers Jr](https://github.com/thegenemyers) <sub>&#64;thegenemyers</sub> | **482** | 19 | <sub>Dresden, Germany</sub> |
 | 665 | [Clemens Vasters](https://github.com/clemensv) <sub>&#64;clemensv</sub> | **481** | 109 | <sub>Viersen, Germany</sub> |
-| 666 | [Rizvan](https://github.com/rizvan555) <sub>&#64;rizvan555</sub> | **481** | 91 | <sub>Germany</sub> |
-| 667 | [Theo M. Bulut](https://github.com/vertexclique) <sub>&#64;vertexclique</sub> | **480** | 147 | <sub>Berlin, Germany</sub> |
+| 666 | [Theo M. Bulut](https://github.com/vertexclique) <sub>&#64;vertexclique</sub> | **480** | 147 | <sub>Berlin, Germany</sub> |
+| 667 | [Rizvan](https://github.com/rizvan555) <sub>&#64;rizvan555</sub> | **480** | 91 | <sub>Germany</sub> |
 | 668 | [Sebastian Schuberth](https://github.com/sschuberth) <sub>&#64;sschuberth</sub> | **479** | 130 | <sub>Berlin, Germany</sub> |
 | 669 | [Laurin](https://github.com/n1ru4l) <sub>&#64;n1ru4l</sub> | **478** | 235 | <sub>BW, Germany</sub> |
 | 670 | [Jonas Plum](https://github.com/cugu) <sub>&#64;cugu</sub> | **477** | 8 | <sub>Munich, Germany</sub> |

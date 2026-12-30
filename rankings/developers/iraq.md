@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/arivanismail-05"><img src="https://avatars.githubusercontent.com/u/187494087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arivanismail-05"><b>Arivan Ismail</b></a><br><sub>&#64;arivanismail-05</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">11</td>
 <td><sub>Erbil</sub></td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/AmeerAmjed"><img src="https://avatars.githubusercontent.com/u/45900975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmeerAmjed"><b>Ameer Amjed</b></a><br><sub>&#64;AmeerAmjed</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,411 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 37 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

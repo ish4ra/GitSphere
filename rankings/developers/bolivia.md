@@ -185,16 +185,16 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/alvarosiles11"><img src="https://avatars.githubusercontent.com/u/61075383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles11"><b>Alvaro Siles Estrada</b></a><br><sub>&#64;alvarosiles11</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">42</td>
+<td><a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauforonda"><b>Mau Foronda</b></a><br><sub>&#64;mauforonda</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">122</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauforonda"><b>Mau Foronda</b></a><br><sub>&#64;mauforonda</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">122</td>
+<td><a href="https://github.com/alvarosiles11"><img src="https://avatars.githubusercontent.com/u/61075383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles11"><b>Alvaro Siles Estrada</b></a><br><sub>&#64;alvarosiles11</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">42</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>

@@ -812,9 +812,9 @@
 | 178 | [Emad Alblueshi](https://github.com/EmadAlblueshi) <sub>&#64;EmadAlblueshi</sub> | **8** | 24 | <sub>Kuwait</sub> |
 | 179 | [saud alansari](https://github.com/Alansaricodez) <sub>&#64;Alansaricodez</sub> | **8** | 15 | <sub>kuwait</sub> |
 | 180 | [Sania sohail](https://github.com/sania-tech) <sub>&#64;sania-tech</sub> | **8** | 15 | <sub>kuwait</sub> |
-| 181 | [Mahmudur Rahman](https://github.com/mroyon) <sub>&#64;mroyon</sub> | **8** | 13 | <sub>Kuwait</sub> |
-| 182 | [الوَليد](https://github.com/alwalxed) <sub>&#64;alwalxed</sub> | **8** | 12 | <sub>Kuwait</sub> |
-| 183 | [Usif](https://github.com/Im-Usif) <sub>&#64;Im-Usif</sub> | **8** | 12 | <sub>Kuwait</sub> |
+| 181 | [Usif](https://github.com/Im-Usif) <sub>&#64;Im-Usif</sub> | **8** | 13 | <sub>Kuwait</sub> |
+| 182 | [Mahmudur Rahman](https://github.com/mroyon) <sub>&#64;mroyon</sub> | **8** | 13 | <sub>Kuwait</sub> |
+| 183 | [الوَليد](https://github.com/alwalxed) <sub>&#64;alwalxed</sub> | **8** | 12 | <sub>Kuwait</sub> |
 | 184 | [Omar Alhaddad](https://github.com/alhaddado) <sub>&#64;alhaddado</sub> | **8** | 9 | <sub>Kuwait</sub> |
 | 185 | [Ahmad Aljamaan](https://github.com/Aljamaan-97) <sub>&#64;Aljamaan-97</sub> | **8** | 8 | <sub>Kuwait</sub> |
 | 186 | [Abdulaziz](https://github.com/abftinker) <sub>&#64;abftinker</sub> | **8** | 2 | <sub>Kuwait</sub> |

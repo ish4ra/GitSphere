@@ -122,23 +122,23 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">89</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">16</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/brandonT2002"><img src="https://avatars.githubusercontent.com/u/98117886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonT2002"><b>Brandon Tejaxún</b></a><br><sub>&#64;brandonT2002</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">56</td>
+<td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">89</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -1443,9 +1443,9 @@
 | 785 | [Ricardo Guevara](https://github.com/hayyrs66) <sub>&#64;hayyrs66</sub> | **8** | 38 | <sub>Guatemala</sub> |
 | 786 | [brandonsr](https://github.com/brandonsr) <sub>&#64;brandonsr</sub> | **8** | 36 | <sub>Guatemala</sub> |
 | 787 | [Jorge Figueroa (Guate)](https://github.com/JorgeFi18) <sub>&#64;JorgeFi18</sub> | **8** | 36 | <sub>Guatemala</sub> |
-| 788 | [Mario](https://github.com/MMP119) <sub>&#64;MMP119</sub> | **8** | 35 | <sub>Guatemala</sub> |
-| 789 | [JoselynGuitz](https://github.com/josstech-boop) <sub>&#64;josstech-boop</sub> | **8** | 34 | <sub>Guatemala</sub> |
-| 790 | [Juan J. Rodas](https://github.com/jRodas497) <sub>&#64;jRodas497</sub> | **8** | 34 | <sub>Guatemala</sub> |
+| 788 | [Juan J. Rodas](https://github.com/jRodas497) <sub>&#64;jRodas497</sub> | **8** | 36 | <sub>Guatemala</sub> |
+| 789 | [Mario](https://github.com/MMP119) <sub>&#64;MMP119</sub> | **8** | 35 | <sub>Guatemala</sub> |
+| 790 | [JoselynGuitz](https://github.com/josstech-boop) <sub>&#64;josstech-boop</sub> | **8** | 34 | <sub>Guatemala</sub> |
 | 791 | [Bayron Cuá](https://github.com/bayronq) <sub>&#64;bayronq</sub> | **8** | 33 | <sub>Guatemala</sub> |
 | 792 | [Erick Oliva](https://github.com/erikzon) <sub>&#64;erikzon</sub> | **8** | 33 | <sub>Guatemala</sub> |
 | 793 | [Alvaro Enrique Ruano](https://github.com/aruanoguate) <sub>&#64;aruanoguate</sub> | **8** | 31 | <sub>Guatemala City</sub> |

@@ -1014,15 +1014,15 @@
 | 372 | [Han YANG](https://github.com/yang-han) <sub>&#64;yang-han</sub> | **119** | 49 | <sub>Hong Kong</sub> |
 | 373 | [Jimmy Chu](https://github.com/jimmychu0807) <sub>&#64;jimmychu0807</sub> | **119** | 41 | <sub>Hong Kong SAR</sub> |
 | 374 | [You Zhiyuan](https://github.com/zhiyuanyou) <sub>&#64;zhiyuanyou</sub> | **119** | 25 | <sub>Hong Kong</sub> |
-| 375 | [darkcl](https://github.com/darkcl) <sub>&#64;darkcl</sub> | **118** | 243 | <sub>Hong Kong</sub> |
-| 376 | [Tianlin Zhang](https://github.com/skywoodsz) <sub>&#64;skywoodsz</sub> | **118** | 69 | <sub>Hong Kong</sub> |
-| 377 | [Jintao Lin](https://github.com/dreamerlin) <sub>&#64;dreamerlin</sub> | **118** | 38 | <sub>Hong Kong</sub> |
-| 378 | [cchen-cc](https://github.com/cchen-cc) <sub>&#64;cchen-cc</sub> | **118** | 19 | <sub>Hong Kong</sub> |
-| 379 | [Mengzhao Chen](https://github.com/ChenMnZ) <sub>&#64;ChenMnZ</sub> | **118** | 9 | <sub>Hong Kong</sub> |
+| 375 | [Tianlin Zhang](https://github.com/skywoodsz) <sub>&#64;skywoodsz</sub> | **118** | 69 | <sub>Hong Kong</sub> |
+| 376 | [Jintao Lin](https://github.com/dreamerlin) <sub>&#64;dreamerlin</sub> | **118** | 38 | <sub>Hong Kong</sub> |
+| 377 | [cchen-cc](https://github.com/cchen-cc) <sub>&#64;cchen-cc</sub> | **118** | 19 | <sub>Hong Kong</sub> |
+| 378 | [Mengzhao Chen](https://github.com/ChenMnZ) <sub>&#64;ChenMnZ</sub> | **118** | 9 | <sub>Hong Kong</sub> |
+| 379 | [darkcl](https://github.com/darkcl) <sub>&#64;darkcl</sub> | **117** | 243 | <sub>Hong Kong</sub> |
 | 380 | [XU, Yan (Yana)](https://github.com/yana-xuyan) <sub>&#64;yana-xuyan</sub> | **117** | 34 | <sub>Hong Kong</sub> |
 | 381 | [Samuel Tang](https://github.com/samueltangz) <sub>&#64;samueltangz</sub> | **117** | 19 | <sub>Hong Kong</sub> |
 | 382 | [James Wang](https://github.com/JamesWangDev) <sub>&#64;JamesWangDev</sub> | **117** | 16 | <sub>Hong Kong</sub> |
-| 383 | [Abby](https://github.com/abbychau) <sub>&#64;abbychau</sub> | **116** | 287 | <sub>Tokyo / Hong Kong</sub> |
+| 383 | [Abby](https://github.com/abbychau) <sub>&#64;abbychau</sub> | **116** | 288 | <sub>Tokyo / Hong Kong</sub> |
 | 384 | [Ha Dinh Phu](https://github.com/hadjnhphu) <sub>&#64;hadjnhphu</sub> | **116** | 2 | <sub>Hongkong</sub> |
 | 385 | [ShawTim](https://github.com/ShawTim) <sub>&#64;ShawTim</sub> | **115** | 49 | <sub>Hong Kong</sub> |
 | 386 | [Wei Huang](https://github.com/Aaronhuang-778) <sub>&#64;Aaronhuang-778</sub> | **115** | 28 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

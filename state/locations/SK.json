@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:09:02.770Z",
 "terms": {"count":150,"fingerprint":"150:8282c559"},
-"termIndex": 20,
+"termIndex": 21,
 "specIndex": 1,
-"active": {"term":"Bratislava","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T00:31:04.364Z","stats":{"pages":3}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":486,"pages":397,"accounts":14507},
-"updatedAt": "2026-12-30T00:31:04.364Z"
+"stats": {"requests":492,"pages":403,"accounts":14714},
+"updatedAt": "2026-12-30T02:24:08.436Z"
 }

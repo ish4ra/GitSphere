@@ -1467,21 +1467,21 @@
 | 809 | [yahyokhoja](https://github.com/yahyokhoja) <sub>&#64;yahyokhoja</sub> | **0** | 25 | <sub>tajikistan</sub> |
 | 810 | [Alijon](https://github.com/alert3002) <sub>&#64;alert3002</sub> | **0** | 21 | <sub>Tajikistan</sub> |
 | 811 | [Safarzoda Yusuf](https://github.com/nmmm24052-hash) <sub>&#64;nmmm24052-hash</sub> | **0** | 18 | <sub>Tajikistan</sub> |
-| 812 | [Drcx&#95;Dev](https://github.com/Drcx-Dev) <sub>&#64;Drcx-Dev</sub> | **0** | 16 | <sub>Tajikistan,Dushanbe</sub> |
-| 813 | [Idris](https://github.com/idrris-codes) <sub>&#64;idrris-codes</sub> | **0** | 16 | <sub>Dushanbe, Tajikistan</sub> |
-| 814 | [Nusratullah](https://github.com/Nusratulloh001) <sub>&#64;Nusratulloh001</sub> | **0** | 16 | <sub>Tajikistan</sub> |
-| 815 | [amnotthatguypal](https://github.com/spidermn2099) <sub>&#64;spidermn2099</sub> | **0** | 16 | <sub>Таджикистан</sub> |
-| 816 | [Azamat Farmonov](https://github.com/FarmonovAzamat) <sub>&#64;FarmonovAzamat</sub> | **0** | 15 | <sub>Dushanbe</sub> |
-| 817 | [Nick](https://github.com/horexdev) <sub>&#64;horexdev</sub> | **0** | 15 | <sub>Tajikistan</sub> |
-| 818 | [S Muxammad](https://github.com/INFINITE-PY) <sub>&#64;INFINITE-PY</sub> | **0** | 15 | <sub>Таджикистан</sub> |
-| 819 | [tw1nz](https://github.com/Musi596) <sub>&#64;Musi596</sub> | **0** | 15 | <sub>Tajikistan,Dushanbe</sub> |
-| 820 | [Fakhridin Ibragimov](https://github.com/neyron357-boop) <sub>&#64;neyron357-boop</sub> | **0** | 15 | <sub>Tajikistan</sub> |
-| 821 | [olim50](https://github.com/olim50) <sub>&#64;olim50</sub> | **0** | 15 | <sub>Dushanbe, Tajikistan</sub> |
-| 822 | [Iso](https://github.com/webdeveloperprogrammer2-eng) <sub>&#64;webdeveloperprogrammer2-eng</sub> | **0** | 15 | <sub>Tajikistan</sub> |
-| 823 | [Расулов Алиджон](https://github.com/alirasssulov-crypto) <sub>&#64;alirasssulov-crypto</sub> | **0** | 14 | <sub>Dushanbe, Tajikistan</sub> |
-| 824 | [Жахонгир Джураев](https://github.com/JahongirJuraev) <sub>&#64;JahongirJuraev</sub> | **0** | 14 | <sub>Таджикистан</sub> |
-| 825 | [Parviz](https://github.com/MkGold-Programmist) <sub>&#64;MkGold-Programmist</sub> | **0** | 14 | <sub>Tajikistan</sub> |
-| 826 | [Shokhrukh Otabekov](https://github.com/ShOtabekov) <sub>&#64;ShOtabekov</sub> | **0** | 14 | <sub>Khujand, Tajikistan</sub> |
+| 812 | [Shokhrukh Otabekov](https://github.com/ShOtabekov) <sub>&#64;ShOtabekov</sub> | **0** | 17 | <sub>Khujand, Tajikistan</sub> |
+| 813 | [Drcx&#95;Dev](https://github.com/Drcx-Dev) <sub>&#64;Drcx-Dev</sub> | **0** | 16 | <sub>Tajikistan,Dushanbe</sub> |
+| 814 | [Idris](https://github.com/idrris-codes) <sub>&#64;idrris-codes</sub> | **0** | 16 | <sub>Dushanbe, Tajikistan</sub> |
+| 815 | [Nusratullah](https://github.com/Nusratulloh001) <sub>&#64;Nusratulloh001</sub> | **0** | 16 | <sub>Tajikistan</sub> |
+| 816 | [amnotthatguypal](https://github.com/spidermn2099) <sub>&#64;spidermn2099</sub> | **0** | 16 | <sub>Таджикистан</sub> |
+| 817 | [Azamat Farmonov](https://github.com/FarmonovAzamat) <sub>&#64;FarmonovAzamat</sub> | **0** | 15 | <sub>Dushanbe</sub> |
+| 818 | [Nick](https://github.com/horexdev) <sub>&#64;horexdev</sub> | **0** | 15 | <sub>Tajikistan</sub> |
+| 819 | [S Muxammad](https://github.com/INFINITE-PY) <sub>&#64;INFINITE-PY</sub> | **0** | 15 | <sub>Таджикистан</sub> |
+| 820 | [tw1nz](https://github.com/Musi596) <sub>&#64;Musi596</sub> | **0** | 15 | <sub>Tajikistan,Dushanbe</sub> |
+| 821 | [Fakhridin Ibragimov](https://github.com/neyron357-boop) <sub>&#64;neyron357-boop</sub> | **0** | 15 | <sub>Tajikistan</sub> |
+| 822 | [olim50](https://github.com/olim50) <sub>&#64;olim50</sub> | **0** | 15 | <sub>Dushanbe, Tajikistan</sub> |
+| 823 | [Iso](https://github.com/webdeveloperprogrammer2-eng) <sub>&#64;webdeveloperprogrammer2-eng</sub> | **0** | 15 | <sub>Tajikistan</sub> |
+| 824 | [Расулов Алиджон](https://github.com/alirasssulov-crypto) <sub>&#64;alirasssulov-crypto</sub> | **0** | 14 | <sub>Dushanbe, Tajikistan</sub> |
+| 825 | [Жахонгир Джураев](https://github.com/JahongirJuraev) <sub>&#64;JahongirJuraev</sub> | **0** | 14 | <sub>Таджикистан</sub> |
+| 826 | [Parviz](https://github.com/MkGold-Programmist) <sub>&#64;MkGold-Programmist</sub> | **0** | 14 | <sub>Tajikistan</sub> |
 | 827 | [Emomali Abdulloev](https://github.com/texnik-texnik) <sub>&#64;texnik-texnik</sub> | **0** | 14 | <sub>Tajikistan</sub> |
 | 828 | [Musoev Muhammadjon](https://github.com/MuhammadMusa1) <sub>&#64;MuhammadMusa1</sub> | **0** | 13 | <sub>Таджикистан</sub> |
 | 829 | [Zuhur](https://github.com/orifzodazuhur2-spec) <sub>&#64;orifzodazuhur2-spec</sub> | **0** | 13 | <sub>Tajikistan</sub> |
