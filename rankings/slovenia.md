@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-router-flux"><b>aksonov/react-native-router-flux</b></a><br><sub>The first declarative React Native router</sub></td>
-<td align="right"><b>8,902</b></td>
-<td align="right">2,053</td>
+<td align="right"><b>8,903</b></td>
+<td align="right">2,051</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AndrewStetsenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation"><b>AndrewStetsenko/tech-jobs-with-relocation</b></a><br><sub>All-in-one guide to getting a tech job abroad 🌎</sub></td>
-<td align="right"><b>4,624</b></td>
+<td align="right"><b>4,627</b></td>
 <td align="right">478</td>
 <td>—</td>
 </tr>

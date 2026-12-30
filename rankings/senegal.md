@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/iib0011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iib0011/omni-tools"><b>iib0011/omni-tools</b></a><br><sub>Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utili…</sub></td>
-<td align="right"><b>10,998</b></td>
-<td align="right">813</td>
+<td align="right"><b>11,019</b></td>
+<td align="right">818</td>
 <td>TypeScript</td>
 </tr>
 <tr>

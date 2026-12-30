@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/asciimoo"><img src="https://avatars.githubusercontent.com/u/20240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asciimoo"><b>Adam Tauber</b></a><br><sub>&#64;asciimoo</sub></td>
-<td align="right"><b>1,544</b></td>
+<td align="right"><b>1,546</b></td>
 <td align="right">79</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/pqoqubbw"><img src="https://avatars.githubusercontent.com/u/71014515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pqoqubbw"><b>dmytro</b></a><br><sub>&#64;pqoqubbw</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">24</td>
 <td><sub>Hungary, Budapest</sub></td>
 </tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugadani"><b>Dániel Buga</b></a><br><sub>&#64;bugadani</sub></td>
 <td align="right"><b>149</b></td>
-<td align="right">176</td>
+<td align="right">178</td>
 <td><sub>Budapest, HU</sub></td>
 </tr>
 <tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,440 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,437 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

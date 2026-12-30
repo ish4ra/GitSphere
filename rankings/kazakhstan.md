@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/memreduct"><b>henrypp/memreduct</b></a><br><sub>Lightweight real-time memory management application to monitor and clean system memory on your computer.</sub></td>
-<td align="right"><b>11,929</b></td>
-<td align="right">671</td>
+<td align="right"><b>11,985</b></td>
+<td align="right">672</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/simplewall"><b>henrypp/simplewall</b></a><br><sub>Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer.</sub></td>
-<td align="right"><b>9,554</b></td>
-<td align="right">684</td>
+<td align="right"><b>9,575</b></td>
+<td align="right">685</td>
 <td>C</td>
 </tr>
 <tr>
@@ -54,20 +54,20 @@
 <td align="right">5</td>
 <td><img src="https://github.com/adilkhash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilkhash/Data-Engineering-HowTo"><b>adilkhash/Data-Engineering-HowTo</b></a><br><sub>A list of useful resources to learn Data Engineering from scratch</sub></td>
 <td align="right"><b>4,059</b></td>
-<td align="right">575</td>
+<td align="right">574</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/asm"><b>0xAX/asm</b></a><br><sub>Learning assembly for Linux x86&#95;64</sub></td>
-<td align="right"><b>3,693</b></td>
-<td align="right">396</td>
+<td align="right"><b>3,695</b></td>
+<td align="right">397</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/iOS-11-by-Examples"><b>artemnovichkov/iOS-11-by-Examples</b></a><br><sub>👨🏻💻 Examples of new iOS 11 APIs</sub></td>
-<td align="right"><b>3,280</b></td>
+<td align="right"><b>3,279</b></td>
 <td align="right">298</td>
 <td>Swift</td>
 </tr>

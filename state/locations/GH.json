@@ -6,9 +6,9 @@
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Ghana","kind":"organizations","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T03:05:42.610Z","stats":{"splits":26,"leaves":25,"pages":31}},
+"active": {"term":"Ghana","kind":"organizations","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T03:05:42.610Z","stats":{"splits":27,"leaves":26,"pages":36}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":434,"pages":365,"accounts":15509},
+"stats": {"requests":440,"pages":370,"accounts":15711},
 "updatedAt": "2026-12-28T03:05:42.610Z"
 }

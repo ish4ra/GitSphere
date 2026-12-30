@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/kleampa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleampa/not-paid"><b>kleampa/not-paid</b></a><br><sub>Client did not pay? Add opacity to the body tag and decrease it every day until their site completely fades away</sub></td>
-<td align="right"><b>15,691</b></td>
+<td align="right"><b>15,689</b></td>
 <td align="right">1,027</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/mishoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishoo/UglifyJS"><b>mishoo/UglifyJS</b></a><br><sub>JavaScript parser / mangler / compressor / beautifier toolkit</sub></td>
-<td align="right"><b>13,360</b></td>
+<td align="right"><b>13,362</b></td>
 <td align="right">1,221</td>
 <td>JavaScript</td>
 </tr>
@@ -75,14 +75,14 @@
 <td align="right">8</td>
 <td><img src="https://github.com/serbanghita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serbanghita/Mobile-Detect"><b>serbanghita/Mobile-Detect</b></a><br><sub>Mobile&#95;Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent strin…</sub></td>
 <td align="right"><b>10,684</b></td>
-<td align="right">2,575</td>
+<td align="right">2,573</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,907</b></td>
-<td align="right">554</td>
+<td align="right"><b>8,917</b></td>
+<td align="right">553</td>
 <td>Batchfile</td>
 </tr>
 <tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/canvas-ui"><b>DavidHDev/canvas-ui</b></a><br><sub>A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.</sub></td>
-<td align="right"><b>6,129</b></td>
-<td align="right">309</td>
+<td align="right"><b>6,180</b></td>
+<td align="right">313</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/alin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alin23/Lunar"><b>alin23/Lunar</b></a><br><sub>Intelligent adaptive brightness for your external monitors</sub></td>
-<td align="right"><b>5,749</b></td>
+<td align="right"><b>5,750</b></td>
 <td align="right">151</td>
 <td>Swift</td>
 </tr>
@@ -110,42 +110,42 @@
 <td align="right">13</td>
 <td><img src="https://github.com/soketi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soketi/soketi"><b>soketi/soketi</b></a><br><sub>Next-gen, Pusher-compatible, open-source WebSockets server. Simple, fast, and resilient. 📣</sub></td>
 <td align="right"><b>5,638</b></td>
-<td align="right">362</td>
+<td align="right">361</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/froala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/froala/wysiwyg-editor"><b>froala/wysiwyg-editor</b></a><br><sub>The next generation Javascript WYSIWYG HTML Editor.</sub></td>
-<td align="right"><b>5,395</b></td>
+<td align="right"><b>5,398</b></td>
 <td align="right">4</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/dramatiq"><b>Bogdanp/dramatiq</b></a><br><sub>A fast and reliable background task processing library for Python 3.</sub></td>
-<td align="right"><b>5,347</b></td>
-<td align="right">391</td>
+<td align="right"><b>5,348</b></td>
+<td align="right">392</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/vue-bits"><b>DavidHDev/vue-bits</b></a><br><sub>An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable…</sub></td>
-<td align="right"><b>4,747</b></td>
-<td align="right">190</td>
+<td align="right"><b>4,749</b></td>
+<td align="right">192</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/danburzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danburzo/percollate"><b>danburzo/percollate</b></a><br><sub>A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs.</sub></td>
-<td align="right"><b>4,705</b></td>
+<td align="right"><b>4,706</b></td>
 <td align="right">175</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
-<td align="right"><b>4,500</b></td>
-<td align="right">1,132</td>
+<td align="right"><b>4,507</b></td>
+<td align="right">1,140</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>4,196</b></td>
-<td align="right">396</td>
+<td align="right"><b>4,228</b></td>
+<td align="right">401</td>
 <td>—</td>
 </tr>
 <tr>
@@ -186,21 +186,21 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,294</b></td>
-<td align="right">349</td>
+<td align="right"><b>3,300</b></td>
+<td align="right">352</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
-<td align="right"><b>3,276</b></td>
-<td align="right">146</td>
+<td align="right"><b>3,278</b></td>
+<td align="right">150</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
-<td align="right"><b>3,239</b></td>
+<td align="right"><b>3,240</b></td>
 <td align="right">942</td>
 <td>Markdown</td>
 </tr>

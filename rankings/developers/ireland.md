@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/joreilly"><img src="https://avatars.githubusercontent.com/u/6302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joreilly"><b>John O&#39;Reilly</b></a><br><sub>&#64;joreilly</sub></td>
-<td align="right"><b>2,531</b></td>
+<td align="right"><b>2,532</b></td>
 <td align="right">67</td>
 <td><sub>Galway, Ireland</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/garmeeh"><img src="https://avatars.githubusercontent.com/u/13333582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garmeeh"><b>Gary Meehan</b></a><br><sub>&#64;garmeeh</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">72</td>
 <td><sub>Wexford, Ireland</sub></td>
 </tr>
@@ -875,12 +875,12 @@
 | 241 | [Gustavo Pagani](https://github.com/luizgrp) <sub>&#64;luizgrp</sub> | **149** | 11 | <sub>Dublin, Ireland</sub> |
 | 242 | [Bruno Meilick](https://github.com/bnomei) <sub>&#64;bnomei</sub> | **148** | 148 | <sub>Ireland</sub> |
 | 243 | [Raul Portales](https://github.com/plattysoft) <sub>&#64;plattysoft</sub> | **148** | 29 | <sub>Dublin</sub> |
-| 244 | [Le-Nam Tran](https://github.com/tranlenam) <sub>&#64;tranlenam</sub> | **147** | 34 | <sub>Dublin Ireland</sub> |
-| 245 | [Joe Desbonnet](https://github.com/jdesbonnet) <sub>&#64;jdesbonnet</sub> | **146** | 112 | <sub>Galway, Ireland</sub> |
-| 246 | [Oguzhan](https://github.com/oguzhane) <sub>&#64;oguzhane</sub> | **146** | 77 | <sub>Dublin</sub> |
-| 247 | [Eugene Kenny](https://github.com/eugeneius) <sub>&#64;eugeneius</sub> | **146** | 74 | <sub>Dublin, Ireland</sub> |
-| 248 | [Akshay Katyal](https://github.com/MrDHat) <sub>&#64;MrDHat</sub> | **146** | 59 | <sub>Dublin, Ireland</sub> |
-| 249 | [Andressa Cabistani](https://github.com/andressadotpy) <sub>&#64;andressadotpy</sub> | **146** | 44 | <sub>Waterford, Ireland</sub> |
+| 244 | [Andressa Cabistani](https://github.com/andressadotpy) <sub>&#64;andressadotpy</sub> | **147** | 44 | <sub>Waterford, Ireland</sub> |
+| 245 | [Le-Nam Tran](https://github.com/tranlenam) <sub>&#64;tranlenam</sub> | **147** | 34 | <sub>Dublin Ireland</sub> |
+| 246 | [Joe Desbonnet](https://github.com/jdesbonnet) <sub>&#64;jdesbonnet</sub> | **146** | 112 | <sub>Galway, Ireland</sub> |
+| 247 | [Oguzhan](https://github.com/oguzhane) <sub>&#64;oguzhane</sub> | **146** | 77 | <sub>Dublin</sub> |
+| 248 | [Eugene Kenny](https://github.com/eugeneius) <sub>&#64;eugeneius</sub> | **146** | 74 | <sub>Dublin, Ireland</sub> |
+| 249 | [Akshay Katyal](https://github.com/MrDHat) <sub>&#64;MrDHat</sub> | **146** | 59 | <sub>Dublin, Ireland</sub> |
 | 250 | [Weeb Labs](https://github.com/WeebLabs) <sub>&#64;WeebLabs</sub> | **146** | 39 | <sub>Ireland</sub> |
 
 </details>
@@ -1669,7 +1669,7 @@
 | Dublin | 526 | ████████ | #5 <a href="https://github.com/tashfeenahmed">&#64;tashfeenahmed</a> |
 | Cork | 45 | ▋ | #24 <a href="https://github.com/mp3guy">&#64;mp3guy</a> |
 | Galway | 19 | ▎ | #6 <a href="https://github.com/joreilly">&#64;joreilly</a> |
-| Waterford | 12 | ▏ | #249 <a href="https://github.com/andressadotpy">&#64;andressadotpy</a> |
+| Waterford | 12 | ▏ | #244 <a href="https://github.com/andressadotpy">&#64;andressadotpy</a> |
 | Dublin - Ireland | 10 | ▏ | #26 <a href="https://github.com/Prdsilva80">&#64;Prdsilva80</a> |
 | Limerick | 7 | ▏ | #120 <a href="https://github.com/ChiragAgg5k">&#64;ChiragAgg5k</a> |
 | Dublin Ireland | 6 | ▏ | #63 <a href="https://github.com/soub4i">&#64;soub4i</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,455 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

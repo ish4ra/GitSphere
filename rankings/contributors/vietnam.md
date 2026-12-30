@@ -476,7 +476,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/Khangtran94"><img src="https://avatars.githubusercontent.com/u/146164801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khangtran94"><b>Khang Tran</b></a><br><sub>&#64;Khangtran94 · 156 followers</sub></td>
+<td><a href="https://github.com/Khangtran94"><img src="https://avatars.githubusercontent.com/u/146164801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khangtran94"><b>Khang Tran</b></a><br><sub>&#64;Khangtran94 · 149 followers</sub></td>
 <td align="right"><b>2,965</b></td>
 <td align="right">2,915</td>
 <td align="right">4</td>
@@ -1265,83 +1265,83 @@
 | 421 | [Nguyễn Quang Tú](https://github.com/qtu11) <sub>&#64;qtu11</sub> | **282** | 183 | 0 | 0 | 0 |
 | 422 | [Nhân](https://github.com/nhanb) <sub>&#64;nhanb</sub> | **280** | 277 | 1 | 0 | 0 |
 | 423 | [Dan Teddy](https://github.com/bonniss) <sub>&#64;bonniss</sub> | **276** | 232 | 25 | 0 | 1 |
-| 424 | [JellyTran](https://github.com/ngochangjelly) <sub>&#64;ngochangjelly</sub> | **274** | 273 | 0 | 0 | 0 |
-| 425 | [Nguyen Trong Nghia](https://github.com/nghianguyen7171) <sub>&#64;nghianguyen7171</sub> | **272** | 252 | 0 | 0 | 0 |
-| 426 | [TAn](https://github.com/tankvn) <sub>&#64;tankvn</sub> | **270** | 269 | 0 | 0 | 0 |
-| 427 | [Duong Cong Cuong](https://github.com/coung21) <sub>&#64;coung21</sub> | **269** | 234 | 21 | 0 | 1 |
-| 428 | [Victor Tran](https://github.com/tranvictor) <sub>&#64;tranvictor</sub> | **268** | 183 | 85 | 0 | 0 |
-| 429 | [Near Huscarl](https://github.com/NearHuscarl) <sub>&#64;NearHuscarl</sub> | **267** | 263 | 0 | 0 | 3 |
-| 430 | [Duc Anh Babim](https://github.com/babim) <sub>&#64;babim</sub> | **265** | 262 | 1 | 0 | 1 |
-| 431 | [Hien Nguyen](https://github.com/hiennguyen92) <sub>&#64;hiennguyen92</sub> | **262** | 248 | 10 | 0 | 0 |
-| 432 | [Tony Tin Nguyen](https://github.com/nguyenquangtin) <sub>&#64;nguyenquangtin</sub> | **262** | 174 | 72 | 0 | 6 |
-| 433 | [Kiet Le](https://github.com/zenkiet) <sub>&#64;zenkiet</sub> | **257** | 213 | 21 | 3 | 0 |
-| 434 | [Thoai Nguyen](https://github.com/bonnguyenitc) <sub>&#64;bonnguyenitc</sub> | **254** | 237 | 0 | 0 | 0 |
-| 435 | [Trần Nhật Phi](https://github.com/TranNhatPhi) <sub>&#64;TranNhatPhi</sub> | **253** | 204 | 13 | 0 | 2 |
-| 436 | [Paul Aan](https://github.com/weburnit) <sub>&#64;weburnit</sub> | **252** | 241 | 7 | 0 | 1 |
-| 437 | [Dang (Daniel) Pham Minh](https://github.com/perfogic) <sub>&#64;perfogic</sub> | **251** | 83 | 111 | 18 | 22 |
-| 438 | [Kyaw Zin Linn](https://github.com/Kyawkk) <sub>&#64;Kyawkk</sub> | **246** | 234 | 1 | 0 | 0 |
-| 439 | [Minh DNS (Di Ngu Som)](https://github.com/DxcMint868) <sub>&#64;DxcMint868</sub> | **246** | 219 | 11 | 1 | 2 |
-| 440 | [Myo Myat Aung](https://github.com/MyoMyatAung) <sub>&#64;MyoMyatAung</sub> | **244** | 179 | 13 | 0 | 0 |
-| 441 | [Bang Dao](https://github.com/squallcs12) <sub>&#64;squallcs12</sub> | **242** | 236 | 1 | 0 | 0 |
-| 442 | [Nguyễn Tiến Tài](https://github.com/fdhhhdjd) <sub>&#64;fdhhhdjd</sub> | **242** | 223 | 2 | 0 | 0 |
-| 443 | [Kriss Bui](https://github.com/TriSBie) <sub>&#64;TriSBie</sub> | **241** | 212 | 9 | 0 | 0 |
-| 444 | [Tuong-Minh (Mike) Vo](https://github.com/miketvo) <sub>&#64;miketvo</sub> | **238** | 224 | 9 | 3 | 0 |
-| 445 | [Cong Luan Tran](https://github.com/CongLuanTran) <sub>&#64;CongLuanTran</sub> | **238** | 161 | 34 | 24 | 8 |
-| 446 | [Duy Bui](https://github.com/kidclone3) <sub>&#64;kidclone3</sub> | **238** | 152 | 22 | 1 | 14 |
-| 447 | [Thanh Sang](https://github.com/tsdocode) <sub>&#64;tsdocode</sub> | **235** | 209 | 9 | 1 | 2 |
-| 448 | [Trần Hữu Minh](https://github.com/minhth1905) <sub>&#64;minhth1905</sub> | **233** | 200 | 30 | 0 | 0 |
-| 449 | [GalaxyVN](https://github.com/Galaxy-VN) <sub>&#64;Galaxy-VN</sub> | **233** | 197 | 18 | 1 | 1 |
-| 450 | [Minh Hiệp](https://github.com/daominhhiep) <sub>&#64;daominhhiep</sub> | **233** | 162 | 59 | 0 | 0 |
-| 451 | [Trang Le](https://github.com/bytrangle) <sub>&#64;bytrangle</sub> | **231** | 195 | 16 | 0 | 8 |
-| 452 | [DinDun](https://github.com/shaikowannasleep) <sub>&#64;shaikowannasleep</sub> | **231** | 190 | 4 | 0 | 4 |
-| 453 | [Cuong. Duong Manh](https://github.com/cuongpiger) <sub>&#64;cuongpiger</sub> | **231** | 185 | 32 | 0 | 7 |
-| 454 | [NguyenTheQuang](https://github.com/quangdz1704) <sub>&#64;quangdz1704</sub> | **230** | 188 | 0 | 10 | 0 |
-| 455 | [Tuan Tran](https://github.com/TropicalDog17) <sub>&#64;TropicalDog17</sub> | **229** | 19 | 167 | 18 | 1 |
-| 456 | [Nguyen Tri Dinh](https://github.com/dinhtnguyenn) <sub>&#64;dinhtnguyenn</sub> | **226** | 219 | 0 | 0 | 0 |
-| 457 | [Nguyen Thuong Hai](https://github.com/kmille36) <sub>&#64;kmille36</sub> | **226** | 208 | 0 | 0 | 2 |
-| 458 | [Lê Bảo Duy](https://github.com/vnlebaoduy) <sub>&#64;vnlebaoduy</sub> | **226** | 103 | 103 | 0 | 12 |
-| 459 | [Nguyễn Công Dũng](https://github.com/DungGramer) <sub>&#64;DungGramer</sub> | **225** | 199 | 7 | 0 | 15 |
-| 460 | [VinhHuuTran](https://github.com/tranhuuvinh1109) <sub>&#64;tranhuuvinh1109</sub> | **225** | 195 | 25 | 0 | 0 |
-| 461 | [Ng. Nhật Quang](https://github.com/ngnquanq) <sub>&#64;ngnquanq</sub> | **223** | 209 | 6 | 0 | 0 |
-| 462 | [luongwnv](https://github.com/luongwnv) <sub>&#64;luongwnv</sub> | **222** | 209 | 0 | 0 | 0 |
-| 463 | [magicstone1412](https://github.com/magicstone1412) <sub>&#64;magicstone1412</sub> | **222** | 200 | 2 | 0 | 3 |
-| 464 | [William Li](https://github.com/williamlisci) <sub>&#64;williamlisci</sub> | **222** | 118 | 1 | 1 | 1 |
-| 465 | [Hưng Phú](https://github.com/phunlh2001) <sub>&#64;phunlh2001</sub> | **219** | 203 | 1 | 0 | 2 |
-| 466 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **219** | 172 | 19 | 17 | 4 |
-| 467 | [Captain Corgi](https://github.com/captain-corgi) <sub>&#64;captain-corgi</sub> | **219** | 143 | 53 | 5 | 1 |
-| 468 | [Thao le](https://github.com/thaolt) <sub>&#64;thaolt</sub> | **216** | 191 | 4 | 0 | 1 |
-| 469 | [Tùng Lâm Nguyễn Bá](https://github.com/Ngxba) <sub>&#64;Ngxba</sub> | **215** | 176 | 23 | 0 | 9 |
-| 470 | [Tu Hoang Minh](https://github.com/tu-hm) <sub>&#64;tu-hm</sub> | **212** | 193 | 1 | 2 | 0 |
-| 471 | [Christopher Le](https://github.com/chrislevn) <sub>&#64;chrislevn</sub> | **212** | 173 | 33 | 0 | 0 |
-| 472 | [NCoder](https://github.com/n-c0d3r) <sub>&#64;n-c0d3r</sub> | **211** | 205 | 2 | 0 | 0 |
-| 473 | [Alex Ngo](https://github.com/alexngo09092k) <sub>&#64;alexngo09092k</sub> | **208** | 199 | 0 | 0 | 1 |
-| 474 | [Hao Lee](https://github.com/occbuu) <sub>&#64;occbuu</sub> | **208** | 169 | 0 | 0 | 0 |
-| 475 | [Del](https://github.com/delatbabel) <sub>&#64;delatbabel</sub> | **208** | 134 | 50 | 15 | 3 |
-| 476 | [0x1a0f4](https://github.com/AlphaNecron) <sub>&#64;AlphaNecron</sub> | **206** | 161 | 10 | 1 | 18 |
-| 477 | [Ngoc Long](https://github.com/longtk26) <sub>&#64;longtk26</sub> | **205** | 178 | 9 | 0 | 3 |
-| 478 | [Nguyen Thanh Dat (KumoD)](https://github.com/datnt19213) <sub>&#64;datnt19213</sub> | **199** | 174 | 1 | 0 | 0 |
-| 479 | [Khiem Doan](https://github.com/khiemdoan) <sub>&#64;khiemdoan</sub> | **199** | 125 | 52 | 0 | 0 |
-| 480 | [Phạm Minh Hoàng](https://github.com/hoangpm) <sub>&#64;hoangpm</sub> | **199** | 99 | 0 | 0 | 0 |
-| 481 | [Thanh Pham](https://github.com/zlatanpham) <sub>&#64;zlatanpham</sub> | **198** | 176 | 15 | 0 | 0 |
-| 482 | [Thaycacac](https://github.com/thaycacac) <sub>&#64;thaycacac</sub> | **197** | 152 | 32 | 1 | 2 |
-| 483 | [Loc Nguyen](https://github.com/vinhloc30796) <sub>&#64;vinhloc30796</sub> | **197** | 142 | 51 | 0 | 0 |
-| 484 | [Tuan Luong](https://github.com/r0b0t3d) <sub>&#64;r0b0t3d</sub> | **195** | 183 | 2 | 0 | 1 |
-| 485 | [Nguyễn Đức Chiến](https://github.com/nobiit) <sub>&#64;nobiit</sub> | **195** | 176 | 16 | 0 | 0 |
-| 486 | [Duy Le Hong - MSc.IT Hust](https://github.com/DuyLeHong) <sub>&#64;DuyLeHong</sub> | **194** | 124 | 37 | 0 | 3 |
-| 487 | [PharmApp Ecosystem](https://github.com/nghiencuuthuoc) <sub>&#64;nghiencuuthuoc</sub> | **192** | 149 | 0 | 0 | 0 |
-| 488 | [Babybluess](https://github.com/Babybluess) <sub>&#64;Babybluess</sub> | **192** | 87 | 6 | 0 | 0 |
-| 489 | [Nguyen Dang Khoa](https://github.com/wentallout) <sub>&#64;wentallout</sub> | **191** | 179 | 4 | 0 | 1 |
-| 490 | [Kang](https://github.com/khengyun) <sub>&#64;khengyun</sub> | **190** | 143 | 17 | 0 | 0 |
-| 491 | [Lê Hữu Niên](https://github.com/Nien7979) <sub>&#64;Nien7979</sub> | **189** | 88 | 0 | 0 | 0 |
-| 492 | [Thuy Kobe](https://github.com/thuynguyentrungdang) <sub>&#64;thuynguyentrungdang</sub> | **189** | 66 | 19 | 0 | 3 |
-| 493 | [Phong Ho](https://github.com/phonght32) <sub>&#64;phonght32</sub> | **188** | 187 | 1 | 0 | 0 |
-| 494 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **188** | 85 | 2 | 0 | 1 |
-| 495 | [Nguyễn Công Cường](https://github.com/cuongtk2002) <sub>&#64;cuongtk2002</sub> | **187** | 149 | 36 | 0 | 0 |
-| 496 | [Kha Nguyen Hoang](https://github.com/kevinnguyenhoang91) <sub>&#64;kevinnguyenhoang91</sub> | **187** | 32 | 121 | 0 | 2 |
-| 497 | [Reimnop](https://github.com/Reimnop) <sub>&#64;Reimnop</sub> | **186** | 173 | 4 | 1 | 1 |
-| 498 | [Huu Bao](https://github.com/lehuubao2909) <sub>&#64;lehuubao2909</sub> | **185** | 143 | 0 | 0 | 1 |
-| 499 | [Hoai Tino](https://github.com/devtino2605) <sub>&#64;devtino2605</sub> | **185** | 39 | 68 | 0 | 6 |
-| 500 | [Nguyễn Quân](https://github.com/quanict) <sub>&#64;quanict</sub> | **184** | 183 | 0 | 0 | 0 |
+| 424 | [Trần Quang](https://github.com/Jarvis219) <sub>&#64;Jarvis219</sub> | **275** | 234 | 12 | 1 | 7 |
+| 425 | [JellyTran](https://github.com/ngochangjelly) <sub>&#64;ngochangjelly</sub> | **274** | 273 | 0 | 0 | 0 |
+| 426 | [Nguyen Trong Nghia](https://github.com/nghianguyen7171) <sub>&#64;nghianguyen7171</sub> | **272** | 252 | 0 | 0 | 0 |
+| 427 | [TAn](https://github.com/tankvn) <sub>&#64;tankvn</sub> | **270** | 269 | 0 | 0 | 0 |
+| 428 | [Duong Cong Cuong](https://github.com/coung21) <sub>&#64;coung21</sub> | **269** | 234 | 21 | 0 | 1 |
+| 429 | [Victor Tran](https://github.com/tranvictor) <sub>&#64;tranvictor</sub> | **268** | 183 | 85 | 0 | 0 |
+| 430 | [Near Huscarl](https://github.com/NearHuscarl) <sub>&#64;NearHuscarl</sub> | **267** | 263 | 0 | 0 | 3 |
+| 431 | [Duc Anh Babim](https://github.com/babim) <sub>&#64;babim</sub> | **265** | 262 | 1 | 0 | 1 |
+| 432 | [Hien Nguyen](https://github.com/hiennguyen92) <sub>&#64;hiennguyen92</sub> | **262** | 248 | 10 | 0 | 0 |
+| 433 | [Tony Tin Nguyen](https://github.com/nguyenquangtin) <sub>&#64;nguyenquangtin</sub> | **262** | 174 | 72 | 0 | 6 |
+| 434 | [Kiet Le](https://github.com/zenkiet) <sub>&#64;zenkiet</sub> | **257** | 213 | 21 | 3 | 0 |
+| 435 | [Thoai Nguyen](https://github.com/bonnguyenitc) <sub>&#64;bonnguyenitc</sub> | **254** | 237 | 0 | 0 | 0 |
+| 436 | [Trần Nhật Phi](https://github.com/TranNhatPhi) <sub>&#64;TranNhatPhi</sub> | **253** | 204 | 13 | 0 | 2 |
+| 437 | [Paul Aan](https://github.com/weburnit) <sub>&#64;weburnit</sub> | **252** | 241 | 7 | 0 | 1 |
+| 438 | [Dang (Daniel) Pham Minh](https://github.com/perfogic) <sub>&#64;perfogic</sub> | **251** | 83 | 111 | 18 | 22 |
+| 439 | [Kyaw Zin Linn](https://github.com/Kyawkk) <sub>&#64;Kyawkk</sub> | **246** | 234 | 1 | 0 | 0 |
+| 440 | [Minh DNS (Di Ngu Som)](https://github.com/DxcMint868) <sub>&#64;DxcMint868</sub> | **246** | 219 | 11 | 1 | 2 |
+| 441 | [Myo Myat Aung](https://github.com/MyoMyatAung) <sub>&#64;MyoMyatAung</sub> | **244** | 179 | 13 | 0 | 0 |
+| 442 | [Bang Dao](https://github.com/squallcs12) <sub>&#64;squallcs12</sub> | **242** | 236 | 1 | 0 | 0 |
+| 443 | [Nguyễn Tiến Tài](https://github.com/fdhhhdjd) <sub>&#64;fdhhhdjd</sub> | **242** | 223 | 2 | 0 | 0 |
+| 444 | [Kriss Bui](https://github.com/TriSBie) <sub>&#64;TriSBie</sub> | **241** | 212 | 9 | 0 | 0 |
+| 445 | [Tuong-Minh (Mike) Vo](https://github.com/miketvo) <sub>&#64;miketvo</sub> | **238** | 224 | 9 | 3 | 0 |
+| 446 | [Cong Luan Tran](https://github.com/CongLuanTran) <sub>&#64;CongLuanTran</sub> | **238** | 161 | 34 | 24 | 8 |
+| 447 | [Duy Bui](https://github.com/kidclone3) <sub>&#64;kidclone3</sub> | **238** | 152 | 22 | 1 | 14 |
+| 448 | [Thanh Sang](https://github.com/tsdocode) <sub>&#64;tsdocode</sub> | **235** | 209 | 9 | 1 | 2 |
+| 449 | [Trần Hữu Minh](https://github.com/minhth1905) <sub>&#64;minhth1905</sub> | **233** | 200 | 30 | 0 | 0 |
+| 450 | [GalaxyVN](https://github.com/Galaxy-VN) <sub>&#64;Galaxy-VN</sub> | **233** | 197 | 18 | 1 | 1 |
+| 451 | [Minh Hiệp](https://github.com/daominhhiep) <sub>&#64;daominhhiep</sub> | **233** | 162 | 59 | 0 | 0 |
+| 452 | [Trang Le](https://github.com/bytrangle) <sub>&#64;bytrangle</sub> | **231** | 195 | 16 | 0 | 8 |
+| 453 | [DinDun](https://github.com/shaikowannasleep) <sub>&#64;shaikowannasleep</sub> | **231** | 190 | 4 | 0 | 4 |
+| 454 | [Cuong. Duong Manh](https://github.com/cuongpiger) <sub>&#64;cuongpiger</sub> | **231** | 185 | 32 | 0 | 7 |
+| 455 | [NguyenTheQuang](https://github.com/quangdz1704) <sub>&#64;quangdz1704</sub> | **230** | 188 | 0 | 10 | 0 |
+| 456 | [Tuan Tran](https://github.com/TropicalDog17) <sub>&#64;TropicalDog17</sub> | **229** | 19 | 167 | 18 | 1 |
+| 457 | [Nguyen Tri Dinh](https://github.com/dinhtnguyenn) <sub>&#64;dinhtnguyenn</sub> | **226** | 219 | 0 | 0 | 0 |
+| 458 | [Nguyen Thuong Hai](https://github.com/kmille36) <sub>&#64;kmille36</sub> | **226** | 208 | 0 | 0 | 2 |
+| 459 | [Lê Bảo Duy](https://github.com/vnlebaoduy) <sub>&#64;vnlebaoduy</sub> | **226** | 103 | 103 | 0 | 12 |
+| 460 | [Nguyễn Công Dũng](https://github.com/DungGramer) <sub>&#64;DungGramer</sub> | **225** | 199 | 7 | 0 | 15 |
+| 461 | [VinhHuuTran](https://github.com/tranhuuvinh1109) <sub>&#64;tranhuuvinh1109</sub> | **225** | 195 | 25 | 0 | 0 |
+| 462 | [Ng. Nhật Quang](https://github.com/ngnquanq) <sub>&#64;ngnquanq</sub> | **223** | 209 | 6 | 0 | 0 |
+| 463 | [luongwnv](https://github.com/luongwnv) <sub>&#64;luongwnv</sub> | **222** | 209 | 0 | 0 | 0 |
+| 464 | [magicstone1412](https://github.com/magicstone1412) <sub>&#64;magicstone1412</sub> | **222** | 200 | 2 | 0 | 3 |
+| 465 | [William Li](https://github.com/williamlisci) <sub>&#64;williamlisci</sub> | **222** | 118 | 1 | 1 | 1 |
+| 466 | [Hưng Phú](https://github.com/phunlh2001) <sub>&#64;phunlh2001</sub> | **219** | 203 | 1 | 0 | 2 |
+| 467 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **219** | 172 | 19 | 17 | 4 |
+| 468 | [Captain Corgi](https://github.com/captain-corgi) <sub>&#64;captain-corgi</sub> | **219** | 143 | 53 | 5 | 1 |
+| 469 | [Thao le](https://github.com/thaolt) <sub>&#64;thaolt</sub> | **216** | 191 | 4 | 0 | 1 |
+| 470 | [Tùng Lâm Nguyễn Bá](https://github.com/Ngxba) <sub>&#64;Ngxba</sub> | **215** | 176 | 23 | 0 | 9 |
+| 471 | [Tu Hoang Minh](https://github.com/tu-hm) <sub>&#64;tu-hm</sub> | **212** | 193 | 1 | 2 | 0 |
+| 472 | [Christopher Le](https://github.com/chrislevn) <sub>&#64;chrislevn</sub> | **212** | 173 | 33 | 0 | 0 |
+| 473 | [NCoder](https://github.com/n-c0d3r) <sub>&#64;n-c0d3r</sub> | **211** | 205 | 2 | 0 | 0 |
+| 474 | [Alex Ngo](https://github.com/alexngo09092k) <sub>&#64;alexngo09092k</sub> | **208** | 199 | 0 | 0 | 1 |
+| 475 | [Hao Lee](https://github.com/occbuu) <sub>&#64;occbuu</sub> | **208** | 169 | 0 | 0 | 0 |
+| 476 | [Del](https://github.com/delatbabel) <sub>&#64;delatbabel</sub> | **208** | 134 | 50 | 15 | 3 |
+| 477 | [0x1a0f4](https://github.com/AlphaNecron) <sub>&#64;AlphaNecron</sub> | **206** | 161 | 10 | 1 | 18 |
+| 478 | [Ngoc Long](https://github.com/longtk26) <sub>&#64;longtk26</sub> | **205** | 178 | 9 | 0 | 3 |
+| 479 | [Nguyen Thanh Dat (KumoD)](https://github.com/datnt19213) <sub>&#64;datnt19213</sub> | **199** | 174 | 1 | 0 | 0 |
+| 480 | [Khiem Doan](https://github.com/khiemdoan) <sub>&#64;khiemdoan</sub> | **199** | 125 | 52 | 0 | 0 |
+| 481 | [Phạm Minh Hoàng](https://github.com/hoangpm) <sub>&#64;hoangpm</sub> | **199** | 99 | 0 | 0 | 0 |
+| 482 | [Thanh Pham](https://github.com/zlatanpham) <sub>&#64;zlatanpham</sub> | **198** | 176 | 15 | 0 | 0 |
+| 483 | [Thaycacac](https://github.com/thaycacac) <sub>&#64;thaycacac</sub> | **197** | 152 | 32 | 1 | 2 |
+| 484 | [Loc Nguyen](https://github.com/vinhloc30796) <sub>&#64;vinhloc30796</sub> | **197** | 142 | 51 | 0 | 0 |
+| 485 | [Tuan Luong](https://github.com/r0b0t3d) <sub>&#64;r0b0t3d</sub> | **195** | 183 | 2 | 0 | 1 |
+| 486 | [Nguyễn Đức Chiến](https://github.com/nobiit) <sub>&#64;nobiit</sub> | **195** | 176 | 16 | 0 | 0 |
+| 487 | [Duy Le Hong - MSc.IT Hust](https://github.com/DuyLeHong) <sub>&#64;DuyLeHong</sub> | **194** | 124 | 37 | 0 | 3 |
+| 488 | [PharmApp Ecosystem](https://github.com/nghiencuuthuoc) <sub>&#64;nghiencuuthuoc</sub> | **192** | 149 | 0 | 0 | 0 |
+| 489 | [Babybluess](https://github.com/Babybluess) <sub>&#64;Babybluess</sub> | **192** | 87 | 6 | 0 | 0 |
+| 490 | [Nguyen Dang Khoa](https://github.com/wentallout) <sub>&#64;wentallout</sub> | **191** | 179 | 4 | 0 | 1 |
+| 491 | [Kang](https://github.com/khengyun) <sub>&#64;khengyun</sub> | **190** | 143 | 17 | 0 | 0 |
+| 492 | [Lê Hữu Niên](https://github.com/Nien7979) <sub>&#64;Nien7979</sub> | **189** | 88 | 0 | 0 | 0 |
+| 493 | [Thuy Kobe](https://github.com/thuynguyentrungdang) <sub>&#64;thuynguyentrungdang</sub> | **189** | 66 | 19 | 0 | 3 |
+| 494 | [Phong Ho](https://github.com/phonght32) <sub>&#64;phonght32</sub> | **188** | 187 | 1 | 0 | 0 |
+| 495 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **188** | 85 | 2 | 0 | 1 |
+| 496 | [Chi Pham](https://github.com/chi07) <sub>&#64;chi07</sub> | **187** | 161 | 16 | 0 | 0 |
+| 497 | [Nguyễn Công Cường](https://github.com/cuongtk2002) <sub>&#64;cuongtk2002</sub> | **187** | 149 | 36 | 0 | 0 |
+| 498 | [Kha Nguyen Hoang](https://github.com/kevinnguyenhoang91) <sub>&#64;kevinnguyenhoang91</sub> | **187** | 32 | 121 | 0 | 2 |
+| 499 | [Reimnop](https://github.com/Reimnop) <sub>&#64;Reimnop</sub> | **186** | 173 | 4 | 1 | 1 |
+| 500 | [Huu Bao](https://github.com/lehuubao2909) <sub>&#64;lehuubao2909</sub> | **185** | 143 | 0 | 0 | 1 |
 
 </details>
 
@@ -1350,256 +1350,256 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [dinhanhx](https://github.com/dinhanhx) <sub>&#64;dinhanhx</sub> | **184** | 155 | 1 | 0 | 5 |
-| 502 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **183** | 172 | 6 | 2 | 0 |
-| 503 | [Nguyen Anh Tuan](https://github.com/tuanworlddev) <sub>&#64;tuanworlddev</sub> | **183** | 142 | 12 | 0 | 0 |
-| 504 | [Truong Hoang Dung](https://github.com/revskill10) <sub>&#64;revskill10</sub> | **183** | 132 | 27 | 0 | 0 |
-| 505 | [Jacob Pham](https://github.com/ngochuy13) <sub>&#64;ngochuy13</sub> | **182** | 67 | 84 | 0 | 9 |
-| 506 | [&#91;email&#93;](https://github.com/MYuitsu) <sub>&#64;MYuitsu</sub> | **181** | 155 | 7 | 0 | 0 |
-| 507 | [Tu Ngo Minh](https://github.com/becacabe2002) <sub>&#64;becacabe2002</sub> | **181** | 152 | 8 | 0 | 0 |
-| 508 | [Thang Phan](https://github.com/thangphan3000) <sub>&#64;thangphan3000</sub> | **180** | 163 | 0 | 0 | 0 |
-| 509 | [Tạ Thúc Trung Kiên](https://github.com/k1enttt) <sub>&#64;k1enttt</sub> | **179** | 141 | 33 | 0 | 1 |
-| 510 | [Zendy](https://github.com/zendy199x) <sub>&#64;zendy199x</sub> | **179** | 100 | 47 | 0 | 3 |
-| 511 | [Tien Nguyen](https://github.com/neitomic) <sub>&#64;neitomic</sub> | **178** | 156 | 15 | 0 | 0 |
-| 512 | [Minh Duc](https://github.com/mduccc) <sub>&#64;mduccc</sub> | **178** | 149 | 22 | 1 | 0 |
-| 513 | [eduardo naufel schettino](https://github.com/schettino72) <sub>&#64;schettino72</sub> | **177** | 161 | 1 | 1 | 6 |
-| 514 | [Julius Le](https://github.com/juliustellar) <sub>&#64;juliustellar</sub> | **177** | 88 | 0 | 0 | 0 |
-| 515 | [Chin](https://github.com/chnirt) <sub>&#64;chnirt</sub> | **176** | 149 | 5 | 0 | 0 |
-| 516 | [Thinh Nguyen (Thomas)](https://github.com/thinhngtruong) <sub>&#64;thinhngtruong</sub> | **174** | 168 | 0 | 0 | 0 |
-| 517 | [Khoa Nguyen](https://github.com/ThanhKhoaIT) <sub>&#64;ThanhKhoaIT</sub> | **174** | 163 | 2 | 1 | 0 |
-| 518 | [Tuan Pham Minh](https://github.com/iamvon) <sub>&#64;iamvon</sub> | **173** | 140 | 20 | 0 | 0 |
-| 519 | [Pham Cong Che](https://github.com/Khanhlinhdang) <sub>&#64;Khanhlinhdang</sub> | **172** | 118 | 1 | 0 | 3 |
-| 520 | [Ma Van Quyet](https://github.com/quyetmv) <sub>&#64;quyetmv</sub> | **170** | 154 | 1 | 0 | 0 |
-| 521 | [Nam G VU](https://github.com/namgivu) <sub>&#64;namgivu</sub> | **169** | 168 | 0 | 0 | 0 |
-| 522 | [Lunor](https://github.com/lunargon) <sub>&#64;lunargon</sub> | **169** | 60 | 33 | 0 | 3 |
-| 523 | [이장종](https://github.com/bobbyshop-vui) <sub>&#64;bobbyshop-vui</sub> | **167** | 49 | 64 | 4 | 7 |
-| 524 | [thanhbinh89](https://github.com/thanhbinh89) <sub>&#64;thanhbinh89</sub> | **166** | 107 | 33 | 0 | 1 |
-| 525 | [TrungNH](https://github.com/trungnh) <sub>&#64;trungnh</sub> | **166** | 75 | 4 | 0 | 0 |
-| 526 | [Terran](https://github.com/terranweb3) <sub>&#64;terranweb3</sub> | **164** | 142 | 5 | 0 | 0 |
-| 527 | [Ng Manh](https://github.com/nguyenmanh1507) <sub>&#64;nguyenmanh1507</sub> | **163** | 151 | 2 | 0 | 0 |
-| 528 | [Lê Đình Nhuận](https://github.com/nhuanld17) <sub>&#64;nhuanld17</sub> | **163** | 124 | 20 | 0 | 0 |
-| 529 | [B1nh M1nh](https://github.com/b1nhm1nh) <sub>&#64;b1nhm1nh</sub> | **163** | 107 | 23 | 0 | 2 |
-| 530 | [dzungtran89](https://github.com/dzungtran89) <sub>&#64;dzungtran89</sub> | **163** | 84 | 61 | 9 | 1 |
-| 531 | [Ingallz](https://github.com/ingallz) <sub>&#64;ingallz</sub> | **161** | 138 | 12 | 1 | 0 |
-| 532 | [Ahsanul](https://github.com/auronsan) <sub>&#64;auronsan</sub> | **160** | 150 | 2 | 0 | 1 |
-| 533 | [Sam Dang](https://github.com/dangvansam) <sub>&#64;dangvansam</sub> | **157** | 144 | 0 | 0 | 1 |
-| 534 | [Lam Do](https://github.com/dothanhlam) <sub>&#64;dothanhlam</sub> | **157** | 136 | 7 | 0 | 0 |
-| 535 | [Cong Thieu](https://github.com/thieucong98) <sub>&#64;thieucong98</sub> | **156** | 105 | 39 | 1 | 2 |
-| 536 | [Phan Văn Bằng](https://github.com/pvbang) <sub>&#64;pvbang</sub> | **156** | 102 | 16 | 0 | 7 |
-| 537 | [Quang Son Nguyen](https://github.com/KuaqSon) <sub>&#64;KuaqSon</sub> | **155** | 152 | 0 | 0 | 0 |
-| 538 | [An Chu](https://github.com/chuvanan) <sub>&#64;chuvanan</sub> | **155** | 144 | 1 | 0 | 0 |
-| 539 | [vinkay215](https://github.com/vinkay215) <sub>&#64;vinkay215</sub> | **154** | 107 | 30 | 3 | 7 |
-| 540 | [Tony Dinh](https://github.com/trungdq88) <sub>&#64;trungdq88</sub> | **152** | 111 | 19 | 15 | 0 |
-| 541 | [徐胜發 (Phát)](https://github.com/phatdev12) <sub>&#64;phatdev12</sub> | **151** | 122 | 9 | 0 | 0 |
-| 542 | [Cong Dinh](https://github.com/congdinh2008) <sub>&#64;congdinh2008</sub> | **150** | 127 | 13 | 0 | 1 |
-| 543 | [Ilia Bolotnikov](https://github.com/AMAImedia) <sub>&#64;AMAImedia</sub> | **150** | 68 | 0 | 0 | 0 |
-| 544 | [Brian Nguyen](https://github.com/hoangdesu) <sub>&#64;hoangdesu</sub> | **148** | 129 | 0 | 0 | 15 |
-| 545 | [Lucas Do](https://github.com/hoangdh2001) <sub>&#64;hoangdh2001</sub> | **147** | 119 | 16 | 0 | 6 |
-| 546 | [Michel Meyer](https://github.com/zazabe) <sub>&#64;zazabe</sub> | **147** | 98 | 28 | 0 | 2 |
-| 547 | [Long Vu](https://github.com/hlongvu) <sub>&#64;hlongvu</sub> | **146** | 126 | 1 | 0 | 1 |
-| 548 | [Tristan NGUYEN](https://github.com/manolaz) <sub>&#64;manolaz</sub> | **145** | 86 | 3 | 0 | 0 |
-| 549 | [AnMV](https://github.com/anmvk58) <sub>&#64;anmvk58</sub> | **144** | 130 | 0 | 0 | 0 |
-| 550 | [Lê Quang Lâm](https://github.com/BadAimWeeb) <sub>&#64;BadAimWeeb</sub> | **144** | 129 | 1 | 0 | 1 |
-| 551 | [Teduco Labs](https://github.com/teducolabs) <sub>&#64;teducolabs</sub> | **144** | 127 | 10 | 0 | 0 |
-| 552 | [Furiri(Nguyen Hieu)](https://github.com/Furiri443) <sub>&#64;Furiri443</sub> | **144** | 117 | 9 | 0 | 0 |
-| 553 | [Nguyễn Minh Phúc](https://github.com/NguyenMinhPhuc) <sub>&#64;NguyenMinhPhuc</sub> | **144** | 74 | 4 | 0 | 0 |
-| 554 | [Dat Nguyen](https://github.com/datnguye) <sub>&#64;datnguye</sub> | **143** | 84 | 39 | 2 | 0 |
-| 555 | [Nicolas Embleton](https://github.com/nicolasembleton) <sub>&#64;nicolasembleton</sub> | **142** | 121 | 9 | 1 | 2 |
-| 556 | [jamie20241210](https://github.com/jamie20241210) <sub>&#64;jamie20241210</sub> | **142** | 116 | 0 | 0 | 1 |
-| 557 | [cpanel10x](https://github.com/vuisme) <sub>&#64;vuisme</sub> | **141** | 128 | 1 | 0 | 0 |
-| 558 | [Hoàng Văn Thành](https://github.com/thanhhv) <sub>&#64;thanhhv</sub> | **141** | 125 | 3 | 0 | 0 |
-| 559 | [Hoang Manh Phu](https://github.com/hmphu) <sub>&#64;hmphu</sub> | **141** | 109 | 1 | 0 | 1 |
-| 560 | [PhucVR](https://github.com/nguyenphuc22) <sub>&#64;nguyenphuc22</sub> | **140** | 98 | 40 | 0 | 0 |
-| 561 | [hvanphucs](https://github.com/hvanphucs) <sub>&#64;hvanphucs</sub> | **138** | 117 | 0 | 0 | 0 |
-| 562 | [Vũ Đạt](https://github.com/dat911zz) <sub>&#64;dat911zz</sub> | **137** | 128 | 2 | 0 | 3 |
-| 563 | [LTV&#95;moon](https://github.com/ltvmoon) <sub>&#64;ltvmoon</sub> | **137** | 33 | 3 | 0 | 0 |
-| 564 | [Thuc Tran Duy](https://github.com/thuctran63) <sub>&#64;thuctran63</sub> | **136** | 116 | 0 | 0 | 0 |
-| 565 | [NgocNhiem](https://github.com/ngocnhiem) <sub>&#64;ngocnhiem</sub> | **136** | 31 | 1 | 0 | 5 |
-| 566 | [Khanh Mai](https://github.com/ikhanhmai) <sub>&#64;ikhanhmai</sub> | **135** | 122 | 4 | 0 | 0 |
-| 567 | [Saber](https://github.com/sabertoaster) <sub>&#64;sabertoaster</sub> | **135** | 106 | 5 | 0 | 6 |
-| 568 | [Hung Nguyen](https://github.com/nguyenanhung) <sub>&#64;nguyenanhung</sub> | **134** | 69 | 18 | 0 | 0 |
-| 569 | [Toan](https://github.com/tabvn) <sub>&#64;tabvn</sub> | **133** | 131 | 0 | 0 | 0 |
-| 570 | [Phuc Le-Bui](https://github.com/phuclb1) <sub>&#64;phuclb1</sub> | **132** | 126 | 1 | 0 | 0 |
-| 571 | [Nguyen Viet Manh](https://github.com/gtechsltn) <sub>&#64;gtechsltn</sub> | **132** | 67 | 0 | 0 | 0 |
-| 572 | [Binh Nguyen](https://github.com/binhapp) <sub>&#64;binhapp</sub> | **131** | 129 | 0 | 0 | 0 |
-| 573 | [Jayce Nguyen](https://github.com/jaycenguyendev) <sub>&#64;jaycenguyendev</sub> | **130** | 120 | 2 | 0 | 0 |
-| 574 | [Chu Phúc Bền](https://github.com/git-thinh) <sub>&#64;git-thinh</sub> | **129** | 82 | 0 | 0 | 0 |
-| 575 | [Tom Huynh](https://github.com/TomHuynhSG) <sub>&#64;TomHuynhSG</sub> | **128** | 109 | 1 | 0 | 0 |
-| 576 | [Nhat-Nguyen](https://github.com/n-g-u-y-e-n) <sub>&#64;n-g-u-y-e-n</sub> | **128** | 95 | 0 | 0 | 2 |
-| 577 | [NHT](https://github.com/nht2312) <sub>&#64;nht2312</sub> | **127** | 57 | 0 | 0 | 49 |
-| 578 | [Duong Le](https://github.com/naviocean) <sub>&#64;naviocean</sub> | **126** | 118 | 0 | 0 | 0 |
-| 579 | [Nguyen Nhat Hao](https://github.com/nxhawk) <sub>&#64;nxhawk</sub> | **125** | 112 | 0 | 0 | 0 |
-| 580 | [Andrew Tong](https://github.com/tonganh) <sub>&#64;tonganh</sub> | **124** | 113 | 3 | 0 | 1 |
-| 581 | [Luong The Hai](https://github.com/hailiang194) <sub>&#64;hailiang194</sub> | **123** | 90 | 12 | 0 | 14 |
-| 582 | [Github F8](https://github.com/sondnpt00343) <sub>&#64;sondnpt00343</sub> | **121** | 104 | 0 | 0 | 0 |
-| 583 | [Nguyễn Hoàng Mẫn](https://github.com/hoangman1108) <sub>&#64;hoangman1108</sub> | **121** | 76 | 29 | 0 | 5 |
-| 584 | [Le Hoang Khang](https://github.com/Kagunle) <sub>&#64;Kagunle</sub> | **121** | 8 | 0 | 0 | 12 |
-| 585 | [Oanh Nguyen](https://github.com/oanhnn) <sub>&#64;oanhnn</sub> | **120** | 107 | 0 | 0 | 5 |
-| 586 | [Bùi Gia Thịnh](https://github.com/tackelua) <sub>&#64;tackelua</sub> | **120** | 105 | 3 | 0 | 4 |
-| 587 | [Tam Ph](https://github.com/tam-pham-alpha) <sub>&#64;tam-pham-alpha</sub> | **119** | 55 | 62 | 0 | 0 |
-| 588 | [Vinh Truong](https://github.com/thvinhtruong) <sub>&#64;thvinhtruong</sub> | **118** | 107 | 0 | 0 | 0 |
-| 589 | [Thân Công Hải](https://github.com/marketingjuliancongdanh79-pixel) <sub>&#64;marketingjuliancongdanh79-pixel</sub> | **118** | 30 | 0 | 0 | 0 |
-| 590 | [malburo](https://github.com/malburo) <sub>&#64;malburo</sub> | **116** | 114 | 0 | 0 | 0 |
-| 591 | [Nguyễn Văn Tuấn](https://github.com/tuanflute275) <sub>&#64;tuanflute275</sub> | **116** | 106 | 0 | 0 | 0 |
-| 592 | [Nguyễn Minh Hiệp](https://github.com/hiepnm93) <sub>&#64;hiepnm93</sub> | **116** | 74 | 6 | 0 | 1 |
-| 593 | [Phi Huynh](https://github.com/trumhemcut) <sub>&#64;trumhemcut</sub> | **115** | 104 | 0 | 0 | 9 |
-| 594 | [ndbiaw](https://github.com/nayumiDEV) <sub>&#64;nayumiDEV</sub> | **114** | 78 | 2 | 0 | 0 |
-| 595 | [Ho Minh Chung (Chung Ho)](https://github.com/cminhho) <sub>&#64;cminhho</sub> | **114** | 72 | 37 | 0 | 0 |
-| 596 | [Patrick](https://github.com/patrickphat) <sub>&#64;patrickphat</sub> | **113** | 101 | 10 | 0 | 0 |
-| 597 | [Isaev Dimka](https://github.com/IsaevDimka) <sub>&#64;IsaevDimka</sub> | **113** | 75 | 26 | 0 | 0 |
-| 598 | [Bùi An Du](https://github.com/duyvu871) <sub>&#64;duyvu871</sub> | **112** | 92 | 4 | 3 | 0 |
-| 599 | [Arthur](https://github.com/astronaut1712) <sub>&#64;astronaut1712</sub> | **112** | 84 | 4 | 0 | 0 |
-| 600 | [Do Thuy Huong](https://github.com/huongctu) <sub>&#64;huongctu</sub> | **112** | 1 | 11 | 0 | 0 |
-| 601 | [Tai Do](https://github.com/dntai) <sub>&#64;dntai</sub> | **111** | 100 | 0 | 0 | 0 |
-| 602 | [HungHD](https://github.com/hnvn) <sub>&#64;hnvn</sub> | **110** | 91 | 9 | 1 | 6 |
-| 603 | [Nathan Ngo](https://github.com/DatacollectorVN) <sub>&#64;DatacollectorVN</sub> | **110** | 86 | 9 | 0 | 0 |
-| 604 | [Minh Long](https://github.com/longphanquangminh) <sub>&#64;longphanquangminh</sub> | **110** | 77 | 9 | 0 | 0 |
-| 605 | [Huan Capital](https://github.com/huanchain) <sub>&#64;huanchain</sub> | **108** | 93 | 0 | 0 | 0 |
-| 606 | [ligt](https://github.com/duyquang6) <sub>&#64;duyquang6</sub> | **108** | 69 | 16 | 2 | 8 |
-| 607 | [Nathan](https://github.com/nnhansg) <sub>&#64;nnhansg</sub> | **107** | 10 | 2 | 0 | 0 |
-| 608 | [Tam Nguyen](https://github.com/ntamvl) <sub>&#64;ntamvl</sub> | **106** | 99 | 0 | 0 | 0 |
-| 609 | [Trương Văn Chiến](https://github.com/truong0vanchien) <sub>&#64;truong0vanchien</sub> | **106** | 81 | 13 | 4 | 0 |
-| 610 | [Paul Nguyen](https://github.com/benteckxyz) <sub>&#64;benteckxyz</sub> | **105** | 85 | 0 | 0 | 0 |
-| 611 | [Luke Nguyen](https://github.com/LocNguyenPV) <sub>&#64;LocNguyenPV</sub> | **105** | 73 | 22 | 1 | 0 |
-| 612 | [Nguyen Van Thanh](https://github.com/NguyenVanThanhHust) <sub>&#64;NguyenVanThanhHust</sub> | **104** | 86 | 0 | 0 | 0 |
-| 613 | [Vincent Tran](https://github.com/Shindora) <sub>&#64;Shindora</sub> | **104** | 84 | 11 | 0 | 1 |
-| 614 | [Khánh Tô](https://github.com/khanhuitse05) <sub>&#64;khanhuitse05</sub> | **104** | 62 | 2 | 0 | 0 |
-| 615 | [KinX](https://github.com/KinX-ai) <sub>&#64;KinX-ai</sub> | **104** | 21 | 1 | 0 | 0 |
-| 616 | [Saintno](https://github.com/tctien342) <sub>&#64;tctien342</sub> | **102** | 95 | 0 | 0 | 1 |
-| 617 | [Long Nguyen](https://github.com/nguyenchilong) <sub>&#64;nguyenchilong</sub> | **102** | 2 | 0 | 0 | 0 |
-| 618 | [NguyenS (he/him)](https://github.com/sangnguyens) <sub>&#64;sangnguyens</sub> | **102** | 0 | 0 | 0 | 2 |
-| 619 | [Hồ Anh Dũng](https://github.com/dung204) <sub>&#64;dung204</sub> | **101** | 96 | 1 | 0 | 0 |
-| 620 | [Viet Trung Tran](https://github.com/trungtv) <sub>&#64;trungtv</sub> | **101** | 90 | 0 | 0 | 0 |
-| 621 | [Lê Hoàng](https://github.com/lehoangnb) <sub>&#64;lehoangnb</sub> | **101** | 81 | 5 | 0 | 0 |
-| 622 | [Leo Nguyen](https://github.com/cuongdevjs) <sub>&#64;cuongdevjs</sub> | **101** | 2 | 98 | 0 | 1 |
-| 623 | [ducth](https://github.com/ducthpoc) <sub>&#64;ducthpoc</sub> | **101** | 0 | 0 | 0 | 0 |
-| 624 | [Thanh Le](https://github.com/thanhlmm) <sub>&#64;thanhlmm</sub> | **100** | 82 | 13 | 0 | 0 |
-| 625 | [Duong Thanh Toan](https://github.com/thanhtoan0306) <sub>&#64;thanhtoan0306</sub> | **100** | 78 | 0 | 0 | 0 |
-| 626 | [Kobayashi Kenji](https://github.com/anikenji) <sub>&#64;anikenji</sub> | **100** | 68 | 4 | 0 | 0 |
-| 627 | [PFTM](https://github.com/pftmclub) <sub>&#64;pftmclub</sub> | **100** | 22 | 5 | 0 | 5 |
-| 628 | [Tran Viet Huy](https://github.com/tranviethuy01) <sub>&#64;tranviethuy01</sub> | **100** | 0 | 0 | 0 | 0 |
-| 629 | [Chillsea](https://github.com/hoanganhnh) <sub>&#64;hoanganhnh</sub> | **99** | 80 | 11 | 0 | 0 |
-| 630 | [HTCom](https://github.com/thanhdnh) <sub>&#64;thanhdnh</sub> | **99** | 72 | 0 | 0 | 0 |
-| 631 | [Phuong Doan](https://github.com/EthanDoan) <sub>&#64;EthanDoan</sub> | **99** | 65 | 32 | 0 | 0 |
-| 632 | [Thang Chung](https://github.com/thangchung) <sub>&#64;thangchung</sub> | **99** | 61 | 3 | 0 | 4 |
-| 633 | [Hien Hoang](https://github.com/hoangchunghien) <sub>&#64;hoangchunghien</sub> | **99** | 50 | 30 | 0 | 2 |
-| 634 | [Pho Tran](https://github.com/ttpho) <sub>&#64;ttpho</sub> | **99** | 26 | 1 | 0 | 0 |
-| 635 | [Phuc Tran](https://github.com/phuctranfxvn) <sub>&#64;phuctranfxvn</sub> | **98** | 87 | 0 | 0 | 0 |
-| 636 | [&#64;AndziDev](https://github.com/Gitmazter) <sub>&#64;Gitmazter</sub> | **98** | 86 | 2 | 0 | 0 |
-| 637 | [Vic P.](https://github.com/vic4key) <sub>&#64;vic4key</sub> | **98** | 50 | 5 | 0 | 1 |
-| 638 | [Ngô Nguyên Bằng](https://github.com/bangmaple) <sub>&#64;bangmaple</sub> | **97** | 78 | 0 | 0 | 0 |
-| 639 | [Đồng Văn Đạt](https://github.com/thancode99382) <sub>&#64;thancode99382</sub> | **97** | 76 | 8 | 0 | 0 |
-| 640 | [Huy (Anderson) Pham](https://github.com/huyphamcs) <sub>&#64;huyphamcs</sub> | **97** | 58 | 25 | 0 | 0 |
-| 641 | [Lê Hồng Phương](https://github.com/lehongphuong) <sub>&#64;lehongphuong</sub> | **96** | 45 | 44 | 0 | 0 |
-| 642 | [Trần Trung Khánh](https://github.com/ttkhanh-keylp) <sub>&#64;ttkhanh-keylp</sub> | **96** | 5 | 0 | 0 | 0 |
-| 643 | [Hien Phan](https://github.com/hien) <sub>&#64;hien</sub> | **96** | 0 | 1 | 0 | 0 |
-| 644 | [Hieu Nguyen Van](https://github.com/vanhieuhp) <sub>&#64;vanhieuhp</sub> | **95** | 87 | 0 | 0 | 0 |
-| 645 | [Huỳnh Trần Đăng Khoa](https://github.com/htdangkhoa) <sub>&#64;htdangkhoa</sub> | **95** | 49 | 24 | 0 | 10 |
-| 646 | [Super Me](https://github.com/taidev198) <sub>&#64;taidev198</sub> | **94** | 87 | 0 | 0 | 0 |
-| 647 | [longhoangwkm](https://github.com/longhoangwkm) <sub>&#64;longhoangwkm</sub> | **93** | 47 | 27 | 7 | 5 |
-| 648 | [Bo Tran](https://github.com/botranvan) <sub>&#64;botranvan</sub> | **93** | 35 | 19 | 0 | 0 |
-| 649 | [Khanh Ney](https://github.com/khanhney) <sub>&#64;khanhney</sub> | **93** | 2 | 0 | 0 | 0 |
-| 650 | [Van Quoc Dung](https://github.com/vvstdung89) <sub>&#64;vvstdung89</sub> | **91** | 50 | 2 | 0 | 0 |
-| 651 | [Huy Nguyen](https://github.com/ngdhuy) <sub>&#64;ngdhuy</sub> | **90** | 86 | 0 | 0 | 0 |
-| 652 | [Ha Manh Do](https://github.com/hwebz) <sub>&#64;hwebz</sub> | **90** | 85 | 0 | 0 | 0 |
-| 653 | [Ian Gabaraev](https://github.com/Ian-Gabaraev) <sub>&#64;Ian-Gabaraev</sub> | **90** | 56 | 16 | 0 | 2 |
-| 654 | [TruongSinh Tran-Nguyen](https://github.com/truongsinh) <sub>&#64;truongsinh</sub> | **90** | 6 | 19 | 0 | 48 |
-| 655 | [Phong Nguyen](https://github.com/phongtnit) <sub>&#64;phongtnit</sub> | **90** | 0 | 0 | 0 | 1 |
-| 656 | [Nguyen Tuan Cuong](https://github.com/ntcuong2103) <sub>&#64;ntcuong2103</sub> | **89** | 78 | 1 | 0 | 0 |
-| 657 | [Ankita Virani (ankita.eth)](https://github.com/codebyankita) <sub>&#64;codebyankita</sub> | **89** | 58 | 2 | 0 | 0 |
-| 658 | [Dung Vu](https://github.com/dung00275) <sub>&#64;dung00275</sub> | **89** | 9 | 0 | 0 | 0 |
-| 659 | [Lam Pham](https://github.com/phamlam24) <sub>&#64;phamlam24</sub> | **88** | 85 | 0 | 0 | 0 |
-| 660 | [Hoa Thiên Vũ](https://github.com/hoathienvu8x) <sub>&#64;hoathienvu8x</sub> | **88** | 45 | 0 | 0 | 0 |
-| 661 | [nhducit](https://github.com/nhducit) <sub>&#64;nhducit</sub> | **87** | 81 | 2 | 0 | 0 |
-| 662 | [Nguyen Thinh](https://github.com/kidp2h) <sub>&#64;kidp2h</sub> | **87** | 65 | 9 | 0 | 3 |
-| 663 | [Vu Thao](https://github.com/vuthao) <sub>&#64;vuthao</sub> | **86** | 65 | 14 | 0 | 2 |
-| 664 | [Ho Trung Nhan](https://github.com/hotrungnhan) <sub>&#64;hotrungnhan</sub> | **86** | 42 | 6 | 1 | 21 |
-| 665 | [Le Quynh](https://github.com/lexuanquynh) <sub>&#64;lexuanquynh</sub> | **86** | 33 | 26 | 0 | 24 |
-| 666 | [Thong Nguyen](https://github.com/nxthongbk) <sub>&#64;nxthongbk</sub> | **85** | 84 | 0 | 0 | 0 |
-| 667 | [Vuong Huynh](https://github.com/hqhoangvuong) <sub>&#64;hqhoangvuong</sub> | **85** | 46 | 23 | 1 | 0 |
-| 668 | [Amidamaru](https://github.com/thaodt) <sub>&#64;thaodt</sub> | **85** | 45 | 22 | 6 | 3 |
-| 669 | [Đức Trần](https://github.com/duc-tv) <sub>&#64;duc-tv</sub> | **84** | 0 | 0 | 0 | 1 |
-| 670 | [Lưu Huy](https://github.com/lilhuy0405) <sub>&#64;lilhuy0405</sub> | **83** | 81 | 1 | 0 | 0 |
-| 671 | [Phùng Đức Nhật](https://github.com/clitetailor) <sub>&#64;clitetailor</sub> | **83** | 79 | 0 | 0 | 0 |
-| 672 | [You can do it](https://github.com/nguyenvanduydev001) <sub>&#64;nguyenvanduydev001</sub> | **83** | 66 | 0 | 0 | 0 |
-| 673 | [Kenny Nguyễn](https://github.com/langtupt) <sub>&#64;langtupt</sub> | **83** | 29 | 22 | 0 | 0 |
-| 674 | [Nguyen Quang Huy](https://github.com/trannguyenhan) <sub>&#64;trannguyenhan</sub> | **82** | 74 | 1 | 0 | 0 |
-| 675 | [NNB](https://github.com/NNBnh) <sub>&#64;NNBnh</sub> | **82** | 27 | 15 | 1 | 26 |
-| 676 | [Hieuwb](https://github.com/hieuwb) <sub>&#64;hieuwb</sub> | **81** | 61 | 2 | 0 | 0 |
-| 677 | [Germs](https://github.com/ducpc2012s) <sub>&#64;ducpc2012s</sub> | **81** | 14 | 0 | 0 | 0 |
-| 678 | [Viet Luu](https://github.com/vietluu2020) <sub>&#64;vietluu2020</sub> | **81** | 3 | 0 | 0 | 0 |
-| 679 | [toanpham](https://github.com/ToanPV90) <sub>&#64;ToanPV90</sub> | **81** | 1 | 1 | 0 | 0 |
-| 680 | [Eddie Ng](https://github.com/sinkibo) <sub>&#64;sinkibo</sub> | **81** | 0 | 0 | 0 | 0 |
-| 681 | [NGUYỄN ANH TÚ](https://github.com/anhtudotinfo) <sub>&#64;anhtudotinfo</sub> | **80** | 20 | 2 | 0 | 0 |
-| 682 | [Cao Le Thanh](https://github.com/thanhcl) <sub>&#64;thanhcl</sub> | **80** | 1 | 1 | 0 | 1 |
-| 683 | [Kai Tran](https://github.com/kaitrdev) <sub>&#64;kaitrdev</sub> | **80** | 1 | 0 | 0 | 0 |
-| 684 | [Snêu](https://github.com/hoangph271) <sub>&#64;hoangph271</sub> | **79** | 67 | 3 | 0 | 1 |
-| 685 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **79** | 61 | 0 | 0 | 0 |
-| 686 | [Huy Bui](https://github.com/bngiahuy) <sub>&#64;bngiahuy</sub> | **78** | 66 | 2 | 0 | 0 |
-| 687 | [Nguyen Van Trung](https://github.com/vantrung113) <sub>&#64;vantrung113</sub> | **78** | 32 | 1 | 0 | 0 |
-| 688 | [Phan Quang Hieu](https://github.com/hieuphq) <sub>&#64;hieuphq</sub> | **77** | 58 | 4 | 0 | 3 |
-| 689 | [Debugs](https://github.com/bibo318) <sub>&#64;bibo318</sub> | **77** | 29 | 4 | 0 | 0 |
-| 690 | [Tung Nguyen](https://github.com/redstrike) <sub>&#64;redstrike</sub> | **77** | 6 | 0 | 0 | 0 |
-| 691 | [Son Tran](https://github.com/trandaison) <sub>&#64;trandaison</sub> | **76** | 73 | 0 | 0 | 1 |
-| 692 | [Chau Han](https://github.com/Hantaro171902) <sub>&#64;Hantaro171902</sub> | **76** | 49 | 9 | 0 | 6 |
-| 693 | [Duy](https://github.com/coduy96) <sub>&#64;coduy96</sub> | **75** | 41 | 13 | 0 | 0 |
-| 694 | [Nguyễn Phúc Tú](https://github.com/phuctu1901) <sub>&#64;phuctu1901</sub> | **75** | 28 | 29 | 0 | 10 |
-| 695 | [Kiên Đạo Tặc](https://github.com/kiendaotac) <sub>&#64;kiendaotac</sub> | **75** | 9 | 10 | 0 | 0 |
-| 696 | [Kenvin Dev](https://github.com/kenvindev) <sub>&#64;kenvindev</sub> | **75** | 4 | 0 | 0 | 0 |
-| 697 | [Nguyễn Thuận Thành](https://github.com/thanhntmany) <sub>&#64;thanhntmany</sub> | **74** | 67 | 0 | 0 | 0 |
-| 698 | [Nguyen Anh Khoa](https://github.com/AlanNguyen149) <sub>&#64;AlanNguyen149</sub> | **74** | 61 | 4 | 0 | 7 |
-| 699 | [Tien Do](https://github.com/foreverLoveWisdom) <sub>&#64;foreverLoveWisdom</sub> | **74** | 43 | 23 | 0 | 0 |
-| 700 | [VND](https://github.com/nguyenduytoan-spec) <sub>&#64;nguyenduytoan-spec</sub> | **74** | 0 | 0 | 0 | 5 |
-| 701 | [Clearlove7](https://github.com/tuongclearlove7) <sub>&#64;tuongclearlove7</sub> | **73** | 70 | 1 | 0 | 0 |
-| 702 | [Colin Huber](https://github.com/cbhuber17) <sub>&#64;cbhuber17</sub> | **73** | 69 | 0 | 0 | 0 |
-| 703 | [quyetlv](https://github.com/quyetlv12) <sub>&#64;quyetlv12</sub> | **73** | 65 | 0 | 0 | 0 |
-| 704 | [Lê Chí Tuyền](https://github.com/HocJ2me) <sub>&#64;HocJ2me</sub> | **73** | 65 | 1 | 0 | 0 |
-| 705 | [Nguyễn Thành Đạt - Landon](https://github.com/Landon153) <sub>&#64;Landon153</sub> | **73** | 53 | 0 | 0 | 0 |
-| 706 | [phuongnam](https://github.com/phuongnamzz) <sub>&#64;phuongnamzz</sub> | **73** | 8 | 0 | 0 | 0 |
-| 707 | [Quang Ngô](https://github.com/quangnd2dev) <sub>&#64;quangnd2dev</sub> | **72** | 67 | 0 | 0 | 0 |
-| 708 | [Huy Thai Nguyen](https://github.com/huythai855) <sub>&#64;huythai855</sub> | **72** | 54 | 0 | 0 | 0 |
-| 709 | [HienLC](https://github.com/HienLC) <sub>&#64;HienLC</sub> | **72** | 44 | 0 | 0 | 0 |
-| 710 | [Jun Ng.](https://github.com/pwn-0x309) <sub>&#64;pwn-0x309</sub> | **72** | 41 | 5 | 0 | 4 |
-| 711 | [Hà Huy Hoàng](https://github.com/3hJalter) <sub>&#64;3hJalter</sub> | **71** | 31 | 32 | 0 | 1 |
-| 712 | [Đặng Đình Chung](https://github.com/dangdinhchung) <sub>&#64;dangdinhchung</sub> | **71** | 11 | 4 | 0 | 0 |
-| 713 | [Kaan Can Calkan](https://github.com/kaancancalkan) <sub>&#64;kaancancalkan</sub> | **70** | 66 | 0 | 0 | 0 |
-| 714 | [Vũ Tiến Phát](https://github.com/pphatt) <sub>&#64;pphatt</sub> | **70** | 62 | 2 | 0 | 0 |
-| 715 | [Giang Tran](https://github.com/giangttd) <sub>&#64;giangttd</sub> | **70** | 0 | 2 | 0 | 0 |
-| 716 | [Thien Nguyen Le Quynh](https://github.com/thiennn) <sub>&#64;thiennn</sub> | **69** | 46 | 7 | 2 | 9 |
-| 717 | [Quang Anh](https://github.com/quanganh-snake) <sub>&#64;quanganh-snake</sub> | **69** | 45 | 2 | 0 | 0 |
-| 718 | [Tran Minh Tri](https://github.com/Tris-909) <sub>&#64;Tris-909</sub> | **67** | 59 | 1 | 0 | 0 |
-| 719 | [Thịnh Đinh](https://github.com/thinhdinhlca) <sub>&#64;thinhdinhlca</sub> | **67** | 58 | 4 | 0 | 2 |
-| 720 | [jasonchen](https://github.com/TrBn17) <sub>&#64;TrBn17</sub> | **67** | 14 | 5 | 0 | 6 |
-| 721 | [Duy Tran](https://github.com/tranleduy2000) <sub>&#64;tranleduy2000</sub> | **67** | 11 | 13 | 0 | 40 |
-| 722 | [Binh Tran](https://github.com/binhtddev) <sub>&#64;binhtddev</sub> | **66** | 62 | 1 | 0 | 1 |
-| 723 | [Trần Bá Hiến](https://github.com/tranhien1612) <sub>&#64;tranhien1612</sub> | **66** | 44 | 0 | 0 | 2 |
-| 724 | [HGB](https://github.com/radna0) <sub>&#64;radna0</sub> | **66** | 40 | 11 | 0 | 3 |
-| 725 | [Nguyễn Trần Chung](https://github.com/nguyentranchung) <sub>&#64;nguyentranchung</sub> | **66** | 26 | 12 | 0 | 21 |
-| 726 | [Nguyen Huu Kim](https://github.com/kimyvgy) <sub>&#64;kimyvgy</sub> | **65** | 62 | 0 | 1 | 1 |
-| 727 | [Lê Trung Kiên](https://github.com/TrungKien0206) <sub>&#64;TrungKien0206</sub> | **65** | 49 | 11 | 0 | 0 |
-| 728 | [Tran Khanh](https://github.com/trkhanh) <sub>&#64;trkhanh</sub> | **65** | 46 | 2 | 0 | 0 |
-| 729 | [Hung Nguyen](https://github.com/mrhungnq95) <sub>&#64;mrhungnq95</sub> | **65** | 0 | 0 | 0 | 0 |
-| 730 | [Nikita Babko](https://github.com/nikitababko) <sub>&#64;nikitababko</sub> | **64** | 63 | 0 | 0 | 0 |
-| 731 | [Trần Văn Điệp](https://github.com/dieptv1999) <sub>&#64;dieptv1999</sub> | **64** | 59 | 0 | 0 | 0 |
-| 732 | [Dan Le](https://github.com/ledidan) <sub>&#64;ledidan</sub> | **64** | 44 | 1 | 0 | 0 |
-| 733 | [han48](https://github.com/han48) <sub>&#64;han48</sub> | **64** | 30 | 0 | 0 | 0 |
-| 734 | [Lam Lai](https://github.com/lamlai) <sub>&#64;lamlai</sub> | **64** | 18 | 1 | 0 | 2 |
-| 735 | [tienhv](https://github.com/tienhoangvan) <sub>&#64;tienhoangvan</sub> | **64** | 7 | 0 | 0 | 0 |
-| 736 | [Huy Do](https://github.com/donhathuy) <sub>&#64;donhathuy</sub> | **64** | 2 | 0 | 0 | 0 |
-| 737 | [Tô Thành Công](https://github.com/congto) <sub>&#64;congto</sub> | **64** | 1 | 0 | 0 | 50 |
-| 738 | [Nguyễn Trung Nhẫn](https://github.com/nhannt201) <sub>&#64;nhannt201</sub> | **63** | 58 | 0 | 0 | 5 |
-| 739 | [Toan Nguyen](https://github.com/toannv6895) <sub>&#64;toannv6895</sub> | **63** | 56 | 1 | 0 | 0 |
-| 740 | [tiny Flutter team](https://github.com/simplesoft-duongdt3) <sub>&#64;simplesoft-duongdt3</sub> | **63** | 34 | 12 | 2 | 0 |
-| 741 | [Dinh-Anh Vu](https://github.com/adv27) <sub>&#64;adv27</sub> | **63** | 34 | 20 | 0 | 2 |
-| 742 | [Hoang Nguyen](https://github.com/hoanggtg) <sub>&#64;hoanggtg</sub> | **63** | 7 | 0 | 0 | 0 |
-| 743 | [Binh Duong Duy](https://github.com/duongbinharch) <sub>&#64;duongbinharch</sub> | **63** | 4 | 0 | 0 | 0 |
-| 744 | [Anh Le (Andy)](https://github.com/anhldbk) <sub>&#64;anhldbk</sub> | **62** | 56 | 1 | 0 | 1 |
-| 745 | [tquoc229](https://github.com/tquoc229) <sub>&#64;tquoc229</sub> | **62** | 9 | 1 | 0 | 6 |
-| 746 | [Nguyen Trong Thanh](https://github.com/rambothanh) <sub>&#64;rambothanh</sub> | **61** | 46 | 0 | 0 | 0 |
-| 747 | [Bang Nguyen Anh](https://github.com/nabang1010) <sub>&#64;nabang1010</sub> | **61** | 32 | 14 | 0 | 0 |
-| 748 | [Đạo Phạm](https://github.com/daopmdean) <sub>&#64;daopmdean</sub> | **60** | 51 | 3 | 0 | 0 |
-| 749 | [Tuan Tran (theblackturtle)](https://github.com/theblackturtle) <sub>&#64;theblackturtle</sub> | **60** | 45 | 10 | 0 | 1 |
-| 750 | [Khang Nguyen](https://github.com/thinhkhang97) <sub>&#64;thinhkhang97</sub> | **60** | 40 | 10 | 0 | 0 |
+| 501 | [Hoai Tino](https://github.com/devtino2605) <sub>&#64;devtino2605</sub> | **185** | 39 | 68 | 0 | 6 |
+| 502 | [Nguyễn Quân](https://github.com/quanict) <sub>&#64;quanict</sub> | **184** | 183 | 0 | 0 | 0 |
+| 503 | [dinhanhx](https://github.com/dinhanhx) <sub>&#64;dinhanhx</sub> | **184** | 155 | 1 | 0 | 5 |
+| 504 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **183** | 172 | 6 | 2 | 0 |
+| 505 | [Nguyen Anh Tuan](https://github.com/tuanworlddev) <sub>&#64;tuanworlddev</sub> | **183** | 142 | 12 | 0 | 0 |
+| 506 | [Truong Hoang Dung](https://github.com/revskill10) <sub>&#64;revskill10</sub> | **183** | 132 | 27 | 0 | 0 |
+| 507 | [Jacob Pham](https://github.com/ngochuy13) <sub>&#64;ngochuy13</sub> | **182** | 67 | 84 | 0 | 9 |
+| 508 | [&#91;email&#93;](https://github.com/MYuitsu) <sub>&#64;MYuitsu</sub> | **181** | 155 | 7 | 0 | 0 |
+| 509 | [Tu Ngo Minh](https://github.com/becacabe2002) <sub>&#64;becacabe2002</sub> | **181** | 152 | 8 | 0 | 0 |
+| 510 | [Thang Phan](https://github.com/thangphan3000) <sub>&#64;thangphan3000</sub> | **180** | 163 | 0 | 0 | 0 |
+| 511 | [Tạ Thúc Trung Kiên](https://github.com/k1enttt) <sub>&#64;k1enttt</sub> | **179** | 141 | 33 | 0 | 1 |
+| 512 | [Zendy](https://github.com/zendy199x) <sub>&#64;zendy199x</sub> | **179** | 100 | 47 | 0 | 3 |
+| 513 | [Tien Nguyen](https://github.com/neitomic) <sub>&#64;neitomic</sub> | **178** | 156 | 15 | 0 | 0 |
+| 514 | [Minh Duc](https://github.com/mduccc) <sub>&#64;mduccc</sub> | **178** | 149 | 22 | 1 | 0 |
+| 515 | [eduardo naufel schettino](https://github.com/schettino72) <sub>&#64;schettino72</sub> | **177** | 161 | 1 | 1 | 6 |
+| 516 | [Julius Le](https://github.com/juliustellar) <sub>&#64;juliustellar</sub> | **177** | 88 | 0 | 0 | 0 |
+| 517 | [Chin](https://github.com/chnirt) <sub>&#64;chnirt</sub> | **176** | 149 | 5 | 0 | 0 |
+| 518 | [Thinh Nguyen (Thomas)](https://github.com/thinhngtruong) <sub>&#64;thinhngtruong</sub> | **174** | 168 | 0 | 0 | 0 |
+| 519 | [Khoa Nguyen](https://github.com/ThanhKhoaIT) <sub>&#64;ThanhKhoaIT</sub> | **174** | 163 | 2 | 1 | 0 |
+| 520 | [Tuan Pham Minh](https://github.com/iamvon) <sub>&#64;iamvon</sub> | **173** | 140 | 20 | 0 | 0 |
+| 521 | [Pham Cong Che](https://github.com/Khanhlinhdang) <sub>&#64;Khanhlinhdang</sub> | **172** | 118 | 1 | 0 | 3 |
+| 522 | [Ma Van Quyet](https://github.com/quyetmv) <sub>&#64;quyetmv</sub> | **170** | 154 | 1 | 0 | 0 |
+| 523 | [Nam G VU](https://github.com/namgivu) <sub>&#64;namgivu</sub> | **169** | 168 | 0 | 0 | 0 |
+| 524 | [Lunor](https://github.com/lunargon) <sub>&#64;lunargon</sub> | **169** | 60 | 33 | 0 | 3 |
+| 525 | [이장종](https://github.com/bobbyshop-vui) <sub>&#64;bobbyshop-vui</sub> | **167** | 49 | 64 | 4 | 7 |
+| 526 | [thanhbinh89](https://github.com/thanhbinh89) <sub>&#64;thanhbinh89</sub> | **166** | 107 | 33 | 0 | 1 |
+| 527 | [TrungNH](https://github.com/trungnh) <sub>&#64;trungnh</sub> | **166** | 75 | 4 | 0 | 0 |
+| 528 | [Terran](https://github.com/terranweb3) <sub>&#64;terranweb3</sub> | **164** | 142 | 5 | 0 | 0 |
+| 529 | [Ng Manh](https://github.com/nguyenmanh1507) <sub>&#64;nguyenmanh1507</sub> | **163** | 151 | 2 | 0 | 0 |
+| 530 | [Lê Đình Nhuận](https://github.com/nhuanld17) <sub>&#64;nhuanld17</sub> | **163** | 124 | 20 | 0 | 0 |
+| 531 | [B1nh M1nh](https://github.com/b1nhm1nh) <sub>&#64;b1nhm1nh</sub> | **163** | 107 | 23 | 0 | 2 |
+| 532 | [dzungtran89](https://github.com/dzungtran89) <sub>&#64;dzungtran89</sub> | **163** | 84 | 61 | 9 | 1 |
+| 533 | [Ingallz](https://github.com/ingallz) <sub>&#64;ingallz</sub> | **161** | 138 | 12 | 1 | 0 |
+| 534 | [Ahsanul](https://github.com/auronsan) <sub>&#64;auronsan</sub> | **160** | 150 | 2 | 0 | 1 |
+| 535 | [Sam Dang](https://github.com/dangvansam) <sub>&#64;dangvansam</sub> | **157** | 144 | 0 | 0 | 1 |
+| 536 | [Lam Do](https://github.com/dothanhlam) <sub>&#64;dothanhlam</sub> | **157** | 136 | 7 | 0 | 0 |
+| 537 | [Cong Thieu](https://github.com/thieucong98) <sub>&#64;thieucong98</sub> | **156** | 105 | 39 | 1 | 2 |
+| 538 | [Phan Văn Bằng](https://github.com/pvbang) <sub>&#64;pvbang</sub> | **156** | 102 | 16 | 0 | 7 |
+| 539 | [Quang Son Nguyen](https://github.com/KuaqSon) <sub>&#64;KuaqSon</sub> | **155** | 152 | 0 | 0 | 0 |
+| 540 | [An Chu](https://github.com/chuvanan) <sub>&#64;chuvanan</sub> | **155** | 144 | 1 | 0 | 0 |
+| 541 | [vinkay215](https://github.com/vinkay215) <sub>&#64;vinkay215</sub> | **154** | 107 | 30 | 3 | 7 |
+| 542 | [Tony Dinh](https://github.com/trungdq88) <sub>&#64;trungdq88</sub> | **152** | 111 | 19 | 15 | 0 |
+| 543 | [徐胜發 (Phát)](https://github.com/phatdev12) <sub>&#64;phatdev12</sub> | **151** | 122 | 9 | 0 | 0 |
+| 544 | [Cong Dinh](https://github.com/congdinh2008) <sub>&#64;congdinh2008</sub> | **150** | 127 | 13 | 0 | 1 |
+| 545 | [Ilia Bolotnikov](https://github.com/AMAImedia) <sub>&#64;AMAImedia</sub> | **150** | 68 | 0 | 0 | 0 |
+| 546 | [Brian Nguyen](https://github.com/hoangdesu) <sub>&#64;hoangdesu</sub> | **148** | 129 | 0 | 0 | 15 |
+| 547 | [Lucas Do](https://github.com/hoangdh2001) <sub>&#64;hoangdh2001</sub> | **147** | 119 | 16 | 0 | 6 |
+| 548 | [Michel Meyer](https://github.com/zazabe) <sub>&#64;zazabe</sub> | **147** | 98 | 28 | 0 | 2 |
+| 549 | [Long Vu](https://github.com/hlongvu) <sub>&#64;hlongvu</sub> | **146** | 126 | 1 | 0 | 1 |
+| 550 | [Tristan NGUYEN](https://github.com/manolaz) <sub>&#64;manolaz</sub> | **145** | 86 | 3 | 0 | 0 |
+| 551 | [AnMV](https://github.com/anmvk58) <sub>&#64;anmvk58</sub> | **144** | 130 | 0 | 0 | 0 |
+| 552 | [Lê Quang Lâm](https://github.com/BadAimWeeb) <sub>&#64;BadAimWeeb</sub> | **144** | 129 | 1 | 0 | 1 |
+| 553 | [Teduco Labs](https://github.com/teducolabs) <sub>&#64;teducolabs</sub> | **144** | 127 | 10 | 0 | 0 |
+| 554 | [Furiri(Nguyen Hieu)](https://github.com/Furiri443) <sub>&#64;Furiri443</sub> | **144** | 117 | 9 | 0 | 0 |
+| 555 | [Nguyễn Minh Phúc](https://github.com/NguyenMinhPhuc) <sub>&#64;NguyenMinhPhuc</sub> | **144** | 74 | 4 | 0 | 0 |
+| 556 | [Dat Nguyen](https://github.com/datnguye) <sub>&#64;datnguye</sub> | **143** | 84 | 39 | 2 | 0 |
+| 557 | [Nicolas Embleton](https://github.com/nicolasembleton) <sub>&#64;nicolasembleton</sub> | **142** | 121 | 9 | 1 | 2 |
+| 558 | [jamie20241210](https://github.com/jamie20241210) <sub>&#64;jamie20241210</sub> | **142** | 116 | 0 | 0 | 1 |
+| 559 | [cpanel10x](https://github.com/vuisme) <sub>&#64;vuisme</sub> | **141** | 128 | 1 | 0 | 0 |
+| 560 | [Hoàng Văn Thành](https://github.com/thanhhv) <sub>&#64;thanhhv</sub> | **141** | 125 | 3 | 0 | 0 |
+| 561 | [Hoang Manh Phu](https://github.com/hmphu) <sub>&#64;hmphu</sub> | **141** | 109 | 1 | 0 | 1 |
+| 562 | [PhucVR](https://github.com/nguyenphuc22) <sub>&#64;nguyenphuc22</sub> | **140** | 98 | 40 | 0 | 0 |
+| 563 | [hvanphucs](https://github.com/hvanphucs) <sub>&#64;hvanphucs</sub> | **138** | 117 | 0 | 0 | 0 |
+| 564 | [Vũ Đạt](https://github.com/dat911zz) <sub>&#64;dat911zz</sub> | **137** | 128 | 2 | 0 | 3 |
+| 565 | [LTV&#95;moon](https://github.com/ltvmoon) <sub>&#64;ltvmoon</sub> | **137** | 33 | 3 | 0 | 0 |
+| 566 | [Thuc Tran Duy](https://github.com/thuctran63) <sub>&#64;thuctran63</sub> | **136** | 116 | 0 | 0 | 0 |
+| 567 | [NgocNhiem](https://github.com/ngocnhiem) <sub>&#64;ngocnhiem</sub> | **136** | 31 | 1 | 0 | 5 |
+| 568 | [Khanh Mai](https://github.com/ikhanhmai) <sub>&#64;ikhanhmai</sub> | **135** | 122 | 4 | 0 | 0 |
+| 569 | [Saber](https://github.com/sabertoaster) <sub>&#64;sabertoaster</sub> | **135** | 106 | 5 | 0 | 6 |
+| 570 | [Hung Nguyen](https://github.com/nguyenanhung) <sub>&#64;nguyenanhung</sub> | **134** | 69 | 18 | 0 | 0 |
+| 571 | [Toan](https://github.com/tabvn) <sub>&#64;tabvn</sub> | **133** | 131 | 0 | 0 | 0 |
+| 572 | [Phuc Le-Bui](https://github.com/phuclb1) <sub>&#64;phuclb1</sub> | **132** | 126 | 1 | 0 | 0 |
+| 573 | [Nguyen Viet Manh](https://github.com/gtechsltn) <sub>&#64;gtechsltn</sub> | **132** | 67 | 0 | 0 | 0 |
+| 574 | [Binh Nguyen](https://github.com/binhapp) <sub>&#64;binhapp</sub> | **131** | 129 | 0 | 0 | 0 |
+| 575 | [Jayce Nguyen](https://github.com/jaycenguyendev) <sub>&#64;jaycenguyendev</sub> | **130** | 120 | 2 | 0 | 0 |
+| 576 | [Chu Phúc Bền](https://github.com/git-thinh) <sub>&#64;git-thinh</sub> | **129** | 82 | 0 | 0 | 0 |
+| 577 | [Tom Huynh](https://github.com/TomHuynhSG) <sub>&#64;TomHuynhSG</sub> | **128** | 109 | 1 | 0 | 0 |
+| 578 | [Nhat-Nguyen](https://github.com/n-g-u-y-e-n) <sub>&#64;n-g-u-y-e-n</sub> | **128** | 95 | 0 | 0 | 2 |
+| 579 | [NHT](https://github.com/nht2312) <sub>&#64;nht2312</sub> | **127** | 57 | 0 | 0 | 49 |
+| 580 | [Duong Le](https://github.com/naviocean) <sub>&#64;naviocean</sub> | **126** | 118 | 0 | 0 | 0 |
+| 581 | [Nguyen Nhat Hao](https://github.com/nxhawk) <sub>&#64;nxhawk</sub> | **125** | 112 | 0 | 0 | 0 |
+| 582 | [Andrew Tong](https://github.com/tonganh) <sub>&#64;tonganh</sub> | **124** | 113 | 3 | 0 | 1 |
+| 583 | [Luong The Hai](https://github.com/hailiang194) <sub>&#64;hailiang194</sub> | **123** | 90 | 12 | 0 | 14 |
+| 584 | [Github F8](https://github.com/sondnpt00343) <sub>&#64;sondnpt00343</sub> | **121** | 104 | 0 | 0 | 0 |
+| 585 | [Nguyễn Hoàng Mẫn](https://github.com/hoangman1108) <sub>&#64;hoangman1108</sub> | **121** | 76 | 29 | 0 | 5 |
+| 586 | [Le Hoang Khang](https://github.com/Kagunle) <sub>&#64;Kagunle</sub> | **121** | 8 | 0 | 0 | 12 |
+| 587 | [Oanh Nguyen](https://github.com/oanhnn) <sub>&#64;oanhnn</sub> | **120** | 107 | 0 | 0 | 5 |
+| 588 | [Bùi Gia Thịnh](https://github.com/tackelua) <sub>&#64;tackelua</sub> | **120** | 105 | 3 | 0 | 4 |
+| 589 | [Tam Ph](https://github.com/tam-pham-alpha) <sub>&#64;tam-pham-alpha</sub> | **119** | 55 | 62 | 0 | 0 |
+| 590 | [Vinh Truong](https://github.com/thvinhtruong) <sub>&#64;thvinhtruong</sub> | **118** | 107 | 0 | 0 | 0 |
+| 591 | [Thân Công Hải](https://github.com/marketingjuliancongdanh79-pixel) <sub>&#64;marketingjuliancongdanh79-pixel</sub> | **118** | 30 | 0 | 0 | 0 |
+| 592 | [malburo](https://github.com/malburo) <sub>&#64;malburo</sub> | **116** | 114 | 0 | 0 | 0 |
+| 593 | [Nguyễn Văn Tuấn](https://github.com/tuanflute275) <sub>&#64;tuanflute275</sub> | **116** | 106 | 0 | 0 | 0 |
+| 594 | [Nguyễn Minh Hiệp](https://github.com/hiepnm93) <sub>&#64;hiepnm93</sub> | **116** | 74 | 6 | 0 | 1 |
+| 595 | [Phi Huynh](https://github.com/trumhemcut) <sub>&#64;trumhemcut</sub> | **115** | 104 | 0 | 0 | 9 |
+| 596 | [ndbiaw](https://github.com/nayumiDEV) <sub>&#64;nayumiDEV</sub> | **114** | 78 | 2 | 0 | 0 |
+| 597 | [Ho Minh Chung (Chung Ho)](https://github.com/cminhho) <sub>&#64;cminhho</sub> | **114** | 72 | 37 | 0 | 0 |
+| 598 | [Patrick](https://github.com/patrickphat) <sub>&#64;patrickphat</sub> | **113** | 101 | 10 | 0 | 0 |
+| 599 | [Isaev Dimka](https://github.com/IsaevDimka) <sub>&#64;IsaevDimka</sub> | **113** | 75 | 26 | 0 | 0 |
+| 600 | [Bùi An Du](https://github.com/duyvu871) <sub>&#64;duyvu871</sub> | **112** | 92 | 4 | 3 | 0 |
+| 601 | [Arthur](https://github.com/astronaut1712) <sub>&#64;astronaut1712</sub> | **112** | 84 | 4 | 0 | 0 |
+| 602 | [Do Thuy Huong](https://github.com/huongctu) <sub>&#64;huongctu</sub> | **112** | 1 | 11 | 0 | 0 |
+| 603 | [Tai Do](https://github.com/dntai) <sub>&#64;dntai</sub> | **111** | 100 | 0 | 0 | 0 |
+| 604 | [HungHD](https://github.com/hnvn) <sub>&#64;hnvn</sub> | **110** | 91 | 9 | 1 | 6 |
+| 605 | [Nathan Ngo](https://github.com/DatacollectorVN) <sub>&#64;DatacollectorVN</sub> | **110** | 86 | 9 | 0 | 0 |
+| 606 | [Minh Long](https://github.com/longphanquangminh) <sub>&#64;longphanquangminh</sub> | **110** | 77 | 9 | 0 | 0 |
+| 607 | [Huan Capital](https://github.com/huanchain) <sub>&#64;huanchain</sub> | **108** | 93 | 0 | 0 | 0 |
+| 608 | [ligt](https://github.com/duyquang6) <sub>&#64;duyquang6</sub> | **108** | 69 | 16 | 2 | 8 |
+| 609 | [Nathan](https://github.com/nnhansg) <sub>&#64;nnhansg</sub> | **107** | 10 | 2 | 0 | 0 |
+| 610 | [Tam Nguyen](https://github.com/ntamvl) <sub>&#64;ntamvl</sub> | **106** | 99 | 0 | 0 | 0 |
+| 611 | [Trương Văn Chiến](https://github.com/truong0vanchien) <sub>&#64;truong0vanchien</sub> | **106** | 81 | 13 | 4 | 0 |
+| 612 | [Paul Nguyen](https://github.com/benteckxyz) <sub>&#64;benteckxyz</sub> | **105** | 85 | 0 | 0 | 0 |
+| 613 | [Luke Nguyen](https://github.com/LocNguyenPV) <sub>&#64;LocNguyenPV</sub> | **105** | 73 | 22 | 1 | 0 |
+| 614 | [Nguyen Van Thanh](https://github.com/NguyenVanThanhHust) <sub>&#64;NguyenVanThanhHust</sub> | **104** | 86 | 0 | 0 | 0 |
+| 615 | [Vincent Tran](https://github.com/Shindora) <sub>&#64;Shindora</sub> | **104** | 84 | 11 | 0 | 1 |
+| 616 | [Khánh Tô](https://github.com/khanhuitse05) <sub>&#64;khanhuitse05</sub> | **104** | 62 | 2 | 0 | 0 |
+| 617 | [KinX](https://github.com/KinX-ai) <sub>&#64;KinX-ai</sub> | **104** | 21 | 1 | 0 | 0 |
+| 618 | [Saintno](https://github.com/tctien342) <sub>&#64;tctien342</sub> | **102** | 95 | 0 | 0 | 1 |
+| 619 | [Long Nguyen](https://github.com/nguyenchilong) <sub>&#64;nguyenchilong</sub> | **102** | 2 | 0 | 0 | 0 |
+| 620 | [NguyenS (he/him)](https://github.com/sangnguyens) <sub>&#64;sangnguyens</sub> | **102** | 0 | 0 | 0 | 2 |
+| 621 | [Hồ Anh Dũng](https://github.com/dung204) <sub>&#64;dung204</sub> | **101** | 96 | 1 | 0 | 0 |
+| 622 | [Viet Trung Tran](https://github.com/trungtv) <sub>&#64;trungtv</sub> | **101** | 90 | 0 | 0 | 0 |
+| 623 | [Lê Hoàng](https://github.com/lehoangnb) <sub>&#64;lehoangnb</sub> | **101** | 81 | 5 | 0 | 0 |
+| 624 | [Leo Nguyen](https://github.com/cuongdevjs) <sub>&#64;cuongdevjs</sub> | **101** | 2 | 98 | 0 | 1 |
+| 625 | [ducth](https://github.com/ducthpoc) <sub>&#64;ducthpoc</sub> | **101** | 0 | 0 | 0 | 0 |
+| 626 | [Thanh Le](https://github.com/thanhlmm) <sub>&#64;thanhlmm</sub> | **100** | 82 | 13 | 0 | 0 |
+| 627 | [Duong Thanh Toan](https://github.com/thanhtoan0306) <sub>&#64;thanhtoan0306</sub> | **100** | 78 | 0 | 0 | 0 |
+| 628 | [Kobayashi Kenji](https://github.com/anikenji) <sub>&#64;anikenji</sub> | **100** | 68 | 4 | 0 | 0 |
+| 629 | [PFTM](https://github.com/pftmclub) <sub>&#64;pftmclub</sub> | **100** | 22 | 5 | 0 | 5 |
+| 630 | [Tran Viet Huy](https://github.com/tranviethuy01) <sub>&#64;tranviethuy01</sub> | **100** | 0 | 0 | 0 | 0 |
+| 631 | [Chillsea](https://github.com/hoanganhnh) <sub>&#64;hoanganhnh</sub> | **99** | 80 | 11 | 0 | 0 |
+| 632 | [HTCom](https://github.com/thanhdnh) <sub>&#64;thanhdnh</sub> | **99** | 72 | 0 | 0 | 0 |
+| 633 | [Phuong Doan](https://github.com/EthanDoan) <sub>&#64;EthanDoan</sub> | **99** | 65 | 32 | 0 | 0 |
+| 634 | [Thang Chung](https://github.com/thangchung) <sub>&#64;thangchung</sub> | **99** | 61 | 3 | 0 | 4 |
+| 635 | [Hien Hoang](https://github.com/hoangchunghien) <sub>&#64;hoangchunghien</sub> | **99** | 50 | 30 | 0 | 2 |
+| 636 | [Pho Tran](https://github.com/ttpho) <sub>&#64;ttpho</sub> | **99** | 26 | 1 | 0 | 0 |
+| 637 | [Phuc Tran](https://github.com/phuctranfxvn) <sub>&#64;phuctranfxvn</sub> | **98** | 87 | 0 | 0 | 0 |
+| 638 | [&#64;AndziDev](https://github.com/Gitmazter) <sub>&#64;Gitmazter</sub> | **98** | 86 | 2 | 0 | 0 |
+| 639 | [Vic P.](https://github.com/vic4key) <sub>&#64;vic4key</sub> | **98** | 50 | 5 | 0 | 1 |
+| 640 | [Ngô Nguyên Bằng](https://github.com/bangmaple) <sub>&#64;bangmaple</sub> | **97** | 78 | 0 | 0 | 0 |
+| 641 | [Đồng Văn Đạt](https://github.com/thancode99382) <sub>&#64;thancode99382</sub> | **97** | 76 | 8 | 0 | 0 |
+| 642 | [Huy (Anderson) Pham](https://github.com/huyphamcs) <sub>&#64;huyphamcs</sub> | **97** | 58 | 25 | 0 | 0 |
+| 643 | [Lê Hồng Phương](https://github.com/lehongphuong) <sub>&#64;lehongphuong</sub> | **96** | 45 | 44 | 0 | 0 |
+| 644 | [Trần Trung Khánh](https://github.com/ttkhanh-keylp) <sub>&#64;ttkhanh-keylp</sub> | **96** | 5 | 0 | 0 | 0 |
+| 645 | [Hien Phan](https://github.com/hien) <sub>&#64;hien</sub> | **96** | 0 | 1 | 0 | 0 |
+| 646 | [Hieu Nguyen Van](https://github.com/vanhieuhp) <sub>&#64;vanhieuhp</sub> | **95** | 87 | 0 | 0 | 0 |
+| 647 | [Huỳnh Trần Đăng Khoa](https://github.com/htdangkhoa) <sub>&#64;htdangkhoa</sub> | **95** | 49 | 24 | 0 | 10 |
+| 648 | [Super Me](https://github.com/taidev198) <sub>&#64;taidev198</sub> | **94** | 87 | 0 | 0 | 0 |
+| 649 | [longhoangwkm](https://github.com/longhoangwkm) <sub>&#64;longhoangwkm</sub> | **93** | 47 | 27 | 7 | 5 |
+| 650 | [Bo Tran](https://github.com/botranvan) <sub>&#64;botranvan</sub> | **93** | 35 | 19 | 0 | 0 |
+| 651 | [Khanh Ney](https://github.com/khanhney) <sub>&#64;khanhney</sub> | **93** | 2 | 0 | 0 | 0 |
+| 652 | [Van Quoc Dung](https://github.com/vvstdung89) <sub>&#64;vvstdung89</sub> | **91** | 50 | 2 | 0 | 0 |
+| 653 | [Huy Nguyen](https://github.com/ngdhuy) <sub>&#64;ngdhuy</sub> | **90** | 86 | 0 | 0 | 0 |
+| 654 | [Ha Manh Do](https://github.com/hwebz) <sub>&#64;hwebz</sub> | **90** | 85 | 0 | 0 | 0 |
+| 655 | [Ian Gabaraev](https://github.com/Ian-Gabaraev) <sub>&#64;Ian-Gabaraev</sub> | **90** | 56 | 16 | 0 | 2 |
+| 656 | [TruongSinh Tran-Nguyen](https://github.com/truongsinh) <sub>&#64;truongsinh</sub> | **90** | 6 | 19 | 0 | 48 |
+| 657 | [Phong Nguyen](https://github.com/phongtnit) <sub>&#64;phongtnit</sub> | **90** | 0 | 0 | 0 | 1 |
+| 658 | [Nguyen Tuan Cuong](https://github.com/ntcuong2103) <sub>&#64;ntcuong2103</sub> | **89** | 78 | 1 | 0 | 0 |
+| 659 | [Ankita Virani (ankita.eth)](https://github.com/codebyankita) <sub>&#64;codebyankita</sub> | **89** | 58 | 2 | 0 | 0 |
+| 660 | [Dung Vu](https://github.com/dung00275) <sub>&#64;dung00275</sub> | **89** | 9 | 0 | 0 | 0 |
+| 661 | [Lam Pham](https://github.com/phamlam24) <sub>&#64;phamlam24</sub> | **88** | 85 | 0 | 0 | 0 |
+| 662 | [Hoa Thiên Vũ](https://github.com/hoathienvu8x) <sub>&#64;hoathienvu8x</sub> | **88** | 45 | 0 | 0 | 0 |
+| 663 | [nhducit](https://github.com/nhducit) <sub>&#64;nhducit</sub> | **87** | 81 | 2 | 0 | 0 |
+| 664 | [Nguyen Thinh](https://github.com/kidp2h) <sub>&#64;kidp2h</sub> | **87** | 65 | 9 | 0 | 3 |
+| 665 | [Vu Thao](https://github.com/vuthao) <sub>&#64;vuthao</sub> | **86** | 65 | 14 | 0 | 2 |
+| 666 | [Ho Trung Nhan](https://github.com/hotrungnhan) <sub>&#64;hotrungnhan</sub> | **86** | 42 | 6 | 1 | 21 |
+| 667 | [Le Quynh](https://github.com/lexuanquynh) <sub>&#64;lexuanquynh</sub> | **86** | 33 | 26 | 0 | 24 |
+| 668 | [Thong Nguyen](https://github.com/nxthongbk) <sub>&#64;nxthongbk</sub> | **85** | 84 | 0 | 0 | 0 |
+| 669 | [Vuong Huynh](https://github.com/hqhoangvuong) <sub>&#64;hqhoangvuong</sub> | **85** | 46 | 23 | 1 | 0 |
+| 670 | [Amidamaru](https://github.com/thaodt) <sub>&#64;thaodt</sub> | **85** | 45 | 22 | 6 | 3 |
+| 671 | [Đức Trần](https://github.com/duc-tv) <sub>&#64;duc-tv</sub> | **84** | 0 | 0 | 0 | 1 |
+| 672 | [Lưu Huy](https://github.com/lilhuy0405) <sub>&#64;lilhuy0405</sub> | **83** | 81 | 1 | 0 | 0 |
+| 673 | [Phùng Đức Nhật](https://github.com/clitetailor) <sub>&#64;clitetailor</sub> | **83** | 79 | 0 | 0 | 0 |
+| 674 | [You can do it](https://github.com/nguyenvanduydev001) <sub>&#64;nguyenvanduydev001</sub> | **83** | 66 | 0 | 0 | 0 |
+| 675 | [Tâm Ngô](https://github.com/nttams) <sub>&#64;nttams</sub> | **83** | 58 | 1 | 0 | 1 |
+| 676 | [Kenny Nguyễn](https://github.com/langtupt) <sub>&#64;langtupt</sub> | **83** | 29 | 22 | 0 | 0 |
+| 677 | [Nguyen Quang Huy](https://github.com/trannguyenhan) <sub>&#64;trannguyenhan</sub> | **82** | 74 | 1 | 0 | 0 |
+| 678 | [NNB](https://github.com/NNBnh) <sub>&#64;NNBnh</sub> | **82** | 27 | 15 | 1 | 26 |
+| 679 | [Hieuwb](https://github.com/hieuwb) <sub>&#64;hieuwb</sub> | **81** | 61 | 2 | 0 | 0 |
+| 680 | [Germs](https://github.com/ducpc2012s) <sub>&#64;ducpc2012s</sub> | **81** | 14 | 0 | 0 | 0 |
+| 681 | [Viet Luu](https://github.com/vietluu2020) <sub>&#64;vietluu2020</sub> | **81** | 3 | 0 | 0 | 0 |
+| 682 | [toanpham](https://github.com/ToanPV90) <sub>&#64;ToanPV90</sub> | **81** | 1 | 1 | 0 | 0 |
+| 683 | [Eddie Ng](https://github.com/sinkibo) <sub>&#64;sinkibo</sub> | **81** | 0 | 0 | 0 | 0 |
+| 684 | [NGUYỄN ANH TÚ](https://github.com/anhtudotinfo) <sub>&#64;anhtudotinfo</sub> | **80** | 20 | 2 | 0 | 0 |
+| 685 | [Cao Le Thanh](https://github.com/thanhcl) <sub>&#64;thanhcl</sub> | **80** | 1 | 1 | 0 | 1 |
+| 686 | [Kai Tran](https://github.com/kaitrdev) <sub>&#64;kaitrdev</sub> | **80** | 1 | 0 | 0 | 0 |
+| 687 | [Snêu](https://github.com/hoangph271) <sub>&#64;hoangph271</sub> | **79** | 67 | 3 | 0 | 1 |
+| 688 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **79** | 61 | 0 | 0 | 0 |
+| 689 | [Huy Bui](https://github.com/bngiahuy) <sub>&#64;bngiahuy</sub> | **78** | 66 | 2 | 0 | 0 |
+| 690 | [Nguyen Van Trung](https://github.com/vantrung113) <sub>&#64;vantrung113</sub> | **78** | 32 | 1 | 0 | 0 |
+| 691 | [Phan Quang Hieu](https://github.com/hieuphq) <sub>&#64;hieuphq</sub> | **77** | 58 | 4 | 0 | 3 |
+| 692 | [Debugs](https://github.com/bibo318) <sub>&#64;bibo318</sub> | **77** | 29 | 4 | 0 | 0 |
+| 693 | [Tung Nguyen](https://github.com/redstrike) <sub>&#64;redstrike</sub> | **77** | 6 | 0 | 0 | 0 |
+| 694 | [Son Tran](https://github.com/trandaison) <sub>&#64;trandaison</sub> | **76** | 73 | 0 | 0 | 1 |
+| 695 | [Chau Han](https://github.com/Hantaro171902) <sub>&#64;Hantaro171902</sub> | **76** | 49 | 9 | 0 | 6 |
+| 696 | [Duy](https://github.com/coduy96) <sub>&#64;coduy96</sub> | **75** | 41 | 13 | 0 | 0 |
+| 697 | [Nguyễn Phúc Tú](https://github.com/phuctu1901) <sub>&#64;phuctu1901</sub> | **75** | 28 | 29 | 0 | 10 |
+| 698 | [Kiên Đạo Tặc](https://github.com/kiendaotac) <sub>&#64;kiendaotac</sub> | **75** | 9 | 10 | 0 | 0 |
+| 699 | [Kenvin Dev](https://github.com/kenvindev) <sub>&#64;kenvindev</sub> | **75** | 4 | 0 | 0 | 0 |
+| 700 | [Nguyễn Thuận Thành](https://github.com/thanhntmany) <sub>&#64;thanhntmany</sub> | **74** | 67 | 0 | 0 | 0 |
+| 701 | [Nguyen Anh Khoa](https://github.com/AlanNguyen149) <sub>&#64;AlanNguyen149</sub> | **74** | 61 | 4 | 0 | 7 |
+| 702 | [Tien Do](https://github.com/foreverLoveWisdom) <sub>&#64;foreverLoveWisdom</sub> | **74** | 43 | 23 | 0 | 0 |
+| 703 | [VND](https://github.com/nguyenduytoan-spec) <sub>&#64;nguyenduytoan-spec</sub> | **74** | 0 | 0 | 0 | 5 |
+| 704 | [Clearlove7](https://github.com/tuongclearlove7) <sub>&#64;tuongclearlove7</sub> | **73** | 70 | 1 | 0 | 0 |
+| 705 | [Colin Huber](https://github.com/cbhuber17) <sub>&#64;cbhuber17</sub> | **73** | 69 | 0 | 0 | 0 |
+| 706 | [quyetlv](https://github.com/quyetlv12) <sub>&#64;quyetlv12</sub> | **73** | 65 | 0 | 0 | 0 |
+| 707 | [Lê Chí Tuyền](https://github.com/HocJ2me) <sub>&#64;HocJ2me</sub> | **73** | 65 | 1 | 0 | 0 |
+| 708 | [Nguyễn Thành Đạt - Landon](https://github.com/Landon153) <sub>&#64;Landon153</sub> | **73** | 53 | 0 | 0 | 0 |
+| 709 | [phuongnam](https://github.com/phuongnamzz) <sub>&#64;phuongnamzz</sub> | **73** | 8 | 0 | 0 | 0 |
+| 710 | [Quang Ngô](https://github.com/quangnd2dev) <sub>&#64;quangnd2dev</sub> | **72** | 67 | 0 | 0 | 0 |
+| 711 | [Huy Thai Nguyen](https://github.com/huythai855) <sub>&#64;huythai855</sub> | **72** | 54 | 0 | 0 | 0 |
+| 712 | [HienLC](https://github.com/HienLC) <sub>&#64;HienLC</sub> | **72** | 44 | 0 | 0 | 0 |
+| 713 | [Jun Ng.](https://github.com/pwn-0x309) <sub>&#64;pwn-0x309</sub> | **72** | 41 | 5 | 0 | 4 |
+| 714 | [Hà Huy Hoàng](https://github.com/3hJalter) <sub>&#64;3hJalter</sub> | **71** | 31 | 32 | 0 | 1 |
+| 715 | [Đặng Đình Chung](https://github.com/dangdinhchung) <sub>&#64;dangdinhchung</sub> | **71** | 11 | 4 | 0 | 0 |
+| 716 | [Kaan Can Calkan](https://github.com/kaancancalkan) <sub>&#64;kaancancalkan</sub> | **70** | 66 | 0 | 0 | 0 |
+| 717 | [Vũ Tiến Phát](https://github.com/pphatt) <sub>&#64;pphatt</sub> | **70** | 62 | 2 | 0 | 0 |
+| 718 | [Giang Tran](https://github.com/giangttd) <sub>&#64;giangttd</sub> | **70** | 0 | 2 | 0 | 0 |
+| 719 | [Thien Nguyen Le Quynh](https://github.com/thiennn) <sub>&#64;thiennn</sub> | **69** | 46 | 7 | 2 | 9 |
+| 720 | [Quang Anh](https://github.com/quanganh-snake) <sub>&#64;quanganh-snake</sub> | **69** | 45 | 2 | 0 | 0 |
+| 721 | [Tran Minh Tri](https://github.com/Tris-909) <sub>&#64;Tris-909</sub> | **67** | 59 | 1 | 0 | 0 |
+| 722 | [Thịnh Đinh](https://github.com/thinhdinhlca) <sub>&#64;thinhdinhlca</sub> | **67** | 58 | 4 | 0 | 2 |
+| 723 | [jasonchen](https://github.com/TrBn17) <sub>&#64;TrBn17</sub> | **67** | 14 | 5 | 0 | 6 |
+| 724 | [Duy Tran](https://github.com/tranleduy2000) <sub>&#64;tranleduy2000</sub> | **67** | 11 | 13 | 0 | 40 |
+| 725 | [Binh Tran](https://github.com/binhtddev) <sub>&#64;binhtddev</sub> | **66** | 62 | 1 | 0 | 1 |
+| 726 | [Trần Bá Hiến](https://github.com/tranhien1612) <sub>&#64;tranhien1612</sub> | **66** | 44 | 0 | 0 | 2 |
+| 727 | [HGB](https://github.com/radna0) <sub>&#64;radna0</sub> | **66** | 40 | 11 | 0 | 3 |
+| 728 | [Nguyễn Trần Chung](https://github.com/nguyentranchung) <sub>&#64;nguyentranchung</sub> | **66** | 26 | 12 | 0 | 21 |
+| 729 | [Nguyen Huu Kim](https://github.com/kimyvgy) <sub>&#64;kimyvgy</sub> | **65** | 62 | 0 | 1 | 1 |
+| 730 | [Lê Trung Kiên](https://github.com/TrungKien0206) <sub>&#64;TrungKien0206</sub> | **65** | 49 | 11 | 0 | 0 |
+| 731 | [Tran Khanh](https://github.com/trkhanh) <sub>&#64;trkhanh</sub> | **65** | 46 | 2 | 0 | 0 |
+| 732 | [Hung Nguyen](https://github.com/mrhungnq95) <sub>&#64;mrhungnq95</sub> | **65** | 0 | 0 | 0 | 0 |
+| 733 | [Nikita Babko](https://github.com/nikitababko) <sub>&#64;nikitababko</sub> | **64** | 63 | 0 | 0 | 0 |
+| 734 | [Trần Văn Điệp](https://github.com/dieptv1999) <sub>&#64;dieptv1999</sub> | **64** | 59 | 0 | 0 | 0 |
+| 735 | [Dan Le](https://github.com/ledidan) <sub>&#64;ledidan</sub> | **64** | 44 | 1 | 0 | 0 |
+| 736 | [han48](https://github.com/han48) <sub>&#64;han48</sub> | **64** | 30 | 0 | 0 | 0 |
+| 737 | [Lam Lai](https://github.com/lamlai) <sub>&#64;lamlai</sub> | **64** | 18 | 1 | 0 | 2 |
+| 738 | [tienhv](https://github.com/tienhoangvan) <sub>&#64;tienhoangvan</sub> | **64** | 7 | 0 | 0 | 0 |
+| 739 | [Huy Do](https://github.com/donhathuy) <sub>&#64;donhathuy</sub> | **64** | 2 | 0 | 0 | 0 |
+| 740 | [Tô Thành Công](https://github.com/congto) <sub>&#64;congto</sub> | **64** | 1 | 0 | 0 | 50 |
+| 741 | [Nguyễn Trung Nhẫn](https://github.com/nhannt201) <sub>&#64;nhannt201</sub> | **63** | 58 | 0 | 0 | 5 |
+| 742 | [Toan Nguyen](https://github.com/toannv6895) <sub>&#64;toannv6895</sub> | **63** | 56 | 1 | 0 | 0 |
+| 743 | [tiny Flutter team](https://github.com/simplesoft-duongdt3) <sub>&#64;simplesoft-duongdt3</sub> | **63** | 34 | 12 | 2 | 0 |
+| 744 | [Dinh-Anh Vu](https://github.com/adv27) <sub>&#64;adv27</sub> | **63** | 34 | 20 | 0 | 2 |
+| 745 | [Hoang Nguyen](https://github.com/hoanggtg) <sub>&#64;hoanggtg</sub> | **63** | 7 | 0 | 0 | 0 |
+| 746 | [Binh Duong Duy](https://github.com/duongbinharch) <sub>&#64;duongbinharch</sub> | **63** | 4 | 0 | 0 | 0 |
+| 747 | [Anh Le (Andy)](https://github.com/anhldbk) <sub>&#64;anhldbk</sub> | **62** | 56 | 1 | 0 | 1 |
+| 748 | [tquoc229](https://github.com/tquoc229) <sub>&#64;tquoc229</sub> | **62** | 9 | 1 | 0 | 6 |
+| 749 | [Nguyen Trong Thanh](https://github.com/rambothanh) <sub>&#64;rambothanh</sub> | **61** | 46 | 0 | 0 | 0 |
+| 750 | [Bang Nguyen Anh](https://github.com/nabang1010) <sub>&#64;nabang1010</sub> | **61** | 32 | 14 | 0 | 0 |
 
 </details>
 
@@ -1608,256 +1608,256 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Hiroshi](https://github.com/hiroshil) <sub>&#64;hiroshil</sub> | **60** | 38 | 0 | 0 | 0 |
-| 752 | [ATHL](https://github.com/ATHLSolutions) <sub>&#64;ATHLSolutions</sub> | **60** | 4 | 1 | 0 | 2 |
-| 753 | [Hiendang7613](https://github.com/hiendang7613) <sub>&#64;hiendang7613</sub> | **59** | 58 | 0 | 0 | 0 |
-| 754 | [Son Tran Van](https://github.com/sonhip) <sub>&#64;sonhip</sub> | **59** | 57 | 0 | 0 | 0 |
-| 755 | [dungdang](https://github.com/DADIDUNG) <sub>&#64;DADIDUNG</sub> | **59** | 5 | 1 | 0 | 0 |
-| 756 | [Tuan Le Thanh](https://github.com/tuanitpro) <sub>&#64;tuanitpro</sub> | **58** | 55 | 0 | 0 | 0 |
-| 757 | [Duy Khuong Nguyen](https://github.com/duykhuongnguyen) <sub>&#64;duykhuongnguyen</sub> | **58** | 55 | 0 | 0 | 0 |
-| 758 | [Bui Dinh Ngoc](https://github.com/ngocbd) <sub>&#64;ngocbd</sub> | **58** | 49 | 1 | 0 | 0 |
-| 759 | [Hong Xuan](https://github.com/xuanvan229) <sub>&#64;xuanvan229</sub> | **58** | 45 | 5 | 0 | 3 |
-| 760 | [Nguyễn Vũ](https://github.com/vunguyen9404) <sub>&#64;vunguyen9404</sub> | **58** | 35 | 0 | 0 | 0 |
-| 761 | [Luong Phu Hoa](https://github.com/LuongPhuHoa) <sub>&#64;LuongPhuHoa</sub> | **57** | 51 | 1 | 0 | 0 |
-| 762 | [Phat](https://github.com/damphat) <sub>&#64;damphat</sub> | **57** | 50 | 0 | 0 | 0 |
-| 763 | [Aung Kyaw Phyo (Sebastian Kein)](https://github.com/AungKyawPhyo1142) <sub>&#64;AungKyawPhyo1142</sub> | **57** | 50 | 5 | 0 | 0 |
-| 764 | [dnhdang94](https://github.com/dnhdang94) <sub>&#64;dnhdang94</sub> | **57** | 41 | 10 | 0 | 0 |
-| 765 | [vukm](https://github.com/kieuvu) <sub>&#64;kieuvu</sub> | **57** | 39 | 0 | 0 | 0 |
-| 766 | [Thoth](https://github.com/hungdv98) <sub>&#64;hungdv98</sub> | **56** | 35 | 1 | 0 | 0 |
-| 767 | [duongoku](https://github.com/duongoku) <sub>&#64;duongoku</sub> | **55** | 52 | 0 | 0 | 1 |
-| 768 | [Bẻo](https://github.com/Sushiba2ker) <sub>&#64;Sushiba2ker</sub> | **55** | 49 | 0 | 0 | 0 |
-| 769 | [Hung Viet Nguyen](https://github.com/nvh95) <sub>&#64;nvh95</sub> | **55** | 47 | 3 | 1 | 0 |
-| 770 | [Ngo Thanh Long](https://github.com/notelysia2911) <sub>&#64;notelysia2911</sub> | **55** | 46 | 1 | 1 | 1 |
-| 771 | [minhducsun2002](https://github.com/minhducsun2002) <sub>&#64;minhducsun2002</sub> | **55** | 39 | 3 | 0 | 2 |
-| 772 | [tonlee](https://github.com/toanleviet95) <sub>&#64;toanleviet95</sub> | **55** | 24 | 15 | 9 | 0 |
-| 773 | [Minh](https://github.com/minhhm6789) <sub>&#64;minhhm6789</sub> | **55** | 9 | 2 | 0 | 0 |
-| 774 | [Nguyễn Duy Cường](https://github.com/NguyenDuyCuong) <sub>&#64;NguyenDuyCuong</sub> | **55** | 9 | 3 | 0 | 0 |
-| 775 | [Mr SinhLoi](https://github.com/mrsinhloi) <sub>&#64;mrsinhloi</sub> | **55** | 1 | 1 | 0 | 0 |
-| 776 | [Nhan Le](https://github.com/nhanledev) <sub>&#64;nhanledev</sub> | **55** | 0 | 1 | 1 | 2 |
-| 777 | [Vu Duc Ly](https://github.com/lyvd) <sub>&#64;lyvd</sub> | **54** | 51 | 0 | 0 | 0 |
-| 778 | [Dat Le-Tien](https://github.com/keymastervn) <sub>&#64;keymastervn</sub> | **54** | 41 | 7 | 1 | 0 |
-| 779 | [Dang Pham](https://github.com/dangphdh) <sub>&#64;dangphdh</sub> | **54** | 33 | 4 | 0 | 2 |
-| 780 | [Hieu Dong](https://github.com/stewie1520) <sub>&#64;stewie1520</sub> | **53** | 45 | 6 | 0 | 0 |
-| 781 | [Ninh Huynh](https://github.com/ninh-huynh) <sub>&#64;ninh-huynh</sub> | **53** | 44 | 2 | 0 | 1 |
-| 782 | [Anh Ngọc](https://github.com/pearl2201) <sub>&#64;pearl2201</sub> | **53** | 20 | 0 | 0 | 0 |
-| 783 | [Dang Hung](https://github.com/danghung-dev) <sub>&#64;danghung-dev</sub> | **52** | 47 | 1 | 0 | 0 |
-| 784 | [Thành Đạt](https://github.com/thanhdat24) <sub>&#64;thanhdat24</sub> | **52** | 47 | 0 | 0 | 0 |
-| 785 | [Nguyen Giap](https://github.com/nguyengiap1467) <sub>&#64;nguyengiap1467</sub> | **51** | 47 | 2 | 0 | 0 |
-| 786 | [Long Hoang](https://github.com/tobihoang) <sub>&#64;tobihoang</sub> | **51** | 27 | 14 | 0 | 0 |
-| 787 | [Trần Thanh Vũ](https://github.com/tranthanhvu) <sub>&#64;tranthanhvu</sub> | **51** | 16 | 2 | 0 | 0 |
-| 788 | [Travis Tran](https://github.com/travistran1989) <sub>&#64;travistran1989</sub> | **51** | 0 | 0 | 0 | 0 |
-| 789 | [Milimét](https://github.com/ishrek) <sub>&#64;ishrek</sub> | **51** | 0 | 0 | 0 | 1 |
-| 790 | [Nhan Tran](https://github.com/nhantran359) <sub>&#64;nhantran359</sub> | **50** | 45 | 1 | 0 | 0 |
-| 791 | [Thanh Nguyen](https://github.com/thankvn) <sub>&#64;thankvn</sub> | **50** | 25 | 1 | 0 | 0 |
-| 792 | [Pham Thanh Lam](https://github.com/lampts) <sub>&#64;lampts</sub> | **50** | 7 | 5 | 0 | 0 |
-| 793 | [Nguyen Vuu](https://github.com/mikevuu) <sub>&#64;mikevuu</sub> | **50** | 0 | 0 | 0 | 0 |
-| 794 | [linh626688](https://github.com/linh626688) <sub>&#64;linh626688</sub> | **49** | 44 | 2 | 0 | 0 |
-| 795 | [Trung Nguyen](https://github.com/trungnth) <sub>&#64;trungnth</sub> | **49** | 29 | 0 | 0 | 1 |
-| 796 | [thinhx2](https://github.com/thinhx2) <sub>&#64;thinhx2</sub> | **49** | 16 | 0 | 0 | 3 |
-| 797 | [Phuc Nguyen](https://github.com/phucnguyen81) <sub>&#64;phucnguyen81</sub> | **48** | 43 | 0 | 0 | 0 |
-| 798 | [bean](https://github.com/duysmile) <sub>&#64;duysmile</sub> | **48** | 33 | 15 | 0 | 0 |
-| 799 | [Huy Cao (Cillian)](https://github.com/kics223w1) <sub>&#64;kics223w1</sub> | **48** | 30 | 1 | 0 | 2 |
-| 800 | [Hung Le](https://github.com/lexhung) <sub>&#64;lexhung</sub> | **47** | 46 | 0 | 0 | 0 |
-| 801 | [Hai, Nguyen Hoang](https://github.com/nguyenhoanghai1605) <sub>&#64;nguyenhoanghai1605</sub> | **47** | 42 | 0 | 0 | 0 |
-| 802 | [Dat Nguyen](https://github.com/datnpq) <sub>&#64;datnpq</sub> | **47** | 22 | 0 | 0 | 8 |
-| 803 | [Black3rry](https://github.com/hugleMr) <sub>&#64;hugleMr</sub> | **47** | 16 | 0 | 0 | 0 |
-| 804 | [Hoàng Quốc Hưng](https://github.com/hoangquochung1110) <sub>&#64;hoangquochung1110</sub> | **47** | 15 | 3 | 1 | 21 |
-| 805 | [Vu Tuan Hai](https://github.com/vutuanhai237) <sub>&#64;vutuanhai237</sub> | **46** | 43 | 0 | 0 | 0 |
-| 806 | [Van Thuan (Austin) Vu](https://github.com/vuvanthuan) <sub>&#64;vuvanthuan</sub> | **46** | 38 | 0 | 0 | 0 |
-| 807 | [Hao Nguyen](https://github.com/nguyenanhhao221) <sub>&#64;nguyenanhhao221</sub> | **45** | 33 | 7 | 0 | 1 |
-| 808 | [Bi](https://github.com/dunglp) <sub>&#64;dunglp</sub> | **45** | 0 | 0 | 0 | 0 |
-| 809 | [Minh-Triet Pham Tran](https://github.com/trietptm) <sub>&#64;trietptm</sub> | **44** | 44 | 0 | 0 | 0 |
-| 810 | [Dat](https://github.com/buihuudat) <sub>&#64;buihuudat</sub> | **44** | 42 | 0 | 0 | 0 |
-| 811 | [Kyoz](https://github.com/kyoz) <sub>&#64;kyoz</sub> | **44** | 41 | 0 | 1 | 1 |
-| 812 | [anlt](https://github.com/anlt149) <sub>&#64;anlt149</sub> | **44** | 30 | 1 | 0 | 0 |
-| 813 | [Le Dinh Cuong](https://github.com/cuongld2) <sub>&#64;cuongld2</sub> | **44** | 29 | 2 | 0 | 0 |
-| 814 | [Chien Nguyen](https://github.com/Cotchi666) <sub>&#64;Cotchi666</sub> | **44** | 15 | 0 | 0 | 0 |
-| 815 | [dungjk](https://github.com/dungjk) <sub>&#64;dungjk</sub> | **44** | 13 | 2 | 0 | 0 |
-| 816 | [Thanh Vu](https://github.com/vuthanh86) <sub>&#64;vuthanh86</sub> | **44** | 8 | 8 | 0 | 1 |
-| 817 | [Nguyễn Văn Hưng](https://github.com/4kir4vjp) <sub>&#64;4kir4vjp</sub> | **44** | 0 | 0 | 0 | 0 |
-| 818 | [Anh Hoang Duc](https://github.com/anhhd) <sub>&#64;anhhd</sub> | **43** | 42 | 0 | 0 | 0 |
-| 819 | [Tony](https://github.com/truongtxt) <sub>&#64;truongtxt</sub> | **43** | 37 | 0 | 0 | 0 |
-| 820 | [htetko](https://github.com/HtetKo510217) <sub>&#64;HtetKo510217</sub> | **42** | 37 | 0 | 0 | 0 |
-| 821 | [Tu Chu](https://github.com/tucq88) <sub>&#64;tucq88</sub> | **42** | 34 | 2 | 0 | 0 |
-| 822 | [Si Nguyen](https://github.com/tiensixyz) <sub>&#64;tiensixyz</sub> | **42** | 28 | 11 | 1 | 0 |
-| 823 | [Văn Anh](https://github.com/demon071) <sub>&#64;demon071</sub> | **42** | 17 | 0 | 0 | 2 |
-| 824 | [Tuan Nguyen](https://github.com/natuanorg) <sub>&#64;natuanorg</sub> | **41** | 40 | 0 | 0 | 0 |
-| 825 | [Duc Nguyen](https://github.com/ducntq) <sub>&#64;ducntq</sub> | **41** | 38 | 0 | 0 | 0 |
-| 826 | [LTiDi](https://github.com/LTiDi2000) <sub>&#64;LTiDi2000</sub> | **41** | 38 | 1 | 0 | 0 |
-| 827 | [Nguyen Trong Hieu](https://github.com/DalatCoder) <sub>&#64;DalatCoder</sub> | **41** | 36 | 1 | 0 | 0 |
-| 828 | [gindevp](https://github.com/gindevp) <sub>&#64;gindevp</sub> | **41** | 21 | 3 | 0 | 0 |
-| 829 | [Nguyen Truong Giang](https://github.com/talenguyen) <sub>&#64;talenguyen</sub> | **41** | 20 | 10 | 0 | 0 |
-| 830 | [Hữu Nguyễn](https://github.com/HuuNguyen312) <sub>&#64;HuuNguyen312</sub> | **41** | 10 | 12 | 0 | 6 |
-| 831 | [Linh Vu](https://github.com/Linh777GKOG) <sub>&#64;Linh777GKOG</sub> | **40** | 37 | 0 | 0 | 0 |
-| 832 | [MagicZ](https://github.com/magiczzz07) <sub>&#64;magiczzz07</sub> | **40** | 33 | 0 | 0 | 0 |
-| 833 | [Nguyễn Huy Hoàn](https://github.com/huyhoanCShcmuit) <sub>&#64;huyhoanCShcmuit</sub> | **40** | 29 | 3 | 0 | 0 |
-| 834 | [Phuong Hieu Ho](https://github.com/fuhidev) <sub>&#64;fuhidev</sub> | **40** | 26 | 1 | 0 | 1 |
-| 835 | [Nguyen Hoang Nguyen](https://github.com/nguyenit67) <sub>&#64;nguyenit67</sub> | **40** | 22 | 2 | 2 | 0 |
-| 836 | [Trung Nguyen](https://github.com/ngminhtrung) <sub>&#64;ngminhtrung</sub> | **40** | 22 | 0 | 0 | 12 |
-| 837 | [Josh Wenner](https://github.com/Joshwen7947) <sub>&#64;Joshwen7947</sub> | **39** | 15 | 8 | 0 | 1 |
-| 838 | [Nguyen Van Khang](https://github.com/vankhangfet) <sub>&#64;vankhangfet</sub> | **39** | 9 | 5 | 0 | 0 |
-| 839 | [PhilippeMitch](https://github.com/PhilippeMitch) <sub>&#64;PhilippeMitch</sub> | **38** | 26 | 11 | 0 | 0 |
-| 840 | [Tung Vu](https://github.com/tungv) <sub>&#64;tungv</sub> | **38** | 25 | 8 | 0 | 1 |
-| 841 | [Uong Dong Hung](https://github.com/hungud) <sub>&#64;hungud</sub> | **38** | 16 | 10 | 0 | 0 |
-| 842 | [Le Minh Quan](https://github.com/lequan2909) <sub>&#64;lequan2909</sub> | **38** | 0 | 7 | 0 | 4 |
-| 843 | [Xuan Phuc Tran](https://github.com/XuanPhuc269) <sub>&#64;XuanPhuc269</sub> | **37** | 35 | 0 | 0 | 0 |
-| 844 | [Vu Dao](https://github.com/vumdao) <sub>&#64;vumdao</sub> | **37** | 29 | 2 | 2 | 1 |
-| 845 | [HuongPT](https://github.com/HadesPTIT) <sub>&#64;HadesPTIT</sub> | **37** | 16 | 0 | 0 | 1 |
-| 846 | [Hoa Ngo](https://github.com/eveningcafe) <sub>&#64;eveningcafe</sub> | **37** | 4 | 6 | 0 | 8 |
-| 847 | [Khoa Pham](https://github.com/pbtkhoa) <sub>&#64;pbtkhoa</sub> | **36** | 34 | 0 | 0 | 0 |
-| 848 | [Nguyễn Cao Thiêm](https://github.com/ThiemJson) <sub>&#64;ThiemJson</sub> | **36** | 31 | 0 | 0 | 0 |
-| 849 | [Vinh Do Ngoc](https://github.com/vinhdn) <sub>&#64;vinhdn</sub> | **36** | 21 | 0 | 0 | 0 |
-| 850 | [royt93](https://github.com/royt93) <sub>&#64;royt93</sub> | **36** | 15 | 6 | 0 | 0 |
-| 851 | [Hoang Manh Khiem](https://github.com/hoangmanhkhiem) <sub>&#64;hoangmanhkhiem</sub> | **35** | 31 | 1 | 0 | 1 |
-| 852 | [JPham](https://github.com/phamthangnd) <sub>&#64;phamthangnd</sub> | **35** | 31 | 0 | 0 | 1 |
-| 853 | [Nguyễn Tuấn Kiệt](https://github.com/AmbroseNTK) <sub>&#64;AmbroseNTK</sub> | **35** | 29 | 2 | 0 | 0 |
-| 854 | [Dinh Viet Phu](https://github.com/vietphu) <sub>&#64;vietphu</sub> | **35** | 29 | 3 | 0 | 0 |
-| 855 | [Le Nhut Nam](https://github.com/lnhutnam) <sub>&#64;lnhutnam</sub> | **35** | 27 | 0 | 0 | 0 |
-| 856 | [Thien Tran](https://github.com/thien0291) <sub>&#64;thien0291</sub> | **35** | 23 | 6 | 0 | 0 |
-| 857 | [Vũ Văn Học](https://github.com/2vhoc) <sub>&#64;2vhoc</sub> | **35** | 20 | 2 | 0 | 1 |
-| 858 | [andynvt](https://github.com/andynvt) <sub>&#64;andynvt</sub> | **35** | 20 | 5 | 0 | 0 |
-| 859 | [Tuyến Trần](https://github.com/boy8xnoname) <sub>&#64;boy8xnoname</sub> | **35** | 11 | 0 | 0 | 15 |
-| 860 | [Hung Vu](https://github.com/hungdev) <sub>&#64;hungdev</sub> | **35** | 3 | 0 | 0 | 10 |
-| 861 | [Ngo Dinh Nguyen](https://github.com/nguyenngodinh) <sub>&#64;nguyenngodinh</sub> | **35** | 2 | 0 | 0 | 0 |
-| 862 | [JoeB](https://github.com/hoai97nam) <sub>&#64;hoai97nam</sub> | **34** | 31 | 0 | 0 | 0 |
-| 863 | [Peter Do](https://github.com/dophatgl) <sub>&#64;dophatgl</sub> | **34** | 21 | 0 | 0 | 0 |
-| 864 | [Linh M. Tran](https://github.com/linhmtran168) <sub>&#64;linhmtran168</sub> | **34** | 19 | 7 | 5 | 0 |
-| 865 | [Phil Nguyen](https://github.com/phuongnq) <sub>&#64;phuongnq</sub> | **34** | 11 | 15 | 0 | 3 |
-| 866 | [leo](https://github.com/binhbt) <sub>&#64;binhbt</sub> | **34** | 2 | 0 | 0 | 0 |
-| 867 | [xuanthinh2612](https://github.com/xuanthinh2612) <sub>&#64;xuanthinh2612</sub> | **33** | 28 | 0 | 0 | 0 |
-| 868 | [Lê Mạnh Niên](https://github.com/vtproduction) <sub>&#64;vtproduction</sub> | **33** | 20 | 5 | 0 | 0 |
-| 869 | [Phong Kaster](https://github.com/Phong-Kaster) <sub>&#64;Phong-Kaster</sub> | **33** | 13 | 1 | 0 | 0 |
-| 870 | [Kai](https://github.com/codecrack3) <sub>&#64;codecrack3</sub> | **32** | 26 | 0 | 0 | 0 |
-| 871 | [7wilight](https://github.com/7wilightxdev) <sub>&#64;7wilightxdev</sub> | **32** | 18 | 3 | 0 | 1 |
-| 872 | [Huy Nguyen Quang](https://github.com/hnq90) <sub>&#64;hnq90</sub> | **32** | 8 | 1 | 0 | 0 |
-| 873 | [Hung Doan](https://github.com/hung-doan) <sub>&#64;hung-doan</sub> | **32** | 8 | 3 | 0 | 0 |
-| 874 | [Lan Phan](https://github.com/lanphan) <sub>&#64;lanphan</sub> | **32** | 0 | 0 | 0 | 0 |
-| 875 | [Courtlin Holt-Nguyen](https://github.com/courtlin-holt-nguyen) <sub>&#64;courtlin-holt-nguyen</sub> | **32** | 0 | 1 | 0 | 0 |
-| 876 | [Le Dinh Viet](https://github.com/vietld-itec) <sub>&#64;vietld-itec</sub> | **32** | 0 | 0 | 0 | 0 |
-| 877 | [Tuan Nguyen](https://github.com/toniqhz) <sub>&#64;toniqhz</sub> | **31** | 28 | 0 | 0 | 0 |
-| 878 | [Tâm Võ](https://github.com/vovantamvn) <sub>&#64;vovantamvn</sub> | **31** | 28 | 0 | 0 | 1 |
-| 879 | [Hoàng Dương](https://github.com/hoangduongit1997) <sub>&#64;hoangduongit1997</sub> | **31** | 25 | 0 | 0 | 0 |
-| 880 | [Bao Bui](https://github.com/quocbao238) <sub>&#64;quocbao238</sub> | **31** | 24 | 0 | 0 | 0 |
-| 881 | [Kien Nguyen](https://github.com/knguyen0125) <sub>&#64;knguyen0125</sub> | **31** | 22 | 1 | 0 | 3 |
-| 882 | [Tien Huy Huynh](https://github.com/TienHuyIoT) <sub>&#64;TienHuyIoT</sub> | **31** | 14 | 0 | 0 | 0 |
-| 883 | [Nguoi An Phu](https://github.com/nguoianphu) <sub>&#64;nguoianphu</sub> | **31** | 3 | 0 | 0 | 0 |
-| 884 | [Mr. Jack Tung](https://github.com/Mr-Jack-Tung) <sub>&#64;Mr-Jack-Tung</sub> | **31** | 0 | 0 | 0 | 0 |
-| 885 | [Jimmy](https://github.com/minhdangoz) <sub>&#64;minhdangoz</sub> | **30** | 10 | 0 | 0 | 0 |
-| 886 | [An Minh Hùng](https://github.com/anminhhung) <sub>&#64;anminhhung</sub> | **30** | 6 | 0 | 0 | 0 |
-| 887 | [Nguyễn Trọng Tấn](https://github.com/TrongTan124) <sub>&#64;TrongTan124</sub> | **29** | 28 | 0 | 0 | 0 |
-| 888 | [Tuan Nguyen](https://github.com/anhtuan98) <sub>&#64;anhtuan98</sub> | **29** | 24 | 1 | 0 | 1 |
-| 889 | [Pham Sy Minh](https://github.com/shelld3v) <sub>&#64;shelld3v</sub> | **29** | 16 | 5 | 3 | 5 |
-| 890 | [Le Anh Duc](https://github.com/ladcva) <sub>&#64;ladcva</sub> | **28** | 27 | 0 | 0 | 0 |
-| 891 | [Leo Vo](https://github.com/leovo2708) <sub>&#64;leovo2708</sub> | **28** | 25 | 0 | 0 | 1 |
-| 892 | [Trần Văn Phúc](https://github.com/itsvpt) <sub>&#64;itsvpt</sub> | **28** | 25 | 0 | 0 | 0 |
-| 893 | [Son Truong Nguyen](https://github.com/sonnguyen129) <sub>&#64;sonnguyen129</sub> | **28** | 23 | 1 | 0 | 0 |
-| 894 | [Hakisaman](https://github.com/haki9) <sub>&#64;haki9</sub> | **28** | 19 | 0 | 0 | 0 |
-| 895 | [Quoc Anh](https://github.com/BenJD1205) <sub>&#64;BenJD1205</sub> | **28** | 18 | 0 | 0 | 0 |
-| 896 | [Vien Pham](https://github.com/vienpt) <sub>&#64;vienpt</sub> | **28** | 17 | 0 | 0 | 1 |
-| 897 | [Chung Nguyen Thanh](https://github.com/ChunhThanhDe) <sub>&#64;ChunhThanhDe</sub> | **28** | 12 | 0 | 0 | 0 |
-| 898 | [Tu Pham (Tony)](https://github.com/tuphamphuong) <sub>&#64;tuphamphuong</sub> | **28** | 12 | 0 | 0 | 0 |
-| 899 | [nguyenductamlhp](https://github.com/nguyenductamlhp) <sub>&#64;nguyenductamlhp</sub> | **28** | 10 | 3 | 0 | 0 |
-| 900 | [Zin Myo Maung](https://github.com/phoelapyae) <sub>&#64;phoelapyae</sub> | **28** | 6 | 0 | 0 | 0 |
-| 901 | [Phạm Đức Dũng](https://github.com/pddung93) <sub>&#64;pddung93</sub> | **28** | 0 | 0 | 0 | 0 |
-| 902 | [Chung Nguyen](https://github.com/ducchungtx) <sub>&#64;ducchungtx</sub> | **27** | 19 | 1 | 0 | 0 |
-| 903 | [Lê Đình Hiếu](https://github.com/Lindis0804) <sub>&#64;Lindis0804</sub> | **27** | 19 | 6 | 0 | 0 |
-| 904 | [Le Minh Duc](https://github.com/duclm2609) <sub>&#64;duclm2609</sub> | **27** | 18 | 4 | 0 | 0 |
-| 905 | [Bui Khac Lam](https://github.com/lamva112) <sub>&#64;lamva112</sub> | **27** | 14 | 1 | 2 | 3 |
-| 906 | [Duc Dao](https://github.com/dhduc) <sub>&#64;dhduc</sub> | **27** | 12 | 0 | 0 | 0 |
-| 907 | [Đồng Sơn Tùng](https://github.com/sontungpytn) <sub>&#64;sontungpytn</sub> | **27** | 12 | 12 | 0 | 0 |
-| 908 | [Tuấn Vương](https://github.com/vanhtuan0409) <sub>&#64;vanhtuan0409</sub> | **27** | 11 | 4 | 2 | 5 |
-| 909 | [Vu Bao Nhu](https://github.com/vunb) <sub>&#64;vunb</sub> | **27** | 9 | 0 | 0 | 0 |
-| 910 | [Phuong VD](https://github.com/pvd87) <sub>&#64;pvd87</sub> | **27** | 5 | 0 | 0 | 0 |
-| 911 | [ARMI (Autonomous Robotics and Machine I…](https://github.com/ARMI-Research) <sub>&#64;ARMI-Research</sub> | **27** | 0 | 0 | 1 | 2 |
-| 912 | [Hoang Le Chau](https://github.com/hoanglechau) <sub>&#64;hoanglechau</sub> | **26** | 21 | 0 | 0 | 0 |
-| 913 | [Long Nguyen](https://github.com/olragon) <sub>&#64;olragon</sub> | **26** | 18 | 0 | 0 | 1 |
-| 914 | [Nhật (Nathan) Nguyễn](https://github.com/hangnhat57) <sub>&#64;hangnhat57</sub> | **26** | 16 | 0 | 0 | 0 |
-| 915 | [Nguyễn Thanh Tú](https://github.com/TuNguyenThanh) <sub>&#64;TuNguyenThanh</sub> | **26** | 10 | 6 | 0 | 0 |
-| 916 | [Hung Viet Dang](https://github.com/danghung1202) <sub>&#64;danghung1202</sub> | **26** | 1 | 0 | 0 | 0 |
-| 917 | [Khoa Nguyen](https://github.com/thanhkhoa84) <sub>&#64;thanhkhoa84</sub> | **26** | 0 | 0 | 0 | 0 |
-| 918 | [Nguyen Van Nam](https://github.com/ngnam) <sub>&#64;ngnam</sub> | **25** | 23 | 0 | 0 | 0 |
-| 919 | [Luong Vu](https://github.com/luongvm) <sub>&#64;luongvm</sub> | **25** | 22 | 0 | 1 | 0 |
-| 920 | [Colin](https://github.com/tranhuudang) <sub>&#64;tranhuudang</sub> | **25** | 19 | 0 | 0 | 3 |
-| 921 | [Nam Luu](https://github.com/namluu) <sub>&#64;namluu</sub> | **25** | 16 | 0 | 0 | 0 |
-| 922 | [Đỗ Minh Vương](https://github.com/vuongvgc) <sub>&#64;vuongvgc</sub> | **25** | 16 | 0 | 0 | 0 |
-| 923 | [trgtanhh04](https://github.com/trgtanhh04) <sub>&#64;trgtanhh04</sub> | **25** | 9 | 4 | 0 | 0 |
-| 924 | [docaohuynh](https://github.com/docaohuynh) <sub>&#64;docaohuynh</sub> | **25** | 5 | 2 | 0 | 5 |
-| 925 | [Hieu](https://github.com/imhieu) <sub>&#64;imhieu</sub> | **25** | 0 | 0 | 0 | 0 |
-| 926 | [Phuoc Nguyen Huu](https://github.com/phuocnguyenhuu) <sub>&#64;phuocnguyenhuu</sub> | **25** | 0 | 0 | 0 | 0 |
-| 927 | [Thụ CAO](https://github.com/diegothucao) <sub>&#64;diegothucao</sub> | **24** | 24 | 0 | 0 | 0 |
-| 928 | [Phong Vũ](https://github.com/iphong) <sub>&#64;iphong</sub> | **24** | 23 | 0 | 0 | 0 |
-| 929 | [Artur Kulembetov](https://github.com/kulembetov) <sub>&#64;kulembetov</sub> | **24** | 22 | 0 | 0 | 0 |
-| 930 | [Phong Minh Bui](https://github.com/phongbm) <sub>&#64;phongbm</sub> | **24** | 21 | 0 | 0 | 1 |
-| 931 | [Mai Quang Tuan](https://github.com/maiquangtuan) <sub>&#64;maiquangtuan</sub> | **24** | 16 | 8 | 0 | 0 |
-| 932 | [DungDajHjep](https://github.com/vietdungdev) <sub>&#64;vietdungdev</sub> | **24** | 10 | 0 | 0 | 0 |
-| 933 | [Hoàng Trung Nghĩa](https://github.com/trungnghiahoang96) <sub>&#64;trungnghiahoang96</sub> | **24** | 0 | 0 | 0 | 0 |
-| 934 | [Bach](https://github.com/nogicoder) <sub>&#64;nogicoder</sub> | **24** | 0 | 12 | 6 | 0 |
-| 935 | [Cuong Dinh Lai](https://github.com/skylarkcob) <sub>&#64;skylarkcob</sub> | **23** | 23 | 0 | 0 | 0 |
-| 936 | [Nguyen Anh](https://github.com/anhngd) <sub>&#64;anhngd</sub> | **23** | 21 | 0 | 0 | 0 |
-| 937 | [Christian](https://github.com/tranphuquy19) <sub>&#64;tranphuquy19</sub> | **23** | 18 | 2 | 0 | 1 |
-| 938 | [Dat Van](https://github.com/vandat0599) <sub>&#64;vandat0599</sub> | **23** | 17 | 0 | 0 | 0 |
-| 939 | [Nhat Dang, Ph.D.](https://github.com/NhatRio) <sub>&#64;NhatRio</sub> | **23** | 16 | 0 | 0 | 0 |
-| 940 | [Thinh P. Tran](https://github.com/ThinhPTran) <sub>&#64;ThinhPTran</sub> | **23** | 15 | 0 | 0 | 0 |
-| 941 | [Ha Link](https://github.com/halink0803) <sub>&#64;halink0803</sub> | **23** | 14 | 3 | 0 | 3 |
-| 942 | [Nhien.IT](https://github.com/nhienit2010) <sub>&#64;nhienit2010</sub> | **22** | 20 | 0 | 0 | 0 |
-| 943 | [Thuc Pham](https://github.com/thucpn) <sub>&#64;thucpn</sub> | **22** | 17 | 1 | 0 | 0 |
-| 944 | [Tim](https://github.com/tim1990s) <sub>&#64;tim1990s</sub> | **22** | 15 | 0 | 0 | 0 |
-| 945 | [tridinh](https://github.com/ledinhtri97) <sub>&#64;ledinhtri97</sub> | **22** | 14 | 3 | 0 | 0 |
-| 946 | [Thua Nguyen](https://github.com/thuann-vn) <sub>&#64;thuann-vn</sub> | **22** | 12 | 0 | 0 | 0 |
-| 947 | [Võ Văn Hoàng Tuân](https://github.com/whoant) <sub>&#64;whoant</sub> | **22** | 11 | 3 | 0 | 1 |
-| 948 | [Bui Trong Vuong](https://github.com/RyugaRyuzaki) <sub>&#64;RyugaRyuzaki</sub> | **22** | 0 | 0 | 0 | 9 |
-| 949 | [Thuan Nguyen](https://github.com/thuannv) <sub>&#64;thuannv</sub> | **22** | 0 | 0 | 0 | 0 |
-| 950 | [Thanh Nguyen](https://github.com/edwardnguyen1705) <sub>&#64;edwardnguyen1705</sub> | **22** | 0 | 0 | 0 | 5 |
-| 951 | [Lục Thần Ca](https://github.com/lucthanca) <sub>&#64;lucthanca</sub> | **22** | 0 | 0 | 0 | 0 |
-| 952 | [Bui Viet Tam](https://github.com/viettamus) <sub>&#64;viettamus</sub> | **22** | 0 | 0 | 0 | 0 |
-| 953 | [Tanh Nguyen](https://github.com/nvtanhh) <sub>&#64;nvtanhh</sub> | **21** | 16 | 0 | 0 | 0 |
-| 954 | [lordhung](https://github.com/LordHung) <sub>&#64;LordHung</sub> | **21** | 15 | 0 | 0 | 0 |
-| 955 | [Mr. Langdon](https://github.com/langdon0003) <sub>&#64;langdon0003</sub> | **21** | 14 | 0 | 0 | 0 |
-| 956 | [khoaruoi](https://github.com/Khoaruoi69) <sub>&#64;Khoaruoi69</sub> | **21** | 14 | 0 | 0 | 0 |
-| 957 | [Luong Vo (Lucas)](https://github.com/luongvo) <sub>&#64;luongvo</sub> | **21** | 9 | 3 | 9 | 0 |
-| 958 | [Tung Nguyen](https://github.com/sontungx305) <sub>&#64;sontungx305</sub> | **21** | 0 | 0 | 0 | 1 |
-| 959 | [Van Dang](https://github.com/van-dt) <sub>&#64;van-dt</sub> | **20** | 20 | 0 | 0 | 0 |
-| 960 | [Lê Quang Thắng](https://github.com/lethang7794) <sub>&#64;lethang7794</sub> | **20** | 18 | 1 | 0 | 0 |
-| 961 | [Nghia Phu Nguyen](https://github.com/nghiaphunguyen) <sub>&#64;nghiaphunguyen</sub> | **20** | 18 | 0 | 0 | 0 |
-| 962 | [Hong Thinh Nguyen](https://github.com/HongThinhThinh) <sub>&#64;HongThinhThinh</sub> | **20** | 16 | 0 | 0 | 0 |
-| 963 | [Sheng Kai](https://github.com/ShenggKai) <sub>&#64;ShenggKai</sub> | **20** | 14 | 0 | 0 | 0 |
-| 964 | [Duy Do](https://github.com/duydo) <sub>&#64;duydo</sub> | **20** | 11 | 1 | 1 | 0 |
-| 965 | [kientrung0412](https://github.com/kientrung0412) <sub>&#64;kientrung0412</sub> | **20** | 8 | 0 | 0 | 0 |
-| 966 | [🇻🇳](https://github.com/vinhjaxt) <sub>&#64;vinhjaxt</sub> | **20** | 5 | 2 | 0 | 0 |
-| 967 | [HuyCT](https://github.com/huydevct) <sub>&#64;huydevct</sub> | **20** | 5 | 0 | 0 | 0 |
-| 968 | [sonny](https://github.com/sonnyit) <sub>&#64;sonnyit</sub> | **20** | 3 | 0 | 0 | 0 |
-| 969 | [BÙI TẤN LÂN](https://github.com/buitanlan) <sub>&#64;buitanlan</sub> | **20** | 2 | 0 | 0 | 5 |
-| 970 | [Toan Nguyen](https://github.com/toan2406) <sub>&#64;toan2406</sub> | **19** | 18 | 0 | 0 | 0 |
-| 971 | [duongminh318](https://github.com/duongminh318) <sub>&#64;duongminh318</sub> | **19** | 16 | 0 | 0 | 0 |
-| 972 | [Tinh Nguyen](https://github.com/wallace57) <sub>&#64;wallace57</sub> | **19** | 15 | 1 | 0 | 0 |
-| 973 | [Khang Nguyen Duy](https://github.com/iceghost) <sub>&#64;iceghost</sub> | **19** | 6 | 7 | 1 | 3 |
-| 974 | [Aiko](https://github.com/Github-Aiko) <sub>&#64;Github-Aiko</sub> | **19** | 6 | 0 | 0 | 0 |
-| 975 | [HoangMH1](https://github.com/akikoyura) <sub>&#64;akikoyura</sub> | **19** | 0 | 0 | 0 | 0 |
-| 976 | [huuloc2026](https://github.com/huuloc2026) <sub>&#64;huuloc2026</sub> | **18** | 15 | 0 | 0 | 0 |
-| 977 | [Tuan Bach Van](https://github.com/bachvtuan) <sub>&#64;bachvtuan</sub> | **18** | 13 | 4 | 0 | 1 |
-| 978 | [Tuan-Vu Trinh](https://github.com/trinhtuanvubk) <sub>&#64;trinhtuanvubk</sub> | **18** | 11 | 0 | 0 | 0 |
-| 979 | [Kaka Nguyen](https://github.com/duccadhv1) <sub>&#64;duccadhv1</sub> | **18** | 10 | 0 | 0 | 0 |
-| 980 | [Binh Bui](https://github.com/buithaibinh) <sub>&#64;buithaibinh</sub> | **18** | 7 | 0 | 0 | 0 |
-| 981 | [Ha Van Linh (Fish Walker)](https://github.com/linhfishCR7) <sub>&#64;linhfishCR7</sub> | **18** | 6 | 2 | 0 | 0 |
-| 982 | [Nong Tran](https://github.com/nongtran) <sub>&#64;nongtran</sub> | **18** | 5 | 0 | 0 | 0 |
-| 983 | [Dennis Duoc Do](https://github.com/Duoc-Do) <sub>&#64;Duoc-Do</sub> | **18** | 4 | 0 | 0 | 0 |
-| 984 | [Hoàng Văn Mạnh](https://github.com/MajinBuuNe-Ahihi) <sub>&#64;MajinBuuNe-Ahihi</sub> | **17** | 15 | 0 | 0 | 0 |
-| 985 | [John Luong](https://github.com/minh-luong) <sub>&#64;minh-luong</sub> | **17** | 15 | 0 | 0 | 0 |
-| 986 | [cuongngo](https://github.com/cuongn265) <sub>&#64;cuongn265</sub> | **17** | 15 | 0 | 0 | 0 |
-| 987 | [Nguyễn Thành Nam](https://github.com/namnguyenthanhwork) <sub>&#64;namnguyenthanhwork</sub> | **17** | 14 | 0 | 0 | 2 |
-| 988 | [QuyetNguyen](https://github.com/nguyendoanquyet) <sub>&#64;nguyendoanquyet</sub> | **17** | 14 | 0 | 0 | 0 |
-| 989 | [Đào Minh Hạt](https://github.com/enjoy2000) <sub>&#64;enjoy2000</sub> | **17** | 11 | 5 | 0 | 0 |
-| 990 | [Bing](https://github.com/nvbinh) <sub>&#64;nvbinh</sub> | **17** | 7 | 0 | 0 | 0 |
-| 991 | [Jason Factor](https://github.com/anhfactor) <sub>&#64;anhfactor</sub> | **17** | 6 | 5 | 0 | 0 |
-| 992 | [Phuong Nam](https://github.com/phuongnam0907) <sub>&#64;phuongnam0907</sub> | **17** | 6 | 5 | 0 | 0 |
-| 993 | [Nghia Le](https://github.com/trongnghia203) <sub>&#64;trongnghia203</sub> | **17** | 6 | 0 | 0 | 0 |
-| 994 | [Tuan Anh Nguyen](https://github.com/KbaHaxor) <sub>&#64;KbaHaxor</sub> | **17** | 0 | 8 | 0 | 1 |
-| 995 | [VU PHI CO](https://github.com/darkcompet) <sub>&#64;darkcompet</sub> | **16** | 13 | 0 | 0 | 0 |
-| 996 | [Khoa Nguyen](https://github.com/thangngoc89) <sub>&#64;thangngoc89</sub> | **16** | 12 | 0 | 0 | 0 |
-| 997 | [Lệ Ngư Hà](https://github.com/AMBE1203) <sub>&#64;AMBE1203</sub> | **16** | 9 | 0 | 0 | 0 |
-| 998 | [Henry Vu](https://github.com/hungran) <sub>&#64;hungran</sub> | **16** | 7 | 3 | 2 | 2 |
-| 999 | [Hao Huynh](https://github.com/huynhnhathao) <sub>&#64;huynhnhathao</sub> | **16** | 2 | 0 | 0 | 1 |
-| 1000 | [MARTIN CECE THEA](https://github.com/cecethea) <sub>&#64;cecethea</sub> | **16** | 0 | 0 | 0 | 0 |
+| 751 | [Đạo Phạm](https://github.com/daopmdean) <sub>&#64;daopmdean</sub> | **60** | 51 | 3 | 0 | 0 |
+| 752 | [Tuan Tran (theblackturtle)](https://github.com/theblackturtle) <sub>&#64;theblackturtle</sub> | **60** | 45 | 10 | 0 | 1 |
+| 753 | [Khang Nguyen](https://github.com/thinhkhang97) <sub>&#64;thinhkhang97</sub> | **60** | 40 | 10 | 0 | 0 |
+| 754 | [Hiroshi](https://github.com/hiroshil) <sub>&#64;hiroshil</sub> | **60** | 38 | 0 | 0 | 0 |
+| 755 | [ATHL](https://github.com/ATHLSolutions) <sub>&#64;ATHLSolutions</sub> | **60** | 4 | 1 | 0 | 2 |
+| 756 | [Hiendang7613](https://github.com/hiendang7613) <sub>&#64;hiendang7613</sub> | **59** | 58 | 0 | 0 | 0 |
+| 757 | [Son Tran Van](https://github.com/sonhip) <sub>&#64;sonhip</sub> | **59** | 57 | 0 | 0 | 0 |
+| 758 | [dungdang](https://github.com/DADIDUNG) <sub>&#64;DADIDUNG</sub> | **59** | 5 | 1 | 0 | 0 |
+| 759 | [Tuan Le Thanh](https://github.com/tuanitpro) <sub>&#64;tuanitpro</sub> | **58** | 55 | 0 | 0 | 0 |
+| 760 | [Duy Khuong Nguyen](https://github.com/duykhuongnguyen) <sub>&#64;duykhuongnguyen</sub> | **58** | 55 | 0 | 0 | 0 |
+| 761 | [Bui Dinh Ngoc](https://github.com/ngocbd) <sub>&#64;ngocbd</sub> | **58** | 49 | 1 | 0 | 0 |
+| 762 | [Hong Xuan](https://github.com/xuanvan229) <sub>&#64;xuanvan229</sub> | **58** | 45 | 5 | 0 | 3 |
+| 763 | [Nguyễn Vũ](https://github.com/vunguyen9404) <sub>&#64;vunguyen9404</sub> | **58** | 35 | 0 | 0 | 0 |
+| 764 | [Luong Phu Hoa](https://github.com/LuongPhuHoa) <sub>&#64;LuongPhuHoa</sub> | **57** | 51 | 1 | 0 | 0 |
+| 765 | [Phat](https://github.com/damphat) <sub>&#64;damphat</sub> | **57** | 50 | 0 | 0 | 0 |
+| 766 | [Aung Kyaw Phyo (Sebastian Kein)](https://github.com/AungKyawPhyo1142) <sub>&#64;AungKyawPhyo1142</sub> | **57** | 50 | 5 | 0 | 0 |
+| 767 | [dnhdang94](https://github.com/dnhdang94) <sub>&#64;dnhdang94</sub> | **57** | 41 | 10 | 0 | 0 |
+| 768 | [vukm](https://github.com/kieuvu) <sub>&#64;kieuvu</sub> | **57** | 39 | 0 | 0 | 0 |
+| 769 | [Thoth](https://github.com/hungdv98) <sub>&#64;hungdv98</sub> | **56** | 35 | 1 | 0 | 0 |
+| 770 | [duongoku](https://github.com/duongoku) <sub>&#64;duongoku</sub> | **55** | 52 | 0 | 0 | 1 |
+| 771 | [Bẻo](https://github.com/Sushiba2ker) <sub>&#64;Sushiba2ker</sub> | **55** | 49 | 0 | 0 | 0 |
+| 772 | [Hung Viet Nguyen](https://github.com/nvh95) <sub>&#64;nvh95</sub> | **55** | 47 | 3 | 1 | 0 |
+| 773 | [Ngo Thanh Long](https://github.com/notelysia2911) <sub>&#64;notelysia2911</sub> | **55** | 46 | 1 | 1 | 1 |
+| 774 | [minhducsun2002](https://github.com/minhducsun2002) <sub>&#64;minhducsun2002</sub> | **55** | 39 | 3 | 0 | 2 |
+| 775 | [tonlee](https://github.com/toanleviet95) <sub>&#64;toanleviet95</sub> | **55** | 24 | 15 | 9 | 0 |
+| 776 | [Minh](https://github.com/minhhm6789) <sub>&#64;minhhm6789</sub> | **55** | 9 | 2 | 0 | 0 |
+| 777 | [Nguyễn Duy Cường](https://github.com/NguyenDuyCuong) <sub>&#64;NguyenDuyCuong</sub> | **55** | 9 | 3 | 0 | 0 |
+| 778 | [Mr SinhLoi](https://github.com/mrsinhloi) <sub>&#64;mrsinhloi</sub> | **55** | 1 | 1 | 0 | 0 |
+| 779 | [Nhan Le](https://github.com/nhanledev) <sub>&#64;nhanledev</sub> | **55** | 0 | 1 | 1 | 2 |
+| 780 | [Vu Duc Ly](https://github.com/lyvd) <sub>&#64;lyvd</sub> | **54** | 51 | 0 | 0 | 0 |
+| 781 | [Dat Le-Tien](https://github.com/keymastervn) <sub>&#64;keymastervn</sub> | **54** | 41 | 7 | 1 | 0 |
+| 782 | [Dang Pham](https://github.com/dangphdh) <sub>&#64;dangphdh</sub> | **54** | 33 | 4 | 0 | 2 |
+| 783 | [Hieu Dong](https://github.com/stewie1520) <sub>&#64;stewie1520</sub> | **53** | 45 | 6 | 0 | 0 |
+| 784 | [Ninh Huynh](https://github.com/ninh-huynh) <sub>&#64;ninh-huynh</sub> | **53** | 44 | 2 | 0 | 1 |
+| 785 | [Anh Ngọc](https://github.com/pearl2201) <sub>&#64;pearl2201</sub> | **53** | 20 | 0 | 0 | 0 |
+| 786 | [Dang Hung](https://github.com/danghung-dev) <sub>&#64;danghung-dev</sub> | **52** | 47 | 1 | 0 | 0 |
+| 787 | [Thành Đạt](https://github.com/thanhdat24) <sub>&#64;thanhdat24</sub> | **52** | 47 | 0 | 0 | 0 |
+| 788 | [Nguyen Giap](https://github.com/nguyengiap1467) <sub>&#64;nguyengiap1467</sub> | **51** | 47 | 2 | 0 | 0 |
+| 789 | [Long Hoang](https://github.com/tobihoang) <sub>&#64;tobihoang</sub> | **51** | 27 | 14 | 0 | 0 |
+| 790 | [Trần Thanh Vũ](https://github.com/tranthanhvu) <sub>&#64;tranthanhvu</sub> | **51** | 16 | 2 | 0 | 0 |
+| 791 | [Travis Tran](https://github.com/travistran1989) <sub>&#64;travistran1989</sub> | **51** | 0 | 0 | 0 | 0 |
+| 792 | [Milimét](https://github.com/ishrek) <sub>&#64;ishrek</sub> | **51** | 0 | 0 | 0 | 1 |
+| 793 | [Nhan Tran](https://github.com/nhantran359) <sub>&#64;nhantran359</sub> | **50** | 45 | 1 | 0 | 0 |
+| 794 | [Thanh Nguyen](https://github.com/thankvn) <sub>&#64;thankvn</sub> | **50** | 25 | 1 | 0 | 0 |
+| 795 | [Pham Thanh Lam](https://github.com/lampts) <sub>&#64;lampts</sub> | **50** | 7 | 5 | 0 | 0 |
+| 796 | [Nguyen Vuu](https://github.com/mikevuu) <sub>&#64;mikevuu</sub> | **50** | 0 | 0 | 0 | 0 |
+| 797 | [linh626688](https://github.com/linh626688) <sub>&#64;linh626688</sub> | **49** | 44 | 2 | 0 | 0 |
+| 798 | [Trung Nguyen](https://github.com/trungnth) <sub>&#64;trungnth</sub> | **49** | 29 | 0 | 0 | 1 |
+| 799 | [thinhx2](https://github.com/thinhx2) <sub>&#64;thinhx2</sub> | **49** | 16 | 0 | 0 | 3 |
+| 800 | [Phuc Nguyen](https://github.com/phucnguyen81) <sub>&#64;phucnguyen81</sub> | **48** | 43 | 0 | 0 | 0 |
+| 801 | [bean](https://github.com/duysmile) <sub>&#64;duysmile</sub> | **48** | 33 | 15 | 0 | 0 |
+| 802 | [Huy Cao (Cillian)](https://github.com/kics223w1) <sub>&#64;kics223w1</sub> | **48** | 30 | 1 | 0 | 2 |
+| 803 | [Hung Le](https://github.com/lexhung) <sub>&#64;lexhung</sub> | **47** | 46 | 0 | 0 | 0 |
+| 804 | [Hai, Nguyen Hoang](https://github.com/nguyenhoanghai1605) <sub>&#64;nguyenhoanghai1605</sub> | **47** | 42 | 0 | 0 | 0 |
+| 805 | [Dat Nguyen](https://github.com/datnpq) <sub>&#64;datnpq</sub> | **47** | 22 | 0 | 0 | 8 |
+| 806 | [Black3rry](https://github.com/hugleMr) <sub>&#64;hugleMr</sub> | **47** | 16 | 0 | 0 | 0 |
+| 807 | [Hoàng Quốc Hưng](https://github.com/hoangquochung1110) <sub>&#64;hoangquochung1110</sub> | **47** | 15 | 3 | 1 | 21 |
+| 808 | [Vu Tuan Hai](https://github.com/vutuanhai237) <sub>&#64;vutuanhai237</sub> | **46** | 43 | 0 | 0 | 0 |
+| 809 | [Van Thuan (Austin) Vu](https://github.com/vuvanthuan) <sub>&#64;vuvanthuan</sub> | **46** | 38 | 0 | 0 | 0 |
+| 810 | [Hao Nguyen](https://github.com/nguyenanhhao221) <sub>&#64;nguyenanhhao221</sub> | **45** | 33 | 7 | 0 | 1 |
+| 811 | [Bi](https://github.com/dunglp) <sub>&#64;dunglp</sub> | **45** | 0 | 0 | 0 | 0 |
+| 812 | [Minh-Triet Pham Tran](https://github.com/trietptm) <sub>&#64;trietptm</sub> | **44** | 44 | 0 | 0 | 0 |
+| 813 | [Dat](https://github.com/buihuudat) <sub>&#64;buihuudat</sub> | **44** | 42 | 0 | 0 | 0 |
+| 814 | [Kyoz](https://github.com/kyoz) <sub>&#64;kyoz</sub> | **44** | 41 | 0 | 1 | 1 |
+| 815 | [anlt](https://github.com/anlt149) <sub>&#64;anlt149</sub> | **44** | 30 | 1 | 0 | 0 |
+| 816 | [Le Dinh Cuong](https://github.com/cuongld2) <sub>&#64;cuongld2</sub> | **44** | 29 | 2 | 0 | 0 |
+| 817 | [Chien Nguyen](https://github.com/Cotchi666) <sub>&#64;Cotchi666</sub> | **44** | 15 | 0 | 0 | 0 |
+| 818 | [dungjk](https://github.com/dungjk) <sub>&#64;dungjk</sub> | **44** | 13 | 2 | 0 | 0 |
+| 819 | [Thanh Vu](https://github.com/vuthanh86) <sub>&#64;vuthanh86</sub> | **44** | 8 | 8 | 0 | 1 |
+| 820 | [Nguyễn Văn Hưng](https://github.com/4kir4vjp) <sub>&#64;4kir4vjp</sub> | **44** | 0 | 0 | 0 | 0 |
+| 821 | [Anh Hoang Duc](https://github.com/anhhd) <sub>&#64;anhhd</sub> | **43** | 42 | 0 | 0 | 0 |
+| 822 | [Tony](https://github.com/truongtxt) <sub>&#64;truongtxt</sub> | **43** | 37 | 0 | 0 | 0 |
+| 823 | [htetko](https://github.com/HtetKo510217) <sub>&#64;HtetKo510217</sub> | **42** | 37 | 0 | 0 | 0 |
+| 824 | [Tu Chu](https://github.com/tucq88) <sub>&#64;tucq88</sub> | **42** | 34 | 2 | 0 | 0 |
+| 825 | [Si Nguyen](https://github.com/tiensixyz) <sub>&#64;tiensixyz</sub> | **42** | 28 | 11 | 1 | 0 |
+| 826 | [Văn Anh](https://github.com/demon071) <sub>&#64;demon071</sub> | **42** | 17 | 0 | 0 | 2 |
+| 827 | [Tuan Nguyen](https://github.com/natuanorg) <sub>&#64;natuanorg</sub> | **41** | 40 | 0 | 0 | 0 |
+| 828 | [Duc Nguyen](https://github.com/ducntq) <sub>&#64;ducntq</sub> | **41** | 38 | 0 | 0 | 0 |
+| 829 | [LTiDi](https://github.com/LTiDi2000) <sub>&#64;LTiDi2000</sub> | **41** | 38 | 1 | 0 | 0 |
+| 830 | [Nguyen Trong Hieu](https://github.com/DalatCoder) <sub>&#64;DalatCoder</sub> | **41** | 36 | 1 | 0 | 0 |
+| 831 | [gindevp](https://github.com/gindevp) <sub>&#64;gindevp</sub> | **41** | 21 | 3 | 0 | 0 |
+| 832 | [Nguyen Truong Giang](https://github.com/talenguyen) <sub>&#64;talenguyen</sub> | **41** | 20 | 10 | 0 | 0 |
+| 833 | [Hữu Nguyễn](https://github.com/HuuNguyen312) <sub>&#64;HuuNguyen312</sub> | **41** | 10 | 12 | 0 | 6 |
+| 834 | [Linh Vu](https://github.com/Linh777GKOG) <sub>&#64;Linh777GKOG</sub> | **40** | 37 | 0 | 0 | 0 |
+| 835 | [MagicZ](https://github.com/magiczzz07) <sub>&#64;magiczzz07</sub> | **40** | 33 | 0 | 0 | 0 |
+| 836 | [Nguyễn Huy Hoàn](https://github.com/huyhoanCShcmuit) <sub>&#64;huyhoanCShcmuit</sub> | **40** | 29 | 3 | 0 | 0 |
+| 837 | [Phuong Hieu Ho](https://github.com/fuhidev) <sub>&#64;fuhidev</sub> | **40** | 26 | 1 | 0 | 1 |
+| 838 | [Nguyen Hoang Nguyen](https://github.com/nguyenit67) <sub>&#64;nguyenit67</sub> | **40** | 22 | 2 | 2 | 0 |
+| 839 | [Trung Nguyen](https://github.com/ngminhtrung) <sub>&#64;ngminhtrung</sub> | **40** | 22 | 0 | 0 | 12 |
+| 840 | [Josh Wenner](https://github.com/Joshwen7947) <sub>&#64;Joshwen7947</sub> | **39** | 15 | 8 | 0 | 1 |
+| 841 | [Nguyen Van Khang](https://github.com/vankhangfet) <sub>&#64;vankhangfet</sub> | **39** | 9 | 5 | 0 | 0 |
+| 842 | [PhilippeMitch](https://github.com/PhilippeMitch) <sub>&#64;PhilippeMitch</sub> | **38** | 26 | 11 | 0 | 0 |
+| 843 | [Tung Vu](https://github.com/tungv) <sub>&#64;tungv</sub> | **38** | 25 | 8 | 0 | 1 |
+| 844 | [Uong Dong Hung](https://github.com/hungud) <sub>&#64;hungud</sub> | **38** | 16 | 10 | 0 | 0 |
+| 845 | [Le Minh Quan](https://github.com/lequan2909) <sub>&#64;lequan2909</sub> | **38** | 0 | 7 | 0 | 4 |
+| 846 | [Xuan Phuc Tran](https://github.com/XuanPhuc269) <sub>&#64;XuanPhuc269</sub> | **37** | 35 | 0 | 0 | 0 |
+| 847 | [Vu Dao](https://github.com/vumdao) <sub>&#64;vumdao</sub> | **37** | 29 | 2 | 2 | 1 |
+| 848 | [HuongPT](https://github.com/HadesPTIT) <sub>&#64;HadesPTIT</sub> | **37** | 16 | 0 | 0 | 1 |
+| 849 | [Hoa Ngo](https://github.com/eveningcafe) <sub>&#64;eveningcafe</sub> | **37** | 4 | 6 | 0 | 8 |
+| 850 | [Khoa Pham](https://github.com/pbtkhoa) <sub>&#64;pbtkhoa</sub> | **36** | 34 | 0 | 0 | 0 |
+| 851 | [Nguyễn Cao Thiêm](https://github.com/ThiemJson) <sub>&#64;ThiemJson</sub> | **36** | 31 | 0 | 0 | 0 |
+| 852 | [Vinh Do Ngoc](https://github.com/vinhdn) <sub>&#64;vinhdn</sub> | **36** | 21 | 0 | 0 | 0 |
+| 853 | [royt93](https://github.com/royt93) <sub>&#64;royt93</sub> | **36** | 15 | 6 | 0 | 0 |
+| 854 | [Hoang Manh Khiem](https://github.com/hoangmanhkhiem) <sub>&#64;hoangmanhkhiem</sub> | **35** | 31 | 1 | 0 | 1 |
+| 855 | [JPham](https://github.com/phamthangnd) <sub>&#64;phamthangnd</sub> | **35** | 31 | 0 | 0 | 1 |
+| 856 | [Nguyễn Tuấn Kiệt](https://github.com/AmbroseNTK) <sub>&#64;AmbroseNTK</sub> | **35** | 29 | 2 | 0 | 0 |
+| 857 | [Dinh Viet Phu](https://github.com/vietphu) <sub>&#64;vietphu</sub> | **35** | 29 | 3 | 0 | 0 |
+| 858 | [n3r0](https://github.com/n3r0-b1n4ry) <sub>&#64;n3r0-b1n4ry</sub> | **35** | 28 | 1 | 0 | 0 |
+| 859 | [Le Nhut Nam](https://github.com/lnhutnam) <sub>&#64;lnhutnam</sub> | **35** | 27 | 0 | 0 | 0 |
+| 860 | [Thien Tran](https://github.com/thien0291) <sub>&#64;thien0291</sub> | **35** | 23 | 6 | 0 | 0 |
+| 861 | [Vũ Văn Học](https://github.com/2vhoc) <sub>&#64;2vhoc</sub> | **35** | 20 | 2 | 0 | 1 |
+| 862 | [andynvt](https://github.com/andynvt) <sub>&#64;andynvt</sub> | **35** | 20 | 5 | 0 | 0 |
+| 863 | [Tuyến Trần](https://github.com/boy8xnoname) <sub>&#64;boy8xnoname</sub> | **35** | 11 | 0 | 0 | 15 |
+| 864 | [Hung Vu](https://github.com/hungdev) <sub>&#64;hungdev</sub> | **35** | 3 | 0 | 0 | 10 |
+| 865 | [Ngo Dinh Nguyen](https://github.com/nguyenngodinh) <sub>&#64;nguyenngodinh</sub> | **35** | 2 | 0 | 0 | 0 |
+| 866 | [JoeB](https://github.com/hoai97nam) <sub>&#64;hoai97nam</sub> | **34** | 31 | 0 | 0 | 0 |
+| 867 | [Peter Do](https://github.com/dophatgl) <sub>&#64;dophatgl</sub> | **34** | 21 | 0 | 0 | 0 |
+| 868 | [Linh M. Tran](https://github.com/linhmtran168) <sub>&#64;linhmtran168</sub> | **34** | 19 | 7 | 5 | 0 |
+| 869 | [Phil Nguyen](https://github.com/phuongnq) <sub>&#64;phuongnq</sub> | **34** | 11 | 15 | 0 | 3 |
+| 870 | [leo](https://github.com/binhbt) <sub>&#64;binhbt</sub> | **34** | 2 | 0 | 0 | 0 |
+| 871 | [xuanthinh2612](https://github.com/xuanthinh2612) <sub>&#64;xuanthinh2612</sub> | **33** | 28 | 0 | 0 | 0 |
+| 872 | [Lê Mạnh Niên](https://github.com/vtproduction) <sub>&#64;vtproduction</sub> | **33** | 20 | 5 | 0 | 0 |
+| 873 | [Phong Kaster](https://github.com/Phong-Kaster) <sub>&#64;Phong-Kaster</sub> | **33** | 13 | 1 | 0 | 0 |
+| 874 | [Kai](https://github.com/codecrack3) <sub>&#64;codecrack3</sub> | **32** | 26 | 0 | 0 | 0 |
+| 875 | [7wilight](https://github.com/7wilightxdev) <sub>&#64;7wilightxdev</sub> | **32** | 18 | 3 | 0 | 1 |
+| 876 | [Huy Nguyen Quang](https://github.com/hnq90) <sub>&#64;hnq90</sub> | **32** | 8 | 1 | 0 | 0 |
+| 877 | [Hung Doan](https://github.com/hung-doan) <sub>&#64;hung-doan</sub> | **32** | 8 | 3 | 0 | 0 |
+| 878 | [Lan Phan](https://github.com/lanphan) <sub>&#64;lanphan</sub> | **32** | 0 | 0 | 0 | 0 |
+| 879 | [Courtlin Holt-Nguyen](https://github.com/courtlin-holt-nguyen) <sub>&#64;courtlin-holt-nguyen</sub> | **32** | 0 | 1 | 0 | 0 |
+| 880 | [Le Dinh Viet](https://github.com/vietld-itec) <sub>&#64;vietld-itec</sub> | **32** | 0 | 0 | 0 | 0 |
+| 881 | [Tuan Nguyen](https://github.com/toniqhz) <sub>&#64;toniqhz</sub> | **31** | 28 | 0 | 0 | 0 |
+| 882 | [Tâm Võ](https://github.com/vovantamvn) <sub>&#64;vovantamvn</sub> | **31** | 28 | 0 | 0 | 1 |
+| 883 | [Hoàng Dương](https://github.com/hoangduongit1997) <sub>&#64;hoangduongit1997</sub> | **31** | 25 | 0 | 0 | 0 |
+| 884 | [Bao Bui](https://github.com/quocbao238) <sub>&#64;quocbao238</sub> | **31** | 24 | 0 | 0 | 0 |
+| 885 | [Kien Nguyen](https://github.com/knguyen0125) <sub>&#64;knguyen0125</sub> | **31** | 22 | 1 | 0 | 3 |
+| 886 | [Tien Huy Huynh](https://github.com/TienHuyIoT) <sub>&#64;TienHuyIoT</sub> | **31** | 14 | 0 | 0 | 0 |
+| 887 | [Nguoi An Phu](https://github.com/nguoianphu) <sub>&#64;nguoianphu</sub> | **31** | 3 | 0 | 0 | 0 |
+| 888 | [Mr. Jack Tung](https://github.com/Mr-Jack-Tung) <sub>&#64;Mr-Jack-Tung</sub> | **31** | 0 | 0 | 0 | 0 |
+| 889 | [Jimmy](https://github.com/minhdangoz) <sub>&#64;minhdangoz</sub> | **30** | 10 | 0 | 0 | 0 |
+| 890 | [An Minh Hùng](https://github.com/anminhhung) <sub>&#64;anminhhung</sub> | **30** | 6 | 0 | 0 | 0 |
+| 891 | [Nguyễn Trọng Tấn](https://github.com/TrongTan124) <sub>&#64;TrongTan124</sub> | **29** | 28 | 0 | 0 | 0 |
+| 892 | [Tuan Nguyen](https://github.com/anhtuan98) <sub>&#64;anhtuan98</sub> | **29** | 24 | 1 | 0 | 1 |
+| 893 | [Pham Sy Minh](https://github.com/shelld3v) <sub>&#64;shelld3v</sub> | **29** | 16 | 5 | 3 | 5 |
+| 894 | [Thuan Vo HYP](https://github.com/thuan-hyp-1605) <sub>&#64;thuan-hyp-1605</sub> | **29** | 0 | 0 | 0 | 0 |
+| 895 | [Le Anh Duc](https://github.com/ladcva) <sub>&#64;ladcva</sub> | **28** | 27 | 0 | 0 | 0 |
+| 896 | [Leo Vo](https://github.com/leovo2708) <sub>&#64;leovo2708</sub> | **28** | 25 | 0 | 0 | 1 |
+| 897 | [Trần Văn Phúc](https://github.com/itsvpt) <sub>&#64;itsvpt</sub> | **28** | 25 | 0 | 0 | 0 |
+| 898 | [Son Truong Nguyen](https://github.com/sonnguyen129) <sub>&#64;sonnguyen129</sub> | **28** | 23 | 1 | 0 | 0 |
+| 899 | [Hakisaman](https://github.com/haki9) <sub>&#64;haki9</sub> | **28** | 19 | 0 | 0 | 0 |
+| 900 | [Quoc Anh](https://github.com/BenJD1205) <sub>&#64;BenJD1205</sub> | **28** | 18 | 0 | 0 | 0 |
+| 901 | [Vien Pham](https://github.com/vienpt) <sub>&#64;vienpt</sub> | **28** | 17 | 0 | 0 | 1 |
+| 902 | [Chung Nguyen Thanh](https://github.com/ChunhThanhDe) <sub>&#64;ChunhThanhDe</sub> | **28** | 12 | 0 | 0 | 0 |
+| 903 | [Tu Pham (Tony)](https://github.com/tuphamphuong) <sub>&#64;tuphamphuong</sub> | **28** | 12 | 0 | 0 | 0 |
+| 904 | [nguyenductamlhp](https://github.com/nguyenductamlhp) <sub>&#64;nguyenductamlhp</sub> | **28** | 10 | 3 | 0 | 0 |
+| 905 | [Zin Myo Maung](https://github.com/phoelapyae) <sub>&#64;phoelapyae</sub> | **28** | 6 | 0 | 0 | 0 |
+| 906 | [Phạm Đức Dũng](https://github.com/pddung93) <sub>&#64;pddung93</sub> | **28** | 0 | 0 | 0 | 0 |
+| 907 | [Chung Nguyen](https://github.com/ducchungtx) <sub>&#64;ducchungtx</sub> | **27** | 19 | 1 | 0 | 0 |
+| 908 | [Lê Đình Hiếu](https://github.com/Lindis0804) <sub>&#64;Lindis0804</sub> | **27** | 19 | 6 | 0 | 0 |
+| 909 | [Le Minh Duc](https://github.com/duclm2609) <sub>&#64;duclm2609</sub> | **27** | 18 | 4 | 0 | 0 |
+| 910 | [Bui Khac Lam](https://github.com/lamva112) <sub>&#64;lamva112</sub> | **27** | 14 | 1 | 2 | 3 |
+| 911 | [Duc Dao](https://github.com/dhduc) <sub>&#64;dhduc</sub> | **27** | 12 | 0 | 0 | 0 |
+| 912 | [Đồng Sơn Tùng](https://github.com/sontungpytn) <sub>&#64;sontungpytn</sub> | **27** | 12 | 12 | 0 | 0 |
+| 913 | [Tuấn Vương](https://github.com/vanhtuan0409) <sub>&#64;vanhtuan0409</sub> | **27** | 11 | 4 | 2 | 5 |
+| 914 | [Vu Bao Nhu](https://github.com/vunb) <sub>&#64;vunb</sub> | **27** | 9 | 0 | 0 | 0 |
+| 915 | [Phuong VD](https://github.com/pvd87) <sub>&#64;pvd87</sub> | **27** | 5 | 0 | 0 | 0 |
+| 916 | [ARMI (Autonomous Robotics and Machine I…](https://github.com/ARMI-Research) <sub>&#64;ARMI-Research</sub> | **27** | 0 | 0 | 1 | 2 |
+| 917 | [Hoang Le Chau](https://github.com/hoanglechau) <sub>&#64;hoanglechau</sub> | **26** | 21 | 0 | 0 | 0 |
+| 918 | [Long Nguyen](https://github.com/olragon) <sub>&#64;olragon</sub> | **26** | 18 | 0 | 0 | 1 |
+| 919 | [Nhật (Nathan) Nguyễn](https://github.com/hangnhat57) <sub>&#64;hangnhat57</sub> | **26** | 16 | 0 | 0 | 0 |
+| 920 | [Nguyễn Thanh Tú](https://github.com/TuNguyenThanh) <sub>&#64;TuNguyenThanh</sub> | **26** | 10 | 6 | 0 | 0 |
+| 921 | [Hung Viet Dang](https://github.com/danghung1202) <sub>&#64;danghung1202</sub> | **26** | 1 | 0 | 0 | 0 |
+| 922 | [Khoa Nguyen](https://github.com/thanhkhoa84) <sub>&#64;thanhkhoa84</sub> | **26** | 0 | 0 | 0 | 0 |
+| 923 | [Nguyen Van Nam](https://github.com/ngnam) <sub>&#64;ngnam</sub> | **25** | 23 | 0 | 0 | 0 |
+| 924 | [Luong Vu](https://github.com/luongvm) <sub>&#64;luongvm</sub> | **25** | 22 | 0 | 1 | 0 |
+| 925 | [Colin](https://github.com/tranhuudang) <sub>&#64;tranhuudang</sub> | **25** | 19 | 0 | 0 | 3 |
+| 926 | [Nam Luu](https://github.com/namluu) <sub>&#64;namluu</sub> | **25** | 16 | 0 | 0 | 0 |
+| 927 | [Đỗ Minh Vương](https://github.com/vuongvgc) <sub>&#64;vuongvgc</sub> | **25** | 16 | 0 | 0 | 0 |
+| 928 | [trgtanhh04](https://github.com/trgtanhh04) <sub>&#64;trgtanhh04</sub> | **25** | 9 | 4 | 0 | 0 |
+| 929 | [docaohuynh](https://github.com/docaohuynh) <sub>&#64;docaohuynh</sub> | **25** | 5 | 2 | 0 | 5 |
+| 930 | [Hieu](https://github.com/imhieu) <sub>&#64;imhieu</sub> | **25** | 0 | 0 | 0 | 0 |
+| 931 | [Phuoc Nguyen Huu](https://github.com/phuocnguyenhuu) <sub>&#64;phuocnguyenhuu</sub> | **25** | 0 | 0 | 0 | 0 |
+| 932 | [Thụ CAO](https://github.com/diegothucao) <sub>&#64;diegothucao</sub> | **24** | 24 | 0 | 0 | 0 |
+| 933 | [Phong Vũ](https://github.com/iphong) <sub>&#64;iphong</sub> | **24** | 23 | 0 | 0 | 0 |
+| 934 | [Artur Kulembetov](https://github.com/kulembetov) <sub>&#64;kulembetov</sub> | **24** | 22 | 0 | 0 | 0 |
+| 935 | [Phong Minh Bui](https://github.com/phongbm) <sub>&#64;phongbm</sub> | **24** | 21 | 0 | 0 | 1 |
+| 936 | [Mai Quang Tuan](https://github.com/maiquangtuan) <sub>&#64;maiquangtuan</sub> | **24** | 16 | 8 | 0 | 0 |
+| 937 | [DungDajHjep](https://github.com/vietdungdev) <sub>&#64;vietdungdev</sub> | **24** | 10 | 0 | 0 | 0 |
+| 938 | [Hoàng Trung Nghĩa](https://github.com/trungnghiahoang96) <sub>&#64;trungnghiahoang96</sub> | **24** | 0 | 0 | 0 | 0 |
+| 939 | [Bach](https://github.com/nogicoder) <sub>&#64;nogicoder</sub> | **24** | 0 | 12 | 6 | 0 |
+| 940 | [Cuong Dinh Lai](https://github.com/skylarkcob) <sub>&#64;skylarkcob</sub> | **23** | 23 | 0 | 0 | 0 |
+| 941 | [Nguyen Anh](https://github.com/anhngd) <sub>&#64;anhngd</sub> | **23** | 21 | 0 | 0 | 0 |
+| 942 | [Christian](https://github.com/tranphuquy19) <sub>&#64;tranphuquy19</sub> | **23** | 18 | 2 | 0 | 1 |
+| 943 | [Dat Van](https://github.com/vandat0599) <sub>&#64;vandat0599</sub> | **23** | 17 | 0 | 0 | 0 |
+| 944 | [Nhat Dang, Ph.D.](https://github.com/NhatRio) <sub>&#64;NhatRio</sub> | **23** | 16 | 0 | 0 | 0 |
+| 945 | [Thinh P. Tran](https://github.com/ThinhPTran) <sub>&#64;ThinhPTran</sub> | **23** | 15 | 0 | 0 | 0 |
+| 946 | [Ha Link](https://github.com/halink0803) <sub>&#64;halink0803</sub> | **23** | 14 | 3 | 0 | 3 |
+| 947 | [Nhien.IT](https://github.com/nhienit2010) <sub>&#64;nhienit2010</sub> | **22** | 20 | 0 | 0 | 0 |
+| 948 | [Thuc Pham](https://github.com/thucpn) <sub>&#64;thucpn</sub> | **22** | 17 | 1 | 0 | 0 |
+| 949 | [Tim](https://github.com/tim1990s) <sub>&#64;tim1990s</sub> | **22** | 15 | 0 | 0 | 0 |
+| 950 | [tridinh](https://github.com/ledinhtri97) <sub>&#64;ledinhtri97</sub> | **22** | 14 | 3 | 0 | 0 |
+| 951 | [Thua Nguyen](https://github.com/thuann-vn) <sub>&#64;thuann-vn</sub> | **22** | 12 | 0 | 0 | 0 |
+| 952 | [Võ Văn Hoàng Tuân](https://github.com/whoant) <sub>&#64;whoant</sub> | **22** | 11 | 3 | 0 | 1 |
+| 953 | [Bui Trong Vuong](https://github.com/RyugaRyuzaki) <sub>&#64;RyugaRyuzaki</sub> | **22** | 0 | 0 | 0 | 9 |
+| 954 | [Thuan Nguyen](https://github.com/thuannv) <sub>&#64;thuannv</sub> | **22** | 0 | 0 | 0 | 0 |
+| 955 | [Thanh Nguyen](https://github.com/edwardnguyen1705) <sub>&#64;edwardnguyen1705</sub> | **22** | 0 | 0 | 0 | 5 |
+| 956 | [Lục Thần Ca](https://github.com/lucthanca) <sub>&#64;lucthanca</sub> | **22** | 0 | 0 | 0 | 0 |
+| 957 | [Bui Viet Tam](https://github.com/viettamus) <sub>&#64;viettamus</sub> | **22** | 0 | 0 | 0 | 0 |
+| 958 | [Tanh Nguyen](https://github.com/nvtanhh) <sub>&#64;nvtanhh</sub> | **21** | 16 | 0 | 0 | 0 |
+| 959 | [lordhung](https://github.com/LordHung) <sub>&#64;LordHung</sub> | **21** | 15 | 0 | 0 | 0 |
+| 960 | [Mr. Langdon](https://github.com/langdon0003) <sub>&#64;langdon0003</sub> | **21** | 14 | 0 | 0 | 0 |
+| 961 | [khoaruoi](https://github.com/Khoaruoi69) <sub>&#64;Khoaruoi69</sub> | **21** | 14 | 0 | 0 | 0 |
+| 962 | [Luong Vo (Lucas)](https://github.com/luongvo) <sub>&#64;luongvo</sub> | **21** | 9 | 3 | 9 | 0 |
+| 963 | [Tung Nguyen](https://github.com/sontungx305) <sub>&#64;sontungx305</sub> | **21** | 0 | 0 | 0 | 1 |
+| 964 | [Van Dang](https://github.com/van-dt) <sub>&#64;van-dt</sub> | **20** | 20 | 0 | 0 | 0 |
+| 965 | [Lê Quang Thắng](https://github.com/lethang7794) <sub>&#64;lethang7794</sub> | **20** | 18 | 1 | 0 | 0 |
+| 966 | [Nghia Phu Nguyen](https://github.com/nghiaphunguyen) <sub>&#64;nghiaphunguyen</sub> | **20** | 18 | 0 | 0 | 0 |
+| 967 | [Hong Thinh Nguyen](https://github.com/HongThinhThinh) <sub>&#64;HongThinhThinh</sub> | **20** | 16 | 0 | 0 | 0 |
+| 968 | [Sheng Kai](https://github.com/ShenggKai) <sub>&#64;ShenggKai</sub> | **20** | 14 | 0 | 0 | 0 |
+| 969 | [Duy Do](https://github.com/duydo) <sub>&#64;duydo</sub> | **20** | 11 | 1 | 1 | 0 |
+| 970 | [kientrung0412](https://github.com/kientrung0412) <sub>&#64;kientrung0412</sub> | **20** | 8 | 0 | 0 | 0 |
+| 971 | [🇻🇳](https://github.com/vinhjaxt) <sub>&#64;vinhjaxt</sub> | **20** | 5 | 2 | 0 | 0 |
+| 972 | [HuyCT](https://github.com/huydevct) <sub>&#64;huydevct</sub> | **20** | 5 | 0 | 0 | 0 |
+| 973 | [sonny](https://github.com/sonnyit) <sub>&#64;sonnyit</sub> | **20** | 3 | 0 | 0 | 0 |
+| 974 | [BÙI TẤN LÂN](https://github.com/buitanlan) <sub>&#64;buitanlan</sub> | **20** | 2 | 0 | 0 | 5 |
+| 975 | [Toan Nguyen](https://github.com/toan2406) <sub>&#64;toan2406</sub> | **19** | 18 | 0 | 0 | 0 |
+| 976 | [duongminh318](https://github.com/duongminh318) <sub>&#64;duongminh318</sub> | **19** | 16 | 0 | 0 | 0 |
+| 977 | [Tinh Nguyen](https://github.com/wallace57) <sub>&#64;wallace57</sub> | **19** | 15 | 1 | 0 | 0 |
+| 978 | [Khang Nguyen Duy](https://github.com/iceghost) <sub>&#64;iceghost</sub> | **19** | 6 | 7 | 1 | 3 |
+| 979 | [Aiko](https://github.com/Github-Aiko) <sub>&#64;Github-Aiko</sub> | **19** | 6 | 0 | 0 | 0 |
+| 980 | [HoangMH1](https://github.com/akikoyura) <sub>&#64;akikoyura</sub> | **19** | 0 | 0 | 0 | 0 |
+| 981 | [huuloc2026](https://github.com/huuloc2026) <sub>&#64;huuloc2026</sub> | **18** | 15 | 0 | 0 | 0 |
+| 982 | [Tuan Bach Van](https://github.com/bachvtuan) <sub>&#64;bachvtuan</sub> | **18** | 13 | 4 | 0 | 1 |
+| 983 | [Tuan-Vu Trinh](https://github.com/trinhtuanvubk) <sub>&#64;trinhtuanvubk</sub> | **18** | 11 | 0 | 0 | 0 |
+| 984 | [Kaka Nguyen](https://github.com/duccadhv1) <sub>&#64;duccadhv1</sub> | **18** | 10 | 0 | 0 | 0 |
+| 985 | [Binh Bui](https://github.com/buithaibinh) <sub>&#64;buithaibinh</sub> | **18** | 7 | 0 | 0 | 0 |
+| 986 | [Ha Van Linh (Fish Walker)](https://github.com/linhfishCR7) <sub>&#64;linhfishCR7</sub> | **18** | 6 | 2 | 0 | 0 |
+| 987 | [Nong Tran](https://github.com/nongtran) <sub>&#64;nongtran</sub> | **18** | 5 | 0 | 0 | 0 |
+| 988 | [Dennis Duoc Do](https://github.com/Duoc-Do) <sub>&#64;Duoc-Do</sub> | **18** | 4 | 0 | 0 | 0 |
+| 989 | [Hoàng Văn Mạnh](https://github.com/MajinBuuNe-Ahihi) <sub>&#64;MajinBuuNe-Ahihi</sub> | **17** | 15 | 0 | 0 | 0 |
+| 990 | [John Luong](https://github.com/minh-luong) <sub>&#64;minh-luong</sub> | **17** | 15 | 0 | 0 | 0 |
+| 991 | [cuongngo](https://github.com/cuongn265) <sub>&#64;cuongn265</sub> | **17** | 15 | 0 | 0 | 0 |
+| 992 | [Nguyễn Thành Nam](https://github.com/namnguyenthanhwork) <sub>&#64;namnguyenthanhwork</sub> | **17** | 14 | 0 | 0 | 2 |
+| 993 | [QuyetNguyen](https://github.com/nguyendoanquyet) <sub>&#64;nguyendoanquyet</sub> | **17** | 14 | 0 | 0 | 0 |
+| 994 | [Đào Minh Hạt](https://github.com/enjoy2000) <sub>&#64;enjoy2000</sub> | **17** | 11 | 5 | 0 | 0 |
+| 995 | [Bing](https://github.com/nvbinh) <sub>&#64;nvbinh</sub> | **17** | 7 | 0 | 0 | 0 |
+| 996 | [Jason Factor](https://github.com/anhfactor) <sub>&#64;anhfactor</sub> | **17** | 6 | 5 | 0 | 0 |
+| 997 | [Phuong Nam](https://github.com/phuongnam0907) <sub>&#64;phuongnam0907</sub> | **17** | 6 | 5 | 0 | 0 |
+| 998 | [Nghia Le](https://github.com/trongnghia203) <sub>&#64;trongnghia203</sub> | **17** | 6 | 0 | 0 | 0 |
+| 999 | [Tuan Anh Nguyen](https://github.com/KbaHaxor) <sub>&#64;KbaHaxor</sub> | **17** | 0 | 8 | 0 | 1 |
+| 1000 | [VU PHI CO](https://github.com/darkcompet) <sub>&#64;darkcompet</sub> | **16** | 13 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,321 of 2,467 discovered developers (1,146 awaiting measurement).
+- **Measured:** 1,328 of 2,467 discovered developers (1,139 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

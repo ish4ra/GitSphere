@@ -1008,14 +1008,14 @@
 | 172 | [Perhat](https://github.com/Perhat459) <sub>&#64;Perhat459</sub> | **23** | 15 | 0 | 0 | 0 |
 | 173 | [Mekan Janmuratov](https://github.com/mekanjanmuratov) <sub>&#64;mekanjanmuratov</sub> | **22** | 22 | 0 | 0 | 0 |
 | 174 | [Batyr](https://github.com/ovezmyradovbatyr) <sub>&#64;ovezmyradovbatyr</sub> | **22** | 19 | 0 | 0 | 0 |
-| 175 | [Mekan](https://github.com/19Admin96) <sub>&#64;19Admin96</sub> | **22** | 19 | 0 | 0 | 0 |
-| 176 | [filippovsys](https://github.com/filippovsys) <sub>&#64;filippovsys</sub> | **22** | 19 | 0 | 0 | 0 |
-| 177 | [Dawut Nuryagdiev](https://github.com/dawutNur) <sub>&#64;dawutNur</sub> | **22** | 10 | 8 | 0 | 0 |
-| 178 | [Azamat Tajiyev](https://github.com/azamattajiyev) <sub>&#64;azamattajiyev</sub> | **21** | 19 | 0 | 0 | 0 |
-| 179 | [Jennet](https://github.com/jennetxvr) <sub>&#64;jennetxvr</sub> | **21** | 18 | 0 | 0 | 0 |
-| 180 | [Alihan](https://github.com/Hacker-001-best) <sub>&#64;Hacker-001-best</sub> | **21** | 17 | 0 | 0 | 0 |
-| 181 | [Merdan](https://github.com/merdan-hudaygulyyev) <sub>&#64;merdan-hudaygulyyev</sub> | **20** | 19 | 0 | 0 | 0 |
-| 182 | [Arslan](https://github.com/arslanAta) <sub>&#64;arslanAta</sub> | **20** | 18 | 0 | 0 | 0 |
+| 175 | [filippovsys](https://github.com/filippovsys) <sub>&#64;filippovsys</sub> | **22** | 19 | 0 | 0 | 0 |
+| 176 | [Dawut Nuryagdiev](https://github.com/dawutNur) <sub>&#64;dawutNur</sub> | **22** | 10 | 8 | 0 | 0 |
+| 177 | [Azamat Tajiyev](https://github.com/azamattajiyev) <sub>&#64;azamattajiyev</sub> | **21** | 19 | 0 | 0 | 0 |
+| 178 | [Jennet](https://github.com/jennetxvr) <sub>&#64;jennetxvr</sub> | **21** | 18 | 0 | 0 | 0 |
+| 179 | [Alihan](https://github.com/Hacker-001-best) <sub>&#64;Hacker-001-best</sub> | **21** | 17 | 0 | 0 | 0 |
+| 180 | [Merdan](https://github.com/merdan-hudaygulyyev) <sub>&#64;merdan-hudaygulyyev</sub> | **20** | 19 | 0 | 0 | 0 |
+| 181 | [Arslan](https://github.com/arslanAta) <sub>&#64;arslanAta</sub> | **20** | 18 | 0 | 0 | 0 |
+| 182 | [Mekan](https://github.com/19Admin96) <sub>&#64;19Admin96</sub> | **20** | 18 | 0 | 0 | 0 |
 | 183 | [Ayjahan Myradowa](https://github.com/AyjahanMyradowa) <sub>&#64;AyjahanMyradowa</sub> | **20** | 16 | 0 | 0 | 0 |
 | 184 | [Annamyrat Hallyyev](https://github.com/kerimff7-rgb) <sub>&#64;kerimff7-rgb</sub> | **20** | 16 | 0 | 0 | 0 |
 | 185 | [Bravado](https://github.com/Bravado06) <sub>&#64;Bravado06</sub> | **20** | 12 | 0 | 0 | 0 |

@@ -782,24 +782,24 @@
 | 148 | [Brayan Torres](https://github.com/BrayanTorres2) <sub>&#64;BrayanTorres2</sub> | **156** | 68 | <sub>Bogotá</sub> |
 | 149 | [Daniel Guillermo Romero](https://github.com/danielromeroauk) <sub>&#64;danielromeroauk</sub> | **154** | 131 | <sub>Arauca, Colombia</sub> |
 | 150 | [felipe](https://github.com/dataf3l) <sub>&#64;dataf3l</sub> | **154** | 87 | <sub>bogota</sub> |
-| 151 | [Sergio Andrés Díaz Ariza](https://github.com/Daz-Riza-Seriog) <sub>&#64;Daz-Riza-Seriog</sub> | **153** | 28 | <sub>Colombia</sub> |
-| 152 | [Sebastian Valle](https://github.com/Subv) <sub>&#64;Subv</sub> | **152** | 98 | <sub>Barranquilla, Colombia</sub> |
-| 153 | [Santiago Carrillo](https://github.com/sancarbar) <sub>&#64;sancarbar</sub> | **152** | 63 | <sub>Bogota</sub> |
+| 151 | [Sebastian Valle](https://github.com/Subv) <sub>&#64;Subv</sub> | **152** | 98 | <sub>Barranquilla, Colombia</sub> |
+| 152 | [Santiago Carrillo](https://github.com/sancarbar) <sub>&#64;sancarbar</sub> | **152** | 63 | <sub>Bogota</sub> |
+| 153 | [Sergio Andrés Díaz Ariza](https://github.com/Daz-Riza-Seriog) <sub>&#64;Daz-Riza-Seriog</sub> | **152** | 28 | <sub>Colombia</sub> |
 | 154 | [Andres Hernandez](https://github.com/Gothsec) <sub>&#64;Gothsec</sub> | **152** | 16 | <sub>Colombia</sub> |
-| 155 | [Bethsy Falcon](https://github.com/Bethsyf) <sub>&#64;Bethsyf</sub> | **151** | 85 | <sub>Medellín, Colombia</sub> |
-| 156 | [Juan David Garcia Rincon](https://github.com/JuandaGarcia) <sub>&#64;JuandaGarcia</sub> | **151** | 42 | <sub>Cali, Colombia 🇨🇴</sub> |
-| 157 | [Carlos Martinez](https://github.com/carlosmart626) <sub>&#64;carlosmart626</sub> | **151** | 38 | <sub>Bogotá Colombia</sub> |
-| 158 | [Jhon Alexis Ortiz Perlaza](https://github.com/jhonalexisortizperlaza) <sub>&#64;jhonalexisortizperlaza</sub> | **150** | 80 | <sub>Colombia</sub> |
-| 159 | [Alejandro González D.](https://github.com/AlejoG10) <sub>&#64;AlejoG10</sub> | **149** | 24 | <sub>Colombia</sub> |
-| 160 | [Andrés García](https://github.com/tech-andgar) <sub>&#64;tech-andgar</sub> | **148** | 209 | <sub>Colombia</sub> |
-| 161 | [Daniel Correa](https://github.com/danielgara) <sub>&#64;danielgara</sub> | **148** | 165 | <sub>Medellín, Colombia</sub> |
-| 162 | [Sebastian Beltran](https://github.com/bjohansebas) <sub>&#64;bjohansebas</sub> | **148** | 143 | <sub>Colombia</sub> |
+| 155 | [Juan David Garcia Rincon](https://github.com/JuandaGarcia) <sub>&#64;JuandaGarcia</sub> | **151** | 42 | <sub>Cali, Colombia 🇨🇴</sub> |
+| 156 | [Carlos Martinez](https://github.com/carlosmart626) <sub>&#64;carlosmart626</sub> | **151** | 38 | <sub>Bogotá Colombia</sub> |
+| 157 | [Jhon Alexis Ortiz Perlaza](https://github.com/jhonalexisortizperlaza) <sub>&#64;jhonalexisortizperlaza</sub> | **150** | 80 | <sub>Colombia</sub> |
+| 158 | [Sebastian Beltran](https://github.com/bjohansebas) <sub>&#64;bjohansebas</sub> | **149** | 143 | <sub>Colombia</sub> |
+| 159 | [Carlos Yazid](https://github.com/CarlosYazid) <sub>&#64;CarlosYazid</sub> | **149** | 37 | <sub>Medellín</sub> |
+| 160 | [Alejandro González D.](https://github.com/AlejoG10) <sub>&#64;AlejoG10</sub> | **149** | 24 | <sub>Colombia</sub> |
+| 161 | [Andrés García](https://github.com/tech-andgar) <sub>&#64;tech-andgar</sub> | **148** | 209 | <sub>Colombia</sub> |
+| 162 | [Daniel Correa](https://github.com/danielgara) <sub>&#64;danielgara</sub> | **148** | 165 | <sub>Medellín, Colombia</sub> |
 | 163 | [Javier Cómbita Téllez](https://github.com/jcomte23) <sub>&#64;jcomte23</sub> | **148** | 88 | <sub>Barranquilla, Colombia</sub> |
-| 164 | [Carlos Yazid](https://github.com/CarlosYazid) <sub>&#64;CarlosYazid</sub> | **148** | 37 | <sub>Medellín</sub> |
-| 165 | [Jose R. Zapata](https://github.com/JoseRZapata) <sub>&#64;JoseRZapata</sub> | **147** | 32 | <sub>Medellin, Colombia</sub> |
-| 166 | [Liz P.](https://github.com/Lizz010) <sub>&#64;Lizz010</sub> | **147** | 31 | <sub>Colombia</sub> |
-| 167 | [Manuel Zapata](https://github.com/manuelzapata) <sub>&#64;manuelzapata</sub> | **147** | 27 | <sub>Colombia</sub> |
-| 168 | [Hermes Alejandro Acevedo](https://github.com/sha2cs) <sub>&#64;sha2cs</sub> | **147** | 5 | <sub>Colombia</sub> |
+| 164 | [Jose R. Zapata](https://github.com/JoseRZapata) <sub>&#64;JoseRZapata</sub> | **147** | 32 | <sub>Medellin, Colombia</sub> |
+| 165 | [Liz P.](https://github.com/Lizz010) <sub>&#64;Lizz010</sub> | **147** | 31 | <sub>Colombia</sub> |
+| 166 | [Manuel Zapata](https://github.com/manuelzapata) <sub>&#64;manuelzapata</sub> | **147** | 27 | <sub>Colombia</sub> |
+| 167 | [Hermes Alejandro Acevedo](https://github.com/sha2cs) <sub>&#64;sha2cs</sub> | **147** | 5 | <sub>Colombia</sub> |
+| 168 | [Bethsy Falcon](https://github.com/Bethsyf) <sub>&#64;Bethsyf</sub> | **146** | 85 | <sub>Medellín, Colombia</sub> |
 | 169 | [Santiago García](https://github.com/santigarcor) <sub>&#64;santigarcor</sub> | **146** | 10 | <sub>Medellín, Colombia</sub> |
 | 170 | [I&#39;am Diego](https://github.com/DevZyxlJs) <sub>&#64;DevZyxlJs</sub> | **146** | 2 | <sub>Colombia</sub> |
 | 171 | [Ana María López Moreno](https://github.com/darkanita) <sub>&#64;darkanita</sub> | **145** | 145 | <sub>Medellin</sub> |
@@ -1680,7 +1680,7 @@
 | Cartagena | 6 | ▌ | #260 <a href="https://github.com/jairoserrano">&#64;jairoserrano</a> |
 | Cali - Colombia | 6 | ▌ | #280 <a href="https://github.com/agzsoftsi">&#64;agzsoftsi</a> |
 | ATL | 5 | ▍ | #79 <a href="https://github.com/gpadak">&#64;gpadak</a> |
-| Bogotá Colombia | 5 | ▍ | #157 <a href="https://github.com/carlosmart626">&#64;carlosmart626</a> |
+| Bogotá Colombia | 5 | ▍ | #156 <a href="https://github.com/carlosmart626">&#64;carlosmart626</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

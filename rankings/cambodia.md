@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/universal-flutter-ssl-pinning"><b>vichhka-git/universal-flutter-ssl-pinning</b></a><br><sub>Universal Flutter &amp; Shorebird SSL pinning bypass — native ELF analyzer for arm64, armeabi-v7a, and x86&#95;64 (stripped or…</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 59 of 174 in round 2.
+- **Location discovery:** term 62 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

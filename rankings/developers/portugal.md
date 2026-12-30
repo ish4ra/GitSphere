@@ -929,19 +929,19 @@
 | 287 | [Nuno Pereira](https://github.com/Naapperas) <sub>&#64;Naapperas</sub> | **155** | 54 | <sub>Portugal</sub> |
 | 288 | [Pedro Algarvio](https://github.com/s0undt3ch) <sub>&#64;s0undt3ch</sub> | **155** | 48 | <sub>Portugal, Lisboa</sub> |
 | 289 | [Illia](https://github.com/goit10042022) <sub>&#64;goit10042022</sub> | **154** | 19 | <sub>Portugal</sub> |
-| 290 | [Diogo Pratas](https://github.com/pratas) <sub>&#64;pratas</sub> | **153** | 53 | <sub>Aveiro, Portugal</sub> |
+| 290 | [Hélio Guilherme](https://github.com/HelioGuilherme66) <sub>&#64;HelioGuilherme66</sub> | **152** | 87 | <sub>Portugal</sub> |
 | 291 | [Rui Alves](https://github.com/xRuiAlves) <sub>&#64;xRuiAlves</sub> | **152** | 69 | <sub>Porto, Portugal</sub> |
 | 292 | [Júlia Silva](https://github.com/JuliaMendes) <sub>&#64;JuliaMendes</sub> | **152** | 48 | <sub>Portugal</sub> |
 | 293 | [Diego Coy](https://github.com/funnierinspanish) <sub>&#64;funnierinspanish</sub> | **151** | 143 | <sub>Portugal</sub> |
-| 294 | [Hélio Guilherme](https://github.com/HelioGuilherme66) <sub>&#64;HelioGuilherme66</sub> | **151** | 87 | <sub>Portugal</sub> |
-| 295 | [R3Ck](https://github.com/rennancockles) <sub>&#64;rennancockles</sub> | **151** | 66 | <sub>Portugal</sub> |
-| 296 | [Francisco Neves](https://github.com/fntneves) <sub>&#64;fntneves</sub> | **151** | 11 | <sub>Guimarães, Portugal</sub> |
-| 297 | [Kika Monteiro](https://github.com/anamonteiro430) <sub>&#64;anamonteiro430</sub> | **151** | 2 | <sub>Portugal</sub> |
-| 298 | [Rafal Pastuszak](https://github.com/paprikka) <sub>&#64;paprikka</sub> | **150** | 126 | <sub>Remote (Portugal)</sub> |
-| 299 | [Kuninoto](https://github.com/Kuninoto) <sub>&#64;Kuninoto</sub> | **150** | 21 | <sub>Portugal</sub> |
-| 300 | [andrei](https://github.com/andmironov) <sub>&#64;andmironov</sub> | **150** | 6 | <sub>Portugal</sub> |
-| 301 | [Roberto Carlos Medina](https://github.com/robertocarlosmedina) <sub>&#64;robertocarlosmedina</sub> | **147** | 47 | <sub>Lisbon, Portugal</sub> |
-| 302 | [Efraim Luís Marcelino](https://github.com/EfraimDeveloper) <sub>&#64;EfraimDeveloper</sub> | **147** | 43 | <sub>Portugal</sub> |
+| 294 | [R3Ck](https://github.com/rennancockles) <sub>&#64;rennancockles</sub> | **151** | 66 | <sub>Portugal</sub> |
+| 295 | [Francisco Neves](https://github.com/fntneves) <sub>&#64;fntneves</sub> | **151** | 11 | <sub>Guimarães, Portugal</sub> |
+| 296 | [Kika Monteiro](https://github.com/anamonteiro430) <sub>&#64;anamonteiro430</sub> | **151** | 2 | <sub>Portugal</sub> |
+| 297 | [Rafal Pastuszak](https://github.com/paprikka) <sub>&#64;paprikka</sub> | **150** | 126 | <sub>Remote (Portugal)</sub> |
+| 298 | [Kuninoto](https://github.com/Kuninoto) <sub>&#64;Kuninoto</sub> | **150** | 21 | <sub>Portugal</sub> |
+| 299 | [andrei](https://github.com/andmironov) <sub>&#64;andmironov</sub> | **150** | 6 | <sub>Portugal</sub> |
+| 300 | [Diogo Pratas](https://github.com/pratas) <sub>&#64;pratas</sub> | **148** | 53 | <sub>Aveiro, Portugal</sub> |
+| 301 | [Efraim Luís Marcelino](https://github.com/EfraimDeveloper) <sub>&#64;EfraimDeveloper</sub> | **148** | 43 | <sub>Portugal</sub> |
+| 302 | [Roberto Carlos Medina](https://github.com/robertocarlosmedina) <sub>&#64;robertocarlosmedina</sub> | **147** | 47 | <sub>Lisbon, Portugal</sub> |
 | 303 | [Jaime Bernardo](https://github.com/jaimecbernardo) <sub>&#64;jaimecbernardo</sub> | **147** | 34 | <sub>Portugal</sub> |
 | 304 | [Rafawastaken](https://github.com/Rafawastaken) <sub>&#64;Rafawastaken</sub> | **147** | 11 | <sub>Portugal</sub> |
 | 305 | [Vadim Lopatin](https://github.com/buggins) <sub>&#64;buggins</sub> | **146** | 61 | <sub>Porto, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

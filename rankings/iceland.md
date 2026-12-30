@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;165k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;165k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IS.json">JSON</a>
 
 </div>
 
@@ -46,29 +46,29 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unioffice"><b>unidoc/unioffice</b></a><br><sub>Pure go library for creating and processing Office Word (.docx), Excel (.xlsx) and Powerpoint (.pptx) documents</sub></td>
-<td align="right"><b>4,951</b></td>
-<td align="right">507</td>
+<td align="right"><b>4,952</b></td>
+<td align="right">506</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/EhViewer-NekoInverter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EhViewer-NekoInverter/EhViewer"><b>EhViewer-NekoInverter/EhViewer</b></a><br><sub>🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer</sub></td>
-<td align="right"><b>3,912</b></td>
+<td align="right"><b>3,919</b></td>
 <td align="right">181</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Platypus"><b>sveinbjornt/Platypus</b></a><br><sub>Create native macOS applications from command line scripts.</sub></td>
-<td align="right"><b>3,471</b></td>
-<td align="right">200</td>
+<td align="right"><b>3,470</b></td>
+<td align="right">201</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,430</b></td>
-<td align="right">3,337</td>
+<td align="right"><b>3,444</b></td>
+<td align="right">3,350</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 210 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 65 of 107 in round 1.
+- **Location discovery:** term 68 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

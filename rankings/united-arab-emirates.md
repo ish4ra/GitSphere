@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;265k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;266k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AE.json">JSON</a>
 
 </div>
 
@@ -39,22 +39,22 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/0x4m4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4m4/hexstrike-ai"><b>0x4m4/hexstrike-ai</b></a><br><sub>HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150…</sub></td>
-<td align="right"><b>16,950</b></td>
-<td align="right">3,425</td>
+<td align="right"><b>17,309</b></td>
+<td align="right">3,500</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/arasatasaygin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arasatasaygin/is.js"><b>arasatasaygin/is.js</b></a><br><sub>Micro check library</sub></td>
 <td align="right"><b>9,053</b></td>
-<td align="right">612</td>
+<td align="right">611</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Gaurav-Gosain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gaurav-Gosain/tuios"><b>Gaurav-Gosain/tuios</b></a><br><sub>A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restar…</sub></td>
-<td align="right"><b>7,050</b></td>
-<td align="right">374</td>
+<td align="right"><b>7,073</b></td>
+<td align="right">381</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/builderz-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/builderz-labs/mission-control"><b>builderz-labs/mission-control</b></a><br><sub>Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, C…</sub></td>
-<td align="right"><b>6,610</b></td>
-<td align="right">159</td>
+<td align="right"><b>6,618</b></td>
+<td align="right">163</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -81,15 +81,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions"><b>ombharatiya/FAANG-Coding-Interview-Questions</b></a><br><sub>A curated List of Coding Questions Asked in FAANG Interviews</sub></td>
-<td align="right"><b>6,235</b></td>
-<td align="right">1,473</td>
+<td align="right"><b>6,239</b></td>
+<td align="right">1,474</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Manavarya09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manavarya09/design-extract"><b>Manavarya09/design-extract</b></a><br><sub>Extract any website&#39;s complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server fo…</sub></td>
-<td align="right"><b>5,424</b></td>
-<td align="right">444</td>
+<td align="right"><b>5,443</b></td>
+<td align="right">447</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ombharatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ombharatiya/ai-system-design-guide"><b>ombharatiya/ai-system-design-guide</b></a><br><sub>AI system design guide for engineers building production AI systems and evals.</sub></td>
-<td align="right"><b>5,117</b></td>
-<td align="right">1,016</td>
+<td align="right"><b>5,169</b></td>
+<td align="right">1,020</td>
 <td>—</td>
 </tr>
 <tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/robinebers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robinebers/openusage"><b>robinebers/openusage</b></a><br><sub>Burning through your subscriptions too fast? Paying for stuff you never use? Stop guessing. OpenUsage is free and open…</sub></td>
-<td align="right"><b>4,755</b></td>
-<td align="right">598</td>
+<td align="right"><b>4,757</b></td>
+<td align="right">601</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/waka-readme-stats"><b>anmol098/waka-readme-stats</b></a><br><sub>This GitHub action helps to add cool dev metrics to your github profile Readme</sub></td>
-<td align="right"><b>4,014</b></td>
+<td align="right"><b>4,015</b></td>
 <td align="right">656</td>
 <td>Python</td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;170k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;171k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BD.json">JSON</a>
 
 </div>
 
@@ -25,71 +25,71 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/zphisher"><b>htr-tech/zphisher</b></a><br><sub>An automated phishing tool with 30+ templates. This Tool is made for educational purpose only ! Author will not be resp…</sub></td>
-<td align="right"><b>17,632</b></td>
-<td align="right">6,518</td>
+<td align="right"><b>17,656</b></td>
+<td align="right">6,527</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/vcard-personal-portfolio"><b>codewithsadee/vcard-personal-portfolio</b></a><br><sub>vCard is a fully responsive personal portfolio website, responsive for all devices.</sub></td>
-<td align="right"><b>8,201</b></td>
-<td align="right">4,507</td>
+<td align="right"><b>8,207</b></td>
+<td align="right">4,508</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/KnockOutEZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KnockOutEZ/wigolo"><b>KnockOutEZ/wigolo</b></a><br><sub>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $…</sub></td>
-<td align="right"><b>5,749</b></td>
-<td align="right">497</td>
+<td align="right"><b>5,758</b></td>
+<td align="right">499</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
-<td><img src="https://github.com/KernelSU-Next.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KernelSU-Next/KernelSU-Next"><b>KernelSU-Next/KernelSU-Next</b></a><br><sub>An advanced Kernel based root solution for Android</sub></td>
-<td align="right"><b>5,348</b></td>
-<td align="right">1,398</td>
-<td>C</td>
+<td><img src="https://github.com/sudiptacmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudiptacmd/homedroid"><b>sudiptacmd/homedroid</b></a><br><sub>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent…</sub></td>
+<td align="right"><b>5,478</b></td>
+<td align="right">527</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/sudiptacmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudiptacmd/homedroid"><b>sudiptacmd/homedroid</b></a><br><sub>Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent…</sub></td>
-<td align="right"><b>5,127</b></td>
-<td align="right">487</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/KernelSU-Next.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KernelSU-Next/KernelSU-Next"><b>KernelSU-Next/KernelSU-Next</b></a><br><sub>An advanced Kernel based root solution for Android</sub></td>
+<td align="right"><b>5,392</b></td>
+<td align="right">1,408</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/me-shaon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-shaon/GLWTPL"><b>me-shaon/GLWTPL</b></a><br><sub>&quot;Good Luck With That&quot; Public License</sub></td>
-<td align="right"><b>5,070</b></td>
-<td align="right">170</td>
+<td align="right"><b>5,071</b></td>
+<td align="right">168</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/13ft"><b>wasi-master/13ft</b></a><br><sub>My own custom 12ft.io replacement</sub></td>
-<td align="right"><b>4,809</b></td>
-<td align="right">263</td>
+<td align="right"><b>4,811</b></td>
+<td align="right">264</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
+<td align="right"><b>4,056</b></td>
+<td align="right">675</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
 <td align="right"><b>4,053</b></td>
 <td align="right">250</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">9</td>
-<td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,052</b></td>
-<td align="right">674</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/Iconify"><b>Mahmud0808/Iconify</b></a><br><sub>Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification pane…</sub></td>
-<td align="right"><b>3,339</b></td>
-<td align="right">161</td>
+<td align="right"><b>3,343</b></td>
+<td align="right">162</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -738,14 +738,14 @@
 | PHP | 9 | ███▊ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
 | JavaScript | 9 | ███▊ | 9.0k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 7 | ███ | 31k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
-| Kotlin | 7 | ███ | 15k | #5 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
+| Kotlin | 7 | ███ | 16k | #4 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Rust | 5 | ██▏ | 3.1k | #83 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
-| Shell | 4 | █▋ | 6.8k | #9 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
+| Shell | 4 | █▋ | 6.8k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
 | Go | 3 | █▎ | 4.6k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
 | Dart | 3 | █▎ | 3.6k | #21 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |
 | CSS | 3 | █▎ | 3.6k | #23 <a href="https://github.com/thesabbir/simple-line-icons">thesabbir/simple-line-icons</a> |
-| C | 2 | ▉ | 7.6k | #4 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
+| C | 2 | ▉ | 7.7k | #5 <a href="https://github.com/KernelSU-Next/KernelSU-Next">KernelSU-Next/KernelSU-Next</a> |
 | Lua | 2 | ▉ | 3.2k | #20 <a href="https://github.com/MunifTanjim/nui.nvim">MunifTanjim/nui.nvim</a> |
 | Jupyter Notebook | 1 | ▍ | 3.2k | #11 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #26 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |

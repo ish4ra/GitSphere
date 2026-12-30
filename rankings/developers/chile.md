@@ -703,23 +703,23 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/MaxwelL0v0"><img src="https://avatars.githubusercontent.com/u/88790792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaxwelL0v0"><b>MaxwelL J.V.C.</b></a><br><sub>&#64;MaxwelL0v0</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">39</td>
-<td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/sebastiandres"><img src="https://avatars.githubusercontent.com/u/1276326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebastiandres"><b>Sebastian Flores</b></a><br><sub>&#64;sebastiandres</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">101</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/ljavierrodriguez"><img src="https://avatars.githubusercontent.com/u/3824619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ljavierrodriguez"><b>Luis J. Rodriguez O.</b></a><br><sub>&#64;ljavierrodriguez</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">1,125</td>
+<td><sub>Santiago, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/highercomve"><img src="https://avatars.githubusercontent.com/u/1034621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/highercomve"><b>Sergio Marin</b></a><br><sub>&#64;highercomve</sub></td>
+<td align="right"><b>153</b></td>
+<td align="right">166</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 </tbody>
@@ -732,16 +732,16 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Sergio Marin](https://github.com/highercomve) <sub>&#64;highercomve</sub> | **153** | 165 | <sub>Santiago, Chile</sub> |
-| 102 | [Javier G. Montoya S.](https://github.com/jgmontoya) <sub>&#64;jgmontoya</sub> | **153** | 57 | <sub>Chile</sub> |
-| 103 | [Vay3t](https://github.com/vay3t) <sub>&#64;vay3t</sub> | **153** | 30 | <sub>Antártica</sub> |
-| 104 | [Pedro](https://github.com/Doc94) <sub>&#64;Doc94</sub> | **152** | 100 | <sub>Santiago, Chile</sub> |
-| 105 | [Osman Cea](https://github.com/daslaf) <sub>&#64;daslaf</sub> | **152** | 34 | <sub>Santiago, Chile</sub> |
-| 106 | [Ignacio Palma](https://github.com/IgnacioPalma) <sub>&#64;IgnacioPalma</sub> | **151** | 38 | <sub>Chile</sub> |
-| 107 | [Yerko Palma](https://github.com/YerkoPalma) <sub>&#64;YerkoPalma</sub> | **150** | 117 | <sub>Chile</sub> |
-| 108 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **149** | 23 | <sub>Santiago, Chile</sub> |
-| 109 | [Álvaro Somoza](https://github.com/asomoza) <sub>&#64;asomoza</sub> | **149** | 21 | <sub>Santiago, Chile.</sub> |
-| 110 | [Israel Vera Barrientos](https://github.com/isravera) <sub>&#64;isravera</sub> | **148** | 4 | <sub>Puerto Montt, Chile</sub> |
+| 101 | [Javier G. Montoya S.](https://github.com/jgmontoya) <sub>&#64;jgmontoya</sub> | **153** | 57 | <sub>Chile</sub> |
+| 102 | [Vay3t](https://github.com/vay3t) <sub>&#64;vay3t</sub> | **153** | 30 | <sub>Antártica</sub> |
+| 103 | [Pedro](https://github.com/Doc94) <sub>&#64;Doc94</sub> | **152** | 100 | <sub>Santiago, Chile</sub> |
+| 104 | [Osman Cea](https://github.com/daslaf) <sub>&#64;daslaf</sub> | **152** | 34 | <sub>Santiago, Chile</sub> |
+| 105 | [Ignacio Palma](https://github.com/IgnacioPalma) <sub>&#64;IgnacioPalma</sub> | **151** | 38 | <sub>Chile</sub> |
+| 106 | [Yerko Palma](https://github.com/YerkoPalma) <sub>&#64;YerkoPalma</sub> | **150** | 117 | <sub>Chile</sub> |
+| 107 | [Felipe Bravo-Marquez](https://github.com/felipebravom) <sub>&#64;felipebravom</sub> | **149** | 23 | <sub>Santiago, Chile</sub> |
+| 108 | [Álvaro Somoza](https://github.com/asomoza) <sub>&#64;asomoza</sub> | **149** | 21 | <sub>Santiago, Chile.</sub> |
+| 109 | [Israel Vera Barrientos](https://github.com/isravera) <sub>&#64;isravera</sub> | **148** | 4 | <sub>Puerto Montt, Chile</sub> |
+| 110 | [MaxwelL J.V.C.](https://github.com/MaxwelL0v0) <sub>&#64;MaxwelL0v0</sub> | **146** | 39 | <sub>Chile</sub> |
 | 111 | [Natalia Godoy](https://github.com/NataliaGodoy28) <sub>&#64;NataliaGodoy28</sub> | **146** | 9 | <sub>Chile</sub> |
 | 112 | [Nelson Jiménez](https://github.com/njimenez-deuna) <sub>&#64;njimenez-deuna</sub> | **144** | 440 | <sub>Santiago, Chile</sub> |
 | 113 | [Esteban Miño](https://github.com/estebanmino) <sub>&#64;estebanmino</sub> | **144** | 54 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

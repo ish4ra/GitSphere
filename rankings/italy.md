@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;939k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;940k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
 
 </div>
 
@@ -95,147 +95,147 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Datalux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Datalux/Osintgram"><b>Datalux/Osintgram</b></a><br><sub>Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram account of any…</sub></td>
-<td align="right"><b>16,310</b></td>
-<td align="right">3,371</td>
+<td align="right"><b>16,362</b></td>
+<td align="right">3,384</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/virgili0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/virgili0/Virgilio"><b>virgili0/Virgilio</b></a><br><sub>Your new Mentor for Data Science E-Learning.</sub></td>
-<td align="right"><b>15,022</b></td>
-<td align="right">2,487</td>
+<td align="right"><b>15,024</b></td>
+<td align="right">2,488</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/evilsocket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evilsocket/opensnitch"><b>evilsocket/opensnitch</b></a><br><sub>OpenSnitch is a GNU/Linux interactive application firewall inspired by Little Snitch.</sub></td>
-<td align="right"><b>14,473</b></td>
-<td align="right">706</td>
+<td align="right"><b>14,479</b></td>
+<td align="right">708</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/89luca89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/89luca89/distrobox"><b>89luca89/distrobox</b></a><br><sub>Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freed…</sub></td>
+<td align="right"><b>13,393</b></td>
+<td align="right">582</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/skypjack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skypjack/entt"><b>skypjack/entt</b></a><br><sub>Gaming meets modern C++ - a fast and reliable entity component system (ECS) and much more</sub></td>
-<td align="right"><b>13,349</b></td>
+<td align="right"><b>13,350</b></td>
 <td align="right">1,127</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">15</td>
-<td><img src="https://github.com/89luca89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/89luca89/distrobox"><b>89luca89/distrobox</b></a><br><sub>Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freed…</sub></td>
-<td align="right"><b>13,310</b></td>
-<td align="right">576</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">16</td>
 <td><img src="https://github.com/drakkan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drakkan/sftpgo"><b>drakkan/sftpgo</b></a><br><sub>Full-featured and highly configurable SFTP, HTTP/S, FTP/S and WebDAV server - S3, Google Cloud Storage, Azure Blob</sub></td>
-<td align="right"><b>12,996</b></td>
-<td align="right">1,017</td>
+<td align="right"><b>13,006</b></td>
+<td align="right">1,019</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/cubiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubiq/iscroll"><b>cubiq/iscroll</b></a> <sub>archived</sub><br><sub>Smooth scrolling for the web</sub></td>
-<td align="right"><b>12,771</b></td>
-<td align="right">3,689</td>
+<td align="right"><b>12,772</b></td>
+<td align="right">3,690</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/cyrus-and.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrus-and/gdb-dashboard"><b>cyrus-and/gdb-dashboard</b></a><br><sub>Modular visual interface for GDB in Python</sub></td>
-<td align="right"><b>12,306</b></td>
+<td align="right"><b>12,308</b></td>
 <td align="right">824</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/edoardottt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edoardottt/awesome-hacker-search-engines"><b>edoardottt/awesome-hacker-search-engines</b></a><br><sub>A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team op…</sub></td>
-<td align="right"><b>11,663</b></td>
-<td align="right">1,194</td>
+<td align="right"><b>11,678</b></td>
+<td align="right">1,198</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/gcanti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gcanti/fp-ts"><b>gcanti/fp-ts</b></a><br><sub>Functional programming in TypeScript</sub></td>
 <td align="right"><b>11,558</b></td>
-<td align="right">506</td>
+<td align="right">507</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/giampaolo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giampaolo/psutil"><b>giampaolo/psutil</b></a><br><sub>Cross-platform lib for process and system monitoring in Python</sub></td>
-<td align="right"><b>11,366</b></td>
-<td align="right">1,552</td>
+<td align="right"><b>11,369</b></td>
+<td align="right">1,553</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/vira-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vira-soft/vira-assets"><b>vira-soft/vira-assets</b></a><br><sub>Vira Theme is the official successor of the popular Material Theme. This premium version is actively maintained, includ…</sub></td>
-<td align="right"><b>11,298</b></td>
+<td align="right"><b>11,299</b></td>
 <td align="right">918</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/niedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niedev/RTranslator"><b>niedev/RTranslator</b></a><br><sub>Open source real-time translation app for Android that runs locally</sub></td>
-<td align="right"><b>10,861</b></td>
-<td align="right">987</td>
+<td align="right"><b>10,877</b></td>
+<td align="right">989</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/francescopace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/francescopace/espectre"><b>francescopace/espectre</b></a><br><sub>Wi-Fi motion sensing platform for ESP32. C++ SDK, ESPHome, Native, and Matter frontends, browser tools, and a CLI for t…</sub></td>
-<td align="right"><b>10,084</b></td>
-<td align="right">764</td>
+<td align="right"><b>10,104</b></td>
+<td align="right">771</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/kilo"><b>antirez/kilo</b></a><br><sub>A text editor in less than 1000 LOC with syntax highlight and search.</sub></td>
-<td align="right"><b>9,314</b></td>
-<td align="right">1,023</td>
+<td align="right"><b>9,316</b></td>
+<td align="right">1,025</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/evilsocket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evilsocket/pwnagotchi"><b>evilsocket/pwnagotchi</b></a><br><sub>(⌐■&#95;■) - Deep Reinforcement Learning instrumenting bettercap for WiFi pwning.</sub></td>
-<td align="right"><b>9,297</b></td>
-<td align="right">1,235</td>
+<td align="right"><b>9,296</b></td>
+<td align="right">1,233</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/meetecho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meetecho/janus-gateway"><b>meetecho/janus-gateway</b></a><br><sub>Janus WebRTC Server</sub></td>
-<td align="right"><b>9,220</b></td>
-<td align="right">2,638</td>
+<td align="right"><b>9,219</b></td>
+<td align="right">2,640</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/miniMAC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miniMAC/magic"><b>miniMAC/magic</b></a><br><sub>CSS3 Animations with special effects</sub></td>
-<td align="right"><b>8,595</b></td>
-<td align="right">1,160</td>
+<td align="right"><b>8,593</b></td>
+<td align="right">1,159</td>
 <td>SCSS</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mcollina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcollina/autocannon"><b>mcollina/autocannon</b></a><br><sub>fast HTTP/1.1 benchmarking tool written in Node.js</sub></td>
-<td align="right"><b>8,560</b></td>
+<td align="right"><b>8,562</b></td>
 <td align="right">347</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/peazip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peazip/PeaZip"><b>peazip/PeaZip</b></a><br><sub>Free Zip / Unzip software and Rar file extractor. Cross-platform file and archive manager. Features volume spanning, co…</sub></td>
-<td align="right"><b>8,347</b></td>
-<td align="right">437</td>
+<td align="right"><b>8,379</b></td>
+<td align="right">438</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/nebuly-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nebuly-ai/optimate"><b>nebuly-ai/optimate</b></a><br><sub>A collection of libraries to optimise AI model performances</sub></td>
-<td align="right"><b>8,326</b></td>
+<td align="right"><b>8,327</b></td>
 <td align="right">606</td>
 <td>Python</td>
 </tr>
@@ -249,14 +249,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/lballabio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lballabio/QuantLib"><b>lballabio/QuantLib</b></a><br><sub>The QuantLib C++ library</sub></td>
-<td align="right"><b>7,971</b></td>
-<td align="right">2,452</td>
+<td align="right"><b>7,988</b></td>
+<td align="right">2,464</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/luruke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luruke/browser-2020"><b>luruke/browser-2020</b></a><br><sub>Things you can do with a browser in 2020 ☕️</sub></td>
-<td align="right"><b>7,960</b></td>
+<td align="right"><b>7,961</b></td>
 <td align="right">189</td>
 <td>—</td>
 </tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/malcommac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malcommac/SwiftDate"><b>malcommac/SwiftDate</b></a><br><sub>🐔 Toolkit to parse, validate, manipulate, compare and display dates, time &amp; timezones in Swift.</sub></td>
-<td align="right"><b>7,682</b></td>
+<td align="right"><b>7,681</b></td>
 <td align="right">767</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/smallchat"><b>antirez/smallchat</b></a><br><sub>A minimal programming example for a chat server</sub></td>
-<td align="right"><b>7,473</b></td>
+<td align="right"><b>7,475</b></td>
 <td align="right">837</td>
 <td>C</td>
 </tr>
@@ -291,119 +291,119 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Lymphatus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lymphatus/caesium-image-compressor"><b>Lymphatus/caesium-image-compressor</b></a><br><sub>Caesium is an image compression software that helps you store, send and share digital pictures, supporting JPG, PNG, We…</sub></td>
-<td align="right"><b>6,593</b></td>
-<td align="right">379</td>
+<td align="right"><b>6,608</b></td>
+<td align="right">380</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/johnno1962.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnno1962/injectionforxcode"><b>johnno1962/injectionforxcode</b></a><br><sub>Runtime Code Injection for Objective-C &amp; Swift</sub></td>
-<td align="right"><b>6,525</b></td>
+<td align="right"><b>6,524</b></td>
 <td align="right">562</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rebelot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebelot/kanagawa.nvim"><b>rebelot/kanagawa.nvim</b></a><br><sub>NeoVim dark colorscheme inspired by the colors of the famous painting by Katsushika Hokusai.</sub></td>
-<td align="right"><b>6,484</b></td>
-<td align="right">238</td>
+<td align="right"><b>6,485</b></td>
+<td align="right">239</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/ciromattia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ciromattia/kcc"><b>ciromattia/kcc</b></a><br><sub>KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.</sub></td>
-<td align="right"><b>6,254</b></td>
-<td align="right">382</td>
+<td align="right"><b>6,270</b></td>
+<td align="right">384</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/cubiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cubiq/ComfyUI_IPAdapter_plus"><b>cubiq/ComfyUI&#95;IPAdapter&#95;plus</b></a></td>
-<td align="right"><b>6,222</b></td>
-<td align="right">500</td>
+<td align="right"><b>6,223</b></td>
+<td align="right">501</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/alexcasalboni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexcasalboni/aws-lambda-power-tuning"><b>alexcasalboni/aws-lambda-power-tuning</b></a><br><sub>AWS Lambda Power Tuning is an open-source tool that can help you visualize and fine-tune the memory/power configuration…</sub></td>
-<td align="right"><b>6,076</b></td>
+<td align="right"><b>6,079</b></td>
 <td align="right">414</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/cnr-isti-vclab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cnr-isti-vclab/meshlab"><b>cnr-isti-vclab/meshlab</b></a><br><sub>The open source mesh processing system</sub></td>
-<td align="right"><b>5,994</b></td>
-<td align="right">927</td>
+<td align="right"><b>6,046</b></td>
+<td align="right">932</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/astrada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/astrada/google-drive-ocamlfuse"><b>astrada/google-drive-ocamlfuse</b></a><br><sub>FUSE filesystem over Google Drive</sub></td>
-<td align="right"><b>5,994</b></td>
-<td align="right">366</td>
+<td align="right"><b>5,995</b></td>
+<td align="right">365</td>
 <td>OCaml</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/andreamazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreamazz/AMScrollingNavbar"><b>andreamazz/AMScrollingNavbar</b></a><br><sub>Scrollable UINavigationBar that follows the scrolling of a UIScrollView</sub></td>
-<td align="right"><b>5,975</b></td>
+<td align="right"><b>5,974</b></td>
 <td align="right">624</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/freelensapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freelensapp/freelens"><b>freelensapp/freelens</b></a><br><sub>Free IDE for Kubernetes</sub></td>
-<td align="right"><b>5,963</b></td>
-<td align="right">391</td>
+<td align="right"><b>5,969</b></td>
+<td align="right">393</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/TabularisDB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TabularisDB/tabularis"><b>TabularisDB/tabularis</b></a><br><sub>Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers availab…</sub></td>
-<td align="right"><b>5,845</b></td>
-<td align="right">504</td>
+<td align="right"><b>5,865</b></td>
+<td align="right">515</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/orestbida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orestbida/cookieconsent"><b>orestbida/cookieconsent</b></a><br><sub>:cookie: Simple cross-browser cookie-consent plugin written in vanilla js</sub></td>
-<td align="right"><b>5,828</b></td>
-<td align="right">517</td>
+<td align="right"><b>5,831</b></td>
+<td align="right">518</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/sds"><b>antirez/sds</b></a><br><sub>Simple Dynamic Strings library for C</sub></td>
-<td align="right"><b>5,615</b></td>
+<td align="right"><b>5,617</b></td>
 <td align="right">508</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/emanuele-f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emanuele-f/PCAPdroid"><b>emanuele-f/PCAPdroid</b></a><br><sub>No-root network monitor, firewall and PCAP dumper for Android</sub></td>
-<td align="right"><b>5,532</b></td>
-<td align="right">613</td>
+<td align="right"><b>5,557</b></td>
+<td align="right">616</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/corna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corna/me_cleaner"><b>corna/me&#95;cleaner</b></a><br><sub>Tool for partial deblobbing of Intel ME/TXE firmware images</sub></td>
-<td align="right"><b>5,099</b></td>
+<td align="right"><b>5,098</b></td>
 <td align="right">309</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/pamoroso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamoroso/free-python-books"><b>pamoroso/free-python-books</b></a> <sub>archived</sub><br><sub>Python books free to read online or download</sub></td>
-<td align="right"><b>5,088</b></td>
+<td align="right"><b>5,086</b></td>
 <td align="right">706</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/mlocati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlocati/docker-php-extension-installer"><b>mlocati/docker-php-extension-installer</b></a><br><sub>Easily install PHP extensions in Docker containers</sub></td>
-<td align="right"><b>5,008</b></td>
+<td align="right"><b>5,007</b></td>
 <td align="right">429</td>
 <td>Shell</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Th3Wall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Th3Wall/Fakeflix"><b>Th3Wall/Fakeflix</b></a><br><sub>Not the usual clone that you can find on the web.</sub></td>
-<td align="right"><b>4,944</b></td>
+<td align="right"><b>4,943</b></td>
 <td align="right">664</td>
 <td>JavaScript</td>
 </tr>
@@ -431,37 +431,37 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/zedr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zedr/clean-code-python"><b>zedr/clean-code-python</b></a><br><sub>:bathtub: Clean Code concepts adapted for Python</sub></td>
-<td align="right"><b>4,877</b></td>
+<td align="right"><b>4,878</b></td>
 <td align="right">812</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/andri27-ts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andri27-ts/Reinforcement-Learning"><b>andri27-ts/Reinforcement-Learning</b></a><br><sub>Learn Deep Reinforcement Learning in 60 days! Lectures &amp; Code in Python. Reinforcement Learning + Deep Learning</sub></td>
-<td align="right"><b>4,749</b></td>
-<td align="right">663</td>
-<td>Jupyter Notebook</td>
+<td><img src="https://github.com/sw33tLie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sw33tLie/macshot"><b>sw33tLie/macshot</b></a><br><sub>Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scrol…</sub></td>
+<td align="right"><b>4,781</b></td>
+<td align="right">348</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/andri27-ts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andri27-ts/Reinforcement-Learning"><b>andri27-ts/Reinforcement-Learning</b></a><br><sub>Learn Deep Reinforcement Learning in 60 days! Lectures &amp; Code in Python. Reinforcement Learning + Deep Learning</sub></td>
+<td align="right"><b>4,750</b></td>
+<td align="right">662</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/torakiki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/torakiki/pdfsam"><b>torakiki/pdfsam</b></a><br><sub>PDFsam, a desktop application to split, merge, mix, rotate PDF files and extract pages</sub></td>
-<td align="right"><b>4,722</b></td>
+<td align="right"><b>4,723</b></td>
 <td align="right">416</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><img src="https://github.com/andreafrancia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafrancia/trash-cli"><b>andreafrancia/trash-cli</b></a><br><sub>Command line interface to the freedesktop.org trashcan.</sub></td>
-<td align="right"><b>4,682</b></td>
-<td align="right">223</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">63</td>
-<td><img src="https://github.com/sw33tLie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sw33tLie/macshot"><b>sw33tLie/macshot</b></a><br><sub>Feature-packed native macOS screenshot &amp; recording tool: annotate, auto-redact PII, record GIFs, OCR + translate, scrol…</sub></td>
-<td align="right"><b>4,664</b></td>
-<td align="right">339</td>
-<td>Swift</td>
+<td><img src="https://github.com/andreafrancia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreafrancia/trash-cli"><b>andreafrancia/trash-cli</b></a><br><sub>Command line interface to the freedesktop.org trashcan.</sub></td>
+<td align="right"><b>4,686</b></td>
+<td align="right">227</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -473,50 +473,50 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/Swordfish90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordfish90/Lemuroid"><b>Swordfish90/Lemuroid</b></a><br><sub>All in one emulator on Android!</sub></td>
-<td align="right"><b>4,635</b></td>
-<td align="right">475</td>
+<td align="right"><b>4,648</b></td>
+<td align="right">481</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/parro-it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parro-it/awesome-micro-npm-packages"><b>parro-it/awesome-micro-npm-packages</b></a><br><sub>A curated list of small, focused npm packages.</sub></td>
-<td align="right"><b>4,618</b></td>
+<td align="right"><b>4,617</b></td>
 <td align="right">446</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/gabrielemariotti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielemariotti/cardslib"><b>gabrielemariotti/cardslib</b></a><br><sub>Android Library to build a UI Card</sub></td>
-<td align="right"><b>4,601</b></td>
+<td align="right"><b>4,602</b></td>
 <td align="right">1,160</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/cyrus-and.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyrus-and/chrome-remote-interface"><b>cyrus-and/chrome-remote-interface</b></a><br><sub>Chrome Debugging Protocol interface for Node.js</sub></td>
-<td align="right"><b>4,558</b></td>
+<td align="right"><b>4,559</b></td>
 <td align="right">321</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Lucksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucksi/Mr.Holmes"><b>Lucksi/Mr.Holmes</b></a><br><sub>A Complete Osint Tool :mag:</sub></td>
-<td align="right"><b>4,529</b></td>
-<td align="right">674</td>
+<td align="right"><b>4,543</b></td>
+<td align="right">675</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/dbartolini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbartolini/data-oriented-design"><b>dbartolini/data-oriented-design</b></a><br><sub>A curated list of data oriented design resources.</sub></td>
-<td align="right"><b>4,517</b></td>
+<td align="right"><b>4,516</b></td>
 <td align="right">251</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/GiovanniPasq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GiovanniPasq/agentic-rag-for-dummies"><b>GiovanniPasq/agentic-rag-for-dummies</b></a><br><sub>A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes.</sub></td>
-<td align="right"><b>4,432</b></td>
-<td align="right">587</td>
+<td align="right"><b>4,437</b></td>
+<td align="right">588</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -529,37 +529,37 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/antirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antirez/linenoise"><b>antirez/linenoise</b></a><br><sub>A small self-contained alternative to readline and libedit</sub></td>
-<td align="right"><b>4,395</b></td>
-<td align="right">745</td>
+<td align="right"><b>4,396</b></td>
+<td align="right">746</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/remorses.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remorses/playwriter"><b>remorses/playwriter</b></a><br><sub>Chrome extension &amp; CLI to let agents control your browser. Runs Playwright snippets in a stateful sandbox. Available as…</sub></td>
-<td align="right"><b>4,217</b></td>
-<td align="right">222</td>
+<td align="right"><b>4,226</b></td>
+<td align="right">224</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/LUC4N3X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUC4N3X/Levyra-deepsound"><b>LUC4N3X/Levyra-deepsound</b></a><br><sub>Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music disco…</sub></td>
+<td align="right"><b>4,225</b></td>
+<td align="right">167</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/guelfoweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guelfoweb/knockpy"><b>guelfoweb/knockpy</b></a><br><sub>Knock Subdomain Scan</sub></td>
-<td align="right"><b>4,213</b></td>
+<td align="right"><b>4,212</b></td>
 <td align="right">871</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/gali8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gali8/Tesseract-OCR-iOS"><b>gali8/Tesseract-OCR-iOS</b></a><br><sub>Tesseract OCR iOS is a Framework for iOS7+, compiled also for armv7s and arm64.</sub></td>
 <td align="right"><b>4,207</b></td>
 <td align="right">925</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/LUC4N3X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUC4N3X/Levyra-deepsound"><b>LUC4N3X/Levyra-deepsound</b></a><br><sub>Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music disco…</sub></td>
-<td align="right"><b>4,204</b></td>
-<td align="right">166</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -571,35 +571,35 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/jekil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekil/awesome-hacking"><b>jekil/awesome-hacking</b></a><br><sub>Awesome hacking is an awesome collection of hacking tools.</sub></td>
-<td align="right"><b>4,118</b></td>
-<td align="right">647</td>
+<td align="right"><b>4,119</b></td>
+<td align="right">648</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/rejetto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rejetto/hfs"><b>rejetto/hfs</b></a><br><sub>HFS is a web file server for your computer. Share folders or even a single file thanks to the virtual file system.</sub></td>
-<td align="right"><b>4,068</b></td>
+<td align="right"><b>4,075</b></td>
 <td align="right">383</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/edoardottt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edoardottt/cariddi"><b>edoardottt/cariddi</b></a><br><sub>Take a list of domains, crawl urls and scan for endpoints, secrets, api keys, file extensions, tokens and more</sub></td>
-<td align="right"><b>3,987</b></td>
+<td align="right"><b>3,989</b></td>
 <td align="right">372</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ZiggyCreatures.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZiggyCreatures/FusionCache"><b>ZiggyCreatures/FusionCache</b></a><br><sub>FusionCache is an easy to use, fast and robust hybrid cache with advanced resiliency features.</sub></td>
-<td align="right"><b>3,981</b></td>
-<td align="right">215</td>
+<td align="right"><b>3,983</b></td>
+<td align="right">217</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ax/apk.sh"><b>ax/apk.sh</b></a><br><sub>Makes reverse engineering Android apps easier, automating repetitive tasks like pulling, decoding, rebuilding and patch…</sub></td>
-<td align="right"><b>3,877</b></td>
+<td align="right"><b>3,876</b></td>
 <td align="right">235</td>
 <td>Shell</td>
 </tr>
@@ -607,20 +607,20 @@
 <td align="right">84</td>
 <td><img src="https://github.com/pichillilorenzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pichillilorenzo/flutter_inappwebview"><b>pichillilorenzo/flutter&#95;inappwebview</b></a><br><sub>A Flutter plugin that allows you to add an inline webview, to use a headless webview, and to open an in-app browser win…</sub></td>
 <td align="right"><b>3,801</b></td>
-<td align="right">2,192</td>
+<td align="right">2,191</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/pcm-dpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pcm-dpc/COVID-19"><b>pcm-dpc/COVID-19</b></a><br><sub>COVID-19 Italia - Monitoraggio situazione</sub></td>
-<td align="right"><b>3,780</b></td>
+<td align="right"><b>3,781</b></td>
 <td align="right">2,142</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/FrancescoXX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FrancescoXX/free-Web3-resources"><b>FrancescoXX/free-Web3-resources</b></a><br><sub>A list of FREE resources to make Web3 accessible to everyone.</sub></td>
-<td align="right"><b>3,659</b></td>
+<td align="right"><b>3,660</b></td>
 <td align="right">570</td>
 <td>CSS</td>
 </tr>
@@ -634,14 +634,14 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/danog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danog/MadelineProto"><b>danog/MadelineProto</b></a><br><sub>Async PHP client API for the telegram MTProto protocol</sub></td>
-<td align="right"><b>3,584</b></td>
-<td align="right">952</td>
+<td align="right"><b>3,589</b></td>
+<td align="right">953</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/mauricius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauricius/vue-draggable-resizable"><b>mauricius/vue-draggable-resizable</b></a><br><sub>Vue3 Component for draggable and resizable elements.</sub></td>
-<td align="right"><b>3,581</b></td>
+<td align="right"><b>3,579</b></td>
 <td align="right">566</td>
 <td>Vue</td>
 </tr>
@@ -655,23 +655,23 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/LorenzCK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LorenzCK/OnTopReplica"><b>LorenzCK/OnTopReplica</b></a><br><sub>A real-time always-on-top “replica” of a window of your choice (on Windows).</sub></td>
-<td align="right"><b>3,430</b></td>
-<td align="right">370</td>
+<td align="right"><b>3,431</b></td>
+<td align="right">371</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/malcommac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malcommac/SwiftLocation"><b>malcommac/SwiftLocation</b></a><br><sub>⚓️ Async/Await CLLocationManager Wrapper for Apple Platforms</sub></td>
-<td align="right"><b>3,416</b></td>
-<td align="right">432</td>
-<td>Swift</td>
+<td><img src="https://github.com/shmykelsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shmykelsa/AAAD"><b>shmykelsa/AAAD</b></a><br><sub>The original application for downloading and installing apps made specifically for Android Auto outside of Google Play…</sub></td>
+<td align="right"><b>3,421</b></td>
+<td align="right">374</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/shmykelsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shmykelsa/AAAD"><b>shmykelsa/AAAD</b></a><br><sub>The original application for downloading and installing apps made specifically for Android Auto outside of Google Play…</sub></td>
-<td align="right"><b>3,414</b></td>
-<td align="right">374</td>
-<td>Java</td>
+<td><img src="https://github.com/malcommac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malcommac/SwiftLocation"><b>malcommac/SwiftLocation</b></a><br><sub>⚓️ Async/Await CLLocationManager Wrapper for Apple Platforms</sub></td>
+<td align="right"><b>3,417</b></td>
+<td align="right">432</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
+<td align="right"><b>3,294</b></td>
+<td align="right">488</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/GuidoBartoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuidoBartoli/sherloq"><b>GuidoBartoli/sherloq</b></a><br><sub>An open-source digital image forensic toolset</sub></td>
 <td align="right"><b>3,293</b></td>
 <td align="right">320</td>
 <td>Perl</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
-<td align="right"><b>3,290</b></td>
-<td align="right">488</td>
-<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/enzomanuelmangano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzomanuelmangano/demos"><b>enzomanuelmangano/demos</b></a><br><sub>100+ animations running on the GPU, built with Exact, Rust and WebGPU</sub></td>
-<td align="right"><b>3,279</b></td>
-<td align="right">299</td>
+<td align="right"><b>3,280</b></td>
+<td align="right">300</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Djdefrag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Djdefrag/QualityScaler"><b>Djdefrag/QualityScaler</b></a><br><sub>QualityScaler - image/video AI upscaler app</sub></td>
-<td align="right"><b>3,279</b></td>
+<td align="right"><b>3,280</b></td>
 <td align="right">265</td>
 <td>Python</td>
 </tr>
@@ -740,25 +740,25 @@
 | Swift | 8 | ████ | 36k | #36 <a href="https://github.com/malcommac/SwiftDate">malcommac/SwiftDate</a> |
 | TypeScript | 7 | ███▌ | 59k | #10 <a href="https://github.com/refactoringhq/tolaria">refactoringhq/tolaria</a> |
 | Java | 5 | ██▌ | 29k | #23 <a href="https://github.com/niedev/RTranslator">niedev/RTranslator</a> |
-| C++ | 4 | ██ | 34k | #14 <a href="https://github.com/skypjack/entt">skypjack/entt</a> |
+| C++ | 4 | ██ | 34k | #15 <a href="https://github.com/skypjack/entt">skypjack/entt</a> |
 | Jupyter Notebook | 3 | █▌ | 24k | #12 <a href="https://github.com/virgili0/Virgilio">virgili0/Virgilio</a> |
 | Shell | 3 | █▌ | 21k | #19 <a href="https://github.com/edoardottt/awesome-hacker-search-engines">edoardottt/awesome-hacker-search-engines</a> |
 | Rust | 2 | █ | 48k | #4 <a href="https://github.com/GyulyVGC/sniffnet">GyulyVGC/sniffnet</a> |
 | Ruby | 2 | █ | 30k | #7 <a href="https://github.com/matteocrippa/awesome-swift">matteocrippa/awesome-swift</a> |
 | Objective-C | 2 | █ | 11k | #40 <a href="https://github.com/johnno1962/injectionforxcode">johnno1962/injectionforxcode</a> |
-| Kotlin | 2 | █ | 8.8k | #65 <a href="https://github.com/Swordfish90/Lemuroid">Swordfish90/Lemuroid</a> |
+| Kotlin | 2 | █ | 8.9k | #65 <a href="https://github.com/Swordfish90/Lemuroid">Swordfish90/Lemuroid</a> |
 | PHP | 2 | █ | 8.5k | #58 <a href="https://github.com/Ocramius/ProxyManager">Ocramius/ProxyManager</a> |
 | C# | 2 | █ | 7.4k | #82 <a href="https://github.com/ZiggyCreatures/FusionCache">ZiggyCreatures/FusionCache</a> |
 | QML | 1 | ▌ | 27k | #5 <a href="https://github.com/Swordfish90/cool-retro-term">Swordfish90/cool-retro-term</a> |
 | SCSS | 1 | ▌ | 8.6k | #28 <a href="https://github.com/miniMAC/magic">miniMAC/magic</a> |
-| Pascal | 1 | ▌ | 8.3k | #30 <a href="https://github.com/peazip/PeaZip">peazip/PeaZip</a> |
+| Pascal | 1 | ▌ | 8.4k | #30 <a href="https://github.com/peazip/PeaZip">peazip/PeaZip</a> |
 | Lua | 1 | ▌ | 6.5k | #41 <a href="https://github.com/rebelot/kanagawa.nvim">rebelot/kanagawa.nvim</a> |
 | OCaml | 1 | ▌ | 6.0k | #46 <a href="https://github.com/astrada/google-drive-ocamlfuse">astrada/google-drive-ocamlfuse</a> |
 | Dart | 1 | ▌ | 3.8k | #84 <a href="https://github.com/pichillilorenzo/flutter_inappwebview">pichillilorenzo/flutter&#95;inappwebview</a> |
 | CSS | 1 | ▌ | 3.7k | #86 <a href="https://github.com/FrancescoXX/free-Web3-resources">FrancescoXX/free-Web3-resources</a> |
 | Vue | 1 | ▌ | 3.6k | #89 <a href="https://github.com/mauricius/vue-draggable-resizable">mauricius/vue-draggable-resizable</a> |
 | CoffeeScript | 1 | ▌ | 3.5k | #90 <a href="https://github.com/jnordberg/wintersmith">jnordberg/wintersmith</a> |
-| Perl | 1 | ▌ | 3.3k | #96 <a href="https://github.com/GuidoBartoli/sherloq">GuidoBartoli/sherloq</a> |
+| Perl | 1 | ▌ | 3.3k | #97 <a href="https://github.com/GuidoBartoli/sherloq">GuidoBartoli/sherloq</a> |
 
 </details>
 
@@ -767,7 +767,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,279 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,280 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

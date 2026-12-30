@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/databasus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/databasus/databasus"><b>databasus/databasus</b></a><br><sub>PostgreSQL backup tool with Point-In-Time-Recovery and restore verification</sub></td>
-<td align="right"><b>9,520</b></td>
-<td align="right">638</td>
+<td align="right"><b>9,544</b></td>
+<td align="right">639</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gokadzev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokadzev/Musify"><b>gokadzev/Musify</b></a><br><sub>Unlock the full potential of music: Stream effortlessly with one app!</sub></td>
-<td align="right"><b>4,621</b></td>
-<td align="right">461</td>
+<td align="right"><b>4,634</b></td>
+<td align="right">465</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 211 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 89 of 166 in round 2.
+- **Location discovery:** term 92 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -39,7 +39,7 @@ Ranked by the combined stars of each country’s top 100 repositories. <a href="
 | 12 | 🇧🇷 <a href="./brazil.md">Brazil</a> | **1.2M** | █ | <sub>avelino/awesome-go · ★ 203k</sub> |
 | 13 | 🇯🇵 <a href="./japan.md">Japan</a> | **1.2M** | █ | <sub>TapXWorld/ChinaTextbook · ★ 86k</sub> |
 | 14 | 🇪🇸 <a href="./spain.md">Spain</a> | **1.2M** | █ | <sub>x1xhlol/system-prompts-and-models-o… · ★ 145k</sub> |
-| 15 | 🇸🇪 <a href="./sweden.md">Sweden</a> | **1.1M** | █ | <sub>grafana/grafana · ★ 79k</sub> |
+| 15 | 🇵🇱 <a href="./poland.md">Poland</a> | **1.1M** | █ | <sub>trimstray/the-book-of-secret-knowle… · ★ 270k</sub> |
 
 ## 🌐 Browse by region
 
@@ -53,7 +53,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇪🇬 [Egypt](./egypt.md) | 🟢 100 | 284k | <sub>D4Vinci/Scrapling · ★ 111k</sub> |
 | 2 | 🇳🇬 [Nigeria](./nigeria.md) | 🟢 100 | 138k | <sub>abiosoft/colima · ★ 32k</sub> |
-| 3 | 🇿🇦 [South Africa](./south-africa.md) | 🟢 100 | 127k | <sub>cobusgreyling/loop-engineering · ★ 12k</sub> |
+| 3 | 🇿🇦 [South Africa](./south-africa.md) | 🟢 100 | 128k | <sub>cobusgreyling/loop-engineering · ★ 12k</sub> |
 | 4 | 🇲🇦 [Morocco](./morocco.md) | 🟢 100 | 120k | <sub>NawfalMotii79/PLFM&#95;RADAR · ★ 28k</sub> |
 | 5 | 🇰🇪 [Kenya](./kenya.md) | 🟢 100 | 74k | <sub>maxwellito/vivus · ★ 16k</sub> |
 | 6 | 🇹🇳 [Tunisia](./tunisia.md) | 🟢 100 | 55k | <sub>rayenghanmi/RyTuneX · ★ 5.7k</sub> |
@@ -125,14 +125,14 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 6 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 100 | 989k | <sub>code-yeongyu/oh-my-openagent · ★ 72k</sub> |
 | 7 | 🇹🇼 [Taiwan](./taiwan.md) | 🟢 100 | 898k | <sub>vinta/awesome-python · ★ 343k</sub> |
 | 8 | 🇮🇱 [Israel](./israel.md) | 🟢 100 | 825k | <sub>goldbergyoni/nodebestpractices · ★ 106k</sub> |
-| 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 686k | <sub>f/prompts.chat · ★ 182k</sub> |
+| 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 687k | <sub>f/prompts.chat · ★ 182k</sub> |
 | 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 508k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 176k</sub> |
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 397k | <sub>shanraisshan/claude-code-best-pract… · ★ 77k</sub> |
-| 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 287k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
-| 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 265k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
+| 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 288k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
+| 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 266k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 200k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 197k | <sub>AdguardTeam/AdGuardHome · ★ 40k</sub> |
-| 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 170k | <sub>htr-tech/zphisher · ★ 18k</sub> |
+| 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 171k | <sub>htr-tech/zphisher · ★ 18k</sub> |
 | 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 127k | <sub>0xAX/linux-insides · ★ 34k</sub> |
 | 18 | 🇮🇷 [Iran](./iran.md) | 🟢 100 | 123k | <sub>amir1376/ab-download-manager · ★ 20k</sub> |
 | 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 118k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
@@ -151,8 +151,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 32 | 🇯🇴 [Jordan](./jordan.md) | 🟢 100 | 24k | <sub>tjoudeh/AngularJSAuthentication · ★ 1.2k</sub> |
 | 33 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 100 | 19k | <sub>anasty17/mirror-leech-telegram-bot · ★ 4.4k</sub> |
 | 34 | 🇲🇻 [Maldives](./maldives.md) | 🟡 100 | 18k | <sub>seerr-team/seerr · ★ 14k</sub> |
-| 35 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 100 | 15k | <sub>openlibrecommunity/olcrtc · ★ 2.0k</sub> |
-| 36 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 15k | <sub>mxhm11cr/WSM · ★ 8.6k</sub> |
+| 35 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 15k | <sub>mxhm11cr/WSM · ★ 8.9k</sub> |
+| 36 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 100 | 15k | <sub>openlibrecommunity/olcrtc · ★ 2.0k</sub> |
 | 37 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 100 | 13k | <sub>nysamnang/react-native-raw-bottom-s… · ★ 1.2k</sub> |
 | 38 | 🇧🇭 [Bahrain](./bahrain.md) | 🟡 100 | 13k | <sub>walidshaari/Kubernetes-Certified-Ad… · ★ 4.5k</sub> |
 | 39 | 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟡 100 | 12k | <sub>KhunHtetzNaing/ADB-OTG · ★ 1.0k</sub> |
@@ -180,19 +180,19 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 3 | 🇫🇷 [France](./france.md) | 🟢 100 | 2.0M | <sub>rtk-ai/rtk · ★ 92k</sub> |
 | 4 | 🇳🇱 [Netherlands](./netherlands.md) | 🟢 100 | 1.6M | <sub>JuliusBrussee/caveman · ★ 129k</sub> |
 | 5 | 🇪🇸 [Spain](./spain.md) | 🟢 100 | 1.2M | <sub>x1xhlol/system-prompts-and-models-o… · ★ 145k</sub> |
-| 6 | 🇸🇪 [Sweden](./sweden.md) | 🟢 100 | 1.1M | <sub>grafana/grafana · ★ 79k</sub> |
-| 7 | 🇵🇱 [Poland](./poland.md) | 🟢 100 | 1.1M | <sub>trimstray/the-book-of-secret-knowle… · ★ 270k</sub> |
-| 8 | 🇮🇹 [Italy](./italy.md) | 🟢 100 | 939k | <sub>FiloSottile/mkcert · ★ 60k</sub> |
-| 9 | 🇨🇭 [Switzerland](./switzerland.md) | 🟢 100 | 847k | <sub>docling-project/docling · ★ 73k</sub> |
+| 6 | 🇵🇱 [Poland](./poland.md) | 🟢 100 | 1.1M | <sub>trimstray/the-book-of-secret-knowle… · ★ 270k</sub> |
+| 7 | 🇸🇪 [Sweden](./sweden.md) | 🟢 100 | 1.1M | <sub>grafana/grafana · ★ 79k</sub> |
+| 8 | 🇮🇹 [Italy](./italy.md) | 🟢 100 | 940k | <sub>FiloSottile/mkcert · ★ 60k</sub> |
+| 9 | 🇨🇭 [Switzerland](./switzerland.md) | 🟢 100 | 848k | <sub>docling-project/docling · ★ 73k</sub> |
 | 10 | 🇫🇮 [Finland](./finland.md) | 🟢 100 | 693k | <sub>iluwatar/java-design-patterns · ★ 95k</sub> |
 | 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 690k | <sub>earendil-works/pi · ★ 131k</sub> |
-| 12 | 🇳🇴 [Norway](./norway.md) | 🟢 100 | 608k | <sub>sherlock-project/sherlock · ★ 125k</sub> |
-| 13 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 100 | 601k | <sub>serhii-londar/open-source-mac-os-ap… · ★ 53k</sub> |
+| 12 | 🇳🇴 [Norway](./norway.md) | 🟢 100 | 604k | <sub>sherlock-project/sherlock · ★ 125k</sub> |
+| 13 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 100 | 602k | <sub>serhii-londar/open-source-mac-os-ap… · ★ 53k</sub> |
 | 14 | 🇮🇪 [Ireland](./ireland.md) | 🟢 100 | 522k | <sub>MunGell/awesome-for-beginners · ★ 93k</sub> |
 | 15 | 🇧🇪 [Belgium](./belgium.md) | 🟢 100 | 509k | <sub>CorentinJ/Real-Time-Voice-Cloning · ★ 60k</sub> |
 | 16 | 🇷🇴 [Romania](./romania.md) | 🟢 100 | 482k | <sub>florinpop17/app-ideas · ★ 99k</sub> |
-| 17 | 🇬🇷 [Greece](./greece.md) | 🟢 100 | 413k | <sub>Chalarangelo/30-seconds-of-code · ★ 130k</sub> |
-| 18 | 🇨🇿 [Czechia](./czechia.md) | 🟢 100 | 394k | <sub>agent0ai/agent-zero · ★ 20k</sub> |
+| 17 | 🇬🇷 [Greece](./greece.md) | 🟢 100 | 414k | <sub>Chalarangelo/30-seconds-of-code · ★ 130k</sub> |
+| 18 | 🇨🇿 [Czechia](./czechia.md) | 🟢 100 | 395k | <sub>agent0ai/agent-zero · ★ 20k</sub> |
 | 19 | 🇩🇰 [Denmark](./denmark.md) | 🟢 100 | 391k | <sub>Unity-Technologies/ml-agents · ★ 20k</sub> |
 | 20 | 🇷🇺 [Russia](./russia.md) | 🟢 100 | 391k | <sub>ValdikSS/GoodbyeDPI · ★ 29k</sub> |
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
@@ -246,7 +246,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇬🇩 [Grenada](./grenada.md) | 🟡 100 | 18k | <sub>rubenlagus/TelegramBots · ★ 5.6k</sub> |
 | 11 | 🇬🇹 [Guatemala](./guatemala.md) | 🟡 100 | 15k | <sub>robertodevs/flutter&#95;ecommerce&#95;templ… · ★ 1.6k</sub> |
 | 12 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟡 100 | 13k | <sub>gitcoinco/web · ★ 1.8k</sub> |
-| 13 | 🇵🇦 [Panama](./panama.md) | 🟡 100 | 13k | <sub>vAPI-Network/vapi-network · ★ 6.8k</sub> |
+| 13 | 🇵🇦 [Panama](./panama.md) | 🟡 100 | 13k | <sub>vAPI-Network/vapi-network · ★ 6.9k</sub> |
 | 14 | 🇭🇹 [Haiti](./haiti.md) | 🟡 100 | 9.5k | <sub>drgullin/icheck · ★ 7.3k</sub> |
 | 15 | 🇧🇲 [Bermuda](./bermuda.md) | 🟡 100 | 8.5k | <sub>OwshenNetwork/owshen · ★ 2.0k</sub> |
 | 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 100 | 5.9k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |

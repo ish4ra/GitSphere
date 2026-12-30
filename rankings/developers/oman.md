@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>785</b></td>
+<td align="right"><b>786</b></td>
 <td align="right">18</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -136,24 +136,24 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">138</td>
-<td><sub>Salalah, Oman</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/anamendocoder"><img src="https://avatars.githubusercontent.com/u/321398923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamendocoder"><b>Ahmed AlSalman</b></a><br><sub>&#64;anamendocoder</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">30</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">32</td>
+<td align="right"><b>150</b></td>
+<td align="right">33</td>
 <td><sub>Muscat, Oman</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/Fahad-Al-Maashani"><img src="https://avatars.githubusercontent.com/u/122757915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fahad-Al-Maashani"><b>Fahad Al Maashani</b></a><br><sub>&#64;Fahad-Al-Maashani</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">138</td>
+<td><sub>Salalah, Oman</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">162</td>
 <td><sub>Bangalore / Oman</sub></td>
 </tr>
@@ -1031,7 +1031,7 @@
 | 389 | [Wala Almawali](https://github.com/WalaAlmawali) <sub>&#64;WalaAlmawali</sub> | **4** | 61 | <sub>Oman</sub> |
 | 390 | [Hajar Alfarsi](https://github.com/Hajar2000Alfarsi) <sub>&#64;Hajar2000Alfarsi</sub> | **4** | 59 | <sub>Oman</sub> |
 | 391 | [Tofazzal K](https://github.com/Tofazzal322) <sub>&#64;Tofazzal322</sub> | **4** | 55 | <sub>Muscat, Oman</sub> |
-| 392 | [Supratim Sarkar](https://github.com/codewithsupra) <sub>&#64;codewithsupra</sub> | **4** | 50 | <sub>Muscat, Oman</sub> |
+| 392 | [Supratim Sarkar](https://github.com/codewithsupra) <sub>&#64;codewithsupra</sub> | **4** | 51 | <sub>Muscat, Oman</sub> |
 | 393 | [ABHAY A](https://github.com/ABHAY1937) <sub>&#64;ABHAY1937</sub> | **4** | 41 | <sub>Muscat, Oman</sub> |
 | 394 | [Khamis Al Habsi](https://github.com/dev-habsi) <sub>&#64;dev-habsi</sub> | **4** | 34 | <sub>OMAN</sub> |
 | 395 | [Aaisha A. Al Rubaie](https://github.com/73ink) <sub>&#64;73ink</sub> | **4** | 32 | <sub>Oman</sub> |
@@ -1673,7 +1673,7 @@
 | Oman Muscat | 8 | ▎ | #101 <a href="https://github.com/SultanMuqimi">&#64;SultanMuqimi</a> |
 | Sohar | 8 | ▎ | #146 <a href="https://github.com/Monther-Abu-Abedalla">&#64;Monther-Abu-Abedalla</a> |
 | Oman - Muscat | 6 | ▎ | #448 <a href="https://github.com/manpowerinnovations">&#64;manpowerinnovations</a> |
-| Salalah | 5 | ▏ | #17 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
+| Salalah | 5 | ▏ | #19 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
 | عمان | 4 | ▏ | #704 <a href="https://github.com/0792842584">&#64;0792842584</a> |
 | Muscat-Oman | 3 | ▏ | #137 <a href="https://github.com/ferial29">&#64;ferial29</a> |
 

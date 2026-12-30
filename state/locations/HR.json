@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
 "termIndex": 36,
 "specIndex": 0,
-"active": {"term":"Zagreb","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T08:08:42.681Z","stats":{"splits":25,"leaves":24,"pages":48}},
+"active": {"term":"Zagreb","kind":"users","queue":[{"metric":[2,2],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T08:08:42.681Z","stats":{"splits":26,"leaves":25,"pages":53}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":468,"pages":382,"accounts":12215},
+"stats": {"requests":474,"pages":387,"accounts":12429},
 "updatedAt": "2026-12-27T08:08:42.681Z"
 }

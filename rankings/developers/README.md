@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,454** developers ranked
+**250** countries and territories · **168,455** developers ranked
 
 <sub>🟢 166 published · 🟡 84 provisional</sub>
 
@@ -294,7 +294,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 1,000 | 13k | <sub>&#64;Frosmin · 2.5k</sub> |
 | 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 287 | 5.3k | <sub>&#64;evboMC · 535</sub> |
 | 12 | 🇸🇷 [Suriname](./suriname.md) | 🟢 270 | 1.2k | <sub>&#64;ragnarok22 · 117</sub> |
-| 13 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 82 | 1.0k | <sub>&#64;Equim-chan · 450</sub> |
+| 13 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 83 | 1.0k | <sub>&#64;Equim-chan · 450</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 19 | 16 | <sub>&#64;trrt54999 · 6</sub> |
 
 ### 🌏 Oceania

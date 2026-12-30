@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;287k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;288k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
 
 </div>
 
@@ -39,71 +39,71 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/miqdadbadjuber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miqdadbadjuber/anti-slop"><b>miqdadbadjuber/anti-slop</b></a><br><sub>Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.</sub></td>
-<td align="right"><b>11,923</b></td>
-<td align="right">788</td>
+<td align="right"><b>12,066</b></td>
+<td align="right">804</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Kristories.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kristories/awesome-guidelines"><b>Kristories/awesome-guidelines</b></a><br><sub>Programming style, best practices, and coding conventions.</sub></td>
-<td align="right"><b>11,360</b></td>
+<td align="right"><b>11,373</b></td>
 <td align="right">617</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/Red-Teaming-Toolkit"><b>infosecn1nja/Red-Teaming-Toolkit</b></a><br><sub>This repository contains cutting-edge open-source security tools (OST) for a red teamer and threat hunter.</sub></td>
-<td align="right"><b>10,980</b></td>
-<td align="right">2,408</td>
+<td align="right"><b>10,983</b></td>
+<td align="right">2,406</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/faisalman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faisalman/ua-parser-js"><b>faisalman/ua-parser-js</b></a><br><sub>UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI…</sub></td>
-<td align="right"><b>10,221</b></td>
-<td align="right">1,220</td>
+<td align="right"><b>10,222</b></td>
+<td align="right">1,221</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/alsyundawy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS"><b>alsyundawy/Microsoft-Office-For-MacOS</b></a> <sub>archived</sub><br><sub>Installer Microsoft Office For MacOS</sub></td>
-<td align="right"><b>8,604</b></td>
-<td align="right">1,171</td>
+<td align="right"><b>8,601</b></td>
+<td align="right">1,176</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/zetbaitsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zetbaitsu/Compressor"><b>zetbaitsu/Compressor</b></a><br><sub>An android image compression library.</sub></td>
-<td align="right"><b>7,229</b></td>
+<td align="right"><b>7,228</b></td>
 <td align="right">960</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/daffainfo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daffainfo/AllAboutBugBounty"><b>daffainfo/AllAboutBugBounty</b></a><br><sub>All about bug bounty (bypasses, payloads, and etc)</sub></td>
-<td align="right"><b>7,146</b></td>
-<td align="right">1,294</td>
+<td align="right"><b>7,147</b></td>
+<td align="right">1,295</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/apkleaks"><b>dwisiswant0/apkleaks</b></a><br><sub>Scanning APK file for URIs, endpoints &amp; secrets.</sub></td>
-<td align="right"><b>6,434</b></td>
+<td align="right"><b>6,435</b></td>
 <td align="right">608</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/farizdotid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/farizdotid/DAFTAR-API-LOKAL-INDONESIA"><b>farizdotid/DAFTAR-API-LOKAL-INDONESIA</b></a><br><sub>Berisi API tentang Data Indonesia ataupun API yang dibuat oleh developer Indonesia &lt;3</sub></td>
-<td align="right"><b>5,425</b></td>
-<td align="right">1,527</td>
+<td align="right"><b>5,424</b></td>
+<td align="right">1,528</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/aldinokemal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice"><b>aldinokemal/go-whatsapp-web-multidevice</b></a><br><sub>GOWA - WhatsApp REST API with support for UI, Voice &amp; Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built wit…</sub></td>
-<td align="right"><b>5,359</b></td>
-<td align="right">1,311</td>
+<td align="right"><b>5,384</b></td>
+<td align="right">1,316</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -116,29 +116,29 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/infosecn1nja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infosecn1nja/AD-Attack-Defense"><b>infosecn1nja/AD-Attack-Defense</b></a><br><sub>Attack and defend active directory using modern post exploitation adversary tradecraft activity</sub></td>
-<td align="right"><b>4,900</b></td>
+<td align="right"><b>4,899</b></td>
 <td align="right">1,087</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ericc-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericc-ch/copilot-api"><b>ericc-ch/copilot-api</b></a><br><sub>Turn GitHub Copilot into OpenAI/Anthropic API compatible server. Usable with Claude Code!</sub></td>
-<td align="right"><b>4,163</b></td>
+<td align="right"><b>4,161</b></td>
 <td align="right">670</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that…</sub></td>
-<td align="right"><b>4,007</b></td>
-<td align="right">488</td>
+<td align="right"><b>4,077</b></td>
+<td align="right">502</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/stisla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stisla/stisla"><b>stisla/stisla</b></a><br><sub>Component library built on constraint.</sub></td>
-<td align="right"><b>3,763</b></td>
-<td align="right">888</td>
+<td align="right"><b>3,765</b></td>
+<td align="right">889</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -151,15 +151,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/raexera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raexera/yoru"><b>raexera/yoru</b></a> <sub>archived</sub><br><sub>A custom Linux environment built on AwesomeWM</sub></td>
-<td align="right"><b>3,566</b></td>
+<td align="right"><b>3,567</b></td>
 <td align="right">200</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/tegal1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tegal1337/CiLocks"><b>tegal1337/CiLocks</b></a><br><sub>Crack Interface lockscreen, Metasploit and More Android/IOS Hacking</sub></td>
-<td align="right"><b>3,508</b></td>
-<td align="right">649</td>
+<td align="right"><b>3,516</b></td>
+<td align="right">647</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/theodorusclarence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorusclarence/ts-nextjs-tailwind-starter"><b>theodorusclarence/ts-nextjs-tailwind-starter</b></a><br><sub>🔋 Next.js + Tailwind CSS + TypeScript starter and boilerplate packed with useful development features</sub></td>
-<td align="right"><b>3,400</b></td>
+<td align="right"><b>3,398</b></td>
 <td align="right">606</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/awesome-oneliner-bugbounty"><b>dwisiswant0/awesome-oneliner-bugbounty</b></a><br><sub>A collection of awesome one-liner scripts especially for bug bounty tips.</sub></td>
-<td align="right"><b>3,228</b></td>
+<td align="right"><b>3,230</b></td>
 <td align="right">625</td>
 <td>—</td>
 </tr>

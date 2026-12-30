@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/yairm210"><img src="https://avatars.githubusercontent.com/u/8366208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yairm210"><b>Yair Morgenstern</b></a><br><sub>&#64;yairm210</sub></td>
-<td align="right"><b>2,457</b></td>
+<td align="right"><b>2,458</b></td>
 <td align="right">41</td>
 <td><sub>Kerem Re&#39;im, Israel</sub></td>
 </tr>
@@ -793,7 +793,7 @@
 | 159 | [Shai Almog](https://github.com/shai-almog) <sub>&#64;shai-almog</sub> | **151** | 84 | <sub>Tel Aviv</sub> |
 | 160 | [Avi Avni](https://github.com/AviAvni) <sub>&#64;AviAvni</sub> | **151** | 27 | <sub>Israel</sub> |
 | 161 | [Tal](https://github.com/mrT23) <sub>&#64;mrT23</sub> | **150** | 37 | <sub>Tel Aviv</sub> |
-| 162 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **150** | 23 | <sub>Haifa, Israel</sub> |
+| 162 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **149** | 23 | <sub>Haifa, Israel</sub> |
 | 163 | [Nir Gazit](https://github.com/nirga) <sub>&#64;nirga</sub> | **148** | 46 | <sub>Israel</sub> |
 | 164 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **147** | 3 | <sub>Israel</sub> |
 | 165 | [Jossef Kadouri](https://github.com/jossef) <sub>&#64;jossef</sub> | **146** | 67 | <sub>Tel Aviv, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

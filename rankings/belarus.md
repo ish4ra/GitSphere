@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/asaskevich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asaskevich/govalidator"><b>asaskevich/govalidator</b></a><br><sub>&#91;Go&#93; Package of validators and sanitizers for strings, numerics, slices and structs</sub></td>
-<td align="right"><b>6,192</b></td>
+<td align="right"><b>6,191</b></td>
 <td align="right">575</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dillidon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dillidon/alerts-and-pickers"><b>dillidon/alerts-and-pickers</b></a><br><sub>Advanced usage of UIAlertController and pickers based on it: Telegram, Contacts, Location, PhotoLibrary, Country, Phone…</sub></td>
-<td align="right"><b>5,755</b></td>
+<td align="right"><b>5,756</b></td>
 <td align="right">696</td>
 <td>Swift</td>
 </tr>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,265</b></td>
-<td align="right">924</td>
+<td align="right"><b>3,266</b></td>
+<td align="right">923</td>
 <td>Shell</td>
 </tr>
 <tr>

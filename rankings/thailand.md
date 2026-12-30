@@ -32,49 +32,49 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/shadcn-admin"><b>satnaing/shadcn-admin</b></a><br><sub>Admin Dashboard UI built with Shadcn and Vite.</sub></td>
-<td align="right"><b>17,465</b></td>
-<td align="right">2,590</td>
+<td align="right"><b>17,488</b></td>
+<td align="right">2,593</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/StockSharp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StockSharp/StockSharp"><b>StockSharp/StockSharp</b></a><br><sub>Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, cryp…</sub></td>
-<td align="right"><b>11,316</b></td>
-<td align="right">2,346</td>
+<td align="right"><b>11,330</b></td>
+<td align="right">2,347</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/danyuchn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danyuchn/asd-ste100-skill"><b>danyuchn/asd-ste100-skill</b></a><br><sub>ASD-STE100 Simplified Technical English rules, repurposed as a Claude Code skill for rewriting ambiguous agent-facing E…</sub></td>
-<td align="right"><b>7,695</b></td>
-<td align="right">448</td>
+<td align="right"><b>7,746</b></td>
+<td align="right">450</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Aethersailor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules"><b>Aethersailor/Custom&#95;OpenClash&#95;Rules</b></a><br><sub>Configuration resources for OpenClash on OpenWrt, including subscription conversion templates, YAML files, routing rule…</sub></td>
-<td align="right"><b>6,956</b></td>
-<td align="right">1,438</td>
+<td align="right"><b>6,960</b></td>
+<td align="right">1,439</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Aikoyori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos"><b>Aikoyori/ProgrammingVTuberLogos</b></a><br><sub>High-quality PNGs for logos I made for fun</sub></td>
-<td align="right"><b>6,242</b></td>
+<td align="right"><b>6,239</b></td>
 <td align="right">298</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/satnaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satnaing/astro-paper"><b>satnaing/astro-paper</b></a><br><sub>A minimal, accessible and SEO-friendly Astro blog theme.</sub></td>
-<td align="right"><b>5,267</b></td>
-<td align="right">1,149</td>
+<td align="right"><b>5,273</b></td>
+<td align="right">1,150</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/claraverse-space.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/claraverse-space/ClaraVerse"><b>claraverse-space/ClaraVerse</b></a><br><sub>Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm,…</sub></td>
-<td align="right"><b>3,906</b></td>
+<td align="right"><b>3,903</b></td>
 <td align="right">438</td>
 <td>TypeScript</td>
 </tr>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/waf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waf/CSharpRepl"><b>waf/CSharpRepl</b></a><br><sub>A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively.</sub></td>
-<td align="right"><b>3,371</b></td>
-<td align="right">124</td>
-<td>C#</td>
+<td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
+<td align="right"><b>3,382</b></td>
+<td align="right">331</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
-<td align="right"><b>3,361</b></td>
-<td align="right">327</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/waf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waf/CSharpRepl"><b>waf/CSharpRepl</b></a><br><sub>A command line C# REPL with syntax highlighting – explore the language, libraries and nuget packages interactively.</sub></td>
+<td align="right"><b>3,372</b></td>
+<td align="right">124</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -735,7 +735,7 @@
 | Python | 16 | ████████ | 26k | #4 <a href="https://github.com/danyuchn/asd-ste100-skill">danyuchn/asd-ste100-skill</a> |
 | No language detected | 13 | ██████▌ | 16k | #15 <a href="https://github.com/insthync/awesome-unity3d">insthync/awesome-unity3d</a> |
 | TypeScript | 11 | █████▌ | 50k | #1 <a href="https://github.com/elysiajs/elysia">elysiajs/elysia</a> |
-| JavaScript | 10 | █████ | 16k | #11 <a href="https://github.com/plugin87/ux-ui-agent-skills">plugin87/ux-ui-agent-skills</a> |
+| JavaScript | 10 | █████ | 16k | #10 <a href="https://github.com/plugin87/ux-ui-agent-skills">plugin87/ux-ui-agent-skills</a> |
 | C# | 6 | ███ | 17k | #3 <a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> |
 | Go | 6 | ███ | 12k | #9 <a href="https://github.com/parnurzeal/gorequest">parnurzeal/gorequest</a> |
 | Kotlin | 4 | ██ | 5.5k | #16 <a href="https://github.com/akexorcist/round-corner-progress-bar">akexorcist/round-corner-progress-bar</a> |

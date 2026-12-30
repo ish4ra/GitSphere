@@ -25,36 +25,36 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
-<td align="right"><b>8,728</b></td>
-<td align="right">569</td>
+<td align="right"><b>8,727</b></td>
+<td align="right">572</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/InukaAsith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InukaAsith/TwinDesk"><b>InukaAsith/TwinDesk</b></a><br><sub>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notificat…</sub></td>
-<td align="right"><b>7,939</b></td>
-<td align="right">684</td>
+<td align="right"><b>8,428</b></td>
+<td align="right">718</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lakinduakash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakinduakash/linux-wifi-hotspot"><b>lakinduakash/linux-wifi-hotspot</b></a><br><sub>Feature-rich wifi hotspot creator for Linux which provides both GUI and command-line interface. It is also able to crea…</sub></td>
-<td align="right"><b>4,489</b></td>
-<td align="right">405</td>
+<td align="right"><b>4,490</b></td>
+<td align="right">406</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,360</b></td>
-<td align="right">141</td>
+<td align="right"><b>4,391</b></td>
+<td align="right">142</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>3,831</b></td>
-<td align="right">367</td>
+<td align="right"><b>3,865</b></td>
+<td align="right">375</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,335</b></td>
-<td align="right">410</td>
+<td align="right"><b>3,339</b></td>
+<td align="right">413</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | Shell | 4 | █▏ | 6.5k | #3 <a href="https://github.com/lakinduakash/linux-wifi-hotspot">lakinduakash/linux-wifi-hotspot</a> |
 | CSS | 4 | █▏ | 2.0k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | C | 3 | ▉ | 12k | #1 <a href="https://github.com/neutralinojs/neutralinojs">neutralinojs/neutralinojs</a> |
-| Kotlin | 3 | ▉ | 8.5k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
+| Kotlin | 3 | ▉ | 8.6k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
 | Swift | 3 | ▉ | 2.1k | #19 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
 | PHP | 3 | ▉ | 1.2k | #50 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | Go | 2 | ▋ | 907 | #37 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-admin"><b>epicmaxco/vuestic-admin</b></a><br><sub>Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, an…</sub></td>
-<td align="right"><b>10,956</b></td>
-<td align="right">1,775</td>
+<td align="right"><b>10,955</b></td>
+<td align="right">1,774</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-ui"><b>epicmaxco/vuestic-ui</b></a><br><sub>Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessi…</sub></td>
-<td align="right"><b>3,747</b></td>
+<td align="right"><b>3,749</b></td>
 <td align="right">352</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>miniPaint - Free Online Photo &amp; Image Editor with Layers, PSD, AI</sub></td>
-<td align="right"><b>3,536</b></td>
-<td align="right">826</td>
+<td align="right"><b>3,545</b></td>
+<td align="right">830</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/alice"><b>justinas/alice</b></a><br><sub>Painless middleware chaining for Go</sub></td>
-<td align="right"><b>3,379</b></td>
+<td align="right"><b>3,378</b></td>
 <td align="right">148</td>
 <td>Go</td>
 </tr>

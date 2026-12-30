@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/sql-studio"><b>frectonz/sql-studio</b></a><br><sub>SQL Database Explorer &#91;SQLite, libSQL, PostgreSQL, MySQL/MariaDB, ClickHouse, DuckDB, Microsoft SQL Server&#93;</sub></td>
-<td align="right"><b>3,700</b></td>
+<td align="right"><b>3,702</b></td>
 <td align="right">131</td>
 <td>Rust</td>
 </tr>

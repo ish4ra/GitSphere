@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/s4kibs4mi"><img src="https://avatars.githubusercontent.com/u/5650785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s4kibs4mi"><b>Sakib Sami</b></a><br><sub>&#64;s4kibs4mi</sub></td>
-<td align="right"><b>782</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">132</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/mikroskeem"><img src="https://avatars.githubusercontent.com/u/3490861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikroskeem"><b>Mark Vainomaa</b></a><br><sub>&#64;mikroskeem</sub></td>
 <td align="right"><b>145</b></td>
-<td align="right">207</td>
+<td align="right">206</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 71 of 142 in round 1.
+- Organizations are excluded. 2,118 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

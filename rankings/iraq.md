@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/PawanOsman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PawanOsman/OpenCursor"><b>PawanOsman/OpenCursor</b></a><br><sub>Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), se…</sub></td>
-<td align="right"><b>6,057</b></td>
-<td align="right">1,037</td>
+<td align="right"><b>6,056</b></td>
+<td align="right">1,038</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/alselawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alselawi/apexo-flutter"><b>alselawi/apexo-flutter</b></a><br><sub>Dental clinic management software</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">30</td>
 <td>Dart</td>
 </tr>
@@ -737,7 +737,7 @@
 | JavaScript | 7 | ██▊ | 346 | #48 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
 | Shell | 6 | ██▍ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
 | C# | 6 | ██▍ | 965 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
-| Dart | 6 | ██▍ | 871 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
+| Dart | 6 | ██▍ | 872 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
 | No language detected | 6 | ██▍ | 564 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | PHP | 5 | ██ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | ██ | 454 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
@@ -763,8 +763,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 34 of 149 in round 2.
+- 82 multi-repository owners are queued for expansion.
+- **Location discovery:** term 35 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

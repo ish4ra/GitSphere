@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/nodesource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodesource/distributions"><b>nodesource/distributions</b></a><br><sub>NodeSource Node.js Binary Distributions</sub></td>
-<td align="right"><b>13,860</b></td>
+<td align="right"><b>13,859</b></td>
 <td align="right">3,082</td>
 <td>Shell</td>
 </tr>
@@ -33,13 +33,13 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/tomasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasr/molokai"><b>tomasr/molokai</b></a><br><sub>Molokai color scheme for Vim</sub></td>
 <td align="right"><b>3,619</b></td>
-<td align="right">1,620</td>
+<td align="right">1,619</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold"><b>aqlaboratory/openfold</b></a><br><sub>Trainable, memory-efficient, and GPU-friendly PyTorch reproduction of AlphaFold 2</sub></td>
-<td align="right"><b>3,468</b></td>
+<td align="right"><b>3,470</b></td>
 <td align="right">707</td>
 <td>Python</td>
 </tr>

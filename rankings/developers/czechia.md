@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/ondras"><img src="https://avatars.githubusercontent.com/u/192172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondras"><b>Ondřej Žára</b></a><br><sub>&#64;ondras</sub></td>
-<td align="right"><b>838</b></td>
+<td align="right"><b>839</b></td>
 <td align="right">231</td>
 <td><sub>Prague</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/sottlmarek"><img src="https://avatars.githubusercontent.com/u/40571887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sottlmarek"><b>Marek Šottl</b></a><br><sub>&#64;sottlmarek</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">12</td>
 <td><sub>Prague</sub></td>
 </tr>
@@ -868,7 +868,7 @@
 | 234 | [Charles Bel](https://github.com/charlesbel) <sub>&#64;charlesbel</sub> | **147** | 20 | <sub>Praha, Czech Republic</sub> |
 | 235 | [League of Poro](https://github.com/LeagueOfPoro) <sub>&#64;LeagueOfPoro</sub> | **147** | 17 | <sub>Czech Republic</sub> |
 | 236 | [Tomas Ruzicka](https://github.com/LeZuse) <sub>&#64;LeZuse</sub> | **146** | 157 | <sub>Prague, CZ</sub> |
-| 237 | [Josef Adamčík](https://github.com/josefadamcik) <sub>&#64;josefadamcik</sub> | **146** | 70 | <sub>Prague, Czechia</sub> |
+| 237 | [Josef Adamčík](https://github.com/josefadamcik) <sub>&#64;josefadamcik</sub> | **146** | 69 | <sub>Prague, Czechia</sub> |
 | 238 | [Honza Černý](https://github.com/chemix) <sub>&#64;chemix</sub> | **146** | 36 | <sub>Kostelec nad Orlici, Červená Vo…</sub> |
 | 239 | [Bohumír Zámečník](https://github.com/bzamecnik) <sub>&#64;bzamecnik</sub> | **145** | 107 | <sub>Czech Republic</sub> |
 | 240 | [Petr Brzek](https://github.com/petrbrzek) <sub>&#64;petrbrzek</sub> | **144** | 98 | <sub>Prague, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

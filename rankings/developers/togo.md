@@ -1232,19 +1232,19 @@
 | 582 | [YannickMaya](https://github.com/yannick-maya) <sub>&#64;yannick-maya</sub> | **1** | 19 | <sub>Lomé</sub> |
 | 583 | [Tcha-Tagba Achraf](https://github.com/achraf228) <sub>&#64;achraf228</sub> | **1** | 18 | <sub>Lomé</sub> |
 | 584 | [Codev](https://github.com/DaBalii) <sub>&#64;DaBalii</sub> | **1** | 18 | <sub>Lomé-Togo</sub> |
-| 585 | [Je0Pa004](https://github.com/Je0Pa004) <sub>&#64;Je0Pa004</sub> | **1** | 18 | <sub>Lomé-TOGO</sub> |
-| 586 | [Omar Scheph](https://github.com/Scheph-96) <sub>&#64;Scheph-96</sub> | **1** | 18 | <sub>Lomé, TOGO</sub> |
-| 587 | [Edouard Zinnoussou](https://github.com/Edouardsnipeur) <sub>&#64;Edouardsnipeur</sub> | **1** | 17 | <sub>Lomé Togo</sub> |
-| 588 | [KPOGO Cocou Fabrice](https://github.com/FabioDevelopper) <sub>&#64;FabioDevelopper</sub> | **1** | 17 | <sub>Lomé-Togo</sub> |
-| 589 | [simonpierrek](https://github.com/simonpierrek) <sub>&#64;simonpierrek</sub> | **1** | 17 | <sub>Lome, Togo</sub> |
-| 590 | [Ramdane T.](https://github.com/Zverseau) <sub>&#64;Zverseau</sub> | **1** | 17 | <sub>Lomé,TOGO</sub> |
-| 591 | [Yem Ahiatsi](https://github.com/19r3ka) <sub>&#64;19r3ka</sub> | **1** | 16 | <sub>Togo</sub> |
-| 592 | [AGBODENOU ISRAËL](https://github.com/AgbodenouIsrael) <sub>&#64;AgbodenouIsrael</sub> | **1** | 16 | <sub>Lomé/TOGO</sub> |
-| 593 | [Pachôme ATSRIKA](https://github.com/agent-o7) <sub>&#64;agent-o7</sub> | **1** | 16 | <sub>Lomé, Togo</sub> |
-| 594 | [Lanhezie](https://github.com/Akeem92) <sub>&#64;Akeem92</sub> | **1** | 16 | <sub>Lome, Togo</sub> |
-| 595 | [Marcelin](https://github.com/akpmarcelin) <sub>&#64;akpmarcelin</sub> | **1** | 16 | <sub>Togo</sub> |
-| 596 | [Assouan-Toss](https://github.com/Assouan-Toss) <sub>&#64;Assouan-Toss</sub> | **1** | 16 | <sub>Lomé; Togo</sub> |
-| 597 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **1** | 16 | <sub>TOGO</sub> |
+| 585 | [ZIACH 1945](https://github.com/djabliameizafredy-a11y) <sub>&#64;djabliameizafredy-a11y</sub> | **1** | 18 | <sub>TOGO</sub> |
+| 586 | [Je0Pa004](https://github.com/Je0Pa004) <sub>&#64;Je0Pa004</sub> | **1** | 18 | <sub>Lomé-TOGO</sub> |
+| 587 | [Omar Scheph](https://github.com/Scheph-96) <sub>&#64;Scheph-96</sub> | **1** | 18 | <sub>Lomé, TOGO</sub> |
+| 588 | [Edouard Zinnoussou](https://github.com/Edouardsnipeur) <sub>&#64;Edouardsnipeur</sub> | **1** | 17 | <sub>Lomé Togo</sub> |
+| 589 | [KPOGO Cocou Fabrice](https://github.com/FabioDevelopper) <sub>&#64;FabioDevelopper</sub> | **1** | 17 | <sub>Lomé-Togo</sub> |
+| 590 | [simonpierrek](https://github.com/simonpierrek) <sub>&#64;simonpierrek</sub> | **1** | 17 | <sub>Lome, Togo</sub> |
+| 591 | [Ramdane T.](https://github.com/Zverseau) <sub>&#64;Zverseau</sub> | **1** | 17 | <sub>Lomé,TOGO</sub> |
+| 592 | [Yem Ahiatsi](https://github.com/19r3ka) <sub>&#64;19r3ka</sub> | **1** | 16 | <sub>Togo</sub> |
+| 593 | [AGBODENOU ISRAËL](https://github.com/AgbodenouIsrael) <sub>&#64;AgbodenouIsrael</sub> | **1** | 16 | <sub>Lomé/TOGO</sub> |
+| 594 | [Pachôme ATSRIKA](https://github.com/agent-o7) <sub>&#64;agent-o7</sub> | **1** | 16 | <sub>Lomé, Togo</sub> |
+| 595 | [Lanhezie](https://github.com/Akeem92) <sub>&#64;Akeem92</sub> | **1** | 16 | <sub>Lome, Togo</sub> |
+| 596 | [Marcelin](https://github.com/akpmarcelin) <sub>&#64;akpmarcelin</sub> | **1** | 16 | <sub>Togo</sub> |
+| 597 | [Assouan-Toss](https://github.com/Assouan-Toss) <sub>&#64;Assouan-Toss</sub> | **1** | 16 | <sub>Lomé; Togo</sub> |
 | 598 | [honore AGALA](https://github.com/fromSoundToDev) <sub>&#64;fromSoundToDev</sub> | **1** | 16 | <sub>TOGO</sub> |
 | 599 | [H-Dela](https://github.com/H-Dela) <sub>&#64;H-Dela</sub> | **1** | 16 | <sub>togo</sub> |
 | 600 | [Paulin Tepe](https://github.com/TKPinaul) <sub>&#64;TKPinaul</sub> | **1** | 16 | <sub>Togo/Agodeke</sub> |

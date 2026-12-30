@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">242</td>
+<td align="right">243</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -1099,8 +1099,8 @@
 | 457 | [Hanish Ramdin](https://github.com/hramdin28) <sub>&#64;hramdin28</sub> | **2** | 29 | <sub>Mauritius</sub> |
 | 458 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **2** | 27 | <sub>Mauritius</sub> |
 | 459 | [Ashfaaq Dulloo](https://github.com/Ashfaaq-cmd) <sub>&#64;Ashfaaq-cmd</sub> | **2** | 26 | <sub>Mauritius</sub> |
-| 460 | [Uteehacks](https://github.com/Utee) <sub>&#64;Utee</sub> | **2** | 26 | <sub>mauritius</sub> |
-| 461 | [David Kinnes](https://github.com/davidkinnes) <sub>&#64;davidkinnes</sub> | **2** | 25 | <sub>Mauritius</sub> |
+| 460 | [David Kinnes](https://github.com/davidkinnes) <sub>&#64;davidkinnes</sub> | **2** | 26 | <sub>Mauritius</sub> |
+| 461 | [Uteehacks](https://github.com/Utee) <sub>&#64;Utee</sub> | **2** | 26 | <sub>mauritius</sub> |
 | 462 | [Taurah Sai Prithvisingh](https://github.com/TaurahSP) <sub>&#64;TaurahSP</sub> | **2** | 24 | <sub>Mauritius</sub> |
 | 463 | [Yvette Tuyambaze](https://github.com/Yvettetuyambaze) <sub>&#64;Yvettetuyambaze</sub> | **2** | 24 | <sub>Mauritius</sub> |
 | 464 | [Manish Chumun](https://github.com/manishchumun) <sub>&#64;manishchumun</sub> | **2** | 21 | <sub>Mauritius</sub> |

@@ -32,56 +32,56 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/wuzz"><b>asciimoo/wuzz</b></a><br><sub>Interactive cli tool for HTTP inspection</sub></td>
-<td align="right"><b>10,770</b></td>
+<td align="right"><b>10,771</b></td>
 <td align="right">410</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/pqoqubbw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pqoqubbw/icons"><b>pqoqubbw/icons</b></a><br><sub>beautifully crafted animated icons</sub></td>
-<td align="right"><b>8,453</b></td>
-<td align="right">301</td>
+<td align="right"><b>8,465</b></td>
+<td align="right">302</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/milanvarady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanvarady/Applite"><b>milanvarady/Applite</b></a><br><sub>A native macOS app store for software that isn&#39;t on the App Store, backed by Homebrew Cask</sub></td>
-<td align="right"><b>7,210</b></td>
-<td align="right">190</td>
+<td align="right"><b>7,217</b></td>
+<td align="right">191</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/nogon"><b>asciimoo/nogon</b></a><br><sub>Your own search engine</sub></td>
-<td align="right"><b>6,473</b></td>
-<td align="right">298</td>
+<td align="right"><b>6,484</b></td>
+<td align="right">300</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AppPear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AppPear/ChartView"><b>AppPear/ChartView</b></a><br><sub>ChartView made in SwiftUI</sub></td>
-<td align="right"><b>5,649</b></td>
-<td align="right">631</td>
+<td align="right"><b>5,647</b></td>
+<td align="right">630</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/Messenger"><b>relatedcode/Messenger</b></a><br><sub>Messenger</sub></td>
-<td align="right"><b>4,762</b></td>
+<td align="right"><b>4,761</b></td>
 <td align="right">1,095</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,820</b></td>
-<td align="right">798</td>
+<td align="right"><b>3,826</b></td>
+<td align="right">797</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
-<td align="right"><b>3,589</b></td>
+<td align="right"><b>3,593</b></td>
 <td align="right">252</td>
 <td>Python</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/drawille"><b>asciimoo/drawille</b></a><br><sub>Pixel graphics in terminal with unicode braille characters</sub></td>
-<td align="right"><b>3,260</b></td>
+<td align="right"><b>3,261</b></td>
 <td align="right">135</td>
 <td>Python</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/vizzuhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vizzuhq/vizzu-lib"><b>vizzuhq/vizzu-lib</b></a><br><sub>Library for animated data visualizations and data stories.</sub></td>
-<td align="right"><b>2,057</b></td>
+<td align="right"><b>2,055</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
-<td align="right"><b>1,762</b></td>
-<td align="right">213</td>
+<td align="right"><b>1,763</b></td>
+<td align="right">216</td>
 <td>—</td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,166</b></td>
+<td align="right"><b>1,173</b></td>
 <td align="right">103</td>
 <td>GDScript</td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/fsbolero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fsbolero/Bolero"><b>fsbolero/Bolero</b></a><br><sub>Bolero brings Blazor to F# developers with an easy to use Model-View-Update architecture, HTML combinators, hot reloade…</sub></td>
-<td align="right"><b>1,137</b></td>
+<td align="right"><b>1,138</b></td>
 <td align="right">58</td>
 <td>F#</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 609 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

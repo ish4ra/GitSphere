@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;394k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;395k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CZ.json">JSON</a>
 
 </div>
 
@@ -32,50 +32,50 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/JosefNemec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosefNemec/Playnite"><b>JosefNemec/Playnite</b></a><br><sub>Video game library manager with support for wide range of 3rd party libraries and game emulation support, providing one…</sub></td>
-<td align="right"><b>14,841</b></td>
-<td align="right">734</td>
+<td align="right"><b>14,865</b></td>
+<td align="right">733</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpstan"><b>phpstan/phpstan</b></a><br><sub>PHP Static Analysis Tool - discover bugs in your code without running it!</sub></td>
-<td align="right"><b>14,186</b></td>
-<td align="right">974</td>
+<td align="right"><b>14,191</b></td>
+<td align="right">976</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/TheR1D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheR1D/shell_gpt"><b>TheR1D/shell&#95;gpt</b></a><br><sub>A command-line productivity tool powered by AI large language models like GPT-5, will help you accomplish your tasks fa…</sub></td>
 <td align="right"><b>12,351</b></td>
-<td align="right">976</td>
+<td align="right">980</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/jnv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnv/lists"><b>jnv/lists</b></a><br><sub>The definitive list of lists (of lists) curated on GitHub and elsewhere</sub></td>
-<td align="right"><b>11,739</b></td>
-<td align="right">822</td>
+<td align="right"><b>11,745</b></td>
+<td align="right">825</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/prusa3d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prusa3d/PrusaSlicer"><b>prusa3d/PrusaSlicer</b></a><br><sub>G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.)</sub></td>
-<td align="right"><b>9,608</b></td>
-<td align="right">2,436</td>
+<td align="right"><b>9,618</b></td>
+<td align="right">2,443</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/jpochyla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpochyla/psst"><b>jpochyla/psst</b></a><br><sub>Fast and multi-platform Spotify client with native GUI</sub></td>
 <td align="right"><b>9,529</b></td>
-<td align="right">287</td>
+<td align="right">288</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/retdec"><b>avast/retdec</b></a><br><sub>RetDec is a retargetable machine-code decompiler based on LLVM.</sub></td>
-<td align="right"><b>8,688</b></td>
-<td align="right">1,003</td>
+<td align="right"><b>8,691</b></td>
+<td align="right">1,002</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vrana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vrana/adminer"><b>vrana/adminer</b></a><br><sub>Database management in a single PHP file</sub></td>
-<td align="right"><b>8,004</b></td>
+<td align="right"><b>8,011</b></td>
 <td align="right">1,185</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/panva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panva/jose"><b>panva/jose</b></a><br><sub>JWA, JWS, JWE, JWT, JWK, JWKS for Node.js, Browser, Cloudflare Workers, Deno, Bun, and other Web-interoperable runtimes</sub></td>
-<td align="right"><b>7,950</b></td>
+<td align="right"><b>7,952</b></td>
 <td align="right">391</td>
 <td>TypeScript</td>
 </tr>
@@ -109,51 +109,51 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dbgate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbgate/dbgate"><b>dbgate/dbgate</b></a><br><sub>Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as we…</sub></td>
-<td align="right"><b>7,428</b></td>
-<td align="right">518</td>
+<td align="right"><b>7,431</b></td>
+<td align="right">522</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/sottlmarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sottlmarek/DevSecOps"><b>sottlmarek/DevSecOps</b></a><br><sub>Ultimate DevSecOps library</sub></td>
-<td align="right"><b>6,998</b></td>
-<td align="right">1,264</td>
+<td align="right"><b>7,001</b></td>
+<td align="right">1,273</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/vavkamil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vavkamil/awesome-bugbounty-tools"><b>vavkamil/awesome-bugbounty-tools</b></a><br><sub>A curated list of various bug bounty tools</sub></td>
-<td align="right"><b>6,556</b></td>
-<td align="right">1,060</td>
+<td align="right"><b>6,558</b></td>
+<td align="right">1,061</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dundee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dundee/gdu"><b>dundee/gdu</b></a><br><sub>Fast disk usage analyzer with console and web interface written in Go</sub></td>
-<td align="right"><b>6,305</b></td>
-<td align="right">291</td>
+<td align="right"><b>6,312</b></td>
+<td align="right">299</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/WeblateOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeblateOrg/weblate"><b>WeblateOrg/weblate</b></a><br><sub>Web based localization tool with tight version control integration.</sub></td>
-<td align="right"><b>6,224</b></td>
-<td align="right">1,418</td>
+<td align="right"><b>6,230</b></td>
+<td align="right">1,423</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/jindrapetrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jindrapetrik/jpexs-decompiler"><b>jindrapetrik/jpexs-decompiler</b></a><br><sub>JPEXS Free Flash Decompiler (FFDec) is open-source Flash SWF decompiler and editor. Extract and edit ActionScript, imag…</sub></td>
+<td align="right"><b>6,142</b></td>
+<td align="right">815</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/JakubOnderka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JakubOnderka/PHP-Console-Highlighter"><b>JakubOnderka/PHP-Console-Highlighter</b></a><br><sub>Highlight PHP code in terminal</sub></td>
 <td align="right"><b>6,142</b></td>
 <td align="right">17</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/jindrapetrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jindrapetrik/jpexs-decompiler"><b>jindrapetrik/jpexs-decompiler</b></a><br><sub>JPEXS Free Flash Decompiler (FFDec) is open-source Flash SWF decompiler and editor. Extract and edit ActionScript, imag…</sub></td>
-<td align="right"><b>6,137</b></td>
-<td align="right">814</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -165,28 +165,28 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/fikovnik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fikovnik/ShiftIt"><b>fikovnik/ShiftIt</b></a><br><sub>Managing windows size and position in OSX</sub></td>
-<td align="right"><b>5,533</b></td>
+<td align="right"><b>5,532</b></td>
 <td align="right">361</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/clientIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/clientIO/joint"><b>clientIO/joint</b></a><br><sub>A proven SVG-based JavaScript diagramming library powering exceptional UIs</sub></td>
-<td align="right"><b>5,410</b></td>
-<td align="right">891</td>
+<td align="right"><b>5,411</b></td>
+<td align="right">892</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/mosra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mosra/magnum"><b>mosra/magnum</b></a><br><sub>Lightweight and modular C++11 graphics middleware for games and data visualization</sub></td>
-<td align="right"><b>5,245</b></td>
-<td align="right">464</td>
+<td align="right"><b>5,248</b></td>
+<td align="right">465</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jankotek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jankotek/mapdb"><b>jankotek/mapdb</b></a><br><sub>MapDB provides concurrent Maps, Sets and Queues backed by disk storage or off-heap-memory. It is a fast and easy to use…</sub></td>
-<td align="right"><b>5,052</b></td>
+<td align="right"><b>5,053</b></td>
 <td align="right">876</td>
 <td>Java</td>
 </tr>
@@ -194,13 +194,13 @@
 <td align="right">25</td>
 <td><img src="https://github.com/Chlumsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chlumsky/msdfgen"><b>Chlumsky/msdfgen</b></a><br><sub>Multi-channel signed distance field generator</sub></td>
 <td align="right"><b>4,989</b></td>
-<td align="right">524</td>
+<td align="right">526</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Disassembler0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Disassembler0/Win10-Initial-Setup-Script"><b>Disassembler0/Win10-Initial-Setup-Script</b></a> <sub>archived</sub><br><sub>PowerShell script for automation of routine tasks done after fresh installations of Windows 10 / Server 2016 / Server 2…</sub></td>
-<td align="right"><b>4,615</b></td>
+<td align="right"><b>4,614</b></td>
 <td align="right">1,004</td>
 <td>PowerShell</td>
 </tr>
@@ -215,14 +215,14 @@
 <td align="right">28</td>
 <td><img src="https://github.com/vslavik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vslavik/diff-pdf"><b>vslavik/diff-pdf</b></a><br><sub>A simple tool for visually comparing two PDF files</sub></td>
 <td align="right"><b>4,384</b></td>
-<td align="right">268</td>
+<td align="right">267</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/tolgee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tolgee/tolgee-platform"><b>tolgee/tolgee-platform</b></a><br><sub>Developer &amp; translator friendly web-based localization platform</sub></td>
-<td align="right"><b>4,177</b></td>
-<td align="right">388</td>
+<td align="right"><b>4,181</b></td>
+<td align="right">389</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/schemathesis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schemathesis/schemathesis"><b>schemathesis/schemathesis</b></a><br><sub>Catch API bugs before your users do</sub></td>
-<td align="right"><b>3,939</b></td>
-<td align="right">253</td>
+<td align="right"><b>3,954</b></td>
+<td align="right">255</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/xotahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xotahal/react-native-material-ui"><b>xotahal/react-native-material-ui</b></a><br><sub>Highly customizable material design components for React Native</sub></td>
-<td align="right"><b>3,772</b></td>
+<td align="right"><b>3,773</b></td>
 <td align="right">595</td>
 <td>JavaScript</td>
 </tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/skoruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skoruba/IdentityServer4.Admin"><b>skoruba/IdentityServer4.Admin</b></a> <sub>archived</sub><br><sub>The administration for the IdentityServer4 and Asp.Net Core Identity</sub></td>
-<td align="right"><b>3,567</b></td>
-<td align="right">1,137</td>
+<td align="right"><b>3,566</b></td>
+<td align="right">1,135</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/swarmpit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swarmpit/swarmpit"><b>swarmpit/swarmpit</b></a><br><sub>Lightweight AI-friendly Docker Swarm management</sub></td>
-<td align="right"><b>3,513</b></td>
+<td align="right"><b>3,515</b></td>
 <td align="right">313</td>
 <td>Clojure</td>
 </tr>
@@ -285,20 +285,20 @@
 <td align="right">38</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/my-mind"><b>ondras/my-mind</b></a><br><sub>Online Mindmapping Software</sub></td>
 <td align="right"><b>3,374</b></td>
-<td align="right">650</td>
+<td align="right">652</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/avast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avast/android-butterknife-zelezny"><b>avast/android-butterknife-zelezny</b></a> <sub>archived</sub><br><sub>Android Studio plug-in for generating ButterKnife injections from selected layout XML.</sub></td>
-<td align="right"><b>3,343</b></td>
+<td align="right"><b>3,344</b></td>
 <td align="right">403</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/pasky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pasky/chrome-cdp-skill"><b>pasky/chrome-cdp-skill</b></a><br><sub>Give your AI agent access to your live Chrome session — works out of the box, connects to tabs you already have open</sub></td>
-<td align="right"><b>3,293</b></td>
+<td align="right"><b>3,291</b></td>
 <td align="right">204</td>
 <td>JavaScript</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/adelsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adelsz/pgtyped"><b>adelsz/pgtyped</b></a><br><sub>pgTyped - Typesafe SQL in TypeScript</sub></td>
 <td align="right"><b>3,284</b></td>
-<td align="right">127</td>
+<td align="right">128</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | TypeScript | 11 | ██████▊ | 34k | #11 <a href="https://github.com/panva/jose">panva/jose</a> |
 | Python | 9 | █████▌ | 55k | #1 <a href="https://github.com/agent0ai/agent-zero">agent0ai/agent-zero</a> |
 | PHP | 8 | ████▉ | 41k | #3 <a href="https://github.com/phpstan/phpstan">phpstan/phpstan</a> |
-| Java | 7 | ████▎ | 23k | #19 <a href="https://github.com/jindrapetrik/jpexs-decompiler">jindrapetrik/jpexs-decompiler</a> |
+| Java | 7 | ████▎ | 23k | #18 <a href="https://github.com/jindrapetrik/jpexs-decompiler">jindrapetrik/jpexs-decompiler</a> |
 | No language detected | 6 | ███▊ | 37k | #5 <a href="https://github.com/jnv/lists">jnv/lists</a> |
 | C# | 5 | ███▏ | 25k | #2 <a href="https://github.com/JosefNemec/Playnite">JosefNemec/Playnite</a> |
 | C | 5 | ███▏ | 12k | #27 <a href="https://github.com/dvorka/hstr">dvorka/hstr</a> |

@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><a href="https://github.com/DushiRox"><img src="https://avatars.githubusercontent.com/u/16126066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DushiRox"><b>Roxana Rodriguez</b></a><br><sub>&#64;DushiRox</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">6</td>
+<td align="right">2</td>
 <td><sub>Oranjestad, Aruba</sub></td>
 </tr>
 <tr>

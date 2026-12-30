@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/sallar"><img src="https://avatars.githubusercontent.com/u/768052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sallar"><b>Sallar</b></a><br><sub>&#64;sallar</sub></td>
-<td align="right"><b>1,383</b></td>
+<td align="right"><b>1,382</b></td>
 <td align="right">124</td>
 <td><sub>Espoo, Finland</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/tulir"><img src="https://avatars.githubusercontent.com/u/4224639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tulir"><b>Tulir Asokan</b></a><br><sub>&#64;tulir</sub></td>
-<td align="right"><b>1,241</b></td>
+<td align="right"><b>1,242</b></td>
 <td align="right">115</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -880,7 +880,7 @@
 | 246 | [Valtteri Koskivuori](https://github.com/vkoskiv) <sub>&#64;vkoskiv</sub> | **154** | 62 | <sub>Helsinki, Finland</sub> |
 | 247 | [Mike Tatsky](https://github.com/MikeTatsky) <sub>&#64;MikeTatsky</sub> | **154** | 40 | <sub>Helsinki Area, Finland</sub> |
 | 248 | [Andrei Rumak](https://github.com/andrumak) <sub>&#64;andrumak</sub> | **154** | 9 | <sub>Finland, Espoo</sub> |
-| 249 | [ShellTear](https://github.com/SheIITear) <sub>&#64;SheIITear</sub> | **150** | 24 | <sub>Finland</sub> |
+| 249 | [ShellTear](https://github.com/SheIITear) <sub>&#64;SheIITear</sub> | **150** | 25 | <sub>Finland</sub> |
 | 250 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **149** | 73 | <sub>Espoo, Finland</sub> |
 
 </details>
@@ -893,9 +893,9 @@
 | 251 | [Jaakko Lukkari](https://github.com/orktes) <sub>&#64;orktes</sub> | **149** | 61 | <sub>Helsinki, Finland</sub> |
 | 252 | [Gloria Dal Santo](https://github.com/gdalsanto) <sub>&#64;gdalsanto</sub> | **149** | 38 | <sub>Espoo</sub> |
 | 253 | [fogfish](https://github.com/fogfish) <sub>&#64;fogfish</sub> | **148** | 201 | <sub>Finland</sub> |
-| 254 | [Jorge Esteban Quilcate Otoya](https://github.com/jeqo) <sub>&#64;jeqo</sub> | **148** | 144 | <sub>Helsinki, Finland</sub> |
+| 254 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **148** | 192 | <sub>Finland</sub> |
 | 255 | [Matsu](https://github.com/Matsuuu) <sub>&#64;Matsuuu</sub> | **147** | 156 | <sub>Finland</sub> |
-| 256 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **146** | 192 | <sub>Finland</sub> |
+| 256 | [Jorge Esteban Quilcate Otoya](https://github.com/jeqo) <sub>&#64;jeqo</sub> | **147** | 144 | <sub>Helsinki, Finland</sub> |
 | 257 | [Sam Spilsbury](https://github.com/smspillaz) <sub>&#64;smspillaz</sub> | **145** | 206 | <sub>Helsinki, FI</sub> |
 | 258 | [Kalle Sommer Nielsen](https://github.com/KalleZ) <sub>&#64;KalleZ</sub> | **145** | 15 | <sub>Helsinki, Finland</sub> |
 | 259 | [Jarmo Isotalo](https://github.com/jamo) <sub>&#64;jamo</sub> | **144** | 154 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

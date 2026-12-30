@@ -938,7 +938,7 @@
 | 102 | [Nix](https://github.com/Nixh891) <sub>&#64;Nixh891</sub> | **37** | 17 | 10 | 0 | 0 |
 | 103 | [Daniel Gordon](https://github.com/YurBoiDanny) <sub>&#64;YurBoiDanny</sub> | **36** | 34 | 0 | 0 | 0 |
 | 104 | [Mitra Kalloo](https://github.com/mitrakalloo) <sub>&#64;mitrakalloo</sub> | **36** | 32 | 1 | 0 | 0 |
-| 105 | [Emille Henry](https://github.com/Emille1723) <sub>&#64;Emille1723</sub> | **34** | 26 | 2 | 0 | 0 |
+| 105 | [Emille Henry](https://github.com/Emille1723) <sub>&#64;Emille1723</sub> | **35** | 26 | 2 | 0 | 0 |
 | 106 | [Chayel Sandy](https://github.com/chvy-aust) <sub>&#64;chvy-aust</sub> | **33** | 27 | 5 | 0 | 0 |
 | 107 | [Aidan Baldeosingh](https://github.com/AidanBaldeo) <sub>&#64;AidanBaldeo</sub> | **32** | 19 | 0 | 0 | 0 |
 | 108 | [anushka-dwarika](https://github.com/anushkad-code) <sub>&#64;anushkad-code</sub> | **30** | 28 | 0 | 0 | 0 |

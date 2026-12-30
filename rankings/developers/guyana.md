@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 287</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟢 113</sub></a> |
+| <a href="../guyana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 287</sub> | <a href="../contributors/guyana.md">🔥<br><sub>Contributors</sub><br><sub>🟢 114</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>287</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>287</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GY.json">JSON</a>
 
 </div>
 
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/kingniles08"><img src="https://avatars.githubusercontent.com/u/57478484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingniles08"><b>Mark Niles</b></a><br><sub>&#64;kingniles08</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td><sub>Georgetown, Guyana</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/Mystogan26"><img src="https://avatars.githubusercontent.com/u/59314393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mystogan26"><b>Samuel Ramjattan</b></a><br><sub>&#64;Mystogan26</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/natechinapen"><img src="https://avatars.githubusercontent.com/u/225903728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natechinapen"><b>Nathan Chinapen</b></a><br><sub>&#64;natechinapen</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/PrinceKarter"><img src="https://avatars.githubusercontent.com/u/13324546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceKarter"><b>Jay Carter</b></a><br><sub>&#64;PrinceKarter</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/AkAttack"><img src="https://avatars.githubusercontent.com/u/13244248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkAttack"><b>AkAttack</b></a><br><sub>&#64;AkAttack</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Guyana, Georgetown</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/kingniles08"><img src="https://avatars.githubusercontent.com/u/57478484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingniles08"><b>Mark Niles</b></a><br><sub>&#64;kingniles08</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>Georgetown, Guyana</sub></td>
 </tr>
 </tbody>
 </table>

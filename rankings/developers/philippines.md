@@ -819,17 +819,17 @@
 | 185 | [Ma. Nikka Herrera](https://github.com/nikxherrera) <sub>&#64;nikxherrera</sub> | **156** | 20 | <sub>Philippines</sub> |
 | 186 | [Felix Macaspac](https://github.com/felixmacaspac) <sub>&#64;felixmacaspac</sub> | **154** | 36 | <sub>Philippines</sub> |
 | 187 | [John Carlo](https://github.com/johncarlo177) <sub>&#64;johncarlo177</sub> | **154** | 25 | <sub>Imus, Philippine</sub> |
-| 188 | [Sofhia Asilo](https://github.com/asilo-sofhia) <sub>&#64;asilo-sofhia</sub> | **154** | 4 | <sub>Philippines</sub> |
-| 189 | [Zech Bron](https://github.com/ZechBron) <sub>&#64;ZechBron</sub> | **152** | 26 | <sub>Philippines</sub> |
-| 190 | [David Yu](https://github.com/dyu) <sub>&#64;dyu</sub> | **151** | 420 | <sub>Cebu, Philippines</sub> |
-| 191 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **151** | 39 | <sub>Philippines</sub> |
-| 192 | [Joenell Canlas Alonzo](https://github.com/alonzojoe) <sub>&#64;alonzojoe</sub> | **150** | 120 | <sub>Pampanga, Philippines 2020</sub> |
-| 193 | [R4TKN](https://github.com/deauthkit) <sub>&#64;deauthkit</sub> | **150** | 36 | <sub>Philippines</sub> |
-| 194 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **149** | 102 | <sub>Philippines</sub> |
-| 195 | [Gene Diaz](https://github.com/genediazjr) <sub>&#64;genediazjr</sub> | **148** | 24 | <sub>Philippines</sub> |
-| 196 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **147** | 102 | <sub>Philippines</sub> |
-| 197 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **147** | 43 | <sub>Philippines</sub> |
-| 198 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 29 | <sub>Aklan, Philippines</sub> |
+| 188 | [Zech Bron](https://github.com/ZechBron) <sub>&#64;ZechBron</sub> | **152** | 26 | <sub>Philippines</sub> |
+| 189 | [David Yu](https://github.com/dyu) <sub>&#64;dyu</sub> | **151** | 420 | <sub>Cebu, Philippines</sub> |
+| 190 | [Joenell Canlas Alonzo](https://github.com/alonzojoe) <sub>&#64;alonzojoe</sub> | **150** | 120 | <sub>Pampanga, Philippines 2020</sub> |
+| 191 | [R4TKN](https://github.com/deauthkit) <sub>&#64;deauthkit</sub> | **150** | 36 | <sub>Philippines</sub> |
+| 192 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **149** | 102 | <sub>Philippines</sub> |
+| 193 | [Gene Diaz](https://github.com/genediazjr) <sub>&#64;genediazjr</sub> | **148** | 24 | <sub>Philippines</sub> |
+| 194 | [Sofhia Asilo](https://github.com/asilo-sofhia) <sub>&#64;asilo-sofhia</sub> | **148** | 4 | <sub>Philippines</sub> |
+| 195 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **147** | 102 | <sub>Philippines</sub> |
+| 196 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **147** | 43 | <sub>Philippines</sub> |
+| 197 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 29 | <sub>Philippines</sub> |
+| 198 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **146** | 39 | <sub>Philippines</sub> |
 | 199 | [Wilfred V. Pine](https://github.com/wilfredpine) <sub>&#64;wilfredpine</sub> | **146** | 33 | <sub>Calapan City, Oriental Mindoro,…</sub> |
 | 200 | [Kristian Quirapas](https://github.com/kquirapas) <sub>&#64;kquirapas</sub> | **145** | 210 | <sub>Philippines</sub> |
 | 201 | [Jaggy](https://github.com/jaggy) <sub>&#64;jaggy</sub> | **145** | 63 | <sub>Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

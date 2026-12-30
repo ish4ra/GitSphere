@@ -626,31 +626,31 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">32</td>
-<td><sub>Perú</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/jesus-canales"><img src="https://avatars.githubusercontent.com/u/177686251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesus-canales"><b>Jesús Canales</b></a><br><sub>&#64;jesus-canales</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">9</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/kranfix"><img src="https://avatars.githubusercontent.com/u/1251381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kranfix"><b>Frank Moreno</b></a><br><sub>&#64;kranfix</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">168</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/mario21ic"><img src="https://avatars.githubusercontent.com/u/737948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mario21ic"><b>Mario IC</b></a><br><sub>&#64;mario21ic</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">859</td>
 <td><sub>Lima - Peru</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">32</td>
+<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -791,8 +791,8 @@
 | 157 | [Julio Isaac Montenegro Gambini](https://github.com/Hydroenvironment) <sub>&#64;Hydroenvironment</sub> | **94** | 21 | <sub>Peru</sub> |
 | 158 | [Italo Lon kan](https://github.com/storres20) <sub>&#64;storres20</sub> | **93** | 109 | <sub>PERU</sub> |
 | 159 | [Lalo Gonzalez](https://github.com/lalogf) <sub>&#64;lalogf</sub> | **93** | 80 | <sub>Lima, Peru</sub> |
-| 160 | [Jaime Burgos](https://github.com/SkyZeroZx) <sub>&#64;SkyZeroZx</sub> | **88** | 0 | <sub>Lima</sub> |
-| 161 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **87** | 357 | <sub>Lima, Peru</sub> |
+| 160 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **88** | 357 | <sub>Lima, Peru</sub> |
+| 161 | [Jaime Burgos](https://github.com/SkyZeroZx) <sub>&#64;SkyZeroZx</sub> | **88** | 0 | <sub>Lima</sub> |
 | 162 | [marvinjoel](https://github.com/marvinjoel) <sub>&#64;marvinjoel</sub> | **87** | 49 | <sub>Peru</sub> |
 | 163 | [Jeyderht](https://github.com/Jeyderht) <sub>&#64;Jeyderht</sub> | **87** | 7 | <sub>Peru</sub> |
 | 164 | [Erick Díaz](https://github.com/erickdc7) <sub>&#64;erickdc7</sub> | **87** | 0 | <sub>Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,273 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,271 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 9 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

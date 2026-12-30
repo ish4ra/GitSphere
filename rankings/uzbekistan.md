@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/keylase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keylase/nvidia-patch"><b>keylase/nvidia-patch</b></a><br><sub>This patch removes restriction on maximum number of simultaneous NVENC video encoding sessions imposed by Nvidia to con…</sub></td>
-<td align="right"><b>4,944</b></td>
+<td align="right"><b>4,943</b></td>
 <td align="right">397</td>
 <td>Python</td>
 </tr>

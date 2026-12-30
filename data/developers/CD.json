@@ -5,7 +5,7 @@
 "country": {"code":"CD","name":"DR Congo","slug":"dr-congo"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1736,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1734,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":112,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC4utpQ","login":"Mardo-k12","name":"Mardo","url":"https://github.com/Mardo-k12","avatarUrl":"https://avatars.githubusercontent.com/u/193703333?s=80&v=4","followers":692,"publicRepos":10,"location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"U_kgDOEQXD-A","login":"geniruphin-junior","name":"Ruphin Developer","url":"https://github.com/geniruphin-junior","avatarUrl":"https://avatars.githubusercontent.com/u/285590520?s=80&v=4","followers":508,"publicRepos":22,"location":"DRC,goma","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -17,7 +17,7 @@
   {"rank":8,"id":"MDQ6VXNlcjM2MTQyMTQ3","login":"Kgermando","name":"Kgermain","url":"https://github.com/Kgermando","avatarUrl":"https://avatars.githubusercontent.com/u/36142147?s=80&v=4","followers":193,"publicRepos":99,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":9,"id":"U_kgDOBm3kVA","login":"SKB-TECH","name":"SKB-TECH","url":"https://github.com/SKB-TECH","avatarUrl":"https://avatars.githubusercontent.com/u/107865172?s=80&v=4","followers":183,"publicRepos":92,"location":"DR CONGO","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":10,"id":"U_kgDOCPiQrA","login":"Aaron-bukasa","name":"Aaron bukasa","url":"https://github.com/Aaron-bukasa","avatarUrl":"https://avatars.githubusercontent.com/u/150507692?s=80&v=4","followers":175,"publicRepos":14,"location":"RD. Congo / Lubumbashi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":11,"id":"U_kgDOCTrC2Q","login":"Gbelsalvador","name":"BANYI BANTU GEDEON","url":"https://github.com/Gbelsalvador","avatarUrl":"https://avatars.githubusercontent.com/u/154845913?s=80&v=4","followers":151,"publicRepos":32,"location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-28"},
+  {"rank":11,"id":"U_kgDOCTrC2Q","login":"Gbelsalvador","name":"BANYI BANTU GEDEON","url":"https://github.com/Gbelsalvador","avatarUrl":"https://avatars.githubusercontent.com/u/154845913?s=80&v=4","followers":150,"publicRepos":32,"location":"kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":12,"id":"MDQ6VXNlcjQxMzE0OTA1","login":"Y5neKO","name":"Y5ねこ","url":"https://github.com/Y5neKO","avatarUrl":"https://avatars.githubusercontent.com/u/41314905?s=80&v=4","followers":136,"publicRepos":80,"location":"CD","attribution":{"confidence":"medium","evidence":"country-code"},"verifiedOn":"2026-12-29"},
   {"rank":13,"id":"MDQ6VXNlcjIwMjY0MTIy","login":"eltazy","name":"Michel B","url":"https://github.com/eltazy","avatarUrl":"https://avatars.githubusercontent.com/u/20264122?s=80&v=4","followers":132,"publicRepos":30,"location":"Kinshasa, CD","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
   {"rank":14,"id":"MDQ6VXNlcjY3NTQ2NzQ5","login":"AfricanboyKiima","name":"Africanboy Kiima","url":"https://github.com/AfricanboyKiima","avatarUrl":"https://avatars.githubusercontent.com/u/67546749?s=80&v=4","followers":132,"publicRepos":3,"location":"Kinshasa/DRC","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY5ODQ4MTU5","login":"MerdiMOKE028","name":null,"url":"https://github.com/MerdiMOKE028","avatarUrl":"https://avatars.githubusercontent.com/u/69848159?s=80&v=4","followers":1,"publicRepos":4,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOBsAFqg","login":"mwanaya243","name":"Ya Mukulu","url":"https://github.com/mwanaya243","avatarUrl":"https://avatars.githubusercontent.com/u/113247658?s=80&v=4","followers":1,"publicRepos":4,"location":"Kinshasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "e2847fc8d340e09c",
-"updatedAt": "2026-12-29T22:49:36.780Z",
+"contentHash": "635f4f378e0b5fdf",
+"updatedAt": "2026-12-30T00:10:37.430Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-29T22:49:36.780Z"
+"generatedAt": "2026-12-30T00:10:37.430Z"
 }

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;197k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CY.json">JSON</a>
 
 </div>
 
@@ -39,70 +39,70 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/cognitive-load"><b>zakirullin/cognitive-load</b></a><br><sub>🧠 Cognitive load is what matters</sub></td>
-<td align="right"><b>12,579</b></td>
+<td align="right"><b>12,583</b></td>
 <td align="right">309</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifugo"><b>centrifugal/centrifugo</b></a><br><sub>Scalable real-time messaging server in a language-agnostic way. Self-hosted alternative to Pubnub, Pusher, Ably, socket…</sub></td>
-<td align="right"><b>11,148</b></td>
-<td align="right">776</td>
+<td align="right"><b>11,155</b></td>
+<td align="right">781</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/pikvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pikvm/pikvm"><b>pikvm/pikvm</b></a><br><sub>Open and inexpensive DIY IP-KVM based on Raspberry Pi</sub></td>
-<td align="right"><b>10,677</b></td>
+<td align="right"><b>10,690</b></td>
 <td align="right">595</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gosom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gosom/google-maps-scraper"><b>gosom/google-maps-scraper</b></a><br><sub>Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and rev…</sub></td>
-<td align="right"><b>9,012</b></td>
-<td align="right">1,442</td>
+<td align="right"><b>9,055</b></td>
+<td align="right">1,451</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/semver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semver/semver"><b>semver/semver</b></a><br><sub>Semantic Versioning Specification</sub></td>
-<td align="right"><b>7,901</b></td>
+<td align="right"><b>7,903</b></td>
 <td align="right">788</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardFilters"><b>AdguardTeam/AdguardFilters</b></a><br><sub>AdGuard Content Blocking Filters</sub></td>
-<td align="right"><b>4,693</b></td>
-<td align="right">840</td>
+<td align="right"><b>4,700</b></td>
+<td align="right">839</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardBrowserExtension"><b>AdguardTeam/AdguardBrowserExtension</b></a><br><sub>AdGuard browser extension</sub></td>
-<td align="right"><b>4,632</b></td>
+<td align="right"><b>4,642</b></td>
 <td align="right">470</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/zakirullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirullin/files.md"><b>zakirullin/files.md</b></a><br><sub>🌱 Private, quiet space for thinking. Simple app for .md files.</sub></td>
-<td align="right"><b>4,215</b></td>
+<td align="right"><b>4,218</b></td>
 <td align="right">219</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/TrustTunnel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TrustTunnel/TrustTunnel"><b>TrustTunnel/TrustTunnel</b></a><br><sub>Modern, fast and obfuscated VPN protocol</sub></td>
-<td align="right"><b>3,679</b></td>
+<td align="right"><b>3,678</b></td>
 <td align="right">267</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/dnsproxy"><b>AdguardTeam/dnsproxy</b></a><br><sub>Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support</sub></td>
-<td align="right"><b>3,453</b></td>
+<td align="right"><b>3,454</b></td>
 <td align="right">355</td>
 <td>Go</td>
 </tr>
@@ -741,7 +741,7 @@
 | C++ | 6 | ███▊ | 3.1k | #39 <a href="https://github.com/stachenov/quazip">stachenov/quazip</a> |
 | C | 4 | ██▌ | 3.7k | #13 <a href="https://github.com/pikvm/ustreamer">pikvm/ustreamer</a> |
 | C# | 4 | ██▌ | 2.6k | #23 <a href="https://github.com/polterguy/magic">polterguy/magic</a> |
-| Adblock Filter List | 3 | █▉ | 6.5k | #8 <a href="https://github.com/AdguardTeam/AdguardFilters">AdguardTeam/AdguardFilters</a> |
+| Adblock Filter List | 3 | █▉ | 6.6k | #8 <a href="https://github.com/AdguardTeam/AdguardFilters">AdguardTeam/AdguardFilters</a> |
 | PHP | 3 | █▉ | 2.4k | #17 <a href="https://github.com/goaop/framework">goaop/framework</a> |
 | Objective-C | 3 | █▉ | 1.2k | #55 <a href="https://github.com/mavris/MMLanScan">mavris/MMLanScan</a> |
 | Rust | 2 | █▎ | 4.4k | #11 <a href="https://github.com/TrustTunnel/TrustTunnel">TrustTunnel/TrustTunnel</a> |
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 77 of 105 in round 1.
+- **Location discovery:** term 80 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

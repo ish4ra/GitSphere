@@ -248,24 +248,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Tumworobere"><img src="https://avatars.githubusercontent.com/u/57252352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumworobere"><b>Annah Tumworobere</b></a><br><sub>&#64;Tumworobere</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">93</td>
-<td><sub>Kampala,Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/keithndiema"><img src="https://avatars.githubusercontent.com/u/226254351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keithndiema"><b>Keith Ndiema</b></a><br><sub>&#64;keithndiema</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">6</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/microsoftjulius"><img src="https://avatars.githubusercontent.com/u/32195353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/microsoftjulius"><b>microsoft julius</b></a><br><sub>&#64;microsoftjulius</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">74</td>
 <td><sub>Kawempe kampala</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/Tumworobere"><img src="https://avatars.githubusercontent.com/u/57252352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumworobere"><b>Annah Tumworobere</b></a><br><sub>&#64;Tumworobere</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">93</td>
+<td><sub>Kampala,Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

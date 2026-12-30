@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/has2k1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/has2k1/plotnine"><b>has2k1/plotnine</b></a><br><sub>A Grammar of Graphics for Python</sub></td>
-<td align="right"><b>4,795</b></td>
-<td align="right">279</td>
+<td align="right"><b>4,797</b></td>
+<td align="right">283</td>
 <td>Python</td>
 </tr>
 <tr>

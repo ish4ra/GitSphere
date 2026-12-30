@@ -450,8 +450,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/modaw249"><img src="https://avatars.githubusercontent.com/u/270002027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/modaw249"><b>Mohamed Daw</b></a><br><sub>&#64;modaw249 · 0 followers</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">181</td>
+<td align="right"><b>188</b></td>
+<td align="right">180</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -495,8 +495,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/KodNaqi-Diagnostics"><img src="https://avatars.githubusercontent.com/u/207036435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KodNaqi-Diagnostics"><b>KodNaqi Diagnostics</b></a><br><sub>&#64;KodNaqi-Diagnostics · 2 followers</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">172</td>
+<td align="right"><b>179</b></td>
+<td align="right">173</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

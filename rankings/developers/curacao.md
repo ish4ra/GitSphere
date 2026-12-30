@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/DevataDev"><img src="https://avatars.githubusercontent.com/u/109707553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevataDev"><b>DevataDev</b></a><br><sub>&#64;DevataDev</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Curaçao</sub></td>
 </tr>
 <tr>

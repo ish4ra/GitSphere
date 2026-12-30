@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/drgullin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drgullin/icheck"><b>drgullin/icheck</b></a><br><sub>Highly customizable checkboxes and radio buttons (jQuery &amp; Zepto)</sub></td>
-<td align="right"><b>7,270</b></td>
+<td align="right"><b>7,267</b></td>
 <td align="right">1,566</td>
 <td>CSS</td>
 </tr>

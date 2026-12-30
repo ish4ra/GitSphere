@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,835</b></td>
+<td align="right"><b>21,836</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/me-no-dev"><img src="https://avatars.githubusercontent.com/u/12663778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/me-no-dev"><b>Me No Dev</b></a><br><sub>&#64;me-no-dev</sub></td>
-<td align="right"><b>3,254</b></td>
+<td align="right"><b>3,255</b></td>
 <td align="right">56</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -754,17 +754,17 @@
 | 120 | [Peter Ivanov](https://github.com/peter-mw) <sub>&#64;peter-mw</sub> | **156** | 30 | <sub>Bulgaria</sub> |
 | 121 | [Georgi Chorbadzhiyski](https://github.com/gfto) <sub>&#64;gfto</sub> | **156** | 18 | <sub>Sofia, Bulgaria</sub> |
 | 122 | [Mihail Stoykov](https://github.com/mstoykov) <sub>&#64;mstoykov</sub> | **153** | 112 | <sub>Bulgaria</sub> |
-| 123 | [Nina Nikolova](https://github.com/NinaNikolova) <sub>&#64;NinaNikolova</sub> | **153** | 59 | <sub>Bulgaria, Sofia</sub> |
-| 124 | [Kiril Kirilov](https://github.com/k1r1L) <sub>&#64;k1r1L</sub> | **153** | 14 | <sub>Sofia, Bulgaria</sub> |
-| 125 | [Jencel](https://github.com/abuseofnotation) <sub>&#64;abuseofnotation</sub> | **152** | 35 | <sub>Sofia, Bulgaria</sub> |
-| 126 | [Petar Georgiev](https://github.com/PKGeorgiev) <sub>&#64;PKGeorgiev</sub> | **151** | 50 | <sub>Sofia, Bulgaria</sub> |
-| 127 | [Ruslan Manov](https://github.com/RMANOV) <sub>&#64;RMANOV</sub> | **150** | 30 | <sub>Sofia, Bulgaria</sub> |
-| 128 | [kanastasov](https://github.com/kanastasov) <sub>&#64;kanastasov</sub> | **147** | 142 | <sub>Bulgaria</sub> |
-| 129 | [Dimitar D. Mitov](https://github.com/ddmitov) <sub>&#64;ddmitov</sub> | **147** | 39 | <sub>Sofia, Bulgaria</sub> |
-| 130 | [Peter Veentjer](https://github.com/pveentjer) <sub>&#64;pveentjer</sub> | **147** | 23 | <sub>Varna, Bulgaria</sub> |
-| 131 | [sahwar](https://github.com/sahwar) <sub>&#64;sahwar</sub> | **146** | 4,037 | <sub>Bulgaria/Mr. worldwide</sub> |
-| 132 | [mrvux](https://github.com/mrvux) <sub>&#64;mrvux</sub> | **146** | 90 | <sub>Sofia, Bulgaria</sub> |
-| 133 | [Atanas Atanasov](https://github.com/scriptex) <sub>&#64;scriptex</sub> | **146** | 89 | <sub>Varna, Bulgaria</sub> |
+| 123 | [Kiril Kirilov](https://github.com/k1r1L) <sub>&#64;k1r1L</sub> | **153** | 14 | <sub>Sofia, Bulgaria</sub> |
+| 124 | [Jencel](https://github.com/abuseofnotation) <sub>&#64;abuseofnotation</sub> | **152** | 35 | <sub>Sofia, Bulgaria</sub> |
+| 125 | [Petar Georgiev](https://github.com/PKGeorgiev) <sub>&#64;PKGeorgiev</sub> | **151** | 50 | <sub>Sofia, Bulgaria</sub> |
+| 126 | [Ruslan Manov](https://github.com/RMANOV) <sub>&#64;RMANOV</sub> | **150** | 30 | <sub>Sofia, Bulgaria</sub> |
+| 127 | [kanastasov](https://github.com/kanastasov) <sub>&#64;kanastasov</sub> | **147** | 142 | <sub>Bulgaria</sub> |
+| 128 | [Dimitar D. Mitov](https://github.com/ddmitov) <sub>&#64;ddmitov</sub> | **147** | 39 | <sub>Sofia, Bulgaria</sub> |
+| 129 | [Peter Veentjer](https://github.com/pveentjer) <sub>&#64;pveentjer</sub> | **147** | 23 | <sub>Varna, Bulgaria</sub> |
+| 130 | [sahwar](https://github.com/sahwar) <sub>&#64;sahwar</sub> | **146** | 4,037 | <sub>Bulgaria/Mr. worldwide</sub> |
+| 131 | [mrvux](https://github.com/mrvux) <sub>&#64;mrvux</sub> | **146** | 90 | <sub>Sofia, Bulgaria</sub> |
+| 132 | [Atanas Atanasov](https://github.com/scriptex) <sub>&#64;scriptex</sub> | **146** | 89 | <sub>Varna, Bulgaria</sub> |
+| 133 | [Nina Nikolova](https://github.com/NinaNikolova) <sub>&#64;NinaNikolova</sub> | **146** | 59 | <sub>Bulgaria, Sofia</sub> |
 | 134 | [Ivan Zorin](https://github.com/ia) <sub>&#64;ia</sub> | **145** | 62 | <sub>Sofia, Bulgaria</sub> |
 | 135 | [Tony Tomov](https://github.com/tonytomov) <sub>&#64;tonytomov</sub> | **145** | 4 | <sub>Sofia, Bulgaria</sub> |
 | 136 | [Radoslav Astardzhiev](https://github.com/RAstardzhiev) <sub>&#64;RAstardzhiev</sub> | **144** | 7 | <sub>Stara Zagora, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

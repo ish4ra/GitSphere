@@ -594,8 +594,8 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/frans-nekongo"><img src="https://avatars.githubusercontent.com/u/83214738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frans-nekongo"><b>frans nekongo</b></a><br><sub>&#64;frans-nekongo · 7 followers</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">148</td>
+<td align="right"><b>156</b></td>
+<td align="right">146</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -638,19 +638,19 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/HKayumba"><img src="https://avatars.githubusercontent.com/u/84237371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HKayumba"><b>Honore Kayumba</b></a><br><sub>&#64;HKayumba · 2 followers</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">143</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Kkudumo"><img src="https://avatars.githubusercontent.com/u/125990284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kkudumo"><b>Kudumo Kupembona</b></a><br><sub>&#64;Kkudumo · 0 followers</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">121</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/Kkudumo"><img src="https://avatars.githubusercontent.com/u/125990284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kkudumo"><b>Kudumo Kupembona</b></a><br><sub>&#64;Kkudumo · 0 followers</sub></td>
+<td><a href="https://github.com/HKayumba"><img src="https://avatars.githubusercontent.com/u/84237371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HKayumba"><b>Honore Kayumba</b></a><br><sub>&#64;HKayumba · 2 followers</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">120</td>
-<td align="right">23</td>
+<td align="right">143</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -665,7 +665,7 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/sekhubede"><img src="https://avatars.githubusercontent.com/u/43635891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekhubede"><b>Michael Sekhubede</b></a><br><sub>&#64;sekhubede · 82 followers</sub></td>
+<td><a href="https://github.com/sekhubede"><img src="https://avatars.githubusercontent.com/u/43635891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sekhubede"><b>Michael Sekhubede</b></a><br><sub>&#64;sekhubede · 81 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">42</td>
 <td align="right">48</td>

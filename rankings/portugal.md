@@ -25,28 +25,28 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-javascript-course"><b>jonasschmedtmann/complete-javascript-course</b></a><br><sub>Starter files, final projects, and FAQ for my Complete JavaScript course</sub></td>
-<td align="right"><b>17,290</b></td>
-<td align="right">17,365</td>
+<td align="right"><b>17,292</b></td>
+<td align="right">17,368</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/filp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filp/whoops"><b>filp/whoops</b></a><br><sub>PHP errors for cool kids</sub></td>
-<td align="right"><b>13,222</b></td>
+<td align="right"><b>13,221</b></td>
 <td align="right">602</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
-<td align="right"><b>12,374</b></td>
+<td align="right"><b>12,375</b></td>
 <td align="right">2,008</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mxssl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxssl/sre-interview-prep-guide"><b>mxssl/sre-interview-prep-guide</b></a><br><sub>Site Reliability Engineer Interview Preparation Guide</sub></td>
-<td align="right"><b>9,303</b></td>
+<td align="right"><b>9,308</b></td>
 <td align="right">2,351</td>
 <td>—</td>
 </tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/3d-force-graph"><b>vasturiano/3d-force-graph</b></a><br><sub>3D force-directed graph component using ThreeJS/WebGL</sub></td>
-<td align="right"><b>6,724</b></td>
-<td align="right">1,049</td>
+<td align="right"><b>6,733</b></td>
+<td align="right">1,048</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -88,57 +88,57 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/pedrommcarrasco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedrommcarrasco/Brooklyn"><b>pedrommcarrasco/Brooklyn</b></a><br><sub>🍎 Screensaver inspired by Apple&#39;s Event on October 30, 2018</sub></td>
-<td align="right"><b>5,614</b></td>
-<td align="right">278</td>
+<td align="right"><b>5,613</b></td>
+<td align="right">277</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/dpgaspar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpgaspar/Flask-AppBuilder"><b>dpgaspar/Flask-AppBuilder</b></a><br><sub>Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD genera…</sub></td>
 <td align="right"><b>4,963</b></td>
-<td align="right">1,442</td>
+<td align="right">1,444</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/apocas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apocas/dockerode"><b>apocas/dockerode</b></a><br><sub>Docker + Node = Dockerode (Node.js module for Docker&#39;s Remote API)</sub></td>
-<td align="right"><b>4,953</b></td>
+<td align="right"><b>4,954</b></td>
 <td align="right">489</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,862</b></td>
-<td align="right">794</td>
+<td align="right"><b>4,933</b></td>
+<td align="right">810</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/advanced-css-course"><b>jonasschmedtmann/advanced-css-course</b></a><br><sub>Starter files, final projects and FAQ for my Advanced CSS course</sub></td>
-<td align="right"><b>4,726</b></td>
-<td align="right">5,169</td>
+<td align="right"><b>4,724</b></td>
+<td align="right">5,166</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/collision"><b>nunomaduro/collision</b></a><br><sub>💥 Collision is a beautiful error reporting tool for command-line applications</sub></td>
 <td align="right"><b>4,664</b></td>
-<td align="right">190</td>
+<td align="right">191</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/ultimate-react-course"><b>jonasschmedtmann/ultimate-react-course</b></a><br><sub>Starter files, final projects, and FAQ for my Ultimate React course</sub></td>
-<td align="right"><b>4,534</b></td>
+<td align="right"><b>4,531</b></td>
 <td align="right">2,858</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/andrew--r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrew--r/channels"><b>andrew--r/channels</b></a><br><sub>📺 A collection of useful YouTube channels for javascript developers and web designers</sub></td>
-<td align="right"><b>4,481</b></td>
-<td align="right">419</td>
+<td align="right"><b>4,480</b></td>
+<td align="right">418</td>
 <td>—</td>
 </tr>
 <tr>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/arainho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arainho/awesome-api-security"><b>arainho/awesome-api-security</b></a> <sub>archived</sub><br><sub>A collection of awesome API Security tools and resources. The focus goes to open-source tools and resources that benefi…</sub></td>
-<td align="right"><b>3,868</b></td>
-<td align="right">664</td>
+<td align="right"><b>3,867</b></td>
+<td align="right">663</td>
 <td>—</td>
 </tr>
 <tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/maciejhirsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejhirsz/logos"><b>maciejhirsz/logos</b></a><br><sub>Create ridiculously fast Lexers</sub></td>
-<td align="right"><b>3,612</b></td>
-<td align="right">172</td>
+<td align="right"><b>3,611</b></td>
+<td align="right">173</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -187,28 +187,28 @@
 <td align="right">24</td>
 <td><img src="https://github.com/andremion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andremion/Music-Player"><b>andremion/Music-Player</b></a><br><sub>Android music player app, from UI proposal to code</sub></td>
 <td align="right"><b>3,502</b></td>
-<td align="right">692</td>
+<td align="right">691</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/react-force-graph"><b>vasturiano/react-force-graph</b></a><br><sub>React component for 2D, 3D, VR and AR force directed graphs</sub></td>
-<td align="right"><b>3,403</b></td>
-<td align="right">356</td>
+<td align="right"><b>3,407</b></td>
+<td align="right">357</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/raamcosta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raamcosta/compose-destinations"><b>raamcosta/compose-destinations</b></a><br><sub>Annotation processing library for type-safe Jetpack Compose navigation with no boilerplate.</sub></td>
-<td align="right"><b>3,380</b></td>
+<td align="right"><b>3,378</b></td>
 <td align="right">143</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/globe.gl"><b>vasturiano/globe.gl</b></a><br><sub>UI component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
-<td align="right"><b>3,279</b></td>
-<td align="right">439</td>
+<td align="right"><b>3,283</b></td>
+<td align="right">440</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Swift | 3 | █▏ | 9.5k | #10 <a href="https://github.com/pedrommcarrasco/Brooklyn">pedrommcarrasco/Brooklyn</a> |
 | Java | 3 | █▏ | 6.7k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
 | C# | 3 | █▏ | 4.9k | #75 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
-| Shell | 2 | ▊ | 6.8k | #13 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
+| Shell | 2 | ▊ | 6.9k | #13 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
 | Kotlin | 2 | ▊ | 5.2k | #26 <a href="https://github.com/raamcosta/compose-destinations">raamcosta/compose-destinations</a> |
 | Rust | 2 | ▊ | 5.2k | #22 <a href="https://github.com/maciejhirsz/logos">maciejhirsz/logos</a> |
 | C | 2 | ▊ | 4.6k | #38 <a href="https://github.com/gdbinit/MachOView">gdbinit/MachOView</a> |

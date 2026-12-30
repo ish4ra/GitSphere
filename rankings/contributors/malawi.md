@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/melodykellys"><img src="https://avatars.githubusercontent.com/u/194480268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melodykellys"><b>Kelly</b></a><br><sub>&#64;melodykellys · 150 followers</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">272</td>
+<td align="right">58</td>
+<td align="right">4</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/EneyaFrancis"><img src="https://avatars.githubusercontent.com/u/95362059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EneyaFrancis"><b>Francis Eneya</b></a><br><sub>&#64;EneyaFrancis · 9 followers</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">335</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Pelex04"><img src="https://avatars.githubusercontent.com/u/175627902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pelex04"><b>Rasta Kadema</b></a><br><sub>&#64;Pelex04 · 5 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">334</td>
@@ -511,25 +520,25 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/2KAY-kat"><img src="https://avatars.githubusercontent.com/u/191089910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2KAY-kat"><b>Kelvin KAY Katoya</b></a><br><sub>&#64;2KAY-kat · 9 followers</sub></td>
-<td align="right"><b>314</b></td>
-<td align="right">293</td>
-<td align="right">7</td>
+<td align="right"><b>324</b></td>
+<td align="right">301</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><a href="https://github.com/melodykellys"><img src="https://avatars.githubusercontent.com/u/194480268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melodykellys"><b>Kelly</b></a><br><sub>&#64;melodykellys · 150 followers</sub></td>
+<td align="right">57</td>
+<td><a href="https://github.com/dizzar-mw"><img src="https://avatars.githubusercontent.com/u/170526152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dizzar-mw"><b>Desire Mapira</b></a><br><sub>&#64;dizzar-mw · 0 followers</sub></td>
 <td align="right"><b>312</b></td>
-<td align="right">247</td>
-<td align="right">41</td>
-<td align="right">4</td>
-<td align="right">2</td>
+<td align="right">296</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/InnocentKamesa"><img src="https://avatars.githubusercontent.com/u/176626681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InnocentKamesa"><b>Innocent &#95;kamesa</b></a><br><sub>&#64;InnocentKamesa · 1 followers</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">287</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Namaumbo"><img src="https://avatars.githubusercontent.com/u/48355720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Namaumbo"><b>Daelo Namaumbo</b></a><br><sub>&#64;Namaumbo · 15 followers</sub></td>
 <td align="right"><b>311</b></td>
 <td align="right">260</td>
@@ -547,20 +556,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/princekennedy"><img src="https://avatars.githubusercontent.com/u/44770041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princekennedy"><b>Prince Kennedy</b></a><br><sub>&#64;princekennedy · 5 followers</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">301</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/dizzar-mw"><img src="https://avatars.githubusercontent.com/u/170526152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dizzar-mw"><b>Desire Mapira</b></a><br><sub>&#64;dizzar-mw · 0 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">292</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

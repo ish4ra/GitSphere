@@ -948,14 +948,14 @@
 | 112 | [Unisa Kamara](https://github.com/Unis434) <sub>&#64;Unis434</sub> | **42** | 41 | 0 | 0 | 0 |
 | 113 | [Larry Bah](https://github.com/larrybah) <sub>&#64;larrybah</sub> | **42** | 40 | 0 | 0 | 0 |
 | 114 | [Mahmoud Barrie](https://github.com/MB1960) <sub>&#64;MB1960</sub> | **42** | 40 | 0 | 0 | 0 |
-| 115 | [Shaw- Osman 💖](https://github.com/Osman-shaw) <sub>&#64;Osman-shaw</sub> | **41** | 38 | 0 | 0 | 0 |
-| 116 | [Mustapha Koroma](https://github.com/MustaphaKoroma) <sub>&#64;MustaphaKoroma</sub> | **41** | 35 | 0 | 0 | 0 |
-| 117 | [Kelvin Maganigani](https://github.com/Alien2002) <sub>&#64;Alien2002</sub> | **41** | 15 | 2 | 0 | 0 |
-| 118 | [Cyb3rwize](https://github.com/cyb3rwize) <sub>&#64;cyb3rwize</sub> | **40** | 34 | 0 | 0 | 0 |
-| 119 | [Maria-Williams](https://github.com/mariawilliams2103-netizen) <sub>&#64;mariawilliams2103-netizen</sub> | **40** | 26 | 1 | 0 | 0 |
-| 120 | [Emmanuel Yamba](https://github.com/Engineer-Yamba) <sub>&#64;Engineer-Yamba</sub> | **39** | 37 | 0 | 0 | 0 |
-| 121 | [Oluwatosin Babarinde Ayorinde](https://github.com/eledastudio) <sub>&#64;eledastudio</sub> | **39** | 31 | 1 | 0 | 0 |
-| 122 | [Vision](https://github.com/kargbomohameda44-hue) <sub>&#64;kargbomohameda44-hue</sub> | **39** | 25 | 2 | 0 | 0 |
+| 115 | [Mustapha Koroma](https://github.com/MustaphaKoroma) <sub>&#64;MustaphaKoroma</sub> | **41** | 35 | 0 | 0 | 0 |
+| 116 | [Kelvin Maganigani](https://github.com/Alien2002) <sub>&#64;Alien2002</sub> | **41** | 15 | 2 | 0 | 0 |
+| 117 | [Cyb3rwize](https://github.com/cyb3rwize) <sub>&#64;cyb3rwize</sub> | **40** | 34 | 0 | 0 | 0 |
+| 118 | [Maria-Williams](https://github.com/mariawilliams2103-netizen) <sub>&#64;mariawilliams2103-netizen</sub> | **40** | 26 | 1 | 0 | 0 |
+| 119 | [Emmanuel Yamba](https://github.com/Engineer-Yamba) <sub>&#64;Engineer-Yamba</sub> | **39** | 37 | 0 | 0 | 0 |
+| 120 | [Oluwatosin Babarinde Ayorinde](https://github.com/eledastudio) <sub>&#64;eledastudio</sub> | **39** | 31 | 1 | 0 | 0 |
+| 121 | [Vision](https://github.com/kargbomohameda44-hue) <sub>&#64;kargbomohameda44-hue</sub> | **39** | 25 | 2 | 0 | 0 |
+| 122 | [Shaw- Osman 💖](https://github.com/Osman-shaw) <sub>&#64;Osman-shaw</sub> | **38** | 36 | 0 | 0 | 0 |
 | 123 | [chief](https://github.com/chief172) <sub>&#64;chief172</sub> | **38** | 33 | 0 | 0 | 0 |
 | 124 | [Chinedum Roland Eke](https://github.com/rolandeke) <sub>&#64;rolandeke</sub> | **38** | 27 | 7 | 3 | 0 |
 | 125 | [Mamadu Bah](https://github.com/nulador1998-star) <sub>&#64;nulador1998-star</sub> | **37** | 29 | 0 | 0 | 0 |

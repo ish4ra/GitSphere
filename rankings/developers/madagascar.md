@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/valisoa01"><img src="https://avatars.githubusercontent.com/u/167887165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valisoa01"><b>Valisoa Tolotriniaina</b></a><br><sub>&#64;valisoa01</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">99</td>
-<td><sub>Antananarivo</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/dario208"><img src="https://avatars.githubusercontent.com/u/124611899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dario208"><b>TSIAHOUA Feno Dario Dasylva</b></a><br><sub>&#64;dario208</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">74</td>
 <td><sub>Antananarivo - Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/valisoa01"><img src="https://avatars.githubusercontent.com/u/167887165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valisoa01"><b>Valisoa Tolotriniaina</b></a><br><sub>&#64;valisoa01</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">99</td>
+<td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

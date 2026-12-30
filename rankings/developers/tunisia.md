@@ -755,8 +755,8 @@
 | 121 | [Karim Ben Romdhane](https://github.com/karoumbr) <sub>&#64;karoumbr</sub> | **121** | 106 | <sub>Tunisia</sub> |
 | 122 | [kronk0s](https://github.com/krankos) <sub>&#64;krankos</sub> | **120** | 91 | <sub>Tunisia</sub> |
 | 123 | [Ghazi Triki](https://github.com/GhaziTriki) <sub>&#64;GhaziTriki</sub> | **118** | 22 | <sub>Tunisia</sub> |
-| 124 | [Mohamed Taoufik TEKAYA](https://github.com/MohamedTaoufik) <sub>&#64;MohamedTaoufik</sub> | **116** | 710 | <sub>Tunisia-Sousse</sub> |
-| 125 | [Rayen Ghanmi](https://github.com/rayenghanmi) <sub>&#64;rayenghanmi</sub> | **116** | 8 | <sub>Tunisia</sub> |
+| 124 | [Rayen Ghanmi](https://github.com/rayenghanmi) <sub>&#64;rayenghanmi</sub> | **118** | 8 | <sub>Tunisia</sub> |
+| 125 | [Mohamed Taoufik TEKAYA](https://github.com/MohamedTaoufik) <sub>&#64;MohamedTaoufik</sub> | **116** | 710 | <sub>Tunisia-Sousse</sub> |
 | 126 | [Khouloud ALKHAMMASSI](https://github.com/ggirlk) <sub>&#64;ggirlk</sub> | **115** | 60 | <sub>Tunisia</sub> |
 | 127 | [ben hssan med amin](https://github.com/medamin20) <sub>&#64;medamin20</sub> | **113** | 17 | <sub>Tunisia</sub> |
 | 128 | [ammar mariam](https://github.com/Mariamamar) <sub>&#64;Mariamamar</sub> | **113** | 3 | <sub>tunis</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

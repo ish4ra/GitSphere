@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/pageman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageman/sutskever-30-implementations"><b>pageman/sutskever-30-implementations</b></a><br><sub>Sutskever 30 implementations inspired by https://papercode.vercel.app/ &#124; For Agents, use https://github.com/pageman/Sut…</sub></td>
-<td align="right"><b>5,283</b></td>
-<td align="right">676</td>
+<td align="right"><b>5,282</b></td>
+<td align="right">675</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-datatables"><b>yajra/laravel-datatables</b></a><br><sub>jQuery DataTables API for Laravel</sub></td>
-<td align="right"><b>4,862</b></td>
-<td align="right">843</td>
+<td align="right"><b>4,861</b></td>
+<td align="right">842</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -53,22 +53,22 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/svgbob"><b>ivanceras/svgbob</b></a><br><sub>Convert your ascii diagram scribbles into happy little SVG</sub></td>
-<td align="right"><b>4,240</b></td>
+<td align="right"><b>4,238</b></td>
 <td align="right">131</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/JefMari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefMari/awesome-wysiwyg-editors"><b>JefMari/awesome-wysiwyg-editors</b></a><br><sub>A curated list of awesome WYSIWYG Editors.</sub></td>
-<td align="right"><b>4,011</b></td>
-<td align="right">271</td>
+<td align="right"><b>4,012</b></td>
+<td align="right">270</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,594</b></td>
-<td align="right">111</td>
+<td align="right"><b>3,598</b></td>
+<td align="right">112</td>
 <td>Rust</td>
 </tr>
 <tr>

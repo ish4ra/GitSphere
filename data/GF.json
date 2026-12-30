@@ -5,7 +5,7 @@
 "country": {"code":"GF","name":"French Guiana","slug":"french-guiana"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":20,"terms":35,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":23,"terms":35,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzODg4NDAzNTE=","name":"Mortal","nameWithOwner":"Equim-chan/Mortal","url":"https://github.com/Equim-chan/Mortal","description":"🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.","stars":1658,"forks":239,"primaryLanguage":"Rust","license":{"spdxId":"AGPL-3.0"},"createdAt":"2021-07-23T15:08:48Z","pushedAt":"2025-09-28T14:29:24Z","archived":false,"owner":{"login":"Equim-chan","name":"Equim","type":"User","url":"https://github.com/Equim-chan","location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNDM4MTA2NzI=","name":"mjai-reviewer","nameWithOwner":"Equim-chan/mjai-reviewer","url":"https://github.com/Equim-chan/mjai-reviewer","description":"🔍🀄️ Review mahjong game log with mjai-compatible mahjong AI.","stars":1277,"forks":141,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2020-02-28T16:49:04Z","pushedAt":"2025-02-22T07:35:31Z","archived":false,"owner":{"login":"Equim-chan","name":"Equim","type":"User","url":"https://github.com/Equim-chan","location":"GF(2)","attribution":{"confidence":"medium","evidence":"country-code"}},"verifiedOn":"2026-12-26"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOVhTBOQ","name":"atlas-00.github.io","nameWithOwner":"Atlas-00/atlas-00.github.io","url":"https://github.com/Atlas-00/atlas-00.github.io","description":null,"stars":0,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2026-11-03T11:32:50Z","pushedAt":"2026-11-05T11:51:53Z","archived":false,"owner":{"login":"Atlas-00","name":"Atlas-00","type":"User","url":"https://github.com/Atlas-00","location":"Guyane Française","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOLEOj2A","name":"MyToDoList","nameWithOwner":"Atlas-00/MyToDoList","url":"https://github.com/Atlas-00/MyToDoList","description":"Le gestionnaire de tâches en Java est une application en ligne de commande qui permet aux utilisateurs de gérer leur liste de tâches de manière efficace","stars":0,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2024-01-12T22:58:50Z","pushedAt":"2024-01-12T23:02:32Z","archived":false,"owner":{"login":"Atlas-00","name":"Atlas-00","type":"User","url":"https://github.com/Atlas-00","location":"Guyane Française","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "773ceb6656f5a03b",
-"updatedAt": "2026-12-29T22:49:36.780Z",
+"contentHash": "f9f7587d5649879e",
+"updatedAt": "2026-12-30T00:10:37.430Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-29T22:49:36.780Z"
+"generatedAt": "2026-12-30T00:10:37.430Z"
 }

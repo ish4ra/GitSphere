@@ -479,59 +479,59 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/LazizbekDev"><img src="https://avatars.githubusercontent.com/u/76479698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazizbekDev"><b>Laziz</b></a><br><sub>&#64;LazizbekDev</sub></td>
-<td align="right"><b>162</b></td>
-<td align="right">134</td>
-<td><sub>Uzbekistan, Andijan</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/askaraliev14"><img src="https://avatars.githubusercontent.com/u/61119063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/askaraliev14"><b>Fazliddin Askaraliev</b></a><br><sub>&#64;askaraliev14</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">6</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><a href="https://github.com/azykdeveloper"><img src="https://avatars.githubusercontent.com/u/213074951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azykdeveloper"><b>Azizbek Nayimov</b></a><br><sub>&#64;azykdeveloper</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">16</td>
-<td><sub>Bukhara, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
+<td align="right">67</td>
 <td><a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbosch1k"><b>tasher</b></a><br><sub>&#64;abbosch1k</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">2,798</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">68</td>
 <td><a href="https://github.com/CodesByUmar"><img src="https://avatars.githubusercontent.com/u/193395601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodesByUmar"><b>Muhammad Umar Asatillayev</b></a><br><sub>&#64;CodesByUmar</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">405</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">69</td>
 <td><a href="https://github.com/rustamwin"><img src="https://avatars.githubusercontent.com/u/16498265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rustamwin"><b>Rustam Mamadaminov</b></a><br><sub>&#64;rustamwin</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">82</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">70</td>
 <td><a href="https://github.com/REACT-DEVELOPER-IBROKHIM"><img src="https://avatars.githubusercontent.com/u/86555724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/REACT-DEVELOPER-IBROKHIM"><b>IJ</b></a><br><sub>&#64;REACT-DEVELOPER-IBROKHIM</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">5</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">71</td>
+<td><a href="https://github.com/LazizbekDev"><img src="https://avatars.githubusercontent.com/u/76479698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazizbekDev"><b>Laziz</b></a><br><sub>&#64;LazizbekDev</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">134</td>
+<td><sub>Uzbekistan, Andijan</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/BlogCASH"><img src="https://avatars.githubusercontent.com/u/221124618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlogCASH"><b>Axmedov Sulaymon</b></a><br><sub>&#64;BlogCASH</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">21</td>
 <td><sub>UZBEKISTAN &#124; KHOREZM &#124; PITNAK</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/azykdeveloper"><img src="https://avatars.githubusercontent.com/u/213074951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azykdeveloper"><b>Azizbek Nayimov</b></a><br><sub>&#64;azykdeveloper</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">16</td>
+<td><sub>Bukhara, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -542,45 +542,45 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/fed1k"><img src="https://avatars.githubusercontent.com/u/93676386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fed1k"><b>Firdavs Allamurotov</b></a><br><sub>&#64;fed1k</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">105</td>
-<td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">25</td>
 <td><sub>Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vyacheslavhere"><b>Vyacheslav</b></a><br><sub>&#64;vyacheslavhere</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">45</td>
-<td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">76</td>
 <td><a href="https://github.com/ramziddin"><img src="https://avatars.githubusercontent.com/u/11088609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramziddin"><b>Ramziddin Makhmudov</b></a><br><sub>&#64;ramziddin</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">21</td>
 <td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">77</td>
+<td><a href="https://github.com/vyacheslavhere"><img src="https://avatars.githubusercontent.com/u/91011801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vyacheslavhere"><b>Vyacheslav</b></a><br><sub>&#64;vyacheslavhere</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">45</td>
+<td><sub>Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Qoxxoraliyev"><img src="https://avatars.githubusercontent.com/u/209769000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoxxoraliyev"><b>Muhammadali</b></a><br><sub>&#64;Qoxxoraliyev</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">16</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/javokhirm"><img src="https://avatars.githubusercontent.com/u/61313887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javokhirm"><b>Javokhir Meliev</b></a><br><sub>&#64;javokhirm</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">3</td>
 <td><sub>Tashkent</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/fed1k"><img src="https://avatars.githubusercontent.com/u/93676386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fed1k"><b>Firdavs Allamurotov</b></a><br><sub>&#64;fed1k</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">105</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1672,7 +1672,7 @@
 | Tashkent Uzbekistan | 13 | ▍ | #210 <a href="https://github.com/xam1dullo">&#64;xam1dullo</a> |
 | Samarkand | 8 | ▎ | #10 <a href="https://github.com/KhasanMeliev">&#64;KhasanMeliev</a> |
 | Karshi | 6 | ▏ | #52 <a href="https://github.com/aslbekDev07">&#64;aslbekDev07</a> |
-| Bukhara | 6 | ▏ | #68 <a href="https://github.com/azykdeveloper">&#64;azykdeveloper</a> |
+| Bukhara | 6 | ▏ | #73 <a href="https://github.com/azykdeveloper">&#64;azykdeveloper</a> |
 | Andijan | 6 | ▏ | #84 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
 | Navoi | 5 | ▏ | #23 <a href="https://github.com/shahnozahaydarova">&#64;shahnozahaydarova</a> |
 | Namangan | 5 | ▏ | #104 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,342 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,335 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 7 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

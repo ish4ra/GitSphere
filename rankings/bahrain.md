@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator"><b>walidshaari/Kubernetes-Certified-Administrator</b></a><br><sub>Online resources that will help you prepare for taking the CNCF CKA 2020 &quot;Kubernetes Certified Administrator&quot; Certifica…</sub></td>
-<td align="right"><b>4,459</b></td>
+<td align="right"><b>4,458</b></td>
 <td align="right">1,599</td>
 <td>Shell</td>
 </tr>

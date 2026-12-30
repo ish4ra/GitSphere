@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/shukkkur"><img src="https://avatars.githubusercontent.com/u/78250180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shukkkur"><b>Shakhansho Shukur Sabzaliev</b></a><br><sub>&#64;shukkkur</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">26</td>
+<td><sub>Khorog, Gorno-Badakhshan</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/Amsurur"><img src="https://avatars.githubusercontent.com/u/138652787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amsurur"><b>Muhammadsurur Abdulloev</b></a><br><sub>&#64;Amsurur</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">31</td>
 <td><sub>Dushanbe</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/shukkkur"><img src="https://avatars.githubusercontent.com/u/78250180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shukkkur"><b>Shakhansho Shukur Sabzaliev</b></a><br><sub>&#64;shukkkur</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">26</td>
-<td><sub>Khorog, Gorno-Badakhshan</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Dushanbe | 386 | ████████ | #5 <a href="https://github.com/Amsurur">&#64;Amsurur</a> |
+| Dushanbe | 386 | ████████ | #6 <a href="https://github.com/Amsurur">&#64;Amsurur</a> |
 | Khujand | 30 | ▋ | #2 <a href="https://github.com/jahongirholmatov">&#64;jahongirholmatov</a> |
 | Таджикистан | 22 | ▌ | #150 <a href="https://github.com/BoboevaFarzona">&#64;BoboevaFarzona</a> |
 | Dushanbe Tajikistan | 14 | ▎ | #8 <a href="https://github.com/Abubakr7">&#64;Abubakr7</a> |

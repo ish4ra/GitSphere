@@ -23,12 +23,12 @@
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a> | <b>17,716</b> | C++ | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 🥈 | <img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a> | <b>10,048</b> | — | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 🥉 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a> | <b>9,535</b> | Just | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 4 | <img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a> | <b>6,743</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥇 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a> | <b>17,723</b> | C++ | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥈 | <img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a> | <b>10,052</b> | — | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥉 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a> | <b>9,554</b> | Just | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 4 | <img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a> | <b>6,794</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 5 | <img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub> | <b>6,140</b> | Rust | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 6 | <img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a> | <b>4,055</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 6 | <img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a> | <b>4,077</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 7 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a> | <b>2,763</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 8 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a> | <b>2,664</b> | Shell | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 9 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Configurations"><b>MarlinFirmware/Configurations</b></a> | <b>2,298</b> | C | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |

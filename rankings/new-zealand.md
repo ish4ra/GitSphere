@@ -53,57 +53,57 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml3"><b>ageron/handson-ml3</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
-<td align="right"><b>14,742</b></td>
-<td align="right">5,450</td>
+<td align="right"><b>14,755</b></td>
+<td align="right">5,452</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/acaudwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acaudwell/Gource"><b>acaudwell/Gource</b></a><br><sub>software version control visualization</sub></td>
-<td align="right"><b>13,255</b></td>
-<td align="right">803</td>
+<td align="right"><b>13,257</b></td>
+<td align="right">804</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/axllent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axllent/mailpit"><b>axllent/mailpit</b></a><br><sub>An email and SMTP testing tool with API for developers</sub></td>
-<td align="right"><b>11,290</b></td>
-<td align="right">408</td>
+<td align="right"><b>11,314</b></td>
+<td align="right">412</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-langchain"><b>kyrolabs/awesome-langchain</b></a><br><sub>😎 Awesome list of tools and projects with the awesome LangChain framework</sub></td>
-<td align="right"><b>9,625</b></td>
-<td align="right">1,043</td>
+<td align="right"><b>9,627</b></td>
+<td align="right">1,049</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/iOSInterviewQuestions"><b>ChenYilong/iOSInterviewQuestions</b></a><br><sub>iOS interview questions;iOS面试题集锦（附答案）</sub></td>
-<td align="right"><b>9,552</b></td>
-<td align="right">2,774</td>
+<td align="right"><b>9,551</b></td>
+<td align="right">2,773</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Mooophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mooophy/Cpp-Primer"><b>Mooophy/Cpp-Primer</b></a><br><sub>C++ Primer 5 answers</sub></td>
-<td align="right"><b>8,288</b></td>
-<td align="right">2,936</td>
+<td align="right"><b>8,290</b></td>
+<td align="right">2,935</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a><br><sub>Next generation web scanner</sub></td>
-<td align="right"><b>7,103</b></td>
+<td align="right"><b>7,106</b></td>
 <td align="right">1,032</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CYLTabBarController"><b>ChenYilong/CYLTabBarController</b></a><br><sub>&#91;EN&#93;A cross-platform tab bar library (iOS, Android, Flutter, React Native, WeChat Mini Program and HarmonyOS) with clas…</sub></td>
-<td align="right"><b>7,087</b></td>
-<td align="right">1,460</td>
+<td align="right"><b>7,085</b></td>
+<td align="right">1,461</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -116,57 +116,57 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/standard-readme"><b>RichardLitt/standard-readme</b></a><br><sub>A standard style for README files</sub></td>
-<td align="right"><b>6,413</b></td>
-<td align="right">2,492</td>
+<td align="right"><b>6,417</b></td>
+<td align="right">2,490</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/executeautomation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/executeautomation/mcp-playwright"><b>executeautomation/mcp-playwright</b></a><br><sub>Playwright Model Context Protocol Server - Tool to automate Browsers and APIs in Claude Desktop, Cline, Cursor IDE and…</sub></td>
-<td align="right"><b>5,684</b></td>
+<td align="right"><b>5,685</b></td>
 <td align="right">545</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/brentvollebregt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brentvollebregt/auto-py-to-exe"><b>brentvollebregt/auto-py-to-exe</b></a><br><sub>Converts .py to .exe using a simple graphical interface</sub></td>
-<td align="right"><b>5,005</b></td>
-<td align="right">818</td>
+<td align="right"><b>5,004</b></td>
+<td align="right">817</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/Android-PIN-Bruteforce"><b>urbanadventurer/Android-PIN-Bruteforce</b></a><br><sub>Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforc…</sub></td>
-<td align="right"><b>4,945</b></td>
-<td align="right">863</td>
+<td align="right"><b>4,951</b></td>
+<td align="right">864</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-po…</sub></td>
+<td align="right"><b>4,487</b></td>
+<td align="right">696</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/iOS9AdaptationTips"><b>ChenYilong/iOS9AdaptationTips</b></a><br><sub>iOS9适配系列教程（iOS开发学习交流群： https://github.com/ChenYilong/iOSBlog/issues/21）</sub></td>
 <td align="right"><b>4,425</b></td>
 <td align="right">973</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/ketoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ketoo/NoahGameFrame"><b>ketoo/NoahGameFrame</b></a><br><sub>A fast, scalable, distributed game server engine/framework for C++, include the actor library, network library, can be…</sub></td>
 <td align="right"><b>4,174</b></td>
 <td align="right">1,107</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><img src="https://github.com/artemnovitckii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovitckii/claude-animation-skills"><b>artemnovitckii/claude-animation-skills</b></a><br><sub>Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-po…</sub></td>
-<td align="right"><b>4,035</b></td>
-<td align="right">610</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">21</td>
 <td><img src="https://github.com/nrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nrc/r4cppp"><b>nrc/r4cppp</b></a><br><sub>Rust for C++ programmers</sub></td>
 <td align="right"><b>3,899</b></td>
-<td align="right">300</td>
+<td align="right">301</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/cortesi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cortesi/devd"><b>cortesi/devd</b></a><br><sub>A local webserver for developers</sub></td>
-<td align="right"><b>3,475</b></td>
+<td align="right"><b>3,476</b></td>
 <td align="right">145</td>
 <td>Go</td>
 </tr>
@@ -741,12 +741,12 @@
 | Jupyter Notebook | 5 | ██▉ | 75k | #2 <a href="https://github.com/ageron/handson-ml2">ageron/handson-ml2</a> |
 | Ruby | 4 | ██▎ | 13k | #11 <a href="https://github.com/urbanadventurer/WhatWeb">urbanadventurer/WhatWeb</a> |
 | Shell | 3 | █▊ | 25k | #4 <a href="https://github.com/deviantony/docker-elk">deviantony/docker-elk</a> |
-| HTML | 3 | █▊ | 6.8k | #20 <a href="https://github.com/artemnovitckii/claude-animation-skills">artemnovitckii/claude-animation-skills</a> |
+| HTML | 3 | █▊ | 7.3k | #18 <a href="https://github.com/artemnovitckii/claude-animation-skills">artemnovitckii/claude-animation-skills</a> |
 | Elixir | 3 | █▊ | 5.8k | #40 <a href="https://github.com/edgurgel/httpoison">edgurgel/httpoison</a> |
 | C | 3 | █▊ | 5.7k | #39 <a href="https://github.com/SwiftLaTeX/SwiftLaTeX">SwiftLaTeX/SwiftLaTeX</a> |
 | PHP | 3 | █▊ | 4.6k | #50 <a href="https://github.com/jsdecena/laracom">jsdecena/laracom</a> |
 | Swift | 2 | █▏ | 17k | #9 <a href="https://github.com/ChenYilong/iOSInterviewQuestions">ChenYilong/iOSInterviewQuestions</a> |
-| Objective-C | 2 | █▏ | 7.3k | #18 <a href="https://github.com/ChenYilong/iOS9AdaptationTips">ChenYilong/iOS9AdaptationTips</a> |
+| Objective-C | 2 | █▏ | 7.3k | #19 <a href="https://github.com/ChenYilong/iOS9AdaptationTips">ChenYilong/iOS9AdaptationTips</a> |
 | Rust | 2 | █▏ | 6.0k | #21 <a href="https://github.com/nrc/r4cppp">nrc/r4cppp</a> |
 | C# | 2 | █▏ | 5.8k | #28 <a href="https://github.com/ashmind/SharpLab">ashmind/SharpLab</a> |
 | Kotlin | 1 | ▋ | 1.9k | #55 <a href="https://github.com/meganz/android">meganz/android</a> |

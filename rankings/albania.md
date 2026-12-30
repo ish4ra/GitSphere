@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 975</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis"><b>deniscerri/ytdlnis</b></a><br><sub>Full-featured audio/video downloader for Android using yt-dlp</sub></td>
-<td align="right"><b>11,870</b></td>
-<td align="right">593</td>
+<td align="right"><b>11,943</b></td>
+<td align="right">600</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/reanimate"><b>NiazMorshed2007/reanimate</b></a><br><sub>A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.</sub></td>
-<td align="right"><b>4,373</b></td>
-<td align="right">459</td>
+<td align="right"><b>4,492</b></td>
+<td align="right">475</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -556,38 +556,38 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/kevingabeci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevingabeci/ComfyUI-AWESOME-Workflows"><b>kevingabeci/ComfyUI-AWESOME-Workflows</b></a><br><sub>Free and ready to use ComfyUI workflows for images and video.</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/redjanym.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redjanym/awesome-made-by-albanians"><b>redjanym/awesome-made-by-albanians</b></a><br><sub>🇦🇱 The best open source projects that were made and mainly contributed by Albanian developers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/ilirhushi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilirhushi/laravel5.5-angular5"><b>ilirhushi/laravel5.5-angular5</b></a> <sub>archived</sub><br><sub>Laravel 5.5 + Angular 5 + AdminLTE single page application</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">22</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/eneajaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneajaho/dating-client"><b>eneajaho/dating-client</b></a><br><sub>A dating application built on top of Angular, NGRX, Bootstrap and RxJS.</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-comment-liker"><b>redianmarku/tiktok-comment-liker</b></a><br><sub>A bot that likes comments on Tiktok videos.</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">6</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/kevingabeci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevingabeci/ComfyUI-AWESOME-Workflows"><b>kevingabeci/ComfyUI-AWESOME-Workflows</b></a><br><sub>Free and ready to use ComfyUI workflows that I talk about in my blog apatero.com/blog, enjoy!</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -732,12 +732,12 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 6.0k | #2 <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> |
+| JavaScript | 17 | ████████ | 6.1k | #2 <a href="https://github.com/NiazMorshed2007/reanimate">NiazMorshed2007/reanimate</a> |
 | TypeScript | 17 | ████████ | 3.7k | #5 <a href="https://github.com/klendi/react-top-loading-bar">klendi/react-top-loading-bar</a> |
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 510 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
+| No language detected | 6 | ██▉ | 511 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |

@@ -137,329 +137,329 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Evolink-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts"><b>Evolink-AI/awesome-gpt-image-2-API-Prompts</b></a><br><sub>GPT-Image-2 API and Prompts</sub></td>
-<td align="right"><b>17,478</b></td>
-<td align="right">1,752</td>
+<td align="right"><b>17,484</b></td>
+<td align="right">1,750</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/TianxingChen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TianxingChen/Embodied-AI-Guide"><b>TianxingChen/Embodied-AI-Guide</b></a><br><sub>&#91;Lumina具身智能社区&#93; 具身智能技术指南 Embodied-AI-Guide</sub></td>
-<td align="right"><b>17,320</b></td>
+<td align="right"><b>17,345</b></td>
 <td align="right">1,111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/DeepCode"><b>HKUDS/DeepCode</b></a><br><sub>&quot;DeepCode: Open Agentic Coding (Agent Harness &amp; Loop Engineering &amp; Multi-Agent Orchestration)&quot;</sub></td>
-<td align="right"><b>16,952</b></td>
-<td align="right">2,217</td>
+<td align="right"><b>16,960</b></td>
+<td align="right">2,224</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus"><b>Sjj1024/PakePlus</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>16,786</b></td>
-<td align="right">8,601</td>
+<td align="right"><b>16,814</b></td>
+<td align="right">8,611</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/OpenHarness"><b>HKUDS/OpenHarness</b></a><br><sub>&quot;OpenHarness: Open Agent Harness with a Built-in Personal Agent--Ohmo!&quot;</sub></td>
-<td align="right"><b>16,356</b></td>
-<td align="right">2,628</td>
+<td align="right"><b>16,380</b></td>
+<td align="right">2,624</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/zhuima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhuima/awesome-cloudflare"><b>zhuima/awesome-cloudflare</b></a><br><sub>⛅️ 精选的 Cloudflare 工具、开源项目、指南、博客和其他资源列表。/ ⛅️ A curated list of Cloudflare tools, open source projects, guides, blogs and…</sub></td>
-<td align="right"><b>15,707</b></td>
-<td align="right">1,648</td>
+<td align="right"><b>15,710</b></td>
+<td align="right">1,669</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/OpenEthan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenEthan/SMSBoom"><b>OpenEthan/SMSBoom</b></a> <sub>archived</sub><br><sub>SMSBoom - Deprecate: Due to judicial reasons, the repository has been suspended!</sub></td>
-<td align="right"><b>15,016</b></td>
-<td align="right">3,509</td>
+<td align="right"><b>15,011</b></td>
+<td align="right">3,507</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/ViMax"><b>HKUDS/ViMax</b></a><br><sub>&quot;ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)&quot;</sub></td>
-<td align="right"><b>13,712</b></td>
-<td align="right">2,085</td>
+<td align="right"><b>13,802</b></td>
+<td align="right">2,104</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/guoyww.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guoyww/AnimateDiff"><b>guoyww/AnimateDiff</b></a><br><sub>Official implementation of AnimateDiff.</sub></td>
-<td align="right"><b>12,364</b></td>
-<td align="right">1,134</td>
+<td align="right"><b>12,368</b></td>
+<td align="right">1,136</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-Android"><b>Sjj1024/PakePlus-Android</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>11,781</b></td>
-<td align="right">8,043</td>
+<td align="right"><b>11,811</b></td>
+<td align="right">8,053</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/yujincheng08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yujincheng08/BiliRoaming"><b>yujincheng08/BiliRoaming</b></a> <sub>archived</sub><br><sub>哔哩漫游，解除B站客户端番剧区域限制的Xposed模块，并且提供其他小功能。An Xposed module that unblocks bangumi area limit of BILIBILI with miscellaneous…</sub></td>
-<td align="right"><b>11,501</b></td>
+<td align="right"><b>11,496</b></td>
 <td align="right">774</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/stylus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stylus/stylus"><b>stylus/stylus</b></a><br><sub>Expressive, robust, feature-rich CSS language built for nodejs</sub></td>
-<td align="right"><b>11,313</b></td>
-<td align="right">1,140</td>
+<td align="right"><b>11,314</b></td>
+<td align="right">1,142</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-iOS"><b>Sjj1024/PakePlus-iOS</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>11,060</b></td>
-<td align="right">8,041</td>
+<td align="right"><b>11,088</b></td>
+<td align="right">8,048</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/roboticcam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roboticcam/machine-learning-notes"><b>roboticcam/machine-learning-notes</b></a><br><sub>My continuously updated Machine Learning, Probabilistic Models and Deep Learning notes and demos (2000+ slides) 我不间断更新的…</sub></td>
-<td align="right"><b>10,390</b></td>
-<td align="right">1,816</td>
+<td align="right"><b>10,391</b></td>
+<td align="right">1,815</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoAgent"><b>HKUDS/AutoAgent</b></a><br><sub>&quot;AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework&quot;</sub></td>
-<td align="right"><b>9,848</b></td>
-<td align="right">1,360</td>
-<td>Python</td>
+<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Game-Anything"><b>HKUDS/Game-Anything</b></a><br><sub>Game-Anything: Play Games. Learn Anything</sub></td>
+<td align="right"><b>10,001</b></td>
+<td align="right">999</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/ccfddl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccfddl/ccf-deadlines"><b>ccfddl/ccf-deadlines</b></a><br><sub>Agenticly track ccf-ranked &amp; worldwide conference deadlines (Website, Python Cli, Wechat Applet)</sub></td>
-<td align="right"><b>9,673</b></td>
-<td align="right">643</td>
-<td>Rust</td>
+<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoAgent"><b>HKUDS/AutoAgent</b></a><br><sub>&quot;AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework&quot;</sub></td>
+<td align="right"><b>9,854</b></td>
+<td align="right">1,358</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Game-Anything"><b>HKUDS/Game-Anything</b></a><br><sub>Game-Anything: Play Games. Learn Anything</sub></td>
-<td align="right"><b>9,554</b></td>
-<td align="right">949</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/ccfddl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccfddl/ccf-deadlines"><b>ccfddl/ccf-deadlines</b></a><br><sub>Agenticly track ccf-ranked &amp; worldwide conference deadlines (Website, Python Cli, Wechat Applet)</sub></td>
+<td align="right"><b>9,686</b></td>
+<td align="right">645</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/pdm-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pdm-project/pdm"><b>pdm-project/pdm</b></a><br><sub>A modern Python package and dependency manager supporting the latest PEP standards</sub></td>
 <td align="right"><b>8,749</b></td>
-<td align="right">567</td>
+<td align="right">569</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/simeydotme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simeydotme/pokemon-cards-css"><b>simeydotme/pokemon-cards-css</b></a><br><sub>A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards.</sub></td>
-<td align="right"><b>8,609</b></td>
+<td align="right"><b>8,616</b></td>
 <td align="right">820</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/ClawWork"><b>HKUDS/ClawWork</b></a><br><sub>&quot;ClawWork: OpenClaw as Your AI Coworker - 💰 $15K earned in 11 Hours&quot;</sub></td>
-<td align="right"><b>8,569</b></td>
+<td align="right"><b>8,567</b></td>
 <td align="right">1,082</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/opencart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opencart/opencart"><b>opencart/opencart</b></a><br><sub>A free shopping cart system. OpenCart is an open source PHP-based online e-commerce solution.</sub></td>
-<td align="right"><b>8,255</b></td>
-<td align="right">5,084</td>
+<td align="right"><b>8,256</b></td>
+<td align="right">5,089</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AgentPilot"><b>HKUDS/AgentPilot</b></a><br><sub>AgentPilot: Make Your Agents Move Better and Faster</sub></td>
-<td align="right"><b>8,213</b></td>
-<td align="right">961</td>
+<td align="right"><b>8,223</b></td>
+<td align="right">969</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/komari-monitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/komari-monitor/komari"><b>komari-monitor/komari</b></a><br><sub>A simple server monitor tool.</sub></td>
-<td align="right"><b>7,810</b></td>
-<td align="right">863</td>
+<td align="right"><b>7,841</b></td>
+<td align="right">867</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/OpenSenseNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSenseNova/SenseNova-U1"><b>OpenSenseNova/SenseNova-U1</b></a><br><sub>SenseNova-U series: Native Unified Paradigm with NEO-unify from the First Principles</sub></td>
-<td align="right"><b>7,235</b></td>
-<td align="right">548</td>
+<td align="right"><b>7,238</b></td>
+<td align="right">549</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gotson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotson/komga"><b>gotson/komga</b></a><br><sub>Media server for comics/mangas/BDs/magazines/eBooks with API, OPDS, Kobo Sync and KOReader Sync support</sub></td>
-<td align="right"><b>6,964</b></td>
-<td align="right">452</td>
+<td align="right"><b>6,972</b></td>
+<td align="right">456</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/shuakami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shuakami/qq-chat-exporter"><b>shuakami/qq-chat-exporter</b></a><br><sub>🚀 QQ聊天记录、表情包导出工具 &#124; 自动化提取图片/文字/图片消息，支持TXT/JSON导出，高效备份，支持NT QQ</sub></td>
-<td align="right"><b>6,673</b></td>
-<td align="right">404</td>
+<td align="right"><b>6,718</b></td>
+<td align="right">407</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/OpenSenseNova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSenseNova/SenseNova-Skills"><b>OpenSenseNova/SenseNova-Skills</b></a><br><sub>Modular SenseNova skills for building AI-powered office assistants and productivity workflows</sub></td>
-<td align="right"><b>6,157</b></td>
-<td align="right">454</td>
+<td align="right"><b>6,167</b></td>
+<td align="right">455</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/VINS-Mono"><b>HKUST-Aerial-Robotics/VINS-Mono</b></a><br><sub>A Robust and Versatile Monocular Visual-Inertial State Estimator</sub></td>
-<td align="right"><b>6,101</b></td>
-<td align="right">2,240</td>
+<td align="right"><b>6,103</b></td>
+<td align="right">2,239</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AI-Researcher"><b>HKUDS/AI-Researcher</b></a><br><sub>&#91;NeurIPS2025&#93; &quot;AI-Researcher: Autonomous Scientific Innovation&quot; -- A production-ready version: https://novix.science/ch…</sub></td>
-<td align="right"><b>5,977</b></td>
-<td align="right">739</td>
+<td align="right"><b>5,982</b></td>
+<td align="right">740</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Sjj1024.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sjj1024/PakePlus-Win7"><b>Sjj1024/PakePlus-Win7</b></a><br><sub>Turn any webpage/HTML/Vue/React and so on into desktop and mobile app under 5M with easy in few minutes. 轻松将任意网站/HTML/V…</sub></td>
-<td align="right"><b>5,772</b></td>
-<td align="right">109</td>
+<td align="right"><b>5,801</b></td>
+<td align="right">110</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/hapi"><b>tiann/hapi</b></a><br><sub>App for Codex / Claude Code / Pi / OpenCode / Kimi Code / Grok Build, vibe coding anytime, anywhere</sub></td>
-<td align="right"><b>5,697</b></td>
-<td align="right">731</td>
+<td align="right"><b>5,712</b></td>
+<td align="right">742</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/ClawTeam"><b>HKUDS/ClawTeam</b></a><br><sub>&quot;ClawTeam: Agent Swarm Intelligence&quot; (One Command → Full Automation)</sub></td>
 <td align="right"><b>5,568</b></td>
-<td align="right">754</td>
+<td align="right">753</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/hku-mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hku-mars/FAST_LIO"><b>hku-mars/FAST&#95;LIO</b></a><br><sub>A computationally efficient and robust LiDAR-inertial odometry (LIO) package</sub></td>
-<td align="right"><b>5,526</b></td>
-<td align="right">1,773</td>
+<td align="right"><b>5,533</b></td>
+<td align="right">1,776</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/Javis603.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javis603/token-monitor"><b>Javis603/token-monitor</b></a><br><sub>Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding too…</sub></td>
+<td align="right"><b>5,144</b></td>
+<td align="right">492</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><img src="https://github.com/elliothux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliothux/open-compute"><b>elliothux/open-compute</b></a><br><sub>Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectoriz…</sub></td>
+<td align="right"><b>5,064</b></td>
+<td align="right">333</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><img src="https://github.com/hku-mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hku-mars/FAST-LIVO2"><b>hku-mars/FAST-LIVO2</b></a><br><sub>FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry</sub></td>
-<td align="right"><b>5,008</b></td>
+<td align="right"><b>5,014</b></td>
 <td align="right">907</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">51</td>
-<td><img src="https://github.com/Javis603.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Javis603/token-monitor"><b>Javis603/token-monitor</b></a><br><sub>Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding too…</sub></td>
-<td align="right"><b>5,001</b></td>
-<td align="right">482</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/labex-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labex-labs/python-cheatsheet"><b>labex-labs/python-cheatsheet</b></a><br><sub>Python 3 cheat sheet in nine languages with code examples, built-in functions, standard library references, hands-on la…</sub></td>
-<td align="right"><b>4,986</b></td>
+<td align="right"><b>4,989</b></td>
 <td align="right">1,332</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/syhyz1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syhyz1990/baiduyun"><b>syhyz1990/baiduyun</b></a><br><sub>油猴脚本 - 一个免费开源的网盘下载助手</sub></td>
-<td align="right"><b>4,868</b></td>
-<td align="right">461</td>
+<td align="right"><b>4,873</b></td>
+<td align="right">462</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/UniAD"><b>OpenDriveLab/UniAD</b></a><br><sub>&#91;CVPR 2023 Best Paper Award&#93; Planning-oriented Autonomous Driving</sub></td>
 <td align="right"><b>4,862</b></td>
 <td align="right">564</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/VINS-Fusion"><b>HKUST-Aerial-Robotics/VINS-Fusion</b></a><br><sub>An optimization-based multi-sensor state estimator</sub></td>
-<td align="right"><b>4,821</b></td>
-<td align="right">1,645</td>
+<td align="right"><b>4,823</b></td>
+<td align="right">1,646</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><img src="https://github.com/lixin4ever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lixin4ever/Conference-Acceptance-Rate"><b>lixin4ever/Conference-Acceptance-Rate</b></a><br><sub>Acceptance rates for the major AI conferences</sub></td>
-<td align="right"><b>4,775</b></td>
-<td align="right">312</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
 <td align="right">57</td>
-<td><img src="https://github.com/elliothux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elliothux/open-compute"><b>elliothux/open-compute</b></a><br><sub>Self-hosted Cloudflare Workers-compatible platform with Workers、KV、D1、R2、DO、Queues、Workflows、Cron、Cache、Images、Vectoriz…</sub></td>
-<td align="right"><b>4,737</b></td>
-<td align="right">332</td>
-<td>Rust</td>
+<td><img src="https://github.com/lixin4ever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lixin4ever/Conference-Acceptance-Rate"><b>lixin4ever/Conference-Acceptance-Rate</b></a><br><sub>Acceptance rates for the major AI conferences</sub></td>
+<td align="right"><b>4,776</b></td>
+<td align="right">311</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/epic"><b>tiann/epic</b></a><br><sub>Dynamic java method AOP hook for Android(continution of Dexposed on ART), Supporting 5.0~11</sub></td>
-<td align="right"><b>4,549</b></td>
+<td align="right"><b>4,548</b></td>
 <td align="right">809</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/konsheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/konsheng/Sensitive-lexicon"><b>konsheng/Sensitive-lexicon</b></a><br><sub>一个持续更新的中文敏感词库，帮助开发者和内容审核者快速识别并过滤不当文本，即将迎来重大更新</sub></td>
-<td align="right"><b>4,499</b></td>
-<td align="right">455</td>
+<td align="right"><b>4,506</b></td>
+<td align="right">456</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/hunkim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hunkim/DeepLearningZeroToAll"><b>hunkim/DeepLearningZeroToAll</b></a><br><sub>TensorFlow Basic Tutorial Labs</sub></td>
 <td align="right"><b>4,478</b></td>
-<td align="right">2,578</td>
+<td align="right">2,577</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/VectorSpaceLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VectorSpaceLab/OmniGen"><b>VectorSpaceLab/OmniGen</b></a><br><sub>OmniGen: Unified Image Generation. https://arxiv.org/pdf/2409.11340</sub></td>
-<td align="right"><b>4,343</b></td>
+<td align="right"><b>4,344</b></td>
 <td align="right">365</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/ngalongc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngalongc/bug-bounty-reference"><b>ngalongc/bug-bounty-reference</b></a><br><sub>Inspired by https://github.com/djadmin/awesome-bug-bounty, a list of bug bounty write-up that is categorized by the bug…</sub></td>
-<td align="right"><b>4,327</b></td>
+<td align="right"><b>4,326</b></td>
 <td align="right">1,020</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/yusing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusing/godoxy"><b>yusing/godoxy</b></a><br><sub>High-performance reverse proxy and container orchestrator for self-hosters</sub></td>
-<td align="right"><b>4,227</b></td>
+<td align="right"><b>4,232</b></td>
 <td align="right">190</td>
 <td>Go</td>
 </tr>
@@ -473,15 +473,15 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/VectorSpaceLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VectorSpaceLab/OmniGen2"><b>VectorSpaceLab/OmniGen2</b></a><br><sub>OmniGen2: Exploration to Advanced Multimodal Generation. https://arxiv.org/abs/2506.18871</sub></td>
-<td align="right"><b>4,121</b></td>
+<td align="right"><b>4,123</b></td>
 <td align="right">41</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/cshum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cshum/imagor"><b>cshum/imagor</b></a><br><sub>Fast, secure image processing server and Go library, using libvips</sub></td>
-<td align="right"><b>4,092</b></td>
-<td align="right">184</td>
+<td align="right"><b>4,094</b></td>
+<td align="right">187</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -501,14 +501,14 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Paper2Slides"><b>HKUDS/Paper2Slides</b></a><br><sub>&quot;Paper2Slides: From Paper to Presentation in One Click&quot;</sub></td>
-<td align="right"><b>3,887</b></td>
-<td align="right">479</td>
+<td align="right"><b>3,890</b></td>
+<td align="right">480</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/lkwq007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lkwq007/stablediffusion-infinity"><b>lkwq007/stablediffusion-infinity</b></a><br><sub>Outpainting with Stable Diffusion on an infinite canvas</sub></td>
-<td align="right"><b>3,884</b></td>
+<td align="right"><b>3,885</b></td>
 <td align="right">289</td>
 <td>Python</td>
 </tr>
@@ -516,83 +516,83 @@
 <td align="right">71</td>
 <td><img src="https://github.com/hkust-nlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hkust-nlp/simpleRL-reason"><b>hkust-nlp/simpleRL-reason</b></a><br><sub>Simple RL training for reasoning</sub></td>
 <td align="right"><b>3,879</b></td>
-<td align="right">282</td>
+<td align="right">283</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/End-to-end-Autonomous-Driving"><b>OpenDriveLab/End-to-end-Autonomous-Driving</b></a><br><sub>&#91;IEEE T-PAMI 2024&#93; All you need for End-to-end Autonomous Driving</sub></td>
-<td align="right"><b>3,742</b></td>
+<td align="right"><b>3,743</b></td>
 <td align="right">339</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/juggleim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juggleim/im-server"><b>juggleim/im-server</b></a><br><sub>IM Chat, High-performance, scalable, self-hosted instant messaging server in Go — private chat, groups, chatrooms, WebS…</sub></td>
-<td align="right"><b>3,559</b></td>
+<td align="right"><b>3,561</b></td>
 <td align="right">381</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/VideoRAG"><b>HKUDS/VideoRAG</b></a><br><sub>&#91;KDD&#39;2026&#93; &quot;VideoRAG: Chat with Your Videos&quot;</sub></td>
-<td align="right"><b>3,556</b></td>
+<td align="right"><b>3,559</b></td>
 <td align="right">497</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/Fast-Planner"><b>HKUST-Aerial-Robotics/Fast-Planner</b></a><br><sub>A Robust and Efficient Trajectory Planner for Quadrotors</sub></td>
-<td align="right"><b>3,491</b></td>
+<td align="right"><b>3,492</b></td>
 <td align="right">784</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/wendy7756.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wendy7756/AI-Video-Transcriber"><b>wendy7756/AI-Video-Transcriber</b></a><br><sub>Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.</sub></td>
-<td align="right"><b>3,485</b></td>
-<td align="right">446</td>
+<td align="right"><b>3,488</b></td>
+<td align="right">444</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/Icalingua-plus-plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Icalingua-plus-plus/Icalingua-plus-plus"><b>Icalingua-plus-plus/Icalingua-plus-plus</b></a><br><sub>A client for QQ and more. :electron:</sub></td>
+<td align="right"><b>3,378</b></td>
+<td align="right">192</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/hbb1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbb1/2d-gaussian-splatting"><b>hbb1/2d-gaussian-splatting</b></a><br><sub>&#91;SIGGRAPH&#39;24&#93; 2D Gaussian Splatting for Geometrically Accurate Radiance Fields</sub></td>
 <td align="right"><b>3,376</b></td>
 <td align="right">339</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
-<td><img src="https://github.com/Icalingua-plus-plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Icalingua-plus-plus/Icalingua-plus-plus"><b>Icalingua-plus-plus/Icalingua-plus-plus</b></a><br><sub>A client for QQ and more. :electron:</sub></td>
-<td align="right"><b>3,376</b></td>
-<td align="right">191</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">79</td>
 <td><img src="https://github.com/PixArt-alpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PixArt-alpha/PixArt-alpha"><b>PixArt-alpha/PixArt-alpha</b></a><br><sub>PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis</sub></td>
-<td align="right"><b>3,321</b></td>
+<td align="right"><b>3,322</b></td>
 <td align="right">199</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/KouriChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KouriChat/KouriChat"><b>KouriChat/KouriChat</b></a><br><sub>【禁止接入微信、QQ等腾讯系软件】接入第三方平台。基于LLM的更逼真的情感陪伴程序。More realistic emotional companionship program based LLM, meet the characters…</sub></td>
-<td align="right"><b>3,305</b></td>
-<td align="right">436</td>
+<td align="right"><b>3,303</b></td>
+<td align="right">435</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Akagi201.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akagi201/learning-cmake"><b>Akagi201/learning-cmake</b></a><br><sub>learning cmake</sub></td>
 <td align="right"><b>3,292</b></td>
-<td align="right">772</td>
+<td align="right">773</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/AgiBot-World"><b>OpenDriveLab/AgiBot-World</b></a><br><sub>&#91;IROS 2025 Best Paper Award Finalist &amp; IEEE TRO 2026&#93; The Large-scale Manipulation Platform for Scalable and Intelligen…</sub></td>
-<td align="right"><b>3,239</b></td>
+<td align="right"><b>3,241</b></td>
 <td align="right">224</td>
 <td>Python</td>
 </tr>
@@ -740,7 +740,7 @@
 | Jupyter Notebook | 6 | █▎ | 31k | #30 <a href="https://github.com/roboticcam/machine-learning-notes">roboticcam/machine-learning-notes</a> |
 | TypeScript | 5 | █ | 42k | #12 <a href="https://github.com/louislam/dockge">louislam/dockge</a> |
 | Kotlin | 3 | ▋ | 41k | #16 <a href="https://github.com/tiann/KernelSU">tiann/KernelSU</a> |
-| Rust | 3 | ▋ | 21k | #32 <a href="https://github.com/ccfddl/ccf-deadlines">ccfddl/ccf-deadlines</a> |
+| Rust | 3 | ▋ | 21k | #33 <a href="https://github.com/ccfddl/ccf-deadlines">ccfddl/ccf-deadlines</a> |
 | Java | 3 | ▋ | 10k | #58 <a href="https://github.com/tiann/epic">tiann/epic</a> |
 | Swift | 2 | ▍ | 15k | #29 <a href="https://github.com/Sjj1024/PakePlus-iOS">Sjj1024/PakePlus-iOS</a> |
 | HTML | 1 | ▎ | 17k | #20 <a href="https://github.com/Sjj1024/PakePlus">Sjj1024/PakePlus</a> |

@@ -39,84 +39,84 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/streetwriters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/streetwriters/notesnook"><b>streetwriters/notesnook</b></a><br><sub>A fully open source &amp; end-to-end encrypted note taking alternative to Evernote.</sub></td>
-<td align="right"><b>15,121</b></td>
+<td align="right"><b>15,131</b></td>
 <td align="right">1,066</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch"><b>FareedKhan-dev/train-llm-from-scratch</b></a><br><sub>A straightforward method for training your LLM, from downloading data to generating text.</sub></td>
-<td align="right"><b>13,918</b></td>
+<td align="right"><b>13,949</b></td>
 <td align="right">1,932</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c"><b>FareedKhan-dev/kimi-k3-in-c</b></a><br><sub>A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framew…</sub></td>
-<td align="right"><b>13,720</b></td>
-<td align="right">2,130</td>
+<td align="right"><b>13,782</b></td>
+<td align="right">2,138</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Turnitout-Humanizer"><b>AhmadHassan-BTed/Turnitout-Humanizer</b></a><br><sub>FREE FOREVER, NO LIMITS 100% Programmatic, Zero-AI Plagiarism Remover &amp; Similarity Evader. Bypass Turnitin, iThenticate…</sub></td>
-<td align="right"><b>13,274</b></td>
-<td align="right">398</td>
+<td align="right"><b>13,321</b></td>
+<td align="right">400</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Fractal-Compute-Orchestrations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fractal-Compute-Orchestrations/FractalWorkspace"><b>Fractal-Compute-Orchestrations/FractalWorkspace</b></a><br><sub>A unified ecosystem and workspace for large-scale federated learning of Large Models &amp; LLMS. Store compute as Wifi</sub></td>
-<td align="right"><b>9,089</b></td>
-<td align="right">17</td>
+<td align="right"><b>9,084</b></td>
+<td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Jantt"><b>AhmadHassan-BTed/Jantt</b></a><br><sub>Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencie…</sub></td>
-<td align="right"><b>6,225</b></td>
-<td align="right">44</td>
+<td align="right"><b>6,232</b></td>
+<td align="right">47</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/NaSuno-SongHumanizer"><b>AhmadHassan-BTed/NaSuno-SongHumanizer</b></a><br><sub>AI audio watermark removal &amp; forensic anti-attribution toolkit. Neutralizes Suno, Udio, and neural fingerprints with IS…</sub></td>
-<td align="right"><b>5,915</b></td>
-<td align="right">9</td>
+<td align="right"><b>5,914</b></td>
+<td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/OpenHeart"><b>AhmadHassan-BTed/OpenHeart</b></a><br><sub>Succinct Compositional Program Graph (SCPG) static analysis engine &amp; 14-diagram UML generator in Rust.</sub></td>
-<td align="right"><b>5,865</b></td>
-<td align="right">5</td>
+<td align="right"><b>5,862</b></td>
+<td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Coldimail"><b>byted-technologies/Coldimail</b></a><br><sub>Intelligent faculty outreach and research matching for prospective graduate applicants</sub></td>
-<td align="right"><b>5,858</b></td>
+<td align="right"><b>5,855</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/SilentSniffer"><b>AhmadHassan-BTed/SilentSniffer</b></a><br><sub>A professional, high-fidelity de-anonymization and vulnerability diagnostic framework. Features a zero-coupling modular…</sub></td>
-<td align="right"><b>5,795</b></td>
-<td align="right">4</td>
+<td align="right"><b>5,791</b></td>
+<td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter"><b>AhmadHassan-BTed/AutoSwarm-Shadow-Adapter</b></a><br><sub>Zero-modification Human-in-the-Loop adapter for OpenOPC&#39;s agentic DAG runtime.</sub></td>
-<td align="right"><b>5,115</b></td>
+<td align="right"><b>5,111</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/B"><b>AhmadHassan-BTed/B</b></a><br><sub>An autonomous, context-aware AI desktop companion. Built with Python, featuring real-time screen vision, custom ONNX vo…</sub></td>
-<td align="right"><b>5,113</b></td>
+<td align="right"><b>5,110</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
@@ -130,63 +130,63 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Fractal-Compute-Orchestrations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fractal-Compute-Orchestrations/FractalCore"><b>Fractal-Compute-Orchestrations/FractalCore</b></a><br><sub>The central nervous system and backend orchestrator for Fractal. It handles multi-tenant task scheduling, real-time TFL…</sub></td>
-<td align="right"><b>4,896</b></td>
+<td align="right"><b>4,893</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/AhSilence"><b>AhmadHassan-BTed/AhSilence</b></a><br><sub>An open-source Android Active Noise Cancellation (ANC) engine. Leveraging low-latency DSP to neutralize environmental h…</sub></td>
-<td align="right"><b>4,884</b></td>
-<td align="right">38</td>
+<td align="right"><b>4,883</b></td>
+<td align="right">39</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/CursedTomorrow"><b>AhmadHassan-BTed/CursedTomorrow</b></a><br><sub>A 2D horror-survival and escape game built from scratch in C++. Navigate unsettling levels, survive the glitches, and e…</sub></td>
-<td align="right"><b>4,858</b></td>
+<td align="right"><b>4,855</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/all-agentic-architectures"><b>FareedKhan-dev/all-agentic-architectures</b></a><br><sub>35 production-grade agentic AI architectures (Reflexion, LATS, GraphRAG, MemGPT, Voyager, BrowserAgent, ...) — a Python…</sub></td>
-<td align="right"><b>4,812</b></td>
+<td align="right"><b>4,818</b></td>
 <td align="right">808</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Fractal-Compute-Orchestrations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fractal-Compute-Orchestrations/FractalAndroid"><b>Fractal-Compute-Orchestrations/FractalAndroid</b></a><br><sub>A human-centric, resource-aware Android node for edge computing and federated learning. Orchestrates distributed intell…</sub></td>
-<td align="right"><b>4,788</b></td>
+<td align="right"><b>4,786</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/RoseWish"><b>AhmadHassan-BTed/RoseWish</b></a><br><sub>A heartfelt, interactive narrative mini-game built in Python for Rose Day. Features custom entities, a dynamic dialogue…</sub></td>
-<td align="right"><b>4,734</b></td>
+<td align="right"><b>4,730</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Ledgerify"><b>AhmadHassan-BTed/Ledgerify</b></a><br><sub>Shopify Excel Ledger intelligence platform with dark aesthetic, multi-sheet workbook analysis, 7 departmental dashboard…</sub></td>
-<td align="right"><b>4,691</b></td>
+<td align="right"><b>4,688</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/SoulMatrix"><b>AhmadHassan-BTed/SoulMatrix</b></a><br><sub>Interactive Destiny Matrix (Soul Blueprint) live reading dashboard and popup Script Board with real-time screen sync, c…</sub></td>
-<td align="right"><b>4,667</b></td>
+<td align="right"><b>4,664</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/ShopifyAutoAuth"><b>AhmadHassan-BTed/ShopifyAutoAuth</b></a><br><sub>Enterprise-grade Shopify Admin API authentication adapter — OAuth 2.0 Client Credentials Grant with automatic token ref…</sub></td>
-<td align="right"><b>4,634</b></td>
+<td align="right"><b>4,631</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -200,106 +200,106 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/CoDiver"><b>AhmadHassan-BTed/CoDiver</b></a><br><sub>An advanced, unified platform for code quality, architectural metrics, and Agile analytics. Features Python AST parsing…</sub></td>
-<td align="right"><b>4,587</b></td>
+<td align="right"><b>4,584</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/ThreadRace"><b>AhmadHassan-BTed/ThreadRace</b></a><br><sub>Quantifying the pulse of parallelism: A C++ concurrency telemetry framework measuring the human-perceived efficiency of…</sub></td>
-<td align="right"><b>4,586</b></td>
+<td align="right"><b>4,583</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/MotionShot"><b>AhmadHassan-BTed/MotionShot</b></a><br><sub>Camera app that freezes fast motion sequences into a single stroboscopic photo; powered by on-device computer vision, 2…</sub></td>
-<td align="right"><b>4,569</b></td>
+<td align="right"><b>4,567</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Noria"><b>AhmadHassan-BTed/Noria</b></a><br><sub>An agentic extractor for messaging platforms. Noria receives messages &amp; URLs via chat; scrapes web data to evaluate the…</sub></td>
-<td align="right"><b>4,564</b></td>
+<td align="right"><b>4,562</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/LichArch"><b>AhmadHassan-BTed/LichArch</b></a><br><sub>Hyper-optimized dark theme suite, native KWin gesture engine, and automated setup launcher for KDE Plasma 6 on Arch Lin…</sub></td>
-<td align="right"><b>4,547</b></td>
+<td align="right"><b>4,545</b></td>
 <td align="right">0</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/haris-musa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haris-musa/excel-mcp-server"><b>haris-musa/excel-mcp-server</b></a><br><sub>Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and form…</sub></td>
-<td align="right"><b>4,443</b></td>
-<td align="right">526</td>
+<td align="right"><b>4,449</b></td>
+<td align="right">534</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/r0oth3x49.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0oth3x49/ghauri"><b>r0oth3x49/ghauri</b></a><br><sub>An advanced cross-platform tool that automates the process of detecting and exploiting SQL injection security flaws</sub></td>
-<td align="right"><b>4,117</b></td>
-<td align="right">424</td>
+<td align="right"><b>4,120</b></td>
+<td align="right">425</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/JinaClip"><b>AhmadHassan-BTed/JinaClip</b></a><br><sub>Professional-grade, local-first browser extension that transforms any webpage into high-fidelity, LLM-friendly Markdown…</sub></td>
-<td align="right"><b>4,109</b></td>
+<td align="right"><b>4,107</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Darkument"><b>AhmadHassan-BTed/Darkument</b></a><br><sub>A sleek, privacy-focused browser extension that brings a native dark mode experience to online documents. Built with cl…</sub></td>
-<td align="right"><b>3,962</b></td>
+<td align="right"><b>3,960</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Whatscrapper"><b>AhmadHassan-BTed/Whatscrapper</b></a><br><sub>WhatsApp Channel Observer — Hexagonal architecture with SQLite WAL queue, pluggable drivers, atomic Excel/JSONL sinks,…</sub></td>
-<td align="right"><b>3,938</b></td>
+<td align="right"><b>3,937</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Attendify"><b>AhmadHassan-BTed/Attendify</b></a><br><sub>A human-centric Attendance &amp; Leave Management Portal built with PHP, MySQL, and ag-Grid. #php #mysql #javascript #css #…</sub></td>
-<td align="right"><b>3,913</b></td>
+<td align="right"><b>3,911</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite"><b>AhmadHassan-BTed/PortfolioWebsite</b></a><br><sub>My personal website showcasing my work in Software Engineering and Graphic Design. A simple, multi-page static site bui…</sub></td>
-<td align="right"><b>3,902</b></td>
+<td align="right"><b>3,901</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/EQAI"><b>AhmadHassan-BTed/EQAI</b></a><br><sub>A highly specialized reverse-engineering pipeline designed to structurally transplant original Vanilla character models…</sub></td>
-<td align="right"><b>3,899</b></td>
+<td align="right"><b>3,897</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Parchment"><b>AhmadHassan-BTed/Parchment</b></a><br><sub>A soulful, production-grade PDF reader for Android featuring a &quot;Warm Paper&quot; aesthetic, gesture-driven interface, and a…</sub></td>
-<td align="right"><b>3,564</b></td>
-<td align="right">1</td>
+<td align="right"><b>3,562</b></td>
+<td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tkarim45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkarim45/Beginner-Data-Science-Projects"><b>tkarim45/Beginner-Data-Science-Projects</b></a><br><sub>This repository is a curated collection of hands-on data science projects tailored for beginners. Whether you&#39;re just s…</sub></td>
-<td align="right"><b>3,438</b></td>
-<td align="right">616</td>
+<td align="right"><b>3,441</b></td>
+<td align="right">615</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 611 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 611 stars; 150 attributed candidates are tracked.
 - 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

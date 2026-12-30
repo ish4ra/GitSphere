@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/hpneo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hpneo/gmaps"><b>hpneo/gmaps</b></a> <sub>archived</sub><br><sub>the easiest way to use Google Maps</sub></td>
-<td align="right"><b>6,955</b></td>
+<td align="right"><b>6,953</b></td>
 <td align="right">1,229</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/planify"><b>alainm23/planify</b></a><br><sub>Task manager with Todoist, Nextcloud &amp; CalDAV support designed for GNOME</sub></td>
-<td align="right"><b>5,871</b></td>
-<td align="right">358</td>
+<td align="right"><b>5,875</b></td>
+<td align="right">357</td>
 <td>Vala</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dcajasn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dcajasn/Riskfolio-Lib"><b>dcajasn/Riskfolio-Lib</b></a><br><sub>Portfolio Optimization in Python</sub></td>
-<td align="right"><b>4,712</b></td>
-<td align="right">761</td>
+<td align="right"><b>4,731</b></td>
+<td align="right">766</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/firefox-gnome-theme"><b>rafaelmardojai/firefox-gnome-theme</b></a><br><sub>A GNOME👣 theme for Firefox🔥</sub></td>
-<td align="right"><b>3,929</b></td>
-<td align="right">179</td>
+<td align="right"><b>3,928</b></td>
+<td align="right">178</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C | 4 | ██▎ | 1.5k | #31 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
 | Swift | 4 | ██▎ | 1.3k | #25 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
 | No language detected | 4 | ██▎ | 1.2k | #36 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
-| C++ | 3 | █▊ | 8.2k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
+| C++ | 3 | █▊ | 8.3k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
 | Kotlin | 3 | █▊ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |
 | HTML | 3 | █▊ | 1.8k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | Jupyter Notebook | 3 | █▊ | 1.3k | #18 <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience">DataScienceResearchPeru/OpenSource-Road…</a> |

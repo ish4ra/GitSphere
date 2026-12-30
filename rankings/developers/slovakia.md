@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/ilyar"><img src="https://avatars.githubusercontent.com/u/761285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyar"><b>Ilyar</b></a><br><sub>&#64;ilyar</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">260</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/zpl-zak"><img src="https://avatars.githubusercontent.com/u/9026786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zpl-zak"><b>Dominik Madarász</b></a><br><sub>&#64;zpl-zak</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">130</td>
 <td><sub>Slovakia, Zvolen</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/ilyar"><img src="https://avatars.githubusercontent.com/u/761285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyar"><b>Ilyar</b></a><br><sub>&#64;ilyar</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">260</td>
-<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -832,12 +832,12 @@
 | 198 | [Anton Dmitriev](https://github.com/admtrv) <sub>&#64;admtrv</sub> | **44** | 33 | <sub>Bratislava, Slovakia</sub> |
 | 199 | [Adam Slatinský](https://github.com/slatinsky) <sub>&#64;slatinsky</sub> | **44** | 22 | <sub>Bratislava, Slovakia</sub> |
 | 200 | [Martin Litvaj](https://github.com/mlitvaj) <sub>&#64;mlitvaj</sub> | **44** | 20 | <sub>Slovakia</sub> |
-| 201 | [Samuel](https://github.com/xar) <sub>&#64;xar</sub> | **43** | 108 | <sub>Bratislava</sub> |
-| 202 | [Ján Mochňak](https://github.com/mochja) <sub>&#64;mochja</sub> | **43** | 42 | <sub>Slovakia</sub> |
-| 203 | [Tomáš Kováčik](https://github.com/TomasKovyKovacik) <sub>&#64;TomasKovyKovacik</sub> | **43** | 35 | <sub>Bratislava</sub> |
-| 204 | [Tomáš Kramár](https://github.com/kremso) <sub>&#64;kremso</sub> | **43** | 29 | <sub>Bratislava, Slovakia</sub> |
-| 205 | [Tomas Bosak](https://github.com/yojimbo87) <sub>&#64;yojimbo87</sub> | **43** | 29 | <sub>Cicmany, Slovakia</sub> |
-| 206 | [Tomas Klaen](https://github.com/tomasklaen) <sub>&#64;tomasklaen</sub> | **43** | 14 | <sub>Slovakia</sub> |
+| 201 | [Tomas Klaen](https://github.com/tomasklaen) <sub>&#64;tomasklaen</sub> | **44** | 14 | <sub>Slovakia</sub> |
+| 202 | [Samuel](https://github.com/xar) <sub>&#64;xar</sub> | **43** | 108 | <sub>Bratislava</sub> |
+| 203 | [Ján Mochňak](https://github.com/mochja) <sub>&#64;mochja</sub> | **43** | 42 | <sub>Slovakia</sub> |
+| 204 | [Tomáš Kováčik](https://github.com/TomasKovyKovacik) <sub>&#64;TomasKovyKovacik</sub> | **43** | 35 | <sub>Bratislava</sub> |
+| 205 | [Tomáš Kramár](https://github.com/kremso) <sub>&#64;kremso</sub> | **43** | 29 | <sub>Bratislava, Slovakia</sub> |
+| 206 | [Tomas Bosak](https://github.com/yojimbo87) <sub>&#64;yojimbo87</sub> | **43** | 29 | <sub>Cicmany, Slovakia</sub> |
 | 207 | [Slavomir Hudak](https://github.com/besnik) <sub>&#64;besnik</sub> | **43** | 13 | <sub>Bratislava, Slovakia</sub> |
 | 208 | [Samuel Pastva](https://github.com/daemontus) <sub>&#64;daemontus</sub> | **42** | 72 | <sub>Slovakia</sub> |
 | 209 | [Michal Jemala](https://github.com/michaljemala) <sub>&#64;michaljemala</sub> | **42** | 60 | <sub>Bratislava, Slovakia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

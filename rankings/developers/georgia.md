@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/databasus"><img src="https://avatars.githubusercontent.com/u/250606279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/databasus"><b>Databasus</b></a><br><sub>&#64;databasus</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">2</td>
+<td><sub>Tbilisi, Georgin</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/nikasakandelidze"><img src="https://avatars.githubusercontent.com/u/60848556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikasakandelidze"><b>sakana</b></a><br><sub>&#64;nikasakandelidze</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">70</td>
 <td><sub>Georgia,Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/databasus"><img src="https://avatars.githubusercontent.com/u/250606279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/databasus"><b>Databasus</b></a><br><sub>&#64;databasus</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">2</td>
-<td><sub>Tbilisi, Georgin</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,303 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 89 of 166 in round 2.
+- Organizations are excluded. 2,297 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 92 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

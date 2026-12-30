@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/schmmd"><img src="https://avatars.githubusercontent.com/u/954798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schmmd"><b>Michael Schmitz</b></a><br><sub>&#64;schmmd</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">66</td>
-<td><sub>Whidbey Island, WA</sub></td>
+<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">1</td>
+<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
+<td><a href="https://github.com/schmmd"><img src="https://avatars.githubusercontent.com/u/954798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schmmd"><b>Michael Schmitz</b></a><br><sub>&#64;schmmd</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">1</td>
-<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
+<td align="right">65</td>
+<td><sub>Whidbey Island, WA</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">0</td>
 <td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
 </tr>
@@ -1673,7 +1673,7 @@
 | Island | 11 | ▌ | #49 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
 | Dynamic Island | 10 | ▌ | #4 <a href="https://github.com/mecid">&#64;mecid</a> |
 | Akureyri | 8 | ▍ | #305 <a href="https://github.com/juanre">&#64;juanre</a> |
-| Whidbey Island | 7 | ▍ | #61 <a href="https://github.com/schmmd">&#64;schmmd</a> |
+| Whidbey Island | 7 | ▍ | #62 <a href="https://github.com/schmmd">&#64;schmmd</a> |
 | docks | 6 | ▎ | #6 <a href="https://github.com/eggchann">&#64;eggchann</a> |
 | Turtle Island | 6 | ▎ | #215 <a href="https://github.com/joshseyda">&#64;joshseyda</a> |
 | Canary Island | 6 | ▎ | #242 <a href="https://github.com/RubenZagon">&#64;RubenZagon</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,285 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 65 of 107 in round 1.
+- Organizations are excluded. 2,278 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 68 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

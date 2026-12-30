@@ -32,22 +32,22 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
-<td align="right"><b>15,877</b></td>
+<td align="right"><b>15,883</b></td>
 <td align="right">1,118</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/semaphoreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semaphoreui/semaphore"><b>semaphoreui/semaphore</b></a><br><sub>Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.</sub></td>
-<td align="right"><b>14,646</b></td>
-<td align="right">1,380</td>
+<td align="right"><b>14,667</b></td>
+<td align="right">1,386</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/country-list"><b>umpirsky/country-list</b></a><br><sub>:globe&#95;with&#95;meridians: List of all countries with names and ISO 3166-1 codes in all languages and data formats.</sub></td>
 <td align="right"><b>5,251</b></td>
-<td align="right">1,511</td>
+<td align="right">1,508</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -59,16 +59,16 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DotNet-Developer-Roadmap"><b>milanm/DotNet-Developer-Roadmap</b></a><br><sub>The comprehensive .NET Developer Roadmap for 2026 by seniority level.</sub></td>
+<td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DotNet-Developer-Roadmap"><b>milanm/DotNet-Developer-Roadmap</b></a><br><sub>The comprehensive .NET Developer Roadmap for 2027 by seniority level.</sub></td>
 <td align="right"><b>3,782</b></td>
-<td align="right">440</td>
+<td align="right">441</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
-<td align="right"><b>3,381</b></td>
-<td align="right">92</td>
+<td align="right"><b>3,384</b></td>
+<td align="right">95</td>
 <td>Rust</td>
 </tr>
 <tr>

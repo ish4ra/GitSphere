@@ -32,22 +32,22 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/255kb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/255kb/stack-on-a-budget"><b>255kb/stack-on-a-budget</b></a><br><sub>A collection of services with great free tiers for developers on a budget. Sponsored by Mockoon, the best mock API tool…</sub></td>
-<td align="right"><b>12,505</b></td>
-<td align="right">680</td>
+<td align="right"><b>12,508</b></td>
+<td align="right">687</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/jesse-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesse-ai/jesse"><b>jesse-ai/jesse</b></a><br><sub>An advanced trading bot written in Python</sub></td>
-<td align="right"><b>8,947</b></td>
-<td align="right">1,307</td>
+<td align="right"><b>8,966</b></td>
+<td align="right">1,308</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mockoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mockoon/mockoon"><b>mockoon/mockoon</b></a><br><sub>Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open sourc…</sub></td>
-<td align="right"><b>8,523</b></td>
-<td align="right">498</td>
+<td align="right"><b>8,527</b></td>
+<td align="right">499</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Vedenin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vedenin/useful-java-links"><b>Vedenin/useful-java-links</b></a><br><sub>A list of useful Java frameworks, libraries, software and hello worlds examples</sub></td>
-<td align="right"><b>6,217</b></td>
+<td align="right"><b>6,219</b></td>
 <td align="right">1,192</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/qdm12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qdm12/ddns-updater"><b>qdm12/ddns-updater</b></a><br><sub>Container to update DNS records periodically with WebUI for many DNS providers</sub></td>
-<td align="right"><b>3,327</b></td>
-<td align="right">292</td>
+<td align="right"><b>3,332</b></td>
+<td align="right">295</td>
 <td>Go</td>
 </tr>
 <tr>

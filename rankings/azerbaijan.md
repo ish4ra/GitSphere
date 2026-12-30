@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/al1abb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/al1abb/invoify"><b>al1abb/invoify</b></a><br><sub>An invoice generator app built using Next.js, Typescript, and Shadcn</sub></td>
-<td align="right"><b>6,415</b></td>
-<td align="right">763</td>
+<td align="right"><b>6,416</b></td>
+<td align="right">764</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/epoint-sandbox"><b>martian56/epoint-sandbox</b></a><br><sub>epoint.az ödəniş gateway-inin lokal sandbox-u. Bir konteynerdə: API, ödəniş səhifəsi, callback-lər və dashboard.</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>

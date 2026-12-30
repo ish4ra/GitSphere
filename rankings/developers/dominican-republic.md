@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/francisbrito"><img src="https://avatars.githubusercontent.com/u/2180822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisbrito"><b>Francis Brito</b></a><br><sub>&#64;francisbrito</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
@@ -760,9 +760,9 @@
 | 126 | [Leonel A. Santiago Báez](https://github.com/LeonelSantiago) <sub>&#64;LeonelSantiago</sub> | **45** | 17 | <sub>Dominican Republic</sub> |
 | 127 | [Luis J. Santana](https://github.com/LuisJosueSantanaPerez) <sub>&#64;LuisJosueSantanaPerez</sub> | **44** | 119 | <sub>Dominican Republic</sub> |
 | 128 | [Alberto J. Estrella](https://github.com/aflorenzan) <sub>&#64;aflorenzan</sub> | **44** | 17 | <sub>Dominican Republic</sub> |
-| 129 | [𝖡𝗋𝖾𝖽𝖺𝗅𝗂𝗌 𝖦𝖺𝗎𝗍𝗋𝖾𝖺𝗎𝗑 (𝖫…](https://github.com/li-future-builder) <sub>&#64;li-future-builder</sub> | **44** | 12 | <sub>Dominican Republic 🇩🇴</sub> |
-| 130 | [Indiana Lora](https://github.com/IndianaLora) <sub>&#64;IndianaLora</sub> | **43** | 36 | <sub>Dominican Republic</sub> |
-| 131 | [Carlos Valdez](https://github.com/carlosvq) <sub>&#64;carlosvq</sub> | **43** | 21 | <sub>Dominican Republic</sub> |
+| 129 | [Indiana Lora](https://github.com/IndianaLora) <sub>&#64;IndianaLora</sub> | **43** | 36 | <sub>Dominican Republic</sub> |
+| 130 | [Carlos Valdez](https://github.com/carlosvq) <sub>&#64;carlosvq</sub> | **43** | 21 | <sub>Dominican Republic</sub> |
+| 131 | [𝖡𝗋𝖾𝖽𝖺𝗅𝗂𝗌 𝖦𝖺𝗎𝗍𝗋𝖾𝖺𝗎𝗑 (𝖫…](https://github.com/li-future-builder) <sub>&#64;li-future-builder</sub> | **43** | 12 | <sub>Dominican Republic 🇩🇴</sub> |
 | 132 | [Eduardo Veras](https://github.com/Eduardoveras) <sub>&#64;Eduardoveras</sub> | **42** | 51 | <sub>Dominican Republic</sub> |
 | 133 | [Clovis Ramírez](https://github.com/clovis1122) <sub>&#64;clovis1122</sub> | **42** | 48 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 134 | [Gerzon Z.](https://github.com/gerzonc) <sub>&#64;gerzonc</sub> | **42** | 37 | <sub>Dominican Republic</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 124 of 134 in round 1.
+- Organizations are excluded. 2,036 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 127 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -39,42 +39,42 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/maurosoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maurosoria/dirsearch"><b>maurosoria/dirsearch</b></a><br><sub>Web path scanner</sub></td>
-<td align="right"><b>15,202</b></td>
-<td align="right">2,470</td>
+<td align="right"><b>15,207</b></td>
+<td align="right">2,472</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/guarinogabriel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guarinogabriel/Mac-CLI"><b>guarinogabriel/Mac-CLI</b></a><br><sub> macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line…</sub></td>
-<td align="right"><b>9,142</b></td>
+<td align="right"><b>9,139</b></td>
 <td align="right">327</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Mango.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mango/slideout"><b>Mango/slideout</b></a><br><sub>A touch slideout navigation menu for your mobile web apps.</sub></td>
-<td align="right"><b>7,853</b></td>
+<td align="right"><b>7,852</b></td>
 <td align="right">1,101</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/anaibol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaibol/awesome-serverless"><b>anaibol/awesome-serverless</b></a><br><sub>:cloud: A curated list of awesome services, solutions and resources for serverless / nobackend applications.</sub></td>
-<td align="right"><b>7,585</b></td>
-<td align="right">757</td>
+<td align="right"><b>7,587</b></td>
+<td align="right">761</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/software-papers"><b>facundoolano/software-papers</b></a><br><sub>📚 A curated list of papers for Software Engineers</sub></td>
-<td align="right"><b>6,646</b></td>
+<td align="right"><b>6,645</b></td>
 <td align="right">341</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/devlooped.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlooped/moq"><b>devlooped/moq</b></a><br><sub>The most popular and friendly mocking framework for .NET</sub></td>
-<td align="right"><b>6,406</b></td>
+<td align="right"><b>6,407</b></td>
 <td align="right">827</td>
 <td>C#</td>
 </tr>
@@ -82,63 +82,63 @@
 <td align="right">9</td>
 <td><img src="https://github.com/norman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/norman/friendly_id"><b>norman/friendly&#95;id</b></a><br><sub>FriendlyId is the “Swiss Army bulldozer” of slugging and permalink plugins for ActiveRecord. It allows you to create pr…</sub></td>
 <td align="right"><b>6,216</b></td>
-<td align="right">589</td>
+<td align="right">590</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/gerardog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardog/gsudo"><b>gerardog/gsudo</b></a><br><sub>Sudo for Windows</sub></td>
-<td align="right"><b>6,097</b></td>
+<td align="right"><b>6,096</b></td>
 <td align="right">165</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/sammwyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sammwyy/MikuMikuBeam"><b>sammwyy/MikuMikuBeam</b></a><br><sub>An open-source network stresser tool but it&#39;s Hatsune Miku</sub></td>
-<td align="right"><b>5,891</b></td>
-<td align="right">533</td>
+<td align="right"><b>5,892</b></td>
+<td align="right">532</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/andmarti1424.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andmarti1424/sc-im"><b>andmarti1424/sc-im</b></a><br><sub>sc-im - Spreadsheet Calculator Improvised -- An ncurses spreadsheet program for terminal</sub></td>
-<td align="right"><b>5,735</b></td>
-<td align="right">236</td>
+<td align="right"><b>5,738</b></td>
+<td align="right">237</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benjamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjamine/jsondiffpatch"><b>benjamine/jsondiffpatch</b></a><br><sub>Diff &amp; patch JavaScript objects</sub></td>
 <td align="right"><b>5,354</b></td>
-<td align="right">504</td>
+<td align="right">503</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/andresriancho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresriancho/w3af"><b>andresriancho/w3af</b></a><br><sub>w3af: web application attack and audit framework, the open source web vulnerability scanner.</sub></td>
-<td align="right"><b>4,918</b></td>
+<td align="right"><b>4,917</b></td>
 <td align="right">1,238</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/es6"><b>bevacqua/es6</b></a><br><sub>:star2: ES6 Overview in 350 Bullet Points</sub></td>
-<td align="right"><b>4,263</b></td>
+<td align="right"><b>4,262</b></td>
 <td align="right">254</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/flesler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flesler/jquery.scrollTo"><b>flesler/jquery.scrollTo</b></a><br><sub>Lightweight, cross-browser and highly customizable animated scrolling with jQuery</sub></td>
-<td align="right"><b>3,643</b></td>
+<td align="right"><b>3,642</b></td>
 <td align="right">990</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/pazguille.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pazguille/offline-first"><b>pazguille/offline-first</b></a><br><sub>:electric&#95;plug: Everything you need to know to create offline-first web apps.</sub></td>
-<td align="right"><b>3,333</b></td>
-<td align="right">197</td>
+<td align="right"><b>3,334</b></td>
+<td align="right">198</td>
 <td>—</td>
 </tr>
 <tr>

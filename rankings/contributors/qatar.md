@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 946</sub> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 947</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>946</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;146k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>947</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;146k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
 
 </div>
 
@@ -44,48 +44,48 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/mesuef1974"><img src="https://avatars.githubusercontent.com/u/187679855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mesuef1974"><b>sufian mesuef</b></a><br><sub>&#64;mesuef1974 · 2 followers</sub></td>
+<td align="right"><b>9,896</b></td>
+<td align="right">6,912</td>
+<td align="right">2,930</td>
+<td align="right">3</td>
+<td align="right">32</td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><a href="https://github.com/Ajmalpshaik"><img src="https://avatars.githubusercontent.com/u/41320680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ajmalpshaik"><b>AjmalPS</b></a><br><sub>&#64;Ajmalpshaik · 7 followers</sub></td>
+<td align="right"><b>8,374</b></td>
+<td align="right">4,915</td>
+<td align="right">1,989</td>
+<td align="right">1</td>
+<td align="right">1,463</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/Snowy7"><img src="https://avatars.githubusercontent.com/u/97126807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Snowy7"><b>Snowy</b></a><br><sub>&#64;Snowy7 · 24 followers</sub></td>
-<td align="right"><b>9,885</b></td>
-<td align="right">9,174</td>
+<td align="right"><b>6,849</b></td>
+<td align="right">6,139</td>
 <td align="right">646</td>
 <td align="right">29</td>
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">4</td>
-<td><a href="https://github.com/mesuef1974"><img src="https://avatars.githubusercontent.com/u/187679855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mesuef1974"><b>sufian mesuef</b></a><br><sub>&#64;mesuef1974 · 2 followers</sub></td>
-<td align="right"><b>9,882</b></td>
-<td align="right">6,904</td>
-<td align="right">2,924</td>
-<td align="right">3</td>
-<td align="right">32</td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/Ajmalpshaik"><img src="https://avatars.githubusercontent.com/u/41320680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ajmalpshaik"><b>AjmalPS</b></a><br><sub>&#64;Ajmalpshaik · 7 followers</sub></td>
-<td align="right"><b>6,050</b></td>
-<td align="right">3,421</td>
-<td align="right">1,811</td>
-<td align="right">1</td>
-<td align="right">811</td>
-</tr>
-<tr>
 <td align="right">6</td>
 <td><a href="https://github.com/aurangzaib048"><img src="https://avatars.githubusercontent.com/u/44493075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aurangzaib048"><b>Rana Aurangzaib</b></a><br><sub>&#64;aurangzaib048 · 38 followers</sub></td>
-<td align="right"><b>4,541</b></td>
-<td align="right">3,512</td>
-<td align="right">766</td>
-<td align="right">10</td>
+<td align="right"><b>4,600</b></td>
+<td align="right">3,562</td>
+<td align="right">776</td>
+<td align="right">9</td>
 <td align="right">244</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/itsarisid"><img src="https://avatars.githubusercontent.com/u/17760924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsarisid"><b>Sajid Khan</b></a><br><sub>&#64;itsarisid · 6 followers</sub></td>
-<td align="right"><b>3,636</b></td>
-<td align="right">3,607</td>
-<td align="right">12</td>
+<td align="right"><b>4,244</b></td>
+<td align="right">4,220</td>
+<td align="right">9</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–946
+### Ranks 101–947
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1604,7 +1604,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 751–946</b></summary>
+<summary><b>Ranks 751–947</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1804,6 +1804,7 @@
 | 944 | [oaomer](https://github.com/oaomer) <sub>&#64;oaomer</sub> | **1** | 0 | 0 | 0 | 0 |
 | 945 | [Shahana P N](https://github.com/SPN-tech) <sub>&#64;SPN-tech</sub> | **1** | 0 | 0 | 0 | 0 |
 | 946 | [Tejal Chaudhary](https://github.com/tejalchaudhary97) <sub>&#64;tejalchaudhary97</sub> | **1** | 0 | 0 | 0 | 0 |
+| 947 | [شراء اثاث مستعمل الطائف](https://github.com/usedfurnituresintaif-cmyk) <sub>&#64;usedfurnituresintaif-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1814,13 +1815,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [sufian mesuef](https://github.com/mesuef1974) <sub>&#64;mesuef1974</sub> | **2,924** | #4 |
-| 🥈 | [AjmalPS](https://github.com/Ajmalpshaik) <sub>&#64;Ajmalpshaik</sub> | **1,811** | #5 |
+| 🥇 | [sufian mesuef](https://github.com/mesuef1974) <sub>&#64;mesuef1974</sub> | **2,930** | #3 |
+| 🥈 | [AjmalPS](https://github.com/Ajmalpshaik) <sub>&#64;Ajmalpshaik</sub> | **1,989** | #4 |
 | 🥉 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **898** | #13 |
-| 4 | [Rana Aurangzaib](https://github.com/aurangzaib048) <sub>&#64;aurangzaib048</sub> | **766** | #6 |
+| 4 | [Rana Aurangzaib](https://github.com/aurangzaib048) <sub>&#64;aurangzaib048</sub> | **776** | #6 |
 | 5 | [Hussain Aminu](https://github.com/hussain4real) <sub>&#64;hussain4real</sub> | **698** | #8 |
 | 6 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **666** | #2 |
-| 7 | [Snowy](https://github.com/Snowy7) <sub>&#64;Snowy7</sub> | **646** | #3 |
+| 7 | [Snowy](https://github.com/Snowy7) <sub>&#64;Snowy7</sub> | **646** | #5 |
 | 8 | [Tamer](https://github.com/Tamoura) <sub>&#64;Tamoura</sub> | **593** | #10 |
 | 9 | [louay kashkool](https://github.com/kashkoool) <sub>&#64;kashkoool</sub> | **585** | #16 |
 | 10 | [Rafat A. Al Khashan](https://github.com/rafatahmed) <sub>&#64;rafatahmed</sub> | **290** | #9 |
@@ -1836,12 +1837,12 @@
 | 🥈 | [Atick Faisal](https://github.com/atick-faisal) <sub>&#64;atick-faisal</sub> | **192** | #33 |
 | 🥉 | [Asemerald](https://github.com/Asemerald) <sub>&#64;Asemerald</sub> | **62** | #51 |
 | 4 | [Erastus Kirui](https://github.com/Engineersticity) <sub>&#64;Engineersticity</sub> | **57** | #13 |
-| 5 | [Snowy](https://github.com/Snowy7) <sub>&#64;Snowy7</sub> | **29** | #3 |
+| 5 | [Snowy](https://github.com/Snowy7) <sub>&#64;Snowy7</sub> | **29** | #5 |
 | 6 | [Aliskhan Gazamatov](https://github.com/Aliskhan7) <sub>&#64;Aliskhan7</sub> | **16** | #441 |
 | 7 | [Ahmad Pathan](https://github.com/ahmaddpathan) <sub>&#64;ahmaddpathan</sub> | **13** | #214 |
-| 8 | [Rana Aurangzaib](https://github.com/aurangzaib048) <sub>&#64;aurangzaib048</sub> | **10** | #6 |
-| 9 | [Jana Hussien](https://github.com/jana-hussien) <sub>&#64;jana-hussien</sub> | **10** | #140 |
-| 10 | [muhamma4](https://github.com/Yasa-Khan) <sub>&#64;Yasa-Khan</sub> | **10** | #364 |
+| 8 | [Jana Hussien](https://github.com/jana-hussien) <sub>&#64;jana-hussien</sub> | **10** | #140 |
+| 9 | [muhamma4](https://github.com/Yasa-Khan) <sub>&#64;Yasa-Khan</sub> | **10** | #364 |
+| 10 | [Rana Aurangzaib](https://github.com/aurangzaib048) <sub>&#64;aurangzaib048</sub> | **9** | #6 |
 
 </details>
 
@@ -1850,7 +1851,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [AjmalPS](https://github.com/Ajmalpshaik) <sub>&#64;Ajmalpshaik</sub> | **811** | #5 |
+| 🥇 | [AjmalPS](https://github.com/Ajmalpshaik) <sub>&#64;Ajmalpshaik</sub> | **1,463** | #4 |
 | 🥈 | [Rafat A. Al Khashan](https://github.com/rafatahmed) <sub>&#64;rafatahmed</sub> | **412** | #9 |
 | 🥉 | [M.F.M Fazrin](https://github.com/nirzaf) <sub>&#64;nirzaf</sub> | **398** | #2 |
 | 4 | [Rana Aurangzaib](https://github.com/aurangzaib048) <sub>&#64;aurangzaib048</sub> | **244** | #6 |
@@ -1866,8 +1867,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,455 of 1,457 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,456 of 1,456 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 21 Dec 2026.

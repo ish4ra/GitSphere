@@ -32,50 +32,50 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/stascorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stascorp/rdpwrap"><b>stascorp/rdpwrap</b></a><br><sub>RDP Wrapper Library</sub></td>
-<td align="right"><b>17,090</b></td>
-<td align="right">4,076</td>
+<td align="right"><b>17,097</b></td>
+<td align="right">4,075</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/T8RIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T8RIN/ImageToolbox"><b>T8RIN/ImageToolbox</b></a><br><sub>🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools lik…</sub></td>
-<td align="right"><b>16,288</b></td>
-<td align="right">723</td>
+<td align="right"><b>16,353</b></td>
+<td align="right">728</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/nlp_course"><b>yandexdataschool/nlp&#95;course</b></a><br><sub>YSDA course in Natural Language Processing</sub></td>
-<td align="right"><b>10,826</b></td>
-<td align="right">2,786</td>
+<td align="right"><b>10,824</b></td>
+<td align="right">2,785</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/gixy"><b>yandex/gixy</b></a><br><sub>Nginx configuration static analyzer</sub></td>
-<td align="right"><b>8,545</b></td>
+<td align="right"><b>8,544</b></td>
 <td align="right">452</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/awesome-web-scraping"><b>lorien/awesome-web-scraping</b></a><br><sub>List of libraries, tools and APIs for web scraping and data processing.</sub></td>
-<td align="right"><b>8,304</b></td>
-<td align="right">1,007</td>
+<td align="right"><b>8,309</b></td>
+<td align="right">1,006</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyhalight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyhalight/voice-over-translation"><b>ilyhalight/voice-over-translation</b></a><br><sub>Смотрите видео на другом языке с закадровым переводом и субтитрами в любом браузере</sub></td>
-<td align="right"><b>7,907</b></td>
-<td align="right">471</td>
+<td align="right"><b>7,911</b></td>
+<td align="right">472</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/akopytov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akopytov/sysbench"><b>akopytov/sysbench</b></a><br><sub>Scriptable database and system performance benchmark</sub></td>
-<td align="right"><b>6,815</b></td>
-<td align="right">1,154</td>
+<td align="right"><b>6,814</b></td>
+<td align="right">1,155</td>
 <td>C</td>
 </tr>
 <tr>
@@ -88,21 +88,21 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dilame.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilame/instagram-private-api"><b>dilame/instagram-private-api</b></a><br><sub>NodeJS Instagram private API SDK. Written in TypeScript.</sub></td>
-<td align="right"><b>6,508</b></td>
-<td align="right">1,179</td>
+<td align="right"><b>6,509</b></td>
+<td align="right">1,177</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/NearDrop"><b>grishka/NearDrop</b></a><br><sub>An unofficial Google Nearby Share/Quick Share app for macOS</sub></td>
-<td align="right"><b>6,386</b></td>
-<td align="right">251</td>
+<td align="right"><b>6,388</b></td>
+<td align="right">252</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/enhorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enhorse/java-interview"><b>enhorse/java-interview</b></a><br><sub>Вопросы и ответы к интервью Java разработчика</sub></td>
-<td align="right"><b>6,238</b></td>
+<td align="right"><b>6,236</b></td>
 <td align="right">2,034</td>
 <td>Batchfile</td>
 </tr>
@@ -110,13 +110,13 @@
 <td align="right">13</td>
 <td><img src="https://github.com/foxcpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxcpp/maddy"><b>foxcpp/maddy</b></a><br><sub>✉️ Composable all-in-one mail server.</sub></td>
 <td align="right"><b>6,152</b></td>
-<td align="right">351</td>
+<td align="right">354</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vk-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vk-com/kphp-kdb"><b>vk-com/kphp-kdb</b></a><br><sub>VK-KittenPHP/DB/Engine suite</sub></td>
-<td align="right"><b>6,052</b></td>
+<td align="right"><b>6,051</b></td>
 <td align="right">211</td>
 <td>C</td>
 </tr>
@@ -130,15 +130,15 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/diimdeep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diimdeep/awesome-split-keyboards"><b>diimdeep/awesome-split-keyboards</b></a><br><sub>A collection of ergonomic split keyboards ⌨</sub></td>
-<td align="right"><b>5,913</b></td>
+<td align="right"><b>5,914</b></td>
 <td align="right">228</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/disintegration.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintegration/imaging"><b>disintegration/imaging</b></a><br><sub>Imaging is a simple image processing package for Go</sub></td>
-<td align="right"><b>5,771</b></td>
-<td align="right">490</td>
+<td align="right"><b>5,770</b></td>
+<td align="right">493</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -151,15 +151,15 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/tlbootcamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tlbootcamp/tlroadmap"><b>tlbootcamp/tlroadmap</b></a><br><sub>Тимлид – это ❄️, потому что в каждой компании он уникален и неповторим.</sub></td>
-<td align="right"><b>5,125</b></td>
+<td align="right"><b>5,126</b></td>
 <td align="right">490</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/antonkomarev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonkomarev/github-profile-views-counter"><b>antonkomarev/github-profile-views-counter</b></a><br><sub>It counts how many times your GitHub profile has been viewed. Free cloud micro-service.</sub></td>
-<td align="right"><b>5,095</b></td>
-<td align="right">427</td>
+<td align="right"><b>5,096</b></td>
+<td align="right">426</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -172,15 +172,15 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mailru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mailru/easyjson"><b>mailru/easyjson</b></a><br><sub>Fast JSON serializer for golang.</sub></td>
-<td align="right"><b>4,916</b></td>
-<td align="right">473</td>
+<td align="right"><b>4,915</b></td>
+<td align="right">474</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Aleksoid1978.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleksoid1978/MPC-BE"><b>Aleksoid1978/MPC-BE</b></a><br><sub>MPC-BE – универсальный проигрыватель аудио и видеофайлов для операционной системы Windows.</sub></td>
-<td align="right"><b>4,891</b></td>
-<td align="right">233</td>
+<td align="right"><b>4,908</b></td>
+<td align="right">237</td>
 <td>C</td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/emmetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmetio/emmet"><b>emmetio/emmet</b></a><br><sub>The essential toolkit for web-developers</sub></td>
 <td align="right"><b>4,538</b></td>
-<td align="right">512</td>
+<td align="right">515</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -207,21 +207,21 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/constverum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/constverum/ProxyBroker"><b>constverum/ProxyBroker</b></a><br><sub>Proxy &#91;Finder &#124; Checker &#124; Server&#93;. HTTP(S) &amp; SOCKS :performing&#95;arts:</sub></td>
-<td align="right"><b>4,179</b></td>
+<td align="right"><b>4,177</b></td>
 <td align="right">1,181</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/esokolov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esokolov/ml-course-hse"><b>esokolov/ml-course-hse</b></a><br><sub>Машинное обучение на ФКН ВШЭ</sub></td>
-<td align="right"><b>4,078</b></td>
+<td align="right"><b>4,081</b></td>
 <td align="right">1,262</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/exyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exyte/PopupView"><b>exyte/PopupView</b></a><br><sub>Toasts and popups library written with SwiftUI</sub></td>
-<td align="right"><b>4,066</b></td>
+<td align="right"><b>4,065</b></td>
 <td align="right">317</td>
 <td>Swift</td>
 </tr>
@@ -235,22 +235,22 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/olegos2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegos2/mobox"><b>olegos2/mobox</b></a> <sub>archived</sub></td>
-<td align="right"><b>3,768</b></td>
+<td align="right"><b>3,766</b></td>
 <td align="right">224</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/YaLM-100B"><b>yandex/YaLM-100B</b></a><br><sub>Pretrained language model with 100B parameters</sub></td>
-<td align="right"><b>3,747</b></td>
+<td align="right"><b>3,746</b></td>
 <td align="right">289</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/odyssey"><b>yandex/odyssey</b></a><br><sub>Scalable PostgreSQL connection manager</sub></td>
-<td align="right"><b>3,650</b></td>
-<td align="right">232</td>
+<td align="right"><b>3,651</b></td>
+<td align="right">234</td>
 <td>C</td>
 </tr>
 <tr>
@@ -263,42 +263,42 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/mailru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mailru/FileAPI"><b>mailru/FileAPI</b></a><br><sub>FileAPI — a set of javascript tools for working with files. Multiupload, drag&#39;n&#39;drop and chunked file upload. Images: c…</sub></td>
-<td align="right"><b>3,539</b></td>
+<td align="right"><b>3,538</b></td>
 <td align="right">446</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/sergiomarotco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiomarotco/Network-segmentation-cheat-sheet"><b>sergiomarotco/Network-segmentation-cheat-sheet</b></a><br><sub>Best practices for segmentation of the corporate network of any company</sub></td>
-<td align="right"><b>3,514</b></td>
+<td align="right"><b>3,517</b></td>
 <td align="right">284</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/perforator"><b>yandex/perforator</b></a><br><sub>Perforator is a cluster-wide continuous profiling tool designed for large data centers</sub></td>
-<td align="right"><b>3,436</b></td>
+<td align="right"><b>3,437</b></td>
 <td align="right">159</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/AlexanderPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderPro/SmartSystemMenu"><b>AlexanderPro/SmartSystemMenu</b></a><br><sub>SmartSystemMenu extends system menu of all windows in the system</sub></td>
+<td align="right"><b>3,390</b></td>
+<td align="right">179</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/nervgh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nervgh/angular-file-upload"><b>nervgh/angular-file-upload</b></a><br><sub>&#91;ALMOST NOT MAINTAINED&#93; Angular File Upload is a module for the AngularJS framework</sub></td>
 <td align="right"><b>3,384</b></td>
 <td align="right">1,096</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
-<td><img src="https://github.com/AlexanderPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderPro/SmartSystemMenu"><b>AlexanderPro/SmartSystemMenu</b></a><br><sub>SmartSystemMenu extends system menu of all windows in the system</sub></td>
-<td align="right"><b>3,382</b></td>
-<td align="right">179</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">40</td>
 <td><img src="https://github.com/InoriRus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InoriRus/Kyty"><b>InoriRus/Kyty</b></a><br><sub>PS4 &amp; PS5 emulator</sub></td>
-<td align="right"><b>3,316</b></td>
+<td align="right"><b>3,319</b></td>
 <td align="right">203</td>
 <td>C++</td>
 </tr>
@@ -748,7 +748,7 @@
 | Shell | 2 | █▏ | 6.3k | #31 <a href="https://github.com/olegos2/mobox">olegos2/mobox</a> |
 | Batchfile | 1 | ▋ | 6.2k | #12 <a href="https://github.com/enhorse/java-interview">enhorse/java-interview</a> |
 | Vue | 1 | ▋ | 5.1k | #19 <a href="https://github.com/tlbootcamp/tlroadmap">tlbootcamp/tlroadmap</a> |
-| C# | 1 | ▋ | 3.4k | #39 <a href="https://github.com/AlexanderPro/SmartSystemMenu">AlexanderPro/SmartSystemMenu</a> |
+| C# | 1 | ▋ | 3.4k | #38 <a href="https://github.com/AlexanderPro/SmartSystemMenu">AlexanderPro/SmartSystemMenu</a> |
 | Objective-C | 1 | ▋ | 2.8k | #43 <a href="https://github.com/kolyvan/kxmovie">kolyvan/kxmovie</a> |
 | TSQL | 1 | ▋ | 2.4k | #59 <a href="https://github.com/ktaranov/sqlserver-kit">ktaranov/sqlserver-kit</a> |
 | Lua | 1 | ▋ | 2.1k | #78 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |

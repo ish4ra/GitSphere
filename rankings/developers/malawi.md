@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/MalcolmorianVII"><img src="https://avatars.githubusercontent.com/u/67711995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MalcolmorianVII"><b>Belson Malcolm Kutambe</b></a><br><sub>&#64;MalcolmorianVII</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">32</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/melodykellys"><img src="https://avatars.githubusercontent.com/u/194480268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melodykellys"><b>Kelly</b></a><br><sub>&#64;melodykellys</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">23</td>
 <td><sub>Lilongwe Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/MalcolmorianVII"><img src="https://avatars.githubusercontent.com/u/67711995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MalcolmorianVII"><b>Belson Malcolm Kutambe</b></a><br><sub>&#64;MalcolmorianVII</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">32</td>
+<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1670,7 +1670,7 @@
 | Blantyre | 155 | ████▌ | #3 <a href="https://github.com/ACT91">&#64;ACT91</a> |
 | Mzuzu | 33 | █ | #12 <a href="https://github.com/i-christian">&#64;i-christian</a> |
 | Zomba | 27 | ▊ | #31 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
-| Lilongwe Malawi | 23 | ▋ | #17 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
+| Lilongwe Malawi | 23 | ▋ | #16 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
 | Blantyre Malawi | 12 | ▍ | #79 <a href="https://github.com/kosimasi">&#64;kosimasi</a> |
 | Mzuzu Malawi | 5 | ▏ | #28 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
 | University of Malawi | 3 | ▏ | #226 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |

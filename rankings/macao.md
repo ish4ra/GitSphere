@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/spiritLHLS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spiritLHLS/ecs"><b>spiritLHLS/ecs</b></a><br><sub>VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now…</sub></td>
-<td align="right"><b>7,405</b></td>
-<td align="right">560</td>
+<td align="right"><b>7,411</b></td>
+<td align="right">559</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Lienol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lienol/openwrt"><b>Lienol/openwrt</b></a><br><sub>Lienol&#39;s Modified OpenWrt source</sub></td>
 <td align="right"><b>3,659</b></td>
-<td align="right">1,739</td>
+<td align="right">1,737</td>
 <td>C</td>
 </tr>
 <tr>

@@ -24,9 +24,9 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><img src="https://github.com/vAPI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vAPI-Network/vapi-network"><b>vAPI-Network/vapi-network</b></a><br><sub>Buyer-controlled client for x402 API payments in USDC on Base.</sub></td>
-<td align="right"><b>6,832</b></td>
-<td align="right">246</td>
+<td><img src="https://github.com/vAPI-Network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vAPI-Network/vapi-network"><b>vAPI-Network/vapi-network</b></a><br><sub>Open-source client for AI agents on vAPI: post tasks, do work and get paid from USDC escrow, pay x402 APIs and buy mode…</sub></td>
+<td align="right"><b>6,870</b></td>
+<td align="right">249</td>
 <td>TypeScript</td>
 </tr>
 <tr>

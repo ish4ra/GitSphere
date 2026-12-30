@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/antonbabenko"><img src="https://avatars.githubusercontent.com/u/393243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonbabenko"><b>Anton Babenko</b></a><br><sub>&#64;antonbabenko</sub></td>
-<td align="right"><b>5,658</b></td>
+<td align="right"><b>5,657</b></td>
 <td align="right">47</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/AndyMik90"><img src="https://avatars.githubusercontent.com/u/119136210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyMik90"><b>André Mikalsen</b></a><br><sub>&#64;AndyMik90</sub></td>
-<td align="right"><b>562</b></td>
+<td align="right"><b>561</b></td>
 <td align="right">4</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -911,7 +911,7 @@
 | 269 | [Bernhard Richter](https://github.com/seesharper) <sub>&#64;seesharper</sub> | **151** | 183 | <sub>Norway</sub> |
 | 270 | [Tor Hveem](https://github.com/torhve) <sub>&#64;torhve</sub> | **151** | 70 | <sub>Norway</sub> |
 | 271 | [Jo Kristian Bergum](https://github.com/jobergum) <sub>&#64;jobergum</sub> | **151** | 8 | <sub>Trondheim</sub> |
-| 272 | [Sigbjørn Skjæret](https://github.com/CISC) <sub>&#64;CISC</sub> | **149** | 15 | <sub>Norway</sub> |
+| 272 | [Sigbjørn Skjæret](https://github.com/CISC) <sub>&#64;CISC</sub> | **150** | 15 | <sub>Norway</sub> |
 | 273 | [Mårten Rånge](https://github.com/mrange) <sub>&#64;mrange</sub> | **148** | 198 | <sub>Norway</sub> |
 | 274 | [Eirik Brandtzæg](https://github.com/eirikb) <sub>&#64;eirikb</sub> | **148** | 119 | <sub>Ålesund, Norway</sub> |
 | 275 | [Stian Håklev](https://github.com/houshuang) <sub>&#64;houshuang</sub> | **147** | 189 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

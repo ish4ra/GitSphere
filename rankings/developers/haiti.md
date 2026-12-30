@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/valabre"><img src="https://avatars.githubusercontent.com/u/25142617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valabre"><b>Vivien Alabre</b></a><br><sub>&#64;valabre</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">11</td>
+<td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/djefferson-saintilus"><img src="https://avatars.githubusercontent.com/u/35054290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djefferson-saintilus"><b>Djefferson Saintilus</b></a><br><sub>&#64;djefferson-saintilus</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">33</td>
 <td><sub>haiti</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/valabre"><img src="https://avatars.githubusercontent.com/u/25142617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valabre"><b>Vivien Alabre</b></a><br><sub>&#64;valabre</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">11</td>
-<td><sub>Haiti</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

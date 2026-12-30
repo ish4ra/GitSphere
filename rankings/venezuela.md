@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/lsp-zero.nvim"><b>VonHeikemen/lsp-zero.nvim</b></a><br><sub>A starting point to setup some lsp related features in neovim.</sub></td>
-<td align="right"><b>3,958</b></td>
+<td align="right"><b>3,957</b></td>
 <td align="right">88</td>
 <td>Lua</td>
 </tr>
