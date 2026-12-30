@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>29,037</b></td>
+<td align="right"><b>29,040</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,824</b></td>
+<td align="right"><b>1,827</b></td>
 <td align="right">30</td>
 <td><sub>Belarus</sub></td>
 </tr>

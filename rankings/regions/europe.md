@@ -38,16 +38,16 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,077</b> | 🇨🇭 <a href="../developers/switzerland.md">Switzerland</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,299</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,081</b> | 🇨🇭 <a href="../developers/switzerland.md">Switzerland</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,332</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/4921183?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a> <sub>&#64;nilbuild</sub> | <b>41,725</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/42698533?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kunal-kushwaha"><b>Kunal Kushwaha</b></a> <sub>&#64;kunal-kushwaha</sub> | <b>38,553</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/17043402?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mouredev"><b>Brais Moure</b></a> <sub>&#64;mouredev</sub> | <b>38,395</b> | 🇪🇸 <a href="../developers/spain.md">Spain</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/24898559?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a> <sub>&#64;adrianhajdin</sub> | <b>37,593</b> | 🇭🇷 <a href="../developers/croatia.md">Croatia</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/42698533?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kunal-kushwaha"><b>Kunal Kushwaha</b></a> <sub>&#64;kunal-kushwaha</sub> | <b>38,552</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/17043402?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mouredev"><b>Brais Moure</b></a> <sub>&#64;mouredev</sub> | <b>38,397</b> | 🇪🇸 <a href="../developers/spain.md">Spain</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/24898559?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a> <sub>&#64;adrianhajdin</sub> | <b>37,594</b> | 🇭🇷 <a href="../developers/croatia.md">Croatia</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/65632?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/antirez"><b>Salvatore Sanfilippo</b></a> <sub>&#64;antirez</sub> | <b>33,194</b> | 🇮🇹 <a href="../developers/italy.md">Italy</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/9838872?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/iamshaunjp"><b>Shaun</b></a> <sub>&#64;iamshaunjp</sub> | <b>32,599</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/18718850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann"><b>Jonas Schmedtmann</b></a> <sub>&#64;jonasschmedtmann</sub> | <b>29,131</b> | 🇵🇹 <a href="../developers/portugal.md">Portugal</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/57312267?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a> <sub>&#64;BEPb</sub> | <b>29,037</b> | 🇧🇾 <a href="../developers/belarus.md">Belarus</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/57312267?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a> <sub>&#64;BEPb</sub> | <b>29,040</b> | 🇧🇾 <a href="../developers/belarus.md">Belarus</a> |
 
 ### 🔥 Top contributors in Europe
 

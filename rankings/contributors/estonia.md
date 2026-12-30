@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;545k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;546k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/EE.json">JSON</a>
 
 </div>
 
@@ -314,6 +314,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov · 126 followers</sub></td>
+<td align="right"><b>3,195</b></td>
+<td align="right">2,627</td>
+<td align="right">367</td>
+<td align="right">81</td>
+<td align="right">113</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/kpavlov"><img src="https://avatars.githubusercontent.com/u/1517853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpavlov"><b>Konstantin Pavlov</b></a><br><sub>&#64;kpavlov · 130 followers</sub></td>
 <td align="right"><b>3,065</b></td>
 <td align="right">1,503</td>
@@ -322,22 +331,13 @@
 <td align="right">148</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/tot-ra"><img src="https://avatars.githubusercontent.com/u/445122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tot-ra"><b>Artjom Kurapov</b></a><br><sub>&#64;tot-ra · 47 followers</sub></td>
 <td align="right"><b>3,013</b></td>
 <td align="right">2,783</td>
 <td align="right">201</td>
 <td align="right">1</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov · 126 followers</sub></td>
-<td align="right"><b>3,009</b></td>
-<td align="right">2,436</td>
-<td align="right">373</td>
-<td align="right">82</td>
-<td align="right">111</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1352,16 +1352,16 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 501 | [Maciej Szlosarczyk](https://github.com/maciej-szlosarczyk) <sub>&#64;maciej-szlosarczyk</sub> | **98** | 42 | 13 | 39 | 3 |
 | 502 | [Geof](https://github.com/geof-dev) <sub>&#64;geof-dev</sub> | **97** | 91 | 1 | 0 | 0 |
-| 503 | [AyrisTech](https://github.com/AyrisDev) <sub>&#64;AyrisDev</sub> | **97** | 75 | 0 | 0 | 0 |
-| 504 | [Sergei](https://github.com/serges147) <sub>&#64;serges147</sub> | **97** | 47 | 19 | 9 | 17 |
-| 505 | [Tarvo R.](https://github.com/Tarpsvo) <sub>&#64;Tarpsvo</sub> | **96** | 86 | 7 | 0 | 0 |
-| 506 | [Märten Mändla](https://github.com/m2rtenm) <sub>&#64;m2rtenm</sub> | **95** | 76 | 13 | 0 | 0 |
-| 507 | [Tushar Kharat](https://github.com/tush241191) <sub>&#64;tush241191</sub> | **94** | 93 | 0 | 0 | 0 |
-| 508 | [Barış Cem Baykara](https://github.com/cembaykara) <sub>&#64;cembaykara</sub> | **93** | 85 | 5 | 0 | 0 |
-| 509 | [Vilsivul](https://github.com/Vladyslav-Davydenko) <sub>&#64;Vladyslav-Davydenko</sub> | **92** | 90 | 0 | 0 | 0 |
-| 510 | [Taivo Pungas](https://github.com/taivop) <sub>&#64;taivop</sub> | **92** | 71 | 14 | 0 | 4 |
-| 511 | [Mark Jurgen](https://github.com/MarkJur-afk) <sub>&#64;MarkJur-afk</sub> | **92** | 46 | 3 | 0 | 24 |
-| 512 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **91** | 81 | 8 | 0 | 0 |
+| 503 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **97** | 83 | 11 | 0 | 0 |
+| 504 | [AyrisTech](https://github.com/AyrisDev) <sub>&#64;AyrisDev</sub> | **97** | 75 | 0 | 0 | 0 |
+| 505 | [Sergei](https://github.com/serges147) <sub>&#64;serges147</sub> | **97** | 47 | 19 | 9 | 17 |
+| 506 | [Tarvo R.](https://github.com/Tarpsvo) <sub>&#64;Tarpsvo</sub> | **96** | 86 | 7 | 0 | 0 |
+| 507 | [Märten Mändla](https://github.com/m2rtenm) <sub>&#64;m2rtenm</sub> | **95** | 76 | 13 | 0 | 0 |
+| 508 | [Tushar Kharat](https://github.com/tush241191) <sub>&#64;tush241191</sub> | **94** | 93 | 0 | 0 | 0 |
+| 509 | [Barış Cem Baykara](https://github.com/cembaykara) <sub>&#64;cembaykara</sub> | **93** | 85 | 5 | 0 | 0 |
+| 510 | [Vilsivul](https://github.com/Vladyslav-Davydenko) <sub>&#64;Vladyslav-Davydenko</sub> | **92** | 90 | 0 | 0 | 0 |
+| 511 | [Taivo Pungas](https://github.com/taivop) <sub>&#64;taivop</sub> | **92** | 71 | 14 | 0 | 4 |
+| 512 | [Mark Jurgen](https://github.com/MarkJur-afk) <sub>&#64;MarkJur-afk</sub> | **92** | 46 | 3 | 0 | 24 |
 | 513 | [Eoin](https://github.com/rozling) <sub>&#64;rozling</sub> | **91** | 51 | 26 | 0 | 12 |
 | 514 | [Viktor Hronec](https://github.com/hronecviktor) <sub>&#64;hronecviktor</sub> | **89** | 84 | 0 | 0 | 0 |
 | 515 | [Osvald Nigola](https://github.com/Ozzuke) <sub>&#64;Ozzuke</sub> | **89** | 79 | 5 | 0 | 0 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [Andrii Bodnar](https://github.com/andrii-bodnar) <sub>&#64;andrii-bodnar</sub> | **997** | #46 |
 | 🥈 | [Tornike Kapanadze](https://github.com/torkinos) <sub>&#64;torkinos</sub> | **832** | #55 |
 | 🥉 | [Tymofii Shapovalov](https://github.com/timujinne) <sub>&#64;timujinne</sub> | **733** | #11 |
-| 4 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **580** | #33 |
+| 4 | [Konstantin Pavlov](https://github.com/kpavlov) <sub>&#64;kpavlov</sub> | **580** | #34 |
 | 5 | [Martin Vooremäe](https://github.com/matbcvo) <sub>&#64;matbcvo</sub> | **535** | #51 |
 | 6 | [Toomas Vahter](https://github.com/laevandus) <sub>&#64;laevandus</sub> | **493** | #76 |
 | 7 | [Sander Saares](https://github.com/sandersaares) <sub>&#64;sandersaares</sub> | **482** | #29 |

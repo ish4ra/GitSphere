@@ -189,10 +189,10 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/martintrifunov"><img src="https://avatars.githubusercontent.com/u/82282262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martintrifunov"><b>Martin Trifunov</b></a><br><sub>&#64;martintrifunov · 21 followers</sub></td>
-<td align="right"><b>1,215</b></td>
-<td align="right">1,101</td>
+<td align="right"><b>1,223</b></td>
+<td align="right">1,108</td>
 <td align="right">109</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -956,7 +956,7 @@
 | 120 | [Bojan Dulevski](https://github.com/BojanDulevski) <sub>&#64;BojanDulevski</sub> | **260** | 229 | 14 | 0 | 1 |
 | 121 | [Adrijan Mitrov](https://github.com/adrijan9) <sub>&#64;adrijan9</sub> | **251** | 244 | 2 | 0 | 0 |
 | 122 | [David Anastasov](https://github.com/davidanastasov) <sub>&#64;davidanastasov</sub> | **249** | 166 | 8 | 9 | 63 |
-| 123 | [ViksaaSkool](https://github.com/ViksaaSkool) <sub>&#64;ViksaaSkool</sub> | **246** | 190 | 48 | 0 | 1 |
+| 123 | [ViksaaSkool](https://github.com/ViksaaSkool) <sub>&#64;ViksaaSkool</sub> | **243** | 188 | 48 | 0 | 1 |
 | 124 | [Andrej Gruevski](https://github.com/andrejgruevski) <sub>&#64;andrejgruevski</sub> | **240** | 230 | 1 | 0 | 0 |
 | 125 | [Nikola Kovachevski](https://github.com/kovachwt) <sub>&#64;kovachwt</sub> | **238** | 235 | 0 | 0 | 0 |
 | 126 | [Nina Trifunovska](https://github.com/trifunovskanina) <sub>&#64;trifunovskanina</sub> | **236** | 230 | 0 | 0 | 0 |

@@ -1147,28 +1147,28 @@
 | 303 | [Ruslan](https://github.com/ruslanty) <sub>&#64;ruslanty</sub> | **138** | 94 | 17 | 2 | 3 |
 | 304 | [Kevins Markuss Kanalis](https://github.com/KevinTheSome) <sub>&#64;KevinTheSome</sub> | **137** | 131 | 2 | 0 | 0 |
 | 305 | [Uldis Bojārs](https://github.com/CaptSolo) <sub>&#64;CaptSolo</sub> | **137** | 121 | 2 | 0 | 7 |
-| 306 | [Akg](https://github.com/Razgals) <sub>&#64;Razgals</sub> | **135** | 122 | 1 | 0 | 0 |
-| 307 | [Yuri Sementsov](https://github.com/semencov) <sub>&#64;semencov</sub> | **134** | 132 | 2 | 0 | 0 |
-| 308 | [Radiks Alijevs](https://github.com/dedalik) <sub>&#64;dedalik</sub> | **133** | 103 | 22 | 0 | 1 |
-| 309 | [Ilya L](https://github.com/mushketer888) <sub>&#64;mushketer888</sub> | **133** | 80 | 10 | 0 | 22 |
-| 310 | [A.V.](https://github.com/slckl) <sub>&#64;slckl</sub> | **131** | 117 | 8 | 1 | 2 |
-| 311 | [Eugene Shatilo](https://github.com/jshaptic) <sub>&#64;jshaptic</sub> | **131** | 112 | 11 | 0 | 4 |
-| 312 | [brul1ka!!](https://github.com/brul1ka) <sub>&#64;brul1ka</sub> | **130** | 120 | 1 | 0 | 0 |
-| 313 | [Martin Green](https://github.com/mnemotic) <sub>&#64;mnemotic</sub> | **130** | 113 | 6 | 0 | 3 |
-| 314 | [Volodymyr Stishkovskyi](https://github.com/volodymyr-stishkovskyi) <sub>&#64;volodymyr-stishkovskyi</sub> | **130** | 72 | 36 | 0 | 20 |
-| 315 | [Valts Silaputnins](https://github.com/ValtsS) <sub>&#64;ValtsS</sub> | **130** | 68 | 54 | 0 | 3 |
-| 316 | [Ronalds Palacis](https://github.com/rwnalds) <sub>&#64;rwnalds</sub> | **128** | 109 | 12 | 0 | 0 |
-| 317 | [Alisher](https://github.com/Alisher7172) <sub>&#64;Alisher7172</sub> | **128** | 107 | 3 | 0 | 0 |
-| 318 | [Diamondtroller](https://github.com/Diamondtroller) <sub>&#64;Diamondtroller</sub> | **128** | 101 | 23 | 0 | 2 |
-| 319 | [ernissmal](https://github.com/ernissmal) <sub>&#64;ernissmal</sub> | **127** | 118 | 2 | 0 | 1 |
-| 320 | [Henrijs Kravals](https://github.com/kenryhraval) <sub>&#64;kenryhraval</sub> | **126** | 119 | 2 | 0 | 0 |
-| 321 | [Aleksandrs Stahovskis](https://github.com/belikellwyd) <sub>&#64;belikellwyd</sub> | **126** | 117 | 2 | 0 | 1 |
-| 322 | [Heinrihs Skrodelis](https://github.com/heinrihs-s) <sub>&#64;heinrihs-s</sub> | **126** | 100 | 20 | 0 | 0 |
-| 323 | [Alexey Sumarok](https://github.com/asumaroks) <sub>&#64;asumaroks</sub> | **126** | 51 | 25 | 0 | 2 |
-| 324 | [Ivars Solovjovs](https://github.com/Solivar) <sub>&#64;Solivar</sub> | **124** | 114 | 5 | 0 | 0 |
-| 325 | [Alic Merlivat](https://github.com/Alic-Merlivat) <sub>&#64;Alic-Merlivat</sub> | **124** | 90 | 6 | 0 | 13 |
-| 326 | [Clement](https://github.com/ceoger) <sub>&#64;ceoger</sub> | **124** | 57 | 61 | 1 | 0 |
-| 327 | [Valda B.](https://github.com/Valda1) <sub>&#64;Valda1</sub> | **123** | 119 | 0 | 0 | 0 |
+| 306 | [Valda B.](https://github.com/Valda1) <sub>&#64;Valda1</sub> | **136** | 131 | 0 | 0 | 0 |
+| 307 | [Akg](https://github.com/Razgals) <sub>&#64;Razgals</sub> | **135** | 122 | 1 | 0 | 0 |
+| 308 | [Yuri Sementsov](https://github.com/semencov) <sub>&#64;semencov</sub> | **134** | 132 | 2 | 0 | 0 |
+| 309 | [Radiks Alijevs](https://github.com/dedalik) <sub>&#64;dedalik</sub> | **133** | 103 | 22 | 0 | 1 |
+| 310 | [Ilya L](https://github.com/mushketer888) <sub>&#64;mushketer888</sub> | **133** | 80 | 10 | 0 | 22 |
+| 311 | [A.V.](https://github.com/slckl) <sub>&#64;slckl</sub> | **131** | 117 | 8 | 1 | 2 |
+| 312 | [Eugene Shatilo](https://github.com/jshaptic) <sub>&#64;jshaptic</sub> | **131** | 112 | 11 | 0 | 4 |
+| 313 | [brul1ka!!](https://github.com/brul1ka) <sub>&#64;brul1ka</sub> | **130** | 120 | 1 | 0 | 0 |
+| 314 | [Martin Green](https://github.com/mnemotic) <sub>&#64;mnemotic</sub> | **130** | 113 | 6 | 0 | 3 |
+| 315 | [Volodymyr Stishkovskyi](https://github.com/volodymyr-stishkovskyi) <sub>&#64;volodymyr-stishkovskyi</sub> | **130** | 72 | 36 | 0 | 20 |
+| 316 | [Valts Silaputnins](https://github.com/ValtsS) <sub>&#64;ValtsS</sub> | **130** | 68 | 54 | 0 | 3 |
+| 317 | [Ronalds Palacis](https://github.com/rwnalds) <sub>&#64;rwnalds</sub> | **128** | 109 | 12 | 0 | 0 |
+| 318 | [Alisher](https://github.com/Alisher7172) <sub>&#64;Alisher7172</sub> | **128** | 107 | 3 | 0 | 0 |
+| 319 | [Diamondtroller](https://github.com/Diamondtroller) <sub>&#64;Diamondtroller</sub> | **128** | 101 | 23 | 0 | 2 |
+| 320 | [ernissmal](https://github.com/ernissmal) <sub>&#64;ernissmal</sub> | **127** | 118 | 2 | 0 | 1 |
+| 321 | [Henrijs Kravals](https://github.com/kenryhraval) <sub>&#64;kenryhraval</sub> | **126** | 119 | 2 | 0 | 0 |
+| 322 | [Aleksandrs Stahovskis](https://github.com/belikellwyd) <sub>&#64;belikellwyd</sub> | **126** | 117 | 2 | 0 | 1 |
+| 323 | [Heinrihs Skrodelis](https://github.com/heinrihs-s) <sub>&#64;heinrihs-s</sub> | **126** | 100 | 20 | 0 | 0 |
+| 324 | [Alexey Sumarok](https://github.com/asumaroks) <sub>&#64;asumaroks</sub> | **126** | 51 | 25 | 0 | 2 |
+| 325 | [Ivars Solovjovs](https://github.com/Solivar) <sub>&#64;Solivar</sub> | **124** | 114 | 5 | 0 | 0 |
+| 326 | [Alic Merlivat](https://github.com/Alic-Merlivat) <sub>&#64;Alic-Merlivat</sub> | **124** | 90 | 6 | 0 | 13 |
+| 327 | [Clement](https://github.com/ceoger) <sub>&#64;ceoger</sub> | **124** | 57 | 61 | 1 | 0 |
 | 328 | [Oleg Ponomarjov](https://github.com/erep4) <sub>&#64;erep4</sub> | **123** | 95 | 0 | 0 | 0 |
 | 329 | [a6xa3](https://github.com/a6xa3) <sub>&#64;a6xa3</sub> | **123** | 65 | 43 | 0 | 0 |
 | 330 | [Sergio Kolpachello](https://github.com/RayForst) <sub>&#64;RayForst</sub> | **122** | 121 | 0 | 0 | 0 |
@@ -1234,12 +1234,12 @@
 | 390 | [Arvis Bickovskis](https://github.com/arvis) <sub>&#64;arvis</sub> | **88** | 81 | 0 | 0 | 0 |
 | 391 | [Nabeel](https://github.com/nabeel77) <sub>&#64;nabeel77</sub> | **88** | 59 | 24 | 1 | 1 |
 | 392 | [Vadim](https://github.com/r34n1m4) <sub>&#64;r34n1m4</sub> | **88** | 59 | 27 | 0 | 0 |
-| 393 | [Edzhons](https://github.com/Edzhons) <sub>&#64;Edzhons</sub> | **85** | 79 | 0 | 0 | 0 |
-| 394 | [Arvīds Kokins](https://github.com/archo5) <sub>&#64;archo5</sub> | **85** | 78 | 1 | 0 | 3 |
-| 395 | [Rudolfs](https://github.com/RudisF) <sub>&#64;RudisF</sub> | **85** | 76 | 7 | 0 | 0 |
-| 396 | [Dmitry](https://github.com/supsad) <sub>&#64;supsad</sub> | **83** | 79 | 1 | 0 | 0 |
-| 397 | [Antons Brains Bārdiņš](https://github.com/AntonsBB) <sub>&#64;AntonsBB</sub> | **83** | 44 | 26 | 0 | 0 |
-| 398 | [Alexey Eshekno](https://github.com/Hobbit233) <sub>&#64;Hobbit233</sub> | **83** | 0 | 0 | 0 | 1 |
+| 393 | [Alexey Eshekno](https://github.com/Hobbit233) <sub>&#64;Hobbit233</sub> | **87** | 0 | 0 | 0 | 1 |
+| 394 | [Edzhons](https://github.com/Edzhons) <sub>&#64;Edzhons</sub> | **85** | 79 | 0 | 0 | 0 |
+| 395 | [Arvīds Kokins](https://github.com/archo5) <sub>&#64;archo5</sub> | **85** | 78 | 1 | 0 | 3 |
+| 396 | [Rudolfs](https://github.com/RudisF) <sub>&#64;RudisF</sub> | **85** | 76 | 7 | 0 | 0 |
+| 397 | [Dmitry](https://github.com/supsad) <sub>&#64;supsad</sub> | **83** | 79 | 1 | 0 | 0 |
+| 398 | [Antons Brains Bārdiņš](https://github.com/AntonsBB) <sub>&#64;AntonsBB</sub> | **83** | 44 | 26 | 0 | 0 |
 | 399 | [Andrew Tch](https://github.com/andrewtch) <sub>&#64;andrewtch</sub> | **82** | 82 | 0 | 0 | 0 |
 | 400 | [Igors Krasjukovs](https://github.com/tahq69) <sub>&#64;tahq69</sub> | **82** | 78 | 1 | 0 | 1 |
 | 401 | [Augusts Bautra](https://github.com/Epigene) <sub>&#64;Epigene</sub> | **82** | 67 | 8 | 0 | 2 |

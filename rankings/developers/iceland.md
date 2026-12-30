@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,390</b></td>
+<td align="right"><b>6,387</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
 <td align="right"><b>2,511</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>

@@ -1019,9 +1019,9 @@
 | 183 | [John ADELEKE](https://github.com/johndave74) <sub>&#64;johndave74</sub> | **901** | 884 | 0 | 0 | 0 |
 | 184 | [Ody Mbegbu](https://github.com/odytrice) <sub>&#64;odytrice</sub> | **901** | 444 | 213 | 0 | 235 |
 | 185 | [Abraham Onoja](https://github.com/arome3) <sub>&#64;arome3</sub> | **900** | 794 | 67 | 0 | 14 |
-| 186 | [Ayobami Adegoke](https://github.com/ayobamiseun) <sub>&#64;ayobamiseun</sub> | **896** | 323 | 506 | 0 | 21 |
-| 187 | [Oyero Habibulah](https://github.com/oyerohabib) <sub>&#64;oyerohabib</sub> | **880** | 833 | 29 | 0 | 0 |
-| 188 | [Bright Atsighi](https://github.com/brytebee) <sub>&#64;brytebee</sub> | **879** | 863 | 2 | 2 | 1 |
+| 186 | [Bright Atsighi](https://github.com/brytebee) <sub>&#64;brytebee</sub> | **899** | 883 | 2 | 2 | 1 |
+| 187 | [Ayobami Adegoke](https://github.com/ayobamiseun) <sub>&#64;ayobamiseun</sub> | **896** | 323 | 506 | 0 | 21 |
+| 188 | [Oyero Habibulah](https://github.com/oyerohabib) <sub>&#64;oyerohabib</sub> | **880** | 833 | 29 | 0 | 0 |
 | 189 | [Amarachi Iheanacho](https://github.com/Iheanacho-ai) <sub>&#64;Iheanacho-ai</sub> | **879** | 314 | 348 | 148 | 45 |
 | 190 | [Favour Ajokubi](https://github.com/fabiconcept) <sub>&#64;fabiconcept</sub> | **860** | 829 | 18 | 0 | 0 |
 | 191 | [Bob&#95;The&#95;Builder](https://github.com/Awointa) <sub>&#64;Awointa</sub> | **859** | 551 | 187 | 22 | 9 |

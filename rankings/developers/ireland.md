@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed</sub></td>
-<td align="right"><b>2,923</b></td>
-<td align="right">45</td>
+<td align="right"><b>2,929</b></td>
+<td align="right">46</td>
 <td><sub>Dublin</sub></td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/MunGell"><img src="https://avatars.githubusercontent.com/u/812976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MunGell"><b>Shmavon Gazanchyan</b></a><br><sub>&#64;MunGell</sub></td>
-<td align="right"><b>2,404</b></td>
+<td align="right"><b>2,405</b></td>
 <td align="right">143</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -1062,7 +1062,7 @@
 | 420 | [Jeethu Rao](https://github.com/jeethu) <sub>&#64;jeethu</sub> | **100** | 60 | <sub>Dublin, Ireland</sub> |
 | 421 | [Manab Kumar Biswas](https://github.com/manab-kb) <sub>&#64;manab-kb</sub> | **100** | 40 | <sub>Dublin, Ireland</sub> |
 | 422 | [Marc O&#39;Morain](https://github.com/marcomorain) <sub>&#64;marcomorain</sub> | **99** | 151 | <sub>Cavan, Ireland</sub> |
-| 423 | [Lucas Oliveira](https://github.com/jucasoliveira) <sub>&#64;jucasoliveira</sub> | **99** | 144 | <sub>Irlanda</sub> |
+| 423 | [Lucas Oliveira](https://github.com/jucasoliveira) <sub>&#64;jucasoliveira</sub> | **99** | 145 | <sub>Irlanda</sub> |
 | 424 | [Carlos Carvallo](https://github.com/carloscarvallo) <sub>&#64;carloscarvallo</sub> | **99** | 97 | <sub>Dublin, Ireland</sub> |
 | 425 | [Adam Conway](https://github.com/Incipiens) <sub>&#64;Incipiens</sub> | **99** | 45 | <sub>Ireland</sub> |
 | 426 | [Maycon Cardoso](https://github.com/MayconCardoso) <sub>&#64;MayconCardoso</sub> | **99** | 13 | <sub>Dublin, Ireland</sub> |

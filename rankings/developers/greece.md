@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst</sub></td>
-<td align="right"><b>5,742</b></td>
+<td align="right"><b>5,744</b></td>
 <td align="right">330</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/g1f1"><img src="https://avatars.githubusercontent.com/u/15780862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g1f1"><b>George Filippas</b></a><br><sub>&#64;g1f1</sub></td>
-<td align="right"><b>1,992</b></td>
+<td align="right"><b>1,993</b></td>
 <td align="right">67</td>
 <td><sub>Agrinio, Greece</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/lipis"><img src="https://avatars.githubusercontent.com/u/125676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lipis"><b>Lipis</b></a><br><sub>&#64;lipis</sub></td>
 <td align="right"><b>1,720</b></td>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
@@ -1221,8 +1221,8 @@
 | 571 | [Murtaza (Jafari) Hassani](https://github.com/jafarimurtaza) <sub>&#64;jafarimurtaza</sub> | **49** | 59 | <sub>Greece</sub> |
 | 572 | [irinakalman](https://github.com/irinakalman) <sub>&#64;irinakalman</sub> | **49** | 47 | <sub>Piraeus, Greece</sub> |
 | 573 | [Chris Aslanoglou](https://github.com/chris-asl) <sub>&#64;chris-asl</sub> | **49** | 45 | <sub>Piraeus, Greece</sub> |
-| 574 | [Dimitris Stylianou](https://github.com/dimitrisstyl7) <sub>&#64;dimitrisstyl7</sub> | **49** | 34 | <sub>Athens, Greece</sub> |
-| 575 | [Christian Llupo](https://github.com/jebediah47) <sub>&#64;jebediah47</sub> | **49** | 34 | <sub>Athens, Greece</sub> |
+| 574 | [Christian Llupo](https://github.com/jebediah47) <sub>&#64;jebediah47</sub> | **49** | 35 | <sub>Athens, Greece</sub> |
+| 575 | [Dimitris Stylianou](https://github.com/dimitrisstyl7) <sub>&#64;dimitrisstyl7</sub> | **49** | 34 | <sub>Athens, Greece</sub> |
 | 576 | [Gerasimos Alexiou](https://github.com/geralexgr) <sub>&#64;geralexgr</sub> | **49** | 29 | <sub>Athens, Greece</sub> |
 | 577 | [Georgios Alexandris](https://github.com/geoalx) <sub>&#64;geoalx</sub> | **49** | 8 | <sub>Athens,Greece</sub> |
 | 578 | [Aggelos Pikrakis](https://github.com/pikrakis) <sub>&#64;pikrakis</sub> | **49** | 7 | <sub>Greece</sub> |

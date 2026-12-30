@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,036 followers</sub></td>
+<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,033 followers</sub></td>
 <td align="right"><b>1,662</b></td>
 <td align="right">959</td>
 <td align="right">418</td>
@@ -1050,15 +1050,15 @@
 | 214 | [Rodrigo Iván Ramírez Dávalos](https://github.com/Rrodrovan) <sub>&#64;Rrodrovan</sub> | **147** | 95 | 36 | 5 | 0 |
 | 215 | [Nohelia Rivera](https://github.com/NRivera07) <sub>&#64;NRivera07</sub> | **146** | 136 | 0 | 0 | 0 |
 | 216 | [Geovanny Sandino](https://github.com/GioX-16) <sub>&#64;GioX-16</sub> | **145** | 137 | 1 | 0 | 0 |
-| 217 | [Jaime](https://github.com/HolaRene) <sub>&#64;HolaRene</sub> | **145** | 134 | 0 | 0 | 0 |
-| 218 | [Larios](https://github.com/CristopherLarios) <sub>&#64;CristopherLarios</sub> | **144** | 127 | 8 | 0 | 0 |
-| 219 | [Anthony González](https://github.com/AnthonySGC) <sub>&#64;AnthonySGC</sub> | **144** | 123 | 6 | 0 | 0 |
-| 220 | [Fernando J. Hernández](https://github.com/fernandohernandezpaz) <sub>&#64;fernandohernandezpaz</sub> | **144** | 116 | 25 | 0 | 0 |
-| 221 | [Lener Gonzalez](https://github.com/LenerGonzalez) <sub>&#64;LenerGonzalez</sub> | **143** | 143 | 0 | 0 | 0 |
-| 222 | [Heyner Centeno](https://github.com/centeno2) <sub>&#64;centeno2</sub> | **143** | 127 | 9 | 0 | 0 |
-| 223 | [Osvaldo Rodríguez](https://github.com/supercancala) <sub>&#64;supercancala</sub> | **143** | 105 | 22 | 0 | 8 |
-| 224 | [Eduardo Antonio Orozco](https://github.com/Eduardo6446) <sub>&#64;Eduardo6446</sub> | **141** | 139 | 0 | 1 | 0 |
-| 225 | [JosueDummy](https://github.com/Stalin-Cordoba) <sub>&#64;Stalin-Cordoba</sub> | **141** | 133 | 1 | 0 | 0 |
+| 217 | [Larios](https://github.com/CristopherLarios) <sub>&#64;CristopherLarios</sub> | **144** | 127 | 8 | 0 | 0 |
+| 218 | [Anthony González](https://github.com/AnthonySGC) <sub>&#64;AnthonySGC</sub> | **144** | 123 | 6 | 0 | 0 |
+| 219 | [Fernando J. Hernández](https://github.com/fernandohernandezpaz) <sub>&#64;fernandohernandezpaz</sub> | **144** | 116 | 25 | 0 | 0 |
+| 220 | [Lener Gonzalez](https://github.com/LenerGonzalez) <sub>&#64;LenerGonzalez</sub> | **143** | 143 | 0 | 0 | 0 |
+| 221 | [Heyner Centeno](https://github.com/centeno2) <sub>&#64;centeno2</sub> | **143** | 127 | 9 | 0 | 0 |
+| 222 | [Osvaldo Rodríguez](https://github.com/supercancala) <sub>&#64;supercancala</sub> | **143** | 105 | 22 | 0 | 8 |
+| 223 | [Eduardo Antonio Orozco](https://github.com/Eduardo6446) <sub>&#64;Eduardo6446</sub> | **141** | 139 | 0 | 1 | 0 |
+| 224 | [JosueDummy](https://github.com/Stalin-Cordoba) <sub>&#64;Stalin-Cordoba</sub> | **141** | 133 | 1 | 0 | 0 |
+| 225 | [Jaime](https://github.com/HolaRene) <sub>&#64;HolaRene</sub> | **140** | 130 | 0 | 0 | 0 |
 | 226 | [Hendrix Aguirre](https://github.com/hendrixaguirre) <sub>&#64;hendrixaguirre</sub> | **140** | 108 | 0 | 0 | 0 |
 | 227 | [Maura Quintanilla](https://github.com/maurasqq) <sub>&#64;maurasqq</sub> | **139** | 118 | 1 | 8 | 0 |
 | 228 | [Víctor Hugo Rodríguez Salguera](https://github.com/VHugo-85) <sub>&#64;VHugo-85</sub> | **139** | 115 | 7 | 0 | 3 |

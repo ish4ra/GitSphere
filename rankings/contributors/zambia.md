@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pumulo-mufalali"><b>Pumulo Mufalali</b></a><br><sub>&#64;pumulo-mufalali · 45 followers</sub></td>
+<td><a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pumulo-mufalali"><b>Pumulo Mufalali</b></a><br><sub>&#64;pumulo-mufalali · 43 followers</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">347</td>
 <td align="right">0</td>

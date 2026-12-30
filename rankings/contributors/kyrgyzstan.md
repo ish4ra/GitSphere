@@ -1033,13 +1033,13 @@
 | 197 | [Ivanov Maksat](https://github.com/MaksatI2) <sub>&#64;MaksatI2</sub> | **129** | 118 | 5 | 0 | 2 |
 | 198 | [Zhaparov Baizak](https://github.com/RanQward) <sub>&#64;RanQward</sub> | **128** | 116 | 1 | 0 | 0 |
 | 199 | [Mariiam Raiimzhanova](https://github.com/markodesu) <sub>&#64;markodesu</sub> | **128** | 106 | 10 | 0 | 0 |
-| 200 | [l3acucm](https://github.com/l3acucm) <sub>&#64;l3acucm</sub> | **125** | 121 | 1 | 0 | 0 |
-| 201 | [It developer 😎](https://github.com/Nukesul) <sub>&#64;Nukesul</sub> | **125** | 115 | 0 | 0 | 0 |
-| 202 | [Tilekmat Azhygulov](https://github.com/manziro785) <sub>&#64;manziro785</sub> | **124** | 115 | 1 | 0 | 0 |
-| 203 | [Кайрат](https://github.com/Kairat-Nobels) <sub>&#64;Kairat-Nobels</sub> | **124** | 99 | 0 | 0 | 0 |
-| 204 | [Aziret](https://github.com/aziret-sherov) <sub>&#64;aziret-sherov</sub> | **121** | 115 | 4 | 0 | 0 |
-| 205 | [MoxForever](https://github.com/MoxForever) <sub>&#64;MoxForever</sub> | **120** | 118 | 0 | 0 | 0 |
-| 206 | [Kubanychbek Duishekeev](https://github.com/minbaevv) <sub>&#64;minbaevv</sub> | **119** | 87 | 0 | 0 | 0 |
+| 200 | [Kubanychbek Duishekeev](https://github.com/minbaevv) <sub>&#64;minbaevv</sub> | **126** | 93 | 0 | 0 | 0 |
+| 201 | [l3acucm](https://github.com/l3acucm) <sub>&#64;l3acucm</sub> | **125** | 121 | 1 | 0 | 0 |
+| 202 | [It developer 😎](https://github.com/Nukesul) <sub>&#64;Nukesul</sub> | **125** | 115 | 0 | 0 | 0 |
+| 203 | [Tilekmat Azhygulov](https://github.com/manziro785) <sub>&#64;manziro785</sub> | **124** | 115 | 1 | 0 | 0 |
+| 204 | [Кайрат](https://github.com/Kairat-Nobels) <sub>&#64;Kairat-Nobels</sub> | **124** | 99 | 0 | 0 | 0 |
+| 205 | [Aziret](https://github.com/aziret-sherov) <sub>&#64;aziret-sherov</sub> | **121** | 115 | 4 | 0 | 0 |
+| 206 | [MoxForever](https://github.com/MoxForever) <sub>&#64;MoxForever</sub> | **120** | 118 | 0 | 0 | 0 |
 | 207 | [Manas](https://github.com/ManassAsylbek) <sub>&#64;ManassAsylbek</sub> | **118** | 110 | 5 | 0 | 0 |
 | 208 | [Adel](https://github.com/Abdihamitov) <sub>&#64;Abdihamitov</sub> | **118** | 77 | 9 | 0 | 0 |
 | 209 | [damilurg](https://github.com/damilurg) <sub>&#64;damilurg</sub> | **116** | 106 | 6 | 0 | 0 |
@@ -1082,8 +1082,8 @@
 | 246 | [Andrew Zhuravlev](https://github.com/gen1us2k) <sub>&#64;gen1us2k</sub> | **95** | 86 | 4 | 2 | 0 |
 | 247 | [Yryskeldi Sadyrbekov](https://github.com/Irisss20) <sub>&#64;Irisss20</sub> | **93** | 80 | 1 | 0 | 0 |
 | 248 | [Aktan Keneshov](https://github.com/aktanium) <sub>&#64;aktanium</sub> | **93** | 75 | 5 | 0 | 0 |
-| 249 | [Syimyk Shailoobek Uulu](https://github.com/syimykDev00) <sub>&#64;syimykDev00</sub> | **92** | 74 | 1 | 0 | 0 |
-| 250 | [Elina](https://github.com/ElinaWs) <sub>&#64;ElinaWs</sub> | **92** | 57 | 6 | 0 | 0 |
+| 249 | [Elina](https://github.com/ElinaWs) <sub>&#64;ElinaWs</sub> | **92** | 57 | 6 | 0 | 0 |
+| 250 | [Nurgul](https://github.com/nurgulchoiubekova) <sub>&#64;nurgulchoiubekova</sub> | **91** | 79 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,14 +1092,14 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Nurgul](https://github.com/nurgulchoiubekova) <sub>&#64;nurgulchoiubekova</sub> | **91** | 79 | 0 | 0 | 0 |
-| 252 | [Nursultan Zhanybekov](https://github.com/arnursultan) <sub>&#64;arnursultan</sub> | **91** | 77 | 0 | 0 | 0 |
-| 253 | [Naruse Kuga](https://github.com/orenvadi) <sub>&#64;orenvadi</sub> | **90** | 69 | 6 | 0 | 4 |
-| 254 | [Urmat](https://github.com/jonele-umka) <sub>&#64;jonele-umka</sub> | **89** | 84 | 0 | 0 | 0 |
-| 255 | [Dina](https://github.com/ahmedovadin) <sub>&#64;ahmedovadin</sub> | **88** | 74 | 1 | 0 | 0 |
-| 256 | [Zarylbek](https://github.com/demo1222) <sub>&#64;demo1222</sub> | **87** | 80 | 0 | 0 | 0 |
-| 257 | [Anton Liubushkin](https://github.com/anton-liubushkin) <sub>&#64;anton-liubushkin</sub> | **86** | 75 | 9 | 0 | 0 |
-| 258 | [neon.light](https://github.com/Calineon) <sub>&#64;Calineon</sub> | **86** | 73 | 0 | 0 | 2 |
+| 251 | [Nursultan Zhanybekov](https://github.com/arnursultan) <sub>&#64;arnursultan</sub> | **91** | 77 | 0 | 0 | 0 |
+| 252 | [Naruse Kuga](https://github.com/orenvadi) <sub>&#64;orenvadi</sub> | **90** | 69 | 6 | 0 | 4 |
+| 253 | [Urmat](https://github.com/jonele-umka) <sub>&#64;jonele-umka</sub> | **89** | 84 | 0 | 0 | 0 |
+| 254 | [Dina](https://github.com/ahmedovadin) <sub>&#64;ahmedovadin</sub> | **88** | 74 | 1 | 0 | 0 |
+| 255 | [Zarylbek](https://github.com/demo1222) <sub>&#64;demo1222</sub> | **87** | 80 | 0 | 0 | 0 |
+| 256 | [Anton Liubushkin](https://github.com/anton-liubushkin) <sub>&#64;anton-liubushkin</sub> | **86** | 75 | 9 | 0 | 0 |
+| 257 | [neon.light](https://github.com/Calineon) <sub>&#64;Calineon</sub> | **86** | 73 | 0 | 0 | 2 |
+| 258 | [Syimyk Shailoobek Uulu](https://github.com/syimykDev00) <sub>&#64;syimykDev00</sub> | **86** | 70 | 1 | 0 | 0 |
 | 259 | [Rossoliny](https://github.com/rossoliny) <sub>&#64;rossoliny</sub> | **85** | 85 | 0 | 0 | 0 |
 | 260 | [Kairat Karypzhanov](https://github.com/karypzhanov-k-auca-2022) <sub>&#64;karypzhanov-k-auca-2022</sub> | **85** | 79 | 0 | 0 | 0 |
 | 261 | [Dastan Beksultanov](https://github.com/doseeare) <sub>&#64;doseeare</sub> | **85** | 78 | 0 | 0 | 0 |

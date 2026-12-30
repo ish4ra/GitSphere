@@ -970,7 +970,7 @@
 | 328 | [Lionel Kaniki](https://github.com/mr-leo44) <sub>&#64;mr-leo44</sub> | **8** | 55 | <sub>Kinshasa, Drc</sub> |
 | 329 | [Cris Cirhuza](https://github.com/skywalker282) <sub>&#64;skywalker282</sub> | **8** | 55 | <sub>Kinshasa DRC</sub> |
 | 330 | [Salem Nkwey](https://github.com/salemnkwey) <sub>&#64;salemnkwey</sub> | **8** | 50 | <sub>Kinshasa</sub> |
-| 331 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **8** | 46 | <sub>Goma, Democratic Republic of th…</sub> |
+| 331 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **8** | 47 | <sub>Goma, Democratic Republic of th…</sub> |
 | 332 | [Vianney Rwicha](https://github.com/VianneyR4) <sub>&#64;VianneyR4</sub> | **8** | 38 | <sub>DRC Goma</sub> |
 | 333 | [KABANGA David](https://github.com/tipizzo) <sub>&#64;tipizzo</sub> | **8** | 30 | <sub>Democratic Republic of the Congo</sub> |
 | 334 | [Baldo MWAMBA](https://github.com/BaldoM) <sub>&#64;BaldoM</sub> | **8** | 28 | <sub>Lubumbashi</sub> |

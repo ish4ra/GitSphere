@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Shawn Melville](https://github.com/shawnmelville) <sub>&#64;shawnmelville</sub> | **1** | 132 | <sub>Trinidad and Tobago</sub> |
+| 251 | [Shawn Melville](https://github.com/shawnmelville) <sub>&#64;shawnmelville</sub> | **1** | 133 | <sub>Trinidad and Tobago</sub> |
 | 252 | [Dillon Ramadhar](https://github.com/dillonr93) <sub>&#64;dillonr93</sub> | **1** | 46 | <sub>Trinidad and Tobago</sub> |
 | 253 | [Colin B. Chin Choy](https://github.com/cchinchoy) <sub>&#64;cchinchoy</sub> | **1** | 40 | <sub>Trinidad and Tobago</sub> |
 | 254 | [Bertrand Bhikarry](https://github.com/bbhikarry) <sub>&#64;bbhikarry</sub> | **1** | 32 | <sub>Trinidad and Tobago</sub> |

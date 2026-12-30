@@ -1582,11 +1582,11 @@
 | 730 | [Bryan Ngongeh](https://github.com/bryanngongeh) <sub>&#64;bryanngongeh</sub> | **60** | 34 | 10 | 10 | 0 |
 | 731 | [SIGNING AROL](https://github.com/AROL237) <sub>&#64;AROL237</sub> | **59** | 55 | 0 | 0 | 0 |
 | 732 | [Jason Emmanuel](https://github.com/jasonemmanuel503) <sub>&#64;jasonemmanuel503</sub> | **59** | 54 | 0 | 0 | 0 |
-| 733 | [Boris Marvin NDOUMA](https://github.com/marvinboris) <sub>&#64;marvinboris</sub> | **59** | 51 | 0 | 0 | 0 |
-| 734 | [Rushclin](https://github.com/Rushclin) <sub>&#64;Rushclin</sub> | **59** | 47 | 2 | 0 | 3 |
-| 735 | [Gaya Sylvestre](https://github.com/malko-lab) <sub>&#64;malko-lab</sub> | **59** | 44 | 0 | 0 | 0 |
-| 736 | [Lobga Julius](https://github.com/code101-wq) <sub>&#64;code101-wq</sub> | **59** | 44 | 0 | 0 | 0 |
-| 737 | [COD3VIL](https://github.com/michaelnji) <sub>&#64;michaelnji</sub> | **59** | 33 | 18 | 0 | 1 |
+| 733 | [Rushclin](https://github.com/Rushclin) <sub>&#64;Rushclin</sub> | **59** | 47 | 2 | 0 | 3 |
+| 734 | [Gaya Sylvestre](https://github.com/malko-lab) <sub>&#64;malko-lab</sub> | **59** | 44 | 0 | 0 | 0 |
+| 735 | [Lobga Julius](https://github.com/code101-wq) <sub>&#64;code101-wq</sub> | **59** | 44 | 0 | 0 | 0 |
+| 736 | [COD3VIL](https://github.com/michaelnji) <sub>&#64;michaelnji</sub> | **59** | 33 | 18 | 0 | 1 |
+| 737 | [Boris Marvin NDOUMA](https://github.com/marvinboris) <sub>&#64;marvinboris</sub> | **58** | 50 | 0 | 0 | 0 |
 | 738 | [tahltech](https://github.com/Tahltech) <sub>&#64;Tahltech</sub> | **58** | 49 | 0 | 0 | 0 |
 | 739 | [Peter Kampete](https://github.com/PeterKampete) <sub>&#64;PeterKampete</sub> | **58** | 43 | 9 | 0 | 0 |
 | 740 | [Blaise](https://github.com/blaisebasoh) <sub>&#64;blaisebasoh</sub> | **58** | 42 | 1 | 0 | 1 |

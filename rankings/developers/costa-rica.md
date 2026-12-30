@@ -1288,7 +1288,7 @@
 | 638 | [Joshua Mata](https://github.com/joshuamataaraya) <sub>&#64;joshuamataaraya</sub> | **11** | 31 | <sub>Costa Rica</sub> |
 | 639 | [Gabriel Abarca](https://github.com/Abstractize) <sub>&#64;Abstractize</sub> | **11** | 28 | <sub>San José, Costa Rica</sub> |
 | 640 | [Greko Guevara](https://github.com/greko-guevara) <sub>&#64;greko-guevara</sub> | **11** | 28 | <sub>Costa Rica</sub> |
-| 641 | [Karolina Jiménez](https://github.com/karojg) <sub>&#64;karojg</sub> | **11** | 27 | <sub>San José, Costa Rica</sub> |
+| 641 | [Karolina Jiménez](https://github.com/karojg) <sub>&#64;karojg</sub> | **11** | 28 | <sub>San José, Costa Rica</sub> |
 | 642 | [Moritz von Schweinitz](https://github.com/schweini) <sub>&#64;schweini</sub> | **11** | 27 | <sub>San Jose, Costa Rica</sub> |
 | 643 | [Shu Wei Chou-Chen](https://github.com/swchouchen) <sub>&#64;swchouchen</sub> | **11** | 27 | <sub>San Jose, Costa Rica</sub> |
 | 644 | [Victor Herrera](https://github.com/dsvictorh) <sub>&#64;dsvictorh</sub> | **11** | 25 | <sub>Costa Rica</sub> |

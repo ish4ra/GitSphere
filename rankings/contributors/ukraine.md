@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/tarik02"><img src="https://avatars.githubusercontent.com/u/12175048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarik02"><b>tarik02</b></a><br><sub>&#64;tarik02 · 63 followers</sub></td>
+<td align="right"><b>2,607</b></td>
+<td align="right">1,445</td>
+<td align="right">1,069</td>
+<td align="right">13</td>
+<td align="right">55</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/WoozyMasta"><img src="https://avatars.githubusercontent.com/u/1431814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WoozyMasta"><b>Maxim Levchenko</b></a><br><sub>&#64;WoozyMasta · 58 followers</sub></td>
 <td align="right"><b>2,510</b></td>
 <td align="right">2,410</td>
@@ -349,22 +358,13 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/artile"><img src="https://avatars.githubusercontent.com/u/22233871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artile"><b>Taras Kornichuk</b></a><br><sub>&#64;artile · 9 followers</sub></td>
 <td align="right"><b>2,492</b></td>
 <td align="right">1,416</td>
 <td align="right">360</td>
 <td align="right">19</td>
 <td align="right">608</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/tarik02"><img src="https://avatars.githubusercontent.com/u/12175048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarik02"><b>tarik02</b></a><br><sub>&#64;tarik02 · 64 followers</sub></td>
-<td align="right"><b>2,484</b></td>
-<td align="right">1,382</td>
-<td align="right">1,012</td>
-<td align="right">12</td>
-<td align="right">53</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1062,7 +1062,7 @@
 | 226 | [Sergii Kryvoblotskyi](https://github.com/Krivoblotsky) <sub>&#64;Krivoblotsky</sub> | **539** | 303 | 160 | 26 | 12 |
 | 227 | [Mykyta Voitsekhovskyi](https://github.com/Degreet) <sub>&#64;Degreet</sub> | **538** | 473 | 62 | 0 | 1 |
 | 228 | [Bohdan Diatliuk](https://github.com/Bohdan-Diatliuk) <sub>&#64;Bohdan-Diatliuk</sub> | **537** | 410 | 51 | 3 | 34 |
-| 229 | [Dmytro Naumenko](https://github.com/SilverFire) <sub>&#64;SilverFire</sub> | **533** | 299 | 55 | 164 | 10 |
+| 229 | [Dmytro Naumenko](https://github.com/SilverFire) <sub>&#64;SilverFire</sub> | **535** | 298 | 56 | 166 | 10 |
 | 230 | [Artem](https://github.com/efogdev) <sub>&#64;efogdev</sub> | **532** | 520 | 0 | 0 | 1 |
 | 231 | [Vladyslav Bardin](https://github.com/Bardin08) <sub>&#64;Bardin08</sub> | **531** | 238 | 228 | 0 | 57 |
 | 232 | [Alexey Seleznev](https://github.com/selesnow) <sub>&#64;selesnow</sub> | **529** | 514 | 8 | 0 | 0 |
@@ -1384,18 +1384,18 @@
 | 532 | [neon-sunset](https://github.com/neon-sunset) <sub>&#64;neon-sunset</sub> | **131** | 69 | 49 | 5 | 1 |
 | 533 | [Denis Senchishen](https://github.com/sen-den) <sub>&#64;sen-den</sub> | **130** | 127 | 2 | 0 | 0 |
 | 534 | [Danylo Zalizchuk](https://github.com/danulqua) <sub>&#64;danulqua</sub> | **130** | 111 | 6 | 0 | 8 |
-| 535 | [Oleh Andrus](https://github.com/OlegAndrus12) <sub>&#64;OlegAndrus12</sub> | **128** | 119 | 0 | 0 | 0 |
-| 536 | [Oleg Galaburda](https://github.com/burdiuz) <sub>&#64;burdiuz</sub> | **128** | 116 | 1 | 0 | 1 |
-| 537 | [Maksym Zakaliuzhnyi](https://github.com/MaksymZak) <sub>&#64;MaksymZak</sub> | **126** | 109 | 9 | 0 | 0 |
-| 538 | [Yevhenii Datsiuk](https://github.com/evgeniidatsiuk) <sub>&#64;evgeniidatsiuk</sub> | **126** | 107 | 1 | 4 | 1 |
-| 539 | [Igor Galeta](https://github.com/galetahub) <sub>&#64;galetahub</sub> | **126** | 96 | 14 | 4 | 11 |
-| 540 | [Sergii Kliuchnyk](https://github.com/redexp) <sub>&#64;redexp</sub> | **125** | 119 | 1 | 0 | 1 |
-| 541 | [Pavel Ivashkov](https://github.com/paiv) <sub>&#64;paiv</sub> | **125** | 107 | 7 | 0 | 1 |
-| 542 | [Anatolii Stepaniuk](https://github.com/AnatoliiStepaniuk) <sub>&#64;AnatoliiStepaniuk</sub> | **125** | 76 | 1 | 0 | 33 |
-| 543 | [Oleksandr Morozov](https://github.com/morozander) <sub>&#64;morozander</sub> | **124** | 103 | 11 | 0 | 0 |
-| 544 | [YaroslavB](https://github.com/YaroslavB) <sub>&#64;YaroslavB</sub> | **123** | 119 | 3 | 1 | 0 |
-| 545 | [Toma](https://github.com/tomkaXX) <sub>&#64;tomkaXX</sub> | **122** | 118 | 0 | 0 | 0 |
-| 546 | [Anton Rusinov](https://github.com/RusinovAnton) <sub>&#64;RusinovAnton</sub> | **122** | 114 | 4 | 0 | 0 |
+| 535 | [Anton Rusinov](https://github.com/RusinovAnton) <sub>&#64;RusinovAnton</sub> | **128** | 120 | 4 | 0 | 0 |
+| 536 | [Oleh Andrus](https://github.com/OlegAndrus12) <sub>&#64;OlegAndrus12</sub> | **128** | 119 | 0 | 0 | 0 |
+| 537 | [Oleg Galaburda](https://github.com/burdiuz) <sub>&#64;burdiuz</sub> | **128** | 116 | 1 | 0 | 1 |
+| 538 | [Maksym Zakaliuzhnyi](https://github.com/MaksymZak) <sub>&#64;MaksymZak</sub> | **126** | 109 | 9 | 0 | 0 |
+| 539 | [Yevhenii Datsiuk](https://github.com/evgeniidatsiuk) <sub>&#64;evgeniidatsiuk</sub> | **126** | 107 | 1 | 4 | 1 |
+| 540 | [Igor Galeta](https://github.com/galetahub) <sub>&#64;galetahub</sub> | **126** | 96 | 14 | 4 | 11 |
+| 541 | [Sergii Kliuchnyk](https://github.com/redexp) <sub>&#64;redexp</sub> | **125** | 119 | 1 | 0 | 1 |
+| 542 | [Pavel Ivashkov](https://github.com/paiv) <sub>&#64;paiv</sub> | **125** | 107 | 7 | 0 | 1 |
+| 543 | [Anatolii Stepaniuk](https://github.com/AnatoliiStepaniuk) <sub>&#64;AnatoliiStepaniuk</sub> | **125** | 76 | 1 | 0 | 33 |
+| 544 | [Oleksandr Morozov](https://github.com/morozander) <sub>&#64;morozander</sub> | **124** | 103 | 11 | 0 | 0 |
+| 545 | [YaroslavB](https://github.com/YaroslavB) <sub>&#64;YaroslavB</sub> | **123** | 119 | 3 | 1 | 0 |
+| 546 | [Toma](https://github.com/tomkaXX) <sub>&#64;tomkaXX</sub> | **122** | 118 | 0 | 0 | 0 |
 | 547 | [Oleksandr Bratashov](https://github.com/abratashov) <sub>&#64;abratashov</sub> | **122** | 112 | 0 | 0 | 4 |
 | 548 | [Evgenij Merchansky](https://github.com/EvgenijMerchansky) <sub>&#64;EvgenijMerchansky</sub> | **121** | 89 | 29 | 1 | 0 |
 | 549 | [Yuri Artiukh](https://github.com/akella) <sub>&#64;akella</sub> | **120** | 112 | 0 | 0 | 0 |
@@ -1877,7 +1877,7 @@
 | 7 | [Sergiy Kulanov](https://github.com/SergK) <sub>&#64;SergK</sub> | **1,217** | #22 |
 | 8 | [Denys Piven](https://github.com/DenysPiven) <sub>&#64;DenysPiven</sub> | **1,135** | #11 |
 | 9 | [Andy Karpov](https://github.com/andykarpov) <sub>&#64;andykarpov</sub> | **1,119** | #8 |
-| 10 | [Dmitriy Shekhovtsov](https://github.com/valorkin) <sub>&#64;valorkin</sub> | **1,046** | #10 |
+| 10 | [tarik02](https://github.com/tarik02) <sub>&#64;tarik02</sub> | **1,069** | #36 |
 
 </details>
 
@@ -1909,7 +1909,7 @@
 | 🥉 | [Kostiantyn Kriuchkov](https://github.com/Latand) <sub>&#64;Latand</sub> | **1,413** | #5 |
 | 4 | [avatarsd](https://github.com/AvatarSD) <sub>&#64;AvatarSD</sub> | **1,213** | #4 |
 | 5 | [Andrii Drozdenko](https://github.com/adrozdenko) <sub>&#64;adrozdenko</sub> | **704** | #45 |
-| 6 | [Taras Kornichuk](https://github.com/artile) <sub>&#64;artile</sub> | **608** | #37 |
+| 6 | [Taras Kornichuk](https://github.com/artile) <sub>&#64;artile</sub> | **608** | #38 |
 | 7 | [Yuri Ly](https://github.com/LyoSU) <sub>&#64;LyoSU</sub> | **555** | #12 |
 | 8 | [Arthur Tkachenko](https://github.com/atherdon) <sub>&#64;atherdon</sub> | **391** | #3 |
 | 9 | [Dima Portenko](https://github.com/dimaportenko) <sub>&#64;dimaportenko</sub> | **299** | #88 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,474 discovered developers (1,174 awaiting measurement).
+- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

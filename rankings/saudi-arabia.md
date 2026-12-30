@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">84</td>
 <td>PHP</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 165 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

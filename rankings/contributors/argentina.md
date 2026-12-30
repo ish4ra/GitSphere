@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/xplshn"><img src="https://avatars.githubusercontent.com/u/114888778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xplshn"><b>Anto</b></a><br><sub>&#64;xplshn · 152 followers</sub></td>
-<td align="right"><b>6,749</b></td>
-<td align="right">6,728</td>
-<td align="right">2</td>
+<td align="right"><b>6,718</b></td>
+<td align="right">6,703</td>
 <td align="right">1</td>
-<td align="right">6</td>
+<td align="right">1</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -629,7 +629,7 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes · 2,219 followers</sub></td>
+<td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes · 2,218 followers</sub></td>
 <td align="right"><b>1,995</b></td>
 <td align="right">1,894</td>
 <td align="right">0</td>
@@ -1708,11 +1708,11 @@
 | 848 | [Lucas Bonanni](https://github.com/lucasbonanni) <sub>&#64;lucasbonanni</sub> | **73** | 66 | 2 | 0 | 0 |
 | 849 | [Carlos Anriquez](https://github.com/canriquez) <sub>&#64;canriquez</sub> | **73** | 55 | 16 | 0 | 0 |
 | 850 | [Santiago Santana](https://github.com/Santiago-j-s) <sub>&#64;Santiago-j-s</sub> | **73** | 54 | 9 | 0 | 5 |
-| 851 | [Ivana Croxcatto](https://github.com/ma-ivana) <sub>&#64;ma-ivana</sub> | **72** | 68 | 0 | 0 | 0 |
-| 852 | [Martín Acosta](https://github.com/tinchoz49) <sub>&#64;tinchoz49</sub> | **72** | 56 | 4 | 0 | 9 |
-| 853 | [Denis German Gimenez](https://github.com/bueltan) <sub>&#64;bueltan</sub> | **72** | 56 | 1 | 0 | 0 |
-| 854 | [David Ariel Raskovsky](https://github.com/RaskovskyDavid) <sub>&#64;RaskovskyDavid</sub> | **72** | 46 | 16 | 0 | 5 |
-| 855 | [Luis Laverde](https://github.com/Otromascomotu) <sub>&#64;Otromascomotu</sub> | **72** | 10 | 0 | 1 | 0 |
+| 851 | [Luis Laverde](https://github.com/Otromascomotu) <sub>&#64;Otromascomotu</sub> | **73** | 10 | 0 | 1 | 0 |
+| 852 | [Ivana Croxcatto](https://github.com/ma-ivana) <sub>&#64;ma-ivana</sub> | **72** | 68 | 0 | 0 | 0 |
+| 853 | [Martín Acosta](https://github.com/tinchoz49) <sub>&#64;tinchoz49</sub> | **72** | 56 | 4 | 0 | 9 |
+| 854 | [Denis German Gimenez](https://github.com/bueltan) <sub>&#64;bueltan</sub> | **72** | 56 | 1 | 0 | 0 |
+| 855 | [David Ariel Raskovsky](https://github.com/RaskovskyDavid) <sub>&#64;RaskovskyDavid</sub> | **72** | 46 | 16 | 0 | 5 |
 | 856 | [Marcelo Lara](https://github.com/marcelo-lara) <sub>&#64;marcelo-lara</sub> | **71** | 61 | 2 | 0 | 1 |
 | 857 | [Gabriel Alejandro Cánepa](https://github.com/gacanepa) <sub>&#64;gacanepa</sub> | **71** | 54 | 3 | 1 | 2 |
 | 858 | [Juarez Enzo](https://github.com/enzzo19) <sub>&#64;enzzo19</sub> | **71** | 39 | 6 | 3 | 16 |
@@ -1753,21 +1753,21 @@
 | 893 | [Francisco Ezequiel Paez](https://github.com/fepz) <sub>&#64;fepz</sub> | **63** | 39 | 9 | 0 | 11 |
 | 894 | [Juan Carlos Cancela](https://github.com/juancancela) <sub>&#64;juancancela</sub> | **62** | 57 | 0 | 0 | 0 |
 | 895 | [Gonzalo Bechara](https://github.com/cacalo) <sub>&#64;cacalo</sub> | **62** | 54 | 0 | 0 | 1 |
-| 896 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **62** | 49 | 0 | 0 | 0 |
-| 897 | [Veronica Valdez](https://github.com/veronicajujuy) <sub>&#64;veronicajujuy</sub> | **62** | 45 | 0 | 0 | 4 |
-| 898 | [Arturo Busleiman aka Buanzo](https://github.com/buanzo) <sub>&#64;buanzo</sub> | **62** | 35 | 9 | 1 | 8 |
-| 899 | [Jorge Kalas](https://github.com/jorgekalas) <sub>&#64;jorgekalas</sub> | **61** | 56 | 0 | 0 | 0 |
-| 900 | [Sergio Castineyras](https://github.com/sercasti) <sub>&#64;sercasti</sub> | **61** | 51 | 8 | 0 | 0 |
-| 901 | [SebaGNH](https://github.com/SebaGNH) <sub>&#64;SebaGNH</sub> | **61** | 51 | 0 | 0 | 0 |
-| 902 | [Christian Duarte](https://github.com/SiliconValey) <sub>&#64;SiliconValey</sub> | **61** | 48 | 0 | 0 | 0 |
-| 903 | [Juan Manuel Sanjurjo](https://github.com/JuanManuelSanjurjo) <sub>&#64;JuanManuelSanjurjo</sub> | **60** | 56 | 0 | 0 | 0 |
-| 904 | [Nahuel A. Espinoza](https://github.com/espinozan) <sub>&#64;espinozan</sub> | **60** | 31 | 10 | 1 | 0 |
-| 905 | [Ariel Rodriguez](https://github.com/volonbolon) <sub>&#64;volonbolon</sub> | **59** | 57 | 0 | 0 | 0 |
-| 906 | [Leandro Favre](https://github.com/AtilaDev) <sub>&#64;AtilaDev</sub> | **59** | 56 | 0 | 0 | 0 |
-| 907 | [Barbazul](https://github.com/barbazul) <sub>&#64;barbazul</sub> | **59** | 55 | 2 | 0 | 1 |
-| 908 | [Elvio Galeano](https://github.com/elviog1) <sub>&#64;elviog1</sub> | **59** | 54 | 0 | 0 | 0 |
-| 909 | [Dario Velez Roman](https://github.com/dvelezroman) <sub>&#64;dvelezroman</sub> | **59** | 54 | 0 | 0 | 0 |
-| 910 | [Yago Pajariño](https://github.com/yagopajarino) <sub>&#64;yagopajarino</sub> | **59** | 51 | 5 | 0 | 0 |
+| 896 | [Veronica Valdez](https://github.com/veronicajujuy) <sub>&#64;veronicajujuy</sub> | **62** | 45 | 0 | 0 | 4 |
+| 897 | [Arturo Busleiman aka Buanzo](https://github.com/buanzo) <sub>&#64;buanzo</sub> | **62** | 35 | 9 | 1 | 8 |
+| 898 | [Jorge Kalas](https://github.com/jorgekalas) <sub>&#64;jorgekalas</sub> | **61** | 56 | 0 | 0 | 0 |
+| 899 | [Sergio Castineyras](https://github.com/sercasti) <sub>&#64;sercasti</sub> | **61** | 51 | 8 | 0 | 0 |
+| 900 | [SebaGNH](https://github.com/SebaGNH) <sub>&#64;SebaGNH</sub> | **61** | 51 | 0 | 0 | 0 |
+| 901 | [Christian Duarte](https://github.com/SiliconValey) <sub>&#64;SiliconValey</sub> | **61** | 48 | 0 | 0 | 0 |
+| 902 | [Juan Manuel Sanjurjo](https://github.com/JuanManuelSanjurjo) <sub>&#64;JuanManuelSanjurjo</sub> | **60** | 56 | 0 | 0 | 0 |
+| 903 | [Nahuel A. Espinoza](https://github.com/espinozan) <sub>&#64;espinozan</sub> | **60** | 31 | 10 | 1 | 0 |
+| 904 | [Ariel Rodriguez](https://github.com/volonbolon) <sub>&#64;volonbolon</sub> | **59** | 57 | 0 | 0 | 0 |
+| 905 | [Leandro Favre](https://github.com/AtilaDev) <sub>&#64;AtilaDev</sub> | **59** | 56 | 0 | 0 | 0 |
+| 906 | [Barbazul](https://github.com/barbazul) <sub>&#64;barbazul</sub> | **59** | 55 | 2 | 0 | 1 |
+| 907 | [Elvio Galeano](https://github.com/elviog1) <sub>&#64;elviog1</sub> | **59** | 54 | 0 | 0 | 0 |
+| 908 | [Dario Velez Roman](https://github.com/dvelezroman) <sub>&#64;dvelezroman</sub> | **59** | 54 | 0 | 0 | 0 |
+| 909 | [Yago Pajariño](https://github.com/yagopajarino) <sub>&#64;yagopajarino</sub> | **59** | 51 | 5 | 0 | 0 |
+| 910 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **59** | 47 | 0 | 0 | 0 |
 | 911 | [Mateo](https://github.com/mateomujica) <sub>&#64;mateomujica</sub> | **59** | 45 | 5 | 0 | 0 |
 | 912 | [DanielaSilvanaTochi](https://github.com/DanielaS-Tochi) <sub>&#64;DanielaS-Tochi</sub> | **59** | 44 | 6 | 0 | 0 |
 | 913 | [Sebastián Clement](https://github.com/sebasgclement) <sub>&#64;sebasgclement</sub> | **59** | 40 | 5 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,411 of 2,482 discovered developers (1,071 awaiting measurement).
+- **Measured:** 1,411 of 2,500 discovered developers (1,089 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

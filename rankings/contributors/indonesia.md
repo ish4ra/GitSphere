@@ -423,11 +423,11 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/endymuhardin"><img src="https://avatars.githubusercontent.com/u/324925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/endymuhardin"><b>Endy Muhardin</b></a><br><sub>&#64;endymuhardin · 1,229 followers</sub></td>
-<td align="right"><b>3,716</b></td>
-<td align="right">3,630</td>
-<td align="right">4</td>
+<td align="right"><b>3,726</b></td>
+<td align="right">3,640</td>
+<td align="right">3</td>
 <td align="right">5</td>
-<td align="right">55</td>
+<td align="right">56</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1575,15 +1575,15 @@
 | 723 | [Agus Cahyono](https://github.com/balitax) <sub>&#64;balitax</sub> | **157** | 135 | 3 | 0 | 1 |
 | 724 | [Novil Fahlevy](https://github.com/novilfahlevy) <sub>&#64;novilfahlevy</sub> | **156** | 150 | 1 | 0 | 0 |
 | 725 | [Alexander Myltsev](https://github.com/alexander-myltsev) <sub>&#64;alexander-myltsev</sub> | **156** | 147 | 0 | 0 | 9 |
-| 726 | [justme&#95;herza](https://github.com/herzonly) <sub>&#64;herzonly</sub> | **155** | 143 | 1 | 0 | 0 |
-| 727 | [Triyan Arif Wibowo](https://github.com/triyanarief) <sub>&#64;triyanarief</sub> | **155** | 141 | 5 | 0 | 0 |
-| 728 | [Misbahudin](https://github.com/misbahkun) <sub>&#64;misbahkun</sub> | **155** | 138 | 11 | 0 | 0 |
-| 729 | [Satria Rahmat](https://github.com/Nux-xader) <sub>&#64;Nux-xader</sub> | **154** | 144 | 1 | 0 | 1 |
-| 730 | [Adrian Hartanto](https://github.com/adrianha) <sub>&#64;adrianha</sub> | **154** | 137 | 16 | 0 | 0 |
-| 731 | [Magistra Apta](https://github.com/magistraapta) <sub>&#64;magistraapta</sub> | **153** | 125 | 9 | 0 | 0 |
-| 732 | [Muhammad Alfaiz Khisma Authar](https://github.com/faizauthar12) <sub>&#64;faizauthar12</sub> | **152** | 125 | 8 | 0 | 1 |
-| 733 | [Saint Laurent](https://github.com/LumiNovryM) <sub>&#64;LumiNovryM</sub> | **151** | 134 | 9 | 0 | 0 |
-| 734 | [Nipe](https://github.com/nipeharefa) <sub>&#64;nipeharefa</sub> | **151** | 124 | 17 | 1 | 0 |
+| 726 | [Nipe](https://github.com/nipeharefa) <sub>&#64;nipeharefa</sub> | **156** | 130 | 17 | 1 | 0 |
+| 727 | [justme&#95;herza](https://github.com/herzonly) <sub>&#64;herzonly</sub> | **155** | 143 | 1 | 0 | 0 |
+| 728 | [Triyan Arif Wibowo](https://github.com/triyanarief) <sub>&#64;triyanarief</sub> | **155** | 141 | 5 | 0 | 0 |
+| 729 | [Misbahudin](https://github.com/misbahkun) <sub>&#64;misbahkun</sub> | **155** | 138 | 11 | 0 | 0 |
+| 730 | [Satria Rahmat](https://github.com/Nux-xader) <sub>&#64;Nux-xader</sub> | **154** | 144 | 1 | 0 | 1 |
+| 731 | [Adrian Hartanto](https://github.com/adrianha) <sub>&#64;adrianha</sub> | **154** | 137 | 16 | 0 | 0 |
+| 732 | [Magistra Apta](https://github.com/magistraapta) <sub>&#64;magistraapta</sub> | **153** | 125 | 9 | 0 | 0 |
+| 733 | [Muhammad Alfaiz Khisma Authar](https://github.com/faizauthar12) <sub>&#64;faizauthar12</sub> | **152** | 125 | 8 | 0 | 1 |
+| 734 | [Saint Laurent](https://github.com/LumiNovryM) <sub>&#64;LumiNovryM</sub> | **151** | 134 | 9 | 0 | 0 |
 | 735 | [Bas Bas](https://github.com/basriumar12) <sub>&#64;basriumar12</sub> | **149** | 132 | 0 | 0 | 0 |
 | 736 | [Rudy Eko Prasetya](https://github.com/rudyekoprasetya) <sub>&#64;rudyekoprasetya</sub> | **149** | 119 | 3 | 2 | 4 |
 | 737 | [Aqshol Afid](https://github.com/Aqshola) <sub>&#64;Aqshola</sub> | **148** | 118 | 26 | 0 | 0 |

@@ -30,7 +30,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 🥉 | 🇧🇷 <a href="./brazil.md">Brazil</a> | **734k** | ███▏ | <sub>&#64;gustavoguanabara · 119k</sub> |
 | 4 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **675k** | ██▉ | <sub>&#64;mattpocock · 62k</sub> |
 | 5 | 🇮🇳 <a href="./india.md">India</a> | **603k** | ██▌ | <sub>&#64;hiteshchoudhary · 62k</sub> |
-| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **458k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
+| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **458k** | ██ | <sub>&#64;wesbos · 37k</sub> |
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **436k** | █▉ | <sub>&#64;schacon · 15k</sub> |
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **413k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **345k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |

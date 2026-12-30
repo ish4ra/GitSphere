@@ -1766,35 +1766,35 @@
 | 906 | [jeremiah mathayo](https://github.com/ubongofaidas) <sub>&#64;ubongofaidas</sub> | **10** | 8 | 0 | 0 | 0 |
 | 907 | [Kanai Lomayani](https://github.com/kanamania) <sub>&#64;kanamania</sub> | **10** | 8 | 0 | 0 | 0 |
 | 908 | [Samora Mchuma](https://github.com/smchuma) <sub>&#64;smchuma</sub> | **10** | 7 | 0 | 0 | 0 |
-| 909 | [Geofrey Kivaru](https://github.com/gxvr) <sub>&#64;gxvr</sub> | **10** | 5 | 2 | 0 | 1 |
-| 910 | [Kelvin Hemu](https://github.com/KelvinHemu) <sub>&#64;KelvinHemu</sub> | **10** | 4 | 0 | 0 | 0 |
-| 911 | [Daniel Mawalla](https://github.com/fierylion) <sub>&#64;fierylion</sub> | **10** | 3 | 1 | 0 | 0 |
-| 912 | [Dennis Fundi](https://github.com/fundid) <sub>&#64;fundid</sub> | **10** | 1 | 0 | 0 | 0 |
-| 913 | [Lupyana Mbembati](https://github.com/lupyana) <sub>&#64;lupyana</sub> | **9** | 9 | 0 | 0 | 0 |
-| 914 | [peterChain](https://github.com/peterchain7) <sub>&#64;peterchain7</sub> | **9** | 9 | 0 | 0 | 0 |
-| 915 | [Alex Urassa](https://github.com/alexurassa) <sub>&#64;alexurassa</sub> | **9** | 8 | 0 | 0 | 0 |
-| 916 | [Abdulhalim Mabrouk Hafidh](https://github.com/amhafidhJr) <sub>&#64;amhafidhJr</sub> | **9** | 7 | 0 | 0 | 0 |
-| 917 | [mushi brayson G](https://github.com/leobrice) <sub>&#64;leobrice</sub> | **9** | 7 | 0 | 0 | 0 |
-| 918 | [Lucas Myalla](https://github.com/Mwamyalla) <sub>&#64;Mwamyalla</sub> | **9** | 6 | 1 | 0 | 0 |
-| 919 | [Yangemaster](https://github.com/hassanyange) <sub>&#64;hassanyange</sub> | **9** | 6 | 0 | 0 | 0 |
-| 920 | [Denis Juma](https://github.com/Denisjuma) <sub>&#64;Denisjuma</sub> | **9** | 6 | 0 | 0 | 0 |
-| 921 | [Samson Kataga](https://github.com/samsonkataga) <sub>&#64;samsonkataga</sub> | **9** | 6 | 0 | 0 | 0 |
-| 922 | [Evarist K Kiloya](https://github.com/EvaristKKiloya) <sub>&#64;EvaristKKiloya</sub> | **9** | 5 | 0 | 0 | 0 |
-| 923 | [AdamCode-Tech27](https://github.com/AdamCode-Tech27) <sub>&#64;AdamCode-Tech27</sub> | **9** | 5 | 0 | 0 | 0 |
-| 924 | [Eliya Wolfram Konzo](https://github.com/ewkonzo) <sub>&#64;ewkonzo</sub> | **9** | 5 | 1 | 0 | 1 |
-| 925 | [King yally](https://github.com/seif83470-sketch) <sub>&#64;seif83470-sketch</sub> | **9** | 4 | 0 | 0 | 0 |
-| 926 | [Denis Mbuya](https://github.com/denmbuya) <sub>&#64;denmbuya</sub> | **9** | 4 | 0 | 0 | 0 |
-| 927 | [Adam Beleko](https://github.com/BossBele) <sub>&#64;BossBele</sub> | **9** | 1 | 1 | 0 | 3 |
-| 928 | [Samuel Frederick](https://github.com/sammagafu) <sub>&#64;sammagafu</sub> | **9** | 0 | 1 | 0 | 0 |
-| 929 | [isayatemu](https://github.com/isayatemu) <sub>&#64;isayatemu</sub> | **9** | 0 | 0 | 0 | 0 |
-| 930 | [Peter Daniel Kilimba](https://github.com/petiibhuzah) <sub>&#64;petiibhuzah</sub> | **8** | 8 | 0 | 0 | 0 |
-| 931 | [shad](https://github.com/shadmbwagha) <sub>&#64;shadmbwagha</sub> | **8** | 7 | 0 | 0 | 0 |
-| 932 | [Oswald Shoo](https://github.com/Oswaldshoo) <sub>&#64;Oswaldshoo</sub> | **8** | 6 | 0 | 0 | 1 |
-| 933 | [Gmbeke](https://github.com/gmbeke) <sub>&#64;gmbeke</sub> | **8** | 6 | 0 | 0 | 0 |
-| 934 | [Ousmane DIAO](https://github.com/OD1992) <sub>&#64;OD1992</sub> | **8** | 6 | 0 | 0 | 0 |
-| 935 | [kelvin lasway](https://github.com/lasway) <sub>&#64;lasway</sub> | **8** | 5 | 0 | 0 | 0 |
-| 936 | [Adolph Mwakalinga](https://github.com/Adolph1) <sub>&#64;Adolph1</sub> | **8** | 5 | 0 | 0 | 0 |
-| 937 | [Adelaid Wakaska](https://github.com/AdelaidWakaska65x) <sub>&#64;AdelaidWakaska65x</sub> | **8** | 5 | 0 | 0 | 0 |
+| 909 | [Adelaid Wakaska](https://github.com/AdelaidWakaska65x) <sub>&#64;AdelaidWakaska65x</sub> | **10** | 7 | 0 | 0 | 0 |
+| 910 | [Geofrey Kivaru](https://github.com/gxvr) <sub>&#64;gxvr</sub> | **10** | 5 | 2 | 0 | 1 |
+| 911 | [Kelvin Hemu](https://github.com/KelvinHemu) <sub>&#64;KelvinHemu</sub> | **10** | 4 | 0 | 0 | 0 |
+| 912 | [Daniel Mawalla](https://github.com/fierylion) <sub>&#64;fierylion</sub> | **10** | 3 | 1 | 0 | 0 |
+| 913 | [Dennis Fundi](https://github.com/fundid) <sub>&#64;fundid</sub> | **10** | 1 | 0 | 0 | 0 |
+| 914 | [Lupyana Mbembati](https://github.com/lupyana) <sub>&#64;lupyana</sub> | **9** | 9 | 0 | 0 | 0 |
+| 915 | [peterChain](https://github.com/peterchain7) <sub>&#64;peterchain7</sub> | **9** | 9 | 0 | 0 | 0 |
+| 916 | [Alex Urassa](https://github.com/alexurassa) <sub>&#64;alexurassa</sub> | **9** | 8 | 0 | 0 | 0 |
+| 917 | [Abdulhalim Mabrouk Hafidh](https://github.com/amhafidhJr) <sub>&#64;amhafidhJr</sub> | **9** | 7 | 0 | 0 | 0 |
+| 918 | [mushi brayson G](https://github.com/leobrice) <sub>&#64;leobrice</sub> | **9** | 7 | 0 | 0 | 0 |
+| 919 | [Lucas Myalla](https://github.com/Mwamyalla) <sub>&#64;Mwamyalla</sub> | **9** | 6 | 1 | 0 | 0 |
+| 920 | [Yangemaster](https://github.com/hassanyange) <sub>&#64;hassanyange</sub> | **9** | 6 | 0 | 0 | 0 |
+| 921 | [Denis Juma](https://github.com/Denisjuma) <sub>&#64;Denisjuma</sub> | **9** | 6 | 0 | 0 | 0 |
+| 922 | [Samson Kataga](https://github.com/samsonkataga) <sub>&#64;samsonkataga</sub> | **9** | 6 | 0 | 0 | 0 |
+| 923 | [Evarist K Kiloya](https://github.com/EvaristKKiloya) <sub>&#64;EvaristKKiloya</sub> | **9** | 5 | 0 | 0 | 0 |
+| 924 | [AdamCode-Tech27](https://github.com/AdamCode-Tech27) <sub>&#64;AdamCode-Tech27</sub> | **9** | 5 | 0 | 0 | 0 |
+| 925 | [Eliya Wolfram Konzo](https://github.com/ewkonzo) <sub>&#64;ewkonzo</sub> | **9** | 5 | 1 | 0 | 1 |
+| 926 | [King yally](https://github.com/seif83470-sketch) <sub>&#64;seif83470-sketch</sub> | **9** | 4 | 0 | 0 | 0 |
+| 927 | [Denis Mbuya](https://github.com/denmbuya) <sub>&#64;denmbuya</sub> | **9** | 4 | 0 | 0 | 0 |
+| 928 | [Adam Beleko](https://github.com/BossBele) <sub>&#64;BossBele</sub> | **9** | 1 | 1 | 0 | 3 |
+| 929 | [Samuel Frederick](https://github.com/sammagafu) <sub>&#64;sammagafu</sub> | **9** | 0 | 1 | 0 | 0 |
+| 930 | [isayatemu](https://github.com/isayatemu) <sub>&#64;isayatemu</sub> | **9** | 0 | 0 | 0 | 0 |
+| 931 | [Peter Daniel Kilimba](https://github.com/petiibhuzah) <sub>&#64;petiibhuzah</sub> | **8** | 8 | 0 | 0 | 0 |
+| 932 | [shad](https://github.com/shadmbwagha) <sub>&#64;shadmbwagha</sub> | **8** | 7 | 0 | 0 | 0 |
+| 933 | [Oswald Shoo](https://github.com/Oswaldshoo) <sub>&#64;Oswaldshoo</sub> | **8** | 6 | 0 | 0 | 1 |
+| 934 | [Gmbeke](https://github.com/gmbeke) <sub>&#64;gmbeke</sub> | **8** | 6 | 0 | 0 | 0 |
+| 935 | [Ousmane DIAO](https://github.com/OD1992) <sub>&#64;OD1992</sub> | **8** | 6 | 0 | 0 | 0 |
+| 936 | [kelvin lasway](https://github.com/lasway) <sub>&#64;lasway</sub> | **8** | 5 | 0 | 0 | 0 |
+| 937 | [Adolph Mwakalinga](https://github.com/Adolph1) <sub>&#64;Adolph1</sub> | **8** | 5 | 0 | 0 | 0 |
 | 938 | [Kelvin Remmy](https://github.com/kevoecodes) <sub>&#64;kevoecodes</sub> | **8** | 4 | 0 | 0 | 0 |
 | 939 | [Brightson Macha](https://github.com/brightsonmacha) <sub>&#64;brightsonmacha</sub> | **8** | 4 | 2 | 0 | 0 |
 | 940 | [Vencha Gwapile](https://github.com/Gwapile29) <sub>&#64;Gwapile29</sub> | **8** | 4 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,369 of 2,346 discovered developers (977 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 65 of 145 in round 1.
+- **Location discovery:** term 68 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

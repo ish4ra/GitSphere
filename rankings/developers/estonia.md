@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense</sub></td>
-<td align="right"><b>3,904</b></td>
+<td align="right"><b>3,903</b></td>
 <td align="right">365</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -807,9 +807,9 @@
 | 173 | [Katrin](https://github.com/Katrin-AI-br) <sub>&#64;Katrin-AI-br</sub> | **64** | 0 | <sub>Tallinn, Estonia</sub> |
 | 174 | [Krister Viirsaar](https://github.com/KristerV) <sub>&#64;KristerV</sub> | **63** | 133 | <sub>Estonia</sub> |
 | 175 | [Olumide](https://github.com/lumie31) <sub>&#64;lumie31</sub> | **63** | 78 | <sub>Tallinn, Estonia</sub> |
-| 176 | [Karl Sutt](https://github.com/karls) <sub>&#64;karls</sub> | **63** | 66 | <sub>Estonia</sub> |
-| 177 | [Toomas Romer](https://github.com/toomasr) <sub>&#64;toomasr</sub> | **63** | 38 | <sub>Tartu, Estonia</sub> |
-| 178 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **62** | 110 | <sub>Tallinn, Estonia</sub> |
+| 176 | [Toomas Romer](https://github.com/toomasr) <sub>&#64;toomasr</sub> | **63** | 38 | <sub>Tartu, Estonia</sub> |
+| 177 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **62** | 111 | <sub>Tallinn, Estonia</sub> |
+| 178 | [Karl Sutt](https://github.com/karls) <sub>&#64;karls</sub> | **62** | 66 | <sub>Estonia</sub> |
 | 179 | [Kristjan](https://github.com/pepzwee) <sub>&#64;pepzwee</sub> | **62** | 42 | <sub>Estonia</sub> |
 | 180 | [Emre](https://github.com/memishood) <sub>&#64;memishood</sub> | **62** | 17 | <sub>Tallinn, Estonia</sub> |
 | 181 | [Marti Raudsepp](https://github.com/intgr) <sub>&#64;intgr</sub> | **61** | 129 | <sub>Estonia</sub> |

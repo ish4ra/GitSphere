@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst · 5,742 followers</sub></td>
+<td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst · 5,744 followers</sub></td>
 <td align="right"><b>24,503</b></td>
 <td align="right">19,655</td>
 <td align="right">4,570</td>
@@ -1073,13 +1073,13 @@
 | 237 | [Marios Andreopoulos](https://github.com/andmarios) <sub>&#64;andmarios</sub> | **406** | 380 | 17 | 2 | 1 |
 | 238 | [Staz Christodoulakis](https://github.com/stazcp) <sub>&#64;stazcp</sub> | **404** | 261 | 119 | 5 | 12 |
 | 239 | [abed](https://github.com/abed42) <sub>&#64;abed42</sub> | **403** | 381 | 2 | 0 | 0 |
-| 240 | [phxgg](https://github.com/phxgg) <sub>&#64;phxgg</sub> | **400** | 276 | 106 | 0 | 3 |
-| 241 | [Dionysis Grigoropoulos](https://github.com/Erethon) <sub>&#64;Erethon</sub> | **396** | 236 | 91 | 49 | 14 |
-| 242 | [George](https://github.com/giannoug) <sub>&#64;giannoug</sub> | **395** | 341 | 29 | 0 | 14 |
-| 243 | [Konstantinos Vantas](https://github.com/kvantas) <sub>&#64;kvantas</sub> | **394** | 383 | 0 | 0 | 0 |
-| 244 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **394** | 371 | 13 | 2 | 4 |
-| 245 | [Tassos Venetikidis](https://github.com/tassos-venetikidis) <sub>&#64;tassos-venetikidis</sub> | **391** | 370 | 0 | 0 | 0 |
-| 246 | [Anastasios Theodosiou](https://github.com/atheodosiou) <sub>&#64;atheodosiou</sub> | **391** | 335 | 44 | 0 | 0 |
+| 240 | [Anastasios Theodosiou](https://github.com/atheodosiou) <sub>&#64;atheodosiou</sub> | **400** | 340 | 48 | 0 | 0 |
+| 241 | [phxgg](https://github.com/phxgg) <sub>&#64;phxgg</sub> | **400** | 276 | 106 | 0 | 3 |
+| 242 | [Dionysis Grigoropoulos](https://github.com/Erethon) <sub>&#64;Erethon</sub> | **396** | 236 | 91 | 49 | 14 |
+| 243 | [George](https://github.com/giannoug) <sub>&#64;giannoug</sub> | **395** | 341 | 29 | 0 | 14 |
+| 244 | [Konstantinos Vantas](https://github.com/kvantas) <sub>&#64;kvantas</sub> | **394** | 383 | 0 | 0 | 0 |
+| 245 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **394** | 371 | 13 | 2 | 4 |
+| 246 | [Tassos Venetikidis](https://github.com/tassos-venetikidis) <sub>&#64;tassos-venetikidis</sub> | **391** | 370 | 0 | 0 | 0 |
 | 247 | [V Aretakis](https://github.com/varet80) <sub>&#64;varet80</sub> | **390** | 271 | 75 | 35 | 3 |
 | 248 | [Eleftherios Chaniotakis](https://github.com/elchanio-76) <sub>&#64;elchanio-76</sub> | **388** | 322 | 32 | 0 | 1 |
 | 249 | [Konstantinos Passadis &#124; Azure MVP &#124; MCT](https://github.com/passadis) <sub>&#64;passadis</sub> | **388** | 291 | 56 | 11 | 1 |

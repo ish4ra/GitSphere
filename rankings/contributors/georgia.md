@@ -13,25 +13,25 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;423k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;432k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GE.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>30 Dec 2025</b> to <b>30 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/po4yka"><img src="https://avatars.githubusercontent.com/u/42894392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/po4yka"><b>Nikita Pochaev</b></a><br><sub>&#64;po4yka · 59 followers</sub></td>
-<td align="right"><b>32,625</b></td>
-<td align="right">30,698</td>
-<td align="right">1,804</td>
+<td><a href="https://github.com/po4yka"><img src="https://avatars.githubusercontent.com/u/42894392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/po4yka"><b>Nikita Pochaev</b></a><br><sub>&#64;po4yka · 61 followers</sub></td>
+<td align="right"><b>41,158</b></td>
+<td align="right">37,761</td>
+<td align="right">3,267</td>
 <td align="right">45</td>
-<td align="right">40</td>
+<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -657,10 +657,10 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/gokadzev"><img src="https://avatars.githubusercontent.com/u/79704324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gokadzev"><b>Valeri Gokadze</b></a><br><sub>&#64;gokadzev · 483 followers</sub></td>
-<td align="right"><b>1,183</b></td>
-<td align="right">1,105</td>
-<td align="right">54</td>
-<td align="right">18</td>
+<td align="right"><b>1,187</b></td>
+<td align="right">1,107</td>
+<td align="right">55</td>
+<td align="right">19</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1869,11 +1869,11 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [David Meister](https://github.com/thedavidmeister) <sub>&#64;thedavidmeister</sub> | **4,116** | #2 |
-| 🥈 | [Aleksandr Zadykian](https://github.com/zadykian) <sub>&#64;zadykian</sub> | **2,144** | #10 |
-| 🥉 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **2,071** | #3 |
-| 4 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **2,069** | #6 |
-| 5 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **2,067** | #7 |
-| 6 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **1,804** | #1 |
+| 🥈 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **3,267** | #1 |
+| 🥉 | [Aleksandr Zadykian](https://github.com/zadykian) <sub>&#64;zadykian</sub> | **2,144** | #10 |
+| 4 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **2,071** | #3 |
+| 5 | [Darafei Praliaskouski](https://github.com/Komzpa) <sub>&#64;Komzpa</sub> | **2,069** | #6 |
+| 6 | [Aleksei Gagarin](https://github.com/roxblnfk) <sub>&#64;roxblnfk</sub> | **2,067** | #7 |
 | 7 | [Ivan](https://github.com/ivanopcode) <sub>&#64;ivanopcode</sub> | **1,527** | #4 |
 | 8 | [Boris Kudriashov](https://github.com/yeroo) <sub>&#64;yeroo</sub> | **1,352** | #5 |
 | 9 | [Dmitry Zakharov](https://github.com/DZakh) <sub>&#64;DZakh</sub> | **1,238** | #32 |

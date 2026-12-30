@@ -47,13 +47,13 @@
 <td align="right">4</td>
 <td><a href="https://github.com/luxplanjay"><img src="https://avatars.githubusercontent.com/u/17479434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luxplanjay"><b>Alexander Repeta</b></a><br><sub>&#64;luxplanjay</sub></td>
 <td align="right"><b>5,106</b></td>
-<td align="right">132</td>
+<td align="right">182</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cosmohacker"><img src="https://avatars.githubusercontent.com/u/25702402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmohacker"><b>Yagizcan Yevgeny Yavuz</b></a><br><sub>&#64;cosmohacker</sub></td>
-<td align="right"><b>3,375</b></td>
+<td align="right"><b>3,373</b></td>
 <td align="right">42</td>
 <td><sub>Ukraine, Lviv</sub></td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/denysdovhan"><img src="https://avatars.githubusercontent.com/u/3459374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/denysdovhan"><b>Denys Dovhan</b></a><br><sub>&#64;denysdovhan</sub></td>
 <td align="right"><b>3,021</b></td>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
@@ -1406,15 +1406,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [tarik02](https://github.com/tarik02) <sub>&#64;tarik02</sub> | **64** | 255 | <sub>Ukraine</sub> |
-| 752 | [Andrii Kyrylenko](https://github.com/z9877969) <sub>&#64;z9877969</sub> | **64** | 139 | <sub>Kyiv, Ukraine</sub> |
-| 753 | [Oleksii Grachov](https://github.com/yanzay) <sub>&#64;yanzay</sub> | **64** | 125 | <sub>Ukraine, Kyiv</sub> |
-| 754 | [Maksym Shenderuk](https://github.com/JaoodxD) <sub>&#64;JaoodxD</sub> | **64** | 82 | <sub>Kryvyi Rih, Ukraine</sub> |
-| 755 | [Oleh Makarov](https://github.com/lgmkr) <sub>&#64;lgmkr</sub> | **64** | 68 | <sub>Ukraine, Kharkiv</sub> |
-| 756 | [IeSh](https://github.com/eshepelyuk) <sub>&#64;eshepelyuk</sub> | **64** | 51 | <sub>Kyiv, Ukraine</sub> |
-| 757 | [danylokos](https://github.com/danylokos) <sub>&#64;danylokos</sub> | **64** | 35 | <sub>Lviv, Ukraine</sub> |
-| 758 | [Igor Mukhin](https://github.com/igormukhingmailcom) <sub>&#64;igormukhingmailcom</sub> | **64** | 26 | <sub>Odesa, Ukraine</sub> |
-| 759 | [Hrisha Kostiuk](https://github.com/naspeh) <sub>&#64;naspeh</sub> | **64** | 5 | <sub>Yaremche, Ukraine</sub> |
+| 751 | [Andrii Kyrylenko](https://github.com/z9877969) <sub>&#64;z9877969</sub> | **64** | 139 | <sub>Kyiv, Ukraine</sub> |
+| 752 | [Oleksii Grachov](https://github.com/yanzay) <sub>&#64;yanzay</sub> | **64** | 125 | <sub>Ukraine, Kyiv</sub> |
+| 753 | [Maksym Shenderuk](https://github.com/JaoodxD) <sub>&#64;JaoodxD</sub> | **64** | 82 | <sub>Kryvyi Rih, Ukraine</sub> |
+| 754 | [Oleh Makarov](https://github.com/lgmkr) <sub>&#64;lgmkr</sub> | **64** | 68 | <sub>Ukraine, Kharkiv</sub> |
+| 755 | [IeSh](https://github.com/eshepelyuk) <sub>&#64;eshepelyuk</sub> | **64** | 51 | <sub>Kyiv, Ukraine</sub> |
+| 756 | [danylokos](https://github.com/danylokos) <sub>&#64;danylokos</sub> | **64** | 35 | <sub>Lviv, Ukraine</sub> |
+| 757 | [Igor Mukhin](https://github.com/igormukhingmailcom) <sub>&#64;igormukhingmailcom</sub> | **64** | 26 | <sub>Odesa, Ukraine</sub> |
+| 758 | [Hrisha Kostiuk](https://github.com/naspeh) <sub>&#64;naspeh</sub> | **64** | 5 | <sub>Yaremche, Ukraine</sub> |
+| 759 | [tarik02](https://github.com/tarik02) <sub>&#64;tarik02</sub> | **63** | 256 | <sub>Ukraine</sub> |
 | 760 | [Dmytro Mitin](https://github.com/DmytroMitin) <sub>&#64;DmytroMitin</sub> | **63** | 97 | <sub>Kyiv, Ukraine</sub> |
 | 761 | [Volodymyr Kupriienko](https://github.com/greeflas) <sub>&#64;greeflas</sub> | **63** | 75 | <sub>Kyiv, Ukraine</sub> |
 | 762 | [Nazar Rusnak](https://github.com/HarukeyUA) <sub>&#64;HarukeyUA</sub> | **63** | 48 | <sub>Ukraine, Zaporizhzhia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/eqbal"><img src="https://avatars.githubusercontent.com/u/81959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eqbal"><b>Eqbal Eki</b></a><br><sub>&#64;eqbal</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">49</td>
+<td><sub>Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/se-abdallah"><img src="https://avatars.githubusercontent.com/u/115467806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/se-abdallah"><b>Abdallah Al Magableh</b></a><br><sub>&#64;se-abdallah</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">8</td>
 <td><sub>Amman Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/eqbal"><img src="https://avatars.githubusercontent.com/u/81959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eqbal"><b>Eqbal Eki</b></a><br><sub>&#64;eqbal</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">49</td>
-<td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1671,7 +1671,7 @@
 | Amman - Jordan | 46 | ▉ | #3 <a href="https://github.com/Adel-Nasim">&#64;Adel-Nasim</a> |
 | Jordan - Amman | 15 | ▎ | #145 <a href="https://github.com/AhmedSakkijha">&#64;AhmedSakkijha</a> |
 | Jordan-Amman | 13 | ▎ | #4 <a href="https://github.com/tjoudeh">&#64;tjoudeh</a> |
-| Amman Jordan | 13 | ▎ | #42 <a href="https://github.com/se-abdallah">&#64;se-abdallah</a> |
+| Amman Jordan | 13 | ▎ | #43 <a href="https://github.com/se-abdallah">&#64;se-abdallah</a> |
 | Irbid | 8 | ▏ | #19 <a href="https://github.com/adwoakwabrown">&#64;adwoakwabrown</a> |
 | Zarqa | 5 | ▏ | #558 <a href="https://github.com/Viltho">&#64;Viltho</a> |
 | Irbid-Jordan | 4 | ▏ | #277 <a href="https://github.com/WllaTalafha">&#64;WllaTalafha</a> |

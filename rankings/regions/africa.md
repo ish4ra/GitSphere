@@ -38,16 +38,16 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/72663882?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa"><b>John Mwendwa</b></a> <sub>&#64;JohnMwendwa</sub> | <b>46,476</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/72663882?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa"><b>John Mwendwa</b></a> <sub>&#64;JohnMwendwa</sub> | <b>46,481</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/71552773?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peter-kimanzi"><b>Peter Kimanzi</b></a> <sub>&#64;peter-kimanzi</sub> | <b>16,812</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/24494653?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/AbdeenM"><b>Abdeen Mohamed</b></a> <sub>&#64;AbdeenM</sub> | <b>8,436</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/107368386?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/OnyedikaBenjamin"><b>Udegbunam Benjamin (Ben Billion)</b></a> <sub>&#64;OnyedikaBenjamin</sub> | <b>6,644</b> | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/160643822?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mohamedelmougy"><b>Mohamed Elmougy</b></a> <sub>&#64;mohamedelmougy</sub> | <b>6,045</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/139779947?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Maher-Elmair"><b>Maher</b></a> <sub>&#64;Maher-Elmair</sub> | <b>5,724</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
-| 7 | <img src="https://avatars.githubusercontent.com/u/91037972?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Davidevlops"><b>David</b></a> <sub>&#64;Davidevlops</sub> | <b>5,257</b> | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/42798758?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dirambora"><b>Diram</b></a> <sub>&#64;dirambora</sub> | <b>5,192</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/20604835?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci"><b>Karim shoair</b></a> <sub>&#64;D4Vinci</sub> | <b>4,294</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/128975433?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alaesic"><b>Alae-Eddine</b></a> <sub>&#64;alaesic</sub> | <b>4,100</b> | 🇲🇦 <a href="../developers/morocco.md">Morocco</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/107368386?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/OnyedikaBenjamin"><b>Udegbunam Benjamin (Ben Billion)</b></a> <sub>&#64;OnyedikaBenjamin</sub> | <b>6,643</b> | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/160643822?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mohamedelmougy"><b>Mohamed Elmougy</b></a> <sub>&#64;mohamedelmougy</sub> | <b>6,058</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/139779947?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Maher-Elmair"><b>Maher</b></a> <sub>&#64;Maher-Elmair</sub> | <b>5,722</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
+| 7 | <img src="https://avatars.githubusercontent.com/u/91037972?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Davidevlops"><b>David</b></a> <sub>&#64;Davidevlops</sub> | <b>5,255</b> | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/42798758?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dirambora"><b>Diram</b></a> <sub>&#64;dirambora</sub> | <b>5,190</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/20604835?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci"><b>Karim shoair</b></a> <sub>&#64;D4Vinci</sub> | <b>4,295</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/128975433?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alaesic"><b>Alae-Eddine</b></a> <sub>&#64;alaesic</sub> | <b>4,098</b> | 🇲🇦 <a href="../developers/morocco.md">Morocco</a> |
 
 ### 🔥 Top contributors in Africa
 

@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/balcsida"><img src="https://avatars.githubusercontent.com/u/1768446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balcsida"><b>Dávid Balatoni</b></a><br><sub>&#64;balcsida · 99 followers</sub></td>
+<td><a href="https://github.com/balcsida"><img src="https://avatars.githubusercontent.com/u/1768446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balcsida"><b>Dávid Balatoni</b></a><br><sub>&#64;balcsida · 101 followers</sub></td>
 <td align="right"><b>4,762</b></td>
 <td align="right">4,017</td>
 <td align="right">601</td>
@@ -936,8 +936,8 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Benjamin Kincses](https://github.com/benjaminkincses) <sub>&#64;benjaminkincses</sub> | **1,114** | 523 | 422 | 17 | 51 |
 | 102 | [David Karnok](https://github.com/akarnokd) <sub>&#64;akarnokd</sub> | **1,109** | 457 | 155 | 447 | 41 |
-| 103 | [Attila Szakacs-Bertok](https://github.com/alltilla) <sub>&#64;alltilla</sub> | **1,105** | 790 | 164 | 144 | 2 |
-| 104 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **1,099** | 646 | 381 | 27 | 29 |
+| 103 | [Márk Magyar](https://github.com/xHeaven) <sub>&#64;xHeaven</sub> | **1,107** | 649 | 382 | 26 | 35 |
+| 104 | [Attila Szakacs-Bertok](https://github.com/alltilla) <sub>&#64;alltilla</sub> | **1,105** | 790 | 164 | 144 | 2 |
 | 105 | [Péter Nagy](https://github.com/nagylakas) <sub>&#64;nagylakas</sub> | **1,090** | 1,061 | 0 | 0 | 0 |
 | 106 | [Gergő Pintér](https://github.com/pintergreg) <sub>&#64;pintergreg</sub> | **1,088** | 1,029 | 0 | 0 | 56 |
 | 107 | [Ayush Porwal](https://github.com/ayush-porwal) <sub>&#64;ayush-porwal</sub> | **1,080** | 936 | 113 | 1 | 2 |
@@ -999,9 +999,9 @@
 | 163 | [Péter Szabados](https://github.com/petersohn) <sub>&#64;petersohn</sub> | **656** | 653 | 1 | 0 | 1 |
 | 164 | [Márton Braun](https://github.com/zsmb13) <sub>&#64;zsmb13</sub> | **648** | 399 | 203 | 17 | 16 |
 | 165 | [Zimmermann Gyula](https://github.com/GraionDilach) <sub>&#64;GraionDilach</sub> | **646** | 363 | 34 | 8 | 224 |
-| 166 | [György Kiss](https://github.com/kissgyorgy) <sub>&#64;kissgyorgy</sub> | **643** | 621 | 2 | 6 | 8 |
-| 167 | [Varga György Márk](https://github.com/Gyurmatag) <sub>&#64;Gyurmatag</sub> | **643** | 598 | 11 | 1 | 0 |
-| 168 | [Richard Kovacs](https://github.com/mhmxs) <sub>&#64;mhmxs</sub> | **641** | 606 | 6 | 3 | 17 |
+| 166 | [Varga György Márk](https://github.com/Gyurmatag) <sub>&#64;Gyurmatag</sub> | **643** | 598 | 11 | 1 | 0 |
+| 167 | [Richard Kovacs](https://github.com/mhmxs) <sub>&#64;mhmxs</sub> | **641** | 606 | 6 | 3 | 17 |
+| 168 | [György Kiss](https://github.com/kissgyorgy) <sub>&#64;kissgyorgy</sub> | **634** | 612 | 2 | 7 | 8 |
 | 169 | [Peter Pinter](https://github.com/morcibacsi) <sub>&#64;morcibacsi</sub> | **634** | 592 | 29 | 0 | 1 |
 | 170 | [Pintér Tamás](https://github.com/pintertamas) <sub>&#64;pintertamas</sub> | **632** | 447 | 183 | 0 | 0 |
 | 171 | [László Áshin](https://github.com/ha5la) <sub>&#64;ha5la</sub> | **631** | 621 | 1 | 0 | 0 |
@@ -1176,8 +1176,8 @@
 | 332 | [Szabolcs Dombi](https://github.com/dombisza) <sub>&#64;dombisza</sub> | **285** | 97 | 82 | 27 | 77 |
 | 333 | [Deé Gábor](https://github.com/dtechsrv) <sub>&#64;dtechsrv</sub> | **284** | 251 | 28 | 0 | 3 |
 | 334 | [Bence Kiglics](https://github.com/kbence) <sub>&#64;kbence</sub> | **284** | 187 | 13 | 4 | 74 |
-| 335 | [Ciocan Paul Andrei](https://github.com/arsekil) <sub>&#64;arsekil</sub> | **283** | 229 | 29 | 0 | 10 |
-| 336 | [Muneeb Naveed](https://github.com/muneeebnaveeed) <sub>&#64;muneeebnaveeed</sub> | **283** | 162 | 101 | 0 | 11 |
+| 335 | [Muneeb Naveed](https://github.com/muneeebnaveeed) <sub>&#64;muneeebnaveeed</sub> | **283** | 162 | 101 | 0 | 11 |
+| 336 | [Ciocan Paul Andrei](https://github.com/arsekil) <sub>&#64;arsekil</sub> | **281** | 227 | 29 | 0 | 10 |
 | 337 | [Kristóf Csorba](https://github.com/csorbakristof) <sub>&#64;csorbakristof</sub> | **281** | 217 | 13 | 43 | 0 |
 | 338 | [Zoltan Fabian](https://github.com/dzooli) <sub>&#64;dzooli</sub> | **280** | 254 | 18 | 2 | 4 |
 | 339 | [João Sequeira](https://github.com/iquasere) <sub>&#64;iquasere</sub> | **279** | 240 | 20 | 16 | 0 |

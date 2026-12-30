@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/itachixa"><img src="https://avatars.githubusercontent.com/u/177422079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itachixa"><b>SALIFOU Aléhéri Christian</b></a><br><sub>&#64;itachixa</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">31</td>
 <td><sub>Togo</sub></td>
 </tr>

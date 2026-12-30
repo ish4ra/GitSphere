@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,624</b></td>
+<td align="right"><b>8,632</b></td>
 <td align="right">9</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh</sub></td>
-<td align="right"><b>2,811</b></td>
+<td align="right"><b>2,815</b></td>
 <td align="right">73</td>
 <td><sub>Aktobe, Kazakhstan</sub></td>
 </tr>
@@ -640,45 +640,45 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adiletpn"><b>Adilet Zholdasbek</b></a><br><sub>&#64;adiletpn</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">30</td>
+<td><sub>Taraz, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/anfragment"><img src="https://avatars.githubusercontent.com/u/63124320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfragment"><b>Ansar Smagul</b></a><br><sub>&#64;anfragment</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">17</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/justadlet"><img src="https://avatars.githubusercontent.com/u/54316639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justadlet"><b>Adlet Zeineken</b></a><br><sub>&#64;justadlet</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">14</td>
 <td><sub>Nur-Sultan, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/bivlked"><img src="https://avatars.githubusercontent.com/u/50226185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bivlked"><b>Ivan Bondarev</b></a><br><sub>&#64;bivlked</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">23</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/iyandiyev"><img src="https://avatars.githubusercontent.com/u/64599248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iyandiyev"><b>Ibragim Yandiyev</b></a><br><sub>&#64;iyandiyev</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">175</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/codev0"><img src="https://avatars.githubusercontent.com/u/910573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codev0"><b>Airat Zhanshuakov</b></a><br><sub>&#64;codev0</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">50</td>
 <td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/adiletpn"><img src="https://avatars.githubusercontent.com/u/249669826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adiletpn"><b>Adilet Zholdasbek</b></a><br><sub>&#64;adiletpn</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">30</td>
-<td><sub>Taraz, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1669,7 +1669,7 @@
 | Almaty | 292 | ████████ | #4 <a href="https://github.com/henrypp">&#64;henrypp</a> |
 | Astana | 177 | ████▉ | #5 <a href="https://github.com/mikonyaa">&#64;mikonyaa</a> |
 | Kazahstan | 10 | ▎ | #150 <a href="https://github.com/Vova-Venom">&#64;Vova-Venom</a> |
-| Nur-Sultan | 8 | ▎ | #90 <a href="https://github.com/justadlet">&#64;justadlet</a> |
+| Nur-Sultan | 8 | ▎ | #91 <a href="https://github.com/justadlet">&#64;justadlet</a> |
 | Karaganda | 8 | ▎ | #99 <a href="https://github.com/khssnv">&#64;khssnv</a> |
 | Kostanay | 6 | ▏ | #44 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
 | Kazakstan | 5 | ▏ | #70 <a href="https://github.com/Kirill8805">&#64;Kirill8805</a> |

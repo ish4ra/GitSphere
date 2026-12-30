@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/BambaDiante"><img src="https://avatars.githubusercontent.com/u/205548943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BambaDiante"><b>BambaDiante</b></a><br><sub>&#64;BambaDiante</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">15</td>
-<td><sub>Senegal Dakar</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/NDOY3M4N"><img src="https://avatars.githubusercontent.com/u/46305144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NDOY3M4N"><b>Abdoulaye NDOYE</b></a><br><sub>&#64;NDOY3M4N</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">75</td>
 <td><sub>Dakar, Sénégal</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/zlorgoncho1"><img src="https://avatars.githubusercontent.com/u/57920555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlorgoncho1"><b>zlorg</b></a><br><sub>&#64;zlorgoncho1</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">43</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Nixa001"><img src="https://avatars.githubusercontent.com/u/85998620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nixa001"><b>Nicolas Faye</b></a><br><sub>&#64;Nixa001</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">41</td>
 <td><sub>Dakar, Sénégal</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/BambaDiante"><img src="https://avatars.githubusercontent.com/u/205548943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BambaDiante"><b>BambaDiante</b></a><br><sub>&#64;BambaDiante</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">15</td>
+<td><sub>Senegal Dakar</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1149,7 +1149,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 501 | [Gastech99](https://github.com/Gastech99) <sub>&#64;Gastech99</sub> | **7** | 98 | <sub>Dakar</sub> |
-| 502 | [Gaoussou Abdou Khadre NDIAYE](https://github.com/abdoukhadre-searching) <sub>&#64;abdoukhadre-searching</sub> | **7** | 69 | <sub>Senegal, Dakar</sub> |
+| 502 | [Gaoussou Abdou Khadre NDIAYE](https://github.com/abdoukhadre-searching) <sub>&#64;abdoukhadre-searching</sub> | **7** | 70 | <sub>Senegal, Dakar</sub> |
 | 503 | [Cheikh Ahmed Tijani Traoré](https://github.com/traorecheikh) <sub>&#64;traorecheikh</sub> | **7** | 69 | <sub>Dakar, Senegal</sub> |
 | 504 | [sowcheikh](https://github.com/sowcheikh) <sub>&#64;sowcheikh</sub> | **7** | 63 | <sub>Dakar, senegal</sub> |
 | 505 | [Mouhamadou Fall Bah](https://github.com/mouhamadoufallBah) <sub>&#64;mouhamadoufallBah</sub> | **7** | 62 | <sub>dakar,senegal</sub> |
@@ -1675,7 +1675,7 @@
 | Dakar - Sénégal | 7 | ▏ | #20 <a href="https://github.com/ngorseck">&#64;ngorseck</a> |
 | Dakar-Senegal | 7 | ▏ | #334 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
 | Dakar-Sénégal | 5 | ▏ | #202 <a href="https://github.com/NgallaJuke">&#64;NgallaJuke</a> |
-| Senegal Dakar | 4 | ▏ | #96 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |
+| Senegal Dakar | 4 | ▏ | #99 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |
 | Mbour | 4 | ▏ | #160 <a href="https://github.com/ndams55">&#64;ndams55</a> |
 | Sénégal - Dakar | 4 | ▏ | #240 <a href="https://github.com/lamine-f">&#64;lamine-f</a> |
 | Pikine | 3 | ▏ | #154 <a href="https://github.com/dev0ps221">&#64;dev0ps221</a> |

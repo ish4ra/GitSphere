@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/GrayMamoru"><img src="https://avatars.githubusercontent.com/u/161590789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrayMamoru"><b>GrayMamoru</b></a><br><sub>&#64;GrayMamoru</sub></td>
-<td align="right"><b>5,187</b></td>
+<td align="right"><b>5,186</b></td>
 <td align="right">5</td>
 <td><sub>Riga</sub></td>
 </tr>

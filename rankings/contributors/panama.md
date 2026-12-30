@@ -1016,13 +1016,13 @@
 | 180 | [Justin Jones](https://github.com/JustinJones416) <sub>&#64;JustinJones416</sub> | **102** | 99 | 0 | 0 | 0 |
 | 181 | [Jeremy Nobel](https://github.com/NobelC) <sub>&#64;NobelC</sub> | **102** | 87 | 3 | 0 | 10 |
 | 182 | [Eynar Morales](https://github.com/Eynarr) <sub>&#64;Eynarr</sub> | **101** | 97 | 0 | 0 | 0 |
-| 183 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **100** | 89 | 2 | 0 | 0 |
-| 184 | [Cristhian A Luna](https://github.com/devCluna) <sub>&#64;devCluna</sub> | **100** | 59 | 38 | 0 | 1 |
-| 185 | [Josian Ascanio](https://github.com/JosianCDS) <sub>&#64;JosianCDS</sub> | **98** | 84 | 12 | 0 | 0 |
-| 186 | [Angelo Navarro](https://github.com/angelonavarrogit) <sub>&#64;angelonavarrogit</sub> | **97** | 90 | 1 | 0 | 0 |
-| 187 | [Gabriel](https://github.com/gabriel-del13) <sub>&#64;gabriel-del13</sub> | **97** | 86 | 7 | 0 | 0 |
-| 188 | [ProtoXit](https://github.com/PROTOXIT) <sub>&#64;PROTOXIT</sub> | **97** | 82 | 0 | 0 | 0 |
-| 189 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **97** | 54 | 28 | 0 | 0 |
+| 183 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **101** | 55 | 30 | 0 | 0 |
+| 184 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **100** | 89 | 2 | 0 | 0 |
+| 185 | [Cristhian A Luna](https://github.com/devCluna) <sub>&#64;devCluna</sub> | **100** | 59 | 38 | 0 | 1 |
+| 186 | [Josian Ascanio](https://github.com/JosianCDS) <sub>&#64;JosianCDS</sub> | **98** | 84 | 12 | 0 | 0 |
+| 187 | [Angelo Navarro](https://github.com/angelonavarrogit) <sub>&#64;angelonavarrogit</sub> | **97** | 90 | 1 | 0 | 0 |
+| 188 | [Gabriel](https://github.com/gabriel-del13) <sub>&#64;gabriel-del13</sub> | **97** | 86 | 7 | 0 | 0 |
+| 189 | [ProtoXit](https://github.com/PROTOXIT) <sub>&#64;PROTOXIT</sub> | **97** | 82 | 0 | 0 | 0 |
 | 190 | [Alfredo Antonio Lobo](https://github.com/alfredolobooficial) <sub>&#64;alfredolobooficial</sub> | **96** | 92 | 0 | 0 | 0 |
 | 191 | [Marconey Montero](https://github.com/mrck245) <sub>&#64;mrck245</sub> | **96** | 92 | 0 | 0 | 1 |
 | 192 | [Jair Poveda](https://github.com/cooltimedia) <sub>&#64;cooltimedia</sub> | **95** | 93 | 1 | 0 | 0 |

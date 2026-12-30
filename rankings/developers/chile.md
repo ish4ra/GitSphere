@@ -807,12 +807,12 @@
 | 173 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **103** | 60 | <sub>Chile</sub> |
 | 174 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **102** | 182 | <sub>Santiago de chile</sub> |
 | 175 | [Raúl](https://github.com/raulghm) <sub>&#64;raulghm</sub> | **102** | 79 | <sub>Valdivia, Chile</sub> |
-| 176 | [Miguel Higuera](https://github.com/MiguelHigueraDev) <sub>&#64;MiguelHigueraDev</sub> | **101** | 71 | <sub>Los Ángeles, Biobío, Chile</sub> |
-| 177 | [Lesly Zerna](https://github.com/leslysandra) <sub>&#64;leslysandra</sub> | **101** | 54 | <sub>Chile</sub> |
-| 178 | [David A. Ponce Rivera](https://github.com/poncedavid) <sub>&#64;poncedavid</sub> | **101** | 51 | <sub>Santiago de Chile</sub> |
-| 179 | [Niba](https://github.com/niba291) <sub>&#64;niba291</sub> | **101** | 22 | <sub>Chile</sub> |
-| 180 | [Yerko Ortiz](https://github.com/yerkortiz) <sub>&#64;yerkortiz</sub> | **101** | 10 | <sub>Chile</sub> |
-| 181 | [Erasmo Hernández](https://github.com/erasmoh) <sub>&#64;erasmoh</sub> | **100** | 72 | <sub>Chile</sub> |
+| 176 | [Lesly Zerna](https://github.com/leslysandra) <sub>&#64;leslysandra</sub> | **101** | 54 | <sub>Chile</sub> |
+| 177 | [David A. Ponce Rivera](https://github.com/poncedavid) <sub>&#64;poncedavid</sub> | **101** | 51 | <sub>Santiago de Chile</sub> |
+| 178 | [Niba](https://github.com/niba291) <sub>&#64;niba291</sub> | **101** | 22 | <sub>Chile</sub> |
+| 179 | [Yerko Ortiz](https://github.com/yerkortiz) <sub>&#64;yerkortiz</sub> | **101** | 10 | <sub>Chile</sub> |
+| 180 | [Erasmo Hernández](https://github.com/erasmoh) <sub>&#64;erasmoh</sub> | **100** | 72 | <sub>Chile</sub> |
+| 181 | [Miguel Higuera](https://github.com/MiguelHigueraDev) <sub>&#64;MiguelHigueraDev</sub> | **100** | 72 | <sub>Los Ángeles, Biobío, Chile</sub> |
 | 182 | [Carlos](https://github.com/CxrlosKenobi) <sub>&#64;CxrlosKenobi</sub> | **100** | 30 | <sub>Chile</sub> |
 | 183 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **100** | 29 | <sub>Santiago, Chile</sub> |
 | 184 | [Matias Trujillo](https://github.com/UpperCod) <sub>&#64;UpperCod</sub> | **99** | 169 | <sub>chile</sub> |
@@ -1128,7 +1128,7 @@
 | 486 | [Rodrigo Andrés Maureira Contreras](https://github.com/ramaureirac) <sub>&#64;ramaureirac</sub> | **50** | 6 | <sub>Valparaíso, Chile</sub> |
 | 487 | [Fran Ibarra](https://github.com/gatochico) <sub>&#64;gatochico</sub> | **50** | 2 | <sub>Santiago, Chile</sub> |
 | 488 | [Nicolás](https://github.com/wainola) <sub>&#64;wainola</sub> | **49** | 171 | <sub>Santiago, Chile.</sub> |
-| 489 | [Luis Luna](https://github.com/RDLuisL) <sub>&#64;RDLuisL</sub> | **49** | 139 | <sub>Santiago Chile</sub> |
+| 489 | [Luis Luna](https://github.com/RDLuisL) <sub>&#64;RDLuisL</sub> | **49** | 140 | <sub>Santiago Chile</sub> |
 | 490 | [Rodo Herrera](https://github.com/rodoherrera) <sub>&#64;rodoherrera</sub> | **49** | 125 | <sub>Santiago de Chile</sub> |
 | 491 | [Germán Contreras](https://github.com/dargor980) <sub>&#64;dargor980</sub> | **49** | 60 | <sub>Santiago, Chile</sub> |
 | 492 | [Sebastian Vera](https://github.com/Verastian) <sub>&#64;Verastian</sub> | **49** | 53 | <sub>Santiago, Chile</sub> |

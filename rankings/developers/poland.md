@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josevalim"><b>José Valim</b></a><br><sub>&#64;josevalim</sub></td>
-<td align="right"><b>16,462</b></td>
+<td align="right"><b>16,463</b></td>
 <td align="right">37</td>
 <td><sub>Kraków, Poland</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/hasherezade"><img src="https://avatars.githubusercontent.com/u/3115348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasherezade"><b>hasherezade</b></a><br><sub>&#64;hasherezade</sub></td>
-<td align="right"><b>6,910</b></td>
+<td align="right"><b>6,909</b></td>
 <td align="right">111</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrexodia"><b>Duncan Ogilvie</b></a><br><sub>&#64;mrexodia</sub></td>
-<td align="right"><b>4,099</b></td>
-<td align="right">710</td>
+<td align="right"><b>4,098</b></td>
+<td align="right">711</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
@@ -116,15 +116,15 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/chipnertkj"><img src="https://avatars.githubusercontent.com/u/32001812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chipnertkj"><b>Piotr Wyszomirski</b></a><br><sub>&#64;chipnertkj</sub></td>
-<td align="right"><b>2,729</b></td>
+<td align="right"><b>2,728</b></td>
 <td align="right">9</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/satya164"><img src="https://avatars.githubusercontent.com/u/1174278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/satya164"><b>Satyajit Sahoo</b></a><br><sub>&#64;satya164</sub></td>
-<td align="right"><b>2,523</b></td>
-<td align="right">126</td>
+<td align="right"><b>2,524</b></td>
+<td align="right">129</td>
 <td><sub>Wrocław, Poland</sub></td>
 </tr>
 <tr>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/kgrzybek"><img src="https://avatars.githubusercontent.com/u/1327418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgrzybek"><b>Kamil Grzybek</b></a><br><sub>&#64;kgrzybek</sub></td>
-<td align="right"><b>1,817</b></td>
+<td align="right"><b>1,816</b></td>
 <td align="right">15</td>
 <td><sub>Warsaw</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/oskardudycz"><img src="https://avatars.githubusercontent.com/u/5562528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oskardudycz"><b>Oskar Dudycz</b></a><br><sub>&#64;oskardudycz</sub></td>
-<td align="right"><b>1,781</b></td>
+<td align="right"><b>1,780</b></td>
 <td align="right">101</td>
 <td><sub>Wrocław</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Konrad Kokosa](https://github.com/kkokosa) <sub>&#64;kkokosa</sub> | **624** | 56 | <sub>Poland</sub> |
 | 107 | [Piotr Maminski](https://github.com/RooTinfinite) <sub>&#64;RooTinfinite</sub> | **623** | 52 | <sub>Poland</sub> |
 | 108 | [Jacek](https://github.com/jeznacki) <sub>&#64;jeznacki</sub> | **621** | 7 | <sub>Lublin</sub> |
-| 109 | [BekBrace](https://github.com/BekBrace) <sub>&#64;BekBrace</sub> | **617** | 245 | <sub>Lodz, Poland</sub> |
+| 109 | [BekBrace](https://github.com/BekBrace) <sub>&#64;BekBrace</sub> | **618** | 245 | <sub>Lodz, Poland</sub> |
 | 110 | [Rahman Usta](https://github.com/rahmanusta) <sub>&#64;rahmanusta</sub> | **607** | 182 | <sub>Krakow, Poland</sub> |
 | 111 | [Daniel Krzyczkowski](https://github.com/Daniel-Krzyczkowski) <sub>&#64;Daniel-Krzyczkowski</sub> | **603** | 19 | <sub>Poland</sub> |
 | 112 | [Anton Karas](https://github.com/antonkarasbiz) <sub>&#64;antonkarasbiz</sub> | **592** | 27 | <sub>Lublin, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

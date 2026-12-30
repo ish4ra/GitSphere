@@ -476,21 +476,21 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/atwine"><img src="https://avatars.githubusercontent.com/u/4372772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atwine"><b>Mugume Twinamatsiko Atwine</b></a><br><sub>&#64;atwine · 36 followers</sub></td>
-<td align="right"><b>1,065</b></td>
-<td align="right">778</td>
-<td align="right">132</td>
-<td align="right">0</td>
-<td align="right">140</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/Aslanmatejka"><img src="https://avatars.githubusercontent.com/u/147666313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aslanmatejka"><b>Abdulkarim Aslan</b></a><br><sub>&#64;Aslanmatejka · 0 followers</sub></td>
 <td align="right"><b>1,059</b></td>
 <td align="right">1,047</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/atwine"><img src="https://avatars.githubusercontent.com/u/4372772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atwine"><b>Mugume Twinamatsiko Atwine</b></a><br><sub>&#64;atwine · 36 followers</sub></td>
+<td align="right"><b>1,048</b></td>
+<td align="right">759</td>
+<td align="right">134</td>
+<td align="right">0</td>
+<td align="right">140</td>
 </tr>
 <tr>
 <td align="right">53</td>

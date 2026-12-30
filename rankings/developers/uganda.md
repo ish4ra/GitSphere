@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Arison99"><img src="https://avatars.githubusercontent.com/u/154712868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arison99"><b>B. Arison</b></a><br><sub>&#64;Arison99</sub></td>
-<td align="right"><b>1,771</b></td>
+<td align="right"><b>1,769</b></td>
 <td align="right">72</td>
 <td><sub>Kampala</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/uthagency"><img src="https://avatars.githubusercontent.com/u/186066882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthagency"><b>UTHAGENCY</b></a><br><sub>&#64;uthagency</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">33</td>
 <td><sub>uthuman &amp; co masajja Division, Kampala</sub></td>
 </tr>

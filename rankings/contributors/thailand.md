@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;740k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;741k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TH.json">JSON</a>
 
 </div>
 
@@ -234,9 +234,9 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/chakrit"><img src="https://avatars.githubusercontent.com/u/45545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chakrit"><b>Chakrit Wichian</b></a><br><sub>&#64;chakrit · 178 followers</sub></td>
-<td align="right"><b>5,290</b></td>
-<td align="right">5,250</td>
-<td align="right">15</td>
+<td align="right"><b>5,351</b></td>
+<td align="right">5,312</td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">7</td>
 </tr>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/ozoneRatchapon"><img src="https://avatars.githubusercontent.com/u/61614162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozoneRatchapon"><b>Ratchapon Pockathum</b></a><br><sub>&#64;ozoneRatchapon · 35 followers</sub></td>
+<td><a href="https://github.com/ozoneRatchapon"><img src="https://avatars.githubusercontent.com/u/61614162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozoneRatchapon"><b>Ratchapon Pockathum</b></a><br><sub>&#64;ozoneRatchapon · 34 followers</sub></td>
 <td align="right"><b>4,751</b></td>
 <td align="right">4,119</td>
 <td align="right">587</td>
@@ -305,7 +305,7 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media · 3,400 followers</sub></td>
+<td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media · 3,396 followers</sub></td>
 <td align="right"><b>3,871</b></td>
 <td align="right">2,330</td>
 <td align="right">1,147</td>
@@ -1743,7 +1743,7 @@
 | 883 | [Pol Thongtaem](https://github.com/pthongtaem) <sub>&#64;pthongtaem</sub> | **40** | 26 | 13 | 0 | 0 |
 | 884 | [Worawit-Noom](https://github.com/BinaryBearzz) <sub>&#64;BinaryBearzz</sub> | **40** | 17 | 11 | 0 | 0 |
 | 885 | [Watthanasak Jeamwatthanachai](https://github.com/atlonxp) <sub>&#64;atlonxp</sub> | **40** | 8 | 12 | 0 | 6 |
-| 886 | [Warun C. ⚡](https://github.com/ubinix-warun) <sub>&#64;ubinix-warun</sub> | **40** | 3 | 1 | 0 | 1 |
+| 886 | [Warun C. ⚡](https://github.com/ubinix-warun) <sub>&#64;ubinix-warun</sub> | **40** | 3 | 2 | 0 | 1 |
 | 887 | [Patcharapong Ponzue](https://github.com/bigponzue) <sub>&#64;bigponzue</sub> | **40** | 2 | 38 | 0 | 0 |
 | 888 | [Jipyeongseon Geunyang Samgagbeob](https://github.com/prin-r) <sub>&#64;prin-r</sub> | **39** | 33 | 0 | 0 | 0 |
 | 889 | [Chayapol Moemeng](https://github.com/mchayapol) <sub>&#64;mchayapol</sub> | **39** | 32 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,383 of 2,475 discovered developers (1,092 awaiting measurement).
+- **Measured:** 1,383 of 2,488 discovered developers (1,105 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

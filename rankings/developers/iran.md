@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Ali-hey-0"><img src="https://avatars.githubusercontent.com/u/157505360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-hey-0"><b>Ali Heydari</b></a><br><sub>&#64;Ali-hey-0</sub></td>
-<td align="right"><b>13,966</b></td>
+<td align="right"><b>13,967</b></td>
 <td align="right">92</td>
 <td><sub>iran,zanjan</sub></td>
 </tr>
@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/MahdiKordian"><img src="https://avatars.githubusercontent.com/u/314552004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahdiKordian"><b>Mahdi Kordian</b></a><br><sub>&#64;MahdiKordian</sub></td>
-<td align="right"><b>5,571</b></td>
+<td align="right"><b>5,575</b></td>
 <td align="right">6</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/AhmadJeddi"><img src="https://avatars.githubusercontent.com/u/76421360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadJeddi"><b>Ahmad JeddiZahed</b></a><br><sub>&#64;AhmadJeddi</sub></td>
-<td align="right"><b>3,721</b></td>
+<td align="right"><b>3,726</b></td>
 <td align="right">17</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/alikhazaeii"><img src="https://avatars.githubusercontent.com/u/165763641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alikhazaeii"><b>Ali</b></a><br><sub>&#64;alikhazaeii</sub></td>
-<td align="right"><b>2,863</b></td>
+<td align="right"><b>2,862</b></td>
 <td align="right">47</td>
 <td><sub>iran , Tehran</sub></td>
 </tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Kourva"><img src="https://avatars.githubusercontent.com/u/118578799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kourva"><b>Kourva</b></a><br><sub>&#64;Kourva</sub></td>
-<td align="right"><b>2,438</b></td>
-<td align="right">73</td>
+<td align="right"><b>2,442</b></td>
+<td align="right">74</td>
 <td><sub>Iran - Ardabil</sub></td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Mohsen-malekifard"><img src="https://avatars.githubusercontent.com/u/163771330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohsen-malekifard"><b>Mohsen malekifard</b></a><br><sub>&#64;Mohsen-malekifard</sub></td>
-<td align="right"><b>2,024</b></td>
+<td align="right"><b>2,023</b></td>
 <td align="right">98</td>
 <td><sub>Iran</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/AmirhoseinHesami"><img src="https://avatars.githubusercontent.com/u/86534843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirhoseinHesami"><b>Amirhosein Hesami</b></a><br><sub>&#64;AmirhoseinHesami</sub></td>
-<td align="right"><b>1,810</b></td>
+<td align="right"><b>1,811</b></td>
 <td align="right">23</td>
 <td><sub>Tehran, Iran</sub></td>
 </tr>
@@ -1647,8 +1647,8 @@
 | 989 | [Payam Fekri](https://github.com/PayamFekri) <sub>&#64;PayamFekri</sub> | **102** | 13 | <sub>Iran</sub> |
 | 990 | [Sajad NezamAbadi](https://github.com/sajadnezamabadi) <sub>&#64;sajadnezamabadi</sub> | **102** | 13 | <sub>iran</sub> |
 | 991 | [X NOT FOUND X](https://github.com/hamalord4444) <sub>&#64;hamalord4444</sub> | **101** | 83 | <sub>Kurdistan</sub> |
-| 992 | [Aboozar Ghaffari](https://github.com/samuraee) <sub>&#64;samuraee</sub> | **101** | 59 | <sub>Iran</sub> |
-| 993 | [Mostafa Rahmati](https://github.com/MR-Mostafa) <sub>&#64;MR-Mostafa</sub> | **101** | 58 | <sub>Mashhad, Iran</sub> |
+| 992 | [Mostafa Rahmati](https://github.com/MR-Mostafa) <sub>&#64;MR-Mostafa</sub> | **101** | 59 | <sub>Mashhad, Iran</sub> |
+| 993 | [Aboozar Ghaffari](https://github.com/samuraee) <sub>&#64;samuraee</sub> | **101** | 59 | <sub>Iran</sub> |
 | 994 | [Parsa Enami](https://github.com/parsaenami) <sub>&#64;parsaenami</sub> | **101** | 49 | <sub>Tehran, Iran</sub> |
 | 995 | [Farhad Beigirad](https://github.com/beigirad) <sub>&#64;beigirad</sub> | **101** | 45 | <sub>Tehran, Iran</sub> |
 | 996 | [ArgonStark](https://github.com/ArgonStark) <sub>&#64;ArgonStark</sub> | **101** | 37 | <sub>Iran</sub> |

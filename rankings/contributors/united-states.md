@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steipete"><b>Peter Steinberger</b></a><br><sub>&#64;steipete · 54,009 followers</sub></td>
+<td><a href="https://github.com/steipete"><img src="https://avatars.githubusercontent.com/u/58493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steipete"><b>Peter Steinberger</b></a><br><sub>&#64;steipete · 54,010 followers</sub></td>
 <td align="right"><b>112,012</b></td>
 <td align="right">98,916</td>
 <td align="right">9,190</td>
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Aneesh495"><img src="https://avatars.githubusercontent.com/u/179398431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aneesh495"><b>Aneesh Krishna</b></a><br><sub>&#64;Aneesh495 · 1,592 followers</sub></td>
+<td><a href="https://github.com/Aneesh495"><img src="https://avatars.githubusercontent.com/u/179398431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aneesh495"><b>Aneesh Krishna</b></a><br><sub>&#64;Aneesh495 · 1,604 followers</sub></td>
 <td align="right"><b>32,012</b></td>
 <td align="right">28,043</td>
 <td align="right">3,658</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/PaulKinlan"><img src="https://avatars.githubusercontent.com/u/45510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKinlan"><b>Paul Kinlan</b></a><br><sub>&#64;PaulKinlan · 2,114 followers</sub></td>
+<td><a href="https://github.com/PaulKinlan"><img src="https://avatars.githubusercontent.com/u/45510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKinlan"><b>Paul Kinlan</b></a><br><sub>&#64;PaulKinlan · 2,115 followers</sub></td>
 <td align="right"><b>30,594</b></td>
 <td align="right">28,954</td>
 <td align="right">1,388</td>
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/vjeux"><img src="https://avatars.githubusercontent.com/u/197597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjeux"><b>Christopher Chedeau</b></a><br><sub>&#64;vjeux · 4,380 followers</sub></td>
+<td><a href="https://github.com/vjeux"><img src="https://avatars.githubusercontent.com/u/197597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjeux"><b>Christopher Chedeau</b></a><br><sub>&#64;vjeux · 4,381 followers</sub></td>
 <td align="right"><b>23,909</b></td>
 <td align="right">21,292</td>
 <td align="right">2,447</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/richlander"><img src="https://avatars.githubusercontent.com/u/2608468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richlander"><b>Rich Lander</b></a><br><sub>&#64;richlander · 1,636 followers</sub></td>
+<td><a href="https://github.com/richlander"><img src="https://avatars.githubusercontent.com/u/2608468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richlander"><b>Rich Lander</b></a><br><sub>&#64;richlander · 1,635 followers</sub></td>
 <td align="right"><b>23,401</b></td>
 <td align="right">11,151</td>
 <td align="right">7,808</td>
@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/rtfeldman"><img src="https://avatars.githubusercontent.com/u/1094080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtfeldman"><b>Richard Feldman</b></a><br><sub>&#64;rtfeldman · 3,241 followers</sub></td>
+<td><a href="https://github.com/rtfeldman"><img src="https://avatars.githubusercontent.com/u/1094080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtfeldman"><b>Richard Feldman</b></a><br><sub>&#64;rtfeldman · 3,242 followers</sub></td>
 <td align="right"><b>21,684</b></td>
 <td align="right">18,600</td>
 <td align="right">2,564</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giswqs"><b>Qiusheng Wu</b></a><br><sub>&#64;giswqs · 8,575 followers</sub></td>
+<td><a href="https://github.com/giswqs"><img src="https://avatars.githubusercontent.com/u/5016453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giswqs"><b>Qiusheng Wu</b></a><br><sub>&#64;giswqs · 8,576 followers</sub></td>
 <td align="right"><b>21,279</b></td>
 <td align="right">12,076</td>
 <td align="right">6,491</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/pirate"><img src="https://avatars.githubusercontent.com/u/511499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pirate"><b>Nick Sweeting</b></a><br><sub>&#64;pirate · 2,275 followers</sub></td>
+<td><a href="https://github.com/pirate"><img src="https://avatars.githubusercontent.com/u/511499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pirate"><b>Nick Sweeting</b></a><br><sub>&#64;pirate · 2,276 followers</sub></td>
 <td align="right"><b>16,883</b></td>
 <td align="right">15,933</td>
 <td align="right">626</td>
@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/kitlangton"><img src="https://avatars.githubusercontent.com/u/7587245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitlangton"><b>Kit Langton</b></a><br><sub>&#64;kitlangton · 3,015 followers</sub></td>
+<td><a href="https://github.com/kitlangton"><img src="https://avatars.githubusercontent.com/u/7587245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitlangton"><b>Kit Langton</b></a><br><sub>&#64;kitlangton · 3,114 followers</sub></td>
 <td align="right"><b>15,579</b></td>
 <td align="right">10,249</td>
 <td align="right">4,704</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,261 followers</sub></td>
+<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,260 followers</sub></td>
 <td align="right"><b>12,922</b></td>
 <td align="right">7,893</td>
 <td align="right">4,808</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/TheLarkInn"><img src="https://avatars.githubusercontent.com/u/3408176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheLarkInn"><b>Sean Larkin</b></a><br><sub>&#64;TheLarkInn · 6,514 followers</sub></td>
+<td><a href="https://github.com/TheLarkInn"><img src="https://avatars.githubusercontent.com/u/3408176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheLarkInn"><b>Sean Larkin</b></a><br><sub>&#64;TheLarkInn · 6,516 followers</sub></td>
 <td align="right"><b>8,211</b></td>
 <td align="right">859</td>
 <td align="right">1,823</td>
@@ -845,7 +845,7 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,731 followers</sub></td>
+<td><a href="https://github.com/simonw"><img src="https://avatars.githubusercontent.com/u/9599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonw"><b>Simon Willison</b></a><br><sub>&#64;simonw · 18,735 followers</sub></td>
 <td align="right"><b>7,515</b></td>
 <td align="right">5,970</td>
 <td align="right">965</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/jamesmontemagno"><img src="https://avatars.githubusercontent.com/u/1676321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesmontemagno"><b>James Montemagno</b></a><br><sub>&#64;jamesmontemagno · 8,922 followers</sub></td>
+<td><a href="https://github.com/jamesmontemagno"><img src="https://avatars.githubusercontent.com/u/1676321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamesmontemagno"><b>James Montemagno</b></a><br><sub>&#64;jamesmontemagno · 8,921 followers</sub></td>
 <td align="right"><b>7,246</b></td>
 <td align="right">5,380</td>
 <td align="right">1,214</td>

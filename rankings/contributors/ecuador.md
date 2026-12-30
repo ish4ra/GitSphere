@@ -296,21 +296,21 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/JaviKo500"><img src="https://avatars.githubusercontent.com/u/74604754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaviKo500"><b>Javier Gutierrez</b></a><br><sub>&#64;JaviKo500 · 4 followers</sub></td>
+<td align="right"><b>1,538</b></td>
+<td align="right">1,472</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/AnthonyLozadaAlexander"><img src="https://avatars.githubusercontent.com/u/174895605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnthonyLozadaAlexander"><b>zDefcon21</b></a><br><sub>&#64;AnthonyLozadaAlexander · 5 followers</sub></td>
 <td align="right"><b>1,537</b></td>
 <td align="right">1,453</td>
 <td align="right">42</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/JaviKo500"><img src="https://avatars.githubusercontent.com/u/74604754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaviKo500"><b>Javier Gutierrez</b></a><br><sub>&#64;JaviKo500 · 4 followers</sub></td>
-<td align="right"><b>1,408</b></td>
-<td align="right">1,349</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">33</td>

@@ -854,21 +854,21 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/JosueBrenes"><img src="https://avatars.githubusercontent.com/u/123853174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosueBrenes"><b>Josué Brenes</b></a><br><sub>&#64;JosueBrenes · 35 followers</sub></td>
-<td align="right"><b>818</b></td>
-<td align="right">680</td>
-<td align="right">105</td>
-<td align="right">1</td>
-<td align="right">23</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/AmmoniumX"><img src="https://avatars.githubusercontent.com/u/75765000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmoniumX"><b>Diego Garcia</b></a><br><sub>&#64;AmmoniumX · 11 followers</sub></td>
 <td align="right"><b>812</b></td>
 <td align="right">750</td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">9</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/JosueBrenes"><img src="https://avatars.githubusercontent.com/u/123853174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JosueBrenes"><b>Josué Brenes</b></a><br><sub>&#64;JosueBrenes · 35 followers</sub></td>
+<td align="right"><b>810</b></td>
+<td align="right">672</td>
+<td align="right">105</td>
+<td align="right">1</td>
+<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">95</td>

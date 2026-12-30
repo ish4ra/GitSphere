@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz</sub></td>
-<td align="right"><b>8,972</b></td>
+<td align="right"><b>8,971</b></td>
 <td align="right">20</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
@@ -1321,26 +1321,26 @@
 | 671 | [Altin Berisha](https://github.com/altiinberiisha) <sub>&#64;altiinberiisha</sub> | **2** | 3 | <sub>Kosovo</sub> |
 | 672 | [Anila Ibrahimi](https://github.com/anilaib27-png) <sub>&#64;anilaib27-png</sub> | **2** | 3 | <sub>Vushtrri</sub> |
 | 673 | [Armend Gashi](https://github.com/armendgashi) <sub>&#64;armendgashi</sub> | **2** | 3 | <sub>Kosovo</sub> |
-| 674 | [Besnik](https://github.com/besnikhaziri2008) <sub>&#64;besnikhaziri2008</sub> | **2** | 3 | <sub>Kosovo</sub> |
-| 675 | [Egzon](https://github.com/egzonkrasniqi) <sub>&#64;egzonkrasniqi</sub> | **2** | 3 | <sub>Ferizaj</sub> |
-| 676 | [eno](https://github.com/enisjetishi0) <sub>&#64;enisjetishi0</sub> | **2** | 3 | <sub>Prishtina, Kosovo</sub> |
-| 677 | [Florim Bulica](https://github.com/FlorimB) <sub>&#64;FlorimB</sub> | **2** | 3 | <sub>Ferizaj, Kosovo.</sub> |
-| 678 | [Hasan Cana](https://github.com/hasancana) <sub>&#64;hasancana</sub> | **2** | 3 | <sub>Prishtina, Kosovo</sub> |
-| 679 | [Mal Klinaku](https://github.com/lamziii) <sub>&#64;lamziii</sub> | **2** | 3 | <sub>Vushtrri</sub> |
-| 680 | [Lendina Pozhegu](https://github.com/lendinapozhegu) <sub>&#64;lendinapozhegu</sub> | **2** | 3 | <sub>Kosova</sub> |
-| 681 | [Limon](https://github.com/limonmorina) <sub>&#64;limonmorina</sub> | **2** | 3 | <sub>Kosovo</sub> |
-| 682 | [Lum Meta](https://github.com/lummeta) <sub>&#64;lummeta</sub> | **2** | 3 | <sub>Prishtina, Kosovo</sub> |
-| 683 | [Rigg](https://github.com/rigonshporta) <sub>&#64;rigonshporta</sub> | **2** | 3 | <sub>Republic of Kosovo</sub> |
-| 684 | [ubejd](https://github.com/ubejdaliu06) <sub>&#64;ubejdaliu06</sub> | **2** | 3 | <sub>Gjilan</sub> |
-| 685 | [file oop and dictionary](https://github.com/Urimcocaj) <sub>&#64;Urimcocaj</sub> | **2** | 3 | <sub>Kosovo</sub> |
-| 686 | [Vegim Hasani](https://github.com/vegimhasani) <sub>&#64;vegimhasani</sub> | **2** | 3 | <sub>Pristina, Kosovo</sub> |
-| 687 | [Denis Januzi](https://github.com/Xprim3) <sub>&#64;Xprim3</sub> | **2** | 3 | <sub>Ferizaj</sub> |
-| 688 | [Besart Sadiku](https://github.com/21besart) <sub>&#64;21besart</sub> | **2** | 2 | <sub>Kosovo</sub> |
-| 689 | [Adelina Llapashtica](https://github.com/adelinall) <sub>&#64;adelinall</sub> | **2** | 2 | <sub>Kosovo,Pristina</sub> |
-| 690 | [Agon Ahmetaj](https://github.com/AgonAh) <sub>&#64;AgonAh</sub> | **2** | 2 | <sub>Kosovo, Prishtina</sub> |
-| 691 | [albinsadiku](https://github.com/albinsadiku) <sub>&#64;albinsadiku</sub> | **2** | 2 | <sub>Kosovo</sub> |
-| 692 | [Altin Salihu](https://github.com/AltinxSalihu) <sub>&#64;AltinxSalihu</sub> | **2** | 2 | <sub>Prishtina, Kosova</sub> |
-| 693 | [Can Çolak](https://github.com/BelongUnity) <sub>&#64;BelongUnity</sub> | **2** | 2 | <sub>Prishtina, Kosovo</sub> |
+| 674 | [Can Çolak](https://github.com/BelongUnity) <sub>&#64;BelongUnity</sub> | **2** | 3 | <sub>Prishtina, Kosovo</sub> |
+| 675 | [Besnik](https://github.com/besnikhaziri2008) <sub>&#64;besnikhaziri2008</sub> | **2** | 3 | <sub>Kosovo</sub> |
+| 676 | [Egzon](https://github.com/egzonkrasniqi) <sub>&#64;egzonkrasniqi</sub> | **2** | 3 | <sub>Ferizaj</sub> |
+| 677 | [eno](https://github.com/enisjetishi0) <sub>&#64;enisjetishi0</sub> | **2** | 3 | <sub>Prishtina, Kosovo</sub> |
+| 678 | [Florim Bulica](https://github.com/FlorimB) <sub>&#64;FlorimB</sub> | **2** | 3 | <sub>Ferizaj, Kosovo.</sub> |
+| 679 | [Hasan Cana](https://github.com/hasancana) <sub>&#64;hasancana</sub> | **2** | 3 | <sub>Prishtina, Kosovo</sub> |
+| 680 | [Mal Klinaku](https://github.com/lamziii) <sub>&#64;lamziii</sub> | **2** | 3 | <sub>Vushtrri</sub> |
+| 681 | [Lendina Pozhegu](https://github.com/lendinapozhegu) <sub>&#64;lendinapozhegu</sub> | **2** | 3 | <sub>Kosova</sub> |
+| 682 | [Limon](https://github.com/limonmorina) <sub>&#64;limonmorina</sub> | **2** | 3 | <sub>Kosovo</sub> |
+| 683 | [Lum Meta](https://github.com/lummeta) <sub>&#64;lummeta</sub> | **2** | 3 | <sub>Prishtina, Kosovo</sub> |
+| 684 | [Rigg](https://github.com/rigonshporta) <sub>&#64;rigonshporta</sub> | **2** | 3 | <sub>Republic of Kosovo</sub> |
+| 685 | [ubejd](https://github.com/ubejdaliu06) <sub>&#64;ubejdaliu06</sub> | **2** | 3 | <sub>Gjilan</sub> |
+| 686 | [file oop and dictionary](https://github.com/Urimcocaj) <sub>&#64;Urimcocaj</sub> | **2** | 3 | <sub>Kosovo</sub> |
+| 687 | [Vegim Hasani](https://github.com/vegimhasani) <sub>&#64;vegimhasani</sub> | **2** | 3 | <sub>Pristina, Kosovo</sub> |
+| 688 | [Denis Januzi](https://github.com/Xprim3) <sub>&#64;Xprim3</sub> | **2** | 3 | <sub>Ferizaj</sub> |
+| 689 | [Besart Sadiku](https://github.com/21besart) <sub>&#64;21besart</sub> | **2** | 2 | <sub>Kosovo</sub> |
+| 690 | [Adelina Llapashtica](https://github.com/adelinall) <sub>&#64;adelinall</sub> | **2** | 2 | <sub>Kosovo,Pristina</sub> |
+| 691 | [Agon Ahmetaj](https://github.com/AgonAh) <sub>&#64;AgonAh</sub> | **2** | 2 | <sub>Kosovo, Prishtina</sub> |
+| 692 | [albinsadiku](https://github.com/albinsadiku) <sub>&#64;albinsadiku</sub> | **2** | 2 | <sub>Kosovo</sub> |
+| 693 | [Altin Salihu](https://github.com/AltinxSalihu) <sub>&#64;AltinxSalihu</sub> | **2** | 2 | <sub>Prishtina, Kosova</sub> |
 | 694 | [Bleron Zherka](https://github.com/bleronzherka) <sub>&#64;bleronzherka</sub> | **2** | 2 | <sub>Kosova</sub> |
 | 695 | [Bujar Spahiu](https://github.com/bujarspahiu) <sub>&#64;bujarspahiu</sub> | **2** | 2 | <sub>Prizren,Kosovo</sub> |
 | 696 | [Dreni Tejeci](https://github.com/drenitejeci) <sub>&#64;drenitejeci</sub> | **2** | 2 | <sub>Kosovo</sub> |

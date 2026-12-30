@@ -948,9 +948,9 @@
 | 112 | [Maxwell Agyakwa Otsiwa](https://github.com/Maxorleans55) <sub>&#64;Maxorleans55</sub> | **716** | 603 | 28 | 0 | 17 |
 | 113 | [Gideon Dakore](https://github.com/gideondakore) <sub>&#64;gideondakore</sub> | **715** | 681 | 7 | 0 | 1 |
 | 114 | [Anthony Afriyie](https://github.com/Afriyie-Anthony) <sub>&#64;Afriyie-Anthony</sub> | **713** | 647 | 52 | 1 | 0 |
-| 115 | [Habiba Adam Salisu](https://github.com/habibaadam) <sub>&#64;habibaadam</sub> | **709** | 624 | 67 | 3 | 5 |
-| 116 | [Prince Yennuyar Biile](https://github.com/biileprince) <sub>&#64;biileprince</sub> | **709** | 597 | 85 | 0 | 0 |
-| 117 | [Doe Agudey Daniel](https://github.com/Airlectric) <sub>&#64;Airlectric</sub> | **706** | 635 | 48 | 3 | 0 |
+| 115 | [Prince Yennuyar Biile](https://github.com/biileprince) <sub>&#64;biileprince</sub> | **709** | 597 | 85 | 0 | 0 |
+| 116 | [Doe Agudey Daniel](https://github.com/Airlectric) <sub>&#64;Airlectric</sub> | **706** | 635 | 48 | 3 | 0 |
+| 117 | [Habiba Adam Salisu](https://github.com/habibaadam) <sub>&#64;habibaadam</sub> | **706** | 621 | 67 | 3 | 5 |
 | 118 | [Manasseh Kabutey](https://github.com/Qharny) <sub>&#64;Qharny</sub> | **703** | 584 | 73 | 1 | 5 |
 | 119 | [Samuel Nii Odoi Oddoye](https://github.com/SamuelNiiOdoiOddoye) <sub>&#64;SamuelNiiOdoiOddoye</sub> | **698** | 627 | 41 | 0 | 0 |
 | 120 | [Joshua Adjei](https://github.com/joenash156) <sub>&#64;joenash156</sub> | **698** | 616 | 40 | 8 | 0 |

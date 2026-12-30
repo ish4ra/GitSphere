@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/freekmurze"><img src="https://avatars.githubusercontent.com/u/483853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freekmurze"><b>Freek Van der Herten</b></a><br><sub>&#64;freekmurze</sub></td>
-<td align="right"><b>5,301</b></td>
+<td align="right"><b>5,303</b></td>
 <td align="right">169</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/brendt"><img src="https://avatars.githubusercontent.com/u/6905297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendt"><b>Brent Roose</b></a><br><sub>&#64;brendt</sub></td>
-<td align="right"><b>2,074</b></td>
+<td align="right"><b>2,075</b></td>
 <td align="right">199</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -1079,10 +1079,10 @@
 | 437 | [Kris Verlaenen](https://github.com/krisv) <sub>&#64;krisv</sub> | **102** | 70 | <sub>Belgium</sub> |
 | 438 | [Dominique Vilain](https://github.com/dominiquevilain) <sub>&#64;dominiquevilain</sub> | **102** | 45 | <sub>Seraing, BE</sub> |
 | 439 | [Maurits van Rees](https://github.com/mauritsvanrees) <sub>&#64;mauritsvanrees</sub> | **102** | 38 | <sub>Antwerp, Belgium</sub> |
-| 440 | [Sébastien Dubois](https://github.com/sedubois) <sub>&#64;sedubois</sub> | **102** | 6 | <sub>Brussels, Belgium</sub> |
-| 441 | [Kurt De Greeff](https://github.com/KurtDeGreeff) <sub>&#64;KurtDeGreeff</sub> | **101** | 779 | <sub>Belgium</sub> |
-| 442 | [Glenn Hermans](https://github.com/ghermans) <sub>&#64;ghermans</sub> | **101** | 181 | <sub>Belgium</sub> |
-| 443 | [Jerome Renaux](https://github.com/Jerenaux) <sub>&#64;Jerenaux</sub> | **101** | 14 | <sub>Belgium</sub> |
+| 440 | [Kurt De Greeff](https://github.com/KurtDeGreeff) <sub>&#64;KurtDeGreeff</sub> | **101** | 779 | <sub>Belgium</sub> |
+| 441 | [Glenn Hermans](https://github.com/ghermans) <sub>&#64;ghermans</sub> | **101** | 181 | <sub>Belgium</sub> |
+| 442 | [Jerome Renaux](https://github.com/Jerenaux) <sub>&#64;Jerenaux</sub> | **101** | 14 | <sub>Belgium</sub> |
+| 443 | [Sébastien Dubois](https://github.com/sedubois) <sub>&#64;sedubois</sub> | **101** | 6 | <sub>Brussels, Belgium</sub> |
 | 444 | [Helen](https://github.com/on-os) <sub>&#64;on-os</sub> | **101** | 4 | <sub>Brussels, Belgium</sub> |
 | 445 | [Hans Ott](https://github.com/hansott) <sub>&#64;hansott</sub> | **100** | 41 | <sub>Belgium</sub> |
 | 446 | [Alexandre Lamberty](https://github.com/alexandrelamberty) <sub>&#64;alexandrelamberty</sub> | **100** | 22 | <sub>Chastre, Belgium</sub> |

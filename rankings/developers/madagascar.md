@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunisuthn"><b>Onisoa Tahina</b></a><br><sub>&#64;yunisuthn</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">6</td>
+<td align="right">5</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

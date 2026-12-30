@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/OracleBrain"><img src="https://avatars.githubusercontent.com/u/121432807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OracleBrain"><b>Aashis Jha</b></a><br><sub>&#64;OracleBrain</sub></td>
-<td align="right"><b>15,941</b></td>
+<td align="right"><b>15,939</b></td>
 <td align="right">52</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/sunil9813"><img src="https://avatars.githubusercontent.com/u/67497228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunil9813"><b>Sunil BK</b></a><br><sub>&#64;sunil9813</sub></td>
-<td align="right"><b>2,288</b></td>
+<td align="right"><b>2,287</b></td>
 <td align="right">124</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -822,7 +822,7 @@
 | 188 | [Manoj Gautam](https://github.com/nix1947) <sub>&#64;nix1947</sub> | **101** | 199 | <sub>Kathmandu</sub> |
 | 189 | [Budh Ram Gurung (BRG)](https://github.com/brgnepal) <sub>&#64;brgnepal</sub> | **101** | 64 | <sub>Gorkha, Nepal</sub> |
 | 190 | [Mohit Saud](https://github.com/manutdmohit) <sub>&#64;manutdmohit</sub> | **100** | 137 | <sub>Nepal</sub> |
-| 191 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **100** | 94 | <sub>Bhaktapur, Nepal</sub> |
+| 191 | [Basab Jha](https://github.com/comethrusws) <sub>&#64;comethrusws</sub> | **100** | 95 | <sub>Bhaktapur, Nepal</sub> |
 | 192 | [Ganesh Tiwari](https://github.com/gtiwari333) <sub>&#64;gtiwari333</sub> | **100** | 82 | <sub>Nepal</sub> |
 | 193 | [(void &#42;)0x0](https://github.com/BijanRegmi) <sub>&#64;BijanRegmi</sub> | **100** | 48 | <sub>Nepal</sub> |
 | 194 | [Shooman Khatri](https://github.com/ShoomanKhatri) <sub>&#64;ShoomanKhatri</sub> | **97** | 142 | <sub>Kathmandu, Nepal</sub> |
@@ -993,12 +993,12 @@
 | 351 | [Pratap Sharma](https://github.com/Pratap22) <sub>&#64;Pratap22</sub> | **65** | 75 | <sub>Pokhara, Nepal</sub> |
 | 352 | [Udit Kumar Mahato](https://github.com/uditmahato) <sub>&#64;uditmahato</sub> | **65** | 66 | <sub>Kathmandu,Nepal</sub> |
 | 353 | [Avaaj Gyawali](https://github.com/awazgyawali) <sub>&#64;awazgyawali</sub> | **65** | 64 | <sub>Kathmandu, Nepal</sub> |
-| 354 | [Tul Bahadur Khatri](https://github.com/Tulkhatri) <sub>&#64;Tulkhatri</sub> | **65** | 29 | <sub>Kathmandu Nepal</sub> |
-| 355 | [Sushovan Shakya](https://github.com/shakyasimha) <sub>&#64;shakyasimha</sub> | **65** | 25 | <sub>Kathmandu, Nepal</sub> |
-| 356 | [Sumit Yadav](https://github.com/rockerritesh) <sub>&#64;rockerritesh</sub> | **64** | 75 | <sub>Nepal</sub> |
-| 357 | [Puskar](https://github.com/thepuskar) <sub>&#64;thepuskar</sub> | **64** | 75 | <sub>Nepal</sub> |
-| 358 | [Pushkar Gautam](https://github.com/pushkar1995) <sub>&#64;pushkar1995</sub> | **64** | 61 | <sub>Pokhara,Nepal</sub> |
-| 359 | [Bishal Gharti Chhetri](https://github.com/bislerium) <sub>&#64;bislerium</sub> | **64** | 55 | <sub>Nepal, Kathmandu</sub> |
+| 354 | [Bishal Gharti Chhetri](https://github.com/bislerium) <sub>&#64;bislerium</sub> | **65** | 55 | <sub>Nepal, Kathmandu</sub> |
+| 355 | [Tul Bahadur Khatri](https://github.com/Tulkhatri) <sub>&#64;Tulkhatri</sub> | **65** | 29 | <sub>Kathmandu Nepal</sub> |
+| 356 | [Sushovan Shakya](https://github.com/shakyasimha) <sub>&#64;shakyasimha</sub> | **65** | 25 | <sub>Kathmandu, Nepal</sub> |
+| 357 | [Sumit Yadav](https://github.com/rockerritesh) <sub>&#64;rockerritesh</sub> | **64** | 75 | <sub>Nepal</sub> |
+| 358 | [Puskar](https://github.com/thepuskar) <sub>&#64;thepuskar</sub> | **64** | 75 | <sub>Nepal</sub> |
+| 359 | [Pushkar Gautam](https://github.com/pushkar1995) <sub>&#64;pushkar1995</sub> | **64** | 61 | <sub>Pokhara,Nepal</sub> |
 | 360 | [TilakChad](https://github.com/TilakChad) <sub>&#64;TilakChad</sub> | **64** | 16 | <sub>Nepal</sub> |
 | 361 | [Divyaswor Makai](https://github.com/divyaswormakai) <sub>&#64;divyaswormakai</sub> | **63** | 89 | <sub>Banepa,Nepal</sub> |
 | 362 | [Bigyan Timislina](https://github.com/bigyanic) <sub>&#64;bigyanic</sub> | **63** | 46 | <sub>Pokhara, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

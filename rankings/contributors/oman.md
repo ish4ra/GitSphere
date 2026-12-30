@@ -1316,9 +1316,9 @@
 | 472 | [Amjad](https://github.com/Amjadx147) <sub>&#64;Amjadx147</sub> | **24** | 20 | 0 | 0 | 0 |
 | 473 | [HESHAM ALI](https://github.com/HRashedy) <sub>&#64;HRashedy</sub> | **24** | 19 | 0 | 0 | 0 |
 | 474 | [Amirreza](https://github.com/AmirrezaaN) <sub>&#64;AmirrezaaN</sub> | **24** | 18 | 0 | 0 | 0 |
-| 475 | [Yousif Mohamed](https://github.com/123usef) <sub>&#64;123usef</sub> | **24** | 16 | 0 | 0 | 1 |
-| 476 | [Babi Chadalavda](https://github.com/gwsmuscat-maker) <sub>&#64;gwsmuscat-maker</sub> | **23** | 21 | 0 | 0 | 0 |
-| 477 | [FdwZ](https://github.com/FdwZ47) <sub>&#64;FdwZ47</sub> | **23** | 19 | 3 | 0 | 0 |
+| 475 | [Babi Chadalavda](https://github.com/gwsmuscat-maker) <sub>&#64;gwsmuscat-maker</sub> | **23** | 21 | 0 | 0 | 0 |
+| 476 | [FdwZ](https://github.com/FdwZ47) <sub>&#64;FdwZ47</sub> | **23** | 19 | 3 | 0 | 0 |
+| 477 | [Yousif Mohamed](https://github.com/123usef) <sub>&#64;123usef</sub> | **23** | 16 | 0 | 0 | 1 |
 | 478 | [Mohamed abuassi](https://github.com/mohamedabuassi99) <sub>&#64;mohamedabuassi99</sub> | **23** | 13 | 1 | 0 | 1 |
 | 479 | [Fahad Almaani](https://github.com/Fahad-Almaani) <sub>&#64;Fahad-Almaani</sub> | **23** | 8 | 1 | 6 | 6 |
 | 480 | [Jeanan Al-Aufy](https://github.com/jeananalaufy) <sub>&#64;jeananalaufy</sub> | **22** | 21 | 0 | 0 | 0 |

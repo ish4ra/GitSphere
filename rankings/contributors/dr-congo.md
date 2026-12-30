@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;127k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CD.json">JSON</a>
 
 </div>
 
@@ -683,15 +683,6 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Tacite243"><img src="https://avatars.githubusercontent.com/u/110329648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tacite243"><b>Tacite WAKILONGO</b></a><br><sub>&#64;Tacite243 · 8 followers</sub></td>
-<td align="right"><b>394</b></td>
-<td align="right">253</td>
-<td align="right">54</td>
-<td align="right">15</td>
-<td align="right">62</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/JoeM1990"><img src="https://avatars.githubusercontent.com/u/70669743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoeM1990"><b>Jonathan Monkila</b></a><br><sub>&#64;JoeM1990 · 15 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">390</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/joeskatembo-byte"><img src="https://avatars.githubusercontent.com/u/228261799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joeskatembo-byte"><b>Joes</b></a><br><sub>&#64;joeskatembo-byte · 0 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">387</td>
@@ -709,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/joseokungu"><img src="https://avatars.githubusercontent.com/u/164786704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseokungu"><b>José Okitandende Okungu</b></a><br><sub>&#64;joseokungu · 5 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">315</td>
@@ -718,7 +709,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Nzanzu-Lwanzo"><img src="https://avatars.githubusercontent.com/u/160411106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nzanzu-Lwanzo"><b>Nzanzu Lwanzo</b></a><br><sub>&#64;Nzanzu-Lwanzo · 14 followers</sub></td>
 <td align="right"><b>392</b></td>
 <td align="right">380</td>
@@ -727,13 +718,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/premice18"><img src="https://avatars.githubusercontent.com/u/185109429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/premice18"><b>Premice kombozi</b></a><br><sub>&#64;premice18 · 1 followers</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">255</td>
 <td align="right">128</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/Tacite243"><img src="https://avatars.githubusercontent.com/u/110329648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tacite243"><b>Tacite WAKILONGO</b></a><br><sub>&#64;Tacite243 · 8 followers</sub></td>
+<td align="right"><b>382</b></td>
+<td align="right">242</td>
+<td align="right">53</td>
+<td align="right">15</td>
+<td align="right">62</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1888,13 +1888,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **49** | #24 |
 | 🥈 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **39** | #172 |
-| 🥉 | [José Okitandende Okungu](https://github.com/joseokungu) <sub>&#64;joseokungu</sub> | **36** | #77 |
+| 🥉 | [José Okitandende Okungu](https://github.com/joseokungu) <sub>&#64;joseokungu</sub> | **36** | #76 |
 | 4 | [Samuel BITINGINGWA](https://github.com/Samuel11s) <sub>&#64;Samuel11s</sub> | **25** | #59 |
 | 5 | [Tom Hikari](https://github.com/hktom) <sub>&#64;hktom</sub> | **20** | #399 |
 | 6 | [Ruphin Developer](https://github.com/geniruphin-junior) <sub>&#64;geniruphin-junior</sub> | **19** | #15 |
 | 7 | [Victoire Bake](https://github.com/vickbk) <sub>&#64;vickbk</sub> | **17** | #6 |
 | 8 | [Lupete Placide](https://github.com/lupete3) <sub>&#64;lupete3</sub> | **16** | #22 |
-| 9 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **15** | #74 |
+| 9 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **15** | #79 |
 | 10 | [jfkalilwa73](https://github.com/jfkalilwa73) <sub>&#64;jfkalilwa73</sub> | **15** | #143 |
 
 </details>
@@ -1912,7 +1912,7 @@
 | 6 | [Arnold Leonce](https://github.com/arnold722) <sub>&#64;arnold722</sub> | **76** | #38 |
 | 7 | [Edouard KIZA NDENGO](https://github.com/edouardkne) <sub>&#64;edouardkne</sub> | **76** | #87 |
 | 8 | [Theophile M.](https://github.com/THEOPHILEACHIZA) <sub>&#64;THEOPHILEACHIZA</sub> | **72** | #244 |
-| 9 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **62** | #74 |
+| 9 | [Tacite WAKILONGO](https://github.com/Tacite243) <sub>&#64;Tacite243</sub> | **62** | #79 |
 | 10 | [laurence1Mas](https://github.com/laurence1Mas) <sub>&#64;laurence1Mas</sub> | **62** | #80 |
 
 </details>

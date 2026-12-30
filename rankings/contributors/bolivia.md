@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frosmin"><b>Simon Abasto Martinis</b></a><br><sub>&#64;Frosmin · 2,490 followers</sub></td>
+<td><a href="https://github.com/Frosmin"><img src="https://avatars.githubusercontent.com/u/97764798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frosmin"><b>Simon Abasto Martinis</b></a><br><sub>&#64;Frosmin · 2,489 followers</sub></td>
 <td align="right"><b>608</b></td>
 <td align="right">554</td>
 <td align="right">20</td>
@@ -958,8 +958,8 @@
 | 122 | [Diego Rojas Justiniano](https://github.com/diegorojasj) <sub>&#64;diegorojasj</sub> | **451** | 431 | 2 | 0 | 0 |
 | 123 | [Eduardo Guerrero](https://github.com/EduardoShande) <sub>&#64;EduardoShande</sub> | **448** | 434 | 0 | 0 | 1 |
 | 124 | [Ignacio Jaldin](https://github.com/TheArrick) <sub>&#64;TheArrick</sub> | **448** | 264 | 81 | 96 | 1 |
-| 125 | [Juan Jonas Maidana Alvarado](https://github.com/Savitar465) <sub>&#64;Savitar465</sub> | **442** | 395 | 29 | 0 | 0 |
-| 126 | [Henrique Alvarez Corrales](https://github.com/ArtesanoWeb) <sub>&#64;ArtesanoWeb</sub> | **442** | 247 | 104 | 0 | 84 |
+| 125 | [Henrique Alvarez Corrales](https://github.com/ArtesanoWeb) <sub>&#64;ArtesanoWeb</sub> | **445** | 249 | 104 | 0 | 84 |
+| 126 | [Juan Jonas Maidana Alvarado](https://github.com/Savitar465) <sub>&#64;Savitar465</sub> | **442** | 395 | 29 | 0 | 0 |
 | 127 | [Rodrigo Fernandez Testa](https://github.com/Coding-Rod) <sub>&#64;Coding-Rod</sub> | **438** | 398 | 17 | 3 | 16 |
 | 128 | [Antonio Miguel Natusch Zarco](https://github.com/antonionatusch) <sub>&#64;antonionatusch</sub> | **437** | 420 | 1 | 1 | 4 |
 | 129 | [joseAlejandro](https://github.com/skillparty) <sub>&#64;skillparty</sub> | **435** | 425 | 2 | 0 | 0 |
@@ -1206,11 +1206,11 @@
 | 362 | [omarhuanca](https://github.com/omarhuanca) <sub>&#64;omarhuanca</sub> | **149** | 99 | 34 | 10 | 0 |
 | 363 | [Oscar Denes Aguilar Soliz](https://github.com/xcharag) <sub>&#64;xcharag</sub> | **148** | 136 | 6 | 0 | 0 |
 | 364 | [Daniel Montecinos](https://github.com/daniel-m10) <sub>&#64;daniel-m10</sub> | **148** | 99 | 39 | 0 | 0 |
-| 365 | [Dani&#95;318](https://github.com/Dani3184) <sub>&#64;Dani3184</sub> | **147** | 141 | 0 | 0 | 0 |
-| 366 | [Ludwing Herrera Justiniano](https://github.com/Ludwingh28) <sub>&#64;Ludwingh28</sub> | **147** | 138 | 0 | 0 | 0 |
-| 367 | [mickychog](https://github.com/mickychog) <sub>&#64;mickychog</sub> | **147** | 118 | 17 | 4 | 0 |
-| 368 | [Fliox dev JC](https://github.com/d34903295-ux) <sub>&#64;d34903295-ux</sub> | **147** | 115 | 15 | 0 | 0 |
-| 369 | [Alejandro Rodriguez Zegada](https://github.com/alexvazu8) <sub>&#64;alexvazu8</sub> | **146** | 143 | 0 | 0 | 0 |
+| 365 | [Ludwing Herrera Justiniano](https://github.com/Ludwingh28) <sub>&#64;Ludwingh28</sub> | **147** | 138 | 0 | 0 | 0 |
+| 366 | [mickychog](https://github.com/mickychog) <sub>&#64;mickychog</sub> | **147** | 118 | 17 | 4 | 0 |
+| 367 | [Fliox dev JC](https://github.com/d34903295-ux) <sub>&#64;d34903295-ux</sub> | **147** | 115 | 15 | 0 | 0 |
+| 368 | [Alejandro Rodriguez Zegada](https://github.com/alexvazu8) <sub>&#64;alexvazu8</sub> | **146** | 143 | 0 | 0 | 0 |
+| 369 | [Dani&#95;318](https://github.com/Dani3184) <sub>&#64;Dani3184</sub> | **146** | 140 | 0 | 0 | 0 |
 | 370 | [Cristian Alexander Beltran Paco](https://github.com/Cristian-Beltran) <sub>&#64;Cristian-Beltran</sub> | **145** | 140 | 0 | 0 | 0 |
 | 371 | [Anthony B. Luizaga S.](https://github.com/BadiLuizaga) <sub>&#64;BadiLuizaga</sub> | **145** | 132 | 0 | 0 | 0 |
 | 372 | [Fernando](https://github.com/FershoUno) <sub>&#64;FershoUno</sub> | **144** | 129 | 4 | 0 | 0 |

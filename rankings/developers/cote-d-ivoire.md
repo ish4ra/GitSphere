@@ -922,9 +922,9 @@
 | 280 | [ZanaSiaka](https://github.com/ZanaSiaka) <sub>&#64;ZanaSiaka</sub> | **7** | 11 | <sub>Abidjan</sub> |
 | 281 | [AfricanGeek](https://github.com/NoelyNguessan) <sub>&#64;NoelyNguessan</sub> | **7** | 10 | <sub>Côte d&#39;Ivoire (Abidjan)</sub> |
 | 282 | [program&#95;&#64;&#64;](https://github.com/EmmanuelYao) <sub>&#64;EmmanuelYao</sub> | **7** | 9 | <sub>Abidjan</sub> |
-| 283 | [SORO COLOTCHOLOMAN Moise](https://github.com/SoroMoise) <sub>&#64;SoroMoise</sub> | **7** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 284 | [Yannick Dirbé](https://github.com/yannickdirbe) <sub>&#64;yannickdirbe</sub> | **7** | 8 | <sub>Abidjan, Ivory Cost</sub> |
-| 285 | [AFRAITANE Ayal](https://github.com/afraitaneayal) <sub>&#64;afraitaneayal</sub> | **7** | 7 | <sub>Abidjan</sub> |
+| 283 | [AFRAITANE Ayal](https://github.com/afraitaneayal) <sub>&#64;afraitaneayal</sub> | **7** | 8 | <sub>Abidjan</sub> |
+| 284 | [SORO COLOTCHOLOMAN Moise](https://github.com/SoroMoise) <sub>&#64;SoroMoise</sub> | **7** | 8 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 285 | [Yannick Dirbé](https://github.com/yannickdirbe) <sub>&#64;yannickdirbe</sub> | **7** | 8 | <sub>Abidjan, Ivory Cost</sub> |
 | 286 | [Le Naziréen de la Tech](https://github.com/JrGenius) <sub>&#64;JrGenius</sub> | **7** | 6 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 287 | [KRE PAUL ROCHE ENOCK](https://github.com/kalipaulo) <sub>&#64;kalipaulo</sub> | **7** | 5 | <sub>Abidjan, Côte d&#39;Ivoire 🇨🇮</sub> |
 | 288 | [zabuza225](https://github.com/zabuza225) <sub>&#64;zabuza225</sub> | **7** | 5 | <sub>Cote d&#39;Ivoire\Abidjan</sub> |

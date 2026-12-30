@@ -1147,13 +1147,13 @@
 | 303 | [Sharukhan](https://github.com/sharukhan-dev-qt) <sub>&#64;sharukhan-dev-qt</sub> | **56** | 42 | 12 | 0 | 0 |
 | 304 | [Othman](https://github.com/othman2408) <sub>&#64;othman2408</sub> | **56** | 41 | 8 | 0 | 1 |
 | 305 | [Louis Innovations](https://github.com/louisinnovationsqatar) <sub>&#64;louisinnovationsqatar</sub> | **56** | 41 | 0 | 0 | 0 |
-| 306 | [Jagath Nalaka](https://github.com/jagathbotheju) <sub>&#64;jagathbotheju</sub> | **55** | 37 | 11 | 0 | 0 |
-| 307 | [Qais Ashkar](https://github.com/QaisAshkar) <sub>&#64;QaisAshkar</sub> | **55** | 33 | 4 | 0 | 0 |
-| 308 | [Ubaid Ismail](https://github.com/ubaidismail) <sub>&#64;ubaidismail</sub> | **54** | 49 | 0 | 0 | 0 |
-| 309 | [Qatar4u](https://github.com/qatar4u) <sub>&#64;qatar4u</sub> | **54** | 49 | 1 | 0 | 0 |
-| 310 | [Yasir Najeeb](https://github.com/yasircs4) <sub>&#64;yasircs4</sub> | **54** | 48 | 0 | 0 | 0 |
-| 311 | [Yeasin Arafat Rafio](https://github.com/IamYeasinArafat) <sub>&#64;IamYeasinArafat</sub> | **54** | 45 | 0 | 0 | 0 |
-| 312 | [Yassir Hiroli](https://github.com/yasssir04) <sub>&#64;yasssir04</sub> | **54** | 39 | 5 | 0 | 0 |
+| 306 | [Yassir Hiroli](https://github.com/yasssir04) <sub>&#64;yasssir04</sub> | **55** | 39 | 5 | 0 | 0 |
+| 307 | [Jagath Nalaka](https://github.com/jagathbotheju) <sub>&#64;jagathbotheju</sub> | **55** | 37 | 11 | 0 | 0 |
+| 308 | [Qais Ashkar](https://github.com/QaisAshkar) <sub>&#64;QaisAshkar</sub> | **55** | 33 | 4 | 0 | 0 |
+| 309 | [Ubaid Ismail](https://github.com/ubaidismail) <sub>&#64;ubaidismail</sub> | **54** | 49 | 0 | 0 | 0 |
+| 310 | [Qatar4u](https://github.com/qatar4u) <sub>&#64;qatar4u</sub> | **54** | 49 | 1 | 0 | 0 |
+| 311 | [Yasir Najeeb](https://github.com/yasircs4) <sub>&#64;yasircs4</sub> | **54** | 48 | 0 | 0 | 0 |
+| 312 | [Yeasin Arafat Rafio](https://github.com/IamYeasinArafat) <sub>&#64;IamYeasinArafat</sub> | **54** | 45 | 0 | 0 | 0 |
 | 313 | [Adeniyi Damilola Yusuf](https://github.com/afr0cash) <sub>&#64;afr0cash</sub> | **54** | 35 | 0 | 0 | 0 |
 | 314 | [Khalil Zakout](https://github.com/Khalil-Zakout) <sub>&#64;Khalil-Zakout</sub> | **54** | 30 | 2 | 0 | 20 |
 | 315 | [Rahaf Sabra](https://github.com/RahafSabra1) <sub>&#64;RahafSabra1</sub> | **53** | 50 | 0 | 0 | 0 |

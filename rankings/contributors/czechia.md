@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borda"><b>Jirka Borovec</b></a><br><sub>&#64;Borda · 4,114 followers</sub></td>
+<td align="right"><b>12,170</b></td>
+<td align="right">8,251</td>
+<td align="right">1,394</td>
+<td align="right">2,368</td>
+<td align="right">81</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/nijel"><img src="https://avatars.githubusercontent.com/u/212189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nijel"><b>Michal Čihař</b></a><br><sub>&#64;nijel · 479 followers</sub></td>
 <td align="right"><b>11,329</b></td>
 <td align="right">6,552</td>
 <td align="right">4,332</td>
 <td align="right">220</td>
 <td align="right">174</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borda"><b>Jirka Borovec</b></a><br><sub>&#64;Borda · 4,113 followers</sub></td>
-<td align="right"><b>11,183</b></td>
-<td align="right">7,572</td>
-<td align="right">1,227</td>
-<td align="right">2,230</td>
-<td align="right">79</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -973,7 +973,7 @@
 | 137 | [Jimmy 🦞](https://github.com/jimmy-claw) <sub>&#64;jimmy-claw</sub> | **1,711** | 1,026 | 367 | 5 | 253 |
 | 138 | [Krystof Kratky](https://github.com/krystxf) <sub>&#64;krystxf</sub> | **1,707** | 1,171 | 490 | 26 | 4 |
 | 139 | [Ondřej Gajdušek](https://github.com/ogajduse) <sub>&#64;ogajduse</sub> | **1,707** | 339 | 501 | 736 | 87 |
-| 140 | [Miroslav Vadkerti](https://github.com/thrix) <sub>&#64;thrix</sub> | **1,696** | 1,437 | 69 | 135 | 43 |
+| 140 | [Miroslav Vadkerti](https://github.com/thrix) <sub>&#64;thrix</sub> | **1,691** | 1,432 | 69 | 135 | 43 |
 | 141 | [M0N7Y5](https://github.com/M0n7y5) <sub>&#64;M0n7y5</sub> | **1,683** | 1,556 | 86 | 0 | 5 |
 | 142 | [Kamil Dudka](https://github.com/kdudka) <sub>&#64;kdudka</sub> | **1,682** | 892 | 196 | 590 | 1 |
 | 143 | [Maneren](https://github.com/Maneren) <sub>&#64;Maneren</sub> | **1,671** | 1,525 | 74 | 32 | 36 |
@@ -1140,8 +1140,8 @@
 | 296 | [Honza S. Copak](https://github.com/octopusengine) <sub>&#64;octopusengine</sub> | **855** | 843 | 0 | 0 | 0 |
 | 297 | [Vivi Veras](https://github.com/Veras-D) <sub>&#64;Veras-D</sub> | **854** | 829 | 2 | 0 | 13 |
 | 298 | [Viktor Číhal](https://github.com/Reblexis) <sub>&#64;Reblexis</sub> | **847** | 634 | 202 | 0 | 1 |
-| 299 | [David Stranava](https://github.com/stranavad) <sub>&#64;stranavad</sub> | **843** | 788 | 44 | 1 | 4 |
-| 300 | [Martin Janiczek](https://github.com/Janiczek) <sub>&#64;Janiczek</sub> | **836** | 680 | 40 | 19 | 68 |
+| 299 | [Martin Janiczek](https://github.com/Janiczek) <sub>&#64;Janiczek</sub> | **844** | 685 | 40 | 20 | 70 |
+| 300 | [David Stranava](https://github.com/stranavad) <sub>&#64;stranavad</sub> | **843** | 788 | 44 | 1 | 4 |
 | 301 | [Egor Shamardin](https://github.com/LightOfHeaven1994) <sub>&#64;LightOfHeaven1994</sub> | **824** | 282 | 275 | 251 | 1 |
 | 302 | [Ludek Stehlik](https://github.com/lstehlik2809) <sub>&#64;lstehlik2809</sub> | **823** | 743 | 36 | 0 | 0 |
 | 303 | [Jan Šimek](https://github.com/JanSimek) <sub>&#64;JanSimek</sub> | **823** | 509 | 291 | 4 | 11 |
@@ -1870,7 +1870,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Tomas Votruba](https://github.com/TomasVotruba) <sub>&#64;TomasVotruba</sub> | **6,021** | #4 |
 | 🥈 | [Luboš Doležel](https://github.com/LubosD) <sub>&#64;LubosD</sub> | **4,347** | #10 |
-| 🥉 | [Michal Čihař](https://github.com/nijel) <sub>&#64;nijel</sub> | **4,332** | #12 |
+| 🥉 | [Michal Čihař](https://github.com/nijel) <sub>&#64;nijel</sub> | **4,332** | #13 |
 | 4 | [Dmitry Dygalo](https://github.com/Stranger6667) <sub>&#64;Stranger6667</sub> | **4,184** | #15 |
 | 5 | [Tomas Korcak](https://github.com/korczis) <sub>&#64;korczis</sub> | **3,674** | #2 |
 | 6 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **3,078** | #20 |
@@ -1887,7 +1887,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Yloh Nitram](https://github.com/ylohnitram) <sub>&#64;ylohnitram</sub> | **2,758** | #14 |
-| 🥈 | [Jirka Borovec](https://github.com/Borda) <sub>&#64;Borda</sub> | **2,230** | #13 |
+| 🥈 | [Jirka Borovec](https://github.com/Borda) <sub>&#64;Borda</sub> | **2,368** | #12 |
 | 🥉 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **1,941** | #20 |
 | 4 | [Martin Adámek](https://github.com/B4nan) <sub>&#64;B4nan</sub> | **1,734** | #39 |
 | 5 | [Dmytro Mishkin](https://github.com/ducha-aiki) <sub>&#64;ducha-aiki</sub> | **1,552** | #37 |

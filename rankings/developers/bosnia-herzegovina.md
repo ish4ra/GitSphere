@@ -584,38 +584,38 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstijak"><b>Marko Stijak</b></a><br><sub>&#64;mstijak</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">37</td>
+<td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/kaizerpwn"><img src="https://avatars.githubusercontent.com/u/70588174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaizerpwn"><b>Ibrahim Okić</b></a><br><sub>&#64;kaizerpwn</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">28</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/EnisMulic"><img src="https://avatars.githubusercontent.com/u/17247763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EnisMulic"><b>Enis Mulić</b></a><br><sub>&#64;EnisMulic</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">27</td>
 <td><sub>Sarajevo, Bosnia &amp; Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/eldin90"><img src="https://avatars.githubusercontent.com/u/13372409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldin90"><b>Eldin Turkić</b></a><br><sub>&#64;eldin90</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">1</td>
 <td><sub>Lukavac, Federation of Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/EmirVatric"><img src="https://avatars.githubusercontent.com/u/46676569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmirVatric"><b>Emir Vatric</b></a><br><sub>&#64;EmirVatric</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">38</td>
 <td><sub>Sarajevo, BIH</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/mstijak"><img src="https://avatars.githubusercontent.com/u/433394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mstijak"><b>Marko Stijak</b></a><br><sub>&#64;mstijak</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">37</td>
-<td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

@@ -5,7 +5,7 @@
 "country": {"code":"SR","name":"Suriname","slug":"suriname"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":270,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":270,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":33,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg4Mzg4MDM=","login":"ragnarok22","name":"Reinier Hernández","url":"https://github.com/ragnarok22","avatarUrl":"https://avatars.githubusercontent.com/u/8838803?s=80&v=4","followers":117,"publicRepos":137,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjExMDM1NTY4","login":"pawiromitchel","name":"Mitchel","url":"https://github.com/pawiromitchel","avatarUrl":"https://avatars.githubusercontent.com/u/11035568?s=80&v=4","followers":92,"publicRepos":146,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -278,8 +278,8 @@
   {"rank":269,"id":"U_kgDOChOlhw","login":"WebDevDatasur","name":"Datasur Software Development","url":"https://github.com/WebDevDatasur","avatarUrl":"https://avatars.githubusercontent.com/u/169059719?s=80&v=4","followers":0,"publicRepos":0,"location":"Suriname","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":270,"id":"U_kgDOBhUfng","login":"xiaofuse","name":"Merkhad Luigton","url":"https://github.com/xiaofuse","avatarUrl":"https://avatars.githubusercontent.com/u/102047646?s=80&v=4","followers":0,"publicRepos":0,"location":"Suriname, Paramaribo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "cf2b6e854897b11d",
-"updatedAt": "2026-12-30T02:44:57.363Z",
+"contentHash": "3154ff24a9c256e8",
+"updatedAt": "2026-12-30T06:55:43.383Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T02:44:57.363Z"
+"generatedAt": "2026-12-30T06:55:43.383Z"
 }

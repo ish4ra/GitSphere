@@ -40,7 +40,7 @@
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/76661?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ageron"><b>Aurélien Geron</b></a> <sub>&#64;ageron</sub> | <b>18,123</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5948934?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a> <sub>&#64;nicknochnack</sub> | <b>13,146</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,139</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,140</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/179065?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/haileys"><b>Hailey Somerville</b></a> <sub>&#64;haileys</sub> | <b>9,486</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/1101211?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a> <sub>&#64;brendangregg</sub> | <b>9,043</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/2911921?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong"><b>ChenYilong</b></a> <sub>&#64;ChenYilong</sub> | <b>8,562</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
@@ -53,7 +53,7 @@
 
 | # | Developer | Contributions | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/477956?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kim-em"><b>Kim Morrison</b></a> <sub>&#64;kim-em</sub> | <b>66,875</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/477956?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kim-em"><b>Kim Morrison</b></a> <sub>&#64;kim-em</sub> | <b>72,050</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/1659004?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ryanbr"><b>Fanboynz</b></a> <sub>&#64;ryanbr</sub> | <b>64,154</b> | 🇳🇿 <a href="../contributors/new-zealand.md">New Zealand</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/63014?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/newhoggy"><b>John Ky</b></a> <sub>&#64;newhoggy</sub> | <b>44,271</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/1046448?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/XertroV"><b>Max Kaye</b></a> <sub>&#64;XertroV</sub> | <b>39,646</b> | 🇦🇺 <a href="../contributors/australia.md">Australia</a> |

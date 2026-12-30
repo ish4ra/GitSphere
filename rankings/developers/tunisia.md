@@ -780,7 +780,7 @@
 | 146 | [Sayed Hamdi](https://github.com/sayedhamdi) <sub>&#64;sayedhamdi</sub> | **103** | 111 | <sub>Tunisia</sub> |
 | 147 | [Abdelbacet Mhamdi](https://github.com/a-mhamdi) <sub>&#64;a-mhamdi</sub> | **103** | 49 | <sub>Tunisia</sub> |
 | 148 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
-| 149 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 516 | <sub>Tunisia</sub> |
+| 149 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 517 | <sub>Tunisia</sub> |
 | 150 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **101** | 43 | <sub>Tunisia</sub> |
 | 151 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
 | 152 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |
@@ -898,7 +898,7 @@
 | 256 | [SAIEF BRAHIM](https://github.com/SaiefBrahim) <sub>&#64;SaiefBrahim</sub> | **59** | 11 | <sub>Tunisia</sub> |
 | 257 | [Tolui](https://github.com/toluiii) <sub>&#64;toluiii</sub> | **59** | 6 | <sub>tunisia, monastir</sub> |
 | 258 | [Nada Jlaiel](https://github.com/NadaJlaiel) <sub>&#64;NadaJlaiel</sub> | **59** | 3 | <sub>Tunisia</sub> |
-| 259 | [Soussi](https://github.com/datalink747) <sub>&#64;datalink747</sub> | **58** | 794 | <sub>Sousse,Tunisie, TN</sub> |
+| 259 | [Soussi](https://github.com/datalink747) <sub>&#64;datalink747</sub> | **58** | 795 | <sub>Sousse,Tunisie, TN</sub> |
 | 260 | [Achraf Ben Abdallah](https://github.com/Ashref-dev) <sub>&#64;Ashref-dev</sub> | **58** | 75 | <sub>Tunisia</sub> |
 | 261 | [Hejer Laouani](https://github.com/L-Hejer) <sub>&#64;L-Hejer</sub> | **58** | 65 | <sub>Tunis, Tunisia</sub> |
 | 262 | [Ghassen EL ABED](https://github.com/Ghassen2001) <sub>&#64;Ghassen2001</sub> | **58** | 34 | <sub>Tunisia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

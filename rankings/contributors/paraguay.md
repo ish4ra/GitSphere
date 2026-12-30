@@ -872,21 +872,21 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/IvanWeissVanDerPol"><img src="https://avatars.githubusercontent.com/u/106978475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanWeissVanDerPol"><b>Ivan Weiss Van Der Pol</b></a><br><sub>&#64;IvanWeissVanDerPol · 15 followers</sub></td>
-<td align="right"><b>359</b></td>
-<td align="right">218</td>
-<td align="right">76</td>
-<td align="right">0</td>
-<td align="right">15</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/kalany7w"><img src="https://avatars.githubusercontent.com/u/148489277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalany7w"><b>Nicolas Kalany</b></a><br><sub>&#64;kalany7w · 1 followers</sub></td>
 <td align="right"><b>355</b></td>
 <td align="right">347</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/IvanWeissVanDerPol"><img src="https://avatars.githubusercontent.com/u/106978475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanWeissVanDerPol"><b>Ivan Weiss Van Der Pol</b></a><br><sub>&#64;IvanWeissVanDerPol · 15 followers</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">213</td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">97</td>

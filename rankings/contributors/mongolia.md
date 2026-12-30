@@ -1239,11 +1239,11 @@
 | 395 | [Enkhbayar](https://github.com/Enkhbayar-developer) <sub>&#64;Enkhbayar-developer</sub> | **24** | 21 | 0 | 0 | 0 |
 | 396 | [ZZkt](https://github.com/orangerkt) <sub>&#64;orangerkt</sub> | **24** | 21 | 0 | 0 | 0 |
 | 397 | [TengerS](https://github.com/Tngr0) <sub>&#64;Tngr0</sub> | **24** | 21 | 0 | 0 | 0 |
-| 398 | [Shinenbayar Gansukh](https://github.com/alkhimch) <sub>&#64;alkhimch</sub> | **24** | 20 | 0 | 0 | 0 |
-| 399 | [Тэлмэн Жавхлан](https://github.com/bvziee) <sub>&#64;bvziee</sub> | **24** | 15 | 0 | 0 | 0 |
-| 400 | [Temuulen](https://github.com/temuulennibno) <sub>&#64;temuulennibno</sub> | **24** | 1 | 5 | 3 | 5 |
-| 401 | [Buyankhishig Chuluunbaatar](https://github.com/buyankhishig23) <sub>&#64;buyankhishig23</sub> | **23** | 22 | 0 | 0 | 0 |
-| 402 | [Tuvshinsaikhan Tegshee](https://github.com/tuvshinml) <sub>&#64;tuvshinml</sub> | **23** | 22 | 0 | 0 | 0 |
+| 398 | [Тэлмэн Жавхлан](https://github.com/bvziee) <sub>&#64;bvziee</sub> | **24** | 15 | 0 | 0 | 0 |
+| 399 | [Temuulen](https://github.com/temuulennibno) <sub>&#64;temuulennibno</sub> | **24** | 1 | 5 | 3 | 5 |
+| 400 | [Buyankhishig Chuluunbaatar](https://github.com/buyankhishig23) <sub>&#64;buyankhishig23</sub> | **23** | 22 | 0 | 0 | 0 |
+| 401 | [Tuvshinsaikhan Tegshee](https://github.com/tuvshinml) <sub>&#64;tuvshinml</sub> | **23** | 22 | 0 | 0 | 0 |
+| 402 | [Shinenbayar Gansukh](https://github.com/alkhimch) <sub>&#64;alkhimch</sub> | **23** | 20 | 0 | 0 | 0 |
 | 403 | [Ankhaa Bayan](https://github.com/ankhaa0103) <sub>&#64;ankhaa0103</sub> | **23** | 20 | 0 | 0 | 0 |
 | 404 | [Choigun](https://github.com/choigun0809A) <sub>&#64;choigun0809A</sub> | **23** | 19 | 0 | 0 | 0 |
 | 405 | [Aabii](https://github.com/Ariuk810) <sub>&#64;Ariuk810</sub> | **23** | 14 | 7 | 0 | 0 |
