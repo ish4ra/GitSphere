@@ -312,23 +312,23 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>691</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">107</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/henrichg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrichg/PhoneProfilesPlus"><b>henrichg/PhoneProfilesPlus</b></a><br><sub>Profile manager for Android - event triggered</sub></td>
-<td align="right"><b>674</b></td>
-<td align="right">36</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-SMS-Messenger"><b>SimpleMobileTools/Simple-SMS-Messenger</b></a><br><sub>An easy and quick way of managing SMS and MMS messages without ads.</sub></td>
 <td align="right"><b>673</b></td>
 <td align="right">227</td>
 <td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/henrichg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrichg/PhoneProfilesPlus"><b>henrichg/PhoneProfilesPlus</b></a><br><sub>Profile manager for Android - event triggered</sub></td>
+<td align="right"><b>673</b></td>
+<td align="right">36</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -354,8 +354,8 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/gabonator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabonator/LA104"><b>gabonator/LA104</b></a><br><sub>LA104 logic analyser alternative firmware and experiments</sub></td>
-<td align="right"><b>603</b></td>
-<td align="right">95</td>
+<td align="right"><b>604</b></td>
+<td align="right">96</td>
 <td>C</td>
 </tr>
 <tr>

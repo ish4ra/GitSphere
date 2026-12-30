@@ -194,14 +194,14 @@
 <td align="right">25</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-player"><b>Androz2091/discord-player</b></a><br><sub>A powerful, high-performance music framework for Discord bots, featuring seamless playback, advanced audio filters, cro…</sub></td>
 <td align="right"><b>638</b></td>
-<td align="right">192</td>
+<td align="right">191</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/beihaili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beihaili/Get-Started-with-Web3"><b>beihaili/Get-Started-with-Web3</b></a><br><sub>Open-source bilingual AI-native Web3 curriculum: wallets, Bitcoin, Ethereum, DeFi, L2, DAO, smart accounts, llms.txt an…</sub></td>
-<td align="right"><b>614</b></td>
-<td align="right">67</td>
+<td align="right"><b>615</b></td>
+<td align="right">68</td>
 <td>JavaScript</td>
 </tr>
 <tr>

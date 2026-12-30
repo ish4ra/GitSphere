@@ -1097,7 +1097,7 @@
 | 455 | [Tomáš Herceg](https://github.com/tomasherceg) <sub>&#64;tomasherceg</sub> | **84** | 44 | <sub>Prague, Czech Republic</sub> |
 | 456 | [Martin Preisler](https://github.com/mpreisler) <sub>&#64;mpreisler</sub> | **84** | 33 | <sub>Prague, Czechia</sub> |
 | 457 | [Šimon Let](https://github.com/curusarn) <sub>&#64;curusarn</sub> | **83** | 112 | <sub>Prague, Czechia</sub> |
-| 458 | [Tomas Krejci](https://github.com/tomas789) <sub>&#64;tomas789</sub> | **83** | 79 | <sub>Czech Republic, Europe</sub> |
+| 458 | [Tomas Krejci](https://github.com/tomas789) <sub>&#64;tomas789</sub> | **83** | 80 | <sub>Czech Republic, Europe</sub> |
 | 459 | [BART!](https://github.com/bartholomej) <sub>&#64;bartholomej</sub> | **83** | 63 | <sub>Prague, Czech Republic</sub> |
 | 460 | [Vojtěch Hořánek](https://github.com/vojta-horanek) <sub>&#64;vojta-horanek</sub> | **83** | 56 | <sub>Prague, Czechia</sub> |
 | 461 | [aviraccoon](https://github.com/aviraccoon) <sub>&#64;aviraccoon</sub> | **83** | 41 | <sub>Czech Republic</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"SC","name":"Seychelles","slug":"seychelles"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":196,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":1,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":196,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":39,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ5MDU2NTUx","login":"PandaVPN","name":"PandaVPN®","url":"https://github.com/PandaVPN","avatarUrl":"https://avatars.githubusercontent.com/u/49056551?s=80&v=4","followers":129,"publicRepos":1,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"U_kgDOBhfnZw","login":"mirailovers","name":"Mirai Botnet Lovers","url":"https://github.com/mirailovers","avatarUrl":"https://avatars.githubusercontent.com/u/102229863?s=80&v=4","followers":44,"publicRepos":7,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -204,8 +204,8 @@
   {"rank":195,"id":"U_kgDOFi3G4w","login":"xoibit13","name":"XOIBIT","url":"https://github.com/xoibit13","avatarUrl":"https://avatars.githubusercontent.com/u/372098787?s=80&v=4","followers":0,"publicRepos":0,"location":"Mahe, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":196,"id":"U_kgDODOdCDQ","login":"ZroSpcter","name":"Dwayne Delorie","url":"https://github.com/ZroSpcter","avatarUrl":"https://avatars.githubusercontent.com/u/216482317?s=80&v=4","followers":0,"publicRepos":0,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "2e68613577247cf6",
-"updatedAt": "2026-12-30T09:04:16.780Z",
+"contentHash": "d73fcb7be341b4eb",
+"updatedAt": "2026-12-30T15:52:30.746Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-30T09:04:16.780Z"
+"generatedAt": "2026-12-30T15:52:30.746Z"
 }

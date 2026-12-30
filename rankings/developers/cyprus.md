@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos</sub></td>
-<td align="right"><b>1,396</b></td>
+<td align="right"><b>1,397</b></td>
 <td align="right">161</td>
 <td><sub>Cyprus</sub></td>
 </tr>

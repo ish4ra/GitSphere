@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/onesine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onesine/react-tailwindcss-datepicker"><b>onesine/react-tailwindcss-datepicker</b></a><br><sub>Modern date range picker component for React using Tailwind 3 and dayjs. Alternative to Litepie Datepicker.</sub></td>
-<td align="right"><b>609</b></td>
-<td align="right">207</td>
+<td align="right"><b>608</b></td>
+<td align="right">206</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -612,38 +612,38 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/fidele-zogbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fidele-zogbe/Advanced_Calculator"><b>fidele-zogbe/Advanced&#95;Calculator</b></a></td>
+<td align="right"><b>18</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/david15tonon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david15tonon/multichat"><b>david15tonon/multichat</b></a><br><sub>Multi languages chatting app</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/lbgm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lbgm/ng-pro-calendar"><b>lbgm/ng-pro-calendar</b></a><br><sub>Professional Calendar for Angular</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/onesine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onesine/atompay"><b>onesine/atompay</b></a><br><sub>This project is a money transfer application, as part of the test of paydunya.</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/marqetintl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marqetintl/django-astro-jsx-demo"><b>marqetintl/django-astro-jsx-demo</b></a><br><sub>Build better html pages for your Django projects</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>Astro</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/fidele-zogbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fidele-zogbe/Advanced_Calculator"><b>fidele-zogbe/Advanced&#95;Calculator</b></a></td>
-<td align="right"><b>17</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 11k | #1 <a href="https://github.com/JideGuru/FlutterEbookApp">JideGuru/FlutterEbookApp</a> |
 | TypeScript | 18 | █████ | 1.8k | #5 <a href="https://github.com/onesine/react-tailwindcss-datepicker">onesine/react-tailwindcss-datepicker</a> |
-| Python | 10 | ██▊ | 357 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
+| Python | 10 | ██▊ | 358 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
 | JavaScript | 8 | ██▎ | 388 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
 | PHP | 4 | █▏ | 158 | #26 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
@@ -750,7 +750,7 @@
 | HTML | 1 | ▎ | 70 | #29 <a href="https://github.com/AnalyticAce/myresumo">AnalyticAce/myresumo</a> |
 | Perl | 1 | ▎ | 25 | #61 <a href="https://github.com/underscoDe/alx-low_level_programming">underscoDe/alx-low&#95;level&#95;programming</a> |
 | MQL4 | 1 | ▎ | 24 | #66 <a href="https://github.com/GeneralTradingSarl/mql4_experts">GeneralTradingSarl/mql4&#95;experts</a> |
-| Astro | 1 | ▎ | 17 | #88 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
+| Astro | 1 | ▎ | 17 | #89 <a href="https://github.com/marqetintl/django-astro-jsx-demo">marqetintl/django-astro-jsx-demo</a> |
 | Shell | 1 | ▎ | 17 | #90 <a href="https://github.com/DazBot13-boopt/king-of-the-hill">DazBot13-boopt/king-of-the-hill</a> |
 | C++ | 1 | ▎ | 16 | #94 <a href="https://github.com/tawaliou/TinyDatabase_Arduino">tawaliou/TinyDatabase&#95;Arduino</a> |
 | TeX | 1 | ▎ | 16 | #97 <a href="https://github.com/samsonyamontchensolegit/TikZ-and-Data-visualization-into-LaTeX">samsonyamontchensolegit/TikZ-and-Data-v…</a> |

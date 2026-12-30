@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/HelgeSverre"><img src="https://avatars.githubusercontent.com/u/1089652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelgeSverre"><b>Helge Sverre</b></a><br><sub>&#64;HelgeSverre · 300 followers</sub></td>
+<td><a href="https://github.com/HelgeSverre"><img src="https://avatars.githubusercontent.com/u/1089652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelgeSverre"><b>Helge Sverre</b></a><br><sub>&#64;HelgeSverre · 301 followers</sub></td>
 <td align="right"><b>25,299</b></td>
 <td align="right">21,791</td>
 <td align="right">1,566</td>
@@ -836,6 +836,15 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/master3395"><img src="https://avatars.githubusercontent.com/u/4199669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/master3395"><b>Master3395</b></a><br><sub>&#64;master3395 · 21 followers</sub></td>
+<td align="right"><b>3,017</b></td>
+<td align="right">2,051</td>
+<td align="right">919</td>
+<td align="right">3</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/annefou"><img src="https://avatars.githubusercontent.com/u/8168508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annefou"><b>Anne Fouilloux</b></a><br><sub>&#64;annefou · 175 followers</sub></td>
 <td align="right"><b>3,014</b></td>
 <td align="right">2,517</td>
@@ -844,7 +853,7 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/jorgensd"><img src="https://avatars.githubusercontent.com/u/8554300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorgensd"><b>Jørgen Schartum Dokken</b></a><br><sub>&#64;jorgensd · 248 followers</sub></td>
 <td align="right"><b>3,014</b></td>
 <td align="right">2,049</td>
@@ -853,7 +862,7 @@
 <td align="right">88</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Wedvich"><img src="https://avatars.githubusercontent.com/u/1078076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wedvich"><b>Martin Wedvich</b></a><br><sub>&#64;Wedvich · 18 followers</sub></td>
 <td align="right"><b>2,945</b></td>
 <td align="right">1,523</td>
@@ -862,7 +871,7 @@
 <td align="right">385</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/alexeyzimarev"><img src="https://avatars.githubusercontent.com/u/2821205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexeyzimarev"><b>Alexey Zimarev</b></a><br><sub>&#64;alexeyzimarev · 609 followers</sub></td>
 <td align="right"><b>2,944</b></td>
 <td align="right">1,382</td>
@@ -871,7 +880,16 @@
 <td align="right">574</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
+<td><a href="https://github.com/laat"><img src="https://avatars.githubusercontent.com/u/146559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laat"><b>Sigurd Fosseng</b></a><br><sub>&#64;laat · 95 followers</sub></td>
+<td align="right"><b>2,927</b></td>
+<td align="right">1,929</td>
+<td align="right">728</td>
+<td align="right">2</td>
+<td align="right">254</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bep"><b>Bjørn Erik Pedersen</b></a><br><sub>&#64;bep · 2,540 followers</sub></td>
 <td align="right"><b>2,926</b></td>
 <td align="right">2,029</td>
@@ -880,16 +898,7 @@
 <td align="right">168</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><a href="https://github.com/master3395"><img src="https://avatars.githubusercontent.com/u/4199669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/master3395"><b>Master3395</b></a><br><sub>&#64;master3395 · 21 followers</sub></td>
-<td align="right"><b>2,919</b></td>
-<td align="right">1,984</td>
-<td align="right">894</td>
-<td align="right">3</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/voldern"><img src="https://avatars.githubusercontent.com/u/22524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voldern"><b>Espen Volden</b></a><br><sub>&#64;voldern · 49 followers</sub></td>
 <td align="right"><b>2,849</b></td>
 <td align="right">2,813</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/GilbN"><img src="https://avatars.githubusercontent.com/u/24592972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GilbN"><b>GilbN</b></a><br><sub>&#64;GilbN · 142 followers</sub></td>
 <td align="right"><b>2,809</b></td>
 <td align="right">2,165</td>
@@ -907,22 +916,13 @@
 <td align="right">35</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/turban"><img src="https://avatars.githubusercontent.com/u/548708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turban"><b>Bjorn Sandvik</b></a><br><sub>&#64;turban · 307 followers</sub></td>
 <td align="right"><b>2,801</b></td>
 <td align="right">1,872</td>
 <td align="right">553</td>
 <td align="right">199</td>
 <td align="right">171</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/MagnusPladsen"><img src="https://avatars.githubusercontent.com/u/93226629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagnusPladsen"><b>Magnus Pladsen</b></a><br><sub>&#64;MagnusPladsen · 14 followers</sub></td>
-<td align="right"><b>2,788</b></td>
-<td align="right">2,403</td>
-<td align="right">217</td>
-<td align="right">0</td>
-<td align="right">142</td>
 </tr>
 </tbody>
 </table>
@@ -934,23 +934,23 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Sondre Lefsaker](https://github.com/sondrele) <sub>&#64;sondrele</sub> | **2,777** | 1,952 | 567 | 255 | 0 |
-| 102 | [Christian Falch](https://github.com/chrfalch) <sub>&#64;chrfalch</sub> | **2,757** | 1,340 | 880 | 422 | 47 |
-| 103 | [Kristian Røste](https://github.com/Darknetzz) <sub>&#64;Darknetzz</sub> | **2,711** | 2,600 | 66 | 3 | 22 |
-| 104 | [T₹₹3S7 D34D₹0S3](https://github.com/Hellfire13666) <sub>&#64;Hellfire13666</sub> | **2,709** | 2,576 | 82 | 0 | 0 |
-| 105 | [Laurent Zogaj](https://github.com/26zl) <sub>&#64;26zl</sub> | **2,695** | 1,965 | 274 | 22 | 394 |
-| 106 | [FrankE](https://github.com/Frank-Ellingsen) <sub>&#64;Frank-Ellingsen</sub> | **2,676** | 2,621 | 5 | 0 | 0 |
-| 107 | [Fredrik Orderud](https://github.com/forderud) <sub>&#64;forderud</sub> | **2,667** | 2,549 | 49 | 10 | 55 |
-| 108 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **2,666** | 967 | 779 | 910 | 3 |
-| 109 | [Karl O](https://github.com/karl-run) <sub>&#64;karl-run</sub> | **2,657** | 2,381 | 212 | 51 | 6 |
-| 110 | [Martin Othamar](https://github.com/martinothamar) <sub>&#64;martinothamar</sub> | **2,638** | 951 | 744 | 826 | 107 |
-| 111 | [Torkild U. Resheim](https://github.com/turesheim) <sub>&#64;turesheim</sub> | **2,628** | 1,846 | 551 | 8 | 222 |
-| 112 | [Ibrahim Rahmani](https://github.com/xalatechnologies) <sub>&#64;xalatechnologies</sub> | **2,624** | 1,551 | 688 | 111 | 239 |
-| 113 | [Stian Håklev](https://github.com/houshuang) <sub>&#64;houshuang</sub> | **2,623** | 2,109 | 497 | 1 | 1 |
-| 114 | [Prasad Subrahmanya](https://github.com/prasadus92) <sub>&#64;prasadus92</sub> | **2,621** | 1,469 | 1,047 | 1 | 67 |
-| 115 | [Benny Molowny Thomas](https://github.com/VirtueMe) <sub>&#64;VirtueMe</sub> | **2,606** | 1,178 | 646 | 3 | 769 |
-| 116 | [Elias Hanken Fiskerstrand](https://github.com/EliasHanken) <sub>&#64;EliasHanken</sub> | **2,605** | 1,580 | 769 | 0 | 246 |
-| 117 | [Sigurd Fosseng](https://github.com/laat) <sub>&#64;laat</sub> | **2,590** | 1,710 | 613 | 2 | 252 |
+| 101 | [Magnus Pladsen](https://github.com/MagnusPladsen) <sub>&#64;MagnusPladsen</sub> | **2,788** | 2,403 | 217 | 0 | 142 |
+| 102 | [T₹₹3S7 D34D₹0S3](https://github.com/Hellfire13666) <sub>&#64;Hellfire13666</sub> | **2,778** | 2,640 | 82 | 0 | 0 |
+| 103 | [Sondre Lefsaker](https://github.com/sondrele) <sub>&#64;sondrele</sub> | **2,777** | 1,952 | 567 | 255 | 0 |
+| 104 | [Christian Falch](https://github.com/chrfalch) <sub>&#64;chrfalch</sub> | **2,757** | 1,340 | 880 | 422 | 47 |
+| 105 | [Kristian Røste](https://github.com/Darknetzz) <sub>&#64;Darknetzz</sub> | **2,711** | 2,600 | 66 | 3 | 22 |
+| 106 | [Laurent Zogaj](https://github.com/26zl) <sub>&#64;26zl</sub> | **2,695** | 1,965 | 274 | 22 | 394 |
+| 107 | [FrankE](https://github.com/Frank-Ellingsen) <sub>&#64;Frank-Ellingsen</sub> | **2,676** | 2,621 | 5 | 0 | 0 |
+| 108 | [Fredrik Orderud](https://github.com/forderud) <sub>&#64;forderud</sub> | **2,667** | 2,549 | 49 | 10 | 55 |
+| 109 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **2,666** | 967 | 779 | 910 | 3 |
+| 110 | [Karl O](https://github.com/karl-run) <sub>&#64;karl-run</sub> | **2,657** | 2,381 | 212 | 51 | 6 |
+| 111 | [Martin Othamar](https://github.com/martinothamar) <sub>&#64;martinothamar</sub> | **2,638** | 951 | 744 | 826 | 107 |
+| 112 | [Torkild U. Resheim](https://github.com/turesheim) <sub>&#64;turesheim</sub> | **2,628** | 1,846 | 551 | 8 | 222 |
+| 113 | [Ibrahim Rahmani](https://github.com/xalatechnologies) <sub>&#64;xalatechnologies</sub> | **2,624** | 1,551 | 688 | 111 | 239 |
+| 114 | [Stian Håklev](https://github.com/houshuang) <sub>&#64;houshuang</sub> | **2,623** | 2,109 | 497 | 1 | 1 |
+| 115 | [Prasad Subrahmanya](https://github.com/prasadus92) <sub>&#64;prasadus92</sub> | **2,621** | 1,469 | 1,047 | 1 | 67 |
+| 116 | [Benny Molowny Thomas](https://github.com/VirtueMe) <sub>&#64;VirtueMe</sub> | **2,606** | 1,178 | 646 | 3 | 769 |
+| 117 | [Elias Hanken Fiskerstrand](https://github.com/EliasHanken) <sub>&#64;EliasHanken</sub> | **2,605** | 1,580 | 769 | 0 | 246 |
 | 118 | [Maxim Salnikov](https://github.com/webmaxru) <sub>&#64;webmaxru</sub> | **2,534** | 2,048 | 285 | 61 | 66 |
 | 119 | [AI SENSE AS](https://github.com/aisenseapi) <sub>&#64;aisenseapi</sub> | **2,516** | 2,431 | 26 | 0 | 10 |
 | 120 | [Khoa](https://github.com/onmyway133) <sub>&#64;onmyway133</sub> | **2,506** | 2,291 | 54 | 0 | 94 |
@@ -1161,18 +1161,18 @@
 | 317 | [Jonas Bjørge Andersen](https://github.com/NotBjoggisAtAll) <sub>&#64;NotBjoggisAtAll</sub> | **701** | 670 | 2 | 22 | 2 |
 | 318 | [Eirik Brandtzæg](https://github.com/eirikb) <sub>&#64;eirikb</sub> | **699** | 385 | 295 | 0 | 8 |
 | 319 | [Daniel](https://github.com/Danielv123) <sub>&#64;Danielv123</sub> | **692** | 568 | 69 | 28 | 14 |
-| 320 | [Nicolas Mendoza](https://github.com/nicomen) <sub>&#64;nicomen</sub> | **681** | 659 | 3 | 0 | 9 |
-| 321 | [Erlend Oftedal](https://github.com/eoftedal) <sub>&#64;eoftedal</sub> | **675** | 491 | 146 | 23 | 1 |
-| 322 | [Lars Tobias Skjong-Børsting](https://github.com/larstobi) <sub>&#64;larstobi</sub> | **675** | 363 | 212 | 59 | 25 |
-| 323 | [Andreas Solberg Sagen](https://github.com/andreassag) <sub>&#64;andreassag</sub> | **666** | 607 | 31 | 0 | 0 |
-| 324 | [Even Holthe](https://github.com/evenh) <sub>&#64;evenh</sub> | **665** | 395 | 72 | 191 | 1 |
-| 325 | [Hans Elias J.](https://github.com/hansihe) <sub>&#64;hansihe</sub> | **659** | 611 | 20 | 9 | 1 |
-| 326 | [Alexander Samsig](https://github.com/Asamsig) <sub>&#64;Asamsig</sub> | **655** | 618 | 20 | 8 | 4 |
-| 327 | [Sverre Nystad](https://github.com/SverreNystad) <sub>&#64;SverreNystad</sub> | **655** | 597 | 25 | 7 | 15 |
-| 328 | [ssouthcity](https://github.com/ssouthcity) <sub>&#64;ssouthcity</sub> | **655** | 487 | 130 | 2 | 22 |
-| 329 | [Eivind Melleby](https://github.com/emelleby) <sub>&#64;emelleby</sub> | **653** | 547 | 96 | 0 | 6 |
-| 330 | [Carmen](https://github.com/cjp-engr) <sub>&#64;cjp-engr</sub> | **650** | 500 | 143 | 1 | 0 |
-| 331 | [Håkon Hægland](https://github.com/hakonhagland) <sub>&#64;hakonhagland</sub> | **647** | 415 | 176 | 39 | 9 |
+| 320 | [Håkon Hægland](https://github.com/hakonhagland) <sub>&#64;hakonhagland</sub> | **689** | 447 | 184 | 40 | 10 |
+| 321 | [Nicolas Mendoza](https://github.com/nicomen) <sub>&#64;nicomen</sub> | **681** | 659 | 3 | 0 | 9 |
+| 322 | [Erlend Oftedal](https://github.com/eoftedal) <sub>&#64;eoftedal</sub> | **675** | 491 | 146 | 23 | 1 |
+| 323 | [Lars Tobias Skjong-Børsting](https://github.com/larstobi) <sub>&#64;larstobi</sub> | **675** | 363 | 212 | 59 | 25 |
+| 324 | [Andreas Solberg Sagen](https://github.com/andreassag) <sub>&#64;andreassag</sub> | **666** | 607 | 31 | 0 | 0 |
+| 325 | [Even Holthe](https://github.com/evenh) <sub>&#64;evenh</sub> | **665** | 395 | 72 | 191 | 1 |
+| 326 | [Hans Elias J.](https://github.com/hansihe) <sub>&#64;hansihe</sub> | **659** | 611 | 20 | 9 | 1 |
+| 327 | [Alexander Samsig](https://github.com/Asamsig) <sub>&#64;Asamsig</sub> | **655** | 618 | 20 | 8 | 4 |
+| 328 | [Sverre Nystad](https://github.com/SverreNystad) <sub>&#64;SverreNystad</sub> | **655** | 597 | 25 | 7 | 15 |
+| 329 | [ssouthcity](https://github.com/ssouthcity) <sub>&#64;ssouthcity</sub> | **655** | 487 | 130 | 2 | 22 |
+| 330 | [Eivind Melleby](https://github.com/emelleby) <sub>&#64;emelleby</sub> | **653** | 547 | 96 | 0 | 6 |
+| 331 | [Carmen](https://github.com/cjp-engr) <sub>&#64;cjp-engr</sub> | **650** | 500 | 143 | 1 | 0 |
 | 332 | [Gaute Hope](https://github.com/gauteh) <sub>&#64;gauteh</sub> | **646** | 583 | 34 | 8 | 14 |
 | 333 | [Darren R. Starr](https://github.com/darrenstarr) <sub>&#64;darrenstarr</sub> | **641** | 313 | 31 | 0 | 291 |
 | 334 | [Adam Sherwood](https://github.com/theherk) <sub>&#64;theherk</sub> | **639** | 574 | 25 | 3 | 19 |
@@ -1837,14 +1837,14 @@
 | 977 | [Daniel Rufus Kaldheim](https://github.com/danielkaldheim) <sub>&#64;danielkaldheim</sub> | **49** | 41 | 5 | 0 | 0 |
 | 978 | [Martin Refseth](https://github.com/HDR) <sub>&#64;HDR</sub> | **49** | 38 | 3 | 0 | 2 |
 | 979 | [Nikita Uvarov](https://github.com/uvNikita) <sub>&#64;uvNikita</sub> | **49** | 12 | 7 | 27 | 2 |
-| 980 | [Christian Westgaard](https://github.com/ComLock) <sub>&#64;ComLock</sub> | **49** | 4 | 12 | 7 | 24 |
-| 981 | [Joakim Bull-Stien](https://github.com/pimms) <sub>&#64;pimms</sub> | **48** | 46 | 0 | 0 | 0 |
-| 982 | [Sigmund Hansen](https://github.com/Sardtok) <sub>&#64;Sardtok</sub> | **48** | 45 | 0 | 0 | 2 |
-| 983 | [Thomas Hirsch](https://github.com/relet) <sub>&#64;relet</sub> | **48** | 41 | 3 | 1 | 1 |
-| 984 | [Tomas Ekeli](https://github.com/TomasEkeli) <sub>&#64;TomasEkeli</sub> | **48** | 39 | 2 | 0 | 4 |
-| 985 | [Brenda Armstrong](https://github.com/brendaleearmstrong) <sub>&#64;brendaleearmstrong</sub> | **48** | 34 | 11 | 0 | 0 |
-| 986 | [Kristian Rekstad](https://github.com/krissrex) <sub>&#64;krissrex</sub> | **48** | 20 | 6 | 5 | 15 |
-| 987 | [Ronan Barzic](https://github.com/rbarzic) <sub>&#64;rbarzic</sub> | **48** | 8 | 10 | 0 | 9 |
+| 980 | [Ronan Barzic](https://github.com/rbarzic) <sub>&#64;rbarzic</sub> | **49** | 8 | 10 | 0 | 9 |
+| 981 | [Christian Westgaard](https://github.com/ComLock) <sub>&#64;ComLock</sub> | **49** | 4 | 12 | 7 | 24 |
+| 982 | [Joakim Bull-Stien](https://github.com/pimms) <sub>&#64;pimms</sub> | **48** | 46 | 0 | 0 | 0 |
+| 983 | [Sigmund Hansen](https://github.com/Sardtok) <sub>&#64;Sardtok</sub> | **48** | 45 | 0 | 0 | 2 |
+| 984 | [Thomas Hirsch](https://github.com/relet) <sub>&#64;relet</sub> | **48** | 41 | 3 | 1 | 1 |
+| 985 | [Tomas Ekeli](https://github.com/TomasEkeli) <sub>&#64;TomasEkeli</sub> | **48** | 39 | 2 | 0 | 4 |
+| 986 | [Brenda Armstrong](https://github.com/brendaleearmstrong) <sub>&#64;brendaleearmstrong</sub> | **48** | 34 | 11 | 0 | 0 |
+| 987 | [Kristian Rekstad](https://github.com/krissrex) <sub>&#64;krissrex</sub> | **48** | 20 | 6 | 5 | 15 |
 | 988 | [Markus Røyset](https://github.com/maroider) <sub>&#64;maroider</sub> | **47** | 46 | 0 | 0 | 0 |
 | 989 | [Farzan](https://github.com/pharzan) <sub>&#64;pharzan</sub> | **47** | 44 | 1 | 0 | 0 |
 | 990 | [Jens Chr Brynildsen](https://github.com/jenschr) <sub>&#64;jenschr</sub> | **47** | 34 | 2 | 0 | 3 |
@@ -1893,8 +1893,8 @@
 | 5 | [Joakim Sørensen](https://github.com/ludeeus) <sub>&#64;ludeeus</sub> | **1,202** | #121 |
 | 6 | [Vemund Gaukstad](https://github.com/tjololo) <sub>&#64;tjololo</sub> | **990** | #149 |
 | 7 | [Leonard Sheng Sheng Lee](https://github.com/sheeeng) <sub>&#64;sheeeng</sub> | **938** | #71 |
-| 8 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **910** | #108 |
-| 9 | [Martin Othamar](https://github.com/martinothamar) <sub>&#64;martinothamar</sub> | **826** | #110 |
+| 8 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **910** | #109 |
+| 9 | [Martin Othamar](https://github.com/martinothamar) <sub>&#64;martinothamar</sub> | **826** | #111 |
 | 10 | [Frode Aannevik](https://github.com/frodeaa) <sub>&#64;frodeaa</sub> | **764** | #203 |
 
 </details>
@@ -1913,7 +1913,7 @@
 | 7 | [Khaliq](https://github.com/khaliqgant) <sub>&#64;khaliqgant</sub> | **960** | #6 |
 | 8 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **917** | #23 |
 | 9 | [Ståle Pedersen](https://github.com/stalep) <sub>&#64;stalep</sub> | **820** | #66 |
-| 10 | [Benny Molowny Thomas](https://github.com/VirtueMe) <sub>&#64;VirtueMe</sub> | **769** | #115 |
+| 10 | [Benny Molowny Thomas](https://github.com/VirtueMe) <sub>&#64;VirtueMe</sub> | **769** | #116 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,395 of 2,447 discovered developers (1,052 awaiting measurement).
+- **Measured:** 1,395 of 2,460 discovered developers (1,065 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 167 in round 1.

@@ -144,11 +144,11 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/sadespresso"><img src="https://avatars.githubusercontent.com/u/51638223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadespresso"><b>Батмэнд Ганбаатар</b></a><br><sub>&#64;sadespresso · 26 followers</sub></td>
-<td align="right"><b>1,045</b></td>
-<td align="right">915</td>
-<td align="right">109</td>
+<td align="right"><b>1,228</b></td>
+<td align="right">1,097</td>
+<td align="right">110</td>
 <td align="right">7</td>
-<td align="right">8</td>
+<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -1055,19 +1055,19 @@
 | 219 | [Altanbagana](https://github.com/altanbgn) <sub>&#64;altanbgn</sub> | **76** | 73 | 1 | 0 | 0 |
 | 220 | [Ch.Erdenedari](https://github.com/Daria61) <sub>&#64;Daria61</sub> | **76** | 63 | 3 | 0 | 4 |
 | 221 | [Oyunsur3n](https://github.com/Oyunsur3n) <sub>&#64;Oyunsur3n</sub> | **76** | 41 | 4 | 7 | 7 |
-| 222 | [Ankhbayasgalan Davaadorj](https://github.com/anhbaysgalan1) <sub>&#64;anhbaysgalan1</sub> | **74** | 64 | 2 | 0 | 1 |
-| 223 | [Koko](https://github.com/devkokoape) <sub>&#64;devkokoape</sub> | **72** | 64 | 1 | 0 | 0 |
-| 224 | [Temuujin Munkhtulga](https://github.com/TemuujinTMJ) <sub>&#64;TemuujinTMJ</sub> | **71** | 69 | 0 | 0 | 0 |
-| 225 | [iqumorus](https://github.com/iqumorus) <sub>&#64;iqumorus</sub> | **70** | 66 | 0 | 0 | 0 |
-| 226 | [Telmen Enkhtuvshin](https://github.com/telmen87) <sub>&#64;telmen87</sub> | **70** | 65 | 1 | 0 | 1 |
-| 227 | [Orchlon](https://github.com/0Orchlon) <sub>&#64;0Orchlon</sub> | **70** | 64 | 3 | 0 | 0 |
-| 228 | [Lkhagvasuren](https://github.com/Lhagvaa0102) <sub>&#64;Lhagvaa0102</sub> | **70** | 61 | 7 | 0 | 0 |
-| 229 | [Bilguun Bayarsaikhan](https://github.com/PULEC755) <sub>&#64;PULEC755</sub> | **70** | 56 | 0 | 0 | 0 |
-| 230 | [Лувсанням](https://github.com/iluvya-bb) <sub>&#64;iluvya-bb</sub> | **69** | 68 | 0 | 0 | 0 |
-| 231 | [Ebo](https://github.com/ebokoo) <sub>&#64;ebokoo</sub> | **68** | 54 | 7 | 0 | 0 |
-| 232 | [Munkhbat.E](https://github.com/Mattbillion) <sub>&#64;Mattbillion</sub> | **68** | 51 | 16 | 1 | 0 |
-| 233 | [BG](https://github.com/gbatkhuyag) <sub>&#64;gbatkhuyag</sub> | **68** | 30 | 27 | 0 | 8 |
-| 234 | [Munkh-Altai](https://github.com/munkh-altai) <sub>&#64;munkh-altai</sub> | **67** | 67 | 0 | 0 | 0 |
+| 222 | [Munkh-Altai](https://github.com/munkh-altai) <sub>&#64;munkh-altai</sub> | **75** | 75 | 0 | 0 | 0 |
+| 223 | [Ankhbayasgalan Davaadorj](https://github.com/anhbaysgalan1) <sub>&#64;anhbaysgalan1</sub> | **74** | 64 | 2 | 0 | 1 |
+| 224 | [Koko](https://github.com/devkokoape) <sub>&#64;devkokoape</sub> | **72** | 64 | 1 | 0 | 0 |
+| 225 | [Temuujin Munkhtulga](https://github.com/TemuujinTMJ) <sub>&#64;TemuujinTMJ</sub> | **71** | 69 | 0 | 0 | 0 |
+| 226 | [iqumorus](https://github.com/iqumorus) <sub>&#64;iqumorus</sub> | **70** | 66 | 0 | 0 | 0 |
+| 227 | [Telmen Enkhtuvshin](https://github.com/telmen87) <sub>&#64;telmen87</sub> | **70** | 65 | 1 | 0 | 1 |
+| 228 | [Orchlon](https://github.com/0Orchlon) <sub>&#64;0Orchlon</sub> | **70** | 64 | 3 | 0 | 0 |
+| 229 | [Lkhagvasuren](https://github.com/Lhagvaa0102) <sub>&#64;Lhagvaa0102</sub> | **70** | 61 | 7 | 0 | 0 |
+| 230 | [Bilguun Bayarsaikhan](https://github.com/PULEC755) <sub>&#64;PULEC755</sub> | **70** | 56 | 0 | 0 | 0 |
+| 231 | [Лувсанням](https://github.com/iluvya-bb) <sub>&#64;iluvya-bb</sub> | **69** | 68 | 0 | 0 | 0 |
+| 232 | [Ebo](https://github.com/ebokoo) <sub>&#64;ebokoo</sub> | **68** | 54 | 7 | 0 | 0 |
+| 233 | [Munkhbat.E](https://github.com/Mattbillion) <sub>&#64;Mattbillion</sub> | **68** | 51 | 16 | 1 | 0 |
+| 234 | [BG](https://github.com/gbatkhuyag) <sub>&#64;gbatkhuyag</sub> | **68** | 30 | 27 | 0 | 8 |
 | 235 | [Dashzeveg Galbadrakh](https://github.com/dashzeveg) <sub>&#64;dashzeveg</sub> | **67** | 63 | 0 | 0 | 0 |
 | 236 | [Delgersaikhan Bayarsaikhan](https://github.com/Deegii0629) <sub>&#64;Deegii0629</sub> | **67** | 58 | 9 | 0 | 0 |
 | 237 | [Delgermurun Munkhbat](https://github.com/dlgrmrn09) <sub>&#64;dlgrmrn09</sub> | **67** | 56 | 1 | 0 | 0 |
@@ -1517,8 +1517,8 @@
 | 665 | [Tuwshuukuu](https://github.com/Tuwshuukuu) <sub>&#64;Tuwshuukuu</sub> | **4** | 3 | 0 | 0 | 0 |
 | 666 | [shinobi](https://github.com/Udvalg) <sub>&#64;Udvalg</sub> | **4** | 2 | 0 | 0 | 0 |
 | 667 | [Khamchunovog](https://github.com/xesun) <sub>&#64;xesun</sub> | **4** | 2 | 0 | 0 | 0 |
-| 668 | [Tugs](https://github.com/tugsjavkhlan) <sub>&#64;tugsjavkhlan</sub> | **4** | 2 | 0 | 0 | 0 |
-| 669 | [Buyantogtokh Bekhbayar](https://github.com/kamikaze0612) <sub>&#64;kamikaze0612</sub> | **4** | 2 | 0 | 0 | 0 |
+| 668 | [Buyantogtokh Bekhbayar](https://github.com/kamikaze0612) <sub>&#64;kamikaze0612</sub> | **4** | 2 | 0 | 0 | 0 |
+| 669 | [Tugs](https://github.com/tugsjavkhlan) <sub>&#64;tugsjavkhlan</sub> | **4** | 2 | 0 | 0 | 0 |
 | 670 | [Melanzue](https://github.com/Melanzue) <sub>&#64;Melanzue</sub> | **4** | 2 | 0 | 0 | 1 |
 | 671 | [Bayasgalan .B](https://github.com/algorithm-developer) <sub>&#64;algorithm-developer</sub> | **4** | 1 | 2 | 0 | 0 |
 | 672 | [GanzorigB](https://github.com/ganzoriggnz) <sub>&#64;ganzoriggnz</sub> | **4** | 1 | 0 | 0 | 0 |

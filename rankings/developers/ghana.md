@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/doetotime"><img src="https://avatars.githubusercontent.com/u/43518001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doetotime"><b>Eden</b></a><br><sub>&#64;doetotime</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">19</td>
-<td><sub>Accra</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/eyedol"><img src="https://avatars.githubusercontent.com/u/73175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyedol"><b>Henry Addo</b></a><br><sub>&#64;eyedol</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">74</td>
 <td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/doetotime"><img src="https://avatars.githubusercontent.com/u/43518001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doetotime"><b>Eden</b></a><br><sub>&#64;doetotime</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">19</td>
+<td><sub>Accra</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

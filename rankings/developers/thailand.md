@@ -619,16 +619,16 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/svnlto"><img src="https://avatars.githubusercontent.com/u/103989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svnlto"><b>Sven Lito</b></a><br><sub>&#64;svnlto</sub></td>
+<td><a href="https://github.com/earthchie"><img src="https://avatars.githubusercontent.com/u/7013039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/earthchie"><b>Thanarat Kuawattanaphan</b></a><br><sub>&#64;earthchie</sub></td>
 <td align="right"><b>249</b></td>
-<td align="right">11</td>
+<td align="right">70</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/earthchie"><img src="https://avatars.githubusercontent.com/u/7013039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/earthchie"><b>Thanarat Kuawattanaphan</b></a><br><sub>&#64;earthchie</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">70</td>
+<td><a href="https://github.com/svnlto"><img src="https://avatars.githubusercontent.com/u/103989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svnlto"><b>Sven Lito</b></a><br><sub>&#64;svnlto</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">11</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -962,7 +962,7 @@
 | 320 | [Wasawat Somno](https://github.com/dodadoa) <sub>&#64;dodadoa</sub> | **96** | 71 | <sub>Bangkok, Thailand</sub> |
 | 321 | [Worralop Srichainont](https://github.com/reisenx) <sub>&#64;reisenx</sub> | **96** | 32 | <sub>Nonthaburi, Thailand</sub> |
 | 322 | [Krid Heprakhone](https://github.com/riflowth) <sub>&#64;riflowth</sub> | **96** | 16 | <sub>Bangkok, Thailand</sub> |
-| 323 | [Yuttakhan B.](https://github.com/badgooooor) <sub>&#64;badgooooor</sub> | **95** | 209 | <sub>Bangkok, Thailand</sub> |
+| 323 | [Yuttakhan B.](https://github.com/badgooooor) <sub>&#64;badgooooor</sub> | **95** | 211 | <sub>Bangkok, Thailand</sub> |
 | 324 | [Saran Tanpituckpong ✔️](https://github.com/gluons) <sub>&#64;gluons</sub> | **95** | 71 | <sub>Bangkok, Thailand</sub> |
 | 325 | [Kosate Limpongsa](https://github.com/neungkl) <sub>&#64;neungkl</sub> | **95** | 58 | <sub>Thailand</sub> |
 | 326 | [&#95;MadNess](https://github.com/jjentaa) <sub>&#64;jjentaa</sub> | **95** | 46 | <sub>Bangkok, Thailand</sub> |

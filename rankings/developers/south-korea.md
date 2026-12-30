@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/chris-chris"><img src="https://avatars.githubusercontent.com/u/3013964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris-chris"><b>Chris Hoyean Song</b></a><br><sub>&#64;chris-chris</sub></td>
-<td align="right"><b>791</b></td>
-<td align="right">192</td>
-<td><sub>Korea</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/arter97"><img src="https://avatars.githubusercontent.com/u/5400990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arter97"><b>Juhyung Park</b></a><br><sub>&#64;arter97</sub></td>
 <td align="right"><b>790</b></td>
 <td align="right">227</td>
 <td><sub>Daegu, South Korea</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/chris-chris"><img src="https://avatars.githubusercontent.com/u/3013964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chris-chris"><b>Chris Hoyean Song</b></a><br><sub>&#64;chris-chris</sub></td>
+<td align="right"><b>790</b></td>
+<td align="right">192</td>
+<td><sub>Korea</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -761,7 +761,7 @@
 | 127 | [Amin Hasanov](https://github.com/aminhesenov) <sub>&#64;aminhesenov</sub> | **71** | 57 | <sub>Baku, Azerbaijan</sub> |
 | 128 | [Theyka](https://github.com/Theyka) <sub>&#64;Theyka</sub> | **71** | 7 | <sub>Azerbaijan</sub> |
 | 129 | [Axmed Axmedov](https://github.com/axmed97) <sub>&#64;axmed97</sub> | **70** | 82 | <sub>Azerbaijan</sub> |
-| 130 | [Orkhan](https://github.com/orkhanfarmanli) <sub>&#64;orkhanfarmanli</sub> | **70** | 48 | <sub>Azerbaijan</sub> |
+| 130 | [Orkhan](https://github.com/orkhanfarmanli) <sub>&#64;orkhanfarmanli</sub> | **70** | 45 | <sub>Azerbaijan</sub> |
 | 131 | [Ali Aghayev](https://github.com/AliAghayev132) <sub>&#64;AliAghayev132</sub> | **70** | 38 | <sub>Azerbaijan, Baku</sub> |
 | 132 | [Hikmat Rajabli](https://github.com/iamrajabli) <sub>&#64;iamrajabli</sub> | **70** | 21 | <sub>Azerbaijan, Baku</sub> |
 | 133 | [range79](https://github.com/range79) <sub>&#64;range79</sub> | **69** | 31 | <sub>Azerbaijan/Lenkaran</sub> |
@@ -787,13 +787,13 @@
 | 153 | [Elchin](https://github.com/elchin-jafar) <sub>&#64;elchin-jafar</sub> | **65** | 36 | <sub>Azerbaijan</sub> |
 | 154 | [Shamkhal Guliyev](https://github.com/shamxal) <sub>&#64;shamxal</sub> | **65** | 20 | <sub>Baku, Azerbaijan</sub> |
 | 155 | [Naila Hashimova](https://github.com/nailiya-2003) <sub>&#64;nailiya-2003</sub> | **64** | 84 | <sub>Baku, Azerbaijan</sub> |
-| 156 | [Sabina](https://github.com/sa3ina) <sub>&#64;sa3ina</sub> | **64** | 50 | <sub>Azerbaijan</sub> |
-| 157 | [agakhansr](https://github.com/agakhansr) <sub>&#64;agakhansr</sub> | **64** | 41 | <sub>Azerbaijan, Baku⚡</sub> |
-| 158 | [Bootcamp](https://github.com/CodeAcademyTeam) <sub>&#64;CodeAcademyTeam</sub> | **63** | 19 | <sub>Azerbaijan</sub> |
-| 159 | [Humay Bilgehan](https://github.com/M-Humay) <sub>&#64;M-Humay</sub> | **63** | 19 | <sub>Baku Azerbaijan</sub> |
-| 160 | [Elmar Abdulkarimov](https://github.com/elmar8287) <sub>&#64;elmar8287</sub> | **62** | 99 | <sub>Baku, Azerbaijan</sub> |
-| 161 | [Aykhan Huseyn](https://github.com/aykhanhuseyn) <sub>&#64;aykhanhuseyn</sub> | **62** | 87 | <sub>Ganja, Azerbaijan</sub> |
-| 162 | [Narmin Aliyeva](https://github.com/NarminGale) <sub>&#64;NarminGale</sub> | **62** | 53 | <sub>Baku, Azerbaijan</sub> |
+| 156 | [agakhansr](https://github.com/agakhansr) <sub>&#64;agakhansr</sub> | **64** | 41 | <sub>Azerbaijan, Baku⚡</sub> |
+| 157 | [Bootcamp](https://github.com/CodeAcademyTeam) <sub>&#64;CodeAcademyTeam</sub> | **63** | 19 | <sub>Azerbaijan</sub> |
+| 158 | [Humay Bilgehan](https://github.com/M-Humay) <sub>&#64;M-Humay</sub> | **63** | 19 | <sub>Baku Azerbaijan</sub> |
+| 159 | [Elmar Abdulkarimov](https://github.com/elmar8287) <sub>&#64;elmar8287</sub> | **62** | 99 | <sub>Baku, Azerbaijan</sub> |
+| 160 | [Aykhan Huseyn](https://github.com/aykhanhuseyn) <sub>&#64;aykhanhuseyn</sub> | **62** | 87 | <sub>Ganja, Azerbaijan</sub> |
+| 161 | [Narmin Aliyeva](https://github.com/NarminGale) <sub>&#64;NarminGale</sub> | **62** | 53 | <sub>Baku, Azerbaijan</sub> |
+| 162 | [Sabina](https://github.com/sa3ina) <sub>&#64;sa3ina</sub> | **62** | 50 | <sub>Azerbaijan</sub> |
 | 163 | [Rasul Huseynov](https://github.com/rasulhsn) <sub>&#64;rasulhsn</sub> | **62** | 10 | <sub>Baku, Azerbaijan</sub> |
 | 164 | [Anar Safarov](https://github.com/anarsafar) <sub>&#64;anarsafar</sub> | **62** | 1 | <sub>Azerbaijan Baku</sub> |
 | 165 | [Anar](https://github.com/shusiniski) <sub>&#64;shusiniski</sub> | **61** | 125 | <sub>Azerbaijan</sub> |

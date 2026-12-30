@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarmo"><b>Rui Carmo</b></a><br><sub>&#64;rcarmo</sub></td>
-<td align="right"><b>755</b></td>
+<td align="right"><b>756</b></td>
 <td align="right">446</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -754,7 +754,7 @@
 | 120 | [Francisco Madeira](https://github.com/xiCO2k) <sub>&#64;xiCO2k</sub> | **322** | 145 | <sub>Portugal</sub> |
 | 121 | [Enivaldo Queiroz](https://github.com/enivaldoqueiroz) <sub>&#64;enivaldoqueiroz</sub> | **320** | 100 | <sub>Portugal - Lisbon</sub> |
 | 122 | [André Restivo](https://github.com/arestivo) <sub>&#64;arestivo</sub> | **320** | 57 | <sub>Porto, Portugal</sub> |
-| 123 | [Bruno Mikoski](https://github.com/brunomikoski) <sub>&#64;brunomikoski</sub> | **317** | 36 | <sub>Lisbon - Portugal</sub> |
+| 123 | [Bruno Mikoski](https://github.com/brunomikoski) <sub>&#64;brunomikoski</sub> | **315** | 36 | <sub>Lisbon - Portugal</sub> |
 | 124 | [Tim Sutton](https://github.com/timlinux) <sub>&#64;timlinux</sub> | **314** | 110 | <sub>Portugal</sub> |
 | 125 | [Thibault Houdon](https://github.com/ThibH) <sub>&#64;ThibH</sub> | **313** | 28 | <sub>Portugal</sub> |
 | 126 | [Pedro Melo](https://github.com/melo) <sub>&#64;melo</sub> | **311** | 224 | <sub>Figueira da Foz, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

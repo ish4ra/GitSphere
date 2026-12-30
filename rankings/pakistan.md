@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;397k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;397k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PK.json">JSON</a>
 
 </div>
 
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/Ekaterinayoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ekaterinayoung/elektron-transfer"><b>Ekaterinayoung/elektron-transfer</b></a><br><sub>For DJs and producers managing song libraries, Elektron Transfer is the Windows app that moves samples and projects bet…</sub></td>
+<td align="right"><b>744</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><img src="https://github.com/udaytran6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/udaytran6/vir2-world-impact"><b>udaytran6/vir2-world-impact</b></a><br><sub>Tracks and visualizes multi-sector sustainability impact across supply chains, facilities and product portfolios with V…</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><img src="https://github.com/thembab1999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thembab1999/heavyocity-mosaic-keys"><b>thembab1999/heavyocity-mosaic-keys</b></a><br><sub>For composers scoring to picture, Heavyocity Mosaic Keys is the Windows instrument that layers hybrid keyboard textures…</sub></td>
+<td align="right"><b>738</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/rehmatworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rehmatworks/gplaydl"><b>rehmatworks/gplaydl</b></a><br><sub>Command Line Google Play APK downloader. Download APK files to your PC directly from Google Play Store.</sub></td>
 <td align="right"><b>729</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/WaEnhancerX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WaEnhancerX/WaEnhancer"><b>WaEnhancerX/WaEnhancer</b></a><br><sub>WhatsApp tools for Android</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">27</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mahrtayyab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahrtayyab/tweety"><b>mahrtayyab/tweety</b></a><br><sub>Twitter Scraper</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/mwajeeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwajeeh/AnimationsPlayground"><b>mwajeeh/AnimationsPlayground</b></a><br><sub>This repo is an attempt to implement a complex animation</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">106</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/RizwanMunawar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RizwanMunawar/yolov7-object-tracking"><b>RizwanMunawar/yolov7-object-tracking</b></a><br><sub>YOLOv7 Object Tracking Using PyTorch, OpenCV and Sort Tracking</sub></td>
 <td align="right"><b>654</b></td>
 <td align="right">175</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/waseefakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waseefakhtar/dose-android"><b>waseefakhtar/dose-android</b></a><br><sub>💊⏰ Dose is a medication reminder app for Android, built entirely using Kotlin and Jetpack Compose with MVVM + Clean Ar…</sub></td>
 <td align="right"><b>634</b></td>
 <td align="right">107</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/wyounas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wyounas/homer"><b>wyounas/homer</b></a><br><sub>Homer, a text analyser in Python, can help make your text more clear, simple and useful for your readers.</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">35</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/umarz317.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umarz317/WatchPointer"><b>umarz317/WatchPointer</b></a><br><sub>Use your Apple Watch as a pointer for your Mac. Point to move, tap to click, hold to drag.</sub></td>
-<td align="right"><b>616</b></td>
-<td align="right">51</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Razee4315.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Razee4315/Paperling"><b>Razee4315/Paperling</b></a><br><sub>A minimal, distraction-free markdown editor built with Tauri, React, and TypeScript</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">46</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Ekaterinayoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ekaterinayoung/elektron-transfer"><b>Ekaterinayoung/elektron-transfer</b></a><br><sub>For DJs and producers managing song libraries, Elektron Transfer is the Windows app that moves samples and projects bet…</sub></td>
-<td align="right"><b>611</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -733,18 +733,18 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 26 | ████████ | 83k | #4 <a href="https://github.com/FareedKhan-dev/train-llm-from-scratch">FareedKhan-dev/train-llm-from-scratch</a> |
-| TypeScript | 14 | ████▎ | 52k | #3 <a href="https://github.com/streetwriters/notesnook">streetwriters/notesnook</a> |
+| TypeScript | 13 | ████ | 51k | #3 <a href="https://github.com/streetwriters/notesnook">streetwriters/notesnook</a> |
 | No language detected | 9 | ██▊ | 43k | #2 <a href="https://github.com/farhanashrafdev/90DaysOfCyberSecurity">farhanashrafdev/90DaysOfCyberSecurity</a> |
 | JavaScript | 7 | ██▏ | 25k | #12 <a href="https://github.com/AhmadHassan-BTed/SilentSniffer">AhmadHassan-BTed/SilentSniffer</a> |
 | Kotlin | 6 | █▉ | 19k | #17 <a href="https://github.com/AhmadHassan-BTed/AhSilence">AhmadHassan-BTed/AhSilence</a> |
 | C++ | 5 | █▌ | 14k | #18 <a href="https://github.com/AhmadHassan-BTed/CursedTomorrow">AhmadHassan-BTed/CursedTomorrow</a> |
 | Jupyter Notebook | 5 | █▌ | 12k | #19 <a href="https://github.com/FareedKhan-dev/all-agentic-architectures">FareedKhan-dev/all-agentic-architectures</a> |
+| Rust | 4 | █▎ | 8.1k | #10 <a href="https://github.com/AhmadHassan-BTed/OpenHeart">AhmadHassan-BTed/OpenHeart</a> |
 | PHP | 4 | █▎ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
-| Swift | 4 | █▎ | 3.7k | #68 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
 | HTML | 3 | ▉ | 92k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
+| Swift | 3 | ▉ | 3.1k | #68 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |
 | Java | 3 | ▉ | 2.9k | #61 <a href="https://github.com/wajahatkarim3/EasyFlipView">wajahatkarim3/EasyFlipView</a> |
 | C | 2 | ▋ | 15k | #5 <a href="https://github.com/FareedKhan-dev/kimi-k3-in-c">FareedKhan-dev/kimi-k3-in-c</a> |
-| Rust | 2 | ▋ | 6.5k | #10 <a href="https://github.com/AhmadHassan-BTed/OpenHeart">AhmadHassan-BTed/OpenHeart</a> |
 | CSS | 2 | ▋ | 4.8k | #37 <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite">AhmadHassan-BTed/PortfolioWebsite</a> |
 | C# | 2 | ▋ | 3.7k | #45 <a href="https://github.com/AhmadHassan-BTed/AuraEconomy">AhmadHassan-BTed/AuraEconomy</a> |
 | QML | 1 | ▎ | 4.5k | #30 <a href="https://github.com/AhmadHassan-BTed/LichArch">AhmadHassan-BTed/LichArch</a> |
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 611 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 628 stars; 149 attributed candidates are tracked.
 - 113 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

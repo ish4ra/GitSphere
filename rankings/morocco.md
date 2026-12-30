@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/anasfik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasfik/openai"><b>anasfik/openai</b></a><br><sub>Unofficial typed Dart and Flutter SDK for the OpenAI API, with streaming, tool calling, multimodal features and OpenAI-…</sub></td>
 <td align="right"><b>666</b></td>
-<td align="right">227</td>
+<td align="right">225</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -262,8 +262,8 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>An advanced centralized platform for fetching and managing applications requiring core permissions.</sub></td>
-<td align="right"><b>613</b></td>
+<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>Open-source Android app catalog and APK manager for discovering, installing, and updating Shizuku-compatible applicatio…</sub></td>
+<td align="right"><b>620</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
@@ -748,7 +748,7 @@
 | Ruby | 2 | █▏ | 1.2k | #34 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
 | Dart | 2 | █▏ | 974 | #33 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
-| Kotlin | 1 | ▌ | 613 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| Kotlin | 1 | ▌ | 620 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▌ | 510 | #38 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | C | 1 | ▌ | 467 | #43 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | Swift | 1 | ▌ | 383 | #56 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |

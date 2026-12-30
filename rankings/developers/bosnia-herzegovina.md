@@ -563,24 +563,24 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/viktoracoric"><img src="https://avatars.githubusercontent.com/u/75931137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktoracoric"><b>Viktor-Alojzije Ćorić</b></a><br><sub>&#64;viktoracoric</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">20</td>
-<td><sub>Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/alicmerjem"><img src="https://avatars.githubusercontent.com/u/183868105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicmerjem"><b>Merjem Alić</b></a><br><sub>&#64;alicmerjem</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">17</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Aske21"><img src="https://avatars.githubusercontent.com/u/47534735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aske21"><b>Asim Veledarević</b></a><br><sub>&#64;Aske21</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">24</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/viktoracoric"><img src="https://avatars.githubusercontent.com/u/75931137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktoracoric"><b>Viktor-Alojzije Ćorić</b></a><br><sub>&#64;viktoracoric</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">20</td>
+<td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>

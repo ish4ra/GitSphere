@@ -761,8 +761,8 @@
 | 127 | [Jānis Erdmanis](https://github.com/JanisErdmanis) <sub>&#64;JanisErdmanis</sub> | **44** | 44 | <sub>Latvia</sub> |
 | 128 | [Kristaps Karlsons](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 17 | <sub>Latvia</sub> |
 | 129 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 14 | <sub>Latvia</sub> |
-| 130 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **42** | 72 | <sub>Latvia</sub> |
-| 131 | [IOTechnology](https://github.com/SIA-IOTechnology) <sub>&#64;SIA-IOTechnology</sub> | **42** | 9 | <sub>Latvia</sub> |
+| 130 | [IOTechnology](https://github.com/SIA-IOTechnology) <sub>&#64;SIA-IOTechnology</sub> | **43** | 9 | <sub>Latvia</sub> |
+| 131 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **42** | 72 | <sub>Latvia</sub> |
 | 132 | [Артур Ефимов](https://github.com/kekcleader) <sub>&#64;kekcleader</sub> | **41** | 39 | <sub>Riga</sub> |
 | 133 | [Dmitry Finashkin](https://github.com/DmitryFinashkin) <sub>&#64;DmitryFinashkin</sub> | **41** | 10 | <sub>Riga, Latvia</sub> |
 | 134 | [Karlis Grants](https://github.com/KGrants) <sub>&#64;KGrants</sub> | **41** | 7 | <sub>Riga, Latvia</sub> |
@@ -776,7 +776,7 @@
 | 142 | [Savičs](https://github.com/Exerra) <sub>&#64;Exerra</sub> | **39** | 81 | <sub>Latvia</sub> |
 | 143 | [Pēteris Paikens](https://github.com/PeterisP) <sub>&#64;PeterisP</sub> | **39** | 23 | <sub>Riga, Latvia</sub> |
 | 144 | [ReWoxi](https://github.com/Meinos10) <sub>&#64;Meinos10</sub> | **39** | 19 | <sub>Latvia</sub> |
-| 145 | [Markuss Demidovs](https://github.com/MarkDemidovs) <sub>&#64;MarkDemidovs</sub> | **38** | 28 | <sub>latvia, valmiera</sub> |
+| 145 | [Markuss Demidovs](https://github.com/MarkDemidovs) <sub>&#64;MarkDemidovs</sub> | **38** | 29 | <sub>latvia, valmiera</sub> |
 | 146 | [Triassic](https://github.com/RealTriassic) <sub>&#64;RealTriassic</sub> | **38** | 12 | <sub>Riga, Latvia</sub> |
 | 147 | [Artem Smirnov](https://github.com/urpylka) <sub>&#64;urpylka</sub> | **37** | 182 | <sub>Riga, Latvia</sub> |
 | 148 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **37** | 40 | <sub>Riga, Latvia</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 52 of 136 in round 1.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 55 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

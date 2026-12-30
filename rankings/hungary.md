@@ -556,164 +556,164 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/perryirina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perryirina/klevgrand-squaad"><b>perryirina/klevgrand-squaad</b></a><br><sub>Klevgrand Squaad brings the Swedish plugin maker&#39;s multi-tap delay and modulation engine to Windows, with tempo-synced…</sub></td>
+<td align="right"><b>740</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
 <td align="right"><b>738</b></td>
 <td align="right">42</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
+<td><img src="https://github.com/Raniamendoza1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raniamendoza1993/dassault-isight-2024"><b>Raniamendoza1993/dassault-isight-2024</b></a><br><sub>Dassault Isight 2024 is a process integration and design optimization platform for Windows. Includes workflow automatio…</sub></td>
+<td align="right"><b>737</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/SwCrypt"><b>soyersoyer/SwCrypt</b></a><br><sub>RSA public/private key generation, RSA, AES encryption/decryption, RSA sign/verify in Swift with CommonCrypto in iOS an…</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">119</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/azazdeaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azazdeaz/react-gsap-enhancer"><b>azazdeaz/react-gsap-enhancer</b></a><br><sub>Use the full power of React and GSAP together</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Roverr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roverr/rtsp-stream"><b>Roverr/rtsp-stream</b></a> <sub>archived</sub><br><sub>Out of box solution for RTSP - HLS live stream transcoding. Makes RTSP easy to play in browsers.</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">167</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/RobertoBenjami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertoBenjami/stm32_graphics_display_drivers"><b>RobertoBenjami/stm32&#95;graphics&#95;display&#95;drivers</b></a><br><sub>STM32 LCD drivers (currently: spi(dma), gpio, fsmc(dma), st7735, st7783, ili9325, ili9328, ili9341, ili9486, ili9488, h…</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">123</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">28</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/softwaretailoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/softwaretailoring/wheelnav"><b>softwaretailoring/wheelnav</b></a><br><sub>Animated wheel navigation JavaScript library based on Raphaël.js (SVG/VML). It can be a pie menu (radial menu, circular…</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">98</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/adamtheone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamtheone/canDrive"><b>adamtheone/canDrive</b></a><br><sub>Tools for hacking your car</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">179</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/vbence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbence/stream-m"><b>vbence/stream-m</b></a><br><sub>An HTML5-compatible live streaming server supporting the WebM and H.264 formats.</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">139</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/balzss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balzss/luxbar"><b>balzss/luxbar</b></a> <sub>archived</sub><br><sub>:cocktail: Featherweight, Responsive, CSS Only Navigation Bar</sub></td>
 <td align="right"><b>691</b></td>
 <td align="right">56</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ZeeCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeeCoder/use-resize-observer"><b>ZeeCoder/use-resize-observer</b></a><br><sub>A React hook that allows you to use a ResizeObserver to measure an element&#39;s size.</sub></td>
 <td align="right"><b>683</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/akarnokd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akarnokd/RxJavaExtensions"><b>akarnokd/RxJavaExtensions</b></a><br><sub>RxJava 4.x extra sources, operators and components and ports of many 1.x companion libraries.</sub></td>
 <td align="right"><b>679</b></td>
 <td align="right">50</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mirzemehdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mirzemehdi/KMPNotifier"><b>mirzemehdi/KMPNotifier</b></a><br><sub>Kotlin Multiplatform Push Notification Library targetting android, iOS, Desktop and Web (JS and Wasm)</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">47</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/omnom"><b>asciimoo/omnom</b></a><br><sub>A web content preservation service</sub></td>
 <td align="right"><b>674</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Hacklone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hacklone/private-bower"><b>Hacklone/private-bower</b></a><br><sub>A simple private bower registry</sub></td>
 <td align="right"><b>659</b></td>
 <td align="right">127</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/balintkissdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balintkissdev/awesome-dos"><b>balintkissdev/awesome-dos</b></a><br><sub>Curated list of references for development of DOS applications.</sub></td>
 <td align="right"><b>655</b></td>
 <td align="right">39</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/JSModeler"><b>kovacsv/JSModeler</b></a><br><sub>A JavaScript framework to create and visualize 3D models.</sub></td>
 <td align="right"><b>651</b></td>
 <td align="right">121</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/axodox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axodox/axodox-machinelearning"><b>axodox/axodox-machinelearning</b></a><br><sub>This repository contains a pure C++ ONNX implementation of multiple offline AI models, such as StableDiffusion (1.5 and…</sub></td>
 <td align="right"><b>633</b></td>
 <td align="right">41</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/VoidXH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VoidXH/Cavern"><b>VoidXH/Cavern</b></a><br><sub>Object-based audio engine and codec pack with Dolby Atmos rendering, room correction, HRTF, one-click Unity audio takeo…</sub></td>
-<td align="right"><b>625</b></td>
+<td align="right"><b>626</b></td>
 <td align="right">49</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/kripod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kripod/otion"><b>kripod/otion</b></a><br><sub>Atomic CSS-in-JS with a featherweight runtime</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/istvan-ujjmeszaros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/istvan-ujjmeszaros/bootstrap-duallistbox"><b>istvan-ujjmeszaros/bootstrap-duallistbox</b></a><br><sub>Bootstrap Dual Listbox</sub></td>
-<td align="right"><b>624</b></td>
+<td align="right"><b>623</b></td>
 <td align="right">260</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ikennamitchell1709.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ikennamitchell1709/lightwright"><b>ikennamitchell1709/lightwright</b></a><br><sub>Lightwright; entertainment lighting documentation for the Windows desktop; fixture schedules, paperwork and data exchan…</sub></td>
-<td align="right"><b>611</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/perryirina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perryirina/klevgrand-squaad"><b>perryirina/klevgrand-squaad</b></a><br><sub>Klevgrand Squaad brings the Swedish plugin maker&#39;s multi-tap delay and modulation engine to Windows, with tempo-synced…</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -745,9 +745,9 @@
 | Tcl | 2 | █ | 3.4k | #17 <a href="https://github.com/rdbende/Sun-Valley-ttk-theme">rdbende/Sun-Valley-ttk-theme</a> |
 | PHP | 2 | █ | 1.7k | #46 <a href="https://github.com/hisorange/browser-detect">hisorange/browser-detect</a> |
 | Shell | 2 | █ | 1.7k | #56 <a href="https://github.com/coderofsalvation/kanban.bash">coderofsalvation/kanban.bash</a> |
+| Rust | 2 | █ | 1.5k | #77 <a href="https://github.com/perryirina/klevgrand-squaad">perryirina/klevgrand-squaad</a> |
 | Kotlin | 2 | █ | 1.5k | #69 <a href="https://github.com/Hexworks/zircon">Hexworks/zircon</a> |
 | CSS | 2 | █ | 1.5k | #73 <a href="https://github.com/asciimoo/cssplot">asciimoo/cssplot</a> |
-| Rust | 2 | █ | 1.2k | #98 <a href="https://github.com/ikennamitchell1709/lightwright">ikennamitchell1709/lightwright</a> |
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |
 | Objective-C | 1 | ▌ | 1.3k | #41 <a href="https://github.com/milgra/macmediakeyforwarder">milgra/macmediakeyforwarder</a> |
 | Dockerfile | 1 | ▌ | 1.2k | #44 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 609 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 609 stars; 149 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -798,7 +798,7 @@
 | 164 | [Denys Dinkevych](https://github.com/SourcingDenis) <sub>&#64;SourcingDenis</sub> | **255** | 213 | <sub>Ukraine, Kyiv</sub> |
 | 165 | [Volodymyr Yahello](https://github.com/vyahello) <sub>&#64;vyahello</sub> | **255** | 112 | <sub>Ukraine, Lviv</sub> |
 | 166 | [Alex Root Junior](https://github.com/JrooTJunior) <sub>&#64;JrooTJunior</sub> | **253** | 15 | <sub>Ukraine, Kyiv</sub> |
-| 167 | [Tiar](https://github.com/Tiarait) <sub>&#64;Tiarait</sub> | **251** | 22 | <sub>Ukraine</sub> |
+| 167 | [Tiar](https://github.com/Tiarait) <sub>&#64;Tiarait</sub> | **252** | 22 | <sub>Ukraine</sub> |
 | 168 | [GavdzinskyiVeacheslav](https://github.com/GavdzinskyiVeacheslav) <sub>&#64;GavdzinskyiVeacheslav</sub> | **246** | 42 | <sub>Ukraine (Odessa)</sub> |
 | 169 | [Koitharu](https://github.com/Koitharu) <sub>&#64;Koitharu</sub> | **246** | 17 | <sub>Ukraine</sub> |
 | 170 | [Nadya Hristuk](https://github.com/NadyaHristuk) <sub>&#64;NadyaHristuk</sub> | **244** | 89 | <sub>Kyiv, Ukraine</sub> |

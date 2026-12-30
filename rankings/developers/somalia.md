@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -773,14 +773,14 @@
 | 139 | [Abdulshakur Ahmed](https://github.com/hanadderia) <sub>&#64;hanadderia</sub> | **19** | 4 | <sub>Mogadishu, Somalia</sub> |
 | 140 | [Mohamed Muhudin](https://github.com/Haashimi) <sub>&#64;Haashimi</sub> | **18** | 64 | <sub>mogadishu somalia</sub> |
 | 141 | [Sir Ayub](https://github.com/Sir-ayuub) <sub>&#64;Sir-ayuub</sub> | **18** | 45 | <sub>Somalia</sub> |
-| 142 | [Fadumo Abdirahman Ali](https://github.com/faatima30) <sub>&#64;faatima30</sub> | **18** | 37 | <sub>Mogadishu Somalia</sub> |
-| 143 | [Ahmed&#95;hefow](https://github.com/hefow) <sub>&#64;hefow</sub> | **18** | 31 | <sub>mogadishu</sub> |
-| 144 | [aden mohamoud](https://github.com/shaybka) <sub>&#64;shaybka</sub> | **18** | 27 | <sub>Galkio-somalia</sub> |
-| 145 | [Mohamed Abdirahman](https://github.com/monadaara) <sub>&#64;monadaara</sub> | **18** | 25 | <sub>Mogadishu-Somalia</sub> |
-| 146 | [Ayanle](https://github.com/ducesane) <sub>&#64;ducesane</sub> | **18** | 16 | <sub>Somalia , Mogadishu</sub> |
-| 147 | [Somali-Hacker](https://github.com/Somali-Hacker) <sub>&#64;Somali-Hacker</sub> | **18** | 11 | <sub>Somalia</sub> |
-| 148 | [Sadaq Elmi](https://github.com/SadaqElmi) <sub>&#64;SadaqElmi</sub> | **17** | 53 | <sub>Mogadishu-Somalia</sub> |
-| 149 | [Hafsa Hassan Ahmed](https://github.com/hafsahassan23) <sub>&#64;hafsahassan23</sub> | **17** | 50 | <sub>Mogadishu-Somalia</sub> |
+| 142 | [Ahmed&#95;hefow](https://github.com/hefow) <sub>&#64;hefow</sub> | **18** | 31 | <sub>mogadishu</sub> |
+| 143 | [aden mohamoud](https://github.com/shaybka) <sub>&#64;shaybka</sub> | **18** | 27 | <sub>Galkio-somalia</sub> |
+| 144 | [Mohamed Abdirahman](https://github.com/monadaara) <sub>&#64;monadaara</sub> | **18** | 25 | <sub>Mogadishu-Somalia</sub> |
+| 145 | [Ayanle](https://github.com/ducesane) <sub>&#64;ducesane</sub> | **18** | 16 | <sub>Somalia , Mogadishu</sub> |
+| 146 | [Somali-Hacker](https://github.com/Somali-Hacker) <sub>&#64;Somali-Hacker</sub> | **18** | 11 | <sub>Somalia</sub> |
+| 147 | [Sadaq Elmi](https://github.com/SadaqElmi) <sub>&#64;SadaqElmi</sub> | **17** | 53 | <sub>Mogadishu-Somalia</sub> |
+| 148 | [Hafsa Hassan Ahmed](https://github.com/hafsahassan23) <sub>&#64;hafsahassan23</sub> | **17** | 50 | <sub>Mogadishu-Somalia</sub> |
+| 149 | [Fadumo Abdirahman Ali](https://github.com/faatima30) <sub>&#64;faatima30</sub> | **17** | 37 | <sub>Mogadishu Somalia</sub> |
 | 150 | [Saed](https://github.com/imsacid) <sub>&#64;imsacid</sub> | **17** | 35 | <sub>Mogadishu, Somalia</sub> |
 | 151 | [Abdimahad Nuur Elmi](https://github.com/Cabdimahad) <sub>&#64;Cabdimahad</sub> | **17** | 31 | <sub>Mogadishu, Banadir, Somalia</sub> |
 | 152 | [Fahad M. A. Albasrawie](https://github.com/fahad-albasrawie) <sub>&#64;fahad-albasrawie</sub> | **17** | 25 | <sub>Somalia</sub> |

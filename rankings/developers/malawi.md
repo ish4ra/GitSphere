@@ -367,45 +367,45 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/bwighane"><img src="https://avatars.githubusercontent.com/u/8758335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwighane"><b>Bwighane Clive Mwalwanda</b></a><br><sub>&#64;bwighane</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">66</td>
+<td><sub>Lilongwe, Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/stanulilic"><img src="https://avatars.githubusercontent.com/u/25522835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stanulilic"><b>Stanley Ulili</b></a><br><sub>&#64;stanulilic</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">32</td>
 <td><sub>Zomba, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Mcnores-Samuel"><img src="https://avatars.githubusercontent.com/u/85863627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcnores-Samuel"><b>Mcnores-Samuel</b></a><br><sub>&#64;Mcnores-Samuel</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">25</td>
 <td><sub>malawi</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Joseph04296"><img src="https://avatars.githubusercontent.com/u/166619391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph04296"><b>Joseph Kamwendo</b></a><br><sub>&#64;Joseph04296</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">12</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Senzenjani"><img src="https://avatars.githubusercontent.com/u/22612518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Senzenjani"><b>Senzenjani Manjawira</b></a><br><sub>&#64;Senzenjani</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">7</td>
 <td><sub>Malawi, Lilongwe, Chilinde Newlines</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Vic073"><img src="https://avatars.githubusercontent.com/u/131202211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vic073"><b>Victor Chilomo</b></a><br><sub>&#64;Vic073</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">25</td>
 <td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/bwighane"><img src="https://avatars.githubusercontent.com/u/8758335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwighane"><b>Bwighane Clive Mwalwanda</b></a><br><sub>&#64;bwighane</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">66</td>
-<td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

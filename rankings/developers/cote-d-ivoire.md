@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/itsketii"><img src="https://avatars.githubusercontent.com/u/260279161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsketii"><b>Kouadio Ketsia Marie-Aude Affoua</b></a><br><sub>&#64;itsketii</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Grand-Bassam, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
@@ -1128,8 +1128,8 @@
 | 486 | [Mariko Oudou](https://github.com/MarikoOudou) <sub>&#64;MarikoOudou</sub> | **3** | 30 | <sub>Abidjan - Côte d&#39;Ivoire</sub> |
 | 487 | [Le.M.V](https://github.com/idevtejmavy) <sub>&#64;idevtejmavy</sub> | **3** | 29 | <sub>Cote d&#39;ivoire, Abidjan, Riviera</sub> |
 | 488 | [Marshall Christ-Trésor](https://github.com/mmct13) <sub>&#64;mmct13</sub> | **3** | 29 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 489 | [Guei Roland](https://github.com/whonby) <sub>&#64;whonby</sub> | **3** | 28 | <sub>Abidjan</sub> |
-| 490 | [Godspeed Sun](https://github.com/SuccessFact) <sub>&#64;SuccessFact</sub> | **3** | 27 | <sub>Abidjan, Ivory Coast</sub> |
+| 489 | [Godspeed Sun](https://github.com/SuccessFact) <sub>&#64;SuccessFact</sub> | **3** | 28 | <sub>Abidjan, Ivory Coast</sub> |
+| 490 | [Guei Roland](https://github.com/whonby) <sub>&#64;whonby</sub> | **3** | 28 | <sub>Abidjan</sub> |
 | 491 | [KONAN SAINT FOURIER ONESYME](https://github.com/Fourier1) <sub>&#64;Fourier1</sub> | **3** | 25 | <sub>Abidjan</sub> |
 | 492 | [Afisu YUSSUF BAMIDELE](https://github.com/afisuyussuf) <sub>&#64;afisuyussuf</sub> | **3** | 23 | <sub>Abidjan</sub> |
 | 493 | [Cerveau70](https://github.com/Cerveau70) <sub>&#64;Cerveau70</sub> | **3** | 23 | <sub>côte d&#39;ivoire</sub> |

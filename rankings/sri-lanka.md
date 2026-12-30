@@ -215,20 +215,20 @@
 <td align="right">28</td>
 <td><img src="https://github.com/IsuruMaduranga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IsuruMaduranga/harness-engineering-101"><b>IsuruMaduranga/harness-engineering-101</b></a><br><sub>Harness Engineering 101 — building AI agents from first principles. The LLM is the brain; the harness is the body.</sub></td>
 <td align="right"><b>687</b></td>
-<td align="right">76</td>
+<td align="right">78</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/nimsandu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimsandu/spicetify-bloom"><b>nimsandu/spicetify-bloom</b></a><br><sub>Spicetify theme inspired by Microsoft&#39;s Fluent Design, Always up-to-date!, A Powerful Theme to Calm your Eyes While Lis…</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>680</b></td>
 <td align="right">55</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/khr898.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khr898/ntfsmac"><b>khr898/ntfsmac</b></a><br><sub>NTFS read/write on Apple Silicon macOS — no kernel extension, no SIP modification.</sub></td>
-<td align="right"><b>675</b></td>
+<td><img src="https://github.com/khr898.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khr898/ntfsmac"><b>khr898/ntfsmac</b></a><br><sub>NTFS read/write on Apple Silicon macOS - no kernel extension, no SIP modification.</sub></td>
+<td align="right"><b>672</b></td>
 <td align="right">24</td>
 <td>Swift</td>
 </tr>
@@ -236,14 +236,14 @@
 <td align="right">31</td>
 <td><img src="https://github.com/m4heshd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4heshd/whatsapp-desktop-dark"><b>m4heshd/whatsapp-desktop-dark</b></a><br><sub>Dark mode for WhatsApp desktop official version (Windows &amp; macOS)</sub></td>
 <td align="right"><b>614</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/nisalgunawardhana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nisalgunawardhana/Github-for-beginners"><b>nisalgunawardhana/Github-for-beginners</b></a><br><sub>Welcome to the GitHub for Beginners practice repository! This repo is designed to help you learn and practice essential…</sub></td>
 <td align="right"><b>608</b></td>
-<td align="right">1,059</td>
+<td align="right">1,060</td>
 <td>—</td>
 </tr>
 <tr>

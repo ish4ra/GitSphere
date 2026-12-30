@@ -528,24 +528,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><img src="https://github.com/AliHaider704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHaider704/wgplus"><b>AliHaider704/wgplus</b></a><br><sub>WireGuard &amp; AmneziaWG 1.5 tunnel for Telegram only on Windows (Zero Admin, Portable, no Wintun/Tailscale conflict) and…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><img src="https://github.com/FinNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FinNLP/fin"><b>FinNLP/fin</b></a><br><sub>🚀 Node.js Natural Language Processor written in TypeScript</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/Payload"><b>Ha3MrX/Payload</b></a><br><sub>Binaries Payloads Web Payloads Scripting Payloads Shellcode</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">9</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/AliHaider704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliHaider704/wgplus"><b>AliHaider704/wgplus</b></a><br><sub>WireGuard &amp; AmneziaWG 1.5 tunnel for Telegram only on Windows (Zero Admin, Portable, no Wintun/Tailscale conflict) and…</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -742,7 +742,7 @@
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | █▉ | 454 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | █▉ | 388 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
-| Java | 4 | █▌ | 260 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
+| Java | 4 | █▌ | 262 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 300 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Svelte | 2 | ▊ | 110 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 42 of 149 in round 2.
+- **Location discovery:** term 45 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

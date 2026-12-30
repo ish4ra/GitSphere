@@ -892,13 +892,13 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Anigulig](https://github.com/Anigulig) <sub>&#64;Anigulig</sub> | **125** | 22 | <sub>New Zealand</sub> |
 | 252 | [Hamish Mackenzie](https://github.com/hamishmack) <sub>&#64;hamishmack</sub> | **124** | 146 | <sub>New Zealand</sub> |
-| 253 | [Daniel Beer](https://github.com/dlbeer) <sub>&#64;dlbeer</sub> | **124** | 18 | <sub>New Zealand</sub> |
-| 254 | [Oli Treadwell (he/him)](https://github.com/olitreadwell) <sub>&#64;olitreadwell</sub> | **123** | 324 | <sub>Te Whanganui-a-Tara Wellington,…</sub> |
-| 255 | [Peter Reutemann](https://github.com/fracpete) <sub>&#64;fracpete</sub> | **123** | 164 | <sub>New Zealand</sub> |
-| 256 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **123** | 97 | <sub>New Zealand</sub> |
-| 257 | [Taslim A Hussain](https://github.com/taslim-a-hussain) <sub>&#64;taslim-a-hussain</sub> | **123** | 89 | <sub>Auckland, New Zealand</sub> |
-| 258 | [Matthaus Woolard](https://github.com/hishnash) <sub>&#64;hishnash</sub> | **123** | 63 | <sub>Alexandra, New Zealand</sub> |
-| 259 | [Alan Grainger](https://github.com/alangrainger) <sub>&#64;alangrainger</sub> | **123** | 39 | <sub>New Zealand</sub> |
+| 253 | [Alan Grainger](https://github.com/alangrainger) <sub>&#64;alangrainger</sub> | **124** | 39 | <sub>New Zealand</sub> |
+| 254 | [Daniel Beer](https://github.com/dlbeer) <sub>&#64;dlbeer</sub> | **124** | 18 | <sub>New Zealand</sub> |
+| 255 | [Oli Treadwell (he/him)](https://github.com/olitreadwell) <sub>&#64;olitreadwell</sub> | **123** | 324 | <sub>Te Whanganui-a-Tara Wellington,…</sub> |
+| 256 | [Peter Reutemann](https://github.com/fracpete) <sub>&#64;fracpete</sub> | **123** | 164 | <sub>New Zealand</sub> |
+| 257 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **123** | 97 | <sub>New Zealand</sub> |
+| 258 | [Taslim A Hussain](https://github.com/taslim-a-hussain) <sub>&#64;taslim-a-hussain</sub> | **123** | 89 | <sub>Auckland, New Zealand</sub> |
+| 259 | [Matthaus Woolard](https://github.com/hishnash) <sub>&#64;hishnash</sub> | **123** | 63 | <sub>Alexandra, New Zealand</sub> |
 | 260 | [Morgan Loomis](https://github.com/morganloomis) <sub>&#64;morganloomis</sub> | **123** | 7 | <sub>New Zealand</sub> |
 | 261 | [Lucas Saldanha](https://github.com/lucassaldanha) <sub>&#64;lucassaldanha</sub> | **122** | 103 | <sub>New Zealand</sub> |
 | 262 | [Mark Derricutt](https://github.com/talios) <sub>&#64;talios</sub> | **122** | 103 | <sub>Auckland, New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

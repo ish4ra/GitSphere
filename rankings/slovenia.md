@@ -255,101 +255,101 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/oldproxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oldproxy/chaos-phoenix-fd-5"><b>oldproxy/chaos-phoenix-fd-5</b></a><br><sub>Chaos Phoenix Fd 5 is Chaos Group&#39;s fluid dynamics simulator for VFX artists, adding particle-body interaction and GPU-…</sub></td>
+<td align="right"><b>735</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/gto76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gto76/linux-cheatsheet"><b>gto76/linux-cheatsheet</b></a><br><sub>Comprehensive Linux Cheatsheet</sub></td>
 <td align="right"><b>734</b></td>
 <td align="right">223</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/jzbontar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jzbontar/mc-cnn"><b>jzbontar/mc-cnn</b></a><br><sub>Stereo Matching by Training a Convolutional Neural Network to Compare Image Patches</sub></td>
 <td align="right"><b>729</b></td>
 <td align="right">223</td>
 <td>Cuda</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Legoless.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Legoless/Alpha"><b>Legoless/Alpha</b></a><br><sub>Next generation debugging framework for iOS</sub></td>
 <td align="right"><b>729</b></td>
 <td align="right">43</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/refaktor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refaktor/rye"><b>refaktor/rye</b></a><br><sub>Programming and interaction language. Flexible about syntax, strict about state.</sub></td>
 <td align="right"><b>725</b></td>
 <td align="right">34</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/aksonov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aksonov/react-native-tabs"><b>aksonov/react-native-tabs</b></a><br><sub>React Native platform-independent tabs. Could be used for bottom tab bars as well as sectioned views (with tab buttons)</sub></td>
 <td align="right"><b>723</b></td>
 <td align="right">112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/spin311.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spin311/MicrosoftRewardsWebsite"><b>spin311/MicrosoftRewardsWebsite</b></a><br><sub>Browser extension (Chrome &amp; Firefox) that runs your daily Microsoft Rewards Bing searches for you. Free and open source…</sub></td>
 <td align="right"><b>716</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/alekseykulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alekseykulikov/backbone-offline"><b>alekseykulikov/backbone-offline</b></a><br><sub>&#91;Deprecated&#93; Allows your Backbone.js app to work offline</sub></td>
 <td align="right"><b>712</b></td>
 <td align="right">48</td>
 <td>CoffeeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Jinjinov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jinjinov/Hardware.Info"><b>Jinjinov/Hardware.Info</b></a><br><sub>Battery, BIOS, CPU - processor, storage drive, keyboard, RAM - memory, monitor, motherboard, mouse, NIC - network adapt…</sub></td>
 <td align="right"><b>709</b></td>
 <td align="right">103</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Evelynwhite1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Evelynwhite1990/thermo-scientific-avizo"><b>Evelynwhite1990/thermo-scientific-avizo</b></a><br><sub>Visualizes and analyzes 3D micro-CT, MRI and microscopy data with segmentation and quantification workflows in the Wind…</sub></td>
 <td align="right"><b>677</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/metayeti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metayeti/mINI"><b>metayeti/mINI</b></a><br><sub>INI file reader and writer</sub></td>
 <td align="right"><b>666</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/GregaVrbancic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GregaVrbancic/fastapi-celery"><b>GregaVrbancic/fastapi-celery</b></a> <sub>archived</sub><br><sub>Minimal example utilizing fastapi and celery with RabbitMQ for task queue, Redis for celery backend and flower for moni…</sub></td>
 <td align="right"><b>663</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/android-collapse-calendar-view"><b>blazsolar/android-collapse-calendar-view</b></a><br><sub>Android calendar view that can be toggled between week and month view.</sub></td>
 <td align="right"><b>625</b></td>
 <td align="right">200</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/maticzav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maticzav/swift-graphql"><b>maticzav/swift-graphql</b></a><br><sub>A GraphQL client that lets you forget about GraphQL.</sub></td>
 <td align="right"><b>619</b></td>
 <td align="right">68</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/oldproxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oldproxy/chaos-phoenix-fd-5"><b>oldproxy/chaos-phoenix-fd-5</b></a><br><sub>Chaos Phoenix Fd 5 is Chaos Group&#39;s fluid dynamics simulator for VFX artists, adding particle-body interaction and GPU-…</sub></td>
-<td align="right"><b>605</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -735,9 +735,9 @@
 | Python | 19 | ████████ | 48k | #2 <a href="https://github.com/gto76/python-cheatsheet">gto76/python-cheatsheet</a> |
 | JavaScript | 15 | ██████▍ | 42k | #3 <a href="https://github.com/decaporg/decap-cms">decaporg/decap-cms</a> |
 | TypeScript | 8 | ███▍ | 12k | #8 <a href="https://github.com/maticzav/graphql-shield">maticzav/graphql-shield</a> |
-| Rust | 8 | ███▍ | 3.7k | #42 <a href="https://github.com/Evelynwhite1990/thermo-scientific-avizo">Evelynwhite1990/thermo-scientific-avizo</a> |
+| Rust | 8 | ███▍ | 3.9k | #34 <a href="https://github.com/oldproxy/chaos-phoenix-fd-5">oldproxy/chaos-phoenix-fd-5</a> |
 | C | 7 | ███ | 6.5k | #13 <a href="https://github.com/CANopenNode/CANopenNode">CANopenNode/CANopenNode</a> |
-| Go | 6 | ██▌ | 2.2k | #37 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
+| Go | 6 | ██▌ | 2.2k | #38 <a href="https://github.com/refaktor/rye">refaktor/rye</a> |
 | Objective-C | 5 | ██▏ | 7.2k | #7 <a href="https://github.com/tomaz/appledoc">tomaz/appledoc</a> |
 | C++ | 4 | █▋ | 73k | #1 <a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a> |
 | No language detected | 4 | █▋ | 5.6k | #6 <a href="https://github.com/AndrewStetsenko/tech-jobs-with-relocation">AndrewStetsenko/tech-jobs-with-relocati…</a> |
@@ -749,8 +749,8 @@
 | Java | 2 | ▉ | 1.4k | #33 <a href="https://github.com/blazsolar/FlowLayout">blazsolar/FlowLayout</a> |
 | Erlang | 1 | ▍ | 1.9k | #17 <a href="https://github.com/biokoda/actordb">biokoda/actordb</a> |
 | Kotlin | 1 | ▍ | 874 | #29 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
-| Cuda | 1 | ▍ | 729 | #35 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
-| CoffeeScript | 1 | ▍ | 712 | #40 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
+| Cuda | 1 | ▍ | 729 | #36 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
+| CoffeeScript | 1 | ▍ | 712 | #41 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
 | Pascal | 1 | ▍ | 516 | #53 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
 | TeX | 1 | ▍ | 318 | #76 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
 | Nix | 1 | ▍ | 295 | #81 <a href="https://github.com/xtruder/kubenix">xtruder/kubenix</a> |
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 238 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 131 of 220 in round 1.
+- **Location discovery:** term 134 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

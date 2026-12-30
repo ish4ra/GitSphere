@@ -972,12 +972,12 @@
 | 330 | [Andrey Sorokin](https://github.com/andgineer) <sub>&#64;andgineer</sub> | **54** | 58 | <sub>Novi Sad</sub> |
 | 331 | [David Čampar - Software Engineer](https://github.com/campar) <sub>&#64;campar</sub> | **54** | 20 | <sub>Novi Sad, Serbia</sub> |
 | 332 | [Nikola Tasić](https://github.com/7aske) <sub>&#64;7aske</sub> | **53** | 136 | <sub>Niš, Serbia</sub> |
-| 333 | [Bogdan Bebić](https://github.com/bogdanbebic) <sub>&#64;bogdanbebic</sub> | **53** | 38 | <sub>Belgrade, Serbia</sub> |
-| 334 | [Balša Bulatović](https://github.com/BulatovicBalsa) <sub>&#64;BulatovicBalsa</sub> | **53** | 36 | <sub>Novi Sad, Serbia</sub> |
-| 335 | [Veljko Tornjanski](https://github.com/TornjV) <sub>&#64;TornjV</sub> | **53** | 27 | <sub>Serbia</sub> |
-| 336 | [Nikola Mirkov](https://github.com/nikola-m) <sub>&#64;nikola-m</sub> | **53** | 23 | <sub>Belgrade, Serbia</sub> |
-| 337 | [Ervin Varga, Ph.D.](https://github.com/evarga) <sub>&#64;evarga</sub> | **53** | 14 | <sub>Serbia</sub> |
-| 338 | [Anton Melnikov](https://github.com/botantony) <sub>&#64;botantony</sub> | **52** | 102 | <sub>Belgrade, Serbia</sub> |
+| 333 | [Anton Melnikov](https://github.com/botantony) <sub>&#64;botantony</sub> | **53** | 102 | <sub>Belgrade, Serbia</sub> |
+| 334 | [Bogdan Bebić](https://github.com/bogdanbebic) <sub>&#64;bogdanbebic</sub> | **53** | 38 | <sub>Belgrade, Serbia</sub> |
+| 335 | [Balša Bulatović](https://github.com/BulatovicBalsa) <sub>&#64;BulatovicBalsa</sub> | **53** | 36 | <sub>Novi Sad, Serbia</sub> |
+| 336 | [Veljko Tornjanski](https://github.com/TornjV) <sub>&#64;TornjV</sub> | **53** | 27 | <sub>Serbia</sub> |
+| 337 | [Nikola Mirkov](https://github.com/nikola-m) <sub>&#64;nikola-m</sub> | **53** | 23 | <sub>Belgrade, Serbia</sub> |
+| 338 | [Ervin Varga, Ph.D.](https://github.com/evarga) <sub>&#64;evarga</sub> | **53** | 14 | <sub>Serbia</sub> |
 | 339 | [Stefan Nožinić](https://github.com/fantastic001) <sub>&#64;fantastic001</sub> | **52** | 87 | <sub>Serbia</sub> |
 | 340 | [Zoran Stojanovic](https://github.com/kizabgd123) <sub>&#64;kizabgd123</sub> | **52** | 71 | <sub>Belgrade, Serbia</sub> |
 | 341 | [Sergej Sakac](https://github.com/Szegoo) <sub>&#64;Szegoo</sub> | **52** | 66 | <sub>Serbia</sub> |

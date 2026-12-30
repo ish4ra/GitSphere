@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/godofredoninja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godofredoninja/Mapache"><b>godofredoninja/Mapache</b></a><br><sub>You can use the theme Mapache for ghost in: Blog - Magazine - Landing page - Personal page - Photographers. and in many…</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">206</td>
 <td>Handlebars</td>
 </tr>

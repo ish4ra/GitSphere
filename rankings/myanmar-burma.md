@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/awesome_windows_logical_bugs"><b>sailay1996/awesome&#95;windows&#95;logical&#95;bugs</b></a><br><sub>collect for learning cases</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">78</td>
 <td>VBScript</td>
 </tr>
@@ -748,7 +748,7 @@
 | Jupyter Notebook | 2 | █ | 107 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
 | Rust | 2 | █ | 77 | #76 <a href="https://github.com/arkarmin-gg/curlio">arkarmin-gg/curlio</a> |
 | Go | 1 | ▌ | 901 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
-| VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
+| VBScript | 1 | ▌ | 603 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
 | Swift | 1 | ▌ | 68 | #44 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
 | Clojure | 1 | ▌ | 65 | #49 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
 | CSS | 1 | ▌ | 45 | #71 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 33 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 88 of 161 in round 1.
+- **Location discovery:** term 91 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

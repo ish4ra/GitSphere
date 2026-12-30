@@ -430,45 +430,45 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/AlbanXhepi21"><img src="https://avatars.githubusercontent.com/u/77003884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbanXhepi21"><b>Alban Xhepi</b></a><br><sub>&#64;AlbanXhepi21</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">25</td>
-<td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/JetonStojku"><img src="https://avatars.githubusercontent.com/u/10545400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JetonStojku"><b>Jeton Stojku</b></a><br><sub>&#64;JetonStojku</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">14</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/flakerimi"><img src="https://avatars.githubusercontent.com/u/871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flakerimi"><b>Flakerim Ismani</b></a><br><sub>&#64;flakerimi</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">113</td>
 <td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/jajosheni"><img src="https://avatars.githubusercontent.com/u/23244572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jajosheni"><b>Sheni Hamitaj</b></a><br><sub>&#64;jajosheni</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">33</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/AleksanderKoko"><img src="https://avatars.githubusercontent.com/u/3903072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleksanderKoko"><b>AleksanderKoko</b></a><br><sub>&#64;AleksanderKoko</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">4</td>
 <td><sub>Albania tirane</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/orges"><img src="https://avatars.githubusercontent.com/u/23742757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orges"><b>orges</b></a><br><sub>&#64;orges</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">63</td>
 <td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/AlbanXhepi21"><img src="https://avatars.githubusercontent.com/u/77003884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbanXhepi21"><b>Alban Xhepi</b></a><br><sub>&#64;AlbanXhepi21</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">25</td>
+<td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -1307,11 +1307,11 @@
 | 657 | [Elvis Durmishi](https://github.com/elvisdurmishi) <sub>&#64;elvisdurmishi</sub> | **3** | 18 | <sub>Tirana, Albania</sub> |
 | 658 | [Anxhela Tafani](https://github.com/atafani) <sub>&#64;atafani</sub> | **3** | 17 | <sub>Tirane, Albania</sub> |
 | 659 | [Mateo Kadiu](https://github.com/mateokadiu) <sub>&#64;mateokadiu</sub> | **3** | 17 | <sub>Tirana, Albania</sub> |
-| 660 | [blerim2](https://github.com/blerim2) <sub>&#64;blerim2</sub> | **3** | 16 | <sub>Tirana, Albania</sub> |
-| 661 | [Dorian Musaj](https://github.com/dori871992) <sub>&#64;dori871992</sub> | **3** | 16 | <sub>Tirane, Albania</sub> |
-| 662 | [Izeir](https://github.com/ethemiizeir44) <sub>&#64;ethemiizeir44</sub> | **3** | 16 | <sub>Albania</sub> |
-| 663 | [Zhaklina Shelqetja](https://github.com/zhaklinashelqetja) <sub>&#64;zhaklinashelqetja</sub> | **3** | 16 | <sub>Albania</sub> |
-| 664 | [Andeta Zeqiri](https://github.com/andetazeqiri) <sub>&#64;andetazeqiri</sub> | **3** | 15 | <sub>Tirana,Albania</sub> |
+| 660 | [Andeta Zeqiri](https://github.com/andetazeqiri) <sub>&#64;andetazeqiri</sub> | **3** | 16 | <sub>Tirana,Albania</sub> |
+| 661 | [blerim2](https://github.com/blerim2) <sub>&#64;blerim2</sub> | **3** | 16 | <sub>Tirana, Albania</sub> |
+| 662 | [Dorian Musaj](https://github.com/dori871992) <sub>&#64;dori871992</sub> | **3** | 16 | <sub>Tirane, Albania</sub> |
+| 663 | [Izeir](https://github.com/ethemiizeir44) <sub>&#64;ethemiizeir44</sub> | **3** | 16 | <sub>Albania</sub> |
+| 664 | [Zhaklina Shelqetja](https://github.com/zhaklinashelqetja) <sub>&#64;zhaklinashelqetja</sub> | **3** | 16 | <sub>Albania</sub> |
 | 665 | [Lion](https://github.com/LionTara) <sub>&#64;LionTara</sub> | **3** | 15 | <sub>Tirana, Albania</sub> |
 | 666 | [Ruxhino](https://github.com/Ruxhino-B) <sub>&#64;Ruxhino-B</sub> | **3** | 15 | <sub>Albania</sub> |
 | 667 | [Aldi Poshnjari](https://github.com/aldiposhnjari92) <sub>&#64;aldiposhnjari92</sub> | **3** | 14 | <sub>Tirane, Albania</sub> |
@@ -1678,7 +1678,7 @@
 | Planet | 6 | ▏ | #11 <a href="https://github.com/NiazMorshed2007">&#64;NiazMorshed2007</a> |
 | Vlorë | 6 | ▏ | #19 <a href="https://github.com/banago">&#64;banago</a> |
 | Vlore | 4 | ▏ | #566 <a href="https://github.com/OlegDrobina">&#64;OlegDrobina</a> |
-| Albania tirane | 3 | ▏ | #63 <a href="https://github.com/AleksanderKoko">&#64;AleksanderKoko</a> |
+| Albania tirane | 3 | ▏ | #62 <a href="https://github.com/AleksanderKoko">&#64;AleksanderKoko</a> |
 | Shkoder Albania | 3 | ▏ | #426 <a href="https://github.com/armandoxmarku">&#64;armandoxmarku</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

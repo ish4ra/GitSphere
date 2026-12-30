@@ -1149,12 +1149,12 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 501 | [M S MASKUR CHOWDHURY](https://github.com/maskurchy) <sub>&#64;maskurchy</sub> | **3** | 13 | <sub>Doha-Qatar</sub> |
-| 502 | [Mohammed Adil Yassin](https://github.com/Mhmd32) <sub>&#64;Mhmd32</sub> | **3** | 13 | <sub>Doha - Qatar</sub> |
-| 503 | [Michael Sammueller](https://github.com/michaelsammueller) <sub>&#64;michaelsammueller</sub> | **3** | 12 | <sub>Doha, Qatar</sub> |
-| 504 | [Hassan Israr](https://github.com/hassan1105) <sub>&#64;hassan1105</sub> | **3** | 11 | <sub>Doha Qatar</sub> |
-| 505 | [Abdul Jaleel](https://github.com/jaleelpoonath) <sub>&#64;jaleelpoonath</sub> | **3** | 11 | <sub>Qatar</sub> |
-| 506 | [Joy Anne](https://github.com/joey-en) <sub>&#64;joey-en</sub> | **3** | 11 | <sub>Qatar</sub> |
-| 507 | [Lana](https://github.com/LanaAlkasiy) <sub>&#64;LanaAlkasiy</sub> | **3** | 11 | <sub>Doha, Qatar</sub> |
+| 502 | [Michael Sammueller](https://github.com/michaelsammueller) <sub>&#64;michaelsammueller</sub> | **3** | 12 | <sub>Doha, Qatar</sub> |
+| 503 | [Hassan Israr](https://github.com/hassan1105) <sub>&#64;hassan1105</sub> | **3** | 11 | <sub>Doha Qatar</sub> |
+| 504 | [Abdul Jaleel](https://github.com/jaleelpoonath) <sub>&#64;jaleelpoonath</sub> | **3** | 11 | <sub>Qatar</sub> |
+| 505 | [Joy Anne](https://github.com/joey-en) <sub>&#64;joey-en</sub> | **3** | 11 | <sub>Qatar</sub> |
+| 506 | [Lana](https://github.com/LanaAlkasiy) <sub>&#64;LanaAlkasiy</sub> | **3** | 11 | <sub>Doha, Qatar</sub> |
+| 507 | [Mohammed Adil Yassin](https://github.com/Mhmd32) <sub>&#64;Mhmd32</sub> | **3** | 11 | <sub>Doha - Qatar</sub> |
 | 508 | [Muhammad Waqas Atta](https://github.com/Waqas-Baloch99) <sub>&#64;Waqas-Baloch99</sub> | **3** | 11 | <sub>Doha,Qatar</sub> |
 | 509 | [Aysar A Hirz Allah](https://github.com/Hirzo0o) <sub>&#64;Hirzo0o</sub> | **3** | 10 | <sub>Doha, Qatar</sub> |
 | 510 | [Khawar Naeem](https://github.com/khawar89) <sub>&#64;khawar89</sub> | **3** | 10 | <sub>Doha, Qatar</sub> |

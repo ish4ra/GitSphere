@@ -563,31 +563,31 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/Atinkene"><img src="https://avatars.githubusercontent.com/u/121758831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atinkene"><b>Massina Sylvanus BASSENE</b></a><br><sub>&#64;Atinkene</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">43</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/ngorseckframework"><img src="https://avatars.githubusercontent.com/u/36154368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngorseckframework"><b>SamaneMVC Framework</b></a><br><sub>&#64;ngorseckframework</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">2</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/EdgarEmmanuel"><img src="https://avatars.githubusercontent.com/u/65301551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEmmanuel"><b>Emmanuel Edgar</b></a><br><sub>&#64;EdgarEmmanuel</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">148</td>
 <td><sub>Dakar, Senegal , Africa</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Aziz-TheDarkCode"><img src="https://avatars.githubusercontent.com/u/68601529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aziz-TheDarkCode"><b>Abdou Aziz Ndiaye</b></a><br><sub>&#64;Aziz-TheDarkCode</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">52</td>
 <td><sub>Dakar , Sénégal</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/Atinkene"><img src="https://avatars.githubusercontent.com/u/121758831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atinkene"><b>Massina Sylvanus BASSENE</b></a><br><sub>&#64;Atinkene</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">42</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

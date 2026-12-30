@@ -59,24 +59,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
+<td align="right"><b>723</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/lisastepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisastepanov/east-west-silk-world"><b>lisastepanov/east-west-silk-world</b></a><br><sub>East West Silk World; sample library for the Windows desktop; silk road instrument phrases, loop-based textures, and mu…</sub></td>
 <td align="right"><b>710</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/rasadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasadov/EcommerceAPI"><b>rasadov/EcommerceAPI</b></a><br><sub>Modular e-commerce backend with a GraphQL gateway and gRPC microservices for accounts, products, orders, payments, and…</sub></td>
 <td align="right"><b>695</b></td>
 <td align="right">108</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
-<td align="right"><b>607</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 5.6k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| Rust | 10 | ███▌ | 4.9k | #6 <a href="https://github.com/lisastepanov/east-west-silk-world">lisastepanov/east-west-silk-world</a> |
+| Rust | 10 | ███▌ | 5.0k | #6 <a href="https://github.com/lopezgalina21/sqlwave-12">lopezgalina21/sqlwave-12</a> |
 | C# | 9 | ███▏ | 898 | #21 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | TypeScript | 8 | ██▊ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▊ | 873 | #24 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
@@ -742,7 +742,7 @@
 | Swift | 5 | █▊ | 432 | #37 <a href="https://github.com/BiAtoms/Http.swift">BiAtoms/Http.swift</a> |
 | C | 5 | █▊ | 335 | #39 <a href="https://github.com/abdullaabdullazade/mt7902_driver">abdullaabdullazade/mt7902&#95;driver</a> |
 | Astro | 3 | █ | 1.8k | #2 <a href="https://github.com/mearashadowfax/ScrewFast">mearashadowfax/ScrewFast</a> |
-| Go | 3 | █ | 945 | #7 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
+| Go | 3 | █ | 945 | #8 <a href="https://github.com/rasadov/EcommerceAPI">rasadov/EcommerceAPI</a> |
 | Kotlin | 3 | █ | 479 | #23 <a href="https://github.com/AfigAliyev/Cinemax">AfigAliyev/Cinemax</a> |
 | Java | 3 | █ | 319 | #25 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | PHP | 1 | ▍ | 384 | #19 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |

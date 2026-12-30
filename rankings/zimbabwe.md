@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/mrxdking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrxdking/star-xd"><b>mrxdking/star-xd</b></a><br><sub>✨ Star XD - Advanced WhatsApp bot with AI features, media tools, and group management. Built on Baileys by Malvin King.</sub></td>
 <td align="right"><b>630</b></td>
-<td align="right">1,391</td>
+<td align="right">1,392</td>
 <td>Python</td>
 </tr>
 <tr>

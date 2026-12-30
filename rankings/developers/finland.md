@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/penberg"><img src="https://avatars.githubusercontent.com/u/81939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/penberg"><b>Pekka Enberg</b></a><br><sub>&#64;penberg</sub></td>
-<td align="right"><b>2,060</b></td>
+<td align="right"><b>2,061</b></td>
 <td align="right">47</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -754,9 +754,9 @@
 | 120 | [Dmitry Sergeyev](https://github.com/DmitrySerg) <sub>&#64;DmitrySerg</sub> | **271** | 48 | <sub>Helsinki</sub> |
 | 121 | [Pravin Mishra](https://github.com/pravinmishraaws) <sub>&#64;pravinmishraaws</sub> | **271** | 44 | <sub>Finland</sub> |
 | 122 | [Aapo Kyrola](https://github.com/akyrola) <sub>&#64;akyrola</sub> | **271** | 8 | <sub>Finland</sub> |
-| 123 | [Tony Kovanen](https://github.com/rase-) <sub>&#64;rase-</sub> | **270** | 93 | <sub>Helsinki, Finland</sub> |
-| 124 | [Joshua Strobl](https://github.com/JoshStrobl) <sub>&#64;JoshStrobl</sub> | **270** | 27 | <sub>Helsinki, Finland</sub> |
-| 125 | [Tommi Reiman](https://github.com/ikitommi) <sub>&#64;ikitommi</sub> | **269** | 128 | <sub>Tampere, Finland</sub> |
+| 123 | [Joshua Strobl](https://github.com/JoshStrobl) <sub>&#64;JoshStrobl</sub> | **270** | 27 | <sub>Helsinki, Finland</sub> |
+| 124 | [Tommi Reiman](https://github.com/ikitommi) <sub>&#64;ikitommi</sub> | **269** | 128 | <sub>Tampere, Finland</sub> |
+| 125 | [Tony Kovanen](https://github.com/rase-) <sub>&#64;rase-</sub> | **269** | 93 | <sub>Helsinki, Finland</sub> |
 | 126 | [Luigi Acerbi](https://github.com/lacerbi) <sub>&#64;lacerbi</sub> | **265** | 63 | <sub>Helsinki, Finland</sub> |
 | 127 | [Henrikki Tenkanen](https://github.com/HTenkanen) <sub>&#64;HTenkanen</sub> | **262** | 63 | <sub>Helsinki</sub> |
 | 128 | [Margit Tennosaar](https://github.com/margittennosaar) <sub>&#64;margittennosaar</sub> | **258** | 3 | <sub>Helsinki</sub> |
@@ -1058,7 +1058,7 @@
 | 416 | [Roni Väyrynen](https://github.com/ronivay) <sub>&#64;ronivay</sub> | **97** | 17 | <sub>Järvenpää, Finland</sub> |
 | 417 | [Julia Persidskaia](https://github.com/ipersids) <sub>&#64;ipersids</sub> | **97** | 16 | <sub>Helsinki, Finland</sub> |
 | 418 | [Pauli Ojala](https://github.com/pojala) <sub>&#64;pojala</sub> | **97** | 10 | <sub>Helsinki, Finland</sub> |
-| 419 | [Tatu Tarvainen](https://github.com/tatut) <sub>&#64;tatut</sub> | **96** | 122 | <sub>Oulu, Finland</sub> |
+| 419 | [Tatu Tarvainen](https://github.com/tatut) <sub>&#64;tatut</sub> | **96** | 123 | <sub>Oulu, Finland</sub> |
 | 420 | [Jon Gretar Borgthorsson](https://github.com/JonGretar) <sub>&#64;JonGretar</sub> | **96** | 45 | <sub>The woods, Finland</sub> |
 | 421 | [Martin Helmut Fieber](https://github.com/MartinHelmut) <sub>&#64;MartinHelmut</sub> | **96** | 27 | <sub>Finland</sub> |
 | 422 | [Quoc-Anh Nguyen](https://github.com/imcvampire) <sub>&#64;imcvampire</sub> | **95** | 183 | <sub>Helsinki, Finland</sub> |
@@ -1125,7 +1125,7 @@
 | 483 | [Fotis Papadogeorgopoulos](https://github.com/fpapado) <sub>&#64;fpapado</sub> | **83** | 169 | <sub>Helsinki, Finland</sub> |
 | 484 | [Jari Pennanen](https://github.com/Ciantic) <sub>&#64;Ciantic</sub> | **83** | 157 | <sub>Finland, Jyväskylä</sub> |
 | 485 | [Richard Darst](https://github.com/rkdarst) <sub>&#64;rkdarst</sub> | **83** | 139 | <sub>Helsinki, Finland</sub> |
-| 486 | [Ilia Motornyi](https://github.com/elmot) <sub>&#64;elmot</sub> | **83** | 121 | <sub>Turku, Finland</sub> |
+| 486 | [Ilia Motornyi](https://github.com/elmot) <sub>&#64;elmot</sub> | **83** | 122 | <sub>Turku, Finland</sub> |
 | 487 | [Ranushka Lakmal Sankalpa](https://github.com/ranushka-lakmal) <sub>&#64;ranushka-lakmal</sub> | **83** | 118 | <sub>Finland</sub> |
 | 488 | [Teemu Matilainen](https://github.com/tmatilai) <sub>&#64;tmatilai</sub> | **83** | 84 | <sub>Helsinki, Finland</sub> |
 | 489 | [Jukka Suomela](https://github.com/suomela) <sub>&#64;suomela</sub> | **83** | 59 | <sub>Helsinki, Finland</sub> |
@@ -1175,7 +1175,7 @@
 | 525 | [Onni Wahlberg](https://github.com/onnimonni) <sub>&#64;onnimonni</sub> | **78** | 282 | <sub>Tampere, Finland</sub> |
 | 526 | [Skyler Mäntysaari](https://github.com/samip5) <sub>&#64;samip5</sub> | **78** | 163 | <sub>Oulu, Finland</sub> |
 | 527 | [Phi Van Ngoc](https://github.com/ngocketit) <sub>&#64;ngocketit</sub> | **78** | 131 | <sub>Helsinki, Finland</sub> |
-| 528 | [sonsoleslp](https://github.com/sonsoleslp) <sub>&#64;sonsoleslp</sub> | **78** | 122 | <sub>Joensuu, Finland</sub> |
+| 528 | [sonsoleslp](https://github.com/sonsoleslp) <sub>&#64;sonsoleslp</sub> | **78** | 123 | <sub>Joensuu, Finland</sub> |
 | 529 | [Atte Haarni](https://github.com/Ajhaa) <sub>&#64;Ajhaa</sub> | **78** | 74 | <sub>Helsinki, Finland</sub> |
 | 530 | [Anna Udobnaja](https://github.com/Udobnaja) <sub>&#64;Udobnaja</sub> | **78** | 37 | <sub>Finland</sub> |
 | 531 | [Mika Yli-Pentti](https://github.com/mordori) <sub>&#64;mordori</sub> | **78** | 19 | <sub>Helsinki, Finland</sub> |

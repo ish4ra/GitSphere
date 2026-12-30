@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/rmariuzzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmariuzzo/Laravel-JS-Localization"><b>rmariuzzo/Laravel-JS-Localization</b></a><br><sub>🌐 Convert your Laravel messages and consume them in the front-end!</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">167</td>
 <td>PHP</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 14 | ███▊ | 3.7k | #2 <a href="https://github.com/adonismendozaperez/33-js-conceptos">adonismendozaperez/33-js-conceptos</a> |
 | Python | 11 | ██▉ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
 | TypeScript | 10 | ██▋ | 2.1k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
-| PHP | 4 | █▏ | 793 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
+| PHP | 4 | █▏ | 792 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
 | C++ | 4 | █▏ | 332 | #53 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Vue | 3 | ▊ | 946 | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
 | Go | 3 | ▊ | 912 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |

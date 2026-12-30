@@ -754,12 +754,12 @@
 | 120 | [Dzhanaliev Aktan](https://github.com/MorgueMorg) <sub>&#64;MorgueMorg</sub> | **29** | 39 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 121 | [Sanzhar](https://github.com/SanzharAkparaliev) <sub>&#64;SanzharAkparaliev</sub> | **29** | 37 | <sub>Bishkek</sub> |
 | 122 | [Abu](https://github.com/a6uxa4) <sub>&#64;a6uxa4</sub> | **29** | 31 | <sub>Bishkek</sub> |
-| 123 | [Eldar](https://github.com/E1dar01) <sub>&#64;E1dar01</sub> | **29** | 24 | <sub>Razzakov, Batken reg</sub> |
-| 124 | [Alex](https://github.com/AlexanderSolodyankin) <sub>&#64;AlexanderSolodyankin</sub> | **29** | 1 | <sub>Kyrgyzstan/Bishkek</sub> |
-| 125 | [Sultanbek](https://github.com/Sultanbek9899) <sub>&#64;Sultanbek9899</sub> | **28** | 62 | <sub>Bishkek</sub> |
-| 126 | [Undeath&#39;](https://github.com/samakovuluk) <sub>&#64;samakovuluk</sub> | **28** | 61 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 127 | [Daniyar Chambylov](https://github.com/daniyarchambylov) <sub>&#64;daniyarchambylov</sub> | **28** | 29 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 128 | [Talgat Tairov](https://github.com/slice312) <sub>&#64;slice312</sub> | **28** | 26 | <sub>Kyrgystan, Bishkek</sub> |
+| 123 | [Alex](https://github.com/AlexanderSolodyankin) <sub>&#64;AlexanderSolodyankin</sub> | **29** | 1 | <sub>Kyrgyzstan/Bishkek</sub> |
+| 124 | [Sultanbek](https://github.com/Sultanbek9899) <sub>&#64;Sultanbek9899</sub> | **28** | 62 | <sub>Bishkek</sub> |
+| 125 | [Undeath&#39;](https://github.com/samakovuluk) <sub>&#64;samakovuluk</sub> | **28** | 61 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 126 | [Daniyar Chambylov](https://github.com/daniyarchambylov) <sub>&#64;daniyarchambylov</sub> | **28** | 29 | <sub>Bishkek, Kyrgyzstan</sub> |
+| 127 | [Talgat Tairov](https://github.com/slice312) <sub>&#64;slice312</sub> | **28** | 26 | <sub>Kyrgystan, Bishkek</sub> |
+| 128 | [Eldar](https://github.com/E1dar01) <sub>&#64;E1dar01</sub> | **28** | 24 | <sub>Razzakov, Batken reg</sub> |
 | 129 | [Ernazar](https://github.com/ernazar151020) <sub>&#64;ernazar151020</sub> | **28** | 19 | <sub>Bishkek</sub> |
 | 130 | [Vasily Bezruchkin](https://github.com/vbezruchkin) <sub>&#64;vbezruchkin</sub> | **28** | 0 | <sub>Bishkek, KG</sub> |
 | 131 | [Кайрат](https://github.com/Kairat-Nobels) <sub>&#64;Kairat-Nobels</sub> | **27** | 111 | <sub>Кыргызстан. Бишкек</sub> |

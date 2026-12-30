@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/milad-azami"><img src="https://avatars.githubusercontent.com/u/56232369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milad-azami"><b>Milad Azami</b></a><br><sub>&#64;milad-azami</sub></td>
-<td align="right"><b>1,607</b></td>
+<td align="right"><b>1,608</b></td>
 <td align="right">52</td>
 <td><sub>Kurdistan</sub></td>
 </tr>
@@ -951,10 +951,10 @@
 | 309 | [AmirFazel](https://github.com/mr-amirfazel) <sub>&#64;mr-amirfazel</sub> | **255** | 38 | <sub>Iran - Tehran</sub> |
 | 310 | [ali](https://github.com/alipejman) <sub>&#64;alipejman</sub> | **255** | 18 | <sub>iran</sub> |
 | 311 | [Aboulfazl](https://github.com/arazinalti) <sub>&#64;arazinalti</sub> | **255** | 5 | <sub>Zanjan, Iran</sub> |
-| 312 | [Amir Hossein](https://github.com/applehossein999-png) <sub>&#64;applehossein999-png</sub> | **254** | 2 | <sub>Iran</sub> |
-| 313 | [Pouriya Babaali](https://github.com/pooooriya) <sub>&#64;pooooriya</sub> | **253** | 77 | <sub>Tehran,Iran</sub> |
-| 314 | [Mohammad Hosein Shahbazi](https://github.com/mohammad8186) <sub>&#64;mohammad8186</sub> | **253** | 23 | <sub>Tehran</sub> |
-| 315 | [Amirreza Mirhaj](https://github.com/amirreza91-13) <sub>&#64;amirreza91-13</sub> | **253** | 10 | <sub>Iran, Isfahan Province</sub> |
+| 312 | [Pouriya Babaali](https://github.com/pooooriya) <sub>&#64;pooooriya</sub> | **253** | 77 | <sub>Tehran,Iran</sub> |
+| 313 | [Mohammad Hosein Shahbazi](https://github.com/mohammad8186) <sub>&#64;mohammad8186</sub> | **253** | 23 | <sub>Tehran</sub> |
+| 314 | [Amirreza Mirhaj](https://github.com/amirreza91-13) <sub>&#64;amirreza91-13</sub> | **253** | 10 | <sub>Iran, Isfahan Province</sub> |
+| 315 | [Amir Hossein](https://github.com/applehossein999-png) <sub>&#64;applehossein999-png</sub> | **253** | 2 | <sub>Iran</sub> |
 | 316 | [Sarina Kasaiyan](https://github.com/Sarinakasaiyan) <sub>&#64;Sarinakasaiyan</sub> | **252** | 34 | <sub>Tehran</sub> |
 | 317 | [Iman Rahmaty](https://github.com/ImanRHT) <sub>&#64;ImanRHT</sub> | **252** | 18 | <sub>Iran</sub> |
 | 318 | [Sina Taghizadeh](https://github.com/Sina-Taghizadeh) <sub>&#64;Sina-Taghizadeh</sub> | **251** | 14 | <sub>Iran, Tehran</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 101 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 101 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

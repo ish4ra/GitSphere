@@ -143,9 +143,9 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/cstroie"><img src="https://avatars.githubusercontent.com/u/13916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cstroie"><b>Costin Stroie</b></a><br><sub>&#64;cstroie · 18 followers</sub></td>
-<td align="right"><b>6,284</b></td>
-<td align="right">6,184</td>
+<td><a href="https://github.com/cstroie"><img src="https://avatars.githubusercontent.com/u/13916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cstroie"><b>Costin Stroie</b></a><br><sub>&#64;cstroie · 17 followers</sub></td>
+<td align="right"><b>6,199</b></td>
+<td align="right">6,098</td>
 <td align="right">64</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -978,7 +978,7 @@
 | 142 | [supernova](https://github.com/syulze) <sub>&#64;syulze</sub> | **996** | 837 | 49 | 80 | 0 |
 | 143 | [Fekete Mihai](https://github.com/feketemihai) <sub>&#64;feketemihai</sub> | **984** | 452 | 507 | 20 | 4 |
 | 144 | [TestaMic](https://github.com/matei9) <sub>&#64;matei9</sub> | **970** | 939 | 5 | 0 | 0 |
-| 145 | [George Brata](https://github.com/georgebrata) <sub>&#64;georgebrata</sub> | **970** | 591 | 200 | 115 | 56 |
+| 145 | [George Brata](https://github.com/georgebrata) <sub>&#64;georgebrata</sub> | **969** | 582 | 204 | 119 | 57 |
 | 146 | [FlooferLand!](https://github.com/FlooferLand) <sub>&#64;FlooferLand</sub> | **944** | 930 | 4 | 1 | 4 |
 | 147 | [Elisei Nicolae](https://github.com/EliseiNicolae) <sub>&#64;EliseiNicolae</sub> | **942** | 897 | 37 | 0 | 4 |
 | 148 | [Mohamad-Mario Sakka](https://github.com/mariosakka) <sub>&#64;mariosakka</sub> | **935** | 838 | 77 | 1 | 0 |
@@ -1630,9 +1630,9 @@
 | 770 | [bitdoze](https://github.com/bitdoze) <sub>&#64;bitdoze</sub> | **43** | 26 | 0 | 0 | 1 |
 | 771 | [Oprin Marius](https://github.com/oprinmarius) <sub>&#64;oprinmarius</sub> | **43** | 21 | 13 | 0 | 2 |
 | 772 | [Georgescu Ionut Ovidiu](https://github.com/GIOhnny) <sub>&#64;GIOhnny</sub> | **42** | 40 | 0 | 0 | 0 |
-| 773 | [Dragos](https://github.com/ardek66) <sub>&#64;ardek66</sub> | **41** | 40 | 0 | 0 | 0 |
-| 774 | [Bogdan Cornianu](https://github.com/bogdan-cornianu) <sub>&#64;bogdan-cornianu</sub> | **41** | 30 | 8 | 0 | 0 |
-| 775 | [Claudiu Cristea](https://github.com/claudiu-cristea) <sub>&#64;claudiu-cristea</sub> | **41** | 21 | 12 | 0 | 3 |
+| 773 | [Claudiu Cristea](https://github.com/claudiu-cristea) <sub>&#64;claudiu-cristea</sub> | **42** | 22 | 12 | 0 | 3 |
+| 774 | [Dragos](https://github.com/ardek66) <sub>&#64;ardek66</sub> | **41** | 40 | 0 | 0 | 0 |
+| 775 | [Bogdan Cornianu](https://github.com/bogdan-cornianu) <sub>&#64;bogdan-cornianu</sub> | **41** | 30 | 8 | 0 | 0 |
 | 776 | [Valentin Ghica](https://github.com/danvaly) <sub>&#64;danvaly</sub> | **41** | 21 | 12 | 1 | 0 |
 | 777 | [Marius](https://github.com/mhitza) <sub>&#64;mhitza</sub> | **40** | 37 | 0 | 0 | 3 |
 | 778 | [Dumitrescu Toma-Ioan](https://github.com/TomaDumitrescu) <sub>&#64;TomaDumitrescu</sub> | **40** | 33 | 3 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,371 of 2,498 discovered developers (1,127 awaiting measurement).
+- **Measured:** 1,371 of 2,500 discovered developers (1,129 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

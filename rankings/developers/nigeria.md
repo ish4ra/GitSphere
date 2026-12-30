@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Yczar"><img src="https://avatars.githubusercontent.com/u/32166619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yczar"><b>Ayotomide Babalola</b></a><br><sub>&#64;Yczar</sub></td>
-<td align="right"><b>783</b></td>
+<td align="right"><b>784</b></td>
 <td align="right">123</td>
 <td><sub>Lagos, Nigeria (Remote · GMT+1)</sub></td>
 </tr>
@@ -804,7 +804,7 @@
 | 170 | [Junior Ohanyere](https://github.com/juniorohanyere) <sub>&#64;juniorohanyere</sub> | **216** | 50 | <sub>3, Ifelodun street, Estate Onip…</sub> |
 | 171 | [dapoadedire](https://github.com/dapoadedire) <sub>&#64;dapoadedire</sub> | **215** | 80 | <sub>Nigeria</sub> |
 | 172 | [Weyinmi Madamedon](https://github.com/weyinmi-dev) <sub>&#64;weyinmi-dev</sub> | **215** | 32 | <sub>Lekki, Lagos</sub> |
-| 173 | [WILLIAMS EZE](https://github.com/mysticwillz) <sub>&#64;mysticwillz</sub> | **213** | 39 | <sub>Lagos, Nigeria</sub> |
+| 173 | [WILLIAMS EZE](https://github.com/mysticwillz) <sub>&#64;mysticwillz</sub> | **214** | 39 | <sub>Lagos, Nigeria</sub> |
 | 174 | [Oluwatoyurc](https://github.com/olucode) <sub>&#64;olucode</sub> | **212** | 12 | <sub>Lagos, Nigeria</sub> |
 | 175 | [ArkhAngelLifeJiggy](https://github.com/LifeJiggy) <sub>&#64;LifeJiggy</sub> | **211** | 836 | <sub>Nigeria</sub> |
 | 176 | [Ayomide Ayodele-Soyebo](https://github.com/AyomideA-S) <sub>&#64;AyomideA-S</sub> | **211** | 73 | <sub>Lagos, Nigeria.</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/yeab14"><img src="https://avatars.githubusercontent.com/u/155532389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeab14"><b>Yeabsira Dereje</b></a><br><sub>&#64;yeab14</sub></td>
 <td align="right"><b>252</b></td>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>

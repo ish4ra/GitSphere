@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/robbin"><img src="https://avatars.githubusercontent.com/u/55448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbin"><b>Fan Kai</b></a><br><sub>&#64;robbin</sub></td>
-<td align="right"><b>1,047</b></td>
+<td align="right"><b>1,048</b></td>
 <td align="right">18</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1229,12 +1229,12 @@
 | 579 | [Louis Song](https://github.com/songluyi) <sub>&#64;songluyi</sub> | **79** | 18 | <sub>HongKong</sub> |
 | 580 | [Donghao Zhou](https://github.com/Correr-Zhou) <sub>&#64;Correr-Zhou</sub> | **79** | 16 | <sub>Sha Tin, Hong Kong</sub> |
 | 581 | [Xiangyue Liu](https://github.com/Lxiangyue) <sub>&#64;Lxiangyue</sub> | **79** | 8 | <sub>Hong Kong</sub> |
-| 582 | [Xiaomin OUYANG](https://github.com/xmouyang) <sub>&#64;xmouyang</sub> | **79** | 8 | <sub>Hong Kong</sub> |
-| 583 | [Lin Fu 傅林](https://github.com/LMNS3d) <sub>&#64;LMNS3d</sub> | **78** | 119 | <sub>Hong Kong</sub> |
-| 584 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **78** | 86 | <sub>Hong Kong</sub> |
-| 585 | [Doloris](https://github.com/RikkaCCLC) <sub>&#64;RikkaCCLC</sub> | **78** | 50 | <sub>Hong Kong</sub> |
-| 586 | [Chengliang Zhang](https://github.com/marcoszh) <sub>&#64;marcoszh</sub> | **78** | 47 | <sub>Hong Kong SAR</sub> |
-| 587 | [Shuyu Zhang](https://github.com/Lionelsy) <sub>&#64;Lionelsy</sub> | **78** | 19 | <sub>Hong Kong</sub> |
+| 582 | [Lin Fu 傅林](https://github.com/LMNS3d) <sub>&#64;LMNS3d</sub> | **78** | 119 | <sub>Hong Kong</sub> |
+| 583 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **78** | 86 | <sub>Hong Kong</sub> |
+| 584 | [Doloris](https://github.com/RikkaCCLC) <sub>&#64;RikkaCCLC</sub> | **78** | 50 | <sub>Hong Kong</sub> |
+| 585 | [Chengliang Zhang](https://github.com/marcoszh) <sub>&#64;marcoszh</sub> | **78** | 47 | <sub>Hong Kong SAR</sub> |
+| 586 | [Shuyu Zhang](https://github.com/Lionelsy) <sub>&#64;Lionelsy</sub> | **78** | 19 | <sub>Hong Kong</sub> |
+| 587 | [Xiaomin OUYANG](https://github.com/xmouyang) <sub>&#64;xmouyang</sub> | **78** | 8 | <sub>Hong Kong</sub> |
 | 588 | [Alan Yip](https://github.com/a1anyip) <sub>&#64;a1anyip</sub> | **78** | 6 | <sub>Hong Kong</sub> |
 | 589 | [Eason Lai](https://github.com/easonlai) <sub>&#64;easonlai</sub> | **77** | 120 | <sub>Hong Kong</sub> |
 | 590 | [Hammad Haleem](https://github.com/hammadhaleem) <sub>&#64;hammadhaleem</sub> | **77** | 53 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

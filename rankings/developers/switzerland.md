@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IDouble"><img src="https://avatars.githubusercontent.com/u/18186995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a><br><sub>&#64;IDouble</sub></td>
-<td align="right"><b>64,084</b></td>
+<td align="right"><b>64,099</b></td>
 <td align="right">61</td>
 <td><sub>Alpen, Schweiz</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/cclauss"><img src="https://avatars.githubusercontent.com/u/3709715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cclauss"><b>Christian Clauss</b></a><br><sub>&#64;cclauss</sub></td>
-<td align="right"><b>5,583</b></td>
+<td align="right"><b>5,587</b></td>
 <td align="right">4,683</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -738,7 +738,7 @@
 | 104 | [Gianluca Guarini](https://github.com/GianlucaGuarini) <sub>&#64;GianlucaGuarini</sub> | **588** | 78 | <sub>Switzerland</sub> |
 | 105 | [Alexander Borsuk](https://github.com/biodranik) <sub>&#64;biodranik</sub> | **586** | 86 | <sub>Zürich, Switzerland</sub> |
 | 106 | [o7-machinehum](https://github.com/o7-machinehum) <sub>&#64;o7-machinehum</sub> | **584** | 88 | <sub>Basel, Switzerland</sub> |
-| 107 | [Livio Brunner](https://github.com/BrunnerLivio) <sub>&#64;BrunnerLivio</sub> | **580** | 109 | <sub>Switzerland</sub> |
+| 107 | [Livio Brunner](https://github.com/BrunnerLivio) <sub>&#64;BrunnerLivio</sub> | **581** | 109 | <sub>Switzerland</sub> |
 | 108 | [Martin Larralde](https://github.com/althonos) <sub>&#64;althonos</sub> | **577** | 95 | <sub>Martigny, Switzerland</sub> |
 | 109 | [Martin Geisler](https://github.com/mgeisler) <sub>&#64;mgeisler</sub> | **570** | 218 | <sub>Switzerland</sub> |
 | 110 | [c22dev](https://github.com/c22dev) <sub>&#64;c22dev</sub> | **567** | 20 | <sub>Switzerland</sub> |
@@ -1102,7 +1102,7 @@
 | 460 | [Badr AlKhamissi](https://github.com/BKHMSI) <sub>&#64;BKHMSI</sub> | **180** | 73 | <sub>Lausanne, Switzerland</sub> |
 | 461 | [Ben Hambrecht](https://github.com/bhbr) <sub>&#64;bhbr</sub> | **180** | 28 | <sub>Zurich, Switzerland</sub> |
 | 462 | [Zan Gojcic](https://github.com/zgojcic) <sub>&#64;zgojcic</sub> | **180** | 16 | <sub>Zurich, Switzerland</sub> |
-| 463 | [Anselm Hahn](https://github.com/Anselmoo) <sub>&#64;Anselmoo</sub> | **179** | 142 | <sub>Switzerland</sub> |
+| 463 | [Anselm Hahn](https://github.com/Anselmoo) <sub>&#64;Anselmoo</sub> | **179** | 143 | <sub>Switzerland</sub> |
 | 464 | [Matteo Demicheli](https://github.com/matteodem) <sub>&#64;matteodem</sub> | **179** | 108 | <sub>Zurich, Schweiz</sub> |
 | 465 | [Dieter Werthmüller](https://github.com/prisae) <sub>&#64;prisae</sub> | **179** | 86 | <sub>Zurich, CH</sub> |
 | 466 | [Gabriel Gambetta](https://github.com/ggambetta) <sub>&#64;ggambetta</sub> | **179** | 4 | <sub>Zürich, Switzerland</sub> |

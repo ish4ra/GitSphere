@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bexgboost"><b>Bex Tuychiev</b></a><br><sub>&#64;bexgboost</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">32</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>

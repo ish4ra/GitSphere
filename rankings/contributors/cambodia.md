@@ -951,14 +951,14 @@
 | 115 | [Her bunheng](https://github.com/Heng-her) <sub>&#64;Heng-her</sub> | **611** | 593 | 0 | 0 | 0 |
 | 116 | [Long Vathanak 1](https://github.com/vnak-1) <sub>&#64;vnak-1</sub> | **610** | 567 | 20 | 5 | 0 |
 | 117 | [Sunnguon Taing](https://github.com/smith89k) <sub>&#64;smith89k</sub> | **609** | 586 | 6 | 0 | 2 |
-| 118 | [Chorn Chhunly](https://github.com/chhunly03) <sub>&#64;chhunly03</sub> | **596** | 586 | 6 | 0 | 0 |
-| 119 | [សំ សុផល](https://github.com/sophalsam04-beep) <sub>&#64;sophalsam04-beep</sub> | **596** | 500 | 0 | 0 | 0 |
-| 120 | [Lyheang](https://github.com/SrunLyheang) <sub>&#64;SrunLyheang</sub> | **592** | 477 | 97 | 0 | 0 |
-| 121 | [Heng Kakada](https://github.com/whospiko) <sub>&#64;whospiko</sub> | **589** | 550 | 11 | 0 | 1 |
-| 122 | [ZakksSTO](https://github.com/vannsakk5s) <sub>&#64;vannsakk5s</sub> | **586** | 534 | 17 | 0 | 0 |
-| 123 | [Vouen Samnang](https://github.com/Samnang-Vouen) <sub>&#64;Samnang-Vouen</sub> | **584** | 456 | 68 | 17 | 14 |
-| 124 | [Seng Dina](https://github.com/dina-seng) <sub>&#64;dina-seng</sub> | **581** | 436 | 65 | 10 | 29 |
-| 125 | [Chanphirom Sok](https://github.com/chanphiromsok) <sub>&#64;chanphiromsok</sub> | **571** | 466 | 32 | 2 | 45 |
+| 118 | [Chanphirom Sok](https://github.com/chanphiromsok) <sub>&#64;chanphiromsok</sub> | **609** | 498 | 36 | 2 | 44 |
+| 119 | [Chorn Chhunly](https://github.com/chhunly03) <sub>&#64;chhunly03</sub> | **596** | 586 | 6 | 0 | 0 |
+| 120 | [សំ សុផល](https://github.com/sophalsam04-beep) <sub>&#64;sophalsam04-beep</sub> | **596** | 500 | 0 | 0 | 0 |
+| 121 | [Lyheang](https://github.com/SrunLyheang) <sub>&#64;SrunLyheang</sub> | **592** | 477 | 97 | 0 | 0 |
+| 122 | [Heng Kakada](https://github.com/whospiko) <sub>&#64;whospiko</sub> | **589** | 550 | 11 | 0 | 1 |
+| 123 | [ZakksSTO](https://github.com/vannsakk5s) <sub>&#64;vannsakk5s</sub> | **586** | 534 | 17 | 0 | 0 |
+| 124 | [Vouen Samnang](https://github.com/Samnang-Vouen) <sub>&#64;Samnang-Vouen</sub> | **584** | 456 | 68 | 17 | 14 |
+| 125 | [Seng Dina](https://github.com/dina-seng) <sub>&#64;dina-seng</sub> | **581** | 436 | 65 | 10 | 29 |
 | 126 | [Lu Channarak](https://github.com/NarakCODE) <sub>&#64;NarakCODE</sub> | **571** | 447 | 97 | 0 | 2 |
 | 127 | [Tiangkimhong Hoeu](https://github.com/tkimhong) <sub>&#64;tkimhong</sub> | **566** | 525 | 18 | 3 | 0 |
 | 128 | [Sophat Vathana](https://github.com/sophatvathana) <sub>&#64;sophatvathana</sub> | **561** | 558 | 0 | 0 | 0 |
@@ -1039,8 +1039,8 @@
 | 203 | [Roth Sorayuth](https://github.com/roth-sorayuth) <sub>&#64;roth-sorayuth</sub> | **395** | 350 | 24 | 0 | 0 |
 | 204 | [Chheng Lydiya](https://github.com/c-lydia) <sub>&#64;c-lydia</sub> | **393** | 365 | 4 | 1 | 1 |
 | 205 | [j&#95;&#95;evans&#95;&#95;j](https://github.com/M3NGSZE) <sub>&#64;M3NGSZE</sub> | **392** | 383 | 0 | 0 | 0 |
-| 206 | [Pov Visal](https://github.com/poVvisal) <sub>&#64;poVvisal</sub> | **389** | 277 | 63 | 1 | 1 |
-| 207 | [VICHHKA P.](https://github.com/vichhka-git) <sub>&#64;vichhka-git</sub> | **388** | 327 | 9 | 2 | 4 |
+| 206 | [VICHHKA P.](https://github.com/vichhka-git) <sub>&#64;vichhka-git</sub> | **389** | 327 | 9 | 2 | 4 |
+| 207 | [Pov Visal](https://github.com/poVvisal) <sub>&#64;poVvisal</sub> | **389** | 277 | 63 | 1 | 1 |
 | 208 | [Neth Tithyarita](https://github.com/tithyarita) <sub>&#64;tithyarita</sub> | **387** | 346 | 29 | 0 | 0 |
 | 209 | [morm leapsovann](https://github.com/codeshark-lucifer) <sub>&#64;codeshark-lucifer</sub> | **386** | 339 | 0 | 0 | 1 |
 | 210 | [Sy Isean](https://github.com/sean22-blip) <sub>&#64;sean22-blip</sub> | **385** | 325 | 1 | 0 | 0 |
@@ -1150,13 +1150,13 @@
 | 306 | [Haysan](https://github.com/Haysansan) <sub>&#64;Haysansan</sub> | **251** | 179 | 40 | 0 | 1 |
 | 307 | [Chhay kongkea](https://github.com/Chhay-Kongkea) <sub>&#64;Chhay-Kongkea</sub> | **250** | 192 | 0 | 0 | 0 |
 | 308 | [Rout Martin](https://github.com/routmartin) <sub>&#64;routmartin</sub> | **248** | 232 | 5 | 0 | 0 |
-| 309 | [SOUM SOMON](https://github.com/SOMONSOUM) <sub>&#64;SOMONSOUM</sub> | **247** | 222 | 0 | 0 | 0 |
-| 310 | [Chanthoeun Kim](https://github.com/Chanthoeun) <sub>&#64;Chanthoeun</sub> | **246** | 234 | 7 | 0 | 0 |
-| 311 | [ម៉ៅ សុខជា](https://github.com/Maosokchea1) <sub>&#64;Maosokchea1</sub> | **246** | 214 | 0 | 0 | 0 |
-| 312 | [Chey Somatra](https://github.com/somatra-dev) <sub>&#64;somatra-dev</sub> | **244** | 191 | 0 | 0 | 0 |
-| 313 | [Heat Koemnak](https://github.com/heatkoemnak) <sub>&#64;heatkoemnak</sub> | **243** | 237 | 0 | 0 | 0 |
-| 314 | [Pun viraksakada](https://github.com/ahmok4081-bit) <sub>&#64;ahmok4081-bit</sub> | **243** | 223 | 0 | 0 | 0 |
-| 315 | [Tola Ouen](https://github.com/tolaouen) <sub>&#64;tolaouen</sub> | **243** | 117 | 114 | 2 | 1 |
+| 309 | [Chanthoeun Kim](https://github.com/Chanthoeun) <sub>&#64;Chanthoeun</sub> | **246** | 234 | 7 | 0 | 0 |
+| 310 | [ម៉ៅ សុខជា](https://github.com/Maosokchea1) <sub>&#64;Maosokchea1</sub> | **246** | 214 | 0 | 0 | 0 |
+| 311 | [Chey Somatra](https://github.com/somatra-dev) <sub>&#64;somatra-dev</sub> | **244** | 191 | 0 | 0 | 0 |
+| 312 | [Heat Koemnak](https://github.com/heatkoemnak) <sub>&#64;heatkoemnak</sub> | **243** | 237 | 0 | 0 | 0 |
+| 313 | [Pun viraksakada](https://github.com/ahmok4081-bit) <sub>&#64;ahmok4081-bit</sub> | **243** | 223 | 0 | 0 | 0 |
+| 314 | [Tola Ouen](https://github.com/tolaouen) <sub>&#64;tolaouen</sub> | **243** | 117 | 114 | 2 | 1 |
+| 315 | [SOUM SOMON](https://github.com/SOMONSOUM) <sub>&#64;SOMONSOUM</sub> | **242** | 218 | 0 | 0 | 0 |
 | 316 | [CHHAIRIN](https://github.com/SARONCHAIRIN) <sub>&#64;SARONCHAIRIN</sub> | **242** | 207 | 20 | 0 | 2 |
 | 317 | [Len Monireach](https://github.com/monireach2480) <sub>&#64;monireach2480</sub> | **242** | 181 | 40 | 5 | 0 |
 | 318 | [Lay Nath](https://github.com/LayNath242) <sub>&#64;LayNath242</sub> | **241** | 227 | 12 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,481 of 2,443 discovered developers (962 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 71 of 174 in round 2.
+- **Location discovery:** term 74 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

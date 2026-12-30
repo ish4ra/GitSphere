@@ -1050,7 +1050,7 @@
 | 408 | [Mahmut Uludag](https://github.com/uludag) <sub>&#64;uludag</sub> | **36** | 6 | <sub>Thuwal, Saudi Arabia</sub> |
 | 409 | [Shahad](https://github.com/itshahad) <sub>&#64;itshahad</sub> | **36** | 4 | <sub>Jeddah, Saudi Arabia</sub> |
 | 410 | [Mohammed Awad &#124; Canary](https://github.com/canaryDev41) <sub>&#64;canaryDev41</sub> | **36** | 0 | <sub>Saudi Arabia</sub> |
-| 411 | [Elton Chen-Yu Ho](https://github.com/ChenYuHo) <sub>&#64;ChenYuHo</sub> | **35** | 93 | <sub>Jeddah, Saudi Arabia</sub> |
+| 411 | [Elton Chen-Yu Ho](https://github.com/ChenYuHo) <sub>&#64;ChenYuHo</sub> | **35** | 94 | <sub>Jeddah, Saudi Arabia</sub> |
 | 412 | [Basel Alragmi](https://github.com/Bassil-ali) <sub>&#64;Bassil-ali</sub> | **35** | 59 | <sub>Saudi Arabia</sub> |
 | 413 | [Hasan Al-Hamed](https://github.com/devhasanalhamed) <sub>&#64;devhasanalhamed</sub> | **35** | 33 | <sub>Saudi Arabia</sub> |
 | 414 | [alsobihi](https://github.com/alsobihi) <sub>&#64;alsobihi</sub> | **35** | 31 | <sub>Saudi Arabia</sub> |

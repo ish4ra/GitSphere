@@ -1429,8 +1429,8 @@
 | 771 | [besmir ibrahimi el da bellino](https://github.com/besmiribrahimi) <sub>&#64;besmiribrahimi</sub> | **1** | 22 | <sub>Kosovo</sub> |
 | 772 | [Delvin Krasniqi](https://github.com/delvinkrasniqi) <sub>&#64;delvinkrasniqi</sub> | **1** | 21 | <sub>Kosovo</sub> |
 | 773 | [Xhemajl Prekorogja](https://github.com/hello-xhemajl) <sub>&#64;hello-xhemajl</sub> | **1** | 21 | <sub>Pristina</sub> |
-| 774 | [Art Elshani](https://github.com/elshaniart) <sub>&#64;elshaniart</sub> | **1** | 18 | <sub>Prishtina, Kosovo</sub> |
-| 775 | [Roland Lluka](https://github.com/rolandlluka) <sub>&#64;rolandlluka</sub> | **1** | 18 | <sub>Kosovo</sub> |
+| 774 | [Roland Lluka](https://github.com/rolandlluka) <sub>&#64;rolandlluka</sub> | **1** | 19 | <sub>Kosovo</sub> |
+| 775 | [Art Elshani](https://github.com/elshaniart) <sub>&#64;elshaniart</sub> | **1** | 18 | <sub>Prishtina, Kosovo</sub> |
 | 776 | [taxhidin](https://github.com/taxhidin) <sub>&#64;taxhidin</sub> | **1** | 18 | <sub>Kosovo</sub> |
 | 777 | [Aldrin Islami](https://github.com/Aldrin1807) <sub>&#64;Aldrin1807</sub> | **1** | 17 | <sub>Kosova</sub> |
 | 778 | [Ardi Hyseni](https://github.com/Ardihysenii) <sub>&#64;Ardihysenii</sub> | **1** | 17 | <sub>Based in Podujevë / Prishtinë,…</sub> |

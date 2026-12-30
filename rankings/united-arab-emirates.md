@@ -612,115 +612,115 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/spytensor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spytensor/muster"><b>spytensor/muster</b></a><br><sub>Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control pl…</sub></td>
+<td align="right"><b>779</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/HavenDV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HavenDV/H.NotifyIcon"><b>HavenDV/H.NotifyIcon</b></a><br><sub>TrayIcon for WPF/WinUI/Uno/MAUI</sub></td>
 <td align="right"><b>774</b></td>
 <td align="right">58</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/jublo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jublo/codebird-php"><b>jublo/codebird-php</b></a><br><sub>Easy access to the Twitter REST API, Direct Messages API, Account Activity API, TON (Object Nest) API and Twitter Ads A…</sub></td>
 <td align="right"><b>771</b></td>
 <td align="right">225</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
 <td align="right"><b>765</b></td>
 <td align="right">276</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/echo724.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echo724/notion2md"><b>echo724/notion2md</b></a><br><sub>Notion Markdown Exporter with Python Cli</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/acmbpdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acmbpdc/openlib.cs"><b>acmbpdc/openlib.cs</b></a><br><sub>📚 A Collection of Free &amp; Open Resources for University Coursework in Computer Science.</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Patrick-Kladek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Patrick-Kladek/ScreenshotFramer"><b>Patrick-Kladek/ScreenshotFramer</b></a><br><sub>Create localized App Store screenshots</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">42</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/go-plugin"><b>knqyf263/go-plugin</b></a><br><sub>Go Plugin System over WebAssembly</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ironcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ironcev/awesome-roslyn"><b>ironcev/awesome-roslyn</b></a><br><sub>Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source…</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">62</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/anup-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anup-a/svgwave"><b>anup-a/svgwave</b></a><br><sub>SVG Wave is a tiny, free and beautiful SVG gradient waves generator for your next design.</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">72</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Sudoku-GUI-Solver"><b>techwithtim/Sudoku-GUI-Solver</b></a><br><sub>This is a sudoku solver using the backtracking algorithm. It includes a graphical GUI as well as a text based version.</sub></td>
 <td align="right"><b>720</b></td>
 <td align="right">335</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/laravel-subscriptions"><b>rinvex/laravel-subscriptions</b></a> <sub>archived</sub><br><sub>⚠️ &#91;ABANDONED&#93; Rinvex Subscribable is a flexible plans and subscription management system for Laravel, with the require…</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">339</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/DenizParlak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DenizParlak/Zeus"><b>DenizParlak/Zeus</b></a><br><sub>AWS Auditing &amp; Hardening Tool</sub></td>
 <td align="right"><b>715</b></td>
 <td align="right">93</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/graninas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graninas/cpp_functional_programming"><b>graninas/cpp&#95;functional&#95;programming</b></a><br><sub>List of materials about functional programming in C++</sub></td>
 <td align="right"><b>713</b></td>
 <td align="right">64</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/furqanZafar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/furqanZafar/react-selectize"><b>furqanZafar/react-selectize</b></a></td>
 <td align="right"><b>701</b></td>
 <td align="right">130</td>
 <td>LiveScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/anmol098.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anmol098/anmol098"><b>anmol098/anmol098</b></a><br><sub>If you are forking please do not forget to star the repo</sub></td>
 <td align="right"><b>695</b></td>
 <td align="right">811</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/spytensor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spytensor/muster"><b>spytensor/muster</b></a><br><sub>Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control pl…</sub></td>
-<td align="right"><b>684</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -754,7 +754,7 @@
 | Haskell | 1 | ▍ | 1.1k | #53 <a href="https://github.com/graninas/software-design-in-haskell">graninas/software-design-in-haskell</a> |
 | HTML | 1 | ▍ | 1.0k | #59 <a href="https://github.com/techwithtim/Flask-Web-App-Tutorial">techwithtim/Flask-Web-App-Tutorial</a> |
 | Jupyter Notebook | 1 | ▍ | 989 | #60 <a href="https://github.com/ematvey/tensorflow-seq2seq-tutorials">ematvey/tensorflow-seq2seq-tutorials</a> |
-| LiveScript | 1 | ▍ | 701 | #98 <a href="https://github.com/furqanZafar/react-selectize">furqanZafar/react-selectize</a> |
+| LiveScript | 1 | ▍ | 701 | #99 <a href="https://github.com/furqanZafar/react-selectize">furqanZafar/react-selectize</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 684 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 695 stars; 150 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

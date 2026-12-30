@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/wojtekmaj"><img src="https://avatars.githubusercontent.com/u/5426427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wojtekmaj"><b>Wojciech Maj</b></a><br><sub>&#64;wojtekmaj</sub></td>
-<td align="right"><b>3,565</b></td>
+<td align="right"><b>3,566</b></td>
 <td align="right">127</td>
 <td><sub>Kraków, Poland</sub></td>
 </tr>
@@ -954,10 +954,10 @@
 | 312 | [Air](https://github.com/Air14) <sub>&#64;Air14</sub> | **254** | 6 | <sub>Poland, Wrocław</sub> |
 | 313 | [Wojciech Lewicki](https://github.com/WoLewicki) <sub>&#64;WoLewicki</sub> | **253** | 73 | <sub>Kraków, Poland</sub> |
 | 314 | [Ondrik8](https://github.com/Ondrik8) <sub>&#64;Ondrik8</sub> | **252** | 444 | <sub>Poland</sub> |
-| 315 | [Mateusz Paprocki](https://github.com/mattpap) <sub>&#64;mattpap</sub> | **252** | 38 | <sub>Wrocław/Jordanów Śląski, Poland</sub> |
-| 316 | [Damian Legawiec](https://github.com/damianlegawiec) <sub>&#64;damianlegawiec</sub> | **252** | 24 | <sub>Warsaw, Poland</sub> |
-| 317 | [Tymon Tobolski](https://github.com/teamon) <sub>&#64;teamon</sub> | **251** | 113 | <sub>Poland</sub> |
-| 318 | [Jakub Kozera](https://github.com/jakubkozera) <sub>&#64;jakubkozera</sub> | **251** | 58 | <sub>Cracow</sub> |
+| 315 | [Jakub Kozera](https://github.com/jakubkozera) <sub>&#64;jakubkozera</sub> | **252** | 58 | <sub>Cracow</sub> |
+| 316 | [Mateusz Paprocki](https://github.com/mattpap) <sub>&#64;mattpap</sub> | **252** | 38 | <sub>Wrocław/Jordanów Śląski, Poland</sub> |
+| 317 | [Damian Legawiec](https://github.com/damianlegawiec) <sub>&#64;damianlegawiec</sub> | **252** | 24 | <sub>Warsaw, Poland</sub> |
+| 318 | [Tymon Tobolski](https://github.com/teamon) <sub>&#64;teamon</sub> | **251** | 113 | <sub>Poland</sub> |
 | 319 | [Michał Nieścior](https://github.com/NiesciorMichal) <sub>&#64;NiesciorMichal</sub> | **251** | 16 | <sub>Gliwice</sub> |
 | 320 | [mzet](https://github.com/mzet-) <sub>&#64;mzet-</sub> | **251** | 9 | <sub>Sopot, Poland, EU</sub> |
 | 321 | [Damian Tarnawski](https://github.com/thetarnav) <sub>&#64;thetarnav</sub> | **250** | 134 | <sub>Wrocław, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pi0"><b>Pooya Parsa</b></a><br><sub>&#64;pi0</sub></td>
-<td align="right"><b>5,375</b></td>
+<td align="right"><b>5,376</b></td>
 <td align="right">437</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1070,7 +1070,7 @@
 | 428 | [Anna Greaves](https://github.com/AJGreaves) <sub>&#64;AJGreaves</sub> | **287** | 112 | <sub>Amsterdam, The Netherlands</sub> |
 | 429 | [Sjoerd Visscher](https://github.com/sjoerdvisscher) <sub>&#64;sjoerdvisscher</sub> | **287** | 94 | <sub>Oisterwijk, NL</sub> |
 | 430 | [Alex Bouma](https://github.com/stayallive) <sub>&#64;stayallive</sub> | **287** | 62 | <sub>The Netherlands</sub> |
-| 431 | [Maarten Zuidhoorn](https://github.com/Mrtenz) <sub>&#64;Mrtenz</sub> | **285** | 69 | <sub>The Netherlands</sub> |
+| 431 | [Maarten Zuidhoorn](https://github.com/Mrtenz) <sub>&#64;Mrtenz</sub> | **286** | 69 | <sub>The Netherlands</sub> |
 | 432 | [Edwin Vermeer](https://github.com/evermeer) <sub>&#64;evermeer</sub> | **285** | 32 | <sub>Anna Paulowna</sub> |
 | 433 | [Ruben de Laat](https://github.com/rubendel) <sub>&#64;rubendel</sub> | **285** | 5 | <sub>The Netherlands</sub> |
 | 434 | [Nikita Fedkin](https://github.com/nixel2007) <sub>&#64;nixel2007</sub> | **284** | 188 | <sub>Haarlem, the Netherlands</sub> |
@@ -1162,9 +1162,9 @@
 | 512 | [Denis Ineshin](https://github.com/IonDen) <sub>&#64;IonDen</sub> | **253** | 27 | <sub>Amsterdam, Netherlands</sub> |
 | 513 | [Sebastiaan van Steenis](https://github.com/superseb) <sub>&#64;superseb</sub> | **252** | 264 | <sub>Netherlands</sub> |
 | 514 | [Eivind Fonn](https://github.com/TheBB) <sub>&#64;TheBB</sub> | **252** | 202 | <sub>Wageningen, Netherlands</sub> |
-| 515 | [Cynthia Peter](https://github.com/CynthiaPeter) <sub>&#64;CynthiaPeter</sub> | **252** | 65 | <sub>Amsterdam, Netherlands</sub> |
-| 516 | [Nima Habibkhoda](https://github.com/nimahkh) <sub>&#64;nimahkh</sub> | **251** | 80 | <sub>The Netherlands</sub> |
-| 517 | [Pepijn Verburg](https://github.com/pepijnverburg) <sub>&#64;pepijnverburg</sub> | **251** | 5 | <sub>Eindhoven, The Netherlands</sub> |
+| 515 | [Nima Habibkhoda](https://github.com/nimahkh) <sub>&#64;nimahkh</sub> | **252** | 80 | <sub>The Netherlands</sub> |
+| 516 | [Cynthia Peter](https://github.com/CynthiaPeter) <sub>&#64;CynthiaPeter</sub> | **252** | 65 | <sub>Amsterdam, Netherlands</sub> |
+| 517 | [Pepijn Verburg](https://github.com/pepijnverburg) <sub>&#64;pepijnverburg</sub> | **252** | 5 | <sub>Eindhoven, The Netherlands</sub> |
 | 518 | [Shivam Dixit](https://github.com/shivamdixit) <sub>&#64;shivamdixit</sub> | **250** | 81 | <sub>Amsterdam, Netherlands</sub> |
 | 519 | [Rudger](https://github.com/Rud5G) <sub>&#64;Rud5G</sub> | **249** | 550 | <sub>Rotterdam, NL</sub> |
 | 520 | [Mikhail Larchanka](https://github.com/larchanka) <sub>&#64;larchanka</sub> | **249** | 92 | <sub>Amsterdam, Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

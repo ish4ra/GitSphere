@@ -38,31 +38,31 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><img src="https://github.com/shadijhade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadijhade/glint"><b>shadijhade/glint</b></a><br><sub>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any driv…</sub></td>
+<td align="right"><b>805</b></td>
+<td align="right">59</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/Abdallah-Alwarawreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdallah-Alwarawreh/Syrup"><b>Abdallah-Alwarawreh/Syrup</b></a> <sub>archived</sub><br><sub>Syrup, a Honey alternative</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-trpc-generator"><b>omar-dulaimi/prisma-trpc-generator</b></a><br><sub>Prisma 2+ generator to emit fully implemented tRPC routers</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><img src="https://github.com/Ahmadalsofi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmadalsofi/SOTabBar"><b>Ahmadalsofi/SOTabBar</b></a><br><sub>Light way to add Fancy bottom bar 📲</sub></td>
 <td align="right"><b>674</b></td>
 <td align="right">72</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><img src="https://github.com/shadijhade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadijhade/glint"><b>shadijhade/glint</b></a><br><sub>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any driv…</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">48</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -733,10 +733,10 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 2.2k | #31 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
-| Swift | 14 | ███████ | 4.2k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
+| Swift | 14 | ███████ | 4.2k | #6 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
 | TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 10 | █████ | 1.8k | #12 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
-| Rust | 9 | ████▌ | 4.7k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| Rust | 9 | ████▌ | 4.9k | #3 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Java | 5 | ██▌ | 1.4k | #22 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | No language detected | 5 | ██▌ | 867 | #24 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 62 stars; 150 attributed candidates are tracked.
 - 76 multi-repository owners are queued for expansion.
-- **Location discovery:** term 20 of 106 in round 1.
+- **Location discovery:** term 22 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

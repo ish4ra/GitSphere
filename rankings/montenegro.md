@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/QuasarApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuasarApp/CQtDeployer"><b>QuasarApp/CQtDeployer</b></a><br><sub>This project is used to deploy applications written using QML, qt or other С / С++ frameworks.</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">93</td>
 <td>C++</td>
 </tr>

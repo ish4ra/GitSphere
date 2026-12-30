@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;230k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;229k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/EE.json">JSON</a>
 
 </div>
 
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/rubygarage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rubygarage/collection-view-layouts"><b>rubygarage/collection-view-layouts</b></a><br><sub>A library that implements custom flow layouts for iOS apps</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">86</td>
 <td>Swift</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Templates"><b>AvaloniaUI/Avalonia.Templates</b></a><br><sub>Avalonia Templates for &#96;dotnet new&#96;</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>676</b></td>
 <td align="right">99</td>
 <td>C#</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/dullgiulio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dullgiulio/pingo"><b>dullgiulio/pingo</b></a><br><sub>Plugins for Go</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
@@ -544,14 +544,14 @@
 <td align="right">75</td>
 <td><img src="https://github.com/transferwise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/transferwise/pipelinewise"><b>transferwise/pipelinewise</b></a><br><sub>Data Pipeline Framework using the singer.io spec</sub></td>
 <td align="right"><b>664</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>657</b></td>
-<td align="right">80</td>
+<td align="right"><b>663</b></td>
+<td align="right">81</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -586,141 +586,141 @@
 <td align="right">81</td>
 <td><img src="https://github.com/taivop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taivop/joke-dataset"><b>taivop/joke-dataset</b></a> <sub>archived</sub><br><sub>A dataset of 200k English plaintext jokes.</sub></td>
 <td align="right"><b>627</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ali-zahedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-zahedi/az-iranian-bank-gateways"><b>ali-zahedi/az-iranian-bank-gateways</b></a><br><sub>درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با است…</sub></td>
-<td align="right"><b>626</b></td>
+<td align="right"><b>627</b></td>
 <td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/taivop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taivop/awesome-data-annotation"><b>taivop/awesome-data-annotation</b></a> <sub>archived</sub><br><sub>A list of tools for annotating data, managing annotations, etc.</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">68</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/teeotsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teeotsa/windows-11-debloat"><b>teeotsa/windows-11-debloat</b></a><br><sub>Script to optimize your installation of Windows 11.</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">57</td>
 <td>PowerShell</td>
 </tr>
 <tr>
+<td align="right">84</td>
+<td><img src="https://github.com/taivop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/taivop/awesome-data-annotation"><b>taivop/awesome-data-annotation</b></a> <sub>archived</sub><br><sub>A list of tools for annotating data, managing annotations, etc.</sub></td>
+<td align="right"><b>616</b></td>
+<td align="right">68</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">85</td>
-<td><img src="https://github.com/StackCache780.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StackCache780/foundry-hiero-16"><b>StackCache780/foundry-hiero-16</b></a><br><sub>Foundry Hiero 16; node-based compositing and VFX software for Windows desktop; timeline compositing, 2D/3D tracking and…</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/Obinnaye03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Obinnaye03/anaconda-navigator-2024"><b>Obinnaye03/anaconda-navigator-2024</b></a><br><sub>Anaconda Navigator 2024 is a desktop GUI for managing conda environments and launching data science tools without comma…</sub></td>
-<td align="right"><b>607</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/ivanvasiliev3173.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanvasiliev3173/qgis"><b>ivanvasiliev3173/qgis</b></a><br><sub>Views, edits, and analyzes geospatial vector and raster layers with the Windows desktop application QGIS.</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/st4rrepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st4rrepo/quest-toad-data-point-5"><b>st4rrepo/quest-toad-data-point-5</b></a><br><sub>Quest Toad Data Point 5 is a database query and analysis tool that lets data professionals connect to multiple sources…</sub></td>
-<td align="right"><b>603</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><img src="https://github.com/perfectline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perfectline/validates_url"><b>perfectline/validates&#95;url</b></a><br><sub>URL Validation for Rails</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">111</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">86</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Citrus.Avalonia"><b>AvaloniaUI/Citrus.Avalonia</b></a> <sub>archived</sub><br><sub>Modern styles for Avalonia controls.</sub></td>
 <td align="right"><b>596</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">87</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/imapflow"><b>postalsys/imapflow</b></a><br><sub>IMAP Client library for EmailEngine Email API (https://emailengine.app)</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">88</td>
 <td><img src="https://github.com/openscoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openscoring/openscoring"><b>openscoring/openscoring</b></a><br><sub>REST web service for the true real-time scoring (&lt;1 ms) of Scikit-Learn, R and Apache Spark models</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">172</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">89</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Zverik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zverik/every_door"><b>Zverik/every&#95;door</b></a><br><sub>A dedicated app for collecting thousands of POI for OpenStreetMap</sub></td>
 <td align="right"><b>573</b></td>
 <td align="right">59</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">91</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/json-stringify-safe"><b>moll/json-stringify-safe</b></a><br><sub>Like JSON.stringify, but doesn&#39;t throw on circular references</sub></td>
 <td align="right"><b>557</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">92</td>
 <td><img src="https://github.com/usetania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usetania/tania"><b>usetania/tania</b></a> <sub>archived</sub><br><sub>A PHP based, free, and open source farming management system.</sub></td>
 <td align="right"><b>543</b></td>
 <td align="right">85</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">93</td>
 <td><img src="https://github.com/jpmml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpmml/jpmml-sklearn"><b>jpmml/jpmml-sklearn</b></a><br><sub>Java library and command-line application for converting Scikit-Learn pipelines to PMML</sub></td>
 <td align="right"><b>541</b></td>
 <td align="right">116</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">94</td>
 <td><img src="https://github.com/cryptee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptee/web-client"><b>cryptee/web-client</b></a><br><sub>Cryptee&#39;s web client source code for all platforms.</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">95</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/matterport-dl"><b>rebane2001/matterport-dl</b></a><br><sub>A downloader for matterport virtual tours</sub></td>
 <td align="right"><b>530</b></td>
 <td align="right">148</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Perdolique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Perdolique/PETOOH"><b>Perdolique/PETOOH</b></a><br><sub>( a fundamentally new programming language )&gt;🐓</sub></td>
 <td align="right"><b>522</b></td>
 <td align="right">41</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/LumexUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumexUI/lumexui"><b>LumexUI/lumexui</b></a> <sub>archived</sub><br><sub>🚀 A versatile Blazor UI library built using Tailwind CSS.</sub></td>
+<td align="right"><b>522</b></td>
+<td align="right">33</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/ria-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ria-com/nomeroff-net"><b>ria-com/nomeroff-net</b></a><br><sub>Nomeroff Net. Automatic numberplate recognition system.</sub></td>
+<td align="right"><b>521</b></td>
+<td align="right">168</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/aleksandr-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleksandr-m/gitflow-maven-plugin"><b>aleksandr-m/gitflow-maven-plugin</b></a><br><sub>The Git-Flow Maven Plugin supports various Git workflows, including GitFlow and GitHub Flow. This plugin runs Git and M…</sub></td>
+<td align="right"><b>506</b></td>
+<td align="right">184</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/dennwc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dennwc/dom"><b>dennwc/dom</b></a><br><sub>DOM library for Go and WASM</sub></td>
+<td align="right"><b>505</b></td>
+<td align="right">57</td>
+<td>Go</td>
 </tr>
 </tbody>
 </table>
@@ -734,28 +734,28 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 20 | ████████ | 54k | #3 <a href="https://github.com/nodemailer/nodemailer">nodemailer/nodemailer</a> |
 | JavaScript | 15 | ██████ | 38k | #2 <a href="https://github.com/ersinkoc/phonebox">ersinkoc/phonebox</a> |
-| Java | 8 | ███▎ | 11k | #10 <a href="https://github.com/s4kibs4mi/java-developer-roadmap">s4kibs4mi/java-developer-roadmap</a> |
-| Go | 7 | ██▊ | 22k | #5 <a href="https://github.com/bxcodec/go-clean-arch">bxcodec/go-clean-arch</a> |
-| Rust | 7 | ██▊ | 5.3k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
-| C# | 6 | ██▍ | 36k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |
+| Java | 9 | ███▋ | 11k | #10 <a href="https://github.com/s4kibs4mi/java-developer-roadmap">s4kibs4mi/java-developer-roadmap</a> |
+| Go | 8 | ███▎ | 23k | #5 <a href="https://github.com/bxcodec/go-clean-arch">bxcodec/go-clean-arch</a> |
+| C# | 7 | ██▊ | 37k | #1 <a href="https://github.com/AvaloniaUI/Avalonia">AvaloniaUI/Avalonia</a> |
 | No language detected | 6 | ██▍ | 11k | #8 <a href="https://github.com/Wolg/awesome-swift">Wolg/awesome-swift</a> |
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
 | C++ | 5 | ██ | 23k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
+| Rust | 3 | █▎ | 2.9k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
 | Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
 | Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
+| Jupyter Notebook | 2 | ▊ | 1.2k | #80 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
 | Objective-C | 1 | ▍ | 3.9k | #11 <a href="https://github.com/2ndalpha/gasmask">2ndalpha/gasmask</a> |
 | PHP | 1 | ▍ | 2.2k | #19 <a href="https://github.com/rebing/graphql-laravel">rebing/graphql-laravel</a> |
 | Kotlin | 1 | ▍ | 1.9k | #24 <a href="https://github.com/carlrobertoh/ProxyAI">carlrobertoh/ProxyAI</a> |
 | Lua | 1 | ▍ | 1.3k | #37 <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring">JoosepAlviste/nvim-ts-context-commentst…</a> |
 | Markdown | 1 | ▍ | 1.1k | #45 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
-| Swift | 1 | ▍ | 687 | #70 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
+| Swift | 1 | ▍ | 685 | #70 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
 | Vim Script | 1 | ▍ | 674 | #73 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
-| Jupyter Notebook | 1 | ▍ | 645 | #80 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
-| PowerShell | 1 | ▍ | 614 | #84 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
-| CSS | 1 | ▍ | 543 | #96 <a href="https://github.com/usetania/tania">usetania/tania</a> |
+| PowerShell | 1 | ▍ | 618 | #83 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
+| CSS | 1 | ▍ | 543 | #92 <a href="https://github.com/usetania/tania">usetania/tania</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 522 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 505 stars; 146 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/larymak"><img src="https://avatars.githubusercontent.com/u/63947040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larymak"><b>Hillary Nyakundi</b></a><br><sub>&#64;larymak</sub></td>
-<td align="right"><b>950</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">44</td>
 <td><sub>Kenya</sub></td>
 </tr>
@@ -767,7 +767,7 @@
 | 133 | [Newton Munene](https://github.com/newtonmunene99) <sub>&#64;newtonmunene99</sub> | **304** | 102 | <sub>Nairobi,Kenya</sub> |
 | 134 | [Dickens odera](https://github.com/Dickens-odera) <sub>&#64;Dickens-odera</sub> | **303** | 179 | <sub>Nairobi, Kenya</sub> |
 | 135 | [Gibson Kemboi](https://github.com/Domains18) <sub>&#64;Domains18</sub> | **303** | 80 | <sub>Kenya</sub> |
-| 136 | [Christian Kisutsa](https://github.com/xtiankisutsa) <sub>&#64;xtiankisutsa</sub> | **301** | 676 | <sub>Nairobi, Kenya</sub> |
+| 136 | [Christian Kisutsa](https://github.com/xtiankisutsa) <sub>&#64;xtiankisutsa</sub> | **302** | 676 | <sub>Nairobi, Kenya</sub> |
 | 137 | [Arnold k](https://github.com/nianod) <sub>&#64;nianod</sub> | **301** | 90 | <sub>Downtown, Kenya</sub> |
 | 138 | [Kelvin Kamau](https://github.com/kelvinkamau) <sub>&#64;kelvinkamau</sub> | **300** | 17 | <sub>Nairobi</sub> |
 | 139 | [Allan Kiche](https://github.com/kiche-allan) <sub>&#64;kiche-allan</sub> | **299** | 154 | <sub>Nairobi, Kenya</sub> |
@@ -810,9 +810,9 @@
 | 176 | [Njuguna Samwel Mugo](https://github.com/lewmas9152) <sub>&#64;lewmas9152</sub> | **257** | 61 | <sub>nyeri</sub> |
 | 177 | [Frankie Okoth](https://github.com/frankieokoth) <sub>&#64;frankieokoth</sub> | **257** | 2 | <sub>Nairobi</sub> |
 | 178 | [David Lemayian](https://github.com/DavidLemayian) <sub>&#64;DavidLemayian</sub> | **254** | 56 | <sub>Nairobi, Kenya</sub> |
-| 179 | [ValentineRutto](https://github.com/valentineRutto) <sub>&#64;valentineRutto</sub> | **253** | 172 | <sub>nairobi,kenya</sub> |
-| 180 | [Erick Mutua](https://github.com/Mechantchulo) <sub>&#64;Mechantchulo</sub> | **253** | 72 | <sub>Nakuru</sub> |
-| 181 | [wathika](https://github.com/wathika-eng) <sub>&#64;wathika-eng</sub> | **252** | 41 | <sub>Kenya</sub> |
+| 179 | [Erick Mutua](https://github.com/Mechantchulo) <sub>&#64;Mechantchulo</sub> | **253** | 72 | <sub>Nakuru</sub> |
+| 180 | [ValentineRutto](https://github.com/valentineRutto) <sub>&#64;valentineRutto</sub> | **252** | 172 | <sub>nairobi,kenya</sub> |
+| 181 | [wathika](https://github.com/wathika-eng) <sub>&#64;wathika-eng</sub> | **252** | 42 | <sub>Kenya</sub> |
 | 182 | [mikey](https://github.com/mikeyhodl) <sub>&#64;mikeyhodl</sub> | **251** | 1,607 | <sub>Kenya</sub> |
 | 183 | [Clement Ochieng](https://github.com/Oclemy) <sub>&#64;Oclemy</sub> | **250** | 501 | <sub>Nairobi,Kenya</sub> |
 | 184 | [0x01](https://github.com/MurungaOwen) <sub>&#64;MurungaOwen</sub> | **250** | 107 | <sub>Nairobi</sub> |
@@ -901,8 +901,8 @@
 | 259 | [Eton Otieno](https://github.com/etonotieno) <sub>&#64;etonotieno</sub> | **202** | 39 | <sub>Nairobi, Kenya</sub> |
 | 260 | [Brian Orwe](https://github.com/Borwe) <sub>&#64;Borwe</sub> | **201** | 145 | <sub>Mombasa, Kenya</sub> |
 | 261 | [Patrick waweru](https://github.com/iampato) <sub>&#64;iampato</sub> | **201** | 98 | <sub>Nairobi, Kenya</sub> |
-| 262 | [Barclay Koin](https://github.com/Bakley) <sub>&#64;Bakley</sub> | **199** | 247 | <sub>Nairobi,Kenya</sub> |
-| 263 | [David Amunga](https://github.com/davidamunga) <sub>&#64;davidamunga</sub> | **199** | 106 | <sub>Nairobi</sub> |
+| 262 | [David Amunga](https://github.com/davidamunga) <sub>&#64;davidamunga</sub> | **200** | 106 | <sub>Nairobi</sub> |
+| 263 | [Barclay Koin](https://github.com/Bakley) <sub>&#64;Bakley</sub> | **199** | 247 | <sub>Nairobi,Kenya</sub> |
 | 264 | [Silva Tech](https://github.com/SilvaTechB) <sub>&#64;SilvaTechB</sub> | **199** | 98 | <sub>Kenya</sub> |
 | 265 | [Joyce Echessa](https://github.com/echessa) <sub>&#64;echessa</sub> | **198** | 81 | <sub>Nairobi, Kenya</sub> |
 | 266 | [Barbara Maina](https://github.com/agbarbie) <sub>&#64;agbarbie</sub> | **198** | 30 | <sub>Nyeri, Kenya</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 75 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 75 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

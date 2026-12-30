@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/zSnails"><img src="https://avatars.githubusercontent.com/u/35583049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zSnails"><b>zSnails</b></a><br><sub>&#64;zSnails</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">62</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/lVoidi"><img src="https://avatars.githubusercontent.com/u/81118866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lVoidi"><b>rodri 👁️</b></a><br><sub>&#64;lVoidi</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">46</td>
 <td><sub>Cartago, Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/zSnails"><img src="https://avatars.githubusercontent.com/u/35583049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zSnails"><b>zSnails</b></a><br><sub>&#64;zSnails</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">62</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/diestrin"><img src="https://avatars.githubusercontent.com/u/909327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diestrin"><b>Diego Barahona</b></a><br><sub>&#64;diestrin</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">76</td>
+<td><sub>San Jose, Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/pabskun"><img src="https://avatars.githubusercontent.com/u/3477747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pabskun"><b>Pabs Monestel</b></a><br><sub>&#64;pabskun</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">48</td>
 <td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/diestrin"><img src="https://avatars.githubusercontent.com/u/909327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diestrin"><b>Diego Barahona</b></a><br><sub>&#64;diestrin</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">76</td>
-<td><sub>San Jose, Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

@@ -192,87 +192,87 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/udaymitchell06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings"><b>udaymitchell06/spitfire-audio-hans-zimmer-strings</b></a><br><sub>Spitfire Audio Hans Zimmer Strings; orchestral string library for Windows desktop; 344 players across 60 articulations,…</sub></td>
+<td align="right"><b>741</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><img src="https://github.com/coreshell2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreshell2001/opentext-encase-forensic"><b>coreshell2001/opentext-encase-forensic</b></a><br><sub>For digital forensics investigators, OpenText EnCase Forensic is the Windows tool that acquires, preserves, and analyze…</sub></td>
+<td align="right"><b>733</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/syncshort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syncshort/devart-dbforge-studio-oracle-6"><b>syncshort/devart-dbforge-studio-oracle-6</b></a><br><sub>DbForge Studio for Oracle is a database development IDE for Oracle on Windows. Includes PL/SQL editing, schema comparis…</sub></td>
+<td align="right"><b>731</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/paq-nvim"><b>savq/paq-nvim</b></a><br><sub>🌚 Neovim package manager</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">45</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">29</td>
 <td><img src="https://github.com/lfades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfades/static-tweet"><b>lfades/static-tweet</b></a></td>
 <td align="right"><b>686</b></td>
 <td align="right">106</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">30</td>
 <td><img src="https://github.com/mario-andreschak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mario-andreschak/FLUJO"><b>mario-andreschak/FLUJO</b></a><br><sub>Multi-Agent + Automation Harness: Graph-based Workflows, MCP, Self-Improving Agents. NextJs+React</sub></td>
 <td align="right"><b>678</b></td>
 <td align="right">91</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">31</td>
 <td><img src="https://github.com/fguzman82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fguzman82/gateGPT"><b>fguzman82/gateGPT</b></a><br><sub>Full Transformer into a custom chip. microGPT in RTL, generating names on a Virtex-5 FPGA at ~56k tokens/second.</sub></td>
 <td align="right"><b>669</b></td>
 <td align="right">107</td>
 <td>Verilog</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">32</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Frames"><b>jahirfiquitiva/Frames</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for wallpapers apps</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>652</b></td>
 <td align="right">134</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">33</td>
 <td><img src="https://github.com/AngelSanchezT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelSanchezT/books-1"><b>AngelSanchezT/books-1</b></a><br><sub>Books about Nodejs, Angular2, Agile, Clean Code, Docker, Golang, Microservices, REST, TDD, BDD, and Startups.</sub></td>
-<td align="right"><b>633</b></td>
-<td align="right">236</td>
+<td align="right"><b>635</b></td>
+<td align="right">238</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">34</td>
 <td><img src="https://github.com/DevCop95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCop95/bugbounty-lab101"><b>DevCop95/bugbounty-lab101</b></a><br><sub>A complete bug bounty workspace for HackerOne researchers. Includes scope enforcement, automated recon/vuln pipeline (4…</sub></td>
 <td align="right"><b>632</b></td>
 <td align="right">104</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">35</td>
 <td><img src="https://github.com/jonalxh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonalxh/Flask-Admin-Dashboard"><b>jonalxh/Flask-Admin-Dashboard</b></a><br><sub>Flask Admin customized using AdminLTE bootstrap template and flask security to offer a better Dashboard UX</sub></td>
 <td align="right"><b>624</b></td>
 <td align="right">195</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">36</td>
 <td><img src="https://github.com/zarfadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zarfadev/Navicat_Patch_v18"><b>zarfadev/Navicat&#95;Patch&#95;v18</b></a><br><sub>This repository provides a simple and effective solution to unlock all premium features of Navicat Premium v18. Follow…</sub></td>
-<td align="right"><b>611</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">111</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/coreshell2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreshell2001/opentext-encase-forensic"><b>coreshell2001/opentext-encase-forensic</b></a><br><sub>For digital forensics investigators, OpenText EnCase Forensic is the Windows tool that acquires, preserves, and analyze…</sub></td>
-<td align="right"><b>606</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/syncshort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syncshort/devart-dbforge-studio-oracle-6"><b>syncshort/devart-dbforge-studio-oracle-6</b></a><br><sub>DbForge Studio for Oracle is a database development IDE for Oracle on Windows. Includes PL/SQL editing, schema comparis…</sub></td>
-<td align="right"><b>605</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/udaymitchell06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings"><b>udaymitchell06/spitfire-audio-hans-zimmer-strings</b></a><br><sub>Spitfire Audio Hans Zimmer Strings; orchestral string library for Windows desktop; 344 players across 60 articulations,…</sub></td>
-<td align="right"><b>602</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -732,8 +732,8 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Rust | 22 | ████████ | 10k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
-| No language detected | 11 | ████ | 8.0k | #7 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
+| Rust | 22 | ████████ | 11k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
+| No language detected | 11 | ████ | 8.1k | #7 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
 | JavaScript | 10 | ███▋ | 6.6k | #11 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | Python | 9 | ███▎ | 11k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
 | Java | 8 | ██▉ | 5.8k | #6 <a href="https://github.com/lordnordic-debug/StradaOS">lordnordic-debug/StradaOS</a> |
@@ -749,7 +749,7 @@
 | Vim Script | 1 | ▍ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▍ | 1.1k | #13 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
 | C++ | 1 | ▍ | 831 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
-| Verilog | 1 | ▍ | 669 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
+| Verilog | 1 | ▍ | 669 | #31 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
 | Squirrel | 1 | ▍ | 399 | #71 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 
 </details>

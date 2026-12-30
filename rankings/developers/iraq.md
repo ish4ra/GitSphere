@@ -893,7 +893,7 @@
 | 251 | [Muhammad F. Musad](https://github.com/mussad) <sub>&#64;mussad</sub> | **31** | 6 | <sub>Iraq</sub> |
 | 252 | [Ahmed Jasim](https://github.com/ahmedjas1m) <sub>&#64;ahmedjas1m</sub> | **31** | 0 | <sub>Erbil</sub> |
 | 253 | [Mohammad Nadhim](https://github.com/mohammadnazm) <sub>&#64;mohammadnazm</sub> | **30** | 125 | <sub>Erbil, Iraq</sub> |
-| 254 | [redcodemohammed](https://github.com/redcodemohammed) <sub>&#64;redcodemohammed</sub> | **30** | 100 | <sub>Iraq, Karbala</sub> |
+| 254 | [redcodemohammed](https://github.com/redcodemohammed) <sub>&#64;redcodemohammed</sub> | **30** | 101 | <sub>Iraq, Karbala</sub> |
 | 255 | [Haider A.H](https://github.com/h5d7r) <sub>&#64;h5d7r</sub> | **30** | 47 | <sub>iraq</sub> |
 | 256 | [Falah H. Abbas](https://github.com/FalahHAbbas) <sub>&#64;FalahHAbbas</sub> | **30** | 26 | <sub>Baghdad</sub> |
 | 257 | [Baker Alazzawi](https://github.com/SmoKerIV) <sub>&#64;SmoKerIV</sub> | **30** | 21 | <sub>Iraq/Baghdad</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 42 of 149 in round 2.
+- **Location discovery:** term 45 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

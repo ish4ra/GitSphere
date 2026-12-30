@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vl4dt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vl4dt/godot-skills"><b>vl4dt/godot-skills</b></a><br><sub>Godot 4.x game development skills for AI coding agents. 12 specialized skills covering GDScript, C#, physics, animation…</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>

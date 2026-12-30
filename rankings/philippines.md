@@ -332,121 +332,121 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/Rafaelonline30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rafaelonline30/ptc-creo-elements-direct-21"><b>Rafaelonline30/ptc-creo-elements-direct-21</b></a><br><sub>PTC Creo Elements/Direct 21 is a direct modeling CAD suite for Windows. Supports 2D drafting, 3D direct modeling and as…</sub></td>
+<td align="right"><b>736</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/bfintal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bfintal/Counter-Up"><b>bfintal/Counter-Up</b></a> <sub>archived</sub><br><sub>Counter-Up is a lightweight jQuery plugin that counts up to a targeted number when the number becomes visible.</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">686</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/pacholoamit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacholoamit/chatgpt-prompts"><b>pacholoamit/chatgpt-prompts</b></a><br><sub>A NodeJS ChatGPT prompts library that contains more than 140+ awesome prompts</sub></td>
 <td align="right"><b>720</b></td>
 <td align="right">80</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/terracotta"><b>lxsmnsyc/terracotta</b></a><br><sub>Headless UI for SolidJS</sub></td>
 <td align="right"><b>711</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/dominicstop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominicstop/react-native-ios-context-menu"><b>dominicstop/react-native-ios-context-menu</b></a><br><sub>A react-native component to use context menu&#39;s (UIMenu) on iOS 13/14+</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">45</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/dyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dyu/ffi-overhead"><b>dyu/ffi-overhead</b></a><br><sub>comparing the c ffi (foreign function interface) overhead on various programming languages</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">45</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/icedman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icedman/search-light"><b>icedman/search-light</b></a><br><sub>Gnome Extension to bring macOS&#39;s Spotlight functionality</sub></td>
 <td align="right"><b>694</b></td>
-<td align="right">92</td>
+<td align="right">93</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/chrisbjr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisbjr/api-guard"><b>chrisbjr/api-guard</b></a><br><sub>A simple way of authenticating your RESTful APIs with API keys using Laravel</sub></td>
-<td align="right"><b>690</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">139</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/paulopmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulopmx/Flexigrid"><b>paulopmx/Flexigrid</b></a><br><sub>Lightweight but rich data grid with resizable columns and a scrolling data to match the headers, plus an ability to con…</sub></td>
 <td align="right"><b>681</b></td>
 <td align="right">518</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/bailabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bailabs/tailpos"><b>bailabs/tailpos</b></a><br><sub>TailPOS an Offline First Open Source POS for ERPNext</sub></td>
 <td align="right"><b>674</b></td>
 <td align="right">251</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/dlsucomet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlsucomet/MLResources"><b>dlsucomet/MLResources</b></a><br><sub>Repository for Machine Learning resources, frameworks, and projects. Managed by the DLSU Machine Learning Group.</sub></td>
 <td align="right"><b>659</b></td>
-<td align="right">272</td>
+<td align="right">271</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/dhuertas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhuertas/AES"><b>dhuertas/AES</b></a><br><sub>AES algorithm implementation in C</sub></td>
 <td align="right"><b>658</b></td>
 <td align="right">316</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/glennraya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennraya/vscode-settings-json"><b>glennraya/vscode-settings-json</b></a><br><sub>VS Code settings JSON, CSS, and JS files for IDE minimalist.</sub></td>
 <td align="right"><b>646</b></td>
 <td align="right">181</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/eromatiya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eromatiya/lightdm-webkit2-theme-glorious"><b>eromatiya/lightdm-webkit2-theme-glorious</b></a><br><sub>A sleek, modern and glorified LightDM webkit2 theme</sub></td>
 <td align="right"><b>643</b></td>
 <td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/FN-FAL113.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FN-FAL113/cs2-server-picker"><b>FN-FAL113/cs2-server-picker</b></a><br><sub>A portable and lightweight server picker windows app for Counter Strike 2 or even Deadlock! (Legacy)</sub></td>
 <td align="right"><b>633</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/4regab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4regab/TaskSync"><b>4regab/TaskSync</b></a> <sub>archived</sub></td>
-<td align="right"><b>627</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/sauron-native"><b>ivanceras/sauron-native</b></a><br><sub>Truly cross platform, truly native. multiple backend GUI for rust</sub></td>
 <td align="right"><b>621</b></td>
 <td align="right">14</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/Rafaelonline30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rafaelonline30/ptc-creo-elements-direct-21"><b>Rafaelonline30/ptc-creo-elements-direct-21</b></a><br><sub>PTC Creo Elements/Direct 21 is a direct modeling CAD suite for Windows. Supports 2D drafting, 3D direct modeling and as…</sub></td>
-<td align="right"><b>604</b></td>
-<td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
 | QML | 1 | ▌ | 812 | #39 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
-| Visual Basic .NET | 1 | ▌ | 633 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
+| Visual Basic .NET | 1 | ▌ | 633 | #59 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 599 | #62 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 519 | #71 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 499 | #75 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |

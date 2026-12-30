@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy</sub></td>
-<td align="right"><b>2,765</b></td>
+<td align="right"><b>2,766</b></td>
 <td align="right">296</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -1295,11 +1295,11 @@
 | 645 | [Nicolás Alvarez](https://github.com/nicolas17) <sub>&#64;nicolas17</sub> | **80** | 74 | <sub>Buenos Aires, Argentina</sub> |
 | 646 | [Cris Zamorano](https://github.com/criszam99) <sub>&#64;criszam99</sub> | **80** | 71 | <sub>Argentina</sub> |
 | 647 | [bauti.eth](https://github.com/bauti-defi) <sub>&#64;bauti-defi</sub> | **80** | 60 | <sub>Buenos Aires, Argentina</sub> |
-| 648 | [Exequiel Echevarría](https://github.com/ExeDevCentral) <sub>&#64;ExeDevCentral</sub> | **80** | 21 | <sub>Rosario, Argentina (Remote)</sub> |
-| 649 | [Luciano Battagliero](https://github.com/battaglr) <sub>&#64;battaglr</sub> | **80** | 12 | <sub>Córdoba, Argentina</sub> |
-| 650 | [Nicolas Paez](https://github.com/nicopaez) <sub>&#64;nicopaez</sub> | **79** | 130 | <sub>Argentina</sub> |
-| 651 | [Manuel Garcia](https://github.com/mgarciap) <sub>&#64;mgarciap</sub> | **79** | 106 | <sub>Argentina</sub> |
-| 652 | [Federico Pereira](https://github.com/lordbasex) <sub>&#64;lordbasex</sub> | **79** | 57 | <sub>La Plata,Buenos Aires, Argentina</sub> |
+| 648 | [Federico Pereira](https://github.com/lordbasex) <sub>&#64;lordbasex</sub> | **80** | 57 | <sub>La Plata,Buenos Aires, Argentina</sub> |
+| 649 | [Exequiel Echevarría](https://github.com/ExeDevCentral) <sub>&#64;ExeDevCentral</sub> | **80** | 21 | <sub>Rosario, Argentina (Remote)</sub> |
+| 650 | [Luciano Battagliero](https://github.com/battaglr) <sub>&#64;battaglr</sub> | **80** | 12 | <sub>Córdoba, Argentina</sub> |
+| 651 | [Nicolas Paez](https://github.com/nicopaez) <sub>&#64;nicopaez</sub> | **79** | 130 | <sub>Argentina</sub> |
+| 652 | [Manuel Garcia](https://github.com/mgarciap) <sub>&#64;mgarciap</sub> | **79** | 106 | <sub>Argentina</sub> |
 | 653 | [Fernando Gont](https://github.com/fgont) <sub>&#64;fgont</sub> | **79** | 48 | <sub>Buenos Aires, Argentina</sub> |
 | 654 | [Jorge Hernan Ticona Sanga](https://github.com/JorgeTiconaSanga) <sub>&#64;JorgeTiconaSanga</sub> | **79** | 38 | <sub>Cipolletti - Argentina</sub> |
 | 655 | [Santiago Squarzon](https://github.com/santisq) <sub>&#64;santisq</sub> | **79** | 36 | <sub>Argentina</sub> |

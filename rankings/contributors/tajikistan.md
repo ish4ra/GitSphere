@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Fakhriddin3040"><img src="https://avatars.githubusercontent.com/u/120686998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fakhriddin3040"><b>Fakhriddin</b></a><br><sub>&#64;Fakhriddin3040 · 11 followers</sub></td>
+<td><a href="https://github.com/Fakhriddin3040"><img src="https://avatars.githubusercontent.com/u/120686998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fakhriddin3040"><b>Fakhriddin</b></a><br><sub>&#64;Fakhriddin3040 · 12 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">201</td>
 <td align="right">1</td>

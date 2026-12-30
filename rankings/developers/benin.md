@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Augustino127"><img src="https://avatars.githubusercontent.com/u/126991891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augustino127"><b>Augustino Comlangan</b></a><br><sub>&#64;Augustino127</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">23</td>
-<td><sub>Benin, Cotonou</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/Jozzy4"><img src="https://avatars.githubusercontent.com/u/140854817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jozzy4"><b>Ibatuemoh Joseph</b></a><br><sub>&#64;Jozzy4</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">3</td>
 <td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/Augustino127"><img src="https://avatars.githubusercontent.com/u/126991891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augustino127"><b>Augustino Comlangan</b></a><br><sub>&#64;Augustino127</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">23</td>
+<td><sub>Benin, Cotonou</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -207,30 +207,30 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/fidele-zogbe"><img src="https://avatars.githubusercontent.com/u/196988566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fidele-zogbe"><b>Fidèle Togbédji ZOGBE</b></a><br><sub>&#64;fidele-zogbe</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>70</b></td>
 <td align="right">12</td>
 <td><sub>Abomey-Calavi</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/awarris"><img src="https://avatars.githubusercontent.com/u/128860642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarris"><b>Warris AGBANNONDE</b></a><br><sub>&#64;awarris</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">11</td>
-<td><sub>Benin, Cotonou Ganhi</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/dehboris"><img src="https://avatars.githubusercontent.com/u/8873836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dehboris"><b>Boris DEHOUMON</b></a><br><sub>&#64;dehboris</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">181</td>
 <td><sub>Cotonou, BENIN</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/brexis"><img src="https://avatars.githubusercontent.com/u/3931753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brexis"><b>Boris KOUMONDJI</b></a><br><sub>&#64;brexis</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">79</td>
 <td><sub>Bénin</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/awarris"><img src="https://avatars.githubusercontent.com/u/128860642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarris"><b>Warris AGBANNONDE</b></a><br><sub>&#64;awarris</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">11</td>
+<td><sub>Benin, Cotonou Ganhi</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -947,7 +947,7 @@
 | 305 | [Anselme Victor AKPOVI](https://github.com/codianselme) <sub>&#64;codianselme</sub> | **6** | 50 | <sub>Abomey-Calavi (Bénin)</sub> |
 | 306 | [TOGBEDJI Daziano](https://github.com/DazBot13-boopt) <sub>&#64;DazBot13-boopt</sub> | **6** | 49 | <sub>Cotonou</sub> |
 | 307 | [Kevin ADOSSOU](https://github.com/kevinCaris) <sub>&#64;kevinCaris</sub> | **6** | 47 | <sub>Zogbadje/Abomey calavi</sub> |
-| 308 | [MnserX](https://github.com/sergeadande) <sub>&#64;sergeadande</sub> | **6** | 43 | <sub>Cotonou, Benin</sub> |
+| 308 | [MnserX](https://github.com/sergeadande) <sub>&#64;sergeadande</sub> | **6** | 46 | <sub>Cotonou, Benin</sub> |
 | 309 | [ALLOWAKOU Yao Ferdinand](https://github.com/FerdinandPyCode) <sub>&#64;FerdinandPyCode</sub> | **6** | 41 | <sub>Abomey-Calavi, Rep of Benin</sub> |
 | 310 | [Emmanuel GBAVOU](https://github.com/egbavou) <sub>&#64;egbavou</sub> | **6** | 35 | <sub>Cotonou</sub> |
 | 311 | [grisd3v](https://github.com/Gris229) <sub>&#64;Gris229</sub> | **6** | 32 | <sub>Cotonou, Bénin</sub> |

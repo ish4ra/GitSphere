@@ -818,21 +818,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/redcodemohammed"><img src="https://avatars.githubusercontent.com/u/51872890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redcodemohammed"><b>redcodemohammed</b></a><br><sub>&#64;redcodemohammed · 30 followers</sub></td>
+<td align="right"><b>357</b></td>
+<td align="right">302</td>
+<td align="right">23</td>
+<td align="right">2</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/Ri-dha"><img src="https://avatars.githubusercontent.com/u/79856386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ri-dha"><b>Ridha Tareq</b></a><br><sub>&#64;Ri-dha · 25 followers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">299</td>
 <td align="right">52</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/redcodemohammed"><img src="https://avatars.githubusercontent.com/u/51872890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redcodemohammed"><b>redcodemohammed</b></a><br><sub>&#64;redcodemohammed · 30 followers</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">300</td>
-<td align="right">23</td>
-<td align="right">2</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -991,9 +991,9 @@
 | 155 | [Hayder .](https://github.com/PROG-ALONE) <sub>&#64;PROG-ALONE</sub> | **204** | 191 | 2 | 0 | 0 |
 | 156 | [BAQIR](https://github.com/broksil) <sub>&#64;broksil</sub> | **203** | 191 | 0 | 0 | 0 |
 | 157 | [sajjad&#95;salam](https://github.com/sajjad-salam) <sub>&#64;sajjad-salam</sub> | **199** | 148 | 26 | 0 | 13 |
-| 158 | [Wathiq Zeyad](https://github.com/wathiq-iq) <sub>&#64;wathiq-iq</sub> | **196** | 181 | 7 | 0 | 0 |
-| 159 | [Salam Alta&#39;ey](https://github.com/TheOnlyySam) <sub>&#64;TheOnlyySam</sub> | **195** | 164 | 5 | 0 | 0 |
-| 160 | [Ali Ahmed Al-Zaidi](https://github.com/ali-ahmed-dev) <sub>&#64;ali-ahmed-dev</sub> | **192** | 180 | 0 | 0 | 0 |
+| 158 | [Salam Alta&#39;ey](https://github.com/TheOnlyySam) <sub>&#64;TheOnlyySam</sub> | **195** | 164 | 5 | 0 | 0 |
+| 159 | [Ali Ahmed Al-Zaidi](https://github.com/ali-ahmed-dev) <sub>&#64;ali-ahmed-dev</sub> | **192** | 180 | 0 | 0 | 0 |
+| 160 | [Wathiq Zeyad](https://github.com/wathiq-iq) <sub>&#64;wathiq-iq</sub> | **192** | 177 | 7 | 0 | 0 |
 | 161 | [HyderYuri](https://github.com/HyderHadi) <sub>&#64;HyderHadi</sub> | **190** | 179 | 1 | 0 | 0 |
 | 162 | [Tholfikar Mohammed](https://github.com/Zolfikaar) <sub>&#64;Zolfikaar</sub> | **190** | 178 | 5 | 0 | 0 |
 | 163 | [mohammed ali almaliky](https://github.com/mhmdali98) <sub>&#64;mhmdali98</sub> | **190** | 97 | 80 | 1 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,332 of 2,418 discovered developers (1,086 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 42 of 149 in round 2.
+- **Location discovery:** term 45 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

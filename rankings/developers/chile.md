@@ -817,10 +817,10 @@
 | 183 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **100** | 29 | <sub>Santiago, Chile</sub> |
 | 184 | [Matias Trujillo](https://github.com/UpperCod) <sub>&#64;UpperCod</sub> | **99** | 169 | <sub>chile</sub> |
 | 185 | [Fernando](https://github.com/fernandosmither) <sub>&#64;fernandosmither</sub> | **99** | 53 | <sub>Santiago, Chile</sub> |
-| 186 | [Jairinho](https://github.com/tangzero) <sub>&#64;tangzero</sub> | **99** | 18 | <sub>Viña del Mar, Chile</sub> |
-| 187 | [Ismael Gómez Schmidt](https://github.com/Bustami) <sub>&#64;Bustami</sub> | **98** | 56 | <sub>Chile</sub> |
-| 188 | [JC Olivares](https://github.com/juancri) <sub>&#64;juancri</sub> | **98** | 56 | <sub>Santiago, Chile</sub> |
-| 189 | [Rodrigo Llull T.](https://github.com/rllullt) <sub>&#64;rllullt</sub> | **98** | 34 | <sub>Chile</sub> |
+| 186 | [Rodrigo Llull T.](https://github.com/rllullt) <sub>&#64;rllullt</sub> | **99** | 34 | <sub>Chile</sub> |
+| 187 | [Jairinho](https://github.com/tangzero) <sub>&#64;tangzero</sub> | **99** | 18 | <sub>Viña del Mar, Chile</sub> |
+| 188 | [Ismael Gómez Schmidt](https://github.com/Bustami) <sub>&#64;Bustami</sub> | **98** | 56 | <sub>Chile</sub> |
+| 189 | [JC Olivares](https://github.com/juancri) <sub>&#64;juancri</sub> | **98** | 56 | <sub>Santiago, Chile</sub> |
 | 190 | [Helton Smith Bustos Sáez](https://github.com/heltonsmith) <sub>&#64;heltonsmith</sub> | **97** | 160 | <sub>Chile</sub> |
 | 191 | [Sara Acevedo](https://github.com/Saryace) <sub>&#64;Saryace</sub> | **97** | 71 | <sub>Santiago, Chile</sub> |
 | 192 | [Gustavo Giménez](https://github.com/GusGA) <sub>&#64;GusGA</sub> | **97** | 33 | <sub>Santiago, Chile</sub> |

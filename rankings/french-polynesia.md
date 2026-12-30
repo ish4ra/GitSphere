@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PF.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ch4mpy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ch4mpy/spring-addons"><b>ch4mpy/spring-addons</b></a><br><sub>OAuth2 / OIDC for Spring backends of SPAs and mobile apps: the Spring Security beans the official starters leave to you…</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">98</td>
 <td>Java</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 12 | █████▋ | 206 | #5 <a href="https://github.com/guybedo/minos">guybedo/minos</a> |
 | OCaml | 11 | █████▏ | 70 | #10 <a href="https://github.com/craff/pacomb">craff/pacomb</a> |
 | No language detected | 10 | ████▊ | 39 | #23 <a href="https://github.com/paraita/docker-compose-traefik-odoo-postgres">paraita/docker-compose-traefik-odoo-pos…</a> |
-| Java | 7 | ███▎ | 727 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
+| Java | 7 | ███▎ | 728 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
 | Shell | 7 | ███▎ | 103 | #7 <a href="https://github.com/Chelsea486MHz/compose-homelab">Chelsea486MHz/compose-homelab</a> |
 | TypeScript | 7 | ███▎ | 25 | #33 <a href="https://github.com/jalik/js-form-parser">jalik/js-form-parser</a> |
 | C | 4 | █▉ | 154 | #3 <a href="https://github.com/Chelsea486MHz/SENPAI">Chelsea486MHz/SENPAI</a> |

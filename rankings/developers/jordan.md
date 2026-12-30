@@ -1446,7 +1446,7 @@
 | 788 | [Hamza Qahoush](https://github.com/HamzaQahoush) <sub>&#64;HamzaQahoush</sub> | **12** | 97 | <sub>Amman- Jordan</sub> |
 | 789 | [Feras Nawafleh](https://github.com/feras98nawafleh) <sub>&#64;feras98nawafleh</sub> | **12** | 93 | <sub>Amman</sub> |
 | 790 | [Emad Al-Buhaisi](https://github.com/emad-albuhaisi) <sub>&#64;emad-albuhaisi</sub> | **12** | 87 | <sub>Amman, Jordan</sub> |
-| 791 | [Lubnabd](https://github.com/Lubnabd) <sub>&#64;Lubnabd</sub> | **12** | 82 | <sub>Amman, Jordan</sub> |
+| 791 | [Lubnabd](https://github.com/Lubnabd) <sub>&#64;Lubnabd</sub> | **12** | 83 | <sub>Amman, Jordan</sub> |
 | 792 | [Yazan Aljamal](https://github.com/yaljamal) <sub>&#64;yaljamal</sub> | **12** | 70 | <sub>Amman - Jordan</sub> |
 | 793 | [Hamza Alayed](https://github.com/HamzaAlayed) <sub>&#64;HamzaAlayed</sub> | **12** | 67 | <sub>Amman, Jordan</sub> |
 | 794 | [saleh ziad](https://github.com/Salehziad) <sub>&#64;Salehziad</sub> | **12** | 67 | <sub>amman</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,413 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 20 of 106 in round 1.
+- Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 22 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

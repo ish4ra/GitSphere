@@ -891,14 +891,14 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Slavic](https://github.com/JustSlavic) <sub>&#64;JustSlavic</sub> | **33** | 23 | <sub>Armenia</sub> |
-| 252 | [Sharipov Ruslan](https://github.com/sharipov-ru) <sub>&#64;sharipov-ru</sub> | **32** | 38 | <sub>Yerevan, Armenia</sub> |
-| 253 | [Alex Kraiz](https://github.com/lobotomoe) <sub>&#64;lobotomoe</sub> | **32** | 31 | <sub>Yerevan</sub> |
-| 254 | [Henrik Aleksanian](https://github.com/shokdot) <sub>&#64;shokdot</sub> | **32** | 18 | <sub>Armenia</sub> |
-| 255 | [Ismael Azaran](https://github.com/iazaran) <sub>&#64;iazaran</sub> | **32** | 11 | <sub>Armenia</sub> |
-| 256 | [ExpertOfCrypto](https://github.com/ExpertOfCrypto) <sub>&#64;ExpertOfCrypto</sub> | **32** | 6 | <sub>Armenia</sub> |
-| 257 | [Pavel Akhrameev](https://github.com/Akhrameev) <sub>&#64;Akhrameev</sub> | **31** | 250 | <sub>Yerevan, Armenia</sub> |
-| 258 | [Amir Zare](https://github.com/mrprogrammingx) <sub>&#64;mrprogrammingx</sub> | **31** | 69 | <sub>Yerevan, Armenia</sub> |
-| 259 | [Vladimir Bataev](https://github.com/artbataev) <sub>&#64;artbataev</sub> | **31** | 61 | <sub>Armenia, Yerevan</sub> |
+| 252 | [Vladimir Bataev](https://github.com/artbataev) <sub>&#64;artbataev</sub> | **32** | 61 | <sub>Armenia, Yerevan</sub> |
+| 253 | [Sharipov Ruslan](https://github.com/sharipov-ru) <sub>&#64;sharipov-ru</sub> | **32** | 38 | <sub>Yerevan, Armenia</sub> |
+| 254 | [Alex Kraiz](https://github.com/lobotomoe) <sub>&#64;lobotomoe</sub> | **32** | 31 | <sub>Yerevan</sub> |
+| 255 | [Henrik Aleksanian](https://github.com/shokdot) <sub>&#64;shokdot</sub> | **32** | 18 | <sub>Armenia</sub> |
+| 256 | [Ismael Azaran](https://github.com/iazaran) <sub>&#64;iazaran</sub> | **32** | 11 | <sub>Armenia</sub> |
+| 257 | [ExpertOfCrypto](https://github.com/ExpertOfCrypto) <sub>&#64;ExpertOfCrypto</sub> | **32** | 6 | <sub>Armenia</sub> |
+| 258 | [Pavel Akhrameev](https://github.com/Akhrameev) <sub>&#64;Akhrameev</sub> | **31** | 250 | <sub>Yerevan, Armenia</sub> |
+| 259 | [Amir Zare](https://github.com/mrprogrammingx) <sub>&#64;mrprogrammingx</sub> | **31** | 69 | <sub>Yerevan, Armenia</sub> |
 | 260 | [Gurgen Hayrapetyan](https://github.com/rasjonell-zz) <sub>&#64;rasjonell-zz</sub> | **31** | 55 | <sub>Armenia</sub> |
 | 261 | [Agvan](https://github.com/AgvanGrigoryan) <sub>&#64;AgvanGrigoryan</sub> | **31** | 27 | <sub>Armenia, Yerevan</sub> |
 | 262 | [Ahmad Karrabi](https://github.com/karrabi) <sub>&#64;karrabi</sub> | **31** | 24 | <sub>Yerevan, Armenia</sub> |

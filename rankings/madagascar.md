@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/tantelyorion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tantelyorion/mikea-os"><b>tantelyorion/mikea-os</b></a><br><sub>Mikea OS is a lightweight, privacy-focused, open-source operating system built from scratch in C and x86&#95;64 Assembly. I…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">2</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/tagip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tagip/forest-guard"><b>tagip/forest-guard</b></a><br><sub>Forest Guard is a &#91;Taiga&#93;(https://taiga.io/) dashboard for managers to see who is doing what on their different Taiga p…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/tantelyorion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tantelyorion/mikea-os"><b>tantelyorion/mikea-os</b></a><br><sub>Mikea OS is a lightweight, privacy-focused, open-source operating system built from scratch in C and x86&#95;64 Assembly. I…</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">2</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -737,7 +737,7 @@
 | Rust | 13 | █████ | 3.8k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
 | No language detected | 12 | ████▋ | 383 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
 | PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
-| C | 5 | █▉ | 125 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
+| C | 5 | █▉ | 126 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | Lua | 4 | █▌ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | JavaScript | 4 | █▌ | 171 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 142 of 174 in round 1.
+- **Location discovery:** term 145 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

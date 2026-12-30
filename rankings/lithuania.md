@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/sergeykhbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergeykhbr/riscv_vhdl"><b>sergeykhbr/riscv&#95;vhdl</b></a><br><sub>Portable RISC-V System-on-Chip implementation: RTL, debugger and simulators</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">111</td>
 <td>C++</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Insality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Insality/druid"><b>Insality/druid</b></a><br><sub>Powerful Defold UI component framework</sub></td>
-<td align="right"><b>622</b></td>
+<td align="right"><b>623</b></td>
 <td align="right">60</td>
 <td>Lua</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/podo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/podo/awesome-framer"><b>podo/awesome-framer</b></a><br><sub>A curated list of awesome things related to Framer prototyping tool</sub></td>
 <td align="right"><b>622</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td>—</td>
 </tr>
 <tr>
@@ -768,7 +768,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 318 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 48 of 135 in round 1.
+- **Location discovery:** term 51 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

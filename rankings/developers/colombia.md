@@ -746,8 +746,8 @@
 | 112 | [Camila Lenis](https://github.com/camilaleniss) <sub>&#64;camilaleniss</sub> | **185** | 44 | <sub>Cali, Colombia</sub> |
 | 113 | [Clark](https://github.com/Ciprwoo) <sub>&#64;Ciprwoo</sub> | **184** | 51 | <sub>Columbia</sub> |
 | 114 | [Sebastian Agudelo](https://github.com/illuminaki) <sub>&#64;illuminaki</sub> | **183** | 107 | <sub>Medellin Colombia</sub> |
-| 115 | [Tomas Cardona](https://github.com/TomasCardona07) <sub>&#64;TomasCardona07</sub> | **183** | 32 | <sub>Envigado, Colombia</sub> |
-| 116 | [Dev101x](https://github.com/DevCop95) <sub>&#64;DevCop95</sub> | **182** | 40 | <sub>Colombia</sub> |
+| 115 | [Dev101x](https://github.com/DevCop95) <sub>&#64;DevCop95</sub> | **183** | 40 | <sub>Colombia</sub> |
+| 116 | [Tomas Cardona](https://github.com/TomasCardona07) <sub>&#64;TomasCardona07</sub> | **183** | 32 | <sub>Envigado, Colombia</sub> |
 | 117 | [Simon Escobar Benitez](https://github.com/sescobb27) <sub>&#64;sescobb27</sub> | **181** | 96 | <sub>Medellin</sub> |
 | 118 | [Maris Botero](https://github.com/marisbotero) <sub>&#64;marisbotero</sub> | **181** | 95 | <sub>Colombia</sub> |
 | 119 | [Mayra Alejandra Rodriguez Maldonado](https://github.com/mayrascript) <sub>&#64;mayrascript</sub> | **179** | 75 | <sub>Bogotá, Colombia</sub> |

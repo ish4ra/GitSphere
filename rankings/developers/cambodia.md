@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">34</td>
 <td><sub>phnom penh</sub></td>
 </tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/vichhka-git"><img src="https://avatars.githubusercontent.com/u/51940586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vichhka-git"><b>VICHHKA P.</b></a><br><sub>&#64;vichhka-git</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -1681,7 +1681,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 71 of 174 in round 2.
+- **Location discovery:** term 74 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

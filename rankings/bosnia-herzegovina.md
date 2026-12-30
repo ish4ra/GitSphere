@@ -137,22 +137,22 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MS-WEB-BN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MS-WEB-BN/h4rpy"><b>MS-WEB-BN/h4rpy</b></a><br><sub>Automated WPA/WPA2 PSK attack tool.</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>682</b></td>
 <td align="right">89</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/AleksaMCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AleksaMCode/WiFi-password-stealer"><b>AleksaMCode/WiFi-password-stealer</b></a><br><sub>Simple Windows and Linux keystroke injection tool that exfiltrates stored WiFi data (SSID and password).</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">52</td>
+<td align="right"><b>613</b></td>
+<td align="right">53</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nadirbad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirbad/VerticalSliceArchitecture"><b>nadirbad/VerticalSliceArchitecture</b></a><br><sub>Vertical Slice Architecture solution template in .NET 10</sub></td>
 <td align="right"><b>607</b></td>
-<td align="right">100</td>
+<td align="right">99</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Swift | 2 | ▊ | 571 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
 | HTML | 2 | ▊ | 281 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Scala | 2 | ▊ | 191 | #69 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
-| PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
+| PowerShell | 1 | ▍ | 613 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
 | CSS | 1 | ▍ | 302 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
 | C++ | 1 | ▍ | 266 | #40 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/ppt-agent-workflow-san"><b>mucsbr/ppt-agent-workflow-san</b></a><br><sub>渐进交互式ppt生成skill</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>661</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
@@ -737,7 +737,7 @@
 | No language detected | 10 | ███▌ | 69 | #28 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
 | C# | 9 | ███▏ | 95 | #12 <a href="https://github.com/evesgf/SpaceGame">evesgf/SpaceGame</a> |
 | Java | 8 | ██▊ | 205 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
-| JavaScript | 6 | ██▏ | 689 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
+| JavaScript | 6 | ██▏ | 688 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
 | C | 4 | █▍ | 274 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |
 | Rust | 4 | █▍ | 73 | #10 <a href="https://github.com/open-source-force/dyrah">open-source-force/dyrah</a> |
 | CSS | 3 | █ | 29 | #21 <a href="https://github.com/LangfordKuo/HomePage">LangfordKuo/HomePage</a> |

@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/amali01"><img src="https://avatars.githubusercontent.com/u/140966242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amali01"><b>Amjad Ali</b></a><br><sub>&#64;amali01</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>

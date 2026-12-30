@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/OwshenNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwshenNetwork/genesis"><b>OwshenNetwork/genesis</b></a><br><sub>Owshen rewards and airdrops</sub></td>
-<td align="right"><b>664</b></td>
+<td align="right"><b>663</b></td>
 <td align="right">307</td>
 <td>—</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 13 | ████████ | 339 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
 | Ruby | 12 | ███████▍ | 695 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
-| No language detected | 11 | ██████▊ | 843 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
+| No language detected | 11 | ██████▊ | 842 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 8 | ████▉ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #4 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |

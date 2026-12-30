@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/arnold722"><img src="https://avatars.githubusercontent.com/u/249354409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold722"><b>Arnold Leonce</b></a><br><sub>&#64;arnold722</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">18</td>
+<td><sub>Bukavu, DR Congo</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/Byvak"><img src="https://avatars.githubusercontent.com/u/50081358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byvak"><b>Byvak</b></a><br><sub>&#64;Byvak</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">24</td>
 <td><sub>Kinshasa /\ DRC</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/josamuna"><img src="https://avatars.githubusercontent.com/u/15903230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josamuna"><b>Josue Isamuna Nkembo</b></a><br><sub>&#64;josamuna</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">67</td>
 <td><sub>Democratic Republic of the Congo</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/arnold722"><img src="https://avatars.githubusercontent.com/u/249354409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold722"><b>Arnold Leonce</b></a><br><sub>&#64;arnold722</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">18</td>
-<td><sub>Bukavu, DR Congo</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/juniorngangeli"><img src="https://avatars.githubusercontent.com/u/22567572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juniorngangeli"><b>Junior Ngangeli</b></a><br><sub>&#64;juniorngangeli</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Congo Kinshasa</sub></td>
 </tr>
 <tr>

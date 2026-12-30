@@ -290,23 +290,23 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/ppizarror.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppizarror/pygame-menu"><b>ppizarror/pygame-menu</b></a><br><sub>A menu for pygame (pygame-ce also supported!). Simple, and easy to use</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">150</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/madkote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madkote/fastapi-plugins"><b>madkote/fastapi-plugins</b></a><br><sub>FastAPI framework plugins</sub></td>
 <td align="right"><b>611</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><img src="https://github.com/ppizarror.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppizarror/pygame-menu"><b>ppizarror/pygame-menu</b></a><br><sub>A menu for pygame (pygame-ce also supported!). Simple, and easy to use</sub></td>
-<td align="right"><b>610</b></td>
-<td align="right">150</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">41</td>
 <td><img src="https://github.com/iegomez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iegomez/mosquitto-go-auth"><b>iegomez/mosquitto-go-auth</b></a> <sub>archived</sub><br><sub>Auth plugin for mosquitto.</sub></td>
 <td align="right"><b>605</b></td>
-<td align="right">226</td>
+<td align="right">225</td>
 <td>Go</td>
 </tr>
 <tr>

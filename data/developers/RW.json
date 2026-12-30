@@ -543,7 +543,7 @@
   {"rank":534,"id":"U_kgDOCpXH8w","login":"Olivierolivis","name":"Niyonshuti Olivier","url":"https://github.com/Olivierolivis","avatarUrl":"https://avatars.githubusercontent.com/u/177588211?s=80&v=4","followers":24,"publicRepos":11,"location":"Kigali Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":535,"id":"U_kgDOB4zlqA","login":"TammyBriggs","name":"Tamunotonye Briggs","url":"https://github.com/TammyBriggs","avatarUrl":"https://avatars.githubusercontent.com/u/126674344?s=80&v=4","followers":23,"publicRepos":140,"location":"Kigali, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":536,"id":"MDQ6VXNlcjg5NjMyOTEx","login":"glenmiracle18","name":"Glen Miracle","url":"https://github.com/glenmiracle18","avatarUrl":"https://avatars.githubusercontent.com/u/89632911?s=80&v=4","followers":23,"publicRepos":137,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":537,"id":"U_kgDOCw0-Yw","login":"kawacukennedy","name":"KAWACU Kennedy","url":"https://github.com/kawacukennedy","avatarUrl":"https://avatars.githubusercontent.com/u/185417315?s=80&v=4","followers":23,"publicRepos":120,"location":"Kigali, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":537,"id":"U_kgDOCw0-Yw","login":"kawacukennedy","name":"KAWACU Kennedy","url":"https://github.com/kawacukennedy","avatarUrl":"https://avatars.githubusercontent.com/u/185417315?s=80&v=4","followers":23,"publicRepos":120,"location":"Kigali, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":538,"id":"U_kgDOBfXUGQ","login":"parallax-kal","name":"KALISA INEZA Giovanni","url":"https://github.com/parallax-kal","avatarUrl":"https://avatars.githubusercontent.com/u/99996697?s=80&v=4","followers":23,"publicRepos":97,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":539,"id":"MDQ6VXNlcjYzMzA1Njc2","login":"samolubode","name":"Sam Olubode","url":"https://github.com/samolubode","avatarUrl":"https://avatars.githubusercontent.com/u/63305676?s=80&v=4","followers":23,"publicRepos":83,"location":"Kigali, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":540,"id":"U_kgDOBnaH8A","login":"YvesISH","name":"Yves ISHIMWE","url":"https://github.com/YvesISH","avatarUrl":"https://avatars.githubusercontent.com/u/108431344?s=80&v=4","followers":23,"publicRepos":78,"location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ4MjQxNDg5","login":"hervebutera","name":"Herve Butera","url":"https://github.com/hervebutera","avatarUrl":"https://avatars.githubusercontent.com/u/48241489?s=80&v=4","followers":12,"publicRepos":27,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjc4ODEyODg0","login":"MC-Knight","name":"Byishimo Teto Joseph","url":"https://github.com/MC-Knight","avatarUrl":"https://avatars.githubusercontent.com/u/78812884?s=80&v=4","followers":12,"publicRepos":27,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "f971ab08d6b590d7",
-"updatedAt": "2026-12-30T15:08:43.157Z",
+"contentHash": "894263f3e509e5f5",
+"updatedAt": "2026-12-30T15:52:30.746Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T15:08:43.157Z"
+"generatedAt": "2026-12-30T15:52:30.746Z"
 }

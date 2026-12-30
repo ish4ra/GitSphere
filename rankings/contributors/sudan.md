@@ -1032,7 +1032,7 @@
 | 196 | [MohamedAli099](https://github.com/ma0993526275) <sub>&#64;ma0993526275</sub> | **35** | 21 | 0 | 0 | 0 |
 | 197 | [Ayman Tarig](https://github.com/0xayman) <sub>&#64;0xayman</sub> | **34** | 26 | 3 | 0 | 0 |
 | 198 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **34** | 23 | 0 | 0 | 0 |
-| 199 | [Bashar Muneer](https://github.com/basharmuneer2020-ops) <sub>&#64;basharmuneer2020-ops</sub> | **33** | 3 | 1 | 0 | 0 |
+| 199 | [Bashar Muneer](https://github.com/basharmuneer2020-ops) <sub>&#64;basharmuneer2020-ops</sub> | **34** | 3 | 1 | 0 | 0 |
 | 200 | [Hazem Babiker](https://github.com/hazembabiker-2004) <sub>&#64;hazembabiker-2004</sub> | **32** | 27 | 0 | 0 | 1 |
 | 201 | [Remah Ramadan](https://github.com/Remah-data) <sub>&#64;Remah-data</sub> | **31** | 28 | 0 | 0 | 0 |
 | 202 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **31** | 22 | 0 | 8 | 0 |

@@ -753,12 +753,12 @@
 | 119 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **10** | 22 | <sub>Antarctica</sub> |
 | 120 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **10** | 18 | <sub>Antarctica</sub> |
 | 121 | [Samir Shahid](https://github.com/Sam772) <sub>&#64;Sam772</sub> | **10** | 15 | <sub>Antarctica</sub> |
-| 122 | [Chef Penguin](https://github.com/thechefpenguin) <sub>&#64;thechefpenguin</sub> | **10** | 1 | <sub>Antarctica</sub> |
-| 123 | [EnLithia](https://github.com/EnLithia) <sub>&#64;EnLithia</sub> | **9** | 52 | <sub>Antarctica</sub> |
-| 124 | [redd](https://github.com/redd-rl) <sub>&#64;redd-rl</sub> | **9** | 36 | <sub>antarctica</sub> |
-| 125 | [duub qnnp](https://github.com/duub) <sub>&#64;duub</sub> | **9** | 25 | <sub>Antarctica</sub> |
-| 126 | [Lambholl](https://github.com/Lambholl) <sub>&#64;Lambholl</sub> | **9** | 15 | <sub>Antarctica</sub> |
-| 127 | [Samuel Yuan](https://github.com/sdkyuanpanda) <sub>&#64;sdkyuanpanda</sub> | **9** | 13 | <sub>antarctica</sub> |
+| 122 | [Samuel Yuan](https://github.com/sdkyuanpanda) <sub>&#64;sdkyuanpanda</sub> | **10** | 13 | <sub>antarctica</sub> |
+| 123 | [Chef Penguin](https://github.com/thechefpenguin) <sub>&#64;thechefpenguin</sub> | **10** | 1 | <sub>Antarctica</sub> |
+| 124 | [EnLithia](https://github.com/EnLithia) <sub>&#64;EnLithia</sub> | **9** | 52 | <sub>Antarctica</sub> |
+| 125 | [redd](https://github.com/redd-rl) <sub>&#64;redd-rl</sub> | **9** | 36 | <sub>antarctica</sub> |
+| 126 | [duub qnnp](https://github.com/duub) <sub>&#64;duub</sub> | **9** | 25 | <sub>Antarctica</sub> |
+| 127 | [Lambholl](https://github.com/Lambholl) <sub>&#64;Lambholl</sub> | **9** | 15 | <sub>Antarctica</sub> |
 | 128 | [Nextrack](https://github.com/NextrackFrozen) <sub>&#64;NextrackFrozen</sub> | **9** | 6 | <sub>antartide</sub> |
 | 129 | [xRappy](https://github.com/xialight) <sub>&#64;xialight</sub> | **9** | 6 | <sub>Antarctica</sub> |
 | 130 | [Build Bot](https://github.com/BuildBot42) <sub>&#64;BuildBot42</sub> | **9** | 5 | <sub>Antarctica</sub> |

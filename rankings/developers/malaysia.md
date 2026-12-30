@@ -837,7 +837,7 @@
 | 203 | [Shang Yi](https://github.com/shangyilim) <sub>&#64;shangyilim</sub> | **99** | 70 | <sub>Malaysia</sub> |
 | 204 | [Zi Nean Teoh](https://github.com/zineanteoh) <sub>&#64;zineanteoh</sub> | **99** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 205 | [wolfyxbt](https://github.com/wolfyxbt) <sub>&#64;wolfyxbt</sub> | **99** | 28 | <sub>Malaysia</sub> |
-| 206 | [Han-Teng Liao](https://github.com/hanteng) <sub>&#64;hanteng</sub> | **98** | 82 | <sub>Penang, Malaysia</sub> |
+| 206 | [Han-Teng Liao](https://github.com/hanteng) <sub>&#64;hanteng</sub> | **98** | 83 | <sub>Penang, Malaysia</sub> |
 | 207 | [Muaz Hazali](https://github.com/muazhazali) <sub>&#64;muazhazali</sub> | **98** | 55 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 208 | [dark-warlord14](https://github.com/dark-warlord14) <sub>&#64;dark-warlord14</sub> | **98** | 33 | <sub>Malaysia</sub> |
 | 209 | [Clarence K](https://github.com/clarencelol) <sub>&#64;clarencelol</sub> | **97** | 75 | <sub>UniMAP, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

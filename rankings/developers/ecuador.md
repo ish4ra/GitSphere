@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/israteneda"><img src="https://avatars.githubusercontent.com/u/20668624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israteneda"><b>Israel Teneda</b></a><br><sub>&#64;israteneda</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">83</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/sestrella"><img src="https://avatars.githubusercontent.com/u/2049686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sestrella"><b>Sebastián Estrella</b></a><br><sub>&#64;sestrella</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">78</td>
 <td><sub>Quito, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/israteneda"><img src="https://avatars.githubusercontent.com/u/20668624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israteneda"><b>Israel Teneda</b></a><br><sub>&#64;israteneda</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">83</td>
-<td><sub>Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/quemasandy"><img src="https://avatars.githubusercontent.com/u/13410510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quemasandy"><b>Andrés Muñoz</b></a><br><sub>&#64;quemasandy</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><sub>Quito - Ecuador</sub></td>
 </tr>
 <tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/GAumala"><img src="https://avatars.githubusercontent.com/u/5729175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GAumala"><b>Gabriel Aumala</b></a><br><sub>&#64;GAumala</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>

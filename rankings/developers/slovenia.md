@@ -841,13 +841,13 @@
 | 207 | [Anže Starič](https://github.com/astaric) <sub>&#64;astaric</sub> | **36** | 72 | <sub>Ljubljana, Slovenia</sub> |
 | 208 | [Tim Thuma](https://github.com/tthuma1) <sub>&#64;tthuma1</sub> | **36** | 31 | <sub>Slovenia</sub> |
 | 209 | [Gregor Leban](https://github.com/gregorleban) <sub>&#64;gregorleban</sub> | **36** | 15 | <sub>Slovenia</sub> |
-| 210 | [Rok Dvojmoč](https://github.com/rdvojmoc) <sub>&#64;rdvojmoc</sub> | **36** | 10 | <sub>Slovenia</sub> |
-| 211 | [Miha Frangež](https://github.com/franga2000) <sub>&#64;franga2000</sub> | **35** | 134 | <sub>Maribor, Slovenia</sub> |
-| 212 | [Andraz Vrhovec](https://github.com/overlordtm) <sub>&#64;overlordtm</sub> | **35** | 102 | <sub>Slovenia</sub> |
-| 213 | [Damjan Cvetko](https://github.com/zobo) <sub>&#64;zobo</sub> | **35** | 83 | <sub>Ljubljana, Slovenija</sub> |
-| 214 | [David Licen](https://github.com/davision) <sub>&#64;davision</sub> | **35** | 61 | <sub>Slovenia, Europe</sub> |
-| 215 | [Tadej Magajna](https://github.com/tadejmagajna) <sub>&#64;tadejmagajna</sub> | **35** | 24 | <sub>Ljubljana, Slovenija</sub> |
-| 216 | [nikec](https://github.com/niikeec) <sub>&#64;niikeec</sub> | **35** | 15 | <sub>Slovenia</sub> |
+| 210 | [nikec](https://github.com/niikeec) <sub>&#64;niikeec</sub> | **36** | 15 | <sub>Slovenia</sub> |
+| 211 | [Rok Dvojmoč](https://github.com/rdvojmoc) <sub>&#64;rdvojmoc</sub> | **36** | 10 | <sub>Slovenia</sub> |
+| 212 | [Miha Frangež](https://github.com/franga2000) <sub>&#64;franga2000</sub> | **35** | 134 | <sub>Maribor, Slovenia</sub> |
+| 213 | [Andraz Vrhovec](https://github.com/overlordtm) <sub>&#64;overlordtm</sub> | **35** | 102 | <sub>Slovenia</sub> |
+| 214 | [Damjan Cvetko](https://github.com/zobo) <sub>&#64;zobo</sub> | **35** | 83 | <sub>Ljubljana, Slovenija</sub> |
+| 215 | [David Licen](https://github.com/davision) <sub>&#64;davision</sub> | **35** | 61 | <sub>Slovenia, Europe</sub> |
+| 216 | [Tadej Magajna](https://github.com/tadejmagajna) <sub>&#64;tadejmagajna</sub> | **35** | 24 | <sub>Ljubljana, Slovenija</sub> |
 | 217 | [Viris](https://github.com/viris) <sub>&#64;viris</sub> | **35** | 15 | <sub>Slovenia</sub> |
 | 218 | [Nejc Jezeršek](https://github.com/njezersek) <sub>&#64;njezersek</sub> | **34** | 70 | <sub>Slovenia</sub> |
 | 219 | [Alojzij Blatnik](https://github.com/predkambrij) <sub>&#64;predkambrij</sub> | **34** | 65 | <sub>Slovenia</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,250 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 131 of 220 in round 1.
+- Organizations are excluded. 2,253 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 134 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

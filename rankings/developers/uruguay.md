@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/matiaszanolli"><img src="https://avatars.githubusercontent.com/u/2379093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiaszanolli"><b>Matias Zanolli</b></a><br><sub>&#64;matiaszanolli</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">45</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/coding-max"><img src="https://avatars.githubusercontent.com/u/62732754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coding-max"><b>Maximiliano Pan</b></a><br><sub>&#64;coding-max</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">20</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/mforets"><img src="https://avatars.githubusercontent.com/u/12424594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mforets"><b>Marcelo Forets</b></a><br><sub>&#64;mforets</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">108</td>
 <td><sub>Punta Ballena, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/matiaszanolli"><img src="https://avatars.githubusercontent.com/u/2379093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matiaszanolli"><b>Matias Zanolli</b></a><br><sub>&#64;matiaszanolli</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">45</td>
-<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
