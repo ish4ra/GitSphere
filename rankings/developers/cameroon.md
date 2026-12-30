@@ -276,31 +276,31 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/king-martinien"><img src="https://avatars.githubusercontent.com/u/78806042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-martinien"><b>FOKOUE NKALLA MARTINIEN</b></a><br><sub>&#64;king-martinien</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">41</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/solonkonora"><img src="https://avatars.githubusercontent.com/u/79814497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solonkonora"><b>Nkwada Nora Solonko</b></a><br><sub>&#64;solonkonora</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">91</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/nHallecn"><img src="https://avatars.githubusercontent.com/u/194891014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nHallecn"><b>NJI HALLE CHO-NKWENTI</b></a><br><sub>&#64;nHallecn</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">83</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ngalamac"><img src="https://avatars.githubusercontent.com/u/101755007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngalamac"><b>Ngala Mac</b></a><br><sub>&#64;ngalamac</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">95</td>
 <td><sub>Yaounde, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/king-martinien"><img src="https://avatars.githubusercontent.com/u/78806042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-martinien"><b>FOKOUE NKALLA MARTINIEN</b></a><br><sub>&#64;king-martinien</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">41</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -824,14 +824,14 @@
 | 190 | [Larry Akah H N](https://github.com/larrytech7) <sub>&#64;larrytech7</sub> | **34** | 60 | <sub>Douala, Cameroon</sub> |
 | 191 | [Acha Bill](https://github.com/acha-bill) <sub>&#64;acha-bill</sub> | **34** | 47 | <sub>Douala, Cameroon</sub> |
 | 192 | [Mr.DCT](https://github.com/DCT-Berinyuy) <sub>&#64;DCT-Berinyuy</sub> | **34** | 45 | <sub>Yaounde, Cameroon</sub> |
-| 193 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **34** | 27 | <sub>Cameroon</sub> |
-| 194 | [FORCHA PEARL (Phd - University of Buea…](https://github.com/Forchapeatl) <sub>&#64;Forchapeatl</sub> | **33** | 95 | <sub>Cameroon</sub> |
-| 195 | [Christian Kiyong](https://github.com/krisbobo) <sub>&#64;krisbobo</sub> | **33** | 80 | <sub>Cameroon</sub> |
-| 196 | [NKWETACHA TERENCE](https://github.com/ROOT-017) <sub>&#64;ROOT-017</sub> | **33** | 76 | <sub>Cameroon</sub> |
-| 197 | [fanyui harisu](https://github.com/fanyui) <sub>&#64;fanyui</sub> | **33** | 73 | <sub>Buea, Cameroon</sub> |
-| 198 | [Young-Gaius](https://github.com/Young-Gaius) <sub>&#64;Young-Gaius</sub> | **33** | 40 | <sub>Cameroon</sub> |
-| 199 | [Meh Armstrong Eweh](https://github.com/Shalom-web) <sub>&#64;Shalom-web</sub> | **33** | 33 | <sub>Buea, Cameroon</sub> |
-| 200 | [Lembou Pharel](https://github.com/lemboupharel) <sub>&#64;lemboupharel</sub> | **33** | 29 | <sub>Cameroon</sub> |
+| 193 | [FORCHA PEARL (Phd - University of Buea…](https://github.com/Forchapeatl) <sub>&#64;Forchapeatl</sub> | **33** | 95 | <sub>Cameroon</sub> |
+| 194 | [Christian Kiyong](https://github.com/krisbobo) <sub>&#64;krisbobo</sub> | **33** | 80 | <sub>Cameroon</sub> |
+| 195 | [NKWETACHA TERENCE](https://github.com/ROOT-017) <sub>&#64;ROOT-017</sub> | **33** | 76 | <sub>Cameroon</sub> |
+| 196 | [fanyui harisu](https://github.com/fanyui) <sub>&#64;fanyui</sub> | **33** | 73 | <sub>Buea, Cameroon</sub> |
+| 197 | [Young-Gaius](https://github.com/Young-Gaius) <sub>&#64;Young-Gaius</sub> | **33** | 40 | <sub>Cameroon</sub> |
+| 198 | [Meh Armstrong Eweh](https://github.com/Shalom-web) <sub>&#64;Shalom-web</sub> | **33** | 33 | <sub>Buea, Cameroon</sub> |
+| 199 | [Lembou Pharel](https://github.com/lemboupharel) <sub>&#64;lemboupharel</sub> | **33** | 29 | <sub>Cameroon</sub> |
+| 200 | [King-Koufan](https://github.com/Koufan-De-King) <sub>&#64;Koufan-De-King</sub> | **33** | 27 | <sub>Cameroon</sub> |
 | 201 | [Meli Imelda](https://github.com/meli-imelda) <sub>&#64;meli-imelda</sub> | **33** | 24 | <sub>Buea, Cameroon</sub> |
 | 202 | [Camel Djoulako](https://github.com/cameldjoulako) <sub>&#64;cameldjoulako</sub> | **32** | 170 | <sub>Cameroon</sub> |
 | 203 | [Guegouo Moghommahie Guiddel](https://github.com/Apache-ghost) <sub>&#64;Apache-ghost</sub> | **32** | 103 | <sub>Cameroon , Yaounde</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,437 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,434 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 51 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

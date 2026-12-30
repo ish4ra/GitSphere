@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Xnil0"><img src="https://avatars.githubusercontent.com/u/122977558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnil0"><b>J4ck</b></a><br><sub>&#64;Xnil0</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">28</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -1636,14 +1636,14 @@
 | 978 | [Youssouph Mané](https://github.com/maney-dev) <sub>&#64;maney-dev</sub> | **2** | 19 | <sub>Dakar Sénégal</sub> |
 | 979 | [Robert DAKOUO](https://github.com/rob127730) <sub>&#64;rob127730</sub> | **2** | 19 | <sub>DAKAR</sub> |
 | 980 | [Boubacar Ndoye](https://github.com/shoks) <sub>&#64;shoks</sub> | **2** | 19 | <sub>Dakar, Senegal</sub> |
-| 981 | [Afdel Desmond KOMBOU](https://github.com/Afdel11) <sub>&#64;Afdel11</sub> | **2** | 18 | <sub>Dakar/ Sénégal</sub> |
-| 982 | [Emmanuel NDAHIMANA](https://github.com/EmmanuelNDAHIMANA) <sub>&#64;EmmanuelNDAHIMANA</sub> | **2** | 18 | <sub>Thies Senegal</sub> |
-| 983 | [Ousmane Diop](https://github.com/odiop88) <sub>&#64;odiop88</sub> | **2** | 18 | <sub>Dakar, Senegal</sub> |
-| 984 | [seydou sow](https://github.com/seydousoow) <sub>&#64;seydousoow</sub> | **2** | 18 | <sub>Dakar, Senegal</sub> |
-| 985 | [Leslye Nkwa](https://github.com/Deep5Mind) <sub>&#64;Deep5Mind</sub> | **2** | 17 | <sub>DAKAR</sub> |
-| 986 | [DJIGA SENE](https://github.com/jiga7) <sub>&#64;jiga7</sub> | **2** | 17 | <sub>SENEGAL</sub> |
-| 987 | [Abdoulaye Wade](https://github.com/PrsidentWade) <sub>&#64;PrsidentWade</sub> | **2** | 17 | <sub>Senegal</sub> |
-| 988 | [Ndeye Sira Dia](https://github.com/Sirad12) <sub>&#64;Sirad12</sub> | **2** | 17 | <sub>Dakar, Sénégal</sub> |
+| 981 | [Ndeye Sira Dia](https://github.com/Sirad12) <sub>&#64;Sirad12</sub> | **2** | 19 | <sub>Dakar, Sénégal</sub> |
+| 982 | [Afdel Desmond KOMBOU](https://github.com/Afdel11) <sub>&#64;Afdel11</sub> | **2** | 18 | <sub>Dakar/ Sénégal</sub> |
+| 983 | [Emmanuel NDAHIMANA](https://github.com/EmmanuelNDAHIMANA) <sub>&#64;EmmanuelNDAHIMANA</sub> | **2** | 18 | <sub>Thies Senegal</sub> |
+| 984 | [Ousmane Diop](https://github.com/odiop88) <sub>&#64;odiop88</sub> | **2** | 18 | <sub>Dakar, Senegal</sub> |
+| 985 | [seydou sow](https://github.com/seydousoow) <sub>&#64;seydousoow</sub> | **2** | 18 | <sub>Dakar, Senegal</sub> |
+| 986 | [Leslye Nkwa](https://github.com/Deep5Mind) <sub>&#64;Deep5Mind</sub> | **2** | 17 | <sub>DAKAR</sub> |
+| 987 | [DJIGA SENE](https://github.com/jiga7) <sub>&#64;jiga7</sub> | **2** | 17 | <sub>SENEGAL</sub> |
+| 988 | [Abdoulaye Wade](https://github.com/PrsidentWade) <sub>&#64;PrsidentWade</sub> | **2** | 17 | <sub>Senegal</sub> |
 | 989 | [Ibrahima Fa Lo](https://github.com/faloworld1) <sub>&#64;faloworld1</sub> | **2** | 16 | <sub>Dakar</sub> |
 | 990 | [Ibrahima Barry](https://github.com/ib9barrry) <sub>&#64;ib9barrry</sub> | **2** | 16 | <sub>Dakar</sub> |
 | 991 | [Ndagua](https://github.com/Ndagua) <sub>&#64;Ndagua</sub> | **2** | 16 | <sub>Dakar, Sénégal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,726 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,723 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

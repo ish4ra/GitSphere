@@ -234,38 +234,38 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/sadbunny3000"><img src="https://avatars.githubusercontent.com/u/251586325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadbunny3000"><b>Natangwe Martin</b></a><br><sub>&#64;sadbunny3000</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">7</td>
-<td><sub>Namibia</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/CaloloCosta"><img src="https://avatars.githubusercontent.com/u/22982481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaloloCosta"><b>Carlos da Costa</b></a><br><sub>&#64;CaloloCosta</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">44</td>
 <td><sub>Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/YakubuShehu"><img src="https://avatars.githubusercontent.com/u/14369484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YakubuShehu"><b>YakubuShehu</b></a><br><sub>&#64;YakubuShehu</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">16</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/rtonata88"><img src="https://avatars.githubusercontent.com/u/18032597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtonata88"><b>Richard Chambula</b></a><br><sub>&#64;rtonata88</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">46</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Matiastomas"><img src="https://avatars.githubusercontent.com/u/16385746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matiastomas"><b>Matias Tomás</b></a><br><sub>&#64;Matiastomas</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
 <td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/sadbunny3000"><img src="https://avatars.githubusercontent.com/u/251586325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadbunny3000"><b>Natangwe Martin</b></a><br><sub>&#64;sadbunny3000</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">7</td>
+<td><sub>Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1233,7 +1233,7 @@
 | 583 | [MANDELA UMUNAVI KANUAMEVA](https://github.com/umunaviumunavi-crypto) <sub>&#64;umunaviumunavi-crypto</sub> | **1** | 0 | <sub>Namibia</sub> |
 | 584 | [Zac Moore](https://github.com/ZacMoore) <sub>&#64;ZacMoore</sub> | **1** | 0 | <sub>Namibia</sub> |
 | 585 | [Frans S Shafuda](https://github.com/franskafula) <sub>&#64;franskafula</sub> | **0** | 67 | <sub>Ongwediva, NAMIBIA</sub> |
-| 586 | [TheShadowNinja1 GMD](https://github.com/TheShadowNinjaGMD) <sub>&#64;TheShadowNinjaGMD</sub> | **0** | 37 | <sub>Aus</sub> |
+| 586 | [TheShadowNinja1 GMD](https://github.com/TheShadowNinjaGMD) <sub>&#64;TheShadowNinjaGMD</sub> | **0** | 38 | <sub>Aus</sub> |
 | 587 | [Andrew Zulu](https://github.com/andeleya) <sub>&#64;andeleya</sub> | **0** | 36 | <sub>Windhoek</sub> |
 | 588 | [Ian Matengu](https://github.com/IanMatengu) <sub>&#64;IanMatengu</sub> | **0** | 31 | <sub>Windhoek</sub> |
 | 589 | [Melkisedek Hamakali](https://github.com/melkisedek) <sub>&#64;melkisedek</sub> | **0** | 30 | <sub>Namibia</sub> |

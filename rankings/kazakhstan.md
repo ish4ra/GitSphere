@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;127k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;128k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
 
 </div>
 
@@ -101,30 +101,30 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
+<td align="right"><b>1,727</b></td>
+<td align="right">130</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/kefir500.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kefir500/apk-editor-studio"><b>kefir500/apk-editor-studio</b></a><br><sub>Powerful yet easy to use APK editor for PC and Mac.</sub></td>
 <td align="right"><b>1,725</b></td>
 <td align="right">209</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/bivlked.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bivlked/amneziawg-installer"><b>bivlked/amneziawg-installer</b></a><br><sub>Install your own AmneziaWG 3.1 VPN server on a fresh Ubuntu or Debian VPS with one command. Made for networks that bloc…</sub></td>
-<td align="right"><b>1,722</b></td>
-<td align="right">130</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">14</td>
 <td><img src="https://github.com/raindropio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raindropio/app"><b>raindropio/app</b></a><br><sub>Source code of web app and browser extensions</sub></td>
-<td align="right"><b>1,658</b></td>
-<td align="right">177</td>
+<td align="right"><b>1,659</b></td>
+<td align="right">176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,368</b></td>
-<td align="right">184</td>
+<td align="right"><b>1,413</b></td>
+<td align="right">189</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | Kotlin | 9 | ████▊ | 7.3k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | Rust | 8 | ████▎ | 4.2k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | C | 6 | ███▎ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
-| Shell | 6 | ███▎ | 8.2k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
+| Shell | 6 | ███▎ | 8.3k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
 | Swift | 4 | ██▏ | 4.3k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | Java | 4 | ██▏ | 1.6k | #36 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | C++ | 3 | █▋ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |

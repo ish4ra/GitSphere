@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/PS5SX2"><b>Swordpdf/PS5SX2</b></a><br><sub>A port of PCSX2 for PS5</sub></td>
-<td align="right"><b>1,787</b></td>
-<td align="right">159</td>
+<td align="right"><b>1,800</b></td>
+<td align="right">162</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/gasmask"><b>twelvesec/gasmask</b></a><br><sub>Information gathering tool - OSINT</sub></td>
-<td align="right"><b>1,538</b></td>
+<td align="right"><b>1,539</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
@@ -340,14 +340,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/bitloops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda"><b>bitloops/ddd-hexagonal-cqrs-es-eda</b></a><br><sub>Complete working example of using Domain Driven Design (DDD), Hexagonal Architecture, CQRS, Event Sourcing (ES), Event…</sub></td>
-<td align="right"><b>1,455</b></td>
+<td align="right"><b>1,454</b></td>
 <td align="right">126</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/wheremyfoodat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wheremyfoodat/Panda3DS"><b>wheremyfoodat/Panda3DS</b></a><br><sub>HLE 3DS emulator</sub></td>
-<td align="right"><b>1,423</b></td>
+<td align="right"><b>1,425</b></td>
 <td align="right">95</td>
 <td>C++</td>
 </tr>

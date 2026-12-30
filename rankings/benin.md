@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/FlutterFoodybite"><b>JideGuru/FlutterFoodybite</b></a><br><sub>Flutter representation of a Restaurant app UI.</sub></td>
-<td align="right"><b>1,712</b></td>
+<td align="right"><b>1,713</b></td>
 <td align="right">475</td>
 <td>Dart</td>
 </tr>

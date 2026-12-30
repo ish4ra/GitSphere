@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForiOS"><b>AdguardTeam/AdguardForiOS</b></a><br><sub>The most advanced ad blocker for iOS</sub></td>
-<td align="right"><b>1,739</b></td>
-<td align="right">253</td>
+<td align="right"><b>1,741</b></td>
+<td align="right">252</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/goaop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goaop/framework"><b>goaop/framework</b></a><br><sub>:gem: Go! AOP PHP - modern declarative behaviour framework for the new level of software development</sub></td>
-<td align="right"><b>1,678</b></td>
+<td align="right"><b>1,679</b></td>
 <td align="right">165</td>
 <td>PHP</td>
 </tr>
@@ -145,27 +145,27 @@
 <td align="right">18</td>
 <td><img src="https://github.com/iamolegga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamolegga/nestjs-pino"><b>iamolegga/nestjs-pino</b></a><br><sub>Platform agnostic logger for NestJS based on Pino with REQUEST CONTEXT IN EVERY LOG</sub></td>
 <td align="right"><b>1,552</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/centrifugal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/centrifugal/centrifuge"><b>centrifugal/centrifuge</b></a><br><sub>Real-time messaging library for Go. The simplest way to add feature-rich and scalable WebSocket support to your applica…</sub></td>
-<td align="right"><b>1,511</b></td>
+<td align="right"><b>1,510</b></td>
 <td align="right">128</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardSDNSFilter"><b>AdguardTeam/AdGuardSDNSFilter</b></a><br><sub>AdGuard DNS filter</sub></td>
-<td align="right"><b>1,479</b></td>
+<td align="right"><b>1,482</b></td>
 <td align="right">209</td>
 <td>Adblock Filter List</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdGuardExtra"><b>AdguardTeam/AdGuardExtra</b></a><br><sub>AdGuard Extra is designed to solve complicated cases when regular ad blocking rules aren&#39;t enough.</sub></td>
-<td align="right"><b>1,441</b></td>
+<td align="right"><b>1,444</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>

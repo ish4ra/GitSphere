@@ -101,24 +101,24 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-craft"><b>cayden970207/nb3-pixel-craft</b></a><br><sub>Make a pixel-art game even if you can&#39;t draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill f…</sub></td>
+<td align="right"><b>2,182</b></td>
+<td align="right">252</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
 <td align="right"><b>2,021</b></td>
 <td align="right">255</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
-<td align="right"><b>1,867</b></td>
-<td align="right">867</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">14</td>
-<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><sub>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…</sub></td>
-<td align="right"><b>1,862</b></td>
-<td align="right">218</td>
-<td>Python</td>
+<td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
+<td align="right"><b>1,863</b></td>
+<td align="right">868</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/salimi-my.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salimi-my/shadcn-ui-sidebar"><b>salimi-my/shadcn-ui-sidebar</b></a><br><sub>A stunning, functional and responsive retractable sidebar for Next.js built on top of shadcn/ui.</sub></td>
-<td align="right"><b>1,794</b></td>
+<td align="right"><b>1,796</b></td>
 <td align="right">208</td>
 <td>TypeScript</td>
 </tr>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 10 | ████████ | 13k | #8 <a href="https://github.com/fathulfahmy/aio-usb-drive">fathulfahmy/aio-usb-drive</a> |
-| Python | 9 | ███████▎ | 15k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
+| Python | 9 | ███████▎ | 16k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
 | Rust | 9 | ███████▎ | 4.2k | #46 <a href="https://github.com/Calmeida2008/eviews">Calmeida2008/eviews</a> |
 | TypeScript | 8 | ██████▍ | 20k | #1 <a href="https://github.com/MoonTechLab/LunaTV">MoonTechLab/LunaTV</a> |
 | PHP | 8 | ██████▍ | 7.9k | #7 <a href="https://github.com/kitloong/laravel-migrations-generator">kitloong/laravel-migrations-generator</a> |
 | Java | 7 | █████▋ | 7.1k | #10 <a href="https://github.com/EXALAB/AnLinux-App">EXALAB/AnLinux-App</a> |
 | Jupyter Notebook | 5 | ████ | 13k | #2 <a href="https://github.com/huseinzol05/Stock-Prediction-Models">huseinzol05/Stock-Prediction-Models</a> |
-| JavaScript | 5 | ████ | 3.7k | #13 <a href="https://github.com/shadany7824/playgta5">shadany7824/playgta5</a> |
+| JavaScript | 5 | ████ | 3.7k | #14 <a href="https://github.com/shadany7824/playgta5">shadany7824/playgta5</a> |
 | Kotlin | 5 | ████ | 2.4k | #49 <a href="https://github.com/shiburagi/Drawer-Behavior">shiburagi/Drawer-Behavior</a> |
 | Shell | 4 | ███▎ | 2.4k | #21 <a href="https://github.com/EXALAB/Anlinux-Resources">EXALAB/Anlinux-Resources</a> |
 | HTML | 4 | ███▎ | 2.1k | #40 <a href="https://github.com/yccheok/jstock">yccheok/jstock</a> |

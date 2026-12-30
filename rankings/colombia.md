@@ -59,24 +59,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/GTRONICK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GTRONICK/QSS"><b>GTRONICK/QSS</b></a><br><sub>QT Style Sheets templates</sub></td>
-<td align="right"><b>1,651</b></td>
-<td align="right">457</td>
-<td>—</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>1,709</b></td>
+<td align="right">195</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-unity"><b>proyecto26/awesome-unity</b></a><br><sub>A curated list of awesome Unity games! 🎮</sub></td>
-<td align="right"><b>1,465</b></td>
-<td align="right">128</td>
+<td><img src="https://github.com/GTRONICK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GTRONICK/QSS"><b>GTRONICK/QSS</b></a><br><sub>QT Style Sheets templates</sub></td>
+<td align="right"><b>1,650</b></td>
+<td align="right">456</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>1,429</b></td>
-<td align="right">173</td>
-<td>Java</td>
+<td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-unity"><b>proyecto26/awesome-unity</b></a><br><sub>A curated list of awesome Unity games! 🎮</sub></td>
+<td align="right"><b>1,466</b></td>
+<td align="right">129</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -733,10 +733,10 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Rust | 22 | ████████ | 10k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
-| No language detected | 11 | ████ | 8.0k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
+| No language detected | 11 | ████ | 8.0k | #7 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
 | JavaScript | 10 | ███▋ | 6.6k | #11 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | Python | 9 | ███▎ | 11k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
-| Java | 8 | ██▉ | 5.5k | #8 <a href="https://github.com/lordnordic-debug/StradaOS">lordnordic-debug/StradaOS</a> |
+| Java | 8 | ██▉ | 5.8k | #6 <a href="https://github.com/lordnordic-debug/StradaOS">lordnordic-debug/StradaOS</a> |
 | TypeScript | 8 | ██▉ | 4.4k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
 | Shell | 5 | █▉ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
 | C# | 5 | █▉ | 3.1k | #10 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |

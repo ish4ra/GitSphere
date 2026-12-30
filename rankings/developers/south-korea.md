@@ -1019,9 +1019,9 @@
 | 377 | [20chan](https://github.com/20chan) <sub>&#64;20chan</sub> | **272** | 242 | <sub>Seoul</sub> |
 | 378 | [Junil Kim](https://github.com/code1218) <sub>&#64;code1218</sub> | **269** | 203 | <sub>Busan, Korea</sub> |
 | 379 | [Peter Lee Jong Woo](https://github.com/rheehot) <sub>&#64;rheehot</sub> | **268** | 7,224 | <sub>Seoul in Korea</sub> |
-| 380 | [JO YUN HO](https://github.com/yujo11) <sub>&#64;yujo11</sub> | **268** | 128 | <sub>Seoul, Republic of Korea</sub> |
-| 381 | [JSL107](https://github.com/JSL107) <sub>&#64;JSL107</sub> | **268** | 10 | <sub>seoul, Republic of Korea</sub> |
-| 382 | [Fernando](https://github.com/techinpark) <sub>&#64;techinpark</sub> | **267** | 136 | <sub>Seoul, Korea</sub> |
+| 380 | [Fernando](https://github.com/techinpark) <sub>&#64;techinpark</sub> | **268** | 136 | <sub>Seoul, Korea</sub> |
+| 381 | [JO YUN HO](https://github.com/yujo11) <sub>&#64;yujo11</sub> | **268** | 128 | <sub>Seoul, Republic of Korea</sub> |
+| 382 | [JSL107](https://github.com/JSL107) <sub>&#64;JSL107</sub> | **268** | 10 | <sub>seoul, Republic of Korea</sub> |
 | 383 | [Jpub](https://github.com/Jpub) <sub>&#64;Jpub</sub> | **267** | 102 | <sub>Paju, kyonggi-province, South K…</sub> |
 | 384 | [Pega](https://github.com/jehyunlee) <sub>&#64;jehyunlee</sub> | **267** | 69 | <sub>Republic of Korea</sub> |
 | 385 | [Sang-Hoon Lee](https://github.com/sh-lee-prml) <sub>&#64;sh-lee-prml</sub> | **267** | 11 | <sub>Suwon</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

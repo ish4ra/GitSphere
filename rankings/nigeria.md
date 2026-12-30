@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/classroomio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/classroomio/classroomio"><b>classroomio/classroomio</b></a><br><sub>AI-native Customer Education Platform that helps companies teach, train and certify customers and partners.</sub></td>
-<td align="right"><b>1,763</b></td>
-<td align="right">419</td>
+<td align="right"><b>1,765</b></td>
+<td align="right">420</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -109,29 +109,29 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/panshak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panshak/accountill"><b>panshak/accountill</b></a><br><sub>Fullstack open source Invoicing application made with MongoDB, Express, React &amp; Nodejs (MERN)</sub></td>
-<td align="right"><b>1,692</b></td>
+<td align="right"><b>1,691</b></td>
 <td align="right">499</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/JayWebtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JayWebtech/autoshorts"><b>JayWebtech/autoshorts</b></a><br><sub>AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, verti…</sub></td>
-<td align="right"><b>1,616</b></td>
+<td align="right"><b>1,617</b></td>
 <td align="right">290</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/avnac"><b>xt42io/avnac</b></a><br><sub>Free browser-based design software.</sub></td>
-<td align="right"><b>1,609</b></td>
-<td align="right">198</td>
+<td align="right"><b>1,610</b></td>
+<td align="right">199</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/appcypher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/appcypher/awesome-wasm-runtimes"><b>appcypher/awesome-wasm-runtimes</b></a><br><sub>A list of webassemby runtimes</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">93</td>
+<td align="right">95</td>
 <td>—</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/fuzzdb"><b>tennc/fuzzdb</b></a><br><sub>Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.</sub></td>
-<td align="right"><b>1,391</b></td>
+<td align="right"><b>1,392</b></td>
 <td align="right">615</td>
 <td>HTML</td>
 </tr>

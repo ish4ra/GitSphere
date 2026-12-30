@@ -848,13 +848,13 @@
 | 214 | [Osama](https://github.com/Osama96gi) <sub>&#64;Osama96gi</sub> | **36** | 1 | <sub>Ramadi City, Anbar - Iraq</sub> |
 | 215 | [Mahammad Bakr](https://github.com/mahammadbakr) <sub>&#64;mahammadbakr</sub> | **35** | 50 | <sub>Erbil - Iraq</sub> |
 | 216 | [suha jaafar](https://github.com/suhaJaafar) <sub>&#64;suhaJaafar</sub> | **35** | 41 | <sub>Iraq, Baghdad</sub> |
-| 217 | [Abdullah Shallal](https://github.com/abdo0) <sub>&#64;abdo0</sub> | **35** | 19 | <sub>Iraq, Baghdad</sub> |
-| 218 | [Ali Mehasin](https://github.com/alimehasin) <sub>&#64;alimehasin</sub> | **35** | 15 | <sub>Baghdad</sub> |
-| 219 | [Ayat Khalid Lak](https://github.com/ayat9o9) <sub>&#64;ayat9o9</sub> | **35** | 10 | <sub>Erbil/iraq</sub> |
-| 220 | [Omer Hamza](https://github.com/omer-hanaraey) <sub>&#64;omer-hanaraey</sub> | **35** | 3 | <sub>Iraq, Erbil</sub> |
-| 221 | [ShareefMSaleh](https://github.com/ShareefMSaleh) <sub>&#64;ShareefMSaleh</sub> | **35** | 0 | <sub>Iraq, Erbil</sub> |
-| 222 | [omar chatin](https://github.com/omer-os) <sub>&#64;omer-os</sub> | **34** | 90 | <sub>Iraq/kirkuk</sub> |
-| 223 | [mostafa nema rasheed](https://github.com/mostafa-n3ma) <sub>&#64;mostafa-n3ma</sub> | **34** | 34 | <sub>iraq,wasit,kut</sub> |
+| 217 | [mostafa nema rasheed](https://github.com/mostafa-n3ma) <sub>&#64;mostafa-n3ma</sub> | **35** | 34 | <sub>iraq,wasit,kut</sub> |
+| 218 | [Abdullah Shallal](https://github.com/abdo0) <sub>&#64;abdo0</sub> | **35** | 19 | <sub>Iraq, Baghdad</sub> |
+| 219 | [Ali Mehasin](https://github.com/alimehasin) <sub>&#64;alimehasin</sub> | **35** | 15 | <sub>Baghdad</sub> |
+| 220 | [Ayat Khalid Lak](https://github.com/ayat9o9) <sub>&#64;ayat9o9</sub> | **35** | 10 | <sub>Erbil/iraq</sub> |
+| 221 | [Omer Hamza](https://github.com/omer-hanaraey) <sub>&#64;omer-hanaraey</sub> | **35** | 3 | <sub>Iraq, Erbil</sub> |
+| 222 | [ShareefMSaleh](https://github.com/ShareefMSaleh) <sub>&#64;ShareefMSaleh</sub> | **35** | 0 | <sub>Iraq, Erbil</sub> |
+| 223 | [omar chatin](https://github.com/omer-os) <sub>&#64;omer-os</sub> | **34** | 90 | <sub>Iraq/kirkuk</sub> |
 | 224 | [Tabarek](https://github.com/Tabarek) <sub>&#64;Tabarek</sub> | **34** | 24 | <sub>Baghdad, Iraq</sub> |
 | 225 | [Ahmad Masood](https://github.com/Ahm4d-Masood) <sub>&#64;Ahm4d-Masood</sub> | **34** | 18 | <sub>Iraq, Kurdistan, Erbil, Koya</sub> |
 | 226 | [Bilal Barzinji](https://github.com/b2l2l) <sub>&#64;b2l2l</sub> | **34** | 14 | <sub>iraq</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 35 of 149 in round 2.
+- Organizations are excluded. 2,411 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 37 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

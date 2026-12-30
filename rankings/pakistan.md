@@ -396,21 +396,21 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/MTK911.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MTK911/Attiny85"><b>MTK911/Attiny85</b></a><br><sub>RubberDucky like payloads for DigiSpark Attiny85</sub></td>
-<td align="right"><b>1,655</b></td>
+<td align="right"><b>1,654</b></td>
 <td align="right">406</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/RainGen-RainGenerator"><b>AhmadHassan-BTed/RainGen-RainGenerator</b></a><br><sub>This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an int…</sub></td>
-<td align="right"><b>1,634</b></td>
+<td align="right"><b>1,635</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/skyw4tch3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyw4tch3r/RootKits-List-Download"><b>skyw4tch3r/RootKits-List-Download</b></a><br><sub>This is the list of all rootkits found so far on github and other sites.</sub></td>
-<td align="right"><b>1,490</b></td>
+<td align="right"><b>1,491</b></td>
 <td align="right">391</td>
 <td>—</td>
 </tr>
@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/Fractal-PrivacyPolicy"><b>byted-technologies/Fractal-PrivacyPolicy</b></a></td>
-<td align="right"><b>1,406</b></td>
+<td align="right"><b>1,404</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/htmujahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmujahid/shadcn-editor"><b>htmujahid/shadcn-editor</b></a><br><sub>Lexical base rich text editor using shadcn/ui components</sub></td>
-<td align="right"><b>1,398</b></td>
+<td align="right"><b>1,399</b></td>
 <td align="right">96</td>
 <td>TypeScript</td>
 </tr>

@@ -1357,21 +1357,21 @@
 | 707 | [Marián Hlaváč](https://github.com/marianhlavac) <sub>&#64;marianhlavac</sub> | **53** | 37 | <sub>Prague, Czech Republic</sub> |
 | 708 | [Daniel Srb](https://github.com/benabraham) <sub>&#64;benabraham</sub> | **53** | 19 | <sub>Prague, Czech Republic</sub> |
 | 709 | [Petr Heinz](https://github.com/PetrHeinz) <sub>&#64;PetrHeinz</sub> | **53** | 18 | <sub>Ostrava, Czech Republic</sub> |
-| 710 | [Marry Donne](https://github.com/strnast) <sub>&#64;strnast</sub> | **53** | 4 | <sub>czech republic</sub> |
-| 711 | [Ondřej Profant](https://github.com/Kedrigern) <sub>&#64;Kedrigern</sub> | **53** | 0 | <sub>Prague</sub> |
-| 712 | [Petr Bouda](https://github.com/petrbouda) <sub>&#64;petrbouda</sub> | **53** | 0 | <sub>Prague</sub> |
-| 713 | [Filip Pytloun](https://github.com/fpytloun) <sub>&#64;fpytloun</sub> | **52** | 102 | <sub>Prague</sub> |
-| 714 | [Adam M](https://github.com/adokitkat) <sub>&#64;adokitkat</sub> | **52** | 92 | <sub>Czechia</sub> |
-| 715 | [Honza S. Copak](https://github.com/octopusengine) <sub>&#64;octopusengine</sub> | **52** | 78 | <sub>Czech republic &#124; Prague</sub> |
-| 716 | [Miloslav Číž #movingToGitLab](https://github.com/drummyfish) <sub>&#64;drummyfish</sub> | **52** | 66 | <sub>Czech republic</sub> |
-| 717 | [Josef Rousek](https://github.com/stlk) <sub>&#64;stlk</sub> | **52** | 62 | <sub>Praha</sub> |
-| 718 | [Fran González](https://github.com/sleepyfran) <sub>&#64;sleepyfran</sub> | **52** | 55 | <sub>Prague, Czech Republic</sub> |
-| 719 | [Martin Endler](https://github.com/pokusew) <sub>&#64;pokusew</sub> | **52** | 50 | <sub>Czech Republic</sub> |
-| 720 | [Jan Breuer](https://github.com/j123b567) <sub>&#64;j123b567</sub> | **52** | 47 | <sub>Czech Republic</sub> |
-| 721 | [Petr Šopf](https://github.com/Trsak) <sub>&#64;Trsak</sub> | **52** | 46 | <sub>Brno, Czech republic</sub> |
-| 722 | [Jindřich Libovický](https://github.com/jlibovicky) <sub>&#64;jlibovicky</sub> | **52** | 28 | <sub>Prague. Czech Republic</sub> |
-| 723 | [Filip &quot;botafi&quot; Botai](https://github.com/botafi) <sub>&#64;botafi</sub> | **52** | 16 | <sub>Prague, Czech Republic</sub> |
-| 724 | [Vitalii Honta](https://github.com/vitaliihonta) <sub>&#64;vitaliihonta</sub> | **52** | 15 | <sub>Prague, Czechia</sub> |
+| 710 | [Vitalii Honta](https://github.com/vitaliihonta) <sub>&#64;vitaliihonta</sub> | **53** | 15 | <sub>Prague, Czechia</sub> |
+| 711 | [Marry Donne](https://github.com/strnast) <sub>&#64;strnast</sub> | **53** | 4 | <sub>czech republic</sub> |
+| 712 | [Ondřej Profant](https://github.com/Kedrigern) <sub>&#64;Kedrigern</sub> | **53** | 0 | <sub>Prague</sub> |
+| 713 | [Petr Bouda](https://github.com/petrbouda) <sub>&#64;petrbouda</sub> | **53** | 0 | <sub>Prague</sub> |
+| 714 | [Filip Pytloun](https://github.com/fpytloun) <sub>&#64;fpytloun</sub> | **52** | 102 | <sub>Prague</sub> |
+| 715 | [Adam M](https://github.com/adokitkat) <sub>&#64;adokitkat</sub> | **52** | 92 | <sub>Czechia</sub> |
+| 716 | [Honza S. Copak](https://github.com/octopusengine) <sub>&#64;octopusengine</sub> | **52** | 78 | <sub>Czech republic &#124; Prague</sub> |
+| 717 | [Miloslav Číž #movingToGitLab](https://github.com/drummyfish) <sub>&#64;drummyfish</sub> | **52** | 66 | <sub>Czech republic</sub> |
+| 718 | [Josef Rousek](https://github.com/stlk) <sub>&#64;stlk</sub> | **52** | 62 | <sub>Praha</sub> |
+| 719 | [Fran González](https://github.com/sleepyfran) <sub>&#64;sleepyfran</sub> | **52** | 55 | <sub>Prague, Czech Republic</sub> |
+| 720 | [Martin Endler](https://github.com/pokusew) <sub>&#64;pokusew</sub> | **52** | 50 | <sub>Czech Republic</sub> |
+| 721 | [Jan Breuer](https://github.com/j123b567) <sub>&#64;j123b567</sub> | **52** | 47 | <sub>Czech Republic</sub> |
+| 722 | [Petr Šopf](https://github.com/Trsak) <sub>&#64;Trsak</sub> | **52** | 46 | <sub>Brno, Czech republic</sub> |
+| 723 | [Jindřich Libovický](https://github.com/jlibovicky) <sub>&#64;jlibovicky</sub> | **52** | 28 | <sub>Prague. Czech Republic</sub> |
+| 724 | [Filip &quot;botafi&quot; Botai](https://github.com/botafi) <sub>&#64;botafi</sub> | **52** | 16 | <sub>Prague, Czech Republic</sub> |
 | 725 | [Rostislav Svoboda](https://github.com/rsvoboda) <sub>&#64;rsvoboda</sub> | **51** | 212 | <sub>Brno, Czech Republic</sub> |
 | 726 | [Ludovit Scholtz](https://github.com/scholtz) <sub>&#64;scholtz</sub> | **51** | 190 | <sub>Prague</sub> |
 | 727 | [Andy Gajdosik](https://github.com/agajdosi) <sub>&#64;agajdosi</sub> | **51** | 131 | <sub>Prague, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

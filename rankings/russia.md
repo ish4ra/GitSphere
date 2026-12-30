@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RU.json">JSON</a>
 
 </div>
 
@@ -689,36 +689,36 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
+<td align="right"><b>1,851</b></td>
+<td align="right">27</td>
+<td>Astro</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/n0a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n0a/telegram-get-remote-ip"><b>n0a/telegram-get-remote-ip</b></a><br><sub>Get IP address on other side audio call in Telegram.</sub></td>
 <td align="right"><b>1,849</b></td>
 <td align="right">221</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/mishamyrt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishamyrt/Lilex"><b>mishamyrt/Lilex</b></a><br><sub>🤘Open source programming font</sub></td>
-<td align="right"><b>1,849</b></td>
-<td align="right">26</td>
-<td>Astro</td>
-</tr>
-<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/OBenner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OBenner/data-engineering-interview-questions"><b>OBenner/data-engineering-interview-questions</b></a><br><sub>More than 2000+ Data engineer interview questions.</sub></td>
-<td align="right"><b>1,844</b></td>
-<td align="right">589</td>
+<td align="right"><b>1,843</b></td>
+<td align="right">588</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/shuchkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shuchkin/simplexlsx"><b>shuchkin/simplexlsx</b></a><br><sub>Parse and retrieve data from Excel XLSx files</sub></td>
-<td align="right"><b>1,831</b></td>
+<td align="right"><b>1,830</b></td>
 <td align="right">480</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/HoShiMin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoShiMin/Kernel-Bridge"><b>HoShiMin/Kernel-Bridge</b></a><br><sub>Windows kernel hacking framework, driver template, hypervisor and API written on C++</sub></td>
-<td align="right"><b>1,826</b></td>
+<td align="right"><b>1,827</b></td>
 <td align="right">401</td>
 <td>C++</td>
 </tr>
@@ -754,7 +754,7 @@
 | Lua | 1 | ▋ | 2.1k | #78 <a href="https://github.com/mpeterv/luacheck">mpeterv/luacheck</a> |
 | Verilog | 1 | ▋ | 2.0k | #80 <a href="https://github.com/pConst/basic_verilog">pConst/basic&#95;verilog</a> |
 | HTML | 1 | ▋ | 2.0k | #85 <a href="https://github.com/rekryt/iplist">rekryt/iplist</a> |
-| Astro | 1 | ▋ | 1.8k | #97 <a href="https://github.com/mishamyrt/Lilex">mishamyrt/Lilex</a> |
+| Astro | 1 | ▋ | 1.9k | #96 <a href="https://github.com/mishamyrt/Lilex">mishamyrt/Lilex</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,826 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,827 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

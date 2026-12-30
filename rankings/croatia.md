@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/react-movies"><b>adrianhajdin/react-movies</b></a><br><sub>Dive straight into React—from basic JSX to advanced hooks—and build a real, modern app in this hands-on crash course!</sub></td>
-<td align="right"><b>1,847</b></td>
+<td align="right"><b>1,848</b></td>
 <td align="right">176</td>
 <td>JavaScript</td>
 </tr>
@@ -277,14 +277,14 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/iphone"><b>adrianhajdin/iphone</b></a><br><sub>Recreate the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects. From custom animations to…</sub></td>
-<td align="right"><b>1,672</b></td>
+<td align="right"><b>1,673</b></td>
 <td align="right">316</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/PentestPad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PentestPad/subzy"><b>PentestPad/subzy</b></a><br><sub>Subdomain takeover vulnerability checker</sub></td>
-<td align="right"><b>1,632</b></td>
+<td align="right"><b>1,633</b></td>
 <td align="right">204</td>
 <td>Go</td>
 </tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,592</b></td>
-<td align="right">76</td>
+<td align="right"><b>1,594</b></td>
+<td align="right">77</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/social_media_app"><b>adrianhajdin/social&#95;media&#95;app</b></a><br><sub>Build a modern social app with a stunning UI with a native mobile feel, a special tech stack, an infinite scroll featur…</sub></td>
-<td align="right"><b>1,492</b></td>
+<td align="right"><b>1,493</b></td>
 <td align="right">454</td>
 <td>TypeScript</td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_youtube_clone"><b>adrianhajdin/project&#95;youtube&#95;clone</b></a><br><sub>Build and Deploy a Modern YouTube Clone Application in React JS with Material UI 5</sub></td>
-<td align="right"><b>1,465</b></td>
+<td align="right"><b>1,467</b></td>
 <td align="right">1,666</td>
 <td>JavaScript</td>
 </tr>
@@ -348,14 +348,14 @@
 <td align="right">47</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_corona_tracker"><b>adrianhajdin/project&#95;corona&#95;tracker</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a cor…</sub></td>
 <td align="right"><b>1,463</b></td>
-<td align="right">513</td>
+<td align="right">512</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_restaurant"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;restaurant</b></a><br><sub>This is a code repository for the corresponding video tutorial. In this video, we&#39;re going to build a Modern UI/UX Rest…</sub></td>
 <td align="right"><b>1,463</b></td>
-<td align="right">364</td>
+<td align="right">363</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_openai_codex"><b>adrianhajdin/project&#95;openai&#95;codex</b></a><br><sub>Build and Deploy Your Own ChatGPT AI Application That Will Help You Code</sub></td>
 <td align="right"><b>1,415</b></td>
-<td align="right">717</td>
+<td align="right">716</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -404,22 +404,22 @@
 <td align="right">55</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ai_saas_app"><b>adrianhajdin/ai&#95;saas&#95;app</b></a><br><sub>Build a REAL Software-as-a-Service app with AI features and payments &amp; credits system that you might even turn into a s…</sub></td>
 <td align="right"><b>1,370</b></td>
-<td align="right">421</td>
+<td align="right">420</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/3D_portfolio"><b>adrianhajdin/3D&#95;portfolio</b></a><br><sub>Let&#39;s build a cool 3D website together! You&#39;ll learn how to make a portfolio with fun interactive parts, like a floatin…</sub></td>
+<td align="right"><b>1,362</b></td>
+<td align="right">313</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/nmdias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nmdias/FeedKit"><b>nmdias/FeedKit</b></a><br><sub>FeedKit is a Swift library for Reading and Generating RSS, Atom, and JSON feeds.</sub></td>
 <td align="right"><b>1,362</b></td>
 <td align="right">207</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/3D_portfolio"><b>adrianhajdin/3D&#95;portfolio</b></a><br><sub>Let&#39;s build a cool 3D website together! You&#39;ll learn how to make a portfolio with fun interactive parts, like a floatin…</sub></td>
-<td align="right"><b>1,361</b></td>
-<td align="right">313</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>

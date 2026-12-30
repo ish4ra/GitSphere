@@ -144,21 +144,21 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/pavlin-policar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pavlin-policar/openTSNE"><b>pavlin-policar/openTSNE</b></a><br><sub>Extensible, parallel implementations of t-SNE</sub></td>
-<td align="right"><b>1,629</b></td>
+<td align="right"><b>1,636</b></td>
 <td align="right">188</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/plzoo"><b>andrejbauer/plzoo</b></a><br><sub>Programming Languages Zoo</sub></td>
-<td align="right"><b>1,604</b></td>
+<td align="right"><b>1,606</b></td>
 <td align="right">104</td>
 <td>OCaml</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/MatejKustec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatejKustec/SpinThatShit"><b>MatejKustec/SpinThatShit</b></a> <sub>archived</sub><br><sub>A set of SCSS mixins for single element loaders and spinners</sub></td>
-<td align="right"><b>1,456</b></td>
+<td align="right"><b>1,455</b></td>
 <td align="right">122</td>
 <td>SCSS</td>
 </tr>

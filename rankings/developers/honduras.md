@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -852,8 +852,8 @@
 | 218 | [Rodrigo Erazo](https://github.com/rodri595) <sub>&#64;rodri595</sub> | **11** | 13 | <sub>Honduras</sub> |
 | 219 | [Andrés Umanzor](https://github.com/andresumanzor) <sub>&#64;andresumanzor</sub> | **11** | 10 | <sub>San Pedro Sula, Honduras</sub> |
 | 220 | [Totopizza](https://github.com/oaus) <sub>&#64;oaus</sub> | **11** | 10 | <sub>San Pedro Sula, Honduras, C.A.</sub> |
-| 221 | [Franco Midence](https://github.com/francomidence) <sub>&#64;francomidence</sub> | **11** | 9 | <sub>Honduras, San Pedro Sula</sub> |
-| 222 | [Randy Ramirez](https://github.com/ranram) <sub>&#64;ranram</sub> | **11** | 9 | <sub>Honduras</sub> |
+| 221 | [Randy Ramirez](https://github.com/ranram) <sub>&#64;ranram</sub> | **11** | 10 | <sub>Honduras</sub> |
+| 222 | [Franco Midence](https://github.com/francomidence) <sub>&#64;francomidence</sub> | **11** | 9 | <sub>Honduras, San Pedro Sula</sub> |
 | 223 | [Luis Oseguera](https://github.com/LuisOseguera) <sub>&#64;LuisOseguera</sub> | **11** | 8 | <sub>Tegucigalpa, Honduras</sub> |
 | 224 | [Francisco Josué Morazán Arriola](https://github.com/fjmorazan) <sub>&#64;fjmorazan</sub> | **11** | 6 | <sub>Tegucigalpa, Honduras</sub> |
 | 225 | [lu cía santos ordóñez](https://github.com/animalurbana) <sub>&#64;animalurbana</sub> | **11** | 5 | <sub>Honduras</sub> |

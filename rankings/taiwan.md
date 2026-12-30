@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;898k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;898k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TW.json">JSON</a>
 
 </div>
 
@@ -697,30 +697,30 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/maple3142.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maple3142/GDIndex"><b>maple3142/GDIndex</b></a><br><sub>A Google Drive Index built with Vue Running on CloudFlare Workers</sub></td>
-<td align="right"><b>1,866</b></td>
-<td align="right">1,070</td>
+<td align="right"><b>1,867</b></td>
+<td align="right">1,067</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/realdennis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realdennis/md2pdf"><b>realdennis/md2pdf</b></a><br><sub>Privacy-first, offline Markdown to PDF converter running entirely in the browser.</sub></td>
-<td align="right"><b>1,855</b></td>
-<td align="right">197</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/awdr74100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awdr74100/figwright"><b>awdr74100/figwright</b></a><br><sub>Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Cl…</sub></td>
+<td align="right"><b>1,859</b></td>
+<td align="right">116</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/realdennis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realdennis/md2pdf"><b>realdennis/md2pdf</b></a><br><sub>Privacy-first, offline Markdown to PDF converter running entirely in the browser.</sub></td>
+<td align="right"><b>1,855</b></td>
+<td align="right">198</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/Naetw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naetw/CTF-pwn-tips"><b>Naetw/CTF-pwn-tips</b></a><br><sub>Here record some tips about pwn. Something is obsoleted and won&#39;t be updated. Sorry about that.</sub></td>
 <td align="right"><b>1,835</b></td>
 <td align="right">232</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/awdr74100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awdr74100/figwright"><b>awdr74100/figwright</b></a><br><sub>Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Cl…</sub></td>
-<td align="right"><b>1,831</b></td>
-<td align="right">114</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,831 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,835 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

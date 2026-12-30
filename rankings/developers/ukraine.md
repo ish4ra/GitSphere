@@ -998,9 +998,9 @@
 | 356 | [Andrew Hlynskyi](https://github.com/ahlinc) <sub>&#64;ahlinc</sub> | **127** | 72 | <sub>Ukraine, Kyiv</sub> |
 | 357 | [Taras Boiko](https://github.com/Taras-dev0604) <sub>&#64;Taras-dev0604</sub> | **127** | 13 | <sub>Ukraine</sub> |
 | 358 | [Polina Sliusareva](https://github.com/Ghileors) <sub>&#64;Ghileors</sub> | **127** | 4 | <sub>Ukraine</sub> |
-| 359 | [Vitalii Pokrivchak](https://github.com/backendsamurai) <sub>&#64;backendsamurai</sub> | **126** | 3 | <sub>Ukraine</sub> |
-| 360 | [v-atamanenko](https://github.com/v-atamanenko) <sub>&#64;v-atamanenko</sub> | **125** | 29 | <sub>Ukraine</sub> |
-| 361 | [Andrii](https://github.com/andru-kun) <sub>&#64;andru-kun</sub> | **125** | 3 | <sub>Ukraine</sub> |
+| 359 | [v-atamanenko](https://github.com/v-atamanenko) <sub>&#64;v-atamanenko</sub> | **125** | 29 | <sub>Ukraine</sub> |
+| 360 | [Andrii](https://github.com/andru-kun) <sub>&#64;andru-kun</sub> | **125** | 3 | <sub>Ukraine</sub> |
+| 361 | [Vitalii Pokrivchak](https://github.com/backendsamurai) <sub>&#64;backendsamurai</sub> | **125** | 3 | <sub>Ukraine</sub> |
 | 362 | [Yevhenii Huselietov](https://github.com/cursedcoder) <sub>&#64;cursedcoder</sub> | **124** | 36 | <sub>Ukraine</sub> |
 | 363 | [Dmytro Kabanets](https://github.com/dmytrokabanets318) <sub>&#64;dmytrokabanets318</sub> | **124** | 14 | <sub>Bar, Ukraine</sub> |
 | 364 | [Dmytro Zarezenko](https://github.com/dzarezenko) <sub>&#64;dzarezenko</sub> | **123** | 120 | <sub>Vinnitsya, Ukraine</sub> |
@@ -1242,7 +1242,7 @@
 | 592 | [Andrii Zontov](https://github.com/LWJerri) <sub>&#64;LWJerri</sub> | **80** | 22 | <sub>Ukraine</sub> |
 | 593 | [Oleksiy Strelets](https://github.com/NumberOneBot) <sub>&#64;NumberOneBot</sub> | **80** | 13 | <sub>Kyiv, Ukraine</sub> |
 | 594 | [Oksana Petrova](https://github.com/Laguna1) <sub>&#64;Laguna1</sub> | **79** | 192 | <sub>Kharkiv, Ukraine</sub> |
-| 595 | [Alexandr R.](https://github.com/alxwndr) <sub>&#64;alxwndr</sub> | **79** | 64 | <sub>Kyiv, Ukraine</sub> |
+| 595 | [Alex R.](https://github.com/alxwndr) <sub>&#64;alxwndr</sub> | **79** | 64 | <sub>Kyiv, Ukraine</sub> |
 | 596 | [Konctantin](https://github.com/Konctantin) <sub>&#64;Konctantin</sub> | **79** | 51 | <sub>Ukraine</sub> |
 | 597 | [Oleksandr Popov](https://github.com/keaukraine) <sub>&#64;keaukraine</sub> | **79** | 33 | <sub>Ukraine</sub> |
 | 598 | [Yuriy Piskun](https://github.com/yoyurec) <sub>&#64;yoyurec</sub> | **79** | 33 | <sub>Kyiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

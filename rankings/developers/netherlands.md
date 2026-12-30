@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/mweststrate"><img src="https://avatars.githubusercontent.com/u/1820292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mweststrate"><b>Michel Weststrate</b></a><br><sub>&#64;mweststrate</sub></td>
-<td align="right"><b>3,193</b></td>
+<td align="right"><b>3,194</b></td>
 <td align="right">79</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -750,7 +750,7 @@
 | 116 | [Pascal van Kooten](https://github.com/kootenpv) <sub>&#64;kootenpv</sub> | **884** | 124 | <sub>Amsterdam, Netherlands</sub> |
 | 117 | [Bram Gerritsen](https://github.com/bramstroker) <sub>&#64;bramstroker</sub> | **882** | 97 | <sub>Rhenen, The Netherlands</sub> |
 | 118 | [Jogendra](https://github.com/jogendra) <sub>&#64;jogendra</sub> | **875** | 167 | <sub>Amsterdam, Netherlands</sub> |
-| 119 | [Rob Tillaart](https://github.com/RobTillaart) <sub>&#64;RobTillaart</sub> | **871** | 394 | <sub>Gemert Netherlands</sub> |
+| 119 | [Rob Tillaart](https://github.com/RobTillaart) <sub>&#64;RobTillaart</sub> | **872** | 394 | <sub>Gemert Netherlands</sub> |
 | 120 | [Alba Silvente Fuentes](https://github.com/Dawntraoz) <sub>&#64;Dawntraoz</sub> | **864** | 59 | <sub>Amsterdam, The Netherlands</sub> |
 | 121 | [Onur](https://github.com/suyalcinkaya) <sub>&#64;suyalcinkaya</sub> | **862** | 41 | <sub>Amsterdam, The Netherlands</sub> |
 | 122 | [Gergely Orosz](https://github.com/gergelyorosz) <sub>&#64;gergelyorosz</sub> | **855** | 27 | <sub>Amsterdam, NL</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 140 followers.
+- Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 140 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

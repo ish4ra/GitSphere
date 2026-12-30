@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;693k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;693k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FI.json">JSON</a>
 
 </div>
 
@@ -662,29 +662,29 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
-<td align="right"><b>1,848</b></td>
-<td align="right">69</td>
+<td align="right"><b>1,852</b></td>
+<td align="right">72</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/vergoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vergoh/vnstat"><b>vergoh/vnstat</b></a><br><sub>vnStat - a network traffic monitor for Linux and BSD</sub></td>
-<td align="right"><b>1,831</b></td>
+<td align="right"><b>1,833</b></td>
 <td align="right">146</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/10-days-of-git-and-github"><b>Asabeneh/10-days-of-git-and-github</b></a><br><sub>Some video lessons on YouTube: This videos may help too: https://www.youtube.com/watch?v=9cCApTLb&#95;Io&amp;t=3s&amp;ab&#95;channel=Wa…</sub></td>
-<td align="right"><b>1,808</b></td>
-<td align="right">417</td>
+<td align="right"><b>1,809</b></td>
+<td align="right">418</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/typeguard"><b>agronholm/typeguard</b></a><br><sub>Run-time type checker for Python</sub></td>
-<td align="right"><b>1,800</b></td>
-<td align="right">170</td>
+<td align="right"><b>1,801</b></td>
+<td align="right">178</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/metosin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metosin/malli"><b>metosin/malli</b></a><br><sub>High-performance data-driven data specification library for Clojure/Script.</sub></td>
 <td align="right"><b>1,784</b></td>
-<td align="right">252</td>
+<td align="right">253</td>
 <td>Clojure</td>
 </tr>
 <tr>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-Florence2"><b>kijai/ComfyUI-Florence2</b></a><br><sub>Inference Microsoft Florence2 VLM</sub></td>
-<td align="right"><b>1,772</b></td>
+<td align="right"><b>1,774</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/jaukia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaukia/zoomooz"><b>jaukia/zoomooz</b></a><br><sub>An easy-to-use jQuery plugin for making zooming web pages.</sub></td>
-<td align="right"><b>1,768</b></td>
+<td align="right"><b>1,767</b></td>
 <td align="right">265</td>
 <td>JavaScript</td>
 </tr>
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 1,768 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 1,767 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

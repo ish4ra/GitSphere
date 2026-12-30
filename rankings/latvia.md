@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;186k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;186k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LV.json">JSON</a>
 
 </div>
 
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nezvers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezvers/Godot-GameTemplate"><b>nezvers/Godot-GameTemplate</b></a><br><sub>Template for top-down shooter, with solutions for tough problems.</sub></td>
-<td align="right"><b>1,680</b></td>
+<td align="right"><b>1,683</b></td>
 <td align="right">106</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/aivarsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aivarsk/scrapy-proxies"><b>aivarsk/scrapy-proxies</b></a><br><sub>Random proxy middleware for Scrapy</sub></td>
-<td align="right"><b>1,663</b></td>
+<td align="right"><b>1,662</b></td>
 <td align="right">417</td>
 <td>Python</td>
 </tr>

@@ -493,24 +493,24 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/Chat-Application-CPP"><b>YafetGetu/Chat-Application-CPP</b></a><br><sub>A multi-room chat application in C++ using Winsock. Supports real-time messaging, private chats, undo/redo, history, an…</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">0</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/php-chat-app"><b>codingWithElias/php-chat-app</b></a><br><sub>Chat Application using PHP with MySQL, jquery &amp; Bootstrap 5</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">39</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/bemnet16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bemnet16/Learning-management-system"><b>bemnet16/Learning-management-system</b></a><br><sub>learning management system web app (Next Js 13 &amp; Express Js)</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/Chat-Application-CPP"><b>YafetGetu/Chat-Application-CPP</b></a><br><sub>A multi-room chat application in C++ using Winsock. Supports real-time messaging, private chats, undo/redo, history, an…</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">0</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -740,7 +740,7 @@
 | TypeScript | 9 | ████▊ | 1.0k | #18 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 740 | #21 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | JavaScript | 4 | ██▏ | 370 | #26 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
-| C++ | 4 | ██▏ | 260 | #70 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
+| C++ | 4 | ██▏ | 262 | #68 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | Kotlin | 2 | █▏ | 952 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #39 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |

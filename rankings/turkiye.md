@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;687k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;687k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TR.json">JSON</a>
 
 </div>
 
@@ -620,29 +620,29 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/cyweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyweb/hammer"><b>cyweb/hammer</b></a><br><sub>Hammer DDos Script - Python 3</sub></td>
-<td align="right"><b>1,873</b></td>
-<td align="right">1,318</td>
+<td align="right"><b>1,871</b></td>
+<td align="right">1,317</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/revanced-builder"><b>reisxd/revanced-builder</b></a> <sub>archived</sub><br><sub>A NodeJS ReVanced builder</sub></td>
-<td align="right"><b>1,832</b></td>
-<td align="right">176</td>
+<td><img src="https://github.com/kutlugsahin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutlugsahin/vue-smooth-dnd"><b>kutlugsahin/vue-smooth-dnd</b></a><br><sub>Vue wrapper components for smooth-dnd</sub></td>
+<td align="right"><b>1,830</b></td>
+<td align="right">246</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/kutlugsahin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutlugsahin/vue-smooth-dnd"><b>kutlugsahin/vue-smooth-dnd</b></a><br><sub>Vue wrapper components for smooth-dnd</sub></td>
+<td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/revanced-builder"><b>reisxd/revanced-builder</b></a> <sub>archived</sub><br><sub>A NodeJS ReVanced builder</sub></td>
 <td align="right"><b>1,830</b></td>
-<td align="right">247</td>
+<td align="right">176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenBrew"><b>reisxd/TizenBrew</b></a><br><sub>A way to experience modded websites and you can install newer apps without fighting with Tizen Studio</sub></td>
-<td align="right"><b>1,810</b></td>
-<td align="right">128</td>
+<td align="right"><b>1,816</b></td>
+<td align="right">129</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -655,63 +655,63 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/sumerc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumerc/yappi"><b>sumerc/yappi</b></a><br><sub>Yet Another Python Profiler, but this time multithreading, asyncio and gevent aware.</sub></td>
-<td align="right"><b>1,732</b></td>
-<td align="right">84</td>
+<td align="right"><b>1,733</b></td>
+<td align="right">86</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/saadeghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saadeghi/theme-change"><b>saadeghi/theme-change</b></a><br><sub>Change CSS theme with toggle, buttons or select using CSS custom properties and localStorage</sub></td>
-<td align="right"><b>1,717</b></td>
+<td align="right"><b>1,718</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/kutlugsahin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kutlugsahin/react-smooth-dnd"><b>kutlugsahin/react-smooth-dnd</b></a><br><sub>react wrapper components for smooth-dnd</sub></td>
-<td align="right"><b>1,714</b></td>
+<td align="right"><b>1,715</b></td>
 <td align="right">144</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Cutta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cutta/GifView"><b>Cutta/GifView</b></a><br><sub>Library for playing gifs on Android</sub></td>
-<td align="right"><b>1,705</b></td>
+<td align="right"><b>1,706</b></td>
 <td align="right">305</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/Sucrose"><b>Taiizor/Sucrose</b></a><br><sub>Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.</sub></td>
-<td align="right"><b>1,679</b></td>
+<td align="right"><b>1,687</b></td>
 <td align="right">79</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/Xetera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xetera/ghost-cursor"><b>Xetera/ghost-cursor</b></a><br><sub>🖱️ Generate human-like mouse movements with puppeteer or on any 2D plane</sub></td>
-<td align="right"><b>1,651</b></td>
-<td align="right">174</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/flyngmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flyngmt/Nookery"><b>flyngmt/Nookery</b></a><br><sub>Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube</sub></td>
-<td align="right"><b>1,650</b></td>
+<td align="right"><b>1,655</b></td>
 <td align="right">158</td>
 <td>C</td>
 </tr>
 <tr>
+<td align="right">97</td>
+<td><img src="https://github.com/Xetera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xetera/ghost-cursor"><b>Xetera/ghost-cursor</b></a><br><sub>🖱️ Generate human-like mouse movements with puppeteer or on any 2D plane</sub></td>
+<td align="right"><b>1,653</b></td>
+<td align="right">174</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/ZFC-Digital.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZFC-Digital/puppeteer-real-browser"><b>ZFC-Digital/puppeteer-real-browser</b></a><br><sub>This package is designed to bypass puppeteer&#39;s bot-detecting captchas such as Cloudflare. It acts like a real browser a…</sub></td>
-<td align="right"><b>1,641</b></td>
-<td align="right">208</td>
+<td align="right"><b>1,642</b></td>
+<td align="right">207</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/mcptools"><b>f/mcptools</b></a><br><sub>A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP transport.</sub></td>
-<td align="right"><b>1,640</b></td>
+<td align="right"><b>1,641</b></td>
 <td align="right">136</td>
 <td>Go</td>
 </tr>

@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope</sub></td>
+<td align="right"><b>1,335</b></td>
+<td align="right">9,792</td>
+<td><sub>Castle Hill, Sydney</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/lmiller1990"><img src="https://avatars.githubusercontent.com/u/19196536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmiller1990"><b>Lachlan Miller</b></a><br><sub>&#64;lmiller1990</sub></td>
 <td align="right"><b>1,335</b></td>
 <td align="right">314</td>
 <td><sub>Brisbane, Australia</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/johndpope"><img src="https://avatars.githubusercontent.com/u/289994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johndpope"><b>John D. Pope</b></a><br><sub>&#64;johndpope</sub></td>
-<td align="right"><b>1,334</b></td>
-<td align="right">9,792</td>
-<td><sub>Castle Hill, Sydney</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

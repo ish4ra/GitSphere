@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;79k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;79k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
-<td align="right"><b>1,720</b></td>
+<td align="right"><b>1,721</b></td>
 <td align="right">346</td>
 <td>Shell</td>
 </tr>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/bonlime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bonlime/keras-deeplab-v3-plus"><b>bonlime/keras-deeplab-v3-plus</b></a><br><sub>Keras implementation of Deeplab v3+ with pretrained weights</sub></td>
 <td align="right"><b>1,375</b></td>
-<td align="right">417</td>
+<td align="right">416</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/python273.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python273/vk_api"><b>python273/vk&#95;api</b></a><br><sub>Модуль для создания скриптов для ВКонтакте &#124; vk.com API wrapper</sub></td>
-<td align="right"><b>1,370</b></td>
+<td align="right"><b>1,372</b></td>
 <td align="right">317</td>
 <td>Python</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 211 stars; 150 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 92 of 166 in round 2.
+- **Location discovery:** term 95 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

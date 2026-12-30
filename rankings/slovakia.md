@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/Learn-by-projects"><b>ckissi/Learn-by-projects</b></a><br><sub>Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more</sub></td>
-<td align="right"><b>1,670</b></td>
+<td align="right"><b>1,667</b></td>
 <td align="right">191</td>
 <td>—</td>
 </tr>
@@ -138,20 +138,20 @@
 <td align="right">17</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-File-Manager"><b>SimpleMobileTools/Simple-File-Manager</b></a><br><sub>Easy app for managing your files without ads, respecting your privacy &amp; security</sub></td>
 <td align="right"><b>1,584</b></td>
-<td align="right">387</td>
+<td align="right">386</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/acoustid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acoustid/chromaprint"><b>acoustid/chromaprint</b></a><br><sub>C library for generating audio fingerprints used by AcoustID</sub></td>
-<td align="right"><b>1,463</b></td>
-<td align="right">182</td>
+<td align="right"><b>1,466</b></td>
+<td align="right">183</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Music-Player"><b>SimpleMobileTools/Simple-Music-Player</b></a><br><sub>A clean music player with a customizable widget, stylish interface and no ads.</sub></td>
-<td align="right"><b>1,412</b></td>
+<td align="right"><b>1,411</b></td>
 <td align="right">424</td>
 <td>Kotlin</td>
 </tr>

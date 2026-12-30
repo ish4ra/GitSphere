@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/mohamed-aiman"><img src="https://avatars.githubusercontent.com/u/14019247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-aiman"><b>Mohamed Aiman</b></a><br><sub>&#64;mohamed-aiman</sub></td>
 <td align="right"><b>18</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rebane2001"><img src="https://avatars.githubusercontent.com/u/6316541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebane2001"><b>Lyra Rebane</b></a><br><sub>&#64;rebane2001</sub></td>
-<td align="right"><b>907</b></td>
+<td align="right"><b>908</b></td>
 <td align="right">82</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/azdanov"><img src="https://avatars.githubusercontent.com/u/6123841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azdanov"><b>Anton Ždanov</b></a><br><sub>&#64;azdanov</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">32</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,106 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,105 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

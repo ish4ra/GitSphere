@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/balazsbotond.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balazsbotond/urlcat"><b>balazsbotond/urlcat</b></a><br><sub>A URL builder library for JavaScript.</sub></td>
-<td align="right"><b>1,871</b></td>
+<td align="right"><b>1,872</b></td>
 <td align="right">61</td>
 <td>TypeScript</td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/akosbalasko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akosbalasko/yarle"><b>akosbalasko/yarle</b></a><br><sub>Yarle - The ultimate converter of Evernote notes to Markdown</sub></td>
-<td align="right"><b>1,817</b></td>
+<td align="right"><b>1,819</b></td>
 <td align="right">110</td>
 <td>TypeScript</td>
 </tr>
@@ -222,14 +222,14 @@
 <td align="right">29</td>
 <td><img src="https://github.com/gs00s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gs00s/awesome-vue-3"><b>gs00s/awesome-vue-3</b></a><br><sub>A curated list of awesome things related to Vue 3</sub></td>
 <td align="right"><b>1,643</b></td>
-<td align="right">199</td>
+<td align="right">200</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,631</b></td>
-<td align="right">231</td>
+<td align="right"><b>1,634</b></td>
+<td align="right">232</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/Gargaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gargaj/Bonzomatic"><b>Gargaj/Bonzomatic</b></a><br><sub>Live shader coding tool and Shader Showdown workhorse</sub></td>
-<td align="right"><b>1,515</b></td>
+<td align="right"><b>1,516</b></td>
 <td align="right">122</td>
 <td>C++</td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/Zhuinden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zhuinden/simple-stack"><b>Zhuinden/simple-stack</b></a><br><sub>&#91;ACTIVE&#93; Simple Stack, a backstack library / navigation framework for simpler navigation and state management (for frag…</sub></td>
-<td align="right"><b>1,373</b></td>
+<td align="right"><b>1,372</b></td>
 <td align="right">76</td>
 <td>Java</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 609 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

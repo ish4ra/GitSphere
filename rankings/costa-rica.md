@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Alpaca"><b>Jeffser/Alpaca</b></a><br><sub>🦙 Local and online AI hub</sub></td>
-<td align="right"><b>1,678</b></td>
+<td align="right"><b>1,680</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>

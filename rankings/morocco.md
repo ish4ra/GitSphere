@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/Fancybuttons"><b>medyo/Fancybuttons</b></a><br><sub>Icons, Borders, Radius ... for Android buttons</sub></td>
-<td align="right"><b>1,747</b></td>
-<td align="right">385</td>
+<td align="right"><b>1,748</b></td>
+<td align="right">386</td>
 <td>Java</td>
 </tr>
 <tr>

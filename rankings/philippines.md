@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,475</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,478</b></td>
+<td align="right">207</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/nextacular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextacular/nextacular"><b>nextacular/nextacular</b></a><br><sub>An open-source starter kit that will help you build full-stack multi-tenant SaaS platforms efficiently and help you foc…</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,400</b></td>
 <td align="right">243</td>
 <td>TypeScript</td>
 </tr>

@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,722</b></td>
+<td align="right"><b>1,721</b></td>
 <td align="right">35</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/linuxmobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxmobile/hyprland-dots"><b>linuxmobile/hyprland-dots</b></a> <sub>archived</sub><br><sub>A soft-spoken desktop environment. Harmonizing Hyprland’s logic with a gentle, minimalist aesthetic.</sub></td>
-<td align="right"><b>1,698</b></td>
+<td align="right"><b>1,697</b></td>
 <td align="right">86</td>
 <td>HTML</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,651</b></td>
+<td align="right"><b>1,652</b></td>
 <td align="right">497</td>
 <td>Python</td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Handlebars templates for the JVM</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">410</td>
+<td align="right">415</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/app-store-scraper"><b>facundoolano/app-store-scraper</b></a><br><sub>scrape data from the itunes app store</sub></td>
-<td align="right"><b>1,460</b></td>
-<td align="right">303</td>
+<td align="right"><b>1,463</b></td>
+<td align="right">305</td>
 <td>JavaScript</td>
 </tr>
 <tr>

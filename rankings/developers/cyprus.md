@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/ei-grad"><img src="https://avatars.githubusercontent.com/u/78607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ei-grad"><b>Andrew Grigorev</b></a><br><sub>&#64;ei-grad</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">271</td>
 <td><sub>Limassol, Cyprus</sub></td>
 </tr>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/Thunder-Blaze"><img src="https://avatars.githubusercontent.com/u/68265106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thunder-Blaze"><b>ThunderBlaze</b></a><br><sub>&#64;Thunder-Blaze</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">0</td>
+<td><sub>Terra</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/angavrilov"><img src="https://avatars.githubusercontent.com/u/42666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angavrilov"><b>Alexander Gavrilov</b></a><br><sub>&#64;angavrilov</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">56</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Kney-Delach"><img src="https://avatars.githubusercontent.com/u/36171247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kney-Delach"><b>Ori Lazar</b></a><br><sub>&#64;Kney-Delach</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">14</td>
 <td><sub>Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/Thunder-Blaze"><img src="https://avatars.githubusercontent.com/u/68265106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thunder-Blaze"><b>ThunderBlaze</b></a><br><sub>&#64;Thunder-Blaze</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">0</td>
-<td><sub>Terra</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,218 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,214 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 83 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -150,31 +150,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">14</td>
-<td><sub>Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/simonsan"><img src="https://avatars.githubusercontent.com/u/14062932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonsan"><b>simonsan</b></a><br><sub>&#64;simonsan</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">455</td>
 <td><sub>CUBE</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/omarjcm"><img src="https://avatars.githubusercontent.com/u/632376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarjcm"><b>Guillermo Pizarro</b></a><br><sub>&#64;omarjcm</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">68</td>
 <td><sub>Guayaquil, Ecuador</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/roberto-aq"><img src="https://avatars.githubusercontent.com/u/85282308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberto-aq"><b>Roberto Andrade Quijije</b></a><br><sub>&#64;roberto-aq</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">64</td>
 <td><sub>Portoviejo</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/yjot-dev"><img src="https://avatars.githubusercontent.com/u/65629345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yjot-dev"><b>YASSER ORTIZ T.</b></a><br><sub>&#64;yjot-dev</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">14</td>
+<td><sub>Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,387 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 27 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

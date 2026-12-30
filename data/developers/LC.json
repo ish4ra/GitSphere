@@ -5,7 +5,7 @@
 "country": {"code":"LC","name":"St. Lucia","slug":"st-lucia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":209,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":27,"terms":30,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":209,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":30,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE4MzE0MA==","login":"johnsBeharry","name":"Johns Beharry","url":"https://github.com/johnsBeharry","avatarUrl":"https://avatars.githubusercontent.com/u/183140?s=80&v=4","followers":140,"publicRepos":63,"location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjEwMzI0MTQ0","login":"UVLabs","name":"Uriahs Victor","url":"https://github.com/UVLabs","avatarUrl":"https://avatars.githubusercontent.com/u/10324144?s=80&v=4","followers":48,"publicRepos":82,"location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
@@ -217,8 +217,8 @@
   {"rank":208,"id":"U_kgDOEjpjKw","login":"winprofxd-maker","name":"Winprofx","url":"https://github.com/winprofxd-maker","avatarUrl":"https://avatars.githubusercontent.com/u/305816363?s=80&v=4","followers":0,"publicRepos":0,"location":"Castries, Saint Lucia","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-28"},
   {"rank":209,"id":"U_kgDOE_ef8Q","login":"zeonfxofficial","name":"Zeonfx","url":"https://github.com/zeonfxofficial","avatarUrl":"https://avatars.githubusercontent.com/u/334995441?s=80&v=4","followers":0,"publicRepos":0,"location":"Saint Lucia","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "77969c8b30c857e8",
-"updatedAt": "2026-12-30T01:25:46.879Z",
+"contentHash": "2da17ff7cce4a39c",
+"updatedAt": "2026-12-30T02:04:17.186Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-30T01:25:46.879Z"
+"generatedAt": "2026-12-30T02:04:17.186Z"
 }

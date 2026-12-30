@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;604k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Swift &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;604k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Swift &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NO.json">JSON</a>
 
 </div>
 
@@ -690,23 +690,23 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/jenslys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jenslys/opencode-gemini-auth"><b>jenslys/opencode-gemini-auth</b></a><br><sub>Gemini auth plugin for opencode</sub></td>
-<td align="right"><b>1,782</b></td>
+<td align="right"><b>1,783</b></td>
 <td align="right">116</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/magnars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magnars/dash.el"><b>magnars/dash.el</b></a><br><sub>A modern list library for Emacs</sub></td>
-<td align="right"><b>1,748</b></td>
-<td align="right">138</td>
-<td>Emacs Lisp</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/gnab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnab/rtl8812au"><b>gnab/rtl8812au</b></a><br><sub>Realtek 802.11n WLAN Adapter Linux driver</sub></td>
 <td align="right"><b>1,747</b></td>
 <td align="right">548</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/magnars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magnars/dash.el"><b>magnars/dash.el</b></a><br><sub>A modern list library for Emacs</sub></td>
+<td align="right"><b>1,747</b></td>
+<td align="right">137</td>
+<td>Emacs Lisp</td>
 </tr>
 <tr>
 <td align="right">99</td>

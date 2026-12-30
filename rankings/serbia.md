@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
-<td align="right"><b>1,781</b></td>
+<td align="right"><b>1,782</b></td>
 <td align="right">107</td>
 <td>Go</td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,765</b></td>
-<td align="right">147</td>
+<td align="right"><b>1,774</b></td>
+<td align="right">153</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vydd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vydd/sketch"><b>vydd/sketch</b></a><br><sub>A Common Lisp framework for the creation of electronic art, visual design, game prototyping, game making, computer grap…</sub></td>
-<td align="right"><b>1,507</b></td>
+<td align="right"><b>1,508</b></td>
 <td align="right">67</td>
 <td>Common Lisp</td>
 </tr>
@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,357</b></td>
-<td align="right">207</td>
+<td align="right"><b>1,365</b></td>
+<td align="right">213</td>
 <td>Python</td>
 </tr>
 <tr>

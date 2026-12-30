@@ -82,13 +82,13 @@
 <td align="right">9</td>
 <td><img src="https://github.com/Benexl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benexl/yt-x"><b>Benexl/yt-x</b></a> <sub>archived</sub><br><sub>Posix script to browse youtube plus other yt-dlp supported sites from your terminal (fzf) or app launcher (rofi) with o…</sub></td>
 <td align="right"><b>1,696</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ranjian0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranjian0/building_tools"><b>ranjian0/building&#95;tools</b></a><br><sub>Building generation addon for blender</sub></td>
-<td align="right"><b>1,570</b></td>
+<td align="right"><b>1,573</b></td>
 <td align="right">158</td>
 <td>Python</td>
 </tr>

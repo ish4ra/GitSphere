@@ -473,21 +473,21 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
-<td align="right"><b>1,859</b></td>
-<td align="right">82</td>
+<td align="right"><b>1,864</b></td>
+<td align="right">84</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/rampatra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rampatra/wedding-website"><b>rampatra/wedding-website</b></a><br><sub>Our Wedding Website 👫</sub></td>
-<td align="right"><b>1,857</b></td>
-<td align="right">1,090</td>
+<td align="right"><b>1,858</b></td>
+<td align="right">1,089</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/12Knocksinna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12Knocksinna/Office365itpros"><b>12Knocksinna/Office365itpros</b></a><br><sub>PowerShell examples for articles published on https://office365itpros.com and https://practical365.com. See https://o36…</sub></td>
-<td align="right"><b>1,818</b></td>
+<td align="right"><b>1,819</b></td>
 <td align="right">671</td>
 <td>PowerShell</td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/jaksi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaksi/sshesame"><b>jaksi/sshesame</b></a><br><sub>An easy to set up and use SSH honeypot, a fake SSH server that lets anyone in and logs their activity</sub></td>
-<td align="right"><b>1,785</b></td>
+<td align="right"><b>1,787</b></td>
 <td align="right">112</td>
 <td>Go</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/libxlsxwriter"><b>jmcnamara/libxlsxwriter</b></a><br><sub>A C library for creating Excel XLSX files.</sub></td>
-<td align="right"><b>1,770</b></td>
+<td align="right"><b>1,771</b></td>
 <td align="right">390</td>
 <td>C</td>
 </tr>
@@ -564,14 +564,14 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/finnvoor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finnvoor/yap"><b>finnvoor/yap</b></a><br><sub>🗣️ A CLI for on-device speech transcription using Speech.framework on macOS 26</sub></td>
-<td align="right"><b>1,646</b></td>
+<td align="right"><b>1,650</b></td>
 <td align="right">69</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/cliphist"><b>sentriz/cliphist</b></a><br><sub>Wayland clipboard manager with support for multimedia</sub></td>
-<td align="right"><b>1,594</b></td>
+<td align="right"><b>1,600</b></td>
 <td align="right">48</td>
 <td>Go</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/purcell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/purcell/exec-path-from-shell"><b>purcell/exec-path-from-shell</b></a><br><sub>Make Emacs use the $PATH set up by the user&#39;s shell</sub></td>
-<td align="right"><b>1,577</b></td>
+<td align="right"><b>1,578</b></td>
 <td align="right">85</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,503</b></td>
-<td align="right">115</td>
+<td align="right"><b>1,506</b></td>
+<td align="right">117</td>
 <td>C</td>
 </tr>
 <tr>
@@ -620,15 +620,15 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/0xnobody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xnobody/vmpdump"><b>0xnobody/vmpdump</b></a><br><sub>A dynamic VMP dumper and import fixer, powered by VTIL.</sub></td>
-<td align="right"><b>1,456</b></td>
-<td align="right">232</td>
+<td align="right"><b>1,457</b></td>
+<td align="right">234</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/fandreuz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fandreuz/TUI-ConsoleLauncher"><b>fandreuz/TUI-ConsoleLauncher</b></a><br><sub>Linux CLI Launcher for Android</sub></td>
-<td align="right"><b>1,452</b></td>
-<td align="right">336</td>
+<td align="right"><b>1,454</b></td>
+<td align="right">337</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/urschrei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urschrei/pyzotero"><b>urschrei/pyzotero</b></a><br><sub>Pyzotero: a Python client for the Zotero API</sub></td>
-<td align="right"><b>1,446</b></td>
+<td align="right"><b>1,448</b></td>
 <td align="right">133</td>
 <td>Python</td>
 </tr>
@@ -655,21 +655,21 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/cdpierse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdpierse/transformers-interpret"><b>cdpierse/transformers-interpret</b></a><br><sub>Model explainability that works seamlessly with 🤗 transformers. Explain your transformers model in just 2 lines of cod…</sub></td>
-<td align="right"><b>1,418</b></td>
+<td align="right"><b>1,417</b></td>
 <td align="right">98</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flask-video-streaming"><b>miguelgrinberg/flask-video-streaming</b></a><br><sub>Supporting code for my article on video streaming with Flask.</sub></td>
-<td align="right"><b>1,417</b></td>
+<td align="right"><b>1,416</b></td>
 <td align="right">512</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/kissui.scrollanim"><b>usablica/kissui.scrollanim</b></a><br><sub>CSS3 scroll animation library</sub></td>
-<td align="right"><b>1,401</b></td>
+<td align="right"><b>1,402</b></td>
 <td align="right">123</td>
 <td>CSS</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
-<td align="right"><b>1,379</b></td>
+<td align="right"><b>1,382</b></td>
 <td align="right">110</td>
 <td>Python</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Arnklit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnklit/Waterways"><b>Arnklit/Waterways</b></a><br><sub>A tool to generate river meshes with flow and foam maps based on bezier curves.</sub></td>
-<td align="right"><b>1,368</b></td>
+<td align="right"><b>1,369</b></td>
 <td align="right">97</td>
 <td>GDScript</td>
 </tr>

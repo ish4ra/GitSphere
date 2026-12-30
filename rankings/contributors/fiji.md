@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/kvtfala"><img src="https://avatars.githubusercontent.com/u/86390974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvtfala"><b>Desmond Bale</b></a><br><sub>&#64;kvtfala · 0 followers</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">74</td>
+<td align="right">44</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/phpoh"><img src="https://avatars.githubusercontent.com/u/64546661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpoh"><b>phpoh</b></a><br><sub>&#64;phpoh · 20 followers</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">70</td>
@@ -259,20 +268,11 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/alvinkumar18"><img src="https://avatars.githubusercontent.com/u/180596260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvinkumar18"><b>Alvin Kumar</b></a><br><sub>&#64;alvinkumar18 · 19 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">104</td>
 <td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/kvtfala"><img src="https://avatars.githubusercontent.com/u/86390974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kvtfala"><b>Desmond Bale</b></a><br><sub>&#64;kvtfala · 0 followers</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">71</td>
-<td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1249,7 +1249,7 @@
 | 🥉 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **82** | #17 |
 | 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #32 |
 | 5 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #5 |
-| 6 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **41** | #28 |
+| 6 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **44** | #26 |
 | 7 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #21 |
 | 8 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **33** | #3 |
 | 9 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **32** | #24 |

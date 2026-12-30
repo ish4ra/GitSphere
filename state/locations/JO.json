@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:03:11.695Z",
 "terms": {"count":106,"fingerprint":"106:719e0fc9"},
-"termIndex": 14,
+"termIndex": 15,
 "specIndex": 0,
-"active": {"term":"Amman","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T21:38:58Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:17:56.936Z","stats":{"splits":31,"leaves":31,"pages":149}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":481,"pages":413,"accounts":16655},
-"updatedAt": "2026-12-23T19:17:56.936Z"
+"stats": {"requests":487,"pages":419,"accounts":16874},
+"updatedAt": "2026-12-30T01:46:31.640Z"
 }

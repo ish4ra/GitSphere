@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/CyberShadow"><img src="https://avatars.githubusercontent.com/u/160894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyberShadow"><b>Vladimir Panteleev</b></a><br><sub>&#64;CyberShadow</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">440</td>
 <td><sub>Moldova, Eastern Europe</sub></td>
 </tr>
@@ -1044,7 +1044,7 @@
 | 402 | [Marius Trelea](https://github.com/trelea) <sub>&#64;trelea</sub> | **8** | 58 | <sub>Chisinau, Moldova</sub> |
 | 403 | [Alex Gigorenco](https://github.com/AlexGrigorenco) <sub>&#64;AlexGrigorenco</sub> | **8** | 49 | <sub>Moldova</sub> |
 | 404 | [Maxim Ciornii](https://github.com/maximblack) <sub>&#64;maximblack</sub> | **8** | 48 | <sub>Moldova, Chisinau</sub> |
-| 405 | [V. N.](https://github.com/interlab) <sub>&#64;interlab</sub> | **8** | 31 | <sub>Tiraspol</sub> |
+| 405 | [V. N.](https://github.com/interlab) <sub>&#64;interlab</sub> | **8** | 32 | <sub>Tiraspol</sub> |
 | 406 | [Serghei Grosul](https://github.com/grosserg) <sub>&#64;grosserg</sub> | **8** | 29 | <sub>Tiraspol</sub> |
 | 407 | [Natalja Issar](https://github.com/sgu6ena) <sub>&#64;sgu6ena</sub> | **8** | 28 | <sub>Tiraspol</sub> |
 | 408 | [Cozlov Alexei](https://github.com/vepuna) <sub>&#64;vepuna</sub> | **8** | 27 | <sub>Moldova</sub> |

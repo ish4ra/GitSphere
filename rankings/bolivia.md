@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/mariocesar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariocesar/sorl-thumbnail"><b>mariocesar/sorl-thumbnail</b></a><br><sub>Thumbnails for Django: resize, crop and convert images in templates with Pillow, libvips or ImageMagick, on any storage…</sub></td>
 <td align="right"><b>1,797</b></td>
-<td align="right">501</td>
+<td align="right">502</td>
 <td>Python</td>
 </tr>
 <tr>

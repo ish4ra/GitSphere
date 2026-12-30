@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/keepassium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keepassium/KeePassium"><b>keepassium/KeePassium</b></a><br><sub>KeePass-compatible password manager for iOS and macOS</sub></td>
-<td align="right"><b>1,801</b></td>
-<td align="right">154</td>
+<td align="right"><b>1,804</b></td>
+<td align="right">155</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/mlops-python-package"><b>fmind/mlops-python-package</b></a><br><sub>Production-shaped MLOps Python package and reference implementation of the MLOps Coding Course: MLflow, scikit-learn, P…</sub></td>
-<td align="right"><b>1,422</b></td>
+<td align="right"><b>1,423</b></td>
 <td align="right">199</td>
 <td>Python</td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/CIRCL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CIRCL/AIL-framework"><b>CIRCL/AIL-framework</b></a><br><sub>AIL framework - Analysis Information Leak framework. Project moved to https://github.com/ail-project</sub></td>
 <td align="right"><b>1,390</b></td>
-<td align="right">285</td>
+<td align="right">286</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 173 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 138 of 144 in round 1.
+- **Location discovery:** term 141 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

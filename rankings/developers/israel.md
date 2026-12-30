@@ -831,18 +831,18 @@
 | 197 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **125** | 46 | <sub>Israel</sub> |
 | 198 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **125** | 25 | <sub>Israel</sub> |
 | 199 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **124** | 66 | <sub>Israel</sub> |
-| 200 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 35 | <sub>Israel</sub> |
+| 200 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 36 | <sub>Israel</sub> |
 | 201 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **124** | 12 | <sub>israel</sub> |
 | 202 | [Udi Oron](https://github.com/nonZero) <sub>&#64;nonZero</sub> | **123** | 285 | <sub>Israel</sub> |
-| 203 | [Gilad Peleg](https://github.com/pgilad) <sub>&#64;pgilad</sub> | **123** | 106 | <sub>Tel Aviv, Israel</sub> |
+| 203 | [Gilad Peleg](https://github.com/pgilad) <sub>&#64;pgilad</sub> | **123** | 107 | <sub>Tel Aviv, Israel</sub> |
 | 204 | [Dan Ofer](https://github.com/ddofer) <sub>&#64;ddofer</sub> | **123** | 79 | <sub>Israel</sub> |
 | 205 | [Elad Kalif](https://github.com/eladkal) <sub>&#64;eladkal</sub> | **123** | 8 | <sub>Tel Aviv, Israel</sub> |
-| 206 | [Shalev Arazi](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **122** | 128 | <sub>Israel</sub> |
-| 207 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
-| 208 | [Shahar Kazaz](https://github.com/shaharkazaz) <sub>&#64;shaharkazaz</sub> | **122** | 31 | <sub>Tel Aviv, Israel</sub> |
-| 209 | [Linoy Tsaban](https://github.com/linoytsaban) <sub>&#64;linoytsaban</sub> | **122** | 25 | <sub>Tel Aviv</sub> |
-| 210 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
-| 211 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **121** | 266 | <sub>Ariel, Israel</sub> |
+| 206 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **122** | 266 | <sub>Ariel, Israel</sub> |
+| 207 | [Shalev Arazi](https://github.com/FlafyDev) <sub>&#64;FlafyDev</sub> | **122** | 128 | <sub>Israel</sub> |
+| 208 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
+| 209 | [Shahar Kazaz](https://github.com/shaharkazaz) <sub>&#64;shaharkazaz</sub> | **122** | 31 | <sub>Tel Aviv, Israel</sub> |
+| 210 | [Linoy Tsaban](https://github.com/linoytsaban) <sub>&#64;linoytsaban</sub> | **122** | 25 | <sub>Tel Aviv</sub> |
+| 211 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
 | 212 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **121** | 164 | <sub>Tel-Aviv</sub> |
 | 213 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 20 | <sub>Israel</sub> |
 | 214 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **120** | 99 | <sub>Israel</sub> |
@@ -1576,7 +1576,7 @@
 | 918 | [Nadav Wiener](https://github.com/nadavwr) <sub>&#64;nadavwr</sub> | **30** | 61 | <sub>Tel Aviv, Israel</sub> |
 | 919 | [Lev Aronsky](https://github.com/aronsky) <sub>&#64;aronsky</sub> | **30** | 58 | <sub>Tel Aviv, Israel</sub> |
 | 920 | [barak igal](https://github.com/barak007) <sub>&#64;barak007</sub> | **30** | 53 | <sub>Israel</sub> |
-| 921 | [Diego Iastrubni](https://github.com/diegoiast) <sub>&#64;diegoiast</sub> | **30** | 49 | <sub>Israel</sub> |
+| 921 | [Diego Iastrubni](https://github.com/diegoiast) <sub>&#64;diegoiast</sub> | **30** | 51 | <sub>Israel</sub> |
 | 922 | [Idan Maman](https://github.com/idanmaman2) <sub>&#64;idanmaman2</sub> | **30** | 48 | <sub>Jerusalem, Israel</sub> |
 | 923 | [Amit Yahav](https://github.com/amityahav) <sub>&#64;amityahav</sub> | **30** | 42 | <sub>Tel Aviv, Israel</sub> |
 | 924 | [Creotip](https://github.com/creotip) <sub>&#64;creotip</sub> | **30** | 39 | <sub>Hadera, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ghost"><b>ai-forever/ghost</b></a><br><sub>A new one shot face swap approach for image and video domains</sub></td>
-<td align="right"><b>1,608</b></td>
+<td align="right"><b>1,609</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Vagr9K.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vagr9K/gatsby-advanced-starter"><b>Vagr9K/gatsby-advanced-starter</b></a><br><sub>A high performance skeleton starter for GatsbyJS with an advanced feature set.</sub></td>
 <td align="right"><b>1,554</b></td>
-<td align="right">384</td>
+<td align="right">383</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/m0n0x41d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m0n0x41d/haft"><b>m0n0x41d/haft</b></a><br><sub>Engineering decisions engine that know when they&#39;re stale. Frame, compare, decide — with evidence decay and parity enfo…</sub></td>
-<td align="right"><b>1,410</b></td>
+<td align="right"><b>1,409</b></td>
 <td align="right">104</td>
 <td>Go</td>
 </tr>

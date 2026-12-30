@@ -39,15 +39,15 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/DDos-Attack"><b>Ha3MrX/DDos-Attack</b></a><br><sub>DDos-Attack Is A Python script online Attack</sub></td>
-<td align="right"><b>1,844</b></td>
-<td align="right">919</td>
+<td align="right"><b>1,843</b></td>
+<td align="right">918</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/InstaBrute"><b>Ha3MrX/InstaBrute</b></a><br><sub>InstaBrute Two Ways to Brute-force Instagram Account Hacking</sub></td>
 <td align="right"><b>1,631</b></td>
-<td align="right">295</td>
+<td align="right">294</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 35 of 149 in round 2.
+- **Location discovery:** term 37 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

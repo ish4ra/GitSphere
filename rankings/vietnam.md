@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/tungbq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tungbq/devops-basics"><b>tungbq/devops-basics</b></a><br><sub>🚀 Practical and document place for DevOps toolchain</sub></td>
-<td align="right"><b>1,879</b></td>
-<td align="right">216</td>
+<td align="right"><b>1,878</b></td>
+<td align="right">215</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_shimmer"><b>hnvn/flutter&#95;shimmer</b></a><br><sub>A package provides an easy way to add shimmer effect in Flutter project</sub></td>
-<td align="right"><b>1,862</b></td>
+<td align="right"><b>1,863</b></td>
 <td align="right">204</td>
 <td>Dart</td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/kombai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kombai/freewall"><b>kombai/freewall</b></a><br><sub>Freewall is a cross-browser and responsive jQuery plugin to help you create grid, image and masonry layouts for desktop…</sub></td>
 <td align="right"><b>1,837</b></td>
-<td align="right">363</td>
+<td align="right">364</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -404,28 +404,28 @@
 <td align="right">55</td>
 <td><img src="https://github.com/duytq94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duytq94/flutter-chat-demo"><b>duytq94/flutter-chat-demo</b></a><br><sub>The chat app made by Flutter and Firebase</sub></td>
 <td align="right"><b>1,825</b></td>
-<td align="right">679</td>
+<td align="right">678</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kirevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirevdokimov/Unity-UI-Rounded-Corners"><b>kirevdokimov/Unity-UI-Rounded-Corners</b></a><br><sub>These components and shaders allow you to add rounded corners to UI elements!</sub></td>
-<td align="right"><b>1,764</b></td>
+<td align="right"><b>1,763</b></td>
 <td align="right">148</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
-<td align="right"><b>1,735</b></td>
+<td align="right"><b>1,736</b></td>
 <td align="right">237</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
-<td align="right"><b>1,670</b></td>
-<td align="right">267</td>
+<td align="right"><b>1,672</b></td>
+<td align="right">273</td>
 <td>—</td>
 </tr>
 <tr>
@@ -438,15 +438,15 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/NearHuscarl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NearHuscarl/flutter_login"><b>NearHuscarl/flutter&#95;login</b></a><br><sub>Provides login screen with login/signup functionalities to help speed up development</sub></td>
-<td align="right"><b>1,587</b></td>
-<td align="right">802</td>
+<td align="right"><b>1,586</b></td>
+<td align="right">803</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/lelinhtinh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lelinhtinh/de4js"><b>lelinhtinh/de4js</b></a> <sub>archived</sub><br><sub>JavaScript Deobfuscator and Unpacker</sub></td>
-<td align="right"><b>1,578</b></td>
-<td align="right">362</td>
+<td align="right"><b>1,577</b></td>
+<td align="right">361</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -459,21 +459,21 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/nduckmink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nduckmink/arkon"><b>nduckmink/arkon</b></a><br><sub>Arkon: Enterprise AI Knowledge Hub &amp; MCP Server. Self-hosted knowledge base for teams to manage RAG contexts, access po…</sub></td>
-<td align="right"><b>1,546</b></td>
+<td align="right"><b>1,545</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/aiko-chan-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aiko-chan-ai/DiscordBotClient"><b>aiko-chan-ai/DiscordBotClient</b></a><br><sub>A patched version of Discord, with bot login &amp; Vencord support</sub></td>
-<td align="right"><b>1,519</b></td>
+<td align="right"><b>1,520</b></td>
 <td align="right">117</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/serwist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serwist/serwist"><b>serwist/serwist</b></a><br><sub>A Swiss Army knife for service workers.</sub></td>
-<td align="right"><b>1,515</b></td>
+<td align="right"><b>1,517</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
@@ -487,37 +487,37 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
-<td align="right"><b>1,459</b></td>
-<td align="right">464</td>
+<td align="right"><b>1,473</b></td>
+<td align="right">469</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/thinh-vu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thinh-vu/vnstock"><b>thinh-vu/vnstock</b></a><br><sub>A beginner-friendly yet powerful Python toolkit for financial analysis and automation — built to make modern investing…</sub></td>
-<td align="right"><b>1,428</b></td>
+<td align="right"><b>1,429</b></td>
 <td align="right">294</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/hoang8f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoang8f/android-flat-button"><b>hoang8f/android-flat-button</b></a><br><sub>FButton - a flat button library for Android</sub></td>
-<td align="right"><b>1,388</b></td>
-<td align="right">314</td>
+<td align="right"><b>1,389</b></td>
+<td align="right">315</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/chnirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chnirt/nestjs-graphql-best-practice"><b>chnirt/nestjs-graphql-best-practice</b></a> <sub>archived</sub><br><sub>NestJS (Express + TypeORM + GraphQL + MongoDB) codebase containing real world examples (CRUD, auth, advanced patterns,…</sub></td>
-<td align="right"><b>1,368</b></td>
-<td align="right">238</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
+<td align="right"><b>1,369</b></td>
+<td align="right">299</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
-<td align="right"><b>1,362</b></td>
-<td align="right">302</td>
-<td>Python</td>
+<td><img src="https://github.com/chnirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chnirt/nestjs-graphql-best-practice"><b>chnirt/nestjs-graphql-best-practice</b></a> <sub>archived</sub><br><sub>NestJS (Express + TypeORM + GraphQL + MongoDB) codebase containing real world examples (CRUD, auth, advanced patterns,…</sub></td>
+<td align="right"><b>1,369</b></td>
+<td align="right">237</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>

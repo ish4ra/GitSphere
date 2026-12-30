@@ -746,7 +746,7 @@
 | 112 | [Nader Abdellaoui](https://github.com/Naderab) <sub>&#64;Naderab</sub> | **128** | 94 | <sub>Tunis</sub> |
 | 113 | [thevpc](https://github.com/thevpc) <sub>&#64;thevpc</sub> | **127** | 72 | <sub>Tunisia</sub> |
 | 114 | [Fouzai Mohamed Amine](https://github.com/AmineFouzai) <sub>&#64;AmineFouzai</sub> | **125** | 86 | <sub>Tunisia</sub> |
-| 115 | [Aymen Hmani](https://github.com/TheLime1) <sub>&#64;TheLime1</sub> | **125** | 74 | <sub>Tunisia</sub> |
+| 115 | [Aymen Hmani](https://github.com/TheLime1) <sub>&#64;TheLime1</sub> | **125** | 75 | <sub>Tunisia</sub> |
 | 116 | [Iheb Elhabib](https://github.com/iheblhbib) <sub>&#64;iheblhbib</sub> | **125** | 66 | <sub>Le Bardo, Tunis, Tunisie</sub> |
 | 117 | [mohamed hassan kadri](https://github.com/mohamedHassanKa) <sub>&#64;mohamedHassanKa</sub> | **124** | 41 | <sub>tunisia</sub> |
 | 118 | [oyyo](https://github.com/theoyyo) <sub>&#64;theoyyo</sub> | **124** | 1 | <sub>Tataouine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

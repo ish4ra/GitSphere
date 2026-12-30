@@ -5,7 +5,7 @@
 "country": {"code":"YE","name":"Yemen","slug":"yemen"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":2,"candidates":1702,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":131,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":2,"candidates":1698,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":131,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCqd51g","login":"mbahomaid","name":"Mustafa Bahomaid","url":"https://github.com/mbahomaid","avatarUrl":"https://avatars.githubusercontent.com/u/178747862?s=80&v=4","followers":7486,"publicRepos":75,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDQ6VXNlcjQzNTI2NjI4","login":"OsamaAlmamri","name":"Osama Al-mamari","url":"https://github.com/OsamaAlmamri","avatarUrl":"https://avatars.githubusercontent.com/u/43526628?s=80&v=4","followers":922,"publicRepos":129,"location":"Sana'a ,Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -32,7 +32,7 @@
   {"rank":23,"id":"MDQ6VXNlcjc3MTg4Mjc5","login":"its4nas","name":"Anas Al-Dharei","url":"https://github.com/its4nas","avatarUrl":"https://avatars.githubusercontent.com/u/77188279?s=80&v=4","followers":144,"publicRepos":76,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":24,"id":"MDQ6VXNlcjM0MzE1Nzc4","login":"aymanalhattami","name":"Ayman Alhattami","url":"https://github.com/aymanalhattami","avatarUrl":"https://avatars.githubusercontent.com/u/34315778?s=80&v=4","followers":132,"publicRepos":134,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":25,"id":"MDQ6VXNlcjQwNDY1NzI3","login":"MuhannedNoman","name":"Muhanned Noman","url":"https://github.com/MuhannedNoman","avatarUrl":"https://avatars.githubusercontent.com/u/40465727?s=80&v=4","followers":130,"publicRepos":245,"location":"Sana'a, Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":26,"id":"U_kgDOC5XE6A","login":"Hassanein2030","name":"Mohamed Hassanein","url":"https://github.com/Hassanein2030","avatarUrl":"https://avatars.githubusercontent.com/u/194364648?s=80&v=4","followers":122,"publicRepos":1,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
+  {"rank":26,"id":"U_kgDOC5XE6A","login":"Hassanein2030","name":"Mohamed Hassanein","url":"https://github.com/Hassanein2030","avatarUrl":"https://avatars.githubusercontent.com/u/194364648?s=80&v=4","followers":122,"publicRepos":1,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":27,"id":"U_kgDOCxAG3A","login":"MXD-K1","name":"Mohammed Al-Shugaa","url":"https://github.com/MXD-K1","avatarUrl":"https://avatars.githubusercontent.com/u/185599708?s=80&v=4","followers":121,"publicRepos":11,"location":"Yemen, Sana'a","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":28,"id":"MDQ6VXNlcjUzNTU4NzE2","login":"AladdinAlhazmi","name":"Aladdin Alhazmi","url":"https://github.com/AladdinAlhazmi","avatarUrl":"https://avatars.githubusercontent.com/u/53558716?s=80&v=4","followers":111,"publicRepos":20,"location":"Yemen","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":29,"id":"MDQ6VXNlcjQ4Mjg2Mjg4","login":"halqupati","name":"Hussien_Alqupati","url":"https://github.com/halqupati","avatarUrl":"https://avatars.githubusercontent.com/u/48286288?s=80&v=4","followers":110,"publicRepos":44,"location":"Sana'a-Yemen","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODJXY5Q","login":"Eng-Hani-Alhussame","name":"Hani Ahmed Abdullah Muhammad","url":"https://github.com/Eng-Hani-Alhussame","avatarUrl":"https://avatars.githubusercontent.com/u/211146981?s=80&v=4","followers":2,"publicRepos":10,"location":"Yemen - Dhamar - Al-Manzel Street","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"U_kgDOC-LGBw","login":"Lionalashwel","name":"Ali Ahmed Al Ashwel","url":"https://github.com/Lionalashwel","avatarUrl":"https://avatars.githubusercontent.com/u/199411207?s=80&v=4","followers":2,"publicRepos":10,"location":"Yemen / sana'a","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "26ab0f18edd6b635",
-"updatedAt": "2026-12-30T01:25:46.879Z",
+"contentHash": "74a119ed20adc4c0",
+"updatedAt": "2026-12-30T02:04:17.186Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-30T01:25:46.879Z"
+"generatedAt": "2026-12-30T02:04:17.186Z"
 }

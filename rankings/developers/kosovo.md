@@ -852,7 +852,7 @@
 | 218 | [Vesa Zhitia](https://github.com/vesax) <sub>&#64;vesax</sub> | **10** | 4 | <sub>Kosova</sub> |
 | 219 | [Besart Berisha](https://github.com/besartberisha) <sub>&#64;besartberisha</sub> | **10** | 3 | <sub>Prishtina, Kosovo</sub> |
 | 220 | [Arbon Derguti](https://github.com/ADerguti) <sub>&#64;ADerguti</sub> | **10** | 2 | <sub>Kosovo</sub> |
-| 221 | [LeonFazliu](https://github.com/LeonFazliu) <sub>&#64;LeonFazliu</sub> | **10** | 2 | <sub>Kosovo</sub> |
+| 221 | [slenderman](https://github.com/LeonFazliu) <sub>&#64;LeonFazliu</sub> | **10** | 2 | <sub>Kosovo</sub> |
 | 222 | [Vullkan](https://github.com/Vullkan92) <sub>&#64;Vullkan92</sub> | **10** | 0 | <sub>Kosovo</sub> |
 | 223 | [L3on06](https://github.com/L3on06) <sub>&#64;L3on06</sub> | **9** | 39 | <sub>Kosovo, Gjilan</sub> |
 | 224 | [Egzon Krasniqi](https://github.com/egzonkrs) <sub>&#64;egzonkrs</sub> | **9** | 34 | <sub>Prishtina, Kosovo</sub> |

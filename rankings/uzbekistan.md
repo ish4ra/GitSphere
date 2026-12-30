@@ -32,35 +32,35 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AHEKOT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHEKOT/ComfyUI_VNCCS"><b>AHEKOT/ComfyUI&#95;VNCCS</b></a><br><sub>Visual Novel Character Creation Suite is a comprehensive tool for creating character sprites for visual novels. It allo…</sub></td>
-<td align="right"><b>1,860</b></td>
-<td align="right">124</td>
+<td align="right"><b>1,863</b></td>
+<td align="right">125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/xlsx2csv"><b>dilshod/xlsx2csv</b></a><br><sub>Convert xslx to csv, it is fast, and works for huge xlsx files</sub></td>
 <td align="right"><b>1,782</b></td>
-<td align="right">324</td>
+<td align="right">335</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/abdiraimov-otabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill"><b>abdiraimov-otabek/dashboard-design-skill</b></a><br><sub>A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and…</sub></td>
-<td align="right"><b>1,704</b></td>
-<td align="right">137</td>
+<td align="right"><b>1,738</b></td>
+<td align="right">142</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/arsLan4k1390.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsLan4k1390/Cherrygram"><b>arsLan4k1390/Cherrygram</b></a></td>
-<td align="right"><b>1,552</b></td>
-<td align="right">123</td>
+<td align="right"><b>1,557</b></td>
+<td align="right">124</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/pohuy"><b>smixs/pohuy</b></a><br><sub>Режим идиоматического русского мата для AI-агентов. Короче, душевнее, эффективнее. 18+</sub></td>
-<td align="right"><b>1,525</b></td>
+<td align="right"><b>1,526</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>

@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:d539c29e"},
 "termIndex": 15,
 "specIndex": 0,
-"active": {"term":"Addis Ababa","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T19:58:12.754Z","stats":{"splits":24,"leaves":23,"pages":49}},
+"active": {"term":"Addis Ababa","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T19:58:12.754Z","stats":{"splits":24,"leaves":23,"pages":55}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":486,"pages":397,"accounts":15092},
+"stats": {"requests":492,"pages":403,"accounts":15392},
 "updatedAt": "2026-12-27T19:58:12.754Z"
 }

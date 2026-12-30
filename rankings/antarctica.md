@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Amog-OS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Amog-OS/AmogOS"><b>Amog-OS/AmogOS</b></a><br><sub>ඞ Among-us themed OS.</sub></td>
-<td align="right"><b>1,830</b></td>
+<td align="right"><b>1,831</b></td>
 <td align="right">78</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/nvk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nvk/llm-wiki"><b>nvk/llm-wiki</b></a><br><sub>LLM-compiled knowledge bases for any AI agent. Parallel multi-agent research, thesis-driven investigation, source inges…</sub></td>
-<td align="right"><b>1,651</b></td>
+<td align="right"><b>1,663</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>

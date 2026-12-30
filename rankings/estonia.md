@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/toggl-open-source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl-open-source/toggldesktop"><b>toggl-open-source/toggldesktop</b></a> <sub>archived</sub><br><sub>Toggl Desktop app for Windows, Mac and Linux</sub></td>
-<td align="right"><b>1,867</b></td>
-<td align="right">284</td>
+<td align="right"><b>1,866</b></td>
+<td align="right">283</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/mailparser"><b>nodemailer/mailparser</b></a><br><sub>Decode mime formatted e-mails</sub></td>
 <td align="right"><b>1,678</b></td>
-<td align="right">289</td>
+<td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -228,29 +228,29 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
-<td align="right"><b>1,501</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,502</b></td>
+<td align="right">211</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/dockovpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockovpn/dockovpn"><b>dockovpn/dockovpn</b></a><br><sub>🔐 Out of the box stateless openvpn-server docker image which starts in less than 2 seconds</sub></td>
-<td align="right"><b>1,429</b></td>
+<td align="right"><b>1,430</b></td>
 <td align="right">283</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,419</b></td>
-<td align="right">115</td>
+<td align="right"><b>1,427</b></td>
+<td align="right">117</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/vvscode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vvscode/js--interview-questions"><b>vvscode/js--interview-questions</b></a><br><sub>:grey&#95;question::question::grey&#95;question: Notes from technical (javascript) interviews. Tasks and quiz for different top…</sub></td>
-<td align="right"><b>1,415</b></td>
-<td align="right">269</td>
+<td align="right"><b>1,414</b></td>
+<td align="right">268</td>
 <td>—</td>
 </tr>
 <tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-zip"><b>zeroturnaround/zt-zip</b></a><br><sub>ZeroTurnaround ZIP Library</sub></td>
 <td align="right"><b>1,384</b></td>
-<td align="right">254</td>
+<td align="right">253</td>
 <td>Java</td>
 </tr>
 <tr>

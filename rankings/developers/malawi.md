@@ -808,10 +808,10 @@
 | 174 | [Robert Maneno](https://github.com/robertjmaneno) <sub>&#64;robertjmaneno</sub> | **20** | 18 | <sub>Blantyre, Malawi</sub> |
 | 175 | [Mackay Chirwa](https://github.com/mackaychirwa) <sub>&#64;mackaychirwa</sub> | **20** | 16 | <sub>Malawi</sub> |
 | 176 | [Christopher Kamowatimwa](https://github.com/Christopher0985) <sub>&#64;Christopher0985</sub> | **20** | 11 | <sub>Blantyre, Malawi</sub> |
-| 177 | [Misheck Champopa](https://github.com/M8Sh3ck01) <sub>&#64;M8Sh3ck01</sub> | **20** | 9 | <sub>Malawi, Mzuzu</sub> |
-| 178 | [Mervin Chimwaza](https://github.com/Mervin-31) <sub>&#64;Mervin-31</sub> | **20** | 9 | <sub>Lilongwe</sub> |
-| 179 | [Noel Phiri](https://github.com/Metro13) <sub>&#64;Metro13</sub> | **19** | 58 | <sub>Malawi</sub> |
-| 180 | [Code0498](https://github.com/0498drew) <sub>&#64;0498drew</sub> | **19** | 31 | <sub>MALAWI</sub> |
+| 177 | [Mervin Chimwaza](https://github.com/Mervin-31) <sub>&#64;Mervin-31</sub> | **20** | 9 | <sub>Lilongwe</sub> |
+| 178 | [Noel Phiri](https://github.com/Metro13) <sub>&#64;Metro13</sub> | **19** | 58 | <sub>Malawi</sub> |
+| 179 | [Code0498](https://github.com/0498drew) <sub>&#64;0498drew</sub> | **19** | 31 | <sub>MALAWI</sub> |
+| 180 | [Misheck Champopa](https://github.com/M8Sh3ck01) <sub>&#64;M8Sh3ck01</sub> | **19** | 9 | <sub>Malawi, Mzuzu</sub> |
 | 181 | [Kondwani Hara](https://github.com/kondwa) <sub>&#64;kondwa</sub> | **18** | 61 | <sub>Blantyre, Malawi</sub> |
 | 182 | [Patrick Ken Kalonde](https://github.com/Kalondepatrick) <sub>&#64;Kalondepatrick</sub> | **18** | 38 | <sub>Blantyre, Malawi</sub> |
 | 183 | [Mike Andrew Msaka](https://github.com/Omikhe) <sub>&#64;Omikhe</sub> | **18** | 36 | <sub>Malawi</sub> |

@@ -674,21 +674,21 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/kumail-alajmi88"><img src="https://avatars.githubusercontent.com/u/216834616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kumail-alajmi88"><b>Kumail ALAjmi</b></a><br><sub>&#64;kumail-alajmi88 · 2 followers</sub></td>
+<td align="right"><b>488</b></td>
+<td align="right">75</td>
+<td align="right">54</td>
+<td align="right">357</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 132 followers</sub></td>
 <td align="right"><b>481</b></td>
 <td align="right">328</td>
 <td align="right">83</td>
 <td align="right">14</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/kumail-alajmi88"><img src="https://avatars.githubusercontent.com/u/216834616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kumail-alajmi88"><b>Kumail ALAjmi</b></a><br><sub>&#64;kumail-alajmi88 · 2 followers</sub></td>
-<td align="right"><b>481</b></td>
-<td align="right">68</td>
-<td align="right">54</td>
-<td align="right">357</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -917,11 +917,11 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/AhedALbarhi"><img src="https://avatars.githubusercontent.com/u/260832512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhedALbarhi"><b>Ahed Albarhi</b></a><br><sub>&#64;AhedALbarhi · 0 followers</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">174</td>
-<td align="right">47</td>
-<td align="right">97</td>
+<td><a href="https://github.com/irfandossani2025"><img src="https://avatars.githubusercontent.com/u/201975270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irfandossani2025"><b>Irfan Shiraj Dossani</b></a><br><sub>&#64;irfandossani2025 · 0 followers</sub></td>
+<td align="right"><b>344</b></td>
+<td align="right">309</td>
+<td align="right">9</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 </tbody>
@@ -934,15 +934,15 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Faisal Al Anqoudi](https://github.com/alanqoudif) <sub>&#64;alanqoudif</sub> | **338** | 310 | 10 | 0 | 0 |
+| 101 | [Ahed Albarhi](https://github.com/AhedALbarhi) <sub>&#64;AhedALbarhi</sub> | **340** | 174 | 47 | 97 | 0 |
 | 102 | [Abdullah Basir](https://github.com/AbdullahBasir) <sub>&#64;AbdullahBasir</sub> | **328** | 309 | 6 | 0 | 0 |
 | 103 | [Ahmed Alsir](https://github.com/AhmedAlsirMubarak) <sub>&#64;AhmedAlsirMubarak</sub> | **325** | 313 | 0 | 0 | 0 |
 | 104 | [Mowadah Al Waili](https://github.com/MWD842) <sub>&#64;MWD842</sub> | **324** | 279 | 18 | 0 | 12 |
-| 105 | [Omar al Risi](https://github.com/Omar-Risi) <sub>&#64;Omar-Risi</sub> | **320** | 261 | 13 | 0 | 31 |
-| 106 | [Irfan Shiraj Dossani](https://github.com/irfandossani2025) <sub>&#64;irfandossani2025</sub> | **312** | 277 | 9 | 0 | 0 |
+| 105 | [Omar al Risi](https://github.com/Omar-Risi) <sub>&#64;Omar-Risi</sub> | **321** | 262 | 13 | 0 | 31 |
+| 106 | [Faisal Al Anqoudi](https://github.com/alanqoudif) <sub>&#64;alanqoudif</sub> | **320** | 292 | 10 | 0 | 0 |
 | 107 | [Hamza Al-Bulushi](https://github.com/ham7a311) <sub>&#64;ham7a311</sub> | **311** | 281 | 16 | 0 | 5 |
-| 108 | [Ahmed AlSalman](https://github.com/anamendocoder) <sub>&#64;anamendocoder</sub> | **305** | 244 | 30 | 0 | 0 |
-| 109 | [Khaild alhadi](https://github.com/khaildalhadil) <sub>&#64;khaildalhadil</sub> | **305** | 220 | 4 | 0 | 2 |
+| 108 | [Khaild alhadi](https://github.com/khaildalhadil) <sub>&#64;khaildalhadil</sub> | **310** | 224 | 4 | 0 | 2 |
+| 109 | [Ahmed AlSalman](https://github.com/anamendocoder) <sub>&#64;anamendocoder</sub> | **305** | 244 | 30 | 0 | 0 |
 | 110 | [Masoud Shafiezadeh Neyestanak](https://github.com/masoud-shafiezadeh-neyestanak) <sub>&#64;masoud-shafiezadeh-neyestanak</sub> | **301** | 296 | 0 | 0 | 0 |
 | 111 | [Fathiya Al-Fahdi](https://github.com/Fathiya-eng) <sub>&#64;Fathiya-eng</sub> | **296** | 262 | 4 | 0 | 0 |
 | 112 | [Anas Al Darwashi](https://github.com/darwashiOM) <sub>&#64;darwashiOM</sub> | **295** | 240 | 41 | 0 | 0 |
@@ -1777,7 +1777,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ishaq AL balushi GTR](https://github.com/EngIshaqalbalushi) <sub>&#64;EngIshaqalbalushi</sub> | **573** | #54 |
 | 🥈 | [HaithamAlbusaidi](https://github.com/Haitham-Albusaidi) <sub>&#64;Haitham-Albusaidi</sub> | **361** | #28 |
-| 🥉 | [Kumail ALAjmi](https://github.com/kumail-alajmi88) <sub>&#64;kumail-alajmi88</sub> | **357** | #74 |
+| 🥉 | [Kumail ALAjmi](https://github.com/kumail-alajmi88) <sub>&#64;kumail-alajmi88</sub> | **357** | #73 |
 | 4 | [Ikhlas Al Khusaibi](https://github.com/ikhlas29) <sub>&#64;ikhlas29</sub> | **355** | #69 |
 | 5 | [Shihab](https://github.com/shihabal3amri) <sub>&#64;shihabal3amri</sub> | **239** | #14 |
 | 6 | [Mariya Nabhan](https://github.com/Mariya-2001) <sub>&#64;Mariya-2001</sub> | **195** | #86 |

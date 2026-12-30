@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/WilberRojas"><img src="https://avatars.githubusercontent.com/u/74274632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilberRojas"><b>Wilber Rojas</b></a><br><sub>&#64;WilberRojas</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">15</td>
-<td><sub>La Paz, Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/Walsen"><img src="https://avatars.githubusercontent.com/u/10902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Walsen"><b>Sergio D. Rodríguez Inclán</b></a><br><sub>&#64;Walsen</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">66</td>
 <td><sub>Cochabamba - Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/WilberRojas"><img src="https://avatars.githubusercontent.com/u/74274632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilberRojas"><b>Wilber Rojas</b></a><br><sub>&#64;WilberRojas</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">15</td>
+<td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -790,7 +790,7 @@
 | 156 | [Pablo Noya](https://github.com/pablonoya) <sub>&#64;pablonoya</sub> | **23** | 23 | <sub>Sucre, Bolivia</sub> |
 | 157 | [Bianca Romero Guzman](https://github.com/BiancaRomeroG) <sub>&#64;BiancaRomeroG</sub> | **23** | 20 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 158 | [Alex Pizarro](https://github.com/alexpizarroj) <sub>&#64;alexpizarroj</sub> | **23** | 16 | <sub>Santa Cruz, Bolivia</sub> |
-| 159 | [Mateo Andres Soto Gareca](https://github.com/Mats2208) <sub>&#64;Mats2208</sub> | **23** | 15 | <sub>Santa Cruz, Bolivia</sub> |
+| 159 | [Mateo Andres Soto Gareca](https://github.com/Mats2208) <sub>&#64;Mats2208</sub> | **23** | 14 | <sub>Santa Cruz, Bolivia</sub> |
 | 160 | [Rodrigo Soliz](https://github.com/Rodrifer) <sub>&#64;Rodrifer</sub> | **23** | 7 | <sub>Cochabamba, Bolivia</sub> |
 | 161 | [Andy Macias](https://github.com/xandyx2014) <sub>&#64;xandyx2014</sub> | **22** | 211 | <sub>Santa cruz Bolivia</sub> |
 | 162 | [Sergio Antonio Ochoa Martinez](https://github.com/gnujavasergio) <sub>&#64;gnujavasergio</sub> | **22** | 85 | <sub>Sucre - Bolivia</sub> |
@@ -1181,8 +1181,8 @@
 | 531 | [Edmundo López Bóbeda](https://github.com/mundacho) <sub>&#64;mundacho</sub> | **8** | 27 | <sub>Santa Cruz, Bolivia</sub> |
 | 532 | [Allan Leon](https://github.com/AllanLeon) <sub>&#64;AllanLeon</sub> | **8** | 26 | <sub>Cochabamba, Bolivia</sub> |
 | 533 | [Matias Aguilar](https://github.com/LucyMaa) <sub>&#64;LucyMaa</sub> | **8** | 26 | <sub>Bolivia</sub> |
-| 534 | [Joseph Benitez Arroyo](https://github.com/MetaDandy) <sub>&#64;MetaDandy</sub> | **8** | 26 | <sub>Santa Cruz - Bolivia</sub> |
-| 535 | [Erick Luis Flores Paz](https://github.com/ErickFP7314) <sub>&#64;ErickFP7314</sub> | **8** | 25 | <sub>Bolivia</sub> |
+| 534 | [Erick Luis Flores Paz](https://github.com/ErickFP7314) <sub>&#64;ErickFP7314</sub> | **8** | 25 | <sub>Bolivia</sub> |
+| 535 | [Joseph Benitez Arroyo](https://github.com/MetaDandy) <sub>&#64;MetaDandy</sub> | **8** | 25 | <sub>Santa Cruz - Bolivia</sub> |
 | 536 | [Ernesto Paz](https://github.com/Ernesto2001PO) <sub>&#64;Ernesto2001PO</sub> | **8** | 21 | <sub>Santa Cruz-Bolivia</sub> |
 | 537 | [Exequiel Rozas](https://github.com/erozas) <sub>&#64;erozas</sub> | **8** | 21 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 538 | [Javier Onishi Sadud](https://github.com/javieronishi) <sub>&#64;javieronishi</sub> | **8** | 21 | <sub>La Paz - Bolivia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,160 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,158 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 105 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

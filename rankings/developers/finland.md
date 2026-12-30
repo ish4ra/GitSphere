@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/sebbbi"><img src="https://avatars.githubusercontent.com/u/8530705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sebbbi"><b>Sebastian Aaltonen</b></a><br><sub>&#64;sebbbi</sub></td>
-<td align="right"><b>1,256</b></td>
+<td align="right"><b>1,257</b></td>
 <td align="right">13</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -952,8 +952,8 @@
 | 310 | [lindelof](https://github.com/lindelof) <sub>&#64;lindelof</sub> | **124** | 60 | <sub>Turku, Finland</sub> |
 | 311 | [Tuomo Kankaanpää](https://github.com/tumetus) <sub>&#64;tumetus</sub> | **124** | 59 | <sub>Seinäjoki, Finland</sub> |
 | 312 | [Esa Juhani Ruoho](https://github.com/esaruoho) <sub>&#64;esaruoho</sub> | **123** | 75 | <sub>Vuosaari, Helsinki, Finland</sub> |
-| 313 | [Ivan Yurchenko](https://github.com/ivanyu) <sub>&#64;ivanyu</sub> | **123** | 75 | <sub>Helsinki, Finland</sub> |
-| 314 | [Joonas Westlin](https://github.com/juunas11) <sub>&#64;juunas11</sub> | **122** | 50 | <sub>Finland</sub> |
+| 313 | [Ivan Yurchenko](https://github.com/ivanyu) <sub>&#64;ivanyu</sub> | **122** | 75 | <sub>Helsinki, Finland</sub> |
+| 314 | [Joonas Westlin](https://github.com/juunas11) <sub>&#64;juunas11</sub> | **122** | 51 | <sub>Finland</sub> |
 | 315 | [gtrxAC](https://github.com/gtrxAC) <sub>&#64;gtrxAC</sub> | **122** | 47 | <sub>Finland</sub> |
 | 316 | [Lauri Juvela](https://github.com/ljuvela) <sub>&#64;ljuvela</sub> | **122** | 22 | <sub>Helsinki, Finland</sub> |
 | 317 | [Timo Sand](https://github.com/deiga) <sub>&#64;deiga</sub> | **121** | 201 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

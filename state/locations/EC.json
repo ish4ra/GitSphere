@@ -6,9 +6,9 @@
 "terms": {"count":117,"fingerprint":"117:4d58728e"},
 "termIndex": 27,
 "specIndex": 0,
-"active": {"term":"Quito","kind":"users","queue":[{"metric":[12500001,25000000],"created":null,"cursor":null,"page":1},{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T23:46:22.395Z","stats":{"splits":3,"leaves":2,"pages":2}},
+"active": {"term":"Quito","kind":"users","queue":[{"metric":[1562501,3125000],"created":null,"cursor":null,"page":1},{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T23:46:22.395Z","stats":{"splits":6,"leaves":5,"pages":5}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":482,"pages":411,"accounts":15390},
+"stats": {"requests":488,"pages":414,"accounts":15390},
 "updatedAt": "2026-12-29T23:46:22.395Z"
 }

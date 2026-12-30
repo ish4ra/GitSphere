@@ -424,8 +424,8 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/jchanvfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jchanvfx/NodeGraphQt"><b>jchanvfx/NodeGraphQt</b></a><br><sub>A node graph UI framework written in python using Qt.</sub></td>
-<td align="right"><b>1,850</b></td>
-<td align="right">347</td>
+<td align="right"><b>1,849</b></td>
+<td align="right">346</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -445,28 +445,28 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Zaneham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaneham/Booth"><b>Zaneham/Booth</b></a><br><sub>Open-source CUDA, Triton and HIP compiler targeting multiple GPU and CPU architectures.</sub></td>
-<td align="right"><b>1,762</b></td>
-<td align="right">120</td>
+<td align="right"><b>1,764</b></td>
+<td align="right">121</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/lukemurraynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukemurraynz/awesome-azure-architecture"><b>lukemurraynz/awesome-azure-architecture</b></a><br><sub>AWESOME-Azure-Architecture - https://aka.ms/AwesomeAzureArchitecture</sub></td>
-<td align="right"><b>1,740</b></td>
-<td align="right">369</td>
+<td align="right"><b>1,741</b></td>
+<td align="right">370</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/jesselau76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesselau76/ebook-GPT-translator"><b>jesselau76/ebook-GPT-translator</b></a><br><sub>Enjoy reading with your favorite style.</sub></td>
 <td align="right"><b>1,734</b></td>
-<td align="right">202</td>
+<td align="right">203</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Windos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Windos/BurntToast"><b>Windos/BurntToast</b></a> <sub>archived</sub><br><sub>Module for creating and displaying Toast Notifications on Microsoft Windows 10.</sub></td>
-<td align="right"><b>1,728</b></td>
+<td align="right"><b>1,727</b></td>
 <td align="right">125</td>
 <td>PowerShell</td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,653</b></td>
+<td align="right"><b>1,656</b></td>
 <td align="right">165</td>
 <td>—</td>
 </tr>
@@ -508,21 +508,21 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
-<td align="right"><b>1,642</b></td>
-<td align="right">750</td>
+<td align="right"><b>1,645</b></td>
+<td align="right">761</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/thenickdude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thenickdude/wacom-driver-fix"><b>thenickdude/wacom-driver-fix</b></a><br><sub>Fixes the Wacom Bamboo, Graphire, Intuos 1+2+3 and Cintiq 1st gen tablet drivers for macOS Catalina, Big Sur, Monterey…</sub></td>
-<td align="right"><b>1,621</b></td>
+<td align="right"><b>1,622</b></td>
 <td align="right">70</td>
 <td>Makefile</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/mwh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwh/dragon"><b>mwh/dragon</b></a><br><sub>Drag and drop source/target for X</sub></td>
-<td align="right"><b>1,577</b></td>
+<td align="right"><b>1,578</b></td>
 <td align="right">51</td>
 <td>C</td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/yeungon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeungon/In-JavaScript-we-trust"><b>yeungon/In-JavaScript-we-trust</b></a><br><sub>Embrace JavaScript naturally and confidently with coding challenges crafted not only for beginners but for JavaScript l…</sub></td>
 <td align="right"><b>1,540</b></td>
-<td align="right">313</td>
+<td align="right">312</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag. A cross-platform library (iOS, Android, Flutter, React Nat…</sub></td>
 <td align="right"><b>1,528</b></td>
-<td align="right">358</td>
+<td align="right">359</td>
 <td>ArkTS</td>
 </tr>
 <tr>
@@ -564,15 +564,15 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/hellodigua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellodigua/code996-web"><b>hellodigua/code996-web</b></a> <sub>archived</sub><br><sub>code996 web端实现</sub></td>
-<td align="right"><b>1,525</b></td>
+<td align="right"><b>1,523</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/sdk"><b>meganz/sdk</b></a><br><sub>MEGA C++ SDK</sub></td>
-<td align="right"><b>1,480</b></td>
-<td align="right">600</td>
+<td align="right"><b>1,481</b></td>
+<td align="right">601</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/scottmckendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scottmckendry/cyberdream.nvim"><b>scottmckendry/cyberdream.nvim</b></a><br><sub>🤖💤 High-contrast, Futuristic &amp; Vibrant Neovim Colorscheme</sub></td>
-<td align="right"><b>1,449</b></td>
+<td align="right"><b>1,451</b></td>
 <td align="right">61</td>
 <td>Lua</td>
 </tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/qfgaohao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qfgaohao/pytorch-ssd"><b>qfgaohao/pytorch-ssd</b></a><br><sub>MobileNetV1, MobileNetV2, VGG based SSD/SSD-lite implementation in Pytorch 1.0 / Pytorch 0.4. Out-of-box support for re…</sub></td>
 <td align="right"><b>1,428</b></td>
-<td align="right">536</td>
+<td align="right">535</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/easy-thumbnails"><b>SmileyChris/easy-thumbnails</b></a><br><sub>Easy thumbnails for Django</sub></td>
-<td align="right"><b>1,408</b></td>
+<td align="right"><b>1,409</b></td>
 <td align="right">326</td>
 <td>Python</td>
 </tr>
@@ -753,7 +753,7 @@
 | PowerShell | 1 | ▋ | 1.7k | #64 <a href="https://github.com/Windos/BurntToast">Windos/BurntToast</a> |
 | Makefile | 1 | ▋ | 1.6k | #71 <a href="https://github.com/thenickdude/wacom-driver-fix">thenickdude/wacom-driver-fix</a> |
 | ArkTS | 1 | ▋ | 1.5k | #76 <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu">ChenYilong/CollectionViewClassifyMenu</a> |
-| Lua | 1 | ▋ | 1.4k | #83 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
+| Lua | 1 | ▋ | 1.5k | #83 <a href="https://github.com/scottmckendry/cyberdream.nvim">scottmckendry/cyberdream.nvim</a> |
 | Java | 1 | ▋ | 1.2k | #97 <a href="https://github.com/aizhimou/pigeon-pod">aizhimou/pigeon-pod</a> |
 
 </details>

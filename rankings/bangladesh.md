@@ -186,43 +186,43 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/eendroroy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eendroroy/alacritty-theme"><b>eendroroy/alacritty-theme</b></a> <sub>archived</sub><br><sub>Collection of Alacritty color schemes</sub></td>
-<td align="right"><b>1,846</b></td>
-<td align="right">215</td>
+<td align="right"><b>1,845</b></td>
+<td align="right">216</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/MShawon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MShawon/YouTube-Viewer"><b>MShawon/YouTube-Viewer</b></a><br><sub>A multithreaded view bot for YouTube</sub></td>
-<td align="right"><b>1,687</b></td>
+<td align="right"><b>1,688</b></td>
 <td align="right">795</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Agontuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Agontuk/react-native-geolocation-service"><b>Agontuk/react-native-geolocation-service</b></a><br><sub>React native geolocation service for iOS and android</sub></td>
-<td align="right"><b>1,665</b></td>
-<td align="right">293</td>
+<td align="right"><b>1,666</b></td>
+<td align="right">292</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/codewithsadee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codewithsadee/anon-ecommerce-website"><b>codewithsadee/anon-ecommerce-website</b></a><br><sub>Fully responsive ecommerce website, built using HTML CSS and JavaScript.</sub></td>
-<td align="right"><b>1,642</b></td>
-<td align="right">1,107</td>
+<td align="right"><b>1,641</b></td>
+<td align="right">1,108</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/nahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nahid/talk"><b>nahid/talk</b></a><br><sub>Talk is a real-time users messaging and chatting system for Laravel.</sub></td>
-<td align="right"><b>1,617</b></td>
+<td align="right"><b>1,616</b></td>
 <td align="right">311</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/faahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faahim/happy-birthday"><b>faahim/happy-birthday</b></a><br><sub>Wish your friend/loved-ones happy birthday in a nerdy way.</sub></td>
-<td align="right"><b>1,568</b></td>
-<td align="right">2,426</td>
+<td align="right"><b>1,567</b></td>
+<td align="right">2,425</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -235,51 +235,51 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/TryHackMe-Roadmap"><b>rng70/TryHackMe-Roadmap</b></a><br><sub>a list of 350+ Free TryHackMe rooms to start learning cybersecurity with THM</sub></td>
-<td align="right"><b>1,462</b></td>
-<td align="right">554</td>
+<td align="right"><b>1,464</b></td>
+<td align="right">553</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
+<td align="right"><b>1,445</b></td>
+<td align="right">166</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/StaticMania.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StaticMania/keep-react"><b>StaticMania/keep-react</b></a><br><sub>Keep React is an open-source component library built on Tailwind CSS and React.js. It provides a versatile set of pre-d…</sub></td>
 <td align="right"><b>1,430</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
+<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
+<td align="right"><b>1,415</b></td>
+<td align="right">114</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/sohelamin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sohelamin/crud-generator"><b>sohelamin/crud-generator</b></a><br><sub>Laravel CRUD Generator</sub></td>
 <td align="right"><b>1,409</b></td>
 <td align="right">411</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">36</td>
 <td><img src="https://github.com/nasirkhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasirkhan/laravel-starter"><b>nasirkhan/laravel-starter</b></a><br><sub>A CMS like modular starter application project built with Laravel 13.x. and Livewire</sub></td>
-<td align="right"><b>1,402</b></td>
+<td align="right"><b>1,403</b></td>
 <td align="right">462</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">37</td>
 <td><img src="https://github.com/fhsinchy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fhsinchy/docker-handbook-projects"><b>fhsinchy/docker-handbook-projects</b></a><br><sub>Project codes used in &quot;The Docker Handbook&quot;</sub></td>
 <td align="right"><b>1,399</b></td>
 <td align="right">329</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
-<td align="right"><b>1,395</b></td>
-<td align="right">156</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,394</b></td>
-<td align="right">109</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -736,7 +736,7 @@
 | Python | 11 | ████▋ | 17k | #7 <a href="https://github.com/wasi-master/13ft">wasi-master/13ft</a> |
 | TypeScript | 10 | ████▎ | 19k | #3 <a href="https://github.com/KnockOutEZ/wigolo">KnockOutEZ/wigolo</a> |
 | PHP | 9 | ███▊ | 12k | #13 <a href="https://github.com/changeweb/Unifiedtransform">changeweb/Unifiedtransform</a> |
-| JavaScript | 9 | ███▊ | 9.0k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
+| JavaScript | 9 | ███▊ | 8.9k | #29 <a href="https://github.com/faahim/happy-birthday">faahim/happy-birthday</a> |
 | HTML | 7 | ███ | 31k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
 | Kotlin | 7 | ███ | 16k | #4 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Rust | 5 | ██▏ | 3.1k | #83 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |

@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/joelibaceta"><img src="https://avatars.githubusercontent.com/u/864790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelibaceta"><b>Joel Ibaceta</b></a><br><sub>&#64;joelibaceta</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">550</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/diegomc365"><img src="https://avatars.githubusercontent.com/u/31108731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomc365"><b>Diego Matienzo</b></a><br><sub>&#64;diegomc365</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">13</td>
-<td><sub>Lima-Perú</sub></td>
+<td><a href="https://github.com/cuevaio"><img src="https://avatars.githubusercontent.com/u/83598208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuevaio"><b>anthony</b></a><br><sub>&#64;cuevaio</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">159</td>
+<td><sub>Lima</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **131** | 159 | <sub>Lima</sub> |
-| 102 | [Janet Porras](https://github.com/ljporras) <sub>&#64;ljporras</sub> | **130** | 20 | <sub>Lima, Peru</sub> |
-| 103 | [Roberto Andres Condezo Monge](https://github.com/andres-condezo) <sub>&#64;andres-condezo</sub> | **129** | 119 | <sub>Perú, Huancayo</sub> |
-| 104 | [Martín Josemaría](https://github.com/zodiacfireworks) <sub>&#64;zodiacfireworks</sub> | **129** | 77 | <sub>Lima - Perú</sub> |
-| 105 | [Kevin Davila Benavides](https://github.com/kevindaviladev) <sub>&#64;kevindaviladev</sub> | **129** | 69 | <sub>Perú</sub> |
-| 106 | [Brayan Cruces](https://github.com/brayancruces) <sub>&#64;brayancruces</sub> | **125** | 221 | <sub>Perú</sub> |
-| 107 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **124** | 64 | <sub>Lima - Perú</sub> |
+| 101 | [Janet Porras](https://github.com/ljporras) <sub>&#64;ljporras</sub> | **130** | 20 | <sub>Lima, Peru</sub> |
+| 102 | [Martín Josemaría](https://github.com/zodiacfireworks) <sub>&#64;zodiacfireworks</sub> | **129** | 77 | <sub>Lima - Perú</sub> |
+| 103 | [Kevin Davila Benavides](https://github.com/kevindaviladev) <sub>&#64;kevindaviladev</sub> | **129** | 69 | <sub>Perú</sub> |
+| 104 | [Brayan Cruces](https://github.com/brayancruces) <sub>&#64;brayancruces</sub> | **125** | 221 | <sub>Perú</sub> |
+| 105 | [Roberto Andres Condezo Monge](https://github.com/andres-condezo) <sub>&#64;andres-condezo</sub> | **124** | 119 | <sub>Perú, Huancayo</sub> |
+| 106 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **124** | 64 | <sub>Lima - Perú</sub> |
+| 107 | [Diego Matienzo](https://github.com/diegomc365) <sub>&#64;diegomc365</sub> | **124** | 13 | <sub>Lima-Perú</sub> |
 | 108 | [Jose Mascaro](https://github.com/JoseMascaros) <sub>&#64;JoseMascaros</sub> | **124** | 10 | <sub>Lima, Peru</sub> |
 | 109 | [Nilton pv](https://github.com/NPollito) <sub>&#64;NPollito</sub> | **123** | 3 | <sub>Perú</sub> |
 | 110 | [Alex Christian](https://github.com/alexchristianqr) <sub>&#64;alexchristianqr</sub> | **121** | 61 | <sub>Perú</sub> |

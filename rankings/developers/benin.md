@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/warris-chitou"><img src="https://avatars.githubusercontent.com/u/183900907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/warris-chitou"><b>Warris AGBANNONDE</b></a><br><sub>&#64;warris-chitou</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">5</td>
 <td><sub>Cotonou, Bénin</sub></td>
 </tr>

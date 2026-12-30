@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/olso"><img src="https://avatars.githubusercontent.com/u/7975158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olso"><b>Martin Olsansky</b></a><br><sub>&#64;olso</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">0</td>
+<td align="right">85</td>
 <td><sub>CET/CEST</sub></td>
 </tr>
 <tr>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/jp7677"><img src="https://avatars.githubusercontent.com/u/17219293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp7677"><b>Jens Peters</b></a><br><sub>&#64;jp7677</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">23</td>
+<td><sub>CET/CEST</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/sidorelauku"><img src="https://avatars.githubusercontent.com/u/24439184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidorelauku"><b>Sidorela Uku</b></a><br><sub>&#64;sidorelauku</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">11</td>
 <td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/jp7677"><img src="https://avatars.githubusercontent.com/u/17219293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jp7677"><b>Jens Peters</b></a><br><sub>&#64;jp7677</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">0</td>
-<td><sub>CET/CEST</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/Zatvobor"><img src="https://avatars.githubusercontent.com/u/69053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zatvobor"><b>O.Z11I</b></a><br><sub>&#64;Zatvobor</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">0</td>
+<td align="right">26</td>
 <td><sub>CET</sub></td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/Baitinq"><img src="https://avatars.githubusercontent.com/u/30861839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baitinq"><b>Baitinq</b></a><br><sub>&#64;Baitinq</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">0</td>
+<td align="right">118</td>
 <td><sub>CET</sub></td>
 </tr>
 <tr>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/yesiamrocks"><img src="https://avatars.githubusercontent.com/u/7456109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesiamrocks"><b>Pavel</b></a><br><sub>&#64;yesiamrocks</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">21</td>
+<td><sub>Planet</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/kristiprogri"><img src="https://avatars.githubusercontent.com/u/22702783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristiprogri"><b>Kristi Progri</b></a><br><sub>&#64;kristiprogri</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/redjonzaci"><img src="https://avatars.githubusercontent.com/u/73707194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redjonzaci"><b>Redjon Zaci</b></a><br><sub>&#64;redjonzaci</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td><sub>Tirana, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/yesiamrocks"><img src="https://avatars.githubusercontent.com/u/7456109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesiamrocks"><b>Pavel</b></a><br><sub>&#64;yesiamrocks</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">0</td>
-<td><sub>Planet</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,618 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,615 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 29 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

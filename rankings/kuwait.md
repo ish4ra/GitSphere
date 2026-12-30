@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/watchstate"><b>arabcoders/watchstate</b></a><br><sub>Self-hosted service to sync your plex, jellyfin and emby play state. without relying on 3rd-party external services.</sub></td>
-<td align="right"><b>1,630</b></td>
-<td align="right">32</td>
+<td align="right"><b>1,635</b></td>
+<td align="right">33</td>
 <td>PHP</td>
 </tr>
 <tr>

@@ -1325,10 +1325,10 @@
 | 675 | [CityLab](https://github.com/CarteraDigital) <sub>&#64;CarteraDigital</sub> | **7** | 9 | <sub>El Salvador</sub> |
 | 676 | [Joberysv](https://github.com/jobery) <sub>&#64;jobery</sub> | **7** | 9 | <sub>El Salvador</sub> |
 | 677 | [Snaider Granadino](https://github.com/Snaider777) <sub>&#64;Snaider777</sub> | **7** | 9 | <sub>Sonsonate, El Salvador</sub> |
-| 678 | [Miguel Martínez](https://github.com/MMLabsDev) <sub>&#64;MMLabsDev</sub> | **7** | 8 | <sub>El Salvador</sub> |
-| 679 | [Vanesa Cardona](https://github.com/Vanesa47) <sub>&#64;Vanesa47</sub> | **7** | 8 | <sub>El Salvador</sub> |
-| 680 | [Marcos Barrera](https://github.com/Marcos7e) <sub>&#64;Marcos7e</sub> | **7** | 7 | <sub>El salvador</sub> |
-| 681 | [Mauricio Montes](https://github.com/w11ch0) <sub>&#64;w11ch0</sub> | **7** | 7 | <sub>San Salvador, El Salvador, Cent…</sub> |
+| 678 | [Mauricio Montes](https://github.com/w11ch0) <sub>&#64;w11ch0</sub> | **7** | 9 | <sub>San Salvador, El Salvador, Cent…</sub> |
+| 679 | [Miguel Martínez](https://github.com/MMLabsDev) <sub>&#64;MMLabsDev</sub> | **7** | 8 | <sub>El Salvador</sub> |
+| 680 | [Vanesa Cardona](https://github.com/Vanesa47) <sub>&#64;Vanesa47</sub> | **7** | 8 | <sub>El Salvador</sub> |
+| 681 | [Marcos Barrera](https://github.com/Marcos7e) <sub>&#64;Marcos7e</sub> | **7** | 7 | <sub>El salvador</sub> |
 | 682 | [Jorge Rivera](https://github.com/jorge-rivera91) <sub>&#64;jorge-rivera91</sub> | **7** | 6 | <sub>El Salvador</sub> |
 | 683 | [Solomon](https://github.com/SoloMReal) <sub>&#64;SoloMReal</sub> | **7** | 6 | <sub>California, US</sub> |
 | 684 | [Daniel Alejandro Díaz Linarez](https://github.com/alediaz-10) <sub>&#64;alediaz-10</sub> | **7** | 5 | <sub>El Salvador</sub> |

@@ -242,14 +242,14 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/miromannino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miromannino/Justified-Gallery"><b>miromannino/Justified-Gallery</b></a><br><sub>Javascript library to help creating high quality justified galleries of images. Used by thousands of websites as well a…</sub></td>
-<td align="right"><b>1,747</b></td>
+<td align="right"><b>1,746</b></td>
 <td align="right">288</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/countries"><b>rinvex/countries</b></a><br><sub>Rinvex Country is a simple and lightweight package for retrieving country details with flexibility. A whole bunch of da…</sub></td>
-<td align="right"><b>1,739</b></td>
+<td align="right"><b>1,738</b></td>
 <td align="right">210</td>
 <td>PHP</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/perlin-network.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perlin-network/life"><b>perlin-network/life</b></a><br><sub>A secure WebAssembly VM catered for decentralized applications.</sub></td>
-<td align="right"><b>1,692</b></td>
+<td align="right"><b>1,691</b></td>
 <td align="right">112</td>
 <td>Go</td>
 </tr>

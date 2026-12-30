@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ayeshakhanh"><img src="https://avatars.githubusercontent.com/u/325342835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayeshakhanh"><b>Ahmad Alzain</b></a><br><sub>&#64;ayeshakhanh</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">15</td>
 <td><sub>Kuwait City, Kuwait</sub></td>
 </tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/alahammad"><img src="https://avatars.githubusercontent.com/u/1811498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alahammad"><b>Ala Hammad</b></a><br><sub>&#64;alahammad</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>

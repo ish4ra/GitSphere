@@ -1096,7 +1096,7 @@
 | 454 | [Gabriela](https://github.com/Gabriela-oss) <sub>&#64;Gabriela-oss</sub> | **14** | 34 | <sub>San José, Costa Rica</sub> |
 | 455 | [Bryan Hernandez](https://github.com/bheru27) <sub>&#64;bheru27</sub> | **14** | 31 | <sub>Costa Rica</sub> |
 | 456 | [Natyari Vargas](https://github.com/Natvoc) <sub>&#64;Natvoc</sub> | **14** | 29 | <sub>Costa Rica</sub> |
-| 457 | [Othmaro Fallas Rojas](https://github.com/othmarodev) <sub>&#64;othmarodev</sub> | **14** | 28 | <sub>Costa Rica</sub> |
+| 457 | [Othmaro Fallas Rojas](https://github.com/othmarodev) <sub>&#64;othmarodev</sub> | **14** | 29 | <sub>Costa Rica</sub> |
 | 458 | [Mariam Domínguez](https://github.com/MaryAnPopis) <sub>&#64;MaryAnPopis</sub> | **14** | 27 | <sub>San Jose, Costa Rica</sub> |
 | 459 | [Eduardo Binns](https://github.com/EdBinns) <sub>&#64;EdBinns</sub> | **14** | 25 | <sub>San Carlos, Costa Rica</sub> |
 | 460 | [Kendall González León](https://github.com/kendall1997) <sub>&#64;kendall1997</sub> | **14** | 23 | <sub>Costa Rica</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,393 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 13 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

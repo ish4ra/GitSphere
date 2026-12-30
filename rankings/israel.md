@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;825k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;825k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IL.json">JSON</a>
 
 </div>
 
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/npq"><b>lirantal/npq</b></a><br><sub>safely install npm packages by auditing them pre-install stage</sub></td>
-<td align="right"><b>1,800</b></td>
+<td align="right"><b>1,801</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
@@ -607,36 +607,36 @@
 <td align="right">84</td>
 <td><img src="https://github.com/1tayH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1tayH/noisy"><b>1tayH/noisy</b></a><br><sub>Simple random DNS, HTTP/S internet traffic noise generator</sub></td>
 <td align="right"><b>1,780</b></td>
-<td align="right">248</td>
+<td align="right">247</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
+<td align="right"><b>1,712</b></td>
+<td align="right">278</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/rosenpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosenpin/fading-text-view"><b>rosenpin/fading-text-view</b></a><br><sub>A TextView that changes its content automatically every few seconds</sub></td>
 <td align="right"><b>1,711</b></td>
 <td align="right">217</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/goweight"><b>jondot/goweight</b></a><br><sub>A tool to analyze and troubleshoot a Go binary size.</sub></td>
 <td align="right"><b>1,706</b></td>
 <td align="right">50</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/configu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/configu/configu"><b>configu/configu</b></a><br><sub>Open-source ConfigOps infrastructure ⚙️</sub></td>
-<td align="right"><b>1,694</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">133</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,687</b></td>
-<td align="right">275</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/kourgeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kourgeorge/arxiv-style"><b>kourgeorge/arxiv-style</b></a><br><sub>A Latex style and template for paper preprints (based on NIPS style)</sub></td>
-<td align="right"><b>1,645</b></td>
+<td align="right"><b>1,644</b></td>
 <td align="right">381</td>
 <td>TeX</td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/ronami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronami/meta-typing"><b>ronami/meta-typing</b></a><br><sub>📚 Functions and algorithms implemented purely with TypeScript&#39;s type system</sub></td>
-<td align="right"><b>1,568</b></td>
+<td align="right"><b>1,569</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/emoji-picker-react"><b>ealush/emoji-picker-react</b></a><br><sub>The most popular emoji picker for React — plug and play out of the box, or bring your own style system (Tailwind, shadc…</sub></td>
 <td align="right"><b>1,482</b></td>
-<td align="right">214</td>
+<td align="right">213</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/cyberark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberark/KubiScan"><b>cyberark/KubiScan</b></a><br><sub>A tool to scan Kubernetes cluster for risky permissions</sub></td>
-<td align="right"><b>1,437</b></td>
+<td align="right"><b>1,438</b></td>
 <td align="right">145</td>
 <td>Python</td>
 </tr>

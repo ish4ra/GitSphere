@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/One-Lin3r"><b>D4Vinci/One-Lin3r</b></a><br><sub>Gives you one-liners that aids in penetration testing operations, privilege escalation and more</sub></td>
-<td align="right"><b>1,799</b></td>
+<td align="right"><b>1,800</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -229,41 +229,41 @@
 <td align="right">30</td>
 <td><img src="https://github.com/mit-cml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-cml/appinventor-sources"><b>mit-cml/appinventor-sources</b></a><br><sub>MIT App Inventor Public Open Source</sub></td>
 <td align="right"><b>1,770</b></td>
-<td align="right">2,384</td>
+<td align="right">2,387</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/smoothquant"><b>mit-han-lab/smoothquant</b></a><br><sub>&#91;ICML 2023&#93; SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models</sub></td>
-<td align="right"><b>1,706</b></td>
-<td align="right">206</td>
+<td align="right"><b>1,708</b></td>
+<td align="right">207</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/torchquantum"><b>mit-han-lab/torchquantum</b></a><br><sub>A PyTorch-based framework for Quantum Classical Simulation, Quantum Machine Learning, Quantum Neural Networks, Paramete…</sub></td>
 <td align="right"><b>1,690</b></td>
-<td align="right">266</td>
+<td align="right">267</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/mbadry1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbadry1/CS231n-2017-Summary"><b>mbadry1/CS231n-2017-Summary</b></a><br><sub>After watching all the videos of the famous Standford&#39;s CS231n course that took place in 2017, i decided to take summar…</sub></td>
 <td align="right"><b>1,587</b></td>
-<td align="right">453</td>
+<td align="right">452</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/pear"><b>mit-han-lab/pear</b></a><br><sub>Training Reasoning Models in Simulation to Natively Use Real Robots</sub></td>
-<td align="right"><b>1,500</b></td>
+<td align="right"><b>1,518</b></td>
 <td align="right">87</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Dr0p1t-Framework"><b>D4Vinci/Dr0p1t-Framework</b></a> <sub>archived</sub><br><sub>A framework that create an advanced stealthy dropper that bypass most AVs and have a lot of tricks</sub></td>
-<td align="right"><b>1,477</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">383</td>
 <td>Python</td>
 </tr>

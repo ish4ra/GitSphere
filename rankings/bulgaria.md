@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hristo2612.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hristo2612/SQLNoir"><b>hristo2612/SQLNoir</b></a><br><sub>Solve mysteries through SQL.</sub></td>
-<td align="right"><b>1,694</b></td>
+<td align="right"><b>1,695</b></td>
 <td align="right">79</td>
 <td>TypeScript</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/asteasolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asteasolutions/zod-to-openapi"><b>asteasolutions/zod-to-openapi</b></a><br><sub>A library that generates OpenAPI (Swagger) docs from Zod schemas</sub></td>
 <td align="right"><b>1,638</b></td>
-<td align="right">114</td>
+<td align="right">116</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/htmlburger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmlburger/carbon-fields"><b>htmlburger/carbon-fields</b></a><br><sub>WordPress Custom Fields Library ✨</sub></td>
-<td align="right"><b>1,542</b></td>
+<td align="right"><b>1,540</b></td>
 <td align="right">259</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
-<td align="right"><b>1,512</b></td>
+<td align="right"><b>1,514</b></td>
 <td align="right">765</td>
 <td>C</td>
 </tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><img src="https://github.com/uixmat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uixmat/onborda"><b>uixmat/onborda</b></a><br><sub>An onboarding wizard flow / product tour for Next.js animated by framer motion</sub></td>
+<td align="right"><b>1,420</b></td>
+<td align="right">65</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/deb.js"><b>krasimir/deb.js</b></a><br><sub>Minimalistic JavaScript library for debugging in the browser</sub></td>
 <td align="right"><b>1,419</b></td>
 <td align="right">73</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/uixmat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uixmat/onborda"><b>uixmat/onborda</b></a><br><sub>An onboarding wizard flow / product tour for Next.js animated by framer motion</sub></td>
-<td align="right"><b>1,419</b></td>
-<td align="right">65</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,379</b></td>
+<td align="right"><b>1,378</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>

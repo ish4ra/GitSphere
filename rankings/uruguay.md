@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yossdotpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yossdotpro/removerized"><b>yossdotpro/removerized</b></a><br><sub>AI Image Toolkit that runs fully in your browser — free, private, and offline-first.</sub></td>
-<td align="right"><b>1,635</b></td>
-<td align="right">163</td>
+<td align="right"><b>1,637</b></td>
+<td align="right">164</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -82,14 +82,14 @@
 <td align="right">9</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite_ruby"><b>ElMassimo/vite&#95;ruby</b></a><br><sub>⚡️ Vite.js in Ruby, bringing joy to your JavaScript experience</sub></td>
 <td align="right"><b>1,593</b></td>
-<td align="right">154</td>
+<td align="right">155</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/SongTube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SongTube/SongTube-App"><b>SongTube/SongTube-App</b></a><br><sub>Simple &amp; Beautiful App (Tool) made in Flutter to Download Media from YouTube</sub></td>
-<td align="right"><b>1,416</b></td>
-<td align="right">162</td>
+<td align="right"><b>1,414</b></td>
+<td align="right">161</td>
 <td>Dart</td>
 </tr>
 <tr>

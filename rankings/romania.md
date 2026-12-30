@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/nano11"><b>ntdevlabs/nano11</b></a><br><sub>Script to build possibly the most trimmed-down Windows 11 experience.</sub></td>
-<td align="right"><b>1,861</b></td>
-<td align="right">168</td>
+<td align="right"><b>1,863</b></td>
+<td align="right">170</td>
 <td>PowerShell</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/RoliSoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoliSoft/WSL-Distribution-Switcher"><b>RoliSoft/WSL-Distribution-Switcher</b></a><br><sub>Scripts to replace the distribution behind Windows Subsystem for Linux with any other Linux distribution published on D…</sub></td>
-<td align="right"><b>1,661</b></td>
+<td align="right"><b>1,662</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/stefangabos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefangabos/world_countries"><b>stefangabos/world&#95;countries</b></a><br><sub>Constantly updated lists of world countries and their associated alpha-2, alpha-3 and numeric country codes as defined…</sub></td>
 <td align="right"><b>1,591</b></td>
-<td align="right">384</td>
+<td align="right">383</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Codeinwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Codeinwp/Ideal-Image-Slider-JS"><b>Codeinwp/Ideal-Image-Slider-JS</b></a> <sub>archived</sub><br><sub>Quite simply the ideal Image Slider in vanilla JS.</sub></td>
-<td align="right"><b>1,557</b></td>
+<td align="right"><b>1,555</b></td>
 <td align="right">153</td>
 <td>JavaScript</td>
 </tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/ovidiuch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovidiuch/flatris"><b>ovidiuch/flatris</b></a><br><sub>Fast-paced two-player web game</sub></td>
 <td align="right"><b>1,505</b></td>
-<td align="right">5,636</td>
+<td align="right">5,637</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -384,19 +384,19 @@
 <td><img src="https://github.com/uxfront-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uxfront-com/inkline"><b>uxfront-com/inkline</b></a><br><sub>Inkline is the intuitive UI Components library that gives you a developer-friendly foundation for building high-quality…</sub></td>
 <td align="right"><b>1,469</b></td>
 <td align="right">79</td>
-<td>TypeScript</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/pytest-benchmark"><b>ionelmc/pytest-benchmark</b></a><br><sub>pytest fixture for benchmarking code</sub></td>
-<td align="right"><b>1,459</b></td>
+<td align="right"><b>1,461</b></td>
 <td align="right">147</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/NytroRST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NytroRST/NetRipper"><b>NytroRST/NetRipper</b></a><br><sub>NetRipper - Smart traffic sniffing for penetration testers</sub></td>
-<td align="right"><b>1,383</b></td>
+<td align="right"><b>1,384</b></td>
 <td align="right">305</td>
 <td>PowerShell</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/imgbot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imgbot/Imgbot"><b>imgbot/Imgbot</b></a><br><sub>An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will m…</sub></td>
-<td align="right"><b>1,363</b></td>
+<td align="right"><b>1,364</b></td>
 <td align="right">290</td>
 <td>C#</td>
 </tr>
@@ -734,18 +734,18 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 27 | ████████ | 143k | #2 <a href="https://github.com/DavidHDev/react-bits">DavidHDev/react-bits</a> |
 | Python | 12 | ███▌ | 21k | #15 <a href="https://github.com/Bogdanp/dramatiq">Bogdanp/dramatiq</a> |
-| TypeScript | 11 | ███▎ | 23k | #11 <a href="https://github.com/DavidHDev/canvas-ui">DavidHDev/canvas-ui</a> |
+| TypeScript | 10 | ███ | 22k | #11 <a href="https://github.com/DavidHDev/canvas-ui">DavidHDev/canvas-ui</a> |
 | Java | 7 | ██▏ | 48k | #3 <a href="https://github.com/eugenp/tutorials">eugenp/tutorials</a> |
 | PHP | 7 | ██▏ | 20k | #8 <a href="https://github.com/serbanghita/Mobile-Detect">serbanghita/Mobile-Detect</a> |
 | No language detected | 6 | █▊ | 112k | #1 <a href="https://github.com/florinpop17/app-ideas">florinpop17/app-ideas</a> |
 | Swift | 4 | █▏ | 9.5k | #12 <a href="https://github.com/alin23/Lunar">alin23/Lunar</a> |
 | C | 3 | ▉ | 37k | #4 <a href="https://github.com/valinet/ExplorerPatcher">valinet/ExplorerPatcher</a> |
 | PowerShell | 3 | ▉ | 4.0k | #41 <a href="https://github.com/ntdevlabs/nano11">ntdevlabs/nano11</a> |
+| HTML | 3 | ▉ | 3.8k | #51 <a href="https://github.com/zalog/placeholder-loading">zalog/placeholder-loading</a> |
 | C++ | 3 | ▉ | 3.0k | #67 <a href="https://github.com/NytroRST/ShellcodeCompiler">NytroRST/ShellcodeCompiler</a> |
 | C# | 2 | ▋ | 25k | #5 <a href="https://github.com/ntdevlabs/tiny11builder">ntdevlabs/tiny11builder</a> |
 | Vue | 2 | ▋ | 5.8k | #16 <a href="https://github.com/DavidHDev/vue-bits">DavidHDev/vue-bits</a> |
 | Rust | 2 | ▋ | 3.2k | #37 <a href="https://github.com/razvandimescu/numa">razvandimescu/numa</a> |
-| HTML | 2 | ▋ | 2.3k | #51 <a href="https://github.com/zalog/placeholder-loading">zalog/placeholder-loading</a> |
 | Go | 2 | ▋ | 2.1k | #74 <a href="https://github.com/bitpoke/mysql-operator">bitpoke/mysql-operator</a> |
 | Batchfile | 1 | ▎ | 8.9k | #9 <a href="https://github.com/ionuttbara/windows-defender-remover">ionuttbara/windows-defender-remover</a> |
 | CSS | 1 | ▎ | 5.4k | #14 <a href="https://github.com/froala/wysiwyg-editor">froala/wysiwyg-editor</a> |

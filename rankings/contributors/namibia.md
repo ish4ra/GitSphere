@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/TheShadowNinjaGMD"><img src="https://avatars.githubusercontent.com/u/292074423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheShadowNinjaGMD"><b>TheShadowNinja1 GMD</b></a><br><sub>&#64;TheShadowNinjaGMD · 0 followers</sub></td>
+<td align="right"><b>615</b></td>
+<td align="right">545</td>
+<td align="right">14</td>
+<td align="right">2</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/lemuelvdm"><img src="https://avatars.githubusercontent.com/u/163401772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemuelvdm"><b>Lemuel</b></a><br><sub>&#64;lemuelvdm · 10 followers</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">417</td>
 <td align="right">132</td>
 <td align="right">4</td>
 <td align="right">28</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/TheShadowNinjaGMD"><img src="https://avatars.githubusercontent.com/u/292074423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheShadowNinjaGMD"><b>TheShadowNinja1 GMD</b></a><br><sub>&#64;TheShadowNinjaGMD · 0 followers</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">513</td>
-<td align="right">14</td>
-<td align="right">2</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -899,8 +899,8 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/sadbunny3000"><img src="https://avatars.githubusercontent.com/u/251586325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadbunny3000"><b>Natangwe Martin</b></a><br><sub>&#64;sadbunny3000 · 24 followers</sub></td>
-<td align="right"><b>93</b></td>
+<td><a href="https://github.com/sadbunny3000"><img src="https://avatars.githubusercontent.com/u/251586325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadbunny3000"><b>Natangwe Martin</b></a><br><sub>&#64;sadbunny3000 · 22 followers</sub></td>
+<td align="right"><b>92</b></td>
 <td align="right">84</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -938,11 +938,11 @@
 | 102 | [David Nasibu](https://github.com/saidinasibu) <sub>&#64;saidinasibu</sub> | **86** | 53 | 4 | 0 | 10 |
 | 103 | [Joseph Amwaalwa](https://github.com/josephamwaalwa) <sub>&#64;josephamwaalwa</sub> | **84** | 74 | 4 | 0 | 0 |
 | 104 | [Nicolai Swanepoel](https://github.com/Nicolai-Swanepoel) <sub>&#64;Nicolai-Swanepoel</sub> | **83** | 83 | 0 | 0 | 0 |
-| 105 | [Anselmo Martins](https://github.com/anselmo-martins) <sub>&#64;anselmo-martins</sub> | **82** | 62 | 3 | 0 | 0 |
-| 106 | [MAX](https://github.com/themaxempire23) <sub>&#64;themaxempire23</sub> | **81** | 61 | 2 | 1 | 1 |
-| 107 | [Asser Naikuti](https://github.com/Manyoo10) <sub>&#64;Manyoo10</sub> | **77** | 61 | 1 | 0 | 0 |
-| 108 | [Johannes Alfred](https://github.com/dukejohannesA) <sub>&#64;dukejohannesA</sub> | **76** | 64 | 0 | 0 | 0 |
-| 109 | [Liandro](https://github.com/Arrrosec) <sub>&#64;Arrrosec</sub> | **75** | 72 | 0 | 0 | 0 |
+| 105 | [MAX](https://github.com/themaxempire23) <sub>&#64;themaxempire23</sub> | **81** | 61 | 2 | 1 | 1 |
+| 106 | [Asser Naikuti](https://github.com/Manyoo10) <sub>&#64;Manyoo10</sub> | **77** | 61 | 1 | 0 | 0 |
+| 107 | [Johannes Alfred](https://github.com/dukejohannesA) <sub>&#64;dukejohannesA</sub> | **76** | 64 | 0 | 0 | 0 |
+| 108 | [Liandro](https://github.com/Arrrosec) <sub>&#64;Arrrosec</sub> | **75** | 72 | 0 | 0 | 0 |
+| 109 | [Anselmo Martins](https://github.com/anselmo-martins) <sub>&#64;anselmo-martins</sub> | **75** | 58 | 2 | 0 | 0 |
 | 110 | [Leon CodeZilla Matota](https://github.com/codezilla91) <sub>&#64;codezilla91</sub> | **74** | 73 | 0 | 0 | 0 |
 | 111 | [Denilson](https://github.com/DenilsonUariua) <sub>&#64;DenilsonUariua</sub> | **72** | 53 | 12 | 0 | 5 |
 | 112 | [Wilka Igulu](https://github.com/wilkaigulu) <sub>&#64;wilkaigulu</sub> | **71** | 69 | 0 | 0 | 0 |
@@ -1530,7 +1530,7 @@
 | 🥈 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **633** | #2 |
 | 🥉 | [Siz Long](https://github.com/longsizhuo) <sub>&#64;longsizhuo</sub> | **609** | #4 |
 | 4 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **166** | #21 |
-| 5 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **132** | #14 |
+| 5 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **132** | #15 |
 | 6 | [Primus Shetunyenga](https://github.com/Nurse-Prime) <sub>&#64;Nurse-Prime</sub> | **121** | #16 |
 | 7 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **107** | #5 |
 | 8 | [Jaden Awaseb](https://github.com/CodeGrogu) <sub>&#64;CodeGrogu</sub> | **96** | #8 |
@@ -1551,7 +1551,7 @@
 | 5 | [Simone](https://github.com/simone-bennett) <sub>&#64;simone-bennett</sub> | **9** | #7 |
 | 6 | [Martin Mukoya](https://github.com/dikuwa) <sub>&#64;dikuwa</sub> | **5** | #1 |
 | 7 | [Blake B.](https://github.com/MrDwarf7) <sub>&#64;MrDwarf7</sub> | **5** | #9 |
-| 8 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **4** | #14 |
+| 8 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **4** | #15 |
 | 9 | [Scale&#95;Breaker](https://github.com/contactscalebreakers-dev) <sub>&#64;contactscalebreakers-dev</sub> | **4** | #154 |
 | 10 | [Benjamin](https://github.com/yxbh) <sub>&#64;yxbh</sub> | **3** | #21 |
 
@@ -1571,7 +1571,7 @@
 | 7 | [Michael Sekhubede](https://github.com/sekhubede) <sub>&#64;sekhubede</sub> | **52** | #73 |
 | 8 | [Evert Vorster](https://github.com/evertvorster) <sub>&#64;evertvorster</sub> | **51** | #5 |
 | 9 | [Mbaunguraije Tjikuzu](https://github.com/mtjikuzu) <sub>&#64;mtjikuzu</sub> | **36** | #2 |
-| 10 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **28** | #14 |
+| 10 | [Lemuel](https://github.com/lemuelvdm) <sub>&#64;lemuelvdm</sub> | **28** | #15 |
 
 </details>
 

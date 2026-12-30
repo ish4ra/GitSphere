@@ -1057,7 +1057,7 @@
 | 415 | [dan1st](https://github.com/danthe1st) <sub>&#64;danthe1st</sub> | **127** | 86 | <sub>Austria</sub> |
 | 416 | [Rong GONG](https://github.com/ronggong) <sub>&#64;ronggong</sub> | **127** | 68 | <sub>Vienna</sub> |
 | 417 | [Thomas Schuetz](https://github.com/thschue) <sub>&#64;thschue</sub> | **127** | 23 | <sub>Austria</sub> |
-| 418 | [David Schmitt](https://github.com/DavidS) <sub>&#64;DavidS</sub> | **126** | 396 | <sub>Vienna, Austria</sub> |
+| 418 | [David Schmitt](https://github.com/DavidS) <sub>&#64;DavidS</sub> | **126** | 397 | <sub>Vienna, Austria</sub> |
 | 419 | [danirukun](https://github.com/danirukun) <sub>&#64;danirukun</sub> | **126** | 125 | <sub>Vienna, Austria</sub> |
 | 420 | [Bianca Espíndola](https://github.com/biancaespindola) <sub>&#64;biancaespindola</sub> | **126** | 39 | <sub>Austria</sub> |
 | 421 | [chrysn](https://github.com/chrysn) <sub>&#64;chrysn</sub> | **126** | 29 | <sub>Vienna</sub> |
@@ -1081,7 +1081,7 @@
 | 439 | [H.S.](https://github.com/cfwprpht) <sub>&#64;cfwprpht</sub> | **121** | 189 | <sub>Vienna</sub> |
 | 440 | [Florian Treml](https://github.com/codeforequity-at) <sub>&#64;codeforequity-at</sub> | **121** | 128 | <sub>Vienna</sub> |
 | 441 | [Clemens M�ller](https://github.com/pangratz) <sub>&#64;pangratz</sub> | **121** | 66 | <sub>localhost, tyrol, austria</sub> |
-| 442 | [Daniel Prinz](https://github.com/danielprinz) <sub>&#64;danielprinz</sub> | **121** | 54 | <sub>Austria</sub> |
+| 442 | [Daniel Prinz](https://github.com/danielprinz) <sub>&#64;danielprinz</sub> | **121** | 55 | <sub>Austria</sub> |
 | 443 | [Mark Struberg](https://github.com/struberg) <sub>&#64;struberg</sub> | **120** | 114 | <sub>Vienna</sub> |
 | 444 | [Alex Rashed](https://github.com/alexrashed) <sub>&#64;alexrashed</sub> | **120** | 88 | <sub>Vienna, Austria</sub> |
 | 445 | [Walter M. Rafelsberger](https://github.com/walterra) <sub>&#64;walterra</sub> | **120** | 72 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,451 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,444 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

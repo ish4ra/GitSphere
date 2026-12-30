@@ -6,9 +6,9 @@
 "terms": {"count":171,"fingerprint":"171:c7206721"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Italy","kind":"users","queue":[{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:17Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:34.034Z","stats":{"splits":51,"leaves":49,"pages":435}},
+"active": {"term":"Italy","kind":"users","queue":[{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:17Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:34.034Z","stats":{"splits":51,"leaves":49,"pages":441}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":486,"pages":435,"accounts":20250},
+"stats": {"requests":492,"pages":441,"accounts":20550},
 "updatedAt": "2026-11-23T03:02:34.034Z"
 }
