@@ -256,7 +256,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 416 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
 | 21 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟢 306 | 1.3k | <sub>&#64;nodersteam · 153</sub> |
 | 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 85 | 887 | <sub>&#64;BalusC · 447</sub> |
-| 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 279 | 780 | <sub>&#64;iamcryptoki · 142</sub> |
+| 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 279 | 779 | <sub>&#64;iamcryptoki · 141</sub> |
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 87 | 733 | <sub>&#64;justmoon · 559</sub> |
 | 25 | 🇧🇿 [Belize](./belize.md) | 🟢 373 | 633 | <sub>&#64;AlexDev404 · 107</sub> |
 | 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 209 | 493 | <sub>&#64;johnsBeharry · 140</sub> |

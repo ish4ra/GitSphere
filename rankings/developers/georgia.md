@@ -409,23 +409,23 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/zeloras"><img src="https://avatars.githubusercontent.com/u/196059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeloras"><b>Vitalii Gerasimov</b></a><br><sub>&#64;zeloras</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">60</td>
-<td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/Nikita-Filonov"><img src="https://avatars.githubusercontent.com/u/63447343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nikita-Filonov"><b>sound&#95;right</b></a><br><sub>&#64;Nikita-Filonov</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">58</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/zmievsa"><img src="https://avatars.githubusercontent.com/u/17561586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zmievsa"><b>Stanislav Zmiev</b></a><br><sub>&#64;zmievsa</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">73</td>
+<td><sub>Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/zeloras"><img src="https://avatars.githubusercontent.com/u/196059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeloras"><b>Vitalii Gerasimov</b></a><br><sub>&#64;zeloras</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">60</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,297 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,289 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 92 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

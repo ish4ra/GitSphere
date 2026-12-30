@@ -6,9 +6,9 @@
 "terms": {"count":155,"fingerprint":"155:dcfeedf0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Netherlands","kind":"users","queue":[{"metric":[4,4],"created":["2022-02-09T12:48:32Z","2026-11-24T01:04:41Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[4,4],"created":["2017-04-28T00:32:21Z","2022-02-09T12:48:31Z"],"cursor":null,"page":1},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:20Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:41.643Z","stats":{"splits":52,"leaves":48,"pages":425}},
+"active": {"term":"Netherlands","kind":"users","queue":[{"metric":[4,4],"created":["2017-04-28T00:32:21Z","2022-02-09T12:48:31Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:20Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:04:41.643Z","stats":{"splits":52,"leaves":49,"pages":431}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":477,"pages":425,"accounts":19721},
+"stats": {"requests":483,"pages":431,"accounts":19977},
 "updatedAt": "2026-11-24T01:04:41.643Z"
 }

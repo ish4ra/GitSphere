@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/drmakerr"><img src="https://avatars.githubusercontent.com/u/233486384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmakerr"><b>Dr. Maker</b></a><br><sub>&#64;drmakerr</sub></td>
-<td align="right"><b>1,047</b></td>
+<td align="right"><b>1,048</b></td>
 <td align="right">6</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
@@ -612,66 +612,66 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Hamozoni"><img src="https://avatars.githubusercontent.com/u/96196089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamozoni"><b>Mohamed Yahia</b></a><br><sub>&#64;Hamozoni</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">19</td>
-<td><sub>Eastern Province Khobar</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/Abobkeryousif"><img src="https://avatars.githubusercontent.com/u/102430706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abobkeryousif"><b>Abobker Yousif</b></a><br><sub>&#64;Abobkeryousif</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">33</td>
 <td><sub>Riyadh</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/hadialqattan"><img src="https://avatars.githubusercontent.com/u/50833881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadialqattan"><b>Hadi Alqattan</b></a><br><sub>&#64;hadialqattan</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">31</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/ALLIA12"><img src="https://avatars.githubusercontent.com/u/64721459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ALLIA12"><b>Ali Habibullah</b></a><br><sub>&#64;ALLIA12</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">29</td>
 <td><sub>Jeddah</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/X7md"><img src="https://avatars.githubusercontent.com/u/54203033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/X7md"><b>Hamad Binqali</b></a><br><sub>&#64;X7md</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">11</td>
 <td><sub>Mecca - Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/MoAlyousef"><img src="https://avatars.githubusercontent.com/u/37966791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoAlyousef"><b>Mohammed Alyousef</b></a><br><sub>&#64;MoAlyousef</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">106</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/farisc0de"><img src="https://avatars.githubusercontent.com/u/76238196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farisc0de"><b>Faris AL-Otaibi</b></a><br><sub>&#64;farisc0de</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">78</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/mal7othify"><img src="https://avatars.githubusercontent.com/u/35968097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mal7othify"><b>Maryam - مريم ✨</b></a><br><sub>&#64;mal7othify</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">34</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Axrorxoja"><img src="https://avatars.githubusercontent.com/u/5182036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axrorxoja"><b>Axrorxoja</b></a><br><sub>&#64;Axrorxoja</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">58</td>
 <td><sub>Ar-Riyadh</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/Hamozoni"><img src="https://avatars.githubusercontent.com/u/96196089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamozoni"><b>Mohamed Yahia</b></a><br><sub>&#64;Hamozoni</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">19</td>
+<td><sub>Eastern Province Khobar</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,431 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

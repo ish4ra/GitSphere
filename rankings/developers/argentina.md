@@ -943,10 +943,10 @@
 | 301 | [Francisco Ingham](https://github.com/fpingham) <sub>&#64;fpingham</sub> | **145** | 19 | <sub>Buenos Aires, Argentina</sub> |
 | 302 | [Alejandro Autalán](https://github.com/alejandroautalan) <sub>&#64;alejandroautalan</sub> | **145** | 13 | <sub>Argentina</sub> |
 | 303 | [Gabriel Roldan](https://github.com/groldan) <sub>&#64;groldan</sub> | **144** | 59 | <sub>Rosario, Santa Fe, Argentina</sub> |
-| 304 | [Martín Lombardo](https://github.com/mlomb) <sub>&#64;mlomb</sub> | **143** | 47 | <sub>Argentina</sub> |
-| 305 | [Martin-Molinero](https://github.com/Martin-Molinero) <sub>&#64;Martin-Molinero</sub> | **143** | 14 | <sub>Argentina</sub> |
+| 304 | [Martin-Molinero](https://github.com/Martin-Molinero) <sub>&#64;Martin-Molinero</sub> | **144** | 14 | <sub>Argentina</sub> |
+| 305 | [Martín Lombardo](https://github.com/mlomb) <sub>&#64;mlomb</sub> | **143** | 47 | <sub>Argentina</sub> |
 | 306 | [Guido Contreras Woda](https://github.com/guiwoda) <sub>&#64;guiwoda</sub> | **142** | 86 | <sub>Buenos Aires</sub> |
-| 307 | [Santiago Santana](https://github.com/Santiago-j-s) <sub>&#64;Santiago-j-s</sub> | **142** | 82 | <sub>Argentina, Buenos Aires</sub> |
+| 307 | [Santiago Santana](https://github.com/Santiago-j-s) <sub>&#64;Santiago-j-s</sub> | **142** | 83 | <sub>Argentina, Buenos Aires</sub> |
 | 308 | [Stefano](https://github.com/stef4no1) <sub>&#64;stef4no1</sub> | **141** | 102 | <sub>Córdoba, Argentina.</sub> |
 | 309 | [Guillermo Moral](https://github.com/gmoral) <sub>&#64;gmoral</sub> | **141** | 7 | <sub>Argentina</sub> |
 | 310 | [Maria Blanco](https://github.com/MosbyLeia) <sub>&#64;MosbyLeia</sub> | **140** | 17 | <sub>Buenos Aires, Argentina</sub> |
@@ -955,8 +955,8 @@
 | 313 | [Eric Samuel Barrionuevo](https://github.com/ericbarrionuevo) <sub>&#64;ericbarrionuevo</sub> | **138** | 135 | <sub>Argentina</sub> |
 | 314 | [Lolo](https://github.com/armdz) <sub>&#64;armdz</sub> | **138** | 48 | <sub>Buenos Aires, Argentina</sub> |
 | 315 | [Joel Alejandro Villarreal Bertoldi](https://github.com/joelalejandro) <sub>&#64;joelalejandro</sub> | **137** | 155 | <sub>Posadas, AR</sub> |
-| 316 | [Juan Manuel Garcia](https://github.com/jmg) <sub>&#64;jmg</sub> | **137** | 72 | <sub>Buenos Aires, Argentina</sub> |
-| 317 | [Juan Martín Sotuyo Dodero](https://github.com/jsotuyod) <sub>&#64;jsotuyod</sub> | **137** | 6 | <sub>Buenos Aires, Argentina</sub> |
+| 316 | [Juan Martín Sotuyo Dodero](https://github.com/jsotuyod) <sub>&#64;jsotuyod</sub> | **137** | 6 | <sub>Buenos Aires, Argentina</sub> |
+| 317 | [Juan Manuel Garcia](https://github.com/jmg) <sub>&#64;jmg</sub> | **136** | 72 | <sub>Buenos Aires, Argentina</sub> |
 | 318 | [Laura Carelli](https://github.com/lccarelli) <sub>&#64;lccarelli</sub> | **136** | 72 | <sub>Argentina</sub> |
 | 319 | [Hernán Vignolo](https://github.com/hvignolo87) <sub>&#64;hvignolo87</sub> | **136** | 12 | <sub>Buenos Aires, Argentina</sub> |
 | 320 | [Demian Ferreiro](https://github.com/epidemian) <sub>&#64;epidemian</sub> | **135** | 62 | <sub>Bariloche, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

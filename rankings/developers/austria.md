@@ -1004,15 +1004,15 @@
 | 362 | [Harald Schilly](https://github.com/haraldschilly) <sub>&#64;haraldschilly</sub> | **137** | 128 | <sub>Austria</sub> |
 | 363 | [Sebastian Nagel](https://github.com/ch1bo) <sub>&#64;ch1bo</sub> | **137** | 85 | <sub>Somewhere in the Alps, Austria</sub> |
 | 364 | [Sebastian Gierlinger](https://github.com/sebgie) <sub>&#64;sebgie</sub> | **137** | 41 | <sub>Linz, Austria</sub> |
-| 365 | [Achim Zeileis](https://github.com/zeileis) <sub>&#64;zeileis</sub> | **137** | 23 | <sub>Innsbruck, Austria</sub> |
-| 366 | [Kevin Topollaj](https://github.com/KevinTopollaj) <sub>&#64;KevinTopollaj</sub> | **137** | 20 | <sub>Austria</sub> |
-| 367 | [ShalokShalom](https://github.com/ShalokShalom) <sub>&#64;ShalokShalom</sub> | **136** | 702 | <sub>Vienna</sub> |
-| 368 | [Casey Link](https://github.com/Ramblurr) <sub>&#64;Ramblurr</sub> | **136** | 357 | <sub>Innsbruck, Austria</sub> |
-| 369 | [Matthias Zeis](https://github.com/mzeis) <sub>&#64;mzeis</sub> | **136** | 59 | <sub>Vienna, Austria</sub> |
-| 370 | [Luna Seemann](https://github.com/shi-gg) <sub>&#64;shi-gg</sub> | **136** | 53 | <sub>Austria</sub> |
-| 371 | [Kaarel Kaljurand](https://github.com/Kaljurand) <sub>&#64;Kaljurand</sub> | **136** | 41 | <sub>Vienna, Austria</sub> |
-| 372 | [Sara](https://github.com/saragholizadeh) <sub>&#64;saragholizadeh</sub> | **136** | 28 | <sub>Austria</sub> |
-| 373 | [Fabio Valentini](https://github.com/decathorpe) <sub>&#64;decathorpe</sub> | **136** | 25 | <sub>Innsbruck, Austria</sub> |
+| 365 | [Fabio Valentini](https://github.com/decathorpe) <sub>&#64;decathorpe</sub> | **137** | 25 | <sub>Innsbruck, Austria</sub> |
+| 366 | [Achim Zeileis](https://github.com/zeileis) <sub>&#64;zeileis</sub> | **137** | 23 | <sub>Innsbruck, Austria</sub> |
+| 367 | [Kevin Topollaj](https://github.com/KevinTopollaj) <sub>&#64;KevinTopollaj</sub> | **137** | 20 | <sub>Austria</sub> |
+| 368 | [ShalokShalom](https://github.com/ShalokShalom) <sub>&#64;ShalokShalom</sub> | **136** | 702 | <sub>Vienna</sub> |
+| 369 | [Casey Link](https://github.com/Ramblurr) <sub>&#64;Ramblurr</sub> | **136** | 357 | <sub>Innsbruck, Austria</sub> |
+| 370 | [Matthias Zeis](https://github.com/mzeis) <sub>&#64;mzeis</sub> | **136** | 59 | <sub>Vienna, Austria</sub> |
+| 371 | [Luna Seemann](https://github.com/shi-gg) <sub>&#64;shi-gg</sub> | **136** | 53 | <sub>Austria</sub> |
+| 372 | [Kaarel Kaljurand](https://github.com/Kaljurand) <sub>&#64;Kaljurand</sub> | **136** | 41 | <sub>Vienna, Austria</sub> |
+| 373 | [Sara](https://github.com/saragholizadeh) <sub>&#64;saragholizadeh</sub> | **136** | 28 | <sub>Austria</sub> |
 | 374 | [Gunter Zeilinger](https://github.com/gunterze) <sub>&#64;gunterze</sub> | **136** | 10 | <sub>Vienna/Europe</sub> |
 | 375 | [Alberto Barradas](https://github.com/abcsds) <sub>&#64;abcsds</sub> | **135** | 251 | <sub>Graz, AT</sub> |
 | 376 | [dni ⚡](https://github.com/dni) <sub>&#64;dni</sub> | **135** | 129 | <sub>Upper Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,455 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

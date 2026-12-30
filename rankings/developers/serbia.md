@@ -696,30 +696,30 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/gjovanovicst"><img src="https://avatars.githubusercontent.com/u/5995886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjovanovicst"><b>Goran Jovanović</b></a><br><sub>&#64;gjovanovicst</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">41</td>
-<td><sub>Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/VladimirStarcevic"><img src="https://avatars.githubusercontent.com/u/108196139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirStarcevic"><b>Vladimir Starcevic</b></a><br><sub>&#64;VladimirStarcevic</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">26</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/dalibor"><img src="https://avatars.githubusercontent.com/u/48384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalibor"><b>Dalibor Nasevic</b></a><br><sub>&#64;dalibor</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">58</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/nnx0r"><img src="https://avatars.githubusercontent.com/u/3460368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnx0r"><b>Nenad Novaković</b></a><br><sub>&#64;nnx0r</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">33</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/azhukaudev"><img src="https://avatars.githubusercontent.com/u/12192373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azhukaudev"><b>Aliaksandr Zhukau</b></a><br><sub>&#64;azhukaudev</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">9</td>
 <td><sub>Serbia</sub></td>
 </tr>
 </tbody>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Aliaksandr Zhukau](https://github.com/azhukaudev) <sub>&#64;azhukaudev</sub> | **145** | 9 | <sub>Serbia</sub> |
+| 101 | [Goran Jovanović](https://github.com/gjovanovicst) <sub>&#64;gjovanovicst</sub> | **143** | 41 | <sub>Serbia</sub> |
 | 102 | [Demka](https://github.com/GeorgiyDemo) <sub>&#64;GeorgiyDemo</sub> | **142** | 40 | <sub>Belgrade, Serbia</sub> |
 | 103 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **141** | 141 | <sub>Belgrade, Serbia</sub> |
 | 104 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **140** | 281 | <sub>Beograd</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

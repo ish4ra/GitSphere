@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/thatlev"><img src="https://avatars.githubusercontent.com/u/249467914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatlev"><b>Lev Lavrentev</b></a><br><sub>&#64;thatlev</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">12</td>
 <td><sub>Paphos, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/hypnoglow"><img src="https://avatars.githubusercontent.com/u/4853075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hypnoglow"><b>Igor Zibarev</b></a><br><sub>&#64;hypnoglow</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">127</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,223 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,222 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 80 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

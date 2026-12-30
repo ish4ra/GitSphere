@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
-<td align="right"><b>11,434</b></td>
+<td align="right"><b>11,435</b></td>
 <td align="right">371</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/alineai18"><img src="https://avatars.githubusercontent.com/u/93167956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alineai18"><b>Aline Angela Ibers</b></a><br><sub>&#64;alineai18</sub></td>
-<td align="right"><b>8,247</b></td>
+<td align="right"><b>8,246</b></td>
 <td align="right">4</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -1225,10 +1225,10 @@
 | 575 | [Nadilson](https://github.com/Nadilson-IFPE) <sub>&#64;Nadilson-IFPE</sub> | **569** | 112 | <sub>Recife</sub> |
 | 576 | [Edivaldo Junior](https://github.com/EdiJunior88) <sub>&#64;EdiJunior88</sub> | **568** | 104 | <sub>Maceió - AL - Brasil</sub> |
 | 577 | [Matheus Bernardes](https://github.com/mthbernardes) <sub>&#64;mthbernardes</sub> | **568** | 97 | <sub>Campinas, Brazil</sub> |
-| 578 | [Rodrigo Navarro](https://github.com/reu) <sub>&#64;reu</sub> | **567** | 84 | <sub>Santa Bárbara D&#39;Oeste, São Paul…</sub> |
-| 579 | [Renato Mota](https://github.com/RenatoLucasMota) <sub>&#64;RenatoLucasMota</sub> | **567** | 36 | <sub>Bauru - SP</sub> |
-| 580 | [Gabriel](https://github.com/fakenickels) <sub>&#64;fakenickels</sub> | **566** | 173 | <sub>MG, Brazil</sub> |
-| 581 | [Adolfo Neto](https://github.com/adolfont) <sub>&#64;adolfont</sub> | **566** | 156 | <sub>Curitiba, PR, Brazil</sub> |
+| 578 | [Adolfo Neto](https://github.com/adolfont) <sub>&#64;adolfont</sub> | **567** | 156 | <sub>Curitiba, PR, Brazil</sub> |
+| 579 | [Rodrigo Navarro](https://github.com/reu) <sub>&#64;reu</sub> | **567** | 84 | <sub>Santa Bárbara D&#39;Oeste, São Paul…</sub> |
+| 580 | [Renato Mota](https://github.com/RenatoLucasMota) <sub>&#64;RenatoLucasMota</sub> | **567** | 36 | <sub>Bauru - SP</sub> |
+| 581 | [Gabriel](https://github.com/fakenickels) <sub>&#64;fakenickels</sub> | **566** | 173 | <sub>MG, Brazil</sub> |
 | 582 | [Deividy Metheler Zachetti](https://github.com/Deividy) <sub>&#64;Deividy</sub> | **564** | 44 | <sub>Goiânia, GO</sub> |
 | 583 | [Gustavo Régis](https://github.com/Gregiss) <sub>&#64;Gregiss</sub> | **562** | 123 | <sub>Florianopolis-sc</sub> |
 | 584 | [Victor Ribeiro](https://github.com/victorqribeiro) <sub>&#64;victorqribeiro</sub> | **560** | 87 | <sub>Brazil</sub> |
@@ -1508,9 +1508,9 @@
 | 850 | [Morganna](https://github.com/morgannadev) <sub>&#64;morgannadev</sub> | **425** | 61 | <sub>Brasil</sub> |
 | 851 | [Eduardo do Valle Simoes](https://github.com/simoesusp) <sub>&#64;simoesusp</sub> | **425** | 31 | <sub>Sao Carlos, Sao Paulo state, Br…</sub> |
 | 852 | [Ayan Fernandes de](https://github.com/AyanCoders) <sub>&#64;AyanCoders</sub> | **424** | 138 | <sub>Brazil</sub> |
-| 853 | [João Pedro Resende](https://github.com/jpbrab0) <sub>&#64;jpbrab0</sub> | **423** | 93 | <sub>São Paulo</sub> |
-| 854 | [Marlon Aviz](https://github.com/avizmarlon) <sub>&#64;avizmarlon</sub> | **423** | 25 | <sub>Brazil</sub> |
-| 855 | [Manoel Campos](https://github.com/manoelcampos) <sub>&#64;manoelcampos</sub> | **422** | 97 | <sub>Palmas-TO, Brazil</sub> |
+| 853 | [Manoel Campos](https://github.com/manoelcampos) <sub>&#64;manoelcampos</sub> | **423** | 97 | <sub>Palmas-TO, Brazil</sub> |
+| 854 | [João Pedro Resende](https://github.com/jpbrab0) <sub>&#64;jpbrab0</sub> | **423** | 93 | <sub>São Paulo</sub> |
+| 855 | [Marlon Aviz](https://github.com/avizmarlon) <sub>&#64;avizmarlon</sub> | **423** | 25 | <sub>Brazil</sub> |
 | 856 | [Henrique Schreiner](https://github.com/hmschreiner) <sub>&#64;hmschreiner</sub> | **420** | 13 | <sub>Porto Alegre - RS/Brazil</sub> |
 | 857 | [João F M Figueiredo](https://github.com/joaomatosf) <sub>&#64;joaomatosf</sub> | **420** | 4 | <sub>Brasil</sub> |
 | 858 | [Atimilson Almeida](https://github.com/atimilson) <sub>&#64;atimilson</sub> | **419** | 248 | <sub>Cuiabá/MT - BRAZIL</sub> |

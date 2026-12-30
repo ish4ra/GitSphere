@@ -917,11 +917,11 @@
 | 275 | [Teemu Hakala](https://github.com/teemu-hakala) <sub>&#64;teemu-hakala</sub> | **137** | 20 | <sub>Helsinki, Finland</sub> |
 | 276 | [Vesa Laakso](https://github.com/valscion) <sub>&#64;valscion</sub> | **136** | 136 | <sub>Finland</sub> |
 | 277 | [Jan Wikholm](https://github.com/unfo) <sub>&#64;unfo</sub> | **136** | 68 | <sub>Helsinki</sub> |
-| 278 | [Rasmus Rask](https://github.com/RushMaverick) <sub>&#64;RushMaverick</sub> | **136** | 45 | <sub>Helsinki</sub> |
-| 279 | [Otto Seiskari](https://github.com/oseiskar) <sub>&#64;oseiskar</sub> | **136** | 44 | <sub>Finland</sub> |
-| 280 | [Matias Griese](https://github.com/mahagr) <sub>&#64;mahagr</sub> | **136** | 20 | <sub>Finland</sub> |
-| 281 | [Bahadır Kandemir](https://github.com/bahadir) <sub>&#64;bahadir</sub> | **136** | 1 | <sub>Finland</sub> |
-| 282 | [Aaro Larjo](https://github.com/aapelix) <sub>&#64;aapelix</sub> | **135** | 53 | <sub>Finland</sub> |
+| 278 | [Aaro Larjo](https://github.com/aapelix) <sub>&#64;aapelix</sub> | **136** | 53 | <sub>Finland</sub> |
+| 279 | [Rasmus Rask](https://github.com/RushMaverick) <sub>&#64;RushMaverick</sub> | **136** | 45 | <sub>Helsinki</sub> |
+| 280 | [Otto Seiskari](https://github.com/oseiskar) <sub>&#64;oseiskar</sub> | **136** | 44 | <sub>Finland</sub> |
+| 281 | [Matias Griese](https://github.com/mahagr) <sub>&#64;mahagr</sub> | **136** | 20 | <sub>Finland</sub> |
+| 282 | [Bahadır Kandemir](https://github.com/bahadir) <sub>&#64;bahadir</sub> | **136** | 1 | <sub>Finland</sub> |
 | 283 | [Eralp Karaduman](https://github.com/eralpkaraduman) <sub>&#64;eralpkaraduman</sub> | **134** | 143 | <sub>Helsinki</sub> |
 | 284 | [Martin Björkström](https://github.com/bjorkstromm) <sub>&#64;bjorkstromm</sub> | **134** | 131 | <sub>Pietarsaari, Finland</sub> |
 | 285 | [kassq](https://github.com/KasperiP) <sub>&#64;KasperiP</sub> | **134** | 38 | <sub>Tampere, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

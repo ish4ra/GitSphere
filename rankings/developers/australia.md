@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/markdalgleish"><img src="https://avatars.githubusercontent.com/u/696693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markdalgleish"><b>Mark Dalgleish</b></a><br><sub>&#64;markdalgleish</sub></td>
-<td align="right"><b>3,280</b></td>
+<td align="right"><b>3,279</b></td>
 <td align="right">259</td>
 <td><sub>Melbourne, Australia</sub></td>
 </tr>
@@ -896,7 +896,7 @@
 | 254 | [Jack Whitmore](https://github.com/JackWhitmore) <sub>&#64;JackWhitmore</sub> | **494** | 49 | <sub>Sydney, Australia</sub> |
 | 255 | [Owen Lamont](https://github.com/owenlamont) <sub>&#64;owenlamont</sub> | **492** | 46 | <sub>Perth, Australia</sub> |
 | 256 | [Aaron Lun](https://github.com/LTLA) <sub>&#64;LTLA</sub> | **490** | 172 | <sub>Sydney</sub> |
-| 257 | [David Carpenter](https://github.com/voidtools) <sub>&#64;voidtools</sub> | **489** | 12 | <sub>Australia</sub> |
+| 257 | [David Carpenter](https://github.com/voidtools) <sub>&#64;voidtools</sub> | **490** | 12 | <sub>Australia</sub> |
 | 258 | [Anton Malinski](https://github.com/Malinskiy) <sub>&#64;Malinskiy</sub> | **487** | 113 | <sub>Brisbane, Australia</sub> |
 | 259 | [DelphiWorlds](https://github.com/DelphiWorlds) <sub>&#64;DelphiWorlds</sub> | **486** | 40 | <sub>Adelaide, Australia</sub> |
 | 260 | [Trevor Stephens](https://github.com/trevorstephens) <sub>&#64;trevorstephens</sub> | **486** | 7 | <sub>Melbourne, Australia</sub> |
@@ -1304,12 +1304,12 @@
 | 654 | [Jordan West](https://github.com/jordwest) <sub>&#64;jordwest</sub> | **228** | 60 | <sub>Sydney, Australia</sub> |
 | 655 | [King](https://github.com/king3799) <sub>&#64;king3799</sub> | **228** | 47 | <sub>Sydney, Australia</sub> |
 | 656 | [Maksim Lin](https://github.com/maks) <sub>&#64;maks</sub> | **227** | 422 | <sub>Australia</sub> |
-| 657 | [Nick Golding](https://github.com/goldingn) <sub>&#64;goldingn</sub> | **227** | 97 | <sub>The University of Western Austr…</sub> |
-| 658 | [Roger Chapman](https://github.com/rogchap) <sub>&#64;rogchap</sub> | **227** | 49 | <sub>Sydney</sub> |
-| 659 | [Marcus Crafter](https://github.com/crafterm) <sub>&#64;crafterm</sub> | **227** | 26 | <sub>Melbourne, Australia</sub> |
-| 660 | [Matt Fellows](https://github.com/mefellows) <sub>&#64;mefellows</sub> | **226** | 165 | <sub>Melbourne</sub> |
-| 661 | [congusbongus](https://github.com/cxong) <sub>&#64;cxong</sub> | **226** | 126 | <sub>Sydney, Australia</sub> |
-| 662 | [Rob Norris](https://github.com/robn) <sub>&#64;robn</sub> | **226** | 120 | <sub>Bunurong · Melbourne, Victoria</sub> |
+| 657 | [Rob Norris](https://github.com/robn) <sub>&#64;robn</sub> | **227** | 120 | <sub>Bunurong · Melbourne, Victoria</sub> |
+| 658 | [Nick Golding](https://github.com/goldingn) <sub>&#64;goldingn</sub> | **227** | 97 | <sub>The University of Western Austr…</sub> |
+| 659 | [Roger Chapman](https://github.com/rogchap) <sub>&#64;rogchap</sub> | **227** | 49 | <sub>Sydney</sub> |
+| 660 | [Marcus Crafter](https://github.com/crafterm) <sub>&#64;crafterm</sub> | **227** | 26 | <sub>Melbourne, Australia</sub> |
+| 661 | [Matt Fellows](https://github.com/mefellows) <sub>&#64;mefellows</sub> | **226** | 165 | <sub>Melbourne</sub> |
+| 662 | [congusbongus](https://github.com/cxong) <sub>&#64;cxong</sub> | **226** | 126 | <sub>Sydney, Australia</sub> |
 | 663 | [Meligy](https://github.com/Meligy) <sub>&#64;Meligy</sub> | **226** | 70 | <sub>Sydney, Australia</sub> |
 | 664 | [pat&#95;h/to/file](https://github.com/pathtofile) <sub>&#64;pathtofile</sub> | **225** | 77 | <sub>Australia</sub> |
 | 665 | [Thomas Mathew](https://github.com/TomsMater) <sub>&#64;TomsMater</sub> | **225** | 22 | <sub>Queensland, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

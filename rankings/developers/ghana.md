@@ -640,31 +640,31 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/amponsemmichael"><img src="https://avatars.githubusercontent.com/u/16745538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amponsemmichael"><b>Amponsem Michael</b></a><br><sub>&#64;amponsemmichael</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">44</td>
-<td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/Ahiamata-Gabriel"><img src="https://avatars.githubusercontent.com/u/69096276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahiamata-Gabriel"><b>Gabriel Ahiamata</b></a><br><sub>&#64;Ahiamata-Gabriel</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">36</td>
-<td><sub>Ghana- Accra</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/Jojo588"><img src="https://avatars.githubusercontent.com/u/137832436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jojo588"><b>Benedict Jojo Afful</b></a><br><sub>&#64;Jojo588</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">25</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">90</td>
 <td><a href="https://github.com/RedHatPentester"><img src="https://avatars.githubusercontent.com/u/63568090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedHatPentester"><b>Nana Sei Anyemedu</b></a><br><sub>&#64;RedHatPentester</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">8</td>
 <td><sub>Accra Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/amponsemmichael"><img src="https://avatars.githubusercontent.com/u/16745538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amponsemmichael"><b>Amponsem Michael</b></a><br><sub>&#64;amponsemmichael</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">44</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
+<td><a href="https://github.com/Ahiamata-Gabriel"><img src="https://avatars.githubusercontent.com/u/69096276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahiamata-Gabriel"><b>Gabriel Ahiamata</b></a><br><sub>&#64;Ahiamata-Gabriel</sub></td>
+<td align="right"><b>139</b></td>
+<td align="right">36</td>
+<td><sub>Ghana- Accra</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

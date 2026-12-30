@@ -5,13 +5,11 @@
 "cycle": 17,
 "cycleStartedAt": "2026-12-29T11:14:45.467Z",
 "queue": [
-  {"metric":[145,145],"created":null,"cursor":"Y3Vyc29yOjgwMA==","page":9,"retrieved":800,"attempts":0},
-  {"metric":[144,144],"created":null,"cursor":null,"page":1},
-  {"metric":[135,143],"created":null,"cursor":null,"page":1},
-  {"metric":[100,134],"created":null,"cursor":null,"page":1}
+  {"metric":[118,134],"created":null,"cursor":null,"page":1},
+  {"metric":[100,117],"created":null,"cursor":null,"page":1}
 ],
 "unresolved": [],
-"stats": {"pages":28210,"splits":3842,"leaves":3855,"nodes":2626510,"cyclePages":1224,"cycleNodes":99908},
+"stats": {"pages":28309,"splits":3851,"leaves":3866,"nodes":2635714,"cyclePages":1332,"cycleNodes":109112},
 "completedCycles": [
   {"cycle":5,"floor":100,"verifiedFloor":100,"startedAt":"2026-12-15T12:32:45.645Z","completedAt":"2026-12-17T06:58:46.786Z","pages":1929,"nodes":157925,"unresolved":0,"unresolvedPartitions":[]},
   {"cycle":6,"floor":100,"verifiedFloor":100,"startedAt":"2026-12-17T06:58:46.786Z","completedAt":"2026-12-18T02:42:54.794Z","pages":1928,"nodes":157749,"unresolved":0,"unresolvedPartitions":[]},
@@ -27,9 +25,8 @@
   {"cycle":16,"floor":100,"verifiedFloor":100,"startedAt":"2026-12-28T04:39:44.978Z","completedAt":"2026-12-29T11:14:45.467Z","pages":1930,"nodes":158187,"unresolved":0,"unresolvedPartitions":[]}
 ],
 "createdAt": "2026-11-22T10:54:23.376Z",
-"updatedAt": "2026-12-30T00:00:37.383Z",
+"updatedAt": "2026-12-30T00:40:16.953Z",
 "frontierLog": [
-  {"at":"2026-12-26T22:02:06.981Z","requests":115,"cycle":15,"verifiedFloor":1450,"advanced":true},
   {"at":"2026-12-26T22:42:58.747Z","requests":97,"cycle":15,"verifiedFloor":756,"advanced":true},
   {"at":"2026-12-26T23:20:40.129Z","requests":101,"cycle":15,"verifiedFloor":503,"advanced":true},
   {"at":"2026-12-27T01:10:04.941Z","requests":115,"cycle":15,"verifiedFloor":376,"advanced":true},
@@ -76,7 +73,8 @@
   {"at":"2026-12-29T21:21:04.547Z","requests":105,"cycle":17,"verifiedFloor":187,"advanced":true},
   {"at":"2026-12-29T22:02:26.131Z","requests":108,"cycle":17,"verifiedFloor":170,"advanced":true},
   {"at":"2026-12-29T22:40:07.500Z","requests":109,"cycle":17,"verifiedFloor":157,"advanced":true},
-  {"at":"2026-12-30T00:00:37.383Z","requests":105,"cycle":17,"verifiedFloor":146,"advanced":true}
+  {"at":"2026-12-30T00:00:37.383Z","requests":105,"cycle":17,"verifiedFloor":146,"advanced":true},
+  {"at":"2026-12-30T00:40:18.449Z","requests":108,"cycle":17,"verifiedFloor":135,"advanced":true}
 ],
 "nextFloor": 100
 }

@@ -5,7 +5,7 @@
 "country": {"code":"NO","name":"Norway","slug":"norway"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1716,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":167,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1716,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":167,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNjI5OTg0Nzk=","name":"sherlock","nameWithOwner":"sherlock-project/sherlock","url":"https://github.com/sherlock-project/sherlock","description":"Hunt down social media accounts by username across social networks","stars":124675,"forks":14073,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2018-12-24T14:30:48Z","pushedAt":"2026-12-29T11:13:03Z","archived":false,"owner":{"login":"sherlock-project","name":"Sherlock Project","type":"Organization","url":"https://github.com/sherlock-project","location":"Norway","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MjM0MzY1Nw==","name":"lossless-cut","nameWithOwner":"mifi/lossless-cut","url":"https://github.com/mifi/lossless-cut","description":"The swiss army knife of lossless video/audio editing","stars":47767,"forks":2511,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-2.0"},"createdAt":"2016-10-30T10:49:56Z","pushedAt":"2026-12-16T11:17:47Z","archived":false,"owner":{"login":"mifi","name":"Mikael Finstad","type":"User","url":"https://github.com/mifi","location":"Norway","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzODMwNzg2OQ==","name":"Lightbox","nameWithOwner":"hyperoslo/Lightbox","url":"https://github.com/hyperoslo/Lightbox","description":":milky_way: A convenient and easy to use image viewer for your iOS app","stars":1743,"forks":330,"primaryLanguage":"Swift","license":{"spdxId":"NOASSERTION"},"createdAt":"2015-06-30T12:28:01Z","pushedAt":"2024-08-27T11:36:10Z","archived":false,"owner":{"login":"hyperoslo","name":"HyperRedink","type":"Organization","url":"https://github.com/hyperoslo","location":"Oslo","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1NDIwMjg2MA==","name":"BarcodeScanner","nameWithOwner":"hyperoslo/BarcodeScanner","url":"https://github.com/hyperoslo/BarcodeScanner","description":":mag_right: A simple and beautiful barcode scanner.","stars":1716,"forks":383,"primaryLanguage":"Swift","license":{"spdxId":"NOASSERTION"},"createdAt":"2016-03-18T13:25:19Z","pushedAt":"2024-07-29T16:11:57Z","archived":false,"owner":{"login":"hyperoslo","name":"HyperRedink","type":"Organization","url":"https://github.com/hyperoslo","location":"Oslo","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "924312f5ca2bc9b2",
-"updatedAt": "2026-12-30T00:10:37.430Z",
+"contentHash": "426806b60b293212",
+"updatedAt": "2026-12-30T00:46:23.025Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-30T00:10:37.430Z"
+"generatedAt": "2026-12-30T00:46:23.025Z"
 }

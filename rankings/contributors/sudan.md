@@ -494,6 +494,15 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/Mohammedsalih1"><img src="https://avatars.githubusercontent.com/u/97742110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammedsalih1"><b>Mohammed Salih</b></a><br><sub>&#64;Mohammedsalih1 · 3 followers</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">152</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/KodNaqi-Diagnostics"><img src="https://avatars.githubusercontent.com/u/207036435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KodNaqi-Diagnostics"><b>KodNaqi Diagnostics</b></a><br><sub>&#64;KodNaqi-Diagnostics · 2 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">173</td>
@@ -502,19 +511,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/WesamAldeen"><img src="https://avatars.githubusercontent.com/u/86919472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WesamAldeen"><b>WesamAldeen</b></a><br><sub>&#64;WesamAldeen · 2 followers</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">166</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/Mohammedsalih1"><img src="https://avatars.githubusercontent.com/u/97742110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammedsalih1"><b>Mohammed Salih</b></a><br><sub>&#64;Mohammedsalih1 · 3 followers</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">148</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -548,9 +548,9 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/claythe3ed"><img src="https://avatars.githubusercontent.com/u/28596886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claythe3ed"><b>Muhammad Ali (Clay)</b></a><br><sub>&#64;claythe3ed · 22 followers</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">129</td>
+<td><a href="https://github.com/claythe3ed"><img src="https://avatars.githubusercontent.com/u/28596886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claythe3ed"><b>Muhammad Ali (Clay)</b></a><br><sub>&#64;claythe3ed · 20 followers</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">127</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">5</td>

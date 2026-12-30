@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/mangoO-Microfinance.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mangoO-Microfinance/mangoO-Microfinance"><b>mangoO-Microfinance/mangoO-Microfinance</b></a><br><sub>A lightweight, yet powerfull solution for microfinance institutions based on web technologies</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td>PHP</td>
 </tr>
 <tr>

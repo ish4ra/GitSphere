@@ -576,14 +576,23 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/gulo-martin"><img src="https://avatars.githubusercontent.com/u/161010199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gulo-martin"><b>Martin Gulo</b></a><br><sub>&#64;gulo-martin · 16 followers</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">276</td>
+<td align="right"><b>295</b></td>
+<td align="right">272</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/developer-nkosi"><img src="https://avatars.githubusercontent.com/u/186929326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-nkosi"><b>Novus-Code</b></a><br><sub>&#64;developer-nkosi · 48 followers</sub></td>
+<td align="right"><b>295</b></td>
+<td align="right">235</td>
+<td align="right">47</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/hopgausi"><img src="https://avatars.githubusercontent.com/u/57468358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hopgausi"><b>Hopson Gausi</b></a><br><sub>&#64;hopgausi · 27 followers</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">211</td>
@@ -592,16 +601,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/princekenny23"><img src="https://avatars.githubusercontent.com/u/107193390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princekenny23"><b>Kenny Kwitonda</b></a><br><sub>&#64;princekenny23 · 3 followers</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">278</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/hopekali04"><img src="https://avatars.githubusercontent.com/u/72655944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hopekali04"><b>Hope Kalitera</b></a><br><sub>&#64;hopekali04 · 11 followers</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">253</td>
@@ -610,21 +619,12 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Takondwa-tebac"><img src="https://avatars.githubusercontent.com/u/52909456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Takondwa-tebac"><b>Takondwa Kapyola</b></a><br><sub>&#64;Takondwa-tebac · 40 followers</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">240</td>
 <td align="right">39</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/developer-nkosi"><img src="https://avatars.githubusercontent.com/u/186929326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-nkosi"><b>Novus-Code</b></a><br><sub>&#64;developer-nkosi · 47 followers</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">231</td>
-<td align="right">34</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -675,7 +675,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/beckymlinda"><img src="https://avatars.githubusercontent.com/u/50849122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beckymlinda"><b>Rabecca Mulinda</b></a><br><sub>&#64;beckymlinda · 10 followers</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">243</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -966,14 +966,14 @@
 | 130 | [dizzydoo](https://github.com/dizzydoo) <sub>&#64;dizzydoo</sub> | **22** | 16 | 3 | 0 | 0 |
 | 131 | [Nailah Lewis](https://github.com/Lewis3ai) <sub>&#64;Lewis3ai</sub> | **21** | 18 | 0 | 0 | 0 |
 | 132 | [Gabrielle Lewis](https://github.com/GabrielleLewis90) <sub>&#64;GabrielleLewis90</sub> | **21** | 15 | 0 | 0 | 0 |
-| 133 | [kona✦](https://github.com/konakonee) <sub>&#64;konakonee</sub> | **20** | 18 | 0 | 0 | 0 |
-| 134 | [Rihan Joseph](https://github.com/joseph46-d) <sub>&#64;joseph46-d</sub> | **20** | 18 | 0 | 0 | 0 |
-| 135 | [Andrew Vasquez](https://github.com/AndrewDVasquez) <sub>&#64;AndrewDVasquez</sub> | **20** | 17 | 0 | 0 | 0 |
-| 136 | [Johan J. Azacon Orsini](https://github.com/azaconorsini) <sub>&#64;azaconorsini</sub> | **20** | 16 | 0 | 0 | 0 |
-| 137 | [Shaya Karim](https://github.com/ShyGuy2345) <sub>&#64;ShyGuy2345</sub> | **20** | 14 | 0 | 0 | 0 |
-| 138 | [Maniek-praktyki](https://github.com/Maniek-praktyki) <sub>&#64;Maniek-praktyki</sub> | **20** | 11 | 0 | 0 | 0 |
-| 139 | [Shay Grant](https://github.com/shaygrantt) <sub>&#64;shaygrantt</sub> | **20** | 10 | 0 | 0 | 0 |
-| 140 | [☣┌͜∩͜┐͜(͜◣͜&#95;͜◢͜)͜┌͜∩͜┐☣](https://github.com/trinib) <sub>&#64;trinib</sub> | **19** | 19 | 0 | 0 | 0 |
+| 133 | [☣┌͜∩͜┐͜(͜◣͜&#95;͜◢͜)͜┌͜∩͜┐☣](https://github.com/trinib) <sub>&#64;trinib</sub> | **20** | 19 | 0 | 0 | 1 |
+| 134 | [kona✦](https://github.com/konakonee) <sub>&#64;konakonee</sub> | **20** | 18 | 0 | 0 | 0 |
+| 135 | [Rihan Joseph](https://github.com/joseph46-d) <sub>&#64;joseph46-d</sub> | **20** | 18 | 0 | 0 | 0 |
+| 136 | [Andrew Vasquez](https://github.com/AndrewDVasquez) <sub>&#64;AndrewDVasquez</sub> | **20** | 17 | 0 | 0 | 0 |
+| 137 | [Johan J. Azacon Orsini](https://github.com/azaconorsini) <sub>&#64;azaconorsini</sub> | **20** | 16 | 0 | 0 | 0 |
+| 138 | [Shaya Karim](https://github.com/ShyGuy2345) <sub>&#64;ShyGuy2345</sub> | **20** | 14 | 0 | 0 | 0 |
+| 139 | [Maniek-praktyki](https://github.com/Maniek-praktyki) <sub>&#64;Maniek-praktyki</sub> | **20** | 11 | 0 | 0 | 0 |
+| 140 | [Shay Grant](https://github.com/shaygrantt) <sub>&#64;shaygrantt</sub> | **20** | 10 | 0 | 0 | 0 |
 | 141 | [Teri Charles](https://github.com/teri-c) <sub>&#64;teri-c</sub> | **19** | 16 | 0 | 0 | 0 |
 | 142 | [نشين بن محمد](https://github.com/alighieridevvv) <sub>&#64;alighieridevvv</sub> | **19** | 13 | 1 | 0 | 0 |
 | 143 | [Ardelle Solomon](https://github.com/Ardelle-S) <sub>&#64;Ardelle-S</sub> | **18** | 16 | 0 | 0 | 0 |

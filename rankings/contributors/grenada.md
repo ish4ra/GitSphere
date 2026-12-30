@@ -1017,24 +1017,24 @@
 | 181 | [Otman Raad](https://github.com/RaadOtman) <sub>&#64;RaadOtman</sub> | **80** | 76 | 0 | 0 | 0 |
 | 182 | [Fabricio Conde Rojas](https://github.com/FabriConde) <sub>&#64;FabriConde</sub> | **79** | 77 | 0 | 0 | 0 |
 | 183 | [neste](https://github.com/nestx0) <sub>&#64;nestx0</sub> | **79** | 77 | 0 | 0 | 0 |
-| 184 | [Andrea](https://github.com/AndreaAranda21) <sub>&#64;AndreaAranda21</sub> | **78** | 61 | 6 | 1 | 1 |
-| 185 | [Nicole Yranzo Ghisolfi](https://github.com/niyranzo) <sub>&#64;niyranzo</sub> | **77** | 69 | 0 | 0 | 0 |
-| 186 | [Alejandro Hernandez](https://github.com/aleherse) <sub>&#64;aleherse</sub> | **77** | 68 | 5 | 1 | 0 |
-| 187 | [Alejandro Rosa Sarabia](https://github.com/arosaas) <sub>&#64;arosaas</sub> | **77** | 54 | 21 | 0 | 0 |
-| 188 | [Alejandro](https://github.com/vico-trd) <sub>&#64;vico-trd</sub> | **76** | 52 | 13 | 0 | 0 |
-| 189 | [Raul Calvo Santos](https://github.com/raulcalvosantos2007-lang) <sub>&#64;raulcalvosantos2007-lang</sub> | **76** | 34 | 0 | 0 | 40 |
-| 190 | [Francisco Javier](https://github.com/fantsalweb) <sub>&#64;fantsalweb</sub> | **75** | 64 | 5 | 0 | 0 |
-| 191 | [Juan Antonio Rodríguez](https://github.com/Horus106) <sub>&#64;Horus106</sub> | **75** | 50 | 21 | 0 | 0 |
-| 192 | [Sergio Miralles](https://github.com/SergioMirallesB) <sub>&#64;SergioMirallesB</sub> | **74** | 69 | 0 | 0 | 0 |
-| 193 | [MJ2896](https://github.com/MJ2896) <sub>&#64;MJ2896</sub> | **73** | 68 | 0 | 0 | 0 |
-| 194 | [Pedro Figueira](https://github.com/pedrorfigueira) <sub>&#64;pedrorfigueira</sub> | **72** | 66 | 1 | 0 | 0 |
-| 195 | [Antonio Espínola Ramírez](https://github.com/elkataDev) <sub>&#64;elkataDev</sub> | **72** | 66 | 2 | 2 | 0 |
-| 196 | [Jose Piñero](https://github.com/jpineroberbel) <sub>&#64;jpineroberbel</sub> | **72** | 60 | 4 | 0 | 0 |
-| 197 | [Jérémy Duriez](https://github.com/jeremy111004) <sub>&#64;jeremy111004</sub> | **71** | 67 | 0 | 0 | 0 |
-| 198 | [José Albert Cruz Almaguer](https://github.com/jalbertcruz) <sub>&#64;jalbertcruz</sub> | **70** | 70 | 0 | 0 | 0 |
-| 199 | [Fran Porcel](https://github.com/franporcel) <sub>&#64;franporcel</sub> | **70** | 58 | 4 | 1 | 5 |
-| 200 | [Raúl Rodríguez Fernández](https://github.com/sudoRaul) <sub>&#64;sudoRaul</sub> | **69** | 68 | 0 | 0 | 0 |
-| 201 | [Alonso Hernández Robles](https://github.com/AloncraftMC) <sub>&#64;AloncraftMC</sub> | **68** | 64 | 0 | 0 | 0 |
+| 184 | [Alejandro Hernandez](https://github.com/aleherse) <sub>&#64;aleherse</sub> | **78** | 68 | 6 | 1 | 0 |
+| 185 | [Andrea](https://github.com/AndreaAranda21) <sub>&#64;AndreaAranda21</sub> | **78** | 61 | 6 | 1 | 1 |
+| 186 | [Nicole Yranzo Ghisolfi](https://github.com/niyranzo) <sub>&#64;niyranzo</sub> | **77** | 69 | 0 | 0 | 0 |
+| 187 | [Francisco Javier](https://github.com/fantsalweb) <sub>&#64;fantsalweb</sub> | **77** | 66 | 5 | 0 | 0 |
+| 188 | [Alejandro Rosa Sarabia](https://github.com/arosaas) <sub>&#64;arosaas</sub> | **77** | 54 | 21 | 0 | 0 |
+| 189 | [Alejandro](https://github.com/vico-trd) <sub>&#64;vico-trd</sub> | **76** | 52 | 13 | 0 | 0 |
+| 190 | [Raul Calvo Santos](https://github.com/raulcalvosantos2007-lang) <sub>&#64;raulcalvosantos2007-lang</sub> | **76** | 34 | 0 | 0 | 40 |
+| 191 | [Sergio Miralles](https://github.com/SergioMirallesB) <sub>&#64;SergioMirallesB</sub> | **74** | 69 | 0 | 0 | 0 |
+| 192 | [MJ2896](https://github.com/MJ2896) <sub>&#64;MJ2896</sub> | **73** | 68 | 0 | 0 | 0 |
+| 193 | [Jose Piñero](https://github.com/jpineroberbel) <sub>&#64;jpineroberbel</sub> | **72** | 60 | 4 | 0 | 0 |
+| 194 | [Juan Antonio Rodríguez](https://github.com/Horus106) <sub>&#64;Horus106</sub> | **72** | 48 | 20 | 0 | 0 |
+| 195 | [Jérémy Duriez](https://github.com/jeremy111004) <sub>&#64;jeremy111004</sub> | **71** | 67 | 0 | 0 | 0 |
+| 196 | [José Albert Cruz Almaguer](https://github.com/jalbertcruz) <sub>&#64;jalbertcruz</sub> | **70** | 70 | 0 | 0 | 0 |
+| 197 | [Pedro Figueira](https://github.com/pedrorfigueira) <sub>&#64;pedrorfigueira</sub> | **70** | 65 | 1 | 0 | 0 |
+| 198 | [Fran Porcel](https://github.com/franporcel) <sub>&#64;franporcel</sub> | **70** | 58 | 4 | 1 | 5 |
+| 199 | [Raúl Rodríguez Fernández](https://github.com/sudoRaul) <sub>&#64;sudoRaul</sub> | **69** | 68 | 0 | 0 | 0 |
+| 200 | [Alonso Hernández Robles](https://github.com/AloncraftMC) <sub>&#64;AloncraftMC</sub> | **68** | 64 | 0 | 0 | 0 |
+| 201 | [Antonio Espínola Ramírez](https://github.com/elkataDev) <sub>&#64;elkataDev</sub> | **68** | 64 | 1 | 1 | 0 |
 | 202 | [Alicia Ruiz Gómez](https://github.com/Aliciarg04) <sub>&#64;Aliciarg04</sub> | **68** | 63 | 2 | 0 | 0 |
 | 203 | [Jorge Morales Esturillo](https://github.com/jrg14) <sub>&#64;jrg14</sub> | **68** | 61 | 1 | 0 | 2 |
 | 204 | [Pablo García Alvarado](https://github.com/pablovegood) <sub>&#64;pablovegood</sub> | **67** | 55 | 5 | 0 | 0 |

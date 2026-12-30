@@ -920,7 +920,7 @@
 | 278 | [Prayson Wilfred Daniel](https://github.com/Proteusiq) <sub>&#64;Proteusiq</sub> | **138** | 27 | <sub>Copenhagen, DK</sub> |
 | 279 | [Tommy Mikkelsen](https://github.com/ukdtom) <sub>&#64;ukdtom</sub> | **138** | 27 | <sub>Denmark</sub> |
 | 280 | [Daniel Eggert](https://github.com/danieleggert) <sub>&#64;danieleggert</sub> | **138** | 25 | <sub>Copenhagen, Denmark</sub> |
-| 281 | [Troels Mortensen](https://github.com/TroelsMortensen) <sub>&#64;TroelsMortensen</sub> | **137** | 63 | <sub>Horsens, Denmark</sub> |
+| 281 | [Troels Mortensen](https://github.com/TroelsMortensen) <sub>&#64;TroelsMortensen</sub> | **137** | 64 | <sub>Horsens, Denmark</sub> |
 | 282 | [Nynne Just Christoffersen](https://github.com/nynnejc) <sub>&#64;nynnejc</sub> | **137** | 50 | <sub>Copenhagen, Denmark</sub> |
 | 283 | [Jakob Miland](https://github.com/saebekassebil) <sub>&#64;saebekassebil</sub> | **137** | 45 | <sub>Copenhagen, Denmark</sub> |
 | 284 | [Ilias Chalkidis](https://github.com/iliaschalkidis) <sub>&#64;iliaschalkidis</sub> | **137** | 20 | <sub>Copenhagen</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,439 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

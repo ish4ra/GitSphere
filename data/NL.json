@@ -5,7 +5,7 @@
 "country": {"code":"NL","name":"Netherlands","slug":"netherlands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":4379,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":4379,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":155,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR5h10Q","name":"caveman","nameWithOwner":"JuliusBrussee/caveman","url":"https://github.com/JuliusBrussee/caveman","description":"why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.","stars":129446,"forks":7583,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-04-04T10:03:00Z","pushedAt":"2026-12-29T21:35:16Z","archived":false,"owner":{"login":"JuliusBrussee","name":"Julius Brussee","type":"User","url":"https://github.com/JuliusBrussee","location":"Netherlands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzMzYxNDMwNA==","name":"thefuck","nameWithOwner":"nvbn/thefuck","url":"https://github.com/nvbn/thefuck","description":"Magnificent app which corrects your previous console command.","stars":98382,"forks":3990,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2015-04-08T15:08:04Z","pushedAt":"2024-07-19T14:56:13Z","archived":false,"owner":{"login":"nvbn","name":"Vladimir Iakovlev","type":"User","url":"https://github.com/nvbn","location":"Amsterdam, The Netherlands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMjAxMTg3Mg==","name":"franc","nameWithOwner":"wooorm/franc","url":"https://github.com/wooorm/franc","description":"Natural language detection","stars":4429,"forks":181,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-07-19T14:50:53Z","pushedAt":"2024-06-12T22:48:23Z","archived":false,"owner":{"login":"wooorm","name":"Titus","type":"User","url":"https://github.com/wooorm","location":"Amsterdam, The Netherlands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1ODIyNDg2Mw==","name":"my_first_calculator.py","nameWithOwner":"AceLewis/my_first_calculator.py","url":"https://github.com/AceLewis/my_first_calculator.py","description":"my_first_calculator.py","stars":4379,"forks":489,"primaryLanguage":"Python","license":null,"createdAt":"2016-05-06T17:48:51Z","pushedAt":"2024-08-04T04:25:52Z","archived":false,"owner":{"login":"AceLewis","name":"AceLewis","type":"User","url":"https://github.com/AceLewis","location":"Utrecht, Netherlands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "a4e472797651cbd3",
-"updatedAt": "2026-12-30T00:10:37.430Z",
+"contentHash": "3cda4b5548540bd5",
+"updatedAt": "2026-12-30T00:46:23.025Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-30T00:10:37.430Z"
+"generatedAt": "2026-12-30T00:46:23.025Z"
 }

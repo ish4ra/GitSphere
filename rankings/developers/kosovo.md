@@ -1254,11 +1254,11 @@
 | 604 | [Leonard](https://github.com/leonard-morina) <sub>&#64;leonard-morina</sub> | **2** | 21 | <sub>Prishtina, Kosovo</sub> |
 | 605 | [Freskim Aliu](https://github.com/FreskimAliu) <sub>&#64;FreskimAliu</sub> | **2** | 19 | <sub>Prishtina, Kosova</sub> |
 | 606 | [pixendrit](https://github.com/pixendrit) <sub>&#64;pixendrit</sub> | **2** | 19 | <sub>Kosovo</sub> |
-| 607 | [Kastriot Krasniqi](https://github.com/kastriotkrasniqi) <sub>&#64;kastriotkrasniqi</sub> | **2** | 16 | <sub>Kosovo</sub> |
-| 608 | [Taulant Haxhiu](https://github.com/T-h07) <sub>&#64;T-h07</sub> | **2** | 16 | <sub>Kosovo</sub> |
-| 609 | [Adem Bacaj](https://github.com/adembacajdev) <sub>&#64;adembacajdev</sub> | **2** | 15 | <sub>Pristina, Kosovo</sub> |
-| 610 | [Edon Morina](https://github.com/Edonmorina) <sub>&#64;Edonmorina</sub> | **2** | 15 | <sub>Peja, Kosovo</sub> |
-| 611 | [Ledion Imeri](https://github.com/LedionImeri) <sub>&#64;LedionImeri</sub> | **2** | 15 | <sub>Prishtina , Kosovo</sub> |
+| 607 | [Ledion Imeri](https://github.com/LedionImeri) <sub>&#64;LedionImeri</sub> | **2** | 17 | <sub>Prishtina , Kosovo</sub> |
+| 608 | [Kastriot Krasniqi](https://github.com/kastriotkrasniqi) <sub>&#64;kastriotkrasniqi</sub> | **2** | 16 | <sub>Kosovo</sub> |
+| 609 | [Taulant Haxhiu](https://github.com/T-h07) <sub>&#64;T-h07</sub> | **2** | 16 | <sub>Kosovo</sub> |
+| 610 | [Adem Bacaj](https://github.com/adembacajdev) <sub>&#64;adembacajdev</sub> | **2** | 15 | <sub>Pristina, Kosovo</sub> |
+| 611 | [Edon Morina](https://github.com/Edonmorina) <sub>&#64;Edonmorina</sub> | **2** | 15 | <sub>Peja, Kosovo</sub> |
 | 612 | [Tutoryx Academy](https://github.com/tutoryx-academy) <sub>&#64;tutoryx-academy</sub> | **2** | 15 | <sub>Lipjan, Kosovo</sub> |
 | 613 | [Vullnet Jakupi](https://github.com/Vullnet02) <sub>&#64;Vullnet02</sub> | **2** | 14 | <sub>Kosovo/Mitrovice</sub> |
 | 614 | [Argjenta Gashi](https://github.com/ArgjentaGashi) <sub>&#64;ArgjentaGashi</sub> | **2** | 13 | <sub>Prishtina, Kosovo</sub> |

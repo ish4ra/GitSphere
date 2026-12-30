@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/dbunt1tled"><img src="https://avatars.githubusercontent.com/u/16355486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbunt1tled"><b>deni</b></a><br><sub>&#64;dbunt1tled</sub></td>
-<td align="right"><b>13,241</b></td>
+<td align="right"><b>13,242</b></td>
 <td align="right">54</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
 </tr>
@@ -959,24 +959,24 @@
 | 317 | [Pavlo Myroniuk](https://github.com/TheBestTvarynka) <sub>&#64;TheBestTvarynka</sub> | **140** | 45 | <sub>Ukraine</sub> |
 | 318 | [Kaplun Maxym](https://github.com/KaplunMaxym) <sub>&#64;KaplunMaxym</sub> | **140** | 24 | <sub>Ukraine</sub> |
 | 319 | [Pavel Sikun](https://github.com/MrBIMC) <sub>&#64;MrBIMC</sub> | **140** | 22 | <sub>Kyiv</sub> |
-| 320 | [Mariia Pyvovarchuk](https://github.com/mpyvo) <sub>&#64;mpyvo</sub> | **140** | 7 | <sub>Ukraine, Lviv</sub> |
-| 321 | [Ivan Puzanov](https://github.com/ivapuz) <sub>&#64;ivapuz</sub> | **140** | 5 | <sub>Kyiv, Ukraine</sub> |
+| 320 | [FilNoder](https://github.com/StasonNoder) <sub>&#64;StasonNoder</sub> | **139** | 55 | <sub>Kyiv</sub> |
+| 321 | [Mariia Pyvovarchuk](https://github.com/mpyvo) <sub>&#64;mpyvo</sub> | **139** | 7 | <sub>Ukraine, Lviv</sub> |
 | 322 | [Dima Portenko](https://github.com/dimaportenko) <sub>&#64;dimaportenko</sub> | **138** | 191 | <sub>Ukraine</sub> |
 | 323 | [Maxim Sysoev](https://github.com/rareMaxim) <sub>&#64;rareMaxim</sub> | **138** | 99 | <sub>Dnipro, Ukraine</sub> |
 | 324 | [Iryna Kreichmann](https://github.com/Luckygirlllll) <sub>&#64;Luckygirlllll</sub> | **138** | 77 | <sub>Kyiv, Ukraine</sub> |
-| 325 | [FilNoder](https://github.com/StasonNoder) <sub>&#64;StasonNoder</sub> | **138** | 55 | <sub>Kyiv</sub> |
-| 326 | [Stepan Tanasiychuk](https://github.com/stfalcon) <sub>&#64;stfalcon</sub> | **138** | 39 | <sub>Ukraine, Khmelnitsky</sub> |
-| 327 | [PavelPonomarenko](https://github.com/theshock) <sub>&#64;theshock</sub> | **138** | 33 | <sub>Ukraine</sub> |
+| 325 | [Stepan Tanasiychuk](https://github.com/stfalcon) <sub>&#64;stfalcon</sub> | **138** | 39 | <sub>Ukraine, Khmelnitsky</sub> |
+| 326 | [PavelPonomarenko](https://github.com/theshock) <sub>&#64;theshock</sub> | **138** | 33 | <sub>Ukraine</sub> |
+| 327 | [Maksym Letiushov](https://github.com/maksym-letiushov) <sub>&#64;maksym-letiushov</sub> | **138** | 10 | <sub>Ukraine, Dnipro</sub> |
 | 328 | [Olia Kravets&#39;](https://github.com/helga20) <sub>&#64;helga20</sub> | **137** | 77 | <sub>Ukraine</sub> |
-| 329 | [Maksym Letiushov](https://github.com/maksym-letiushov) <sub>&#64;maksym-letiushov</sub> | **137** | 10 | <sub>Ukraine, Dnipro</sub> |
-| 330 | [Sergii Kryvoblotskyi](https://github.com/Krivoblotsky) <sub>&#64;Krivoblotsky</sub> | **136** | 106 | <sub>Kyiv</sub> |
-| 331 | [Sergii Iurevych](https://github.com/iurevych) <sub>&#64;iurevych</sub> | **136** | 35 | <sub>Kyiv</sub> |
-| 332 | [Maksym Yeromenko](https://github.com/devMEremenko) <sub>&#64;devMEremenko</sub> | **136** | 16 | <sub>Kharkiv, Ukraine</sub> |
-| 333 | [Kostia R](https://github.com/k-bx) <sub>&#64;k-bx</sub> | **135** | 301 | <sub>Kyiv, Ukraine</sub> |
-| 334 | [Vitalii](https://github.com/Drag13) <sub>&#64;Drag13</sub> | **135** | 57 | <sub>Kyiv</sub> |
-| 335 | [Roman Volosovskyi](https://github.com/rasom) <sub>&#64;rasom</sub> | **135** | 37 | <sub>currently in Kraków, Poland. Fr…</sub> |
-| 336 | [Oleh Aldekein](https://github.com/Aldekein) <sub>&#64;Aldekein</sub> | **135** | 21 | <sub>Stand With Ukraine</sub> |
-| 337 | [veva](https://github.com/veragloo) <sub>&#64;veragloo</sub> | **135** | 13 | <sub>Ukraine</sub> |
+| 329 | [Sergii Kryvoblotskyi](https://github.com/Krivoblotsky) <sub>&#64;Krivoblotsky</sub> | **136** | 106 | <sub>Kyiv</sub> |
+| 330 | [Sergii Iurevych](https://github.com/iurevych) <sub>&#64;iurevych</sub> | **136** | 35 | <sub>Kyiv</sub> |
+| 331 | [Maksym Yeromenko](https://github.com/devMEremenko) <sub>&#64;devMEremenko</sub> | **136** | 16 | <sub>Kharkiv, Ukraine</sub> |
+| 332 | [Kostia R](https://github.com/k-bx) <sub>&#64;k-bx</sub> | **135** | 301 | <sub>Kyiv, Ukraine</sub> |
+| 333 | [Vitalii](https://github.com/Drag13) <sub>&#64;Drag13</sub> | **135** | 57 | <sub>Kyiv</sub> |
+| 334 | [Roman Volosovskyi](https://github.com/rasom) <sub>&#64;rasom</sub> | **135** | 37 | <sub>currently in Kraków, Poland. Fr…</sub> |
+| 335 | [Oleh Aldekein](https://github.com/Aldekein) <sub>&#64;Aldekein</sub> | **135** | 21 | <sub>Stand With Ukraine</sub> |
+| 336 | [veva](https://github.com/veragloo) <sub>&#64;veragloo</sub> | **135** | 13 | <sub>Ukraine</sub> |
+| 337 | [Ivan Puzanov](https://github.com/ivapuz) <sub>&#64;ivapuz</sub> | **135** | 5 | <sub>Kyiv, Ukraine</sub> |
 | 338 | [Oleksandr Brezhniev](https://github.com/OBrezhniev) <sub>&#64;OBrezhniev</sub> | **133** | 19 | <sub>Ukraine</sub> |
 | 339 | [Oleh Kuchuk](https://github.com/hzlmn) <sub>&#64;hzlmn</sub> | **132** | 146 | <sub>Kyiv, Ukraine</sub> |
 | 340 | [Dmytro Manchynskyi](https://github.com/xtrafrancyz) <sub>&#64;xtrafrancyz</sub> | **132** | 31 | <sub>Ukraine, Kharkiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

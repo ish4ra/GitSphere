@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">130</td>
-<td><sub>Ivory Coast, Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/papac"><img src="https://avatars.githubusercontent.com/u/9353811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papac"><b>Franck DAKIA</b></a><br><sub>&#64;papac</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">104</td>
 <td><sub>Abidjan, CI</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/AngeTia"><img src="https://avatars.githubusercontent.com/u/35264040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngeTia"><b>M. Gompou Tia Ange</b></a><br><sub>&#64;AngeTia</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">130</td>
+<td><sub>Ivory Coast, Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,735 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,731 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 146 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

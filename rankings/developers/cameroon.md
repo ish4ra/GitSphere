@@ -241,31 +241,31 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">39</td>
-<td><sub>Baffoussam West Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/konraddissake1808"><img src="https://avatars.githubusercontent.com/u/87385034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konraddissake1808"><b>Konrad Dissake</b></a><br><sub>&#64;konraddissake1808</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">28</td>
 <td><sub>Douala, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/mystroken"><img src="https://avatars.githubusercontent.com/u/9021722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystroken"><b>Mystro Ken</b></a><br><sub>&#64;mystroken</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">60</td>
 <td><sub>Yaounde, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">80</td>
 <td><sub>Bangante, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">39</td>
+<td><sub>Baffoussam West Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 48 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

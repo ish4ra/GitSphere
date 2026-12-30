@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/sodiray"><img src="https://avatars.githubusercontent.com/u/15269623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sodiray"><b>Ray Epps</b></a><br><sub>&#64;sodiray</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">0</td>
+<td align="right">61</td>
 <td><sub>Treasure Valley</sub></td>
 </tr>
 <tr>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><a href="https://github.com/wink"><img src="https://avatars.githubusercontent.com/u/5205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wink"><b>Micah Winkelspecht</b></a><br><sub>&#64;wink</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">41</td>
+<td><sub>San Juan, PR</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><a href="https://github.com/manolito94"><img src="https://avatars.githubusercontent.com/u/10547923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manolito94"><b>Manuel A Soto Cruz</b></a><br><sub>&#64;manolito94</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">1</td>
 <td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/wink"><img src="https://avatars.githubusercontent.com/u/5205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wink"><b>Micah Winkelspecht</b></a><br><sub>&#64;wink</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">0</td>
-<td><sub>San Juan, PR</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -741,16 +741,16 @@
 | 107 | [Marc Maceira](https://github.com/marcmaceira) <sub>&#64;marcmaceira</sub> | **22** | 31 | <sub>Puerto Rico</sub> |
 | 108 | [Eduardo Figueroa](https://github.com/semaed) <sub>&#64;semaed</sub> | **22** | 25 | <sub>Puerto Rico</sub> |
 | 109 | [Christopher Cruz Rubert](https://github.com/ChrisCruz1991) <sub>&#64;ChrisCruz1991</sub> | **22** | 23 | <sub>Toa Baja, PR</sub> |
-| 110 | [Michalis Alifierakis](https://github.com/alifier) <sub>&#64;alifier</sub> | **22** | 0 | <sub>San Juan, PR</sub> |
-| 111 | [Charles Crain](https://github.com/charlescrain) <sub>&#64;charlescrain</sub> | **21** | 81 | <sub>Puerto Rico</sub> |
-| 112 | [Michael Banks](https://github.com/Mbanks1) <sub>&#64;Mbanks1</sub> | **21** | 39 | <sub>San Juan, Puerto Rico</sub> |
-| 113 | [Alec Zabel-Mena](https://github.com/azabelmena) <sub>&#64;azabelmena</sub> | **21** | 32 | <sub>Puerto Rico</sub> |
-| 114 | [Rafael Mestre](https://github.com/rlmestre) <sub>&#64;rlmestre</sub> | **21** | 29 | <sub>Puerto Rico</sub> |
-| 115 | [Emanuel Casiano Díaz](https://github.com/ecasiano) <sub>&#64;ecasiano</sub> | **21** | 20 | <sub>Puerto Rico</sub> |
-| 116 | [Steve Goldberg](https://github.com/steve-goldberg) <sub>&#64;steve-goldberg</sub> | **21** | 14 | <sub>Puerto Rico</sub> |
-| 117 | [Medha Parlikar](https://github.com/MParlikar) <sub>&#64;MParlikar</sub> | **21** | 6 | <sub>Puerto rico</sub> |
-| 118 | [Jabba](https://github.com/jabbamankira) <sub>&#64;jabbamankira</sub> | **21** | 0 | <sub>Puerto Rico</sub> |
-| 119 | [Yamir Encarnacion](https://github.com/yencarnacion) <sub>&#64;yencarnacion</sub> | **21** | 0 | <sub>San Juan, PR</sub> |
+| 110 | [Michalis Alifierakis](https://github.com/alifier) <sub>&#64;alifier</sub> | **22** | 15 | <sub>San Juan, PR</sub> |
+| 111 | [Yamir Encarnacion](https://github.com/yencarnacion) <sub>&#64;yencarnacion</sub> | **21** | 430 | <sub>San Juan, PR</sub> |
+| 112 | [Charles Crain](https://github.com/charlescrain) <sub>&#64;charlescrain</sub> | **21** | 81 | <sub>Puerto Rico</sub> |
+| 113 | [Michael Banks](https://github.com/Mbanks1) <sub>&#64;Mbanks1</sub> | **21** | 39 | <sub>San Juan, Puerto Rico</sub> |
+| 114 | [Alec Zabel-Mena](https://github.com/azabelmena) <sub>&#64;azabelmena</sub> | **21** | 32 | <sub>Puerto Rico</sub> |
+| 115 | [Rafael Mestre](https://github.com/rlmestre) <sub>&#64;rlmestre</sub> | **21** | 29 | <sub>Puerto Rico</sub> |
+| 116 | [Emanuel Casiano Díaz](https://github.com/ecasiano) <sub>&#64;ecasiano</sub> | **21** | 20 | <sub>Puerto Rico</sub> |
+| 117 | [Steve Goldberg](https://github.com/steve-goldberg) <sub>&#64;steve-goldberg</sub> | **21** | 14 | <sub>Puerto Rico</sub> |
+| 118 | [Medha Parlikar](https://github.com/MParlikar) <sub>&#64;MParlikar</sub> | **21** | 6 | <sub>Puerto rico</sub> |
+| 119 | [Jabba](https://github.com/jabbamankira) <sub>&#64;jabbamankira</sub> | **21** | 0 | <sub>Puerto Rico</sub> |
 | 120 | [Manuel Baez](https://github.com/captain-yuca) <sub>&#64;captain-yuca</sub> | **20** | 44 | <sub>Puerto Rico</sub> |
 | 121 | [Omar Rosado Ramírez](https://github.com/afrotonder) <sub>&#64;afrotonder</sub> | **20** | 36 | <sub>University of Puerto Rico, Rio…</sub> |
 | 122 | [Hector Rodriguez Lopez](https://github.com/fitowashere) <sub>&#64;fitowashere</sub> | **20** | 27 | <sub>Puerto Rico</sub> |

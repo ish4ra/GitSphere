@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/MMGGYY66"><img src="https://avatars.githubusercontent.com/u/25173553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MMGGYY66"><b>MOHAMED GAMIL ELDIMARDASH</b></a><br><sub>&#64;MMGGYY66</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">94</td>
 <td><sub>KUWAIT</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">5</td>
 <td><sub>Kuwait</sub></td>
 </tr>

@@ -192,64 +192,64 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/BlessingWorks999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlessingWorks999/waves-l3-multimaximizer"><b>BlessingWorks999/waves-l3-multimaximizer</b></a><br><sub>For mastering engineers, Waves L3 Multimaximizer is the Windows plugin that limits peaks and lifts loudness with multib…</sub></td>
+<td align="right"><b>494</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Ksoup"><b>MohamedRejeb/Ksoup</b></a><br><sub>Fast, streaming HTML and XML parser for Kotlin Multiplatform, with HTML entity encoding and decoding.</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">13</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/salvia-kit"><b>salvia-kit/salvia-kit</b></a><br><sub>Provides 10 Free Beautiful dashboard templates built with Tailwind CSS for React, Next.js, Svelte, Solid, Angular, Vue…</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">44</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_zoom_drawer"><b>medyas/flutter&#95;zoom&#95;drawer</b></a><br><sub>A Flutter package with custom implementation of Drawer</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">105</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/cssviewer"><b>miled/cssviewer</b></a><br><sub>CSSViewer. A Google Chrome Extension for fellow Web Developers, Web Designers, and Hobbyists.</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">151</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/jian-site.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jian-site/reveal-sound-spire"><b>jian-site/reveal-sound-spire</b></a><br><sub>Reveal Sound Spire is a hybrid software synthesizer plugin for Windows DAWs. Includes dual-engine oscillators, 9 modula…</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Gnunes39.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gnunes39/softube-tube-tech-cl-1b"><b>Gnunes39/softube-tube-tech-cl-1b</b></a><br><sub>Softube Tube-Tech CL 1B is an emulation of the classic optical tube compressor that lets mixers apply smooth gain reduc…</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Naveen-studio11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naveen-studio11/tone2-rayblaster-3"><b>Naveen-studio11/tone2-rayblaster-3</b></a><br><sub>Synthesizes wavetable and impulse-modeling tones with modulation and layering in the Windows plugin Tone2 Rayblaster 3.</sub></td>
 <td align="right"><b>437</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/BlessingWorks999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlessingWorks999/waves-l3-multimaximizer"><b>BlessingWorks999/waves-l3-multimaximizer</b></a><br><sub>For mastering engineers, Waves L3 Multimaximizer is the Windows plugin that limits peaks and lifts loudness with multib…</sub></td>
-<td align="right"><b>433</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -734,13 +734,13 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
-| Rust | 11 | ██████▎ | 8.7k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
-| JavaScript | 10 | █████▊ | 2.7k | #29 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
+| Rust | 11 | ██████▎ | 8.8k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| JavaScript | 10 | █████▊ | 2.7k | #30 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
 | Shell | 8 | ████▋ | 6.6k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
 | PHP | 6 | ███▍ | 1.6k | #36 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
-| Dart | 6 | ███▍ | 1.3k | #27 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
+| Dart | 6 | ███▍ | 1.3k | #28 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #51 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | HTML | 2 | █▏ | 868 | #18 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 132 stars; 150 attributed candidates are tracked.
-- 88 multi-repository owners are queued for expansion.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

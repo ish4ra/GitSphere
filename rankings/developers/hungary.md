@@ -612,29 +612,29 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/hunslater"><img src="https://avatars.githubusercontent.com/u/951476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunslater"><b>hunslater</b></a><br><sub>&#64;hunslater</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">296</td>
-<td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/mondalaci"><img src="https://avatars.githubusercontent.com/u/300402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mondalaci"><b>László Monda</b></a><br><sub>&#64;mondalaci</sub></td>
 <td align="right"><b>144</b></td>
 <td align="right">97</td>
 <td><sub>Hungary</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">75</td>
+<td><sub>Budapest</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/hunslater"><img src="https://avatars.githubusercontent.com/u/951476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunslater"><b>hunslater</b></a><br><sub>&#64;hunslater</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">296</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/renatahodovan"><img src="https://avatars.githubusercontent.com/u/3356404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renatahodovan"><b>Renáta Hodován</b></a><br><sub>&#64;renatahodovan</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">34</td>
 <td><sub>Szeged</sub></td>
 </tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/PumpkinSeed"><img src="https://avatars.githubusercontent.com/u/5867522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PumpkinSeed"><b>Ferenc Fabian</b></a><br><sub>&#64;PumpkinSeed</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">132</td>
+<td><sub>Budapest</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/solkimicreb"><img src="https://avatars.githubusercontent.com/u/6956014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solkimicreb"><b>Miklos Bertalan</b></a><br><sub>&#64;solkimicreb</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">35</td>
 <td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/PumpkinSeed"><img src="https://avatars.githubusercontent.com/u/5867522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PumpkinSeed"><b>Ferenc Fabian</b></a><br><sub>&#64;PumpkinSeed</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">132</td>
-<td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,437 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

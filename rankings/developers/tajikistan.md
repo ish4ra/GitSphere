@@ -1459,9 +1459,9 @@
 | 801 | [Karimzoda Mustafo](https://github.com/karimzade4444) <sub>&#64;karimzade4444</sub> | **0** | 35 | <sub>st. Ayni 48, Dushanbe, Tajikist…</sub> |
 | 802 | [Muhammadsaid Vosidov](https://github.com/VosidovMuhammadsaid) <sub>&#64;VosidovMuhammadsaid</sub> | **0** | 35 | <sub>Tajikistan</sub> |
 | 803 | [Rustam Nortadzhiev](https://github.com/nortadzhiev-rustam) <sub>&#64;nortadzhiev-rustam</sub> | **0** | 33 | <sub>Dushanbe</sub> |
-| 804 | [Farzod Somoni](https://github.com/somoni69) <sub>&#64;somoni69</sub> | **0** | 29 | <sub>Tajikistan, Dushanbe</sub> |
-| 805 | [Don Ho](https://github.com/GPTurbo) <sub>&#64;GPTurbo</sub> | **0** | 27 | <sub>Tajikistan</sub> |
-| 806 | [Jeondilnoza](https://github.com/idilnozairgasheva06-svg) <sub>&#64;idilnozairgasheva06-svg</sub> | **0** | 27 | <sub>Dushanbe</sub> |
+| 804 | [Jeondilnoza](https://github.com/idilnozairgasheva06-svg) <sub>&#64;idilnozairgasheva06-svg</sub> | **0** | 29 | <sub>Dushanbe</sub> |
+| 805 | [Farzod Somoni](https://github.com/somoni69) <sub>&#64;somoni69</sub> | **0** | 29 | <sub>Tajikistan, Dushanbe</sub> |
+| 806 | [Don Ho](https://github.com/GPTurbo) <sub>&#64;GPTurbo</sub> | **0** | 27 | <sub>Tajikistan</sub> |
 | 807 | [hafizi](https://github.com/anvarhafizi) <sub>&#64;anvarhafizi</sub> | **0** | 25 | <sub>Dushanbe</sub> |
 | 808 | [vvewrix](https://github.com/Magasah) <sub>&#64;Magasah</sub> | **0** | 25 | <sub>Tajikistan</sub> |
 | 809 | [yahyokhoja](https://github.com/yahyokhoja) <sub>&#64;yahyokhoja</sub> | **0** | 25 | <sub>tajikistan</sub> |

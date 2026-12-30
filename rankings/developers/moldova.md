@@ -917,8 +917,8 @@
 | 275 | [Gunka Artur](https://github.com/GunkaArtur) <sub>&#64;GunkaArtur</sub> | **12** | 7 | <sub>Chisinau, Moldova</sub> |
 | 276 | [Max Tonkoglas](https://github.com/mmx003) <sub>&#64;mmx003</sub> | **12** | 7 | <sub>Tiraspol, Moldova</sub> |
 | 277 | [Dmitri Atamaniuc](https://github.com/atamaniuc) <sub>&#64;atamaniuc</sub> | **12** | 6 | <sub>Chisinau, Republic of Moldova</sub> |
-| 278 | [Fred Morozov](https://github.com/irbisdev) <sub>&#64;irbisdev</sub> | **12** | 5 | <sub>Moldova</sub> |
-| 279 | [Alex](https://github.com/asimionese) <sub>&#64;asimionese</sub> | **12** | 4 | <sub>Moldova, Chisinau</sub> |
+| 278 | [Alex](https://github.com/asimionese) <sub>&#64;asimionese</sub> | **12** | 5 | <sub>Moldova, Chisinau</sub> |
+| 279 | [Fred Morozov](https://github.com/irbisdev) <sub>&#64;irbisdev</sub> | **12** | 5 | <sub>Moldova</sub> |
 | 280 | [Sergiu Gordienco](https://github.com/sergiu-gordienco) <sub>&#64;sergiu-gordienco</sub> | **11** | 118 | <sub>Moldova Chisinau</sub> |
 | 281 | [RB](https://github.com/parfumix) <sub>&#64;parfumix</sub> | **11** | 62 | <sub>Moldova, Chisinau</sub> |
 | 282 | [Serghei](https://github.com/xyrolle) <sub>&#64;xyrolle</sub> | **11** | 47 | <sub>Moldova</sub> |
@@ -1076,11 +1076,11 @@
 | 434 | [Acid Bong](https://github.com/acid-bong) <sub>&#64;acid-bong</sub> | **8** | 8 | <sub>Moldova</sub> |
 | 435 | [Anatoly Garchik](https://github.com/qKyoto) <sub>&#64;qKyoto</sub> | **8** | 8 | <sub>Moldova, Chisinau</sub> |
 | 436 | [Maxim Paladi](https://github.com/realtek2) <sub>&#64;realtek2</sub> | **8** | 8 | <sub>Chisinau, Republic of Moldova</sub> |
-| 437 | [Dmitry Egerev](https://github.com/dmit3y) <sub>&#64;dmit3y</sub> | **8** | 6 | <sub>Transnistria, Tiraspol</sub> |
-| 438 | [Dumitru Condrea](https://github.com/dumitru) <sub>&#64;dumitru</sub> | **8** | 6 | <sub>Chisinau, Moldova</sub> |
-| 439 | [Artiom Colesnicov](https://github.com/I-am-told) <sub>&#64;I-am-told</sub> | **8** | 5 | <sub>Moldova</sub> |
-| 440 | [Victor Lazarenco](https://github.com/lazer) <sub>&#64;lazer</sub> | **8** | 5 | <sub>Moldova</sub> |
-| 441 | [Владислав Попов](https://github.com/AkameSalo) <sub>&#64;AkameSalo</sub> | **8** | 4 | <sub>Transnistria, Moldova</sub> |
+| 437 | [Владислав Попов](https://github.com/AkameSalo) <sub>&#64;AkameSalo</sub> | **8** | 6 | <sub>Transnistria, Moldova</sub> |
+| 438 | [Dmitry Egerev](https://github.com/dmit3y) <sub>&#64;dmit3y</sub> | **8** | 6 | <sub>Transnistria, Tiraspol</sub> |
+| 439 | [Dumitru Condrea](https://github.com/dumitru) <sub>&#64;dumitru</sub> | **8** | 6 | <sub>Chisinau, Moldova</sub> |
+| 440 | [Artiom Colesnicov](https://github.com/I-am-told) <sub>&#64;I-am-told</sub> | **8** | 5 | <sub>Moldova</sub> |
+| 441 | [Victor Lazarenco](https://github.com/lazer) <sub>&#64;lazer</sub> | **8** | 5 | <sub>Moldova</sub> |
 | 442 | [Daniel Rusnac](https://github.com/tanaka907) <sub>&#64;tanaka907</sub> | **8** | 4 | <sub>Moldova, Chisinau</sub> |
 | 443 | [Alexandr Pitropov](https://github.com/alexunderpitropov) <sub>&#64;alexunderpitropov</sub> | **8** | 3 | <sub>Chișinău, Moldova</sub> |
 | 444 | [Denis](https://github.com/denismacalici) <sub>&#64;denismacalici</sub> | **8** | 3 | <sub>Moldova</sub> |
@@ -1677,7 +1677,7 @@
 | Bălți | 4 | ▏ | #381 <a href="https://github.com/Linkinex1">&#64;Linkinex1</a> |
 | Kishinev | 3 | ▏ | #29 <a href="https://github.com/chorny">&#64;chorny</a> |
 | Chişinău | 3 | ▏ | #150 <a href="https://github.com/MrCrowley21">&#64;MrCrowley21</a> |
-| Transnistria | 3 | ▏ | #437 <a href="https://github.com/dmit3y">&#64;dmit3y</a> |
+| Transnistria | 3 | ▏ | #437 <a href="https://github.com/AkameSalo">&#64;AkameSalo</a> |
 | Bender | 3 | ▏ | #601 <a href="https://github.com/apalion1493">&#64;apalion1493</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

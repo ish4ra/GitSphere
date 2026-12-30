@@ -5,7 +5,7 @@
 "country": {"code":"GB","name":"United Kingdom","slug":"united-kingdom"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":10244,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":140,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":192,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":10244,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":140,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":192,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4NTA3NzU1OA==","name":"developer-roadmap","nameWithOwner":"nilbuild/developer-roadmap","url":"https://github.com/nilbuild/developer-roadmap","description":"Interactive roadmaps, guides and other educational content to help developers grow in their careers.","stars":374782,"forks":45558,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-03-15T13:45:52Z","pushedAt":"2026-12-28T15:37:26Z","archived":false,"owner":{"login":"nilbuild","name":"Kamran Ahmed","type":"User","url":"https://github.com/nilbuild","location":"United Kingdom","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"R_kgDORHkddg","name":"skills","nameWithOwner":"mattpocock/skills","url":"https://github.com/mattpocock/skills","description":"Skills for Real Engineers. Straight from my .agents directory.","stars":360692,"forks":30525,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2026-02-03T11:15:53Z","pushedAt":"2026-12-28T16:13:44Z","archived":false,"owner":{"login":"mattpocock","name":"Matt Pocock","type":"User","url":"https://github.com/mattpocock","location":"Oxfordshire","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0MDk2MzcwOQ==","name":"react-player","nameWithOwner":"cookpete/react-player","url":"https://github.com/cookpete/react-player","description":"A React component for playing a variety of URLs, including file paths, YouTube, Facebook, Twitch, SoundCloud, Streamable, Vimeo, Wistia and DailyMotion","stars":10302,"forks":1198,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2015-08-18T09:42:53Z","pushedAt":"2026-10-03T00:25:13Z","archived":false,"owner":{"login":"cookpete","name":"Pete Cook","type":"User","url":"https://github.com/cookpete","location":"United Kingdom","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"R_kgDOHoiebw","name":"awesome-privacy","nameWithOwner":"lissy93/awesome-privacy","url":"https://github.com/lissy93/awesome-privacy","description":"🦄 A curated list of privacy & security-focused software and services","stars":10244,"forks":759,"primaryLanguage":"Astro","license":{"spdxId":"CC0-1.0"},"createdAt":"2022-07-09T19:32:38Z","pushedAt":"2026-12-19T10:32:48Z","archived":false,"owner":{"login":"lissy93","name":"Alicia Sykes","type":"User","url":"https://github.com/lissy93","location":"London, UK","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "25d0194e27bb879c",
-"updatedAt": "2026-12-30T00:10:37.430Z",
+"contentHash": "d9a2b39ff552b859",
+"updatedAt": "2026-12-30T00:46:23.025Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-30T00:10:37.430Z"
+"generatedAt": "2026-12-30T00:46:23.025Z"
 }

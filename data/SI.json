@@ -5,7 +5,7 @@
 "country": {"code":"SI","name":"Slovenia","slug":"slovenia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":238,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":119,"terms":220,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":238,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":122,"terms":220,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpvcvQ","name":"Strata","nameWithOwner":"Niko1221/Strata","url":"https://github.com/Niko1221/Strata","description":"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.","stars":71462,"forks":8012,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2026-09-24T16:40:20Z","pushedAt":"2026-12-29T20:57:27Z","archived":false,"owner":{"login":"Niko1221","name":"Niko Veit","type":"User","url":"https://github.com/Niko1221","location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTg4NjEyNzY=","name":"python-cheatsheet","nameWithOwner":"gto76/python-cheatsheet","url":"https://github.com/gto76/python-cheatsheet","description":"Comprehensive Python Cheatsheet","stars":39146,"forks":6687,"primaryLanguage":"Python","license":null,"createdAt":"2018-01-25T04:16:53Z","pushedAt":"2026-07-29T14:56:37Z","archived":false,"owner":{"login":"gto76","name":"Jure Šorn","type":"User","url":"https://github.com/gto76","location":"Ljubljana","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4ODk4NTA4Ng==","name":"emmy","nameWithOwner":"xlab-si/emmy","url":"https://github.com/xlab-si/emmy","description":"Library for zero-knowledge proof based applications (like anonymous credentials)","stars":239,"forks":55,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2017-04-21T13:10:58Z","pushedAt":"2022-11-25T08:04:49Z","archived":false,"owner":{"login":"xlab-si","name":"XLAB d.o.o.","type":"Organization","url":"https://github.com/xlab-si","location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"},
   {"rank":100,"id":"R_kgDONwKB3g","name":"lazy-idea","nameWithOwner":"cufarvid/lazy-idea","url":"https://github.com/cufarvid/lazy-idea","description":"LazyVim key mappings for JetBrains IDEs. Making IdeaVim feel like home.","stars":238,"forks":30,"primaryLanguage":"Vim Script","license":{"spdxId":"NOASSERTION"},"createdAt":"2025-01-27T10:08:00Z","pushedAt":"2026-11-30T18:10:23Z","archived":false,"owner":{"login":"cufarvid","name":"Vid Čufar","type":"User","url":"https://github.com/cufarvid","location":"Ljubljana, Slovenia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "b68035df647e58a4",
-"updatedAt": "2026-12-30T00:10:37.430Z",
+"contentHash": "8f687bfef837e43f",
+"updatedAt": "2026-12-30T00:46:23.025Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-30T00:10:37.430Z"
+"generatedAt": "2026-12-30T00:46:23.025Z"
 }

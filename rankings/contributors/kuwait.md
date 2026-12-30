@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx · 35 followers</sub></td>
+<td><a href="https://github.com/asjrx"><img src="https://avatars.githubusercontent.com/u/289467706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asjrx"><b>Ahmad Rashed</b></a><br><sub>&#64;asjrx · 36 followers</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">157</td>
 <td align="right">0</td>
@@ -1049,8 +1049,8 @@
 | 213 | [Sania sohail](https://github.com/sania-tech) <sub>&#64;sania-tech</sub> | **48** | 36 | 9 | 0 | 0 |
 | 214 | [Ashwin Pires](https://github.com/piresashwin) <sub>&#64;piresashwin</sub> | **48** | 36 | 0 | 0 | 0 |
 | 215 | [gmshaik](https://github.com/ghousekw) <sub>&#64;ghousekw</sub> | **48** | 28 | 4 | 0 | 0 |
-| 216 | [Yasmeen Alorbani](https://github.com/yasmeen-alorbani) <sub>&#64;yasmeen-alorbani</sub> | **47** | 44 | 0 | 0 | 0 |
-| 217 | [Anton Betten](https://github.com/abetten) <sub>&#64;abetten</sub> | **46** | 46 | 0 | 0 | 0 |
+| 216 | [Anton Betten](https://github.com/abetten) <sub>&#64;abetten</sub> | **47** | 47 | 0 | 0 | 0 |
+| 217 | [Yasmeen Alorbani](https://github.com/yasmeen-alorbani) <sub>&#64;yasmeen-alorbani</sub> | **47** | 44 | 0 | 0 | 0 |
 | 218 | [Mohammad Salahi](https://github.com/m-salahi) <sub>&#64;m-salahi</sub> | **46** | 41 | 0 | 0 | 0 |
 | 219 | [K.Abishek](https://github.com/Xenodude23) <sub>&#64;Xenodude23</sub> | **46** | 34 | 0 | 0 | 0 |
 | 220 | [mohsin iqbal](https://github.com/mohsiniqbalcui) <sub>&#64;mohsiniqbalcui</sub> | **46** | 21 | 11 | 0 | 0 |

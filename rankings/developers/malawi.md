@@ -487,8 +487,8 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/developer-nkosi"><img src="https://avatars.githubusercontent.com/u/186929326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-nkosi"><b>Novus-Code</b></a><br><sub>&#64;developer-nkosi</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">18</td>
+<td align="right"><b>48</b></td>
+<td align="right">12</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
@@ -918,7 +918,7 @@
 | 276 | [jkumwenda](https://github.com/jkumwenda) <sub>&#64;jkumwenda</sub> | **10** | 46 | <sub>Malawi</sub> |
 | 277 | [PATRICK PHANDERA](https://github.com/patrickphandera) <sub>&#64;patrickphandera</sub> | **10** | 36 | <sub>LIlongwe</sub> |
 | 278 | [Evance](https://github.com/evancechapuma) <sub>&#64;evancechapuma</sub> | **10** | 35 | <sub>Malawi</sub> |
-| 279 | [Rabecca Mulinda](https://github.com/beckymlinda) <sub>&#64;beckymlinda</sub> | **10** | 29 | <sub>Lilongwe</sub> |
+| 279 | [Rabecca Mulinda](https://github.com/beckymlinda) <sub>&#64;beckymlinda</sub> | **10** | 30 | <sub>Lilongwe</sub> |
 | 280 | [Aku](https://github.com/mooshcat07) <sub>&#64;mooshcat07</sub> | **10** | 28 | <sub>Malawi, Lilongwe</sub> |
 | 281 | [Onesimus Kalindawalo](https://github.com/onesimuskalindawalo) <sub>&#64;onesimuskalindawalo</sub> | **10** | 26 | <sub>Lilongwe</sub> |
 | 282 | [Amelia Taylor](https://github.com/avtaylor) <sub>&#64;avtaylor</sub> | **10** | 23 | <sub>Malawi</sub> |

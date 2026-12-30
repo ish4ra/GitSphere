@@ -795,20 +795,20 @@
 | 161 | [Tal](https://github.com/mrT23) <sub>&#64;mrT23</sub> | **150** | 37 | <sub>Tel Aviv</sub> |
 | 162 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **149** | 23 | <sub>Haifa, Israel</sub> |
 | 163 | [Nir Gazit](https://github.com/nirga) <sub>&#64;nirga</sub> | **148** | 46 | <sub>Israel</sub> |
-| 164 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **147** | 3 | <sub>Israel</sub> |
-| 165 | [Jossef Kadouri](https://github.com/jossef) <sub>&#64;jossef</sub> | **146** | 67 | <sub>Tel Aviv, Israel</sub> |
-| 166 | [Zvi Mints](https://github.com/ZviMints) <sub>&#64;ZviMints</sub> | **146** | 36 | <sub>Israel</sub> |
-| 167 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **145** | 11 | <sub>Israel</sub> |
-| 168 | [Yoav Ram](https://github.com/yoavram) <sub>&#64;yoavram</sub> | **144** | 176 | <sub>Israel</sub> |
-| 169 | [Adam Goldschmidt](https://github.com/AdamGold) <sub>&#64;AdamGold</sub> | **144** | 65 | <sub>Israel</sub> |
-| 170 | [David Yahalomi](https://github.com/davidyaha) <sub>&#64;davidyaha</sub> | **142** | 87 | <sub>Tel Aviv</sub> |
-| 171 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **140** | 83 | <sub>Tel-Aviv, Israel</sub> |
-| 172 | [Tomer Shalev](https://github.com/HendrixString) <sub>&#64;HendrixString</sub> | **140** | 27 | <sub>Israel</sub> |
-| 173 | [Felix Kreuk](https://github.com/felixkreuk) <sub>&#64;felixkreuk</sub> | **140** | 21 | <sub>Israel</sub> |
+| 164 | [Jossef Kadouri](https://github.com/jossef) <sub>&#64;jossef</sub> | **146** | 67 | <sub>Tel Aviv, Israel</sub> |
+| 165 | [Zvi Mints](https://github.com/ZviMints) <sub>&#64;ZviMints</sub> | **146** | 36 | <sub>Israel</sub> |
+| 166 | [Yoav Ram](https://github.com/yoavram) <sub>&#64;yoavram</sub> | **144** | 176 | <sub>Israel</sub> |
+| 167 | [Adam Goldschmidt](https://github.com/AdamGold) <sub>&#64;AdamGold</sub> | **144** | 65 | <sub>Israel</sub> |
+| 168 | [David Yahalomi](https://github.com/davidyaha) <sub>&#64;davidyaha</sub> | **142** | 87 | <sub>Tel Aviv</sub> |
+| 169 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **142** | 3 | <sub>Israel</sub> |
+| 170 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **140** | 83 | <sub>Tel-Aviv, Israel</sub> |
+| 171 | [Tomer Shalev](https://github.com/HendrixString) <sub>&#64;HendrixString</sub> | **140** | 27 | <sub>Israel</sub> |
+| 172 | [Felix Kreuk](https://github.com/felixkreuk) <sub>&#64;felixkreuk</sub> | **140** | 21 | <sub>Israel</sub> |
+| 173 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **140** | 11 | <sub>Israel</sub> |
 | 174 | [Yaniv Efraim](https://github.com/yanivefraim) <sub>&#64;yanivefraim</sub> | **139** | 175 | <sub>Israel</sub> |
 | 175 | [Matan Dobrushin](https://github.com/matandobr) <sub>&#64;matandobr</sub> | **139** | 22 | <sub>Israel</sub> |
 | 176 | [Itay Almog](https://github.com/Itay2805) <sub>&#64;Itay2805</sub> | **138** | 62 | <sub>Israel</sub> |
-| 177 | [Aviram Hassan](https://github.com/aviramha) <sub>&#64;aviramha</sub> | **137** | 100 | <sub>Tel Aviv, Israel</sub> |
+| 177 | [Aviram Hassan](https://github.com/aviramha) <sub>&#64;aviramha</sub> | **137** | 101 | <sub>Tel Aviv, Israel</sub> |
 | 178 | [Shlomi Assaf](https://github.com/shlomiassaf) <sub>&#64;shlomiassaf</sub> | **136** | 107 | <sub>Haifa, Israel</sub> |
 | 179 | [Ori](https://github.com/orikad) <sub>&#64;orikad</sub> | **136** | 24 | <sub>Israel</sub> |
 | 180 | [Guy](https://github.com/guy-4444) <sub>&#64;guy-4444</sub> | **135** | 227 | <sub>Tel Aviv, Israel</sub> |
@@ -1579,7 +1579,7 @@
 | 921 | [Diego Iastrubni](https://github.com/diegoiast) <sub>&#64;diegoiast</sub> | **30** | 49 | <sub>Israel</sub> |
 | 922 | [Idan Maman](https://github.com/idanmaman2) <sub>&#64;idanmaman2</sub> | **30** | 48 | <sub>Jerusalem, Israel</sub> |
 | 923 | [Amit Yahav](https://github.com/amityahav) <sub>&#64;amityahav</sub> | **30** | 42 | <sub>Tel Aviv, Israel</sub> |
-| 924 | [Creotip](https://github.com/creotip) <sub>&#64;creotip</sub> | **30** | 38 | <sub>Hadera, Israel</sub> |
+| 924 | [Creotip](https://github.com/creotip) <sub>&#64;creotip</sub> | **30** | 39 | <sub>Hadera, Israel</sub> |
 | 925 | [Danni Moiseyev](https://github.com/danni-m) <sub>&#64;danni-m</sub> | **30** | 38 | <sub>Tel Aviv</sub> |
 | 926 | [Simon Karasik](https://github.com/minotru) <sub>&#64;minotru</sub> | **30** | 32 | <sub>Israel, Tel-Aviv</sub> |
 | 927 | [Ido Avraham](https://github.com/idoavrah) <sub>&#64;idoavrah</sub> | **30** | 30 | <sub>Tel-Aviv, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

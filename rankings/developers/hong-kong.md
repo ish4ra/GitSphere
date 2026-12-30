@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/louislam"><img src="https://avatars.githubusercontent.com/u/1336778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louislam"><b>Louis Lam</b></a><br><sub>&#64;louislam</sub></td>
-<td align="right"><b>3,755</b></td>
+<td align="right"><b>3,754</b></td>
 <td align="right">61</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -937,14 +937,14 @@
 | 295 | [Siyan Dong](https://github.com/siyandong) <sub>&#64;siyandong</sub> | **143** | 55 | <sub>HKSAR</sub> |
 | 296 | [Raghu Saxena](https://github.com/ckcr4lyf) <sub>&#64;ckcr4lyf</sub> | **142** | 121 | <sub>Hong Kong</sub> |
 | 297 | [Deen](https://github.com/caibirdme) <sub>&#64;caibirdme</sub> | **142** | 65 | <sub>HongKong</sub> |
-| 298 | [Jas](https://github.com/jin-s13) <sub>&#64;jin-s13</sub> | **142** | 38 | <sub>Hong Kong</sub> |
+| 298 | [Jas](https://github.com/jin-s13) <sub>&#64;jin-s13</sub> | **142** | 39 | <sub>Hong Kong</sub> |
 | 299 | [Yi Ma](https://github.com/yimaeecs) <sub>&#64;yimaeecs</sub> | **142** | 1 | <sub>Hong Kong</sub> |
 | 300 | [Eric Long](https://github.com/hack3ric) <sub>&#64;hack3ric</sub> | **141** | 153 | <sub>Hong Kong</sub> |
-| 301 | [ChenxinAn](https://github.com/ChenxinAn-fdu) <sub>&#64;ChenxinAn-fdu</sub> | **141** | 17 | <sub>Hong Kong</sub> |
-| 302 | [Daisy Gao](https://github.com/daisygao) <sub>&#64;daisygao</sub> | **141** | 5 | <sub>Hong Kong</sub> |
-| 303 | [MilkSU](https://github.com/MilkSU-Official) <sub>&#64;MilkSU-Official</sub> | **140** | 38 | <sub>Hong Kong</sub> |
-| 304 | [Junxue Zhang](https://github.com/snowzjx) <sub>&#64;snowzjx</sub> | **140** | 29 | <sub>Hong Kong</sub> |
-| 305 | [Litao Zhou](https://github.com/ltzone) <sub>&#64;ltzone</sub> | **140** | 28 | <sub>Hong Kong</sub> |
+| 301 | [Daisy Gao](https://github.com/daisygao) <sub>&#64;daisygao</sub> | **141** | 5 | <sub>Hong Kong</sub> |
+| 302 | [MilkSU](https://github.com/MilkSU-Official) <sub>&#64;MilkSU-Official</sub> | **140** | 38 | <sub>Hong Kong</sub> |
+| 303 | [Junxue Zhang](https://github.com/snowzjx) <sub>&#64;snowzjx</sub> | **140** | 29 | <sub>Hong Kong</sub> |
+| 304 | [Litao Zhou](https://github.com/ltzone) <sub>&#64;ltzone</sub> | **140** | 28 | <sub>Hong Kong</sub> |
+| 305 | [ChenxinAn](https://github.com/ChenxinAn-fdu) <sub>&#64;ChenxinAn-fdu</sub> | **140** | 17 | <sub>Hong Kong</sub> |
 | 306 | [Louis Law, louiscklaw](https://github.com/louiscklaw) <sub>&#64;louiscklaw</sub> | **139** | 1,137 | <sub>Hong Kong</sub> |
 | 307 | [VoldeSec](https://github.com/VoldeSec) <sub>&#64;VoldeSec</sub> | **139** | 18 | <sub>Hong Kong</sub> |
 | 308 | [Philip R. Zhang](https://github.com/rphilipzhang) <sub>&#64;rphilipzhang</sub> | **138** | 128 | <sub>Hong Kong, Beijing, Shenzhen</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
