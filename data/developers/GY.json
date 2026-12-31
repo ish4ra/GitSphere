@@ -5,12 +5,12 @@
 "country": {"code":"GY","name":"Guyana","slug":"guyana"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":287,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":33,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":287,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":36,"terms":36,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOChuFNw","login":"evboMC","name":"𝔃ach / 𝓿ice","url":"https://github.com/evboMC","avatarUrl":"https://avatars.githubusercontent.com/u/169575735?s=80&v=4","followers":537,"publicRepos":1,"location":"( ୨୧ ) southpark area or homestuck area but mostly w/ friends","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":2,"id":"U_kgDOBkSgyA","login":"Valmpyre","name":"🎴 Val/ Vix","url":"https://github.com/Valmpyre","avatarUrl":"https://avatars.githubusercontent.com/u/105160904?s=80&v=4","followers":525,"publicRepos":0,"location":"Safe: Move around atm ✛ 18+: W/ friends!","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
-  {"rank":3,"id":"U_kgDODNjxeA","login":"invis-knight","name":"satoru ! (─ ‿ ─)","url":"https://github.com/invis-knight","avatarUrl":"https://avatars.githubusercontent.com/u/215544184?s=80&v=4","followers":426,"publicRepos":0,"location":"一緒 . often at mcyt hill or w/ friends","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
-  {"rank":4,"id":"U_kgDOC10YxQ","login":"the-divine-feminine","name":"saiko","url":"https://github.com/the-divine-feminine","avatarUrl":"https://avatars.githubusercontent.com/u/190650565?s=80&v=4","followers":399,"publicRepos":2,"location":"docks ⠀⠀ down spawn ⠀⠀w/ friends","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
+  {"rank":3,"id":"U_kgDODNjxeA","login":"invis-knight","name":"satoru ! (─ ‿ ─)","url":"https://github.com/invis-knight","avatarUrl":"https://avatars.githubusercontent.com/u/215544184?s=80&v=4","followers":428,"publicRepos":0,"location":"一緒 . often at mcyt hill or w/ friends","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
+  {"rank":4,"id":"U_kgDOC10YxQ","login":"the-divine-feminine","name":"saiko","url":"https://github.com/the-divine-feminine","avatarUrl":"https://avatars.githubusercontent.com/u/190650565?s=80&v=4","followers":399,"publicRepos":2,"location":"docks ⠀⠀ down spawn ⠀⠀w/ friends","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":5,"id":"U_kgDODL4Qaw","login":"frillette","name":"ᶠʳⁱˡˡʸ","url":"https://github.com/frillette","avatarUrl":"https://avatars.githubusercontent.com/u/213782635?s=80&v=4","followers":281,"publicRepos":0,"location":"𝘔𝘏𝘈 𝘢𝘳𝘦𝘢, 𝘸/ 𝘧𝘳𝘪𝘦𝘯𝘥𝘴, 𝘢𝘯𝘥, 𝘰𝘳 𝘈𝘭𝘰𝘯𝘦 𝘪𝘯 𝘯𝘰𝘯 𝘤𝘳𝘰𝘸𝘥𝘦𝘥 𝘴𝘱𝘢𝘤𝘦𝘴","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":6,"id":"U_kgDODMOvwQ","login":"don-sonnellino","name":"lenna (len)","url":"https://github.com/don-sonnellino","avatarUrl":"https://avatars.githubusercontent.com/u/214151105?s=80&v=4","followers":258,"publicRepos":1,"location":"usually with bf , friends , or below bakery !!","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
   {"rank":7,"id":"U_kgDOCUTe1Q","login":"xbze3","name":"Ezra Minty","url":"https://github.com/xbze3","avatarUrl":"https://avatars.githubusercontent.com/u/155508437?s=80&v=4","followers":229,"publicRepos":25,"location":"Guyana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -295,8 +295,8 @@
   {"rank":286,"id":"MDQ6VXNlcjI0ODM2OTg0","login":"YBcode","name":"Yerrodin Bowen","url":"https://github.com/YBcode","avatarUrl":"https://avatars.githubusercontent.com/u/24836984?s=80&v=4","followers":0,"publicRepos":0,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":287,"id":"U_kgDOEgPF9w","login":"zenjae","name":"Renée","url":"https://github.com/zenjae","avatarUrl":"https://avatars.githubusercontent.com/u/302237175?s=80&v=4","followers":0,"publicRepos":0,"location":"Georgetown, Guyana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "3e730f23aaa8a6ff",
-"updatedAt": "2026-12-31T13:39:45.830Z",
+"contentHash": "b16289a8d2ac7309",
+"updatedAt": "2026-12-31T14:23:36.971Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-31T13:39:45.830Z"
+"generatedAt": "2026-12-31T14:23:36.971Z"
 }

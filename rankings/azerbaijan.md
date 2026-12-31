@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;25k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;26k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AZ.json">JSON</a>
 
 </div>
 
@@ -80,45 +80,45 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/r14dd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r14dd/patent"><b>r14dd/patent</b></a><br><sub>A prior-art search for your code ideas — has this dev tool already been shipped?</sub></td>
-<td align="right"><b>572</b></td>
-<td align="right">24</td>
+<td><img src="https://github.com/logicclient9921.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logicclient9921/valhalla-ubermod"><b>logicclient9921/valhalla-ubermod</b></a><br><sub>Valhalla Ubermod is a multi-effects plugin for Windows audio production. Includes modulated delay, chorus and reverb al…</sub></td>
+<td align="right"><b>585</b></td>
+<td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/redcell"><b>martian56/redcell</b></a><br><sub>AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the rep…</sub></td>
-<td align="right"><b>565</b></td>
-<td align="right">199</td>
-<td>Python</td>
+<td><img src="https://github.com/reporockgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reporockgrey/izotope-rx-11-elements"><b>reporockgrey/izotope-rx-11-elements</b></a><br><sub>iZotope Rx 11 Elements is an audio repair toolkit for Windows editors. Includes Breath Control, Repair Assistant and Mu…</sub></td>
+<td align="right"><b>580</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/reporockgrey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reporockgrey/izotope-rx-11-elements"><b>reporockgrey/izotope-rx-11-elements</b></a><br><sub>iZotope Rx 11 Elements is an audio repair toolkit for Windows editors. Includes Breath Control, Repair Assistant and Mu…</sub></td>
-<td align="right"><b>531</b></td>
+<td><img src="https://github.com/Adelcarvalho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adelcarvalho/u-he-zebra-2"><b>Adelcarvalho/u-he-zebra-2</b></a><br><sub>u-he Zebra 2 is the German company&#39;s modular synthesiser for sound designers, pairing wired comb-based oscillators with…</sub></td>
+<td align="right"><b>579</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/Adelcarvalho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adelcarvalho/u-he-zebra-2"><b>Adelcarvalho/u-he-zebra-2</b></a><br><sub>u-he Zebra 2 is the German company&#39;s modular synthesiser for sound designers, pairing wired comb-based oscillators with…</sub></td>
-<td align="right"><b>521</b></td>
+<td><img src="https://github.com/corefastrain507.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corefastrain507/arturia-prophet-v"><b>corefastrain507/arturia-prophet-v</b></a><br><sub>Arturia Prophet V is a software synthesizer that combines emulations of the Prophet-5 and Prophet-VS into one instrumen…</sub></td>
+<td align="right"><b>574</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/corefastrain507.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corefastrain507/arturia-prophet-v"><b>corefastrain507/arturia-prophet-v</b></a><br><sub>Arturia Prophet V is a software synthesizer that combines emulations of the Prophet-5 and Prophet-VS into one instrumen…</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">0</td>
+<td><img src="https://github.com/r14dd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r14dd/patent"><b>r14dd/patent</b></a><br><sub>A prior-art search for your code ideas — has this dev tool already been shipped?</sub></td>
+<td align="right"><b>570</b></td>
+<td align="right">24</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/logicclient9921.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/logicclient9921/valhalla-ubermod"><b>logicclient9921/valhalla-ubermod</b></a><br><sub>Valhalla Ubermod is a multi-effects plugin for Windows audio production. Includes modulated delay, chorus and reverb al…</sub></td>
-<td align="right"><b>507</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/martian56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martian56/redcell"><b>martian56/redcell</b></a><br><sub>AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the rep…</sub></td>
+<td align="right"><b>565</b></td>
+<td align="right">199</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 23 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
-| Rust | 9 | ███▏ | 4.4k | #6 <a href="https://github.com/lisastepanov/east-west-silk-world">lisastepanov/east-west-silk-world</a> |
+| Rust | 9 | ███▏ | 4.7k | #6 <a href="https://github.com/lisastepanov/east-west-silk-world">lisastepanov/east-west-silk-world</a> |
 | C# | 9 | ███▏ | 898 | #19 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | TypeScript | 8 | ██▊ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
 | No language detected | 8 | ██▊ | 873 | #22 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |

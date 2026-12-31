@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Xithrius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xithrius/twitch-tui"><b>Xithrius/twitch-tui</b></a><br><sub>Twitch chat in the terminal.</sub></td>
-<td align="right"><b>639</b></td>
+<td align="right"><b>640</b></td>
 <td align="right">48</td>
 <td>Rust</td>
 </tr>

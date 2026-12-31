@@ -347,8 +347,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
-<td align="right"><b>618</b></td>
-<td align="right">114</td>
+<td align="right"><b>621</b></td>
+<td align="right">115</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
-<td align="right"><b>584</b></td>
-<td align="right">47</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><img src="https://github.com/mrshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrshu/github-statuses"><b>mrshu/github-statuses</b></a><br><sub>The &quot;Missing GitHub Status Page&quot; -- a Flat Data attempt at historically documenting GitHub statuses</sub></td>
 <td align="right"><b>584</b></td>
 <td align="right">28</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
+<td align="right"><b>583</b></td>
+<td align="right">47</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>

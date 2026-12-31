@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420</sub></td>
-<td align="right"><b>473</b></td>
-<td align="right">9</td>
-<td><sub>Riyadh, Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/u0pattern"><img src="https://avatars.githubusercontent.com/u/21009276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/u0pattern"><b>Mohammed</b></a><br><sub>&#64;u0pattern</sub></td>
 <td align="right"><b>472</b></td>
 <td align="right">60</td>
 <td><sub>Kingdom Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420</sub></td>
+<td align="right"><b>472</b></td>
+<td align="right">9</td>
+<td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/mo9a7i"><img src="https://avatars.githubusercontent.com/u/1753262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mo9a7i"><b>Mohannad Faihan Otaibi</b></a><br><sub>&#64;mo9a7i</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">53</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
@@ -1679,7 +1679,7 @@
 | Riyadh Saudi Arabia | 6 | ▏ | #106 <a href="https://github.com/rayed">&#64;rayed</a> |
 | Makkah | 5 | ▏ | #379 <a href="https://github.com/mikbalarikan">&#64;mikbalarikan</a> |
 | Mecca | 4 | ▏ | #9 <a href="https://github.com/amoola1992">&#64;amoola1992</a> |
-| Kingdom Saudi Arabia | 4 | ▏ | #20 <a href="https://github.com/u0pattern">&#64;u0pattern</a> |
+| Kingdom Saudi Arabia | 4 | ▏ | #19 <a href="https://github.com/u0pattern">&#64;u0pattern</a> |
 | KAUST | 3 | ▏ | #139 <a href="https://github.com/dmitrii-khizbullin">&#64;dmitrii-khizbullin</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

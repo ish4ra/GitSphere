@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/shlomif"><img src="https://avatars.githubusercontent.com/u/3150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shlomif"><b>Shlomi Fish</b></a><br><sub>&#64;shlomif</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">984</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/barakplasma"><img src="https://avatars.githubusercontent.com/u/62937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barakplasma"><b>Michael Salaverry</b></a><br><sub>&#64;barakplasma</sub></td>
 <td align="right"><b>399</b></td>
-<td align="right">273</td>
+<td align="right">274</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
@@ -361,14 +361,14 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/talgalili"><img src="https://avatars.githubusercontent.com/u/976006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talgalili"><b>Tal Galili</b></a><br><sub>&#64;talgalili</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">78</td>
 <td><sub>Tel aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/thedrow"><img src="https://avatars.githubusercontent.com/u/48936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedrow"><b>Omer Katz</b></a><br><sub>&#64;thedrow</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">511</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1014,13 +1014,13 @@
 | 372 | [Eyal Cohen](https://github.com/eyalcohen4) <sub>&#64;eyalcohen4</sub> | **72** | 117 | <sub>Israel</sub> |
 | 373 | [Yuri Prezument](https://github.com/yprez) <sub>&#64;yprez</sub> | **72** | 60 | <sub>Israel</sub> |
 | 374 | [Olexandr Shalakhin](https://github.com/shalakhin) <sub>&#64;shalakhin</sub> | **72** | 59 | <sub>Israel, Tel Aviv Yafo</sub> |
-| 375 | [Eilay Yosfan](https://github.com/YosfanEilay) <sub>&#64;YosfanEilay</sub> | **72** | 3 | <sub>Israel</sub> |
-| 376 | [adi-works](https://github.com/adi-works) <sub>&#64;adi-works</sub> | **72** | 0 | <sub>Tel Aviv</sub> |
-| 377 | [Nathan Krasney](https://github.com/NathanKr) <sub>&#64;NathanKr</sub> | **71** | 417 | <sub>Israel</sub> |
-| 378 | [Léo Hakim](https://github.com/0i0) <sub>&#64;0i0</sub> | **71** | 69 | <sub>Tel-Aviv, Israel</sub> |
-| 379 | [Shachar](https://github.com/ShaMan123) <sub>&#64;ShaMan123</sub> | **71** | 54 | <sub>Israel</sub> |
-| 380 | [Or Carmi](https://github.com/liiight) <sub>&#64;liiight</sub> | **71** | 29 | <sub>Israel</sub> |
-| 381 | [David Lev](https://github.com/david-lev) <sub>&#64;david-lev</sub> | **71** | 17 | <sub>Israel</sub> |
+| 375 | [David Lev](https://github.com/david-lev) <sub>&#64;david-lev</sub> | **72** | 17 | <sub>Israel</sub> |
+| 376 | [Eilay Yosfan](https://github.com/YosfanEilay) <sub>&#64;YosfanEilay</sub> | **72** | 3 | <sub>Israel</sub> |
+| 377 | [adi-works](https://github.com/adi-works) <sub>&#64;adi-works</sub> | **72** | 0 | <sub>Tel Aviv</sub> |
+| 378 | [Nathan Krasney](https://github.com/NathanKr) <sub>&#64;NathanKr</sub> | **71** | 417 | <sub>Israel</sub> |
+| 379 | [Léo Hakim](https://github.com/0i0) <sub>&#64;0i0</sub> | **71** | 69 | <sub>Tel-Aviv, Israel</sub> |
+| 380 | [Shachar](https://github.com/ShaMan123) <sub>&#64;ShaMan123</sub> | **71** | 54 | <sub>Israel</sub> |
+| 381 | [Or Carmi](https://github.com/liiight) <sub>&#64;liiight</sub> | **71** | 29 | <sub>Israel</sub> |
 | 382 | [Arbel I.](https://github.com/arbel03) <sub>&#64;arbel03</sub> | **71** | 15 | <sub>Israel</sub> |
 | 383 | [TinyTech](https://github.com/tinyopsec) <sub>&#64;tinyopsec</sub> | **71** | 0 | <sub>Atlantis / Tel Aviv</sub> |
 | 384 | [Joshua Rubin](https://github.com/joshuarubin) <sub>&#64;joshuarubin</sub> | **70** | 187 | <sub>Tel Aviv, Israel</sub> |

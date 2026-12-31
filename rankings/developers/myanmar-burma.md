@@ -919,7 +919,7 @@
 | 277 | [Htet Ah Yan](https://github.com/htetahyan) <sub>&#64;htetahyan</sub> | **26** | 19 | <sub>yangon</sub> |
 | 278 | [Kyawye Thu](https://github.com/kyawyethu-u) <sub>&#64;kyawyethu-u</sub> | **26** | 16 | <sub>Myanmar</sub> |
 | 279 | [Aung Sitt Khaing](https://github.com/Aungsittkhaing) <sub>&#64;Aungsittkhaing</sub> | **25** | 85 | <sub>Yangon Myanmar</sub> |
-| 280 | [Ye Thu Aung](https://github.com/yethuaungptu) <sub>&#64;yethuaungptu</sub> | **25** | 59 | <sub>Pathein, Ayeyawaddy, Myanmar</sub> |
+| 280 | [Ye Thu Aung](https://github.com/yethuaungptu) <sub>&#64;yethuaungptu</sub> | **25** | 60 | <sub>Pathein, Ayeyawaddy, Myanmar</sub> |
 | 281 | [Retro](https://github.com/retrouser955) <sub>&#64;retrouser955</sub> | **25** | 46 | <sub>Yangon, Myanmar</sub> |
 | 282 | [Naing Linn Phyo](https://github.com/nainglinnphyo) <sub>&#64;nainglinnphyo</sub> | **25** | 38 | <sub>Yangon</sub> |
 | 283 | [bominsoe.dev](https://github.com/bominsoedev) <sub>&#64;bominsoedev</sub> | **25** | 36 | <sub>Yangon</sub> |
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,291 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 106 of 161 in round 1.
+- Organizations are excluded. 2,294 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 109 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Rzva03"><img src="https://avatars.githubusercontent.com/u/75653961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rzva03"><b>Víctor Rodríguez</b></a><br><sub>&#64;Rzva03</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">32</td>
 <td><sub>Oaxaca, México</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

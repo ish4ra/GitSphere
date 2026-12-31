@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/erlend-sh"><img src="https://avatars.githubusercontent.com/u/583842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erlend-sh"><b>Erlend Sogge Heggen</b></a><br><sub>&#64;erlend-sh</sub></td>
 <td align="right"><b>412</b></td>
-<td align="right">127</td>
+<td align="right">128</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
@@ -570,16 +570,16 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/andersevenrud"><img src="https://avatars.githubusercontent.com/u/161548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andersevenrud"><b>Anders Evenrud</b></a><br><sub>&#64;andersevenrud</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">128</td>
+<td><a href="https://github.com/jurchiks33"><img src="https://avatars.githubusercontent.com/u/111147249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurchiks33"><b>Juris Slisans</b></a><br><sub>&#64;jurchiks33</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">58</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/jurchiks33"><img src="https://avatars.githubusercontent.com/u/111147249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurchiks33"><b>Juris Slisans</b></a><br><sub>&#64;jurchiks33</sub></td>
+<td><a href="https://github.com/andersevenrud"><img src="https://avatars.githubusercontent.com/u/161548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andersevenrud"><b>Anders Evenrud</b></a><br><sub>&#64;andersevenrud</sub></td>
 <td align="right"><b>405</b></td>
-<td align="right">58</td>
+<td align="right">128</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/Starefossen"><img src="https://avatars.githubusercontent.com/u/968267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Starefossen"><b>Hans Kristian Flaatten</b></a><br><sub>&#64;Starefossen</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">290</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -1408,7 +1408,7 @@
 | --: | :-- | --: | --: | :-- |
 | 751 | [Per Buer](https://github.com/perbu) <sub>&#64;perbu</sub> | **59** | 0 | <sub>Oslo</sub> |
 | 752 | [Lars Tobias Skjong-Børsting](https://github.com/larstobi) <sub>&#64;larstobi</sub> | **58** | 133 | <sub>Oslo, Norway</sub> |
-| 753 | [HASAN AHAMED](https://github.com/LitHaxor) <sub>&#64;LitHaxor</sub> | **58** | 108 | <sub>Oslo, Norway</sub> |
+| 753 | [HASAN AHAMED](https://github.com/LitHaxor) <sub>&#64;LitHaxor</sub> | **58** | 110 | <sub>Oslo, Norway</sub> |
 | 754 | [Njal Karevoll](https://github.com/nkvoll) <sub>&#64;nkvoll</sub> | **58** | 77 | <sub>Voss, Norway</sub> |
 | 755 | [Andreas Gangsø](https://github.com/andreasgangso) <sub>&#64;andreasgangso</sub> | **58** | 76 | <sub>Moss, Norway</sub> |
 | 756 | [Fredrik Bakken](https://github.com/FredrikBakken) <sub>&#64;FredrikBakken</sub> | **58** | 66 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

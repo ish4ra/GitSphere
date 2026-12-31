@@ -842,12 +842,12 @@
 | 208 | [Slavomir Hudak](https://github.com/besnik) <sub>&#64;besnik</sub> | **43** | 13 | <sub>Bratislava, Slovakia</sub> |
 | 209 | [Michal Jemala](https://github.com/michaljemala) <sub>&#64;michaljemala</sub> | **42** | 60 | <sub>Bratislava, Slovakia</sub> |
 | 210 | [Charlie](https://github.com/0Charliecat) <sub>&#64;0Charliecat</sub> | **42** | 54 | <sub>Bratislava</sub> |
-| 211 | [Hamper](https://github.com/teoobarca) <sub>&#64;teoobarca</sub> | **42** | 54 | <sub>Košice, Slovakia</sub> |
-| 212 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **42** | 46 | <sub>Bratislava, Slovakia</sub> |
-| 213 | [citruslee](https://github.com/citruslee) <sub>&#64;citruslee</sub> | **42** | 32 | <sub>Bratislava, Slovakia</sub> |
-| 214 | [Adam Stipak](https://github.com/newPOPE) <sub>&#64;newPOPE</sub> | **42** | 31 | <sub>Bratislava, Slovakia</sub> |
-| 215 | [Dávid Kopnický](https://github.com/KopnickyDavid) <sub>&#64;KopnickyDavid</sub> | **42** | 28 | <sub>Slovakia</sub> |
-| 216 | [Adam Kiss](https://github.com/adamkiss) <sub>&#64;adamkiss</sub> | **41** | 140 | <sub>Slovakia</sub> |
+| 211 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **42** | 46 | <sub>Bratislava, Slovakia</sub> |
+| 212 | [citruslee](https://github.com/citruslee) <sub>&#64;citruslee</sub> | **42** | 32 | <sub>Bratislava, Slovakia</sub> |
+| 213 | [Adam Stipak](https://github.com/newPOPE) <sub>&#64;newPOPE</sub> | **42** | 31 | <sub>Bratislava, Slovakia</sub> |
+| 214 | [Dávid Kopnický](https://github.com/KopnickyDavid) <sub>&#64;KopnickyDavid</sub> | **42** | 28 | <sub>Slovakia</sub> |
+| 215 | [Adam Kiss](https://github.com/adamkiss) <sub>&#64;adamkiss</sub> | **41** | 140 | <sub>Slovakia</sub> |
+| 216 | [Hamper](https://github.com/teoobarca) <sub>&#64;teoobarca</sub> | **41** | 55 | <sub>Košice, Slovakia</sub> |
 | 217 | [Valery Kokanov](https://github.com/dehrom) <sub>&#64;dehrom</sub> | **41** | 46 | <sub>Slovakia, Bratislava</sub> |
 | 218 | [Martin Ždila](https://github.com/zdila) <sub>&#64;zdila</sub> | **41** | 44 | <sub>Košice, Slovakia</sub> |
 | 219 | [mike](https://github.com/pilot2254) <sub>&#64;pilot2254</sub> | **41** | 43 | <sub>Slovakia</sub> |

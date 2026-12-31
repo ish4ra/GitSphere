@@ -402,38 +402,38 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/partini"><img src="https://avatars.githubusercontent.com/u/7932995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/partini"><b>Partin Imeri</b></a><br><sub>&#64;partini</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">12</td>
+<td><sub>Prishtine, Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/jimmyhalimi"><img src="https://avatars.githubusercontent.com/u/25245396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jimmyhalimi"><b>Mërgim Halimi</b></a><br><sub>&#64;jimmyhalimi</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td><sub>Pristina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/kushtrimh"><img src="https://avatars.githubusercontent.com/u/10431227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kushtrimh"><b>Kushtrim Hajrizi</b></a><br><sub>&#64;kushtrimh</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">26</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/gjon-h"><img src="https://avatars.githubusercontent.com/u/62395120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjon-h"><b>Gjon Hajdari</b></a><br><sub>&#64;gjon-h</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">19</td>
 <td><sub>Prishtinë, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gezibash"><b>Gezim Basha</b></a><br><sub>&#64;gezibash</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">14</td>
 <td><sub>Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/partini"><img src="https://avatars.githubusercontent.com/u/7932995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/partini"><b>Partin Imeri</b></a><br><sub>&#64;partini</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">12</td>
-<td><sub>Prishtine, Kosovo</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1669,7 +1669,7 @@
 | Prishtina | 131 | ████████ | #1 <a href="https://github.com/vjanz">&#64;vjanz</a> |
 | Pristina | 108 | ██████▋ | #21 <a href="https://github.com/altinukshini">&#64;altinukshini</a> |
 | Kosova | 53 | ███▎ | #44 <a href="https://github.com/ValmirHazeri">&#64;ValmirHazeri</a> |
-| Prishtine | 35 | ██▏ | #59 <a href="https://github.com/partini">&#64;partini</a> |
+| Prishtine | 35 | ██▏ | #55 <a href="https://github.com/partini">&#64;partini</a> |
 | Gjilan | 27 | █▋ | #42 <a href="https://github.com/albeniskerqeli10">&#64;albeniskerqeli10</a> |
 | Prizren | 26 | █▋ | #9 <a href="https://github.com/sallmin">&#64;sallmin</a> |
 | Ferizaj | 20 | █▎ | #66 <a href="https://github.com/prolazydev">&#64;prolazydev</a> |

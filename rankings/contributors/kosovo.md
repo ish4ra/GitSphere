@@ -1504,8 +1504,8 @@
 | 652 | [Altin Thaci](https://github.com/altinthaqi) <sub>&#64;altinthaqi</sub> | **1** | 1 | 0 | 0 | 0 |
 | 653 | [EkoF](https://github.com/Ekrem2311) <sub>&#64;Ekrem2311</sub> | **1** | 1 | 0 | 0 | 0 |
 | 654 | [Vigan](https://github.com/viganzeqiri) <sub>&#64;viganzeqiri</sub> | **1** | 1 | 0 | 0 | 0 |
-| 655 | [Ibrahim Gerbiqi](https://github.com/IbrahimGerbiqi) <sub>&#64;IbrahimGerbiqi</sub> | **1** | 1 | 0 | 0 | 0 |
-| 656 | [Partin Imeri](https://github.com/partini) <sub>&#64;partini</sub> | **1** | 1 | 0 | 0 | 0 |
+| 655 | [Partin Imeri](https://github.com/partini) <sub>&#64;partini</sub> | **1** | 1 | 0 | 0 | 0 |
+| 656 | [Ibrahim Gerbiqi](https://github.com/IbrahimGerbiqi) <sub>&#64;IbrahimGerbiqi</sub> | **1** | 1 | 0 | 0 | 0 |
 | 657 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **1** | 1 | 0 | 0 | 0 |
 | 658 | [Fatjon Paҫarizi](https://github.com/FatjonPacarizi) <sub>&#64;FatjonPacarizi</sub> | **1** | 1 | 0 | 0 | 0 |
 | 659 | [ÆLITA](https://github.com/lyokocode) <sub>&#64;lyokocode</sub> | **1** | 1 | 0 | 0 | 0 |

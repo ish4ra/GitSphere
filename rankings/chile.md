@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/iiroak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iiroak/Kindle-Filler-Disk"><b>iiroak/Kindle-Filler-Disk</b></a></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">43</td>
 <td>PowerShell</td>
 </tr>
@@ -750,7 +750,7 @@
 | HTML | 2 | █▎ | 621 | #69 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 995 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #31 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
-| PowerShell | 1 | ▋ | 592 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
+| PowerShell | 1 | ▋ | 593 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 427 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Dart | 1 | ▋ | 355 | #70 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
 | Lua | 1 | ▋ | 353 | #71 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |

@@ -59,16 +59,16 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">507</td>
+<td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
+<td align="right"><b>409</b></td>
+<td align="right">36</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">36</td>
+<td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">507</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -926,7 +926,7 @@
 | 284 | [Ahmed M. Shaiea](https://github.com/AhmedShaiea) <sub>&#64;AhmedShaiea</sub> | **14** | 220 | <sub>Yemen</sub> |
 | 285 | [eng-somaia](https://github.com/eng-somaia) <sub>&#64;eng-somaia</sub> | **14** | 111 | <sub>Yemen</sub> |
 | 286 | [Abdurhman Redwan](https://github.com/ak01redwan) <sub>&#64;ak01redwan</sub> | **14** | 46 | <sub>Yemen - Mukalla</sub> |
-| 287 | [Ahmed Aldhayani](https://github.com/Ahmed-Sitl) <sub>&#64;Ahmed-Sitl</sub> | **14** | 40 | <sub>Yemen</sub> |
+| 287 | [Ahmed Aldhayani](https://github.com/Ahmed-Sitl) <sub>&#64;Ahmed-Sitl</sub> | **14** | 39 | <sub>Yemen</sub> |
 | 288 | [Kamal Balah](https://github.com/KamalBalah) <sub>&#64;KamalBalah</sub> | **14** | 36 | <sub>Yemen</sub> |
 | 289 | [Farse Fahmy](https://github.com/faresfahmy) <sub>&#64;faresfahmy</sub> | **14** | 33 | <sub>Yemen - Sanaa</sub> |
 | 290 | [Zaid Mahdi](https://github.com/zaidmahdidev) <sub>&#64;zaidmahdidev</sub> | **14** | 25 | <sub>Yemen</sub> |

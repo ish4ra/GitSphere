@@ -971,7 +971,7 @@
 | 329 | [Laurynas Bičkauskas](https://github.com/bickauskaslaurynas) <sub>&#64;bickauskaslaurynas</sub> | **27** | 0 | <sub>Kaunas, Lithuania</sub> |
 | 330 | [Eimantas](https://github.com/eimantas) <sub>&#64;eimantas</sub> | **27** | 0 | <sub>Vilnius, Lithuania</sub> |
 | 331 | [Valdemaras Repšys](https://github.com/vrepsys) <sub>&#64;vrepsys</sub> | **26** | 64 | <sub>Vilnius</sub> |
-| 332 | [Sergei Leshchina](https://github.com/putnik) <sub>&#64;putnik</sub> | **26** | 58 | <sub>Vilnius, Lithuania</sub> |
+| 332 | [Sergei Leshchina](https://github.com/putnik) <sub>&#64;putnik</sub> | **26** | 59 | <sub>Vilnius, Lithuania</sub> |
 | 333 | [Dalius Dobravolskas](https://github.com/daliusd) <sub>&#64;daliusd</sub> | **26** | 53 | <sub>Vilnius, Lithuania</sub> |
 | 334 | [Raidas Tauras](https://github.com/raidastauras) <sub>&#64;raidastauras</sub> | **26** | 46 | <sub>LTU</sub> |
 | 335 | [Tadas Audinis](https://github.com/ramzis) <sub>&#64;ramzis</sub> | **26** | 40 | <sub>Vilnius, Lithuania</sub> |

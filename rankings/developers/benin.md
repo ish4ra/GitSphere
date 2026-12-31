@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Houessou1"><img src="https://avatars.githubusercontent.com/u/111100989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Houessou1"><b>François-Xavier ALLA HOUESSOU</b></a><br><sub>&#64;Houessou1</sub></td>
-<td align="right"><b>446</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">11</td>
 <td><sub>Benin 🇧🇯</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">14</td>
 <td><sub>Bénin</sub></td>
 </tr>

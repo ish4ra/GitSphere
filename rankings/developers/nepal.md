@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/haitomnsg"><img src="https://avatars.githubusercontent.com/u/67961014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haitomnsg"><b>Ashish Gupta</b></a><br><sub>&#64;haitomnsg</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">109</td>
 <td><sub>Birgunj, Nepal</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/twlite"><img src="https://avatars.githubusercontent.com/u/46562212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twlite"><b>Twilight</b></a><br><sub>&#64;twlite</sub></td>
-<td align="right"><b>368</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">494</td>
 <td><sub>Bhaktapur, Nepal</sub></td>
 </tr>
@@ -1531,7 +1531,7 @@
 | 873 | [Pandey Sudip](https://github.com/pandey-sudip) <sub>&#64;pandey-sudip</sub> | **34** | 118 | <sub>Nepal</sub> |
 | 874 | [Anish Joshi](https://github.com/anishjoshi1999) <sub>&#64;anishjoshi1999</sub> | **34** | 109 | <sub>Nepal</sub> |
 | 875 | [Shekhar Ghimire](https://github.com/subhamghimire) <sub>&#64;subhamghimire</sub> | **34** | 102 | <sub>Nepal</sub> |
-| 876 | [ubermensch](https://github.com/SamratAdhikari) <sub>&#64;SamratAdhikari</sub> | **34** | 100 | <sub>Pokhara, Nepal</sub> |
+| 876 | [ubermensch](https://github.com/SamratAdhikari) <sub>&#64;SamratAdhikari</sub> | **34** | 101 | <sub>Pokhara, Nepal</sub> |
 | 877 | [Nadeem Shakya](https://github.com/NadeemShakya) <sub>&#64;NadeemShakya</sub> | **34** | 71 | <sub>Lalitpur,Nepal</sub> |
 | 878 | [milan](https://github.com/milan400) <sub>&#64;milan400</sub> | **34** | 68 | <sub>nepal</sub> |
 | 879 | [Narayan G. Maharjan](https://github.com/privatejava) <sub>&#64;privatejava</sub> | **34** | 65 | <sub>Kathmandu, Nepal</sub> |

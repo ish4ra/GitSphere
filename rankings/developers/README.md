@@ -9,9 +9,9 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,532** developers ranked
+**250** countries and territories · **168,545** developers ranked
 
-<sub>🟢 173 published · 🟡 77 provisional</sub>
+<sub>🟢 174 published · 🟡 76 provisional</sub>
 
 <sub><b>Jump to:</b> <a href="#-leading-countries">🏆 Leading</a> · <a href="#-africa">🌍 Africa</a> · <a href="#-asia">🌏 Asia</a> · <a href="#-europe">🌍 Europe</a> · <a href="#-north-america">🌎 North America</a> · <a href="#-south-america">🌎 South America</a> · <a href="#-oceania">🌏 Oceania</a> · <a href="#-antarctica">🧊 Antarctica</a> · <a href="#-az-index">🔤 A–Z</a></sub>
 
@@ -25,7 +25,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 
 | # | Country | Combined followers | | Leader |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **2.4M** | ██████████ | <sub>&#64;torvalds · 336k</sub> |
+| 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **2.4M** | ██████████ | <sub>&#64;torvalds · 337k</sub> |
 | 🥈 | 🇨🇳 <a href="./china.md">China</a> | **1.2M** | █████▎ | <sub>&#64;ruanyf · 88k</sub> |
 | 🥉 | 🇧🇷 <a href="./brazil.md">Brazil</a> | **735k** | ███▏ | <sub>&#64;gustavoguanabara · 119k</sub> |
 | 4 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **675k** | ██▉ | <sub>&#64;mattpocock · 63k</sub> |
@@ -72,18 +72,18 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 19 | 🇸🇳 [Senegal](./senegal.md) | 🟢 1,000 | 9.7k | <sub>&#64;ManuSquall · 528</sub> |
 | 20 | 🇧🇯 [Benin](./benin.md) | 🟢 1,000 | 9.7k | <sub>&#64;JideGuru · 2.2k</sub> |
 | 21 | 🇿🇲 [Zambia](./zambia.md) | 🟢 1,000 | 8.9k | <sub>&#64;malgamves · 437</sub> |
-| 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟢 1,000 | 8.3k | <sub>&#64;DandelionSprout · 460</sub> |
+| 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟢 1,000 | 8.3k | <sub>&#64;DandelionSprout · 459</sub> |
 | 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟢 1,000 | 7.9k | <sub>&#64;Mardo-k12 · 689</sub> |
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟢 443 | 7.2k | <sub>&#64;Shipow · 899</sub> |
 | 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟢 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 722</sub> |
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.6k | <sub>&#64;sealsoro · 443</sub> |
-| 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟢 1,000 | 5.4k | <sub>&#64;Langageneo · 398</sub> |
-| 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 377</sub> |
+| 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟢 1,000 | 5.4k | <sub>&#64;Langageneo · 399</sub> |
+| 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
 | 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.3k | <sub>&#64;tahaelfitouri · 228</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 391 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
 | 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 825 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟢 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
-| 33 | 🇧🇮 [Burundi](./burundi.md) | 🟢 694 | 3.3k | <sub>&#64;JovinMtl · 365</sub> |
+| 33 | 🇧🇮 [Burundi](./burundi.md) | 🟢 694 | 3.3k | <sub>&#64;JovinMtl · 364</sub> |
 | 34 | 🇳🇪 [Niger](./niger.md) | 🟢 526 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
 | 35 | 🇳🇦 [Namibia](./namibia.md) | 🟢 1,000 | 3.0k | <sub>&#64;dolotech · 185</sub> |
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟢 1,000 | 2.7k | <sub>&#64;Fuzzworth · 243</sub> |
@@ -93,14 +93,14 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 40 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 529 | 1.8k | <sub>&#64;SouleymaneSy7 · 459</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 460 | 1.6k | <sub>&#64;pquentin · 192</sub> |
-| 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 373 | 1.4k | <sub>&#64;yvan-ngoahitsi · 120</sub> |
+| 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 385 | 1.4k | <sub>&#64;yvan-ngoahitsi · 120</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 247</sub> |
 | 45 | 🇬🇲 [Gambia](./gambia.md) | 🟢 442 | 1.1k | <sub>&#64;tamsirdev · 80</sub> |
 | 46 | 🇹🇩 [Chad](./chad.md) | 🟢 337 | 927 | <sub>&#64;Helionux · 217</sub> |
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 380 | 818 | <sub>&#64;wandilemawelela · 192</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 196 | 470 | <sub>&#64;PandaVPN · 129</sub> |
 | 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 295 | <sub>&#64;bassim18ramad · 32</sub> |
-| 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 60 | 145 | <sub>&#64;snrpato · 103</sub> |
+| 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 61 | 145 | <sub>&#64;snrpato · 103</sub> |
 | 51 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 88 | 142 | <sub>&#64;gracycode · 55</sub> |
 | 52 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟢 33 | 139 | <sub>&#64;xusenlin · 129</sub> |
 | 53 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 22 | 132 | <sub>&#64;benildebonfim · 45</sub> |
@@ -171,7 +171,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 ### 🌍 Europe
 
-<sub>52 countries and territories · 52 with results · 🟢 23 published · 🟡 29 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
+<sub>52 countries and territories · 52 with results · 🟢 24 published · 🟡 28 provisional · <a href="../regions/europe.md">Region overview →</a> · <a href="#top">↑ Back to top</a></sub>
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
@@ -213,7 +213,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟢 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
 | 38 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 10.0k | <sub>&#64;marjanovicbrane · 967</sub> |
-| 39 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 1,000 | 10.0k | <sub>&#64;henryruhs · 650</sub> |
+| 39 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟢 1,000 | 10.0k | <sub>&#64;henryruhs · 650</sub> |
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟢 1,000 | 7.6k | <sub>&#64;therustmonk · 798</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 508 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |
 | 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 364 | 4.2k | <sub>&#64;jackmoore · 1.9k</sub> |
@@ -234,7 +234,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
-| 1 | 🇺🇸 [United States](./united-states.md) | 🟢 1,000 | 2.4M | <sub>&#64;torvalds · 336k</sub> |
+| 1 | 🇺🇸 [United States](./united-states.md) | 🟢 1,000 | 2.4M | <sub>&#64;torvalds · 337k</sub> |
 | 2 | 🇨🇦 [Canada](./canada.md) | 🟢 1,000 | 458k | <sub>&#64;wesbos · 37k</sub> |
 | 3 | 🇲🇽 [Mexico](./mexico.md) | 🟡 1,000 | 79k | <sub>&#64;LeonidasEsteban · 5.1k</sub> |
 | 4 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟡 1,000 | 28k | <sub>&#64;Klerith · 16k</sub> |
@@ -255,7 +255,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 375 | 2.9k | <sub>&#64;daley-mottley · 541</sub> |
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 416 | 1.6k | <sub>&#64;lorant-one · 128</sub> |
 | 21 | 🇰🇾 [Cayman Islands](./cayman-islands.md) | 🟢 306 | 1.3k | <sub>&#64;nodersteam · 153</sub> |
-| 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 85 | 887 | <sub>&#64;BalusC · 447</sub> |
+| 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 85 | 886 | <sub>&#64;BalusC · 446</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 279 | 779 | <sub>&#64;iamcryptoki · 141</sub> |
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 87 | 733 | <sub>&#64;justmoon · 559</sub> |
 | 25 | 🇧🇿 [Belize](./belize.md) | 🟢 378 | 631 | <sub>&#64;AlexDev404 · 106</sub> |

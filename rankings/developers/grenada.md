@@ -806,8 +806,8 @@
 | 172 | [Federico Ruiz](https://github.com/erfederuiz) <sub>&#64;erfederuiz</sub> | **13** | 99 | <sub>Granada</sub> |
 | 173 | [Pablo](https://github.com/psaenzguerrero) <sub>&#64;psaenzguerrero</sub> | **13** | 50 | <sub>Granada</sub> |
 | 174 | [Jaime Torres](https://github.com/torresj) <sub>&#64;torresj</sub> | **13** | 33 | <sub>Granada</sub> |
-| 175 | [Victor Ramón](https://github.com/victormrch) <sub>&#64;victormrch</sub> | **13** | 28 | <sub>Granada</sub> |
-| 176 | [Jose Almirón López](https://github.com/jose-016al) <sub>&#64;jose-016al</sub> | **13** | 27 | <sub>Granada</sub> |
+| 175 | [Jose Almirón López](https://github.com/jose-016al) <sub>&#64;jose-016al</sub> | **13** | 28 | <sub>Granada</sub> |
+| 176 | [Victor Ramón](https://github.com/victormrch) <sub>&#64;victormrch</sub> | **13** | 28 | <sub>Granada</sub> |
 | 177 | [Samira Mc Queen](https://github.com/smcqueen-95) <sub>&#64;smcqueen-95</sub> | **13** | 27 | <sub>Grenada</sub> |
 | 178 | [Fernando Fernández Aguiló](https://github.com/FernanDezlo92) <sub>&#64;FernanDezlo92</sub> | **13** | 26 | <sub>Granada</sub> |
 | 179 | [FisRuRadJohn](https://github.com/FisRuRadJohn) <sub>&#64;FisRuRadJohn</sub> | **13** | 14 | <sub>Granada</sub> |

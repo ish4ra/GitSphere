@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/ZubeidHendricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZubeidHendricks/youtube-mcp-server"><b>ZubeidHendricks/youtube-mcp-server</b></a><br><sub>MCP Server for YouTube API, enabling video management, Shorts creation, and advanced analytics</sub></td>
 <td align="right"><b>639</b></td>
-<td align="right">155</td>
+<td align="right">156</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/williamhunter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/williamhunter/topy"><b>williamhunter/topy</b></a><br><sub>Topology Optimization using Python</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">139</td>
 <td>Python</td>
 </tr>

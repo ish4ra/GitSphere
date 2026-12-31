@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/JimMono98"><img src="https://avatars.githubusercontent.com/u/149162918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimMono98"><b>dMonogenidis</b></a><br><sub>&#64;JimMono98</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">3</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/Swordpdf"><img src="https://avatars.githubusercontent.com/u/201261494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swordpdf"><b>Sword</b></a><br><sub>&#64;Swordpdf</sub></td>
-<td align="right"><b>449</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">9</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/angelosstampoulisgithub"><img src="https://avatars.githubusercontent.com/u/176431316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelosstampoulisgithub"><b>Angelos Staboulis</b></a><br><sub>&#64;angelosstampoulisgithub</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">177</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/SpySioutis"><img src="https://avatars.githubusercontent.com/u/92426132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpySioutis"><b>Spyridon Sioutis</b></a><br><sub>&#64;SpySioutis</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">17</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -1067,8 +1067,8 @@
 | 425 | [Stratos Theodorou](https://github.com/eeVoskos) <sub>&#64;eeVoskos</sub> | **63** | 24 | <sub>Athens, Greece</sub> |
 | 426 | [George Tomzaridis](https://github.com/georgetomzaridis) <sub>&#64;georgetomzaridis</sub> | **63** | 19 | <sub>Thessaloniki, Greece</sub> |
 | 427 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **63** | 16 | <sub>Heraklion, Crete. Greece</sub> |
-| 428 | [Nikos Kastellanos](https://github.com/nkast) <sub>&#64;nkast</sub> | **62** | 105 | <sub>Greece</sub> |
-| 429 | [Aleksei Aleinikov](https://github.com/LF3551) <sub>&#64;LF3551</sub> | **62** | 78 | <sub>Greece</sub> |
+| 428 | [Aleksei Aleinikov](https://github.com/LF3551) <sub>&#64;LF3551</sub> | **62** | 133 | <sub>Greece</sub> |
+| 429 | [Nikos Kastellanos](https://github.com/nkast) <sub>&#64;nkast</sub> | **62** | 105 | <sub>Greece</sub> |
 | 430 | [Elias Karakoulakis](https://github.com/ekarak) <sub>&#64;ekarak</sub> | **62** | 59 | <sub>Athens, Greece</sub> |
 | 431 | [Chris Karvouniaris](https://github.com/chrisK824) <sub>&#64;chrisK824</sub> | **62** | 26 | <sub>Athens, Greece</sub> |
 | 432 | [Alexandros Koufatzis](https://github.com/akoufa) <sub>&#64;akoufa</sub> | **62** | 24 | <sub>Thessaloniki</sub> |
@@ -1118,15 +1118,15 @@
 | 476 | [Athanasios Eleftheriadis](https://github.com/aeleftheriadis) <sub>&#64;aeleftheriadis</sub> | **57** | 113 | <sub>Thessaloniki, Greece</sub> |
 | 477 | [rvpanoz](https://github.com/rvpanoz) <sub>&#64;rvpanoz</sub> | **57** | 104 | <sub>Athens, Greece</sub> |
 | 478 | [Achilles Kaloeridis](https://github.com/AchillesKal) <sub>&#64;AchillesKal</sub> | **57** | 89 | <sub>Thessaloniki Greece</sub> |
-| 479 | [Christos KK Loverdos](https://github.com/loverdos) <sub>&#64;loverdos</sub> | **57** | 73 | <sub>Athens, Greece</sub> |
-| 480 | [Sotirios Mantziaris](https://github.com/mantzas) <sub>&#64;mantzas</sub> | **57** | 43 | <sub>Athens, Greece</sub> |
-| 481 | [Kyriakos Georgiopoulos](https://github.com/domgeorg) <sub>&#64;domgeorg</sub> | **57** | 38 | <sub>Athens, Greece</sub> |
-| 482 | [Minas Giannekas](https://github.com/whiplashoo) <sub>&#64;whiplashoo</sub> | **57** | 36 | <sub>Greece</sub> |
-| 483 | [leftkats](https://github.com/leftkats) <sub>&#64;leftkats</sub> | **57** | 26 | <sub>Greece</sub> |
-| 484 | [Dimitrios Foteinos](https://github.com/dfwteinos) <sub>&#64;dfwteinos</sub> | **57** | 25 | <sub>Athens , Greece</sub> |
-| 485 | [Panagiotis Karamolegkos](https://github.com/karamolegkos) <sub>&#64;karamolegkos</sub> | **57** | 21 | <sub>Pireas, Greece</sub> |
-| 486 | [serafeimgr](https://github.com/serafeimgr) <sub>&#64;serafeimgr</sub> | **57** | 11 | <sub>Greece</sub> |
-| 487 | [Praxitelis-Nikolaos Kouroupetroglou](https://github.com/praxitelisk) <sub>&#64;praxitelisk</sub> | **56** | 89 | <sub>Greece</sub> |
+| 479 | [Sotirios Mantziaris](https://github.com/mantzas) <sub>&#64;mantzas</sub> | **57** | 43 | <sub>Athens, Greece</sub> |
+| 480 | [Kyriakos Georgiopoulos](https://github.com/domgeorg) <sub>&#64;domgeorg</sub> | **57** | 38 | <sub>Athens, Greece</sub> |
+| 481 | [Minas Giannekas](https://github.com/whiplashoo) <sub>&#64;whiplashoo</sub> | **57** | 36 | <sub>Greece</sub> |
+| 482 | [leftkats](https://github.com/leftkats) <sub>&#64;leftkats</sub> | **57** | 26 | <sub>Greece</sub> |
+| 483 | [Dimitrios Foteinos](https://github.com/dfwteinos) <sub>&#64;dfwteinos</sub> | **57** | 25 | <sub>Athens , Greece</sub> |
+| 484 | [Panagiotis Karamolegkos](https://github.com/karamolegkos) <sub>&#64;karamolegkos</sub> | **57** | 21 | <sub>Pireas, Greece</sub> |
+| 485 | [serafeimgr](https://github.com/serafeimgr) <sub>&#64;serafeimgr</sub> | **57** | 11 | <sub>Greece</sub> |
+| 486 | [Praxitelis-Nikolaos Kouroupetroglou](https://github.com/praxitelisk) <sub>&#64;praxitelisk</sub> | **56** | 89 | <sub>Greece</sub> |
+| 487 | [Christos KK Loverdos](https://github.com/loverdos) <sub>&#64;loverdos</sub> | **56** | 73 | <sub>Athens, Greece</sub> |
 | 488 | [Ioulianos Kakoulidis](https://github.com/JulStrat) <sub>&#64;JulStrat</sub> | **56** | 51 | <sub>Greece</sub> |
 | 489 | [Christoph Jasinski](https://github.com/sleeptillseven) <sub>&#64;sleeptillseven</sub> | **56** | 40 | <sub>Greece</sub> |
 | 490 | [Yannis TSi](https://github.com/YanTsi) <sub>&#64;YanTsi</sub> | **56** | 40 | <sub>Katerini Greece</sub> |

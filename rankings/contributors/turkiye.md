@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/tbagriyanik"><img src="https://avatars.githubusercontent.com/u/347372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbagriyanik"><b>Tarık BAĞRIYANIK</b></a><br><sub>&#64;tbagriyanik · 372 followers</sub></td>
+<td><a href="https://github.com/tbagriyanik"><img src="https://avatars.githubusercontent.com/u/347372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tbagriyanik"><b>Tarık BAĞRIYANIK</b></a><br><sub>&#64;tbagriyanik · 371 followers</sub></td>
 <td align="right"><b>4,105</b></td>
 <td align="right">3,942</td>
 <td align="right">153</td>
@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/jonhealy1"><img src="https://avatars.githubusercontent.com/u/19381236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonhealy1"><b>Jonathan Healy</b></a><br><sub>&#64;jonhealy1 · 453 followers</sub></td>
+<td><a href="https://github.com/jonhealy1"><img src="https://avatars.githubusercontent.com/u/19381236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonhealy1"><b>Jonathan Healy</b></a><br><sub>&#64;jonhealy1 · 452 followers</sub></td>
 <td align="right"><b>1,846</b></td>
 <td align="right">1,169</td>
 <td align="right">347</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/boracomet"><img src="https://avatars.githubusercontent.com/u/61391064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boracomet"><b>Bora Ata Türkoğlu</b></a><br><sub>&#64;boracomet · 138 followers</sub></td>
+<td><a href="https://github.com/boracomet"><img src="https://avatars.githubusercontent.com/u/61391064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boracomet"><b>Bora Ata Türkoğlu</b></a><br><sub>&#64;boracomet · 139 followers</sub></td>
 <td align="right"><b>1,842</b></td>
 <td align="right">1,461</td>
 <td align="right">267</td>
@@ -1213,23 +1213,23 @@
 | 369 | [Özge Altınok](https://github.com/euzghe) <sub>&#64;euzghe</sub> | **301** | 248 | 17 | 1 | 0 |
 | 370 | [Enes Seval](https://github.com/enesseval) <sub>&#64;enesseval</sub> | **301** | 200 | 89 | 0 | 0 |
 | 371 | [Baran Hunter](https://github.com/aoodiakdiro0001-ops) <sub>&#64;aoodiakdiro0001-ops</sub> | **301** | 190 | 17 | 0 | 1 |
-| 372 | [Mimar Aslan](https://github.com/mimaraslan) <sub>&#64;mimaraslan</sub> | **300** | 281 | 1 | 0 | 2 |
-| 373 | [Dr. Murat ALTUN](https://github.com/DrMuratAltun) <sub>&#64;DrMuratAltun</sub> | **299** | 269 | 4 | 0 | 0 |
-| 374 | [Osman Alperen Elhan](https://github.com/oae) <sub>&#64;oae</sub> | **298** | 295 | 0 | 0 | 0 |
-| 375 | [Şuayb Şimşek](https://github.com/susimsek) <sub>&#64;susimsek</sub> | **298** | 233 | 60 | 0 | 0 |
-| 376 | [İlteriş Kaan PEHLİVAN](https://github.com/ikpehlivan) <sub>&#64;ikpehlivan</sub> | **298** | 196 | 0 | 0 | 1 |
-| 377 | [Pınar](https://github.com/CodeByPinar) <sub>&#64;CodeByPinar</sub> | **297** | 252 | 0 | 0 | 0 |
-| 378 | [AHMET FARAH MOHAMED](https://github.com/AHMETfarah22) <sub>&#64;AHMETfarah22</sub> | **296** | 272 | 5 | 0 | 1 |
-| 379 | [Cihangir Yaman](https://github.com/cihangiryaman) <sub>&#64;cihangiryaman</sub> | **296** | 228 | 24 | 27 | 4 |
-| 380 | [muratyucedag](https://github.com/muratyucedag) <sub>&#64;muratyucedag</sub> | **294** | 258 | 0 | 0 | 0 |
-| 381 | [0xkutluer](https://github.com/batikankutluer) <sub>&#64;batikankutluer</sub> | **294** | 224 | 51 | 0 | 4 |
-| 382 | [trs](https://github.com/trs-1342) <sub>&#64;trs-1342</sub> | **293** | 253 | 4 | 0 | 7 |
-| 383 | [Arda Saplıoğlu](https://github.com/ardaS37) <sub>&#64;ardaS37</sub> | **293** | 233 | 13 | 0 | 1 |
-| 384 | [Ali SABOURI](https://github.com/alisabourii) <sub>&#64;alisabourii</sub> | **293** | 213 | 17 | 1 | 49 |
-| 385 | [A.Samet İleri](https://github.com/Abdulsametileri) <sub>&#64;Abdulsametileri</sub> | **292** | 82 | 84 | 117 | 9 |
-| 386 | [Uğur CORUH](https://github.com/ucoruh) <sub>&#64;ucoruh</sub> | **290** | 288 | 0 | 0 | 0 |
-| 387 | [Emre Aladağ](https://github.com/aladagemre) <sub>&#64;aladagemre</sub> | **288** | 261 | 16 | 0 | 2 |
-| 388 | [Furkan Öztürk](https://github.com/furkanozturk06) <sub>&#64;furkanozturk06</sub> | **288** | 252 | 8 | 0 | 0 |
+| 372 | [Dr. Murat ALTUN](https://github.com/DrMuratAltun) <sub>&#64;DrMuratAltun</sub> | **299** | 269 | 4 | 0 | 0 |
+| 373 | [Osman Alperen Elhan](https://github.com/oae) <sub>&#64;oae</sub> | **298** | 295 | 0 | 0 | 0 |
+| 374 | [Şuayb Şimşek](https://github.com/susimsek) <sub>&#64;susimsek</sub> | **298** | 233 | 60 | 0 | 0 |
+| 375 | [İlteriş Kaan PEHLİVAN](https://github.com/ikpehlivan) <sub>&#64;ikpehlivan</sub> | **298** | 196 | 0 | 0 | 1 |
+| 376 | [Pınar](https://github.com/CodeByPinar) <sub>&#64;CodeByPinar</sub> | **297** | 252 | 0 | 0 | 0 |
+| 377 | [AHMET FARAH MOHAMED](https://github.com/AHMETfarah22) <sub>&#64;AHMETfarah22</sub> | **296** | 272 | 5 | 0 | 1 |
+| 378 | [Cihangir Yaman](https://github.com/cihangiryaman) <sub>&#64;cihangiryaman</sub> | **296** | 228 | 24 | 27 | 4 |
+| 379 | [muratyucedag](https://github.com/muratyucedag) <sub>&#64;muratyucedag</sub> | **294** | 258 | 0 | 0 | 0 |
+| 380 | [0xkutluer](https://github.com/batikankutluer) <sub>&#64;batikankutluer</sub> | **294** | 224 | 51 | 0 | 4 |
+| 381 | [trs](https://github.com/trs-1342) <sub>&#64;trs-1342</sub> | **293** | 253 | 4 | 0 | 7 |
+| 382 | [Arda Saplıoğlu](https://github.com/ardaS37) <sub>&#64;ardaS37</sub> | **293** | 233 | 13 | 0 | 1 |
+| 383 | [Ali SABOURI](https://github.com/alisabourii) <sub>&#64;alisabourii</sub> | **293** | 213 | 17 | 1 | 49 |
+| 384 | [A.Samet İleri](https://github.com/Abdulsametileri) <sub>&#64;Abdulsametileri</sub> | **292** | 82 | 84 | 117 | 9 |
+| 385 | [Uğur CORUH](https://github.com/ucoruh) <sub>&#64;ucoruh</sub> | **290** | 288 | 0 | 0 | 0 |
+| 386 | [Emre Aladağ](https://github.com/aladagemre) <sub>&#64;aladagemre</sub> | **288** | 261 | 16 | 0 | 2 |
+| 387 | [Furkan Öztürk](https://github.com/furkanozturk06) <sub>&#64;furkanozturk06</sub> | **288** | 252 | 8 | 0 | 0 |
+| 388 | [Mimar Aslan](https://github.com/mimaraslan) <sub>&#64;mimaraslan</sub> | **287** | 270 | 1 | 0 | 2 |
 | 389 | [Nejdet Kadir Bektaş](https://github.com/nejdetkadir) <sub>&#64;nejdetkadir</sub> | **285** | 197 | 57 | 0 | 3 |
 | 390 | [Emre Savcı](https://github.com/mstrYoda) <sub>&#64;mstrYoda</sub> | **283** | 263 | 4 | 0 | 7 |
 | 391 | [Bora](https://github.com/boratanrikulu) <sub>&#64;boratanrikulu</sub> | **283** | 232 | 32 | 10 | 0 |
@@ -1294,15 +1294,15 @@
 | 450 | [HusoNode](https://github.com/aksamlan) <sub>&#64;aksamlan</sub> | **222** | 122 | 13 | 0 | 2 |
 | 451 | [Mehmet Nurullah Sağlam](https://github.com/mnurullahsaglam) <sub>&#64;mnurullahsaglam</sub> | **219** | 206 | 5 | 0 | 0 |
 | 452 | [Mustafa Enes Ertarhanaci](https://github.com/scriptype) <sub>&#64;scriptype</sub> | **218** | 207 | 1 | 0 | 9 |
-| 453 | [Sarrac3873](https://github.com/Sarrac3873) <sub>&#64;Sarrac3873</sub> | **216** | 0 | 215 | 0 | 0 |
-| 454 | [tahtalime](https://github.com/metabtw) <sub>&#64;metabtw</sub> | **215** | 184 | 7 | 0 | 0 |
-| 455 | [Ali Sünbül](https://github.com/xeloxa) <sub>&#64;xeloxa</sub> | **214** | 161 | 4 | 0 | 10 |
-| 456 | [Abdullah](https://github.com/abdullahoguk) <sub>&#64;abdullahoguk</sub> | **211** | 202 | 0 | 0 | 0 |
-| 457 | [Yusuf Enes Şahingöz](https://github.com/ysahingoz21) <sub>&#64;ysahingoz21</sub> | **211** | 128 | 44 | 0 | 34 |
-| 458 | [Dark Radar](https://github.com/hibrocoding) <sub>&#64;hibrocoding</sub> | **211** | 30 | 87 | 0 | 4 |
-| 459 | [Tufan Görel](https://github.com/tufangorel) <sub>&#64;tufangorel</sub> | **210** | 152 | 53 | 0 | 0 |
-| 460 | [Mehmet Efe Öçal](https://github.com/mehmet-2023) <sub>&#64;mehmet-2023</sub> | **209** | 197 | 0 | 0 | 0 |
-| 461 | [Emre](https://github.com/devemree) <sub>&#64;devemree</sub> | **208** | 191 | 3 | 0 | 5 |
+| 453 | [tahtalime](https://github.com/metabtw) <sub>&#64;metabtw</sub> | **215** | 184 | 7 | 0 | 0 |
+| 454 | [Ali Sünbül](https://github.com/xeloxa) <sub>&#64;xeloxa</sub> | **214** | 161 | 4 | 0 | 10 |
+| 455 | [Abdullah](https://github.com/abdullahoguk) <sub>&#64;abdullahoguk</sub> | **211** | 202 | 0 | 0 | 0 |
+| 456 | [Yusuf Enes Şahingöz](https://github.com/ysahingoz21) <sub>&#64;ysahingoz21</sub> | **211** | 128 | 44 | 0 | 34 |
+| 457 | [Dark Radar](https://github.com/hibrocoding) <sub>&#64;hibrocoding</sub> | **211** | 30 | 87 | 0 | 4 |
+| 458 | [Tufan Görel](https://github.com/tufangorel) <sub>&#64;tufangorel</sub> | **210** | 152 | 53 | 0 | 0 |
+| 459 | [Mehmet Efe Öçal](https://github.com/mehmet-2023) <sub>&#64;mehmet-2023</sub> | **209** | 197 | 0 | 0 | 0 |
+| 460 | [Emre](https://github.com/devemree) <sub>&#64;devemree</sub> | **208** | 191 | 3 | 0 | 5 |
+| 461 | [Sarrac3873](https://github.com/Sarrac3873) <sub>&#64;Sarrac3873</sub> | **208** | 0 | 207 | 0 | 0 |
 | 462 | [Zafer CÖMERT](https://github.com/zcomert) <sub>&#64;zcomert</sub> | **207** | 196 | 0 | 0 | 0 |
 | 463 | [Eren](https://github.com/Berikai) <sub>&#64;Berikai</sub> | **207** | 192 | 5 | 0 | 2 |
 | 464 | [zerolog.eth](https://github.com/1zerolog) <sub>&#64;1zerolog</sub> | **206** | 178 | 1 | 0 | 0 |
@@ -1623,19 +1623,19 @@
 | 763 | [Ismail D](https://github.com/dbtek) <sub>&#64;dbtek</sub> | **50** | 47 | 1 | 0 | 1 |
 | 764 | [samet irkören](https://github.com/sametirkoren) <sub>&#64;sametirkoren</sub> | **50** | 46 | 1 | 0 | 0 |
 | 765 | [Buğra Arslan](https://github.com/bugraars) <sub>&#64;bugraars</sub> | **50** | 39 | 0 | 0 | 0 |
-| 766 | [Mehmet POLAT](https://github.com/mehmetpolat46) <sub>&#64;mehmetpolat46</sub> | **49** | 48 | 0 | 0 | 0 |
-| 767 | [Ahmet](https://github.com/ahmeturganci) <sub>&#64;ahmeturganci</sub> | **49** | 47 | 1 | 0 | 0 |
-| 768 | [Mert Arslan](https://github.com/mertarslan16) <sub>&#64;mertarslan16</sub> | **49** | 46 | 0 | 0 | 0 |
-| 769 | [Ömer Üstün](https://github.com/omerbustun) <sub>&#64;omerbustun</sub> | **49** | 43 | 2 | 0 | 0 |
-| 770 | [Nisa Efendioğlu](https://github.com/nisaefendioglu) <sub>&#64;nisaefendioglu</sub> | **49** | 42 | 0 | 0 | 1 |
-| 771 | [İsa Kulaksız](https://github.com/isakulaksiz) <sub>&#64;isakulaksiz</sub> | **49** | 29 | 16 | 0 | 1 |
-| 772 | [Cem DURAK](https://github.com/cemdrk) <sub>&#64;cemdrk</sub> | **49** | 19 | 4 | 0 | 0 |
-| 773 | [Mert Alptekin](https://github.com/mrtlptkn) <sub>&#64;mrtlptkn</sub> | **49** | 18 | 0 | 0 | 0 |
-| 774 | [Barış DEMİRCİ](https://github.com/barbarbar338) <sub>&#64;barbarbar338</sub> | **48** | 42 | 3 | 0 | 0 |
-| 775 | [Fırat Kocabay](https://github.com/firatkocabay) <sub>&#64;firatkocabay</sub> | **47** | 44 | 3 | 0 | 0 |
-| 776 | [Ozan](https://github.com/Ozan-Mohurcu) <sub>&#64;Ozan-Mohurcu</sub> | **47** | 42 | 0 | 0 | 0 |
-| 777 | [Batuhan Salkım](https://github.com/batuhansalkim) <sub>&#64;batuhansalkim</sub> | **47** | 36 | 5 | 0 | 0 |
-| 778 | [Yalin Gunayer](https://github.com/ygunayer) <sub>&#64;ygunayer</sub> | **47** | 36 | 2 | 0 | 1 |
+| 766 | [Yalin Gunayer](https://github.com/ygunayer) <sub>&#64;ygunayer</sub> | **50** | 36 | 2 | 0 | 1 |
+| 767 | [Mehmet POLAT](https://github.com/mehmetpolat46) <sub>&#64;mehmetpolat46</sub> | **49** | 48 | 0 | 0 | 0 |
+| 768 | [Ahmet](https://github.com/ahmeturganci) <sub>&#64;ahmeturganci</sub> | **49** | 47 | 1 | 0 | 0 |
+| 769 | [Mert Arslan](https://github.com/mertarslan16) <sub>&#64;mertarslan16</sub> | **49** | 46 | 0 | 0 | 0 |
+| 770 | [Ömer Üstün](https://github.com/omerbustun) <sub>&#64;omerbustun</sub> | **49** | 43 | 2 | 0 | 0 |
+| 771 | [Nisa Efendioğlu](https://github.com/nisaefendioglu) <sub>&#64;nisaefendioglu</sub> | **49** | 42 | 0 | 0 | 1 |
+| 772 | [İsa Kulaksız](https://github.com/isakulaksiz) <sub>&#64;isakulaksiz</sub> | **49** | 29 | 16 | 0 | 1 |
+| 773 | [Cem DURAK](https://github.com/cemdrk) <sub>&#64;cemdrk</sub> | **49** | 19 | 4 | 0 | 0 |
+| 774 | [Mert Alptekin](https://github.com/mrtlptkn) <sub>&#64;mrtlptkn</sub> | **49** | 18 | 0 | 0 | 0 |
+| 775 | [Barış DEMİRCİ](https://github.com/barbarbar338) <sub>&#64;barbarbar338</sub> | **48** | 42 | 3 | 0 | 0 |
+| 776 | [Fırat Kocabay](https://github.com/firatkocabay) <sub>&#64;firatkocabay</sub> | **47** | 44 | 3 | 0 | 0 |
+| 777 | [Ozan](https://github.com/Ozan-Mohurcu) <sub>&#64;Ozan-Mohurcu</sub> | **47** | 42 | 0 | 0 | 0 |
+| 778 | [Batuhan Salkım](https://github.com/batuhansalkim) <sub>&#64;batuhansalkim</sub> | **47** | 36 | 5 | 0 | 0 |
 | 779 | [Halil İbrahim deniz](https://github.com/HalilDeniz) <sub>&#64;HalilDeniz</sub> | **47** | 34 | 1 | 0 | 1 |
 | 780 | [Murat BABAYIGIT](https://github.com/muratbabayigit) <sub>&#64;muratbabayigit</sub> | **47** | 31 | 5 | 0 | 0 |
 | 781 | [MUHAMMED MİRAC ÖZKAN](https://github.com/muhammedmiracozkan06-pixel) <sub>&#64;muhammedmiracozkan06-pixel</sub> | **47** | 9 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
+- **Measured:** 1,300 of 2,499 discovered developers (1,199 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 169 in round 2.

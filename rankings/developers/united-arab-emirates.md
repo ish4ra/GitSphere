@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/abdulkareemm"><img src="https://avatars.githubusercontent.com/u/44200332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulkareemm"><b>Abdulkareem seefUldeen</b></a><br><sub>&#64;abdulkareemm</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>461</b></td>
 <td align="right">35</td>
 <td><sub>Mirdif-Dubai,UAE</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/morethanwords"><img src="https://avatars.githubusercontent.com/u/25210241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morethanwords"><b>Eduard Kuzmenko</b></a><br><sub>&#64;morethanwords</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">14</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -382,21 +382,21 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/Gaurav-Gosain"><img src="https://avatars.githubusercontent.com/u/55647468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaurav-Gosain"><b>Gaurav Gosain</b></a><br><sub>&#64;Gaurav-Gosain</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">143</td>
 <td><sub>Abu Dhabi, United Arab Emirates</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/khalby786"><img src="https://avatars.githubusercontent.com/u/38468163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalby786"><b>Khaleel Gibran</b></a><br><sub>&#64;khalby786</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">41</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/FrayxRulez"><img src="https://avatars.githubusercontent.com/u/8152849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrayxRulez"><b>Fela</b></a><br><sub>&#64;FrayxRulez</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">33</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/abxhr"><img src="https://avatars.githubusercontent.com/u/42249391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abxhr"><b>Abshar Mohammed Aslam</b></a><br><sub>&#64;abxhr</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">47</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/nihalpasham"><img src="https://avatars.githubusercontent.com/u/20253082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihalpasham"><b>nihalpasham</b></a><br><sub>&#64;nihalpasham</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">45</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/tschm"><img src="https://avatars.githubusercontent.com/u/2046079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tschm"><b>Thomas Schmelzer</b></a><br><sub>&#64;tschm</sub></td>
 <td align="right"><b>382</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td><sub>Abu Dhabi, United Arab Emirates</sub></td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/shaz13"><img src="https://avatars.githubusercontent.com/u/24438869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaz13"><b>Shahebaz Mohammad</b></a><br><sub>&#64;shaz13</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">180</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/ananjaser1211"><img src="https://avatars.githubusercontent.com/u/25624482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ananjaser1211"><b>AnanJaser</b></a><br><sub>&#64;ananjaser1211</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">75</td>
 <td><sub>Dubai</sub></td>
 </tr>

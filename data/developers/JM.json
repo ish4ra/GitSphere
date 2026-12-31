@@ -67,7 +67,7 @@
   {"rank":58,"id":"MDQ6VXNlcjI2MTU5NjEx","login":"htkcodes","name":"BL/VCK","url":"https://github.com/htkcodes","avatarUrl":"https://avatars.githubusercontent.com/u/26159611?s=80&v=4","followers":28,"publicRepos":102,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":59,"id":"MDQ6VXNlcjUwODgwMjYx","login":"absurdprofit","name":"Nathan Handmade","url":"https://github.com/absurdprofit","avatarUrl":"https://avatars.githubusercontent.com/u/50880261?s=80&v=4","followers":28,"publicRepos":48,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":60,"id":"MDQ6VXNlcjEwNDI1MDcz","login":"shanoysinc","name":"Shanoy Sinclair","url":"https://github.com/shanoysinc","avatarUrl":"https://avatars.githubusercontent.com/u/10425073?s=80&v=4","followers":28,"publicRepos":45,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
-  {"rank":61,"id":"MDQ6VXNlcjMwMDY4MDEy","login":"iamjovani","name":"Jovani Samuels","url":"https://github.com/iamjovani","avatarUrl":"https://avatars.githubusercontent.com/u/30068012?s=80&v=4","followers":28,"publicRepos":20,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
+  {"rank":61,"id":"MDQ6VXNlcjMwMDY4MDEy","login":"iamjovani","name":"Jovani Samuels","url":"https://github.com/iamjovani","avatarUrl":"https://avatars.githubusercontent.com/u/30068012?s=80&v=4","followers":28,"publicRepos":20,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":62,"id":"MDQ6VXNlcjQwNjE4MQ==","login":"paradoxxjm","name":"Matthew McNaughton","url":"https://github.com/paradoxxjm","avatarUrl":"https://avatars.githubusercontent.com/u/406181?s=80&v=4","followers":27,"publicRepos":9,"location":"Kingston, Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":63,"id":"U_kgDOBqLtXQ","login":"b3h1ndy0u","name":"BehindYou™","url":"https://github.com/b3h1ndy0u","avatarUrl":"https://avatars.githubusercontent.com/u/111340893?s=80&v=4","followers":26,"publicRepos":49,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":64,"id":"MDQ6VXNlcjI2MzcwNDY1","login":"noelb1","name":"Noel Washington Black","url":"https://github.com/noelb1","avatarUrl":"https://avatars.githubusercontent.com/u/26370465?s=80&v=4","followers":26,"publicRepos":24,"location":"London / Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjMwMzYzMTU4","login":"shahidsamuels","name":"Shahid Samuels","url":"https://github.com/shahidsamuels","avatarUrl":"https://avatars.githubusercontent.com/u/30363158?s=80&v=4","followers":0,"publicRepos":5,"location":"Jamaica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjk4MzM2OTQ=","login":"socialcastja","name":"SocialCastja","url":"https://github.com/socialcastja","avatarUrl":"https://avatars.githubusercontent.com/u/9833694?s=80&v=4","followers":0,"publicRepos":5,"location":"Kingston. Jamaica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "41f5303049d67aa7",
-"updatedAt": "2026-12-31T13:39:45.830Z",
+"contentHash": "b0f69a2eb907b665",
+"updatedAt": "2026-12-31T14:23:36.971Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T13:39:45.830Z"
+"generatedAt": "2026-12-31T14:23:36.971Z"
 }

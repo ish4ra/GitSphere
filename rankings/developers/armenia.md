@@ -103,27 +103,27 @@
 <td align="right">12</td>
 <td><a href="https://github.com/vahan-sahakyan"><img src="https://avatars.githubusercontent.com/u/52359994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahan-sahakyan"><b>Vahan Sahakyan</b></a><br><sub>&#64;vahan-sahakyan</sub></td>
 <td align="right"><b>473</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/dannote"><img src="https://avatars.githubusercontent.com/u/2206583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannote"><b>Danila Poyarkov</b></a><br><sub>&#64;dannote</sub></td>
+<td align="right"><b>428</b></td>
+<td align="right">127</td>
+<td><sub>Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/armcha"><img src="https://avatars.githubusercontent.com/u/15573237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armcha"><b>Arman</b></a><br><sub>&#64;armcha</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">54</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><a href="https://github.com/dannote"><img src="https://avatars.githubusercontent.com/u/2206583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannote"><b>Danila Poyarkov</b></a><br><sub>&#64;dannote</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">127</td>
-<td><sub>Armenia</sub></td>
-</tr>
-<tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">49</td>
 <td><sub>Yerevan/Armenia</sub></td>
 </tr>
@@ -1279,7 +1279,7 @@
 | 629 | [The Ghost](https://github.com/lurepheonix) <sub>&#64;lurepheonix</sub> | **14** | 65 | <sub>Armenia, Yerevan</sub> |
 | 630 | [Levon Khachatryan](https://github.com/khlevon) <sub>&#64;khlevon</sub> | **14** | 58 | <sub>Yerevan, Armenia</sub> |
 | 631 | [Artem Netsvetaev](https://github.com/netsvetoch) <sub>&#64;netsvetoch</sub> | **14** | 55 | <sub>Yerevan, Armenia</sub> |
-| 632 | [andrei maier](https://github.com/Dronnn) <sub>&#64;Dronnn</sub> | **14** | 51 | <sub>Armenia</sub> |
+| 632 | [andrei maier](https://github.com/Dronnn) <sub>&#64;Dronnn</sub> | **14** | 53 | <sub>Armenia</sub> |
 | 633 | [George](https://github.com/Jorjeous) <sub>&#64;Jorjeous</sub> | **14** | 35 | <sub>Yerevan</sub> |
 | 634 | [Arman Ghazaryan](https://github.com/ArmmGh) <sub>&#64;ArmmGh</sub> | **14** | 34 | <sub>Yerevan</sub> |
 | 635 | [Andrei Kononov](https://github.com/Flowneee) <sub>&#64;Flowneee</sub> | **14** | 33 | <sub>Armenia</sub> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DandelionSprout"><img src="https://avatars.githubusercontent.com/u/22780683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DandelionSprout"><b>Imre Eilertsen</b></a><br><sub>&#64;DandelionSprout</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">226</td>
 <td><sub>A chair.</sub></td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/heliocarlitos"><img src="https://avatars.githubusercontent.com/u/112761333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heliocarlitos"><b>Hélio Carlitos</b></a><br><sub>&#64;heliocarlitos</sub></td>
 <td align="right"><b>81</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><sub>Moçambique</sub></td>
 </tr>
 <tr>

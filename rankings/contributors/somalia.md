@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/Ali-Salad"><img src="https://avatars.githubusercontent.com/u/194050976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Salad"><b>Ali-Salad</b></a><br><sub>&#64;Ali-Salad · 1 followers</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">283</td>
+<td align="right">16</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/khalidhussein957"><img src="https://avatars.githubusercontent.com/u/54541944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalidhussein957"><b>khalid Hussein</b></a><br><sub>&#64;khalidhussein957 · 32 followers</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">249</td>
@@ -385,7 +394,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/amiinabdalla"><img src="https://avatars.githubusercontent.com/u/294376756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiinabdalla"><b>Amiin Abdalla</b></a><br><sub>&#64;amiinabdalla · 0 followers</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">289</td>
@@ -394,22 +403,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/rihhanna"><img src="https://avatars.githubusercontent.com/u/135016746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihhanna"><b>Rehana Hassan Muhumed</b></a><br><sub>&#64;rihhanna · 667 followers</sub></td>
 <td align="right"><b>305</b></td>
 <td align="right">256</td>
 <td align="right">30</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/Ali-Salad"><img src="https://avatars.githubusercontent.com/u/194050976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Salad"><b>Ali-Salad</b></a><br><sub>&#64;Ali-Salad · 1 followers</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">272</td>
-<td align="right">16</td>
-<td align="right">2</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -961,11 +961,11 @@
 | 125 | [Yousuf safary](https://github.com/Yusufdotcom) <sub>&#64;Yusufdotcom</sub> | **134** | 124 | 6 | 0 | 0 |
 | 126 | [Khalid Abdullahi esse](https://github.com/Khalid-Abdullahi-Isse) <sub>&#64;Khalid-Abdullahi-Isse</sub> | **134** | 112 | 6 | 0 | 0 |
 | 127 | [Barhoomz](https://github.com/barhoomz-sudo) <sub>&#64;barhoomz-sudo</sub> | **132** | 108 | 2 | 0 | 0 |
-| 128 | [Sharmake Zubeyr Ali](https://github.com/shzubeyr) <sub>&#64;shzubeyr</sub> | **132** | 65 | 0 | 0 | 1 |
-| 129 | [Harun Hassan Nor](https://github.com/haaruun-cyber) <sub>&#64;haaruun-cyber</sub> | **129** | 102 | 0 | 0 | 0 |
-| 130 | [Abdallah Mohamud](https://github.com/abdullamaxmud) <sub>&#64;abdullamaxmud</sub> | **128** | 117 | 0 | 0 | 0 |
-| 131 | [Ahmed Abdinur](https://github.com/Ahmed-dev252) <sub>&#64;Ahmed-dev252</sub> | **128** | 113 | 0 | 0 | 0 |
-| 132 | [Majid Ali Moalim](https://github.com/majid-ali-Moalim) <sub>&#64;majid-ali-Moalim</sub> | **128** | 102 | 4 | 0 | 0 |
+| 128 | [Majid Ali Moalim](https://github.com/majid-ali-Moalim) <sub>&#64;majid-ali-Moalim</sub> | **130** | 103 | 4 | 0 | 0 |
+| 129 | [Sharmake Zubeyr Ali](https://github.com/shzubeyr) <sub>&#64;shzubeyr</sub> | **130** | 64 | 0 | 0 | 1 |
+| 130 | [Harun Hassan Nor](https://github.com/haaruun-cyber) <sub>&#64;haaruun-cyber</sub> | **129** | 102 | 0 | 0 | 0 |
+| 131 | [Abdallah Mohamud](https://github.com/abdullamaxmud) <sub>&#64;abdullamaxmud</sub> | **128** | 117 | 0 | 0 | 0 |
+| 132 | [Ahmed Abdinur](https://github.com/Ahmed-dev252) <sub>&#64;Ahmed-dev252</sub> | **128** | 113 | 0 | 0 | 0 |
 | 133 | [Anas Abdullahi](https://github.com/Anas4167) <sub>&#64;Anas4167</sub> | **127** | 105 | 13 | 0 | 0 |
 | 134 | [ibrahim](https://github.com/ibrozdev) <sub>&#64;ibrozdev</sub> | **126** | 116 | 1 | 0 | 0 |
 | 135 | [Mohamed M ali](https://github.com/mohamed-tsx) <sub>&#64;mohamed-tsx</sub> | **124** | 121 | 0 | 0 | 0 |
@@ -1823,7 +1823,7 @@
 | 🥉 | [Abdilahi mohamed](https://github.com/Abdilahi-mohamed) <sub>&#64;Abdilahi-mohamed</sub> | **180** | #17 |
 | 4 | [oogabooga-dev](https://github.com/oogabooga-dev) <sub>&#64;oogabooga-dev</sub> | **68** | #204 |
 | 5 | [Abdikarim](https://github.com/Imabdikarim) <sub>&#64;Imabdikarim</sub> | **59** | #31 |
-| 6 | [khalid Hussein](https://github.com/khalidhussein957) <sub>&#64;khalidhussein957</sub> | **55** | #40 |
+| 6 | [khalid Hussein](https://github.com/khalidhussein957) <sub>&#64;khalidhussein957</sub> | **55** | #41 |
 | 7 | [tvoja-mami](https://github.com/tvoja-mami) <sub>&#64;tvoja-mami</sub> | **50** | #114 |
 | 8 | [Eng. Mohamed Ahmed Yusuf (Engineer Hone…](https://github.com/injineerdaacad) <sub>&#64;injineerdaacad</sub> | **42** | #92 |
 | 9 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **40** | #10 |

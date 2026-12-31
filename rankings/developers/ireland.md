@@ -445,14 +445,14 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/i1idan"><img src="https://avatars.githubusercontent.com/u/61593022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i1idan"><b>Maryam Saeedi</b></a><br><sub>&#64;i1idan</sub></td>
-<td align="right"><b>455</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">86</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/theodesp"><img src="https://avatars.githubusercontent.com/u/328805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodesp"><b>Theofanis Despoudis</b></a><br><sub>&#64;theodesp</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">307</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
+<td align="right"><b>427</b></td>
+<td align="right">57</td>
+<td><sub>Dublin, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/rougeth"><img src="https://avatars.githubusercontent.com/u/431892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougeth"><b>Marco Rougeth</b></a><br><sub>&#64;rougeth</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">62</td>
 <td><sub>Dublin</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">57</td>
-<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/timmyomahony"><img src="https://avatars.githubusercontent.com/u/615149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timmyomahony"><b>Timmy O&#39;Mahony</b></a><br><sub>&#64;timmyomahony</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">40</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/mrfearless"><img src="https://avatars.githubusercontent.com/u/1768766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfearless"><b>fearless</b></a><br><sub>&#64;mrfearless</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">58</td>
 <td><sub>Drogheda, Ireland</sub></td>
 </tr>
@@ -742,8 +742,8 @@
 | 108 | [Charles](https://github.com/cdpierse) <sub>&#64;cdpierse</sub> | **279** | 42 | <sub>Ireland</sub> |
 | 109 | [Bora M. Alper](https://github.com/boramalper) <sub>&#64;boramalper</sub> | **278** | 35 | <sub>Cork, Ireland</sub> |
 | 110 | [Alice V.](https://github.com/oisee) <sub>&#64;oisee</sub> | **276** | 373 | <sub>Ireland</sub> |
-| 111 | [Yasuhiro Yamada](https://github.com/greymd) <sub>&#64;greymd</sub> | **274** | 114 | <sub>Dublin, Ireland</sub> |
-| 112 | [Ben McMahon](https://github.com/benmcmahon100) <sub>&#64;benmcmahon100</sub> | **274** | 6 | <sub>Dublin, Ireland</sub> |
+| 111 | [Ben McMahon](https://github.com/benmcmahon100) <sub>&#64;benmcmahon100</sub> | **274** | 6 | <sub>Dublin, Ireland</sub> |
+| 112 | [Yasuhiro Yamada](https://github.com/greymd) <sub>&#64;greymd</sub> | **273** | 114 | <sub>Dublin, Ireland</sub> |
 | 113 | [Ricardo Luz](https://github.com/rxluz) <sub>&#64;rxluz</sub> | **268** | 37 | <sub>Dublin, Ireland</sub> |
 | 114 | [Mihai Criveti](https://github.com/crivetimihai) <sub>&#64;crivetimihai</sub> | **266** | 129 | <sub>Dublin</sub> |
 | 115 | [Sahil Bondre](https://github.com/godcrampy) <sub>&#64;godcrampy</sub> | **264** | 82 | <sub>Dublin</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

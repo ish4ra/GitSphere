@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/alexandrutanasie"><img src="https://avatars.githubusercontent.com/u/18072222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrutanasie"><b>Alexandru Tanasie</b></a><br><sub>&#64;alexandrutanasie</sub></td>
-<td align="right"><b>446</b></td>
-<td align="right">3</td>
-<td><sub>Bucharest</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/ionutms"><img src="https://avatars.githubusercontent.com/u/41343543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionutms"><b>Mihai Ionut Suciu</b></a><br><sub>&#64;ionutms</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">52</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/alexandrutanasie"><img src="https://avatars.githubusercontent.com/u/18072222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrutanasie"><b>Alexandru Tanasie</b></a><br><sub>&#64;alexandrutanasie</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">3</td>
+<td><sub>Bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/gabimoncha"><img src="https://avatars.githubusercontent.com/u/39256258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabimoncha"><b>gabimoncha</b></a><br><sub>&#64;gabimoncha</sub></td>
 <td align="right"><b>414</b></td>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/0-vortex"><img src="https://avatars.githubusercontent.com/u/237133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-vortex"><b>TED Vortex (Teodor-Eugen Duțulescu)</b></a><br><sub>&#64;0-vortex</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">150</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -1336,7 +1336,7 @@
 | 686 | [𝔸𝕝𝕚𝕟](https://github.com/palincat) <sub>&#64;palincat</sub> | **37** | 8 | <sub>Romania</sub> |
 | 687 | [Milad Mostavi](https://github.com/miladmostavi) <sub>&#64;miladmostavi</sub> | **37** | 7 | <sub>Romania</sub> |
 | 688 | [Andrei Vasilescu](https://github.com/vasyop) <sub>&#64;vasyop</sub> | **37** | 3 | <sub>Bucharest</sub> |
-| 689 | [Marius Fersigan](https://github.com/algunion) <sub>&#64;algunion</sub> | **36** | 89 | <sub>Romania</sub> |
+| 689 | [Marius Fersigan](https://github.com/algunion) <sub>&#64;algunion</sub> | **36** | 88 | <sub>Romania</sub> |
 | 690 | [Mihai Balint](https://github.com/MihaiBalint) <sub>&#64;MihaiBalint</sub> | **36** | 81 | <sub>Timisoara, Romania</sub> |
 | 691 | [Ștefan Suciu](https://github.com/stefansbv) <sub>&#64;stefansbv</sub> | **36** | 72 | <sub>Romania</sub> |
 | 692 | [Bogdan Cristea](https://github.com/cristeab) <sub>&#64;cristeab</sub> | **36** | 66 | <sub>Bucharest, Romania</sub> |
@@ -1415,7 +1415,7 @@
 | 757 | [Ionut Marinescu](https://github.com/quasiperfect) <sub>&#64;quasiperfect</sub> | **34** | 0 | <sub>Romania</sub> |
 | 758 | [Grigore-Gabriel Trifan](https://github.com/GregTrifan) <sub>&#64;GregTrifan</sub> | **33** | 113 | <sub>Tecuci, Romania</sub> |
 | 759 | [Daniel Turuș](https://github.com/danielturus) <sub>&#64;danielturus</sub> | **33** | 103 | <sub>Cluj-Napoca, Romania</sub> |
-| 760 | [Dragos Varovici](https://github.com/dragosv) <sub>&#64;dragosv</sub> | **33** | 89 | <sub>Bucharest, Romania</sub> |
+| 760 | [Dragos Varovici](https://github.com/dragosv) <sub>&#64;dragosv</sub> | **33** | 90 | <sub>Bucharest, Romania</sub> |
 | 761 | [Dorin-Andrei Geman](https://github.com/doringeman) <sub>&#64;doringeman</sub> | **33** | 50 | <sub>Bucharest, Romania</sub> |
 | 762 | [Daniel Mircea](https://github.com/viseztrance) <sub>&#64;viseztrance</sub> | **33** | 47 | <sub>Buzău, Romania</sub> |
 | 763 | [Janos Rusiczki](https://github.com/janosrusiczki) <sub>&#64;janosrusiczki</sub> | **33** | 38 | <sub>Baia Mare, Romania</sub> |

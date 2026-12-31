@@ -958,11 +958,11 @@
 | 122 | [Kudzanai Siame](https://github.com/habari1996) <sub>&#64;habari1996</sub> | **215** | 197 | 12 | 0 | 0 |
 | 123 | [David Mwape](https://github.com/David3D-AndweM) <sub>&#64;David3D-AndweM</sub> | **214** | 174 | 28 | 0 | 0 |
 | 124 | [Gideck M Pumbwe](https://github.com/Pumbwe) <sub>&#64;Pumbwe</sub> | **208** | 206 | 0 | 0 | 0 |
-| 125 | [CHRISTOPHER ZULU](https://github.com/christopherzulu0) <sub>&#64;christopherzulu0</sub> | **207** | 200 | 0 | 0 | 0 |
-| 126 | [Washington Digital company](https://github.com/wdctelecoms) <sub>&#64;wdctelecoms</sub> | **206** | 197 | 3 | 0 | 0 |
-| 127 | [Timothy Simwawa](https://github.com/simwawatim) <sub>&#64;simwawatim</sub> | **204** | 157 | 27 | 0 | 0 |
-| 128 | [Gerald Mumba](https://github.com/GeraldMumba) <sub>&#64;GeraldMumba</sub> | **202** | 195 | 1 | 0 | 0 |
-| 129 | [Skenwise](https://github.com/Skenwise) <sub>&#64;Skenwise</sub> | **200** | 182 | 10 | 0 | 0 |
+| 125 | [Washington Digital company](https://github.com/wdctelecoms) <sub>&#64;wdctelecoms</sub> | **206** | 197 | 3 | 0 | 0 |
+| 126 | [Timothy Simwawa](https://github.com/simwawatim) <sub>&#64;simwawatim</sub> | **204** | 157 | 27 | 0 | 0 |
+| 127 | [Gerald Mumba](https://github.com/GeraldMumba) <sub>&#64;GeraldMumba</sub> | **202** | 195 | 1 | 0 | 0 |
+| 128 | [Skenwise](https://github.com/Skenwise) <sub>&#64;Skenwise</sub> | **200** | 182 | 10 | 0 | 0 |
+| 129 | [CHRISTOPHER ZULU](https://github.com/christopherzulu0) <sub>&#64;christopherzulu0</sub> | **197** | 190 | 0 | 0 | 0 |
 | 130 | [MwapeDoreen](https://github.com/Doreen2002) <sub>&#64;Doreen2002</sub> | **195** | 36 | 153 | 0 | 1 |
 | 131 | [Innocent Mugwadi](https://github.com/innocent1105) <sub>&#64;innocent1105</sub> | **193** | 144 | 0 | 0 | 0 |
 | 132 | [Luyando Shilukukwa](https://github.com/Luyandosnt) <sub>&#64;Luyandosnt</sub> | **192** | 183 | 2 | 0 | 0 |

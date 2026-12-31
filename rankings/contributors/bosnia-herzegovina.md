@@ -431,15 +431,6 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Faruk314"><img src="https://avatars.githubusercontent.com/u/76739793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faruk314"><b>Faruk Spahic</b></a><br><sub>&#64;Faruk314 · 6 followers</sub></td>
-<td align="right"><b>630</b></td>
-<td align="right">628</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/tariky"><img src="https://avatars.githubusercontent.com/u/24266215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tariky"><b>Tarik Čaplja</b></a><br><sub>&#64;tariky · 4 followers</sub></td>
 <td align="right"><b>618</b></td>
 <td align="right">611</td>
@@ -448,12 +439,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/AlfaGongGong"><img src="https://avatars.githubusercontent.com/u/64241482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlfaGongGong"><b>Jasenko Bozinovic</b></a><br><sub>&#64;AlfaGongGong · 1 followers</sub></td>
 <td align="right"><b>617</b></td>
 <td align="right">584</td>
 <td align="right">5</td>
 <td align="right">21</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/Faruk314"><img src="https://avatars.githubusercontent.com/u/76739793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Faruk314"><b>Faruk Spahic</b></a><br><sub>&#64;Faruk314 · 6 followers</sub></td>
+<td align="right"><b>614</b></td>
+<td align="right">612</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1170,12 +1170,12 @@
 | 326 | [Medina Ferhatović](https://github.com/MedinaFerhatovic) <sub>&#64;MedinaFerhatovic</sub> | **76** | 66 | 3 | 3 | 0 |
 | 327 | [Adis Deliomerovic](https://github.com/adis992) <sub>&#64;adis992</sub> | **75** | 68 | 0 | 0 | 0 |
 | 328 | [Hamza Čutuna](https://github.com/HamzaCutuna) <sub>&#64;HamzaCutuna</sub> | **75** | 66 | 0 | 0 | 0 |
-| 329 | [Belmin Haračić](https://github.com/BelminHaracic) <sub>&#64;BelminHaracic</sub> | **75** | 62 | 9 | 1 | 0 |
-| 330 | [Mirza Cakal](https://github.com/MirzaCakal-student) <sub>&#64;MirzaCakal-student</sub> | **75** | 49 | 13 | 0 | 2 |
-| 331 | [Tarik Sorguc](https://github.com/tsorguc) <sub>&#64;tsorguc</sub> | **75** | 47 | 25 | 0 | 0 |
-| 332 | [Robert Rozic](https://github.com/RobertRozic) <sub>&#64;RobertRozic</sub> | **74** | 71 | 0 | 0 | 0 |
-| 333 | [Selvedin Drinic](https://github.com/SelvedinFrontEnd) <sub>&#64;SelvedinFrontEnd</sub> | **74** | 71 | 0 | 0 | 0 |
-| 334 | [Adnan Mulić](https://github.com/amulic) <sub>&#64;amulic</sub> | **74** | 66 | 6 | 0 | 1 |
+| 329 | [Mirza Cakal](https://github.com/MirzaCakal-student) <sub>&#64;MirzaCakal-student</sub> | **75** | 49 | 13 | 0 | 2 |
+| 330 | [Tarik Sorguc](https://github.com/tsorguc) <sub>&#64;tsorguc</sub> | **75** | 47 | 25 | 0 | 0 |
+| 331 | [Robert Rozic](https://github.com/RobertRozic) <sub>&#64;RobertRozic</sub> | **74** | 71 | 0 | 0 | 0 |
+| 332 | [Selvedin Drinic](https://github.com/SelvedinFrontEnd) <sub>&#64;SelvedinFrontEnd</sub> | **74** | 71 | 0 | 0 | 0 |
+| 333 | [Adnan Mulić](https://github.com/amulic) <sub>&#64;amulic</sub> | **74** | 66 | 6 | 0 | 1 |
+| 334 | [Belmin Haračić](https://github.com/BelminHaracic) <sub>&#64;BelminHaracic</sub> | **74** | 61 | 9 | 1 | 0 |
 | 335 | [Amila Kukić](https://github.com/amilakukic) <sub>&#64;amilakukic</sub> | **74** | 49 | 20 | 1 | 0 |
 | 336 | [Danilo Vrančić](https://github.com/DaniloVrancic) <sub>&#64;DaniloVrancic</sub> | **74** | 49 | 24 | 0 | 0 |
 | 337 | [Marko Cerovac](https://github.com/marko-cerovac) <sub>&#64;marko-cerovac</sub> | **73** | 69 | 0 | 0 | 0 |

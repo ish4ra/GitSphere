@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/qawemlilo"><img src="https://avatars.githubusercontent.com/u/363359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qawemlilo"><b>Qawelesizwe Mlilo</b></a><br><sub>&#64;qawemlilo</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">290</td>
 <td><sub>Cape Town, Durban, Interwebs</sub></td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/CrispenGari"><img src="https://avatars.githubusercontent.com/u/59051957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrispenGari"><b>crispengari</b></a><br><sub>&#64;CrispenGari</sub></td>
 <td align="right"><b>399</b></td>
-<td align="right">244</td>
+<td align="right">245</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
@@ -312,23 +312,23 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/Khumo-Mathe"><img src="https://avatars.githubusercontent.com/u/92854875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khumo-Mathe"><b>Khumo Mathe</b></a><br><sub>&#64;Khumo-Mathe</sub></td>
-<td align="right"><b>374</b></td>
+<td align="right"><b>373</b></td>
 <td align="right">12</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/Linf0rd"><img src="https://avatars.githubusercontent.com/u/122806756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linf0rd"><b>𝕷𝖎𝖓𝖋𝖔𝖗𝖉 💾</b></a><br><sub>&#64;Linf0rd</sub></td>
+<td align="right"><b>368</b></td>
+<td align="right">31</td>
+<td><sub>Johannesburg, South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Uwami-Mgxekwa"><img src="https://avatars.githubusercontent.com/u/112516594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uwami-Mgxekwa"><b>Uwami Mgxekwa</b></a><br><sub>&#64;Uwami-Mgxekwa</sub></td>
 <td align="right"><b>367</b></td>
 <td align="right">93</td>
 <td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/Linf0rd"><img src="https://avatars.githubusercontent.com/u/122806756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linf0rd"><b>𝕷𝖎𝖓𝖋𝖔𝖗𝖉 💾</b></a><br><sub>&#64;Linf0rd</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">31</td>
-<td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

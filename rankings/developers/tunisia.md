@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/01JAMIL"><img src="https://avatars.githubusercontent.com/u/82522763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/01JAMIL"><b>Jamil Ben Brahim</b></a><br><sub>&#64;01JAMIL</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">22</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -207,28 +207,28 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/iheblaswd"><img src="https://avatars.githubusercontent.com/u/154887523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iheblaswd"><b>iheb lassoued</b></a><br><sub>&#64;iheblaswd</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">11</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/OmaarElAmri"><img src="https://avatars.githubusercontent.com/u/26025866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmaarElAmri"><b>El Amri Omar</b></a><br><sub>&#64;OmaarElAmri</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">28</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/korbirayen"><img src="https://avatars.githubusercontent.com/u/182502525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korbirayen"><b>Rayen Korbi</b></a><br><sub>&#64;korbirayen</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">31</td>
 <td><sub>Tunis , Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/codex009"><img src="https://avatars.githubusercontent.com/u/1694038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codex009"><b>Aladin Chaouachi</b></a><br><sub>&#64;codex009</sub></td>
-<td align="right"><b>370</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">37</td>
 <td><sub>tunisia</sub></td>
 </tr>
@@ -836,7 +836,7 @@
 | 202 | [Valie](https://github.com/ahmedmani) <sub>&#64;ahmedmani</sub> | **72** | 14 | <sub>Tunisia</sub> |
 | 203 | [Mohamed Talbi](https://github.com/m-talbi) <sub>&#64;m-talbi</sub> | **71** | 54 | <sub>Tunisia</sub> |
 | 204 | [Amine ben jebli](https://github.com/aminebenjebli) <sub>&#64;aminebenjebli</sub> | **71** | 21 | <sub>Tunis, Ariana</sub> |
-| 205 | [Kouki Badr](https://github.com/koukibadr) <sub>&#64;koukibadr</sub> | **70** | 78 | <sub>Tunisia</sub> |
+| 205 | [Kouki Badr](https://github.com/koukibadr) <sub>&#64;koukibadr</sub> | **70** | 79 | <sub>Tunisia</sub> |
 | 206 | [Ramzi Bouzaiene](https://github.com/ramzi-bouzaiene) <sub>&#64;ramzi-bouzaiene</sub> | **70** | 78 | <sub>Tunisia</sub> |
 | 207 | [Haikel Fazzani](https://github.com/haikelfazzani) <sub>&#64;haikelfazzani</sub> | **70** | 28 | <sub>Tunisia</sub> |
 | 208 | [R-Ladies Tunis](https://github.com/rladiestunis) <sub>&#64;rladiestunis</sub> | **69** | 23 | <sub>Tunis, Tunisia</sub> |

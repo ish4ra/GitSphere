@@ -15,7 +15,7 @@
   {"rank":6,"id":"MDQ6VXNlcjIxMjM3OTU0","login":"codebender828","name":"Jonathan Bakebwa","url":"https://github.com/codebender828","avatarUrl":"https://avatars.githubusercontent.com/u/21237954?s=80&v=4","followers":592,"publicRepos":205,"location":"Kampala, Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":7,"id":"MDQ6VXNlcjY2NTQ4NjY=","login":"ConradPB","name":"Conrad P.B","url":"https://github.com/ConradPB","avatarUrl":"https://avatars.githubusercontent.com/u/6654866?s=80&v=4","followers":540,"publicRepos":56,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":8,"id":"U_kgDODDuvpA","login":"ABAASA-BYOONA","name":"ABAASA","url":"https://github.com/ABAASA-BYOONA","avatarUrl":"https://avatars.githubusercontent.com/u/205238180?s=80&v=4","followers":517,"publicRepos":17,"location":"kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
-  {"rank":9,"id":"MDQ6VXNlcjg1NTQwNzAx","login":"jesar-enl","name":"Jesse Kyambadde","url":"https://github.com/jesar-enl","avatarUrl":"https://avatars.githubusercontent.com/u/85540701?s=80&v=4","followers":379,"publicRepos":96,"location":"Uganda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":9,"id":"MDQ6VXNlcjg1NTQwNzAx","login":"jesar-enl","name":"Jesse Kyambadde","url":"https://github.com/jesar-enl","avatarUrl":"https://avatars.githubusercontent.com/u/85540701?s=80&v=4","followers":379,"publicRepos":96,"location":"Uganda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":10,"id":"U_kgDOBj1i4w","login":"muganga-charles","name":"Muganga Charles","url":"https://github.com/muganga-charles","avatarUrl":"https://avatars.githubusercontent.com/u/104686307?s=80&v=4","followers":327,"publicRepos":84,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":11,"id":"MDQ6VXNlcjc3Njk5NjE0","login":"aivan2798","name":"aivan2798","url":"https://github.com/aivan2798","avatarUrl":"https://avatars.githubusercontent.com/u/77699614?s=80&v=4","followers":325,"publicRepos":52,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":12,"id":"MDQ6VXNlcjY0MTg5ODQx","login":"MUKE-coder","name":"MUKE JOHNBAPTIST","url":"https://github.com/MUKE-coder","avatarUrl":"https://avatars.githubusercontent.com/u/64189841?s=80&v=4","followers":324,"publicRepos":263,"location":"KAMPALA -UGANDA","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjExNzQxMjQ3","login":"neri4488","name":"Hamba Abuneri","url":"https://github.com/neri4488","avatarUrl":"https://avatars.githubusercontent.com/u/11741247?s=80&v=4","followers":10,"publicRepos":66,"location":"Kampala, Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":1000,"id":"MDQ6VXNlcjU1Mzg1NDkw","login":"Zanda256","name":"Sekiranda Hamza","url":"https://github.com/Zanda256","avatarUrl":"https://avatars.githubusercontent.com/u/55385490?s=80&v=4","followers":10,"publicRepos":63,"location":"Uganda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "fc524479cfce592c",
-"updatedAt": "2026-12-31T13:39:45.830Z",
+"contentHash": "afb3c023e88d9b0f",
+"updatedAt": "2026-12-31T14:23:36.971Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T13:39:45.830Z"
+"generatedAt": "2026-12-31T14:23:36.971Z"
 }

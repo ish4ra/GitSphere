@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/lalan21j"><img src="https://avatars.githubusercontent.com/u/14109534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalan21j"><b>Luis Mata</b></a><br><sub>&#64;lalan21j</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>383</b></td>
 <td align="right">16</td>
 <td><sub>Caracas - Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jacksonpf1"><img src="https://avatars.githubusercontent.com/u/83138568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jacksonpf1"><b>Jackson Paredes Ferranti</b></a><br><sub>&#64;jacksonpf1</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">19</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -924,7 +924,7 @@
 | 282 | [Briandev](https://github.com/briansanteliz) <sub>&#64;briansanteliz</sub> | **30** | 206 | <sub>Venezuela</sub> |
 | 283 | [Miguel Hernandez](https://github.com/hackhit) <sub>&#64;hackhit</sub> | **30** | 189 | <sub>Venezuela</sub> |
 | 284 | [Leonardo Reyes](https://github.com/24hwww) <sub>&#64;24hwww</sub> | **30** | 91 | <sub>Maracay, Venezuela</sub> |
-| 285 | [Michael Chacón](https://github.com/mcljs) <sub>&#64;mcljs</sub> | **30** | 81 | <sub>Venezuela - Caracas</sub> |
+| 285 | [Michael Chacón](https://github.com/mcljs) <sub>&#64;mcljs</sub> | **30** | 80 | <sub>Venezuela - Caracas</sub> |
 | 286 | [Cristian](https://github.com/CRISOMG) <sub>&#64;CRISOMG</sub> | **30** | 69 | <sub>Venezuela</sub> |
 | 287 | [Mariano ramirez](https://github.com/marianoeramirez) <sub>&#64;marianoeramirez</sub> | **30** | 67 | <sub>Venezuela</sub> |
 | 288 | [José Padrón](https://github.com/joselpadronc) <sub>&#64;joselpadronc</sub> | **30** | 34 | <sub>Tachíra-Venezuela</sub> |

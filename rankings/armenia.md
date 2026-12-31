@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/dannote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannote/figma-use"><b>dannote/figma-use</b></a><br><sub>Control Figma from the command line. Full read/write access for AI agents — create shapes, text, components, set styles…</sub></td>
-<td align="right"><b>621</b></td>
+<td align="right"><b>622</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
 </tr>

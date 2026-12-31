@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/greatzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/greatzh/Papers"><b>greatzh/Papers</b></a><br><sub>Image Forgery Detection and Localization (and related) Papers List</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">52</td>
 <td>HTML</td>
 </tr>

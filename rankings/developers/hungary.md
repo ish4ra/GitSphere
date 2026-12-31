@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/mogery"><img src="https://avatars.githubusercontent.com/u/66118807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mogery"><b>Gergő Móricz</b></a><br><sub>&#64;mogery</sub></td>
+<td align="right"><b>423</b></td>
+<td align="right">65</td>
+<td><sub>Budapest</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/daroczig"><img src="https://avatars.githubusercontent.com/u/495736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daroczig"><b>Gergely Daróczi</b></a><br><sub>&#64;daroczig</sub></td>
 <td align="right"><b>419</b></td>
 <td align="right">130</td>
 <td><sub>Los Angeles &amp; Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/mogery"><img src="https://avatars.githubusercontent.com/u/66118807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mogery"><b>Gergő Móricz</b></a><br><sub>&#64;mogery</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">65</td>
-<td><sub>Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -827,10 +827,10 @@
 | 193 | [Bálint](https://github.com/BalintCsala) <sub>&#64;BalintCsala</sub> | **75** | 51 | <sub>Budapest</sub> |
 | 194 | [Szikszai László](https://github.com/szikszail) <sub>&#64;szikszail</sub> | **75** | 47 | <sub>Debrecen, Hungary</sub> |
 | 195 | [Valentin Vichnal](https://github.com/valentinvichnal) <sub>&#64;valentinvichnal</sub> | **75** | 8 | <sub>Budapest, Hungary</sub> |
-| 196 | [Peter Kiss](https://github.com/ypetya) <sub>&#64;ypetya</sub> | **74** | 82 | <sub>Budapest, Hungary</sub> |
-| 197 | [Peter Czibik](https://github.com/peteyycz) <sub>&#64;peteyycz</sub> | **74** | 70 | <sub>Hungary</sub> |
-| 198 | [Nándor Holozsnyák](https://github.com/nandorholozsnyak) <sub>&#64;nandorholozsnyak</sub> | **74** | 57 | <sub>Hungary</sub> |
-| 199 | [Gábor Lehel](https://github.com/glaebhoerl) <sub>&#64;glaebhoerl</sub> | **74** | 20 | <sub>Hungary</sub> |
+| 196 | [Peter Czibik](https://github.com/peteyycz) <sub>&#64;peteyycz</sub> | **74** | 70 | <sub>Hungary</sub> |
+| 197 | [Nándor Holozsnyák](https://github.com/nandorholozsnyak) <sub>&#64;nandorholozsnyak</sub> | **74** | 57 | <sub>Hungary</sub> |
+| 198 | [Gábor Lehel](https://github.com/glaebhoerl) <sub>&#64;glaebhoerl</sub> | **74** | 20 | <sub>Hungary</sub> |
+| 199 | [Peter Kiss](https://github.com/ypetya) <sub>&#64;ypetya</sub> | **73** | 82 | <sub>Budapest, Hungary</sub> |
 | 200 | [Gábor Mező](https://github.com/unbornchikken) <sub>&#64;unbornchikken</sub> | **73** | 53 | <sub>Budapest, Hungary</sub> |
 | 201 | [Csoki](https://github.com/CsokiHUN) <sub>&#64;CsokiHUN</sub> | **72** | 44 | <sub>Hungary</sub> |
 | 202 | [Toby](https://github.com/nhtoby311) <sub>&#64;nhtoby311</sub> | **72** | 36 | <sub>Budapest, Hungary</sub> |

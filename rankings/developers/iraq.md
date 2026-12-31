@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Islam-Raad-dev"><img src="https://avatars.githubusercontent.com/u/261770703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Islam-Raad-dev"><b>Islam Raad</b></a><br><sub>&#64;Islam-Raad-dev</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">24</td>
 <td><sub>Iraq</sub></td>
 </tr>
@@ -1618,7 +1618,7 @@
 | 960 | [Non](https://github.com/NonAccount) <sub>&#64;NonAccount</sub> | **8** | 0 | <sub>Iraq, BG</sub> |
 | 961 | [Omar Hamad](https://github.com/oeh77) <sub>&#64;oeh77</sub> | **7** | 131 | <sub>Iraq</sub> |
 | 962 | [Mohammed Alrushdy](https://github.com/rushdy87) <sub>&#64;rushdy87</sub> | **7** | 112 | <sub>Iraq</sub> |
-| 963 | [Nada ✨](https://github.com/Nada-235) <sub>&#64;Nada-235</sub> | **7** | 92 | <sub>Baghdad, Iraq</sub> |
+| 963 | [Nada ✨](https://github.com/Nada-235) <sub>&#64;Nada-235</sub> | **7** | 93 | <sub>Baghdad, Iraq</sub> |
 | 964 | [Hussain Abbas](https://github.com/Hussain7Abbas) <sub>&#64;Hussain7Abbas</sub> | **7** | 49 | <sub>Iraq - Baghdad</sub> |
 | 965 | [Ahmed Nadhim](https://github.com/AhmedNazem) <sub>&#64;AhmedNazem</sub> | **7** | 48 | <sub>Iraq-Anbar</sub> |
 | 966 | [Mohammed Younis](https://github.com/MohammaedAlani) <sub>&#64;MohammaedAlani</sub> | **7** | 47 | <sub>Baghdad, Iraq</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 60 of 149 in round 2.
+- **Location discovery:** term 63 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

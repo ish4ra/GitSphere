@@ -577,150 +577,150 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/Kellystewart83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kellystewart83/waves-renaissance-eq"><b>Kellystewart83/waves-renaissance-eq</b></a><br><sub>For mixing engineers, Waves Renaissance EQ is the Windows equalizer plugin that shapes tonal balance across four bands…</sub></td>
+<td align="right"><b>581</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/stn1slv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stn1slv/awesome-integration"><b>stn1slv/awesome-integration</b></a><br><sub>A curated list of awesome system integration software and resources.</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">97</td>
 <td>Markdown</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Delt06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Delt06/toon-rp"><b>Delt06/toon-rp</b></a><br><sub>🌔 A Scriptable Render Pipeline (SRP) designed for toon/stylized visuals. Features custom lighting pipeline, multiple s…</sub></td>
 <td align="right"><b>566</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Momciloo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Momciloo/fun-with-sockets"><b>Momciloo/fun-with-sockets</b></a></td>
 <td align="right"><b>556</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/vpn-how-to"><b>ClusterM/vpn-how-to</b></a><br><sub>Максимально простые инструкции по созданию своего персонального VPN сервера</sub></td>
 <td align="right"><b>555</b></td>
 <td align="right">57</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/umpirsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umpirsky/language-list"><b>umpirsky/language-list</b></a><br><sub>List of all languages with names and ISO 639-1 codes in all languages and all data formats.</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">217</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/ndisapi"><b>wiresock/ndisapi</b></a><br><sub>C/C++ and .NET interfaces to Windows Packet Filter (WinpkFilter). Inspect, filter, modify, and inject network packets f…</sub></td>
 <td align="right"><b>554</b></td>
 <td align="right">103</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
 <td align="right"><b>551</b></td>
 <td align="right">112</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/WildChlamydia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WildChlamydia/MiVOLO"><b>WildChlamydia/MiVOLO</b></a><br><sub>MiVOLO age &amp; gender transformer neural network</sub></td>
 <td align="right"><b>550</b></td>
 <td align="right">100</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-hybrid-material"><b>kristijanhusak/vim-hybrid-material</b></a><br><sub>Material color scheme for Vim based on w0ng/vim-hybrid color scheme</sub></td>
 <td align="right"><b>543</b></td>
 <td align="right">45</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/lukicdarkoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukicdarkoo/rpi-wifi"><b>lukicdarkoo/rpi-wifi</b></a><br><sub>Configures simultaneous AP and Managed Mode Wifi on Raspberry Pi</sub></td>
 <td align="right"><b>539</b></td>
 <td align="right">114</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/url2img"><b>gen2brain/url2img</b></a> <sub>archived</sub><br><sub>HTTP server with API for capturing screenshots of websites</sub></td>
 <td align="right"><b>529</b></td>
 <td align="right">38</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/sopov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sopov/resumeio2pdf"><b>sopov/resumeio2pdf</b></a><br><sub>Convert resume.io to pdf</sub></td>
 <td align="right"><b>521</b></td>
 <td align="right">90</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/us3ruseruseruser200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/us3ruseruseruser200/patchright-enhanced"><b>us3ruseruseruser200/patchright-enhanced</b></a><br><sub>Browser automation toolkit for QA, monitoring and internal workflows</sub></td>
 <td align="right"><b>520</b></td>
 <td align="right">97</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/draganbabic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/draganbabic/uni-form"><b>draganbabic/uni-form</b></a><br><sub>Uni-Form is a framework that standardizes form markup and styles it with CSS giving you two most widely used layout opt…</sub></td>
 <td align="right"><b>512</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/mr-fatalyst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-fatalyst/fastopenapi"><b>mr-fatalyst/fastopenapi</b></a><br><sub>FastOpenAPI is a library for generating and integrating OpenAPI schemas using Pydantic v2 and various frameworks (AioHt…</sub></td>
 <td align="right"><b>508</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mudroljub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mudroljub/programming-quotes-api"><b>mudroljub/programming-quotes-api</b></a><br><sub>Programming Quotes API for open source projects.</sub></td>
 <td align="right"><b>506</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/DiffMorph"><b>volotat/DiffMorph</b></a><br><sub>Image morphing without reference points by applying warp maps and optimizing over them.</sub></td>
 <td align="right"><b>485</b></td>
 <td align="right">54</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/M1z23R.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1z23R/ESP8266-EvilTwin"><b>M1z23R/ESP8266-EvilTwin</b></a><br><sub>ESP8266-Evil Twin with deauth capability</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">84</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Delt06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Delt06/urp-toon-shader"><b>Delt06/urp-toon-shader</b></a><br><sub>🌔 Toon shader for Unity&#39;s Universal Render Pipeline.</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">44</td>
 <td>ShaderLab</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/saxon1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saxon1964/neovim-tips"><b>saxon1964/neovim-tips</b></a><br><sub>Discover hundreds of Neovim tips, tricks, and shortcuts — and even add your own! You’ll also get a beautifully formatte…</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">15</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/soulthreads.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soulthreads/imgui-plot"><b>soulthreads/imgui-plot</b></a> <sub>archived</sub><br><sub>An improved plot widget for Dear ImGui, aimed at displaying audio data</sub></td>
-<td align="right"><b>470</b></td>
-<td align="right">48</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -736,17 +736,17 @@
 | Python | 13 | ██████▏ | 14k | #11 <a href="https://github.com/s3rius/FastAPI-template">s3rius/FastAPI-template</a> |
 | Go | 10 | ████▊ | 23k | #3 <a href="https://github.com/semaphoreui/semaphore">semaphoreui/semaphore</a> |
 | No language detected | 8 | ███▊ | 29k | #1 <a href="https://github.com/milanm/DevOps-Roadmap">milanm/DevOps-Roadmap</a> |
-| C++ | 6 | ██▉ | 5.0k | #21 <a href="https://github.com/wiresock/proxifyre">wiresock/proxifyre</a> |
 | TypeScript | 6 | ██▉ | 4.0k | #50 <a href="https://github.com/gemini-testing/testplane">gemini-testing/testplane</a> |
+| C++ | 5 | ██▍ | 4.5k | #21 <a href="https://github.com/wiresock/proxifyre">wiresock/proxifyre</a> |
 | Vim Script | 4 | █▉ | 19k | #2 <a href="https://github.com/morhetz/gruvbox">morhetz/gruvbox</a> |
 | C# | 4 | █▉ | 6.6k | #9 <a href="https://github.com/ClusterM/hakchi2">ClusterM/hakchi2</a> |
 | Java | 4 | █▉ | 6.1k | #5 <a href="https://github.com/oblac/jodd">oblac/jodd</a> |
 | Swift | 4 | █▉ | 3.8k | #31 <a href="https://github.com/AlexeyBelezeko/TBIconTransitionKit">AlexeyBelezeko/TBIconTransitionKit</a> |
+| Rust | 3 | █▍ | 6.1k | #7 <a href="https://github.com/pamburus/hl">pamburus/hl</a> |
 | Shell | 3 | █▍ | 5.5k | #6 <a href="https://github.com/milanm/DotNet-Developer-Roadmap">milanm/DotNet-Developer-Roadmap</a> |
 | PHP | 3 | █▍ | 5.3k | #10 <a href="https://github.com/orangehill/iseed">orangehill/iseed</a> |
 | C | 3 | █▍ | 4.3k | #12 <a href="https://github.com/gen2brain/raylib-go">gen2brain/raylib-go</a> |
 | HTML | 2 | █ | 5.8k | #4 <a href="https://github.com/umpirsky/country-list">umpirsky/country-list</a> |
-| Rust | 2 | █ | 5.5k | #7 <a href="https://github.com/pamburus/hl">pamburus/hl</a> |
 | Jupyter Notebook | 1 | ▌ | 1.9k | #19 <a href="https://github.com/Arturus/kaggle-web-traffic">Arturus/kaggle-web-traffic</a> |
 | SCSS | 1 | ▌ | 1.8k | #22 <a href="https://github.com/morhetz/gruvbox-contrib">morhetz/gruvbox-contrib</a> |
 | Common Lisp | 1 | ▌ | 1.5k | #27 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
@@ -755,9 +755,9 @@
 | Nix | 1 | ▌ | 895 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
 | GDScript | 1 | ▌ | 851 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 706 | #66 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
-| Markdown | 1 | ▌ | 574 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
-| Lua | 1 | ▌ | 475 | #99 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
-| ShaderLab | 1 | ▌ | 475 | #98 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |
+| Markdown | 1 | ▌ | 574 | #81 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
+| Lua | 1 | ▌ | 475 | #100 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
+| ShaderLab | 1 | ▌ | 475 | #99 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 470 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 475 stars; 150 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

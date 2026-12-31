@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Mervew2003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mervew2003/langgraph"><b>Mervew2003/langgraph</b></a><br><sub>Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence an…</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -738,7 +738,7 @@
 | PHP | 11 | █████▉ | 995 | #17 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | TypeScript | 10 | █████▍ | 1.1k | #12 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 740 | #15 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
-| Rust | 7 | ███▊ | 5.7k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| Rust | 7 | ███▊ | 5.8k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | C++ | 6 | ███▎ | 376 | #63 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 370 | #20 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 952 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |

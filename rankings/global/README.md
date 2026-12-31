@@ -40,17 +40,17 @@ GitHub Markdown cannot sort tables, so each useful ordering is its own page. Pic
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>336,316</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>336,685</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/8683378?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a> <sub>&#64;gustavoguanabara</sub> | <b>119,299</b> | 🇧🇷 <a href="../developers/brazil.md">Brazil</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,136</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,298</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,299</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,901</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 
 ### 🔥 Contributors
 
 | # | Developer | Contributions | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/72720429?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jaymar921"><b>Jayharron Abejar</b></a> <sub>&#64;jaymar921</sub> | <b>1,687,714</b> | 🇵🇭 <a href="../contributors/philippines.md">Philippines</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/72720429?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jaymar921"><b>Jayharron Abejar</b></a> <sub>&#64;jaymar921</sub> | <b>1,727,835</b> | 🇵🇭 <a href="../contributors/philippines.md">Philippines</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/42554663?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Awan"><b>Muhammad Abdullah Khabir</b></a> <sub>&#64;Awan</sub> | <b>1,031,529</b> | 🇵🇰 <a href="../contributors/pakistan.md">Pakistan</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/8161064?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/saberzero1"><b>Emile Bangma</b></a> <sub>&#64;saberzero1</sub> | <b>287,962</b> | 🇳🇱 <a href="../contributors/netherlands.md">Netherlands</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/276020288?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a> <sub>&#64;Dippp10-ally</sub> | <b>259,621</b> | 🇴🇲 <a href="../contributors/oman.md">Oman</a> |

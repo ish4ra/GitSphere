@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Cuperino"><img src="https://avatars.githubusercontent.com/u/1840407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cuperino"><b>Javier O. Cordero Pérez</b></a><br><sub>&#64;Cuperino · 75 followers</sub></td>
+<td><a href="https://github.com/Cuperino"><img src="https://avatars.githubusercontent.com/u/1840407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cuperino"><b>Javier O. Cordero Pérez</b></a><br><sub>&#64;Cuperino · 76 followers</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">544</td>
 <td align="right">9</td>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Angel Suarez](https://github.com/Suareza1992) <sub>&#64;Suareza1992</sub> | **264** | 257 | 0 | 0 | 0 |
+| 101 | [Angel Suarez](https://github.com/Suareza1992) <sub>&#64;Suareza1992</sub> | **267** | 261 | 0 | 0 | 0 |
 | 102 | [Elvis Nieves](https://github.com/gabynevada) <sub>&#64;gabynevada</sub> | **262** | 66 | 178 | 6 | 8 |
 | 103 | [Leandro De la cruz](https://github.com/leandrocitygear) <sub>&#64;leandrocitygear</sub> | **261** | 257 | 0 | 0 | 0 |
 | 104 | [𖤐 Melody H. Song 𖤐](https://github.com/MelodyHSong) <sub>&#64;MelodyHSong</sub> | **255** | 238 | 5 | 0 | 1 |

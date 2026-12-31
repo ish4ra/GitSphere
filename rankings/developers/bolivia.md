@@ -1298,7 +1298,7 @@
 | 648 | [Christian Vega](https://github.com/MarbelVega) <sub>&#64;MarbelVega</sub> | **6** | 333 | <sub>Bolivia</sub> |
 | 649 | [Bismarck Villca](https://github.com/villcabo) <sub>&#64;villcabo</sub> | **6** | 90 | <sub>Bolivia</sub> |
 | 650 | [Ivan Martinez](https://github.com/jesulim) <sub>&#64;jesulim</sub> | **6** | 72 | <sub>Sucre - Bolivia</sub> |
-| 651 | [Alexander](https://github.com/alex-ismailov) <sub>&#64;alex-ismailov</sub> | **6** | 65 | <sub>Bolivia, Tarija</sub> |
+| 651 | [Alexander](https://github.com/alex-ismailov) <sub>&#64;alex-ismailov</sub> | **6** | 66 | <sub>Bolivia, Tarija</sub> |
 | 652 | [Miguel Atencio Vargas](https://github.com/miguel-atencio-vargas) <sub>&#64;miguel-atencio-vargas</sub> | **6** | 65 | <sub>La Paz, Bolivia</sub> |
 | 653 | [C-ArenA](https://github.com/C-ArenA) <sub>&#64;C-ArenA</sub> | **6** | 64 | <sub>Bolivia</sub> |
 | 654 | [Luis Jose Jimenez Peña](https://github.com/LuYaSC) <sub>&#64;LuYaSC</sub> | **6** | 64 | <sub>La Paz, Bolivia</sub> |

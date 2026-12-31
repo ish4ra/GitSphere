@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/onesine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onesine/react-tailwindcss-datepicker"><b>onesine/react-tailwindcss-datepicker</b></a><br><sub>Modern date range picker component for React using Tailwind 3 and dayjs. Alternative to Litepie Datepicker.</sub></td>
 <td align="right"><b>608</b></td>
-<td align="right">206</td>
+<td align="right">207</td>
 <td>TypeScript</td>
 </tr>
 <tr>

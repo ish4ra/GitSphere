@@ -767,8 +767,8 @@
 | 133 | [ibrahim AKIN](https://github.com/ibrahimAKIN) <sub>&#64;ibrahimAKIN</sub> | **687** | 45 | <sub>Turkiye</sub> |
 | 134 | [Ahmet Çetinkaya](https://github.com/ahmet-cetinkaya) <sub>&#64;ahmet-cetinkaya</sub> | **686** | 70 | <sub>Turkey</sub> |
 | 135 | [Kadriye Macit](https://github.com/KadriyeMacit) <sub>&#64;KadriyeMacit</sub> | **684** | 64 | <sub>Ankara</sub> |
-| 136 | [Mimar Aslan](https://github.com/mimaraslan) <sub>&#64;mimaraslan</sub> | **683** | 99 | <sub>Istanbul, Türkiye</sub> |
-| 137 | [Enis Necipoglu](https://github.com/enisn) <sub>&#64;enisn</sub> | **682** | 143 | <sub>Antalya / Turkey</sub> |
+| 136 | [Enis Necipoglu](https://github.com/enisn) <sub>&#64;enisn</sub> | **682** | 143 | <sub>Antalya / Turkey</sub> |
+| 137 | [Mimar Aslan](https://github.com/mimaraslan) <sub>&#64;mimaraslan</sub> | **682** | 99 | <sub>Istanbul, Türkiye</sub> |
 | 138 | [Milad Akarie](https://github.com/Milad-Akarie) <sub>&#64;Milad-Akarie</sub> | **681** | 43 | <sub>Ankara, Turkey</sub> |
 | 139 | [ramin csy](https://github.com/ramincsy) <sub>&#64;ramincsy</sub> | **680** | 13 | <sub>Ankara- İstanbul</sub> |
 | 140 | [Murat Baseren](https://github.com/muratbaseren) <sub>&#64;muratbaseren</sub> | **669** | 113 | <sub>Istanbul, Turkey</sub> |
@@ -840,8 +840,8 @@
 | 206 | [Muhammet Ali Köker](https://github.com/alikoker) <sub>&#64;alikoker</sub> | **476** | 23 | <sub>Ankara, Turkey</sub> |
 | 207 | [Abdurrahman Rajab](https://github.com/a0m0rajab) <sub>&#64;a0m0rajab</sub> | **475** | 191 | <sub>Turkey</sub> |
 | 208 | [Varol Maksutoğlu](https://github.com/waroi) <sub>&#64;waroi</sub> | **475** | 100 | <sub>İstanbul</sub> |
-| 209 | [Enes Deniz](https://github.com/3nesdeniz) <sub>&#64;3nesdeniz</sub> | **474** | 45 | <sub>Türkiye</sub> |
-| 210 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **472** | 374 | <sub>Manisa, Turkey</sub> |
+| 209 | [Enes Deniz](https://github.com/3nesdeniz) <sub>&#64;3nesdeniz</sub> | **473** | 45 | <sub>Türkiye</sub> |
+| 210 | [Ramazan Sancar](https://github.com/ramazansancar) <sub>&#64;ramazansancar</sub> | **471** | 374 | <sub>Manisa, Turkey</sub> |
 | 211 | [Yusuf Demirci](https://github.com/meyusufdemirci) <sub>&#64;meyusufdemirci</sub> | **469** | 25 | <sub>Istanbul, Turkey</sub> |
 | 212 | [Mustafa KIZILTAY](https://github.com/mkiziltay) <sub>&#64;mkiziltay</sub> | **468** | 44 | <sub>Turkey</sub> |
 | 213 | [Onur ULUSOY](https://github.com/onuratakan) <sub>&#64;onuratakan</sub> | **467** | 711 | <sub>Istanbul</sub> |
@@ -849,38 +849,38 @@
 | 215 | [Ata Hakçıl](https://github.com/ignis-sec) <sub>&#64;ignis-sec</sub> | **464** | 58 | <sub>Turkey</sub> |
 | 216 | [Uğur Arıcı](https://github.com/ugurarici) <sub>&#64;ugurarici</sub> | **463** | 63 | <sub>İstanbul, Turkey</sub> |
 | 217 | [Besim ALTINOK](https://github.com/besimaltnok) <sub>&#64;besimaltnok</sub> | **462** | 83 | <sub>Ankara</sub> |
-| 218 | [Bora Canbula](https://github.com/canbula) <sub>&#64;canbula</sub> | **459** | 33 | <sub>Manisa, Turkey</sub> |
-| 219 | [Ferhan](https://github.com/nuranferhan) <sub>&#64;nuranferhan</sub> | **454** | 38 | <sub>Istanbul, Turkey</sub> |
-| 220 | [Jonathan Healy](https://github.com/jonhealy1) <sub>&#64;jonhealy1</sub> | **453** | 93 | <sub>Antalya</sub> |
+| 218 | [Bora Canbula](https://github.com/canbula) <sub>&#64;canbula</sub> | **458** | 33 | <sub>Manisa, Turkey</sub> |
+| 219 | [Ferhan](https://github.com/nuranferhan) <sub>&#64;nuranferhan</sub> | **455** | 38 | <sub>Istanbul, Turkey</sub> |
+| 220 | [Jonathan Healy](https://github.com/jonhealy1) <sub>&#64;jonhealy1</sub> | **452** | 93 | <sub>Antalya</sub> |
 | 221 | [Enes Polat](https://github.com/enespolat25) <sub>&#64;enespolat25</sub> | **451** | 341 | <sub>Erzurum</sub> |
 | 222 | [Engin Karataş](https://github.com/EnginKARATAS) <sub>&#64;EnginKARATAS</sub> | **450** | 121 | <sub>Gebze, Kocaeli, Turkiye</sub> |
-| 223 | [utkuali](https://github.com/utkuali) <sub>&#64;utkuali</sub> | **447** | 27 | <sub>Turkey</sub> |
+| 223 | [utkuali](https://github.com/utkuali) <sub>&#64;utkuali</sub> | **447** | 28 | <sub>Turkey</sub> |
 | 224 | [Sinan URUN](https://github.com/sinanurun) <sub>&#64;sinanurun</sub> | **445** | 90 | <sub>izmir</sub> |
 | 225 | [İHSAN DAĞCI](https://github.com/ihsandagci) <sub>&#64;ihsandagci</sub> | **440** | 1 | <sub>ÇORUM TURKEY</sub> |
 | 226 | [NakoTurk](https://github.com/okannako) <sub>&#64;okannako</sub> | **436** | 136 | <sub>Turkey</sub> |
-| 227 | [Enes Bayram](https://github.com/enesbayyram) <sub>&#64;enesbayyram</sub> | **436** | 23 | <sub>İstanbul</sub> |
-| 228 | [Mert Gör 🇹🇷🦋☝](https://github.com/hwpplayer1) <sub>&#64;hwpplayer1</sub> | **435** | 117 | <sub>İstanbul , Türkiye</sub> |
+| 227 | [Mert Gör 🇹🇷🦋☝](https://github.com/hwpplayer1) <sub>&#64;hwpplayer1</sub> | **436** | 117 | <sub>İstanbul , Türkiye</sub> |
+| 228 | [Enes Bayram](https://github.com/enesbayyram) <sub>&#64;enesbayyram</sub> | **436** | 23 | <sub>İstanbul</sub> |
 | 229 | [Recai Oktaş](https://github.com/roktas) <sub>&#64;roktas</sub> | **431** | 29 | <sub>Türkiye</sub> |
 | 230 | [Çağrı Taşkın](https://github.com/cagritaskn) <sub>&#64;cagritaskn</sub> | **430** | 4 | <sub>Turkey</sub> |
 | 231 | [Barış Aslan](https://github.com/barissaslan) <sub>&#64;barissaslan</sub> | **429** | 33 | <sub>Istanbul</sub> |
 | 232 | [enes](https://github.com/enestoy) <sub>&#64;enestoy</sub> | **427** | 76 | <sub>Turkey</sub> |
-| 233 | [Hootan Hemmati](https://github.com/hootanht) <sub>&#64;hootanht</sub> | **425** | 114 | <sub>kutahya</sub> |
-| 234 | [Metehan Gültekin](https://github.com/mgmetehan) <sub>&#64;mgmetehan</sub> | **424** | 84 | <sub>Istanbul</sub> |
-| 235 | [Emre YILMAZ](https://github.com/delirehberi) <sub>&#64;delirehberi</sub> | **424** | 54 | <sub>Izmir, Turkey</sub> |
+| 233 | [Emre YILMAZ](https://github.com/delirehberi) <sub>&#64;delirehberi</sub> | **425** | 55 | <sub>Izmir, Turkey</sub> |
+| 234 | [Murat Kazma](https://github.com/muratkazma0) <sub>&#64;muratkazma0</sub> | **425** | 23 | <sub>Istanbul</sub> |
+| 235 | [Hootan Hemmati](https://github.com/hootanht) <sub>&#64;hootanht</sub> | **424** | 114 | <sub>kutahya</sub> |
 | 236 | [Ilya N. Zykin](https://github.com/the-teacher) <sub>&#64;the-teacher</sub> | **424** | 48 | <sub>Istanbul</sub> |
-| 237 | [Murat Kazma](https://github.com/muratkazma0) <sub>&#64;muratkazma0</sub> | **424** | 23 | <sub>Istanbul</sub> |
+| 237 | [Metehan Gültekin](https://github.com/mgmetehan) <sub>&#64;mgmetehan</sub> | **423** | 84 | <sub>Istanbul</sub> |
 | 238 | [Arda Kılıçdağı](https://github.com/Ardakilic) <sub>&#64;Ardakilic</sub> | **422** | 194 | <sub>Istanbul</sub> |
 | 239 | [Nisa Efendioğlu](https://github.com/nisaefendioglu) <sub>&#64;nisaefendioglu</sub> | **422** | 62 | <sub>Istanbul, Turkey</sub> |
 | 240 | [Sercan Eraslan](https://github.com/sercaneraslan) <sub>&#64;sercaneraslan</sub> | **421** | 18 | <sub>Istanbul / Turkey</sub> |
 | 241 | [Adem Özcan](https://github.com/Adem68) <sub>&#64;Adem68</sub> | **420** | 20 | <sub>Istanbul, Turkey</sub> |
-| 242 | [Mesut Pişkin](https://github.com/mesutpiskin) <sub>&#64;mesutpiskin</sub> | **415** | 46 | <sub>Istanbul</sub> |
-| 243 | [Furkan Evin](https://github.com/furkanevin) <sub>&#64;furkanevin</sub> | **415** | 38 | <sub>İzmir</sub> |
-| 244 | [Ezgi Turalı](https://github.com/ezgiturali) <sub>&#64;ezgiturali</sub> | **415** | 14 | <sub>Istanbul, Turkey</sub> |
-| 245 | [Alican Akkuş](https://github.com/AlicanAkkus) <sub>&#64;AlicanAkkus</sub> | **414** | 166 | <sub>Istanbul</sub> |
+| 242 | [Samet](https://github.com/sametceng) <sub>&#64;sametceng</sub> | **416** | 7 | <sub>İzmir</sub> |
+| 243 | [Mesut Pişkin](https://github.com/mesutpiskin) <sub>&#64;mesutpiskin</sub> | **415** | 46 | <sub>Istanbul</sub> |
+| 244 | [Furkan Evin](https://github.com/furkanevin) <sub>&#64;furkanevin</sub> | **415** | 38 | <sub>İzmir</sub> |
+| 245 | [Ezgi Turalı](https://github.com/ezgiturali) <sub>&#64;ezgiturali</sub> | **415** | 14 | <sub>Istanbul, Turkey</sub> |
 | 246 | [Can Gökçeaslan](https://github.com/cangokceaslan) <sub>&#64;cangokceaslan</sub> | **413** | 60 | <sub>Istanbul / Turkey</sub> |
-| 247 | [sametcn99](https://github.com/sametcn99) <sub>&#64;sametcn99</sub> | **410** | 100 | <sub>Ankara, Turkey</sub> |
-| 248 | [Samet](https://github.com/sametceng) <sub>&#64;sametceng</sub> | **410** | 7 | <sub>İzmir</sub> |
-| 249 | [Mustafa Karakaya](https://github.com/mukk38) <sub>&#64;mukk38</sub> | **409** | 33 | <sub>Ankara</sub> |
+| 247 | [Alican Akkuş](https://github.com/AlicanAkkus) <sub>&#64;AlicanAkkus</sub> | **412** | 166 | <sub>Istanbul</sub> |
+| 248 | [sametcn99](https://github.com/sametcn99) <sub>&#64;sametcn99</sub> | **410** | 100 | <sub>Ankara, Turkey</sub> |
+| 249 | [Mustafa Karakaya](https://github.com/mukk38) <sub>&#64;mukk38</sub> | **410** | 33 | <sub>Ankara</sub> |
 | 250 | [Şükrü Talha Karadayı](https://github.com/stalhakaradayi) <sub>&#64;stalhakaradayi</sub> | **409** | 7 | <sub>İstanbul</sub> |
 
 </details>
@@ -893,55 +893,55 @@
 | 251 | [alirizaadiyahsi](https://github.com/alirizaadiyahsi) <sub>&#64;alirizaadiyahsi</sub> | **408** | 78 | <sub>İstanbul, TÜRKİYE</sub> |
 | 252 | [Alper Hankendi](https://github.com/alperhankendi) <sub>&#64;alperhankendi</sub> | **407** | 65 | <sub>Turkey,Istanbul</sub> |
 | 253 | [Ergenekon Yiğit](https://github.com/ergenekonyigit) <sub>&#64;ergenekonyigit</sub> | **405** | 98 | <sub>Turkey</sub> |
-| 254 | [Hakan Sinal](https://github.com/TheLastKhan) <sub>&#64;TheLastKhan</sub> | **404** | 28 | <sub>İzmir</sub> |
-| 255 | [Ömer](https://github.com/ruwiss) <sub>&#64;ruwiss</sub> | **403** | 93 | <sub>Turkey</sub> |
-| 256 | [Necdet Arda Etiman](https://github.com/Necoo33) <sub>&#64;Necoo33</sub> | **403** | 35 | <sub>Mersin, Türkiye</sub> |
-| 257 | [ışıl](https://github.com/isilkiziltas) <sub>&#64;isilkiziltas</sub> | **403** | 24 | <sub>Denizli/Turkey</sub> |
-| 258 | [Ahmet Tekçe](https://github.com/ahmettekce) <sub>&#64;ahmettekce</sub> | **403** | 10 | <sub>Gaziantep</sub> |
-| 259 | [2.8Ghz](https://github.com/2800mhz) <sub>&#64;2800mhz</sub> | **401** | 15 | <sub>İzmir,Türkiye</sub> |
+| 254 | [Hakan Sinal](https://github.com/TheLastKhan) <sub>&#64;TheLastKhan</sub> | **405** | 28 | <sub>İzmir</sub> |
+| 255 | [Ömer](https://github.com/ruwiss) <sub>&#64;ruwiss</sub> | **404** | 94 | <sub>Turkey</sub> |
+| 256 | [ışıl](https://github.com/isilkiziltas) <sub>&#64;isilkiziltas</sub> | **404** | 24 | <sub>Denizli/Turkey</sub> |
+| 257 | [Necdet Arda Etiman](https://github.com/Necoo33) <sub>&#64;Necoo33</sub> | **403** | 35 | <sub>Mersin, Türkiye</sub> |
+| 258 | [2.8Ghz](https://github.com/2800mhz) <sub>&#64;2800mhz</sub> | **403** | 15 | <sub>İzmir,Türkiye</sub> |
+| 259 | [Ahmet Tekçe](https://github.com/ahmettekce) <sub>&#64;ahmettekce</sub> | **403** | 10 | <sub>Gaziantep</sub> |
 | 260 | [Ahmet Can Güven](https://github.com/Acanguven) <sub>&#64;Acanguven</sub> | **400** | 97 | <sub>Istanbul, Turkey</sub> |
 | 261 | [Ali 🎯](https://github.com/alicalimli) <sub>&#64;alicalimli</sub> | **400** | 36 | <sub>Turkey</sub> |
 | 262 | [Rıza Sabuncu](https://github.com/riza) <sub>&#64;riza</sub> | **397** | 60 | <sub>İzmir, Turkey</sub> |
 | 263 | [Fatih](https://github.com/fatihhayri) <sub>&#64;fatihhayri</sub> | **396** | 38 | <sub>istanbul, turkey</sub> |
-| 264 | [BunyaminYavuz](https://github.com/BunyaminYavuz) <sub>&#64;BunyaminYavuz</sub> | **394** | 31 | <sub>Antalya/Turkiye</sub> |
-| 265 | [Hakan Huseyin ÖZKILIÇ](https://github.com/huseyinozkilic) <sub>&#64;huseyinozkilic</sub> | **393** | 239 | <sub>Istanbul, Türkiye</sub> |
+| 264 | [Hakan Huseyin ÖZKILIÇ](https://github.com/huseyinozkilic) <sub>&#64;huseyinozkilic</sub> | **393** | 239 | <sub>Istanbul, Türkiye</sub> |
+| 265 | [BunyaminYavuz](https://github.com/BunyaminYavuz) <sub>&#64;BunyaminYavuz</sub> | **393** | 31 | <sub>Antalya/Turkiye</sub> |
 | 266 | [Arda](https://github.com/ardamoustafa1) <sub>&#64;ardamoustafa1</sub> | **392** | 52 | <sub>İstanbul</sub> |
 | 267 | [Hüseyin ASLAN](https://github.com/haslan82) <sub>&#64;haslan82</sub> | **390** | 60 | <sub>Beykoz / İSTANBUL</sub> |
-| 268 | [Yunus](https://github.com/Yunushan) <sub>&#64;Yunushan</sub> | **389** | 47 | <sub>Istanbul,Turkey</sub> |
-| 269 | [Keyvan Arasteh](https://github.com/keyvanarasteh) <sub>&#64;keyvanarasteh</sub> | **388** | 147 | <sub>Istanbul, Turkey</sub> |
-| 270 | [Caner Canpolat](https://github.com/canpolatcaner) <sub>&#64;canpolatcaner</sub> | **388** | 5 | <sub>Turkey</sub> |
+| 268 | [Caner Canpolat](https://github.com/canpolatcaner) <sub>&#64;canpolatcaner</sub> | **390** | 5 | <sub>Turkey</sub> |
+| 269 | [Yunus](https://github.com/Yunushan) <sub>&#64;Yunushan</sub> | **389** | 47 | <sub>Istanbul,Turkey</sub> |
+| 270 | [Keyvan Arasteh](https://github.com/keyvanarasteh) <sub>&#64;keyvanarasteh</sub> | **388** | 147 | <sub>Istanbul, Turkey</sub> |
 | 271 | [Engincan VESKE](https://github.com/EngincanV) <sub>&#64;EngincanV</sub> | **386** | 67 | <sub>Mugla / Turkey</sub> |
-| 272 | [Damla Köksal](https://github.com/damla) <sub>&#64;damla</sub> | **385** | 74 | <sub>İstanbul, Turkey</sub> |
-| 273 | [Okan DAVUT](https://github.com/okandavut) <sub>&#64;okandavut</sub> | **385** | 40 | <sub>Turkey</sub> |
-| 274 | [Ebi Mhmdli](https://github.com/EbiAraz) <sub>&#64;EbiAraz</sub> | **384** | 40 | <sub>Istanbul/Turkey</sub> |
-| 275 | [Baran Doğanbaş](https://github.com/BaranDoganbas) <sub>&#64;BaranDoganbas</sub> | **384** | 17 | <sub>Ankara</sub> |
+| 272 | [Okan DAVUT](https://github.com/okandavut) <sub>&#64;okandavut</sub> | **385** | 40 | <sub>Turkey</sub> |
+| 273 | [Damla Köksal](https://github.com/damla) <sub>&#64;damla</sub> | **384** | 74 | <sub>İstanbul, Turkey</sub> |
+| 274 | [Baran Doğanbaş](https://github.com/BaranDoganbas) <sub>&#64;BaranDoganbas</sub> | **384** | 17 | <sub>Ankara</sub> |
+| 275 | [Ebi Mhmdli](https://github.com/EbiAraz) <sub>&#64;EbiAraz</sub> | **383** | 40 | <sub>Istanbul/Turkey</sub> |
 | 276 | [Yigit Esmen](https://github.com/yigitesmen) <sub>&#64;yigitesmen</sub> | **383** | 8 | <sub>Izmir / Turkey</sub> |
 | 277 | [Mehmet Salih Bozkır](https://github.com/MehmetBozkir) <sub>&#64;MehmetBozkir</sub> | **382** | 67 | <sub>İstanbul</sub> |
 | 278 | [girl](https://github.com/0xgirl) <sub>&#64;0xgirl</sub> | **381** | 252 | <sub>izmir</sub> |
 | 279 | [Deniz İrgin](https://github.com/Blind-Striker) <sub>&#64;Blind-Striker</sub> | **381** | 55 | <sub>Istanbul</sub> |
-| 280 | [Alper Tunga](https://github.com/altudev) <sub>&#64;altudev</sub> | **380** | 45 | <sub>Turkey</sub> |
-| 281 | [Bilge Köşe](https://github.com/bilgekosee) <sub>&#64;bilgekosee</sub> | **378** | 104 | <sub>Turkey/Mersin</sub> |
-| 282 | [Alper Ebiçoğlu](https://github.com/ebicoglu) <sub>&#64;ebicoglu</sub> | **378** | 49 | <sub>Turkey</sub> |
-| 283 | [ADEM DAYAN](https://github.com/Ademdayan) <sub>&#64;Ademdayan</sub> | **378** | 23 | <sub>İSTANBUL</sub> |
-| 284 | [Muhammed Oğuz](https://github.com/muhammedogz) <sub>&#64;muhammedogz</sub> | **376** | 39 | <sub>Istanbul, Turkey</sub> |
-| 285 | [Yıldız Dikme](https://github.com/YildizDikme) <sub>&#64;YildizDikme</sub> | **376** | 22 | <sub>Istanbul, Türkiye</sub> |
-| 286 | [ÖZCAN YARIMDÜNYA](https://github.com/ozcanyarimdunya) <sub>&#64;ozcanyarimdunya</sub> | **375** | 137 | <sub>Istanbul, Turkey</sub> |
-| 287 | [Dogan Can Bakir](https://github.com/dogancanbakir) <sub>&#64;dogancanbakir</sub> | **375** | 34 | <sub>Amed (Diyarbakir)</sub> |
+| 280 | [Yıldız Dikme](https://github.com/YildizDikme) <sub>&#64;YildizDikme</sub> | **381** | 23 | <sub>Istanbul, Türkiye</sub> |
+| 281 | [Alper Tunga](https://github.com/altudev) <sub>&#64;altudev</sub> | **380** | 45 | <sub>Turkey</sub> |
+| 282 | [Bilge Köşe](https://github.com/bilgekosee) <sub>&#64;bilgekosee</sub> | **378** | 104 | <sub>Turkey/Mersin</sub> |
+| 283 | [Alper Ebiçoğlu](https://github.com/ebicoglu) <sub>&#64;ebicoglu</sub> | **378** | 49 | <sub>Turkey</sub> |
+| 284 | [ADEM DAYAN](https://github.com/Ademdayan) <sub>&#64;Ademdayan</sub> | **377** | 23 | <sub>İSTANBUL</sub> |
+| 285 | [Muhammed Oğuz](https://github.com/muhammedogz) <sub>&#64;muhammedogz</sub> | **376** | 40 | <sub>Istanbul, Turkey</sub> |
+| 286 | [Dogan Can Bakir](https://github.com/dogancanbakir) <sub>&#64;dogancanbakir</sub> | **376** | 34 | <sub>Amed (Diyarbakir)</sub> |
+| 287 | [ÖZCAN YARIMDÜNYA](https://github.com/ozcanyarimdunya) <sub>&#64;ozcanyarimdunya</sub> | **375** | 138 | <sub>Istanbul, Turkey</sub> |
 | 288 | [Besim Gürpınar](https://github.com/besimgurpinar) <sub>&#64;besimgurpinar</sub> | **374** | 95 | <sub>Ankara</sub> |
 | 289 | [Denis Subbotin](https://github.com/mr-tron) <sub>&#64;mr-tron</sub> | **374** | 76 | <sub>Istanbul</sub> |
 | 290 | [izni burak demirtaş](https://github.com/izniburak) <sub>&#64;izniburak</sub> | **374** | 55 | <sub>Ankara, Turkey</sub> |
 | 291 | [Furkan Karcıoğlu](https://github.com/frknkrc44) <sub>&#64;frknkrc44</sub> | **372** | 102 | <sub>Türkiye</sub> |
-| 292 | [Tarık BAĞRIYANIK](https://github.com/tbagriyanik) <sub>&#64;tbagriyanik</sub> | **372** | 66 | <sub>Istanbul / Turkiye</sub> |
+| 292 | [Tarık BAĞRIYANIK](https://github.com/tbagriyanik) <sub>&#64;tbagriyanik</sub> | **371** | 66 | <sub>Istanbul / Turkiye</sub> |
 | 293 | [Kağan Ayten](https://github.com/KaganAyten) <sub>&#64;KaganAyten</sub> | **371** | 24 | <sub>Turkey</sub> |
 | 294 | [Halil İbrahim deniz](https://github.com/HalilDeniz) <sub>&#64;HalilDeniz</sub> | **370** | 77 | <sub>Turkey</sub> |
 | 295 | [Ibrahim Uzun](https://github.com/iuzn) <sub>&#64;iuzn</sub> | **369** | 215 | <sub>Istanbul</sub> |
 | 296 | [Mehmet Ertaş](https://github.com/MehmetErtass) <sub>&#64;MehmetErtass</sub> | **369** | 21 | <sub>Istanbul, Turkey</sub> |
 | 297 | [yusufonderd](https://github.com/yusufonderd) <sub>&#64;yusufonderd</sub> | **369** | 12 | <sub>Eskisehir/Turkey</sub> |
 | 298 | [Seyfeddin Bassarac](https://github.com/seyfeddin) <sub>&#64;seyfeddin</sub> | **367** | 60 | <sub>Istanbul, Turkey</sub> |
-| 299 | [Serkan Alc](https://github.com/serkanalc) <sub>&#64;serkanalc</sub> | **367** | 27 | <sub>İstanbul, Turkey</sub> |
-| 300 | [Mertcan Yiğit](https://github.com/yigitmertcan) <sub>&#64;yigitmertcan</sub> | **367** | 24 | <sub>İstanbul,Turkey</sub> |
-| 301 | [Emin Fedar](https://github.com/eminfedar) <sub>&#64;eminfedar</sub> | **366** | 41 | <sub>Yalova / Turkey</sub> |
-| 302 | [Tayfun (Öziş) Erikan](https://github.com/tayfunoziserikan) <sub>&#64;tayfunoziserikan</sub> | **366** | 34 | <sub>Denizli / Turkey</sub> |
+| 299 | [Mertcan Yiğit](https://github.com/yigitmertcan) <sub>&#64;yigitmertcan</sub> | **367** | 24 | <sub>İstanbul,Turkey</sub> |
+| 300 | [Emin Fedar](https://github.com/eminfedar) <sub>&#64;eminfedar</sub> | **366** | 42 | <sub>Yalova / Turkey</sub> |
+| 301 | [Tayfun (Öziş) Erikan](https://github.com/tayfunoziserikan) <sub>&#64;tayfunoziserikan</sub> | **366** | 34 | <sub>Denizli / Turkey</sub> |
+| 302 | [Serkan Alc](https://github.com/serkanalc) <sub>&#64;serkanalc</sub> | **366** | 27 | <sub>İstanbul, Turkey</sub> |
 | 303 | [SADIK KUZU](https://github.com/sadikkuzu) <sub>&#64;sadikkuzu</sub> | **365** | 109 | <sub>Istanbul, Turkey</sub> |
 | 304 | [Faruk Oruç](https://github.com/bufgix) <sub>&#64;bufgix</sub> | **365** | 69 | <sub>İzmir, Turkey</sub> |
 | 305 | [Ozge Coskun Gursucu](https://github.com/codermother) <sub>&#64;codermother</sub> | **365** | 32 | <sub>Istanbul</sub> |
@@ -1213,11 +1213,11 @@
 | 563 | [Seyda Nur DEMIR](https://github.com/seydanurdemir) <sub>&#64;seydanurdemir</sub> | **243** | 35 | <sub>Istanbul</sub> |
 | 564 | [Muhammed Ali ÖZKAYA](https://github.com/m-aliozkaya) <sub>&#64;m-aliozkaya</sub> | **243** | 30 | <sub>Turkey</sub> |
 | 565 | [Furkan Tolga Yüce](https://github.com/furkantolgayuce) <sub>&#64;furkantolgayuce</sub> | **243** | 15 | <sub>İstanbul</sub> |
-| 566 | [Beyza Sarıkaya](https://github.com/rbeyzas) <sub>&#64;rbeyzas</sub> | **242** | 45 | <sub>Ankara, Turkey</sub> |
-| 567 | [M. Resid Ercan](https://github.com/residercan) <sub>&#64;residercan</sub> | **242** | 12 | <sub>Turkey</sub> |
-| 568 | [Onur Ravli](https://github.com/onurravli) <sub>&#64;onurravli</sub> | **241** | 166 | <sub>Türkiye</sub> |
-| 569 | [Erol Kaftanoğlu](https://github.com/erolkaftanoglu) <sub>&#64;erolkaftanoglu</sub> | **241** | 89 | <sub>Turkey.Istanbul</sub> |
-| 570 | [Özgür](https://github.com/yessGlory17) <sub>&#64;yessGlory17</sub> | **241** | 53 | <sub>Turkey / Çanakkale</sub> |
+| 566 | [Özgür](https://github.com/yessGlory17) <sub>&#64;yessGlory17</sub> | **242** | 53 | <sub>Turkey / Çanakkale</sub> |
+| 567 | [Beyza Sarıkaya](https://github.com/rbeyzas) <sub>&#64;rbeyzas</sub> | **242** | 45 | <sub>Ankara, Turkey</sub> |
+| 568 | [M. Resid Ercan](https://github.com/residercan) <sub>&#64;residercan</sub> | **242** | 12 | <sub>Turkey</sub> |
+| 569 | [Onur Ravli](https://github.com/onurravli) <sub>&#64;onurravli</sub> | **241** | 166 | <sub>Türkiye</sub> |
+| 570 | [Erol Kaftanoğlu](https://github.com/erolkaftanoglu) <sub>&#64;erolkaftanoglu</sub> | **241** | 89 | <sub>Turkey.Istanbul</sub> |
 | 571 | [EmincanY](https://github.com/EmincanY) <sub>&#64;EmincanY</sub> | **241** | 26 | <sub>Türkiye</sub> |
 | 572 | [Ata Özarslan](https://github.com/ataozarslan) <sub>&#64;ataozarslan</sub> | **241** | 20 | <sub>Istanbul, Turkey</sub> |
 | 573 | [Ahmet Okan YILMAZ](https://github.com/aoyilmaz) <sub>&#64;aoyilmaz</sub> | **241** | 15 | <sub>Türkiye</sub> |
@@ -1336,12 +1336,12 @@
 | 686 | [Mahmut Alperen Ünal](https://github.com/mahmutaunal) <sub>&#64;mahmutaunal</sub> | **214** | 28 | <sub>Kayseri, Turkey</sub> |
 | 687 | [Alper Karaca](https://github.com/thealper2) <sub>&#64;thealper2</sub> | **213** | 613 | <sub>Istanbul, Turkey</sub> |
 | 688 | [Hatice Kartal](https://github.com/h-attam) <sub>&#64;h-attam</sub> | **213** | 147 | <sub>Turkey</sub> |
-| 689 | [Mesut Öztürk](https://github.com/mesutozturk) <sub>&#64;mesutozturk</sub> | **213** | 85 | <sub>Istanbul, Turkey</sub> |
-| 690 | [Ömür Şahin](https://github.com/omursahin) <sub>&#64;omursahin</sub> | **213** | 33 | <sub>Kayseri</sub> |
-| 691 | [Lect. Çisem YAŞAR](https://github.com/cyasar34) <sub>&#64;cyasar34</sub> | **213** | 29 | <sub>TURKEY</sub> |
-| 692 | [Tugay Sengul](https://github.com/Tgsngl) <sub>&#64;Tgsngl</sub> | **213** | 9 | <sub>Istanbul, TURKEY</sub> |
-| 693 | [Emre Özabay](https://github.com/HiX5eT) <sub>&#64;HiX5eT</sub> | **213** | 8 | <sub>Türkiye</sub> |
-| 694 | [Sarrac3873](https://github.com/Sarrac3873) <sub>&#64;Sarrac3873</sub> | **212** | 99 | <sub>turkey</sub> |
+| 689 | [Sarrac3873](https://github.com/Sarrac3873) <sub>&#64;Sarrac3873</sub> | **213** | 99 | <sub>turkey</sub> |
+| 690 | [Mesut Öztürk](https://github.com/mesutozturk) <sub>&#64;mesutozturk</sub> | **213** | 85 | <sub>Istanbul, Turkey</sub> |
+| 691 | [Ömür Şahin](https://github.com/omursahin) <sub>&#64;omursahin</sub> | **213** | 33 | <sub>Kayseri</sub> |
+| 692 | [Lect. Çisem YAŞAR](https://github.com/cyasar34) <sub>&#64;cyasar34</sub> | **213** | 29 | <sub>TURKEY</sub> |
+| 693 | [Tugay Sengul](https://github.com/Tgsngl) <sub>&#64;Tgsngl</sub> | **213** | 9 | <sub>Istanbul, TURKEY</sub> |
+| 694 | [Emre Özabay](https://github.com/HiX5eT) <sub>&#64;HiX5eT</sub> | **213** | 8 | <sub>Türkiye</sub> |
 | 695 | [Serap](https://github.com/serapo) <sub>&#64;serapo</sub> | **212** | 70 | <sub>İstanbul / Turkey</sub> |
 | 696 | [Sercan Yusuf](https://github.com/srcnysf) <sub>&#64;srcnysf</sub> | **212** | 47 | <sub>Istanbul/Turkey</sub> |
 | 697 | [Halil Coşgun](https://github.com/cosgunhalil) <sub>&#64;cosgunhalil</sub> | **212** | 40 | <sub>Izmir / Turkey</sub> |
@@ -1677,7 +1677,7 @@
 | Bursa | 7 | ▎ | #389 <a href="https://github.com/sineld">&#64;sineld</a> |
 | Mersin | 6 | ▎ | #64 <a href="https://github.com/FurkanGozukara">&#64;FurkanGozukara</a> |
 | Kayseri | 5 | ▏ | #105 <a href="https://github.com/TanerSaydam">&#64;TanerSaydam</a> |
-| Denizli | 4 | ▏ | #257 <a href="https://github.com/isilkiziltas">&#64;isilkiziltas</a> |
+| Denizli | 4 | ▏ | #256 <a href="https://github.com/isilkiziltas">&#64;isilkiziltas</a> |
 | Elazığ | 4 | ▏ | #338 <a href="https://github.com/Kozmikfon">&#64;Kozmikfon</a> |
 | Sivas | 4 | ▏ | #347 <a href="https://github.com/mustafakaracuha">&#64;mustafakaracuha</a> |
 | Adana | 3 | ▏ | #2 <a href="https://github.com/helallao">&#64;helallao</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

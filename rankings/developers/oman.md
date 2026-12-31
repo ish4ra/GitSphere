@@ -1237,8 +1237,8 @@
 | 587 | [Anoud Alsaidi](https://github.com/Anoudalsaidi) <sub>&#64;Anoudalsaidi</sub> | **2** | 53 | <sub>Albantih,Oman</sub> |
 | 588 | [Amani AL-Nabhani](https://github.com/AmaniAlnabhani) <sub>&#64;AmaniAlnabhani</sub> | **2** | 52 | <sub>Sultanate of Oman, Ad Dakhiliya…</sub> |
 | 589 | [Mahmoud Gamal](https://github.com/mahmooudgamal) <sub>&#64;mahmooudgamal</sub> | **2** | 50 | <sub>Muscat, Oman</sub> |
-| 590 | [Eilla-7](https://github.com/Eilla-7) <sub>&#64;Eilla-7</sub> | **2** | 34 | <sub>Oman</sub> |
-| 591 | [Mudasir Hussain](https://github.com/alimudasirpcr) <sub>&#64;alimudasirpcr</sub> | **2** | 33 | <sub>Oman</sub> |
+| 590 | [Mudasir Hussain](https://github.com/alimudasirpcr) <sub>&#64;alimudasirpcr</sub> | **2** | 34 | <sub>Oman</sub> |
+| 591 | [Eilla-7](https://github.com/Eilla-7) <sub>&#64;Eilla-7</sub> | **2** | 34 | <sub>Oman</sub> |
 | 592 | [Abdullah AL Hadabi](https://github.com/AbdullahAlHadabi) <sub>&#64;AbdullahAlHadabi</sub> | **2** | 32 | <sub>Oman, Muscat</sub> |
 | 593 | [BUDOOR ALSAIDI](https://github.com/budooralsaidi1998) <sub>&#64;budooralsaidi1998</sub> | **2** | 29 | <sub>oman</sub> |
 | 594 | [Ilia GH](https://github.com/ilia144000) <sub>&#64;ilia144000</sub> | **2** | 28 | <sub>Sultanate of Oman</sub> |

@@ -684,13 +684,13 @@
 <td align="right">95</td>
 <td><img src="https://github.com/rexa-developer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rexa-developer/tiks"><b>rexa-developer/tiks</b></a><br><sub>Procedural UI sounds for the web. Zero audio files. Pure synthesis.</sub></td>
 <td align="right"><b>635</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/PriontoAbdullah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers"><b>PriontoAbdullah/Frontend-Interview-Preparation-for-Interns-and-Junior-Developers</b></a><br><sub>🔥🚀 Here you will find all the materials required for a fresher front-end interview. 💡📚 A list of helpful front-end…</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">170</td>
 <td>—</td>
 </tr>
@@ -698,29 +698,29 @@
 <td align="right">97</td>
 <td><img src="https://github.com/manjurulhoque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manjurulhoque/django-job-portal"><b>manjurulhoque/django-job-portal</b></a><br><sub>Job portal application using Django</sub></td>
 <td align="right"><b>622</b></td>
-<td align="right">277</td>
+<td align="right">275</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/TareqMonwer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TareqMonwer/Django-School-Management"><b>TareqMonwer/Django-School-Management</b></a><br><sub>Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admiss…</sub></td>
+<td align="right"><b>599</b></td>
+<td align="right">271</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/Hacking-Resources"><b>rng70/Hacking-Resources</b></a><br><sub>This repository contains some resources for ethical hackers penetration tester 😊 This may contain some files, tools, b…</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">147</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Rafiquzzaman420.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rafiquzzaman420/Math-Books"><b>Rafiquzzaman420/Math-Books</b></a><br><sub>Important math books for university and beginner students</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">127</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/TareqMonwer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TareqMonwer/Django-School-Management"><b>TareqMonwer/Django-School-Management</b></a><br><sub>Transform your school with our intuitive Django School Management System. Seamlessly manage payments, simplify e-admiss…</sub></td>
-<td align="right"><b>598</b></td>
-<td align="right">271</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 598 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 599 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

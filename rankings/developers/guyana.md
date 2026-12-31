@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/invis-knight"><img src="https://avatars.githubusercontent.com/u/215544184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invis-knight"><b>satoru ! (─ ‿ ─)</b></a><br><sub>&#64;invis-knight</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">0</td>
 <td><sub>一緒 . often at mcyt hill or w/ friends</sub></td>
 </tr>

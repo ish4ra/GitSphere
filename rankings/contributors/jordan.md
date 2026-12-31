@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/jaberjaber23"><img src="https://avatars.githubusercontent.com/u/103749727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaberjaber23"><b>Jaber Jaber</b></a><br><sub>&#64;jaberjaber23 · 470 followers</sub></td>
+<td><a href="https://github.com/jaberjaber23"><img src="https://avatars.githubusercontent.com/u/103749727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaberjaber23"><b>Jaber Jaber</b></a><br><sub>&#64;jaberjaber23 · 469 followers</sub></td>
 <td align="right"><b>1,109</b></td>
 <td align="right">960</td>
 <td align="right">82</td>
@@ -1135,14 +1135,14 @@
 | 291 | [Omar-Aldabbas](https://github.com/Omar-Aldabbas) <sub>&#64;Omar-Aldabbas</sub> | **110** | 98 | 0 | 0 | 0 |
 | 292 | [Abdullah Abu Amara](https://github.com/ab8d-DS) <sub>&#64;ab8d-DS</sub> | **109** | 105 | 0 | 0 | 0 |
 | 293 | [Areej Omar Abumuhfouz](https://github.com/AreejAbumuhfouz) <sub>&#64;AreejAbumuhfouz</sub> | **109** | 101 | 0 | 0 | 0 |
-| 294 | [Deyaa-Alwardat](https://github.com/Deyaa-Alwardat) <sub>&#64;Deyaa-Alwardat</sub> | **109** | 63 | 23 | 0 | 0 |
-| 295 | [Ameer Al Ashhab](https://github.com/ameer2468) <sub>&#64;ameer2468</sub> | **108** | 107 | 0 | 0 | 0 |
-| 296 | [Hamza Almughrabi](https://github.com/HamzaAlmughrabi02) <sub>&#64;HamzaAlmughrabi02</sub> | **108** | 100 | 1 | 0 | 0 |
-| 297 | [ammarsadeh](https://github.com/liammarsadeh) <sub>&#64;liammarsadeh</sub> | **108** | 85 | 0 | 0 | 0 |
-| 298 | [Nawal Alrfoo](https://github.com/nawalAlrfoo) <sub>&#64;nawalAlrfoo</sub> | **107** | 90 | 0 | 0 | 0 |
-| 299 | [Vwc](https://github.com/VwcDev) <sub>&#64;VwcDev</sub> | **107** | 63 | 0 | 0 | 0 |
-| 300 | [Mohammed jalamneh](https://github.com/Mohammed-jalamneh) <sub>&#64;Mohammed-jalamneh</sub> | **106** | 87 | 3 | 0 | 1 |
-| 301 | [TisTis](https://github.com/TisTis0004) <sub>&#64;TisTis0004</sub> | **104** | 69 | 6 | 0 | 0 |
+| 294 | [TisTis](https://github.com/TisTis0004) <sub>&#64;TisTis0004</sub> | **109** | 75 | 6 | 0 | 0 |
+| 295 | [Deyaa-Alwardat](https://github.com/Deyaa-Alwardat) <sub>&#64;Deyaa-Alwardat</sub> | **109** | 63 | 23 | 0 | 0 |
+| 296 | [Ameer Al Ashhab](https://github.com/ameer2468) <sub>&#64;ameer2468</sub> | **108** | 107 | 0 | 0 | 0 |
+| 297 | [Hamza Almughrabi](https://github.com/HamzaAlmughrabi02) <sub>&#64;HamzaAlmughrabi02</sub> | **108** | 100 | 1 | 0 | 0 |
+| 298 | [ammarsadeh](https://github.com/liammarsadeh) <sub>&#64;liammarsadeh</sub> | **108** | 85 | 0 | 0 | 0 |
+| 299 | [Nawal Alrfoo](https://github.com/nawalAlrfoo) <sub>&#64;nawalAlrfoo</sub> | **107** | 90 | 0 | 0 | 0 |
+| 300 | [Vwc](https://github.com/VwcDev) <sub>&#64;VwcDev</sub> | **107** | 63 | 0 | 0 | 0 |
+| 301 | [Mohammed jalamneh](https://github.com/Mohammed-jalamneh) <sub>&#64;Mohammed-jalamneh</sub> | **106** | 87 | 3 | 0 | 1 |
 | 302 | [Hasan Madi](https://github.com/ViSaturn) <sub>&#64;ViSaturn</sub> | **103** | 94 | 4 | 0 | 0 |
 | 303 | [Qais Qasem](https://github.com/Qais-Qasem) <sub>&#64;Qais-Qasem</sub> | **103** | 86 | 0 | 0 | 0 |
 | 304 | [Mohammad Hmadan](https://github.com/MohammadAzmiHamdan) <sub>&#64;MohammadAzmiHamdan</sub> | **103** | 77 | 0 | 0 | 1 |
@@ -1861,7 +1861,7 @@
 - **Measured:** 1,300 of 2,368 discovered developers (1,068 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 37 of 106 in round 1.
+- **Location discovery:** term 40 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

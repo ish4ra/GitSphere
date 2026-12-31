@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/arodic"><img src="https://avatars.githubusercontent.com/u/708984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arodic"><b>Aki Rodić</b></a><br><sub>&#64;arodic</sub></td>
 <td align="right"><b>436</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><sub>Belgrade</sub></td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/igor-beo"><img src="https://avatars.githubusercontent.com/u/22366668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igor-beo"><b>Igor Berezhnoi</b></a><br><sub>&#64;igor-beo</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">28</td>
 <td><sub>Beograd</sub></td>
 </tr>
@@ -904,7 +904,7 @@
 | 262 | [Dragan Bajcic](https://github.com/kodi) <sub>&#64;kodi</sub> | **65** | 62 | <sub>Belgrade, Serbia</sub> |
 | 263 | [Aleksandar Dezelin](https://github.com/dezelin) <sub>&#64;dezelin</sub> | **65** | 4 | <sub>Novi Sad, Serbia</sub> |
 | 264 | [Nikola Stamatović](https://github.com/stamat) <sub>&#64;stamat</sub> | **64** | 85 | <sub>Belgrade, Serbia</sub> |
-| 265 | [Stanislav Deviatov](https://github.com/stn1slv) <sub>&#64;stn1slv</sub> | **64** | 75 | <sub>Novi Sad, Serbia</sub> |
+| 265 | [Stanislav Deviatov](https://github.com/stn1slv) <sub>&#64;stn1slv</sub> | **64** | 77 | <sub>Novi Sad, Serbia</sub> |
 | 266 | [Dragan Novakovic](https://github.com/dragan-novakovic) <sub>&#64;dragan-novakovic</sub> | **64** | 46 | <sub>Serbia</sub> |
 | 267 | [Vladimir Mitrović](https://github.com/vl4dimir) <sub>&#64;vl4dimir</sub> | **64** | 15 | <sub>Belgrade</sub> |
 | 268 | [Vuk Perović](https://github.com/vuk1011) <sub>&#64;vuk1011</sub> | **64** | 10 | <sub>Belgrade, Serbia</sub> |

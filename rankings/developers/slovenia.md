@@ -735,12 +735,12 @@
 | 101 | [Roman Orac](https://github.com/romanorac) <sub>&#64;romanorac</sub> | **66** | 17 | <sub>Slovenia</sub> |
 | 102 | [Gašper Dobrovoljc](https://github.com/gapidobri) <sub>&#64;gapidobri</sub> | **65** | 108 | <sub>Slovenia</sub> |
 | 103 | [Iztok Fister Jr.](https://github.com/firefly-cpp) <sub>&#64;firefly-cpp</sub> | **65** | 84 | <sub>Slovenia</sub> |
-| 104 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 36 | <sub>Kidričevo, Slovenia</sub> |
-| 105 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
-| 106 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
-| 107 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **64** | 23 | <sub>Slovenia</sub> |
-| 108 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |
-| 109 | [Zhivko Stoimchev](https://github.com/zstoimchev) <sub>&#64;zstoimchev</sub> | **63** | 55 | <sub>Koper, Slovenia</sub> |
+| 104 | [Zhivko Stoimchev](https://github.com/zstoimchev) <sub>&#64;zstoimchev</sub> | **65** | 55 | <sub>Koper, Slovenia</sub> |
+| 105 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 36 | <sub>Kidričevo, Slovenia</sub> |
+| 106 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
+| 107 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
+| 108 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **64** | 23 | <sub>Slovenia</sub> |
+| 109 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |
 | 110 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **63** | 0 | <sub>Ljubljana</sub> |
 | 111 | [Blaž Dular](https://github.com/xBlaz3kx) <sub>&#64;xBlaz3kx</sub> | **62** | 59 | <sub>Ljubljana, Slovenia</sub> |
 | 112 | [Bojan Jurca](https://github.com/BojanJurca) <sub>&#64;BojanJurca</sub> | **62** | 18 | <sub>Slovenia</sub> |
@@ -1672,7 +1672,7 @@
 | Koper | 13 | ▍ | #7 <a href="https://github.com/aksonov">&#64;aksonov</a> |
 | Kranj | 10 | ▍ | #61 <a href="https://github.com/zmilan">&#64;zmilan</a> |
 | Celje | 7 | ▎ | #391 <a href="https://github.com/DejanL">&#64;DejanL</a> |
-| Novo mesto | 6 | ▎ | #108 <a href="https://github.com/craftbyte">&#64;craftbyte</a> |
+| Novo mesto | 6 | ▎ | #109 <a href="https://github.com/craftbyte">&#64;craftbyte</a> |
 | Nova Gorica | 4 | ▏ | #123 <a href="https://github.com/MihaMarkic">&#64;MihaMarkic</a> |
 | Ptuj | 3 | ▏ | #189 <a href="https://github.com/VladaPetrovic">&#64;VladaPetrovic</a> |
 | Tolmin | 3 | ▏ | #644 <a href="https://github.com/matejk">&#64;matejk</a> |

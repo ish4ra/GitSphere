@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/300Days__MachineLearningDeepLearning"><b>ThinamXx/300Days&#95;&#95;MachineLearningDeepLearning</b></a><br><sub>I am sharing my Journey of 300DaysOfData in Machine Learning and Deep Learning.</sub></td>
-<td align="right"><b>599</b></td>
+<td align="right"><b>600</b></td>
 <td align="right">169</td>
 <td>—</td>
 </tr>

@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nocamera"><b>os6/nocamera</b></a><br><sub>read the color of anything you hold to your macbook&#39;s screen, with the camera off</sub></td>
-<td align="right"><b>613</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">35</td>
 <td>Swift</td>
 </tr>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/Logic4ppRed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Logic4ppRed/smithery-ai"><b>Logic4ppRed/smithery-ai</b></a><br><sub>Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.</sub></td>
+<td align="right"><b>576</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/jomei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomei/notionapi"><b>jomei/notionapi</b></a><br><sub>A Notion API SDK, written in Golang</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">84</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/natural.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/natural/java2python"><b>natural/java2python</b></a><br><sub>Simple but effective library to translate Java source code to Python.</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">244</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/afourmy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afourmy/flask-gentelella"><b>afourmy/flask-gentelella</b></a><br><sub>Gentelella template powered by Flask</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">190</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/akexorcist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akexorcist/GoogleDirectionLibrary"><b>akexorcist/GoogleDirectionLibrary</b></a><br><sub>&#91;Android&#93; Library for Google Direction API for Google Maps Android API v2</sub></td>
 <td align="right"><b>572</b></td>
 <td align="right">171</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/gifgen"><b>lukechilds/gifgen</b></a><br><sub>Simple high quality GIF encoding</sub></td>
-<td align="right"><b>567</b></td>
-<td align="right">28</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -739,14 +739,14 @@
 | C# | 6 | ███ | 17k | #3 <a href="https://github.com/StockSharp/StockSharp">StockSharp/StockSharp</a> |
 | Go | 6 | ███ | 12k | #9 <a href="https://github.com/parnurzeal/gorequest">parnurzeal/gorequest</a> |
 | Kotlin | 4 | ██ | 5.5k | #16 <a href="https://github.com/akexorcist/round-corner-progress-bar">akexorcist/round-corner-progress-bar</a> |
+| Rust | 4 | ██ | 3.3k | #45 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
 | HTML | 4 | ██ | 3.2k | #47 <a href="https://github.com/syabro/neat-annotations">syabro/neat-annotations</a> |
-| Shell | 3 | █▌ | 9.9k | #5 <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom&#95;OpenClash&#95;Rules</a> |
 | C++ | 3 | █▌ | 4.8k | #13 <a href="https://github.com/worawit/blutter">worawit/blutter</a> |
 | Vue | 3 | █▌ | 4.7k | #24 <a href="https://github.com/ratiw/vuetable-2">ratiw/vuetable-2</a> |
 | Swift | 3 | █▌ | 4.6k | #17 <a href="https://github.com/os6/nospeaker">os6/nospeaker</a> |
 | Objective-C | 3 | █▌ | 3.9k | #20 <a href="https://github.com/zoonooz/ZFDragableModalTransition">zoonooz/ZFDragableModalTransition</a> |
 | Java | 3 | █▌ | 3.5k | #33 <a href="https://github.com/akexorcist/BluetoothSPPLibrary">akexorcist/BluetoothSPPLibrary</a> |
-| Rust | 3 | █▌ | 2.7k | #45 <a href="https://github.com/thClaws/thClaws">thClaws/thClaws</a> |
+| Shell | 2 | █ | 9.4k | #5 <a href="https://github.com/Aethersailor/Custom_OpenClash_Rules">Aethersailor/Custom&#95;OpenClash&#95;Rules</a> |
 | CSS | 1 | ▌ | 6.2k | #6 <a href="https://github.com/Aikoyori/ProgrammingVTuberLogos">Aikoyori/ProgrammingVTuberLogos</a> |
 | Astro | 1 | ▌ | 5.3k | #7 <a href="https://github.com/satnaing/astro-paper">satnaing/astro-paper</a> |
 | Dockerfile | 1 | ▌ | 2.0k | #27 <a href="https://github.com/lukechilds/dockerpi">lukechilds/dockerpi</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 567 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 572 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

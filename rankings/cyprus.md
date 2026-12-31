@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/plp13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plp13/qman"><b>plp13/qman</b></a><br><sub>A more modern man page viewer for our terminals</sub></td>
-<td align="right"><b>618</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">23</td>
 <td>C</td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/ef-themes"><b>protesilaos/ef-themes</b></a><br><sub>Colourful and legible themes for GNU Emacs</sub></td>
 <td align="right"><b>609</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>

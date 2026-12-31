@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>Open-source Android app catalog and APK manager for discovering, installing, and updating Shizuku-compatible applicatio…</sub></td>
+<td align="right"><b>624</b></td>
+<td align="right">11</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/seuros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seuros/capistrano-puma"><b>seuros/capistrano-puma</b></a><br><sub>Puma integration for Capistrano</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">296</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/elhizazi1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhizazi1/ShizuCoreFetch"><b>elhizazi1/ShizuCoreFetch</b></a><br><sub>Open-source Android app catalog and APK manager for discovering, installing, and updating Shizuku-compatible applicatio…</sub></td>
-<td align="right"><b>620</b></td>
-<td align="right">11</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -745,10 +745,10 @@
 | Svelte | 2 | █▏ | 11k | #3 <a href="https://github.com/Abdenasser/neohtop">Abdenasser/neohtop</a> |
 | Jupyter Notebook | 2 | █▏ | 1.4k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
 | Vue | 2 | █▏ | 1.4k | #21 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
-| Ruby | 2 | █▏ | 1.2k | #34 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
+| Ruby | 2 | █▏ | 1.2k | #35 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
 | Dart | 2 | █▏ | 974 | #33 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
-| Kotlin | 1 | ▌ | 620 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| Kotlin | 1 | ▌ | 624 | #34 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▌ | 510 | #39 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | C | 1 | ▌ | 465 | #44 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | Swift | 1 | ▌ | 384 | #55 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |

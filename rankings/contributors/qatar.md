@@ -1185,12 +1185,12 @@
 | 341 | [Albaraa M](https://github.com/AlbaraaAloush) <sub>&#64;AlbaraaAloush</sub> | **49** | 37 | 4 | 0 | 0 |
 | 342 | [Hamzah Punjabi](https://github.com/hamzahap) <sub>&#64;hamzahap</sub> | **48** | 44 | 0 | 0 | 0 |
 | 343 | [Ahmad Bassam El Bizri](https://github.com/1ahmadbassam) <sub>&#64;1ahmadbassam</sub> | **48** | 44 | 0 | 0 | 1 |
-| 344 | [Ali Reza Paziresh](https://github.com/mrpaziresh) <sub>&#64;mrpaziresh</sub> | **47** | 46 | 0 | 0 | 0 |
-| 345 | [l2f9](https://github.com/l2f9) <sub>&#64;l2f9</sub> | **47** | 43 | 0 | 0 | 0 |
-| 346 | [Thilina Perera](https://github.com/ThilinaPerera-DataAnalytics) <sub>&#64;ThilinaPerera-DataAnalytics</sub> | **47** | 43 | 0 | 0 | 0 |
-| 347 | [Mojnu Mia](https://github.com/whispersaftermidnight396-collab) <sub>&#64;whispersaftermidnight396-collab</sub> | **47** | 40 | 0 | 0 | 0 |
-| 348 | [Mohammed Khamis Amro](https://github.com/mamro) <sub>&#64;mamro</sub> | **47** | 33 | 9 | 0 | 1 |
-| 349 | [Fathima Rifaza](https://github.com/Rifaza) <sub>&#64;Rifaza</sub> | **47** | 30 | 10 | 0 | 0 |
+| 344 | [Fathima Rifaza](https://github.com/Rifaza) <sub>&#64;Rifaza</sub> | **48** | 30 | 10 | 0 | 0 |
+| 345 | [Ali Reza Paziresh](https://github.com/mrpaziresh) <sub>&#64;mrpaziresh</sub> | **47** | 46 | 0 | 0 | 0 |
+| 346 | [l2f9](https://github.com/l2f9) <sub>&#64;l2f9</sub> | **47** | 43 | 0 | 0 | 0 |
+| 347 | [Thilina Perera](https://github.com/ThilinaPerera-DataAnalytics) <sub>&#64;ThilinaPerera-DataAnalytics</sub> | **47** | 43 | 0 | 0 | 0 |
+| 348 | [Mojnu Mia](https://github.com/whispersaftermidnight396-collab) <sub>&#64;whispersaftermidnight396-collab</sub> | **47** | 40 | 0 | 0 | 0 |
+| 349 | [Mohammed Khamis Amro](https://github.com/mamro) <sub>&#64;mamro</sub> | **47** | 33 | 9 | 0 | 1 |
 | 350 | [ajalil.folio3](https://github.com/abroojalil) <sub>&#64;abroojalil</sub> | **46** | 43 | 0 | 0 | 0 |
 | 351 | [Chayan Varshney](https://github.com/Chayan17varshney) <sub>&#64;Chayan17varshney</sub> | **46** | 43 | 0 | 0 | 0 |
 | 352 | [George Mikros](https://github.com/gmikros) <sub>&#64;gmikros</sub> | **46** | 41 | 0 | 0 | 0 |

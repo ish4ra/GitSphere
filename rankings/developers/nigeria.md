@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/DominusKelvin"><img src="https://avatars.githubusercontent.com/u/24433274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominusKelvin"><b>Kelvin Oghenerhoro Omereshone</b></a><br><sub>&#64;DominusKelvin</sub></td>
+<td><a href="https://github.com/LordGhostX"><img src="https://avatars.githubusercontent.com/u/47832826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordGhostX"><b>LordGhostX</b></a><br><sub>&#64;LordGhostX</sub></td>
 <td align="right"><b>446</b></td>
-<td align="right">211</td>
-<td><sub>Nigeria</sub></td>
+<td align="right">120</td>
+<td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/LordGhostX"><img src="https://avatars.githubusercontent.com/u/47832826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordGhostX"><b>LordGhostX</b></a><br><sub>&#64;LordGhostX</sub></td>
-<td align="right"><b>446</b></td>
-<td align="right">121</td>
-<td><sub>Lagos, Nigeria</sub></td>
+<td><a href="https://github.com/DominusKelvin"><img src="https://avatars.githubusercontent.com/u/24433274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominusKelvin"><b>Kelvin Oghenerhoro Omereshone</b></a><br><sub>&#64;DominusKelvin</sub></td>
+<td align="right"><b>445</b></td>
+<td align="right">212</td>
+<td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -486,31 +486,31 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Suleimankaita"><img src="https://avatars.githubusercontent.com/u/152778430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleimankaita"><b>Suleimanyusuf</b></a><br><sub>&#64;Suleimankaita</sub></td>
+<td align="right"><b>412</b></td>
+<td align="right">61</td>
+<td><sub>katsina state</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/Ifihan"><img src="https://avatars.githubusercontent.com/u/49107589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ifihan"><b>Ifihanagbara Olusheye</b></a><br><sub>&#64;Ifihan</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">134</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/DataScienceNigeria"><img src="https://avatars.githubusercontent.com/u/40419106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DataScienceNigeria"><b>DataScience Nigeria</b></a><br><sub>&#64;DataScienceNigeria</sub></td>
 <td align="right"><b>411</b></td>
 <td align="right">71</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Solex202"><img src="https://avatars.githubusercontent.com/u/94827649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Solex202"><b>the&#95;lotachukwu</b></a><br><sub>&#64;Solex202</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">59</td>
 <td><sub>lagos</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/Suleimankaita"><img src="https://avatars.githubusercontent.com/u/152778430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suleimankaita"><b>Suleimanyusuf</b></a><br><sub>&#64;Suleimankaita</sub></td>
-<td align="right"><b>395</b></td>
-<td align="right">61</td>
-<td><sub>katsina state</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/influx6"><img src="https://avatars.githubusercontent.com/u/131629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/influx6"><b>Ewetumo Alexander</b></a><br><sub>&#64;influx6</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">754</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -536,14 +536,14 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/Bigsnack7"><img src="https://avatars.githubusercontent.com/u/287245995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bigsnack7"><b>Oludemi Joshua</b></a><br><sub>&#64;Bigsnack7</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">7</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/dohoudaniel"><img src="https://avatars.githubusercontent.com/u/106144737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dohoudaniel"><b>Daniel Favour Dohou</b></a><br><sub>&#64;dohoudaniel</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>372</b></td>
 <td align="right">160</td>
 <td><sub>Nigeria</sub></td>
 </tr>

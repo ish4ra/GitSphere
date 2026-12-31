@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/gsferreira"><img src="https://avatars.githubusercontent.com/u/1719764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gsferreira"><b>Gui Ferreira</b></a><br><sub>&#64;gsferreira</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">24</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/peterpt"><img src="https://avatars.githubusercontent.com/u/7487321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peterpt"><b>peterpt</b></a><br><sub>&#64;peterpt</sub></td>
 <td align="right"><b>423</b></td>
-<td align="right">366</td>
+<td align="right">367</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
+<td align="right"><b>421</b></td>
+<td align="right">23</td>
+<td><sub>Porto, Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/filp"><img src="https://avatars.githubusercontent.com/u/382538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filp"><b>Filipe Dobreira</b></a><br><sub>&#64;filp</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">94</td>
 <td><sub>Lisbon, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/bastos88"><img src="https://avatars.githubusercontent.com/u/74212269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bastos88"><b>Leonardo Bastos</b></a><br><sub>&#64;bastos88</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">23</td>
-<td><sub>Porto, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/luigicfilho"><img src="https://avatars.githubusercontent.com/u/67793599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luigicfilho"><b>Luigi C. Filho</b></a><br><sub>&#64;luigicfilho</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">16</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/tentone"><img src="https://avatars.githubusercontent.com/u/9158354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tentone"><b>José Ferrão</b></a><br><sub>&#64;tentone</sub></td>
 <td align="right"><b>387</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Lourens Naudé](https://github.com/methodmissing) <sub>&#64;methodmissing</sub> | **369** | 110 | <sub>Funchal, Madeira, Portugal</sub> |
 | 102 | [Roberto Cortez](https://github.com/radcortez) <sub>&#64;radcortez</sub> | **368** | 149 | <sub>Coimbra, Portugal</sub> |
-| 103 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **368** | 3 | <sub>Barreiro, Portugal</sub> |
+| 103 | [Daniil Baida](https://github.com/DaniilBaida) <sub>&#64;DaniilBaida</sub> | **367** | 3 | <sub>Barreiro, Portugal</sub> |
 | 104 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **357** | 127 | <sub>Lisboa, Portugal</sub> |
 | 105 | [Pedro Dias](https://github.com/apocas) <sub>&#64;apocas</sub> | **355** | 92 | <sub>Portugal</sub> |
 | 106 | [Vitalii Rudnykh](https://github.com/a2u) <sub>&#64;a2u</sub> | **350** | 15 | <sub>Portugal</sub> |

@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-17T06:44:38.587Z",
 "terms": {"count":45,"fingerprint":"45:a6e8e051"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Gabon","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T11:44:20.789Z","stats":{"pages":6}},
+"active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T22:05:44.591Z","completedAt":"2026-12-17T06:44:38.587Z","terms":45,"unresolved":0}
 ],
-"stats": {"requests":104,"pages":104,"accounts":732},
-"updatedAt": "2026-12-17T06:44:38.587Z"
+"stats": {"requests":110,"pages":110,"accounts":876},
+"updatedAt": "2026-12-31T13:54:33.067Z"
 }

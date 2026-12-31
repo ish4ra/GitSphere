@@ -549,45 +549,45 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/krstopro"><img src="https://avatars.githubusercontent.com/u/7234787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krstopro"><b>Krsto Proroković</b></a><br><sub>&#64;krstopro</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">16</td>
+<td><sub>Kotor, Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/f0ks"><img src="https://avatars.githubusercontent.com/u/540749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f0ks"><b>Albert Khamidullin</b></a><br><sub>&#64;f0ks</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">12</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/GrigoryTabachkov"><img src="https://avatars.githubusercontent.com/u/61391768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GrigoryTabachkov"><b>Grigory Tabachkov</b></a><br><sub>&#64;GrigoryTabachkov</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td><sub>&#64;Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/BirkanVaran"><img src="https://avatars.githubusercontent.com/u/94957796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BirkanVaran"><b>Birkan VARAN</b></a><br><sub>&#64;BirkanVaran</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">30</td>
 <td><sub>Budva</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/sozidatel"><img src="https://avatars.githubusercontent.com/u/1482409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sozidatel"><b>Soz</b></a><br><sub>&#64;sozidatel</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">23</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/aidvu"><img src="https://avatars.githubusercontent.com/u/1103398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aidvu"><b>Andrija Vučinić</b></a><br><sub>&#64;aidvu</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">21</td>
 <td><sub>Podgorica, Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/krstopro"><img src="https://avatars.githubusercontent.com/u/7234787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krstopro"><b>Krsto Proroković</b></a><br><sub>&#64;krstopro</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">16</td>
-<td><sub>Kotor, Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1673,7 +1673,7 @@
 | Tivat | 23 | █ | #4 <a href="https://github.com/Const-me">&#64;Const-me</a> |
 | Herceg-Novi | 9 | ▍ | #499 <a href="https://github.com/faherngeit">&#64;faherngeit</a> |
 | Nikšić | 8 | ▍ | #61 <a href="https://github.com/Doder">&#64;Doder</a> |
-| Kotor | 7 | ▎ | #81 <a href="https://github.com/krstopro">&#64;krstopro</a> |
+| Kotor | 7 | ▎ | #76 <a href="https://github.com/krstopro">&#64;krstopro</a> |
 | Niksic | 5 | ▎ | #385 <a href="https://github.com/Milos97">&#64;Milos97</a> |
 | Bijelo Polje | 3 | ▏ | #69 <a href="https://github.com/r0pe-12">&#64;r0pe-12</a> |
 | Cetinje | 3 | ▏ | #349 <a href="https://github.com/LukaJovanovic357">&#64;LukaJovanovic357</a> |

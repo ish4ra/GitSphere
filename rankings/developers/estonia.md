@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/asolntsev"><img src="https://avatars.githubusercontent.com/u/279773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asolntsev"><b>Andrei Solntsev</b></a><br><sub>&#64;asolntsev</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>457</b></td>
 <td align="right">82</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/toomastahves"><img src="https://avatars.githubusercontent.com/u/7262443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toomastahves"><b>Toomas Tahves</b></a><br><sub>&#64;toomastahves</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">1</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -304,16 +304,16 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/ali-zahedi"><img src="https://avatars.githubusercontent.com/u/5299864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-zahedi"><b>Ali Zahedigol</b></a><br><sub>&#64;ali-zahedi</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/dennwc"><img src="https://avatars.githubusercontent.com/u/676724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennwc"><b>Denys Smirnov</b></a><br><sub>&#64;dennwc</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">130</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/dennwc"><img src="https://avatars.githubusercontent.com/u/676724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dennwc"><b>Denys Smirnov</b></a><br><sub>&#64;dennwc</sub></td>
+<td><a href="https://github.com/ali-zahedi"><img src="https://avatars.githubusercontent.com/u/5299864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-zahedi"><b>Ali Zahedigol</b></a><br><sub>&#64;ali-zahedi</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">130</td>
+<td align="right">28</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>

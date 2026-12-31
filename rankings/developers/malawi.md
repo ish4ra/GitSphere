@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/chrispharaoh1"><img src="https://avatars.githubusercontent.com/u/103731659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrispharaoh1"><b>Chris Pharaoh</b></a><br><sub>&#64;chrispharaoh1</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">15</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/kosimasi"><img src="https://avatars.githubusercontent.com/u/149729826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosimasi"><b>cosmas chilewani</b></a><br><sub>&#64;kosimasi</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">2</td>
 <td><sub>Blantyre Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/chrispharaoh1"><img src="https://avatars.githubusercontent.com/u/103731659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrispharaoh1"><b>Chris Pharaoh</b></a><br><sub>&#64;chrispharaoh1</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">15</td>
+<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>

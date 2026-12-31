@@ -171,31 +171,31 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/EastSkyTrue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EastSkyTrue/waves-maserati-gti"><b>EastSkyTrue/waves-maserati-gti</b></a><br><sub>Waves Maserati Gti is a music production plugin bundle for mixing and mastering on Windows. Includes GTi dynamics proce…</sub></td>
+<td align="right"><b>581</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><img src="https://github.com/BlessingWorks999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlessingWorks999/waves-l3-multimaximizer"><b>BlessingWorks999/waves-l3-multimaximizer</b></a><br><sub>For mastering engineers, Waves L3 Multimaximizer is the Windows plugin that limits peaks and lifts loudness with multib…</sub></td>
+<td align="right"><b>578</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-dnd"><b>MohamedRejeb/compose-dnd</b></a><br><sub>Compose DND is a library that allows you to easily add drag and drop functionality to your Jetpack Compose or Compose M…</sub></td>
 <td align="right"><b>563</b></td>
 <td align="right">24</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">25</td>
 <td><img src="https://github.com/x3omdax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x3omdax/PenBox"><b>x3omdax/PenBox</b></a><br><sub>PenBox - A Penetration Testing Framework - The Tool With All The Tools , The Hacker&#39;s Repo</sub></td>
 <td align="right"><b>536</b></td>
 <td align="right">198</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/EastSkyTrue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EastSkyTrue/waves-maserati-gti"><b>EastSkyTrue/waves-maserati-gti</b></a><br><sub>Waves Maserati Gti is a music production plugin bundle for mixing and mastering on Windows. Includes GTi dynamics proce…</sub></td>
-<td align="right"><b>506</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/BlessingWorks999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlessingWorks999/waves-l3-multimaximizer"><b>BlessingWorks999/waves-l3-multimaximizer</b></a><br><sub>For mastering engineers, Waves L3 Multimaximizer is the Windows plugin that limits peaks and lifts loudness with multib…</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -735,7 +735,7 @@
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
 | JavaScript | 11 | ██████▎ | 2.8k | #30 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
-| Rust | 8 | ████▋ | 7.3k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| Rust | 8 | ████▋ | 7.4k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Shell | 8 | ████▋ | 6.6k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | Kotlin | 6 | ███▍ | 5.8k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Java | 6 | ███▍ | 2.8k | #14 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |

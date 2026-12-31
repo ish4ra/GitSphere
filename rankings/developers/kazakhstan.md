@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/ykmnkmi"><img src="https://avatars.githubusercontent.com/u/53435297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykmnkmi"><b>Olzhas Suleimen</b></a><br><sub>&#64;ykmnkmi</sub></td>
-<td align="right"><b>425</b></td>
-<td align="right">97</td>
-<td><sub>Kazakhstan, Almaty</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/D-Mass-RR"><img src="https://avatars.githubusercontent.com/u/75733398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D-Mass-RR"><b>Alan Mit</b></a><br><sub>&#64;D-Mass-RR</sub></td>
 <td align="right"><b>425</b></td>
 <td align="right">14</td>
 <td><sub>Astana, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/ykmnkmi"><img src="https://avatars.githubusercontent.com/u/53435297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ykmnkmi"><b>Olzhas Suleimen</b></a><br><sub>&#64;ykmnkmi</sub></td>
+<td align="right"><b>423</b></td>
+<td align="right">97</td>
+<td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit</sub></td>
-<td align="right"><b>384</b></td>
-<td align="right">50</td>
+<td align="right"><b>383</b></td>
+<td align="right">49</td>
 <td><sub>Kazakhstan, Atyrau</sub></td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/Fsoky"><img src="https://avatars.githubusercontent.com/u/61309653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fsoky"><b>DanIII ~</b></a><br><sub>&#64;Fsoky</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">39</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/BryanAnariba"><img src="https://avatars.githubusercontent.com/u/43623601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryanAnariba"><b>Bryan Anariba</b></a><br><sub>&#64;BryanAnariba</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">20</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -738,7 +738,7 @@
 | 104 | [Isaias Valle](https://github.com/guitartsword) <sub>&#64;guitartsword</sub> | **18** | 65 | <sub>Honduras</sub> |
 | 105 | [Wilfredo Paiz](https://github.com/wpayze) <sub>&#64;wpayze</sub> | **18** | 57 | <sub>San Pedro Sula, Honduras.</sub> |
 | 106 | [Andre Ponce](https://github.com/andrepg-dev) <sub>&#64;andrepg-dev</sub> | **18** | 48 | <sub>Honduras</sub> |
-| 107 | [Jorge Meraz](https://github.com/JorgeMeraz107) <sub>&#64;JorgeMeraz107</sub> | **18** | 38 | <sub>SPS, Honduras</sub> |
+| 107 | [Jorge Meraz](https://github.com/JorgeMeraz107) <sub>&#64;JorgeMeraz107</sub> | **18** | 39 | <sub>SPS, Honduras</sub> |
 | 108 | [Daniel Le&#39;Sage](https://github.com/DLesage25) <sub>&#64;DLesage25</sub> | **18** | 36 | <sub>San Pedro Sula, Honduras</sub> |
 | 109 | [Alex Daniel Galo Soto](https://github.com/AlexGalo0) <sub>&#64;AlexGalo0</sub> | **18** | 20 | <sub>Honduras</sub> |
 | 110 | [Claudia Cortés.](https://github.com/hikarisaotom) <sub>&#64;hikarisaotom</sub> | **18** | 12 | <sub>Honduras</sub> |

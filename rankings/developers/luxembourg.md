@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-rodrigues"><b>Bruno Rodrigues</b></a><br><sub>&#64;b-rodrigues</sub></td>
-<td align="right"><b>472</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">227</td>
 <td><sub>Luxembourg-City, Luxembourg</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>387</b></td>
 <td align="right">11</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -374,16 +374,16 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/hameerabbasi"><img src="https://avatars.githubusercontent.com/u/2190658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hameerabbasi"><b>Hameer Abbasi</b></a><br><sub>&#64;hameerabbasi</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">85</td>
+<td><a href="https://github.com/chrisweb"><img src="https://avatars.githubusercontent.com/u/297978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisweb"><b>Chris Weber</b></a><br><sub>&#64;chrisweb</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">46</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/chrisweb"><img src="https://avatars.githubusercontent.com/u/297978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrisweb"><b>Chris Weber</b></a><br><sub>&#64;chrisweb</sub></td>
+<td><a href="https://github.com/hameerabbasi"><img src="https://avatars.githubusercontent.com/u/2190658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hameerabbasi"><b>Hameer Abbasi</b></a><br><sub>&#64;hameerabbasi</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">46</td>
+<td align="right">85</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
@@ -941,7 +941,7 @@
 | 299 | [Gabriel Rech Brand](https://github.com/GabrielRechBrand) <sub>&#64;GabrielRechBrand</sub> | **22** | 5 | <sub>Luxembourg</sub> |
 | 300 | [Bereket A. Yilma](https://github.com/Bekyilma) <sub>&#64;Bekyilma</sub> | **21** | 156 | <sub>Luxembourg</sub> |
 | 301 | [Alexandre](https://github.com/Alexandre-io) <sub>&#64;Alexandre-io</sub> | **21** | 64 | <sub>Luxembourg</sub> |
-| 302 | [Hugo](https://github.com/Amaroke) <sub>&#64;Amaroke</sub> | **21** | 46 | <sub>Luxembourg</sub> |
+| 302 | [Hugo](https://github.com/Amaroke) <sub>&#64;Amaroke</sub> | **21** | 47 | <sub>Luxembourg</sub> |
 | 303 | [Bishal Pantha](https://github.com/panalbish) <sub>&#64;panalbish</sub> | **21** | 43 | <sub>Luxembourg</sub> |
 | 304 | [Peter Gilles](https://github.com/PeterGilles) <sub>&#64;PeterGilles</sub> | **21** | 42 | <sub>Luxembourg</sub> |
 | 305 | [Noel Vieira](https://github.com/noelcv) <sub>&#64;noelcv</sub> | **21** | 39 | <sub>Luxembourg</sub> |

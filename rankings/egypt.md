@@ -668,43 +668,43 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/YahiaAngelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahiaAngelo/vphone-linux"><b>YahiaAngelo/vphone-linux</b></a><br><sub>Run vphone-cli&#39;s virtual iPhone (iOS on Apple&#39;s vresearch101 platform) on Linux with QEMU, reims-vgpu and metal2vulkan</sub></td>
+<td align="right"><b>622</b></td>
+<td align="right">92</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/spvnas"><b>mit-han-lab/spvnas</b></a> <sub>archived</sub><br><sub>&#91;ECCV 2020&#93; Searching Efficient 3D Architectures with Sparse Point-Voxel Convolution</sub></td>
 <td align="right"><b>621</b></td>
 <td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/h9-tect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h9-tect/ML-DL_Roadmap."><b>h9-tect/ML-DL&#95;Roadmap.</b></a></td>
 <td align="right"><b>621</b></td>
 <td align="right">73</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/YahiaAngelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahiaAngelo/vphone-linux"><b>YahiaAngelo/vphone-linux</b></a><br><sub>Run vphone-cli&#39;s virtual iPhone (iOS on Apple&#39;s vresearch101 platform) on Linux with QEMU, reims-vgpu and metal2vulkan</sub></td>
-<td align="right"><b>620</b></td>
-<td align="right">92</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">96</td>
 <td><img src="https://github.com/donn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donn/nudelta"><b>donn/nudelta</b></a><br><sub>Open source NuPhy Console alternative</sub></td>
 <td align="right"><b>614</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/radial-attention"><b>mit-han-lab/radial-attention</b></a><br><sub>&#91;NeurIPS 2025&#93; Radial Attention: O(nlogn) Sparse Attention with Energy Decay for Long Video Generation</sub></td>
 <td align="right"><b>612</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/lite-transformer"><b>mit-han-lab/lite-transformer</b></a> <sub>archived</sub><br><sub>&#91;ICLR 2020&#93; Lite Transformer with Long-Short Range Attention</sub></td>
-<td align="right"><b>608</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
@@ -750,7 +750,7 @@
 | Dart | 1 | ▎ | 735 | #75 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | ShaderLab | 1 | ▎ | 654 | #89 <a href="https://github.com/marcozakaria/URP-LWRP-Shaders">marcozakaria/URP-LWRP-Shaders</a> |
 | GDScript | 1 | ▎ | 632 | #91 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |
-| Swift | 1 | ▎ | 620 | #95 <a href="https://github.com/YahiaAngelo/vphone-linux">YahiaAngelo/vphone-linux</a> |
+| Swift | 1 | ▎ | 622 | #93 <a href="https://github.com/YahiaAngelo/vphone-linux">YahiaAngelo/vphone-linux</a> |
 
 </details>
 

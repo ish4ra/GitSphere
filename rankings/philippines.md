@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
 <td align="right"><b>597</b></td>
-<td align="right">4,666</td>
+<td align="right">4,663</td>
 <td>Swift</td>
 </tr>
 <tr>

@@ -1003,9 +1003,9 @@
 | 361 | [quaK](https://github.com/Joelrau) <sub>&#64;Joelrau</sub> | **109** | 11 | <sub>Finland</sub> |
 | 362 | [Mika Karaila](https://github.com/mikakaraila) <sub>&#64;mikakaraila</sub> | **109** | 9 | <sub>Tampere, Finland</sub> |
 | 363 | [Xiao Han](https://github.com/xiaohan2012) <sub>&#64;xiaohan2012</sub> | **108** | 171 | <sub>Helsinki, Finland</sub> |
-| 364 | [Joonas Nättilä](https://github.com/natj) <sub>&#64;natj</sub> | **108** | 43 | <sub>Helsinki</sub> |
-| 365 | [Johan Hedberg](https://github.com/jhedberg) <sub>&#64;jhedberg</sub> | **108** | 24 | <sub>Helsinki</sub> |
-| 366 | [Ville Lautanala](https://github.com/lautis) <sub>&#64;lautis</sub> | **107** | 138 | <sub>Helsinki, Finland</sub> |
+| 364 | [Ville Lautanala](https://github.com/lautis) <sub>&#64;lautis</sub> | **108** | 138 | <sub>Helsinki, Finland</sub> |
+| 365 | [Joonas Nättilä](https://github.com/natj) <sub>&#64;natj</sub> | **108** | 43 | <sub>Helsinki</sub> |
+| 366 | [Johan Hedberg](https://github.com/jhedberg) <sub>&#64;jhedberg</sub> | **108** | 24 | <sub>Helsinki</sub> |
 | 367 | [Matti Virkkunen](https://github.com/mvirkkunen) <sub>&#64;mvirkkunen</sub> | **107** | 88 | <sub>Finland</sub> |
 | 368 | [Antti Haapala](https://github.com/ztane) <sub>&#64;ztane</sub> | **107** | 77 | <sub>Oulu, Finland</sub> |
 | 369 | [Dmitry Yutkin](https://github.com/yutkin) <sub>&#64;yutkin</sub> | **107** | 40 | <sub>Helsini, Finland</sub> |
@@ -1098,7 +1098,7 @@
 | 456 | [Oskari Alaranta](https://github.com/Bananymous) <sub>&#64;Bananymous</sub> | **88** | 20 | <sub>Tampere, Finland</sub> |
 | 457 | [Ruslan Gainutdinov](https://github.com/huksley) <sub>&#64;huksley</sub> | **87** | 278 | <sub>Helsinki, Finland</sub> |
 | 458 | [Niko Savola](https://github.com/nikosavola) <sub>&#64;nikosavola</sub> | **87** | 237 | <sub>Helsinki, Finland</sub> |
-| 459 | [Dan Jacob](https://github.com/danjac) <sub>&#64;danjac</sub> | **87** | 101 | <sub>Finland</sub> |
+| 459 | [Dan Jacob](https://github.com/danjac) <sub>&#64;danjac</sub> | **87** | 100 | <sub>Finland</sub> |
 | 460 | [Nam Do](https://github.com/namvdo) <sub>&#64;namvdo</sub> | **87** | 90 | <sub>Finland</sub> |
 | 461 | [Antti Salminen](https://github.com/ajsalminen) <sub>&#64;ajsalminen</sub> | **87** | 75 | <sub>Finland</sub> |
 | 462 | [Vili](https://github.com/vil) <sub>&#64;vil</sub> | **87** | 30 | <sub>Finland</sub> |

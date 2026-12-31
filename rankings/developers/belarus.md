@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -799,14 +799,14 @@
 | 165 | [Denis Igorevich](https://github.com/gh0st3e) <sub>&#64;gh0st3e</sub> | **38** | 31 | <sub>Minsk, Belarus</sub> |
 | 166 | [Sasha Kid](https://github.com/sashakid) <sub>&#64;sashakid</sub> | **38** | 0 | <sub>Minsk, BY</sub> |
 | 167 | [Alexander Ruliov](https://github.com/Rulexec) <sub>&#64;Rulexec</sub> | **37** | 86 | <sub>Minsk, Belarus</sub> |
-| 168 | [NeikoSV](https://github.com/sneiko) <sub>&#64;sneiko</sub> | **37** | 52 | <sub>Belarus, Minsk</sub> |
-| 169 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **36** | 145 | <sub>Minsk, Belarus</sub> |
-| 170 | [Elvin Mammadov](https://github.com/Elvin1492) <sub>&#64;Elvin1492</sub> | **36** | 38 | <sub>Minsk, Belarus</sub> |
-| 171 | [Eduard Panasiuk](https://github.com/somedev) <sub>&#64;somedev</sub> | **36** | 32 | <sub>Minsk, Belarus</sub> |
-| 172 | [Raman Marozau](https://github.com/Wern-rm) <sub>&#64;Wern-rm</sub> | **36** | 12 | <sub>Belarus, Minsk</sub> |
-| 173 | [Ivan Stasialovich](https://github.com/stasvan) <sub>&#64;stasvan</sub> | **36** | 8 | <sub>Belarus, Minsk</sub> |
-| 174 | [Alex Krol](https://github.com/Krol-X) <sub>&#64;Krol-X</sub> | **35** | 59 | <sub>Belarus</sub> |
-| 175 | [SergeyKovalchuk](https://github.com/SergeyKovalchuk) <sub>&#64;SergeyKovalchuk</sub> | **35** | 55 | <sub>Minsk, Belarus</sub> |
+| 168 | [Vladislav Polyakov](https://github.com/polRk) <sub>&#64;polRk</sub> | **36** | 145 | <sub>Minsk, Belarus</sub> |
+| 169 | [Elvin Mammadov](https://github.com/Elvin1492) <sub>&#64;Elvin1492</sub> | **36** | 38 | <sub>Minsk, Belarus</sub> |
+| 170 | [Eduard Panasiuk](https://github.com/somedev) <sub>&#64;somedev</sub> | **36** | 32 | <sub>Minsk, Belarus</sub> |
+| 171 | [Raman Marozau](https://github.com/Wern-rm) <sub>&#64;Wern-rm</sub> | **36** | 12 | <sub>Belarus, Minsk</sub> |
+| 172 | [Ivan Stasialovich](https://github.com/stasvan) <sub>&#64;stasvan</sub> | **36** | 8 | <sub>Belarus, Minsk</sub> |
+| 173 | [Alex Krol](https://github.com/Krol-X) <sub>&#64;Krol-X</sub> | **35** | 59 | <sub>Belarus</sub> |
+| 174 | [SergeyKovalchuk](https://github.com/SergeyKovalchuk) <sub>&#64;SergeyKovalchuk</sub> | **35** | 55 | <sub>Minsk, Belarus</sub> |
+| 175 | [NeikoSV](https://github.com/sneiko) <sub>&#64;sneiko</sub> | **35** | 52 | <sub>Belarus, Minsk</sub> |
 | 176 | [eao197](https://github.com/eao197) <sub>&#64;eao197</sub> | **35** | 39 | <sub>Homyel, Belarus</sub> |
 | 177 | [Artsiom-Mazurkevich](https://github.com/Artsiom-Mazurkevich) <sub>&#64;Artsiom-Mazurkevich</sub> | **35** | 24 | <sub>Belarus</sub> |
 | 178 | [Chichikaylo Vitaliy](https://github.com/Briclyaz) <sub>&#64;Briclyaz</sub> | **35** | 7 | <sub>Belarus</sub> |
