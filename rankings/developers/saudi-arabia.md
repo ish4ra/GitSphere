@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/rn0x"><img src="https://avatars.githubusercontent.com/u/76129163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rn0x"><b>rn0x</b></a><br><sub>&#64;rn0x</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">66</td>
 <td><sub>I&#39;m From Saudi Arabia , Makkah</sub></td>
 </tr>
@@ -762,8 +762,8 @@
 | 128 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **109** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
 | 129 | [Yasser Alshammari](https://github.com/YasserREED) <sub>&#64;YasserREED</sub> | **108** | 13 | <sub>Saudi Arabia, Riyadh</sub> |
 | 130 | [HitmanAlharbi](https://github.com/HitmanAlharbi) <sub>&#64;HitmanAlharbi</sub> | **108** | 10 | <sub>Saudi Arabia</sub> |
-| 131 | [Saleh AlDhobaie](https://github.com/SalehAlDhobaie) <sub>&#64;SalehAlDhobaie</sub> | **107** | 42 | <sub>Riyadh, Saudi Arabia</sub> |
-| 132 | [Mutlaq Aldhubaib](https://github.com/MutlaqAldhbuiub) <sub>&#64;MutlaqAldhbuiub</sub> | **107** | 36 | <sub>Riyadh</sub> |
+| 131 | [Mutlaq Aldhubaib](https://github.com/MutlaqAldhbuiub) <sub>&#64;MutlaqAldhbuiub</sub> | **107** | 36 | <sub>Riyadh</sub> |
+| 132 | [Saleh AlDhobaie](https://github.com/SalehAlDhobaie) <sub>&#64;SalehAlDhobaie</sub> | **106** | 42 | <sub>Riyadh, Saudi Arabia</sub> |
 | 133 | [Muhammad Alrabeiah](https://github.com/malrabeiah) <sub>&#64;malrabeiah</sub> | **105** | 6 | <sub>Riyadh, Saudi Arabia</sub> |
 | 134 | [Mamdouh](https://github.com/Mamdouh66) <sub>&#64;Mamdouh66</sub> | **104** | 38 | <sub>Riyadh</sub> |
 | 135 | [Ruyuf Hussein Alhumaidi](https://github.com/Reyoof11) <sub>&#64;Reyoof11</sub> | **104** | 11 | <sub>Saudi arabia 🇸🇦</sub> |

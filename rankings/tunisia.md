@@ -60,28 +60,28 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Fakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fakerr/git-recall"><b>Fakerr/git-recall</b></a><br><sub>An interactive way to peruse your git history from the terminal</sub></td>
-<td align="right"><b>2,104</b></td>
+<td align="right"><b>2,105</b></td>
 <td align="right">45</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/compose-rich-editor"><b>MohamedRejeb/compose-rich-editor</b></a><br><sub>A Rich text editor library for both Jetpack Compose and Compose Multiplatform, fully customizable, supports HTML and Ma…</sub></td>
-<td align="right"><b>1,880</b></td>
+<td align="right"><b>1,881</b></td>
 <td align="right">162</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Calf"><b>MohamedRejeb/Calf</b></a><br><sub>Calf is a library that allows you to easily create adaptive UIs and access platform specific APIs with Compose Multipla…</sub></td>
-<td align="right"><b>1,803</b></td>
+<td align="right"><b>1,804</b></td>
 <td align="right">102</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/MD-This-Page"><b>Ademking/MD-This-Page</b></a><br><sub>Convert any web page to clean, readable Markdown with just one click.</sub></td>
-<td align="right"><b>1,679</b></td>
+<td align="right"><b>1,680</b></td>
 <td align="right">171</td>
 <td>TypeScript</td>
 </tr>
@@ -696,24 +696,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/melissaplus01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melissaplus01/amd-adrenalin-24-12"><b>melissaplus01/amd-adrenalin-24-12</b></a><br><sub>AMD Adrenalin 24.12; GPU driver and control suite for native Windows; game profiles, per-app tuning and performance met…</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as…</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">348</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/ai-models-integration"><b>JawherKl/ai-models-integration</b></a><br><sub>Node.js backend that unifies multiple AI models into one API featuring rate limiting, caching, input validation, stream…</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/melissaplus01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melissaplus01/amd-adrenalin-24-12"><b>melissaplus01/amd-adrenalin-24-12</b></a><br><sub>AMD Adrenalin 24.12; GPU driver and control suite for native Windows; game profiles, per-app tuning and performance met…</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -754,7 +754,7 @@
 | C++ | 1 | ▋ | 319 | #42 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #65 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
 | Dockerfile | 1 | ▋ | 155 | #77 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
-| Astro | 1 | ▋ | 128 | #97 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
+| Astro | 1 | ▋ | 128 | #98 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 
 </details>
 
@@ -763,8 +763,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 119 stars; 147 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

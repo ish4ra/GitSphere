@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/data-transfer-object"><b>spatie/data-transfer-object</b></a> <sub>archived</sub><br><sub>Data transfer objects with batteries included</sub></td>
 <td align="right"><b>2,216</b></td>
-<td align="right">187</td>
+<td align="right">186</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/probberechts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probberechts/soccerdata"><b>probberechts/soccerdata</b></a><br><sub>⛏⚽ Scrape soccer data from Club Elo, ESPN, FBref, Football-Data.co.uk, Sofascore, SoFIFA, Understat and WhoScored.</sub></td>
 <td align="right"><b>2,171</b></td>
-<td align="right">338</td>
+<td align="right">339</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -577,16 +577,16 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/tcoopman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcoopman/image-webpack-loader"><b>tcoopman/image-webpack-loader</b></a> <sub>archived</sub><br><sub>Image loader module for webpack</sub></td>
+<td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
 <td align="right"><b>2,006</b></td>
-<td align="right">125</td>
+<td align="right">156</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/AikidoSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AikidoSec/safe-chain"><b>AikidoSec/safe-chain</b></a><br><sub>Protect against malicious code installed via npm, yarn, pnpm, npx, pnpx, pip, uv and poetry with Aikido Safe Chain. Fre…</sub></td>
-<td align="right"><b>2,003</b></td>
-<td align="right">154</td>
+<td><img src="https://github.com/tcoopman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tcoopman/image-webpack-loader"><b>tcoopman/image-webpack-loader</b></a> <sub>archived</sub><br><sub>Image loader module for webpack</sub></td>
+<td align="right"><b>2,006</b></td>
+<td align="right">125</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/gotcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotcha/ipdb"><b>gotcha/ipdb</b></a><br><sub>Integration of IPython pdb</sub></td>
-<td align="right"><b>1,971</b></td>
+<td align="right"><b>1,972</b></td>
 <td align="right">154</td>
 <td>Python</td>
 </tr>
@@ -627,15 +627,15 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/sleeyax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sleeyax/burp-awesome-tls"><b>sleeyax/burp-awesome-tls</b></a><br><sub>Burp extension to evade TLS fingerprinting. Bypass WAF, spoof any browser.</sub></td>
-<td align="right"><b>1,936</b></td>
+<td align="right"><b>1,937</b></td>
 <td align="right">122</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/TimefoldAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimefoldAI/timefold-solver"><b>TimefoldAI/timefold-solver</b></a><br><sub>The open source Solver AI for Java and Kotlin to optimize scheduling and routing. Solve the vehicle routing problem, em…</sub></td>
-<td align="right"><b>1,914</b></td>
-<td align="right">250</td>
+<td align="right"><b>1,915</b></td>
+<td align="right">251</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/corelan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/corelan/mona"><b>corelan/mona</b></a> <sub>archived</sub><br><sub>Corelan Repository for mona.py</sub></td>
-<td align="right"><b>1,908</b></td>
+<td align="right"><b>1,909</b></td>
 <td align="right">602</td>
 <td>Python</td>
 </tr>
@@ -662,14 +662,14 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/kubb-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubb-labs/kubb"><b>kubb-labs/kubb</b></a><br><sub>🧡 Turn your API spec into type-safe code. Generate TypeScript types, API clients, hooks, validators and mocks from a s…</sub></td>
-<td align="right"><b>1,890</b></td>
+<td align="right"><b>1,891</b></td>
 <td align="right">154</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/KasperZutterman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KasperZutterman/Second-Brain"><b>KasperZutterman/Second-Brain</b></a><br><sub>A curated list of awesome Public Zettelkastens 🗄️ / Second Brains 🧠 / Digital Gardens 🌱</sub></td>
-<td align="right"><b>1,876</b></td>
+<td align="right"><b>1,877</b></td>
 <td align="right">104</td>
 <td>—</td>
 </tr>
@@ -683,14 +683,14 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/emweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emweb/wt"><b>emweb/wt</b></a><br><sub>Wt, C++ Web Toolkit</sub></td>
-<td align="right"><b>1,857</b></td>
+<td align="right"><b>1,856</b></td>
 <td align="right">393</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/open-kitty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-kitty/spec-kitty"><b>open-kitty/spec-kitty</b></a><br><sub>Open-source CLI for spec-driven development, human-led AI collaboration and parallel agent workflows. Repository-native…</sub></td>
-<td align="right"><b>1,807</b></td>
+<td align="right"><b>1,809</b></td>
 <td align="right">214</td>
 <td>Python</td>
 </tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-data"><b>spatie/laravel-data</b></a><br><sub>Powerful data objects for Laravel</sub></td>
 <td align="right"><b>1,804</b></td>
-<td align="right">310</td>
+<td align="right">311</td>
 <td>PHP</td>
 </tr>
 <tr>

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/taches-cc-resources"><b>glittercowboy/taches-cc-resources</b></a><br><sub>A collection of my favorite custom Claude Code resources to make life easier.</sub></td>
-<td align="right"><b>1,986</b></td>
-<td align="right">387</td>
+<td align="right"><b>1,988</b></td>
+<td align="right">388</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Alpaca"><b>Jeffser/Alpaca</b></a><br><sub>🦙 Local and online AI hub</sub></td>
-<td align="right"><b>1,680</b></td>
+<td align="right"><b>1,679</b></td>
 <td align="right">151</td>
 <td>Python</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/skylartaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skylartaylor/gbos-vm"><b>skylartaylor/gbos-vm</b></a><br><sub>Run Googlebook OS in a GPU-accelerated VM on Apple Silicon Macs</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>

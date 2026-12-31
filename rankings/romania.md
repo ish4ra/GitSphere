@@ -284,28 +284,28 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/razvandimescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/razvandimescu/numa"><b>razvandimescu/numa</b></a><br><sub>Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC</sub></td>
-<td align="right"><b>2,077</b></td>
+<td align="right"><b>2,078</b></td>
 <td align="right">154</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/rdragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdragos/awesome-mpc"><b>rdragos/awesome-mpc</b></a><br><sub>A curated list of multi party computation resources and links.</sub></td>
-<td align="right"><b>1,996</b></td>
-<td align="right">286</td>
+<td align="right"><b>1,995</b></td>
+<td align="right">287</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/FuzzyIdeas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FuzzyIdeas/Clop"><b>FuzzyIdeas/Clop</b></a><br><sub>Clipboard optimizer for macOS</sub></td>
-<td align="right"><b>1,929</b></td>
+<td align="right"><b>1,930</b></td>
 <td align="right">86</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/filipdutescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipdutescu/modern-cpp-template"><b>filipdutescu/modern-cpp-template</b></a><br><sub>A template for modern C++ projects using CMake, Clang-Format, CI, unit testing and more, with support for downstream in…</sub></td>
-<td align="right"><b>1,924</b></td>
+<td align="right"><b>1,922</b></td>
 <td align="right">222</td>
 <td>CMake</td>
 </tr>
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/mihaifm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mihaifm/linq"><b>mihaifm/linq</b></a><br><sub>linq.js - LINQ for JavaScript</sub></td>
-<td align="right"><b>1,724</b></td>
+<td align="right"><b>1,723</b></td>
 <td align="right">230</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/RoliSoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoliSoft/WSL-Distribution-Switcher"><b>RoliSoft/WSL-Distribution-Switcher</b></a><br><sub>Scripts to replace the distribution behind Windows Subsystem for Linux with any other Linux distribution published on D…</sub></td>
-<td align="right"><b>1,662</b></td>
+<td align="right"><b>1,661</b></td>
 <td align="right">177</td>
 <td>Python</td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/stefangabos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefangabos/world_countries"><b>stefangabos/world&#95;countries</b></a><br><sub>Constantly updated lists of world countries and their associated alpha-2, alpha-3 and numeric country codes as defined…</sub></td>
 <td align="right"><b>1,591</b></td>
-<td align="right">383</td>
+<td align="right">382</td>
 <td>PHP</td>
 </tr>
 <tr>

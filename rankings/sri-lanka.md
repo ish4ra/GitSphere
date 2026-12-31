@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/mmz-001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmz-001/knowledge_gpt"><b>mmz-001/knowledge&#95;gpt</b></a> <sub>archived</sub><br><sub>Accurate answers and instant citations for your documents.</sub></td>
 <td align="right"><b>1,624</b></td>
-<td align="right">770</td>
+<td align="right">768</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -578,15 +578,15 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">210</td>
+<td align="right"><b>290</b></td>
+<td align="right">219</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/books-api-docker-compose-postgresql-redis"><b>poorna-soysa/books-api-docker-compose-postgresql-redis</b></a><br><sub>This repository showcases a sample API built with .NET 10, designed to demonstrate the integration of Docker Compose fo…</sub></td>
 <td align="right"><b>288</b></td>
-<td align="right">178</td>
+<td align="right">177</td>
 <td>C#</td>
 </tr>
 <tr>

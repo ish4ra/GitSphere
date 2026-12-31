@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/walidshaari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist"><b>walidshaari/Certified-Kubernetes-Security-Specialist</b></a><br><sub>Curated resources help you prepare for the CNCF/Linux Foundation CKS 2021 &quot;Kubernetes Certified Security Specialist&quot; Ce…</sub></td>
-<td align="right"><b>2,143</b></td>
+<td align="right"><b>2,142</b></td>
 <td align="right">559</td>
 <td>AGS Script</td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/MauiPlanets"><b>naweed/MauiPlanets</b></a><br><sub>Planets Mobile App UI built using .Net Maui</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">57</td>
 <td>C#</td>
 </tr>

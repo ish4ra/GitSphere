@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,255** repositories ranked
+**250** countries and territories · **24,256** repositories ranked
 
 <sub>🟢 141 published · 🟡 109 provisional</sub>
 
@@ -130,10 +130,10 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 397k | <sub>shanraisshan/claude-code-best-pract… · ★ 77k</sub> |
 | 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 291k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
 | 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 272k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
-| 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 200k | <sub>elysiajs/elysia · ★ 20k</sub> |
+| 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 202k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 197k | <sub>AdguardTeam/AdGuardHome · ★ 40k</sub> |
 | 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 171k | <sub>htr-tech/zphisher · ★ 18k</sub> |
-| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 126k | <sub>0xAX/linux-insides · ★ 34k</sub> |
+| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 128k | <sub>0xAX/linux-insides · ★ 34k</sub> |
 | 18 | 🇮🇷 [Iran](./iran.md) | 🟢 100 | 123k | <sub>amir1376/ab-download-manager · ★ 20k</sub> |
 | 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 119k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 114k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
@@ -148,7 +148,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 29 | 🇰🇼 [Kuwait](./kuwait.md) | 🟡 100 | 27k | <sub>obytes/react-native-template-obytes · ★ 4.4k</sub> |
 | 30 | 🇮🇶 [Iraq](./iraq.md) | 🟡 100 | 27k | <sub>PawanOsman/OpenCursor · ★ 6.1k</sub> |
 | 31 | 🇦🇿 [Azerbaijan](./azerbaijan.md) | 🟡 100 | 25k | <sub>al1abb/invoify · ★ 6.4k</sub> |
-| 32 | 🇯🇴 [Jordan](./jordan.md) | 🟢 100 | 24k | <sub>tjoudeh/AngularJSAuthentication · ★ 1.2k</sub> |
+| 32 | 🇯🇴 [Jordan](./jordan.md) | 🟢 100 | 23k | <sub>tjoudeh/AngularJSAuthentication · ★ 1.2k</sub> |
 | 33 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 100 | 19k | <sub>anasty17/mirror-leech-telegram-bot · ★ 4.4k</sub> |
 | 34 | 🇲🇻 [Maldives](./maldives.md) | 🟡 100 | 18k | <sub>seerr-team/seerr · ★ 14k</sub> |
 | 35 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 15k | <sub>mxhm11cr/WSM · ★ 9.0k</sub> |
@@ -270,7 +270,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 100 | 159 | <sub>doobeh/Flask-S3-Uploader · ★ 97</sub> |
 | 35 | 🇩🇲 [Dominica](./dominica.md) | 🟢 100 | 89 | <sub>bigmountainideas/socializr · ★ 12</sub> |
 | 36 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 89 | 67 | <sub>datahaven-net/epp-python-client · ★ 20</sub> |
-| 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 52 | 31 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
+| 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 53 | 31 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
 | 38 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 86 | 23 | <sub>bluepnwage/yalography-website · ★ 1</sub> |
 | 39 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 24 | 19 | <sub>Hackteam-Red/redteam-ai-benchmark · ★ 4</sub> |
 | 40 | 🇻🇮 [U.S. Virgin Islands](./u-s-virgin-islands.md) | 🟢 88 | 16 | <sub>CousinRicky/POV-BrightStar5 · ★ 2</sub> |

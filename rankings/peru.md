@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/joelibaceta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joelibaceta/video-to-ascii"><b>joelibaceta/video-to-ascii</b></a><br><sub>It is a simple python package to play videos in the terminal using characters as pixels</sub></td>
-<td align="right"><b>1,882</b></td>
+<td align="right"><b>1,880</b></td>
 <td align="right">152</td>
 <td>Python</td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/CodigoCristo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CodigoCristo/sublimepatch"><b>CodigoCristo/sublimepatch</b></a><br><sub>Crack para Sublime Text y Merge</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">71</td>
 <td>C</td>
 </tr>
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 148 stars; 148 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 148 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 9 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

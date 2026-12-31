@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/semaphoreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semaphoreui/semaphore"><b>semaphoreui/semaphore</b></a><br><sub>Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.</sub></td>
-<td align="right"><b>14,669</b></td>
+<td align="right"><b>14,670</b></td>
 <td align="right">1,387</td>
 <td>Go</td>
 </tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/luka0x12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luka0x12/Lyra"><b>luka0x12/Lyra</b></a><br><sub>A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the…</sub></td>
-<td align="right"><b>2,099</b></td>
-<td align="right">274</td>
+<td align="right"><b>2,105</b></td>
+<td align="right">276</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/nklmilojevic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nklmilojevic/sofka"><b>nklmilojevic/sofka</b></a><br><sub>A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.</sub></td>
-<td align="right"><b>2,097</b></td>
+<td align="right"><b>2,098</b></td>
 <td align="right">96</td>
 <td>Rust</td>
 </tr>
@@ -158,23 +158,23 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/gen2brain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gen2brain/beeep"><b>gen2brain/beeep</b></a><br><sub>Go cross-platform library for sending desktop notifications, alerts and beeps</sub></td>
-<td align="right"><b>1,782</b></td>
+<td align="right"><b>1,783</b></td>
 <td align="right">107</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
+<td align="right"><b>1,780</b></td>
+<td align="right">155</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox-contrib"><b>morhetz/gruvbox-contrib</b></a><br><sub>Ports of the gruvbox colorscheme</sub></td>
 <td align="right"><b>1,777</b></td>
 <td align="right">349</td>
 <td>SCSS</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/proxifyre"><b>wiresock/proxifyre</b></a><br><sub>ProxiFyre: A Windows SOCKS5 proxifier leveraging NDISAPI to transparently route TCP and UDP traffic on a per-app basis.</sub></td>
-<td align="right"><b>1,774</b></td>
-<td align="right">153</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -736,7 +736,7 @@
 | Python | 13 | ██████▏ | 14k | #11 <a href="https://github.com/s3rius/FastAPI-template">s3rius/FastAPI-template</a> |
 | Go | 10 | ████▊ | 23k | #3 <a href="https://github.com/semaphoreui/semaphore">semaphoreui/semaphore</a> |
 | No language detected | 8 | ███▊ | 29k | #1 <a href="https://github.com/milanm/DevOps-Roadmap">milanm/DevOps-Roadmap</a> |
-| C++ | 6 | ██▉ | 4.9k | #22 <a href="https://github.com/wiresock/proxifyre">wiresock/proxifyre</a> |
+| C++ | 6 | ██▉ | 5.0k | #21 <a href="https://github.com/wiresock/proxifyre">wiresock/proxifyre</a> |
 | TypeScript | 6 | ██▉ | 4.0k | #50 <a href="https://github.com/gemini-testing/testplane">gemini-testing/testplane</a> |
 | Vim Script | 4 | █▉ | 19k | #2 <a href="https://github.com/morhetz/gruvbox">morhetz/gruvbox</a> |
 | C# | 4 | █▉ | 6.6k | #9 <a href="https://github.com/ClusterM/hakchi2">ClusterM/hakchi2</a> |
@@ -748,7 +748,7 @@
 | HTML | 2 | █ | 5.8k | #4 <a href="https://github.com/umpirsky/country-list">umpirsky/country-list</a> |
 | Rust | 2 | █ | 5.5k | #7 <a href="https://github.com/pamburus/hl">pamburus/hl</a> |
 | Jupyter Notebook | 1 | ▌ | 1.9k | #19 <a href="https://github.com/Arturus/kaggle-web-traffic">Arturus/kaggle-web-traffic</a> |
-| SCSS | 1 | ▌ | 1.8k | #21 <a href="https://github.com/morhetz/gruvbox-contrib">morhetz/gruvbox-contrib</a> |
+| SCSS | 1 | ▌ | 1.8k | #22 <a href="https://github.com/morhetz/gruvbox-contrib">morhetz/gruvbox-contrib</a> |
 | Common Lisp | 1 | ▌ | 1.5k | #27 <a href="https://github.com/vydd/sketch">vydd/sketch</a> |
 | Ruby | 1 | ▌ | 1.1k | #36 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 470 stars; 150 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- 87 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/ezzabuzaid"><img src="https://avatars.githubusercontent.com/u/29958503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzabuzaid"><b>ezzabuzaid</b></a><br><sub>&#64;ezzabuzaid</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">84</td>
-<td><sub>Jordan</sub></td>
+<td><a href="https://github.com/khaledAlzeer"><img src="https://avatars.githubusercontent.com/u/174632543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledAlzeer"><b>Khaled Alzeer</b></a><br><sub>&#64;khaledAlzeer</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">81</td>
+<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/khaledAlzeer"><img src="https://avatars.githubusercontent.com/u/174632543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khaledAlzeer"><b>Khaled Alzeer</b></a><br><sub>&#64;khaledAlzeer</sub></td>
+<td><a href="https://github.com/ezzabuzaid"><img src="https://avatars.githubusercontent.com/u/29958503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezzabuzaid"><b>ezzabuzaid</b></a><br><sub>&#64;ezzabuzaid</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">81</td>
-<td><sub>Amman, Jordan</sub></td>
+<td align="right">85</td>
+<td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -752,10 +752,10 @@
 | 118 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **55** | 95 | <sub>Amman, Jordan</sub> |
 | 119 | [Tamer Tahamoqa](https://github.com/tamerthamoqa) <sub>&#64;tamerthamoqa</sub> | **55** | 21 | <sub>Amman, Jordan</sub> |
 | 120 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **54** | 136 | <sub>Amman, Jordan</sub> |
-| 121 | [Amal A. Al-Dajah](https://github.com/AmalAldajah) <sub>&#64;AmalAldajah</sub> | **54** | 7 | <sub>Jordan</sub> |
-| 122 | [Jaber-Said](https://github.com/Jaber-Saed) <sub>&#64;Jaber-Saed</sub> | **53** | 125 | <sub>Amman Jordan</sub> |
-| 123 | [Salam Mustafa](https://github.com/salammustafa728) <sub>&#64;salammustafa728</sub> | **53** | 68 | <sub>Amman, Jordan</sub> |
-| 124 | [Saif Alaqqad](https://github.com/SaifAqqad) <sub>&#64;SaifAqqad</sub> | **53** | 47 | <sub>Amman, Jordan</sub> |
+| 121 | [Saif Alaqqad](https://github.com/SaifAqqad) <sub>&#64;SaifAqqad</sub> | **54** | 47 | <sub>Amman, Jordan</sub> |
+| 122 | [Amal A. Al-Dajah](https://github.com/AmalAldajah) <sub>&#64;AmalAldajah</sub> | **54** | 7 | <sub>Jordan</sub> |
+| 123 | [Jaber-Said](https://github.com/Jaber-Saed) <sub>&#64;Jaber-Saed</sub> | **53** | 125 | <sub>Amman Jordan</sub> |
+| 124 | [Salam Mustafa](https://github.com/salammustafa728) <sub>&#64;salammustafa728</sub> | **53** | 68 | <sub>Amman, Jordan</sub> |
 | 125 | [Mohamed Alhasan](https://github.com/mohamedalhasann) <sub>&#64;mohamedalhasann</sub> | **53** | 17 | <sub>Jordan</sub> |
 | 126 | [Tambi Jalouqa](https://github.com/tambijalouqa) <sub>&#64;tambijalouqa</sub> | **53** | 16 | <sub>Jordan</sub> |
 | 127 | [Mohamad Sheikh Alshabab](https://github.com/MohamadSheikhAlshabab) <sub>&#64;MohamadSheikhAlshabab</sub> | **52** | 226 | <sub>Amman, Jordan</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,369 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,367 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 34 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

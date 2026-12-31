@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;163k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;164k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CZ.json">JSON</a>
 
 </div>
 
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/dqbd"><img src="https://avatars.githubusercontent.com/u/1443449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dqbd"><b>David Duong</b></a><br><sub>&#64;dqbd</sub></td>
-<td align="right"><b>656</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">116</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -983,16 +983,16 @@
 | 341 | [Michal Spicka](https://github.com/elendirx) <sub>&#64;elendirx</sub> | **110** | 4 | <sub>Prague</sub> |
 | 342 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **109** | 120 | <sub>Prague</sub> |
 | 343 | [Milan Lajtoš](https://github.com/mlajtos) <sub>&#64;mlajtos</sub> | **109** | 49 | <sub>Prague, Czechia</sub> |
-| 344 | [Burny](https://github.com/BurnyCoder) <sub>&#64;BurnyCoder</sub> | **108** | 296 | <sub>Czechia</sub> |
+| 344 | [Burny](https://github.com/BurnyCoder) <sub>&#64;BurnyCoder</sub> | **108** | 298 | <sub>Czechia</sub> |
 | 345 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **108** | 175 | <sub>Prague, Czech Republic</sub> |
 | 346 | [Abigiya Tadesse](https://github.com/AbigiyaTY) <sub>&#64;AbigiyaTY</sub> | **108** | 53 | <sub>Zlín, Czech Republic</sub> |
-| 347 | [Martin Hassman](https://github.com/met) <sub>&#64;met</sub> | **108** | 37 | <sub>Prague, Czech Republic</sub> |
-| 348 | [Ondrej Kokes](https://github.com/kokes) <sub>&#64;kokes</sub> | **107** | 122 | <sub>Prague, Czech Republic</sub> |
-| 349 | [Petr Šťastný](https://github.com/SoptikHa2) <sub>&#64;SoptikHa2</sub> | **107** | 62 | <sub>Prague</sub> |
-| 350 | [Jan Gaura](https://github.com/geordi) <sub>&#64;geordi</sub> | **107** | 52 | <sub>Ostrava</sub> |
-| 351 | [Eri](https://github.com/Noxyntious) <sub>&#64;Noxyntious</sub> | **107** | 43 | <sub>Czechia</sub> |
-| 352 | [Petr Skoda](https://github.com/skodak) <sub>&#64;skodak</sub> | **107** | 26 | <sub>Czech Republic</sub> |
-| 353 | [Jindrich Faborsky](https://github.com/faborsky) <sub>&#64;faborsky</sub> | **107** | 17 | <sub>Brno</sub> |
+| 347 | [Jan Gaura](https://github.com/geordi) <sub>&#64;geordi</sub> | **108** | 52 | <sub>Ostrava</sub> |
+| 348 | [Martin Hassman](https://github.com/met) <sub>&#64;met</sub> | **108** | 37 | <sub>Prague, Czech Republic</sub> |
+| 349 | [Jindrich Faborsky](https://github.com/faborsky) <sub>&#64;faborsky</sub> | **108** | 17 | <sub>Brno</sub> |
+| 350 | [Ondrej Kokes](https://github.com/kokes) <sub>&#64;kokes</sub> | **107** | 124 | <sub>Prague, Czech Republic</sub> |
+| 351 | [Petr Šťastný](https://github.com/SoptikHa2) <sub>&#64;SoptikHa2</sub> | **107** | 62 | <sub>Prague</sub> |
+| 352 | [Eri](https://github.com/Noxyntious) <sub>&#64;Noxyntious</sub> | **107** | 43 | <sub>Czechia</sub> |
+| 353 | [Petr Skoda](https://github.com/skodak) <sub>&#64;skodak</sub> | **107** | 27 | <sub>Czech Republic</sub> |
 | 354 | [Martin Lapiš](https://github.com/lapism) <sub>&#64;lapism</sub> | **107** | 8 | <sub>Ostrava, Czech Republic</sub> |
 | 355 | [Otavio Rodolfo Piske](https://github.com/orpiske) <sub>&#64;orpiske</sub> | **106** | 117 | <sub>Brno, Czech Republic</sub> |
 | 356 | [Karel Vesely](https://github.com/KarelVesely84) <sub>&#64;KarelVesely84</sub> | **106** | 60 | <sub>Brno, Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

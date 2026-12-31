@@ -123,21 +123,21 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/piratuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piratuks/invoice-builder"><b>piratuks/invoice-builder</b></a><br><sub>Open-source, offline-first invoicing and quoting for freelancers and small businesses. Create, customize, and export PD…</sub></td>
-<td align="right"><b>1,764</b></td>
+<td align="right"><b>1,769</b></td>
 <td align="right">276</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nosurf"><b>justinas/nosurf</b></a><br><sub>CSRF protection middleware for Go.</sub></td>
-<td align="right"><b>1,757</b></td>
+<td align="right"><b>1,758</b></td>
 <td align="right">134</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rkkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rkkr/simple-keyboard"><b>rkkr/simple-keyboard</b></a></td>
-<td align="right"><b>1,643</b></td>
+<td align="right"><b>1,642</b></td>
 <td align="right">377</td>
 <td>Java</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/Almantask.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Almantask/CSharp-From-Zero-To-Hero"><b>Almantask/CSharp-From-Zero-To-Hero</b></a><br><sub>C# boot camp</sub></td>
 <td align="right"><b>1,571</b></td>
-<td align="right">556</td>
+<td align="right">555</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -766,9 +766,9 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 302 stars; 146 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 302 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 60 of 135 in round 1.
+- **Location discovery:** term 63 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

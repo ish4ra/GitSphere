@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/rpearce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rpearce/react-medium-image-zoom"><b>rpearce/react-medium-image-zoom</b></a><br><sub>🔎 🏞 The original medium.com-inspired image zooming library for React (since 2016)</sub></td>
-<td align="right"><b>2,125</b></td>
+<td align="right"><b>2,126</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/severity1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/severity1/claude-code-prompt-improver"><b>severity1/claude-code-prompt-improver</b></a><br><sub>Intelligent prompt improver hook for Claude Code. Type vibes, ship precision.</sub></td>
-<td align="right"><b>1,994</b></td>
+<td align="right"><b>1,995</b></td>
 <td align="right">159</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/MEGAsync"><b>meganz/MEGAsync</b></a><br><sub>Easy automated syncing between your computers and your MEGA Cloud Drive</sub></td>
-<td align="right"><b>1,946</b></td>
+<td align="right"><b>1,945</b></td>
 <td align="right">317</td>
 <td>C++</td>
 </tr>
@@ -417,14 +417,14 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/yackermann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yackermann/awesome-webauthn"><b>yackermann/awesome-webauthn</b></a><br><sub>🔐 A curated list of awesome WebAuthn and Passkey resources</sub></td>
-<td align="right"><b>1,868</b></td>
+<td align="right"><b>1,869</b></td>
 <td align="right">162</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/jchanvfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jchanvfx/NodeGraphQt"><b>jchanvfx/NodeGraphQt</b></a><br><sub>A node graph UI framework written in python using Qt.</sub></td>
-<td align="right"><b>1,849</b></td>
+<td align="right"><b>1,850</b></td>
 <td align="right">346</td>
 <td>Python</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/Zaneham.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zaneham/Booth"><b>Zaneham/Booth</b></a><br><sub>Open-source CUDA, Triton and HIP compiler targeting multiple GPU and CPU architectures.</sub></td>
-<td align="right"><b>1,764</b></td>
+<td align="right"><b>1,762</b></td>
 <td align="right">121</td>
 <td>C</td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/awesome-fantasy"><b>RichardLitt/awesome-fantasy</b></a><br><sub>:european&#95;castle: Fantasy literature worth reading</sub></td>
-<td align="right"><b>1,656</b></td>
+<td align="right"><b>1,658</b></td>
 <td align="right">165</td>
 <td>—</td>
 </tr>
@@ -508,8 +508,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/hardbyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hardbyte/python-can"><b>hardbyte/python-can</b></a><br><sub>The can package provides controller area network support for Python developers</sub></td>
-<td align="right"><b>1,645</b></td>
-<td align="right">761</td>
+<td align="right"><b>1,644</b></td>
+<td align="right">765</td>
 <td>Python</td>
 </tr>
 <tr>

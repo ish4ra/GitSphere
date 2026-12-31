@@ -845,15 +845,6 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/24hwww"><img src="https://avatars.githubusercontent.com/u/12394783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/24hwww"><b>Leonardo Reyes</b></a><br><sub>&#64;24hwww · 30 followers</sub></td>
-<td align="right"><b>649</b></td>
-<td align="right">638</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/grigerratia"><img src="https://avatars.githubusercontent.com/u/87385460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grigerratia"><b>Griger</b></a><br><sub>&#64;grigerratia · 10 followers</sub></td>
 <td align="right"><b>635</b></td>
 <td align="right">630</td>
@@ -862,12 +853,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/metalpoch"><img src="https://avatars.githubusercontent.com/u/33231797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/metalpoch"><b>Keiber Urbila</b></a><br><sub>&#64;metalpoch · 29 followers</sub></td>
 <td align="right"><b>630</b></td>
 <td align="right">466</td>
 <td align="right">80</td>
 <td align="right">64</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/24hwww"><img src="https://avatars.githubusercontent.com/u/12394783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/24hwww"><b>Leonardo Reyes</b></a><br><sub>&#64;24hwww · 30 followers</sub></td>
+<td align="right"><b>626</b></td>
+<td align="right">618</td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1313,9 +1313,9 @@
 | 469 | [Williams](https://github.com/WilliamsMata) <sub>&#64;WilliamsMata</sub> | **98** | 95 | 0 | 0 | 0 |
 | 470 | [Orangel Jose Gonzalez](https://github.com/lonchop) <sub>&#64;lonchop</sub> | **98** | 94 | 1 | 0 | 0 |
 | 471 | [Dayan Betancourt](https://github.com/delfinbeta) <sub>&#64;delfinbeta</sub> | **98** | 88 | 10 | 0 | 0 |
-| 472 | [Carlos Argelio](https://github.com/CarlosArgelio) <sub>&#64;CarlosArgelio</sub> | **98** | 16 | 4 | 0 | 78 |
-| 473 | [Rafael Agar](https://github.com/rafael-agar) <sub>&#64;rafael-agar</sub> | **97** | 87 | 0 | 0 | 0 |
-| 474 | [Mario Castro](https://github.com/bigmario) <sub>&#64;bigmario</sub> | **97** | 82 | 11 | 0 | 0 |
+| 472 | [Mario Castro](https://github.com/bigmario) <sub>&#64;bigmario</sub> | **98** | 83 | 11 | 0 | 0 |
+| 473 | [Carlos Argelio](https://github.com/CarlosArgelio) <sub>&#64;CarlosArgelio</sub> | **98** | 16 | 4 | 0 | 78 |
+| 474 | [Rafael Agar](https://github.com/rafael-agar) <sub>&#64;rafael-agar</sub> | **97** | 87 | 0 | 0 | 0 |
 | 475 | [Luis Linares](https://github.com/Linnovel) <sub>&#64;Linnovel</sub> | **97** | 78 | 11 | 0 | 0 |
 | 476 | [Anibal Olivares](https://github.com/AnibalDBXD) <sub>&#64;AnibalDBXD</sub> | **97** | 70 | 7 | 0 | 11 |
 | 477 | [Alejandro Zuloaga](https://github.com/Alezuloaga) <sub>&#64;Alezuloaga</sub> | **97** | 54 | 2 | 0 | 0 |
@@ -1894,7 +1894,7 @@
 | 6 | [Jhonathan Abreu](https://github.com/jhonabreul) <sub>&#64;jhonabreul</sub> | **72** | #145 |
 | 7 | [Samuel](https://github.com/Samueru-sama) <sub>&#64;Samueru-sama</sub> | **66** | #5 |
 | 8 | [Carlos Maita](https://github.com/CarlosMaita) <sub>&#64;CarlosMaita</sub> | **65** | #55 |
-| 9 | [Keiber Urbila](https://github.com/metalpoch) <sub>&#64;metalpoch</sub> | **64** | #94 |
+| 9 | [Keiber Urbila](https://github.com/metalpoch) <sub>&#64;metalpoch</sub> | **64** | #93 |
 | 10 | [Gerardo Cordero](https://github.com/corderogerardo) <sub>&#64;corderogerardo</sub> | **52** | #142 |
 
 </details>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,397 discovered developers (1,097 awaiting measurement).
+- **Measured:** 1,300 of 2,396 discovered developers (1,096 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 18 of 127 in round 1.

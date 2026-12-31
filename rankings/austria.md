@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/NX-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NX-AI/xlstm"><b>NX-AI/xlstm</b></a><br><sub>Official repository of the xLSTM.</sub></td>
-<td align="right"><b>2,223</b></td>
+<td align="right"><b>2,225</b></td>
 <td align="right">189</td>
 <td>Python</td>
 </tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/githubharald.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/githubharald/SimpleHTR"><b>githubharald/SimpleHTR</b></a><br><sub>Handwritten Text Recognition (HTR) system implemented with TensorFlow.</sub></td>
 <td align="right"><b>2,196</b></td>
-<td align="right">910</td>
+<td align="right">909</td>
 <td>Python</td>
 </tr>
 <tr>

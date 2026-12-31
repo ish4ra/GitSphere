@@ -200,15 +200,15 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>A complete desktop shell for Linux.</sub></td>
-<td align="right"><b>2,114</b></td>
-<td align="right">131</td>
+<td align="right"><b>2,117</b></td>
+<td align="right">134</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,939</b></td>
-<td align="right">135</td>
+<td align="right"><b>1,940</b></td>
+<td align="right">136</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -229,14 +229,14 @@
 <td align="right">30</td>
 <td><img src="https://github.com/goncy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goncy/interview-challenges"><b>goncy/interview-challenges</b></a><br><sub>A set of interview challenges excercises</sub></td>
 <td align="right"><b>1,760</b></td>
-<td align="right">449</td>
+<td align="right">448</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
 <td align="right"><b>1,721</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/fbht"><b>chinoogawa/fbht</b></a><br><sub>Facebook Hacking Tool</sub></td>
-<td align="right"><b>1,652</b></td>
-<td align="right">497</td>
+<td align="right"><b>1,651</b></td>
+<td align="right">496</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/jknack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jknack/handlebars.java"><b>jknack/handlebars.java</b></a><br><sub>Handlebars templates for the JVM</sub></td>
 <td align="right"><b>1,564</b></td>
-<td align="right">415</td>
+<td align="right">416</td>
 <td>Java</td>
 </tr>
 <tr>

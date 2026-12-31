@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_professional_portfolio"><b>adrianhajdin/project&#95;professional&#95;portfolio</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
-<td align="right"><b>2,083</b></td>
+<td align="right"><b>2,084</b></td>
 <td align="right">494</td>
 <td>JavaScript</td>
 </tr>
@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/eez-open.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eez-open/studio"><b>eez-open/studio</b></a><br><sub>Cross-platform low-code GUI and automation</sub></td>
-<td align="right"><b>1,926</b></td>
-<td align="right">274</td>
+<td align="right"><b>1,928</b></td>
+<td align="right">273</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_next13_car_showcase"><b>adrianhajdin/project&#95;next13&#95;car&#95;showcase</b></a><br><sub>Build and Deploy a Modern Next.js 13 Application &#124; React, Next JS 13, TypeScript, Tailwind CSS</sub></td>
-<td align="right"><b>1,874</b></td>
+<td align="right"><b>1,873</b></td>
 <td align="right">384</td>
 <td>TypeScript</td>
 </tr>
@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/aerkalov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aerkalov/ebooklib"><b>aerkalov/ebooklib</b></a><br><sub>A versatile Python library for EPUB2/EPUB3 manipulation and processing.</sub></td>
-<td align="right"><b>1,831</b></td>
-<td align="right">291</td>
+<td align="right"><b>1,832</b></td>
+<td align="right">293</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/kost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kost/dvcs-ripper"><b>kost/dvcs-ripper</b></a><br><sub>Rip web accessible (distributed) version control systems: SVN/GIT/HG...</sub></td>
-<td align="right"><b>1,790</b></td>
+<td align="right"><b>1,791</b></td>
 <td align="right">314</td>
 <td>Perl</td>
 </tr>
@@ -278,13 +278,13 @@
 <td align="right">37</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/iphone"><b>adrianhajdin/iphone</b></a><br><sub>Recreate the Apple iPhone 15 Pro website, combining GSAP animations and Three.js 3D effects. From custom animations to…</sub></td>
 <td align="right"><b>1,673</b></td>
-<td align="right">316</td>
+<td align="right">317</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/PentestPad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PentestPad/subzy"><b>PentestPad/subzy</b></a><br><sub>Subdomain takeover vulnerability checker</sub></td>
-<td align="right"><b>1,633</b></td>
+<td align="right"><b>1,634</b></td>
 <td align="right">204</td>
 <td>Go</td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hudikhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hudikhq/hoodik"><b>hudikhq/hoodik</b></a><br><sub>Self hosted, easy to install end to end encrypted storage drive</sub></td>
-<td align="right"><b>1,594</b></td>
+<td align="right"><b>1,597</b></td>
 <td align="right">77</td>
 <td>Rust</td>
 </tr>

@@ -1081,17 +1081,17 @@
 | 439 | [TRINH MINH HAI](https://github.com/haitm36) <sub>&#64;haitm36</sub> | **108** | 1 | <sub>THANH HÓA</sub> |
 | 440 | [Lam Pham](https://github.com/completejavascript) <sub>&#64;completejavascript</sub> | **107** | 132 | <sub>Vietnam</sub> |
 | 441 | [Van-Loc Nguyen](https://github.com/vanloc1808) <sub>&#64;vanloc1808</sub> | **107** | 21 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 442 | [The Tute](https://github.com/theanh3695) <sub>&#64;theanh3695</sub> | **107** | 8 | <sub>VIETNAME</sub> |
-| 443 | [Tuan](https://github.com/tuanbit) <sub>&#64;tuanbit</sub> | **107** | 1 | <sub>Viet Nam</sub> |
-| 444 | [NNB](https://github.com/NNBnh) <sub>&#64;NNBnh</sub> | **106** | 109 | <sub>Hà Nội</sub> |
-| 445 | [Kiet Le](https://github.com/zenkiet) <sub>&#64;zenkiet</sub> | **106** | 98 | <sub>Ho Chi Minh, Viet Nam</sub> |
-| 446 | [Le Academy](https://github.com/codegymdanang) <sub>&#64;codegymdanang</sub> | **106** | 91 | <sub>Da Nang</sub> |
-| 447 | [Nguyễn Tiến Hội](https://github.com/reddevilc1) <sub>&#64;reddevilc1</sub> | **106** | 19 | <sub>Việt Nam</sub> |
+| 442 | [Nguyễn Tiến Hội](https://github.com/reddevilc1) <sub>&#64;reddevilc1</sub> | **107** | 19 | <sub>Việt Nam</sub> |
+| 443 | [The Tute](https://github.com/theanh3695) <sub>&#64;theanh3695</sub> | **107** | 8 | <sub>VIETNAME</sub> |
+| 444 | [Tuan](https://github.com/tuanbit) <sub>&#64;tuanbit</sub> | **107** | 1 | <sub>Viet Nam</sub> |
+| 445 | [NNB](https://github.com/NNBnh) <sub>&#64;NNBnh</sub> | **106** | 109 | <sub>Hà Nội</sub> |
+| 446 | [Kiet Le](https://github.com/zenkiet) <sub>&#64;zenkiet</sub> | **106** | 98 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 447 | [Le Academy](https://github.com/codegymdanang) <sub>&#64;codegymdanang</sub> | **106** | 91 | <sub>Da Nang</sub> |
 | 448 | [Near Huscarl](https://github.com/NearHuscarl) <sub>&#64;NearHuscarl</sub> | **105** | 110 | <sub>HCM City - Vietnam</sub> |
 | 449 | [Thanh Pham](https://github.com/zlatanpham) <sub>&#64;zlatanpham</sub> | **105** | 81 | <sub>HCMC, Vietnam</sub> |
-| 450 | [Hai Nguyen](https://github.com/ng-hai) <sub>&#64;ng-hai</sub> | **105** | 8 | <sub>Saigon, Vietnam</sub> |
-| 451 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **104** | 118 | <sub>Ha Noi</sub> |
-| 452 | [Trần Minh Tuấn](https://github.com/tuantmtb) <sub>&#64;tuantmtb</sub> | **104** | 54 | <sub>Hanoi, Vietnam</sub> |
+| 450 | [Trần Minh Tuấn](https://github.com/tuantmtb) <sub>&#64;tuantmtb</sub> | **105** | 54 | <sub>Hanoi, Vietnam</sub> |
+| 451 | [Hai Nguyen](https://github.com/ng-hai) <sub>&#64;ng-hai</sub> | **105** | 8 | <sub>Saigon, Vietnam</sub> |
+| 452 | [Nguyễn Xuân Trường](https://github.com/trgkyle) <sub>&#64;trgkyle</sub> | **104** | 118 | <sub>Ha Noi</sub> |
 | 453 | [Anh Quân](https://github.com/dangquanuet) <sub>&#64;dangquanuet</sub> | **104** | 52 | <sub>Hanoi, VIetnam</sub> |
 | 454 | [Long Nguyen](https://github.com/olragon) <sub>&#64;olragon</sub> | **103** | 146 | <sub>Ho Chi Minh City, Viet Nam</sub> |
 | 455 | [Htet Naing (Rex)](https://github.com/rex-9) <sub>&#64;rex-9</sub> | **103** | 108 | <sub>Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

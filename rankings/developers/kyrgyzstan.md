@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>Osh &#124; Kyrgyzstan</sub></td>
 </tr>
 <tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,886 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,884 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

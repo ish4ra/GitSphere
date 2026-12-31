@@ -1071,15 +1071,15 @@
 | 235 | [Calvinnnn](https://github.com/Calvinnnn) <sub>&#64;Calvinnnn</sub> | **412** | 350 | 6 | 0 | 22 |
 | 236 | [NHA DEPI R1](https://github.com/nhahub) <sub>&#64;nhahub</sub> | **412** | 311 | 0 | 0 | 0 |
 | 237 | [Ahmed Karrar Omar](https://github.com/Kraken15th) <sub>&#64;Kraken15th</sub> | **409** | 359 | 34 | 0 | 0 |
-| 238 | [Mahmoud Ashraf](https://github.com/mashrafdev) <sub>&#64;mashrafdev</sub> | **405** | 308 | 6 | 0 | 84 |
-| 239 | [Mohammed Al Ashaal](https://github.com/alash3al) <sub>&#64;alash3al</sub> | **404** | 399 | 0 | 0 | 0 |
-| 240 | [Omar](https://github.com/0marSalah) <sub>&#64;0marSalah</sub> | **404** | 327 | 73 | 0 | 1 |
-| 241 | [Eslam Mohamed](https://github.com/Eslam0Mohamed) <sub>&#64;Eslam0Mohamed</sub> | **402** | 354 | 32 | 0 | 0 |
-| 242 | [Youssef Siam](https://github.com/youssefsiam38) <sub>&#64;youssefsiam38</sub> | **401** | 323 | 10 | 0 | 0 |
-| 243 | [ziadhany](https://github.com/ziadhany) <sub>&#64;ziadhany</sub> | **400** | 237 | 70 | 45 | 29 |
-| 244 | [Abd El-Rahman Mostafa](https://github.com/abdulrahmannmostafa) <sub>&#64;abdulrahmannmostafa</sub> | **399** | 337 | 40 | 3 | 0 |
-| 245 | [YousefElSayed](https://github.com/YousefElSayed19) <sub>&#64;YousefElSayed19</sub> | **396** | 348 | 25 | 0 | 3 |
-| 246 | [Zeyad Y. Shaban](https://github.com/zeyad-shaban) <sub>&#64;zeyad-shaban</sub> | **395** | 341 | 15 | 0 | 0 |
+| 238 | [Zeyad Y. Shaban](https://github.com/zeyad-shaban) <sub>&#64;zeyad-shaban</sub> | **406** | 348 | 18 | 0 | 0 |
+| 239 | [Mahmoud Ashraf](https://github.com/mashrafdev) <sub>&#64;mashrafdev</sub> | **405** | 308 | 6 | 0 | 84 |
+| 240 | [Mohammed Al Ashaal](https://github.com/alash3al) <sub>&#64;alash3al</sub> | **404** | 399 | 0 | 0 | 0 |
+| 241 | [Omar](https://github.com/0marSalah) <sub>&#64;0marSalah</sub> | **404** | 327 | 73 | 0 | 1 |
+| 242 | [Eslam Mohamed](https://github.com/Eslam0Mohamed) <sub>&#64;Eslam0Mohamed</sub> | **402** | 354 | 32 | 0 | 0 |
+| 243 | [Youssef Siam](https://github.com/youssefsiam38) <sub>&#64;youssefsiam38</sub> | **401** | 323 | 10 | 0 | 0 |
+| 244 | [ziadhany](https://github.com/ziadhany) <sub>&#64;ziadhany</sub> | **400** | 237 | 70 | 45 | 29 |
+| 245 | [Abd El-Rahman Mostafa](https://github.com/abdulrahmannmostafa) <sub>&#64;abdulrahmannmostafa</sub> | **399** | 337 | 40 | 3 | 0 |
+| 246 | [YousefElSayed](https://github.com/YousefElSayed19) <sub>&#64;YousefElSayed19</sub> | **396** | 348 | 25 | 0 | 3 |
 | 247 | [Mena Ehab](https://github.com/menaehab) <sub>&#64;menaehab</sub> | **395** | 302 | 65 | 0 | 0 |
 | 248 | [Youssef Wael Mohamed-Lotfy](https://github.com/YoussefWaelMohamedLotfy) <sub>&#64;YoussefWaelMohamedLotfy</sub> | **393** | 355 | 20 | 9 | 0 |
 | 249 | [Omar Magdy](https://github.com/OmarThinks) <sub>&#64;OmarThinks</sub> | **392** | 383 | 0 | 0 | 0 |
@@ -1224,9 +1224,9 @@
 | 380 | [Abdullah Sherdy](https://github.com/abdullahsherdy) <sub>&#64;abdullahsherdy</sub> | **230** | 135 | 69 | 1 | 0 |
 | 381 | [Safaa Magdy](https://github.com/SafaaMagdyAwad) <sub>&#64;SafaaMagdyAwad</sub> | **228** | 205 | 1 | 0 | 0 |
 | 382 | [Mahmoud Bakr](https://github.com/MahmoudBakr23) <sub>&#64;MahmoudBakr23</sub> | **227** | 185 | 34 | 0 | 0 |
-| 383 | [Ahmed Nasser](https://github.com/ahmed-n-abdeltwab) <sub>&#64;ahmed-n-abdeltwab</sub> | **224** | 153 | 18 | 48 | 0 |
-| 384 | [Abdelaziz Soliman](https://github.com/AbdelazizSoliman) <sub>&#64;AbdelazizSoliman</sub> | **223** | 201 | 17 | 0 | 0 |
-| 385 | [Toufic mamdouh](https://github.com/touficmamdouh) <sub>&#64;touficmamdouh</sub> | **223** | 126 | 1 | 0 | 7 |
+| 383 | [Toufic mamdouh](https://github.com/touficmamdouh) <sub>&#64;touficmamdouh</sub> | **225** | 129 | 1 | 0 | 7 |
+| 384 | [Ahmed Nasser](https://github.com/ahmed-n-abdeltwab) <sub>&#64;ahmed-n-abdeltwab</sub> | **224** | 153 | 18 | 48 | 0 |
+| 385 | [Abdelaziz Soliman](https://github.com/AbdelazizSoliman) <sub>&#64;AbdelazizSoliman</sub> | **223** | 201 | 17 | 0 | 0 |
 | 386 | [Aya Mohamed](https://github.com/fou1100ouacus) <sub>&#64;fou1100ouacus</sub> | **220** | 187 | 17 | 2 | 0 |
 | 387 | [Yosef Beder](https://github.com/yosefbeder) <sub>&#64;yosefbeder</sub> | **218** | 209 | 0 | 0 | 0 |
 | 388 | [Fatma Amr](https://github.com/FatmaAMR) <sub>&#64;FatmaAMR</sub> | **218** | 201 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,413 of 2,500 discovered developers (1,087 awaiting measurement).
+- **Measured:** 1,413 of 2,498 discovered developers (1,085 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 153 in round 1.

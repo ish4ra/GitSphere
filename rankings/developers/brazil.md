@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/diego3g"><img src="https://avatars.githubusercontent.com/u/2254731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diego3g"><b>Diego Fernandes</b></a><br><sub>&#64;diego3g</sub></td>
-<td align="right"><b>32,776</b></td>
+<td align="right"><b>32,777</b></td>
 <td align="right">78</td>
 <td><sub>Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,936</b></td>
+<td align="right"><b>23,940</b></td>
 <td align="right">226</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luizomf"><b>Otávio Miranda</b></a><br><sub>&#64;luizomf</sub></td>
-<td align="right"><b>9,369</b></td>
+<td align="right"><b>9,370</b></td>
 <td align="right">145</td>
 <td><sub>MG, Brazil</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/lucasrmagalhaes"><img src="https://avatars.githubusercontent.com/u/43296467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasrmagalhaes"><b>Lucas Magalhães</b></a><br><sub>&#64;lucasrmagalhaes</sub></td>
-<td align="right"><b>4,733</b></td>
+<td align="right"><b>4,732</b></td>
 <td align="right">214</td>
 <td><sub>Esteio, RS - Brazil</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/zanfranceschi"><img src="https://avatars.githubusercontent.com/u/1862567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zanfranceschi"><b>Francisco Zanfranceschi</b></a><br><sub>&#64;zanfranceschi</sub></td>
-<td align="right"><b>2,369</b></td>
+<td align="right"><b>2,368</b></td>
 <td align="right">36</td>
 <td><sub>São Paulo - Brasil</sub></td>
 </tr>
@@ -1117,11 +1117,11 @@
 | 475 | [Deivid Willyan](https://github.com/DeividWillyan) <sub>&#64;DeividWillyan</sub> | **650** | 61 | <sub>Brasil</sub> |
 | 476 | [João Alan](https://github.com/CrimsonSunrise) <sub>&#64;CrimsonSunrise</sub> | **650** | 30 | <sub>Alagoas, Brasil</sub> |
 | 477 | [Samuel Rizzon](https://github.com/srizzon) <sub>&#64;srizzon</sub> | **650** | 18 | <sub>Brazil</sub> |
-| 478 | [Victor Nogueira](https://github.com/felladrin) <sub>&#64;felladrin</sub> | **647** | 75 | <sub>João Pessoa, Paraíba, Brazil</sub> |
-| 479 | [Carlos Brando](https://github.com/carlosbrando) <sub>&#64;carlosbrando</sub> | **647** | 38 | <sub>São Paulo, Brazil</sub> |
-| 480 | [João Vieira](https://github.com/JoaoNt599) <sub>&#64;JoaoNt599</sub> | **647** | 33 | <sub>Rio de Janeiro</sub> |
-| 481 | [Patrick Otto](https://github.com/phpenterprise) <sub>&#64;phpenterprise</sub> | **647** | 6 | <sub>Florianópolis, SC - Brazil</sub> |
-| 482 | [William Correa](https://github.com/wilcorrea) <sub>&#64;wilcorrea</sub> | **646** | 122 | <sub>Fortaleza, CE, Brazil</sub> |
+| 478 | [Carlos Brando](https://github.com/carlosbrando) <sub>&#64;carlosbrando</sub> | **647** | 38 | <sub>São Paulo, Brazil</sub> |
+| 479 | [João Vieira](https://github.com/JoaoNt599) <sub>&#64;JoaoNt599</sub> | **647** | 33 | <sub>Rio de Janeiro</sub> |
+| 480 | [Patrick Otto](https://github.com/phpenterprise) <sub>&#64;phpenterprise</sub> | **647** | 6 | <sub>Florianópolis, SC - Brazil</sub> |
+| 481 | [William Correa](https://github.com/wilcorrea) <sub>&#64;wilcorrea</sub> | **646** | 122 | <sub>Fortaleza, CE, Brazil</sub> |
+| 482 | [Victor Nogueira](https://github.com/felladrin) <sub>&#64;felladrin</sub> | **646** | 75 | <sub>João Pessoa, Paraíba, Brazil</sub> |
 | 483 | [Karinne Cristina](https://github.com/karinnecristina) <sub>&#64;karinnecristina</sub> | **646** | 26 | <sub>Volta Redonda - RJ</sub> |
 | 484 | [Yure Matias](https://github.com/yuredev) <sub>&#64;yuredev</sub> | **644** | 54 | <sub>Parnamirim, Brazil</sub> |
 | 485 | [Thiago Medeiros](https://github.com/thgmhz) <sub>&#64;thgmhz</sub> | **644** | 26 | <sub>São Paulo, SP</sub> |
@@ -1444,9 +1444,9 @@
 | 786 | [Oleksii](https://github.com/ovasylenko) <sub>&#64;ovasylenko</sub> | **449** | 80 | <sub>Rio, Brazil</sub> |
 | 787 | [Diego Hernandes](https://github.com/hernandev) <sub>&#64;hernandev</sub> | **449** | 58 | <sub>Brazil</sub> |
 | 788 | [Márcio Vinícius Sena](https://github.com/omarciovsena) <sub>&#64;omarciovsena</sub> | **449** | 26 | <sub>Anápolis, Goiás</sub> |
-| 789 | [M.D.](https://github.com/marciodanielll) <sub>&#64;marciodanielll</sub> | **449** | 16 | <sub>São Paulo, SP, Brazil</sub> |
-| 790 | [Luiz Carlos](https://github.com/luizchaves) <sub>&#64;luizchaves</sub> | **448** | 109 | <sub>João Pessoa, Brasil</sub> |
-| 791 | [Celio B. Junior](https://github.com/devcelio) <sub>&#64;devcelio</sub> | **448** | 17 | <sub>São Paulo</sub> |
+| 789 | [Celio B. Junior](https://github.com/devcelio) <sub>&#64;devcelio</sub> | **449** | 17 | <sub>São Paulo</sub> |
+| 790 | [M.D.](https://github.com/marciodanielll) <sub>&#64;marciodanielll</sub> | **449** | 16 | <sub>São Paulo, SP, Brazil</sub> |
+| 791 | [Luiz Carlos](https://github.com/luizchaves) <sub>&#64;luizchaves</sub> | **448** | 109 | <sub>João Pessoa, Brasil</sub> |
 | 792 | [Raissa Azevedo](https://github.com/Raii-Azevedo) <sub>&#64;Raii-Azevedo</sub> | **447** | 112 | <sub>Vila Velha- ES</sub> |
 | 793 | [Diego Victor](https://github.com/DiegoVictor) <sub>&#64;DiegoVictor</sub> | **447** | 75 | <sub>Mogi Mirim, SP - Brasil</sub> |
 | 794 | [Ione Souza Junior](https://github.com/ionixjunior) <sub>&#64;ionixjunior</sub> | **447** | 63 | <sub>Brasília, Brazil</sub> |

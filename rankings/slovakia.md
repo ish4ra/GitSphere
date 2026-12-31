@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/HomeAssistant-Tapo-Control"><b>JurajNyiri/HomeAssistant-Tapo-Control</b></a><br><sub>Control for Tapo cameras as a Home Assistant component</sub></td>
-<td align="right"><b>2,113</b></td>
-<td align="right">183</td>
+<td align="right"><b>2,114</b></td>
+<td align="right">181</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/michalmalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalmalik/osx-re-101"><b>michalmalik/osx-re-101</b></a><br><sub>A collection of resources for OSX/iOS reverse engineering.</sub></td>
-<td align="right"><b>1,731</b></td>
+<td align="right"><b>1,732</b></td>
 <td align="right">242</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/Learn-by-projects"><b>ckissi/Learn-by-projects</b></a><br><sub>Programming tutorials for C, C#, Python, Javascript, Typescript, React, Go, HTML/CSS, Java. PHP and more</sub></td>
-<td align="right"><b>1,667</b></td>
+<td align="right"><b>1,669</b></td>
 <td align="right">191</td>
 <td>—</td>
 </tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 353 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 38 of 150 in round 1.
+- **Location discovery:** term 41 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

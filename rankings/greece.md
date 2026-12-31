@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/skorokithakis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skorokithakis/shortuuid"><b>skorokithakis/shortuuid</b></a><br><sub>A generator library for concise, unambiguous and URL-safe UUIDs.</sub></td>
-<td align="right"><b>2,199</b></td>
-<td align="right">125</td>
+<td align="right"><b>2,198</b></td>
+<td align="right">127</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -312,14 +312,14 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/PS5SX2"><b>Swordpdf/PS5SX2</b></a><br><sub>A port of PCSX2 for PS5</sub></td>
-<td align="right"><b>1,800</b></td>
+<td align="right"><b>1,809</b></td>
 <td align="right">162</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/iridakos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iridakos/duckrails"><b>iridakos/duckrails</b></a> <sub>archived</sub><br><sub>Development tool to mock API endpoints quickly and easily - NOT MAINTAINED</sub></td>
-<td align="right"><b>1,704</b></td>
+<td align="right"><b>1,703</b></td>
 <td align="right">104</td>
 <td>Ruby</td>
 </tr>

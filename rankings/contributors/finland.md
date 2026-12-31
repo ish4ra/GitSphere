@@ -251,21 +251,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/terotests"><img src="https://avatars.githubusercontent.com/u/12410648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terotests"><b>Tero</b></a><br><sub>&#64;terotests · 19 followers</sub></td>
+<td align="right"><b>7,164</b></td>
+<td align="right">3,777</td>
+<td align="right">3,351</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/orgrinrt"><img src="https://avatars.githubusercontent.com/u/23649183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgrinrt"><b>O. R. Toimela</b></a><br><sub>&#64;orgrinrt · 4 followers</sub></td>
 <td align="right"><b>7,163</b></td>
 <td align="right">5,706</td>
 <td align="right">1,421</td>
 <td align="right">0</td>
 <td align="right">27</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/terotests"><img src="https://avatars.githubusercontent.com/u/12410648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terotests"><b>Tero</b></a><br><sub>&#64;terotests · 19 followers</sub></td>
-<td align="right"><b>7,150</b></td>
-<td align="right">3,795</td>
-<td align="right">3,319</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -422,6 +422,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/mikeleppane"><img src="https://avatars.githubusercontent.com/u/3906518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeleppane"><b>Mikko Leppänen</b></a><br><sub>&#64;mikeleppane · 31 followers</sub></td>
+<td align="right"><b>4,154</b></td>
+<td align="right">3,019</td>
+<td align="right">675</td>
+<td align="right">2</td>
+<td align="right">445</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/botsarefuture"><img src="https://avatars.githubusercontent.com/u/101255718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/botsarefuture"><b>Olivia</b></a><br><sub>&#64;botsarefuture · 7 followers</sub></td>
 <td align="right"><b>4,089</b></td>
 <td align="right">2,885</td>
@@ -430,7 +439,7 @@
 <td align="right">73</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/hhyyrylainen"><img src="https://avatars.githubusercontent.com/u/3796411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hhyyrylainen"><b>Henri Hyyryläinen</b></a><br><sub>&#64;hhyyrylainen · 66 followers</sub></td>
 <td align="right"><b>4,067</b></td>
 <td align="right">2,935</td>
@@ -439,22 +448,13 @@
 <td align="right">112</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/esaruoho"><img src="https://avatars.githubusercontent.com/u/4966687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esaruoho"><b>Esa Juhani Ruoho</b></a><br><sub>&#64;esaruoho · 124 followers</sub></td>
 <td align="right"><b>4,042</b></td>
 <td align="right">3,619</td>
 <td align="right">349</td>
 <td align="right">0</td>
 <td align="right">33</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/mikeleppane"><img src="https://avatars.githubusercontent.com/u/3906518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeleppane"><b>Mikko Leppänen</b></a><br><sub>&#64;mikeleppane · 31 followers</sub></td>
-<td align="right"><b>3,988</b></td>
-<td align="right">2,952</td>
-<td align="right">609</td>
-<td align="right">2</td>
-<td align="right">411</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -810,8 +810,8 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/paavohuhtala"><img src="https://avatars.githubusercontent.com/u/803180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paavohuhtala"><b>Paavo Huhtala</b></a><br><sub>&#64;paavohuhtala · 73 followers</sub></td>
-<td align="right"><b>2,308</b></td>
-<td align="right">2,249</td>
+<td align="right"><b>2,300</b></td>
+<td align="right">2,242</td>
 <td align="right">8</td>
 <td align="right">12</td>
 <td align="right">29</td>
@@ -1458,9 +1458,9 @@
 | 606 | [Kristian Sakarisson](https://github.com/sakarisson) <sub>&#64;sakarisson</sub> | **206** | 165 | 40 | 0 | 0 |
 | 607 | [Henrik Paul](https://github.com/wolfie) <sub>&#64;wolfie</sub> | **205** | 189 | 3 | 0 | 4 |
 | 608 | [Keir Finlow-Bates](https://github.com/kf106) <sub>&#64;kf106</sub> | **205** | 180 | 5 | 0 | 9 |
-| 609 | [Jyri-Matti Lähteenmäki](https://github.com/jyrimatti) <sub>&#64;jyrimatti</sub> | **203** | 201 | 0 | 0 | 1 |
-| 610 | [Thais Cristine](https://github.com/thaiscristine) <sub>&#64;thaiscristine</sub> | **203** | 154 | 38 | 2 | 0 |
-| 611 | [Igor Nikolaev](https://github.com/inikolaev) <sub>&#64;inikolaev</sub> | **203** | 120 | 78 | 0 | 0 |
+| 609 | [Igor Nikolaev](https://github.com/inikolaev) <sub>&#64;inikolaev</sub> | **204** | 120 | 78 | 0 | 1 |
+| 610 | [Jyri-Matti Lähteenmäki](https://github.com/jyrimatti) <sub>&#64;jyrimatti</sub> | **203** | 201 | 0 | 0 | 1 |
+| 611 | [Thais Cristine](https://github.com/thaiscristine) <sub>&#64;thaiscristine</sub> | **203** | 154 | 38 | 2 | 0 |
 | 612 | [xor-bits](https://github.com/xor-bits) <sub>&#64;xor-bits</sub> | **202** | 191 | 0 | 0 | 7 |
 | 613 | [Janne Pulkkinen](https://github.com/Matoking) <sub>&#64;Matoking</sub> | **202** | 181 | 15 | 4 | 0 |
 | 614 | [Phillip Truong](https://github.com/thvphuc246) <sub>&#64;thvphuc246</sub> | **202** | 141 | 58 | 0 | 0 |
@@ -1872,7 +1872,7 @@
 | 🥈 | [Tomi P. Hakala](https://github.com/tphakala) <sub>&#64;tphakala</sub> | **3,939** | #9 |
 | 🥉 | [Marko Lahma](https://github.com/lahma) <sub>&#64;lahma</sub> | **3,587** | #14 |
 | 4 | [Tomi Toivio (ψ/acc)](https://github.com/TomiToivio) <sub>&#64;TomiToivio</sub> | **3,365** | #7 |
-| 5 | [Tero](https://github.com/terotests) <sub>&#64;terotests</sub> | **3,319** | #27 |
+| 5 | [Tero](https://github.com/terotests) <sub>&#64;terotests</sub> | **3,351** | #26 |
 | 6 | [Martin Negin](https://github.com/vem882) <sub>&#64;vem882</sub> | **2,947** | #32 |
 | 7 | [Matti Airas](https://github.com/mairas) <sub>&#64;mairas</sub> | **2,421** | #5 |
 | 8 | [tkgstrator](https://github.com/tkgstrator) <sub>&#64;tkgstrator</sub> | **2,228** | #10 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,417 of 2,500 discovered developers (1,083 awaiting measurement).
+- **Measured:** 1,417 of 2,498 discovered developers (1,081 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

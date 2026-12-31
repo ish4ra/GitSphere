@@ -808,7 +808,7 @@
 | 174 | [Rasheed](https://github.com/ws-rush) <sub>&#64;ws-rush</sub> | **22** | 83 | <sub>Yemen</sub> |
 | 175 | [Hazem Alyaari](https://github.com/Hazem-Alyaari) <sub>&#64;Hazem-Alyaari</sub> | **22** | 64 | <sub>sana&#39;a</sub> |
 | 176 | [apps maker](https://github.com/brhomapps) <sub>&#64;brhomapps</sub> | **22** | 61 | <sub>yemen</sub> |
-| 177 | [waheeb Al-Humaeri](https://github.com/waheeb71) <sub>&#64;waheeb71</sub> | **22** | 50 | <sub>yemen</sub> |
+| 177 | [waheeb Al-Humaeri](https://github.com/waheeb71) <sub>&#64;waheeb71</sub> | **22** | 51 | <sub>yemen</sub> |
 | 178 | [Hamza Balala](https://github.com/HamzaBlala49) <sub>&#64;HamzaBlala49</sub> | **22** | 44 | <sub>Yemen</sub> |
 | 179 | [Bin Zidane](https://github.com/binzidane) <sub>&#64;binzidane</sub> | **22** | 42 | <sub>Yemen</sub> |
 | 180 | [Saeed Hubaishan](https://github.com/hubaishan) <sub>&#64;hubaishan</sub> | **22** | 30 | <sub>Sana&#39;a, Yemen</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,678 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,679 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

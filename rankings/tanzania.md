@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/nasa-gibs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nasa-gibs/worldview"><b>nasa-gibs/worldview</b></a><br><sub>Interactive interface for browsing global, full-resolution satellite imagery</sub></td>
-<td align="right"><b>1,991</b></td>
+<td align="right"><b>1,992</b></td>
 <td align="right">363</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/thysultan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thysultan/stylis"><b>thysultan/stylis</b></a><br><sub>light – weight css preprocessor</sub></td>
-<td align="right"><b>1,768</b></td>
+<td align="right"><b>1,769</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
 </tr>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 35 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 83 of 145 in round 1.
+- **Location discovery:** term 86 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

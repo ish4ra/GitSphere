@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/cake-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cake-tech/cake_wallet"><b>cake-tech/cake&#95;wallet</b></a><br><sub>The open source repository for Cake Wallet, a noncustodial multi-currency wallet, and Monero.com, a noncustodial Monero…</sub></td>
 <td align="right"><b>2,114</b></td>
-<td align="right">437</td>
+<td align="right">439</td>
 <td>Dart</td>
 </tr>
 <tr>

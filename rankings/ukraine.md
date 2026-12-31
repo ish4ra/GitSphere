@@ -670,22 +670,22 @@
 <td align="right">93</td>
 <td><img src="https://github.com/galetahub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/galetahub/ckeditor"><b>galetahub/ckeditor</b></a><br><sub>Ckeditor 4.x integration gem for rails</sub></td>
 <td align="right"><b>2,220</b></td>
-<td align="right">853</td>
+<td align="right">854</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/MasterDevX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MasterDevX/Termux-ADB"><b>MasterDevX/Termux-ADB</b></a><br><sub>Install ADB &amp; FastBoot Tools in Termux!</sub></td>
-<td align="right"><b>2,212</b></td>
-<td align="right">336</td>
-<td>Shell</td>
+<td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
+<td align="right"><b>2,213</b></td>
+<td align="right">292</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
-<td align="right"><b>2,209</b></td>
-<td align="right">291</td>
-<td>Swift</td>
+<td><img src="https://github.com/MasterDevX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MasterDevX/Termux-ADB"><b>MasterDevX/Termux-ADB</b></a><br><sub>Install ADB &amp; FastBoot Tools in Termux!</sub></td>
+<td align="right"><b>2,211</b></td>
+<td align="right">336</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/VolodymyrBaydalka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VolodymyrBaydalka/docxjs"><b>VolodymyrBaydalka/docxjs</b></a><br><sub>Docx rendering library</sub></td>
-<td align="right"><b>2,174</b></td>
+<td align="right"><b>2,175</b></td>
 <td align="right">313</td>
 <td>TypeScript</td>
 </tr>
@@ -757,7 +757,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,174 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2,175 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

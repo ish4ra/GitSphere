@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/malbiruk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malbiruk/driftwm"><b>malbiruk/driftwm</b></a><br><sub>A trackpad-first infinite canvas Wayland compositor.</sub></td>
-<td align="right"><b>2,053</b></td>
+<td align="right"><b>2,069</b></td>
 <td align="right">93</td>
 <td>Rust</td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ViktorUJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViktorUJ/cks"><b>ViktorUJ/cks</b></a><br><sub>Open-source Platform for learning kubernetes and aws eks and preparation for for Certified Kubernetes exams (CKA ,CKS ,…</sub></td>
-<td align="right"><b>1,721</b></td>
+<td align="right"><b>1,722</b></td>
 <td align="right">346</td>
 <td>Shell</td>
 </tr>

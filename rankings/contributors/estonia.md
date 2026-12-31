@@ -216,11 +216,11 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mitselek"><img src="https://avatars.githubusercontent.com/u/873710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitselek"><b>Mihkel Putrinš</b></a><br><sub>&#64;mitselek · 16 followers</sub></td>
-<td align="right"><b>4,767</b></td>
-<td align="right">3,345</td>
+<td align="right"><b>4,752</b></td>
+<td align="right">3,333</td>
 <td align="right">484</td>
 <td align="right">1</td>
-<td align="right">925</td>
+<td align="right">922</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -350,21 +350,21 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/tonis2"><img src="https://avatars.githubusercontent.com/u/9265556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonis2"><b>Tonis</b></a><br><sub>&#64;tonis2 · 28 followers</sub></td>
+<td align="right"><b>3,025</b></td>
+<td align="right">2,924</td>
+<td align="right">27</td>
+<td align="right">0</td>
+<td align="right">30</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/tot-ra"><img src="https://avatars.githubusercontent.com/u/445122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tot-ra"><b>Artjom Kurapov</b></a><br><sub>&#64;tot-ra · 47 followers</sub></td>
 <td align="right"><b>3,013</b></td>
 <td align="right">2,783</td>
 <td align="right">201</td>
 <td align="right">1</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/tonis2"><img src="https://avatars.githubusercontent.com/u/9265556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonis2"><b>Tonis</b></a><br><sub>&#64;tonis2 · 28 followers</sub></td>
-<td align="right"><b>2,858</b></td>
-<td align="right">2,776</td>
-<td align="right">27</td>
-<td align="right">0</td>
-<td align="right">13</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1078,8 +1078,8 @@
 | 242 | [Laas Toom](https://github.com/borgand) <sub>&#64;borgand</sub> | **346** | 265 | 51 | 2 | 13 |
 | 243 | [Thomas Palts](https://github.com/UnfamousThomas) <sub>&#64;UnfamousThomas</sub> | **344** | 310 | 22 | 0 | 5 |
 | 244 | [dualify](https://github.com/Dualifyy) <sub>&#64;Dualifyy</sub> | **343** | 279 | 13 | 0 | 36 |
-| 245 | [Vladimir Rapatskii](https://github.com/ajvengo) <sub>&#64;ajvengo</sub> | **343** | 96 | 177 | 3 | 1 |
-| 246 | [Tomi Markus Alber](https://github.com/tomimarkus991) <sub>&#64;tomimarkus991</sub> | **342** | 112 | 78 | 34 | 113 |
+| 245 | [Tomi Markus Alber](https://github.com/tomimarkus991) <sub>&#64;tomimarkus991</sub> | **343** | 112 | 78 | 34 | 114 |
+| 246 | [Vladimir Rapatskii](https://github.com/ajvengo) <sub>&#64;ajvengo</sub> | **343** | 96 | 177 | 3 | 1 |
 | 247 | [Jensuuu](https://github.com/jensuuu) <sub>&#64;jensuuu</sub> | **339** | 292 | 1 | 1 | 0 |
 | 248 | [phenibut](https://github.com/phenibut645) <sub>&#64;phenibut645</sub> | **335** | 290 | 1 | 0 | 38 |
 | 249 | [ZonD Eighty](https://github.com/ZonD80) <sub>&#64;ZonD80</sub> | **334** | 319 | 1 | 0 | 2 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Rasmus Widing](https://github.com/Wirasm) <sub>&#64;Wirasm</sub> | **3,264** | #5 |
 | 🥈 | [Paramanantham Harrison](https://github.com/Param-Harrison) <sub>&#64;Param-Harrison</sub> | **1,255** | #19 |
 | 🥉 | [Rinalds Uzkalns](https://github.com/integry) <sub>&#64;integry</sub> | **1,223** | #29 |
-| 4 | [Mihkel Putrinš](https://github.com/mitselek) <sub>&#64;mitselek</sub> | **925** | #22 |
+| 4 | [Mihkel Putrinš](https://github.com/mitselek) <sub>&#64;mitselek</sub> | **922** | #22 |
 | 5 | [Kaur Kallas](https://github.com/koorikla) <sub>&#64;koorikla</sub> | **679** | #49 |
 | 6 | [Aleksei Lutkov](https://github.com/allut) <sub>&#64;allut</sub> | **659** | #51 |
 | 7 | [Mikael Rinne](https://github.com/rorychatt) <sub>&#64;rorychatt</sub> | **505** | #3 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,474 of 2,185 discovered developers (711 awaiting measurement).
+- **Measured:** 1,475 of 2,184 discovered developers (709 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 72 of 142 in round 1.

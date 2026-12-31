@@ -796,12 +796,12 @@
 | 162 | [Marc Iglesias](https://github.com/marciglesias17) <sub>&#64;marciglesias17</sub> | **2** | 3 | <sub>Andorra</sub> |
 | 163 | [Nazaret Basaldella](https://github.com/NachiBasaldella) <sub>&#64;NachiBasaldella</sub> | **2** | 3 | <sub>Andorra</sub> |
 | 164 | [Biel Rosell](https://github.com/bielrn) <sub>&#64;bielrn</sub> | **2** | 2 | <sub>La Massana</sub> |
-| 165 | [Edgar Ordoñez Tenorio](https://github.com/EdKenbers) <sub>&#64;EdKenbers</sub> | **2** | 2 | <sub>Andorra</sub> |
-| 166 | [Fabio](https://github.com/FabioIndustries) <sub>&#64;FabioIndustries</sub> | **2** | 2 | <sub>Andorra</sub> |
-| 167 | [Donaire](https://github.com/Flusco) <sub>&#64;Flusco</sub> | **2** | 2 | <sub>Andorra</sub> |
-| 168 | [lib2know](https://github.com/lib2know) <sub>&#64;lib2know</sub> | **2** | 2 | <sub>Andorra</sub> |
-| 169 | [ausi22](https://github.com/ausi22) <sub>&#64;ausi22</sub> | **2** | 1 | <sub>Andorra</sub> |
-| 170 | [Daniel Palacios](https://github.com/DPHidalgo) <sub>&#64;DPHidalgo</sub> | **2** | 1 | <sub>Andorra</sub> |
+| 165 | [Daniel Palacios](https://github.com/DPHidalgo) <sub>&#64;DPHidalgo</sub> | **2** | 2 | <sub>Andorra</sub> |
+| 166 | [Edgar Ordoñez Tenorio](https://github.com/EdKenbers) <sub>&#64;EdKenbers</sub> | **2** | 2 | <sub>Andorra</sub> |
+| 167 | [Fabio](https://github.com/FabioIndustries) <sub>&#64;FabioIndustries</sub> | **2** | 2 | <sub>Andorra</sub> |
+| 168 | [Donaire](https://github.com/Flusco) <sub>&#64;Flusco</sub> | **2** | 2 | <sub>Andorra</sub> |
+| 169 | [lib2know](https://github.com/lib2know) <sub>&#64;lib2know</sub> | **2** | 2 | <sub>Andorra</sub> |
+| 170 | [ausi22](https://github.com/ausi22) <sub>&#64;ausi22</sub> | **2** | 1 | <sub>Andorra</sub> |
 | 171 | [Paul Bugeja](https://github.com/fakepaulbugeja) <sub>&#64;fakepaulbugeja</sub> | **2** | 1 | <sub>Andorra</sub> |
 | 172 | [JoshCastllo](https://github.com/JoshCastllo) <sub>&#64;JoshCastllo</sub> | **2** | 1 | <sub>Andorra</sub> |
 | 173 | [Côme](https://github.com/Kvdasai) <sub>&#64;Kvdasai</sub> | **2** | 1 | <sub>Andorre</sub> |

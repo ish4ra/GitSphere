@@ -130,22 +130,22 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/rossmacarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rossmacarthur/sheldon"><b>rossmacarthur/sheldon</b></a><br><sub>:bowtie: Fast, configurable, shell plugin manager</sub></td>
-<td align="right"><b>1,628</b></td>
+<td align="right"><b>1,630</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>1,611</b></td>
-<td align="right">91</td>
+<td align="right"><b>1,624</b></td>
+<td align="right">92</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/alexmojaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexmojaki/futurecoder"><b>alexmojaki/futurecoder</b></a><br><sub>100% free and interactive Python course for beginners</sub></td>
 <td align="right"><b>1,578</b></td>
-<td align="right">195</td>
+<td align="right">196</td>
 <td>Python</td>
 </tr>
 <tr>

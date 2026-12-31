@@ -572,20 +572,20 @@
 <td align="right">79</td>
 <td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/inferno"><b>jonhoo/inferno</b></a><br><sub>A Rust port of FlameGraph</sub></td>
 <td align="right"><b>2,187</b></td>
-<td align="right">164</td>
+<td align="right">165</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/0Chencc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0Chencc/CTFCrackTools"><b>0Chencc/CTFCrackTools</b></a><br><sub>The next-generation CTF Swiss Army Knife powered by Rust &amp; Tauri. Features a visual node-based workflow and local AI in…</sub></td>
-<td align="right"><b>2,175</b></td>
+<td align="right"><b>2,177</b></td>
 <td align="right">299</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/haraldk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haraldk/TwelveMonkeys"><b>haraldk/TwelveMonkeys</b></a><br><sub>TwelveMonkeys ImageIO: Additional plug-ins and extensions for Java&#39;s ImageIO</sub></td>
-<td align="right"><b>2,163</b></td>
+<td align="right"><b>2,164</b></td>
 <td align="right">349</td>
 <td>Java</td>
 </tr>
@@ -593,27 +593,27 @@
 <td align="right">82</td>
 <td><img src="https://github.com/thebjorn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebjorn/pydeps"><b>thebjorn/pydeps</b></a><br><sub>Python Module Dependency graphs</sub></td>
 <td align="right"><b>2,127</b></td>
-<td align="right">135</td>
+<td align="right">136</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/circumflex"><b>bensadeh/circumflex</b></a><br><sub>🌿 It&#39;s Hacker News in your terminal</sub></td>
-<td align="right"><b>2,126</b></td>
+<td align="right"><b>2,127</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/shcherbak-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shcherbak-ai/contextgem"><b>shcherbak-ai/contextgem</b></a><br><sub>Extract structured data and insights from documents using LLMs and decision models</sub></td>
-<td align="right"><b>2,112</b></td>
+<td align="right"><b>2,111</b></td>
 <td align="right">191</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/JackHack96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JackHack96/EasyEffects-Presets"><b>JackHack96/EasyEffects-Presets</b></a><br><sub>Collection of PulseEffects presets</sub></td>
-<td align="right"><b>2,053</b></td>
+<td align="right"><b>2,054</b></td>
 <td align="right">148</td>
 <td>Shell</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/davda54.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davda54/sam"><b>davda54/sam</b></a><br><sub>SAM: Sharpness-Aware Minimization (PyTorch)</sub></td>
-<td align="right"><b>1,987</b></td>
+<td align="right"><b>1,986</b></td>
 <td align="right">209</td>
 <td>Python</td>
 </tr>
@@ -655,14 +655,14 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/olalie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olalie/tapmap"><b>olalie/tapmap</b></a><br><sub>Watch your computer connect across the internet in real time. Discover the world behind your apps.</sub></td>
-<td align="right"><b>1,953</b></td>
+<td align="right"><b>1,964</b></td>
 <td align="right">119</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/atmoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atmoz/sftp"><b>atmoz/sftp</b></a><br><sub>Securely share your files</sub></td>
-<td align="right"><b>1,927</b></td>
+<td align="right"><b>1,928</b></td>
 <td align="right">829</td>
 <td>Shell</td>
 </tr>

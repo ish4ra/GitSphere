@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 987</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1109,9 +1109,9 @@
 | 467 | [Hadis Sulejmani](https://github.com/hadissulejmani) <sub>&#64;hadissulejmani</sub> | **8** | 134 | <sub>Skopje, North Macedonia</sub> |
 | 468 | [Igor Risteski](https://github.com/pirej) <sub>&#64;pirej</sub> | **8** | 44 | <sub>Skopje, Macedonia</sub> |
 | 469 | [𝕀𝕧𝕒𝕟 ℙ𝕦𝕡𝕚𝕟𝕠𝕤𝕜𝕚](https://github.com/iSqloud7) <sub>&#64;iSqloud7</sub> | **8** | 42 | <sub>Vevchani, Macedonia</sub> |
-| 470 | [Stefan Toskovski](https://github.com/stevetosak) <sub>&#64;stevetosak</sub> | **8** | 38 | <sub>Skopje, North Macedonia</sub> |
-| 471 | [Burhan Ibrahimi](https://github.com/buibr) <sub>&#64;buibr</sub> | **8** | 37 | <sub>Skopje</sub> |
-| 472 | [Goran Stefanovski](https://github.com/GoranStefanovski) <sub>&#64;GoranStefanovski</sub> | **8** | 36 | <sub>Bitola</sub> |
+| 470 | [Burhan Ibrahimi](https://github.com/buibr) <sub>&#64;buibr</sub> | **8** | 37 | <sub>Skopje</sub> |
+| 471 | [Goran Stefanovski](https://github.com/GoranStefanovski) <sub>&#64;GoranStefanovski</sub> | **8** | 36 | <sub>Bitola</sub> |
+| 472 | [Stefan Toskovski](https://github.com/stevetosak) <sub>&#64;stevetosak</sub> | **8** | 36 | <sub>Skopje, North Macedonia</sub> |
 | 473 | [Ilija](https://github.com/IlijaAngelov) <sub>&#64;IlijaAngelov</sub> | **8** | 34 | <sub>Strumica</sub> |
 | 474 | [Dimitar](https://github.com/DimitarK13) <sub>&#64;DimitarK13</sub> | **8** | 31 | <sub>Strumica</sub> |
 | 475 | [Angel Andonov](https://github.com/andonovangel) <sub>&#64;andonovangel</sub> | **8** | 25 | <sub>Macedonia</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,144 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 136 of 142 in round 1.
+- Organizations are excluded. 2,143 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 139 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

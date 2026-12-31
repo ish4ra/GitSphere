@@ -791,18 +791,18 @@
 | 157 | [Mauricio Zambrano-Bigiarini](https://github.com/hzambran) <sub>&#64;hzambran</sub> | **111** | 15 | <sub>Temuco, Chile</sub> |
 | 158 | [Felipe Alfonso González](https://github.com/felipealfonsog) <sub>&#64;felipealfonsog</sub> | **109** | 169 | <sub>Santiago, Metropolitan Region,…</sub> |
 | 159 | [Daniel Leal](https://github.com/daleal) <sub>&#64;daleal</sub> | **109** | 71 | <sub>Santiago, Chile</sub> |
-| 160 | [Ian Lee](https://github.com/eundev) <sub>&#64;eundev</sub> | **109** | 12 | <sub>Santiago, Chile</sub> |
-| 161 | [Pamela Bustamante](https://github.com/pambus) <sub>&#64;pambus</sub> | **109** | 10 | <sub>Santiago, Chile</sub> |
-| 162 | [Javier Fuentes](https://github.com/JavFuentes) <sub>&#64;JavFuentes</sub> | **108** | 55 | <sub>Chile</sub> |
+| 160 | [Javier Fuentes](https://github.com/JavFuentes) <sub>&#64;JavFuentes</sub> | **109** | 55 | <sub>Chile</sub> |
+| 161 | [Ian Lee](https://github.com/eundev) <sub>&#64;eundev</sub> | **109** | 12 | <sub>Santiago, Chile</sub> |
+| 162 | [Pamela Bustamante](https://github.com/pambus) <sub>&#64;pambus</sub> | **109** | 10 | <sub>Santiago, Chile</sub> |
 | 163 | [Leo Soto](https://github.com/leosoto) <sub>&#64;leosoto</sub> | **108** | 28 | <sub>Santiago, Chile</sub> |
 | 164 | [isra](https://github.com/ilv) <sub>&#64;ilv</sub> | **108** | 8 | <sub>Chile</sub> |
 | 165 | [Andrés Quilodrán](https://github.com/oxfist) <sub>&#64;oxfist</sub> | **107** | 210 | <sub>Chile</sub> |
 | 166 | [Esteban Delaf](https://github.com/estebandelaf) <sub>&#64;estebandelaf</sub> | **107** | 35 | <sub>Chile</sub> |
 | 167 | [Juan Puelpan](https://github.com/Jpuelpan) <sub>&#64;Jpuelpan</sub> | **107** | 27 | <sub>Santiago, Chile</sub> |
 | 168 | [Benjamin](https://github.com/bglamadrid) <sub>&#64;bglamadrid</sub> | **107** | 22 | <sub>Chile</sub> |
-| 169 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **104** | 144 | <sub>Chile</sub> |
-| 170 | [Gonzalo Fernández](https://github.com/VadokDev) <sub>&#64;VadokDev</sub> | **104** | 55 | <sub>Santiago, Chile</sub> |
-| 171 | [Nicolás Parada](https://github.com/nicolasparada) <sub>&#64;nicolasparada</sub> | **104** | 25 | <sub>Los Ángeles, Chile</sub> |
+| 169 | [Nicolás Parada](https://github.com/nicolasparada) <sub>&#64;nicolasparada</sub> | **105** | 25 | <sub>Los Ángeles, Chile</sub> |
+| 170 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **104** | 144 | <sub>Chile</sub> |
+| 171 | [Gonzalo Fernández](https://github.com/VadokDev) <sub>&#64;VadokDev</sub> | **104** | 55 | <sub>Santiago, Chile</sub> |
 | 172 | [Sebastián A.](https://github.com/etra0) <sub>&#64;etra0</sub> | **103** | 109 | <sub>Chile</sub> |
 | 173 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **103** | 60 | <sub>Chile</sub> |
 | 174 | [Grisuno](https://github.com/grisuno) <sub>&#64;grisuno</sub> | **102** | 182 | <sub>Santiago de chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

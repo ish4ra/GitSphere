@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/amantinband"><img src="https://avatars.githubusercontent.com/u/39407673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amantinband"><b>Amichai Mantinband</b></a><br><sub>&#64;amantinband</sub></td>
-<td align="right"><b>2,553</b></td>
+<td align="right"><b>2,552</b></td>
 <td align="right">19</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -870,10 +870,10 @@
 | 236 | [Noa Katsoer](https://github.com/noa1020) <sub>&#64;noa1020</sub> | **111** | 18 | <sub>israel</sub> |
 | 237 | [TorahBibleCodes.com](https://github.com/TorahBibleCodes) <sub>&#64;TorahBibleCodes</sub> | **111** | 15 | <sub>Jerusalem, Israel</sub> |
 | 238 | [Alexandr](https://github.com/kotbegemot) <sub>&#64;kotbegemot</sub> | **111** | 8 | <sub>Israel</sub> |
-| 239 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **110** | 51 | <sub>Israel</sub> |
+| 239 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **110** | 54 | <sub>Israel</sub> |
 | 240 | [Israel Cohen&#39;s Lab](https://github.com/IsraelCohenLab) <sub>&#64;IsraelCohenLab</sub> | **110** | 5 | <sub>Israel</sub> |
 | 241 | [Yaron Shahrabani](https://github.com/yarons) <sub>&#64;yarons</sub> | **109** | 122 | <sub>Israel</sub> |
-| 242 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **108** | 163 | <sub>Israel</sub> |
+| 242 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **108** | 164 | <sub>Israel</sub> |
 | 243 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **108** | 77 | <sub>Israel</sub> |
 | 244 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **108** | 37 | <sub>Israel</sub> |
 | 245 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

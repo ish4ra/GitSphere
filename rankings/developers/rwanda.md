@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/mourice-dev"><img src="https://avatars.githubusercontent.com/u/145772623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourice-dev"><b>Nshuti Maurice</b></a><br><sub>&#64;mourice-dev</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Rwanda, Kigali</sub></td>
 </tr>
 <tr>
@@ -735,9 +735,9 @@
 | 101 | [Chiagoziem Eke](https://github.com/El-Gibbor) <sub>&#64;El-Gibbor</sub> | **84** | 44 | <sub>Kigali, Rwanda.</sub> |
 | 102 | [mukundunyurwe kelly](https://github.com/Kelly1-prog) <sub>&#64;Kelly1-prog</sub> | **84** | 2 | <sub>rwanda</sub> |
 | 103 | [Ronald Abimbola](https://github.com/Ronnie5562) <sub>&#64;Ronnie5562</sub> | **83** | 109 | <sub>Kigali, Rwanda</sub> |
-| 104 | [Rwubakwanayo Olivier](https://github.com/RWUBAKWANAYO) <sub>&#64;RWUBAKWANAYO</sub> | **83** | 60 | <sub>Rwanda, Kigali</sub> |
-| 105 | [SAUVÉ Jean-Luc](https://github.com/SauveJeanLuc) <sub>&#64;SauveJeanLuc</sub> | **82** | 115 | <sub>Rwanda</sub> |
-| 106 | [Samuel Dushimimana](https://github.com/dushimsam) <sub>&#64;dushimsam</sub> | **82** | 104 | <sub>Rwanda - Kigali</sub> |
+| 104 | [Samuel Dushimimana](https://github.com/dushimsam) <sub>&#64;dushimsam</sub> | **83** | 104 | <sub>Rwanda - Kigali</sub> |
+| 105 | [Rwubakwanayo Olivier](https://github.com/RWUBAKWANAYO) <sub>&#64;RWUBAKWANAYO</sub> | **83** | 60 | <sub>Rwanda, Kigali</sub> |
+| 106 | [SAUVÉ Jean-Luc](https://github.com/SauveJeanLuc) <sub>&#64;SauveJeanLuc</sub> | **82** | 115 | <sub>Rwanda</sub> |
 | 107 | [Elie Mugenzi](https://github.com/eliemugenzi) <sub>&#64;eliemugenzi</sub> | **81** | 67 | <sub>Rwanda,Kigali</sub> |
 | 108 | [mukunzidd](https://github.com/mukunzidd) <sub>&#64;mukunzidd</sub> | **80** | 173 | <sub>Kigali, Rwanda</sub> |
 | 109 | [Mukama Steven](https://github.com/stevenmukama) <sub>&#64;stevenmukama</sub> | **80** | 122 | <sub>Rwanda</sub> |

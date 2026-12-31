@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Ranginang67"><img src="https://avatars.githubusercontent.com/u/41313785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ranginang67"><b>Ms.ambari</b></a><br><sub>&#64;Ranginang67</sub></td>
-<td align="right"><b>1,410</b></td>
+<td align="right"><b>1,411</b></td>
 <td align="right">11</td>
 <td><sub>Indonesia - Tangerang</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 120 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 120 followers.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

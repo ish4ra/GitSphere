@@ -375,15 +375,15 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/beatportdl"><b>unspok3n/beatportdl</b></a><br><sub>Beatport &amp; Beatsource downloader (FLAC, AAC)</sub></td>
-<td align="right"><b>283</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">67</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/github-contributions"><b>BEPb/github-contributions</b></a><br><sub>If you want to beautify your GitHub activity history</sub></td>
-<td align="right"><b>276</b></td>
-<td align="right">34</td>
+<td align="right"><b>275</b></td>
+<td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |
 | Rust | 3 | ██ | 3.6k | #7 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
 | Java | 3 | ██ | 1.0k | #33 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
-| HTML | 3 | ██ | 598 | #52 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
+| HTML | 3 | ██ | 597 | #52 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | Scala | 2 | █▍ | 879 | #25 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
 | 1C Enterprise | 1 | ▋ | 706 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |

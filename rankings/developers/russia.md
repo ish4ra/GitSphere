@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/coffinxp"><img src="https://avatars.githubusercontent.com/u/177080559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coffinxp"><b>coffin</b></a><br><sub>&#64;coffinxp</sub></td>
-<td align="right"><b>3,494</b></td>
+<td align="right"><b>3,496</b></td>
 <td align="right">17</td>
 <td><sub>Moscow</sub></td>
 </tr>
@@ -907,10 +907,10 @@
 | 265 | [Alexander Nazarov](https://github.com/n4kz) <sub>&#64;n4kz</sub> | **207** | 24 | <sub>Moscow, Russia</sub> |
 | 266 | [Anton Khlynovskiy](https://github.com/subzey) <sub>&#64;subzey</sub> | **206** | 119 | <sub>Rostov-on-Don, Russia</sub> |
 | 267 | [Pavel Durov](https://github.com/durov) <sub>&#64;durov</sub> | **206** | 0 | <sub>St. Petersburg, Russia</sub> |
-| 268 | [Zar Zakharov](https://github.com/Severenit) <sub>&#64;Severenit</sub> | **205** | 47 | <sub>St.Petersburg</sub> |
-| 269 | [Andrey Rezvov](https://github.com/hroff-1902) <sub>&#64;hroff-1902</sub> | **205** | 20 | <sub>Moscow</sub> |
-| 270 | [Arkadiy Podtyazhkin](https://github.com/Arkadiy2907) <sub>&#64;Arkadiy2907</sub> | **205** | 15 | <sub>Saint Petersburg</sub> |
-| 271 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **204** | 68 | <sub>Moscow</sub> |
+| 268 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **205** | 68 | <sub>Moscow</sub> |
+| 269 | [Zar Zakharov](https://github.com/Severenit) <sub>&#64;Severenit</sub> | **205** | 47 | <sub>St.Petersburg</sub> |
+| 270 | [Andrey Rezvov](https://github.com/hroff-1902) <sub>&#64;hroff-1902</sub> | **205** | 20 | <sub>Moscow</sub> |
+| 271 | [Arkadiy Podtyazhkin](https://github.com/Arkadiy2907) <sub>&#64;Arkadiy2907</sub> | **205** | 15 | <sub>Saint Petersburg</sub> |
 | 272 | [Dmitriev Sergey](https://github.com/antirek) <sub>&#64;antirek</sub> | **203** | 535 | <sub>Krasnoyarsk</sub> |
 | 273 | [Sergey Kuzyukov](https://github.com/bestdeejay-design) <sub>&#64;bestdeejay-design</sub> | **203** | 89 | <sub>St. Petersburg, Russia</sub> |
 | 274 | [Anton Kholomiov](https://github.com/anton-k) <sub>&#64;anton-k</sub> | **203** | 83 | <sub>Russia, Moscow region, Podolsk</sub> |
@@ -1280,7 +1280,7 @@
 | 630 | [Irina Babkina](https://github.com/irreny) <sub>&#64;irreny</sub> | **104** | 28 | <sub>Russia, Rostov-on-Don</sub> |
 | 631 | [Alexander Shkuraev](https://github.com/salexdv) <sub>&#64;salexdv</sub> | **104** | 28 | <sub>Voronezh</sub> |
 | 632 | [Alexander Ryzhov](https://github.com/ryzhovau) <sub>&#64;ryzhovau</sub> | **104** | 16 | <sub>Smolensk, Russia</sub> |
-| 633 | [Fyodor Svetlov](https://github.com/redheadesign) <sub>&#64;redheadesign</sub> | **104** | 9 | <sub>Vladimir, Russia · Remote</sub> |
+| 633 | [Fyodor Svetlov](https://github.com/redheadesign) <sub>&#64;redheadesign</sub> | **104** | 10 | <sub>Vladimir, Russia · Remote</sub> |
 | 634 | [Nikita Titov](https://github.com/StrikerRUS) <sub>&#64;StrikerRUS</sub> | **104** | 4 | <sub>Moscow, Russia</sub> |
 | 635 | [acidicMercury8](https://github.com/acidicMercury8) <sub>&#64;acidicMercury8</sub> | **104** | 3 | <sub>Russian Federation</sub> |
 | 636 | [Vyacheslav Lapin](https://github.com/Vyacheslav-Lapin) <sub>&#64;Vyacheslav-Lapin</sub> | **103** | 247 | <sub>Russian Federation, St. Peterbu…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -766,13 +766,13 @@
 | 132 | [As Manjaka Josvah](https://github.com/as-rakot) <sub>&#64;as-rakot</sub> | **34** | 54 | <sub>Madagascar</sub> |
 | 133 | [Marolahy](https://github.com/marolAI) <sub>&#64;marolAI</sub> | **34** | 15 | <sub>Madagascar</sub> |
 | 134 | [Anaïa Ran](https://github.com/AnaiaRn) <sub>&#64;AnaiaRn</sub> | **34** | 10 | <sub>Madagascar</sub> |
-| 135 | [Emmanuel Rafidinjanahary](https://github.com/Moucchi) <sub>&#64;Moucchi</sub> | **34** | 7 | <sub>Madagascar</sub> |
-| 136 | [Mr&#95;Kr4bs](https://github.com/MrKr4bs) <sub>&#64;MrKr4bs</sub> | **34** | 1 | <sub>Madagascar</sub> |
-| 137 | [Menjanahary](https://github.com/menjaraz) <sub>&#64;menjaraz</sub> | **33** | 67 | <sub>Antananarivo, Madagascar</sub> |
-| 138 | [Andoniaina Nomenjanahary](https://github.com/AndoniainaNantenaina) <sub>&#64;AndoniainaNantenaina</sub> | **33** | 37 | <sub>Antananarivo, Madagascar</sub> |
-| 139 | [Mandrantosoa (Tosoa) Ndrianiaina](https://github.com/elsifaka) <sub>&#64;elsifaka</sub> | **33** | 28 | <sub>Antananarivo - Madagascar</sub> |
-| 140 | [Toky](https://github.com/TokyFy) <sub>&#64;TokyFy</sub> | **33** | 25 | <sub>Madagascar</sub> |
-| 141 | [Nicolas](https://github.com/NicolasMaku) <sub>&#64;NicolasMaku</sub> | **33** | 15 | <sub>Antananarivo, Madagascar</sub> |
+| 135 | [Mr&#95;Kr4bs](https://github.com/MrKr4bs) <sub>&#64;MrKr4bs</sub> | **34** | 1 | <sub>Madagascar</sub> |
+| 136 | [Menjanahary](https://github.com/menjaraz) <sub>&#64;menjaraz</sub> | **33** | 67 | <sub>Antananarivo, Madagascar</sub> |
+| 137 | [Andoniaina Nomenjanahary](https://github.com/AndoniainaNantenaina) <sub>&#64;AndoniainaNantenaina</sub> | **33** | 37 | <sub>Antananarivo, Madagascar</sub> |
+| 138 | [Mandrantosoa (Tosoa) Ndrianiaina](https://github.com/elsifaka) <sub>&#64;elsifaka</sub> | **33** | 28 | <sub>Antananarivo - Madagascar</sub> |
+| 139 | [Toky](https://github.com/TokyFy) <sub>&#64;TokyFy</sub> | **33** | 25 | <sub>Madagascar</sub> |
+| 140 | [Nicolas](https://github.com/NicolasMaku) <sub>&#64;NicolasMaku</sub> | **33** | 15 | <sub>Antananarivo, Madagascar</sub> |
+| 141 | [Emmanuel Rafidinjanahary](https://github.com/Moucchi) <sub>&#64;Moucchi</sub> | **33** | 7 | <sub>Madagascar</sub> |
 | 142 | [Ny Aina Erick R.](https://github.com/ainaerik) <sub>&#64;ainaerik</sub> | **33** | 5 | <sub>Antananarivo, Madagascar</sub> |
 | 143 | [Jaurès RATSIMBAZAFIHARIVOLA](https://github.com/matrix11061991) <sub>&#64;matrix11061991</sub> | **32** | 105 | <sub>Madagascar</sub> |
 | 144 | [Juliano Josoa](https://github.com/julianojosoa13) <sub>&#64;julianojosoa13</sub> | **32** | 68 | <sub>Madagascar</sub> |
@@ -1138,7 +1138,7 @@
 | 496 | [Jean Lucien Randrianantenaina](https://github.com/Fahazavana) <sub>&#64;Fahazavana</sub> | **10** | 79 | <sub>Madagascar</sub> |
 | 497 | [Nomenjanahary Riry](https://github.com/TiaDev7474) <sub>&#64;TiaDev7474</sub> | **10** | 63 | <sub>Fianarantsoa-Madagascar</sub> |
 | 498 | [Andriamanamihaga Zo Toavina](https://github.com/Toavina23) <sub>&#64;Toavina23</sub> | **10** | 58 | <sub>Antananarivo,Madagascar</sub> |
-| 499 | [Haritiana Adriano](https://github.com/haritianaadriano) <sub>&#64;haritianaadriano</sub> | **10** | 54 | <sub>Antananarivo - Madagascar</sub> |
+| 499 | [Haritiana Adriano](https://github.com/haritianaadriano) <sub>&#64;haritianaadriano</sub> | **10** | 55 | <sub>Antananarivo - Madagascar</sub> |
 | 500 | [Jerry&#95;Tjk](https://github.com/JerryTanjaka) <sub>&#64;JerryTanjaka</sub> | **10** | 54 | <sub>Antananarivo, Madagascar</sub> |
 
 </details>
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,958 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 154 of 174 in round 1.
+- **Location discovery:** term 157 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

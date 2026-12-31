@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Sion971"><img src="https://avatars.githubusercontent.com/u/291319994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sion971"><b>Selbonne</b></a><br><sub>&#64;Sion971 · 1 followers</sub></td>
-<td align="right"><b>654</b></td>
-<td align="right">643</td>
+<td align="right"><b>779</b></td>
+<td align="right">768</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>

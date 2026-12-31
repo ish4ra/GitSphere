@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuesax-next"><b>lusaxweb/vuesax-next</b></a><br><sub>Vuesax v4: framework components for Vuejs</sub></td>
-<td align="right"><b>1,845</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">188</td>
 <td>Vue</td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/nvim-starter"><b>VonHeikemen/nvim-starter</b></a><br><sub>Neovim example configuration. To help you start in your journey</sub></td>
-<td align="right"><b>276</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>

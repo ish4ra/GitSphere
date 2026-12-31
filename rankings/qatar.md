@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/hikmah-academic-quarto"><b>andrewheiss/hikmah-academic-quarto</b></a><br><sub>A set of nice Quarto templates</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">51</td>
 <td>Typst</td>
 </tr>
@@ -745,7 +745,7 @@
 | Kotlin | 3 | █ | 605 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
 | PHP | 3 | █ | 146 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 310 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
-| Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
+| Typst | 1 | ▍ | 294 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
 | PowerShell | 1 | ▍ | 114 | #25 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
 | Dart | 1 | ▍ | 74 | #41 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |
 | CSS | 1 | ▍ | 65 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |

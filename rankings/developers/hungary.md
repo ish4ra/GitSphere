@@ -760,8 +760,8 @@
 | 126 | [Tibor Szász](https://github.com/tiborsaas) <sub>&#64;tiborsaas</sub> | **108** | 78 | <sub>Budapest, Hungary</sub> |
 | 127 | [Daniel A. Nagy](https://github.com/nagydani) <sub>&#64;nagydani</sub> | **108** | 61 | <sub>Budapest, Hungary</sub> |
 | 128 | [Ramon Borges](https://github.com/StuxxNet) <sub>&#64;StuxxNet</sub> | **108** | 31 | <sub>Budapest</sub> |
-| 129 | [József Vesza](https://github.com/jozsef-vesza) <sub>&#64;jozsef-vesza</sub> | **107** | 40 | <sub>Budapest</sub> |
-| 130 | [G. Szabi #Luckylukee](https://github.com/haaami01) <sub>&#64;haaami01</sub> | **106** | 253 | <sub>Hungary</sub> |
+| 129 | [G. Szabi #Luckylukee](https://github.com/haaami01) <sub>&#64;haaami01</sub> | **107** | 253 | <sub>Hungary</sub> |
+| 130 | [József Vesza](https://github.com/jozsef-vesza) <sub>&#64;jozsef-vesza</sub> | **107** | 40 | <sub>Budapest</sub> |
 | 131 | [Adam.](https://github.com/adamtheone) <sub>&#64;adamtheone</sub> | **106** | 4 | <sub>Hungary</sub> |
 | 132 | [Csaba Kozák](https://github.com/WonderCsabo) <sub>&#64;WonderCsabo</sub> | **105** | 66 | <sub>Budapest, Hungary</sub> |
 | 133 | [Sono](https://github.com/SonoSooS) <sub>&#64;SonoSooS</sub> | **104** | 21 | <sub>Hungary</sub> |
@@ -785,7 +785,7 @@
 | 151 | [Dávid Németh Cs.](https://github.com/encse) <sub>&#64;encse</sub> | **96** | 67 | <sub>Budapest, Hungary</sub> |
 | 152 | [Zoltán Lehóczky](https://github.com/Piedone) <sub>&#64;Piedone</sub> | **96** | 17 | <sub>Budapest, Hungary</sub> |
 | 153 | [RobertoBenjami](https://github.com/RobertoBenjami) <sub>&#64;RobertoBenjami</sub> | **96** | 12 | <sub>Hungary</sub> |
-| 154 | [Tamás Gulácsi](https://github.com/tgulacsi) <sub>&#64;tgulacsi</sub> | **95** | 95 | <sub>Budapest, Hungary</sub> |
+| 154 | [Tamás Gulácsi](https://github.com/tgulacsi) <sub>&#64;tgulacsi</sub> | **95** | 96 | <sub>Budapest, Hungary</sub> |
 | 155 | [CST1229](https://github.com/CST1229) <sub>&#64;CST1229</sub> | **94** | 66 | <sub>Hungary</sub> |
 | 156 | [Ferenc Pintér](https://github.com/pinterf) <sub>&#64;pinterf</sub> | **94** | 45 | <sub>Hungary</sub> |
 | 157 | [Bajusz Tamás](https://github.com/gbtami) <sub>&#64;gbtami</sub> | **93** | 245 | <sub>Hungary</sub> |
@@ -1344,7 +1344,7 @@
 | 694 | [Tibor Udvari](https://github.com/tudvari) <sub>&#64;tudvari</sub> | **25** | 4 | <sub>Hungary</sub> |
 | 695 | [Daniel Voko](https://github.com/vokod) <sub>&#64;vokod</sub> | **25** | 4 | <sub>Hajós, Hungary</sub> |
 | 696 | [Bálint Gyires-Tóth](https://github.com/bapalto) <sub>&#64;bapalto</sub> | **25** | 3 | <sub>Magyar tudósok krt. 2., Budapes…</sub> |
-| 697 | [Fedor Zagumennov](https://github.com/Sgw32) <sub>&#64;Sgw32</sub> | **24** | 93 | <sub>Budapest, Hungary</sub> |
+| 697 | [Fedor Zagumennov](https://github.com/Sgw32) <sub>&#64;Sgw32</sub> | **24** | 94 | <sub>Budapest, Hungary</sub> |
 | 698 | [Péter Magyar](https://github.com/widra) <sub>&#64;widra</sub> | **24** | 81 | <sub>Hungary</sub> |
 | 699 | [Gyula Kiri](https://github.com/duszmox) <sub>&#64;duszmox</sub> | **24** | 78 | <sub>Budapest, Hungary</sub> |
 | 700 | [Péter Sárközi](https://github.com/Xmister) <sub>&#64;Xmister</sub> | **24** | 72 | <sub>Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,358 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,357 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

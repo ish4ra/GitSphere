@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,961</b></td>
-<td align="right">185</td>
+<td align="right"><b>1,962</b></td>
+<td align="right">186</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -215,14 +215,14 @@
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
 <td align="right"><b>1,763</b></td>
-<td align="right">216</td>
+<td align="right">217</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/gs00s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gs00s/awesome-vue-3"><b>gs00s/awesome-vue-3</b></a><br><sub>A curated list of awesome things related to Vue 3</sub></td>
 <td align="right"><b>1,643</b></td>
-<td align="right">200</td>
+<td align="right">199</td>
 <td>—</td>
 </tr>
 <tr>

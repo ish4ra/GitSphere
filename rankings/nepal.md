@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/anaida07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anaida07/MEVN-boilerplate"><b>anaida07/MEVN-boilerplate</b></a><br><sub>A fullstack boilerplate with Mongo, ExpressJS, VueJS and NodeJS.</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">110</td>
 <td>JavaScript</td>
 </tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 165 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 165 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

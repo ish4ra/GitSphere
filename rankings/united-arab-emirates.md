@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/maddada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maddada/Ghostex"><b>maddada/Ghostex</b></a><br><sub>The Best Native Agents Workspace. Fully Rust &amp; GPUI based. Mobile apps. 20+ agents. Coordinators &amp; Inbox.</sub></td>
-<td align="right"><b>1,975</b></td>
-<td align="right">165</td>
+<td align="right"><b>1,979</b></td>
+<td align="right">167</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/codeaprendiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeaprendiz/learn-devops"><b>codeaprendiz/learn-devops</b></a><br><sub>I am using this repository to document my devops journey. I follow the process of learning everything by tasks. Every t…</sub></td>
-<td align="right"><b>1,597</b></td>
+<td align="right"><b>1,596</b></td>
 <td align="right">257</td>
 <td>HCL</td>
 </tr>

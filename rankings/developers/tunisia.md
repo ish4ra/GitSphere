@@ -767,12 +767,12 @@
 | 133 | [Oumeima IbnElfekih](https://github.com/Oumeima-IbnElfekih) <sub>&#64;Oumeima-IbnElfekih</sub> | **110** | 50 | <sub>Tunisia</sub> |
 | 134 | [Exil](https://github.com/exil0867) <sub>&#64;exil0867</sub> | **110** | 44 | <sub>Monastir, Tunisia</sub> |
 | 135 | [Miled](https://github.com/miled) <sub>&#64;miled</sub> | **110** | 9 | <sub>Tunisia, Tunis.</sub> |
-| 136 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **109** | 42 | <sub>Tunisia</sub> |
-| 137 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **109** | 14 | <sub>Tunisia</sub> |
+| 136 | [Mohamed Reguigui](https://github.com/ReguiguiMohamed) <sub>&#64;ReguiguiMohamed</sub> | **109** | 53 | <sub>Sfax , Tunisia</sub> |
+| 137 | [Chouikhi Abdallah](https://github.com/Chouikhi-abdallah) <sub>&#64;Chouikhi-abdallah</sub> | **109** | 42 | <sub>Tunisia</sub> |
 | 138 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **108** | 25 | <sub>Tunisia</sub> |
-| 139 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
-| 140 | [Mohamed Reguigui](https://github.com/ReguiguiMohamed) <sub>&#64;ReguiguiMohamed</sub> | **107** | 53 | <sub>Sfax , Tunisia</sub> |
-| 141 | [Chedli Ben Yaghlane](https://github.com/medchedli) <sub>&#64;medchedli</sub> | **107** | 3 | <sub>Tunisia</sub> |
+| 139 | [Omar Bounawara](https://github.com/omarbounawarapy) <sub>&#64;omarbounawarapy</sub> | **108** | 14 | <sub>Tunisia</sub> |
+| 140 | [mamy](https://github.com/themamy) <sub>&#64;themamy</sub> | **108** | 8 | <sub>Tataouine</sub> |
+| 141 | [Chedli Ben Yaghlane](https://github.com/medchedli) <sub>&#64;medchedli</sub> | **108** | 3 | <sub>Tunisia</sub> |
 | 142 | [lamisChebbi](https://github.com/lamisChebbi) <sub>&#64;lamisChebbi</sub> | **106** | 11 | <sub>Tunisia</sub> |
 | 143 | [Adem Baccara](https://github.com/Adembc) <sub>&#64;Adembc</sub> | **104** | 56 | <sub>Tunisia</sub> |
 | 144 | [Eya Laouini](https://github.com/Eya-Laouini) <sub>&#64;Eya-Laouini</sub> | **104** | 19 | <sub>Tunisia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

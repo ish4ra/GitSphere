@@ -758,7 +758,7 @@
 | 124 | [John Mugabe](https://github.com/johnmugabe) <sub>&#64;johnmugabe</sub> | **31** | 17 | <sub>Zimbabwe</sub> |
 | 125 | [Tawanda Munongo](https://github.com/tmunongo) <sub>&#64;tmunongo</sub> | **31** | 16 | <sub>Harare</sub> |
 | 126 | [Barnabas Mutinhiri](https://github.com/mutinhiri) <sub>&#64;mutinhiri</sub> | **30** | 88 | <sub>Zimbabwe</sub> |
-| 127 | [Tauya Mtowodzwa](https://github.com/Tauya2003) <sub>&#64;Tauya2003</sub> | **30** | 58 | <sub>Harare, Zimbabwe</sub> |
+| 127 | [Tauya Mtowodzwa](https://github.com/Tauya2003) <sub>&#64;Tauya2003</sub> | **30** | 59 | <sub>Harare, Zimbabwe</sub> |
 | 128 | [Shelton shamuyarira](https://github.com/sheltshamu) <sub>&#64;sheltshamu</sub> | **30** | 47 | <sub>Zimbabwe</sub> |
 | 129 | [tsitsi-flora](https://github.com/tsitsiflora) <sub>&#64;tsitsiflora</sub> | **30** | 30 | <sub>Harare ,Zimbabwe</sub> |
 | 130 | [Rodney Mupanduki](https://github.com/rodney-m) <sub>&#64;rodney-m</sub> | **29** | 117 | <sub>Zimbabwe</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,035 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

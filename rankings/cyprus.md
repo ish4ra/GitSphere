@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/AdguardForAndroid"><b>AdguardTeam/AdguardForAndroid</b></a><br><sub>Open bug tracker for Android version of AdGuard.</sub></td>
-<td align="right"><b>2,002</b></td>
+<td align="right"><b>2,003</b></td>
 <td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/GreenmaskIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreenmaskIO/greenmask"><b>GreenmaskIO/greenmask</b></a><br><sub>Database anonymization and test data management</sub></td>
-<td align="right"><b>1,831</b></td>
+<td align="right"><b>1,830</b></td>
 <td align="right">92</td>
 <td>Go</td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/iamolegga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamolegga/nestjs-pino"><b>iamolegga/nestjs-pino</b></a><br><sub>Platform agnostic logger for NestJS based on Pino with REQUEST CONTEXT IN EVERY LOG</sub></td>
-<td align="right"><b>1,552</b></td>
+<td align="right"><b>1,551</b></td>
 <td align="right">110</td>
 <td>TypeScript</td>
 </tr>

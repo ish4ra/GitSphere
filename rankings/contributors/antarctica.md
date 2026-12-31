@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 535 followers</sub></td>
+<td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 536 followers</sub></td>
 <td align="right"><b>985</b></td>
 <td align="right">871</td>
 <td align="right">64</td>
@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/theA1guy123"><img src="https://avatars.githubusercontent.com/u/300692716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theA1guy123"><b>&#124;&#95;Slash72&#95;&#124;</b></a><br><sub>&#64;theA1guy123 · 6 followers</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">282</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/muhmdtamam"><img src="https://avatars.githubusercontent.com/u/174295689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhmdtamam"><b>muhmdtamam</b></a><br><sub>&#64;muhmdtamam · 16 followers</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">278</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/vysciera"><img src="https://avatars.githubusercontent.com/u/77761679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vysciera"><b>jam</b></a><br><sub>&#64;vysciera · 14 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">270</td>
@@ -448,22 +457,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69 · 260 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">256</td>
 <td align="right">4</td>
 <td align="right">6</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/theA1guy123"><img src="https://avatars.githubusercontent.com/u/300692716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theA1guy123"><b>&#124;&#95;Slash72&#95;&#124;</b></a><br><sub>&#64;theA1guy123 · 6 followers</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">271</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">50</td>

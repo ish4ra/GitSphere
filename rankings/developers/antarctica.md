@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">137</td>
 <td><sub>🇦🇶</sub></td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/ethicnology"><img src="https://avatars.githubusercontent.com/u/25751709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethicnology"><b>Azad</b></a><br><sub>&#64;ethicnology</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">108</td>
+<td align="right">109</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -682,44 +682,44 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/thongtech"><img src="https://avatars.githubusercontent.com/u/12708081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thongtech"><b>Vorapol Rinsatitnon</b></a><br><sub>&#64;thongtech</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">5</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/healingdrawing"><img src="https://avatars.githubusercontent.com/u/39751647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/healingdrawing"><b>Healing Drawing</b></a><br><sub>&#64;healingdrawing</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">47</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Allysht"><img src="https://avatars.githubusercontent.com/u/81968946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allysht"><b>Allysht</b></a><br><sub>&#64;Allysht</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">45</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/littlepriceonu"><img src="https://avatars.githubusercontent.com/u/63677850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/littlepriceonu"><b>Little</b></a><br><sub>&#64;littlepriceonu</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/mar-wir"><img src="https://avatars.githubusercontent.com/u/17495526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mar-wir"><b>Marco Wirthlin</b></a><br><sub>&#64;mar-wir</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">21</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/P-nguin"><img src="https://avatars.githubusercontent.com/u/67513371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/P-nguin"><b>Daniel Zhao</b></a><br><sub>&#64;P-nguin</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">20</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/king-siong"><img src="https://avatars.githubusercontent.com/u/102788505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/king-siong"><b>King-Siong Si</b></a><br><sub>&#64;king-siong</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">16</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 </tbody>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [King-Siong Si](https://github.com/king-siong) <sub>&#64;king-siong</sub> | **13** | 16 | <sub>Antarctica</sub> |
-| 102 | [Dooley&#95;labs](https://github.com/elderlabs) <sub>&#64;elderlabs</sub> | **13** | 13 | <sub>Antarctica</sub> |
-| 103 | [Ozan Yücel](https://github.com/ozan-yucel) <sub>&#64;ozan-yucel</sub> | **13** | 12 | <sub>Antarctica</sub> |
-| 104 | [Alex](https://github.com/Wang-sx0103) <sub>&#64;Wang-sx0103</sub> | **13** | 9 | <sub>Antarctica</sub> |
-| 105 | [gnoblin](https://github.com/El-Vim55) <sub>&#64;El-Vim55</sub> | **13** | 6 | <sub>Antarctica</sub> |
+| 101 | [Dooley&#95;labs](https://github.com/elderlabs) <sub>&#64;elderlabs</sub> | **13** | 13 | <sub>Antarctica</sub> |
+| 102 | [Ozan Yücel](https://github.com/ozan-yucel) <sub>&#64;ozan-yucel</sub> | **13** | 12 | <sub>Antarctica</sub> |
+| 103 | [Alex](https://github.com/Wang-sx0103) <sub>&#64;Wang-sx0103</sub> | **13** | 9 | <sub>Antarctica</sub> |
+| 104 | [gnoblin](https://github.com/El-Vim55) <sub>&#64;El-Vim55</sub> | **13** | 6 | <sub>Antarctica</sub> |
+| 105 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **13** | 5 | <sub>Antarctica</sub> |
 | 106 | [Xuwei Li](https://github.com/XL19860214) <sub>&#64;XL19860214</sub> | **12** | 43 | <sub>Antarctica</sub> |
 | 107 | [Penguin](https://github.com/PenguinNexus) <sub>&#64;PenguinNexus</sub> | **12** | 30 | <sub>Antarctica</sub> |
 | 108 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **12** | 26 | <sub>antarctica</sub> |

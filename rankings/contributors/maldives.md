@@ -940,7 +940,7 @@
 | 104 | [moonalisa1337](https://github.com/xXehub) <sub>&#64;xXehub</sub> | **62** | 54 | 2 | 0 | 0 |
 | 105 | [DULARI SANDEEPANI](https://github.com/hwdsJayathissa) <sub>&#64;hwdsJayathissa</sub> | **62** | 44 | 18 | 0 | 0 |
 | 106 | [Aishath Shafa Saudulla](https://github.com/AishShafa) <sub>&#64;AishShafa</sub> | **61** | 57 | 0 | 0 | 0 |
-| 107 | [SHERAN PERERA](https://github.com/sheranperera52-pixel) <sub>&#64;sheranperera52-pixel</sub> | **59** | 51 | 0 | 0 | 0 |
+| 107 | [SHERAN PERERA](https://github.com/sheranperera52-pixel) <sub>&#64;sheranperera52-pixel</sub> | **58** | 51 | 0 | 0 | 0 |
 | 108 | [Abdulla Maaniu](https://github.com/AbdullaMaaniu) <sub>&#64;AbdullaMaaniu</sub> | **57** | 39 | 17 | 0 | 0 |
 | 109 | [Midhath Ahmed](https://github.com/mdhthahmd) <sub>&#64;mdhthahmd</sub> | **56** | 43 | 11 | 0 | 0 |
 | 110 | [Adam Haneef](https://github.com/aadham5790) <sub>&#64;aadham5790</sub> | **55** | 52 | 1 | 0 | 0 |

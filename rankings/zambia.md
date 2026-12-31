@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/kampsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kampsy/ui"><b>kampsy/ui</b></a><br><sub>A Svelte 5 UI component library, inspired by Vercel&#39;s Geist, thoughtfully designed to deliver consistent and cohesive w…</sub></td>
 <td align="right"><b>292</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>Svelte</td>
 </tr>
 <tr>

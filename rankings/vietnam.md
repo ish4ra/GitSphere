@@ -299,35 +299,35 @@
 <td align="right">40</td>
 <td><img src="https://github.com/tuandm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuandm/laravue"><b>tuandm/laravue</b></a><br><sub>Admin dashboard for enterprise Laravel applications built by VueJS and Element UI https://laravue.dev</sub></td>
 <td align="right"><b>2,189</b></td>
-<td align="right">621</td>
+<td align="right">622</td>
 <td>Vue</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-ts-autotag"><b>windwp/nvim-ts-autotag</b></a><br><sub>Use treesitter to auto close and auto rename html tag</sub></td>
 <td align="right"><b>2,139</b></td>
-<td align="right">115</td>
+<td align="right">114</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/universal-installer"><b>pass-with-high-score/universal-installer</b></a><br><sub>A modern Android app for installing and managing APK packages with split APK support, silent install via Shizuku, and V…</sub></td>
-<td align="right"><b>2,104</b></td>
+<td align="right"><b>2,115</b></td>
 <td align="right">119</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/PokeAPI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PokeAPI/sprites"><b>PokeAPI/sprites</b></a><br><sub>Repository containing many Pokémon sprites</sub></td>
-<td align="right"><b>2,089</b></td>
-<td align="right">429</td>
+<td align="right"><b>2,094</b></td>
+<td align="right">433</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/loda-kun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loda-kun/spring-boot-learning"><b>loda-kun/spring-boot-learning</b></a><br><sub>🍀 Hướng dẫn tất tần tật về Spring Boot, Spring Cloud ☘️ Code mẫu tiếng việt, có bài viết hướng dẫn đi kèm hình ảnh dễ…</sub></td>
-<td align="right"><b>2,073</b></td>
-<td align="right">1,210</td>
+<td align="right"><b>2,072</b></td>
+<td align="right">1,211</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -340,28 +340,28 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/nashtech-garage.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nashtech-garage/yas"><b>nashtech-garage/yas</b></a><br><sub>YAS: Yet Another Shop, a sample microservices project in Java</sub></td>
-<td align="right"><b>1,988</b></td>
+<td align="right"><b>1,989</b></td>
 <td align="right">744</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/viettranx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viettranx/3dviz-pro-max"><b>viettranx/3dviz-pro-max</b></a><br><sub>Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Co…</sub></td>
-<td align="right"><b>1,936</b></td>
-<td align="right">221</td>
+<td align="right"><b>1,959</b></td>
+<td align="right">222</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/thanglequoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thanglequoc/vietnamese-provinces-database"><b>thanglequoc/vietnamese-provinces-database</b></a><br><sub>Comprehensive SQL and GIS datasets for Vietnamese administrative units, including provinces, districts, wards, postal c…</sub></td>
-<td align="right"><b>1,905</b></td>
+<td align="right"><b>1,908</b></td>
 <td align="right">440</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/angular-vietnam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angular-vietnam/100-days-of-angular"><b>angular-vietnam/100-days-of-angular</b></a><br><sub>Series độc quyền cung cấp bởi thành viên của Angular Vietnam về các chủ đề liên quan tới Angular trong vòng 100 ngày.</sub></td>
-<td align="right"><b>1,889</b></td>
+<td align="right"><b>1,888</b></td>
 <td align="right">772</td>
 <td>—</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/undertheseanlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/undertheseanlp/underthesea"><b>undertheseanlp/underthesea</b></a><br><sub>Underthesea - AI Assistant</sub></td>
-<td align="right"><b>1,833</b></td>
+<td align="right"><b>1,836</b></td>
 <td align="right">314</td>
 <td>Python</td>
 </tr>
@@ -404,28 +404,28 @@
 <td align="right">55</td>
 <td><img src="https://github.com/duytq94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duytq94/flutter-chat-demo"><b>duytq94/flutter-chat-demo</b></a><br><sub>The chat app made by Flutter and Firebase</sub></td>
 <td align="right"><b>1,825</b></td>
-<td align="right">678</td>
+<td align="right">677</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kirevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kirevdokimov/Unity-UI-Rounded-Corners"><b>kirevdokimov/Unity-UI-Rounded-Corners</b></a><br><sub>These components and shaders allow you to add rounded corners to UI elements!</sub></td>
-<td align="right"><b>1,763</b></td>
+<td align="right"><b>1,764</b></td>
 <td align="right">148</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/vanloctech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vanloctech/youwee"><b>vanloctech/youwee</b></a><br><sub>A beautiful, cross-platform downloader for YouTube, TikTok, Instagram, and 1800+ sites (yt-dlp GUI) with AI video summa…</sub></td>
-<td align="right"><b>1,736</b></td>
-<td align="right">237</td>
+<td align="right"><b>1,739</b></td>
+<td align="right">238</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/hugo53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hugo53/awesome-RemoteWork"><b>hugo53/awesome-RemoteWork</b></a><br><sub>Resources for remote workers: approaches, hiring page, remote life and more.</sub></td>
 <td align="right"><b>1,672</b></td>
-<td align="right">273</td>
+<td align="right">272</td>
 <td>—</td>
 </tr>
 <tr>

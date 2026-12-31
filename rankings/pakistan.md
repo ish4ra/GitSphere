@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mrsaeeddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsaeeddev/free-ai-resources"><b>mrsaeeddev/free-ai-resources</b></a><br><sub>🚀 FREE AI Resources - 🎓 Courses, 👷 Jobs, 📝 Blogs, 🔬 AI Research, and many more - for everyone!</sub></td>
-<td align="right"><b>2,051</b></td>
+<td align="right"><b>2,053</b></td>
 <td align="right">334</td>
 <td>—</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/instahack"><b>evildevill/instahack</b></a><br><sub>instahack is a bash &amp; python based script which is officially made to test password strength of Instagram account from…</sub></td>
-<td align="right"><b>1,981</b></td>
+<td align="right"><b>1,983</b></td>
 <td align="right">383</td>
 <td>Shell</td>
 </tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/shahraizali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahraizali/awesome-django"><b>shahraizali/awesome-django</b></a><br><sub>The Best Django Resource, Awesome Django for mature packages.</sub></td>
 <td align="right"><b>1,924</b></td>
-<td align="right">291</td>
+<td align="right">292</td>
 <td>—</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/RainGen-RainGenerator"><b>AhmadHassan-BTed/RainGen-RainGenerator</b></a><br><sub>This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an int…</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,634</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>

@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Whisper"><b>yuvraj108c/ComfyUI-Whisper</b></a><br><sub>Transcribe audio and add subtitles to videos using Whisper in ComfyUI</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>

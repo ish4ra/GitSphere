@@ -1030,10 +1030,10 @@
 | 194 | [Nephter W](https://github.com/wtec1) <sub>&#64;wtec1</sub> | **86** | 77 | 0 | 0 | 0 |
 | 195 | [Innocent Gomwa](https://github.com/innocentgomwa-mi) <sub>&#64;innocentgomwa-mi</sub> | **86** | 76 | 8 | 0 | 0 |
 | 196 | [Petros Kayange](https://github.com/petroskayange) <sub>&#64;petroskayange</sub> | **86** | 30 | 48 | 8 | 0 |
-| 197 | [AMOSS ROBERT](https://github.com/AmossRobert) <sub>&#64;AmossRobert</sub> | **84** | 81 | 0 | 0 | 0 |
-| 198 | [Tuntufye Mwanyongo](https://github.com/Tuntufye4) <sub>&#64;Tuntufye4</sub> | **84** | 80 | 0 | 0 | 1 |
-| 199 | [Me](https://github.com/Tech-guy-1) <sub>&#64;Tech-guy-1</sub> | **84** | 79 | 0 | 0 | 0 |
-| 200 | [Gomezgani Mlowoka](https://github.com/gomezganimlowoka) <sub>&#64;gomezganimlowoka</sub> | **84** | 77 | 1 | 0 | 0 |
+| 197 | [Gomezgani Mlowoka](https://github.com/gomezganimlowoka) <sub>&#64;gomezganimlowoka</sub> | **85** | 78 | 1 | 0 | 0 |
+| 198 | [AMOSS ROBERT](https://github.com/AmossRobert) <sub>&#64;AmossRobert</sub> | **84** | 81 | 0 | 0 | 0 |
+| 199 | [Tuntufye Mwanyongo](https://github.com/Tuntufye4) <sub>&#64;Tuntufye4</sub> | **84** | 80 | 0 | 0 | 1 |
+| 200 | [Me](https://github.com/Tech-guy-1) <sub>&#64;Tech-guy-1</sub> | **84** | 79 | 0 | 0 | 0 |
 | 201 | [Mcloud Phimba](https://github.com/CactusHoodie24) <sub>&#64;CactusHoodie24</sub> | **84** | 76 | 0 | 0 | 0 |
 | 202 | [Redson Ngwira](https://github.com/RedsonNgwira) <sub>&#64;RedsonNgwira</sub> | **84** | 74 | 0 | 0 | 1 |
 | 203 | [Blessings Chaleka](https://github.com/blessings32) <sub>&#64;blessings32</sub> | **83** | 77 | 4 | 0 | 0 |

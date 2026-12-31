@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/rebing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebing/graphql-laravel"><b>rebing/graphql-laravel</b></a><br><sub>Laravel wrapper for Facebook&#39;s GraphQL</sub></td>
 <td align="right"><b>2,223</b></td>
-<td align="right">270</td>
+<td align="right">269</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/LumePart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LumePart/Explo"><b>LumePart/Explo</b></a><br><sub>Spotify&#39;s &quot;Discover Weekly&quot; for self-hosted music systems</sub></td>
-<td align="right"><b>2,143</b></td>
+<td align="right"><b>2,144</b></td>
 <td align="right">62</td>
 <td>Go</td>
 </tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/mailparser"><b>nodemailer/mailparser</b></a><br><sub>Decode mime formatted e-mails</sub></td>
 <td align="right"><b>1,678</b></td>
-<td align="right">288</td>
+<td align="right">289</td>
 <td>TypeScript</td>
 </tr>
 <tr>

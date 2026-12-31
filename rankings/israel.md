@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/MordechaiHadad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MordechaiHadad/bob"><b>MordechaiHadad/bob</b></a><br><sub>A version manager for neovim</sub></td>
-<td align="right"><b>2,160</b></td>
+<td align="right"><b>2,159</b></td>
 <td align="right">66</td>
 <td>Rust</td>
 </tr>
@@ -551,13 +551,13 @@
 <td align="right">76</td>
 <td><img src="https://github.com/groundcover-com.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/groundcover-com/caretta"><b>groundcover-com/caretta</b></a><br><sub>Instant K8s service dependency map, right to your Grafana.</sub></td>
 <td align="right"><b>2,083</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/szabgab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabgab/awesome-for-non-programmers"><b>szabgab/awesome-for-non-programmers</b></a></td>
-<td align="right"><b>2,069</b></td>
+<td align="right"><b>2,071</b></td>
 <td align="right">196</td>
 <td>—</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/amantinband.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amantinband/clean-architecture"><b>amantinband/clean-architecture</b></a><br><sub>The ultimate clean architecture template for .NET applications 💪</sub></td>
-<td align="right"><b>1,931</b></td>
+<td align="right"><b>1,932</b></td>
 <td align="right">328</td>
 <td>C#</td>
 </tr>
@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,712</b></td>
-<td align="right">278</td>
+<td align="right"><b>1,716</b></td>
+<td align="right">277</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/kourgeorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kourgeorge/arxiv-style"><b>kourgeorge/arxiv-style</b></a><br><sub>A Latex style and template for paper preprints (based on NIPS style)</sub></td>
-<td align="right"><b>1,644</b></td>
+<td align="right"><b>1,645</b></td>
 <td align="right">381</td>
 <td>TeX</td>
 </tr>

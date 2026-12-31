@@ -834,17 +834,17 @@
 | 200 | [Alexander Oloo](https://github.com/alekcz) <sub>&#64;alekcz</sub> | **111** | 81 | <sub>Pretoria, Gauteng, South Africa</sub> |
 | 201 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **111** | 7 | <sub>South Africa</sub> |
 | 202 | [Rashaad Essop](https://github.com/skopp) <sub>&#64;skopp</sub> | **110** | 839 | <sub>Johannesburg, South Africa</sub> |
-| 203 | [Reabetswe Matake](https://github.com/Rea2003) <sub>&#64;Rea2003</sub> | **110** | 11 | <sub>Germiston</sub> |
-| 204 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **109** | 225 | <sub>South Africa</sub> |
-| 205 | [Solomzi Jikani](https://github.com/wiredmartian) <sub>&#64;wiredmartian</sub> | **109** | 66 | <sub>South Africa</sub> |
-| 206 | [Ralf Kistner](https://github.com/rkistner) <sub>&#64;rkistner</sub> | **109** | 22 | <sub>Stellenbosch, South Africa</sub> |
-| 207 | [Barry Buck](https://github.com/Nubuck) <sub>&#64;Nubuck</sub> | **109** | 20 | <sub>Johannesburg, South Africa</sub> |
+| 203 | [Barry Buck](https://github.com/Nubuck) <sub>&#64;Nubuck</sub> | **110** | 20 | <sub>Johannesburg, South Africa</sub> |
+| 204 | [Reabetswe Matake](https://github.com/Rea2003) <sub>&#64;Rea2003</sub> | **110** | 11 | <sub>Germiston</sub> |
+| 205 | [Pierre du Plessis](https://github.com/pierredup) <sub>&#64;pierredup</sub> | **109** | 225 | <sub>South Africa</sub> |
+| 206 | [Solomzi Jikani](https://github.com/wiredmartian) <sub>&#64;wiredmartian</sub> | **109** | 66 | <sub>South Africa</sub> |
+| 207 | [Ralf Kistner](https://github.com/rkistner) <sub>&#64;rkistner</sub> | **109** | 22 | <sub>Stellenbosch, South Africa</sub> |
 | 208 | [Leo Gopal](https://github.com/leogopal) <sub>&#64;leogopal</sub> | **108** | 207 | <sub>Remote from South African (CPT/…</sub> |
 | 209 | [Sibongiseni](https://github.com/mindsgn) <sub>&#64;mindsgn</sub> | **107** | 121 | <sub>South Africa</sub> |
-| 210 | [Llewellyn Pritchard](https://github.com/leppie) <sub>&#64;leppie</sub> | **107** | 52 | <sub>Cape Town, South Africa</sub> |
-| 211 | [Schalk Burger](https://github.com/schalkburger) <sub>&#64;schalkburger</sub> | **107** | 45 | <sub>Cape Town, South Africa</sub> |
-| 212 | [Zanny Athalia](https://github.com/ZannyM) <sub>&#64;ZannyM</sub> | **107** | 12 | <sub>Johannesburg</sub> |
-| 213 | [Nick Lombard](https://github.com/nickl-) <sub>&#64;nickl-</sub> | **106** | 185 | <sub>Pretoria, South Africa</sub> |
+| 210 | [Schalk Burger](https://github.com/schalkburger) <sub>&#64;schalkburger</sub> | **107** | 45 | <sub>Cape Town, South Africa</sub> |
+| 211 | [Zanny Athalia](https://github.com/ZannyM) <sub>&#64;ZannyM</sub> | **107** | 12 | <sub>Johannesburg</sub> |
+| 212 | [Nick Lombard](https://github.com/nickl-) <sub>&#64;nickl-</sub> | **106** | 185 | <sub>Pretoria, South Africa</sub> |
+| 213 | [Llewellyn Pritchard](https://github.com/leppie) <sub>&#64;leppie</sub> | **106** | 52 | <sub>Cape Town, South Africa</sub> |
 | 214 | [Ridhwana](https://github.com/Ridhwana) <sub>&#64;Ridhwana</sub> | **106** | 40 | <sub>South Africa</sub> |
 | 215 | [trentpark8800](https://github.com/trentpark8800) <sub>&#64;trentpark8800</sub> | **106** | 29 | <sub>Johannesburg, South Africa</sub> |
 | 216 | [Alexander Chemeris](https://github.com/chemeris) <sub>&#64;chemeris</sub> | **106** | 24 | <sub>Cape Town, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

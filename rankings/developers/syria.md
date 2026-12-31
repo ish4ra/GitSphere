@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><a href="https://github.com/Zaid-Al-Habbal"><img src="https://avatars.githubusercontent.com/u/123406071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zaid-Al-Habbal"><b>Zaid Al Habbal</b></a><br><sub>&#64;Zaid-Al-Habbal</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Damascus, Syria</sub></td>
 </tr>
 <tr>

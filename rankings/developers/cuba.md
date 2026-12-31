@@ -101,22 +101,22 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/Innavoj"><img src="https://avatars.githubusercontent.com/u/145022054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innavoj"><b>Innavoj</b></a><br><sub>&#64;Innavoj</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">12</td>
+<td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/vircoding"><img src="https://avatars.githubusercontent.com/u/105513077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vircoding"><b>Luis Miguel Navarro</b></a><br><sub>&#64;vircoding</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">36</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Innavoj"><img src="https://avatars.githubusercontent.com/u/145022054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Innavoj"><b>Innavoj</b></a><br><sub>&#64;Innavoj</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">12</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
 <td align="right">14</td>
 <td><a href="https://github.com/sdleffler"><img src="https://avatars.githubusercontent.com/u/5241142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdleffler"><b>Shea Leffler</b></a><br><sub>&#64;sdleffler</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">101</td>
 <td><sub>Briones, California</sub></td>
 </tr>

@@ -66,7 +66,7 @@
   {"rank":57,"id":"U_kgDOBzLDKg","login":"AhndreWalters","name":"Ahndre Walters","url":"https://github.com/AhndreWalters","avatarUrl":"https://avatars.githubusercontent.com/u/120767274?s=80&v=4","followers":29,"publicRepos":41,"location":"Grenada, W. I.","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":58,"id":"MDQ6VXNlcjUzMTMxMjg=","login":"guyikcgg","name":"Cristian G Guerrero","url":"https://github.com/guyikcgg","avatarUrl":"https://avatars.githubusercontent.com/u/5313128?s=80&v=4","followers":29,"publicRepos":41,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
   {"rank":59,"id":"MDQ6VXNlcjgzNDQ2Mw==","login":"untalfranfernandez","name":"Fran Fernández","url":"https://github.com/untalfranfernandez","avatarUrl":"https://avatars.githubusercontent.com/u/834463?s=80&v=4","followers":29,"publicRepos":18,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
-  {"rank":60,"id":"MDQ6VXNlcjkzMDM5Nw==","login":"aluque","name":"aluque","url":"https://github.com/aluque","avatarUrl":"https://avatars.githubusercontent.com/u/930397?s=80&v=4","followers":28,"publicRepos":32,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
+  {"rank":60,"id":"MDQ6VXNlcjkzMDM5Nw==","login":"aluque","name":"aluque","url":"https://github.com/aluque","avatarUrl":"https://avatars.githubusercontent.com/u/930397?s=80&v=4","followers":28,"publicRepos":32,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":61,"id":"MDQ6VXNlcjI0NzUyNzY1","login":"albertoduran0","name":"Alberto Durán López","url":"https://github.com/albertoduran0","avatarUrl":"https://avatars.githubusercontent.com/u/24752765?s=80&v=4","followers":28,"publicRepos":31,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"},
   {"rank":62,"id":"MDQ6VXNlcjM2ODU3MzU3","login":"JAntonioVR","name":"Juan Antonio","url":"https://github.com/JAntonioVR","avatarUrl":"https://avatars.githubusercontent.com/u/36857357?s=80&v=4","followers":28,"publicRepos":26,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"},
   {"rank":63,"id":"MDQ6VXNlcjExMzE4MjY4","login":"cristinazuhe","name":null,"url":"https://github.com/cristinazuhe","avatarUrl":"https://avatars.githubusercontent.com/u/11318268?s=80&v=4","followers":28,"publicRepos":12,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-26"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODLVYBA","login":"HuanHeH","name":"jjnavmun","url":"https://github.com/HuanHeH","avatarUrl":"https://avatars.githubusercontent.com/u/213211140?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"},
   {"rank":1000,"id":"U_kgDOCJbdyA","login":"jfernandezs-hiberuscom","name":"jfernandezs-hiberuscom","url":"https://github.com/jfernandezs-hiberuscom","avatarUrl":"https://avatars.githubusercontent.com/u/144104904?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "4f0762542d0f4497",
-"updatedAt": "2026-12-31T03:19:59.666Z",
+"contentHash": "5bf0b559c978db4d",
+"updatedAt": "2026-12-31T04:02:41.838Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T03:19:59.666Z"
+"generatedAt": "2026-12-31T04:02:41.838Z"
 }

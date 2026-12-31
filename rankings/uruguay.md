@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/itaybre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itaybre/CameraController"><b>itaybre/CameraController</b></a><br><sub>📷 Control USB Cameras from an app</sub></td>
-<td align="right"><b>1,777</b></td>
-<td align="right">107</td>
+<td align="right"><b>1,778</b></td>
+<td align="right">108</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yossdotpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yossdotpro/removerized"><b>yossdotpro/removerized</b></a><br><sub>AI Image Toolkit that runs fully in your browser — free, private, and offline-first.</sub></td>
-<td align="right"><b>1,637</b></td>
+<td align="right"><b>1,638</b></td>
 <td align="right">164</td>
 <td>TypeScript</td>
 </tr>

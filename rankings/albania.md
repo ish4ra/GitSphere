@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/4lbH4cker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/4lbH4cker/ALHacking"><b>4lbH4cker/ALHacking</b></a><br><sub>Albanian Hacking Tool!! Tools to help you with ethical hacking, Social media hack, phone info, Gmail attack, phone numb…</sub></td>
-<td align="right"><b>1,736</b></td>
+<td align="right"><b>1,738</b></td>
 <td align="right">376</td>
 <td>Shell</td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/Django-Twitter-Clone"><b>redianmarku/Django-Twitter-Clone</b></a><br><sub>A fully functional Twitter Clone built with Django.</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">132</td>
 <td>Python</td>
 </tr>

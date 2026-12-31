@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/nury-codes"><img src="https://avatars.githubusercontent.com/u/109500392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nury-codes"><b>Nury</b></a><br><sub>&#64;nury-codes · 2 followers</sub></td>
-<td align="right"><b>1,662</b></td>
-<td align="right">1,654</td>
+<td align="right"><b>1,651</b></td>
+<td align="right">1,643</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

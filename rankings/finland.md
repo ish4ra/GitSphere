@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/CoderGamester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderGamester/mcp-unity"><b>CoderGamester/mcp-unity</b></a><br><sub>Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf an…</sub></td>
 <td align="right"><b>2,026</b></td>
-<td align="right">251</td>
+<td align="right">252</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/vhakulinen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vhakulinen/gnvim"><b>vhakulinen/gnvim</b></a><br><sub>GUI for neovim, without any web bloat</sub></td>
-<td align="right"><b>1,964</b></td>
+<td align="right"><b>1,965</b></td>
 <td align="right">73</td>
 <td>Rust</td>
 </tr>
@@ -662,29 +662,29 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
-<td align="right"><b>1,852</b></td>
+<td align="right"><b>1,853</b></td>
 <td align="right">72</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/vergoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vergoh/vnstat"><b>vergoh/vnstat</b></a><br><sub>vnStat - a network traffic monitor for Linux and BSD</sub></td>
-<td align="right"><b>1,833</b></td>
-<td align="right">146</td>
+<td align="right"><b>1,831</b></td>
+<td align="right">147</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Asabeneh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Asabeneh/10-days-of-git-and-github"><b>Asabeneh/10-days-of-git-and-github</b></a><br><sub>Some video lessons on YouTube: This videos may help too: https://www.youtube.com/watch?v=9cCApTLb&#95;Io&amp;t=3s&amp;ab&#95;channel=Wa…</sub></td>
-<td align="right"><b>1,809</b></td>
-<td align="right">418</td>
+<td align="right"><b>1,807</b></td>
+<td align="right">417</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/typeguard"><b>agronholm/typeguard</b></a><br><sub>Run-time type checker for Python</sub></td>
 <td align="right"><b>1,801</b></td>
-<td align="right">178</td>
+<td align="right">179</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-Florence2"><b>kijai/ComfyUI-Florence2</b></a><br><sub>Inference Microsoft Florence2 VLM</sub></td>
+<td align="right"><b>1,775</b></td>
+<td align="right">138</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/jquerytools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jquerytools/jquerytools"><b>jquerytools/jquerytools</b></a><br><sub>The missing UI library for the Web</sub></td>
 <td align="right"><b>1,774</b></td>
 <td align="right">510</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-Florence2"><b>kijai/ComfyUI-Florence2</b></a><br><sub>Inference Microsoft Florence2 VLM</sub></td>
-<td align="right"><b>1,774</b></td>
-<td align="right">138</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>

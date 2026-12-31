@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ButTaiwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ButTaiwan/iansui"><b>ButTaiwan/iansui</b></a><br><sub>芫荽，基於 Klee One 改造的學習用台灣繁體字型</sub></td>
-<td align="right"><b>2,201</b></td>
+<td align="right"><b>2,204</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
@@ -550,21 +550,21 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/AWeirdDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AWeirdDev/flights"><b>AWeirdDev/flights</b></a><br><sub>Fast, robust Google Flights scraper (API) for Python. (Probably)</sub></td>
-<td align="right"><b>2,155</b></td>
+<td align="right"><b>2,156</b></td>
 <td align="right">265</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/cjo4m06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cjo4m06/mcp-shrimp-task-manager"><b>cjo4m06/mcp-shrimp-task-manager</b></a><br><sub>Shrimp Task Manager is a task tool built for AI Agents, emphasizing chain-of-thought, reflection, and style consistency…</sub></td>
-<td align="right"><b>2,154</b></td>
+<td align="right"><b>2,153</b></td>
 <td align="right">258</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/libsu"><b>topjohnwu/libsu</b></a><br><sub>A complete solution for apps using root permissions</sub></td>
-<td align="right"><b>2,141</b></td>
+<td align="right"><b>2,142</b></td>
 <td align="right">418</td>
 <td>Java</td>
 </tr>
@@ -578,14 +578,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/edenfunf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenfunf/reelmimic"><b>edenfunf/reelmimic</b></a><br><sub>Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex ag…</sub></td>
-<td align="right"><b>2,125</b></td>
+<td align="right"><b>2,130</b></td>
 <td align="right">154</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/plateaukao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plateaukao/einkbro"><b>plateaukao/einkbro</b></a><br><sub>A small, fast web browser based on Android WebView. It&#39;s tailored for E-Ink devices but also works great on normal andr…</sub></td>
-<td align="right"><b>2,118</b></td>
+<td align="right"><b>2,120</b></td>
 <td align="right">140</td>
 <td>Kotlin</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/ranile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranile/gloo"><b>ranile/gloo</b></a><br><sub>A modular toolkit for building fast, reliable Web applications and libraries with Rust and WASM</sub></td>
 <td align="right"><b>2,008</b></td>
-<td align="right">169</td>
+<td align="right">168</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/master-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/master-co/css"><b>master-co/css</b></a><br><sub>A markup-driven CSS orchestration language for developers and AI agents.</sub></td>
-<td align="right"><b>1,962</b></td>
+<td align="right"><b>1,964</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -669,21 +669,21 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Yvictor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yvictor/TradingGym"><b>Yvictor/TradingGym</b></a><br><sub>Trading and Backtesting environment for training reinforcement learning agent or simple rule base algo.</sub></td>
-<td align="right"><b>1,938</b></td>
+<td align="right"><b>1,939</b></td>
 <td align="right">370</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR.Pro"><b>miaomiaosoft/PandaOCR.Pro</b></a><br><sub>多功能多引擎OCR文字识别、翻译、朗读、语音合成、日漫游戏机翻汉化、验证码识别、图床上传、以图搜图、扫码工具</sub></td>
-<td align="right"><b>1,937</b></td>
+<td align="right"><b>1,936</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/twtrubiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twtrubiks/docker-tutorial"><b>twtrubiks/docker-tutorial</b></a><br><sub>Docker 基本教學 - 從無到有 Docker-Beginners-Guide 教你用 Docker 建立 Django + PostgreSQL 📝</sub></td>
-<td align="right"><b>1,894</b></td>
+<td align="right"><b>1,895</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -696,23 +696,23 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/awdr74100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awdr74100/figwright"><b>awdr74100/figwright</b></a><br><sub>Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Cl…</sub></td>
+<td align="right"><b>1,868</b></td>
+<td align="right">116</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/maple3142.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maple3142/GDIndex"><b>maple3142/GDIndex</b></a><br><sub>A Google Drive Index built with Vue Running on CloudFlare Workers</sub></td>
 <td align="right"><b>1,867</b></td>
 <td align="right">1,067</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/awdr74100.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awdr74100/figwright"><b>awdr74100/figwright</b></a><br><sub>Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Cl…</sub></td>
-<td align="right"><b>1,859</b></td>
-<td align="right">116</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">99</td>
 <td><img src="https://github.com/realdennis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realdennis/md2pdf"><b>realdennis/md2pdf</b></a><br><sub>Privacy-first, offline Markdown to PDF converter running entirely in the browser.</sub></td>
-<td align="right"><b>1,855</b></td>
-<td align="right">198</td>
+<td align="right"><b>1,856</b></td>
+<td align="right">197</td>
 <td>JavaScript</td>
 </tr>
 <tr>

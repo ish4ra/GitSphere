@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/abdallasaidbigpartner-web"><img src="https://avatars.githubusercontent.com/u/258640985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallasaidbigpartner-web"><b>Abdalla Said Ahmed</b></a><br><sub>&#64;abdallasaidbigpartner-web</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">15</td>
+<td><sub>Mogadishu</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/Manka-Mohamet"><img src="https://avatars.githubusercontent.com/u/112868742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manka-Mohamet"><b>عبد الرحمان محمد</b></a><br><sub>&#64;Manka-Mohamet</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">7</td>
 <td><sub>Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/abdallasaidbigpartner-web"><img src="https://avatars.githubusercontent.com/u/258640985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallasaidbigpartner-web"><b>Abdalla Said Ahmed</b></a><br><sub>&#64;abdallasaidbigpartner-web</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">15</td>
-<td><sub>Mogadishu</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,534 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,533 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

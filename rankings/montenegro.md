@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/captcha"><b>dchest/captcha</b></a><br><sub>Go package captcha implements generation and verification of image and audio CAPTCHAs.</sub></td>
-<td align="right"><b>2,066</b></td>
+<td align="right"><b>2,065</b></td>
 <td align="right">306</td>
 <td>Go</td>
 </tr>

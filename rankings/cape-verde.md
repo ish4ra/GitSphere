@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/tinabyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinabyte/birthday-cake-from-crush"><b>tinabyte/birthday-cake-from-crush</b></a></td>
-<td align="right"><b>276</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">121</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 22 | ████████ | 1.9k | #4 <a href="https://github.com/amazingandyyy/mern">amazingandyyy/mern</a> |
 | Python | 15 | █████▌ | 2.7k | #1 <a href="https://github.com/blockcypher/explorer">blockcypher/explorer</a> |
-| TypeScript | 14 | █████▏ | 546 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
+| TypeScript | 14 | █████▏ | 548 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
 | No language detected | 8 | ██▉ | 98 | #38 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▏ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
 | Rust | 5 | █▉ | 293 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |

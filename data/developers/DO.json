@@ -5,7 +5,7 @@
 "country": {"code":"DO","name":"Dominican Republic","slug":"dominican-republic"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":7,"candidates":2010,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":7,"candidates":2008,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":134,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjUyMjM0NA==","login":"alanhamlett","name":"Alan Hamlett","url":"https://github.com/alanhamlett","avatarUrl":"https://avatars.githubusercontent.com/u/522344?s=80&v=4","followers":5138,"publicRepos":123,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDQ6VXNlcjI1MTY0MDc=","login":"gavilanch","name":"Felipe Gavilán","url":"https://github.com/gavilanch","avatarUrl":"https://avatars.githubusercontent.com/u/2516407?s=80&v=4","followers":1276,"publicRepos":173,"location":"República Dominicana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -36,9 +36,9 @@
   {"rank":27,"id":"MDQ6VXNlcjQ5MTE2OTA=","login":"RaymondCoplin","name":"Raymond Coplin","url":"https://github.com/RaymondCoplin","avatarUrl":"https://avatars.githubusercontent.com/u/4911690?s=80&v=4","followers":118,"publicRepos":44,"location":"Dominican Republic, Santo Domingo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":28,"id":"MDQ6VXNlcjE1ODc2NjQy","login":"adonismendozaperez","name":"Adonis Mendoza","url":"https://github.com/adonismendozaperez","avatarUrl":"https://avatars.githubusercontent.com/u/15876642?s=80&v=4","followers":117,"publicRepos":10,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":29,"id":"MDQ6VXNlcjQ5ODcwNA==","login":"xenomuta","name":"Rilke Petrosky Ulloa","url":"https://github.com/xenomuta","avatarUrl":"https://avatars.githubusercontent.com/u/498704?s=80&v=4","followers":115,"publicRepos":52,"location":"Santo Domingo, Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":30,"id":"MDQ6VXNlcjI3ODkxMzA=","login":"ecabrerar","name":"Eudris Cabrera Rodriguez","url":"https://github.com/ecabrerar","avatarUrl":"https://avatars.githubusercontent.com/u/2789130?s=80&v=4","followers":109,"publicRepos":76,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":31,"id":"MDQ6VXNlcjM3ODkwMDI2","login":"ming-tsai","name":"Ming Tsai","url":"https://github.com/ming-tsai","avatarUrl":"https://avatars.githubusercontent.com/u/37890026?s=80&v=4","followers":107,"publicRepos":34,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":32,"id":"U_kgDOBlVwyg","login":"Hengers3012","name":"Hengers Rosario","url":"https://github.com/Hengers3012","avatarUrl":"https://avatars.githubusercontent.com/u/106262730?s=80&v=4","followers":107,"publicRepos":19,"location":"República Dominicana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":30,"id":"MDQ6VXNlcjI3ODkxMzA=","login":"ecabrerar","name":"Eudris Cabrera Rodriguez","url":"https://github.com/ecabrerar","avatarUrl":"https://avatars.githubusercontent.com/u/2789130?s=80&v=4","followers":109,"publicRepos":76,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":31,"id":"MDQ6VXNlcjM3ODkwMDI2","login":"ming-tsai","name":"Ming Tsai","url":"https://github.com/ming-tsai","avatarUrl":"https://avatars.githubusercontent.com/u/37890026?s=80&v=4","followers":107,"publicRepos":34,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":32,"id":"U_kgDOBlVwyg","login":"Hengers3012","name":"Hengers Rosario","url":"https://github.com/Hengers3012","avatarUrl":"https://avatars.githubusercontent.com/u/106262730?s=80&v=4","followers":107,"publicRepos":19,"location":"República Dominicana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":33,"id":"MDQ6VXNlcjMwMzAwMzMz","login":"eduardotejeda","name":"Eduardo Tejeda","url":"https://github.com/eduardotejeda","avatarUrl":"https://avatars.githubusercontent.com/u/30300333?s=80&v=4","followers":102,"publicRepos":42,"location":"República Dominicana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":34,"id":"MDQ6VXNlcjQyNTIwODAw","login":"xeno097","name":"xeno097","url":"https://github.com/xeno097","avatarUrl":"https://avatars.githubusercontent.com/u/42520800?s=80&v=4","followers":102,"publicRepos":34,"location":"Santo Domingo, Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":35,"id":"MDQ6VXNlcjQ3NjY1NzA=","login":"javisperez","name":"Javis V. Pérez","url":"https://github.com/javisperez","avatarUrl":"https://avatars.githubusercontent.com/u/4766570?s=80&v=4","followers":99,"publicRepos":58,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU1MTczNjkw","login":"eemenalop","name":"Edgar Mena","url":"https://github.com/eemenalop","avatarUrl":"https://avatars.githubusercontent.com/u/55173690?s=80&v=4","followers":7,"publicRepos":24,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjU4Mzc3NTMy","login":"ernest03011","name":"Manuel De Jesus","url":"https://github.com/ernest03011","avatarUrl":"https://avatars.githubusercontent.com/u/58377532?s=80&v=4","followers":7,"publicRepos":24,"location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "702d190d4f7f804d",
-"updatedAt": "2026-12-31T03:19:59.666Z",
+"contentHash": "e41e739658b8c41d",
+"updatedAt": "2026-12-31T04:02:41.838Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T03:19:59.666Z"
+"generatedAt": "2026-12-31T04:02:41.838Z"
 }

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Gezine"><img src="https://avatars.githubusercontent.com/u/30000519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gezine"><b>Gezine</b></a><br><sub>&#64;Gezine</sub></td>
-<td align="right"><b>4,618</b></td>
+<td align="right"><b>4,621</b></td>
 <td align="right">6</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -1153,14 +1153,14 @@
 | 503 | [전해성](https://github.com/junhaesung) <sub>&#64;junhaesung</sub> | **224** | 101 | <sub>Seoul, Republic of Korea</sub> |
 | 504 | [Jongseo Lee](https://github.com/leejseo) <sub>&#64;leejseo</sub> | **224** | 46 | <sub>Seoul, South Korea</sub> |
 | 505 | [1arged](https://github.com/1argeD) <sub>&#64;1argeD</sub> | **224** | 45 | <sub>Seoul</sub> |
-| 506 | [Yeojun Yoon](https://github.com/yjyoon-dev) <sub>&#64;yjyoon-dev</sub> | **224** | 38 | <sub>South Korea</sub> |
-| 507 | [Jihye Back](https://github.com/happy-jihye) <sub>&#64;happy-jihye</sub> | **224** | 13 | <sub>Seoul National University, Korea</sub> |
-| 508 | [Lee JaeHyun](https://github.com/IndieGameMaker) <sub>&#64;IndieGameMaker</sub> | **223** | 290 | <sub>Korea</sub> |
-| 509 | [KwangSeob Jeong](https://github.com/lesstif) <sub>&#64;lesstif</sub> | **223** | 174 | <sub>South Korea</sub> |
-| 510 | [Sungjun Lee](https://github.com/occidere) <sub>&#64;occidere</sub> | **223** | 82 | <sub>Seoul, Republic of Korea</sub> |
-| 511 | [Jihoon Oh](https://github.com/Ohzzi) <sub>&#64;Ohzzi</sub> | **223** | 50 | <sub>Uijeongbu, Korea</sub> |
-| 512 | [Jonghyouk Yun](https://github.com/ageldama) <sub>&#64;ageldama</sub> | **223** | 43 | <sub>Seoul, Republic of Korea</sub> |
-| 513 | [Yun](https://github.com/HaD0Yun) <sub>&#64;HaD0Yun</sub> | **223** | 38 | <sub>Seoul, South Korea</sub> |
+| 506 | [Yun](https://github.com/HaD0Yun) <sub>&#64;HaD0Yun</sub> | **224** | 38 | <sub>Seoul, South Korea</sub> |
+| 507 | [Yeojun Yoon](https://github.com/yjyoon-dev) <sub>&#64;yjyoon-dev</sub> | **224** | 38 | <sub>South Korea</sub> |
+| 508 | [Jihye Back](https://github.com/happy-jihye) <sub>&#64;happy-jihye</sub> | **224** | 13 | <sub>Seoul National University, Korea</sub> |
+| 509 | [Lee JaeHyun](https://github.com/IndieGameMaker) <sub>&#64;IndieGameMaker</sub> | **223** | 290 | <sub>Korea</sub> |
+| 510 | [KwangSeob Jeong](https://github.com/lesstif) <sub>&#64;lesstif</sub> | **223** | 174 | <sub>South Korea</sub> |
+| 511 | [Sungjun Lee](https://github.com/occidere) <sub>&#64;occidere</sub> | **223** | 82 | <sub>Seoul, Republic of Korea</sub> |
+| 512 | [Jihoon Oh](https://github.com/Ohzzi) <sub>&#64;Ohzzi</sub> | **223** | 50 | <sub>Uijeongbu, Korea</sub> |
+| 513 | [Jonghyouk Yun](https://github.com/ageldama) <sub>&#64;ageldama</sub> | **223** | 43 | <sub>Seoul, Republic of Korea</sub> |
 | 514 | [textcube](https://github.com/textcube) <sub>&#64;textcube</sub> | **223** | 22 | <sub>Seoul, Korea</sub> |
 | 515 | [Huiwon.](https://github.com/hu1won) <sub>&#64;hu1won</sub> | **222** | 18 | <sub>Seoul, Republic of Korea</sub> |
 | 516 | [Kil Hyung-jin](https://github.com/orioncactus) <sub>&#64;orioncactus</sub> | **222** | 3 | <sub>Seoul, Korea</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

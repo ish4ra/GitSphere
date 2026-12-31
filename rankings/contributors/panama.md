@@ -1018,8 +1018,8 @@
 | 182 | [Abelardo Carcamo](https://github.com/AbelardoCarcamo) <sub>&#64;AbelardoCarcamo</sub> | **101** | 90 | 0 | 0 | 0 |
 | 183 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **101** | 55 | 30 | 0 | 0 |
 | 184 | [Cristhian A Luna](https://github.com/devCluna) <sub>&#64;devCluna</sub> | **100** | 59 | 38 | 0 | 1 |
-| 185 | [Josian Ascanio](https://github.com/JosianCDS) <sub>&#64;JosianCDS</sub> | **98** | 84 | 12 | 0 | 0 |
-| 186 | [ProtoXit](https://github.com/PROTOXIT) <sub>&#64;PROTOXIT</sub> | **98** | 83 | 0 | 0 | 0 |
+| 185 | [ProtoXit](https://github.com/PROTOXIT) <sub>&#64;PROTOXIT</sub> | **98** | 83 | 0 | 0 | 0 |
+| 186 | [Josian Ascanio](https://github.com/JosianCDS) <sub>&#64;JosianCDS</sub> | **98** | 82 | 14 | 0 | 0 |
 | 187 | [Angelo Navarro](https://github.com/angelonavarrogit) <sub>&#64;angelonavarrogit</sub> | **97** | 90 | 1 | 0 | 0 |
 | 188 | [KARCOR](https://github.com/KARCOR) <sub>&#64;KARCOR</sub> | **97** | 88 | 0 | 0 | 0 |
 | 189 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **97** | 87 | 2 | 0 | 0 |

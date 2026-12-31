@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/halfwhey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halfwhey/claudraband"><b>halfwhey/claudraband</b></a> <sub>archived</sub><br><sub>Claude Code for the Power User</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>286</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>

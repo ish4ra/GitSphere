@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/makwanbarzan"><img src="https://avatars.githubusercontent.com/u/42608332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makwanbarzan"><b>Makwan Barzan</b></a><br><sub>&#64;makwanbarzan</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">59</td>
+<td><sub>Iraq</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/en-taha-saad"><img src="https://avatars.githubusercontent.com/u/59686887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-taha-saad"><b>Taha Saad</b></a><br><sub>&#64;en-taha-saad</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">90</td>
 <td><sub>Iraq, Baghdad</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/makwanbarzan"><img src="https://avatars.githubusercontent.com/u/42608332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makwanbarzan"><b>Makwan Barzan</b></a><br><sub>&#64;makwanbarzan</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">59</td>
-<td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

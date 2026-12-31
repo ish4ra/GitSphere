@@ -40,20 +40,20 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/xlsx2csv"><b>dilshod/xlsx2csv</b></a><br><sub>Convert xslx to csv, it is fast, and works for huge xlsx files</sub></td>
 <td align="right"><b>1,782</b></td>
-<td align="right">335</td>
+<td align="right">339</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/abdiraimov-otabek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill"><b>abdiraimov-otabek/dashboard-design-skill</b></a><br><sub>A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and…</sub></td>
-<td align="right"><b>1,738</b></td>
+<td align="right"><b>1,749</b></td>
 <td align="right">142</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/arsLan4k1390.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arsLan4k1390/Cherrygram"><b>arsLan4k1390/Cherrygram</b></a></td>
-<td align="right"><b>1,557</b></td>
+<td align="right"><b>1,559</b></td>
 <td align="right">124</td>
 <td>Java</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/nixos-config-reborn"><b>Andrey0189/nixos-config-reborn</b></a><br><sub>❄️ Ampersand&#39;s redesigned NixOS Config</sub></td>
-<td align="right"><b>288</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">30</td>
 <td>Nix</td>
 </tr>
@@ -740,7 +740,7 @@
 | Java | 5 | █▍ | 2.5k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | TypeScript | 4 | █▏ | 2.5k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | CSS | 4 | █▏ | 444 | #61 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
-| Nix | 3 | ▉ | 798 | #28 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
+| Nix | 3 | ▉ | 797 | #28 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #39 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | C# | 3 | ▉ | 237 | #91 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
@@ -766,8 +766,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 142 attributed candidates are tracked.
-- 101 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 77 stars; 144 attributed candidates are tracked.
+- 100 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

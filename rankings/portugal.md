@@ -396,28 +396,28 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,202</b></td>
-<td align="right">441</td>
+<td align="right"><b>2,208</b></td>
+<td align="right">445</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/force-graph"><b>vasturiano/force-graph</b></a><br><sub>Force-directed graph rendered on HTML5 canvas</sub></td>
-<td align="right"><b>2,188</b></td>
-<td align="right">286</td>
+<td align="right"><b>2,189</b></td>
+<td align="right">287</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/py2rs"><b>rochacbruno/py2rs</b></a><br><sub>A quick reference guide for the Pythonista in the process of becoming a Rustacean</sub></td>
-<td align="right"><b>2,093</b></td>
+<td align="right"><b>2,092</b></td>
 <td align="right">75</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/r00t-3xp10it.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r00t-3xp10it/venom"><b>r00t-3xp10it/venom</b></a><br><sub>venom - C2 shellcode generator/compiler/handler</sub></td>
-<td align="right"><b>1,975</b></td>
+<td align="right"><b>1,977</b></td>
 <td align="right">597</td>
 <td>Shell</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/abo-abo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abo-abo/hydra"><b>abo-abo/hydra</b></a><br><sub>make Emacs bindings that stick around</sub></td>
-<td align="right"><b>1,952</b></td>
+<td align="right"><b>1,953</b></td>
 <td align="right">115</td>
 <td>Emacs Lisp</td>
 </tr>
@@ -445,15 +445,15 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
-<td align="right"><b>1,874</b></td>
-<td align="right">245</td>
+<td align="right"><b>1,883</b></td>
+<td align="right">250</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/TubeLabHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TubeLabHQ/youtube-research-skills"><b>TubeLabHQ/youtube-research-skills</b></a><br><sub>AI agent skills for YouTube research. Outlier videos, niche finding &amp; validation, competitor research, comment mining,…</sub></td>
-<td align="right"><b>1,869</b></td>
-<td align="right">224</td>
+<td align="right"><b>1,880</b></td>
+<td align="right">228</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -466,21 +466,21 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/almeidapaulopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almeidapaulopt/tsdproxy"><b>almeidapaulopt/tsdproxy</b></a><br><sub>Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.</sub></td>
-<td align="right"><b>1,843</b></td>
+<td align="right"><b>1,844</b></td>
 <td align="right">97</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
-<td align="right"><b>1,818</b></td>
-<td align="right">462</td>
+<td align="right"><b>1,823</b></td>
+<td align="right">466</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/RainEffect"><b>codrops/RainEffect</b></a><br><sub>Some experimental rain and water drop effects in different scenarios using WebGL, by Lucas Bebber.</sub></td>
-<td align="right"><b>1,812</b></td>
+<td align="right"><b>1,816</b></td>
 <td align="right">300</td>
 <td>JavaScript</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/gdbinit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gdbinit/Gdbinit"><b>gdbinit/Gdbinit</b></a><br><sub>Gdbinit for OS X, iOS and others - x86, x86&#95;64 and ARM</sub></td>
 <td align="right"><b>1,810</b></td>
-<td align="right">461</td>
+<td align="right">462</td>
 <td>—</td>
 </tr>
 <tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/feremabraz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feremabraz/bloomberg-terminal"><b>feremabraz/bloomberg-terminal</b></a><br><sub>Bloomberg-like terminal with AI. It uses Redis with AlphaVantage data and local simulations to avoid hitting the API to…</sub></td>
-<td align="right"><b>1,766</b></td>
+<td align="right"><b>1,767</b></td>
 <td align="right">300</td>
 <td>TypeScript</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/digoarthur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digoarthur/github-automated-repos"><b>digoarthur/github-automated-repos</b></a><br><sub>The library, ReactJS, that gives you the power to control your GitHub data, your projects on the portfolio / website, i…</sub></td>
-<td align="right"><b>1,705</b></td>
+<td align="right"><b>1,704</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/three-globe"><b>vasturiano/three-globe</b></a><br><sub>WebGL Globe Data Visualization as a ThreeJS reusable 3D object</sub></td>
-<td align="right"><b>1,676</b></td>
-<td align="right">187</td>
+<td align="right"><b>1,677</b></td>
+<td align="right">186</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
-<td align="right"><b>1,660</b></td>
+<td align="right"><b>1,661</b></td>
 <td align="right">171</td>
 <td>TypeScript</td>
 </tr>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
-<td align="right"><b>1,580</b></td>
-<td align="right">104</td>
+<td align="right"><b>1,584</b></td>
+<td align="right">105</td>
 <td>Java</td>
 </tr>
 <tr>

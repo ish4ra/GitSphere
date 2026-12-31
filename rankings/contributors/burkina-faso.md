@@ -719,15 +719,6 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/sgileschristorient-jpg"><img src="https://avatars.githubusercontent.com/u/225624119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgileschristorient-jpg"><b>SALOU O. GILES CHRIST-ORIENT</b></a><br><sub>&#64;sgileschristorient-jpg · 0 followers</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">139</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/abouattara"><img src="https://avatars.githubusercontent.com/u/183659151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abouattara"><b>Abdoulaye Ouattara</b></a><br><sub>&#64;abouattara · 2 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">134</td>
@@ -736,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/zong57"><img src="https://avatars.githubusercontent.com/u/261260174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zong57"><b>Abdoulk Diodoi</b></a><br><sub>&#64;zong57 · 1 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">122</td>
@@ -745,7 +736,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/en-999"><img src="https://avatars.githubusercontent.com/u/170377784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-999"><b>BITIBALY Marc enzo</b></a><br><sub>&#64;en-999 · 2 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">135</td>
@@ -754,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/hkatoze"><img src="https://avatars.githubusercontent.com/u/141915215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkatoze"><b>Harouna Kinda</b></a><br><sub>&#64;hkatoze · 4 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">130</td>
@@ -763,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak · 40 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">115</td>
@@ -772,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/nicole774"><img src="https://avatars.githubusercontent.com/u/190371360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicole774"><b>Nicole</b></a><br><sub>&#64;nicole774 · 2 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">106</td>
@@ -781,13 +772,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/romariclegrand"><img src="https://avatars.githubusercontent.com/u/198656882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romariclegrand"><b>romariclegrand</b></a><br><sub>&#64;romariclegrand · 7 followers</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">107</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">18</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/sgileschristorient-jpg"><img src="https://avatars.githubusercontent.com/u/225624119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgileschristorient-jpg"><b>SALOU O. GILES CHRIST-ORIENT</b></a><br><sub>&#64;sgileschristorient-jpg · 0 followers</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">129</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">86</td>

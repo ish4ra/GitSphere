@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/glittercowboy"><img src="https://avatars.githubusercontent.com/u/186001655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glittercowboy"><b>TÂCHES</b></a><br><sub>&#64;glittercowboy</sub></td>
-<td align="right"><b>1,288</b></td>
+<td align="right"><b>1,287</b></td>
 <td align="right">28</td>
 <td><sub>Costa Rica</sub></td>
 </tr>

@@ -1034,16 +1034,16 @@
 | 392 | [even westvang](https://github.com/evenwestvang) <sub>&#64;evenwestvang</sub> | **108** | 29 | <sub>Oslo, Norway</sub> |
 | 393 | [Fredrik Eilertsen](https://github.com/fredeil) <sub>&#64;fredeil</sub> | **108** | 19 | <sub>Tromsø, Norway</sub> |
 | 394 | [Michael R. P. Ragazzon](https://github.com/mikke89) <sub>&#64;mikke89</sub> | **108** | 13 | <sub>Oslo, Norway</sub> |
-| 395 | [Hein Andre Grønnestad](https://github.com/hagronnestad) <sub>&#64;hagronnestad</sub> | **107** | 46 | <sub>Norway</sub> |
-| 396 | [Anton Solbjørg](https://github.com/Notnaton) <sub>&#64;Notnaton</sub> | **107** | 32 | <sub>Norway</sub> |
-| 397 | [Joe Bayer](https://github.com/joexbayer) <sub>&#64;joexbayer</sub> | **107** | 29 | <sub>Norway</sub> |
-| 398 | [Christian Neverdal](https://github.com/flyrev) <sub>&#64;flyrev</sub> | **107** | 22 | <sub>Trondheim, Norway</sub> |
-| 399 | [Kristina Devochko](https://github.com/guidemetothemoon) <sub>&#64;guidemetothemoon</sub> | **107** | 16 | <sub>Norway</sub> |
-| 400 | [Leif Olsen](https://github.com/leifoolsen) <sub>&#64;leifoolsen</sub> | **107** | 4 | <sub>Norway</sub> |
-| 401 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **106** | 142 | <sub>Oslo, Norway</sub> |
-| 402 | [Andy Nichols](https://github.com/nezticle) <sub>&#64;nezticle</sub> | **106** | 72 | <sub>Oslo, Norway</sub> |
-| 403 | [Flávio Oliveira](https://github.com/wisespace-io) <sub>&#64;wisespace-io</sub> | **106** | 23 | <sub>Norway</sub> |
-| 404 | [Prasad Subrahmanya](https://github.com/prasadus92) <sub>&#64;prasadus92</sub> | **105** | 55 | <sub>Oslo, Norway</sub> |
+| 395 | [Anton Solbjørg](https://github.com/Notnaton) <sub>&#64;Notnaton</sub> | **107** | 32 | <sub>Norway</sub> |
+| 396 | [Joe Bayer](https://github.com/joexbayer) <sub>&#64;joexbayer</sub> | **107** | 29 | <sub>Norway</sub> |
+| 397 | [Christian Neverdal](https://github.com/flyrev) <sub>&#64;flyrev</sub> | **107** | 22 | <sub>Trondheim, Norway</sub> |
+| 398 | [Kristina Devochko](https://github.com/guidemetothemoon) <sub>&#64;guidemetothemoon</sub> | **107** | 16 | <sub>Norway</sub> |
+| 399 | [Leif Olsen](https://github.com/leifoolsen) <sub>&#64;leifoolsen</sub> | **107** | 4 | <sub>Norway</sub> |
+| 400 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **106** | 143 | <sub>Oslo, Norway</sub> |
+| 401 | [Andy Nichols](https://github.com/nezticle) <sub>&#64;nezticle</sub> | **106** | 72 | <sub>Oslo, Norway</sub> |
+| 402 | [Flávio Oliveira](https://github.com/wisespace-io) <sub>&#64;wisespace-io</sub> | **106** | 23 | <sub>Norway</sub> |
+| 403 | [Prasad Subrahmanya](https://github.com/prasadus92) <sub>&#64;prasadus92</sub> | **105** | 55 | <sub>Oslo, Norway</sub> |
+| 404 | [Hein Andre Grønnestad](https://github.com/hagronnestad) <sub>&#64;hagronnestad</sub> | **105** | 46 | <sub>Norway</sub> |
 | 405 | [Muhammed Kocaoglu](https://github.com/muhammedkocaoglu) <sub>&#64;muhammedkocaoglu</sub> | **105** | 19 | <sub>Oslo</sub> |
 | 406 | [Håvar Aambø Fosstveit](https://github.com/havfo) <sub>&#64;havfo</sub> | **105** | 18 | <sub>Trondheim</sub> |
 | 407 | [Svenn-Arne Dragly](https://github.com/dragly) <sub>&#64;dragly</sub> | **104** | 126 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

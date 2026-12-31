@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/umka-lang"><b>vtereshkov/umka-lang</b></a><br><sub>Umka: a statically typed embeddable scripting language</sub></td>
 <td align="right"><b>2,154</b></td>
-<td align="right">86</td>
+<td align="right">85</td>
 <td>C</td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ghost"><b>ai-forever/ghost</b></a><br><sub>A new one shot face swap approach for image and video domains</sub></td>
-<td align="right"><b>1,609</b></td>
+<td align="right"><b>1,610</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>

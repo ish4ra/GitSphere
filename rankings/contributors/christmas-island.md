@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/dee-dee-catorce"><img src="https://avatars.githubusercontent.com/u/228148310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dee-dee-catorce"><b>dee-dee-catorce</b></a><br><sub>&#64;dee-dee-catorce · 55 followers</sub></td>
+<td><a href="https://github.com/dee-dee-catorce"><img src="https://avatars.githubusercontent.com/u/228148310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dee-dee-catorce"><b>dee-dee-catorce</b></a><br><sub>&#64;dee-dee-catorce · 56 followers</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">271</td>
 <td align="right">0</td>

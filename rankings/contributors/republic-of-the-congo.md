@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/BlackAngel242"><img src="https://avatars.githubusercontent.com/u/160735734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackAngel242"><b>DrSmoke</b></a><br><sub>&#64;BlackAngel242 · 1 followers</sub></td>
-<td align="right"><b>822</b></td>
-<td align="right">686</td>
+<td align="right"><b>855</b></td>
+<td align="right">718</td>
 <td align="right">122</td>
 <td align="right">2</td>
 <td align="right">2</td>

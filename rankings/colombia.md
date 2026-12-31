@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;82k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;82k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CO.json">JSON</a>
 
 </div>
 
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>1,709</b></td>
-<td align="right">195</td>
+<td align="right"><b>1,769</b></td>
+<td align="right">201</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | JavaScript | 10 | █████▊ | 6.6k | #11 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | Rust | 10 | █████▊ | 6.5k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | TypeScript | 9 | █████▏ | 4.7k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
-| Java | 8 | ████▋ | 5.8k | #6 <a href="https://github.com/lordnordic-debug/StradaOS">lordnordic-debug/StradaOS</a> |
+| Java | 8 | ████▋ | 5.9k | #6 <a href="https://github.com/lordnordic-debug/StradaOS">lordnordic-debug/StradaOS</a> |
 | Shell | 6 | ███▍ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
 | C# | 5 | ██▉ | 3.1k | #10 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |
 | Kotlin | 5 | ██▉ | 2.9k | #16 <a href="https://github.com/jahirfiquitiva/Blueprint">jahirfiquitiva/Blueprint</a> |

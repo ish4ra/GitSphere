@@ -285,13 +285,13 @@
 <td align="right">38</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
 <td align="right"><b>294</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ayadseghairi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayadseghairi/tornet"><b>ayadseghairi/tornet</b></a><br><sub>TorNet is a Python package that automates IP address changes using Tor. It is a top tool for securing your networks by…</sub></td>
-<td align="right"><b>289</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/langgraph-email-automation"><b>kaymen99/langgraph-email-automation</b></a><br><sub>Multi AI agents for customer support email automation built with Langchain &amp; Langgraph</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">78</td>
+<td align="right"><b>284</b></td>
+<td align="right">77</td>
 <td>Python</td>
 </tr>
 <tr>

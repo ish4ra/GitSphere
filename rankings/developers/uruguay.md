@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">216</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnacho"><b>Ignacio Gutierrez</b></a><br><sub>&#64;devnacho</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">72</td>
 <td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">216</td>
-<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

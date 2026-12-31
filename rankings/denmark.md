@@ -600,13 +600,13 @@
 <td align="right">83</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Path-Creator"><b>SebLague/Path-Creator</b></a><br><sub>Path creation asset for Unity game development</sub></td>
 <td align="right"><b>2,105</b></td>
-<td align="right">330</td>
+<td align="right">331</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/klauspost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klauspost/reedsolomon"><b>klauspost/reedsolomon</b></a><br><sub>Reed-Solomon Erasure Coding in Go</sub></td>
-<td align="right"><b>2,099</b></td>
+<td align="right"><b>2,100</b></td>
 <td align="right">287</td>
 <td>Assembly</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/elm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elm/elm-lang.org"><b>elm/elm-lang.org</b></a><br><sub>Server and client code for the Elm website.</sub></td>
-<td align="right"><b>2,030</b></td>
+<td align="right"><b>2,029</b></td>
 <td align="right">359</td>
 <td>Elm</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/DanielLavrushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielLavrushin/b4"><b>DanielLavrushin/b4</b></a><br><sub>Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.</sub></td>
-<td align="right"><b>1,973</b></td>
+<td align="right"><b>1,975</b></td>
 <td align="right">94</td>
 <td>Go</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/mikependon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikependon/RepoDB"><b>mikependon/RepoDB</b></a><br><sub>A production-ready data access platform for .NET applications.</sub></td>
-<td align="right"><b>1,916</b></td>
+<td align="right"><b>1,917</b></td>
 <td align="right">139</td>
 <td>C#</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/pixop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixop/video-compare"><b>pixop/video-compare</b></a><br><sub>Split-screen video comparison tool using FFmpeg and SDL2</sub></td>
-<td align="right"><b>1,871</b></td>
+<td align="right"><b>1,870</b></td>
 <td align="right">82</td>
 <td>C++</td>
 </tr>

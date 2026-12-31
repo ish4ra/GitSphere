@@ -942,11 +942,11 @@
 | 300 | [MardoDev NDOLO](https://github.com/MardoDev) <sub>&#64;MardoDev</sub> | **1** | 13 | <sub>République du CONGO</sub> |
 | 301 | [Émile LOUNGOUALA](https://github.com/Milio-Dev) <sub>&#64;Milio-Dev</sub> | **1** | 12 | <sub>Pointe-Noire, Republic Of Congo</sub> |
 | 302 | [Richedman ONKOUO](https://github.com/richedmanonkouo) <sub>&#64;richedmanonkouo</sub> | **1** | 12 | <sub>Brazzaville, CONGO</sub> |
-| 303 | [Elonga Stark](https://github.com/elongastarks) <sub>&#64;elongastarks</sub> | **1** | 11 | <sub>Congo/North-kivu/Butembo</sub> |
-| 304 | [Sepher IBOUNZA](https://github.com/IBOUNZA-Sepher) <sub>&#64;IBOUNZA-Sepher</sub> | **1** | 11 | <sub>Congo, Brazzaville</sub> |
-| 305 | [KOSTA gabriel](https://github.com/Kostalaroche1) <sub>&#64;Kostalaroche1</sub> | **1** | 11 | <sub>democratic republic of congo</sub> |
-| 306 | [Yves NDINGA](https://github.com/yndinga) <sub>&#64;yndinga</sub> | **1** | 11 | <sub>Congo Brazzaville</sub> |
-| 307 | [DrSmoke](https://github.com/BlackAngel242) <sub>&#64;BlackAngel242</sub> | **1** | 10 | <sub>Congo</sub> |
+| 303 | [DrSmoke](https://github.com/BlackAngel242) <sub>&#64;BlackAngel242</sub> | **1** | 11 | <sub>Congo</sub> |
+| 304 | [Elonga Stark](https://github.com/elongastarks) <sub>&#64;elongastarks</sub> | **1** | 11 | <sub>Congo/North-kivu/Butembo</sub> |
+| 305 | [Sepher IBOUNZA](https://github.com/IBOUNZA-Sepher) <sub>&#64;IBOUNZA-Sepher</sub> | **1** | 11 | <sub>Congo, Brazzaville</sub> |
+| 306 | [KOSTA gabriel](https://github.com/Kostalaroche1) <sub>&#64;Kostalaroche1</sub> | **1** | 11 | <sub>democratic republic of congo</sub> |
+| 307 | [Yves NDINGA](https://github.com/yndinga) <sub>&#64;yndinga</sub> | **1** | 11 | <sub>Congo Brazzaville</sub> |
 | 308 | [JozyKial](https://github.com/JozyKial) <sub>&#64;JozyKial</sub> | **1** | 10 | <sub>Brazzaville</sub> |
 | 309 | [Ben-Idriss DJOMBI](https://github.com/79ROD) <sub>&#64;79ROD</sub> | **1** | 9 | <sub>Brazzaville Congo</sub> |
 | 310 | [Jason MUKOMBELA](https://github.com/cerveau-bleu) <sub>&#64;cerveau-bleu</sub> | **1** | 9 | <sub>Democratic Republic of Congo</sub> |

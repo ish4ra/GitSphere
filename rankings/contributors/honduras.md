@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/andrepg-dev"><img src="https://avatars.githubusercontent.com/u/89555120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrepg-dev"><b>Andre Ponce</b></a><br><sub>&#64;andrepg-dev · 18 followers</sub></td>
-<td align="right"><b>1,872</b></td>
-<td align="right">1,744</td>
-<td align="right">102</td>
+<td align="right"><b>1,843</b></td>
+<td align="right">1,716</td>
+<td align="right">101</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/antoniolocandro"><img src="https://avatars.githubusercontent.com/u/4627073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniolocandro"><b>Antonio Locandro</b></a><br><sub>&#64;antoniolocandro · 33 followers</sub></td>
+<td align="right"><b>974</b></td>
+<td align="right">563</td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">374</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/ajomuch92"><img src="https://avatars.githubusercontent.com/u/32050436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajomuch92"><b>Aarón J. Montes</b></a><br><sub>&#64;ajomuch92 · 44 followers</sub></td>
 <td align="right"><b>933</b></td>
 <td align="right">896</td>
@@ -259,7 +268,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/JonatanFajardo"><img src="https://avatars.githubusercontent.com/u/69583436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonatanFajardo"><b>Jonatan Fajardo</b></a><br><sub>&#64;JonatanFajardo · 0 followers</sub></td>
 <td align="right"><b>918</b></td>
 <td align="right">839</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/LiriRaid"><img src="https://avatars.githubusercontent.com/u/172163510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiriRaid"><b>Gabriel Cruz</b></a><br><sub>&#64;LiriRaid · 2 followers</sub></td>
 <td align="right"><b>913</b></td>
 <td align="right">810</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/williamstevencole"><img src="https://avatars.githubusercontent.com/u/141452595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/williamstevencole"><b>William Steven Cole Paz</b></a><br><sub>&#64;williamstevencole · 21 followers</sub></td>
 <td align="right"><b>907</b></td>
 <td align="right">799</td>
@@ -286,22 +295,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/HectorOC-e"><img src="https://avatars.githubusercontent.com/u/65907557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorOC-e"><b>HectorOC-e</b></a><br><sub>&#64;HectorOC-e · 9 followers</sub></td>
 <td align="right"><b>906</b></td>
 <td align="right">692</td>
 <td align="right">208</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/antoniolocandro"><img src="https://avatars.githubusercontent.com/u/4627073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoniolocandro"><b>Antonio Locandro</b></a><br><sub>&#64;antoniolocandro · 33 followers</sub></td>
-<td align="right"><b>893</b></td>
-<td align="right">556</td>
-<td align="right">40</td>
-<td align="right">0</td>
-<td align="right">297</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1083,7 +1083,7 @@
 | 247 | [AlejoDev](https://github.com/AlejoUziel) <sub>&#64;AlejoUziel</sub> | **96** | 72 | 15 | 0 | 0 |
 | 248 | [Olga Sarmiento](https://github.com/201800131-boop) <sub>&#64;201800131-boop</sub> | **95** | 89 | 0 | 0 | 0 |
 | 249 | [Jackyr Antonio Discua Calix](https://github.com/JackyrDC) <sub>&#64;JackyrDC</sub> | **95** | 80 | 1 | 0 | 0 |
-| 250 | [Raf](https://github.com/JRafaelLobo) <sub>&#64;JRafaelLobo</sub> | **95** | 80 | 9 | 0 | 0 |
+| 250 | [arnold funez](https://github.com/arnolds2014-cmd) <sub>&#64;arnolds2014-cmd</sub> | **94** | 85 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,9 +1092,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [arnold funez](https://github.com/arnolds2014-cmd) <sub>&#64;arnolds2014-cmd</sub> | **94** | 85 | 0 | 0 | 0 |
-| 252 | [German Mendoza](https://github.com/GFernando98) <sub>&#64;GFernando98</sub> | **94** | 83 | 6 | 0 | 0 |
-| 253 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **93** | 91 | 0 | 0 | 0 |
+| 251 | [German Mendoza](https://github.com/GFernando98) <sub>&#64;GFernando98</sub> | **94** | 83 | 6 | 0 | 0 |
+| 252 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **93** | 91 | 0 | 0 | 0 |
+| 253 | [Raf](https://github.com/JRafaelLobo) <sub>&#64;JRafaelLobo</sub> | **93** | 79 | 9 | 0 | 0 |
 | 254 | [Hernan Reyes](https://github.com/hernanhrm) <sub>&#64;hernanhrm</sub> | **92** | 35 | 26 | 1 | 23 |
 | 255 | [Marlon G. Sandoval](https://github.com/mgsandoval) <sub>&#64;mgsandoval</sub> | **90** | 79 | 3 | 0 | 0 |
 | 256 | [Jose Rubio](https://github.com/Jos467) <sub>&#64;Jos467</sub> | **90** | 74 | 0 | 0 | 0 |
@@ -1867,7 +1867,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Brendan Malloy](https://github.com/MalloyTheDev) <sub>&#64;MalloyTheDev</sub> | **825** | #2 |
 | 🥈 | [Luis Flores](https://github.com/luiscf1226) <sub>&#64;luiscf1226</sub> | **375** | #9 |
-| 🥉 | [Antonio Locandro](https://github.com/antoniolocandro) <sub>&#64;antoniolocandro</sub> | **297** | #31 |
+| 🥉 | [Antonio Locandro](https://github.com/antoniolocandro) <sub>&#64;antoniolocandro</sub> | **374** | #26 |
 | 4 | [Gian Carlo Holmes Ortez](https://github.com/M3rsy) <sub>&#64;M3rsy</sub> | **192** | #17 |
 | 5 | [Jonathan Manning](https://github.com/JonDManningDev) <sub>&#64;JonDManningDev</sub> | **167** | #45 |
 | 6 | [Angel Figueroa](https://github.com/afigueroahn) <sub>&#64;afigueroahn</sub> | **145** | #63 |
@@ -1882,7 +1882,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,523 of 1,530 discovered developers (7 awaiting measurement).
+- **Measured:** 1,525 of 1,530 discovered developers (5 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

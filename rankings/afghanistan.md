@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/ssahibsingh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssahibsingh/React_E-Commerce"><b>ssahibsingh/React&#95;E-Commerce</b></a><br><sub>🛒 An Ecommerce website made with Reactjs Framework</sub></td>
 <td align="right"><b>287</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>JavaScript</td>
 </tr>
 <tr>

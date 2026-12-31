@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
-<td align="right"><b>2,183</b></td>
-<td align="right">126</td>
-<td>Ruby</td>
+<td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
+<td align="right"><b>2,184</b></td>
+<td align="right">127</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/n00bcodr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n00bcodr/Jellyfin-Enhanced"><b>n00bcodr/Jellyfin-Enhanced</b></a><br><sub>A comprehensive enhancement layer for the Jellyfin web UI with keyboard shortcuts, subtitle styling, TMDB and User revi…</sub></td>
-<td align="right"><b>2,181</b></td>
-<td align="right">128</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/syxanash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syxanash/awesome-web-desktops"><b>syxanash/awesome-web-desktops</b></a><br><sub>Websites, web apps, portfolios that look like desktop operating systems</sub></td>
+<td align="right"><b>2,183</b></td>
+<td align="right">127</td>
+<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/nsomar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nsomar/OAStackView"><b>nsomar/OAStackView</b></a><br><sub>Porting UIStackView to iOS 7+</sub></td>
-<td align="right"><b>2,118</b></td>
+<td align="right"><b>2,117</b></td>
 <td align="right">183</td>
 <td>Objective-C</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/rbanffy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbanffy/3270font"><b>rbanffy/3270font</b></a><br><sub>A 3270 font in a modern format</sub></td>
-<td align="right"><b>2,027</b></td>
+<td align="right"><b>2,026</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
@@ -473,21 +473,21 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/SierraSoftworks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SierraSoftworks/tailscale-unifi"><b>SierraSoftworks/tailscale-unifi</b></a><br><sub>Run Tailscale on your UniFi OS device</sub></td>
-<td align="right"><b>1,864</b></td>
+<td align="right"><b>1,865</b></td>
 <td align="right">84</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/rampatra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rampatra/wedding-website"><b>rampatra/wedding-website</b></a><br><sub>Our Wedding Website 👫</sub></td>
-<td align="right"><b>1,858</b></td>
+<td align="right"><b>1,859</b></td>
 <td align="right">1,089</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/12Knocksinna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/12Knocksinna/Office365itpros"><b>12Knocksinna/Office365itpros</b></a><br><sub>PowerShell examples for articles published on https://office365itpros.com and https://practical365.com. See https://o36…</sub></td>
-<td align="right"><b>1,819</b></td>
+<td align="right"><b>1,818</b></td>
 <td align="right">671</td>
 <td>PowerShell</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/libxlsxwriter"><b>jmcnamara/libxlsxwriter</b></a><br><sub>A C library for creating Excel XLSX files.</sub></td>
-<td align="right"><b>1,771</b></td>
+<td align="right"><b>1,772</b></td>
 <td align="right">390</td>
 <td>C</td>
 </tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/luizgrp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luizgrp/SectionedRecyclerViewAdapter"><b>luizgrp/SectionedRecyclerViewAdapter</b></a> <sub>archived</sub><br><sub>An Adapter that allows a RecyclerView to be split into Sections with headers and/or footers. Each Section can have its…</sub></td>
-<td align="right"><b>1,675</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">372</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/gchp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gchp/iota"><b>gchp/iota</b></a><br><sub>A terminal-based text editor written in Rust</sub></td>
-<td align="right"><b>1,660</b></td>
+<td align="right"><b>1,661</b></td>
 <td align="right">80</td>
 <td>Rust</td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/cliphist"><b>sentriz/cliphist</b></a><br><sub>Wayland clipboard manager with support for multimedia</sub></td>
-<td align="right"><b>1,600</b></td>
+<td align="right"><b>1,601</b></td>
 <td align="right">48</td>
 <td>Go</td>
 </tr>
@@ -752,7 +752,7 @@
 | HTML | 2 | ▊ | 3.7k | #66 <a href="https://github.com/rampatra/wedding-website">rampatra/wedding-website</a> |
 | CMake | 1 | ▍ | 13k | #6 <a href="https://github.com/ttroy50/cmake-examples">ttroy50/cmake-examples</a> |
 | PHP | 1 | ▍ | 4.3k | #23 <a href="https://github.com/HiEventsDev/Hi.Events">HiEventsDev/Hi.Events</a> |
-| Ruby | 1 | ▍ | 2.2k | #52 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |
+| Ruby | 1 | ▍ | 2.2k | #53 <a href="https://github.com/syxanash/awesome-web-desktops">syxanash/awesome-web-desktops</a> |
 | CSS | 1 | ▍ | 1.4k | #93 <a href="https://github.com/usablica/kissui.scrollanim">usablica/kissui.scrollanim</a> |
 | GDScript | 1 | ▍ | 1.4k | #97 <a href="https://github.com/Arnklit/Waterways">Arnklit/Waterways</a> |
 

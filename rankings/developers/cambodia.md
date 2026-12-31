@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><img src="https://avatars.githubusercontent.com/u/234181718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phathsopheakmeangkuol2007-netizen"><b>Phath Sopheakmeangkuol</b></a><br><sub>&#64;phathsopheakmeangkuol2007-netizen</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">19</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/Mengsreang-Chhoeung"><img src="https://avatars.githubusercontent.com/u/63326252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mengsreang-Chhoeung"><b>Mengsreang Chhoeung</b></a><br><sub>&#64;Mengsreang-Chhoeung</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">78</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/angkosal"><img src="https://avatars.githubusercontent.com/u/15922367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angkosal"><b>Orng Sorl (Kosal)</b></a><br><sub>&#64;angkosal</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">207</td>
 <td><sub>Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/Mengsreang-Chhoeung"><img src="https://avatars.githubusercontent.com/u/63326252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mengsreang-Chhoeung"><b>Mengsreang Chhoeung</b></a><br><sub>&#64;Mengsreang-Chhoeung</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">78</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1090,7 +1090,7 @@
 | 448 | [Chhorm Ratha](https://github.com/rathachhorm) <sub>&#64;rathachhorm</sub> | **13** | 9 | <sub>Cambodia</sub> |
 | 449 | [Samoeunveth](https://github.com/Samoeunveth) <sub>&#64;Samoeunveth</sub> | **13** | 8 | <sub>Phnom Penh</sub> |
 | 450 | [Sokkhey Phauk](https://github.com/Sokkhey) <sub>&#64;Sokkhey</sub> | **13** | 8 | <sub>Phnom Penh, Cambodia</sub> |
-| 451 | [kheanglov](https://github.com/KheangLov) <sub>&#64;KheangLov</sub> | **12** | 110 | <sub>Phnom penh, Cambodia</sub> |
+| 451 | [kheanglov](https://github.com/KheangLov) <sub>&#64;KheangLov</sub> | **12** | 108 | <sub>Phnom penh, Cambodia</sub> |
 | 452 | [Thoeng Mengseu](https://github.com/MengseuThoeng) <sub>&#64;MengseuThoeng</sub> | **12** | 100 | <sub>Phnom Penh</sub> |
 | 453 | [Meng Heng](https://github.com/hengputh52) <sub>&#64;hengputh52</sub> | **12** | 88 | <sub>Cambodia</sub> |
 | 454 | [Phorn Leangchheng](https://github.com/leangchheng27) <sub>&#64;leangchheng27</sub> | **12** | 87 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,411 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 86 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/enisdenjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enisdenjo/graphql-ws"><b>enisdenjo/graphql-ws</b></a><br><sub>Coherent, zero-dependency, lazy, simple, GraphQL over WebSocket Protocol compliant server and client.</sub></td>
 <td align="right"><b>1,874</b></td>
-<td align="right">192</td>
+<td align="right">193</td>
 <td>TypeScript</td>
 </tr>
 <tr>

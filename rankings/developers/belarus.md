@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>29,065</b></td>
+<td align="right"><b>29,066</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -598,24 +598,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/unspok3n"><img src="https://avatars.githubusercontent.com/u/60230627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unspok3n"><b>Dominic</b></a><br><sub>&#64;unspok3n</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">5</td>
+<td><sub>Minsk, Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/paulradzkov"><img src="https://avatars.githubusercontent.com/u/475929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulradzkov"><b>Paul Radzkov</b></a><br><sub>&#64;paulradzkov</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">19</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/ztimms73"><img src="https://avatars.githubusercontent.com/u/61558546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ztimms73"><b>Zakhar Timoshenko</b></a><br><sub>&#64;ztimms73</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">16</td>
 <td><sub>Polotsk, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/unspok3n"><img src="https://avatars.githubusercontent.com/u/60230627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unspok3n"><b>Dominic</b></a><br><sub>&#64;unspok3n</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">5</td>
-<td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,438 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,436 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 21 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

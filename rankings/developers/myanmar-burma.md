@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/dtherhtun"><img src="https://avatars.githubusercontent.com/u/16239096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtherhtun"><b>D Ther Htun</b></a><br><sub>&#64;dtherhtun</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">84</td>
+<td><sub>Yangon, Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/kyawswarthwin"><img src="https://avatars.githubusercontent.com/u/15923165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyawswarthwin"><b>Kyaw Swar Thwin</b></a><br><sub>&#64;kyawswarthwin</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">87</td>
 <td><sub>Minbu, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/dtherhtun"><img src="https://avatars.githubusercontent.com/u/16239096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtherhtun"><b>D Ther Htun</b></a><br><sub>&#64;dtherhtun</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">84</td>
-<td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,290 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 100 of 161 in round 1.
+- Organizations are excluded. 2,289 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 103 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

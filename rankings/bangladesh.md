@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.</sub></td>
-<td align="right"><b>2,144</b></td>
-<td align="right">94</td>
+<td align="right"><b>2,154</b></td>
+<td align="right">96</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/MShawon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MShawon/YouTube-Viewer"><b>MShawon/YouTube-Viewer</b></a><br><sub>A multithreaded view bot for YouTube</sub></td>
 <td align="right"><b>1,688</b></td>
-<td align="right">795</td>
+<td align="right">794</td>
 <td>Python</td>
 </tr>
 <tr>

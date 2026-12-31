@@ -98,15 +98,6 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/ritchartconcept"><img src="https://avatars.githubusercontent.com/u/93392448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchartconcept"><b>Fritzner Richard</b></a><br><sub>&#64;ritchartconcept · 1 followers</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">437</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/CeloHaiTiFreClean"><img src="https://avatars.githubusercontent.com/u/225712036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeloHaiTiFreClean"><b>Celo-HaiTi &amp; FreClean</b></a><br><sub>&#64;CeloHaiTiFreClean · 7 followers</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">332</td>
@@ -115,10 +106,19 @@
 <td align="right">68</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><a href="https://github.com/christopherantoine773-prog"><img src="https://avatars.githubusercontent.com/u/243007646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christopherantoine773-prog"><b>Christopher Antoine</b></a><br><sub>&#64;christopherantoine773-prog · 0 followers</sub></td>
 <td align="right"><b>393</b></td>
 <td align="right">367</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/ritchartconcept"><img src="https://avatars.githubusercontent.com/u/93392448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchartconcept"><b>Fritzner Richard</b></a><br><sub>&#64;ritchartconcept · 1 followers</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">353</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1212,7 +1212,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Blondel Mondesir](https://github.com/deldesir) <sub>&#64;deldesir</sub> | **333** | #3 |
 | 🥈 | [Castin Stanley](https://github.com/ninjaroot-509) <sub>&#64;ninjaroot-509</sub> | **92** | #6 |
-| 🥉 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #10 |
+| 🥉 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #9 |
 | 4 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #19 |
 | 5 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |
 | 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **34** | #12 |

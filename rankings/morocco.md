@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/goph"><b>melbahja/goph</b></a><br><sub>🤘 The native golang ssh client to execute your commands over ssh connection. 🚀🚀</sub></td>
-<td align="right"><b>2,043</b></td>
+<td align="right"><b>2,044</b></td>
 <td align="right">141</td>
 <td>Go</td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/android-about-page"><b>medyo/android-about-page</b></a><br><sub>Create an awesome About Page for your Android App in 2 minutes</sub></td>
 <td align="right"><b>2,020</b></td>
-<td align="right">280</td>
+<td align="right">279</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/MrMugiwara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrMugiwara/CTF-Tools"><b>MrMugiwara/CTF-Tools</b></a><br><sub>Useful CTF Tools</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>289</b></td>
 <td align="right">52</td>
 <td>—</td>
 </tr>
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 231 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 231 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

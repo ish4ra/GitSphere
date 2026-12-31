@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/kanban-app"><b>huytd/kanban-app</b></a><br><sub>Kanban board built with Rust and Elm</sub></td>
-<td align="right"><b>1,799</b></td>
+<td align="right"><b>1,800</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/ewilderj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ewilderj/doap"><b>ewilderj/doap</b></a><br><sub>RDF schema for describing software projects</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>292</b></td>
 <td align="right">63</td>
 <td>C#</td>
 </tr>
@@ -743,7 +743,7 @@
 | Swift | 5 | ███▍ | 1.9k | #21 <a href="https://github.com/honghaoz/Ji">honghaoz/Ji</a> |
 | C | 3 | ██ | 4.9k | #8 <a href="https://github.com/mvp/uhubctl">mvp/uhubctl</a> |
 | HTML | 3 | ██ | 1.4k | #19 <a href="https://github.com/mars/heroku-cra-node">mars/heroku-cra-node</a> |
-| C# | 3 | ██ | 768 | #42 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
+| C# | 3 | ██ | 769 | #42 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
 | Shell | 2 | █▍ | 3.4k | #6 <a href="https://github.com/mars/create-react-app-buildpack">mars/create-react-app-buildpack</a> |
 | Liquid | 2 | █▍ | 721 | #30 <a href="https://github.com/allejo/jekyll-toc">allejo/jekyll-toc</a> |
 | Vue | 2 | █▍ | 489 | #40 <a href="https://github.com/Androz2091/scratch-for-discord">Androz2091/scratch-for-discord</a> |

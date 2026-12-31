@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/InstaBrute"><b>Ha3MrX/InstaBrute</b></a><br><sub>InstaBrute Two Ways to Brute-force Instagram Account Hacking</sub></td>
-<td align="right"><b>1,631</b></td>
-<td align="right">294</td>
+<td align="right"><b>1,632</b></td>
+<td align="right">295</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Ha3MrX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ha3MrX/GitTool"><b>Ha3MrX/GitTool</b></a><br><sub>Git Best Tools Hacking For Kali Linux 2018</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">63</td>
 <td>Shell</td>
 </tr>

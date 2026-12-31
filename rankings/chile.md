@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ignaciocastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciocastro/a-dove-is-dumb"><b>ignaciocastro/a-dove-is-dumb</b></a><br><sub>Easily block Adobe telemetry checking domains. Continuously Updated. Useful for HostsMan / SwitchHosts / Pi-hole users ✨</sub></td>
-<td align="right"><b>1,961</b></td>
+<td align="right"><b>1,963</b></td>
 <td align="right">77</td>
 <td>—</td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/tomas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomas/needle"><b>tomas/needle</b></a><br><sub>Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate &amp; multipart support.</sub></td>
 <td align="right"><b>1,636</b></td>
-<td align="right">250</td>
+<td align="right">251</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -627,15 +627,15 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/diegoulloao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegoulloao/ioquake3-mac-install"><b>diegoulloao/ioquake3-mac-install</b></a><br><sub>install ioquake3 on macOs in one command (apple silicon support)</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>291</b></td>
 <td align="right">38</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">69</td>
+<td align="right"><b>289</b></td>
+<td align="right">70</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -669,8 +669,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/bidah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bidah/skill-set"><b>bidah/skill-set</b></a><br><sub>Collection of Claude Code skills</sub></td>
-<td align="right"><b>278</b></td>
-<td align="right">33</td>
+<td align="right"><b>277</b></td>
+<td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -755,7 +755,7 @@
 | Dart | 1 | ▋ | 355 | #70 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
 | Lua | 1 | ▋ | 353 | #71 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Vue | 1 | ▋ | 343 | #75 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
-| Shell | 1 | ▋ | 292 | #87 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
+| Shell | 1 | ▋ | 291 | #87 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
 | TeX | 1 | ▋ | 272 | #96 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |
 
 </details>
