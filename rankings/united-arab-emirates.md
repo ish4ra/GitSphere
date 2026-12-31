@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
 <td align="right"><b>857</b></td>
-<td align="right">90</td>
+<td align="right">94</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/alexander-zuev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexander-zuev/supabase-mcp-server"><b>alexander-zuev/supabase-mcp-server</b></a><br><sub>Query MCP enables end-to-end management of Supabase via chat interface: read &amp; write query executions, management API s…</sub></td>
-<td align="right"><b>837</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">104</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/mohabouje.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohabouje/WinToast"><b>mohabouje/WinToast</b></a><br><sub>WinToast is a lightly library written in C++ which brings a complete integration of the modern toast notifications of W…</sub></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>831</b></td>
 <td align="right">150</td>
 <td>C++</td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/ematvey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ematvey/pybacktest"><b>ematvey/pybacktest</b></a><br><sub>Vectorized backtesting framework in Python / pandas, designed to make your backtesting easier — compact, simple and fast</sub></td>
-<td align="right"><b>824</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">239</td>
 <td>Python</td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/tiiuae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiiuae/Falcon-Perception"><b>tiiuae/Falcon-Perception</b></a><br><sub>Inference repo for Falcon-Perception and Falcon-OCR model, early-fusion, natively multimodal, dense Autoregressive Tran…</sub></td>
-<td align="right"><b>816</b></td>
+<td align="right"><b>817</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
@@ -619,24 +619,24 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/spytensor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spytensor/muster"><b>spytensor/muster</b></a><br><sub>Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control pl…</sub></td>
+<td align="right"><b>809</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/NEAT-Flappy-Bird"><b>techwithtim/NEAT-Flappy-Bird</b></a><br><sub>An AI that plays flappy bird! Using the NEAT python module.</sub></td>
 <td align="right"><b>790</b></td>
 <td align="right">488</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/mathusiast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathusiast/jquery.hotkeys"><b>mathusiast/jquery.hotkeys</b></a><br><sub>jquery.hotkeys plugin lets you easily add and remove handlers for keyboard events anywhere in your code supporting almo…</sub></td>
 <td align="right"><b>783</b></td>
-<td align="right">623</td>
+<td align="right">622</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/spytensor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spytensor/muster"><b>spytensor/muster</b></a><br><sub>Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control pl…</sub></td>
-<td align="right"><b>779</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/V1ncent1998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V1ncent1998/native-instruments-replika-xt"><b>V1ncent1998/native-instruments-replika-xt</b></a><br><sub>Native Instruments Replika Xt brings the company&#39;s multi-mode delay plugin to Windows, with five delay models and per-t…</sub></td>
+<td align="right"><b>772</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/jublo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jublo/codebird-php"><b>jublo/codebird-php</b></a><br><sub>Easy access to the Twitter REST API, Direct Messages API, Account Activity API, TON (Object Nest) API and Twitter Ads A…</sub></td>
 <td align="right"><b>771</b></td>
 <td align="right">225</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/QuantJourneyOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QuantJourneyOrg/quantjourney-bt"><b>QuantJourneyOrg/quantjourney-bt</b></a><br><sub>QuantJourney Backtester</sub></td>
 <td align="right"><b>765</b></td>
 <td align="right">276</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/echo724.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/echo724/notion2md"><b>echo724/notion2md</b></a><br><sub>Notion Markdown Exporter with Python Cli</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/acmbpdc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acmbpdc/openlib.cs"><b>acmbpdc/openlib.cs</b></a><br><sub>📚 A Collection of Free &amp; Open Resources for University Coursework in Computer Science.</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Patrick-Kladek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Patrick-Kladek/ScreenshotFramer"><b>Patrick-Kladek/ScreenshotFramer</b></a><br><sub>Create localized App Store screenshots</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">42</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/knqyf263.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/knqyf263/go-plugin"><b>knqyf263/go-plugin</b></a><br><sub>Go Plugin System over WebAssembly</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ironcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ironcev/awesome-roslyn"><b>ironcev/awesome-roslyn</b></a><br><sub>Curated list of awesome Roslyn books, tutorials, open-source projects, analyzers, code fixes, refactorings, and source…</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">62</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/anup-a.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anup-a/svgwave"><b>anup-a/svgwave</b></a><br><sub>SVG Wave is a tiny, free and beautiful SVG gradient waves generator for your next design.</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">72</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/techwithtim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/techwithtim/Sudoku-GUI-Solver"><b>techwithtim/Sudoku-GUI-Solver</b></a><br><sub>This is a sudoku solver using the backtracking algorithm. It includes a graphical GUI as well as a text based version.</sub></td>
 <td align="right"><b>720</b></td>
 <td align="right">335</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/rinvex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rinvex/laravel-subscriptions"><b>rinvex/laravel-subscriptions</b></a> <sub>archived</sub><br><sub>⚠️ &#91;ABANDONED&#93; Rinvex Subscribable is a flexible plans and subscription management system for Laravel, with the require…</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">339</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/DenizParlak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DenizParlak/Zeus"><b>DenizParlak/Zeus</b></a><br><sub>AWS Auditing &amp; Hardening Tool</sub></td>
-<td align="right"><b>715</b></td>
-<td align="right">93</td>
-<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -739,9 +739,9 @@
 | No language detected | 9 | ███▍ | 23k | #9 <a href="https://github.com/ombharatiya/FAANG-Coding-Interview-Questions">ombharatiya/FAANG-Coding-Interview-Ques…</a> |
 | Go | 8 | ███ | 57k | #1 <a href="https://github.com/vxcontrol/pentagi">vxcontrol/pentagi</a> |
 | Swift | 6 | ██▎ | 13k | #13 <a href="https://github.com/Ahmed-Ali/JSONExport">Ahmed-Ali/JSONExport</a> |
-| Shell | 4 | █▌ | 10k | #15 <a href="https://github.com/Gictorbit/photoshopCClinux">Gictorbit/photoshopCClinux</a> |
+| Rust | 3 | █▏ | 31k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
+| Shell | 3 | █▏ | 9.5k | #15 <a href="https://github.com/Gictorbit/photoshopCClinux">Gictorbit/photoshopCClinux</a> |
 | C# | 3 | █▏ | 3.1k | #51 <a href="https://github.com/leap71/PicoGK">leap71/PicoGK</a> |
-| Rust | 2 | ▊ | 30k | #2 <a href="https://github.com/anefzaoui/misterdownloadmanager">anefzaoui/misterdownloadmanager</a> |
 | Objective-C | 2 | ▊ | 7.6k | #7 <a href="https://github.com/swisspol/GCDWebServer">swisspol/GCDWebServer</a> |
 | C++ | 2 | ▊ | 1.9k | #59 <a href="https://github.com/d35ha/CallObfuscator">d35ha/CallObfuscator</a> |
 | Java | 2 | ▊ | 1.7k | #70 <a href="https://github.com/hieuvp/react-native-fingerprint-scanner">hieuvp/react-native-fingerprint-scanner</a> |
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 715 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 719 stars; 150 attributed candidates are tracked.
 - 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

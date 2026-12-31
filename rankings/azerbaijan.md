@@ -53,21 +53,21 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/theahmadov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theahmadov/slash"><b>theahmadov/slash</b></a><br><sub>The Slash OSINT Tool</sub></td>
-<td align="right"><b>770</b></td>
+<td align="right"><b>769</b></td>
 <td align="right">121</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
-<td align="right"><b>731</b></td>
+<td><img src="https://github.com/lisastepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisastepanov/east-west-silk-world"><b>lisastepanov/east-west-silk-world</b></a><br><sub>East West Silk World; sample library for the Windows desktop; silk road instrument phrases, loop-based textures, and mu…</sub></td>
+<td align="right"><b>763</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><img src="https://github.com/lisastepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lisastepanov/east-west-silk-world"><b>lisastepanov/east-west-silk-world</b></a><br><sub>East West Silk World; sample library for the Windows desktop; silk road instrument phrases, loop-based textures, and mu…</sub></td>
-<td align="right"><b>710</b></td>
+<td><img src="https://github.com/lopezgalina21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lopezgalina21/sqlwave-12"><b>lopezgalina21/sqlwave-12</b></a><br><sub>Sqlwave 12 is a SQL database management and query tool for Windows. Includes a visual query builder, schema comparison…</sub></td>
+<td align="right"><b>731</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 23 | ████████ | 5.7k | #3 <a href="https://github.com/sabuhish/fastapi-mail">sabuhish/fastapi-mail</a> |
 | C# | 9 | ███▏ | 898 | #19 <a href="https://github.com/TuralSuleymani/the-real-DDD-CQRS-CleanArchitecture">TuralSuleymani/the-real-DDD-CQRS-CleanA…</a> |
 | TypeScript | 8 | ██▊ | 7.0k | #1 <a href="https://github.com/al1abb/invoify">al1abb/invoify</a> |
-| Rust | 8 | ██▊ | 4.2k | #6 <a href="https://github.com/lopezgalina21/sqlwave-12">lopezgalina21/sqlwave-12</a> |
+| Rust | 8 | ██▊ | 4.3k | #6 <a href="https://github.com/lisastepanov/east-west-silk-world">lisastepanov/east-west-silk-world</a> |
 | No language detected | 8 | ██▊ | 873 | #22 <a href="https://github.com/Kenan2000/CDDA-Structured-Kenan-Modpack">Kenan2000/CDDA-Structured-Kenan-Modpack</a> |
 | Dart | 8 | ██▊ | 819 | #18 <a href="https://github.com/kamranbekirovyz/bunpod">kamranbekirovyz/bunpod</a> |
 | JavaScript | 8 | ██▊ | 413 | #53 <a href="https://github.com/Anrsgrl/resume-builder">Anrsgrl/resume-builder</a> |

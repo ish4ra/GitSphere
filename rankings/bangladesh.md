@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/nahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nahid/jsonq"><b>nahid/jsonq</b></a><br><sub>A PHP query builder for JSON</sub></td>
-<td align="right"><b>869</b></td>
+<td align="right"><b>867</b></td>
 <td align="right">101</td>
 <td>PHP</td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/shahedbd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahedbd/awesome-project-management"><b>shahedbd/awesome-project-management</b></a><br><sub>Awesome lists about Project Management interesting and useful topics.</sub></td>
 <td align="right"><b>827</b></td>
-<td align="right">181</td>
+<td align="right">182</td>
 <td>—</td>
 </tr>
 <tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/iamismile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamismile/web-dev-resources"><b>iamismile/web-dev-resources</b></a><br><sub>The complete web development resources you ever need. More than 150+ resources for your web development.</sub></td>
 <td align="right"><b>797</b></td>
-<td align="right">250</td>
+<td align="right">251</td>
 <td>—</td>
 </tr>
 <tr>
@@ -500,45 +500,45 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/priyarussell1989.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/priyarussell1989/east-west-ghostwriter"><b>priyarussell1989/east-west-ghostwriter</b></a><br><sub>East West Ghostwriter is a scoring tool from East West for Windows composers, pairing orchestral sample libraries with…</sub></td>
+<td align="right"><b>777</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/haxorbd"><b>htr-tech/haxorbd</b></a><br><sub>All in 1 Bangladeshi Facebook Cloner &#91; 7/8/9/10/11 DIGIT &#93;</sub></td>
 <td align="right"><b>772</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/pacifio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifio/flutter_apps"><b>pacifio/flutter&#95;apps</b></a><br><sub>A collection of beautiful apps using flutter , inspired by dribble or youtube UI projects :heart: :heart:</sub></td>
 <td align="right"><b>770</b></td>
 <td align="right">165</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/rajucs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajucs/shiporix-ai-engineering-toolkit"><b>rajucs/shiporix-ai-engineering-toolkit</b></a><br><sub>Shiporix: an open-source AI engineering toolkit with verified AI coding tool data, reusable prompts, agentic workflows,…</sub></td>
 <td align="right"><b>759</b></td>
 <td align="right">207</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/MBomb"><b>palahsu/MBomb</b></a><br><sub>MBomb(Gmail To Gmail) Mail Bombing! Send Unlimited Bombing!</sub></td>
 <td align="right"><b>752</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/anbuinfosec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anbuinfosec/wipwn"><b>anbuinfosec/wipwn</b></a><br><sub>A powerful, lightweight Wi-Fi penetration testing and security auditing toolkit designed for rooted Android devices run…</sub></td>
 <td align="right"><b>749</b></td>
 <td align="right">144</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><img src="https://github.com/priyarussell1989.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/priyarussell1989/east-west-ghostwriter"><b>priyarussell1989/east-west-ghostwriter</b></a><br><sub>East West Ghostwriter is a scoring tool from East West for Windows composers, pairing orchestral sample libraries with…</sub></td>
-<td align="right"><b>738</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -740,7 +740,7 @@
 | HTML | 7 | ██▊ | 31k | #1 <a href="https://github.com/htr-tech/zphisher">htr-tech/zphisher</a> |
 | Kotlin | 7 | ██▊ | 16k | #4 <a href="https://github.com/sudiptacmd/homedroid">sudiptacmd/homedroid</a> |
 | Shell | 4 | █▋ | 6.8k | #8 <a href="https://github.com/htr-tech/nexphisher">htr-tech/nexphisher</a> |
-| Rust | 4 | █▋ | 3.4k | #41 <a href="https://github.com/TriptoAfsin/plugged">TriptoAfsin/plugged</a> |
+| Rust | 4 | █▋ | 3.5k | #41 <a href="https://github.com/TriptoAfsin/plugged">TriptoAfsin/plugged</a> |
 | Go | 3 | █▎ | 4.5k | #19 <a href="https://github.com/thedevsaddam/gojsonq">thedevsaddam/gojsonq</a> |
 | Blade | 3 | █▎ | 4.3k | #18 <a href="https://github.com/Hasnayeen/invobook">Hasnayeen/invobook</a> |
 | Dart | 3 | █▎ | 3.7k | #20 <a href="https://github.com/ZhFahim/anchor">ZhFahim/anchor</a> |

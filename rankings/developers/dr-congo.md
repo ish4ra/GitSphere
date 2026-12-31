@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Mardo-k12"><img src="https://avatars.githubusercontent.com/u/193703333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardo-k12"><b>Mardo</b></a><br><sub>&#64;Mardo-k12</sub></td>
-<td align="right"><b>690</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">10</td>
 <td><sub>kinshasa</sub></td>
 </tr>

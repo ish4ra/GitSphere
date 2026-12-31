@@ -507,22 +507,22 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
+<td align="right"><b>899</b></td>
+<td align="right">163</td>
+<td>Emacs Lisp</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/1nikolas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1nikolas/play-integrity-checker-app"><b>1nikolas/play-integrity-checker-app</b></a><br><sub>Get info about your Device Integrity through the Play Intergrity API</sub></td>
 <td align="right"><b>899</b></td>
 <td align="right">105</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/daviwil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daviwil/dotfiles"><b>daviwil/dotfiles</b></a><br><sub>&#91;MIRROR&#93; The path to GNUrvana</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">163</td>
-<td>Emacs Lisp</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/dspinellis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dspinellis/git-issue"><b>dspinellis/git-issue</b></a><br><sub>Git-based decentralized issue management</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">75</td>
 <td>Shell</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/manoss96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manoss96/pregex"><b>manoss96/pregex</b></a><br><sub>PRegEx - Programmable Regular Expressions</sub></td>
-<td align="right"><b>857</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/homelab-00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/homelab-00/TranscriptionSuite"><b>homelab-00/TranscriptionSuite</b></a><br><sub>A fully local and private Speech-To-Text app, offering multiple model backends, diarization &amp; calendar mode - Available…</sub></td>
-<td align="right"><b>838</b></td>
+<td align="right"><b>841</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -563,22 +563,22 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/Mcompetitions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mcompetitions/M4-methods"><b>Mcompetitions/M4-methods</b></a><br><sub>Data, Benchmarks, and methods submitted to the M4 forecasting competition</sub></td>
+<td align="right"><b>817</b></td>
+<td align="right">310</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/withlogicco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/withlogicco/ceryx"><b>withlogicco/ceryx</b></a><br><sub>Rock-solid, blazing fast, programmable HTTP/S gateway with an API</sub></td>
 <td align="right"><b>817</b></td>
 <td align="right">146</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Mcompetitions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mcompetitions/M4-methods"><b>Mcompetitions/M4-methods</b></a><br><sub>Data, Benchmarks, and methods submitted to the M4 forecasting competition</sub></td>
-<td align="right"><b>816</b></td>
-<td align="right">310</td>
-<td>R</td>
-</tr>
-<tr>
 <td align="right">80</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE</b></a><br><sub>Raylib C++ Starter Template for VSCODE</sub></td>
-<td align="right"><b>814</b></td>
+<td align="right"><b>815</b></td>
 <td align="right">59</td>
 <td>C++</td>
 </tr>
@@ -754,7 +754,7 @@
 | Visual Basic .NET | 1 | ▌ | 2.3k | #35 <a href="https://github.com/AAndyProgram/SCrawler">AAndyProgram/SCrawler</a> |
 | TeX | 1 | ▌ | 1.3k | #48 <a href="https://github.com/dspinellis/latex-advice">dspinellis/latex-advice</a> |
 | Makefile | 1 | ▌ | 835 | #77 <a href="https://github.com/gakonst/solidity-book">gakonst/solidity-book</a> |
-| R | 1 | ▌ | 816 | #79 <a href="https://github.com/Mcompetitions/M4-methods">Mcompetitions/M4-methods</a> |
+| R | 1 | ▌ | 817 | #78 <a href="https://github.com/Mcompetitions/M4-methods">Mcompetitions/M4-methods</a> |
 | Vala | 1 | ▌ | 767 | #86 <a href="https://github.com/GeopJr/Tuba">GeopJr/Tuba</a> |
 | Vim Script | 1 | ▌ | 764 | #87 <a href="https://github.com/z4p5a9/blamer.nvim">z4p5a9/blamer.nvim</a> |
 | C# | 1 | ▌ | 730 | #93 <a href="https://github.com/abatsakidis/PDFDeSecure">abatsakidis/PDFDeSecure</a> |

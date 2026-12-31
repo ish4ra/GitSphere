@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/zernonia"><img src="https://avatars.githubusercontent.com/u/59365435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zernonia"><b>zernonia</b></a><br><sub>&#64;zernonia</sub></td>
 <td align="right"><b>963</b></td>
-<td align="right">75</td>
+<td align="right">80</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sanikkenway"><img src="https://avatars.githubusercontent.com/u/5909692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanikkenway"><b>Nik Saiful Anuar</b></a><br><sub>&#64;sanikkenway</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>856</b></td>
 <td align="right">19</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/pearlxcore"><img src="https://avatars.githubusercontent.com/u/36906814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pearlxcore"><b>Izat Emir</b></a><br><sub>&#64;pearlxcore</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">68</td>
 <td><sub>Seremban, Negeri Sembilan</sub></td>
 </tr>
@@ -865,7 +865,7 @@
 | 231 | [Wan Azims](https://github.com/AzimsTech) <sub>&#64;AzimsTech</sub> | **87** | 45 | <sub>Malaysia</sub> |
 | 232 | [KenFai](https://github.com/kenfai) <sub>&#64;kenfai</sub> | **87** | 28 | <sub>Malaysia</sub> |
 | 233 | [Denjhang Liu](https://github.com/denjhang) <sub>&#64;denjhang</sub> | **86** | 1,104 | <sub>Kuala Lumpur, Federal Territory…</sub> |
-| 234 | [Amjad Alsharafi](https://github.com/Amjad50) <sub>&#64;Amjad50</sub> | **86** | 109 | <sub>Malaysia</sub> |
+| 234 | [Amjad Alsharafi](https://github.com/Amjad50) <sub>&#64;Amjad50</sub> | **86** | 111 | <sub>Malaysia</sub> |
 | 235 | [MANZA](https://github.com/zaimanza) <sub>&#64;zaimanza</sub> | **86** | 78 | <sub>Malaysia</sub> |
 | 236 | [Jerry Chong](https://github.com/jerrychong25) <sub>&#64;jerrychong25</sub> | **86** | 42 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 237 | [RoslanWahab](https://github.com/RoslanWahab) <sub>&#64;RoslanWahab</sub> | **86** | 7 | <sub>Malaysia</sub> |
@@ -969,7 +969,7 @@
 | 327 | [Wan Nor Arifin](https://github.com/wnarifin) <sub>&#64;wnarifin</sub> | **64** | 34 | <sub>Malaysia</sub> |
 | 328 | [Zackry Rosli](https://github.com/zekr89) <sub>&#64;zekr89</sub> | **64** | 23 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 329 | [syafiq faiz](https://github.com/syafiqfaiz) <sub>&#64;syafiqfaiz</sub> | **63** | 128 | <sub>kajang, selangor, malaysia</sub> |
-| 330 | [Muhammad Hamizi Jaminan](https://github.com/hymns) <sub>&#64;hymns</sub> | **63** | 113 | <sub>Johor, Malaysia</sub> |
+| 330 | [Muhammad Hamizi Jaminan](https://github.com/hymns) <sub>&#64;hymns</sub> | **63** | 115 | <sub>Johor, Malaysia</sub> |
 | 331 | [Shahadan Bin Saad](https://github.com/addff) <sub>&#64;addff</sub> | **63** | 34 | <sub>Jasin, Malaysia</sub> |
 | 332 | [Tee Ming](https://github.com/teemingc) <sub>&#64;teemingc</sub> | **62** | 148 | <sub>Malaysia</sub> |
 | 333 | [Dafne Kiyui](https://github.com/kiyui) <sub>&#64;kiyui</sub> | **62** | 108 | <sub>Sarawak, Malaysia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

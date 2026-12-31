@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/andreasjansson"><img src="https://avatars.githubusercontent.com/u/713993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasjansson"><b>Andreas Jansson</b></a><br><sub>&#64;andreasjansson</sub></td>
-<td align="right"><b>1,023</b></td>
+<td align="right"><b>1,024</b></td>
 <td align="right">230</td>
 <td><sub>Uddevalla, Sweden</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/kushaldas"><img src="https://avatars.githubusercontent.com/u/272303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kushaldas"><b>Kushal Das</b></a><br><sub>&#64;kushaldas</sub></td>
-<td align="right"><b>962</b></td>
+<td align="right"><b>961</b></td>
 <td align="right">233</td>
 <td><sub>Stockholm</sub></td>
 </tr>
@@ -494,14 +494,14 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/koreyspace"><img src="https://avatars.githubusercontent.com/u/7462909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koreyspace"><b>Korey Stegared-Pace</b></a><br><sub>&#64;koreyspace</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">88</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/thmsgbrt"><img src="https://avatars.githubusercontent.com/u/16786906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thmsgbrt"><b>Thomas Guibert</b></a><br><sub>&#64;thmsgbrt</sub></td>
-<td align="right"><b>900</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">25</td>
 <td><sub>Stockholm</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/fu5ha"><img src="https://avatars.githubusercontent.com/u/887711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fu5ha"><b>Gray Olson</b></a><br><sub>&#64;fu5ha</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>892</b></td>
 <td align="right">122</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/glrodasz"><img src="https://avatars.githubusercontent.com/u/1431663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glrodasz"><b>Guillermo Rodas</b></a><br><sub>&#64;glrodasz</sub></td>
-<td align="right"><b>854</b></td>
+<td align="right"><b>853</b></td>
 <td align="right">124</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/isveckrali"><img src="https://avatars.githubusercontent.com/u/19333878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isveckrali"><b>Mehmet Can Seyhan</b></a><br><sub>&#64;isveckrali</sub></td>
-<td align="right"><b>846</b></td>
+<td align="right"><b>847</b></td>
 <td align="right">29</td>
 <td><sub>Stockholm</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/CloudyPadmal"><img src="https://avatars.githubusercontent.com/u/14261304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CloudyPadmal"><b>Padmal</b></a><br><sub>&#64;CloudyPadmal</sub></td>
-<td align="right"><b>799</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">144</td>
 <td><sub>Sweden</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/owickstrom"><img src="https://avatars.githubusercontent.com/u/1464328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/owickstrom"><b>Oskar Wickström</b></a><br><sub>&#64;owickstrom</sub></td>
-<td align="right"><b>711</b></td>
+<td align="right"><b>712</b></td>
 <td align="right">112</td>
 <td><sub>Sweden</sub></td>
 </tr>
@@ -915,7 +915,7 @@
 | 273 | [Andreas Håkansson](https://github.com/thecodejunkie) <sub>&#64;thecodejunkie</sub> | **297** | 72 | <sub>Helsingborg, Sweden</sub> |
 | 274 | [Jens Bergensten](https://github.com/jebox) <sub>&#64;jebox</sub> | **296** | 0 | <sub>Stockholm, Sweden</sub> |
 | 275 | [Alexander Agnarson](https://github.com/AlxMedia) <sub>&#64;AlxMedia</sub> | **295** | 56 | <sub>Sweden, Planet Earth</sub> |
-| 276 | [Mikael Vesavuori](https://github.com/mikaelvesavuori) <sub>&#64;mikaelvesavuori</sub> | **292** | 277 | <sub>Göteborg, Sweden</sub> |
+| 276 | [Mikael Vesavuori](https://github.com/mikaelvesavuori) <sub>&#64;mikaelvesavuori</sub> | **293** | 277 | <sub>Göteborg, Sweden</sub> |
 | 277 | [Beici Liang](https://github.com/beiciliang) <sub>&#64;beiciliang</sub> | **292** | 16 | <sub>Stockholm, Sweden</sub> |
 | 278 | [Dmytro Lytovchenko](https://github.com/kvakvs) <sub>&#64;kvakvs</sub> | **291** | 75 | <sub>Stockholm, Sweden</sub> |
 | 279 | [Esben Jannik Bjerrum](https://github.com/EBjerrum) <sub>&#64;EBjerrum</sub> | **291** | 44 | <sub>Sweden</sub> |
@@ -1368,12 +1368,12 @@
 | 718 | [Mattias](https://github.com/lassekongo83) <sub>&#64;lassekongo83</sub> | **132** | 21 | <sub>Sweden</sub> |
 | 719 | [Carl Hörberg](https://github.com/carlhoerberg) <sub>&#64;carlhoerberg</sub> | **131** | 134 | <sub>Sweden</sub> |
 | 720 | [Gunnar Grosch](https://github.com/gunnargrosch) <sub>&#64;gunnargrosch</sub> | **131** | 65 | <sub>Karlstad, Sweden</sub> |
-| 721 | [Fredrik Burmester](https://github.com/fredrikburmester) <sub>&#64;fredrikburmester</sub> | **131** | 52 | <sub>Sweden</sub> |
-| 722 | [Alek Åström](https://github.com/MrAlek) <sub>&#64;MrAlek</sub> | **131** | 51 | <sub>Stockholm, Sweden</sub> |
-| 723 | [Tobias Blomberg](https://github.com/sm0svx) <sub>&#64;sm0svx</sub> | **131** | 19 | <sub>Sweden</sub> |
-| 724 | [ßalazs €lhart](https://github.com/elh-art) <sub>&#64;elh-art</sub> | **131** | 13 | <sub>Jönköping</sub> |
-| 725 | [Leonard Gram](https://github.com/xlson) <sub>&#64;xlson</sub> | **131** | 13 | <sub>Stockholm, Sweden</sub> |
-| 726 | [Hexagon](https://github.com/Hexagon) <sub>&#64;Hexagon</sub> | **130** | 136 | <sub>Sweden</sub> |
+| 721 | [Alek Åström](https://github.com/MrAlek) <sub>&#64;MrAlek</sub> | **131** | 51 | <sub>Stockholm, Sweden</sub> |
+| 722 | [Tobias Blomberg](https://github.com/sm0svx) <sub>&#64;sm0svx</sub> | **131** | 19 | <sub>Sweden</sub> |
+| 723 | [ßalazs €lhart](https://github.com/elh-art) <sub>&#64;elh-art</sub> | **131** | 13 | <sub>Jönköping</sub> |
+| 724 | [Leonard Gram](https://github.com/xlson) <sub>&#64;xlson</sub> | **131** | 13 | <sub>Stockholm, Sweden</sub> |
+| 725 | [Hexagon](https://github.com/Hexagon) <sub>&#64;Hexagon</sub> | **130** | 136 | <sub>Sweden</sub> |
+| 726 | [Fredrik Burmester](https://github.com/fredrikburmester) <sub>&#64;fredrikburmester</sub> | **130** | 52 | <sub>Sweden</sub> |
 | 727 | [Marcus Efraimsson](https://github.com/marefr) <sub>&#64;marefr</sub> | **130** | 38 | <sub>Sweden</sub> |
 | 728 | [Kalle Persson](https://github.com/kallepersson) <sub>&#64;kallepersson</sub> | **130** | 0 | <sub>Stockholm</sub> |
 | 729 | [Olof Lagerkvist (LTRData)](https://github.com/Olof-Lagerkvist) <sub>&#64;Olof-Lagerkvist</sub> | **130** | 0 | <sub>Borås, Sweden</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

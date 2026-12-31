@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/StudioFast5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StudioFast5/steinberg-retrologue-2"><b>StudioFast5/steinberg-retrologue-2</b></a><br><sub>Steinberg Retrologue 2 delivers the company&#39;s analog-modeling synthesizer for Windows music producers, with three oscil…</sub></td>
+<td align="right"><b>770</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/fmind.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fmind/mlops-coding-course"><b>fmind/mlops-coding-course</b></a><br><sub>Learn how to create, develop, and maintain a state-of-the-art MLOps code base</sub></td>
 <td align="right"><b>749</b></td>
 <td align="right">131</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/StudioFast5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StudioFast5/steinberg-retrologue-2"><b>StudioFast5/steinberg-retrologue-2</b></a><br><sub>Steinberg Retrologue 2 delivers the company&#39;s analog-modeling synthesizer for Windows music producers, with three oscil…</sub></td>
-<td align="right"><b>741</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">24</td>

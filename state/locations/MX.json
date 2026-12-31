@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:ffae17a9"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Mexico","kind":"users","queue":[{"metric":[0,0],"created":["2026-09-02T13:55:35Z","2026-09-29T21:34:12Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2026-08-06T06:16:56Z","2026-09-02T13:55:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2026-04-18T23:42:23Z","2026-08-06T06:16:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-12T10:33:16Z","2026-04-18T23:42:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-02T08:15:03Z","2025-09-12T10:33:15Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:38:37Z","2024-07-02T08:15:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:25:45Z","2022-02-09T03:38:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:28.864Z","stats":{"splits":60,"leaves":53,"pages":474}},
+"active": {"term":"Mexico","kind":"users","queue":[{"metric":[0,0],"created":["2026-09-02T13:55:35Z","2026-09-29T21:34:12Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,0],"created":["2026-08-06T06:16:56Z","2026-09-02T13:55:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2026-04-18T23:42:23Z","2026-08-06T06:16:55Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-12T10:33:16Z","2026-04-18T23:42:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-02T08:15:03Z","2025-09-12T10:33:15Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:38:37Z","2024-07-02T08:15:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:25:45Z","2022-02-09T03:38:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:28.864Z","stats":{"splits":60,"leaves":53,"pages":480}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":534,"pages":474,"accounts":22037},
+"stats": {"requests":540,"pages":480,"accounts":22337},
 "updatedAt": "2026-11-23T12:51:28.864Z"
 }

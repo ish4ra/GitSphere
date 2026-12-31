@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/carolinabentresca"><img src="https://avatars.githubusercontent.com/u/88462536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carolinabentresca"><b>Carolina Bentresca</b></a><br><sub>&#64;carolinabentresca</sub></td>
-<td align="right"><b>1,146</b></td>
+<td align="right"><b>1,145</b></td>
 <td align="right">0</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MarianoVilla"><img src="https://avatars.githubusercontent.com/u/44660612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarianoVilla"><b>Mariano Villa</b></a><br><sub>&#64;MarianoVilla</sub></td>
-<td align="right"><b>1,042</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">45</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/dacap"><img src="https://avatars.githubusercontent.com/u/39654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dacap"><b>David Capello</b></a><br><sub>&#64;dacap</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,015</b></td>
 <td align="right">153</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/dgfigueroa29"><img src="https://avatars.githubusercontent.com/u/19398268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgfigueroa29"><b>David Figueroa</b></a><br><sub>&#64;dgfigueroa29</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>888</b></td>
 <td align="right">27</td>
 <td><sub>Mendoza, Argentina</sub></td>
 </tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/fedebayer"><img src="https://avatars.githubusercontent.com/u/89879671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedebayer"><b>Fedebayer</b></a><br><sub>&#64;fedebayer</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">25</td>
 <td><sub>Tandil, Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/palonza"><img src="https://avatars.githubusercontent.com/u/192836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/palonza"><b>Jоsé P. Alоnza</b></a><br><sub>&#64;palonza</sub></td>
-<td align="right"><b>700</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">87</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>

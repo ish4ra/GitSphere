@@ -164,24 +164,24 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/loudcorequiet1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loudcorequiet1985/chaos-vray-6-for-cinema-4d"><b>loudcorequiet1985/chaos-vray-6-for-cinema-4d</b></a><br><sub>Chaos Vray 6 for Cinema 4D is a rendering engine that produces photorealistic images and animations inside Cinema 4D on…</sub></td>
+<td align="right"><b>770</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/akalongman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akalongman/sublimetext-codeformatter"><b>akalongman/sublimetext-codeformatter</b></a><br><sub>Code Formatter plugin for ST2/ST3</sub></td>
 <td align="right"><b>768</b></td>
 <td align="right">124</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">106</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/loudcorequiet1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loudcorequiet1985/chaos-vray-6-for-cinema-4d"><b>loudcorequiet1985/chaos-vray-6-for-cinema-4d</b></a><br><sub>Chaos Vray 6 for Cinema 4D is a rendering engine that produces photorealistic images and animations inside Cinema 4D on…</sub></td>
-<td align="right"><b>735</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">24</td>

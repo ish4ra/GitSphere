@@ -45,29 +45,29 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/heinodendal"><img src="https://avatars.githubusercontent.com/u/98295046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinodendal"><b>Hein Odendal</b></a><br><sub>&#64;heinodendal</sub></td>
-<td align="right"><b>936</b></td>
-<td align="right">21</td>
-<td><sub>Tbilisi, Georgia</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>944</b></td>
 <td align="right">26</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
+<td align="right">5</td>
+<td><a href="https://github.com/heinodendal"><img src="https://avatars.githubusercontent.com/u/98295046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinodendal"><b>Hein Odendal</b></a><br><sub>&#64;heinodendal</sub></td>
+<td align="right"><b>935</b></td>
+<td align="right">21</td>
+<td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
 <td align="right">6</td>
 <td><a href="https://github.com/dachi-khelashvili"><img src="https://avatars.githubusercontent.com/u/147818014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dachi-khelashvili"><b>Dachi Khelashvili</b></a><br><sub>&#64;dachi-khelashvili</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">24</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/muladz3gio"><img src="https://avatars.githubusercontent.com/u/153388774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muladz3gio"><b>muladz3gio</b></a><br><sub>&#64;muladz3gio</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">14</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,195 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 119 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

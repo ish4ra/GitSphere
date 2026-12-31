@@ -29,7 +29,7 @@
   {"rank":20,"id":"MDQ6VXNlcjUwNDk1OTA=","login":"asaskevich","name":"Aliaksei (Alex) Saskevich","url":"https://github.com/asaskevich","avatarUrl":"https://avatars.githubusercontent.com/u/5049590?s=80&v=4","followers":186,"publicRepos":26,"location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":21,"id":"MDQ6VXNlcjcxMTU4MDQ=","login":"dillidon","name":"RV","url":"https://github.com/dillidon","avatarUrl":"https://avatars.githubusercontent.com/u/7115804?s=80&v=4","followers":185,"publicRepos":14,"location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":22,"id":"MDQ6VXNlcjU4ODA0NDg=","login":"Cvazer","name":"Cvazer","url":"https://github.com/Cvazer","avatarUrl":"https://avatars.githubusercontent.com/u/5880448?s=80&v=4","followers":184,"publicRepos":11,"location":"Belarus, Minsk","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":23,"id":"MDQ6VXNlcjY2NDQzMjIy","login":"Duff89","name":"Serhey Davydovich","url":"https://github.com/Duff89","avatarUrl":"https://avatars.githubusercontent.com/u/66443222?s=80&v=4","followers":182,"publicRepos":21,"location":"Brest Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":23,"id":"MDQ6VXNlcjY2NDQzMjIy","login":"Duff89","name":"Serhey Davydovich","url":"https://github.com/Duff89","avatarUrl":"https://avatars.githubusercontent.com/u/66443222?s=80&v=4","followers":182,"publicRepos":21,"location":"Brest Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":24,"id":"U_kgDODg0qVw","login":"iskaldobro","name":"Iskal Dobro","url":"https://github.com/iskaldobro","avatarUrl":"https://avatars.githubusercontent.com/u/235743831?s=80&v=4","followers":182,"publicRepos":10,"location":"Homieĺ","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":25,"id":"MDQ6VXNlcjcwNTA4MTMy","login":"burakovski","name":"Siarhei Burakouski","url":"https://github.com/burakovski","avatarUrl":"https://avatars.githubusercontent.com/u/70508132?s=80&v=4","followers":169,"publicRepos":6,"location":"Belarus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":26,"id":"MDQ6VXNlcjYzOTc5MjE4","login":"alexzhirkevich","name":"Alexander Zhirkevich","url":"https://github.com/alexzhirkevich","avatarUrl":"https://avatars.githubusercontent.com/u/63979218?s=80&v=4","followers":164,"publicRepos":21,"location":"Belarus, Minsk","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBy1i-Q","login":"VladislavMitskevich","name":"Vladislav Mitskevich","url":"https://github.com/VladislavMitskevich","avatarUrl":"https://avatars.githubusercontent.com/u/120414969?s=80&v=4","followers":9,"publicRepos":10,"location":"Belarus, Minsk","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjIzNTM3OTA=","login":"andreichuk","name":"Cyril Andreichuk","url":"https://github.com/andreichuk","avatarUrl":"https://avatars.githubusercontent.com/u/2353790?s=80&v=4","followers":9,"publicRepos":9,"location":"Lida, Belarus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "c08dfe979d0592f6",
-"updatedAt": "2026-12-31T12:11:29.062Z",
+"contentHash": "27ab6b3b9ebef04e",
+"updatedAt": "2026-12-31T12:55:35.684Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T12:11:29.062Z"
+"generatedAt": "2026-12-31T12:55:35.684Z"
 }

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst</sub></td>
-<td align="right"><b>5,744</b></td>
+<td align="right"><b>5,745</b></td>
 <td align="right">330</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/dspinellis"><img src="https://avatars.githubusercontent.com/u/1212716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dspinellis"><b>Diomidis Spinellis</b></a><br><sub>&#64;dspinellis</sub></td>
-<td align="right"><b>1,709</b></td>
+<td align="right"><b>1,710</b></td>
 <td align="right">190</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis</sub></td>
 <td align="right"><b>955</b></td>
-<td align="right">312</td>
+<td align="right">314</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/gr33kurious"><img src="https://avatars.githubusercontent.com/u/187106256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gr33kurious"><b>Nikolaï Korolkov</b></a><br><sub>&#64;gr33kurious</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">8</td>
 <td><sub>Ioannina (Ελλάδα)</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Mcompetitions"><img src="https://avatars.githubusercontent.com/u/34742435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mcompetitions"><b>M Forecasting Competitions</b></a><br><sub>&#64;Mcompetitions</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>754</b></td>
 <td align="right">3</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/stevsharp"><img src="https://avatars.githubusercontent.com/u/1948318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevsharp"><b>Spyros Ponaris</b></a><br><sub>&#64;stevsharp</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">134</td>
 <td><sub>Athens Greece</sub></td>
 </tr>
@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/cyb3rmik3"><img src="https://avatars.githubusercontent.com/u/17883354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyb3rmik3"><b>Michalis Michalos</b></a><br><sub>&#64;cyb3rmik3</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">24</td>
-<td><sub>Greece</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/Kyriakos-Georgiopoulos"><img src="https://avatars.githubusercontent.com/u/160638587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kyriakos-Georgiopoulos"><b>Kyriakos Georgiopoulos</b></a><br><sub>&#64;Kyriakos-Georgiopoulos</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">6</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/maxbyz"><img src="https://avatars.githubusercontent.com/u/13717208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxbyz"><b>Gkoran Stoilkovits</b></a><br><sub>&#64;maxbyz</sub></td>
 <td align="right"><b>379</b></td>
 <td align="right">1,528</td>
 <td><sub>Porto Heli, GREECE</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/cyb3rmik3"><img src="https://avatars.githubusercontent.com/u/17883354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyb3rmik3"><b>Michalis Michalos</b></a><br><sub>&#64;cyb3rmik3</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">24</td>
+<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -896,8 +896,8 @@
 | 254 | [Ilias Koukovinis](https://github.com/Koukobin) <sub>&#64;Koukobin</sub> | **98** | 1 | <sub>Greece</sub> |
 | 255 | [Panagiotis Drakatos](https://github.com/PanagiotisDrakatos) <sub>&#64;PanagiotisDrakatos</sub> | **97** | 34 | <sub>Greece</sub> |
 | 256 | [Panagiotis Papaemmanouil](https://github.com/papaemman) <sub>&#64;papaemman</sub> | **97** | 18 | <sub>Thessaloniki, Greece</sub> |
-| 257 | [Nikolas Spiridakis](https://github.com/1nikolas) <sub>&#64;1nikolas</sub> | **97** | 16 | <sub>Heraklion, Greece</sub> |
-| 258 | [Tasos Bekos](https://github.com/bekos) <sub>&#64;bekos</sub> | **97** | 9 | <sub>Greece</sub> |
+| 257 | [Tasos Bekos](https://github.com/bekos) <sub>&#64;bekos</sub> | **97** | 9 | <sub>Greece</sub> |
+| 258 | [Nikolas Spiridakis](https://github.com/1nikolas) <sub>&#64;1nikolas</sub> | **96** | 16 | <sub>Heraklion, Greece</sub> |
 | 259 | [Antonios Tsolis](https://github.com/Alamot) <sub>&#64;Alamot</sub> | **96** | 13 | <sub>Greece</sub> |
 | 260 | [Tassos Koutsovassilis](https://github.com/tkouts) <sub>&#64;tkouts</sub> | **96** | 9 | <sub>Athens, Greece</sub> |
 | 261 | [Michael Dobekidis](https://github.com/netgfx) <sub>&#64;netgfx</sub> | **95** | 148 | <sub>Greece</sub> |

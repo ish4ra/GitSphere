@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jorneycr"><img src="https://avatars.githubusercontent.com/u/30164447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jorneycr"><b>Jorney Lopez</b></a><br><sub>&#64;jorneycr</sub></td>
-<td align="right"><b>767</b></td>
+<td align="right"><b>766</b></td>
 <td align="right">111</td>
 <td><sub>Costa Rica</sub></td>
 </tr>

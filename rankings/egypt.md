@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
-<td align="right"><b>869</b></td>
+<td align="right"><b>874</b></td>
 <td align="right">93</td>
 <td>Rust</td>
 </tr>
@@ -480,51 +480,51 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/bakrianoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bakrianoo/mini-rag"><b>bakrianoo/mini-rag</b></a><br><sub>An Educational Project (step by step) to teach how to build a production-ready app for RAG application.</sub></td>
-<td align="right"><b>793</b></td>
-<td align="right">356</td>
+<td align="right"><b>792</b></td>
+<td align="right">359</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/AmberLiang36.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmberLiang36/3d-slicer"><b>AmberLiang36/3d-slicer</b></a><br><sub>3D Slicer; open-source medical image computing platform for Windows desktop; DICOM import, segmentation, 3D volume rend…</sub></td>
+<td align="right"><b>781</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/anycost-gan"><b>mit-han-lab/anycost-gan</b></a><br><sub>&#91;CVPR 2021&#93; Anycost GANs for Interactive Image Synthesis and Editing</sub></td>
 <td align="right"><b>778</b></td>
 <td align="right">98</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/mohyware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohyware/clip-js"><b>mohyware/clip-js</b></a><br><sub>online video editor built with nextjs, remotion and ffmpeg (web assembly port) for render.</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">97</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/alash3al.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alash3al/stash"><b>alash3al/stash</b></a><br><sub>Stash — persistent memory layer for AI agents. Episodes, facts, and working context stored in Postgres. MCP server incl…</sub></td>
 <td align="right"><b>772</b></td>
 <td align="right">46</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/A-Hemeda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/A-Hemeda/Remote-Jobs-List"><b>A-Hemeda/Remote-Jobs-List</b></a></td>
 <td align="right"><b>757</b></td>
 <td align="right">45</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/mnist_challenge"><b>MadryLab/mnist&#95;challenge</b></a><br><sub>A challenge to explore adversarial robustness of neural networks on MNIST.</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">178</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/AmberLiang36.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmberLiang36/3d-slicer"><b>AmberLiang36/3d-slicer</b></a><br><sub>3D Slicer; open-source medical image computing platform for Windows desktop; DICOM import, segmentation, 3D volume rend…</sub></td>
-<td align="right"><b>742</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>

@@ -123,22 +123,22 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/image-template"><b>ublue-os/image-template</b></a><br><sub>Build your own custom Universal Blue Image!</sub></td>
-<td align="right"><b>910</b></td>
-<td align="right">197</td>
+<td align="right"><b>908</b></td>
+<td align="right">196</td>
 <td>Just</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>874</b></td>
-<td align="right">74</td>
+<td align="right"><b>876</b></td>
+<td align="right">75</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/state-machines.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/state-machines/state_machines"><b>state-machines/state&#95;machines</b></a><br><sub>Adds support for creating state machines for attributes on any Ruby class</sub></td>
-<td align="right"><b>870</b></td>
-<td align="right">101</td>
+<td align="right"><b>869</b></td>
+<td align="right">102</td>
 <td>Ruby</td>
 </tr>
 <tr>

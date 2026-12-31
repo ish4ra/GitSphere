@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/svlandeg"><img src="https://avatars.githubusercontent.com/u/8796347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svlandeg"><b>Sofie Van Landeghem</b></a><br><sub>&#64;svlandeg</sub></td>
-<td align="right"><b>1,010</b></td>
+<td align="right"><b>1,013</b></td>
 <td align="right">180</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoviDeCroock"><b>Jovi De Croock</b></a><br><sub>&#64;JoviDeCroock</sub></td>
-<td align="right"><b>785</b></td>
+<td align="right"><b>786</b></td>
 <td align="right">308</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/burtenshaw"><img src="https://avatars.githubusercontent.com/u/19620375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burtenshaw"><b>burtenshaw</b></a><br><sub>&#64;burtenshaw</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">96</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/cr0hn"><img src="https://avatars.githubusercontent.com/u/4076390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cr0hn"><b>Daniel Alfocea</b></a><br><sub>&#64;cr0hn</sub></td>
 <td align="right"><b>717</b></td>
-<td align="right">187</td>
+<td align="right">189</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -1044,12 +1044,12 @@
 | 402 | [Jan Aerts](https://github.com/jandot) <sub>&#64;jandot</sub> | **110** | 58 | <sub>Hasselt, Belgium</sub> |
 | 403 | [Matthias Vandermaesen](https://github.com/netsensei) <sub>&#64;netsensei</sub> | **110** | 41 | <sub>Bruges, Belgium</sub> |
 | 404 | [Jon Sneyers](https://github.com/jonsneyers) <sub>&#64;jonsneyers</sub> | **110** | 28 | <sub>Brussels, Belgium</sub> |
-| 405 | [Lionel Brouyère](https://github.com/luckylyk) <sub>&#64;luckylyk</sub> | **110** | 13 | <sub>Brussels</sub> |
-| 406 | [Nicolas Évrard](https://github.com/nicoe) <sub>&#64;nicoe</sub> | **109** | 78 | <sub>Liège, Belgium</sub> |
-| 407 | [Pieter Hoste](https://github.com/hostep) <sub>&#64;hostep</sub> | **109** | 66 | <sub>Kapelle-op-den-Bos, Belgium</sub> |
-| 408 | [Stijn Sanders](https://github.com/stijnsanders) <sub>&#64;stijnsanders</sub> | **109** | 27 | <sub>Gentbrugge, Belgium</sub> |
-| 409 | [Bruno Stuyts](https://github.com/snakesonabrain) <sub>&#64;snakesonabrain</sub> | **109** | 23 | <sub>Belgium</sub> |
-| 410 | [AneryCoft](https://github.com/AneryCoft) <sub>&#64;AneryCoft</sub> | **109** | 18 | <sub>Brussels, Belgium</sub> |
+| 405 | [AneryCoft](https://github.com/AneryCoft) <sub>&#64;AneryCoft</sub> | **110** | 18 | <sub>Brussels, Belgium</sub> |
+| 406 | [Lionel Brouyère](https://github.com/luckylyk) <sub>&#64;luckylyk</sub> | **110** | 13 | <sub>Brussels</sub> |
+| 407 | [Nicolas Évrard](https://github.com/nicoe) <sub>&#64;nicoe</sub> | **109** | 78 | <sub>Liège, Belgium</sub> |
+| 408 | [Pieter Hoste](https://github.com/hostep) <sub>&#64;hostep</sub> | **109** | 66 | <sub>Kapelle-op-den-Bos, Belgium</sub> |
+| 409 | [Stijn Sanders](https://github.com/stijnsanders) <sub>&#64;stijnsanders</sub> | **109** | 27 | <sub>Gentbrugge, Belgium</sub> |
+| 410 | [Bruno Stuyts](https://github.com/snakesonabrain) <sub>&#64;snakesonabrain</sub> | **109** | 23 | <sub>Belgium</sub> |
 | 411 | [Bond-009](https://github.com/Bond-009) <sub>&#64;Bond-009</sub> | **108** | 66 | <sub>Belgium</sub> |
 | 412 | [Johan Degraeve](https://github.com/JohanDegraeve) <sub>&#64;JohanDegraeve</sub> | **108** | 34 | <sub>Belgium</sub> |
 | 413 | [Andy Vandijck](https://github.com/andyvand) <sub>&#64;andyvand</sub> | **107** | 667 | <sub>Belgium</sub> |

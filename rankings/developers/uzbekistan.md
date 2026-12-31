@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Zuhriddin2010"><img src="https://avatars.githubusercontent.com/u/233602085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zuhriddin2010"><b>zuhriddin</b></a><br><sub>&#64;Zuhriddin2010</sub></td>
-<td align="right"><b>993</b></td>
+<td align="right"><b>998</b></td>
 <td align="right">192</td>
 <td><sub>uzbekistan</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/NazarovAsadbek"><img src="https://avatars.githubusercontent.com/u/66946049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazarovAsadbek"><b>NazarovAsadbek</b></a><br><sub>&#64;NazarovAsadbek</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>889</b></td>
 <td align="right">27</td>
 <td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>

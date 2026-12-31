@@ -767,17 +767,17 @@
 | 133 | [Kelly HANTAN](https://github.com/6fried) <sub>&#64;6fried</sub> | **16** | 57 | <sub>Akassato, Benin</sub> |
 | 134 | [Romuald DANSOU](https://github.com/inromualdo) <sub>&#64;inromualdo</sub> | **16** | 55 | <sub>Cotonou BENIN</sub> |
 | 135 | [Jules ADONSI](https://github.com/julesadonsi) <sub>&#64;julesadonsi</sub> | **16** | 33 | <sub>Benin, Cotonou</sub> |
-| 136 | [Juste Kocou](https://github.com/justekc24) <sub>&#64;justekc24</sub> | **16** | 25 | <sub>Cotonou, Bénin</sub> |
-| 137 | [NOUTEHOUE David](https://github.com/davidnoutehoue) <sub>&#64;davidnoutehoue</sub> | **16** | 5 | <sub>COTONOU, BENIN</sub> |
-| 138 | [ruffinh22](https://github.com/ruffinh22) <sub>&#64;ruffinh22</sub> | **15** | 83 | <sub>Cotonou, Benin</sub> |
-| 139 | [Bamos](https://github.com/bmsgdev) <sub>&#64;bmsgdev</sub> | **15** | 74 | <sub>Cotonou, Bénin</sub> |
-| 140 | [Nazif Barassounon](https://github.com/nazifbara) <sub>&#64;nazifbara</sub> | **15** | 51 | <sub>Benin, Abomey-Calavi</sub> |
-| 141 | [SAGBO Aimé](https://github.com/Goldy98) <sub>&#64;Goldy98</sub> | **15** | 46 | <sub>Abomey-calavi, Benin</sub> |
-| 142 | [Kévin Yéboah ASIEDU](https://github.com/asiedu-kev) <sub>&#64;asiedu-kev</sub> | **15** | 38 | <sub>Cotonou, Bénin</sub> |
-| 143 | [sitsofecode](https://github.com/sitsofecode) <sub>&#64;sitsofecode</sub> | **15** | 35 | <sub>Cotonou , Littoral , Benin</sub> |
-| 144 | [Ariel AHOGNISSE](https://github.com/arielcarmen) <sub>&#64;arielcarmen</sub> | **15** | 32 | <sub>Benin</sub> |
-| 145 | [Béryl HOUESSOU](https://github.com/beryl452) <sub>&#64;beryl452</sub> | **15** | 29 | <sub>Cotonou, Bénin</sub> |
-| 146 | [DOSSA Sèdjro Marc Gaby](https://github.com/MarcSmg) <sub>&#64;MarcSmg</sub> | **15** | 29 | <sub>Cotonou - Benin</sub> |
+| 136 | [DOSSA Sèdjro Marc Gaby](https://github.com/MarcSmg) <sub>&#64;MarcSmg</sub> | **16** | 29 | <sub>Cotonou - Benin</sub> |
+| 137 | [Juste Kocou](https://github.com/justekc24) <sub>&#64;justekc24</sub> | **16** | 25 | <sub>Cotonou, Bénin</sub> |
+| 138 | [NOUTEHOUE David](https://github.com/davidnoutehoue) <sub>&#64;davidnoutehoue</sub> | **16** | 5 | <sub>COTONOU, BENIN</sub> |
+| 139 | [ruffinh22](https://github.com/ruffinh22) <sub>&#64;ruffinh22</sub> | **15** | 83 | <sub>Cotonou, Benin</sub> |
+| 140 | [Bamos](https://github.com/bmsgdev) <sub>&#64;bmsgdev</sub> | **15** | 74 | <sub>Cotonou, Bénin</sub> |
+| 141 | [Nazif Barassounon](https://github.com/nazifbara) <sub>&#64;nazifbara</sub> | **15** | 51 | <sub>Benin, Abomey-Calavi</sub> |
+| 142 | [SAGBO Aimé](https://github.com/Goldy98) <sub>&#64;Goldy98</sub> | **15** | 46 | <sub>Abomey-calavi, Benin</sub> |
+| 143 | [Kévin Yéboah ASIEDU](https://github.com/asiedu-kev) <sub>&#64;asiedu-kev</sub> | **15** | 38 | <sub>Cotonou, Bénin</sub> |
+| 144 | [sitsofecode](https://github.com/sitsofecode) <sub>&#64;sitsofecode</sub> | **15** | 35 | <sub>Cotonou , Littoral , Benin</sub> |
+| 145 | [Ariel AHOGNISSE](https://github.com/arielcarmen) <sub>&#64;arielcarmen</sub> | **15** | 32 | <sub>Benin</sub> |
+| 146 | [Béryl HOUESSOU](https://github.com/beryl452) <sub>&#64;beryl452</sub> | **15** | 29 | <sub>Cotonou, Bénin</sub> |
 | 147 | [Amour SODJINOU](https://github.com/babatoundesodjinou) <sub>&#64;babatoundesodjinou</sub> | **15** | 28 | <sub>Cotonou, Bénin</sub> |
 | 148 | [Hadi Radji](https://github.com/hadiradji) <sub>&#64;hadiradji</sub> | **15** | 27 | <sub>Abomey-Calavi</sub> |
 | 149 | [Epiphane Semassa De Xaag Sèjlo](https://github.com/techprophet229) <sub>&#64;techprophet229</sub> | **15** | 24 | <sub>Benin, Porto-Novo / Abomey-Cala…</sub> |
@@ -786,8 +786,8 @@
 | 152 | [Yemissi B. Kifouly](https://github.com/yemikifouly) <sub>&#64;yemikifouly</sub> | **15** | 19 | <sub>Cotonou, Benin</sub> |
 | 153 | [Pancras Anicet](https://github.com/Pancrasanicet) <sub>&#64;Pancrasanicet</sub> | **15** | 1 | <sub>Benin</sub> |
 | 154 | [AGNOUN Obafèmi Euloge](https://github.com/ObafemiEuloge) <sub>&#64;ObafemiEuloge</sub> | **14** | 34 | <sub>Cotonou, Benin</sub> |
-| 155 | [Siméon Azogbonon](https://github.com/simeonaz) <sub>&#64;simeonaz</sub> | **14** | 32 | <sub>Cotonou, Bénin</sub> |
-| 156 | [Fabrice Oliver FABIYI](https://github.com/fabricelifaa) <sub>&#64;fabricelifaa</sub> | **14** | 31 | <sub>BENIN, Cotonou</sub> |
+| 155 | [Fabrice Oliver FABIYI](https://github.com/fabricelifaa) <sub>&#64;fabricelifaa</sub> | **14** | 33 | <sub>BENIN, Cotonou</sub> |
+| 156 | [Siméon Azogbonon](https://github.com/simeonaz) <sub>&#64;simeonaz</sub> | **14** | 32 | <sub>Cotonou, Bénin</sub> |
 | 157 | [Béryl HOUESSOU](https://github.com/beryl-07) <sub>&#64;beryl-07</sub> | **14** | 22 | <sub>Cotonou, Bénin</sub> |
 | 158 | [Fèmi SANYA](https://github.com/femi-cloud) <sub>&#64;femi-cloud</sub> | **14** | 19 | <sub>Abomey-Calavi, Bénin</sub> |
 | 159 | [madrojudi](https://github.com/madrojudi) <sub>&#64;madrojudi</sub> | **14** | 15 | <sub>Abomey Calavi, Zopah</sub> |

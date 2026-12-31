@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen</sub></td>
-<td align="right"><b>1,198</b></td>
+<td align="right"><b>1,200</b></td>
 <td align="right">44</td>
 <td><sub>Madagascar</sub></td>
 </tr>

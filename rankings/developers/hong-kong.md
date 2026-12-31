@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/robbin"><img src="https://avatars.githubusercontent.com/u/55448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbin"><b>Fan Kai</b></a><br><sub>&#64;robbin</sub></td>
-<td align="right"><b>1,048</b></td>
+<td align="right"><b>1,051</b></td>
 <td align="right">18</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/zinping"><img src="https://avatars.githubusercontent.com/u/169669370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinping"><b>Top plus talented developer</b></a><br><sub>&#64;zinping</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,015</b></td>
 <td align="right">33</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1191,22 +1191,22 @@
 | 541 | [NolanLai](https://github.com/nolangz) <sub>&#64;nolangz</sub> | **85** | 0 | <sub>Hongkong</sub> |
 | 542 | [Charles Chin](https://github.com/eallion) <sub>&#64;eallion</sub> | **84** | 104 | <sub>HongKong</sub> |
 | 543 | [Liu Yuhao](https://github.com/yuhaoliu7456) <sub>&#64;yuhaoliu7456</sub> | **84** | 61 | <sub>HongKong</sub> |
-| 544 | [MapleCool](https://github.com/pmkol) <sub>&#64;pmkol</sub> | **84** | 28 | <sub>Hong Kong</sub> |
-| 545 | [Zheyuan He](https://github.com/hzysvilla) <sub>&#64;hzysvilla</sub> | **84** | 24 | <sub>Hong Kong</sub> |
-| 546 | [Chung Shing Hin](https://github.com/bummoblizard) <sub>&#64;bummoblizard</sub> | **84** | 20 | <sub>Hong Kong</sub> |
-| 547 | [Yuzhen Huang](https://github.com/HYZ17) <sub>&#64;HYZ17</sub> | **84** | 7 | <sub>Hong Kong</sub> |
-| 548 | [3dd13](https://github.com/3dd13) <sub>&#64;3dd13</sub> | **83** | 117 | <sub>Hong Kong</sub> |
-| 549 | [Ram](https://github.com/acodercat) <sub>&#64;acodercat</sub> | **83** | 74 | <sub>Hong Kong</sub> |
-| 550 | [Frankline Misango Oyolo](https://github.com/FranklineMisango) <sub>&#64;FranklineMisango</sub> | **83** | 70 | <sub>Hong Kong</sub> |
-| 551 | [Flandia](https://github.com/flandia) <sub>&#64;flandia</sub> | **83** | 63 | <sub>Hong Kong</sub> |
-| 552 | [RavelloH](https://github.com/RavelloH) <sub>&#64;RavelloH</sub> | **83** | 60 | <sub>Hong Kong</sub> |
-| 553 | [Louis](https://github.com/ShuaiLYU) <sub>&#64;ShuaiLYU</sub> | **83** | 41 | <sub>Hong Kong</sub> |
-| 554 | [Swifty Wang](https://github.com/SwiftyWang) <sub>&#64;SwiftyWang</sub> | **82** | 92 | <sub>Hong Kong</sub> |
-| 555 | [Edditoria](https://github.com/Edditoria) <sub>&#64;Edditoria</sub> | **82** | 63 | <sub>Hong Kong</sub> |
-| 556 | [dragon](https://github.com/icodragon) <sub>&#64;icodragon</sub> | **82** | 58 | <sub>Hong Kong</sub> |
-| 557 | [Ziqi Wang](https://github.com/KIKI007) <sub>&#64;KIKI007</sub> | **82** | 57 | <sub>Hong Kong</sub> |
-| 558 | [哆啦D夢&#124;DuolaD](https://github.com/DuolaD) <sub>&#64;DuolaD</sub> | **82** | 56 | <sub>Hong Kong</sub> |
-| 559 | [Chaofan Tao](https://github.com/ChaofanTao) <sub>&#64;ChaofanTao</sub> | **82** | 42 | <sub>Hong Kong</sub> |
+| 544 | [Chaofan Tao](https://github.com/ChaofanTao) <sub>&#64;ChaofanTao</sub> | **84** | 42 | <sub>Hong Kong</sub> |
+| 545 | [MapleCool](https://github.com/pmkol) <sub>&#64;pmkol</sub> | **84** | 28 | <sub>Hong Kong</sub> |
+| 546 | [Zheyuan He](https://github.com/hzysvilla) <sub>&#64;hzysvilla</sub> | **84** | 24 | <sub>Hong Kong</sub> |
+| 547 | [Chung Shing Hin](https://github.com/bummoblizard) <sub>&#64;bummoblizard</sub> | **84** | 20 | <sub>Hong Kong</sub> |
+| 548 | [Yuzhen Huang](https://github.com/HYZ17) <sub>&#64;HYZ17</sub> | **84** | 7 | <sub>Hong Kong</sub> |
+| 549 | [3dd13](https://github.com/3dd13) <sub>&#64;3dd13</sub> | **83** | 117 | <sub>Hong Kong</sub> |
+| 550 | [Ram](https://github.com/acodercat) <sub>&#64;acodercat</sub> | **83** | 74 | <sub>Hong Kong</sub> |
+| 551 | [Frankline Misango Oyolo](https://github.com/FranklineMisango) <sub>&#64;FranklineMisango</sub> | **83** | 70 | <sub>Hong Kong</sub> |
+| 552 | [Flandia](https://github.com/flandia) <sub>&#64;flandia</sub> | **83** | 63 | <sub>Hong Kong</sub> |
+| 553 | [RavelloH](https://github.com/RavelloH) <sub>&#64;RavelloH</sub> | **83** | 60 | <sub>Hong Kong</sub> |
+| 554 | [Louis](https://github.com/ShuaiLYU) <sub>&#64;ShuaiLYU</sub> | **83** | 41 | <sub>Hong Kong</sub> |
+| 555 | [Swifty Wang](https://github.com/SwiftyWang) <sub>&#64;SwiftyWang</sub> | **82** | 92 | <sub>Hong Kong</sub> |
+| 556 | [Edditoria](https://github.com/Edditoria) <sub>&#64;Edditoria</sub> | **82** | 63 | <sub>Hong Kong</sub> |
+| 557 | [dragon](https://github.com/icodragon) <sub>&#64;icodragon</sub> | **82** | 58 | <sub>Hong Kong</sub> |
+| 558 | [Ziqi Wang](https://github.com/KIKI007) <sub>&#64;KIKI007</sub> | **82** | 57 | <sub>Hong Kong</sub> |
+| 559 | [哆啦D夢&#124;DuolaD](https://github.com/DuolaD) <sub>&#64;DuolaD</sub> | **82** | 56 | <sub>Hong Kong</sub> |
 | 560 | [Jeff](https://github.com/gofenix) <sub>&#64;gofenix</sub> | **82** | 0 | <sub>hk</sub> |
 | 561 | [Koala Yeung](https://github.com/yookoala) <sub>&#64;yookoala</sub> | **81** | 193 | <sub>Hong Kong</sub> |
 | 562 | [xiyao](https://github.com/futuretech6) <sub>&#64;futuretech6</sub> | **81** | 104 | <sub>Shanghai / Hong Kong</sub> |

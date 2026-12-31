@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,734</b></td>
+<td align="right"><b>22,736</b></td>
 <td align="right">206</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/unitycoder"><img src="https://avatars.githubusercontent.com/u/5438317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unitycoder"><b>mika</b></a><br><sub>&#64;unitycoder</sub></td>
 <td align="right"><b>1,014</b></td>
-<td align="right">4,905</td>
+<td align="right">4,910</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -229,13 +229,13 @@
 <td align="right">30</td>
 <td><a href="https://github.com/mavi888"><img src="https://avatars.githubusercontent.com/u/7993283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavi888"><b>Mavi</b></a><br><sub>&#64;mavi888</sub></td>
 <td align="right"><b>993</b></td>
-<td align="right">191</td>
+<td align="right">192</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/wesenbergg"><img src="https://avatars.githubusercontent.com/u/42120838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesenbergg"><b>Boriss Jerjomkin</b></a><br><sub>&#64;wesenbergg</sub></td>
-<td align="right"><b>957</b></td>
+<td align="right"><b>956</b></td>
 <td align="right">72</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Ttl"><img src="https://avatars.githubusercontent.com/u/544240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ttl"><b>Henrik Forstén</b></a><br><sub>&#64;Ttl</sub></td>
-<td align="right"><b>949</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">33</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/pkainulainen"><img src="https://avatars.githubusercontent.com/u/701283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pkainulainen"><b>Petri Kainulainen</b></a><br><sub>&#64;pkainulainen</sub></td>
-<td align="right"><b>858</b></td>
+<td align="right"><b>857</b></td>
 <td align="right">24</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>

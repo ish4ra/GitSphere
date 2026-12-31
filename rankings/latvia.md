@@ -228,21 +228,21 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arturssmirnovs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturssmirnovs/github-profile-readme-generator"><b>arturssmirnovs/github-profile-readme-generator</b></a><br><sub>GitHub profile readme generator allows you to create nice and simple GitHub profile readme files that will be included…</sub></td>
-<td align="right"><b>903</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">88</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/puikinsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/puikinsh/sufee-admin-dashboard"><b>puikinsh/sufee-admin-dashboard</b></a><br><sub>A simple yet powerful Bootstrap 5 admin dashboard template.</sub></td>
-<td align="right"><b>898</b></td>
+<td align="right"><b>899</b></td>
 <td align="right">495</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Kirlovon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirlovon/Tape-Operator"><b>Kirlovon/Tape-Operator</b></a><br><sub>Скрипт, превращающий IMDB, TMDB, Kinopoisk и Letterboxd в бесплатные онлайн - кинотеатры! 🎥</sub></td>
-<td align="right"><b>888</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">60</td>
 <td>JavaScript</td>
 </tr>

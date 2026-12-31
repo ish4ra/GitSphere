@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/glucauze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glucauze/sd-webui-faceswaplab"><b>glucauze/sd-webui-faceswaplab</b></a><br><sub>Extended faceswap extension for StableDiffusion web-ui with multiple faceswaps, inpainting, checkpoints, ....</sub></td>
 <td align="right"><b>818</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -193,30 +193,30 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/DeshmukhDong7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeshmukhDong7/splunk-universal-forwarder"><b>DeshmukhDong7/splunk-universal-forwarder</b></a><br><sub>Splunk Universal Forwarder is a lightweight agent that collects log and event data from Windows machines and forwards i…</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>784</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/pagekite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pagekite/PyPagekite"><b>pagekite/PyPagekite</b></a><br><sub>Python implementation of the PageKite remote front-end protocols.</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">122</td>
-<td>Python</td>
+<td><img src="https://github.com/simsekmason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simsekmason/east-west-voices-of-opera"><b>simsekmason/east-west-voices-of-opera</b></a><br><sub>East West Voices Of Opera; operatic solo vocal sample library for Windows desktop; soprano and tenor legato, phrase bui…</sub></td>
+<td align="right"><b>773</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/simsekmason.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simsekmason/east-west-voices-of-opera"><b>simsekmason/east-west-voices-of-opera</b></a><br><sub>East West Voices Of Opera; operatic solo vocal sample library for Windows desktop; soprano and tenor legato, phrase bui…</sub></td>
-<td align="right"><b>736</b></td>
+<td><img src="https://github.com/Sea-high-owl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sea-high-owl/audio-imperia-areia"><b>Sea-high-owl/audio-imperia-areia</b></a><br><sub>Audio Imperia Areia is the company&#39;s cinematic vocal sample library for composers, recorded with a full choir and soloi…</sub></td>
+<td align="right"><b>765</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/Sea-high-owl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sea-high-owl/audio-imperia-areia"><b>Sea-high-owl/audio-imperia-areia</b></a><br><sub>Audio Imperia Areia is the company&#39;s cinematic vocal sample library for composers, recorded with a full choir and soloi…</sub></td>
-<td align="right"><b>735</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/pagekite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pagekite/PyPagekite"><b>pagekite/PyPagekite</b></a><br><sub>Python implementation of the PageKite remote front-end protocols.</sub></td>
+<td align="right"><b>750</b></td>
+<td align="right">122</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -736,7 +736,7 @@
 | TypeScript | 16 | ███████▌ | 12k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
 | Python | 9 | ████▎ | 6.8k | #7 <a href="https://github.com/imbue-bit/AlphaGPT">imbue-bit/AlphaGPT</a> |
 | Go | 7 | ███▎ | 9.9k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
-| Rust | 6 | ██▉ | 3.3k | #25 <a href="https://github.com/DeshmukhDong7/splunk-universal-forwarder">DeshmukhDong7/splunk-universal-forwarder</a> |
+| Rust | 6 | ██▉ | 3.4k | #25 <a href="https://github.com/DeshmukhDong7/splunk-universal-forwarder">DeshmukhDong7/splunk-universal-forwarder</a> |
 | Objective-C | 5 | ██▍ | 15k | #2 <a href="https://github.com/sveinbjornt/Sloth">sveinbjornt/Sloth</a> |
 | Swift | 4 | █▉ | 2.7k | #15 <a href="https://github.com/mecid/SwiftUICharts">mecid/SwiftUICharts</a> |
 | PHP | 4 | █▉ | 2.6k | #17 <a href="https://github.com/driftingly/rector-laravel">driftingly/rector-laravel</a> |

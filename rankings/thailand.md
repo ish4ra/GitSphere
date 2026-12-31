@@ -453,13 +453,13 @@
 <td align="right">62</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-cicd-security"><b>myugan/awesome-cicd-security</b></a><br><sub>:books: A curated list of awesome CI CD security resources</sub></td>
 <td align="right"><b>876</b></td>
-<td align="right">144</td>
+<td align="right">145</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/GajuuzZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GajuuzZ/Human-Falling-Detect-Tracks"><b>GajuuzZ/Human-Falling-Detect-Tracks</b></a><br><sub>AlphaPose + ST-GCN + SORT.</sub></td>
-<td align="right"><b>867</b></td>
+<td align="right"><b>866</b></td>
 <td align="right">256</td>
 <td>Python</td>
 </tr>
@@ -507,31 +507,31 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>819</b></td>
+<td align="right">99</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/npwitk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npwitk/Macintosh-Skeletal-Filled"><b>npwitk/Macintosh-Skeletal-Filled</b></a><br><sub>helllllllllloooo font! Turns out it&#39;s called Macintosh Skeletal</sub></td>
 <td align="right"><b>817</b></td>
 <td align="right">77</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/eslint-config-love"><b>mightyiam/eslint-config-love</b></a><br><sub>A TypeScript ESLint config that loves you</sub></td>
 <td align="right"><b>817</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/CVE-2021-3156"><b>worawit/CVE-2021-3156</b></a><br><sub>Sudo Baron Samedit Exploit</sub></td>
 <td align="right"><b>811</b></td>
 <td align="right">173</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>811</b></td>
-<td align="right">97</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/technyon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technyon/nuki_hub"><b>technyon/nuki&#95;hub</b></a><br><sub>Use an ESP32 as a Hub between a NUKI Lock and your smarthome.</sub></td>
-<td align="right"><b>763</b></td>
+<td align="right"><b>764</b></td>
 <td align="right">64</td>
 <td>C++</td>
 </tr>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #39 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #44 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #50 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 811 | #73 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 819 | #70 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 645 | #87 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

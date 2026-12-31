@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Duff89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Duff89/parser_avito"><b>Duff89/parser&#95;avito</b></a><br><sub>Avito Parser —бесплатный парсер для автоматического мониторинга новых объявлений Avito и\или выгрузки объявлений в файл</sub></td>
-<td align="right"><b>869</b></td>
+<td align="right"><b>872</b></td>
 <td align="right">213</td>
 <td>Python</td>
 </tr>

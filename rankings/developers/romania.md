@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/RomulusMirauta"><img src="https://avatars.githubusercontent.com/u/181910713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomulusMirauta"><b>Romulus Mirăuță</b></a><br><sub>&#64;RomulusMirauta</sub></td>
-<td align="right"><b>1,199</b></td>
+<td align="right"><b>1,201</b></td>
 <td align="right">58</td>
 <td><sub>Iasi, Romania</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/catalinpit"><img src="https://avatars.githubusercontent.com/u/25515812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catalinpit"><b>Catalin Pit</b></a><br><sub>&#64;catalinpit</sub></td>
-<td align="right"><b>1,078</b></td>
+<td align="right"><b>1,077</b></td>
 <td align="right">25</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/cojocaru-david"><img src="https://avatars.githubusercontent.com/u/85460567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cojocaru-david"><b>Cojocaru David</b></a><br><sub>&#64;cojocaru-david</sub></td>
-<td align="right"><b>876</b></td>
+<td align="right"><b>875</b></td>
 <td align="right">10</td>
 <td><sub>Romania</sub></td>
 </tr>

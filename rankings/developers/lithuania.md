@@ -1099,7 +1099,7 @@
 | 457 | [Benas Dorochinas](https://github.com/GDhex12) <sub>&#64;GDhex12</sub> | **20** | 1 | <sub>Lithuania</sub> |
 | 458 | [Airidas Juška](https://github.com/airidas-juska) <sub>&#64;airidas-juska</sub> | **20** | 0 | <sub>Lithuania</sub> |
 | 459 | [Andrius Bartulis](https://github.com/AndriusBartulis) <sub>&#64;AndriusBartulis</sub> | **20** | 0 | <sub>Lithuania</sub> |
-| 460 | [Tomas Šereikis](https://github.com/tomas-sereikis) <sub>&#64;tomas-sereikis</sub> | **19** | 70 | <sub>Vilnius, Lithuania</sub> |
+| 460 | [Tomas Šereikis](https://github.com/tomas-sereikis) <sub>&#64;tomas-sereikis</sub> | **19** | 71 | <sub>Vilnius, Lithuania</sub> |
 | 461 | [Vytautas Sugintas](https://github.com/vytautassugintas) <sub>&#64;vytautassugintas</sub> | **19** | 59 | <sub>Lithuania, Vilnius</sub> |
 | 462 | [Anton Zakharenka](https://github.com/Zaharenko) <sub>&#64;Zaharenko</sub> | **19** | 56 | <sub>Vilnius, Lithuania</sub> |
 | 463 | [Tautvydas Dulskis](https://github.com/tautiz) <sub>&#64;tautiz</sub> | **19** | 47 | <sub>Kaunas</sub> |

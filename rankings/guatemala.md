@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/eylles.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eylles/pywal16"><b>eylles/pywal16</b></a><br><sub>16 colors fork of pywal</sub></td>
-<td align="right"><b>842</b></td>
-<td align="right">54</td>
+<td align="right"><b>843</b></td>
+<td align="right">55</td>
 <td>Python</td>
 </tr>
 <tr>

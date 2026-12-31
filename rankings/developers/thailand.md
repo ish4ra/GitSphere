@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohmiler"><b>miler</b></a><br><sub>&#64;ohmiler</sub></td>
-<td align="right"><b>987</b></td>
+<td align="right"><b>988</b></td>
 <td align="right">438</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/up1"><img src="https://avatars.githubusercontent.com/u/25113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/up1"><b>Somkiat Puisungnoen</b></a><br><sub>&#64;up1</sub></td>
-<td align="right"><b>959</b></td>
+<td align="right"><b>958</b></td>
 <td align="right">2,896</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bflatastic"><b>BFlat</b></a><br><sub>&#64;bflatastic</sub></td>
-<td align="right"><b>879</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">9</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/heypoom"><img src="https://avatars.githubusercontent.com/u/4714175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heypoom"><b>Phoomparin Mano</b></a><br><sub>&#64;heypoom</sub></td>
-<td align="right"><b>864</b></td>
+<td align="right"><b>865</b></td>
 <td align="right">328</td>
 <td><sub>Bangkok, Thailand.</sub></td>
 </tr>
@@ -1250,7 +1250,7 @@
 | 600 | [François de Ryckel](https://github.com/fderyckel) <sub>&#64;fderyckel</sub> | **57** | 18 | <sub>Bangkok, Thailand</sub> |
 | 601 | [Denis Nefedov](https://github.com/Le0nX) <sub>&#64;Le0nX</sub> | **57** | 0 | <sub>Bangkok</sub> |
 | 602 | [Oylsister](https://github.com/oylsister) <sub>&#64;oylsister</sub> | **56** | 192 | <sub>KhonKaen, Thailand</sub> |
-| 603 | [Chanwit Piromplad](https://github.com/TonPC64) <sub>&#64;TonPC64</sub> | **56** | 174 | <sub>Bangkok, Thailand</sub> |
+| 603 | [Chanwit Piromplad](https://github.com/TonPC64) <sub>&#64;TonPC64</sub> | **56** | 124 | <sub>Bangkok, Thailand</sub> |
 | 604 | [Per-Erik Bergman](https://github.com/pererikbergman) <sub>&#64;pererikbergman</sub> | **56** | 85 | <sub>Bangkok, Thailand</sub> |
 | 605 | [Bayram Ali](https://github.com/elvendor) <sub>&#64;elvendor</sub> | **56** | 71 | <sub>Thailand</sub> |
 | 606 | [GmBeHappy](https://github.com/GmBeHappy) <sub>&#64;GmBeHappy</sub> | **56** | 53 | <sub>Bangkok,Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

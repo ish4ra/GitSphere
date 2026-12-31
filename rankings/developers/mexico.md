@@ -151,35 +151,35 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/mikenieva"><img src="https://avatars.githubusercontent.com/u/1256678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikenieva"><b>Mike Nieva</b></a><br><sub>&#64;mikenieva</sub></td>
-<td align="right"><b>900</b></td>
+<td align="right"><b>901</b></td>
 <td align="right">328</td>
 <td><sub>Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/condabeta"><img src="https://avatars.githubusercontent.com/u/61369488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/condabeta"><b>condabeta</b></a><br><sub>&#64;condabeta</sub></td>
-<td align="right"><b>882</b></td>
+<td align="right"><b>884</b></td>
 <td align="right">26</td>
 <td><sub>Mexico city</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/obie"><img src="https://avatars.githubusercontent.com/u/3908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obie"><b>Obie Fernandez</b></a><br><sub>&#64;obie</sub></td>
-<td align="right"><b>878</b></td>
+<td align="right"><b>879</b></td>
 <td align="right">98</td>
 <td><sub>Mexico City</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/beto-rodriguez"><img src="https://avatars.githubusercontent.com/u/10853349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beto-rodriguez"><b>Beto Rodríguez</b></a><br><sub>&#64;beto-rodriguez</sub></td>
-<td align="right"><b>876</b></td>
+<td align="right"><b>877</b></td>
 <td align="right">32</td>
 <td><sub>Guadalajara, Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/pepeangell5"><img src="https://avatars.githubusercontent.com/u/117491715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pepeangell5"><b>PepeAngell</b></a><br><sub>&#64;pepeangell5</sub></td>
-<td align="right"><b>865</b></td>
+<td align="right"><b>866</b></td>
 <td align="right">25</td>
 <td><sub>Los Mochis, Sinaloa, México</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/marcos1394"><img src="https://avatars.githubusercontent.com/u/76020778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos1394"><b>Marcos Sandoval</b></a><br><sub>&#64;marcos1394</sub></td>
-<td align="right"><b>774</b></td>
+<td align="right"><b>775</b></td>
 <td align="right">71</td>
 <td><sub>Los Mochis, Sinaloa</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/vic"><img src="https://avatars.githubusercontent.com/u/331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vic"><b>Victor Borja</b></a><br><sub>&#64;vic</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>761</b></td>
 <td align="right">411</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -220,22 +220,22 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
+<td align="right"><b>734</b></td>
+<td align="right">171</td>
+<td><sub>Mexico City</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/powerhdeleon"><img src="https://avatars.githubusercontent.com/u/1091493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/powerhdeleon"><b>Héctor de León</b></a><br><sub>&#64;powerhdeleon</sub></td>
 <td align="right"><b>734</b></td>
 <td align="right">22</td>
 <td><sub>México</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
-<td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
-<td align="right"><b>732</b></td>
-<td align="right">171</td>
-<td><sub>Mexico City</sub></td>
-</tr>
-<tr>
 <td align="right">31</td>
 <td><a href="https://github.com/lavrton"><img src="https://avatars.githubusercontent.com/u/1443320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lavrton"><b>Anton Lavrenov</b></a><br><sub>&#64;lavrton</sub></td>
-<td align="right"><b>719</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">40</td>
 <td><sub>Cancun, Mexico</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/IgnacioAntonioCruzPerez"><img src="https://avatars.githubusercontent.com/u/262681588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgnacioAntonioCruzPerez"><b>Ignacio Antonio Cruz Perez</b></a><br><sub>&#64;IgnacioAntonioCruzPerez</sub></td>
-<td align="right"><b>700</b></td>
+<td align="right"><b>705</b></td>
 <td align="right">27</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/BrunoSobrino"><img src="https://avatars.githubusercontent.com/u/90165013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunoSobrino"><b>BrunoSobrino</b></a><br><sub>&#64;BrunoSobrino</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>377</b></td>
 <td align="right">14</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

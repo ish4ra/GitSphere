@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/PCrnjak"><img src="https://avatars.githubusercontent.com/u/30388414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PCrnjak"><b>Source Robotics</b></a><br><sub>&#64;PCrnjak</sub></td>
-<td align="right"><b>995</b></td>
+<td align="right"><b>997</b></td>
 <td align="right">40</td>
 <td><sub>Croatia, Zagreb</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ivandoric"><img src="https://avatars.githubusercontent.com/u/6043540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivandoric"><b>Ivan Dorić</b></a><br><sub>&#64;ivandoric</sub></td>
-<td align="right"><b>768</b></td>
+<td align="right"><b>767</b></td>
 <td align="right">44</td>
 <td><sub>Osijek, Croatia</sub></td>
 </tr>
@@ -805,9 +805,9 @@
 | 171 | [Edi Modrić](https://github.com/emodric) <sub>&#64;emodric</sub> | **58** | 116 | <sub>Zagreb, Croatia</sub> |
 | 172 | [Vedran Mandić](https://github.com/vmandic) <sub>&#64;vmandic</sub> | **58** | 115 | <sub>Zagreb</sub> |
 | 173 | [Domagoj Kriskovic](https://github.com/domagojk) <sub>&#64;domagojk</sub> | **58** | 54 | <sub>Zagreb, Croatia</sub> |
-| 174 | [Zlatko Čalušić](https://github.com/zcalusic) <sub>&#64;zcalusic</sub> | **58** | 12 | <sub>Zagreb, Croatia</sub> |
-| 175 | [Andrej Bartulin](https://github.com/Andrej123456789) <sub>&#64;Andrej123456789</sub> | **57** | 55 | <sub>Split, Croatia</sub> |
-| 176 | [Vanja Radovanović](https://github.com/elvanja) <sub>&#64;elvanja</sub> | **57** | 51 | <sub>Pula, Croatia</sub> |
+| 174 | [Vanja Radovanović](https://github.com/elvanja) <sub>&#64;elvanja</sub> | **58** | 51 | <sub>Pula, Croatia</sub> |
+| 175 | [Zlatko Čalušić](https://github.com/zcalusic) <sub>&#64;zcalusic</sub> | **58** | 12 | <sub>Zagreb, Croatia</sub> |
+| 176 | [Andrej Bartulin](https://github.com/Andrej123456789) <sub>&#64;Andrej123456789</sub> | **57** | 55 | <sub>Split, Croatia</sub> |
 | 177 | [Vjeran](https://github.com/vjerci) <sub>&#64;vjerci</sub> | **57** | 17 | <sub>croatia</sub> |
 | 178 | [Ivo Dolenc](https://github.com/ivodolenc) <sub>&#64;ivodolenc</sub> | **57** | 6 | <sub>Croatia</sub> |
 | 179 | [Davor Kapša](https://github.com/dvrkps) <sub>&#64;dvrkps</sub> | **57** | 4 | <sub>Europe, Croatia, Bjelovar</sub> |
@@ -1272,7 +1272,7 @@
 | 622 | [Dmitry Romashov](https://github.com/framebassman) <sub>&#64;framebassman</sub> | **18** | 107 | <sub>Zagreb, Croatia</sub> |
 | 623 | [Roberto Anić Banić](https://github.com/Nicba1010) <sub>&#64;Nicba1010</sub> | **18** | 60 | <sub>Velika Gorica, Croatia</sub> |
 | 624 | [Tvrtko Majstorović](https://github.com/TvrtkoM) <sub>&#64;TvrtkoM</sub> | **18** | 54 | <sub>Zagreb, Croatia</sub> |
-| 625 | [Sasha Matijasic](https://github.com/selectnull) <sub>&#64;selectnull</sub> | **18** | 51 | <sub>Croatia</sub> |
+| 625 | [Sasha Matijasic](https://github.com/selectnull) <sub>&#64;selectnull</sub> | **18** | 52 | <sub>Croatia</sub> |
 | 626 | [Borna Biro](https://github.com/BornaBiro) <sub>&#64;BornaBiro</sub> | **18** | 39 | <sub>Belišće, Croatia</sub> |
 | 627 | [Igor Basuga](https://github.com/bravoalpha79) <sub>&#64;bravoalpha79</sub> | **18** | 36 | <sub>Croatia</sub> |
 | 628 | [Hrvoje Slaviček](https://github.com/slavus) <sub>&#64;slavus</sub> | **18** | 33 | <sub>Croatia</sub> |
@@ -1671,7 +1671,7 @@
 | Osijek | 42 | ▊ | #10 <a href="https://github.com/ivandoric">&#64;ivandoric</a> |
 | Rijeka | 20 | ▍ | #8 <a href="https://github.com/josip0920-zz">&#64;josip0920-zz</a> |
 | Zadar | 14 | ▎ | #145 <a href="https://github.com/jurajhilje">&#64;jurajhilje</a> |
-| Pula | 10 | ▎ | #176 <a href="https://github.com/elvanja">&#64;elvanja</a> |
+| Pula | 10 | ▎ | #174 <a href="https://github.com/elvanja">&#64;elvanja</a> |
 | Šibenik | 6 | ▏ | #271 <a href="https://github.com/TAOcroatia">&#64;TAOcroatia</a> |
 | Varaždin | 5 | ▏ | #92 <a href="https://github.com/mariosasko">&#64;mariosasko</a> |
 | Europe | 4 | ▏ | #96 <a href="https://github.com/kheruc">&#64;kheruc</a> |

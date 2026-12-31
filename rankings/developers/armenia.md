@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/TaronVardanyan"><img src="https://avatars.githubusercontent.com/u/87315789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaronVardanyan"><b>Taron Vardanyan</b></a><br><sub>&#64;TaronVardanyan</sub></td>
-<td align="right"><b>1,098</b></td>
+<td align="right"><b>1,097</b></td>
 <td align="right">32</td>
 <td><sub>Yerevan</sub></td>
 </tr>
@@ -60,29 +60,29 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AlekSi"><img src="https://avatars.githubusercontent.com/u/11512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlekSi"><b>Alexey Palazhchenko</b></a><br><sub>&#64;AlekSi</sub></td>
-<td align="right"><b>800</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">452</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Aramayis331"><img src="https://avatars.githubusercontent.com/u/86958416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aramayis331"><b>Aramayis Araqelyan</b></a><br><sub>&#64;Aramayis331</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">8</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/MohammedRashad"><img src="https://avatars.githubusercontent.com/u/13450068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedRashad"><b>Rashad</b></a><br><sub>&#64;MohammedRashad</sub></td>
-<td align="right"><b>660</b></td>
-<td align="right">55</td>
+<td><a href="https://github.com/hasmiksarg"><img src="https://avatars.githubusercontent.com/u/165153641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasmiksarg"><b>Has</b></a><br><sub>&#64;hasmiksarg</sub></td>
+<td align="right"><b>665</b></td>
+<td align="right">0</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/hasmiksarg"><img src="https://avatars.githubusercontent.com/u/165153641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasmiksarg"><b>Has</b></a><br><sub>&#64;hasmiksarg</sub></td>
+<td><a href="https://github.com/MohammedRashad"><img src="https://avatars.githubusercontent.com/u/13450068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedRashad"><b>Rashad</b></a><br><sub>&#64;MohammedRashad</sub></td>
 <td align="right"><b>660</b></td>
-<td align="right">0</td>
+<td align="right">55</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>

@@ -957,11 +957,11 @@
 | 121 | [Nay Myo Maung](https://github.com/naymyomaung) <sub>&#64;naymyomaung</sub> | **330** | 293 | 0 | 0 | 0 |
 | 122 | [Aung Min Ko](https://github.com/AungMinKo-tech) <sub>&#64;AungMinKo-tech</sub> | **330** | 237 | 71 | 11 | 0 |
 | 123 | [Pyae Phyo Han](https://github.com/pyaephyohann) <sub>&#64;pyaephyohann</sub> | **328** | 319 | 0 | 0 | 0 |
-| 124 | [Aung Khant Kyaw](https://github.com/aung-khantkyaw) <sub>&#64;aung-khantkyaw</sub> | **328** | 302 | 9 | 1 | 0 |
-| 125 | [Aung Ko Oo](https://github.com/TonyCross23) <sub>&#64;TonyCross23</sub> | **327** | 267 | 20 | 0 | 0 |
-| 126 | [Yan Myo Aung](https://github.com/YanMyoAungg) <sub>&#64;YanMyoAungg</sub> | **320** | 296 | 5 | 0 | 0 |
-| 127 | [ArKar Minn](https://github.com/VenuxAK) <sub>&#64;VenuxAK</sub> | **319** | 288 | 14 | 0 | 0 |
-| 128 | [Thu Rein Htet](https://github.com/thureinhtet99) <sub>&#64;thureinhtet99</sub> | **319** | 185 | 124 | 0 | 3 |
+| 124 | [Aung Ko Oo](https://github.com/TonyCross23) <sub>&#64;TonyCross23</sub> | **327** | 267 | 20 | 0 | 0 |
+| 125 | [Yan Myo Aung](https://github.com/YanMyoAungg) <sub>&#64;YanMyoAungg</sub> | **320** | 296 | 5 | 0 | 0 |
+| 126 | [ArKar Minn](https://github.com/VenuxAK) <sub>&#64;VenuxAK</sub> | **319** | 288 | 14 | 0 | 0 |
+| 127 | [Thu Rein Htet](https://github.com/thureinhtet99) <sub>&#64;thureinhtet99</sub> | **319** | 185 | 124 | 0 | 3 |
+| 128 | [waux](https://github.com/sawissac) <sub>&#64;sawissac</sub> | **315** | 297 | 2 | 0 | 0 |
 | 129 | [KENT](https://github.com/kaung-khant-ko-ko-han) <sub>&#64;kaung-khant-ko-ko-han</sub> | **309** | 207 | 3 | 0 | 0 |
 | 130 | [Paing Thet Ko](https://github.com/paingthetko11) <sub>&#64;paingthetko11</sub> | **307** | 301 | 0 | 0 | 0 |
 | 131 | [Sai Saing Hmine Tun](https://github.com/SaingHmineTun) <sub>&#64;SaingHmineTun</sub> | **300** | 278 | 2 | 0 | 1 |
@@ -982,11 +982,11 @@
 | 146 | [Maw Kunn Myat](https://github.com/mawkunnmyat) <sub>&#64;mawkunnmyat</sub> | **269** | 262 | 0 | 0 | 0 |
 | 147 | [Arkar Min](https://github.com/arkarmin-gg) <sub>&#64;arkarmin-gg</sub> | **269** | 236 | 19 | 0 | 0 |
 | 148 | [Suanh Sawm Tung (Augustine)](https://github.com/suanhsawmtung) <sub>&#64;suanhsawmtung</sub> | **268** | 233 | 30 | 0 | 0 |
-| 149 | [Oakar Kyaw](https://github.com/Oakar-Kyaw) <sub>&#64;Oakar-Kyaw</sub> | **264** | 250 | 0 | 0 | 0 |
-| 150 | [Min Khant Naung](https://github.com/MinKhantNaung) <sub>&#64;MinKhantNaung</sub> | **263** | 215 | 46 | 0 | 0 |
-| 151 | [Mi Mi](https://github.com/mimikhainglin2001) <sub>&#64;mimikhainglin2001</sub> | **261** | 237 | 3 | 0 | 0 |
-| 152 | [Min-Thein-Khaing](https://github.com/Min-Thein-Khaing) <sub>&#64;Min-Thein-Khaing</sub> | **260** | 230 | 0 | 0 | 0 |
-| 153 | [waux](https://github.com/sawissac) <sub>&#64;sawissac</sub> | **258** | 243 | 0 | 0 | 0 |
+| 149 | [Aung Khant Kyaw](https://github.com/aung-khantkyaw) <sub>&#64;aung-khantkyaw</sub> | **265** | 246 | 3 | 1 | 0 |
+| 150 | [Oakar Kyaw](https://github.com/Oakar-Kyaw) <sub>&#64;Oakar-Kyaw</sub> | **264** | 250 | 0 | 0 | 0 |
+| 151 | [Min Khant Naung](https://github.com/MinKhantNaung) <sub>&#64;MinKhantNaung</sub> | **263** | 215 | 46 | 0 | 0 |
+| 152 | [Mi Mi](https://github.com/mimikhainglin2001) <sub>&#64;mimikhainglin2001</sub> | **261** | 237 | 3 | 0 | 0 |
+| 153 | [Min-Thein-Khaing](https://github.com/Min-Thein-Khaing) <sub>&#64;Min-Thein-Khaing</sub> | **260** | 230 | 0 | 0 | 0 |
 | 154 | [ThuraNyi](https://github.com/Thuranyi98) <sub>&#64;Thuranyi98</sub> | **256** | 249 | 1 | 0 | 0 |
 | 155 | [Myat Thiha Soe](https://github.com/myatthihasoe) <sub>&#64;myatthihasoe</sub> | **253** | 165 | 69 | 2 | 0 |
 | 156 | [Kyaw Zay Ya Hein](https://github.com/KyawZayYaHein) <sub>&#64;KyawZayYaHein</sub> | **251** | 239 | 1 | 0 | 0 |
@@ -1066,16 +1066,16 @@
 | 230 | [Ashein](https://github.com/ashein-codethedreams) <sub>&#64;ashein-codethedreams</sub> | **165** | 147 | 1 | 0 | 0 |
 | 231 | [Sai Thi Han](https://github.com/SaiThihan) <sub>&#64;SaiThihan</sub> | **164** | 142 | 10 | 0 | 0 |
 | 232 | [Ko Htun](https://github.com/kohtun386) <sub>&#64;kohtun386</sub> | **164** | 26 | 111 | 1 | 11 |
-| 233 | [Bhone Pyae Sone](https://github.com/haru2004github) <sub>&#64;haru2004github</sub> | **163** | 150 | 0 | 0 | 0 |
-| 234 | [AmaraNK](https://github.com/AmraNK9) <sub>&#64;AmraNK9</sub> | **161** | 152 | 1 | 0 | 0 |
-| 235 | [khineminhtun](https://github.com/khaingminhtun) <sub>&#64;khaingminhtun</sub> | **161** | 134 | 11 | 0 | 0 |
-| 236 | [thetzkyii](https://github.com/kyiithelord) <sub>&#64;kyiithelord</sub> | **161** | 104 | 37 | 0 | 0 |
-| 237 | [Thet Pan](https://github.com/T8et) <sub>&#64;T8et</sub> | **160** | 150 | 0 | 0 | 0 |
-| 238 | [Ar Kar Lin](https://github.com/devarkarr) <sub>&#64;devarkarr</sub> | **159** | 131 | 5 | 4 | 1 |
-| 239 | [Pyae Sone Aung](https://github.com/PyaeSoneAungRgn) <sub>&#64;PyaeSoneAungRgn</sub> | **158** | 142 | 6 | 6 | 0 |
-| 240 | [Kelvin Drsith Nekolus](https://github.com/NekolusDrshKelvin) <sub>&#64;NekolusDrshKelvin</sub> | **157** | 147 | 0 | 0 | 0 |
-| 241 | [Quincy Nyan](https://github.com/quincynyan) <sub>&#64;quincynyan</sub> | **157** | 134 | 1 | 2 | 0 |
-| 242 | [Aungtayzar](https://github.com/Aungtayzar) <sub>&#64;Aungtayzar</sub> | **154** | 126 | 3 | 0 | 12 |
+| 233 | [AmaraNK](https://github.com/AmraNK9) <sub>&#64;AmraNK9</sub> | **161** | 152 | 1 | 0 | 0 |
+| 234 | [khineminhtun](https://github.com/khaingminhtun) <sub>&#64;khaingminhtun</sub> | **161** | 134 | 11 | 0 | 0 |
+| 235 | [thetzkyii](https://github.com/kyiithelord) <sub>&#64;kyiithelord</sub> | **161** | 104 | 37 | 0 | 0 |
+| 236 | [Thet Pan](https://github.com/T8et) <sub>&#64;T8et</sub> | **160** | 150 | 0 | 0 | 0 |
+| 237 | [Ar Kar Lin](https://github.com/devarkarr) <sub>&#64;devarkarr</sub> | **159** | 131 | 5 | 4 | 1 |
+| 238 | [Pyae Sone Aung](https://github.com/PyaeSoneAungRgn) <sub>&#64;PyaeSoneAungRgn</sub> | **158** | 142 | 6 | 6 | 0 |
+| 239 | [Kelvin Drsith Nekolus](https://github.com/NekolusDrshKelvin) <sub>&#64;NekolusDrshKelvin</sub> | **157** | 147 | 0 | 0 | 0 |
+| 240 | [Quincy Nyan](https://github.com/quincynyan) <sub>&#64;quincynyan</sub> | **157** | 134 | 1 | 2 | 0 |
+| 241 | [Aungtayzar](https://github.com/Aungtayzar) <sub>&#64;Aungtayzar</sub> | **154** | 126 | 3 | 0 | 12 |
+| 242 | [Bhone Pyae Sone](https://github.com/haru2004github) <sub>&#64;haru2004github</sub> | **153** | 140 | 0 | 0 | 0 |
 | 243 | [U Lwin Moe Oo](https://github.com/ulwinmoeoo) <sub>&#64;ulwinmoeoo</sub> | **150** | 138 | 1 | 0 | 0 |
 | 244 | [Aung Phone](https://github.com/aungphone-mm) <sub>&#64;aungphone-mm</sub> | **150** | 122 | 15 | 0 | 5 |
 | 245 | [Lwin Moe Paing](https://github.com/lwinmoepaing) <sub>&#64;lwinmoepaing</sub> | **150** | 108 | 0 | 34 | 6 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,365 of 2,289 discovered developers (924 awaiting measurement).
+- **Measured:** 1,365 of 2,291 discovered developers (926 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 103 of 161 in round 1.
+- **Location discovery:** term 106 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

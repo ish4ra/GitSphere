@@ -800,9 +800,9 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/jaestrada40"><img src="https://avatars.githubusercontent.com/u/43049997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaestrada40"><b>ElChavi</b></a><br><sub>&#64;jaestrada40 · 2 followers</sub></td>
-<td align="right"><b>531</b></td>
-<td align="right">501</td>
+<td><a href="https://github.com/jaestrada40"><img src="https://avatars.githubusercontent.com/u/43049997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaestrada40"><b>ElChavi</b></a><br><sub>&#64;jaestrada40 · 4 followers</sub></td>
+<td align="right"><b>528</b></td>
+<td align="right">499</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1009,11 +1009,11 @@
 | 173 | [WallyMedinaSam](https://github.com/wmedinasam) <sub>&#64;wmedinasam</sub> | **304** | 213 | 54 | 1 | 23 |
 | 174 | [Alejandro Tejada](https://github.com/tej17584) <sub>&#64;tej17584</sub> | **303** | 271 | 30 | 0 | 0 |
 | 175 | [Hugo Ordonez](https://github.com/hugh128) <sub>&#64;hugh128</sub> | **303** | 249 | 37 | 0 | 0 |
-| 176 | [Byron Fernando Torres Ajxup](https://github.com/ByFer12) <sub>&#64;ByFer12</sub> | **302** | 246 | 48 | 0 | 0 |
-| 177 | [Kevin Contreras](https://github.com/Kevin-Contreras) <sub>&#64;Kevin-Contreras</sub> | **296** | 284 | 8 | 0 | 0 |
-| 178 | [Alex Alonzo](https://github.com/ALODEV-GT) <sub>&#64;ALODEV-GT</sub> | **296** | 277 | 13 | 0 | 0 |
-| 179 | [Allan Gallo](https://github.com/allangallo) <sub>&#64;allangallo</sub> | **296** | 275 | 19 | 0 | 0 |
-| 180 | [Jose López](https://github.com/JPLopez23) <sub>&#64;JPLopez23</sub> | **295** | 254 | 1 | 0 | 0 |
+| 176 | [Kevin Contreras](https://github.com/Kevin-Contreras) <sub>&#64;Kevin-Contreras</sub> | **296** | 284 | 8 | 0 | 0 |
+| 177 | [Alex Alonzo](https://github.com/ALODEV-GT) <sub>&#64;ALODEV-GT</sub> | **296** | 277 | 13 | 0 | 0 |
+| 178 | [Allan Gallo](https://github.com/allangallo) <sub>&#64;allangallo</sub> | **296** | 275 | 19 | 0 | 0 |
+| 179 | [Jose López](https://github.com/JPLopez23) <sub>&#64;JPLopez23</sub> | **295** | 254 | 1 | 0 | 0 |
+| 180 | [Byron Fernando Torres Ajxup](https://github.com/ByFer12) <sub>&#64;ByFer12</sub> | **295** | 240 | 48 | 0 | 0 |
 | 181 | [JoseP0B](https://github.com/JoseOrdonezB) <sub>&#64;JoseOrdonezB</sub> | **293** | 266 | 0 | 0 | 0 |
 | 182 | [Iván Roblero](https://github.com/moonshin3z) <sub>&#64;moonshin3z</sub> | **292** | 243 | 14 | 0 | 6 |
 | 183 | [Luis Ortiz](https://github.com/ChutLuis) <sub>&#64;ChutLuis</sub> | **288** | 278 | 5 | 0 | 0 |

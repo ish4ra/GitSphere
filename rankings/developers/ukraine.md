@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/knoxryder323"><img src="https://avatars.githubusercontent.com/u/27845032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knoxryder323"><b>Ustym Kushnir</b></a><br><sub>&#64;knoxryder323</sub></td>
-<td align="right"><b>1,183</b></td>
+<td align="right"><b>1,185</b></td>
 <td align="right">2</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Dmytro1991ua"><img src="https://avatars.githubusercontent.com/u/61331410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmytro1991ua"><b>Dmytro Kurchenko</b></a><br><sub>&#64;Dmytro1991ua</sub></td>
-<td align="right"><b>1,095</b></td>
+<td align="right"><b>1,094</b></td>
 <td align="right">36</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>967</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/serhii-londar"><img src="https://avatars.githubusercontent.com/u/15808174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhii-londar"><b>Serhii Londar</b></a><br><sub>&#64;serhii-londar</sub></td>
-<td align="right"><b>885</b></td>
+<td align="right"><b>886</b></td>
 <td align="right">144</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
@@ -250,20 +250,20 @@
 <td align="right">33</td>
 <td><a href="https://github.com/roman01la"><img src="https://avatars.githubusercontent.com/u/1355501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman01la"><b>Roman Liutikov</b></a><br><sub>&#64;roman01la</sub></td>
 <td align="right"><b>858</b></td>
-<td align="right">131</td>
+<td align="right">132</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/NeoZorK"><img src="https://avatars.githubusercontent.com/u/63606118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoZorK"><b>Rostyslav Shcherbyna</b></a><br><sub>&#64;NeoZorK</sub></td>
-<td align="right"><b>852</b></td>
+<td align="right"><b>855</b></td>
 <td align="right">4</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/dgam777"><img src="https://avatars.githubusercontent.com/u/35722068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dgam777"><b>bear crypto</b></a><br><sub>&#64;dgam777</sub></td>
-<td align="right"><b>847</b></td>
+<td align="right"><b>846</b></td>
 <td align="right">27</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/AndriyPapirnyk"><img src="https://avatars.githubusercontent.com/u/105712915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndriyPapirnyk"><b>Andriy Papirnyk</b></a><br><sub>&#64;AndriyPapirnyk</sub></td>
-<td align="right"><b>802</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">74</td>
 <td><sub>Ukraine , Lviv</sub></td>
 </tr>
@@ -318,36 +318,36 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/dkaraush"><img src="https://avatars.githubusercontent.com/u/10834227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkaraush"><b>Dmytro Karaush</b></a><br><sub>&#64;dkaraush</sub></td>
+<td align="right"><b>742</b></td>
+<td align="right">64</td>
+<td><sub>Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/Latand"><img src="https://avatars.githubusercontent.com/u/36363097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Latand"><b>Kostiantyn Kriuchkov</b></a><br><sub>&#64;Latand</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">88</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/javadev"><img src="https://avatars.githubusercontent.com/u/348496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javadev"><b>Valentyn Kolesnikov</b></a><br><sub>&#64;javadev</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>702</b></td>
 <td align="right">13</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/v-makarovskyi"><img src="https://avatars.githubusercontent.com/u/95641884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v-makarovskyi"><b>Volodymyr Makarovskyi</b></a><br><sub>&#64;v-makarovskyi</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>681</b></td>
 <td align="right">48</td>
 <td><sub>Kiev, Ukraine</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><a href="https://github.com/dkaraush"><img src="https://avatars.githubusercontent.com/u/10834227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkaraush"><b>Dmytro Karaush</b></a><br><sub>&#64;dkaraush</sub></td>
-<td align="right"><b>672</b></td>
-<td align="right">64</td>
-<td><sub>Ukraine</sub></td>
-</tr>
-<tr>
 <td align="right">47</td>
 <td><a href="https://github.com/lgtome"><img src="https://avatars.githubusercontent.com/u/73399949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lgtome"><b>Denys</b></a><br><sub>&#64;lgtome</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>669</b></td>
 <td align="right">50</td>
 <td><sub>Ukraine, Kyiv</sub></td>
 </tr>
@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv</sub></td>
+<td align="right"><b>531</b></td>
+<td align="right">139</td>
+<td><sub>Ukraine</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/gmarik"><img src="https://avatars.githubusercontent.com/u/31292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmarik"><b>gmarik</b></a><br><sub>&#64;gmarik</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">76</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/vixentael"><img src="https://avatars.githubusercontent.com/u/2877920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vixentael"><b>vixentael</b></a><br><sub>&#64;vixentael</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">48</td>
 <td><sub>Kyiv, Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/rashevskyv"><img src="https://avatars.githubusercontent.com/u/18294541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rashevskyv"><b>xHR</b></a><br><sub>&#64;rashevskyv</sub></td>
-<td align="right"><b>529</b></td>
-<td align="right">139</td>
-<td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Kyiv | 224 | ████████ | #2 <a href="https://github.com/mourner">&#64;mourner</a> |
 | Lviv | 71 | ██▌ | #23 <a href="https://github.com/knoxryder323">&#64;knoxryder323</a> |
-| Kiev | 28 | █ | #45 <a href="https://github.com/v-makarovskyi">&#64;v-makarovskyi</a> |
+| Kiev | 28 | █ | #46 <a href="https://github.com/v-makarovskyi">&#64;v-makarovskyi</a> |
 | Kharkiv | 26 | ▉ | #1 <a href="https://github.com/dbunt1tled">&#64;dbunt1tled</a> |
 | Odesa | 15 | ▌ | #39 <a href="https://github.com/BloodAxe">&#64;BloodAxe</a> |
 | Dnipro | 9 | ▍ | #178 <a href="https://github.com/thehavre">&#64;thehavre</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

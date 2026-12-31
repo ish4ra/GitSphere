@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guibranco"><b>Guilherme Branco Stracini</b></a><br><sub>&#64;guibranco</sub></td>
-<td align="right"><b>930</b></td>
+<td align="right"><b>929</b></td>
 <td align="right">89</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -193,14 +193,14 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/cpq"><img src="https://avatars.githubusercontent.com/u/601816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpq"><b>Sergey Lyubka</b></a><br><sub>&#64;cpq</sub></td>
-<td align="right"><b>870</b></td>
+<td align="right"><b>871</b></td>
 <td align="right">12</td>
 <td><sub>Galway, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Prdsilva80"><img src="https://avatars.githubusercontent.com/u/110048042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prdsilva80"><b>Paulo Roberto</b></a><br><sub>&#64;Prdsilva80</sub></td>
-<td align="right"><b>855</b></td>
+<td align="right"><b>854</b></td>
 <td align="right">15</td>
 <td><sub>Dublin - Ireland</sub></td>
 </tr>

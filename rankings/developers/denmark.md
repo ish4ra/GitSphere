@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikker"><b>Mikkel Malmberg</b></a><br><sub>&#64;mikker</sub></td>
 <td align="right"><b>982</b></td>
-<td align="right">172</td>
+<td align="right">173</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ilyamiro"><img src="https://avatars.githubusercontent.com/u/142908366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyamiro"><b>Illia Miroshnichenko</b></a><br><sub>&#64;ilyamiro</sub></td>
-<td align="right"><b>951</b></td>
-<td align="right">40</td>
+<td align="right"><b>954</b></td>
+<td align="right">43</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/davsclaus"><img src="https://avatars.githubusercontent.com/u/477100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davsclaus"><b>Claus Ibsen</b></a><br><sub>&#64;davsclaus</sub></td>
 <td align="right"><b>709</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/alexanmtz"><img src="https://avatars.githubusercontent.com/u/88840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanmtz"><b>Alexandre Magno</b></a><br><sub>&#64;alexanmtz</sub></td>
-<td align="right"><b>454</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">85</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Shiva108"><img src="https://avatars.githubusercontent.com/u/13223532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shiva108"><b>Shiv4x6c</b></a><br><sub>&#64;Shiva108</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">74</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -1118,7 +1118,7 @@
 | 476 | [Carl Emil Carlsen](https://github.com/cecarlsen) <sub>&#64;cecarlsen</sub> | **86** | 0 | <sub>Copenhagen</sub> |
 | 477 | [Torben Leth](https://github.com/SShadowS) <sub>&#64;SShadowS</sub> | **85** | 77 | <sub>Denmark</sub> |
 | 478 | [Peter Suhm](https://github.com/petersuhm) <sub>&#64;petersuhm</sub> | **85** | 75 | <sub>Copenhagen, Denmark</sub> |
-| 479 | [Gary Coady](https://github.com/fiadliel) <sub>&#64;fiadliel</sub> | **84** | 107 | <sub>Copenhagen, Denmark</sub> |
+| 479 | [Gary Coady](https://github.com/fiadliel) <sub>&#64;fiadliel</sub> | **84** | 106 | <sub>Copenhagen, Denmark</sub> |
 | 480 | [Yulian Kuncheff](https://github.com/daegalus) <sub>&#64;daegalus</sub> | **84** | 86 | <sub>Copenhagen, Denmark</sub> |
 | 481 | [Jas](https://github.com/jsmnbom) <sub>&#64;jsmnbom</sub> | **84** | 54 | <sub>Denmark</sub> |
 | 482 | [Albert Møller Nielsen](https://github.com/AlbertMN) <sub>&#64;AlbertMN</sub> | **84** | 21 | <sub>Denmark</sub> |

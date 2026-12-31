@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Safae26"><img src="https://avatars.githubusercontent.com/u/149904770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safae26"><b>Safae ERAJI</b></a><br><sub>&#64;Safae26</sub></td>
-<td align="right"><b>1,021</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">40</td>
 <td><sub>Meknes, Morocco</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/walidbosso"><img src="https://avatars.githubusercontent.com/u/121355412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walidbosso"><b>Walid BOUSSOU</b></a><br><sub>&#64;walidbosso</sub></td>
-<td align="right"><b>859</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">30</td>
 <td><sub>Tetouan, Morocco.</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/DevOam"><img src="https://avatars.githubusercontent.com/u/114288376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevOam"><b>mohamed reda lakouas</b></a><br><sub>&#64;DevOam</sub></td>
-<td align="right"><b>810</b></td>
+<td align="right"><b>811</b></td>
 <td align="right">109</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -172,21 +172,21 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/younesseddahby"><img src="https://avatars.githubusercontent.com/u/106482563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/younesseddahby"><b>youness eddahby</b></a><br><sub>&#64;younesseddahby</sub></td>
-<td align="right"><b>775</b></td>
-<td align="right">12</td>
+<td align="right"><b>774</b></td>
+<td align="right">16</td>
 <td><sub>morocco</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/hyper-ayoub"><img src="https://avatars.githubusercontent.com/u/133155846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyper-ayoub"><b>ayoub bouagna</b></a><br><sub>&#64;hyper-ayoub</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">39</td>
 <td><sub>From Casablanca, Morocco – exploring, creating,…</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassnemo"><b>Yassine Erradouani</b></a><br><sub>&#64;yassnemo</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">27</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/medyo"><img src="https://avatars.githubusercontent.com/u/2389584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medyo"><b>Mehdi Sakout</b></a><br><sub>&#64;medyo</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>526</b></td>
 <td align="right">25</td>
 <td><sub>Morocco</sub></td>
 </tr>

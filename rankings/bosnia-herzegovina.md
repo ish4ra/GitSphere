@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/adnanademovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanademovic/rosrust"><b>adnanademovic/rosrust</b></a><br><sub>Pure Rust implementation of a ROS client library</sub></td>
 <td align="right"><b>788</b></td>
-<td align="right">81</td>
+<td align="right">82</td>
 <td>Rust</td>
 </tr>
 <tr>

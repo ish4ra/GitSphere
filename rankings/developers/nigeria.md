@@ -137,21 +137,21 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/engripaye"><img src="https://avatars.githubusercontent.com/u/155247530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engripaye"><b>Engr. Ipaye Babatunde</b></a><br><sub>&#64;engripaye</sub></td>
-<td align="right"><b>1,131</b></td>
+<td align="right"><b>1,130</b></td>
 <td align="right">180</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/godstime-dev"><img src="https://avatars.githubusercontent.com/u/250816403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godstime-dev"><b>Godstime</b></a><br><sub>&#64;godstime-dev</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,020</b></td>
 <td align="right">7</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/danieledjang1-jpg"><img src="https://avatars.githubusercontent.com/u/305431150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieledjang1-jpg"><b>Daniel Edjang</b></a><br><sub>&#64;danieledjang1-jpg</sub></td>
-<td align="right"><b>976</b></td>
+<td align="right"><b>979</b></td>
 <td align="right">31</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/danmaster01"><img src="https://avatars.githubusercontent.com/u/137842870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danmaster01"><b>horlar</b></a><br><sub>&#64;danmaster01</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">16</td>
-<td><sub>Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><a href="https://github.com/Ifeoluwa00"><img src="https://avatars.githubusercontent.com/u/81241135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ifeoluwa00"><b>Ifeoluwa Olukayode</b></a><br><sub>&#64;Ifeoluwa00</sub></td>
 <td align="right"><b>685</b></td>
 <td align="right">3</td>
 <td><sub>Lagos</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/danmaster01"><img src="https://avatars.githubusercontent.com/u/137842870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danmaster01"><b>horlar</b></a><br><sub>&#64;danmaster01</sub></td>
+<td align="right"><b>684</b></td>
+<td align="right">16</td>
+<td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -1388,7 +1388,7 @@
 | 738 | [Iwundu Nmasinachi Mary](https://github.com/NmasinachiMary) <sub>&#64;NmasinachiMary</sub> | **95** | 20 | <sub>Lagos, Nigeria.</sub> |
 | 739 | [Ohanwe Mathilda](https://github.com/Ohanwe27kk) <sub>&#64;Ohanwe27kk</sub> | **95** | 1 | <sub>Nigeria</sub> |
 | 740 | [Olu Adeyemo](https://github.com/theoafactor) <sub>&#64;theoafactor</sub> | **94** | 260 | <sub>Lagos, Nigeria</sub> |
-| 741 | [David Asaolu](https://github.com/dha-stix) <sub>&#64;dha-stix</sub> | **94** | 171 | <sub>Lagos, Nigeria</sub> |
+| 741 | [David Asaolu](https://github.com/dha-stix) <sub>&#64;dha-stix</sub> | **94** | 176 | <sub>Lagos, Nigeria</sub> |
 | 742 | [ifeanyi kalu](https://github.com/fazzy12) <sub>&#64;fazzy12</sub> | **94** | 149 | <sub>lagos nigeria</sub> |
 | 743 | [Mohammed Olalekan Patrick](https://github.com/PatrickEinstein) <sub>&#64;PatrickEinstein</sub> | **94** | 98 | <sub>Lagos Nigeria</sub> |
 | 744 | [chukwuemeka](https://github.com/ChukwuemekaAham) <sub>&#64;ChukwuemekaAham</sub> | **94** | 88 | <sub>Lagos, Nigeria</sub> |

@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/kaochenlong"><img src="https://avatars.githubusercontent.com/u/33090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaochenlong"><b>Eddie Kao 高見龍</b></a><br><sub>&#64;kaochenlong</sub></td>
-<td align="right"><b>1,688</b></td>
+<td align="right"><b>1,689</b></td>
 <td align="right">242</td>
 <td><sub>Taiwan, Taipei</sub></td>
 </tr>
@@ -277,15 +277,15 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/r97221004"><img src="https://avatars.githubusercontent.com/u/79312588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r97221004"><b>Matt Chang</b></a><br><sub>&#64;r97221004</sub></td>
-<td align="right"><b>922</b></td>
-<td align="right">12</td>
+<td align="right"><b>924</b></td>
+<td align="right">13</td>
 <td><sub>Taipei, Taichung</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/strategist922"><img src="https://avatars.githubusercontent.com/u/2128570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/strategist922"><b>James Chang</b></a><br><sub>&#64;strategist922</sub></td>
-<td align="right"><b>921</b></td>
-<td align="right">9,370</td>
+<td align="right"><b>922</b></td>
+<td align="right">9,375</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/yuaanlin"><img src="https://avatars.githubusercontent.com/u/21105863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuaanlin"><b>Yuanlin Lin</b></a><br><sub>&#64;yuaanlin</sub></td>
-<td align="right"><b>813</b></td>
+<td align="right"><b>814</b></td>
 <td align="right">89</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/roberthsu2003"><img src="https://avatars.githubusercontent.com/u/1614274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roberthsu2003"><b>徐國堂</b></a><br><sub>&#64;roberthsu2003</sub></td>
 <td align="right"><b>753</b></td>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><sub>Taipei/Taiwan</sub></td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pan93412"><b>Yi-Jyun Pan</b></a><br><sub>&#64;pan93412</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>714</b></td>
 <td align="right">420</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -423,9 +423,9 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x200706"><b>Axcellen</b></a><br><sub>&#64;x200706</sub></td>
+<td><a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x200706"><b>Chris</b></a><br><sub>&#64;x200706</sub></td>
 <td align="right"><b>684</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/goodjack"><img src="https://avatars.githubusercontent.com/u/1116129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goodjack"><b>小克</b></a><br><sub>&#64;goodjack</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>668</b></td>
 <td align="right">159</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Ethan Huang](https://github.com/ethanhuang13) <sub>&#64;ethanhuang13</sub> | **458** | 51 | <sub>Taipei, Taiwan</sub> |
+| 101 | [Ethan Huang](https://github.com/ethanhuang13) <sub>&#64;ethanhuang13</sub> | **459** | 51 | <sub>Taipei, Taiwan</sub> |
 | 102 | [DaidoujiChen](https://github.com/DaidoujiChen) <sub>&#64;DaidoujiChen</sub> | **455** | 106 | <sub>台灣</sub> |
 | 103 | [Luc](https://github.com/luc-github) <sub>&#64;luc-github</sub> | **451** | 69 | <sub>Taiwan</sub> |
 | 104 | [endy 台湾小凡（余昌鸿）](https://github.com/bhnddowinf) <sub>&#64;bhnddowinf</sub> | **448** | 27 | <sub>Taiwan</sub> |
@@ -852,7 +852,7 @@
 | 218 | [Eric ShangKuan](https://github.com/ericsk) <sub>&#64;ericsk</sub> | **286** | 60 | <sub>Taipei, Taiwan</sub> |
 | 219 | [Ian Chen](https://github.com/ianchen0119) <sub>&#64;ianchen0119</sub> | **281** | 145 | <sub>Taiwan</sub> |
 | 220 | [Kito Cheng](https://github.com/kito-cheng) <sub>&#64;kito-cheng</sub> | **278** | 60 | <sub>Taiwan</sub> |
-| 221 | [Eric Liu](https://github.com/eric612) <sub>&#64;eric612</sub> | **278** | 59 | <sub>Hsinchu,Taiwan</sub> |
+| 221 | [Eric Liu](https://github.com/eric612) <sub>&#64;eric612</sub> | **277** | 59 | <sub>Hsinchu,Taiwan</sub> |
 | 222 | [Yuren Ju (yurenju)](https://github.com/yurenju) <sub>&#64;yurenju</sub> | **276** | 200 | <sub>Taipei, Taiwan</sub> |
 | 223 | [Chocobo1](https://github.com/Chocobo1) <sub>&#64;Chocobo1</sub> | **276** | 140 | <sub>ROC (Taiwan)</sub> |
 | 224 | [クエン酸](https://github.com/kuanyui) <sub>&#64;kuanyui</sub> | **276** | 92 | <sub>Keelung, Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

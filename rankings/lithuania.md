@@ -221,21 +221,21 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>854</b></td>
 <td align="right">66</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/objgraph"><b>mgedmin/objgraph</b></a><br><sub>Visually explore Python object graphs</sub></td>
-<td align="right"><b>840</b></td>
+<td align="right"><b>841</b></td>
 <td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/boxbilling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boxbilling/boxbilling"><b>boxbilling/boxbilling</b></a> <sub>archived</sub><br><sub>BoxBilling - Open source billing and client management software</sub></td>
-<td align="right"><b>832</b></td>
+<td align="right"><b>831</b></td>
 <td align="right">367</td>
 <td>PHP</td>
 </tr>

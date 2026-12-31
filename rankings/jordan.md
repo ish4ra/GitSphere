@@ -33,14 +33,14 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-zod-generator"><b>omar-dulaimi/prisma-zod-generator</b></a><br><sub>Prisma 2+ generator to emit Zod schemas from your Prisma schema</sub></td>
 <td align="right"><b>826</b></td>
-<td align="right">78</td>
+<td align="right">77</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/shadijhade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadijhade/glint"><b>shadijhade/glint</b></a><br><sub>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any driv…</sub></td>
-<td align="right"><b>805</b></td>
-<td align="right">59</td>
+<td align="right"><b>823</b></td>
+<td align="right">58</td>
 <td>Rust</td>
 </tr>
 <tr>

@@ -7,8 +7,8 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":4,"candidates":1959,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":160,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1198,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":866,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1200,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":866,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":3,"id":"U_kgDOCgHYnQ","login":"DavFilsDev","name":"F. Miharisoa David Fils RATIANDRAIBE","url":"https://github.com/DavFilsDev","avatarUrl":"https://avatars.githubusercontent.com/u/167893149?s=80&v=4","followers":621,"publicRepos":107,"location":"Antananarivo Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":4,"id":"MDQ6VXNlcjE1ODc3MTA2","login":"tsirysndr","name":"Tsiry Sandratraina","url":"https://github.com/tsirysndr","avatarUrl":"https://avatars.githubusercontent.com/u/15877106?s=80&v=4","followers":618,"publicRepos":353,"location":"Antananarivo / Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":5,"id":"MDQ6VXNlcjYwODQ5MTMw","login":"mattnix4","name":"Nix Ra","url":"https://github.com/mattnix4","avatarUrl":"https://avatars.githubusercontent.com/u/60849130?s=80&v=4","followers":416,"publicRepos":117,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCehCRQ","login":"NaffyLien","name":"ANDRIANAIVO Nafafisoa","url":"https://github.com/NaffyLien","avatarUrl":"https://avatars.githubusercontent.com/u/166216261?s=80&v=4","followers":4,"publicRepos":19,"location":"Fianarantsoa, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjQ4ODM1Mzcw","login":"Nariniaina","name":"Nariniaina RAMANANTSALAMA","url":"https://github.com/Nariniaina","avatarUrl":"https://avatars.githubusercontent.com/u/48835370?s=80&v=4","followers":4,"publicRepos":18,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "76427d04ca424180",
-"updatedAt": "2026-12-31T12:11:29.062Z",
+"contentHash": "455fca5c326dd299",
+"updatedAt": "2026-12-31T12:55:35.684Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T12:11:29.062Z"
+"generatedAt": "2026-12-31T12:55:35.684Z"
 }

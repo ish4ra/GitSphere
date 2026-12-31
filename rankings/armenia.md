@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;95k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AM.json">JSON</a>
 
 </div>
 
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/moreirashane56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moreirashane56/nextlimit-maxwell-render-6"><b>moreirashane56/nextlimit-maxwell-render-6</b></a><br><sub>Renders physically based spectral lighting and GPU-accelerated global illumination for production scenes using the Wind…</sub></td>
+<td align="right"><b>767</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/05bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/05bit/peewee-async"><b>05bit/peewee-async</b></a><br><sub>Asynchronous interface for peewee ORM powered by asyncio</sub></td>
 <td align="right"><b>765</b></td>
 <td align="right">97</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/moreirashane56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moreirashane56/nextlimit-maxwell-render-6"><b>moreirashane56/nextlimit-maxwell-render-6</b></a><br><sub>Renders physically based spectral lighting and GPU-accelerated global illumination for production scenes using the Wind…</sub></td>
-<td align="right"><b>736</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -742,7 +742,7 @@
 | C++ | 5 | ██▋ | 7.3k | #3 <a href="https://github.com/unum-cloud/USearch">unum-cloud/USearch</a> |
 | No language detected | 5 | ██▋ | 5.6k | #4 <a href="https://github.com/ivbeg/awesome-status-pages">ivbeg/awesome-status-pages</a> |
 | Swift | 4 | ██▏ | 4.3k | #6 <a href="https://github.com/khoren93/SwiftHub">khoren93/SwiftHub</a> |
-| Rust | 4 | ██▏ | 2.1k | #31 <a href="https://github.com/moreirashane56/nextlimit-maxwell-render-6">moreirashane56/nextlimit-maxwell-render…</a> |
+| Rust | 4 | ██▏ | 2.2k | #30 <a href="https://github.com/moreirashane56/nextlimit-maxwell-render-6">moreirashane56/nextlimit-maxwell-render…</a> |
 | HTML | 3 | █▋ | 4.1k | #7 <a href="https://github.com/modularcode/modular-admin-html">modularcode/modular-admin-html</a> |
 | C | 3 | █▋ | 4.0k | #10 <a href="https://github.com/vtereshkov/umka-lang">vtereshkov/umka-lang</a> |
 | PHP | 3 | █▋ | 2.1k | #16 <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder">khanamiryan/php-qrcode-detector-decoder</a> |

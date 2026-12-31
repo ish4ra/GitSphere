@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu · 703 followers</sub></td>
+<td><a href="https://github.com/chojuninengu"><img src="https://avatars.githubusercontent.com/u/180976849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chojuninengu"><b>JU-NINE NGU CHO</b></a><br><sub>&#64;chojuninengu · 704 followers</sub></td>
 <td align="right"><b>6,324</b></td>
 <td align="right">5,689</td>
 <td align="right">217</td>
@@ -666,10 +666,10 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/NkwaTambe"><img src="https://avatars.githubusercontent.com/u/122091930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NkwaTambe"><b>NkwaTambe</b></a><br><sub>&#64;NkwaTambe · 24 followers</sub></td>
-<td align="right"><b>846</b></td>
-<td align="right">448</td>
+<td align="right"><b>843</b></td>
+<td align="right">444</td>
 <td align="right">168</td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td align="right">121</td>
 </tr>
 <tr>
@@ -971,7 +971,7 @@
 | 135 | [~Randy blaze 🍀](https://github.com/Randyblazedev) <sub>&#64;Randyblazedev</sub> | **523** | 489 | 3 | 0 | 2 |
 | 136 | [Russel Fotie Koagne](https://github.com/russelfotie777-source) <sub>&#64;russelfotie777-source</sub> | **522** | 366 | 139 | 0 | 0 |
 | 137 | [Ghislain1](https://github.com/Ghislain1) <sub>&#64;Ghislain1</sub> | **517** | 436 | 52 | 4 | 12 |
-| 138 | [Franck-Sorel](https://github.com/Franck-Sorel) <sub>&#64;Franck-Sorel</sub> | **512** | 256 | 108 | 14 | 97 |
+| 138 | [Franck-Sorel](https://github.com/Franck-Sorel) <sub>&#64;Franck-Sorel</sub> | **517** | 256 | 113 | 14 | 97 |
 | 139 | [Dassi Dieudonne](https://github.com/dascomsoft) <sub>&#64;dascomsoft</sub> | **510** | 478 | 0 | 0 | 0 |
 | 140 | [Gilbert Temgoua](https://github.com/tem-ctrl) <sub>&#64;tem-ctrl</sub> | **504** | 328 | 117 | 9 | 32 |
 | 141 | [Gerard Lonzi](https://github.com/gerardlonzi) <sub>&#64;gerardlonzi</sub> | **500** | 411 | 48 | 0 | 24 |
@@ -1360,13 +1360,13 @@
 | 508 | [Nathanaël](https://github.com/lontsimesmer) <sub>&#64;lontsimesmer</sub> | **123** | 99 | 17 | 0 | 0 |
 | 509 | [Ndzishepngong George Tarla](https://github.com/GeorgeeFlash) <sub>&#64;GeorgeeFlash</sub> | **122** | 118 | 0 | 0 | 0 |
 | 510 | [dev237](https://github.com/chendjou237) <sub>&#64;chendjou237</sub> | **122** | 112 | 4 | 0 | 0 |
-| 511 | [Kongnyuy Livingston Tardzenyuy](https://github.com/LivingstonTardzenyuy) <sub>&#64;LivingstonTardzenyuy</sub> | **122** | 100 | 14 | 0 | 0 |
-| 512 | [Chretien Rostini](https://github.com/Chret237) <sub>&#64;Chret237</sub> | **122** | 100 | 5 | 0 | 0 |
-| 513 | [Kamgo N Elton](https://github.com/kelton-glitch) <sub>&#64;kelton-glitch</sub> | **122** | 80 | 35 | 0 | 0 |
-| 514 | [brayan harry](https://github.com/gekkin-programmer) <sub>&#64;gekkin-programmer</sub> | **121** | 113 | 0 | 0 | 0 |
-| 515 | [Tiza Talla](https://github.com/kurocifer) <sub>&#64;kurocifer</sub> | **121** | 90 | 11 | 0 | 3 |
-| 516 | [Samuel Njoya](https://github.com/samuelNjoya) <sub>&#64;samuelNjoya</sub> | **120** | 103 | 5 | 2 | 0 |
-| 517 | [Duclair Fopa Kuete](https://github.com/ubuntu-assist) <sub>&#64;ubuntu-assist</sub> | **120** | 102 | 10 | 0 | 2 |
+| 511 | [Chretien Rostini](https://github.com/Chret237) <sub>&#64;Chret237</sub> | **122** | 100 | 5 | 0 | 0 |
+| 512 | [Kamgo N Elton](https://github.com/kelton-glitch) <sub>&#64;kelton-glitch</sub> | **122** | 80 | 35 | 0 | 0 |
+| 513 | [brayan harry](https://github.com/gekkin-programmer) <sub>&#64;gekkin-programmer</sub> | **121** | 113 | 0 | 0 | 0 |
+| 514 | [Tiza Talla](https://github.com/kurocifer) <sub>&#64;kurocifer</sub> | **121** | 90 | 11 | 0 | 3 |
+| 515 | [Samuel Njoya](https://github.com/samuelNjoya) <sub>&#64;samuelNjoya</sub> | **120** | 103 | 5 | 2 | 0 |
+| 516 | [Duclair Fopa Kuete](https://github.com/ubuntu-assist) <sub>&#64;ubuntu-assist</sub> | **120** | 102 | 10 | 0 | 2 |
+| 517 | [Kongnyuy Livingston Tardzenyuy](https://github.com/LivingstonTardzenyuy) <sub>&#64;LivingstonTardzenyuy</sub> | **120** | 98 | 14 | 0 | 0 |
 | 518 | [Kiven Alaric](https://github.com/kivenalaric) <sub>&#64;kivenalaric</sub> | **120** | 92 | 17 | 0 | 0 |
 | 519 | [Florian Tchomga](https://github.com/flocod) <sub>&#64;flocod</sub> | **120** | 64 | 0 | 0 | 0 |
 | 520 | [NARCISSE NDONGKAIN](https://github.com/Narcisse1) <sub>&#64;Narcisse1</sub> | **119** | 111 | 0 | 0 | 0 |
@@ -1507,11 +1507,11 @@
 | 655 | [theblackdev](https://github.com/marcSitze) <sub>&#64;marcSitze</sub> | **81** | 68 | 6 | 0 | 0 |
 | 656 | [ndimah](https://github.com/jay-ike) <sub>&#64;jay-ike</sub> | **80** | 79 | 0 | 0 | 0 |
 | 657 | [NOUMBA](https://github.com/Noumba) <sub>&#64;Noumba</sub> | **80** | 78 | 0 | 0 | 0 |
-| 658 | [ndemeyvan](https://github.com/ndemeyvan) <sub>&#64;ndemeyvan</sub> | **80** | 66 | 5 | 0 | 0 |
-| 659 | [Domou Namou Brice Armel](https://github.com/DBryzz) <sub>&#64;DBryzz</sub> | **80** | 59 | 8 | 0 | 7 |
-| 660 | [TENE FONKOU ROMARIC](https://github.com/romaricte) <sub>&#64;romaricte</sub> | **80** | 49 | 12 | 0 | 0 |
-| 661 | [Bosco KUATE](https://github.com/jbkuate) <sub>&#64;jbkuate</sub> | **80** | 42 | 18 | 0 | 10 |
-| 662 | [Enow Divine](https://github.com/enowdivine) <sub>&#64;enowdivine</sub> | **79** | 72 | 0 | 0 | 0 |
+| 658 | [Enow Divine](https://github.com/enowdivine) <sub>&#64;enowdivine</sub> | **80** | 73 | 0 | 0 | 0 |
+| 659 | [ndemeyvan](https://github.com/ndemeyvan) <sub>&#64;ndemeyvan</sub> | **80** | 66 | 5 | 0 | 0 |
+| 660 | [Domou Namou Brice Armel](https://github.com/DBryzz) <sub>&#64;DBryzz</sub> | **80** | 59 | 8 | 0 | 7 |
+| 661 | [TENE FONKOU ROMARIC](https://github.com/romaricte) <sub>&#64;romaricte</sub> | **80** | 49 | 12 | 0 | 0 |
+| 662 | [Bosco KUATE](https://github.com/jbkuate) <sub>&#64;jbkuate</sub> | **80** | 42 | 18 | 0 | 10 |
 | 663 | [kkanka&#95;sana](https://github.com/KODJIKanka) <sub>&#64;KODJIKanka</sub> | **79** | 68 | 0 | 0 | 0 |
 | 664 | [Ilassi djoba lionel vutus](https://github.com/kribst) <sub>&#64;kribst</sub> | **78** | 66 | 0 | 0 | 0 |
 | 665 | [Collins Wandji](https://github.com/Wandji69) <sub>&#64;Wandji69</sub> | **78** | 43 | 2 | 7 | 16 |

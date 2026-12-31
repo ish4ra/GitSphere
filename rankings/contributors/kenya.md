@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/wangerekaharun"><img src="https://avatars.githubusercontent.com/u/15122455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangerekaharun"><b>Harun Wangereka</b></a><br><sub>&#64;wangerekaharun · 667 followers</sub></td>
+<td><a href="https://github.com/wangerekaharun"><img src="https://avatars.githubusercontent.com/u/15122455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangerekaharun"><b>Harun Wangereka</b></a><br><sub>&#64;wangerekaharun · 668 followers</sub></td>
 <td align="right"><b>1,413</b></td>
 <td align="right">381</td>
 <td align="right">334</td>
@@ -1109,13 +1109,13 @@
 | 265 | [Frankline Sable](https://github.com/Frankline-Sable) <sub>&#64;Frankline-Sable</sub> | **308** | 274 | 2 | 0 | 2 |
 | 266 | [Olive Bishop](https://github.com/olivebishop) <sub>&#64;olivebishop</sub> | **308** | 265 | 25 | 0 | 1 |
 | 267 | [Fredrick Kebaso](https://github.com/fredrickkebaso) <sub>&#64;fredrickkebaso</sub> | **305** | 303 | 0 | 0 | 0 |
-| 268 | [Linus Kipkemoi Langat](https://github.com/Developer-Linus) <sub>&#64;Developer-Linus</sub> | **304** | 193 | 65 | 1 | 29 |
-| 269 | [Malcolm Githuka](https://github.com/Malcolm-G) <sub>&#64;Malcolm-G</sub> | **302** | 294 | 0 | 0 | 0 |
-| 270 | [Dave](https://github.com/DevitoDbug) <sub>&#64;DevitoDbug</sub> | **302** | 284 | 1 | 0 | 2 |
-| 271 | [Peter Gatitu Mwangi](https://github.com/bellonbits) <sub>&#64;bellonbits</sub> | **302** | 251 | 0 | 0 | 0 |
-| 272 | [njange](https://github.com/njange) <sub>&#64;njange</sub> | **302** | 246 | 32 | 2 | 2 |
-| 273 | [Dennis Kimathi](https://github.com/DennohKim) <sub>&#64;DennohKim</sub> | **302** | 211 | 77 | 0 | 0 |
-| 274 | [Bezyl Mophat Otieno](https://github.com/Bezyl-Mophat-Otieno) <sub>&#64;Bezyl-Mophat-Otieno</sub> | **301** | 251 | 24 | 2 | 6 |
+| 268 | [Bezyl Mophat Otieno](https://github.com/Bezyl-Mophat-Otieno) <sub>&#64;Bezyl-Mophat-Otieno</sub> | **305** | 257 | 24 | 2 | 6 |
+| 269 | [Linus Kipkemoi Langat](https://github.com/Developer-Linus) <sub>&#64;Developer-Linus</sub> | **304** | 193 | 65 | 1 | 29 |
+| 270 | [Malcolm Githuka](https://github.com/Malcolm-G) <sub>&#64;Malcolm-G</sub> | **302** | 294 | 0 | 0 | 0 |
+| 271 | [Dave](https://github.com/DevitoDbug) <sub>&#64;DevitoDbug</sub> | **302** | 284 | 1 | 0 | 2 |
+| 272 | [Peter Gatitu Mwangi](https://github.com/bellonbits) <sub>&#64;bellonbits</sub> | **302** | 251 | 0 | 0 | 0 |
+| 273 | [njange](https://github.com/njange) <sub>&#64;njange</sub> | **302** | 246 | 32 | 2 | 2 |
+| 274 | [Dennis Kimathi](https://github.com/DennohKim) <sub>&#64;DennohKim</sub> | **302** | 211 | 77 | 0 | 0 |
 | 275 | [Blessing Mwiti](https://github.com/blessingmwiti) <sub>&#64;blessingmwiti</sub> | **301** | 227 | 33 | 0 | 2 |
 | 276 | [lupamo Arnold](https://github.com/lupamo) <sub>&#64;lupamo</sub> | **300** | 239 | 30 | 0 | 1 |
 | 277 | [franklinokech](https://github.com/franklinokech) <sub>&#64;franklinokech</sub> | **300** | 202 | 44 | 0 | 5 |

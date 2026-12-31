@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Oussama1403"><img src="https://avatars.githubusercontent.com/u/64992449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oussama1403"><b>Oussama Ben Sassi</b></a><br><sub>&#64;Oussama1403</sub></td>
-<td align="right"><b>1,003</b></td>
+<td align="right"><b>1,002</b></td>
 <td align="right">36</td>
 <td><sub>Gafsa-Tunisia</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MuhamedHabib"><img src="https://avatars.githubusercontent.com/u/78917614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhamedHabib"><b>Mohamed Habib Khattat</b></a><br><sub>&#64;MuhamedHabib</sub></td>
-<td align="right"><b>878</b></td>
+<td align="right"><b>879</b></td>
 <td align="right">121</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 5 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

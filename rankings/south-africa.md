@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;127k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;128k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
 
 </div>
 
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ubikron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ubikron/Awesome-AI-OSINT"><b>ubikron/Awesome-AI-OSINT</b></a><br><sub>A list of articles, videos, and tools related to the use of AI for OSINT.</sub></td>
-<td align="right"><b>827</b></td>
-<td align="right">150</td>
+<td align="right"><b>828</b></td>
+<td align="right">152</td>
 <td>—</td>
 </tr>
 <tr>
@@ -256,57 +256,57 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/yojam"><b>fluffypony/yojam</b></a><br><sub>open links on macOS in whatever browser, app, or profile you need - whatever yo jam is</sub></td>
-<td align="right"><b>799</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">408</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/rudi554.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi554/e-on-vue-2016"><b>rudi554/e-on-vue-2016</b></a><br><sub>E On Vue 2016 is a Windows structural analysis program that generates bending moment and shear force diagrams from 2D f…</sub></td>
+<td align="right"><b>780</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/micah5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micah5/ace-attorney-reddit-bot"><b>micah5/ace-attorney-reddit-bot</b></a><br><sub>👨🏼⚖️ reddit bot that turns comment chains into ace attorney scenes</sub></td>
 <td align="right"><b>770</b></td>
 <td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/smarzban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smarzban/file-viewer"><b>smarzban/file-viewer</b></a><br><sub>A git-aware, read-only file viewer for Rex and herdr. Mouse friendly, keyboard-driven TUI: tree + content pane with dif…</sub></td>
 <td align="right"><b>767</b></td>
 <td align="right">68</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
+<td><img src="https://github.com/Kirillkulkarni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirillkulkarni/dassault-draftsight-2024"><b>Kirillkulkarni/dassault-draftsight-2024</b></a><br><sub>For CAD drafters and engineers, Dassault DraftSight 2024 is the Windows app that creates, edits, and annotates 2D DWG d…</sub></td>
+<td align="right"><b>766</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/laurenwaller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laurenwaller/cssco"><b>laurenwaller/cssco</b></a><br><sub>Photographic filters made with CSS, inspired by VSCO and CSSgram</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">29</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/ckurtm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckurtm/FabButton"><b>ckurtm/FabButton</b></a> <sub>archived</sub><br><sub>Android Floating ActionButton with a progress indicator ring</sub></td>
 <td align="right"><b>756</b></td>
 <td align="right">148</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/mvniekerk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvniekerk/tokio-cron-scheduler"><b>mvniekerk/tokio-cron-scheduler</b></a><br><sub>Schedule tasks on Tokio using cron-like annotation</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">84</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/rudi554.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rudi554/e-on-vue-2016"><b>rudi554/e-on-vue-2016</b></a><br><sub>E On Vue 2016 is a Windows structural analysis program that generates bending moment and shear force diagrams from 2D f…</sub></td>
-<td align="right"><b>747</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/Kirillkulkarni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kirillkulkarni/dassault-draftsight-2024"><b>Kirillkulkarni/dassault-draftsight-2024</b></a><br><sub>For CAD drafters and engineers, Dassault DraftSight 2024 is the Windows app that creates, edits, and annotates 2D DWG d…</sub></td>
-<td align="right"><b>727</b></td>
-<td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 22 | ████████ | 15k | #14 <a href="https://github.com/alexmojaki/heartrate">alexmojaki/heartrate</a> |
-| Rust | 14 | █████▏ | 9.8k | #16 <a href="https://github.com/rossmacarthur/sheldon">rossmacarthur/sheldon</a> |
+| Rust | 14 | █████▏ | 9.9k | #16 <a href="https://github.com/rossmacarthur/sheldon">rossmacarthur/sheldon</a> |
 | No language detected | 9 | ███▎ | 14k | #3 <a href="https://github.com/limbopro/Paolujichang">limbopro/Paolujichang</a> |
 | JavaScript | 8 | ██▉ | 21k | #2 <a href="https://github.com/olivernn/lunr.js">olivernn/lunr.js</a> |
 | TypeScript | 6 | ██▏ | 16k | #1 <a href="https://github.com/cobusgreyling/loop-engineering">cobusgreyling/loop-engineering</a> |
@@ -750,7 +750,7 @@
 | Elixir | 2 | ▊ | 1.0k | #70 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
 | Objective-C | 1 | ▍ | 2.5k | #11 <a href="https://github.com/mrackwitz/MRProgress">mrackwitz/MRProgress</a> |
 | Lua | 1 | ▍ | 1.1k | #21 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
-| Swift | 1 | ▍ | 799 | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
+| Swift | 1 | ▍ | 800 | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
 | Scala | 1 | ▍ | 670 | #49 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
 | Ruby | 1 | ▍ | 537 | #64 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
 | Vue | 1 | ▍ | 524 | #67 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |

@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/loboris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo"><b>loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</b></a><br><sub>MicroPython for ESP32 with psRAM support</sub></td>
-<td align="right"><b>878</b></td>
-<td align="right">348</td>
+<td align="right"><b>879</b></td>
+<td align="right">346</td>
 <td>C</td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_crowdfunding"><b>adrianhajdin/project&#95;crowdfunding</b></a><br><sub>With a stunning design, connected to the blockchain, metamask pairing, interaction with smart contracts, sending Ethere…</sub></td>
-<td align="right"><b>778</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">393</td>
 <td>JavaScript</td>
 </tr>
@@ -749,7 +749,7 @@
 | Perl | 1 | ▎ | 1.8k | #35 <a href="https://github.com/kost/dvcs-ripper">kost/dvcs-ripper</a> |
 | Rust | 1 | ▎ | 1.6k | #40 <a href="https://github.com/hudikhq/hoodik">hudikhq/hoodik</a> |
 | VBA | 1 | ▎ | 1.4k | #52 <a href="https://github.com/ivankokan/Excel2LaTeX">ivankokan/Excel2LaTeX</a> |
-| C | 1 | ▎ | 878 | #91 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
+| C | 1 | ▎ | 879 | #91 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
 | Vue | 1 | ▎ | 805 | #97 <a href="https://github.com/ditdot-dev/vue-flow-form">ditdot-dev/vue-flow-form</a> |
 
 </details>

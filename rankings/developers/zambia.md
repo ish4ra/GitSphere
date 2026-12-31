@@ -472,51 +472,51 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/AbednegoTM"><img src="https://avatars.githubusercontent.com/u/10270151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbednegoTM"><b>Abednego Mwanza</b></a><br><sub>&#64;AbednegoTM</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">47</td>
+<td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/medsonmoombe"><img src="https://avatars.githubusercontent.com/u/98400013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsonmoombe"><b>Emmanuel Moombe</b></a><br><sub>&#64;medsonmoombe</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">71</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/kingsdisease19"><img src="https://avatars.githubusercontent.com/u/178728144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingsdisease19"><b>paul akakandelwa</b></a><br><sub>&#64;kingsdisease19</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">10</td>
 <td><sub>lusaka zambia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/MrSiwaleNH"><img src="https://avatars.githubusercontent.com/u/56905784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSiwaleNH"><b>Nkumbu H. Siwale</b></a><br><sub>&#64;MrSiwaleNH</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">0</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/aeprodigy"><img src="https://avatars.githubusercontent.com/u/88389755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aeprodigy"><b>Mike Mambwe</b></a><br><sub>&#64;aeprodigy</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">152</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/c00p75"><img src="https://avatars.githubusercontent.com/u/78291662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c00p75"><b>George M&#39;sapenda</b></a><br><sub>&#64;c00p75</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">64</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/kapansa"><img src="https://avatars.githubusercontent.com/u/32135888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapansa"><b>Samuel Kapansa</b></a><br><sub>&#64;kapansa</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">56</td>
-<td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/AbednegoTM"><img src="https://avatars.githubusercontent.com/u/10270151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbednegoTM"><b>Abednego Mwanza</b></a><br><sub>&#64;AbednegoTM</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">47</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/sikaili99"><img src="https://avatars.githubusercontent.com/u/33897492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sikaili99"><b>Mathews Musukuma</b></a><br><sub>&#64;sikaili99</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>

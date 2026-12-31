@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/svyatov"><img src="https://avatars.githubusercontent.com/u/310043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svyatov"><b>Leonid Svyatov</b></a><br><sub>&#64;svyatov · 39 followers</sub></td>
-<td align="right"><b>3,524</b></td>
-<td align="right">2,281</td>
+<td align="right"><b>3,520</b></td>
+<td align="right">2,277</td>
 <td align="right">934</td>
 <td align="right">7</td>
 <td align="right">261</td>
@@ -314,19 +314,19 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Dronnn"><img src="https://avatars.githubusercontent.com/u/1688334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dronnn"><b>andrei maier</b></a><br><sub>&#64;Dronnn · 14 followers</sub></td>
-<td align="right"><b>1,701</b></td>
-<td align="right">1,639</td>
-<td align="right">22</td>
+<td><a href="https://github.com/Alex-Berezov"><img src="https://avatars.githubusercontent.com/u/53948974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex-Berezov"><b>Alex Berezov</b></a><br><sub>&#64;Alex-Berezov · 0 followers</sub></td>
+<td align="right"><b>1,766</b></td>
+<td align="right">1,748</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Alex-Berezov"><img src="https://avatars.githubusercontent.com/u/53948974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex-Berezov"><b>Alex Berezov</b></a><br><sub>&#64;Alex-Berezov · 0 followers</sub></td>
-<td align="right"><b>1,698</b></td>
-<td align="right">1,680</td>
-<td align="right">8</td>
+<td><a href="https://github.com/Dronnn"><img src="https://avatars.githubusercontent.com/u/1688334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dronnn"><b>andrei maier</b></a><br><sub>&#64;Dronnn · 14 followers</sub></td>
+<td align="right"><b>1,701</b></td>
+<td align="right">1,639</td>
+<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -966,9 +966,9 @@
 | 130 | [Voskan Voskanyan](https://github.com/Voskan) <sub>&#64;Voskan</sub> | **558** | 511 | 22 | 3 | 8 |
 | 131 | [Oleg Shevchenko](https://github.com/olsh) <sub>&#64;olsh</sub> | **558** | 388 | 115 | 4 | 39 |
 | 132 | [IvanDeus](https://github.com/IvanDeus) <sub>&#64;IvanDeus</sub> | **555** | 535 | 0 | 0 | 0 |
-| 133 | [Andranik Torgomyan](https://github.com/torgomyan01) <sub>&#64;torgomyan01</sub> | **546** | 535 | 0 | 0 | 0 |
-| 134 | [Bruno Gelb](https://github.com/bruno-gelb) <sub>&#64;bruno-gelb</sub> | **531** | 297 | 112 | 0 | 112 |
-| 135 | [Alexander Danilov](https://github.com/RALIST) <sub>&#64;RALIST</sub> | **526** | 505 | 5 | 0 | 10 |
+| 133 | [Bruno Gelb](https://github.com/bruno-gelb) <sub>&#64;bruno-gelb</sub> | **531** | 297 | 112 | 0 | 112 |
+| 134 | [Alexander Danilov](https://github.com/RALIST) <sub>&#64;RALIST</sub> | **526** | 505 | 5 | 0 | 10 |
+| 135 | [Andranik Torgomyan](https://github.com/torgomyan01) <sub>&#64;torgomyan01</sub> | **512** | 501 | 0 | 0 | 0 |
 | 136 | [Mohammad Rajaei Monfared](https://github.com/mrajaeim) <sub>&#64;mrajaeim</sub> | **504** | 471 | 24 | 0 | 0 |
 | 137 | [forichok](https://github.com/Forichok) <sub>&#64;Forichok</sub> | **490** | 435 | 52 | 0 | 0 |
 | 138 | [Rafa Lyóvson](https://github.com/rafalyovson) <sub>&#64;rafalyovson</sub> | **489** | 312 | 161 | 0 | 11 |
@@ -1163,9 +1163,9 @@
 | 319 | [AndoGhevian](https://github.com/AndoGhevian) <sub>&#64;AndoGhevian</sub> | **169** | 168 | 0 | 0 | 0 |
 | 320 | [Igor Knyazev](https://github.com/nulleof) <sub>&#64;nulleof</sub> | **169** | 162 | 0 | 0 | 0 |
 | 321 | [Alexandr Yermakov](https://github.com/SashaJarvi) <sub>&#64;SashaJarvi</sub> | **166** | 123 | 39 | 0 | 1 |
-| 322 | [Karen](https://github.com/KarenTsaturyan) <sub>&#64;KarenTsaturyan</sub> | **165** | 138 | 2 | 0 | 0 |
-| 323 | [Sergei Mironov](https://github.com/sergei-mironov) <sub>&#64;sergei-mironov</sub> | **164** | 160 | 0 | 0 | 4 |
-| 324 | [キツネさん](https://github.com/sigseg5) <sub>&#64;sigseg5</sub> | **163** | 153 | 5 | 0 | 1 |
+| 322 | [キツネさん](https://github.com/sigseg5) <sub>&#64;sigseg5</sub> | **165** | 155 | 5 | 0 | 1 |
+| 323 | [Karen](https://github.com/KarenTsaturyan) <sub>&#64;KarenTsaturyan</sub> | **165** | 138 | 2 | 0 | 0 |
+| 324 | [Sergei Mironov](https://github.com/sergei-mironov) <sub>&#64;sergei-mironov</sub> | **164** | 160 | 0 | 0 | 4 |
 | 325 | [Roman](https://github.com/CoonJS) <sub>&#64;CoonJS</sub> | **163** | 150 | 10 | 0 | 0 |
 | 326 | [Sergey Ashughyan](https://github.com/ashseryoja) <sub>&#64;ashseryoja</sub> | **163** | 145 | 1 | 0 | 0 |
 | 327 | [Monika](https://github.com/monika4445) <sub>&#64;monika4445</sub> | **163** | 137 | 8 | 0 | 0 |

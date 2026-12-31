@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/eldarlrd"><img src="https://avatars.githubusercontent.com/u/95304986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldarlrd"><b>Eldar Paşazadə</b></a><br><sub>&#64;eldarlrd</sub></td>
-<td align="right"><b>1,196</b></td>
+<td align="right"><b>1,195</b></td>
 <td align="right">25</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>

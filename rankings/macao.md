@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/VLA-Handbook"><b>sou350121/VLA-Handbook</b></a><br><sub>本项目旨在为致力于进入VLA(Vision-Language-Action)领域的算法工程师提供一份全中文、实战导向的学习/面试手册。 不同于通用的 CV/NLP 面试指南，本项目聚焦于 Robotics 特有的挑战</sub></td>
-<td align="right"><b>834</b></td>
+<td align="right"><b>837</b></td>
 <td align="right">52</td>
 <td>HTML</td>
 </tr>

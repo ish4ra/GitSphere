@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
-<td align="right"><b>893</b></td>
-<td align="right">84</td>
+<td align="right"><b>899</b></td>
+<td align="right">85</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/AlexR1712.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexR1712/messenger-to-telegram"><b>AlexR1712/messenger-to-telegram</b></a> <sub>archived</sub><br><sub>Connect your Facebook Messenger Account to your Telegram Messenger and Erase the Messenger App</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
@@ -737,7 +737,7 @@
 | No language detected | 9 | ████▊ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
 | TypeScript | 9 | ████▊ | 1.6k | #8 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
 | PHP | 8 | ████▎ | 1.5k | #10 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
-| JavaScript | 7 | ███▊ | 993 | #21 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
+| JavaScript | 7 | ███▊ | 992 | #21 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
 | C++ | 7 | ███▊ | 823 | #26 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
 | C | 5 | ██▋ | 1.6k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
 | Shell | 5 | ██▋ | 550 | #24 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 47 stars; 150 attributed candidates are tracked.
 - 85 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 127 in round 1.
+- **Location discovery:** term 22 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

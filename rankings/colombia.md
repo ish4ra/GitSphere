@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stivenhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stivenhacker/GhostStrike"><b>stivenhacker/GhostStrike</b></a><br><sub>Deploy stealthy reverse shells using advanced process hollowing with GhostStrike – a C++ tool for ethical hacking and R…</sub></td>
-<td align="right"><b>831</b></td>
+<td align="right"><b>832</b></td>
 <td align="right">96</td>
 <td>C++</td>
 </tr>
@@ -179,37 +179,37 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
-<td align="right"><b>784</b></td>
+<td align="right"><b>786</b></td>
 <td align="right">107</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/lfades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfades/next-with-apollo"><b>lfades/next-with-apollo</b></a><br><sub>Apollo HOC for Next.js</sub></td>
-<td align="right"><b>760</b></td>
-<td align="right">75</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/coreshell2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreshell2001/opentext-encase-forensic"><b>coreshell2001/opentext-encase-forensic</b></a><br><sub>For digital forensics investigators, OpenText EnCase Forensic is the Windows tool that acquires, preserves, and analyze…</sub></td>
+<td align="right"><b>773</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/udaymitchell06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/udaymitchell06/spitfire-audio-hans-zimmer-strings"><b>udaymitchell06/spitfire-audio-hans-zimmer-strings</b></a><br><sub>Spitfire Audio Hans Zimmer Strings; orchestral string library for Windows desktop; 344 players across 60 articulations,…</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><img src="https://github.com/coreshell2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coreshell2001/opentext-encase-forensic"><b>coreshell2001/opentext-encase-forensic</b></a><br><sub>For digital forensics investigators, OpenText EnCase Forensic is the Windows tool that acquires, preserves, and analyze…</sub></td>
-<td align="right"><b>733</b></td>
+<td><img src="https://github.com/syncshort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syncshort/devart-dbforge-studio-oracle-6"><b>syncshort/devart-dbforge-studio-oracle-6</b></a><br><sub>DbForge Studio for Oracle is a database development IDE for Oracle on Windows. Includes PL/SQL editing, schema comparis…</sub></td>
+<td align="right"><b>767</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/syncshort.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syncshort/devart-dbforge-studio-oracle-6"><b>syncshort/devart-dbforge-studio-oracle-6</b></a><br><sub>DbForge Studio for Oracle is a database development IDE for Oracle on Windows. Includes PL/SQL editing, schema comparis…</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">0</td>
-<td>Rust</td>
+<td><img src="https://github.com/lfades.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfades/next-with-apollo"><b>lfades/next-with-apollo</b></a><br><sub>Apollo HOC for Next.js</sub></td>
+<td align="right"><b>760</b></td>
+<td align="right">75</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -735,7 +735,7 @@
 | Python | 14 | ████████ | 12k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
 | No language detected | 12 | ██████▉ | 8.4k | #7 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
 | JavaScript | 10 | █████▊ | 6.6k | #11 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
-| Rust | 10 | █████▊ | 6.5k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
+| Rust | 10 | █████▊ | 6.6k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | TypeScript | 9 | █████▏ | 4.7k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
 | Java | 8 | ████▋ | 5.9k | #6 <a href="https://github.com/lordnordic-debug/StradaOS">lordnordic-debug/StradaOS</a> |
 | Shell | 6 | ███▍ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
@@ -748,7 +748,7 @@
 | HTML | 2 | █▏ | 1.1k | #40 <a href="https://github.com/DiegoRBaquero/BTorrent">DiegoRBaquero/BTorrent</a> |
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▋ | 1.1k | #13 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
-| C++ | 1 | ▋ | 831 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
+| C++ | 1 | ▋ | 832 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
 | Verilog | 1 | ▋ | 669 | #31 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
 | Squirrel | 1 | ▋ | 399 | #69 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 | Erlang | 1 | ▋ | 299 | #98 <a href="https://github.com/cabol/shards">cabol/shards</a> |

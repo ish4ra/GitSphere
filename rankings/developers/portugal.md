@@ -186,23 +186,23 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/marciofelicioo"><img src="https://avatars.githubusercontent.com/u/94942168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciofelicioo"><b>Márcio Felício</b></a><br><sub>&#64;marciofelicioo</sub></td>
-<td align="right"><b>1,112</b></td>
+<td align="right"><b>1,127</b></td>
 <td align="right">16</td>
 <td><sub>🇵🇹 8900-335</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
-<td align="right"><b>1,073</b></td>
-<td align="right">6</td>
-<td><sub>Miami Beach / Cascais, Portugal</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/Pedromdsn"><img src="https://avatars.githubusercontent.com/u/57453260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pedromdsn"><b>Pedro Nogueira</b></a><br><sub>&#64;Pedromdsn</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">54</td>
 <td><sub>Portugal</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/searadacunha"><img src="https://avatars.githubusercontent.com/u/224324153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/searadacunha"><b>🐸 ☕</b></a><br><sub>&#64;searadacunha</sub></td>
+<td align="right"><b>1,062</b></td>
+<td align="right">6</td>
+<td><sub>Miami Beach / Cascais, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/pedrouid"><img src="https://avatars.githubusercontent.com/u/10136079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedrouid"><b>Pedro Gomes</b></a><br><sub>&#64;pedrouid</sub></td>
-<td align="right"><b>1,030</b></td>
+<td align="right"><b>1,031</b></td>
 <td align="right">253</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/diogocarrola"><img src="https://avatars.githubusercontent.com/u/94233657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diogocarrola"><b>Diogo Carrola</b></a><br><sub>&#64;diogocarrola</sub></td>
-<td align="right"><b>1,029</b></td>
+<td align="right"><b>1,030</b></td>
 <td align="right">53</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
@@ -242,14 +242,14 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/franciscofranco"><img src="https://avatars.githubusercontent.com/u/792248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franciscofranco"><b>Francisco Franco</b></a><br><sub>&#64;franciscofranco</sub></td>
-<td align="right"><b>1,020</b></td>
+<td align="right"><b>1,021</b></td>
 <td align="right">43</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/RuiSantosdotme"><img src="https://avatars.githubusercontent.com/u/6280520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuiSantosdotme"><b>Rui Santos</b></a><br><sub>&#64;RuiSantosdotme</sub></td>
-<td align="right"><b>996</b></td>
+<td align="right"><b>997</b></td>
 <td align="right">76</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/Cleidianaa"><img src="https://avatars.githubusercontent.com/u/84573782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cleidianaa"><b>Cleidiana Barbosa</b></a><br><sub>&#64;Cleidianaa</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">20</td>
 <td><sub>Lisboa, Portugal</sub></td>
 </tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/pirapira"><img src="https://avatars.githubusercontent.com/u/44281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pirapira"><b>Yoichi Hirai</b></a><br><sub>&#64;pirapira</sub></td>
-<td align="right"><b>821</b></td>
-<td align="right">218</td>
+<td align="right"><b>820</b></td>
+<td align="right">219</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/jovbcorreia"><img src="https://avatars.githubusercontent.com/u/95988463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jovbcorreia"><b>João Vilas-Boas Coreia</b></a><br><sub>&#64;jovbcorreia</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>723</b></td>
 <td align="right">24</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

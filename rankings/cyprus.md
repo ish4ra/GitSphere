@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/denote"><b>protesilaos/denote</b></a><br><sub>Efficient file-naming scheme to organise files and write notes with Emacs</sub></td>
 <td align="right"><b>884</b></td>
-<td align="right">98</td>
+<td align="right">99</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>

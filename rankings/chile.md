@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>784</b></td>
-<td align="right">42</td>
+<td align="right"><b>791</b></td>
+<td align="right">43</td>
 <td>C++</td>
 </tr>
 <tr>

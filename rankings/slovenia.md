@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/oldproxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oldproxy/chaos-phoenix-fd-5"><b>oldproxy/chaos-phoenix-fd-5</b></a><br><sub>Chaos Phoenix Fd 5 is Chaos Group&#39;s fluid dynamics simulator for VFX artists, adding particle-body interaction and GPU-…</sub></td>
+<td align="right"><b>768</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/blazsolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazsolar/FlowLayout"><b>blazsolar/FlowLayout</b></a><br><sub>Android implementation of FlowLayout. Layout arranges its children in multiple rows depending on their width.</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">144</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/oldproxy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oldproxy/chaos-phoenix-fd-5"><b>oldproxy/chaos-phoenix-fd-5</b></a><br><sub>Chaos Phoenix Fd 5 is Chaos Group&#39;s fluid dynamics simulator for VFX artists, adding particle-body interaction and GPU-…</sub></td>
-<td align="right"><b>735</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -744,9 +744,9 @@
 | Swift | 3 | █▏ | 5.6k | #5 <a href="https://github.com/buresdv/Cork">buresdv/Cork</a> |
 | SCSS | 3 | █▏ | 4.8k | #10 <a href="https://github.com/matejlatin/Gutenberg">matejlatin/Gutenberg</a> |
 | C# | 3 | █▏ | 2.2k | #25 <a href="https://github.com/rdvojmoc/DinkToPdf">rdvojmoc/DinkToPdf</a> |
-| Rust | 3 | █▏ | 2.0k | #34 <a href="https://github.com/oldproxy/chaos-phoenix-fd-5">oldproxy/chaos-phoenix-fd-5</a> |
+| Rust | 3 | █▏ | 2.0k | #33 <a href="https://github.com/oldproxy/chaos-phoenix-fd-5">oldproxy/chaos-phoenix-fd-5</a> |
 | OCaml | 2 | ▊ | 1.9k | #19 <a href="https://github.com/andrejbauer/plzoo">andrejbauer/plzoo</a> |
-| Java | 2 | ▊ | 1.4k | #33 <a href="https://github.com/blazsolar/FlowLayout">blazsolar/FlowLayout</a> |
+| Java | 2 | ▊ | 1.4k | #34 <a href="https://github.com/blazsolar/FlowLayout">blazsolar/FlowLayout</a> |
 | Erlang | 1 | ▍ | 1.9k | #17 <a href="https://github.com/biokoda/actordb">biokoda/actordb</a> |
 | Kotlin | 1 | ▍ | 874 | #29 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
 | Cuda | 1 | ▍ | 729 | #36 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 145 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 146 of 220 in round 1.
+- **Location discovery:** term 149 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

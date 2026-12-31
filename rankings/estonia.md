@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/wp-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wp-statistics/GeoLite2-City"><b>wp-statistics/GeoLite2-City</b></a><br><sub>Free MaxMind GeoLite2-City database for IP geolocation. Auto-updated, served via jsDelivr CDN. No API keys required.</sub></td>
-<td align="right"><b>908</b></td>
+<td align="right"><b>909</b></td>
 <td align="right">104</td>
 <td>—</td>
 </tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
+<td align="right"><b>804</b></td>
+<td align="right">53</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/vim-node"><b>moll/vim-node</b></a><br><sub>Tools and environment to make Vim superb for developing with Node.js. Like Rails.vim for Node.</sub></td>
 <td align="right"><b>799</b></td>
 <td align="right">58</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
-<td align="right"><b>798</b></td>
-<td align="right">53</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -744,7 +744,7 @@
 | Rust | 3 | █▎ | 2.9k | #31 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
 | Shell | 2 | ▊ | 2.2k | #32 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
-| Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
+| Ruby | 2 | ▊ | 1.4k | #62 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
 | Jupyter Notebook | 2 | ▊ | 1.2k | #80 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |
 | Objective-C | 1 | ▍ | 3.9k | #11 <a href="https://github.com/2ndalpha/gasmask">2ndalpha/gasmask</a> |
 | PHP | 1 | ▍ | 2.2k | #19 <a href="https://github.com/rebing/graphql-laravel">rebing/graphql-laravel</a> |

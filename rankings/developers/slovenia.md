@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/luksa"><img src="https://avatars.githubusercontent.com/u/823581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luksa"><b>Marko Lukša</b></a><br><sub>&#64;luksa</sub></td>
-<td align="right"><b>1,124</b></td>
+<td align="right"><b>1,123</b></td>
 <td align="right">161</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -633,31 +633,31 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/xtrinch"><img src="https://avatars.githubusercontent.com/u/7256491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xtrinch"><b>Mojca Rojko</b></a><br><sub>&#64;xtrinch</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">88</td>
+<td><sub>Maribor, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/Jinjinov"><img src="https://avatars.githubusercontent.com/u/20396198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jinjinov"><b>Urban</b></a><br><sub>&#64;Jinjinov</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">55</td>
 <td><sub>Ljubljana, Slovenia, Europe</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/SloMusti"><img src="https://avatars.githubusercontent.com/u/1584734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SloMusti"><b>Luka Mustafa</b></a><br><sub>&#64;SloMusti</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">47</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/stefanb"><img src="https://avatars.githubusercontent.com/u/319826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanb"><b>Štefan Baebler</b></a><br><sub>&#64;stefanb</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">132</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/xtrinch"><img src="https://avatars.githubusercontent.com/u/7256491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xtrinch"><b>Mojca Rojko</b></a><br><sub>&#64;xtrinch</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">88</td>
-<td><sub>Maribor, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,242 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 146 of 220 in round 1.
+- **Location discovery:** term 149 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

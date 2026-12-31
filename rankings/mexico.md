@@ -283,23 +283,23 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><img src="https://github.com/crowdint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crowdint/rails3-jquery-autocomplete"><b>crowdint/rails3-jquery-autocomplete</b></a><br><sub>An easy and unobtrusive way to use jQuery&#39;s autocomplete with Rails 3</sub></td>
-<td align="right"><b>907</b></td>
-<td align="right">356</td>
-<td>Ruby</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><img src="https://github.com/Monogatari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Monogatari/Monogatari"><b>Monogatari/Monogatari</b></a><br><sub>Monogatari is a simple web visual novel engine, created to bring Visual Novels to the web.</sub></td>
-<td align="right"><b>906</b></td>
+<td align="right"><b>907</b></td>
 <td align="right">129</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">39</td>
+<td><img src="https://github.com/crowdint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crowdint/rails3-jquery-autocomplete"><b>crowdint/rails3-jquery-autocomplete</b></a><br><sub>An easy and unobtrusive way to use jQuery&#39;s autocomplete with Rails 3</sub></td>
+<td align="right"><b>906</b></td>
+<td align="right">356</td>
+<td>Ruby</td>
+</tr>
+<tr>
 <td align="right">40</td>
 <td><img src="https://github.com/BrunoSobrino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrunoSobrino/TheMystic-Bot-MD"><b>BrunoSobrino/TheMystic-Bot-MD</b></a><br><sub>Version 2027 · 𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞í 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿…</sub></td>
-<td align="right"><b>904</b></td>
-<td align="right">1,965</td>
+<td align="right"><b>905</b></td>
+<td align="right">1,966</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-cyber-security"><b>okhosting/awesome-cyber-security</b></a><br><sub>A curated list of cyber security resources and tools.</sub></td>
-<td align="right"><b>828</b></td>
-<td align="right">208</td>
+<td align="right"><b>829</b></td>
+<td align="right">207</td>
 <td>—</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-sweet-theme"><b>EliverLara/firefox-sweet-theme</b></a><br><sub>:candy: A dark and modern theme for firefox with vibrant colors</sub></td>
-<td align="right"><b>820</b></td>
+<td align="right"><b>819</b></td>
 <td align="right">39</td>
 <td>CSS</td>
 </tr>
@@ -741,7 +741,7 @@
 | TypeScript | 5 | ██▉ | 4.7k | #12 <a href="https://github.com/alfonsobries/vue-tailwind">alfonsobries/vue-tailwind</a> |
 | HTML | 5 | ██▉ | 2.7k | #50 <a href="https://github.com/foobar404/wave.js">foobar404/wave.js</a> |
 | C++ | 4 | ██▎ | 3.8k | #17 <a href="https://github.com/Nitrux/maui-shell">Nitrux/maui-shell</a> |
-| Ruby | 4 | ██▎ | 2.8k | #38 <a href="https://github.com/crowdint/rails3-jquery-autocomplete">crowdint/rails3-jquery-autocomplete</a> |
+| Ruby | 4 | ██▎ | 2.8k | #39 <a href="https://github.com/crowdint/rails3-jquery-autocomplete">crowdint/rails3-jquery-autocomplete</a> |
 | Objective-C | 4 | ██▎ | 2.7k | #41 <a href="https://github.com/christianroman/CRGradientNavigationBar">christianroman/CRGradientNavigationBar</a> |
 | Lua | 4 | ██▎ | 2.5k | #33 <a href="https://github.com/cldrn/nmap-nse-scripts">cldrn/nmap-nse-scripts</a> |
 | QML | 3 | █▊ | 2.4k | #21 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |

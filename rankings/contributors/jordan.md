@@ -936,12 +936,12 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Shahad Kraisheh](https://github.com/shahadkhraisheh96) <sub>&#64;shahadkhraisheh96</sub> | **432** | 354 | 43 | 0 | 0 |
 | 102 | [Abdallah Yousef](https://github.com/julyperfect07) <sub>&#64;julyperfect07</sub> | **428** | 413 | 0 | 0 | 0 |
-| 103 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **411** | 395 | 4 | 1 | 0 |
-| 104 | [Sadeen-Abu Khadra](https://github.com/sadeenabukhadra) <sub>&#64;sadeenabukhadra</sub> | **405** | 354 | 12 | 9 | 0 |
-| 105 | [Basheer Al-Jarrah](https://github.com/LD-RW) <sub>&#64;LD-RW</sub> | **405** | 256 | 81 | 4 | 42 |
-| 106 | [Zaid Dweiri](https://github.com/Dweirii) <sub>&#64;Dweirii</sub> | **402** | 382 | 7 | 0 | 0 |
-| 107 | [yousef kitaneh](https://github.com/dotacow) <sub>&#64;dotacow</sub> | **399** | 301 | 40 | 21 | 13 |
-| 108 | [Iyad Sultan](https://github.com/IyadSultan) <sub>&#64;IyadSultan</sub> | **395** | 363 | 5 | 0 | 1 |
+| 103 | [Iyad Sultan](https://github.com/IyadSultan) <sub>&#64;IyadSultan</sub> | **419** | 386 | 5 | 0 | 1 |
+| 104 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **411** | 395 | 4 | 1 | 0 |
+| 105 | [Sadeen-Abu Khadra](https://github.com/sadeenabukhadra) <sub>&#64;sadeenabukhadra</sub> | **405** | 354 | 12 | 9 | 0 |
+| 106 | [Basheer Al-Jarrah](https://github.com/LD-RW) <sub>&#64;LD-RW</sub> | **405** | 256 | 81 | 4 | 42 |
+| 107 | [Zaid Dweiri](https://github.com/Dweirii) <sub>&#64;Dweirii</sub> | **402** | 382 | 7 | 0 | 0 |
+| 108 | [yousef kitaneh](https://github.com/dotacow) <sub>&#64;dotacow</sub> | **399** | 301 | 40 | 21 | 13 |
 | 109 | [Anas Ardah](https://github.com/Anas-M-Ardah) <sub>&#64;Anas-M-Ardah</sub> | **383** | 312 | 57 | 0 | 0 |
 | 110 | [Mohammad Khaled Mousa Mohammad Taha](https://github.com/m7md179) <sub>&#64;m7md179</sub> | **380** | 328 | 46 | 0 | 0 |
 | 111 | [Moath Thawahreh 🦈](https://github.com/MoathDawahreh) <sub>&#64;MoathDawahreh</sub> | **373** | 359 | 2 | 11 | 0 |

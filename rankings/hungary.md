@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/bitrise-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitrise-io/bitrise"><b>bitrise-io/bitrise</b></a><br><sub>Bitrise runner CLI - run your automations on your Mac or Linux machine -</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">136</td>
 <td>Go</td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/patrikx3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrikx3/redis-ui"><b>patrikx3/redis-ui</b></a><br><sub>📡 P3X Redis UI: A highly functional and convenient database GUI that fits in your pocket, accessible on both responsiv…</sub></td>
-<td align="right"><b>810</b></td>
+<td align="right"><b>811</b></td>
 <td align="right">76</td>
 <td>JavaScript</td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/UltimateHackingKeyboard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UltimateHackingKeyboard/agent"><b>UltimateHackingKeyboard/agent</b></a><br><sub>Ultimate Hacking Keyboard configurator</sub></td>
-<td align="right"><b>776</b></td>
+<td align="right"><b>777</b></td>
 <td align="right">101</td>
 <td>TypeScript</td>
 </tr>
@@ -535,45 +535,45 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/perryirina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perryirina/klevgrand-squaad"><b>perryirina/klevgrand-squaad</b></a><br><sub>Klevgrand Squaad brings the Swedish plugin maker&#39;s multi-tap delay and modulation engine to Windows, with tempo-synced…</sub></td>
+<td align="right"><b>774</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/raszi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raszi/node-tmp"><b>raszi/node-tmp</b></a><br><sub>Temporary file and directory creator for node.js</sub></td>
 <td align="right"><b>773</b></td>
 <td align="right">107</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><img src="https://github.com/Raniamendoza1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raniamendoza1993/dassault-isight-2024"><b>Raniamendoza1993/dassault-isight-2024</b></a><br><sub>Dassault Isight 2024 is a process integration and design optimization platform for Windows. Includes workflow automatio…</sub></td>
+<td align="right"><b>768</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/sequenceiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sequenceiq/docker-spark"><b>sequenceiq/docker-spark</b></a></td>
 <td align="right"><b>758</b></td>
 <td align="right">275</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/tevelee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tevelee/SwiftUI-Flow"><b>tevelee/SwiftUI-Flow</b></a><br><sub>Flow Layout implemented in SwiftUI</sub></td>
 <td align="right"><b>748</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><img src="https://github.com/perryirina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/perryirina/klevgrand-squaad"><b>perryirina/klevgrand-squaad</b></a><br><sub>Klevgrand Squaad brings the Swedish plugin maker&#39;s multi-tap delay and modulation engine to Windows, with tempo-synced…</sub></td>
-<td align="right"><b>740</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
 <td align="right"><b>738</b></td>
 <td align="right">42</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Raniamendoza1993.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raniamendoza1993/dassault-isight-2024"><b>Raniamendoza1993/dassault-isight-2024</b></a><br><sub>Dassault Isight 2024 is a process integration and design optimization platform for Windows. Includes workflow automatio…</sub></td>
-<td align="right"><b>737</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -745,7 +745,7 @@
 | Tcl | 2 | █ | 3.4k | #17 <a href="https://github.com/rdbende/Sun-Valley-ttk-theme">rdbende/Sun-Valley-ttk-theme</a> |
 | PHP | 2 | █ | 1.7k | #46 <a href="https://github.com/hisorange/browser-detect">hisorange/browser-detect</a> |
 | Shell | 2 | █ | 1.7k | #56 <a href="https://github.com/coderofsalvation/kanban.bash">coderofsalvation/kanban.bash</a> |
-| Rust | 2 | █ | 1.5k | #77 <a href="https://github.com/perryirina/klevgrand-squaad">perryirina/klevgrand-squaad</a> |
+| Rust | 2 | █ | 1.5k | #74 <a href="https://github.com/perryirina/klevgrand-squaad">perryirina/klevgrand-squaad</a> |
 | Kotlin | 2 | █ | 1.5k | #69 <a href="https://github.com/Hexworks/zircon">Hexworks/zircon</a> |
 | CSS | 2 | █ | 1.5k | #73 <a href="https://github.com/asciimoo/cssplot">asciimoo/cssplot</a> |
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |

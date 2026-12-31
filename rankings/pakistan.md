@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/thsnkhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thsnkhn/harbor"><b>thsnkhn/harbor</b></a><br><sub>Beautiful native macOS download manager for direct links, magnets, and torrents.</sub></td>
-<td align="right"><b>858</b></td>
+<td align="right"><b>863</b></td>
 <td align="right">35</td>
 <td>Swift</td>
 </tr>
@@ -654,31 +654,31 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/github_"><b>byted-technologies/github&#95;</b></a><br><sub>Official Fractal Compute Orchestrations ecosystem hub (v3.1 non-commercial source-available): FractalWorkspace, Fractal…</sub></td>
-<td align="right"><b>765</b></td>
+<td><img src="https://github.com/Ekaterinayoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ekaterinayoung/elektron-transfer"><b>Ekaterinayoung/elektron-transfer</b></a><br><sub>For DJs and producers managing song libraries, Elektron Transfer is the Windows app that moves samples and projects bet…</sub></td>
+<td align="right"><b>778</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/Ekaterinayoung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ekaterinayoung/elektron-transfer"><b>Ekaterinayoung/elektron-transfer</b></a><br><sub>For DJs and producers managing song libraries, Elektron Transfer is the Windows app that moves samples and projects bet…</sub></td>
-<td align="right"><b>744</b></td>
+<td><img src="https://github.com/thembab1999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thembab1999/heavyocity-mosaic-keys"><b>thembab1999/heavyocity-mosaic-keys</b></a><br><sub>For composers scoring to picture, Heavyocity Mosaic Keys is the Windows instrument that layers hybrid keyboard textures…</sub></td>
+<td align="right"><b>770</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/udaytran6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/udaytran6/vir2-world-impact"><b>udaytran6/vir2-world-impact</b></a><br><sub>Tracks and visualizes multi-sector sustainability impact across supply chains, facilities and product portfolios with V…</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>766</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/thembab1999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thembab1999/heavyocity-mosaic-keys"><b>thembab1999/heavyocity-mosaic-keys</b></a><br><sub>For composers scoring to picture, Heavyocity Mosaic Keys is the Windows instrument that layers hybrid keyboard textures…</sub></td>
-<td align="right"><b>738</b></td>
+<td><img src="https://github.com/byted-technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byted-technologies/github_"><b>byted-technologies/github&#95;</b></a><br><sub>Official Fractal Compute Orchestrations ecosystem hub (v3.1 non-commercial source-available): FractalWorkspace, Fractal…</sub></td>
+<td align="right"><b>765</b></td>
 <td align="right">0</td>
-<td>Rust</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -739,7 +739,7 @@
 | Kotlin | 6 | █▉ | 19k | #17 <a href="https://github.com/AhmadHassan-BTed/AhSilence">AhmadHassan-BTed/AhSilence</a> |
 | C++ | 5 | █▋ | 14k | #18 <a href="https://github.com/AhmadHassan-BTed/CursedTomorrow">AhmadHassan-BTed/CursedTomorrow</a> |
 | Jupyter Notebook | 5 | █▋ | 12k | #19 <a href="https://github.com/FareedKhan-dev/all-agentic-architectures">FareedKhan-dev/all-agentic-architectures</a> |
-| Rust | 5 | █▋ | 9.4k | #10 <a href="https://github.com/AhmadHassan-BTed/OpenHeart">AhmadHassan-BTed/OpenHeart</a> |
+| Rust | 5 | █▋ | 9.5k | #10 <a href="https://github.com/AhmadHassan-BTed/OpenHeart">AhmadHassan-BTed/OpenHeart</a> |
 | PHP | 4 | █▎ | 6.9k | #36 <a href="https://github.com/AhmadHassan-BTed/Attendify">AhmadHassan-BTed/Attendify</a> |
 | HTML | 3 | █ | 92k | #1 <a href="https://github.com/shanraisshan/claude-code-best-practice">shanraisshan/claude-code-best-practice</a> |
 | Swift | 3 | █ | 3.1k | #69 <a href="https://github.com/mzeeshanid/MZDownloadManager">mzeeshanid/MZDownloadManager</a> |

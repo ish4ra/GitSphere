@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/sAleksovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sAleksovski/react-native-android-widget"><b>sAleksovski/react-native-android-widget</b></a><br><sub>Build Android Widgets with React Native</sub></td>
-<td align="right"><b>899</b></td>
+<td align="right"><b>900</b></td>
 <td align="right">42</td>
 <td>Java</td>
 </tr>

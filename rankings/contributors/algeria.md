@@ -287,9 +287,9 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/almajd3713"><img src="https://avatars.githubusercontent.com/u/51965358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almajd3713"><b>almajd3713</b></a><br><sub>&#64;almajd3713 · 9 followers</sub></td>
-<td align="right"><b>1,456</b></td>
-<td align="right">1,345</td>
+<td><a href="https://github.com/almajd3713"><img src="https://avatars.githubusercontent.com/u/51965358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almajd3713"><b>almajd3713</b></a><br><sub>&#64;almajd3713 · 10 followers</sub></td>
+<td align="right"><b>1,451</b></td>
+<td align="right">1,341</td>
 <td align="right">87</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -405,8 +405,8 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/hamawebdev"><img src="https://avatars.githubusercontent.com/u/148373753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamawebdev"><b>Hama Web dev</b></a><br><sub>&#64;hamawebdev · 18 followers</sub></td>
-<td align="right"><b>1,112</b></td>
-<td align="right">1,083</td>
+<td align="right"><b>1,135</b></td>
+<td align="right">1,105</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1112,15 +1112,15 @@
 | 268 | [غيث](https://github.com/oanasri-11) <sub>&#64;oanasri-11</sub> | **221** | 185 | 3 | 0 | 0 |
 | 269 | [Idriss Boukmouche](https://github.com/TerminalDZ) <sub>&#64;TerminalDZ</sub> | **219** | 204 | 1 | 0 | 0 |
 | 270 | [Abderrahmane Ferhat](https://github.com/abderrahmanefrt) <sub>&#64;abderrahmanefrt</sub> | **219** | 191 | 2 | 0 | 0 |
-| 271 | [Oussama Abderraouf Attia](https://github.com/OussamaAbderraoufAttia) <sub>&#64;OussamaAbderraoufAttia</sub> | **218** | 203 | 0 | 0 | 0 |
-| 272 | [farouk ouledmeriem](https://github.com/faroukq1) <sub>&#64;faroukq1</sub> | **217** | 208 | 0 | 0 | 0 |
-| 273 | [Houari Aouinti](https://github.com/aouintihouari) <sub>&#64;aouintihouari</sub> | **217** | 142 | 38 | 0 | 30 |
-| 274 | [Ada Meceffeuk](https://github.com/averroes96) <sub>&#64;averroes96</sub> | **216** | 197 | 7 | 0 | 0 |
-| 275 | [Hamza Abbad](https://github.com/Hamza5) <sub>&#64;Hamza5</sub> | **214** | 201 | 5 | 0 | 5 |
-| 276 | [Hicham](https://github.com/hich-am) <sub>&#64;hich-am</sub> | **213** | 182 | 7 | 0 | 2 |
-| 277 | [Abdesattar Mazouzi](https://github.com/Sattar-mazouzi) <sub>&#64;Sattar-mazouzi</sub> | **212** | 200 | 0 | 0 | 0 |
-| 278 | [karim menna](https://github.com/chiefkarim) <sub>&#64;chiefkarim</sub> | **212** | 198 | 0 | 0 | 1 |
-| 279 | [Maamria Abderahmene](https://github.com/maamriaabderahmene) <sub>&#64;maamriaabderahmene</sub> | **212** | 192 | 0 | 0 | 0 |
+| 271 | [farouk ouledmeriem](https://github.com/faroukq1) <sub>&#64;faroukq1</sub> | **217** | 208 | 0 | 0 | 0 |
+| 272 | [Houari Aouinti](https://github.com/aouintihouari) <sub>&#64;aouintihouari</sub> | **217** | 142 | 38 | 0 | 30 |
+| 273 | [Ada Meceffeuk](https://github.com/averroes96) <sub>&#64;averroes96</sub> | **216** | 197 | 7 | 0 | 0 |
+| 274 | [Hamza Abbad](https://github.com/Hamza5) <sub>&#64;Hamza5</sub> | **214** | 201 | 5 | 0 | 5 |
+| 275 | [Hicham](https://github.com/hich-am) <sub>&#64;hich-am</sub> | **213** | 182 | 7 | 0 | 2 |
+| 276 | [Abdesattar Mazouzi](https://github.com/Sattar-mazouzi) <sub>&#64;Sattar-mazouzi</sub> | **212** | 200 | 0 | 0 | 0 |
+| 277 | [karim menna](https://github.com/chiefkarim) <sub>&#64;chiefkarim</sub> | **212** | 198 | 0 | 0 | 1 |
+| 278 | [Maamria Abderahmene](https://github.com/maamriaabderahmene) <sub>&#64;maamriaabderahmene</sub> | **212** | 192 | 0 | 0 | 0 |
+| 279 | [Oussama Abderraouf Attia](https://github.com/OussamaAbderraoufAttia) <sub>&#64;OussamaAbderraoufAttia</sub> | **210** | 197 | 0 | 0 | 0 |
 | 280 | [Amine Dubs](https://github.com/amine-dubs) <sub>&#64;amine-dubs</sub> | **210** | 197 | 4 | 0 | 0 |
 | 281 | [CHRIST SAGOMBAYE](https://github.com/CodeWithSagomb) <sub>&#64;CodeWithSagomb</sub> | **210** | 172 | 33 | 0 | 0 |
 | 282 | [Meriem Malak Goucem](https://github.com/goucem-meriem-malak) <sub>&#64;goucem-meriem-malak</sub> | **209** | 189 | 0 | 0 | 0 |

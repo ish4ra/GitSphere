@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/bytecool2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytecool2/hofa-iq-series"><b>bytecool2/hofa-iq-series</b></a><br><sub>Hofa Iq Series; modular acoustic treatment system for Windows desktop; broadband absorption, diffusion panels, bass tra…</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/net-team07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/net-team07/softube-tsar-1-reverb"><b>net-team07/softube-tsar-1-reverb</b></a><br><sub>Models spring, plate and hall reverb spaces with modulation and filtering controls in the Windows plugin Softube Tsar 1…</sub></td>
-<td align="right"><b>744</b></td>
+<td align="right"><b>775</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 8.2k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
-| Rust | 10 | ████▊ | 5.2k | #12 <a href="https://github.com/bytecool2/hofa-iq-series">bytecool2/hofa-iq-series</a> |
+| Rust | 10 | ████▊ | 5.3k | #12 <a href="https://github.com/bytecool2/hofa-iq-series">bytecool2/hofa-iq-series</a> |
 | No language detected | 9 | ████▎ | 5.6k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | JavaScript | 9 | ████▎ | 2.6k | #15 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 163 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

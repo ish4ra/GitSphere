@@ -594,8 +594,8 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Jeyzimtech"><img src="https://avatars.githubusercontent.com/u/131925653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeyzimtech"><b>Jeyzimtech</b></a><br><sub>&#64;Jeyzimtech · 10 followers</sub></td>
-<td align="right"><b>536</b></td>
-<td align="right">445</td>
+<td align="right"><b>533</b></td>
+<td align="right">443</td>
 <td align="right">39</td>
 <td align="right">3</td>
 <td align="right">1</td>
@@ -656,6 +656,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/wilson3centaurus"><img src="https://avatars.githubusercontent.com/u/107620180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilson3centaurus"><b>Tafadzwa Wilson Sedze</b></a><br><sub>&#64;wilson3centaurus · 7 followers</sub></td>
+<td align="right"><b>454</b></td>
+<td align="right">394</td>
+<td align="right">41</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/Dkyellow"><img src="https://avatars.githubusercontent.com/u/186972196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dkyellow"><b>Leslie Sarai</b></a><br><sub>&#64;Dkyellow · 6 followers</sub></td>
 <td align="right"><b>452</b></td>
 <td align="right">420</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Nqobileee"><img src="https://avatars.githubusercontent.com/u/155136311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nqobileee"><b>Edith Nqobile Muyambiri</b></a><br><sub>&#64;Nqobileee · 13 followers</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">428</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Michael-Craft01"><img src="https://avatars.githubusercontent.com/u/206071940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michael-Craft01"><b>Michael Ragu</b></a><br><sub>&#64;Michael-Craft01 · 3 followers</sub></td>
 <td align="right"><b>445</b></td>
 <td align="right">289</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Gabrielpanashe"><img src="https://avatars.githubusercontent.com/u/171887183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabrielpanashe"><b>Panashe M Chandiwana</b></a><br><sub>&#64;Gabrielpanashe · 1 followers</sub></td>
 <td align="right"><b>438</b></td>
 <td align="right">360</td>
@@ -691,20 +700,11 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/WayneStaticScientist"><img src="https://avatars.githubusercontent.com/u/38685831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WayneStaticScientist"><b>WayneScientist</b></a><br><sub>&#64;WayneStaticScientist · 4 followers</sub></td>
 <td align="right"><b>423</b></td>
 <td align="right">405</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/wilson3centaurus"><img src="https://avatars.githubusercontent.com/u/107620180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilson3centaurus"><b>Tafadzwa Wilson Sedze</b></a><br><sub>&#64;wilson3centaurus · 7 followers</sub></td>
-<td align="right"><b>416</b></td>
-<td align="right">375</td>
-<td align="right">22</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

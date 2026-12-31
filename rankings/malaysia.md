@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
-<td align="right"><b>833</b></td>
+<td align="right"><b>834</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/vue0"><b>zernonia/vue0</b></a><br><sub>Vue version open source alternative for v0.dev</sub></td>
 <td align="right"><b>820</b></td>
-<td align="right">95</td>
+<td align="right">94</td>
 <td>Vue</td>
 </tr>
 <tr>

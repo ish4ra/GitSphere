@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/dondai1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dondai1234/master-fetch"><b>dondai1234/master-fetch</b></a><br><sub>MCP server for web fetching with Cloudflare bypass, Trafilatura extraction, and smart routing. Free, self-hosted, no AP…</sub></td>
-<td align="right"><b>912</b></td>
+<td align="right"><b>913</b></td>
 <td align="right">79</td>
 <td>Python</td>
 </tr>
@@ -137,30 +137,30 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>Receipt OCR: turn receipt photos into structured JSON with vision LLMs. CLI, library and API for any OpenAI-compatible…</sub></td>
-<td align="right"><b>777</b></td>
+<td align="right"><b>778</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/romansantoso34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romansantoso34/antares-throat"><b>romansantoso34/antares-throat</b></a><br><sub>Detects and quantizes pitch, formants and breath modulation for vocal synthesis in the Windows app Antares Throat.</sub></td>
+<td align="right"><b>773</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing"><b>ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing</b></a><br><sub>LLM-PowerHouse: Unleash LLMs&#39; potential through curated tutorials, best practices, and ready-to-use code for custom tra…</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">125</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/moest-np.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moest-np/center-randomize"><b>moest-np/center-randomize</b></a><br><sub>Script is to assign exam centers to students</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">346</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/romansantoso34.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romansantoso34/antares-throat"><b>romansantoso34/antares-throat</b></a><br><sub>Detects and quantizes pitch, formants and breath modulation for vocal synthesis in the Windows app Antares Throat.</sub></td>
-<td align="right"><b>692</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -737,13 +737,13 @@
 | Dart | 14 | █████▉ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
 | No language detected | 11 | ████▋ | 5.1k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
 | TypeScript | 8 | ███▍ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
-| Rust | 7 | ███ | 3.5k | #20 <a href="https://github.com/romansantoso34/antares-throat">romansantoso34/antares-throat</a> |
+| Rust | 7 | ███ | 3.6k | #18 <a href="https://github.com/romansantoso34/antares-throat">romansantoso34/antares-throat</a> |
 | Kotlin | 4 | █▋ | 4.1k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | PHP | 4 | █▋ | 1.8k | #13 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
 | HTML | 4 | █▋ | 1.4k | #29 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▎ | 1.1k | #37 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
 | Go | 2 | ▉ | 965 | #28 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
-| Jupyter Notebook | 2 | ▉ | 900 | #18 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
+| Jupyter Notebook | 2 | ▉ | 900 | #19 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | Shell | 1 | ▍ | 1.1k | #12 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
 | PowerShell | 1 | ▍ | 458 | #30 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
 | Svelte | 1 | ▍ | 434 | #35 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |

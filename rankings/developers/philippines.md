@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/mrHeinrichh"><img src="https://avatars.githubusercontent.com/u/97886828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrHeinrichh"><b>Heinric Fabros</b></a><br><sub>&#64;mrHeinrichh</sub></td>
-<td align="right"><b>1,111</b></td>
+<td align="right"><b>1,109</b></td>
 <td align="right">90</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -102,22 +102,22 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/joebertcerezo"><img src="https://avatars.githubusercontent.com/u/104471296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joebertcerezo"><b>Joebert Cerezo</b></a><br><sub>&#64;joebertcerezo</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>967</b></td>
 <td align="right">55</td>
 <td><sub>Cebu City, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/grwth404"><img src="https://avatars.githubusercontent.com/u/32352182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grwth404"><b>Ace200</b></a><br><sub>&#64;grwth404</sub></td>
-<td align="right"><b>948</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">16</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/xiv3r"><img src="https://avatars.githubusercontent.com/u/117867334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiv3r"><b>𝑹𝒂𝒇𝒇 𝑨𝒍𝒅𝒔</b></a><br><sub>&#64;xiv3r</sub></td>
-<td align="right"><b>842</b></td>
-<td align="right">469</td>
+<td align="right"><b>844</b></td>
+<td align="right">468</td>
 <td><sub>Malaybalay City Philippines</sub></td>
 </tr>
 <tr>
@@ -129,16 +129,16 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/codedrian"><img src="https://avatars.githubusercontent.com/u/67692336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codedrian"><b>Adrian Gaile Singh</b></a><br><sub>&#64;codedrian</sub></td>
-<td align="right"><b>774</b></td>
-<td align="right">41</td>
+<td><a href="https://github.com/Coretech001"><img src="https://avatars.githubusercontent.com/u/288683121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coretech001"><b>Full Stack Software Developer</b></a><br><sub>&#64;Coretech001</sub></td>
+<td align="right"><b>777</b></td>
+<td align="right">9</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/Coretech001"><img src="https://avatars.githubusercontent.com/u/288683121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coretech001"><b>Full Stack Software Developer</b></a><br><sub>&#64;Coretech001</sub></td>
+<td><a href="https://github.com/codedrian"><img src="https://avatars.githubusercontent.com/u/67692336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codedrian"><b>Adrian Gaile Singh</b></a><br><sub>&#64;codedrian</sub></td>
 <td align="right"><b>774</b></td>
-<td align="right">9</td>
+<td align="right">41</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

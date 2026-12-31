@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-UI"><b>Eddycrack864/UVR5-UI</b></a><br><sub>Ultimate Vocal Remover 5 with Gradio UI. Separate an audio file into various stems, using multiple models</sub></td>
-<td align="right"><b>849</b></td>
+<td align="right"><b>850</b></td>
 <td align="right">76</td>
 <td>Python</td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/sdksmallquery1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdksmallquery1/chaos-vray-6-for-rhino"><b>sdksmallquery1/chaos-vray-6-for-rhino</b></a><br><sub>Chaos Vray 6 For Rhino is a rendering plugin for Rhino on Windows. Includes V-Ray rendering, real-time ray tracing and…</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sunwolfdeploy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunwolfdeploy/autodesk-featurecam-2026"><b>Sunwolfdeploy/autodesk-featurecam-2026</b></a><br><sub>Autodesk Featurecam 2026 is a CAM software for CNC programming on Windows. Covers feature-based machining, turning and…</sub></td>
-<td align="right"><b>726</b></td>
+<td align="right"><b>765</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -736,7 +736,7 @@
 | Shell | 13 | ████████ | 5.2k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
 | JavaScript | 12 | ███████▍ | 3.0k | #8 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
 | PHP | 9 | █████▌ | 4.2k | #9 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
-| Rust | 8 | ████▉ | 23k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
+| Rust | 8 | ████▉ | 24k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
 | TypeScript | 8 | ████▉ | 1.2k | #40 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
 | No language detected | 7 | ████▎ | 1.1k | #33 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
 | C | 6 | ███▊ | 1.5k | #17 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |

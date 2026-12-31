@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/liangdouglas4432.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangdouglas4432/vir2-electri6ity"><b>liangdouglas4432/vir2-electri6ity</b></a><br><sub>Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitar…</sub></td>
-<td align="right"><b>746</b></td>
+<td align="right"><b>774</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>

@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Naxela.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naxela/The_Lightmapper"><b>Naxela/The&#95;Lightmapper</b></a><br><sub>Fast and easy baked GI Lightmaps for Blender and Cycles</sub></td>
-<td align="right"><b>829</b></td>
-<td align="right">67</td>
+<td align="right"><b>830</b></td>
+<td align="right">68</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/MicroPythonOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MicroPythonOS/MicroPythonOS"><b>MicroPythonOS/MicroPythonOS</b></a><br><sub>A complete operating system for microcontrollers like the ESP32, inspired by Android and iOS.</sub></td>
 <td align="right"><b>793</b></td>
-<td align="right">104</td>
+<td align="right">106</td>
 <td>C</td>
 </tr>
 <tr>

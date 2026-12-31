@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Rakotoarilala51"><img src="https://avatars.githubusercontent.com/u/147805992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakotoarilala51"><b>Aina Rakotoarilala</b></a><br><sub>&#64;Rakotoarilala51 · 7 followers</sub></td>
-<td align="right"><b>4,910</b></td>
-<td align="right">4,876</td>
+<td align="right"><b>5,142</b></td>
+<td align="right">5,108</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -957,7 +957,7 @@
 | 121 | [Rindraniaina Rasolofondrasoa](https://github.com/Rindra17) <sub>&#64;Rindra17</sub> | **526** | 361 | 90 | 50 | 0 |
 | 122 | [RAMAHEFARSON Alain Patrick](https://github.com/Scrat1313) <sub>&#64;Scrat1313</sub> | **515** | 484 | 29 | 0 | 0 |
 | 123 | [Johary Manantena](https://github.com/joharymanantena1-ux) <sub>&#64;joharymanantena1-ux</sub> | **515** | 434 | 33 | 0 | 0 |
-| 124 | [Mendrika](https://github.com/Mendrika-Randriamora) <sub>&#64;Mendrika-Randriamora</sub> | **512** | 398 | 69 | 1 | 1 |
+| 124 | [Mendrika](https://github.com/Mendrika-Randriamora) <sub>&#64;Mendrika-Randriamora</sub> | **515** | 406 | 68 | 1 | 1 |
 | 125 | [RANDRIANOROSON Mitanasoa Maharavo](https://github.com/maharavo1rdn) <sub>&#64;maharavo1rdn</sub> | **511** | 402 | 102 | 0 | 0 |
 | 126 | [Ony](https://github.com/ony-boom) <sub>&#64;ony-boom</sub> | **510** | 499 | 5 | 0 | 1 |
 | 127 | [Nomena Andrianiaina](https://github.com/andrianiainafn) <sub>&#64;andrianiainafn</sub> | **506** | 501 | 1 | 0 | 0 |

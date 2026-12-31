@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;70k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;71k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
 
 </div>
 
@@ -143,31 +143,31 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
+<td align="right"><b>792</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/zzseba78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzseba78/Kick-Off"><b>zzseba78/Kick-Off</b></a><br><sub>UIkit 3 Starter Layout / Templates - Quick start for your UIkit 3 project!</sub></td>
 <td align="right"><b>787</b></td>
 <td align="right">170</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/mathiasuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathiasuy/Soluciones-Klenberg"><b>mathiasuy/Soluciones-Klenberg</b></a><br><sub>Algorithm Design (Kleinberg Tardos 2005) - Solutions</sub></td>
 <td align="right"><b>782</b></td>
 <td align="right">177</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/rsteca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsteca/sklearn-deap"><b>rsteca/sklearn-deap</b></a><br><sub>Use evolutionary algorithms instead of gridsearch in scikit-learn</sub></td>
 <td align="right"><b>771</b></td>
 <td align="right">128</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
-<td align="right"><b>711</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -735,13 +735,13 @@
 | TypeScript | 20 | ████████ | 29k | #1 <a href="https://github.com/diegomura/react-pdf">diegomura/react-pdf</a> |
 | Python | 17 | ██████▊ | 13k | #3 <a href="https://github.com/omab/python-social-auth">omab/python-social-auth</a> |
 | JavaScript | 15 | ██████ | 5.7k | #14 <a href="https://github.com/hernansartorio/react-nice-dates">hernansartorio/react-nice-dates</a> |
-| Rust | 7 | ██▊ | 3.3k | #21 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
+| Rust | 7 | ██▊ | 3.4k | #18 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
 | Ruby | 4 | █▋ | 2.3k | #9 <a href="https://github.com/ElMassimo/vite_ruby">ElMassimo/vite&#95;ruby</a> |
 | Shell | 4 | █▋ | 2.0k | #11 <a href="https://github.com/pote/gpm">pote/gpm</a> |
 | C# | 4 | █▋ | 1.3k | #32 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
 | Swift | 3 | █▎ | 2.8k | #6 <a href="https://github.com/itaybre/CameraController">itaybre/CameraController</a> |
-| No language detected | 3 | █▎ | 1.3k | #19 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
-| HTML | 3 | █▎ | 1.1k | #18 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
+| No language detected | 3 | █▎ | 1.3k | #20 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
+| HTML | 3 | █▎ | 1.1k | #19 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
 | Kotlin | 3 | █▎ | 565 | #65 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
 | Jupyter Notebook | 2 | ▊ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
 | C++ | 2 | ▊ | 861 | #23 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |

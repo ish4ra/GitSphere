@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:9a5e019d"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Namangan","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T10:59:33.872Z","stats":{"pages":4}},
+"active": {"term":"Namangan","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T10:59:33.872Z","stats":{"pages":10}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":534,"pages":462,"accounts":18612},
+"stats": {"requests":540,"pages":468,"accounts":18912},
 "updatedAt": "2026-12-31T10:59:33.872Z"
 }

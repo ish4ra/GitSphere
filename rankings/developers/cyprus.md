@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/lyushher"><img src="https://avatars.githubusercontent.com/u/77115759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyushher"><b>Firdevs Akbayır</b></a><br><sub>&#64;lyushher</sub></td>
-<td align="right"><b>1,061</b></td>
+<td align="right"><b>1,060</b></td>
 <td align="right">43</td>
 <td><sub>Northern Cyprus</sub></td>
 </tr>
@@ -960,7 +960,7 @@
 | 318 | [Arjan van Eersel](https://github.com/arjanvaneersel) <sub>&#64;arjanvaneersel</sub> | **28** | 69 | <sub>Cyprus</sub> |
 | 319 | [Shumaf Lovpache](https://github.com/Soarex16) <sub>&#64;Soarex16</sub> | **28** | 66 | <sub>Cyprus</sub> |
 | 320 | [Richie McColl](https://github.com/richiemccoll) <sub>&#64;richiemccoll</sub> | **28** | 63 | <sub>Larnaca, Cyprus</sub> |
-| 321 | [allx](https://github.com/udivankin) <sub>&#64;udivankin</sub> | **28** | 58 | <sub>Cyprus</sub> |
+| 321 | [allx](https://github.com/udivankin) <sub>&#64;udivankin</sub> | **28** | 60 | <sub>Cyprus</sub> |
 | 322 | [Innokentii Meleshchenko](https://github.com/InnocentusLime) <sub>&#64;InnocentusLime</sub> | **28** | 53 | <sub>Limassol, Cyprus</sub> |
 | 323 | [Aleksandr Petrov](https://github.com/sanchpet) <sub>&#64;sanchpet</sub> | **28** | 31 | <sub>Limassol, Cyprus</sub> |
 | 324 | [Fosty Fost](https://github.com/fostyfost) <sub>&#64;fostyfost</sub> | **28** | 28 | <sub>Limassol, Cyprus</sub> |

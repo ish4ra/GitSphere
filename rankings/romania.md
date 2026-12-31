@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/python-hunter"><b>ionelmc/python-hunter</b></a><br><sub>Hunter is a flexible code tracing toolkit.</sub></td>
 <td align="right"><b>871</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -690,8 +690,8 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/CanciuCostin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CanciuCostin/android-spyware"><b>CanciuCostin/android-spyware</b></a><br><sub>Rails c&amp;c web application for spying Android devices</sub></td>
-<td align="right"><b>839</b></td>
-<td align="right">192</td>
+<td align="right"><b>840</b></td>
+<td align="right">193</td>
 <td>HTML</td>
 </tr>
 <tr>

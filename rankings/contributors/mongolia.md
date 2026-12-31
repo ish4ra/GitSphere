@@ -801,8 +801,8 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/JinreP"><img src="https://avatars.githubusercontent.com/u/222339116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinreP"><b>Subeedei</b></a><br><sub>&#64;JinreP · 13 followers</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">130</td>
+<td align="right"><b>282</b></td>
+<td align="right">127</td>
 <td align="right">49</td>
 <td align="right">42</td>
 <td align="right">56</td>
@@ -1121,17 +1121,17 @@
 | 277 | [Enhjin D.](https://github.com/enkhjee) <sub>&#64;enkhjee</sub> | **51** | 47 | 1 | 0 | 0 |
 | 278 | [Xermec](https://github.com/Xermec) <sub>&#64;Xermec</sub> | **51** | 47 | 0 | 0 | 0 |
 | 279 | [org.dg](https://github.com/orgithu) <sub>&#64;orgithu</sub> | **50** | 47 | 1 | 1 | 0 |
-| 280 | [Munkhuu Munkhuu](https://github.com/Munkhu-was-here) <sub>&#64;Munkhu-was-here</sub> | **50** | 42 | 0 | 0 | 0 |
-| 281 | [Nikolai Shatikhin](https://github.com/shatini) <sub>&#64;shatini</sub> | **50** | 41 | 2 | 0 | 0 |
-| 282 | [Bolorbaatar-Gantugs](https://github.com/Bolorbaatar-Gantugs) <sub>&#64;Bolorbaatar-Gantugs</sub> | **49** | 44 | 1 | 0 | 0 |
-| 283 | [Dulguun](https://github.com/dulgx) <sub>&#64;dulgx</sub> | **49** | 43 | 2 | 0 | 0 |
-| 284 | [jonon&#95;tugu](https://github.com/mgljonon123) <sub>&#64;mgljonon123</sub> | **49** | 37 | 0 | 0 | 1 |
-| 285 | [Bill Bilguun](https://github.com/BilguunTs) <sub>&#64;BilguunTs</sub> | **48** | 44 | 1 | 0 | 0 |
-| 286 | [Lkhagvadorj Amarkhuu](https://github.com/Lkhagvadorj-3) <sub>&#64;Lkhagvadorj-3</sub> | **48** | 18 | 14 | 0 | 14 |
-| 287 | [Dorjnyam](https://github.com/Dorjnyam) <sub>&#64;Dorjnyam</sub> | **47** | 39 | 1 | 0 | 0 |
-| 288 | [Batmunkh Kharchin](https://github.com/batmunkh8969) <sub>&#64;batmunkh8969</sub> | **47** | 39 | 0 | 0 | 0 |
-| 289 | [Kai Uuganbadrakh](https://github.com/baaska23) <sub>&#64;baaska23</sub> | **47** | 25 | 3 | 0 | 0 |
-| 290 | [Munkhuu James](https://github.com/munkherdenex) <sub>&#64;munkherdenex</sub> | **46** | 40 | 2 | 0 | 0 |
+| 280 | [Munkhuu James](https://github.com/munkherdenex) <sub>&#64;munkherdenex</sub> | **50** | 44 | 2 | 0 | 0 |
+| 281 | [Munkhuu Munkhuu](https://github.com/Munkhu-was-here) <sub>&#64;Munkhu-was-here</sub> | **50** | 42 | 0 | 0 | 0 |
+| 282 | [Nikolai Shatikhin](https://github.com/shatini) <sub>&#64;shatini</sub> | **50** | 41 | 2 | 0 | 0 |
+| 283 | [Bolorbaatar-Gantugs](https://github.com/Bolorbaatar-Gantugs) <sub>&#64;Bolorbaatar-Gantugs</sub> | **49** | 44 | 1 | 0 | 0 |
+| 284 | [Dulguun](https://github.com/dulgx) <sub>&#64;dulgx</sub> | **49** | 43 | 2 | 0 | 0 |
+| 285 | [jonon&#95;tugu](https://github.com/mgljonon123) <sub>&#64;mgljonon123</sub> | **49** | 37 | 0 | 0 | 1 |
+| 286 | [Bill Bilguun](https://github.com/BilguunTs) <sub>&#64;BilguunTs</sub> | **48** | 44 | 1 | 0 | 0 |
+| 287 | [Lkhagvadorj Amarkhuu](https://github.com/Lkhagvadorj-3) <sub>&#64;Lkhagvadorj-3</sub> | **48** | 18 | 14 | 0 | 14 |
+| 288 | [Dorjnyam](https://github.com/Dorjnyam) <sub>&#64;Dorjnyam</sub> | **47** | 39 | 1 | 0 | 0 |
+| 289 | [Batmunkh Kharchin](https://github.com/batmunkh8969) <sub>&#64;batmunkh8969</sub> | **47** | 39 | 0 | 0 | 0 |
+| 290 | [Kai Uuganbadrakh](https://github.com/baaska23) <sub>&#64;baaska23</sub> | **47** | 25 | 3 | 0 | 0 |
 | 291 | [DulguunSt](https://github.com/DulguunOdgiiv123) <sub>&#64;DulguunOdgiiv123</sub> | **45** | 42 | 0 | 0 | 0 |
 | 292 | [Batkhuyag Enkhtuvshin](https://github.com/Batkhuyg) <sub>&#64;Batkhuyg</sub> | **45** | 42 | 0 | 0 | 0 |
 | 293 | [Batsoyombo Khishigbaatar](https://github.com/batsoyombo-dev) <sub>&#64;batsoyombo-dev</sub> | **45** | 41 | 0 | 0 | 0 |
@@ -1764,7 +1764,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,388 of 1,620 discovered developers (232 awaiting measurement).
+- **Measured:** 1,388 of 1,621 discovered developers (233 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

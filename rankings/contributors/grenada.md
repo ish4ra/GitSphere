@@ -1141,18 +1141,18 @@
 | 297 | [Jorge](https://github.com/jorgezg0103) <sub>&#64;jorgezg0103</sub> | **36** | 30 | 5 | 0 | 0 |
 | 298 | [Alberto Martínez Sevilla](https://github.com/Albertomsevilla) <sub>&#64;Albertomsevilla</sub> | **36** | 30 | 1 | 0 | 0 |
 | 299 | [David Muños Sánchez](https://github.com/davidmunozsanchez) <sub>&#64;davidmunozsanchez</sub> | **36** | 23 | 6 | 0 | 6 |
-| 300 | [IvanTC95](https://github.com/IvanTC95) <sub>&#64;IvanTC95</sub> | **36** | 21 | 14 | 0 | 0 |
-| 301 | [Alex Toledo](https://github.com/alextld2) <sub>&#64;alextld2</sub> | **35** | 34 | 0 | 0 | 0 |
-| 302 | [Gabriel Filipov Petkov](https://github.com/gabrielfp03) <sub>&#64;gabrielfp03</sub> | **35** | 33 | 0 | 0 | 0 |
-| 303 | [Lidia Jiménez Puerta](https://github.com/LidiaJmnz) <sub>&#64;LidiaJmnz</sub> | **35** | 32 | 0 | 0 | 0 |
-| 304 | [Rubén](https://github.com/Rubenelcurioso) <sub>&#64;Rubenelcurioso</sub> | **35** | 28 | 5 | 1 | 1 |
-| 305 | [Rosana Montes](https://github.com/rosanamontes) <sub>&#64;rosanamontes</sub> | **34** | 33 | 0 | 0 | 0 |
-| 306 | [Omar Russo Castillo](https://github.com/omarrusso23) <sub>&#64;omarrusso23</sub> | **34** | 33 | 0 | 0 | 0 |
-| 307 | [Jorge Suárez](https://github.com/JorgeSuarezM) <sub>&#64;JorgeSuarezM</sub> | **34** | 32 | 0 | 0 | 0 |
-| 308 | [Deltaix](https://github.com/Deltaix) <sub>&#64;Deltaix</sub> | **34** | 27 | 6 | 0 | 0 |
-| 309 | [Alicia Vázquez Ramos](https://github.com/aliciavr) <sub>&#64;aliciavr</sub> | **34** | 26 | 6 | 1 | 0 |
-| 310 | [nekoktb](https://github.com/nekoktb) <sub>&#64;nekoktb</sub> | **33** | 30 | 0 | 0 | 0 |
-| 311 | [AENERV7](https://github.com/aenerv7) <sub>&#64;aenerv7</sub> | **33** | 18 | 8 | 0 | 1 |
+| 300 | [AENERV7](https://github.com/aenerv7) <sub>&#64;aenerv7</sub> | **36** | 21 | 8 | 0 | 1 |
+| 301 | [IvanTC95](https://github.com/IvanTC95) <sub>&#64;IvanTC95</sub> | **36** | 21 | 14 | 0 | 0 |
+| 302 | [Alex Toledo](https://github.com/alextld2) <sub>&#64;alextld2</sub> | **35** | 34 | 0 | 0 | 0 |
+| 303 | [Gabriel Filipov Petkov](https://github.com/gabrielfp03) <sub>&#64;gabrielfp03</sub> | **35** | 33 | 0 | 0 | 0 |
+| 304 | [Lidia Jiménez Puerta](https://github.com/LidiaJmnz) <sub>&#64;LidiaJmnz</sub> | **35** | 32 | 0 | 0 | 0 |
+| 305 | [Rubén](https://github.com/Rubenelcurioso) <sub>&#64;Rubenelcurioso</sub> | **35** | 28 | 5 | 1 | 1 |
+| 306 | [Rosana Montes](https://github.com/rosanamontes) <sub>&#64;rosanamontes</sub> | **34** | 33 | 0 | 0 | 0 |
+| 307 | [Omar Russo Castillo](https://github.com/omarrusso23) <sub>&#64;omarrusso23</sub> | **34** | 33 | 0 | 0 | 0 |
+| 308 | [Jorge Suárez](https://github.com/JorgeSuarezM) <sub>&#64;JorgeSuarezM</sub> | **34** | 32 | 0 | 0 | 0 |
+| 309 | [Deltaix](https://github.com/Deltaix) <sub>&#64;Deltaix</sub> | **34** | 27 | 6 | 0 | 0 |
+| 310 | [Alicia Vázquez Ramos](https://github.com/aliciavr) <sub>&#64;aliciavr</sub> | **34** | 26 | 6 | 1 | 0 |
+| 311 | [nekoktb](https://github.com/nekoktb) <sub>&#64;nekoktb</sub> | **33** | 30 | 0 | 0 | 0 |
 | 312 | [Pablo(r)](https://github.com/paroma96) <sub>&#64;paroma96</sub> | **32** | 31 | 0 | 0 | 0 |
 | 313 | [Jesús Salmeron](https://github.com/SalmeronDevZone) <sub>&#64;SalmeronDevZone</sub> | **32** | 29 | 0 | 0 | 0 |
 | 314 | [Juan Luis](https://github.com/juanluramos) <sub>&#64;juanluramos</sub> | **31** | 28 | 0 | 0 | 0 |

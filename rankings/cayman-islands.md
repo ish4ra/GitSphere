@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/superfluid-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/superfluid-org/protocol-monorepo"><b>superfluid-org/protocol-monorepo</b></a><br><sub>Superfluid Protocol Monorepo: the specification, implementations, peripherals and development kits.</sub></td>
-<td align="right"><b>904</b></td>
+<td align="right"><b>903</b></td>
 <td align="right">270</td>
 <td>TypeScript</td>
 </tr>
