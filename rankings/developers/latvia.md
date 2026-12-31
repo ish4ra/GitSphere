@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">34</td>
+<td><sub>Riga, Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">10</td>
 <td><sub>Riga</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">34</td>
-<td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -1360,7 +1360,7 @@
 | 710 | [alexsteve647](https://github.com/alexsteve647) <sub>&#64;alexsteve647</sub> | **9** | 110 | <sub>Latvia</sub> |
 | 711 | [Chadi ben bououn](https://github.com/chedy322) <sub>&#64;chedy322</sub> | **9** | 87 | <sub>Latvia</sub> |
 | 712 | [Stanislav Vodolagin](https://github.com/ximtech) <sub>&#64;ximtech</sub> | **9** | 62 | <sub>Latvia, Riga</sub> |
-| 713 | [Maris](https://github.com/marispro) <sub>&#64;marispro</sub> | **9** | 58 | <sub>Latvia</sub> |
+| 713 | [Maris](https://github.com/marispro) <sub>&#64;marispro</sub> | **9** | 57 | <sub>Latvia</sub> |
 | 714 | [Deniss Ostrovsky](https://github.com/alfUMi) <sub>&#64;alfUMi</sub> | **9** | 55 | <sub>Latvia, Daugavpils</sub> |
 | 715 | [Vitaly Suhanov](https://github.com/vsuhanov) <sub>&#64;vsuhanov</sub> | **9** | 52 | <sub>Riga, Latvia</sub> |
 | 716 | [Maris Ruskulis](https://github.com/fr3akX) <sub>&#64;fr3akX</sub> | **9** | 48 | <sub>Riga</sub> |

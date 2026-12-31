@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GI.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/TokenMarketNet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TokenMarketNet/smart-contracts"><b>TokenMarketNet/smart-contracts</b></a><br><sub>Ethereum smart contracts for security and utility tokens</sub></td>
-<td align="right"><b>1,318</b></td>
+<td align="right"><b>1,317</b></td>
 <td align="right">554</td>
 <td>Python</td>
 </tr>

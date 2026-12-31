@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hyusap"><img src="https://avatars.githubusercontent.com/u/61765149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyusap"><b>Ayush Paul</b></a><br><sub>&#64;hyusap</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">110</td>
 <td><sub>sfo, clt</sub></td>
 </tr>
@@ -999,8 +999,8 @@
 | 357 | [Kristan Martinez](https://github.com/Stars0-0) <sub>&#64;Stars0-0</sub> | **0** | 27 | <sub>Trinidad and Tobago</sub> |
 | 358 | [bspencer-pingtt](https://github.com/bspencer-pingtt) <sub>&#64;bspencer-pingtt</sub> | **0** | 25 | <sub>Trinidad and Tobago</sub> |
 | 359 | [Dillon Ganpat](https://github.com/dillonganpat) <sub>&#64;dillonganpat</sub> | **0** | 24 | <sub>St. Augustine, Trinidad and Tob…</sub> |
-| 360 | [Nigel Henry](https://github.com/nigelhenry) <sub>&#64;nigelhenry</sub> | **0** | 23 | <sub>Trinidad &amp; Tobago</sub> |
-| 361 | [Anakin Beckles](https://github.com/leoyukin) <sub>&#64;leoyukin</sub> | **0** | 22 | <sub>Tobago</sub> |
+| 360 | [Anakin Beckles](https://github.com/leoyukin) <sub>&#64;leoyukin</sub> | **0** | 23 | <sub>Tobago</sub> |
+| 361 | [Nigel Henry](https://github.com/nigelhenry) <sub>&#64;nigelhenry</sub> | **0** | 23 | <sub>Trinidad &amp; Tobago</sub> |
 | 362 | [Teri Charles](https://github.com/teri-c) <sub>&#64;teri-c</sub> | **0** | 22 | <sub>Trinidad &amp; Tobago</sub> |
 | 363 | [Jason Clarke](https://github.com/jasclarke) <sub>&#64;jasclarke</sub> | **0** | 21 | <sub>Trinidad and Tobago</sub> |
 | 364 | [Dante Morain](https://github.com/MrRain1234566789) <sub>&#64;MrRain1234566789</sub> | **0** | 21 | <sub>Trinidad and Tobago</sub> |
@@ -1012,9 +1012,9 @@
 | 370 | [Joel](https://github.com/i-use-mint-btw) <sub>&#64;i-use-mint-btw</sub> | **0** | 18 | <sub>Trinidad and Tobago</sub> |
 | 371 | [Jon Wilson](https://github.com/JonD4vid) <sub>&#64;JonD4vid</sub> | **0** | 18 | <sub>Trinidad and Tobago</sub> |
 | 372 | [Kervon Ryan](https://github.com/kervonryan) <sub>&#64;kervonryan</sub> | **0** | 18 | <sub>Trinidad &amp; Tobago</sub> |
-| 373 | [Lyxc](https://github.com/Arlyxs) <sub>&#64;Arlyxs</sub> | **0** | 17 | <sub>Trinidad and Tobago</sub> |
-| 374 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **0** | 17 | <sub>Tobago</sub> |
-| 375 | [sajunix0](https://github.com/theindoaryan) <sub>&#64;theindoaryan</sub> | **0** | 17 | <sub>Trinidad and Tobago</sub> |
+| 373 | [sajunix0](https://github.com/theindoaryan) <sub>&#64;theindoaryan</sub> | **0** | 18 | <sub>Trinidad and Tobago</sub> |
+| 374 | [Lyxc](https://github.com/Arlyxs) <sub>&#64;Arlyxs</sub> | **0** | 17 | <sub>Trinidad and Tobago</sub> |
+| 375 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **0** | 17 | <sub>Tobago</sub> |
 | 376 | [Aidan Baldeosingh](https://github.com/AidanBaldeo) <sub>&#64;AidanBaldeo</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |
 | 377 | [Justin Baldeosingh](https://github.com/Boldoosang) <sub>&#64;Boldoosang</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |
 | 378 | [Nailah Lewis](https://github.com/Lewis3ai) <sub>&#64;Lewis3ai</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |

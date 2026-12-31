@@ -593,14 +593,14 @@
 <td align="right">82</td>
 <td><img src="https://github.com/mdibaiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdibaiee/awesome-lite-websites"><b>mdibaiee/awesome-lite-websites</b></a><br><sub>A list of awesome lightweight websites without all the bloat</sub></td>
 <td align="right"><b>1,510</b></td>
-<td align="right">55</td>
+<td align="right">54</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/WeebLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeebLabs/DSPi"><b>WeebLabs/DSPi</b></a><br><sub>A fully featured audio DSP firmware for the Raspberry Pi Pico (RP2040) and Pico 2 (RP2350). Official Discord: https://d…</sub></td>
-<td align="right"><b>1,506</b></td>
-<td align="right">117</td>
+<td align="right"><b>1,508</b></td>
+<td align="right">118</td>
 <td>C</td>
 </tr>
 <tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/miguelgrinberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miguelgrinberg/flask-video-streaming"><b>miguelgrinberg/flask-video-streaming</b></a><br><sub>Supporting code for my article on video streaming with Flask.</sub></td>
 <td align="right"><b>1,416</b></td>
-<td align="right">512</td>
+<td align="right">511</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -683,22 +683,22 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/conorluddy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/conorluddy/ios-simulator-skill"><b>conorluddy/ios-simulator-skill</b></a><br><sub>XCode CLI &amp; Simulator Skill. Progressive disclosure of output. Minimises context &amp; token use. Lets AI agents build, run…</sub></td>
-<td align="right"><b>1,382</b></td>
-<td align="right">110</td>
+<td align="right"><b>1,388</b></td>
+<td align="right">109</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/cesanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cesanta/docker_auth"><b>cesanta/docker&#95;auth</b></a><br><sub>Authentication server for Docker Registry 2</sub></td>
-<td align="right"><b>1,373</b></td>
-<td align="right">309</td>
+<td align="right"><b>1,374</b></td>
+<td align="right">308</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Arnklit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arnklit/Waterways"><b>Arnklit/Waterways</b></a><br><sub>A tool to generate river meshes with flow and foam maps based on bezier curves.</sub></td>
 <td align="right"><b>1,369</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>GDScript</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;128k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;128k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
 
 </div>
 
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Marker284.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marker284/yandex-station-extended"><b>Marker284/yandex-station-extended</b></a></td>
-<td align="right"><b>1,420</b></td>
-<td align="right">189</td>
+<td align="right"><b>1,425</b></td>
+<td align="right">190</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/millida.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/millida/launcher"><b>millida/launcher</b></a><br><sub>Minecraft launcher for Windows, macOS and Linux: Modrinth and CurseForge mods, Forge/Fabric/Quilt/NeoForge, automatic J…</sub></td>
-<td align="right"><b>1,330</b></td>
+<td align="right"><b>1,347</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
 <td align="right"><b>258</b></td>
-<td align="right">4,062</td>
+<td align="right">4,063</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/roxy-wi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roxy-wi/IncidentRelay"><b>roxy-wi/IncidentRelay</b></a><br><sub>Open-source self-hosted on-call scheduling, alert routing, escalation, and incident response platform for SRE and DevOp…</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">23</td>
+<td align="right"><b>251</b></td>
+<td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/rodion-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodion-m/awesome_ai_for_programmers"><b>rodion-m/awesome&#95;ai&#95;for&#95;programmers</b></a> <sub>archived</sub><br><sub>Сборник AI-инструментов, кейсов и всяких других полезностей для программистов</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">21</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/unstppbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unstppbl/gowap"><b>unstppbl/gowap</b></a><br><sub>Wappalyzer implementation in Go</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">43</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/franzose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franzose/symfony-ddd-wishlist"><b>franzose/symfony-ddd-wishlist</b></a><br><sub>Wishlist, a sample application on Symfony 3 and Vue.js built with DDD in mind</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">13</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/SwiftUI-by-Examples"><b>artemnovichkov/SwiftUI-by-Examples</b></a><br><sub>Examples of new SwiftUI framework</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">16</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/aidarnouman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aidarnouman/awesome-made-in-kz"><b>aidarnouman/awesome-made-in-kz</b></a><br><sub>🇰🇿 😎 Awesome open source projects made in Kazakhstan</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">12</td>
+<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -744,7 +744,7 @@
 | PHP | 4 | ██ | 1.1k | #46 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
 | Rust | 3 | █▌ | 2.0k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
-| TypeScript | 3 | █▌ | 1.8k | #18 <a href="https://github.com/millida/launcher">millida/launcher</a> |
+| TypeScript | 3 | █▌ | 1.9k | #18 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #26 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | Dart | 3 | █▌ | 868 | #61 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
 | Rich Text Format | 1 | ▌ | 6.8k | #4 <a href="https://github.com/Hexlet/ru-test-assignments">Hexlet/ru-test-assignments</a> |
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 196 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 194 stars; 149 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

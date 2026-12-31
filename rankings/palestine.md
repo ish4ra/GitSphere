@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PS.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/blshaer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blshaer/python-by-example"><b>blshaer/python-by-example</b></a><br><sub>A complete, folder-based guide to the Python language, from basics to advanced concepts, explained through clear, runna…</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/ahmedasmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedasmar/devops-claude-skills"><b>ahmedasmar/devops-claude-skills</b></a><br><sub>A Claude Code Skills Marketplace for DevOps workflows</sub></td>
 <td align="right"><b>211</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/SuperLibrary"><b>MrM8BRH/SuperLibrary</b></a><br><sub>A massive, curated collection of information security books, study guides, cheat sheets, and resources. This library is…</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">44</td>
+<td align="right"><b>203</b></td>
+<td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>

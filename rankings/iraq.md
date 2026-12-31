@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IQ.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Xoshbin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xoshbin/asyar"><b>Xoshbin/asyar</b></a><br><sub>The power of Raycast. The speed of Alfred. Privacy by design.</sub></td>
-<td align="right"><b>1,246</b></td>
+<td align="right"><b>1,263</b></td>
 <td align="right">99</td>
 <td>Rust</td>
 </tr>
@@ -165,21 +165,21 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Dhahd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhahd/ClipPocket"><b>Dhahd/ClipPocket</b></a><br><sub>ClipPocket - A smart clipboard manager for macOS that saves your copy history with type detection, search, pins, and pr…</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">20</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/CoreDeck"><b>devmuaz/CoreDeck</b></a><br><sub>Engineered for fast, low-overhead workflows, CoreDeck brings a sleek C++20 desktop interface to official Android SDK to…</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">18</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/MohamadOday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamadOday/iris-gallery"><b>MohamadOday/iris-gallery</b></a><br><sub>Modern, fluid, 100% offline gallery app for Android built with Material You 3 and Jetpack Compose</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/OneAboveAll1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneAboveAll1964/ft-app"><b>OneAboveAll1964/ft-app</b></a><br><sub>Puts your Android phone on Chinese-market car screens over Baidu CarLife (ICCOA Carlink experimental): FT&#39;s own car lau…</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">22</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/my-prayers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/my-prayers/muslim-data-ios"><b>my-prayers/muslim-data-ios</b></a><br><sub>Best Muslim library that provides: Prayer Times, Offline Geocoder, Names of Allah, and Azkars</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">13</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/ahsifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahsifer/goxdp"><b>ahsifer/goxdp</b></a><br><sub>GoXDP is a simple and powerful XDP filter with CLI client and Restful API</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/HussainDerry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HussainDerry/secure-preferences"><b>HussainDerry/secure-preferences</b></a><br><sub>A library that provides an encrypted version of the Android shared preferences.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">12</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/the-braveknight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-braveknight/Lenovo-Y520-macOS"><b>the-braveknight/Lenovo-Y520-macOS</b></a><br><sub>Set of tools, scripts &amp; patches to install macOS on Lenovo Legion Y520/Y720 (Kaby Lake) machines.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/KamyarLajani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KamyarLajani/svelte-yup"><b>KamyarLajani/svelte-yup</b></a><br><sub>Svelte component library for form validation with yup</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/somarkn99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somarkn99/laravel-telegram-gateway"><b>somarkn99/laravel-telegram-gateway</b></a><br><sub>A Laravel package to send verification codes via Telegram using the Telegram Gateway API. Easily integrate Telegram-bas…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/my-prayers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/my-prayers/muslim-data-android"><b>my-prayers/muslim-data-android</b></a><br><sub>Best Muslim android library that provides: Prayer Times, Offline Geocoder, Names of Allah, and Azkars</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/super-roomi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/super-roomi/Dyno-Music"><b>super-roomi/Dyno-Music</b></a><br><sub>A Playwright script that scrapes the dab.yeet.su music site. The purpose of the app is to allow the user to automate th…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/muhammedessa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muhammedessa/taxiOnline"><b>muhammedessa/taxiOnline</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">27</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/raf-4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raf-4/python-tiktok-Report"><b>raf-4/python-tiktok-Report</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">26</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/OneAboveAll1964.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneAboveAll1964/ft-app"><b>OneAboveAll1964/ft-app</b></a><br><sub>Puts your Android phone on Chinese-market car screens over Baidu CarLife (ICCOA Carlink experimental): FT&#39;s own car lau…</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">21</td>
-<td>Kotlin</td>
 </tr>
 </tbody>
 </table>
@@ -740,20 +740,20 @@
 | No language detected | 6 | ██▎ | 564 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | JavaScript | 6 | ██▎ | 312 | #48 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
-| C++ | 5 | █▉ | 454 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
-| Kotlin | 5 | █▉ | 388 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
+| C++ | 5 | █▉ | 460 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
+| Kotlin | 5 | █▉ | 392 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 262 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
-| Swift | 3 | █▏ | 300 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
+| Swift | 3 | █▏ | 301 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Svelte | 2 | ▊ | 110 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
 | HTML | 2 | ▊ | 79 | #78 <a href="https://github.com/tatsumoto-ren/tatsumoto-ren.github.io">tatsumoto-ren/tatsumoto-ren.github.io</a> |
-| Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
+| Rust | 1 | ▍ | 1.3k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
 | Objective-C | 1 | ▍ | 733 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | AutoHotkey | 1 | ▍ | 72 | #45 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Hack | 1 | ▍ | 49 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
 | Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
-| Go | 1 | ▍ | 36 | #91 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
+| Go | 1 | ▍ | 36 | #92 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
 
 </details>
 

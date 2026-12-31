@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/portableDD"><img src="https://avatars.githubusercontent.com/u/65081431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/portableDD"><b>portable</b></a><br><sub>&#64;portableDD · 37 followers</sub></td>
+<td align="right"><b>6,522</b></td>
+<td align="right">1,884</td>
+<td align="right">237</td>
+<td align="right">385</td>
+<td align="right">3,921</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/Xaxxoo"><img src="https://avatars.githubusercontent.com/u/51526246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xaxxoo"><b>Xaxxoo</b></a><br><sub>&#64;Xaxxoo · 34 followers</sub></td>
 <td align="right"><b>6,516</b></td>
 <td align="right">4,375</td>
 <td align="right">447</td>
 <td align="right">338</td>
 <td align="right">1,256</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/portableDD"><img src="https://avatars.githubusercontent.com/u/65081431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/portableDD"><b>portable</b></a><br><sub>&#64;portableDD · 36 followers</sub></td>
-<td align="right"><b>6,446</b></td>
-<td align="right">1,822</td>
-<td align="right">226</td>
-<td align="right">385</td>
-<td align="right">3,921</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1124,7 +1124,7 @@
 | 280 | [Olaitan Adeniyi](https://github.com/HectorGitt) <sub>&#64;HectorGitt</sub> | **562** | 530 | 12 | 0 | 0 |
 | 281 | [Chibueze Aniezeofor](https://github.com/codad5) <sub>&#64;codad5</sub> | **561** | 485 | 67 | 1 | 4 |
 | 282 | [Adewale Orotayo](https://github.com/didymus707) <sub>&#64;didymus707</sub> | **561** | 480 | 73 | 0 | 0 |
-| 283 | [Kehinde Ridwan Onifade](https://github.com/kendoriddy) <sub>&#64;kendoriddy</sub> | **557** | 483 | 38 | 2 | 7 |
+| 283 | [Kehinde Ridwan Onifade](https://github.com/kendoriddy) <sub>&#64;kendoriddy</sub> | **560** | 485 | 39 | 2 | 7 |
 | 284 | [S13](https://github.com/samad13) <sub>&#64;samad13</sub> | **557** | 257 | 129 | 1 | 117 |
 | 285 | [Emmanuel Oluwole Mojiboye](https://github.com/Emzzy241) <sub>&#64;Emzzy241</sub> | **556** | 524 | 11 | 0 | 0 |
 | 286 | [Ifeora Okechukwu Patrick](https://github.com/isocroft) <sub>&#64;isocroft</sub> | **554** | 527 | 3 | 0 | 0 |
@@ -1890,9 +1890,9 @@
 | 🥈 | [Lanre Adelowo](https://github.com/adelowo) <sub>&#64;adelowo</sub> | **571** | #110 |
 | 🥉 | [Benard Simon](https://github.com/BigBen-7) <sub>&#64;BigBen-7</sub> | **552** | #8 |
 | 4 | [Feyishola Ologunebi](https://github.com/feyishola) <sub>&#64;feyishola</sub> | **472** | #67 |
-| 5 | [portable](https://github.com/portableDD) <sub>&#64;portableDD</sub> | **385** | #15 |
+| 5 | [portable](https://github.com/portableDD) <sub>&#64;portableDD</sub> | **385** | #14 |
 | 6 | [Geoffrey Israel](https://github.com/geoffrey1330) <sub>&#64;geoffrey1330</sub> | **376** | #160 |
-| 7 | [Xaxxoo](https://github.com/Xaxxoo) <sub>&#64;Xaxxoo</sub> | **338** | #14 |
+| 7 | [Xaxxoo](https://github.com/Xaxxoo) <sub>&#64;Xaxxoo</sub> | **338** | #15 |
 | 8 | [Eleazar Shekoaga Musa](https://github.com/anonfedora) <sub>&#64;anonfedora</sub> | **311** | #84 |
 | 9 | [Mutmahinat Feyisara](https://github.com/Feyisara2108) <sub>&#64;Feyisara2108</sub> | **300** | #55 |
 | 10 | [Adefemi Adeoye](https://github.com/opeolluwa) <sub>&#64;opeolluwa</sub> | **235** | #63 |
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Wealth Hajoh](https://github.com/Wealthometer) <sub>&#64;Wealthometer</sub> | **6,845** | #1 |
 | 🥈 | [Benard Simon](https://github.com/BigBen-7) <sub>&#64;BigBen-7</sub> | **4,985** | #8 |
-| 🥉 | [portable](https://github.com/portableDD) <sub>&#64;portableDD</sub> | **3,921** | #15 |
+| 🥉 | [portable](https://github.com/portableDD) <sub>&#64;portableDD</sub> | **3,921** | #14 |
 | 4 | [Stephen Joseph](https://github.com/Smartdevs17) <sub>&#64;Smartdevs17</sub> | **3,447** | #4 |
 | 5 | [Ayomide Adeniran](https://github.com/ayomideadeniran) <sub>&#64;ayomideadeniran</sub> | **2,987** | #21 |
 | 6 | [Mac](https://github.com/Mac-5) <sub>&#64;Mac-5</sub> | **2,567** | #23 |

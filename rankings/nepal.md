@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;61k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;61k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
 
 </div>
 
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/casualsnek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casualsnek/onthespot"><b>casualsnek/onthespot</b></a><br><sub>qt based music downloader written in python</sub></td>
-<td align="right"><b>1,252</b></td>
-<td align="right">224</td>
+<td align="right"><b>1,253</b></td>
+<td align="right">226</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/antigem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antigem/antigem"><b>antigem/antigem</b></a><br><sub>A mobile IDE wrapping antigravity cli, opencode , codex, claude cli, deepseek harness to provide a full Android coding…</sub></td>
-<td align="right"><b>1,200</b></td>
-<td align="right">359</td>
+<td align="right"><b>1,221</b></td>
+<td align="right">366</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/programiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/programiz/python-course"><b>programiz/python-course</b></a></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">187</td>
 <td>—</td>
 </tr>
@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/neplextech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neplextech/vectorizer"><b>neplextech/vectorizer</b></a><br><sub>Fast raster-to-SVG vectorization and optimization for Node.js, Python, and browsers, powered by VTracer</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">13</td>
+<td align="right"><b>232</b></td>
+<td align="right">12</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/dhakalnirajan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhakalnirajan/Books-Collection"><b>dhakalnirajan/Books-Collection</b></a><br><sub>These are the collection of my books I read and my suggestions to others.</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">30</td>
 <td>—</td>
 </tr>
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/prajwalch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prajwalch/yazap"><b>prajwalch/yazap</b></a><br><sub>🔧 The ultimate Zig library for seamless command line argument parsing.</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">24</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/iamtekson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamtekson/leaflet-geoserver-request"><b>iamtekson/leaflet-geoserver-request</b></a><br><sub>This is the leaflet plugin for GeoServer. Using this plugin user can have access to wms and wfs request easily.</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">12</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/chamanbravo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chamanbravo/upstat"><b>chamanbravo/upstat</b></a><br><sub>🟢 a simple open-source, self-hosted status monitoring tool</sub></td>
 <td align="right"><b>199</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -605,36 +605,36 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/yarsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarsa/nepal-compliance"><b>yarsa/nepal-compliance</b></a><br><sub>Open source ERP for Nepal with HR, Payroll &amp; Accounting compliance, based on ERPNext by Frappe Technologies.</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">97</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/66Days__NaturalLanguageProcessing"><b>ThinamXx/66Days&#95;&#95;NaturalLanguageProcessing</b></a><br><sub>I am sharing my Journey of 66DaysofData in Natural Language Processing.</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/ML..Interview..Preparation"><b>ThinamXx/ML..Interview..Preparation</b></a><br><sub>Preparation for Machine Learning Interview</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/NestCrafts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NestCrafts/nestjs-easyconfig"><b>NestCrafts/nestjs-easyconfig</b></a><br><sub>Manage nestjs configs on the go 🔥</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><img src="https://github.com/yarsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarsa/nepal-compliance"><b>yarsa/nepal-compliance</b></a><br><sub>Open source ERP for Nepal with HR, Payroll &amp; Accounting compliance, based on ERPNext by Frappe Technologies.</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">96</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">88</td>
 <td><img src="https://github.com/vijaythapa333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaythapa333/food-order-website-php"><b>vijaythapa333/food-order-website-php</b></a><br><sub>Course - Food Order Website with PHP programming language and MySQL database.</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">83</td>
 <td>PHP</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/Flutter-App-Design"><b>Nabinji/Flutter-App-Design</b></a><br><sub>Flutter ui design tutorial source code.</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">75</td>
 <td>Dart</td>
 </tr>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">164</td>
+<td align="right">163</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | PowerShell | 1 | ▍ | 458 | #30 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
 | Svelte | 1 | ▍ | 434 | #35 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
 | CSS | 1 | ▍ | 218 | #75 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |
-| Zig | 1 | ▍ | 207 | #77 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
+| Zig | 1 | ▍ | 207 | #78 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
 | C# | 1 | ▍ | 172 | #94 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
 
 </details>

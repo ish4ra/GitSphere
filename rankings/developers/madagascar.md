@@ -277,29 +277,29 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/andostronaut"><img src="https://avatars.githubusercontent.com/u/65276708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andostronaut"><b>Ando</b></a><br><sub>&#64;andostronaut</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">208</td>
 <td><sub>Antananarivo, MG</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/MarcHerilala"><img src="https://avatars.githubusercontent.com/u/127602616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcHerilala"><b>Marc RAZANAJATOVO</b></a><br><sub>&#64;MarcHerilala</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">69</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/tokiniaina9"><img src="https://avatars.githubusercontent.com/u/49941500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokiniaina9"><b>Toky</b></a><br><sub>&#64;tokiniaina9</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunisuthn"><b>Onisoa Tahina</b></a><br><sub>&#64;yunisuthn</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">5</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/MarcHerilala"><img src="https://avatars.githubusercontent.com/u/127602616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcHerilala"><b>Marc RAZANAJATOVO</b></a><br><sub>&#64;MarcHerilala</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">69</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/HenintsoaPaul"><img src="https://avatars.githubusercontent.com/u/123288914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenintsoaPaul"><b>Henintsoa Paul</b></a><br><sub>&#64;HenintsoaPaul</sub></td>
+<td><a href="https://github.com/volasoarv"><img src="https://avatars.githubusercontent.com/u/167739552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/volasoarv"><b>Volasoa RAZAFIMAHONONA</b></a><br><sub>&#64;volasoarv</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">62</td>
-<td><sub>Antananarivo, Madagascar</sub></td>
+<td align="right">0</td>
+<td><sub>Antananarivo</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Volasoa RAZAFIMAHONONA](https://github.com/volasoarv) <sub>&#64;volasoarv</sub> | **46** | 0 | <sub>Antananarivo</sub> |
+| 101 | [Henintsoa Paul](https://github.com/HenintsoaPaul) <sub>&#64;HenintsoaPaul</sub> | **45** | 62 | <sub>Antananarivo, Madagascar</sub> |
 | 102 | [Chrys Rakotonimanana](https://github.com/chrys-elrak) <sub>&#64;chrys-elrak</sub> | **45** | 34 | <sub>Madagascar</sub> |
 | 103 | [Jean Diolin RAZAFIMAHATRATRA](https://github.com/Jordio-Dio) <sub>&#64;Jordio-Dio</sub> | **45** | 13 | <sub>Toamasina, Madagascar</sub> |
 | 104 | [Ricka Princy](https://github.com/RickaPrincy) <sub>&#64;RickaPrincy</sub> | **43** | 38 | <sub>Antananarivo</sub> |
@@ -743,8 +743,8 @@
 | 109 | [Tantely Andrianarivola](https://github.com/starjardin) <sub>&#64;starjardin</sub> | **41** | 99 | <sub>Toamasina/Tamatave (Madagascar)</sub> |
 | 110 | [Mihamina Rakotomandimby](https://github.com/rakotomandimby) <sub>&#64;rakotomandimby</sub> | **41** | 87 | <sub>Antananarivo, Madagascar</sub> |
 | 111 | [Finoana Randri](https://github.com/FinoanaRandria) <sub>&#64;FinoanaRandria</sub> | **41** | 57 | <sub>Antananarivo,Madagascar</sub> |
-| 112 | [Shiro Yukami](https://github.com/Shiro-cha) <sub>&#64;Shiro-cha</sub> | **40** | 63 | <sub>Madagascar</sub> |
-| 113 | [Titosy Manankasina](https://github.com/titoo-dev) <sub>&#64;titoo-dev</sub> | **40** | 52 | <sub>Madagascar</sub> |
+| 112 | [Titosy Manankasina](https://github.com/titoo-dev) <sub>&#64;titoo-dev</sub> | **41** | 52 | <sub>Madagascar</sub> |
+| 113 | [Shiro Yukami](https://github.com/Shiro-cha) <sub>&#64;Shiro-cha</sub> | **40** | 63 | <sub>Madagascar</sub> |
 | 114 | [Lova Andriarimalala](https://github.com/Xpirix) <sub>&#64;Xpirix</sub> | **39** | 62 | <sub>Madagascar</sub> |
 | 115 | [Rayane Nekena Ratiarivelo](https://github.com/Online13) <sub>&#64;Online13</sub> | **39** | 45 | <sub>Antananarivo Madagascar</sub> |
 | 116 | [Tohy Ny Aina](https://github.com/TohyNyAina) <sub>&#64;TohyNyAina</sub> | **39** | 26 | <sub>Madagascar</sub> |
@@ -777,12 +777,12 @@
 | 143 | [Jaurès RATSIMBAZAFIHARIVOLA](https://github.com/matrix11061991) <sub>&#64;matrix11061991</sub> | **32** | 105 | <sub>Madagascar</sub> |
 | 144 | [Juliano Josoa](https://github.com/julianojosoa13) <sub>&#64;julianojosoa13</sub> | **32** | 68 | <sub>Madagascar</sub> |
 | 145 | [candriam](https://github.com/c-andriam) <sub>&#64;c-andriam</sub> | **32** | 53 | <sub>Antananarivo</sub> |
-| 146 | [FARALAHY Julio](https://github.com/Julio23F) <sub>&#64;Julio23F</sub> | **32** | 47 | <sub>Madagascar, Tananarive</sub> |
-| 147 | [Fanomez4ntsoa](https://github.com/Fanomez4ntsoa) <sub>&#64;Fanomez4ntsoa</sub> | **32** | 34 | <sub>Antananarivo</sub> |
-| 148 | [Abdoul Wahhaab ISMAEL](https://github.com/Abdoul-sudo) <sub>&#64;Abdoul-sudo</sub> | **32** | 6 | <sub>Madagascar</sub> |
-| 149 | [Rajaomaria Jaona](https://github.com/rajaomariajaona) <sub>&#64;rajaomariajaona</sub> | **31** | 73 | <sub>Antananarivo, Madagascar</sub> |
-| 150 | [P3RM1&#95;D3N1ED](https://github.com/Tsirimaholy) <sub>&#64;Tsirimaholy</sub> | **31** | 63 | <sub>Antananarivo Madagasikara</sub> |
-| 151 | [Daniel Herinomenjanahary](https://github.com/voromahery) <sub>&#64;voromahery</sub> | **31** | 54 | <sub>Mahanoro</sub> |
+| 146 | [Fanomez4ntsoa](https://github.com/Fanomez4ntsoa) <sub>&#64;Fanomez4ntsoa</sub> | **32** | 34 | <sub>Antananarivo</sub> |
+| 147 | [Abdoul Wahhaab ISMAEL](https://github.com/Abdoul-sudo) <sub>&#64;Abdoul-sudo</sub> | **32** | 6 | <sub>Madagascar</sub> |
+| 148 | [Rajaomaria Jaona](https://github.com/rajaomariajaona) <sub>&#64;rajaomariajaona</sub> | **31** | 73 | <sub>Antananarivo, Madagascar</sub> |
+| 149 | [P3RM1&#95;D3N1ED](https://github.com/Tsirimaholy) <sub>&#64;Tsirimaholy</sub> | **31** | 63 | <sub>Antananarivo Madagasikara</sub> |
+| 150 | [Daniel Herinomenjanahary](https://github.com/voromahery) <sub>&#64;voromahery</sub> | **31** | 54 | <sub>Mahanoro</sub> |
+| 151 | [FARALAHY Julio](https://github.com/Julio23F) <sub>&#64;Julio23F</sub> | **31** | 47 | <sub>Madagascar, Tananarive</sub> |
 | 152 | [Tahiry Randriamiarintsoa](https://github.com/tahiry-dev) <sub>&#64;tahiry-dev</sub> | **31** | 41 | <sub>Antananarivo, Madagascar</sub> |
 | 153 | [stephano](https://github.com/tglRazaf) <sub>&#64;tglRazaf</sub> | **31** | 26 | <sub>Madagascar</sub> |
 | 154 | [Ony](https://github.com/ony-boom) <sub>&#64;ony-boom</sub> | **31** | 18 | <sub>Antananarivo - Madagascar</sub> |
@@ -819,14 +819,14 @@
 | 185 | [RAMASONDRANO ANDRIAMANJAKA](https://github.com/andriamanjakaramasondrano) <sub>&#64;andriamanjakaramasondrano</sub> | **27** | 8 | <sub>Madagascar</sub> |
 | 186 | [Harivony RATEFIARISON](https://github.com/harivonyR) <sub>&#64;harivonyR</sub> | **26** | 143 | <sub>Antananarivo - Madagascar</sub> |
 | 187 | [Tsiry Razanakoto](https://github.com/tsiryJL) <sub>&#64;tsiryJL</sub> | **26** | 63 | <sub>Antanarivo, Madagascar</sub> |
-| 188 | [Mamisoa RATSIMBARISON](https://github.com/97mams) <sub>&#64;97mams</sub> | **26** | 42 | <sub>Madagascar</sub> |
-| 189 | [Faniloniaina RAMILISON](https://github.com/faanrm) <sub>&#64;faanrm</sub> | **26** | 25 | <sub>Antananarivo</sub> |
-| 190 | [Stakkino](https://github.com/Stakkino) <sub>&#64;Stakkino</sub> | **26** | 10 | <sub>Antananarivo, Madagascar</sub> |
-| 191 | [Hubs](https://github.com/k-hubs-k) <sub>&#64;k-hubs-k</sub> | **26** | 8 | <sub>Antananarivo, Madagascar</sub> |
-| 192 | [Princy RANDIMBIMANANA](https://github.com/RHPrincy) <sub>&#64;RHPrincy</sub> | **26** | 7 | <sub>Antananarivo</sub> |
-| 193 | [Dinasoa](https://github.com/Dinasoa) <sub>&#64;Dinasoa</sub> | **25** | 65 | <sub>Antananarivo , Madagascar</sub> |
-| 194 | [Kirisaki&#95;VK](https://github.com/kirisaki-vk) <sub>&#64;kirisaki-vk</sub> | **25** | 52 | <sub>Antananarivo, Madagascar</sub> |
-| 195 | [Unviray](https://github.com/Unviray) <sub>&#64;Unviray</sub> | **25** | 49 | <sub>Madagascar</sub> |
+| 188 | [Unviray](https://github.com/Unviray) <sub>&#64;Unviray</sub> | **26** | 50 | <sub>Madagascar</sub> |
+| 189 | [Mamisoa RATSIMBARISON](https://github.com/97mams) <sub>&#64;97mams</sub> | **26** | 42 | <sub>Madagascar</sub> |
+| 190 | [Faniloniaina RAMILISON](https://github.com/faanrm) <sub>&#64;faanrm</sub> | **26** | 25 | <sub>Antananarivo</sub> |
+| 191 | [Stakkino](https://github.com/Stakkino) <sub>&#64;Stakkino</sub> | **26** | 10 | <sub>Antananarivo, Madagascar</sub> |
+| 192 | [Hubs](https://github.com/k-hubs-k) <sub>&#64;k-hubs-k</sub> | **26** | 8 | <sub>Antananarivo, Madagascar</sub> |
+| 193 | [Princy RANDIMBIMANANA](https://github.com/RHPrincy) <sub>&#64;RHPrincy</sub> | **26** | 7 | <sub>Antananarivo</sub> |
+| 194 | [Dinasoa](https://github.com/Dinasoa) <sub>&#64;Dinasoa</sub> | **25** | 65 | <sub>Antananarivo , Madagascar</sub> |
+| 195 | [Kirisaki&#95;VK](https://github.com/kirisaki-vk) <sub>&#64;kirisaki-vk</sub> | **25** | 52 | <sub>Antananarivo, Madagascar</sub> |
 | 196 | [DERANDRAINY Marie Martinot De Salles](https://github.com/Dera2Salles) <sub>&#64;Dera2Salles</sub> | **25** | 47 | <sub>madagascar</sub> |
 | 197 | [Sylvain](https://github.com/TahianSylvain) <sub>&#64;TahianSylvain</sub> | **25** | 47 | <sub>Tana Madagascar</sub> |
 | 198 | [Mihajasoa Alain](https://github.com/MihajasoaAlain) <sub>&#64;MihajasoaAlain</sub> | **25** | 46 | <sub>Madagascar</sub> |
@@ -999,7 +999,7 @@
 | 357 | [HardDev](https://github.com/SylvHardDev) <sub>&#64;SylvHardDev</sub> | **14** | 58 | <sub>Madagascar</sub> |
 | 358 | [AndyPendragon](https://github.com/AndyPendragon) <sub>&#64;AndyPendragon</sub> | **14** | 53 | <sub>Antananarivo</sub> |
 | 359 | [Tomefy Dirk](https://github.com/tomefydirk) <sub>&#64;tomefydirk</sub> | **14** | 50 | <sub>Antananarivo-Madagascar</sub> |
-| 360 | [DIARY](https://github.com/DIARY7) <sub>&#64;DIARY7</sub> | **14** | 45 | <sub>Madagascar</sub> |
+| 360 | [DIARY](https://github.com/DIARY7) <sub>&#64;DIARY7</sub> | **14** | 46 | <sub>Madagascar</sub> |
 | 361 | [Najoro Fanantenana](https://github.com/Najoro) <sub>&#64;Najoro</sub> | **14** | 42 | <sub>Antananarivo</sub> |
 | 362 | [Faneva Andriamiadantsoa](https://github.com/fanevanjanahary) <sub>&#64;fanevanjanahary</sub> | **14** | 41 | <sub>Antananarivo, Madagascar</sub> |
 | 363 | [Aina Tiavina](https://github.com/Poseidon1402) <sub>&#64;Poseidon1402</sub> | **14** | 38 | <sub>Madagascar</sub> |
@@ -1033,7 +1033,7 @@
 | 391 | [tendryAxel](https://github.com/tendryAxel) <sub>&#64;tendryAxel</sub> | **13** | 77 | <sub>Antananarivo, Madagascar</sub> |
 | 392 | [RAZAFITSALAMA Tsiorimbola Marius](https://github.com/01MARIUS10) <sub>&#64;01MARIUS10</sub> | **13** | 69 | <sub>Antananarivo,MADAGASCAR</sub> |
 | 393 | [Michaël RAMANAMPAMONJY](https://github.com/M4STERPIECEE) <sub>&#64;M4STERPIECEE</sub> | **13** | 61 | <sub>Antananarivo, Madagascar</sub> |
-| 394 | [Kryptonite](https://github.com/Lovaxcoding) <sub>&#64;Lovaxcoding</sub> | **13** | 58 | <sub>Madagascar</sub> |
+| 394 | [Kryptonite](https://github.com/Lovaxcoding) <sub>&#64;Lovaxcoding</sub> | **13** | 60 | <sub>Madagascar</sub> |
 | 395 | [RANARISON Rina](https://github.com/ryurina) <sub>&#64;ryurina</sub> | **13** | 47 | <sub>Antananarivo - Madagascar</sub> |
 | 396 | [Andi](https://github.com/RanjaKen) <sub>&#64;RanjaKen</sub> | **13** | 45 | <sub>Madagascar</sub> |
 | 397 | [RaBYho](https://github.com/RaBYho) <sub>&#64;RaBYho</sub> | **13** | 40 | <sub>Madagascar</sub> |
@@ -1062,48 +1062,48 @@
 | 420 | [Milà](https://github.com/tsiresymila1) <sub>&#64;tsiresymila1</sub> | **12** | 97 | <sub>Antananarivo Madagascar</sub> |
 | 421 | [sanrandry](https://github.com/sanrandry) <sub>&#64;sanrandry</sub> | **12** | 96 | <sub>Antananarivo / Madagascar</sub> |
 | 422 | [Finaritra Haritiana ANDRIANIAINA](https://github.com/FinaritrAndrianiaina) <sub>&#64;FinaritrAndrianiaina</sub> | **12** | 59 | <sub>Antananarivo, Madagascar</sub> |
-| 423 | [Irzhy Ranaivoarivony](https://github.com/malaDev) <sub>&#64;malaDev</sub> | **12** | 43 | <sub>Antananarivo, Madagascar</sub> |
-| 424 | [Roméo Manoela](https://github.com/romeomanoela) <sub>&#64;romeomanoela</sub> | **12** | 39 | <sub>Toliara, Madagascar</sub> |
-| 425 | [Malcovys](https://github.com/Malcovys) <sub>&#64;Malcovys</sub> | **12** | 34 | <sub>Antananarivo - Madagascar</sub> |
-| 426 | [Jacquit Ratongamanahaja](https://github.com/Tanosimboangy) <sub>&#64;Tanosimboangy</sub> | **12** | 34 | <sub>Tamatave, Madagascar</sub> |
-| 427 | [Riah19](https://github.com/Herman-Riah19) <sub>&#64;Herman-Riah19</sub> | **12** | 31 | <sub>Imeritsiatosika, Antananarivo</sub> |
-| 428 | [RAZAFINDRAVONJY Solofonirina Elysé](https://github.com/ElyseRaz) <sub>&#64;ElyseRaz</sub> | **12** | 28 | <sub>Lot 2P124 Tambohobe Fianarantso…</sub> |
-| 429 | [Ramavo Harinaivo](https://github.com/Ramavo22) <sub>&#64;Ramavo22</sub> | **12** | 27 | <sub>Antananarivo Madagascar</sub> |
-| 430 | [Mamitiana Ignace](https://github.com/mamitiana) <sub>&#64;mamitiana</sub> | **12** | 24 | <sub>Antananarivo, Madagascar</sub> |
-| 431 | [Natacha Tolojanahary](https://github.com/TOLOJANAHAR) <sub>&#64;TOLOJANAHAR</sub> | **12** | 24 | <sub>Madagascar</sub> |
-| 432 | [Franckycodes](https://github.com/franckycodes) <sub>&#64;franckycodes</sub> | **12** | 21 | <sub>Madagascar</sub> |
-| 433 | [Prisca Fanambinantsoa](https://github.com/priscamino12) <sub>&#64;priscamino12</sub> | **12** | 21 | <sub>Antananarivo</sub> |
-| 434 | [Nekketsu](https://github.com/Maherilaza) <sub>&#64;Maherilaza</sub> | **12** | 20 | <sub>Madagascar</sub> |
-| 435 | [PYTA](https://github.com/razafindrabem2) <sub>&#64;razafindrabem2</sub> | **12** | 20 | <sub>Madagascar</sub> |
-| 436 | [Arly Tonny](https://github.com/tonny4rly) <sub>&#64;tonny4rly</sub> | **12** | 20 | <sub>Madagascar</sub> |
-| 437 | [Ratiarisandy Dinoh](https://github.com/DinohRatiarisandy) <sub>&#64;DinohRatiarisandy</sub> | **12** | 19 | <sub>Antananarivo</sub> |
-| 438 | [ANDRIAMANANTENA Nia Itokiana](https://github.com/Ain002) <sub>&#64;Ain002</sub> | **12** | 16 | <sub>Antananarivo</sub> |
-| 439 | [Andy Faneva](https://github.com/AndyFaneva) <sub>&#64;AndyFaneva</sub> | **12** | 16 | <sub>Madagascar</sub> |
-| 440 | [Finaritra Randrianarison](https://github.com/Finaritra-tech) <sub>&#64;Finaritra-tech</sub> | **12** | 15 | <sub>Madagascar</sub> |
-| 441 | [Andry RM](https://github.com/Mivonona7) <sub>&#64;Mivonona7</sub> | **12** | 13 | <sub>Fianarantsoa, Madagascar</sub> |
-| 442 | [Mahery Joe](https://github.com/Andriambahoaka) <sub>&#64;Andriambahoaka</sub> | **12** | 12 | <sub>Madagascar</sub> |
-| 443 | [Basilio](https://github.com/ImBasilio60) <sub>&#64;ImBasilio60</sub> | **12** | 12 | <sub>Antananarivo</sub> |
-| 444 | [RAMARIARISON Andritiana Henrino](https://github.com/Ramariarison) <sub>&#64;Ramariarison</sub> | **12** | 12 | <sub>Ambatondrazaka, Madagascar</sub> |
-| 445 | [Tsiarofy](https://github.com/Tsiarofy) <sub>&#64;Tsiarofy</sub> | **12** | 12 | <sub>Madagascar</sub> |
-| 446 | [Donatien NAMBININTSOA](https://github.com/donatien513) <sub>&#64;donatien513</sub> | **12** | 11 | <sub>Antananarivo</sub> |
-| 447 | [ANDRIARILALA Herizo Niaina](https://github.com/HerizoMG) <sub>&#64;HerizoMG</sub> | **12** | 10 | <sub>Fianarantsoa,Madagascar</sub> |
-| 448 | [Vahiniaina RANRIANJATOVO](https://github.com/Vahiniaina) <sub>&#64;Vahiniaina</sub> | **12** | 10 | <sub>Antananarivo, Madagasikara</sub> |
-| 449 | [Randy Herinala](https://github.com/And-Matia) <sub>&#64;And-Matia</sub> | **12** | 9 | <sub>Madagascar</sub> |
-| 450 | [Andry Rasolofomanana](https://github.com/Andryrasolofomanana) <sub>&#64;Andryrasolofomanana</sub> | **12** | 7 | <sub>Madagascar</sub> |
-| 451 | [hansAndrianiaina](https://github.com/hansAndrianiaina) <sub>&#64;hansAndrianiaina</sub> | **12** | 7 | <sub>Antananarivo</sub> |
-| 452 | [ROBSON RADO](https://github.com/HenintsoaMisaina) <sub>&#64;HenintsoaMisaina</sub> | **12** | 7 | <sub>Madagascar</sub> |
-| 453 | [NiaikoLucka](https://github.com/NiaikoLucka) <sub>&#64;NiaikoLucka</sub> | **12** | 7 | <sub>Antananarivo</sub> |
-| 454 | [Sophie Hasindrae](https://github.com/SophieRasoamialy) <sub>&#64;SophieRasoamialy</sub> | **12** | 7 | <sub>Madagascar</sub> |
-| 455 | [LaravelMG-admin](https://github.com/LaravelMG-admin) <sub>&#64;LaravelMG-admin</sub> | **12** | 5 | <sub>Madagascar</sub> |
-| 456 | [Tsitohaina Kantonirina](https://github.com/TsitoUw) <sub>&#64;TsitoUw</sub> | **12** | 4 | <sub>Antananarivo, Madagascar</sub> |
-| 457 | [Koloina Elie](https://github.com/KoolHenikaja) <sub>&#64;KoolHenikaja</sub> | **12** | 3 | <sub>Fianarantsoa</sub> |
-| 458 | [RAJAONAH Nandrianina](https://github.com/titamrtn) <sub>&#64;titamrtn</sub> | **12** | 2 | <sub>Antananarivo, Madagascar</sub> |
-| 459 | [Mathieu](https://github.com/nomadyve) <sub>&#64;nomadyve</sub> | **12** | 1 | <sub>Analamanga, Antananarivo</sub> |
-| 460 | [Tojo](https://github.com/Tojo-srg) <sub>&#64;Tojo-srg</sub> | **12** | 0 | <sub>Antananarive - Madagascar</sub> |
-| 461 | [Ezra](https://github.com/Ezdev2) <sub>&#64;Ezdev2</sub> | **11** | 83 | <sub>Madagascar</sub> |
-| 462 | [Sullivan Joro RAKOTONIAINA](https://github.com/Sullivan1301) <sub>&#64;Sullivan1301</sub> | **11** | 76 | <sub>Antananarivo, Madagascar</sub> |
-| 463 | [Alexandre](https://github.com/VlexandreMG) <sub>&#64;VlexandreMG</sub> | **11** | 75 | <sub>Madagascar</sub> |
-| 464 | [Johary Manantena](https://github.com/joharymanantena1-ux) <sub>&#64;joharymanantena1-ux</sub> | **11** | 50 | <sub>Madagascar</sub> |
+| 423 | [Johary Manantena](https://github.com/joharymanantena1-ux) <sub>&#64;joharymanantena1-ux</sub> | **12** | 50 | <sub>Madagascar</sub> |
+| 424 | [Irzhy Ranaivoarivony](https://github.com/malaDev) <sub>&#64;malaDev</sub> | **12** | 43 | <sub>Antananarivo, Madagascar</sub> |
+| 425 | [Roméo Manoela](https://github.com/romeomanoela) <sub>&#64;romeomanoela</sub> | **12** | 39 | <sub>Toliara, Madagascar</sub> |
+| 426 | [Malcovys](https://github.com/Malcovys) <sub>&#64;Malcovys</sub> | **12** | 34 | <sub>Antananarivo - Madagascar</sub> |
+| 427 | [Jacquit Ratongamanahaja](https://github.com/Tanosimboangy) <sub>&#64;Tanosimboangy</sub> | **12** | 34 | <sub>Tamatave, Madagascar</sub> |
+| 428 | [Riah19](https://github.com/Herman-Riah19) <sub>&#64;Herman-Riah19</sub> | **12** | 31 | <sub>Imeritsiatosika, Antananarivo</sub> |
+| 429 | [RAZAFINDRAVONJY Solofonirina Elysé](https://github.com/ElyseRaz) <sub>&#64;ElyseRaz</sub> | **12** | 28 | <sub>Lot 2P124 Tambohobe Fianarantso…</sub> |
+| 430 | [Ramavo Harinaivo](https://github.com/Ramavo22) <sub>&#64;Ramavo22</sub> | **12** | 27 | <sub>Antananarivo Madagascar</sub> |
+| 431 | [Mamitiana Ignace](https://github.com/mamitiana) <sub>&#64;mamitiana</sub> | **12** | 24 | <sub>Antananarivo, Madagascar</sub> |
+| 432 | [Natacha Tolojanahary](https://github.com/TOLOJANAHAR) <sub>&#64;TOLOJANAHAR</sub> | **12** | 24 | <sub>Madagascar</sub> |
+| 433 | [Franckycodes](https://github.com/franckycodes) <sub>&#64;franckycodes</sub> | **12** | 21 | <sub>Madagascar</sub> |
+| 434 | [Prisca Fanambinantsoa](https://github.com/priscamino12) <sub>&#64;priscamino12</sub> | **12** | 21 | <sub>Antananarivo</sub> |
+| 435 | [Nekketsu](https://github.com/Maherilaza) <sub>&#64;Maherilaza</sub> | **12** | 20 | <sub>Madagascar</sub> |
+| 436 | [PYTA](https://github.com/razafindrabem2) <sub>&#64;razafindrabem2</sub> | **12** | 20 | <sub>Madagascar</sub> |
+| 437 | [Arly Tonny](https://github.com/tonny4rly) <sub>&#64;tonny4rly</sub> | **12** | 20 | <sub>Madagascar</sub> |
+| 438 | [Ratiarisandy Dinoh](https://github.com/DinohRatiarisandy) <sub>&#64;DinohRatiarisandy</sub> | **12** | 19 | <sub>Antananarivo</sub> |
+| 439 | [ANDRIAMANANTENA Nia Itokiana](https://github.com/Ain002) <sub>&#64;Ain002</sub> | **12** | 16 | <sub>Antananarivo</sub> |
+| 440 | [Andy Faneva](https://github.com/AndyFaneva) <sub>&#64;AndyFaneva</sub> | **12** | 16 | <sub>Madagascar</sub> |
+| 441 | [Finaritra Randrianarison](https://github.com/Finaritra-tech) <sub>&#64;Finaritra-tech</sub> | **12** | 15 | <sub>Madagascar</sub> |
+| 442 | [Andry RM](https://github.com/Mivonona7) <sub>&#64;Mivonona7</sub> | **12** | 13 | <sub>Fianarantsoa, Madagascar</sub> |
+| 443 | [Mahery Joe](https://github.com/Andriambahoaka) <sub>&#64;Andriambahoaka</sub> | **12** | 12 | <sub>Madagascar</sub> |
+| 444 | [Basilio](https://github.com/ImBasilio60) <sub>&#64;ImBasilio60</sub> | **12** | 12 | <sub>Antananarivo</sub> |
+| 445 | [RAMARIARISON Andritiana Henrino](https://github.com/Ramariarison) <sub>&#64;Ramariarison</sub> | **12** | 12 | <sub>Ambatondrazaka, Madagascar</sub> |
+| 446 | [Tsiarofy](https://github.com/Tsiarofy) <sub>&#64;Tsiarofy</sub> | **12** | 12 | <sub>Madagascar</sub> |
+| 447 | [Donatien NAMBININTSOA](https://github.com/donatien513) <sub>&#64;donatien513</sub> | **12** | 11 | <sub>Antananarivo</sub> |
+| 448 | [ANDRIARILALA Herizo Niaina](https://github.com/HerizoMG) <sub>&#64;HerizoMG</sub> | **12** | 10 | <sub>Fianarantsoa,Madagascar</sub> |
+| 449 | [Vahiniaina RANRIANJATOVO](https://github.com/Vahiniaina) <sub>&#64;Vahiniaina</sub> | **12** | 10 | <sub>Antananarivo, Madagasikara</sub> |
+| 450 | [Randy Herinala](https://github.com/And-Matia) <sub>&#64;And-Matia</sub> | **12** | 9 | <sub>Madagascar</sub> |
+| 451 | [Andry Rasolofomanana](https://github.com/Andryrasolofomanana) <sub>&#64;Andryrasolofomanana</sub> | **12** | 7 | <sub>Madagascar</sub> |
+| 452 | [hansAndrianiaina](https://github.com/hansAndrianiaina) <sub>&#64;hansAndrianiaina</sub> | **12** | 7 | <sub>Antananarivo</sub> |
+| 453 | [ROBSON RADO](https://github.com/HenintsoaMisaina) <sub>&#64;HenintsoaMisaina</sub> | **12** | 7 | <sub>Madagascar</sub> |
+| 454 | [NiaikoLucka](https://github.com/NiaikoLucka) <sub>&#64;NiaikoLucka</sub> | **12** | 7 | <sub>Antananarivo</sub> |
+| 455 | [Sophie Hasindrae](https://github.com/SophieRasoamialy) <sub>&#64;SophieRasoamialy</sub> | **12** | 7 | <sub>Madagascar</sub> |
+| 456 | [LaravelMG-admin](https://github.com/LaravelMG-admin) <sub>&#64;LaravelMG-admin</sub> | **12** | 5 | <sub>Madagascar</sub> |
+| 457 | [Tsitohaina Kantonirina](https://github.com/TsitoUw) <sub>&#64;TsitoUw</sub> | **12** | 4 | <sub>Antananarivo, Madagascar</sub> |
+| 458 | [Koloina Elie](https://github.com/KoolHenikaja) <sub>&#64;KoolHenikaja</sub> | **12** | 3 | <sub>Fianarantsoa</sub> |
+| 459 | [RAJAONAH Nandrianina](https://github.com/titamrtn) <sub>&#64;titamrtn</sub> | **12** | 2 | <sub>Antananarivo, Madagascar</sub> |
+| 460 | [Mathieu](https://github.com/nomadyve) <sub>&#64;nomadyve</sub> | **12** | 1 | <sub>Analamanga, Antananarivo</sub> |
+| 461 | [Tojo](https://github.com/Tojo-srg) <sub>&#64;Tojo-srg</sub> | **12** | 0 | <sub>Antananarive - Madagascar</sub> |
+| 462 | [Ezra](https://github.com/Ezdev2) <sub>&#64;Ezdev2</sub> | **11** | 83 | <sub>Madagascar</sub> |
+| 463 | [Sullivan Joro RAKOTONIAINA](https://github.com/Sullivan1301) <sub>&#64;Sullivan1301</sub> | **11** | 76 | <sub>Antananarivo, Madagascar</sub> |
+| 464 | [Alexandre](https://github.com/VlexandreMG) <sub>&#64;VlexandreMG</sub> | **11** | 75 | <sub>Madagascar</sub> |
 | 465 | [RANDRIAMBOLOLONA Tafita Anaël](https://github.com/tafita37) <sub>&#64;tafita37</sub> | **11** | 45 | <sub>Madagascar</sub> |
 | 466 | [Rasoamanana Diamondra](https://github.com/diamondraras) <sub>&#64;diamondraras</sub> | **11** | 43 | <sub>Madagascar</sub> |
 | 467 | [Nomena Vahatriniaina](https://github.com/Nomena-1918) <sub>&#64;Nomena-1918</sub> | **11** | 38 | <sub>Madagascar</sub> |
@@ -1202,114 +1202,114 @@
 | 552 | [Pierre-Emmanuel FEGA](https://github.com/zepef) <sub>&#64;zepef</sub> | **9** | 97 | <sub>Antananarivo</sub> |
 | 553 | [Iloniaina](https://github.com/Ilo06) <sub>&#64;Ilo06</sub> | **9** | 55 | <sub>Madagascar</sub> |
 | 554 | [GASIMIARO Herimana Mandimby](https://github.com/gasimiaro) <sub>&#64;gasimiaro</sub> | **9** | 54 | <sub>MADAGASCAR</sub> |
-| 555 | [Tiana Kaleba Andriamanaja](https://github.com/calebandria) <sub>&#64;calebandria</sub> | **9** | 50 | <sub>Madagascar</sub> |
-| 556 | [Patrick](https://github.com/Patricklalaina) <sub>&#64;Patricklalaina</sub> | **9** | 45 | <sub>Madagascar</sub> |
-| 557 | [Bodo Hugo Barwich](https://github.com/bodo-hugo-barwich) <sub>&#64;bodo-hugo-barwich</sub> | **9** | 41 | <sub>Antananarivo, Madagascar</sub> |
-| 558 | [Liantsoa Rabevahoaka](https://github.com/Liantsoa-Rabevahoaka) <sub>&#64;Liantsoa-Rabevahoaka</sub> | **9** | 39 | <sub>Antananarivo, Madagascar</sub> |
-| 559 | [Jiol](https://github.com/harena-mihaja) <sub>&#64;harena-mihaja</sub> | **9** | 38 | <sub>Antananarivo, Madagascar</sub> |
-| 560 | [ANDRIAMIARISON MANDANIAINA PRECIEUX](https://github.com/MANDANIAINAPRECIEUX) <sub>&#64;MANDANIAINAPRECIEUX</sub> | **9** | 38 | <sub>MADAGASCAR</sub> |
-| 561 | [ChristianNomena](https://github.com/ChristianNomena) <sub>&#64;ChristianNomena</sub> | **9** | 37 | <sub>Antananarivo, Madagascar</sub> |
-| 562 | [ANDRIAHERILANTO Antsa Fiderana](https://github.com/fiderana19) <sub>&#64;fiderana19</sub> | **9** | 37 | <sub>Fianarantsoa, Madagascar</sub> |
-| 563 | [prisca fehiarisoa](https://github.com/priscafehiarisoa) <sub>&#64;priscafehiarisoa</sub> | **9** | 37 | <sub>Madagascar</sub> |
-| 564 | [RAZAFINARIVO Hanania](https://github.com/razafinarivohanania) <sub>&#64;razafinarivohanania</sub> | **9** | 34 | <sub>Madagascar</sub> |
-| 565 | [Mahady Manana](https://github.com/mahady-manana) <sub>&#64;mahady-manana</sub> | **9** | 33 | <sub>Antananarivo, Madagascar</sub> |
-| 566 | [Luca Heritiana TOBE](https://github.com/ErronBlack501) <sub>&#64;ErronBlack501</sub> | **9** | 28 | <sub>Madagascar</sub> |
-| 567 | [Va Tsy](https://github.com/Vatsy145) <sub>&#64;Vatsy145</sub> | **9** | 26 | <sub>Antananarivo Madagascar</sub> |
-| 568 | [Antonio](https://github.com/tonioluc) <sub>&#64;tonioluc</sub> | **9** | 22 | <sub>Antananarivo , Madagascar</sub> |
-| 569 | [ManAssez](https://github.com/ManAssez) <sub>&#64;ManAssez</sub> | **9** | 19 | <sub>Madagascar</sub> |
-| 570 | [Idealy Andritiana](https://github.com/LxrdShadow) <sub>&#64;LxrdShadow</sub> | **9** | 18 | <sub>Fianarantsoa, Madagascar</sub> |
-| 571 | [Rakotomalala Fahasoavana Johann Luciano](https://github.com/jolu3475) <sub>&#64;jolu3475</sub> | **9** | 17 | <sub>Madagascar</sub> |
-| 572 | [Bryan Lakara](https://github.com/Lakara2) <sub>&#64;Lakara2</sub> | **9** | 17 | <sub>Antananarivo, Madagascar</sub> |
-| 573 | [RANAIVOSON](https://github.com/Mamisedra) <sub>&#64;Mamisedra</sub> | **9** | 17 | <sub>Antananarivo</sub> |
-| 574 | [Tolojanahary21](https://github.com/Tolojanahary21) <sub>&#64;Tolojanahary21</sub> | **9** | 17 | <sub>Fianarantsoa, Madagascar</sub> |
-| 575 | [RAFALIMANANA Fanomezantsoa Michaël](https://github.com/Michaelraf) <sub>&#64;Michaelraf</sub> | **9** | 11 | <sub>Antananarivo, Madagascar</sub> |
-| 576 | [Mirana vivien](https://github.com/miranavvs) <sub>&#64;miranavvs</sub> | **9** | 10 | <sub>Madagascar</sub> |
-| 577 | [RANOTRONARISON Nomena](https://github.com/Ranotronarison) <sub>&#64;Ranotronarison</sub> | **9** | 10 | <sub>Antananarivo (Madagascar)</sub> |
-| 578 | [ANJARANANTENAINA Kantonjoary Zava Fifal…](https://github.com/Zava07) <sub>&#64;Zava07</sub> | **9** | 10 | <sub>Madagascar</sub> |
-| 579 | [andi](https://github.com/andi-TA) <sub>&#64;andi-TA</sub> | **9** | 9 | <sub>Antananarivo</sub> |
-| 580 | [ANDRIAMIZAKASON Toky Axel](https://github.com/TokyAxel) <sub>&#64;TokyAxel</sub> | **9** | 9 | <sub>Madagascar</sub> |
-| 581 | [RALIZARA Ely Judo](https://github.com/ElyJudo) <sub>&#64;ElyJudo</sub> | **9** | 6 | <sub>Mahajanga Madagascar</sub> |
-| 582 | [Mercia04](https://github.com/Mercia04) <sub>&#64;Mercia04</sub> | **9** | 6 | <sub>Antananarivo, Madagascar</sub> |
-| 583 | [ANDRIANOMENJANAHARY Anjarasoa Fanantena…](https://github.com/andrianoanja) <sub>&#64;andrianoanja</sub> | **9** | 5 | <sub>Manjakandriana</sub> |
-| 584 | [DIARY Rakitriniela Zazou](https://github.com/SiriusRak) <sub>&#64;SiriusRak</sub> | **9** | 5 | <sub>Antananarivo</sub> |
-| 585 | [Toavina Andrianjatovo](https://github.com/mitoavina) <sub>&#64;mitoavina</sub> | **9** | 4 | <sub>Madagascar</sub> |
-| 586 | [Antenaina](https://github.com/antenaina0) <sub>&#64;antenaina0</sub> | **9** | 3 | <sub>Antananarivo, Madagascar</sub> |
-| 587 | [Karl Rajery](https://github.com/karlrajery) <sub>&#64;karlrajery</sub> | **9** | 3 | <sub>Madagascar</sub> |
-| 588 | [ANDRIAMALALA Antsa Manoina](https://github.com/Manoina) <sub>&#64;Manoina</sub> | **9** | 3 | <sub>Tananarive - Madagascar</sub> |
-| 589 | [RIVOSOA Lalanirina Tolojanahary](https://github.com/Rivosoa) <sub>&#64;Rivosoa</sub> | **9** | 3 | <sub>Antananarivo, Madagascar</sub> |
-| 590 | [Tahiriniaina Randrianatoandro](https://github.com/tahiriniaina) <sub>&#64;tahiriniaina</sub> | **9** | 3 | <sub>Antananarivo, Madagascar</sub> |
-| 591 | [Antsa Rakotoarijaona](https://github.com/H-Azuria) <sub>&#64;H-Azuria</sub> | **9** | 1 | <sub>Antananarivo, Madagascar</sub> |
-| 592 | [Fenitra](https://github.com/fenitrahtso) <sub>&#64;fenitrahtso</sub> | **9** | 0 | <sub>Madagascar</sub> |
-| 593 | [Johanesa R.](https://github.com/t0kido) <sub>&#64;t0kido</sub> | **9** | 0 | <sub>Madagascar</sub> |
-| 594 | [Sandy Raveloarisoa](https://github.com/Voninkazo) <sub>&#64;Voninkazo</sub> | **8** | 122 | <sub>Toamasina, Madagascar</sub> |
-| 595 | [Prisca Roseline](https://github.com/ravinalamada) <sub>&#64;ravinalamada</sub> | **8** | 102 | <sub>Toamasina Madagascar</sub> |
-| 596 | [Andritsilavo JEAN NARIVELO](https://github.com/jnandritsilavo) <sub>&#64;jnandritsilavo</sub> | **8** | 98 | <sub>Antananarivo Madagascar</sub> |
-| 597 | [Peta Jeannie](https://github.com/petawasabi) <sub>&#64;petawasabi</sub> | **8** | 94 | <sub>Toamasina</sub> |
-| 598 | [Web dev](https://github.com/rarianaAina) <sub>&#64;rarianaAina</sub> | **8** | 53 | <sub>Madagascar</sub> |
-| 599 | [RAKOTONDRAZAKA Nameno Fanantenana](https://github.com/loomrkt) <sub>&#64;loomrkt</sub> | **8** | 47 | <sub>Madagascar</sub> |
-| 600 | [Hassy Tsihoarana](https://github.com/Hassyunity) <sub>&#64;Hassyunity</sub> | **8** | 46 | <sub>Antananarivo</sub> |
-| 601 | [Misa Hari Rabe](https://github.com/MisaHariRabe) <sub>&#64;MisaHariRabe</sub> | **8** | 41 | <sub>Madagascar</sub> |
-| 602 | [Nazirah](https://github.com/naziradidier) <sub>&#64;naziradidier</sub> | **8** | 41 | <sub>Antananarivo</sub> |
-| 603 | [Brindo Ratiharimanana](https://github.com/BrindoTolotra) <sub>&#64;BrindoTolotra</sub> | **8** | 35 | <sub>Madagascar</sub> |
-| 604 | [Alfred Nico ANDRIANJATOVO](https://github.com/AlfredNico) <sub>&#64;AlfredNico</sub> | **8** | 30 | <sub>Madagascar</sub> |
-| 605 | [Ansaroll](https://github.com/ansaroll) <sub>&#64;ansaroll</sub> | **8** | 30 | <sub>Antananarivo</sub> |
-| 606 | [ALPHATO Westphalen](https://github.com/alphatowestphalen) <sub>&#64;alphatowestphalen</sub> | **8** | 29 | <sub>Fianarantsoa</sub> |
-| 607 | [Fenitra Harivelo](https://github.com/andie03) <sub>&#64;andie03</sub> | **8** | 29 | <sub>Antananarivo</sub> |
-| 608 | [KIADY LOYOLAN](https://github.com/Loyolan) <sub>&#64;Loyolan</sub> | **8** | 29 | <sub>Fianarantsoa, Madagascar</sub> |
-| 609 | [Nofiniaina Tambatra](https://github.com/ye-tambatra) <sub>&#64;ye-tambatra</sub> | **8** | 29 | <sub>Madagascar, Antananarivo</sub> |
-| 610 | [Lord Snow](https://github.com/AaronRmj) <sub>&#64;AaronRmj</sub> | **8** | 28 | <sub>Antananarivo, Madagascar</sub> |
-| 611 | [Santatra RAKOTOARIMANANA](https://github.com/Santatraniaina) <sub>&#64;Santatraniaina</sub> | **8** | 28 | <sub>Madagascar</sub> |
-| 612 | [EdouardoRabe](https://github.com/EdouardoRabe) <sub>&#64;EdouardoRabe</sub> | **8** | 25 | <sub>Madagascar</sub> |
-| 613 | [Noëlla MANOHISITRAKA](https://github.com/Noella-dev) <sub>&#64;Noella-dev</sub> | **8** | 23 | <sub>Madagascar</sub> |
-| 614 | [Christiano David](https://github.com/ChristianoDc7) <sub>&#64;ChristianoDc7</sub> | **8** | 22 | <sub>Antananarivo, Madagascar</sub> |
-| 615 | [RASOANAIVO Andry Jimmy](https://github.com/jimrjboys) <sub>&#64;jimrjboys</sub> | **8** | 22 | <sub>Antananarivo</sub> |
-| 616 | [Randy](https://github.com/Randy3227-cmd) <sub>&#64;Randy3227-cmd</sub> | **8** | 22 | <sub>Madagascar</sub> |
-| 617 | [Michel Gisenaël](https://github.com/Necrometal) <sub>&#64;Necrometal</sub> | **8** | 21 | <sub>Madagascar</sub> |
-| 618 | [Eric Fahendrena](https://github.com/eric-fahendrena) <sub>&#64;eric-fahendrena</sub> | **8** | 19 | <sub>301 Fianarantsoa, Madagascar</sub> |
-| 619 | [Michael Randria](https://github.com/KhaelM) <sub>&#64;KhaelM</sub> | **8** | 19 | <sub>Madagascar</sub> |
-| 620 | [RANDRIANARISOA Mahenina](https://github.com/NARIHY) <sub>&#64;NARIHY</sub> | **8** | 19 | <sub>Antananarivo/MADAGASCAR</sub> |
-| 621 | [Ulric-R](https://github.com/Ulric-R) <sub>&#64;Ulric-R</sub> | **8** | 18 | <sub>Madagascar</sub> |
-| 622 | [Manda Ravalison](https://github.com/mandarvl) <sub>&#64;mandarvl</sub> | **8** | 17 | <sub>Madagascar</sub> |
-| 623 | [Fy](https://github.com/Fy-Rakotondrabe) <sub>&#64;Fy-Rakotondrabe</sub> | **8** | 16 | <sub>Madagascar</sub> |
-| 624 | [Lucka Erickson](https://github.com/lkrx1) <sub>&#64;lkrx1</sub> | **8** | 16 | <sub>Madagascar</sub> |
-| 625 | [Ckristin](https://github.com/Intelloctet) <sub>&#64;Intelloctet</sub> | **8** | 15 | <sub>Madagasikara</sub> |
-| 626 | [Nekena RABEHARIVONJY](https://github.com/nrabehar) <sub>&#64;nrabehar</sub> | **8** | 15 | <sub>Antananarivo Madagascar</sub> |
-| 627 | [Vanjasoa](https://github.com/vanjaPalpa) <sub>&#64;vanjaPalpa</sub> | **8** | 15 | <sub>Antananarivo Madagascar</sub> |
-| 628 | [Razafindrakoto Tsito Ny Avo Soa](https://github.com/TsitoNyAvoSoaRazaFindrakoto) <sub>&#64;TsitoNyAvoSoaRazaFindrakoto</sub> | **8** | 14 | <sub>Antananarivo, Madagascar</sub> |
-| 629 | [Mahefa Randimbisoa](https://github.com/DotMG) <sub>&#64;DotMG</sub> | **8** | 13 | <sub>Antananarivo, Madagascar</sub> |
-| 630 | [Fullfifax](https://github.com/Fullfifax) <sub>&#64;Fullfifax</sub> | **8** | 13 | <sub>Antananarivo</sub> |
-| 631 | [Heriniaina](https://github.com/andriananjamarotafika) <sub>&#64;andriananjamarotafika</sub> | **8** | 12 | <sub>Madagascar</sub> |
-| 632 | [Jimmy Raz](https://github.com/rajim123) <sub>&#64;rajim123</sub> | **8** | 12 | <sub>Antananarivo</sub> |
-| 633 | [Riantsoa Sandratra](https://github.com/riantsoa007) <sub>&#64;riantsoa007</sub> | **8** | 12 | <sub>Madagascar</sub> |
-| 634 | [Ratsi0ry](https://github.com/Ratsi0ry) <sub>&#64;Ratsi0ry</sub> | **8** | 11 | <sub>Madagascar</sub> |
-| 635 | [Tojo Razakanirina](https://github.com/tojoRz) <sub>&#64;tojoRz</sub> | **8** | 11 | <sub>Lot IAV 221 D Iavoloha-Antanana…</sub> |
-| 636 | [ANDRIANARAHINJAKA Yohannee Aintsoa](https://github.com/Yohannee13) <sub>&#64;Yohannee13</sub> | **8** | 11 | <sub>Antananarivo</sub> |
-| 637 | [Mejanirina Avotra RAKOTONDRATSIMBA](https://github.com/avotrarakotondratsimba) <sub>&#64;avotrarakotondratsimba</sub> | **8** | 10 | <sub>Madagascar</sub> |
-| 638 | [Fanilo Hajaniaina](https://github.com/FaniloHajaniaina) <sub>&#64;FaniloHajaniaina</sub> | **8** | 9 | <sub>Madagascar</sub> |
-| 639 | [aeternalis](https://github.com/fitiarahari) <sub>&#64;fitiarahari</sub> | **8** | 9 | <sub>Antananarivo</sub> |
-| 640 | [Abdourahamane AbdelWahab](https://github.com/AbdelWahab28) <sub>&#64;AbdelWahab28</sub> | **8** | 8 | <sub>Madagascar</sub> |
-| 641 | [Zo Heriniaina](https://github.com/HeriniainaRas) <sub>&#64;HeriniainaRas</sub> | **8** | 8 | <sub>Ivato,Antananarivo,Madagascar</sub> |
-| 642 | [Joela Vonjiniaina](https://github.com/joelavj) <sub>&#64;joelavj</sub> | **8** | 7 | <sub>Antananarivo, Madagascar</sub> |
-| 643 | [Andrianina Rabakoson](https://github.com/rbaks) <sub>&#64;rbaks</sub> | **8** | 7 | <sub>Antananarivo, MG</sub> |
-| 644 | [Thinot Mandresy](https://github.com/thinotmandresy) <sub>&#64;thinotmandresy</sub> | **8** | 7 | <sub>Antananarivo</sub> |
-| 645 | [RABALITERA Ferdino](https://github.com/Tinatojo) <sub>&#64;Tinatojo</sub> | **8** | 7 | <sub>Madagascar</sub> |
-| 646 | [Ewan Judio](https://github.com/ewan2005) <sub>&#64;ewan2005</sub> | **8** | 6 | <sub>Madagascar</sub> |
-| 647 | [Mahandry](https://github.com/Sakaiza-IT) <sub>&#64;Sakaiza-IT</sub> | **8** | 6 | <sub>Antananarivo , Madagascar</sub> |
-| 648 | [ZeReF](https://github.com/AllMg) <sub>&#64;AllMg</sub> | **8** | 4 | <sub>Madagasikara</sub> |
-| 649 | [Ny Hasinavalona Randriantsarafara](https://github.com/hei-nyhasina) <sub>&#64;hei-nyhasina</sub> | **8** | 4 | <sub>Antananarivo</sub> |
-| 650 | [Asahela](https://github.com/Asahela) <sub>&#64;Asahela</sub> | **8** | 3 | <sub>Antananarivo</sub> |
-| 651 | [kitomi&#95;m](https://github.com/Kitomi8) <sub>&#64;Kitomi8</sub> | **8** | 2 | <sub>Antananarivo, Analamanga, Madag…</sub> |
-| 652 | [Amanda](https://github.com/amdjod) <sub>&#64;amdjod</sub> | **8** | 1 | <sub>ENI-Ecole Nationale d&#39;Informati…</sub> |
-| 653 | [Bonarizo Jean Marcellino](https://github.com/Marcellino9) <sub>&#64;Marcellino9</sub> | **8** | 1 | <sub>Madagascar</sub> |
-| 654 | [Onjaniaina](https://github.com/PainAiko) <sub>&#64;PainAiko</sub> | **7** | 109 | <sub>Fianarantsoa</sub> |
-| 655 | [Rosny Ratsianompo](https://github.com/mitia-anah) <sub>&#64;mitia-anah</sub> | **7** | 104 | <sub>Toamasina, Madagascar</sub> |
-| 656 | [J.Claritot](https://github.com/jrabenah) <sub>&#64;jrabenah</sub> | **7** | 95 | <sub>Madagascar</sub> |
-| 657 | [Hari](https://github.com/Manjaka13) <sub>&#64;Manjaka13</sub> | **7** | 84 | <sub>Madagascar</sub> |
-| 658 | [Djenidi Simple](https://github.com/djenidisimple) <sub>&#64;djenidisimple</sub> | **7** | 72 | <sub>Madagascar</sub> |
-| 659 | [Selestino Hajaniaina](https://github.com/selestinohajaniaina) <sub>&#64;selestinohajaniaina</sub> | **7** | 67 | <sub>Madagascar</sub> |
-| 660 | [Jonathan Razakalalaina](https://github.com/Jonathanrazakalalaina) <sub>&#64;Jonathanrazakalalaina</sub> | **7** | 66 | <sub>Antananarivo, Madagascar</sub> |
-| 661 | [Haingo Adrienne](https://github.com/HaingoAdri) <sub>&#64;HaingoAdri</sub> | **7** | 55 | <sub>Ivato, Antananarivo, Madagascar</sub> |
-| 662 | [Zo](https://github.com/Mijoro603) <sub>&#64;Mijoro603</sub> | **7** | 53 | <sub>Antananarivo</sub> |
+| 555 | [Patrick](https://github.com/Patricklalaina) <sub>&#64;Patricklalaina</sub> | **9** | 45 | <sub>Madagascar</sub> |
+| 556 | [Bodo Hugo Barwich](https://github.com/bodo-hugo-barwich) <sub>&#64;bodo-hugo-barwich</sub> | **9** | 41 | <sub>Antananarivo, Madagascar</sub> |
+| 557 | [Liantsoa Rabevahoaka](https://github.com/Liantsoa-Rabevahoaka) <sub>&#64;Liantsoa-Rabevahoaka</sub> | **9** | 39 | <sub>Antananarivo, Madagascar</sub> |
+| 558 | [Jiol](https://github.com/harena-mihaja) <sub>&#64;harena-mihaja</sub> | **9** | 38 | <sub>Antananarivo, Madagascar</sub> |
+| 559 | [ANDRIAMIARISON MANDANIAINA PRECIEUX](https://github.com/MANDANIAINAPRECIEUX) <sub>&#64;MANDANIAINAPRECIEUX</sub> | **9** | 38 | <sub>MADAGASCAR</sub> |
+| 560 | [ChristianNomena](https://github.com/ChristianNomena) <sub>&#64;ChristianNomena</sub> | **9** | 37 | <sub>Antananarivo, Madagascar</sub> |
+| 561 | [ANDRIAHERILANTO Antsa Fiderana](https://github.com/fiderana19) <sub>&#64;fiderana19</sub> | **9** | 37 | <sub>Fianarantsoa, Madagascar</sub> |
+| 562 | [prisca fehiarisoa](https://github.com/priscafehiarisoa) <sub>&#64;priscafehiarisoa</sub> | **9** | 37 | <sub>Madagascar</sub> |
+| 563 | [RAZAFINARIVO Hanania](https://github.com/razafinarivohanania) <sub>&#64;razafinarivohanania</sub> | **9** | 34 | <sub>Madagascar</sub> |
+| 564 | [Mahady Manana](https://github.com/mahady-manana) <sub>&#64;mahady-manana</sub> | **9** | 33 | <sub>Antananarivo, Madagascar</sub> |
+| 565 | [Luca Heritiana TOBE](https://github.com/ErronBlack501) <sub>&#64;ErronBlack501</sub> | **9** | 28 | <sub>Madagascar</sub> |
+| 566 | [Va Tsy](https://github.com/Vatsy145) <sub>&#64;Vatsy145</sub> | **9** | 26 | <sub>Antananarivo Madagascar</sub> |
+| 567 | [Antonio](https://github.com/tonioluc) <sub>&#64;tonioluc</sub> | **9** | 22 | <sub>Antananarivo , Madagascar</sub> |
+| 568 | [ManAssez](https://github.com/ManAssez) <sub>&#64;ManAssez</sub> | **9** | 19 | <sub>Madagascar</sub> |
+| 569 | [Idealy Andritiana](https://github.com/LxrdShadow) <sub>&#64;LxrdShadow</sub> | **9** | 18 | <sub>Fianarantsoa, Madagascar</sub> |
+| 570 | [Rakotomalala Fahasoavana Johann Luciano](https://github.com/jolu3475) <sub>&#64;jolu3475</sub> | **9** | 17 | <sub>Madagascar</sub> |
+| 571 | [Bryan Lakara](https://github.com/Lakara2) <sub>&#64;Lakara2</sub> | **9** | 17 | <sub>Antananarivo, Madagascar</sub> |
+| 572 | [RANAIVOSON](https://github.com/Mamisedra) <sub>&#64;Mamisedra</sub> | **9** | 17 | <sub>Antananarivo</sub> |
+| 573 | [Tolojanahary21](https://github.com/Tolojanahary21) <sub>&#64;Tolojanahary21</sub> | **9** | 17 | <sub>Fianarantsoa, Madagascar</sub> |
+| 574 | [RAFALIMANANA Fanomezantsoa Michaël](https://github.com/Michaelraf) <sub>&#64;Michaelraf</sub> | **9** | 11 | <sub>Antananarivo, Madagascar</sub> |
+| 575 | [Mirana vivien](https://github.com/miranavvs) <sub>&#64;miranavvs</sub> | **9** | 10 | <sub>Madagascar</sub> |
+| 576 | [RANOTRONARISON Nomena](https://github.com/Ranotronarison) <sub>&#64;Ranotronarison</sub> | **9** | 10 | <sub>Antananarivo (Madagascar)</sub> |
+| 577 | [ANJARANANTENAINA Kantonjoary Zava Fifal…](https://github.com/Zava07) <sub>&#64;Zava07</sub> | **9** | 10 | <sub>Madagascar</sub> |
+| 578 | [andi](https://github.com/andi-TA) <sub>&#64;andi-TA</sub> | **9** | 9 | <sub>Antananarivo</sub> |
+| 579 | [ANDRIAMIZAKASON Toky Axel](https://github.com/TokyAxel) <sub>&#64;TokyAxel</sub> | **9** | 9 | <sub>Madagascar</sub> |
+| 580 | [RALIZARA Ely Judo](https://github.com/ElyJudo) <sub>&#64;ElyJudo</sub> | **9** | 6 | <sub>Mahajanga Madagascar</sub> |
+| 581 | [Mercia04](https://github.com/Mercia04) <sub>&#64;Mercia04</sub> | **9** | 6 | <sub>Antananarivo, Madagascar</sub> |
+| 582 | [ANDRIANOMENJANAHARY Anjarasoa Fanantena…](https://github.com/andrianoanja) <sub>&#64;andrianoanja</sub> | **9** | 5 | <sub>Manjakandriana</sub> |
+| 583 | [DIARY Rakitriniela Zazou](https://github.com/SiriusRak) <sub>&#64;SiriusRak</sub> | **9** | 5 | <sub>Antananarivo</sub> |
+| 584 | [Toavina Andrianjatovo](https://github.com/mitoavina) <sub>&#64;mitoavina</sub> | **9** | 4 | <sub>Madagascar</sub> |
+| 585 | [Antenaina](https://github.com/antenaina0) <sub>&#64;antenaina0</sub> | **9** | 3 | <sub>Antananarivo, Madagascar</sub> |
+| 586 | [Karl Rajery](https://github.com/karlrajery) <sub>&#64;karlrajery</sub> | **9** | 3 | <sub>Madagascar</sub> |
+| 587 | [ANDRIAMALALA Antsa Manoina](https://github.com/Manoina) <sub>&#64;Manoina</sub> | **9** | 3 | <sub>Tananarive - Madagascar</sub> |
+| 588 | [RIVOSOA Lalanirina Tolojanahary](https://github.com/Rivosoa) <sub>&#64;Rivosoa</sub> | **9** | 3 | <sub>Antananarivo, Madagascar</sub> |
+| 589 | [Tahiriniaina Randrianatoandro](https://github.com/tahiriniaina) <sub>&#64;tahiriniaina</sub> | **9** | 3 | <sub>Antananarivo, Madagascar</sub> |
+| 590 | [Antsa Rakotoarijaona](https://github.com/H-Azuria) <sub>&#64;H-Azuria</sub> | **9** | 1 | <sub>Antananarivo, Madagascar</sub> |
+| 591 | [Fenitra](https://github.com/fenitrahtso) <sub>&#64;fenitrahtso</sub> | **9** | 0 | <sub>Madagascar</sub> |
+| 592 | [Johanesa R.](https://github.com/t0kido) <sub>&#64;t0kido</sub> | **9** | 0 | <sub>Madagascar</sub> |
+| 593 | [Sandy Raveloarisoa](https://github.com/Voninkazo) <sub>&#64;Voninkazo</sub> | **8** | 122 | <sub>Toamasina, Madagascar</sub> |
+| 594 | [Prisca Roseline](https://github.com/ravinalamada) <sub>&#64;ravinalamada</sub> | **8** | 102 | <sub>Toamasina Madagascar</sub> |
+| 595 | [Andritsilavo JEAN NARIVELO](https://github.com/jnandritsilavo) <sub>&#64;jnandritsilavo</sub> | **8** | 98 | <sub>Antananarivo Madagascar</sub> |
+| 596 | [Peta Jeannie](https://github.com/petawasabi) <sub>&#64;petawasabi</sub> | **8** | 94 | <sub>Toamasina</sub> |
+| 597 | [Web dev](https://github.com/rarianaAina) <sub>&#64;rarianaAina</sub> | **8** | 55 | <sub>Madagascar</sub> |
+| 598 | [RAKOTONDRAZAKA Nameno Fanantenana](https://github.com/loomrkt) <sub>&#64;loomrkt</sub> | **8** | 47 | <sub>Madagascar</sub> |
+| 599 | [Hassy Tsihoarana](https://github.com/Hassyunity) <sub>&#64;Hassyunity</sub> | **8** | 46 | <sub>Antananarivo</sub> |
+| 600 | [Misa Hari Rabe](https://github.com/MisaHariRabe) <sub>&#64;MisaHariRabe</sub> | **8** | 41 | <sub>Madagascar</sub> |
+| 601 | [Nazirah](https://github.com/naziradidier) <sub>&#64;naziradidier</sub> | **8** | 41 | <sub>Antananarivo</sub> |
+| 602 | [Brindo Ratiharimanana](https://github.com/BrindoTolotra) <sub>&#64;BrindoTolotra</sub> | **8** | 35 | <sub>Madagascar</sub> |
+| 603 | [Alfred Nico ANDRIANJATOVO](https://github.com/AlfredNico) <sub>&#64;AlfredNico</sub> | **8** | 30 | <sub>Madagascar</sub> |
+| 604 | [Ansaroll](https://github.com/ansaroll) <sub>&#64;ansaroll</sub> | **8** | 30 | <sub>Antananarivo</sub> |
+| 605 | [ALPHATO Westphalen](https://github.com/alphatowestphalen) <sub>&#64;alphatowestphalen</sub> | **8** | 29 | <sub>Fianarantsoa</sub> |
+| 606 | [Fenitra Harivelo](https://github.com/andie03) <sub>&#64;andie03</sub> | **8** | 29 | <sub>Antananarivo</sub> |
+| 607 | [KIADY LOYOLAN](https://github.com/Loyolan) <sub>&#64;Loyolan</sub> | **8** | 29 | <sub>Fianarantsoa, Madagascar</sub> |
+| 608 | [Nofiniaina Tambatra](https://github.com/ye-tambatra) <sub>&#64;ye-tambatra</sub> | **8** | 29 | <sub>Madagascar, Antananarivo</sub> |
+| 609 | [Lord Snow](https://github.com/AaronRmj) <sub>&#64;AaronRmj</sub> | **8** | 28 | <sub>Antananarivo, Madagascar</sub> |
+| 610 | [Santatra RAKOTOARIMANANA](https://github.com/Santatraniaina) <sub>&#64;Santatraniaina</sub> | **8** | 28 | <sub>Madagascar</sub> |
+| 611 | [EdouardoRabe](https://github.com/EdouardoRabe) <sub>&#64;EdouardoRabe</sub> | **8** | 25 | <sub>Madagascar</sub> |
+| 612 | [Noëlla MANOHISITRAKA](https://github.com/Noella-dev) <sub>&#64;Noella-dev</sub> | **8** | 23 | <sub>Madagascar</sub> |
+| 613 | [Christiano David](https://github.com/ChristianoDc7) <sub>&#64;ChristianoDc7</sub> | **8** | 22 | <sub>Antananarivo, Madagascar</sub> |
+| 614 | [RASOANAIVO Andry Jimmy](https://github.com/jimrjboys) <sub>&#64;jimrjboys</sub> | **8** | 22 | <sub>Antananarivo</sub> |
+| 615 | [Randy](https://github.com/Randy3227-cmd) <sub>&#64;Randy3227-cmd</sub> | **8** | 22 | <sub>Madagascar</sub> |
+| 616 | [Michel Gisenaël](https://github.com/Necrometal) <sub>&#64;Necrometal</sub> | **8** | 21 | <sub>Madagascar</sub> |
+| 617 | [Eric Fahendrena](https://github.com/eric-fahendrena) <sub>&#64;eric-fahendrena</sub> | **8** | 19 | <sub>301 Fianarantsoa, Madagascar</sub> |
+| 618 | [Michael Randria](https://github.com/KhaelM) <sub>&#64;KhaelM</sub> | **8** | 19 | <sub>Madagascar</sub> |
+| 619 | [RANDRIANARISOA Mahenina](https://github.com/NARIHY) <sub>&#64;NARIHY</sub> | **8** | 19 | <sub>Antananarivo/MADAGASCAR</sub> |
+| 620 | [Ulric-R](https://github.com/Ulric-R) <sub>&#64;Ulric-R</sub> | **8** | 18 | <sub>Madagascar</sub> |
+| 621 | [Manda Ravalison](https://github.com/mandarvl) <sub>&#64;mandarvl</sub> | **8** | 17 | <sub>Madagascar</sub> |
+| 622 | [Fy](https://github.com/Fy-Rakotondrabe) <sub>&#64;Fy-Rakotondrabe</sub> | **8** | 16 | <sub>Madagascar</sub> |
+| 623 | [Lucka Erickson](https://github.com/lkrx1) <sub>&#64;lkrx1</sub> | **8** | 16 | <sub>Madagascar</sub> |
+| 624 | [Ckristin](https://github.com/Intelloctet) <sub>&#64;Intelloctet</sub> | **8** | 15 | <sub>Madagasikara</sub> |
+| 625 | [Nekena RABEHARIVONJY](https://github.com/nrabehar) <sub>&#64;nrabehar</sub> | **8** | 15 | <sub>Antananarivo Madagascar</sub> |
+| 626 | [Vanjasoa](https://github.com/vanjaPalpa) <sub>&#64;vanjaPalpa</sub> | **8** | 15 | <sub>Antananarivo Madagascar</sub> |
+| 627 | [Razafindrakoto Tsito Ny Avo Soa](https://github.com/TsitoNyAvoSoaRazaFindrakoto) <sub>&#64;TsitoNyAvoSoaRazaFindrakoto</sub> | **8** | 14 | <sub>Antananarivo, Madagascar</sub> |
+| 628 | [Mahefa Randimbisoa](https://github.com/DotMG) <sub>&#64;DotMG</sub> | **8** | 13 | <sub>Antananarivo, Madagascar</sub> |
+| 629 | [Fullfifax](https://github.com/Fullfifax) <sub>&#64;Fullfifax</sub> | **8** | 13 | <sub>Antananarivo</sub> |
+| 630 | [Heriniaina](https://github.com/andriananjamarotafika) <sub>&#64;andriananjamarotafika</sub> | **8** | 12 | <sub>Madagascar</sub> |
+| 631 | [Jimmy Raz](https://github.com/rajim123) <sub>&#64;rajim123</sub> | **8** | 12 | <sub>Antananarivo</sub> |
+| 632 | [Riantsoa Sandratra](https://github.com/riantsoa007) <sub>&#64;riantsoa007</sub> | **8** | 12 | <sub>Madagascar</sub> |
+| 633 | [Ratsi0ry](https://github.com/Ratsi0ry) <sub>&#64;Ratsi0ry</sub> | **8** | 11 | <sub>Madagascar</sub> |
+| 634 | [Tojo Razakanirina](https://github.com/tojoRz) <sub>&#64;tojoRz</sub> | **8** | 11 | <sub>Lot IAV 221 D Iavoloha-Antanana…</sub> |
+| 635 | [ANDRIANARAHINJAKA Yohannee Aintsoa](https://github.com/Yohannee13) <sub>&#64;Yohannee13</sub> | **8** | 11 | <sub>Antananarivo</sub> |
+| 636 | [Mejanirina Avotra RAKOTONDRATSIMBA](https://github.com/avotrarakotondratsimba) <sub>&#64;avotrarakotondratsimba</sub> | **8** | 10 | <sub>Madagascar</sub> |
+| 637 | [Fanilo Hajaniaina](https://github.com/FaniloHajaniaina) <sub>&#64;FaniloHajaniaina</sub> | **8** | 9 | <sub>Madagascar</sub> |
+| 638 | [aeternalis](https://github.com/fitiarahari) <sub>&#64;fitiarahari</sub> | **8** | 9 | <sub>Antananarivo</sub> |
+| 639 | [Abdourahamane AbdelWahab](https://github.com/AbdelWahab28) <sub>&#64;AbdelWahab28</sub> | **8** | 8 | <sub>Madagascar</sub> |
+| 640 | [Zo Heriniaina](https://github.com/HeriniainaRas) <sub>&#64;HeriniainaRas</sub> | **8** | 8 | <sub>Ivato,Antananarivo,Madagascar</sub> |
+| 641 | [Joela Vonjiniaina](https://github.com/joelavj) <sub>&#64;joelavj</sub> | **8** | 7 | <sub>Antananarivo, Madagascar</sub> |
+| 642 | [Andrianina Rabakoson](https://github.com/rbaks) <sub>&#64;rbaks</sub> | **8** | 7 | <sub>Antananarivo, MG</sub> |
+| 643 | [Thinot Mandresy](https://github.com/thinotmandresy) <sub>&#64;thinotmandresy</sub> | **8** | 7 | <sub>Antananarivo</sub> |
+| 644 | [RABALITERA Ferdino](https://github.com/Tinatojo) <sub>&#64;Tinatojo</sub> | **8** | 7 | <sub>Madagascar</sub> |
+| 645 | [Ewan Judio](https://github.com/ewan2005) <sub>&#64;ewan2005</sub> | **8** | 6 | <sub>Madagascar</sub> |
+| 646 | [Mahandry](https://github.com/Sakaiza-IT) <sub>&#64;Sakaiza-IT</sub> | **8** | 6 | <sub>Antananarivo , Madagascar</sub> |
+| 647 | [ZeReF](https://github.com/AllMg) <sub>&#64;AllMg</sub> | **8** | 4 | <sub>Madagasikara</sub> |
+| 648 | [Ny Hasinavalona Randriantsarafara](https://github.com/hei-nyhasina) <sub>&#64;hei-nyhasina</sub> | **8** | 4 | <sub>Antananarivo</sub> |
+| 649 | [Asahela](https://github.com/Asahela) <sub>&#64;Asahela</sub> | **8** | 3 | <sub>Antananarivo</sub> |
+| 650 | [kitomi&#95;m](https://github.com/Kitomi8) <sub>&#64;Kitomi8</sub> | **8** | 2 | <sub>Antananarivo, Analamanga, Madag…</sub> |
+| 651 | [Amanda](https://github.com/amdjod) <sub>&#64;amdjod</sub> | **8** | 1 | <sub>ENI-Ecole Nationale d&#39;Informati…</sub> |
+| 652 | [Bonarizo Jean Marcellino](https://github.com/Marcellino9) <sub>&#64;Marcellino9</sub> | **8** | 1 | <sub>Madagascar</sub> |
+| 653 | [Onjaniaina](https://github.com/PainAiko) <sub>&#64;PainAiko</sub> | **7** | 109 | <sub>Fianarantsoa</sub> |
+| 654 | [Rosny Ratsianompo](https://github.com/mitia-anah) <sub>&#64;mitia-anah</sub> | **7** | 104 | <sub>Toamasina, Madagascar</sub> |
+| 655 | [J.Claritot](https://github.com/jrabenah) <sub>&#64;jrabenah</sub> | **7** | 95 | <sub>Madagascar</sub> |
+| 656 | [Hari](https://github.com/Manjaka13) <sub>&#64;Manjaka13</sub> | **7** | 84 | <sub>Madagascar</sub> |
+| 657 | [Djenidi Simple](https://github.com/djenidisimple) <sub>&#64;djenidisimple</sub> | **7** | 72 | <sub>Madagascar</sub> |
+| 658 | [Selestino Hajaniaina](https://github.com/selestinohajaniaina) <sub>&#64;selestinohajaniaina</sub> | **7** | 67 | <sub>Madagascar</sub> |
+| 659 | [Jonathan Razakalalaina](https://github.com/Jonathanrazakalalaina) <sub>&#64;Jonathanrazakalalaina</sub> | **7** | 66 | <sub>Antananarivo, Madagascar</sub> |
+| 660 | [Haingo Adrienne](https://github.com/HaingoAdri) <sub>&#64;HaingoAdri</sub> | **7** | 55 | <sub>Ivato, Antananarivo, Madagascar</sub> |
+| 661 | [Zo](https://github.com/Mijoro603) <sub>&#64;Mijoro603</sub> | **7** | 53 | <sub>Antananarivo</sub> |
+| 662 | [Tiana Kaleba Andriamanaja](https://github.com/calebandria) <sub>&#64;calebandria</sub> | **7** | 50 | <sub>Madagascar</sub> |
 | 663 | [Ny Haritina](https://github.com/ny-haritina10) <sub>&#64;ny-haritina10</sub> | **7** | 50 | <sub>Antananarivo, Madagascar</sub> |
 | 664 | [Aina Rakotoarilala](https://github.com/Rakotoarilala51) <sub>&#64;Rakotoarilala51</sub> | **7** | 49 | <sub>Madagascar</sub> |
 | 665 | [Manoa&#95;Aro](https://github.com/ManoaRRR) <sub>&#64;ManoaRRR</sub> | **7** | 47 | <sub>Antananarivo</sub> |
@@ -1392,8 +1392,8 @@
 | 742 | [Andrianambinina Fenitra Tokiniaina](https://github.com/TheKraken9) <sub>&#64;TheKraken9</sub> | **6** | 58 | <sub>Antananarivo, Madagascar</sub> |
 | 743 | [TAHINTSOA Micael Antonie](https://github.com/antonymica) <sub>&#64;antonymica</sub> | **6** | 51 | <sub>Fianarantsoa</sub> |
 | 744 | [Razafindrakoto Yannick Sedera Aina](https://github.com/sedera-tax) <sub>&#64;sedera-tax</sub> | **6** | 48 | <sub>Madagascar</sub> |
-| 745 | [Augustin RANDRIANANTENAINA](https://github.com/a-randrianantenaina) <sub>&#64;a-randrianantenaina</sub> | **6** | 45 | <sub>Madagascar</sub> |
-| 746 | [Mendrika-Randriamora](https://github.com/Mendrika-Randriamora) <sub>&#64;Mendrika-Randriamora</sub> | **6** | 44 | <sub>Madagascar</sub> |
+| 745 | [Mendrika](https://github.com/Mendrika-Randriamora) <sub>&#64;Mendrika-Randriamora</sub> | **6** | 46 | <sub>Madagascar</sub> |
+| 746 | [Augustin RANDRIANANTENAINA](https://github.com/a-randrianantenaina) <sub>&#64;a-randrianantenaina</sub> | **6** | 45 | <sub>Madagascar</sub> |
 | 747 | [AndrianinaH](https://github.com/AndrianinaH) <sub>&#64;AndrianinaH</sub> | **6** | 42 | <sub>Antananarivo/Madagascar</sub> |
 | 748 | [Lahatra Nomena](https://github.com/Lahatranomena) <sub>&#64;Lahatranomena</sub> | **6** | 42 | <sub>Antananarivo</sub> |
 | 749 | [Minosoa](https://github.com/MiRandria) <sub>&#64;MiRandria</sub> | **6** | 42 | <sub>Antananarivo</sub> |
@@ -1675,9 +1675,9 @@
 | Madagasikara | 6 | ▏ | #256 <a href="https://github.com/imavomisaina">&#64;imavomisaina</a> |
 | Madagascar Antananarivo | 5 | ▏ | #124 <a href="https://github.com/RAHARINJATOMALALA">&#64;RAHARINJATOMALALA</a> |
 | Antsirabe | 4 | ▏ | #177 <a href="https://github.com/ranto-dev">&#64;ranto-dev</a> |
-| Toamasina Madagascar | 4 | ▏ | #595 <a href="https://github.com/ravinalamada">&#64;ravinalamada</a> |
-| Mahanoro | 3 | ▏ | #151 <a href="https://github.com/voromahery">&#64;voromahery</a> |
-| Toliara | 3 | ▏ | #424 <a href="https://github.com/romeomanoela">&#64;romeomanoela</a> |
+| Toamasina Madagascar | 4 | ▏ | #594 <a href="https://github.com/ravinalamada">&#64;ravinalamada</a> |
+| Mahanoro | 3 | ▏ | #150 <a href="https://github.com/voromahery">&#64;voromahery</a> |
+| Toliara | 3 | ▏ | #425 <a href="https://github.com/romeomanoela">&#64;romeomanoela</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

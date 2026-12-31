@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KH.json">JSON</a>
 
 </div>
 
@@ -80,45 +80,45 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/lim-anggun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lim-anggun/FgSegNet"><b>lim-anggun/FgSegNet</b></a><br><sub>FgSegNet: Foreground Segmentation Network, Foreground Segmentation Using Convolutional Neural Networks for Multiscale F…</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">71</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/moul-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moul-labs/moul-archive"><b>moul-labs/moul-archive</b></a><br><sub>&#91;Rewrite&#93; The minimalist publishing tool for photographers</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><img src="https://github.com/lim-anggun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lim-anggun/FgSegNet"><b>lim-anggun/FgSegNet</b></a><br><sub>FgSegNet: Foreground Segmentation Network, Foreground Segmentation Using Convolutional Neural Networks for Multiscale F…</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">72</td>
-<td>Jupyter Notebook</td>
+<td align="right">11</td>
+<td><img src="https://github.com/COPPSARY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/COPPSARY/skylight"><b>COPPSARY/skylight</b></a><br><sub>The best lightweight Dynamic Island for Windows, macOS and Linux.💙</sub></td>
+<td align="right"><b>246</b></td>
+<td align="right">26</td>
+<td>Rust</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/newVkDing2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newVkDing2/coinc"><b>newVkDing2/coinc</b></a><br><sub>开源数字货币合约交易所，基于Java开发的比特币交易所 &#124; BTC交易所 &#124; ETH交易所 &#124; 数字货币交易所 &#124; 交易平台。本项目有完整的源码（app 源码）（管理台源码）（PC官网源码）后端Java，前端Vue开源项目仅供学习参考，请…</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/chamnap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chamnap/themes_on_rails"><b>chamnap/themes&#95;on&#95;rails</b></a><br><sub>Adds multi themes support to your Rails 3/4/5 application</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">83</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/seanghay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seanghay/awesome-khmer-language"><b>seanghay/awesome-khmer-language</b></a><br><sub>A large collection of Khmer language resources. Khmer is a language used by Cambodia.</sub></td>
 <td align="right"><b>213</b></td>
-<td align="right">46</td>
+<td align="right">45</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/COPPSARY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/COPPSARY/skylight"><b>COPPSARY/skylight</b></a><br><sub>The best lightweight Dynamic Island for Windows, macOS and Linux.💙</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">23</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/ThyrithSor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThyrithSor/momentkh"><b>ThyrithSor/momentkh</b></a><br><sub>Khmer calendar</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | TypeScript | 21 | ████████ | 1.5k | #15 <a href="https://github.com/cheat2001/angkorgit">cheat2001/angkorgit</a> |
 | Python | 15 | █████▊ | 2.1k | #4 <a href="https://github.com/amosjyng/langchain-visualizer">amosjyng/langchain-visualizer</a> |
 | JavaScript | 14 | █████▍ | 2.7k | #1 <a href="https://github.com/nysamnang/react-native-raw-bottom-sheet">nysamnang/react-native-raw-bottom-sheet</a> |
-| Java | 13 | █████ | 1.2k | #11 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
+| Java | 13 | █████ | 1.2k | #12 <a href="https://github.com/newVkDing2/coinc">newVkDing2/coinc</a> |
 | Dart | 6 | ██▎ | 1.5k | #2 <a href="https://github.com/theachoem/storypad">theachoem/storypad</a> |
 | Ruby | 4 | █▌ | 1.2k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
 | HTML | 4 | █▌ | 634 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
@@ -745,8 +745,8 @@
 | C++ | 3 | █▏ | 191 | #50 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
 | PHP | 2 | ▊ | 602 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
 | C | 2 | ▊ | 110 | #58 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
-| Jupyter Notebook | 1 | ▍ | 249 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
-| Rust | 1 | ▍ | 204 | #14 <a href="https://github.com/COPPSARY/skylight">COPPSARY/skylight</a> |
+| Jupyter Notebook | 1 | ▍ | 249 | #9 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
+| Rust | 1 | ▍ | 246 | #11 <a href="https://github.com/COPPSARY/skylight">COPPSARY/skylight</a> |
 | C# | 1 | ▍ | 76 | #49 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
 | Objective-C | 1 | ▍ | 69 | #56 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
 | Swift | 1 | ▍ | 51 | #77 <a href="https://github.com/cheat2001/eyebreak">cheat2001/eyebreak</a> |

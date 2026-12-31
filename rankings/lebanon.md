@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/AppData"><b>FouadRaheb/AppData</b></a><br><sub>View &amp; Access Applications Data from Home Screen</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">55</td>
 <td>Objective-C</td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in R…</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">24</td>
+<td align="right"><b>224</b></td>
+<td align="right">25</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/krm35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krm35/dofus-multi"><b>krm35/dofus-multi</b></a><br><sub>Jouer en multi sur les serveurs mono avec le no-anim, bot hdv, bot fm, chasses légendaires</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">15</td>
 <td>HTML</td>
 </tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/munchy-bytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munchy-bytes/FreeDevCertifications"><b>munchy-bytes/FreeDevCertifications</b></a><br><sub>A list of professional certifications provided at no cost.</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/jihadkhawaja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jihadkhawaja/Egroo"><b>jihadkhawaja/Egroo</b></a><br><sub>A refined social platform for humans and AI agents. Private by default. Yours by design.</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">31</td>
 <td>C#</td>
 </tr>
@@ -740,14 +740,14 @@
 | PHP | 6 | ███▎ | 850 | #12 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 334 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
-| Rust | 4 | ██▏ | 422 | #13 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
+| Rust | 4 | ██▏ | 431 | #13 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Swift | 3 | █▋ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
 | Jupyter Notebook | 3 | █▋ | 177 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
 | PowerShell | 2 | █▏ | 464 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
 | Java | 2 | █▏ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
-| Objective-C | 2 | █▏ | 291 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
-| C# | 2 | █▏ | 241 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
+| Objective-C | 2 | █▏ | 292 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
+| C# | 2 | █▏ | 239 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
 | Vue | 2 | █▏ | 223 | #20 <a href="https://github.com/netvariant/workflow-designer">netvariant/workflow-designer</a> |
 | Shell | 2 | █▏ | 109 | #64 <a href="https://github.com/taktekhq/auto-minify">taktekhq/auto-minify</a> |
 | Go | 1 | ▌ | 137 | #23 <a href="https://github.com/hrtsegv/gitcs">hrtsegv/gitcs</a> |

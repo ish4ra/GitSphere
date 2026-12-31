@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/leviarista.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leviarista/github-profile-header-generator"><b>leviarista/github-profile-header-generator</b></a><br><sub>A header image generator for your Github profile Readme</sub></td>
-<td align="right"><b>1,381</b></td>
+<td align="right"><b>1,380</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
@@ -453,14 +453,14 @@
 <td align="right">62</td>
 <td><img src="https://github.com/mriscoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mriscoc/Special_Configurations"><b>mriscoc/Special&#95;Configurations</b></a><br><sub>In this repository there are the configuration files and releases for the Professional firmware with several features e…</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">100</td>
+<td align="right">99</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/bregydoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bregydoc/gtranslate"><b>bregydoc/gtranslate</b></a><br><sub>Google translate API for unlimited and free translations, gtranslate generates the necessary token to use the Google Tr…</sub></td>
 <td align="right"><b>236</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/erickdc7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erickdc7/coffee-shop-website-design"><b>erickdc7/coffee-shop-website-design</b></a><br><sub>Coffee Shop Website</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">120</td>
 <td>HTML</td>
 </tr>

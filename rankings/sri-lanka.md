@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;91k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;91k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Sandakan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sandakan/Nora"><b>Sandakan/Nora</b></a><br><sub>An elegant music player built using Electron and React. Inspired from Oto Music for Android by Piyush Mamidwar.</sub></td>
-<td align="right"><b>1,271</b></td>
+<td align="right"><b>1,273</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/NavodPeiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NavodPeiris/speechlib"><b>NavodPeiris/speechlib</b></a><br><sub>Speechlib is a library that unifies speaker diarization, transcription and speaker recognition in a single pipeline to…</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/prabhasha2006.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prabhasha2006/Red-Dragon"><b>prabhasha2006/Red-Dragon</b></a><br><sub>Welcome To ☬𝗥𝗘𝗗༒𝗗𝗥𝗔𝗚𝗢𝗡-𝗕𝗢𝗧࿐</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">4,111</td>
+<td align="right">4,112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/pranauv1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pranauv1/AI-Video-Translation"><b>pranauv1/AI-Video-Translation</b></a> <sub>archived</sub><br><sub>A simple Google Colab notebook which can translate an original video into multiple languages along with lip sync.</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">42</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/hmislk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hmislk/hmis"><b>hmislk/hmis</b></a><br><sub>This is an Open Source Java EE based Hospital Information Management System</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">140</td>
 <td>HTML</td>
 </tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/m4heshd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m4heshd/better-sqlite3-multiple-ciphers"><b>m4heshd/better-sqlite3-multiple-ciphers</b></a><br><sub>better-sqlite3 with multiple-cipher encryption support 🔒</sub></td>
 <td align="right"><b>246</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/klsdfernando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klsdfernando/VoidTunnel"><b>klsdfernando/VoidTunnel</b></a><br><sub>A powerful Linux VPN/Proxy client (GUI) built with Python &amp; PyQt6. Uses Xray-core for VMess, VLESS, Trojan, Shadowsocks…</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/januda-ui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/januda-ui/DRAGON-VPS-MANAGER"><b>januda-ui/DRAGON-VPS-MANAGER</b></a><br><sub>🐉 DRAGON VPS MANAGER 🐉</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">161</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
+<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/Overcast"><b>sameerasw/Overcast</b></a><br><sub>Weather is also Essential</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">20</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/G3root.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/G3root/nextjs-dapp-starter-ts"><b>G3root/nextjs-dapp-starter-ts</b></a><br><sub>A fullstack monorepo template to develop ethereum dapps</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/klsdfernando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klsdfernando/VoidTunnel"><b>klsdfernando/VoidTunnel</b></a><br><sub>A powerful Linux VPN/Proxy client (GUI) built with Python &amp; PyQt6. Uses Xray-core for VMess, VLESS, Trojan, Shadowsocks…</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">1</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/dasundev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dasundev/livewire-dropzone"><b>dasundev/livewire-dropzone</b></a><br><sub>A Livewire Dropzone component for simple drag-and-drop file uploads.</sub></td>
 <td align="right"><b>230</b></td>
 <td align="right">22</td>
 <td>Blade</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/gayanvirajith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gayanvirajith/harmony"><b>gayanvirajith/harmony</b></a><br><sub>A responsive Jekyll theme.</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">190</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -737,24 +737,24 @@
 | TypeScript | 8 | ██▍ | 7.4k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
 | No language detected | 8 | ██▍ | 6.6k | #6 <a href="https://github.com/chanakaudaya/solution-architecture-patterns">chanakaudaya/solution-architecture-patt…</a> |
 | C# | 6 | █▊ | 2.0k | #38 <a href="https://github.com/theRealUnd3rdog/Godot_Noshot_Controller">theRealUnd3rdog/Godot&#95;Noshot&#95;Controller</a> |
+| Kotlin | 4 | █▏ | 8.8k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
 | Shell | 4 | █▏ | 6.5k | #3 <a href="https://github.com/lakinduakash/linux-wifi-hotspot">lakinduakash/linux-wifi-hotspot</a> |
-| CSS | 4 | █▏ | 2.0k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | C | 3 | ▉ | 12k | #1 <a href="https://github.com/neutralinojs/neutralinojs">neutralinojs/neutralinojs</a> |
-| Kotlin | 3 | ▉ | 8.6k | #4 <a href="https://github.com/sameerasw/essentials">sameerasw/essentials</a> |
 | Swift | 3 | ▉ | 2.1k | #19 <a href="https://github.com/sameerasw/airsync-mac">sameerasw/airsync-mac</a> |
+| CSS | 3 | ▉ | 1.8k | #29 <a href="https://github.com/nimsandu/spicetify-bloom">nimsandu/spicetify-bloom</a> |
 | PHP | 3 | ▉ | 1.2k | #50 <a href="https://github.com/Thavarshan/fetch-php">Thavarshan/fetch-php</a> |
 | Go | 2 | ▋ | 907 | #37 <a href="https://github.com/kasvith/simplelb">kasvith/simplelb</a> |
 | Java | 2 | ▋ | 855 | #35 <a href="https://github.com/JavatoDev-com/internet-banking-concept-microservices">JavatoDev-com/internet-banking-concept-…</a> |
 | Lua | 2 | ▋ | 770 | #47 <a href="https://github.com/s1n7ax/nvim-window-picker">s1n7ax/nvim-window-picker</a> |
-| HTML | 2 | ▋ | 572 | #69 <a href="https://github.com/team-watchdog/colombo-skylines">team-watchdog/colombo-skylines</a> |
-| Jupyter Notebook | 2 | ▋ | 551 | #78 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
+| HTML | 2 | ▋ | 573 | #69 <a href="https://github.com/team-watchdog/colombo-skylines">team-watchdog/colombo-skylines</a> |
+| Jupyter Notebook | 2 | ▋ | 552 | #78 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
 | C++ | 1 | ▎ | 2.7k | #8 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
 | Rust | 1 | ▎ | 996 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 980 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
 | Verilog | 1 | ▎ | 380 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
 | Astro | 1 | ▎ | 348 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
 | Dart | 1 | ▎ | 310 | #70 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
-| Blade | 1 | ▎ | 230 | #99 <a href="https://github.com/dasundev/livewire-dropzone">dasundev/livewire-dropzone</a> |
+| Blade | 1 | ▎ | 230 | #100 <a href="https://github.com/dasundev/livewire-dropzone">dasundev/livewire-dropzone</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 219 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 230 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

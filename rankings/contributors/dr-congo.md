@@ -539,21 +539,21 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/Samuel11s"><img src="https://avatars.githubusercontent.com/u/98274760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samuel11s"><b>Samuel BITINGINGWA</b></a><br><sub>&#64;Samuel11s · 35 followers</sub></td>
+<td align="right"><b>468</b></td>
+<td align="right">323</td>
+<td align="right">11</td>
+<td align="right">25</td>
+<td align="right">93</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/jeanmarctsh"><img src="https://avatars.githubusercontent.com/u/155439892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanmarctsh"><b>Hi, my name is Ngandu Jean-Marc</b></a><br><sub>&#64;jeanmarctsh · 58 followers</sub></td>
 <td align="right"><b>460</b></td>
 <td align="right">454</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/Samuel11s"><img src="https://avatars.githubusercontent.com/u/98274760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samuel11s"><b>Samuel BITINGINGWA</b></a><br><sub>&#64;Samuel11s · 35 followers</sub></td>
-<td align="right"><b>457</b></td>
-<td align="right">313</td>
-<td align="right">11</td>
-<td align="right">25</td>
-<td align="right">94</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1889,7 +1889,7 @@
 | 🥇 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **49** | #24 |
 | 🥈 | [Credo Kanumbedi](https://github.com/Credok12) <sub>&#64;Credok12</sub> | **39** | #173 |
 | 🥉 | [José Okitandende Okungu](https://github.com/joseokungu) <sub>&#64;joseokungu</sub> | **36** | #76 |
-| 4 | [Samuel BITINGINGWA](https://github.com/Samuel11s) <sub>&#64;Samuel11s</sub> | **25** | #59 |
+| 4 | [Samuel BITINGINGWA](https://github.com/Samuel11s) <sub>&#64;Samuel11s</sub> | **25** | #58 |
 | 5 | [Tom Hikari](https://github.com/hktom) <sub>&#64;hktom</sub> | **20** | #400 |
 | 6 | [Ruphin Developer](https://github.com/geniruphin-junior) <sub>&#64;geniruphin-junior</sub> | **19** | #15 |
 | 7 | [Victoire Bake](https://github.com/vickbk) <sub>&#64;vickbk</sub> | **17** | #6 |
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Victoire Kat](https://github.com/SiegK18) <sub>&#64;SiegK18</sub> | **292** | #97 |
 | 🥈 | [Salomon Mwilo](https://github.com/Salomonmwilo) <sub>&#64;Salomonmwilo</sub> | **125** | #85 |
-| 🥉 | [Samuel BITINGINGWA](https://github.com/Samuel11s) <sub>&#64;Samuel11s</sub> | **94** | #59 |
+| 🥉 | [Samuel BITINGINGWA](https://github.com/Samuel11s) <sub>&#64;Samuel11s</sub> | **93** | #58 |
 | 4 | [Amina Zabona](https://github.com/Aminazabona) <sub>&#64;Aminazabona</sub> | **87** | #142 |
 | 5 | [Keran](https://github.com/KeranTyrinthe) <sub>&#64;KeranTyrinthe</sub> | **80** | #169 |
 | 6 | [Arnold Leonce](https://github.com/arnold722) <sub>&#64;arnold722</sub> | **76** | #38 |

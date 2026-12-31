@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 140 followers</sub></td>
+<td><a href="https://github.com/johnsBeharry"><img src="https://avatars.githubusercontent.com/u/183140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsBeharry"><b>Johns Beharry</b></a><br><sub>&#64;johnsBeharry · 141 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">51</td>
 <td align="right">6</td>

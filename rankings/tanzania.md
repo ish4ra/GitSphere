@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;24k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TZ.json">JSON</a>
 
 </div>
 
@@ -145,13 +145,13 @@
 <td align="right">18</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/Unity3DTiles"><b>NASA-AMMOS/Unity3DTiles</b></a><br><sub>A 3D Tiles implementation in Unity</sub></td>
 <td align="right"><b>253</b></td>
-<td align="right">64</td>
+<td align="right">63</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/MMGIS"><b>NASA-AMMOS/MMGIS</b></a><br><sub>Multi-Mission Geographic Information System - A Web-based Mapping and Spatial Data Infrastructure for Earth, Lunar and…</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">93</td>
 <td>JavaScript</td>
 </tr>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/cybermsouth-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybermsouth-oss/nova-tv-config"><b>cybermsouth-oss/nova-tv-config</b></a><br><sub>Dial in video quality, subtitles, and playback preferences before streaming with Nova TV Config.</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/NuruProgramming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NuruProgramming/Nuru"><b>NuruProgramming/Nuru</b></a><br><sub>A Swahili Programming Language built from the ground up</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">39</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/cybermsouth-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cybermsouth-oss/nova-tv-config"><b>cybermsouth-oss/nova-tv-config</b></a><br><sub>Dial in video quality, subtitles, and playback preferences before streaming with Nova TV Config.</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">0</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/Lazack28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lazack28/Lazack-Device"><b>Lazack28/Lazack-Device</b></a><br><sub>𝐋𝐀𝐙𝐀𝐂𝐊 𝐌𝐃 𝐁𝐎𝐓 𝐂𝐑𝐄𝐀𝐓𝐄𝐃 𝐁𝐘 𝐋𝐀𝐙𝐀𝐂𝐊28 𝐅𝐄𝐄𝐋 𝐅𝐑𝐄𝐄 𝐓𝐎 𝐔𝐒𝐄 𝐈𝐓, 𝐅𝐎𝐑𝐊 𝐀𝐍𝐃 𝐆𝐈𝐕�…</sub></td>
 <td align="right"><b>176</b></td>
-<td align="right">373</td>
+<td align="right">372</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
 | C | 2 | ▋ | 641 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
 | MQL5 | 2 | ▋ | 392 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |
-| HTML | 2 | ▋ | 316 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
+| HTML | 2 | ▋ | 317 | #22 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | CSS | 2 | ▋ | 186 | #41 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #33 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
 | Vue | 2 | ▋ | 126 | #59 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |

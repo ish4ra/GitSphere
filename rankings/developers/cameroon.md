@@ -647,31 +647,31 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/onanavitaldev"><img src="https://avatars.githubusercontent.com/u/102168229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onanavitaldev"><b>Vital</b></a><br><sub>&#64;onanavitaldev</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">68</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/ekimkael"><img src="https://avatars.githubusercontent.com/u/10372405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekimkael"><b>Ekim Kael</b></a><br><sub>&#64;ekimkael</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">8</td>
 <td><sub>Yaoundé, Cameroun</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/AlphonseBrandon"><img src="https://avatars.githubusercontent.com/u/57611883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlphonseBrandon"><b>Alphonse Brandon</b></a><br><sub>&#64;AlphonseBrandon</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">104</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Asam237"><img src="https://avatars.githubusercontent.com/u/34966088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asam237"><b>Asam</b></a><br><sub>&#64;Asam237</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">92</td>
 <td><sub>Maroua (Cameroon)</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/onanavitaldev"><img src="https://avatars.githubusercontent.com/u/102168229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onanavitaldev"><b>Vital</b></a><br><sub>&#64;onanavitaldev</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">69</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -765,10 +765,10 @@
 | 131 | [Chapdel KAMGA](https://github.com/chapdel) <sub>&#64;chapdel</sub> | **44** | 241 | <sub>Yaounde, Cameroon</sub> |
 | 132 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **44** | 118 | <sub>Buea ,Cameroon</sub> |
 | 133 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **44** | 101 | <sub>Cameroon</sub> |
-| 134 | [Awasum Yannick](https://github.com/awasum) <sub>&#64;awasum</sub> | **43** | 149 | <sub>Buea, Cameroon</sub> |
-| 135 | [ivantom](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **43** | 132 | <sub>Cameroon</sub> |
-| 136 | [Ngu Kingsely Junior Cho](https://github.com/Kingstalux) <sub>&#64;Kingstalux</sub> | **43** | 83 | <sub>Cameroon</sub> |
-| 137 | [Tambe Salome](https://github.com/giftcup) <sub>&#64;giftcup</sub> | **43** | 76 | <sub>Cameroon</sub> |
+| 134 | [Tambe Salome](https://github.com/giftcup) <sub>&#64;giftcup</sub> | **44** | 76 | <sub>Cameroon</sub> |
+| 135 | [Awasum Yannick](https://github.com/awasum) <sub>&#64;awasum</sub> | **43** | 149 | <sub>Buea, Cameroon</sub> |
+| 136 | [ivantom](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **43** | 132 | <sub>Cameroon</sub> |
+| 137 | [Ngu Kingsely Junior Cho](https://github.com/Kingstalux) <sub>&#64;Kingstalux</sub> | **43** | 83 | <sub>Cameroon</sub> |
 | 138 | [TIZIH MARK MARKO](https://github.com/TIZIHMARKP) <sub>&#64;TIZIHMARKP</sub> | **43** | 66 | <sub>Cameroon</sub> |
 | 139 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **43** | 60 | <sub>Yaounde , Cameroon</sub> |
 | 140 | [loic NGOU](https://github.com/loicgeek) <sub>&#64;loicgeek</sub> | **42** | 118 | <sub>Douala,Cameroon</sub> |
@@ -1064,7 +1064,7 @@
 | 422 | [Enow B. Mbi](https://github.com/enowmbi) <sub>&#64;enowmbi</sub> | **16** | 109 | <sub>Cameroon</sub> |
 | 423 | [C&#64;rick Ymele](https://github.com/sudo-001) <sub>&#64;sudo-001</sub> | **16** | 106 | <sub>Yaoundé, Cameroun</sub> |
 | 424 | [LeloKarma](https://github.com/LeloKarma) <sub>&#64;LeloKarma</sub> | **16** | 99 | <sub>Douala, Cameroon</sub> |
-| 425 | [Franck-Sorel](https://github.com/Franck-Sorel) <sub>&#64;Franck-Sorel</sub> | **16** | 72 | <sub>Cameroon</sub> |
+| 425 | [Franck-Sorel](https://github.com/Franck-Sorel) <sub>&#64;Franck-Sorel</sub> | **16** | 73 | <sub>Cameroon</sub> |
 | 426 | [Agyingi Jan Royal](https://github.com/janWICKEDpro) <sub>&#64;janWICKEDpro</sub> | **16** | 71 | <sub>Buea, Cameroon</sub> |
 | 427 | [Tuheu Tchoubi Pempeme Moussa Fahdil](https://github.com/TUHEU) <sub>&#64;TUHEU</sub> | **16** | 66 | <sub>Cameroon</sub> |
 | 428 | [Tabi Idris](https://github.com/DriZy) <sub>&#64;DriZy</sub> | **16** | 62 | <sub>Buea, Cameroon</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 70 of 115 in round 1.
+- **Location discovery:** term 73 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

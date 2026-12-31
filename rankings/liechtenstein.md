@@ -80,23 +80,23 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/elixir-node"><b>aeternity/elixir-node</b></a><br><sub>Elixir full node implementation of the aeternity specification</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">37</td>
-<td>Elixir</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/protocol"><b>aeternity/protocol</b></a><br><sub>Specification of the æternity blockchain protocol</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">10</td>
+<td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/elixir-node"><b>aeternity/elixir-node</b></a><br><sub>Elixir full node implementation of the aeternity specification</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">36</td>
+<td>Elixir</td>
+</tr>
+<tr>
 <td align="right">11</td>
 <td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/api"><b>vodtv/api</b></a><br><sub>MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">53</td>
+<td align="right"><b>176</b></td>
+<td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 125 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
 | Swift | 3 | █▏ | 570 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
-| Elixir | 3 | █▏ | 260 | #9 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
+| Elixir | 3 | █▏ | 259 | #10 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
 | Nix | 3 | █▏ | 85 | #33 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
 | Java | 3 | █▏ | 72 | #32 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |
 | Dart | 3 | █▏ | 61 | #38 <a href="https://github.com/PhilippHGerber/textf">PhilippHGerber/textf</a> |

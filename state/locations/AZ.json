@@ -6,9 +6,9 @@
 "terms": {"count":185,"fingerprint":"185:1a1188e8"},
 "termIndex": 89,
 "specIndex": 0,
-"active": {"term":"Baku","kind":"users","queue":[{"metric":[0,0],"created":["2025-10-13T16:49:14Z","2026-12-26T21:08:29Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2024-07-31T12:29:57Z","2025-10-13T16:49:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-03-06T03:51:23Z","2024-07-31T12:29:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-14T10:34:15Z","2022-03-06T03:51:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:34:14Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:08:29.278Z","stats":{"splits":31,"leaves":27,"pages":109}},
+"active": {"term":"Baku","kind":"users","queue":[{"metric":[0,0],"created":["2025-10-13T16:49:14Z","2026-12-26T21:08:29Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2024-07-31T12:29:57Z","2025-10-13T16:49:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-03-06T03:51:23Z","2024-07-31T12:29:56Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-14T10:34:15Z","2022-03-06T03:51:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:34:14Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:08:29.278Z","stats":{"splits":31,"leaves":27,"pages":115}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":534,"pages":472,"accounts":12783},
+"stats": {"requests":540,"pages":478,"accounts":13083},
 "updatedAt": "2026-12-26T21:08:29.278Z"
 }

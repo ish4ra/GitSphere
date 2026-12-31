@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;79k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;79k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
 
 </div>
 
@@ -116,15 +116,15 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/orca"><b>DimiMikadze/orca</b></a><br><sub>AI agent for deep LinkedIn profile analysis.</sub></td>
-<td align="right"><b>1,336</b></td>
+<td align="right"><b>1,337</b></td>
 <td align="right">299</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/bumbeishvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bumbeishvili/org-chart"><b>bumbeishvili/org-chart</b></a><br><sub>Highly customizable org chart. Integrations available for Angular, React, Vue</sub></td>
-<td align="right"><b>1,229</b></td>
-<td align="right">384</td>
+<td align="right"><b>1,230</b></td>
+<td align="right">383</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -556,16 +556,16 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/laravel-angular-cms"><b>DimiMikadze/laravel-angular-cms</b></a> <sub>archived</sub><br><sub>CMS built on Laravel, AngularJS and Material Design</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">97</td>
+<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
+<td align="right"><b>271</b></td>
+<td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">47</td>
+<td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/laravel-angular-cms"><b>DimiMikadze/laravel-angular-cms</b></a> <sub>archived</sub><br><sub>CMS built on Laravel, AngularJS and Material Design</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">97</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -592,30 +592,30 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/nickberckley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickberckley/kabadoni"><b>nickberckley/kabadoni</b></a><br><sub>Feature-rich light &amp; dark Obsidian theme that prioritizes readability &amp; simplicity over excessive design. Designed for…</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">7</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>245</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. DevilMusic plays the YouTube Music catalog and your own files with synced lyrics,…</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">19</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/nickberckley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickberckley/kabadoni"><b>nickberckley/kabadoni</b></a><br><sub>Feature-rich light &amp; dark Obsidian theme that prioritizes readability &amp; simplicity over excessive design. Designed for…</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">7</td>
+<td>CSS</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -649,14 +649,14 @@
 <td align="right">90</td>
 <td><img src="https://github.com/Max-Starling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Max-Starling/Notes"><b>Max-Starling/Notes</b></a><br><sub>My notes about programming and everything related</sub></td>
 <td align="right"><b>222</b></td>
-<td align="right">48</td>
+<td align="right">47</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">48</td>
+<td align="right"><b>220</b></td>
+<td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/jkomyno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkomyno/react-native-user-inactivity"><b>jkomyno/react-native-user-inactivity</b></a><br><sub>Simple component that alerts when the user is inactive (i.e. when the App surface hasn&#39;t been touched for X ms)</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
@@ -745,7 +745,7 @@
 | Java | 2 | █ | 974 | #34 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Swift | 2 | █ | 911 | #32 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Objective-C | 2 | █ | 809 | #39 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
-| CSS | 2 | █ | 479 | #83 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
+| CSS | 2 | █ | 479 | #85 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▌ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
 | Jupyter Notebook | 1 | ▌ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
 | GDScript | 1 | ▌ | 429 | #47 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |

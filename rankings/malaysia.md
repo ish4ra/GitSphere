@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/rocketscream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rocketscream/Low-Power"><b>rocketscream/Low-Power</b></a><br><sub>Low Power Library for Arduino</sub></td>
-<td align="right"><b>1,316</b></td>
+<td align="right"><b>1,317</b></td>
 <td align="right">335</td>
 <td>C++</td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/RamadhanAmizudin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RamadhanAmizudin/malware"><b>RamadhanAmizudin/malware</b></a><br><sub>Malware Samples. Uploaded to GitHub for those want to analyse the code. Code mostly from: http://www.malwaretech.com</sub></td>
-<td align="right"><b>1,212</b></td>
-<td align="right">777</td>
+<td align="right"><b>1,213</b></td>
+<td align="right">776</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -186,15 +186,15 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
-<td align="right"><b>1,193</b></td>
+<td align="right"><b>1,192</b></td>
 <td align="right">251</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/RavinRau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RavinRau/Ebooks"><b>RavinRau/Ebooks</b></a><br><sub>A carefully curated collection of life-changing books focused on web technologies, cloud computing, business growth, an…</sub></td>
-<td align="right"><b>1,159</b></td>
-<td align="right">385</td>
+<td align="right"><b>1,163</b></td>
+<td align="right">387</td>
 <td>—</td>
 </tr>
 <tr>

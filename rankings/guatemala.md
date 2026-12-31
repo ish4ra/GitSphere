@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
-<td align="right"><b>1,477</b></td>
+<td align="right"><b>1,476</b></td>
 <td align="right">92</td>
 <td>Swift</td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/dxnst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dxnst/nord-backgrounds"><b>dxnst/nord-backgrounds</b></a><br><sub>An icy-cool ❄️ collection of wallpapers for your nord rice. WIP.</sub></td>
-<td align="right"><b>263</b></td>
+<td align="right"><b>262</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/0xdres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xdres/astro-devosfera"><b>0xdres/astro-devosfera</b></a><br><sub>Astro v7 theme built on AstroPaper. global search, image galleries with lightbox, custom typography, cursor glow effect…</sub></td>
 <td align="right"><b>197</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 4.0k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
 | JavaScript | 10 | █████ | 972 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
-| No language detected | 9 | ████▌ | 779 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
+| No language detected | 9 | ████▌ | 778 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
 | Java | 6 | ███ | 240 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 5 | ██▌ | 290 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |

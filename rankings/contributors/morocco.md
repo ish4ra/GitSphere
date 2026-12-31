@@ -1693,24 +1693,24 @@
 | 833 | [Zouhair ET-TARAK](https://github.com/ZEDTARIK) <sub>&#64;ZEDTARIK</sub> | **29** | 26 | 0 | 0 | 0 |
 | 834 | [Abdellah Sabiri](https://github.com/AbdSab) <sub>&#64;AbdSab</sub> | **29** | 25 | 0 | 0 | 0 |
 | 835 | [Dr issam Dakir](https://github.com/issamdakir) <sub>&#64;issamdakir</sub> | **29** | 24 | 1 | 0 | 2 |
-| 836 | [Mohcine FAKIRI](https://github.com/MohcineDev) <sub>&#64;MohcineDev</sub> | **29** | 24 | 0 | 0 | 0 |
-| 837 | [Ayoub MOURADI](https://github.com/ayoubm11) <sub>&#64;ayoubm11</sub> | **29** | 21 | 1 | 0 | 0 |
-| 838 | [Azi Hassan](https://github.com/azihassan) <sub>&#64;azihassan</sub> | **29** | 20 | 4 | 0 | 5 |
-| 839 | [Omar Jabbour](https://github.com/omaarjb) <sub>&#64;omaarjb</sub> | **29** | 20 | 0 | 0 | 0 |
-| 840 | [2nani](https://github.com/ET-TOUNANI) <sub>&#64;ET-TOUNANI</sub> | **29** | 18 | 2 | 0 | 1 |
-| 841 | [khalid a](https://github.com/deveopsgenuis) <sub>&#64;deveopsgenuis</sub> | **29** | 14 | 0 | 0 | 0 |
-| 842 | [Chopen](https://github.com/diouri844) <sub>&#64;diouri844</sub> | **28** | 28 | 0 | 0 | 0 |
-| 843 | [Omar Belkady](https://github.com/usrbinomarbash) <sub>&#64;usrbinomarbash</sub> | **28** | 24 | 1 | 0 | 0 |
-| 844 | [rezzouq mohammed](https://github.com/med-rezzouq) <sub>&#64;med-rezzouq</sub> | **28** | 19 | 7 | 0 | 0 |
-| 845 | [Yass NAT.](https://github.com/TheGlitch1) <sub>&#64;TheGlitch1</sub> | **28** | 14 | 0 | 0 | 1 |
-| 846 | [Soufiane Elkhamlichi](https://github.com/MGSXV) <sub>&#64;MGSXV</sub> | **27** | 24 | 0 | 0 | 0 |
-| 847 | [Zaim](https://github.com/Zaim211) <sub>&#64;Zaim211</sub> | **27** | 23 | 0 | 0 | 0 |
-| 848 | [rechy](https://github.com/relmarrakchy) <sub>&#64;relmarrakchy</sub> | **27** | 22 | 0 | 0 | 0 |
-| 849 | [Mohammad Laadidaoui](https://github.com/Joknaa) <sub>&#64;Joknaa</sub> | **27** | 21 | 0 | 0 | 0 |
-| 850 | [Mohamed Aachour](https://github.com/AACHOURMOHAMED) <sub>&#64;AACHOURMOHAMED</sub> | **27** | 20 | 3 | 0 | 0 |
-| 851 | [Reda](https://github.com/RidaKhaoua) <sub>&#64;RidaKhaoua</sub> | **27** | 11 | 11 | 0 | 0 |
-| 852 | [Soufian Bouktaib](https://github.com/sofexbk) <sub>&#64;sofexbk</sub> | **26** | 24 | 0 | 0 | 0 |
-| 853 | [Yahya Benjdy](https://github.com/yahyabenjdy) <sub>&#64;yahyabenjdy</sub> | **26** | 24 | 0 | 0 | 0 |
+| 836 | [Ayoub MOURADI](https://github.com/ayoubm11) <sub>&#64;ayoubm11</sub> | **29** | 21 | 1 | 0 | 0 |
+| 837 | [Azi Hassan](https://github.com/azihassan) <sub>&#64;azihassan</sub> | **29** | 20 | 4 | 0 | 5 |
+| 838 | [Omar Jabbour](https://github.com/omaarjb) <sub>&#64;omaarjb</sub> | **29** | 20 | 0 | 0 | 0 |
+| 839 | [2nani](https://github.com/ET-TOUNANI) <sub>&#64;ET-TOUNANI</sub> | **29** | 18 | 2 | 0 | 1 |
+| 840 | [khalid a](https://github.com/deveopsgenuis) <sub>&#64;deveopsgenuis</sub> | **29** | 14 | 0 | 0 | 0 |
+| 841 | [Chopen](https://github.com/diouri844) <sub>&#64;diouri844</sub> | **28** | 28 | 0 | 0 | 0 |
+| 842 | [Omar Belkady](https://github.com/usrbinomarbash) <sub>&#64;usrbinomarbash</sub> | **28** | 24 | 1 | 0 | 0 |
+| 843 | [rezzouq mohammed](https://github.com/med-rezzouq) <sub>&#64;med-rezzouq</sub> | **28** | 19 | 7 | 0 | 0 |
+| 844 | [Yass NAT.](https://github.com/TheGlitch1) <sub>&#64;TheGlitch1</sub> | **28** | 14 | 0 | 0 | 1 |
+| 845 | [Soufiane Elkhamlichi](https://github.com/MGSXV) <sub>&#64;MGSXV</sub> | **27** | 24 | 0 | 0 | 0 |
+| 846 | [Zaim](https://github.com/Zaim211) <sub>&#64;Zaim211</sub> | **27** | 23 | 0 | 0 | 0 |
+| 847 | [rechy](https://github.com/relmarrakchy) <sub>&#64;relmarrakchy</sub> | **27** | 22 | 0 | 0 | 0 |
+| 848 | [Mohammad Laadidaoui](https://github.com/Joknaa) <sub>&#64;Joknaa</sub> | **27** | 21 | 0 | 0 | 0 |
+| 849 | [Mohamed Aachour](https://github.com/AACHOURMOHAMED) <sub>&#64;AACHOURMOHAMED</sub> | **27** | 20 | 3 | 0 | 0 |
+| 850 | [Reda](https://github.com/RidaKhaoua) <sub>&#64;RidaKhaoua</sub> | **27** | 11 | 11 | 0 | 0 |
+| 851 | [Soufian Bouktaib](https://github.com/sofexbk) <sub>&#64;sofexbk</sub> | **26** | 24 | 0 | 0 | 0 |
+| 852 | [Yahya Benjdy](https://github.com/yahyabenjdy) <sub>&#64;yahyabenjdy</sub> | **26** | 24 | 0 | 0 | 0 |
+| 853 | [Mohcine FAKIRI](https://github.com/MohcineDev) <sub>&#64;MohcineDev</sub> | **26** | 21 | 0 | 0 | 0 |
 | 854 | [Abderrahim AIT BOUNA](https://github.com/abderrahimJK) <sub>&#64;abderrahimJK</sub> | **26** | 20 | 1 | 0 | 0 |
 | 855 | [Rida Akhsas](https://github.com/rakhsas) <sub>&#64;rakhsas</sub> | **26** | 20 | 2 | 0 | 0 |
 | 856 | [ilyass bzitar](https://github.com/ilyassBZ) <sub>&#64;ilyassBZ</sub> | **26** | 19 | 1 | 0 | 0 |

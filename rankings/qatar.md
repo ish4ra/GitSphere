@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/QA.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/atick-faisal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atick-faisal/Jetpack-Android-Starter"><b>atick-faisal/Jetpack-Android-Starter</b></a><br><sub>Starter code for Android Kotlin Project with Jetpack Compose 🚀</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">44</td>
 <td>Kotlin</td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/codebadger"><b>qcri/codebadger</b></a><br><sub>🦡 codebadger is a containerized Model Context Protocol (MCP) server that gives AI agents and LLMs deep, queryable acce…</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/llmxcpg"><b>qcri/llmxcpg</b></a><br><sub>Source code for LLMxCPG paper</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">26</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -733,16 +733,16 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 2.2k | #8 <a href="https://github.com/Abrar74774/FossFLOW">Abrar74774/FossFLOW</a> |
-| Python | 12 | ████ | 903 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
+| Python | 12 | ████ | 904 | #13 <a href="https://github.com/qcri/codebadger">qcri/codebadger</a> |
 | C++ | 9 | ███ | 2.0k | #1 <a href="https://github.com/Offensive-Panda/ShadowDumper">Offensive-Panda/ShadowDumper</a> |
-| Jupyter Notebook | 8 | ██▋ | 739 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
+| Jupyter Notebook | 8 | ██▋ | 740 | #6 <a href="https://github.com/Samimust/predictive-maintenance">Samimust/predictive-maintenance</a> |
 | JavaScript | 6 | ██ | 617 | #18 <a href="https://github.com/alotaiba/FlyJSONP">alotaiba/FlyJSONP</a> |
 | HTML | 6 | ██ | 535 | #17 <a href="https://github.com/andrewheiss/ath-quarto">andrewheiss/ath-quarto</a> |
 | No language detected | 6 | ██ | 356 | #27 <a href="https://github.com/andrewheiss/ME-GIS">andrewheiss/ME-GIS</a> |
 | R | 5 | █▋ | 398 | #19 <a href="https://github.com/andrewheiss/quarto-wordcount">andrewheiss/quarto-wordcount</a> |
 | Java | 5 | █▋ | 369 | #30 <a href="https://github.com/qcri-social/AIDR">qcri-social/AIDR</a> |
 | C# | 4 | █▍ | 184 | #59 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
-| Kotlin | 3 | █ | 605 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
+| Kotlin | 3 | █ | 606 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
 | PHP | 3 | █ | 146 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 310 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 294 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |

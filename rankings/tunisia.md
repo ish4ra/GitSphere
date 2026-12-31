@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/OussamaMater.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaMater/Laravel-Tips"><b>OussamaMater/Laravel-Tips</b></a><br><sub>Daily Laravel and PHP tips.</sub></td>
-<td align="right"><b>1,307</b></td>
+<td align="right"><b>1,306</b></td>
 <td align="right">100</td>
 <td>Shell</td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/RiadhAdrani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte"><b>RiadhAdrani/slick-portfolio-svelte</b></a><br><sub>Vercel-like style portfolio template for developers.</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">114</td>
 <td>Svelte</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/code_timeline_preview"><b>X-SLAYER/code&#95;timeline&#95;preview</b></a><br><sub>Code Visualizer: Transforming Code into Engaging Visual Timelines</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
@@ -745,7 +745,7 @@
 | Jupyter Notebook | 3 | █▊ | 541 | #47 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #72 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | HTML | 2 | █▏ | 868 | #18 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
-| Svelte | 2 | █▏ | 380 | #52 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
+| Svelte | 2 | █▏ | 379 | #52 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
 | C# | 1 | ▋ | 5.7k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |

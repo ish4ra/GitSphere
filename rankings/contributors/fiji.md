@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/JonGates"><img src="https://avatars.githubusercontent.com/u/6045974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonGates"><b>Jon Gates</b></a><br><sub>&#64;JonGates · 32 followers</sub></td>
+<td><a href="https://github.com/JonGates"><img src="https://avatars.githubusercontent.com/u/6045974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonGates"><b>Jon Gates</b></a><br><sub>&#64;JonGates · 33 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td align="right">1</td>

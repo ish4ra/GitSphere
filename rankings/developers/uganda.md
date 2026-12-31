@@ -793,15 +793,15 @@
 | 159 | [Buyinza David](https://github.com/davidgoodson) <sub>&#64;davidgoodson</sub> | **54** | 36 | <sub>Uganda,Wakiso,Kitende</sub> |
 | 160 | [Arthur Kalule](https://github.com/kalsmic) <sub>&#64;kalsmic</sub> | **53** | 193 | <sub>Uganda</sub> |
 | 161 | [Saidi Mukasa](https://github.com/Saidimukasa) <sub>&#64;Saidimukasa</sub> | **53** | 119 | <sub>Kampala</sub> |
-| 162 | [Isaac Obella](https://github.com/wizlif) <sub>&#64;wizlif</sub> | **53** | 107 | <sub>Uganda</sub> |
-| 163 | [francis Murungi](https://github.com/francis951) <sub>&#64;francis951</sub> | **53** | 64 | <sub>entebbe, Uganda</sub> |
-| 164 | [Buay Kun Gach Deng](https://github.com/buayism) <sub>&#64;buayism</sub> | **53** | 43 | <sub>Kampala</sub> |
-| 165 | [Mugoya Dihfahsih](https://github.com/Dihfahsih1) <sub>&#64;Dihfahsih1</sub> | **52** | 112 | <sub>Kampala, Uganda</sub> |
-| 166 | [Tumusiime Ezra](https://github.com/jet2018) <sub>&#64;jet2018</sub> | **52** | 93 | <sub>Kampala Uganda</sub> |
-| 167 | [Joseph Balikuddembe](https://github.com/baliksjosay) <sub>&#64;baliksjosay</sub> | **52** | 54 | <sub>Kampala, uganda</sub> |
-| 168 | [Abdishakur Abdi Hassan](https://github.com/abdishakur700) <sub>&#64;abdishakur700</sub> | **52** | 20 | <sub>kampala</sub> |
-| 169 | [Mazin Ahmed Ibrahim](https://github.com/mazinahmed2010) <sub>&#64;mazinahmed2010</sub> | **52** | 20 | <sub>Uganda, kiryandongo</sub> |
-| 170 | [Onyancha Chrispinus](https://github.com/MrOnyancha) <sub>&#64;MrOnyancha</sub> | **51** | 124 | <sub>Uganda</sub> |
+| 162 | [francis Murungi](https://github.com/francis951) <sub>&#64;francis951</sub> | **53** | 64 | <sub>entebbe, Uganda</sub> |
+| 163 | [Buay Kun Gach Deng](https://github.com/buayism) <sub>&#64;buayism</sub> | **53** | 43 | <sub>Kampala</sub> |
+| 164 | [Mugoya Dihfahsih](https://github.com/Dihfahsih1) <sub>&#64;Dihfahsih1</sub> | **52** | 112 | <sub>Kampala, Uganda</sub> |
+| 165 | [Tumusiime Ezra](https://github.com/jet2018) <sub>&#64;jet2018</sub> | **52** | 93 | <sub>Kampala Uganda</sub> |
+| 166 | [Joseph Balikuddembe](https://github.com/baliksjosay) <sub>&#64;baliksjosay</sub> | **52** | 54 | <sub>Kampala, uganda</sub> |
+| 167 | [Abdishakur Abdi Hassan](https://github.com/abdishakur700) <sub>&#64;abdishakur700</sub> | **52** | 20 | <sub>kampala</sub> |
+| 168 | [Mazin Ahmed Ibrahim](https://github.com/mazinahmed2010) <sub>&#64;mazinahmed2010</sub> | **52** | 20 | <sub>Uganda, kiryandongo</sub> |
+| 169 | [Onyancha Chrispinus](https://github.com/MrOnyancha) <sub>&#64;MrOnyancha</sub> | **51** | 124 | <sub>Uganda</sub> |
+| 170 | [Isaac Obella](https://github.com/wizlif) <sub>&#64;wizlif</sub> | **51** | 107 | <sub>Uganda</sub> |
 | 171 | [phillipahereza](https://github.com/phillipahereza) <sub>&#64;phillipahereza</sub> | **51** | 50 | <sub>Kampala</sub> |
 | 172 | [Leader Ruvuna](https://github.com/leaderruvuna) <sub>&#64;leaderruvuna</sub> | **51** | 10 | <sub>kampala</sub> |
 | 173 | [Ambrose Alanda](https://github.com/Aurits) <sub>&#64;Aurits</sub> | **51** | 4 | <sub>Kampala, Uganda</sub> |
@@ -966,17 +966,17 @@
 | 324 | [nasasiraarnold2](https://github.com/nasasiraarnold2) <sub>&#64;nasasiraarnold2</sub> | **32** | 18 | <sub>kampala</sub> |
 | 325 | [Pkasemer](https://github.com/pkasemer) <sub>&#64;pkasemer</sub> | **31** | 249 | <sub>Uganda</sub> |
 | 326 | [Dr. Abiira Nathan](https://github.com/abiiranathan) <sub>&#64;abiiranathan</sub> | **31** | 198 | <sub>Uganda</sub> |
-| 327 | [Armstrong Muhwezi](https://github.com/armstrongsouljah) <sub>&#64;armstrongsouljah</sub> | **31** | 89 | <sub>Kampala, Uganda</sub> |
-| 328 | [Yusuf Nviiri](https://github.com/yusufnviiri) <sub>&#64;yusufnviiri</sub> | **31** | 83 | <sub>Kampala-Uganda</sub> |
-| 329 | [Stewart Muhanuzi](https://github.com/stewartmuhanuzi) <sub>&#64;stewartmuhanuzi</sub> | **31** | 73 | <sub>Kampala, Uganda</sub> |
-| 330 | [Daniel Kigozi](https://github.com/Daniel-Kigozi) <sub>&#64;Daniel-Kigozi</sub> | **31** | 62 | <sub>Kampala- Uganda</sub> |
-| 331 | [Kasule John Trevor](https://github.com/Kasuletrevor) <sub>&#64;Kasuletrevor</sub> | **31** | 35 | <sub>Kampala, Uganda</sub> |
-| 332 | [Runyenyesa Lincon](https://github.com/Runyenyesa) <sub>&#64;Runyenyesa</sub> | **31** | 35 | <sub>uganda</sub> |
-| 333 | [muhwezi Jerald](https://github.com/androidcode33) <sub>&#64;androidcode33</sub> | **31** | 34 | <sub>kampala</sub> |
-| 334 | [Ainebyona Abubaker](https://github.com/kenbaker-gif) <sub>&#64;kenbaker-gif</sub> | **31** | 13 | <sub>Uganda</sub> |
-| 335 | [Aretha Kebirungi](https://github.com/akebi) <sub>&#64;akebi</sub> | **31** | 5 | <sub>Kampala, Uganda</sub> |
-| 336 | [ottojoash](https://github.com/ottojoash) <sub>&#64;ottojoash</sub> | **30** | 135 | <sub>kampala</sub> |
-| 337 | [Epaphradito Lugayavu](https://github.com/Paphra) <sub>&#64;Paphra</sub> | **30** | 110 | <sub>Entebbe, Uganda</sub> |
+| 327 | [Epaphradito Lugayavu](https://github.com/Paphra) <sub>&#64;Paphra</sub> | **31** | 110 | <sub>Entebbe, Uganda</sub> |
+| 328 | [Armstrong Muhwezi](https://github.com/armstrongsouljah) <sub>&#64;armstrongsouljah</sub> | **31** | 89 | <sub>Kampala, Uganda</sub> |
+| 329 | [Yusuf Nviiri](https://github.com/yusufnviiri) <sub>&#64;yusufnviiri</sub> | **31** | 83 | <sub>Kampala-Uganda</sub> |
+| 330 | [Stewart Muhanuzi](https://github.com/stewartmuhanuzi) <sub>&#64;stewartmuhanuzi</sub> | **31** | 73 | <sub>Kampala, Uganda</sub> |
+| 331 | [Daniel Kigozi](https://github.com/Daniel-Kigozi) <sub>&#64;Daniel-Kigozi</sub> | **31** | 62 | <sub>Kampala- Uganda</sub> |
+| 332 | [Kasule John Trevor](https://github.com/Kasuletrevor) <sub>&#64;Kasuletrevor</sub> | **31** | 35 | <sub>Kampala, Uganda</sub> |
+| 333 | [Runyenyesa Lincon](https://github.com/Runyenyesa) <sub>&#64;Runyenyesa</sub> | **31** | 35 | <sub>uganda</sub> |
+| 334 | [muhwezi Jerald](https://github.com/androidcode33) <sub>&#64;androidcode33</sub> | **31** | 34 | <sub>kampala</sub> |
+| 335 | [Ainebyona Abubaker](https://github.com/kenbaker-gif) <sub>&#64;kenbaker-gif</sub> | **31** | 13 | <sub>Uganda</sub> |
+| 336 | [Aretha Kebirungi](https://github.com/akebi) <sub>&#64;akebi</sub> | **31** | 5 | <sub>Kampala, Uganda</sub> |
+| 337 | [ottojoash](https://github.com/ottojoash) <sub>&#64;ottojoash</sub> | **30** | 135 | <sub>kampala</sub> |
 | 338 | [Rumbiiha swaibu](https://github.com/swaibat) <sub>&#64;swaibat</sub> | **30** | 110 | <sub>Uganda</sub> |
 | 339 | [Badru Ndawula](https://github.com/PrinceBadru) <sub>&#64;PrinceBadru</sub> | **30** | 88 | <sub>Uganda, Kampala</sub> |
 | 340 | [Wabweni Brian](https://github.com/WabweniBrian) <sub>&#64;WabweniBrian</sub> | **30** | 83 | <sub>Uganda, Kampala</sub> |
@@ -1358,46 +1358,46 @@
 | 708 | [Ntuuwa Francis](https://github.com/Ntuuwafrancis) <sub>&#64;Ntuuwafrancis</sub> | **16** | 20 | <sub>Kampala, UGANDA</sub> |
 | 709 | [Vicent](https://github.com/muhindovicent) <sub>&#64;muhindovicent</sub> | **16** | 18 | <sub>Kampala</sub> |
 | 710 | [Godson Akampurira](https://github.com/GodsonAkampurira) <sub>&#64;GodsonAkampurira</sub> | **16** | 17 | <sub>Uganda</sub> |
-| 711 | [Othieno Simon](https://github.com/Othie12) <sub>&#64;Othie12</sub> | **16** | 17 | <sub>Uganda, Kampala</sub> |
-| 712 | [Awil](https://github.com/Barkhad-Awil) <sub>&#64;Barkhad-Awil</sub> | **16** | 14 | <sub>Kampala, Uganda</sub> |
-| 713 | [ANDREW ATEGEKA](https://github.com/Andrew-ze) <sub>&#64;Andrew-ze</sub> | **16** | 13 | <sub>Kampala, Uganda</sub> |
-| 714 | [rexakiiki](https://github.com/RaymondAkiiki) <sub>&#64;RaymondAkiiki</sub> | **16** | 7 | <sub>Uganda</sub> |
-| 715 | [Jesca Birungi](https://github.com/jessybiru) <sub>&#64;jessybiru</sub> | **16** | 6 | <sub>Kampala, Uganda</sub> |
-| 716 | [ekabotdev](https://github.com/ekabotdev) <sub>&#64;ekabotdev</sub> | **16** | 3 | <sub>Kampala Uganda</sub> |
-| 717 | [Grace Nakazibwe](https://github.com/Nakazibwe) <sub>&#64;Nakazibwe</sub> | **16** | 1 | <sub>Kampala</sub> |
-| 718 | [Nicholas Masete](https://github.com/masete) <sub>&#64;masete</sub> | **15** | 180 | <sub>Kampala, Uganda</sub> |
-| 719 | [Maku Gideon](https://github.com/gideon-tech) <sub>&#64;gideon-tech</sub> | **15** | 155 | <sub>Kampala</sub> |
-| 720 | [Samuel Okellogum](https://github.com/samuelokellogum) <sub>&#64;samuelokellogum</sub> | **15** | 153 | <sub>Kampala, Uganda</sub> |
-| 721 | [Edmond Atto](https://github.com/edmondatto) <sub>&#64;edmondatto</sub> | **15** | 105 | <sub>Kampala</sub> |
-| 722 | [Jack Mwisa](https://github.com/JackMwisa) <sub>&#64;JackMwisa</sub> | **15** | 105 | <sub>Kampala</sub> |
-| 723 | [jwnasambu](https://github.com/jwnasambu) <sub>&#64;jwnasambu</sub> | **15** | 100 | <sub>Uganda</sub> |
-| 724 | [Ssali Benjamin](https://github.com/BenziDarwin) <sub>&#64;BenziDarwin</sub> | **15** | 94 | <sub>Uganda</sub> |
-| 725 | [Afani Martin](https://github.com/afanimartin) <sub>&#64;afanimartin</sub> | **15** | 92 | <sub>Kampala, Uganda</sub> |
-| 726 | [Joseph Ssenyange](https://github.com/jssenyange) <sub>&#64;jssenyange</sub> | **15** | 88 | <sub>Kampala, Uganda</sub> |
-| 727 | [Zziwa Raymond Ian](https://github.com/RaymondZziwa) <sub>&#64;RaymondZziwa</sub> | **15** | 88 | <sub>Kampala, Uganda</sub> |
-| 728 | [Alex Nkusi](https://github.com/shyakaster) <sub>&#64;shyakaster</sub> | **15** | 83 | <sub>Uganda</sub> |
-| 729 | [KeithMuwanguzi](https://github.com/KeithMuwanguzi) <sub>&#64;KeithMuwanguzi</sub> | **15** | 67 | <sub>Mbarara Uganda</sub> |
-| 730 | [Michael Wali](https://github.com/walimike) <sub>&#64;walimike</sub> | **15** | 65 | <sub>Kampala, Uganda</sub> |
+| 711 | [Awil](https://github.com/Barkhad-Awil) <sub>&#64;Barkhad-Awil</sub> | **16** | 14 | <sub>Kampala, Uganda</sub> |
+| 712 | [ANDREW ATEGEKA](https://github.com/Andrew-ze) <sub>&#64;Andrew-ze</sub> | **16** | 13 | <sub>Kampala, Uganda</sub> |
+| 713 | [rexakiiki](https://github.com/RaymondAkiiki) <sub>&#64;RaymondAkiiki</sub> | **16** | 7 | <sub>Uganda</sub> |
+| 714 | [Jesca Birungi](https://github.com/jessybiru) <sub>&#64;jessybiru</sub> | **16** | 6 | <sub>Kampala, Uganda</sub> |
+| 715 | [ekabotdev](https://github.com/ekabotdev) <sub>&#64;ekabotdev</sub> | **16** | 3 | <sub>Kampala Uganda</sub> |
+| 716 | [Grace Nakazibwe](https://github.com/Nakazibwe) <sub>&#64;Nakazibwe</sub> | **16** | 1 | <sub>Kampala</sub> |
+| 717 | [Nicholas Masete](https://github.com/masete) <sub>&#64;masete</sub> | **15** | 180 | <sub>Kampala, Uganda</sub> |
+| 718 | [Maku Gideon](https://github.com/gideon-tech) <sub>&#64;gideon-tech</sub> | **15** | 155 | <sub>Kampala</sub> |
+| 719 | [Samuel Okellogum](https://github.com/samuelokellogum) <sub>&#64;samuelokellogum</sub> | **15** | 153 | <sub>Kampala, Uganda</sub> |
+| 720 | [Edmond Atto](https://github.com/edmondatto) <sub>&#64;edmondatto</sub> | **15** | 105 | <sub>Kampala</sub> |
+| 721 | [Jack Mwisa](https://github.com/JackMwisa) <sub>&#64;JackMwisa</sub> | **15** | 105 | <sub>Kampala</sub> |
+| 722 | [jwnasambu](https://github.com/jwnasambu) <sub>&#64;jwnasambu</sub> | **15** | 100 | <sub>Uganda</sub> |
+| 723 | [Ssali Benjamin](https://github.com/BenziDarwin) <sub>&#64;BenziDarwin</sub> | **15** | 94 | <sub>Uganda</sub> |
+| 724 | [Afani Martin](https://github.com/afanimartin) <sub>&#64;afanimartin</sub> | **15** | 92 | <sub>Kampala, Uganda</sub> |
+| 725 | [Joseph Ssenyange](https://github.com/jssenyange) <sub>&#64;jssenyange</sub> | **15** | 88 | <sub>Kampala, Uganda</sub> |
+| 726 | [Zziwa Raymond Ian](https://github.com/RaymondZziwa) <sub>&#64;RaymondZziwa</sub> | **15** | 88 | <sub>Kampala, Uganda</sub> |
+| 727 | [Alex Nkusi](https://github.com/shyakaster) <sub>&#64;shyakaster</sub> | **15** | 83 | <sub>Uganda</sub> |
+| 728 | [KeithMuwanguzi](https://github.com/KeithMuwanguzi) <sub>&#64;KeithMuwanguzi</sub> | **15** | 67 | <sub>Mbarara Uganda</sub> |
+| 729 | [Michael Wali](https://github.com/walimike) <sub>&#64;walimike</sub> | **15** | 65 | <sub>Kampala, Uganda</sub> |
+| 730 | [Makabugo Fahad](https://github.com/fahadmak) <sub>&#64;fahadmak</sub> | **15** | 62 | <sub>kampala</sub> |
 | 731 | [Watuulo Richard](https://github.com/Watuulo-Richard) <sub>&#64;Watuulo-Richard</sub> | **15** | 58 | <sub>Kireka, Kampala-Uganda</sub> |
-| 732 | [Geoffrey Kateregga](https://github.com/kateregga1) <sub>&#64;kateregga1</sub> | **15** | 50 | <sub>Kampala, Uganda</sub> |
-| 733 | [peter walugembe](https://github.com/peterwade153) <sub>&#64;peterwade153</sub> | **15** | 50 | <sub>kampala Uganda</sub> |
-| 734 | [the&#95;marvite](https://github.com/kafukoM) <sub>&#64;kafukoM</sub> | **15** | 49 | <sub>Uganda</sub> |
-| 735 | [Samuel Sekiwere](https://github.com/sekiskylink) <sub>&#64;sekiskylink</sub> | **15** | 49 | <sub>Kampala Uganda</sub> |
-| 736 | [Kalibbala Johnson](https://github.com/kalibbalajohnson) <sub>&#64;kalibbalajohnson</sub> | **15** | 46 | <sub>Kampala,Uganda</sub> |
-| 737 | [Edyelu Andrew](https://github.com/edyeluandrew) <sub>&#64;edyeluandrew</sub> | **15** | 43 | <sub>Kabale , uganda</sub> |
-| 738 | [Mark Turyahabwa](https://github.com/MarkTLite) <sub>&#64;MarkTLite</sub> | **15** | 41 | <sub>Kampala-Uganda</sub> |
-| 739 | [Aaron Muzira](https://github.com/aaronkaddu) <sub>&#64;aaronkaddu</sub> | **15** | 40 | <sub>Uganda</sub> |
-| 740 | [Joshua Odaga](https://github.com/odaga) <sub>&#64;odaga</sub> | **15** | 39 | <sub>Kampala, Uganda</sub> |
-| 741 | [Patrick Alvin Luwum](https://github.com/pluwum) <sub>&#64;pluwum</sub> | **15** | 38 | <sub>Kampala, Uganda</sub> |
-| 742 | [NABASA ISAAC](https://github.com/nabasaisaac) <sub>&#64;nabasaisaac</sub> | **15** | 34 | <sub>MUKONO - UGANDA</sub> |
-| 743 | [RachaelNantale](https://github.com/RachaelNantale) <sub>&#64;RachaelNantale</sub> | **15** | 33 | <sub>Uganda</sub> |
-| 744 | [Kimbugwe Simon Peter](https://github.com/kimbugp) <sub>&#64;kimbugp</sub> | **15** | 31 | <sub>Kampala, Uganda</sub> |
-| 745 | [Barisigara Adrian Paul](https://github.com/padrian) <sub>&#64;padrian</sub> | **15** | 28 | <sub>Uganda, Kampala</sub> |
-| 746 | [Bukenya Lukman](https://github.com/BukenyaLukman) <sub>&#64;BukenyaLukman</sub> | **15** | 27 | <sub>Uganda</sub> |
-| 747 | [Lumu Patrick](https://github.com/Njagalavibe) <sub>&#64;Njagalavibe</sub> | **15** | 27 | <sub>kampala,Uganda</sub> |
-| 748 | [Moses Bomera](https://github.com/MosesBomera) <sub>&#64;MosesBomera</sub> | **15** | 25 | <sub>Uganda</sub> |
-| 749 | [Sheilla Mirembe](https://github.com/shayella) <sub>&#64;shayella</sub> | **15** | 23 | <sub>Kampala, Uganda</sub> |
-| 750 | [Olal David Holifield](https://github.com/dolal1) <sub>&#64;dolal1</sub> | **15** | 22 | <sub>Kampala, Uganda</sub> |
+| 732 | [Herbert Bruno Oketa Yot](https://github.com/herbertUG) <sub>&#64;herbertUG</sub> | **15** | 57 | <sub>Kampala, UG</sub> |
+| 733 | [Geoffrey Kateregga](https://github.com/kateregga1) <sub>&#64;kateregga1</sub> | **15** | 50 | <sub>Kampala, Uganda</sub> |
+| 734 | [peter walugembe](https://github.com/peterwade153) <sub>&#64;peterwade153</sub> | **15** | 50 | <sub>kampala Uganda</sub> |
+| 735 | [the&#95;marvite](https://github.com/kafukoM) <sub>&#64;kafukoM</sub> | **15** | 49 | <sub>Uganda</sub> |
+| 736 | [Samuel Sekiwere](https://github.com/sekiskylink) <sub>&#64;sekiskylink</sub> | **15** | 49 | <sub>Kampala Uganda</sub> |
+| 737 | [Kalibbala Johnson](https://github.com/kalibbalajohnson) <sub>&#64;kalibbalajohnson</sub> | **15** | 46 | <sub>Kampala,Uganda</sub> |
+| 738 | [Edyelu Andrew](https://github.com/edyeluandrew) <sub>&#64;edyeluandrew</sub> | **15** | 43 | <sub>Kabale , uganda</sub> |
+| 739 | [Mark Turyahabwa](https://github.com/MarkTLite) <sub>&#64;MarkTLite</sub> | **15** | 41 | <sub>Kampala-Uganda</sub> |
+| 740 | [Aaron Muzira](https://github.com/aaronkaddu) <sub>&#64;aaronkaddu</sub> | **15** | 40 | <sub>Uganda</sub> |
+| 741 | [Joshua Odaga](https://github.com/odaga) <sub>&#64;odaga</sub> | **15** | 39 | <sub>Kampala, Uganda</sub> |
+| 742 | [Patrick Alvin Luwum](https://github.com/pluwum) <sub>&#64;pluwum</sub> | **15** | 38 | <sub>Kampala, Uganda</sub> |
+| 743 | [NABASA ISAAC](https://github.com/nabasaisaac) <sub>&#64;nabasaisaac</sub> | **15** | 34 | <sub>MUKONO - UGANDA</sub> |
+| 744 | [RachaelNantale](https://github.com/RachaelNantale) <sub>&#64;RachaelNantale</sub> | **15** | 33 | <sub>Uganda</sub> |
+| 745 | [Kimbugwe Simon Peter](https://github.com/kimbugp) <sub>&#64;kimbugp</sub> | **15** | 31 | <sub>Kampala, Uganda</sub> |
+| 746 | [Barisigara Adrian Paul](https://github.com/padrian) <sub>&#64;padrian</sub> | **15** | 28 | <sub>Uganda, Kampala</sub> |
+| 747 | [Bukenya Lukman](https://github.com/BukenyaLukman) <sub>&#64;BukenyaLukman</sub> | **15** | 27 | <sub>Uganda</sub> |
+| 748 | [Lumu Patrick](https://github.com/Njagalavibe) <sub>&#64;Njagalavibe</sub> | **15** | 27 | <sub>kampala,Uganda</sub> |
+| 749 | [Moses Bomera](https://github.com/MosesBomera) <sub>&#64;MosesBomera</sub> | **15** | 25 | <sub>Uganda</sub> |
+| 750 | [Sheilla Mirembe](https://github.com/shayella) <sub>&#64;shayella</sub> | **15** | 23 | <sub>Kampala, Uganda</sub> |
 
 </details>
 
@@ -1406,256 +1406,256 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Eugene-Olok](https://github.com/Eugene-Olok) <sub>&#64;Eugene-Olok</sub> | **15** | 21 | <sub>Uganda</sub> |
-| 752 | [Peter](https://github.com/peter-geek) <sub>&#64;peter-geek</sub> | **15** | 21 | <sub>Kampala, Uganda</sub> |
-| 753 | [Kayiwa Rahim](https://github.com/kayiwarahim) <sub>&#64;kayiwarahim</sub> | **15** | 19 | <sub>Uganda</sub> |
-| 754 | [Chris Duma](https://github.com/chrisduma) <sub>&#64;chrisduma</sub> | **15** | 11 | <sub>Kampala, Uganda</sub> |
-| 755 | [code95](https://github.com/lua12dev) <sub>&#64;lua12dev</sub> | **15** | 11 | <sub>Kampala</sub> |
-| 756 | [Joseph Charles Mugabi](https://github.com/jcmugabi) <sub>&#64;jcmugabi</sub> | **15** | 10 | <sub>Kampala, Uganda</sub> |
-| 757 | [Nkuke Henry](https://github.com/nkukehenry) <sub>&#64;nkukehenry</sub> | **15** | 10 | <sub>Kampala,Uganda</sub> |
-| 758 | [NUWAGABA PRINCE AUBREY](https://github.com/PrinceAubrey65) <sub>&#64;PrinceAubrey65</sub> | **15** | 8 | <sub>Uganda</sub> |
-| 759 | [Stuart](https://github.com/stuartmuyambi) <sub>&#64;stuartmuyambi</sub> | **15** | 8 | <sub>Kampala, Uganda.</sub> |
-| 760 | [Muhumuza Deus.M.](https://github.com/MDeus-ai) <sub>&#64;MDeus-ai</sub> | **15** | 6 | <sub>Kampala, Uganda</sub> |
-| 761 | [Niringiye](https://github.com/RogthatSinatra) <sub>&#64;RogthatSinatra</sub> | **15** | 6 | <sub>Kampala, Uganda</sub> |
-| 762 | [Tracy Paula](https://github.com/tracy8paula) <sub>&#64;tracy8paula</sub> | **15** | 6 | <sub>Kampala, Uganda</sub> |
-| 763 | [KAYESU RITAH](https://github.com/KAYESU) <sub>&#64;KAYESU</sub> | **15** | 5 | <sub>Kampala - Uganda</sub> |
-| 764 | [erickssagala](https://github.com/erickssagala) <sub>&#64;erickssagala</sub> | **15** | 4 | <sub>Kampala UG</sub> |
-| 765 | [Gibbs H. Akena](https://github.com/ghakena) <sub>&#64;ghakena</sub> | **15** | 4 | <sub>Kampala, Uganda</sub> |
-| 766 | [Dambi Stuart](https://github.com/StuartDambi) <sub>&#64;StuartDambi</sub> | **14** | 97 | <sub>Kampala, Uganda</sub> |
-| 767 | [8pro](https://github.com/Mechack08) <sub>&#64;Mechack08</sub> | **14** | 92 | <sub>Kampala, Uganda</sub> |
-| 768 | [ARTHUR KYAMBADDE](https://github.com/arthurkyambadde) <sub>&#64;arthurkyambadde</sub> | **14** | 91 | <sub>kampala, Uganda</sub> |
-| 769 | [Andama Ezra](https://github.com/andamagodwin) <sub>&#64;andamagodwin</sub> | **14** | 87 | <sub>Entebbe, Uganda</sub> |
-| 770 | [Jerry Laruba Festus](https://github.com/IamLRBA) <sub>&#64;IamLRBA</sub> | **14** | 86 | <sub>Uganda</sub> |
-| 771 | [Dalmas Otieno](https://github.com/DaliDalmas) <sub>&#64;DaliDalmas</sub> | **14** | 85 | <sub>Kampala, Uganda</sub> |
-| 772 | [Nehemie Zikama](https://github.com/Zikama) <sub>&#64;Zikama</sub> | **14** | 80 | <sub>Kampala/Uganda</sub> |
-| 773 | [Junior Lawrence Kibirige](https://github.com/juniorkibirige) <sub>&#64;juniorkibirige</sub> | **14** | 78 | <sub>Uganda</sub> |
-| 774 | [Seremba Patrick](https://github.com/Seremba) <sub>&#64;Seremba</sub> | **14** | 70 | <sub>Kampala, Uganda</sub> |
-| 775 | [Okalany Daniel](https://github.com/dokalanyi) <sub>&#64;dokalanyi</sub> | **14** | 68 | <sub>Kampala, Uganda</sub> |
-| 776 | [Mwanje Ronnie](https://github.com/mwanjeronie) <sub>&#64;mwanjeronie</sub> | **14** | 65 | <sub>Uganda, Kampala</sub> |
-| 777 | [Clovis Atiki](https://github.com/realclovisworld) <sub>&#64;realclovisworld</sub> | **14** | 63 | <sub>uganda</sub> |
-| 778 | [Miiro Ashirafu](https://github.com/ashirafumiiro) <sub>&#64;ashirafumiiro</sub> | **14** | 62 | <sub>Kampala, Uganda</sub> |
-| 779 | [Julie Nakawesi](https://github.com/juliesuarez) <sub>&#64;juliesuarez</sub> | **14** | 62 | <sub>Uganda</sub> |
-| 780 | [Muhumuza Fortune](https://github.com/Fortune-Muhumuza) <sub>&#64;Fortune-Muhumuza</sub> | **14** | 59 | <sub>Uganda</sub> |
-| 781 | [Kokole Ismail](https://github.com/kokole12) <sub>&#64;kokole12</sub> | **14** | 55 | <sub>kampala uganda</sub> |
-| 782 | [Bruno Nicholas Sserunkuma](https://github.com/BrunoNicholas) <sub>&#64;BrunoNicholas</sub> | **14** | 50 | <sub>Kampala - Uganda</sub> |
-| 783 | [Balirwa Alvin Daniel](https://github.com/balirwaalvin) <sub>&#64;balirwaalvin</sub> | **14** | 48 | <sub>UGANDA</sub> |
-| 784 | [Asianzu Henry Duncan](https://github.com/asianzuhenry) <sub>&#64;asianzuhenry</sub> | **14** | 45 | <sub>Kampala, Uganda</sub> |
-| 785 | [Kuteesa Joash](https://github.com/Joshkovu) <sub>&#64;Joshkovu</sub> | **14** | 45 | <sub>uganda</sub> |
-| 786 | [Ariyo](https://github.com/AriyoX) <sub>&#64;AriyoX</sub> | **14** | 43 | <sub>Kampala, Uganda</sub> |
-| 787 | [Ronnie](https://github.com/littlephild) <sub>&#64;littlephild</sub> | **14** | 42 | <sub>Uganda</sub> |
-| 788 | [Yonah Byarugaba](https://github.com/yonahgraphics) <sub>&#64;yonahgraphics</sub> | **14** | 42 | <sub>Uganda</sub> |
-| 789 | [Muzoora Barnabas](https://github.com/MuzooraBarnabas) <sub>&#64;MuzooraBarnabas</sub> | **14** | 41 | <sub>Uganda</sub> |
-| 790 | [Kimera Moses](https://github.com/KimeraMoses) <sub>&#64;KimeraMoses</sub> | **14** | 40 | <sub>Kampala - Uganda</sub> |
-| 791 | [Peter](https://github.com/AmanyaPeter) <sub>&#64;AmanyaPeter</sub> | **14** | 29 | <sub>Mbarara, Uganda</sub> |
-| 792 | [Peter Bamuhigire](https://github.com/peterbamuhigire) <sub>&#64;peterbamuhigire</sub> | **14** | 29 | <sub>Kampala, Uganda</sub> |
-| 793 | [Mugambagye Phillip](https://github.com/phillipklaus) <sub>&#64;phillipklaus</sub> | **14** | 29 | <sub>Kampala, Uganda</sub> |
-| 794 | [devenFeta](https://github.com/devenEden) <sub>&#64;devenEden</sub> | **14** | 26 | <sub>Kampala Uganda</sub> |
-| 795 | [Oston Code Cypher](https://github.com/KasiitaTimothy) <sub>&#64;KasiitaTimothy</sub> | **14** | 23 | <sub>Uganda</sub> |
-| 796 | [bogeresiraje](https://github.com/bogeresiraje) <sub>&#64;bogeresiraje</sub> | **14** | 21 | <sub>Kampala, Uganda</sub> |
-| 797 | [Emmanuel Obua](https://github.com/EmmanuelObua) <sub>&#64;EmmanuelObua</sub> | **14** | 21 | <sub>Kampala, Uganda</sub> |
-| 798 | [Patricia Rhoda Nekesa](https://github.com/PatriciaNekesa) <sub>&#64;PatriciaNekesa</sub> | **14** | 20 | <sub>Uganda</sub> |
-| 799 | [shdrach obbo](https://github.com/shadrach4) <sub>&#64;shadrach4</sub> | **14** | 17 | <sub>Uganda</sub> |
-| 800 | [Gabula pius](https://github.com/devpius) <sub>&#64;devpius</sub> | **14** | 16 | <sub>Uganda</sub> |
-| 801 | [RWOTHOMIO EVANS .E.](https://github.com/Dev-Rwoth) <sub>&#64;Dev-Rwoth</sub> | **14** | 15 | <sub>Kampala Uganda</sub> |
-| 802 | [Ntwali Raymond](https://github.com/ntwali8) <sub>&#64;ntwali8</sub> | **14** | 13 | <sub>Kampala, Uganda</sub> |
-| 803 | [Asiimwe](https://github.com/paulasiimwe) <sub>&#64;paulasiimwe</sub> | **14** | 3 | <sub>Kamplala, Uganda</sub> |
-| 804 | [ProSEIT](https://github.com/proseitdev) <sub>&#64;proseitdev</sub> | **14** | 0 | <sub>Kampala, Uganda</sub> |
-| 805 | [Sumic IT Solutions Ltd](https://github.com/SumicITSolutionsLtd) <sub>&#64;SumicITSolutionsLtd</sub> | **14** | 0 | <sub>Kampala-Uganda</sub> |
-| 806 | [Isaac Ssemugenyi](https://github.com/isaacssemugenyi) <sub>&#64;isaacssemugenyi</sub> | **13** | 183 | <sub>Uganda</sub> |
-| 807 | [Charles Olupot](https://github.com/carapai) <sub>&#64;carapai</sub> | **13** | 142 | <sub>Uganda</sub> |
-| 808 | [Matembu Emmanuel Dominic](https://github.com/Emmanuel-Dominic) <sub>&#64;Emmanuel-Dominic</sub> | **13** | 93 | <sub>Kampala, Uganda</sub> |
-| 809 | [Jonathan Mark Mwigo](https://github.com/infinite-dev22) <sub>&#64;infinite-dev22</sub> | **13** | 92 | <sub>Uganda</sub> |
-| 810 | [Edrisa A. Turay](https://github.com/edrisaturay) <sub>&#64;edrisaturay</sub> | **13** | 82 | <sub>Uganda</sub> |
-| 811 | [Vaniah Christian](https://github.com/Vaniahchristian) <sub>&#64;Vaniahchristian</sub> | **13** | 74 | <sub>Kampala Uganda</sub> |
-| 812 | [Jonathan Mukiibi](https://github.com/jmukiibi) <sub>&#64;jmukiibi</sub> | **13** | 73 | <sub>Kampala, Uganda</sub> |
-| 813 | [MUSASIZI FRANCIS](https://github.com/musasizifrancis) <sub>&#64;musasizifrancis</sub> | **13** | 73 | <sub>uganda</sub> |
-| 814 | [Wangutuai Arshton](https://github.com/wang-arshton256) <sub>&#64;wang-arshton256</sub> | **13** | 72 | <sub>Kampala, Uganda</sub> |
-| 815 | [Josephkagimu1](https://github.com/Josephkagimu1) <sub>&#64;Josephkagimu1</sub> | **13** | 69 | <sub>Uganda</sub> |
-| 816 | [Emmanuel Columbus Mugenyi](https://github.com/mugenyie) <sub>&#64;mugenyie</sub> | **13** | 68 | <sub>Uganda</sub> |
-| 817 | [Fredrick Narsh Chiluba](https://github.com/FredrickNarshChiluba) <sub>&#64;FredrickNarshChiluba</sub> | **13** | 67 | <sub>Kampala, Uganda</sub> |
-| 818 | [walugembe expedicto](https://github.com/Billy004) <sub>&#64;Billy004</sub> | **13** | 65 | <sub>Entebbe,Uganda</sub> |
-| 819 | [Bishar Abdinur Mohamed](https://github.com/bisharr) <sub>&#64;bisharr</sub> | **13** | 65 | <sub>Kampala,Uganda</sub> |
-| 820 | [Murtaza Husain](https://github.com/murtaza52) <sub>&#64;murtaza52</sub> | **13** | 62 | <sub>Kampala, Uganda</sub> |
-| 821 | [Martin Wandera](https://github.com/Wandera-Martin) <sub>&#64;Wandera-Martin</sub> | **13** | 61 | <sub>Kampala, Uganda</sub> |
-| 822 | [ALINDA Fortunate](https://github.com/alindafortunate) <sub>&#64;alindafortunate</sub> | **13** | 60 | <sub>Uganda</sub> |
-| 823 | [Abdiaziz Jama](https://github.com/Abdiaziz-Jama1) <sub>&#64;Abdiaziz-Jama1</sub> | **13** | 55 | <sub>Uganda</sub> |
-| 824 | [Moses Peter](https://github.com/lllmoseslll) <sub>&#64;lllmoseslll</sub> | **13** | 45 | <sub>Kampala, Uganda</sub> |
-| 825 | [Mutungi Ian](https://github.com/Mutungi) <sub>&#64;Mutungi</sub> | **13** | 45 | <sub>Kampala Uganda</sub> |
-| 826 | [Phillip Samuel K.](https://github.com/pintert3) <sub>&#64;pintert3</sub> | **13** | 45 | <sub>Kampala, Uganda</sub> |
-| 827 | [Mubarak Wantimba](https://github.com/vantsmoubaraq) <sub>&#64;vantsmoubaraq</sub> | **13** | 45 | <sub>Kampala, Uganda</sub> |
-| 828 | [NY Henry](https://github.com/NY-Henry) <sub>&#64;NY-Henry</sub> | **13** | 43 | <sub>UGANDA</sub> |
-| 829 | [Matovu](https://github.com/Mwamitovi) <sub>&#64;Mwamitovi</sub> | **13** | 42 | <sub>Kampala, Uganda, East-Africa</sub> |
-| 830 | [Mukasa Matthew](https://github.com/Mukasa-Matthew) <sub>&#64;Mukasa-Matthew</sub> | **13** | 41 | <sub>uganda</sub> |
-| 831 | [Martina Alinda](https://github.com/martinapinky) <sub>&#64;martinapinky</sub> | **13** | 40 | <sub>Kampala, Uganda</sub> |
-| 832 | [j-wzr](https://github.com/J-wzr) <sub>&#64;J-wzr</sub> | **13** | 36 | <sub>Kampala Uganda</sub> |
-| 833 | [Namubiru Rose](https://github.com/Rosevisuals) <sub>&#64;Rosevisuals</sub> | **13** | 36 | <sub>Kampala,Uganda</sub> |
-| 834 | [Aturiheihi Blendon](https://github.com/AturiheihiBlendon) <sub>&#64;AturiheihiBlendon</sub> | **13** | 35 | <sub>kampala uganda</sub> |
-| 835 | [NoobZcoder](https://github.com/noobzcoder) <sub>&#64;noobzcoder</sub> | **13** | 35 | <sub>Uganda</sub> |
-| 836 | [Munyijwok James Alala](https://github.com/munji74) <sub>&#64;munji74</sub> | **13** | 31 | <sub>Kampala, Uganda</sub> |
-| 837 | [Robert Muwanga](https://github.com/robertmuwanga) <sub>&#64;robertmuwanga</sub> | **13** | 28 | <sub>Kampala Uganda</sub> |
-| 838 | [Amos Mugabi](https://github.com/Amos-Mugabi) <sub>&#64;Amos-Mugabi</sub> | **13** | 22 | <sub>Kampala,Uganda</sub> |
-| 839 | [Kabunga Charles](https://github.com/charlesk513) <sub>&#64;charlesk513</sub> | **13** | 22 | <sub>Mbarara district, Uganda</sub> |
-| 840 | [Abdu Ssekalala](https://github.com/assekalala) <sub>&#64;assekalala</sub> | **13** | 21 | <sub>Uganda</sub> |
-| 841 | [Owor Yoakim](https://github.com/oworyoakim) <sub>&#64;oworyoakim</sub> | **13** | 21 | <sub>Uganda</sub> |
-| 842 | [Mugaba Ashiraf](https://github.com/Arsey-Tracy) <sub>&#64;Arsey-Tracy</sub> | **13** | 20 | <sub>Kampala, Uganda</sub> |
-| 843 | [Kyomuhendo Milliam](https://github.com/kyomuhendo2) <sub>&#64;kyomuhendo2</sub> | **13** | 19 | <sub>Arua city, Uganda</sub> |
-| 844 | [Samson Neyo Obur](https://github.com/SamsonNeyo) <sub>&#64;SamsonNeyo</sub> | **13** | 19 | <sub>Uganda</sub> |
-| 845 | [Logan Smith](https://github.com/lstarrsmith) <sub>&#64;lstarrsmith</sub> | **13** | 17 | <sub>Kampala, Uganda</sub> |
-| 846 | [ABINSINGUZA MORISON K](https://github.com/MORISON-K) <sub>&#64;MORISON-K</sub> | **13** | 17 | <sub>Kampala Uganda</sub> |
-| 847 | [Innocent Mujuni](https://github.com/innocentinnox) <sub>&#64;innocentinnox</sub> | **13** | 16 | <sub>Kampala Uganda</sub> |
-| 848 | [Namatovu Christine Maria](https://github.com/NamatovuChristineMaria123) <sub>&#64;NamatovuChristineMaria123</sub> | **13** | 16 | <sub>Uganda</sub> |
-| 849 | [Trevor Tebaweswa](https://github.com/TReV-89) <sub>&#64;TReV-89</sub> | **13** | 16 | <sub>Uganda</sub> |
-| 850 | [Haggai Brian Odio](https://github.com/HaggaiBrian) <sub>&#64;HaggaiBrian</sub> | **13** | 14 | <sub>Kampala, Uganda</sub> |
-| 851 | [Ian Nnyanzi](https://github.com/nyzszn) <sub>&#64;nyzszn</sub> | **13** | 14 | <sub>Kampala, Uganda &#124; Remote</sub> |
-| 852 | [Allan Otodi Opeto](https://github.com/AllanOXDi) <sub>&#64;AllanOXDi</sub> | **13** | 11 | <sub>Uganda</sub> |
-| 853 | [Jude.K](https://github.com/judekigsepc) <sub>&#64;judekigsepc</sub> | **13** | 11 | <sub>Kampala, Uganda</sub> |
-| 854 | [Akram Ssengooba](https://github.com/akramsdm) <sub>&#64;akramsdm</sub> | **13** | 10 | <sub>Kampala Uganda</sub> |
-| 855 | [NABAASA RACHAEL](https://github.com/NabaasaRachael) <sub>&#64;NabaasaRachael</sub> | **13** | 10 | <sub>Kampala, Uganda</sub> |
-| 856 | [Zack Man](https://github.com/glubega67) <sub>&#64;glubega67</sub> | **13** | 8 | <sub>Uganda</sub> |
-| 857 | [Pascal Byabasaija](https://github.com/byabasaija) <sub>&#64;byabasaija</sub> | **13** | 7 | <sub>Uganda</sub> |
-| 858 | [Juru Christopher](https://github.com/Juru-Christopher) <sub>&#64;Juru-Christopher</sub> | **13** | 7 | <sub>Uganda</sub> |
-| 859 | [Kansiime Colline Steven](https://github.com/collinesteven) <sub>&#64;collinesteven</sub> | **13** | 1 | <sub>Kampala, Uganda</sub> |
-| 860 | [Omony Denis](https://github.com/Watemlifts) <sub>&#64;Watemlifts</sub> | **12** | 220 | <sub>Uganda</sub> |
-| 861 | [Daud Kakumirizi](https://github.com/kdaud) <sub>&#64;kdaud</sub> | **12** | 118 | <sub>Uganda</sub> |
-| 862 | [MUWONGE HASSAN](https://github.com/mhassan654) <sub>&#64;mhassan654</sub> | **12** | 113 | <sub>Kampala, Uganda</sub> |
-| 863 | [ARIHO NOWAMAANI](https://github.com/ARIHO256) <sub>&#64;ARIHO256</sub> | **12** | 91 | <sub>Kampala Uganda</sub> |
-| 864 | [silverjimmy2](https://github.com/silverjimmy) <sub>&#64;silverjimmy</sub> | **12** | 71 | <sub>Kampala, Uganda</sub> |
-| 865 | [Caleb Nkunze](https://github.com/Cank256) <sub>&#64;Cank256</sub> | **12** | 67 | <sub>Kampala, Uganda</sub> |
-| 866 | [Obira Daniel](https://github.com/obiradaniel) <sub>&#64;obiradaniel</sub> | **12** | 59 | <sub>Kampala, Uganda, East Africa.</sub> |
-| 867 | [Meakelvis](https://github.com/Meakelvis) <sub>&#64;Meakelvis</sub> | **12** | 57 | <sub>Kampala, Uganda</sub> |
-| 868 | [Fred Omongole](https://github.com/EngFred) <sub>&#64;EngFred</sub> | **12** | 56 | <sub>Uganda</sub> |
-| 869 | [Szalik](https://github.com/SzalikDesigns) <sub>&#64;SzalikDesigns</sub> | **12** | 53 | <sub>Uganda</sub> |
-| 870 | [Ogenrwot Aaron](https://github.com/OgenrwotAaron) <sub>&#64;OgenrwotAaron</sub> | **12** | 48 | <sub>Gulu, Uganda</sub> |
-| 871 | [Masaba Musa](https://github.com/Musamasaba98) <sub>&#64;Musamasaba98</sub> | **12** | 47 | <sub>Uganda</sub> |
-| 872 | [Kavuma&#95;Hakim](https://github.com/KavumaHakim) <sub>&#64;KavumaHakim</sub> | **12** | 41 | <sub>Uganda</sub> |
-| 873 | [Matovu Mike](https://github.com/MikeMatovu) <sub>&#64;MikeMatovu</sub> | **12** | 38 | <sub>Uganda</sub> |
-| 874 | [Brenda Tabitha Namwone](https://github.com/TabbyKat123) <sub>&#64;TabbyKat123</sub> | **12** | 38 | <sub>Kampala, Uganda</sub> |
-| 875 | [Letaru Linda Masia](https://github.com/letarulinda) <sub>&#64;letarulinda</sub> | **12** | 36 | <sub>Uganda,Kampala</sub> |
-| 876 | [WarrenMu](https://github.com/WarrenMu) <sub>&#64;WarrenMu</sub> | **12** | 36 | <sub>Kampala Uganda</sub> |
-| 877 | [Fred Zabulon](https://github.com/FredZabu) <sub>&#64;FredZabu</sub> | **12** | 35 | <sub>Kampala, Uganda</sub> |
-| 878 | [IMMACULATE NAYIGA](https://github.com/immaculate098) <sub>&#64;immaculate098</sub> | **12** | 35 | <sub>Kampala-Uganda</sub> |
-| 879 | [OGWANG Denis](https://github.com/Ogwang) <sub>&#64;Ogwang</sub> | **12** | 35 | <sub>Lira, Uganda</sub> |
-| 880 | [Yiga Frank](https://github.com/y1g4) <sub>&#64;y1g4</sub> | **12** | 35 | <sub>Mbarara, Uganda</sub> |
-| 881 | [Calvin Jonathan Sendawula](https://github.com/calvinsendawula) <sub>&#64;calvinsendawula</sub> | **12** | 33 | <sub>Kampala, Uganda</sub> |
-| 882 | [Ernest P. Gbaboh](https://github.com/gbabohernest) <sub>&#64;gbabohernest</sub> | **12** | 33 | <sub>Uganda, Kampala</sub> |
-| 883 | [Jennifer-Raymondo](https://github.com/Jennifer-Raymondo) <sub>&#64;Jennifer-Raymondo</sub> | **12** | 33 | <sub>Uganda</sub> |
-| 884 | [Phillip Mugisa](https://github.com/phillipmugisa) <sub>&#64;phillipmugisa</sub> | **12** | 33 | <sub>Uganda</sub> |
-| 885 | [Herbert Ichama](https://github.com/madrara256) <sub>&#64;madrara256</sub> | **12** | 30 | <sub>Kampala-Uganda</sub> |
-| 886 | [Mucunguzi Moses](https://github.com/Mucunguzi256) <sub>&#64;Mucunguzi256</sub> | **12** | 29 | <sub>UGANDA</sub> |
-| 887 | [Cynthia Ayebare](https://github.com/Cynthia-me) <sub>&#64;Cynthia-me</sub> | **12** | 26 | <sub>Uganda</sub> |
-| 888 | [Hillal Sserunjogi](https://github.com/Hillal-cell) <sub>&#64;Hillal-cell</sub> | **12** | 24 | <sub>Kampala Uganda</sub> |
-| 889 | [Elomunait Omoding John](https://github.com/Elomunait) <sub>&#64;Elomunait</sub> | **12** | 19 | <sub>Kampala, Uganda</sub> |
-| 890 | [Martin Tumwine](https://github.com/martinezdelprenois) <sub>&#64;martinezdelprenois</sub> | **12** | 19 | <sub>kampala, Uganda</sub> |
-| 891 | [Felix Kitaka](https://github.com/kitaka) <sub>&#64;kitaka</sub> | **12** | 18 | <sub>Kampala, Uganda</sub> |
-| 892 | [Phiec](https://github.com/phiec1337) <sub>&#64;phiec1337</sub> | **12** | 16 | <sub>Business</sub> |
-| 893 | [Aine Jimson](https://github.com/primU333) <sub>&#64;primU333</sub> | **12** | 16 | <sub>Kabale Uganda</sub> |
-| 894 | [Kevin Gideon Nsimbe](https://github.com/KevinNsimbe) <sub>&#64;KevinNsimbe</sub> | **12** | 15 | <sub>Kampala Uganda</sub> |
-| 895 | [walulya francis](https://github.com/walulyafrancis) <sub>&#64;walulyafrancis</sub> | **12** | 14 | <sub>Kampala, Uganda</sub> |
-| 896 | [Nahabwe Brian](https://github.com/bryannahabwe) <sub>&#64;bryannahabwe</sub> | **12** | 13 | <sub>Kampala, Uganda</sub> |
-| 897 | [Tusiime Boub](https://github.com/boub-fixer) <sub>&#64;boub-fixer</sub> | **12** | 11 | <sub>Kampala, Uganda</sub> |
-| 898 | [Ubochi Chibueze Nwamouh](https://github.com/CHIBUEZEUBOCHI) <sub>&#64;CHIBUEZEUBOCHI</sub> | **12** | 4 | <sub>Bushenyi Ishaka Uganda</sub> |
-| 899 | [GDSC Mbarara University](https://github.com/DSCMbararaUST) <sub>&#64;DSCMbararaUST</sub> | **12** | 4 | <sub>Mbarara, Uganda</sub> |
-| 900 | [Ocunex](https://github.com/ocunex) <sub>&#64;ocunex</sub> | **12** | 4 | <sub>Kampala Uganda</sub> |
-| 901 | [RUN ANGELLA MATHEW CENTER UGANDA LTD](https://github.com/kadondibetty) <sub>&#64;kadondibetty</sub> | **12** | 3 | <sub>Bugiri,Uganda</sub> |
-| 902 | [Ddumba Abdallah Kato](https://github.com/Hatalabdallah) <sub>&#64;Hatalabdallah</sub> | **12** | 2 | <sub>Kampala, Uganda</sub> |
-| 903 | [Sulaiman D&#39;Mentus](https://github.com/sulaimandmentus-lang) <sub>&#64;sulaimandmentus-lang</sub> | **12** | 1 | <sub>IGANGA, UGANDA</sub> |
-| 904 | [Tamale Talemwa Collins](https://github.com/ttcol) <sub>&#64;ttcol</sub> | **12** | 1 | <sub>Kampala, Uganda</sub> |
-| 905 | [Maxwell](https://github.com/Maxi254) <sub>&#64;Maxi254</sub> | **11** | 148 | <sub>Uganda</sub> |
-| 906 | [Simon Peter Tamale Kafeero](https://github.com/tamalesimon) <sub>&#64;tamalesimon</sub> | **11** | 133 | <sub>Kampala, Uganda</sub> |
-| 907 | [Suubi Joshua](https://github.com/suubi-joshua) <sub>&#64;suubi-joshua</sub> | **11** | 112 | <sub>Uganda, Kampala</sub> |
-| 908 | [APIPAWE KATOTO](https://github.com/Katotodan) <sub>&#64;Katotodan</sub> | **11** | 108 | <sub>Kampala, Uganda</sub> |
-| 909 | [Kakooza Allan Klaus](https://github.com/Klaus-in-Tech) <sub>&#64;Klaus-in-Tech</sub> | **11** | 78 | <sub>Uganda</sub> |
-| 910 | [Paul Kawalya](https://github.com/pkawalya) <sub>&#64;pkawalya</sub> | **11** | 77 | <sub>Kampala Uganda</sub> |
-| 911 | [Kaweesi Joseph](https://github.com/kaweesi) <sub>&#64;kaweesi</sub> | **11** | 75 | <sub>Kampala, Uganda</sub> |
-| 912 | [JJUMBA ERIC BENJAMIN](https://github.com/bjjumba) <sub>&#64;bjjumba</sub> | **11** | 71 | <sub>Kampala, Uganda</sub> |
-| 913 | [Jeremy Alekai Stewart](https://github.com/Jeremy-Alekai) <sub>&#64;Jeremy-Alekai</sub> | **11** | 69 | <sub>Kampala, Uganda</sub> |
-| 914 | [Shafic Zziwa](https://github.com/shafic-21) <sub>&#64;shafic-21</sub> | **11** | 57 | <sub>kampala, Uganda</sub> |
-| 915 | [Uger Paul](https://github.com/Ugerpaul17) <sub>&#64;Ugerpaul17</sub> | **11** | 54 | <sub>Kampala Uganda</sub> |
-| 916 | [Wanfadger](https://github.com/Wanfadger) <sub>&#64;Wanfadger</sub> | **11** | 54 | <sub>Kampala , uganda</sub> |
-| 917 | [Nyabongo Edgar Timothy](https://github.com/nyabongoedgar) <sub>&#64;nyabongoedgar</sub> | **11** | 52 | <sub>Kampala, Uganda</sub> |
-| 918 | [Agaba-Milton](https://github.com/Agaba-Milton) <sub>&#64;Agaba-Milton</sub> | **11** | 48 | <sub>Kampala, Uganda</sub> |
-| 919 | [Anzo Benjamin](https://github.com/AnzoBenjamin) <sub>&#64;AnzoBenjamin</sub> | **11** | 47 | <sub>Uganda</sub> |
-| 920 | [Aggi peter](https://github.com/peteraggi) <sub>&#64;peteraggi</sub> | **11** | 47 | <sub>Kampala, Uganda</sub> |
-| 921 | [Francis Wangoda](https://github.com/WangodaFrancis667) <sub>&#64;WangodaFrancis667</sub> | **11** | 47 | <sub>Uganda</sub> |
-| 922 | [Kabahinda Rovence](https://github.com/Kabahindarovence13) <sub>&#64;Kabahindarovence13</sub> | **11** | 39 | <sub>Makerere University-Kampala-Uga…</sub> |
-| 923 | [GAMA RICHARD](https://github.com/PyGamma) <sub>&#64;PyGamma</sub> | **11** | 38 | <sub>Kampala, Uganda</sub> |
-| 924 | [Paul Balitema](https://github.com/pbkabali) <sub>&#64;pbkabali</sub> | **11** | 37 | <sub>Kampala, Uganda</sub> |
-| 925 | [IsalanyaMwaseSam](https://github.com/IsalanyaMwaseSam) <sub>&#64;IsalanyaMwaseSam</sub> | **11** | 35 | <sub>Uganda</sub> |
-| 926 | [GreyTown](https://github.com/GreyTown) <sub>&#64;GreyTown</sub> | **11** | 33 | <sub>Kampala Uganda</sub> |
-| 927 | [Duop Tot Puok Chang](https://github.com/puoktot) <sub>&#64;puoktot</sub> | **11** | 32 | <sub>Uganda</sub> |
-| 928 | [Godwin Ojara](https://github.com/ojaragodwin) <sub>&#64;ojaragodwin</sub> | **11** | 30 | <sub>Uganda</sub> |
-| 929 | [Brian Angoda](https://github.com/Brianoop) <sub>&#64;Brianoop</sub> | **11** | 29 | <sub>Kampala, Uganda</sub> |
-| 930 | [Magero Kyayi Joshua](https://github.com/joshuakyayi256) <sub>&#64;joshuakyayi256</sub> | **11** | 28 | <sub>Kampala Uganda</sub> |
-| 931 | [Kimbowa Owen](https://github.com/owenmicheal) <sub>&#64;owenmicheal</sub> | **11** | 28 | <sub>Uganda</sub> |
-| 932 | [Kasoone Ponthius Poel](https://github.com/Ponthius) <sub>&#64;Ponthius</sub> | **11** | 28 | <sub>Kampala,Entebbe,Uganda</sub> |
-| 933 | [Derrick Obedgiu](https://github.com/derrickobedgiu1) <sub>&#64;derrickobedgiu1</sub> | **11** | 27 | <sub>Uganda</sub> |
-| 934 | [judith Omega](https://github.com/omegajudith) <sub>&#64;omegajudith</sub> | **11** | 26 | <sub>Kampala Uganda</sub> |
-| 935 | [Ronald Nsereko](https://github.com/codjoero) <sub>&#64;codjoero</sub> | **11** | 23 | <sub>Uganda</sub> |
-| 936 | [Mawa Godwill](https://github.com/godwill1224) <sub>&#64;godwill1224</sub> | **11** | 23 | <sub>Kampala, Uganda</sub> |
-| 937 | [Iden Morisha](https://github.com/morisha) <sub>&#64;morisha</sub> | **11** | 23 | <sub>Uganda</sub> |
-| 938 | [Naphlin Peter](https://github.com/Napho) <sub>&#64;Napho</sub> | **11** | 23 | <sub>Kampala - Uganda</sub> |
-| 939 | [Superkevin828](https://github.com/Superkevin828) <sub>&#64;Superkevin828</sub> | **11** | 23 | <sub>Uganda</sub> |
-| 940 | [Rwakasiisi Edwin](https://github.com/Edwin-devc) <sub>&#64;Edwin-devc</sub> | **11** | 21 | <sub>Kampala, Uganda</sub> |
-| 941 | [Irene](https://github.com/irenenairuba125-design) <sub>&#64;irenenairuba125-design</sub> | **11** | 21 | <sub>Kampala , Uganda</sub> |
-| 942 | [David Muhanguzi](https://github.com/MuhanguziDavid) <sub>&#64;MuhanguziDavid</sub> | **11** | 21 | <sub>Kampala, Uganda</sub> |
-| 943 | [Jeremiah Carlton](https://github.com/HomieB-tt) <sub>&#64;HomieB-tt</sub> | **11** | 20 | <sub>Kampala, Uganda</sub> |
-| 944 | [Farrell Okello](https://github.com/FarrellOkello) <sub>&#64;FarrellOkello</sub> | **11** | 19 | <sub>Kampala Uganda</sub> |
-| 945 | [Allan kiggundu](https://github.com/allanpro1) <sub>&#64;allanpro1</sub> | **11** | 18 | <sub>kampala Uganda</sub> |
-| 946 | [Kusiimwa](https://github.com/Kusiimwa) <sub>&#64;Kusiimwa</sub> | **11** | 14 | <sub>Kampala, Uganda</sub> |
-| 947 | [Sempereza Abudhala](https://github.com/sempereza) <sub>&#64;sempereza</sub> | **11** | 14 | <sub>Kampala ,Uganda</sub> |
-| 948 | [Arihoona Henry](https://github.com/henryarihoona) <sub>&#64;henryarihoona</sub> | **11** | 9 | <sub>Mbarara Uganda</sub> |
-| 949 | [Allan D Clive](https://github.com/allandclive) <sub>&#64;allandclive</sub> | **11** | 7 | <sub>kampla,Uganda</sub> |
-| 950 | [ssemakula Kevin](https://github.com/alukam) <sub>&#64;alukam</sub> | **11** | 6 | <sub>uganda</sub> |
-| 951 | [Annalytic-programming](https://github.com/Annalytic-programming) <sub>&#64;Annalytic-programming</sub> | **11** | 4 | <sub>Kachumbiro, Uganda</sub> |
-| 952 | [Brian Tulindwa](https://github.com/Tulindwa) <sub>&#64;Tulindwa</sub> | **11** | 2 | <sub>Kampala. Uganda</sub> |
-| 953 | [katerega](https://github.com/katerega) <sub>&#64;katerega</sub> | **10** | 457 | <sub>kampala uganda</sub> |
-| 954 | [Yasin Walum](https://github.com/wyasyn) <sub>&#64;wyasyn</sub> | **10** | 298 | <sub>Kampala, Uganda</sub> |
-| 955 | [Katwebaze Emmanuel](https://github.com/Emmanuel-Katwebaze) <sub>&#64;Emmanuel-Katwebaze</sub> | **10** | 156 | <sub>Kampala - Uganda</sub> |
-| 956 | [GODFREY KIGGUNDU](https://github.com/Kiggundug1) <sub>&#64;Kiggundug1</sub> | **10** | 134 | <sub>KAMPALA UGANDA</sub> |
-| 957 | [Angufibo Lincoln](https://github.com/Lincoln-developer) <sub>&#64;Lincoln-developer</sub> | **10** | 86 | <sub>Kampala-Uganda</sub> |
-| 958 | [MALISH EMMANUEL ABUI](https://github.com/MALISH-WEB) <sub>&#64;MALISH-WEB</sub> | **10** | 86 | <sub>Uganda</sub> |
-| 959 | [juuko henry](https://github.com/JuukoHenry12) <sub>&#64;JuukoHenry12</sub> | **10** | 82 | <sub>Kampala Uganda</sub> |
-| 960 | [Kimtai Lewis](https://github.com/lewiskimtai) <sub>&#64;lewiskimtai</sub> | **10** | 78 | <sub>UGANDA-Kampala</sub> |
-| 961 | [Agani Daniel .S](https://github.com/StrongTheDev) <sub>&#64;StrongTheDev</sub> | **10** | 78 | <sub>Kampala, Uganda</sub> |
-| 962 | [Juma Shafara](https://github.com/jumashafara) <sub>&#64;jumashafara</sub> | **10** | 77 | <sub>Kampala, Uganda</sub> |
-| 963 | [Stephen B Bamwite](https://github.com/RonKbS) <sub>&#64;RonKbS</sub> | **10** | 70 | <sub>Kampala, Uganda</sub> |
-| 964 | [Nuwarimpa Victor](https://github.com/vicxtunespro) <sub>&#64;vicxtunespro</sub> | **10** | 68 | <sub>Kampala Uganda</sub> |
-| 965 | [Mugenyi Kevin](https://github.com/MrXeskevin) <sub>&#64;MrXeskevin</sub> | **10** | 66 | <sub>Uganda</sub> |
-| 966 | [Hamba Abuneri](https://github.com/neri4488) <sub>&#64;neri4488</sub> | **10** | 66 | <sub>Kampala, Uganda</sub> |
-| 967 | [Sekiranda Hamza](https://github.com/Zanda256) <sub>&#64;Zanda256</sub> | **10** | 63 | <sub>Uganda</sub> |
-| 968 | [Andrew kezy](https://github.com/kezyandrew) <sub>&#64;kezyandrew</sub> | **10** | 62 | <sub>Uganda</sub> |
-| 969 | [Maurice Bagalwa](https://github.com/mbagalwa) <sub>&#64;mbagalwa</sub> | **10** | 61 | <sub>kampala, Uganda</sub> |
-| 970 | [leomuko](https://github.com/leomuko) <sub>&#64;leomuko</sub> | **10** | 57 | <sub>Kampala Uganda</sub> |
-| 971 | [Edith Naisanga](https://github.com/nedith) <sub>&#64;nedith</sub> | **10** | 53 | <sub>Kampala, Uganda</sub> |
-| 972 | [Denish Jackson Komakech](https://github.com/denishjackson1) <sub>&#64;denishjackson1</sub> | **10** | 52 | <sub>Kampala, Uganda</sub> |
-| 973 | [Ssemugabi Martin](https://github.com/don336) <sub>&#64;don336</sub> | **10** | 46 | <sub>Uganda</sub> |
-| 974 | [Mathias Sebuuma](https://github.com/mattb2401) <sub>&#64;mattb2401</sub> | **10** | 46 | <sub>Kampala Uganda</sub> |
-| 975 | [Denise Priscila](https://github.com/PriscilaDenise) <sub>&#64;PriscilaDenise</sub> | **10** | 46 | <sub>Kampala- Uganda</sub> |
-| 976 | [Asuman Ssendegeya](https://github.com/asuman315) <sub>&#64;asuman315</sub> | **10** | 45 | <sub>Kampala, Uganda</sub> |
-| 977 | [Aaron Edaku](https://github.com/dakyboy) <sub>&#64;dakyboy</sub> | **10** | 44 | <sub>Kampala, Uganda</sub> |
-| 978 | [Pauline Nalwanga](https://github.com/pauline-n) <sub>&#64;pauline-n</sub> | **10** | 42 | <sub>Kampala, Uganda</sub> |
-| 979 | [Byamugisha Davis](https://github.com/davis-byamugisha) <sub>&#64;davis-byamugisha</sub> | **10** | 40 | <sub>Mbarara, Western Uganda</sub> |
-| 980 | [Nsubuga Hassan](https://github.com/nsubugahassan) <sub>&#64;nsubugahassan</sub> | **10** | 37 | <sub>Uganda</sub> |
-| 981 | [StackKens](https://github.com/StackKens) <sub>&#64;StackKens</sub> | **10** | 36 | <sub>Kampala, Uganda</sub> |
-| 982 | [DevSham](https://github.com/DevSham) <sub>&#64;DevSham</sub> | **10** | 35 | <sub>Kampala,Uganda</sub> |
-| 983 | [Chebet Daniel](https://github.com/Chebt) <sub>&#64;Chebt</sub> | **10** | 33 | <sub>Kampala Uganda</sub> |
-| 984 | [Rinidh Dhokia](https://github.com/Rinidh) <sub>&#64;Rinidh</sub> | **10** | 32 | <sub>Jinja city, Uganda</sub> |
-| 985 | [Musa Jabbaaru Ntege](https://github.com/Cena-JM) <sub>&#64;Cena-JM</sub> | **10** | 31 | <sub>Uganda</sub> |
-| 986 | [Ashaba Derrick](https://github.com/Ashaba123) <sub>&#64;Ashaba123</sub> | **10** | 29 | <sub>Uganda, Kampala</sub> |
-| 987 | [clinton](https://github.com/clinton-chikwata) <sub>&#64;clinton-chikwata</sub> | **10** | 29 | <sub>Kampala, Uganda</sub> |
-| 988 | [Bukirwa Angella](https://github.com/Bukirwa99) <sub>&#64;Bukirwa99</sub> | **10** | 27 | <sub>kampala,Uganda</sub> |
-| 989 | [davis67](https://github.com/davis67) <sub>&#64;davis67</sub> | **10** | 27 | <sub>Kampala, Uganda</sub> |
-| 990 | [Ahamada Shamuran](https://github.com/Ahmad-nba) <sub>&#64;Ahmad-nba</sub> | **10** | 26 | <sub>Kampala, Uganda</sub> |
-| 991 | [Ankunda Addi](https://github.com/rdapilot) <sub>&#64;rdapilot</sub> | **10** | 26 | <sub>Uganda</sub> |
-| 992 | [Sserunjogi Mark](https://github.com/mark20-thug) <sub>&#64;mark20-thug</sub> | **10** | 24 | <sub>kampala, Uganda</sub> |
-| 993 | [Simon Peter Ssekamatte](https://github.com/sekams) <sub>&#64;sekams</sub> | **10** | 24 | <sub>Kampala, Uganda</sub> |
-| 994 | [Gilbert Charles](https://github.com/gibertgibs) <sub>&#64;gibertgibs</sub> | **10** | 23 | <sub>Adjumani, Uganda</sub> |
-| 995 | [onyango abbey](https://github.com/othinAbbey) <sub>&#64;othinAbbey</sub> | **10** | 23 | <sub>Kampala , Uganda</sub> |
-| 996 | [raffa](https://github.com/Raphael-lab-k) <sub>&#64;Raphael-lab-k</sub> | **10** | 21 | <sub>uganda</sub> |
-| 997 | [Gerald Michael Musumba](https://github.com/musumba-michael) <sub>&#64;musumba-michael</sub> | **10** | 20 | <sub>Uganda</sub> |
-| 998 | [Collins Beinomugisha](https://github.com/Collins-Beinomugisha) <sub>&#64;Collins-Beinomugisha</sub> | **10** | 18 | <sub>Uganda, Africa</sub> |
-| 999 | [Mokili Isaac Janda](https://github.com/MIJanda) <sub>&#64;MIJanda</sub> | **10** | 18 | <sub>Kampala, Uganda</sub> |
-| 1000 | [Joseph Mutumi](https://github.com/jjmutumi) <sub>&#64;jjmutumi</sub> | **10** | 17 | <sub>Kampala, Uganda</sub> |
+| 751 | [Olal David Holifield](https://github.com/dolal1) <sub>&#64;dolal1</sub> | **15** | 22 | <sub>Kampala, Uganda</sub> |
+| 752 | [Eugene-Olok](https://github.com/Eugene-Olok) <sub>&#64;Eugene-Olok</sub> | **15** | 21 | <sub>Uganda</sub> |
+| 753 | [Peter](https://github.com/peter-geek) <sub>&#64;peter-geek</sub> | **15** | 21 | <sub>Kampala, Uganda</sub> |
+| 754 | [Kayiwa Rahim](https://github.com/kayiwarahim) <sub>&#64;kayiwarahim</sub> | **15** | 19 | <sub>Uganda</sub> |
+| 755 | [MAOMBI RACHEAL](https://github.com/maombiracheal) <sub>&#64;maombiracheal</sub> | **15** | 19 | <sub>Kampala-Uganda</sub> |
+| 756 | [Othieno Simon](https://github.com/Othie12) <sub>&#64;Othie12</sub> | **15** | 17 | <sub>Uganda, Kampala</sub> |
+| 757 | [Chris Duma](https://github.com/chrisduma) <sub>&#64;chrisduma</sub> | **15** | 11 | <sub>Kampala, Uganda</sub> |
+| 758 | [code95](https://github.com/lua12dev) <sub>&#64;lua12dev</sub> | **15** | 11 | <sub>Kampala</sub> |
+| 759 | [Joseph Charles Mugabi](https://github.com/jcmugabi) <sub>&#64;jcmugabi</sub> | **15** | 10 | <sub>Kampala, Uganda</sub> |
+| 760 | [Nkuke Henry](https://github.com/nkukehenry) <sub>&#64;nkukehenry</sub> | **15** | 10 | <sub>Kampala,Uganda</sub> |
+| 761 | [NUWAGABA PRINCE AUBREY](https://github.com/PrinceAubrey65) <sub>&#64;PrinceAubrey65</sub> | **15** | 8 | <sub>Uganda</sub> |
+| 762 | [Stuart](https://github.com/stuartmuyambi) <sub>&#64;stuartmuyambi</sub> | **15** | 8 | <sub>Kampala, Uganda.</sub> |
+| 763 | [Muhumuza Deus.M.](https://github.com/MDeus-ai) <sub>&#64;MDeus-ai</sub> | **15** | 6 | <sub>Kampala, Uganda</sub> |
+| 764 | [Niringiye](https://github.com/RogthatSinatra) <sub>&#64;RogthatSinatra</sub> | **15** | 6 | <sub>Kampala, Uganda</sub> |
+| 765 | [Tracy Paula](https://github.com/tracy8paula) <sub>&#64;tracy8paula</sub> | **15** | 6 | <sub>Kampala, Uganda</sub> |
+| 766 | [KAYESU RITAH](https://github.com/KAYESU) <sub>&#64;KAYESU</sub> | **15** | 5 | <sub>Kampala - Uganda</sub> |
+| 767 | [erickssagala](https://github.com/erickssagala) <sub>&#64;erickssagala</sub> | **15** | 4 | <sub>Kampala UG</sub> |
+| 768 | [Gibbs H. Akena](https://github.com/ghakena) <sub>&#64;ghakena</sub> | **15** | 4 | <sub>Kampala, Uganda</sub> |
+| 769 | [Dambi Stuart](https://github.com/StuartDambi) <sub>&#64;StuartDambi</sub> | **14** | 97 | <sub>Kampala, Uganda</sub> |
+| 770 | [8pro](https://github.com/Mechack08) <sub>&#64;Mechack08</sub> | **14** | 92 | <sub>Kampala, Uganda</sub> |
+| 771 | [ARTHUR KYAMBADDE](https://github.com/arthurkyambadde) <sub>&#64;arthurkyambadde</sub> | **14** | 91 | <sub>kampala, Uganda</sub> |
+| 772 | [Andama Ezra](https://github.com/andamagodwin) <sub>&#64;andamagodwin</sub> | **14** | 87 | <sub>Entebbe, Uganda</sub> |
+| 773 | [Jerry Laruba Festus](https://github.com/IamLRBA) <sub>&#64;IamLRBA</sub> | **14** | 86 | <sub>Uganda</sub> |
+| 774 | [Dalmas Otieno](https://github.com/DaliDalmas) <sub>&#64;DaliDalmas</sub> | **14** | 85 | <sub>Kampala, Uganda</sub> |
+| 775 | [Nehemie Zikama](https://github.com/Zikama) <sub>&#64;Zikama</sub> | **14** | 80 | <sub>Kampala/Uganda</sub> |
+| 776 | [Junior Lawrence Kibirige](https://github.com/juniorkibirige) <sub>&#64;juniorkibirige</sub> | **14** | 78 | <sub>Uganda</sub> |
+| 777 | [ASASIRA IAN TUSIIME](https://github.com/ianasasira) <sub>&#64;ianasasira</sub> | **14** | 72 | <sub>KAMPALA</sub> |
+| 778 | [Seremba Patrick](https://github.com/Seremba) <sub>&#64;Seremba</sub> | **14** | 70 | <sub>Kampala, Uganda</sub> |
+| 779 | [Okalany Daniel](https://github.com/dokalanyi) <sub>&#64;dokalanyi</sub> | **14** | 68 | <sub>Kampala, Uganda</sub> |
+| 780 | [Mwanje Ronnie](https://github.com/mwanjeronie) <sub>&#64;mwanjeronie</sub> | **14** | 65 | <sub>Uganda, Kampala</sub> |
+| 781 | [Edgar Baluku](https://github.com/Balukuu) <sub>&#64;Balukuu</sub> | **14** | 64 | <sub>kampala</sub> |
+| 782 | [Clovis Atiki](https://github.com/realclovisworld) <sub>&#64;realclovisworld</sub> | **14** | 63 | <sub>uganda</sub> |
+| 783 | [Miiro Ashirafu](https://github.com/ashirafumiiro) <sub>&#64;ashirafumiiro</sub> | **14** | 62 | <sub>Kampala, Uganda</sub> |
+| 784 | [Julie Nakawesi](https://github.com/juliesuarez) <sub>&#64;juliesuarez</sub> | **14** | 62 | <sub>Uganda</sub> |
+| 785 | [Kazooba Lawrence Bitarabeho](https://github.com/kazlaw) <sub>&#64;kazlaw</sub> | **14** | 61 | <sub>kampala</sub> |
+| 786 | [Muhumuza Fortune](https://github.com/Fortune-Muhumuza) <sub>&#64;Fortune-Muhumuza</sub> | **14** | 59 | <sub>Uganda</sub> |
+| 787 | [Kokole Ismail](https://github.com/kokole12) <sub>&#64;kokole12</sub> | **14** | 55 | <sub>kampala uganda</sub> |
+| 788 | [Otim Fredrick](https://github.com/otim22) <sub>&#64;otim22</sub> | **14** | 54 | <sub>Kampala</sub> |
+| 789 | [Bruno Nicholas Sserunkuma](https://github.com/BrunoNicholas) <sub>&#64;BrunoNicholas</sub> | **14** | 50 | <sub>Kampala - Uganda</sub> |
+| 790 | [Balirwa Alvin Daniel](https://github.com/balirwaalvin) <sub>&#64;balirwaalvin</sub> | **14** | 48 | <sub>UGANDA</sub> |
+| 791 | [Asianzu Henry Duncan](https://github.com/asianzuhenry) <sub>&#64;asianzuhenry</sub> | **14** | 45 | <sub>Kampala, Uganda</sub> |
+| 792 | [Kuteesa Joash](https://github.com/Joshkovu) <sub>&#64;Joshkovu</sub> | **14** | 45 | <sub>uganda</sub> |
+| 793 | [Ariyo](https://github.com/AriyoX) <sub>&#64;AriyoX</sub> | **14** | 43 | <sub>Kampala, Uganda</sub> |
+| 794 | [Ronnie](https://github.com/littlephild) <sub>&#64;littlephild</sub> | **14** | 42 | <sub>Uganda</sub> |
+| 795 | [Yonah Byarugaba](https://github.com/yonahgraphics) <sub>&#64;yonahgraphics</sub> | **14** | 42 | <sub>Uganda</sub> |
+| 796 | [Muzoora Barnabas](https://github.com/MuzooraBarnabas) <sub>&#64;MuzooraBarnabas</sub> | **14** | 41 | <sub>Uganda</sub> |
+| 797 | [Kimera Moses](https://github.com/KimeraMoses) <sub>&#64;KimeraMoses</sub> | **14** | 40 | <sub>Kampala - Uganda</sub> |
+| 798 | [Peter](https://github.com/AmanyaPeter) <sub>&#64;AmanyaPeter</sub> | **14** | 29 | <sub>Mbarara, Uganda</sub> |
+| 799 | [Peter Bamuhigire](https://github.com/peterbamuhigire) <sub>&#64;peterbamuhigire</sub> | **14** | 29 | <sub>Kampala, Uganda</sub> |
+| 800 | [Mugambagye Phillip](https://github.com/phillipklaus) <sub>&#64;phillipklaus</sub> | **14** | 29 | <sub>Kampala, Uganda</sub> |
+| 801 | [devenFeta](https://github.com/devenEden) <sub>&#64;devenEden</sub> | **14** | 26 | <sub>Kampala Uganda</sub> |
+| 802 | [Felix Gandi](https://github.com/Quintus90) <sub>&#64;Quintus90</sub> | **14** | 25 | <sub>Kampala</sub> |
+| 803 | [Oston Code Cypher](https://github.com/KasiitaTimothy) <sub>&#64;KasiitaTimothy</sub> | **14** | 23 | <sub>Uganda</sub> |
+| 804 | [bogeresiraje](https://github.com/bogeresiraje) <sub>&#64;bogeresiraje</sub> | **14** | 21 | <sub>Kampala, Uganda</sub> |
+| 805 | [Emmanuel Obua](https://github.com/EmmanuelObua) <sub>&#64;EmmanuelObua</sub> | **14** | 21 | <sub>Kampala, Uganda</sub> |
+| 806 | [Christopher Sabiti](https://github.com/Christophersabiti) <sub>&#64;Christophersabiti</sub> | **14** | 20 | <sub>Kampala</sub> |
+| 807 | [Onen Lawrence Lakuma](https://github.com/LawrenceOnen) <sub>&#64;LawrenceOnen</sub> | **14** | 20 | <sub>Kampala</sub> |
+| 808 | [Patricia Rhoda Nekesa](https://github.com/PatriciaNekesa) <sub>&#64;PatriciaNekesa</sub> | **14** | 20 | <sub>Uganda</sub> |
+| 809 | [shdrach obbo](https://github.com/shadrach4) <sub>&#64;shadrach4</sub> | **14** | 17 | <sub>Uganda</sub> |
+| 810 | [Gabula pius](https://github.com/devpius) <sub>&#64;devpius</sub> | **14** | 16 | <sub>Uganda</sub> |
+| 811 | [RWOTHOMIO EVANS .E.](https://github.com/Dev-Rwoth) <sub>&#64;Dev-Rwoth</sub> | **14** | 15 | <sub>Kampala Uganda</sub> |
+| 812 | [Joelemenyu20](https://github.com/joelemenyu20) <sub>&#64;joelemenyu20</sub> | **14** | 15 | <sub>Kampala</sub> |
+| 813 | [Ntwali Raymond](https://github.com/ntwali8) <sub>&#64;ntwali8</sub> | **14** | 13 | <sub>Kampala, Uganda</sub> |
+| 814 | [Asiimwe](https://github.com/paulasiimwe) <sub>&#64;paulasiimwe</sub> | **14** | 3 | <sub>Kamplala, Uganda</sub> |
+| 815 | [ProSEIT](https://github.com/proseitdev) <sub>&#64;proseitdev</sub> | **14** | 0 | <sub>Kampala, Uganda</sub> |
+| 816 | [Sumic IT Solutions Ltd](https://github.com/SumicITSolutionsLtd) <sub>&#64;SumicITSolutionsLtd</sub> | **14** | 0 | <sub>Kampala-Uganda</sub> |
+| 817 | [Isaac Ssemugenyi](https://github.com/isaacssemugenyi) <sub>&#64;isaacssemugenyi</sub> | **13** | 183 | <sub>Uganda</sub> |
+| 818 | [Charles Olupot](https://github.com/carapai) <sub>&#64;carapai</sub> | **13** | 142 | <sub>Uganda</sub> |
+| 819 | [Kraiba Semakula](https://github.com/kraib) <sub>&#64;kraib</sub> | **13** | 94 | <sub>Kampala</sub> |
+| 820 | [Matembu Emmanuel Dominic](https://github.com/Emmanuel-Dominic) <sub>&#64;Emmanuel-Dominic</sub> | **13** | 93 | <sub>Kampala, Uganda</sub> |
+| 821 | [Jonathan Mark Mwigo](https://github.com/infinite-dev22) <sub>&#64;infinite-dev22</sub> | **13** | 92 | <sub>Uganda</sub> |
+| 822 | [Edrisa A. Turay](https://github.com/edrisaturay) <sub>&#64;edrisaturay</sub> | **13** | 82 | <sub>Uganda</sub> |
+| 823 | [Vaniah Christian](https://github.com/Vaniahchristian) <sub>&#64;Vaniahchristian</sub> | **13** | 75 | <sub>Kampala Uganda</sub> |
+| 824 | [Jonathan Mukiibi](https://github.com/jmukiibi) <sub>&#64;jmukiibi</sub> | **13** | 73 | <sub>Kampala, Uganda</sub> |
+| 825 | [MUSASIZI FRANCIS](https://github.com/musasizifrancis) <sub>&#64;musasizifrancis</sub> | **13** | 73 | <sub>uganda</sub> |
+| 826 | [Wangutuai Arshton](https://github.com/wang-arshton256) <sub>&#64;wang-arshton256</sub> | **13** | 72 | <sub>Kampala, Uganda</sub> |
+| 827 | [Josephkagimu1](https://github.com/Josephkagimu1) <sub>&#64;Josephkagimu1</sub> | **13** | 69 | <sub>Uganda</sub> |
+| 828 | [Emmanuel Columbus Mugenyi](https://github.com/mugenyie) <sub>&#64;mugenyie</sub> | **13** | 68 | <sub>Uganda</sub> |
+| 829 | [Fredrick Narsh Chiluba](https://github.com/FredrickNarshChiluba) <sub>&#64;FredrickNarshChiluba</sub> | **13** | 67 | <sub>Kampala, Uganda</sub> |
+| 830 | [Caleb Nkunze](https://github.com/Cank256) <sub>&#64;Cank256</sub> | **13** | 66 | <sub>Kampala, Uganda</sub> |
+| 831 | [walugembe expedicto](https://github.com/Billy004) <sub>&#64;Billy004</sub> | **13** | 65 | <sub>Entebbe,Uganda</sub> |
+| 832 | [Bishar Abdinur Mohamed](https://github.com/bisharr) <sub>&#64;bisharr</sub> | **13** | 65 | <sub>Kampala,Uganda</sub> |
+| 833 | [Murtaza Husain](https://github.com/murtaza52) <sub>&#64;murtaza52</sub> | **13** | 62 | <sub>Kampala, Uganda</sub> |
+| 834 | [Martin Wandera](https://github.com/Wandera-Martin) <sub>&#64;Wandera-Martin</sub> | **13** | 61 | <sub>Kampala, Uganda</sub> |
+| 835 | [ALINDA Fortunate](https://github.com/alindafortunate) <sub>&#64;alindafortunate</sub> | **13** | 60 | <sub>Uganda</sub> |
+| 836 | [Abdiaziz Jama](https://github.com/Abdiaziz-Jama1) <sub>&#64;Abdiaziz-Jama1</sub> | **13** | 55 | <sub>Uganda</sub> |
+| 837 | [Moses Peter](https://github.com/lllmoseslll) <sub>&#64;lllmoseslll</sub> | **13** | 45 | <sub>Kampala, Uganda</sub> |
+| 838 | [Mutungi Ian](https://github.com/Mutungi) <sub>&#64;Mutungi</sub> | **13** | 45 | <sub>Kampala Uganda</sub> |
+| 839 | [Phillip Samuel K.](https://github.com/pintert3) <sub>&#64;pintert3</sub> | **13** | 45 | <sub>Kampala, Uganda</sub> |
+| 840 | [Mubarak Wantimba](https://github.com/vantsmoubaraq) <sub>&#64;vantsmoubaraq</sub> | **13** | 45 | <sub>Kampala, Uganda</sub> |
+| 841 | [NY Henry](https://github.com/NY-Henry) <sub>&#64;NY-Henry</sub> | **13** | 43 | <sub>UGANDA</sub> |
+| 842 | [Matovu](https://github.com/Mwamitovi) <sub>&#64;Mwamitovi</sub> | **13** | 42 | <sub>Kampala, Uganda, East-Africa</sub> |
+| 843 | [Mukasa Matthew](https://github.com/Mukasa-Matthew) <sub>&#64;Mukasa-Matthew</sub> | **13** | 41 | <sub>uganda</sub> |
+| 844 | [Martina Alinda](https://github.com/martinapinky) <sub>&#64;martinapinky</sub> | **13** | 40 | <sub>Kampala, Uganda</sub> |
+| 845 | [j-wzr](https://github.com/J-wzr) <sub>&#64;J-wzr</sub> | **13** | 36 | <sub>Kampala Uganda</sub> |
+| 846 | [Namubiru Rose](https://github.com/Rosevisuals) <sub>&#64;Rosevisuals</sub> | **13** | 36 | <sub>Kampala,Uganda</sub> |
+| 847 | [Aturiheihi Blendon](https://github.com/AturiheihiBlendon) <sub>&#64;AturiheihiBlendon</sub> | **13** | 35 | <sub>kampala uganda</sub> |
+| 848 | [NoobZcoder](https://github.com/noobzcoder) <sub>&#64;noobzcoder</sub> | **13** | 35 | <sub>Uganda</sub> |
+| 849 | [Munyijwok James Alala](https://github.com/munji74) <sub>&#64;munji74</sub> | **13** | 32 | <sub>Kampala, Uganda</sub> |
+| 850 | [NSEREKO KAYONGO JULIUS](https://github.com/nsereko-kayongo-julius) <sub>&#64;nsereko-kayongo-julius</sub> | **13** | 29 | <sub>kampala</sub> |
+| 851 | [Robert Muwanga](https://github.com/robertmuwanga) <sub>&#64;robertmuwanga</sub> | **13** | 28 | <sub>Kampala Uganda</sub> |
+| 852 | [Bjorn Van Campenhout](https://github.com/bjvca) <sub>&#64;bjvca</sub> | **13** | 24 | <sub>Kampala</sub> |
+| 853 | [Amos Mugabi](https://github.com/Amos-Mugabi) <sub>&#64;Amos-Mugabi</sub> | **13** | 22 | <sub>Kampala,Uganda</sub> |
+| 854 | [Kabunga Charles](https://github.com/charlesk513) <sub>&#64;charlesk513</sub> | **13** | 22 | <sub>Mbarara district, Uganda</sub> |
+| 855 | [Abdu Ssekalala](https://github.com/assekalala) <sub>&#64;assekalala</sub> | **13** | 21 | <sub>Uganda</sub> |
+| 856 | [Owor Yoakim](https://github.com/oworyoakim) <sub>&#64;oworyoakim</sub> | **13** | 21 | <sub>Uganda</sub> |
+| 857 | [Mugaba Ashiraf](https://github.com/Arsey-Tracy) <sub>&#64;Arsey-Tracy</sub> | **13** | 20 | <sub>Kampala, Uganda</sub> |
+| 858 | [Kyomuhendo Milliam](https://github.com/kyomuhendo2) <sub>&#64;kyomuhendo2</sub> | **13** | 19 | <sub>Arua city, Uganda</sub> |
+| 859 | [Samson Neyo Obur](https://github.com/SamsonNeyo) <sub>&#64;SamsonNeyo</sub> | **13** | 19 | <sub>Uganda</sub> |
+| 860 | [Logan Smith](https://github.com/lstarrsmith) <sub>&#64;lstarrsmith</sub> | **13** | 17 | <sub>Kampala, Uganda</sub> |
+| 861 | [ABINSINGUZA MORISON K](https://github.com/MORISON-K) <sub>&#64;MORISON-K</sub> | **13** | 17 | <sub>Kampala Uganda</sub> |
+| 862 | [Innocent Mujuni](https://github.com/innocentinnox) <sub>&#64;innocentinnox</sub> | **13** | 16 | <sub>Kampala Uganda</sub> |
+| 863 | [Namatovu Christine Maria](https://github.com/NamatovuChristineMaria123) <sub>&#64;NamatovuChristineMaria123</sub> | **13** | 16 | <sub>Uganda</sub> |
+| 864 | [Trevor Tebaweswa](https://github.com/TReV-89) <sub>&#64;TReV-89</sub> | **13** | 16 | <sub>Uganda</sub> |
+| 865 | [Haggai Brian Odio](https://github.com/HaggaiBrian) <sub>&#64;HaggaiBrian</sub> | **13** | 14 | <sub>Kampala, Uganda</sub> |
+| 866 | [Ian Nnyanzi](https://github.com/nyzszn) <sub>&#64;nyzszn</sub> | **13** | 14 | <sub>Kampala, Uganda &#124; Remote</sub> |
+| 867 | [walulya francis](https://github.com/walulyafrancis) <sub>&#64;walulyafrancis</sub> | **13** | 14 | <sub>Kampala, Uganda</sub> |
+| 868 | [Nahabwe Brian](https://github.com/bryannahabwe) <sub>&#64;bryannahabwe</sub> | **13** | 13 | <sub>Kampala, Uganda</sub> |
+| 869 | [Tusiime Samson](https://github.com/samwiri) <sub>&#64;samwiri</sub> | **13** | 13 | <sub>Kampala</sub> |
+| 870 | [Allan Otodi Opeto](https://github.com/AllanOXDi) <sub>&#64;AllanOXDi</sub> | **13** | 11 | <sub>Uganda</sub> |
+| 871 | [Jude.K](https://github.com/judekigsepc) <sub>&#64;judekigsepc</sub> | **13** | 11 | <sub>Kampala, Uganda</sub> |
+| 872 | [Akram Ssengooba](https://github.com/akramsdm) <sub>&#64;akramsdm</sub> | **13** | 10 | <sub>Kampala Uganda</sub> |
+| 873 | [NABAASA RACHAEL](https://github.com/NabaasaRachael) <sub>&#64;NabaasaRachael</sub> | **13** | 10 | <sub>Kampala, Uganda</sub> |
+| 874 | [Zack Man](https://github.com/glubega67) <sub>&#64;glubega67</sub> | **13** | 8 | <sub>Uganda</sub> |
+| 875 | [Pascal Byabasaija](https://github.com/byabasaija) <sub>&#64;byabasaija</sub> | **13** | 7 | <sub>Uganda</sub> |
+| 876 | [Juru Christopher](https://github.com/Juru-Christopher) <sub>&#64;Juru-Christopher</sub> | **13** | 7 | <sub>Uganda</sub> |
+| 877 | [Kansiime Colline Steven](https://github.com/collinesteven) <sub>&#64;collinesteven</sub> | **13** | 1 | <sub>Kampala, Uganda</sub> |
+| 878 | [Omony Denis](https://github.com/Watemlifts) <sub>&#64;Watemlifts</sub> | **12** | 220 | <sub>Uganda</sub> |
+| 879 | [hpal](https://github.com/phalbert) <sub>&#64;phalbert</sub> | **12** | 149 | <sub>Kampala</sub> |
+| 880 | [AbdulRahman](https://github.com/Abdul17rahman) <sub>&#64;Abdul17rahman</sub> | **12** | 124 | <sub>Kampala</sub> |
+| 881 | [Daud Kakumirizi](https://github.com/kdaud) <sub>&#64;kdaud</sub> | **12** | 118 | <sub>Uganda</sub> |
+| 882 | [MUWONGE HASSAN](https://github.com/mhassan654) <sub>&#64;mhassan654</sub> | **12** | 113 | <sub>Kampala, Uganda</sub> |
+| 883 | [ARIHO NOWAMAANI](https://github.com/ARIHO256) <sub>&#64;ARIHO256</sub> | **12** | 90 | <sub>Kampala Uganda</sub> |
+| 884 | [silverjimmy2](https://github.com/silverjimmy) <sub>&#64;silverjimmy</sub> | **12** | 71 | <sub>Kampala, Uganda</sub> |
+| 885 | [Wilfried M Majaliwa](https://github.com/techymaj) <sub>&#64;techymaj</sub> | **12** | 71 | <sub>Kampala</sub> |
+| 886 | [Obira Daniel](https://github.com/obiradaniel) <sub>&#64;obiradaniel</sub> | **12** | 59 | <sub>Kampala, Uganda, East Africa.</sub> |
+| 887 | [Ntale Swamadu](https://github.com/Ntale3) <sub>&#64;Ntale3</sub> | **12** | 58 | <sub>kampala</sub> |
+| 888 | [Meakelvis](https://github.com/Meakelvis) <sub>&#64;Meakelvis</sub> | **12** | 57 | <sub>Kampala, Uganda</sub> |
+| 889 | [Fred Omongole](https://github.com/EngFred) <sub>&#64;EngFred</sub> | **12** | 56 | <sub>Uganda</sub> |
+| 890 | [Szalik](https://github.com/SzalikDesigns) <sub>&#64;SzalikDesigns</sub> | **12** | 53 | <sub>Uganda</sub> |
+| 891 | [Namuli Joyce](https://github.com/JoyLubega) <sub>&#64;JoyLubega</sub> | **12** | 49 | <sub>kampala</sub> |
+| 892 | [Jurugo Brian](https://github.com/JurugoBrian) <sub>&#64;JurugoBrian</sub> | **12** | 49 | <sub>Kampala</sub> |
+| 893 | [Ogenrwot Aaron](https://github.com/OgenrwotAaron) <sub>&#64;OgenrwotAaron</sub> | **12** | 48 | <sub>Gulu, Uganda</sub> |
+| 894 | [Masaba Musa](https://github.com/Musamasaba98) <sub>&#64;Musamasaba98</sub> | **12** | 47 | <sub>Uganda</sub> |
+| 895 | [Nabunya Lilian](https://github.com/NabunyaLilian) <sub>&#64;NabunyaLilian</sub> | **12** | 47 | <sub>Kampala</sub> |
+| 896 | [Kavuma&#95;Hakim](https://github.com/KavumaHakim) <sub>&#64;KavumaHakim</sub> | **12** | 41 | <sub>Uganda</sub> |
+| 897 | [Matovu Mike](https://github.com/MikeMatovu) <sub>&#64;MikeMatovu</sub> | **12** | 38 | <sub>Uganda</sub> |
+| 898 | [Brenda Tabitha Namwone](https://github.com/TabbyKat123) <sub>&#64;TabbyKat123</sub> | **12** | 38 | <sub>Kampala, Uganda</sub> |
+| 899 | [Letaru Linda Masia](https://github.com/letarulinda) <sub>&#64;letarulinda</sub> | **12** | 36 | <sub>Uganda,Kampala</sub> |
+| 900 | [WarrenMu](https://github.com/WarrenMu) <sub>&#64;WarrenMu</sub> | **12** | 36 | <sub>Kampala Uganda</sub> |
+| 901 | [Fred Zabulon](https://github.com/FredZabu) <sub>&#64;FredZabu</sub> | **12** | 35 | <sub>Kampala, Uganda</sub> |
+| 902 | [IMMACULATE NAYIGA](https://github.com/immaculate098) <sub>&#64;immaculate098</sub> | **12** | 35 | <sub>Kampala-Uganda</sub> |
+| 903 | [OGWANG Denis](https://github.com/Ogwang) <sub>&#64;Ogwang</sub> | **12** | 35 | <sub>Lira, Uganda</sub> |
+| 904 | [Yiga Frank](https://github.com/y1g4) <sub>&#64;y1g4</sub> | **12** | 35 | <sub>Mbarara, Uganda</sub> |
+| 905 | [Calvin Jonathan Sendawula](https://github.com/calvinsendawula) <sub>&#64;calvinsendawula</sub> | **12** | 33 | <sub>Kampala, Uganda</sub> |
+| 906 | [Ernest P. Gbaboh](https://github.com/gbabohernest) <sub>&#64;gbabohernest</sub> | **12** | 33 | <sub>Uganda, Kampala</sub> |
+| 907 | [Jennifer-Raymondo](https://github.com/Jennifer-Raymondo) <sub>&#64;Jennifer-Raymondo</sub> | **12** | 33 | <sub>Uganda</sub> |
+| 908 | [Phillip Mugisa](https://github.com/phillipmugisa) <sub>&#64;phillipmugisa</sub> | **12** | 33 | <sub>Uganda</sub> |
+| 909 | [Herbert Ichama](https://github.com/madrara256) <sub>&#64;madrara256</sub> | **12** | 30 | <sub>Kampala-Uganda</sub> |
+| 910 | [Mucunguzi Moses](https://github.com/Mucunguzi256) <sub>&#64;Mucunguzi256</sub> | **12** | 29 | <sub>UGANDA</sub> |
+| 911 | [Cynthia Ayebare](https://github.com/Cynthia-me) <sub>&#64;Cynthia-me</sub> | **12** | 26 | <sub>Uganda</sub> |
+| 912 | [Hillal Sserunjogi](https://github.com/Hillal-cell) <sub>&#64;Hillal-cell</sub> | **12** | 24 | <sub>Kampala Uganda</sub> |
+| 913 | [Elomunait Omoding John](https://github.com/Elomunait) <sub>&#64;Elomunait</sub> | **12** | 19 | <sub>Kampala, Uganda</sub> |
+| 914 | [Martin Tumwine](https://github.com/martinezdelprenois) <sub>&#64;martinezdelprenois</sub> | **12** | 19 | <sub>kampala, Uganda</sub> |
+| 915 | [Felix Kitaka](https://github.com/kitaka) <sub>&#64;kitaka</sub> | **12** | 18 | <sub>Kampala, Uganda</sub> |
+| 916 | [Phiec](https://github.com/phiec1337) <sub>&#64;phiec1337</sub> | **12** | 16 | <sub>Business</sub> |
+| 917 | [Aine Jimson](https://github.com/primU333) <sub>&#64;primU333</sub> | **12** | 16 | <sub>Kabale Uganda</sub> |
+| 918 | [Kevin Gideon Nsimbe](https://github.com/KevinNsimbe) <sub>&#64;KevinNsimbe</sub> | **12** | 15 | <sub>Kampala Uganda</sub> |
+| 919 | [Tusiime Boub](https://github.com/boub-fixer) <sub>&#64;boub-fixer</sub> | **12** | 11 | <sub>Kampala, Uganda</sub> |
+| 920 | [Mayika Kolongo Gradi](https://github.com/Gmayika) <sub>&#64;Gmayika</sub> | **12** | 11 | <sub>Kampala, Uganda</sub> |
+| 921 | [Henry Ahaisibwe](https://github.com/2400802282-HenryJa) <sub>&#64;2400802282-HenryJa</sub> | **12** | 6 | <sub>Kampala</sub> |
+| 922 | [Ubochi Chibueze Nwamouh](https://github.com/CHIBUEZEUBOCHI) <sub>&#64;CHIBUEZEUBOCHI</sub> | **12** | 4 | <sub>Bushenyi Ishaka Uganda</sub> |
+| 923 | [GDSC Mbarara University](https://github.com/DSCMbararaUST) <sub>&#64;DSCMbararaUST</sub> | **12** | 4 | <sub>Mbarara, Uganda</sub> |
+| 924 | [Ocunex](https://github.com/ocunex) <sub>&#64;ocunex</sub> | **12** | 4 | <sub>Kampala Uganda</sub> |
+| 925 | [RUN ANGELLA MATHEW CENTER UGANDA LTD](https://github.com/kadondibetty) <sub>&#64;kadondibetty</sub> | **12** | 3 | <sub>Bugiri,Uganda</sub> |
+| 926 | [Ddumba Abdallah Kato](https://github.com/Hatalabdallah) <sub>&#64;Hatalabdallah</sub> | **12** | 2 | <sub>Kampala, Uganda</sub> |
+| 927 | [Sulaiman D&#39;Mentus](https://github.com/sulaimandmentus-lang) <sub>&#64;sulaimandmentus-lang</sub> | **12** | 1 | <sub>IGANGA, UGANDA</sub> |
+| 928 | [Tamale Talemwa Collins](https://github.com/ttcol) <sub>&#64;ttcol</sub> | **12** | 1 | <sub>Kampala, Uganda</sub> |
+| 929 | [Maxwell](https://github.com/Maxi254) <sub>&#64;Maxi254</sub> | **11** | 148 | <sub>Uganda</sub> |
+| 930 | [Simon Peter Tamale Kafeero](https://github.com/tamalesimon) <sub>&#64;tamalesimon</sub> | **11** | 133 | <sub>Kampala, Uganda</sub> |
+| 931 | [Suubi Joshua](https://github.com/suubi-joshua) <sub>&#64;suubi-joshua</sub> | **11** | 112 | <sub>Uganda, Kampala</sub> |
+| 932 | [APIPAWE KATOTO](https://github.com/Katotodan) <sub>&#64;Katotodan</sub> | **11** | 108 | <sub>Kampala, Uganda</sub> |
+| 933 | [Kakooza Allan Klaus](https://github.com/Klaus-in-Tech) <sub>&#64;Klaus-in-Tech</sub> | **11** | 78 | <sub>Uganda</sub> |
+| 934 | [Abraham Denis O](https://github.com/denyzabra) <sub>&#64;denyzabra</sub> | **11** | 77 | <sub>Kampala</sub> |
+| 935 | [Paul Kawalya](https://github.com/pkawalya) <sub>&#64;pkawalya</sub> | **11** | 77 | <sub>Kampala Uganda</sub> |
+| 936 | [Kaweesi Joseph](https://github.com/kaweesi) <sub>&#64;kaweesi</sub> | **11** | 75 | <sub>Kampala, Uganda</sub> |
+| 937 | [Steven Mpawulo](https://github.com/steven-mpawulo) <sub>&#64;steven-mpawulo</sub> | **11** | 72 | <sub>Kampala</sub> |
+| 938 | [JJUMBA ERIC BENJAMIN](https://github.com/bjjumba) <sub>&#64;bjjumba</sub> | **11** | 71 | <sub>Kampala, Uganda</sub> |
+| 939 | [Jeremy Alekai Stewart](https://github.com/Jeremy-Alekai) <sub>&#64;Jeremy-Alekai</sub> | **11** | 69 | <sub>Kampala, Uganda</sub> |
+| 940 | [Shafic Zziwa](https://github.com/shafic-21) <sub>&#64;shafic-21</sub> | **11** | 57 | <sub>kampala, Uganda</sub> |
+| 941 | [Uger Paul](https://github.com/Ugerpaul17) <sub>&#64;Ugerpaul17</sub> | **11** | 54 | <sub>Kampala Uganda</sub> |
+| 942 | [Wanfadger](https://github.com/Wanfadger) <sub>&#64;Wanfadger</sub> | **11** | 54 | <sub>Kampala , uganda</sub> |
+| 943 | [Nyabongo Edgar Timothy](https://github.com/nyabongoedgar) <sub>&#64;nyabongoedgar</sub> | **11** | 52 | <sub>Kampala, Uganda</sub> |
+| 944 | [isaac](https://github.com/katongole-isaac) <sub>&#64;katongole-isaac</sub> | **11** | 49 | <sub>Kampala</sub> |
+| 945 | [Agaba-Milton](https://github.com/Agaba-Milton) <sub>&#64;Agaba-Milton</sub> | **11** | 48 | <sub>Kampala, Uganda</sub> |
+| 946 | [Aggi peter](https://github.com/peteraggi) <sub>&#64;peteraggi</sub> | **11** | 48 | <sub>Kampala, Uganda</sub> |
+| 947 | [Anzo Benjamin](https://github.com/AnzoBenjamin) <sub>&#64;AnzoBenjamin</sub> | **11** | 47 | <sub>Uganda</sub> |
+| 948 | [Francis Wangoda](https://github.com/WangodaFrancis667) <sub>&#64;WangodaFrancis667</sub> | **11** | 47 | <sub>Uganda</sub> |
+| 949 | [Kabahinda Rovence](https://github.com/Kabahindarovence13) <sub>&#64;Kabahindarovence13</sub> | **11** | 39 | <sub>Makerere University-Kampala-Uga…</sub> |
+| 950 | [GAMA RICHARD](https://github.com/PyGamma) <sub>&#64;PyGamma</sub> | **11** | 38 | <sub>Kampala, Uganda</sub> |
+| 951 | [Paul Balitema](https://github.com/pbkabali) <sub>&#64;pbkabali</sub> | **11** | 37 | <sub>Kampala, Uganda</sub> |
+| 952 | [IsalanyaMwaseSam](https://github.com/IsalanyaMwaseSam) <sub>&#64;IsalanyaMwaseSam</sub> | **11** | 35 | <sub>Uganda</sub> |
+| 953 | [GreyTown](https://github.com/GreyTown) <sub>&#64;GreyTown</sub> | **11** | 33 | <sub>Kampala Uganda</sub> |
+| 954 | [Duop Tot Puok Chang](https://github.com/puoktot) <sub>&#64;puoktot</sub> | **11** | 32 | <sub>Uganda</sub> |
+| 955 | [Godwin Ojara](https://github.com/ojaragodwin) <sub>&#64;ojaragodwin</sub> | **11** | 30 | <sub>Uganda</sub> |
+| 956 | [Brian Angoda](https://github.com/Brianoop) <sub>&#64;Brianoop</sub> | **11** | 29 | <sub>Kampala, Uganda</sub> |
+| 957 | [Irumva Mapendo Joel](https://github.com/JoelMapendo) <sub>&#64;JoelMapendo</sub> | **11** | 29 | <sub>Kampala</sub> |
+| 958 | [Magero Kyayi Joshua](https://github.com/joshuakyayi256) <sub>&#64;joshuakyayi256</sub> | **11** | 28 | <sub>Kampala Uganda</sub> |
+| 959 | [Kimbowa Owen](https://github.com/owenmicheal) <sub>&#64;owenmicheal</sub> | **11** | 28 | <sub>Uganda</sub> |
+| 960 | [Kasoone Ponthius Poel](https://github.com/Ponthius) <sub>&#64;Ponthius</sub> | **11** | 28 | <sub>Kampala,Entebbe,Uganda</sub> |
+| 961 | [Derrick Obedgiu](https://github.com/derrickobedgiu1) <sub>&#64;derrickobedgiu1</sub> | **11** | 27 | <sub>Uganda</sub> |
+| 962 | [Wamanga Peter](https://github.com/wampet) <sub>&#64;wampet</sub> | **11** | 27 | <sub>Kampala</sub> |
+| 963 | [judith Omega](https://github.com/omegajudith) <sub>&#64;omegajudith</sub> | **11** | 26 | <sub>Kampala Uganda</sub> |
+| 964 | [Ronald Nsereko](https://github.com/codjoero) <sub>&#64;codjoero</sub> | **11** | 23 | <sub>Uganda</sub> |
+| 965 | [Mawa Godwill](https://github.com/godwill1224) <sub>&#64;godwill1224</sub> | **11** | 23 | <sub>Kampala, Uganda</sub> |
+| 966 | [Iden Morisha](https://github.com/morisha) <sub>&#64;morisha</sub> | **11** | 23 | <sub>Uganda</sub> |
+| 967 | [Naphlin Peter](https://github.com/Napho) <sub>&#64;Napho</sub> | **11** | 23 | <sub>Kampala - Uganda</sub> |
+| 968 | [Superkevin828](https://github.com/Superkevin828) <sub>&#64;Superkevin828</sub> | **11** | 23 | <sub>Uganda</sub> |
+| 969 | [Clinton Nkesiga](https://github.com/clintonnkesiga) <sub>&#64;clintonnkesiga</sub> | **11** | 21 | <sub>Kampala</sub> |
+| 970 | [Rwakasiisi Edwin](https://github.com/Edwin-devc) <sub>&#64;Edwin-devc</sub> | **11** | 21 | <sub>Kampala, Uganda</sub> |
+| 971 | [Irene](https://github.com/irenenairuba125-design) <sub>&#64;irenenairuba125-design</sub> | **11** | 21 | <sub>Kampala , Uganda</sub> |
+| 972 | [David Muhanguzi](https://github.com/MuhanguziDavid) <sub>&#64;MuhanguziDavid</sub> | **11** | 21 | <sub>Kampala, Uganda</sub> |
+| 973 | [Jeremiah Carlton](https://github.com/HomieB-tt) <sub>&#64;HomieB-tt</sub> | **11** | 20 | <sub>Kampala, Uganda</sub> |
+| 974 | [Farrell Okello](https://github.com/FarrellOkello) <sub>&#64;FarrellOkello</sub> | **11** | 19 | <sub>Kampala Uganda</sub> |
+| 975 | [Allan kiggundu](https://github.com/allanpro1) <sub>&#64;allanpro1</sub> | **11** | 18 | <sub>kampala Uganda</sub> |
+| 976 | [Kusiimwa](https://github.com/Kusiimwa) <sub>&#64;Kusiimwa</sub> | **11** | 14 | <sub>Kampala, Uganda</sub> |
+| 977 | [NSUBUGA EDIGER](https://github.com/Nsu256) <sub>&#64;Nsu256</sub> | **11** | 14 | <sub>Kampala</sub> |
+| 978 | [Sempereza Abudhala](https://github.com/sempereza) <sub>&#64;sempereza</sub> | **11** | 14 | <sub>Kampala ,Uganda</sub> |
+| 979 | [Arihoona Henry](https://github.com/henryarihoona) <sub>&#64;henryarihoona</sub> | **11** | 9 | <sub>Mbarara Uganda</sub> |
+| 980 | [Allan D Clive](https://github.com/allandclive) <sub>&#64;allandclive</sub> | **11** | 7 | <sub>kampla,Uganda</sub> |
+| 981 | [ssemakula Kevin](https://github.com/alukam) <sub>&#64;alukam</sub> | **11** | 6 | <sub>uganda</sub> |
+| 982 | [Annalytic-programming](https://github.com/Annalytic-programming) <sub>&#64;Annalytic-programming</sub> | **11** | 4 | <sub>Kachumbiro, Uganda</sub> |
+| 983 | [Stanley Ajori](https://github.com/stanleyajori) <sub>&#64;stanleyajori</sub> | **11** | 3 | <sub>Kampala</sub> |
+| 984 | [WPLuganda](https://github.com/WPLuganda) <sub>&#64;WPLuganda</sub> | **11** | 3 | <sub>Kampala</sub> |
+| 985 | [Brian Tulindwa](https://github.com/Tulindwa) <sub>&#64;Tulindwa</sub> | **11** | 2 | <sub>Kampala. Uganda</sub> |
+| 986 | [katerega](https://github.com/katerega) <sub>&#64;katerega</sub> | **10** | 457 | <sub>kampala uganda</sub> |
+| 987 | [Yasin Walum](https://github.com/wyasyn) <sub>&#64;wyasyn</sub> | **10** | 298 | <sub>Kampala, Uganda</sub> |
+| 988 | [Katwebaze Emmanuel](https://github.com/Emmanuel-Katwebaze) <sub>&#64;Emmanuel-Katwebaze</sub> | **10** | 156 | <sub>Kampala - Uganda</sub> |
+| 989 | [GODFREY KIGGUNDU](https://github.com/Kiggundug1) <sub>&#64;Kiggundug1</sub> | **10** | 134 | <sub>KAMPALA UGANDA</sub> |
+| 990 | [Angufibo Lincoln](https://github.com/Lincoln-developer) <sub>&#64;Lincoln-developer</sub> | **10** | 86 | <sub>Kampala-Uganda</sub> |
+| 991 | [MALISH EMMANUEL ABUI](https://github.com/MALISH-WEB) <sub>&#64;MALISH-WEB</sub> | **10** | 86 | <sub>Uganda</sub> |
+| 992 | [juuko henry](https://github.com/JuukoHenry12) <sub>&#64;JuukoHenry12</sub> | **10** | 82 | <sub>Kampala Uganda</sub> |
+| 993 | [Kimtai Lewis](https://github.com/lewiskimtai) <sub>&#64;lewiskimtai</sub> | **10** | 78 | <sub>UGANDA-Kampala</sub> |
+| 994 | [Mick](https://github.com/Micjeal) <sub>&#64;Micjeal</sub> | **10** | 78 | <sub>KAMPALA</sub> |
+| 995 | [Agani Daniel .S](https://github.com/StrongTheDev) <sub>&#64;StrongTheDev</sub> | **10** | 78 | <sub>Kampala, Uganda</sub> |
+| 996 | [Juma Shafara](https://github.com/jumashafara) <sub>&#64;jumashafara</sub> | **10** | 77 | <sub>Kampala, Uganda</sub> |
+| 997 | [Stephen B Bamwite](https://github.com/RonKbS) <sub>&#64;RonKbS</sub> | **10** | 70 | <sub>Kampala, Uganda</sub> |
+| 998 | [Nuwarimpa Victor](https://github.com/vicxtunespro) <sub>&#64;vicxtunespro</sub> | **10** | 68 | <sub>Kampala Uganda</sub> |
+| 999 | [Mugenyi Kevin](https://github.com/MrXeskevin) <sub>&#64;MrXeskevin</sub> | **10** | 66 | <sub>Uganda</sub> |
+| 1000 | [Hamba Abuneri](https://github.com/neri4488) <sub>&#64;neri4488</sub> | **10** | 66 | <sub>Kampala, Uganda</sub> |
 
 </details>
 
@@ -1666,16 +1666,16 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Kampala | 501 | ████████ | #1 <a href="https://github.com/Arison99">&#64;Arison99</a> |
-| Kampala Uganda | 78 | █▎ | #45 <a href="https://github.com/Hussseinkizz">&#64;Hussseinkizz</a> |
-| Kampala-Uganda | 17 | ▎ | #67 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
+| Kampala | 517 | ████████ | #1 <a href="https://github.com/Arison99">&#64;Arison99</a> |
+| Kampala Uganda | 75 | █▏ | #45 <a href="https://github.com/Hussseinkizz">&#64;Hussseinkizz</a> |
+| Kampala-Uganda | 18 | ▎ | #67 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
 | Kampala - Uganda | 17 | ▎ | #82 <a href="https://github.com/Ernestbent">&#64;Ernestbent</a> |
-| Mbarara | 10 | ▏ | #26 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |
-| Entebbe | 8 | ▏ | #163 <a href="https://github.com/francis951">&#64;francis951</a> |
+| Mbarara | 9 | ▏ | #26 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |
+| Entebbe | 8 | ▏ | #162 <a href="https://github.com/francis951">&#64;francis951</a> |
 | Uganda kampala | 7 | ▏ | #100 <a href="https://github.com/Kyomuhe">&#64;Kyomuhe</a> |
-| Kampala- Uganda | 4 | ▏ | #330 <a href="https://github.com/Daniel-Kigozi">&#64;Daniel-Kigozi</a> |
 | Kampala -Uganda | 3 | ▏ | #12 <a href="https://github.com/MUKE-coder">&#64;MUKE-coder</a> |
 | Uganda-Kampala | 3 | ▏ | #213 <a href="https://github.com/Balikuddembe">&#64;Balikuddembe</a> |
+| Kampala- Uganda | 3 | ▏ | #331 <a href="https://github.com/Daniel-Kigozi">&#64;Daniel-Kigozi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,039 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,069 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 43 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

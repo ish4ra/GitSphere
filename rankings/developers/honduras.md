@@ -1425,8 +1425,8 @@
 | 767 | [Carlos Flores](https://github.com/carlos-fl) <sub>&#64;carlos-fl</sub> | **2** | 50 | <sub>Honduras</sub> |
 | 768 | [Joshua Welchez](https://github.com/jshwelz) <sub>&#64;jshwelz</sub> | **2** | 50 | <sub>Honduras</sub> |
 | 769 | [Alberth Godoy](https://github.com/AlexVila0204) <sub>&#64;AlexVila0204</sub> | **2** | 49 | <sub>Honduras</sub> |
-| 770 | [Clent Ebanks](https://github.com/clentebanks) <sub>&#64;clentebanks</sub> | **2** | 49 | <sub>Honduras</sub> |
-| 771 | [Bianco Garay](https://github.com/BiancoGaray) <sub>&#64;BiancoGaray</sub> | **2** | 48 | <sub>Honduras</sub> |
+| 770 | [Bianco Garay](https://github.com/BiancoGaray) <sub>&#64;BiancoGaray</sub> | **2** | 49 | <sub>Honduras</sub> |
+| 771 | [Clent Ebanks](https://github.com/clentebanks) <sub>&#64;clentebanks</sub> | **2** | 49 | <sub>Honduras</sub> |
 | 772 | [Edward J. Pineda](https://github.com/xEdwardP) <sub>&#64;xEdwardP</sub> | **2** | 47 | <sub>Honduras</sub> |
 | 773 | [Ariel Matute](https://github.com/RamonMatute2003) <sub>&#64;RamonMatute2003</sub> | **2** | 45 | <sub>San Pedro Sula/Honduras</sub> |
 | 774 | [Menfi Garcia](https://github.com/Menfi2904) <sub>&#64;Menfi2904</sub> | **2** | 41 | <sub>Honduras</sub> |

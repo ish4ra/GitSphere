@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/m-ou-se"><img src="https://avatars.githubusercontent.com/u/783247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-ou-se"><b>Mara Bos</b></a><br><sub>&#64;m-ou-se</sub></td>
-<td align="right"><b>3,851</b></td>
+<td align="right"><b>3,852</b></td>
 <td align="right">108</td>
 <td><sub>Delft, Netherlands</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Koenkk"><img src="https://avatars.githubusercontent.com/u/2892853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koenkk"><b>Koen Kanters</b></a><br><sub>&#64;Koenkk</sub></td>
-<td align="right"><b>2,662</b></td>
+<td align="right"><b>2,663</b></td>
 <td align="right">93</td>
 <td><sub>The Netherlands, Helmond</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soxoj"><b>Soxoj</b></a><br><sub>&#64;soxoj</sub></td>
-<td align="right"><b>2,536</b></td>
+<td align="right"><b>2,542</b></td>
 <td align="right">116</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/webpro"><img src="https://avatars.githubusercontent.com/u/456426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webpro"><b>Lars Kappert</b></a><br><sub>&#64;webpro</sub></td>
-<td align="right"><b>1,139</b></td>
+<td align="right"><b>1,138</b></td>
 <td align="right">135</td>
 <td><sub>Utrecht, The Netherlands</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

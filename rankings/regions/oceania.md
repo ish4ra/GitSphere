@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <b>🌏 Oceania</b> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,408 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,171 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,157 ranked · 28 countries</sub></a> |
+| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,408 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,172 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,157 ranked · 28 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -92,7 +92,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇲🇭 <a href="../marshall-islands.md">Marshall Islands</a> | 🟡 <a href="../marshall-islands.md">100</a> | 8.7k | 🟢 <a href="../developers/marshall-islands.md">45</a> | 🟢 <a href="../contributors/marshall-islands.md">11</a> |
+| 🇲🇭 <a href="../marshall-islands.md">Marshall Islands</a> | 🟡 <a href="../marshall-islands.md">100</a> | 8.8k | 🟢 <a href="../developers/marshall-islands.md">45</a> | 🟢 <a href="../contributors/marshall-islands.md">11</a> |
 | 🇫🇲 <a href="../micronesia.md">Micronesia</a> | 🟢 <a href="../micronesia.md">100</a> | 130 | 🟢 <a href="../developers/micronesia.md">26</a> | 🟢 <a href="../contributors/micronesia.md">5</a> |
 | 🇬🇺 <a href="../guam.md">Guam</a> | 🟢 <a href="../guam.md">100</a> | 120 | 🟢 <a href="../developers/guam.md">186</a> | 🟢 <a href="../contributors/guam.md">39</a> |
 | 🇺🇲 <a href="../u-s-outlying-islands.md">U.S. Outlying Islands</a> | 🟢 <a href="../u-s-outlying-islands.md">100</a> | 106 | 🟢 <a href="../developers/u-s-outlying-islands.md">16</a> | 🟢 <a href="../contributors/u-s-outlying-islands.md">3</a> |
@@ -109,8 +109,8 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | 🇵🇫 <a href="../french-polynesia.md">French Polynesia</a> | 🟡 <a href="../french-polynesia.md">100</a> | 1.8k | 🟢 <a href="../developers/french-polynesia.md">173</a> | 🟢 <a href="../contributors/french-polynesia.md">59</a> |
 | 🇹🇴 <a href="../tonga.md">Tonga</a> | 🟢 <a href="../tonga.md">100</a> | 1.2k | 🟢 <a href="../developers/tonga.md">116</a> | 🟢 <a href="../contributors/tonga.md">39</a> |
 | 🇹🇰 <a href="../tokelau.md">Tokelau</a> | 🟢 <a href="../tokelau.md">43</a> | 249 | 🟢 <a href="../developers/tokelau.md">13</a> | 🟢 <a href="../contributors/tokelau.md">4</a> |
+| 🇼🇸 <a href="../samoa.md">Samoa</a> | 🟢 <a href="../samoa.md">100</a> | 121 | 🟢 <a href="../developers/samoa.md">46</a> | 🟡 <a href="../contributors/samoa.md">18</a> |
 | 🇵🇳 <a href="../pitcairn-islands.md">Pitcairn Islands</a> | 🟢 <a href="../pitcairn-islands.md">62</a> | 99 | 🟢 <a href="../developers/pitcairn-islands.md">16</a> | 🟢 <a href="../contributors/pitcairn-islands.md">2</a> |
-| 🇼🇸 <a href="../samoa.md">Samoa</a> | 🟢 <a href="../samoa.md">100</a> | 79 | 🟢 <a href="../developers/samoa.md">45</a> | 🟢 <a href="../contributors/samoa.md">18</a> |
 | 🇨🇰 <a href="../cook-islands.md">Cook Islands</a> | 🟢 <a href="../cook-islands.md">100</a> | 61 | 🟢 <a href="../developers/cook-islands.md">35</a> | 🟢 <a href="../contributors/cook-islands.md">12</a> |
 | 🇹🇻 <a href="../tuvalu.md">Tuvalu</a> | 🟢 <a href="../tuvalu.md">96</a> | 56 | 🟢 <a href="../developers/tuvalu.md">26</a> | 🟢 <a href="../contributors/tuvalu.md">7</a> |
 | 🇳🇺 <a href="../niue.md">Niue</a> | 🟢 <a href="../niue.md">40</a> | 12 | 🟢 <a href="../developers/niue.md">15</a> | 🟢 <a href="../contributors/niue.md">1</a> |

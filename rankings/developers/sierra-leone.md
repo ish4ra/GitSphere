@@ -1073,15 +1073,15 @@
 | 431 | [Alpha Hamidu Jalloh ID 5193](https://github.com/Kingballer028) <sub>&#64;Kingballer028</sub> | **0** | 10 | <sub>Rokel, Freetown Sierra Leone</sub> |
 | 432 | [Mansaray Fathelae Morlai](https://github.com/medrahmanz-max) <sub>&#64;medrahmanz-max</sub> | **0** | 10 | <sub>Freetown Sierra Leone</sub> |
 | 433 | [Titus T. Bangura](https://github.com/titustbangura) <sub>&#64;titustbangura</sub> | **0** | 10 | <sub>Sierra Leone</sub> |
-| 434 | [David Hassan Bangura](https://github.com/davidhassanbangura2-pixel) <sub>&#64;davidhassanbangura2-pixel</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 435 | [Abdul Bannister Fatorma](https://github.com/fatormabannister671-ux) <sub>&#64;fatormabannister671-ux</sub> | **0** | 9 | <sub>Freetown - Sierra Leone</sub> |
-| 436 | [Francis Sesay](https://github.com/Francis0496) <sub>&#64;Francis0496</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 437 | [Joshau Claude Thompson](https://github.com/j06352811-cell) <sub>&#64;j06352811-cell</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 438 | [PlusCodeAJ](https://github.com/Jamesamadu) <sub>&#64;Jamesamadu</sub> | **0** | 9 | <sub>Freetown Sierra Leone</sub> |
-| 439 | [NOAH](https://github.com/noahtarawallie) <sub>&#64;noahtarawallie</sub> | **0** | 9 | <sub>FREETOWN, SIERRA LEONE</sub> |
-| 440 | [Samuel Luke Gbla](https://github.com/samuellukegbla) <sub>&#64;samuellukegbla</sub> | **0** | 9 | <sub>Freetown, Sierra Leone</sub> |
-| 441 | [Sydney Renner-Thomas](https://github.com/sydneyhuntalone) <sub>&#64;sydneyhuntalone</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 442 | [Abdulrahim Jalloh](https://github.com/abdulrahimj) <sub>&#64;abdulrahimj</sub> | **0** | 8 | <sub>Sierra Leone, West Africa</sub> |
+| 434 | [Abdulrahim Jalloh](https://github.com/abdulrahimj) <sub>&#64;abdulrahimj</sub> | **0** | 9 | <sub>Sierra Leone, West Africa</sub> |
+| 435 | [David Hassan Bangura](https://github.com/davidhassanbangura2-pixel) <sub>&#64;davidhassanbangura2-pixel</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
+| 436 | [Abdul Bannister Fatorma](https://github.com/fatormabannister671-ux) <sub>&#64;fatormabannister671-ux</sub> | **0** | 9 | <sub>Freetown - Sierra Leone</sub> |
+| 437 | [Francis Sesay](https://github.com/Francis0496) <sub>&#64;Francis0496</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
+| 438 | [Joshau Claude Thompson](https://github.com/j06352811-cell) <sub>&#64;j06352811-cell</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
+| 439 | [PlusCodeAJ](https://github.com/Jamesamadu) <sub>&#64;Jamesamadu</sub> | **0** | 9 | <sub>Freetown Sierra Leone</sub> |
+| 440 | [NOAH](https://github.com/noahtarawallie) <sub>&#64;noahtarawallie</sub> | **0** | 9 | <sub>FREETOWN, SIERRA LEONE</sub> |
+| 441 | [Samuel Luke Gbla](https://github.com/samuellukegbla) <sub>&#64;samuellukegbla</sub> | **0** | 9 | <sub>Freetown, Sierra Leone</sub> |
+| 442 | [Sydney Renner-Thomas](https://github.com/sydneyhuntalone) <sub>&#64;sydneyhuntalone</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
 | 443 | [chief](https://github.com/chief172) <sub>&#64;chief172</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
 | 444 | [DAVID HENRY SAM](https://github.com/davidhenrysam1-create) <sub>&#64;davidhenrysam1-create</sub> | **0** | 8 | <sub>SIERRA LEONE, MAKENI.</sub> |
 | 445 | [Ishmeal fofanah](https://github.com/ishmealfofanah414-blip) <sub>&#64;ishmealfofanah414-blip</sub> | **0** | 8 | <sub>Freetown Sierra Leone</sub> |

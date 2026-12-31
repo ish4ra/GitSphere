@@ -799,11 +799,11 @@
 | 165 | [Anousone Luagnhkot](https://github.com/luangkhot) <sub>&#64;luangkhot</sub> | **3** | 5 | <sub>Vientiane Laos</sub> |
 | 166 | [Savan](https://github.com/Rasa-Savan) <sub>&#64;Rasa-Savan</sub> | **3** | 5 | <sub>Vientiane, Lao P.D.R</sub> |
 | 167 | [thongsao-codecools](https://github.com/thongsao2020) <sub>&#64;thongsao2020</sub> | **3** | 5 | <sub>Vientiane, Laos</sub> |
-| 168 | [Xaipasith](https://github.com/Xaipasith) <sub>&#64;Xaipasith</sub> | **3** | 5 | <sub>Vientian Laos</sub> |
-| 169 | [Aitthisone (IT) Duangsompheang](https://github.com/aitthisonedev) <sub>&#64;aitthisonedev</sub> | **3** | 4 | <sub>Vientiane Laos</sub> |
-| 170 | [angie](https://github.com/angieLatdavone) <sub>&#64;angieLatdavone</sub> | **3** | 4 | <sub>laos</sub> |
-| 171 | [Oudomsak PHABOUDY](https://github.com/Oudomsak5566) <sub>&#64;Oudomsak5566</sub> | **3** | 4 | <sub>Laos</sub> |
-| 172 | [Tommy Bountham](https://github.com/tommyvone) <sub>&#64;tommyvone</sub> | **3** | 4 | <sub>Luang Prabang</sub> |
+| 168 | [Tommy Bountham](https://github.com/tommyvone) <sub>&#64;tommyvone</sub> | **3** | 5 | <sub>Luang Prabang</sub> |
+| 169 | [Xaipasith](https://github.com/Xaipasith) <sub>&#64;Xaipasith</sub> | **3** | 5 | <sub>Vientian Laos</sub> |
+| 170 | [Aitthisone (IT) Duangsompheang](https://github.com/aitthisonedev) <sub>&#64;aitthisonedev</sub> | **3** | 4 | <sub>Vientiane Laos</sub> |
+| 171 | [angie](https://github.com/angieLatdavone) <sub>&#64;angieLatdavone</sub> | **3** | 4 | <sub>laos</sub> |
+| 172 | [Oudomsak PHABOUDY](https://github.com/Oudomsak5566) <sub>&#64;Oudomsak5566</sub> | **3** | 4 | <sub>Laos</sub> |
 | 173 | [ບັກແຮ້ມ](https://github.com/02059200079) <sub>&#64;02059200079</sub> | **3** | 3 | <sub>laos</sub> |
 | 174 | [Ct-p-h-w](https://github.com/Ct-p-h-w) <sub>&#64;Ct-p-h-w</sub> | **3** | 3 | <sub>Veintaine laos</sub> |
 | 175 | [KMNP](https://github.com/keomanophone) <sub>&#64;keomanophone</sub> | **3** | 3 | <sub>Vientiane, Laos</sub> |
@@ -1356,7 +1356,7 @@
 | Vientiane | 240 | ████████ | #3 <a href="https://github.com/TheBrown">&#64;TheBrown</a> |
 | Vientiane Capital | 14 | ▌ | #27 <a href="https://github.com/Chanthale">&#64;Chanthale</a> |
 | Vientiane Laos | 14 | ▌ | #95 <a href="https://github.com/kris-lx">&#64;kris-lx</a> |
-| Luang Prabang | 7 | ▎ | #172 <a href="https://github.com/tommyvone">&#64;tommyvone</a> |
+| Luang Prabang | 7 | ▎ | #168 <a href="https://github.com/tommyvone">&#64;tommyvone</a> |
 | Vientaine | 6 | ▎ | #51 <a href="https://github.com/Yingyony0097">&#64;Yingyony0097</a> |
 | Savannakhet | 5 | ▏ | #23 <a href="https://github.com/JarnKet">&#64;JarnKet</a> |
 | East Laos | 4 | ▏ | #132 <a href="https://github.com/panasoniclam">&#64;panasoniclam</a> |

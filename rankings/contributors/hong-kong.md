@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Anduin2017"><img src="https://avatars.githubusercontent.com/u/19531547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anduin2017"><b>Anduin Xue</b></a><br><sub>&#64;Anduin2017 · 3,587 followers</sub></td>
+<td><a href="https://github.com/Anduin2017"><img src="https://avatars.githubusercontent.com/u/19531547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anduin2017"><b>Anduin Xue</b></a><br><sub>&#64;Anduin2017 · 3,586 followers</sub></td>
 <td align="right"><b>22,291</b></td>
 <td align="right">22,148</td>
 <td align="right">24</td>
@@ -630,8 +630,8 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/unrealandychan"><img src="https://avatars.githubusercontent.com/u/24773536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unrealandychan"><b>Caffeine Coder</b></a><br><sub>&#64;unrealandychan · 24 followers</sub></td>
-<td align="right"><b>2,021</b></td>
-<td align="right">1,303</td>
+<td align="right"><b>2,025</b></td>
+<td align="right">1,305</td>
 <td align="right">64</td>
 <td align="right">41</td>
 <td align="right">551</td>
@@ -1147,7 +1147,7 @@
 | 303 | [Chris Cheung](https://github.com/cmkwong) <sub>&#64;cmkwong</sub> | **448** | 445 | 0 | 0 | 2 |
 | 304 | [Austin Chang](https://github.com/ac5tin) <sub>&#64;ac5tin</sub> | **448** | 428 | 3 | 1 | 2 |
 | 305 | [Xi Liu](https://github.com/saschapojot) <sub>&#64;saschapojot</sub> | **446** | 433 | 0 | 0 | 0 |
-| 306 | [eric ho](https://github.com/wingsum93) <sub>&#64;wingsum93</sub> | **445** | 377 | 54 | 0 | 0 |
+| 306 | [eric ho](https://github.com/wingsum93) <sub>&#64;wingsum93</sub> | **446** | 378 | 54 | 0 | 0 |
 | 307 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **444** | 314 | 83 | 16 | 14 |
 | 308 | [Eric Long](https://github.com/hack3ric) <sub>&#64;hack3ric</sub> | **442** | 417 | 4 | 1 | 1 |
 | 309 | [Joseph Wang](https://github.com/joequant) <sub>&#64;joequant</sub> | **441** | 358 | 39 | 0 | 40 |
@@ -1482,12 +1482,12 @@
 | 630 | [kelvin-lee-cl](https://github.com/kelvin-lee-cl) <sub>&#64;kelvin-lee-cl</sub> | **103** | 87 | 0 | 0 | 0 |
 | 631 | [Keith Yeung](https://github.com/KiChjang) <sub>&#64;KiChjang</sub> | **103** | 60 | 17 | 10 | 0 |
 | 632 | [ZHIHENG LYU](https://github.com/cogito233) <sub>&#64;cogito233</sub> | **103** | 60 | 37 | 1 | 0 |
-| 633 | [LU Yidan](https://github.com/lu-yidan) <sub>&#64;lu-yidan</sub> | **103** | 42 | 0 | 0 | 3 |
-| 634 | [Xuancheng Rong](https://github.com/rongxuancheng) <sub>&#64;rongxuancheng</sub> | **102** | 61 | 2 | 0 | 3 |
-| 635 | [Tommy Au](https://github.com/smarttommyau) <sub>&#64;smarttommyau</sub> | **101** | 83 | 5 | 0 | 1 |
-| 636 | [GAO WEI](https://github.com/gaow0007) <sub>&#64;gaow0007</sub> | **100** | 99 | 0 | 0 | 0 |
-| 637 | [Murad](https://github.com/Murad1997) <sub>&#64;Murad1997</sub> | **100** | 63 | 7 | 0 | 0 |
-| 638 | [5YenNeko 🦊](https://github.com/OodavidsinoO) <sub>&#64;OodavidsinoO</sub> | **100** | 49 | 0 | 1 | 9 |
+| 633 | [Xuancheng Rong](https://github.com/rongxuancheng) <sub>&#64;rongxuancheng</sub> | **102** | 61 | 2 | 0 | 3 |
+| 634 | [Tommy Au](https://github.com/smarttommyau) <sub>&#64;smarttommyau</sub> | **101** | 83 | 5 | 0 | 1 |
+| 635 | [GAO WEI](https://github.com/gaow0007) <sub>&#64;gaow0007</sub> | **100** | 99 | 0 | 0 | 0 |
+| 636 | [Murad](https://github.com/Murad1997) <sub>&#64;Murad1997</sub> | **100** | 63 | 7 | 0 | 0 |
+| 637 | [5YenNeko 🦊](https://github.com/OodavidsinoO) <sub>&#64;OodavidsinoO</sub> | **100** | 49 | 0 | 1 | 9 |
+| 638 | [LU Yidan](https://github.com/lu-yidan) <sub>&#64;lu-yidan</sub> | **100** | 42 | 0 | 0 | 3 |
 | 639 | [Louis](https://github.com/ShuaiLYU) <sub>&#64;ShuaiLYU</sub> | **99** | 83 | 11 | 2 | 0 |
 | 640 | [Haosong Peng](https://github.com/Livioni) <sub>&#64;Livioni</sub> | **98** | 59 | 2 | 0 | 8 |
 | 641 | [幻梦晓寒&#95;kaka](https://github.com/Dreamkaka) <sub>&#64;Dreamkaka</sub> | **97** | 77 | 5 | 0 | 1 |
@@ -1750,13 +1750,13 @@
 | 890 | [Kenta Iwasaki](https://github.com/lithdew) <sub>&#64;lithdew</sub> | **36** | 26 | 6 | 0 | 1 |
 | 891 | [Leeco](https://github.com/leecobaby) <sub>&#64;leecobaby</sub> | **36** | 25 | 4 | 0 | 1 |
 | 892 | [QIUYU YANG](https://github.com/ArtiPyHeart) <sub>&#64;ArtiPyHeart</sub> | **36** | 24 | 1 | 0 | 2 |
-| 893 | [richardgu](https://github.com/277631272) <sub>&#64;277631272</sub> | **36** | 1 | 3 | 1 | 5 |
-| 894 | [Pan An](https://github.com/UnclePanPanda) <sub>&#64;UnclePanPanda</sub> | **36** | 0 | 0 | 0 | 0 |
-| 895 | [zhenxian](https://github.com/zhengzhenxian) <sub>&#64;zhengzhenxian</sub> | **35** | 31 | 2 | 0 | 1 |
-| 896 | [Dave Brown](https://github.com/davebza) <sub>&#64;davebza</sub> | **35** | 30 | 0 | 0 | 0 |
-| 897 | [Dibya Jyoti Sarmah](https://github.com/gyroscop) <sub>&#64;gyroscop</sub> | **35** | 28 | 0 | 0 | 0 |
-| 898 | [Yijun Yang](https://github.com/yangyijune) <sub>&#64;yangyijune</sub> | **35** | 25 | 0 | 0 | 0 |
-| 899 | [Linhx](https://github.com/linhxxx) <sub>&#64;linhxxx</sub> | **35** | 13 | 7 | 0 | 3 |
+| 893 | [Linhx](https://github.com/linhxxx) <sub>&#64;linhxxx</sub> | **36** | 13 | 7 | 0 | 3 |
+| 894 | [richardgu](https://github.com/277631272) <sub>&#64;277631272</sub> | **36** | 1 | 3 | 1 | 5 |
+| 895 | [Pan An](https://github.com/UnclePanPanda) <sub>&#64;UnclePanPanda</sub> | **36** | 0 | 0 | 0 | 0 |
+| 896 | [zhenxian](https://github.com/zhengzhenxian) <sub>&#64;zhengzhenxian</sub> | **35** | 31 | 2 | 0 | 1 |
+| 897 | [Dave Brown](https://github.com/davebza) <sub>&#64;davebza</sub> | **35** | 30 | 0 | 0 | 0 |
+| 898 | [Dibya Jyoti Sarmah](https://github.com/gyroscop) <sub>&#64;gyroscop</sub> | **35** | 28 | 0 | 0 | 0 |
+| 899 | [Yijun Yang](https://github.com/yangyijune) <sub>&#64;yangyijune</sub> | **35** | 25 | 0 | 0 | 0 |
 | 900 | [Haven Cozy](https://github.com/havencozy) <sub>&#64;havencozy</sub> | **35** | 5 | 0 | 0 | 0 |
 | 901 | [Arumi Sakura](https://github.com/arumi-s) <sub>&#64;arumi-s</sub> | **34** | 33 | 0 | 0 | 0 |
 | 902 | [Felix](https://github.com/felixng) <sub>&#64;felixng</sub> | **34** | 33 | 0 | 0 | 0 |

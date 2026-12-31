@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>29</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AS.json">JSON</a>
 
 </div>
 
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/ZengQT1125"><img src="https://avatars.githubusercontent.com/u/25810164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZengQT1125"><b>Ushek Salan</b></a><br><sub>&#64;ZengQT1125</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><sub>American Samoa</sub></td>
 </tr>
 <tr>

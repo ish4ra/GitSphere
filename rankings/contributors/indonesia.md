@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendisantika"><b>Hendi Santika</b></a><br><sub>&#64;hendisantika · 2,080 followers</sub></td>
+<td><a href="https://github.com/hendisantika"><img src="https://avatars.githubusercontent.com/u/3713580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendisantika"><b>Hendi Santika</b></a><br><sub>&#64;hendisantika · 2,078 followers</sub></td>
 <td align="right"><b>39,131</b></td>
 <td align="right">37,214</td>
 <td align="right">68</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/dwisiswant0"><img src="https://avatars.githubusercontent.com/u/25837540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwisiswant0"><b>dw1</b></a><br><sub>&#64;dwisiswant0 · 2,349 followers</sub></td>
+<td><a href="https://github.com/dwisiswant0"><img src="https://avatars.githubusercontent.com/u/25837540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwisiswant0"><b>dw1</b></a><br><sub>&#64;dwisiswant0 · 2,350 followers</sub></td>
 <td align="right"><b>4,263</b></td>
 <td align="right">2,040</td>
 <td align="right">719</td>
@@ -937,16 +937,16 @@
 | 101 | [Miftahul Arifin](https://github.com/arifintahu) <sub>&#64;arifintahu</sub> | **2,045** | 1,671 | 285 | 1 | 59 |
 | 102 | [Zhinea](https://github.com/zhinea) <sub>&#64;zhinea</sub> | **2,005** | 1,984 | 4 | 0 | 0 |
 | 103 | [N. Fajri](https://github.com/masb0ymas) <sub>&#64;masb0ymas</sub> | **1,989** | 1,741 | 203 | 0 | 8 |
-| 104 | [satr14](https://github.com/satr14washere) <sub>&#64;satr14washere</sub> | **1,965** | 1,787 | 5 | 164 | 4 |
-| 105 | [Triananda Fajar Ramadhan](https://github.com/trianandafajar) <sub>&#64;trianandafajar</sub> | **1,953** | 1,913 | 0 | 0 | 0 |
-| 106 | [Reza Fauzan Adhima](https://github.com/rezafauzan) <sub>&#64;rezafauzan</sub> | **1,916** | 1,782 | 8 | 15 | 27 |
-| 107 | [Ridlo Abelian](https://github.com/ridloabelian) <sub>&#64;ridloabelian</sub> | **1,915** | 916 | 307 | 562 | 29 |
-| 108 | [Roedy Rustam](https://github.com/roedyrustam) <sub>&#64;roedyrustam</sub> | **1,899** | 1,748 | 79 | 2 | 13 |
-| 109 | [Muhammad Azar Nuzy](https://github.com/azarnuzy) <sub>&#64;azarnuzy</sub> | **1,863** | 1,506 | 116 | 0 | 224 |
-| 110 | [Azhe Kun](https://github.com/azhe403) <sub>&#64;azhe403</sub> | **1,858** | 1,841 | 5 | 0 | 2 |
-| 111 | [Tirtadwipa Manunggal](https://github.com/liberocks) <sub>&#64;liberocks</sub> | **1,844** | 1,363 | 456 | 7 | 1 |
-| 112 | [Bagas Satria](https://github.com/bagasstrongman) <sub>&#64;bagasstrongman</sub> | **1,822** | 1,819 | 0 | 0 | 1 |
-| 113 | [taqin](https://github.com/fdciabdul) <sub>&#64;fdciabdul</sub> | **1,815** | 1,531 | 204 | 2 | 34 |
+| 104 | [taqin](https://github.com/fdciabdul) <sub>&#64;fdciabdul</sub> | **1,971** | 1,676 | 216 | 2 | 34 |
+| 105 | [satr14](https://github.com/satr14washere) <sub>&#64;satr14washere</sub> | **1,965** | 1,787 | 5 | 164 | 4 |
+| 106 | [Triananda Fajar Ramadhan](https://github.com/trianandafajar) <sub>&#64;trianandafajar</sub> | **1,953** | 1,913 | 0 | 0 | 0 |
+| 107 | [Reza Fauzan Adhima](https://github.com/rezafauzan) <sub>&#64;rezafauzan</sub> | **1,916** | 1,782 | 8 | 15 | 27 |
+| 108 | [Ridlo Abelian](https://github.com/ridloabelian) <sub>&#64;ridloabelian</sub> | **1,915** | 916 | 307 | 562 | 29 |
+| 109 | [Roedy Rustam](https://github.com/roedyrustam) <sub>&#64;roedyrustam</sub> | **1,899** | 1,748 | 79 | 2 | 13 |
+| 110 | [Muhammad Azar Nuzy](https://github.com/azarnuzy) <sub>&#64;azarnuzy</sub> | **1,863** | 1,506 | 116 | 0 | 224 |
+| 111 | [Azhe Kun](https://github.com/azhe403) <sub>&#64;azhe403</sub> | **1,858** | 1,841 | 5 | 0 | 2 |
+| 112 | [Tirtadwipa Manunggal](https://github.com/liberocks) <sub>&#64;liberocks</sub> | **1,844** | 1,363 | 456 | 7 | 1 |
+| 113 | [Bagas Satria](https://github.com/bagasstrongman) <sub>&#64;bagasstrongman</sub> | **1,822** | 1,819 | 0 | 0 | 1 |
 | 114 | [pyk](https://github.com/pyk) <sub>&#64;pyk</sub> | **1,804** | 1,785 | 3 | 0 | 3 |
 | 115 | [youyoumu](https://github.com/youyoumu) <sub>&#64;youyoumu</sub> | **1,800** | 1,780 | 0 | 0 | 10 |
 | 116 | [M Zidan Fatonie](https://github.com/mzf11125) <sub>&#64;mzf11125</sub> | **1,782** | 1,461 | 219 | 7 | 14 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [Alfi Maulana](https://github.com/threeal) <sub>&#64;threeal</sub> | **1,978** | #11 |
 | 🥈 | [dw1](https://github.com/dwisiswant0) <sub>&#64;dwisiswant0</sub> | **819** | #35 |
 | 🥉 | [Yahya Fakhroji](https://github.com/yahyafakhroji) <sub>&#64;yahyafakhroji</sub> | **710** | #42 |
-| 4 | [Ridlo Abelian](https://github.com/ridloabelian) <sub>&#64;ridloabelian</sub> | **562** | #107 |
+| 4 | [Ridlo Abelian](https://github.com/ridloabelian) <sub>&#64;ridloabelian</sub> | **562** | #108 |
 | 5 | [Abdul Malik Ikhsan](https://github.com/samsonasik) <sub>&#64;samsonasik</sub> | **345** | #14 |
 | 6 | [Meysam](https://github.com/meysam81) <sub>&#64;meysam81</sub> | **271** | #117 |
 | 7 | [Bervianto Leo Pratama](https://github.com/berviantoleo) <sub>&#64;berviantoleo</sub> | **244** | #182 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,387 of 2,498 discovered developers (1,111 awaiting measurement).
+- **Measured:** 1,387 of 2,500 discovered developers (1,113 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 183 in round 1.

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 987</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;28k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MK.json">JSON</a>
 
 </div>
 
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/ZoranPandovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZoranPandovski/al-go-rithms"><b>ZoranPandovski/al-go-rithms</b></a><br><sub>:musical&#95;note: Algorithms written in different programming languages - https://zoranpandovski.github.io/al-go-rithms/</sub></td>
 <td align="right"><b>1,374</b></td>
-<td align="right">1,907</td>
+<td align="right">1,906</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -124,14 +124,14 @@
 <td align="right">15</td>
 <td><img src="https://github.com/vvangelovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vvangelovski/django-audit-log"><b>vvangelovski/django-audit-log</b></a><br><sub>Audit log for your Django models</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">90</td>
+<td align="right">89</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/losisin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/losisin/helm-values-schema-json"><b>losisin/helm-values-schema-json</b></a><br><sub>Helm plugin for generating values.schema.json from multiple values files</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">35</td>
+<td align="right"><b>228</b></td>
+<td align="right">36</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | PHP | 4 | ██▏ | 459 | #22 <a href="https://github.com/gdarko/laravel-vue-starter">gdarko/laravel-vue-starter</a> |
 | OCaml | 4 | ██▏ | 337 | #17 <a href="https://github.com/Risto-Stevcev/bastet">Risto-Stevcev/bastet</a> |
 | C# | 4 | ██▏ | 173 | #42 <a href="https://github.com/EmitKnowledge/Signals">EmitKnowledge/Signals</a> |
-| Go | 3 | █▋ | 312 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
+| Go | 3 | █▋ | 313 | #16 <a href="https://github.com/losisin/helm-values-schema-json">losisin/helm-values-schema-json</a> |
 | Jupyter Notebook | 2 | █▏ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
 | HTML | 2 | █▏ | 858 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
 | CSS | 2 | █▏ | 429 | #12 <a href="https://github.com/ZoranPandovski/awesome-testing-tools">ZoranPandovski/awesome-testing-tools</a> |

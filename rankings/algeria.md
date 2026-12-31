@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;54k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;54k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
 
 </div>
 
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/abdallahmehiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdallahmehiz/mpvKt"><b>abdallahmehiz/mpvKt</b></a><br><sub>A media player for android, based on mpv-android and built with Jetpack Compose.</sub></td>
-<td align="right"><b>1,340</b></td>
-<td align="right">96</td>
+<td align="right"><b>1,339</b></td>
+<td align="right">97</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/h4x0r-dz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h4x0r-dz/Leaked-Credentials"><b>h4x0r-dz/Leaked-Credentials</b></a><br><sub>how to look for Leaked Credentials !</sub></td>
-<td align="right"><b>1,174</b></td>
+<td align="right"><b>1,173</b></td>
 <td align="right">154</td>
 <td>—</td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/Khiro95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Khiro95/Awqat-Salaat"><b>Khiro95/Awqat-Salaat</b></a><br><sub>A simple Windows widget to show the time of the next prayer alongside a countdown on the taskbar.</sub></td>
 <td align="right"><b>250</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/yasserbdj96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yasserbdj96/hiphp"><b>yasserbdj96/hiphp</b></a><br><sub>The BackDoor of HIPHP gives you the power to control websites based on PHP using HTTP/HTTPS protocol. By sending files,…</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Saboo24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saboo24/Portfolio1"><b>Saboo24/Portfolio1</b></a><br><sub>This is a fully responsive personal portfolio website showcasing my projects, services, and contact information. Built…</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">31</td>
 <td>HTML</td>
 </tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/RabehX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RabehX/Securify"><b>RabehX/Securify</b></a><br><sub>Yet another root checker and Play Integrity app for Android.</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">6</td>
+<td align="right"><b>177</b></td>
+<td align="right">5</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 154 in round 1.
+- **Location discovery:** term 32 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

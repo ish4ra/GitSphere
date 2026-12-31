@@ -1015,33 +1015,33 @@
 | 179 | [Alex Cerezo](https://github.com/mercer3014) <sub>&#64;mercer3014</sub> | **325** | 296 | 18 | 0 | 2 |
 | 180 | [Carlos Sanjines Aldazosa](https://github.com/monoald) <sub>&#64;monoald</sub> | **323** | 319 | 1 | 0 | 0 |
 | 181 | [Daniel Moya](https://github.com/danielmoya98) <sub>&#64;danielmoya98</sub> | **322** | 307 | 0 | 0 | 0 |
-| 182 | [S. Rodrigo Cárdenas R](https://github.com/srodrigo23) <sub>&#64;srodrigo23</sub> | **322** | 295 | 10 | 0 | 2 |
-| 183 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **321** | 304 | 5 | 0 | 0 |
-| 184 | [webdevbro](https://github.com/wdbprojects) <sub>&#64;wdbprojects</sub> | **321** | 239 | 65 | 0 | 0 |
-| 185 | [Hugo Santiago Nava Gonzales](https://github.com/S0laReX) <sub>&#64;S0laReX</sub> | **320** | 273 | 26 | 2 | 0 |
-| 186 | [Obed](https://github.com/obed-tc) <sub>&#64;obed-tc</sub> | **317** | 213 | 102 | 0 | 1 |
-| 187 | [Diego Hurtado Vargas](https://github.com/Diego785) <sub>&#64;Diego785</sub> | **316** | 310 | 2 | 0 | 0 |
-| 188 | [Davp94](https://github.com/Davp94) <sub>&#64;Davp94</sub> | **313** | 292 | 0 | 0 | 0 |
-| 189 | [Carlos Olivera Terrazas](https://github.com/carlos-olivera) <sub>&#64;carlos-olivera</sub> | **312** | 171 | 78 | 37 | 14 |
-| 190 | [Rossmel](https://github.com/rossmelabasto) <sub>&#64;rossmelabasto</sub> | **307** | 275 | 9 | 0 | 1 |
-| 191 | [Hedi Montaño Herrera](https://github.com/HedilMHerrera) <sub>&#64;HedilMHerrera</sub> | **305** | 210 | 16 | 29 | 31 |
-| 192 | [Nicole Gomez Saaavedra](https://github.com/nicolegs22) <sub>&#64;nicolegs22</sub> | **304** | 286 | 2 | 0 | 0 |
-| 193 | [Alejandro Caballero](https://github.com/alecaballero17) <sub>&#64;alecaballero17</sub> | **303** | 293 | 0 | 0 | 0 |
-| 194 | [Alejandro C.V.](https://github.com/AleDevCV) <sub>&#64;AleDevCV</sub> | **303** | 260 | 28 | 1 | 0 |
-| 195 | [Jose Andres Marca Cruz](https://github.com/JoseMarca17) <sub>&#64;JoseMarca17</sub> | **300** | 268 | 1 | 0 | 0 |
-| 196 | [Hassan Lopez](https://github.com/ha55an-priv) <sub>&#64;ha55an-priv</sub> | **299** | 241 | 48 | 0 | 0 |
-| 197 | [Jpriveram](https://github.com/Jpriveram) <sub>&#64;Jpriveram</sub> | **297** | 231 | 53 | 1 | 0 |
-| 198 | [Kevin Cristhian Villca Torrico](https://github.com/kev-torrico) <sub>&#64;kev-torrico</sub> | **296** | 266 | 14 | 1 | 0 |
-| 199 | [irvin](https://github.com/irvin373) <sub>&#64;irvin373</sub> | **296** | 247 | 18 | 6 | 10 |
-| 200 | [Ernesto Rivera](https://github.com/rivera-ernesto) <sub>&#64;rivera-ernesto</sub> | **296** | 171 | 39 | 0 | 82 |
-| 201 | [LuisFuturo](https://github.com/LuisFuturo01) <sub>&#64;LuisFuturo01</sub> | **295** | 258 | 2 | 0 | 0 |
-| 202 | [Alan Mora Vargas](https://github.com/Arom7) <sub>&#64;Arom7</sub> | **294** | 271 | 8 | 5 | 0 |
-| 203 | [Santiago Abuawad](https://github.com/linuxenthusiastic) <sub>&#64;linuxenthusiastic</sub> | **294** | 265 | 2 | 0 | 1 |
-| 204 | [Ariel Chura](https://github.com/arielscc) <sub>&#64;arielscc</sub> | **292** | 290 | 0 | 0 | 0 |
-| 205 | [Diego Valdez](https://github.com/GatoCoder282) <sub>&#64;GatoCoder282</sub> | **291** | 215 | 49 | 2 | 4 |
-| 206 | [Abraham Villca](https://github.com/VicoVillca) <sub>&#64;VicoVillca</sub> | **290** | 256 | 4 | 0 | 4 |
-| 207 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **290** | 251 | 28 | 0 | 10 |
-| 208 | [Santiago Quiroga Turdera](https://github.com/sanqui-94) <sub>&#64;sanqui-94</sub> | **289** | 199 | 60 | 1 | 11 |
+| 182 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **321** | 304 | 5 | 0 | 0 |
+| 183 | [webdevbro](https://github.com/wdbprojects) <sub>&#64;wdbprojects</sub> | **321** | 239 | 65 | 0 | 0 |
+| 184 | [Hugo Santiago Nava Gonzales](https://github.com/S0laReX) <sub>&#64;S0laReX</sub> | **320** | 273 | 26 | 2 | 0 |
+| 185 | [Obed](https://github.com/obed-tc) <sub>&#64;obed-tc</sub> | **317** | 213 | 102 | 0 | 1 |
+| 186 | [Diego Hurtado Vargas](https://github.com/Diego785) <sub>&#64;Diego785</sub> | **316** | 310 | 2 | 0 | 0 |
+| 187 | [Davp94](https://github.com/Davp94) <sub>&#64;Davp94</sub> | **313** | 292 | 0 | 0 | 0 |
+| 188 | [Carlos Olivera Terrazas](https://github.com/carlos-olivera) <sub>&#64;carlos-olivera</sub> | **312** | 171 | 78 | 37 | 14 |
+| 189 | [Rossmel](https://github.com/rossmelabasto) <sub>&#64;rossmelabasto</sub> | **307** | 275 | 9 | 0 | 1 |
+| 190 | [Hedi Montaño Herrera](https://github.com/HedilMHerrera) <sub>&#64;HedilMHerrera</sub> | **305** | 210 | 16 | 29 | 31 |
+| 191 | [Nicole Gomez Saaavedra](https://github.com/nicolegs22) <sub>&#64;nicolegs22</sub> | **304** | 286 | 2 | 0 | 0 |
+| 192 | [Alejandro Caballero](https://github.com/alecaballero17) <sub>&#64;alecaballero17</sub> | **303** | 293 | 0 | 0 | 0 |
+| 193 | [Alejandro C.V.](https://github.com/AleDevCV) <sub>&#64;AleDevCV</sub> | **303** | 260 | 28 | 1 | 0 |
+| 194 | [Jose Andres Marca Cruz](https://github.com/JoseMarca17) <sub>&#64;JoseMarca17</sub> | **300** | 268 | 1 | 0 | 0 |
+| 195 | [Hassan Lopez](https://github.com/ha55an-priv) <sub>&#64;ha55an-priv</sub> | **299** | 241 | 48 | 0 | 0 |
+| 196 | [Jpriveram](https://github.com/Jpriveram) <sub>&#64;Jpriveram</sub> | **297** | 231 | 53 | 1 | 0 |
+| 197 | [Kevin Cristhian Villca Torrico](https://github.com/kev-torrico) <sub>&#64;kev-torrico</sub> | **296** | 266 | 14 | 1 | 0 |
+| 198 | [irvin](https://github.com/irvin373) <sub>&#64;irvin373</sub> | **296** | 247 | 18 | 6 | 10 |
+| 199 | [Ernesto Rivera](https://github.com/rivera-ernesto) <sub>&#64;rivera-ernesto</sub> | **296** | 171 | 39 | 0 | 82 |
+| 200 | [LuisFuturo](https://github.com/LuisFuturo01) <sub>&#64;LuisFuturo01</sub> | **295** | 258 | 2 | 0 | 0 |
+| 201 | [Alan Mora Vargas](https://github.com/Arom7) <sub>&#64;Arom7</sub> | **294** | 271 | 8 | 5 | 0 |
+| 202 | [Santiago Abuawad](https://github.com/linuxenthusiastic) <sub>&#64;linuxenthusiastic</sub> | **294** | 265 | 2 | 0 | 1 |
+| 203 | [Ariel Chura](https://github.com/arielscc) <sub>&#64;arielscc</sub> | **292** | 290 | 0 | 0 | 0 |
+| 204 | [Diego Valdez](https://github.com/GatoCoder282) <sub>&#64;GatoCoder282</sub> | **291** | 215 | 49 | 2 | 4 |
+| 205 | [Abraham Villca](https://github.com/VicoVillca) <sub>&#64;VicoVillca</sub> | **290** | 256 | 4 | 0 | 4 |
+| 206 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **290** | 251 | 28 | 0 | 10 |
+| 207 | [Santiago Quiroga Turdera](https://github.com/sanqui-94) <sub>&#64;sanqui-94</sub> | **289** | 199 | 60 | 1 | 11 |
+| 208 | [S. Rodrigo Cárdenas R](https://github.com/srodrigo23) <sub>&#64;srodrigo23</sub> | **288** | 265 | 9 | 0 | 1 |
 | 209 | [ed4r](https://github.com/EdsonAP1) <sub>&#64;EdsonAP1</sub> | **287** | 256 | 2 | 0 | 1 |
 | 210 | [Leonel Zeballos Aldunate](https://github.com/zzebnell) <sub>&#64;zzebnell</sub> | **285** | 170 | 50 | 56 | 0 |
 | 211 | [Ariel Javier Felix Murillo De La Barra](https://github.com/ArielM457) <sub>&#64;ArielM457</sub> | **283** | 246 | 14 | 0 | 1 |

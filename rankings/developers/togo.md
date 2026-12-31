@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/adaniy"><img src="https://avatars.githubusercontent.com/u/53301498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adaniy"><b>Adani YAKOBOU</b></a><br><sub>&#64;adaniy</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">623</td>
 <td><sub>Lomé Togo</sub></td>
 </tr>
@@ -772,19 +772,19 @@
 | 138 | [Francis Alaphia](https://github.com/francis-tg) <sub>&#64;francis-tg</sub> | **12** | 102 | <sub>Lomé,Togo</sub> |
 | 139 | [Bryanskovich](https://github.com/bryanskovich) <sub>&#64;bryanskovich</sub> | **12** | 91 | <sub>Togo</sub> |
 | 140 | [Jules Zhou](https://github.com/iruzen-dono) <sub>&#64;iruzen-dono</sub> | **12** | 55 | <sub>Lomé, Togo</sub> |
-| 141 | [SOO Ulrich](https://github.com/soo-rich) <sub>&#64;soo-rich</sub> | **12** | 33 | <sub>Lomé, Togo</sub> |
-| 142 | [Abeni Bernard](https://github.com/abenibernard) <sub>&#64;abenibernard</sub> | **12** | 27 | <sub>Lomé, Togo</sub> |
-| 143 | [Andre Developer](https://github.com/developerandre) <sub>&#64;developerandre</sub> | **12** | 19 | <sub>Lomé - TOGO</sub> |
-| 144 | [Claudy](https://github.com/jeanclaudesoft) <sub>&#64;jeanclaudesoft</sub> | **12** | 15 | <sub>Togo</sub> |
-| 145 | [KAO Alexandre Georges Essowedeou](https://github.com/Alexandre-Georges1) <sub>&#64;Alexandre-Georges1</sub> | **12** | 8 | <sub>Lomé-Togo</sub> |
-| 146 | [Têtê Elom APEZOUMON AFANOU](https://github.com/elomapezoumon) <sub>&#64;elomapezoumon</sub> | **12** | 2 | <sub>Lomé, Togo</sub> |
-| 147 | [Mathias ATTIKPO](https://github.com/MathiasATTIKPO) <sub>&#64;MathiasATTIKPO</sub> | **12** | 0 | <sub>lomé</sub> |
-| 148 | [Eli](https://github.com/elisco-latour) <sub>&#64;elisco-latour</sub> | **11** | 368 | <sub>Togo</sub> |
-| 149 | [Abel Koudaya](https://github.com/icichainz) <sub>&#64;icichainz</sub> | **11** | 316 | <sub>Lomé, TOGO</sub> |
-| 150 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **11** | 174 | <sub>Lomé, Togo</sub> |
-| 151 | [Michel Akpabla](https://github.com/mkakpabla) <sub>&#64;mkakpabla</sub> | **11** | 67 | <sub>Togo</sub> |
-| 152 | [DJAKPA koffi tepé venougne](https://github.com/kof70) <sub>&#64;kof70</sub> | **11** | 41 | <sub>Lomé, Togo</sub> |
-| 153 | [Leroy Mataa-Hewa Abiguime](https://github.com/leroyabiguime) <sub>&#64;leroyabiguime</sub> | **11** | 35 | <sub>Togo, Lomé</sub> |
+| 141 | [Leroy Mataa-Hewa Abiguime](https://github.com/leroyabiguime) <sub>&#64;leroyabiguime</sub> | **12** | 35 | <sub>Togo, Lomé</sub> |
+| 142 | [SOO Ulrich](https://github.com/soo-rich) <sub>&#64;soo-rich</sub> | **12** | 33 | <sub>Lomé, Togo</sub> |
+| 143 | [Abeni Bernard](https://github.com/abenibernard) <sub>&#64;abenibernard</sub> | **12** | 27 | <sub>Lomé, Togo</sub> |
+| 144 | [Andre Developer](https://github.com/developerandre) <sub>&#64;developerandre</sub> | **12** | 19 | <sub>Lomé - TOGO</sub> |
+| 145 | [Claudy](https://github.com/jeanclaudesoft) <sub>&#64;jeanclaudesoft</sub> | **12** | 15 | <sub>Togo</sub> |
+| 146 | [KAO Alexandre Georges Essowedeou](https://github.com/Alexandre-Georges1) <sub>&#64;Alexandre-Georges1</sub> | **12** | 8 | <sub>Lomé-Togo</sub> |
+| 147 | [Têtê Elom APEZOUMON AFANOU](https://github.com/elomapezoumon) <sub>&#64;elomapezoumon</sub> | **12** | 2 | <sub>Lomé, Togo</sub> |
+| 148 | [Mathias ATTIKPO](https://github.com/MathiasATTIKPO) <sub>&#64;MathiasATTIKPO</sub> | **12** | 0 | <sub>lomé</sub> |
+| 149 | [Eli](https://github.com/elisco-latour) <sub>&#64;elisco-latour</sub> | **11** | 368 | <sub>Togo</sub> |
+| 150 | [Abel Koudaya](https://github.com/icichainz) <sub>&#64;icichainz</sub> | **11** | 316 | <sub>Lomé, TOGO</sub> |
+| 151 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **11** | 174 | <sub>Lomé, Togo</sub> |
+| 152 | [Michel Akpabla](https://github.com/mkakpabla) <sub>&#64;mkakpabla</sub> | **11** | 67 | <sub>Togo</sub> |
+| 153 | [DJAKPA koffi tepé venougne](https://github.com/kof70) <sub>&#64;kof70</sub> | **11** | 41 | <sub>Lomé, Togo</sub> |
 | 154 | [SOSSOU Didi Orlog](https://github.com/KillingMaster) <sub>&#64;KillingMaster</sub> | **11** | 30 | <sub>Togo</sub> |
 | 155 | [ASSIKPA-Izandine-dev](https://github.com/ASSIKPAIzandine-dev) <sub>&#64;ASSIKPAIzandine-dev</sub> | **11** | 28 | <sub>Sokodé-Togo</sub> |
 | 156 | [Jean KPETSI](https://github.com/JeanJAKK) <sub>&#64;JeanJAKK</sub> | **11** | 28 | <sub>Lomé- Togo</sub> |

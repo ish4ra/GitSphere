@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/mitschud"><img src="https://avatars.githubusercontent.com/u/27725676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitschud"><b>Mitschud</b></a><br><sub>&#64;mitschud</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">5</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/TheMorc"><img src="https://avatars.githubusercontent.com/u/13377926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheMorc"><b>Richard Gráčik</b></a><br><sub>&#64;TheMorc</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">89</td>
 <td><sub>Biskupová, Topolčany, SLOVENSKÓÓ!</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/mitschud"><img src="https://avatars.githubusercontent.com/u/27725676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitschud"><b>Mitschud</b></a><br><sub>&#64;mitschud</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">5</td>
-<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/tkislan"><img src="https://avatars.githubusercontent.com/u/5370798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkislan"><b>Tomas Kislan</b></a><br><sub>&#64;tkislan</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">62</td>
+<td align="right">56</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit · 434 followers</sub></td>
+<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit · 435 followers</sub></td>
 <td align="right"><b>84,188</b></td>
 <td align="right">79,922</td>
 <td align="right">2,266</td>
@@ -648,8 +648,8 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/lugondev"><img src="https://avatars.githubusercontent.com/u/48004924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lugondev"><b>0x1ug0n</b></a><br><sub>&#64;lugondev · 16 followers</sub></td>
-<td align="right"><b>2,448</b></td>
-<td align="right">2,379</td>
+<td align="right"><b>2,452</b></td>
+<td align="right">2,385</td>
 <td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1459,7 +1459,7 @@
 | 607 | [Nguyen Viet Manh](https://github.com/gtechsltn) <sub>&#64;gtechsltn</sub> | **132** | 67 | 0 | 0 | 0 |
 | 608 | [Binh Nguyen](https://github.com/binhapp) <sub>&#64;binhapp</sub> | **131** | 129 | 0 | 0 | 0 |
 | 609 | [Jayce Nguyen](https://github.com/jaycenguyendev) <sub>&#64;jaycenguyendev</sub> | **130** | 120 | 2 | 0 | 0 |
-| 610 | [Chu Phúc Bền](https://github.com/git-thinh) <sub>&#64;git-thinh</sub> | **129** | 82 | 0 | 0 | 0 |
+| 610 | [Chu Phúc Bền](https://github.com/git-thinh) <sub>&#64;git-thinh</sub> | **130** | 79 | 0 | 0 | 0 |
 | 611 | [Tom Huynh](https://github.com/TomHuynhSG) <sub>&#64;TomHuynhSG</sub> | **128** | 109 | 1 | 0 | 0 |
 | 612 | [Nhat-Nguyen](https://github.com/n-g-u-y-e-n) <sub>&#64;n-g-u-y-e-n</sub> | **128** | 95 | 0 | 0 | 2 |
 | 613 | [NHT](https://github.com/nht2312) <sub>&#64;nht2312</sub> | **127** | 57 | 0 | 0 | 49 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,370 of 2,466 discovered developers (1,096 awaiting measurement).
+- **Measured:** 1,370 of 2,477 discovered developers (1,107 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

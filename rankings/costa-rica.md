@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/CRLibre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CRLibre/API_Hacienda"><b>CRLibre/API&#95;Hacienda</b></a><br><sub>API libre para Factura Electrónica en Costa Rica, interfaz para integrar sistemas con el Ministerio de Hacienda para la…</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">144</td>
+<td align="right">143</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/tigera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tigera/operator"><b>tigera/operator</b></a><br><sub>Kubernetes operator for installing Calico and Calico Enterprise</sub></td>
 <td align="right"><b>217</b></td>
-<td align="right">161</td>
+<td align="right">160</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/clean-course"><b>Klerith/clean-course</b></a><br><sub>Repositorio del proyecto de Clean &amp; SOLID - Curso</sub></td>
 <td align="right"><b>173</b></td>
-<td align="right">919</td>
+<td align="right">918</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 83 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 58 in round 1.
+- **Location discovery:** term 30 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

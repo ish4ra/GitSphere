@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86 · 154 followers</sub></td>
+<td><a href="https://github.com/eznix86"><img src="https://avatars.githubusercontent.com/u/26553194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eznix86"><b>Bruno Bernard</b></a><br><sub>&#64;eznix86 · 153 followers</sub></td>
 <td align="right"><b>2,037</b></td>
 <td align="right">1,299</td>
 <td align="right">441</td>

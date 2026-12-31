@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh · 459 followers</sub></td>
+<td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh · 461 followers</sub></td>
 <td align="right"><b>525</b></td>
 <td align="right">498</td>
 <td align="right">8</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 4 followers</sub></td>
+<td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 5 followers</sub></td>
 <td align="right"><b>440</b></td>
 <td align="right">432</td>
 <td align="right">0</td>

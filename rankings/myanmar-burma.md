@@ -109,23 +109,23 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/channyeintun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/channyeintun/next-editor"><b>channyeintun/next-editor</b></a><br><sub>Coding tutorials you can pause, edit, and run. Record a real project as you build it; learners replay it inside a live…</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">11</td>
+<td align="right"><b>248</b></td>
+<td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/nyeinkokoaung404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyeinkokoaung404/V2ray-Configs"><b>nyeinkokoaung404/V2ray-Configs</b></a><br><sub>https://subscription.mmvpn.ggff.net</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/design-patterns-php"><b>eimg/design-patterns-php</b></a><br><sub>Most simplest design pattern implementation in PHP, including all 23 GoF patterns plus some other patterns</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">69</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><img src="https://github.com/nyeinkokoaung404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyeinkokoaung404/V2ray-Configs"><b>nyeinkokoaung404/V2ray-Configs</b></a><br><sub>https://subscription.mmvpn.ggff.net</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">12</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 16 | ████████ | 1.3k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | ██████▌ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
-| Python | 12 | ██████ | 809 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| Python | 12 | ██████ | 810 | #14 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
 | JavaScript | 10 | █████ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▌ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | Java | 5 | ██▌ | 1.4k | #1 <a href="https://github.com/KhunHtetzNaing/ADB-OTG">KhunHtetzNaing/ADB-OTG</a> |

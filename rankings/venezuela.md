@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;30k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VE.json">JSON</a>
 
 </div>
 
@@ -66,178 +66,178 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
+<td align="right"><b>893</b></td>
+<td align="right">84</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/marsidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marsidev/react-turnstile"><b>marsidev/react-turnstile</b></a><br><sub>Zero-dependency Cloudflare Turnstile component for React 17/18/19, Next.js, TanStack Start, and SSR frameworks.</sub></td>
 <td align="right"><b>882</b></td>
 <td align="right">49</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">70</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><img src="https://github.com/Th3-822.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Th3-822/rapidleech"><b>Th3-822/rapidleech</b></a> <sub>archived</sub></td>
 <td align="right"><b>593</b></td>
 <td align="right">498</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/fine-cmdline.nvim"><b>VonHeikemen/fine-cmdline.nvim</b></a><br><sub>Enter ex-commands in a nice floating input.</sub></td>
 <td align="right"><b>493</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/Mdx2025.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mdx2025/prisma-render"><b>Mdx2025/prisma-render</b></a></td>
 <td align="right"><b>477</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/alexanyernas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanyernas/Ejercicios-Practicos"><b>alexanyernas/Ejercicios-Practicos</b></a><br><sub>Mejora tu lógica de programación y aprende mucho más resolviendo estos ejercicios.</sub></td>
 <td align="right"><b>409</b></td>
 <td align="right">105</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/iconsax"><b>lusaxweb/iconsax</b></a><br><sub>vuesax - icons</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">32</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/martinberlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinberlin/cale-idf"><b>martinberlin/cale-idf</b></a><br><sub>CalEPD is an Epaper component driver for the ESP-IDF framework with GFX and font support, optional touch interface, com…</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">32</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/searchbox.nvim"><b>VonHeikemen/searchbox.nvim</b></a><br><sub>Start your search from a more comfortable place, say the upper right corner?</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">5</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">37</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/vuenut"><b>lusaxweb/vuenut</b></a><br><sub>⚙️ Developer tools for vue js (Vuex)</sub></td>
 <td align="right"><b>298</b></td>
 <td align="right">19</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/cabrerahector.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cabrerahector/wordpress-popular-posts"><b>cabrerahector/wordpress-popular-posts</b></a><br><sub>WP Popular Posts - A highly customizable WordPress widget that displays your most popular posts.</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">80</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/VonHeikemen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VonHeikemen/nvim-starter"><b>VonHeikemen/nvim-starter</b></a><br><sub>Neovim example configuration. To help you start in your journey</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/hgouveia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hgouveia/node-downloader-helper"><b>hgouveia/node-downloader-helper</b></a><br><sub>A simple http file downloader for node.js</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">54</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/angel-rs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angel-rs/css-color-filter-generator"><b>angel-rs/css-color-filter-generator</b></a><br><sub>Generate custom css filter property to achieve any target color :art:</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>260</b></td>
 <td align="right">52</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/NTBBloodbath.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NTBBloodbath/doom-one.nvim"><b>NTBBloodbath/doom-one.nvim</b></a><br><sub>doom-emacs&#39; doom-one Lua port for Neovim</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">34</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/DtxdF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DtxdF/AppJail"><b>DtxdF/AppJail</b></a><br><sub>Simple and easy-to-use tool for creating portable jails.</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/cobisja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cobisja/tad-php"><b>cobisja/tad-php</b></a><br><sub>PHP Library for ZK Time &amp; Attendance Devices</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">161</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/NodeppOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NodeppOfficial/nodepp"><b>NodeppOfficial/nodepp</b></a><br><sub>A runtime for writing reliable asynchronous applications with C++. Provides I/O, networking, scheduling, timers, ...</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/samuelmarina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samuelmarina/is-odd"><b>samuelmarina/is-odd</b></a><br><sub>Is a number odd?</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/OpenVE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenVE/comunidades-en-telegram"><b>OpenVE/comunidades-en-telegram</b></a><br><sub>Listado de Chats de Comunidades en Telegram</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">91</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/gforcada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gforcada/flake8-isort"><b>gforcada/flake8-isort</b></a><br><sub>flake8 plugin that integrates isort</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">213</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/JonathanM2ndoza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD"><b>JonathanM2ndoza/Hexagonal-Architecture-DDD</b></a><br><sub>Example of Hexagonal Architecture and DDD</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">31</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/lusaxweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lusaxweb/Kursor"><b>lusaxweb/Kursor</b></a><br><sub>Cursor style with javascript and css</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">20</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -732,22 +732,22 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 15 | ████████ | 1.9k | #11 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
+| Python | 15 | ████████ | 1.9k | #12 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
 | Lua | 9 | ████▊ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
 | No language detected | 9 | ████▊ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
-| TypeScript | 9 | ████▊ | 1.6k | #7 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
-| PHP | 8 | ████▎ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
-| JavaScript | 7 | ███▊ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
-| C++ | 7 | ███▊ | 823 | #25 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
+| TypeScript | 9 | ████▊ | 1.6k | #8 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
+| PHP | 8 | ████▎ | 1.5k | #10 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
+| JavaScript | 7 | ███▊ | 993 | #21 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
+| C++ | 7 | ███▊ | 823 | #26 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
 | C | 5 | ██▋ | 1.6k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
-| Shell | 5 | ██▋ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
-| Java | 5 | ██▋ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
+| Shell | 5 | ██▋ | 550 | #24 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
+| Java | 5 | ██▋ | 480 | #30 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▏ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
-| CSS | 4 | ██▏ | 875 | #13 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
-| Kotlin | 2 | █▏ | 841 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| CSS | 4 | ██▏ | 876 | #14 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
+| Kotlin | 2 | █▏ | 1.6k | #7 <a href="https://github.com/uamo11/OpenManager">uamo11/OpenManager</a> |
 | Rust | 2 | █▏ | 134 | #65 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #76 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
-| Swift | 1 | ▌ | 324 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
+| Swift | 1 | ▌ | 324 | #17 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
 | Nix | 1 | ▌ | 143 | #37 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
 | Pascal | 1 | ▌ | 121 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
 | Go | 1 | ▌ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 47 stars; 150 attributed candidates are tracked.
 - 85 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 127 in round 1.
+- **Location discovery:** term 21 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

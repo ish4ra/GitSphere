@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
 
 </div>
 
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/GUIND0"><img src="https://avatars.githubusercontent.com/u/29681997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUIND0"><b>Souleymane Guindo</b></a><br><sub>&#64;GUIND0</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">5</td>
-<td><sub>Mali</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/Lex-corp-crypto"><img src="https://avatars.githubusercontent.com/u/201295366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lex-corp-crypto"><b>Amadou H TRAORE</b></a><br><sub>&#64;Lex-corp-crypto</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">21</td>
 <td><sub>Mali/Bamako</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/GUIND0"><img src="https://avatars.githubusercontent.com/u/29681997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUIND0"><b>Souleymane Guindo</b></a><br><sub>&#64;GUIND0</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">5</td>
+<td><sub>Mali</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>

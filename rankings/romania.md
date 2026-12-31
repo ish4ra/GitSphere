@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/imgbot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imgbot/Imgbot"><b>imgbot/Imgbot</b></a><br><sub>An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will m…</sub></td>
-<td align="right"><b>1,364</b></td>
+<td align="right"><b>1,363</b></td>
 <td align="right">290</td>
 <td>C#</td>
 </tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
+<td align="right"><b>1,306</b></td>
+<td align="right">176</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/ionelmc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionelmc/cookiecutter-pylibrary"><b>ionelmc/cookiecutter-pylibrary</b></a><br><sub>Enhanced cookiecutter template for Python libraries.</sub></td>
 <td align="right"><b>1,297</b></td>
 <td align="right">206</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/robertnisipeanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertnisipeanu/mgu-store"><b>robertnisipeanu/mgu-store</b></a><br><sub>App store for BMW iDrive 7 / iDrive 8 head units: install and update apps from GitHub repos, URLs and USB sticks</sub></td>
-<td align="right"><b>1,293</b></td>
-<td align="right">174</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/mustvlad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mustvlad/ChatGPT-System-Prompts"><b>mustvlad/ChatGPT-System-Prompts</b></a><br><sub>This repository contains a collection of the best system prompts for ChatGPT, a conversational AI model developed by Op…</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,240</b></td>
 <td align="right">144</td>
 <td>—</td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/flexy-pool"><b>vladmihalcea/flexy-pool</b></a><br><sub>FlexyPool adds metrics and failover strategies to a given Connection Pool, allowing it to resize on demand.</sub></td>
-<td align="right"><b>1,181</b></td>
+<td align="right"><b>1,182</b></td>
 <td align="right">128</td>
 <td>Java</td>
 </tr>

@@ -1120,8 +1120,8 @@
 | 276 | [Warren](https://github.com/warrendt) <sub>&#64;warrendt</sub> | **355** | 264 | 62 | 3 | 0 |
 | 277 | [Jurgens Steyn](https://github.com/Jurgens92) <sub>&#64;Jurgens92</sub> | **354** | 188 | 163 | 0 | 0 |
 | 278 | [Kevin Ashton](https://github.com/ashtonkj) <sub>&#64;ashtonkj</sub> | **353** | 342 | 1 | 1 | 0 |
-| 279 | [Karabo Sambo](https://github.com/blaqbox-prime) <sub>&#64;blaqbox-prime</sub> | **352** | 201 | 62 | 1 | 76 |
-| 280 | [Abdul Baari Davids](https://github.com/AbdulDavids) <sub>&#64;AbdulDavids</sub> | **352** | 182 | 96 | 1 | 0 |
+| 279 | [Abdul Baari Davids](https://github.com/AbdulDavids) <sub>&#64;AbdulDavids</sub> | **353** | 184 | 95 | 1 | 0 |
+| 280 | [Karabo Sambo](https://github.com/blaqbox-prime) <sub>&#64;blaqbox-prime</sub> | **352** | 201 | 62 | 1 | 76 |
 | 281 | [Cameron “Camo” De Vries](https://github.com/Camo67) <sub>&#64;Camo67</sub> | **350** | 221 | 71 | 4 | 7 |
 | 282 | [Adriaan](https://github.com/AdriaanBoshoff) <sub>&#64;AdriaanBoshoff</sub> | **347** | 309 | 13 | 0 | 6 |
 | 283 | [Eric Slaghuis](https://github.com/slaghuis) <sub>&#64;slaghuis</sub> | **347** | 267 | 26 | 0 | 31 |
@@ -1194,7 +1194,7 @@
 | 350 | [Denham Preen](https://github.com/DenhamPreen) <sub>&#64;DenhamPreen</sub> | **257** | 184 | 49 | 7 | 9 |
 | 351 | [Bilel Khlaifia](https://github.com/khlaifiabilel) <sub>&#64;khlaifiabilel</sub> | **250** | 173 | 55 | 0 | 6 |
 | 352 | [Ivan Kahl](https://github.com/ivankahl) <sub>&#64;ivankahl</sub> | **250** | 95 | 54 | 3 | 92 |
-| 353 | [Charl Kruger](https://github.com/charl-kruger) <sub>&#64;charl-kruger</sub> | **249** | 219 | 0 | 0 | 1 |
+| 353 | [Charl Kruger](https://github.com/charl-kruger) <sub>&#64;charl-kruger</sub> | **248** | 218 | 0 | 0 | 1 |
 | 354 | [Dewald de Jager](https://github.com/DewaldDeJager) <sub>&#64;DewaldDeJager</sub> | **247** | 233 | 3 | 0 | 4 |
 | 355 | [Gabriel M.](https://github.com/gabrielmussafiri) <sub>&#64;gabrielmussafiri</sub> | **247** | 225 | 2 | 0 | 0 |
 | 356 | [Teboho Mokgosi](https://github.com/SirTebz) <sub>&#64;SirTebz</sub> | **241** | 212 | 7 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,381 of 2,498 discovered developers (1,117 awaiting measurement).
+- **Measured:** 1,381 of 2,500 discovered developers (1,119 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

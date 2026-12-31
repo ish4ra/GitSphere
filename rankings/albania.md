@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AL.json">JSON</a>
 
 </div>
 
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/jev-review"><b>NiazMorshed2007/jev-review</b></a><br><sub>Local-first MCP plugin for continuous software-quality review by AI coding agents, powered by Jev.</sub></td>
-<td align="right"><b>264</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">27</td>
 <td>TypeScript</td>
 </tr>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">20</td>
+<td align="right"><b>200</b></td>
+<td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/bet-blocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bet-blocker/bet-blocker"><b>bet-blocker/bet-blocker</b></a><br><sub>A ideia desse software e servidor como um bloqueador de sites de apostas</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 511 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
+| No language detected | 6 | ██▉ | 529 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
 | Go | 4 | █▉ | 814 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |

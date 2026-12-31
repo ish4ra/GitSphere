@@ -323,7 +323,7 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/tonyvelichko"><img src="https://avatars.githubusercontent.com/u/631906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyvelichko"><b>Velichko Anton</b></a><br><sub>&#64;tonyvelichko · 11 followers</sub></td>
+<td><a href="https://github.com/tonyvelichko"><img src="https://avatars.githubusercontent.com/u/631906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonyvelichko"><b>Velichko Anton</b></a><br><sub>&#64;tonyvelichko · 12 followers</sub></td>
 <td align="right"><b>1,642</b></td>
 <td align="right">1,264</td>
 <td align="right">332</td>
@@ -952,8 +952,8 @@
 | 116 | [Aaron](https://github.com/Aran30) <sub>&#64;Aran30</sub> | **530** | 438 | 54 | 4 | 15 |
 | 117 | [Silvio Cardoso](https://github.com/scardoso-lu) <sub>&#64;scardoso-lu</sub> | **527** | 353 | 150 | 0 | 4 |
 | 118 | [Vincent Van Wynendaele](https://github.com/Vinwcent) <sub>&#64;Vinwcent</sub> | **525** | 386 | 137 | 0 | 0 |
-| 119 | [Andrey Lechev](https://github.com/leechy) <sub>&#64;leechy</sub> | **493** | 486 | 2 | 1 | 0 |
-| 120 | [Oscar Mischler](https://github.com/Sabofxx) <sub>&#64;Sabofxx</sub> | **490** | 460 | 5 | 0 | 8 |
+| 119 | [Oscar Mischler](https://github.com/Sabofxx) <sub>&#64;Sabofxx</sub> | **490** | 460 | 5 | 0 | 8 |
+| 120 | [Andrey Lechev](https://github.com/leechy) <sub>&#64;leechy</sub> | **489** | 478 | 6 | 1 | 0 |
 | 121 | [Tanguy Hardion](https://github.com/tanguyhardion) <sub>&#64;tanguyhardion</sub> | **485** | 443 | 32 | 2 | 0 |
 | 122 | [Fabian Lauer](https://github.com/FabianLauer) <sub>&#64;FabianLauer</sub> | **480** | 477 | 0 | 0 | 0 |
 | 123 | [Adem Ait Fonollà](https://github.com/ademait) <sub>&#64;ademait</sub> | **479** | 439 | 22 | 4 | 7 |

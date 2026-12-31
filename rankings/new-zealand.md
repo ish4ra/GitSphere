@@ -543,13 +543,13 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/SmileyChris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SmileyChris/django-countries"><b>SmileyChris/django-countries</b></a><br><sub>A Django application that provides country choices for use with forms, flag icons static files, and a country field for…</sub></td>
-<td align="right"><b>1,530</b></td>
-<td align="right">297</td>
+<td align="right"><b>1,531</b></td>
+<td align="right">298</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>CollectionView做的两级菜单，可以折叠第二级菜单。应用场景：taglist、弹幕、搜索备选框、联系人tag. A cross-platform library (iOS, Android, Flutter, React Nat…</sub></td>
+<td><img src="https://github.com/ChenYilong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong/CollectionViewClassifyMenu"><b>ChenYilong/CollectionViewClassifyMenu</b></a><br><sub>A two-level menu created using CollectionView, where the second-level menu can be collapsed. Use cases: tag lists, comm…</sub></td>
 <td align="right"><b>1,528</b></td>
 <td align="right">359</td>
 <td>ArkTS</td>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/meganz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meganz/sdk"><b>meganz/sdk</b></a><br><sub>MEGA C++ SDK</sub></td>
-<td align="right"><b>1,481</b></td>
-<td align="right">601</td>
+<td align="right"><b>1,480</b></td>
+<td align="right">600</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -585,14 +585,14 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/SamJoan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamJoan/droopescan"><b>SamJoan/droopescan</b></a><br><sub>A plugin-based scanner that aids security researchers in identifying issues with several CMSs, mainly Drupal &amp; Silverst…</sub></td>
-<td align="right"><b>1,460</b></td>
+<td align="right"><b>1,461</b></td>
 <td align="right">267</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ElementZoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard"><b>ElementZoom/Material-Design-3-Dynamic-Mobile-Dashboard</b></a> <sub>archived</sub><br><sub>Dynamic, adaptive Material Design 3 dashboard for Home Assistant with a transparent, modern aesthetic</sub></td>
-<td align="right"><b>1,458</b></td>
+<td align="right"><b>1,457</b></td>
 <td align="right">45</td>
 <td>—</td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/scottmckendry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scottmckendry/cyberdream.nvim"><b>scottmckendry/cyberdream.nvim</b></a><br><sub>🤖💤 High-contrast, Futuristic &amp; Vibrant Neovim Colorscheme</sub></td>
 <td align="right"><b>1,451</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -627,15 +627,15 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/midarrlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/midarrlabs/midarr-server"><b>midarrlabs/midarr-server</b></a><br><sub>🔥Midarr, the minimal lightweight media server.</sub></td>
-<td align="right"><b>1,404</b></td>
+<td align="right"><b>1,401</b></td>
 <td align="right">39</td>
 <td>Elixir</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/liamcottle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liamcottle/reticulum-meshchat"><b>liamcottle/reticulum-meshchat</b></a><br><sub>A simple mesh network communications app powered by the Reticulum Network Stack.</sub></td>
-<td align="right"><b>1,361</b></td>
-<td align="right">182</td>
+<td align="right"><b>1,363</b></td>
+<td align="right">183</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -662,8 +662,8 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/hadynz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadynz/obsidian-kindle-plugin"><b>hadynz/obsidian-kindle-plugin</b></a><br><sub>Sync your Kindle notes and highlights directly into your Obsidian vault</sub></td>
-<td align="right"><b>1,309</b></td>
-<td align="right">104</td>
+<td align="right"><b>1,310</b></td>
+<td align="right">105</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/aizhimou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aizhimou/pigeon-pod"><b>aizhimou/pigeon-pod</b></a><br><sub>Listen to YouTube &amp; Bilibili. Anywhere.</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,222</b></td>
 <td align="right">106</td>
 <td>Java</td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LC.json">JSON</a>
 
 </div>
 
@@ -24,17 +24,17 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/bitcoin-ux"><b>peakshift/bitcoin-ux</b></a><br><sub>💅💸 Ongoing assessment of bitcoin payments and privacy UX for &#64;BitcoinDesign Community as well as tools to help design…</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">🥈</td>
 <td><img src="https://github.com/destinydriven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/destinydriven/cakephp-highcharts"><b>destinydriven/cakephp-highcharts</b></a><br><sub>CakePHP 2.&#42; Highcharts Plugin</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">🥈</td>
+<td><img src="https://github.com/peakshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peakshift/bitcoin-ux"><b>peakshift/bitcoin-ux</b></a><br><sub>💅💸 Ongoing assessment of bitcoin payments and privacy UX for &#64;BitcoinDesign Community as well as tools to help design…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -734,8 +734,8 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 20 | ████████ | 48 | #14 <a href="https://github.com/uqleiguo/NN-DBIM">uqleiguo/NN-DBIM</a> |
 | No language detected | 15 | ██████ | 32 | #6 <a href="https://github.com/peakshift/awesome-ldk">peakshift/awesome-ldk</a> |
-| TypeScript | 12 | ████▊ | 103 | #1 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
-| JavaScript | 11 | ████▍ | 59 | #2 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
+| TypeScript | 12 | ████▊ | 102 | #2 <a href="https://github.com/peakshift/bitcoin-ux">peakshift/bitcoin-ux</a> |
+| JavaScript | 11 | ████▍ | 59 | #1 <a href="https://github.com/destinydriven/cakephp-highcharts">destinydriven/cakephp-highcharts</a> |
 | PHP | 9 | ███▋ | 44 | #5 <a href="https://github.com/UVLabs/wordpress-plugin-boilerplate">UVLabs/wordpress-plugin-boilerplate</a> |
 | HTML | 7 | ██▊ | 12 | #20 <a href="https://github.com/peakshift/bed.money">peakshift/bed.money</a> |
 | Jupyter Notebook | 5 | ██ | 25 | #4 <a href="https://github.com/SiyuLiu0329/python-3d-image-augmentation">SiyuLiu0329/python-3d-image-augmentation</a> |

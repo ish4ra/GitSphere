@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/unum-cloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unum-cloud/UCall"><b>unum-cloud/UCall</b></a><br><sub>Low-latency client-server engine built around Noise, io&#95;uring &amp; SIMD, with synchronous handlers, server-side batching,…</sub></td>
-<td align="right"><b>1,345</b></td>
+<td align="right"><b>1,346</b></td>
 <td align="right">54</td>
 <td>C++</td>
 </tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,288</b></td>
-<td align="right">93</td>
+<td align="right"><b>1,289</b></td>
+<td align="right">94</td>
 <td>C</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/VanHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VanHakobyan/DesignPatterns"><b>VanHakobyan/DesignPatterns</b></a><br><sub>:key:Elements of Reusable Object-Oriented Software:unlock:is a software engineering book describing software design pat…</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
@@ -640,22 +640,22 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/plainrussian"><b>infoculture/plainrussian</b></a><br><sub>Plain Russian Language / Понятный (простой) русский язык.</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">60</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/AutoLinkTextViewV2"><b>armcha/AutoLinkTextViewV2</b></a><br><sub>AutoLinkTextView is a TextView that supports automatic detection of Hashtags (#), Mentions (&#64;) , URLs (http://), Phone…</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">34</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/plainrussian"><b>infoculture/plainrussian</b></a><br><sub>Plain Russian Language / Понятный (простой) русский язык.</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">60</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">91</td>
 <td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/awesome-standards"><b>donbarbos/awesome-standards</b></a><br><sub>A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specificatio…</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>255</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/maximkoretskiy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximkoretskiy/postcss-autoreset"><b>maximkoretskiy/postcss-autoreset</b></a><br><sub>PostCSS plugin for automatic rules isolation</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/awesome-datajournalism"><b>infoculture/awesome-datajournalism</b></a><br><sub>Awesome list for data journalists and future data journalists</sub></td>
 <td align="right"><b>244</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>—</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 237 stars; 143 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 78 of 135 in round 1.
+- **Location discovery:** term 81 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

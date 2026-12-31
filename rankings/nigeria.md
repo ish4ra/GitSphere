@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;138k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;138k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
 
 </div>
 
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/tennc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tennc/fuzzdb"><b>tennc/fuzzdb</b></a><br><sub>Dictionary of attack patterns and primitives for black-box application fault injection and resource discovery.</sub></td>
 <td align="right"><b>1,392</b></td>
-<td align="right">615</td>
+<td align="right">614</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Xor-el.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xor-el/CryptoLib4Pascal"><b>Xor-el/CryptoLib4Pascal</b></a><br><sub>Crypto for Modern Object Pascal</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">79</td>
 <td>Pascal</td>
 </tr>
@@ -537,14 +537,14 @@
 <td align="right">74</td>
 <td><img src="https://github.com/omnirexflora-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnirexflora-labs/omnicoreagent"><b>omnirexflora-labs/omnicoreagent</b></a><br><sub>The Python runtime for unattended, governed agents—policy-checked before every action, idempotency-safe across crashes,…</sub></td>
 <td align="right"><b>256</b></td>
-<td align="right">62</td>
+<td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/shortid"><b>bolorundurowb/shortid</b></a><br><sub>🆔 A csharp library to generate short id&#39;s. they can be used as primary keys or unique identifiers</sub></td>
 <td align="right"><b>251</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/calistus-igwilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/calistus-igwilo/html-css-javascript-website"><b>calistus-igwilo/html-css-javascript-website</b></a><br><sub>A basic E-commerce website built with HTML, CSS, and Javascript</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">115</td>
 <td>HTML</td>
 </tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/dharmelolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dharmelolar/technical-writing-resources"><b>dharmelolar/technical-writing-resources</b></a><br><sub>A compilation of technical writing resources</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">59</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/victorcodess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/victorcodess/folio-v1"><b>victorcodess/folio-v1</b></a><br><sub>The first version of my portfolio website. Launched in March, 2023.</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/dharmelolar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dharmelolar/technical-writing-resources"><b>dharmelolar/technical-writing-resources</b></a><br><sub>A compilation of technical writing resources</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">59</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -605,37 +605,37 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/TheNoobInventor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheNoobInventor/lidarbot"><b>TheNoobInventor/lidarbot</b></a><br><sub>A differential drive robot is controlled using ROS2 Jazzy running on a Raspberry Pi 4 (running Ubuntu Server 24.04). Th…</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">36</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/FreeAccHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreeAccHub/qaa-airtype"><b>FreeAccHub/qaa-airtype</b></a><br><sub>QAA AirType 是一个轻量级的局域网输入板，让你可以通过手机端的输入法（如豆包语音输入）来实现电脑端的文字输入（与Agent对话）。</sub></td>
+<td align="right"><b>239</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/Bennykillua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bennykillua/Getting-started-in-Technical-Writing"><b>Bennykillua/Getting-started-in-Technical-Writing</b></a><br><sub>A compilation of useful resources for anyone who wants to get started in technical writing.</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">72</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
-<td><img src="https://github.com/TheNoobInventor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheNoobInventor/lidarbot"><b>TheNoobInventor/lidarbot</b></a><br><sub>A differential drive robot is controlled using ROS2 Jazzy running on a Raspberry Pi 4 (running Ubuntu Server 24.04). Th…</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">36</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/FreeAccHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FreeAccHub/qaa-airtype"><b>FreeAccHub/qaa-airtype</b></a><br><sub>QAA AirType 是一个轻量级的局域网输入板，让你可以通过手机端的输入法（如豆包语音输入）来实现电脑端的文字输入（与Agent对话）。</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">2</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">87</td>
 <td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/Seunope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Seunope/aloc-endpoints"><b>Seunope/aloc-endpoints</b></a><br><sub>⚡ Evolved into ALOC Station (v1): Verified WAEC, JAMB (up to 2026), NECO &amp; Post-UTME API, L2 Curriculum Metadata, L3 AI…</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">74</td>
+<td align="right"><b>224</b></td>
+<td align="right">75</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/BrightDaniel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BrightDaniel/alx-low_level_programming"><b>BrightDaniel/alx-low&#95;level&#95;programming</b></a></td>
 <td align="right"><b>218</b></td>
-<td align="right">318</td>
+<td align="right">316</td>
 <td>C</td>
 </tr>
 <tr>
@@ -743,11 +743,11 @@
 | C# | 5 | ██▍ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
 | C | 2 | █ | 519 | #66 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
-| Kotlin | 2 | █ | 411 | #87 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
+| Kotlin | 2 | █ | 417 | #87 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 | Dart | 1 | ▌ | 480 | #46 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
 | Vue | 1 | ▌ | 346 | #58 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
 | Assembly | 1 | ▌ | 275 | #70 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
-| Pascal | 1 | ▌ | 269 | #72 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
+| Pascal | 1 | ▌ | 270 | #72 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
 | Java | 1 | ▌ | 239 | #83 <a href="https://github.com/timigod/android-chat-ui">timigod/android-chat-ui</a> |
 
 </details>

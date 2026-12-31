@@ -284,21 +284,21 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Obfuscator"><b>NotPrab/.NET-Obfuscator</b></a><br><sub>Lists of .NET Obfuscator (Free, Freemium, Paid and Open Source )</sub></td>
-<td align="right"><b>1,505</b></td>
+<td align="right"><b>1,506</b></td>
 <td align="right">222</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Ttanasart-pt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ttanasart-pt/Pixel-Composer"><b>Ttanasart-pt/Pixel-Composer</b></a><br><sub>Node base VFX editor for pixel art.</sub></td>
-<td align="right"><b>1,484</b></td>
+<td align="right"><b>1,485</b></td>
 <td align="right">98</td>
 <td>Game Maker Language</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/megahertz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/megahertz/electron-log"><b>megahertz/electron-log</b></a><br><sub>Simple logging module Electron/Node.js/NW.js application. No dependencies. No complicated configuration.</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
@@ -312,8 +312,8 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gohugo-ananke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gohugo-ananke/ananke"><b>gohugo-ananke/ananke</b></a><br><sub>Ananke: A theme for Hugo Sites</sub></td>
-<td align="right"><b>1,398</b></td>
-<td align="right">1,223</td>
+<td align="right"><b>1,397</b></td>
+<td align="right">1,222</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
 <td align="right"><b>1,295</b></td>
-<td align="right">198</td>
+<td align="right">199</td>
 <td>Rust</td>
 </tr>
 <tr>

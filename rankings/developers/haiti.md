@@ -861,11 +861,11 @@
 | 227 | [Rood-Kendjino Desmarais](https://github.com/djino64) <sub>&#64;djino64</sub> | **2** | 10 | <sub>Île de la Tortue / Cap-Haïtien</sub> |
 | 228 | [Theo Shadley Valembrun](https://github.com/Theo-Valembrun) <sub>&#64;Theo-Valembrun</sub> | **2** | 10 | <sub>Haiti</sub> |
 | 229 | [fater&#95;04](https://github.com/fater04) <sub>&#64;fater04</sub> | **2** | 9 | <sub>Haiti</sub> |
-| 230 | [Geneste Fredo](https://github.com/genestefredo) <sub>&#64;genestefredo</sub> | **2** | 8 | <sub>Haiti</sub> |
-| 231 | [Jameson Louis](https://github.com/PrinceLouis) <sub>&#64;PrinceLouis</sub> | **2** | 8 | <sub>Haiti</sub> |
-| 232 | [PETIT-FRERE Rodney](https://github.com/rodneyp079) <sub>&#64;rodneyp079</sub> | **2** | 8 | <sub>Haiti</sub> |
-| 233 | [Samuel Simil](https://github.com/samuelsimil) <sub>&#64;samuelsimil</sub> | **2** | 8 | <sub>Haiti</sub> |
-| 234 | [Belizaire Kemy Fed](https://github.com/ashiuo) <sub>&#64;ashiuo</sub> | **2** | 7 | <sub>Port-au-Prince. Haiti</sub> |
+| 230 | [Belizaire Kemy Fed](https://github.com/ashiuo) <sub>&#64;ashiuo</sub> | **2** | 8 | <sub>Port-au-Prince. Haiti</sub> |
+| 231 | [Geneste Fredo](https://github.com/genestefredo) <sub>&#64;genestefredo</sub> | **2** | 8 | <sub>Haiti</sub> |
+| 232 | [Jameson Louis](https://github.com/PrinceLouis) <sub>&#64;PrinceLouis</sub> | **2** | 8 | <sub>Haiti</sub> |
+| 233 | [PETIT-FRERE Rodney](https://github.com/rodneyp079) <sub>&#64;rodneyp079</sub> | **2** | 8 | <sub>Haiti</sub> |
+| 234 | [Samuel Simil](https://github.com/samuelsimil) <sub>&#64;samuelsimil</sub> | **2** | 8 | <sub>Haiti</sub> |
 | 235 | [Benito](https://github.com/ben4you2) <sub>&#64;ben4you2</sub> | **2** | 7 | <sub>Delmas,Haiti</sub> |
 | 236 | [Jean Sauvenel Beaudry](https://github.com/beaudry1991) <sub>&#64;beaudry1991</sub> | **2** | 6 | <sub>Port-au-prince</sub> |
 | 237 | [Jameson Innocent](https://github.com/Inneau) <sub>&#64;Inneau</sub> | **2** | 5 | <sub>Delmas Haiti</sub> |
@@ -951,11 +951,11 @@
 | 309 | [𝙿𝚛𝚒𝚗𝚌𝚎 𝚝𝚎𝚌𝚑](https://github.com/Princetech756) <sub>&#64;Princetech756</sub> | **1** | 5 | <sub>Port-au-prince</sub> |
 | 310 | [Fritzner Richard](https://github.com/ritchartconcept) <sub>&#64;ritchartconcept</sub> | **1** | 5 | <sub>haiti</sub> |
 | 311 | [TROUZARD](https://github.com/ROUZARDTchelson) <sub>&#64;ROUZARDTchelson</sub> | **1** | 5 | <sub>Haiti</sub> |
-| 312 | [Hymalaya Store](https://github.com/Hymalaya2020) <sub>&#64;Hymalaya2020</sub> | **1** | 4 | <sub>Delmas, Haiti</sub> |
-| 313 | [Bruny Ben-vino Samson](https://github.com/inov01) <sub>&#64;inov01</sub> | **1** | 4 | <sub>Haiti</sub> |
-| 314 | [Jonel](https://github.com/jerem509) <sub>&#64;jerem509</sub> | **1** | 4 | <sub>Haiti</sub> |
-| 315 | [MrFreezHot](https://github.com/MrFreezHot) <sub>&#64;MrFreezHot</sub> | **1** | 4 | <sub>Haiti</sub> |
-| 316 | [samoentrepreneur](https://github.com/samoentrepreneur) <sub>&#64;samoentrepreneur</sub> | **1** | 4 | <sub>Haïti, Port-de-Paix</sub> |
+| 312 | [samoentrepreneur](https://github.com/samoentrepreneur) <sub>&#64;samoentrepreneur</sub> | **1** | 5 | <sub>Haïti, Port-de-Paix</sub> |
+| 313 | [Hymalaya Store](https://github.com/Hymalaya2020) <sub>&#64;Hymalaya2020</sub> | **1** | 4 | <sub>Delmas, Haiti</sub> |
+| 314 | [Bruny Ben-vino Samson](https://github.com/inov01) <sub>&#64;inov01</sub> | **1** | 4 | <sub>Haiti</sub> |
+| 315 | [Jonel](https://github.com/jerem509) <sub>&#64;jerem509</sub> | **1** | 4 | <sub>Haiti</sub> |
+| 316 | [MrFreezHot](https://github.com/MrFreezHot) <sub>&#64;MrFreezHot</sub> | **1** | 4 | <sub>Haiti</sub> |
 | 317 | [Desravines Samuel](https://github.com/samyds005) <sub>&#64;samyds005</sub> | **1** | 4 | <sub>Haiti</sub> |
 | 318 | [Patrick TELEMAQUE](https://github.com/TchoucoPeter) <sub>&#64;TchoucoPeter</sub> | **1** | 4 | <sub>Port-au-Prince, Haïti</sub> |
 | 319 | [JEAN-BAPTISTE Marvins](https://github.com/Trixel3) <sub>&#64;Trixel3</sub> | **1** | 4 | <sub>Haiti</sub> |

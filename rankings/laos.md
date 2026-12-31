@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/opensoldat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/opensoldat/opensoldat"><b>opensoldat/opensoldat</b></a><br><sub>OpenSoldat is a unique 2D (side-view) multiplayer action game</sub></td>
-<td align="right"><b>1,475</b></td>
+<td align="right"><b>1,477</b></td>
 <td align="right">101</td>
 <td>Pascal</td>
 </tr>

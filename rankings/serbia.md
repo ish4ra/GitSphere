@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/chibisov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chibisov/drf-extensions"><b>chibisov/drf-extensions</b></a><br><sub>DRF-extensions is a collection of custom extensions for Django REST Framework</sub></td>
 <td align="right"><b>1,548</b></td>
-<td align="right">211</td>
+<td align="right">210</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/valignatev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valignatev/ddd-dynamic"><b>valignatev/ddd-dynamic</b></a><br><sub>Domain Driven Design in Python, Ruby and other dynamic languages resources</sub></td>
-<td align="right"><b>1,399</b></td>
+<td align="right"><b>1,398</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,365</b></td>
+<td align="right"><b>1,367</b></td>
 <td align="right">213</td>
 <td>Python</td>
 </tr>
@@ -235,15 +235,15 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/AlexeyBelezeko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexeyBelezeko/TBIconTransitionKit"><b>AlexeyBelezeko/TBIconTransitionKit</b></a><br><sub>TBIconTransitionKit is an easy to use icon transition kit that allows to smoothly change from one shape to another.</sub></td>
-<td align="right"><b>1,232</b></td>
+<td align="right"><b>1,231</b></td>
 <td align="right">147</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/us3ruseruseruser200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/us3ruseruseruser200/claude-motion"><b>us3ruseruseruser200/claude-motion</b></a><br><sub>A motion design toolkit for coding agents.</sub></td>
-<td align="right"><b>1,189</b></td>
-<td align="right">152</td>
+<td align="right"><b>1,193</b></td>
+<td align="right">155</td>
 <td>JavaScript</td>
 </tr>
 <tr>

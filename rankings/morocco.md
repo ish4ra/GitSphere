@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/authx"><b>yezz123/authx</b></a><br><sub>Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨</sub></td>
-<td align="right"><b>1,200</b></td>
-<td align="right">65</td>
+<td align="right"><b>1,201</b></td>
+<td align="right">66</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/said-ohamouddou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/said-ohamouddou/LIDARLearn"><b>said-ohamouddou/LIDARLearn</b></a><br><sub>LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Repres…</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>267</b></td>
 <td align="right">30</td>
 <td>Python</td>
 </tr>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/DahSidiAbdallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahSidiAbdallah/ConkerBFDReloaded"><b>DahSidiAbdallah/ConkerBFDReloaded</b></a><br><sub>Unofficial PC port of Conker&#39;s Bad Fur Day (N64). Bring your own ROM.</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">14</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/aminebenkeroum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminebenkeroum/toggle-switch-react-native"><b>aminebenkeroum/toggle-switch-react-native</b></a><br><sub>Toggle Switch React Native Component works on both iOS and Android</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/DahSidiAbdallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahSidiAbdallah/ConkerBFDReloaded"><b>DahSidiAbdallah/ConkerBFDReloaded</b></a><br><sub>Unofficial PC port of Conker&#39;s Bad Fur Day (N64). Bring your own ROM.</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">13</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">97</td>

@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>753</b></td>
-<td align="right">108</td>
+<td align="right"><b>763</b></td>
+<td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/vramshare"><b>Cinderella-Man/vramshare</b></a><br><sub>Share video memory between NVIDIA, AMD and Intel GPUs on Linux: NVIDIA cards of different generations (Tesla V100, RTX…</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">41</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Danziger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danziger/slotjs"><b>Danziger/slotjs</b></a><br><sub>🎰 Circular slot machine mobile-first SPA built using JavaScript, CSS variables and Emojis!</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">105</td>
 <td>JavaScript</td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus"><b>Cinderella-Man/how-to-enable-p2p-on-nvidia-gpus</b></a><br><sub>Notes on enabling GPU-to-GPU (p2p) data exchange</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
@@ -227,24 +227,24 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-brain"><b>ericrisco/rsc-brain</b></a></td>
+<td align="right"><b>99</b></td>
+<td align="right">19</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/Cinderella-Man.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cinderella-Man/hedgehog"><b>Cinderella-Man/hedgehog</b></a><br><sub>Source code for the &quot;Hands-on Elixir &amp; OTP: Cryptocurrency Trading Bot&quot; course</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">18</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/solso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solso/api-aggregator"><b>solso/api-aggregator</b></a><br><sub>Aggregate REST API calls easily on a sandboxed Nginx+Lua env</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">8</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-brain"><b>ericrisco/rsc-brain</b></a></td>
-<td align="right"><b>91</b></td>
-<td align="right">18</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -732,9 +732,9 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 19 | ████████ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
+| JavaScript | 19 | ████████ | 2.7k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
 | Python | 19 | ████████ | 1.7k | #13 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
-| TypeScript | 9 | ███▊ | 600 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| TypeScript | 9 | ███▊ | 608 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
 | C++ | 6 | ██▌ | 1.3k | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
 | Elixir | 6 | ██▌ | 431 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
 | C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
@@ -752,7 +752,7 @@
 | CSS | 1 | ▍ | 302 | #15 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
 | Rust | 1 | ▍ | 140 | #23 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |
 | Arduino | 1 | ▍ | 118 | #26 <a href="https://github.com/XaviTorello/mifare-classic-toolkit">XaviTorello/mifare-classic-toolkit</a> |
-| Lua | 1 | ▍ | 92 | #31 <a href="https://github.com/solso/api-aggregator">solso/api-aggregator</a> |
+| Lua | 1 | ▍ | 92 | #32 <a href="https://github.com/solso/api-aggregator">solso/api-aggregator</a> |
 | C# | 1 | ▍ | 44 | #55 <a href="https://github.com/alpine-sec/SPECTR3">alpine-sec/SPECTR3</a> |
 | Astro | 1 | ▍ | 36 | #64 <a href="https://github.com/ericrisco/astro-cloudinary-image">ericrisco/astro-cloudinary-image</a> |
 | TeX | 1 | ▍ | 28 | #75 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |

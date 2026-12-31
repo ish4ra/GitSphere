@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;29k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ME.json">JSON</a>
 
 </div>
 
@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/M1ck0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1ck0/halcyon"><b>M1ck0/halcyon</b></a><br><sub>Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages</sub></td>
-<td align="right"><b>184</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/GoranBrkuljan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoranBrkuljan/charybdis"><b>GoranBrkuljan/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
@@ -741,7 +741,7 @@
 | Shell | 3 | █▏ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
 | PHP | 3 | █▏ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▏ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
-| Rust | 3 | █▏ | 281 | #24 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| Rust | 3 | █▏ | 282 | #24 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
 | C# | 3 | █▏ | 236 | #36 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | Kotlin | 2 | ▊ | 269 | #22 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
 | Haskell | 2 | ▊ | 86 | #84 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |

@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/app-store-scraper"><b>facundoolano/app-store-scraper</b></a><br><sub>scrape data from the itunes app store</sub></td>
-<td align="right"><b>1,463</b></td>
-<td align="right">305</td>
+<td align="right"><b>1,462</b></td>
+<td align="right">303</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,15 +319,15 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/marcosnils.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosnils/bin"><b>marcosnils/bin</b></a><br><sub>Effortless binary manager</sub></td>
-<td align="right"><b>1,351</b></td>
+<td align="right"><b>1,349</b></td>
 <td align="right">83</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/CharlesWiltgen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CharlesWiltgen/Axiom"><b>CharlesWiltgen/Axiom</b></a><br><sub>Battle-tested Claude Code skills for modern xOS (iOS, iPadOS, watchOS, tvOS) development</sub></td>
-<td align="right"><b>1,290</b></td>
-<td align="right">89</td>
+<td align="right"><b>1,293</b></td>
+<td align="right">88</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/leandr0ck.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leandr0ck/phaser-es6-webpack"><b>leandr0ck/phaser-es6-webpack</b></a><br><sub>A bootstrap project for create games with Phaser + ES6 + Webpack.</sub></td>
 <td align="right"><b>1,279</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -368,15 +368,15 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/koalazak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koalazak/dorita980"><b>koalazak/dorita980</b></a><br><sub>Unofficial iRobot Roomba and Braava (i7/i7+, 980, 960, 900, e5, 690, 675, m6, etc) node.js library (SDK) to control you…</sub></td>
-<td align="right"><b>1,220</b></td>
+<td align="right"><b>1,221</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/mlomb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlomb/chat-analytics"><b>mlomb/chat-analytics</b></a><br><sub>Generate interactive, beautiful and insightful chat analysis reports</sub></td>
-<td align="right"><b>1,207</b></td>
-<td align="right">84</td>
+<td align="right"><b>1,208</b></td>
+<td align="right">85</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AngelJumbo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngelJumbo/gruvbox-wallpapers"><b>AngelJumbo/gruvbox-wallpapers</b></a><br><sub>Gruvbox theme Wallpapers</sub></td>
-<td align="right"><b>1,330</b></td>
+<td align="right"><b>1,331</b></td>
 <td align="right">132</td>
 <td>Shell</td>
 </tr>
@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">13</td>
+<td align="right"><b>279</b></td>
+<td align="right">14</td>
 <td>C</td>
 </tr>
 <tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
 <td align="right"><b>210</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SysO-Termux"><b>Darkmux/SysO-Termux</b></a><br><sub>System Operating Termux</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">22</td>
-<td>C</td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><img src="https://github.com/GabySol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GabySol/OmesTutorials2020"><b>GabySol/OmesTutorials2020</b></a><br><sub>Programas realizados en el canal de youtube OMES.</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">162</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">22</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 6.1k | #4 <a href="https://github.com/bayasdev/envycontrol">bayasdev/envycontrol</a> |
-| Shell | 13 | ████████ | 5.1k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
+| Shell | 13 | ████████ | 5.2k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
 | JavaScript | 12 | ███████▍ | 3.0k | #8 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
 | PHP | 9 | █████▌ | 4.2k | #9 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
 | Rust | 8 | ████▉ | 23k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AlekSi"><img src="https://avatars.githubusercontent.com/u/11512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlekSi"><b>Alexey Palazhchenko</b></a><br><sub>&#64;AlekSi</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">452</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -740,12 +740,12 @@
 | 106 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **67** | 74 | <sub>Yerevan, Armenia</sub> |
 | 107 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
 | 108 | [Alik Aslanyan](https://github.com/In-line) <sub>&#64;In-line</sub> | **66** | 93 | <sub>Yerevan</sub> |
-| 109 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **65** | 47 | <sub>Armenia</sub> |
-| 110 | [MusNik](https://github.com/KeeVeeGames) <sub>&#64;KeeVeeGames</sub> | **65** | 39 | <sub>Armenia</sub> |
-| 111 | [Vahe Sargsyan](https://github.com/w33bvGL) <sub>&#64;w33bvGL</sub> | **65** | 9 | <sub>Armenia Ararat</sub> |
-| 112 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **65** | 1 | <sub>Yerevan, Armenia</sub> |
-| 113 | [Pavel Makarenko](https://github.com/m1ome) <sub>&#64;m1ome</sub> | **64** | 165 | <sub>Armenia, Yerevan</sub> |
-| 114 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **64** | 60 | <sub>Armenia, Yerevan</sub> |
+| 109 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **65** | 60 | <sub>Armenia, Yerevan</sub> |
+| 110 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **65** | 47 | <sub>Armenia</sub> |
+| 111 | [MusNik](https://github.com/KeeVeeGames) <sub>&#64;KeeVeeGames</sub> | **65** | 39 | <sub>Armenia</sub> |
+| 112 | [Vahe Sargsyan](https://github.com/w33bvGL) <sub>&#64;w33bvGL</sub> | **65** | 9 | <sub>Armenia Ararat</sub> |
+| 113 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **65** | 1 | <sub>Yerevan, Armenia</sub> |
+| 114 | [Pavel Makarenko](https://github.com/m1ome) <sub>&#64;m1ome</sub> | **64** | 165 | <sub>Armenia, Yerevan</sub> |
 | 115 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **62** | 55 | <sub>Armenia, Yerevan</sub> |
 | 116 | [Sergey Volnushkin](https://github.com/sergeywave) <sub>&#64;sergeywave</sub> | **62** | 19 | <sub>Armenia, Yerevan</sub> |
 | 117 | [Sergey Koshelev](https://github.com/skoshelev) <sub>&#64;skoshelev</sub> | **59** | 7 | <sub>Armenia</sub> |
@@ -1603,7 +1603,7 @@
 | 945 | [karennik98](https://github.com/karennik98) <sub>&#64;karennik98</sub> | **9** | 78 | <sub>Yerevan</sub> |
 | 946 | [Simon Karapetyan](https://github.com/simonK605) <sub>&#64;simonK605</sub> | **9** | 67 | <sub>Armenia Yerevan</sub> |
 | 947 | [Vladimir](https://github.com/isboston) <sub>&#64;isboston</sub> | **9** | 60 | <sub>Yerevan, Armenia</sub> |
-| 948 | [Albert Shkhyan](https://github.com/albertshkhyan) <sub>&#64;albertshkhyan</sub> | **9** | 58 | <sub>Armenia</sub> |
+| 948 | [Albert Shkhyan](https://github.com/albertshkhyan) <sub>&#64;albertshkhyan</sub> | **9** | 59 | <sub>Armenia</sub> |
 | 949 | [Peter Manoukian](https://github.com/petermanoukian) <sub>&#64;petermanoukian</sub> | **9** | 58 | <sub>Armenia</sub> |
 | 950 | [Konstantin Adamovich](https://github.com/royalcat) <sub>&#64;royalcat</sub> | **9** | 58 | <sub>Armenia, Yerevan</sub> |
 | 951 | [Arteandr](https://github.com/Arteandr) <sub>&#64;Arteandr</sub> | **9** | 57 | <sub>Yerevan</sub> |
@@ -1682,7 +1682,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 78 of 135 in round 1.
+- **Location discovery:** term 81 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

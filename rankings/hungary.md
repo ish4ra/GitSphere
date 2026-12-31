@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/icebob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebob/fastest-validator"><b>icebob/fastest-validator</b></a><br><sub>:zap: The fastest JS validator library for NodeJS</sub></td>
-<td align="right"><b>1,459</b></td>
+<td align="right"><b>1,458</b></td>
 <td align="right">98</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/szenergy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szenergy/awesome-lidar"><b>szenergy/awesome-lidar</b></a><br><sub>😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud…</sub></td>
-<td align="right"><b>1,394</b></td>
+<td align="right"><b>1,397</b></td>
 <td align="right">154</td>
 <td>—</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/NagyD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NagyD/SDLPoP"><b>NagyD/SDLPoP</b></a><br><sub>An open-source port of Prince of Persia, based on the disassembly of the DOS version.</sub></td>
-<td align="right"><b>1,339</b></td>
+<td align="right"><b>1,340</b></td>
 <td align="right">186</td>
 <td>C</td>
 </tr>
@@ -311,30 +311,30 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/gimlet-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gimlet-io/capacitor"><b>gimlet-io/capacitor</b></a><br><sub>A general purpose UI for FluxCD.</sub></td>
-<td align="right"><b>1,203</b></td>
-<td align="right">47</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
+<td align="right"><b>1,207</b></td>
+<td align="right">168</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,202</b></td>
-<td align="right">166</td>
-<td>Python</td>
+<td><img src="https://github.com/gimlet-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gimlet-io/capacitor"><b>gimlet-io/capacitor</b></a><br><sub>A general purpose UI for FluxCD.</sub></td>
+<td align="right"><b>1,204</b></td>
+<td align="right">47</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/sequenceiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sequenceiq/hadoop-docker"><b>sequenceiq/hadoop-docker</b></a> <sub>archived</sub><br><sub>Hadoop docker image</sub></td>
 <td align="right"><b>1,195</b></td>
-<td align="right">543</td>
+<td align="right">542</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,173</b></td>
-<td align="right">103</td>
+<td align="right"><b>1,177</b></td>
+<td align="right">104</td>
 <td>GDScript</td>
 </tr>
 <tr>

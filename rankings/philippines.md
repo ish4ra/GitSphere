@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,478</b></td>
-<td align="right">207</td>
+<td align="right"><b>1,479</b></td>
+<td align="right">206</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/nextacular.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextacular/nextacular"><b>nextacular/nextacular</b></a><br><sub>An open-source starter kit that will help you build full-stack multi-tenant SaaS platforms efficiently and help you foc…</sub></td>
 <td align="right"><b>1,400</b></td>
-<td align="right">243</td>
+<td align="right">242</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/kleo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kleo/evilportals"><b>kleo/evilportals</b></a><br><sub>A collection of captive portals for phishing using a WiFi Pineapple</sub></td>
 <td align="right"><b>1,313</b></td>
-<td align="right">219</td>
+<td align="right">218</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Lameguy64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lameguy64/PSn00bSDK"><b>Lameguy64/PSn00bSDK</b></a><br><sub>The most powerful open source SDK for the PS1 (as far as open source PS1 SDKs go). Not recommended for beginner use.</sub></td>
-<td align="right"><b>1,162</b></td>
-<td align="right">89</td>
+<td align="right"><b>1,160</b></td>
+<td align="right">88</td>
 <td>C</td>
 </tr>
 <tr>

@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/p12tic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/p12tic/libsimdpp"><b>p12tic/libsimdpp</b></a><br><sub>Portable header-only C++ low level SIMD library</sub></td>
-<td align="right"><b>1,303</b></td>
+<td align="right"><b>1,302</b></td>
 <td align="right">128</td>
 <td>C++</td>
 </tr>

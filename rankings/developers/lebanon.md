@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/rhamzeh"><img src="https://avatars.githubusercontent.com/u/536147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhamzeh"><b>Raghd Hamzeh</b></a><br><sub>&#64;rhamzeh</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">46</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/HadiFadl"><img src="https://avatars.githubusercontent.com/u/28642880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HadiFadl"><b>Hadi</b></a><br><sub>&#64;HadiFadl</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
@@ -735,10 +735,10 @@
 | 101 | [Ebrahim Karam](https://github.com/EbrahimKaram) <sub>&#64;EbrahimKaram</sub> | **33** | 43 | <sub>Beirut, Lebanon</sub> |
 | 102 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **33** | 38 | <sub>Lebanon</sub> |
 | 103 | [Jad Yahya](https://github.com/18jad) <sub>&#64;18jad</sub> | **33** | 33 | <sub>Lebanon</sub> |
-| 104 | [Othman Al-Moussawel](https://github.com/osman-developer) <sub>&#64;osman-developer</sub> | **32** | 44 | <sub>Lebanon</sub> |
-| 105 | [Alaa Shouman](https://github.com/alaa-shouman) <sub>&#64;alaa-shouman</sub> | **32** | 31 | <sub>Beirut - Lebanon</sub> |
-| 106 | [Malik El Khoury](https://github.com/elkhourymalik) <sub>&#64;elkhourymalik</sub> | **32** | 16 | <sub>Beirut</sub> |
-| 107 | [AL](https://github.com/AAVision) <sub>&#64;AAVision</sub> | **31** | 49 | <sub>Lebanon</sub> |
+| 104 | [Alaa Shouman](https://github.com/alaa-shouman) <sub>&#64;alaa-shouman</sub> | **32** | 31 | <sub>Beirut - Lebanon</sub> |
+| 105 | [Malik El Khoury](https://github.com/elkhourymalik) <sub>&#64;elkhourymalik</sub> | **32** | 16 | <sub>Beirut</sub> |
+| 106 | [AL](https://github.com/AAVision) <sub>&#64;AAVision</sub> | **31** | 49 | <sub>Lebanon</sub> |
+| 107 | [Othman Al-Moussawel](https://github.com/osman-developer) <sub>&#64;osman-developer</sub> | **31** | 44 | <sub>Lebanon</sub> |
 | 108 | [Miled issa](https://github.com/M677871) <sub>&#64;M677871</sub> | **31** | 22 | <sub>Lebanon</sub> |
 | 109 | [Nour Mshawrab](https://github.com/nour-msh) <sub>&#64;nour-msh</sub> | **31** | 17 | <sub>Lebanon,Beirut</sub> |
 | 110 | [Aura Development](https://github.com/auradevelopment5m) <sub>&#64;auradevelopment5m</sub> | **31** | 11 | <sub>Lebanon</sub> |
@@ -1117,8 +1117,8 @@
 | 475 | [Aram Istamboulian](https://github.com/Aram-961) <sub>&#64;Aram-961</sub> | **10** | 95 | <sub>Beirut</sub> |
 | 476 | [Abdulrahman Qabbout](https://github.com/Qabbout) <sub>&#64;Qabbout</sub> | **10** | 56 | <sub>Lebanon</sub> |
 | 477 | [Hadi Hamoud](https://github.com/hadikhamoud) <sub>&#64;hadikhamoud</sub> | **10** | 52 | <sub>Beirut, Lebanon</sub> |
-| 478 | [Mohamad Tarhini](https://github.com/MhdTarhini) <sub>&#64;MhdTarhini</sub> | **10** | 42 | <sub>Beirut,Lebanon</sub> |
-| 479 | [Mhamad Mostafa](https://github.com/moudzx) <sub>&#64;moudzx</sub> | **10** | 42 | <sub>Tripoli, Lebanon</sub> |
+| 478 | [Mhamad Mostafa](https://github.com/moudzx) <sub>&#64;moudzx</sub> | **10** | 43 | <sub>Tripoli, Lebanon</sub> |
+| 479 | [Mohamad Tarhini](https://github.com/MhdTarhini) <sub>&#64;MhdTarhini</sub> | **10** | 42 | <sub>Beirut,Lebanon</sub> |
 | 480 | [Mohammad Kanaan](https://github.com/MohammadKanaan) <sub>&#64;MohammadKanaan</sub> | **10** | 38 | <sub>Lebanon</sub> |
 | 481 | [Omair Khoder](https://github.com/OmAiR1Kh) <sub>&#64;OmAiR1Kh</sub> | **10** | 35 | <sub>Tripoli, Lebanon</sub> |
 | 482 | [Safaa Hammoud](https://github.com/safaahammoud) <sub>&#64;safaahammoud</sub> | **10** | 33 | <sub>Lebanon</sub> |

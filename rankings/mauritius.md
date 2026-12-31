@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;10k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MU.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab"><b>yuvraj108c/4k-video-upscaler-colab</b></a><br><sub>Upscale your videos up to 4k on free google colab using Real-ESRGAN</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">29</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/Linux-Privilege-Escalation-MindMap"><b>thatstraw/Linux-Privilege-Escalation-MindMap</b></a><br><sub>OSCP Privilege Escalation MindMap/Guide</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">41</td>
 <td>—</td>
 </tr>
@@ -743,7 +743,7 @@
 | TypeScript | 3 | ▊ | 97 | #40 <a href="https://github.com/yuvraj108c/instagram-publisher">yuvraj108c/instagram-publisher</a> |
 | Swift | 2 | ▌ | 389 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
 | HTML | 1 | ▎ | 277 | #8 <a href="https://github.com/Abdur-rahmaanJ/shopcube">Abdur-rahmaanJ/shopcube</a> |
-| Jupyter Notebook | 1 | ▎ | 230 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |
+| Jupyter Notebook | 1 | ▎ | 231 | #14 <a href="https://github.com/yuvraj108c/4k-video-upscaler-colab">yuvraj108c/4k-video-upscaler-colab</a> |
 | Vue | 1 | ▎ | 158 | #20 <a href="https://github.com/J3-Tech/Vue-Tree-Navigation">J3-Tech/Vue-Tree-Navigation</a> |
 | Visual Basic | 1 | ▎ | 51 | #44 <a href="https://github.com/arwinneil/albanian-virus">arwinneil/albanian-virus</a> |
 | Objective-C | 1 | ▎ | 31 | #63 <a href="https://github.com/SwiftArchitect/SO-32541268">SwiftArchitect/SO-32541268</a> |

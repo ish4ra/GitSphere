@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;73k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KE.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/alvin-tosh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvin-tosh/Malware-Exhibit"><b>alvin-tosh/Malware-Exhibit</b></a><br><sub>🚀🚀 This is a 🎇🔥 REAL WORLD🔥 🎇 Malware Collection I have Compiled &amp; analysed by researchers🔥 to understand more a…</sub></td>
-<td align="right"><b>1,206</b></td>
+<td align="right"><b>1,208</b></td>
 <td align="right">196</td>
 <td>Assembly</td>
 </tr>
@@ -486,30 +486,30 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">36</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/MeshackMusundi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MeshackMusundi/SignalChat"><b>MeshackMusundi/SignalChat</b></a><br><sub>WPF-MVVM instant messaging application using SignalR</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">93</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">68</td>
-<td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">948</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">69</td>
-<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">36</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
+<td align="right"><b>258</b></td>
+<td align="right">950</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/xhclintohn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhclintohn/Toxic-MD"><b>xhclintohn/Toxic-MD</b></a><br><sub>Simple, Fast Lightweight Baileys Powerd WhatsApp bot multidevice</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">1,763</td>
+<td align="right">1,766</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/s4ntrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s4ntrx/Cybersecurity-Threats-Guide"><b>s4ntrx/Cybersecurity-Threats-Guide</b></a><br><sub>Cybersecurity Threats &amp; Vulnerabilities Guide is a comprehensive educational resource that provides detailed documentat…</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -564,14 +564,14 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/jkmaina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkmaina/LangGraphProjects"><b>jkmaina/LangGraphProjects</b></a><br><sub>This is the official companion repository for the book The Complete LangGraph Blueprint: Build 50+ AI Agents for Busine…</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">87</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/LTS-tech-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LTS-tech-community/data-science-resources"><b>LTS-tech-community/data-science-resources</b></a><br><sub>Data science, machine learning books and resources</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">72</td>
 <td>—</td>
 </tr>
@@ -627,8 +627,8 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/Raccoon254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raccoon254/Aviator-Automated-Betika-Bot"><b>Raccoon254/Aviator-Automated-Betika-Bot</b></a><br><sub>Automated Aviator Betting Bot for Betika, Spribe &amp; Other Aviator-style sites &#124; Node.js + Puppeteer &#124; Smart bankroll &amp; M…</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">169</td>
+<td align="right"><b>208</b></td>
+<td align="right">170</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -640,72 +640,72 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
+<td align="right"><b>206</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/kelvinndmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelvinndmo/ke-accountability"><b>kelvinndmo/ke-accountability</b></a><br><sub>Public tallying system, by developers for the people</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">57</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/akabiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akabiru/faker-bot"><b>akabiru/faker-bot</b></a> <sub>archived</sub><br><sub>A tool to make it easier to pick the right Faker methods to generate the fake data you need. 🔍</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">16</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/safaricom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safaricom/mpesa-php-sdk"><b>safaricom/mpesa-php-sdk</b></a><br><sub>A PHP sdk for the new Mpesa RESTful APIs</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">235</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/OpenInstitute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenInstitute/OpenDuka"><b>OpenInstitute/OpenDuka</b></a><br><sub>Open Duka is a project designed by the Open Institute that will provide a freely accessible database of information on…</sub></td>
 <td align="right"><b>197</b></td>
-<td align="right">41</td>
+<td align="right">37</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Willy-Kimura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Willy-Kimura/SharpClipboard"><b>Willy-Kimura/SharpClipboard</b></a><br><sub>A library for anonymously monitoring clipboard entries.</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">34</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/fbiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fbiego/chronos-esp32"><b>fbiego/chronos-esp32</b></a><br><sub>A library for ESP32 to interface with Chronos app over BLE</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">41</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/react-movies-app"><b>JohnMwendwa/react-movies-app</b></a><br><sub>download HD movies for free without ads</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/st3v3nmw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/st3v3nmw/awesome-django-performance"><b>st3v3nmw/awesome-django-performance</b></a> <sub>archived</sub><br><sub>A curated list of libraries, tools, blog articles, and books to help profile and optimize your Django project</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/Beltahmd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beltahmd/beltah-md"><b>Beltahmd/beltah-md</b></a><br><sub>𝗕𝗘𝗟𝗧𝗔𝗛 𝗠𝗗 is a multi device WhatsApp bot created by the Beltah Tech Team to bring a joyful moment on your Whats…</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">390</td>
+<td align="right">389</td>
 <td>—</td>
 </tr>
 <tr>
@@ -739,9 +739,9 @@
 | Kotlin | 10 | █████▊ | 3.3k | #19 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
 | Rust | 9 | █████▏ | 4.1k | #15 <a href="https://github.com/zavora-ai/adk-rust">zavora-ai/adk-rust</a> |
 | PHP | 5 | ██▉ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
-| C# | 4 | ██▎ | 928 | #67 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
+| C# | 4 | ██▎ | 928 | #68 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
 | Dart | 3 | █▊ | 1.1k | #24 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
-| C++ | 3 | █▊ | 741 | #60 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
+| C++ | 3 | █▊ | 742 | #60 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
 | Shell | 2 | █▏ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
 | HTML | 2 | █▏ | 472 | #65 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
 | CSS | 2 | █▏ | 418 | #83 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
@@ -755,7 +755,7 @@
 | Go | 1 | ▋ | 273 | #62 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |
 | Java | 1 | ▋ | 230 | #77 <a href="https://github.com/jama5262/CarouselView">jama5262/CarouselView</a> |
 | Blade | 1 | ▋ | 210 | #86 <a href="https://github.com/sammymwangangi/TALL-Dashboard">sammymwangangi/TALL-Dashboard</a> |
-| Ruby | 1 | ▋ | 199 | #90 <a href="https://github.com/akabiru/faker-bot">akabiru/faker-bot</a> |
+| Ruby | 1 | ▋ | 199 | #91 <a href="https://github.com/akabiru/faker-bot">akabiru/faker-bot</a> |
 
 </details>
 

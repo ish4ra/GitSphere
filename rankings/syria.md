@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SY.json">JSON</a>
 
 </div>
 
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/ReSuSFS"><b>ahmed-alnassif/ReSuSFS</b></a><br><sub>SuSFS for KernelSU (Built-in &amp; LKM Supported) &#124; Strong Hiding by Default &#124; Powerful UserHub Script Manager with Schedul…</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">15</td>
+<td align="right"><b>243</b></td>
+<td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/musamatini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/musamatini/WarpKey"><b>musamatini/WarpKey</b></a><br><sub>The Ultimate Hotkey Manager for Your Apps, Files, URLs, and Scripts.</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
@@ -598,31 +598,31 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/KaraBala10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaraBala10/whatsapp-audio-stickers"><b>KaraBala10/whatsapp-audio-stickers</b></a><br><sub>🔊 Make WhatsApp stickers that talk! Turn any video, image or GIF into a sticker with sound and send it straight from W…</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/Predicting-Bitcoin-prices-using-Python"><b>Eng-Hasan-Hajjar/Predicting-Bitcoin-prices-using-Python</b></a><br><sub>Predicting Bitcoin prices using Python التنبؤ بأسعار البيتكوين باستخدام بايثون</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Red1C3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red1C3/go-pong"><b>Red1C3/go-pong</b></a><br><sub>A Pong clone made from scratch with Go and C using OpenGL 3.3</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ABDULKARIMALBAIK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ABDULKARIMALBAIK/business_light"><b>ABDULKARIMALBAIK/business&#95;light</b></a><br><sub>Flutter windows app help small business to manage their orders and employees with many of features will be useful in yo…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">7</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/KaraBala10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaraBala10/whatsapp-audio-stickers"><b>KaraBala10/whatsapp-audio-stickers</b></a><br><sub>🔊 Make WhatsApp stickers that talk! Turn any video, image or GIF into a sticker with sound and send it straight from W…</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -745,11 +745,11 @@
 | NetLogo | 2 | ▉ | 68 | #71 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
 | C# | 2 | ▉ | 55 | #89 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
-| Swift | 1 | ▍ | 173 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
+| Swift | 1 | ▍ | 172 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
 | Kotlin | 1 | ▍ | 106 | #14 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
 | Nim | 1 | ▍ | 35 | #57 <a href="https://github.com/glaucuslinux/rad">glaucuslinux/rad</a> |
 | Tcl | 1 | ▍ | 33 | #76 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
-| Go | 1 | ▍ | 32 | #84 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
+| Go | 1 | ▍ | 32 | #85 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
 | MATLAB | 1 | ▍ | 30 | #88 <a href="https://github.com/maher-alndiwee/WSN-NSGA-III">maher-alndiwee/WSN-NSGA-III</a> |
 | Java | 1 | ▍ | 26 | #95 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
 | Makefile | 1 | ▍ | 25 | #98 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |

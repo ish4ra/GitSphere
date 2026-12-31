@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Nitrux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nitrux/maui-shell"><b>Nitrux/maui-shell</b></a><br><sub>Maui Shell is a convergent shell for desktops, tablets, and phones.</sub></td>
-<td align="right"><b>1,539</b></td>
+<td align="right"><b>1,540</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>
@@ -152,21 +152,21 @@
 <td align="right">19</td>
 <td><img src="https://github.com/a-real-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-real-ai/pywinassistant"><b>a-real-ai/pywinassistant</b></a><br><sub>The first open-source Artificial Narrow Intelligence generalist agentic framework Computer-Using-Agent that fully opera…</sub></td>
 <td align="right"><b>1,348</b></td>
-<td align="right">190</td>
+<td align="right">189</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/candy-icons"><b>EliverLara/candy-icons</b></a><br><sub>:lollipop: Sweet gradient icons</sub></td>
 <td align="right"><b>1,347</b></td>
-<td align="right">147</td>
+<td align="right">148</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-panel-colorizer"><b>luisbocanegra/plasma-panel-colorizer</b></a><br><sub>Latte-Dock and WM status bar customization for the KDE Plasma panels</sub></td>
-<td align="right"><b>1,326</b></td>
-<td align="right">45</td>
+<td align="right"><b>1,327</b></td>
+<td align="right">47</td>
 <td>QML</td>
 </tr>
 <tr>

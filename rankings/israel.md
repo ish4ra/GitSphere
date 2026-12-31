@@ -690,14 +690,14 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/ealush.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ealush/emoji-picker-react"><b>ealush/emoji-picker-react</b></a><br><sub>The most popular emoji picker for React — plug and play out of the box, or bring your own style system (Tailwind, shadc…</sub></td>
-<td align="right"><b>1,482</b></td>
+<td align="right"><b>1,481</b></td>
 <td align="right">213</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/liady.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liady/ChatGPT-pdf"><b>liady/ChatGPT-pdf</b></a><br><sub>A Chrome extension for downloading your ChatGPT history to PNG, PDF or a sharable link</sub></td>
-<td align="right"><b>1,472</b></td>
+<td align="right"><b>1,470</b></td>
 <td align="right">154</td>
 <td>JavaScript</td>
 </tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/donno2048.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donno2048/snake"><b>donno2048/snake</b></a><br><sub>A 54 bytes snake game in x86 assembly</sub></td>
-<td align="right"><b>1,433</b></td>
-<td align="right">45</td>
+<td align="right"><b>1,434</b></td>
+<td align="right">46</td>
 <td>Assembly</td>
 </tr>
 <tr>

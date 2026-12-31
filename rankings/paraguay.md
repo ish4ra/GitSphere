@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;32k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PY.json">JSON</a>
 
 </div>
 
@@ -109,15 +109,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper"><b>PavelDoGreat/Unity-Android-Live-Wallpaper</b></a><br><sub>Run your Unity game as live wallpaper on Android</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">62</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/Karlheinzniebuhr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Karlheinzniebuhr/LiquidityMapperFast"><b>Karlheinzniebuhr/LiquidityMapperFast</b></a><br><sub>Free, open-source live liquidity heatmap, order book and footprint for Bitcoin and ~150 coins across 11 spot and perpet…</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">98</td>
+<td align="right"><b>205</b></td>
+<td align="right">97</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | C | 6 | ██▋ | 356 | #21 <a href="https://github.com/replay/ngx_http_consistent_hash">replay/ngx&#95;http&#95;consistent&#95;hash</a> |
 | HTML | 4 | █▊ | 242 | #26 <a href="https://github.com/betofleitass/django_point_of_sale">betofleitass/django&#95;point&#95;of&#95;sale</a> |
 | C++ | 3 | █▍ | 567 | #8 <a href="https://github.com/matiasinsaurralde/go-dotnet">matiasinsaurralde/go-dotnet</a> |
-| Java | 3 | █▍ | 444 | #13 <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper">PavelDoGreat/Unity-Android-Live-Wallpap…</a> |
+| Java | 3 | █▍ | 445 | #13 <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper">PavelDoGreat/Unity-Android-Live-Wallpap…</a> |
 | Rust | 3 | █▍ | 264 | #17 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
 | Shell | 3 | █▍ | 230 | #24 <a href="https://github.com/NodesBlocks/Haqq-Network">NodesBlocks/Haqq-Network</a> |
 | Kotlin | 3 | █▍ | 208 | #32 <a href="https://github.com/pwh-pwh/fuck_shake">pwh-pwh/fuck&#95;shake</a> |

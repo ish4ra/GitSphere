@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/npupko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/npupko/awesome-helix"><b>npupko/awesome-helix</b></a><br><sub>A curated list of awesome Helix editor resources, plugins, themes, and tools.</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/LBox"><b>Lolendor/LBox</b></a><br><sub>A native iOS repository manager and downloader offering seamless integration with LiveContainer. Browse public sources,…</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">21</td>
 <td>Swift</td>
 </tr>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/MitrofD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MitrofD/AnalogJoystick"><b>MitrofD/AnalogJoystick</b></a><br><sub>A customizable analog joystick for SpriteKit with circular or square movement, supporting events for begin, move, and e…</sub></td>
 <td align="right"><b>255</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/djgreeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djgreeb/CDJ-1000mk3_new_life_project"><b>djgreeb/CDJ-1000mk3&#95;new&#95;life&#95;project</b></a><br><sub>CDJ-1000mk3 mod, which allows SD-card playback</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">40</td>
+<td align="right"><b>251</b></td>
+<td align="right">41</td>
 <td>—</td>
 </tr>
 <tr>
@@ -430,16 +430,16 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><img src="https://github.com/qqq3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qqq3/good-weather"><b>qqq3/good-weather</b></a><br><sub>Open source weather app for Android</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">97</td>
+<td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/srceng-android"><b>nillerusr/srceng-android</b></a><br><sub>Android launcher for source engine</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">81</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/srceng-android"><b>nillerusr/srceng-android</b></a><br><sub>Android launcher for source engine</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">79</td>
+<td><img src="https://github.com/qqq3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qqq3/good-weather"><b>qqq3/good-weather</b></a><br><sub>Open source weather app for Android</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">97</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/image_to_ascii"><b>BEPb/image&#95;to&#95;ascii</b></a><br><sub>Everything is very simple: you either download a picture file or specify its link when running a python script, and out…</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>240</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
@@ -467,13 +467,13 @@
 <td align="right">64</td>
 <td><img src="https://github.com/Derfirm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Derfirm/pornhub-api"><b>Derfirm/pornhub-api</b></a><br><sub>pornhub Unofficial api</sub></td>
 <td align="right"><b>233</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/syncspirit"><b>basiliscos/syncspirit</b></a><br><sub>continuous file synchronization program (BEP protocol implementation)</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>233</b></td>
 <td align="right">13</td>
 <td>C++</td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">26</td>
 <td>Go</td>
 </tr>
@@ -509,22 +509,22 @@
 <td align="right">70</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/reactdev.ru"><b>xsltdev/reactdev.ru</b></a><br><sub>Справочник React и экосистемы</sub></td>
 <td align="right"><b>212</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/Cooler2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cooler2/ApusGameEngine"><b>Cooler2/ApusGameEngine</b></a><br><sub>An open source Delphi/Pascal game engine</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">35</td>
+<td>Pascal</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/SecondThundeR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SecondThundeR/DokiDoki-RenPy"><b>SecondThundeR/DokiDoki-RenPy</b></a><br><sub>Decompiled and formatted code of old DDLC for RenPy Launcher (Only for modding and internal use)</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">44</td>
 <td>Ren&#39;Py</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/Cooler2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cooler2/ApusGameEngine"><b>Cooler2/ApusGameEngine</b></a><br><sub>An open source Delphi/Pascal game engine</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">34</td>
-<td>Pascal</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/therepanic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/therepanic/openleetcode"><b>therepanic/openleetcode</b></a><br><sub>we have democratized the LeetCode tests</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">7</td>
 <td>Haskell</td>
 </tr>
@@ -755,10 +755,10 @@
 | C | 1 | ▋ | 254 | #56 <a href="https://github.com/sybrexsys/VersyPDF">sybrexsys/VersyPDF</a> |
 | Pawn | 1 | ▋ | 249 | #58 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
 | Objective-C | 1 | ▋ | 242 | #61 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |
-| Ren&#39;Py | 1 | ▋ | 209 | #71 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
-| Pascal | 1 | ▋ | 206 | #72 <a href="https://github.com/Cooler2/ApusGameEngine">Cooler2/ApusGameEngine</a> |
+| Pascal | 1 | ▋ | 210 | #71 <a href="https://github.com/Cooler2/ApusGameEngine">Cooler2/ApusGameEngine</a> |
+| Ren&#39;Py | 1 | ▋ | 209 | #72 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
 | Lua | 1 | ▋ | 191 | #78 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
-| Haskell | 1 | ▋ | 182 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
+| Haskell | 1 | ▋ | 183 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #81 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
 | ASL | 1 | ▋ | 167 | #89 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
 | Elixir | 1 | ▋ | 156 | #100 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
@@ -771,7 +771,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 156 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

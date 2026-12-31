@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maria-rcks"><b>maria</b></a><br><sub>&#64;maria-rcks</sub></td>
-<td align="right"><b>971</b></td>
+<td align="right"><b>974</b></td>
 <td align="right">52</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -993,7 +993,7 @@
 | 351 | [Jose Luiz Rodrigues](https://github.com/zeluizr) <sub>&#64;zeluizr</sub> | **62** | 1 | <sub>Santiago, Chile</sub> |
 | 352 | [Brian Guzmán](https://github.com/bguzmanm) <sub>&#64;bguzmanm</sub> | **61** | 223 | <sub>Santiago, Chile.</sub> |
 | 353 | [Diego C](https://github.com/dcortesio) <sub>&#64;dcortesio</sub> | **61** | 107 | <sub>Santiago, Chile</sub> |
-| 354 | [Herbert Spencer González](https://github.com/hspencer) <sub>&#64;hspencer</sub> | **61** | 103 | <sub>Viña del Mar, Valparaíso, Chile</sub> |
+| 354 | [Herbert Spencer González](https://github.com/hspencer) <sub>&#64;hspencer</sub> | **61** | 104 | <sub>Viña del Mar, Valparaíso, Chile</sub> |
 | 355 | [Juan Oh Kim](https://github.com/Jioh19) <sub>&#64;Jioh19</sub> | **61** | 95 | <sub>Santiago, Chile</sub> |
 | 356 | [Factronica ERP](https://github.com/FacTronica) <sub>&#64;FacTronica</sub> | **61** | 69 | <sub>Chile - Las Bellotas 199 Piso 6…</sub> |
 | 357 | [Franco Catrin](https://github.com/fcatrin) <sub>&#64;fcatrin</sub> | **61** | 52 | <sub>Quilpué, Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

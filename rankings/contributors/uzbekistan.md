@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>31 Dec 2025</b> to <b>31 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/AbdullayevTemurmalik"><img src="https://avatars.githubusercontent.com/u/225833678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdullayevTemurmalik"><b>TemurMalik</b></a><br><sub>&#64;AbdullayevTemurmalik · 53 followers</sub></td>
-<td align="right"><b>146,752</b></td>
-<td align="right">146,690</td>
+<td align="right"><b>146,724</b></td>
+<td align="right">146,662</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/KamoliddinMirzaboyev"><img src="https://avatars.githubusercontent.com/u/183507319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoliddinMirzaboyev"><b>Kamoliddin Mirzaboyev</b></a><br><sub>&#64;KamoliddinMirzaboyev · 7 followers</sub></td>
+<td align="right"><b>1,282</b></td>
+<td align="right">1,199</td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit · 144 followers</sub></td>
 <td align="right"><b>1,270</b></td>
 <td align="right">1,190</td>
@@ -367,7 +376,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/KDF25"><img src="https://avatars.githubusercontent.com/u/103986215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KDF25"><b>Damir Karimov</b></a><br><sub>&#64;KDF25 · 6 followers</sub></td>
 <td align="right"><b>1,239</b></td>
 <td align="right">1,099</td>
@@ -376,22 +385,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Abdumajidov2005"><img src="https://avatars.githubusercontent.com/u/199851141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdumajidov2005"><b>O&#39;tkirbek Abdumajidov</b></a><br><sub>&#64;Abdumajidov2005 · 87 followers</sub></td>
 <td align="right"><b>1,231</b></td>
 <td align="right">789</td>
 <td align="right">99</td>
 <td align="right">64</td>
 <td align="right">141</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/KamoliddinMirzaboyev"><img src="https://avatars.githubusercontent.com/u/183507319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamoliddinMirzaboyev"><b>Kamoliddin Mirzaboyev</b></a><br><sub>&#64;KamoliddinMirzaboyev · 7 followers</sub></td>
-<td align="right"><b>1,228</b></td>
-<td align="right">1,148</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -962,9 +962,9 @@
 | 126 | [Mohirjon To&#39;ychiboyev](https://github.com/Mohirjon013) <sub>&#64;Mohirjon013</sub> | **495** | 373 | 41 | 2 | 10 |
 | 127 | [Ro&#39;zimuhammad Artikov](https://github.com/Artikov-dev) <sub>&#64;Artikov-dev</sub> | **491** | 451 | 3 | 1 | 1 |
 | 128 | [𝑩𝒐𝒃𝒖𝒓 𝑱𝒐𝒗𝒍𝒊𝒚𝒆𝒗](https://github.com/JovliyevBobur) <sub>&#64;JovliyevBobur</sub> | **490** | 450 | 0 | 0 | 0 |
-| 129 | [Obloqulov Shoyim](https://github.com/shoyim) <sub>&#64;shoyim</sub> | **490** | 441 | 21 | 0 | 0 |
-| 130 | [Ulugbek Umaraliyev](https://github.com/ulugbek101) <sub>&#64;ulugbek101</sub> | **488** | 479 | 0 | 0 | 0 |
-| 131 | [Mukhammad Bobur Pakhriev](https://github.com/Bobstyle23) <sub>&#64;Bobstyle23</sub> | **485** | 470 | 4 | 0 | 0 |
+| 129 | [Ulugbek Umaraliyev](https://github.com/ulugbek101) <sub>&#64;ulugbek101</sub> | **488** | 479 | 0 | 0 | 0 |
+| 130 | [Mukhammad Bobur Pakhriev](https://github.com/Bobstyle23) <sub>&#64;Bobstyle23</sub> | **485** | 470 | 4 | 0 | 0 |
+| 131 | [Obloqulov Shoyim](https://github.com/shoyim) <sub>&#64;shoyim</sub> | **484** | 436 | 21 | 0 | 0 |
 | 132 | [Asilbek Bekmurodov](https://github.com/Asilbek-Bekmurodov) <sub>&#64;Asilbek-Bekmurodov</sub> | **479** | 413 | 22 | 0 | 18 |
 | 133 | [Ahmadjon Qudratov](https://github.com/sisharpchi) <sub>&#64;sisharpchi</sub> | **476** | 296 | 83 | 0 | 79 |
 | 134 | [Okiljon Dadakhonov](https://github.com/OkiljonDadakhanov) <sub>&#64;OkiljonDadakhanov</sub> | **468** | 445 | 16 | 0 | 0 |
@@ -1175,9 +1175,9 @@
 | 331 | [Sukhrob Nurali](https://github.com/sukhrobnurali) <sub>&#64;sukhrobnurali</sub> | **193** | 186 | 1 | 0 | 0 |
 | 332 | [Bekhruz](https://github.com/bekhruzdee) <sub>&#64;bekhruzdee</sub> | **193** | 181 | 1 | 0 | 0 |
 | 333 | [Jasur Yusupov](https://github.com/jzr-supove) <sub>&#64;jzr-supove</sub> | **193** | 172 | 7 | 0 | 10 |
-| 334 | [Islomjon Ergashev](https://github.com/ergashev2000) <sub>&#64;ergashev2000</sub> | **192** | 160 | 26 | 1 | 0 |
-| 335 | [Daler Turakulov](https://github.com/dturakulov) <sub>&#64;dturakulov</sub> | **191** | 161 | 1 | 0 | 0 |
-| 336 | [Umidbek](https://github.com/Umid2720) <sub>&#64;Umid2720</sub> | **190** | 172 | 2 | 0 | 0 |
+| 334 | [Daler Turakulov](https://github.com/dturakulov) <sub>&#64;dturakulov</sub> | **191** | 161 | 1 | 0 | 0 |
+| 335 | [Umidbek](https://github.com/Umid2720) <sub>&#64;Umid2720</sub> | **190** | 172 | 2 | 0 | 0 |
+| 336 | [Islomjon Ergashev](https://github.com/ergashev2000) <sub>&#64;ergashev2000</sub> | **190** | 158 | 26 | 1 | 0 |
 | 337 | [Qudratillo](https://github.com/tolipjonovqudratillo0423) <sub>&#64;tolipjonovqudratillo0423</sub> | **189** | 165 | 1 | 0 | 0 |
 | 338 | [Muhammadbilol Mamasidiqov](https://github.com/m-muhammadbilol) <sub>&#64;m-muhammadbilol</sub> | **189** | 150 | 2 | 0 | 0 |
 | 339 | [Humoyun Jumanazarov](https://github.com/Humoyun0929) <sub>&#64;Humoyun0929</sub> | **189** | 143 | 0 | 0 | 0 |
@@ -1888,7 +1888,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Alisher Ortiqov](https://github.com/mcpeblocker) <sub>&#64;mcpeblocker</sub> | **128** | #58 |
 | 🥈 | [Javohir Mirzakhalov](https://github.com/mirzakhalov03) <sub>&#64;mirzakhalov03</sub> | **92** | #42 |
-| 🥉 | [O&#39;tkirbek Abdumajidov](https://github.com/Abdumajidov2005) <sub>&#64;Abdumajidov2005</sub> | **64** | #40 |
+| 🥉 | [O&#39;tkirbek Abdumajidov](https://github.com/Abdumajidov2005) <sub>&#64;Abdumajidov2005</sub> | **64** | #41 |
 | 4 | [Ilyos Suyunov](https://github.com/suyunovdev) <sub>&#64;suyunovdev</sub> | **57** | #55 |
 | 5 | [Mukhriddin Shakhriyorov](https://github.com/mukhrr) <sub>&#64;mukhrr</sub> | **46** | #23 |
 | 6 | [Aleksandr Shukan](https://github.com/avshukan) <sub>&#64;avshukan</sub> | **30** | #119 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Otabek Ismoilov](https://github.com/ismoilovdevml) <sub>&#64;ismoilovdevml</sub> | **283** | #9 |
 | 🥈 | [Kamronbek&#95;Juraev](https://github.com/KAMRONBEK) <sub>&#64;KAMRONBEK</sub> | **253** | #14 |
 | 🥉 | [Xamidullo Xudoyberdiyev](https://github.com/xam1dullo) <sub>&#64;xam1dullo</sub> | **147** | #22 |
-| 4 | [O&#39;tkirbek Abdumajidov](https://github.com/Abdumajidov2005) <sub>&#64;Abdumajidov2005</sub> | **141** | #40 |
+| 4 | [O&#39;tkirbek Abdumajidov](https://github.com/Abdumajidov2005) <sub>&#64;Abdumajidov2005</sub> | **141** | #41 |
 | 5 | [Otabek](https://github.com/otabekoff) <sub>&#64;otabekoff</sub> | **134** | #29 |
 | 6 | [Sergey Grigorash](https://github.com/Otec-S) <sub>&#64;Otec-S</sub> | **130** | #190 |
 | 7 | [Alisher Ortiqov](https://github.com/mcpeblocker) <sub>&#64;mcpeblocker</sub> | **125** | #58 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,479 discovered developers (1,179 awaiting measurement).
+- **Measured:** 1,300 of 2,500 discovered developers (1,200 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 19 of 147 in round 1.
+- **Location discovery:** term 20 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

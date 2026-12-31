@@ -746,6 +746,15 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/ManotLuijiu"><img src="https://avatars.githubusercontent.com/u/20025491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManotLuijiu"><b>Manot Luijiu</b></a><br><sub>&#64;ManotLuijiu · 13 followers</sub></td>
+<td align="right"><b>1,806</b></td>
+<td align="right">1,688</td>
+<td align="right">68</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/bold84"><img src="https://avatars.githubusercontent.com/u/21118257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bold84"><b>Benjamin Oldenburg</b></a><br><sub>&#64;bold84 · 10 followers</sub></td>
 <td align="right"><b>1,801</b></td>
 <td align="right">1,705</td>
@@ -754,7 +763,7 @@
 <td align="right">25</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/suphanatchanlek30"><img src="https://avatars.githubusercontent.com/u/173884374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suphanatchanlek30"><b>Suphanat Chanlek</b></a><br><sub>&#64;suphanatchanlek30 · 32 followers</sub></td>
 <td align="right"><b>1,798</b></td>
 <td align="right">1,280</td>
@@ -763,7 +772,7 @@
 <td align="right">52</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Lightbridge-KS"><img src="https://avatars.githubusercontent.com/u/67057499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lightbridge-KS"><b>Kittipos Sirivongrungson</b></a><br><sub>&#64;Lightbridge-KS · 21 followers</sub></td>
 <td align="right"><b>1,765</b></td>
 <td align="right">1,469</td>
@@ -772,7 +781,7 @@
 <td align="right">36</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/blueskychan-dev"><img src="https://avatars.githubusercontent.com/u/108812246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blueskychan-dev"><b>Phapoom Saksri</b></a><br><sub>&#64;blueskychan-dev · 46 followers</sub></td>
 <td align="right"><b>1,764</b></td>
 <td align="right">1,735</td>
@@ -781,7 +790,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/HelloYeew"><img src="https://avatars.githubusercontent.com/u/68165621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelloYeew"><b>Phawit Pornwattanakul</b></a><br><sub>&#64;HelloYeew · 93 followers</sub></td>
 <td align="right"><b>1,760</b></td>
 <td align="right">1,552</td>
@@ -790,7 +799,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/kahnwong"><img src="https://avatars.githubusercontent.com/u/22489525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahnwong"><b>Karn Wong</b></a><br><sub>&#64;kahnwong · 121 followers</sub></td>
 <td align="right"><b>1,734</b></td>
 <td align="right">1,688</td>
@@ -799,7 +808,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/wk-j"><img src="https://avatars.githubusercontent.com/u/860704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wk-j"><b>wk-j</b></a><br><sub>&#64;wk-j · 101 followers</sub></td>
 <td align="right"><b>1,730</b></td>
 <td align="right">1,608</td>
@@ -808,7 +817,7 @@
 <td align="right">43</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/dreamoutbox"><img src="https://avatars.githubusercontent.com/u/262966751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamoutbox"><b>dreamoutbox</b></a><br><sub>&#64;dreamoutbox · 5 followers</sub></td>
 <td align="right"><b>1,726</b></td>
 <td align="right">1,645</td>
@@ -817,22 +826,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/davidklassen"><img src="https://avatars.githubusercontent.com/u/638677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidklassen"><b>David Klassen</b></a><br><sub>&#64;davidklassen · 57 followers</sub></td>
 <td align="right"><b>1,726</b></td>
 <td align="right">1,367</td>
 <td align="right">343</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/ManotLuijiu"><img src="https://avatars.githubusercontent.com/u/20025491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManotLuijiu"><b>Manot Luijiu</b></a><br><sub>&#64;ManotLuijiu · 13 followers</sub></td>
-<td align="right"><b>1,697</b></td>
-<td align="right">1,580</td>
-<td align="right">68</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1020,7 +1020,7 @@
 | 184 | [&#39;ELL](https://github.com/ellipszist) <sub>&#64;ellipszist</sub> | **888** | 547 | 0 | 0 | 287 |
 | 185 | [Anatolii Kosorukov](https://github.com/rustkas) <sub>&#64;rustkas</sub> | **887** | 848 | 5 | 0 | 2 |
 | 186 | [Yacine Petitprez](https://github.com/anykeyh) <sub>&#64;anykeyh</sub> | **883** | 797 | 43 | 33 | 5 |
-| 187 | [NyiNyiMyo](https://github.com/NyiNyiMyo) <sub>&#64;NyiNyiMyo</sub> | **882** | 781 | 1 | 0 | 0 |
+| 187 | [NyiNyiMyo](https://github.com/NyiNyiMyo) <sub>&#64;NyiNyiMyo</sub> | **879** | 778 | 1 | 0 | 0 |
 | 188 | [Supawat Sornwai](https://github.com/ssupawat) <sub>&#64;ssupawat</sub> | **879** | 776 | 73 | 0 | 2 |
 | 189 | [Mahatthana (Kelvin) Nomsawadi](https://github.com/WiNloSt) <sub>&#64;WiNloSt</sub> | **876** | 205 | 172 | 453 | 39 |
 | 190 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **871** | 737 | 86 | 9 | 7 |
@@ -1199,14 +1199,14 @@
 | 355 | [Surapong Kanoktipsatharporn](https://github.com/gnoparus) <sub>&#64;gnoparus</sub> | **343** | 219 | 68 | 14 | 27 |
 | 356 | [Heinn Htet Zan](https://github.com/Koheinn) <sub>&#64;Koheinn</sub> | **342** | 267 | 7 | 0 | 18 |
 | 357 | [Wirun Wetsiri](https://github.com/wirunw) <sub>&#64;wirunw</sub> | **338** | 255 | 0 | 0 | 0 |
-| 358 | [Supachai-ja](https://github.com/supachai-j) <sub>&#64;supachai-j</sub> | **336** | 270 | 25 | 0 | 1 |
-| 359 | [Wisit Paewkratok](https://github.com/Wisit) <sub>&#64;Wisit</sub> | **330** | 303 | 0 | 0 | 0 |
-| 360 | [Frank](https://github.com/basedhound) <sub>&#64;basedhound</sub> | **329** | 308 | 0 | 0 | 0 |
-| 361 | [Pallat Anchaleechamaikorn](https://github.com/pallat) <sub>&#64;pallat</sub> | **326** | 319 | 0 | 0 | 0 |
-| 362 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **326** | 309 | 0 | 0 | 0 |
-| 363 | [Nonprawich Intakaew](https://github.com/npwitk) <sub>&#64;npwitk</sub> | **326** | 284 | 5 | 1 | 0 |
-| 364 | [Kunanon Srisuntiroj](https://github.com/sagelga) <sub>&#64;sagelga</sub> | **325** | 259 | 51 | 0 | 7 |
-| 365 | [Teerapong Ladlee](https://github.com/xemoe) <sub>&#64;xemoe</sub> | **322** | 282 | 32 | 0 | 1 |
+| 358 | [Teerapong Ladlee](https://github.com/xemoe) <sub>&#64;xemoe</sub> | **337** | 293 | 36 | 0 | 1 |
+| 359 | [Supachai-ja](https://github.com/supachai-j) <sub>&#64;supachai-j</sub> | **336** | 270 | 25 | 0 | 1 |
+| 360 | [Wisit Paewkratok](https://github.com/Wisit) <sub>&#64;Wisit</sub> | **330** | 303 | 0 | 0 | 0 |
+| 361 | [Frank](https://github.com/basedhound) <sub>&#64;basedhound</sub> | **329** | 308 | 0 | 0 | 0 |
+| 362 | [Pallat Anchaleechamaikorn](https://github.com/pallat) <sub>&#64;pallat</sub> | **326** | 319 | 0 | 0 | 0 |
+| 363 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **326** | 309 | 0 | 0 | 0 |
+| 364 | [Nonprawich Intakaew](https://github.com/npwitk) <sub>&#64;npwitk</sub> | **326** | 284 | 5 | 1 | 0 |
+| 365 | [Kunanon Srisuntiroj](https://github.com/sagelga) <sub>&#64;sagelga</sub> | **325** | 259 | 51 | 0 | 7 |
 | 366 | [Aditya Bharti](https://github.com/dormeneur) <sub>&#64;dormeneur</sub> | **321** | 281 | 18 | 1 | 1 |
 | 367 | [Thanakorn.S](https://github.com/bosstnk) <sub>&#64;bosstnk</sub> | **321** | 193 | 93 | 0 | 0 |
 | 368 | [Lin Myat Phyo](https://github.com/Reon1917) <sub>&#64;Reon1917</sub> | **319** | 255 | 43 | 0 | 0 |

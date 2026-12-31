@@ -1114,16 +1114,16 @@
 | 270 | [Mohamed Mastouri Haddaji](https://github.com/mohamedmastouri2000-boop) <sub>&#64;mohamedmastouri2000-boop</sub> | **64** | 42 | 6 | 0 | 8 |
 | 271 | [Aadil Hussain](https://github.com/aahu-aadilhussain) <sub>&#64;aahu-aadilhussain</sub> | **63** | 60 | 0 | 0 | 0 |
 | 272 | [Adel](https://github.com/ADEL-tec) <sub>&#64;ADEL-tec</sub> | **63** | 59 | 2 | 0 | 0 |
-| 273 | [Akinwunmi Lateef](https://github.com/latakin) <sub>&#64;latakin</sub> | **63** | 50 | 0 | 0 | 0 |
-| 274 | [Grace Kabaghe](https://github.com/gracekabaghe) <sub>&#64;gracekabaghe</sub> | **62** | 58 | 0 | 0 | 0 |
-| 275 | [Osama ALASSIRY](https://github.com/osamaalassiry) <sub>&#64;osamaalassiry</sub> | **62** | 56 | 1 | 0 | 5 |
-| 276 | [Danielz D](https://github.com/danielzdouson) <sub>&#64;danielzdouson</sub> | **62** | 56 | 0 | 0 | 0 |
-| 277 | [mahmoud](https://github.com/algorithmov) <sub>&#64;algorithmov</sub> | **62** | 55 | 2 | 0 | 0 |
+| 273 | [Grace Kabaghe](https://github.com/gracekabaghe) <sub>&#64;gracekabaghe</sub> | **62** | 58 | 0 | 0 | 0 |
+| 274 | [Osama ALASSIRY](https://github.com/osamaalassiry) <sub>&#64;osamaalassiry</sub> | **62** | 56 | 1 | 0 | 5 |
+| 275 | [Danielz D](https://github.com/danielzdouson) <sub>&#64;danielzdouson</sub> | **62** | 56 | 0 | 0 | 0 |
+| 276 | [mahmoud](https://github.com/algorithmov) <sub>&#64;algorithmov</sub> | **62** | 55 | 2 | 0 | 0 |
+| 277 | [Amr Aboeleneen](https://github.com/AMR-aa1405465) <sub>&#64;AMR-aa1405465</sub> | **62** | 46 | 2 | 0 | 0 |
 | 278 | [Danil Shaymurzin](https://github.com/murka) <sub>&#64;murka</sub> | **62** | 44 | 8 | 1 | 4 |
 | 279 | [Godfrey Livumbazi](https://github.com/godfreyw53) <sub>&#64;godfreyw53</sub> | **62** | 34 | 8 | 1 | 0 |
 | 280 | [Abdulaziz Al Khater](https://github.com/abdulaziz-alkhater) <sub>&#64;abdulaziz-alkhater</sub> | **61** | 59 | 0 | 0 | 1 |
 | 281 | [Abd El-Rahman Seada](https://github.com/Aboodseada1) <sub>&#64;Aboodseada1</sub> | **61** | 53 | 0 | 0 | 1 |
-| 282 | [Amr Aboeleneen](https://github.com/AMR-aa1405465) <sub>&#64;AMR-aa1405465</sub> | **61** | 46 | 2 | 0 | 0 |
+| 282 | [Akinwunmi Lateef](https://github.com/latakin) <sub>&#64;latakin</sub> | **61** | 49 | 0 | 0 | 0 |
 | 283 | [Skryvon](https://github.com/Skryvon) <sub>&#64;Skryvon</sub> | **60** | 56 | 0 | 0 | 1 |
 | 284 | [Usman Sikander](https://github.com/Offensive-Panda) <sub>&#64;Offensive-Panda</sub> | **60** | 53 | 0 | 0 | 1 |
 | 285 | [Mohammad Sojib Hossain](https://github.com/sojibcreates-maker) <sub>&#64;sojibcreates-maker</sub> | **60** | 50 | 2 | 0 | 0 |

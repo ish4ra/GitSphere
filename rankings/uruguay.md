@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;70k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;70k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UY.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/SongTube.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SongTube/SongTube-App"><b>SongTube/SongTube-App</b></a><br><sub>Simple &amp; Beautiful App (Tool) made in Flutter to Download Media from YouTube</sub></td>
-<td align="right"><b>1,414</b></td>
+<td align="right"><b>1,413</b></td>
 <td align="right">161</td>
 <td>Dart</td>
 </tr>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/gmonce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gmonce/scikit-learn-book"><b>gmonce/scikit-learn-book</b></a><br><sub>Source code for the &quot;Learning scikit-learn: Machine Learning in Python&quot;</sub></td>
-<td align="right"><b>1,043</b></td>
-<td align="right">344</td>
+<td align="right"><b>1,049</b></td>
+<td align="right">345</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/Vextil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vextil/Wwise-Unpacker"><b>Vextil/Wwise-Unpacker</b></a><br><sub>Unpack game audio Wwise files (pck, bnk)</sub></td>
 <td align="right"><b>816</b></td>
-<td align="right">119</td>
+<td align="right">120</td>
 <td>Batchfile</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/rsteca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rsteca/sklearn-deap"><b>rsteca/sklearn-deap</b></a><br><sub>Use evolutionary algorithms instead of gridsearch in scikit-learn</sub></td>
-<td align="right"><b>772</b></td>
+<td align="right"><b>771</b></td>
 <td align="right">128</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/andres-montanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andres-montanez/Magallanes"><b>andres-montanez/Magallanes</b></a> <sub>archived</sub><br><sub>The PHP Deployment Tool</sub></td>
-<td align="right"><b>683</b></td>
+<td align="right"><b>682</b></td>
 <td align="right">165</td>
 <td>PHP</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/simonsanchezart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonsanchezart/textract"><b>simonsanchezart/textract</b></a><br><sub>An application to extract textures from photos.</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/rogsme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogsme/yams"><b>rogsme/yams</b></a><br><sub>yams: Yet Another Media Server. My personal media server, easy to install in a bash script. This repository is a mirror…</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">27</td>
 <td>Shell</td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/linus-torvalds-skills"><b>leopiney/linus-torvalds-skills</b></a><br><sub>A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds&#39; observations on coding pitfalls.</sub></td>
 <td align="right"><b>305</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td>—</td>
 </tr>
 <tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/neuralnoise"><b>leopiney/neuralnoise</b></a><br><sub>The AI Podcast Studio: generate podcasts scripts and their audio version with a team of AI workers in a Podcast Studio…</sub></td>
 <td align="right"><b>231</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/build-a-complete-mobile-app-with-ionic-framework"><b>ionicthemes/build-a-complete-mobile-app-with-ionic-framework</b></a><br><sub>Getting Started with Ionic Framework - Let&#39;s build a real App together! Learn the core concepts of Ionic while building…</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">98</td>
+<td align="right">99</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
 <td align="right"><b>198</b></td>
-<td align="right">45</td>
+<td align="right">47</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/missingus3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missingus3r/friday-showcase"><b>missingus3r/friday-showcase</b></a><br><sub>Friday — A 24/7 AI Assistant Built Entirely on Claude Code. A Tiny Moon Labs product (tinymoonlabs.com).</sub></td>
 <td align="right"><b>196</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Clojure | 2 | ▊ | 365 | #81 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
 | Dart | 1 | ▍ | 1.4k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
 | Batchfile | 1 | ▍ | 816 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
-| PHP | 1 | ▍ | 683 | #22 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
+| PHP | 1 | ▍ | 682 | #22 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
 | Pascal | 1 | ▍ | 477 | #30 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
 | Perl | 1 | ▍ | 258 | #57 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
 | Groovy | 1 | ▍ | 208 | #72 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 159 stars; 146 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 159 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

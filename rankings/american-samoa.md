@@ -26,15 +26,15 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc.nvim"><b>neoclide/coc.nvim</b></a><br><sub>Nodejs extension host for vim &amp; neovim, load extensions like VSCode and host language servers.</sub></td>
 <td align="right"><b>25,118</b></td>
-<td align="right">950</td>
+<td align="right">951</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling"><b>FullAgent/fulling</b></a><br><sub>Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernet…</sub></td>
+<td><img src="https://github.com/FullAgent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FullAgent/fulling"><b>FullAgent/fulling</b></a><br><sub>Fulling is an AI-native Data Agent that understands all your data—including document data and relational data—and can f…</sub></td>
 <td align="right"><b>2,451</b></td>
 <td align="right">232</td>
-<td>TypeScript</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/metaforge"><b>devlive-community/metaforge</b></a><br><sub>MetaForge is integrated software for data transformation, integration, and visualization. Support a variety of data sou…</sub></td>
-<td align="right"><b>1,067</b></td>
+<td align="right"><b>1,068</b></td>
 <td align="right">143</td>
 <td>Java</td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/gowvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gowvp/owl"><b>gowvp/owl</b></a><br><sub>GB28181 - 2022 NVR &#124; ONVIF/RTMP/RTSP &#124; ZLMediaKit &#124; 本地 YOLO 检测 &#124; 私有部署</sub></td>
-<td align="right"><b>841</b></td>
-<td align="right">171</td>
+<td align="right"><b>848</b></td>
+<td align="right">172</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/VPay"><b>Vpay-Collection/VPay</b></a><br><sub>个人第四方收款方案</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">72</td>
+<td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -728,19 +728,19 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by TypeScript (35 repositories)</summary>
+<summary><b>18 languages</b> — led by TypeScript (34 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 35 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
+| TypeScript | 34 | ████████ | 34k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
 | Java | 14 | ███▎ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
-| Python | 9 | ██ | 156 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
+| Python | 9 | ██▏ | 156 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
 | No language detected | 8 | █▉ | 49 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
 | JavaScript | 7 | █▋ | 642 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
-| Go | 5 | █▏ | 890 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
-| Rust | 4 | ▉ | 84 | #47 <a href="https://github.com/sockrockets/sockrocket">sockrockets/sockrocket</a> |
-| C | 3 | ▋ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
-| PHP | 3 | ▋ | 11 | #67 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
+| Rust | 5 | █▏ | 2.5k | #2 <a href="https://github.com/FullAgent/fulling">FullAgent/fulling</a> |
+| Go | 5 | █▏ | 897 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
+| C | 3 | ▊ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
+| PHP | 3 | ▊ | 11 | #67 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
 | C++ | 2 | ▌ | 467 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
 | Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
 | Vue | 2 | ▌ | 304 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 34 multi-repository owners are queued for expansion.
+- 33 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

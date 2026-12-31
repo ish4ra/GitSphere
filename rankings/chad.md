@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/RustLangES.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustLangES/rust-book-es"><b>RustLangES/rust-book-es</b></a><br><sub>Libro oficial de Rust en traducido al Español por la comunidad!</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">51</td>
 <td>Rust</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 24 | ████████ | 452 | #2 <a href="https://github.com/0xIntuition/chrome-extension">0xIntuition/chrome-extension</a> |
-| Rust | 17 | █████▋ | 322 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
+| Rust | 17 | █████▋ | 324 | #1 <a href="https://github.com/RustLangES/rust-book-es">RustLangES/rust-book-es</a> |
 | No language detected | 13 | ████▍ | 121 | #4 <a href="https://github.com/0xIntuition/intuition-whitepaper">0xIntuition/intuition-whitepaper</a> |
 | JavaScript | 9 | ███ | 119 | #7 <a href="https://github.com/fundingrate/tradingview-webhooks">fundingrate/tradingview-webhooks</a> |
 | Python | 6 | ██ | 130 | #3 <a href="https://github.com/black-roland/homeassistant-microsoft-todo">black-roland/homeassistant-microsoft-to…</a> |

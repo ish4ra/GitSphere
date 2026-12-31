@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Shubin</b></a><br><sub>&#64;bashu</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
@@ -900,7 +900,7 @@
 | 258 | [Gennady Karev](https://github.com/pendolf) <sub>&#64;pendolf</sub> | **17** | 69 | <sub>Bishkek</sub> |
 | 259 | [Jura Gorohovsky](https://github.com/gorohoroh) <sub>&#64;gorohoroh</sub> | **17** | 62 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 260 | [Baitengir](https://github.com/Baitengir) <sub>&#64;Baitengir</sub> | **17** | 50 | <sub>Kyrgystan, Bishkek</sub> |
-| 261 | [Sergey Zaborovsky](https://github.com/Seryiza) <sub>&#64;Seryiza</sub> | **17** | 48 | <sub>Kyrgyzstan, Bishkek</sub> |
+| 261 | [Sergey Zaborovsky](https://github.com/Seryiza) <sub>&#64;Seryiza</sub> | **17** | 49 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 262 | [Oleg Katkov](https://github.com/Lezh1k) <sub>&#64;Lezh1k</sub> | **17** | 34 | <sub>Bishkek</sub> |
 | 263 | [Zhamal Amazalieva](https://github.com/zhamalamazalieva) <sub>&#64;zhamalamazalieva</sub> | **17** | 33 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 264 | [Amaymon](https://github.com/Maksat-luci) <sub>&#64;Maksat-luci</sub> | **17** | 30 | <sub>Bishkek, Kyrgyzstan</sub> |

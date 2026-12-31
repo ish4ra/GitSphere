@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/lid-plane"><b>jh3y/lid-plane</b></a><br><sub>Your MacBook has the folding animation at home. A lid-angle-driven progressive blur for macOS.</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">15</td>
 <td>Swift</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/aranja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aranja/rakning-c19-app"><b>aranja/rakning-c19-app</b></a><br><sub>App that helps to analyse individuals’ travel and trace their movements when cases of infection arise.</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
@@ -607,14 +607,14 @@
 <td align="right">84</td>
 <td><img src="https://github.com/carbonengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carbonengine/destiny"><b>carbonengine/destiny</b></a><br><sub>Core game world simulation engine for MMOs whose titles start with Eve.</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">63</td>
+<td align="right">62</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/ArkPlanner"><b>penguin-statistics/ArkPlanner</b></a><br><sub>Farming Strategy Planner for Arknights 明日方舟最优刷图策略规划</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -641,14 +641,14 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Durtur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Durtur/Dungeoneer"><b>Durtur/Dungeoneer</b></a><br><sub>A virtual tabletop designed for 5e D&amp;D, includes a map tool with dynamic lighting, initiative tracker, combat tracker a…</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/darrikonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrikonn/td-cli"><b>darrikonn/td-cli</b></a><br><sub>A todo command line todo manager ✔️</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/backend-next"><b>penguin-statistics/backend-next</b></a><br><sub>The refactored Penguin Statistics v3 Backend. Built with Go, fiber, bun and go.uber.org/fx. Uses NATS as MQ and Redis a…</sub></td>
 <td align="right"><b>201</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td>Go</td>
 </tr>
 <tr>

@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/marmelo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmelo/tech-companies-in-portugal"><b>marmelo/tech-companies-in-portugal</b></a><br><sub>:portugal: List of technology companies in Portugal.</sub></td>
 <td align="right"><b>1,534</b></td>
-<td align="right">219</td>
+<td align="right">220</td>
 <td>—</td>
 </tr>
 <tr>
@@ -656,14 +656,14 @@
 <td align="right">91</td>
 <td><img src="https://github.com/dvgodoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvgodoy/PyTorchStepByStep"><b>dvgodoy/PyTorchStepByStep</b></a><br><sub>Official repository of my book: &quot;Deep Learning with PyTorch Step-by-Step: A Beginner&#39;s Guide&quot;</sub></td>
 <td align="right"><b>1,507</b></td>
-<td align="right">524</td>
+<td align="right">525</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/pires.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pires/kubernetes-elasticsearch-cluster"><b>pires/kubernetes-elasticsearch-cluster</b></a> <sub>archived</sub><br><sub>Elasticsearch cluster on top of Kubernetes made easy.</sub></td>
 <td align="right"><b>1,503</b></td>
-<td align="right">660</td>
+<td align="right">659</td>
 <td>—</td>
 </tr>
 <tr>
@@ -690,14 +690,14 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/sly"><b>joaotavora/sly</b></a><br><sub>Sylvester the Cat&#39;s Common Lisp IDE</sub></td>
-<td align="right"><b>1,460</b></td>
+<td align="right"><b>1,461</b></td>
 <td align="right">161</td>
 <td>Common Lisp</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/yt-whisper"><b>m1guelpf/yt-whisper</b></a><br><sub>Using OpenAI&#39;s Whisper to automatically generate YouTube subtitles</sub></td>
-<td align="right"><b>1,440</b></td>
+<td align="right"><b>1,439</b></td>
 <td align="right">144</td>
 <td>Python</td>
 </tr>

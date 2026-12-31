@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
 
 </div>
 
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/QLCodec"><b>Oil3/QLCodec</b></a><br><sub>Quick Look Previewer extension to &#39;quicklook-play&#39; every video and audio formats not natively supported by macOS.</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ahmedrangel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedrangel/instagram-media-scraper"><b>ahmedrangel/instagram-media-scraper</b></a><br><sub>A simple Node.js code to get public information and media from every Instagram post or reel URL without API. Working 20…</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
@@ -741,7 +741,7 @@
 | C | 6 | ██▍ | 304 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▋ | 210 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
 | Rust | 3 | █▎ | 115 | #23 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
-| Swift | 2 | ▊ | 360 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
+| Swift | 2 | ▊ | 361 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | Ruby | 2 | ▊ | 138 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
 | GDScript | 2 | ▊ | 79 | #42 <a href="https://github.com/ericdsw/bullet_spawner_test">ericdsw/bullet&#95;spawner&#95;test</a> |
 | Cuda | 1 | ▍ | 368 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |

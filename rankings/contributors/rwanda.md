@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/manziosee"><img src="https://avatars.githubusercontent.com/u/85952735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manziosee"><b>manzi osee</b></a><br><sub>&#64;manziosee · 88 followers</sub></td>
-<td align="right"><b>1,595</b></td>
-<td align="right">1,167</td>
-<td align="right">380</td>
-<td align="right">5</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/Elisee-M"><img src="https://avatars.githubusercontent.com/u/208274688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elisee-M"><b>Elisee MUGIRANEZA</b></a><br><sub>&#64;Elisee-M · 30 followers</sub></td>
 <td align="right"><b>1,551</b></td>
 <td align="right">1,505</td>
@@ -394,7 +385,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/yvanddniyo"><img src="https://avatars.githubusercontent.com/u/105001832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvanddniyo"><b>Yvan</b></a><br><sub>&#64;yvanddniyo · 10 followers</sub></td>
 <td align="right"><b>1,513</b></td>
 <td align="right">1,510</td>
@@ -403,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Elissa100"><img src="https://avatars.githubusercontent.com/u/123935530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elissa100"><b>Elissa100</b></a><br><sub>&#64;Elissa100 · 21 followers</sub></td>
 <td align="right"><b>1,503</b></td>
 <td align="right">1,486</td>
@@ -412,8 +403,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">43</td>
+<td><a href="https://github.com/manziosee"><img src="https://avatars.githubusercontent.com/u/85952735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manziosee"><b>manzi osee</b></a><br><sub>&#64;manziosee · 89 followers</sub></td>
+<td align="right"><b>1,503</b></td>
+<td align="right">1,111</td>
+<td align="right">343</td>
+<td align="right">5</td>
+<td align="right">6</td>
+</tr>
+<tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,915 followers</sub></td>
+<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,916 followers</sub></td>
 <td align="right"><b>1,463</b></td>
 <td align="right">1,347</td>
 <td align="right">24</td>
@@ -940,15 +940,15 @@
 | 104 | [NIYONSHUTI Emmanuel](https://github.com/EmmanuelNiyonshuti) <sub>&#64;EmmanuelNiyonshuti</sub> | **892** | 716 | 74 | 32 | 12 |
 | 105 | [Uwase Sandra](https://github.com/LFGA-10) <sub>&#64;LFGA-10</sub> | **886** | 782 | 4 | 1 | 0 |
 | 106 | [Kingsley Kipkoech](https://github.com/kingsleykipkoech) <sub>&#64;kingsleykipkoech</sub> | **865** | 805 | 16 | 1 | 1 |
-| 107 | [Bénise Rukundo Gihozo](https://github.com/RUKUNDO7) <sub>&#64;RUKUNDO7</sub> | **837** | 808 | 2 | 0 | 0 |
-| 108 | [Christian MUCYO](https://github.com/Mucyo-chris) <sub>&#64;Mucyo-chris</sub> | **837** | 771 | 42 | 0 | 3 |
-| 109 | [ntwari josue](https://github.com/JoshTalent) <sub>&#64;JoshTalent</sub> | **829** | 806 | 0 | 0 | 0 |
-| 110 | [Mugirase Emmanuel](https://github.com/descholar-ceo) <sub>&#64;descholar-ceo</sub> | **826** | 748 | 70 | 0 | 1 |
-| 111 | [Florien Niyongabo](https://github.com/wakaflorien) <sub>&#64;wakaflorien</sub> | **817** | 757 | 55 | 0 | 2 |
-| 112 | [Eddy Irasetsa](https://github.com/Eddydev-ALU) <sub>&#64;Eddydev-ALU</sub> | **816** | 727 | 68 | 0 | 0 |
-| 113 | [Dondou Abiyi](https://github.com/dondou21) <sub>&#64;dondou21</sub> | **810** | 789 | 2 | 3 | 0 |
-| 114 | [Bienvenu Cyuzuzo](https://github.com/bienvenudev) <sub>&#64;bienvenudev</sub> | **809** | 673 | 34 | 25 | 41 |
-| 115 | [Robert](https://github.com/NIRoberto) <sub>&#64;NIRoberto</sub> | **804** | 782 | 9 | 0 | 0 |
+| 107 | [Robert](https://github.com/NIRoberto) <sub>&#64;NIRoberto</sub> | **848** | 825 | 9 | 0 | 0 |
+| 108 | [Bénise Rukundo Gihozo](https://github.com/RUKUNDO7) <sub>&#64;RUKUNDO7</sub> | **837** | 808 | 2 | 0 | 0 |
+| 109 | [Christian MUCYO](https://github.com/Mucyo-chris) <sub>&#64;Mucyo-chris</sub> | **837** | 771 | 42 | 0 | 3 |
+| 110 | [ntwari josue](https://github.com/JoshTalent) <sub>&#64;JoshTalent</sub> | **829** | 806 | 0 | 0 | 0 |
+| 111 | [Mugirase Emmanuel](https://github.com/descholar-ceo) <sub>&#64;descholar-ceo</sub> | **826** | 748 | 70 | 0 | 1 |
+| 112 | [Florien Niyongabo](https://github.com/wakaflorien) <sub>&#64;wakaflorien</sub> | **817** | 757 | 55 | 0 | 2 |
+| 113 | [Eddy Irasetsa](https://github.com/Eddydev-ALU) <sub>&#64;Eddydev-ALU</sub> | **816** | 727 | 68 | 0 | 0 |
+| 114 | [Dondou Abiyi](https://github.com/dondou21) <sub>&#64;dondou21</sub> | **810** | 789 | 2 | 3 | 0 |
+| 115 | [Bienvenu Cyuzuzo](https://github.com/bienvenudev) <sub>&#64;bienvenudev</sub> | **809** | 673 | 34 | 25 | 41 |
 | 116 | [Arnold Jabo Landry](https://github.com/jabo-arnold-landry) <sub>&#64;jabo-arnold-landry</sub> | **799** | 753 | 17 | 16 | 0 |
 | 117 | [MUGWANEZA MANZI Audace](https://github.com/MUGWANEZAMANZI) <sub>&#64;MUGWANEZAMANZI</sub> | **799** | 670 | 90 | 4 | 2 |
 | 118 | [Alain Pacifique UWENAYO](https://github.com/uwenayoallain) <sub>&#64;uwenayoallain</sub> | **797** | 772 | 10 | 0 | 2 |
@@ -1873,8 +1873,8 @@
 | 🥉 | [Muragijimana](https://github.com/richard457) <sub>&#64;richard457</sub> | **611** | #34 |
 | 4 | [Theoneste Nsanzabarinda](https://github.com/Theoneste1) <sub>&#64;Theoneste1</sub> | **419** | #32 |
 | 5 | [Merci RUYANGA](https://github.com/RUYANGA) <sub>&#64;RUYANGA</sub> | **382** | #35 |
-| 6 | [manzi osee](https://github.com/manziosee) <sub>&#64;manziosee</sub> | **380** | #40 |
-| 7 | [Ange Aurele Tuyisenge](https://github.com/tuyisengeaurele) <sub>&#64;tuyisengeaurele</sub> | **362** | #7 |
+| 6 | [Ange Aurele Tuyisenge](https://github.com/tuyisengeaurele) <sub>&#64;tuyisengeaurele</sub> | **362** | #7 |
+| 7 | [manzi osee](https://github.com/manziosee) <sub>&#64;manziosee</sub> | **343** | #43 |
 | 8 | [ntare](https://github.com/nttare0) <sub>&#64;nttare0</sub> | **332** | #48 |
 | 9 | [Josephat Sangwa](https://github.com/Josephat-S) <sub>&#64;Josephat-S</sub> | **319** | #67 |
 | 10 | [Alicade Abiturije Dusabe](https://github.com/Alicade123) <sub>&#64;Alicade123</sub> | **290** | #26 |

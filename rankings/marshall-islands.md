@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.8k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
 
 </div>
 
@@ -32,23 +32,23 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,371</b></td>
-<td align="right">1,692</td>
+<td align="right"><b>1,388</b></td>
+<td align="right">1,744</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: b…</sub></td>
+<td align="right"><b>1,297</b></td>
+<td align="right">364</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk"><b>hashgraph-online/standards-sdk</b></a><br><sub>The official HOL Standards SDK, implementing the standards found in https://hol.org/docs/standards</sub></td>
 <td align="right"><b>1,287</b></td>
 <td align="right">26</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-guard"><b>hashgraph-online/hol-guard</b></a><br><sub>Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: b…</sub></td>
-<td align="right"><b>1,270</b></td>
-<td align="right">363</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/rustv8"><b>Charles-Hello/rustv8</b></a><br><sub>ast完整视频课程学习，魔改浏览器chromium，通杀全网devtool检测，某音jsvmp解释器、recaptcha、cf、阿里x82y231纯算,阿里滑块234,140算法，瑞数6vmp全套，京东，小红书x-s,x-comm,头条、…</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
@@ -733,12 +733,12 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 40 | ████████ | 3.8k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
-| TypeScript | 15 | ███ | 1.8k | #3 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
-| No language detected | 13 | ██▋ | 791 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
+| TypeScript | 15 | ███ | 1.8k | #4 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
+| No language detected | 13 | ██▋ | 792 | #6 <a href="https://github.com/P20-ORG/P-20-Blockchain">P20-ORG/P-20-Blockchain</a> |
 | JavaScript | 9 | █▊ | 211 | #11 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
 | C++ | 6 | █▎ | 306 | #10 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
 | Objective-C | 4 | ▊ | 83 | #15 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
-| Rust | 3 | ▋ | 1.3k | #4 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
+| Rust | 3 | ▋ | 1.3k | #3 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |
 | C | 3 | ▋ | 84 | #14 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
 | Go | 1 | ▎ | 325 | #7 <a href="https://github.com/hashgraph-online/standards-sdk-go">hashgraph-online/standards-sdk-go</a> |
 | HTML | 1 | ▎ | 9 | #41 <a href="https://github.com/2scraper/googleplay-scraper">2scraper/googleplay-scraper</a> |

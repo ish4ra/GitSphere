@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/godd0t"><img src="https://avatars.githubusercontent.com/u/58993673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godd0t"><b>Lir Shala</b></a><br><sub>&#64;godd0t</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>73</b></td>
 <td align="right">39</td>
 <td><sub>Kosovo</sub></td>
 </tr>

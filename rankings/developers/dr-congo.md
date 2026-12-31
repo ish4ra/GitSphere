@@ -1366,9 +1366,9 @@
 | 716 | [Tematrius](https://github.com/tematrius) <sub>&#64;tematrius</sub> | **2** | 17 | <sub>Kinshasa</sub> |
 | 717 | [g8ks](https://github.com/g8ks) <sub>&#64;g8ks</sub> | **2** | 16 | <sub>Kinshasa</sub> |
 | 718 | [Timothée Kabwe](https://github.com/harold92342) <sub>&#64;harold92342</sub> | **2** | 16 | <sub>Kolwezi, DRC</sub> |
-| 719 | [Michée NONGA](https://github.com/mnonga) <sub>&#64;mnonga</sub> | **2** | 16 | <sub>Kinshasa</sub> |
-| 720 | [Don Nathanael](https://github.com/Nathana2022) <sub>&#64;Nathana2022</sub> | **2** | 16 | <sub>Kinshasa</sub> |
-| 721 | [Jonas Makeke Bashabasha](https://github.com/jonas-makeke) <sub>&#64;jonas-makeke</sub> | **2** | 15 | <sub>DRC/Goma</sub> |
+| 719 | [Jonas Makeke Bashabasha](https://github.com/jonas-makeke) <sub>&#64;jonas-makeke</sub> | **2** | 16 | <sub>DRC/Goma</sub> |
+| 720 | [Michée NONGA](https://github.com/mnonga) <sub>&#64;mnonga</sub> | **2** | 16 | <sub>Kinshasa</sub> |
+| 721 | [Don Nathanael](https://github.com/Nathana2022) <sub>&#64;Nathana2022</sub> | **2** | 16 | <sub>Kinshasa</sub> |
 | 722 | [Héritier YALUNGU Lobanga](https://github.com/myloheritier) <sub>&#64;myloheritier</sub> | **2** | 15 | <sub>Kinshasa</sub> |
 | 723 | [Kiala Ntona](https://github.com/nekiala) <sub>&#64;nekiala</sub> | **2** | 15 | <sub>Kinshasa</sub> |
 | 724 | [Souvenance](https://github.com/skavunga) <sub>&#64;skavunga</sub> | **2** | 15 | <sub>Kinshasa, RDC</sub> |

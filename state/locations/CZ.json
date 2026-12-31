@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-22T22:02:20.933Z",
 "terms": {"count":178,"fingerprint":"178:21bebcf3"},
 "termIndex": 1,
-"specIndex": 0,
-"active": {"term":"Czech Republic","kind":"users","queue":[{"metric":[0,0],"created":["2012-07-20T11:11:53Z","2014-12-14T16:47:48Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-20T11:11:52Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:47:29.735Z","stats":{"splits":46,"leaves":45,"pages":367}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":534,"pages":459,"accounts":20026},
-"updatedAt": "2026-12-17T20:47:29.735Z"
+"stats": {"requests":540,"pages":465,"accounts":20269},
+"updatedAt": "2026-12-31T11:05:45.512Z"
 }

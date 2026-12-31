@@ -229,22 +229,22 @@
 <td align="right">30</td>
 <td><img src="https://github.com/harrisiirak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrisiirak/cron-parser"><b>harrisiirak/cron-parser</b></a><br><sub>Typescript library for parsing crontab instructions</sub></td>
 <td align="right"><b>1,502</b></td>
-<td align="right">211</td>
+<td align="right">214</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
+<td align="right"><b>1,432</b></td>
+<td align="right">118</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/dockovpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dockovpn/dockovpn"><b>dockovpn/dockovpn</b></a><br><sub>🔐 Out of the box stateless openvpn-server docker image which starts in less than 2 seconds</sub></td>
 <td align="right"><b>1,430</b></td>
 <td align="right">283</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/fastcrw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fastcrw/crw"><b>fastcrw/crw</b></a><br><sub>Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler &amp; search API with MCP server for AI agents…</sub></td>
-<td align="right"><b>1,427</b></td>
-<td align="right">117</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Samples"><b>AvaloniaUI/Avalonia.Samples</b></a><br><sub>Avalonia.Samples aims to provide some minimal samples focusing on a particular issue at a time. This should help gettin…</sub></td>
 <td align="right"><b>1,181</b></td>
-<td align="right">221</td>
+<td align="right">220</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -741,8 +741,8 @@
 | Python | 6 | ██▍ | 5.4k | #17 <a href="https://github.com/Wirasm/prp">Wirasm/prp</a> |
 | C++ | 4 | █▋ | 22k | #4 <a href="https://github.com/organicmaps/organicmaps">organicmaps/organicmaps</a> |
 | HTML | 3 | █▎ | 3.3k | #39 <a href="https://github.com/AvaloniaUI/Avalonia.Samples">AvaloniaUI/Avalonia.Samples</a> |
-| Rust | 3 | █▎ | 2.9k | #32 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
-| Shell | 2 | ▊ | 2.2k | #31 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
+| Rust | 3 | █▎ | 2.9k | #31 <a href="https://github.com/fastcrw/crw">fastcrw/crw</a> |
+| Shell | 2 | ▊ | 2.2k | #32 <a href="https://github.com/dockovpn/dockovpn">dockovpn/dockovpn</a> |
 | Dart | 2 | ▊ | 2.1k | #29 <a href="https://github.com/tomialagbe/flutter_ui_challenges">tomialagbe/flutter&#95;ui&#95;challenges</a> |
 | Ruby | 2 | ▊ | 1.4k | #61 <a href="https://github.com/moll/vim-node">moll/vim-node</a> |
 | Jupyter Notebook | 2 | ▊ | 1.2k | #80 <a href="https://github.com/daniilrobnikov/vits2">daniilrobnikov/vits2</a> |

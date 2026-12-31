@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/Prestgg1"><img src="https://avatars.githubusercontent.com/u/125699424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prestgg1"><b>Sabuhi Sariyev</b></a><br><sub>&#64;Prestgg1 · 53 followers</sub></td>
+<td><a href="https://github.com/Prestgg1"><img src="https://avatars.githubusercontent.com/u/125699424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prestgg1"><b>Sabuhi Sariyev</b></a><br><sub>&#64;Prestgg1 · 52 followers</sub></td>
 <td align="right"><b>741</b></td>
 <td align="right">579</td>
 <td align="right">52</td>
@@ -1017,10 +1017,10 @@
 | 181 | [Zaur](https://github.com/zaurbabaev) <sub>&#64;zaurbabaev</sub> | **263** | 248 | 0 | 0 | 0 |
 | 182 | [Elchin Orujov](https://github.com/Elorucov) <sub>&#64;Elorucov</sub> | **259** | 243 | 1 | 0 | 0 |
 | 183 | [Yusif Gurbanzada](https://github.com/Gityus13) <sub>&#64;Gityus13</sub> | **256** | 233 | 0 | 0 | 4 |
-| 184 | [Zakir Aliyev](https://github.com/ZakirAliyev) <sub>&#64;ZakirAliyev</sub> | **256** | 230 | 10 | 0 | 0 |
-| 185 | [Farkhad](https://github.com/Farkhad9) <sub>&#64;Farkhad9</sub> | **253** | 186 | 33 | 0 | 0 |
-| 186 | [Fuad Bağıyev](https://github.com/fuad1789) <sub>&#64;fuad1789</sub> | **252** | 230 | 0 | 0 | 0 |
-| 187 | [Anar Asgarli](https://github.com/Anrsgrl) <sub>&#64;Anrsgrl</sub> | **252** | 224 | 25 | 0 | 0 |
+| 184 | [Farkhad](https://github.com/Farkhad9) <sub>&#64;Farkhad9</sub> | **253** | 186 | 33 | 0 | 0 |
+| 185 | [Fuad Bağıyev](https://github.com/fuad1789) <sub>&#64;fuad1789</sub> | **252** | 230 | 0 | 0 | 0 |
+| 186 | [Anar Asgarli](https://github.com/Anrsgrl) <sub>&#64;Anrsgrl</sub> | **252** | 224 | 25 | 0 | 0 |
+| 187 | [Zakir Aliyev](https://github.com/ZakirAliyev) <sub>&#64;ZakirAliyev</sub> | **251** | 226 | 10 | 0 | 0 |
 | 188 | [Timur Sikachevskiy](https://github.com/miltim7) <sub>&#64;miltim7</sub> | **249** | 232 | 3 | 0 | 0 |
 | 189 | [Seljan Zeynalova](https://github.com/seljanzeynalovacode) <sub>&#64;seljanzeynalovacode</sub> | **249** | 212 | 0 | 0 | 0 |
 | 190 | [Kamran Pirishzada](https://github.com/KamranPirishzade) <sub>&#64;KamranPirishzade</sub> | **248** | 231 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,338 of 2,498 discovered developers (1,160 awaiting measurement).
+- **Measured:** 1,338 of 2,500 discovered developers (1,162 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 89 of 185 in round 1.

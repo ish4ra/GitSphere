@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/demogar"><img src="https://avatars.githubusercontent.com/u/94550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demogar"><b>Demostenes Garcia G.</b></a><br><sub>&#64;demogar</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">12</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
@@ -612,38 +612,38 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/victortyau"><img src="https://avatars.githubusercontent.com/u/729493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victortyau"><b>Victor Tejada Yau</b></a><br><sub>&#64;victortyau</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">29</td>
-<td><sub>Panama, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/vtisnado"><img src="https://avatars.githubusercontent.com/u/1319443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtisnado"><b>Victor Tisnado</b></a><br><sub>&#64;vtisnado</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">22</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/quantumquirkxyz"><img src="https://avatars.githubusercontent.com/u/124087234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantumquirkxyz"><b>Jhuomar Boskoll Quintero</b></a><br><sub>&#64;quantumquirkxyz</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
 <td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Jcanotorr06"><img src="https://avatars.githubusercontent.com/u/59259618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jcanotorr06"><b>Joseph Cano</b></a><br><sub>&#64;Jcanotorr06</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">107</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/zubietaroberto"><img src="https://avatars.githubusercontent.com/u/1283714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zubietaroberto"><b>Roberto Eduardo Zubieta</b></a><br><sub>&#64;zubietaroberto</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">30</td>
 <td><sub>Panama City, Panama</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/victortyau"><img src="https://avatars.githubusercontent.com/u/729493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victortyau"><b>Victor Tejada Yau</b></a><br><sub>&#64;victortyau</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">29</td>
+<td><sub>Panama, Panama</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -964,8 +964,8 @@
 | 322 | [Bolivar Delgado](https://github.com/bol507) <sub>&#64;bol507</sub> | **5** | 36 | <sub>Panama</sub> |
 | 323 | [Lucas Boniche](https://github.com/ConnorDarghaoui) <sub>&#64;ConnorDarghaoui</sub> | **5** | 31 | <sub>Panama</sub> |
 | 324 | [Leonardo Luxburg](https://github.com/leoluxburg) <sub>&#64;leoluxburg</sub> | **5** | 30 | <sub>Panama</sub> |
-| 325 | [Gorka Llona](https://github.com/gllona) <sub>&#64;gllona</sub> | **5** | 28 | <sub>Panama</sub> |
-| 326 | [Ricardo Cuan](https://github.com/RicardoCuan) <sub>&#64;RicardoCuan</sub> | **5** | 28 | <sub>Panama</sub> |
+| 325 | [Ricardo Cuan](https://github.com/RicardoCuan) <sub>&#64;RicardoCuan</sub> | **5** | 29 | <sub>Panama</sub> |
+| 326 | [Gorka Llona](https://github.com/gllona) <sub>&#64;gllona</sub> | **5** | 28 | <sub>Panama</sub> |
 | 327 | [eynhaender](https://github.com/eynhaender) <sub>&#64;eynhaender</sub> | **5** | 27 | <sub>Panama</sub> |
 | 328 | [David Fozo](https://github.com/fozodavid) <sub>&#64;fozodavid</sub> | **5** | 21 | <sub>Panama City, Panama</sub> |
 | 329 | [Carlos Quintero](https://github.com/carl03q) <sub>&#64;carl03q</sub> | **5** | 20 | <sub>PANAMA</sub> |

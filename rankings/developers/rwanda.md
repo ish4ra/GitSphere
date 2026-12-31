@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144</sub></td>
-<td align="right"><b>1,915</b></td>
+<td align="right"><b>1,916</b></td>
 <td align="right">95</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thepiratehub"><b>home of source code</b></a><br><sub>&#64;thepiratehub</sub></td>
-<td align="right"><b>1,482</b></td>
+<td align="right"><b>1,485</b></td>
 <td align="right">54</td>
 <td><sub>kigali rwanda</sub></td>
 </tr>
@@ -528,24 +528,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/elpacificmb"><img src="https://avatars.githubusercontent.com/u/62771569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpacificmb"><b>El Pacific Binagha</b></a><br><sub>&#64;elpacificmb</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">100</td>
-<td><sub>Kigali</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/brunoblaise"><img src="https://avatars.githubusercontent.com/u/25270994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunoblaise"><b>Mudacumura Brunoblaise</b></a><br><sub>&#64;brunoblaise</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">214</td>
 <td><sub>kigali</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/claranceliberi"><img src="https://avatars.githubusercontent.com/u/60586899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claranceliberi"><b>Clarance Liberiste Ntwari</b></a><br><sub>&#64;claranceliberi</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">163</td>
 <td><sub>Kigali,Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/elpacificmb"><img src="https://avatars.githubusercontent.com/u/62771569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpacificmb"><b>El Pacific Binagha</b></a><br><sub>&#64;elpacificmb</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">100</td>
+<td><sub>Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/mucyomiller"><img src="https://avatars.githubusercontent.com/u/11447549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mucyomiller"><b>Mucyo Fred</b></a><br><sub>&#64;mucyomiller</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">100</td>
 <td><sub>Kigali,Rwanda</sub></td>
 </tr>
@@ -626,16 +626,16 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/nguwenezapchristian"><img src="https://avatars.githubusercontent.com/u/82439746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguwenezapchristian"><b>Nguweneza P Christian</b></a><br><sub>&#64;nguwenezapchristian</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">47</td>
+<td><a href="https://github.com/Byiringiro-saad"><img src="https://avatars.githubusercontent.com/u/61246755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byiringiro-saad"><b>Byiringiro Saad</b></a><br><sub>&#64;Byiringiro-saad</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">30</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/Byiringiro-saad"><img src="https://avatars.githubusercontent.com/u/61246755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byiringiro-saad"><b>Byiringiro Saad</b></a><br><sub>&#64;Byiringiro-saad</sub></td>
+<td><a href="https://github.com/nguwenezapchristian"><img src="https://avatars.githubusercontent.com/u/82439746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguwenezapchristian"><b>Nguweneza P Christian</b></a><br><sub>&#64;nguwenezapchristian</sub></td>
 <td align="right"><b>90</b></td>
-<td align="right">30</td>
+<td align="right">47</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/manziosee"><img src="https://avatars.githubusercontent.com/u/85952735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manziosee"><b>manzi osee</b></a><br><sub>&#64;manziosee</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">110</td>
 <td><sub>Kigali,Rwanda</sub></td>
 </tr>

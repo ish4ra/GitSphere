@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/JonGates"><img src="https://avatars.githubusercontent.com/u/6045974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonGates"><b>Jon Gates</b></a><br><sub>&#64;JonGates</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">20</td>
+<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Pranav-XP"><img src="https://avatars.githubusercontent.com/u/112617967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pranav-XP"><b>Pranav</b></a><br><sub>&#64;Pranav-XP</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">29</td>
 <td><sub>Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/JonGates"><img src="https://avatars.githubusercontent.com/u/6045974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonGates"><b>Jon Gates</b></a><br><sub>&#64;JonGates</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">20</td>
-<td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

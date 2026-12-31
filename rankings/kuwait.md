@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KW.json">JSON</a>
 
 </div>
 
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">14</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/LimeUSB-Csharp"><b>NYAN-x-CAT/LimeUSB-Csharp</b></a><br><sub>Malware USB Spread &#124; Example C#</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">67</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">14</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -735,7 +735,7 @@
 | C# | 26 | ████████ | 5.9k | #3 <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp">NYAN-x-CAT/AsyncRAT-C-Sharp</a> |
 | Python | 11 | ███▍ | 2.5k | #7 <a href="https://github.com/arabcoders/ytptube">arabcoders/ytptube</a> |
 | Java | 7 | ██▏ | 1.3k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
-| Swift | 7 | ██▏ | 450 | #25 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
+| Swift | 7 | ██▏ | 452 | #24 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | JavaScript | 6 | █▉ | 680 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
 | No language detected | 4 | █▎ | 311 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |

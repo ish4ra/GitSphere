@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;224k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;224k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SI.json">JSON</a>
 
 </div>
 
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/nicolasbeauvais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolasbeauvais/vue-social-sharing"><b>nicolasbeauvais/vue-social-sharing</b></a> <sub>archived</sub><br><sub>A renderless Vue.js component for sharing links to social networks, compatible with SSR</sub></td>
-<td align="right"><b>1,367</b></td>
+<td align="right"><b>1,366</b></td>
 <td align="right">189</td>
 <td>JavaScript</td>
 </tr>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/meower"><b>tinrab/meower</b></a><br><sub>Social network for cats</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">44</td>
-<td>Go</td>
+<td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
+<td align="right"><b>264</b></td>
+<td align="right">71</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/IRNAS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IRNAS/ppk2-api-python"><b>IRNAS/ppk2-api-python</b></a><br><sub>Power Profiling Kit 2 unofficial python api.</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">71</td>
-<td>Python</td>
+<td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/meower"><b>tinrab/meower</b></a><br><sub>Social network for cats</sub></td>
+<td align="right"><b>264</b></td>
+<td align="right">44</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -627,8 +627,8 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/mitjafelicijan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitjafelicijan/xdgctl"><b>mitjafelicijan/xdgctl</b></a><br><sub>TUI for managing XDG default applications</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">3</td>
+<td align="right"><b>261</b></td>
+<td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
@@ -647,29 +647,29 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
+<td align="right"><b>251</b></td>
+<td align="right">13</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/canimus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/canimus/cuallee"><b>canimus/cuallee</b></a><br><sub>Possibly the fastest DataFrame-agnostic quality check library in town.</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">23</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/tinrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinrab/go-tensorflow-image-recognition"><b>tinrab/go-tensorflow-image-recognition</b></a><br><sub>Image Recognition API in Go using TensorFlow</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">75</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
-<td><img src="https://github.com/canimus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/canimus/cuallee"><b>canimus/cuallee</b></a><br><sub>Possibly the fastest DataFrame-agnostic quality check library in town.</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">23</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">13</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">93</td>
 <td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/classy_blocks"><b>damogranlabs/classy&#95;blocks</b></a><br><sub>Python classes for easier creation of OpenFOAM&#39;s blockMesh dictionaries.</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">57</td>
 <td>Python</td>
 </tr>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/RTEdbg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RTEdbg/RTEdbg"><b>RTEdbg/RTEdbg</b></a><br><sub>A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally…</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">24</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/biasvariancelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biasvariancelabs/aitlas"><b>biasvariancelabs/aitlas</b></a><br><sub>AiTLAS implements state-of-the-art AI methods for exploratory and predictive analysis of satellite images.</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">47</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/RTEdbg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RTEdbg/RTEdbg"><b>RTEdbg/RTEdbg</b></a><br><sub>A fast and flexible data logging/tracing toolkit for software testing, debugging, and visualization. Features minimally…</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">23</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">100</td>

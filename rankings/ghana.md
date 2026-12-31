@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;17k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;17k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
 
 </div>
 
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp"><b>heyOnuoha/Free-Fintech-Engineering-Bootcamp</b></a><br><sub>Free learning materials on Fintech Engineering!</sub></td>
+<td align="right"><b>249</b></td>
+<td align="right">39</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
 <td align="right"><b>247</b></td>
 <td align="right">141</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp"><b>heyOnuoha/Free-Fintech-Engineering-Bootcamp</b></a><br><sub>Free learning materials on Fintech Engineering!</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">39</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Pharmacy-management-system"><b>MusheAbdulHakim/Pharmacy-management-system</b></a><br><sub>A complete pharmacy management system with Laravel 8 for small businesses.</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">97</td>
+<td align="right"><b>197</b></td>
+<td align="right">98</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | JavaScript | 14 | ████████ | 1.6k | #21 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
 | TypeScript | 12 | ██████▉ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
 | PHP | 11 | ██████▎ | 1.5k | #16 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| No language detected | 8 | ████▋ | 892 | #18 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| No language detected | 8 | ████▋ | 894 | #17 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Rust | 7 | ████ | 3.4k | #2 <a href="https://github.com/liangdouglas4432/vir2-electri6ity">liangdouglas4432/vir2-electri6ity</a> |
 | Python | 7 | ████ | 2.2k | #3 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ████ | 828 | #12 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
@@ -746,7 +746,7 @@
 | HTML | 2 | █▏ | 182 | #41 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #37 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Crystal | 2 | █▏ | 104 | #78 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
-| Lua | 1 | ▋ | 247 | #17 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
+| Lua | 1 | ▋ | 247 | #18 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
 | Jupyter Notebook | 1 | ▋ | 106 | #44 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Shell | 1 | ▋ | 90 | #56 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | HCL | 1 | ▋ | 53 | #86 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |

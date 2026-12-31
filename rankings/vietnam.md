@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/serwist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serwist/serwist"><b>serwist/serwist</b></a><br><sub>A Swiss Army knife for service workers.</sub></td>
 <td align="right"><b>1,517</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -487,8 +487,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/ChatbotXIO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChatbotXIO/ChatbotX"><b>ChatbotXIO/ChatbotX</b></a><br><sub>Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Tel…</sub></td>
-<td align="right"><b>1,473</b></td>
-<td align="right">469</td>
+<td align="right"><b>1,477</b></td>
+<td align="right">475</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -508,15 +508,15 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/hoangsvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoangsvit/google-ai"><b>hoangsvit/google-ai</b></a><br><sub>A terminal toolkit for Windows and macOS to inspect Google AI Pro offers through Android, ADB, Frida and Google Play. T…</sub></td>
-<td align="right"><b>1,369</b></td>
-<td align="right">299</td>
+<td align="right"><b>1,372</b></td>
+<td align="right">300</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/chnirt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chnirt/nestjs-graphql-best-practice"><b>chnirt/nestjs-graphql-best-practice</b></a> <sub>archived</sub><br><sub>NestJS (Express + TypeORM + GraphQL + MongoDB) codebase containing real world examples (CRUD, auth, advanced patterns,…</sub></td>
 <td align="right"><b>1,369</b></td>
-<td align="right">237</td>
+<td align="right">236</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -529,8 +529,8 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/versenilvis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/versenilvis/IRIS"><b>versenilvis/IRIS</b></a><br><sub>A shell auto-completion tool for your terminal</sub></td>
-<td align="right"><b>1,346</b></td>
-<td align="right">57</td>
+<td align="right"><b>1,344</b></td>
+<td align="right">56</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/codepawl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codepawl/crucible"><b>codepawl/crucible</b></a><br><sub>An open optimized 3D engine you run in your own pages</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">129</td>
+<td align="right"><b>1,254</b></td>
+<td align="right">130</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/KhoaSuperman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhoaSuperman/findseat"><b>KhoaSuperman/findseat</b></a><br><sub>A Completed Functional Flutter App - FindSeat (BLoC + Json API + Unit Test + Firebase Auth)</sub></td>
-<td align="right"><b>1,211</b></td>
-<td align="right">353</td>
-<td>Dart</td>
+<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
+<td align="right"><b>1,217</b></td>
+<td align="right">347</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>1,208</b></td>
-<td align="right">346</td>
-<td>Python</td>
+<td><img src="https://github.com/KhoaSuperman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhoaSuperman/findseat"><b>KhoaSuperman/findseat</b></a><br><sub>A Completed Functional Flutter App - FindSeat (BLoC + Json API + Unit Test + Firebase Auth)</sub></td>
+<td align="right"><b>1,211</b></td>
+<td align="right">352</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
 <td align="right"><b>1,201</b></td>
-<td align="right">222</td>
+<td align="right">221</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
-<td align="right"><b>1,163</b></td>
-<td align="right">115</td>
+<td align="right"><b>1,164</b></td>
+<td align="right">117</td>
 <td>Python</td>
 </tr>
 <tr>

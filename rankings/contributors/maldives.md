@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/athphane"><img src="https://avatars.githubusercontent.com/u/13810742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athphane"><b>Athfan Khaleel</b></a><br><sub>&#64;athphane · 68 followers</sub></td>
+<td><a href="https://github.com/athphane"><img src="https://avatars.githubusercontent.com/u/13810742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athphane"><b>Athfan Khaleel</b></a><br><sub>&#64;athphane · 67 followers</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">281</td>
 <td align="right">35</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/reaminate"><img src="https://avatars.githubusercontent.com/u/161713964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reaminate"><b>Amin Ahmed Rasheed</b></a><br><sub>&#64;reaminate · 1 followers</sub></td>
+<td><a href="https://github.com/reaminate"><img src="https://avatars.githubusercontent.com/u/161713964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reaminate"><b>Amin Ahmed Rasheed</b></a><br><sub>&#64;reaminate · 2 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">113</td>
 <td align="right">0</td>

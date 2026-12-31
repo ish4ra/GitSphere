@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
-<td align="right"><b>1,514</b></td>
+<td align="right"><b>1,516</b></td>
 <td align="right">765</td>
 <td>C</td>
 </tr>
@@ -361,15 +361,15 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/mariostoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariostoev/finviz"><b>mariostoev/finviz</b></a><br><sub>Unofficial API for finviz.com</sub></td>
-<td align="right"><b>1,378</b></td>
-<td align="right">300</td>
+<td align="right"><b>1,379</b></td>
+<td align="right">302</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/krasimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krasimir/absurd"><b>krasimir/absurd</b></a><br><sub>A JavaScript library with superpowers</sub></td>
 <td align="right"><b>1,371</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/bobbyiliev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bobbyiliev/101-linux-commands"><b>bobbyiliev/101-linux-commands</b></a><br><sub>101 Linux commands Open-source eBook and CLI tool</sub></td>
-<td align="right"><b>1,238</b></td>
+<td align="right"><b>1,239</b></td>
 <td align="right">157</td>
 <td>HTML</td>
 </tr>

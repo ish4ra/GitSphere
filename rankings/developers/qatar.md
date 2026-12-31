@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Offensive-Panda"><img src="https://avatars.githubusercontent.com/u/76246439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Offensive-Panda"><b>Usman Sikander</b></a><br><sub>&#64;Offensive-Panda</sub></td>
-<td align="right"><b>543</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">68</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [umapathy](https://github.com/umahanish) <sub>&#64;umahanish</sub> | **7** | 134 | <sub>Qatar</sub> |
 | 248 | [syoosuf](https://github.com/shehel) <sub>&#64;shehel</sub> | **7** | 65 | <sub>Qatar</sub> |
 | 249 | [Muhammad Yousif](https://github.com/Aboidrees) <sub>&#64;Aboidrees</sub> | **7** | 62 | <sub>Qatar, Doha</sub> |
-| 250 | [Amr Aboeleneen](https://github.com/AMR-aa1405465) <sub>&#64;AMR-aa1405465</sub> | **7** | 37 | <sub>Qatar</sub> |
+| 250 | [Amr Aboeleneen](https://github.com/AMR-aa1405465) <sub>&#64;AMR-aa1405465</sub> | **7** | 38 | <sub>Qatar</sub> |
 
 </details>
 
@@ -1104,7 +1104,7 @@
 | 462 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **3** | 41 | <sub>Qatar</sub> |
 | 463 | [Ahmed Almostafa Omer](https://github.com/almostafa0338) <sub>&#64;almostafa0338</sub> | **3** | 40 | <sub>Qatar, Doha</sub> |
 | 464 | [Amr Kedra](https://github.com/amrkedra) <sub>&#64;amrkedra</sub> | **3** | 40 | <sub>Qatar</sub> |
-| 465 | [Mohammed Khamis Amro](https://github.com/mamro) <sub>&#64;mamro</sub> | **3** | 38 | <sub>Qatar</sub> |
+| 465 | [Mohammed Khamis Amro](https://github.com/mamro) <sub>&#64;mamro</sub> | **3** | 39 | <sub>Qatar</sub> |
 | 466 | [Cristhian Polania](https://github.com/polaniavera) <sub>&#64;polaniavera</sub> | **3** | 38 | <sub>Qatar</sub> |
 | 467 | [Ahmad Bassam El Bizri](https://github.com/1ahmadbassam) <sub>&#64;1ahmadbassam</sub> | **3** | 35 | <sub>Qatar</sub> |
 | 468 | [JaspalS](https://github.com/jsaini050820) <sub>&#64;jsaini050820</sub> | **3** | 35 | <sub>Qatar</sub> |
