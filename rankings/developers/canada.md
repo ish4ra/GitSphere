@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;945k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;945k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;31&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CA.json">JSON</a>
 
 </div>
 
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/tobi"><img src="https://avatars.githubusercontent.com/u/347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobi"><b>Tobias Lütke</b></a><br><sub>&#64;tobi</sub></td>
-<td align="right"><b>6,836</b></td>
+<td align="right"><b>6,838</b></td>
 <td align="right">145</td>
 <td><sub>Ottawa, Canada</sub></td>
 </tr>

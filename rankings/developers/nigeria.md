@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/brianobot"><img src="https://avatars.githubusercontent.com/u/64747636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianobot"><b>Brian オボット</b></a><br><sub>&#64;brianobot</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>618</b></td>
 <td align="right">159</td>
 <td><sub>Lagos</sub></td>
 </tr>
@@ -769,9 +769,9 @@
 | 135 | [mudaseer](https://github.com/mudakseer01) <sub>&#64;mudakseer01</sub> | **249** | 0 | <sub>Nigeria</sub> |
 | 136 | [Temmy](https://github.com/Temitayo-spec) <sub>&#64;Temitayo-spec</sub> | **248** | 92 | <sub>Lagos, Nigeria</sub> |
 | 137 | [Daniel Njoku](https://github.com/njokdan) <sub>&#64;njokdan</sub> | **245** | 1,018 | <sub>Lagos, Nigeria</sub> |
-| 138 | [Oyefule Oluwatayo](https://github.com/gentcod) <sub>&#64;gentcod</sub> | **245** | 62 | <sub>Lagos, Nigeria</sub> |
-| 139 | [Afolabi Ridwan Damilare](https://github.com/mercyharbo) <sub>&#64;mercyharbo</sub> | **245** | 49 | <sub>Osogbo, Nigeria</sub> |
-| 140 | [Timidan](https://github.com/Timidan) <sub>&#64;Timidan</sub> | **244** | 161 | <sub>Akure,Nigeria</sub> |
+| 138 | [Afolabi Ridwan Damilare](https://github.com/mercyharbo) <sub>&#64;mercyharbo</sub> | **245** | 48 | <sub>Osogbo, Nigeria</sub> |
+| 139 | [Timidan](https://github.com/Timidan) <sub>&#64;Timidan</sub> | **244** | 162 | <sub>Akure,Nigeria</sub> |
+| 140 | [Oyefule Oluwatayo](https://github.com/gentcod) <sub>&#64;gentcod</sub> | **244** | 62 | <sub>Lagos, Nigeria</sub> |
 | 141 | [VICTOR AGESE](https://github.com/AgeseVictor) <sub>&#64;AgeseVictor</sub> | **244** | 53 | <sub>Port Harcourt, Nigeria.</sub> |
 | 142 | [Daniel Nwaobi](https://github.com/CrazyChickenDev) <sub>&#64;CrazyChickenDev</sub> | **243** | 308 | <sub>Lagos, Nigeria</sub> |
 | 143 | [Stephen Jude](https://github.com/stephenjude) <sub>&#64;stephenjude</sub> | **242** | 56 | <sub>Abuja, Nigeria</sub> |
@@ -784,9 +784,9 @@
 | 150 | [Alabeni Omosheye David](https://github.com/N00B-93) <sub>&#64;N00B-93</sub> | **236** | 10 | <sub>Lagos, Nigeria</sub> |
 | 151 | [Kufre-abasi Bassey](https://github.com/kufre-abasi) <sub>&#64;kufre-abasi</sub> | **234** | 288 | <sub>Nigeria</sub> |
 | 152 | [Vivian Munyia Ranjo](https://github.com/Munyia) <sub>&#64;Munyia</sub> | **231** | 48 | <sub>Abuja</sub> |
-| 153 | [Nwankwo Christian Uche](https://github.com/Bond0010) <sub>&#64;Bond0010</sub> | **231** | 6 | <sub>Nigeria</sub> |
-| 154 | [AbdulSamii Ajala](https://github.com/jalasem) <sub>&#64;jalasem</sub> | **230** | 266 | <sub>Ilorin, Nigeria</sub> |
-| 155 | [Austin Wopara](https://github.com/Ze-Austin) <sub>&#64;Ze-Austin</sub> | **230** | 27 | <sub>Lagos, Nigeria</sub> |
+| 153 | [AbdulSamii Ajala](https://github.com/jalasem) <sub>&#64;jalasem</sub> | **230** | 266 | <sub>Ilorin, Nigeria</sub> |
+| 154 | [Austin Wopara](https://github.com/Ze-Austin) <sub>&#64;Ze-Austin</sub> | **230** | 27 | <sub>Lagos, Nigeria</sub> |
+| 155 | [Nwankwo Christian Uche](https://github.com/Bond0010) <sub>&#64;Bond0010</sub> | **230** | 6 | <sub>Nigeria</sub> |
 | 156 | [David Kezi](https://github.com/Mrkezii) <sub>&#64;Mrkezii</sub> | **229** | 74 | <sub>Lagos, Nigeria</sub> |
 | 157 | [Mcquendie Obodos](https://github.com/mcObd) <sub>&#64;mcObd</sub> | **229** | 23 | <sub>Lagos</sub> |
 | 158 | [Kyrian Obikwelu](https://github.com/CodeWithKyrian) <sub>&#64;CodeWithKyrian</sub> | **227** | 64 | <sub>Nigeria</sub> |
@@ -1674,13 +1674,13 @@
 | Kaduna | 9 | ▎ | #225 <a href="https://github.com/dalsn">&#64;dalsn</a> |
 | Enugu | 7 | ▏ | #82 <a href="https://github.com/Nwokike">&#64;Nwokike</a> |
 | Lagos State | 7 | ▏ | #112 <a href="https://github.com/tosinchukwu">&#64;tosinchukwu</a> |
-| Ilorin | 6 | ▏ | #154 <a href="https://github.com/jalasem">&#64;jalasem</a> |
+| Ilorin | 6 | ▏ | #153 <a href="https://github.com/jalasem">&#64;jalasem</a> |
 | Kano | 6 | ▏ | #204 <a href="https://github.com/techadam">&#64;techadam</a> |
 | Jos | 5 | ▏ | #64 <a href="https://github.com/Scute12">&#64;Scute12</a> |
 | Abuja Nigeria | 5 | ▏ | #159 <a href="https://github.com/Emirate111">&#64;Emirate111</a> |
 | Benin City | 5 | ▏ | #189 <a href="https://github.com/Ephraim69">&#64;Ephraim69</a> |
 | Kwara | 4 | ▏ | #79 <a href="https://github.com/unclebay143">&#64;unclebay143</a> |
-| Akure | 4 | ▏ | #140 <a href="https://github.com/Timidan">&#64;Timidan</a> |
+| Akure | 4 | ▏ | #139 <a href="https://github.com/Timidan">&#64;Timidan</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

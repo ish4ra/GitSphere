@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 567</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 229</sub> |
+| <a href="../lesotho.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 569</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 229</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>229</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>229</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LS.json">JSON</a>
 
 </div>
 
@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/hitman1c"><img src="https://avatars.githubusercontent.com/u/184753529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hitman1c"><b>SechabaLaptopTracker</b></a><br><sub>&#64;hitman1c · 72 followers</sub></td>
+<td><a href="https://github.com/hitman1c"><img src="https://avatars.githubusercontent.com/u/184753529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hitman1c"><b>SechabaLaptopTracker</b></a><br><sub>&#64;hitman1c · 73 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">120</td>
 <td align="right">11</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/KuenaMahase"><img src="https://avatars.githubusercontent.com/u/116767569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KuenaMahase"><b>Kuena Mahase</b></a><br><sub>&#64;KuenaMahase · 9 followers</sub></td>
+<td><a href="https://github.com/KuenaMahase"><img src="https://avatars.githubusercontent.com/u/116767569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KuenaMahase"><b>Kuena Mahase</b></a><br><sub>&#64;KuenaMahase · 8 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">60</td>
 <td align="right">4</td>
@@ -1124,8 +1124,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 567 of 567 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 567 of 569 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

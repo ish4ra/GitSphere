@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,291</b></td>
+<td align="right"><b>3,293</b></td>
 <td align="right">97</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosrikhiari"><b>Yosri Khiari</b></a><br><sub>&#64;yosrikhiari</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">10</td>
+<td><sub>Kelibia, Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/Loukious"><img src="https://avatars.githubusercontent.com/u/24696530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loukious"><b>Loukious</b></a><br><sub>&#64;Loukious</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">121</td>
 <td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/yosrikhiari"><img src="https://avatars.githubusercontent.com/u/148056014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yosrikhiari"><b>Yosri Khiari</b></a><br><sub>&#64;yosrikhiari</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">10</td>
-<td><sub>Kelibia, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/azizamari"><img src="https://avatars.githubusercontent.com/u/64031583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizamari"><b>Aziz Amari</b></a><br><sub>&#64;azizamari</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">85</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -898,7 +898,7 @@
 | 256 | [Tolui](https://github.com/toluiii) <sub>&#64;toluiii</sub> | **59** | 6 | <sub>tunisia, monastir</sub> |
 | 257 | [Nada Jlaiel](https://github.com/NadaJlaiel) <sub>&#64;NadaJlaiel</sub> | **59** | 3 | <sub>Tunisia</sub> |
 | 258 | [Soussi](https://github.com/datalink747) <sub>&#64;datalink747</sub> | **58** | 795 | <sub>Sousse,Tunisie, TN</sub> |
-| 259 | [Achraf Ben Abdallah](https://github.com/Ashref-dev) <sub>&#64;Ashref-dev</sub> | **58** | 75 | <sub>Tunisia</sub> |
+| 259 | [Achraf Ben Abdallah](https://github.com/Ashref-dev) <sub>&#64;Ashref-dev</sub> | **58** | 76 | <sub>Tunisia</sub> |
 | 260 | [Hejer Laouani](https://github.com/L-Hejer) <sub>&#64;L-Hejer</sub> | **58** | 65 | <sub>Tunis, Tunisia</sub> |
 | 261 | [Ghassen EL ABED](https://github.com/Ghassen2001) <sub>&#64;Ghassen2001</sub> | **58** | 34 | <sub>Tunisia</sub> |
 | 262 | [Firas Amara](https://github.com/BarnoTD) <sub>&#64;BarnoTD</sub> | **58** | 24 | <sub>Tunis, Tunsia</sub> |

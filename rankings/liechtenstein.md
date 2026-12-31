@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/spark-dashboard"><b>niklasfrick/spark-dashboard</b></a><br><sub>Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>

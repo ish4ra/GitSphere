@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/tsuresh"><img src="https://avatars.githubusercontent.com/u/3047253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsuresh"><b>Suresh Peiris</b></a><br><sub>&#64;tsuresh</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">76</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -522,14 +522,14 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/Gimsara2004"><img src="https://avatars.githubusercontent.com/u/221732120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gimsara2004"><b>Gimsara Pieris</b></a><br><sub>&#64;Gimsara2004</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">22</td>
 <td><sub>Gampaha</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><a href="https://github.com/Damantha126"><img src="https://avatars.githubusercontent.com/u/77870723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Damantha126"><b>Damantha Jasinghe</b></a><br><sub>&#64;Damantha126</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">23</td>
 <td><sub>Matara, Sri Lanka</sub></td>
 </tr>

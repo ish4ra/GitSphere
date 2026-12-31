@@ -869,9 +869,9 @@
 | 235 | [Vrushabh Ranpariya](https://github.com/vrushabhranpariya) <sub>&#64;vrushabhranpariya</sub> | **2** | 5 | <sub>Vientiane, Laos</sub> |
 | 236 | [yGithub](https://github.com/ytechcsl) <sub>&#64;ytechcsl</sub> | **2** | 5 | <sub>Laos</sub> |
 | 237 | [Laviphany](https://github.com/8562056816031) <sub>&#64;8562056816031</sub> | **2** | 4 | <sub>lao pdr</sub> |
-| 238 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **2** | 3 | <sub>Laos</sub> |
-| 239 | [Dorn Chanthasone](https://github.com/Dorntk4) <sub>&#64;Dorntk4</sub> | **2** | 3 | <sub>Laos</sub> |
-| 240 | [JOHNNY CHAYISAN](https://github.com/Johnnychayisan) <sub>&#64;Johnnychayisan</sub> | **2** | 3 | <sub>Laos</sub> |
+| 238 | [JOHNNY CHAYISAN](https://github.com/Johnnychayisan) <sub>&#64;Johnnychayisan</sub> | **2** | 4 | <sub>Laos</sub> |
+| 239 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **2** | 3 | <sub>Laos</sub> |
+| 240 | [Dorn Chanthasone](https://github.com/Dorntk4) <sub>&#64;Dorntk4</sub> | **2** | 3 | <sub>Laos</sub> |
 | 241 | [PongKeosithong](https://github.com/PongKeosithong) <sub>&#64;PongKeosithong</sub> | **2** | 3 | <sub>Laos</sub> |
 | 242 | [Chansouda Chaleunsouk](https://github.com/s3623402) <sub>&#64;s3623402</sub> | **2** | 3 | <sub>Vientiane, Laos</sub> |
 | 243 | [Souliya](https://github.com/Souliyaketkhamphin) <sub>&#64;Souliyaketkhamphin</sub> | **2** | 3 | <sub>Vientain, Laos</sub> |

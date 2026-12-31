@@ -248,24 +248,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner"><b>heyOnuoha/golang-boilerplate-beginner</b></a><br><sub>A production-ready boilerplate demonstrating clean architecture with layered design (handlers, services, repositories),…</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">35</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><img src="https://github.com/KenBroTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KenBroTech/Django-Inventory-Management-System"><b>KenBroTech/Django-Inventory-Management-System</b></a><br><sub>This is a Django Inventory Management System Web Application. This course contains the basics of Django to intermediary…</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">106</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><img src="https://github.com/okamototk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okamototk/jqm-mobile-bookmark-bubble"><b>okamototk/jqm-mobile-bookmark-bubble</b></a><br><sub>Bookmark Bubble to suggest clink webpage to home screen (Support jQuery Mobile)</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">61</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner"><b>heyOnuoha/golang-boilerplate-beginner</b></a><br><sub>A production-ready boilerplate demonstrating clean architecture with layered design (handlers, services, repositories),…</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">35</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -742,7 +742,7 @@
 | Java | 7 | ████ | 828 | #12 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | CSS | 4 | ██▎ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▊ | 422 | #15 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| Go | 3 | █▊ | 317 | #33 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| Go | 3 | █▊ | 316 | #35 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | HTML | 2 | █▏ | 182 | #41 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #37 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Crystal | 2 | █▏ | 104 | #78 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |

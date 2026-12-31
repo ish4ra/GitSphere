@@ -770,7 +770,7 @@
 | 136 | [Crischy Valente](https://github.com/Crischy) <sub>&#64;Crischy</sub> | **41** | 29 | <sub>Angola</sub> |
 | 137 | [Eliana Feijó Neto](https://github.com/ElianaNeto) <sub>&#64;ElianaNeto</sub> | **41** | 26 | <sub>Angola,Luanda</sub> |
 | 138 | [Edson Dos Santos](https://github.com/Edson2001) <sub>&#64;Edson2001</sub> | **41** | 17 | <sub>Angola/Luanda</sub> |
-| 139 | [Aldmiro Passagem](https://github.com/aldmiropassagem) <sub>&#64;aldmiropassagem</sub> | **41** | 11 | <sub>Benguela - Angola</sub> |
+| 139 | [Aldmiro Passagem](https://github.com/aldmiropassagem) <sub>&#64;aldmiropassagem</sub> | **41** | 12 | <sub>Benguela - Angola</sub> |
 | 140 | [Elton Kamuango](https://github.com/eltonoak) <sub>&#64;eltonoak</sub> | **41** | 10 | <sub>Luanda, Angola</sub> |
 | 141 | [Vicente Sombo](https://github.com/sombo20) <sub>&#64;sombo20</sub> | **40** | 76 | <sub>Angola</sub> |
 | 142 | [Esmeraldo Alberto](https://github.com/esmeraldo17) <sub>&#64;esmeraldo17</sub> | **40** | 46 | <sub>Angola-Luanda</sub> |
@@ -1591,7 +1591,7 @@
 | 933 | [Isaac Bunga](https://github.com/isaacisvaldo) <sub>&#64;isaacisvaldo</sub> | **6** | 52 | <sub>Luanda, Angola</sub> |
 | 934 | [Lúcio José](https://github.com/cangadev) <sub>&#64;cangadev</sub> | **6** | 49 | <sub>Luanda-Angola</sub> |
 | 935 | [Francisco S. Lourenço](https://github.com/franciscoslour) <sub>&#64;franciscoslour</sub> | **6** | 45 | <sub>Luanda, LD, Angola</sub> |
-| 936 | [Marco Filgueiras](https://github.com/Filgueiras) <sub>&#64;Filgueiras</sub> | **6** | 41 | <sub>Talatona, Angola</sub> |
+| 936 | [Marco Filgueiras](https://github.com/Filgueiras) <sub>&#64;Filgueiras</sub> | **6** | 42 | <sub>Talatona, Angola</sub> |
 | 937 | [Efraim Bernardo](https://github.com/EfraimBernardo) <sub>&#64;EfraimBernardo</sub> | **6** | 37 | <sub>Angola</sub> |
 | 938 | [Balduino Fernando](https://github.com/balduinofernando) <sub>&#64;balduinofernando</sub> | **6** | 36 | <sub>Uíge, Angola</sub> |
 | 939 | [Venâncio Wapinda](https://github.com/Euv29) <sub>&#64;Euv29</sub> | **6** | 36 | <sub>Huambo, Huambo, Angola</sub> |

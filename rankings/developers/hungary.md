@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/AppPear"><img src="https://avatars.githubusercontent.com/u/2826764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AppPear"><b>Andras Samu</b></a><br><sub>&#64;AppPear</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">43</td>
 <td><sub>Budapest</sub></td>
 </tr>
@@ -1129,7 +1129,7 @@
 | 487 | [Metál Ádám](https://github.com/devmetal) <sub>&#64;devmetal</sub> | **34** | 92 | <sub>Hungary</sub> |
 | 488 | [András Kucsma](https://github.com/r0mai) <sub>&#64;r0mai</sub> | **34** | 91 | <sub>Budapest, Hungary</sub> |
 | 489 | [Sandor Nemes](https://github.com/snemes) <sub>&#64;snemes</sub> | **34** | 90 | <sub>Budapest, Hungary</sub> |
-| 490 | [János Illés](https://github.com/ijanos) <sub>&#64;ijanos</sub> | **34** | 69 | <sub>Budapest, Hungary</sub> |
+| 490 | [János Illés](https://github.com/ijanos) <sub>&#64;ijanos</sub> | **34** | 70 | <sub>Budapest, Hungary</sub> |
 | 491 | [Zoltan Dul, PhD](https://github.com/ZoliQua) <sub>&#64;ZoliQua</sub> | **34** | 69 | <sub>Szombathely, Hungary</sub> |
 | 492 | [Peter Kaszt](https://github.com/kasztp) <sub>&#64;kasztp</sub> | **34** | 68 | <sub>Budapest, Hungary</sub> |
 | 493 | [Maurer Krisztian](https://github.com/MaurerKrisztian) <sub>&#64;MaurerKrisztian</sub> | **34** | 68 | <sub>Hungary</sub> |

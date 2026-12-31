@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/penguin-statistics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/penguin-statistics/frontend-v2"><b>penguin-statistics/frontend-v2</b></a><br><sub>The frontend of the Penguin Statistics website.</sub></td>
 <td align="right"><b>410</b></td>
-<td align="right">55</td>
+<td align="right">56</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -768,7 +768,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 201 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 98 of 107 in round 1.
+- **Location discovery:** term 101 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

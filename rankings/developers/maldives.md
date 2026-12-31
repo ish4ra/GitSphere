@@ -813,7 +813,7 @@
 | 179 | [Lizum &#91;e&#93;brahim](https://github.com/lizumebrahim) <sub>&#64;lizumebrahim</sub> | **5** | 5 | <sub>Maldives</sub> |
 | 180 | [Mohamed Nasru](https://github.com/mnasru) <sub>&#64;mnasru</sub> | **5** | 4 | <sub>Maldives</sub> |
 | 181 | [Robert Boettcher](https://github.com/Sternenfisch) <sub>&#64;Sternenfisch</sub> | **5** | 4 | <sub>Maldives</sub> |
-| 182 | [Mohamed Sibaaq Ali Saleem](https://github.com/MohamedSibaaq) <sub>&#64;MohamedSibaaq</sub> | **5** | 3 | <sub>Male&#39;, Maldives</sub> |
+| 182 | [Mohamed Sibaaq](https://github.com/MohamedSibaaq) <sub>&#64;MohamedSibaaq</sub> | **5** | 3 | <sub>Male&#39;, Maldives</sub> |
 | 183 | [Ali Shujaau](https://github.com/Shujaau) <sub>&#64;Shujaau</sub> | **5** | 3 | <sub>Maldives</sub> |
 | 184 | [FahiPay](https://github.com/fahipay) <sub>&#64;fahipay</sub> | **5** | 1 | <sub>Maldives</sub> |
 | 185 | [aru](https://github.com/aruyume) <sub>&#64;aruyume</sub> | **4** | 47 | <sub>maldives</sub> |

@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/amvstrm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amvstrm/amvstrm"><b>amvstrm/amvstrm</b></a> <sub>archived</sub><br><sub>Open source anime streaming website</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">63</td>
 <td>Vue</td>
 </tr>
@@ -740,7 +740,7 @@
 | Ruby | 4 | █▌ | 1.2k | #3 <a href="https://github.com/dwilkie/carrierwave_direct">dwilkie/carrierwave&#95;direct</a> |
 | HTML | 4 | █▌ | 634 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
 | No language detected | 4 | █▌ | 392 | #23 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
-| Vue | 4 | █▌ | 372 | #19 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
+| Vue | 4 | █▌ | 373 | #19 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
 | Lua | 3 | █▏ | 274 | #25 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
 | C++ | 3 | █▏ | 191 | #50 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
 | PHP | 2 | ▊ | 602 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 92 of 174 in round 2.
+- **Location discovery:** term 95 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

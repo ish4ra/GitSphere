@@ -792,8 +792,8 @@
 | 158 | [Filipe Cruz](https://github.com/psenough) <sub>&#64;psenough</sub> | **255** | 147 | <sub>Almada, Portugal</sub> |
 | 159 | [Nelson Estevão](https://github.com/nelsonmestevao) <sub>&#64;nelsonmestevao</sub> | **255** | 135 | <sub>Portugal</sub> |
 | 160 | [Eduardo Pinho](https://github.com/Enet4) <sub>&#64;Enet4</sub> | **251** | 154 | <sub>Portugal</sub> |
-| 161 | [Afonso Coutinho](https://github.com/afonsopc) <sub>&#64;afonsopc</sub> | **250** | 50 | <sub>Lisbon, Portugal</sub> |
-| 162 | [Demetre Metreveli](https://github.com/rawfilejson) <sub>&#64;rawfilejson</sub> | **250** | 10 | <sub>Portugal</sub> |
+| 161 | [Demetre Metreveli](https://github.com/rawfilejson) <sub>&#64;rawfilejson</sub> | **250** | 10 | <sub>Portugal</sub> |
+| 162 | [Afonso Coutinho](https://github.com/afonsopc) <sub>&#64;afonsopc</sub> | **249** | 50 | <sub>Lisbon, Portugal</sub> |
 | 163 | [Pedro Rijo](https://github.com/pedrorijo91) <sub>&#64;pedrorijo91</sub> | **247** | 32 | <sub>Lisbon, Portugal</sub> |
 | 164 | [Jhoni Pereira](https://github.com/jhonipereira) <sub>&#64;jhonipereira</sub> | **246** | 37 | <sub>Portugal</sub> |
 | 165 | [Lance Fetters](https://github.com/ashikase) <sub>&#64;ashikase</sub> | **246** | 31 | <sub>Porto, Portugal</sub> |
@@ -804,7 +804,7 @@
 | 170 | [Douglas Ramalho Motta](https://github.com/douglasramalho) <sub>&#64;douglasramalho</sub> | **235** | 63 | <sub>Porto - Portugal</sub> |
 | 171 | [César Augusto Nogueira](https://github.com/CesarNog) <sub>&#64;CesarNog</sub> | **233** | 177 | <sub>Vila Real, Portugal</sub> |
 | 172 | [Bruno Gaspar](https://github.com/brunogaspar) <sub>&#64;brunogaspar</sub> | **233** | 5 | <sub>Aveiro, Portugal</sub> |
-| 173 | [Pedro Minatel](https://github.com/pedrominatel) <sub>&#64;pedrominatel</sub> | **228** | 137 | <sub>Portugal</sub> |
+| 173 | [Pedro Minatel](https://github.com/pedrominatel) <sub>&#64;pedrominatel</sub> | **228** | 138 | <sub>Portugal</sub> |
 | 174 | [Bruno Bernardino](https://github.com/BrunoBernardino) <sub>&#64;BrunoBernardino</sub> | **227** | 59 | <sub>Porto, Portugal</sub> |
 | 175 | [Fabio Pagoti](https://github.com/fabiopagoti) <sub>&#64;fabiopagoti</sub> | **226** | 158 | <sub>Portugal</sub> |
 | 176 | [Jordan Zimmerman](https://github.com/Randgalt) <sub>&#64;Randgalt</sub> | **225** | 84 | <sub>Azeitão, Portugal</sub> |

@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/kiwrwby"><img src="https://avatars.githubusercontent.com/u/175506158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiwrwby"><b>nokirby</b></a><br><sub>&#64;kiwrwby · 0 followers</sub></td>
+<td><a href="https://github.com/kiwrwby"><img src="https://avatars.githubusercontent.com/u/175506158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiwrwby"><b>nokirby</b></a><br><sub>&#64;kiwrwby · 1 followers</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">446</td>
 <td align="right">1</td>

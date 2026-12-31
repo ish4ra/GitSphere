@@ -1007,9 +1007,9 @@
 | 171 | [Tony Benoy](https://github.com/tonybenoy) <sub>&#64;tonybenoy</sub> | **517** | 452 | 34 | 3 | 1 |
 | 172 | [Eren Okka](https://github.com/erengy) <sub>&#64;erengy</sub> | **515** | 511 | 1 | 2 | 1 |
 | 173 | [Martin Eesmaa](https://github.com/MartinEesmaa) <sub>&#64;MartinEesmaa</sub> | **513** | 403 | 87 | 0 | 3 |
-| 174 | [coolswood](https://github.com/coolswood) <sub>&#64;coolswood</sub> | **513** | 316 | 120 | 0 | 44 |
-| 175 | [Martin Valgur](https://github.com/valgur) <sub>&#64;valgur</sub> | **510** | 507 | 0 | 0 | 2 |
-| 176 | [Lyova Potyomkin](https://github.com/ly0va) <sub>&#64;ly0va</sub> | **510** | 471 | 18 | 10 | 1 |
+| 174 | [Martin Valgur](https://github.com/valgur) <sub>&#64;valgur</sub> | **510** | 507 | 0 | 0 | 2 |
+| 175 | [Lyova Potyomkin](https://github.com/ly0va) <sub>&#64;ly0va</sub> | **510** | 471 | 18 | 10 | 1 |
+| 176 | [coolswood](https://github.com/coolswood) <sub>&#64;coolswood</sub> | **508** | 303 | 128 | 0 | 44 |
 | 177 | [Rasmus Koit](https://github.com/RasmusKoit) <sub>&#64;RasmusKoit</sub> | **506** | 375 | 100 | 0 | 24 |
 | 178 | [MOG](https://github.com/MaxandreOgeret) <sub>&#64;MaxandreOgeret</sub> | **502** | 407 | 60 | 0 | 29 |
 | 179 | [Otso Jousimaa](https://github.com/ojousima) <sub>&#64;ojousima</sub> | **498** | 61 | 44 | 319 | 73 |
@@ -1829,23 +1829,23 @@
 | 969 | [Leyla Eminova](https://github.com/leylaeminova) <sub>&#64;leylaeminova</sub> | **10** | 8 | 0 | 0 | 0 |
 | 970 | [Adedamola Ayodeji Adegoke](https://github.com/amoloye) <sub>&#64;amoloye</sub> | **10** | 8 | 0 | 0 | 0 |
 | 971 | [Martin Roldan](https://github.com/gmroldan) <sub>&#64;gmroldan</sub> | **10** | 8 | 1 | 0 | 0 |
-| 972 | [Ulan Yisaev](https://github.com/ulan-yisaev) <sub>&#64;ulan-yisaev</sub> | **10** | 7 | 0 | 0 | 0 |
-| 973 | [Arno Punnar](https://github.com/arvutionu2015m) <sub>&#64;arvutionu2015m</sub> | **10** | 7 | 0 | 0 | 0 |
-| 974 | [Miša Dunaev](https://github.com/mdunaev) <sub>&#64;mdunaev</sub> | **10** | 6 | 0 | 0 | 0 |
-| 975 | [Ragnar Laud](https://github.com/xprnio) <sub>&#64;xprnio</sub> | **10** | 5 | 1 | 0 | 2 |
-| 976 | [Oliver Jõgar](https://github.com/treierxyz) <sub>&#64;treierxyz</sub> | **10** | 4 | 3 | 1 | 1 |
-| 977 | [Nikita Babich](https://github.com/loki-dv) <sub>&#64;loki-dv</sub> | **10** | 3 | 3 | 0 | 3 |
-| 978 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **10** | 1 | 3 | 0 | 3 |
-| 979 | [Pavel Sorokin](https://github.com/NeverwinterMoon) <sub>&#64;NeverwinterMoon</sub> | **10** | 1 | 0 | 0 | 6 |
-| 980 | [modulus100](https://github.com/modulus100) <sub>&#64;modulus100</sub> | **10** | 1 | 0 | 0 | 0 |
-| 981 | [Aleksandrs Ivanovs](https://github.com/aleksandrsivanovs) <sub>&#64;aleksandrsivanovs</sub> | **10** | 1 | 7 | 0 | 0 |
-| 982 | [Abel Alfonso Fírvida Donéstevez](https://github.com/firvida) <sub>&#64;firvida</sub> | **10** | 1 | 3 | 0 | 1 |
-| 983 | [Chronoes](https://github.com/Chronoes) <sub>&#64;Chronoes</sub> | **9** | 8 | 0 | 0 | 1 |
-| 984 | [Bruno Azenha Gonçalves](https://github.com/bruno-azenha) <sub>&#64;bruno-azenha</sub> | **9** | 7 | 0 | 0 | 0 |
-| 985 | [Sergei Grigorev](https://github.com/sedoyjan) <sub>&#64;sedoyjan</sub> | **9** | 7 | 0 | 0 | 0 |
-| 986 | [Mihhail Lastovski](https://github.com/MihhailLastovski) <sub>&#64;MihhailLastovski</sub> | **9** | 7 | 2 | 0 | 0 |
-| 987 | [Kaarel Kõrvemaa](https://github.com/kkaarel) <sub>&#64;kkaarel</sub> | **9** | 7 | 0 | 0 | 0 |
-| 988 | [G.Tabukashvili](https://github.com/tabukmail) <sub>&#64;tabukmail</sub> | **9** | 6 | 0 | 0 | 0 |
+| 972 | [G.Tabukashvili](https://github.com/tabukmail) <sub>&#64;tabukmail</sub> | **10** | 7 | 0 | 0 | 0 |
+| 973 | [Ulan Yisaev](https://github.com/ulan-yisaev) <sub>&#64;ulan-yisaev</sub> | **10** | 7 | 0 | 0 | 0 |
+| 974 | [Arno Punnar](https://github.com/arvutionu2015m) <sub>&#64;arvutionu2015m</sub> | **10** | 7 | 0 | 0 | 0 |
+| 975 | [Miša Dunaev](https://github.com/mdunaev) <sub>&#64;mdunaev</sub> | **10** | 6 | 0 | 0 | 0 |
+| 976 | [Ragnar Laud](https://github.com/xprnio) <sub>&#64;xprnio</sub> | **10** | 5 | 1 | 0 | 2 |
+| 977 | [Oliver Jõgar](https://github.com/treierxyz) <sub>&#64;treierxyz</sub> | **10** | 4 | 3 | 1 | 1 |
+| 978 | [Nikita Babich](https://github.com/loki-dv) <sub>&#64;loki-dv</sub> | **10** | 3 | 3 | 0 | 3 |
+| 979 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **10** | 1 | 3 | 0 | 3 |
+| 980 | [Pavel Sorokin](https://github.com/NeverwinterMoon) <sub>&#64;NeverwinterMoon</sub> | **10** | 1 | 0 | 0 | 6 |
+| 981 | [modulus100](https://github.com/modulus100) <sub>&#64;modulus100</sub> | **10** | 1 | 0 | 0 | 0 |
+| 982 | [Aleksandrs Ivanovs](https://github.com/aleksandrsivanovs) <sub>&#64;aleksandrsivanovs</sub> | **10** | 1 | 7 | 0 | 0 |
+| 983 | [Abel Alfonso Fírvida Donéstevez](https://github.com/firvida) <sub>&#64;firvida</sub> | **10** | 1 | 3 | 0 | 1 |
+| 984 | [Chronoes](https://github.com/Chronoes) <sub>&#64;Chronoes</sub> | **9** | 8 | 0 | 0 | 1 |
+| 985 | [Bruno Azenha Gonçalves](https://github.com/bruno-azenha) <sub>&#64;bruno-azenha</sub> | **9** | 7 | 0 | 0 | 0 |
+| 986 | [Sergei Grigorev](https://github.com/sedoyjan) <sub>&#64;sedoyjan</sub> | **9** | 7 | 0 | 0 | 0 |
+| 987 | [Mihhail Lastovski](https://github.com/MihhailLastovski) <sub>&#64;MihhailLastovski</sub> | **9** | 7 | 2 | 0 | 0 |
+| 988 | [Kaarel Kõrvemaa](https://github.com/kkaarel) <sub>&#64;kkaarel</sub> | **9** | 7 | 0 | 0 | 0 |
 | 989 | [Masud Rana](https://github.com/masudme09) <sub>&#64;masudme09</sub> | **9** | 6 | 0 | 0 | 0 |
 | 990 | [Aleksandr Ivanov](https://github.com/TSlex) <sub>&#64;TSlex</sub> | **9** | 6 | 0 | 0 | 0 |
 | 991 | [Saad Ismail](https://github.com/saadismail) <sub>&#64;saadismail</sub> | **9** | 5 | 1 | 0 | 1 |

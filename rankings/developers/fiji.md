@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/heyyyss"><img src="https://avatars.githubusercontent.com/u/29031715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyyyss"><b>heyyy</b></a><br><sub>&#64;heyyyss</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">150</td>
+<td align="right">154</td>
 <td><sub>588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
@@ -787,7 +787,7 @@
 | 153 | [Scorpiord](https://github.com/scorpiord) <sub>&#64;scorpiord</sub> | **3** | 1 | <sub>0778 ,Alice Rest ,English ,nanj…</sub> |
 | 154 | [Solomoni Railoa &#64; FBC](https://github.com/fbc-solomoni-railoa) <sub>&#64;fbc-solomoni-railoa</sub> | **3** | 0 | <sub>Level 1, Airport Central Buildi…</sub> |
 | 155 | [jerry zone](https://github.com/xiongleisuantouwangba) <sub>&#64;xiongleisuantouwangba</sub> | **3** | 0 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 156 | [sam](https://github.com/xizil) <sub>&#64;xizil</sub> | **2** | 265 | <sub>0466 ,Emelia Rest ,Marcelenepor…</sub> |
+| 156 | [sam](https://github.com/xizil) <sub>&#64;xizil</sub> | **2** | 267 | <sub>0466 ,Emelia Rest ,Marcelenepor…</sub> |
 | 157 | [Zhuopeng Roger](https://github.com/pengguoguo) <sub>&#64;pengguoguo</sub> | **2** | 160 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 158 | [xubo](https://github.com/helloxubo) <sub>&#64;helloxubo</sub> | **2** | 112 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 159 | [Xintian Wang](https://github.com/git000) <sub>&#64;git000</sub> | **2** | 88 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
@@ -799,8 +799,8 @@
 | 165 | [James](https://github.com/liusiqincoder) <sub>&#64;liusiqincoder</sub> | **2** | 41 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 166 | [David Anderson](https://github.com/DavidAndersonZhao) <sub>&#64;DavidAndersonZhao</sub> | **2** | 35 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 167 | [Digitaki Tuberi](https://github.com/diuz2beri) <sub>&#64;diuz2beri</sub> | **2** | 28 | <sub>Fiji</sub> |
-| 168 | [mi yang](https://github.com/yangmigh) <sub>&#64;yangmigh</sub> | **2** | 25 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 169 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **2** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 168 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **2** | 26 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 169 | [mi yang](https://github.com/yangmigh) <sub>&#64;yangmigh</sub> | **2** | 25 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 170 | [leo liu](https://github.com/bjlnly) <sub>&#64;bjlnly</sub> | **2** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 171 | [Code9xs](https://github.com/Code9xs) <sub>&#64;Code9xs</sub> | **2** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 172 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **2** | 19 | <sub>0588,Emelia Rest,Marrceleneport…</sub> |

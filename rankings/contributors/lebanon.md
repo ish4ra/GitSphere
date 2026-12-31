@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;208k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;211k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>31 Dec 2025</b> to <b>31 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/1homsi"><img src="https://avatars.githubusercontent.com/u/65892600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1homsi"><b>Mohamad Homsi</b></a><br><sub>&#64;1homsi · 33 followers</sub></td>
-<td align="right"><b>11,541</b></td>
-<td align="right">8,372</td>
-<td align="right">2,561</td>
-<td align="right">33</td>
-<td align="right">557</td>
+<td align="right"><b>14,299</b></td>
+<td align="right">10,811</td>
+<td align="right">2,867</td>
+<td align="right">42</td>
+<td align="right">564</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -450,8 +450,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/MohammadKanaan"><img src="https://avatars.githubusercontent.com/u/77490953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadKanaan"><b>Mohammad Kanaan</b></a><br><sub>&#64;MohammadKanaan · 11 followers</sub></td>
-<td align="right"><b>741</b></td>
-<td align="right">592</td>
+<td align="right"><b>742</b></td>
+<td align="right">593</td>
 <td align="right">120</td>
 <td align="right">5</td>
 <td align="right">7</td>
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **2,561** | #1 |
+| 🥇 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **2,867** | #1 |
 | 🥈 | [Ali mazloum](https://github.com/aliscco) <sub>&#64;aliscco</sub> | **2,114** | #13 |
 | 🥉 | [Raphael Fakhri](https://github.com/RaphaelFakhri) <sub>&#64;RaphaelFakhri</sub> | **1,684** | #9 |
 | 4 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **1,179** | #8 |
@@ -1906,7 +1906,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Raphael Fakhri](https://github.com/RaphaelFakhri) <sub>&#64;RaphaelFakhri</sub> | **1,007** | #9 |
 | 🥈 | [Abed El-Fattah Amouneh](https://github.com/AbedAmouneh) <sub>&#64;AbedAmouneh</sub> | **606** | #2 |
-| 🥉 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **557** | #1 |
+| 🥉 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **564** | #1 |
 | 4 | [Hassan Shamseddine](https://github.com/HassanMSh) <sub>&#64;HassanMSh</sub> | **298** | #80 |
 | 5 | [Yasser Al Braidy](https://github.com/yasserbraidy) <sub>&#64;yasserbraidy</sub> | **280** | #22 |
 | 6 | [Mahmoud Chaer](https://github.com/mahmoudchaer) <sub>&#64;mahmoudchaer</sub> | **193** | #97 |

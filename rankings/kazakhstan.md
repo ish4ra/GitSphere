@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/kekekeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kekekeks/XamlX"><b>kekekeks/XamlX</b></a><br><sub>General purpose pluggable XAML compiler with no runtime dependencies.</sub></td>
 <td align="right"><b>410</b></td>
-<td align="right">85</td>
+<td align="right">86</td>
 <td>C#</td>
 </tr>
 <tr>

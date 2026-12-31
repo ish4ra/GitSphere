@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/WindySha"><img src="https://avatars.githubusercontent.com/u/5637479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindySha"><b>Jake</b></a><br><sub>&#64;WindySha</sub></td>
-<td align="right"><b>657</b></td>
+<td align="right"><b>658</b></td>
 <td align="right">79</td>
 <td><sub>US，San Jose</sub></td>
 </tr>
@@ -619,24 +619,24 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/TKanX"><img src="https://avatars.githubusercontent.com/u/124454788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TKanX"><b>Tony Kan</b></a><br><sub>&#64;TKanX</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">0</td>
+<td><sub>California, US</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/trejo08"><img src="https://avatars.githubusercontent.com/u/2290322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trejo08"><b>Juan Trejo</b></a><br><sub>&#64;trejo08</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">55</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/dalejodc"><img src="https://avatars.githubusercontent.com/u/36966980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalejodc"><b>Daniel Díaz</b></a><br><sub>&#64;dalejodc</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">18</td>
 <td><sub>El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/TKanX"><img src="https://avatars.githubusercontent.com/u/124454788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TKanX"><b>Tony Kan</b></a><br><sub>&#64;TKanX</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">0</td>
-<td><sub>California, US</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

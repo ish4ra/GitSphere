@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/NurulloSulaymonov"><img src="https://avatars.githubusercontent.com/u/48081398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NurulloSulaymonov"><b>Nurullo Sulaymonov</b></a><br><sub>&#64;NurulloSulaymonov</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">67</td>
 <td><sub>Tajikistan</sub></td>
 </tr>

@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>

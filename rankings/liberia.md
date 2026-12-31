@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 893</sub></a> | <a href="./contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 365</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 897</sub></a> | <a href="./contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 365</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,234 +493,234 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/Phoenix-Titan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Phoenix-Titan/Library-Study-Docs"><b>Phoenix-Titan/Library-Study-Docs</b></a><br><sub>This is a repository that contain a list of library, topic, and lessons for learning and using it to build projects of…</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/RA9.github.io"><b>RA9/RA9.github.io</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/seaniaborbor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seaniaborbor/high-school-website"><b>seaniaborbor/high-school-website</b></a><br><sub>A full stack website for high school in settings like Liberia</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/seaniaborbor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seaniaborbor/qrcode-management-system"><b>seaniaborbor/qrcode-management-system</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/straightjacket.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/straightjacket/Little-Book-Of-Ruby"><b>straightjacket/Little-Book-Of-Ruby</b></a><br><sub>Going through the LittleBookOfRuby tutorials</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/tangaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tangaye/schoolmate"><b>tangaye/schoolmate</b></a><br><sub>This is a project that is aimed at providing a system that High schools will use to manage students information and as…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Blade</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/timtjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timtjoe/localuid"><b>timtjoe/localuid</b></a><br><sub>A high-performance, cryptographically secure utility for generating clean, URL-friendly identifiers. Optimized for Bun…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/timtjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timtjoe/timothytjoe"><b>timtjoe/timothytjoe</b></a><br><sub>This is a ✨special ✨ repository that I use to provide professional details about me through GitHub.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/tarnue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarnue/0x02-shell_redirections"><b>tarnue/0x02-shell&#95;redirections</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/mysterioux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysterioux/playgit"><b>mysterioux/playgit</b></a><br><sub>An environment to play with git and learn more about collaboration</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/help-odc-group-2"><b>RA9/help-odc-group-2</b></a><br><sub>A directory site that gives basic information about hospitals and clinics.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/lssi-odc-group-1"><b>RA9/lssi-odc-group-1</b></a><br><sub>Collecting of essential information from secondary school in Liberia.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/portfolio-react"><b>RA9/portfolio-react</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/school-desk-odc-sec2-group2"><b>RA9/school-desk-odc-sec2-group2</b></a><br><sub>The bus-stop to all the necessary information you need regarding schools.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/skolis-odc-sec2-group-1"><b>RA9/skolis-odc-sec2-group-1</b></a><br><sub>To get a list of all the public and private schools in Montserrado County.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Last-Mile-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Last-Mile-Health/lmd-aws-cdk-pipelines-datalake-etl"><b>Last-Mile-Health/lmd-aws-cdk-pipelines-datalake-etl</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/RA9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RA9/hospital-aid-odc-sec2-group-3"><b>RA9/hospital-aid-odc-sec2-group-3</b></a><br><sub>Providing quick and emergency health access to Liberians.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/n1ru4l-grahql-live-query"><b>1989shack/n1ru4l-grahql-live-query</b></a><br><sub>Real graphics with live queries</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/Registrar-Domains-WHOIS-Record-Hostname-roots-"><b>1989shack/Registrar-Domains-WHOIS-Record-Hostname-roots-</b></a><br><sub>Registration Processes Domains Registrar Domains WHOIS Records and Cpanel network manager database system Admin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/start-cloud-hosting"><b>1989shack/start-cloud-hosting</b></a><br><sub>Gatsby starter for creating a blog</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/cporter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cporter/game-manuals"><b>cporter/game-manuals</b></a><br><sub>FTC Game Manuals</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Lamber22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lamber22/AirBnB_clone"><b>Lamber22/AirBnB&#95;clone</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Ogiwara-unu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ogiwara-unu/PokeProject"><b>Ogiwara-unu/PokeProject</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Ogiwara-unu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ogiwara-unu/SDGI_doc"><b>Ogiwara-unu/SDGI&#95;doc</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/Build-a-Social-Security-Media-Community-for-internet-users-Globally-"><b>1989shack/Build-a-Social-Security-Media-Community-for-internet-users-Globally-</b></a><br><sub>Social Security Media Network</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/html"><b>1989shack/html</b></a><br><sub>https www. Root server on hostname domain 1989shack.com</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/Jara-web-server"><b>1989shack/Jara-web-server</b></a><br><sub>Hosting Platform</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/Route5-AWS-Amazon-License-Apache-Server-"><b>1989shack/Route5-AWS-Amazon-License-Apache-Server-</b></a><br><sub>Apache Server License for Perl, JavaScript, XML, GitHub gitlab git to apply for all Website url https www DNS server ho…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/Wordpress-host"><b>1989shack/Wordpress-host</b></a><br><sub>Full features to point domain servers root server hostname</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/benjaminangafua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benjaminangafua/silk-road"><b>benjaminangafua/silk-road</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/boaslah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boaslah/kwagei-facebook"><b>boaslah/kwagei-facebook</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ddolo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ddolo/ipachecksetup"><b>ddolo/ipachecksetup</b></a><br><sub>Stata code to automatically setup IPA DMS excel input file for HFC using HFC template</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>Stata</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Deviskalo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deviskalo/room_designer_gpt"><b>Deviskalo/room&#95;designer&#95;gpt</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Jonathandahn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jonathandahn/Art277.html"><b>Jonathandahn/Art277.html</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 23 | ████████ | 39 | #18 <a href="https://github.com/mdsomah/nir-statistic-webapp">mdsomah/nir-statistic-webapp</a> |
-| No language detected | 16 | █████▋ | 143 | #3 <a href="https://github.com/RobertWeijie/IS-KnowledgeBase">RobertWeijie/IS-KnowledgeBase</a> |
-| HTML | 12 | ████▏ | 21 | #26 <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger">Kwagei/week-1-portfolio-website-Mark199…</a> |
+| No language detected | 17 | █████▉ | 145 | #3 <a href="https://github.com/RobertWeijie/IS-KnowledgeBase">RobertWeijie/IS-KnowledgeBase</a> |
+| HTML | 11 | ███▉ | 20 | #26 <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger">Kwagei/week-1-portfolio-website-Mark199…</a> |
 | PHP | 9 | ███▏ | 59 | #12 <a href="https://github.com/fhteam/laravel-amqp">fhteam/laravel-amqp</a> |
 | Python | 8 | ██▊ | 1.0k | #1 <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI">JimmyLiang-lzm/biliDownloader&#95;GUI</a> |
 | TypeScript | 7 | ██▍ | 15 | #19 <a href="https://github.com/RA9/tan-compose">RA9/tan-compose</a> |
@@ -748,12 +748,12 @@
 | Logos | 1 | ▍ | 57 | #7 <a href="https://github.com/midnightchip/Asteroid">midnightchip/Asteroid</a> |
 | Lua | 1 | ▍ | 53 | #9 <a href="https://github.com/saiaapiz/GGInjector">saiaapiz/GGInjector</a> |
 | GLSL | 1 | ▍ | 50 | #10 <a href="https://github.com/ryanmsartor/Miyoo-Flip-Custom-MinUI-Paks">ryanmsartor/Miyoo-Flip-Custom-MinUI-Paks</a> |
-| Blade | 1 | ▍ | 2 | #72 <a href="https://github.com/tangaye/schoolmate">tangaye/schoolmate</a> |
+| Blade | 1 | ▍ | 2 | #73 <a href="https://github.com/tangaye/schoolmate">tangaye/schoolmate</a> |
 | CSS | 1 | ▍ | 2 | #58 <a href="https://github.com/eNyanforh/mycampus.io">eNyanforh/mycampus.io</a> |
 | LLVM | 1 | ▍ | 2 | #34 <a href="https://github.com/cruso003/conduit">cruso003/conduit</a> |
 | Svelte | 1 | ▍ | 2 | #28 <a href="https://github.com/RA9/odc-showcase">RA9/odc-showcase</a> |
-| Stata | 1 | ▍ | 1 | #98 <a href="https://github.com/ddolo/ipachecksetup">ddolo/ipachecksetup</a> |
-| Vue | 1 | ▍ | 1 | #96 <a href="https://github.com/benjaminangafua/silk-road">benjaminangafua/silk-road</a> |
+| Stata | 1 | ▍ | 1 | #99 <a href="https://github.com/ddolo/ipachecksetup">ddolo/ipachecksetup</a> |
+| Vue | 1 | ▍ | 1 | #97 <a href="https://github.com/benjaminangafua/silk-road">benjaminangafua/silk-road</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 19 multi-repository owners are queued for expansion.
+- 18 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

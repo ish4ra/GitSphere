@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/tomnomnom"><img src="https://avatars.githubusercontent.com/u/58276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomnomnom"><b>TomNomNom</b></a><br><sub>&#64;tomnomnom</sub></td>
-<td align="right"><b>14,093</b></td>
+<td align="right"><b>14,094</b></td>
 <td align="right">105</td>
 <td><sub>Yorkshire, UK</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/steveruizok"><img src="https://avatars.githubusercontent.com/u/23072548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveruizok"><b>Steve Ruiz</b></a><br><sub>&#64;steveruizok</sub></td>
-<td align="right"><b>3,528</b></td>
+<td align="right"><b>3,529</b></td>
 <td align="right">180</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -711,14 +711,14 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/kylef"><img src="https://avatars.githubusercontent.com/u/44164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylef"><b>Kyle Fuller</b></a><br><sub>&#64;kylef</sub></td>
-<td align="right"><b>2,285</b></td>
+<td align="right"><b>2,286</b></td>
 <td align="right">45</td>
 <td><sub>London, England</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/utkusen"><img src="https://avatars.githubusercontent.com/u/3511458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utkusen"><b>Utku Sen</b></a><br><sub>&#64;utkusen</sub></td>
-<td align="right"><b>2,275</b></td>
+<td align="right"><b>2,276</b></td>
 <td align="right">24</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -1654,8 +1654,8 @@
 | 996 | [Nicholas Humfrey](https://github.com/njh) <sub>&#64;njh</sub> | **387** | 296 | <sub>London, UK</sub> |
 | 997 | [Basit Ayantunde](https://github.com/lamarrr) <sub>&#64;lamarrr</sub> | **387** | 262 | <sub>Reading, United Kingdom</sub> |
 | 998 | [Antony Jones](https://github.com/antony) <sub>&#64;antony</sub> | **387** | 212 | <sub>London, UK</sub> |
-| 999 | [The Stonefox](https://github.com/thestonefox) <sub>&#64;thestonefox</sub> | **387** | 38 | <sub>Birmingham, UK</sub> |
-| 1000 | [Stephen Radford](https://github.com/steve228uk) <sub>&#64;steve228uk</sub> | **386** | 103 | <sub>UK</sub> |
+| 999 | [Stephen Radford](https://github.com/steve228uk) <sub>&#64;steve228uk</sub> | **387** | 103 | <sub>UK</sub> |
+| 1000 | [The Stonefox](https://github.com/thestonefox) <sub>&#64;thestonefox</sub> | **387** | 38 | <sub>Birmingham, UK</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 387 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

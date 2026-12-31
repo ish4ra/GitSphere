@@ -487,23 +487,23 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/NikAshanin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikAshanin/Solution-Architect-Road-Map"><b>NikAshanin/Solution-Architect-Road-Map</b></a></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">95</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/cname-trackers"><b>AdguardTeam/cname-trackers</b></a><br><sub>This repository contains a list of popular CNAME trackers</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">43</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/adguardcert"><b>AdguardTeam/adguardcert</b></a><br><sub>Magisk module that allows using AdGuard&#39;s HTTPS filtering for all apps</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">37</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/cname-trackers"><b>AdguardTeam/cname-trackers</b></a><br><sub>This repository contains a list of popular CNAME trackers</sub></td>
-<td align="right"><b>436</b></td>
-<td align="right">43</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -748,7 +748,7 @@
 | HTML | 2 | █▎ | 1.3k | #33 <a href="https://github.com/paracycle/slackthemes">paracycle/slackthemes</a> |
 | Java | 2 | █▎ | 1.2k | #35 <a href="https://github.com/AdguardTeam/ContentBlocker">AdguardTeam/ContentBlocker</a> |
 | Jupyter Notebook | 2 | █▎ | 927 | #60 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
-| Shell | 2 | █▎ | 770 | #68 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
+| Shell | 2 | █▎ | 770 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
 | Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 578 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |

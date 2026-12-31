@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">24</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
@@ -1280,7 +1280,7 @@
 | 630 | [Yobe Gweula Phiri](https://github.com/ygphiri) <sub>&#64;ygphiri</sub> | **3** | 0 | <sub>Malawi</sub> |
 | 631 | [Dennis Reuben](https://github.com/destin55) <sub>&#64;destin55</sub> | **2** | 49 | <sub>Lilongwe Malawi</sub> |
 | 632 | [Michael Kachiwala](https://github.com/magnito777) <sub>&#64;magnito777</sub> | **2** | 38 | <sub>Blantryre Malawi</sub> |
-| 633 | [Sandeep Joseph Justine](https://github.com/SandeepJustine) <sub>&#64;SandeepJustine</sub> | **2** | 31 | <sub>Blantyre, Malawi</sub> |
+| 633 | [Sandeep Joseph Justine](https://github.com/SandeepJustine) <sub>&#64;SandeepJustine</sub> | **2** | 32 | <sub>Blantyre, Malawi</sub> |
 | 634 | [Collings Mwangobola](https://github.com/Collin0012) <sub>&#64;Collin0012</sub> | **2** | 26 | <sub>Lilongwe - Malawi</sub> |
 | 635 | [Charo naMazgo](https://github.com/CharonaMazgo) <sub>&#64;CharonaMazgo</sub> | **2** | 25 | <sub>Malawi, Africa</sub> |
 | 636 | [efp-bsc-com-01-24-dot-com](https://github.com/efp-bsc-com-01-24-dotcom) <sub>&#64;efp-bsc-com-01-24-dotcom</sub> | **2** | 25 | <sub>malawi</sub> |

@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/mitkonikov"><img src="https://avatars.githubusercontent.com/u/6832136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitkonikov"><b>Mitko Nikov</b></a><br><sub>&#64;mitkonikov</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>82</b></td>
 <td align="right">49</td>
 <td><sub>Maribor, Slovenia</sub></td>
 </tr>

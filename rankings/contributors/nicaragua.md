@@ -1142,13 +1142,13 @@
 | 298 | [Luis Flores](https://github.com/lafg04) <sub>&#64;lafg04</sub> | **88** | 70 | 4 | 0 | 0 |
 | 299 | [Luigi](https://github.com/luis08201) <sub>&#64;luis08201</sub> | **88** | 64 | 19 | 0 | 0 |
 | 300 | [Benjamín Galán](https://github.com/Benjamin-Galan) <sub>&#64;Benjamin-Galan</sub> | **87** | 84 | 0 | 0 | 0 |
-| 301 | [Cristian](https://github.com/Cristian97s) <sub>&#64;Cristian97s</sub> | **87** | 78 | 1 | 0 | 0 |
-| 302 | [Josué Bermúdez](https://github.com/JosueProgrammer) <sub>&#64;JosueProgrammer</sub> | **86** | 81 | 0 | 0 | 0 |
-| 303 | [Alex Cuadra](https://github.com/alexcu21) <sub>&#64;alexcu21</sub> | **86** | 66 | 9 | 1 | 0 |
-| 304 | [Rafael Arguello](https://github.com/smukideejeah) <sub>&#64;smukideejeah</sub> | **86** | 60 | 24 | 0 | 0 |
-| 305 | [Allan R. Acuña](https://github.com/allnrvao) <sub>&#64;allnrvao</sub> | **84** | 68 | 0 | 0 | 0 |
-| 306 | [Jonathán Moreno](https://github.com/jonathanquehay) <sub>&#64;jonathanquehay</sub> | **84** | 64 | 5 | 0 | 0 |
-| 307 | [Nobody](https://github.com/FSSRepo) <sub>&#64;FSSRepo</sub> | **83** | 77 | 0 | 0 | 0 |
+| 301 | [Josué Bermúdez](https://github.com/JosueProgrammer) <sub>&#64;JosueProgrammer</sub> | **86** | 81 | 0 | 0 | 0 |
+| 302 | [Alex Cuadra](https://github.com/alexcu21) <sub>&#64;alexcu21</sub> | **86** | 66 | 9 | 1 | 0 |
+| 303 | [Rafael Arguello](https://github.com/smukideejeah) <sub>&#64;smukideejeah</sub> | **86** | 60 | 24 | 0 | 0 |
+| 304 | [Allan R. Acuña](https://github.com/allnrvao) <sub>&#64;allnrvao</sub> | **84** | 68 | 0 | 0 | 0 |
+| 305 | [Jonathán Moreno](https://github.com/jonathanquehay) <sub>&#64;jonathanquehay</sub> | **84** | 64 | 5 | 0 | 0 |
+| 306 | [Nobody](https://github.com/FSSRepo) <sub>&#64;FSSRepo</sub> | **83** | 77 | 0 | 0 | 0 |
+| 307 | [Cristian](https://github.com/Cristian97s) <sub>&#64;Cristian97s</sub> | **83** | 75 | 1 | 0 | 0 |
 | 308 | [Wesley](https://github.com/wesleyruiz2005) <sub>&#64;wesleyruiz2005</sub> | **83** | 63 | 0 | 0 | 8 |
 | 309 | [Larios](https://github.com/rmlarios) <sub>&#64;rmlarios</sub> | **83** | 62 | 18 | 0 | 0 |
 | 310 | [NathanDraco22](https://github.com/NathanDraco22) <sub>&#64;NathanDraco22</sub> | **82** | 78 | 1 | 0 | 0 |

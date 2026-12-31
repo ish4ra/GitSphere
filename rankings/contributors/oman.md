@@ -1081,9 +1081,9 @@
 | 245 | [Muhammad Faisal Ismail](https://github.com/mfaisal-du) <sub>&#64;mfaisal-du</sub> | **88** | 78 | 0 | 0 | 0 |
 | 246 | [salima-alsaidi](https://github.com/salima-alsaidi) <sub>&#64;salima-alsaidi</sub> | **88** | 66 | 1 | 0 | 0 |
 | 247 | [Mohammed Said](https://github.com/OmanGhost) <sub>&#64;OmanGhost</sub> | **85** | 82 | 0 | 0 | 0 |
-| 248 | [falah alshidi](https://github.com/falahalshidi) <sub>&#64;falahalshidi</sub> | **85** | 73 | 0 | 0 | 0 |
-| 249 | [Fatma Saif ALJabri](https://github.com/faljabri09-blip) <sub>&#64;faljabri09-blip</sub> | **84** | 57 | 0 | 0 | 0 |
-| 250 | [Naswih](https://github.com/nxwi) <sub>&#64;nxwi</sub> | **83** | 77 | 1 | 0 | 1 |
+| 248 | [Fatma Saif ALJabri](https://github.com/faljabri09-blip) <sub>&#64;faljabri09-blip</sub> | **84** | 57 | 0 | 0 | 0 |
+| 249 | [Naswih](https://github.com/nxwi) <sub>&#64;nxwi</sub> | **83** | 77 | 1 | 0 | 1 |
+| 250 | [falah alshidi](https://github.com/falahalshidi) <sub>&#64;falahalshidi</sub> | **83** | 75 | 0 | 0 | 0 |
 
 </details>
 

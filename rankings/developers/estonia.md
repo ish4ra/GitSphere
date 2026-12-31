@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/aivarannamaa"><img src="https://avatars.githubusercontent.com/u/1802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivarannamaa"><b>Aivar Annamaa</b></a><br><sub>&#64;aivarannamaa</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">56</td>
 <td><sub>Tartu, Estonia</sub></td>
 </tr>

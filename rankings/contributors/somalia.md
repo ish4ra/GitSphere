@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/muraa-p"><img src="https://avatars.githubusercontent.com/u/85794781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muraa-p"><b>muraa-p</b></a><br><sub>&#64;muraa-p · 7 followers</sub></td>
-<td align="right"><b>942</b></td>
-<td align="right">655</td>
-<td align="right">253</td>
-<td align="right">0</td>
-<td align="right">7</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah · 20 followers</sub></td>
 <td align="right"><b>921</b></td>
 <td align="right">849</td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/muraa-p"><img src="https://avatars.githubusercontent.com/u/85794781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muraa-p"><b>muraa-p</b></a><br><sub>&#64;muraa-p · 7 followers</sub></td>
+<td align="right"><b>885</b></td>
+<td align="right">598</td>
+<td align="right">253</td>
+<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -956,11 +956,11 @@
 | 120 | [Shueib Abdi Mohamed](https://github.com/shueibabdi) <sub>&#64;shueibabdi</sub> | **143** | 128 | 7 | 1 | 1 |
 | 121 | [ina mohamett](https://github.com/isramoha33-hue) <sub>&#64;isramoha33-hue</sub> | **142** | 125 | 9 | 0 | 1 |
 | 122 | [Imran Ahmed](https://github.com/imranDv1) <sub>&#64;imranDv1</sub> | **141** | 130 | 2 | 0 | 0 |
-| 123 | [Najma Muhudiin](https://github.com/najmamuhudin) <sub>&#64;najmamuhudin</sub> | **141** | 105 | 20 | 0 | 0 |
-| 124 | [Gurmad Harir](https://github.com/gurmadharir) <sub>&#64;gurmadharir</sub> | **136** | 135 | 0 | 0 | 0 |
-| 125 | [Nur Dirow Afrah](https://github.com/Nur-dirow888) <sub>&#64;Nur-dirow888</sub> | **135** | 131 | 0 | 0 | 0 |
-| 126 | [Yousuf safary](https://github.com/Yusufdotcom) <sub>&#64;Yusufdotcom</sub> | **134** | 124 | 6 | 0 | 0 |
-| 127 | [Khalid Abdullahi esse](https://github.com/Khalid-Abdullahi-Isse) <sub>&#64;Khalid-Abdullahi-Isse</sub> | **134** | 112 | 6 | 0 | 0 |
+| 123 | [Gurmad Harir](https://github.com/gurmadharir) <sub>&#64;gurmadharir</sub> | **136** | 135 | 0 | 0 | 0 |
+| 124 | [Nur Dirow Afrah](https://github.com/Nur-dirow888) <sub>&#64;Nur-dirow888</sub> | **135** | 131 | 0 | 0 | 0 |
+| 125 | [Yousuf safary](https://github.com/Yusufdotcom) <sub>&#64;Yusufdotcom</sub> | **134** | 124 | 6 | 0 | 0 |
+| 126 | [Khalid Abdullahi esse](https://github.com/Khalid-Abdullahi-Isse) <sub>&#64;Khalid-Abdullahi-Isse</sub> | **134** | 112 | 6 | 0 | 0 |
+| 127 | [Najma Muhudiin](https://github.com/najmamuhudin) <sub>&#64;najmamuhudin</sub> | **131** | 97 | 20 | 0 | 0 |
 | 128 | [Majid Ali Moalim](https://github.com/majid-ali-Moalim) <sub>&#64;majid-ali-Moalim</sub> | **130** | 103 | 4 | 0 | 0 |
 | 129 | [Sharmake Zubeyr Ali](https://github.com/shzubeyr) <sub>&#64;shzubeyr</sub> | **130** | 64 | 0 | 0 | 1 |
 | 130 | [Harun Hassan Nor](https://github.com/haaruun-cyber) <sub>&#64;haaruun-cyber</sub> | **129** | 102 | 0 | 0 | 0 |
@@ -1818,7 +1818,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **253** | #9 |
+| 🥇 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **253** | #10 |
 | 🥈 | [Abdisalam mohamed](https://github.com/apdizalam) <sub>&#64;apdizalam</sub> | **233** | #7 |
 | 🥉 | [Abdilahi mohamed](https://github.com/Abdilahi-mohamed) <sub>&#64;Abdilahi-mohamed</sub> | **180** | #17 |
 | 4 | [oogabooga-dev](https://github.com/oogabooga-dev) <sub>&#64;oogabooga-dev</sub> | **68** | #205 |
@@ -1826,7 +1826,7 @@
 | 6 | [khalid Hussein](https://github.com/khalidhussein957) <sub>&#64;khalidhussein957</sub> | **55** | #42 |
 | 7 | [tvoja-mami](https://github.com/tvoja-mami) <sub>&#64;tvoja-mami</sub> | **50** | #115 |
 | 8 | [Eng. Mohamed Ahmed Yusuf (Engineer Hone…](https://github.com/injineerdaacad) <sub>&#64;injineerdaacad</sub> | **42** | #92 |
-| 9 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **40** | #10 |
+| 9 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **40** | #9 |
 | 10 | [Abdisalam Nor](https://github.com/engacs) <sub>&#64;engacs</sub> | **40** | #76 |
 
 </details>
@@ -1862,7 +1862,7 @@
 | 6 | [Omar Tood](https://github.com/omartood) <sub>&#64;omartood</sub> | **16** | #5 |
 | 7 | [Mohamed Osman](https://github.com/mohaaosman) <sub>&#64;mohaaosman</sub> | **12** | #167 |
 | 8 | [Mohamed Aweys Iman](https://github.com/MaxamedAweis90) <sub>&#64;MaxamedAweis90</sub> | **8** | #19 |
-| 9 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **7** | #9 |
+| 9 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **7** | #10 |
 | 10 | [Hobaydi](https://github.com/hubaydi) <sub>&#64;hubaydi</sub> | **7** | #56 |
 
 </details>

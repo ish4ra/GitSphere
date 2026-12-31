@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/tiagofabian"><img src="https://avatars.githubusercontent.com/u/76975965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagofabian"><b>Tiago Alcázar</b></a><br><sub>&#64;tiagofabian</sub></td>
+<td align="right"><b>250</b></td>
+<td align="right">35</td>
+<td><sub>Santiago, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/frontendchile"><img src="https://avatars.githubusercontent.com/u/25823467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frontendchile"><b>Front End Chile</b></a><br><sub>&#64;frontendchile</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">4</td>
 <td><sub>Chile</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/tiagofabian"><img src="https://avatars.githubusercontent.com/u/76975965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagofabian"><b>Tiago Alcázar</b></a><br><sub>&#64;tiagofabian</sub></td>
-<td align="right"><b>247</b></td>
-<td align="right">35</td>
-<td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -339,24 +339,24 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">116</td>
+<td><sub>Santiago, Chile</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/matmartinez"><img src="https://avatars.githubusercontent.com/u/2999694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matmartinez"><b>Matías Martínez</b></a><br><sub>&#64;matmartinez</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">30</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/rodyherrera"><img src="https://avatars.githubusercontent.com/u/69746956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodyherrera"><b>Rodolfo Herrera Hernandez</b></a><br><sub>&#64;rodyherrera</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">26</td>
 <td><sub>Chile, Talca</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">116</td>
-<td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>

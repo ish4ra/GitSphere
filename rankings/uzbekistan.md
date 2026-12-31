@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/Acadbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acadbek/lumabar"><b>Acadbek/lumabar</b></a><br><sub>lumabar: a taskbar alternative for Windows 11 and 10. One live widget dock with your apps and 100+ widgets, including A…</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>

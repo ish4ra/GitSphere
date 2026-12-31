@@ -972,8 +972,8 @@
 | 330 | [Mouhamadou Bamba DIOP](https://github.com/BambaSpoid) <sub>&#64;BambaSpoid</sub> | **13** | 32 | <sub>Dakar, Senegal</sub> |
 | 331 | [Abdoul](https://github.com/mbodj01) <sub>&#64;mbodj01</sub> | **13** | 32 | <sub>Dakar</sub> |
 | 332 | [Baye Mbaye Badiane](https://github.com/dessteyu) <sub>&#64;dessteyu</sub> | **13** | 28 | <sub>Dakar</sub> |
-| 333 | [maman nafy ndiaye](https://github.com/Mnafyndiaye) <sub>&#64;Mnafyndiaye</sub> | **13** | 27 | <sub>dakar</sub> |
-| 334 | [Bathily&#95;SeydinaAboubacarSadikh](https://github.com/Bouba6) <sub>&#64;Bouba6</sub> | **13** | 26 | <sub>Dakar-Senegal</sub> |
+| 333 | [Bathily&#95;SeydinaAboubacarSadikh](https://github.com/Bouba6) <sub>&#64;Bouba6</sub> | **13** | 27 | <sub>Dakar-Senegal</sub> |
+| 334 | [maman nafy ndiaye](https://github.com/Mnafyndiaye) <sub>&#64;Mnafyndiaye</sub> | **13** | 27 | <sub>dakar</sub> |
 | 335 | [Seydina Limamou Laye Yade](https://github.com/seydinalimamoulayeyade) <sub>&#64;seydinalimamoulayeyade</sub> | **13** | 23 | <sub>Sénégal</sub> |
 | 336 | [Alioune Badara](https://github.com/Badara-Senpai) <sub>&#64;Badara-Senpai</sub> | **13** | 22 | <sub>Dakar - Senegal</sub> |
 | 337 | [Joel Gaetan HASSAM OBAH](https://github.com/Hojgaetan) <sub>&#64;Hojgaetan</sub> | **13** | 16 | <sub>Dakar-Senegal</sub> |
@@ -1673,7 +1673,7 @@
 | Dakar Sénégal | 10 | ▏ | #19 <a href="https://github.com/kasali">&#64;kasali</a> |
 | Dakar Senegal | 8 | ▏ | #89 <a href="https://github.com/pape-medoune">&#64;pape-medoune</a> |
 | Dakar - Sénégal | 7 | ▏ | #20 <a href="https://github.com/ngorseck">&#64;ngorseck</a> |
-| Dakar-Senegal | 7 | ▏ | #334 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
+| Dakar-Senegal | 7 | ▏ | #333 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
 | Dakar-Sénégal | 5 | ▏ | #203 <a href="https://github.com/NgallaJuke">&#64;NgallaJuke</a> |
 | Senegal Dakar | 4 | ▏ | #99 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |
 | Mbour | 4 | ▏ | #160 <a href="https://github.com/ndams55">&#64;ndams55</a> |

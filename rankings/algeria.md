@@ -200,15 +200,15 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/sales-outreach-automation-langgraph"><b>kaymen99/sales-outreach-automation-langgraph</b></a><br><sub>Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and c…</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">100</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/yuroyami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuroyami/syncplay-mobile"><b>yuroyami/syncplay-mobile</b></a><br><sub>📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android, iOS, Desktop, and web browsers. Watch stuff in…</sub></td>
-<td align="right"><b>424</b></td>
-<td align="right">21</td>
+<td align="right"><b>426</b></td>
+<td align="right">23</td>
 <td>Kotlin</td>
 </tr>
 <tr>

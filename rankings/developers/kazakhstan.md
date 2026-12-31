@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Saveliy113"><img src="https://avatars.githubusercontent.com/u/114129917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saveliy113"><b>Saveliy Dmitriyev</b></a><br><sub>&#64;Saveliy113</sub></td>
-<td align="right"><b>241</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">29</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
@@ -1225,8 +1225,8 @@
 | 575 | [Ilya Balakirev](https://github.com/MoonFoxy) <sub>&#64;MoonFoxy</sub> | **21** | 14 | <sub>Kazakhstan</sub> |
 | 576 | [Alisher Baisaganov](https://github.com/baisaganov) <sub>&#64;baisaganov</sub> | **21** | 13 | <sub>Astana, Kazakhstan</sub> |
 | 577 | [Zheka](https://github.com/CherlenokYevgeniy) <sub>&#64;CherlenokYevgeniy</sub> | **21** | 13 | <sub>Almaty, Kazakhstan</sub> |
-| 578 | [Alemger Baipeissov](https://github.com/baipeissov) <sub>&#64;baipeissov</sub> | **21** | 12 | <sub>Almaty</sub> |
-| 579 | [Aisultan Askarov](https://github.com/aisultanios) <sub>&#64;aisultanios</sub> | **21** | 11 | <sub>Kazakhstan, Astana</sub> |
+| 578 | [Aisultan Askarov](https://github.com/aisultanios) <sub>&#64;aisultanios</sub> | **21** | 12 | <sub>Kazakhstan, Astana</sub> |
+| 579 | [Alemger Baipeissov](https://github.com/baipeissov) <sub>&#64;baipeissov</sub> | **21** | 12 | <sub>Almaty</sub> |
 | 580 | [Almas Zainoldin](https://github.com/zainoldin) <sub>&#64;zainoldin</sub> | **21** | 11 | <sub>Almaty, Kazakhstan</sub> |
 | 581 | [Temirlan Nurmakhanov](https://github.com/nurmakhanow) <sub>&#64;nurmakhanow</sub> | **21** | 10 | <sub>Almaty/Kazakhstan</sub> |
 | 582 | [Vadim Miropolskiy](https://github.com/realvadim) <sub>&#64;realvadim</sub> | **21** | 10 | <sub>Astana, Kazakhstan</sub> |

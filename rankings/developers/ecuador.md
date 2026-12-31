@@ -1570,92 +1570,92 @@
 | 912 | [Gabriela Ramos](https://github.com/gabrielaraamoss) <sub>&#64;gabrielaraamoss</sub> | **9** | 36 | <sub>Guayaquil, Ecuador</sub> |
 | 913 | [Jefferson A. Conza](https://github.com/JeffersonConza) <sub>&#64;JeffersonConza</sub> | **9** | 36 | <sub>Ecuador 🇪🇨</sub> |
 | 914 | [Joel Acosta](https://github.com/Joel-x-x) <sub>&#64;Joel-x-x</sub> | **9** | 36 | <sub>Ecuador</sub> |
-| 915 | [Mateo Garzon](https://github.com/WesitosFsa) <sub>&#64;WesitosFsa</sub> | **9** | 36 | <sub>Ecuador</sub> |
-| 916 | [Diego Vallejo-Huanga](https://github.com/dievalhu) <sub>&#64;dievalhu</sub> | **9** | 35 | <sub>Quito, Ecuador</sub> |
-| 917 | [Abraham Farfán](https://github.com/AbrahamzzZ) <sub>&#64;AbrahamzzZ</sub> | **9** | 34 | <sub>Ecuador-Guayaquil</sub> |
-| 918 | [Jose Miguel Erazo Ayón](https://github.com/josemerazo) <sub>&#64;josemerazo</sub> | **9** | 34 | <sub>Ecuador</sub> |
-| 919 | [Ruben Valencia Navarrete](https://github.com/rubennavarrete) <sub>&#64;rubennavarrete</sub> | **9** | 34 | <sub>Ecuador</sub> |
-| 920 | [Gabriel González](https://github.com/gajosu) <sub>&#64;gajosu</sub> | **9** | 32 | <sub>Guayaquil, Ecuador</sub> |
-| 921 | [Harry Guajan](https://github.com/Harry-GNS) <sub>&#64;Harry-GNS</sub> | **9** | 32 | <sub>Quito</sub> |
-| 922 | [Diego Zumárraga Mera](https://github.com/DFMERA) <sub>&#64;DFMERA</sub> | **9** | 30 | <sub>Quito, Ecuador</sub> |
-| 923 | [Gabriel Loroña](https://github.com/glorona) <sub>&#64;glorona</sub> | **9** | 30 | <sub>Guayaquil,Ecuador</sub> |
-| 924 | [Felipe Grijalva](https://github.com/mtgca) <sub>&#64;mtgca</sub> | **9** | 29 | <sub>Ecuador</sub> |
-| 925 | [Paul Delgado](https://github.com/bryandelgado99) <sub>&#64;bryandelgado99</sub> | **9** | 28 | <sub>Ecuador</sub> |
-| 926 | [Jaco Jean](https://github.com/JacoJean07) <sub>&#64;JacoJean07</sub> | **9** | 28 | <sub>Ecuador</sub> |
-| 927 | [José Monar](https://github.com/jlmonar17) <sub>&#64;jlmonar17</sub> | **9** | 28 | <sub>Guayaquil, Ecuador</sub> |
-| 928 | [WILSON PAREDES](https://github.com/WilsonParedes11) <sub>&#64;WilsonParedes11</sub> | **9** | 28 | <sub>Ecuador</sub> |
-| 929 | [Manuel Andres Camposano Recalde](https://github.com/Corsario007) <sub>&#64;Corsario007</sub> | **9** | 27 | <sub>Guayaquil, Guayas, Ecuador</sub> |
-| 930 | [David Bravo](https://github.com/davalbra) <sub>&#64;davalbra</sub> | **9** | 25 | <sub>Guayaquil, Ecuador</sub> |
-| 931 | [Edgar Tenesaca](https://github.com/etenesaca) <sub>&#64;etenesaca</sub> | **9** | 25 | <sub>Cuenca - Ecuador</sub> |
-| 932 | [FredBrave](https://github.com/FredBrave) <sub>&#64;FredBrave</sub> | **9** | 25 | <sub>Ecuador/Guayaquil</sub> |
-| 933 | [José Camacho](https://github.com/JA-Camacho) <sub>&#64;JA-Camacho</sub> | **9** | 25 | <sub>Quito, Ecuador</sub> |
-| 934 | [Roberto Bocio Melo](https://github.com/rsbmk) <sub>&#64;rsbmk</sub> | **9** | 25 | <sub>Ecuador</sub> |
-| 935 | [Andrés Ponce](https://github.com/aPonce2001) <sub>&#64;aPonce2001</sub> | **9** | 24 | <sub>Quito, Ecuador</sub> |
-| 936 | [Roberto Maldonado](https://github.com/robertomaldonado) <sub>&#64;robertomaldonado</sub> | **9** | 24 | <sub>Quito, Ecuador</sub> |
-| 937 | [Angie Rojas](https://github.com/rojasTob) <sub>&#64;rojasTob</sub> | **9** | 24 | <sub>Ecuador</sub> |
-| 938 | [Andres Salazar C.](https://github.com/andressyj24) <sub>&#64;andressyj24</sub> | **9** | 23 | <sub>Quito - Ecuador</sub> |
-| 939 | [Frank Montagne](https://github.com/montagnefrank) <sub>&#64;montagnefrank</sub> | **9** | 23 | <sub>Quito, EC.</sub> |
-| 940 | [Vrouqen](https://github.com/Vrouqen) <sub>&#64;Vrouqen</sub> | **9** | 23 | <sub>Quito - Ecuador</sub> |
-| 941 | [Carlos Lecaro](https://github.com/xstackman) <sub>&#64;xstackman</sub> | **9** | 23 | <sub>Guayaquil - Ecuador</sub> |
-| 942 | [John J. Meza](https://github.com/johnometalman) <sub>&#64;johnometalman</sub> | **9** | 22 | <sub>Quito - Ecuador</sub> |
-| 943 | [Raul Duran](https://github.com/NosakaKing) <sub>&#64;NosakaKing</sub> | **9** | 22 | <sub>Ecuador</sub> |
-| 944 | [Sebastian Larcos](https://github.com/Wariorgxd) <sub>&#64;Wariorgxd</sub> | **9** | 22 | <sub>Ecuador</sub> |
-| 945 | [Carlos Luis Ortiz García](https://github.com/CLOG-U) <sub>&#64;CLOG-U</sub> | **9** | 21 | <sub>Manta, Ecuador</sub> |
-| 946 | [Mikaela Zurita](https://github.com/mvzurita10) <sub>&#64;mvzurita10</sub> | **9** | 21 | <sub>Quito - Ecuador</sub> |
-| 947 | [mael.az](https://github.com/wanferno) <sub>&#64;wanferno</sub> | **9** | 21 | <sub>Ecuador</sub> |
-| 948 | [Regynald Zambrano](https://github.com/zreyleo) <sub>&#64;zreyleo</sub> | **9** | 21 | <sub>Portoviejo, Ecuador</sub> |
-| 949 | [Centro de Investigación Estadística ERG…](https://github.com/ergostats) <sub>&#64;ergostats</sub> | **9** | 20 | <sub>Quito, Ecuador</sub> |
-| 950 | [Gabriel Monsalve](https://github.com/Gabrieldev-web-coder) <sub>&#64;Gabrieldev-web-coder</sub> | **9** | 20 | <sub>Ecuador &#124; Imbabura - Cotacachi</sub> |
-| 951 | [Aldrin Chavez](https://github.com/aldrinchp) <sub>&#64;aldrinchp</sub> | **9** | 19 | <sub>Montecristi, Manabí, Ecuador</sub> |
-| 952 | [Victor H. Alulema](https://github.com/VAero-Lab) <sub>&#64;VAero-Lab</sub> | **9** | 19 | <sub>Quito</sub> |
-| 953 | [Carlos José Sierra](https://github.com/CarlosJoseSierra) <sub>&#64;CarlosJoseSierra</sub> | **9** | 18 | <sub>Ecuador</sub> |
-| 954 | [Daniela Garcia](https://github.com/dsgarcia8) <sub>&#64;dsgarcia8</sub> | **9** | 18 | <sub>Guayaquil, Ecuador</sub> |
-| 955 | [Edgar Laz](https://github.com/edgarguitarist) <sub>&#64;edgarguitarist</sub> | **9** | 18 | <sub>Guayaquil, Ecuador</sub> |
-| 956 | [Ronald Gualan](https://github.com/rgualan) <sub>&#64;rgualan</sub> | **9** | 18 | <sub>Cuenca-Ecuador</sub> |
-| 957 | [Alexander Cangas](https://github.com/xander06) <sub>&#64;xander06</sub> | **9** | 18 | <sub>IBARRA - ECUADOR</sub> |
-| 958 | [Jacobo-JCA](https://github.com/Jacobo-JCA) <sub>&#64;Jacobo-JCA</sub> | **9** | 16 | <sub>Ecuador</sub> |
-| 959 | [Kristhian Bello](https://github.com/KristhianBello) <sub>&#64;KristhianBello</sub> | **9** | 16 | <sub>Manta &#124;&#124; Ecuador</sub> |
-| 960 | [Nataly Sandoya](https://github.com/nsandoya) <sub>&#64;nsandoya</sub> | **9** | 15 | <sub>Ecuador</sub> |
-| 961 | [Anni](https://github.com/anrosant) <sub>&#64;anrosant</sub> | **9** | 14 | <sub>Ecuador</sub> |
-| 962 | [Bryan Vega Saltos](https://github.com/BryanV475) <sub>&#64;BryanV475</sub> | **9** | 14 | <sub>Quito, Ecuador</sub> |
-| 963 | [Danilo Burbano](https://github.com/danilojsl) <sub>&#64;danilojsl</sub> | **9** | 14 | <sub>Ecuador</sub> |
-| 964 | [Ignacio Manchu](https://github.com/Ignaciomanchu1998) <sub>&#64;Ignaciomanchu1998</sub> | **9** | 14 | <sub>Ecuador</sub> |
-| 965 | [Edwin Boza](https://github.com/ebozag) <sub>&#64;ebozag</sub> | **9** | 13 | <sub>Guayaquil, Ecuador</sub> |
-| 966 | [Euan Williams](https://github.com/euanwho) <sub>&#64;euanwho</sub> | **9** | 13 | <sub>Cuenca, Ecuador</sub> |
-| 967 | [Segundo Mena](https://github.com/samsoft21) <sub>&#64;samsoft21</sub> | **9** | 13 | <sub>santo domingo de los Tsachilas…</sub> |
-| 968 | [Cristian Muñoz](https://github.com/cristiantech) <sub>&#64;cristiantech</sub> | **9** | 12 | <sub>Quito</sub> |
-| 969 | [Edison Coronel](https://github.com/edisoncor) <sub>&#64;edisoncor</sub> | **9** | 12 | <sub>Loja, Ecuador</sub> |
-| 970 | [Fabián Balseca Chávez](https://github.com/fabianbch) <sub>&#64;fabianbch</sub> | **9** | 12 | <sub>Ecuador</sub> |
-| 971 | [Gustavo Totoy](https://github.com/gtotoy) <sub>&#64;gtotoy</sub> | **9** | 12 | <sub>Guayaquil-Ecuador</sub> |
-| 972 | [Luis Paredes](https://github.com/luisprgr) <sub>&#64;luisprgr</sub> | **9** | 12 | <sub>Loja, Ecuador</sub> |
-| 973 | [Mishell Yagual](https://github.com/mdyagual) <sub>&#64;mdyagual</sub> | **9** | 12 | <sub>Ecuador</sub> |
-| 974 | [Edward Pino](https://github.com/edapigo) <sub>&#64;edapigo</sub> | **9** | 11 | <sub>Ecuador</sub> |
-| 975 | [Kimberly Vélez](https://github.com/kimmvb) <sub>&#64;kimmvb</sub> | **9** | 11 | <sub>Ecuador</sub> |
-| 976 | [Carlos Fuentes](https://github.com/educharlie) <sub>&#64;educharlie</sub> | **9** | 10 | <sub>Quito - Ecuador</sub> |
-| 977 | [Joel Paredes](https://github.com/joelwalls) <sub>&#64;joelwalls</sub> | **9** | 10 | <sub>Quito, Ecuador</sub> |
-| 978 | [Jonathan Andres](https://github.com/ksprwhite) <sub>&#64;ksprwhite</sub> | **9** | 10 | <sub>Ecuador</sub> |
-| 979 | [Luis Perugachi](https://github.com/aluissp) <sub>&#64;aluissp</sub> | **9** | 9 | <sub>Ecuador</sub> |
-| 980 | [Elvis Oñate](https://github.com/erozedguy) <sub>&#64;erozedguy</sub> | **9** | 9 | <sub>Ecuador</sub> |
-| 981 | [Carla N. Borja Espinosa](https://github.com/cnborja) <sub>&#64;cnborja</sub> | **9** | 8 | <sub>Cuenca, Ecuador</sub> |
-| 982 | [Neloj](https://github.com/NemuiSen) <sub>&#64;NemuiSen</sub> | **9** | 8 | <sub>Ecuador</sub> |
-| 983 | [Hector Trivino Gonzalez](https://github.com/htrivino20) <sub>&#64;htrivino20</sub> | **9** | 7 | <sub>Guayaquil, Ecuador</sub> |
-| 984 | [Jose Barona](https://github.com/josebarona) <sub>&#64;josebarona</sub> | **9** | 7 | <sub>Guayaquil, Ecuador</sub> |
-| 985 | [Xavier Molina](https://github.com/xAEvi) <sub>&#64;xAEvi</sub> | **9** | 7 | <sub>Ecuador</sub> |
-| 986 | [Invers3](https://github.com/CodeInvers3) <sub>&#64;CodeInvers3</sub> | **9** | 6 | <sub>Ecuador</sub> |
-| 987 | [Daniel Aguilar](https://github.com/DanAg278) <sub>&#64;DanAg278</sub> | **9** | 5 | <sub>Quito, Ecuador</sub> |
-| 988 | [Jose Miguel Ochoa](https://github.com/hcksec21) <sub>&#64;hcksec21</sub> | **9** | 5 | <sub>Quito</sub> |
-| 989 | [Nicolás Díaz](https://github.com/nicolasdiazoff) <sub>&#64;nicolasdiazoff</sub> | **9** | 5 | <sub>Quito - Ecuador</sub> |
-| 990 | [Grupo de investigación en Cloud Computi…](https://github.com/GIHP4C) <sub>&#64;GIHP4C</sub> | **9** | 4 | <sub>Cuenca, Ecuador</sub> |
-| 991 | [LiaRicaurte](https://github.com/LiaRicaurte) <sub>&#64;LiaRicaurte</sub> | **9** | 4 | <sub>Quito, Ecuador</sub> |
-| 992 | [mastercode](https://github.com/masterjack-98) <sub>&#64;masterjack-98</sub> | **9** | 4 | <sub>Quito</sub> |
-| 993 | [Carlos Cuenca](https://github.com/carloscy) <sub>&#64;carloscy</sub> | **9** | 3 | <sub>Ecuador</sub> |
-| 994 | [CARLOS ROVELLO GANDO](https://github.com/Crovello) <sub>&#64;Crovello</sub> | **9** | 3 | <sub>Ecuador</sub> |
-| 995 | [Jonathan Ricardo Proaño Alcívar](https://github.com/parlox) <sub>&#64;parlox</sub> | **9** | 3 | <sub>Quito, Ecuador</sub> |
-| 996 | [Sebastian](https://github.com/SebasLeee) <sub>&#64;SebasLeee</sub> | **9** | 3 | <sub>Ecuador</sub> |
-| 997 | [Sebastián Almeida](https://github.com/sebasalmeidam) <sub>&#64;sebasalmeidam</sub> | **9** | 2 | <sub>Quito, Ecuador</sub> |
-| 998 | [Cesar Loachamin](https://github.com/cesarloachamin) <sub>&#64;cesarloachamin</sub> | **9** | 1 | <sub>Quito - Ecuador</sub> |
-| 999 | [Elvis Adrián Rosa](https://github.com/elvisrosa) <sub>&#64;elvisrosa</sub> | **9** | 1 | <sub>Ecuador</sub> |
-| 1000 | [Martín Mendieta](https://github.com/martin-men-student-account) <sub>&#64;martin-men-student-account</sub> | **9** | 1 | <sub>Ecuador</sub> |
+| 915 | [Kevin Aguirre](https://github.com/kevinnaguirre9) <sub>&#64;kevinnaguirre9</sub> | **9** | 36 | <sub>Ecuador</sub> |
+| 916 | [Mateo Garzon](https://github.com/WesitosFsa) <sub>&#64;WesitosFsa</sub> | **9** | 36 | <sub>Ecuador</sub> |
+| 917 | [Diego Vallejo-Huanga](https://github.com/dievalhu) <sub>&#64;dievalhu</sub> | **9** | 35 | <sub>Quito, Ecuador</sub> |
+| 918 | [Abraham Farfán](https://github.com/AbrahamzzZ) <sub>&#64;AbrahamzzZ</sub> | **9** | 34 | <sub>Ecuador-Guayaquil</sub> |
+| 919 | [Jose Miguel Erazo Ayón](https://github.com/josemerazo) <sub>&#64;josemerazo</sub> | **9** | 34 | <sub>Ecuador</sub> |
+| 920 | [Ruben Valencia Navarrete](https://github.com/rubennavarrete) <sub>&#64;rubennavarrete</sub> | **9** | 34 | <sub>Ecuador</sub> |
+| 921 | [Gabriel González](https://github.com/gajosu) <sub>&#64;gajosu</sub> | **9** | 32 | <sub>Guayaquil, Ecuador</sub> |
+| 922 | [Harry Guajan](https://github.com/Harry-GNS) <sub>&#64;Harry-GNS</sub> | **9** | 32 | <sub>Quito</sub> |
+| 923 | [Diego Zumárraga Mera](https://github.com/DFMERA) <sub>&#64;DFMERA</sub> | **9** | 30 | <sub>Quito, Ecuador</sub> |
+| 924 | [Gabriel Loroña](https://github.com/glorona) <sub>&#64;glorona</sub> | **9** | 30 | <sub>Guayaquil,Ecuador</sub> |
+| 925 | [Felipe Grijalva](https://github.com/mtgca) <sub>&#64;mtgca</sub> | **9** | 29 | <sub>Ecuador</sub> |
+| 926 | [Paul Delgado](https://github.com/bryandelgado99) <sub>&#64;bryandelgado99</sub> | **9** | 28 | <sub>Ecuador</sub> |
+| 927 | [Jaco Jean](https://github.com/JacoJean07) <sub>&#64;JacoJean07</sub> | **9** | 28 | <sub>Ecuador</sub> |
+| 928 | [José Monar](https://github.com/jlmonar17) <sub>&#64;jlmonar17</sub> | **9** | 28 | <sub>Guayaquil, Ecuador</sub> |
+| 929 | [WILSON PAREDES](https://github.com/WilsonParedes11) <sub>&#64;WilsonParedes11</sub> | **9** | 28 | <sub>Ecuador</sub> |
+| 930 | [Manuel Andres Camposano Recalde](https://github.com/Corsario007) <sub>&#64;Corsario007</sub> | **9** | 27 | <sub>Guayaquil, Guayas, Ecuador</sub> |
+| 931 | [David Bravo](https://github.com/davalbra) <sub>&#64;davalbra</sub> | **9** | 25 | <sub>Guayaquil, Ecuador</sub> |
+| 932 | [Edgar Tenesaca](https://github.com/etenesaca) <sub>&#64;etenesaca</sub> | **9** | 25 | <sub>Cuenca - Ecuador</sub> |
+| 933 | [FredBrave](https://github.com/FredBrave) <sub>&#64;FredBrave</sub> | **9** | 25 | <sub>Ecuador/Guayaquil</sub> |
+| 934 | [José Camacho](https://github.com/JA-Camacho) <sub>&#64;JA-Camacho</sub> | **9** | 25 | <sub>Quito, Ecuador</sub> |
+| 935 | [Roberto Bocio Melo](https://github.com/rsbmk) <sub>&#64;rsbmk</sub> | **9** | 25 | <sub>Ecuador</sub> |
+| 936 | [Andrés Ponce](https://github.com/aPonce2001) <sub>&#64;aPonce2001</sub> | **9** | 24 | <sub>Quito, Ecuador</sub> |
+| 937 | [Roberto Maldonado](https://github.com/robertomaldonado) <sub>&#64;robertomaldonado</sub> | **9** | 24 | <sub>Quito, Ecuador</sub> |
+| 938 | [Angie Rojas](https://github.com/rojasTob) <sub>&#64;rojasTob</sub> | **9** | 24 | <sub>Ecuador</sub> |
+| 939 | [Andres Salazar C.](https://github.com/andressyj24) <sub>&#64;andressyj24</sub> | **9** | 23 | <sub>Quito - Ecuador</sub> |
+| 940 | [Frank Montagne](https://github.com/montagnefrank) <sub>&#64;montagnefrank</sub> | **9** | 23 | <sub>Quito, EC.</sub> |
+| 941 | [Vrouqen](https://github.com/Vrouqen) <sub>&#64;Vrouqen</sub> | **9** | 23 | <sub>Quito - Ecuador</sub> |
+| 942 | [Carlos Lecaro](https://github.com/xstackman) <sub>&#64;xstackman</sub> | **9** | 23 | <sub>Guayaquil - Ecuador</sub> |
+| 943 | [John J. Meza](https://github.com/johnometalman) <sub>&#64;johnometalman</sub> | **9** | 22 | <sub>Quito - Ecuador</sub> |
+| 944 | [Raul Duran](https://github.com/NosakaKing) <sub>&#64;NosakaKing</sub> | **9** | 22 | <sub>Ecuador</sub> |
+| 945 | [Sebastian Larcos](https://github.com/Wariorgxd) <sub>&#64;Wariorgxd</sub> | **9** | 22 | <sub>Ecuador</sub> |
+| 946 | [Carlos Luis Ortiz García](https://github.com/CLOG-U) <sub>&#64;CLOG-U</sub> | **9** | 21 | <sub>Manta, Ecuador</sub> |
+| 947 | [Mikaela Zurita](https://github.com/mvzurita10) <sub>&#64;mvzurita10</sub> | **9** | 21 | <sub>Quito - Ecuador</sub> |
+| 948 | [mael.az](https://github.com/wanferno) <sub>&#64;wanferno</sub> | **9** | 21 | <sub>Ecuador</sub> |
+| 949 | [Regynald Zambrano](https://github.com/zreyleo) <sub>&#64;zreyleo</sub> | **9** | 21 | <sub>Portoviejo, Ecuador</sub> |
+| 950 | [Centro de Investigación Estadística ERG…](https://github.com/ergostats) <sub>&#64;ergostats</sub> | **9** | 20 | <sub>Quito, Ecuador</sub> |
+| 951 | [Gabriel Monsalve](https://github.com/Gabrieldev-web-coder) <sub>&#64;Gabrieldev-web-coder</sub> | **9** | 20 | <sub>Ecuador &#124; Imbabura - Cotacachi</sub> |
+| 952 | [Aldrin Chavez](https://github.com/aldrinchp) <sub>&#64;aldrinchp</sub> | **9** | 19 | <sub>Montecristi, Manabí, Ecuador</sub> |
+| 953 | [Victor H. Alulema](https://github.com/VAero-Lab) <sub>&#64;VAero-Lab</sub> | **9** | 19 | <sub>Quito</sub> |
+| 954 | [Carlos José Sierra](https://github.com/CarlosJoseSierra) <sub>&#64;CarlosJoseSierra</sub> | **9** | 18 | <sub>Ecuador</sub> |
+| 955 | [Daniela Garcia](https://github.com/dsgarcia8) <sub>&#64;dsgarcia8</sub> | **9** | 18 | <sub>Guayaquil, Ecuador</sub> |
+| 956 | [Edgar Laz](https://github.com/edgarguitarist) <sub>&#64;edgarguitarist</sub> | **9** | 18 | <sub>Guayaquil, Ecuador</sub> |
+| 957 | [Ronald Gualan](https://github.com/rgualan) <sub>&#64;rgualan</sub> | **9** | 18 | <sub>Cuenca-Ecuador</sub> |
+| 958 | [Alexander Cangas](https://github.com/xander06) <sub>&#64;xander06</sub> | **9** | 18 | <sub>IBARRA - ECUADOR</sub> |
+| 959 | [Jacobo-JCA](https://github.com/Jacobo-JCA) <sub>&#64;Jacobo-JCA</sub> | **9** | 16 | <sub>Ecuador</sub> |
+| 960 | [Kristhian Bello](https://github.com/KristhianBello) <sub>&#64;KristhianBello</sub> | **9** | 16 | <sub>Manta &#124;&#124; Ecuador</sub> |
+| 961 | [Nataly Sandoya](https://github.com/nsandoya) <sub>&#64;nsandoya</sub> | **9** | 15 | <sub>Ecuador</sub> |
+| 962 | [Anni](https://github.com/anrosant) <sub>&#64;anrosant</sub> | **9** | 14 | <sub>Ecuador</sub> |
+| 963 | [Bryan Vega Saltos](https://github.com/BryanV475) <sub>&#64;BryanV475</sub> | **9** | 14 | <sub>Quito, Ecuador</sub> |
+| 964 | [Danilo Burbano](https://github.com/danilojsl) <sub>&#64;danilojsl</sub> | **9** | 14 | <sub>Ecuador</sub> |
+| 965 | [Ignacio Manchu](https://github.com/Ignaciomanchu1998) <sub>&#64;Ignaciomanchu1998</sub> | **9** | 14 | <sub>Ecuador</sub> |
+| 966 | [Edwin Boza](https://github.com/ebozag) <sub>&#64;ebozag</sub> | **9** | 13 | <sub>Guayaquil, Ecuador</sub> |
+| 967 | [Euan Williams](https://github.com/euanwho) <sub>&#64;euanwho</sub> | **9** | 13 | <sub>Cuenca, Ecuador</sub> |
+| 968 | [Segundo Mena](https://github.com/samsoft21) <sub>&#64;samsoft21</sub> | **9** | 13 | <sub>santo domingo de los Tsachilas…</sub> |
+| 969 | [Cristian Muñoz](https://github.com/cristiantech) <sub>&#64;cristiantech</sub> | **9** | 12 | <sub>Quito</sub> |
+| 970 | [Edison Coronel](https://github.com/edisoncor) <sub>&#64;edisoncor</sub> | **9** | 12 | <sub>Loja, Ecuador</sub> |
+| 971 | [Fabián Balseca Chávez](https://github.com/fabianbch) <sub>&#64;fabianbch</sub> | **9** | 12 | <sub>Ecuador</sub> |
+| 972 | [Gustavo Totoy](https://github.com/gtotoy) <sub>&#64;gtotoy</sub> | **9** | 12 | <sub>Guayaquil-Ecuador</sub> |
+| 973 | [Luis Paredes](https://github.com/luisprgr) <sub>&#64;luisprgr</sub> | **9** | 12 | <sub>Loja, Ecuador</sub> |
+| 974 | [Mishell Yagual](https://github.com/mdyagual) <sub>&#64;mdyagual</sub> | **9** | 12 | <sub>Ecuador</sub> |
+| 975 | [Edward Pino](https://github.com/edapigo) <sub>&#64;edapigo</sub> | **9** | 11 | <sub>Ecuador</sub> |
+| 976 | [Kimberly Vélez](https://github.com/kimmvb) <sub>&#64;kimmvb</sub> | **9** | 11 | <sub>Ecuador</sub> |
+| 977 | [Carlos Fuentes](https://github.com/educharlie) <sub>&#64;educharlie</sub> | **9** | 10 | <sub>Quito - Ecuador</sub> |
+| 978 | [Joel Paredes](https://github.com/joelwalls) <sub>&#64;joelwalls</sub> | **9** | 10 | <sub>Quito, Ecuador</sub> |
+| 979 | [Jonathan Andres](https://github.com/ksprwhite) <sub>&#64;ksprwhite</sub> | **9** | 10 | <sub>Ecuador</sub> |
+| 980 | [Luis Perugachi](https://github.com/aluissp) <sub>&#64;aluissp</sub> | **9** | 9 | <sub>Ecuador</sub> |
+| 981 | [Elvis Oñate](https://github.com/erozedguy) <sub>&#64;erozedguy</sub> | **9** | 9 | <sub>Ecuador</sub> |
+| 982 | [Carla N. Borja Espinosa](https://github.com/cnborja) <sub>&#64;cnborja</sub> | **9** | 8 | <sub>Cuenca, Ecuador</sub> |
+| 983 | [Neloj](https://github.com/NemuiSen) <sub>&#64;NemuiSen</sub> | **9** | 8 | <sub>Ecuador</sub> |
+| 984 | [Hector Trivino Gonzalez](https://github.com/htrivino20) <sub>&#64;htrivino20</sub> | **9** | 7 | <sub>Guayaquil, Ecuador</sub> |
+| 985 | [Jose Barona](https://github.com/josebarona) <sub>&#64;josebarona</sub> | **9** | 7 | <sub>Guayaquil, Ecuador</sub> |
+| 986 | [Xavier Molina](https://github.com/xAEvi) <sub>&#64;xAEvi</sub> | **9** | 7 | <sub>Ecuador</sub> |
+| 987 | [Invers3](https://github.com/CodeInvers3) <sub>&#64;CodeInvers3</sub> | **9** | 6 | <sub>Ecuador</sub> |
+| 988 | [Daniel Aguilar](https://github.com/DanAg278) <sub>&#64;DanAg278</sub> | **9** | 5 | <sub>Quito, Ecuador</sub> |
+| 989 | [Jose Miguel Ochoa](https://github.com/hcksec21) <sub>&#64;hcksec21</sub> | **9** | 5 | <sub>Quito</sub> |
+| 990 | [Nicolás Díaz](https://github.com/nicolasdiazoff) <sub>&#64;nicolasdiazoff</sub> | **9** | 5 | <sub>Quito - Ecuador</sub> |
+| 991 | [Grupo de investigación en Cloud Computi…](https://github.com/GIHP4C) <sub>&#64;GIHP4C</sub> | **9** | 4 | <sub>Cuenca, Ecuador</sub> |
+| 992 | [LiaRicaurte](https://github.com/LiaRicaurte) <sub>&#64;LiaRicaurte</sub> | **9** | 4 | <sub>Quito, Ecuador</sub> |
+| 993 | [mastercode](https://github.com/masterjack-98) <sub>&#64;masterjack-98</sub> | **9** | 4 | <sub>Quito</sub> |
+| 994 | [Carlos Cuenca](https://github.com/carloscy) <sub>&#64;carloscy</sub> | **9** | 3 | <sub>Ecuador</sub> |
+| 995 | [CARLOS ROVELLO GANDO](https://github.com/Crovello) <sub>&#64;Crovello</sub> | **9** | 3 | <sub>Ecuador</sub> |
+| 996 | [Jonathan Ricardo Proaño Alcívar](https://github.com/parlox) <sub>&#64;parlox</sub> | **9** | 3 | <sub>Quito, Ecuador</sub> |
+| 997 | [Sebastian](https://github.com/SebasLeee) <sub>&#64;SebasLeee</sub> | **9** | 3 | <sub>Ecuador</sub> |
+| 998 | [Sebastián Almeida](https://github.com/sebasalmeidam) <sub>&#64;sebasalmeidam</sub> | **9** | 2 | <sub>Quito, Ecuador</sub> |
+| 999 | [Cesar Loachamin](https://github.com/cesarloachamin) <sub>&#64;cesarloachamin</sub> | **9** | 1 | <sub>Quito - Ecuador</sub> |
+| 1000 | [Elvis Adrián Rosa](https://github.com/elvisrosa) <sub>&#64;elvisrosa</sub> | **9** | 1 | <sub>Ecuador</sub> |
 
 </details>
 

@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/admariner"><img src="https://avatars.githubusercontent.com/u/8210250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admariner"><b>Periklis Papanikolaou</b></a><br><sub>&#64;admariner</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">2,680</td>
 <td><sub>Thessaloniki</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/Noudi03"><img src="https://avatars.githubusercontent.com/u/70983729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noudi03"><b>Eleni Katsimicha</b></a><br><sub>&#64;Noudi03</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">8</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/artemisln"><img src="https://avatars.githubusercontent.com/u/78040142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemisln"><b>Artemis Leonardou</b></a><br><sub>&#64;artemisln</sub></td>
 <td align="right"><b>243</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/c00kiemon5ter"><img src="https://avatars.githubusercontent.com/u/97634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c00kiemon5ter"><b>Ivan Kanakarakis</b></a><br><sub>&#64;c00kiemon5ter</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">76</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -922,10 +922,10 @@
 | 280 | [Andreas Karabetian](https://github.com/adreaskar) <sub>&#64;adreaskar</sub> | **90** | 9 | <sub>Greece</sub> |
 | 281 | [Georgios Soloupis](https://github.com/farmaker47) <sub>&#64;farmaker47</sub> | **89** | 109 | <sub>Greece</sub> |
 | 282 | [DaRk&#95;dOg](https://github.com/boubounokefalos) <sub>&#64;boubounokefalos</sub> | **89** | 12 | <sub>Greece</sub> |
-| 283 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **89** | 7 | <sub>Kavala, Greece</sub> |
-| 284 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
-| 285 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **88** | 37 | <sub>Athens, Greece</sub> |
-| 286 | [Stelios Elaiotrivaris](https://github.com/Vivecstel) <sub>&#64;Vivecstel</sub> | **88** | 9 | <sub>Athens Greece</sub> |
+| 283 | [Stelios Elaiotrivaris](https://github.com/Vivecstel) <sub>&#64;Vivecstel</sub> | **89** | 9 | <sub>Athens Greece</sub> |
+| 284 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **89** | 7 | <sub>Kavala, Greece</sub> |
+| 285 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
+| 286 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **88** | 37 | <sub>Athens, Greece</sub> |
 | 287 | [Tasos Latsas](https://github.com/tlatsas) <sub>&#64;tlatsas</sub> | **87** | 87 | <sub>Greece</sub> |
 | 288 | [DamMarin](https://github.com/DamMarin) <sub>&#64;DamMarin</sub> | **87** | 27 | <sub>Athens, Greece</sub> |
 | 289 | [Damian](https://github.com/dk-raw) <sub>&#64;dk-raw</sub> | **86** | 55 | <sub>Greece</sub> |

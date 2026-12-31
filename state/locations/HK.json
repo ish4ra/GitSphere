@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:28ed5228"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Hong Kong","kind":"users","queue":[{"metric":[0,0],"created":["2016-02-15T11:48:39Z","2017-04-27T13:29:52Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":["2014-12-05T10:07:25Z","2016-02-15T11:48:38Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2012-07-14T06:44:57Z","2014-12-05T10:07:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:44:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:45.746Z","stats":{"splits":57,"leaves":54,"pages":484}},
+"active": {"term":"Hong Kong","kind":"users","queue":[{"metric":[0,0],"created":["2014-12-05T10:07:25Z","2016-02-15T11:48:38Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2012-07-14T06:44:57Z","2014-12-05T10:07:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:44:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:45.746Z","stats":{"splits":57,"leaves":55,"pages":490}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":541,"pages":484,"accounts":22468},
+"stats": {"requests":547,"pages":490,"accounts":22761},
 "updatedAt": "2026-11-23T02:59:45.746Z"
 }

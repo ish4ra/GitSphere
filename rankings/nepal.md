@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>A voice agent for Windows, macOS and Linux. It reads your screen when you ask, takes meeting notes, talks with you and…</sub></td>
-<td align="right"><b>436</b></td>
-<td align="right">53</td>
+<td align="right"><b>435</b></td>
+<td align="right">52</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/dearhive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dearhive/dearflip-js-flipbook"><b>dearhive/dearflip-js-flipbook</b></a><br><sub>DearFlip - 3D FlipBook JS/jQuery Plugin. Create 3D Flipbook or PDF Flipbook using JavaScript / jQuery</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>

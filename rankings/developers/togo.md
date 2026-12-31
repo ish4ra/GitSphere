@@ -746,7 +746,7 @@
 | 112 | [Taas S. Ekpaye](https://github.com/woueziou) <sub>&#64;woueziou</sub> | **14** | 76 | <sub>Lomé</sub> |
 | 113 | [Samtou](https://github.com/AssekoudaSamtou) <sub>&#64;AssekoudaSamtou</sub> | **14** | 73 | <sub>Lomé TOGO</sub> |
 | 114 | [AMEGADJIN Komlan Josue](https://github.com/lepoly-create) <sub>&#64;lepoly-create</sub> | **14** | 68 | <sub>Lomé - Togo</sub> |
-| 115 | [Mazi Essoloani Aleza](https://github.com/MarcelAleza1) <sub>&#64;MarcelAleza1</sub> | **14** | 59 | <sub>Togo</sub> |
+| 115 | [Mazi Essoloani Aleza](https://github.com/MarcelAleza1) <sub>&#64;MarcelAleza1</sub> | **14** | 60 | <sub>Togo</sub> |
 | 116 | [EDOH BEDI Komi Godwin](https://github.com/Godwin-creator) <sub>&#64;Godwin-creator</sub> | **14** | 45 | <sub>Lomé TOGO</sub> |
 | 117 | [TABOUKOUNA Rebecca](https://github.com/DibeRebecca) <sub>&#64;DibeRebecca</sub> | **14** | 35 | <sub>Togo , Africa</sub> |
 | 118 | [Kodjo Touglo](https://github.com/KodjoTouglo) <sub>&#64;KodjoTouglo</sub> | **14** | 29 | <sub>Togo</sub> |

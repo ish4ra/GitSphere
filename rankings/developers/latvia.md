@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/cuu508"><img src="https://avatars.githubusercontent.com/u/661859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuu508"><b>Pēteris Caune</b></a><br><sub>&#64;cuu508</sub></td>
-<td align="right"><b>255</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">45</td>
 <td><sub>Valmiera, Latvia</sub></td>
 </tr>
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 73 of 136 in round 1.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 76 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

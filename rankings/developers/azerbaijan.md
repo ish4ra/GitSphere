@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/ramintaghizada"><img src="https://avatars.githubusercontent.com/u/231239809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramintaghizada"><b>Ramin Taghizada</b></a><br><sub>&#64;ramintaghizada</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">15</td>
+<td align="right"><b>251</b></td>
+<td align="right">14</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GulsenZalova"><img src="https://avatars.githubusercontent.com/u/95272056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulsenZalova"><b>Gülşən Zalova</b></a><br><sub>&#64;GulsenZalova</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">71</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
@@ -777,11 +777,11 @@
 | 143 | [Jalal Manafi](https://github.com/jalalmanafi) <sub>&#64;jalalmanafi</sub> | **67** | 27 | <sub>Azerbaijan,Baku</sub> |
 | 144 | [Nahid Jamalli](https://github.com/NahidJamalli) <sub>&#64;NahidJamalli</sub> | **67** | 24 | <sub>Azerbaijan</sub> |
 | 145 | [Afig Aliyev](https://github.com/AfigAliyev) <sub>&#64;AfigAliyev</sub> | **67** | 8 | <sub>Baku, Azerbaijan</sub> |
-| 146 | [Tuncay](https://github.com/t2ncay) <sub>&#64;t2ncay</sub> | **66** | 52 | <sub>Azerbaijan</sub> |
-| 147 | [Rasif Tağızadə](https://github.com/Rasif-Taghizada) <sub>&#64;Rasif-Taghizada</sub> | **66** | 42 | <sub>Baku, Azerbaijan</sub> |
-| 148 | [Kamal Aghayev](https://github.com/agayev169) <sub>&#64;agayev169</sub> | **66** | 41 | <sub>Baku, Azerbaijan</sub> |
-| 149 | [Rafet Abbasli](https://github.com/RVFET) <sub>&#64;RVFET</sub> | **66** | 27 | <sub>Azerbaijan</sub> |
-| 150 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **66** | 8 | <sub>Lankaran, Azerbaijan</sub> |
+| 146 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **67** | 8 | <sub>Lankaran, Azerbaijan</sub> |
+| 147 | [Tuncay](https://github.com/t2ncay) <sub>&#64;t2ncay</sub> | **66** | 52 | <sub>Azerbaijan</sub> |
+| 148 | [Rasif Tağızadə](https://github.com/Rasif-Taghizada) <sub>&#64;Rasif-Taghizada</sub> | **66** | 42 | <sub>Baku, Azerbaijan</sub> |
+| 149 | [Kamal Aghayev](https://github.com/agayev169) <sub>&#64;agayev169</sub> | **66** | 41 | <sub>Baku, Azerbaijan</sub> |
+| 150 | [Rafet Abbasli](https://github.com/RVFET) <sub>&#64;RVFET</sub> | **66** | 27 | <sub>Azerbaijan</sub> |
 | 151 | [Taleh Rzayev](https://github.com/RzayevTaleh01) <sub>&#64;RzayevTaleh01</sub> | **65** | 53 | <sub>Baku,Azerbaijan</sub> |
 | 152 | [Tural Asgarov](https://github.com/TuralAsgar) <sub>&#64;TuralAsgar</sub> | **65** | 51 | <sub>Azerbaijan</sub> |
 | 153 | [Elchin](https://github.com/elchin-jafar) <sub>&#64;elchin-jafar</sub> | **65** | 36 | <sub>Azerbaijan</sub> |

@@ -38,10 +38,10 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>336,685</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/1024025?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/torvalds"><b>Linus Torvalds</b></a> <sub>&#64;torvalds</sub> | <b>337,091</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5550850?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bradtraversy"><b>Brad Traversy</b></a> <sub>&#64;bradtraversy</sub> | <b>76,859</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,893</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/110953?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/addyosmani"><b>Addy Osmani</b></a> <sub>&#64;addyosmani</sub> | <b>57,293</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/110953?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/addyosmani"><b>Addy Osmani</b></a> <sub>&#64;addyosmani</sub> | <b>57,296</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/58493?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/steipete"><b>Peter Steinberger</b></a> <sub>&#64;steipete</sub> | <b>54,031</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/72895?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/geohot"><b>George Hotz</b></a> <sub>&#64;geohot</sub> | <b>48,351</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/150330?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/getify"><b>Kyle Simpson</b></a> <sub>&#64;getify</sub> | <b>45,539</b> | 🇺🇸 <a href="../developers/united-states.md">United States</a> |
@@ -110,7 +110,7 @@ Every country of North America side by side. Select a count to open that ranking
 | 🇨🇼 <a href="../curacao.md">Curaçao</a> | 🟡 <a href="../curacao.md">100</a> | 952 | 🟢 <a href="../developers/curacao.md">85</a> | 🟢 <a href="../contributors/curacao.md">38</a> |
 | 🇲🇶 <a href="../martinique.md">Martinique</a> | 🟡 <a href="../martinique.md">100</a> | 950 | 🟢 <a href="../developers/martinique.md">186</a> | 🟢 <a href="../contributors/martinique.md">83</a> |
 | 🇦🇬 <a href="../antigua-barbuda.md">Antigua &amp; Barbuda</a> | 🟢 <a href="../antigua-barbuda.md">100</a> | 816 | 🟢 <a href="../developers/antigua-barbuda.md">60</a> | 🟢 <a href="../contributors/antigua-barbuda.md">23</a> |
-| 🇧🇸 <a href="../bahamas.md">Bahamas</a> | 🟡 <a href="../bahamas.md">100</a> | 811 | 🟢 <a href="../developers/bahamas.md">416</a> | 🟢 <a href="../contributors/bahamas.md">118</a> |
+| 🇧🇸 <a href="../bahamas.md">Bahamas</a> | 🟡 <a href="../bahamas.md">100</a> | 812 | 🟢 <a href="../developers/bahamas.md">416</a> | 🟢 <a href="../contributors/bahamas.md">118</a> |
 | 🇧🇶 <a href="../caribbean-netherlands.md">Caribbean Netherlands</a> | 🟢 <a href="../caribbean-netherlands.md">100</a> | 458 | 🟢 <a href="../developers/caribbean-netherlands.md">48</a> | 🟢 <a href="../contributors/caribbean-netherlands.md">11</a> |
 | 🇦🇼 <a href="../aruba.md">Aruba</a> | 🟢 <a href="../aruba.md">100</a> | 393 | 🟢 <a href="../developers/aruba.md">158</a> | 🟢 <a href="../contributors/aruba.md">51</a> |
 | 🇱🇨 <a href="../st-lucia.md">St. Lucia</a> | 🟢 <a href="../st-lucia.md">100</a> | 390 | 🟢 <a href="../developers/st-lucia.md">209</a> | 🟢 <a href="../contributors/st-lucia.md">83</a> |

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/houssenedao"><img src="https://avatars.githubusercontent.com/u/16049399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/houssenedao"><b>Houssene Dao</b></a><br><sub>&#64;houssenedao</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">68</td>
 <td><sub>Côte d&#39;ivoire, Abidjan</sub></td>
 </tr>
@@ -1588,18 +1588,18 @@
 | 930 | [Lionel KOUAKOU](https://github.com/Casper225) <sub>&#64;Casper225</sub> | **1** | 5 | <sub>abidjan</sub> |
 | 931 | [C1m&#64;w1lls](https://github.com/Cimawills) <sub>&#64;Cimawills</sub> | **1** | 5 | <sub>Abidjan Côte d&#39;Ivoire</sub> |
 | 932 | [claude-doumy](https://github.com/claude-doumy) <sub>&#64;claude-doumy</sub> | **1** | 5 | <sub>Abobo sogéfia , Abidjan , côte…</sub> |
-| 933 | [Kouadio Felix](https://github.com/felixcoder08) <sub>&#64;felixcoder08</sub> | **1** | 5 | <sub>Côte d&#39;ivoire</sub> |
-| 934 | [Malick Coulibaly](https://github.com/MalickCool) <sub>&#64;MalickCool</sub> | **1** | 5 | <sub>Abidjan</sub> |
-| 935 | [Ousmane Iboun Coulibaly Maiga](https://github.com/ousmanecoulibaly) <sub>&#64;ousmanecoulibaly</sub> | **1** | 5 | <sub>Abidjan</sub> |
-| 936 | [BEUGRE](https://github.com/shadowgarden-123) <sub>&#64;shadowgarden-123</sub> | **1** | 5 | <sub>côte d&#39;ivoire</sub> |
-| 937 | [sicadevd](https://github.com/SICADEVD) <sub>&#64;SICADEVD</sub> | **1** | 5 | <sub>Abidjan</sub> |
-| 938 | [AJMAN Hadjiboudine](https://github.com/ajmanhdjj) <sub>&#64;ajmanhdjj</sub> | **1** | 4 | <sub>Abidjan 🇨🇮</sub> |
-| 939 | [Saint-Blanc Amani](https://github.com/amani12saint) <sub>&#64;amani12saint</sub> | **1** | 4 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
-| 940 | [DJERE](https://github.com/COULDEV) <sub>&#64;COULDEV</sub> | **1** | 4 | <sub>Côte d&#39;Ivoire</sub> |
-| 941 | [Dannick Edoukou](https://github.com/dannick-edoukou) <sub>&#64;dannick-edoukou</sub> | **1** | 4 | <sub>Abidjan, Yopougon</sub> |
-| 942 | [Delvas](https://github.com/Delvas) <sub>&#64;Delvas</sub> | **1** | 4 | <sub>Abidjan, Cocody</sub> |
-| 943 | [KOFFI KOUASSI FABRICE](https://github.com/DevKKF) <sub>&#64;DevKKF</sub> | **1** | 4 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 944 | [EYRAM ELIEL](https://github.com/devsnipper) <sub>&#64;devsnipper</sub> | **1** | 4 | <sub>Abidjan</sub> |
+| 933 | [EYRAM ELIEL](https://github.com/devsnipper) <sub>&#64;devsnipper</sub> | **1** | 5 | <sub>Abidjan</sub> |
+| 934 | [Kouadio Felix](https://github.com/felixcoder08) <sub>&#64;felixcoder08</sub> | **1** | 5 | <sub>Côte d&#39;ivoire</sub> |
+| 935 | [Malick Coulibaly](https://github.com/MalickCool) <sub>&#64;MalickCool</sub> | **1** | 5 | <sub>Abidjan</sub> |
+| 936 | [Ousmane Iboun Coulibaly Maiga](https://github.com/ousmanecoulibaly) <sub>&#64;ousmanecoulibaly</sub> | **1** | 5 | <sub>Abidjan</sub> |
+| 937 | [BEUGRE](https://github.com/shadowgarden-123) <sub>&#64;shadowgarden-123</sub> | **1** | 5 | <sub>côte d&#39;ivoire</sub> |
+| 938 | [sicadevd](https://github.com/SICADEVD) <sub>&#64;SICADEVD</sub> | **1** | 5 | <sub>Abidjan</sub> |
+| 939 | [AJMAN Hadjiboudine](https://github.com/ajmanhdjj) <sub>&#64;ajmanhdjj</sub> | **1** | 4 | <sub>Abidjan 🇨🇮</sub> |
+| 940 | [Saint-Blanc Amani](https://github.com/amani12saint) <sub>&#64;amani12saint</sub> | **1** | 4 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
+| 941 | [DJERE](https://github.com/COULDEV) <sub>&#64;COULDEV</sub> | **1** | 4 | <sub>Côte d&#39;Ivoire</sub> |
+| 942 | [Dannick Edoukou](https://github.com/dannick-edoukou) <sub>&#64;dannick-edoukou</sub> | **1** | 4 | <sub>Abidjan, Yopougon</sub> |
+| 943 | [Delvas](https://github.com/Delvas) <sub>&#64;Delvas</sub> | **1** | 4 | <sub>Abidjan, Cocody</sub> |
+| 944 | [KOFFI KOUASSI FABRICE](https://github.com/DevKKF) <sub>&#64;DevKKF</sub> | **1** | 4 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 945 | [G.Axel](https://github.com/Doflamingo2054) <sub>&#64;Doflamingo2054</sub> | **1** | 4 | <sub>Abidjan</sub> |
 | 946 | [DYLCORP](https://github.com/dylcorp89) <sub>&#64;dylcorp89</sub> | **1** | 4 | <sub>ABIDJAN</sub> |
 | 947 | [Ojoawo olufemi koua timothée](https://github.com/femiojoawo) <sub>&#64;femiojoawo</sub> | **1** | 4 | <sub>Côte d&#39;Ivoire</sub> |

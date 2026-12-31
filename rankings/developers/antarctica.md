@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><a href="https://github.com/PicasoTheDeal"><img src="https://avatars.githubusercontent.com/u/85729145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a><br><sub>&#64;PicasoTheDeal</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">25</td>
+<td align="right">23</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -958,13 +958,13 @@
 | 316 | [Team-Radium](https://github.com/RadiumBot) <sub>&#64;RadiumBot</sub> | **2** | 11 | <sub>Antarctica</sub> |
 | 317 | [Ian](https://github.com/veridiandeltas) <sub>&#64;veridiandeltas</sub> | **2** | 10 | <sub>antarctica</sub> |
 | 318 | [Anikage](https://github.com/Anikage-Group) <sub>&#64;Anikage-Group</sub> | **2** | 9 | <sub>Antarctica</sub> |
-| 319 | [OSS Polar Bear](https://github.com/oss-polar-bear) <sub>&#64;oss-polar-bear</sub> | **2** | 9 | <sub>Antarctica</sub> |
-| 320 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **2** | 9 | <sub>Antarctica</sub> |
-| 321 | [Archer Fabling](https://github.com/Archie4575) <sub>&#64;Archie4575</sub> | **2** | 8 | <sub>Antarctica</sub> |
-| 322 | [probNotYou](https://github.com/Culasian) <sub>&#64;Culasian</sub> | **2** | 8 | <sub>Antarctica</sub> |
-| 323 | [Muhammad Ammar Faisal](https://github.com/Dhoru) <sub>&#64;Dhoru</sub> | **2** | 8 | <sub>Antarctica</sub> |
-| 324 | [Marc Stremciuc](https://github.com/InstantiatedHeartbreak) <sub>&#64;InstantiatedHeartbreak</sub> | **2** | 8 | <sub>Antarctica</sub> |
-| 325 | [OkBruh](https://github.com/OkBruh) <sub>&#64;OkBruh</sub> | **2** | 8 | <sub>antarctica</sub> |
+| 319 | [OkBruh](https://github.com/OkBruh) <sub>&#64;OkBruh</sub> | **2** | 9 | <sub>antarctica</sub> |
+| 320 | [OSS Polar Bear](https://github.com/oss-polar-bear) <sub>&#64;oss-polar-bear</sub> | **2** | 9 | <sub>Antarctica</sub> |
+| 321 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **2** | 9 | <sub>Antarctica</sub> |
+| 322 | [Archer Fabling](https://github.com/Archie4575) <sub>&#64;Archie4575</sub> | **2** | 8 | <sub>Antarctica</sub> |
+| 323 | [probNotYou](https://github.com/Culasian) <sub>&#64;Culasian</sub> | **2** | 8 | <sub>Antarctica</sub> |
+| 324 | [Muhammad Ammar Faisal](https://github.com/Dhoru) <sub>&#64;Dhoru</sub> | **2** | 8 | <sub>Antarctica</sub> |
+| 325 | [Marc Stremciuc](https://github.com/InstantiatedHeartbreak) <sub>&#64;InstantiatedHeartbreak</sub> | **2** | 8 | <sub>Antarctica</sub> |
 | 326 | [penguin3301](https://github.com/penguin3301) <sub>&#64;penguin3301</sub> | **2** | 8 | <sub>Antarctica</sub> |
 | 327 | [Surillya](https://github.com/Surillya) <sub>&#64;Surillya</sub> | **2** | 8 | <sub>Antarctica</sub> |
 | 328 | [Dean&#95;05](https://github.com/deanAirre) <sub>&#64;deanAirre</sub> | **2** | 7 | <sub>Antarctica</sub> |

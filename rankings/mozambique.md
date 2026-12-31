@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/KevenGoncalves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevenGoncalves/lig"><b>KevenGoncalves/lig</b></a><br><sub>IDE-style autocomplete for your terminal on macOS, Linux and Windows.</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
@@ -740,7 +740,7 @@
 | Python | 8 | █████▉ | 680 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | No language detected | 8 | █████▉ | 171 | #20 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Java | 8 | █████▉ | 143 | #26 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |
-| Rust | 4 | ██▉ | 483 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
+| Rust | 4 | ██▉ | 484 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
 | C# | 3 | ██▏ | 192 | #5 <a href="https://github.com/kezerocom/Netly">kezerocom/Netly</a> |
 | Kotlin | 3 | ██▏ | 67 | #27 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |
 | Dart | 3 | ██▏ | 48 | #48 <a href="https://github.com/realrgt/mpesa_sdk_dart">realrgt/mpesa&#95;sdk&#95;dart</a> |

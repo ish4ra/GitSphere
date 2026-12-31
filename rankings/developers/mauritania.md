@@ -171,66 +171,66 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/sidimo-hamed"><img src="https://avatars.githubusercontent.com/u/124640711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidimo-hamed"><b>Sidi Mohamed</b></a><br><sub>&#64;sidimo-hamed</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">15</td>
-<td><sub>Mauritanie,Nouakchott</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/sidielmoctar"><img src="https://avatars.githubusercontent.com/u/8353520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidielmoctar"><b>Abderrahman CHEIKH AHMEDOU</b></a><br><sub>&#64;sidielmoctar</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">43</td>
 <td><sub>Mauritania/ Nouakchott</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Mohamed-Beirouk"><img src="https://avatars.githubusercontent.com/u/77806015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Beirouk"><b>Mohamed Mohamed Beirouk</b></a><br><sub>&#64;Mohamed-Beirouk</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">30</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/mbareck7"><img src="https://avatars.githubusercontent.com/u/23238771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbareck7"><b>mbar3ck7</b></a><br><sub>&#64;mbareck7</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">24</td>
 <td><sub>Mauritania, Nouakchott</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Muhammed-OTP"><img src="https://avatars.githubusercontent.com/u/178204920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammed-OTP"><b>Muhammed Salem Atigh</b></a><br><sub>&#64;Muhammed-OTP</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">23</td>
 <td><sub>Nouakchott</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/bechir"><img src="https://avatars.githubusercontent.com/u/13308700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bechir"><b>Bechir Ba</b></a><br><sub>&#64;bechir</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">40</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/HousseinSA"><img src="https://avatars.githubusercontent.com/u/96076240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HousseinSA"><b>Hussein Sedoum</b></a><br><sub>&#64;HousseinSA</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">55</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/rajelmn"><img src="https://avatars.githubusercontent.com/u/139687519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajelmn"><b>ra&#95;mn</b></a><br><sub>&#64;rajelmn</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
 <td><sub>mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/SmellyArmure"><img src="https://avatars.githubusercontent.com/u/46225092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SmellyArmure"><b>Maryse MULLER</b></a><br><sub>&#64;SmellyArmure</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">16</td>
 <td><sub>Nouakchott (Mauritania)</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/sidimo-hamed"><img src="https://avatars.githubusercontent.com/u/124640711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidimo-hamed"><b>Sidi Mohamed</b></a><br><sub>&#64;sidimo-hamed</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">15</td>
+<td><sub>Mauritanie,Nouakchott</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1124,7 +1124,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Nouakchott | 185 | ████████ | #5 <a href="https://github.com/Ziyadsk">&#64;Ziyadsk</a> |
-| Mauritanie | 53 | ██▎ | #22 <a href="https://github.com/sidimo-hamed">&#64;sidimo-hamed</a> |
+| Mauritanie | 53 | ██▎ | #30 <a href="https://github.com/sidimo-hamed">&#64;sidimo-hamed</a> |
 | Nouakchott-Mauritania | 13 | ▌ | #38 <a href="https://github.com/Zoubeir7">&#64;Zoubeir7</a> |
 | Nouakchott - Mauritania | 9 | ▍ | #48 <a href="https://github.com/medbbh">&#64;medbbh</a> |
 | Nouakchott-Mauritanie | 8 | ▍ | #77 <a href="https://github.com/Th3-attacker">&#64;Th3-attacker</a> |

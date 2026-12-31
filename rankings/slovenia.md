@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/jure.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jure/webphysics"><b>jure/webphysics</b></a><br><sub>WebGPU physics engine based on the AVBD solver</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>

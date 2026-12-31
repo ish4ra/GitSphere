@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Nedomas"><img src="https://avatars.githubusercontent.com/u/1877286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedomas"><b>Domas Bitvinskas</b></a><br><sub>&#64;Nedomas</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">204</td>
 <td><sub>Lithuania</sub></td>
 </tr>
@@ -1329,7 +1329,7 @@
 | 679 | [rokas tamosiunas](https://github.com/trokas) <sub>&#64;trokas</sub> | **13** | 29 | <sub>Lithuania</sub> |
 | 680 | [Deividas Strioga](https://github.com/deividasstr) <sub>&#64;deividasstr</sub> | **13** | 26 | <sub>Vilnius, Lithuania</sub> |
 | 681 | [Kestutis Kurienius](https://github.com/KurKestutis) <sub>&#64;KurKestutis</sub> | **13** | 23 | <sub>Vilnius, Lithuania</sub> |
-| 682 | [Arnas Pecelis](https://github.com/arnasledev) <sub>&#64;arnasledev</sub> | **13** | 21 | <sub>Vilnius, Lietuva</sub> |
+| 682 | [Arnas Pecelis](https://github.com/arnasledev) <sub>&#64;arnasledev</sub> | **13** | 22 | <sub>Vilnius, Lietuva</sub> |
 | 683 | [Tomas Bartkus](https://github.com/SteelzZ) <sub>&#64;SteelzZ</sub> | **13** | 16 | <sub>Lithuania</sub> |
 | 684 | [Lukas](https://github.com/Dambre) <sub>&#64;Dambre</sub> | **13** | 15 | <sub>Lithuania</sub> |
 | 685 | [hal9000cc](https://github.com/hal9000cc) <sub>&#64;hal9000cc</sub> | **13** | 15 | <sub>Vilnius, Lithuania</sub> |

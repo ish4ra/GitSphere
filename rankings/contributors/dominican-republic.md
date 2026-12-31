@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/eburgos"><img src="https://avatars.githubusercontent.com/u/1979280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eburgos"><b>Eduardo Burgos</b></a><br><sub>&#64;eburgos · 53 followers</sub></td>
-<td align="right"><b>4,461</b></td>
-<td align="right">3,511</td>
-<td align="right">949</td>
+<td align="right"><b>4,586</b></td>
+<td align="right">3,627</td>
+<td align="right">958</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -959,8 +959,8 @@
 | 123 | [David Lafontant](https://github.com/david-lafontant) <sub>&#64;david-lafontant</sub> | **459** | 424 | 23 | 0 | 0 |
 | 124 | [Jorge Acosta](https://github.com/JLAcostaEC) <sub>&#64;JLAcostaEC</sub> | **454** | 241 | 104 | 1 | 99 |
 | 125 | [Luis A.Tavarez 🇩🇴](https://github.com/uppy19d0) <sub>&#64;uppy19d0</sub> | **449** | 347 | 80 | 6 | 0 |
-| 126 | [Emilio Méndez](https://github.com/emilioCode) <sub>&#64;emilioCode</sub> | **448** | 344 | 98 | 0 | 0 |
-| 127 | [Amelia](https://github.com/amycatgirl) <sub>&#64;amycatgirl</sub> | **448** | 221 | 105 | 57 | 54 |
+| 126 | [Amelia](https://github.com/amycatgirl) <sub>&#64;amycatgirl</sub> | **449** | 226 | 103 | 57 | 52 |
+| 127 | [Emilio Méndez](https://github.com/emilioCode) <sub>&#64;emilioCode</sub> | **448** | 344 | 98 | 0 | 0 |
 | 128 | [Gregory Cabral De Los Santos](https://github.com/Gr3gorywolf) <sub>&#64;Gr3gorywolf</sub> | **436** | 429 | 0 | 0 | 1 |
 | 129 | [Sebastian Vargas](https://github.com/Szxro) <sub>&#64;Szxro</sub> | **436** | 379 | 44 | 0 | 9 |
 | 130 | [Fraimer](https://github.com/fraimerdev) <sub>&#64;fraimerdev</sub> | **432** | 411 | 18 | 0 | 0 |
@@ -1020,7 +1020,7 @@
 | 184 | [Aneudy Minier](https://github.com/aminier06) <sub>&#64;aminier06</sub> | **290** | 275 | 0 | 0 | 0 |
 | 185 | [Elvis G. Batista](https://github.com/Kakuhiry) <sub>&#64;Kakuhiry</sub> | **289** | 280 | 9 | 0 | 0 |
 | 186 | [Jamil](https://github.com/Jam1ll) <sub>&#64;Jam1ll</sub> | **289** | 260 | 9 | 1 | 0 |
-| 187 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **289** | 219 | 30 | 3 | 12 |
+| 187 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **289** | 217 | 31 | 4 | 12 |
 | 188 | [Gilberto Enmanuel Rojas Badia](https://github.com/gilerojas) <sub>&#64;gilerojas</sub> | **284** | 275 | 0 | 0 | 0 |
 | 189 | [Fermin Perdomo](https://github.com/masterfermin02) <sub>&#64;masterfermin02</sub> | **282** | 232 | 35 | 0 | 0 |
 | 190 | [Heydi García Sánchez](https://github.com/CourantLuna) <sub>&#64;CourantLuna</sub> | **280** | 275 | 0 | 0 | 0 |
@@ -1211,9 +1211,9 @@
 | 367 | [Ivan Vison](https://github.com/ivanvison) <sub>&#64;ivanvison</sub> | **104** | 45 | 31 | 0 | 26 |
 | 368 | [Luis Ventura](https://github.com/luisvent) <sub>&#64;luisvent</sub> | **103** | 97 | 1 | 0 | 0 |
 | 369 | [Peter Ferreras](https://github.com/PeterFerreras) <sub>&#64;PeterFerreras</sub> | **103** | 89 | 6 | 0 | 0 |
-| 370 | [Jorge Massih](https://github.com/plusiv) <sub>&#64;plusiv</sub> | **103** | 70 | 16 | 6 | 0 |
-| 371 | [Nahum Santana](https://github.com/LordFitoi) <sub>&#64;LordFitoi</sub> | **102** | 100 | 1 | 0 | 0 |
-| 372 | [Joe Nilson](https://github.com/joenilson) <sub>&#64;joenilson</sub> | **102** | 86 | 3 | 11 | 0 |
+| 370 | [Joe Nilson](https://github.com/joenilson) <sub>&#64;joenilson</sub> | **103** | 87 | 3 | 11 | 0 |
+| 371 | [Jorge Massih](https://github.com/plusiv) <sub>&#64;plusiv</sub> | **103** | 70 | 16 | 6 | 0 |
+| 372 | [Nahum Santana](https://github.com/LordFitoi) <sub>&#64;LordFitoi</sub> | **102** | 100 | 1 | 0 | 0 |
 | 373 | [Rodolfo Rodriguez Girbes](https://github.com/OctAg0nO) <sub>&#64;OctAg0nO</sub> | **102** | 0 | 1 | 0 | 0 |
 | 374 | [Michael Fermin](https://github.com/ninjacksnake) <sub>&#64;ninjacksnake</sub> | **101** | 82 | 13 | 1 | 0 |
 | 375 | [Armando Diaz Silverio](https://github.com/godrulla) <sub>&#64;godrulla</sub> | **101** | 78 | 0 | 0 | 1 |
@@ -1873,7 +1873,7 @@
 | 🥉 | [Max Castro](https://github.com/kaioken) <sub>&#64;kaioken</sub> | **2,913** | #5 |
 | 4 | [Dr. Arisnachy Gómez Díaz](https://github.com/arisnachy) <sub>&#64;arisnachy</sub> | **2,897** | #3 |
 | 5 | [Adel Rodríguez](https://github.com/adelrodriguez) <sub>&#64;adelrodriguez</sub> | **1,234** | #13 |
-| 6 | [Eduardo Burgos](https://github.com/eburgos) <sub>&#64;eburgos</sub> | **949** | #9 |
+| 6 | [Eduardo Burgos](https://github.com/eburgos) <sub>&#64;eburgos</sub> | **958** | #9 |
 | 7 | [James Pichardo](https://github.com/ubercylon8) <sub>&#64;ubercylon8</sub> | **922** | #7 |
 | 8 | [Cervantes Hernandez](https://github.com/cervantesh) <sub>&#64;cervantesh</sub> | **839** | #10 |
 | 9 | [Frederick Peñalo](https://github.com/FredPeal) <sub>&#64;FredPeal</sub> | **767** | #25 |

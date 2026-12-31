@@ -252,7 +252,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 16 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 100 | 6.0k | <sub>cake-tech/cake&#95;wallet · ★ 2.1k</sub> |
 | 17 | 🇨🇺 [Cuba](./cuba.md) | 🟡 100 | 4.9k | <sub>swl-x/MystiQ · ★ 596</sub> |
 | 18 | 🇭🇳 [Honduras](./honduras.md) | 🟡 100 | 4.8k | <sub>Siumauricio/rippleui · ★ 1.0k</sub> |
-| 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 413</sub> |
+| 19 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 100 | 4.5k | <sub>miaru3d/FacebookBot · ★ 414</sub> |
 | 20 | 🇧🇧 [Barbados](./barbados.md) | 🟡 100 | 4.0k | <sub>kaku2015/ColorfulNews · ★ 1.3k</sub> |
 | 21 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
@@ -260,7 +260,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 952 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
 | 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 950 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
-| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 811 | <sub>XileHUD/poe&#95;overlay · ★ 154</sub> |
+| 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 812 | <sub>XileHUD/poe&#95;overlay · ★ 155</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 805 | <sub>astros3x/Astri · ★ 132</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 458 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 393 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 123</sub> |
@@ -306,7 +306,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 1 | 🇦🇺 [Australia](./australia.md) | 🟢 100 | 1.4M | <sub>jesseduffield/lazygit · ★ 85k</sub> |
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟢 100 | 394k | <sub>portainer/portainer · ★ 39k</sub> |
 | 3 | 🇦🇸 [American Samoa](./american-samoa.md) | 🟡 100 | 41k | <sub>neoclide/coc.nvim · ★ 25k</sub> |
-| 4 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 100 | 8.8k | <sub>hashgraph-online/awesome-codex-plug… · ★ 1.8k</sub> |
+| 4 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟡 100 | 9.2k | <sub>hashgraph-online/awesome-codex-plug… · ★ 1.8k</sub> |
 | 5 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟢 100 | 3.0k | <sub>MateriiApps/OpenCord · ★ 1.3k</sub> |
 | 6 | 🇫🇯 [Fiji](./fiji.md) | 🟡 100 | 2.6k | <sub>mucsbr/ppt-agent-workflow-san · ★ 661</sub> |
 | 7 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟡 100 | 2.3k | <sub>darwiin/yaac-another-awesome-cv · ★ 1.1k</sub> |

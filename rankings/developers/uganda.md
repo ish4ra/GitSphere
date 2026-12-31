@@ -904,20 +904,20 @@
 | 262 | [Silver Walusimbi](https://github.com/swalusimbi) <sub>&#64;swalusimbi</sub> | **38** | 53 | <sub>Kampala</sub> |
 | 263 | [Hana Debay Alemayehu](https://github.com/HanaDebay) <sub>&#64;HanaDebay</sub> | **38** | 38 | <sub>Kampala, Uganda</sub> |
 | 264 | [Jonathan Rukundo](https://github.com/jrukundo256) <sub>&#64;jrukundo256</sub> | **38** | 34 | <sub>Kampala, Uganda</sub> |
-| 265 | [Lubega Mark](https://github.com/lubegamark) <sub>&#64;lubegamark</sub> | **38** | 25 | <sub>Kampala</sub> |
-| 266 | [Francois18](https://github.com/Francois18) <sub>&#64;Francois18</sub> | **38** | 15 | <sub>Uganda,Kampala</sub> |
-| 267 | [Ayikanying](https://github.com/Ayikanying-ux) <sub>&#64;Ayikanying-ux</sub> | **37** | 102 | <sub>Uganda</sub> |
-| 268 | [Alfred Okedi](https://github.com/okedialf) <sub>&#64;okedialf</sub> | **37** | 101 | <sub>Uganda, Kampala</sub> |
-| 269 | [Ismail mayito](https://github.com/ismayito) <sub>&#64;ismayito</sub> | **37** | 76 | <sub>Kampala -Uganda</sub> |
-| 270 | [Aliddeki Mulindwa Bryan](https://github.com/baliddeki) <sub>&#64;baliddeki</sub> | **37** | 48 | <sub>Kampala, Uganda</sub> |
-| 271 | [Martin Anderson](https://github.com/martinmyname) <sub>&#64;martinmyname</sub> | **37** | 47 | <sub>Kampala Uganda</sub> |
-| 272 | [SAMUEL DOUGLAS OTHIENO](https://github.com/Samuel-othieno) <sub>&#64;Samuel-othieno</sub> | **37** | 15 | <sub>Kampala Uganda</sub> |
-| 273 | [Scott Businge](https://github.com/scott45) <sub>&#64;scott45</sub> | **36** | 214 | <sub>Kampala, Uganda</sub> |
-| 274 | [Mugume Twinamatsiko Atwine](https://github.com/atwine) <sub>&#64;atwine</sub> | **36** | 171 | <sub>Kampala, Uganda.</sub> |
-| 275 | [Nageri.Cedric](https://github.com/NAGERI) <sub>&#64;NAGERI</sub> | **36** | 90 | <sub>Kampala</sub> |
-| 276 | [Daniel](https://github.com/danielburongu) <sub>&#64;danielburongu</sub> | **36** | 64 | <sub>Kampala</sub> |
-| 277 | [Amka](https://github.com/mke2111) <sub>&#64;mke2111</sub> | **36** | 36 | <sub>Uganda</sub> |
-| 278 | [Ashaba Aheebwa Albert](https://github.com/TrippleA-Ashaba) <sub>&#64;TrippleA-Ashaba</sub> | **36** | 32 | <sub>Uganda</sub> |
+| 265 | [Ashaba Aheebwa Albert](https://github.com/TrippleA-Ashaba) <sub>&#64;TrippleA-Ashaba</sub> | **38** | 32 | <sub>Uganda</sub> |
+| 266 | [Lubega Mark](https://github.com/lubegamark) <sub>&#64;lubegamark</sub> | **38** | 25 | <sub>Kampala</sub> |
+| 267 | [Francois18](https://github.com/Francois18) <sub>&#64;Francois18</sub> | **38** | 15 | <sub>Uganda,Kampala</sub> |
+| 268 | [Ayikanying](https://github.com/Ayikanying-ux) <sub>&#64;Ayikanying-ux</sub> | **37** | 102 | <sub>Uganda</sub> |
+| 269 | [Alfred Okedi](https://github.com/okedialf) <sub>&#64;okedialf</sub> | **37** | 101 | <sub>Uganda, Kampala</sub> |
+| 270 | [Ismail mayito](https://github.com/ismayito) <sub>&#64;ismayito</sub> | **37** | 76 | <sub>Kampala -Uganda</sub> |
+| 271 | [Aliddeki Mulindwa Bryan](https://github.com/baliddeki) <sub>&#64;baliddeki</sub> | **37** | 48 | <sub>Kampala, Uganda</sub> |
+| 272 | [Martin Anderson](https://github.com/martinmyname) <sub>&#64;martinmyname</sub> | **37** | 47 | <sub>Kampala Uganda</sub> |
+| 273 | [SAMUEL DOUGLAS OTHIENO](https://github.com/Samuel-othieno) <sub>&#64;Samuel-othieno</sub> | **37** | 15 | <sub>Kampala Uganda</sub> |
+| 274 | [Scott Businge](https://github.com/scott45) <sub>&#64;scott45</sub> | **36** | 214 | <sub>Kampala, Uganda</sub> |
+| 275 | [Mugume Twinamatsiko Atwine](https://github.com/atwine) <sub>&#64;atwine</sub> | **36** | 171 | <sub>Kampala, Uganda.</sub> |
+| 276 | [Nageri.Cedric](https://github.com/NAGERI) <sub>&#64;NAGERI</sub> | **36** | 90 | <sub>Kampala</sub> |
+| 277 | [Daniel](https://github.com/danielburongu) <sub>&#64;danielburongu</sub> | **36** | 64 | <sub>Kampala</sub> |
+| 278 | [Amka](https://github.com/mke2111) <sub>&#64;mke2111</sub> | **36** | 36 | <sub>Uganda</sub> |
 | 279 | [Kobumanzi Trishia](https://github.com/Trishia-K) <sub>&#64;Trishia-K</sub> | **36** | 27 | <sub>Uganda</sub> |
 | 280 | [Julius Basiima](https://github.com/basiima) <sub>&#64;basiima</sub> | **36** | 17 | <sub>Uganda</sub> |
 | 281 | [Matthew Asiimwe](https://github.com/Matt-707) <sub>&#64;Matt-707</sub> | **36** | 12 | <sub>Uganda</sub> |

@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">515</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Posh-SecMod"><b>darkoperator/Posh-SecMod</b></a><br><sub>PowerShell Module with Security cmdlets for security work</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">87</td>
 <td>PowerShell</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>441</b></td>
-<td align="right">513</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">26</td>

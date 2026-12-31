@@ -179,12 +179,12 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/Hronom"><img src="https://avatars.githubusercontent.com/u/429993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hronom"><b>Yevhen Tienkaiev</b></a><br><sub>&#64;Hronom · 40 followers</sub></td>
-<td align="right"><b>4,687</b></td>
-<td align="right">2,834</td>
-<td align="right">1,655</td>
-<td align="right">2</td>
-<td align="right">171</td>
+<td><a href="https://github.com/Hronom"><img src="https://avatars.githubusercontent.com/u/429993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hronom"><b>Yevhen Tienkaiev</b></a><br><sub>&#64;Hronom · 39 followers</sub></td>
+<td align="right"><b>4,803</b></td>
+<td align="right">2,891</td>
+<td align="right">1,714</td>
+<td align="right">1</td>
+<td align="right">172</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1371,14 +1371,14 @@
 | 519 | [a13ks3y](https://github.com/a13ks3y) <sub>&#64;a13ks3y</sub> | **144** | 138 | 1 | 0 | 0 |
 | 520 | [Andrew Shevchenko](https://github.com/MjHead) <sub>&#64;MjHead</sub> | **144** | 97 | 8 | 0 | 30 |
 | 521 | [AndrewMaksimchuk](https://github.com/AndrewMaksimchuk) <sub>&#64;AndrewMaksimchuk</sub> | **142** | 99 | 0 | 0 | 39 |
-| 522 | [Artur](https://github.com/arturboyun) <sub>&#64;arturboyun</sub> | **141** | 104 | 18 | 1 | 2 |
-| 523 | [Alexander](https://github.com/YaAlex3) <sub>&#64;YaAlex3</sub> | **140** | 133 | 0 | 0 | 0 |
-| 524 | [Roman Koshchei](https://github.com/roman-koshchei) <sub>&#64;roman-koshchei</sub> | **140** | 104 | 14 | 2 | 5 |
-| 525 | [Oleksandr](https://github.com/Skydev0h) <sub>&#64;Skydev0h</sub> | **140** | 91 | 19 | 8 | 7 |
-| 526 | [Vladislav Herasymenko](https://github.com/ifeelBALANCED) <sub>&#64;ifeelBALANCED</sub> | **140** | 83 | 40 | 0 | 0 |
-| 527 | [Peter Kulko](https://github.com/peterkulko) <sub>&#64;peterkulko</sub> | **139** | 76 | 21 | 17 | 15 |
-| 528 | [Denys Denysov](https://github.com/denji) <sub>&#64;denji</sub> | **138** | 61 | 10 | 1 | 3 |
-| 529 | [Oleksandr Butrym](https://github.com/AButrym) <sub>&#64;AButrym</sub> | **137** | 108 | 1 | 0 | 0 |
+| 522 | [Oleksandr Butrym](https://github.com/AButrym) <sub>&#64;AButrym</sub> | **141** | 111 | 1 | 0 | 0 |
+| 523 | [Artur](https://github.com/arturboyun) <sub>&#64;arturboyun</sub> | **141** | 104 | 18 | 1 | 2 |
+| 524 | [Alexander](https://github.com/YaAlex3) <sub>&#64;YaAlex3</sub> | **140** | 133 | 0 | 0 | 0 |
+| 525 | [Roman Koshchei](https://github.com/roman-koshchei) <sub>&#64;roman-koshchei</sub> | **140** | 104 | 14 | 2 | 5 |
+| 526 | [Oleksandr](https://github.com/Skydev0h) <sub>&#64;Skydev0h</sub> | **140** | 91 | 19 | 8 | 7 |
+| 527 | [Vladislav Herasymenko](https://github.com/ifeelBALANCED) <sub>&#64;ifeelBALANCED</sub> | **140** | 83 | 40 | 0 | 0 |
+| 528 | [Peter Kulko](https://github.com/peterkulko) <sub>&#64;peterkulko</sub> | **139** | 76 | 21 | 17 | 15 |
+| 529 | [Denys Denysov](https://github.com/denji) <sub>&#64;denji</sub> | **138** | 61 | 10 | 1 | 3 |
 | 530 | [Shmaraiev Oleksandr](https://github.com/artaleks9) <sub>&#64;artaleks9</sub> | **137** | 33 | 32 | 65 | 6 |
 | 531 | [Sviatoslav Holovin](https://github.com/GGsmou) <sub>&#64;GGsmou</sub> | **135** | 135 | 0 | 0 | 0 |
 | 532 | [Andrew Motko](https://github.com/AM1007) <sub>&#64;AM1007</sub> | **134** | 103 | 21 | 0 | 0 |
@@ -1872,7 +1872,7 @@
 | 🥈 | [avatarsd](https://github.com/AvatarSD) <sub>&#64;AvatarSD</sub> | **2,141** | #4 |
 | 🥉 | [Adam B.](https://github.com/adambenhassen) <sub>&#64;adambenhassen</sub> | **2,056** | #15 |
 | 4 | [Arthur Tkachenko](https://github.com/atherdon) <sub>&#64;atherdon</sub> | **1,893** | #3 |
-| 5 | [Yevhen Tienkaiev](https://github.com/Hronom) <sub>&#64;Hronom</sub> | **1,655** | #18 |
+| 5 | [Yevhen Tienkaiev](https://github.com/Hronom) <sub>&#64;Hronom</sub> | **1,714** | #18 |
 | 6 | [Serhii Kulykov](https://github.com/web-padawan) <sub>&#64;web-padawan</sub> | **1,498** | #10 |
 | 7 | [Sergiy Kulanov](https://github.com/SergK) <sub>&#64;SergK</sub> | **1,217** | #23 |
 | 8 | [Maievskyi Leonid](https://github.com/AZANIR) <sub>&#64;AZANIR</sub> | **1,181** | #28 |

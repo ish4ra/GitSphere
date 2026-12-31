@@ -830,7 +830,7 @@
 | 196 | [Jhonatan Cuesto](https://github.com/cuesto) <sub>&#64;cuesto</sub> | **30** | 64 | <sub>Dominican Republic</sub> |
 | 197 | [Misael Taveras](https://github.com/taverasmisael) <sub>&#64;taverasmisael</sub> | **30** | 62 | <sub>Dominican Republic</sub> |
 | 198 | [Bryan Florentino](https://github.com/bflorentino) <sub>&#64;bflorentino</sub> | **30** | 58 | <sub>Dominican Republic</sub> |
-| 199 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **30** | 52 | <sub>Dominican Republic</sub> |
+| 199 | [Rivier Grullon](https://github.com/RivierGrullon) <sub>&#64;RivierGrullon</sub> | **30** | 53 | <sub>Dominican Republic</sub> |
 | 200 | [Elias Rodriguez](https://github.com/domielias) <sub>&#64;domielias</sub> | **30** | 42 | <sub>Dominican Republic</sub> |
 | 201 | [David Garcia (Deivy)](https://github.com/DeivyCode) <sub>&#64;DeivyCode</sub> | **30** | 39 | <sub>Dominican Republic</sub> |
 | 202 | [fdlamotte](https://github.com/fdlamotte) <sub>&#64;fdlamotte</sub> | **30** | 37 | <sub>Dominican Republic</sub> |

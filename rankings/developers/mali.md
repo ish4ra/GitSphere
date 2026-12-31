@@ -1068,15 +1068,15 @@
 | 426 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **0** | 7 | <sub>MALI / BAMAKO</sub> |
 | 427 | [Diakaridia](https://github.com/kantediakaridia) <sub>&#64;kantediakaridia</sub> | **0** | 7 | <sub>Bamako</sub> |
 | 428 | [konare-dougoukolo](https://github.com/konare-dougoukolo) <sub>&#64;konare-dougoukolo</sub> | **0** | 7 | <sub>MALI</sub> |
-| 429 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **0** | 7 | <sub>bko mali</sub> |
-| 430 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
-| 431 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **0** | 7 | <sub>Bamako</sub> |
-| 432 | [Greenfad](https://github.com/Green-fad) <sub>&#64;Green-fad</sub> | **0** | 6 | <sub>Bamako,Mali</sub> |
-| 433 | [Bintou Kalapo](https://github.com/kalapobintou788-pixel) <sub>&#64;kalapobintou788-pixel</sub> | **0** | 6 | <sub>Moribabougou</sub> |
-| 434 | [CAMARA Mahamadou dit Modibo](https://github.com/MahamadouDMC) <sub>&#64;MahamadouDMC</sub> | **0** | 6 | <sub>Bamako, Mali</sub> |
-| 435 | [IBRAHIM TRAORE](https://github.com/marakaoude) <sub>&#64;marakaoude</sub> | **0** | 6 | <sub>Mali Bamako</sub> |
-| 436 | [Mahalmadane Aly Toure](https://github.com/salimfa) <sub>&#64;salimfa</sub> | **0** | 6 | <sub>Mali</sub> |
-| 437 | [Samuel InBusiness](https://github.com/samuelmodebusinessman-droid) <sub>&#64;samuelmodebusinessman-droid</sub> | **0** | 6 | <sub>Mali</sub> |
+| 429 | [Samuel InBusiness](https://github.com/samuelmodebusinessman-droid) <sub>&#64;samuelmodebusinessman-droid</sub> | **0** | 7 | <sub>Mali</sub> |
+| 430 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **0** | 7 | <sub>bko mali</sub> |
+| 431 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
+| 432 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **0** | 7 | <sub>Bamako</sub> |
+| 433 | [Greenfad](https://github.com/Green-fad) <sub>&#64;Green-fad</sub> | **0** | 6 | <sub>Bamako,Mali</sub> |
+| 434 | [Bintou Kalapo](https://github.com/kalapobintou788-pixel) <sub>&#64;kalapobintou788-pixel</sub> | **0** | 6 | <sub>Moribabougou</sub> |
+| 435 | [CAMARA Mahamadou dit Modibo](https://github.com/MahamadouDMC) <sub>&#64;MahamadouDMC</sub> | **0** | 6 | <sub>Bamako, Mali</sub> |
+| 436 | [IBRAHIM TRAORE](https://github.com/marakaoude) <sub>&#64;marakaoude</sub> | **0** | 6 | <sub>Mali Bamako</sub> |
+| 437 | [Mahalmadane Aly Toure](https://github.com/salimfa) <sub>&#64;salimfa</sub> | **0** | 6 | <sub>Mali</sub> |
 | 438 | [Souleymane MAGUIRAGA](https://github.com/souleymanemaguiraga-sudo) <sub>&#64;souleymanemaguiraga-sudo</sub> | **0** | 6 | <sub>Bamako Mali</sub> |
 | 439 | [Al Massoud](https://github.com/valdyskinet-web) <sub>&#64;valdyskinet-web</sub> | **0** | 6 | <sub>Mali</sub> |
 | 440 | [Stonedev](https://github.com/adouflaws) <sub>&#64;adouflaws</sub> | **0** | 5 | <sub>Bamako, Mali</sub> |

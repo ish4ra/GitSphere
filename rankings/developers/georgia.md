@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/marishka1997"><img src="https://avatars.githubusercontent.com/u/86516649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marishka1997"><b>Mariam Gasparyan</b></a><br><sub>&#64;marishka1997</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">64</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/vladislav0sidorov"><img src="https://avatars.githubusercontent.com/u/93033078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladislav0sidorov"><b>Vladislav Sidorov</b></a><br><sub>&#64;vladislav0sidorov</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">16</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -1324,10 +1324,10 @@
 | 674 | [Aleksandr Golovin](https://github.com/AXEG0) <sub>&#64;AXEG0</sub> | **16** | 34 | <sub>Tbilisi</sub> |
 | 675 | [Timofey Maximov](https://github.com/Moltenship) <sub>&#64;Moltenship</sub> | **16** | 32 | <sub>Tbilisi</sub> |
 | 676 | [Davit Mumladze](https://github.com/dmuml10) <sub>&#64;dmuml10</sub> | **16** | 31 | <sub>Tbilisi, Georgia</sub> |
-| 677 | [Arsen Jidjavadze](https://github.com/arsenjijavadze) <sub>&#64;arsenjijavadze</sub> | **16** | 30 | <sub>Batumi. Georgia</sub> |
-| 678 | [Eliso Saladze](https://github.com/ElisoSaladze) <sub>&#64;ElisoSaladze</sub> | **16** | 30 | <sub>Batumi, Georgia</sub> |
-| 679 | [Luka Gurjidze](https://github.com/gurjika) <sub>&#64;gurjika</sub> | **16** | 30 | <sub>Tbilisi, Georgia</sub> |
-| 680 | [Volodymyr Karchevskyi](https://github.com/vkarchevskyi) <sub>&#64;vkarchevskyi</sub> | **16** | 29 | <sub>Tbilisi, Georgia</sub> |
+| 677 | [Volodymyr Karchevskyi](https://github.com/vkarchevskyi) <sub>&#64;vkarchevskyi</sub> | **16** | 31 | <sub>Tbilisi, Georgia</sub> |
+| 678 | [Arsen Jidjavadze](https://github.com/arsenjijavadze) <sub>&#64;arsenjijavadze</sub> | **16** | 30 | <sub>Batumi. Georgia</sub> |
+| 679 | [Eliso Saladze](https://github.com/ElisoSaladze) <sub>&#64;ElisoSaladze</sub> | **16** | 30 | <sub>Batumi, Georgia</sub> |
+| 680 | [Luka Gurjidze](https://github.com/gurjika) <sub>&#64;gurjika</sub> | **16** | 30 | <sub>Tbilisi, Georgia</sub> |
 | 681 | [Dmitrii](https://github.com/iamryuzaki) <sub>&#64;iamryuzaki</sub> | **16** | 24 | <sub>Georgia, Tbilisi</sub> |
 | 682 | [Eugene Golubev](https://github.com/emgolubev) <sub>&#64;emgolubev</sub> | **16** | 23 | <sub>Tbilisi, Georgia</sub> |
 | 683 | [Demian](https://github.com/DarkDomian) <sub>&#64;DarkDomian</sub> | **16** | 22 | <sub>Tbilisi, Georgia</sub> |

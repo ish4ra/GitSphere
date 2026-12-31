@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/token-list"><b>pancakeswap/token-list</b></a></td>
 <td align="right"><b>150</b></td>
-<td align="right">366</td>
+<td align="right">365</td>
 <td>TypeScript</td>
 </tr>
 <tr>

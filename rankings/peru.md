@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
+<td align="right"><b>416</b></td>
+<td align="right">15</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/impresionante-javascript"><b>sergiodxa/impresionante-javascript</b></a><br><sub>Recopilación de links en español sobre JavaScript</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">144</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit.nvim"><b>CoreyKaylor/diffbandit.nvim</b></a><br><sub>A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map chan…</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">15</td>
-<td>Lua</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -675,24 +675,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/Benjacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjacho/belongs-to-many-field-nova"><b>Benjacho/belongs-to-many-field-nova</b></a><br><sub>Belongs To Many field Laravel nova to represent many to many relationship in field.</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">87</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/DeepSecurity-Pe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeepSecurity-Pe/GoGhost"><b>DeepSecurity-Pe/GoGhost</b></a><br><sub>High Performance, lightweight, portable Open Source tool for mass SMBGhost Scan</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">28</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -751,7 +751,7 @@
 | Vala | 2 | █▏ | 6.0k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
 | Rust | 2 | █▏ | 1.3k | #19 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
 | Handlebars | 2 | █▏ | 1.3k | #22 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
-| Lua | 1 | ▌ | 402 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
+| Lua | 1 | ▌ | 416 | #41 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
 | Blade | 1 | ▌ | 377 | #46 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
 | Emacs Lisp | 1 | ▌ | 356 | #47 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |
 | Ruby | 1 | ▌ | 326 | #50 <a href="https://github.com/continuum/active_importer">continuum/active&#95;importer</a> |
@@ -767,8 +767,8 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 148 stars; 150 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
-- **Location discovery:** term 11 of 118 in round 1.
+- 116 multi-repository owners are queued for expansion.
+- **Location discovery:** term 12 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

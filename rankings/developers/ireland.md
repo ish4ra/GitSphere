@@ -749,29 +749,29 @@
 | 115 | [Sahil Bondre](https://github.com/godcrampy) <sub>&#64;godcrampy</sub> | **264** | 82 | <sub>Dublin</sub> |
 | 116 | [Howard](https://github.com/HouzuoGuo) <sub>&#64;HouzuoGuo</sub> | **262** | 79 | <sub>Dublin, Ireland</sub> |
 | 117 | [Abhishek Hegde](https://github.com/abhishekhegde) <sub>&#64;abhishekhegde</sub> | **262** | 1 | <sub>Dublin, Ireland</sub> |
-| 118 | [Barak A. Pearlmutter](https://github.com/barak) <sub>&#64;barak</sub> | **259** | 254 | <sub>Ireland</sub> |
-| 119 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
-| 120 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **257** | 119 | <sub>Limerick, Ireland</sub> |
+| 118 | [Barak A. Pearlmutter](https://github.com/barak) <sub>&#64;barak</sub> | **259** | 256 | <sub>Ireland</sub> |
+| 119 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **259** | 119 | <sub>Limerick, Ireland</sub> |
+| 120 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
 | 121 | [Michele Cattafesta](https://github.com/mesta1) <sub>&#64;mesta1</sub> | **257** | 48 | <sub>Dublin (Ireland)</sub> |
-| 122 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **249** | 96 | <sub>Dublin</sub> |
+| 122 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **250** | 96 | <sub>Dublin</sub> |
 | 123 | [Greg Chapple](https://github.com/gchp) <sub>&#64;gchp</sub> | **248** | 55 | <sub>Dublin, Ireland</sub> |
 | 124 | [Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman) <sub>&#64;Kevin-Mattheus-Moerman</sub> | **246** | 99 | <sub>Galway, Ireland</sub> |
 | 125 | [Sameer Rahmani](https://github.com/lxsameer) <sub>&#64;lxsameer</sub> | **245** | 69 | <sub>Dublin, Ireland</sub> |
 | 126 | [Damien Farrell](https://github.com/dmnfarrell) <sub>&#64;dmnfarrell</sub> | **245** | 25 | <sub>Dublin, Ireland</sub> |
 | 127 | [Patrick Doyle](https://github.com/patrick-doyle) <sub>&#64;patrick-doyle</sub> | **244** | 38 | <sub>Ireland</sub> |
 | 128 | [Rishabh Malhotra](https://github.com/Rishabh-malhotraa) <sub>&#64;Rishabh-malhotraa</sub> | **243** | 36 | <sub>Ireland</sub> |
-| 129 | [Ben Foxall](https://github.com/benfoxall) <sub>&#64;benfoxall</sub> | **242** | 299 | <sub>Dublin</sub> |
+| 129 | [Ben Foxall](https://github.com/benfoxall) <sub>&#64;benfoxall</sub> | **242** | 300 | <sub>Dublin</sub> |
 | 130 | [Hossein Abbasi](https://github.com/Drjacky) <sub>&#64;Drjacky</sub> | **242** | 77 | <sub>Ireland</sub> |
-| 131 | [Tom Moroney](https://github.com/tmoroney) <sub>&#64;tmoroney</sub> | **237** | 25 | <sub>Dublin</sub> |
-| 132 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
-| 133 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **236** | 437 | <sub>Kilkenny, Ireland</sub> |
+| 131 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **237** | 437 | <sub>Kilkenny, Ireland</sub> |
+| 132 | [Tom Moroney](https://github.com/tmoroney) <sub>&#64;tmoroney</sub> | **237** | 25 | <sub>Dublin</sub> |
+| 133 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
 | 134 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **235** | 169 | <sub>Dublin, Ireland</sub> |
 | 135 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **235** | 109 | <sub>Dublin, Ireland</sub> |
 | 136 | [Ciara McGuire](https://github.com/ciaramcguire) <sub>&#64;ciaramcguire</sub> | **233** | 11 | <sub>Dublin</sub> |
 | 137 | [Hassy Veldstra](https://github.com/hassy) <sub>&#64;hassy</sub> | **231** | 94 | <sub>Ireland</sub> |
-| 138 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **230** | 254 | <sub>Ireland</sub> |
-| 139 | [David Coallier](https://github.com/davidcoallier) <sub>&#64;davidcoallier</sub> | **230** | 149 | <sub>Cork, Ireland</sub> |
-| 140 | [Amir M. Saeid](https://github.com/amir) <sub>&#64;amir</sub> | **230** | 87 | <sub>Dublin, Ireland</sub> |
+| 138 | [David Coallier](https://github.com/davidcoallier) <sub>&#64;davidcoallier</sub> | **230** | 149 | <sub>Cork, Ireland</sub> |
+| 139 | [Amir M. Saeid](https://github.com/amir) <sub>&#64;amir</sub> | **230** | 87 | <sub>Dublin, Ireland</sub> |
+| 140 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **229** | 254 | <sub>Ireland</sub> |
 | 141 | [Owen Shepherd](https://github.com/414owen) <sub>&#64;414owen</sub> | **228** | 193 | <sub>Ireland</sub> |
 | 142 | [Pablo Gonzalez](https://github.com/pgonzaleznetwork) <sub>&#64;pgonzaleznetwork</sub> | **227** | 75 | <sub>Ireland</sub> |
 | 143 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **226** | 117 | <sub>Ireland, Clonmel</sub> |
@@ -1671,7 +1671,7 @@
 | Galway | 19 | ▎ | #6 <a href="https://github.com/joreilly">&#64;joreilly</a> |
 | Waterford | 12 | ▏ | #245 <a href="https://github.com/andressadotpy">&#64;andressadotpy</a> |
 | Dublin - Ireland | 9 | ▏ | #26 <a href="https://github.com/Prdsilva80">&#64;Prdsilva80</a> |
-| Limerick | 7 | ▏ | #120 <a href="https://github.com/ChiragAgg5k">&#64;ChiragAgg5k</a> |
+| Limerick | 7 | ▏ | #119 <a href="https://github.com/ChiragAgg5k">&#64;ChiragAgg5k</a> |
 | Dublin Ireland | 6 | ▏ | #63 <a href="https://github.com/soub4i">&#64;soub4i</a> |
 | Maynooth | 6 | ▏ | #64 <a href="https://github.com/brunaw">&#64;brunaw</a> |
 | Wexford | 4 | ▏ | #91 <a href="https://github.com/garmeeh">&#64;garmeeh</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

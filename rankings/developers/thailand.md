@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/pallat"><img src="https://avatars.githubusercontent.com/u/7007368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pallat"><b>Pallat Anchaleechamaikorn</b></a><br><sub>&#64;pallat</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">285</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/annibuliful"><img src="https://avatars.githubusercontent.com/u/5283709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annibuliful"><b>jarupong pajakgo</b></a><br><sub>&#64;annibuliful</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">238</td>
 <td><sub>Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/pallat"><img src="https://avatars.githubusercontent.com/u/7007368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pallat"><b>Pallat Anchaleechamaikorn</b></a><br><sub>&#64;pallat</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">214</td>
+<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -605,30 +605,30 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit</sub></td>
-<td align="right"><b>251</b></td>
-<td align="right">218</td>
-<td><sub>296/9 Ban Aram Mongkhon, Yang Talat Subdistrict…</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/leomotors"><img src="https://avatars.githubusercontent.com/u/59821765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leomotors"><b>Nutthapat Pongtanyavichai</b></a><br><sub>&#64;leomotors</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">149</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/earthchie"><img src="https://avatars.githubusercontent.com/u/7013039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/earthchie"><b>Thanarat Kuawattanaphan</b></a><br><sub>&#64;earthchie</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">70</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
+<td align="right">86</td>
+<td><a href="https://github.com/SiwakornPhimpanit"><img src="https://avatars.githubusercontent.com/u/211640734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SiwakornPhimpanit"><b>Siwakorn Phimpanit</b></a><br><sub>&#64;SiwakornPhimpanit</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">218</td>
+<td><sub>296/9 Ban Aram Mongkhon, Yang Talat Subdistrict…</sub></td>
+</tr>
+<tr>
 <td align="right">87</td>
 <td><a href="https://github.com/svnlto"><img src="https://avatars.githubusercontent.com/u/103989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svnlto"><b>Sven Lito</b></a><br><sub>&#64;svnlto</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">11</td>
+<td align="right"><b>248</b></td>
+<td align="right">10</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>

@@ -1026,7 +1026,7 @@
 | 384 | [Renato Perez](https://github.com/renato1010) <sub>&#64;renato1010</sub> | **14** | 96 | <sub>Guatemala &#124; world</sub> |
 | 385 | [Fabricio Acosta](https://github.com/wwIrvingww) <sub>&#64;wwIrvingww</sub> | **14** | 84 | <sub>Guatemala</sub> |
 | 386 | [Juan](https://github.com/solaresjuan98) <sub>&#64;solaresjuan98</sub> | **14** | 82 | <sub>Guatemala</sub> |
-| 387 | [Carlos Simon](https://github.com/Charlisim) <sub>&#64;Charlisim</sub> | **14** | 75 | <sub>Guatemala</sub> |
+| 387 | [Carlos Simon](https://github.com/Charlisim) <sub>&#64;Charlisim</sub> | **14** | 81 | <sub>Guatemala</sub> |
 | 388 | [Mark Albrand](https://github.com/markalbrand56) <sub>&#64;markalbrand56</sub> | **14** | 69 | <sub>Guatemala</sub> |
 | 389 | [Byron Ajin](https://github.com/byronap120) <sub>&#64;byronap120</sub> | **14** | 53 | <sub>Guatemala</sub> |
 | 390 | [Fernando González](https://github.com/fergo2910) <sub>&#64;fergo2910</sub> | **14** | 51 | <sub>Guatemala</sub> |
@@ -1126,7 +1126,7 @@
 | 484 | [Pablo Escobar](https://github.com/esc20936) <sub>&#64;esc20936</sub> | **12** | 89 | <sub>Guatemala</sub> |
 | 485 | [Fernando González](https://github.com/Fernando0107) <sub>&#64;Fernando0107</sub> | **12** | 78 | <sub>Guatemala</sub> |
 | 486 | [IPablo271](https://github.com/IPablo271) <sub>&#64;IPablo271</sub> | **12** | 75 | <sub>Guatemala</sub> |
-| 487 | [Johan Emanuel Palacios Rivera](https://github.com/Johan-Palacios) <sub>&#64;Johan-Palacios</sub> | **12** | 72 | <sub>Guatemala</sub> |
+| 487 | [Johan Emanuel Palacios Rivera](https://github.com/Johan-Palacios) <sub>&#64;Johan-Palacios</sub> | **12** | 73 | <sub>Guatemala</sub> |
 | 488 | [Rudik Rompich](https://github.com/RudiksChess) <sub>&#64;RudiksChess</sub> | **12** | 65 | <sub>Guatemala City</sub> |
 | 489 | [Semi Invader](https://github.com/jmanywhere) <sub>&#64;jmanywhere</sub> | **12** | 63 | <sub>Guatemala</sub> |
 | 490 | [Cristian Gerardo Hernandez Barrios](https://github.com/Crigerprogrammer) <sub>&#64;Crigerprogrammer</sub> | **12** | 62 | <sub>Guatemala</sub> |

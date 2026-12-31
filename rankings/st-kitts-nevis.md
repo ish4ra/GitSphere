@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/subtensor"><b>RaoFoundation/subtensor</b></a><br><sub>Bittensor</sub></td>
 <td align="right"><b>422</b></td>
-<td align="right">374</td>
+<td align="right">375</td>
 <td>Rust</td>
 </tr>
 <tr>

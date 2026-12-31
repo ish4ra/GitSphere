@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;756k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;756k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FR.json">JSON</a>
 
 </div>
 
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/slorber"><img src="https://avatars.githubusercontent.com/u/749374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slorber"><b>Sébastien Lorber</b></a><br><sub>&#64;slorber</sub></td>
-<td align="right"><b>2,123</b></td>
+<td align="right"><b>2,124</b></td>
 <td align="right">348</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -790,7 +790,7 @@
 | 156 | [Louis CAD](https://github.com/LouisCAD) <sub>&#64;LouisCAD</sub> | **990** | 154 | <sub>France</sub> |
 | 157 | [Mamy Ratsimbazafy](https://github.com/mratsim) <sub>&#64;mratsim</sub> | **990** | 65 | <sub>Paris</sub> |
 | 158 | [Nathan GDQuest](https://github.com/NathanLovato) <sub>&#64;NathanLovato</sub> | **982** | 39 | <sub>France</sub> |
-| 159 | [Nicolas Hennion](https://github.com/nicolargo) <sub>&#64;nicolargo</sub> | **976** | 98 | <sub>Valbonne, France</sub> |
+| 159 | [Nicolas Hennion](https://github.com/nicolargo) <sub>&#64;nicolargo</sub> | **977** | 98 | <sub>Valbonne, France</sub> |
 | 160 | [Guillaume Klein](https://github.com/guillaumekln) <sub>&#64;guillaumekln</sub> | **974** | 7 | <sub>Paris, France</sub> |
 | 161 | [Benjamin Canac](https://github.com/benjamincanac) <sub>&#64;benjamincanac</sub> | **964** | 54 | <sub>Bordeaux, France</sub> |
 | 162 | [Marc](https://github.com/ritanurwahyuni) <sub>&#64;ritanurwahyuni</sub> | **962** | 40 | <sub>Lyon, France</sub> |
@@ -1481,60 +1481,60 @@
 | 823 | [Luc Georges](https://github.com/McPatate) <sub>&#64;McPatate</sub> | **261** | 53 | <sub>France</sub> |
 | 824 | [rez](https://github.com/chiptune) <sub>&#64;chiptune</sub> | **261** | 9 | <sub>Paris, France</sub> |
 | 825 | [Robin Lambertz](https://github.com/roblabla) <sub>&#64;roblabla</sub> | **260** | 541 | <sub>France, FR</sub> |
-| 826 | [Yohann Boniface](https://github.com/Sigmanificient) <sub>&#64;Sigmanificient</sub> | **260** | 205 | <sub>Rennes, France</sub> |
-| 827 | [Mickaël Rémond](https://github.com/mremond) <sub>&#64;mremond</sub> | **260** | 92 | <sub>Paris, France</sub> |
-| 828 | [Thibaut Jombart](https://github.com/thibautjombart) <sub>&#64;thibautjombart</sub> | **260** | 44 | <sub>France</sub> |
-| 829 | [Cyb3R&gt;&lt;P](https://github.com/cyb3rxp) <sub>&#64;cyb3rxp</sub> | **260** | 7 | <sub>france</sub> |
-| 830 | [Haixuan Xavier Tao](https://github.com/haixuanTao) <sub>&#64;haixuanTao</sub> | **259** | 129 | <sub>Paris</sub> |
-| 831 | [Swapnanil Adhikary](https://github.com/SwapnanilAdhikary) <sub>&#64;SwapnanilAdhikary</sub> | **257** | 176 | <sub>Paris</sub> |
+| 826 | [Yohann Boniface](https://github.com/Sigmanificient) <sub>&#64;Sigmanificient</sub> | **260** | 206 | <sub>Rennes, France</sub> |
+| 827 | [Haixuan Xavier Tao](https://github.com/haixuanTao) <sub>&#64;haixuanTao</sub> | **260** | 129 | <sub>Paris</sub> |
+| 828 | [Mickaël Rémond](https://github.com/mremond) <sub>&#64;mremond</sub> | **260** | 92 | <sub>Paris, France</sub> |
+| 829 | [Thibaut Jombart](https://github.com/thibautjombart) <sub>&#64;thibautjombart</sub> | **260** | 44 | <sub>France</sub> |
+| 830 | [Cyb3R&gt;&lt;P](https://github.com/cyb3rxp) <sub>&#64;cyb3rxp</sub> | **260** | 7 | <sub>france</sub> |
+| 831 | [Swapnanil Adhikary](https://github.com/SwapnanilAdhikary) <sub>&#64;SwapnanilAdhikary</sub> | **258** | 176 | <sub>Paris</sub> |
 | 832 | [Cedric Pinson](https://github.com/cedricpinson) <sub>&#64;cedricpinson</sub> | **257** | 73 | <sub>paris</sub> |
 | 833 | [Giuseppe Scaramuzzino](https://github.com/gscaramuzzino) <sub>&#64;gscaramuzzino</sub> | **257** | 69 | <sub>France</sub> |
 | 834 | [Steven Persia](https://github.com/stevenpersia) <sub>&#64;stevenpersia</sub> | **257** | 51 | <sub>France</sub> |
 | 835 | [Fedi Hamdi](https://github.com/fedihamdi) <sub>&#64;fedihamdi</sub> | **257** | 42 | <sub>Paris, France</sub> |
 | 836 | [Grégoire Paris](https://github.com/greg0ire) <sub>&#64;greg0ire</sub> | **256** | 364 | <sub>Paris</sub> |
 | 837 | [Wok](https://github.com/woctezuma) <sub>&#64;woctezuma</sub> | **256** | 128 | <sub>Paris, France</sub> |
-| 838 | [Khelil Sator](https://github.com/ksator) <sub>&#64;ksator</sub> | **255** | 91 | <sub>Paris</sub> |
-| 839 | [Jean-Noël Avila](https://github.com/jnavila) <sub>&#64;jnavila</sub> | **255** | 44 | <sub>Chambéry, France</sub> |
-| 840 | [Sergio](https://github.com/serlesen) <sub>&#64;serlesen</sub> | **255** | 30 | <sub>France</sub> |
-| 841 | [аэт](https://github.com/novitae) <sub>&#64;novitae</sub> | **255** | 15 | <sub>France</sub> |
-| 842 | [Mel Massadian](https://github.com/melMass) <sub>&#64;melMass</sub> | **254** | 248 | <sub>FR / US</sub> |
+| 838 | [аэт](https://github.com/novitae) <sub>&#64;novitae</sub> | **256** | 15 | <sub>France</sub> |
+| 839 | [Khelil Sator](https://github.com/ksator) <sub>&#64;ksator</sub> | **255** | 91 | <sub>Paris</sub> |
+| 840 | [Jean-Noël Avila](https://github.com/jnavila) <sub>&#64;jnavila</sub> | **255** | 44 | <sub>Chambéry, France</sub> |
+| 841 | [Sergio](https://github.com/serlesen) <sub>&#64;serlesen</sub> | **255** | 30 | <sub>France</sub> |
+| 842 | [Mel Massadian](https://github.com/melMass) <sub>&#64;melMass</sub> | **254** | 249 | <sub>FR / US</sub> |
 | 843 | [Morwenn](https://github.com/Morwenn) <sub>&#64;Morwenn</sub> | **254** | 29 | <sub>Brittany</sub> |
-| 844 | [Geoffroy Warin](https://github.com/geowarin) <sub>&#64;geowarin</sub> | **253** | 200 | <sub>Paris, France</sub> |
-| 845 | [Eldred Habert](https://github.com/ISSOtm) <sub>&#64;ISSOtm</sub> | **253** | 61 | <sub>France</sub> |
-| 846 | [Nils Berglund](https://github.com/nilsberglund-orleans) <sub>&#64;nilsberglund-orleans</sub> | **253** | 1 | <sub>France</sub> |
-| 847 | [Bruno Heridet](https://github.com/Delapouite) <sub>&#64;Delapouite</sub> | **252** | 268 | <sub>Nantes / Lyon - France</sub> |
-| 848 | [Abdelhak Bougouffa](https://github.com/abougouffa) <sub>&#64;abougouffa</sub> | **252** | 160 | <sub>Paris, France</sub> |
-| 849 | [Marvin ROGER](https://github.com/marvinroger) <sub>&#64;marvinroger</sub> | **252** | 84 | <sub>Paris, France</sub> |
-| 850 | [Léo Lam](https://github.com/leoetlino) <sub>&#64;leoetlino</sub> | **252** | 83 | <sub>Paris</sub> |
-| 851 | [Mathieu Colmon](https://github.com/Mathieu2301) <sub>&#64;Mathieu2301</sub> | **252** | 71 | <sub>Nice, France</sub> |
-| 852 | [Bruce Bujon](https://github.com/PerfectSlayer) <sub>&#64;PerfectSlayer</sub> | **252** | 52 | <sub>France</sub> |
-| 853 | [Raushan Turganbay](https://github.com/zucchini-nlp) <sub>&#64;zucchini-nlp</sub> | **252** | 25 | <sub>France</sub> |
-| 854 | [Jaswine](https://github.com/Jaswine) <sub>&#64;Jaswine</sub> | **252** | 22 | <sub>Toussaint</sub> |
-| 855 | [Adrien Vergé](https://github.com/adrienverge) <sub>&#64;adrienverge</sub> | **251** | 88 | <sub>Paris</sub> |
-| 856 | [Remi Corson](https://github.com/corsonr) <sub>&#64;corsonr</sub> | **251** | 36 | <sub>France</sub> |
+| 844 | [Raushan Turganbay](https://github.com/zucchini-nlp) <sub>&#64;zucchini-nlp</sub> | **254** | 25 | <sub>France</sub> |
+| 845 | [Geoffroy Warin](https://github.com/geowarin) <sub>&#64;geowarin</sub> | **253** | 200 | <sub>Paris, France</sub> |
+| 846 | [Eldred Habert](https://github.com/ISSOtm) <sub>&#64;ISSOtm</sub> | **253** | 61 | <sub>France</sub> |
+| 847 | [Nils Berglund](https://github.com/nilsberglund-orleans) <sub>&#64;nilsberglund-orleans</sub> | **253** | 1 | <sub>France</sub> |
+| 848 | [Bruno Heridet](https://github.com/Delapouite) <sub>&#64;Delapouite</sub> | **252** | 268 | <sub>Nantes / Lyon - France</sub> |
+| 849 | [Abdelhak Bougouffa](https://github.com/abougouffa) <sub>&#64;abougouffa</sub> | **252** | 160 | <sub>Paris, France</sub> |
+| 850 | [Marvin ROGER](https://github.com/marvinroger) <sub>&#64;marvinroger</sub> | **252** | 84 | <sub>Paris, France</sub> |
+| 851 | [Léo Lam](https://github.com/leoetlino) <sub>&#64;leoetlino</sub> | **252** | 83 | <sub>Paris</sub> |
+| 852 | [Mathieu Colmon](https://github.com/Mathieu2301) <sub>&#64;Mathieu2301</sub> | **252** | 71 | <sub>Nice, France</sub> |
+| 853 | [Bruce Bujon](https://github.com/PerfectSlayer) <sub>&#64;PerfectSlayer</sub> | **252** | 52 | <sub>France</sub> |
+| 854 | [Adrien Vergé](https://github.com/adrienverge) <sub>&#64;adrienverge</sub> | **251** | 88 | <sub>Paris</sub> |
+| 855 | [Remi Corson](https://github.com/corsonr) <sub>&#64;corsonr</sub> | **251** | 36 | <sub>France</sub> |
+| 856 | [Jaswine](https://github.com/Jaswine) <sub>&#64;Jaswine</sub> | **251** | 22 | <sub>Toussaint</sub> |
 | 857 | [Alexis Saettler](https://github.com/asbiin) <sub>&#64;asbiin</sub> | **250** | 81 | <sub>Montreuil, France</sub> |
-| 858 | [Clément Delafargue](https://github.com/divarvel) <sub>&#64;divarvel</sub> | **249** | 165 | <sub>Nantes, France</sub> |
-| 859 | [Korben](https://github.com/Korben00) <sub>&#64;Korben00</sub> | **249** | 56 | <sub>France</sub> |
+| 858 | [Korben](https://github.com/Korben00) <sub>&#64;Korben00</sub> | **250** | 56 | <sub>France</sub> |
+| 859 | [Clément Delafargue](https://github.com/divarvel) <sub>&#64;divarvel</sub> | **249** | 165 | <sub>Nantes, France</sub> |
 | 860 | [Wannes Rombouts](https://github.com/wapiflapi) <sub>&#64;wapiflapi</sub> | **249** | 49 | <sub>France</sub> |
-| 861 | [nseaprotector](https://github.com/nseaSeb) <sub>&#64;nseaSeb</sub> | **249** | 48 | <sub>France</sub> |
-| 862 | [Kartazion](https://github.com/Kartazion) <sub>&#64;Kartazion</sub> | **249** | 1 | <sub>France</sub> |
+| 861 | [Kartazion](https://github.com/Kartazion) <sub>&#64;Kartazion</sub> | **249** | 1 | <sub>France</sub> |
+| 862 | [nseaprotector](https://github.com/nseaSeb) <sub>&#64;nseaSeb</sub> | **248** | 48 | <sub>France</sub> |
 | 863 | [Nicolas Chatelain](https://github.com/nicocha30) <sub>&#64;nicocha30</sub> | **248** | 17 | <sub>France</sub> |
 | 864 | [Raphaël Moreau](https://github.com/rphlmr) <sub>&#64;rphlmr</sub> | **247** | 118 | <sub>France</sub> |
 | 865 | [Jean-Yves Tinevez](https://github.com/tinevez) <sub>&#64;tinevez</sub> | **247** | 46 | <sub>Paris, France</sub> |
-| 866 | [Julien Breux](https://github.com/JulienBreux) <sub>&#64;JulienBreux</sub> | **246** | 204 | <sub>Paris, France</sub> |
+| 866 | [Julien Breux](https://github.com/JulienBreux) <sub>&#64;JulienBreux</sub> | **246** | 205 | <sub>Paris, France</sub> |
 | 867 | [Gabin Aureche](https://github.com/zhouzi) <sub>&#64;zhouzi</sub> | **246** | 90 | <sub>France</sub> |
-| 868 | [Samy Lahfa](https://github.com/AkechiShiro) <sub>&#64;AkechiShiro</sub> | **246** | 89 | <sub>France</sub> |
-| 869 | [Lucas Hosseini](https://github.com/beauby) <sub>&#64;beauby</sub> | **246** | 52 | <sub>Paris</sub> |
-| 870 | [Jérémie N&#39;gadi](https://github.com/indilo53) <sub>&#64;indilo53</sub> | **246** | 34 | <sub>France</sub> |
-| 871 | [Code Oz](https://github.com/Code-Oz) <sub>&#64;Code-Oz</sub> | **246** | 22 | <sub>Paris</sub> |
-| 872 | [RistBS](https://github.com/RistBS) <sub>&#64;RistBS</sub> | **246** | 11 | <sub>France</sub> |
-| 873 | [Jeremy Herve](https://github.com/jeherve) <sub>&#64;jeherve</sub> | **245** | 113 | <sub>Brittany, France</sub> |
+| 868 | [Lucas Hosseini](https://github.com/beauby) <sub>&#64;beauby</sub> | **246** | 52 | <sub>Paris</sub> |
+| 869 | [Jérémie N&#39;gadi](https://github.com/indilo53) <sub>&#64;indilo53</sub> | **246** | 34 | <sub>France</sub> |
+| 870 | [Code Oz](https://github.com/Code-Oz) <sub>&#64;Code-Oz</sub> | **246** | 22 | <sub>Paris</sub> |
+| 871 | [RistBS](https://github.com/RistBS) <sub>&#64;RistBS</sub> | **246** | 11 | <sub>France</sub> |
+| 872 | [Jeremy Herve](https://github.com/jeherve) <sub>&#64;jeherve</sub> | **245** | 115 | <sub>Brittany, France</sub> |
+| 873 | [Samy Lahfa](https://github.com/AkechiShiro) <sub>&#64;AkechiShiro</sub> | **245** | 89 | <sub>France</sub> |
 | 874 | [Cyrille](https://github.com/cyrillef) <sub>&#64;cyrillef</sub> | **245** | 65 | <sub>France</sub> |
 | 875 | [Sylvain Jeaugey](https://github.com/sjeaugey) <sub>&#64;sjeaugey</sub> | **245** | 5 | <sub>France</sub> |
 | 876 | [Alexandre Rousseau](https://github.com/madeindjs) <sub>&#64;madeindjs</sub> | **244** | 163 | <sub>Lyon, France</sub> |
 | 877 | [Progi1984](https://github.com/Progi1984) <sub>&#64;Progi1984</sub> | **244** | 163 | <sub>Rennes, France</sub> |
 | 878 | [Jen Person](https://github.com/jenperson) <sub>&#64;jenperson</sub> | **244** | 71 | <sub>Paris, France</sub> |
-| 879 | [Aliou Diallo](https://github.com/aliou) <sub>&#64;aliou</sub> | **244** | 49 | <sub>Paris, France</sub> |
+| 879 | [Aliou Diallo](https://github.com/aliou) <sub>&#64;aliou</sub> | **244** | 50 | <sub>Paris, France</sub> |
 | 880 | [Joel Costigliola](https://github.com/joel-costigliola) <sub>&#64;joel-costigliola</sub> | **244** | 39 | <sub>France</sub> |
 | 881 | [Rémi Flamary](https://github.com/rflamary) <sub>&#64;rflamary</sub> | **244** | 39 | <sub>Palaiseau, France</sub> |
 | 882 | [AmesisProject](https://github.com/AmesisProject) <sub>&#64;AmesisProject</sub> | **244** | 23 | <sub>France</sub> |
@@ -1545,39 +1545,39 @@
 | 887 | [Princefr](https://github.com/princefr) <sub>&#64;princefr</sub> | **243** | 51 | <sub>Paris - France</sub> |
 | 888 | [Nicolas Lambert](https://github.com/neocarto) <sub>&#64;neocarto</sub> | **243** | 49 | <sub>Paris</sub> |
 | 889 | [Bertrand Le Roy](https://github.com/bleroy) <sub>&#64;bleroy</sub> | **243** | 44 | <sub>Chartres, France</sub> |
-| 890 | [Etienne Lescot](https://github.com/EtienneLescot) <sub>&#64;EtienneLescot</sub> | **242** | 53 | <sub>Rennes, France</sub> |
-| 891 | [Charly Poly](https://github.com/charlypoly) <sub>&#64;charlypoly</sub> | **241** | 128 | <sub>Paris, France</sub> |
-| 892 | [Wissam Antoun](https://github.com/WissamAntoun) <sub>&#64;WissamAntoun</sub> | **241** | 67 | <sub>Paris-France</sub> |
-| 893 | [frack113](https://github.com/frack113) <sub>&#64;frack113</sub> | **241** | 52 | <sub>France</sub> |
-| 894 | [Alex Zinenko](https://github.com/ftynse) <sub>&#64;ftynse</sub> | **241** | 42 | <sub>Paris, France</sub> |
-| 895 | [Alexandre Salomé](https://github.com/alexandresalome) <sub>&#64;alexandresalome</sub> | **241** | 37 | <sub>Lille, France</sub> |
-| 896 | [Raphael Sourty](https://github.com/raphaelsty) <sub>&#64;raphaelsty</sub> | **241** | 33 | <sub>Paris</sub> |
-| 897 | [amirouche](https://github.com/amirouche) <sub>&#64;amirouche</sub> | **241** | 24 | <sub>Grand Paris, France</sub> |
-| 898 | [Julien Jerphanion](https://github.com/jjerphan) <sub>&#64;jjerphan</sub> | **240** | 201 | <sub>Paris, France</sub> |
-| 899 | [Patrick Massot](https://github.com/PatrickMassot) <sub>&#64;PatrickMassot</sub> | **240** | 93 | <sub>Paris</sub> |
-| 900 | [Jérôme Desboeufs](https://github.com/jdesboeufs) <sub>&#64;jdesboeufs</sub> | **240** | 70 | <sub>Paris</sub> |
-| 901 | [Thierry M.](https://github.com/thierrymarianne) <sub>&#64;thierrymarianne</sub> | **240** | 60 | <sub>Greater Paris Metropolitan Area</sub> |
-| 902 | [Hafid Idrissi](https://github.com/HafidIdrissi) <sub>&#64;HafidIdrissi</sub> | **240** | 37 | <sub>France</sub> |
-| 903 | [Bruno Keith](https://github.com/bkth) <sub>&#64;bkth</sub> | **240** | 16 | <sub>France</sub> |
-| 904 | [Mathieu Ledru](https://github.com/matyo91) <sub>&#64;matyo91</sub> | **240** | 2 | <sub>Paris</sub> |
-| 905 | [Anthony](https://github.com/azerpas) <sub>&#64;azerpas</sub> | **239** | 100 | <sub>Paris</sub> |
-| 906 | [Guillaume P.](https://github.com/TeXitoi) <sub>&#64;TeXitoi</sub> | **239** | 88 | <sub>France</sub> |
-| 907 | [Thomas Bonnet](https://github.com/thomasbnt) <sub>&#64;thomasbnt</sub> | **239** | 84 | <sub>Toulouse, France</sub> |
-| 908 | [Nicolas DEOUX](https://github.com/NDXDeveloper) <sub>&#64;NDXDeveloper</sub> | **239** | 68 | <sub>France</sub> |
-| 909 | [Jan Gorman](https://github.com/JanGorman) <sub>&#64;JanGorman</sub> | **239** | 60 | <sub>Paris, France</sub> |
-| 910 | [Damien Pretet](https://github.com/dpretet) <sub>&#64;dpretet</sub> | **239** | 33 | <sub>France</sub> |
-| 911 | [Pierre Zemb](https://github.com/PierreZ) <sub>&#64;PierreZ</sub> | **238** | 201 | <sub>Brest, France</sub> |
-| 912 | [Julien Bianchi](https://github.com/jubianchi) <sub>&#64;jubianchi</sub> | **238** | 70 | <sub>Lyon, France</sub> |
-| 913 | [Urchade Zaratiana](https://github.com/urchade) <sub>&#64;urchade</sub> | **238** | 51 | <sub>Paris</sub> |
-| 914 | [Hugo Amnov](https://github.com/hugoam) <sub>&#64;hugoam</sub> | **238** | 30 | <sub>Paris, France</sub> |
-| 915 | [Belnadris](https://github.com/belnadris) <sub>&#64;belnadris</sub> | **238** | 12 | <sub>Nantes, France</sub> |
-| 916 | [Jérémie Drouet](https://github.com/jdrouet) <sub>&#64;jdrouet</sub> | **237** | 260 | <sub>France</sub> |
-| 917 | [Prashant Kumar Dey](https://github.com/UnpredictablePrashant) <sub>&#64;UnpredictablePrashant</sub> | **237** | 155 | <sub>France</sub> |
-| 918 | [Erwan DATIN](https://github.com/MacKentoch) <sub>&#64;MacKentoch</sub> | **236** | 312 | <sub>France</sub> |
-| 919 | [Léo Pradel](https://github.com/pradel) <sub>&#64;pradel</sub> | **236** | 132 | <sub>Toulouse, France</sub> |
-| 920 | [Dirane TAFEN](https://github.com/diranetafen) <sub>&#64;diranetafen</sub> | **236** | 115 | <sub>france</sub> |
-| 921 | [Sylvain Zimmer](https://github.com/sylvinus) <sub>&#64;sylvinus</sub> | **236** | 72 | <sub>Paris / Lyon, France</sub> |
-| 922 | [RunxinXu](https://github.com/RunxinXu) <sub>&#64;RunxinXu</sub> | **236** | 33 | <sub>Mercury</sub> |
+| 890 | [Wissam Antoun](https://github.com/WissamAntoun) <sub>&#64;WissamAntoun</sub> | **242** | 67 | <sub>Paris-France</sub> |
+| 891 | [Etienne Lescot](https://github.com/EtienneLescot) <sub>&#64;EtienneLescot</sub> | **242** | 53 | <sub>Rennes, France</sub> |
+| 892 | [Alexandre Salomé](https://github.com/alexandresalome) <sub>&#64;alexandresalome</sub> | **242** | 37 | <sub>Lille, France</sub> |
+| 893 | [amirouche](https://github.com/amirouche) <sub>&#64;amirouche</sub> | **242** | 24 | <sub>Grand Paris, France</sub> |
+| 894 | [Charly Poly](https://github.com/charlypoly) <sub>&#64;charlypoly</sub> | **241** | 128 | <sub>Paris, France</sub> |
+| 895 | [frack113](https://github.com/frack113) <sub>&#64;frack113</sub> | **241** | 52 | <sub>France</sub> |
+| 896 | [Alex Zinenko](https://github.com/ftynse) <sub>&#64;ftynse</sub> | **241** | 42 | <sub>Paris, France</sub> |
+| 897 | [Hafid Idrissi](https://github.com/HafidIdrissi) <sub>&#64;HafidIdrissi</sub> | **241** | 37 | <sub>France</sub> |
+| 898 | [Raphael Sourty](https://github.com/raphaelsty) <sub>&#64;raphaelsty</sub> | **241** | 33 | <sub>Paris</sub> |
+| 899 | [Julien Jerphanion](https://github.com/jjerphan) <sub>&#64;jjerphan</sub> | **240** | 201 | <sub>Paris, France</sub> |
+| 900 | [Patrick Massot](https://github.com/PatrickMassot) <sub>&#64;PatrickMassot</sub> | **240** | 93 | <sub>Paris</sub> |
+| 901 | [Jérôme Desboeufs](https://github.com/jdesboeufs) <sub>&#64;jdesboeufs</sub> | **240** | 70 | <sub>Paris</sub> |
+| 902 | [Bruno Keith](https://github.com/bkth) <sub>&#64;bkth</sub> | **240** | 16 | <sub>France</sub> |
+| 903 | [Anthony](https://github.com/azerpas) <sub>&#64;azerpas</sub> | **239** | 100 | <sub>Paris</sub> |
+| 904 | [Guillaume P.](https://github.com/TeXitoi) <sub>&#64;TeXitoi</sub> | **239** | 88 | <sub>France</sub> |
+| 905 | [Thomas Bonnet](https://github.com/thomasbnt) <sub>&#64;thomasbnt</sub> | **239** | 84 | <sub>Toulouse, France</sub> |
+| 906 | [Nicolas DEOUX](https://github.com/NDXDeveloper) <sub>&#64;NDXDeveloper</sub> | **239** | 68 | <sub>France</sub> |
+| 907 | [Jan Gorman](https://github.com/JanGorman) <sub>&#64;JanGorman</sub> | **239** | 60 | <sub>Paris, France</sub> |
+| 908 | [Mathieu Ledru](https://github.com/matyo91) <sub>&#64;matyo91</sub> | **239** | 2 | <sub>Paris</sub> |
+| 909 | [Pierre Zemb](https://github.com/PierreZ) <sub>&#64;PierreZ</sub> | **238** | 201 | <sub>Brest, France</sub> |
+| 910 | [Thierry M.](https://github.com/thierrymarianne) <sub>&#64;thierrymarianne</sub> | **238** | 60 | <sub>Greater Paris Metropolitan Area</sub> |
+| 911 | [Urchade Zaratiana](https://github.com/urchade) <sub>&#64;urchade</sub> | **238** | 51 | <sub>Paris</sub> |
+| 912 | [Damien Pretet](https://github.com/dpretet) <sub>&#64;dpretet</sub> | **238** | 33 | <sub>France</sub> |
+| 913 | [Hugo Amnov](https://github.com/hugoam) <sub>&#64;hugoam</sub> | **238** | 30 | <sub>Paris, France</sub> |
+| 914 | [Belnadris](https://github.com/belnadris) <sub>&#64;belnadris</sub> | **238** | 12 | <sub>Nantes, France</sub> |
+| 915 | [Jérémie Drouet](https://github.com/jdrouet) <sub>&#64;jdrouet</sub> | **237** | 261 | <sub>France</sub> |
+| 916 | [Prashant Kumar Dey](https://github.com/UnpredictablePrashant) <sub>&#64;UnpredictablePrashant</sub> | **237** | 155 | <sub>France</sub> |
+| 917 | [Julien Bianchi](https://github.com/jubianchi) <sub>&#64;jubianchi</sub> | **237** | 70 | <sub>Lyon, France</sub> |
+| 918 | [RunxinXu](https://github.com/RunxinXu) <sub>&#64;RunxinXu</sub> | **237** | 33 | <sub>Mercury</sub> |
+| 919 | [Erwan DATIN](https://github.com/MacKentoch) <sub>&#64;MacKentoch</sub> | **236** | 312 | <sub>France</sub> |
+| 920 | [Léo Pradel](https://github.com/pradel) <sub>&#64;pradel</sub> | **236** | 132 | <sub>Toulouse, France</sub> |
+| 921 | [Dirane TAFEN](https://github.com/diranetafen) <sub>&#64;diranetafen</sub> | **236** | 115 | <sub>france</sub> |
+| 922 | [Sylvain Zimmer](https://github.com/sylvinus) <sub>&#64;sylvinus</sub> | **236** | 72 | <sub>Paris / Lyon, France</sub> |
 | 923 | [Marc Bouchenoire](https://github.com/marcbouchenoire) <sub>&#64;marcbouchenoire</sub> | **236** | 23 | <sub>Nantes, France</sub> |
 | 924 | [Benjamin Morel](https://github.com/BenMorel) <sub>&#64;BenMorel</sub> | **235** | 128 | <sub>France</sub> |
 | 925 | [Filippo Vicentini](https://github.com/PhilipVinc) <sub>&#64;PhilipVinc</sub> | **235** | 103 | <sub>Paris</sub> |
@@ -1608,13 +1608,13 @@
 | 950 | [Yann Bayle](https://github.com/ybayle) <sub>&#64;ybayle</sub> | **230** | 62 | <sub>France</sub> |
 | 951 | [Gregoire Mielle](https://github.com/greeeg) <sub>&#64;greeeg</sub> | **230** | 22 | <sub>Paris, France</sub> |
 | 952 | [Val Lorentz](https://github.com/progval) <sub>&#64;progval</sub> | **229** | 445 | <sub>Île de France</sub> |
-| 953 | [Katia Aresti](https://github.com/karesti) <sub>&#64;karesti</sub> | **229** | 150 | <sub>Paris</sub> |
-| 954 | [Elisée Maurer](https://github.com/elisee) <sub>&#64;elisee</sub> | **229** | 44 | <sub>Strasbourg, France</sub> |
-| 955 | [Com.Lan](https://github.com/ComlanGiovanni) <sub>&#64;ComlanGiovanni</sub> | **229** | 37 | <sub>Paris, FR</sub> |
-| 956 | [GliGli](https://github.com/gligli) <sub>&#64;gligli</sub> | **229** | 35 | <sub>near Lyon, France</sub> |
-| 957 | [Julian Bilcke](https://github.com/jbilcke) <sub>&#64;jbilcke</sub> | **229** | 35 | <sub>Paris, France</sub> |
+| 953 | [Olivier Cornelis](https://github.com/thiswillbeyourgithub) <sub>&#64;thiswillbeyourgithub</sub> | **229** | 222 | <sub>Paris, France</sub> |
+| 954 | [Katia Aresti](https://github.com/karesti) <sub>&#64;karesti</sub> | **229** | 150 | <sub>Paris</sub> |
+| 955 | [Elisée Maurer](https://github.com/elisee) <sub>&#64;elisee</sub> | **229** | 44 | <sub>Strasbourg, France</sub> |
+| 956 | [Com.Lan](https://github.com/ComlanGiovanni) <sub>&#64;ComlanGiovanni</sub> | **229** | 37 | <sub>Paris, FR</sub> |
+| 957 | [GliGli](https://github.com/gligli) <sub>&#64;gligli</sub> | **229** | 35 | <sub>near Lyon, France</sub> |
 | 958 | [Armel Soro](https://github.com/rm3l) <sub>&#64;rm3l</sub> | **228** | 737 | <sub>Lyon, France</sub> |
-| 959 | [Olivier Cornelis](https://github.com/thiswillbeyourgithub) <sub>&#64;thiswillbeyourgithub</sub> | **228** | 222 | <sub>Paris, France</sub> |
+| 959 | [Julian Bilcke](https://github.com/jbilcke) <sub>&#64;jbilcke</sub> | **228** | 35 | <sub>Paris, France</sub> |
 | 960 | [Congduc Pham](https://github.com/CongducPham) <sub>&#64;CongducPham</sub> | **228** | 16 | <sub>Pau, France</sub> |
 | 961 | [Benoit &#39;BoD&#39; Lubek](https://github.com/BoD) <sub>&#64;BoD</sub> | **227** | 221 | <sub>Lyon, France</sub> |
 | 962 | [rain capsule](https://github.com/busybox11) <sub>&#64;busybox11</sub> | **227** | 188 | <sub>Bordeaux, France</sub> |

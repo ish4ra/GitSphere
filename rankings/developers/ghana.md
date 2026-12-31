@@ -206,38 +206,38 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/eyedol"><img src="https://avatars.githubusercontent.com/u/73175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyedol"><b>Henry Addo</b></a><br><sub>&#64;eyedol</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">74</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/doetotime"><img src="https://avatars.githubusercontent.com/u/43518001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doetotime"><b>Eden</b></a><br><sub>&#64;doetotime</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">19</td>
 <td><sub>Accra</sub></td>
 </tr>
 <tr>
+<td align="right">28</td>
+<td><a href="https://github.com/eyedol"><img src="https://avatars.githubusercontent.com/u/73175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyedol"><b>Henry Addo</b></a><br><sub>&#64;eyedol</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">74</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
 <td align="right">29</td>
 <td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">27</td>
 <td><sub>Accra,Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">44</td>
+<td><sub>Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/adjeibernardmarfo"><img src="https://avatars.githubusercontent.com/u/141770969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adjeibernardmarfo"><b>Bernard Marfo Adjei</b></a><br><sub>&#64;adjeibernardmarfo</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">10</td>
 <td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">44</td>
-<td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>

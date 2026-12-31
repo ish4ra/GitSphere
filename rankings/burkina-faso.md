@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/awesome-one-person-games"><b>Yonaba/awesome-one-person-games</b></a><br><sub>:video&#95;game: A curated list of successul games, made (quite) entirely by a lone gamedev.</sub></td>
 <td align="right"><b>425</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>—</td>
 </tr>
 <tr>

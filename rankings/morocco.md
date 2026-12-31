@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><img src="https://github.com/eddami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddami/nuxt-material-admin"><b>eddami/nuxt-material-admin</b></a><br><sub>Vue-CLI Boilerplate based on Nuxt and vue-material-admin template.</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">145</td>
+<td align="right">144</td>
 <td>Vue</td>
 </tr>
 <tr>

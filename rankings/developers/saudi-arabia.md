@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/ibrasho"><img src="https://avatars.githubusercontent.com/u/188776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrasho"><b>Ibrahim AshShohail</b></a><br><sub>&#64;ibrasho</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">24</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/devmsh"><img src="https://avatars.githubusercontent.com/u/9499808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devmsh"><b>Mohammed S Shurrab</b></a><br><sub>&#64;devmsh</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">45</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -877,10 +877,10 @@
 | 243 | [Xiangjun Tang](https://github.com/yuyujunjun) <sub>&#64;yuyujunjun</sub> | **62** | 60 | <sub>Saudi Arabia</sub> |
 | 244 | [TABISH AYUB RAZA](https://github.com/Tabisharaza) <sub>&#64;Tabisharaza</sub> | **62** | 22 | <sub>Saudi Arabia</sub> |
 | 245 | [Suleiman Al-Othman](https://github.com/sulealothman) <sub>&#64;sulealothman</sub> | **62** | 21 | <sub>Riyadh, Saudi Arabia</sub> |
-| 246 | [Yosif Al-Khlefah](https://github.com/yosif111) <sub>&#64;yosif111</sub> | **61** | 22 | <sub>Riyadh, Saudi Arabia</sub> |
-| 247 | [Eltayeb Ibrahim](https://github.com/abuomerSD) <sub>&#64;abuomerSD</sub> | **60** | 72 | <sub>Riyadh, Saudi Arabia</sub> |
-| 248 | [Mohammad Alsaleh](https://github.com/MAAlsaleh0) <sub>&#64;MAAlsaleh0</sub> | **60** | 41 | <sub>Saudi Arabia, Qassim</sub> |
-| 249 | [Abdulaziz](https://github.com/xAbdaziz) <sub>&#64;xAbdaziz</sub> | **60** | 29 | <sub>Saudi Arabia, Jeddah</sub> |
+| 246 | [Abdulaziz](https://github.com/xAbdaziz) <sub>&#64;xAbdaziz</sub> | **61** | 29 | <sub>Saudi Arabia, Jeddah</sub> |
+| 247 | [Yosif Al-Khlefah](https://github.com/yosif111) <sub>&#64;yosif111</sub> | **61** | 22 | <sub>Riyadh, Saudi Arabia</sub> |
+| 248 | [Eltayeb Ibrahim](https://github.com/abuomerSD) <sub>&#64;abuomerSD</sub> | **60** | 72 | <sub>Riyadh, Saudi Arabia</sub> |
+| 249 | [Mohammad Alsaleh](https://github.com/MAAlsaleh0) <sub>&#64;MAAlsaleh0</sub> | **60** | 41 | <sub>Saudi Arabia, Qassim</sub> |
 | 250 | [Hasan Al-Kaf](https://github.com/hasanalkaf3) <sub>&#64;hasanalkaf3</sub> | **60** | 22 | <sub>Saudi Arabia</sub> |
 
 </details>

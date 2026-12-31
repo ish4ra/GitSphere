@@ -973,7 +973,7 @@
 | 331 | [Dobroslav Atanasov](https://github.com/dobroslav-atanasov) <sub>&#64;dobroslav-atanasov</sub> | **66** | 24 | <sub>Sofia, Bulgaria</sub> |
 | 332 | [Venelin Kochev](https://github.com/venelinkochev) <sub>&#64;venelinkochev</sub> | **66** | 11 | <sub>Bulgaria</sub> |
 | 333 | [Evgenii](https://github.com/EvgeniiGrinko) <sub>&#64;EvgeniiGrinko</sub> | **65** | 98 | <sub>Bulgaria</sub> |
-| 334 | [Tsvetan Tsvetkov](https://github.com/ttsvetko) <sub>&#64;ttsvetko</sub> | **65** | 64 | <sub>Sofia, Bulgaria</sub> |
+| 334 | [Tsvetan Tsvetkov](https://github.com/ttsvetko) <sub>&#64;ttsvetko</sub> | **65** | 66 | <sub>Sofia, Bulgaria</sub> |
 | 335 | [Radoslav Kirilov](https://github.com/smoke) <sub>&#64;smoke</sub> | **65** | 46 | <sub>Plovdiv, Bulgaria</sub> |
 | 336 | [Silviya Karageorgieva](https://github.com/SilviyaKarageorgiev) <sub>&#64;SilviyaKarageorgiev</sub> | **65** | 15 | <sub>Varna, Bulgaria</sub> |
 | 337 | [Vasil Dimitrov](https://github.com/vydimitrov) <sub>&#64;vydimitrov</sub> | **65** | 0 | <sub>Tryavna, BG</sub> |
@@ -1534,7 +1534,7 @@
 | 876 | [Vasil Rangelov](https://github.com/boenrobot) <sub>&#64;boenrobot</sub> | **27** | 72 | <sub>europe://Bulgaria/Plovdiv</sub> |
 | 877 | [Ivan St. Ivanov](https://github.com/ivannov) <sub>&#64;ivannov</sub> | **27** | 69 | <sub>Sofia, Bulgaria</sub> |
 | 878 | [Ivo Karaneshev](https://github.com/justivome) <sub>&#64;justivome</sub> | **27** | 62 | <sub>Sofia, Bulgaria</sub> |
-| 879 | [Hristo Georgiev](https://github.com/gotha) <sub>&#64;gotha</sub> | **27** | 60 | <sub>Sofia, Bulgaria</sub> |
+| 879 | [Hristo Georgiev](https://github.com/gotha) <sub>&#64;gotha</sub> | **27** | 61 | <sub>Sofia, Bulgaria</sub> |
 | 880 | [Nexrem](https://github.com/meganukebmp) <sub>&#64;meganukebmp</sub> | **27** | 57 | <sub>Sofia, Bulgaria</sub> |
 | 881 | [Ivan Marinov](https://github.com/I-M-Marinov) <sub>&#64;I-M-Marinov</sub> | **27** | 56 | <sub>Plovdiv, Bulgaria</sub> |
 | 882 | [Georgi Markov](https://github.com/gogata05) <sub>&#64;gogata05</sub> | **27** | 50 | <sub>Petrich, Bulgaria</sub> |

@@ -549,17 +549,17 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">52</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_qiblah"><b>medyas/flutter&#95;qiblah</b></a><br><sub>Flutter Qiblah is a plugin that allows you to display Qiblah direction in you app with support for both Android and iOS.</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">107</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">52</td>
-<td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -753,7 +753,7 @@
 | CSS | 1 | ▋ | 350 | #41 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
 | C++ | 1 | ▋ | 319 | #42 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #65 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
-| Dockerfile | 1 | ▋ | 155 | #77 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
+| Dockerfile | 1 | ▋ | 156 | #76 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
 | Astro | 1 | ▋ | 128 | #98 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 
 </details>

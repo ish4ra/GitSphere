@@ -773,7 +773,7 @@
 | 139 | [Jonathan Bagua](https://github.com/jbagua) <sub>&#64;jbagua</sub> | **1** | 21 | <sub>Port Moresby - Papua New Guinea</sub> |
 | 140 | [Mr Wisk&#39;ers](https://github.com/17175BonzBee) <sub>&#64;17175BonzBee</sub> | **1** | 20 | <sub>Papua New Guinea</sub> |
 | 141 | [gebok](https://github.com/gebok) <sub>&#64;gebok</sub> | **1** | 20 | <sub>Lae, Morobe</sub> |
-| 142 | [Daniel Tau](https://github.com/danieltau2020) <sub>&#64;danieltau2020</sub> | **1** | 16 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 142 | [Daniel Tau](https://github.com/danieltau2020) <sub>&#64;danieltau2020</sub> | **1** | 17 | <sub>Port Moresby, Papua New Guinea</sub> |
 | 143 | [Nathaniel Yamis](https://github.com/nathanpyamis) <sub>&#64;nathanpyamis</sub> | **1** | 15 | <sub>Lae, Papua New Guinea</sub> |
 | 144 | [Pala Egora](https://github.com/PalaPascoh) <sub>&#64;PalaPascoh</sub> | **1** | 15 | <sub>Papua New Guinea</sub> |
 | 145 | [Alexey Ivanov](https://github.com/alexey-ivanov-official) <sub>&#64;alexey-ivanov-official</sub> | **1** | 14 | <sub>Papua New Guinea</sub> |

@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/etherfi-protocol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/etherfi-protocol/smart-contracts"><b>etherfi-protocol/smart-contracts</b></a><br><sub>ether.fi protocol smart contracts</sub></td>
 <td align="right"><b>150</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>Solidity</td>
 </tr>
 <tr>

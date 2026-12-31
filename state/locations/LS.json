@@ -6,11 +6,11 @@
 "terms": {"count":47,"fingerprint":"47:fd98a999"},
 "termIndex": 0,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Lesotho","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T19:43:08.088Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:45:37.343Z","completedAt":"2026-12-17T15:18:33.487Z","terms":47,"unresolved":0}
 ],
-"stats": {"requests":109,"pages":109,"accounts":857},
+"stats": {"requests":115,"pages":115,"accounts":1157},
 "updatedAt": "2026-12-17T15:18:33.487Z"
 }
