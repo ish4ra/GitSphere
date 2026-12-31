@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/voodooattack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voodooattack/nexusjs"><b>voodooattack/nexusjs</b></a> <sub>archived</sub><br><sub>Nexus.js - The next-gen JavaScript platform</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,088</b></td>
 <td align="right">18</td>
 <td>C++</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/football_analysis"><b>abdullahtarek/football&#95;analysis</b></a><br><sub>This repository contains a comprehensive computer vision/machine learning football project that uses YOLO for object de…</sub></td>
-<td align="right"><b>1,041</b></td>
+<td align="right"><b>1,042</b></td>
 <td align="right">345</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -404,7 +404,7 @@
 <td align="right">55</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/TinyChatEngine"><b>mit-han-lab/TinyChatEngine</b></a><br><sub>TinyChatEngine: On-Device LLM Inference Library</sub></td>
 <td align="right"><b>973</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/ScreenTask"><b>EslaMx7/ScreenTask</b></a><br><sub>🔥 v3 is here - Screen sharing made easy! Share your screen across local devices without internet.</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">250</td>
 <td>C#</td>
 </tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/tennis_analysis"><b>abdullahtarek/tennis&#95;analysis</b></a><br><sub>This project analyzes Tennis players in a video to measure their speed, ball shot speed and number of shots. This proje…</sub></td>
 <td align="right"><b>920</b></td>
-<td align="right">281</td>
+<td align="right">282</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

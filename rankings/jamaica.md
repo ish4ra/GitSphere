@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/marchof.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marchof/java-almanac"><b>marchof/java-almanac</b></a><br><sub>The history and future of Java.</sub></td>
-<td align="right"><b>1,150</b></td>
+<td align="right"><b>1,149</b></td>
 <td align="right">78</td>
 <td>HTML</td>
 </tr>

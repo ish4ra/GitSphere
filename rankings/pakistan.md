@@ -487,14 +487,14 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/realrashid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realrashid/sweet-alert"><b>realrashid/sweet-alert</b></a><br><sub>A BEAUTIFUL, RESPONSIVE, CUSTOMIZABLE, ACCESSIBLE (WAI-ARIA) REPLACEMENT FOR JAVASCRIPT&#39;S POPUP BOXES FOR LARAVEL</sub></td>
-<td align="right"><b>1,153</b></td>
+<td align="right"><b>1,152</b></td>
 <td align="right">166</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/hash3liZer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hash3liZer/WiFiBroot"><b>hash3liZer/WiFiBroot</b></a><br><sub>A Wireless (WPA/WPA2) Pentest/Cracking tool. Captures &amp; Crack 4-way handshake and PMKID key. Also, supports a deauthent…</sub></td>
-<td align="right"><b>1,145</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">188</td>
 <td>Python</td>
 </tr>
@@ -509,13 +509,13 @@
 <td align="right">70</td>
 <td><img src="https://github.com/naqashafzal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naqashafzal/AI-Content-Studio"><b>naqashafzal/AI-Content-Studio</b></a><br><sub>A 100% free &amp; open-source AI Content Automation Tool that writes scripts, generates voiceovers, creates videos, and upl…</sub></td>
 <td align="right"><b>1,105</b></td>
-<td align="right">281</td>
+<td align="right">282</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/shanraisshan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanraisshan/codex-cli-best-practice"><b>shanraisshan/codex-cli-best-practice</b></a><br><sub>from vibe coding to agentic engineering - practice makes codex perfect</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">71</td>
 <td>Python</td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/production-grade-agentic-system"><b>FareedKhan-dev/production-grade-agentic-system</b></a><br><sub>Core 7 layers of production grade agentic system</sub></td>
-<td align="right"><b>1,052</b></td>
+<td align="right"><b>1,054</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/Rykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rykode/Golem"><b>Rykode/Golem</b></a><br><sub>GOLEM (prev. GodotHub): What if Unity Hub and GitHub Desktop had a Baby but its Adopted? Yeah..</sub></td>
-<td align="right"><b>1,022</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">46</td>
 <td>Dart</td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/bc160201983.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port"><b>bc160201983/Uncharted-The-Nathan-Drake-Collection-PC-port</b></a><br><sub>Uncharted: The Nathan Drake Collection PC port (no game files)</sub></td>
-<td align="right"><b>936</b></td>
+<td align="right"><b>937</b></td>
 <td align="right">33</td>
 <td>C++</td>
 </tr>

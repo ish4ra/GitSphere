@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/newfpv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newfpv/YaJarvis"><b>newfpv/YaJarvis</b></a><br><sub>Живой ИИ (Gemini, ChatGPT, Grok, ElevenLabs), музыка без Алисы и умный дом прямо на Яндекс Станции. Чистый Rust, без ПК…</sub></td>
-<td align="right"><b>993</b></td>
-<td align="right">124</td>
+<td align="right"><b>1,082</b></td>
+<td align="right">136</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | Shell | 4 | ██▋ | 4.0k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
 | TypeScript | 4 | ██▋ | 1.5k | #22 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |
-| Rust | 3 | ██ | 3.6k | #7 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
+| Rust | 3 | ██ | 3.7k | #7 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
 | Java | 3 | ██ | 1.0k | #33 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
 | HTML | 3 | ██ | 597 | #52 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | Scala | 2 | █▍ | 879 | #25 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |

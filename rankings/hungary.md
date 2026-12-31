@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>962</b></td>
-<td align="right">42</td>
+<td align="right"><b>964</b></td>
+<td align="right">43</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/fitbit-grafana"><b>arpanghosh8453/fitbit-grafana</b></a><br><sub>A script to fetch data from Fitbit servers using their API and store the data in a local influxdb database and visualiz…</sub></td>
-<td align="right"><b>930</b></td>
+<td align="right"><b>931</b></td>
 <td align="right">84</td>
 <td>Python</td>
 </tr>

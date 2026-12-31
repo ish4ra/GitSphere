@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
-<td align="right"><b>1,139</b></td>
+<td align="right"><b>1,143</b></td>
 <td align="right">59</td>
 <td>C++</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/kde-material-you-colors"><b>luisbocanegra/kde-material-you-colors</b></a><br><sub>Automatic color scheme generator from your wallpaper for KDE Plasma powered by Material You</sub></td>
-<td align="right"><b>1,089</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/okhosting.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okhosting/awesome-storage"><b>okhosting/awesome-storage</b></a><br><sub>A curated list of storage open source tools. Backups, redundancy, sharing, distribution, encryption, etc.</sub></td>
 <td align="right"><b>1,043</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td>—</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/cldrn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cldrn/nmap-nse-scripts"><b>cldrn/nmap-nse-scripts</b></a><br><sub>My collection of nmap NSE scripts</sub></td>
-<td align="right"><b>1,004</b></td>
+<td align="right"><b>1,005</b></td>
 <td align="right">361</td>
 <td>Lua</td>
 </tr>

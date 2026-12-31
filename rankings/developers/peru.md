@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DanielArturoAlejoAlvarez"><img src="https://avatars.githubusercontent.com/u/18106359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielArturoAlejoAlvarez"><b>Daniel Arturo Alejo Álvarez</b></a><br><sub>&#64;DanielArturoAlejoAlvarez</sub></td>
-<td align="right"><b>2,759</b></td>
+<td align="right"><b>2,758</b></td>
 <td align="right">97</td>
 <td><sub>Perú</sub></td>
 </tr>

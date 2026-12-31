@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/maknz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maknz/slack"><b>maknz/slack</b></a><br><sub>A simple PHP package for sending messages to Slack, with a focus on ease of use and elegant syntax.</sub></td>
 <td align="right"><b>1,156</b></td>
-<td align="right">205</td>
+<td align="right">204</td>
 <td>PHP</td>
 </tr>
 </tbody>

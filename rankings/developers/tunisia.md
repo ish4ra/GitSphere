@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,627</b></td>
+<td align="right"><b>3,630</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,289</b></td>
+<td align="right"><b>3,291</b></td>
 <td align="right">97</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/www-root"><img src="https://avatars.githubusercontent.com/u/47294326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/www-root"><b>⚞ Asyrm ⚟</b></a><br><sub>&#64;www-root</sub></td>
-<td align="right"><b>1,762</b></td>
+<td align="right"><b>1,761</b></td>
 <td align="right">2</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/ahmnouira"><img src="https://avatars.githubusercontent.com/u/31603793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmnouira"><b>Ahmed Nouira</b></a><br><sub>&#64;ahmnouira</sub></td>
 <td align="right"><b>1,257</b></td>
-<td align="right">121</td>
+<td align="right">123</td>
 <td><sub>Monastir, Tunisia</sub></td>
 </tr>
 <tr>

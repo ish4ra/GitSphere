@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/OpesanyaAdebayo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpesanyaAdebayo/systems-design"><b>OpesanyaAdebayo/systems-design</b></a><br><sub>All things systems design. Resources, Interview questions, e.t.c</sub></td>
-<td align="right"><b>1,066</b></td>
+<td align="right"><b>1,067</b></td>
 <td align="right">220</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/eyeke04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyeke04/Books"><b>eyeke04/Books</b></a></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">200</td>
 <td>—</td>
 </tr>
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/sirrobot01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sirrobot01/decypharr"><b>sirrobot01/decypharr</b></a><br><sub>Media gateway for Debrid &amp; Usenet.</sub></td>
-<td align="right"><b>967</b></td>
-<td align="right">164</td>
+<td align="right"><b>966</b></td>
+<td align="right">165</td>
 <td>Go</td>
 </tr>
 <tr>

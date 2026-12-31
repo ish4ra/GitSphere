@@ -473,7 +473,7 @@
   {"rank":464,"id":"MDQ6VXNlcjE4Mzg4NjQ0","login":"manishchumun","name":"Manish Chumun","url":"https://github.com/manishchumun","avatarUrl":"https://avatars.githubusercontent.com/u/18388644?s=80&v=4","followers":2,"publicRepos":21,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":465,"id":"U_kgDOCH7XyA","login":"serialcoder-io","name":"serialcoder-io","url":"https://github.com/serialcoder-io","avatarUrl":"https://avatars.githubusercontent.com/u/142530504?s=80&v=4","followers":2,"publicRepos":21,"location":"Port louis, Mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":466,"id":"MDQ6VXNlcjUyNDI5NDk=","login":"plasebo","name":"shane plasebo","url":"https://github.com/plasebo","avatarUrl":"https://avatars.githubusercontent.com/u/5242949?s=80&v=4","followers":2,"publicRepos":20,"location":"Gentilly, Moka, mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":467,"id":"MDQ6VXNlcjMwNzE3NjE4","login":"Akcoonjul","name":"Ankush Coonjul","url":"https://github.com/Akcoonjul","avatarUrl":"https://avatars.githubusercontent.com/u/30717618?s=80&v=4","followers":2,"publicRepos":19,"location":"Sunflower plaine De Gersigny Central Flacq Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":467,"id":"MDQ6VXNlcjMwNzE3NjE4","login":"Akcoonjul","name":"Ankush Coonjul","url":"https://github.com/Akcoonjul","avatarUrl":"https://avatars.githubusercontent.com/u/30717618?s=80&v=4","followers":2,"publicRepos":19,"location":"Sunflower plaine De Gersigny Central Flacq Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":468,"id":"MDQ6VXNlcjgzMTc5NjI2","login":"OgadaMoses","name":"Moses Ogada","url":"https://github.com/OgadaMoses","avatarUrl":"https://avatars.githubusercontent.com/u/83179626?s=80&v=4","followers":2,"publicRepos":19,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":469,"id":"MDQ6VXNlcjI5MDIxMTcz","login":"reallyaditya","name":"Aditya Bholah","url":"https://github.com/reallyaditya","avatarUrl":"https://avatars.githubusercontent.com/u/29021173?s=80&v=4","followers":2,"publicRepos":19,"location":"Port Louis, Mauritius","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":470,"id":"MDQ6VXNlcjEzMTYwODk0","login":"angchoo","name":"Jean-Francois","url":"https://github.com/angchoo","avatarUrl":"https://avatars.githubusercontent.com/u/13160894?s=80&v=4","followers":2,"publicRepos":18,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEwODE3NDA4","login":"stephneu","name":"Jeff","url":"https://github.com/stephneu","avatarUrl":"https://avatars.githubusercontent.com/u/10817408?s=80&v=4","followers":0,"publicRepos":5,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjcyNzkzMjc1","login":"Trilesh19","name":null,"url":"https://github.com/Trilesh19","avatarUrl":"https://avatars.githubusercontent.com/u/72793275?s=80&v=4","followers":0,"publicRepos":5,"location":"Mauritius","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "68a8e392f55cca70",
-"updatedAt": "2026-12-31T11:27:51.425Z",
+"contentHash": "1a4d0eb0f22ca05e",
+"updatedAt": "2026-12-31T12:11:29.062Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T11:27:51.425Z"
+"generatedAt": "2026-12-31T12:11:29.062Z"
 }

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/darula-hpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darula-hpp/shimmer-from-structure"><b>darula-hpp/shimmer-from-structure</b></a><br><sub>A structure-aware skeleton loader that mirrors your rendered UI at runtime. Zero layout duplication. Built for modern f…</sub></td>
-<td align="right"><b>1,142</b></td>
-<td align="right">21</td>
+<td align="right"><b>1,143</b></td>
+<td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>

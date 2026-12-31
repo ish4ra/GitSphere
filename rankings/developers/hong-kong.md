@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tiann"><img src="https://avatars.githubusercontent.com/u/4233744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiann"><b>weishu</b></a><br><sub>&#64;tiann</sub></td>
-<td align="right"><b>11,111</b></td>
+<td align="right"><b>11,132</b></td>
 <td align="right">154</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/yujincheng08"><img src="https://avatars.githubusercontent.com/u/5022927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yujincheng08"><b>LoveSy</b></a><br><sub>&#64;yujincheng08</sub></td>
-<td align="right"><b>5,890</b></td>
+<td align="right"><b>5,891</b></td>
 <td align="right">124</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Sjj1024"><img src="https://avatars.githubusercontent.com/u/48399687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjj1024"><b>1024xiaoshen</b></a><br><sub>&#64;Sjj1024</sub></td>
-<td align="right"><b>2,722</b></td>
+<td align="right"><b>2,721</b></td>
 <td align="right">60</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/TianxingChen"><img src="https://avatars.githubusercontent.com/u/88101805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TianxingChen"><b>Tianxing Chen (陈天行)</b></a><br><sub>&#64;TianxingChen</sub></td>
-<td align="right"><b>1,837</b></td>
+<td align="right"><b>1,838</b></td>
 <td align="right">32</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

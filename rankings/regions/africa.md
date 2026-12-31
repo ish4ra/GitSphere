@@ -10,7 +10,7 @@
 
 <sub><b>🌍 Africa</b> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./africa.md#-top-repositories-in-africa">⭐<br><sub>Repositories</sub><br><sub>5,894 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-developers-in-africa">👥<br><sub>Developers</sub><br><sub>40,915 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-contributors-in-africa">🔥<br><sub>Contributors</sub><br><sub>33,072 ranked · 59 countries</sub></a> |
+| <a href="./africa.md#-top-repositories-in-africa">⭐<br><sub>Repositories</sub><br><sub>5,894 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-developers-in-africa">👥<br><sub>Developers</sub><br><sub>40,926 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-contributors-in-africa">🔥<br><sub>Contributors</sub><br><sub>33,072 ranked · 59 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,14 +40,14 @@
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/72663882?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa"><b>John Mwendwa</b></a> <sub>&#64;JohnMwendwa</sub> | <b>46,537</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/71552773?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peter-kimanzi"><b>Peter Kimanzi</b></a> <sub>&#64;peter-kimanzi</sub> | <b>16,811</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/24494653?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/AbdeenM"><b>Abdeen Mohamed</b></a> <sub>&#64;AbdeenM</sub> | <b>8,436</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/24494653?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/AbdeenM"><b>Abdeen Mohamed</b></a> <sub>&#64;AbdeenM</sub> | <b>8,435</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/107368386?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/OnyedikaBenjamin"><b>Udegbunam Benjamin (Ben Billion)</b></a> <sub>&#64;OnyedikaBenjamin</sub> | <b>6,643</b> | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/160643822?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mohamedelmougy"><b>Mohamed Elmougy</b></a> <sub>&#64;mohamedelmougy</sub> | <b>6,053</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/139779947?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Maher-Elmair"><b>Maher</b></a> <sub>&#64;Maher-Elmair</sub> | <b>5,722</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/160643822?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mohamedelmougy"><b>Mohamed Elmougy</b></a> <sub>&#64;mohamedelmougy</sub> | <b>6,034</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/139779947?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Maher-Elmair"><b>Maher</b></a> <sub>&#64;Maher-Elmair</sub> | <b>5,727</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/91037972?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Davidevlops"><b>David</b></a> <sub>&#64;Davidevlops</sub> | <b>5,255</b> | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/42798758?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dirambora"><b>Diram</b></a> <sub>&#64;dirambora</sub> | <b>5,190</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/42798758?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dirambora"><b>Diram</b></a> <sub>&#64;dirambora</sub> | <b>5,193</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/20604835?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci"><b>Karim shoair</b></a> <sub>&#64;D4Vinci</sub> | <b>4,295</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/128975433?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alaesic"><b>Alae-Eddine</b></a> <sub>&#64;alaesic</sub> | <b>4,098</b> | 🇲🇦 <a href="../developers/morocco.md">Morocco</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/128975433?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alaesic"><b>Alae-Eddine</b></a> <sub>&#64;alaesic</sub> | <b>4,097</b> | 🇲🇦 <a href="../developers/morocco.md">Morocco</a> |
 
 ### 🔥 Top contributors in Africa
 
@@ -113,7 +113,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇨🇫 <a href="../central-african-republic.md">Central African Republic</a> | 🟢 <a href="../central-african-republic.md">100</a> | 1.5k | 🟢 <a href="../developers/central-african-republic.md">33</a> | 🟢 <a href="../contributors/central-african-republic.md">12</a> |
 | 🇹🇩 <a href="../chad.md">Chad</a> | 🟡 <a href="../chad.md">100</a> | 1.4k | 🟢 <a href="../developers/chad.md">337</a> | 🟢 <a href="../contributors/chad.md">152</a> |
 | 🇬🇶 <a href="../equatorial-guinea.md">Equatorial Guinea</a> | 🟢 <a href="../equatorial-guinea.md">100</a> | 674 | 🟢 <a href="../developers/equatorial-guinea.md">88</a> | 🟢 <a href="../contributors/equatorial-guinea.md">42</a> |
-| 🇬🇦 <a href="../gabon.md">Gabon</a> | 🟡 <a href="../gabon.md">100</a> | 293 | 🟢 <a href="../developers/gabon.md">362</a> | 🟢 <a href="../contributors/gabon.md">171</a> |
+| 🇬🇦 <a href="../gabon.md">Gabon</a> | 🟡 <a href="../gabon.md">100</a> | 295 | 🟢 <a href="../developers/gabon.md">373</a> | 🟡 <a href="../contributors/gabon.md">171</a> |
 | 🇸🇹 <a href="../sao-tome-principe.md">São Tomé &amp; Príncipe</a> | 🟢 <a href="../sao-tome-principe.md">100</a> | 66 | 🟢 <a href="../developers/sao-tome-principe.md">22</a> | 🟢 <a href="../contributors/sao-tome-principe.md">7</a> |
 
 ### Eastern Africa

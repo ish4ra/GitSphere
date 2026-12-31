@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuvonsec"><b>Md Shariar Shanaz Shuvon</b></a><br><sub>&#64;shuvonsec</sub></td>
-<td align="right"><b>2,412</b></td>
+<td align="right"><b>2,410</b></td>
 <td align="right">86</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah</sub></td>
-<td align="right"><b>1,783</b></td>
+<td align="right"><b>1,786</b></td>
 <td align="right">744</td>
 <td><sub>Shah Alam, Selangor, Malaysia</sub></td>
 </tr>
@@ -61,13 +61,13 @@
 <td align="right">6</td>
 <td><a href="https://github.com/katiehuangx"><img src="https://avatars.githubusercontent.com/u/81607668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katiehuangx"><b>Katie Huang</b></a><br><sub>&#64;katiehuangx</sub></td>
 <td align="right"><b>1,574</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Shamim-Al-Mamun"><img src="https://avatars.githubusercontent.com/u/86506636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamim-Al-Mamun"><b>Mamun</b></a><br><sub>&#64;Shamim-Al-Mamun</sub></td>
-<td align="right"><b>1,560</b></td>
+<td align="right"><b>1,559</b></td>
 <td align="right">48</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>

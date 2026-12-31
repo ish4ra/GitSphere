@@ -215,20 +215,20 @@
 <td align="right">28</td>
 <td><img src="https://github.com/vue-stripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vue-stripe/vue-stripe"><b>vue-stripe/vue-stripe</b></a><br><sub>Stripe Elements and Checkout as Vue components</sub></td>
 <td align="right"><b>1,127</b></td>
-<td align="right">143</td>
+<td align="right">142</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/adonespitogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonespitogo/AdoBot"><b>adonespitogo/AdoBot</b></a><br><sub>Open-source android spyware</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,085</b></td>
 <td align="right">329</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/markterence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markterence/discord-quest-completer"><b>markterence/discord-quest-completer</b></a><br><sub>A Windows desktop application to complete quests on Discord without installing the full actual games.</sub></td>
-<td align="right"><b>1,073</b></td>
+<td align="right"><b>1,072</b></td>
 <td align="right">105</td>
 <td>Vue</td>
 </tr>

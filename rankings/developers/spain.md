@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,402</b></td>
+<td align="right"><b>38,403</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JCSIVO"><img src="https://avatars.githubusercontent.com/u/104387283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JCSIVO"><b>JCSIVO</b></a><br><sub>&#64;JCSIVO</sub></td>
-<td align="right"><b>7,913</b></td>
+<td align="right"><b>7,912</b></td>
 <td align="right">36</td>
 <td><sub>España, Spain</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/murapadev"><img src="https://avatars.githubusercontent.com/u/10557163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murapadev"><b>Pablo RM</b></a><br><sub>&#64;murapadev</sub></td>
-<td align="right"><b>7,378</b></td>
+<td align="right"><b>7,376</b></td>
 <td align="right">23</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -74,21 +74,21 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/x1xhlol"><img src="https://avatars.githubusercontent.com/u/185671340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x1xhlol"><b>Lucas Valbuena</b></a><br><sub>&#64;x1xhlol</sub></td>
-<td align="right"><b>3,889</b></td>
+<td align="right"><b>3,888</b></td>
 <td align="right">22</td>
 <td><sub>Spain</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/santifer"><img src="https://avatars.githubusercontent.com/u/256850418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santifer"><b>Santiago Fernández de Valderrama Aparicio</b></a><br><sub>&#64;santifer</sub></td>
-<td align="right"><b>3,512</b></td>
+<td align="right"><b>3,515</b></td>
 <td align="right">34</td>
 <td><sub>Seville, Spain</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/noahgift"><img src="https://avatars.githubusercontent.com/u/58792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahgift"><b>Noah Gift</b></a><br><sub>&#64;noahgift</sub></td>
-<td align="right"><b>3,419</b></td>
+<td align="right"><b>3,420</b></td>
 <td align="right">389</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/reduz"><img src="https://avatars.githubusercontent.com/u/6265307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reduz"><b>Juan Linietsky</b></a><br><sub>&#64;reduz</sub></td>
-<td align="right"><b>2,755</b></td>
+<td align="right"><b>2,754</b></td>
 <td align="right">15</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/six2dez"><img src="https://avatars.githubusercontent.com/u/24670991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/six2dez"><b>six2dez</b></a><br><sub>&#64;six2dez</sub></td>
-<td align="right"><b>2,665</b></td>
+<td align="right"><b>2,664</b></td>
 <td align="right">98</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/kaxiii"><img src="https://avatars.githubusercontent.com/u/15610911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaxiii"><b>KAXIII</b></a><br><sub>&#64;kaxiii</sub></td>
-<td align="right"><b>2,480</b></td>
+<td align="right"><b>2,481</b></td>
 <td align="right">16</td>
 <td><sub>Valencia, Spain</sub></td>
 </tr>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/pwntester"><img src="https://avatars.githubusercontent.com/u/125701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pwntester"><b>Alvaro Muñoz</b></a><br><sub>&#64;pwntester</sub></td>
-<td align="right"><b>2,412</b></td>
+<td align="right"><b>2,413</b></td>
 <td align="right">216</td>
 <td><sub>Madrid, Spain</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Alan-TheGentleman"><img src="https://avatars.githubusercontent.com/u/6935240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alan-TheGentleman"><b>Alan Buscaglia</b></a><br><sub>&#64;Alan-TheGentleman</sub></td>
-<td align="right"><b>2,366</b></td>
+<td align="right"><b>2,368</b></td>
 <td align="right">49</td>
 <td><sub>Spain, Barcelona</sub></td>
 </tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayac"><b>Thomas Steiner</b></a><br><sub>&#64;tomayac</sub></td>
-<td align="right"><b>2,046</b></td>
-<td align="right">484</td>
+<td align="right"><b>2,045</b></td>
+<td align="right">485</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/UlisesGascon"><img src="https://avatars.githubusercontent.com/u/5110813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UlisesGascon"><b>Ulises Gascón</b></a><br><sub>&#64;UlisesGascon</sub></td>
-<td align="right"><b>1,808</b></td>
+<td align="right"><b>1,807</b></td>
 <td align="right">310</td>
 <td><sub>Madrid</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/carmocca"><img src="https://avatars.githubusercontent.com/u/11067892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carmocca"><b>Carlos Mocholí</b></a><br><sub>&#64;carmocca</sub></td>
-<td align="right"><b>1,639</b></td>
+<td align="right"><b>1,640</b></td>
 <td align="right">33</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -361,23 +361,23 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/astrojuanlu"><img src="https://avatars.githubusercontent.com/u/316517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astrojuanlu"><b>Juan Luis Cano Rodríguez</b></a><br><sub>&#64;astrojuanlu</sub></td>
-<td align="right"><b>1,440</b></td>
+<td align="right"><b>1,439</b></td>
 <td align="right">491</td>
 <td><sub>Spain</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/dani-garcia"><img src="https://avatars.githubusercontent.com/u/725423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dani-garcia"><b>Daniel García</b></a><br><sub>&#64;dani-garcia</sub></td>
+<td align="right"><b>1,436</b></td>
+<td align="right">28</td>
+<td><sub>Asturias, Spain</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/nucliweb"><img src="https://avatars.githubusercontent.com/u/1307927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nucliweb"><b>Joan León</b></a><br><sub>&#64;nucliweb</sub></td>
 <td align="right"><b>1,435</b></td>
 <td align="right">316</td>
 <td><sub>Girona, Spain</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/dani-garcia"><img src="https://avatars.githubusercontent.com/u/725423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dani-garcia"><b>Daniel García</b></a><br><sub>&#64;dani-garcia</sub></td>
-<td align="right"><b>1,435</b></td>
-<td align="right">28</td>
-<td><sub>Asturias, Spain</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/fernandorototech"><img src="https://avatars.githubusercontent.com/u/356884002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernandorototech"><b>Carlos</b></a><br><sub>&#64;fernandorototech</sub></td>
-<td align="right"><b>1,422</b></td>
+<td align="right"><b>1,424</b></td>
 <td align="right">53</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/antonio"><img src="https://avatars.githubusercontent.com/u/17516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonio"><b>Antonio Santos</b></a><br><sub>&#64;antonio</sub></td>
 <td align="right"><b>1,341</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><sub>Huelva, Spain</sub></td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Iannnmx"><img src="https://avatars.githubusercontent.com/u/186136034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iannnmx"><b>Alvaro</b></a><br><sub>&#64;Iannnmx</sub></td>
-<td align="right"><b>1,193</b></td>
+<td align="right"><b>1,217</b></td>
 <td align="right">50</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/muhammed"><img src="https://avatars.githubusercontent.com/u/34653781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammed"><b>Muhammed Erdem</b></a><br><sub>&#64;muhammed</sub></td>
-<td align="right"><b>952</b></td>
+<td align="right"><b>953</b></td>
 <td align="right">2</td>
 <td><sub>Madrid, Spain</sub></td>
 </tr>
@@ -812,8 +812,8 @@
 | 178 | [Alvaro Saburido](https://github.com/alvarosabu) <sub>&#64;alvarosabu</sub> | **549** | 147 | <sub>Barcelona, Spain</sub> |
 | 179 | [Victor M. Alvarez](https://github.com/plusvic) <sub>&#64;plusvic</sub> | **549** | 23 | <sub>Bilbao, Spain</sub> |
 | 180 | [Ben Evans](https://github.com/kittylyst) <sub>&#64;kittylyst</sub> | **546** | 100 | <sub>Barcelona, Catalonia</sub> |
-| 181 | [Sandoche ADITTANE](https://github.com/sandoche) <sub>&#64;sandoche</sub> | **533** | 203 | <sub>Spain</sub> |
-| 182 | [Sergio Rubio](https://github.com/rubiojr) <sub>&#64;rubiojr</sub> | **532** | 451 | <sub>Barcelona, Spain</sub> |
+| 181 | [Sergio Rubio](https://github.com/rubiojr) <sub>&#64;rubiojr</sub> | **532** | 451 | <sub>Barcelona, Spain</sub> |
+| 182 | [Sandoche ADITTANE](https://github.com/sandoche) <sub>&#64;sandoche</sub> | **532** | 203 | <sub>Spain</sub> |
 | 183 | [Diego Vicente](https://github.com/diego-vicente) <sub>&#64;diego-vicente</sub> | **532** | 75 | <sub>Madrid, Spain</sub> |
 | 184 | [Ubiratan Soares](https://github.com/ubiratansoares) <sub>&#64;ubiratansoares</sub> | **532** | 14 | <sub>Barcelona, Spain</sub> |
 | 185 | [Edgar Riba](https://github.com/edgarriba) <sub>&#64;edgarriba</sub> | **531** | 131 | <sub>Barcelona, Spain</sub> |

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/mifth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifth/mifthtools"><b>mifth/mifthtools</b></a><br><sub>MifthTools</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>925</b></td>
 <td align="right">128</td>
 <td>Python</td>
 </tr>

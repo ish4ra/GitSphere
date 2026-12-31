@@ -116,14 +116,14 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/devaslanphp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devaslanphp/project-management"><b>devaslanphp/project-management</b></a><br><sub>An open source Project management tool based on Laravel and Filament</sub></td>
-<td align="right"><b>1,098</b></td>
+<td align="right"><b>1,099</b></td>
 <td align="right">335</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Akramz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow"><b>Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow</b></a><br><sub>Notes &amp; exercise solutions of Part I from the book: &quot;Hands-On ML with Scikit-Learn, Keras &amp; TensorFlow: Concepts, Tools…</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">422</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/meel-hd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meel-hd/lofi-engine"><b>meel-hd/lofi-engine</b></a><br><sub>Generate LoFi music on the go, offline and locally.</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,040</b></td>
 <td align="right">93</td>
 <td>Svelte</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Blackout"><b>ZeroMemoryEx/Blackout</b></a><br><sub>kill anti-malware protected processes ( BYOVD )</sub></td>
-<td align="right"><b>1,006</b></td>
+<td align="right"><b>1,007</b></td>
 <td align="right">157</td>
 <td>C++</td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/Datlyfe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Datlyfe/jira_clone"><b>Datlyfe/jira&#95;clone</b></a><br><sub>A Jira clone built with Vuejs &amp; Nodejs/Graphql</sub></td>
 <td align="right"><b>945</b></td>
-<td align="right">170</td>
+<td align="right">169</td>
 <td>Vue</td>
 </tr>
 <tr>

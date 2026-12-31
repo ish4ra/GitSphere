@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,733</b></td>
+<td align="right"><b>22,734</b></td>
 <td align="right">206</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/bisqwit"><img src="https://avatars.githubusercontent.com/u/39278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bisqwit"><b>Joel Yliluoma</b></a><br><sub>&#64;bisqwit</sub></td>
 <td align="right"><b>3,079</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/HollowMan6"><img src="https://avatars.githubusercontent.com/u/43995067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HollowMan6"><b>ℍ𝕠𝕝𝕝𝕠𝕨 𝕄𝕒𝕟</b></a><br><sub>&#64;HollowMan6</sub></td>
-<td align="right"><b>1,675</b></td>
+<td align="right"><b>1,677</b></td>
 <td align="right">95</td>
 <td><sub>Otaniemi, Espoo, Finland</sub></td>
 </tr>
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugovk"><b>Hugo van Kemenade</b></a><br><sub>&#64;hugovk</sub></td>
-<td align="right"><b>1,231</b></td>
-<td align="right">1,426</td>
+<td align="right"><b>1,232</b></td>
+<td align="right">1,427</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/lhartikk"><img src="https://avatars.githubusercontent.com/u/1086545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhartikk"><b>Lauri Hartikka</b></a><br><sub>&#64;lhartikk</sub></td>
-<td align="right"><b>759</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">20</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -824,9 +824,9 @@
 | 190 | [Mikhail Deriabin](https://github.com/MikhailDeriabin) <sub>&#64;MikhailDeriabin</sub> | **202** | 7 | <sub>Finland</sub> |
 | 191 | [Nikan Doosti](https://github.com/Nikronic) <sub>&#64;Nikronic</sub> | **200** | 52 | <sub>Helsinki Metropolitan Area</sub> |
 | 192 | [Juha Nurmi](https://github.com/juhanurmi) <sub>&#64;juhanurmi</sub> | **197** | 17 | <sub>Finland</sub> |
-| 193 | [Marijn van Vliet](https://github.com/wmvanvliet) <sub>&#64;wmvanvliet</sub> | **196** | 116 | <sub>Helsinki, Finland</sub> |
-| 194 | [Cal Paterson](https://github.com/calpaterson) <sub>&#64;calpaterson</sub> | **196** | 58 | <sub>Helsinki</sub> |
-| 195 | [Riku Rouvila](https://github.com/rikukissa) <sub>&#64;rikukissa</sub> | **195** | 162 | <sub>Tampere, Finland</sub> |
+| 193 | [Riku Rouvila](https://github.com/rikukissa) <sub>&#64;rikukissa</sub> | **196** | 162 | <sub>Tampere, Finland</sub> |
+| 194 | [Marijn van Vliet](https://github.com/wmvanvliet) <sub>&#64;wmvanvliet</sub> | **196** | 116 | <sub>Helsinki, Finland</sub> |
+| 195 | [Cal Paterson](https://github.com/calpaterson) <sub>&#64;calpaterson</sub> | **196** | 58 | <sub>Helsinki</sub> |
 | 196 | [Dirk-Jan C. Binnema](https://github.com/djcb) <sub>&#64;djcb</sub> | **195** | 16 | <sub>Helsinki, Finland</sub> |
 | 197 | [Jussi Pakkanen](https://github.com/jpakkane) <sub>&#64;jpakkane</sub> | **190** | 148 | <sub>Finland</sub> |
 | 198 | [Pauli Jokela](https://github.com/Dids) <sub>&#64;Dids</sub> | **190** | 90 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

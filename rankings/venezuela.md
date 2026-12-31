@@ -54,13 +54,13 @@
 <td align="right">5</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/rofi-themes-collection"><b>newmanls/rofi-themes-collection</b></a><br><sub>Themes Collection for Rofi Launcher</sub></td>
 <td align="right"><b>1,051</b></td>
-<td align="right">65</td>
+<td align="right">66</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/maxsteeel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxsteeel/nomount"><b>maxsteeel/nomount</b></a><br><sub>NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.</sub></td>
-<td align="right"><b>915</b></td>
+<td align="right"><b>916</b></td>
 <td align="right">110</td>
 <td>C</td>
 </tr>

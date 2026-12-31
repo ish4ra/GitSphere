@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/wg-obfuscator"><b>ClusterM/wg-obfuscator</b></a><br><sub>WireGuard Obfuscator - simple obfuscator for WireGuard. Useful if your ISP/government blocks WireGuard traffic.</sub></td>
-<td align="right"><b>1,095</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">73</td>
 <td>C</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/DNedic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DNedic/lockfree"><b>DNedic/lockfree</b></a><br><sub>A collection of lock-free data structures written in standard C++11</sub></td>
-<td align="right"><b>992</b></td>
+<td align="right"><b>993</b></td>
 <td align="right">61</td>
 <td>C++</td>
 </tr>

@@ -5,7 +5,7 @@
 "country": {"code":"GU","name":"Guam","slug":"guam"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":186,"measuredAccounts":186,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":34,"terms":34,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":186,"measuredAccounts":186,"measurementBacklog":0,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":34,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjg5NjUxNTIz","login":"leonshimizu","name":"Leon Shimizu","url":"https://github.com/leonshimizu","avatarUrl":"https://avatars.githubusercontent.com/u/89651523?s=80&v=4","followers":5,"publicRepos":88,"location":"Guam (UTC+10)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":32661,"commits":25423,"pullRequests":6063,"reviews":44,"issues":1130,"repositories":1,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":2,"id":"U_kgDODUcATQ","login":"LloydBurris985","name":"Lloyd Burris","url":"https://github.com/LloydBurris985","avatarUrl":"https://avatars.githubusercontent.com/u/222756941?s=80&v=4","followers":0,"publicRepos":16,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":947,"commits":946,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
@@ -47,8 +47,8 @@
   {"rank":38,"id":"U_kgDOEA9EqA","login":"m42906864-cyber","name":"CyberZ3ro","url":"https://github.com/m42906864-cyber","avatarUrl":"https://avatars.githubusercontent.com/u/269436072?s=80&v=4","followers":0,"publicRepos":0,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-29T21:00:00Z","windowTo":"2026-12-29T21:00:00Z","measuredOn":"2026-12-29"}},
   {"rank":39,"id":"U_kgDOEaDPCA","login":"rhondapadmorehill-lang","name":null,"url":"https://github.com/rhondapadmorehill-lang","avatarUrl":"https://avatars.githubusercontent.com/u/295751432?s=80&v=4","followers":0,"publicRepos":0,"location":"Guam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-26T21:00:00Z","windowTo":"2026-12-26T21:00:00Z","measuredOn":"2026-12-26"}}
 ],
-"contentHash": "8a1e25fd0348ea66",
-"updatedAt": "2026-12-31T03:19:59.666Z",
+"contentHash": "fd05d58414cb1957",
+"updatedAt": "2026-12-31T12:11:29.062Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T03:19:59.666Z"
+"generatedAt": "2026-12-31T12:11:29.062Z"
 }

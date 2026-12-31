@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NachoOFC"><img src="https://avatars.githubusercontent.com/u/105531940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NachoOFC"><b>Nacho</b></a><br><sub>&#64;NachoOFC</sub></td>
-<td align="right"><b>2,260</b></td>
+<td align="right"><b>2,262</b></td>
 <td align="right">101</td>
 <td><sub>Puerto Montt, Chile</sub></td>
 </tr>
@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blandskron"><b>Bastian Landskron</b></a><br><sub>&#64;Blandskron</sub></td>
+<td align="right"><b>1,227</b></td>
+<td align="right">22</td>
+<td><sub>Santiago Chile</sub></td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/Mjrovai"><img src="https://avatars.githubusercontent.com/u/17109416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mjrovai"><b>Marcelo Rovai</b></a><br><sub>&#64;Mjrovai</sub></td>
 <td align="right"><b>1,221</b></td>
 <td align="right">138</td>
 <td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blandskron"><b>Bastian Landskron</b></a><br><sub>&#64;Blandskron</sub></td>
-<td align="right"><b>1,221</b></td>
-<td align="right">22</td>
-<td><sub>Santiago Chile</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1666,14 +1666,14 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Santiago | 371 | ████████ | #3 <a href="https://github.com/Mjrovai">&#64;Mjrovai</a> |
+| Santiago | 371 | ████████ | #4 <a href="https://github.com/Mjrovai">&#64;Mjrovai</a> |
 | Santiago de Chile | 44 | █ | #57 <a href="https://github.com/dayanMichelle">&#64;dayanMichelle</a> |
 | Viña del Mar | 19 | ▍ | #29 <a href="https://github.com/richonguzman">&#64;richonguzman</a> |
 | Concepción | 19 | ▍ | #90 <a href="https://github.com/gfrubi">&#64;gfrubi</a> |
 | Valdivia | 11 | ▎ | #18 <a href="https://github.com/tomas">&#64;tomas</a> |
 | Temuco | 10 | ▎ | #157 <a href="https://github.com/hzambran">&#64;hzambran</a> |
 | Puerto Montt | 9 | ▎ | #1 <a href="https://github.com/NachoOFC">&#64;NachoOFC</a> |
-| Santiago Chile | 9 | ▎ | #4 <a href="https://github.com/Blandskron">&#64;Blandskron</a> |
+| Santiago Chile | 9 | ▎ | #3 <a href="https://github.com/Blandskron">&#64;Blandskron</a> |
 | Santiago - Chile | 9 | ▎ | #31 <a href="https://github.com/domingomery">&#64;domingomery</a> |
 | Valparaíso | 7 | ▏ | #20 <a href="https://github.com/rivaquiroga">&#64;rivaquiroga</a> |
 | Antofagasta | 6 | ▏ | #12 <a href="https://github.com/MARSFOREVER472">&#64;MARSFOREVER472</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

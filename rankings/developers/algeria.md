@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/bencheayoub"><img src="https://avatars.githubusercontent.com/u/147947828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bencheayoub"><b>Ayoub BenChetioui</b></a><br><sub>&#64;bencheayoub</sub></td>
-<td align="right"><b>2,256</b></td>
+<td align="right"><b>2,255</b></td>
 <td align="right">37</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/NOUHABL"><img src="https://avatars.githubusercontent.com/u/213374654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOUHABL"><b>NOUHA</b></a><br><sub>&#64;NOUHABL</sub></td>
-<td align="right"><b>1,531</b></td>
+<td align="right"><b>1,528</b></td>
 <td align="right">34</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/hocinebouarara"><img src="https://avatars.githubusercontent.com/u/47678189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hocinebouarara"><b>hocine bouarara</b></a><br><sub>&#64;hocinebouarara</sub></td>
-<td align="right"><b>1,481</b></td>
+<td align="right"><b>1,480</b></td>
 <td align="right">73</td>
 <td><sub>algeria</sub></td>
 </tr>

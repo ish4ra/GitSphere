@@ -899,7 +899,7 @@
 | 257 | [ANICADE Tech](https://github.com/TresforWrld) <sub>&#64;TresforWrld</sub> | **14** | 94 | <sub>Zambia</sub> |
 | 258 | [Mukela Katungu](https://github.com/Mukela12) <sub>&#64;Mukela12</sub> | **14** | 76 | <sub>Lusaka</sub> |
 | 259 | [Bokele Wakiza Franck](https://github.com/bokele) <sub>&#64;bokele</sub> | **14** | 68 | <sub>zambia-Lusaka</sub> |
-| 260 | [Wazama](https://github.com/Wazanyirenda) <sub>&#64;Wazanyirenda</sub> | **14** | 49 | <sub>Lusaka, Lusaka, Zambia</sub> |
+| 260 | [Wazama](https://github.com/Wazanyirenda) <sub>&#64;Wazanyirenda</sub> | **14** | 50 | <sub>Lusaka, Lusaka, Zambia</sub> |
 | 261 | [Kaweme](https://github.com/KawemeKowa) <sub>&#64;KawemeKowa</sub> | **14** | 29 | <sub>Lusaka</sub> |
 | 262 | [David Nkana](https://github.com/DavidNkana) <sub>&#64;DavidNkana</sub> | **14** | 28 | <sub>Lusaka, Zambia</sub> |
 | 263 | [Bernard Namangala](https://github.com/Bernard-Namangala) <sub>&#64;Bernard-Namangala</sub> | **14** | 24 | <sub>Zambia</sub> |

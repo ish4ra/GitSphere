@@ -613,14 +613,14 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
-<td align="right"><b>1,154</b></td>
-<td align="right">322</td>
+<td align="right"><b>1,155</b></td>
+<td align="right">323</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/tokotype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokotype/PlusJakartaSans"><b>tokotype/PlusJakartaSans</b></a><br><sub>+Jakarta Sans is a open-source fonts. Designed for Jakarta &quot;City of collaboration&quot; program in 2020.</sub></td>
-<td align="right"><b>1,149</b></td>
+<td align="right"><b>1,150</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/dimartarmizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimartarmizi/map-to-poster"><b>dimartarmizi/map-to-poster</b></a><br><sub>MapToPoster JS is a client-side web app that turns any location into a high-resolution, customizable map poster with va…</sub></td>
-<td align="right"><b>1,140</b></td>
+<td align="right"><b>1,141</b></td>
 <td align="right">171</td>
 <td>JavaScript</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Waifu-Vtuber"><b>ardha27/AI-Waifu-Vtuber</b></a><br><sub>AI Vtuber for Streaming on Youtube/Twitch</sub></td>
-<td align="right"><b>1,132</b></td>
+<td align="right"><b>1,133</b></td>
 <td align="right">178</td>
 <td>Python</td>
 </tr>
@@ -664,13 +664,13 @@
 <td><img src="https://github.com/Zyrexnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zyrexnn/Cybermes"><b>Zyrexnn/Cybermes</b></a><br><sub>Autonomous Offensive Security, Bug Bounty &amp; Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning…</sub></td>
 <td align="right"><b>1,131</b></td>
 <td align="right">195</td>
-<td>Python</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/sandhikagalih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandhikagalih/project-kalian"><b>sandhikagalih/project-kalian</b></a><br><sub>Menyimpan daftar Project Kalian yang sudah disubmit di Discord</sub></td>
 <td align="right"><b>1,119</b></td>
-<td align="right">219</td>
+<td align="right">220</td>
 <td>—</td>
 </tr>
 <tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/raexera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raexera/tokyo"><b>raexera/tokyo</b></a> <sub>archived</sub><br><sub>BSPWM</sub></td>
-<td align="right"><b>1,056</b></td>
+<td align="right"><b>1,055</b></td>
 <td align="right">72</td>
 <td>Shell</td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/MrSanZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSanZz/KawaiiGPT"><b>MrSanZz/KawaiiGPT</b></a><br><sub>WormGPT kawaii ver</sub></td>
-<td align="right"><b>987</b></td>
+<td align="right"><b>991</b></td>
 <td align="right">267</td>
 <td>Python</td>
 </tr>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (16 repositories)</summary>
+<summary><b>23 languages</b> — led by Python (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 58k | #1 <a href="https://github.com/HunxByts/GhostTrack">HunxByts/GhostTrack</a> |
-| JavaScript | 13 | ██████▌ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
-| TypeScript | 12 | ██████ | 43k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
-| No language detected | 11 | █████▌ | 46k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
-| Go | 8 | ████ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
-| PHP | 8 | ████ | 11k | #37 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
-| Shell | 6 | ███ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
-| CSS | 4 | ██ | 9.0k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
-| HTML | 3 | █▌ | 11k | #16 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
-| Kotlin | 3 | █▌ | 10k | #8 <a href="https://github.com/zetbaitsu/Compressor">zetbaitsu/Compressor</a> |
-| Rust | 3 | █▌ | 8.3k | #18 <a href="https://github.com/zhinea/tinydroid">zhinea/tinydroid</a> |
-| Java | 2 | █ | 5.0k | #19 <a href="https://github.com/anggrayudi/android-hidden-api">anggrayudi/android-hidden-api</a> |
+| Python | 15 | ████████ | 57k | #1 <a href="https://github.com/HunxByts/GhostTrack">HunxByts/GhostTrack</a> |
+| JavaScript | 13 | ██████▉ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
+| TypeScript | 12 | ██████▍ | 43k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
+| No language detected | 11 | █████▉ | 46k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
+| Go | 9 | ████▊ | 20k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
+| PHP | 8 | ████▎ | 11k | #37 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
+| Shell | 6 | ███▎ | 17k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
+| CSS | 4 | ██▏ | 9.0k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
+| HTML | 3 | █▋ | 11k | #16 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
+| Kotlin | 3 | █▋ | 10k | #8 <a href="https://github.com/zetbaitsu/Compressor">zetbaitsu/Compressor</a> |
+| Rust | 3 | █▋ | 8.3k | #18 <a href="https://github.com/zhinea/tinydroid">zhinea/tinydroid</a> |
+| Java | 2 | █▏ | 5.0k | #19 <a href="https://github.com/anggrayudi/android-hidden-api">anggrayudi/android-hidden-api</a> |
 | Lua | 1 | ▌ | 3.6k | #20 <a href="https://github.com/raexera/yoru">raexera/yoru</a> |
 | Astro | 1 | ▌ | 2.0k | #36 <a href="https://github.com/hilmanski/freeStuffDev">hilmanski/freeStuffDev</a> |
 | Swift | 1 | ▌ | 1.9k | #43 <a href="https://github.com/kevinhermawan/Ollamac">kevinhermawan/Ollamac</a> |

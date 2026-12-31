@@ -100,7 +100,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 507 | <sub>mkantem/tikzedt · ★ 26</sub> |
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 439 | <sub>turkbull/FutureClient-v3.1 · ★ 38</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 94 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
-| 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 293 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
+| 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 295 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 281 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
 | 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 100 | 158 | <sub>moustapha-aden/sakinah · ★ 10</sub> |
 | 53 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 100 | 150 | <sub>tecmie/rettiwt · ★ 71</sub> |
@@ -129,7 +129,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 510k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 177k</sub> |
 | 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 398k | <sub>shanraisshan/claude-code-best-pract… · ★ 77k</sub> |
 | 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 292k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
-| 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 272k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
+| 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 273k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 202k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 197k | <sub>AdguardTeam/AdGuardHome · ★ 40k</sub> |
 | 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 172k | <sub>htr-tech/zphisher · ★ 18k</sub> |

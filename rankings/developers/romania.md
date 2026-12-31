@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/eugenp"><img src="https://avatars.githubusercontent.com/u/1022859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eugenp"><b>Eugen</b></a><br><sub>&#64;eugenp</sub></td>
-<td align="right"><b>10,890</b></td>
+<td align="right"><b>10,889</b></td>
 <td align="right">3</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmihalcea"><b>Vlad Mihalcea</b></a><br><sub>&#64;vladmihalcea</sub></td>
 <td align="right"><b>4,254</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
 <tr>
@@ -53,28 +53,28 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntdevlabs"><img src="https://avatars.githubusercontent.com/u/38796849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntdevlabs"><b>NTDEV</b></a><br><sub>&#64;ntdevlabs</sub></td>
-<td align="right"><b>2,549</b></td>
+<td align="right"><b>2,550</b></td>
 <td align="right">5</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/DariusHQ"><img src="https://avatars.githubusercontent.com/u/316382256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DariusHQ"><b>Darius</b></a><br><sub>&#64;DariusHQ</sub></td>
-<td align="right"><b>2,138</b></td>
+<td align="right"><b>2,136</b></td>
 <td align="right">12</td>
 <td><sub>Romania, Bucharest</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,773</b></td>
+<td align="right"><b>1,778</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/TOPDEV99999"><img src="https://avatars.githubusercontent.com/u/296813120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TOPDEV99999"><b>OmniAgent</b></a><br><sub>&#64;TOPDEV99999</sub></td>
-<td align="right"><b>1,757</b></td>
+<td align="right"><b>1,758</b></td>
 <td align="right">21</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/AringoldX"><img src="https://avatars.githubusercontent.com/u/15697781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AringoldX"><b>Aringold</b></a><br><sub>&#64;AringoldX</sub></td>
-<td align="right"><b>1,463</b></td>
+<td align="right"><b>1,464</b></td>
 <td align="right">121</td>
 <td><sub>Bacău, Rumania</sub></td>
 </tr>

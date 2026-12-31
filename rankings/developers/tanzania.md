@@ -493,31 +493,31 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/adamwreuben"><img src="https://avatars.githubusercontent.com/u/41506074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamwreuben"><b>Adam Reuben</b></a><br><sub>&#64;adamwreuben</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">71</td>
+<td><sub>Dar es salaam , Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/innocentmasuki"><img src="https://avatars.githubusercontent.com/u/40557241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmasuki"><b>Innocent Masuki</b></a><br><sub>&#64;innocentmasuki</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">40</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/LucasJohnNyamhanga"><img src="https://avatars.githubusercontent.com/u/59226592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LucasJohnNyamhanga"><b>Lucas John</b></a><br><sub>&#64;LucasJohnNyamhanga</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">17</td>
 <td><sub>Mwanza, Tanzania.</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/mRanonyMousTZ"><img src="https://avatars.githubusercontent.com/u/38766899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mRanonyMousTZ"><b>mRanonyMousTZ</b></a><br><sub>&#64;mRanonyMousTZ</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">13</td>
 <td><sub>TANZANIA</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/adamwreuben"><img src="https://avatars.githubusercontent.com/u/41506074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamwreuben"><b>Adam Reuben</b></a><br><sub>&#64;adamwreuben</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">71</td>
-<td><sub>Dar es salaam , Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1488,7 +1488,7 @@
 | 830 | [stephan Mgaya](https://github.com/smgaya) <sub>&#64;smgaya</sub> | **9** | 364 | <sub>Costech, Dar es salaam, Tanzania</sub> |
 | 831 | [Coder](https://github.com/luckmoshy) <sub>&#64;luckmoshy</sub> | **9** | 113 | <sub>Tanzania</sub> |
 | 832 | [Erick Philbert](https://github.com/epk2112) <sub>&#64;epk2112</sub> | **9** | 74 | <sub>Dar es Salaam, Tanzania</sub> |
-| 833 | [Octavian Rwehumbiza](https://github.com/Ocdeed) <sub>&#64;Ocdeed</sub> | **9** | 72 | <sub>Dar es salaam Tanzania</sub> |
+| 833 | [Octavian Rwehumbiza](https://github.com/Ocdeed) <sub>&#64;Ocdeed</sub> | **9** | 73 | <sub>Dar es salaam Tanzania</sub> |
 | 834 | [Joseph Gabriel Mahembega](https://github.com/jhembe) <sub>&#64;jhembe</sub> | **9** | 67 | <sub>Dar es salaam</sub> |
 | 835 | [sadick mghase](https://github.com/mghase) <sub>&#64;mghase</sub> | **9** | 67 | <sub>Dodoma, Tanzania</sub> |
 | 836 | [Stephen Issah](https://github.com/issah1554) <sub>&#64;issah1554</sub> | **9** | 59 | <sub>Tanzania, Dar es salaam</sub> |

@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/eimg"><img src="https://avatars.githubusercontent.com/u/339304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eimg"><b>Ei Maung</b></a><br><sub>&#64;eimg</sub></td>
 <td align="right"><b>4,437</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/thetmyoekhaing"><img src="https://avatars.githubusercontent.com/u/108823930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thetmyoekhaing"><b>Thet Myoe Khaing</b></a><br><sub>&#64;thetmyoekhaing</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">64</td>
 <td><sub>Yangon Myanmar</sub></td>
 </tr>
@@ -822,7 +822,7 @@
 | 188 | [Than Htoo Aung](https://github.com/thanhtuaung) <sub>&#64;thanhtuaung</sub> | **35** | 21 | <sub>Mandalay</sub> |
 | 189 | [Miss](https://github.com/thandar-kw) <sub>&#64;thandar-kw</sub> | **35** | 0 | <sub>Rakhine State</sub> |
 | 190 | [H3inHt3t](https://github.com/DeevD) <sub>&#64;DeevD</sub> | **34** | 160 | <sub>Yangon, Myanmar</sub> |
-| 191 | [Kyaw Naing Win](https://github.com/knwin) <sub>&#64;knwin</sub> | **34** | 66 | <sub>Myanmar</sub> |
+| 191 | [Kyaw Naing Win](https://github.com/knwin) <sub>&#64;knwin</sub> | **34** | 68 | <sub>Myanmar</sub> |
 | 192 | [Kaung Thant](https://github.com/CraziiIvan) <sub>&#64;CraziiIvan</sub> | **34** | 15 | <sub>Mandalay, Myanmar</sub> |
 | 193 | [Pyae Phyo Aung](https://github.com/felixaung) <sub>&#64;felixaung</sub> | **34** | 6 | <sub>Yangon, Myanmar</sub> |
 | 194 | [ZALKO](https://github.com/mmktw07) <sub>&#64;mmktw07</sub> | **34** | 4 | <sub>Myanmar</sub> |

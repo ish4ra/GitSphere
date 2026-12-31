@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Elbagoury"><img src="https://avatars.githubusercontent.com/u/9639673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elbagoury"><b>Elbagoury</b></a><br><sub>&#64;Elbagoury</sub></td>
-<td align="right"><b>1,516</b></td>
+<td align="right"><b>1,518</b></td>
 <td align="right">24</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju</sub></td>
-<td align="right"><b>1,377</b></td>
+<td align="right"><b>1,379</b></td>
 <td align="right">77</td>
 <td><sub>Buraydah, Kingdom of Saudi Arabia (KSA)</sub></td>
 </tr>
@@ -861,7 +861,7 @@
 | 227 | [Dev-Salem](https://github.com/Dev-Salem) <sub>&#64;Dev-Salem</sub> | **66** | 32 | <sub>Saudi Arabia</sub> |
 | 228 | [Ph33r](https://github.com/Ph33rr) <sub>&#64;Ph33rr</sub> | **66** | 14 | <sub>Jeddah, Saudi Arabia</sub> |
 | 229 | [Dilsher Balouch](https://github.com/DilsherB) <sub>&#64;DilsherB</sub> | **65** | 95 | <sub>A Pakistani living at Al-Khobar…</sub> |
-| 230 | [Mohamed Sabil](https://github.com/mohamedsabil83) <sub>&#64;mohamedsabil83</sub> | **65** | 81 | <sub>Saudi Arabia</sub> |
+| 230 | [Mohamed Sabil](https://github.com/mohamedsabil83) <sub>&#64;mohamedsabil83</sub> | **65** | 82 | <sub>Saudi Arabia</sub> |
 | 231 | [Saud bin Mohammed](https://github.com/samaphp) <sub>&#64;samaphp</sub> | **65** | 74 | <sub>Riyadh, Saudi Arabia</sub> |
 | 232 | [Sumer Ahmed](https://github.com/sumer5020) <sub>&#64;sumer5020</sub> | **64** | 34 | <sub>Jeddah, Saudi Arabia</sub> |
 | 233 | [Raed A](https://github.com/cenrak) <sub>&#64;cenrak</sub> | **64** | 7 | <sub>Riyadh, Saudi Arabia</sub> |

@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Marcisbee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marcisbee/radi"><b>Marcisbee/radi</b></a><br><sub>🌀Tiny (in size) front-end framework with no extra browser re-flows</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>944</b></td>
 <td align="right">28</td>
 <td>TypeScript</td>
 </tr>
@@ -763,9 +763,9 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 252 stars; 147 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 252 stars; 148 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 67 of 136 in round 1.
+- **Location discovery:** term 70 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

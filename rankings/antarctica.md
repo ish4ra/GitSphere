@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/AsmResolver"><b>Washi1337/AsmResolver</b></a><br><sub>A library for creating, reading and editing PE files and .NET modules.</sub></td>
-<td align="right"><b>1,151</b></td>
+<td align="right"><b>1,152</b></td>
 <td align="right">163</td>
 <td>C#</td>
 </tr>

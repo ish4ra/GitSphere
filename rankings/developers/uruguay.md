@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/diegomura"><img src="https://avatars.githubusercontent.com/u/5600341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomura"><b>Diego Muracciole</b></a><br><sub>&#64;diegomura</sub></td>
-<td align="right"><b>1,774</b></td>
+<td align="right"><b>1,772</b></td>
 <td align="right">33</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>

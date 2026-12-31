@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199</sub></td>
-<td align="right"><b>5,484</b></td>
+<td align="right"><b>5,480</b></td>
 <td align="right">132</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkochan"><b>Zoltan Kochan</b></a><br><sub>&#64;zkochan</sub></td>
-<td align="right"><b>2,285</b></td>
+<td align="right"><b>2,287</b></td>
 <td align="right">298</td>
 <td><sub>Budapest 🇭🇺</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasbacsai"><b>Andras Bacsai</b></a><br><sub>&#64;andrasbacsai</sub></td>
-<td align="right"><b>2,030</b></td>
+<td align="right"><b>2,029</b></td>
 <td align="right">9</td>
 <td><sub>Székesfehérvár, Hungary</sub></td>
 </tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagikazarmark"><b>Márk Sági-Kazár</b></a><br><sub>&#64;sagikazarmark</sub></td>
-<td align="right"><b>1,406</b></td>
-<td align="right">395</td>
+<td align="right"><b>1,407</b></td>
+<td align="right">396</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -911,13 +911,13 @@
 | 269 | [Bence Eros](https://github.com/erosb) <sub>&#64;erosb</sub> | **57** | 96 | <sub>Hungary, Debrecen</sub> |
 | 270 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **57** | 73 | <sub>Hungary</sub> |
 | 271 | [Janos Hardi](https://github.com/yaanno) <sub>&#64;yaanno</sub> | **57** | 64 | <sub>Budapest, Hungary</sub> |
-| 272 | [Tamás Bálint Misius](https://github.com/LBPHacker) <sub>&#64;LBPHacker</sub> | **57** | 33 | <sub>Budapest, Hungary</sub> |
-| 273 | [Csaba Szugyiczki](https://github.com/szugyi) <sub>&#64;szugyi</sub> | **57** | 24 | <sub>Budapest, Hungary</sub> |
-| 274 | [albert](https://github.com/skidoodle) <sub>&#64;skidoodle</sub> | **57** | 23 | <sub>Hungary</sub> |
-| 275 | [Tamás Michelberger](https://github.com/tmichel) <sub>&#64;tmichel</sub> | **57** | 22 | <sub>Hungary</sub> |
-| 276 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
-| 277 | [Norbert Br3tt](https://github.com/Norbert-Brett) <sub>&#64;Norbert-Brett</sub> | **56** | 109 | <sub>Hungary</sub> |
-| 278 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **56** | 45 | <sub>Budapest, Hungary</sub> |
+| 272 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **57** | 45 | <sub>Budapest, Hungary</sub> |
+| 273 | [Tamás Bálint Misius](https://github.com/LBPHacker) <sub>&#64;LBPHacker</sub> | **57** | 33 | <sub>Budapest, Hungary</sub> |
+| 274 | [Csaba Szugyiczki](https://github.com/szugyi) <sub>&#64;szugyi</sub> | **57** | 24 | <sub>Budapest, Hungary</sub> |
+| 275 | [albert](https://github.com/skidoodle) <sub>&#64;skidoodle</sub> | **57** | 23 | <sub>Hungary</sub> |
+| 276 | [Tamás Michelberger](https://github.com/tmichel) <sub>&#64;tmichel</sub> | **57** | 22 | <sub>Hungary</sub> |
+| 277 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
+| 278 | [Norbert Br3tt](https://github.com/Norbert-Brett) <sub>&#64;Norbert-Brett</sub> | **56** | 109 | <sub>Hungary</sub> |
 | 279 | [Artifex Maximus](https://github.com/artifexor) <sub>&#64;artifexor</sub> | **56** | 40 | <sub>Hungary</sub> |
 | 280 | [Alexandra Leopold](https://github.com/Axidlopoel) <sub>&#64;Axidlopoel</sub> | **56** | 25 | <sub>Budapest, Hungary</sub> |
 | 281 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **56** | 20 | <sub>Szeged, Hungary</sub> |

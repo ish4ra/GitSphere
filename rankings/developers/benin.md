@@ -834,7 +834,7 @@
 | 200 | [Jules-christ GBASSI](https://github.com/OlympBlack) <sub>&#64;OlympBlack</sub> | **10** | 40 | <sub>Bénin (Abomey-Calavi)</sub> |
 | 201 | [LAWINGNI O. Abdoul Rachard](https://github.com/Abdoulrachard) <sub>&#64;Abdoulrachard</sub> | **10** | 35 | <sub>Cotonou Bénin</sub> |
 | 202 | [Godwin Meshach Goma GBEWEZOUN](https://github.com/meschack) <sub>&#64;meschack</sub> | **10** | 35 | <sub>Benin</sub> |
-| 203 | [AHOUANDJINOU Obed](https://github.com/berekiao) <sub>&#64;berekiao</sub> | **10** | 32 | <sub>Cotonou, Benin</sub> |
+| 203 | [AHOUANDJINOU Obed](https://github.com/berekiao) <sub>&#64;berekiao</sub> | **10** | 33 | <sub>Cotonou, Benin</sub> |
 | 204 | [Anaëlle SOGLO](https://github.com/Aaronia09) <sub>&#64;Aaronia09</sub> | **10** | 27 | <sub>Cotonou,Littroal,Bénin</sub> |
 | 205 | [Moise Koudanko](https://github.com/Monde123) <sub>&#64;Monde123</sub> | **10** | 27 | <sub>cotonou benin</sub> |
 | 206 | [Kevin COOVI](https://github.com/kcoovi) <sub>&#64;kcoovi</sub> | **10** | 24 | <sub>Cotonou</sub> |
@@ -851,7 +851,7 @@
 | 217 | [Samir Maoude](https://github.com/SamirMaoude) <sub>&#64;SamirMaoude</sub> | **9** | 39 | <sub>Benin</sub> |
 | 218 | [Vanique ATADE](https://github.com/Van064886) <sub>&#64;Van064886</sub> | **9** | 38 | <sub>Cotonou, Benin</sub> |
 | 219 | [ADJAKIDJE K. Axel S. H.](https://github.com/AxelSalim) <sub>&#64;AxelSalim</sub> | **9** | 34 | <sub>Benin</sub> |
-| 220 | [David Akotchenoude](https://github.com/Akotch) <sub>&#64;Akotch</sub> | **9** | 31 | <sub>Benin-Cotonou</sub> |
+| 220 | [David Akotchenoude](https://github.com/Akotch) <sub>&#64;Akotch</sub> | **9** | 33 | <sub>Benin-Cotonou</sub> |
 | 221 | [Orace KPAKPO](https://github.com/orace-github) <sub>&#64;orace-github</sub> | **9** | 26 | <sub>Benin, Cotonou-Gbegamey</sub> |
 | 222 | [Othniel Dona Monote](https://github.com/OthnielDona) <sub>&#64;OthnielDona</sub> | **9** | 26 | <sub>Cotonou, Benin</sub> |
 | 223 | [Agiel OTCHOUN](https://github.com/agieloth) <sub>&#64;agieloth</sub> | **9** | 24 | <sub>Abomey-Calavi, Bénin</sub> |

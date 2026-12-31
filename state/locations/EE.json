@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:37791054"},
 "termIndex": 72,
 "specIndex": 0,
-"active": {"term":"Tallinn","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T23:46:33.017Z","stats":{"splits":23,"leaves":22,"pages":30}},
+"active": {"term":"Tallinn","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T23:46:33.017Z","stats":{"splits":24,"leaves":23,"pages":35}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":534,"pages":449,"accounts":12337},
+"stats": {"requests":540,"pages":454,"accounts":12546},
 "updatedAt": "2026-12-29T23:46:33.017Z"
 }

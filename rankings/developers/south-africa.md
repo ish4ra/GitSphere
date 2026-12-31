@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Carrington-dev"><img src="https://avatars.githubusercontent.com/u/79579279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carrington-dev"><b>Carrington Muleya</b></a><br><sub>&#64;Carrington-dev</sub></td>
-<td align="right"><b>3,770</b></td>
+<td align="right"><b>3,773</b></td>
 <td align="right">35</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/KabeloM13"><img src="https://avatars.githubusercontent.com/u/227147147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KabeloM13"><b>Kabelo M.</b></a><br><sub>&#64;KabeloM13</sub></td>
-<td align="right"><b>2,549</b></td>
+<td align="right"><b>2,547</b></td>
 <td align="right">3</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/FilledStacks"><img src="https://avatars.githubusercontent.com/u/3592170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FilledStacks"><b>Dane Mackier</b></a><br><sub>&#64;FilledStacks</sub></td>
-<td align="right"><b>2,121</b></td>
+<td align="right"><b>2,120</b></td>
 <td align="right">71</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cazzwastaken"><img src="https://avatars.githubusercontent.com/u/86018767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cazzwastaken"><b>cazz</b></a><br><sub>&#64;cazzwastaken</sub></td>
-<td align="right"><b>1,544</b></td>
+<td align="right"><b>1,546</b></td>
 <td align="right">10</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/mitchellkrogza"><img src="https://avatars.githubusercontent.com/u/9961541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitchellkrogza"><b>Mitchell Krog</b></a><br><sub>&#64;mitchellkrogza</sub></td>
-<td align="right"><b>989</b></td>
+<td align="right"><b>988</b></td>
 <td align="right">186</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -921,10 +921,10 @@
 | 279 | [Petrus Janse van Rensburg](https://github.com/petrus-jvrensburg) <sub>&#64;petrus-jvrensburg</sub> | **86** | 53 | <sub>Cape Town, South Africa</sub> |
 | 280 | [Tobias Brandt](https://github.com/snth) <sub>&#64;snth</sub> | **86** | 51 | <sub>Cape town, South Africa</sub> |
 | 281 | [Ty](https://github.com/tyronemurg) <sub>&#64;tyronemurg</sub> | **86** | 22 | <sub>South Africa</sub> |
-| 282 | [Leslie Young](https://github.com/plyoung) <sub>&#64;plyoung</sub> | **85** | 30 | <sub>South Africa</sub> |
-| 283 | [Thabo M.](https://github.com/benaliamina) <sub>&#64;benaliamina</sub> | **85** | 15 | <sub>Johannesburg, South Africa</sub> |
-| 284 | [Musa Mthimunye](https://github.com/MjMthimunye) <sub>&#64;MjMthimunye</sub> | **85** | 14 | <sub>South Africa, Johannesburg</sub> |
-| 285 | [Paul Myburgh](https://github.com/lostpebble) <sub>&#64;lostpebble</sub> | **85** | 0 | <sub>Paris &lt;-&gt; Cape Town</sub> |
+| 282 | [Paul Myburgh](https://github.com/lostpebble) <sub>&#64;lostpebble</sub> | **86** | 0 | <sub>Paris &lt;-&gt; Cape Town</sub> |
+| 283 | [Leslie Young](https://github.com/plyoung) <sub>&#64;plyoung</sub> | **85** | 30 | <sub>South Africa</sub> |
+| 284 | [Thabo M.](https://github.com/benaliamina) <sub>&#64;benaliamina</sub> | **85** | 15 | <sub>Johannesburg, South Africa</sub> |
+| 285 | [Musa Mthimunye](https://github.com/MjMthimunye) <sub>&#64;MjMthimunye</sub> | **85** | 14 | <sub>South Africa, Johannesburg</sub> |
 | 286 | [Ben Vilakazi](https://github.com/BenVilakazi) <sub>&#64;BenVilakazi</sub> | **84** | 229 | <sub>Johannesburg, South Africa</sub> |
 | 287 | [Restioson](https://github.com/Restioson) <sub>&#64;Restioson</sub> | **84** | 114 | <sub>South Africa</sub> |
 | 288 | [Co-Pierre Georg](https://github.com/cogeorg) <sub>&#64;cogeorg</sub> | **84** | 36 | <sub>Cape Town, South Africa</sub> |

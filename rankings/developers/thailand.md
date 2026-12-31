@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/grugq"><img src="https://avatars.githubusercontent.com/u/67157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grugq"><b>thaddeus t. grugq</b></a><br><sub>&#64;grugq</sub></td>
 <td align="right"><b>1,214</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>

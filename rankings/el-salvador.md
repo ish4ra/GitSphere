@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,143</b></td>
-<td align="right">186</td>
+<td align="right"><b>1,145</b></td>
+<td align="right">187</td>
 <td>Java</td>
 </tr>
 <tr>

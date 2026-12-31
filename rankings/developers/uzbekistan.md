@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Iqbolshoh"><img src="https://avatars.githubusercontent.com/u/148738947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iqbolshoh"><b>Iqbolshoh Ilhomjonov</b></a><br><sub>&#64;Iqbolshoh</sub></td>
-<td align="right"><b>2,300</b></td>
-<td align="right">117</td>
+<td align="right"><b>2,299</b></td>
+<td align="right">116</td>
 <td><sub>Uzbekistan, Samarqand city</sub></td>
 </tr>
 <tr>

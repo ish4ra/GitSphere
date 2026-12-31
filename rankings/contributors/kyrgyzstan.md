@@ -1248,12 +1248,12 @@
 | 404 | [Akzhol](https://github.com/AkzholS7) <sub>&#64;AkzholS7</sub> | **45** | 37 | 0 | 0 | 0 |
 | 405 | [abubakr.dev](https://github.com/abubakrdev11-ship-it) <sub>&#64;abubakrdev11-ship-it</sub> | **45** | 27 | 0 | 0 | 0 |
 | 406 | [Bakyt](https://github.com/2bj) <sub>&#64;2bj</sub> | **44** | 7 | 20 | 0 | 0 |
-| 407 | [Ibragim Mahmudov](https://github.com/MahmudovIbragim) <sub>&#64;MahmudovIbragim</sub> | **43** | 37 | 3 | 0 | 0 |
-| 408 | [Danil](https://github.com/QuadradS) <sub>&#64;QuadradS</sub> | **43** | 37 | 2 | 0 | 0 |
-| 409 | [Eldiyar Bolotov](https://github.com/Eldiyar0220) <sub>&#64;Eldiyar0220</sub> | **43** | 31 | 6 | 0 | 1 |
-| 410 | [Alan Noruzbaev](https://github.com/AlanNRZBV) <sub>&#64;AlanNRZBV</sub> | **43** | 25 | 14 | 1 | 0 |
-| 411 | [Arsen Zhanybekov](https://github.com/arsen6603) <sub>&#64;arsen6603</sub> | **43** | 18 | 11 | 0 | 0 |
-| 412 | [Kabirov7](https://github.com/Kabirov7) <sub>&#64;Kabirov7</sub> | **42** | 41 | 0 | 0 | 0 |
+| 407 | [Kabirov7](https://github.com/Kabirov7) <sub>&#64;Kabirov7</sub> | **43** | 42 | 0 | 0 | 0 |
+| 408 | [Ibragim Mahmudov](https://github.com/MahmudovIbragim) <sub>&#64;MahmudovIbragim</sub> | **43** | 37 | 3 | 0 | 0 |
+| 409 | [Danil](https://github.com/QuadradS) <sub>&#64;QuadradS</sub> | **43** | 37 | 2 | 0 | 0 |
+| 410 | [Eldiyar Bolotov](https://github.com/Eldiyar0220) <sub>&#64;Eldiyar0220</sub> | **43** | 31 | 6 | 0 | 1 |
+| 411 | [Alan Noruzbaev](https://github.com/AlanNRZBV) <sub>&#64;AlanNRZBV</sub> | **43** | 25 | 14 | 1 | 0 |
+| 412 | [Arsen Zhanybekov](https://github.com/arsen6603) <sub>&#64;arsen6603</sub> | **43** | 18 | 11 | 0 | 0 |
 | 413 | [Ali](https://github.com/Muhammadaziz-beckend) <sub>&#64;Muhammadaziz-beckend</sub> | **42** | 40 | 0 | 0 | 0 |
 | 414 | [Sanzhar](https://github.com/SanzharAkparaliev) <sub>&#64;SanzharAkparaliev</sub> | **42** | 37 | 0 | 0 | 0 |
 | 415 | [Tynarbek Shaibekov](https://github.com/ttawev) <sub>&#64;ttawev</sub> | **42** | 37 | 0 | 0 | 0 |

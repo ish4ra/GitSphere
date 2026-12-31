@@ -620,8 +620,8 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/tuan3w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuan3w/obsidian-template"><b>tuan3w/obsidian-template</b></a><br><sub>Starter templates for Obsidian</sub></td>
-<td align="right"><b>1,149</b></td>
-<td align="right">149</td>
+<td align="right"><b>1,150</b></td>
+<td align="right">148</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
-<td align="right"><b>1,070</b></td>
+<td align="right"><b>1,073</b></td>
 <td align="right">233</td>
 <td>Swift</td>
 </tr>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/bluzky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluzky/salad_ui"><b>bluzky/salad&#95;ui</b></a><br><sub>Phoenix Liveview component library inspired by shadcn UI</sub></td>
-<td align="right"><b>1,060</b></td>
-<td align="right">72</td>
-<td>Elixir</td>
+<td><img src="https://github.com/lumtekvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lumtekvn/lumreels"><b>lumtekvn/lumreels</b></a><br><sub>Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/…</sub></td>
+<td align="right"><b>1,061</b></td>
+<td align="right">314</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/lumtekvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lumtekvn/lumreels"><b>lumtekvn/lumreels</b></a><br><sub>Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/…</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">315</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/bluzky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluzky/salad_ui"><b>bluzky/salad&#95;ui</b></a><br><sub>Phoenix Liveview component library inspired by shadcn UI</sub></td>
+<td align="right"><b>1,059</b></td>
+<td align="right">72</td>
+<td>Elixir</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -689,31 +689,31 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/2hjaito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2hjaito/davish"><b>2hjaito/davish</b></a><br><sub>Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Not…</sub></td>
+<td align="right"><b>1,053</b></td>
+<td align="right">97</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/sondnpt00343.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sondnpt00343/tiktok-ui"><b>sondnpt00343/tiktok-ui</b></a><br><sub>Tiktok Clone, dự án thực hành trong khóa ReactJS tại F8: https://fullstack.edu.vn/courses/reactjs</sub></td>
 <td align="right"><b>1,051</b></td>
 <td align="right">123</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/vnphanquang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vnphanquang/svelte-put"><b>vnphanquang/svelte-put</b></a><br><sub>Useful svelte stuff to put in your projects</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">27</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/fromhgbwithluv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fromhgbwithluv/WSA-Script"><b>fromhgbwithluv/WSA-Script</b></a> <sub>archived</sub><br><sub>Integrate Magisk root and Google Apps into WSA (Windows Subsystem for Android) with GitHub Actions</sub></td>
 <td align="right"><b>1,029</b></td>
 <td align="right">203</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/2hjaito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/2hjaito/davish"><b>2hjaito/davish</b></a><br><sub>Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Not…</sub></td>
-<td align="right"><b>1,018</b></td>
-<td align="right">92</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -753,8 +753,8 @@
 | Vue | 1 | ▌ | 2.2k | #40 <a href="https://github.com/tuandm/laravue">tuandm/laravue</a> |
 | PLpgSQL | 1 | ▌ | 1.9k | #48 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
 | C++ | 1 | ▌ | 1.1k | #88 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
-| Elixir | 1 | ▌ | 1.1k | #92 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
-| Svelte | 1 | ▌ | 1.0k | #97 <a href="https://github.com/vnphanquang/svelte-put">vnphanquang/svelte-put</a> |
+| Elixir | 1 | ▌ | 1.1k | #93 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
+| Svelte | 1 | ▌ | 1.0k | #98 <a href="https://github.com/vnphanquang/svelte-put">vnphanquang/svelte-put</a> |
 
 </details>
 

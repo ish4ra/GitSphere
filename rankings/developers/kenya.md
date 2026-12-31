@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/dirambora"><img src="https://avatars.githubusercontent.com/u/42798758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirambora"><b>Diram</b></a><br><sub>&#64;dirambora</sub></td>
-<td align="right"><b>5,190</b></td>
+<td align="right"><b>5,193</b></td>
 <td align="right">31</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Thuotracy"><img src="https://avatars.githubusercontent.com/u/80819977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thuotracy"><b>Tracy Thuo</b></a><br><sub>&#64;Thuotracy</sub></td>
-<td align="right"><b>3,976</b></td>
+<td align="right"><b>3,975</b></td>
 <td align="right">108</td>
 <td><sub>Nairobi</sub></td>
 </tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/david-kariuki"><img src="https://avatars.githubusercontent.com/u/14153276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-kariuki"><b>David Kariuki (DK)</b></a><br><sub>&#64;david-kariuki</sub></td>
-<td align="right"><b>3,863</b></td>
+<td align="right"><b>3,866</b></td>
 <td align="right">11</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/godfreymatagaro"><img src="https://avatars.githubusercontent.com/u/116557155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/godfreymatagaro"><b>Godfrey Matagaro</b></a><br><sub>&#64;godfreymatagaro</sub></td>
-<td align="right"><b>3,199</b></td>
+<td align="right"><b>3,200</b></td>
 <td align="right">39</td>
 <td><sub>Kenya</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Maxwell-Muthui-Mwangi"><img src="https://avatars.githubusercontent.com/u/146504812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxwell-Muthui-Mwangi"><b>Maxwell Muthui Mwangi(Justmwangii)</b></a><br><sub>&#64;Maxwell-Muthui-Mwangi</sub></td>
-<td align="right"><b>2,456</b></td>
+<td align="right"><b>2,459</b></td>
 <td align="right">63</td>
 <td><sub>Kenya</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/jonkirathe"><img src="https://avatars.githubusercontent.com/u/8864750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonkirathe"><b>John kirathe</b></a><br><sub>&#64;jonkirathe</sub></td>
-<td align="right"><b>2,251</b></td>
+<td align="right"><b>2,253</b></td>
 <td align="right">35</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Hamidooh"><img src="https://avatars.githubusercontent.com/u/121404750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamidooh"><b>Herman Ofwiti</b></a><br><sub>&#64;Hamidooh</sub></td>
-<td align="right"><b>1,546</b></td>
+<td align="right"><b>1,549</b></td>
 <td align="right">12</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/mbitujames"><img src="https://avatars.githubusercontent.com/u/78168933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbitujames"><b>Mbitu</b></a><br><sub>&#64;mbitujames</sub></td>
-<td align="right"><b>1,440</b></td>
+<td align="right"><b>1,439</b></td>
 <td align="right">31</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/vincentnderitu"><img src="https://avatars.githubusercontent.com/u/83536022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincentnderitu"><b>Vincent Nderitu</b></a><br><sub>&#64;vincentnderitu</sub></td>
-<td align="right"><b>1,421</b></td>
+<td align="right"><b>1,420</b></td>
 <td align="right">58</td>
 <td><sub>Mombasa</sub></td>
 </tr>
@@ -165,21 +165,21 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/danielmuthama"><img src="https://avatars.githubusercontent.com/u/40577986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielmuthama"><b>Daniel Muthama</b></a><br><sub>&#64;danielmuthama</sub></td>
-<td align="right"><b>1,291</b></td>
+<td align="right"><b>1,295</b></td>
 <td align="right">225</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jackjulla"><img src="https://avatars.githubusercontent.com/u/78025565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackjulla"><b>Jacob</b></a><br><sub>&#64;jackjulla</sub></td>
-<td align="right"><b>1,239</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">5</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/peanutsx50"><img src="https://avatars.githubusercontent.com/u/206723935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peanutsx50"><b>Peanuts</b></a><br><sub>&#64;peanutsx50</sub></td>
-<td align="right"><b>1,205</b></td>
+<td align="right"><b>1,206</b></td>
 <td align="right">19</td>
 <td><sub>Nakuru, Kenya</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 75 followers.
+- Organizations are excluded. 2,453 attributed developers are tracked; the cutoff is 75 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

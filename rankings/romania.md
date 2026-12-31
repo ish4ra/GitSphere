@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-nuxt"><b>cretueusebiu/laravel-nuxt</b></a><br><sub>A Laravel-Nuxt starter kit.</sub></td>
-<td align="right"><b>1,141</b></td>
+<td align="right"><b>1,140</b></td>
 <td align="right">248</td>
 <td>PHP</td>
 </tr>
@@ -509,13 +509,13 @@
 <td align="right">70</td>
 <td><img src="https://github.com/renoki-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/renoki-co/laravel-eloquent-query-cache"><b>renoki-co/laravel-eloquent-query-cache</b></a><br><sub>Adding cache on your Laravel Eloquent queries&#39; results is now a breeze.</sub></td>
 <td align="right"><b>1,119</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ovexro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ovexro/dockpanel"><b>ovexro/dockpanel</b></a><br><sub>Modern server management panel built with Rust and React. Sites, databases, Docker apps, Git deploy, mail, DNS, monitor…</sub></td>
-<td align="right"><b>1,112</b></td>
+<td align="right"><b>1,113</b></td>
 <td align="right">179</td>
 <td>Rust</td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/BinarCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BinarCode/vue-form-wizard"><b>BinarCode/vue-form-wizard</b></a> <sub>archived</sub><br><sub>Vue.js 2 wizard</sub></td>
 <td align="right"><b>1,094</b></td>
-<td align="right">228</td>
+<td align="right">227</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/icebreaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebreaker/floppybird"><b>icebreaker/floppybird</b></a><br><sub>Floppy Bird (OS)</sub></td>
 <td align="right"><b>936</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/mariusbancila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariusbancila/stduuid"><b>mariusbancila/stduuid</b></a><br><sub>A C++17 cross-platform implementation for UUIDs</sub></td>
-<td align="right"><b>930</b></td>
+<td align="right"><b>929</b></td>
 <td align="right">129</td>
 <td>C++</td>
 </tr>
@@ -634,15 +634,15 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/cosdensolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosdensolutions/code"><b>cosdensolutions/code</b></a><br><sub>Source code for all Cosden Solutions videos</sub></td>
-<td align="right"><b>914</b></td>
+<td align="right"><b>915</b></td>
 <td align="right">437</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/cristipufu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristipufu/strata-files"><b>cristipufu/strata-files</b></a><br><sub>Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder…</sub></td>
-<td align="right"><b>908</b></td>
-<td align="right">70</td>
+<td align="right"><b>915</b></td>
+<td align="right">73</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | PHP | 7 | ██▏ | 20k | #8 <a href="https://github.com/serbanghita/Mobile-Detect">serbanghita/Mobile-Detect</a> |
 | No language detected | 6 | █▊ | 112k | #1 <a href="https://github.com/florinpop17/app-ideas">florinpop17/app-ideas</a> |
 | HTML | 4 | █▏ | 13k | #9 <a href="https://github.com/bergside/flowbite">bergside/flowbite</a> |
-| Swift | 4 | █▏ | 9.5k | #13 <a href="https://github.com/alin23/Lunar">alin23/Lunar</a> |
+| Swift | 4 | █▏ | 9.6k | #13 <a href="https://github.com/alin23/Lunar">alin23/Lunar</a> |
 | C | 3 | ▉ | 37k | #4 <a href="https://github.com/valinet/ExplorerPatcher">valinet/ExplorerPatcher</a> |
 | PowerShell | 3 | ▉ | 4.0k | #42 <a href="https://github.com/ntdevlabs/nano11">ntdevlabs/nano11</a> |
 | C++ | 3 | ▉ | 3.0k | #68 <a href="https://github.com/NytroRST/ShellcodeCompiler">NytroRST/ShellcodeCompiler</a> |

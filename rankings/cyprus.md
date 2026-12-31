@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/TezRomacH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TezRomacH/python-package-template"><b>TezRomacH/python-package-template</b></a> <sub>archived</sub><br><sub>🚀 Your next Python package needs a bleeding-edge project structure.</sub></td>
-<td align="right"><b>1,092</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">115</td>
 <td>Python</td>
 </tr>
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/modus-themes"><b>protesilaos/modus-themes</b></a><br><sub>Highly accessible themes for GNU Emacs, conforming with the highest standard for colour contrast between background and…</sub></td>
 <td align="right"><b>924</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>

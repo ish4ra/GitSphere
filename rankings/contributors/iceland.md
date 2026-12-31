@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj · 2,513 followers</sub></td>
+<td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj · 2,515 followers</sub></td>
 <td align="right"><b>896</b></td>
 <td align="right">827</td>
 <td align="right">28</td>
@@ -872,15 +872,6 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/korri123"><img src="https://avatars.githubusercontent.com/u/10642122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korri123"><b>Kormákur</b></a><br><sub>&#64;korri123 · 32 followers</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">370</td>
-<td align="right">109</td>
-<td align="right">75</td>
-<td align="right">55</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/ahall"><img src="https://avatars.githubusercontent.com/u/49178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahall"><b>Alfred Hall</b></a><br><sub>&#64;ahall · 59 followers</sub></td>
 <td align="right"><b>615</b></td>
 <td align="right">257</td>
@@ -889,7 +880,7 @@
 <td align="right">82</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/agudmund"><img src="https://avatars.githubusercontent.com/u/5671221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agudmund"><b>Ævar Guðmundsson</b></a><br><sub>&#64;agudmund · 3 followers</sub></td>
 <td align="right"><b>614</b></td>
 <td align="right">585</td>
@@ -898,7 +889,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/kitajchuk"><img src="https://avatars.githubusercontent.com/u/438711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitajchuk"><b>Brandon Lee Kitajchuk</b></a><br><sub>&#64;kitajchuk · 103 followers</sub></td>
 <td align="right"><b>612</b></td>
 <td align="right">607</td>
@@ -907,13 +898,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/ellertsmari"><img src="https://avatars.githubusercontent.com/u/1809316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ellertsmari"><b>Ellert Smári Kristbergsson</b></a><br><sub>&#64;ellertsmari · 21 followers</sub></td>
 <td align="right"><b>608</b></td>
 <td align="right">549</td>
 <td align="right">14</td>
 <td align="right">13</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/korri123"><img src="https://avatars.githubusercontent.com/u/10642122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korri123"><b>Kormákur</b></a><br><sub>&#64;korri123 · 32 followers</sub></td>
+<td align="right"><b>602</b></td>
+<td align="right">360</td>
+<td align="right">107</td>
+<td align="right">75</td>
+<td align="right">55</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1148,11 +1148,11 @@
 | 304 | [Magdalena Garbowska](https://github.com/Maggarb) <sub>&#64;Maggarb</sub> | **128** | 105 | 14 | 0 | 0 |
 | 305 | [Einar Norðfjörð](https://github.com/nordfjord) <sub>&#64;nordfjord</sub> | **126** | 108 | 11 | 4 | 0 |
 | 306 | [Ólafur Torfi Yngvason](https://github.com/OlafurTorfi) <sub>&#64;OlafurTorfi</sub> | **125** | 104 | 18 | 1 | 0 |
-| 307 | [Beggcode](https://github.com/Beggcode) <sub>&#64;Beggcode</sub> | **124** | 116 | 2 | 0 | 0 |
-| 308 | [Viktor Hollanders](https://github.com/viktorhollanders) <sub>&#64;viktorhollanders</sub> | **124** | 104 | 9 | 0 | 0 |
-| 309 | [Benjamín Reynir Jóhannsson](https://github.com/Reynirjr) <sub>&#64;Reynirjr</sub> | **123** | 103 | 5 | 0 | 10 |
-| 310 | [lommi](https://github.com/lodmfjord) <sub>&#64;lodmfjord</sub> | **122** | 21 | 34 | 67 | 0 |
-| 311 | [bored&#95;bloxxer](https://github.com/aapat33) <sub>&#64;aapat33</sub> | **121** | 108 | 0 | 0 | 1 |
+| 307 | [Viktor Hollanders](https://github.com/viktorhollanders) <sub>&#64;viktorhollanders</sub> | **124** | 104 | 9 | 0 | 0 |
+| 308 | [Benjamín Reynir Jóhannsson](https://github.com/Reynirjr) <sub>&#64;Reynirjr</sub> | **123** | 103 | 5 | 0 | 10 |
+| 309 | [lommi](https://github.com/lodmfjord) <sub>&#64;lodmfjord</sub> | **122** | 21 | 34 | 67 | 0 |
+| 310 | [bored&#95;bloxxer](https://github.com/aapat33) <sub>&#64;aapat33</sub> | **121** | 108 | 0 | 0 | 1 |
+| 311 | [Beggcode](https://github.com/Beggcode) <sub>&#64;Beggcode</sub> | **120** | 112 | 2 | 0 | 0 |
 | 312 | [Anthony Clark](https://github.com/driftingly) <sub>&#64;driftingly</sub> | **120** | 102 | 17 | 0 | 1 |
 | 313 | [Izel Correa Baena](https://github.com/IzelCorreaBaena) <sub>&#64;IzelCorreaBaena</sub> | **120** | 89 | 15 | 0 | 1 |
 | 314 | [Iserila](https://github.com/Iserila) <sub>&#64;Iserila</sub> | **118** | 112 | 0 | 0 | 3 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,316 of 2,258 discovered developers (942 awaiting measurement).
+- **Measured:** 1,316 of 2,260 discovered developers (944 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 92 of 107 in round 1.
+- **Location discovery:** term 95 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/kimwalisch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimwalisch/primesieve"><b>kimwalisch/primesieve</b></a><br><sub>🚀 Fast prime number generator</sub></td>
-<td align="right"><b>1,136</b></td>
+<td align="right"><b>1,135</b></td>
 <td align="right">147</td>
 <td>C++</td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/jobtoday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobtoday/react-native-image-viewing"><b>jobtoday/react-native-image-viewing</b></a><br><sub>Tiny, purely TS, modal component for viewing images 🏙</sub></td>
 <td align="right"><b>946</b></td>
-<td align="right">305</td>
+<td align="right">304</td>
 <td>TypeScript</td>
 </tr>
 <tr>

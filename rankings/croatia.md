@@ -487,8 +487,8 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/award-winning-website"><b>adrianhajdin/award-winning-website</b></a><br><sub>A step-by-step course teaching you how to build an award-winning animated website that became an Awwwards Site Of The M…</sub></td>
-<td align="right"><b>1,154</b></td>
-<td align="right">332</td>
+<td align="right"><b>1,155</b></td>
+<td align="right">333</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/karlomikus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlomikus/bar-assistant"><b>karlomikus/bar-assistant</b></a><br><sub>Bar assistant is a all-in-one solution for managing your home bar</sub></td>
-<td align="right"><b>1,135</b></td>
-<td align="right">61</td>
+<td align="right"><b>1,137</b></td>
+<td align="right">63</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -523,13 +523,13 @@
 <td align="right">72</td>
 <td><img src="https://github.com/tkrajina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkrajina/gpxpy"><b>tkrajina/gpxpy</b></a><br><sub>gpx-py is a python GPX parser. GPX (GPS eXchange Format) is an XML based file format for GPS tracks.</sub></td>
 <td align="right"><b>1,111</b></td>
-<td align="right">263</td>
+<td align="right">266</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
-<td align="right"><b>1,090</b></td>
+<td align="right"><b>1,092</b></td>
 <td align="right">193</td>
 <td>Java</td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/dkorunic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkorunic/betteralign"><b>dkorunic/betteralign</b></a><br><sub>Detect and fix suboptimal struct field layout in Go: reduces padding and GC pointer bytes, rewrites files while preserv…</sub></td>
 <td align="right"><b>1,089</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -606,21 +606,21 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/Faze4-Robotic-arm"><b>Source-Robotics/Faze4-Robotic-arm</b></a><br><sub>Faze4: open-source 3D-printed 6-axis robot arm with cycloidal gearboxes and the wiring inside the arm, the files to bui…</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>952</b></td>
 <td align="right">159</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/mariosemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariosemes/PornHub-downloader-python"><b>mariosemes/PornHub-downloader-python</b></a><br><sub>Download stuff from PH the easy way.</sub></td>
-<td align="right"><b>950</b></td>
+<td align="right"><b>951</b></td>
 <td align="right">228</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/yc_directory"><b>adrianhajdin/yc&#95;directory</b></a><br><sub>This project showcases the latest features of Next.js 15, including Next.js Form for seamless client-side form submissi…</sub></td>
-<td align="right"><b>934</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">191</td>
 <td>TypeScript</td>
 </tr>

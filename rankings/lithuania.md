@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/SVG-to-SwiftUI"><b>bring-shrubbery/SVG-to-SwiftUI</b></a><br><sub>SVG to SwiftUI Compiler</sub></td>
 <td align="right"><b>1,125</b></td>
-<td align="right">53</td>
+<td align="right">52</td>
 <td>TypeScript</td>
 </tr>
 <tr>

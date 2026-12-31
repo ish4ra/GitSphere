@@ -46,35 +46,35 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy</sub></td>
-<td align="right"><b>2,767</b></td>
+<td align="right"><b>2,768</b></td>
 <td align="right">296</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/majoledesma"><img src="https://avatars.githubusercontent.com/u/55170175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majoledesma"><b>Majo Ledesma</b></a><br><sub>&#64;majoledesma</sub></td>
-<td align="right"><b>2,521</b></td>
+<td align="right"><b>2,520</b></td>
 <td align="right">11</td>
 <td><sub>Ciudad de Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HectorDanielAyarachiFuentes"><img src="https://avatars.githubusercontent.com/u/135895299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HectorDanielAyarachiFuentes"><b>Ayarachi Fuentes Hector Daniel</b></a><br><sub>&#64;HectorDanielAyarachiFuentes</sub></td>
-<td align="right"><b>2,218</b></td>
-<td align="right">312</td>
+<td align="right"><b>2,217</b></td>
+<td align="right">313</td>
 <td><sub>Neuquen-Neuquen</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/gerMdz"><img src="https://avatars.githubusercontent.com/u/59092100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerMdz"><b>gerMdz</b></a><br><sub>&#64;gerMdz</sub></td>
-<td align="right"><b>1,988</b></td>
+<td align="right"><b>1,987</b></td>
 <td align="right">92</td>
 <td><sub>Argentina / Mendoza</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/FrMahon"><img src="https://avatars.githubusercontent.com/u/169620028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrMahon"><b>Francisco Mahon</b></a><br><sub>&#64;FrMahon</sub></td>
-<td align="right"><b>1,833</b></td>
+<td align="right"><b>1,835</b></td>
 <td align="right">8</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jaglux12"><img src="https://avatars.githubusercontent.com/u/83303348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaglux12"><b>Jaglux12</b></a><br><sub>&#64;jaglux12</sub></td>
-<td align="right"><b>1,518</b></td>
+<td align="right"><b>1,519</b></td>
 <td align="right">52</td>
 <td><sub>Tostado, Santa Fe</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/natayadev"><img src="https://avatars.githubusercontent.com/u/59546935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natayadev"><b>Nataya Flores</b></a><br><sub>&#64;natayadev</sub></td>
-<td align="right"><b>490</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">79</td>
 <td><sub>Argentina</sub></td>
 </tr>

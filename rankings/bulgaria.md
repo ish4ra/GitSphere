@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/ivandokov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivandokov/phockup"><b>ivandokov/phockup</b></a><br><sub>Media sorting tool to organize photos and videos from your camera in folders by year, month and day.</sub></td>
-<td align="right"><b>1,018</b></td>
+<td align="right"><b>1,019</b></td>
 <td align="right">112</td>
 <td>Python</td>
 </tr>
@@ -578,14 +578,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/AI-Bootcamp"><b>curiousily/AI-Bootcamp</b></a><br><sub>Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuni…</sub></td>
-<td align="right"><b>960</b></td>
+<td align="right"><b>962</b></td>
 <td align="right">302</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/dvmarinoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dvmarinoff/Auuki"><b>dvmarinoff/Auuki</b></a><br><sub>Indoor Cycling App for Structured Training</sub></td>
-<td align="right"><b>945</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">184</td>
 <td>JavaScript</td>
 </tr>

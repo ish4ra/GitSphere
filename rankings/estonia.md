@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/iconify.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconify/icon-sets"><b>iconify/icon-sets</b></a><br><sub>200+ open source icon sets. Icons are validated, cleaned up, optimised, ready to render as SVG. Updated automatically s…</sub></td>
-<td align="right"><b>1,108</b></td>
+<td align="right"><b>1,109</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,107</b></td>
+<td align="right"><b>1,109</b></td>
 <td align="right">99</td>
 <td>Markdown</td>
 </tr>
@@ -347,8 +347,8 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinpaljak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinpaljak/GlobalPlatformPro"><b>martinpaljak/GlobalPlatformPro</b></a><br><sub>Manage applets and keys on JavaCard-s like a pro 🌐 🔐</sub></td>
-<td align="right"><b>965</b></td>
-<td align="right">252</td>
+<td align="right"><b>966</b></td>
+<td align="right">251</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -362,14 +362,14 @@
 <td align="right">49</td>
 <td><img src="https://github.com/zeroturnaround.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zeroturnaround/zt-exec"><b>zeroturnaround/zt-exec</b></a><br><sub>ZeroTurnaround Process Executor</sub></td>
 <td align="right"><b>921</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/nodemailer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodemailer/smtp-server"><b>nodemailer/smtp-server</b></a><br><sub>Create custom SMTP servers on the fly</sub></td>
 <td align="right"><b>918</b></td>
-<td align="right">153</td>
+<td align="right">154</td>
 <td>TypeScript</td>
 </tr>
 <tr>

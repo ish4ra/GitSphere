@@ -369,13 +369,13 @@
 <td align="right">50</td>
 <td><img src="https://github.com/Tarikul-Islam-Anik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis"><b>Tarikul-Islam-Anik/Animated-Fluent-Emojis</b></a><br><sub>All the Microsoft animated fluent emojis are available in one place and ready to use in your next project or README fil…</sub></td>
 <td align="right"><b>1,108</b></td>
-<td align="right">122</td>
+<td align="right">121</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/famiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/famiu/feline.nvim"><b>famiu/feline.nvim</b></a> <sub>archived</sub><br><sub>A minimal, stylish and customizable statusline for Neovim written in Lua</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">69</td>
 <td>Lua</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/saifaustcse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saifaustcse/dotnet-developer-roadmap"><b>saifaustcse/dotnet-developer-roadmap</b></a><br><sub>Full-stack .NET Developer Roadmap</sub></td>
-<td align="right"><b>941</b></td>
+<td align="right"><b>940</b></td>
 <td align="right">116</td>
 <td>—</td>
 </tr>

@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/stremio-enhanced"><b>REVENGE977/stremio-enhanced</b></a><br><sub>A customizable community-made Stremio desktop client with embedded libmpv, built-in plugin &amp; theme marketplace, upscali…</sub></td>
-<td align="right"><b>942</b></td>
-<td align="right">55</td>
+<td align="right"><b>947</b></td>
+<td align="right">56</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/chevereto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chevereto/chevereto"><b>chevereto/chevereto</b></a><br><sub>The mature, battle-tested, high-end, OG self-hosted image and video hosting solution trusted since 2007. Build your own…</sub></td>
-<td align="right"><b>1,043</b></td>
+<td align="right"><b>1,042</b></td>
 <td align="right">91</td>
 <td>PHP</td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
 <td align="right"><b>1,038</b></td>
-<td align="right">195</td>
+<td align="right">196</td>
 <td>—</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ramaureirac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramaureirac/godot-tactical-rpg"><b>ramaureirac/godot-tactical-rpg</b></a><br><sub>A tactical role-playing game demo for the Godot Engine</sub></td>
-<td align="right"><b>993</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">120</td>
 <td>GDScript</td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/matmartinez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matmartinez/MMNumberKeyboard"><b>matmartinez/MMNumberKeyboard</b></a><br><sub>A simple keyboard to use with numbers and, optionally, a decimal point.</sub></td>
 <td align="right"><b>953</b></td>
-<td align="right">114</td>
+<td align="right">113</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Pascal | 2 | █▎ | 1.1k | #34 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
 | Rust | 2 | █▎ | 785 | #56 <a href="https://github.com/aochagavia/rocket_wasm">aochagavia/rocket&#95;wasm</a> |
 | HTML | 2 | █▎ | 621 | #69 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
-| GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
+| GDScript | 1 | ▋ | 995 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #31 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
 | PowerShell | 1 | ▋ | 592 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 427 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |

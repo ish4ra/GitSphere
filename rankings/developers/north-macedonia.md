@@ -963,7 +963,7 @@
 | 321 | [Slave Tanushev](https://github.com/slavetanushev) <sub>&#64;slavetanushev</sub> | **12** | 46 | <sub>Macedonia</sub> |
 | 322 | [Todor Mitevski](https://github.com/todormitevski) <sub>&#64;todormitevski</sub> | **12** | 43 | <sub>Skopje, Macedonia</sub> |
 | 323 | [Marko Markovikj](https://github.com/KralMarko123) <sub>&#64;KralMarko123</sub> | **12** | 42 | <sub>Skopje</sub> |
-| 324 | [Filip](https://github.com/0x96f) <sub>&#64;0x96f</sub> | **12** | 36 | <sub>Macedonia 🇲🇰</sub> |
+| 324 | [Filip](https://github.com/0x96f) <sub>&#64;0x96f</sub> | **12** | 37 | <sub>Macedonia 🇲🇰</sub> |
 | 325 | [Ivana Andreevska](https://github.com/andreevskaivana) <sub>&#64;andreevskaivana</sub> | **12** | 31 | <sub>Skopje</sub> |
 | 326 | [Aleksandar Bogatinov](https://github.com/Bogatinov) <sub>&#64;Bogatinov</sub> | **12** | 29 | <sub>Skopje, Macedonia</sub> |
 | 327 | [Ilija Bogdanovski](https://github.com/ilija2531) <sub>&#64;ilija2531</sub> | **12** | 29 | <sub>Bitola</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,143 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 139 of 142 in round 1.
+- **Location discovery:** term 141 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

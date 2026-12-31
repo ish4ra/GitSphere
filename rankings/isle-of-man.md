@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 363</sub></a> | <a href="./contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟢 139</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/isle-of-man.md">👥<br><sub>Developers</sub><br><sub>🟢 364</sub></a> | <a href="./contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/HowToBeAProgrammer"><b>braydie/HowToBeAProgrammer</b></a><br><sub>A guide on how to be a Programmer - originally published by Robert L Read</sub></td>
-<td align="right"><b>16,333</b></td>
+<td align="right"><b>16,332</b></td>
 <td align="right">1,348</td>
 <td>—</td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_mediatek_4.19"><b>bengris32/android&#95;kernel&#95;mediatek&#95;4.19</b></a><br><sub>A star and a follow would be appreciated, you know?</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td>C</td>
 </tr>
 <tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3 stars; 148 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

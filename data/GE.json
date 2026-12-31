@@ -5,7 +5,7 @@
 "country": {"code":"GE","name":"Georgia","slug":"georgia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":201,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":145,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":116,"terms":166,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":201,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":78,"candidates":145,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":119,"terms":166,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOO2m7cw","name":"databasus","nameWithOwner":"databasus/databasus","url":"https://github.com/databasus/databasus","description":"PostgreSQL backup tool with Point-In-Time-Recovery and restore verification","stars":9558,"forks":642,"primaryLanguage":"Go","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-06-05T13:10:03Z","pushedAt":"2026-12-28T12:01:08Z","archived":false,"owner":{"login":"databasus","name":"Databasus","type":"User","url":"https://github.com/databasus","location":"Tbilisi, Georgin","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMDIxNDU0MA==","name":"sinopia","nameWithOwner":"rlidwka/sinopia","url":"https://github.com/rlidwka/sinopia","description":"Private npm repository server","stars":5465,"forks":627,"primaryLanguage":"JavaScript","license":null,"createdAt":"2013-05-22T07:41:29Z","pushedAt":"2024-02-25T06:23:49Z","archived":false,"owner":{"login":"rlidwka","name":"Alex Kocharin","type":"User","url":"https://github.com/rlidwka","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLOV6qQ","name":"laravel11-react-spa","nameWithOwner":"thecodeholic/laravel11-react-spa","url":"https://github.com/thecodeholic/laravel11-react-spa","description":"Laravel 11 + React SPA with Inertia for managing projects and Tasks.","stars":203,"forks":90,"primaryLanguage":"JavaScript","license":null,"createdAt":"2024-02-05T18:22:00Z","pushedAt":"2024-04-13T13:33:44Z","archived":false,"owner":{"login":"thecodeholic","name":"TheCodeholic","type":"User","url":"https://github.com/thecodeholic","location":"Tbilisi, Georgia","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-31"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4MjcyNjY5Mw==","name":"GraphQLinq","nameWithOwner":"Giorgi/GraphQLinq","url":"https://github.com/Giorgi/GraphQLinq","description":"LINQ to GraphQL - Strongly typed GraphQL queries with LINQ query syntax. No more magic strings and runtime errors.","stars":201,"forks":20,"primaryLanguage":"C#","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-02-21T21:01:34Z","pushedAt":"2023-07-18T11:20:21Z","archived":true,"owner":{"login":"Giorgi","name":"Giorgi Dalakishvili","type":"User","url":"https://github.com/Giorgi","location":"Tbilisi","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "46cf266a44b65a0a",
-"updatedAt": "2026-12-31T11:27:51.425Z",
+"contentHash": "846ac58a9ce9ca97",
+"updatedAt": "2026-12-31T12:11:29.062Z",
 "verifiedOn": "2026-12-30",
-"generatedAt": "2026-12-31T11:27:51.425Z"
+"generatedAt": "2026-12-31T12:11:29.062Z"
 }

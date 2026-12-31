@@ -46,21 +46,21 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Resolutefemi"><img src="https://avatars.githubusercontent.com/u/198766034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Resolutefemi"><b>Ariyo Oluwafemi</b></a><br><sub>&#64;Resolutefemi</sub></td>
-<td align="right"><b>2,409</b></td>
-<td align="right">38</td>
+<td align="right"><b>2,408</b></td>
+<td align="right">40</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Syipmong"><img src="https://avatars.githubusercontent.com/u/98860942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syipmong"><b>YIPMONG</b></a><br><sub>&#64;Syipmong</sub></td>
-<td align="right"><b>2,032</b></td>
+<td align="right"><b>2,033</b></td>
 <td align="right">172</td>
 <td><sub>FCT-Abuja, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ogunsoladebayo"><img src="https://avatars.githubusercontent.com/u/57511444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogunsoladebayo"><b>Usman Ogunsola</b></a><br><sub>&#64;ogunsoladebayo</sub></td>
-<td align="right"><b>1,697</b></td>
+<td align="right"><b>1,699</b></td>
 <td align="right">47</td>
 <td><sub>Lagos</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/SamuelOkoroShow"><img src="https://avatars.githubusercontent.com/u/13421469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelOkoroShow"><b>Samuel Okoro</b></a><br><sub>&#64;SamuelOkoroShow</sub></td>
-<td align="right"><b>1,605</b></td>
+<td align="right"><b>1,604</b></td>
 <td align="right">97</td>
 <td><sub>Lagos</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Ayokanmi-Adejola"><img src="https://avatars.githubusercontent.com/u/191106326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayokanmi-Adejola"><b>Ayokanmi Adejola</b></a><br><sub>&#64;Ayokanmi-Adejola</sub></td>
-<td align="right"><b>1,526</b></td>
+<td align="right"><b>1,527</b></td>
 <td align="right">129</td>
 <td><sub>Ikeja, Lagos, Nigeria</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Brainydaps"><img src="https://avatars.githubusercontent.com/u/41041115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brainydaps"><b>Adedapo Adeniran</b></a><br><sub>&#64;Brainydaps</sub></td>
-<td align="right"><b>1,450</b></td>
+<td align="right"><b>1,451</b></td>
 <td align="right">23</td>
 <td><sub>Nigeria</sub></td>
 </tr>

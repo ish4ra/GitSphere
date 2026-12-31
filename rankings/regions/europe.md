@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <b>🌍 Europe</b> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./europe.md#-top-repositories-in-europe">⭐<br><sub>Repositories</sub><br><sub>5,200 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-developers-in-europe">👥<br><sub>Developers</sub><br><sub>43,277 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-contributors-in-europe">🔥<br><sub>Contributors</sub><br><sub>40,402 ranked · 52 countries</sub></a> |
+| <a href="./europe.md#-top-repositories-in-europe">⭐<br><sub>Repositories</sub><br><sub>5,200 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-developers-in-europe">👥<br><sub>Developers</sub><br><sub>43,282 ranked · 52 countries</sub></a> | <a href="./europe.md#-top-contributors-in-europe">🔥<br><sub>Contributors</sub><br><sub>40,402 ranked · 52 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,11 +38,11 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,104</b> | 🇨🇭 <a href="../developers/switzerland.md">Switzerland</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,508</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,121</b> | 🇨🇭 <a href="../developers/switzerland.md">Switzerland</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,575</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/4921183?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a> <sub>&#64;nilbuild</sub> | <b>41,738</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/42698533?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kunal-kushwaha"><b>Kunal Kushwaha</b></a> <sub>&#64;kunal-kushwaha</sub> | <b>38,557</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/17043402?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mouredev"><b>Brais Moure</b></a> <sub>&#64;mouredev</sub> | <b>38,402</b> | 🇪🇸 <a href="../developers/spain.md">Spain</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/42698533?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kunal-kushwaha"><b>Kunal Kushwaha</b></a> <sub>&#64;kunal-kushwaha</sub> | <b>38,561</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/17043402?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mouredev"><b>Brais Moure</b></a> <sub>&#64;mouredev</sub> | <b>38,403</b> | 🇪🇸 <a href="../developers/spain.md">Spain</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/24898559?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a> <sub>&#64;adrianhajdin</sub> | <b>37,595</b> | 🇭🇷 <a href="../developers/croatia.md">Croatia</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/65632?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/antirez"><b>Salvatore Sanfilippo</b></a> <sub>&#64;antirez</sub> | <b>33,202</b> | 🇮🇹 <a href="../developers/italy.md">Italy</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/9838872?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/iamshaunjp"><b>Shaun</b></a> <sub>&#64;iamshaunjp</sub> | <b>32,598</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
@@ -55,13 +55,13 @@
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/8161064?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/saberzero1"><b>Emile Bangma</b></a> <sub>&#64;saberzero1</sub> | <b>287,962</b> | 🇳🇱 <a href="../contributors/netherlands.md">Netherlands</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/26280046?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kjuulh"><b>Kasper Juul Hermansen</b></a> <sub>&#64;kjuulh</sub> | <b>184,069</b> | 🇩🇰 <a href="../contributors/denmark.md">Denmark</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/1328379?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/HaraldBregu"><b>Harald Bregu</b></a> <sub>&#64;HaraldBregu</sub> | <b>101,293</b> | 🇮🇹 <a href="../contributors/italy.md">Italy</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/4336207?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a> <sub>&#64;HaoZeke</sub> | <b>91,954</b> | 🇮🇸 <a href="../contributors/iceland.md">Iceland</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/44281?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/pirapira"><b>Yoichi Hirai</b></a> <sub>&#64;pirapira</sub> | <b>89,058</b> | 🇵🇹 <a href="../contributors/portugal.md">Portugal</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/6759885?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hyperpolymath"><b>Jonathan D.A. Jewell</b></a> <sub>&#64;hyperpolymath</sub> | <b>79,797</b> | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> |
-| 7 | <img src="https://avatars.githubusercontent.com/u/11300151?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Sarmkadan"><b>Vladyslav Zaiets</b></a> <sub>&#64;Sarmkadan</sub> | <b>77,468</b> | 🇨🇭 <a href="../contributors/switzerland.md">Switzerland</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/18581488?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alexey-milovidov"><b>Alexey Milovidov</b></a> <sub>&#64;alexey-milovidov</sub> | <b>65,073</b> | 🇳🇱 <a href="../contributors/netherlands.md">Netherlands</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/1206564?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yeager"><b>Daniel Nylander</b></a> <sub>&#64;yeager</sub> | <b>64,464</b> | 🇸🇪 <a href="../contributors/sweden.md">Sweden</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/1206564?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yeager"><b>Daniel Nylander</b></a> <sub>&#64;yeager</sub> | <b>105,143</b> | 🇸🇪 <a href="../contributors/sweden.md">Sweden</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/1328379?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/HaraldBregu"><b>Harald Bregu</b></a> <sub>&#64;HaraldBregu</sub> | <b>101,293</b> | 🇮🇹 <a href="../contributors/italy.md">Italy</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/4336207?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/HaoZeke"><b>Rohit Goswami</b></a> <sub>&#64;HaoZeke</sub> | <b>91,954</b> | 🇮🇸 <a href="../contributors/iceland.md">Iceland</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/44281?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/pirapira"><b>Yoichi Hirai</b></a> <sub>&#64;pirapira</sub> | <b>89,058</b> | 🇵🇹 <a href="../contributors/portugal.md">Portugal</a> |
+| 7 | <img src="https://avatars.githubusercontent.com/u/6759885?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hyperpolymath"><b>Jonathan D.A. Jewell</b></a> <sub>&#64;hyperpolymath</sub> | <b>79,797</b> | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/11300151?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Sarmkadan"><b>Vladyslav Zaiets</b></a> <sub>&#64;Sarmkadan</sub> | <b>77,468</b> | 🇨🇭 <a href="../contributors/switzerland.md">Switzerland</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/18581488?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alexey-milovidov"><b>Alexey Milovidov</b></a> <sub>&#64;alexey-milovidov</sub> | <b>65,073</b> | 🇳🇱 <a href="../contributors/netherlands.md">Netherlands</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/34985212?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yunwei37"><b>云微</b></a> <sub>&#64;yunwei37</sub> | <b>62,877</b> | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> |
 
 ## 📋 Compare countries
@@ -82,12 +82,12 @@ Every country of Europe side by side. Select a count to open that ranking; the d
 | 🇱🇻 <a href="../latvia.md">Latvia</a> | 🟢 <a href="../latvia.md">100</a> | 185k | 🟡 <a href="../developers/latvia.md">1,000</a> | 🟡 <a href="../contributors/latvia.md">1,000</a> |
 | 🇮🇸 <a href="../iceland.md">Iceland</a> | 🟢 <a href="../iceland.md">100</a> | 164k | 🟡 <a href="../developers/iceland.md">1,000</a> | 🟡 <a href="../contributors/iceland.md">1,000</a> |
 | 🇱🇹 <a href="../lithuania.md">Lithuania</a> | 🟢 <a href="../lithuania.md">100</a> | 108k | 🟡 <a href="../developers/lithuania.md">1,000</a> | 🟡 <a href="../contributors/lithuania.md">1,000</a> |
-| 🇮🇲 <a href="../isle-of-man.md">Isle of Man</a> | 🟡 <a href="../isle-of-man.md">100</a> | 30k | 🟢 <a href="../developers/isle-of-man.md">363</a> | 🟢 <a href="../contributors/isle-of-man.md">139</a> |
+| 🇮🇲 <a href="../isle-of-man.md">Isle of Man</a> | 🟡 <a href="../isle-of-man.md">100</a> | 30k | 🟢 <a href="../developers/isle-of-man.md">364</a> | 🟡 <a href="../contributors/isle-of-man.md">139</a> |
 | 🇯🇪 <a href="../jersey.md">Jersey</a> | 🟡 <a href="../jersey.md">100</a> | 6.7k | 🟢 <a href="../developers/jersey.md">726</a> | 🟢 <a href="../contributors/jersey.md">236</a> |
 | 🇬🇬 <a href="../guernsey.md">Guernsey</a> | 🟡 <a href="../guernsey.md">100</a> | 3.2k | 🟢 <a href="../developers/guernsey.md">153</a> | 🟢 <a href="../contributors/guernsey.md">53</a> |
 | 🇦🇽 <a href="../aland-islands.md">Åland Islands</a> | 🟡 <a href="../aland-islands.md">100</a> | 2.8k | 🟢 <a href="../developers/aland-islands.md">136</a> | 🟢 <a href="../contributors/aland-islands.md">61</a> |
 | 🇸🇯 <a href="../svalbard-jan-mayen.md">Svalbard &amp; Jan Mayen</a> | 🟡 <a href="../svalbard-jan-mayen.md">100</a> | 1.7k | 🟢 <a href="../developers/svalbard-jan-mayen.md">63</a> | 🟢 <a href="../contributors/svalbard-jan-mayen.md">30</a> |
-| 🇫🇴 <a href="../faroe-islands.md">Faroe Islands</a> | 🟡 <a href="../faroe-islands.md">100</a> | 1.0k | 🟢 <a href="../developers/faroe-islands.md">135</a> | 🟢 <a href="../contributors/faroe-islands.md">67</a> |
+| 🇫🇴 <a href="../faroe-islands.md">Faroe Islands</a> | 🟡 <a href="../faroe-islands.md">100</a> | 1.0k | 🟢 <a href="../developers/faroe-islands.md">139</a> | 🟡 <a href="../contributors/faroe-islands.md">67</a> |
 
 ### Western Europe
 

@@ -774,7 +774,7 @@
 | 140 | [Derson Mutemba](https://github.com/dersonmutemba) <sub>&#64;dersonmutemba</sub> | **25** | 13 | <sub>Maputo, Mozambique</sub> |
 | 141 | [Paula de Nilza Sigauque](https://github.com/PSigauque) <sub>&#64;PSigauque</sub> | **25** | 7 | <sub>Maputo - Mozambique</sub> |
 | 142 | [Edmilson de Azevedo Cassecasse](https://github.com/eacassecasse) <sub>&#64;eacassecasse</sub> | **24** | 49 | <sub>Maputo, Mozambique</sub> |
-| 143 | [Isidro Bata](https://github.com/kiddingmz) <sub>&#64;kiddingmz</sub> | **24** | 46 | <sub>Maputo, Moçambique</sub> |
+| 143 | [Isidro Bata](https://github.com/kiddingmz) <sub>&#64;kiddingmz</sub> | **24** | 47 | <sub>Maputo, Moçambique</sub> |
 | 144 | [Alberto Azinar](https://github.com/albertoazinar) <sub>&#64;albertoazinar</sub> | **24** | 35 | <sub>Maputo, Mozambique</sub> |
 | 145 | [Cesarino Teodoro Nhabangue Júnior](https://github.com/CesarinoNhabangue) <sub>&#64;CesarinoNhabangue</sub> | **24** | 25 | <sub>Maputo, Mozambique</sub> |
 | 146 | [zJohn](https://github.com/iamzjohn) <sub>&#64;iamzjohn</sub> | **24** | 15 | <sub>Maputo, Mozambique</sub> |

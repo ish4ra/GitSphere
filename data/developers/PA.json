@@ -110,7 +110,7 @@
   {"rank":101,"id":"MDQ6VXNlcjkzNTQ2MzU=","login":"MattRiddell","name":"Matthew Riddell","url":"https://github.com/MattRiddell","avatarUrl":"https://avatars.githubusercontent.com/u/9354635?s=80&v=4","followers":17,"publicRepos":44,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":102,"id":"MDQ6VXNlcjUzODQ1","login":"coredumped","name":"Juan V. Guerrero","url":"https://github.com/coredumped","avatarUrl":"https://avatars.githubusercontent.com/u/53845?s=80&v=4","followers":17,"publicRepos":33,"location":"Panama City, Panama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":103,"id":"MDQ6VXNlcjExODU2MjIx","login":"Wolfant","name":"Antonio Insuasti","url":"https://github.com/Wolfant","avatarUrl":"https://avatars.githubusercontent.com/u/11856221?s=80&v=4","followers":17,"publicRepos":32,"location":"Panama, Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":104,"id":"MDQ6VXNlcjM1OTQ0MjM=","login":"ericdsw","name":"Eric De Sedas","url":"https://github.com/ericdsw","avatarUrl":"https://avatars.githubusercontent.com/u/3594423?s=80&v=4","followers":17,"publicRepos":30,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":104,"id":"MDQ6VXNlcjM1OTQ0MjM=","login":"ericdsw","name":"Eric De Sedas","url":"https://github.com/ericdsw","avatarUrl":"https://avatars.githubusercontent.com/u/3594423?s=80&v=4","followers":17,"publicRepos":30,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":105,"id":"MDQ6VXNlcjQ4NDIyNzU=","login":"infojasyrc","name":"Jose Sal y Rosas","url":"https://github.com/infojasyrc","avatarUrl":"https://avatars.githubusercontent.com/u/4842275?s=80&v=4","followers":17,"publicRepos":15,"location":"Panama City, Panama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":106,"id":"MDQ6VXNlcjQ1NTIzNTI5","login":"calebjaph","name":"Caleb Brown","url":"https://github.com/calebjaph","avatarUrl":"https://avatars.githubusercontent.com/u/45523529?s=80&v=4","followers":17,"publicRepos":12,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":107,"id":"MDQ6VXNlcjM2NDg5MjYz","login":"JoseAGarache","name":"José Ángel Garache","url":"https://github.com/JoseAGarache","avatarUrl":"https://avatars.githubusercontent.com/u/36489263?s=80&v=4","followers":17,"publicRepos":2,"location":"Panama City, Panama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODC7Wew","login":"LauraLeyton27","name":"Laura Leyton","url":"https://github.com/LauraLeyton27","avatarUrl":"https://avatars.githubusercontent.com/u/204396155?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOCeBTAw","login":"lcastillo2024","name":"Luis Castillo","url":"https://github.com/lcastillo2024","avatarUrl":"https://avatars.githubusercontent.com/u/165696259?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "4533c04a5b433f00",
-"updatedAt": "2026-12-31T11:27:51.425Z",
+"contentHash": "5931d5286bf3d09a",
+"updatedAt": "2026-12-31T12:11:29.062Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T11:27:51.425Z"
+"generatedAt": "2026-12-31T12:11:29.062Z"
 }

@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt</sub></td>
-<td align="right"><b>3,563</b></td>
+<td align="right"><b>3,565</b></td>
 <td align="right">817</td>
 <td><sub>Pōneke Wellington, Aotearoa New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Jason-Cooke"><img src="https://avatars.githubusercontent.com/u/5185660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jason-Cooke"><b>Jason Cooke</b></a><br><sub>&#64;Jason-Cooke</sub></td>
-<td align="right"><b>2,245</b></td>
+<td align="right"><b>2,246</b></td>
 <td align="right">552</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/nrc"><img src="https://avatars.githubusercontent.com/u/762626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nrc"><b>Nick Cameron</b></a><br><sub>&#64;nrc</sub></td>
-<td align="right"><b>1,625</b></td>
+<td align="right"><b>1,626</b></td>
 <td align="right">170</td>
 <td><sub>Wellington, NZ</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sophiajt"><img src="https://avatars.githubusercontent.com/u/547158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophiajt"><b>Sophia J. Turner</b></a><br><sub>&#64;sophiajt</sub></td>
-<td align="right"><b>1,590</b></td>
+<td align="right"><b>1,591</b></td>
 <td align="right">127</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -116,21 +116,21 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ioquatix"><img src="https://avatars.githubusercontent.com/u/30030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ioquatix"><b>Samuel Williams</b></a><br><sub>&#64;ioquatix</sub></td>
-<td align="right"><b>1,419</b></td>
+<td align="right"><b>1,417</b></td>
 <td align="right">305</td>
 <td><sub>Ōtautahi, New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/urbanadventurer"><img src="https://avatars.githubusercontent.com/u/101783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urbanadventurer"><b>Andrew Horton</b></a><br><sub>&#64;urbanadventurer</sub></td>
-<td align="right"><b>1,293</b></td>
+<td align="right"><b>1,294</b></td>
 <td align="right">19</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/sivers"><img src="https://avatars.githubusercontent.com/u/181505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sivers"><b>Derek Sivers</b></a><br><sub>&#64;sivers</sub></td>
-<td align="right"><b>1,244</b></td>
+<td align="right"><b>1,243</b></td>
 <td align="right">5</td>
 <td><sub>New Zealand</sub></td>
 </tr>

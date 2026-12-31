@@ -278,15 +278,6 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/FAJU85"><img src="https://avatars.githubusercontent.com/u/40143634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FAJU85"><b>FAJU85</b></a><br><sub>&#64;FAJU85 · 6 followers</sub></td>
-<td align="right"><b>1,883</b></td>
-<td align="right">1,025</td>
-<td align="right">823</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/Tonny-Gu"><img src="https://avatars.githubusercontent.com/u/29330054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tonny-Gu"><b>NekoDaemon</b></a><br><sub>&#64;Tonny-Gu · 67 followers</sub></td>
 <td align="right"><b>1,870</b></td>
 <td align="right">1,211</td>
@@ -295,7 +286,7 @@
 <td align="right">296</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/iiDon"><img src="https://avatars.githubusercontent.com/u/65644992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiDon"><b>Sultan Alsaif</b></a><br><sub>&#64;iiDon · 10 followers</sub></td>
 <td align="right"><b>1,801</b></td>
 <td align="right">544</td>
@@ -304,7 +295,7 @@
 <td align="right">326</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Fadil369"><img src="https://avatars.githubusercontent.com/u/121701645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fadil369"><b>Mohamed El Fadil MD</b></a><br><sub>&#64;Fadil369 · 23 followers</sub></td>
 <td align="right"><b>1,740</b></td>
 <td align="right">1,445</td>
@@ -313,7 +304,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/orangci"><img src="https://avatars.githubusercontent.com/u/90866414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangci"><b>orangci</b></a><br><sub>&#64;orangci · 194 followers</sub></td>
 <td align="right"><b>1,707</b></td>
 <td align="right">1,418</td>
@@ -322,13 +313,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/alialjaffer"><img src="https://avatars.githubusercontent.com/u/89468030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alialjaffer"><b>Ali Aljaffer</b></a><br><sub>&#64;alialjaffer · 18 followers</sub></td>
 <td align="right"><b>1,692</b></td>
 <td align="right">1,493</td>
 <td align="right">157</td>
 <td align="right">0</td>
 <td align="right">20</td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/FAJU85"><img src="https://avatars.githubusercontent.com/u/40143634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FAJU85"><b>FAJU85</b></a><br><sub>&#64;FAJU85 · 6 followers</sub></td>
+<td align="right"><b>1,652</b></td>
+<td align="right">910</td>
+<td align="right">710</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -468,8 +468,8 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/MuaddhAlsway"><img src="https://avatars.githubusercontent.com/u/150309909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuaddhAlsway"><b>Muaddh AL-Sway</b></a><br><sub>&#64;MuaddhAlsway · 5 followers</sub></td>
-<td align="right"><b>1,287</b></td>
-<td align="right">1,178</td>
+<td align="right"><b>1,242</b></td>
+<td align="right">1,133</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju · 1,377 followers</sub></td>
+<td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju · 1,379 followers</sub></td>
 <td align="right"><b>749</b></td>
 <td align="right">715</td>
 <td align="right">29</td>
@@ -1327,13 +1327,13 @@
 | 483 | [Abdulziz Jaber Alshehri](https://github.com/ABDULAZIZJaberALSHEHRI) <sub>&#64;ABDULAZIZJaberALSHEHRI</sub> | **70** | 65 | 0 | 0 | 0 |
 | 484 | [Faisal Aslam](https://github.com/Faisii786) <sub>&#64;Faisii786</sub> | **70** | 62 | 0 | 0 | 0 |
 | 485 | [Ghanim Alghanim](https://github.com/L9Sneaky) <sub>&#64;L9Sneaky</sub> | **70** | 61 | 2 | 0 | 5 |
-| 486 | [Ahmad Fahad](https://github.com/AhmdFahad) <sub>&#64;AhmdFahad</sub> | **69** | 62 | 2 | 0 | 1 |
-| 487 | [Ali-Hamza-52](https://github.com/Ali-Hamza-52) <sub>&#64;Ali-Hamza-52</sub> | **69** | 57 | 4 | 0 | 0 |
-| 488 | [Mohamed Faroug🐙محمد فاروق](https://github.com/Mohamed-Faroug) <sub>&#64;Mohamed-Faroug</sub> | **69** | 47 | 0 | 0 | 0 |
-| 489 | [نافع الهلالي](https://github.com/NafieAlhilaly) <sub>&#64;NafieAlhilaly</sub> | **68** | 62 | 1 | 0 | 0 |
-| 490 | [Nasir Ali](https://github.com/Nasiralii) <sub>&#64;Nasiralii</sub> | **68** | 61 | 0 | 0 | 0 |
-| 491 | [MOHAMMED MOTAHHER](https://github.com/mohdmot) <sub>&#64;mohdmot</sub> | **68** | 59 | 0 | 0 | 0 |
-| 492 | [Mohamed Sabil](https://github.com/mohamedsabil83) <sub>&#64;mohamedsabil83</sub> | **68** | 49 | 15 | 1 | 0 |
+| 486 | [Mohamed Sabil](https://github.com/mohamedsabil83) <sub>&#64;mohamedsabil83</sub> | **70** | 49 | 15 | 2 | 0 |
+| 487 | [Ahmad Fahad](https://github.com/AhmdFahad) <sub>&#64;AhmdFahad</sub> | **69** | 62 | 2 | 0 | 1 |
+| 488 | [Ali-Hamza-52](https://github.com/Ali-Hamza-52) <sub>&#64;Ali-Hamza-52</sub> | **69** | 57 | 4 | 0 | 0 |
+| 489 | [Mohamed Faroug🐙محمد فاروق](https://github.com/Mohamed-Faroug) <sub>&#64;Mohamed-Faroug</sub> | **69** | 47 | 0 | 0 | 0 |
+| 490 | [نافع الهلالي](https://github.com/NafieAlhilaly) <sub>&#64;NafieAlhilaly</sub> | **68** | 62 | 1 | 0 | 0 |
+| 491 | [Nasir Ali](https://github.com/Nasiralii) <sub>&#64;Nasiralii</sub> | **68** | 61 | 0 | 0 | 0 |
+| 492 | [MOHAMMED MOTAHHER](https://github.com/mohdmot) <sub>&#64;mohdmot</sub> | **68** | 59 | 0 | 0 | 0 |
 | 493 | [Essam](https://github.com/EssamSoft) <sub>&#64;EssamSoft</sub> | **68** | 47 | 6 | 0 | 3 |
 | 494 | [Moh Alkurdi](https://github.com/MohAlkurdi) <sub>&#64;MohAlkurdi</sub> | **67** | 59 | 2 | 0 | 0 |
 | 495 | [Osama Noshy](https://github.com/Osama6622) <sub>&#64;Osama6622</sub> | **67** | 54 | 0 | 0 | 0 |
@@ -1872,7 +1872,7 @@
 | 🥈 | [Fahad](https://github.com/v0id-user) <sub>&#64;v0id-user</sub> | **1,249** | #10 |
 | 🥉 | [nn6n](https://github.com/nn6n) <sub>&#64;nn6n</sub> | **1,086** | #54 |
 | 4 | [777](https://github.com/justpainful) <sub>&#64;justpainful</sub> | **1,075** | #7 |
-| 5 | [FAJU85](https://github.com/FAJU85) <sub>&#64;FAJU85</sub> | **823** | #29 |
+| 5 | [FAJU85](https://github.com/FAJU85) <sub>&#64;FAJU85</sub> | **710** | #34 |
 | 6 | [Jack Wu](https://github.com/a-green-hand-jack) <sub>&#64;a-green-hand-jack</sub> | **689** | #15 |
 | 7 | [MIDHAT NASHAR](https://github.com/midhatn) <sub>&#64;midhatn</sub> | **628** | #22 |
 | 8 | [Markus Clauss (Abdullah Isa)](https://github.com/thedatadudech) <sub>&#64;thedatadudech</sub> | **559** | #36 |
@@ -1887,14 +1887,14 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohannad Faihan Otaibi](https://github.com/mo9a7i) <sub>&#64;mo9a7i</sub> | **2,343** | #3 |
-| 🥈 | [Sultan Alsaif](https://github.com/iiDon) <sub>&#64;iiDon</sub> | **425** | #31 |
-| 🥉 | [orangci](https://github.com/orangci) <sub>&#64;orangci</sub> | **255** | #33 |
+| 🥈 | [Sultan Alsaif](https://github.com/iiDon) <sub>&#64;iiDon</sub> | **425** | #30 |
+| 🥉 | [orangci](https://github.com/orangci) <sub>&#64;orangci</sub> | **255** | #32 |
 | 4 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **245** | #90 |
 | 5 | [Abdelrahman Ellithy](https://github.com/Abdelrhman-Ellithy) <sub>&#64;Abdelrhman-Ellithy</sub> | **192** | #60 |
 | 6 | [Zaid Alyafeai](https://github.com/zaidalyafeai) <sub>&#64;zaidalyafeai</sub> | **141** | #112 |
 | 7 | [Markus Clauss (Abdullah Isa)](https://github.com/thedatadudech) <sub>&#64;thedatadudech</sub> | **77** | #36 |
 | 8 | [Loymdayddaud](https://github.com/TheGiraffe3) <sub>&#64;TheGiraffe3</sub> | **65** | #145 |
-| 9 | [Mohamed El Fadil MD](https://github.com/Fadil369) <sub>&#64;Fadil369</sub> | **64** | #32 |
+| 9 | [Mohamed El Fadil MD](https://github.com/Fadil369) <sub>&#64;Fadil369</sub> | **64** | #31 |
 | 10 | [Lisandro Dalcin](https://github.com/dalcinl) <sub>&#64;dalcinl</sub> | **32** | #75 |
 
 </details>
@@ -1909,8 +1909,8 @@
 | 🥉 | [Jack Wu](https://github.com/a-green-hand-jack) <sub>&#64;a-green-hand-jack</sub> | **649** | #15 |
 | 4 | [Ali Albarrak](https://github.com/alaa13212) <sub>&#64;alaa13212</sub> | **488** | #9 |
 | 5 | [Fahad Yousuf](https://github.com/fahadysf) <sub>&#64;fahadysf</sub> | **410** | #21 |
-| 6 | [Sultan Alsaif](https://github.com/iiDon) <sub>&#64;iiDon</sub> | **326** | #31 |
-| 7 | [NekoDaemon](https://github.com/Tonny-Gu) <sub>&#64;Tonny-Gu</sub> | **296** | #30 |
+| 6 | [Sultan Alsaif](https://github.com/iiDon) <sub>&#64;iiDon</sub> | **326** | #30 |
+| 7 | [NekoDaemon](https://github.com/Tonny-Gu) <sub>&#64;Tonny-Gu</sub> | **296** | #29 |
 | 8 | [Yousef Ashraf Abbas Hegazy](https://github.com/Yousef-Hegazy) <sub>&#64;Yousef-Hegazy</sub> | **289** | #68 |
 | 9 | [smashah](https://github.com/smashah) <sub>&#64;smashah</sub> | **274** | #25 |
 | 10 | [Maaz Ahmed](https://github.com/zmomz) <sub>&#64;zmomz</sub> | **256** | #71 |

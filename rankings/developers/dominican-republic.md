@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Rodolfo Rodriguez Girbes](https://github.com/OctAg0nO) <sub>&#64;OctAg0nO</sub> | **52** | 2,419 | <sub>Dominican Republic</sub> |
 | 102 | [Francis Fulgencio](https://github.com/ffulgencio) <sub>&#64;ffulgencio</sub> | **52** | 74 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 103 | [x4n3ku](https://github.com/thacuber2a03) <sub>&#64;thacuber2a03</sub> | **52** | 61 | <sub>Dominican Republic</sub> |
+| 103 | [x4n3ku](https://github.com/thacuber2a03) <sub>&#64;thacuber2a03</sub> | **52** | 59 | <sub>Dominican Republic</sub> |
 | 104 | [Andy Santana](https://github.com/andydev404) <sub>&#64;andydev404</sub> | **52** | 48 | <sub>Dominican Republic</sub> |
 | 105 | [Cesar Parra](https://github.com/cesarParra) <sub>&#64;cesarParra</sub> | **51** | 43 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 106 | [José Omar Rosado Bueno](https://github.com/joseomarrb) <sub>&#64;joseomarrb</sub> | **51** | 28 | <sub>República Dominicana</sub> |

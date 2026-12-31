@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/skmp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skmp/reicast-emulator"><b>skmp/reicast-emulator</b></a> <sub>archived</sub><br><sub>Reicast was a multiplatform Sega Dreamcast emulator</sub></td>
 <td align="right"><b>1,132</b></td>
-<td align="right">354</td>
+<td align="right">355</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -418,21 +418,21 @@
 <td align="right">57</td>
 <td><img src="https://github.com/man-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/man-c/pycoingecko"><b>man-c/pycoingecko</b></a><br><sub>Python wrapper for the CoinGecko API</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">272</td>
+<td align="right">271</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,081</b></td>
 <td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-fgng"><b>Swordpdf/ps5-fgng</b></a><br><sub>FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game…</sub></td>
-<td align="right"><b>1,040</b></td>
-<td align="right">97</td>
+<td align="right"><b>1,055</b></td>
+<td align="right">101</td>
 <td>C</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/FORTH-ModelBasedTracker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FORTH-ModelBasedTracker/MocapNET"><b>FORTH-ModelBasedTracker/MocapNET</b></a><br><sub>A real-time method that estimates the 3D human pose directly in the popular Bio Vision Hierarchy (BVH) format, given es…</sub></td>
-<td align="right"><b>957</b></td>
+<td align="right"><b>960</b></td>
 <td align="right">144</td>
 <td>C++</td>
 </tr>

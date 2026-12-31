@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 363</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟢 139</sub></a> |
+| <a href="../isle-of-man.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 364</sub> | <a href="../contributors/isle-of-man.md">🔥<br><sub>Contributors</sub><br><sub>🟡 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>363</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>364</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IM.json">JSON</a>
 
 </div>
 
@@ -96,21 +96,21 @@
 <td align="right">11</td>
 <td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">416</td>
+<td align="right">415</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/winter0x11"><img src="https://avatars.githubusercontent.com/u/169273572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winter0x11"><b>𝓦𝓲𝓷𝓽𝓮𝓻</b></a><br><sub>&#64;winter0x11</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">41</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/winter0x11"><img src="https://avatars.githubusercontent.com/u/169273572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winter0x11"><b>𝓦𝓲𝓷𝓽𝓮𝓻</b></a><br><sub>&#64;winter0x11</sub></td>
+<td><a href="https://github.com/mayconht"><img src="https://avatars.githubusercontent.com/u/18490169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayconht"><b>Maycon Douglas</b></a><br><sub>&#64;mayconht</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">41</td>
+<td align="right">13</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/drapermovies"><img src="https://avatars.githubusercontent.com/u/13033720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drapermovies"><b>Joel E.P. Draper</b></a><br><sub>&#64;drapermovies</sub></td>
-<td align="right"><b>30</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">16</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/ybubuzi"><img src="https://avatars.githubusercontent.com/u/102141781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ybubuzi"><b>布布子</b></a><br><sub>&#64;ybubuzi</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><sub>97353 ,Pamala Mill ,West Kerryview ,Kansas ,Isl…</sub></td>
 </tr>
 <tr>
@@ -556,14 +556,14 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/JBevvy"><img src="https://avatars.githubusercontent.com/u/13509121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JBevvy"><b>Jon Douglas-Beveridge</b></a><br><sub>&#64;JBevvy</sub></td>
+<td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">20</td>
+<td align="right">22</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub</sub></td>
+<td><a href="https://github.com/JBevvy"><img src="https://avatars.githubusercontent.com/u/13509121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JBevvy"><b>Jon Douglas-Beveridge</b></a><br><sub>&#64;JBevvy</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">20</td>
 <td><sub>Isle of Man</sub></td>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–363
+### Ranks 101–364
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -744,12 +744,12 @@
 | 110 | [Michael Eaton](https://github.com/mikeeaton83) <sub>&#64;mikeeaton83</sub> | **1** | 6 | <sub>Isle Of Man</sub> |
 | 111 | [FlyLogical](https://github.com/risklogical) <sub>&#64;risklogical</sub> | **1** | 5 | <sub>Isle of Man, British Isles</sub> |
 | 112 | [Robert Cameron Quayle](https://github.com/RobertQuayle) <sub>&#64;RobertQuayle</sub> | **1** | 5 | <sub>Isle of Man</sub> |
-| 113 | [bjonesIM](https://github.com/bjonesIM) <sub>&#64;bjonesIM</sub> | **1** | 4 | <sub>Isle of Man</sub> |
-| 114 | [Bob Jones](https://github.com/boballanjones) <sub>&#64;boballanjones</sub> | **1** | 4 | <sub>Isle of Man</sub> |
-| 115 | [Brajy](https://github.com/brajy01) <sub>&#64;brajy01</sub> | **1** | 4 | <sub>Isle of Man</sub> |
-| 116 | [Jonny Anderson](https://github.com/jonny-im) <sub>&#64;jonny-im</sub> | **1** | 4 | <sub>Isle of Man</sub> |
-| 117 | [A T](https://github.com/nightcrackle) <sub>&#64;nightcrackle</sub> | **1** | 4 | <sub>Isle of Man</sub> |
-| 118 | [Warwick Mclean](https://github.com/Wazza-77) <sub>&#64;Wazza-77</sub> | **1** | 4 | <sub>Isle of Man</sub> |
+| 113 | [Warwick Mclean](https://github.com/Wazza-77) <sub>&#64;Wazza-77</sub> | **1** | 5 | <sub>Isle of Man</sub> |
+| 114 | [bjonesIM](https://github.com/bjonesIM) <sub>&#64;bjonesIM</sub> | **1** | 4 | <sub>Isle of Man</sub> |
+| 115 | [Bob Jones](https://github.com/boballanjones) <sub>&#64;boballanjones</sub> | **1** | 4 | <sub>Isle of Man</sub> |
+| 116 | [Brajy](https://github.com/brajy01) <sub>&#64;brajy01</sub> | **1** | 4 | <sub>Isle of Man</sub> |
+| 117 | [Jonny Anderson](https://github.com/jonny-im) <sub>&#64;jonny-im</sub> | **1** | 4 | <sub>Isle of Man</sub> |
+| 118 | [A T](https://github.com/nightcrackle) <sub>&#64;nightcrackle</sub> | **1** | 4 | <sub>Isle of Man</sub> |
 | 119 | [houckyy](https://github.com/houckyy) <sub>&#64;houckyy</sub> | **1** | 3 | <sub>Isle of Man</sub> |
 | 120 | [Doncho Galinov Ivanov](https://github.com/hrytkata) <sub>&#64;hrytkata</sub> | **1** | 3 | <sub>Isle of Man</sub> |
 | 121 | [Lee](https://github.com/LeevenP) <sub>&#64;LeevenP</sub> | **1** | 3 | <sub>Isle Of Man</sub> |
@@ -785,7 +785,7 @@
 | 151 | [Nikola Georgiev](https://github.com/nikolacapitalx) <sub>&#64;nikolacapitalx</sub> | **1** | 0 | <sub>Isle of Man</sub> |
 | 152 | [Samuel Yap](https://github.com/samuelnubSNHS) <sub>&#64;samuelnubSNHS</sub> | **1** | 0 | <sub>Douglas, Isle of Man</sub> |
 | 153 | [Xuefei](https://github.com/xuefei123) <sub>&#64;xuefei123</sub> | **1** | 0 | <sub>Isle of Man</sub> |
-| 154 | [Gellings](https://github.com/Johno78) <sub>&#64;Johno78</sub> | **0** | 29 | <sub>Isle of Man</sub> |
+| 154 | [Gellings](https://github.com/Johno78) <sub>&#64;Johno78</sub> | **0** | 30 | <sub>Isle of Man</sub> |
 | 155 | [Katie Louise Snape](https://github.com/KSnape34) <sub>&#64;KSnape34</sub> | **0** | 26 | <sub>Isle of Man</sub> |
 | 156 | [Josh](https://github.com/jcomish) <sub>&#64;jcomish</sub> | **0** | 21 | <sub>Isle of Man</sub> |
 | 157 | [Rogelio M. Serrano Jr.](https://github.com/r0j3r) <sub>&#64;r0j3r</sub> | **0** | 20 | <sub>Isle of Man</sub> |
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–363</b></summary>
+<summary><b>Ranks 251–364</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -973,36 +973,37 @@
 | 331 | [Neil Harmer](https://github.com/nharmer) <sub>&#64;nharmer</sub> | **0** | 0 | <sub>Isle of Man</sub> |
 | 332 | [Peter Keig](https://github.com/Nutford) <sub>&#64;Nutford</sub> | **0** | 0 | <sub>Isle of Man</sub> |
 | 333 | [Simon H](https://github.com/ocsia-si-h) <sub>&#64;ocsia-si-h</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 334 | [Oli Allen](https://github.com/oli-esurv) <sub>&#64;oli-esurv</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 335 | [Liam Cain](https://github.com/paincain) <sub>&#64;paincain</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 336 | [Paul Richard Evans](https://github.com/paule55iom) <sub>&#64;paule55iom</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 337 | [Rob](https://github.com/purplegoose1337) <sub>&#64;purplegoose1337</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 338 | [Quigg](https://github.com/QuiggUK) <sub>&#64;QuiggUK</sub> | **0** | 0 | <sub>Isle of man</sub> |
-| 339 | [Rachael Murtagh](https://github.com/raemurtagh) <sub>&#64;raemurtagh</sub> | **0** | 0 | <sub>Douglas, Isle of Man</sub> |
-| 340 | [Simon Costain](https://github.com/reigniteonlin) <sub>&#64;reigniteonlin</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 341 | [Rob F](https://github.com/RF-Argon) <sub>&#64;RF-Argon</sub> | **0** | 0 | <sub>Isle Of Man</sub> |
-| 342 | [Robert Crichton](https://github.com/robertc-cl) <sub>&#64;robertc-cl</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 343 | [Chris Robottom](https://github.com/robotchr-flutterint) <sub>&#64;robotchr-flutterint</sub> | **0** | 0 | <sub>Onchan</sub> |
-| 344 | [Robert Vowles](https://github.com/RobVowles) <sub>&#64;RobVowles</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 345 | [Rob Christian](https://github.com/RobynChristian-Flutterint) <sub>&#64;RobynChristian-Flutterint</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 346 | [Roosens Developer](https://github.com/RoosensDeveloper) <sub>&#64;RoosensDeveloper</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 347 | [Ben Royle](https://github.com/royleben-flutterint) <sub>&#64;royleben-flutterint</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 348 | [Ryan William Rice](https://github.com/Ryry4578) <sub>&#64;Ryry4578</sub> | **0** | 0 | <sub>Port Erin</sub> |
-| 349 | [Connor Beckett](https://github.com/Santino404) <sub>&#64;Santino404</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 350 | [ScaleMind AI](https://github.com/scalemindai) <sub>&#64;scalemindai</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 351 | [Assaf Shalem](https://github.com/ShalemAssaf) <sub>&#64;ShalemAssaf</sub> | **0** | 0 | <sub>Isle Of Man</sub> |
-| 352 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 353 | [Cheryl Alice](https://github.com/Starbug-Class-II) <sub>&#64;Starbug-Class-II</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 354 | [subhashgupta349](https://github.com/subhashgupta349) <sub>&#64;subhashgupta349</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 355 | [Xerotonic](https://github.com/Thalloo) <sub>&#64;Thalloo</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 356 | [Nikola Georgiev](https://github.com/TheNikolaGeorgiev) <sub>&#64;TheNikolaGeorgiev</sub> | **0** | 0 | <sub>Douglas , Isle of Man</sub> |
-| 357 | [Tim Goldy](https://github.com/timg-flutterint) <sub>&#64;timg-flutterint</sub> | **0** | 0 | <sub>Onchan, Isle of Man</sub> |
-| 358 | [Toby (tobias) Morris](https://github.com/tobymorrisiom) <sub>&#64;tobymorrisiom</sub> | **0** | 0 | <sub>Douglas, Isle of Man</sub> |
-| 359 | [Trevor Lloyd](https://github.com/Tr3v0rLL0yD) <sub>&#64;Tr3v0rLL0yD</sub> | **0** | 0 | <sub>isle of man</sub> |
-| 360 | [Paul Roberts](https://github.com/ttpicasso) <sub>&#64;ttpicasso</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 361 | [Donald](https://github.com/tuctdape) <sub>&#64;tuctdape</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 362 | [Vannin Studio](https://github.com/VanninStudio) <sub>&#64;VanninStudio</sub> | **0** | 0 | <sub>Isle of Man</sub> |
-| 363 | [Ciara Sowerby](https://github.com/ybrewos) <sub>&#64;ybrewos</sub> | **0** | 0 | <sub>London // Isle of Man</sub> |
+| 334 | [Olayemi Arokoyo](https://github.com/Olayemi-A) <sub>&#64;Olayemi-A</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 335 | [Oli Allen](https://github.com/oli-esurv) <sub>&#64;oli-esurv</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 336 | [Liam Cain](https://github.com/paincain) <sub>&#64;paincain</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 337 | [Paul Richard Evans](https://github.com/paule55iom) <sub>&#64;paule55iom</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 338 | [Rob](https://github.com/purplegoose1337) <sub>&#64;purplegoose1337</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 339 | [Quigg](https://github.com/QuiggUK) <sub>&#64;QuiggUK</sub> | **0** | 0 | <sub>Isle of man</sub> |
+| 340 | [Rachael Murtagh](https://github.com/raemurtagh) <sub>&#64;raemurtagh</sub> | **0** | 0 | <sub>Douglas, Isle of Man</sub> |
+| 341 | [Simon Costain](https://github.com/reigniteonlin) <sub>&#64;reigniteonlin</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 342 | [Rob F](https://github.com/RF-Argon) <sub>&#64;RF-Argon</sub> | **0** | 0 | <sub>Isle Of Man</sub> |
+| 343 | [Robert Crichton](https://github.com/robertc-cl) <sub>&#64;robertc-cl</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 344 | [Chris Robottom](https://github.com/robotchr-flutterint) <sub>&#64;robotchr-flutterint</sub> | **0** | 0 | <sub>Onchan</sub> |
+| 345 | [Robert Vowles](https://github.com/RobVowles) <sub>&#64;RobVowles</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 346 | [Rob Christian](https://github.com/RobynChristian-Flutterint) <sub>&#64;RobynChristian-Flutterint</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 347 | [Roosens Developer](https://github.com/RoosensDeveloper) <sub>&#64;RoosensDeveloper</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 348 | [Ben Royle](https://github.com/royleben-flutterint) <sub>&#64;royleben-flutterint</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 349 | [Ryan William Rice](https://github.com/Ryry4578) <sub>&#64;Ryry4578</sub> | **0** | 0 | <sub>Port Erin</sub> |
+| 350 | [Connor Beckett](https://github.com/Santino404) <sub>&#64;Santino404</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 351 | [ScaleMind AI](https://github.com/scalemindai) <sub>&#64;scalemindai</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 352 | [Assaf Shalem](https://github.com/ShalemAssaf) <sub>&#64;ShalemAssaf</sub> | **0** | 0 | <sub>Isle Of Man</sub> |
+| 353 | [Dan Stacey](https://github.com/stacedan) <sub>&#64;stacedan</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 354 | [Cheryl Alice](https://github.com/Starbug-Class-II) <sub>&#64;Starbug-Class-II</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 355 | [subhashgupta349](https://github.com/subhashgupta349) <sub>&#64;subhashgupta349</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 356 | [Xerotonic](https://github.com/Thalloo) <sub>&#64;Thalloo</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 357 | [Nikola Georgiev](https://github.com/TheNikolaGeorgiev) <sub>&#64;TheNikolaGeorgiev</sub> | **0** | 0 | <sub>Douglas , Isle of Man</sub> |
+| 358 | [Tim Goldy](https://github.com/timg-flutterint) <sub>&#64;timg-flutterint</sub> | **0** | 0 | <sub>Onchan, Isle of Man</sub> |
+| 359 | [Toby (tobias) Morris](https://github.com/tobymorrisiom) <sub>&#64;tobymorrisiom</sub> | **0** | 0 | <sub>Douglas, Isle of Man</sub> |
+| 360 | [Trevor Lloyd](https://github.com/Tr3v0rLL0yD) <sub>&#64;Tr3v0rLL0yD</sub> | **0** | 0 | <sub>isle of man</sub> |
+| 361 | [Paul Roberts](https://github.com/ttpicasso) <sub>&#64;ttpicasso</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 362 | [Donald](https://github.com/tuctdape) <sub>&#64;tuctdape</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 363 | [Vannin Studio](https://github.com/VanninStudio) <sub>&#64;VanninStudio</sub> | **0** | 0 | <sub>Isle of Man</sub> |
+| 364 | [Ciara Sowerby](https://github.com/ybrewos) <sub>&#64;ybrewos</sub> | **0** | 0 | <sub>London // Isle of Man</sub> |
 
 </details>
 
@@ -1028,7 +1029,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 363 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 364 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

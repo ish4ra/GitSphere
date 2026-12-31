@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 362</sub> | <a href="../contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟢 171</sub></a> |
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 373</sub> | <a href="../contributors/gabon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 171</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>362</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>373</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GA.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/stone-hackingod"><img src="https://avatars.githubusercontent.com/u/191920186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stone-hackingod"><b>Bayani Stone</b></a><br><sub>&#64;stone-hackingod</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">9</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Darys21"><img src="https://avatars.githubusercontent.com/u/128557939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darys21"><b>Joan-Yves Darys ANGUILET</b></a><br><sub>&#64;Darys21</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">38</td>
+<td align="right"><b>25</b></td>
+<td align="right">36</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/lmlouis"><img src="https://avatars.githubusercontent.com/u/80777092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmlouis"><b>WORA SOUAMY Louis Martin</b></a><br><sub>&#64;lmlouis</sub></td>
-<td align="right"><b>18</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><a href="https://github.com/eversDevMbini280"><img src="https://avatars.githubusercontent.com/u/173162292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eversDevMbini280"><b>Evers D MBINI</b></a><br><sub>&#64;eversDevMbini280</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><sub>Gabon/Estuaire/Libreville</sub></td>
 </tr>
 <tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/NGOUBADJAMBO-Richard"><img src="https://avatars.githubusercontent.com/u/158032337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NGOUBADJAMBO-Richard"><b>NGOUBADJAMBO Richard</b></a><br><sub>&#64;NGOUBADJAMBO-Richard</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><sub>Gabon - Libreville</sub></td>
 </tr>
 <tr>
@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">21</td>
+<td><sub>Libreville Gabon</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/masalan"><img src="https://avatars.githubusercontent.com/u/5101797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masalan"><b>Alain Serge</b></a><br><sub>&#64;masalan</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">72</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Coulon-H"><img src="https://avatars.githubusercontent.com/u/66695585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coulon-H"><b>ThyHost</b></a><br><sub>&#64;Coulon-H</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">25</td>
 <td><sub>Libreville, Gabon</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/laurelYama"><img src="https://avatars.githubusercontent.com/u/161228377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurelYama"><b>Laurel YAMA</b></a><br><sub>&#64;laurelYama</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">21</td>
-<td><sub>Libreville Gabon</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–362
+### Ranks 101–373
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -736,272 +736,283 @@
 | 102 | [ingrid-github](https://github.com/IngridGit24) <sub>&#64;IngridGit24</sub> | **2** | 22 | <sub>Gabon</sub> |
 | 103 | [ODZOUNALO OFOU Hance Welandi Cruz](https://github.com/cruz-welandi) <sub>&#64;cruz-welandi</sub> | **2** | 21 | <sub>Gabon</sub> |
 | 104 | [jennigs241](https://github.com/jennigs241) <sub>&#64;jennigs241</sub> | **2** | 20 | <sub>Gabon</sub> |
-| 105 | [MBONGO ESSINGONE Ghandy Steeve](https://github.com/rhamsesfa) <sub>&#64;rhamsesfa</sub> | **2** | 14 | <sub>GABON</sub> |
-| 106 | [alfran-wei](https://github.com/alfran-wei) <sub>&#64;alfran-wei</sub> | **2** | 13 | <sub>Libreville,Gabon</sub> |
-| 107 | [Onuegbo Oliver](https://github.com/onuegbo) <sub>&#64;onuegbo</sub> | **2** | 13 | <sub>Libreville Gabon</sub> |
-| 108 | [Regis Obiang](https://github.com/RegisOB) <sub>&#64;RegisOB</sub> | **2** | 13 | <sub>Gabon</sub> |
-| 109 | [Alkah Genius](https://github.com/Alkah01) <sub>&#64;Alkah01</sub> | **2** | 12 | <sub>Libreville - GABON</sub> |
-| 110 | [Slenhtech Corp](https://github.com/slenhtech) <sub>&#64;slenhtech</sub> | **2** | 10 | <sub>Libreville, Gabon</sub> |
-| 111 | [Rooly Marvin](https://github.com/LeeMarvin94) <sub>&#64;LeeMarvin94</sub> | **2** | 8 | <sub>Gabon, Franceville</sub> |
-| 112 | [jean roch](https://github.com/nguie2) <sub>&#64;nguie2</sub> | **2** | 8 | <sub>Libreville, Gabon</sub> |
-| 113 | [NGOUA BEKALE Symphorien](https://github.com/Symphori) <sub>&#64;Symphori</sub> | **2** | 8 | <sub>Gabon/Libreville/Nzeng-Ayong</sub> |
-| 114 | [lascodev](https://github.com/lascodev) <sub>&#64;lascodev</sub> | **2** | 7 | <sub>Gabon</sub> |
-| 115 | [Dieudonné Nkuna Obiang](https://github.com/dnkuna) <sub>&#64;dnkuna</sub> | **2** | 6 | <sub>Gabon, Libreville</sub> |
-| 116 | [Maximus](https://github.com/maximus196) <sub>&#64;maximus196</sub> | **2** | 6 | <sub>Gabon</sub> |
-| 117 | [MOUSSOUNDA MOUANDA Daniela](https://github.com/daniela-MOUANDA) <sub>&#64;daniela-MOUANDA</sub> | **2** | 4 | <sub>Gabon</sub> |
-| 118 | [MKLS237](https://github.com/MKLS237) <sub>&#64;MKLS237</sub> | **2** | 4 | <sub>Gabon</sub> |
-| 119 | [Gustave YODA](https://github.com/Negus101) <sub>&#64;Negus101</sub> | **2** | 4 | <sub>Gabon</sub> |
-| 120 | [Emerone Power](https://github.com/EmeronePower) <sub>&#64;EmeronePower</sub> | **2** | 3 | <sub>Libreville, Gabon</sub> |
-| 121 | [ibs-projects](https://github.com/ibs-projets) <sub>&#64;ibs-projets</sub> | **2** | 3 | <sub>IAI Gabon</sub> |
-| 122 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **2** | 3 | <sub>Akanda - Libreville - Gabon</sub> |
-| 123 | [étudiant en développement](https://github.com/felixpmb) <sub>&#64;felixpmb</sub> | **2** | 2 | <sub>gabon</sub> |
-| 124 | [Ahmed Sekou SOUARE](https://github.com/kiabasekou) <sub>&#64;kiabasekou</sub> | **2** | 2 | <sub>Libreville, Gabon</sub> |
-| 125 | [fadel ali tofiely](https://github.com/scorp7ion) <sub>&#64;scorp7ion</sub> | **2** | 2 | <sub>Gabon / Port-Gentil</sub> |
-| 126 | [Paterne DIBACKA](https://github.com/tbadepat) <sub>&#64;tbadepat</sub> | **2** | 2 | <sub>Gabon</sub> |
-| 127 | [ElieJoel](https://github.com/therealwardell) <sub>&#64;therealwardell</sub> | **2** | 2 | <sub>Libreville,GABON</sub> |
-| 128 | [Wura](https://github.com/WuApp241) <sub>&#64;WuApp241</sub> | **2** | 2 | <sub>Gabon</sub> |
-| 129 | [Estimet MOUANDA MOUANDA](https://github.com/Emonhor) <sub>&#64;Emonhor</sub> | **2** | 1 | <sub>Libreville, Gabon</sub> |
-| 130 | [Hanschelle Assum](https://github.com/HanschelleAN) <sub>&#64;HanschelleAN</sub> | **2** | 1 | <sub>Gabon, Libreville</sub> |
-| 131 | [ITech-Gabon](https://github.com/ITech-Gabon) <sub>&#64;ITech-Gabon</sub> | **2** | 1 | <sub>Libreville, Gabon</sub> |
-| 132 | [Amaechi M. Maccolines](https://github.com/McColl1ns) <sub>&#64;McColl1ns</sub> | **2** | 1 | <sub>Gabon</sub> |
-| 133 | [John Mery Leroy PAMA PAMA](https://github.com/Mr-Nobody117) <sub>&#64;Mr-Nobody117</sub> | **2** | 1 | <sub>Gabon</sub> |
-| 134 | [nkombi](https://github.com/sty520) <sub>&#64;sty520</sub> | **2** | 1 | <sub>Ogooue-Maritime (port-gentil)</sub> |
-| 135 | [Christian Mpeck](https://github.com/Christian-Mpeck) <sub>&#64;Christian-Mpeck</sub> | **2** | 0 | <sub>Gabon</sub> |
-| 136 | [Hi-241](https://github.com/HI-241) <sub>&#64;HI-241</sub> | **2** | 0 | <sub>Libreville, Gabon</sub> |
-| 137 | [IKISSA PENDY Sevan Kedesh](https://github.com/Kedesh23) <sub>&#64;Kedesh23</sub> | **2** | 0 | <sub>Libreville, Gabon</sub> |
-| 138 | [Village interactive studio](https://github.com/Teamvis9) <sub>&#64;Teamvis9</sub> | **2** | 0 | <sub>Akanda, Libreville, Gabon</sub> |
-| 139 | [Presly Benoit Ndong Oke](https://github.com/OkeBenoitHub) <sub>&#64;OkeBenoitHub</sub> | **1** | 93 | <sub>Libreville, Gabon</sub> |
-| 140 | [NGOUBOUKOU Franck Hervé](https://github.com/reasonknowledge) <sub>&#64;reasonknowledge</sub> | **1** | 54 | <sub>Libreville-Gabon</sub> |
-| 141 | [MAKOBO NZIENGUI TERENCE DARILE](https://github.com/terencedarilem) <sub>&#64;terencedarilem</sub> | **1** | 50 | <sub>Sénégal et Gabon</sub> |
-| 142 | [Aly](https://github.com/bugtronik) <sub>&#64;bugtronik</sub> | **1** | 30 | <sub>Gabon</sub> |
-| 143 | [Nospi Nick](https://github.com/nospi510) <sub>&#64;nospi510</sub> | **1** | 28 | <sub>Gabon</sub> |
-| 144 | [Nelge-3D](https://github.com/Nelge-3D) <sub>&#64;Nelge-3D</sub> | **1** | 18 | <sub>Gabon</sub> |
-| 145 | [Alexandre Kaze](https://github.com/zekaze) <sub>&#64;zekaze</sub> | **1** | 17 | <sub>Libreville, Gabon</sub> |
-| 146 | [MBORI BRANDON](https://github.com/Edenchris10) <sub>&#64;Edenchris10</sub> | **1** | 15 | <sub>Libreville-Gabon</sub> |
-| 147 | [Akebayeri - Ovoundaga](https://github.com/akebayeri) <sub>&#64;akebayeri</sub> | **1** | 13 | <sub>Libreville Gabon</sub> |
-| 148 | [Rolly Obiang Mba](https://github.com/RollyObiang) <sub>&#64;RollyObiang</sub> | **1** | 12 | <sub>Libreville, Gabon</sub> |
-| 149 | [Daniel jonathan ANDJ](https://github.com/ANDJsmithyboy) <sub>&#64;ANDJsmithyboy</sub> | **1** | 9 | <sub>Gabon</sub> |
-| 150 | [Simon Codeur](https://github.com/LSimono) <sub>&#64;LSimono</sub> | **1** | 9 | <sub>Gabon, Libreville</sub> |
-| 151 | [²](https://github.com/Tritonlink) <sub>&#64;Tritonlink</sub> | **1** | 9 | <sub>Gabon, Libreville</sub> |
-| 152 | [Sigmund](https://github.com/mayitoukou) <sub>&#64;mayitoukou</sub> | **1** | 8 | <sub>Gabon</sub> |
-| 153 | [Yoannexe](https://github.com/Yoannexe) <sub>&#64;Yoannexe</sub> | **1** | 8 | <sub>Gabon</sub> |
-| 154 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **1** | 7 | <sub>Libreville, Gabon</sub> |
-| 155 | [MASSIMA Yvan Onel](https://github.com/massimayvans) <sub>&#64;massimayvans</sub> | **1** | 6 | <sub>PORT-GENTIL / GABON</sub> |
-| 156 | [Noé Patrick M&#39;Bondoukwé](https://github.com/PlatinumGab) <sub>&#64;PlatinumGab</sub> | **1** | 6 | <sub>Gabon</sub> |
-| 157 | [Testing](https://github.com/jeannarsen) <sub>&#64;jeannarsen</sub> | **1** | 5 | <sub>gabon</sub> |
-| 158 | [jeremy Mukeba](https://github.com/Jeremymuk) <sub>&#64;Jeremymuk</sub> | **1** | 5 | <sub>Libreville (Gabon)</sub> |
-| 159 | [julian lerry assoumou ondo](https://github.com/julianlerry) <sub>&#64;julianlerry</sub> | **1** | 4 | <sub>Oyem (Gabon)</sub> |
-| 160 | [Kemper](https://github.com/Kemper-ESSOUMA) <sub>&#64;Kemper-ESSOUMA</sub> | **1** | 4 | <sub>Libreville, Gabon</sub> |
-| 161 | [orphee NGOUESSI](https://github.com/Orphee19) <sub>&#64;Orphee19</sub> | **1** | 4 | <sub>Libreville,Gabon</sub> |
-| 162 | [G-XY](https://github.com/steeven19) <sub>&#64;steeven19</sub> | **1** | 4 | <sub>Libreeville-Gabon</sub> |
-| 163 | [ARTHUR VIANEY EVA PACKAT](https://github.com/Arhureva) <sub>&#64;Arhureva</sub> | **1** | 3 | <sub>Libreville, GABON</sub> |
-| 164 | [IKOUMBANGUIA Brice](https://github.com/bikoumbanguia) <sub>&#64;bikoumbanguia</sub> | **1** | 3 | <sub>Gabon</sub> |
-| 165 | [Henry Madjiyengar](https://github.com/Boyca235) <sub>&#64;Boyca235</sub> | **1** | 3 | <sub>Libreville, Gabon</sub> |
-| 166 | [Evans NZATI](https://github.com/evans-intech) <sub>&#64;evans-intech</sub> | **1** | 3 | <sub>Gabon</sub> |
-| 167 | [Yannick Hermann M&#39;PANDZOU](https://github.com/hermannyannick) <sub>&#64;hermannyannick</sub> | **1** | 3 | <sub>Libreville/Gabon</sub> |
-| 168 | [Nerry](https://github.com/Nerry1) <sub>&#64;Nerry1</sub> | **1** | 3 | <sub>Gabon</sub> |
-| 169 | [paul](https://github.com/paulfotso11) <sub>&#64;paulfotso11</sub> | **1** | 3 | <sub>gabon</sub> |
-| 170 | [Menany Walty](https://github.com/waltysama) <sub>&#64;waltysama</sub> | **1** | 3 | <sub>libreville-Gabon</sub> |
-| 171 | [Mezui Yvan](https://github.com/AbessoloMez84) <sub>&#64;AbessoloMez84</sub> | **1** | 2 | <sub>Libreville Gabon</sub> |
-| 172 | [ADIA CONSEILS](https://github.com/AdiaConseils) <sub>&#64;AdiaConseils</sub> | **1** | 2 | <sub>Libreville - Gabon</sub> |
-| 173 | [GP.EKOME](https://github.com/adminParfait) <sub>&#64;adminParfait</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 174 | [Bervy Warren](https://github.com/bervywarren) <sub>&#64;bervywarren</sub> | **1** | 2 | <sub>SOTEGA - Libreville/Gabon</sub> |
-| 175 | [CarlMASSALA](https://github.com/CarlMASSALA) <sub>&#64;CarlMASSALA</sub> | **1** | 2 | <sub>libreville Gabon</sub> |
-| 176 | [Darcin INARI](https://github.com/dafmbxx) <sub>&#64;dafmbxx</sub> | **1** | 2 | <sub>Port-Gentil , GABON</sub> |
-| 177 | [Erwin LOUEMBET](https://github.com/erwinlouembet) <sub>&#64;erwinlouembet</sub> | **1** | 2 | <sub>GABON</sub> |
-| 178 | [Mayombo Bissielou](https://github.com/gabaox) <sub>&#64;gabaox</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 179 | [Issa Moussavou](https://github.com/GaboHacker241) <sub>&#64;GaboHacker241</sub> | **1** | 2 | <sub>Franceville, Gabon</sub> |
-| 180 | [Juste](https://github.com/Issiack) <sub>&#64;Issiack</sub> | **1** | 2 | <sub>Libreville-Gabon</sub> |
-| 181 | [Kevin Koza](https://github.com/Kevin-Koza) <sub>&#64;Kevin-Koza</sub> | **1** | 2 | <sub>Libreville - Gabon</sub> |
-| 182 | [Opportun Lapia](https://github.com/Lapia77) <sub>&#64;Lapia77</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 183 | [MacaRon&#95;003](https://github.com/MacaRon003) <sub>&#64;MacaRon003</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 184 | [Marthe](https://github.com/MartheObame) <sub>&#64;MartheObame</sub> | **1** | 2 | <sub>Libreville, Gabon</sub> |
-| 185 | [Mida Idiata](https://github.com/midaidiata) <sub>&#64;midaidiata</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 186 | [Muyissi Environnement](https://github.com/MuyissiEnvironnement) <sub>&#64;MuyissiEnvironnement</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 187 | [Roland OLOUBA](https://github.com/OLOUBA) <sub>&#64;OLOUBA</sub> | **1** | 2 | <sub>Libreville, Gabon</sub> |
-| 188 | [Orphé](https://github.com/OrpheNgoma) <sub>&#64;OrpheNgoma</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 189 | [&#64;papilove2011](https://github.com/papidalo) <sub>&#64;papidalo</sub> | **1** | 2 | <sub>gabon</sub> |
-| 190 | [Sabin Romel](https://github.com/sabinromel) <sub>&#64;sabinromel</sub> | **1** | 2 | <sub>Libreville-Gabon</sub> |
-| 191 | [Donald Romarick ROTIMBO MBOUROU](https://github.com/tominorot) <sub>&#64;tominorot</sub> | **1** | 2 | <sub>Gabun</sub> |
-| 192 | [Vinod Narbar](https://github.com/VinodNarbar) <sub>&#64;VinodNarbar</sub> | **1** | 2 | <sub>Libreville , Gabon</sub> |
-| 193 | [WOMENDJIA ROBERT](https://github.com/womendjia1971) <sub>&#64;womendjia1971</sub> | **1** | 2 | <sub>Gabon</sub> |
-| 194 | [Badol Team](https://github.com/zebadol) <sub>&#64;zebadol</sub> | **1** | 2 | <sub>Libreville, Gabon</sub> |
-| 195 | [ALIOUNE GAYE](https://github.com/ALIGAYE69) <sub>&#64;ALIGAYE69</sub> | **1** | 1 | <sub>Libreville - GABON</sub> |
-| 196 | [Brunell Josny](https://github.com/bjweb) <sub>&#64;bjweb</sub> | **1** | 1 | <sub>Libreville, GABON</sub> |
-| 197 | [busabos](https://github.com/busabos) <sub>&#64;busabos</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 198 | [ESSONGHE Daniel Xavier](https://github.com/danieldevweb) <sub>&#64;danieldevweb</sub> | **1** | 1 | <sub>Libreville, Gabon</sub> |
-| 199 | [Développeur Dwabi Studio](https://github.com/dwabidev) <sub>&#64;dwabidev</sub> | **1** | 1 | <sub>Libreville - Gabon</sub> |
-| 200 | [Evhy Quartez](https://github.com/evhyquartez) <sub>&#64;evhyquartez</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 201 | [Carbone](https://github.com/fort840) <sub>&#64;fort840</sub> | **1** | 1 | <sub>Libreville-Gabon</sub> |
-| 202 | [Germa&#39;a Mampassi](https://github.com/ger-maa) <sub>&#64;ger-maa</sub> | **1** | 1 | <sub>Port-Gentil, Gabon</sub> |
-| 203 | [Gojoalex](https://github.com/Gojoalex) <sub>&#64;Gojoalex</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 204 | [Nidracriix~](https://github.com/Jafraise) <sub>&#64;Jafraise</sub> | **1** | 1 | <sub>Libreville - Gabon</sub> |
-| 205 | [Johann](https://github.com/jminkoh) <sub>&#64;jminkoh</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 206 | [JOCKER PASSY](https://github.com/jocker96) <sub>&#64;jocker96</sub> | **1** | 1 | <sub>GABON LIBREVILLE</sub> |
-| 207 | [Kerane DIBOUMOU](https://github.com/kerane-dev) <sub>&#64;kerane-dev</sub> | **1** | 1 | <sub>Libreville, Gabon</sub> |
-| 208 | [Igondjo Carter](https://github.com/lenamyco) <sub>&#64;lenamyco</sub> | **1** | 1 | <sub>Libreville / Gabon</sub> |
-| 209 | [Bonaventure Goodluck](https://github.com/leogoneairy) <sub>&#64;leogoneairy</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 210 | [luocel241](https://github.com/luocel241) <sub>&#64;luocel241</sub> | **1** | 1 | <sub>Libreville, Gabon.</sub> |
-| 211 | [LEYOUSSI Bonachy LAURIEL](https://github.com/marileonce) <sub>&#64;marileonce</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 212 | [Nkomengane ya Minvoul](https://github.com/Nkomengan) <sub>&#64;Nkomengan</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 213 | [MYRATECH](https://github.com/Prospa) <sub>&#64;Prospa</sub> | **1** | 1 | <sub>Libreville - GABON</sub> |
-| 214 | [Sylvain DIKA](https://github.com/sylvaindika) <sub>&#64;sylvaindika</sub> | **1** | 1 | <sub>Gabon</sub> |
-| 215 | [Ousseyni TIAMA](https://github.com/thity14) <sub>&#64;thity14</sub> | **1** | 1 | <sub>Libreville, GABON</sub> |
-| 216 | [Varney MONDJO](https://github.com/Varfront) <sub>&#64;Varfront</sub> | **1** | 1 | <sub>Libreville - GABON</sub> |
-| 217 | [SERV&#95;IT](https://github.com/AbelGG-It) <sub>&#64;AbelGG-It</sub> | **1** | 0 | <sub>Port-Gentil/Gabon</sub> |
-| 218 | [AlainENY](https://github.com/AlainENY) <sub>&#64;AlainENY</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 219 | [POUTSI](https://github.com/apoutsi) <sub>&#64;apoutsi</sub> | **1** | 0 | <sub>Face au lycée d&#39;Oloumi Librevil…</sub> |
-| 220 | [Arnold ETOUGHE NZE](https://github.com/Arnold84Nze) <sub>&#64;Arnold84Nze</sub> | **1** | 0 | <sub>Gabon 🇬🇦</sub> |
-| 221 | [Arroleph](https://github.com/arroleph) <sub>&#64;arroleph</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 222 | [ACE japheth](https://github.com/asjapheth) <sub>&#64;asjapheth</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 223 | [Audrey Chancia](https://github.com/AudreyChancia) <sub>&#64;AudreyChancia</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 224 | [Maxime Lilian MAPAGA KOUMBA](https://github.com/Bravopipo23) <sub>&#64;Bravopipo23</sub> | **1** | 0 | <sub>GABON</sub> |
-| 225 | [Ludo&#95;Consulting](https://github.com/Dev-123-User) <sub>&#64;Dev-123-User</sub> | **1** | 0 | <sub>Libreville/Gabon</sub> |
-| 226 | [Thérence Yorick MENZALI](https://github.com/E-wiwanceEntreprisePizzo) <sub>&#64;E-wiwanceEntreprisePizzo</sub> | **1** | 0 | <sub>Libreville-GABON</sub> |
-| 227 | [elvieprecoce](https://github.com/elvieprecoce) <sub>&#64;elvieprecoce</sub> | **1** | 0 | <sub>Libreville/GABON</sub> |
-| 228 | [Evhy01](https://github.com/Evhy01) <sub>&#64;Evhy01</sub> | **1** | 0 | <sub>Libreville Gabon</sub> |
-| 229 | [DELBRAH IRIGO Félix](https://github.com/felixdelbrahirigo8-ux) <sub>&#64;felixdelbrahirigo8-ux</sub> | **1** | 0 | <sub>Libreville - GABON - Port - Gen…</sub> |
-| 230 | [HaryDeveloppeur](https://github.com/HaryDeveloppeur) <sub>&#64;HaryDeveloppeur</sub> | **1** | 0 | <sub>Libreville, Gabon</sub> |
-| 231 | [Sei OREL](https://github.com/hisokafrics) <sub>&#64;hisokafrics</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 232 | [Jonathan Zue](https://github.com/jonathanzue) <sub>&#64;jonathanzue</sub> | **1** | 0 | <sub>Libreville, Gabon</sub> |
-| 233 | [KivyNemo](https://github.com/KivyNemo) <sub>&#64;KivyNemo</sub> | **1** | 0 | <sub>Libreville - Gabon</sub> |
-| 234 | [Madjitolem Némonguel Kévin](https://github.com/Kivysoft) <sub>&#64;Kivysoft</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 235 | [Bacar Sylla](https://github.com/klabs19) <sub>&#64;klabs19</sub> | **1** | 0 | <sub>Libreville, Gabon</sub> |
-| 236 | [Yann S.](https://github.com/L0pez241) <sub>&#64;L0pez241</sub> | **1** | 0 | <sub>Libreville - GABON</sub> |
-| 237 | [Unfeized](https://github.com/Lajeantat) <sub>&#64;Lajeantat</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 238 | [M.G.N CodeWave](https://github.com/mgncodewave) <sub>&#64;mgncodewave</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 239 | [MENZALI Thérence Yorick](https://github.com/PizzoAfrique) <sub>&#64;PizzoAfrique</sub> | **1** | 0 | <sub>Libreville-GABON</sub> |
-| 240 | [phil&#95;874692](https://github.com/QuentinoxYT) <sub>&#64;QuentinoxYT</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 241 | [TalentCo](https://github.com/talentcoapp) <sub>&#64;talentcoapp</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 242 | [tleluc](https://github.com/tleluc) <sub>&#64;tleluc</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 243 | [Unchained4](https://github.com/Unchained4) <sub>&#64;Unchained4</sub> | **1** | 0 | <sub>Gabon</sub> |
-| 244 | [Wani](https://github.com/wanidigital) <sub>&#64;wanidigital</sub> | **1** | 0 | <sub>Gabon,Libreville</sub> |
-| 245 | [Yabre Oumar](https://github.com/yabross) <sub>&#64;yabross</sub> | **1** | 0 | <sub>Gabon / Libreville</sub> |
-| 246 | [MaëlysSoftwareDev](https://github.com/IbingadavidZeus) <sub>&#64;IbingadavidZeus</sub> | **0** | 21 | <sub>IAI - Libreville Gabon</sub> |
-| 247 | [Thomas Jr.](https://github.com/intaire) <sub>&#64;intaire</sub> | **0** | 21 | <sub>Libreville/GABON</sub> |
-| 248 | [LIPEME Nesta Shanley](https://github.com/shanleyln) <sub>&#64;shanleyln</sub> | **0** | 17 | <sub>Libreville, Gabon</sub> |
-| 249 | [Onel M](https://github.com/onelngoma-source) <sub>&#64;onelngoma-source</sub> | **0** | 10 | <sub>Gabon/Libreville</sub> |
-| 250 | [Dev GIEEBI](https://github.com/dev-gieebi) <sub>&#64;dev-gieebi</sub> | **0** | 8 | <sub>Libreville, Gabon</sub> |
+| 105 | [AV](https://github.com/SunnyPRO) <sub>&#64;SunnyPRO</sub> | **2** | 15 | <sub>Gabon</sub> |
+| 106 | [MBONGO ESSINGONE Ghandy Steeve](https://github.com/rhamsesfa) <sub>&#64;rhamsesfa</sub> | **2** | 14 | <sub>GABON</sub> |
+| 107 | [alfran-wei](https://github.com/alfran-wei) <sub>&#64;alfran-wei</sub> | **2** | 13 | <sub>Libreville,Gabon</sub> |
+| 108 | [Onuegbo Oliver](https://github.com/onuegbo) <sub>&#64;onuegbo</sub> | **2** | 13 | <sub>Libreville Gabon</sub> |
+| 109 | [Regis Obiang](https://github.com/RegisOB) <sub>&#64;RegisOB</sub> | **2** | 13 | <sub>Gabon</sub> |
+| 110 | [Alkah Genius](https://github.com/Alkah01) <sub>&#64;Alkah01</sub> | **2** | 12 | <sub>Libreville - GABON</sub> |
+| 111 | [Slenhtech Corp](https://github.com/slenhtech) <sub>&#64;slenhtech</sub> | **2** | 10 | <sub>Libreville, Gabon</sub> |
+| 112 | [Rooly Marvin](https://github.com/LeeMarvin94) <sub>&#64;LeeMarvin94</sub> | **2** | 9 | <sub>Gabon, Franceville</sub> |
+| 113 | [jean roch](https://github.com/nguie2) <sub>&#64;nguie2</sub> | **2** | 8 | <sub>Libreville, Gabon</sub> |
+| 114 | [NGOUA BEKALE Symphorien](https://github.com/Symphori) <sub>&#64;Symphori</sub> | **2** | 8 | <sub>Gabon/Libreville/Nzeng-Ayong</sub> |
+| 115 | [lascodev](https://github.com/lascodev) <sub>&#64;lascodev</sub> | **2** | 7 | <sub>Gabon</sub> |
+| 116 | [Dieudonné Nkuna Obiang](https://github.com/dnkuna) <sub>&#64;dnkuna</sub> | **2** | 6 | <sub>Gabon, Libreville</sub> |
+| 117 | [Maximus](https://github.com/maximus196) <sub>&#64;maximus196</sub> | **2** | 6 | <sub>Gabon</sub> |
+| 118 | [MOUSSOUNDA MOUANDA Daniela](https://github.com/daniela-MOUANDA) <sub>&#64;daniela-MOUANDA</sub> | **2** | 4 | <sub>Gabon</sub> |
+| 119 | [MKLS237](https://github.com/MKLS237) <sub>&#64;MKLS237</sub> | **2** | 4 | <sub>Gabon</sub> |
+| 120 | [Gustave YODA](https://github.com/Negus101) <sub>&#64;Negus101</sub> | **2** | 4 | <sub>Gabon</sub> |
+| 121 | [Emerone Power](https://github.com/EmeronePower) <sub>&#64;EmeronePower</sub> | **2** | 3 | <sub>Libreville, Gabon</sub> |
+| 122 | [ibs-projects](https://github.com/ibs-projets) <sub>&#64;ibs-projets</sub> | **2** | 3 | <sub>IAI Gabon</sub> |
+| 123 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **2** | 3 | <sub>Akanda - Libreville - Gabon</sub> |
+| 124 | [étudiant en développement](https://github.com/felixpmb) <sub>&#64;felixpmb</sub> | **2** | 2 | <sub>gabon</sub> |
+| 125 | [Ahmed Sekou SOUARE](https://github.com/kiabasekou) <sub>&#64;kiabasekou</sub> | **2** | 2 | <sub>Libreville, Gabon</sub> |
+| 126 | [fadel ali tofiely](https://github.com/scorp7ion) <sub>&#64;scorp7ion</sub> | **2** | 2 | <sub>Gabon / Port-Gentil</sub> |
+| 127 | [Paterne DIBACKA](https://github.com/tbadepat) <sub>&#64;tbadepat</sub> | **2** | 2 | <sub>Gabon</sub> |
+| 128 | [ElieJoel](https://github.com/therealwardell) <sub>&#64;therealwardell</sub> | **2** | 2 | <sub>Libreville,GABON</sub> |
+| 129 | [Wura](https://github.com/WuApp241) <sub>&#64;WuApp241</sub> | **2** | 2 | <sub>Gabon</sub> |
+| 130 | [Estimet MOUANDA MOUANDA](https://github.com/Emonhor) <sub>&#64;Emonhor</sub> | **2** | 1 | <sub>Libreville, Gabon</sub> |
+| 131 | [Hanschelle Assum](https://github.com/HanschelleAN) <sub>&#64;HanschelleAN</sub> | **2** | 1 | <sub>Gabon, Libreville</sub> |
+| 132 | [ITech-Gabon](https://github.com/ITech-Gabon) <sub>&#64;ITech-Gabon</sub> | **2** | 1 | <sub>Libreville, Gabon</sub> |
+| 133 | [Amaechi M. Maccolines](https://github.com/McColl1ns) <sub>&#64;McColl1ns</sub> | **2** | 1 | <sub>Gabon</sub> |
+| 134 | [John Mery Leroy PAMA PAMA](https://github.com/Mr-Nobody117) <sub>&#64;Mr-Nobody117</sub> | **2** | 1 | <sub>Gabon</sub> |
+| 135 | [nkombi](https://github.com/sty520) <sub>&#64;sty520</sub> | **2** | 1 | <sub>Ogooue-Maritime (port-gentil)</sub> |
+| 136 | [Christian Mpeck](https://github.com/Christian-Mpeck) <sub>&#64;Christian-Mpeck</sub> | **2** | 0 | <sub>Gabon</sub> |
+| 137 | [Hi-241](https://github.com/HI-241) <sub>&#64;HI-241</sub> | **2** | 0 | <sub>Libreville, Gabon</sub> |
+| 138 | [IKISSA PENDY Sevan Kedesh](https://github.com/Kedesh23) <sub>&#64;Kedesh23</sub> | **2** | 0 | <sub>Libreville, Gabon</sub> |
+| 139 | [Village interactive studio](https://github.com/Teamvis9) <sub>&#64;Teamvis9</sub> | **2** | 0 | <sub>Akanda, Libreville, Gabon</sub> |
+| 140 | [Presly Benoit Ndong Oke](https://github.com/OkeBenoitHub) <sub>&#64;OkeBenoitHub</sub> | **1** | 93 | <sub>Libreville, Gabon</sub> |
+| 141 | [NGOUBOUKOU Franck Hervé](https://github.com/reasonknowledge) <sub>&#64;reasonknowledge</sub> | **1** | 54 | <sub>Libreville-Gabon</sub> |
+| 142 | [MAKOBO NZIENGUI TERENCE DARILE](https://github.com/terencedarilem) <sub>&#64;terencedarilem</sub> | **1** | 50 | <sub>Sénégal et Gabon</sub> |
+| 143 | [Aly](https://github.com/bugtronik) <sub>&#64;bugtronik</sub> | **1** | 30 | <sub>Gabon</sub> |
+| 144 | [Nospi Nick](https://github.com/nospi510) <sub>&#64;nospi510</sub> | **1** | 28 | <sub>Gabon</sub> |
+| 145 | [Nelge-3D](https://github.com/Nelge-3D) <sub>&#64;Nelge-3D</sub> | **1** | 18 | <sub>Gabon</sub> |
+| 146 | [Alexandre Kaze](https://github.com/zekaze) <sub>&#64;zekaze</sub> | **1** | 17 | <sub>Libreville, Gabon</sub> |
+| 147 | [MBORI BRANDON](https://github.com/Edenchris10) <sub>&#64;Edenchris10</sub> | **1** | 15 | <sub>Libreville-Gabon</sub> |
+| 148 | [Akebayeri - Ovoundaga](https://github.com/akebayeri) <sub>&#64;akebayeri</sub> | **1** | 13 | <sub>Libreville Gabon</sub> |
+| 149 | [Rolly Obiang Mba](https://github.com/RollyObiang) <sub>&#64;RollyObiang</sub> | **1** | 13 | <sub>Libreville, Gabon</sub> |
+| 150 | [Daniel jonathan ANDJ](https://github.com/ANDJsmithyboy) <sub>&#64;ANDJsmithyboy</sub> | **1** | 9 | <sub>Gabon</sub> |
+| 151 | [Simon Codeur](https://github.com/LSimono) <sub>&#64;LSimono</sub> | **1** | 9 | <sub>Gabon, Libreville</sub> |
+| 152 | [²](https://github.com/Tritonlink) <sub>&#64;Tritonlink</sub> | **1** | 9 | <sub>Gabon, Libreville</sub> |
+| 153 | [Sigmund](https://github.com/mayitoukou) <sub>&#64;mayitoukou</sub> | **1** | 8 | <sub>Gabon</sub> |
+| 154 | [Yoannexe](https://github.com/Yoannexe) <sub>&#64;Yoannexe</sub> | **1** | 8 | <sub>Gabon</sub> |
+| 155 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **1** | 7 | <sub>Libreville, Gabon</sub> |
+| 156 | [MASSIMA Yvan Onel](https://github.com/massimayvans) <sub>&#64;massimayvans</sub> | **1** | 6 | <sub>PORT-GENTIL / GABON</sub> |
+| 157 | [Noé Patrick M&#39;Bondoukwé](https://github.com/PlatinumGab) <sub>&#64;PlatinumGab</sub> | **1** | 6 | <sub>Gabon</sub> |
+| 158 | [Testing](https://github.com/jeannarsen) <sub>&#64;jeannarsen</sub> | **1** | 5 | <sub>gabon</sub> |
+| 159 | [jeremy Mukeba](https://github.com/Jeremymuk) <sub>&#64;Jeremymuk</sub> | **1** | 5 | <sub>Libreville (Gabon)</sub> |
+| 160 | [julian lerry assoumou ondo](https://github.com/julianlerry) <sub>&#64;julianlerry</sub> | **1** | 4 | <sub>Oyem (Gabon)</sub> |
+| 161 | [Kemper](https://github.com/Kemper-ESSOUMA) <sub>&#64;Kemper-ESSOUMA</sub> | **1** | 4 | <sub>Libreville, Gabon</sub> |
+| 162 | [orphee NGOUESSI](https://github.com/Orphee19) <sub>&#64;Orphee19</sub> | **1** | 4 | <sub>Libreville,Gabon</sub> |
+| 163 | [G-XY](https://github.com/steeven19) <sub>&#64;steeven19</sub> | **1** | 4 | <sub>Libreeville-Gabon</sub> |
+| 164 | [ARTHUR VIANEY EVA PACKAT](https://github.com/Arhureva) <sub>&#64;Arhureva</sub> | **1** | 3 | <sub>Libreville, GABON</sub> |
+| 165 | [IKOUMBANGUIA Brice](https://github.com/bikoumbanguia) <sub>&#64;bikoumbanguia</sub> | **1** | 3 | <sub>Gabon</sub> |
+| 166 | [Henry Madjiyengar](https://github.com/Boyca235) <sub>&#64;Boyca235</sub> | **1** | 3 | <sub>Libreville, Gabon</sub> |
+| 167 | [Evans NZATI](https://github.com/evans-intech) <sub>&#64;evans-intech</sub> | **1** | 3 | <sub>Gabon</sub> |
+| 168 | [Yannick Hermann M&#39;PANDZOU](https://github.com/hermannyannick) <sub>&#64;hermannyannick</sub> | **1** | 3 | <sub>Libreville/Gabon</sub> |
+| 169 | [Nerry](https://github.com/Nerry1) <sub>&#64;Nerry1</sub> | **1** | 3 | <sub>Gabon</sub> |
+| 170 | [paul](https://github.com/paulfotso11) <sub>&#64;paulfotso11</sub> | **1** | 3 | <sub>gabon</sub> |
+| 171 | [Menany Walty](https://github.com/waltysama) <sub>&#64;waltysama</sub> | **1** | 3 | <sub>libreville-Gabon</sub> |
+| 172 | [Mezui Yvan](https://github.com/AbessoloMez84) <sub>&#64;AbessoloMez84</sub> | **1** | 2 | <sub>Libreville Gabon</sub> |
+| 173 | [ADIA CONSEILS](https://github.com/AdiaConseils) <sub>&#64;AdiaConseils</sub> | **1** | 2 | <sub>Libreville - Gabon</sub> |
+| 174 | [GP.EKOME](https://github.com/adminParfait) <sub>&#64;adminParfait</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 175 | [Bervy Warren](https://github.com/bervywarren) <sub>&#64;bervywarren</sub> | **1** | 2 | <sub>SOTEGA - Libreville/Gabon</sub> |
+| 176 | [CarlMASSALA](https://github.com/CarlMASSALA) <sub>&#64;CarlMASSALA</sub> | **1** | 2 | <sub>libreville Gabon</sub> |
+| 177 | [Darcin INARI](https://github.com/dafmbxx) <sub>&#64;dafmbxx</sub> | **1** | 2 | <sub>Port-Gentil , GABON</sub> |
+| 178 | [Erwin LOUEMBET](https://github.com/erwinlouembet) <sub>&#64;erwinlouembet</sub> | **1** | 2 | <sub>GABON</sub> |
+| 179 | [FrédéricDevopsIa](https://github.com/FredericDevopsIa) <sub>&#64;FredericDevopsIa</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 180 | [Mayombo Bissielou](https://github.com/gabaox) <sub>&#64;gabaox</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 181 | [Issa Moussavou](https://github.com/GaboHacker241) <sub>&#64;GaboHacker241</sub> | **1** | 2 | <sub>Franceville, Gabon</sub> |
+| 182 | [Juste](https://github.com/Issiack) <sub>&#64;Issiack</sub> | **1** | 2 | <sub>Libreville-Gabon</sub> |
+| 183 | [Kevin Koza](https://github.com/Kevin-Koza) <sub>&#64;Kevin-Koza</sub> | **1** | 2 | <sub>Libreville - Gabon</sub> |
+| 184 | [Opportun Lapia](https://github.com/Lapia77) <sub>&#64;Lapia77</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 185 | [MacaRon&#95;003](https://github.com/MacaRon003) <sub>&#64;MacaRon003</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 186 | [Marthe](https://github.com/MartheObame) <sub>&#64;MartheObame</sub> | **1** | 2 | <sub>Libreville, Gabon</sub> |
+| 187 | [Mida Idiata](https://github.com/midaidiata) <sub>&#64;midaidiata</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 188 | [Muyissi Environnement](https://github.com/MuyissiEnvironnement) <sub>&#64;MuyissiEnvironnement</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 189 | [Roland OLOUBA](https://github.com/OLOUBA) <sub>&#64;OLOUBA</sub> | **1** | 2 | <sub>Libreville, Gabon</sub> |
+| 190 | [Orphé](https://github.com/OrpheNgoma) <sub>&#64;OrpheNgoma</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 191 | [&#64;papilove2011](https://github.com/papidalo) <sub>&#64;papidalo</sub> | **1** | 2 | <sub>gabon</sub> |
+| 192 | [Sabin Romel](https://github.com/sabinromel) <sub>&#64;sabinromel</sub> | **1** | 2 | <sub>Libreville-Gabon</sub> |
+| 193 | [Donald Romarick ROTIMBO MBOUROU](https://github.com/tominorot) <sub>&#64;tominorot</sub> | **1** | 2 | <sub>Gabun</sub> |
+| 194 | [Vinod Narbar](https://github.com/VinodNarbar) <sub>&#64;VinodNarbar</sub> | **1** | 2 | <sub>Libreville , Gabon</sub> |
+| 195 | [WOMENDJIA ROBERT](https://github.com/womendjia1971) <sub>&#64;womendjia1971</sub> | **1** | 2 | <sub>Gabon</sub> |
+| 196 | [Badol Team](https://github.com/zebadol) <sub>&#64;zebadol</sub> | **1** | 2 | <sub>Libreville, Gabon</sub> |
+| 197 | [ALIOUNE GAYE](https://github.com/ALIGAYE69) <sub>&#64;ALIGAYE69</sub> | **1** | 1 | <sub>Libreville - GABON</sub> |
+| 198 | [Brunell Josny](https://github.com/bjweb) <sub>&#64;bjweb</sub> | **1** | 1 | <sub>Libreville, GABON</sub> |
+| 199 | [busabos](https://github.com/busabos) <sub>&#64;busabos</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 200 | [chatmiroir7784](https://github.com/chatmiroir7784) <sub>&#64;chatmiroir7784</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 201 | [ESSONGHE Daniel Xavier](https://github.com/danieldevweb) <sub>&#64;danieldevweb</sub> | **1** | 1 | <sub>Libreville, Gabon</sub> |
+| 202 | [Développeur Dwabi Studio](https://github.com/dwabidev) <sub>&#64;dwabidev</sub> | **1** | 1 | <sub>Libreville - Gabon</sub> |
+| 203 | [Evhy Quartez](https://github.com/evhyquartez) <sub>&#64;evhyquartez</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 204 | [Carbone](https://github.com/fort840) <sub>&#64;fort840</sub> | **1** | 1 | <sub>Libreville-Gabon</sub> |
+| 205 | [Germa&#39;a Mampassi](https://github.com/ger-maa) <sub>&#64;ger-maa</sub> | **1** | 1 | <sub>Port-Gentil, Gabon</sub> |
+| 206 | [Gojoalex](https://github.com/Gojoalex) <sub>&#64;Gojoalex</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 207 | [Nidracriix~](https://github.com/Jafraise) <sub>&#64;Jafraise</sub> | **1** | 1 | <sub>Libreville - Gabon</sub> |
+| 208 | [Johann](https://github.com/jminkoh) <sub>&#64;jminkoh</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 209 | [JOCKER PASSY](https://github.com/jocker96) <sub>&#64;jocker96</sub> | **1** | 1 | <sub>GABON LIBREVILLE</sub> |
+| 210 | [Kerane DIBOUMOU](https://github.com/kerane-dev) <sub>&#64;kerane-dev</sub> | **1** | 1 | <sub>Libreville, Gabon</sub> |
+| 211 | [Igondjo Carter](https://github.com/lenamyco) <sub>&#64;lenamyco</sub> | **1** | 1 | <sub>Libreville / Gabon</sub> |
+| 212 | [Bonaventure Goodluck](https://github.com/leogoneairy) <sub>&#64;leogoneairy</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 213 | [luocel241](https://github.com/luocel241) <sub>&#64;luocel241</sub> | **1** | 1 | <sub>Libreville, Gabon.</sub> |
+| 214 | [LEYOUSSI Bonachy LAURIEL](https://github.com/marileonce) <sub>&#64;marileonce</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 215 | [Nkomengane ya Minvoul](https://github.com/Nkomengan) <sub>&#64;Nkomengan</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 216 | [MYRATECH](https://github.com/Prospa) <sub>&#64;Prospa</sub> | **1** | 1 | <sub>Libreville - GABON</sub> |
+| 217 | [Sylvain DIKA](https://github.com/sylvaindika) <sub>&#64;sylvaindika</sub> | **1** | 1 | <sub>Gabon</sub> |
+| 218 | [Ousseyni TIAMA](https://github.com/thity14) <sub>&#64;thity14</sub> | **1** | 1 | <sub>Libreville, GABON</sub> |
+| 219 | [Varney MONDJO](https://github.com/Varfront) <sub>&#64;Varfront</sub> | **1** | 1 | <sub>Libreville - GABON</sub> |
+| 220 | [SERV&#95;IT](https://github.com/AbelGG-It) <sub>&#64;AbelGG-It</sub> | **1** | 0 | <sub>Port-Gentil/Gabon</sub> |
+| 221 | [AlainENY](https://github.com/AlainENY) <sub>&#64;AlainENY</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 222 | [POUTSI](https://github.com/apoutsi) <sub>&#64;apoutsi</sub> | **1** | 0 | <sub>Face au lycée d&#39;Oloumi Librevil…</sub> |
+| 223 | [Arnold ETOUGHE NZE](https://github.com/Arnold84Nze) <sub>&#64;Arnold84Nze</sub> | **1** | 0 | <sub>Gabon 🇬🇦</sub> |
+| 224 | [Arroleph](https://github.com/arroleph) <sub>&#64;arroleph</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 225 | [ACE japheth](https://github.com/asjapheth) <sub>&#64;asjapheth</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 226 | [Audrey Chancia](https://github.com/AudreyChancia) <sub>&#64;AudreyChancia</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 227 | [AK](https://github.com/Big-Dawg-AK) <sub>&#64;Big-Dawg-AK</sub> | **1** | 0 | <sub>QHX7+75M, Oyem, Gabon</sub> |
+| 228 | [Maxime Lilian MAPAGA KOUMBA](https://github.com/Bravopipo23) <sub>&#64;Bravopipo23</sub> | **1** | 0 | <sub>GABON</sub> |
+| 229 | [Ludo&#95;Consulting](https://github.com/Dev-123-User) <sub>&#64;Dev-123-User</sub> | **1** | 0 | <sub>Libreville/Gabon</sub> |
+| 230 | [Thérence Yorick MENZALI](https://github.com/E-wiwanceEntreprisePizzo) <sub>&#64;E-wiwanceEntreprisePizzo</sub> | **1** | 0 | <sub>Libreville-GABON</sub> |
+| 231 | [elvieprecoce](https://github.com/elvieprecoce) <sub>&#64;elvieprecoce</sub> | **1** | 0 | <sub>Libreville/GABON</sub> |
+| 232 | [Evhy01](https://github.com/Evhy01) <sub>&#64;Evhy01</sub> | **1** | 0 | <sub>Libreville Gabon</sub> |
+| 233 | [DELBRAH IRIGO Félix](https://github.com/felixdelbrahirigo8-ux) <sub>&#64;felixdelbrahirigo8-ux</sub> | **1** | 0 | <sub>Libreville - GABON - Port - Gen…</sub> |
+| 234 | [HaryDeveloppeur](https://github.com/HaryDeveloppeur) <sub>&#64;HaryDeveloppeur</sub> | **1** | 0 | <sub>Libreville, Gabon</sub> |
+| 235 | [Sei OREL](https://github.com/hisokafrics) <sub>&#64;hisokafrics</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 236 | [Jonathan Zue](https://github.com/jonathanzue) <sub>&#64;jonathanzue</sub> | **1** | 0 | <sub>Libreville, Gabon</sub> |
+| 237 | [KivyNemo](https://github.com/KivyNemo) <sub>&#64;KivyNemo</sub> | **1** | 0 | <sub>Libreville - Gabon</sub> |
+| 238 | [Madjitolem Némonguel Kévin](https://github.com/Kivysoft) <sub>&#64;Kivysoft</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 239 | [Bacar Sylla](https://github.com/klabs19) <sub>&#64;klabs19</sub> | **1** | 0 | <sub>Libreville, Gabon</sub> |
+| 240 | [Yann S.](https://github.com/L0pez241) <sub>&#64;L0pez241</sub> | **1** | 0 | <sub>Libreville - GABON</sub> |
+| 241 | [Unfeized](https://github.com/Lajeantat) <sub>&#64;Lajeantat</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 242 | [M.G.N CodeWave](https://github.com/mgncodewave) <sub>&#64;mgncodewave</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 243 | [MENZALI Thérence Yorick](https://github.com/PizzoAfrique) <sub>&#64;PizzoAfrique</sub> | **1** | 0 | <sub>Libreville-GABON</sub> |
+| 244 | [phil&#95;874692](https://github.com/QuentinoxYT) <sub>&#64;QuentinoxYT</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 245 | [TalentCo](https://github.com/talentcoapp) <sub>&#64;talentcoapp</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 246 | [tleluc](https://github.com/tleluc) <sub>&#64;tleluc</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 247 | [Unchained4](https://github.com/Unchained4) <sub>&#64;Unchained4</sub> | **1** | 0 | <sub>Gabon</sub> |
+| 248 | [Wani](https://github.com/wanidigital) <sub>&#64;wanidigital</sub> | **1** | 0 | <sub>Gabon,Libreville</sub> |
+| 249 | [Yabre Oumar](https://github.com/yabross) <sub>&#64;yabross</sub> | **1** | 0 | <sub>Gabon / Libreville</sub> |
+| 250 | [MaëlysSoftwareDev](https://github.com/IbingadavidZeus) <sub>&#64;IbingadavidZeus</sub> | **0** | 21 | <sub>IAI - Libreville Gabon</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–362</b></summary>
+<summary><b>Ranks 251–373</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [MASSIV Saine](https://github.com/LeRoiSayn) <sub>&#64;LeRoiSayn</sub> | **0** | 8 | <sub>Kigali, Gabon</sub> |
-| 252 | [Kevyne Samael](https://github.com/KevineNM) <sub>&#64;KevineNM</sub> | **0** | 7 | <sub>Libreville, GABON</sub> |
-| 253 | [Clévie MAKOSSO](https://github.com/mmylanaaa) <sub>&#64;mmylanaaa</sub> | **0** | 7 | <sub>Gabon</sub> |
-| 254 | [nayda](https://github.com/Oboneghislaine1) <sub>&#64;Oboneghislaine1</sub> | **0** | 7 | <sub>Gabon</sub> |
-| 255 | [Essongue Lucas Enzo](https://github.com/LEunczaos) <sub>&#64;LEunczaos</sub> | **0** | 6 | <sub>Gabon</sub> |
-| 256 | [Adonis OKENGUE](https://github.com/OkynAdonis) <sub>&#64;OkynAdonis</sub> | **0** | 6 | <sub>Libreville, Gabon</sub> |
-| 257 | [arsène-dev](https://github.com/omag99) <sub>&#64;omag99</sub> | **0** | 6 | <sub>Libreville Gabon</sub> |
-| 258 | [onionkingmazayded](https://github.com/onionkingmazayded) <sub>&#64;onionkingmazayded</sub> | **0** | 6 | <sub>Gabon (GA)</sub> |
-| 259 | [brayane2025](https://github.com/brayane2025) <sub>&#64;brayane2025</sub> | **0** | 5 | <sub>GABON</sub> |
-| 260 | [MOUTSINGA MARLY DJEFFY](https://github.com/devprocess17) <sub>&#64;devprocess17</sub> | **0** | 5 | <sub>Gabon, Libreville</sub> |
-| 261 | [franckyessouba-ai](https://github.com/franckyessouba-ai) <sub>&#64;franckyessouba-ai</sub> | **0** | 5 | <sub>Libreville-Gabon</sub> |
-| 262 | [Krakenkira](https://github.com/Kiranorules) <sub>&#64;Kiranorules</sub> | **0** | 5 | <sub>Gabon</sub> |
-| 263 | [Revyll OGANDAGA](https://github.com/revyll2025) <sub>&#64;revyll2025</sub> | **0** | 5 | <sub>Gabon</sub> |
-| 264 | [CHRIST MAYOMBO](https://github.com/trianalyser-cmyk) <sub>&#64;trianalyser-cmyk</sub> | **0** | 5 | <sub>GABON</sub> |
-| 265 | [Victoria Ngoussi](https://github.com/victoria-ngoussi) <sub>&#64;victoria-ngoussi</sub> | **0** | 5 | <sub>Libreville, Gabon.</sub> |
-| 266 | [Moundouyouka Ange Bert](https://github.com/angewavyy) <sub>&#64;angewavyy</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
-| 267 | [Emmanuel Boulingui](https://github.com/emmanuelboulingui2016-glitch) <sub>&#64;emmanuelboulingui2016-glitch</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
-| 268 | [Priva EKORE MINANG](https://github.com/privaekoreminang) <sub>&#64;privaekoreminang</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
-| 269 | [EwiloGRH](https://github.com/ewilogrh) <sub>&#64;ewilogrh</sub> | **0** | 3 | <sub>Libreville, Gabon</sub> |
-| 270 | [jeremy](https://github.com/franklinSaint-jeremy) <sub>&#64;franklinSaint-jeremy</sub> | **0** | 3 | <sub>libreville/Gabon</sub> |
-| 271 | [Jean-Baptiste Fils NZENG NTOUTOUME](https://github.com/Jbfils1997) <sub>&#64;Jbfils1997</sub> | **0** | 3 | <sub>Gabon-Libreville</sub> |
-| 272 | [Junior André](https://github.com/Junior-andre) <sub>&#64;Junior-andre</sub> | **0** | 3 | <sub>Nzeng-Ayong/Libreville</sub> |
-| 273 | [mhamad nahle](https://github.com/nahle103) <sub>&#64;nahle103</sub> | **0** | 3 | <sub>libreville gabon</sub> |
-| 274 | [Nnang Ella folio Alphonse Yves](https://github.com/Nnangella) <sub>&#64;Nnangella</sub> | **0** | 3 | <sub>Gabon</sub> |
-| 275 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **0** | 3 | <sub>Libreville, GABON</sub> |
-| 276 | [Auclair Arnold](https://github.com/SHOOMY-241) <sub>&#64;SHOOMY-241</sub> | **0** | 3 | <sub>Libreville-Gabon</sub> |
-| 277 | [tekmeswes](https://github.com/tekmeswes) <sub>&#64;tekmeswes</sub> | **0** | 3 | <sub>Gabon</sub> |
-| 278 | [Michikath Candice OUSSAMATOU](https://github.com/amoumich) <sub>&#64;amoumich</sub> | **0** | 2 | <sub>Libreville, Gabon</sub> |
-| 279 | [AuriTech](https://github.com/auritech0) <sub>&#64;auritech0</sub> | **0** | 2 | <sub>Gabon</sub> |
-| 280 | [Oumar Anne](https://github.com/babaoumar1-tech) <sub>&#64;babaoumar1-tech</sub> | **0** | 2 | <sub>GABON</sub> |
-| 281 | [Babika525](https://github.com/babikamouguiamaemilelaurent-ship-it) <sub>&#64;babikamouguiamaemilelaurent-ship-it</sub> | **0** | 2 | <sub>Gabon</sub> |
-| 282 | [CoinCartel](https://github.com/coincartel-gb) <sub>&#64;coincartel-gb</sub> | **0** | 2 | <sub>Gabon Libreville</sub> |
-| 283 | [HNR Consulting](https://github.com/hnrconsulting) <sub>&#64;hnrconsulting</sub> | **0** | 2 | <sub>Libreville - Gabon</sub> |
-| 284 | [Indi](https://github.com/IndiCircuit) <sub>&#64;IndiCircuit</sub> | **0** | 2 | <sub>Gabon, Libreville</sub> |
-| 285 | [ABASSI Mouhamade](https://github.com/MadAbass) <sub>&#64;MadAbass</sub> | **0** | 2 | <sub>Gabon</sub> |
-| 286 | [EBANG-MBA&#39;A O&#39;neil-Lévy](https://github.com/MoneFan9) <sub>&#64;MoneFan9</sub> | **0** | 2 | <sub>Libreville, Gabon</sub> |
-| 287 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **0** | 2 | <sub>Gabon</sub> |
-| 288 | [Orlane Chancia MOUPIGA NZIGOU](https://github.com/moupigachancia-ux) <sub>&#64;moupigachancia-ux</sub> | **0** | 2 | <sub>Gabon</sub> |
-| 289 | [Open Seat In Gabon](https://github.com/openseatinga-dotcom) <sub>&#64;openseatinga-dotcom</sub> | **0** | 2 | <sub>Libreville, Gabon</sub> |
-| 290 | [Van-Stevy Iranga Koueli](https://github.com/vanstevy98-lab) <sub>&#64;vanstevy98-lab</sub> | **0** | 2 | <sub>GABON</sub> |
-| 291 | [Alassane diaby](https://github.com/alasco-27) <sub>&#64;alasco-27</sub> | **0** | 1 | <sub>GABON</sub> |
-| 292 | [Andhy-Weslhey](https://github.com/Andhy-Weslhey) <sub>&#64;Andhy-Weslhey</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 293 | [Kaffo cheifick Aremou Akintola](https://github.com/Cheifick) <sub>&#64;Cheifick</sub> | **0** | 1 | <sub>Libreville Gabon</sub> |
-| 294 | [Christelin IVALA](https://github.com/Christys44) <sub>&#64;Christys44</sub> | **0** | 1 | <sub>Gabon, Libreville</sub> |
-| 295 | [CyberSense Développement](https://github.com/Cybb17dc) <sub>&#64;Cybb17dc</sub> | **0** | 1 | <sub>Libreville ,Gabon</sub> |
-| 296 | [Darlyyyy](https://github.com/darlyyebe) <sub>&#64;darlyyebe</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 297 | [DevSec-Gabon](https://github.com/DevSec-Gabon) <sub>&#64;DevSec-Gabon</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
-| 298 | [ericemba1-dev](https://github.com/ericemba1-dev) <sub>&#64;ericemba1-dev</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 299 | [Noah Davynson](https://github.com/eroumbs96) <sub>&#64;eroumbs96</sub> | **0** | 1 | <sub>Libreville/Gabon</sub> |
-| 300 | [Flaurien MOUINDA BOUKA](https://github.com/Flaurien241) <sub>&#64;Flaurien241</sub> | **0** | 1 | <sub>gabon libreville</sub> |
-| 301 | [félix](https://github.com/fofo-94) <sub>&#64;fofo-94</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 302 | [HEXA NODE](https://github.com/hexa-node-NotDev) <sub>&#64;hexa-node-NotDev</sub> | **0** | 1 | <sub>Libreville/Gabon</sub> |
-| 303 | [Rodolphe HOUGANGOYE](https://github.com/HNRodolphe) <sub>&#64;HNRodolphe</sub> | **0** | 1 | <sub>Libreville - Gabon</sub> |
-| 304 | [Kéri Bouckat Bou Nziengui](https://github.com/keribouckat) <sub>&#64;keribouckat</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
-| 305 | [Kevine slk](https://github.com/kevindslk) <sub>&#64;kevindslk</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 306 | [kopangoye94 hue](https://github.com/kopangoye94-hue) <sub>&#64;kopangoye94-hue</sub> | **0** | 1 | <sub>libreville, gabon</sub> |
-| 307 | [Lancel0t](https://github.com/lancel0t617) <sub>&#64;lancel0t617</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 308 | [Leslie Ango](https://github.com/leslieango7-croquis) <sub>&#64;leslieango7-croquis</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 309 | [Lionel BM](https://github.com/Lionel-BM) <sub>&#64;Lionel-BM</sub> | **0** | 1 | <sub>Moanda, Gabon</sub> |
-| 310 | [Masongo keka crepin](https://github.com/makecrepin) <sub>&#64;makecrepin</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 311 | [Marcel ASSOUMOUH](https://github.com/marcelassoumouh-afk) <sub>&#64;marcelassoumouh-afk</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
-| 312 | [MBWENDI MBADINGA](https://github.com/mbadingaryan-sketch) <sub>&#64;mbadingaryan-sketch</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 313 | [MOMBO MOMBO Stevy Dave](https://github.com/mstevydave2-jpg) <sub>&#64;mstevydave2-jpg</sub> | **0** | 1 | <sub>Libreville Gabon</sub> |
-| 314 | [ryann zenobe NGOULOU PEGHA](https://github.com/ngoulouzenobe-hub) <sub>&#64;ngoulouzenobe-hub</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 315 | [Cedric-dev](https://github.com/NTCHOUERE-Cedric-dev) <sub>&#64;NTCHOUERE-Cedric-dev</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 316 | [NZUE MBA Michel](https://github.com/osengeneering-code) <sub>&#64;osengeneering-code</sub> | **0** | 1 | <sub>Libreville,Oloumi</sub> |
-| 317 | [Grace Yuma-Elemi Bahati](https://github.com/Profi445) <sub>&#64;Profi445</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
-| 318 | [404LinkNotFound](https://github.com/ReAkarin) <sub>&#64;ReAkarin</sub> | **0** | 1 | <sub>Africa,Gabon</sub> |
-| 319 | [Yoruhime241](https://github.com/Yoruhime241) <sub>&#64;Yoruhime241</sub> | **0** | 1 | <sub>Gabon</sub> |
-| 320 | [Yeno Ziza Harnelle Layis](https://github.com/zizaharnelle-lab) <sub>&#64;zizaharnelle-lab</sub> | **0** | 1 | <sub>Franceville, Gabon</sub> |
-| 321 | [Darius nguema](https://github.com/89psngf8qf-stack) <sub>&#64;89psngf8qf-stack</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 322 | [LeNephta](https://github.com/abounenephta-dev) <sub>&#64;abounenephta-dev</sub> | **0** | 0 | <sub>Libreville-Gabon</sub> |
-| 323 | [Adeline FAYOLLE](https://github.com/adelinefayolle) <sub>&#64;adelinefayolle</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
-| 324 | [AlainObame](https://github.com/AlainObame) <sub>&#64;AlainObame</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 325 | [Aznels officiel](https://github.com/aznelssherif-ctrl) <sub>&#64;aznelssherif-ctrl</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 326 | [O&#39;neil-levy EBANG MBA&#39;A](https://github.com/Bono-92b) <sub>&#64;Bono-92b</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
-| 327 | [BTX](https://github.com/BwiTix241) <sub>&#64;BwiTix241</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
-| 328 | [Christine Jane L. Domagas](https://github.com/Christine-Sfftwine) <sub>&#64;Christine-Sfftwine</sub> | **0** | 0 | <sub>Gabon, Calasiao</sub> |
-| 329 | [CodeOrion](https://github.com/CodeorionG9) <sub>&#64;CodeorionG9</sub> | **0** | 0 | <sub>Libreville (Gabon)</sub> |
-| 330 | [Ėnøçk Offishal](https://github.com/Enock-Offishal) <sub>&#64;Enock-Offishal</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 331 | [Steve](https://github.com/eriasgabon-hash) <sub>&#64;eriasgabon-hash</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 332 | [Herl-OneME](https://github.com/gabomanewbusiness-gif) <sub>&#64;gabomanewbusiness-gif</sub> | **0** | 0 | <sub>Libreville-Gabon</sub> |
-| 333 | [GBMSuite](https://github.com/gbmsuite) <sub>&#64;gbmsuite</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 334 | [Serge SG](https://github.com/ghesoom-art) <sub>&#64;ghesoom-art</sub> | **0** | 0 | <sub>Libreville Gabon</sub> |
-| 335 | [Gildas Nzikoune](https://github.com/gildasnzikoune-coder) <sub>&#64;gildasnzikoune-coder</sub> | **0** | 0 | <sub>Libreville - Gabon</sub> |
-| 336 | [Ginael Constel MPOUBOU](https://github.com/ginaelmpoubou) <sub>&#64;ginaelmpoubou</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 337 | [Bâtisseur++](https://github.com/JDNG241) <sub>&#64;JDNG241</sub> | **0** | 0 | <sub>Libreville/Gabon</sub> |
-| 338 | [Juvénal NGUELET](https://github.com/Juve1977) <sub>&#64;Juve1977</sub> | **0** | 0 | <sub>GABON</sub> |
-| 339 | [Legende](https://github.com/KingLegende) <sub>&#64;KingLegende</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 340 | [Legeniex](https://github.com/legenuis-h) <sub>&#64;legenuis-h</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 341 | [NZE NDONG LOREL JUNIOR](https://github.com/loreljunior) <sub>&#64;loreljunior</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
-| 342 | [Verlaine MVE](https://github.com/maverlaine) <sub>&#64;maverlaine</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 343 | [MAVOUNGOU Serge Murlain](https://github.com/MAVOUNGOU-Serge-Murlain) <sub>&#64;MAVOUNGOU-Serge-Murlain</sub> | **0** | 0 | <sub>Libreville, Estuaire, Gabon</sub> |
-| 344 | [MicroLink](https://github.com/microlinkga) <sub>&#64;microlinkga</sub> | **0** | 0 | <sub>Libreville - GABON</sub> |
-| 345 | [mintsa christian](https://github.com/Mintsa10) <sub>&#64;Mintsa10</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 346 | [MaxVortex👨💻](https://github.com/ndoatougoumax-design) <sub>&#64;ndoatougoumax-design</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 347 | [ASI CONSULTING](https://github.com/nicolassoule-ASI) <sub>&#64;nicolassoule-ASI</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
-| 348 | [Redford Nkoghe](https://github.com/nkogheredford-stack) <sub>&#64;nkogheredford-stack</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 349 | [Noe](https://github.com/No3-code) <sub>&#64;No3-code</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 350 | [NSG](https://github.com/NSGSARL) <sub>&#64;NSGSARL</sub> | **0** | 0 | <sub>AKANDA</sub> |
-| 351 | [Ghost hunter](https://github.com/okanaobouoyibarroswency-svg) <sub>&#64;okanaobouoyibarroswency-svg</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 352 | [Papağan WonderWorld](https://github.com/papaganwonderworld) <sub>&#64;papaganwonderworld</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
-| 353 | [Paul NKOGHE](https://github.com/PARON-1902) <sub>&#64;PARON-1902</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 354 | [Lekunaga PITTY](https://github.com/Patkool76) <sub>&#64;Patkool76</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 355 | [prosturox](https://github.com/prosturox) <sub>&#64;prosturox</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 356 | [RODNELL ANGOUE](https://github.com/RODNEllANGOUE-cloud) <sub>&#64;RODNEllANGOUE-cloud</sub> | **0** | 0 | <sub>LIBREVILLE GABON</sub> |
-| 357 | [Flymopay](https://github.com/servicesflymopay-cloud) <sub>&#64;servicesflymopay-cloud</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 358 | [Spiritlighter](https://github.com/Spiritlighter) <sub>&#64;Spiritlighter</sub> | **0** | 0 | <sub>Libreville-Gabon</sub> |
-| 359 | [Nicopog](https://github.com/stnpog-sketch) <sub>&#64;stnpog-sketch</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 360 | [Prince Wildmarck](https://github.com/wildmarck) <sub>&#64;wildmarck</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
-| 361 | [Ynous Djida](https://github.com/ynous28) <sub>&#64;ynous28</sub> | **0** | 0 | <sub>Gabon</sub> |
-| 362 | [ZeusAmorin](https://github.com/ZeusAmorin) <sub>&#64;ZeusAmorin</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 251 | [Thomas Jr.](https://github.com/intaire) <sub>&#64;intaire</sub> | **0** | 21 | <sub>Libreville/GABON</sub> |
+| 252 | [LIPEME Nesta Shanley](https://github.com/shanleyln) <sub>&#64;shanleyln</sub> | **0** | 17 | <sub>Libreville, Gabon</sub> |
+| 253 | [Onel M](https://github.com/onelngoma-source) <sub>&#64;onelngoma-source</sub> | **0** | 10 | <sub>Gabon/Libreville</sub> |
+| 254 | [Dev GIEEBI](https://github.com/dev-gieebi) <sub>&#64;dev-gieebi</sub> | **0** | 8 | <sub>Libreville, Gabon</sub> |
+| 255 | [MASSIV Saine](https://github.com/LeRoiSayn) <sub>&#64;LeRoiSayn</sub> | **0** | 8 | <sub>Kigali, Gabon</sub> |
+| 256 | [Gaëtan Junior Abagha Abessolo](https://github.com/JuniorBerger) <sub>&#64;JuniorBerger</sub> | **0** | 7 | <sub>Libreville, Gabon</sub> |
+| 257 | [Kevyne Samael](https://github.com/KevineNM) <sub>&#64;KevineNM</sub> | **0** | 7 | <sub>Libreville, GABON</sub> |
+| 258 | [Clévie MAKOSSO](https://github.com/mmylanaaa) <sub>&#64;mmylanaaa</sub> | **0** | 7 | <sub>Gabon</sub> |
+| 259 | [nayda](https://github.com/Oboneghislaine1) <sub>&#64;Oboneghislaine1</sub> | **0** | 7 | <sub>Gabon</sub> |
+| 260 | [Essongue Lucas Enzo](https://github.com/LEunczaos) <sub>&#64;LEunczaos</sub> | **0** | 6 | <sub>Gabon</sub> |
+| 261 | [Adonis OKENGUE](https://github.com/OkynAdonis) <sub>&#64;OkynAdonis</sub> | **0** | 6 | <sub>Libreville, Gabon</sub> |
+| 262 | [arsène-dev](https://github.com/omag99) <sub>&#64;omag99</sub> | **0** | 6 | <sub>Libreville Gabon</sub> |
+| 263 | [onionkingmazayded](https://github.com/onionkingmazayded) <sub>&#64;onionkingmazayded</sub> | **0** | 6 | <sub>Gabon (GA)</sub> |
+| 264 | [brayane2025](https://github.com/brayane2025) <sub>&#64;brayane2025</sub> | **0** | 5 | <sub>GABON</sub> |
+| 265 | [MOUTSINGA MARLY DJEFFY](https://github.com/devprocess17) <sub>&#64;devprocess17</sub> | **0** | 5 | <sub>Gabon, Libreville</sub> |
+| 266 | [franckyessouba-ai](https://github.com/franckyessouba-ai) <sub>&#64;franckyessouba-ai</sub> | **0** | 5 | <sub>Libreville-Gabon</sub> |
+| 267 | [Krakenkira](https://github.com/Kiranorules) <sub>&#64;Kiranorules</sub> | **0** | 5 | <sub>Gabon</sub> |
+| 268 | [Revyll OGANDAGA](https://github.com/revyll2025) <sub>&#64;revyll2025</sub> | **0** | 5 | <sub>Gabon</sub> |
+| 269 | [CHRIST MAYOMBO](https://github.com/trianalyser-cmyk) <sub>&#64;trianalyser-cmyk</sub> | **0** | 5 | <sub>GABON</sub> |
+| 270 | [Victoria Ngoussi](https://github.com/victoria-ngoussi) <sub>&#64;victoria-ngoussi</sub> | **0** | 5 | <sub>Libreville, Gabon.</sub> |
+| 271 | [Moundouyouka Ange Bert](https://github.com/angewavyy) <sub>&#64;angewavyy</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
+| 272 | [Emmanuel Boulingui](https://github.com/emmanuelboulingui2016-glitch) <sub>&#64;emmanuelboulingui2016-glitch</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
+| 273 | [Priva EKORE MINANG](https://github.com/privaekoreminang) <sub>&#64;privaekoreminang</sub> | **0** | 4 | <sub>Libreville, Gabon</sub> |
+| 274 | [EwiloGRH](https://github.com/ewilogrh) <sub>&#64;ewilogrh</sub> | **0** | 3 | <sub>Libreville, Gabon</sub> |
+| 275 | [jeremy](https://github.com/franklinSaint-jeremy) <sub>&#64;franklinSaint-jeremy</sub> | **0** | 3 | <sub>libreville/Gabon</sub> |
+| 276 | [Jean-Baptiste Fils NZENG NTOUTOUME](https://github.com/Jbfils1997) <sub>&#64;Jbfils1997</sub> | **0** | 3 | <sub>Gabon-Libreville</sub> |
+| 277 | [Junior André](https://github.com/Junior-andre) <sub>&#64;Junior-andre</sub> | **0** | 3 | <sub>Nzeng-Ayong/Libreville</sub> |
+| 278 | [mhamad nahle](https://github.com/nahle103) <sub>&#64;nahle103</sub> | **0** | 3 | <sub>libreville gabon</sub> |
+| 279 | [Nnang Ella folio Alphonse Yves](https://github.com/Nnangella) <sub>&#64;Nnangella</sub> | **0** | 3 | <sub>Gabon</sub> |
+| 280 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **0** | 3 | <sub>Libreville, GABON</sub> |
+| 281 | [Auclair Arnold](https://github.com/SHOOMY-241) <sub>&#64;SHOOMY-241</sub> | **0** | 3 | <sub>Libreville-Gabon</sub> |
+| 282 | [tekmeswes](https://github.com/tekmeswes) <sub>&#64;tekmeswes</sub> | **0** | 3 | <sub>Gabon</sub> |
+| 283 | [Michikath Candice OUSSAMATOU](https://github.com/amoumich) <sub>&#64;amoumich</sub> | **0** | 2 | <sub>Libreville, Gabon</sub> |
+| 284 | [AuriTech](https://github.com/auritech0) <sub>&#64;auritech0</sub> | **0** | 2 | <sub>Gabon</sub> |
+| 285 | [Oumar Anne](https://github.com/babaoumar1-tech) <sub>&#64;babaoumar1-tech</sub> | **0** | 2 | <sub>GABON</sub> |
+| 286 | [Babika525](https://github.com/babikamouguiamaemilelaurent-ship-it) <sub>&#64;babikamouguiamaemilelaurent-ship-it</sub> | **0** | 2 | <sub>Gabon</sub> |
+| 287 | [CoinCartel](https://github.com/coincartel-gb) <sub>&#64;coincartel-gb</sub> | **0** | 2 | <sub>Gabon Libreville</sub> |
+| 288 | [HNR Consulting](https://github.com/hnrconsulting) <sub>&#64;hnrconsulting</sub> | **0** | 2 | <sub>Libreville - Gabon</sub> |
+| 289 | [Indi](https://github.com/IndiCircuit) <sub>&#64;IndiCircuit</sub> | **0** | 2 | <sub>Gabon, Libreville</sub> |
+| 290 | [ABASSI Mouhamade](https://github.com/MadAbass) <sub>&#64;MadAbass</sub> | **0** | 2 | <sub>Gabon</sub> |
+| 291 | [EBANG-MBA&#39;A O&#39;neil-Lévy](https://github.com/MoneFan9) <sub>&#64;MoneFan9</sub> | **0** | 2 | <sub>Libreville, Gabon</sub> |
+| 292 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **0** | 2 | <sub>Gabon</sub> |
+| 293 | [Orlane Chancia MOUPIGA NZIGOU](https://github.com/moupigachancia-ux) <sub>&#64;moupigachancia-ux</sub> | **0** | 2 | <sub>Gabon</sub> |
+| 294 | [Open Seat In Gabon](https://github.com/openseatinga-dotcom) <sub>&#64;openseatinga-dotcom</sub> | **0** | 2 | <sub>Libreville, Gabon</sub> |
+| 295 | [Justivy NGOLO](https://github.com/Promessedash) <sub>&#64;Promessedash</sub> | **0** | 2 | <sub>Libreville, GABON</sub> |
+| 296 | [Van-Stevy Iranga Koueli](https://github.com/vanstevy98-lab) <sub>&#64;vanstevy98-lab</sub> | **0** | 2 | <sub>GABON</sub> |
+| 297 | [Alassane diaby](https://github.com/alasco-27) <sub>&#64;alasco-27</sub> | **0** | 1 | <sub>GABON</sub> |
+| 298 | [Andhy-Weslhey](https://github.com/Andhy-Weslhey) <sub>&#64;Andhy-Weslhey</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 299 | [Zolo koumba brain](https://github.com/bbrainbeker-cmyk) <sub>&#64;bbrainbeker-cmyk</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 300 | [Kaffo cheifick Aremou Akintola](https://github.com/Cheifick) <sub>&#64;Cheifick</sub> | **0** | 1 | <sub>Libreville Gabon</sub> |
+| 301 | [Christelin IVALA](https://github.com/Christys44) <sub>&#64;Christys44</sub> | **0** | 1 | <sub>Gabon, Libreville</sub> |
+| 302 | [CyberSense Développement](https://github.com/Cybb17dc) <sub>&#64;Cybb17dc</sub> | **0** | 1 | <sub>Libreville ,Gabon</sub> |
+| 303 | [Darlyyyy](https://github.com/darlyyebe) <sub>&#64;darlyyebe</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 304 | [DevSec-Gabon](https://github.com/DevSec-Gabon) <sub>&#64;DevSec-Gabon</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
+| 305 | [ericemba1-dev](https://github.com/ericemba1-dev) <sub>&#64;ericemba1-dev</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 306 | [Noah Davynson](https://github.com/eroumbs96) <sub>&#64;eroumbs96</sub> | **0** | 1 | <sub>Libreville/Gabon</sub> |
+| 307 | [Flaurien MOUINDA BOUKA](https://github.com/Flaurien241) <sub>&#64;Flaurien241</sub> | **0** | 1 | <sub>gabon libreville</sub> |
+| 308 | [félix](https://github.com/fofo-94) <sub>&#64;fofo-94</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 309 | [HEXA NODE](https://github.com/hexa-node-NotDev) <sub>&#64;hexa-node-NotDev</sub> | **0** | 1 | <sub>Libreville/Gabon</sub> |
+| 310 | [Rodolphe HOUGANGOYE](https://github.com/HNRodolphe) <sub>&#64;HNRodolphe</sub> | **0** | 1 | <sub>Libreville - Gabon</sub> |
+| 311 | [Kéri Bouckat Bou Nziengui](https://github.com/keribouckat) <sub>&#64;keribouckat</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
+| 312 | [Kevine slk](https://github.com/kevindslk) <sub>&#64;kevindslk</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 313 | [kopangoye94 hue](https://github.com/kopangoye94-hue) <sub>&#64;kopangoye94-hue</sub> | **0** | 1 | <sub>libreville, gabon</sub> |
+| 314 | [Lancel0t](https://github.com/lancel0t617) <sub>&#64;lancel0t617</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 315 | [Leslie Ango](https://github.com/leslieango7-croquis) <sub>&#64;leslieango7-croquis</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 316 | [Lionel BM](https://github.com/Lionel-BM) <sub>&#64;Lionel-BM</sub> | **0** | 1 | <sub>Moanda, Gabon</sub> |
+| 317 | [Masongo keka crepin](https://github.com/makecrepin) <sub>&#64;makecrepin</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 318 | [Marcel ASSOUMOUH](https://github.com/marcelassoumouh-afk) <sub>&#64;marcelassoumouh-afk</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
+| 319 | [MBWENDI MBADINGA](https://github.com/mbadingaryan-sketch) <sub>&#64;mbadingaryan-sketch</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 320 | [MOMBO MOMBO Stevy Dave](https://github.com/mstevydave2-jpg) <sub>&#64;mstevydave2-jpg</sub> | **0** | 1 | <sub>Libreville Gabon</sub> |
+| 321 | [ryann zenobe NGOULOU PEGHA](https://github.com/ngoulouzenobe-hub) <sub>&#64;ngoulouzenobe-hub</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 322 | [Cedric-dev](https://github.com/NTCHOUERE-Cedric-dev) <sub>&#64;NTCHOUERE-Cedric-dev</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 323 | [NZUE MBA Michel](https://github.com/osengeneering-code) <sub>&#64;osengeneering-code</sub> | **0** | 1 | <sub>Libreville,Oloumi</sub> |
+| 324 | [Grace Yuma-Elemi Bahati](https://github.com/Profi445) <sub>&#64;Profi445</sub> | **0** | 1 | <sub>Libreville, Gabon</sub> |
+| 325 | [404LinkNotFound](https://github.com/ReAkarin) <sub>&#64;ReAkarin</sub> | **0** | 1 | <sub>Africa,Gabon</sub> |
+| 326 | [Yoruhime241](https://github.com/Yoruhime241) <sub>&#64;Yoruhime241</sub> | **0** | 1 | <sub>Gabon</sub> |
+| 327 | [Yeno Ziza Harnelle Layis](https://github.com/zizaharnelle-lab) <sub>&#64;zizaharnelle-lab</sub> | **0** | 1 | <sub>Franceville, Gabon</sub> |
+| 328 | [Darius nguema](https://github.com/89psngf8qf-stack) <sub>&#64;89psngf8qf-stack</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 329 | [LeNephta](https://github.com/abounenephta-dev) <sub>&#64;abounenephta-dev</sub> | **0** | 0 | <sub>Libreville-Gabon</sub> |
+| 330 | [Adeline FAYOLLE](https://github.com/adelinefayolle) <sub>&#64;adelinefayolle</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 331 | [AlainObame](https://github.com/AlainObame) <sub>&#64;AlainObame</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 332 | [Aznels officiel](https://github.com/aznelssherif-ctrl) <sub>&#64;aznelssherif-ctrl</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 333 | [O&#39;neil-levy EBANG MBA&#39;A](https://github.com/Bono-92b) <sub>&#64;Bono-92b</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 334 | [Branoskery](https://github.com/Branoskery) <sub>&#64;Branoskery</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 335 | [BTX](https://github.com/BwiTix241) <sub>&#64;BwiTix241</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 336 | [Christine Jane L. Domagas](https://github.com/Christine-Sfftwine) <sub>&#64;Christine-Sfftwine</sub> | **0** | 0 | <sub>Gabon, Calasiao</sub> |
+| 337 | [CodeOrion](https://github.com/CodeorionG9) <sub>&#64;CodeorionG9</sub> | **0** | 0 | <sub>Libreville (Gabon)</sub> |
+| 338 | [Ėnøçk Offishal](https://github.com/Enock-Offishal) <sub>&#64;Enock-Offishal</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 339 | [Steve](https://github.com/eriasgabon-hash) <sub>&#64;eriasgabon-hash</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 340 | [Herl-OneME](https://github.com/gabomanewbusiness-gif) <sub>&#64;gabomanewbusiness-gif</sub> | **0** | 0 | <sub>Libreville-Gabon</sub> |
+| 341 | [GBMSuite](https://github.com/gbmsuite) <sub>&#64;gbmsuite</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 342 | [Serge SG](https://github.com/ghesoom-art) <sub>&#64;ghesoom-art</sub> | **0** | 0 | <sub>Libreville Gabon</sub> |
+| 343 | [Gildas Nzikoune](https://github.com/gildasnzikoune-coder) <sub>&#64;gildasnzikoune-coder</sub> | **0** | 0 | <sub>Libreville - Gabon</sub> |
+| 344 | [Ginael Constel MPOUBOU](https://github.com/ginaelmpoubou) <sub>&#64;ginaelmpoubou</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 345 | [Gleen-Staël MOUKIMA-LEBOLA](https://github.com/gmoukimalebola-beep) <sub>&#64;gmoukimalebola-beep</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 346 | [Bâtisseur++](https://github.com/JDNG241) <sub>&#64;JDNG241</sub> | **0** | 0 | <sub>Libreville/Gabon</sub> |
+| 347 | [Juvénal NGUELET](https://github.com/Juve1977) <sub>&#64;Juve1977</sub> | **0** | 0 | <sub>GABON</sub> |
+| 348 | [Legende](https://github.com/KingLegende) <sub>&#64;KingLegende</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 349 | [3DDEVELOPMENT](https://github.com/LaurentBelaud) <sub>&#64;LaurentBelaud</sub> | **0** | 0 | <sub>GABON</sub> |
+| 350 | [Legeniex](https://github.com/legenuis-h) <sub>&#64;legenuis-h</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 351 | [NZE NDONG LOREL JUNIOR](https://github.com/loreljunior) <sub>&#64;loreljunior</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 352 | [Verlaine MVE](https://github.com/maverlaine) <sub>&#64;maverlaine</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 353 | [MAVOUNGOU Serge Murlain](https://github.com/MAVOUNGOU-Serge-Murlain) <sub>&#64;MAVOUNGOU-Serge-Murlain</sub> | **0** | 0 | <sub>Libreville, Estuaire, Gabon</sub> |
+| 354 | [MicroLink](https://github.com/microlinkga) <sub>&#64;microlinkga</sub> | **0** | 0 | <sub>Libreville - GABON</sub> |
+| 355 | [mintsa christian](https://github.com/Mintsa10) <sub>&#64;Mintsa10</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 356 | [MaxVortex👨💻](https://github.com/ndoatougoumax-design) <sub>&#64;ndoatougoumax-design</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 357 | [ASI CONSULTING](https://github.com/nicolassoule-ASI) <sub>&#64;nicolassoule-ASI</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 358 | [Redford Nkoghe](https://github.com/nkogheredford-stack) <sub>&#64;nkogheredford-stack</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 359 | [Noe](https://github.com/No3-code) <sub>&#64;No3-code</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 360 | [NSG](https://github.com/NSGSARL) <sub>&#64;NSGSARL</sub> | **0** | 0 | <sub>AKANDA</sub> |
+| 361 | [Ghost hunter](https://github.com/okanaobouoyibarroswency-svg) <sub>&#64;okanaobouoyibarroswency-svg</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 362 | [Papağan WonderWorld](https://github.com/papaganwonderworld) <sub>&#64;papaganwonderworld</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 363 | [Paul NKOGHE](https://github.com/PARON-1902) <sub>&#64;PARON-1902</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 364 | [Lekunaga PITTY](https://github.com/Patkool76) <sub>&#64;Patkool76</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 365 | [prosturox](https://github.com/prosturox) <sub>&#64;prosturox</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 366 | [RODNELL ANGOUE](https://github.com/RODNEllANGOUE-cloud) <sub>&#64;RODNEllANGOUE-cloud</sub> | **0** | 0 | <sub>LIBREVILLE GABON</sub> |
+| 367 | [Flymopay](https://github.com/servicesflymopay-cloud) <sub>&#64;servicesflymopay-cloud</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 368 | [Spiritlighter](https://github.com/Spiritlighter) <sub>&#64;Spiritlighter</sub> | **0** | 0 | <sub>Libreville-Gabon</sub> |
+| 369 | [Nicopog](https://github.com/stnpog-sketch) <sub>&#64;stnpog-sketch</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 370 | [BET241](https://github.com/techbetdev) <sub>&#64;techbetdev</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 371 | [Prince Wildmarck](https://github.com/wildmarck) <sub>&#64;wildmarck</sub> | **0** | 0 | <sub>Libreville, Gabon</sub> |
+| 372 | [Ynous Djida](https://github.com/ynous28) <sub>&#64;ynous28</sub> | **0** | 0 | <sub>Gabon</sub> |
+| 373 | [ZeusAmorin](https://github.com/ZeusAmorin) <sub>&#64;ZeusAmorin</sub> | **0** | 0 | <sub>Gabon</sub> |
 
 </details>
 
@@ -1012,14 +1023,14 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Libreville | 104 | ████████ | #4 <a href="https://github.com/mendoc">&#64;mendoc</a> |
+| Libreville | 107 | ████████ | #4 <a href="https://github.com/mendoc">&#64;mendoc</a> |
 | Libreville - Gabon | 18 | █▍ | #41 <a href="https://github.com/glennNTM">&#64;glennNTM</a> |
-| Libreville Gabon | 14 | █▏ | #35 <a href="https://github.com/Lichtensteiner">&#64;Lichtensteiner</a> |
-| Libreville-Gabon | 14 | █▏ | #82 <a href="https://github.com/WelldoneMBOYI">&#64;WelldoneMBOYI</a> |
+| Libreville Gabon | 14 | █ | #35 <a href="https://github.com/Lichtensteiner">&#64;Lichtensteiner</a> |
+| Libreville-Gabon | 14 | █ | #82 <a href="https://github.com/WelldoneMBOYI">&#64;WelldoneMBOYI</a> |
 | Port-Gentil | 7 | ▌ | #29 <a href="https://github.com/YohannObiang">&#64;YohannObiang</a> |
 | Libreville (Gabon) | 3 | ▎ | #50 <a href="https://github.com/k4loRen">&#64;k4loRen</a> |
 | Gabon-Libreville | 3 | ▎ | #70 <a href="https://github.com/octave241">&#64;octave241</a> |
-| gabon libreville | 3 | ▎ | #206 <a href="https://github.com/jocker96">&#64;jocker96</a> |
+| gabon libreville | 3 | ▎ | #209 <a href="https://github.com/jocker96">&#64;jocker96</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1030,7 +1041,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 362 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 373 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/aantoooon"><img src="https://avatars.githubusercontent.com/u/62193371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aantoooon"><b>anton</b></a><br><sub>&#64;aantoooon</sub></td>
-<td align="right"><b>1,512</b></td>
+<td align="right"><b>1,511</b></td>
 <td align="right">135</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka</sub></td>
-<td align="right"><b>1,240</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">71</td>
 <td><sub>Greenland</sub></td>
 </tr>
@@ -836,7 +836,7 @@
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 178 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** round completed 15 Dec 2026.
+- **Location discovery:** round completed 31 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

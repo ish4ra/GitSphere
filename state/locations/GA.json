@@ -6,11 +6,11 @@
 "terms": {"count":45,"fingerprint":"45:a6e8e051"},
 "termIndex": 0,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Gabon","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T11:44:20.789Z","stats":{"pages":6}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T22:05:44.591Z","completedAt":"2026-12-17T06:44:38.587Z","terms":45,"unresolved":0}
 ],
-"stats": {"requests":98,"pages":98,"accounts":432},
+"stats": {"requests":104,"pages":104,"accounts":732},
 "updatedAt": "2026-12-17T06:44:38.587Z"
 }

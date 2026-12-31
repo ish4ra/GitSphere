@@ -311,416 +311,416 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/Arcangel002.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arcangel002/https-github.com-Arcangel002-website-Renoverde"><b>Arcangel002/https-github.com-Arcangel002-website-Renoverde</b></a><br><sub>Renoverde Website</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/abiptom-admin"><b>atchutchi/abiptom-admin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/apgb"><b>atchutchi/apgb</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/arn-indicator-hub"><b>atchutchi/arn-indicator-hub</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/atchutchi"><b>atchutchi/atchutchi</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/consultor-arn"><b>atchutchi/consultor-arn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/CVLink"><b>atchutchi/CVLink</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/dacosta-music"><b>atchutchi/dacosta-music</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/dacosta-music.com"><b>atchutchi/dacosta-music.com</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/FarmaKonta"><b>atchutchi/FarmaKonta</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/frutas_e_legumes"><b>atchutchi/frutas&#95;e&#95;legumes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/iloja.inunde"><b>atchutchi/iloja.inunde</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/inunde-website"><b>atchutchi/inunde-website</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/mindjer_i_futuro"><b>atchutchi/mindjer&#95;i&#95;futuro</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/ndjar-agrotech"><b>atchutchi/ndjar-agrotech</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/nhakalitica.gw"><b>atchutchi/nhakalitica.gw</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/Observatorio_ARN_2026"><b>atchutchi/Observatorio&#95;ARN&#95;2026</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/observatorio-arn"><b>atchutchi/observatorio-arn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/atchutchi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atchutchi/plataforma-interna-arn"><b>atchutchi/plataforma-interna-arn</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/augoju.github.io"><b>augoju/augoju.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/BitProYoS"><b>augoju/BitProYoS</b></a><br><sub>Bitirme Proje Yönetim Sistemi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/DjemberemIoT"><b>augoju/DjemberemIoT</b></a><br><sub>Tudo sobre IoT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/Goruntulu-islemi"><b>augoju/Goruntulu-islemi</b></a><br><sub>Görüntülü işlemi dersinde yaptimiz örnekleri</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/HelloWord"><b>augoju/HelloWord</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/augoju.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augoju/Ola-Mundo"><b>augoju/Ola-Mundo</b></a><br><sub>Primeiro Repositorio de Git e GitHub</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/baiojava.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baiojava/baiojava"><b>baiojava/baiojava</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/baldeinfamara10-droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldeinfamara10-droid/Primeiro-projecto-"><b>baldeinfamara10-droid/Primeiro-projecto-</b></a><br><sub>Meu primeiro projecto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/baribucirio-cmyk"><b>baribucirio-cmyk/baribucirio-cmyk</b></a><br><sub>corriculo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/calculadora-ci-ntifico"><b>baribucirio-cmyk/calculadora-ci-ntifico</b></a><br><sub>crie este calculador no visualg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/Desafios-assistindo-aulas-de-html-css"><b>baribucirio-cmyk/Desafios-assistindo-aulas-de-html-css</b></a><br><sub>aprendendo a criar site com prof: Gustavoguanabara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/projecto-social"><b>baribucirio-cmyk/projecto-social</b></a><br><sub>projecto redes social</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/site-clone-do-celular"><b>baribucirio-cmyk/site-clone-do-celular</b></a><br><sub>selular no nuvem</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/baribucirio-cmyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baribucirio-cmyk/site-estudos"><b>baribucirio-cmyk/site-estudos</b></a><br><sub>site de estudos de resultado de primeiro cimestre</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/bigtechnologies-gw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigtechnologies-gw/e-elections"><b>bigtechnologies-gw/e-elections</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/bigtechnologies-gw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bigtechnologies-gw/LED"><b>bigtechnologies-gw/LED</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/bitechgw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitechgw/bitechgw.github.io"><b>bitechgw/bitechgw.github.io</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/bradubileieme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bradubileieme/bradubileieme"><b>bradubileieme/bradubileieme</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/agent-ai-ogb"><b>bruyby/agent-ai-ogb</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/ajovpec"><b>bruyby/ajovpec</b></a><br><sub>ajovpec e um software de gestao e de controlo de todos os membros</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/df-agent-teste"><b>bruyby/df-agent-teste</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/nodedeploy"><b>bruyby/nodedeploy</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/webhook-agent"><b>bruyby/webhook-agent</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/bruyby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruyby/whatsapp-api-node"><b>bruyby/whatsapp-api-node</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/calculador"><b>diolindo14/calculador</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/calculadora_ospf_e_mascara_de_sub-rede"><b>diolindo14/calculadora&#95;ospf&#95;e&#95;mascara&#95;de&#95;sub-rede</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/casa-pires"><b>diolindo14/casa-pires</b></a><br><sub>Restaurante de Qualidade</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/conectar-guin--bissau"><b>diolindo14/conectar-guin--bissau</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/gestao_farmacia"><b>diolindo14/gestao&#95;farmacia</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/ghssite"><b>diolindo14/ghssite</b></a><br><sub>Green Hard &amp; Softh: A sua Escola Superior de Engenharia Informática na Guiné-Bissau. Formamos profissionais de excelênc…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/plataforma_digital_ghs"><b>diolindo14/plataforma&#95;digital&#95;ghs</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/projeto_digital_ghs"><b>diolindo14/projeto&#95;digital&#95;ghs</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/diolindo14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diolindo14/Prova_de_html_css"><b>diolindo14/Prova&#95;de&#95;html&#95;css</b></a><br><sub>Prova</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/DionisioSeuna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DionisioSeuna/novaBiblioteca"><b>DionisioSeuna/novaBiblioteca</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/edingaquaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edingaquaman/edingaquaman"><b>edingaquaman/edingaquaman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/13-Piscine-42-Lisboa"><b>Eduildo/13-Piscine-42-Lisboa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/42-lisboa"><b>Eduildo/42-lisboa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/Design-Pattern"><b>Eduildo/Design-Pattern</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/Electron-first-app"><b>Eduildo/Electron-first-app</b></a><br><sub>Start learning electron</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/Login-with-react"><b>Eduildo/Login-with-react</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Eduildo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eduildo/Lost-And-Found"><b>Eduildo/Lost-And-Found</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>11 languages</b> — led by No language detected (25 repositories)</summary>
+<summary><b>11 languages</b> — led by No language detected (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 25 | ████████ | 11 | #1 <a href="https://github.com/nibblesoft/dictionary-thesaurus">nibblesoft/dictionary-thesaurus</a> |
-| HTML | 17 | █████▌ | 5 | #5 <a href="https://github.com/atchutchi/bidera_store">atchutchi/bidera&#95;store</a> |
-| JavaScript | 13 | ████▏ | 6 | #9 <a href="https://github.com/atchutchi/xox-winners">atchutchi/xox-winners</a> |
-| TypeScript | 13 | ████▏ | 2 | #4 <a href="https://github.com/atchutchi/app_interna_inunde">atchutchi/app&#95;interna&#95;inunde</a> |
-| Python | 10 | ███▎ | 4 | #8 <a href="https://github.com/atchutchi/troca-currency">atchutchi/troca-currency</a> |
+| No language detected | 26 | ████████ | 11 | #1 <a href="https://github.com/nibblesoft/dictionary-thesaurus">nibblesoft/dictionary-thesaurus</a> |
+| HTML | 17 | █████▎ | 5 | #5 <a href="https://github.com/atchutchi/bidera_store">atchutchi/bidera&#95;store</a> |
+| TypeScript | 13 | ████ | 2 | #4 <a href="https://github.com/atchutchi/app_interna_inunde">atchutchi/app&#95;interna&#95;inunde</a> |
+| JavaScript | 12 | ███▊ | 6 | #9 <a href="https://github.com/atchutchi/xox-winners">atchutchi/xox-winners</a> |
+| Python | 10 | ███▏ | 4 | #8 <a href="https://github.com/atchutchi/troca-currency">atchutchi/troca-currency</a> |
 | C# | 8 | ██▌ | 11 | #2 <a href="https://github.com/nibblesoft/AzLyricsSharp">nibblesoft/AzLyricsSharp</a> |
-| PHP | 6 | █▉ | 0 | #59 <a href="https://github.com/atchutchi/plataforma-interna-arn">atchutchi/plataforma-interna-arn</a> |
+| PHP | 6 | █▉ | 0 | #60 <a href="https://github.com/atchutchi/plataforma-interna-arn">atchutchi/plataforma-interna-arn</a> |
 | CSS | 4 | █▎ | 2 | #6 <a href="https://github.com/atchutchi/gamela-cake">atchutchi/gamela-cake</a> |
 | C | 2 | ▋ | 1 | #11 <a href="https://github.com/abduramanedjalo06/Boutique_Control">abduramanedjalo06/Boutique&#95;Control</a> |
-| Batchfile | 1 | ▍ | 1 | #23 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
-| Java | 1 | ▍ | 0 | #97 <a href="https://github.com/Eduildo/Design-Pattern">Eduildo/Design-Pattern</a> |
+| Batchfile | 1 | ▎ | 1 | #23 <a href="https://github.com/nibblesoft/BatchScripting">nibblesoft/BatchScripting</a> |
+| Java | 1 | ▎ | 0 | #98 <a href="https://github.com/Eduildo/Design-Pattern">Eduildo/Design-Pattern</a> |
 
 </details>
 

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/spidersuite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spidersuite/SpiderSuite"><b>spidersuite/SpiderSuite</b></a><br><sub>SpiderSuite (web security crawler) releases, wiki and roadmap</sub></td>
-<td align="right"><b>993</b></td>
+<td align="right"><b>995</b></td>
 <td align="right">127</td>
 <td>—</td>
 </tr>

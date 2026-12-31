@@ -1176,8 +1176,8 @@
 | 526 | [Alen Genzić](https://github.com/TheEskhaton) <sub>&#64;TheEskhaton</sub> | **21** | 68 | <sub>Zagreb</sub> |
 | 527 | [Juraj Crljenko](https://github.com/UltraXDZN) <sub>&#64;UltraXDZN</sub> | **21** | 61 | <sub>Pula, Croatia</sub> |
 | 528 | [Ruslan Skira](https://github.com/Ruslan-Skira) <sub>&#64;Ruslan-Skira</sub> | **21** | 55 | <sub>Croatia</sub> |
-| 529 | [Bruno Rahle](https://github.com/brahle) <sub>&#64;brahle</sub> | **21** | 53 | <sub>Zagreb</sub> |
-| 530 | [Valentino Međimorec](https://github.com/valicm) <sub>&#64;valicm</sub> | **21** | 53 | <sub>Croatia</sub> |
+| 529 | [Valentino Međimorec](https://github.com/valicm) <sub>&#64;valicm</sub> | **21** | 55 | <sub>Croatia</sub> |
+| 530 | [Bruno Rahle](https://github.com/brahle) <sub>&#64;brahle</sub> | **21** | 53 | <sub>Zagreb</sub> |
 | 531 | [Marin](https://github.com/mrn-aglic) <sub>&#64;mrn-aglic</sub> | **21** | 47 | <sub>Split, Croatia</sub> |
 | 532 | [Ian Rumac](https://github.com/ianrumac) <sub>&#64;ianrumac</sub> | **21** | 46 | <sub>Zagreb</sub> |
 | 533 | [Zvonimir Vanjak](https://github.com/zvanjak) <sub>&#64;zvanjak</sub> | **21** | 45 | <sub>Zagreb</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

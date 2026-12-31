@@ -410,22 +410,22 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/juancarlospaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juancarlospaco/faster-than-requests"><b>juancarlospaco/faster-than-requests</b></a><br><sub>Faster requests on Python 3</sub></td>
-<td align="right"><b>1,132</b></td>
+<td align="right"><b>1,131</b></td>
 <td align="right">87</td>
 <td>Nim</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Flode-Labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Flode-Labs/vid2densepose"><b>Flode-Labs/vid2densepose</b></a><br><sub>Convert your videos to densepose and use it on MagicAnimate</sub></td>
-<td align="right"><b>1,102</b></td>
+<td align="right"><b>1,101</b></td>
 <td align="right">132</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/asternic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asternic/wuzapi"><b>asternic/wuzapi</b></a><br><sub>Simple RESTful API for WhatsApp in Golang (using the Whatsmeow multi device library)</sub></td>
-<td align="right"><b>1,089</b></td>
-<td align="right">513</td>
+<td align="right"><b>1,088</b></td>
+<td align="right">514</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/soyHenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyHenry/Python-Prep"><b>soyHenry/Python-Prep</b></a></td>
-<td align="right"><b>1,013</b></td>
-<td align="right">15,200</td>
+<td align="right"><b>1,015</b></td>
+<td align="right">15,201</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -493,23 +493,23 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/RainbowCookie32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RainbowCookie32/rusty-psn"><b>RainbowCookie32/rusty-psn</b></a><br><sub>A GUI/CLI tool for downloading PS3, PS4, and PSVita game updates</sub></td>
+<td align="right"><b>984</b></td>
+<td align="right">53</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/albertito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/albertito/chasquid"><b>albertito/chasquid</b></a><br><sub>SMTP (email) server with a focus on simplicity, security, and ease of operation &#91;mirror&#93;</sub></td>
 <td align="right"><b>981</b></td>
 <td align="right">65</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/RainbowCookie32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RainbowCookie32/rusty-psn"><b>RainbowCookie32/rusty-psn</b></a><br><sub>A GUI/CLI tool for downloading PS3, PS4, and PSVita game updates</sub></td>
-<td align="right"><b>978</b></td>
-<td align="right">52</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
 <td align="right"><b>950</b></td>
-<td align="right">285</td>
+<td align="right">286</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/atralice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atralice/Curso.Prep.Henry"><b>atralice/Curso.Prep.Henry</b></a><br><sub>Curso de Preparación para Ingresar a Henry.</sub></td>
 <td align="right"><b>928</b></td>
-<td align="right">23,554</td>
+<td align="right">23,553</td>
 <td>JavaScript</td>
 </tr>
 <tr>

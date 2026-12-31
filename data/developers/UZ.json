@@ -8,7 +8,7 @@
 "coverage": {"basis":"partial","cutoffFollowers":18,"candidates":2500,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":20,"terms":147,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI0NjkyNjY3","login":"anvarnarz","name":"Anvar Narzullaev","url":"https://github.com/anvarnarz","avatarUrl":"https://avatars.githubusercontent.com/u/24692667?s=80&v=4","followers":2638,"publicRepos":37,"location":"Tashkent","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
-  {"rank":2,"id":"U_kgDOCN2Tgw","login":"Iqbolshoh","name":"Iqbolshoh Ilhomjonov","url":"https://github.com/Iqbolshoh","avatarUrl":"https://avatars.githubusercontent.com/u/148738947?s=80&v=4","followers":2300,"publicRepos":117,"location":"Uzbekistan, Samarqand city","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":2,"id":"U_kgDOCN2Tgw","login":"Iqbolshoh","name":"Iqbolshoh Ilhomjonov","url":"https://github.com/Iqbolshoh","avatarUrl":"https://avatars.githubusercontent.com/u/148738947?s=80&v=4","followers":2299,"publicRepos":116,"location":"Uzbekistan, Samarqand city","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":3,"id":"MDQ6VXNlcjE2MzEwNzkz","login":"romankh3","name":"Roman Beskrovnyi","url":"https://github.com/romankh3","avatarUrl":"https://avatars.githubusercontent.com/u/16310793?s=80&v=4","followers":1665,"publicRepos":31,"location":"Tashkent","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":4,"id":"U_kgDODex8JQ","login":"Zuhriddin2010","name":"zuhriddin","url":"https://github.com/Zuhriddin2010","avatarUrl":"https://avatars.githubusercontent.com/u/233602085?s=80&v=4","followers":993,"publicRepos":192,"location":"uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":5,"id":"U_kgDOB1sShg","login":"foregroundUser","name":"Khasan","url":"https://github.com/foregroundUser","avatarUrl":"https://avatars.githubusercontent.com/u/123409030?s=80&v=4","followers":932,"publicRepos":25,"location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjcyMDE4Mjc0","login":"Creep7er","name":"Gleb","url":"https://github.com/Creep7er","avatarUrl":"https://avatars.githubusercontent.com/u/72018274?s=80&v=4","followers":18,"publicRepos":24,"location":"Uzbekistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjI4NTk4NDM4","login":"nizom333","name":"Nizomiddin Najmiddinov","url":"https://github.com/nizom333","avatarUrl":"https://avatars.githubusercontent.com/u/28598438?s=80&v=4","followers":18,"publicRepos":24,"location":"Uzbekistan, Tashkent","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "2453665e4c55c95c",
-"updatedAt": "2026-12-31T11:27:51.425Z",
+"contentHash": "4d8dfdd5aabd37a3",
+"updatedAt": "2026-12-31T12:11:29.062Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T11:27:51.425Z"
+"generatedAt": "2026-12-31T12:11:29.062Z"
 }
