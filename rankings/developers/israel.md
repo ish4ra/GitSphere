@@ -746,12 +746,12 @@
 | 112 | [Mohammad Abu-Garbeyyeh](https://github.com/MohammadAG) <sub>&#64;MohammadAG</sub> | **198** | 122 | <sub>Jerusalem</sub> |
 | 113 | [Yuri](https://github.com/dorimanx) <sub>&#64;dorimanx</sub> | **195** | 54 | <sub>Israel.</sub> |
 | 114 | [Natan Yellin](https://github.com/aantn) <sub>&#64;aantn</sub> | **195** | 50 | <sub>Israel</sub> |
-| 115 | [Kevin Cusnir (Lirioth Teltanion)](https://github.com/LiriothTeltanion) <sub>&#64;LiriothTeltanion</sub> | **195** | 13 | <sub>Be&#39;er Sheva, Israel</sub> |
-| 116 | [Harel Ben-Attia](https://github.com/harelba) <sub>&#64;harelba</sub> | **194** | 40 | <sub>Israel</sub> |
+| 115 | [Harel Ben-Attia](https://github.com/harelba) <sub>&#64;harelba</sub> | **194** | 40 | <sub>Israel</sub> |
+| 116 | [Kevin Cusnir (Lirioth Teltanion)](https://github.com/LiriothTeltanion) <sub>&#64;LiriothTeltanion</sub> | **194** | 13 | <sub>Be&#39;er Sheva, Israel</sub> |
 | 117 | [Rhydon](https://github.com/Rhydon1337) <sub>&#64;Rhydon1337</sub> | **193** | 25 | <sub>Israel</sub> |
 | 118 | [Doron Somech](https://github.com/somdoron) <sub>&#64;somdoron</sub> | **191** | 98 | <sub>Tel Aviv, Israel</sub> |
 | 119 | [Omer Katz](https://github.com/omerk2511) <sub>&#64;omerk2511</sub> | **187** | 17 | <sub>Israel</sub> |
-| 120 | [Nir Geier](https://github.com/nirgeier) <sub>&#64;nirgeier</sub> | **185** | 137 | <sub>Israel</sub> |
+| 120 | [Nir Geier](https://github.com/nirgeier) <sub>&#64;nirgeier</sub> | **186** | 137 | <sub>Israel</sub> |
 | 121 | [Guy Carmeli](https://github.com/guyca) <sub>&#64;guyca</sub> | **184** | 31 | <sub>Tel Aviv, Israel</sub> |
 | 122 | [Yoav Farhi](https://github.com/yoavf) <sub>&#64;yoavf</sub> | **183** | 75 | <sub>Israel</sub> |
 | 123 | [Haim Cohen](https://github.com/sk3pp3r) <sub>&#64;sk3pp3r</sub> | **177** | 102 | <sub>Israel</sub> |

@@ -782,7 +782,7 @@
 | 148 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **37** | 40 | <sub>Riga, Latvia</sub> |
 | 149 | [Rihards Paskausks](https://github.com/paskausks) <sub>&#64;paskausks</sub> | **37** | 27 | <sub>Riga, Latvia</sub> |
 | 150 | [Oleg Anastasyev](https://github.com/m0nstermind) <sub>&#64;m0nstermind</sub> | **37** | 2 | <sub>Riga</sub> |
-| 151 | [ncla](https://github.com/ncla) <sub>&#64;ncla</sub> | **36** | 46 | <sub>Latvia</sub> |
+| 151 | [ncla](https://github.com/ncla) <sub>&#64;ncla</sub> | **36** | 47 | <sub>Latvia</sub> |
 | 152 | [Aiva Jaundžeikare](https://github.com/MiAmigaAiva) <sub>&#64;MiAmigaAiva</sub> | **36** | 22 | <sub>Latvia</sub> |
 | 153 | [Daniil Tolmacov](https://github.com/dantol29) <sub>&#64;dantol29</sub> | **36** | 19 | <sub>Riga</sub> |
 | 154 | [Dmitrijs Lakachauskis](https://github.com/lakiboy) <sub>&#64;lakiboy</sub> | **36** | 15 | <sub>Riga</sub> |

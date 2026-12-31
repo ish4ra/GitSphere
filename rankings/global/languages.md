@@ -20,7 +20,7 @@ Every ranked repository grouped by its primary language.
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
 | 1 | **Python** | 3,371 | ████████ | 12M | 250 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 3,123 | ███████▍ | 7.8M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 2 | **JavaScript** | 3,122 | ███████▍ | 7.8M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
 | 3 | **TypeScript** | 2,383 | █████▋ | 8.9M | 243 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
 | 4 | **HTML** | 1,182 | ██▊ | 1.2M | 238 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | 5 | **PHP** | 1,101 | ██▋ | 1.1M | 210 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
@@ -28,7 +28,7 @@ Every ranked repository grouped by its primary language.
 | 7 | **Go** | 827 | ██ | 3.7M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
 | 8 | **C#** | 814 | █▉ | 1.3M | 200 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
 | 9 | **C++** | 771 | █▉ | 2.2M | 206 | <a href="https://github.com/electron/electron">electron/electron</a> |
-| 10 | **Rust** | 705 | █▋ | 3.2M | 188 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
+| 10 | **Rust** | 706 | █▋ | 3.2M | 188 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | 11 | **Shell** | 616 | █▌ | 1.9M | 210 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 12 | **C** | 610 | █▌ | 1.7M | 199 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
 | 13 | **Dart** | 598 | █▍ | 400k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 3,123 repositories · ★ 7.8M</summary>
+<summary><b>JavaScript</b> — 3,122 repositories · ★ 7.8M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -217,7 +217,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Rust</b> — 705 repositories · ★ 3.2M</summary>
+<summary><b>Rust</b> — 706 repositories · ★ 3.2M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

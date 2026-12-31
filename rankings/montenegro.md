@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt-async-js"><b>dchest/scrypt-async-js</b></a><br><sub>Fast &quot;async&quot; scrypt implementation in JavaScript</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">25</td>
+<td align="right"><b>144</b></td>
+<td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>

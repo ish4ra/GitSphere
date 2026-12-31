@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/sdkjs"><b>ONLYOFFICE/sdkjs</b></a><br><sub>JavaScript SDK which is a part of ONLYOFFICE Document Server and ONLYOFFICE Desktop Editors</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">349</td>
 <td>JavaScript</td>
 </tr>

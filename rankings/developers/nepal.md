@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">69</td>
+<td align="right"><b>190</b></td>
+<td align="right">68</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>

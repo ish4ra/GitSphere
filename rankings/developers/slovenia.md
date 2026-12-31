@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/offlinehacker"><img src="https://avatars.githubusercontent.com/u/585547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/offlinehacker"><b>Jaka Hudoklin</b></a><br><sub>&#64;offlinehacker</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">185</td>
 <td><sub>Slovenia</sub></td>
 </tr>

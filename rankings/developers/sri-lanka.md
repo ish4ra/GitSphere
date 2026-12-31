@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/manulthanura"><img src="https://avatars.githubusercontent.com/u/91767649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manulthanura"><b>Manul Thanura</b></a><br><sub>&#64;manulthanura</sub></td>
-<td align="right"><b>1,081</b></td>
+<td align="right"><b>1,082</b></td>
 <td align="right">45</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/a-sahabandu"><img src="https://avatars.githubusercontent.com/u/151359436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-sahabandu"><b>Arunadha Sahabandu</b></a><br><sub>&#64;a-sahabandu</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">3</td>
 <td><sub>Colombo &#124; Sri Lanka</sub></td>
 </tr>

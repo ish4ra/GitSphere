@@ -277,8 +277,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpDesk"><b>swcstudiospace/PumpDesk</b></a><br><sub>PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, self-improving trading desk run…</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">130</td>
+<td align="right"><b>366</b></td>
+<td align="right">132</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/PlayGreg6Web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PlayGreg6Web/playGreg6web"><b>PlayGreg6Web/playGreg6web</b></a></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>

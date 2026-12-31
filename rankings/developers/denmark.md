@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Shiva108"><img src="https://avatars.githubusercontent.com/u/13223532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shiva108"><b>Shiv4x6c</b></a><br><sub>&#64;Shiva108</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">74</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -835,9 +835,9 @@
 | 201 | [Sebastian Rindom](https://github.com/srindom) <sub>&#64;srindom</sub> | **191** | 23 | <sub>Copenhagen, DK</sub> |
 | 202 | [Ali A Eftekhari](https://github.com/simulkade) <sub>&#64;simulkade</sub> | **190** | 49 | <sub>Lyngby</sub> |
 | 203 | [stramit](https://github.com/stramit) <sub>&#64;stramit</sub> | **187** | 5 | <sub>Copenhagen</sub> |
-| 204 | [Brian Abbott](https://github.com/briancabbott) <sub>&#64;briancabbott</sub> | **186** | 204 | <sub>Aarhus, DK</sub> |
-| 205 | [Berkan Kütük](https://github.com/Berkanktk) <sub>&#64;Berkanktk</sub> | **186** | 42 | <sub>Copenhagen, Denmark</sub> |
-| 206 | [Martin Bengtsson](https://github.com/imabdk) <sub>&#64;imabdk</sub> | **186** | 21 | <sub>Denmark</sub> |
+| 204 | [Berkan Kütük](https://github.com/Berkanktk) <sub>&#64;Berkanktk</sub> | **186** | 42 | <sub>Copenhagen, Denmark</sub> |
+| 205 | [Martin Bengtsson](https://github.com/imabdk) <sub>&#64;imabdk</sub> | **186** | 21 | <sub>Denmark</sub> |
+| 206 | [Brian Abbott](https://github.com/briancabbott) <sub>&#64;briancabbott</sub> | **185** | 205 | <sub>Aarhus, DK</sub> |
 | 207 | [Henrik Hauge Bjørnskov](https://github.com/henrikbjorn) <sub>&#64;henrikbjorn</sub> | **185** | 22 | <sub>Copenhagen, Denmark</sub> |
 | 208 | [Mads Ynddal](https://github.com/Baekalfen) <sub>&#64;Baekalfen</sub> | **182** | 60 | <sub>Denmark</sub> |
 | 209 | [Daniel Tran](https://github.com/0xdanieltran) <sub>&#64;0xdanieltran</sub> | **181** | 91 | <sub>Copenhagen, Denmark</sub> |

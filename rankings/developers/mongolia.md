@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1220,10 +1220,10 @@
 | 570 | [Tuguldur jon](https://github.com/tuuguuwastaken) <sub>&#64;tuuguuwastaken</sub> | **2** | 18 | <sub>Mongolia</sub> |
 | 571 | [Ganbat Bayar](https://github.com/articlaus) <sub>&#64;articlaus</sub> | **2** | 17 | <sub>Ulaanbaatar Mongolia</sub> |
 | 572 | [Banhin](https://github.com/Nurboldy) <sub>&#64;Nurboldy</sub> | **2** | 17 | <sub>Mongolia Ulaanbaatar</sub> |
-| 573 | [Tugulduroch](https://github.com/tugulduroch) <sub>&#64;tugulduroch</sub> | **2** | 17 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 574 | [Erdenebat Oyungerel](https://github.com/erkesado) <sub>&#64;erkesado</sub> | **2** | 16 | <sub>Erdenet, Mongolia</sub> |
-| 575 | [Хүслэн Ганбат (Khuslen Ganbat)](https://github.com/hxuvsck) <sub>&#64;hxuvsck</sub> | **2** | 16 | <sub>Ulaanbaatar</sub> |
-| 576 | [Telmuun Sukhbaatar](https://github.com/teedger) <sub>&#64;teedger</sub> | **2** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 573 | [Erdenebat Oyungerel](https://github.com/erkesado) <sub>&#64;erkesado</sub> | **2** | 16 | <sub>Erdenet, Mongolia</sub> |
+| 574 | [Хүслэн Ганбат (Khuslen Ganbat)](https://github.com/hxuvsck) <sub>&#64;hxuvsck</sub> | **2** | 16 | <sub>Ulaanbaatar</sub> |
+| 575 | [Telmuun Sukhbaatar](https://github.com/teedger) <sub>&#64;teedger</sub> | **2** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 576 | [Tugulduroch](https://github.com/tugulduroch) <sub>&#64;tugulduroch</sub> | **2** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 577 | [Batgerel](https://github.com/Batgerel53) <sub>&#64;Batgerel53</sub> | **2** | 15 | <sub>Ulaanbaatar,Mongolia</sub> |
 | 578 | [Javkhlan Batsaikhan](https://github.com/bjavkhlan) <sub>&#64;bjavkhlan</sub> | **2** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 579 | [Бат-Эрдэнэ](https://github.com/Kh-BatErdene) <sub>&#64;Kh-BatErdene</sub> | **2** | 15 | <sub>Ulaanbaatar/Mongolia</sub> |

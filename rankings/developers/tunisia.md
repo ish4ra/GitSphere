@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/JawherKl"><img src="https://avatars.githubusercontent.com/u/174592810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JawherKl"><b>Jawher Kl</b></a><br><sub>&#64;JawherKl</sub></td>
-<td align="right"><b>3,293</b></td>
+<td align="right"><b>3,292</b></td>
 <td align="right">97</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -465,22 +465,22 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali</sub></td>
-<td align="right"><b>202</b></td>
-<td align="right">19</td>
-<td><sub>Tunis, Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/AbirLassoued"><img src="https://avatars.githubusercontent.com/u/110464596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbirLassoued"><b>Abir Lassoued</b></a><br><sub>&#64;AbirLassoued</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">20</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
+<td align="right">65</td>
+<td><a href="https://github.com/WaelHammali"><img src="https://avatars.githubusercontent.com/u/281763475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaelHammali"><b>Wael Hammali</b></a><br><sub>&#64;WaelHammali</sub></td>
+<td align="right"><b>202</b></td>
+<td align="right">18</td>
+<td><sub>Tunis, Tunisia</sub></td>
+</tr>
+<tr>
 <td align="right">66</td>
 <td><a href="https://github.com/jihedkdiss"><img src="https://avatars.githubusercontent.com/u/57290059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jihedkdiss"><b>Jihed Kdiss</b></a><br><sub>&#64;jihedkdiss</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">21</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/allalakhayri"><img src="https://avatars.githubusercontent.com/u/90345147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allalakhayri"><b>ALLALA Mohamed Khayri</b></a><br><sub>&#64;allalakhayri</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">11</td>
+<td align="right">7</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ayalamouchi"><img src="https://avatars.githubusercontent.com/u/151852115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayalamouchi"><b>Aya Lamouchi</b></a><br><sub>&#64;ayalamouchi</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">23</td>
-<td><sub>Tunisia</sub></td>
+<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">108</td>
+<td><sub>Tunis, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae</sub></td>
+<td><a href="https://github.com/ayalamouchi"><img src="https://avatars.githubusercontent.com/u/151852115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayalamouchi"><b>Aya Lamouchi</b></a><br><sub>&#64;ayalamouchi</sub></td>
 <td align="right"><b>184</b></td>
-<td align="right">105</td>
-<td><sub>Tunis, Tunisia</sub></td>
+<td align="right">23</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

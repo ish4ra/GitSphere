@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>

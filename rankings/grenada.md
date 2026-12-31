@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GD.json">JSON</a>
 
 </div>
 
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Jerry-Master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jerry-Master/KAN-benchmarking"><b>Jerry-Master/KAN-benchmarking</b></a><br><sub>Benchmark for efficiency in memory and time of different KAN implementations.</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 21 | ████████ | 617 | #13 <a href="https://github.com/Jerry-Master/KAN-benchmarking">Jerry-Master/KAN-benchmarking</a> |
+| Python | 21 | ████████ | 616 | #13 <a href="https://github.com/Jerry-Master/KAN-benchmarking">Jerry-Master/KAN-benchmarking</a> |
 | Java | 13 | █████ | 8.6k | #1 <a href="https://github.com/rubenlagus/TelegramBots">rubenlagus/TelegramBots</a> |
 | Jupyter Notebook | 9 | ███▍ | 5.6k | #2 <a href="https://github.com/bukosabino/ta">bukosabino/ta</a> |
 | C++ | 7 | ██▋ | 126 | #29 <a href="https://github.com/dmolina/cec2013lsgo">dmolina/cec2013lsgo</a> |

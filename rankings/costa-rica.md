@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/legion-del-mal"><b>Klerith/legion-del-mal</b></a><br><sub>Un repositorio para conquistar el mundo</sub></td>
 <td align="right"><b>138</b></td>
-<td align="right">5,222</td>
+<td align="right">5,219</td>
 <td>—</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 83 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
-- **Location discovery:** term 36 of 58 in round 1.
+- **Location discovery:** term 39 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

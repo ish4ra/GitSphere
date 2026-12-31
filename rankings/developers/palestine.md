@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/SarahAbuirmeileh"><img src="https://avatars.githubusercontent.com/u/127017088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarahAbuirmeileh"><b>Sarah Abu Irmeileh</b></a><br><sub>&#64;SarahAbuirmeileh</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">30</td>
 <td><sub>Palestine</sub></td>
 </tr>

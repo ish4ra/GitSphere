@@ -5,7 +5,7 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":385,"measuredAccounts":362,"measurementBacklog":23,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":45,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":385,"measuredAccounts":362,"measurementBacklog":23,"window":{"from":"2025-12-28T08:00:00Z","to":"2026-12-28T08:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":45,"unresolved":0}},
 "users": [
   {"rank":1,"id":"U_kgDOCqK5kw","login":"Ggboykxz","name":"Mr. ROBOT","url":"https://github.com/Ggboykxz","avatarUrl":"https://avatars.githubusercontent.com/u/178436499?s=80&v=4","followers":31,"publicRepos":62,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31","contributions":{"public":4646,"commits":2929,"pullRequests":1470,"reviews":23,"issues":54,"repositories":60,"windowFrom":"2025-12-28T08:00:00Z","windowTo":"2026-12-28T08:00:00Z","measuredOn":"2026-12-28"}},
   {"rank":2,"id":"U_kgDOCTdYhA","login":"Kezayi","name":"Michel NGWA AYI","url":"https://github.com/Kezayi","avatarUrl":"https://avatars.githubusercontent.com/u/154622084?s=80&v=4","followers":2,"publicRepos":3,"location":"Akanda - Libreville - Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31","contributions":{"public":1140,"commits":1136,"pullRequests":0,"reviews":0,"issues":1,"repositories":3,"windowFrom":"2025-12-24T16:00:00Z","windowTo":"2026-12-24T16:00:00Z","measuredOn":"2026-12-24"}},
@@ -179,8 +179,8 @@
   {"rank":170,"id":"U_kgDODDs1tA","login":"Sevan1110","name":"Sevan Kedesh IKISSA PENDY","url":"https://github.com/Sevan1110","avatarUrl":"https://avatars.githubusercontent.com/u/205206964?s=80&v=4","followers":0,"publicRepos":3,"location":"Libreville, GABON","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-26T21:00:00Z","windowTo":"2026-12-26T21:00:00Z","measuredOn":"2026-12-26"}},
   {"rank":171,"id":"U_kgDOEKOqrg","login":"ZeusAmorin","name":"ZeusAmorin","url":"https://github.com/ZeusAmorin","avatarUrl":"https://avatars.githubusercontent.com/u/279161518?s=80&v=4","followers":0,"publicRepos":0,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-24T23:00:00Z","windowTo":"2026-12-24T23:00:00Z","measuredOn":"2026-12-24"}}
 ],
-"contentHash": "f45df91cdcd4735e",
-"updatedAt": "2026-12-31T19:24:08.553Z",
+"contentHash": "609ca299daa6be8b",
+"updatedAt": "2026-12-31T21:33:49.735Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T19:24:08.553Z"
+"generatedAt": "2026-12-31T21:33:49.735Z"
 }

@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/ivanzotov"><img src="https://avatars.githubusercontent.com/u/147321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanzotov"><b>Ivan Zotov</b></a><br><sub>&#64;ivanzotov</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">66</td>
 <td><sub>Belgrade, Serbia</sub></td>
 </tr>

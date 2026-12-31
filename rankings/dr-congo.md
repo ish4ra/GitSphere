@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CD.json">JSON</a>
 
 </div>
 
@@ -61,14 +61,14 @@
 <td align="right">6</td>
 <td><img src="https://github.com/Y5neKO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Y5neKO/SSReportTools"><b>Y5neKO/SSReportTools</b></a><br><sub>基于JavaFx开发的图形化安服/渗透测试报告自动生成工具，安服渗透仔摸鱼划水必备。</sub></td>
 <td align="right"><b>139</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Y5neKO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Y5neKO/qq_xml_ip"><b>Y5neKO/qq&#95;xml&#95;ip</b></a> <sub>archived</sub><br><sub>通过QQ的xml卡片进行ip探测</sub></td>
 <td align="right"><b>138</b></td>
-<td align="right">29</td>
+<td align="right">28</td>
 <td>PHP</td>
 </tr>
 <tr>

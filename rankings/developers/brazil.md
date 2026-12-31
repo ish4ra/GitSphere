@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/orodrigogo"><img src="https://avatars.githubusercontent.com/u/49030804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orodrigogo"><b>Rodrigo Gonçalves</b></a><br><sub>&#64;orodrigogo</sub></td>
-<td align="right"><b>4,511</b></td>
+<td align="right"><b>4,512</b></td>
 <td align="right">213</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -996,8 +996,8 @@
 | 354 | [Carlos Rafael](https://github.com/CarlosZoft) <sub>&#64;CarlosZoft</sub> | **802** | 97 | <sub>Brasil</sub> |
 | 355 | [Vinicius Sanchez](https://github.com/viniciussanchez) <sub>&#64;viniciussanchez</sub> | **802** | 19 | <sub>Fernandópolis / SP</sub> |
 | 356 | [Marco Ollivier](https://github.com/marcopollivier) <sub>&#64;marcopollivier</sub> | **796** | 61 | <sub>São Paulo - SP - Brasil</sub> |
-| 357 | [Fulvia Vaz](https://github.com/fulviavaz) <sub>&#64;fulviavaz</sub> | **794** | 108 | <sub>São Paulo - Brasil</sub> |
-| 358 | [George Guimarães](https://github.com/georgeguimaraes) <sub>&#64;georgeguimaraes</sub> | **794** | 107 | <sub>São Paulo, Brazil</sub> |
+| 357 | [George Guimarães](https://github.com/georgeguimaraes) <sub>&#64;georgeguimaraes</sub> | **795** | 107 | <sub>São Paulo, Brazil</sub> |
+| 358 | [Fulvia Vaz](https://github.com/fulviavaz) <sub>&#64;fulviavaz</sub> | **794** | 108 | <sub>São Paulo - Brasil</sub> |
 | 359 | [Vinicius Reis](https://github.com/vinicius73) <sub>&#64;vinicius73</sub> | **791** | 211 | <sub>Rio de Janeiro, Brasil</sub> |
 | 360 | [Gabul - GDE Flutter &amp; Dart](https://github.com/gabuldev) <sub>&#64;gabuldev</sub> | **791** | 148 | <sub>Brazil</sub> |
 | 361 | [Nicke Manarin](https://github.com/NickeManarin) <sub>&#64;NickeManarin</sub> | **791** | 12 | <sub>Rio Grande do Sul, Brazil</sub> |

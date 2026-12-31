@@ -946,8 +946,8 @@
 | 304 | [TRO OPONG EBENEZER JEAN CEDRIC](https://github.com/tro-jean-cedric) <sub>&#64;tro-jean-cedric</sub> | **6** | 24 | <sub>Abidjan</sub> |
 | 305 | [Christ Amien](https://github.com/ChristAmien) <sub>&#64;ChristAmien</sub> | **6** | 20 | <sub>Abidjan, Côte d&#39;ivoire</sub> |
 | 306 | [TRE BI Armand Davy](https://github.com/trebi7) <sub>&#64;trebi7</sub> | **6** | 18 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 307 | [Diallo Soumaila](https://github.com/soumcode) <sub>&#64;soumcode</sub> | **6** | 17 | <sub>Côte d&#39;Ivoire</sub> |
-| 308 | [Modeste Junior Koffi](https://github.com/Junmodeste) <sub>&#64;Junmodeste</sub> | **6** | 16 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 307 | [Modeste Junior Koffi](https://github.com/Junmodeste) <sub>&#64;Junmodeste</sub> | **6** | 17 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 308 | [Diallo Soumaila](https://github.com/soumcode) <sub>&#64;soumcode</sub> | **6** | 17 | <sub>Côte d&#39;Ivoire</sub> |
 | 309 | [Expedit ALAGBE](https://github.com/esacodebj) <sub>&#64;esacodebj</sub> | **6** | 15 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 310 | [Al-Karid](https://github.com/Al-Karid) <sub>&#64;Al-Karid</sub> | **6** | 14 | <sub>Yamoussoukro</sub> |
 | 311 | [Mr Traoré](https://github.com/TraoreIbrahim) <sub>&#64;TraoreIbrahim</sub> | **6** | 14 | <sub>Abidjan, Ivory Coast</sub> |

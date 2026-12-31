@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/quantferox"><img src="https://avatars.githubusercontent.com/u/280979109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quantferox"><b>Murad Gazymagomedov</b></a><br><sub>&#64;quantferox</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">29</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -823,11 +823,11 @@
 | 189 | [Rail Jannatov](https://github.com/RailJannatov) <sub>&#64;RailJannatov</sub> | **57** | 27 | <sub>Baku</sub> |
 | 190 | [Telman H.](https://github.com/telmanhaji) <sub>&#64;telmanhaji</sub> | **57** | 12 | <sub>Baku, Azerbaijan</sub> |
 | 191 | [Javid Aliyev](https://github.com/cavid-aliyev) <sub>&#64;cavid-aliyev</sub> | **56** | 46 | <sub>Baku Azerbaijan</sub> |
-| 192 | [Jahana Sultan](https://github.com/JahanaSultan) <sub>&#64;JahanaSultan</sub> | **55** | 59 | <sub>Baku, Azerbaijan</sub> |
-| 193 | [Subhan Gadirli](https://github.com/subhangadirli) <sub>&#64;subhangadirli</sub> | **55** | 37 | <sub>Sumgayit, Azerbaijan</sub> |
-| 194 | [Swenzy](https://github.com/Swenzyim) <sub>&#64;Swenzyim</sub> | **55** | 21 | <sub>Azerbaijan</sub> |
-| 195 | [Abdulaziz Karimli](https://github.com/Abdulaziz930) <sub>&#64;Abdulaziz930</sub> | **55** | 12 | <sub>Baku, Azerbaijan</sub> |
-| 196 | [Karam K. Afandi](https://github.com/karamlyy) <sub>&#64;karamlyy</sub> | **54** | 102 | <sub>Azerbaijan</sub> |
+| 192 | [Subhan Gadirli](https://github.com/subhangadirli) <sub>&#64;subhangadirli</sub> | **55** | 37 | <sub>Sumgayit, Azerbaijan</sub> |
+| 193 | [Swenzy](https://github.com/Swenzyim) <sub>&#64;Swenzyim</sub> | **55** | 21 | <sub>Azerbaijan</sub> |
+| 194 | [Abdulaziz Karimli](https://github.com/Abdulaziz930) <sub>&#64;Abdulaziz930</sub> | **55** | 12 | <sub>Baku, Azerbaijan</sub> |
+| 195 | [Karam K. Afandi](https://github.com/karamlyy) <sub>&#64;karamlyy</sub> | **54** | 102 | <sub>Azerbaijan</sub> |
+| 196 | [Jahana Sultan](https://github.com/JahanaSultan) <sub>&#64;JahanaSultan</sub> | **54** | 59 | <sub>Baku, Azerbaijan</sub> |
 | 197 | [Ləman Miriyeva](https://github.com/lemanmiriyeva) <sub>&#64;lemanmiriyeva</sub> | **54** | 56 | <sub>Baku,Azerbaijan</sub> |
 | 198 | [Fuad Süleymanlı](https://github.com/sooleymanli) <sub>&#64;sooleymanli</sub> | **54** | 47 | <sub>Baku</sub> |
 | 199 | [Yasin Ughur (Uğur)](https://github.com/ysnghr) <sub>&#64;ysnghr</sub> | **54** | 14 | <sub>Baku, Azerbaijan</sub> |

@@ -241,38 +241,38 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">26</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/xceejay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xceejay/docs.easyjitsi.com"><b>xceejay/docs.easyjitsi.com</b></a><br><sub>📖 Learn About Jitsi &amp; Take your Product to the Next Level With Easy Jitsi</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/KenBroTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KenBroTech/Django-Inventory-Management-System"><b>KenBroTech/Django-Inventory-Management-System</b></a><br><sub>This is a Django Inventory Management System Web Application. This course contains the basics of Django to intermediary…</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">106</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/okamototk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okamototk/jqm-mobile-bookmark-bubble"><b>okamototk/jqm-mobile-bookmark-bubble</b></a><br><sub>Bookmark Bubble to suggest clink webpage to home screen (Support jQuery Mobile)</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">61</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner"><b>heyOnuoha/golang-boilerplate-beginner</b></a><br><sub>A production-ready boilerplate demonstrating clean architecture with layered design (handlers, services, repositories),…</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">35</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">26</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -742,7 +742,7 @@
 | Java | 7 | ████ | 828 | #12 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | CSS | 4 | ██▎ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▊ | 422 | #15 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| Go | 3 | █▊ | 316 | #35 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| Go | 3 | █▊ | 316 | #36 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
 | HTML | 2 | █▏ | 182 | #41 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #37 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Crystal | 2 | █▏ | 104 | #78 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 45 stars; 150 attributed candidates are tracked.
 - 69 multi-repository owners are queued for expansion.
-- **Location discovery:** term 12 of 108 in round 2.
+- **Location discovery:** term 13 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

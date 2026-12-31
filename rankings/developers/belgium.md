@@ -832,8 +832,8 @@
 | 198 | [jwijffels](https://github.com/jwijffels) <sub>&#64;jwijffels</sub> | **203** | 156 | <sub>Brussels, Belgium</sub> |
 | 199 | [RedByte](https://github.com/RedByte1337) <sub>&#64;RedByte1337</sub> | **202** | 8 | <sub>Belgium</sub> |
 | 200 | [Geert Baeke](https://github.com/gbaeke) <sub>&#64;gbaeke</sub> | **200** | 183 | <sub>Belgium</sub> |
-| 201 | [Laila Bougria](https://github.com/lailabougria) <sub>&#64;lailabougria</sub> | **200** | 13 | <sub>Antwerp, Belgium</sub> |
-| 202 | [Ignace Maes](https://github.com/IgnaceMaes) <sub>&#64;IgnaceMaes</sub> | **199** | 106 | <sub>Belgium</sub> |
+| 201 | [Ignace Maes](https://github.com/IgnaceMaes) <sub>&#64;IgnaceMaes</sub> | **200** | 106 | <sub>Belgium</sub> |
+| 202 | [Laila Bougria](https://github.com/lailabougria) <sub>&#64;lailabougria</sub> | **200** | 13 | <sub>Antwerp, Belgium</sub> |
 | 203 | [Philippe Modard](https://github.com/Philmod) <sub>&#64;Philmod</sub> | **199** | 104 | <sub>Brussels, Belgium</sub> |
 | 204 | [Gijs Rogé](https://github.com/gijsroge) <sub>&#64;gijsroge</sub> | **199** | 79 | <sub>Belgium</sub> |
 | 205 | [Hadi Ahmadi](https://github.com/H-Ahmadi) <sub>&#64;H-Ahmadi</sub> | **198** | 8 | <sub>Belgium</sub> |
@@ -852,8 +852,8 @@
 | 218 | [BILLXZY1215](https://github.com/BILLXZY1215) <sub>&#64;BILLXZY1215</sub> | **187** | 146 | <sub>Leuven, Belgium</sub> |
 | 219 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **187** | 14 | <sub>Brussels</sub> |
 | 220 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **186** | 244 | <sub>Leuven, Belgium</sub> |
-| 221 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
-| 222 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **185** | 19 | <sub>Belgium</sub> |
+| 221 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **186** | 19 | <sub>Belgium</sub> |
+| 222 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
 | 223 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **185** | 13 | <sub>Belgium</sub> |
 | 224 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **183** | 280 | <sub>Belgium</sub> |
 | 225 | [Andreas Creten](https://github.com/andreascreten) <sub>&#64;andreascreten</sub> | **183** | 55 | <sub>Belgium</sub> |

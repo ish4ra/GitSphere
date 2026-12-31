@@ -761,7 +761,7 @@
 | 127 | [Narek Babajanyan](https://github.com/narekb) <sub>&#64;narekb</sub> | **56** | 9 | <sub>Yerevan, Armenia</sub> |
 | 128 | [Romanov Maksim](https://github.com/RomanovM) <sub>&#64;RomanovM</sub> | **56** | 1 | <sub>Armenia</sub> |
 | 129 | [Mahdi Javaheri](https://github.com/javaherisaber) <sub>&#64;javaherisaber</sub> | **55** | 109 | <sub>Yerevan, Armenia</sub> |
-| 130 | [Farzin Firoozi](https://github.com/Farzin-Firoozi) <sub>&#64;Farzin-Firoozi</sub> | **55** | 46 | <sub>Yerevan, Armenia</sub> |
+| 130 | [Farzin Firoozi](https://github.com/Farzin-Firoozi) <sub>&#64;Farzin-Firoozi</sub> | **55** | 48 | <sub>Yerevan, Armenia</sub> |
 | 131 | [Bleak Grey](https://github.com/bleakgrey) <sub>&#64;bleakgrey</sub> | **55** | 29 | <sub>Armenia</sub> |
 | 132 | [Nikolay Korotkiy](https://github.com/sikmir) <sub>&#64;sikmir</sub> | **55** | 29 | <sub>Հայաստան</sub> |
 | 133 | [Gor Mirzoyan](https://github.com/xwtk) <sub>&#64;xwtk</sub> | **55** | 22 | <sub>Armenia</sub> |

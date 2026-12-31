@@ -1190,8 +1190,8 @@
 | 346 | [Andrei Alionte](https://github.com/andreialionte) <sub>&#64;andreialionte</sub> | **248** | 234 | 0 | 1 | 6 |
 | 347 | [Robert Oltean](https://github.com/RobertOltean314) <sub>&#64;RobertOltean314</sub> | **248** | 173 | 67 | 0 | 0 |
 | 348 | [Vault of Tumikosha](https://github.com/tumikosha) <sub>&#64;tumikosha</sub> | **247** | 238 | 0 | 0 | 0 |
-| 349 | [Istvan Pasztor](https://github.com/Istip) <sub>&#64;Istip</sub> | **244** | 242 | 0 | 1 | 0 |
-| 350 | [Pricop Laurențiu](https://github.com/Laurcons) <sub>&#64;Laurcons</sub> | **244** | 227 | 1 | 1 | 2 |
+| 349 | [Pricop Laurențiu](https://github.com/Laurcons) <sub>&#64;Laurcons</sub> | **246** | 228 | 1 | 1 | 2 |
+| 350 | [Istvan Pasztor](https://github.com/Istip) <sub>&#64;Istip</sub> | **244** | 242 | 0 | 1 | 0 |
 | 351 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **242** | 161 | 36 | 3 | 37 |
 | 352 | [Andrei](https://github.com/Sank34) <sub>&#64;Sank34</sub> | **241** | 231 | 4 | 0 | 0 |
 | 353 | [Andrewww](https://github.com/idshdx) <sub>&#64;idshdx</sub> | **241** | 166 | 62 | 1 | 0 |
@@ -1486,10 +1486,10 @@
 | 634 | [Rosu Mihai Cosmin](https://github.com/mehigh8) <sub>&#64;mehigh8</sub> | **78** | 73 | 0 | 0 | 0 |
 | 635 | [Costin Moise](https://github.com/necenzurat) <sub>&#64;necenzurat</sub> | **78** | 67 | 1 | 0 | 1 |
 | 636 | [Dumitru Mițca](https://github.com/RealKC) <sub>&#64;RealKC</sub> | **77** | 63 | 2 | 2 | 8 |
-| 637 | [Utwo](https://github.com/Utwo) <sub>&#64;Utwo</sub> | **77** | 56 | 7 | 10 | 1 |
-| 638 | [Sergiu Nisioi](https://github.com/senisioi) <sub>&#64;senisioi</sub> | **76** | 70 | 0 | 2 | 2 |
-| 639 | [Rebegea Dragos-Alexandru](https://github.com/dragos-rebegea) <sub>&#64;dragos-rebegea</sub> | **76** | 62 | 7 | 0 | 0 |
-| 640 | [Niculae Cristian](https://github.com/BackinR2D2) <sub>&#64;BackinR2D2</sub> | **76** | 55 | 7 | 0 | 0 |
+| 637 | [Sergiu Nisioi](https://github.com/senisioi) <sub>&#64;senisioi</sub> | **76** | 70 | 0 | 2 | 2 |
+| 638 | [Rebegea Dragos-Alexandru](https://github.com/dragos-rebegea) <sub>&#64;dragos-rebegea</sub> | **76** | 62 | 7 | 0 | 0 |
+| 639 | [Niculae Cristian](https://github.com/BackinR2D2) <sub>&#64;BackinR2D2</sub> | **76** | 55 | 7 | 0 | 0 |
+| 640 | [Utwo](https://github.com/Utwo) <sub>&#64;Utwo</sub> | **75** | 55 | 7 | 9 | 1 |
 | 641 | [EndreEndi](https://github.com/EndreEndi) <sub>&#64;EndreEndi</sub> | **75** | 39 | 0 | 0 | 0 |
 | 642 | [Razvan](https://github.com/constantinrazvan) <sub>&#64;constantinrazvan</sub> | **75** | 38 | 6 | 4 | 18 |
 | 643 | [Andrei Stanciu](https://github.com/standr3) <sub>&#64;standr3</sub> | **74** | 67 | 1 | 0 | 0 |

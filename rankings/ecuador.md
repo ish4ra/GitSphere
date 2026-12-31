@@ -479,248 +479,248 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/dhruvsmirnov16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhruvsmirnov16/secrets-4-mac-pro"><b>dhruvsmirnov16/secrets-4-mac-pro</b></a><br><sub>Secrets 4 Mac Pro; password and secrets manager for macOS; secure vault storage, password generator and autofill, iClou…</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/GataBot-MD1"><b>GataNina-Li/GataBot-MD1</b></a><br><sub>¡𝙃𝙤𝙡𝙖! 😸 𝙏𝙚 𝙥𝙧𝙚𝙨𝙚𝙣𝙩𝙤 𝙚𝙡 𝙧𝙚𝙥𝙤𝙨𝙞𝙩𝙤𝙧𝙞𝙤 ✅ 𝙊𝙛𝙞𝙘𝙞𝙖𝙡 𝙙𝙚 𝙂𝙖𝙩𝙖𝘽𝙤𝙩-𝙈𝘿 💖 𝙖𝙦𝙪𝙞 �…</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">237</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/kiosk-satellite-ground-control"><b>jxlarrea/kiosk-satellite-ground-control</b></a><br><sub>Ground Control is a companion service for Kiosk Satellite. It runs on a computer or server in your home and handles the…</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/buildcache-action"><b>mikehardy/buildcache-action</b></a> <sub>archived</sub><br><sub>GitHub Action to install and configure buildcache for faster compilation</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">18</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/jreyesr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jreyesr/n8n-nodes-tesseractjs"><b>jreyesr/n8n-nodes-tesseractjs</b></a><br><sub>A N8N node that exposes the Tesseract OCR engine for converting images to text</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/NgrokTH"><b>Darkmux/NgrokTH</b></a><br><sub>Instalación Correcta de Ngrok en Termux.</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/allient.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allient/create-fastapi-project"><b>allient/create-fastapi-project</b></a><br><sub>CLI to create Fastapi projects easily.</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/LuisReinoso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisReinoso/git-history-browser-extension"><b>LuisReinoso/git-history-browser-extension</b></a><br><sub>Agrega un botón a la interfáz de archivos de github para ver su historial / Add a button to the github file interface t…</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/reconbulk"><b>TaurusOmar/reconbulk</b></a><br><sub>Automated Subdomain Enumeration and Scanning Tool</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">19</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/devsebastian44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devsebastian44/Conocimiento"><b>devsebastian44/Conocimiento</b></a><br><sub>Recopilación de apuntes en Obsidian sobre tecnología</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/johnbalvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/johnbalvin/pyzill"><b>johnbalvin/pyzill</b></a><br><sub>Zillow scraper made in Python</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/br-programmer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/br-programmer/flutter-samples"><b>br-programmer/flutter-samples</b></a><br><sub>Flutter Samples</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">44</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a> <sub>archived</sub><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">24</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">72</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Magody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Magody/Umaplay"><b>Magody/Umaplay</b></a> <sub>archived</sub><br><sub>Umamusume bot that auto trains any uma. You can use it either in Steam or Android through scrcpy.exe (undetectable chea…</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">36</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Bryan-Herrera-DEV.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader"><b>Bryan-Herrera-DEV/Python-Mp3Mp4-Downloader</b></a><br><sub>Music and video downloader, Made with love by Bryan Herrera</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/wyoming-voice-match"><b>jxlarrea/wyoming-voice-match</b></a><br><sub>A Wyoming protocol ASR proxy that verifies speaker identity and isolates voice commands from background noise before fo…</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/baguilar6174.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baguilar6174/node-template-server"><b>baguilar6174/node-template-server</b></a><br><sub>Boilerplate Node projects with Express, Typescript and Clean Architecture</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/NicolasWebDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicolasWebDev/reinstall-magisk-on-lineageos"><b>NicolasWebDev/reinstall-magisk-on-lineageos</b></a><br><sub>Small bash script to reinstall magisk after each LineageOS update</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/Darkmux"><b>Darkmux/Darkmux</b></a></td>
 <td align="right"><b>99</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/ha-bt-proximity"><b>jxlarrea/ha-bt-proximity</b></a><br><sub>Distributed Bluetooth Room Presence Sensor for Home Assistant</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-show-camera"><b>jxlarrea/lineageos-echo-show-camera</b></a> <sub>archived</sub><br><sub>Full camera and bluetooth enablement for LineageOS 18.1 on the Amazon Echo Show 5 (1st/2nd gen) and Echo Show 8 (1st ge…</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">5</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/JosephASG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosephASG/codrops-cinematic-scroll-animations"><b>JosephASG/codrops-cinematic-scroll-animations</b></a><br><sub>Cinematic 3D Scroll Experiences with GSAP</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Eddycrack864.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eddycrack864/UVR5-NO-UI"><b>Eddycrack864/UVR5-NO-UI</b></a><br><sub>Ultimate Vocal Remover CLI type for Google Colab</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/GataNina-Li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GataNina-Li/YartexBot-MD"><b>GataNina-Li/YartexBot-MD</b></a><br><sub>✨️YartexBot-MD, Bot hecho por fans para fans.</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">166</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/Android-FlagSecure-Disabler"><b>BlassGO/Android-FlagSecure-Disabler</b></a><br><sub>Magisk - KSU module to disable FLAG&#95;SECURE and Screenshot Observer of any Android device</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">14</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">38</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/TheLeoP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLeoP/powershell.nvim"><b>TheLeoP/powershell.nvim</b></a><br><sub>First class powershell editor integration into Neovim</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-llm-tools"><b>jxlarrea/voice-satellite-card-llm-tools</b></a><br><sub>LLM tools for Home Assistant that extends Voice Satellite with weather, financial, image and video search capabilities.…</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/BlassGO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlassGO/AppManager-GUI"><b>BlassGO/AppManager-GUI</b></a><br><sub>A multiplatform tool using ADB to effortlessly manage Android apps: extract icons, view app info, debloat, reinstall, a…</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/wachin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wachin/wps-office-all-mui-win-language"><b>wachin/wps-office-all-mui-win-language</b></a><br><sub>MUI (Multilingual User Interface) &amp; Dict (Spell Check Dictionary) WPS Office Linux</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">20</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/alx741.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alx741/vim_cheat_ball"><b>alx741/vim&#95;cheat&#95;ball</b></a><br><sub>Vim commands cheat ball</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">1</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/123-code.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/123-code/Apple-Neural-Engine"><b>123-code/Apple-Neural-Engine</b></a><br><sub>replicating the apple neural engine on a tang nano 20k FPGA</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">12</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/santiyounger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santiyounger/Wasp-Obsidian-Theme"><b>santiyounger/Wasp-Obsidian-Theme</b></a><br><sub>Obsidian.md Theme</sub></td>
-<td align="right"><b>74</b></td>
-<td align="right">12</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,8 +734,8 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 13 | ████████ | 6.1k | #4 <a href="https://github.com/bayasdev/envycontrol">bayasdev/envycontrol</a> |
 | Shell | 13 | ████████ | 5.2k | #5 <a href="https://github.com/AngelJumbo/gruvbox-wallpapers">AngelJumbo/gruvbox-wallpapers</a> |
-| JavaScript | 12 | ███████▍ | 3.0k | #8 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
-| Rust | 9 | █████▌ | 24k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
+| JavaScript | 11 | ██████▊ | 2.9k | #8 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
+| Rust | 10 | ██████▏ | 24k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
 | PHP | 9 | █████▌ | 4.2k | #9 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
 | TypeScript | 8 | ████▉ | 1.2k | #40 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
 | C | 6 | ███▊ | 1.5k | #17 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
@@ -745,14 +745,14 @@
 | Go | 3 | █▉ | 730 | #28 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
 | C# | 2 | █▎ | 2.3k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
 | Elixir | 2 | █▎ | 556 | #27 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
-| Jupyter Notebook | 2 | █▎ | 192 | #81 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
+| Jupyter Notebook | 2 | █▎ | 192 | #82 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
 | Objective-C | 1 | ▋ | 209 | #42 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
 | Ruby | 1 | ▋ | 208 | #43 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
 | Vim Script | 1 | ▋ | 208 | #44 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
 | TeX | 1 | ▋ | 140 | #65 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
-| Lua | 1 | ▋ | 87 | #94 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
-| HTML | 1 | ▋ | 80 | #97 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
-| Makefile | 1 | ▋ | 77 | #98 <a href="https://github.com/alx741/vim_cheat_ball">alx741/vim&#95;cheat&#95;ball</a> |
+| Lua | 1 | ▋ | 87 | #95 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
+| HTML | 1 | ▋ | 80 | #98 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
+| Makefile | 1 | ▋ | 77 | #99 <a href="https://github.com/alx741/vim_cheat_ball">alx741/vim&#95;cheat&#95;ball</a> |
 
 </details>
 
@@ -761,8 +761,8 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 74 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- **Cutoff:** the last listed repository has 76 stars; 150 attributed candidates are tracked.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

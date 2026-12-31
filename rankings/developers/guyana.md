@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/hopelessr0mantic"><img src="https://avatars.githubusercontent.com/u/260848249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hopelessr0mantic"><b>JАЧ ✘</b></a><br><sub>&#64;hopelessr0mantic</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">0</td>
 <td><sub>fandom / friends</sub></td>
 </tr>

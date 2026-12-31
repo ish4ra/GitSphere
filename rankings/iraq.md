@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/permadelete"><b>devs-krd/permadelete</b></a><br><sub>Permanently shreds files, easily.</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">38</td>
 <td>C#</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 21 | ████████ | 5.4k | #3 <a href="https://github.com/Ha3MrX/DDos-Attack">Ha3MrX/DDos-Attack</a> |
 | TypeScript | 14 | █████▍ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
 | Shell | 6 | ██▎ | 2.1k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
-| C# | 6 | ██▎ | 965 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
+| C# | 6 | ██▎ | 964 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | Dart | 6 | ██▎ | 872 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
 | No language detected | 6 | ██▎ | 564 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | JavaScript | 6 | ██▎ | 312 | #48 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |

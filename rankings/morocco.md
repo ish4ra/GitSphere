@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/seo"><b>melbahja/seo</b></a><br><sub>🐘 Simple PHP library to help developers 🍻 do better on-page SEO optimization 🤖</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">55</td>
 <td>PHP</td>
 </tr>

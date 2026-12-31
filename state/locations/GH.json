@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T02:51:48.881Z",
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
-"termIndex": 12,
+"termIndex": 13,
 "specIndex": 0,
-"active": {"term":"Savannah","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T13:54:50.945Z","stats":{"pages":12}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":506,"pages":435,"accounts":17911},
-"updatedAt": "2026-12-31T11:45:06.732Z"
+"stats": {"requests":512,"pages":441,"accounts":18150},
+"updatedAt": "2026-12-31T21:12:06.765Z"
 }

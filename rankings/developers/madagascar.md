@@ -738,11 +738,11 @@
 | 104 | [Landry Manankoraisina](https://github.com/Landris18) <sub>&#64;Landris18</sub> | **43** | 23 | <sub>Antananarivo 101, Madagascar</sub> |
 | 105 | [RAKOTONIAINA Onjanirina](https://github.com/Onjanirina) <sub>&#64;Onjanirina</sub> | **43** | 5 | <sub>Madagascar</sub> |
 | 106 | [Thony M](https://github.com/thonymg) <sub>&#64;thonymg</sub> | **42** | 137 | <sub>Madagascar</sub> |
-| 107 | [Hantsaniala Eléo](https://github.com/hantsaniala) <sub>&#64;hantsaniala</sub> | **42** | 38 | <sub>Antananarivo, Madagascar</sub> |
-| 108 | [Tantely Andrianarivola](https://github.com/starjardin) <sub>&#64;starjardin</sub> | **41** | 99 | <sub>Toamasina/Tamatave (Madagascar)</sub> |
-| 109 | [Mihamina Rakotomandimby](https://github.com/rakotomandimby) <sub>&#64;rakotomandimby</sub> | **41** | 87 | <sub>Antananarivo, Madagascar</sub> |
-| 110 | [Finoana Randri](https://github.com/FinoanaRandria) <sub>&#64;FinoanaRandria</sub> | **41** | 57 | <sub>Antananarivo,Madagascar</sub> |
-| 111 | [Titosy Manankasina](https://github.com/titoo-dev) <sub>&#64;titoo-dev</sub> | **41** | 52 | <sub>Madagascar</sub> |
+| 107 | [Tantely Andrianarivola](https://github.com/starjardin) <sub>&#64;starjardin</sub> | **41** | 99 | <sub>Toamasina/Tamatave (Madagascar)</sub> |
+| 108 | [Mihamina Rakotomandimby](https://github.com/rakotomandimby) <sub>&#64;rakotomandimby</sub> | **41** | 87 | <sub>Antananarivo, Madagascar</sub> |
+| 109 | [Finoana Randri](https://github.com/FinoanaRandria) <sub>&#64;FinoanaRandria</sub> | **41** | 57 | <sub>Antananarivo,Madagascar</sub> |
+| 110 | [Titosy Manankasina](https://github.com/titoo-dev) <sub>&#64;titoo-dev</sub> | **41** | 52 | <sub>Madagascar</sub> |
+| 111 | [Hantsaniala Eléo](https://github.com/hantsaniala) <sub>&#64;hantsaniala</sub> | **41** | 38 | <sub>Antananarivo, Madagascar</sub> |
 | 112 | [Shiro Yukami](https://github.com/Shiro-cha) <sub>&#64;Shiro-cha</sub> | **40** | 63 | <sub>Madagascar</sub> |
 | 113 | [tsanta22Kyle](https://github.com/tsanta22Kyle) <sub>&#64;tsanta22Kyle</sub> | **40** | 41 | <sub>Madagascar</sub> |
 | 114 | [Lova Andriarimalala](https://github.com/Xpirix) <sub>&#64;Xpirix</sub> | **39** | 62 | <sub>Madagascar</sub> |

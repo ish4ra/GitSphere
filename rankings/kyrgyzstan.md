@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KG.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/teimurjan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teimurjan/blazediff"><b>teimurjan/blazediff</b></a><br><sub>Blazing-fast image diffing for JS, Rust and Python</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
@@ -745,7 +745,7 @@
 | Go | 3 | ▊ | 100 | #42 <a href="https://github.com/gotidy/copy">gotidy/copy</a> |
 | Swift | 3 | ▊ | 85 | #60 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
 | Vim Script | 1 | ▎ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
-| Rust | 1 | ▎ | 361 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
+| Rust | 1 | ▎ | 363 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |
 | Pug | 1 | ▎ | 258 | #7 <a href="https://github.com/zoxon/gulp-front">zoxon/gulp-front</a> |
 | Clojure | 1 | ▎ | 117 | #20 <a href="https://github.com/spacegangster/page-renderer">spacegangster/page-renderer</a> |
 | TypeScript | 1 | ▎ | 80 | #23 <a href="https://github.com/sokoloff-rv/photopane">sokoloff-rv/photopane</a> |

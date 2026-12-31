@@ -738,7 +738,7 @@
 | 104 | [Nicholas K. Dionysopoulos](https://github.com/nikosdion) <sub>&#64;nikosdion</sub> | **215** | 9 | <sub>Athens, Greece</sub> |
 | 105 | [Giorgos Xanthopoulos](https://github.com/Gexos) <sub>&#64;Gexos</sub> | **214** | 16 | <sub>Greece</sub> |
 | 106 | [Nikolaos S. Papaspyrou](https://github.com/nickie) <sub>&#64;nickie</sub> | **207** | 17 | <sub>Athens, Greece</sub> |
-| 107 | [Sotirios Roussis](https://github.com/xtonousou) <sub>&#64;xtonousou</sub> | **197** | 58 | <sub>Athens, Greece</sub> |
+| 107 | [Sotirios Roussis](https://github.com/xtonousou) <sub>&#64;xtonousou</sub> | **197** | 59 | <sub>Athens, Greece</sub> |
 | 108 | [Fotis Evangelou](https://github.com/fevangelou) <sub>&#64;fevangelou</sub> | **196** | 20 | <sub>Athens, Greece</sub> |
 | 109 | [Ammar Qammaz](https://github.com/AmmarkoV) <sub>&#64;AmmarkoV</sub> | **195** | 72 | <sub>Heraklion, Crete, Greece</sub> |
 | 110 | [Petros Angelatos](https://github.com/petrosagg) <sub>&#64;petrosagg</sub> | **192** | 133 | <sub>Athens, Greece</sub> |
@@ -795,7 +795,7 @@
 | 161 | [Spilios Dimakopoulos](https://github.com/SpiliosDimakopoulos) <sub>&#64;SpiliosDimakopoulos</sub> | **140** | 130 | <sub>Athens, Greece</sub> |
 | 162 | [Dimitrios Effrosynidis](https://github.com/Deffro) <sub>&#64;Deffro</sub> | **140** | 9 | <sub>Athens, Greece</sub> |
 | 163 | [Stavros Skamagkis](https://github.com/stavrossk) <sub>&#64;stavrossk</sub> | **139** | 311 | <sub>Thessaloniki, Greece</sub> |
-| 164 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **138** | 174 | <sub>Greece</sub> |
+| 164 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **139** | 174 | <sub>Greece</sub> |
 | 165 | [Tasos Katsoulas](https://github.com/akatsoulas) <sub>&#64;akatsoulas</sub> | **138** | 154 | <sub>Athens, Greece</sub> |
 | 166 | [Evangelos Foutras](https://github.com/foutrelis) <sub>&#64;foutrelis</sub> | **138** | 6 | <sub>Athens, Greece</sub> |
 | 167 | [Emmanouil Papadeas](https://github.com/OverloadedOrama) <sub>&#64;OverloadedOrama</sub> | **137** | 44 | <sub>Athens, Greece</sub> |

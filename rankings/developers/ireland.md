@@ -1526,8 +1526,8 @@
 | 868 | [Luca Costabello](https://github.com/lukostaz) <sub>&#64;lukostaz</sub> | **49** | 4 | <sub>Dublin, Ireland</sub> |
 | 869 | [Miguel Magalhães](https://github.com/magamig) <sub>&#64;magamig</sub> | **49** | 0 | <sub>Dublin</sub> |
 | 870 | [Isaac Aderogba](https://github.com/IsaacAderogba) <sub>&#64;IsaacAderogba</sub> | **48** | 116 | <sub>Dublin, Ireland</sub> |
-| 871 | [Graham Hayes](https://github.com/grahamhayes) <sub>&#64;grahamhayes</sub> | **48** | 98 | <sub>Dublin, Ireland</sub> |
-| 872 | [Alex](https://github.com/xesf) <sub>&#64;xesf</sub> | **48** | 98 | <sub>Ireland</sub> |
+| 871 | [Alex](https://github.com/xesf) <sub>&#64;xesf</sub> | **48** | 102 | <sub>Ireland</sub> |
+| 872 | [Graham Hayes](https://github.com/grahamhayes) <sub>&#64;grahamhayes</sub> | **48** | 98 | <sub>Dublin, Ireland</sub> |
 | 873 | [Manan Kalra](https://github.com/manankalra) <sub>&#64;manankalra</sub> | **48** | 78 | <sub>Ireland</sub> |
 | 874 | [Kate Barreiros](https://github.com/katekeiroz-dev) <sub>&#64;katekeiroz-dev</sub> | **48** | 69 | <sub>waterford, ireland</sub> |
 | 875 | [Rashiduddin Yoldash](https://github.com/ryoldash) <sub>&#64;ryoldash</sub> | **48** | 67 | <sub>Galway, Ireland</sub> |

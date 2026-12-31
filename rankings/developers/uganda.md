@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mitalasamuel"><img src="https://avatars.githubusercontent.com/u/104533536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitalasamuel"><b>Mitala Samuel</b></a><br><sub>&#64;mitalasamuel</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">2</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/zielinskikrzysz"><img src="https://avatars.githubusercontent.com/u/301914916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zielinskikrzysz"><b>Mugisha</b></a><br><sub>&#64;zielinskikrzysz</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">1</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -745,8 +745,8 @@
 | 111 | [Roy Ntaate](https://github.com/RNtaate) <sub>&#64;RNtaate</sub> | **67** | 61 | <sub>Kampala, Uganda</sub> |
 | 112 | [Dhieu David](https://github.com/Dhie-boop) <sub>&#64;Dhie-boop</sub> | **66** | 72 | <sub>Kampala, Uganda</sub> |
 | 113 | [TAMUKEDDE JACOB](https://github.com/Tamujacob) <sub>&#64;Tamujacob</sub> | **66** | 13 | <sub>Kampala Uganda</sub> |
-| 114 | [Timothy D Meadows II](https://github.com/TimothyMeadows) <sub>&#64;TimothyMeadows</sub> | **66** | 0 | <sub>a Tree</sub> |
-| 115 | [Catherine K](https://github.com/kemigabocatherine) <sub>&#64;kemigabocatherine</sub> | **65** | 22 | <sub>Uganda</sub> |
+| 114 | [Catherine K](https://github.com/kemigabocatherine) <sub>&#64;kemigabocatherine</sub> | **65** | 22 | <sub>Uganda</sub> |
+| 115 | [Timothy D Meadows II](https://github.com/TimothyMeadows) <sub>&#64;TimothyMeadows</sub> | **65** | 0 | <sub>a Tree</sub> |
 | 116 | [G-kirira](https://github.com/GaspardKirira) <sub>&#64;GaspardKirira</sub> | **64** | 130 | <sub>Africa / Uganda / Kampala</sub> |
 | 117 | [Isaac Newton](https://github.com/Wobomba) <sub>&#64;Wobomba</sub> | **64** | 127 | <sub>Kampala, Uganda</sub> |
 | 118 | [Segayi Andrew](https://github.com/CodeNinjaUG) <sub>&#64;CodeNinjaUG</sub> | **64** | 83 | <sub>Uganda</sub> |

@@ -851,14 +851,14 @@
 | 217 | [lodz](https://github.com/loiclaudet) <sub>&#64;loiclaudet</sub> | **40** | 32 | <sub>cyprus</sub> |
 | 218 | [Zakhar Rodionov](https://github.com/zakrodionov) <sub>&#64;zakrodionov</sub> | **40** | 24 | <sub>Cyprus, Nicosia</sub> |
 | 219 | [Viktor Grushevskii](https://github.com/Viktorianec) <sub>&#64;Viktorianec</sub> | **40** | 14 | <sub>Limassol, Cyprus</sub> |
-| 220 | [Christos Constantinou](https://github.com/snez) <sub>&#64;snez</sub> | **39** | 37 | <sub>Cyprus</sub> |
-| 221 | [Sergei Lepinin (Сергей Лепинин)](https://github.com/SergioPerm) <sub>&#64;SergioPerm</sub> | **39** | 17 | <sub>Paphos, Cyprus</sub> |
-| 222 | [pealarggj](https://github.com/pealarggj) <sub>&#64;pealarggj</sub> | **39** | 16 | <sub>Cyprus</sub> |
-| 223 | [Pavlos Nicolaou](https://github.com/p4vlos) <sub>&#64;p4vlos</sub> | **38** | 125 | <sub>Cyprus</sub> |
-| 224 | [Richard Solomou](https://github.com/richardsolomou) <sub>&#64;richardsolomou</sub> | **38** | 56 | <sub>Cyprus</sub> |
-| 225 | [Danico Mfala](https://github.com/Danico-mfala) <sub>&#64;Danico-mfala</sub> | **38** | 53 | <sub>Nicosia,cyprus</sub> |
-| 226 | [Ahad Ahmadi](https://github.com/codewithahad01) <sub>&#64;codewithahad01</sub> | **38** | 52 | <sub>Limassol, Cyprus</sub> |
-| 227 | [Orestis Ioannou](https://github.com/oorestisime) <sub>&#64;oorestisime</sub> | **38** | 49 | <sub>Cyprus</sub> |
+| 220 | [Orestis Ioannou](https://github.com/oorestisime) <sub>&#64;oorestisime</sub> | **39** | 54 | <sub>Cyprus</sub> |
+| 221 | [Christos Constantinou](https://github.com/snez) <sub>&#64;snez</sub> | **39** | 37 | <sub>Cyprus</sub> |
+| 222 | [Sergei Lepinin (Сергей Лепинин)](https://github.com/SergioPerm) <sub>&#64;SergioPerm</sub> | **39** | 17 | <sub>Paphos, Cyprus</sub> |
+| 223 | [pealarggj](https://github.com/pealarggj) <sub>&#64;pealarggj</sub> | **39** | 16 | <sub>Cyprus</sub> |
+| 224 | [Pavlos Nicolaou](https://github.com/p4vlos) <sub>&#64;p4vlos</sub> | **38** | 125 | <sub>Cyprus</sub> |
+| 225 | [Richard Solomou](https://github.com/richardsolomou) <sub>&#64;richardsolomou</sub> | **38** | 56 | <sub>Cyprus</sub> |
+| 226 | [Danico Mfala](https://github.com/Danico-mfala) <sub>&#64;Danico-mfala</sub> | **38** | 53 | <sub>Nicosia,cyprus</sub> |
+| 227 | [Ahad Ahmadi](https://github.com/codewithahad01) <sub>&#64;codewithahad01</sub> | **38** | 52 | <sub>Limassol, Cyprus</sub> |
 | 228 | [Aytac Güley](https://github.com/aytacg26) <sub>&#64;aytacg26</sub> | **38** | 45 | <sub>Nicosia, Cyprus</sub> |
 | 229 | [Silas Joisten](https://github.com/silasjoisten) <sub>&#64;silasjoisten</sub> | **38** | 43 | <sub>Cyprus</sub> |
 | 230 | [Alexander A. Kropotin](https://github.com/ololx) <sub>&#64;ololx</sub> | **38** | 38 | <sub>Paphos, Cyprus</sub> |

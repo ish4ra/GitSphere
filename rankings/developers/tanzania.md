@@ -786,8 +786,8 @@
 | 152 | [Benedict Steven](https://github.com/bmsteven) <sub>&#64;bmsteven</sub> | **50** | 50 | <sub>Tanzania</sub> |
 | 153 | [Gloria Robinson](https://github.com/Gloria-Robinson) <sub>&#64;Gloria-Robinson</sub> | **50** | 27 | <sub>Tanzania</sub> |
 | 154 | [Novath Thomas](https://github.com/pro-cms) <sub>&#64;pro-cms</sub> | **49** | 172 | <sub>TANZANIA</sub> |
-| 155 | [allyndimbo](https://github.com/allyndimbo) <sub>&#64;allyndimbo</sub> | **49** | 7 | <sub>Dar Es Salaam</sub> |
-| 156 | [Geofrey Kivaru](https://github.com/gxvr) <sub>&#64;gxvr</sub> | **48** | 56 | <sub>Dar es salaam, Tanzania</sub> |
+| 155 | [Geofrey Kivaru](https://github.com/gxvr) <sub>&#64;gxvr</sub> | **49** | 56 | <sub>Dar es salaam, Tanzania</sub> |
+| 156 | [allyndimbo](https://github.com/allyndimbo) <sub>&#64;allyndimbo</sub> | **49** | 7 | <sub>Dar Es Salaam</sub> |
 | 157 | [George Raphael](https://github.com/george-raphael) <sub>&#64;george-raphael</sub> | **48** | 43 | <sub>Mbeya, Tanzania</sub> |
 | 158 | [Oscar Olotu](https://github.com/Olaw2jr) <sub>&#64;Olaw2jr</sub> | **47** | 203 | <sub>Tanzania</sub> |
 | 159 | [Prosper Absalom](https://github.com/ProsperChihimba) <sub>&#64;ProsperChihimba</sub> | **47** | 103 | <sub>Tanzania</sub> |

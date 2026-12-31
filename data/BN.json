@@ -5,7 +5,7 @@
 "country": {"code":"BN","name":"Brunei","slug":"brunei"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOOT6Znw","name":"mcp-metatrader5-server","nameWithOwner":"Qoyyuum/mcp-metatrader5-server","url":"https://github.com/Qoyyuum/mcp-metatrader5-server","description":"A Model Context Protocol (MCP) server for interacting with the MetaTrader 5 trading platform. This server provides AI assistants with tools and resources to ac…","stars":258,"forks":84,"primaryLanguage":"Python","license":null,"createdAt":"2025-04-04T11:27:21Z","pushedAt":"2026-12-28T00:05:50Z","archived":false,"owner":{"login":"Qoyyuum","name":"Abdul Qoyyuum","type":"User","url":"https://github.com/Qoyyuum","location":"Brunei Darussalam","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOJC7m4Q","name":"drl-based-mapless-crowd-navigation-with-perceived-risk","nameWithOwner":"ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk","url":"https://github.com/ailabspace/drl-based-mapless-crowd-navigation-with-perceived-risk","description":"Deep Reinforcement Learning Based Crowd Navigation with Perceived Risk of the Moving Crowd for Mobile Robots","stars":96,"forks":8,"primaryLanguage":"Python","license":null,"createdAt":"2023-02-27T08:02:21Z","pushedAt":"2023-10-06T16:11:39Z","archived":false,"owner":{"login":"ailabspace","name":"AI Lab","type":"User","url":"https://github.com/ailabspace","location":"Robotic and Intelligent Systems Lab (ROBOLAB), School of Digital Science, Universiti Brunei Darussalam, Jalan Tungku Li…","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-28"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMDY2NTQxNjU=","name":"todo-app","nameWithOwner":"acyein/todo-app","url":"https://github.com/acyein/todo-app","description":"A to-do web app","stars":1,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2020-10-23T14:01:48Z","pushedAt":"2023-07-20T06:28:47Z","archived":false,"owner":{"login":"acyein","name":"Yein","type":"User","url":"https://github.com/acyein","location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOLAm8oA","name":"vue-expense-tracker","nameWithOwner":"acyein/vue-expense-tracker","url":"https://github.com/acyein/vue-expense-tracker","description":"Expense tracker built with Vue.js","stars":1,"forks":0,"primaryLanguage":"Vue","license":null,"createdAt":"2024-01-04T06:45:07Z","pushedAt":"2024-01-10T08:48:18Z","archived":false,"owner":{"login":"acyein","name":"Yein","type":"User","url":"https://github.com/acyein","location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "5056de496ff84a8c",
-"updatedAt": "2026-12-31T19:24:08.553Z",
+"contentHash": "1697610e3d87c18c",
+"updatedAt": "2026-12-31T21:33:49.735Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-31T19:24:08.553Z"
+"generatedAt": "2026-12-31T21:33:49.735Z"
 }

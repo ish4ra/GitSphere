@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/filedonkey"><img src="https://avatars.githubusercontent.com/u/206841003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filedonkey"><b>FileDonkey</b></a><br><sub>&#64;filedonkey</sub></td>
-<td align="right"><b>2,381</b></td>
+<td align="right"><b>2,382</b></td>
 <td align="right">1</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -840,8 +840,8 @@
 | 206 | [Sergeant](https://github.com/Sergeant4) <sub>&#64;Sergeant4</sub> | **203** | 194 | <sub>Ukraine</sub> |
 | 207 | [Denys Otrishko](https://github.com/lundibundi) <sub>&#64;lundibundi</sub> | **203** | 48 | <sub>Kyiv, Ukraine</sub> |
 | 208 | [Vitaliy Stoliarov](https://github.com/Ni55aN) <sub>&#64;Ni55aN</sub> | **202** | 36 | <sub>Kharkiv, Ukraine</sub> |
-| 209 | [Vladyslav Skopenko](https://github.com/VladSkopenko) <sub>&#64;VladSkopenko</sub> | **200** | 85 | <sub>Odesa, Ukraine</sub> |
-| 210 | [Alex Dragokas](https://github.com/dragokas) <sub>&#64;dragokas</sub> | **200** | 71 | <sub>Ukraine</sub> |
+| 209 | [Alex Dragokas](https://github.com/dragokas) <sub>&#64;dragokas</sub> | **200** | 71 | <sub>Ukraine</sub> |
+| 210 | [Vladyslav Skopenko](https://github.com/VladSkopenko) <sub>&#64;VladSkopenko</sub> | **199** | 85 | <sub>Odesa, Ukraine</sub> |
 | 211 | [Dmytro Dumanskiy](https://github.com/doom369) <sub>&#64;doom369</sub> | **198** | 7 | <sub>Kyiv, Ukraine</sub> |
 | 212 | [Ruslan Shevchenko](https://github.com/rssh) <sub>&#64;rssh</sub> | **197** | 131 | <sub>Kiev, Ukraine</sub> |
 | 213 | [Yevhenii Chykalov](https://github.com/bloodybaker) <sub>&#64;bloodybaker</sub> | **197** | 47 | <sub>Ukraine</sub> |

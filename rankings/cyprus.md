@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/VizzleTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VizzleTF/luci-theme-footstrap"><b>VizzleTF/luci-theme-footstrap</b></a><br><sub>A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>367</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/yuhenobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuhenobi/awesome-product-manager"><b>yuhenobi/awesome-product-manager</b></a><br><sub>A curated list of awesome resources for product managers to learn and grow.</sub></td>
 <td align="right"><b>343</b></td>
-<td align="right">68</td>
+<td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>

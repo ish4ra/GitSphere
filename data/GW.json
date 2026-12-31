@@ -5,7 +5,7 @@
 "country": {"code":"GW","name":"Guinea-Bissau","slug":"guinea-bissau"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDgxMzA5OQ==","name":"dictionary-thesaurus","nameWithOwner":"nibblesoft/dictionary-thesaurus","url":"https://github.com/nibblesoft/dictionary-thesaurus","description":"Dictionary Thesaurus","stars":9,"forks":6,"primaryLanguage":null,"license":null,"createdAt":"2014-06-13T18:04:50Z","pushedAt":"2026-07-25T00:04:14Z","archived":false,"owner":{"login":"nibblesoft","name":"NibbleSoft","type":"Organization","url":"https://github.com/nibblesoft","location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNTY3MzEzOA==","name":"AzLyricsSharp","nameWithOwner":"nibblesoft/AzLyricsSharp","url":"https://github.com/nibblesoft/AzLyricsSharp","description":"Unofficial API for download lyrics from http://www.azlyrics.com","stars":4,"forks":1,"primaryLanguage":"C#","license":null,"createdAt":"2015-05-15T12:38:31Z","pushedAt":"2020-01-20T14:26:50Z","archived":false,"owner":{"login":"nibblesoft","name":"NibbleSoft","type":"Organization","url":"https://github.com/nibblesoft","location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLu_VCA","name":"42-lisboa","nameWithOwner":"Eduildo/42-lisboa","url":"https://github.com/Eduildo/42-lisboa","description":null,"stars":0,"forks":0,"primaryLanguage":"C","license":null,"createdAt":"2024-04-16T15:25:45Z","pushedAt":"2024-10-28T15:08:44Z","archived":false,"owner":{"login":"Eduildo","name":"eduildo","type":"User","url":"https://github.com/Eduildo","location":"Bissau, Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOKiNqGQ","name":"Design-Pattern","nameWithOwner":"Eduildo/Design-Pattern","url":"https://github.com/Eduildo/Design-Pattern","description":null,"stars":0,"forks":0,"primaryLanguage":"Java","license":null,"createdAt":"2023-10-19T00:29:07Z","pushedAt":"2023-12-03T00:07:55Z","archived":false,"owner":{"login":"Eduildo","name":"eduildo","type":"User","url":"https://github.com/Eduildo","location":"Bissau, Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "8e56c95fc8c0897d",
-"updatedAt": "2026-12-31T20:08:03.371Z",
+"contentHash": "23fd104c9f1897f5",
+"updatedAt": "2026-12-31T21:33:49.735Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-31T20:08:03.371Z"
+"generatedAt": "2026-12-31T21:33:49.735Z"
 }

@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Samirjon018"><img src="https://avatars.githubusercontent.com/u/315224858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samirjon018"><b>Sᴀᴍɪʀᴊᴏɴ</b></a><br><sub>&#64;Samirjon018</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">19</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/Dostonjon21"><img src="https://avatars.githubusercontent.com/u/191857958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dostonjon21"><b>Doston12</b></a><br><sub>&#64;Dostonjon21</sub></td>
-<td align="right"><b>185</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">30</td>
 <td><sub>Karshi,Uzbekistan</sub></td>
 </tr>

@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/andersonjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersonjoseph/jailed-agents"><b>andersonjoseph/jailed-agents</b></a><br><sub>Secure Nix sandbox for LLM agents</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">16</td>
 <td>Nix</td>
 </tr>
@@ -748,7 +748,7 @@
 | Rust | 2 | █▏ | 134 | #65 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #76 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▌ | 324 | #17 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
-| Nix | 1 | ▌ | 143 | #37 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
+| Nix | 1 | ▌ | 144 | #37 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
 | Pascal | 1 | ▌ | 121 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
 | Go | 1 | ▌ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
 | Ruby | 1 | ▌ | 73 | #71 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |

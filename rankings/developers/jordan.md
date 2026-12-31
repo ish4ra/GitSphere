@@ -675,9 +675,9 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/mohnoor94"><img src="https://avatars.githubusercontent.com/u/5633664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohnoor94"><b>Mohammad Noor Abu Khleif</b></a><br><sub>&#64;mohnoor94</sub></td>
+<td><a href="https://github.com/mohnoor94"><img src="https://avatars.githubusercontent.com/u/5633664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohnoor94"><b>Mohammad Noor Abu Khlaif</b></a><br><sub>&#64;mohnoor94</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>

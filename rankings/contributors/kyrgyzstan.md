@@ -593,21 +593,21 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/Abdulamitov-Mirbek"><img src="https://avatars.githubusercontent.com/u/240869106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulamitov-Mirbek"><b>Mirbek</b></a><br><sub>&#64;Abdulamitov-Mirbek · 5 followers</sub></td>
+<td align="right"><b>385</b></td>
+<td align="right">331</td>
+<td align="right">14</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/OxideDall"><img src="https://avatars.githubusercontent.com/u/37811433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OxideDall"><b>Oxide</b></a><br><sub>&#64;OxideDall · 10 followers</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">249</td>
 <td align="right">122</td>
 <td align="right">6</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/Abdulamitov-Mirbek"><img src="https://avatars.githubusercontent.com/u/240869106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdulamitov-Mirbek"><b>Mirbek</b></a><br><sub>&#64;Abdulamitov-Mirbek · 4 followers</sub></td>
-<td align="right"><b>384</b></td>
-<td align="right">331</td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">66</td>

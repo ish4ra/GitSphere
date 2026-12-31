@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/KalimeroMK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KalimeroMK/LaravelEcomm"><b>KalimeroMK/LaravelEcomm</b></a><br><sub>E-commerce website in laravel 13, modular patern development, docker setup</sub></td>
 <td align="right"><b>139</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>PHP</td>
 </tr>
 <tr>

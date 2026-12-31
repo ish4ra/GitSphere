@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/bley-gold"><img src="https://avatars.githubusercontent.com/u/136028346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bley-gold"><b>Blessings Mwale</b></a><br><sub>&#64;bley-gold</sub></td>
-<td align="right"><b>203</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">12</td>
 <td><sub>Pretoria, South Africa</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>198</b></td>
 <td align="right">18</td>
 <td><sub>Johannesburg</sub></td>
 </tr>
@@ -662,37 +662,37 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/ShaunSHamilton"><img src="https://avatars.githubusercontent.com/u/51722130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaunSHamilton"><b>Shaun Hamilton</b></a><br><sub>&#64;ShaunSHamilton</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">101</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">25</td>
+<td><sub>Cape Town</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/alchemyst"><img src="https://avatars.githubusercontent.com/u/236588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchemyst"><b>Carl Sandrock</b></a><br><sub>&#64;alchemyst</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">75</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/antoinevg"><img src="https://avatars.githubusercontent.com/u/44808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoinevg"><b>antoinevg</b></a><br><sub>&#64;antoinevg</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">75</td>
 <td><sub>Robertson, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/InitRoot"><img src="https://avatars.githubusercontent.com/u/954507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InitRoot"><b>InitRoot</b></a><br><sub>&#64;InitRoot</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">51</td>
 <td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">25</td>
-<td><sub>Cape Town</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/mathew-jones-za"><img src="https://avatars.githubusercontent.com/u/92756446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathew-jones-za"><b>Mathew Jones</b></a><br><sub>&#64;mathew-jones-za</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">6</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/akserg"><img src="https://avatars.githubusercontent.com/u/1400409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akserg"><b>akserg</b></a><br><sub>&#64;akserg</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">69</td>
 <td><sub>Cape Town, South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/dlodeprojuicer"><img src="https://avatars.githubusercontent.com/u/2291356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlodeprojuicer"><b>Simo Mafuxwana</b></a><br><sub>&#64;dlodeprojuicer</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">36</td>
-<td><sub>South Africa</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mathew Jones](https://github.com/mathew-jones-za) <sub>&#64;mathew-jones-za</sub> | **189** | 6 | <sub>South Africa</sub> |
+| 101 | [Simo Mafuxwana](https://github.com/dlodeprojuicer) <sub>&#64;dlodeprojuicer</sub> | **189** | 36 | <sub>South Africa</sub> |
 | 102 | [Mark Whitfeld](https://github.com/markwhitfeld) <sub>&#64;markwhitfeld</sub> | **185** | 37 | <sub>Durban, South Africa</sub> |
-| 103 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **182** | 78 | <sub>johannesburg</sub> |
-| 104 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **182** | 51 | <sub>South Africa</sub> |
+| 103 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **183** | 51 | <sub>South Africa</sub> |
+| 104 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **182** | 78 | <sub>johannesburg</sub> |
 | 105 | [IT varsity](https://github.com/itvarsity) <sub>&#64;itvarsity</sub> | **180** | 11 | <sub>Durban, South Africa</sub> |
 | 106 | [Ako Atem](https://github.com/Akoatem) <sub>&#64;Akoatem</sub> | **178** | 80 | <sub>Cape Town</sub> |
 | 107 | [Johann Reyneke](https://github.com/Othello1111) <sub>&#64;Othello1111</sub> | **177** | 367 | <sub>South Africa</sub> |

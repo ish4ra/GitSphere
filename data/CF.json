@@ -5,7 +5,7 @@
 "country": {"code":"CF","name":"Central African Republic","slug":"central-african-republic"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":128,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":59,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":128,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":59,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTM5MDE5NDM=","name":"vue-element-ui-admin","nameWithOwner":"xusenlin/vue-element-ui-admin","url":"https://github.com/xusenlin/vue-element-ui-admin","description":":maple_leaf: 一个基于Vue 3(ScriptSetup) + TS + Vite + ElementPlus + Pinia + VueRouter + Axios的后台模板，做了目录结构的整理和常用方法的封装，开箱即用 :)","stars":475,"forks":114,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2018-10-20T12:11:16Z","pushedAt":"2023-11-11T13:10:44Z","archived":false,"owner":{"login":"xusenlin","name":"Selwyn","type":"User","url":"https://github.com/xusenlin","location":"HS","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMTE2MzkyNDg=","name":"marewood","nameWithOwner":"xusenlin/marewood","url":"https://github.com/xusenlin/marewood","description":"🌻marewood is an open source automatic packaging deployment tool for front-end","stars":228,"forks":31,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-09-29T09:35:45Z","pushedAt":"2026-04-10T05:50:24Z","archived":false,"owner":{"login":"xusenlin","name":"Selwyn","type":"User","url":"https://github.com/xusenlin","location":"HS","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-31"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDON1bSJQ","name":"ikoue-academy-react","nameWithOwner":"ikoueorg/ikoue-academy-react","url":"https://github.com/ikoueorg/ikoue-academy-react","description":"Codes de la formation React","stars":0,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-02-06T16:31:41Z","pushedAt":"2025-02-28T16:41:36Z","archived":false,"owner":{"login":"ikoueorg","name":"IKOUE","type":"Organization","url":"https://github.com/ikoueorg","location":"Central African Republic","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOQfQBcQ","name":"ikoue-academy-session-books","nameWithOwner":"ikoueorg/ikoue-academy-session-books","url":"https://github.com/ikoueorg/ikoue-academy-session-books","description":null,"stars":0,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-11-29T11:53:54Z","pushedAt":"2025-11-29T12:06:34Z","archived":false,"owner":{"login":"ikoueorg","name":"IKOUE","type":"Organization","url":"https://github.com/ikoueorg","location":"Central African Republic","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "067cdf28618f6517",
-"updatedAt": "2026-12-31T19:24:08.553Z",
+"contentHash": "84c89ed504db6d58",
+"updatedAt": "2026-12-31T21:33:49.735Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-31T19:24:08.553Z"
+"generatedAt": "2026-12-31T21:33:49.735Z"
 }

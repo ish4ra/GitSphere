@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Zeko369"><img src="https://avatars.githubusercontent.com/u/3064377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeko369"><b>Fran Zekan</b></a><br><sub>&#64;Zeko369</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">184</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -747,7 +747,7 @@
 | 113 | [Aleksandar Topuzović](https://github.com/atopuzov) <sub>&#64;atopuzov</sub> | **88** | 181 | <sub>Zagreb, Croatia</sub> |
 | 114 | [Filip Sodić](https://github.com/sodic) <sub>&#64;sodic</sub> | **88** | 33 | <sub>Zagreb, Croatia</sub> |
 | 115 | [Lovro Zagar](https://github.com/lovrozagar) <sub>&#64;lovrozagar</sub> | **87** | 90 | <sub>Zagreb, Croatia</sub> |
-| 116 | [Mario Loncarek](https://github.com/marioloncarek) <sub>&#64;marioloncarek</sub> | **85** | 12 | <sub>Zagreb, Croatia</sub> |
+| 116 | [Mario Loncarek](https://github.com/marioloncarek) <sub>&#64;marioloncarek</sub> | **86** | 12 | <sub>Zagreb, Croatia</sub> |
 | 117 | [Dalibor Karlović](https://github.com/dkarlovi) <sub>&#64;dkarlovi</sub> | **83** | 118 | <sub>Zagreb, Croatia</sub> |
 | 118 | [Mathieu Dutour Sikiric](https://github.com/MathieuDutSik) <sub>&#64;MathieuDutSik</sub> | **81** | 87 | <sub>Zagreb</sub> |
 | 119 | [Robert Vaser](https://github.com/rvaser) <sub>&#64;rvaser</sub> | **81** | 13 | <sub>Croatia</sub> |

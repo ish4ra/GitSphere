@@ -985,16 +985,16 @@
 | 343 | [Kai-Hsiang Chou](https://github.com/s3131212) <sub>&#64;s3131212</sub> | **190** | 54 | <sub>Taipei, Taiwan</sub> |
 | 344 | [林博仁 Buo-ren Lin](https://github.com/brlin-tw) <sub>&#64;brlin-tw</sub> | **189** | 667 | <sub>Taiwan</sub> |
 | 345 | [Koan-Sin Tan](https://github.com/freedomtan) <sub>&#64;freedomtan</sub> | **189** | 101 | <sub>Hsinchu, Taiwan</sub> |
-| 346 | [HearSilent](https://github.com/hearsilent) <sub>&#64;hearsilent</sub> | **188** | 241 | <sub>Taipei, Taiwan</sub> |
-| 347 | [Hans Chiu](https://github.com/chiuhans111) <sub>&#64;chiuhans111</sub> | **188** | 64 | <sub>Taipei</sub> |
-| 348 | [日下部 詩](https://github.com/KusakabeShi) <sub>&#64;KusakabeShi</sub> | **188** | 56 | <sub>Taiwan</sub> |
-| 349 | [lulalala](https://github.com/lulalala) <sub>&#64;lulalala</sub> | **187** | 118 | <sub>Taiwan</sub> |
+| 346 | [Hans Chiu](https://github.com/chiuhans111) <sub>&#64;chiuhans111</sub> | **188** | 64 | <sub>Taipei</sub> |
+| 347 | [日下部 詩](https://github.com/KusakabeShi) <sub>&#64;KusakabeShi</sub> | **188** | 56 | <sub>Taiwan</sub> |
+| 348 | [HearSilent](https://github.com/hearsilent) <sub>&#64;hearsilent</sub> | **187** | 241 | <sub>Taipei, Taiwan</sub> |
+| 349 | [lulalala](https://github.com/lulalala) <sub>&#64;lulalala</sub> | **187** | 119 | <sub>Taiwan</sub> |
 | 350 | [JingShing](https://github.com/JingShing) <sub>&#64;JingShing</sub> | **187** | 44 | <sub>Taiwan</sub> |
 | 351 | [Guillaume Chereau](https://github.com/guillaumechereau) <sub>&#64;guillaumechereau</sub> | **187** | 14 | <sub>Taipei, Taiwan</sub> |
 | 352 | [WeiWei](https://github.com/WeiYun0912) <sub>&#64;WeiYun0912</sub> | **186** | 150 | <sub>Kaohsiung, TW</sub> |
-| 353 | [Youjun Yu(余佑駿)](https://github.com/littlefish0331) <sub>&#64;littlefish0331</sub> | **185** | 53 | <sub>Taiwan, Taipei</sub> |
-| 354 | [whats2000](https://github.com/whats2000) <sub>&#64;whats2000</sub> | **184** | 150 | <sub>Taiwan</sub> |
-| 355 | [Mose](https://github.com/mose) <sub>&#64;mose</sub> | **183** | 137 | <sub>Taipei, Taiwan</sub> |
+| 353 | [whats2000](https://github.com/whats2000) <sub>&#64;whats2000</sub> | **186** | 150 | <sub>Taiwan</sub> |
+| 354 | [Youjun Yu(余佑駿)](https://github.com/littlefish0331) <sub>&#64;littlefish0331</sub> | **185** | 53 | <sub>Taiwan, Taipei</sub> |
+| 355 | [Mose](https://github.com/mose) <sub>&#64;mose</sub> | **184** | 137 | <sub>Taipei, Taiwan</sub> |
 | 356 | [Tai An Su](https://github.com/taiansu) <sub>&#64;taiansu</sub> | **183** | 91 | <sub>Taiwan</sub> |
 | 357 | [WeiYuan](https://github.com/v123582) <sub>&#64;v123582</sub> | **183** | 84 | <sub>Taiwan</sub> |
 | 358 | [Alan Li](https://github.com/lebr0nli) <sub>&#64;lebr0nli</sub> | **183** | 54 | <sub>Taiwan</sub> |

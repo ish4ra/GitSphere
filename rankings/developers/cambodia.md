@@ -1418,9 +1418,9 @@
 | 760 | [vanthorng](https://github.com/vanthorng) <sub>&#64;vanthorng</sub> | **7** | 82 | <sub>Siem Reap</sub> |
 | 761 | [Vert San](https://github.com/vertsan) <sub>&#64;vertsan</sub> | **7** | 72 | <sub>Cambodia</sub> |
 | 762 | [Phea Dalen](https://github.com/Dear0001) <sub>&#64;Dear0001</sub> | **7** | 71 | <sub>St. Keo Chenda, Sangkat Chroy C…</sub> |
-| 763 | [Seang Darong](https://github.com/seangDarong) <sub>&#64;seangDarong</sub> | **7** | 69 | <sub>Cambodia</sub> |
-| 764 | [EM POV DEV](https://github.com/empovdev) <sub>&#64;empovdev</sub> | **7** | 68 | <sub>Cambodia</sub> |
-| 765 | [Chanthoeun Kim](https://github.com/Chanthoeun) <sub>&#64;Chanthoeun</sub> | **7** | 67 | <sub>Phnom Penh, Cambodia</sub> |
+| 763 | [Chanthoeun Kim](https://github.com/Chanthoeun) <sub>&#64;Chanthoeun</sub> | **7** | 69 | <sub>Phnom Penh, Cambodia</sub> |
+| 764 | [Seang Darong](https://github.com/seangDarong) <sub>&#64;seangDarong</sub> | **7** | 69 | <sub>Cambodia</sub> |
+| 765 | [EM POV DEV](https://github.com/empovdev) <sub>&#64;empovdev</sub> | **7** | 68 | <sub>Cambodia</sub> |
 | 766 | [Kea Meng](https://github.com/KeaMeng-ING) <sub>&#64;KeaMeng-ING</sub> | **7** | 67 | <sub>Phnom Penh</sub> |
 | 767 | [Yoeurn Yan](https://github.com/Alujack) <sub>&#64;Alujack</sub> | **7** | 66 | <sub>Cambodia</sub> |
 | 768 | [Chheng Bunheang](https://github.com/Bunheang360) <sub>&#64;Bunheang360</sub> | **7** | 65 | <sub>Phnom Penh</sub> |

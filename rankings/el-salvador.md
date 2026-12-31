@@ -514,129 +514,129 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/iOSStore"><b>WindySha/iOSStore</b></a><br><sub>Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a FairPlay authorization,…</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">18</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/songron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/songron/weblog"><b>songron/weblog</b></a><br><sub>A simple blog system written in Flask.</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">104</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/playgo"><b>huytd/playgo</b></a><br><sub>:ghost: a real playful Golang Playground</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">17</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/node-online-game-template"><b>huytd/node-online-game-template</b></a> <sub>archived</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/XSkinLoader"><b>WindySha/XSkinLoader</b></a><br><sub>侵入性最低，功能强大的Android换肤框架XSkinLoader</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">38</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Poros"><b>WindySha/Poros</b></a><br><sub>This is a dynamic instrumentation tool that can inject xposed module into any appliation on rooted Android devices.</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">40</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-api-example"><b>leosuncin/nest-api-example</b></a><br><sub>Example of an Restful API with Nest.js and TypeORM</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/bitgetwallet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitgetwallet/download"><b>bitgetwallet/download</b></a><br><sub>Bitget Wallet Logos</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">68</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/saulhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulhdev/ZimLX"><b>saulhdev/ZimLX</b></a> <sub>archived</sub><br><sub>Open Source and free launcher for Android</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">26</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/elastic-docker"><b>xeraa/elastic-docker</b></a><br><sub>Development setups for Elasticsearch and Kibana with docker-compose</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">16</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/hherzl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hherzl/EntityFrameworkCoreForTheEnterprise"><b>hherzl/EntityFrameworkCoreForTheEnterprise</b></a><br><sub>Entity Framework Core 2 for the Enterprise</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">89</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/webtorrent-share"><b>binux/webtorrent-share</b></a><br><sub>share files via webtorrent</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/NewWorldComingSoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NewWorldComingSoon/llvm-msvc-build"><b>NewWorldComingSoon/llvm-msvc-build</b></a><br><sub>This project migrated to https://github.com/backengineering/llvm-msvc</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">12</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/bio-forge"><b>TKanX/bio-forge</b></a><br><sub>A high-performance, pure Rust toolkit for standardizing and preparing biomolecular systems (proteins &amp; nucleic acids).…</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/opentable"><b>sosedoff/opentable</b></a> <sub>archived</sub><br><sub>Unofficial OpenTable API</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">37</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/insta.js"><b>Androz2091/insta.js</b></a><br><sub>💬 Object-oriented library for sending and receiving messages via Instagram</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/iOSStore"><b>WindySha/iOSStore</b></a><br><sub>Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a FairPlay authorization,…</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">16</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -742,7 +742,7 @@
 | Go | 5 | ███▍ | 11k | #2 <a href="https://github.com/sosedoff/pgweb">sosedoff/pgweb</a> |
 | Swift | 4 | ██▋ | 1.7k | #22 <a href="https://github.com/honghaoz/Ji">honghaoz/Ji</a> |
 | C | 3 | ██ | 4.9k | #8 <a href="https://github.com/mvp/uhubctl">mvp/uhubctl</a> |
-| C++ | 3 | ██ | 1.4k | #14 <a href="https://github.com/WindySha/WinDroid">WindySha/WinDroid</a> |
+| C++ | 3 | ██ | 1.5k | #14 <a href="https://github.com/WindySha/WinDroid">WindySha/WinDroid</a> |
 | HTML | 3 | ██ | 1.4k | #20 <a href="https://github.com/mars/heroku-cra-node">mars/heroku-cra-node</a> |
 | C# | 3 | ██ | 769 | #43 <a href="https://github.com/jesseward/jellyfin-plugin-lastfm">jesseward/jellyfin-plugin-lastfm</a> |
 | Shell | 2 | █▍ | 3.4k | #6 <a href="https://github.com/mars/create-react-app-buildpack">mars/create-react-app-buildpack</a> |

@@ -5,10 +5,10 @@
 "country": {"code":"BI","name":"Burundi","slug":"burundi"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":694,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":33,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":694,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":21,"terms":33,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjU3Mzk4NTMw","login":"JovinMtl","name":"Nsanzumukiza Thierry","url":"https://github.com/JovinMtl","avatarUrl":"https://avatars.githubusercontent.com/u/57398530?s=80&v=4","followers":364,"publicRepos":34,"location":"Bujumbura, Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":2,"id":"U_kgDOBX1H9g","login":"liberatricebaizer","name":"liberatrice bayizere","url":"https://github.com/liberatricebaizer","avatarUrl":"https://avatars.githubusercontent.com/u/92096502?s=80&v=4","followers":198,"publicRepos":19,"location":"Bujumbura Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":2,"id":"U_kgDOBX1H9g","login":"liberatricebaizer","name":"liberatrice bayizere","url":"https://github.com/liberatricebaizer","avatarUrl":"https://avatars.githubusercontent.com/u/92096502?s=80&v=4","followers":198,"publicRepos":19,"location":"Bujumbura Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":3,"id":"MDQ6VXNlcjI5MDM1NzU5","login":"gatarelib","name":"Gatare Libère","url":"https://github.com/gatarelib","avatarUrl":"https://avatars.githubusercontent.com/u/29035759?s=80&v=4","followers":149,"publicRepos":555,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":4,"id":"U_kgDOBX8kRA","login":"EddyKubwimana","name":"Eddy Kubwimana","url":"https://github.com/EddyKubwimana","avatarUrl":"https://avatars.githubusercontent.com/u/92218436?s=80&v=4","followers":132,"publicRepos":96,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":5,"id":"MDQ6VXNlcjQzNzIyODE1","login":"muco-rolle","name":"Trésor Muco","url":"https://github.com/muco-rolle","avatarUrl":"https://avatars.githubusercontent.com/u/43722815?s=80&v=4","followers":100,"publicRepos":152,"location":"Bujumbura, Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -702,8 +702,8 @@
   {"rank":693,"id":"MDQ6VXNlcjg2MzQxMzYx","login":"Zebulonkuzo","name":"Zebulon KUZORYIMANA","url":"https://github.com/Zebulonkuzo","avatarUrl":"https://avatars.githubusercontent.com/u/86341361?s=80&v=4","followers":0,"publicRepos":0,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":694,"id":"U_kgDOBjEqSw","login":"ZEREFsky","name":"Mary Sanek","url":"https://github.com/ZEREFsky","avatarUrl":"https://avatars.githubusercontent.com/u/103885387?s=80&v=4","followers":0,"publicRepos":0,"location":"Bubanza","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "ffd5252bd78457da",
-"updatedAt": "2026-12-31T20:08:03.371Z",
+"contentHash": "daf42be5aa19d03b",
+"updatedAt": "2026-12-31T21:33:49.735Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T20:08:03.371Z"
+"generatedAt": "2026-12-31T21:33:49.735Z"
 }
