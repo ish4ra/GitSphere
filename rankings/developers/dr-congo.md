@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/hktom"><img src="https://avatars.githubusercontent.com/u/26512879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hktom"><b>Tom Hikari</b></a><br><sub>&#64;hktom</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">63</td>
 <td><sub>Congo Kinshasa</sub></td>
 </tr>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/DestinBir"><img src="https://avatars.githubusercontent.com/u/113047575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DestinBir"><b>Biringanine Destin</b></a><br><sub>&#64;DestinBir</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">51</td>
+<td align="right">54</td>
 <td><sub>Congo Kinshasa</sub></td>
 </tr>
 <tr>

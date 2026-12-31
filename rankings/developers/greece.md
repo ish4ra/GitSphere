@@ -751,7 +751,7 @@
 | 117 | [Giorgos Logiotatidis](https://github.com/glogiotatidis) <sub>&#64;glogiotatidis</sub> | **178** | 338 | <sub>Athens, Greece</sub> |
 | 118 | [Manos Pitsidianakis](https://github.com/epilys) <sub>&#64;epilys</sub> | **178** | 95 | <sub>Athens, Greece</sub> |
 | 119 | [Thodoris Greasidis](https://github.com/thgreasi) <sub>&#64;thgreasi</sub> | **176** | 73 | <sub>Greece</sub> |
-| 120 | [Serafeim Papastefanos](https://github.com/spapas) <sub>&#64;spapas</sub> | **175** | 216 | <sub>Athens, Greece</sub> |
+| 120 | [Serafeim Papastefanos](https://github.com/spapas) <sub>&#64;spapas</sub> | **175** | 217 | <sub>Athens, Greece</sub> |
 | 121 | [John Torakis](https://github.com/operatorequals) <sub>&#64;operatorequals</sub> | **175** | 53 | <sub>Greece</sub> |
 | 122 | [Mathieu Boespflug](https://github.com/mboes) <sub>&#64;mboes</sub> | **173** | 27 | <sub>Athens, Greece</sub> |
 | 123 | [Iannis Zannos](https://github.com/iani) <sub>&#64;iani</sub> | **172** | 250 | <sub>Corfu, Greece</sub> |

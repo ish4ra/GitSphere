@@ -1156,28 +1156,28 @@
 | 312 | [Fabrizio Capolini](https://github.com/fcapolini) <sub>&#64;fcapolini</sub> | **40** | 17 | 1 | 0 | 15 |
 | 313 | [IbenPawlu](https://github.com/IbenPawlu) <sub>&#64;IbenPawlu</sub> | **39** | 38 | 0 | 0 | 0 |
 | 314 | [Joel Colmenares](https://github.com/jkhin) <sub>&#64;jkhin</sub> | **39** | 36 | 3 | 0 | 0 |
-| 315 | [Johan Torres](https://github.com/johantocu) <sub>&#64;johantocu</sub> | **39** | 33 | 0 | 0 | 0 |
-| 316 | [Gabriel Caruana](https://github.com/Gabb1995) <sub>&#64;Gabb1995</sub> | **39** | 20 | 7 | 1 | 9 |
-| 317 | [Valentine Ozoigboanugo](https://github.com/Valenteeno) <sub>&#64;Valenteeno</sub> | **39** | 20 | 1 | 0 | 0 |
-| 318 | [Peter Mottram](https://github.com/SysPete) <sub>&#64;SysPete</sub> | **39** | 18 | 7 | 3 | 9 |
-| 319 | [Godspower Odion Owie](https://github.com/Godspower12-svg) <sub>&#64;Godspower12-svg</sub> | **38** | 33 | 0 | 0 | 0 |
-| 320 | [Akhil Anil](https://github.com/akhil-anil-fp) <sub>&#64;akhil-anil-fp</sub> | **38** | 31 | 5 | 1 | 0 |
-| 321 | [Isaac Mercieca](https://github.com/isaac-mercieca) <sub>&#64;isaac-mercieca</sub> | **38** | 17 | 18 | 0 | 3 |
-| 322 | [Kaja](https://github.com/LOADGAlAXX) <sub>&#64;LOADGAlAXX</sub> | **37** | 35 | 0 | 0 | 0 |
-| 323 | [Etienne Galea](https://github.com/etiennegalea) <sub>&#64;etiennegalea</sub> | **37** | 33 | 0 | 0 | 1 |
-| 324 | [Noel Farrugia](https://github.com/noelatmerqury) <sub>&#64;noelatmerqury</sub> | **37** | 29 | 0 | 7 | 1 |
-| 325 | [Alan C Bonnici](https://github.com/chribonn) <sub>&#64;chribonn</sub> | **37** | 28 | 4 | 0 | 0 |
-| 326 | [Jean Paul Fenech](https://github.com/JPFENECH2006) <sub>&#64;JPFENECH2006</sub> | **37** | 28 | 0 | 0 | 0 |
-| 327 | [Andrei Saliba](https://github.com/AndreiSaliba) <sub>&#64;AndreiSaliba</sub> | **36** | 35 | 0 | 0 | 0 |
-| 328 | [Gianmarco Alberti](https://github.com/gianmarcoalberti) <sub>&#64;gianmarcoalberti</sub> | **36** | 33 | 0 | 0 | 0 |
-| 329 | [Kenny](https://github.com/KennySB-dev) <sub>&#64;KennySB-dev</sub> | **36** | 33 | 0 | 0 | 0 |
-| 330 | [Cedric Debattista](https://github.com/cedricdebattista) <sub>&#64;cedricdebattista</sub> | **36** | 33 | 0 | 0 | 0 |
-| 331 | [Keith Fenech](https://github.com/taspanja) <sub>&#64;taspanja</sub> | **36** | 0 | 30 | 0 | 6 |
-| 332 | [Sebastian Hammer](https://github.com/birb97) <sub>&#64;birb97</sub> | **35** | 34 | 0 | 0 | 0 |
-| 333 | [Malcolm Grech](https://github.com/gostFish) <sub>&#64;gostFish</sub> | **35** | 34 | 0 | 0 | 0 |
-| 334 | [IonutRaducu](https://github.com/ionnuthub) <sub>&#64;ionnuthub</sub> | **35** | 23 | 8 | 0 | 0 |
-| 335 | [Alain Béarez](https://github.com/Alain-Bearez) <sub>&#64;Alain-Bearez</sub> | **34** | 30 | 4 | 0 | 0 |
-| 336 | [Mert Çalışkanyürek](https://github.com/mertcaliskanyurek) <sub>&#64;mertcaliskanyurek</sub> | **34** | 30 | 0 | 1 | 0 |
+| 315 | [Mert Çalışkanyürek](https://github.com/mertcaliskanyurek) <sub>&#64;mertcaliskanyurek</sub> | **39** | 34 | 0 | 1 | 0 |
+| 316 | [Johan Torres](https://github.com/johantocu) <sub>&#64;johantocu</sub> | **39** | 33 | 0 | 0 | 0 |
+| 317 | [Gabriel Caruana](https://github.com/Gabb1995) <sub>&#64;Gabb1995</sub> | **39** | 20 | 7 | 1 | 9 |
+| 318 | [Valentine Ozoigboanugo](https://github.com/Valenteeno) <sub>&#64;Valenteeno</sub> | **39** | 20 | 1 | 0 | 0 |
+| 319 | [Peter Mottram](https://github.com/SysPete) <sub>&#64;SysPete</sub> | **39** | 18 | 7 | 3 | 9 |
+| 320 | [Godspower Odion Owie](https://github.com/Godspower12-svg) <sub>&#64;Godspower12-svg</sub> | **38** | 33 | 0 | 0 | 0 |
+| 321 | [Akhil Anil](https://github.com/akhil-anil-fp) <sub>&#64;akhil-anil-fp</sub> | **38** | 31 | 5 | 1 | 0 |
+| 322 | [Isaac Mercieca](https://github.com/isaac-mercieca) <sub>&#64;isaac-mercieca</sub> | **38** | 17 | 18 | 0 | 3 |
+| 323 | [Kaja](https://github.com/LOADGAlAXX) <sub>&#64;LOADGAlAXX</sub> | **37** | 35 | 0 | 0 | 0 |
+| 324 | [Etienne Galea](https://github.com/etiennegalea) <sub>&#64;etiennegalea</sub> | **37** | 33 | 0 | 0 | 1 |
+| 325 | [Noel Farrugia](https://github.com/noelatmerqury) <sub>&#64;noelatmerqury</sub> | **37** | 29 | 0 | 7 | 1 |
+| 326 | [Alan C Bonnici](https://github.com/chribonn) <sub>&#64;chribonn</sub> | **37** | 28 | 4 | 0 | 0 |
+| 327 | [Jean Paul Fenech](https://github.com/JPFENECH2006) <sub>&#64;JPFENECH2006</sub> | **37** | 28 | 0 | 0 | 0 |
+| 328 | [Andrei Saliba](https://github.com/AndreiSaliba) <sub>&#64;AndreiSaliba</sub> | **36** | 35 | 0 | 0 | 0 |
+| 329 | [Gianmarco Alberti](https://github.com/gianmarcoalberti) <sub>&#64;gianmarcoalberti</sub> | **36** | 33 | 0 | 0 | 0 |
+| 330 | [Kenny](https://github.com/KennySB-dev) <sub>&#64;KennySB-dev</sub> | **36** | 33 | 0 | 0 | 0 |
+| 331 | [Cedric Debattista](https://github.com/cedricdebattista) <sub>&#64;cedricdebattista</sub> | **36** | 33 | 0 | 0 | 0 |
+| 332 | [Keith Fenech](https://github.com/taspanja) <sub>&#64;taspanja</sub> | **36** | 0 | 30 | 0 | 6 |
+| 333 | [Sebastian Hammer](https://github.com/birb97) <sub>&#64;birb97</sub> | **35** | 34 | 0 | 0 | 0 |
+| 334 | [Malcolm Grech](https://github.com/gostFish) <sub>&#64;gostFish</sub> | **35** | 34 | 0 | 0 | 0 |
+| 335 | [IonutRaducu](https://github.com/ionnuthub) <sub>&#64;ionnuthub</sub> | **35** | 23 | 8 | 0 | 0 |
+| 336 | [Alain Béarez](https://github.com/Alain-Bearez) <sub>&#64;Alain-Bearez</sub> | **34** | 30 | 4 | 0 | 0 |
 | 337 | [Matthew Theuma](https://github.com/mtheuma-cmd) <sub>&#64;mtheuma-cmd</sub> | **34** | 30 | 1 | 0 | 0 |
 | 338 | [Samuel Sammut](https://github.com/SamuelSam2005) <sub>&#64;SamuelSam2005</sub> | **34** | 29 | 0 | 0 | 0 |
 | 339 | [M O N T A S E R](https://github.com/Montaser-Taher) <sub>&#64;Montaser-Taher</sub> | **34** | 27 | 5 | 0 | 0 |

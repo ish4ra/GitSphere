@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 569</sub></a> | <a href="./contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lesotho.md">👥<br><sub>Developers</sub><br><sub>🟢 573</sub></a> | <a href="./contributors/lesotho.md">🔥<br><sub>Contributors</sub><br><sub>🟡 229</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/gfdfgdfdsfd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gfdfgdfdsfd/python-pentest-learning"><b>gfdfgdfdsfd/python-pentest-learning</b></a><br><sub>Practical Python learning path for penetration testing - from scratch to advanced</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/hitman1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitman1c/AeroMail"><b>hitman1c/AeroMail</b></a><br><sub>AI-powered email client in Python with smart email generation, scheduling, analytics and professional templates.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/hitman1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitman1c/Africa-Code-Academy-Builders"><b>hitman1c/Africa-Code-Academy-Builders</b></a><br><sub>Community of developers learning, collaborating and building impactful tech together.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/hitman1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitman1c/Hello-ACA-Github"><b>hitman1c/Hello-ACA-Github</b></a><br><sub>Hello ACA – My first Git and GitHub practice repository for CI/CD exercises.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/JanVanYaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanVanYaku/CS3520---Computer-Organisation-and-Architecture-I-Assignment-1---Reversible-Prime-Squares"><b>JanVanYaku/CS3520---Computer-Organisation-and-Architecture-I-Assignment-1---Reversible-Prime-Squares</b></a><br><sub>Reversible Prime Squares</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/JanVanYaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JanVanYaku/menu_wordlist_generator"><b>JanVanYaku/menu&#95;wordlist&#95;generator</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Jonejabari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jonejabari/Jonejabari"><b>Jonejabari/Jonejabari</b></a><br><sub>My personal repository</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/JusticeNtoi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JusticeNtoi/School-Management-Dashboard"><b>JusticeNtoi/School-Management-Dashboard</b></a><br><sub>A multi-role-based school management dashboard built with Next.js. This system supports role-specific access for admini…</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,10 +733,10 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 56 | #2 <a href="https://github.com/ramoletane/real_estate">ramoletane/real&#95;estate</a> |
-| No language detected | 17 | ███████▏ | 24 | #10 <a href="https://github.com/KaaraOpCode/Health-Outpatient-Records">KaaraOpCode/Health-Outpatient-Records</a> |
+| No language detected | 18 | ███████▋ | 25 | #10 <a href="https://github.com/KaaraOpCode/Health-Outpatient-Records">KaaraOpCode/Health-Outpatient-Records</a> |
 | JavaScript | 13 | █████▌ | 22 | #3 <a href="https://github.com/letele/playing-cards">letele/playing-cards</a> |
 | HTML | 8 | ███▍ | 10 | #14 <a href="https://github.com/LeetoMotloheloaJoseph40/LIMO-ThePark">LeetoMotloheloaJoseph40/LIMO-ThePark</a> |
-| TypeScript | 7 | ███ | 19 | #5 <a href="https://github.com/ntholi/fivedays-prototype">ntholi/fivedays-prototype</a> |
+| TypeScript | 6 | ██▌ | 18 | #5 <a href="https://github.com/ntholi/fivedays-prototype">ntholi/fivedays-prototype</a> |
 | PHP | 4 | █▋ | 10 | #12 <a href="https://github.com/LomNtetha/Online-Electronics">LomNtetha/Online-Electronics</a> |
 | Go | 3 | █▎ | 388 | #1 <a href="https://github.com/tshakalekholoane/bat">tshakalekholoane/bat</a> |
 | Dart | 3 | █▎ | 8 | #13 <a href="https://github.com/KNkoe/Tourist-personal-assistant-app">KNkoe/Tourist-personal-assistant-app</a> |

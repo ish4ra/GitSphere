@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobianakondra"><b>Richard D.</b></a><br><sub>&#64;tobianakondra · 102 followers</sub></td>
+<td align="right"><b>746</b></td>
+<td align="right">674</td>
+<td align="right">38</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/moustaphandiaye22"><img src="https://avatars.githubusercontent.com/u/80009078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustaphandiaye22"><b>moustapha ndiaye</b></a><br><sub>&#64;moustaphandiaye22 · 3 followers</sub></td>
 <td align="right"><b>709</b></td>
 <td align="right">628</td>
@@ -403,22 +412,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/binetouwahab"><img src="https://avatars.githubusercontent.com/u/108529198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/binetouwahab"><b>Aminatou Binetou Wahab NDIAYE</b></a><br><sub>&#64;binetouwahab · 14 followers</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">669</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobianakondra"><b>Richard D.</b></a><br><sub>&#64;tobianakondra · 102 followers</sub></td>
-<td align="right"><b>681</b></td>
-<td align="right">628</td>
-<td align="right">22</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">45</td>

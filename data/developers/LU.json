@@ -29,7 +29,7 @@
   {"rank":20,"id":"MDQ6VXNlcjY3MDYwNzU=","login":"l4rz","name":"Mike K.","url":"https://github.com/l4rz","avatarUrl":"https://avatars.githubusercontent.com/u/6706075?s=80&v=4","followers":197,"publicRepos":27,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":21,"id":"MDQ6VXNlcjMxNTQ4NzE=","login":"bwoebi","name":"Bob Weinand","url":"https://github.com/bwoebi","avatarUrl":"https://avatars.githubusercontent.com/u/3154871?s=80&v=4","followers":191,"publicRepos":51,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":22,"id":"MDQ6VXNlcjI1Mzg4ODQx","login":"AshF0x","name":"Peer Heinen","url":"https://github.com/AshF0x","avatarUrl":"https://avatars.githubusercontent.com/u/25388841?s=80&v=4","followers":184,"publicRepos":23,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
-  {"rank":23,"id":"MDQ6VXNlcjQ1NDI2NzI=","login":"Likita","name":"Vasilika Klimova","url":"https://github.com/Likita","avatarUrl":"https://avatars.githubusercontent.com/u/4542672?s=80&v=4","followers":176,"publicRepos":29,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
+  {"rank":23,"id":"MDQ6VXNlcjQ1NDI2NzI=","login":"Likita","name":"Vasilika Klimova","url":"https://github.com/Likita","avatarUrl":"https://avatars.githubusercontent.com/u/4542672?s=80&v=4","followers":176,"publicRepos":29,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":24,"id":"MDQ6VXNlcjQzNDAxNTk1","login":"boringthegod","name":"Pierre","url":"https://github.com/boringthegod","avatarUrl":"https://avatars.githubusercontent.com/u/43401595?s=80&v=4","followers":160,"publicRepos":18,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":25,"id":"MDQ6VXNlcjQwNTMwOTI=","login":"tinesoft","name":"Tine Kondo","url":"https://github.com/tinesoft","avatarUrl":"https://avatars.githubusercontent.com/u/4053092?s=80&v=4","followers":150,"publicRepos":86,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":26,"id":"MDQ6VXNlcjQzMjA4MjMy","login":"dbarzin","name":"Didier Barzin","url":"https://github.com/dbarzin","avatarUrl":"https://avatars.githubusercontent.com/u/43208232?s=80&v=4","followers":149,"publicRepos":16,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjIzMTk2MDY5","login":"jannik-kraemer","name":"Jannik Krämer","url":"https://github.com/jannik-kraemer","avatarUrl":"https://avatars.githubusercontent.com/u/23196069?s=80&v=4","followers":5,"publicRepos":11,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"},
   {"rank":1000,"id":"MDQ6VXNlcjQ2ODcyODMz","login":"kevin-it237","name":"Abel Kevin Ngaleu","url":"https://github.com/kevin-it237","avatarUrl":"https://avatars.githubusercontent.com/u/46872833?s=80&v=4","followers":5,"publicRepos":11,"location":"Luxembourg","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "23408853057a4164",
-"updatedAt": "2026-12-31T21:33:49.735Z",
+"contentHash": "bdb821b020a32191",
+"updatedAt": "2026-12-31T22:18:35.593Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T21:33:49.735Z"
+"generatedAt": "2026-12-31T22:18:35.593Z"
 }

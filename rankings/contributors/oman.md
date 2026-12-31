@@ -1110,9 +1110,9 @@
 | 266 | [Nasr Al-Rahbi](https://github.com/abom-me) <sub>&#64;abom-me</sub> | **70** | 69 | 0 | 0 | 1 |
 | 267 | [Qais Al-Aamri](https://github.com/Qais987) <sub>&#64;Qais987</sub> | **70** | 47 | 0 | 0 | 0 |
 | 268 | [Johar Abbas](https://github.com/syedjoharabbas) <sub>&#64;syedjoharabbas</sub> | **69** | 67 | 1 | 0 | 0 |
-| 269 | [Tariq AL Harrasi](https://github.com/0xT4riq) <sub>&#64;0xT4riq</sub> | **69** | 62 | 0 | 0 | 0 |
-| 270 | [AbdulGafar Olamide Ajao](https://github.com/Horlamedhey) <sub>&#64;Horlamedhey</sub> | **69** | 49 | 16 | 2 | 0 |
-| 271 | [yussufzidan](https://github.com/yussufzidan) <sub>&#64;yussufzidan</sub> | **68** | 63 | 0 | 0 | 1 |
+| 269 | [AbdulGafar Olamide Ajao](https://github.com/Horlamedhey) <sub>&#64;Horlamedhey</sub> | **69** | 49 | 16 | 2 | 0 |
+| 270 | [yussufzidan](https://github.com/yussufzidan) <sub>&#64;yussufzidan</sub> | **68** | 63 | 0 | 0 | 1 |
+| 271 | [Tariq AL Harrasi](https://github.com/0xT4riq) <sub>&#64;0xT4riq</sub> | **68** | 61 | 0 | 0 | 0 |
 | 272 | [Mahan Zendedel DH](https://github.com/Mahanmmi) <sub>&#64;Mahanmmi</sub> | **68** | 53 | 8 | 0 | 1 |
 | 273 | [Shozab Sohail](https://github.com/ShozabSHK10) <sub>&#64;ShozabSHK10</sub> | **67** | 66 | 0 | 0 | 0 |
 | 274 | [Arabian Developer](https://github.com/ArabianDeveloper) <sub>&#64;ArabianDeveloper</sub> | **67** | 56 | 0 | 0 | 0 |
@@ -1162,9 +1162,9 @@
 | 318 | [mohammad mahdikhani](https://github.com/mohammad-mahdikhani) <sub>&#64;mohammad-mahdikhani</sub> | **51** | 1 | 49 | 0 | 0 |
 | 319 | [AbdulAhad-Rihal](https://github.com/AbdulAhad-Rihal) <sub>&#64;AbdulAhad-Rihal</sub> | **50** | 46 | 1 | 0 | 0 |
 | 320 | [Saqib Qamar](https://github.com/sqbqamar) <sub>&#64;sqbqamar</sub> | **50** | 43 | 0 | 0 | 0 |
-| 321 | [Dost Muhammad Shah](https://github.com/dmsherazi) <sub>&#64;dmsherazi</sub> | **50** | 33 | 3 | 0 | 2 |
-| 322 | [Maisa AlHashmi](https://github.com/Maisasul) <sub>&#64;Maisasul</sub> | **49** | 44 | 0 | 0 | 0 |
-| 323 | [kaltham11](https://github.com/kaltham11) <sub>&#64;kaltham11</sub> | **49** | 34 | 0 | 0 | 0 |
+| 321 | [kaltham11](https://github.com/kaltham11) <sub>&#64;kaltham11</sub> | **50** | 35 | 0 | 0 | 0 |
+| 322 | [Dost Muhammad Shah](https://github.com/dmsherazi) <sub>&#64;dmsherazi</sub> | **50** | 33 | 3 | 0 | 2 |
+| 323 | [Maisa AlHashmi](https://github.com/Maisasul) <sub>&#64;Maisasul</sub> | **49** | 44 | 0 | 0 | 0 |
 | 324 | [Omar Mahmoud](https://github.com/omarmahmoud00) <sub>&#64;omarmahmoud00</sub> | **49** | 33 | 6 | 0 | 0 |
 | 325 | [Fahad Al Maashani](https://github.com/Fahad-Al-Maashani) <sub>&#64;Fahad-Al-Maashani</sub> | **49** | 31 | 0 | 0 | 0 |
 | 326 | [Sarathkumar K](https://github.com/sarathalapad) <sub>&#64;sarathalapad</sub> | **49** | 30 | 0 | 0 | 0 |

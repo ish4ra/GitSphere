@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/cativo23"><img src="https://avatars.githubusercontent.com/u/29267136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cativo23"><b>Carlos Cativo</b></a><br><sub>&#64;cativo23 · 18 followers</sub></td>
-<td align="right"><b>6,293</b></td>
-<td align="right">4,989</td>
-<td align="right">1,029</td>
+<td align="right"><b>6,482</b></td>
+<td align="right">5,137</td>
+<td align="right">1,070</td>
 <td align="right">4</td>
 <td align="right">239</td>
 </tr>
@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/daiv05"><img src="https://avatars.githubusercontent.com/u/71719478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daiv05"><b>David Deras</b></a><br><sub>&#64;daiv05 · 9 followers</sub></td>
+<td align="right"><b>828</b></td>
+<td align="right">791</td>
+<td align="right">20</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/auguwu"><img src="https://avatars.githubusercontent.com/u/27751995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auguwu"><b>Chris (Noel)</b></a><br><sub>&#64;auguwu · 413 followers</sub></td>
 <td align="right"><b>812</b></td>
 <td align="right">771</td>
@@ -556,22 +565,13 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Thrumanshow"><img src="https://avatars.githubusercontent.com/u/179357123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thrumanshow"><b>Cristhiam Leonardo Hernández Quiñonez</b></a><br><sub>&#64;Thrumanshow · 2 followers</sub></td>
 <td align="right"><b>811</b></td>
 <td align="right">753</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/daiv05"><img src="https://avatars.githubusercontent.com/u/71719478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daiv05"><b>David Deras</b></a><br><sub>&#64;daiv05 · 9 followers</sub></td>
-<td align="right"><b>798</b></td>
-<td align="right">763</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1872,7 +1872,7 @@
 | 🥈 | [sovtech](https://github.com/SovereignTechnology) <sub>&#64;SovereignTechnology</sub> | **1,456** | #5 |
 | 🥉 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,286** | #6 |
 | 4 | [Bryan Villafuerte](https://github.com/sthbryan) <sub>&#64;sthbryan</sub> | **1,186** | #2 |
-| 5 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **1,029** | #3 |
+| 5 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **1,070** | #3 |
 | 6 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **759** | #17 |
 | 7 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **515** | #29 |
 | 8 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **468** | #12 |

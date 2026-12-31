@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">68</td>
+<td><sub>Algerie</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/Samir-Guenchi"><img src="https://avatars.githubusercontent.com/u/110299280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samir-Guenchi"><b>Samir Guenchi</b></a><br><sub>&#64;Samir-Guenchi</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">37</td>
 <td><sub>Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">65</td>
-<td><sub>Algerie</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/aymendn"><img src="https://avatars.githubusercontent.com/u/64363186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymendn"><b>Aymen Denoub</b></a><br><sub>&#64;aymendn</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">26</td>
 <td><sub>Mila, Algeria</sub></td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/MESSELMIyahya"><img src="https://avatars.githubusercontent.com/u/107892703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MESSELMIyahya"><b>Yahya Messelmi</b></a><br><sub>&#64;MESSELMIyahya</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">31</td>
 <td><sub>Algeria , Djelfa</sub></td>
 </tr>

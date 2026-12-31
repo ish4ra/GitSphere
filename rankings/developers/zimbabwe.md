@@ -869,19 +869,19 @@
 | 235 | [Tafara Mafemba](https://github.com/tafaramafemba) <sub>&#64;tafaramafemba</sub> | **17** | 50 | <sub>Harare, Zimbabwe</sub> |
 | 236 | [Kingsley Zuze](https://github.com/justkingsley) <sub>&#64;justkingsley</sub> | **17** | 45 | <sub>Zimbabwe</sub> |
 | 237 | [Leslie Chihwai](https://github.com/Leslie-T-art) <sub>&#64;Leslie-T-art</sub> | **17** | 44 | <sub>Harare, Zimbabwe</sub> |
-| 238 | [Keith Rose](https://github.com/wraythezw) <sub>&#64;wraythezw</sub> | **17** | 37 | <sub>Zimbabwe</sub> |
-| 239 | [Shingirai Marandure](https://github.com/Shay-Lassie) <sub>&#64;Shay-Lassie</sub> | **17** | 28 | <sub>Harare, Zimbabwe</sub> |
-| 240 | [Joshua J Smith](https://github.com/XJ76) <sub>&#64;XJ76</sub> | **17** | 20 | <sub>Harare</sub> |
-| 241 | [Cecilia Ndlovu](https://github.com/ceciliaworks) <sub>&#64;ceciliaworks</sub> | **17** | 11 | <sub>Bulawayo,Zimbabwe</sub> |
-| 242 | [Ashbel1](https://github.com/Ashbel1) <sub>&#64;Ashbel1</sub> | **17** | 10 | <sub>Harare Zimbabwe</sub> |
-| 243 | [Brian Mutsau](https://github.com/Brianmutsau) <sub>&#64;Brianmutsau</sub> | **17** | 6 | <sub>Zimbabwe</sub> |
-| 244 | [Kudakwashe Marongedza](https://github.com/Ashemaro) <sub>&#64;Ashemaro</sub> | **17** | 4 | <sub>Bulawayo</sub> |
-| 245 | [Trevor Makausi](https://github.com/iamtreymakzw) <sub>&#64;iamtreymakzw</sub> | **17** | 3 | <sub>Harare</sub> |
-| 246 | [ETM](https://github.com/maunga-et) <sub>&#64;maunga-et</sub> | **17** | 2 | <sub>Harare, Zimbabwe</sub> |
-| 247 | [KUDA &#39;GODDIE&#39; NDEBVU](https://github.com/ndebvugk) <sub>&#64;ndebvugk</sub> | **17** | 1 | <sub>Harare, Zimbabwe</sub> |
-| 248 | [Anesu Kenneth Ndoro](https://github.com/Anesu1) <sub>&#64;Anesu1</sub> | **16** | 101 | <sub>Bulawayo, Zimbabwe</sub> |
-| 249 | [chmod-777](https://github.com/chmod-777) <sub>&#64;chmod-777</sub> | **16** | 92 | <sub>Zimbabwe</sub> |
-| 250 | [Chelenje](https://github.com/keptac) <sub>&#64;keptac</sub> | **16** | 41 | <sub>Harare, Zimbabwe</sub> |
+| 238 | [Chelenje](https://github.com/keptac) <sub>&#64;keptac</sub> | **17** | 41 | <sub>Harare, Zimbabwe</sub> |
+| 239 | [Keith Rose](https://github.com/wraythezw) <sub>&#64;wraythezw</sub> | **17** | 37 | <sub>Zimbabwe</sub> |
+| 240 | [Shingirai Marandure](https://github.com/Shay-Lassie) <sub>&#64;Shay-Lassie</sub> | **17** | 28 | <sub>Harare, Zimbabwe</sub> |
+| 241 | [Joshua J Smith](https://github.com/XJ76) <sub>&#64;XJ76</sub> | **17** | 20 | <sub>Harare</sub> |
+| 242 | [Cecilia Ndlovu](https://github.com/ceciliaworks) <sub>&#64;ceciliaworks</sub> | **17** | 11 | <sub>Bulawayo,Zimbabwe</sub> |
+| 243 | [Ashbel1](https://github.com/Ashbel1) <sub>&#64;Ashbel1</sub> | **17** | 10 | <sub>Harare Zimbabwe</sub> |
+| 244 | [Brian Mutsau](https://github.com/Brianmutsau) <sub>&#64;Brianmutsau</sub> | **17** | 6 | <sub>Zimbabwe</sub> |
+| 245 | [Kudakwashe Marongedza](https://github.com/Ashemaro) <sub>&#64;Ashemaro</sub> | **17** | 4 | <sub>Bulawayo</sub> |
+| 246 | [Trevor Makausi](https://github.com/iamtreymakzw) <sub>&#64;iamtreymakzw</sub> | **17** | 3 | <sub>Harare</sub> |
+| 247 | [ETM](https://github.com/maunga-et) <sub>&#64;maunga-et</sub> | **17** | 2 | <sub>Harare, Zimbabwe</sub> |
+| 248 | [KUDA &#39;GODDIE&#39; NDEBVU](https://github.com/ndebvugk) <sub>&#64;ndebvugk</sub> | **17** | 1 | <sub>Harare, Zimbabwe</sub> |
+| 249 | [Anesu Kenneth Ndoro](https://github.com/Anesu1) <sub>&#64;Anesu1</sub> | **16** | 101 | <sub>Bulawayo, Zimbabwe</sub> |
+| 250 | [chmod-777](https://github.com/chmod-777) <sub>&#64;chmod-777</sub> | **16** | 92 | <sub>Zimbabwe</sub> |
 
 </details>
 

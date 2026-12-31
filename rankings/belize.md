@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;805 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;807 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/astros3x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/astros3x/Astri"><b>astros3x/Astri</b></a><br><sub>Astri is a multitool written in python, it contains tools with different applications and is an excellent resource to f…</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 25 | ████████ | 191 | #1 <a href="https://github.com/astros3x/Astri">astros3x/Astri</a> |
+| No language detected | 25 | ████████ | 193 | #1 <a href="https://github.com/astros3x/Astri">astros3x/Astri</a> |
 | Python | 16 | █████▏ | 176 | #3 <a href="https://github.com/Privex/postfix-parser">Privex/postfix-parser</a> |
 | JavaScript | 9 | ██▉ | 39 | #13 <a href="https://github.com/nova-network-inc/nova-swap">nova-network-inc/nova-swap</a> |
 | Go | 7 | ██▎ | 25 | #20 <a href="https://github.com/hellcat443/hellcat">hellcat443/hellcat</a> |

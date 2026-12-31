@@ -368,14 +368,14 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/hadialqattan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadialqattan/pycln"><b>hadialqattan/pycln</b></a><br><sub>A formatter for finding and removing unused import statements.</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>

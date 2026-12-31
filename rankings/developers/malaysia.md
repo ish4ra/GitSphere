@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">66</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/ihatezlp"><img src="https://avatars.githubusercontent.com/u/298579201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ihatezlp"><b>ZLP</b></a><br><sub>&#64;ihatezlp</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">19</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -493,10 +493,10 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
+<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
 <td align="right"><b>176</b></td>
-<td align="right">17</td>
-<td><sub>Mompracem, Malaysia</sub></td>
+<td align="right">4</td>
+<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -507,10 +507,10 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
+<td><a href="https://github.com/sandokanCat"><img src="https://avatars.githubusercontent.com/u/170438344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandokanCat"><b>Gonzalo Cabezas Núñez</b></a><br><sub>&#64;sandokanCat</sub></td>
 <td align="right"><b>175</b></td>
-<td align="right">4</td>
-<td><sub>Malaysia</sub></td>
+<td align="right">17</td>
+<td><sub>Mompracem, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/Laikaiyong"><img src="https://avatars.githubusercontent.com/u/76078213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laikaiyong"><b>vandyck.lai</b></a><br><sub>&#64;Laikaiyong</sub></td>
 <td align="right"><b>168</b></td>
-<td align="right">149</td>
+<td align="right">150</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
@@ -965,7 +965,7 @@
 | 323 | [Wei-Ming Thor](https://github.com/wmthor) <sub>&#64;wmthor</sub> | **65** | 7 | <sub>Malaysia</sub> |
 | 324 | [Ashish Dutt](https://github.com/duttashi) <sub>&#64;duttashi</sub> | **65** | 0 | <sub>Kuala Lumpur</sub> |
 | 325 | [Dev Mowlid Haibe](https://github.com/mawlid1431) <sub>&#64;mawlid1431</sub> | **64** | 136 | <sub>malaysia</sub> |
-| 326 | [Andrew Yong](https://github.com/ndoo) <sub>&#64;ndoo</sub> | **64** | 93 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 326 | [Andrew Yong](https://github.com/ndoo) <sub>&#64;ndoo</sub> | **64** | 96 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 327 | [Wan Nor Arifin](https://github.com/wnarifin) <sub>&#64;wnarifin</sub> | **64** | 34 | <sub>Malaysia</sub> |
 | 328 | [Zackry Rosli](https://github.com/zekr89) <sub>&#64;zekr89</sub> | **64** | 23 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 329 | [syafiq faiz](https://github.com/syafiqfaiz) <sub>&#64;syafiqfaiz</sub> | **63** | 128 | <sub>kajang, selangor, malaysia</sub> |

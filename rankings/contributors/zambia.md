@@ -693,7 +693,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/punkalimo"><img src="https://avatars.githubusercontent.com/u/25004743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/punkalimo"><b>Pashani Jaulani</b></a><br><sub>&#64;punkalimo · 5 followers</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">275</td>
 <td align="right">14</td>
 <td align="right">0</td>
@@ -971,19 +971,19 @@
 | 135 | [Misheck Livingi](https://github.com/misheck12) <sub>&#64;misheck12</sub> | **186** | 178 | 0 | 0 | 0 |
 | 136 | [Lenganji](https://github.com/lengidev) <sub>&#64;lengidev</sub> | **186** | 178 | 2 | 0 | 0 |
 | 137 | [Kalisto MD](https://github.com/kalisto263) <sub>&#64;kalisto263</sub> | **186** | 134 | 31 | 19 | 0 |
-| 138 | [DalitsoBanda](https://github.com/Dalliso-banda) <sub>&#64;Dalliso-banda</sub> | **185** | 156 | 17 | 0 | 0 |
-| 139 | [mwase tembo](https://github.com/mwasetembo-hash) <sub>&#64;mwasetembo-hash</sub> | **184** | 165 | 1 | 0 | 0 |
-| 140 | [Prince M](https://github.com/pmusole2) <sub>&#64;pmusole2</sub> | **184** | 146 | 34 | 1 | 0 |
-| 141 | [Geco Games Studios](https://github.com/geco-games-studios) <sub>&#64;geco-games-studios</sub> | **183** | 176 | 4 | 0 | 0 |
-| 142 | [Cosam Malaika](https://github.com/cosammalaika) <sub>&#64;cosammalaika</sub> | **181** | 136 | 0 | 0 | 0 |
-| 143 | [Mutale](https://github.com/Tinkle22) <sub>&#64;Tinkle22</sub> | **180** | 151 | 20 | 1 | 0 |
-| 144 | [christopher mulenga](https://github.com/christopher-mulenga) <sub>&#64;christopher-mulenga</sub> | **177** | 152 | 2 | 0 | 5 |
-| 145 | [Chitwa Lwando](https://github.com/chitwaa) <sub>&#64;chitwaa</sub> | **177** | 131 | 26 | 0 | 14 |
-| 146 | [Mugisha theophile](https://github.com/mugisha-theophile) <sub>&#64;mugisha-theophile</sub> | **175** | 169 | 0 | 0 | 0 |
-| 147 | [Martin Tembo](https://github.com/martin-codegene) <sub>&#64;martin-codegene</sub> | **175** | 156 | 7 | 0 | 0 |
-| 148 | [Crighteous](https://github.com/CephasRighteous) <sub>&#64;CephasRighteous</sub> | **171** | 169 | 0 | 0 | 0 |
-| 149 | [Lumas](https://github.com/lumastech) <sub>&#64;lumastech</sub> | **170** | 164 | 0 | 0 | 0 |
-| 150 | [Maluba Choonya](https://github.com/cma1uba) <sub>&#64;cma1uba</sub> | **168** | 145 | 5 | 0 | 0 |
+| 138 | [mwase tembo](https://github.com/mwasetembo-hash) <sub>&#64;mwasetembo-hash</sub> | **184** | 165 | 1 | 0 | 0 |
+| 139 | [Prince M](https://github.com/pmusole2) <sub>&#64;pmusole2</sub> | **184** | 146 | 34 | 1 | 0 |
+| 140 | [Geco Games Studios](https://github.com/geco-games-studios) <sub>&#64;geco-games-studios</sub> | **183** | 176 | 4 | 0 | 0 |
+| 141 | [Cosam Malaika](https://github.com/cosammalaika) <sub>&#64;cosammalaika</sub> | **181** | 136 | 0 | 0 | 0 |
+| 142 | [Mutale](https://github.com/Tinkle22) <sub>&#64;Tinkle22</sub> | **180** | 151 | 20 | 1 | 0 |
+| 143 | [christopher mulenga](https://github.com/christopher-mulenga) <sub>&#64;christopher-mulenga</sub> | **177** | 152 | 2 | 0 | 5 |
+| 144 | [Chitwa Lwando](https://github.com/chitwaa) <sub>&#64;chitwaa</sub> | **177** | 131 | 26 | 0 | 14 |
+| 145 | [Mugisha theophile](https://github.com/mugisha-theophile) <sub>&#64;mugisha-theophile</sub> | **175** | 169 | 0 | 0 | 0 |
+| 146 | [Martin Tembo](https://github.com/martin-codegene) <sub>&#64;martin-codegene</sub> | **175** | 156 | 7 | 0 | 0 |
+| 147 | [Crighteous](https://github.com/CephasRighteous) <sub>&#64;CephasRighteous</sub> | **171** | 169 | 0 | 0 | 0 |
+| 148 | [Lumas](https://github.com/lumastech) <sub>&#64;lumastech</sub> | **170** | 164 | 0 | 0 | 0 |
+| 149 | [Maluba Choonya](https://github.com/cma1uba) <sub>&#64;cma1uba</sub> | **168** | 145 | 5 | 0 | 0 |
+| 150 | [DalitsoBanda](https://github.com/Dalliso-banda) <sub>&#64;Dalliso-banda</sub> | **168** | 141 | 17 | 0 | 0 |
 | 151 | [Rogers Sangale](https://github.com/SangRJ) <sub>&#64;SangRJ</sub> | **167** | 160 | 2 | 0 | 0 |
 | 152 | [Cephamando](https://github.com/Cephamando) <sub>&#64;Cephamando</sub> | **167** | 149 | 3 | 0 | 0 |
 | 153 | [Malama Arnold](https://github.com/malama996) <sub>&#64;malama996</sub> | **166** | 134 | 19 | 1 | 0 |

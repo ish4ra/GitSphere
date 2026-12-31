@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/BOCOVO"><img src="https://avatars.githubusercontent.com/u/51182814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BOCOVO"><b>bocovo</b></a><br><sub>&#64;BOCOVO</sub></td>
 <td align="right"><b>27</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
 <tr>

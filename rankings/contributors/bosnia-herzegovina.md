@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/susicharis7"><img src="https://avatars.githubusercontent.com/u/189413331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/susicharis7"><b>Haris Sušić</b></a><br><sub>&#64;susicharis7 · 3 followers</sub></td>
+<td align="right"><b>1,136</b></td>
+<td align="right">1,081</td>
+<td align="right">42</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/grabator"><img src="https://avatars.githubusercontent.com/u/106921569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/grabator"><b>Ahmed Grabus</b></a><br><sub>&#64;grabator · 6 followers</sub></td>
 <td align="right"><b>1,122</b></td>
 <td align="right">912</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/zoran995"><img src="https://avatars.githubusercontent.com/u/19208948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoran995"><b>Zoran Kokeza</b></a><br><sub>&#64;zoran995 · 18 followers</sub></td>
 <td align="right"><b>1,114</b></td>
 <td align="right">746</td>
@@ -241,7 +250,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/pixerize"><img src="https://avatars.githubusercontent.com/u/40294788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pixerize"><b>Djordje Sajlovic</b></a><br><sub>&#64;pixerize · 1 followers</sub></td>
 <td align="right"><b>1,093</b></td>
 <td align="right">1,093</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/nedimperva"><img src="https://avatars.githubusercontent.com/u/24661576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nedimperva"><b>Nedim Perva</b></a><br><sub>&#64;nedimperva · 8 followers</sub></td>
 <td align="right"><b>1,085</b></td>
 <td align="right">840</td>
@@ -259,7 +268,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/bakirgdev"><img src="https://avatars.githubusercontent.com/u/79216774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bakirgdev"><b>Bakir Gracic</b></a><br><sub>&#64;bakirgdev · 18 followers</sub></td>
 <td align="right"><b>1,042</b></td>
 <td align="right">686</td>
@@ -268,22 +277,13 @@
 <td align="right">88</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/kimamovic21"><img src="https://avatars.githubusercontent.com/u/79793398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimamovic21"><b>Kerim Imamović</b></a><br><sub>&#64;kimamovic21 · 30 followers</sub></td>
 <td align="right"><b>974</b></td>
 <td align="right">856</td>
 <td align="right">107</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/susicharis7"><img src="https://avatars.githubusercontent.com/u/189413331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/susicharis7"><b>Haris Sušić</b></a><br><sub>&#64;susicharis7 · 3 followers</sub></td>
-<td align="right"><b>904</b></td>
-<td align="right">867</td>
-<td align="right">25</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -943,14 +943,14 @@
 | 107 | [RavenousByte](https://github.com/ravenousbytedev) <sub>&#64;ravenousbytedev</sub> | **301** | 292 | 0 | 0 | 0 |
 | 108 | [Bojan Đokić](https://github.com/bojandjokic) <sub>&#64;bojandjokic</sub> | **301** | 286 | 0 | 0 | 0 |
 | 109 | [Redzad Bakalovic — Workflow Alpha](https://github.com/Reggiebro) <sub>&#64;Reggiebro</sub> | **295** | 134 | 86 | 0 | 11 |
-| 110 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **292** | 132 | 26 | 70 | 45 |
-| 111 | [Faruk](https://github.com/fukephp) <sub>&#64;fukephp</sub> | **291** | 182 | 104 | 0 | 0 |
-| 112 | [Zerina Ibrulj](https://github.com/zerinaibrulj) <sub>&#64;zerinaibrulj</sub> | **287** | 283 | 0 | 0 | 0 |
-| 113 | [Kerim Šikalo](https://github.com/KerimSikalo) <sub>&#64;KerimSikalo</sub> | **286** | 254 | 23 | 6 | 0 |
-| 114 | [Nejra Muminović](https://github.com/mnejra03) <sub>&#64;mnejra03</sub> | **278** | 273 | 0 | 0 | 0 |
-| 115 | [Branko Simić](https://github.com/brankosimic) <sub>&#64;brankosimic</sub> | **277** | 256 | 12 | 0 | 1 |
-| 116 | [Danis Preldžić](https://github.com/Danis96) <sub>&#64;Danis96</sub> | **277** | 140 | 121 | 0 | 0 |
-| 117 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **276** | 71 | 76 | 87 | 41 |
+| 110 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **295** | 74 | 78 | 98 | 44 |
+| 111 | [Hasan Smajlović](https://github.com/Hasan-Smajlovic) <sub>&#64;Hasan-Smajlovic</sub> | **292** | 132 | 26 | 70 | 45 |
+| 112 | [Faruk](https://github.com/fukephp) <sub>&#64;fukephp</sub> | **291** | 182 | 104 | 0 | 0 |
+| 113 | [Zerina Ibrulj](https://github.com/zerinaibrulj) <sub>&#64;zerinaibrulj</sub> | **287** | 283 | 0 | 0 | 0 |
+| 114 | [Kerim Šikalo](https://github.com/KerimSikalo) <sub>&#64;KerimSikalo</sub> | **286** | 254 | 23 | 6 | 0 |
+| 115 | [Nejra Muminović](https://github.com/mnejra03) <sub>&#64;mnejra03</sub> | **278** | 273 | 0 | 0 | 0 |
+| 116 | [Branko Simić](https://github.com/brankosimic) <sub>&#64;brankosimic</sub> | **277** | 256 | 12 | 0 | 1 |
+| 117 | [Danis Preldžić](https://github.com/Danis96) <sub>&#64;Danis96</sub> | **277** | 140 | 121 | 0 | 0 |
 | 118 | [Amar Čerim](https://github.com/bambooch) <sub>&#64;bambooch</sub> | **273** | 265 | 0 | 3 | 0 |
 | 119 | [Baleshevich Srdjan](https://github.com/BaleshSrle) <sub>&#64;BaleshSrle</sub> | **270** | 163 | 3 | 2 | 101 |
 | 120 | [Merjem Alić](https://github.com/alicmerjem) <sub>&#64;alicmerjem</sub> | **267** | 252 | 6 | 0 | 0 |
@@ -1877,7 +1877,7 @@
 | 7 | [Zlatko Alomerovic](https://github.com/zalom) <sub>&#64;zalom</sub> | **291** | #7 |
 | 8 | [Marko Lisica](https://github.com/marko-lisica) <sub>&#64;marko-lisica</sub> | **282** | #34 |
 | 9 | [Aleksa Majkić](https://github.com/AleksaMCode) <sub>&#64;AleksaMCode</sub> | **264** | #10 |
-| 10 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **261** | #27 |
+| 10 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **261** | #28 |
 
 </details>
 
@@ -1889,13 +1889,13 @@
 | 🥇 | [Denis Badurina](https://github.com/enisdenjo) <sub>&#64;enisdenjo</sub> | **413** | #22 |
 | 🥈 | [Benjamin Beganović](https://github.com/beganovich) <sub>&#64;beganovich</sub> | **400** | #17 |
 | 🥉 | [Adin Cebic](https://github.com/adincebic) <sub>&#64;adincebic</sub> | **314** | #44 |
-| 4 | [Zoran Kokeza](https://github.com/zoran995) <sub>&#64;zoran995</sub> | **230** | #24 |
+| 4 | [Zoran Kokeza](https://github.com/zoran995) <sub>&#64;zoran995</sub> | **230** | #25 |
 | 5 | [Haris Osmanagić](https://github.com/hariso) <sub>&#64;hariso</sub> | **186** | #59 |
 | 6 | [Inel Pandzic](https://github.com/inelpandzic) <sub>&#64;inelpandzic</sub> | **155** | #174 |
 | 7 | [Nedim Tokić](https://github.com/nedimtokic) <sub>&#64;nedimtokic</sub> | **130** | #85 |
 | 8 | [Marko Lisica](https://github.com/marko-lisica) <sub>&#64;marko-lisica</sub> | **128** | #34 |
 | 9 | [Asmir Avdicevic](https://github.com/Arqu) <sub>&#64;Arqu</sub> | **104** | #68 |
-| 10 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **87** | #117 |
+| 10 | [Tarik Kreso](https://github.com/kr3s0) <sub>&#64;kr3s0</sub> | **98** | #110 |
 
 </details>
 
@@ -1910,7 +1910,7 @@
 | 4 | [Goran Jović](https://github.com/goran1010) <sub>&#64;goran1010</sub> | **169** | #9 |
 | 5 | [Baleshevich Srdjan](https://github.com/BaleshSrle) <sub>&#64;BaleshSrle</sub> | **101** | #119 |
 | 6 | [Bojan Stankovic](https://github.com/BJNSTNKVC) <sub>&#64;BJNSTNKVC</sub> | **100** | #54 |
-| 7 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **88** | #27 |
+| 7 | [Bakir Gracic](https://github.com/bakirgdev) <sub>&#64;bakirgdev</sub> | **88** | #28 |
 | 8 | [Omar Zunic](https://github.com/omznc) <sub>&#64;omznc</sub> | **77** | #11 |
 | 9 | [Mirza Hrvanović](https://github.com/hrvanovicm) <sub>&#64;hrvanovicm</sub> | **76** | #236 |
 | 10 | [Sead Mulahasanović](https://github.com/mulahasanovic) <sub>&#64;mulahasanovic</sub> | **72** | #132 |

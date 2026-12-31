@@ -753,19 +753,19 @@
 | 119 | [Mayra Alejandra Rodriguez Maldonado](https://github.com/mayrascript) <sub>&#64;mayrascript</sub> | **179** | 75 | <sub>Bogotá, Colombia</sub> |
 | 120 | [Rafael Carrascal Reyes](https://github.com/racar) <sub>&#64;racar</sub> | **179** | 42 | <sub>Colombia</sub> |
 | 121 | [Camilo Martínez Burgos](https://github.com/camartinezbu) <sub>&#64;camartinezbu</sub> | **179** | 25 | <sub>Bogotá, Colombia</sub> |
-| 122 | [Liceth Ovalles](https://github.com/Liceth) <sub>&#64;Liceth</sub> | **178** | 62 | <sub>Bogotá</sub> |
-| 123 | [Jonathan](https://github.com/Jonathan1322) <sub>&#64;Jonathan1322</sub> | **178** | 11 | <sub>Barranquilla</sub> |
+| 122 | [Jonathan](https://github.com/Jonathan1322) <sub>&#64;Jonathan1322</sub> | **179** | 11 | <sub>Barranquilla</sub> |
+| 123 | [Liceth Ovalles](https://github.com/Liceth) <sub>&#64;Liceth</sub> | **178** | 62 | <sub>Bogotá</sub> |
 | 124 | [Erika Gutiérrez](https://github.com/erikagtierrez) <sub>&#64;erikagtierrez</sub> | **177** | 15 | <sub>Bogota, Colombia</sub> |
 | 125 | [Diego Forero](https://github.com/gollum23) <sub>&#64;gollum23</sub> | **176** | 130 | <sub>Bogotá, Colombia</sub> |
 | 126 | [Mario S. Valdés-Tresanco](https://github.com/Valdes-Tresanco-MS) <sub>&#64;Valdes-Tresanco-MS</sub> | **175** | 21 | <sub>Colombia</sub> |
-| 127 | [Mauro Infante](https://github.com/Maurux01) <sub>&#64;Maurux01</sub> | **172** | 68 | <sub>colombia</sub> |
-| 128 | [Camilo Baquero](https://github.com/camilooob) <sub>&#64;camilooob</sub> | **172** | 53 | <sub>Bogota, Colombia</sub> |
-| 129 | [JuanDAC](https://github.com/JuanDAC) <sub>&#64;JuanDAC</sub> | **171** | 116 | <sub>Colombia</sub> |
+| 127 | [Camilo Baquero](https://github.com/camilooob) <sub>&#64;camilooob</sub> | **172** | 53 | <sub>Bogota, Colombia</sub> |
+| 128 | [JuanDAC](https://github.com/JuanDAC) <sub>&#64;JuanDAC</sub> | **171** | 116 | <sub>Colombia</sub> |
+| 129 | [Mauro Infante](https://github.com/Maurux01) <sub>&#64;Maurux01</sub> | **171** | 67 | <sub>colombia</sub> |
 | 130 | [karobot.co](https://github.com/karobotco) <sub>&#64;karobotco</sub> | **171** | 32 | <sub>Bogotá, Colombia</sub> |
-| 131 | [Héctor F. Jiménez. S](https://github.com/h3ct0rjs) <sub>&#64;h3ct0rjs</sub> | **168** | 97 | <sub>Colombia</sub> |
+| 131 | [Miguel Ángel Cáceres Ríos](https://github.com/miguelacaceresrios) <sub>&#64;miguelacaceresrios</sub> | **170** | 94 | <sub>colombia</sub> |
 | 132 | [Tomas Restrepo](https://github.com/tomasr) <sub>&#64;tomasr</sub> | **168** | 48 | <sub>Colombia</sub> |
 | 133 | [Augusto Salazar SIlva](https://github.com/augustosalazar) <sub>&#64;augustosalazar</sub> | **167** | 216 | <sub>Barranquilla, Colombia</sub> |
-| 134 | [Miguel Ángel Cáceres Ríos](https://github.com/miguelacaceresrios) <sub>&#64;miguelacaceresrios</sub> | **167** | 94 | <sub>colombia</sub> |
+| 134 | [Héctor F. Jiménez. S](https://github.com/h3ct0rjs) <sub>&#64;h3ct0rjs</sub> | **167** | 97 | <sub>Colombia</sub> |
 | 135 | [Sebastian Gomez](https://github.com/seagomezar) <sub>&#64;seagomezar</sub> | **165** | 163 | <sub>Medellín, Colombia</sub> |
 | 136 | [Melina Mejía Bedoya](https://github.com/MelinaMejia95) <sub>&#64;MelinaMejia95</sub> | **165** | 62 | <sub>Medellín - Colombia</sub> |
 | 137 | [Santiago Bernal](https://github.com/santiaguf) <sub>&#64;santiaguf</sub> | **165** | 25 | <sub>Colombia</sub> |

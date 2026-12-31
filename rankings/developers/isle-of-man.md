@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/umicom-foundation"><img src="https://avatars.githubusercontent.com/u/97194982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umicom-foundation"><b>Umicom Foundation</b></a><br><sub>&#64;umicom-foundation</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">415</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/tjagithub"><img src="https://avatars.githubusercontent.com/u/11947730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tjagithub"><b>TJ. Appleby</b></a><br><sub>&#64;tjagithub</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">22</td>
+<td align="right">24</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
 <tr>

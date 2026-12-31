@@ -1208,8 +1208,8 @@
 | 558 | [Cornelius Kasokola](https://github.com/Cornelius98) <sub>&#64;Cornelius98</sub> | **5** | 43 | <sub>Lusaka, Zambia</sub> |
 | 559 | [Elai](https://github.com/elj40) <sub>&#64;elj40</sub> | **5** | 41 | <sub>Chisamba, Zambia</sub> |
 | 560 | [Cedrick Niyibikora](https://github.com/Cedrick40) <sub>&#64;Cedrick40</sub> | **5** | 36 | <sub>Lusaka/Chilenje</sub> |
-| 561 | [Musole Yamboto](https://github.com/musoleio) <sub>&#64;musoleio</sub> | **5** | 33 | <sub>Lusaka, Zambia</sub> |
-| 562 | [Pashani Jaulani](https://github.com/punkalimo) <sub>&#64;punkalimo</sub> | **5** | 33 | <sub>Lusaka, Zambia</sub> |
+| 561 | [Pashani Jaulani](https://github.com/punkalimo) <sub>&#64;punkalimo</sub> | **5** | 34 | <sub>Lusaka, Zambia</sub> |
+| 562 | [Musole Yamboto](https://github.com/musoleio) <sub>&#64;musoleio</sub> | **5** | 33 | <sub>Lusaka, Zambia</sub> |
 | 563 | [Desmond Moonga](https://github.com/DezMoon) <sub>&#64;DezMoon</sub> | **5** | 32 | <sub>Zambia</sub> |
 | 564 | [Mwape Chipyoka](https://github.com/Chipyoka) <sub>&#64;Chipyoka</sub> | **5** | 31 | <sub>Ndola, Zambia</sub> |
 | 565 | [Nick Katambo](https://github.com/NickKatambo) <sub>&#64;NickKatambo</sub> | **5** | 31 | <sub>Zambia</sub> |

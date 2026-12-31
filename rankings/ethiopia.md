@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/jossephus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jossephus/chuchu"><b>jossephus/chuchu</b></a><br><sub>ssh client for android based on libghostty</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">33</td>
+<td align="right"><b>325</b></td>
+<td align="right">34</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Rust | 7 | ███▊ | 5.8k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
 | C++ | 6 | ███▎ | 376 | #63 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 370 | #20 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
-| Kotlin | 2 | █▏ | 952 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
+| Kotlin | 2 | █▏ | 953 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #34 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Go | 2 | █▏ | 148 | #41 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |

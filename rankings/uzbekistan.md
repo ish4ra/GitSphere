@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/iva-agent"><b>smixs/iva-agent</b></a><br><sub>AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">86</td>
 <td>TypeScript</td>
 </tr>
@@ -437,31 +437,31 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">16</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">11</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/anvarnarz.github.io"><b>anvarnarz/anvarnarz.github.io</b></a></td>
 <td align="right"><b>141</b></td>
 <td align="right">10</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">10</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">16</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -739,7 +739,7 @@
 | JavaScript | 5 | █▍ | 4.2k | #2 <a href="https://github.com/AHEKOT/ComfyUI_VNCCS">AHEKOT/ComfyUI&#95;VNCCS</a> |
 | Java | 5 | █▍ | 2.5k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
 | TypeScript | 4 | █▏ | 2.5k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
-| CSS | 4 | █▏ | 444 | #60 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
+| CSS | 4 | █▏ | 444 | #61 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
 | Nix | 3 | ▉ | 797 | #28 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #41 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | C# | 3 | ▉ | 237 | #90 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
@@ -748,12 +748,12 @@
 | Go | 2 | ▋ | 584 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 316 | #38 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▋ | 244 | #51 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
-| Dart | 2 | ▋ | 216 | #63 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| Dart | 2 | ▋ | 221 | #60 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | Vue | 1 | ▎ | 456 | #26 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | Ruby | 1 | ▎ | 287 | #33 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #47 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | MDX | 1 | ▎ | 143 | #58 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
-| Swift | 1 | ▎ | 141 | #62 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Swift | 1 | ▎ | 141 | #63 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
 | Erlang | 1 | ▎ | 130 | #66 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
 | HTML | 1 | ▎ | 129 | #67 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | Objective-C | 1 | ▎ | 118 | #71 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |

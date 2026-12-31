@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/patheGobel"><img src="https://avatars.githubusercontent.com/u/81058174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patheGobel"><b>Pathé BA</b></a><br><sub>&#64;patheGobel</sub></td>
 <td align="right"><b>179</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>

@@ -354,28 +354,28 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>182</b></td>
 <td align="right">1</td>
 <td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/omg-xtao"><img src="https://avatars.githubusercontent.com/u/100690902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omg-xtao"><b>omg-xtao</b></a><br><sub>&#64;omg-xtao</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">77</td>
 <td><sub>Island</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/gaiabulous"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaiabulous"><b>˚⟡🔮 ◞ gaia / elly / earth</b></a><br><sub>&#64;gaiabulous</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">0</td>
 <td><sub>📍﹒ you will usually see me in the solarballs a…</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🩸</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">1</td>
 <td><sub>𐐩 : Island , docks , md area</sub></td>
 </tr>
@@ -763,7 +763,7 @@
 | 129 | [Matt Riggott](https://github.com/flother) <sub>&#64;flother</sub> | **78** | 45 | <sub>Reykjavík, Iceland</sub> |
 | 130 | [Cherishao](https://github.com/Cherishao) <sub>&#64;Cherishao</sub> | **78** | 0 | <sub>Ísland</sub> |
 | 131 | [Ragnar Þór Valgeirsson](https://github.com/rthor) <sub>&#64;rthor</sub> | **76** | 83 | <sub>Reykjavik, Iceland</sub> |
-| 132 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
+| 132 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 32 | <sub>Reykjavík, Iceland</sub> |
 | 133 | [RON !!](https://github.com/site12guardian) <sub>&#64;site12guardian</sub> | **76** | 2 | <sub>party island, docks, sometimes…</sub> |
 | 134 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **75** | 82 | <sub>Iceland</sub> |
 | 135 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,265 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 101 of 107 in round 1.
+- **Location discovery:** term 104 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

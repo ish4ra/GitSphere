@@ -747,7 +747,7 @@
 | 113 | [Denys Vitali](https://github.com/denysvitali) <sub>&#64;denysvitali</sub> | **548** | 538 | <sub>Zürich, Switzerland</sub> |
 | 114 | [Adriaan Moors](https://github.com/adriaanm) <sub>&#64;adriaanm</sub> | **547** | 131 | <sub>Lausanne</sub> |
 | 115 | [Antenore Gatta](https://github.com/antenore) <sub>&#64;antenore</sub> | **539** | 25 | <sub>Lausanne, Switzerland</sub> |
-| 116 | [SP Mohanty](https://github.com/spMohanty) <sub>&#64;spMohanty</sub> | **537** | 217 | <sub>Geneva, Switzerland</sub> |
+| 116 | [SP Mohanty](https://github.com/spMohanty) <sub>&#64;spMohanty</sub> | **538** | 217 | <sub>Geneva, Switzerland</sub> |
 | 117 | [Marcel van Lohuizen](https://github.com/mpvl) <sub>&#64;mpvl</sub> | **537** | 13 | <sub>Zurich, Switzerland</sub> |
 | 118 | [Daniel Eichhorn](https://github.com/squix78) <sub>&#64;squix78</sub> | **536** | 77 | <sub>Zurich, Switzerland</sub> |
 | 119 | [Adriano Raiano](https://github.com/adrai) <sub>&#64;adrai</sub> | **535** | 83 | <sub>Zürich, Switzerland</sub> |
@@ -1109,15 +1109,15 @@
 | 467 | [Jose Luis Latorre Millas](https://github.com/joslat) <sub>&#64;joslat</sub> | **177** | 149 | <sub>Zurich, Switzerland</sub> |
 | 468 | [Olivier Michel](https://github.com/omichel) <sub>&#64;omichel</sub> | **177** | 31 | <sub>Lausanne, Switzerland</sub> |
 | 469 | [Yufeng Zheng](https://github.com/zhengyuf) <sub>&#64;zhengyuf</sub> | **177** | 4 | <sub>Zurich, Switzerland</sub> |
-| 470 | [Sadullah&#95;David&#95;Moses&#95;TANRIKULU](https://github.com/Sadullah-TANRIKULU) <sub>&#64;Sadullah-TANRIKULU</sub> | **176** | 197 | <sub>Zurich, SWITZERLAND</sub> |
-| 471 | [Noah Hüsser](https://github.com/Yatekii) <sub>&#64;Yatekii</sub> | **176** | 147 | <sub>Switzerland</sub> |
-| 472 | [Gianni](https://github.com/mms-gianni) <sub>&#64;mms-gianni</sub> | **176** | 78 | <sub>Zurich / Switzerland</sub> |
-| 473 | [Guillaume Fraux](https://github.com/Luthaf) <sub>&#64;Luthaf</sub> | **176** | 68 | <sub>Lausanne, Switzerland</sub> |
-| 474 | [Eleanor McMurtry](https://github.com/eleanor-em) <sub>&#64;eleanor-em</sub> | **176** | 59 | <sub>Basel, Switzerland</sub> |
-| 475 | [Quentin Kniep](https://github.com/qkniep) <sub>&#64;qkniep</sub> | **176** | 57 | <sub>Zurich, Switzerland</sub> |
+| 470 | [Lukas Killian](https://github.com/KillianAkanjiDev) <sub>&#64;KillianAkanjiDev</sub> | **177** | 3 | <sub>St.Gallen</sub> |
+| 471 | [Sadullah&#95;David&#95;Moses&#95;TANRIKULU](https://github.com/Sadullah-TANRIKULU) <sub>&#64;Sadullah-TANRIKULU</sub> | **176** | 197 | <sub>Zurich, SWITZERLAND</sub> |
+| 472 | [Noah Hüsser](https://github.com/Yatekii) <sub>&#64;Yatekii</sub> | **176** | 147 | <sub>Switzerland</sub> |
+| 473 | [Gianni](https://github.com/mms-gianni) <sub>&#64;mms-gianni</sub> | **176** | 78 | <sub>Zurich / Switzerland</sub> |
+| 474 | [Guillaume Fraux](https://github.com/Luthaf) <sub>&#64;Luthaf</sub> | **176** | 68 | <sub>Lausanne, Switzerland</sub> |
+| 475 | [Eleanor McMurtry](https://github.com/eleanor-em) <sub>&#64;eleanor-em</sub> | **176** | 59 | <sub>Basel, Switzerland</sub> |
 | 476 | [floyd](https://github.com/floyd-fuh) <sub>&#64;floyd-fuh</sub> | **176** | 53 | <sub>Buchs SG, Switzerland</sub> |
 | 477 | [Juliette Beaudet](https://github.com/juliettebeaudet) <sub>&#64;juliettebeaudet</sub> | **176** | 11 | <sub>Geneva, Switzerland</sub> |
-| 478 | [Lukas Killian](https://github.com/KillianAkanjiDev) <sub>&#64;KillianAkanjiDev</sub> | **176** | 3 | <sub>St.Gallen</sub> |
+| 478 | [Quentin Kniep](https://github.com/qkniep) <sub>&#64;qkniep</sub> | **175** | 57 | <sub>Zurich, Switzerland</sub> |
 | 479 | [Vincent Emonet](https://github.com/vemonet) <sub>&#64;vemonet</sub> | **173** | 247 | <sub>Switzerland</sub> |
 | 480 | [Peter Stöckli](https://github.com/p-) <sub>&#64;p-</sub> | **173** | 172 | <sub>Switzerland</sub> |
 | 481 | [KalmanNet](https://github.com/KalmanNet) <sub>&#64;KalmanNet</sub> | **173** | 20 | <sub>Switzerland</sub> |

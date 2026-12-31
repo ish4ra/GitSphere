@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-17T06:48:41.051Z",
 "terms": {"count":39,"fingerprint":"39:d98d554f"},
-"termIndex": 4,
-"specIndex": 1,
-"active": null,
+"termIndex": 6,
+"specIndex": 0,
+"active": {"term":"Man (Isle of)","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T21:49:21.759Z","stats":{"pages":3}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T03:01:31.014Z","completedAt":"2026-12-17T06:48:41.051Z","terms":39,"unresolved":0}
 ],
-"stats": {"requests":114,"pages":114,"accounts":1496},
-"updatedAt": "2026-12-31T19:40:26.162Z"
+"stats": {"requests":120,"pages":120,"accounts":1646},
+"updatedAt": "2026-12-31T21:49:21.759Z"
 }

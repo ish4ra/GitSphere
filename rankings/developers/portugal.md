@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/SimCoderYoutube"><img src="https://avatars.githubusercontent.com/u/30011307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimCoderYoutube"><b>SimCoder</b></a><br><sub>&#64;SimCoderYoutube</sub></td>
-<td align="right"><b>1,839</b></td>
+<td align="right"><b>1,840</b></td>
 <td align="right">15</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>
@@ -878,7 +878,7 @@
 | 244 | [Andre Pimenta](https://github.com/andrepimenta) <sub>&#64;andrepimenta</sub> | **176** | 12 | <sub>Lisbon, Portugal</sub> |
 | 245 | [Pedro Kaleb!](https://github.com/LyeZinho) <sub>&#64;LyeZinho</sub> | **175** | 204 | <sub>Portugal</sub> |
 | 246 | [Sandro Pereira](https://github.com/sandroasp) <sub>&#64;sandroasp</sub> | **175** | 19 | <sub>Porto, Portugal</sub> |
-| 247 | [Luís Oliveira](https://github.com/luismbo) <sub>&#64;luismbo</sub> | **174** | 82 | <sub>Portugal</sub> |
+| 247 | [Luís Oliveira](https://github.com/luismbo) <sub>&#64;luismbo</sub> | **174** | 83 | <sub>Portugal</sub> |
 | 248 | [Jhonatas Matos](https://github.com/jhonatasmatos) <sub>&#64;jhonatasmatos</sub> | **174** | 58 | <sub>Porto - PT</sub> |
 | 249 | [Fernando Mendes](https://github.com/frm) <sub>&#64;frm</sub> | **173** | 100 | <sub>Porto, Portugal</sub> |
 | 250 | [Daniela Borges Matos de Carvalho](https://github.com/sericaia) <sub>&#64;sericaia</sub> | **173** | 98 | <sub>Lisbon, Portugal</sub> |
@@ -895,8 +895,8 @@
 | 253 | [Frederico Moreira](https://github.com/fredmoreira) <sub>&#64;fredmoreira</sub> | **171** | 36 | <sub>Porto, Portugal</sub> |
 | 254 | [Oleksii Filonenko](https://github.com/Br1ght0ne) <sub>&#64;Br1ght0ne</sub> | **168** | 214 | <sub>Portugal</sub> |
 | 255 | [i4k](https://github.com/i4ki) <sub>&#64;i4ki</sub> | **168** | 123 | <sub>Vilamoura, Portugal</sub> |
-| 256 | [Lucas Simas](https://github.com/lucassklp) <sub>&#64;lucassklp</sub> | **168** | 44 | <sub>Lisbon, Portugal</sub> |
-| 257 | [Filipe Oliveira (Personal)](https://github.com/filipecosta90) <sub>&#64;filipecosta90</sub> | **167** | 228 | <sub>Portugal</sub> |
+| 256 | [Filipe Oliveira (Personal)](https://github.com/filipecosta90) <sub>&#64;filipecosta90</sub> | **167** | 230 | <sub>Portugal</sub> |
+| 257 | [Lucas Simas](https://github.com/lucassklp) <sub>&#64;lucassklp</sub> | **167** | 44 | <sub>Lisbon, Portugal</sub> |
 | 258 | [Lucas Monstro](https://github.com/lucasmonstrox) <sub>&#64;lucasmonstrox</sub> | **167** | 37 | <sub>Gaia, Portugal</sub> |
 | 259 | [Rui Antunes](https://github.com/ruiantunes) <sub>&#64;ruiantunes</sub> | **167** | 9 | <sub>Aveiro, Portugal</sub> |
 | 260 | [James Campbell](https://github.com/jcampbell05) <sub>&#64;jcampbell05</sub> | **166** | 115 | <sub>Lisbon, Portugal</sub> |

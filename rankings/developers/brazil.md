@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,945</b></td>
+<td align="right"><b>23,947</b></td>
 <td align="right">226</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/falvojr"><img src="https://avatars.githubusercontent.com/u/730492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falvojr"><b>Venilton FalvoJr</b></a><br><sub>&#64;falvojr</sub></td>
-<td align="right"><b>6,884</b></td>
+<td align="right"><b>6,885</b></td>
 <td align="right">78</td>
 <td><sub>Araraquara-SP, Brazil</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,934</b></td>
+<td align="right"><b>5,935</b></td>
 <td align="right">331</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -913,8 +913,8 @@
 | 271 | [Felipe Meireles](https://github.com/F3lip32010) <sub>&#64;F3lip32010</sub> | **987** | 67 | <sub>Bauru, Brazil</sub> |
 | 272 | [isaac gomes](https://github.com/isaac545454) <sub>&#64;isaac545454</sub> | **983** | 128 | <sub>são Paulo</sub> |
 | 273 | [Yuri Cunha](https://github.com/isyuricunha-zz) <sub>&#64;isyuricunha-zz</sub> | **983** | 21 | <sub>Brazil</sub> |
-| 274 | [João Batista Neto](https://github.com/netojoaobatista) <sub>&#64;netojoaobatista</sub> | **975** | 69 | <sub>Franca/SP - Brazil</sub> |
-| 275 | [Caio André](https://github.com/caio-andres) <sub>&#64;caio-andres</sub> | **975** | 44 | <sub>Brazil</sub> |
+| 274 | [Caio André](https://github.com/caio-andres) <sub>&#64;caio-andres</sub> | **976** | 44 | <sub>Brazil</sub> |
+| 275 | [João Batista Neto](https://github.com/netojoaobatista) <sub>&#64;netojoaobatista</sub> | **975** | 69 | <sub>Franca/SP - Brazil</sub> |
 | 276 | [Gustavo Neitzke](https://github.com/Gutoneitzke) <sub>&#64;Gutoneitzke</sub> | **975** | 41 | <sub>Brasil</sub> |
 | 277 | [Nathalia Adriele](https://github.com/nathadriele) <sub>&#64;nathadriele</sub> | **974** | 55 | <sub>🇧🇷</sub> |
 | 278 | [Bruno Orlandi](https://github.com/BrOrlandi) <sub>&#64;BrOrlandi</sub> | **973** | 156 | <sub>São Carlos - SP</sub> |
@@ -1107,8 +1107,8 @@
 | 465 | [Mr. Cl0wn - H4ck1ng C0d3r](https://github.com/MrCl0wnLab) <sub>&#64;MrCl0wnLab</sub> | **656** | 49 | <sub>Brasil</sub> |
 | 466 | [Davidson Gomes](https://github.com/DavidsonGomes) <sub>&#64;DavidsonGomes</sub> | **656** | 39 | <sub>Belo Horizonte, Minas Gerais, B…</sub> |
 | 467 | [Anderson Alves](https://github.com/andersonalvesdosreis) <sub>&#64;andersonalvesdosreis</sub> | **655** | 13 | <sub>Minas Gerais-Brasil</sub> |
-| 468 | [Guillaume Falourd](https://github.com/GuillaumeFalourd) <sub>&#64;GuillaumeFalourd</sub> | **654** | 139 | <sub>Uberlândia, MG - BR</sub> |
-| 469 | [Lucas Mazza](https://github.com/lucasmazza) <sub>&#64;lucasmazza</sub> | **654** | 42 | <sub>São Paulo - SP / Brazil</sub> |
+| 468 | [Lucas Mazza](https://github.com/lucasmazza) <sub>&#64;lucasmazza</sub> | **654** | 42 | <sub>São Paulo - SP / Brazil</sub> |
+| 469 | [Guillaume Falourd](https://github.com/GuillaumeFalourd) <sub>&#64;GuillaumeFalourd</sub> | **653** | 139 | <sub>Uberlândia, MG - BR</sub> |
 | 470 | [CJ Patoilo](https://github.com/cjpatoilo) <sub>&#64;cjpatoilo</sub> | **653** | 62 | <sub>Brazil</sub> |
 | 471 | [Lyssa Cavalcanti Backschat](https://github.com/lyssacavalcanti) <sub>&#64;lyssacavalcanti</sub> | **652** | 40 | <sub>São Paulo &#124; Brazil</sub> |
 | 472 | [Akinn Rosa](https://github.com/akinncar) <sub>&#64;akinncar</sub> | **651** | 139 | <sub>Brazil</sub> |

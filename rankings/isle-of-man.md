@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/braydie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/braydie/HowToBeAProgrammer"><b>braydie/HowToBeAProgrammer</b></a><br><sub>A guide on how to be a Programmer - originally published by Robert L Read</sub></td>
-<td align="right"><b>16,332</b></td>
+<td align="right"><b>16,333</b></td>
 <td align="right">1,348</td>
 <td>—</td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_mediatek_4.19"><b>bengris32/android&#95;kernel&#95;mediatek&#95;4.19</b></a><br><sub>A star and a follow would be appreciated, you know?</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>C</td>
 </tr>
 <tr>

@@ -143,23 +143,23 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NHTanvir"><b>Naymul Hasan Tanvir</b></a><br><sub>&#64;NHTanvir</sub></td>
+<td align="right"><b>2,234</b></td>
+<td align="right">218</td>
+<td><sub>Dhaka, Bangladesh</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/KRTirtho"><img src="https://avatars.githubusercontent.com/u/61944859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KRTirtho"><b>Kingkor Roy Tirtho</b></a><br><sub>&#64;KRTirtho</sub></td>
 <td align="right"><b>2,120</b></td>
 <td align="right">129</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/sulaimanbiswas"><img src="https://avatars.githubusercontent.com/u/68651945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sulaimanbiswas"><b>Md Suliman</b></a><br><sub>&#64;sulaimanbiswas</sub></td>
 <td align="right"><b>2,034</b></td>
 <td align="right">71</td>
-<td><sub>Dhaka, Bangladesh</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NHTanvir"><b>Naymul Hasan Tanvir</b></a><br><sub>&#64;NHTanvir</sub></td>
-<td align="right"><b>1,961</b></td>
-<td align="right">218</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
@@ -1106,18 +1106,18 @@
 | 464 | [Md Mustafizur Rahman Sayem](https://github.com/rahmancoder) <sub>&#64;rahmancoder</sub> | **181** | 88 | <sub>Bangladesh</sub> |
 | 465 | [Safwan Rahman](https://github.com/safwanrahman) <sub>&#64;safwanrahman</sub> | **181** | 71 | <sub>Dhaka, Bangladesh</sub> |
 | 466 | [Afiur Rahman Fahim](https://github.com/faahim) <sub>&#64;faahim</sub> | **180** | 101 | <sub>Dhaka, Bangladesh</sub> |
-| 467 | [Md. Abu Bakkar Siddik](https://github.com/abubakkarsiddik1) <sub>&#64;abubakkarsiddik1</sub> | **180** | 38 | <sub>Sylhet, Bangladesh</sub> |
+| 467 | [Tanvir Mahin](https://github.com/TanvirMahin24) <sub>&#64;TanvirMahin24</sub> | **180** | 76 | <sub>Dhaka, Bangladesh</sub> |
 | 468 | [Mohammed Innat](https://github.com/innat) <sub>&#64;innat</sub> | **179** | 138 | <sub>Dhaka, Bangladesh</sub> |
 | 469 | [Shaswata Das](https://github.com/shaswata56) <sub>&#64;shaswata56</sub> | **179** | 107 | <sub>Dhaka, Bangladesh.</sub> |
-| 470 | [Tanvir Mahin](https://github.com/TanvirMahin24) <sub>&#64;TanvirMahin24</sub> | **179** | 76 | <sub>Dhaka, Bangladesh</sub> |
+| 470 | [MD Zannatun Nayeem](https://github.com/rznayeem) <sub>&#64;rznayeem</sub> | **179** | 57 | <sub>Bogura, Bangladesh</sub> |
 | 471 | [Mostafa Hasib](https://github.com/Hasib2202) <sub>&#64;Hasib2202</sub> | **179** | 56 | <sub>Dhaka, Bangladesh</sub> |
-| 472 | [A.F.M. Mahbubur Rahman](https://github.com/m-r-kushal) <sub>&#64;m-r-kushal</sub> | **179** | 28 | <sub>Rajshahi, Bangladesh</sub> |
-| 473 | [Md. Saiful Islam](https://github.com/saifaustcse) <sub>&#64;saifaustcse</sub> | **179** | 10 | <sub>Dhaka, Bangladesh</sub> |
-| 474 | [DARK TEAM LMNx9](https://github.com/LMNx9-JOHNY) <sub>&#64;LMNx9-JOHNY</sub> | **178** | 128 | <sub>Dhaka,Savar</sub> |
-| 475 | [Ador](https://github.com/AdroitAdorKhan) <sub>&#64;AdroitAdorKhan</sub> | **178** | 72 | <sub>Madaripur, Bangladesh</sub> |
-| 476 | [Faisal Ahammad](https://github.com/faisalahammad) <sub>&#64;faisalahammad</sub> | **177** | 206 | <sub>Dhaka, Bangladesh</sub> |
-| 477 | [Nadim Tuhin (Omar Faruque Tuhin)](https://github.com/nadimtuhin) <sub>&#64;nadimtuhin</sub> | **177** | 163 | <sub>Dhaka</sub> |
-| 478 | [MD Zannatun Nayeem](https://github.com/rznayeem) <sub>&#64;rznayeem</sub> | **177** | 57 | <sub>Bogura, Bangladesh</sub> |
+| 472 | [Md. Abu Bakkar Siddik](https://github.com/abubakkarsiddik1) <sub>&#64;abubakkarsiddik1</sub> | **179** | 38 | <sub>Sylhet, Bangladesh</sub> |
+| 473 | [A.F.M. Mahbubur Rahman](https://github.com/m-r-kushal) <sub>&#64;m-r-kushal</sub> | **179** | 28 | <sub>Rajshahi, Bangladesh</sub> |
+| 474 | [Md. Saiful Islam](https://github.com/saifaustcse) <sub>&#64;saifaustcse</sub> | **179** | 10 | <sub>Dhaka, Bangladesh</sub> |
+| 475 | [Faisal Ahammad](https://github.com/faisalahammad) <sub>&#64;faisalahammad</sub> | **178** | 207 | <sub>Dhaka, Bangladesh</sub> |
+| 476 | [DARK TEAM LMNx9](https://github.com/LMNx9-JOHNY) <sub>&#64;LMNx9-JOHNY</sub> | **178** | 128 | <sub>Dhaka,Savar</sub> |
+| 477 | [Ador](https://github.com/AdroitAdorKhan) <sub>&#64;AdroitAdorKhan</sub> | **178** | 72 | <sub>Madaripur, Bangladesh</sub> |
+| 478 | [Nadim Tuhin (Omar Faruque Tuhin)](https://github.com/nadimtuhin) <sub>&#64;nadimtuhin</sub> | **177** | 163 | <sub>Dhaka</sub> |
 | 479 | [Shohanur Rahaman](https://github.com/shohan4556) <sub>&#64;shohan4556</sub> | **177** | 44 | <sub>Dhaka</sub> |
 | 480 | [Farhan](https://github.com/FarHan949) <sub>&#64;FarHan949</sub> | **177** | 31 | <sub>Dhaka Bangladesh</sub> |
 | 481 | [SHAH MD IMRAN HOSSAIN](https://github.com/Imran4424) <sub>&#64;Imran4424</sub> | **176** | 257 | <sub>Dhaka, Bangladesh</sub> |
@@ -1126,20 +1126,20 @@
 | 484 | [Tanvir Islam Streame](https://github.com/tanvirstreame) <sub>&#64;tanvirstreame</sub> | **175** | 150 | <sub>Dhaka, Bangladesh</sub> |
 | 485 | [KHAN ZIAUL HASAN](https://github.com/KhanZiaul) <sub>&#64;KhanZiaul</sub> | **175** | 82 | <sub>Dhaka, Bangladesh</sub> |
 | 486 | [Md. Harun-Or-Rashid](https://github.com/hrsajjad844) <sub>&#64;hrsajjad844</sub> | **175** | 45 | <sub>Tridhara Tower (2nd Floor) 67,…</sub> |
-| 487 | [Md. Meahadi Hasan](https://github.com/meahadi-hasan) <sub>&#64;meahadi-hasan</sub> | **175** | 40 | <sub>Rajshahi, Bangladesh</sub> |
+| 487 | [Md. Meahadi Hasan](https://github.com/meahadi-hasan) <sub>&#64;meahadi-hasan</sub> | **175** | 41 | <sub>Bogura, Bangladesh</sub> |
 | 488 | [Nirjas Jakilim](https://github.com/Nirzak) <sub>&#64;Nirzak</sub> | **174** | 126 | <sub>Dhaka, Bangladesh</sub> |
 | 489 | [S. Shahriar](https://github.com/ShadowShahriar) <sub>&#64;ShadowShahriar</sub> | **174** | 57 | <sub>Dhaka, Bangladesh</sub> |
-| 490 | [Tanvir Ahmed Jisan](https://github.com/jisan-05) <sub>&#64;jisan-05</sub> | **172** | 105 | <sub>Gazipur, Dhaka, Bangladesh</sub> |
-| 491 | [Grinch&#95;](https://github.com/user-grinch) <sub>&#64;user-grinch</sub> | **172** | 100 | <sub>Bangladesh</sub> |
-| 492 | [Jubayer Hossain](https://github.com/hossainlab) <sub>&#64;hossainlab</sub> | **172** | 57 | <sub>Dhaka, Bangladesh</sub> |
-| 493 | [Joynal Abedin](https://github.com/joynal) <sub>&#64;joynal</sub> | **172** | 51 | <sub>Dhaka, Bangladesh</sub> |
-| 494 | [Md. Rejoan Siddiky](https://github.com/oshanto-ctrl) <sub>&#64;oshanto-ctrl</sub> | **172** | 39 | <sub>Dhaka, Bangladesh</sub> |
-| 495 | [Mominul Hoque](https://github.com/mamungtg) <sub>&#64;mamungtg</sub> | **172** | 21 | <sub>Dhaka, Bangladesh</sub> |
-| 496 | [S M Samnoon Abrar](https://github.com/samnoonabrar) <sub>&#64;samnoonabrar</sub> | **171** | 313 | <sub>Dhaka, Bangladesh</sub> |
-| 497 | [Md. Maruf Sarker](https://github.com/mdmarufsarker) <sub>&#64;mdmarufsarker</sub> | **171** | 148 | <sub>Dhaka, Bangladesh</sub> |
-| 498 | [Md Hasanuzzaman](https://github.com/webhasan) <sub>&#64;webhasan</sub> | **171** | 72 | <sub>Dhaka Bangladesh</sub> |
-| 499 | [Imam Uddin](https://github.com/imamuddinpro) <sub>&#64;imamuddinpro</sub> | **171** | 54 | <sub>Feni, Bangladesh.</sub> |
-| 500 | [Md Mahi Romjan](https://github.com/MMRJDevelopment) <sub>&#64;MMRJDevelopment</sub> | **171** | 46 | <sub>Dhaka,Bangladesh</sub> |
+| 490 | [Mominul Hoque](https://github.com/mamungtg) <sub>&#64;mamungtg</sub> | **173** | 21 | <sub>Dhaka, Bangladesh</sub> |
+| 491 | [Tanvir Ahmed Jisan](https://github.com/jisan-05) <sub>&#64;jisan-05</sub> | **172** | 105 | <sub>Gazipur, Dhaka, Bangladesh</sub> |
+| 492 | [Grinch&#95;](https://github.com/user-grinch) <sub>&#64;user-grinch</sub> | **172** | 101 | <sub>Bangladesh</sub> |
+| 493 | [Jubayer Hossain](https://github.com/hossainlab) <sub>&#64;hossainlab</sub> | **172** | 57 | <sub>Dhaka, Bangladesh</sub> |
+| 494 | [Joynal Abedin](https://github.com/joynal) <sub>&#64;joynal</sub> | **172** | 51 | <sub>Dhaka, Bangladesh</sub> |
+| 495 | [Md. Rejoan Siddiky](https://github.com/oshanto-ctrl) <sub>&#64;oshanto-ctrl</sub> | **172** | 39 | <sub>Dhaka, Bangladesh</sub> |
+| 496 | [Md Sabbir Ahammed](https://github.com/infosabbir) <sub>&#64;infosabbir</sub> | **172** | 15 | <sub>Dhaka, Bangladesh</sub> |
+| 497 | [S M Samnoon Abrar](https://github.com/samnoonabrar) <sub>&#64;samnoonabrar</sub> | **171** | 313 | <sub>Dhaka, Bangladesh</sub> |
+| 498 | [Md. Maruf Sarker](https://github.com/mdmarufsarker) <sub>&#64;mdmarufsarker</sub> | **171** | 148 | <sub>Dhaka, Bangladesh</sub> |
+| 499 | [Md Hasanuzzaman](https://github.com/webhasan) <sub>&#64;webhasan</sub> | **171** | 72 | <sub>Dhaka Bangladesh</sub> |
+| 500 | [Imam Uddin](https://github.com/imamuddinpro) <sub>&#64;imamuddinpro</sub> | **171** | 54 | <sub>Feni, Bangladesh.</sub> |
 
 </details>
 
@@ -1148,18 +1148,18 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Jishan](https://github.com/jishanws) <sub>&#64;jishanws</sub> | **171** | 24 | <sub>Dhaka, Bangladesh</sub> |
-| 502 | [Md Sabbir Ahammed](https://github.com/infosabbir) <sub>&#64;infosabbir</sub> | **171** | 15 | <sub>Dhaka, Bangladesh</sub> |
+| 501 | [Md Mahi Romjan](https://github.com/MMRJDevelopment) <sub>&#64;MMRJDevelopment</sub> | **171** | 46 | <sub>Dhaka,Bangladesh</sub> |
+| 502 | [Jishan](https://github.com/jishanws) <sub>&#64;jishanws</sub> | **171** | 24 | <sub>Dhaka, Bangladesh</sub> |
 | 503 | [Jakir Hossain](https://github.com/jakirseu) <sub>&#64;jakirseu</sub> | **169** | 82 | <sub>Dhaka, Bangladesh</sub> |
 | 504 | [Jahaidul Islam](https://github.com/jahaidul) <sub>&#64;jahaidul</sub> | **169** | 26 | <sub>Chittagong, Bangladesh</sub> |
 | 505 | [Esraq Humayun Eisty](https://github.com/Esraq) <sub>&#64;Esraq</sub> | **168** | 181 | <sub>Dhaka</sub> |
 | 506 | [Sahadat Hossain](https://github.com/shahincsejnu) <sub>&#64;shahincsejnu</sub> | **168** | 82 | <sub>Dhaka, Bangladesh</sub> |
 | 507 | [Keramot UL Islam](https://github.com/AbmSourav) <sub>&#64;AbmSourav</sub> | **168** | 53 | <sub>Rangpur, Bangladesh</sub> |
 | 508 | [Muntasir Mustafa](https://github.com/muntasirmustafa249) <sub>&#64;muntasirmustafa249</sub> | **168** | 24 | <sub>Dhaka, Bangladesh</sub> |
-| 509 | [Anisur Rahman Shahin](https://github.com/AR-Shahin) <sub>&#64;AR-Shahin</sub> | **167** | 169 | <sub>Mohakhali,Dhaka,Bangladesh</sub> |
-| 510 | [SHAYKOT HOSSAIN SELIM](https://github.com/shaykotselim) <sub>&#64;shaykotselim</sub> | **167** | 32 | <sub>Dhaka, Bangladesh</sub> |
-| 511 | [MD AL EMRAN](https://github.com/mdalemrananas) <sub>&#64;mdalemrananas</sub> | **167** | 21 | <sub>Dhaka, Bangladesh</sub> |
-| 512 | [Aminul](https://github.com/alihassanhk) <sub>&#64;alihassanhk</sub> | **167** | 2 | <sub>Dhaka, Bangladesh</sub> |
+| 509 | [Aminul](https://github.com/alihassanhk) <sub>&#64;alihassanhk</sub> | **168** | 2 | <sub>Dhaka, Bangladesh</sub> |
+| 510 | [Anisur Rahman Shahin](https://github.com/AR-Shahin) <sub>&#64;AR-Shahin</sub> | **167** | 169 | <sub>Mohakhali,Dhaka,Bangladesh</sub> |
+| 511 | [SHAYKOT HOSSAIN SELIM](https://github.com/shaykotselim) <sub>&#64;shaykotselim</sub> | **167** | 32 | <sub>Dhaka, Bangladesh</sub> |
+| 512 | [MD AL EMRAN](https://github.com/mdalemrananas) <sub>&#64;mdalemrananas</sub> | **167** | 21 | <sub>Dhaka, Bangladesh</sub> |
 | 513 | [Md Abul Khayer Sarder](https://github.com/MyselfKhayer) <sub>&#64;MyselfKhayer</sub> | **167** | 1 | <sub>Dhaka, Bangladesh</sub> |
 | 514 | [Sazzad Hossain (Tushar) Khan](https://github.com/itsazzad) <sub>&#64;itsazzad</sub> | **166** | 151 | <sub>Baliakandi, Rajbari, Dhaka, Ban…</sub> |
 | 515 | [Saidur Rahman](https://github.com/saidurraahmaan) <sub>&#64;saidurraahmaan</sub> | **166** | 82 | <sub>Mirpur, Dhaka, Bangladesh</sub> |
@@ -1592,15 +1592,15 @@
 | 934 | [Al Galib♾️](https://github.com/flyapex) <sub>&#64;flyapex</sub> | **97** | 56 | <sub>Bangladesh</sub> |
 | 935 | [Ashraful Haque Tani](https://github.com/AshrafulHaqueToni) <sub>&#64;AshrafulHaqueToni</sub> | **97** | 34 | <sub>Dhaka,Bangladesh</sub> |
 | 936 | [Sakibul Islam](https://github.com/Sakib62) <sub>&#64;Sakib62</sub> | **97** | 30 | <sub>Sylhet, Bangladesh</sub> |
-| 937 | [Prial Islam](https://github.com/0xPrial) <sub>&#64;0xPrial</sub> | **97** | 7 | <sub>Bangladesh</sub> |
-| 938 | [Monzoor Elahi Mohammed Abdullah](https://github.com/MonzoorElahi) <sub>&#64;MonzoorElahi</sub> | **97** | 5 | <sub>Dhaka, Bangladesh</sub> |
-| 939 | [Mr. BL4ZE](https://github.com/T34mV18rs) <sub>&#64;T34mV18rs</sub> | **97** | 4 | <sub>Bangladesh</sub> |
-| 940 | [Shariar Islam](https://github.com/ShariarNiaj05) <sub>&#64;ShariarNiaj05</sub> | **96** | 103 | <sub>Chattogram, Bangladesh</sub> |
-| 941 | [Bappy Das](https://github.com/Bappy-Das) <sub>&#64;Bappy-Das</sub> | **96** | 99 | <sub>Dhaka,Bangladesh</sub> |
-| 942 | [Abir Arafat Chawdhury](https://github.com/abirxdhack) <sub>&#64;abirxdhack</sub> | **96** | 69 | <sub>Khalilpur Bazar, Faridpur,Dhaka…</sub> |
-| 943 | [Shadman Shadab](https://github.com/oneshadab) <sub>&#64;oneshadab</sub> | **96** | 38 | <sub>Dhaka, Bangladesh</sub> |
-| 944 | [Saadman Sakib](https://github.com/saadmansakib47) <sub>&#64;saadmansakib47</sub> | **96** | 24 | <sub>Dhaka,Bangladesh</sub> |
-| 945 | [Md. Imran Choudhury](https://github.com/imrankst1221) <sub>&#64;imrankst1221</sub> | **96** | 12 | <sub>Bangladesh</sub> |
+| 937 | [Md. Imran Choudhury](https://github.com/imrankst1221) <sub>&#64;imrankst1221</sub> | **97** | 12 | <sub>Bangladesh</sub> |
+| 938 | [Prial Islam](https://github.com/0xPrial) <sub>&#64;0xPrial</sub> | **97** | 7 | <sub>Bangladesh</sub> |
+| 939 | [Monzoor Elahi Mohammed Abdullah](https://github.com/MonzoorElahi) <sub>&#64;MonzoorElahi</sub> | **97** | 5 | <sub>Dhaka, Bangladesh</sub> |
+| 940 | [Mr. BL4ZE](https://github.com/T34mV18rs) <sub>&#64;T34mV18rs</sub> | **97** | 4 | <sub>Bangladesh</sub> |
+| 941 | [Shariar Islam](https://github.com/ShariarNiaj05) <sub>&#64;ShariarNiaj05</sub> | **96** | 103 | <sub>Chattogram, Bangladesh</sub> |
+| 942 | [Bappy Das](https://github.com/Bappy-Das) <sub>&#64;Bappy-Das</sub> | **96** | 99 | <sub>Dhaka,Bangladesh</sub> |
+| 943 | [Abir Arafat Chawdhury](https://github.com/abirxdhack) <sub>&#64;abirxdhack</sub> | **96** | 69 | <sub>Khalilpur Bazar, Faridpur,Dhaka…</sub> |
+| 944 | [Shadman Shadab](https://github.com/oneshadab) <sub>&#64;oneshadab</sub> | **96** | 38 | <sub>Dhaka, Bangladesh</sub> |
+| 945 | [Saadman Sakib](https://github.com/saadmansakib47) <sub>&#64;saadmansakib47</sub> | **96** | 24 | <sub>Dhaka,Bangladesh</sub> |
 | 946 | [Tech Ethical](https://github.com/TechEthical) <sub>&#64;TechEthical</sub> | **96** | 6 | <sub>Dhaka</sub> |
 | 947 | [Rizwan Hasan](https://github.com/Rizwan-Hasan) <sub>&#64;Rizwan-Hasan</sub> | **95** | 185 | <sub>Chattogram, Bangladesh</sub> |
 | 948 | [Md Ashraf Uddin](https://github.com/ashrafbd1496) <sub>&#64;ashrafbd1496</sub> | **95** | 184 | <sub>Chittagong,Bangladesh</sub> |
@@ -1669,11 +1669,11 @@
 | Dhaka | 497 | ████████ | #1 <a href="https://github.com/htr-tech">&#64;htr-tech</a> |
 | Sylhet | 26 | ▍ | #53 <a href="https://github.com/CodewithShahriar">&#64;CodewithShahriar</a> |
 | Chittagong | 23 | ▍ | #104 <a href="https://github.com/abedinforhan">&#64;abedinforhan</a> |
-| Rajshahi | 19 | ▎ | #149 <a href="https://github.com/Sakib-Haque-Zisan">&#64;Sakib-Haque-Zisan</a> |
+| Rajshahi | 18 | ▎ | #149 <a href="https://github.com/Sakib-Haque-Zisan">&#64;Sakib-Haque-Zisan</a> |
 | Khulna | 15 | ▎ | #2 <a href="https://github.com/NazmusSayad">&#64;NazmusSayad</a> |
 | Dhaka Bangladesh | 15 | ▎ | #66 <a href="https://github.com/ryihan">&#64;ryihan</a> |
 | Rangpur | 9 | ▏ | #25 <a href="https://github.com/Ishtiak007">&#64;Ishtiak007</a> |
-| Bogura | 7 | ▏ | #94 <a href="https://github.com/shihabuddin-dev">&#64;shihabuddin-dev</a> |
+| Bogura | 8 | ▏ | #94 <a href="https://github.com/shihabuddin-dev">&#64;shihabuddin-dev</a> |
 | Chattogram | 6 | ▏ | #201 <a href="https://github.com/mahtamun-hoque-fahim">&#64;mahtamun-hoque-fahim</a> |
 | Pabna | 6 | ▏ | #283 <a href="https://github.com/wasi-master">&#64;wasi-master</a> |
 | Feni | 5 | ▏ | #45 <a href="https://github.com/abdulmazidakash">&#64;abdulmazidakash</a> |

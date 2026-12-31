@@ -867,18 +867,18 @@
 | 233 | [Karina Bartolomé](https://github.com/karbartolome) <sub>&#64;karbartolome</sub> | **180** | 40 | <sub>Argentina</sub> |
 | 234 | [Humberto Rivero](https://github.com/humbertodrc) <sub>&#64;humbertodrc</sub> | **179** | 268 | <sub>Argentina</sub> |
 | 235 | [Lucas Ontivero](https://github.com/lontivero) <sub>&#64;lontivero</sub> | **179** | 124 | <sub>Córdoba, Argentina</sub> |
-| 236 | [Pablo Soifer](https://github.com/Draculinio) <sub>&#64;Draculinio</sub> | **175** | 63 | <sub>Argentina</sub> |
-| 237 | [Alfredo Ortega](https://github.com/ortegaalfredo) <sub>&#64;ortegaalfredo</sub> | **175** | 53 | <sub>Buenos Aires, Argentina</sub> |
-| 238 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **174** | 133 | <sub>Argentina, Buenos Aires</sub> |
+| 236 | [Eduardo Omar Arede](https://github.com/RadamantiumX) <sub>&#64;RadamantiumX</sub> | **176** | 133 | <sub>Argentina, Buenos Aires</sub> |
+| 237 | [Pablo Soifer](https://github.com/Draculinio) <sub>&#64;Draculinio</sub> | **175** | 63 | <sub>Argentina</sub> |
+| 238 | [Alfredo Ortega](https://github.com/ortegaalfredo) <sub>&#64;ortegaalfredo</sub> | **175** | 55 | <sub>Buenos Aires, Argentina</sub> |
 | 239 | [Wan Cirone](https://github.com/WanCirone) <sub>&#64;WanCirone</sub> | **174** | 21 | <sub>Buenos Aires, Argentina</sub> |
 | 240 | [JuanJo Ciarlante](https://github.com/jjo) <sub>&#64;jjo</sub> | **173** | 104 | <sub>Mendoza, Argentina</sub> |
 | 241 | [Federico Andres Lois](https://github.com/redknightlois) <sub>&#64;redknightlois</sub> | **173** | 51 | <sub>Buenos Aires - Argentina</sub> |
 | 242 | [Cristhian Duran](https://github.com/durancristhian) <sub>&#64;durancristhian</sub> | **173** | 49 | <sub>Buenos Aires, Argentina</sub> |
 | 243 | [EduMMoreno](https://github.com/EduMMorenolp) <sub>&#64;EduMMorenolp</sub> | **172** | 85 | <sub>Argentina</sub> |
-| 244 | [Natanael Lima](https://github.com/natanael-lima) <sub>&#64;natanael-lima</sub> | **172** | 37 | <sub>Jujuy, Argentina</sub> |
-| 245 | [Pablo Ruiz](https://github.com/pabloruiz55) <sub>&#64;pabloruiz55</sub> | **172** | 36 | <sub>Buenos Aires, Argentina</sub> |
-| 246 | [César Casas](https://github.com/lortmorris) <sub>&#64;lortmorris</sub> | **172** | 13 | <sub>Buenos Aires, Argentina</sub> |
-| 247 | [Masse Fierro](https://github.com/elmasse) <sub>&#64;elmasse</sub> | **171** | 38 | <sub>La Plata, Buenos Aires.</sub> |
+| 244 | [Pablo Ruiz](https://github.com/pabloruiz55) <sub>&#64;pabloruiz55</sub> | **172** | 36 | <sub>Buenos Aires, Argentina</sub> |
+| 245 | [César Casas](https://github.com/lortmorris) <sub>&#64;lortmorris</sub> | **172** | 13 | <sub>Buenos Aires, Argentina</sub> |
+| 246 | [Masse Fierro](https://github.com/elmasse) <sub>&#64;elmasse</sub> | **171** | 38 | <sub>La Plata, Buenos Aires.</sub> |
+| 247 | [Natanael Lima](https://github.com/natanael-lima) <sub>&#64;natanael-lima</sub> | **171** | 37 | <sub>Jujuy, Argentina</sub> |
 | 248 | [Santiago Carmuega](https://github.com/scarmuega) <sub>&#64;scarmuega</sub> | **171** | 32 | <sub>Buenos Aires, Argentina</sub> |
 | 249 | [Ramiro Saenz](https://github.com/saenzramiro) <sub>&#64;saenzramiro</sub> | **170** | 38 | <sub>Rosario, Argentina</sub> |
 | 250 | [Alberto Solino](https://github.com/asolino) <sub>&#64;asolino</sub> | **170** | 8 | <sub>Argentina</sub> |
@@ -891,7 +891,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Andrés Nicolás Tonello](https://github.com/andreuscafe) <sub>&#64;andreuscafe</sub> | **168** | 57 | <sub>Buenos Aires, Argentina</sub> |
-| 252 | [Fermin Rodriguez Penelas](https://github.com/ferminrp) <sub>&#64;ferminrp</sub> | **168** | 24 | <sub>Buenos Aires, Argentina</sub> |
+| 252 | [Fermin Rodriguez Penelas](https://github.com/ferminrp) <sub>&#64;ferminrp</sub> | **168** | 25 | <sub>Buenos Aires, Argentina</sub> |
 | 253 | [Federico Carles](https://github.com/fedecarles) <sub>&#64;fedecarles</sub> | **167** | 33 | <sub>Buenos Aires</sub> |
 | 254 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **166** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
 | 255 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **166** | 107 | <sub>Argentina - Buenos Aires</sub> |

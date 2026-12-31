@@ -129,24 +129,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tino097"><b>Konstantin Sivakov</b></a><br><sub>&#64;tino097</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">89</td>
-<td><sub>Bitola, North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/visar"><img src="https://avatars.githubusercontent.com/u/188270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visar"><b>Visar Zejnullahu</b></a><br><sub>&#64;visar</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">247</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/eritislami"><img src="https://avatars.githubusercontent.com/u/22680785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eritislami"><b>Erit Islami</b></a><br><sub>&#64;eritislami</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">6</td>
 <td><sub>Struga, North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/tino097"><img src="https://avatars.githubusercontent.com/u/2707446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tino097"><b>Konstantin Sivakov</b></a><br><sub>&#64;tino097</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">89</td>
+<td><sub>Bitola, North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1670,7 +1670,7 @@
 | Bitola | 47 | ▋ | #2 <a href="https://github.com/ZoranPandovski">&#64;ZoranPandovski</a> |
 | Kumanovo | 13 | ▏ | #76 <a href="https://github.com/FlamurL">&#64;FlamurL</a> |
 | Tetovo | 11 | ▏ | #200 <a href="https://github.com/DardanIseni">&#64;DardanIseni</a> |
-| Struga | 10 | ▏ | #18 <a href="https://github.com/eritislami">&#64;eritislami</a> |
+| Struga | 10 | ▏ | #17 <a href="https://github.com/eritislami">&#64;eritislami</a> |
 | Ohrid | 9 | ▏ | #133 <a href="https://github.com/Petkoski">&#64;Petkoski</a> |
 | Veles | 8 | ▏ | #358 <a href="https://github.com/Matkach">&#64;Matkach</a> |
 | Strumica | 7 | ▏ | #208 <a href="https://github.com/Vangel22">&#64;Vangel22</a> |

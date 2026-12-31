@@ -5,7 +5,7 @@
 "country": {"code":"MO","name":"Macao","slug":"macao"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":40,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":16,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":40,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":1,"terms":16,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOHeTR4g","name":"ecs","nameWithOwner":"spiritLHLS/ecs","url":"https://github.com/spiritLHLS/ecs","description":"VPS 融合怪服务器测评脚本 —— 更推荐使用无环境依赖的 Go 版本：https://github.com/oneclickvirt/ecs VPS Fusion Monster Server Test Script — we now recommend the Go version (zero external…","stars":7412,"forks":559,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2022-06-09T06:42:46Z","pushedAt":"2026-12-15T08:47:41Z","archived":false,"owner":{"login":"spiritLHLS","name":"spiritlhl","type":"User","url":"https://github.com/spiritLHLS","location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNDAwMTExNDU=","name":"openwrt","nameWithOwner":"Lienol/openwrt","url":"https://github.com/Lienol/openwrt","description":"Lienol's Modified OpenWrt source","stars":3659,"forks":1737,"primaryLanguage":"C","license":{"spdxId":"NOASSERTION"},"createdAt":"2020-02-12T12:47:43Z","pushedAt":"2026-12-23T16:18:22Z","archived":false,"owner":{"login":"Lienol","name":"Li2nOnline","type":"User","url":"https://github.com/Lienol","location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOIUXSDQ","name":"DeepSA","nameWithOwner":"Shihang-Wang-58/DeepSA","url":"https://github.com/Shihang-Wang-58/DeepSA","description":"A Deep-learning Driven Predictor of Compound Synthesis Accessibility","stars":40,"forks":9,"primaryLanguage":"Python","license":null,"createdAt":"2022-10-27T05:59:08Z","pushedAt":"2025-06-06T06:45:21Z","archived":false,"owner":{"login":"Shihang-Wang-58","name":"Shihang Wang","type":"User","url":"https://github.com/Shihang-Wang-58","location":"Macao","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyOTUyOTA4MzI=","name":"CTF-Write-UP","nameWithOwner":"MOCSCTF/CTF-Write-UP","url":"https://github.com/MOCSCTF/CTF-Write-UP","description":"澳門網絡安全暨奪旗競賽協會(Macau Cyber Security and Capture The Flag Association)MOCSCTF/MOCTF","stars":40,"forks":7,"primaryLanguage":"Python","license":null,"createdAt":"2020-09-14T03:12:22Z","pushedAt":"2023-02-07T15:07:46Z","archived":false,"owner":{"login":"MOCSCTF","name":"澳門網絡安全暨奪旗競賽協會","type":"Organization","url":"https://github.com/MOCSCTF","location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "f63f01ff4d01c612",
-"updatedAt": "2026-12-31T21:33:49.735Z",
+"contentHash": "076af301eb8d6ae2",
+"updatedAt": "2026-12-31T22:18:35.593Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-31T21:33:49.735Z"
+"generatedAt": "2026-12-31T22:18:35.593Z"
 }

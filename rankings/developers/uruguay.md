@@ -930,7 +930,7 @@
 | 288 | [Hugo Gomez](https://github.com/Lunerio) <sub>&#64;Lunerio</sub> | **32** | 2 | <sub>Montevideo, Uruguay</sub> |
 | 289 | [Romina Carbajal](https://github.com/RCarbajal12) <sub>&#64;RCarbajal12</sub> | **32** | 1 | <sub>Canelones, Uruguay</sub> |
 | 290 | [Cyan Ogilvie](https://github.com/cyanogilvie) <sub>&#64;cyanogilvie</sub> | **31** | 87 | <sub>Uruguay</sub> |
-| 291 | [Victor Silva](https://github.com/vmsilvamolina) <sub>&#64;vmsilvamolina</sub> | **31** | 51 | <sub>Montevideo, Uruguay</sub> |
+| 291 | [Victor Silva](https://github.com/vmsilvamolina) <sub>&#64;vmsilvamolina</sub> | **31** | 50 | <sub>Montevideo, Uruguay</sub> |
 | 292 | [Gianfranco Zas](https://github.com/snmgian) <sub>&#64;snmgian</sub> | **31** | 42 | <sub>MVD Uruguay</sub> |
 | 293 | [Agustina Chaer](https://github.com/agch-dev) <sub>&#64;agch-dev</sub> | **31** | 39 | <sub>Uruguay</sub> |
 | 294 | [Mathias Ramilo](https://github.com/mathiramilo) <sub>&#64;mathiramilo</sub> | **31** | 39 | <sub>Montevideo, Uruguay</sub> |

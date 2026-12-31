@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-17T15:54:22.601Z",
 "terms": {"count":16,"fingerprint":"16:a63d1537"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Macao","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T19:43:52.308Z","stats":{"pages":6}},
+"active": {"term":"Macau","kind":"users","queue":[{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T21:52:42.939Z","stats":{"splits":2,"leaves":2,"pages":2}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:49:32.075Z","completedAt":"2026-12-17T15:54:22.601Z","terms":16,"unresolved":0}
 ],
-"stats": {"requests":114,"pages":90,"accounts":1886},
-"updatedAt": "2026-12-17T10:12:45.120Z"
+"stats": {"requests":120,"pages":94,"accounts":1897},
+"updatedAt": "2026-12-31T21:52:42.939Z"
 }

@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/webmaxru"><img src="https://avatars.githubusercontent.com/u/1560278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/webmaxru"><b>Maxim Salnikov</b></a><br><sub>&#64;webmaxru</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">287</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -848,17 +848,17 @@
 | 214 | [Carsten Maartmann-Moe](https://github.com/carmaa) <sub>&#64;carmaa</sub> | **182** | 16 | <sub>Oslo</sub> |
 | 215 | [Håvard Fossli](https://github.com/hfossli) <sub>&#64;hfossli</sub> | **180** | 102 | <sub>Oslo, Norway</sub> |
 | 216 | [Robin Heggelund Hansen](https://github.com/robinheghan) <sub>&#64;robinheghan</sub> | **180** | 32 | <sub>Norway</sub> |
-| 217 | [Jan Egil Ring](https://github.com/janegilring) <sub>&#64;janegilring</sub> | **178** | 123 | <sub>Norway</sub> |
-| 218 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **177** | 165 | <sub>Oslo, Norway</sub> |
+| 217 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **177** | 165 | <sub>Oslo, Norway</sub> |
+| 218 | [Jan Egil Ring](https://github.com/janegilring) <sub>&#64;janegilring</sub> | **177** | 123 | <sub>Norway</sub> |
 | 219 | [Asbjorn Enge](https://github.com/asbjornenge) <sub>&#64;asbjornenge</sub> | **176** | 269 | <sub>Norway</sub> |
 | 220 | [Alexey Alekhin](https://github.com/laughedelic) <sub>&#64;laughedelic</sub> | **176** | 142 | <sub>Oslo, Norway</sub> |
 | 221 | [Suyog Jadhav](https://github.com/IAmSuyogJadhav) <sub>&#64;IAmSuyogJadhav</sub> | **176** | 86 | <sub>Tromsø, Norway</sub> |
 | 222 | [Marius](https://github.com/ExpDev07) <sub>&#64;ExpDev07</sub> | **176** | 50 | <sub>Norway</sub> |
 | 223 | [Anne Fouilloux](https://github.com/annefou) <sub>&#64;annefou</sub> | **175** | 371 | <sub>Oslo, NO</sub> |
 | 224 | [Tor Arne Vestbø](https://github.com/torarnv) <sub>&#64;torarnv</sub> | **175** | 98 | <sub>Oslo, Norway</sub> |
-| 225 | [xenocidewiki](https://github.com/xenocidewiki) <sub>&#64;xenocidewiki</sub> | **175** | 44 | <sub>Norway</sub> |
+| 225 | [xenocidewiki](https://github.com/xenocidewiki) <sub>&#64;xenocidewiki</sub> | **175** | 45 | <sub>Norway</sub> |
 | 226 | [Trond A Ekseth](https://github.com/haste) <sub>&#64;haste</sub> | **174** | 58 | <sub>Oslo, Norway</sub> |
-| 227 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **172** | 111 | <sub>Oslo, Norway</sub> |
+| 227 | [Bjørge Næss](https://github.com/bjoerge) <sub>&#64;bjoerge</sub> | **173** | 111 | <sub>Oslo, Norway</sub> |
 | 228 | [Torbjørn Rognes](https://github.com/torognes) <sub>&#64;torognes</sub> | **172** | 21 | <sub>Oslo, Norway</sub> |
 | 229 | [Simen](https://github.com/Roxedus) <sub>&#64;Roxedus</sub> | **171** | 53 | <sub>Oslo</sub> |
 | 230 | [Austin Bingham](https://github.com/abingham) <sub>&#64;abingham</sub> | **170** | 236 | <sub>Heggedal, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

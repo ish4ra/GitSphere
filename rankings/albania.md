@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/simple-php-website"><b>banago/simple-php-website</b></a><br><sub>An introductory example of how to build a simple and minimal website built with PHP.</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">804</td>
 <td>HTML</td>
 </tr>
@@ -739,7 +739,7 @@
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
 | No language detected | 6 | ██▉ | 529 | #23 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
 | Go | 4 | █▉ | 814 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
-| HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
+| HTML | 3 | █▍ | 603 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 85 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
 | C++ | 2 | █ | 711 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |

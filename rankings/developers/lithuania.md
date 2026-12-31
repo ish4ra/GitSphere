@@ -528,23 +528,23 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/DarkaOnLine"><img src="https://avatars.githubusercontent.com/u/1171698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkaOnLine"><b>Darius Matulionis</b></a><br><sub>&#64;DarkaOnLine</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">14</td>
-<td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/M1ndas"><img src="https://avatars.githubusercontent.com/u/7895269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M1ndas"><b>M1ndas</b></a><br><sub>&#64;M1ndas</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">160</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/deniz-blue"><img src="https://avatars.githubusercontent.com/u/43997085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniz-blue"><b>deniz</b></a><br><sub>&#64;deniz-blue</sub></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">88</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/DarkaOnLine"><img src="https://avatars.githubusercontent.com/u/1171698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkaOnLine"><b>Darius Matulionis</b></a><br><sub>&#64;DarkaOnLine</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">14</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
@@ -1314,7 +1314,7 @@
 | 664 | [Sigita](https://github.com/SigitaZaromskiene) <sub>&#64;SigitaZaromskiene</sub> | **13** | 60 | <sub>Kaunas</sub> |
 | 665 | [Matas Mažeika](https://github.com/matasmazeikaa) <sub>&#64;matasmazeikaa</sub> | **13** | 58 | <sub>Lithuania</sub> |
 | 666 | [Aurelijus Banelis](https://github.com/aurelijusb) <sub>&#64;aurelijusb</sub> | **13** | 52 | <sub>Lithuania</sub> |
-| 667 | [Audrius Karabanovas](https://github.com/shivas) <sub>&#64;shivas</sub> | **13** | 51 | <sub>Vilnius, Lithuania</sub> |
+| 667 | [Audrius Karabanovas](https://github.com/shivas) <sub>&#64;shivas</sub> | **13** | 52 | <sub>Vilnius, Lithuania</sub> |
 | 668 | [Crypto Tygas](https://github.com/tygas) <sub>&#64;tygas</sub> | **13** | 46 | <sub>Lithuania, Kaunas</sub> |
 | 669 | [Alvydas Vitkauskas](https://github.com/avitkauskas) <sub>&#64;avitkauskas</sub> | **13** | 44 | <sub>Vilnius, Lithuania</sub> |
 | 670 | [Žygimantas Gatelis](https://github.com/zygisx) <sub>&#64;zygisx</sub> | **13** | 40 | <sub>Vilnius, Lithuania</sub> |

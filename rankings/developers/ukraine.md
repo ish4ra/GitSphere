@@ -874,13 +874,13 @@
 | 240 | [Andrew Dunai](https://github.com/and3rson) <sub>&#64;and3rson</sub> | **178** | 169 | <sub>🦁Lviv, 🇺🇦 Ukraine</sub> |
 | 241 | [Yevhen Bobrov](https://github.com/yevhen) <sub>&#64;yevhen</sub> | **178** | 105 | <sub>Kiev, Ukraine</sub> |
 | 242 | [Український Дата Хаб](https://github.com/uadata) <sub>&#64;uadata</sub> | **178** | 1 | <sub>Ukraine, Kyiv</sub> |
-| 243 | [Volodymyr Dvernytskyi](https://github.com/Drakonian) <sub>&#64;Drakonian</sub> | **177** | 32 | <sub>Ukraine</sub> |
-| 244 | [Ruslan](https://github.com/dux228) <sub>&#64;dux228</sub> | **177** | 17 | <sub>Ukraine, Lviv</sub> |
-| 245 | [Oleksandr](https://github.com/Skydev0h) <sub>&#64;Skydev0h</sub> | **176** | 64 | <sub>Kyiv, Ukraine</sub> |
+| 243 | [Oleksandr](https://github.com/Skydev0h) <sub>&#64;Skydev0h</sub> | **177** | 64 | <sub>Kyiv, Ukraine</sub> |
+| 244 | [Volodymyr Dvernytskyi](https://github.com/Drakonian) <sub>&#64;Drakonian</sub> | **177** | 32 | <sub>Ukraine</sub> |
+| 245 | [Ruslan](https://github.com/dux228) <sub>&#64;dux228</sub> | **177** | 17 | <sub>Ukraine, Lviv</sub> |
 | 246 | [Emre Başkan](https://github.com/TheCoderDream) <sub>&#64;TheCoderDream</sub> | **175** | 124 | <sub>Kiev</sub> |
-| 247 | [Sergey Podobry](https://github.com/SergiusTheBest) <sub>&#64;SergiusTheBest</sub> | **175** | 35 | <sub>Kyiv, Ukraine</sub> |
-| 248 | [Sasha Zmts 🇺🇦](https://github.com/zmts) <sub>&#64;zmts</sub> | **175** | 22 | <sub>Ukraine/Kyiv</sub> |
-| 249 | [Artur Termenji](https://github.com/atermenji) <sub>&#64;atermenji</sub> | **174** | 40 | <sub>Kiev, Ukraine</sub> |
+| 247 | [Artur Termenji](https://github.com/atermenji) <sub>&#64;atermenji</sub> | **175** | 40 | <sub>Kiev, Ukraine</sub> |
+| 248 | [Sergey Podobry](https://github.com/SergiusTheBest) <sub>&#64;SergiusTheBest</sub> | **175** | 35 | <sub>Kyiv, Ukraine</sub> |
+| 249 | [Sasha Zmts 🇺🇦](https://github.com/zmts) <sub>&#64;zmts</sub> | **175** | 22 | <sub>Ukraine/Kyiv</sub> |
 | 250 | [Andy Karpov](https://github.com/andykarpov) <sub>&#64;andykarpov</sub> | **172** | 201 | <sub>Ukraine</sub> |
 
 </details>
@@ -893,12 +893,12 @@
 | 251 | [Artem Denysov](https://github.com/denar90) <sub>&#64;denar90</sub> | **172** | 179 | <sub>Ukraine</sub> |
 | 252 | [Dmitriy Mozgovoy](https://github.com/DigitalBrainJS) <sub>&#64;DigitalBrainJS</sub> | **172** | 27 | <sub>Kyiv, Ukraine</sub> |
 | 253 | [Slava](https://github.com/bacher09) <sub>&#64;bacher09</sub> | **169** | 53 | <sub>Ukraine</sub> |
-| 254 | [Volodymyr Serbulenko](https://github.com/vvv-sss) <sub>&#64;vvv-sss</sub> | **168** | 14 | <sub>Odesa, Ukraine</sub> |
-| 255 | [Vse Mozhe Buty](https://github.com/vsemozhetbyt) <sub>&#64;vsemozhetbyt</sub> | **168** | 7 | <sub>Kyiv, Ukraine</sub> |
-| 256 | [Ihor Kalnytskyi](https://github.com/ikalnytskyi) <sub>&#64;ikalnytskyi</sub> | **167** | 37 | <sub>Ukraine</sub> |
-| 257 | [Team](https://github.com/Team-on) <sub>&#64;Team-on</sub> | **167** | 20 | <sub>Kyiv, Ukraine</sub> |
-| 258 | [Andrii Hulenko](https://github.com/shelooks16) <sub>&#64;shelooks16</sub> | **167** | 15 | <sub>Ukraine</sub> |
-| 259 | [MarcaDian](https://github.com/MarcaDian) <sub>&#64;MarcaDian</sub> | **167** | 2 | <sub>Ukraine</sub> |
+| 254 | [MarcaDian](https://github.com/MarcaDian) <sub>&#64;MarcaDian</sub> | **169** | 2 | <sub>Ukraine</sub> |
+| 255 | [Volodymyr Serbulenko](https://github.com/vvv-sss) <sub>&#64;vvv-sss</sub> | **168** | 14 | <sub>Odesa, Ukraine</sub> |
+| 256 | [Vse Mozhe Buty](https://github.com/vsemozhetbyt) <sub>&#64;vsemozhetbyt</sub> | **168** | 7 | <sub>Kyiv, Ukraine</sub> |
+| 257 | [Ihor Kalnytskyi](https://github.com/ikalnytskyi) <sub>&#64;ikalnytskyi</sub> | **167** | 37 | <sub>Ukraine</sub> |
+| 258 | [Team](https://github.com/Team-on) <sub>&#64;Team-on</sub> | **167** | 20 | <sub>Kyiv, Ukraine</sub> |
+| 259 | [Andrii Hulenko](https://github.com/shelooks16) <sub>&#64;shelooks16</sub> | **167** | 15 | <sub>Ukraine</sub> |
 | 260 | [0x000cb](https://github.com/0x000cb) <sub>&#64;0x000cb</sub> | **167** | 0 | <sub>Ukraine, Kiev</sub> |
 | 261 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
 | 262 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **164** | 136 | <sub>Ukraine</sub> |

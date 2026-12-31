@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/Maxd646"><img src="https://avatars.githubusercontent.com/u/184818393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxd646"><b>Daniel Kebede</b></a><br><sub>&#64;Maxd646</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">34</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>

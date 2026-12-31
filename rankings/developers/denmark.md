@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,691</b></td>
+<td align="right"><b>24,692</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/simonklee"><img src="https://avatars.githubusercontent.com/u/52795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonklee"><b>Simon Klee</b></a><br><sub>&#64;simonklee</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">119</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
@@ -844,7 +844,7 @@
 | 210 | [Vinicius Rossado](https://github.com/vinirossado) <sub>&#64;vinirossado</sub> | **181** | 61 | <sub>Aarhus</sub> |
 | 211 | [Kræn Hansen](https://github.com/kraenhansen) <sub>&#64;kraenhansen</sub> | **180** | 149 | <sub>Roskilde, Denmark</sub> |
 | 212 | [nietras](https://github.com/nietras) <sub>&#64;nietras</sub> | **179** | 87 | <sub>Denmark</sub> |
-| 213 | [Manjaro](https://github.com/kalachbeg) <sub>&#64;kalachbeg</sub> | **177** | 13 | <sub>Denmark</sub> |
+| 213 | [Manjaro](https://github.com/kalachbeg) <sub>&#64;kalachbeg</sub> | **178** | 13 | <sub>Denmark</sub> |
 | 214 | [Thomas Mailund](https://github.com/mailund) <sub>&#64;mailund</sub> | **176** | 113 | <sub>Denmark</sub> |
 | 215 | [Jakob Botsch Nielsen](https://github.com/jakobbotsch) <sub>&#64;jakobbotsch</sub> | **176** | 59 | <sub>Aarhus, Denmark</sub> |
 | 216 | [Jacob Seidelin](https://github.com/jseidelin) <sub>&#64;jseidelin</sub> | **176** | 13 | <sub>Copenhagen, Denmark</sub> |

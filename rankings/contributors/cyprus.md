@@ -756,8 +756,8 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/zakirullin"><img src="https://avatars.githubusercontent.com/u/3357383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirullin"><b>Artem Zakirullin</b></a><br><sub>&#64;zakirullin · 576 followers</sub></td>
-<td align="right"><b>1,076</b></td>
-<td align="right">1,074</td>
+<td align="right"><b>1,078</b></td>
+<td align="right">1,076</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -971,7 +971,7 @@
 | 135 | [Aleksey Komissarov](https://github.com/ad3002) <sub>&#64;ad3002</sub> | **640** | 623 | 4 | 0 | 1 |
 | 136 | [Andreas Demetriou](https://github.com/androsland) <sub>&#64;androsland</sub> | **639** | 456 | 165 | 0 | 1 |
 | 137 | [Inna Konopatska](https://github.com/Inna-code10) <sub>&#64;Inna-code10</sub> | **636** | 481 | 73 | 0 | 0 |
-| 138 | [Sergey Fionov](https://github.com/sfionov) <sub>&#64;sfionov</sub> | **634** | 522 | 12 | 31 | 67 |
+| 138 | [Sergey Fionov](https://github.com/sfionov) <sub>&#64;sfionov</sub> | **635** | 520 | 13 | 32 | 68 |
 | 139 | [calibr](https://github.com/calibr) <sub>&#64;calibr</sub> | **625** | 557 | 52 | 0 | 15 |
 | 140 | [Alexander Avdiushenko](https://github.com/avalur) <sub>&#64;avalur</sub> | **625** | 553 | 65 | 0 | 2 |
 | 141 | [Anton](https://github.com/pltanton) <sub>&#64;pltanton</sub> | **608** | 563 | 17 | 2 | 5 |
@@ -1066,11 +1066,11 @@
 | 230 | [Andreas Asprou](https://github.com/andreasasprou) <sub>&#64;andreasasprou</sub> | **330** | 208 | 95 | 3 | 5 |
 | 231 | [Adam Morsi](https://github.com/DonAdam2) <sub>&#64;DonAdam2</sub> | **326** | 319 | 6 | 0 | 0 |
 | 232 | [Ahmet Arınç Akyıldız](https://github.com/arincakyildiz) <sub>&#64;arincakyildiz</sub> | **326** | 317 | 0 | 0 | 0 |
-| 233 | [Georgios Komninos](https://github.com/gosom) <sub>&#64;gosom</sub> | **319** | 239 | 64 | 9 | 1 |
-| 234 | [Collins Ovuakporaye](https://github.com/Codexgrey) <sub>&#64;Codexgrey</sub> | **318** | 250 | 33 | 0 | 17 |
-| 235 | [Aishah Ayomide Mabayoje](https://github.com/m-aishah) <sub>&#64;m-aishah</sub> | **315** | 266 | 23 | 14 | 0 |
-| 236 | [Nicholas Messaritis](https://github.com/nikmes) <sub>&#64;nikmes</sub> | **314** | 303 | 5 | 0 | 0 |
-| 237 | [Alexey Terekhov](https://github.com/tap349) <sub>&#64;tap349</sub> | **312** | 312 | 0 | 0 | 0 |
+| 233 | [Alexey Terekhov](https://github.com/tap349) <sub>&#64;tap349</sub> | **319** | 319 | 0 | 0 | 0 |
+| 234 | [Georgios Komninos](https://github.com/gosom) <sub>&#64;gosom</sub> | **319** | 239 | 64 | 9 | 1 |
+| 235 | [Collins Ovuakporaye](https://github.com/Codexgrey) <sub>&#64;Codexgrey</sub> | **318** | 250 | 33 | 0 | 17 |
+| 236 | [Aishah Ayomide Mabayoje](https://github.com/m-aishah) <sub>&#64;m-aishah</sub> | **315** | 266 | 23 | 14 | 0 |
+| 237 | [Nicholas Messaritis](https://github.com/nikmes) <sub>&#64;nikmes</sub> | **314** | 303 | 5 | 0 | 0 |
 | 238 | [Asım Can Yağız](https://github.com/asimcanyagiz) <sub>&#64;asimcanyagiz</sub> | **309** | 213 | 71 | 0 | 10 |
 | 239 | [Mike Xiangyu Liu](https://github.com/mikexyl) <sub>&#64;mikexyl</sub> | **307** | 266 | 0 | 0 | 0 |
 | 240 | [Art Ivanov](https://github.com/tm-a-t) <sub>&#64;tm-a-t</sub> | **305** | 271 | 24 | 3 | 4 |

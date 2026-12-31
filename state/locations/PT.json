@@ -6,9 +6,9 @@
 "terms": {"count":108,"fingerprint":"108:816cf6e2"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Portugal","kind":"users","queue":[{"metric":[1,1],"created":["2020-11-29T09:46:32Z","2022-02-09T12:50:44Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[1,1],"created":["2019-09-19T06:42:18Z","2020-11-29T09:46:31Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2017-04-28T00:33:50Z","2019-09-19T06:42:17Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:39.246Z","stats":{"splits":57,"leaves":53,"pages":488}},
+"active": {"term":"Portugal","kind":"users","queue":[{"metric":[1,1],"created":["2020-11-29T09:46:32Z","2022-02-09T12:50:44Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[1,1],"created":["2019-09-19T06:42:18Z","2020-11-29T09:46:31Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2017-04-28T00:33:50Z","2019-09-19T06:42:17Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:39.246Z","stats":{"splits":57,"leaves":53,"pages":494}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":545,"pages":488,"accounts":22738},
+"stats": {"requests":551,"pages":494,"accounts":23038},
 "updatedAt": "2026-11-24T01:07:39.246Z"
 }

@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/fallenbagel"><img src="https://avatars.githubusercontent.com/u/98979876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fallenbagel"><b>fallenbagel</b></a><br><sub>&#64;fallenbagel · 168 followers</sub></td>
+<td><a href="https://github.com/fallenbagel"><img src="https://avatars.githubusercontent.com/u/98979876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fallenbagel"><b>fallenbagel</b></a><br><sub>&#64;fallenbagel · 167 followers</sub></td>
 <td align="right"><b>763</b></td>
 <td align="right">243</td>
 <td align="right">207</td>

@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/fazilmemmedzade"><img src="https://avatars.githubusercontent.com/u/193615185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazilmemmedzade"><b>Fazil Məmmədzadə</b></a><br><sub>&#64;fazilmemmedzade</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">22</td>
+<td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/javadibrahimli"><img src="https://avatars.githubusercontent.com/u/76445357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javadibrahimli"><b>Javad Ibrahimli</b></a><br><sub>&#64;javadibrahimli</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">58</td>
 <td><sub>Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/fazilmemmedzade"><img src="https://avatars.githubusercontent.com/u/193615185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazilmemmedzade"><b>Fazil Məmmədzadə</b></a><br><sub>&#64;fazilmemmedzade</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">22</td>
-<td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -788,36 +788,36 @@
 | 154 | [Shamkhal Guliyev](https://github.com/shamxal) <sub>&#64;shamxal</sub> | **65** | 20 | <sub>Baku, Azerbaijan</sub> |
 | 155 | [Naila Hashimova](https://github.com/nailiya-2003) <sub>&#64;nailiya-2003</sub> | **64** | 84 | <sub>Baku, Azerbaijan</sub> |
 | 156 | [agakhansr](https://github.com/agakhansr) <sub>&#64;agakhansr</sub> | **64** | 41 | <sub>Azerbaijan, Baku⚡</sub> |
-| 157 | [Bootcamp](https://github.com/CodeAcademyTeam) <sub>&#64;CodeAcademyTeam</sub> | **63** | 19 | <sub>Azerbaijan</sub> |
-| 158 | [Humay Bilgehan](https://github.com/M-Humay) <sub>&#64;M-Humay</sub> | **63** | 19 | <sub>Baku Azerbaijan</sub> |
-| 159 | [Elmar Abdulkarimov](https://github.com/elmar8287) <sub>&#64;elmar8287</sub> | **62** | 99 | <sub>Baku, Azerbaijan</sub> |
-| 160 | [Aykhan Huseyn](https://github.com/aykhanhuseyn) <sub>&#64;aykhanhuseyn</sub> | **62** | 87 | <sub>Ganja, Azerbaijan</sub> |
-| 161 | [Narmin Aliyeva](https://github.com/NarminGale) <sub>&#64;NarminGale</sub> | **62** | 53 | <sub>Baku, Azerbaijan</sub> |
-| 162 | [Sabina](https://github.com/sa3ina) <sub>&#64;sa3ina</sub> | **62** | 50 | <sub>Azerbaijan</sub> |
-| 163 | [Rasul Huseynov](https://github.com/rasulhsn) <sub>&#64;rasulhsn</sub> | **62** | 10 | <sub>Baku, Azerbaijan</sub> |
-| 164 | [Anar Safarov](https://github.com/anarsafar) <sub>&#64;anarsafar</sub> | **62** | 1 | <sub>Azerbaijan Baku</sub> |
-| 165 | [Anar](https://github.com/shusiniski) <sub>&#64;shusiniski</sub> | **61** | 125 | <sub>Azerbaijan</sub> |
-| 166 | [Farid Yusifzadeh](https://github.com/FaridYusifzadeh) <sub>&#64;FaridYusifzadeh</sub> | **61** | 74 | <sub>Azerbaijan, Baku</sub> |
-| 167 | [Nigar](https://github.com/NigarMovsumova) <sub>&#64;NigarMovsumova</sub> | **61** | 71 | <sub>Baku, Azerbaijan</sub> |
-| 168 | [Rzayev](https://github.com/rzayev-808) <sub>&#64;rzayev-808</sub> | **61** | 30 | <sub>Azerbaycan</sub> |
-| 169 | [Yusif Eynullabayli](https://github.com/eynullabeyli) <sub>&#64;eynullabeyli</sub> | **60** | 39 | <sub>Baku</sub> |
-| 170 | [UlviParviz](https://github.com/UlviParviz) <sub>&#64;UlviParviz</sub> | **60** | 29 | <sub>Baku, Azerbaijan</sub> |
-| 171 | [Murad Imanbayli](https://github.com/muradimanbayli) <sub>&#64;muradimanbayli</sub> | **60** | 21 | <sub>Baku , Azerbaijan</sub> |
-| 172 | [BabakMammadli](https://github.com/verticaio) <sub>&#64;verticaio</sub> | **59** | 132 | <sub>Baku, Azerbaijan</sub> |
-| 173 | [Zaman Kazimov](https://github.com/kazimovzaman2) <sub>&#64;kazimovzaman2</sub> | **59** | 93 | <sub>Azerbaijan</sub> |
-| 174 | [Mammadova Narmin](https://github.com/Narmin131) <sub>&#64;Narmin131</sub> | **59** | 54 | <sub>Baku</sub> |
-| 175 | [Faril Mammadov](https://github.com/farildev) <sub>&#64;farildev</sub> | **59** | 53 | <sub>Baku</sub> |
-| 176 | [leyla](https://github.com/leylakhalilli) <sub>&#64;leylakhalilli</sub> | **59** | 27 | <sub>Azerbaijan Baku</sub> |
-| 177 | [elgunmemmedli](https://github.com/elgunmemmedli) <sub>&#64;elgunmemmedli</sub> | **59** | 20 | <sub>baku</sub> |
-| 178 | [Rashad Amirjanov](https://github.com/amirashad) <sub>&#64;amirashad</sub> | **59** | 16 | <sub>Azerbaijan, Baku</sub> |
-| 179 | [Kenan Mamedov](https://github.com/Kenan2000) <sub>&#64;Kenan2000</sub> | **59** | 15 | <sub>Azerbaijan, Baku</sub> |
-| 180 | [Bahlul Hasanli](https://github.com/BahlulHasanli) <sub>&#64;BahlulHasanli</sub> | **59** | 11 | <sub>Azerbaijan/Baku</sub> |
-| 181 | [Toghrul Mirzayev](https://github.com/ToghrulMr) <sub>&#64;ToghrulMr</sub> | **59** | 11 | <sub>Baku Azerbaijan</sub> |
-| 182 | [Yalchin Hasanov](https://github.com/Yalchin001) <sub>&#64;Yalchin001</sub> | **59** | 6 | <sub>Baku</sub> |
-| 183 | [hamed danesh](https://github.com/hameddanesh) <sub>&#64;hameddanesh</sub> | **59** | 3 | <sub>azerbaijan, tabriz</sub> |
-| 184 | [Huseyn Huseynzade](https://github.com/huseynhk) <sub>&#64;huseynhk</sub> | **58** | 72 | <sub>Baku</sub> |
-| 185 | [Murad Rustamzade](https://github.com/muradddd) <sub>&#64;muradddd</sub> | **58** | 20 | <sub>Baku, Azerbaijan</sub> |
-| 186 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **58** | 15 | <sub>Baku</sub> |
+| 157 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **64** | 15 | <sub>Baku</sub> |
+| 158 | [Bootcamp](https://github.com/CodeAcademyTeam) <sub>&#64;CodeAcademyTeam</sub> | **63** | 19 | <sub>Azerbaijan</sub> |
+| 159 | [Humay Bilgehan](https://github.com/M-Humay) <sub>&#64;M-Humay</sub> | **63** | 19 | <sub>Baku Azerbaijan</sub> |
+| 160 | [Elmar Abdulkarimov](https://github.com/elmar8287) <sub>&#64;elmar8287</sub> | **62** | 99 | <sub>Baku, Azerbaijan</sub> |
+| 161 | [Aykhan Huseyn](https://github.com/aykhanhuseyn) <sub>&#64;aykhanhuseyn</sub> | **62** | 87 | <sub>Ganja, Azerbaijan</sub> |
+| 162 | [Narmin Aliyeva](https://github.com/NarminGale) <sub>&#64;NarminGale</sub> | **62** | 53 | <sub>Baku, Azerbaijan</sub> |
+| 163 | [Sabina](https://github.com/sa3ina) <sub>&#64;sa3ina</sub> | **62** | 50 | <sub>Azerbaijan</sub> |
+| 164 | [Rasul Huseynov](https://github.com/rasulhsn) <sub>&#64;rasulhsn</sub> | **62** | 10 | <sub>Baku, Azerbaijan</sub> |
+| 165 | [Anar Safarov](https://github.com/anarsafar) <sub>&#64;anarsafar</sub> | **62** | 1 | <sub>Azerbaijan Baku</sub> |
+| 166 | [Anar](https://github.com/shusiniski) <sub>&#64;shusiniski</sub> | **61** | 125 | <sub>Azerbaijan</sub> |
+| 167 | [Farid Yusifzadeh](https://github.com/FaridYusifzadeh) <sub>&#64;FaridYusifzadeh</sub> | **61** | 74 | <sub>Azerbaijan, Baku</sub> |
+| 168 | [Nigar](https://github.com/NigarMovsumova) <sub>&#64;NigarMovsumova</sub> | **61** | 71 | <sub>Baku, Azerbaijan</sub> |
+| 169 | [Rzayev](https://github.com/rzayev-808) <sub>&#64;rzayev-808</sub> | **61** | 30 | <sub>Azerbaycan</sub> |
+| 170 | [Yusif Eynullabayli](https://github.com/eynullabeyli) <sub>&#64;eynullabeyli</sub> | **60** | 39 | <sub>Baku</sub> |
+| 171 | [UlviParviz](https://github.com/UlviParviz) <sub>&#64;UlviParviz</sub> | **60** | 29 | <sub>Baku, Azerbaijan</sub> |
+| 172 | [Murad Imanbayli](https://github.com/muradimanbayli) <sub>&#64;muradimanbayli</sub> | **60** | 21 | <sub>Baku , Azerbaijan</sub> |
+| 173 | [BabakMammadli](https://github.com/verticaio) <sub>&#64;verticaio</sub> | **59** | 132 | <sub>Baku, Azerbaijan</sub> |
+| 174 | [Zaman Kazimov](https://github.com/kazimovzaman2) <sub>&#64;kazimovzaman2</sub> | **59** | 93 | <sub>Azerbaijan</sub> |
+| 175 | [Mammadova Narmin](https://github.com/Narmin131) <sub>&#64;Narmin131</sub> | **59** | 54 | <sub>Baku</sub> |
+| 176 | [Faril Mammadov](https://github.com/farildev) <sub>&#64;farildev</sub> | **59** | 53 | <sub>Baku</sub> |
+| 177 | [leyla](https://github.com/leylakhalilli) <sub>&#64;leylakhalilli</sub> | **59** | 27 | <sub>Azerbaijan Baku</sub> |
+| 178 | [elgunmemmedli](https://github.com/elgunmemmedli) <sub>&#64;elgunmemmedli</sub> | **59** | 20 | <sub>baku</sub> |
+| 179 | [Rashad Amirjanov](https://github.com/amirashad) <sub>&#64;amirashad</sub> | **59** | 16 | <sub>Azerbaijan, Baku</sub> |
+| 180 | [Kenan Mamedov](https://github.com/Kenan2000) <sub>&#64;Kenan2000</sub> | **59** | 15 | <sub>Azerbaijan, Baku</sub> |
+| 181 | [Bahlul Hasanli](https://github.com/BahlulHasanli) <sub>&#64;BahlulHasanli</sub> | **59** | 11 | <sub>Azerbaijan/Baku</sub> |
+| 182 | [Toghrul Mirzayev](https://github.com/ToghrulMr) <sub>&#64;ToghrulMr</sub> | **59** | 11 | <sub>Baku Azerbaijan</sub> |
+| 183 | [Yalchin Hasanov](https://github.com/Yalchin001) <sub>&#64;Yalchin001</sub> | **59** | 6 | <sub>Baku</sub> |
+| 184 | [hamed danesh](https://github.com/hameddanesh) <sub>&#64;hameddanesh</sub> | **59** | 3 | <sub>azerbaijan, tabriz</sub> |
+| 185 | [Huseyn Huseynzade](https://github.com/huseynhk) <sub>&#64;huseynhk</sub> | **58** | 72 | <sub>Baku</sub> |
+| 186 | [Murad Rustamzade](https://github.com/muradddd) <sub>&#64;muradddd</sub> | **58** | 20 | <sub>Baku, Azerbaijan</sub> |
 | 187 | [Rafael Salimov](https://github.com/thesaintraphael) <sub>&#64;thesaintraphael</sub> | **57** | 83 | <sub>Baku, Azerbaijan</sub> |
 | 188 | [Tural Novruzov](https://github.com/tural777) <sub>&#64;tural777</sub> | **57** | 38 | <sub>Baku Azerbaijan</sub> |
 | 189 | [Rail Jannatov](https://github.com/RailJannatov) <sub>&#64;RailJannatov</sub> | **57** | 27 | <sub>Baku</sub> |
@@ -1669,7 +1669,7 @@
 | Baku | 563 | ████████ | #2 <a href="https://github.com/eldarlrd">&#64;eldarlrd</a> |
 | Baku Azerbaijan | 22 | ▍ | #55 <a href="https://github.com/sabuhish">&#64;sabuhish</a> |
 | Azerbaijan Baku | 17 | ▎ | #4 <a href="https://github.com/qafaraz">&#64;qafaraz</a> |
-| Azerbaycan | 5 | ▏ | #168 <a href="https://github.com/rzayev-808">&#64;rzayev-808</a> |
+| Azerbaycan | 5 | ▏ | #169 <a href="https://github.com/rzayev-808">&#64;rzayev-808</a> |
 | Sumgait | 5 | ▏ | #209 <a href="https://github.com/DianaBabayeva03">&#64;DianaBabayeva03</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

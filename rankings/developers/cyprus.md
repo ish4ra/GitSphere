@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/asenabeshiktepeli"><img src="https://avatars.githubusercontent.com/u/241377981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenabeshiktepeli"><b>Asena Beshiktepeli</b></a><br><sub>&#64;asenabeshiktepeli</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">25</td>
+<td><sub>Kyrenia, Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/amarao"><img src="https://avatars.githubusercontent.com/u/652496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarao"><b>George Shuklin</b></a><br><sub>&#64;amarao</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">116</td>
 <td><sub>Limassol, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/asenabeshiktepeli"><img src="https://avatars.githubusercontent.com/u/241377981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenabeshiktepeli"><b>Asena Beshiktepeli</b></a><br><sub>&#64;asenabeshiktepeli</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">25</td>
-<td><sub>Kyrenia, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -1675,7 +1675,7 @@
 | North Cyprus | 7 | ▎ | #284 <a href="https://github.com/Pamphilemkp">&#64;Pamphilemkp</a> |
 | Northern Cyprus | 5 | ▏ | #5 <a href="https://github.com/lyushher">&#64;lyushher</a> |
 | Pafos | 5 | ▏ | #23 <a href="https://github.com/atercattus">&#64;atercattus</a> |
-| Kyrenia | 4 | ▏ | #61 <a href="https://github.com/asenabeshiktepeli">&#64;asenabeshiktepeli</a> |
+| Kyrenia | 4 | ▏ | #60 <a href="https://github.com/asenabeshiktepeli">&#64;asenabeshiktepeli</a> |
 | Nicosia Cyprus | 3 | ▏ | #455 <a href="https://github.com/Kyriakos-Michael">&#64;Kyriakos-Michael</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

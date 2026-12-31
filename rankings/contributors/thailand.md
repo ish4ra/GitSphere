@@ -413,6 +413,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/acoshift"><img src="https://avatars.githubusercontent.com/u/6111610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acoshift"><b>Thanatat Tamtan</b></a><br><sub>&#64;acoshift · 403 followers</sub></td>
+<td align="right"><b>3,147</b></td>
+<td align="right">1,965</td>
+<td align="right">1,172</td>
+<td align="right">1</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/abgnydn"><img src="https://avatars.githubusercontent.com/u/45149948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abgnydn"><b>Ahmet Barış Günaydın</b></a><br><sub>&#64;abgnydn · 12 followers</sub></td>
 <td align="right"><b>3,081</b></td>
 <td align="right">2,747</td>
@@ -421,7 +430,7 @@
 <td align="right">40</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/un4ckn0wl3z"><b>unacknowledged¹³³⁷</b></a><br><sub>&#64;un4ckn0wl3z · 615 followers</sub></td>
 <td align="right"><b>3,032</b></td>
 <td align="right">2,929</td>
@@ -430,22 +439,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/necessarylion"><img src="https://avatars.githubusercontent.com/u/42437544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/necessarylion"><b>AJ</b></a><br><sub>&#64;necessarylion · 31 followers</sub></td>
 <td align="right"><b>3,005</b></td>
 <td align="right">1,251</td>
 <td align="right">600</td>
 <td align="right">1,107</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/acoshift"><img src="https://avatars.githubusercontent.com/u/6111610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acoshift"><b>Thanatat Tamtan</b></a><br><sub>&#64;acoshift · 403 followers</sub></td>
-<td align="right"><b>2,942</b></td>
-<td align="right">1,791</td>
-<td align="right">1,141</td>
-<td align="right">1</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -964,9 +964,9 @@
 | 128 | [Isaman sangbumrung](https://github.com/tao-Isaman) <sub>&#64;tao-Isaman</sub> | **1,246** | 1,018 | 204 | 3 | 3 |
 | 129 | [kxma-blazi](https://github.com/kxma-blazi) <sub>&#64;kxma-blazi</sub> | **1,218** | 1,197 | 1 | 0 | 0 |
 | 130 | [Narutchai](https://github.com/Narutchai01) <sub>&#64;Narutchai01</sub> | **1,218** | 862 | 199 | 143 | 0 |
-| 131 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **1,203** | 1,136 | 5 | 0 | 0 |
-| 132 | [Dheerapat Tookkane](https://github.com/dheerapat) <sub>&#64;dheerapat</sub> | **1,203** | 1,099 | 39 | 0 | 12 |
-| 133 | [Zin Wai Shine](https://github.com/zin-wai-shine) <sub>&#64;zin-wai-shine</sub> | **1,200** | 1,186 | 0 | 0 | 0 |
+| 131 | [Dheerapat Tookkane](https://github.com/dheerapat) <sub>&#64;dheerapat</sub> | **1,203** | 1,099 | 39 | 0 | 12 |
+| 132 | [Zin Wai Shine](https://github.com/zin-wai-shine) <sub>&#64;zin-wai-shine</sub> | **1,200** | 1,186 | 0 | 0 | 0 |
+| 133 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **1,198** | 1,128 | 6 | 1 | 0 |
 | 134 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **1,197** | 638 | 12 | 463 | 2 |
 | 135 | [veto8](https://github.com/veto8) <sub>&#64;veto8</sub> | **1,184** | 673 | 407 | 0 | 3 |
 | 136 | [Mongkonchai Priyachiwa](https://github.com/m00p1ng) <sub>&#64;m00p1ng</sub> | **1,167** | 1,159 | 0 | 0 | 0 |
@@ -1021,10 +1021,10 @@
 | 185 | [Yacine Petitprez](https://github.com/anykeyh) <sub>&#64;anykeyh</sub> | **883** | 797 | 43 | 33 | 5 |
 | 186 | [NyiNyiMyo](https://github.com/NyiNyiMyo) <sub>&#64;NyiNyiMyo</sub> | **879** | 778 | 1 | 0 | 0 |
 | 187 | [Supawat Sornwai](https://github.com/ssupawat) <sub>&#64;ssupawat</sub> | **879** | 776 | 73 | 0 | 2 |
-| 188 | [Mahatthana (Kelvin) Nomsawadi](https://github.com/WiNloSt) <sub>&#64;WiNloSt</sub> | **876** | 205 | 172 | 453 | 39 |
-| 189 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **871** | 737 | 86 | 9 | 7 |
-| 190 | [Natakorn Wannabovorn](https://github.com/JedizR) <sub>&#64;JedizR</sub> | **867** | 696 | 119 | 12 | 28 |
-| 191 | [Phyo Min Khant](https://github.com/dannykhant) <sub>&#64;dannykhant</sub> | **862** | 806 | 13 | 0 | 0 |
+| 188 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **871** | 737 | 86 | 9 | 7 |
+| 189 | [Natakorn Wannabovorn](https://github.com/JedizR) <sub>&#64;JedizR</sub> | **867** | 696 | 119 | 12 | 28 |
+| 190 | [Phyo Min Khant](https://github.com/dannykhant) <sub>&#64;dannykhant</sub> | **862** | 806 | 13 | 0 | 0 |
+| 191 | [Mahatthana (Kelvin) Nomsawadi](https://github.com/WiNloSt) <sub>&#64;WiNloSt</sub> | **858** | 197 | 168 | 438 | 48 |
 | 192 | [JB](https://github.com/bondzai) <sub>&#64;bondzai</sub> | **852** | 793 | 43 | 1 | 0 |
 | 193 | [Krit](https://github.com/SundayYogurt) <sub>&#64;SundayYogurt</sub> | **845** | 631 | 181 | 3 | 0 |
 | 194 | [weerayosong](https://github.com/weerayosong) <sub>&#64;weerayosong</sub> | **843** | 730 | 34 | 0 | 0 |
@@ -1261,15 +1261,15 @@
 | 417 | [niawjunior](https://github.com/niawjunior) <sub>&#64;niawjunior</sub> | **265** | 214 | 42 | 0 | 0 |
 | 418 | [diewland.eth](https://github.com/diewland) <sub>&#64;diewland</sub> | **264** | 239 | 20 | 0 | 0 |
 | 419 | [Aung Kyaw Min Htet](https://github.com/aungkyawminhtet) <sub>&#64;aungkyawminhtet</sub> | **261** | 210 | 19 | 1 | 7 |
-| 420 | [super&#95;vee](https://github.com/vutting4221) <sub>&#64;vutting4221</sub> | **261** | 0 | 261 | 0 | 0 |
-| 421 | [Mikhail Eshchenko](https://github.com/maeshchenko) <sub>&#64;maeshchenko</sub> | **260** | 227 | 9 | 0 | 7 |
-| 422 | [Sahachai](https://github.com/inyourtime) <sub>&#64;inyourtime</sub> | **260** | 187 | 48 | 12 | 6 |
-| 423 | [Linn Htet Aung](https://github.com/LinnHtetAung87) <sub>&#64;LinnHtetAung87</sub> | **259** | 252 | 0 | 0 | 0 |
-| 424 | [Poom Yimyuean](https://github.com/lebrancconvas) <sub>&#64;lebrancconvas</sub> | **259** | 231 | 0 | 0 | 0 |
-| 425 | [Parinthapat Pengpun](https://github.com/parinzee) <sub>&#64;parinzee</sub> | **258** | 243 | 9 | 0 | 0 |
-| 426 | [Krissada Singhakachain](https://github.com/OmsinKrissada) <sub>&#64;OmsinKrissada</sub> | **257** | 232 | 14 | 0 | 5 |
-| 427 | [Dookdik Yanisa P.](https://github.com/yanisapths) <sub>&#64;yanisapths</sub> | **257** | 212 | 34 | 0 | 4 |
-| 428 | [Miwtoo](https://github.com/miwtoo) <sub>&#64;miwtoo</sub> | **256** | 193 | 2 | 0 | 44 |
+| 420 | [Mikhail Eshchenko](https://github.com/maeshchenko) <sub>&#64;maeshchenko</sub> | **260** | 227 | 9 | 0 | 7 |
+| 421 | [Sahachai](https://github.com/inyourtime) <sub>&#64;inyourtime</sub> | **260** | 187 | 48 | 12 | 6 |
+| 422 | [Linn Htet Aung](https://github.com/LinnHtetAung87) <sub>&#64;LinnHtetAung87</sub> | **259** | 252 | 0 | 0 | 0 |
+| 423 | [Poom Yimyuean](https://github.com/lebrancconvas) <sub>&#64;lebrancconvas</sub> | **259** | 231 | 0 | 0 | 0 |
+| 424 | [Parinthapat Pengpun](https://github.com/parinzee) <sub>&#64;parinzee</sub> | **258** | 243 | 9 | 0 | 0 |
+| 425 | [Krissada Singhakachain](https://github.com/OmsinKrissada) <sub>&#64;OmsinKrissada</sub> | **257** | 232 | 14 | 0 | 5 |
+| 426 | [Dookdik Yanisa P.](https://github.com/yanisapths) <sub>&#64;yanisapths</sub> | **257** | 212 | 34 | 0 | 4 |
+| 427 | [Miwtoo](https://github.com/miwtoo) <sub>&#64;miwtoo</sub> | **256** | 193 | 2 | 0 | 44 |
+| 428 | [super&#95;vee](https://github.com/vutting4221) <sub>&#64;vutting4221</sub> | **255** | 0 | 255 | 0 | 0 |
 | 429 | [Pakkapon Phongthawee](https://github.com/pureexe) <sub>&#64;pureexe</sub> | **254** | 233 | 0 | 0 | 5 |
 | 430 | [Christopher Johnson](https://github.com/ChrisJohnson89) <sub>&#64;ChrisJohnson89</sub> | **253** | 200 | 38 | 1 | 2 |
 | 431 | [Decentraliser🌵](https://github.com/decentraliser) <sub>&#64;decentraliser</sub> | **253** | 121 | 39 | 0 | 54 |
@@ -1887,11 +1887,11 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [SUDARSHAN KISHOR CHAUDHARI](https://github.com/SUDARSHANCHAUDHARI) <sub>&#64;SUDARSHANCHAUDHARI</sub> | **1,258** | #9 |
-| 🥈 | [AJ](https://github.com/necessarylion) <sub>&#64;necessarylion</sub> | **1,107** | #46 |
+| 🥈 | [AJ](https://github.com/necessarylion) <sub>&#64;necessarylion</sub> | **1,107** | #47 |
 | 🥉 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **670** | #38 |
 | 4 | [Phoomparin Mano](https://github.com/heypoom) <sub>&#64;heypoom</sub> | **620** | #19 |
 | 5 | [Koson Trachu](https://github.com/koson) <sub>&#64;koson</sub> | **463** | #134 |
-| 6 | [Mahatthana (Kelvin) Nomsawadi](https://github.com/WiNloSt) <sub>&#64;WiNloSt</sub> | **453** | #188 |
+| 6 | [Mahatthana (Kelvin) Nomsawadi](https://github.com/WiNloSt) <sub>&#64;WiNloSt</sub> | **438** | #191 |
 | 7 | [Siriwat K](https://github.com/siriwatknp) <sub>&#64;siriwatknp</sub> | **241** | #161 |
 | 8 | [Kamontat Chantrachirathumrong](https://github.com/kamontat) <sub>&#64;kamontat</sub> | **203** | #27 |
 | 9 | [Claude Perrin](https://github.com/klodr) <sub>&#64;klodr</sub> | **197** | #61 |

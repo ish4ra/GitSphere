@@ -952,14 +952,14 @@
 | 116 | [Ярослав Ярошевский](https://github.com/dewqryp) <sub>&#64;dewqryp</sub> | **345** | 310 | 2 | 0 | 0 |
 | 117 | [vadimkosenkov](https://github.com/vadimkosenkov) <sub>&#64;vadimkosenkov</sub> | **339** | 254 | 75 | 0 | 0 |
 | 118 | [FaetterP](https://github.com/FaetterP) <sub>&#64;FaetterP</sub> | **333** | 324 | 2 | 0 | 0 |
-| 119 | [Pavel Ivanov](https://github.com/pasteteee) <sub>&#64;pasteteee</sub> | **332** | 220 | 96 | 0 | 0 |
-| 120 | [KebiLab](https://github.com/KebiLab) <sub>&#64;KebiLab</sub> | **330** | 292 | 10 | 0 | 6 |
-| 121 | [Roman Cox](https://github.com/RomanCox) <sub>&#64;RomanCox</sub> | **328** | 291 | 17 | 0 | 10 |
-| 122 | [Artyom Lipatov](https://github.com/k1ngmang) <sub>&#64;k1ngmang</sub> | **324** | 274 | 25 | 0 | 13 |
-| 123 | [Alennikov Boris](https://github.com/AlenniBoris) <sub>&#64;AlenniBoris</sub> | **323** | 322 | 0 | 0 | 0 |
-| 124 | [Didar Shvarsman](https://github.com/Shvarsman) <sub>&#64;Shvarsman</sub> | **317** | 296 | 8 | 1 | 0 |
-| 125 | [javaro3](https://github.com/Javaro3) <sub>&#64;Javaro3</sub> | **314** | 142 | 172 | 0 | 0 |
-| 126 | [ALIAKSANDR PRAKAPOVICH](https://github.com/HSMM) <sub>&#64;HSMM</sub> | **313** | 270 | 13 | 0 | 11 |
+| 119 | [ALIAKSANDR PRAKAPOVICH](https://github.com/HSMM) <sub>&#64;HSMM</sub> | **333** | 285 | 13 | 1 | 11 |
+| 120 | [Pavel Ivanov](https://github.com/pasteteee) <sub>&#64;pasteteee</sub> | **332** | 220 | 96 | 0 | 0 |
+| 121 | [KebiLab](https://github.com/KebiLab) <sub>&#64;KebiLab</sub> | **330** | 292 | 10 | 0 | 6 |
+| 122 | [Roman Cox](https://github.com/RomanCox) <sub>&#64;RomanCox</sub> | **328** | 291 | 17 | 0 | 10 |
+| 123 | [Artyom Lipatov](https://github.com/k1ngmang) <sub>&#64;k1ngmang</sub> | **324** | 274 | 25 | 0 | 13 |
+| 124 | [Alennikov Boris](https://github.com/AlenniBoris) <sub>&#64;AlenniBoris</sub> | **323** | 322 | 0 | 0 | 0 |
+| 125 | [Didar Shvarsman](https://github.com/Shvarsman) <sub>&#64;Shvarsman</sub> | **317** | 296 | 8 | 1 | 0 |
+| 126 | [javaro3](https://github.com/Javaro3) <sub>&#64;Javaro3</sub> | **314** | 142 | 172 | 0 | 0 |
 | 127 | [Diverlin](https://github.com/D1verlin) <sub>&#64;D1verlin</sub> | **311** | 282 | 0 | 1 | 0 |
 | 128 | [KATTSS](https://github.com/KATTSS) <sub>&#64;KATTSS</sub> | **310** | 273 | 21 | 0 | 5 |
 | 129 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **307** | 304 | 0 | 0 | 0 |
@@ -1027,10 +1027,10 @@
 | 191 | [dzmitryNz](https://github.com/dzmitryNz) <sub>&#64;dzmitryNz</sub> | **188** | 170 | 10 | 0 | 0 |
 | 192 | [Ilya Mikhaltsou](https://github.com/morpheby) <sub>&#64;morpheby</sub> | **187** | 154 | 15 | 3 | 2 |
 | 193 | [Dziamid Harbatsevich](https://github.com/Dziamid-Harbatsevich) <sub>&#64;Dziamid-Harbatsevich</sub> | **184** | 169 | 3 | 0 | 0 |
-| 194 | [Mikhail Matsuyev](https://github.com/MikhailMatsuyev) <sub>&#64;MikhailMatsuyev</sub> | **182** | 154 | 20 | 0 | 0 |
-| 195 | [Pavel Belyavsky](https://github.com/JarKz) <sub>&#64;JarKz</sub> | **181** | 137 | 14 | 0 | 24 |
-| 196 | [Pavel Hetsman](https://github.com/onqqr) <sub>&#64;onqqr</sub> | **181** | 128 | 22 | 14 | 2 |
-| 197 | [Igor Tsalko](https://github.com/IgorTsalko) <sub>&#64;IgorTsalko</sub> | **181** | 100 | 79 | 0 | 0 |
+| 194 | [Pavel Belyavsky](https://github.com/JarKz) <sub>&#64;JarKz</sub> | **181** | 137 | 14 | 0 | 24 |
+| 195 | [Pavel Hetsman](https://github.com/onqqr) <sub>&#64;onqqr</sub> | **181** | 128 | 22 | 14 | 2 |
+| 196 | [Igor Tsalko](https://github.com/IgorTsalko) <sub>&#64;IgorTsalko</sub> | **181** | 100 | 79 | 0 | 0 |
+| 197 | [Mikhail Matsuyev](https://github.com/MikhailMatsuyev) <sub>&#64;MikhailMatsuyev</sub> | **180** | 153 | 20 | 0 | 0 |
 | 198 | [George Puisha](https://github.com/findscode) <sub>&#64;findscode</sub> | **177** | 142 | 0 | 0 | 33 |
 | 199 | [Vitali Kaplich](https://github.com/eiseq) <sub>&#64;eiseq</sub> | **177** | 71 | 75 | 8 | 15 |
 | 200 | [Andrei](https://github.com/iandyone) <sub>&#64;iandyone</sub> | **175** | 165 | 8 | 0 | 0 |

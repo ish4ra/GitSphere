@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/rtammekivi"><img src="https://avatars.githubusercontent.com/u/1191779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtammekivi"><b>Rudolf Tammekivi</b></a><br><sub>&#64;rtammekivi</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">22</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>

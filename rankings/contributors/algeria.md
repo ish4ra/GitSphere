@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/dunecache"><img src="https://avatars.githubusercontent.com/u/105464717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunecache"><b>Abdelkarim Djelalda</b></a><br><sub>&#64;dunecache · 4 followers</sub></td>
+<td align="right"><b>1,153</b></td>
+<td align="right">794</td>
+<td align="right">131</td>
+<td align="right">0</td>
+<td align="right">187</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/islam-debbi-dev"><img src="https://avatars.githubusercontent.com/u/192258063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islam-debbi-dev"><b>islam debbi</b></a><br><sub>&#64;islam-debbi-dev · 13 followers</sub></td>
 <td align="right"><b>1,140</b></td>
 <td align="right">959</td>
@@ -403,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/hamawebdev"><img src="https://avatars.githubusercontent.com/u/148373753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamawebdev"><b>Hama Web dev</b></a><br><sub>&#64;hamawebdev · 18 followers</sub></td>
 <td align="right"><b>1,135</b></td>
 <td align="right">1,105</td>
@@ -412,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/abdouzaiti"><img src="https://avatars.githubusercontent.com/u/258494693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdouzaiti"><b>Abdou Zaiti</b></a><br><sub>&#64;abdouzaiti · 2 followers</sub></td>
 <td align="right"><b>1,110</b></td>
 <td align="right">1,061</td>
@@ -421,7 +430,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/mouloud240"><img src="https://avatars.githubusercontent.com/u/145935984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouloud240"><b>Mouloud Hasrane</b></a><br><sub>&#64;mouloud240 · 64 followers</sub></td>
 <td align="right"><b>1,107</b></td>
 <td align="right">896</td>
@@ -430,7 +439,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ademboukabes"><img src="https://avatars.githubusercontent.com/u/142881379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ademboukabes"><b>adem boukabes</b></a><br><sub>&#64;ademboukabes · 48 followers</sub></td>
 <td align="right"><b>1,103</b></td>
 <td align="right">901</td>
@@ -439,7 +448,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/MOHAMEDB999"><img src="https://avatars.githubusercontent.com/u/127502254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MOHAMEDB999"><b>Mohamed Benabdelghani</b></a><br><sub>&#64;MOHAMEDB999 · 137 followers</sub></td>
 <td align="right"><b>1,085</b></td>
 <td align="right">1,066</td>
@@ -448,7 +457,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/aassr1965"><img src="https://avatars.githubusercontent.com/u/75784570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aassr1965"><b>Sofiene Ait Ali</b></a><br><sub>&#64;aassr1965 · 0 followers</sub></td>
 <td align="right"><b>1,072</b></td>
 <td align="right">1,011</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/boussadjra"><img src="https://avatars.githubusercontent.com/u/11801238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boussadjra"><b>Brahim</b></a><br><sub>&#64;boussadjra · 211 followers</sub></td>
 <td align="right"><b>1,032</b></td>
 <td align="right">914</td>
@@ -466,22 +475,13 @@
 <td align="right">34</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/abderrahmenex86"><img src="https://avatars.githubusercontent.com/u/77858997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abderrahmenex86"><b>Abdelrahmane Benounene</b></a><br><sub>&#64;abderrahmenex86 · 0 followers</sub></td>
 <td align="right"><b>1,017</b></td>
 <td align="right">997</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/dunecache"><img src="https://avatars.githubusercontent.com/u/105464717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunecache"><b>Abdelkarim Djelalda</b></a><br><sub>&#64;dunecache · 4 followers</sub></td>
-<td align="right"><b>1,006</b></td>
-<td align="right">708</td>
-<td align="right">119</td>
-<td align="right">0</td>
-<td align="right">139</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1895,7 +1895,7 @@
 | 7 | [Abdelhafidh Belalia](https://github.com/s77rt) <sub>&#64;s77rt</sub> | **43** | #29 |
 | 8 | [Mohamed Bedr](https://github.com/slaymed) <sub>&#64;slaymed</sub> | **43** | #132 |
 | 9 | [Abderraouf Yacine Toumi](https://github.com/Abderraouf-yt) <sub>&#64;Abderraouf-yt</sub> | **33** | #115 |
-| 10 | [adem boukabes](https://github.com/ademboukabes) <sub>&#64;ademboukabes</sub> | **29** | #46 |
+| 10 | [adem boukabes](https://github.com/ademboukabes) <sub>&#64;ademboukabes</sub> | **29** | #47 |
 
 </details>
 
@@ -1909,10 +1909,10 @@
 | 🥉 | [Amine Yagoub](https://github.com/AmineYagoub) <sub>&#64;AmineYagoub</sub> | **654** | #7 |
 | 4 | [benassloun abdallah](https://github.com/BenAbdou1001) <sub>&#64;BenAbdou1001</sub> | **262** | #20 |
 | 5 | [Mersel Fares](https://github.com/Vtheonly) <sub>&#64;Vtheonly</sub> | **227** | #15 |
-| 6 | [adelpro](https://github.com/adelpro) <sub>&#64;adelpro</sub> | **179** | #18 |
-| 7 | [Salah Eddine Makdour](https://github.com/salahmak) <sub>&#64;salahmak</sub> | **179** | #258 |
-| 8 | [bentafat wail](https://github.com/wailbentafat) <sub>&#64;wailbentafat</sub> | **165** | #24 |
-| 9 | [Abdelkarim Djelalda](https://github.com/dunecache) <sub>&#64;dunecache</sub> | **139** | #51 |
+| 6 | [Abdelkarim Djelalda](https://github.com/dunecache) <sub>&#64;dunecache</sub> | **187** | #42 |
+| 7 | [adelpro](https://github.com/adelpro) <sub>&#64;adelpro</sub> | **179** | #18 |
+| 8 | [Salah Eddine Makdour](https://github.com/salahmak) <sub>&#64;salahmak</sub> | **179** | #258 |
+| 9 | [bentafat wail](https://github.com/wailbentafat) <sub>&#64;wailbentafat</sub> | **165** | #24 |
 | 10 | [HADJ ARAB Adel](https://github.com/Adel2411) <sub>&#64;Adel2411</sub> | **134** | #19 |
 
 </details>

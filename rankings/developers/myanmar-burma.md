@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Zai-52"><img src="https://avatars.githubusercontent.com/u/77395208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zai-52"><b>Zaw Ye Htet</b></a><br><sub>&#64;Zai-52</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">10</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -899,23 +899,23 @@
 | 257 | [Min Thu Khaing](https://github.com/MoriartyLink) <sub>&#64;MoriartyLink</sub> | **27** | 31 | <sub>Yangon</sub> |
 | 258 | [Kyaw Zin Thant](https://github.com/KyawZin-boop) <sub>&#64;KyawZin-boop</sub> | **27** | 29 | <sub>Yangon, Myanmar</sub> |
 | 259 | [Aung Ye Zaw](https://github.com/aelayyuu) <sub>&#64;aelayyuu</sub> | **27** | 27 | <sub>Yangon</sub> |
-| 260 | [Min Thiha Aung (James)](https://github.com/MgThiha-Coding) <sub>&#64;MgThiha-Coding</sub> | **27** | 20 | <sub>Mandalay , Burma</sub> |
-| 261 | [Aung Pyae Phyo](https://github.com/AungPyae-Phyo) <sub>&#64;AungPyae-Phyo</sub> | **27** | 16 | <sub>Yangon, Myanmar</sub> |
-| 262 | [Pyae Nyein Chan](https://github.com/PyaeNyeinChan) <sub>&#64;PyaeNyeinChan</sub> | **27** | 13 | <sub>Myanmar</sub> |
-| 263 | [Winkyaw96](https://github.com/Winkyaw96) <sub>&#64;Winkyaw96</sub> | **27** | 10 | <sub>Yangon</sub> |
-| 264 | [Vijay Kumar](https://github.com/VijayKumarKTG) <sub>&#64;VijayKumarKTG</sub> | **27** | 7 | <sub>Mandalay, Myanmar</sub> |
-| 265 | [Naing Min Khant](https://github.com/naingminkhant16) <sub>&#64;naingminkhant16</sub> | **26** | 99 | <sub>Yangon,Myanmar</sub> |
-| 266 | [Htoo Pyae Linn](https://github.com/htoopyaelinn56) <sub>&#64;htoopyaelinn56</sub> | **26** | 81 | <sub>Yangon, Myanmar</sub> |
-| 267 | [Min Phone Aung](https://github.com/PeterHyperAung) <sub>&#64;PeterHyperAung</sub> | **26** | 71 | <sub>Yangon,Myanmar</sub> |
-| 268 | [Arjun](https://github.com/newarjun101) <sub>&#64;newarjun101</sub> | **26** | 61 | <sub>Yangon</sub> |
-| 269 | [wathon](https://github.com/Wathon) <sub>&#64;Wathon</sub> | **26** | 42 | <sub>Yangon</sub> |
-| 270 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **26** | 39 | <sub>Myanmar</sub> |
-| 271 | [Htet Aung Hlaing](https://github.com/kimmichDev) <sub>&#64;kimmichDev</sub> | **26** | 36 | <sub>Hlaing Tsp, Yangon, Myanmar</sub> |
-| 272 | [Khin Eaindray Htun](https://github.com/hereisamara) <sub>&#64;hereisamara</sub> | **26** | 34 | <sub>Myanmar</sub> |
-| 273 | [Phone Myat Pyae Sone](https://github.com/PhoneMyatPyaeSone) <sub>&#64;PhoneMyatPyaeSone</sub> | **26** | 34 | <sub>Myanmar</sub> |
-| 274 | [Delaram Poudel](https://github.com/Delarram) <sub>&#64;Delarram</sub> | **26** | 26 | <sub>Yangon</sub> |
-| 275 | [Thet Htar Yee Maung](https://github.com/its-aprilleon) <sub>&#64;its-aprilleon</sub> | **26** | 23 | <sub>Yangon, Myanmar</sub> |
-| 276 | [Hsu Myat Ye Htet](https://github.com/hsumyatyehtet) <sub>&#64;hsumyatyehtet</sub> | **26** | 22 | <sub>Yangon, Myanmar</sub> |
+| 260 | [Aung Pyae Phyo](https://github.com/AungPyae-Phyo) <sub>&#64;AungPyae-Phyo</sub> | **27** | 16 | <sub>Yangon, Myanmar</sub> |
+| 261 | [Pyae Nyein Chan](https://github.com/PyaeNyeinChan) <sub>&#64;PyaeNyeinChan</sub> | **27** | 13 | <sub>Myanmar</sub> |
+| 262 | [Winkyaw96](https://github.com/Winkyaw96) <sub>&#64;Winkyaw96</sub> | **27** | 10 | <sub>Yangon</sub> |
+| 263 | [Vijay Kumar](https://github.com/VijayKumarKTG) <sub>&#64;VijayKumarKTG</sub> | **27** | 7 | <sub>Mandalay, Myanmar</sub> |
+| 264 | [Naing Min Khant](https://github.com/naingminkhant16) <sub>&#64;naingminkhant16</sub> | **26** | 99 | <sub>Yangon,Myanmar</sub> |
+| 265 | [Htoo Pyae Linn](https://github.com/htoopyaelinn56) <sub>&#64;htoopyaelinn56</sub> | **26** | 81 | <sub>Yangon, Myanmar</sub> |
+| 266 | [Min Phone Aung](https://github.com/PeterHyperAung) <sub>&#64;PeterHyperAung</sub> | **26** | 71 | <sub>Yangon,Myanmar</sub> |
+| 267 | [Arjun](https://github.com/newarjun101) <sub>&#64;newarjun101</sub> | **26** | 61 | <sub>Yangon</sub> |
+| 268 | [wathon](https://github.com/Wathon) <sub>&#64;Wathon</sub> | **26** | 42 | <sub>Yangon</sub> |
+| 269 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **26** | 39 | <sub>Myanmar</sub> |
+| 270 | [Htet Aung Hlaing](https://github.com/kimmichDev) <sub>&#64;kimmichDev</sub> | **26** | 36 | <sub>Hlaing Tsp, Yangon, Myanmar</sub> |
+| 271 | [Khin Eaindray Htun](https://github.com/hereisamara) <sub>&#64;hereisamara</sub> | **26** | 34 | <sub>Myanmar</sub> |
+| 272 | [Phone Myat Pyae Sone](https://github.com/PhoneMyatPyaeSone) <sub>&#64;PhoneMyatPyaeSone</sub> | **26** | 34 | <sub>Myanmar</sub> |
+| 273 | [Delaram Poudel](https://github.com/Delarram) <sub>&#64;Delarram</sub> | **26** | 26 | <sub>Yangon</sub> |
+| 274 | [Thet Htar Yee Maung](https://github.com/its-aprilleon) <sub>&#64;its-aprilleon</sub> | **26** | 23 | <sub>Yangon, Myanmar</sub> |
+| 275 | [Hsu Myat Ye Htet](https://github.com/hsumyatyehtet) <sub>&#64;hsumyatyehtet</sub> | **26** | 22 | <sub>Yangon, Myanmar</sub> |
+| 276 | [Min Thiha Aung (James)](https://github.com/MgThiha-Coding) <sub>&#64;MgThiha-Coding</sub> | **26** | 20 | <sub>Mandalay , Burma</sub> |
 | 277 | [Htet Ah Yan](https://github.com/htetahyan) <sub>&#64;htetahyan</sub> | **26** | 19 | <sub>yangon</sub> |
 | 278 | [Kyawye Thu](https://github.com/kyawyethu-u) <sub>&#64;kyawyethu-u</sub> | **26** | 16 | <sub>Myanmar</sub> |
 | 279 | [Aung Sitt Khaing](https://github.com/Aungsittkhaing) <sub>&#64;Aungsittkhaing</sub> | **25** | 85 | <sub>Yangon Myanmar</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,294 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 112 of 161 in round 1.
+- **Location discovery:** term 115 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

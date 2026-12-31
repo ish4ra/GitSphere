@@ -410,23 +410,23 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/maxwellkwarteng7"><img src="https://avatars.githubusercontent.com/u/84866440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxwellkwarteng7"><b>Maxwell Nsiah Kwarteng</b></a><br><sub>&#64;maxwellkwarteng7</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">15</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/devn7ck"><img src="https://avatars.githubusercontent.com/u/70990830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devn7ck"><b>Nicholas A. K.</b></a><br><sub>&#64;devn7ck</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">9</td>
+<td><sub>Ghana.</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/1mrnewton"><img src="https://avatars.githubusercontent.com/u/87974207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1mrnewton"><b>Emmanuel Aidoo</b></a><br><sub>&#64;1mrnewton</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">118</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/devn7ck"><img src="https://avatars.githubusercontent.com/u/70990830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devn7ck"><b>Nicholas A. K.</b></a><br><sub>&#64;devn7ck</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">9</td>
-<td><sub>Ghana.</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/jasp3r-dev"><img src="https://avatars.githubusercontent.com/u/214521005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasp3r-dev"><b>Jeremy Yankson</b></a><br><sub>&#64;jasp3r-dev</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">57</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -769,11 +769,11 @@
 | 135 | [Nonydev](https://github.com/nonydev27) <sub>&#64;nonydev27</sub> | **107** | 76 | <sub>Accra, Ghana</sub> |
 | 136 | [Divine Niiquaye Ibok](https://github.com/divineniiquaye) <sub>&#64;divineniiquaye</sub> | **107** | 74 | <sub>Accra, Ghana.</sub> |
 | 137 | [Benneth Yankey](https://github.com/papayankey) <sub>&#64;papayankey</sub> | **107** | 56 | <sub>Ghana</sub> |
-| 138 | [Siaw A. Nicholas](https://github.com/ayequill) <sub>&#64;ayequill</sub> | **107** | 25 | <sub>Tema, Ghana</sub> |
-| 139 | [Racheal Kuranchie](https://github.com/Racheal777) <sub>&#64;Racheal777</sub> | **106** | 115 | <sub>Accra, Ghana</sub> |
-| 140 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **106** | 82 | <sub>Accra, Ghana</sub> |
-| 141 | [Dominic Bluawofogbe](https://github.com/Dominic2000code) <sub>&#64;Dominic2000code</sub> | **106** | 57 | <sub>Accra, Ghana</sub> |
-| 142 | [Joel Adjetey Komieter](https://github.com/JKomieter) <sub>&#64;JKomieter</sub> | **106** | 43 | <sub>Ghana</sub> |
+| 138 | [Joel Adjetey Komieter](https://github.com/JKomieter) <sub>&#64;JKomieter</sub> | **107** | 43 | <sub>Ghana</sub> |
+| 139 | [Siaw A. Nicholas](https://github.com/ayequill) <sub>&#64;ayequill</sub> | **107** | 25 | <sub>Tema, Ghana</sub> |
+| 140 | [Racheal Kuranchie](https://github.com/Racheal777) <sub>&#64;Racheal777</sub> | **106** | 115 | <sub>Accra, Ghana</sub> |
+| 141 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **106** | 82 | <sub>Accra, Ghana</sub> |
+| 142 | [Dominic Bluawofogbe](https://github.com/Dominic2000code) <sub>&#64;Dominic2000code</sub> | **106** | 57 | <sub>Accra, Ghana</sub> |
 | 143 | [Jephthah Essel](https://github.com/jevisexcell024) <sub>&#64;jevisexcell024</sub> | **106** | 24 | <sub>Ghana Accra</sub> |
 | 144 | [Developer Majesty](https://github.com/majestyjnr) <sub>&#64;majestyjnr</sub> | **105** | 45 | <sub>Accra, Ghana.</sub> |
 | 145 | [Richard Korbla Adzido](https://github.com/oneadzido) <sub>&#64;oneadzido</sub> | **105** | 3 | <sub>Ghana</sub> |

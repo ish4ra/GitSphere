@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:ff96d1d5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[3,3],"created":["2020-12-10T11:12:33Z","2022-02-21T14:24:35Z"],"cursor":null,"page":1},{"metric":[3,3],"created":["2019-09-29T08:00:30Z","2020-12-10T11:12:32Z"],"cursor":null,"page":1},{"metric":[3,3],"created":["2017-05-06T01:36:24Z","2019-09-29T08:00:29Z"],"cursor":null,"page":1},{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-05-06T01:36:23Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:12:46.830Z","stats":{"splits":59,"leaves":55,"pages":452}},
+"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[3,3],"created":["2020-12-10T11:12:33Z","2022-02-21T14:24:35Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[3,3],"created":["2019-09-29T08:00:30Z","2020-12-10T11:12:32Z"],"cursor":null,"page":1},{"metric":[3,3],"created":["2017-05-06T01:36:24Z","2019-09-29T08:00:29Z"],"cursor":null,"page":1},{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-05-06T01:36:23Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:12:46.830Z","stats":{"splits":59,"leaves":55,"pages":458}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":511,"pages":452,"accounts":20821},
+"stats": {"requests":517,"pages":458,"accounts":21121},
 "updatedAt": "2026-12-10T03:12:46.830Z"
 }

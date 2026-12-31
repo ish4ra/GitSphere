@@ -767,7 +767,7 @@
 | 133 | [Thanabodee Charoenpiriyakij](https://github.com/wingyplus) <sub>&#64;wingyplus</sub> | **179** | 565 | <sub>Bangkok Thailand</sub> |
 | 134 | [Dan Stein / DJ Fresh](https://github.com/happy-machine) <sub>&#64;happy-machine</sub> | **179** | 25 | <sub>Bangkok, Thailand</sub> |
 | 135 | [Chakrit Wichian](https://github.com/chakrit) <sub>&#64;chakrit</sub> | **178** | 190 | <sub>Bangkok, Thailand</sub> |
-| 136 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **178** | 108 | <sub>Khon Kaen Thailand</sub> |
+| 136 | [Sathit Seethaphon](https://github.com/dixonsatit) <sub>&#64;dixonsatit</sub> | **177** | 108 | <sub>Khon Kaen Thailand</sub> |
 | 137 | [Rati Wannapanop](https://github.com/ratiw) <sub>&#64;ratiw</sub> | **177** | 75 | <sub>Nonthaburi, Thailand</sub> |
 | 138 | [Supakrit Chuchatwannakul](https://github.com/SupTarr) <sub>&#64;SupTarr</sub> | **176** | 54 | <sub>Songkhla, Thailand</sub> |
 | 139 | [Naing Linn Khant](https://github.com/nainglinnkhant) <sub>&#64;nainglinnkhant</sub> | **176** | 39 | <sub>Bangkok</sub> |
@@ -971,7 +971,7 @@
 | 329 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **94** | 184 | <sub>Koh Samui, Thailand</sub> |
 | 330 | [Phawit Pornwattanakul](https://github.com/HelloYeew) <sub>&#64;HelloYeew</sub> | **94** | 147 | <sub>Pathum Thani, Thailand</sub> |
 | 331 | [Max](https://github.com/maxpromer) <sub>&#64;maxpromer</sub> | **94** | 138 | <sub>Chon buri, Thailand</sub> |
-| 332 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **94** | 135 | <sub>Thailand</sub> |
+| 332 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **94** | 138 | <sub>Thailand</sub> |
 | 333 | [komkanit](https://github.com/komkanit) <sub>&#64;komkanit</sub> | **93** | 131 | <sub>Thailand</sub> |
 | 334 | [Anton Lysakov](https://github.com/tonymorony) <sub>&#64;tonymorony</sub> | **93** | 130 | <sub>Bangkok, Thailand</sub> |
 | 335 | [La Min Ko](https://github.com/laminko) <sub>&#64;laminko</sub> | **93** | 72 | <sub>Thailand</sub> |

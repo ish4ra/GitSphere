@@ -5,7 +5,7 @@
 "country": {"code":"PE","name":"Peru","slug":"peru"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":12,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNTM2Njk3","name":"gmaps","nameWithOwner":"hpneo/gmaps","url":"https://github.com/hpneo/gmaps","description":"the easiest way to use Google Maps","stars":6953,"forks":1229,"primaryLanguage":"JavaScript","license":null,"createdAt":"2011-10-08T03:55:37Z","pushedAt":"2020-09-22T03:40:53Z","archived":true,"owner":{"login":"hpneo","name":"Gustavo Leon","type":"User","url":"https://github.com/hpneo","location":"Lima - Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTQxNzM1MzY=","name":"planify","nameWithOwner":"alainm23/planify","url":"https://github.com/alainm23/planify","description":"Task manager with Todoist, Nextcloud & CalDAV support designed for GNOME","stars":5875,"forks":357,"primaryLanguage":"Vala","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-10-22T16:02:34Z","pushedAt":"2026-12-30T20:12:20Z","archived":false,"owner":{"login":"alainm23","name":"Alain","type":"User","url":"https://github.com/alainm23","location":"Cusco, Cusco, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOSS5Lww","name":"kui-lang","nameWithOwner":"yova03/kui-lang","url":"https://github.com/yova03/kui-lang","description":"KUI academic Markdown compiler with native PDF rendering.","stars":150,"forks":14,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-05-03T06:25:10Z","pushedAt":"2026-06-11T16:19:52Z","archived":false,"owner":{"login":"yova03","name":"Daril Yovani","type":"User","url":"https://github.com/yova03","location":"Cusco","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-31"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk4MDY2Mjgx","name":"sqla-wrapper","nameWithOwner":"jpsca/sqla-wrapper","url":"https://github.com/jpsca/sqla-wrapper","description":"A friendly wrapper for modern SQLAlchemy and Alembic","stars":148,"forks":29,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2013-02-07T04:13:08Z","pushedAt":"2024-08-21T03:37:35Z","archived":true,"owner":{"login":"jpsca","name":"Juan-Pablo Scaletti","type":"User","url":"https://github.com/jpsca","location":"Lima, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "9cc36887d01fd90d",
-"updatedAt": "2026-12-31T20:51:27.915Z",
+"contentHash": "ce867ec16524f7e5",
+"updatedAt": "2026-12-31T22:18:35.593Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-31T20:51:27.915Z"
+"generatedAt": "2026-12-31T22:18:35.593Z"
 }

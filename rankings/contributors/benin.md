@@ -1278,14 +1278,14 @@
 | 434 | [HOUNFODJI Hospice](https://github.com/hounfodji) <sub>&#64;hounfodji</sub> | **50** | 37 | 3 | 2 | 0 |
 | 435 | [Eudoxie ABOUTA](https://github.com/Eud15) <sub>&#64;Eud15</sub> | **49** | 45 | 0 | 0 | 0 |
 | 436 | [Divine AKOHA](https://github.com/divine-svg) <sub>&#64;divine-svg</sub> | **49** | 44 | 0 | 0 | 0 |
-| 437 | [TAKPARA Soulémane](https://github.com/soultakpara) <sub>&#64;soultakpara</sub> | **49** | 44 | 0 | 0 | 0 |
-| 438 | [hollow&#95;ring0](https://github.com/As-and1911) <sub>&#64;As-and1911</sub> | **49** | 43 | 0 | 0 | 0 |
-| 439 | [ASSANI Raouf Afolabi](https://github.com/Apero48) <sub>&#64;Apero48</sub> | **49** | 42 | 1 | 0 | 0 |
-| 440 | [SinusTic](https://github.com/sinustic) <sub>&#64;sinustic</sub> | **49** | 19 | 24 | 0 | 0 |
-| 441 | [Fondation Empire 3G](https://github.com/Freelife229) <sub>&#64;Freelife229</sub> | **48** | 45 | 0 | 0 | 0 |
-| 442 | [Féïçall TOKE SOUNON](https://github.com/feicall) <sub>&#64;feicall</sub> | **48** | 39 | 0 | 0 | 0 |
-| 443 | [Akinbola Samuel](https://github.com/samstudiobj) <sub>&#64;samstudiobj</sub> | **48** | 32 | 0 | 0 | 1 |
-| 444 | [Venance Kaou](https://github.com/venancekaou) <sub>&#64;venancekaou</sub> | **48** | 27 | 0 | 0 | 0 |
+| 437 | [hollow&#95;ring0](https://github.com/As-and1911) <sub>&#64;As-and1911</sub> | **49** | 43 | 0 | 0 | 0 |
+| 438 | [ASSANI Raouf Afolabi](https://github.com/Apero48) <sub>&#64;Apero48</sub> | **49** | 42 | 1 | 0 | 0 |
+| 439 | [SinusTic](https://github.com/sinustic) <sub>&#64;sinustic</sub> | **49** | 19 | 24 | 0 | 0 |
+| 440 | [Fondation Empire 3G](https://github.com/Freelife229) <sub>&#64;Freelife229</sub> | **48** | 45 | 0 | 0 | 0 |
+| 441 | [Féïçall TOKE SOUNON](https://github.com/feicall) <sub>&#64;feicall</sub> | **48** | 39 | 0 | 0 | 0 |
+| 442 | [Akinbola Samuel](https://github.com/samstudiobj) <sub>&#64;samstudiobj</sub> | **48** | 32 | 0 | 0 | 1 |
+| 443 | [Venance Kaou](https://github.com/venancekaou) <sub>&#64;venancekaou</sub> | **48** | 27 | 0 | 0 | 0 |
+| 444 | [TAKPARA Soulémane](https://github.com/soultakpara) <sub>&#64;soultakpara</sub> | **47** | 42 | 0 | 0 | 0 |
 | 445 | [Larissa CHATIGRE](https://github.com/loryy24) <sub>&#64;loryy24</sub> | **46** | 46 | 0 | 0 | 0 |
 | 446 | [LANIKPEKOUN Al-Imrane Owo-Oniran Godfir…](https://github.com/GoldDHacker) <sub>&#64;GoldDHacker</sub> | **46** | 43 | 0 | 0 | 0 |
 | 447 | [Sydney DOSSOU](https://github.com/Sydney-D0SSOU) <sub>&#64;Sydney-D0SSOU</sub> | **46** | 40 | 0 | 0 | 0 |
@@ -1481,16 +1481,16 @@
 | 629 | [David LOKO](https://github.com/Dav-LH) <sub>&#64;Dav-LH</sub> | **21** | 14 | 2 | 0 | 0 |
 | 630 | [ASSIHOU Roger](https://github.com/ASSIHOU-ROGER) <sub>&#64;ASSIHOU-ROGER</sub> | **21** | 13 | 0 | 0 | 0 |
 | 631 | [Aziz Vorrez](https://github.com/AzizVorrez) <sub>&#64;AzizVorrez</sub> | **21** | 9 | 0 | 0 | 0 |
-| 632 | [Zoul Sabi Adam](https://github.com/Zoul-Coding) <sub>&#64;Zoul-Coding</sub> | **20** | 19 | 0 | 0 | 0 |
-| 633 | [issotina abdoul wadoudou](https://github.com/Abdoul-com) <sub>&#64;Abdoul-com</sub> | **20** | 18 | 0 | 0 | 0 |
-| 634 | [Déo Graciace Tooké OGA](https://github.com/Graciace229) <sub>&#64;Graciace229</sub> | **20** | 18 | 0 | 0 | 0 |
-| 635 | [Dona Eden FASSINOU](https://github.com/FASSINOU-Dona-Eden) <sub>&#64;FASSINOU-Dona-Eden</sub> | **20** | 17 | 1 | 0 | 0 |
-| 636 | [GangloUlrich](https://github.com/GangloUlrich) <sub>&#64;GangloUlrich</sub> | **20** | 16 | 0 | 0 | 0 |
-| 637 | [Josue Sabilakou](https://github.com/JosueSabilakou) <sub>&#64;JosueSabilakou</sub> | **20** | 16 | 0 | 0 | 0 |
-| 638 | [Hadehou](https://github.com/germainhadehou-collab) <sub>&#64;germainhadehou-collab</sub> | **20** | 13 | 0 | 0 | 0 |
-| 639 | [Hugues MEDEGNON](https://github.com/hugues-m972) <sub>&#64;hugues-m972</sub> | **20** | 6 | 0 | 0 | 0 |
-| 640 | [Loïc HACHEME](https://github.com/spencer2k19) <sub>&#64;spencer2k19</sub> | **20** | 1 | 6 | 13 | 0 |
-| 641 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **20** | 0 | 0 | 17 | 0 |
+| 632 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **21** | 0 | 0 | 17 | 0 |
+| 633 | [Zoul Sabi Adam](https://github.com/Zoul-Coding) <sub>&#64;Zoul-Coding</sub> | **20** | 19 | 0 | 0 | 0 |
+| 634 | [issotina abdoul wadoudou](https://github.com/Abdoul-com) <sub>&#64;Abdoul-com</sub> | **20** | 18 | 0 | 0 | 0 |
+| 635 | [Déo Graciace Tooké OGA](https://github.com/Graciace229) <sub>&#64;Graciace229</sub> | **20** | 18 | 0 | 0 | 0 |
+| 636 | [Dona Eden FASSINOU](https://github.com/FASSINOU-Dona-Eden) <sub>&#64;FASSINOU-Dona-Eden</sub> | **20** | 17 | 1 | 0 | 0 |
+| 637 | [GangloUlrich](https://github.com/GangloUlrich) <sub>&#64;GangloUlrich</sub> | **20** | 16 | 0 | 0 | 0 |
+| 638 | [Josue Sabilakou](https://github.com/JosueSabilakou) <sub>&#64;JosueSabilakou</sub> | **20** | 16 | 0 | 0 | 0 |
+| 639 | [Hadehou](https://github.com/germainhadehou-collab) <sub>&#64;germainhadehou-collab</sub> | **20** | 13 | 0 | 0 | 0 |
+| 640 | [Hugues MEDEGNON](https://github.com/hugues-m972) <sub>&#64;hugues-m972</sub> | **20** | 6 | 0 | 0 | 0 |
+| 641 | [Loïc HACHEME](https://github.com/spencer2k19) <sub>&#64;spencer2k19</sub> | **20** | 1 | 6 | 13 | 0 |
 | 642 | [Stephene WANTCHEKON](https://github.com/stephene369) <sub>&#64;stephene369</sub> | **19** | 18 | 0 | 0 | 0 |
 | 643 | [PADONOU Gabin](https://github.com/binodev) <sub>&#64;binodev</sub> | **19** | 18 | 0 | 0 | 0 |
 | 644 | [AGNIDE Akim Akorede](https://github.com/Haks-DE-Worker) <sub>&#64;Haks-DE-Worker</sub> | **19** | 16 | 1 | 0 | 0 |
@@ -1891,11 +1891,11 @@
 | 🥉 | [ANIMASHAUN Michael](https://github.com/michael-on-code) <sub>&#64;michael-on-code</sub> | **89** | #16 |
 | 4 | [Yoann yamd](https://github.com/yamdev07) <sub>&#64;yamdev07</sub> | **37** | #12 |
 | 5 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **19** | #20 |
-| 6 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **17** | #641 |
+| 6 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **17** | #632 |
 | 7 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **16** | #29 |
 | 8 | [Samuel Akabassi](https://github.com/esofkesran) <sub>&#64;esofkesran</sub> | **14** | #112 |
 | 9 | [Arès GNIMAGNON](https://github.com/AresGn) <sub>&#64;AresGn</sub> | **13** | #86 |
-| 10 | [Loïc HACHEME](https://github.com/spencer2k19) <sub>&#64;spencer2k19</sub> | **13** | #640 |
+| 10 | [Loïc HACHEME](https://github.com/spencer2k19) <sub>&#64;spencer2k19</sub> | **13** | #641 |
 
 </details>
 

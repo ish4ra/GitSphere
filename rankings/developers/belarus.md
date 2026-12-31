@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/iskaldobro"><img src="https://avatars.githubusercontent.com/u/235743831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iskaldobro"><b>Iskal Dobro</b></a><br><sub>&#64;iskaldobro</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">10</td>
 <td><sub>Homieĺ</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">6</td>
 <td><sub>Belarus</sub></td>
 </tr>

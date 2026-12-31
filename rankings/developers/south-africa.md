@@ -737,8 +737,8 @@
 | 103 | [Sakhile L. Ndlazi](https://github.com/sakhileln) <sub>&#64;sakhileln</sub> | **183** | 51 | <sub>South Africa</sub> |
 | 104 | [Hardy Lutula](https://github.com/dylut2000) <sub>&#64;dylut2000</sub> | **182** | 78 | <sub>johannesburg</sub> |
 | 105 | [IT varsity](https://github.com/itvarsity) <sub>&#64;itvarsity</sub> | **180** | 11 | <sub>Durban, South Africa</sub> |
-| 106 | [Ako Atem](https://github.com/Akoatem) <sub>&#64;Akoatem</sub> | **178** | 80 | <sub>Cape Town</sub> |
-| 107 | [Johann Reyneke](https://github.com/Othello1111) <sub>&#64;Othello1111</sub> | **177** | 367 | <sub>South Africa</sub> |
+| 106 | [Johann Reyneke](https://github.com/Othello1111) <sub>&#64;Othello1111</sub> | **178** | 367 | <sub>South Africa</sub> |
+| 107 | [Ako Atem](https://github.com/Akoatem) <sub>&#64;Akoatem</sub> | **178** | 80 | <sub>Cape Town</sub> |
 | 108 | [Sebastian Annies](https://github.com/sannies) <sub>&#64;sannies</sub> | **177** | 42 | <sub>Cape Town</sub> |
 | 109 | [Louis Van Der Walt](https://github.com/Louisvdw) <sub>&#64;Louisvdw</sub> | **174** | 2 | <sub>George, South Africa</sub> |
 | 110 | [Adrian Hope-Bailie](https://github.com/adrianhopebailie) <sub>&#64;adrianhopebailie</sub> | **173** | 120 | <sub>South Africa</sub> |
@@ -998,9 +998,9 @@
 | 356 | [Muzi Zwane](https://github.com/MuziZwane) <sub>&#64;MuziZwane</sub> | **69** | 57 | <sub>Johannesburg, South Africa</sub> |
 | 357 | [Brilliant Nhlamolo](https://github.com/Motjiang) <sub>&#64;Motjiang</sub> | **69** | 36 | <sub>South Africa, Gauteng, Pretoria…</sub> |
 | 358 | [ant cosentino](https://github.com/skibz) <sub>&#64;skibz</sub> | **69** | 22 | <sub>Cape Town, South Africa</sub> |
-| 359 | [Federico Lorenzi](https://github.com/cb22) <sub>&#64;cb22</sub> | **69** | 9 | <sub>South Africa</sub> |
-| 360 | [Ashlin Darius Govindasamy](https://github.com/adgsenpai) <sub>&#64;adgsenpai</sub> | **68** | 281 | <sub>Somerset West, Western Cape, So…</sub> |
-| 361 | [Gundo Sifhufhi](https://github.com/SanHacks) <sub>&#64;SanHacks</sub> | **68** | 89 | <sub>South Africa</sub> |
+| 359 | [Ashlin Darius Govindasamy](https://github.com/adgsenpai) <sub>&#64;adgsenpai</sub> | **68** | 281 | <sub>Somerset West, Western Cape, So…</sub> |
+| 360 | [Gundo Sifhufhi](https://github.com/SanHacks) <sub>&#64;SanHacks</sub> | **68** | 89 | <sub>South Africa</sub> |
+| 361 | [Federico Lorenzi](https://github.com/cb22) <sub>&#64;cb22</sub> | **68** | 9 | <sub>South Africa</sub> |
 | 362 | [Fen Faure](https://github.com/fenmade) <sub>&#64;fenmade</sub> | **68** | 5 | <sub>South Africa</sub> |
 | 363 | [Anton](https://github.com/antonjan) <sub>&#64;antonjan</sub> | **67** | 337 | <sub>Johannesburg, South Africa</sub> |
 | 364 | [Davyd McColl](https://github.com/fluffynuts) <sub>&#64;fluffynuts</sub> | **67** | 321 | <sub>South Africa</sub> |

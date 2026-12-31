@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:00:43.942Z",
 "terms": {"count":153,"fingerprint":"153:398facee"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Hungary","kind":"organizations","queue":[{"metric":[0,0],"created":["2017-05-15T04:42:05Z","2022-03-07T07:03:06Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T04:42:04Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-28T09:24:08.665Z","stats":{"splits":30,"leaves":29,"pages":88}},
+"termIndex": 2,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":546,"pages":469,"accounts":20575},
-"updatedAt": "2026-12-28T09:24:08.665Z"
+"stats": {"requests":552,"pages":475,"accounts":20727},
+"updatedAt": "2026-12-31T21:48:32.997Z"
 }

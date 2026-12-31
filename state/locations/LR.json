@@ -6,11 +6,11 @@
 "terms": {"count":42,"fingerprint":"42:fd14a5b0"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Liberia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T19:42:50.687Z","stats":{"pages":6}},
+"active": {"term":"Liberia","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T19:42:50.687Z","stats":{"pages":12}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T12:45:17.575Z","completedAt":"2026-12-17T15:18:33.098Z","terms":42,"unresolved":0}
 ],
-"stats": {"requests":117,"pages":117,"accounts":1794},
+"stats": {"requests":123,"pages":123,"accounts":2094},
 "updatedAt": "2026-12-17T15:18:33.098Z"
 }

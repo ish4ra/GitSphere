@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ornicar"><img src="https://avatars.githubusercontent.com/u/140370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ornicar"><b>Thibault Duplessis</b></a><br><sub>&#64;ornicar</sub></td>
-<td align="right"><b>6,569</b></td>
+<td align="right"><b>6,570</b></td>
 <td align="right">430</td>
 <td><sub>France</sub></td>
 </tr>
@@ -992,7 +992,7 @@
 | 350 | [tobozo](https://github.com/tobozo) <sub>&#64;tobozo</sub> | **514** | 158 | <sub>France</sub> |
 | 351 | [Guillaume Bort](https://github.com/guillaumebort) <sub>&#64;guillaumebort</sub> | **513** | 27 | <sub>Paris</sub> |
 | 352 | [Lucas Bonomi](https://github.com/LukyVj) <sub>&#64;LukyVj</sub> | **511** | 177 | <sub>Paris</sub> |
-| 353 | [Julien Renaux](https://github.com/shprink) <sub>&#64;shprink</sub> | **510** | 101 | <sub>Toulouse, France</sub> |
+| 353 | [Julien Renaux](https://github.com/shprink) <sub>&#64;shprink</sub> | **511** | 101 | <sub>Toulouse, France</sub> |
 | 354 | [Benjamin Cabé](https://github.com/kartben) <sub>&#64;kartben</sub> | **507** | 392 | <sub>Toulouse, France</sub> |
 | 355 | [Hervé BREDIN](https://github.com/hbredin) <sub>&#64;hbredin</sub> | **507** | 153 | <sub>France</sub> |
 | 356 | [Jo](https://github.com/JCluzet) <sub>&#64;JCluzet</sub> | **506** | 44 | <sub>Paris</sub> |

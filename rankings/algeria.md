@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;54k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;54k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
 
 </div>
 
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/mishkal"><b>linuxscout/mishkal</b></a><br><sub>Mishkal is an arabic text vocalization software</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">78</td>
+<td align="right"><b>327</b></td>
+<td align="right">77</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -591,45 +591,45 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/aymendn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymendn/quran-app"><b>aymendn/quran-app</b></a><br><sub>A cross-platform Quran app built with Flutter. Read, search, memorize, and explore tafsir offline, with support for Haf…</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">21</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/open-minds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-minds/awesome-openminds-team"><b>open-minds/awesome-openminds-team</b></a><br><sub>A Repository for students, geeks, programmers, and designers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">84</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
-<td><img src="https://github.com/aymendn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aymendn/quran-app"><b>aymendn/quran-app</b></a><br><sub>Application of Holy Quran book of Muslims, developed using Flutter &amp; Dart</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">21</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">84</td>
-<td><img src="https://github.com/s77rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s77rt/react-native-date-picker"><b>s77rt/react-native-date-picker</b></a><br><sub>Native Date, Time, Datetime and Yearmonth Picker</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">3</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><img src="https://github.com/Adel-Qusay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adel-Qusay/Codeigniter-4-CRUD-generator"><b>Adel-Qusay/Codeigniter-4-CRUD-generator</b></a><br><sub>ADEL CCG is an easy open-source intuitive web app to create AdminLTE4 -Bootstrap 5- dashboards with CRUD operations in…</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">86</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/gender-recognition-by-voice"><b>x4nth055/gender-recognition-by-voice</b></a><br><sub>Building a Deep learning model that predicts the gender of a speaker using TensorFlow 2</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/AbderrahmeneDZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbderrahmeneDZ/Wilaya-Of-Algeria"><b>AbderrahmeneDZ/Wilaya-Of-Algeria</b></a><br><sub>a json array of all wilayas of Algeria, each object contains the code, latin name, arabic name, and position on the map</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">41</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/s77rt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s77rt/react-native-date-picker"><b>s77rt/react-native-date-picker</b></a><br><sub>Native Date, Time, Datetime and Yearmonth Picker</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">3</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">88</td>

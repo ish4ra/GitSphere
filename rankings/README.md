@@ -261,7 +261,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 950 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 812 | <sub>XileHUD/poe&#95;overlay · ★ 155</sub> |
-| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 805 | <sub>astros3x/Astri · ★ 132</sub> |
+| 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 807 | <sub>astros3x/Astri · ★ 134</sub> |
 | 29 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 100 | 458 | <sub>IanLKaplan/matchingEngine · ★ 119</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 100 | 393 | <sub>heavenaruba/codified-prompt-rule-en… · ★ 123</sub> |
 | 31 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 100 | 390 | <sub>destinydriven/cakephp-highcharts · ★ 40</sub> |

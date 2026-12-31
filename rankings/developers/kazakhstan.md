@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/AeliusFateful"><img src="https://avatars.githubusercontent.com/u/174218791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AeliusFateful"><b>Aelius</b></a><br><sub>&#64;AeliusFateful</sub></td>
-<td align="right"><b>172</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">16</td>
 <td><sub>Astana</sub></td>
 </tr>
@@ -748,11 +748,11 @@
 | 114 | [Abdirakhman](https://github.com/abdirakhman) <sub>&#64;abdirakhman</sub> | **73** | 24 | <sub>Kazakhstan</sub> |
 | 115 | [Mansur Nurmukhambetov](https://github.com/nomomon) <sub>&#64;nomomon</sub> | **72** | 54 | <sub>Almaty, Kazakhstan</sub> |
 | 116 | [Akylzhan Sauranbay](https://github.com/Akylzhan) <sub>&#64;Akylzhan</sub> | **72** | 27 | <sub>Kazakhstan</sub> |
-| 117 | [AskarAituov](https://github.com/Aaituov) <sub>&#64;Aaituov</sub> | **71** | 73 | <sub>Almaty</sub> |
-| 118 | [Ilyas Bakirov (aka eRIC)](https://github.com/ibakirov) <sub>&#64;ibakirov</sub> | **71** | 63 | <sub>Kazakhstan</sub> |
-| 119 | [Kirill Shashichev](https://github.com/Qtrixnet) <sub>&#64;Qtrixnet</sub> | **71** | 17 | <sub>Almaty</sub> |
-| 120 | [Alikhan Gubayev](https://github.com/akidra4L) <sub>&#64;akidra4L</sub> | **71** | 13 | <sub>Almaty</sub> |
-| 121 | [Nurdaulet Bolatov](https://github.com/nurdabolatov) <sub>&#64;nurdabolatov</sub> | **71** | 5 | <sub>Almaty, Kazakhstan</sub> |
+| 117 | [Nurdaulet Bolatov](https://github.com/nurdabolatov) <sub>&#64;nurdabolatov</sub> | **72** | 5 | <sub>Almaty, Kazakhstan</sub> |
+| 118 | [AskarAituov](https://github.com/Aaituov) <sub>&#64;Aaituov</sub> | **71** | 73 | <sub>Almaty</sub> |
+| 119 | [Ilyas Bakirov (aka eRIC)](https://github.com/ibakirov) <sub>&#64;ibakirov</sub> | **71** | 63 | <sub>Kazakhstan</sub> |
+| 120 | [Kirill Shashichev](https://github.com/Qtrixnet) <sub>&#64;Qtrixnet</sub> | **71** | 17 | <sub>Almaty</sub> |
+| 121 | [Alikhan Gubayev](https://github.com/akidra4L) <sub>&#64;akidra4L</sub> | **71** | 13 | <sub>Almaty</sub> |
 | 122 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **70** | 89 | <sub>Kazakhstan</sub> |
 | 123 | [Taizhanov Nurbek](https://github.com/ntaizhan) <sub>&#64;ntaizhan</sub> | **70** | 48 | <sub>Shymkent, Kazakhstan</sub> |
 | 124 | [Emil Zulufov (ezIT)](https://github.com/itsezlife) <sub>&#64;itsezlife</sub> | **70** | 28 | <sub>Kazakstan</sub> |

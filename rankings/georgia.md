@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;79k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;79k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
 
 </div>
 
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/sepivip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepivip/SeekerClaw"><b>sepivip/SeekerClaw</b></a><br><sub>Turn your Solana Seeker (or any Android phone) into a 24/7 personal AI agent</sub></td>
 <td align="right"><b>324</b></td>
-<td align="right">84</td>
+<td align="right">83</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -500,227 +500,227 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/zmievsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zmievsa/cadwyn"><b>zmievsa/cadwyn</b></a><br><sub>Stripe-like API versioning in FastAPI</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">60</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><img src="https://github.com/Guseyn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guseyn/EHTML"><b>Guseyn/EHTML</b></a><br><sub>Extended HTML</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/python273.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python273/telegraph"><b>python273/telegraph</b></a><br><sub>Telegraph API wrapper &#124; Telegra.ph</sub></td>
 <td align="right"><b>307</b></td>
 <td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/givip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/givip/Telegrammer"><b>givip/Telegrammer</b></a><br><sub>Telegram Bot - written with Swift 5.2 / NIO, supports Linux, macOS</sub></td>
 <td align="right"><b>302</b></td>
 <td align="right">42</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/alexandrius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexandrius/React-Native-Animation-Workshop"><b>alexandrius/React-Native-Animation-Workshop</b></a><br><sub>Animation experiments with React Native</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">30</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/7rulnik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/7rulnik/postcss-flexibility"><b>7rulnik/postcss-flexibility</b></a><br><sub>PostCSS plugin for Flexibility polyfill</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/VolFx"><b>NullTale/VolFx</b></a><br><sub>⚪ VFX Core ☄ Selective Post Processing and FX System</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">16</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/7even.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/7even/vkontakte_api"><b>7even/vkontakte&#95;api</b></a><br><sub>Ruby-адаптер для ВКонтакте API</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">67</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/tornikegomareli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornikegomareli/omarchy-spaces"><b>tornikegomareli/omarchy-spaces</b></a><br><sub>See what runs on every workspace. An Omarchy bar widget that shows the apps open on each workspace.</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/laravel-angular-cms"><b>DimiMikadze/laravel-angular-cms</b></a> <sub>archived</sub><br><sub>CMS built on Laravel, AngularJS and Material Design</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">97</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ncherepashka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ncherepashka/game-store"><b>ncherepashka/game-store</b></a></td>
 <td align="right"><b>261</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/JubaKitiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JubaKitiashvili/expo-pretext"><b>JubaKitiashvili/expo-pretext</b></a><br><sub>Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashLi…</sub></td>
 <td align="right"><b>259</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/georgegach.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgegach/flowiz"><b>georgegach/flowiz</b></a><br><sub>Converts Optical Flow files to images and optionally compiles them to a video. Flow viewer GUI is also available. Check…</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. DevilMusic plays the YouTube Music catalog and your own files with synced lyrics,…</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">19</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/nickberckley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickberckley/kabadoni"><b>nickberckley/kabadoni</b></a><br><sub>Feature-rich light &amp; dark Obsidian theme that prioritizes readability &amp; simplicity over excessive design. Designed for…</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">7</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/andreyvit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyvit/ScrollingMadness"><b>andreyvit/ScrollingMadness</b></a> <sub>archived</sub><br><sub>A catalog of UIScrollView samples (iPhone)</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">23</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/dgk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgk/django-business-logic"><b>dgk/django-business-logic</b></a><br><sub>Visual DSL framework for django</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">40</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/php-crash-course-2020"><b>thecodeholic/php-crash-course-2020</b></a></td>
 <td align="right"><b>234</b></td>
 <td align="right">224</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/gleero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gleero/grunt-favicons"><b>gleero/grunt-favicons</b></a><br><sub>Generate favicon.ico and icons for iOS, Android and WP8</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Max-Starling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Max-Starling/Notes"><b>Max-Starling/Notes</b></a><br><sub>My notes about programming and everything related</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">47</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jkomyno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkomyno/react-native-user-inactivity"><b>jkomyno/react-native-user-inactivity</b></a><br><sub>Simple component that alerts when the user is inactive (i.e. when the App surface hasn&#39;t been touched for X ms)</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/serhiicherepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhiicherepanov/homebrew-docker-virtualbox"><b>serhiicherepanov/homebrew-docker-virtualbox</b></a><br><sub>Docker workaround for Ryzentosh (AMD based Hackintosh)</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/fest"><b>DimiMikadze/fest</b></a><br><sub>SaaS boilerplate built with Node.js &amp; React.</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/GiLight2D"><b>NullTale/GiLight2D</b></a><br><sub>⚪ Experimental ✨ 2D Raytracing for Unity Urp</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/paufau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paufau/react-native-multiple-modals"><b>paufau/react-native-multiple-modals</b></a><br><sub>Native implementation with the ability to display multiple Modals</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/laravel11-react-spa"><b>thecodeholic/laravel11-react-spa</b></a><br><sub>Laravel 11 + React SPA with Inertia for managing projects and Tasks.</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">90</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/GraphQLinq"><b>Giorgi/GraphQLinq</b></a> <sub>archived</sub><br><sub>LINQ to GraphQL - Strongly typed GraphQL queries with LINQ query syntax. No more magic strings and runtime errors.</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/db-ui"><b>n7olkachev/db-ui</b></a><br><sub>simple database management UI</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">17</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,30 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>20 languages</b> — led by TypeScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 12k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
-| TypeScript | 17 | ████████ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
-| Python | 13 | ██████▏ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
-| C# | 10 | ████▊ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
-| PHP | 9 | ████▎ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
-| Rust | 7 | ███▎ | 5.6k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
-| No language detected | 6 | ██▉ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
+| TypeScript | 18 | ████████ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
+| JavaScript | 17 | ███████▌ | 12k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
+| Python | 12 | █████▍ | 6.7k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
+| C# | 10 | ████▌ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
+| PHP | 9 | ████ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
+| Rust | 7 | ███▏ | 5.6k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
+| No language detected | 6 | ██▋ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
 | Shell | 3 | █▍ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
-| Go | 2 | █ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
-| HTML | 2 | █ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
-| Java | 2 | █ | 974 | #34 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
-| Swift | 2 | █ | 912 | #32 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
-| Objective-C | 2 | █ | 809 | #39 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
-| CSS | 2 | █ | 479 | #85 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
+| Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
+| HTML | 2 | ▉ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
+| Java | 2 | ▉ | 974 | #34 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
+| Swift | 2 | ▉ | 912 | #32 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
+| Objective-C | 2 | ▉ | 809 | #39 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
+| CSS | 2 | ▉ | 479 | #84 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
 | Dart | 1 | ▌ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
 | Jupyter Notebook | 1 | ▌ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
 | GDScript | 1 | ▌ | 430 | #47 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |
 | Pascal | 1 | ▌ | 396 | #50 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
 | C | 1 | ▌ | 364 | #55 <a href="https://github.com/Paxa/fast_excel">Paxa/fast&#95;excel</a> |
-| Ruby | 1 | ▌ | 281 | #76 <a href="https://github.com/7even/vkontakte_api">7even/vkontakte&#95;api</a> |
+| Ruby | 1 | ▌ | 281 | #75 <a href="https://github.com/7even/vkontakte_api">7even/vkontakte&#95;api</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 201 stars; 146 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 198 stars; 145 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
 - **Location discovery:** term 128 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
