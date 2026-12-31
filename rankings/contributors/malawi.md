@@ -1092,12 +1092,12 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Lexah Mbale](https://github.com/LEXAHMBALE) <sub>&#64;LEXAHMBALE</sub> | **64** | 61 | 1 | 0 | 0 |
-| 252 | [GERALD MSAMPHA](https://github.com/Grzzlyartist) <sub>&#64;Grzzlyartist</sub> | **64** | 59 | 0 | 0 | 0 |
-| 253 | [Edmond Mandalasi](https://github.com/Edypain) <sub>&#64;Edypain</sub> | **64** | 58 | 0 | 0 | 0 |
-| 254 | [Iankapida](https://github.com/iankapida) <sub>&#64;iankapida</sub> | **64** | 58 | 0 | 0 | 0 |
-| 255 | [Innocencia Ndembera](https://github.com/sheC0der) <sub>&#64;sheC0der</sub> | **64** | 52 | 3 | 0 | 0 |
-| 256 | [Ray](https://github.com/Ray-99-fz) <sub>&#64;Ray-99-fz</sub> | **64** | 26 | 27 | 0 | 0 |
+| 251 | [Ray](https://github.com/Ray-99-fz) <sub>&#64;Ray-99-fz</sub> | **65** | 26 | 27 | 0 | 0 |
+| 252 | [Lexah Mbale](https://github.com/LEXAHMBALE) <sub>&#64;LEXAHMBALE</sub> | **64** | 61 | 1 | 0 | 0 |
+| 253 | [GERALD MSAMPHA](https://github.com/Grzzlyartist) <sub>&#64;Grzzlyartist</sub> | **64** | 59 | 0 | 0 | 0 |
+| 254 | [Edmond Mandalasi](https://github.com/Edypain) <sub>&#64;Edypain</sub> | **64** | 58 | 0 | 0 | 0 |
+| 255 | [Iankapida](https://github.com/iankapida) <sub>&#64;iankapida</sub> | **64** | 58 | 0 | 0 | 0 |
+| 256 | [Innocencia Ndembera](https://github.com/sheC0der) <sub>&#64;sheC0der</sub> | **64** | 52 | 3 | 0 | 0 |
 | 257 | [Wiston Kautsa](https://github.com/Wiston-Kautsa) <sub>&#64;Wiston-Kautsa</sub> | **63** | 59 | 1 | 0 | 0 |
 | 258 | [Augustine Kasolota](https://github.com/zangastan) <sub>&#64;zangastan</sub> | **63** | 58 | 0 | 0 | 0 |
 | 259 | [Moses Aaron Makunganya](https://github.com/Mozjr1303) <sub>&#64;Mozjr1303</sub> | **62** | 47 | 2 | 0 | 0 |

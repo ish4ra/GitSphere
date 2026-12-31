@@ -6,9 +6,9 @@
 "terms": {"count":170,"fingerprint":"170:4621dd9a"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Vietnam","kind":"users","queue":[{"metric":[0,0],"created":["2026-01-01T00:09:34Z","2026-02-24T15:42:05Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2025-09-13T17:04:29Z","2026-01-01T00:09:33Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-03T12:44:11Z","2025-09-13T17:04:28Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-10T04:03:35Z","2024-07-03T12:44:10Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T10:42:23Z","2022-02-10T04:03:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:22Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:24:45.038Z","stats":{"splits":61,"leaves":56,"pages":489}},
+"active": {"term":"Vietnam","kind":"users","queue":[{"metric":[0,0],"created":["2026-01-01T00:09:34Z","2026-02-24T15:42:05Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":["2025-09-13T17:04:29Z","2026-01-01T00:09:33Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-03T12:44:11Z","2025-09-13T17:04:28Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-10T04:03:35Z","2024-07-03T12:44:10Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T10:42:23Z","2022-02-10T04:03:34Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:22Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:24:45.038Z","stats":{"splits":61,"leaves":56,"pages":495}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":550,"pages":489,"accounts":22710},
+"stats": {"requests":556,"pages":495,"accounts":23010},
 "updatedAt": "2026-11-24T21:24:45.038Z"
 }

@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/Edannan"><img src="https://avatars.githubusercontent.com/u/42790712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edannan"><b>Emmanuel Danso Annan</b></a><br><sub>&#64;Edannan</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">20</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/atok624"><img src="https://avatars.githubusercontent.com/u/84607674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atok624"><b>Nicholas Amissah</b></a><br><sub>&#64;atok624</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">49</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/Edannan"><img src="https://avatars.githubusercontent.com/u/42790712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edannan"><b>Emmanuel Danso Annan</b></a><br><sub>&#64;Edannan</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">20</td>
-<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -535,16 +535,16 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joeboy77"><b>Joseph Acheampong</b></a><br><sub>&#64;Joeboy77</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">113</td>
+<td><a href="https://github.com/justice-tieku"><img src="https://avatars.githubusercontent.com/u/172638530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justice-tieku"><b>JUSTICE TIEKU</b></a><br><sub>&#64;justice-tieku</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">34</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/justice-tieku"><img src="https://avatars.githubusercontent.com/u/172638530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justice-tieku"><b>JUSTICE TIEKU</b></a><br><sub>&#64;justice-tieku</sub></td>
+<td><a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joeboy77"><b>Joseph Acheampong</b></a><br><sub>&#64;Joeboy77</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">33</td>
+<td align="right">113</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
@@ -924,13 +924,13 @@
 | 282 | [codester](https://github.com/dollarstir) <sub>&#64;dollarstir</sub> | **62** | 206 | <sub>Accra-Ghana</sub> |
 | 283 | [Muhyideen Elias](https://github.com/Fourteen98) <sub>&#64;Fourteen98</sub> | **62** | 95 | <sub>Accra-Ghana</sub> |
 | 284 | [Doreen Ntumy](https://github.com/deanclark1) <sub>&#64;deanclark1</sub> | **62** | 48 | <sub>Accra Ghana</sub> |
-| 285 | [Opoku N. Chris](https://github.com/ikeojichris) <sub>&#64;ikeojichris</sub> | **62** | 48 | <sub>Kumasi, Ghana</sub> |
-| 286 | [artur](https://github.com/ebarthur) <sub>&#64;ebarthur</sub> | **62** | 46 | <sub>Accra, Ghana</sub> |
-| 287 | [GODCODEV](https://github.com/BoadimensLab) <sub>&#64;BoadimensLab</sub> | **62** | 27 | <sub>Ghana</sub> |
-| 288 | [Evans Elabo](https://github.com/ellaboevans) <sub>&#64;ellaboevans</sub> | **62** | 25 | <sub>Kumasi - Ghana</sub> |
-| 289 | [Adzam Komla](https://github.com/adzamkomladev) <sub>&#64;adzamkomladev</sub> | **61** | 102 | <sub>Ghana</sub> |
-| 290 | [Sahabia Yakubu](https://github.com/sahadevgh) <sub>&#64;sahadevgh</sub> | **61** | 88 | <sub>Ghana</sub> |
-| 291 | [Boahen Owusu Elijah Ewooral Dawson Tawi…](https://github.com/Ewooral) <sub>&#64;Ewooral</sub> | **61** | 73 | <sub>Ghana</sub> |
+| 285 | [artur](https://github.com/ebarthur) <sub>&#64;ebarthur</sub> | **62** | 46 | <sub>Accra, Ghana</sub> |
+| 286 | [GODCODEV](https://github.com/BoadimensLab) <sub>&#64;BoadimensLab</sub> | **62** | 27 | <sub>Ghana</sub> |
+| 287 | [Evans Elabo](https://github.com/ellaboevans) <sub>&#64;ellaboevans</sub> | **62** | 25 | <sub>Kumasi - Ghana</sub> |
+| 288 | [Adzam Komla](https://github.com/adzamkomladev) <sub>&#64;adzamkomladev</sub> | **61** | 102 | <sub>Ghana</sub> |
+| 289 | [Sahabia Yakubu](https://github.com/sahadevgh) <sub>&#64;sahadevgh</sub> | **61** | 88 | <sub>Ghana</sub> |
+| 290 | [Boahen Owusu Elijah Ewooral Dawson Tawi…](https://github.com/Ewooral) <sub>&#64;Ewooral</sub> | **61** | 73 | <sub>Ghana</sub> |
+| 291 | [Opoku N. Chris](https://github.com/ikeojichris) <sub>&#64;ikeojichris</sub> | **61** | 48 | <sub>Kumasi, Ghana</sub> |
 | 292 | [Nana Yeboah](https://github.com/yeboahnanaosei) <sub>&#64;yeboahnanaosei</sub> | **61** | 39 | <sub>Accra, Ghana</sub> |
 | 293 | [Joseph](https://github.com/JosephAwuku33) <sub>&#64;JosephAwuku33</sub> | **61** | 38 | <sub>Accra, Ghana</sub> |
 | 294 | [Kwaku Boateng](https://github.com/kwakuboateng-dev) <sub>&#64;kwakuboateng-dev</sub> | **61** | 22 | <sub>Accra, Ghana</sub> |
@@ -975,79 +975,79 @@
 | 333 | [Ibrahim Mustapha](https://github.com/ibrahimmustapha) <sub>&#64;ibrahimmustapha</sub> | **55** | 51 | <sub>Accra Ghana</sub> |
 | 334 | [Michael K. Ocansey](https://github.com/mkocansey) <sub>&#64;mkocansey</sub> | **55** | 51 | <sub>Accra, Ghana</sub> |
 | 335 | [~pkwolffe](https://github.com/PhidLarkson) <sub>&#64;PhidLarkson</sub> | **55** | 50 | <sub>Ghana</sub> |
-| 336 | [Kwasi Ofori-Tweneboah](https://github.com/kwasi-OT) <sub>&#64;kwasi-OT</sub> | **55** | 48 | <sub>Ghana</sub> |
-| 337 | [Cyril Tagoe](https://github.com/Cyril-Nii) <sub>&#64;Cyril-Nii</sub> | **55** | 30 | <sub>Accra, Ghana.</sub> |
-| 338 | [Numo](https://github.com/numofran6) <sub>&#64;numofran6</sub> | **55** | 23 | <sub>Ghana</sub> |
-| 339 | [Emmanuel Mayne](https://github.com/emmamayne23) <sub>&#64;emmamayne23</sub> | **55** | 18 | <sub>Ghana</sub> |
-| 340 | [Richie](https://github.com/RichieKwaku) <sub>&#64;RichieKwaku</sub> | **55** | 9 | <sub>Ghana</sub> |
-| 341 | [Babatunde Odunewu](https://github.com/lazynerd-007) <sub>&#64;lazynerd-007</sub> | **55** | 8 | <sub>Accra, Ghana</sub> |
-| 342 | [Dominic Kofi Yeboah](https://github.com/yeboahd24) <sub>&#64;yeboahd24</sub> | **54** | 338 | <sub>Ghana</sub> |
-| 343 | [Anyars Yussif](https://github.com/anyars-encarta) <sub>&#64;anyars-encarta</sub> | **54** | 125 | <sub>Kumasi, Ghana, West Africa</sub> |
-| 344 | [Patrick A. Noblet](https://github.com/thenoblet) <sub>&#64;thenoblet</sub> | **54** | 106 | <sub>Accra, Ghana</sub> |
-| 345 | [Richard Obiri](https://github.com/aframson) <sub>&#64;aframson</sub> | **54** | 99 | <sub>Accra - Ghana</sub> |
-| 346 | [Theodore Osei Asimeng](https://github.com/Theodoraldo) <sub>&#64;Theodoraldo</sub> | **54** | 51 | <sub>Ghana, Accra</sub> |
-| 347 | [Russell Quaicoo](https://github.com/Rquaicoo) <sub>&#64;Rquaicoo</sub> | **54** | 50 | <sub>Accra, Ghana</sub> |
-| 348 | [Maxwell Cofie](https://github.com/mcofie) <sub>&#64;mcofie</sub> | **54** | 42 | <sub>Accra, Ghana</sub> |
-| 349 | [Damilola Randolph](https://github.com/damilolarandolph) <sub>&#64;damilolarandolph</sub> | **54** | 33 | <sub>Accra, Ghana</sub> |
-| 350 | [Nana Bentil Saah](https://github.com/brabentil) <sub>&#64;brabentil</sub> | **54** | 30 | <sub>Accra, Ghana</sub> |
-| 351 | [Erica O Boahemaa](https://github.com/Erica2012) <sub>&#64;Erica2012</sub> | **54** | 27 | <sub>Accra, Ghana</sub> |
-| 352 | [Elizabeth Williams](https://github.com/NanaAba08) <sub>&#64;NanaAba08</sub> | **54** | 27 | <sub>Ghana</sub> |
-| 353 | [Peter Mba Akasi](https://github.com/Akasi-M-P) <sub>&#64;Akasi-M-P</sub> | **54** | 21 | <sub>Ghana</sub> |
-| 354 | [Benjamin Semah](https://github.com/BenjaminSemah) <sub>&#64;BenjaminSemah</sub> | **53** | 71 | <sub>Ghana</sub> |
-| 355 | [Faisal Halid](https://github.com/Proc3ssa) <sub>&#64;Proc3ssa</sub> | **53** | 66 | <sub>Ghana</sub> |
-| 356 | [Llewellyn Adonteng Paintsil](https://github.com/Llewellyn500) <sub>&#64;Llewellyn500</sub> | **53** | 49 | <sub>Kumasi/Ghana</sub> |
-| 357 | [&lt;/&gt;](https://github.com/yevsel) <sub>&#64;yevsel</sub> | **53** | 47 | <sub>Ghana</sub> |
-| 358 | [Raaj](https://github.com/coloredlambda) <sub>&#64;coloredlambda</sub> | **53** | 32 | <sub>Accra, Ghana</sub> |
-| 359 | [Sage](https://github.com/sage9705) <sub>&#64;sage9705</sub> | **53** | 32 | <sub>Ghana</sub> |
-| 360 | [tariqsulley](https://github.com/tariqsulley) <sub>&#64;tariqsulley</sub> | **53** | 18 | <sub>Accra,Ghana</sub> |
-| 361 | [creativeambition](https://github.com/creativeambition) <sub>&#64;creativeambition</sub> | **53** | 16 | <sub>Ghana</sub> |
-| 362 | [Nana Aboagye](https://github.com/NanaAb-116) <sub>&#64;NanaAb-116</sub> | **53** | 2 | <sub>Accra, Ghana</sub> |
-| 363 | [Ronen Hammond](https://github.com/RonenTGreat) <sub>&#64;RonenTGreat</sub> | **52** | 101 | <sub>Ghana, Accra</sub> |
-| 364 | [Christopher Amanor](https://github.com/krys2fa) <sub>&#64;krys2fa</sub> | **52** | 86 | <sub>Accra, Ghana.</sub> |
-| 365 | [Kwasi Antwi Baayeh](https://github.com/Baayeh) <sub>&#64;Baayeh</sub> | **52** | 82 | <sub>Accra, Ghana</sub> |
-| 366 | [Stephen](https://github.com/stephenokyere233) <sub>&#64;stephenokyere233</sub> | **52** | 63 | <sub>Ghana</sub> |
-| 367 | [Emmanuel Mingle](https://github.com/Mingleemma) <sub>&#64;Mingleemma</sub> | **52** | 58 | <sub>Tema, Ghana</sub> |
-| 368 | [Ben](https://github.com/YounoussaBen) <sub>&#64;YounoussaBen</sub> | **52** | 52 | <sub>Accra, Ghana</sub> |
-| 369 | [Adelaide](https://github.com/allytyson16) <sub>&#64;allytyson16</sub> | **52** | 47 | <sub>Ghana</sub> |
-| 370 | [Agnesosei](https://github.com/Agnesosei) <sub>&#64;Agnesosei</sub> | **52** | 34 | <sub>Accra Ghana</sub> |
-| 371 | [David Graham](https://github.com/KwesiGray) <sub>&#64;KwesiGray</sub> | **52** | 25 | <sub>Ghana</sub> |
-| 372 | [Cedric Raichand](https://github.com/Cedric-Raichand-Hills) <sub>&#64;Cedric-Raichand-Hills</sub> | **52** | 21 | <sub>Ghana</sub> |
-| 373 | [wsuits6](https://github.com/wsuits6) <sub>&#64;wsuits6</sub> | **51** | 182 | <sub>Ghana</sub> |
-| 374 | [SamCux](https://github.com/samcuxx) <sub>&#64;samcuxx</sub> | **51** | 130 | <sub>Ghana-Accra</sub> |
-| 375 | [Mathias Prince Lawson](https://github.com/mathiaslawson) <sub>&#64;mathiaslawson</sub> | **51** | 84 | <sub>Ghana</sub> |
-| 376 | [Shadrack Inusah](https://github.com/KojoShaddy) <sub>&#64;KojoShaddy</sub> | **51** | 66 | <sub>Accra, Ghana</sub> |
-| 377 | [James Etu](https://github.com/donjajo) <sub>&#64;donjajo</sub> | **51** | 37 | <sub>Accra, Ghana</sub> |
-| 378 | [Nana Asamoah](https://github.com/Nakamcode) <sub>&#64;Nakamcode</sub> | **51** | 33 | <sub>Accra,Ghana</sub> |
-| 379 | [Abubakar Dawuni Abdulai](https://github.com/Saddickq) <sub>&#64;Saddickq</sub> | **51** | 30 | <sub>Tamale, Ghana</sub> |
-| 380 | [Kenneth Andoh](https://github.com/KennethAndoh) <sub>&#64;KennethAndoh</sub> | **51** | 26 | <sub>Accra-Ghana</sub> |
-| 381 | [Dhope Graphics](https://github.com/dhopegraphics) <sub>&#64;dhopegraphics</sub> | **51** | 18 | <sub>Ghana,Prestea</sub> |
-| 382 | [Salis Braimah](https://github.com/msbrime) <sub>&#64;msbrime</sub> | **51** | 11 | <sub>Accra,Ghana</sub> |
-| 383 | [Tech By Mmabiaa](https://github.com/TechByMmabiaa) <sub>&#64;TechByMmabiaa</sub> | **51** | 1 | <sub>Kumasi, Ashanti, Ghana</sub> |
-| 384 | [bayorwor](https://github.com/bayorwor) <sub>&#64;bayorwor</sub> | **50** | 107 | <sub>Wa, Ghana</sub> |
-| 385 | [Bright Kportiklah](https://github.com/BryteLitty) <sub>&#64;BryteLitty</sub> | **50** | 107 | <sub>Accra, Ghana</sub> |
-| 386 | [collins](https://github.com/abrusu-collins) <sub>&#64;abrusu-collins</sub> | **50** | 67 | <sub>ghana</sub> |
-| 387 | [Clifford Darko Opoku-Sarkodie](https://github.com/cliff-de-tech) <sub>&#64;cliff-de-tech</sub> | **50** | 56 | <sub>Accra-Ghana</sub> |
-| 388 | [theNamskov](https://github.com/theNamskov) <sub>&#64;theNamskov</sub> | **50** | 56 | <sub>Ghana</sub> |
-| 389 | [Derrick Tsorme](https://github.com/uxderrick) <sub>&#64;uxderrick</sub> | **50** | 56 | <sub>Ghana</sub> |
-| 390 | [Adenutsi Andy Eleos](https://github.com/leoisqualified) <sub>&#64;leoisqualified</sub> | **50** | 50 | <sub>Ghana, Accra</sub> |
-| 391 | [Norris](https://github.com/bedzon94) <sub>&#64;bedzon94</sub> | **50** | 43 | <sub>Accra, Ghana</sub> |
-| 392 | [cedric ahenkorah](https://github.com/cedricahenkorah) <sub>&#64;cedricahenkorah</sub> | **50** | 42 | <sub>Ghana</sub> |
-| 393 | [pyagggg](https://github.com/PYAG1) <sub>&#64;PYAG1</sub> | **50** | 38 | <sub>Accra, Ghana</sub> |
-| 394 | [Immanuel Oheneba Debe](https://github.com/Khojoe) <sub>&#64;Khojoe</sub> | **50** | 33 | <sub>Ghana</sub> |
-| 395 | [Joshua Wornyuie Ketor](https://github.com/joshua-ketor) <sub>&#64;joshua-ketor</sub> | **50** | 29 | <sub>Tema, Ghana</sub> |
-| 396 | [Ahorts](https://github.com/Ahorts) <sub>&#64;Ahorts</sub> | **50** | 26 | <sub>Ghana</sub> |
-| 397 | [SETSOFIA NUSETOR](https://github.com/Funky2003) <sub>&#64;Funky2003</sub> | **50** | 25 | <sub>Accra Ghana</sub> |
-| 398 | [Blossom Dugbatey](https://github.com/BlossomDugbatey) <sub>&#64;BlossomDugbatey</sub> | **50** | 22 | <sub>Ghana</sub> |
-| 399 | [Fitzgerald Afful](https://github.com/FitzAfful) <sub>&#64;FitzAfful</sub> | **50** | 20 | <sub>Accra, Ghana</sub> |
-| 400 | [Kelvin Morrison](https://github.com/kelvinninja1) <sub>&#64;kelvinninja1</sub> | **49** | 490 | <sub>Koforidua, Ghana, Africa, Earth…</sub> |
-| 401 | [Ben White](https://github.com/danqulogy) <sub>&#64;danqulogy</sub> | **49** | 272 | <sub>Accra, Ghana</sub> |
-| 402 | [TheVirginBrokey](https://github.com/waptik) <sub>&#64;waptik</sub> | **49** | 194 | <sub>Accra,Ghana</sub> |
-| 403 | [Julius Boakye](https://github.com/Darkbeast-glitch) <sub>&#64;Darkbeast-glitch</sub> | **49** | 107 | <sub>Accra,Ghana</sub> |
-| 404 | [Jerry Owusu](https://github.com/jerryowusu) <sub>&#64;jerryowusu</sub> | **49** | 101 | <sub>Accra, Ghana</sub> |
-| 405 | [Joseph Attah](https://github.com/Joe-Degs) <sub>&#64;Joe-Degs</sub> | **49** | 71 | <sub>Accra, Ghana</sub> |
-| 406 | [Victor Bruce](https://github.com/victorbruce) <sub>&#64;victorbruce</sub> | **49** | 69 | <sub>Accra, Ghana</sub> |
-| 407 | [faddal.dev](https://github.com/faddalibrahim) <sub>&#64;faddalibrahim</sub> | **49** | 63 | <sub>Accra, Ghana</sub> |
-| 408 | [David Opoku](https://github.com/OrekuD) <sub>&#64;OrekuD</sub> | **49** | 63 | <sub>Accra, Ghana</sub> |
+| 336 | [Cyril Tagoe](https://github.com/Cyril-Nii) <sub>&#64;Cyril-Nii</sub> | **55** | 30 | <sub>Accra, Ghana.</sub> |
+| 337 | [Numo](https://github.com/numofran6) <sub>&#64;numofran6</sub> | **55** | 23 | <sub>Ghana</sub> |
+| 338 | [Emmanuel Mayne](https://github.com/emmamayne23) <sub>&#64;emmamayne23</sub> | **55** | 18 | <sub>Ghana</sub> |
+| 339 | [Richie](https://github.com/RichieKwaku) <sub>&#64;RichieKwaku</sub> | **55** | 9 | <sub>Ghana</sub> |
+| 340 | [Babatunde Odunewu](https://github.com/lazynerd-007) <sub>&#64;lazynerd-007</sub> | **55** | 8 | <sub>Accra, Ghana</sub> |
+| 341 | [Dominic Kofi Yeboah](https://github.com/yeboahd24) <sub>&#64;yeboahd24</sub> | **54** | 338 | <sub>Ghana</sub> |
+| 342 | [Anyars Yussif](https://github.com/anyars-encarta) <sub>&#64;anyars-encarta</sub> | **54** | 125 | <sub>Kumasi, Ghana, West Africa</sub> |
+| 343 | [Patrick A. Noblet](https://github.com/thenoblet) <sub>&#64;thenoblet</sub> | **54** | 106 | <sub>Accra, Ghana</sub> |
+| 344 | [Richard Obiri](https://github.com/aframson) <sub>&#64;aframson</sub> | **54** | 99 | <sub>Accra - Ghana</sub> |
+| 345 | [Theodore Osei Asimeng](https://github.com/Theodoraldo) <sub>&#64;Theodoraldo</sub> | **54** | 51 | <sub>Ghana, Accra</sub> |
+| 346 | [Russell Quaicoo](https://github.com/Rquaicoo) <sub>&#64;Rquaicoo</sub> | **54** | 50 | <sub>Accra, Ghana</sub> |
+| 347 | [Maxwell Cofie](https://github.com/mcofie) <sub>&#64;mcofie</sub> | **54** | 42 | <sub>Accra, Ghana</sub> |
+| 348 | [Damilola Randolph](https://github.com/damilolarandolph) <sub>&#64;damilolarandolph</sub> | **54** | 33 | <sub>Accra, Ghana</sub> |
+| 349 | [Nana Bentil Saah](https://github.com/brabentil) <sub>&#64;brabentil</sub> | **54** | 30 | <sub>Accra, Ghana</sub> |
+| 350 | [Erica O Boahemaa](https://github.com/Erica2012) <sub>&#64;Erica2012</sub> | **54** | 27 | <sub>Accra, Ghana</sub> |
+| 351 | [Elizabeth Williams](https://github.com/NanaAba08) <sub>&#64;NanaAba08</sub> | **54** | 27 | <sub>Ghana</sub> |
+| 352 | [Peter Mba Akasi](https://github.com/Akasi-M-P) <sub>&#64;Akasi-M-P</sub> | **54** | 21 | <sub>Ghana</sub> |
+| 353 | [Benjamin Semah](https://github.com/BenjaminSemah) <sub>&#64;BenjaminSemah</sub> | **53** | 71 | <sub>Ghana</sub> |
+| 354 | [Faisal Halid](https://github.com/Proc3ssa) <sub>&#64;Proc3ssa</sub> | **53** | 66 | <sub>Ghana</sub> |
+| 355 | [Llewellyn Adonteng Paintsil](https://github.com/Llewellyn500) <sub>&#64;Llewellyn500</sub> | **53** | 49 | <sub>Kumasi/Ghana</sub> |
+| 356 | [&lt;/&gt;](https://github.com/yevsel) <sub>&#64;yevsel</sub> | **53** | 47 | <sub>Ghana</sub> |
+| 357 | [Raaj](https://github.com/coloredlambda) <sub>&#64;coloredlambda</sub> | **53** | 32 | <sub>Accra, Ghana</sub> |
+| 358 | [Sage](https://github.com/sage9705) <sub>&#64;sage9705</sub> | **53** | 32 | <sub>Ghana</sub> |
+| 359 | [tariqsulley](https://github.com/tariqsulley) <sub>&#64;tariqsulley</sub> | **53** | 18 | <sub>Accra,Ghana</sub> |
+| 360 | [creativeambition](https://github.com/creativeambition) <sub>&#64;creativeambition</sub> | **53** | 16 | <sub>Ghana</sub> |
+| 361 | [Nana Aboagye](https://github.com/NanaAb-116) <sub>&#64;NanaAb-116</sub> | **53** | 2 | <sub>Accra, Ghana</sub> |
+| 362 | [Ronen Hammond](https://github.com/RonenTGreat) <sub>&#64;RonenTGreat</sub> | **52** | 101 | <sub>Ghana, Accra</sub> |
+| 363 | [Christopher Amanor](https://github.com/krys2fa) <sub>&#64;krys2fa</sub> | **52** | 86 | <sub>Accra, Ghana.</sub> |
+| 364 | [Kwasi Antwi Baayeh](https://github.com/Baayeh) <sub>&#64;Baayeh</sub> | **52** | 82 | <sub>Accra, Ghana</sub> |
+| 365 | [Stephen](https://github.com/stephenokyere233) <sub>&#64;stephenokyere233</sub> | **52** | 63 | <sub>Ghana</sub> |
+| 366 | [Emmanuel Mingle](https://github.com/Mingleemma) <sub>&#64;Mingleemma</sub> | **52** | 58 | <sub>Tema, Ghana</sub> |
+| 367 | [Ben](https://github.com/YounoussaBen) <sub>&#64;YounoussaBen</sub> | **52** | 52 | <sub>Accra, Ghana</sub> |
+| 368 | [Adelaide](https://github.com/allytyson16) <sub>&#64;allytyson16</sub> | **52** | 47 | <sub>Ghana</sub> |
+| 369 | [Agnesosei](https://github.com/Agnesosei) <sub>&#64;Agnesosei</sub> | **52** | 34 | <sub>Accra Ghana</sub> |
+| 370 | [David Graham](https://github.com/KwesiGray) <sub>&#64;KwesiGray</sub> | **52** | 25 | <sub>Ghana</sub> |
+| 371 | [Cedric Raichand](https://github.com/Cedric-Raichand-Hills) <sub>&#64;Cedric-Raichand-Hills</sub> | **52** | 21 | <sub>Ghana</sub> |
+| 372 | [wsuits6](https://github.com/wsuits6) <sub>&#64;wsuits6</sub> | **51** | 182 | <sub>Ghana</sub> |
+| 373 | [SamCux](https://github.com/samcuxx) <sub>&#64;samcuxx</sub> | **51** | 130 | <sub>Ghana-Accra</sub> |
+| 374 | [Mathias Prince Lawson](https://github.com/mathiaslawson) <sub>&#64;mathiaslawson</sub> | **51** | 84 | <sub>Ghana</sub> |
+| 375 | [Shadrack Inusah](https://github.com/KojoShaddy) <sub>&#64;KojoShaddy</sub> | **51** | 66 | <sub>Accra, Ghana</sub> |
+| 376 | [James Etu](https://github.com/donjajo) <sub>&#64;donjajo</sub> | **51** | 37 | <sub>Accra, Ghana</sub> |
+| 377 | [Nana Asamoah](https://github.com/Nakamcode) <sub>&#64;Nakamcode</sub> | **51** | 33 | <sub>Accra,Ghana</sub> |
+| 378 | [Abubakar Dawuni Abdulai](https://github.com/Saddickq) <sub>&#64;Saddickq</sub> | **51** | 30 | <sub>Tamale, Ghana</sub> |
+| 379 | [Kenneth Andoh](https://github.com/KennethAndoh) <sub>&#64;KennethAndoh</sub> | **51** | 26 | <sub>Accra-Ghana</sub> |
+| 380 | [Dhope Graphics](https://github.com/dhopegraphics) <sub>&#64;dhopegraphics</sub> | **51** | 18 | <sub>Ghana,Prestea</sub> |
+| 381 | [Salis Braimah](https://github.com/msbrime) <sub>&#64;msbrime</sub> | **51** | 11 | <sub>Accra,Ghana</sub> |
+| 382 | [Tech By Mmabiaa](https://github.com/TechByMmabiaa) <sub>&#64;TechByMmabiaa</sub> | **51** | 1 | <sub>Kumasi, Ashanti, Ghana</sub> |
+| 383 | [bayorwor](https://github.com/bayorwor) <sub>&#64;bayorwor</sub> | **50** | 107 | <sub>Wa, Ghana</sub> |
+| 384 | [Bright Kportiklah](https://github.com/BryteLitty) <sub>&#64;BryteLitty</sub> | **50** | 107 | <sub>Accra, Ghana</sub> |
+| 385 | [collins](https://github.com/abrusu-collins) <sub>&#64;abrusu-collins</sub> | **50** | 67 | <sub>ghana</sub> |
+| 386 | [Clifford Darko Opoku-Sarkodie](https://github.com/cliff-de-tech) <sub>&#64;cliff-de-tech</sub> | **50** | 56 | <sub>Accra-Ghana</sub> |
+| 387 | [theNamskov](https://github.com/theNamskov) <sub>&#64;theNamskov</sub> | **50** | 56 | <sub>Ghana</sub> |
+| 388 | [Derrick Tsorme](https://github.com/uxderrick) <sub>&#64;uxderrick</sub> | **50** | 56 | <sub>Ghana</sub> |
+| 389 | [Adenutsi Andy Eleos](https://github.com/leoisqualified) <sub>&#64;leoisqualified</sub> | **50** | 50 | <sub>Ghana, Accra</sub> |
+| 390 | [Norris](https://github.com/bedzon94) <sub>&#64;bedzon94</sub> | **50** | 43 | <sub>Accra, Ghana</sub> |
+| 391 | [cedric ahenkorah](https://github.com/cedricahenkorah) <sub>&#64;cedricahenkorah</sub> | **50** | 42 | <sub>Ghana</sub> |
+| 392 | [pyagggg](https://github.com/PYAG1) <sub>&#64;PYAG1</sub> | **50** | 38 | <sub>Accra, Ghana</sub> |
+| 393 | [Immanuel Oheneba Debe](https://github.com/Khojoe) <sub>&#64;Khojoe</sub> | **50** | 33 | <sub>Ghana</sub> |
+| 394 | [Joshua Wornyuie Ketor](https://github.com/joshua-ketor) <sub>&#64;joshua-ketor</sub> | **50** | 29 | <sub>Tema, Ghana</sub> |
+| 395 | [Ahorts](https://github.com/Ahorts) <sub>&#64;Ahorts</sub> | **50** | 26 | <sub>Ghana</sub> |
+| 396 | [SETSOFIA NUSETOR](https://github.com/Funky2003) <sub>&#64;Funky2003</sub> | **50** | 25 | <sub>Accra Ghana</sub> |
+| 397 | [Blossom Dugbatey](https://github.com/BlossomDugbatey) <sub>&#64;BlossomDugbatey</sub> | **50** | 22 | <sub>Ghana</sub> |
+| 398 | [Fitzgerald Afful](https://github.com/FitzAfful) <sub>&#64;FitzAfful</sub> | **50** | 20 | <sub>Accra, Ghana</sub> |
+| 399 | [Kelvin Morrison](https://github.com/kelvinninja1) <sub>&#64;kelvinninja1</sub> | **49** | 490 | <sub>Koforidua, Ghana, Africa, Earth…</sub> |
+| 400 | [Ben White](https://github.com/danqulogy) <sub>&#64;danqulogy</sub> | **49** | 272 | <sub>Accra, Ghana</sub> |
+| 401 | [TheVirginBrokey](https://github.com/waptik) <sub>&#64;waptik</sub> | **49** | 194 | <sub>Accra,Ghana</sub> |
+| 402 | [Julius Boakye](https://github.com/Darkbeast-glitch) <sub>&#64;Darkbeast-glitch</sub> | **49** | 107 | <sub>Accra,Ghana</sub> |
+| 403 | [Jerry Owusu](https://github.com/jerryowusu) <sub>&#64;jerryowusu</sub> | **49** | 101 | <sub>Accra, Ghana</sub> |
+| 404 | [Joseph Attah](https://github.com/Joe-Degs) <sub>&#64;Joe-Degs</sub> | **49** | 71 | <sub>Accra, Ghana</sub> |
+| 405 | [Victor Bruce](https://github.com/victorbruce) <sub>&#64;victorbruce</sub> | **49** | 69 | <sub>Accra, Ghana</sub> |
+| 406 | [faddal.dev](https://github.com/faddalibrahim) <sub>&#64;faddalibrahim</sub> | **49** | 63 | <sub>Accra, Ghana</sub> |
+| 407 | [David Opoku](https://github.com/OrekuD) <sub>&#64;OrekuD</sub> | **49** | 63 | <sub>Accra, Ghana</sub> |
+| 408 | [Kwasi Ofori-Tweneboah](https://github.com/kwasi-OT) <sub>&#64;kwasi-OT</sub> | **49** | 48 | <sub>Ghana</sub> |
 | 409 | [Clement Nana Aidoo](https://github.com/CAN-Aidoo) <sub>&#64;CAN-Aidoo</sub> | **49** | 40 | <sub>GHANA</sub> |
 | 410 | [SOLOMON AMPAH](https://github.com/Pizzosta) <sub>&#64;Pizzosta</sub> | **49** | 31 | <sub>Accra, Ghana</sub> |
 | 411 | [Dorothy Dede Quao](https://github.com/Dedeyd70) <sub>&#64;Dedeyd70</sub> | **49** | 30 | <sub>Ghana</sub> |
@@ -1080,7 +1080,7 @@
 | 438 | [Morden Elton John](https://github.com/Elton133) <sub>&#64;Elton133</sub> | **46** | 96 | <sub>Accra, Ghana</sub> |
 | 439 | [Tiboah](https://github.com/eeTiboah) <sub>&#64;eeTiboah</sub> | **46** | 66 | <sub>Accra, Ghana</sub> |
 | 440 | [Redeemer Ntumy](https://github.com/RedeemerNtumy) <sub>&#64;RedeemerNtumy</sub> | **46** | 55 | <sub>Ghana</sub> |
-| 441 | [Emmanuella Adu](https://github.com/elarhadu) <sub>&#64;elarhadu</sub> | **46** | 48 | <sub>Ghana</sub> |
+| 441 | [Emmanuella Adu](https://github.com/elarhadu) <sub>&#64;elarhadu</sub> | **46** | 52 | <sub>Ghana</sub> |
 | 442 | [Alvin Yeboah](https://github.com/alvinyeboah) <sub>&#64;alvinyeboah</sub> | **46** | 37 | <sub>Accra, Ghana</sub> |
 | 443 | [Kweku Dzata](https://github.com/kwekudzata) <sub>&#64;kwekudzata</sub> | **46** | 19 | <sub>Accra, Ghana</sub> |
 | 444 | [Richmond Amoah](https://github.com/Richie0419) <sub>&#64;Richie0419</sub> | **46** | 18 | <sub>Accra, Ghana</sub> |
@@ -1452,7 +1452,7 @@
 | 794 | [Sedem Datsa](https://github.com/Sedemstickx) <sub>&#64;Sedemstickx</sub> | **28** | 7 | <sub>Tema, Ghana</sub> |
 | 795 | [Favour Chukwuemeka](https://github.com/Kaoschuks) <sub>&#64;Kaoschuks</sub> | **27** | 514 | <sub>Ghana</sub> |
 | 796 | [Emmanuel Yeboah](https://github.com/IchaCoder) <sub>&#64;IchaCoder</sub> | **27** | 99 | <sub>Ghana</sub> |
-| 797 | [Felix Sowah](https://github.com/Lancelot-SO) <sub>&#64;Lancelot-SO</sub> | **27** | 94 | <sub>Accra, Ghana</sub> |
+| 797 | [Felix Sowah](https://github.com/Lancelot-SO) <sub>&#64;Lancelot-SO</sub> | **27** | 96 | <sub>Accra, Ghana</sub> |
 | 798 | [Chinedu Ekene Okpala](https://github.com/AllStackDev1) <sub>&#64;AllStackDev1</sub> | **27** | 88 | <sub>Accra, Ghana</sub> |
 | 799 | [Peter Claver](https://github.com/rockclaver) <sub>&#64;rockclaver</sub> | **27** | 80 | <sub>Accra, Ghana</sub> |
 | 800 | [Amin Abdul Manaf](https://github.com/yaaminu) <sub>&#64;yaaminu</sub> | **27** | 77 | <sub>Accra, Ghana</sub> |
@@ -1465,44 +1465,44 @@
 | 807 | [Chamba Nanang](https://github.com/cypha-io) <sub>&#64;cypha-io</sub> | **27** | 54 | <sub>Accra, Ghana</sub> |
 | 808 | [Daniel Abakah](https://github.com/danteata) <sub>&#64;danteata</sub> | **27** | 50 | <sub>Accra, Ghana</sub> |
 | 809 | [Rodney (K.D) Hagan](https://github.com/TheHiddenDeveloper) <sub>&#64;TheHiddenDeveloper</sub> | **27** | 49 | <sub>Airport Residential Area, Accra…</sub> |
-| 810 | [Mansir Abdul Aziz](https://github.com/mansir93) <sub>&#64;mansir93</sub> | **27** | 48 | <sub>Accra,Ghana</sub> |
-| 811 | [Kwame Tech](https://github.com/KwameTech1) <sub>&#64;KwameTech1</sub> | **27** | 47 | <sub>Ghana</sub> |
-| 812 | [Solomon Appier-Sign](https://github.com/appiersign) <sub>&#64;appiersign</sub> | **27** | 46 | <sub>Ghana</sub> |
-| 813 | [Wullah Jonas Nuta](https://github.com/jonas-45) <sub>&#64;jonas-45</sub> | **27** | 43 | <sub>Ghana</sub> |
-| 814 | [Wilfred Asomani](https://github.com/wilfred-asomanii) <sub>&#64;wilfred-asomanii</sub> | **27** | 40 | <sub>Ghana</sub> |
-| 815 | [Faith Etornam Gbadegbe](https://github.com/Faith-Etornam) <sub>&#64;Faith-Etornam</sub> | **27** | 36 | <sub>Accra, Ghana</sub> |
-| 816 | [De-Graft](https://github.com/grooveyman) <sub>&#64;grooveyman</sub> | **27** | 36 | <sub>Accra, Ghana</sub> |
-| 817 | [HENRY ASIEDU DADE](https://github.com/SwiftFc) <sub>&#64;SwiftFc</sub> | **27** | 35 | <sub>ACCRA, GHANA</sub> |
-| 818 | [Affrim Stamina](https://github.com/geckyn) <sub>&#64;geckyn</sub> | **27** | 30 | <sub>Tamale, Ghana</sub> |
-| 819 | [Ernest Addae](https://github.com/earnestaddae) <sub>&#64;earnestaddae</sub> | **27** | 28 | <sub>Ghana</sub> |
-| 820 | [Oteng Kwaku](https://github.com/Oteng) <sub>&#64;Oteng</sub> | **27** | 27 | <sub>Ghana</sub> |
-| 821 | [urdadx](https://github.com/urdadx) <sub>&#64;urdadx</sub> | **27** | 27 | <sub>Accra Ghana</sub> |
-| 822 | [Victor Ofori Acheampong](https://github.com/lesronn) <sub>&#64;lesronn</sub> | **27** | 14 | <sub>Ghana</sub> |
-| 823 | [Kweku Ayepah](https://github.com/kwekuayepah) <sub>&#64;kwekuayepah</sub> | **27** | 11 | <sub>Ghana</sub> |
-| 824 | [Yaw D. Gyimah](https://github.com/ydee30) <sub>&#64;ydee30</sub> | **27** | 11 | <sub>Ghana</sub> |
-| 825 | [William Gyasi](https://github.com/williamgyasi) <sub>&#64;williamgyasi</sub> | **27** | 10 | <sub>Accra,Ghana</sub> |
-| 826 | [Caleb Okyere](https://github.com/devCabey) <sub>&#64;devCabey</sub> | **27** | 7 | <sub>Accra,Ghana</sub> |
-| 827 | [GDGs on Campus Acity Chapter](https://github.com/Gdg-Acity) <sub>&#64;Gdg-Acity</sub> | **27** | 5 | <sub>Accra, Ghana</sub> |
-| 828 | [Kofi&#95;Atta.Agyare](https://github.com/Kofi-Atta-1) <sub>&#64;Kofi-Atta-1</sub> | **27** | 3 | <sub>Accra, Ghana</sub> |
-| 829 | [okamototk](https://github.com/okamototk) <sub>&#64;okamototk</sub> | **27** | 0 | <sub>japa</sub> |
-| 830 | [Patrick Dwamena](https://github.com/MrCoolGh) <sub>&#64;MrCoolGh</sub> | **26** | 233 | <sub>Accra Ghana</sub> |
-| 831 | [Gideon Adeti](https://github.com/gideonadeti) <sub>&#64;gideonadeti</sub> | **26** | 197 | <sub>Accra, Ghana</sub> |
-| 832 | [Degraft Frimpong](https://github.com/richod1) <sub>&#64;richod1</sub> | **26** | 157 | <sub>Ghana,WR Takoradi</sub> |
-| 833 | [William Jefferson Mensah](https://github.com/cuuj69) <sub>&#64;cuuj69</sub> | **26** | 80 | <sub>Ghana, Accra</sub> |
-| 834 | [Illona Addae](https://github.com/illonaaddae) <sub>&#64;illonaaddae</sub> | **26** | 80 | <sub>Accra, Ghana</sub> |
-| 835 | [Emmanuel Asaber](https://github.com/bralash) <sub>&#64;bralash</sub> | **26** | 79 | <sub>Takoradi - Ghana</sub> |
-| 836 | [Kewa Blay](https://github.com/kewablay) <sub>&#64;kewablay</sub> | **26** | 77 | <sub>Kumasi, Ghana.</sub> |
-| 837 | [Solomon Hagan](https://github.com/Achilles-Dev) <sub>&#64;Achilles-Dev</sub> | **26** | 76 | <sub>Kumasi-Ghana</sub> |
-| 838 | [Jhay-Great](https://github.com/Jhay-Great) <sub>&#64;Jhay-Great</sub> | **26** | 74 | <sub>Accra, Ghana</sub> |
-| 839 | [Jesse Murah](https://github.com/JesseMurah) <sub>&#64;JesseMurah</sub> | **26** | 72 | <sub>Ghana</sub> |
-| 840 | [Bismark Agyare](https://github.com/bismark66) <sub>&#64;bismark66</sub> | **26** | 71 | <sub>Ghana</sub> |
-| 841 | [Collins Boakye](https://github.com/Colly5090) <sub>&#64;Colly5090</sub> | **26** | 67 | <sub>Accra, Ghana</sub> |
-| 842 | [desmends](https://github.com/Desmond123-arch) <sub>&#64;Desmond123-arch</sub> | **26** | 67 | <sub>Accra, Ghana</sub> |
-| 843 | [Maxwell Benjamin Duah](https://github.com/MaxBenDuah) <sub>&#64;MaxBenDuah</sub> | **26** | 60 | <sub>Accra-Ghana</sub> |
-| 844 | [Aaron Ontoyin Yin](https://github.com/Aaron-Ontoyin) <sub>&#64;Aaron-Ontoyin</sub> | **26** | 57 | <sub>Ghana</sub> |
-| 845 | [Wilbert Boadzo Elekplim](https://github.com/Webnai) <sub>&#64;Webnai</sub> | **26** | 56 | <sub>Accra - Ghana</sub> |
-| 846 | [Festus Enning](https://github.com/Enning94) <sub>&#64;Enning94</sub> | **26** | 55 | <sub>Ghana - Accra</sub> |
-| 847 | [Ernest Hayford](https://github.com/quenginedev) <sub>&#64;quenginedev</sub> | **26** | 49 | <sub>Ghana</sub> |
+| 810 | [Kwame Tech](https://github.com/KwameTech1) <sub>&#64;KwameTech1</sub> | **27** | 47 | <sub>Ghana</sub> |
+| 811 | [Solomon Appier-Sign](https://github.com/appiersign) <sub>&#64;appiersign</sub> | **27** | 46 | <sub>Ghana</sub> |
+| 812 | [Wullah Jonas Nuta](https://github.com/jonas-45) <sub>&#64;jonas-45</sub> | **27** | 43 | <sub>Ghana</sub> |
+| 813 | [Wilfred Asomani](https://github.com/wilfred-asomanii) <sub>&#64;wilfred-asomanii</sub> | **27** | 40 | <sub>Ghana</sub> |
+| 814 | [Faith Etornam Gbadegbe](https://github.com/Faith-Etornam) <sub>&#64;Faith-Etornam</sub> | **27** | 36 | <sub>Accra, Ghana</sub> |
+| 815 | [De-Graft](https://github.com/grooveyman) <sub>&#64;grooveyman</sub> | **27** | 36 | <sub>Accra, Ghana</sub> |
+| 816 | [HENRY ASIEDU DADE](https://github.com/SwiftFc) <sub>&#64;SwiftFc</sub> | **27** | 35 | <sub>ACCRA, GHANA</sub> |
+| 817 | [Affrim Stamina](https://github.com/geckyn) <sub>&#64;geckyn</sub> | **27** | 30 | <sub>Tamale, Ghana</sub> |
+| 818 | [Ernest Addae](https://github.com/earnestaddae) <sub>&#64;earnestaddae</sub> | **27** | 28 | <sub>Ghana</sub> |
+| 819 | [Oteng Kwaku](https://github.com/Oteng) <sub>&#64;Oteng</sub> | **27** | 27 | <sub>Ghana</sub> |
+| 820 | [urdadx](https://github.com/urdadx) <sub>&#64;urdadx</sub> | **27** | 27 | <sub>Accra Ghana</sub> |
+| 821 | [Victor Ofori Acheampong](https://github.com/lesronn) <sub>&#64;lesronn</sub> | **27** | 14 | <sub>Ghana</sub> |
+| 822 | [Kweku Ayepah](https://github.com/kwekuayepah) <sub>&#64;kwekuayepah</sub> | **27** | 11 | <sub>Ghana</sub> |
+| 823 | [Yaw D. Gyimah](https://github.com/ydee30) <sub>&#64;ydee30</sub> | **27** | 11 | <sub>Ghana</sub> |
+| 824 | [William Gyasi](https://github.com/williamgyasi) <sub>&#64;williamgyasi</sub> | **27** | 10 | <sub>Accra,Ghana</sub> |
+| 825 | [Caleb Okyere](https://github.com/devCabey) <sub>&#64;devCabey</sub> | **27** | 7 | <sub>Accra,Ghana</sub> |
+| 826 | [GDGs on Campus Acity Chapter](https://github.com/Gdg-Acity) <sub>&#64;Gdg-Acity</sub> | **27** | 5 | <sub>Accra, Ghana</sub> |
+| 827 | [Kofi&#95;Atta.Agyare](https://github.com/Kofi-Atta-1) <sub>&#64;Kofi-Atta-1</sub> | **27** | 3 | <sub>Accra, Ghana</sub> |
+| 828 | [okamototk](https://github.com/okamototk) <sub>&#64;okamototk</sub> | **27** | 0 | <sub>japa</sub> |
+| 829 | [Patrick Dwamena](https://github.com/MrCoolGh) <sub>&#64;MrCoolGh</sub> | **26** | 233 | <sub>Accra Ghana</sub> |
+| 830 | [Gideon Adeti](https://github.com/gideonadeti) <sub>&#64;gideonadeti</sub> | **26** | 197 | <sub>Accra, Ghana</sub> |
+| 831 | [Degraft Frimpong](https://github.com/richod1) <sub>&#64;richod1</sub> | **26** | 157 | <sub>Ghana,WR Takoradi</sub> |
+| 832 | [William Jefferson Mensah](https://github.com/cuuj69) <sub>&#64;cuuj69</sub> | **26** | 80 | <sub>Ghana, Accra</sub> |
+| 833 | [Illona Addae](https://github.com/illonaaddae) <sub>&#64;illonaaddae</sub> | **26** | 80 | <sub>Accra, Ghana</sub> |
+| 834 | [Emmanuel Asaber](https://github.com/bralash) <sub>&#64;bralash</sub> | **26** | 79 | <sub>Takoradi - Ghana</sub> |
+| 835 | [Kewa Blay](https://github.com/kewablay) <sub>&#64;kewablay</sub> | **26** | 77 | <sub>Kumasi, Ghana.</sub> |
+| 836 | [Solomon Hagan](https://github.com/Achilles-Dev) <sub>&#64;Achilles-Dev</sub> | **26** | 76 | <sub>Kumasi-Ghana</sub> |
+| 837 | [Jhay-Great](https://github.com/Jhay-Great) <sub>&#64;Jhay-Great</sub> | **26** | 74 | <sub>Accra, Ghana</sub> |
+| 838 | [Jesse Murah](https://github.com/JesseMurah) <sub>&#64;JesseMurah</sub> | **26** | 72 | <sub>Ghana</sub> |
+| 839 | [Bismark Agyare](https://github.com/bismark66) <sub>&#64;bismark66</sub> | **26** | 71 | <sub>Ghana</sub> |
+| 840 | [Collins Boakye](https://github.com/Colly5090) <sub>&#64;Colly5090</sub> | **26** | 67 | <sub>Accra, Ghana</sub> |
+| 841 | [desmends](https://github.com/Desmond123-arch) <sub>&#64;Desmond123-arch</sub> | **26** | 67 | <sub>Accra, Ghana</sub> |
+| 842 | [Maxwell Benjamin Duah](https://github.com/MaxBenDuah) <sub>&#64;MaxBenDuah</sub> | **26** | 60 | <sub>Accra-Ghana</sub> |
+| 843 | [Aaron Ontoyin Yin](https://github.com/Aaron-Ontoyin) <sub>&#64;Aaron-Ontoyin</sub> | **26** | 57 | <sub>Ghana</sub> |
+| 844 | [Wilbert Boadzo Elekplim](https://github.com/Webnai) <sub>&#64;Webnai</sub> | **26** | 56 | <sub>Accra - Ghana</sub> |
+| 845 | [Festus Enning](https://github.com/Enning94) <sub>&#64;Enning94</sub> | **26** | 55 | <sub>Ghana - Accra</sub> |
+| 846 | [Ernest Hayford](https://github.com/quenginedev) <sub>&#64;quenginedev</sub> | **26** | 49 | <sub>Ghana</sub> |
+| 847 | [Mansir Abdul Aziz](https://github.com/mansir93) <sub>&#64;mansir93</sub> | **26** | 48 | <sub>Accra,Ghana</sub> |
 | 848 | [priscilla baah](https://github.com/priscilla-b) <sub>&#64;priscilla-b</sub> | **26** | 45 | <sub>Accra, Ghana</sub> |
 | 849 | [ℭ𝔬𝔡𝔢𝔬](https://github.com/mustaphahaadi) <sub>&#64;mustaphahaadi</sub> | **26** | 39 | <sub>Ghana</sub> |
 | 850 | [Mohammed Haadi Abubakar](https://github.com/mhaadiabu) <sub>&#64;mhaadiabu</sub> | **26** | 37 | <sub>Ghana</sub> |
@@ -1621,7 +1621,7 @@
 | 963 | [Godfred Okley](https://github.com/go-okl) <sub>&#64;go-okl</sub> | **23** | 1 | <sub>Ghana</sub> |
 | 964 | [Ato Augustine](https://github.com/otatechie) <sub>&#64;otatechie</sub> | **23** | 0 | <sub>Accra</sub> |
 | 965 | [Isaac Anohene](https://github.com/anohene1) <sub>&#64;anohene1</sub> | **22** | 115 | <sub>Kumasi, Ghana</sub> |
-| 966 | [Ofosu Samuel](https://github.com/samuelofosu) <sub>&#64;samuelofosu</sub> | **22** | 93 | <sub>East Lego, Ghana</sub> |
+| 966 | [Ofosu Samuel](https://github.com/samuelofosu) <sub>&#64;samuelofosu</sub> | **22** | 95 | <sub>East Lego, Ghana</sub> |
 | 967 | [Sofua Desmond](https://github.com/cr34t1ve) <sub>&#64;cr34t1ve</sub> | **22** | 88 | <sub>Accra, Ghana</sub> |
 | 968 | [Abdul-Fatahu Hardi](https://github.com/at-tawlib) <sub>&#64;at-tawlib</sub> | **22** | 74 | <sub>Ghana</sub> |
 | 969 | [Baffour Adu Boampong](https://github.com/BaffourAdu) <sub>&#64;BaffourAdu</sub> | **22** | 72 | <sub>Accra - Ghana</sub> |
@@ -1630,32 +1630,32 @@
 | 972 | [Kwame Kuhney](https://github.com/kwamito) <sub>&#64;kwamito</sub> | **22** | 58 | <sub>Accra, Ghana</sub> |
 | 973 | [Muftawu Mohammed Yiwere](https://github.com/Muftawu) <sub>&#64;Muftawu</sub> | **22** | 57 | <sub>Kumasi - Ghana</sub> |
 | 974 | [Maxwell Morrison](https://github.com/ghkobbs) <sub>&#64;ghkobbs</sub> | **22** | 54 | <sub>Accra, Ghana</sub> |
-| 975 | [Samuel Kyeremeh](https://github.com/kyeremehS) <sub>&#64;kyeremehS</sub> | **22** | 45 | <sub>Accra, Ghana</sub> |
-| 976 | [Michelle Appiah](https://github.com/MichelleAppiah17) <sub>&#64;MichelleAppiah17</sub> | **22** | 45 | <sub>Accra, Ghana</sub> |
-| 977 | [Moise DIARRA](https://github.com/moisediarra) <sub>&#64;moisediarra</sub> | **22** | 44 | <sub>Ghana</sub> |
-| 978 | [Whitson Dzimah](https://github.com/DziiOG) <sub>&#64;DziiOG</sub> | **22** | 43 | <sub>Accra, Ghana</sub> |
-| 979 | [William Yaw Okyere Dickson](https://github.com/williamsHack) <sub>&#64;williamsHack</sub> | **22** | 43 | <sub>Ghana</sub> |
-| 980 | [Eric A. Kumah](https://github.com/theccode) <sub>&#64;theccode</sub> | **22** | 41 | <sub>Ghana</sub> |
-| 981 | [Abdul-latif](https://github.com/latif83) <sub>&#64;latif83</sub> | **22** | 38 | <sub>Ghana</sub> |
-| 982 | [Sajeg](https://github.com/Sajeg) <sub>&#64;Sajeg</sub> | **22** | 38 | <sub>Ghana</sub> |
-| 983 | [Harrison Essua Braimah](https://github.com/1Kwadwo) <sub>&#64;1Kwadwo</sub> | **22** | 37 | <sub>University of Ghana</sub> |
-| 984 | [Ann Augustine](https://github.com/ann-glitch) <sub>&#64;ann-glitch</sub> | **22** | 37 | <sub>Ghana</sub> |
-| 985 | [Edward Owusu Adjei](https://github.com/EdwardOwusuAdjei) <sub>&#64;EdwardOwusuAdjei</sub> | **22** | 37 | <sub>Ghana</sub> |
-| 986 | [wybeturing](https://github.com/wybeturing) <sub>&#64;wybeturing</sub> | **22** | 36 | <sub>Berekuso, Ghana.</sub> |
-| 987 | [Adu Emmanuel Asamoah](https://github.com/EmmanuelAdu) <sub>&#64;EmmanuelAdu</sub> | **22** | 35 | <sub>Ghana</sub> |
-| 988 | [Maxwell Antwi](https://github.com/maxxdroid) <sub>&#64;maxxdroid</sub> | **22** | 34 | <sub>Ghana</sub> |
-| 989 | [Kingsley Segu Acquah](https://github.com/Acquah-Kingsley-Segu) <sub>&#64;Acquah-Kingsley-Segu</sub> | **22** | 31 | <sub>4 Jungle Ave, East Legon, Accra…</sub> |
-| 990 | [Quartey-Papafio](https://github.com/Pap-Ski) <sub>&#64;Pap-Ski</sub> | **22** | 28 | <sub>Adenta, Ghana</sub> |
-| 991 | [Tedd Bug](https://github.com/teddbug-S) <sub>&#64;teddbug-S</sub> | **22** | 28 | <sub>Accra, Ghana</sub> |
-| 992 | [Abdul Gafaru Sultan Salifu](https://github.com/abdulsultans) <sub>&#64;abdulsultans</sub> | **22** | 26 | <sub>Accra, Ghana</sub> |
-| 993 | [EBAF](https://github.com/emilearthur) <sub>&#64;emilearthur</sub> | **22** | 26 | <sub>Acccra, Ghana</sub> |
-| 994 | [Roland Bayor](https://github.com/RBayor) <sub>&#64;RBayor</sub> | **22** | 26 | <sub>Ghana</sub> |
-| 995 | [Felix Asante](https://github.com/unknown-nymus18) <sub>&#64;unknown-nymus18</sub> | **22** | 25 | <sub>Accra, Ghana</sub> |
-| 996 | [Palal](https://github.com/P-Asare) <sub>&#64;P-Asare</sub> | **22** | 23 | <sub>Accra, Ghana</sub> |
-| 997 | [Foster Boadi](https://github.com/fosterb1) <sub>&#64;fosterb1</sub> | **22** | 21 | <sub>Accra,Ghana</sub> |
-| 998 | [hmfareed](https://github.com/hmfareed) <sub>&#64;hmfareed</sub> | **22** | 17 | <sub>Tamale, Ghana</sub> |
-| 999 | [Samuel Boakye Asante](https://github.com/asantesamuel) <sub>&#64;asantesamuel</sub> | **22** | 15 | <sub>Accra, Ghana</sub> |
-| 1000 | [Emmanuel Jerry K.](https://github.com/Jerry-Kuake) <sub>&#64;Jerry-Kuake</sub> | **22** | 15 | <sub>Accra, Ghana</sub> |
+| 975 | [Hyacinth Ampadu](https://github.com/JoAmps) <sub>&#64;JoAmps</sub> | **22** | 48 | <sub>Ghana</sub> |
+| 976 | [Samuel Kyeremeh](https://github.com/kyeremehS) <sub>&#64;kyeremehS</sub> | **22** | 45 | <sub>Accra, Ghana</sub> |
+| 977 | [Michelle Appiah](https://github.com/MichelleAppiah17) <sub>&#64;MichelleAppiah17</sub> | **22** | 45 | <sub>Accra, Ghana</sub> |
+| 978 | [Moise DIARRA](https://github.com/moisediarra) <sub>&#64;moisediarra</sub> | **22** | 44 | <sub>Ghana</sub> |
+| 979 | [Whitson Dzimah](https://github.com/DziiOG) <sub>&#64;DziiOG</sub> | **22** | 43 | <sub>Accra, Ghana</sub> |
+| 980 | [William Yaw Okyere Dickson](https://github.com/williamsHack) <sub>&#64;williamsHack</sub> | **22** | 43 | <sub>Ghana</sub> |
+| 981 | [Eric A. Kumah](https://github.com/theccode) <sub>&#64;theccode</sub> | **22** | 41 | <sub>Ghana</sub> |
+| 982 | [Abdul-latif](https://github.com/latif83) <sub>&#64;latif83</sub> | **22** | 38 | <sub>Ghana</sub> |
+| 983 | [Sajeg](https://github.com/Sajeg) <sub>&#64;Sajeg</sub> | **22** | 38 | <sub>Ghana</sub> |
+| 984 | [Harrison Essua Braimah](https://github.com/1Kwadwo) <sub>&#64;1Kwadwo</sub> | **22** | 37 | <sub>University of Ghana</sub> |
+| 985 | [Ann Augustine](https://github.com/ann-glitch) <sub>&#64;ann-glitch</sub> | **22** | 37 | <sub>Ghana</sub> |
+| 986 | [Edward Owusu Adjei](https://github.com/EdwardOwusuAdjei) <sub>&#64;EdwardOwusuAdjei</sub> | **22** | 37 | <sub>Ghana</sub> |
+| 987 | [wybeturing](https://github.com/wybeturing) <sub>&#64;wybeturing</sub> | **22** | 36 | <sub>Berekuso, Ghana.</sub> |
+| 988 | [Adu Emmanuel Asamoah](https://github.com/EmmanuelAdu) <sub>&#64;EmmanuelAdu</sub> | **22** | 35 | <sub>Ghana</sub> |
+| 989 | [Maxwell Antwi](https://github.com/maxxdroid) <sub>&#64;maxxdroid</sub> | **22** | 34 | <sub>Ghana</sub> |
+| 990 | [Kingsley Segu Acquah](https://github.com/Acquah-Kingsley-Segu) <sub>&#64;Acquah-Kingsley-Segu</sub> | **22** | 31 | <sub>4 Jungle Ave, East Legon, Accra…</sub> |
+| 991 | [Quartey-Papafio](https://github.com/Pap-Ski) <sub>&#64;Pap-Ski</sub> | **22** | 28 | <sub>Adenta, Ghana</sub> |
+| 992 | [Tedd Bug](https://github.com/teddbug-S) <sub>&#64;teddbug-S</sub> | **22** | 28 | <sub>Accra, Ghana</sub> |
+| 993 | [Abdul Gafaru Sultan Salifu](https://github.com/abdulsultans) <sub>&#64;abdulsultans</sub> | **22** | 26 | <sub>Accra, Ghana</sub> |
+| 994 | [EBAF](https://github.com/emilearthur) <sub>&#64;emilearthur</sub> | **22** | 26 | <sub>Acccra, Ghana</sub> |
+| 995 | [Roland Bayor](https://github.com/RBayor) <sub>&#64;RBayor</sub> | **22** | 26 | <sub>Ghana</sub> |
+| 996 | [Felix Asante](https://github.com/unknown-nymus18) <sub>&#64;unknown-nymus18</sub> | **22** | 25 | <sub>Accra, Ghana</sub> |
+| 997 | [Palal](https://github.com/P-Asare) <sub>&#64;P-Asare</sub> | **22** | 23 | <sub>Accra, Ghana</sub> |
+| 998 | [Foster Boadi](https://github.com/fosterb1) <sub>&#64;fosterb1</sub> | **22** | 21 | <sub>Accra,Ghana</sub> |
+| 999 | [hmfareed](https://github.com/hmfareed) <sub>&#64;hmfareed</sub> | **22** | 17 | <sub>Tamale, Ghana</sub> |
+| 1000 | [Samuel Boakye Asante](https://github.com/asantesamuel) <sub>&#64;asantesamuel</sub> | **22** | 15 | <sub>Accra, Ghana</sub> |
 
 </details>
 
@@ -1666,15 +1666,15 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Accra | 410 | ████████ | #3 <a href="https://github.com/iamEtornam">&#64;iamEtornam</a> |
+| Accra | 409 | ████████ | #3 <a href="https://github.com/iamEtornam">&#64;iamEtornam</a> |
 | Accra Ghana | 30 | ▋ | #1 <a href="https://github.com/ortonb110">&#64;ortonb110</a> |
 | Accra-Ghana | 29 | ▋ | #107 <a href="https://github.com/cosbyDeveloper">&#64;cosbyDeveloper</a> |
 | Kumasi | 28 | ▌ | #9 <a href="https://github.com/Williano">&#64;Williano</a> |
 | Accra - Ghana | 22 | ▍ | #2 <a href="https://github.com/Netcode-Hub">&#64;Netcode-Hub</a> |
 | Tema | 15 | ▎ | #45 <a href="https://github.com/duhowise">&#64;duhowise</a> |
 | Tamale | 8 | ▏ | #194 <a href="https://github.com/blackdante101">&#64;blackdante101</a> |
-| Ghana-Accra | 7 | ▏ | #374 <a href="https://github.com/samcuxx">&#64;samcuxx</a> |
-| Kumasi - Ghana | 6 | ▏ | #288 <a href="https://github.com/ellaboevans">&#64;ellaboevans</a> |
+| Ghana-Accra | 7 | ▏ | #373 <a href="https://github.com/samcuxx">&#64;samcuxx</a> |
+| Kumasi - Ghana | 6 | ▏ | #287 <a href="https://github.com/ellaboevans">&#64;ellaboevans</a> |
 | Kumasi-Ghana | 4 | ▏ | #200 <a href="https://github.com/codingbagh">&#64;codingbagh</a> |
 | Cape Coast | 4 | ▏ | #307 <a href="https://github.com/georgeankumensah">&#64;georgeankumensah</a> |
 | Ghana Accra | 3 | ▏ | #143 <a href="https://github.com/jevisexcell024">&#64;jevisexcell024</a> |

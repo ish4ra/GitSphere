@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/theheartbreaking"><img src="https://avatars.githubusercontent.com/u/204607250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theheartbreaking"><b>‿◞ heath / netzach ֪ ♡</b></a><br><sub>&#64;theheartbreaking</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">1</td>
-<td><sub>﹒⌗ . home island, limbus, dtlr/ut, hoyo areas !…</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/starciel"><img src="https://avatars.githubusercontent.com/u/142946320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starciel"><b>ciel 𓇼</b></a><br><sub>&#64;starciel</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">1</td>
 <td><sub>market ; island</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/theheartbreaking"><img src="https://avatars.githubusercontent.com/u/204607250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theheartbreaking"><b>‿◞ heath / netzach ֪ ♡</b></a><br><sub>&#64;theheartbreaking</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">1</td>
+<td><sub>﹒⌗ . home island, limbus, dtlr/ut, hoyo areas !…</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -437,31 +437,31 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/thefunboosfer"><img src="https://avatars.githubusercontent.com/u/199317312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thefunboosfer"><b>lunar system , unstable collective</b></a><br><sub>&#64;thefunboosfer</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">0</td>
-<td><sub>mcyt, with friends, party island - dncrowd</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">1</td>
-<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/cruel-angelsthesis"><img src="https://avatars.githubusercontent.com/u/173479631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruel-angelsthesis"><b>.𖥔 ݁ ˖ Shagua .</b></a><br><sub>&#64;cruel-angelsthesis</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">0</td>
 <td><sub>🎴. Nuke the Whales , The docks / P! area / Par…</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">61</td>
+<td><a href="https://github.com/thefunboosfer"><img src="https://avatars.githubusercontent.com/u/199317312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thefunboosfer"><b>lunar system , unstable collective</b></a><br><sub>&#64;thefunboosfer</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">0</td>
+<td><sub>mcyt, with friends, party island - dncrowd</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/schmmd"><img src="https://avatars.githubusercontent.com/u/954798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schmmd"><b>Michael Schmitz</b></a><br><sub>&#64;schmmd</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">65</td>
 <td><sub>Whidbey Island, WA</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">1</td>
+<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -1673,7 +1673,7 @@
 | Dynamic Island | 10 | ▌ | #4 <a href="https://github.com/mecid">&#64;mecid</a> |
 | Island | 10 | ▌ | #49 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
 | Akureyri | 8 | ▍ | #300 <a href="https://github.com/juanre">&#64;juanre</a> |
-| Whidbey Island | 7 | ▍ | #63 <a href="https://github.com/schmmd">&#64;schmmd</a> |
+| Whidbey Island | 7 | ▍ | #62 <a href="https://github.com/schmmd">&#64;schmmd</a> |
 | docks | 6 | ▎ | #6 <a href="https://github.com/eggchann">&#64;eggchann</a> |
 | Turtle Island | 6 | ▎ | #214 <a href="https://github.com/joshseyda">&#64;joshseyda</a> |
 | Canary Island | 6 | ▎ | #241 <a href="https://github.com/RubenZagon">&#64;RubenZagon</a> |

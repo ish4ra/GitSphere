@@ -740,15 +740,15 @@
 | 106 | [Justin Glinton](https://github.com/Glint-web18) <sub>&#64;Glint-web18</sub> | **3** | 15 | <sub>Nassau,Bahamas</sub> |
 | 107 | [Tajh Seymour](https://github.com/TajhSeymour) <sub>&#64;TajhSeymour</sub> | **3** | 13 | <sub>New Providence, Bahamas</sub> |
 | 108 | [Ziona](https://github.com/Tec4Sho) <sub>&#64;Tec4Sho</sub> | **3** | 10 | <sub>Nassau, Bahamas</sub> |
-| 109 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **3** | 7 | <sub>Nassau, Bahamas</sub> |
-| 110 | [Samuel Adderley](https://github.com/newb2pro) <sub>&#64;newb2pro</sub> | **3** | 5 | <sub>The Bahamas</sub> |
-| 111 | [Tamar Pinder](https://github.com/tamarpinder) <sub>&#64;tamarpinder</sub> | **3** | 5 | <sub>The Bahamas</sub> |
-| 112 | [Andy Taylor](https://github.com/andyctaylor) <sub>&#64;andyctaylor</sub> | **3** | 4 | <sub>Bahamas</sub> |
-| 113 | [Duval Cash](https://github.com/bvdmind) <sub>&#64;bvdmind</sub> | **3** | 4 | <sub>Eleuthera, Bahamas</sub> |
-| 114 | [abbie](https://github.com/byabbie) <sub>&#64;byabbie</sub> | **3** | 4 | <sub>the bahamas</sub> |
-| 115 | [Skydomain](https://github.com/Skydomain242) <sub>&#64;Skydomain242</sub> | **3** | 3 | <sub>Bahamas</sub> |
-| 116 | [Shaynelle Alexus Rigby](https://github.com/Illumniousart) <sub>&#64;Illumniousart</sub> | **3** | 2 | <sub>Bahamas</sub> |
-| 117 | [Nathan](https://github.com/NtGitG) <sub>&#64;NtGitG</sub> | **3** | 2 | <sub>Bahamas</sub> |
+| 109 | [Samuel Adderley](https://github.com/newb2pro) <sub>&#64;newb2pro</sub> | **3** | 5 | <sub>The Bahamas</sub> |
+| 110 | [Tamar Pinder](https://github.com/tamarpinder) <sub>&#64;tamarpinder</sub> | **3** | 5 | <sub>The Bahamas</sub> |
+| 111 | [Andy Taylor](https://github.com/andyctaylor) <sub>&#64;andyctaylor</sub> | **3** | 4 | <sub>Bahamas</sub> |
+| 112 | [Duval Cash](https://github.com/bvdmind) <sub>&#64;bvdmind</sub> | **3** | 4 | <sub>Eleuthera, Bahamas</sub> |
+| 113 | [abbie](https://github.com/byabbie) <sub>&#64;byabbie</sub> | **3** | 4 | <sub>the bahamas</sub> |
+| 114 | [Skydomain](https://github.com/Skydomain242) <sub>&#64;Skydomain242</sub> | **3** | 3 | <sub>Bahamas</sub> |
+| 115 | [Shaynelle Alexus Rigby](https://github.com/Illumniousart) <sub>&#64;Illumniousart</sub> | **3** | 2 | <sub>Bahamas</sub> |
+| 116 | [Nathan](https://github.com/NtGitG) <sub>&#64;NtGitG</sub> | **3** | 2 | <sub>Bahamas</sub> |
+| 117 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **3** | 1 | <sub>Nassau, Bahamas</sub> |
 | 118 | [FEM STEM Bahamas](https://github.com/FEMSTEM242) <sub>&#64;FEMSTEM242</sub> | **3** | 1 | <sub>The Bahamas</sub> |
 | 119 | [Vincent Rahming](https://github.com/FromTheGenesys) <sub>&#64;FromTheGenesys</sub> | **3** | 1 | <sub>New Providence, The Bahamas</sub> |
 | 120 | [Jasper Haeward](https://github.com/jasperhaeward) <sub>&#64;jasperhaeward</sub> | **3** | 1 | <sub>The Bahamas</sub> |

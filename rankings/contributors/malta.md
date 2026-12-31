@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/danieldesira"><img src="https://avatars.githubusercontent.com/u/1285261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieldesira"><b>Daniel Desira</b></a><br><sub>&#64;danieldesira · 0 followers</sub></td>
+<td align="right"><b>584</b></td>
+<td align="right">499</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">73</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Jingyuan-Zheng"><img src="https://avatars.githubusercontent.com/u/94727401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jingyuan-Zheng"><b>Jingyuan</b></a><br><sub>&#64;Jingyuan-Zheng · 4 followers</sub></td>
 <td align="right"><b>578</b></td>
 <td align="right">520</td>
@@ -484,7 +493,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/norbertbonnici"><img src="https://avatars.githubusercontent.com/u/1004378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/norbertbonnici"><b>Norbert Bonnici</b></a><br><sub>&#64;norbertbonnici · 6 followers</sub></td>
 <td align="right"><b>570</b></td>
 <td align="right">496</td>
@@ -493,22 +502,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/SijanC147"><img src="https://avatars.githubusercontent.com/u/13831460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SijanC147"><b>Sean</b></a><br><sub>&#64;SijanC147 · 20 followers</sub></td>
 <td align="right"><b>561</b></td>
 <td align="right">178</td>
 <td align="right">374</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/danieldesira"><img src="https://avatars.githubusercontent.com/u/1285261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieldesira"><b>Daniel Desira</b></a><br><sub>&#64;danieldesira · 0 followers</sub></td>
-<td align="right"><b>555</b></td>
-<td align="right">469</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">74</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -639,8 +639,8 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/davgal27"><img src="https://avatars.githubusercontent.com/u/119041022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davgal27"><b>Dave Galea</b></a><br><sub>&#64;davgal27 · 9 followers</sub></td>
-<td align="right"><b>411</b></td>
-<td align="right">400</td>
+<td align="right"><b>410</b></td>
+<td align="right">399</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

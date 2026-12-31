@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/ImadSaddik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImadSaddik/Train_Your_Language_Model_Course"><b>ImadSaddik/Train&#95;Your&#95;Language&#95;Model&#95;Course</b></a><br><sub>Train a language model to chat like you using your personal conversations from WhatsApp, Telegram, Signal, or other pla…</sub></td>
 <td align="right"><b>300</b></td>
-<td align="right">164</td>
+<td align="right">165</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>

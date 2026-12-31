@@ -799,7 +799,7 @@
 | 165 | [afalfl](https://github.com/endrorytm) <sub>&#64;endrorytm</sub> | **3** | 2 | <sub>Mauritania</sub> |
 | 166 | [Mohamed Lemine El Varogue](https://github.com/medlemine223) <sub>&#64;medlemine223</sub> | **3** | 2 | <sub>Nouakchott</sub> |
 | 167 | [Sidi Mohamed Sid El Mokhtar](https://github.com/SidiMohamed009) <sub>&#64;SidiMohamed009</sub> | **3** | 2 | <sub>Nouakchott, Mauritania</sub> |
-| 168 | [Toulfih](https://github.com/Toulfih-dev) <sub>&#64;Toulfih-dev</sub> | **3** | 1 | <sub>Nouadhibou, Mauritania</sub> |
+| 168 | [Toulfih](https://github.com/Toulfih-dev) <sub>&#64;Toulfih-dev</sub> | **3** | 2 | <sub>Nouadhibou, Mauritania</sub> |
 | 169 | [Khalil Khalef](https://github.com/Khalil-khalef) <sub>&#64;Khalil-khalef</sub> | **3** | 0 | <sub>Mauritania</sub> |
 | 170 | [SIDI HMETY](https://github.com/sidihmety) <sub>&#64;sidihmety</sub> | **3** | 0 | <sub>Nouakchott</sub> |
 | 171 | [ahmed ismail](https://github.com/12ahm-c) <sub>&#64;12ahm-c</sub> | **2** | 53 | <sub>Mauritania</sub> |

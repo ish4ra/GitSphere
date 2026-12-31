@@ -1363,7 +1363,7 @@
 | 713 | [Ndiaga Ndiaye](https://github.com/njaga) <sub>&#64;njaga</sub> | **4** | 27 | <sub>Dakar</sub> |
 | 714 | [DR. X](https://github.com/Tarikshiba) <sub>&#64;Tarikshiba</sub> | **4** | 27 | <sub>Dakar</sub> |
 | 715 | [THIANDOUM Jr](https://github.com/thiandoumJr) <sub>&#64;thiandoumJr</sub> | **4** | 27 | <sub>Senegal</sub> |
-| 716 | [Baba Niang](https://github.com/Baba-Niang) <sub>&#64;Baba-Niang</sub> | **4** | 25 | <sub>Diamniadio, Senegal</sub> |
+| 716 | [Baba Niang](https://github.com/Baba-Niang) <sub>&#64;Baba-Niang</sub> | **4** | 26 | <sub>Diamniadio, Senegal</sub> |
 | 717 | [Thierno Bocar DIENG](https://github.com/DiengWinz) <sub>&#64;DiengWinz</sub> | **4** | 25 | <sub>Dakar</sub> |
 | 718 | [Mamadou Taboure AGNE](https://github.com/taboure) <sub>&#64;taboure</sub> | **4** | 25 | <sub>Cité Technopole, Dakar, Sénégal</sub> |
 | 719 | [Tekiyath AMOUSSA](https://github.com/TekyAms) <sub>&#64;TekyAms</sub> | **4** | 25 | <sub>Dakar, Senegal</sub> |

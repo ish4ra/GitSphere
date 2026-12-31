@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/S1ckB0y1337"><img src="https://avatars.githubusercontent.com/u/30439198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S1ckB0y1337"><b>Nikos Katsiopis</b></a><br><sub>&#64;S1ckB0y1337</sub></td>
-<td align="right"><b>843</b></td>
+<td align="right"><b>844</b></td>
 <td align="right">101</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/Swordpdf"><img src="https://avatars.githubusercontent.com/u/201261494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swordpdf"><b>Sword</b></a><br><sub>&#64;Swordpdf</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">9</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -762,11 +762,11 @@
 | 128 | [Giannis Polyzos](https://github.com/polyzos) <sub>&#64;polyzos</sub> | **163** | 38 | <sub>Greece</sub> |
 | 129 | [Joshua Manley](https://github.com/verymanley) <sub>&#64;verymanley</sub> | **163** | 12 | <sub>Greece</sub> |
 | 130 | [Paris Kasidiaris](https://github.com/parisk) <sub>&#64;parisk</sub> | **162** | 120 | <sub>Athens, Greece</sub> |
-| 131 | [Florents Tselai](https://github.com/Florents-Tselai) <sub>&#64;Florents-Tselai</sub> | **161** | 114 | <sub>Athens, Greece</sub> |
-| 132 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **161** | 99 | <sub>Greece</sub> |
+| 131 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **162** | 99 | <sub>Greece</sub> |
+| 132 | [Florents Tselai](https://github.com/Florents-Tselai) <sub>&#64;Florents-Tselai</sub> | **161** | 114 | <sub>Athens, Greece</sub> |
 | 133 | [mgiannopoulos24](https://github.com/mgiannopoulos24) <sub>&#64;mgiannopoulos24</sub> | **161** | 68 | <sub>Greece</sub> |
-| 134 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **161** | 34 | <sub>Greece</sub> |
-| 135 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **160** | 2,617 | <sub>Athens, Greece</sub> |
+| 134 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **160** | 2,617 | <sub>Athens, Greece</sub> |
+| 135 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **160** | 34 | <sub>Greece</sub> |
 | 136 | [Andreas Kollaros](https://github.com/akDeveloper) <sub>&#64;akDeveloper</sub> | **160** | 22 | <sub>Athens, Greece</sub> |
 | 137 | [Spiros Economakis](https://github.com/spirosoik) <sub>&#64;spirosoik</sub> | **159** | 67 | <sub>Sparta, Greece</sub> |
 | 138 | [George Arvanitis](https://github.com/georgerv85) <sub>&#64;georgerv85</sub> | **159** | 21 | <sub>Greece - Athens</sub> |

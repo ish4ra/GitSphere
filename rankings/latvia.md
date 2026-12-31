@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
 <td align="right"><b>298</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>C++</td>
 </tr>
 <tr>

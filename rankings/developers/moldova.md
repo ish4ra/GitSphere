@@ -1256,9 +1256,9 @@
 | 606 | [Ivan](https://github.com/igodorogea) <sub>&#64;igodorogea</sub> | **5** | 46 | <sub>Chisinau, Moldova</sub> |
 | 607 | [Ion Leu](https://github.com/LeuIonOfficial) <sub>&#64;LeuIonOfficial</sub> | **5** | 46 | <sub>Moldova</sub> |
 | 608 | [Viorel Soltan](https://github.com/bushido2014) <sub>&#64;bushido2014</sub> | **5** | 39 | <sub>Moldova, Chisinau</sub> |
-| 609 | [Dmitrii Dolganov](https://github.com/javafvr) <sub>&#64;javafvr</sub> | **5** | 36 | <sub>Chișinău, Moldova</sub> |
-| 610 | [Ion (Nalyk) Calmîș](https://github.com/nalyk) <sub>&#64;nalyk</sub> | **5** | 36 | <sub>Ungheni, Republic of Moldova</sub> |
-| 611 | [Den](https://github.com/boxden) <sub>&#64;boxden</sub> | **5** | 35 | <sub>Moldova</sub> |
+| 609 | [Den](https://github.com/boxden) <sub>&#64;boxden</sub> | **5** | 36 | <sub>Moldova</sub> |
+| 610 | [Dmitrii Dolganov](https://github.com/javafvr) <sub>&#64;javafvr</sub> | **5** | 36 | <sub>Chișinău, Moldova</sub> |
+| 611 | [Ion (Nalyk) Calmîș](https://github.com/nalyk) <sub>&#64;nalyk</sub> | **5** | 36 | <sub>Ungheni, Republic of Moldova</sub> |
 | 612 | [Iachim Diana](https://github.com/diana7376) <sub>&#64;diana7376</sub> | **5** | 34 | <sub>Chișinău</sub> |
 | 613 | [Dmitri Cercel](https://github.com/RainXC) <sub>&#64;RainXC</sub> | **5** | 31 | <sub>Moldova</sub> |
 | 614 | [Tsakovski Serghei](https://github.com/fastmd) <sub>&#64;fastmd</sub> | **5** | 30 | <sub>Moldova</sub> |
@@ -1376,8 +1376,8 @@
 | 726 | [Radu Dumbrăveanu](https://github.com/radudumbraveanu) <sub>&#64;radudumbraveanu</sub> | **4** | 44 | <sub>Bălți, Moldova</sub> |
 | 727 | [Olga Antushevich](https://github.com/Oreada) <sub>&#64;Oreada</sub> | **4** | 43 | <sub>Moldova</sub> |
 | 728 | [Alexandr Marcov](https://github.com/salmi3d) <sub>&#64;salmi3d</sub> | **4** | 42 | <sub>Moldova, Tiraspol</sub> |
-| 729 | [Vlad](https://github.com/Vladosc22) <sub>&#64;Vladosc22</sub> | **4** | 41 | <sub>Chisinau,Moldova</sub> |
-| 730 | [Cristian Cosneanu](https://github.com/ccosnean) <sub>&#64;ccosnean</sub> | **4** | 39 | <sub>Moldova, Chișinău</sub> |
+| 729 | [Cristian Cosneanu](https://github.com/ccosnean) <sub>&#64;ccosnean</sub> | **4** | 41 | <sub>Moldova, Chișinău</sub> |
+| 730 | [Vlad](https://github.com/Vladosc22) <sub>&#64;Vladosc22</sub> | **4** | 41 | <sub>Chisinau,Moldova</sub> |
 | 731 | [Ivan Badichan](https://github.com/Ibadichan) <sub>&#64;Ibadichan</sub> | **4** | 39 | <sub>Butuceni, Moldova</sub> |
 | 732 | [Max](https://github.com/maxmasner) <sub>&#64;maxmasner</sub> | **4** | 37 | <sub>Chisinau, Moldova</sub> |
 | 733 | [Qowevisa](https://github.com/Qowevisa) <sub>&#64;Qowevisa</sub> | **4** | 34 | <sub>Moldova</sub> |

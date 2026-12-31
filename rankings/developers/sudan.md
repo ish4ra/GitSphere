@@ -852,30 +852,30 @@
 | 218 | [Nasraldeen Eisa](https://github.com/nsraldynaysa) <sub>&#64;nsraldynaysa</sub> | **7** | 16 | <sub>Sudan</sub> |
 | 219 | [Sirageldin Ahmed](https://github.com/ajj-siraj) <sub>&#64;ajj-siraj</sub> | **7** | 15 | <sub>Khartoum, Sudan</sub> |
 | 220 | [MohammedAlmustafa Abdallah](https://github.com/i7mada249) <sub>&#64;i7mada249</sub> | **7** | 12 | <sub>Sudan</sub> |
-| 221 | [Marwan Mohammed](https://github.com/JAGMWPT123) <sub>&#64;JAGMWPT123</sub> | **7** | 11 | <sub>sudan</sub> |
-| 222 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **7** | 11 | <sub>Sudan</sub> |
-| 223 | [Network Security Services](https://github.com/code4python) <sub>&#64;code4python</sub> | **7** | 10 | <sub>sudan</sub> |
-| 224 | [Mohammed Al-Khatem](https://github.com/Al-khatem) <sub>&#64;Al-khatem</sub> | **7** | 9 | <sub>Sudan</sub> |
-| 225 | [Mustafa Kamil](https://github.com/Mustafa-Kamil) <sub>&#64;Mustafa-Kamil</sub> | **7** | 9 | <sub>Sudan</sub> |
-| 226 | [Omer Hassan](https://github.com/omerhassan) <sub>&#64;omerhassan</sub> | **7** | 8 | <sub>Sudan</sub> |
-| 227 | [Emad777](https://github.com/EMAD77) <sub>&#64;EMAD77</sub> | **7** | 4 | <sub>Sudan</sub> |
-| 228 | [Ahmed Osman](https://github.com/ahmedmakana) <sub>&#64;ahmedmakana</sub> | **7** | 3 | <sub>Sudan</sub> |
-| 229 | [Emad adin](https://github.com/Emad-Adin) <sub>&#64;Emad-Adin</sub> | **7** | 2 | <sub>sudan</sub> |
-| 230 | [Mogtaba Idris](https://github.com/motabaidris) <sub>&#64;motabaidris</sub> | **7** | 2 | <sub>Khartuom, Sudan</sub> |
-| 231 | [Almlik-Osman](https://github.com/AlmlikOsman) <sub>&#64;AlmlikOsman</sub> | **7** | 1 | <sub>Khartoum - Sudan</sub> |
-| 232 | [meroechain](https://github.com/meroechain) <sub>&#64;meroechain</sub> | **7** | 0 | <sub>Sudan-Omdurman</sub> |
-| 233 | [mojtaba1996php](https://github.com/mojtaba1996cs) <sub>&#64;mojtaba1996cs</sub> | **6** | 37 | <sub>Sudan</sub> |
-| 234 | [Abdelrazig Sharif](https://github.com/Razig17) <sub>&#64;Razig17</sub> | **6** | 30 | <sub>Sudan</sub> |
-| 235 | [Muhammad Kamal](https://github.com/mohamedkam000) <sub>&#64;mohamedkam000</sub> | **6** | 27 | <sub>Sudan</sub> |
-| 236 | [Alyaa](https://github.com/frontpro) <sub>&#64;frontpro</sub> | **6** | 22 | <sub>Sudan</sub> |
-| 237 | [Saif sabit](https://github.com/saif-sabit) <sub>&#64;saif-sabit</sub> | **6** | 22 | <sub>Sudan</sub> |
-| 238 | [Mugtba Mirghani](https://github.com/MugtbaM) <sub>&#64;MugtbaM</sub> | **6** | 20 | <sub>Sudan - Khartoum</sub> |
-| 239 | [Abbas Ahmed&#64;2020](https://github.com/abass2018) <sub>&#64;abass2018</sub> | **6** | 19 | <sub>sudan</sub> |
-| 240 | [Mohammed Abdullah Mohammed](https://github.com/mohammed102578) <sub>&#64;mohammed102578</sub> | **6** | 19 | <sub>sudan</sub> |
-| 241 | [Mohamed A. Mahdi](https://github.com/Moh-A-Mahdi) <sub>&#64;Moh-A-Mahdi</sub> | **6** | 14 | <sub>Sudan</sub> |
-| 242 | [mohamed](https://github.com/Mohamed10Alaeldin) <sub>&#64;Mohamed10Alaeldin</sub> | **6** | 14 | <sub>sudan</sub> |
-| 243 | [Shihab](https://github.com/Abugasha) <sub>&#64;Abugasha</sub> | **6** | 13 | <sub>Sudan</sub> |
-| 244 | [Mohammed Dafallah](https://github.com/mohdaf) <sub>&#64;mohdaf</sub> | **6** | 13 | <sub>Khartoum, Sudan</sub> |
+| 221 | [shareef](https://github.com/sherif414) <sub>&#64;sherif414</sub> | **7** | 11 | <sub>Sudan</sub> |
+| 222 | [Network Security Services](https://github.com/code4python) <sub>&#64;code4python</sub> | **7** | 10 | <sub>sudan</sub> |
+| 223 | [Mohammed Al-Khatem](https://github.com/Al-khatem) <sub>&#64;Al-khatem</sub> | **7** | 9 | <sub>Sudan</sub> |
+| 224 | [Mustafa Kamil](https://github.com/Mustafa-Kamil) <sub>&#64;Mustafa-Kamil</sub> | **7** | 9 | <sub>Sudan</sub> |
+| 225 | [Omer Hassan](https://github.com/omerhassan) <sub>&#64;omerhassan</sub> | **7** | 8 | <sub>Sudan</sub> |
+| 226 | [Emad777](https://github.com/EMAD77) <sub>&#64;EMAD77</sub> | **7** | 4 | <sub>Sudan</sub> |
+| 227 | [Ahmed Osman](https://github.com/ahmedmakana) <sub>&#64;ahmedmakana</sub> | **7** | 3 | <sub>Sudan</sub> |
+| 228 | [Emad adin](https://github.com/Emad-Adin) <sub>&#64;Emad-Adin</sub> | **7** | 2 | <sub>sudan</sub> |
+| 229 | [Mogtaba Idris](https://github.com/motabaidris) <sub>&#64;motabaidris</sub> | **7** | 2 | <sub>Khartuom, Sudan</sub> |
+| 230 | [Almlik-Osman](https://github.com/AlmlikOsman) <sub>&#64;AlmlikOsman</sub> | **7** | 1 | <sub>Khartoum - Sudan</sub> |
+| 231 | [meroechain](https://github.com/meroechain) <sub>&#64;meroechain</sub> | **7** | 0 | <sub>Sudan-Omdurman</sub> |
+| 232 | [mojtaba1996php](https://github.com/mojtaba1996cs) <sub>&#64;mojtaba1996cs</sub> | **6** | 37 | <sub>Sudan</sub> |
+| 233 | [Abdelrazig Sharif](https://github.com/Razig17) <sub>&#64;Razig17</sub> | **6** | 30 | <sub>Sudan</sub> |
+| 234 | [Muhammad Kamal](https://github.com/mohamedkam000) <sub>&#64;mohamedkam000</sub> | **6** | 27 | <sub>Sudan</sub> |
+| 235 | [Alyaa](https://github.com/frontpro) <sub>&#64;frontpro</sub> | **6** | 22 | <sub>Sudan</sub> |
+| 236 | [Saif sabit](https://github.com/saif-sabit) <sub>&#64;saif-sabit</sub> | **6** | 22 | <sub>Sudan</sub> |
+| 237 | [Mugtba Mirghani](https://github.com/MugtbaM) <sub>&#64;MugtbaM</sub> | **6** | 20 | <sub>Sudan - Khartoum</sub> |
+| 238 | [Abbas Ahmed&#64;2020](https://github.com/abass2018) <sub>&#64;abass2018</sub> | **6** | 19 | <sub>sudan</sub> |
+| 239 | [Mohammed Abdullah Mohammed](https://github.com/mohammed102578) <sub>&#64;mohammed102578</sub> | **6** | 19 | <sub>sudan</sub> |
+| 240 | [Mohamed A. Mahdi](https://github.com/Moh-A-Mahdi) <sub>&#64;Moh-A-Mahdi</sub> | **6** | 14 | <sub>Sudan</sub> |
+| 241 | [mohamed](https://github.com/Mohamed10Alaeldin) <sub>&#64;Mohamed10Alaeldin</sub> | **6** | 14 | <sub>sudan</sub> |
+| 242 | [Shihab](https://github.com/Abugasha) <sub>&#64;Abugasha</sub> | **6** | 13 | <sub>Sudan</sub> |
+| 243 | [Mohammed Dafallah](https://github.com/mohdaf) <sub>&#64;mohdaf</sub> | **6** | 13 | <sub>Khartoum, Sudan</sub> |
+| 244 | [Marwan Mohammed](https://github.com/JAGMWPT123) <sub>&#64;JAGMWPT123</sub> | **6** | 11 | <sub>sudan</sub> |
 | 245 | [Ahdi Hassan](https://github.com/AhdiHassan) <sub>&#64;AhdiHassan</sub> | **6** | 10 | <sub>Khartoum</sub> |
 | 246 | [Ahmed Jafer](https://github.com/AhmedJafer) <sub>&#64;AhmedJafer</sub> | **6** | 10 | <sub>Sudan</sub> |
 | 247 | [Kamel Eltalib](https://github.com/KamelEltalib) <sub>&#64;KamelEltalib</sub> | **6** | 9 | <sub>Khartoum, Sudan</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,450 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,468 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

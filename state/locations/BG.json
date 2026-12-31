@@ -6,9 +6,9 @@
 "terms": {"count":140,"fingerprint":"140:eeb2d722"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Bulgaria","kind":"organizations","queue":[{"metric":[3,5],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T14:39:33.720Z","stats":{"splits":25,"leaves":24,"pages":29}},
+"active": {"term":"Bulgaria","kind":"organizations","queue":[{"metric":[2,2],"created":null,"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T14:39:33.720Z","stats":{"splits":26,"leaves":25,"pages":34}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":556,"pages":480,"accounts":21297},
+"stats": {"requests":562,"pages":485,"accounts":21535},
 "updatedAt": "2026-12-30T07:11:53.792Z"
 }

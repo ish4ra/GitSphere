@@ -773,7 +773,7 @@
 | 139 | [Salman Ahmed](https://github.com/tzilmarn) <sub>&#64;tzilmarn</sub> | **9** | 0 | <sub>Bahrain</sub> |
 | 140 | [Abdullahi Adewale Olaniyan](https://github.com/kentprince13) <sub>&#64;kentprince13</sub> | **8** | 61 | <sub>Manama Bahrain</sub> |
 | 141 | [Salman Murtaza](https://github.com/SalmanMurtazaMinhas) <sub>&#64;SalmanMurtazaMinhas</sub> | **8** | 53 | <sub>Bahrain</sub> |
-| 142 | [Zainab Mohamed](https://github.com/zeemohamed7) <sub>&#64;zeemohamed7</sub> | **8** | 47 | <sub>Bahrain</sub> |
+| 142 | [Zainab Mohamed](https://github.com/zeemohamed7) <sub>&#64;zeemohamed7</sub> | **8** | 48 | <sub>Bahrain</sub> |
 | 143 | [Elyas Rahimi](https://github.com/elyas-code) <sub>&#64;elyas-code</sub> | **8** | 27 | <sub>Bahrain</sub> |
 | 144 | [Fatima Alaiwi](https://github.com/Fatima-209) <sub>&#64;Fatima-209</sub> | **8** | 22 | <sub>Bahrain</sub> |
 | 145 | [Sreya Saju](https://github.com/sreyasaju) <sub>&#64;sreyasaju</sub> | **8** | 20 | <sub>Bahrain</sub> |

@@ -859,8 +859,8 @@
 | 225 | [Cem Turan](https://github.com/cem2ran) <sub>&#64;cem2ran</sub> | **168** | 158 | <sub>Copenhagen</sub> |
 | 226 | [Daniel Schmidt](https://github.com/thebuilder) <sub>&#64;thebuilder</sub> | **167** | 109 | <sub>Copenhagen</sub> |
 | 227 | [Anders Bech Mellson](https://github.com/mellson) <sub>&#64;mellson</sub> | **167** | 97 | <sub>Svendborg, Denmark</sub> |
-| 228 | [David Himmelstrup](https://github.com/lemmih) <sub>&#64;lemmih</sub> | **167** | 93 | <sub>Copenhagen</sub> |
-| 229 | [Kenneth Geisshirt](https://github.com/kneth) <sub>&#64;kneth</sub> | **167** | 60 | <sub>Copenhagen, Denmark</sub> |
+| 228 | [Kenneth Geisshirt](https://github.com/kneth) <sub>&#64;kneth</sub> | **167** | 60 | <sub>Copenhagen, Denmark</sub> |
+| 229 | [David Himmelstrup](https://github.com/lemmih) <sub>&#64;lemmih</sub> | **166** | 93 | <sub>Copenhagen</sub> |
 | 230 | [Markus Wüstenberg](https://github.com/markuswustenberg) <sub>&#64;markuswustenberg</sub> | **166** | 27 | <sub>Aarhus, Denmark</sub> |
 | 231 | [Claus Due](https://github.com/NamelessCoder) <sub>&#64;NamelessCoder</sub> | **163** | 48 | <sub>Denmark</sub> |
 | 232 | [Wenyuan Xu](https://github.com/wyxu95) <sub>&#64;wyxu95</sub> | **161** | 176 | <sub>Aarhus, Denmark</sub> |

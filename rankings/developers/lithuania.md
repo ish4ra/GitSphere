@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/kronihias"><img src="https://avatars.githubusercontent.com/u/1053120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kronihias"><b>Matthias Kronlachner</b></a><br><sub>&#64;kronihias</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">36</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>

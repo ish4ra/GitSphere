@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;170k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;170k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MT.json">JSON</a>
 
 </div>
 
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/schembriaiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schembriaiden/helium-browser-nix-flake"><b>schembriaiden/helium-browser-nix-flake</b></a><br><sub>Nix Flake for Helium Browser</sub></td>
 <td align="right"><b>129</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>Nix</td>
 </tr>
 <tr>

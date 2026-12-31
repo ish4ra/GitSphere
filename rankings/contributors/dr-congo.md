@@ -1167,7 +1167,7 @@
 | 323 | [Mecxer](https://github.com/Mecxer713) <sub>&#64;Mecxer713</sub> | **75** | 70 | 1 | 0 | 0 |
 | 324 | [Christian Mayamba](https://github.com/chris-mayamba) <sub>&#64;chris-mayamba</sub> | **75** | 68 | 0 | 0 | 0 |
 | 325 | [Michael MBENZA](https://github.com/Michael-MBENZA) <sub>&#64;Michael-MBENZA</sub> | **75** | 67 | 0 | 0 | 0 |
-| 326 | [BLESS PRIME NEXUS DEV](https://github.com/BlessPrimeNexus) <sub>&#64;BlessPrimeNexus</sub> | **75** | 66 | 0 | 0 | 0 |
+| 326 | [BLESS DEV](https://github.com/BlessPrimeNexus) <sub>&#64;BlessPrimeNexus</sub> | **75** | 66 | 0 | 0 | 0 |
 | 327 | [COSOFT](https://github.com/shadjava2) <sub>&#64;shadjava2</sub> | **75** | 66 | 6 | 0 | 0 |
 | 328 | [Dileve MBAMU FINDUA](https://github.com/dilevembamu12) <sub>&#64;dilevembamu12</sub> | **75** | 62 | 0 | 0 | 0 |
 | 329 | [Ntagawa David](https://github.com/davidntagawa-alt) <sub>&#64;davidntagawa-alt</sub> | **75** | 61 | 0 | 0 | 0 |
@@ -1243,23 +1243,23 @@
 | 399 | [richard bashale](https://github.com/richardbashale-web) <sub>&#64;richardbashale-web</sub> | **54** | 48 | 0 | 0 | 0 |
 | 400 | [Bienfait-Ijambo](https://github.com/Bienfait-ijambo) <sub>&#64;Bienfait-ijambo</sub> | **54** | 32 | 1 | 0 | 0 |
 | 401 | [Emery NTUMBA](https://github.com/emeryntumba) <sub>&#64;emeryntumba</sub> | **53** | 51 | 0 | 0 | 0 |
-| 402 | [Loïc Yabili](https://github.com/lyabs243) <sub>&#64;lyabs243</sub> | **52** | 50 | 0 | 0 | 0 |
-| 403 | [irKalembajr](https://github.com/irKalembajr) <sub>&#64;irKalembajr</sub> | **52** | 48 | 0 | 0 | 0 |
-| 404 | [Kalema Daniel Jonathan](https://github.com/kalemadaniel) <sub>&#64;kalemadaniel</sub> | **52** | 38 | 0 | 0 | 0 |
-| 405 | [joseph basix](https://github.com/josephb613) <sub>&#64;josephb613</sub> | **52** | 19 | 18 | 0 | 0 |
-| 406 | [KIVUHUB DR CONGO](https://github.com/KIVUHUB-DRC) <sub>&#64;KIVUHUB-DRC</sub> | **51** | 47 | 0 | 0 | 0 |
-| 407 | [BelvineAzidama](https://github.com/belvaazidama-lgtm) <sub>&#64;belvaazidama-lgtm</sub> | **51** | 45 | 0 | 0 | 0 |
-| 408 | [Qui-vive Kusakana](https://github.com/QcodeKusakana) <sub>&#64;QcodeKusakana</sub> | **51** | 42 | 0 | 0 | 0 |
-| 409 | [Marien Mupenda](https://github.com/MarienMupenda) <sub>&#64;MarienMupenda</sub> | **51** | 41 | 10 | 0 | 0 |
-| 410 | [menonxz](https://github.com/andyMusiyer) <sub>&#64;andyMusiyer</sub> | **51** | 39 | 1 | 0 | 0 |
-| 411 | [JOSEPH MBIKI](https://github.com/JOSEPH19-cyber) <sub>&#64;JOSEPH19-cyber</sub> | **51** | 39 | 4 | 0 | 2 |
-| 412 | [NIM TCHOQ LUYEYE Bedi](https://github.com/bediluyeye) <sub>&#64;bediluyeye</sub> | **51** | 35 | 0 | 0 | 0 |
-| 413 | [PAUL MUKENGESHAYI](https://github.com/mshayi2) <sub>&#64;mshayi2</sub> | **50** | 47 | 0 | 0 | 0 |
-| 414 | [Providence256](https://github.com/Providence256) <sub>&#64;Providence256</sub> | **50** | 43 | 0 | 0 | 0 |
-| 415 | [Agisha Michael](https://github.com/michaelkennf) <sub>&#64;michaelkennf</sub> | **50** | 42 | 0 | 0 | 0 |
-| 416 | [Joel Phanzu](https://github.com/JoelPhanzu) <sub>&#64;JoelPhanzu</sub> | **50** | 42 | 0 | 0 | 0 |
-| 417 | [Michel Bahala](https://github.com/Michel-Bahala) <sub>&#64;Michel-Bahala</sub> | **49** | 44 | 0 | 0 | 0 |
-| 418 | [Arsène Kapend-a kalend](https://github.com/Kapend-coder) <sub>&#64;Kapend-coder</sub> | **49** | 41 | 0 | 0 | 0 |
+| 402 | [Arsène Kapend-a kalend](https://github.com/Kapend-coder) <sub>&#64;Kapend-coder</sub> | **53** | 45 | 0 | 0 | 0 |
+| 403 | [Loïc Yabili](https://github.com/lyabs243) <sub>&#64;lyabs243</sub> | **52** | 50 | 0 | 0 | 0 |
+| 404 | [irKalembajr](https://github.com/irKalembajr) <sub>&#64;irKalembajr</sub> | **52** | 48 | 0 | 0 | 0 |
+| 405 | [Kalema Daniel Jonathan](https://github.com/kalemadaniel) <sub>&#64;kalemadaniel</sub> | **52** | 38 | 0 | 0 | 0 |
+| 406 | [joseph basix](https://github.com/josephb613) <sub>&#64;josephb613</sub> | **52** | 19 | 18 | 0 | 0 |
+| 407 | [KIVUHUB DR CONGO](https://github.com/KIVUHUB-DRC) <sub>&#64;KIVUHUB-DRC</sub> | **51** | 47 | 0 | 0 | 0 |
+| 408 | [BelvineAzidama](https://github.com/belvaazidama-lgtm) <sub>&#64;belvaazidama-lgtm</sub> | **51** | 45 | 0 | 0 | 0 |
+| 409 | [Qui-vive Kusakana](https://github.com/QcodeKusakana) <sub>&#64;QcodeKusakana</sub> | **51** | 42 | 0 | 0 | 0 |
+| 410 | [Marien Mupenda](https://github.com/MarienMupenda) <sub>&#64;MarienMupenda</sub> | **51** | 41 | 10 | 0 | 0 |
+| 411 | [menonxz](https://github.com/andyMusiyer) <sub>&#64;andyMusiyer</sub> | **51** | 39 | 1 | 0 | 0 |
+| 412 | [JOSEPH MBIKI](https://github.com/JOSEPH19-cyber) <sub>&#64;JOSEPH19-cyber</sub> | **51** | 39 | 4 | 0 | 2 |
+| 413 | [NIM TCHOQ LUYEYE Bedi](https://github.com/bediluyeye) <sub>&#64;bediluyeye</sub> | **51** | 35 | 0 | 0 | 0 |
+| 414 | [PAUL MUKENGESHAYI](https://github.com/mshayi2) <sub>&#64;mshayi2</sub> | **50** | 47 | 0 | 0 | 0 |
+| 415 | [Providence256](https://github.com/Providence256) <sub>&#64;Providence256</sub> | **50** | 43 | 0 | 0 | 0 |
+| 416 | [Agisha Michael](https://github.com/michaelkennf) <sub>&#64;michaelkennf</sub> | **50** | 42 | 0 | 0 | 0 |
+| 417 | [Joel Phanzu](https://github.com/JoelPhanzu) <sub>&#64;JoelPhanzu</sub> | **50** | 42 | 0 | 0 | 0 |
+| 418 | [Michel Bahala](https://github.com/Michel-Bahala) <sub>&#64;Michel-Bahala</sub> | **49** | 44 | 0 | 0 | 0 |
 | 419 | [Yanice](https://github.com/yanicemdl04) <sub>&#64;yanicemdl04</sub> | **49** | 37 | 0 | 0 | 0 |
 | 420 | [morisho nyembo](https://github.com/nyembo24) <sub>&#64;nyembo24</sub> | **49** | 36 | 1 | 0 | 0 |
 | 421 | [Joyce Dahudi](https://github.com/jdahudi-dev) <sub>&#64;jdahudi-dev</sub> | **48** | 45 | 0 | 0 | 0 |

@@ -1082,8 +1082,8 @@
 | 246 | [Abdullah Khan](https://github.com/abdullahkhan-data) <sub>&#64;abdullahkhan-data</sub> | **200** | 195 | 0 | 0 | 0 |
 | 247 | [Anis Koubaa](https://github.com/aniskoubaa) <sub>&#64;aniskoubaa</sub> | **197** | 178 | 1 | 0 | 0 |
 | 248 | [Abdullah Aljahdali](https://github.com/Alja7dali) <sub>&#64;Alja7dali</sub> | **197** | 164 | 2 | 0 | 27 |
-| 249 | [damaoooo](https://github.com/damaoooo) <sub>&#64;damaoooo</sub> | **196** | 185 | 1 | 0 | 1 |
-| 250 | [Ahmed Bashir](https://github.com/rings-s) <sub>&#64;rings-s</sub> | **196** | 176 | 2 | 0 | 0 |
+| 249 | [Osama Mohammed](https://github.com/osamalzabidi) <sub>&#64;osamalzabidi</sub> | **197** | 157 | 27 | 0 | 5 |
+| 250 | [damaoooo](https://github.com/damaoooo) <sub>&#64;damaoooo</sub> | **196** | 185 | 1 | 0 | 1 |
 
 </details>
 
@@ -1092,11 +1092,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **195** | 150 | 14 | 0 | 4 |
-| 252 | [Elhussini Taha](https://github.com/Elhussin) <sub>&#64;Elhussin</sub> | **194** | 175 | 2 | 0 | 0 |
-| 253 | [Fahad](https://github.com/Band-Red) <sub>&#64;Band-Red</sub> | **193** | 188 | 0 | 0 | 0 |
-| 254 | [Mustaque Nadim](https://github.com/mustaquenadim) <sub>&#64;mustaquenadim</sub> | **193** | 175 | 3 | 0 | 0 |
-| 255 | [Osama Mohammed](https://github.com/osamalzabidi) <sub>&#64;osamalzabidi</sub> | **193** | 153 | 26 | 0 | 6 |
+| 251 | [Ahmed Bashir](https://github.com/rings-s) <sub>&#64;rings-s</sub> | **196** | 176 | 2 | 0 | 0 |
+| 252 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **195** | 150 | 14 | 0 | 4 |
+| 253 | [Elhussini Taha](https://github.com/Elhussin) <sub>&#64;Elhussin</sub> | **194** | 175 | 2 | 0 | 0 |
+| 254 | [Fahad](https://github.com/Band-Red) <sub>&#64;Band-Red</sub> | **193** | 188 | 0 | 0 | 0 |
+| 255 | [Mustaque Nadim](https://github.com/mustaquenadim) <sub>&#64;mustaquenadim</sub> | **193** | 175 | 3 | 0 | 0 |
 | 256 | [owais ahmed](https://github.com/owwwais) <sub>&#64;owwwais</sub> | **193** | 120 | 40 | 0 | 0 |
 | 257 | [Syed Masiur Rahman](https://github.com/smrahmanbd) <sub>&#64;smrahmanbd</sub> | **192** | 169 | 1 | 0 | 0 |
 | 258 | [Ahmed Nour](https://github.com/ahmednour) <sub>&#64;ahmednour</sub> | **191** | 181 | 2 | 0 | 1 |
@@ -1197,11 +1197,11 @@
 | 353 | [Kareem Qabil](https://github.com/KareemQabil) <sub>&#64;KareemQabil</sub> | **123** | 71 | 17 | 0 | 25 |
 | 354 | [Mshael Waleed](https://github.com/MashaelWaleed) <sub>&#64;MashaelWaleed</sub> | **123** | 65 | 22 | 0 | 16 |
 | 355 | [Nouf Alshehri](https://github.com/noufalshehri) <sub>&#64;noufalshehri</sub> | **122** | 84 | 32 | 0 | 0 |
-| 356 | [May Al Sanea](https://github.com/mayals) <sub>&#64;mayals</sub> | **121** | 121 | 0 | 0 | 0 |
-| 357 | [Salah Alboijan](https://github.com/0ss) <sub>&#64;0ss</sub> | **121** | 95 | 23 | 0 | 0 |
-| 358 | [RH](https://github.com/RinDataz) <sub>&#64;RinDataz</sub> | **120** | 85 | 32 | 0 | 0 |
-| 359 | [Mustafa O. Al Ali](https://github.com/iimustafa) <sub>&#64;iimustafa</sub> | **119** | 59 | 33 | 0 | 0 |
-| 360 | [Rohit Satyam](https://github.com/Rohit-Satyam) <sub>&#64;Rohit-Satyam</sub> | **118** | 59 | 4 | 0 | 46 |
+| 356 | [Salah Alboijan](https://github.com/0ss) <sub>&#64;0ss</sub> | **121** | 95 | 23 | 0 | 0 |
+| 357 | [RH](https://github.com/RinDataz) <sub>&#64;RinDataz</sub> | **120** | 85 | 32 | 0 | 0 |
+| 358 | [Mustafa O. Al Ali](https://github.com/iimustafa) <sub>&#64;iimustafa</sub> | **119** | 59 | 33 | 0 | 0 |
+| 359 | [Rohit Satyam](https://github.com/Rohit-Satyam) <sub>&#64;Rohit-Satyam</sub> | **118** | 59 | 4 | 0 | 46 |
+| 360 | [May Al Sanea](https://github.com/mayals) <sub>&#64;mayals</sub> | **117** | 117 | 0 | 0 | 0 |
 | 361 | [Rasel Ahmed Bijoy](https://github.com/raselahmedweb) <sub>&#64;raselahmedweb</sub> | **116** | 89 | 3 | 0 | 0 |
 | 362 | [Abdullah Hashim](https://github.com/sombek) <sub>&#64;sombek</sub> | **115** | 109 | 0 | 0 | 0 |
 | 363 | [Eng.Nour Abudaia](https://github.com/nour-daia) <sub>&#64;nour-daia</sub> | **115** | 100 | 6 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,326 of 2,357 discovered developers (1,031 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 0 of 141 in round 1.
+- **Location discovery:** term 1 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

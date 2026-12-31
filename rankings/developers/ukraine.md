@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/akella"><img src="https://avatars.githubusercontent.com/u/76031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akella"><b>Yuri Artiukh</b></a><br><sub>&#64;akella</sub></td>
-<td align="right"><b>2,725</b></td>
+<td align="right"><b>2,726</b></td>
 <td align="right">207</td>
 <td><sub>Kyiv</sub></td>
 </tr>
@@ -900,8 +900,8 @@
 | 258 | [Team](https://github.com/Team-on) <sub>&#64;Team-on</sub> | **167** | 20 | <sub>Kyiv, Ukraine</sub> |
 | 259 | [Andrii Hulenko](https://github.com/shelooks16) <sub>&#64;shelooks16</sub> | **167** | 15 | <sub>Ukraine</sub> |
 | 260 | [0x000cb](https://github.com/0x000cb) <sub>&#64;0x000cb</sub> | **167** | 0 | <sub>Ukraine, Kiev</sub> |
-| 261 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
-| 262 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **164** | 136 | <sub>Ukraine</sub> |
+| 261 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **165** | 136 | <sub>Ukraine</sub> |
+| 262 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
 | 263 | [Yurii Kuznietsov](https://github.com/yurikuzn) <sub>&#64;yurikuzn</sub> | **164** | 29 | <sub>Ukraine, Chernivtsi</sub> |
 | 264 | [and184](https://github.com/and184) <sub>&#64;and184</sub> | **164** | 10 | <sub>KYIV</sub> |
 | 265 | [Dan Antoshchenko](https://github.com/TropComplique) <sub>&#64;TropComplique</sub> | **163** | 35 | <sub>Kyiv, Ukraine</sub> |
@@ -913,17 +913,17 @@
 | 271 | [Vladyslav Spirin](https://github.com/vladspirin) <sub>&#64;vladspirin</sub> | **160** | 6 | <sub>Chernivtsi, Ukraine</sub> |
 | 272 | [Sergey](https://github.com/DrynkinSergey) <sub>&#64;DrynkinSergey</sub> | **159** | 83 | <sub>Ukraine</sub> |
 | 273 | [Anton Maminov](https://github.com/mamantoha) <sub>&#64;mamantoha</sub> | **158** | 104 | <sub>Ternopil, Ukraine</sub> |
-| 274 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **158** | 5 | <sub>ukraine</sub> |
-| 275 | [Alexandr Tovmach](https://github.com/alexandrtovmach) <sub>&#64;alexandrtovmach</sub> | **157** | 101 | <sub>Ukraine</sub> |
-| 276 | [Artur](https://github.com/vap1024) <sub>&#64;vap1024</sub> | **157** | 34 | <sub>Kyiv, Ukraine</sub> |
+| 274 | [Alexandr Tovmach](https://github.com/alexandrtovmach) <sub>&#64;alexandrtovmach</sub> | **157** | 101 | <sub>Ukraine</sub> |
+| 275 | [Artur](https://github.com/vap1024) <sub>&#64;vap1024</sub> | **157** | 34 | <sub>Kyiv, Ukraine</sub> |
+| 276 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **157** | 5 | <sub>ukraine</sub> |
 | 277 | [Alexey Rykhalskiy](https://github.com/djnzx) <sub>&#64;djnzx</sub> | **156** | 209 | <sub>Kyiv, Ukraine</sub> |
 | 278 | [Mykhaylo Yali](https://github.com/michaelyali) <sub>&#64;michaelyali</sub> | **156** | 19 | <sub>Mariupol, Ukraine</sub> |
 | 279 | [Oleg Zinchenko](https://github.com/cystbear) <sub>&#64;cystbear</sub> | **155** | 81 | <sub>Ukraine</sub> |
 | 280 | [Oleksandr Semenets](https://github.com/seemyoon) <sub>&#64;seemyoon</sub> | **155** | 71 | <sub>Ukraine</sub> |
 | 281 | [Vitaly Drogan](https://github.com/dvush) <sub>&#64;dvush</sub> | **155** | 42 | <sub>Ukraine</sub> |
-| 282 | [Artem Sadovskyi](https://github.com/Stringls) <sub>&#64;Stringls</sub> | **154** | 23 | <sub>UA</sub> |
-| 283 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 770 | <sub>Ukraine</sub> |
-| 284 | [levanse](https://github.com/levanse) <sub>&#64;levanse</sub> | **153** | 14 | <sub>Ukraine</sub> |
+| 282 | [levanse](https://github.com/levanse) <sub>&#64;levanse</sub> | **155** | 14 | <sub>Ukraine</sub> |
+| 283 | [Artem Sadovskyi](https://github.com/Stringls) <sub>&#64;Stringls</sub> | **154** | 23 | <sub>UA</sub> |
+| 284 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 770 | <sub>Ukraine</sub> |
 | 285 | [Iryna V-N](https://github.com/Iryna-Vyshniak) <sub>&#64;Iryna-Vyshniak</sub> | **152** | 80 | <sub>Ukraine, Kyiv</sub> |
 | 286 | [Maxi](https://github.com/maksym-simonchuk) <sub>&#64;maksym-simonchuk</sub> | **151** | 67 | <sub>Kyiv. Ukraine</sub> |
 | 287 | [Kashchavtsev Denis](https://github.com/DenisKashchavtsev) <sub>&#64;DenisKashchavtsev</sub> | **151** | 20 | <sub>Kharkiv</sub> |

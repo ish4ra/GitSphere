@@ -817,7 +817,7 @@
 | 183 | [Amilcar Serrano](https://github.com/amilcar-sr) <sub>&#64;amilcar-sr</sub> | **24** | 11 | <sub>San Salvador, El Salvador</sub> |
 | 184 | [Mario Calderon](https://github.com/marcalwestf) <sub>&#64;marcalwestf</sub> | **24** | 8 | <sub>El Salvador</sub> |
 | 185 | [irvin pineda](https://github.com/IPineda24) <sub>&#64;IPineda24</sub> | **23** | 127 | <sub>La libertad, El Salvador</sub> |
-| 186 | [Héctor Zelaya](https://github.com/nuxero) <sub>&#64;nuxero</sub> | **23** | 46 | <sub>El Salvador</sub> |
+| 186 | [Héctor Zelaya](https://github.com/nuxero) <sub>&#64;nuxero</sub> | **23** | 47 | <sub>El Salvador</sub> |
 | 187 | [Wilson Gutiérrez](https://github.com/wilsongutierrez-01) <sub>&#64;wilsongutierrez-01</sub> | **23** | 44 | <sub>El Salvador</sub> |
 | 188 | [Fredy Martinez](https://github.com/Freduart) <sub>&#64;Freduart</sub> | **23** | 13 | <sub>San Salvador - El Salvador</sub> |
 | 189 | [Warren Bell](https://github.com/warrenbell) <sub>&#64;warrenbell</sub> | **23** | 0 | <sub>So California, US</sub> |

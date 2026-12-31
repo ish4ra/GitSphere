@@ -1271,40 +1271,40 @@
 | 427 | [Krsto Proroković](https://github.com/krstopro) <sub>&#64;krstopro</sub> | **10** | 4 | 3 | 2 | 1 |
 | 428 | [Xhivo](https://github.com/xhivo97) <sub>&#64;xhivo97</sub> | **10** | 4 | 2 | 1 | 0 |
 | 429 | [Djordje Lacmanovic](https://github.com/djordjelacmanovic) <sub>&#64;djordjelacmanovic</sub> | **10** | 0 | 0 | 9 | 0 |
-| 430 | [Mićo Zečević](https://github.com/micobd) <sub>&#64;micobd</sub> | **10** | 0 | 1 | 0 | 0 |
-| 431 | [Ivan Radunovic](https://github.com/ivanderbu2) <sub>&#64;ivanderbu2</sub> | **9** | 9 | 0 | 0 | 0 |
-| 432 | [Artem Melentev](https://github.com/amelentev) <sub>&#64;amelentev</sub> | **9** | 9 | 0 | 0 | 0 |
-| 433 | [dvozicnivod](https://github.com/dvozicnivod) <sub>&#64;dvozicnivod</sub> | **9** | 9 | 0 | 0 | 0 |
-| 434 | [Evgeny](https://github.com/wastemaster) <sub>&#64;wastemaster</sub> | **9** | 8 | 0 | 0 | 0 |
-| 435 | [aeryomin](https://github.com/aeryomin) <sub>&#64;aeryomin</sub> | **9** | 8 | 0 | 0 | 0 |
-| 436 | [Alexander Fenin](https://github.com/AFenin) <sub>&#64;AFenin</sub> | **9** | 8 | 0 | 0 | 0 |
-| 437 | [Dashnik](https://github.com/Dashnik) <sub>&#64;Dashnik</sub> | **9** | 6 | 0 | 0 | 0 |
-| 438 | [Andrei Lubalin](https://github.com/element1965) <sub>&#64;element1965</sub> | **9** | 6 | 0 | 0 | 1 |
-| 439 | [Miloš Ostojić](https://github.com/milos-o) <sub>&#64;milos-o</sub> | **9** | 6 | 0 | 3 | 0 |
-| 440 | [Božidar Vojinović](https://github.com/Bozii7) <sub>&#64;Bozii7</sub> | **9** | 6 | 0 | 0 | 0 |
-| 441 | [shumutun](https://github.com/shumutun) <sub>&#64;shumutun</sub> | **9** | 6 | 3 | 0 | 0 |
-| 442 | [Jovan Popovic](https://github.com/Jovan-Popovic) <sub>&#64;Jovan-Popovic</sub> | **9** | 2 | 1 | 0 | 0 |
-| 443 | [Dmitriy](https://github.com/livingcreative) <sub>&#64;livingcreative</sub> | **8** | 8 | 0 | 0 | 0 |
-| 444 | [Denys](https://github.com/uixninja) <sub>&#64;uixninja</sub> | **8** | 7 | 0 | 0 | 0 |
-| 445 | [Jaksa Vlahovic](https://github.com/jaksa-vl) <sub>&#64;jaksa-vl</sub> | **8** | 7 | 0 | 0 | 0 |
-| 446 | [Lev Shkatov](https://github.com/levshkatov) <sub>&#64;levshkatov</sub> | **8** | 7 | 0 | 0 | 0 |
-| 447 | [Marko Scekic](https://github.com/sceka) <sub>&#64;sceka</sub> | **8** | 6 | 0 | 0 | 0 |
-| 448 | [Alex T](https://github.com/atokarenko) <sub>&#64;atokarenko</sub> | **8** | 6 | 0 | 0 | 1 |
-| 449 | [Egor Uporov](https://github.com/Norfend) <sub>&#64;Norfend</sub> | **8** | 4 | 3 | 0 | 0 |
-| 450 | [Chesnokova Oksana](https://github.com/uoksana) <sub>&#64;uoksana</sub> | **8** | 2 | 2 | 4 | 0 |
-| 451 | [Ruslan Shmelev](https://github.com/rususlasan) <sub>&#64;rususlasan</sub> | **8** | 0 | 2 | 6 | 0 |
-| 452 | [NIna](https://github.com/npsvc) <sub>&#64;npsvc</sub> | **7** | 7 | 0 | 0 | 0 |
-| 453 | [Stanislav Gordenko](https://github.com/stanislav-gordenko) <sub>&#64;stanislav-gordenko</sub> | **7** | 7 | 0 | 0 | 0 |
-| 454 | [Darko Medin](https://github.com/DarkoMedin) <sub>&#64;DarkoMedin</sub> | **7** | 6 | 0 | 0 | 0 |
-| 455 | [Luka Masulovic](https://github.com/Masulaa) <sub>&#64;Masulaa</sub> | **7** | 6 | 0 | 0 | 0 |
-| 456 | [Ognjen Vukotić](https://github.com/ognjen-dev) <sub>&#64;ognjen-dev</sub> | **7** | 6 | 0 | 0 | 0 |
-| 457 | [ruslan](https://github.com/fruworg) <sub>&#64;fruworg</sub> | **7** | 5 | 2 | 0 | 0 |
-| 458 | [Sophia Tupareva](https://github.com/8Sophikoshka8) <sub>&#64;8Sophikoshka8</sub> | **7** | 5 | 1 | 0 | 0 |
-| 459 | [Petar Perović](https://github.com/petar-perovic) <sub>&#64;petar-perovic</sub> | **7** | 5 | 0 | 0 | 0 |
-| 460 | [Nikolai Linkov](https://github.com/niklinkov) <sub>&#64;niklinkov</sub> | **7** | 4 | 1 | 0 | 0 |
-| 461 | [Luka Dutina](https://github.com/LukaDut7) <sub>&#64;LukaDut7</sub> | **7** | 3 | 0 | 0 | 0 |
-| 462 | [Maxim Yakovlev](https://github.com/ZoomerDeveloper) <sub>&#64;ZoomerDeveloper</sub> | **7** | 2 | 0 | 0 | 0 |
-| 463 | [Victor Novokshenov](https://github.com/VictorNov) <sub>&#64;VictorNov</sub> | **7** | 1 | 0 | 6 | 0 |
+| 430 | [Ivan Radunovic](https://github.com/ivanderbu2) <sub>&#64;ivanderbu2</sub> | **9** | 9 | 0 | 0 | 0 |
+| 431 | [Artem Melentev](https://github.com/amelentev) <sub>&#64;amelentev</sub> | **9** | 9 | 0 | 0 | 0 |
+| 432 | [dvozicnivod](https://github.com/dvozicnivod) <sub>&#64;dvozicnivod</sub> | **9** | 9 | 0 | 0 | 0 |
+| 433 | [Evgeny](https://github.com/wastemaster) <sub>&#64;wastemaster</sub> | **9** | 8 | 0 | 0 | 0 |
+| 434 | [aeryomin](https://github.com/aeryomin) <sub>&#64;aeryomin</sub> | **9** | 8 | 0 | 0 | 0 |
+| 435 | [Alexander Fenin](https://github.com/AFenin) <sub>&#64;AFenin</sub> | **9** | 8 | 0 | 0 | 0 |
+| 436 | [Dashnik](https://github.com/Dashnik) <sub>&#64;Dashnik</sub> | **9** | 6 | 0 | 0 | 0 |
+| 437 | [Andrei Lubalin](https://github.com/element1965) <sub>&#64;element1965</sub> | **9** | 6 | 0 | 0 | 1 |
+| 438 | [Miloš Ostojić](https://github.com/milos-o) <sub>&#64;milos-o</sub> | **9** | 6 | 0 | 3 | 0 |
+| 439 | [Božidar Vojinović](https://github.com/Bozii7) <sub>&#64;Bozii7</sub> | **9** | 6 | 0 | 0 | 0 |
+| 440 | [shumutun](https://github.com/shumutun) <sub>&#64;shumutun</sub> | **9** | 6 | 3 | 0 | 0 |
+| 441 | [Jovan Popovic](https://github.com/Jovan-Popovic) <sub>&#64;Jovan-Popovic</sub> | **9** | 2 | 1 | 0 | 0 |
+| 442 | [Dmitriy](https://github.com/livingcreative) <sub>&#64;livingcreative</sub> | **8** | 8 | 0 | 0 | 0 |
+| 443 | [Denys](https://github.com/uixninja) <sub>&#64;uixninja</sub> | **8** | 7 | 0 | 0 | 0 |
+| 444 | [Jaksa Vlahovic](https://github.com/jaksa-vl) <sub>&#64;jaksa-vl</sub> | **8** | 7 | 0 | 0 | 0 |
+| 445 | [Lev Shkatov](https://github.com/levshkatov) <sub>&#64;levshkatov</sub> | **8** | 7 | 0 | 0 | 0 |
+| 446 | [Marko Scekic](https://github.com/sceka) <sub>&#64;sceka</sub> | **8** | 6 | 0 | 0 | 0 |
+| 447 | [Alex T](https://github.com/atokarenko) <sub>&#64;atokarenko</sub> | **8** | 6 | 0 | 0 | 1 |
+| 448 | [Egor Uporov](https://github.com/Norfend) <sub>&#64;Norfend</sub> | **8** | 4 | 3 | 0 | 0 |
+| 449 | [Chesnokova Oksana](https://github.com/uoksana) <sub>&#64;uoksana</sub> | **8** | 2 | 2 | 4 | 0 |
+| 450 | [Ruslan Shmelev](https://github.com/rususlasan) <sub>&#64;rususlasan</sub> | **8** | 0 | 2 | 6 | 0 |
+| 451 | [NIna](https://github.com/npsvc) <sub>&#64;npsvc</sub> | **7** | 7 | 0 | 0 | 0 |
+| 452 | [Stanislav Gordenko](https://github.com/stanislav-gordenko) <sub>&#64;stanislav-gordenko</sub> | **7** | 7 | 0 | 0 | 0 |
+| 453 | [Darko Medin](https://github.com/DarkoMedin) <sub>&#64;DarkoMedin</sub> | **7** | 6 | 0 | 0 | 0 |
+| 454 | [Luka Masulovic](https://github.com/Masulaa) <sub>&#64;Masulaa</sub> | **7** | 6 | 0 | 0 | 0 |
+| 455 | [Ognjen Vukotić](https://github.com/ognjen-dev) <sub>&#64;ognjen-dev</sub> | **7** | 6 | 0 | 0 | 0 |
+| 456 | [ruslan](https://github.com/fruworg) <sub>&#64;fruworg</sub> | **7** | 5 | 2 | 0 | 0 |
+| 457 | [Sophia Tupareva](https://github.com/8Sophikoshka8) <sub>&#64;8Sophikoshka8</sub> | **7** | 5 | 1 | 0 | 0 |
+| 458 | [Petar Perović](https://github.com/petar-perovic) <sub>&#64;petar-perovic</sub> | **7** | 5 | 0 | 0 | 0 |
+| 459 | [Nikolai Linkov](https://github.com/niklinkov) <sub>&#64;niklinkov</sub> | **7** | 4 | 1 | 0 | 0 |
+| 460 | [Luka Dutina](https://github.com/LukaDut7) <sub>&#64;LukaDut7</sub> | **7** | 3 | 0 | 0 | 0 |
+| 461 | [Maxim Yakovlev](https://github.com/ZoomerDeveloper) <sub>&#64;ZoomerDeveloper</sub> | **7** | 2 | 0 | 0 | 0 |
+| 462 | [Victor Novokshenov](https://github.com/VictorNov) <sub>&#64;VictorNov</sub> | **7** | 1 | 0 | 6 | 0 |
+| 463 | [Mićo Zečević](https://github.com/micobd) <sub>&#64;micobd</sub> | **7** | 0 | 1 | 0 | 0 |
 | 464 | [Ushakov Ilia](https://github.com/ushakovme) <sub>&#64;ushakovme</sub> | **7** | 0 | 6 | 0 | 0 |
 | 465 | [Albert Shaidullin](https://github.com/albshady) <sub>&#64;albshady</sub> | **6** | 6 | 0 | 0 | 0 |
 | 466 | [Dino Karahmetovic](https://github.com/dinno-invis1ble) <sub>&#64;dinno-invis1ble</sub> | **6** | 6 | 0 | 0 | 0 |

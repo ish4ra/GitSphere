@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>

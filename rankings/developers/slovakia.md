@@ -297,45 +297,45 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/markub3327"><img src="https://avatars.githubusercontent.com/u/74611856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markub3327"><b>Martin Kubovčík</b></a><br><sub>&#64;markub3327</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">47</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/gamelaster"><img src="https://avatars.githubusercontent.com/u/1665373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gamelaster"><b>Marek Kraus</b></a><br><sub>&#64;gamelaster</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">123</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><a href="https://github.com/markub3327"><img src="https://avatars.githubusercontent.com/u/74611856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markub3327"><b>Martin Kubovčík</b></a><br><sub>&#64;markub3327</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">47</td>
+<td align="right">42</td>
+<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">0</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
+<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">129</td>
+<td><sub>Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/mkottman"><img src="https://avatars.githubusercontent.com/u/144990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkottman"><b>Michal Kottman</b></a><br><sub>&#64;mkottman</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">35</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">7</td>
 <td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">0</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">129</td>
-<td><sub>Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -768,9 +768,9 @@
 | 134 | [Zden](https://github.com/zden) <sub>&#64;zden</sub> | **62** | 5 | <sub>Bratislava</sub> |
 | 135 | [inetic](https://github.com/inetic) <sub>&#64;inetic</sub> | **61** | 52 | <sub>Slovakia</sub> |
 | 136 | [AndraxDev](https://github.com/AndraxDev) <sub>&#64;AndraxDev</sub> | **61** | 48 | <sub>Slovakia</sub> |
-| 137 | [Juraj Bubniak](https://github.com/jbub) <sub>&#64;jbub</sub> | **61** | 27 | <sub>Slovakia</sub> |
-| 138 | [Jan Gondol](https://github.com/jangondol) <sub>&#64;jangondol</sub> | **61** | 4 | <sub>Bratislava, Slovakia</sub> |
-| 139 | [Peter Šándor](https://github.com/petersandor) <sub>&#64;petersandor</sub> | **60** | 45 | <sub>Slovakia</sub> |
+| 137 | [Peter Šándor](https://github.com/petersandor) <sub>&#64;petersandor</sub> | **61** | 45 | <sub>Slovakia</sub> |
+| 138 | [Juraj Bubniak](https://github.com/jbub) <sub>&#64;jbub</sub> | **61** | 27 | <sub>Slovakia</sub> |
+| 139 | [Jan Gondol](https://github.com/jangondol) <sub>&#64;jangondol</sub> | **61** | 4 | <sub>Bratislava, Slovakia</sub> |
 | 140 | [Matúš Koprda](https://github.com/bladeSk) <sub>&#64;bladeSk</sub> | **60** | 13 | <sub>Bratislava</sub> |
 | 141 | [vlad saling](https://github.com/vlad-saling) <sub>&#64;vlad-saling</sub> | **59** | 44 | <sub>Bratislava, Slovakia</sub> |
 | 142 | [Evangelos](https://github.com/estamos) <sub>&#64;estamos</sub> | **59** | 20 | <sub>BC, KI</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 50 of 150 in round 1.
+- **Location discovery:** term 53 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

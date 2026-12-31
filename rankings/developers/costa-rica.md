@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,677</b></td>
+<td align="right"><b>15,678</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><a href="https://github.com/fabianabarca"><img src="https://avatars.githubusercontent.com/u/7775888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabianabarca"><b>Fabián Abarca</b></a><br><sub>&#64;fabianabarca</sub></td>
 <td align="right"><b>162</b></td>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><sub>San José, Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/thoughtpunch"><img src="https://avatars.githubusercontent.com/u/140802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thoughtpunch"><b>Dan Barrett</b></a><br><sub>&#64;thoughtpunch</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/skylartaylor"><img src="https://avatars.githubusercontent.com/u/26588250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skylartaylor"><b>skylar taylor</b></a><br><sub>&#64;skylartaylor</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">41</td>
 <td><sub>costa rica</sub></td>
 </tr>

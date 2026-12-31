@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;37k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/rsim"><img src="https://avatars.githubusercontent.com/u/4736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rsim"><b>Raimonds Simanovskis</b></a><br><sub>&#64;rsim</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">46</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -758,7 +758,7 @@
 | 124 | [andrejs](https://github.com/andrcuns) <sub>&#64;andrcuns</sub> | **45** | 18 | <sub>Latvia</sub> |
 | 125 | [Toms Tumshais](https://github.com/tomstumshais) <sub>&#64;tomstumshais</sub> | **45** | 9 | <sub>Latvia</sub> |
 | 126 | [Oleg Oshmyan](https://github.com/astiob) <sub>&#64;astiob</sub> | **44** | 73 | <sub>Rīga, Latvia</sub> |
-| 127 | [Jānis Erdmanis](https://github.com/JanisErdmanis) <sub>&#64;JanisErdmanis</sub> | **44** | 44 | <sub>Latvia</sub> |
+| 127 | [Jānis Erdmanis](https://github.com/JanisErdmanis) <sub>&#64;JanisErdmanis</sub> | **44** | 45 | <sub>Latvia</sub> |
 | 128 | [Kristaps Karlsons](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 17 | <sub>Latvia</sub> |
 | 129 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 14 | <sub>Latvia</sub> |
 | 130 | [IOTechnology](https://github.com/SIA-IOTechnology) <sub>&#64;SIA-IOTechnology</sub> | **43** | 9 | <sub>Latvia</sub> |
@@ -822,20 +822,20 @@
 | 188 | [Vladya](https://github.com/NyashniyVladya) <sub>&#64;NyashniyVladya</sub> | **32** | 21 | <sub>Latvia</sub> |
 | 189 | [Scandiweb.com](https://github.com/scandiwebcom) <sub>&#64;scandiwebcom</sub> | **32** | 16 | <sub>Riga, Latvia</sub> |
 | 190 | [Leonids Maslovs](https://github.com/leonardinius) <sub>&#64;leonardinius</sub> | **31** | 84 | <sub>Riga, Latvia</sub> |
-| 191 | [Gusts Kaksis](https://github.com/gusc) <sub>&#64;gusc</sub> | **31** | 32 | <sub>Riga, Latvia</sub> |
-| 192 | [Rolands Usāns](https://github.com/rolandsusans) <sub>&#64;rolandsusans</sub> | **31** | 32 | <sub>Latvia, Riga</sub> |
-| 193 | [Oleg Korsak](https://github.com/kamikaze) <sub>&#64;kamikaze</sub> | **31** | 31 | <sub>Riga, Latvia</sub> |
-| 194 | [Gatis Tomsons](https://github.com/gacha) <sub>&#64;gacha</sub> | **31** | 26 | <sub>Ventspils, Latvia</sub> |
-| 195 | [Krists Ozols](https://github.com/krists) <sub>&#64;krists</sub> | **31** | 18 | <sub>Latvia</sub> |
-| 196 | [Mikhail Naletov](https://github.com/okgolove) <sub>&#64;okgolove</sub> | **31** | 15 | <sub>Riga, Latvia</sub> |
-| 197 | [Vadim](https://github.com/hinqiwame) <sub>&#64;hinqiwame</sub> | **31** | 8 | <sub>Riga, Latvia</sub> |
-| 198 | [Dāvis Zālītis](https://github.com/k0d3r1s) <sub>&#64;k0d3r1s</sub> | **31** | 7 | <sub>Rīga, Latvia</sub> |
-| 199 | [Edgar Simson](https://github.com/edzis) <sub>&#64;edzis</sub> | **31** | 3 | <sub>Riga, Latvia</sub> |
-| 200 | [Nikita Nikitins (NN Y2K0)](https://github.com/Sinet2000) <sub>&#64;Sinet2000</sub> | **30** | 159 | <sub>Riga, Latvia</sub> |
-| 201 | [Aleksandr Zamiatin](https://github.com/cawa87) <sub>&#64;cawa87</sub> | **30** | 63 | <sub>Riga</sub> |
-| 202 | [Dimitrij](https://github.com/Dima73) <sub>&#64;Dima73</sub> | **30** | 63 | <sub>Latvija, Liepaja</sub> |
-| 203 | [Pavel](https://github.com/pavelthq) <sub>&#64;pavelthq</sub> | **30** | 63 | <sub>Latvia - Riga</sub> |
-| 204 | [Anna Sotnika](https://github.com/AnnaSot83) <sub>&#64;AnnaSot83</sub> | **30** | 44 | <sub>Latvia</sub> |
+| 191 | [Anna Sotnika](https://github.com/AnnaSot83) <sub>&#64;AnnaSot83</sub> | **31** | 45 | <sub>Latvia</sub> |
+| 192 | [Gusts Kaksis](https://github.com/gusc) <sub>&#64;gusc</sub> | **31** | 32 | <sub>Riga, Latvia</sub> |
+| 193 | [Rolands Usāns](https://github.com/rolandsusans) <sub>&#64;rolandsusans</sub> | **31** | 32 | <sub>Latvia, Riga</sub> |
+| 194 | [Oleg Korsak](https://github.com/kamikaze) <sub>&#64;kamikaze</sub> | **31** | 31 | <sub>Riga, Latvia</sub> |
+| 195 | [Gatis Tomsons](https://github.com/gacha) <sub>&#64;gacha</sub> | **31** | 26 | <sub>Ventspils, Latvia</sub> |
+| 196 | [Krists Ozols](https://github.com/krists) <sub>&#64;krists</sub> | **31** | 18 | <sub>Latvia</sub> |
+| 197 | [Mikhail Naletov](https://github.com/okgolove) <sub>&#64;okgolove</sub> | **31** | 15 | <sub>Riga, Latvia</sub> |
+| 198 | [Vadim](https://github.com/hinqiwame) <sub>&#64;hinqiwame</sub> | **31** | 8 | <sub>Riga, Latvia</sub> |
+| 199 | [Dāvis Zālītis](https://github.com/k0d3r1s) <sub>&#64;k0d3r1s</sub> | **31** | 7 | <sub>Rīga, Latvia</sub> |
+| 200 | [Edgar Simson](https://github.com/edzis) <sub>&#64;edzis</sub> | **31** | 3 | <sub>Riga, Latvia</sub> |
+| 201 | [Nikita Nikitins (NN Y2K0)](https://github.com/Sinet2000) <sub>&#64;Sinet2000</sub> | **30** | 159 | <sub>Riga, Latvia</sub> |
+| 202 | [Aleksandr Zamiatin](https://github.com/cawa87) <sub>&#64;cawa87</sub> | **30** | 63 | <sub>Riga</sub> |
+| 203 | [Dimitrij](https://github.com/Dima73) <sub>&#64;Dima73</sub> | **30** | 63 | <sub>Latvija, Liepaja</sub> |
+| 204 | [Pavel](https://github.com/pavelthq) <sub>&#64;pavelthq</sub> | **30** | 63 | <sub>Latvia - Riga</sub> |
 | 205 | [Ingmars Melkis](https://github.com/zingmars) <sub>&#64;zingmars</sub> | **30** | 40 | <sub>Riga, Latvia</sub> |
 | 206 | [Krisjanis Lejejs](https://github.com/klejejs) <sub>&#64;klejejs</sub> | **30** | 27 | <sub>Riga, Latvia</sub> |
 | 207 | [Karlis Upitis](https://github.com/karlisup) <sub>&#64;karlisup</sub> | **30** | 25 | <sub>Latvia</sub> |

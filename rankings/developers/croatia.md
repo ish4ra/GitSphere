@@ -1239,69 +1239,69 @@
 | 589 | [Marijan Marković](https://github.com/marijan10marijan) <sub>&#64;marijan10marijan</sub> | **19** | 48 | <sub>Zagreb,Croatia</sub> |
 | 590 | [Aaron Adams](https://github.com/aaronadamsCA) <sub>&#64;aaronadamsCA</sub> | **19** | 46 | <sub>Zagreb, Croatia</sub> |
 | 591 | [Frane Caleta](https://github.com/FraneCaleta) <sub>&#64;FraneCaleta</sub> | **19** | 46 | <sub>Split, Croatia</sub> |
-| 592 | [Dijana](https://github.com/Diiiiiii) <sub>&#64;Diiiiiii</sub> | **19** | 41 | <sub>Zagreb</sub> |
-| 593 | [Ivan Pavić](https://github.com/dumpram) <sub>&#64;dumpram</sub> | **19** | 41 | <sub>Betina, Hrvatska</sub> |
-| 594 | [Davor Virag](https://github.com/davorvr) <sub>&#64;davorvr</sub> | **19** | 36 | <sub>Zagreb, Croatia</sub> |
-| 595 | [Jelena Stricak](https://github.com/jelenastricak) <sub>&#64;jelenastricak</sub> | **19** | 35 | <sub>Croatia</sub> |
-| 596 | [Andrijan Ostrun](https://github.com/aostrun) <sub>&#64;aostrun</sub> | **19** | 33 | <sub>Croatia</sub> |
-| 597 | [Marko Mihovilić](https://github.com/m1h4) <sub>&#64;m1h4</sub> | **19** | 31 | <sub>Zagreb, Croatia</sub> |
-| 598 | [Jurica Kenda](https://github.com/juricaKenda) <sub>&#64;juricaKenda</sub> | **19** | 29 | <sub>Zagreb, Croatia</sub> |
-| 599 | [Boris Kuzmic](https://github.com/bkuzmic) <sub>&#64;bkuzmic</sub> | **19** | 28 | <sub>Croatia</sub> |
-| 600 | [Dino Grgić](https://github.com/dino-grgic) <sub>&#64;dino-grgic</sub> | **19** | 27 | <sub>Zagreb, Croatia</sub> |
-| 601 | [Ricardo Čerljenko](https://github.com/rcerljenko) <sub>&#64;rcerljenko</sub> | **19** | 24 | <sub>Labin, Croatia</sub> |
-| 602 | [Antonio Nesic](https://github.com/mutantkeyboard) <sub>&#64;mutantkeyboard</sub> | **19** | 23 | <sub>Croatia</sub> |
-| 603 | [Luka Maljic](https://github.com/malj) <sub>&#64;malj</sub> | **19** | 20 | <sub>Croatia</sub> |
-| 604 | [Filip Todic](https://github.com/fitodic) <sub>&#64;fitodic</sub> | **19** | 17 | <sub>Zagreb, Croatia</sub> |
-| 605 | [Antonio Tomac](https://github.com/antonio-tomac) <sub>&#64;antonio-tomac</sub> | **19** | 16 | <sub>Zagreb, Croatia</sub> |
-| 606 | [Dragan Bošnjak](https://github.com/draganHR) <sub>&#64;draganHR</sub> | **19** | 16 | <sub>Zagreb, Croatia</sub> |
-| 607 | [Luka Bracanović](https://github.com/MrBr) <sub>&#64;MrBr</sub> | **19** | 16 | <sub>Croatia</sub> |
-| 608 | [Tvrtko Sternak](https://github.com/sternakt) <sub>&#64;sternakt</sub> | **19** | 16 | <sub>Zagreb, Croatia</sub> |
-| 609 | [Florijan Stamenković](https://github.com/florijanstamenkovic) <sub>&#64;florijanstamenkovic</sub> | **19** | 15 | <sub>Zagreb, Croatia</sub> |
-| 610 | [Daniel Strmecki](https://github.com/dstr89) <sub>&#64;dstr89</sub> | **19** | 14 | <sub>Varaždin, Croatia</sub> |
-| 611 | [Kristian Džidžić](https://github.com/kristiandz) <sub>&#64;kristiandz</sub> | **19** | 14 | <sub>Croatia, Split</sub> |
-| 612 | [Hrvoje Baic](https://github.com/baic989) <sub>&#64;baic989</sub> | **19** | 11 | <sub>Zagreb, Croatia</sub> |
-| 613 | [Tomislav Jezidzic](https://github.com/tomislavjezidzic) <sub>&#64;tomislavjezidzic</sub> | **19** | 10 | <sub>Zagreb</sub> |
-| 614 | [Filip Budiša](https://github.com/filipbudisa) <sub>&#64;filipbudisa</sub> | **19** | 6 | <sub>Zagreb, Croatia</sub> |
-| 615 | [Ivan Guštin](https://github.com/igustin) <sub>&#64;igustin</sub> | **19** | 6 | <sub>Pazin</sub> |
-| 616 | [Roko Perica](https://github.com/rperica) <sub>&#64;rperica</sub> | **19** | 6 | <sub>Split, Croatia</sub> |
-| 617 | [Luka R. Lukačević](https://github.com/Luka-R-Lukacevic) <sub>&#64;Luka-R-Lukacevic</sub> | **19** | 5 | <sub>Zagreb, Croatia</sub> |
-| 618 | [Marko Čuljak](https://github.com/maculjak) <sub>&#64;maculjak</sub> | **19** | 3 | <sub>Zagreb, Croatia</sub> |
-| 619 | [vanja.zunic](https://github.com/zunjooo) <sub>&#64;zunjooo</sub> | **19** | 3 | <sub>Croatia</sub> |
-| 620 | [Ivo Lukač](https://github.com/ilukac) <sub>&#64;ilukac</sub> | **19** | 2 | <sub>Zagreb, Croatia</sub> |
-| 621 | [Ekaterina Vujasinović](https://github.com/EkaterinaVu) <sub>&#64;EkaterinaVu</sub> | **19** | 0 | <sub>Croatia</sub> |
-| 622 | [Dmitry Romashov](https://github.com/framebassman) <sub>&#64;framebassman</sub> | **18** | 107 | <sub>Zagreb, Croatia</sub> |
-| 623 | [Roberto Anić Banić](https://github.com/Nicba1010) <sub>&#64;Nicba1010</sub> | **18** | 60 | <sub>Velika Gorica, Croatia</sub> |
-| 624 | [Tvrtko Majstorović](https://github.com/TvrtkoM) <sub>&#64;TvrtkoM</sub> | **18** | 54 | <sub>Zagreb, Croatia</sub> |
-| 625 | [Sasha Matijasic](https://github.com/selectnull) <sub>&#64;selectnull</sub> | **18** | 52 | <sub>Croatia</sub> |
-| 626 | [Borna Biro](https://github.com/BornaBiro) <sub>&#64;BornaBiro</sub> | **18** | 39 | <sub>Belišće, Croatia</sub> |
-| 627 | [Igor Basuga](https://github.com/bravoalpha79) <sub>&#64;bravoalpha79</sub> | **18** | 36 | <sub>Croatia</sub> |
-| 628 | [Hrvoje Slaviček](https://github.com/slavus) <sub>&#64;slavus</sub> | **18** | 33 | <sub>Croatia</sub> |
-| 629 | [Daniel](https://github.com/ThrashAbaddon) <sub>&#64;ThrashAbaddon</sub> | **18** | 31 | <sub>Zagreb</sub> |
-| 630 | [Luka Matosevic](https://github.com/lmatosevic) <sub>&#64;lmatosevic</sub> | **18** | 30 | <sub>Zagreb, Croatia</sub> |
-| 631 | [Ivan Majnaric](https://github.com/majna) <sub>&#64;majna</sub> | **18** | 30 | <sub>Croatia</sub> |
-| 632 | [Boris Somodvarac](https://github.com/shomodj) <sub>&#64;shomodj</sub> | **18** | 26 | <sub>Zagreb, Croatia</sub> |
-| 633 | [Nikola Žitko](https://github.com/nikola-zitko) <sub>&#64;nikola-zitko</sub> | **18** | 25 | <sub>Split, Croatia</sub> |
-| 634 | [Ana Škarica](https://github.com/CroAnna) <sub>&#64;CroAnna</sub> | **18** | 24 | <sub>Croatia</sub> |
-| 635 | [Matija Pavković](https://github.com/Matija1988) <sub>&#64;Matija1988</sub> | **18** | 24 | <sub>Osijek, Croatia</sub> |
-| 636 | [monikapurpl3](https://github.com/monikapurpl3) <sub>&#64;monikapurpl3</sub> | **18** | 15 | <sub>Croatia</sub> |
-| 637 | [Antonio Obradović](https://github.com/AntonioObra) <sub>&#64;AntonioObra</sub> | **18** | 13 | <sub>Zagreb, Croatia</sub> |
-| 638 | [Josip Parlov](https://github.com/parl0v) <sub>&#64;parl0v</sub> | **18** | 13 | <sub>Croatia</sub> |
-| 639 | [Jure Glasovic](https://github.com/jglasovic) <sub>&#64;jglasovic</sub> | **18** | 12 | <sub>Croatia, Split</sub> |
-| 640 | [Borna Kapusta](https://github.com/bornakapusta) <sub>&#64;bornakapusta</sub> | **18** | 10 | <sub>Zagreb</sub> |
-| 641 | [Igor Obradović](https://github.com/igobrado) <sub>&#64;igobrado</sub> | **18** | 10 | <sub>Zagreb, Croatia</sub> |
-| 642 | [KristijanFištrek](https://github.com/kristijanfistrek) <sub>&#64;kristijanfistrek</sub> | **18** | 7 | <sub>Varaždin, Croatia</sub> |
-| 643 | [Marko Lovrić](https://github.com/bubafinder) <sub>&#64;bubafinder</sub> | **18** | 3 | <sub>Split, Croatia</sub> |
-| 644 | [Petar Koraca](https://github.com/pkoraca) <sub>&#64;pkoraca</sub> | **18** | 0 | <sub>Pazin, Croatia</sub> |
-| 645 | [Višen Pavlica](https://github.com/VisenP) <sub>&#64;VisenP</sub> | **18** | 0 | <sub>Zagreb, Croatia</sub> |
-| 646 | [Zoran](https://github.com/zzavrski) <sub>&#64;zzavrski</sub> | **18** | 0 | <sub>Zagreb</sub> |
-| 647 | [Kenneth Kostrešević](https://github.com/ken-kost) <sub>&#64;ken-kost</sub> | **17** | 98 | <sub>Zagreb</sub> |
-| 648 | [Igor Cuckovic](https://github.com/chule) <sub>&#64;chule</sub> | **17** | 66 | <sub>Osijek, Croatia</sub> |
-| 649 | [Goran Pedić](https://github.com/gpedic) <sub>&#64;gpedic</sub> | **17** | 64 | <sub>Croatia</sub> |
-| 650 | [Mustafa Ekinci](https://github.com/nmekinci) <sub>&#64;nmekinci</sub> | **17** | 61 | <sub>Croatia</sub> |
-| 651 | [Valent Turkovic](https://github.com/valentt) <sub>&#64;valentt</sub> | **17** | 52 | <sub>Osijek, Croatia</sub> |
-| 652 | [Antonio P](https://github.com/precla) <sub>&#64;precla</sub> | **17** | 49 | <sub>Croatia</sub> |
-| 653 | [Dario Djuric](https://github.com/dariodjuric) <sub>&#64;dariodjuric</sub> | **17** | 41 | <sub>Zagreb, Croatia</sub> |
-| 654 | [Josip Papež](https://github.com/josippapez) <sub>&#64;josippapez</sub> | **17** | 41 | <sub>Osijek, Croatia</sub> |
+| 592 | [Josip Papež](https://github.com/josippapez) <sub>&#64;josippapez</sub> | **19** | 42 | <sub>Osijek, Croatia</sub> |
+| 593 | [Dijana](https://github.com/Diiiiiii) <sub>&#64;Diiiiiii</sub> | **19** | 41 | <sub>Zagreb</sub> |
+| 594 | [Ivan Pavić](https://github.com/dumpram) <sub>&#64;dumpram</sub> | **19** | 41 | <sub>Betina, Hrvatska</sub> |
+| 595 | [Davor Virag](https://github.com/davorvr) <sub>&#64;davorvr</sub> | **19** | 36 | <sub>Zagreb, Croatia</sub> |
+| 596 | [Jelena Stricak](https://github.com/jelenastricak) <sub>&#64;jelenastricak</sub> | **19** | 35 | <sub>Croatia</sub> |
+| 597 | [Andrijan Ostrun](https://github.com/aostrun) <sub>&#64;aostrun</sub> | **19** | 33 | <sub>Croatia</sub> |
+| 598 | [Marko Mihovilić](https://github.com/m1h4) <sub>&#64;m1h4</sub> | **19** | 31 | <sub>Zagreb, Croatia</sub> |
+| 599 | [Jurica Kenda](https://github.com/juricaKenda) <sub>&#64;juricaKenda</sub> | **19** | 29 | <sub>Zagreb, Croatia</sub> |
+| 600 | [Boris Kuzmic](https://github.com/bkuzmic) <sub>&#64;bkuzmic</sub> | **19** | 28 | <sub>Croatia</sub> |
+| 601 | [Dino Grgić](https://github.com/dino-grgic) <sub>&#64;dino-grgic</sub> | **19** | 27 | <sub>Zagreb, Croatia</sub> |
+| 602 | [Ricardo Čerljenko](https://github.com/rcerljenko) <sub>&#64;rcerljenko</sub> | **19** | 24 | <sub>Labin, Croatia</sub> |
+| 603 | [Antonio Nesic](https://github.com/mutantkeyboard) <sub>&#64;mutantkeyboard</sub> | **19** | 23 | <sub>Croatia</sub> |
+| 604 | [Luka Maljic](https://github.com/malj) <sub>&#64;malj</sub> | **19** | 20 | <sub>Croatia</sub> |
+| 605 | [Filip Todic](https://github.com/fitodic) <sub>&#64;fitodic</sub> | **19** | 17 | <sub>Zagreb, Croatia</sub> |
+| 606 | [Antonio Tomac](https://github.com/antonio-tomac) <sub>&#64;antonio-tomac</sub> | **19** | 16 | <sub>Zagreb, Croatia</sub> |
+| 607 | [Dragan Bošnjak](https://github.com/draganHR) <sub>&#64;draganHR</sub> | **19** | 16 | <sub>Zagreb, Croatia</sub> |
+| 608 | [Luka Bracanović](https://github.com/MrBr) <sub>&#64;MrBr</sub> | **19** | 16 | <sub>Croatia</sub> |
+| 609 | [Tvrtko Sternak](https://github.com/sternakt) <sub>&#64;sternakt</sub> | **19** | 16 | <sub>Zagreb, Croatia</sub> |
+| 610 | [Florijan Stamenković](https://github.com/florijanstamenkovic) <sub>&#64;florijanstamenkovic</sub> | **19** | 15 | <sub>Zagreb, Croatia</sub> |
+| 611 | [Daniel Strmecki](https://github.com/dstr89) <sub>&#64;dstr89</sub> | **19** | 14 | <sub>Varaždin, Croatia</sub> |
+| 612 | [Kristian Džidžić](https://github.com/kristiandz) <sub>&#64;kristiandz</sub> | **19** | 14 | <sub>Croatia, Split</sub> |
+| 613 | [Hrvoje Baic](https://github.com/baic989) <sub>&#64;baic989</sub> | **19** | 11 | <sub>Zagreb, Croatia</sub> |
+| 614 | [Tomislav Jezidzic](https://github.com/tomislavjezidzic) <sub>&#64;tomislavjezidzic</sub> | **19** | 10 | <sub>Zagreb</sub> |
+| 615 | [Filip Budiša](https://github.com/filipbudisa) <sub>&#64;filipbudisa</sub> | **19** | 6 | <sub>Zagreb, Croatia</sub> |
+| 616 | [Ivan Guštin](https://github.com/igustin) <sub>&#64;igustin</sub> | **19** | 6 | <sub>Pazin</sub> |
+| 617 | [Roko Perica](https://github.com/rperica) <sub>&#64;rperica</sub> | **19** | 6 | <sub>Split, Croatia</sub> |
+| 618 | [Luka R. Lukačević](https://github.com/Luka-R-Lukacevic) <sub>&#64;Luka-R-Lukacevic</sub> | **19** | 5 | <sub>Zagreb, Croatia</sub> |
+| 619 | [Marko Čuljak](https://github.com/maculjak) <sub>&#64;maculjak</sub> | **19** | 3 | <sub>Zagreb, Croatia</sub> |
+| 620 | [vanja.zunic](https://github.com/zunjooo) <sub>&#64;zunjooo</sub> | **19** | 3 | <sub>Croatia</sub> |
+| 621 | [Ivo Lukač](https://github.com/ilukac) <sub>&#64;ilukac</sub> | **19** | 2 | <sub>Zagreb, Croatia</sub> |
+| 622 | [Ekaterina Vujasinović](https://github.com/EkaterinaVu) <sub>&#64;EkaterinaVu</sub> | **19** | 0 | <sub>Croatia</sub> |
+| 623 | [Dmitry Romashov](https://github.com/framebassman) <sub>&#64;framebassman</sub> | **18** | 107 | <sub>Zagreb, Croatia</sub> |
+| 624 | [Roberto Anić Banić](https://github.com/Nicba1010) <sub>&#64;Nicba1010</sub> | **18** | 60 | <sub>Velika Gorica, Croatia</sub> |
+| 625 | [Tvrtko Majstorović](https://github.com/TvrtkoM) <sub>&#64;TvrtkoM</sub> | **18** | 54 | <sub>Zagreb, Croatia</sub> |
+| 626 | [Sasha Matijasic](https://github.com/selectnull) <sub>&#64;selectnull</sub> | **18** | 52 | <sub>Croatia</sub> |
+| 627 | [Borna Biro](https://github.com/BornaBiro) <sub>&#64;BornaBiro</sub> | **18** | 39 | <sub>Belišće, Croatia</sub> |
+| 628 | [Igor Basuga](https://github.com/bravoalpha79) <sub>&#64;bravoalpha79</sub> | **18** | 36 | <sub>Croatia</sub> |
+| 629 | [Hrvoje Slaviček](https://github.com/slavus) <sub>&#64;slavus</sub> | **18** | 33 | <sub>Croatia</sub> |
+| 630 | [Daniel](https://github.com/ThrashAbaddon) <sub>&#64;ThrashAbaddon</sub> | **18** | 31 | <sub>Zagreb</sub> |
+| 631 | [Luka Matosevic](https://github.com/lmatosevic) <sub>&#64;lmatosevic</sub> | **18** | 30 | <sub>Zagreb, Croatia</sub> |
+| 632 | [Ivan Majnaric](https://github.com/majna) <sub>&#64;majna</sub> | **18** | 30 | <sub>Croatia</sub> |
+| 633 | [Boris Somodvarac](https://github.com/shomodj) <sub>&#64;shomodj</sub> | **18** | 26 | <sub>Zagreb, Croatia</sub> |
+| 634 | [Nikola Žitko](https://github.com/nikola-zitko) <sub>&#64;nikola-zitko</sub> | **18** | 25 | <sub>Split, Croatia</sub> |
+| 635 | [Ana Škarica](https://github.com/CroAnna) <sub>&#64;CroAnna</sub> | **18** | 24 | <sub>Croatia</sub> |
+| 636 | [Matija Pavković](https://github.com/Matija1988) <sub>&#64;Matija1988</sub> | **18** | 24 | <sub>Osijek, Croatia</sub> |
+| 637 | [monikapurpl3](https://github.com/monikapurpl3) <sub>&#64;monikapurpl3</sub> | **18** | 15 | <sub>Croatia</sub> |
+| 638 | [Antonio Obradović](https://github.com/AntonioObra) <sub>&#64;AntonioObra</sub> | **18** | 13 | <sub>Zagreb, Croatia</sub> |
+| 639 | [Josip Parlov](https://github.com/parl0v) <sub>&#64;parl0v</sub> | **18** | 13 | <sub>Croatia</sub> |
+| 640 | [Jure Glasovic](https://github.com/jglasovic) <sub>&#64;jglasovic</sub> | **18** | 12 | <sub>Croatia, Split</sub> |
+| 641 | [Borna Kapusta](https://github.com/bornakapusta) <sub>&#64;bornakapusta</sub> | **18** | 10 | <sub>Zagreb</sub> |
+| 642 | [Igor Obradović](https://github.com/igobrado) <sub>&#64;igobrado</sub> | **18** | 10 | <sub>Zagreb, Croatia</sub> |
+| 643 | [KristijanFištrek](https://github.com/kristijanfistrek) <sub>&#64;kristijanfistrek</sub> | **18** | 7 | <sub>Varaždin, Croatia</sub> |
+| 644 | [Marko Lovrić](https://github.com/bubafinder) <sub>&#64;bubafinder</sub> | **18** | 3 | <sub>Split, Croatia</sub> |
+| 645 | [Petar Koraca](https://github.com/pkoraca) <sub>&#64;pkoraca</sub> | **18** | 0 | <sub>Pazin, Croatia</sub> |
+| 646 | [Višen Pavlica](https://github.com/VisenP) <sub>&#64;VisenP</sub> | **18** | 0 | <sub>Zagreb, Croatia</sub> |
+| 647 | [Zoran](https://github.com/zzavrski) <sub>&#64;zzavrski</sub> | **18** | 0 | <sub>Zagreb</sub> |
+| 648 | [Kenneth Kostrešević](https://github.com/ken-kost) <sub>&#64;ken-kost</sub> | **17** | 98 | <sub>Zagreb</sub> |
+| 649 | [Igor Cuckovic](https://github.com/chule) <sub>&#64;chule</sub> | **17** | 66 | <sub>Osijek, Croatia</sub> |
+| 650 | [Goran Pedić](https://github.com/gpedic) <sub>&#64;gpedic</sub> | **17** | 64 | <sub>Croatia</sub> |
+| 651 | [Mustafa Ekinci](https://github.com/nmekinci) <sub>&#64;nmekinci</sub> | **17** | 61 | <sub>Croatia</sub> |
+| 652 | [Valent Turkovic](https://github.com/valentt) <sub>&#64;valentt</sub> | **17** | 52 | <sub>Osijek, Croatia</sub> |
+| 653 | [Antonio P](https://github.com/precla) <sub>&#64;precla</sub> | **17** | 49 | <sub>Croatia</sub> |
+| 654 | [Dario Djuric](https://github.com/dariodjuric) <sub>&#64;dariodjuric</sub> | **17** | 41 | <sub>Zagreb, Croatia</sub> |
 | 655 | [Emre](https://github.com/gencdeveloper) <sub>&#64;gencdeveloper</sub> | **17** | 35 | <sub>Croatia</sub> |
 | 656 | [Matija Kop](https://github.com/kop7) <sub>&#64;kop7</sub> | **17** | 30 | <sub>Zagreb</sub> |
 | 657 | [Dario Zavišić](https://github.com/dzavisic) <sub>&#64;dzavisic</sub> | **17** | 24 | <sub>Osijek, Croatia</sub> |
@@ -1338,66 +1338,66 @@
 | 688 | [schef](https://github.com/schef) <sub>&#64;schef</sub> | **16** | 151 | <sub>Croatia</sub> |
 | 689 | [Heriberto Sierra](https://github.com/Heribertosgp) <sub>&#64;Heribertosgp</sub> | **16** | 57 | <sub>Zagreb</sub> |
 | 690 | [Tonči Marinac](https://github.com/marinactonci) <sub>&#64;marinactonci</sub> | **16** | 47 | <sub>Rijeka, Croatia</sub> |
-| 691 | [Dean Hudek](https://github.com/deksa89) <sub>&#64;deksa89</sub> | **16** | 40 | <sub>Croatia</sub> |
-| 692 | [Luka Peharda](https://github.com/lukapeharda) <sub>&#64;lukapeharda</sub> | **16** | 37 | <sub>Croatia</sub> |
-| 693 | [Petar Obradović](https://github.com/spideyfusion) <sub>&#64;spideyfusion</sub> | **16** | 33 | <sub>Zagreb, Croatia</sub> |
-| 694 | [jojorabbit](https://github.com/jojorabbit) <sub>&#64;jojorabbit</sub> | **16** | 31 | <sub>Croatia</sub> |
-| 695 | [Veca](https://github.com/VMoskov) <sub>&#64;VMoskov</sub> | **16** | 31 | <sub>Zagreb, Croatia</sub> |
-| 696 | [Mario Splivalo](https://github.com/msplival) <sub>&#64;msplival</sub> | **16** | 29 | <sub>Zagreb, Croatia</sub> |
-| 697 | [Petar Šlat](https://github.com/pekiZG) <sub>&#64;pekiZG</sub> | **16** | 28 | <sub>Zagreb, Croatia</sub> |
-| 698 | [Tonći Vatavuk](https://github.com/tvatavuk) <sub>&#64;tvatavuk</sub> | **16** | 28 | <sub>Split, Croatia</sub> |
-| 699 | [Krešo Kunjas](https://github.com/deresh) <sub>&#64;deresh</sub> | **16** | 27 | <sub>Zagreb</sub> |
-| 700 | [Lovro Hrust](https://github.com/Lovor01) <sub>&#64;Lovor01</sub> | **16** | 23 | <sub>Zagreb</sub> |
-| 701 | [Vito](https://github.com/Vito510) <sub>&#64;Vito510</sub> | **16** | 22 | <sub>Croatia</sub> |
-| 702 | [Filip Milković](https://github.com/Filip7) <sub>&#64;Filip7</sub> | **16** | 21 | <sub>Croatia</sub> |
-| 703 | [&#95;borna skukan](https://github.com/skuxy) <sub>&#64;skuxy</sub> | **16** | 21 | <sub>Zagreb, Croatia</sub> |
-| 704 | [Sanjin Kurelić](https://github.com/SanjinKurelic) <sub>&#64;SanjinKurelic</sub> | **16** | 20 | <sub>Croatia</sub> |
-| 705 | [Vjekoslav Nesek](https://github.com/vnesek) <sub>&#64;vnesek</sub> | **16** | 18 | <sub>Zagreb</sub> |
-| 706 | [Muriel Kamgang](https://github.com/murielK) <sub>&#64;murielK</sub> | **16** | 16 | <sub>Zagreb, Croatia</sub> |
-| 707 | [P374R](https://github.com/P374R) <sub>&#64;P374R</sub> | **16** | 16 | <sub>Rijeka, Croatia</sub> |
-| 708 | [Tom.K](https://github.com/TomKTW) <sub>&#64;TomKTW</sub> | **16** | 16 | <sub>Croatia</sub> |
-| 709 | [Franko Vekić](https://github.com/FrankoVekic) <sub>&#64;FrankoVekic</sub> | **16** | 15 | <sub>Osijek, Croatia</sub> |
-| 710 | [marko](https://github.com/mkn8rn) <sub>&#64;mkn8rn</sub> | **16** | 15 | <sub>Križevci, Croatia</sub> |
-| 711 | [Davor Najev](https://github.com/spinzed) <sub>&#64;spinzed</sub> | **16** | 15 | <sub>Zagreb, Croatia</sub> |
-| 712 | [Vjeran Bezik](https://github.com/Molitvan) <sub>&#64;Molitvan</sub> | **16** | 14 | <sub>Croatia</sub> |
-| 713 | [Danijel Korent](https://github.com/Danijel-Korent) <sub>&#64;Danijel-Korent</sub> | **16** | 13 | <sub>Zagreb, Croatia</sub> |
-| 714 | [David Trstenjak](https://github.com/davidtrstenjak04) <sub>&#64;davidtrstenjak04</sub> | **16** | 13 | <sub>Croatia</sub> |
-| 715 | [Filip Husnjak](https://github.com/FilipHusnjak) <sub>&#64;FilipHusnjak</sub> | **16** | 13 | <sub>Zagreb, Croatia</sub> |
-| 716 | [Mensur Duraković](https://github.com/mensur-durakovic) <sub>&#64;mensur-durakovic</sub> | **16** | 10 | <sub>Split, Croatia</sub> |
-| 717 | [Tony Mrakovcic](https://github.com/jojothebandit) <sub>&#64;jojothebandit</sub> | **16** | 9 | <sub>Zagreb, Croatia</sub> |
-| 718 | [Bruno](https://github.com/brunotot) <sub>&#64;brunotot</sub> | **16** | 8 | <sub>Zagreb, Croatia</sub> |
-| 719 | [Marin Grizelj](https://github.com/grizwako) <sub>&#64;grizwako</sub> | **16** | 8 | <sub>Virovitica, Croatia</sub> |
-| 720 | [Steve Tauber](https://github.com/stevetauber) <sub>&#64;stevetauber</sub> | **16** | 7 | <sub>Zagreb</sub> |
-| 721 | [inan Delibas](https://github.com/inanpy) <sub>&#64;inanpy</sub> | **16** | 6 | <sub>Zagreb</sub> |
-| 722 | [Josip Šerić](https://github.com/jseric) <sub>&#64;jseric</sub> | **16** | 6 | <sub>Split, Croatia</sub> |
-| 723 | [Melita Kovač](https://github.com/melcha) <sub>&#64;melcha</sub> | **16** | 6 | <sub>Zagreb, Croatia</sub> |
-| 724 | [Sergej Jakovljev](https://github.com/srolija) <sub>&#64;srolija</sub> | **16** | 5 | <sub>Zagreb, Croatia</sub> |
-| 725 | [shkoki](https://github.com/AndrijaSkontra) <sub>&#64;AndrijaSkontra</sub> | **16** | 4 | <sub>Croatia</sub> |
-| 726 | [coax](https://github.com/coax) <sub>&#64;coax</sub> | **16** | 4 | <sub>Croatia</sub> |
-| 727 | [Darko Klisurić](https://github.com/DarkoKlisuric) <sub>&#64;DarkoKlisuric</sub> | **16** | 4 | <sub>Croatia</sub> |
-| 728 | [Tomislav Radanović](https://github.com/TommyRadan) <sub>&#64;TommyRadan</sub> | **16** | 4 | <sub>Split, Croatia</sub> |
-| 729 | [Damir Salantic](https://github.com/dsalantic) <sub>&#64;dsalantic</sub> | **16** | 3 | <sub>Zagreb, Croatia</sub> |
-| 730 | [Zoran Tepša](https://github.com/ztepsa) <sub>&#64;ztepsa</sub> | **16** | 2 | <sub>Zagreb, Croatia</sub> |
-| 731 | [Tomislav Likakur](https://github.com/tlikakur) <sub>&#64;tlikakur</sub> | **16** | 1 | <sub>Zagreb, Croatia</sub> |
-| 732 | [Mile Druzijanic](https://github.com/miledxz) <sub>&#64;miledxz</sub> | **15** | 90 | <sub>Croatia</sub> |
-| 733 | [Josip Igrec](https://github.com/Allypost) <sub>&#64;Allypost</sub> | **15** | 69 | <sub>Croatia</sub> |
-| 734 | [Fran Petković](https://github.com/FranPetkovic) <sub>&#64;FranPetkovic</sub> | **15** | 44 | <sub>Croatia, Prelog</sub> |
-| 735 | [Zoltán Marić](https://github.com/zoltanmaric) <sub>&#64;zoltanmaric</sub> | **15** | 36 | <sub>Zagreb</sub> |
-| 736 | [Daniil Yaroslavtsev](https://github.com/daniilyar) <sub>&#64;daniilyar</sub> | **15** | 35 | <sub>Zagreb, Croatia</sub> |
-| 737 | [Luka Knezic](https://github.com/knezzz) <sub>&#64;knezzz</sub> | **15** | 34 | <sub>Croatia</sub> |
-| 738 | [Vicko Franić](https://github.com/VickoFranic) <sub>&#64;VickoFranic</sub> | **15** | 29 | <sub>Hrvatska</sub> |
-| 739 | [Marin Koštić](https://github.com/kosticmarin) <sub>&#64;kosticmarin</sub> | **15** | 27 | <sub>Zagreb, Croatia</sub> |
-| 740 | [Rudolf Markulin](https://github.com/sahataba) <sub>&#64;sahataba</sub> | **15** | 27 | <sub>Croatia</sub> |
-| 741 | [Igor](https://github.com/igorantolic) <sub>&#64;igorantolic</sub> | **15** | 26 | <sub>Croatia</sub> |
-| 742 | [Marija Vuco](https://github.com/mvuco00) <sub>&#64;mvuco00</sub> | **15** | 26 | <sub>Split, Croatia</sub> |
-| 743 | [JurenIvan](https://github.com/JurenIvan) <sub>&#64;JurenIvan</sub> | **15** | 22 | <sub>Croatia, Zagreb</sub> |
-| 744 | [Dominik](https://github.com/dCubelic) <sub>&#64;dCubelic</sub> | **15** | 20 | <sub>Croatia</sub> |
-| 745 | [Luka Mikec](https://github.com/luka-mikec) <sub>&#64;luka-mikec</sub> | **15** | 20 | <sub>Zagreb, Croatia</sub> |
-| 746 | [Petar Španja](https://github.com/pspanja) <sub>&#64;pspanja</sub> | **15** | 19 | <sub>Zagreb, Croatia</sub> |
-| 747 | [Matan Budimir](https://github.com/MatanBudimir) <sub>&#64;MatanBudimir</sub> | **15** | 17 | <sub>Croatia</sub> |
-| 748 | [Petar Štika](https://github.com/PjotrVr) <sub>&#64;PjotrVr</sub> | **15** | 17 | <sub>Zagreb, Croatia</sub> |
-| 749 | [Borna Cvitanić](https://github.com/bornacvitanic) <sub>&#64;bornacvitanic</sub> | **15** | 16 | <sub>Croatia</sub> |
-| 750 | [Kristijan Soldo](https://github.com/kristijansoldo) <sub>&#64;kristijansoldo</sub> | **15** | 16 | <sub>Zagreb,Croatia</sub> |
+| 691 | [Luka Peharda](https://github.com/lukapeharda) <sub>&#64;lukapeharda</sub> | **16** | 37 | <sub>Croatia</sub> |
+| 692 | [Petar Obradović](https://github.com/spideyfusion) <sub>&#64;spideyfusion</sub> | **16** | 33 | <sub>Zagreb, Croatia</sub> |
+| 693 | [jojorabbit](https://github.com/jojorabbit) <sub>&#64;jojorabbit</sub> | **16** | 31 | <sub>Croatia</sub> |
+| 694 | [Veca](https://github.com/VMoskov) <sub>&#64;VMoskov</sub> | **16** | 31 | <sub>Zagreb, Croatia</sub> |
+| 695 | [Mario Splivalo](https://github.com/msplival) <sub>&#64;msplival</sub> | **16** | 29 | <sub>Zagreb, Croatia</sub> |
+| 696 | [Petar Šlat](https://github.com/pekiZG) <sub>&#64;pekiZG</sub> | **16** | 28 | <sub>Zagreb, Croatia</sub> |
+| 697 | [Tonći Vatavuk](https://github.com/tvatavuk) <sub>&#64;tvatavuk</sub> | **16** | 28 | <sub>Split, Croatia</sub> |
+| 698 | [Krešo Kunjas](https://github.com/deresh) <sub>&#64;deresh</sub> | **16** | 27 | <sub>Zagreb</sub> |
+| 699 | [Lovro Hrust](https://github.com/Lovor01) <sub>&#64;Lovor01</sub> | **16** | 23 | <sub>Zagreb</sub> |
+| 700 | [Vito](https://github.com/Vito510) <sub>&#64;Vito510</sub> | **16** | 22 | <sub>Croatia</sub> |
+| 701 | [Filip Milković](https://github.com/Filip7) <sub>&#64;Filip7</sub> | **16** | 21 | <sub>Croatia</sub> |
+| 702 | [&#95;borna skukan](https://github.com/skuxy) <sub>&#64;skuxy</sub> | **16** | 21 | <sub>Zagreb, Croatia</sub> |
+| 703 | [Sanjin Kurelić](https://github.com/SanjinKurelic) <sub>&#64;SanjinKurelic</sub> | **16** | 20 | <sub>Croatia</sub> |
+| 704 | [Vjekoslav Nesek](https://github.com/vnesek) <sub>&#64;vnesek</sub> | **16** | 18 | <sub>Zagreb</sub> |
+| 705 | [Muriel Kamgang](https://github.com/murielK) <sub>&#64;murielK</sub> | **16** | 16 | <sub>Zagreb, Croatia</sub> |
+| 706 | [P374R](https://github.com/P374R) <sub>&#64;P374R</sub> | **16** | 16 | <sub>Rijeka, Croatia</sub> |
+| 707 | [Tom.K](https://github.com/TomKTW) <sub>&#64;TomKTW</sub> | **16** | 16 | <sub>Croatia</sub> |
+| 708 | [Franko Vekić](https://github.com/FrankoVekic) <sub>&#64;FrankoVekic</sub> | **16** | 15 | <sub>Osijek, Croatia</sub> |
+| 709 | [marko](https://github.com/mkn8rn) <sub>&#64;mkn8rn</sub> | **16** | 15 | <sub>Križevci, Croatia</sub> |
+| 710 | [Davor Najev](https://github.com/spinzed) <sub>&#64;spinzed</sub> | **16** | 15 | <sub>Zagreb, Croatia</sub> |
+| 711 | [Vjeran Bezik](https://github.com/Molitvan) <sub>&#64;Molitvan</sub> | **16** | 14 | <sub>Croatia</sub> |
+| 712 | [Danijel Korent](https://github.com/Danijel-Korent) <sub>&#64;Danijel-Korent</sub> | **16** | 13 | <sub>Zagreb, Croatia</sub> |
+| 713 | [David Trstenjak](https://github.com/davidtrstenjak04) <sub>&#64;davidtrstenjak04</sub> | **16** | 13 | <sub>Croatia</sub> |
+| 714 | [Filip Husnjak](https://github.com/FilipHusnjak) <sub>&#64;FilipHusnjak</sub> | **16** | 13 | <sub>Zagreb, Croatia</sub> |
+| 715 | [Mensur Duraković](https://github.com/mensur-durakovic) <sub>&#64;mensur-durakovic</sub> | **16** | 10 | <sub>Split, Croatia</sub> |
+| 716 | [Tony Mrakovcic](https://github.com/jojothebandit) <sub>&#64;jojothebandit</sub> | **16** | 9 | <sub>Zagreb, Croatia</sub> |
+| 717 | [Bruno](https://github.com/brunotot) <sub>&#64;brunotot</sub> | **16** | 8 | <sub>Zagreb, Croatia</sub> |
+| 718 | [Marin Grizelj](https://github.com/grizwako) <sub>&#64;grizwako</sub> | **16** | 8 | <sub>Virovitica, Croatia</sub> |
+| 719 | [Steve Tauber](https://github.com/stevetauber) <sub>&#64;stevetauber</sub> | **16** | 7 | <sub>Zagreb</sub> |
+| 720 | [inan Delibas](https://github.com/inanpy) <sub>&#64;inanpy</sub> | **16** | 6 | <sub>Zagreb</sub> |
+| 721 | [Josip Šerić](https://github.com/jseric) <sub>&#64;jseric</sub> | **16** | 6 | <sub>Split, Croatia</sub> |
+| 722 | [Melita Kovač](https://github.com/melcha) <sub>&#64;melcha</sub> | **16** | 6 | <sub>Zagreb, Croatia</sub> |
+| 723 | [Sergej Jakovljev](https://github.com/srolija) <sub>&#64;srolija</sub> | **16** | 5 | <sub>Zagreb, Croatia</sub> |
+| 724 | [shkoki](https://github.com/AndrijaSkontra) <sub>&#64;AndrijaSkontra</sub> | **16** | 4 | <sub>Croatia</sub> |
+| 725 | [coax](https://github.com/coax) <sub>&#64;coax</sub> | **16** | 4 | <sub>Croatia</sub> |
+| 726 | [Darko Klisurić](https://github.com/DarkoKlisuric) <sub>&#64;DarkoKlisuric</sub> | **16** | 4 | <sub>Croatia</sub> |
+| 727 | [Tomislav Radanović](https://github.com/TommyRadan) <sub>&#64;TommyRadan</sub> | **16** | 4 | <sub>Split, Croatia</sub> |
+| 728 | [Damir Salantic](https://github.com/dsalantic) <sub>&#64;dsalantic</sub> | **16** | 3 | <sub>Zagreb, Croatia</sub> |
+| 729 | [Zoran Tepša](https://github.com/ztepsa) <sub>&#64;ztepsa</sub> | **16** | 2 | <sub>Zagreb, Croatia</sub> |
+| 730 | [Tomislav Likakur](https://github.com/tlikakur) <sub>&#64;tlikakur</sub> | **16** | 1 | <sub>Zagreb, Croatia</sub> |
+| 731 | [Mile Druzijanic](https://github.com/miledxz) <sub>&#64;miledxz</sub> | **15** | 90 | <sub>Croatia</sub> |
+| 732 | [Josip Igrec](https://github.com/Allypost) <sub>&#64;Allypost</sub> | **15** | 69 | <sub>Croatia</sub> |
+| 733 | [Fran Petković](https://github.com/FranPetkovic) <sub>&#64;FranPetkovic</sub> | **15** | 44 | <sub>Croatia, Prelog</sub> |
+| 734 | [Zoltán Marić](https://github.com/zoltanmaric) <sub>&#64;zoltanmaric</sub> | **15** | 36 | <sub>Zagreb</sub> |
+| 735 | [Daniil Yaroslavtsev](https://github.com/daniilyar) <sub>&#64;daniilyar</sub> | **15** | 35 | <sub>Zagreb, Croatia</sub> |
+| 736 | [Luka Knezic](https://github.com/knezzz) <sub>&#64;knezzz</sub> | **15** | 34 | <sub>Croatia</sub> |
+| 737 | [Vicko Franić](https://github.com/VickoFranic) <sub>&#64;VickoFranic</sub> | **15** | 29 | <sub>Hrvatska</sub> |
+| 738 | [Marin Koštić](https://github.com/kosticmarin) <sub>&#64;kosticmarin</sub> | **15** | 27 | <sub>Zagreb, Croatia</sub> |
+| 739 | [Rudolf Markulin](https://github.com/sahataba) <sub>&#64;sahataba</sub> | **15** | 27 | <sub>Croatia</sub> |
+| 740 | [Igor](https://github.com/igorantolic) <sub>&#64;igorantolic</sub> | **15** | 26 | <sub>Croatia</sub> |
+| 741 | [Marija Vuco](https://github.com/mvuco00) <sub>&#64;mvuco00</sub> | **15** | 26 | <sub>Split, Croatia</sub> |
+| 742 | [JurenIvan](https://github.com/JurenIvan) <sub>&#64;JurenIvan</sub> | **15** | 22 | <sub>Croatia, Zagreb</sub> |
+| 743 | [Dominik](https://github.com/dCubelic) <sub>&#64;dCubelic</sub> | **15** | 20 | <sub>Croatia</sub> |
+| 744 | [Luka Mikec](https://github.com/luka-mikec) <sub>&#64;luka-mikec</sub> | **15** | 20 | <sub>Zagreb, Croatia</sub> |
+| 745 | [Petar Španja](https://github.com/pspanja) <sub>&#64;pspanja</sub> | **15** | 19 | <sub>Zagreb, Croatia</sub> |
+| 746 | [Matan Budimir](https://github.com/MatanBudimir) <sub>&#64;MatanBudimir</sub> | **15** | 17 | <sub>Croatia</sub> |
+| 747 | [Petar Štika](https://github.com/PjotrVr) <sub>&#64;PjotrVr</sub> | **15** | 17 | <sub>Zagreb, Croatia</sub> |
+| 748 | [Borna Cvitanić](https://github.com/bornacvitanic) <sub>&#64;bornacvitanic</sub> | **15** | 16 | <sub>Croatia</sub> |
+| 749 | [Kristijan Soldo](https://github.com/kristijansoldo) <sub>&#64;kristijansoldo</sub> | **15** | 16 | <sub>Zagreb,Croatia</sub> |
+| 750 | [Luciano Peranni](https://github.com/lperanni) <sub>&#64;lperanni</sub> | **15** | 16 | <sub>Split,Croatia</sub> |
 
 </details>
 
@@ -1406,39 +1406,39 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Luciano Peranni](https://github.com/lperanni) <sub>&#64;lperanni</sub> | **15** | 16 | <sub>Split,Croatia</sub> |
-| 752 | [Marin Sagovac](https://github.com/marinsagovac) <sub>&#64;marinsagovac</sub> | **15** | 16 | <sub>Croatia</sub> |
-| 753 | [Mihovil Rister](https://github.com/mrister) <sub>&#64;mrister</sub> | **15** | 16 | <sub>Croatia</sub> |
-| 754 | [Ante Burazer](https://github.com/anteburazer) <sub>&#64;anteburazer</sub> | **15** | 15 | <sub>Šibenik, Croatia</sub> |
-| 755 | [Mladen Panic](https://github.com/quadmachine) <sub>&#64;quadmachine</sub> | **15** | 15 | <sub>Croatia</sub> |
-| 756 | [Fran Fodor](https://github.com/franFodor) <sub>&#64;franFodor</sub> | **15** | 14 | <sub>Croatia</sub> |
-| 757 | [Sven Vidak](https://github.com/mister11) <sub>&#64;mister11</sub> | **15** | 14 | <sub>Zagreb, Croatia</sub> |
-| 758 | [Igor Rumiha](https://github.com/irumiha) <sub>&#64;irumiha</sub> | **15** | 13 | <sub>Zagreb, Croatia</sub> |
-| 759 | [Tomislav Mikšik](https://github.com/tomislavmiksik) <sub>&#64;tomislavmiksik</sub> | **15** | 13 | <sub>Gračac, Croatia</sub> |
-| 760 | [Dino](https://github.com/Dynosius) <sub>&#64;Dynosius</sub> | **15** | 12 | <sub>Croatia</sub> |
-| 761 | [Igor Kovacic](https://github.com/ikovacic) <sub>&#64;ikovacic</sub> | **15** | 12 | <sub>Croatia</sub> |
-| 762 | [Filip](https://github.com/fajdof) <sub>&#64;fajdof</sub> | **15** | 11 | <sub>Zagreb, Croatia</sub> |
-| 763 | [Igor Lakić](https://github.com/igorlakic) <sub>&#64;igorlakic</sub> | **15** | 11 | <sub>Europe - Croatia - Rijeka</sub> |
-| 764 | [Darko Prelec](https://github.com/dprelec) <sub>&#64;dprelec</sub> | **15** | 10 | <sub>Zagreb, Croatia</sub> |
-| 765 | [Marian Babić](https://github.com/marian-7) <sub>&#64;marian-7</sub> | **15** | 10 | <sub>Zagreb, Croatia</sub> |
-| 766 | [Sinisa Kusic](https://github.com/ku5ic) <sub>&#64;ku5ic</sub> | **15** | 8 | <sub>Rijeka, Croatia</sub> |
-| 767 | [Romano125](https://github.com/Romano125) <sub>&#64;Romano125</sub> | **15** | 8 | <sub>Rijeka, Croatia</sub> |
-| 768 | [Ivan Božić](https://github.com/ivanbozic) <sub>&#64;ivanbozic</sub> | **15** | 7 | <sub>Zagreb, Croatia</sub> |
-| 769 | [Momir Zmijanac](https://github.com/momo-gg) <sub>&#64;momo-gg</sub> | **15** | 7 | <sub>Zagreb</sub> |
-| 770 | [Igor Bebic](https://github.com/ibebic) <sub>&#64;ibebic</sub> | **15** | 5 | <sub>Split, Croatia</sub> |
-| 771 | [Josip Trupina](https://github.com/jtrupina) <sub>&#64;jtrupina</sub> | **15** | 5 | <sub>Zagreb, Croatia</sub> |
-| 772 | [Pave Aljinović](https://github.com/paljinov) <sub>&#64;paljinov</sub> | **15** | 5 | <sub>Split, Croatia</sub> |
-| 773 | [Matko Medenjak](https://github.com/mmedenjak) <sub>&#64;mmedenjak</sub> | **15** | 4 | <sub>Zagreb, Croatia</sub> |
-| 774 | [Josip Knežević](https://github.com/jknezevic) <sub>&#64;jknezevic</sub> | **15** | 3 | <sub>Croatia</sub> |
-| 775 | [melkior](https://github.com/melkior) <sub>&#64;melkior</sub> | **15** | 3 | <sub>croatia</sub> |
-| 776 | [Bruno Hemar](https://github.com/bhemar) <sub>&#64;bhemar</sub> | **15** | 2 | <sub>Zagreb, Croatia</sub> |
-| 777 | [Josip](https://github.com/jv00) <sub>&#64;jv00</sub> | **15** | 2 | <sub>Croatia</sub> |
-| 778 | [Mario Ancic](https://github.com/9A4AM) <sub>&#64;9A4AM</sub> | **14** | 239 | <sub>Kutina, Croatia</sub> |
-| 779 | [Milan Košir](https://github.com/kosirm) <sub>&#64;kosirm</sub> | **14** | 132 | <sub>Pula, Croatia</sub> |
-| 780 | [Zlatko Anušić](https://github.com/zlanusic) <sub>&#64;zlanusic</sub> | **14** | 98 | <sub>Zagreb</sub> |
-| 781 | [Mario Škrlec](https://github.com/MarioLegenda) <sub>&#64;MarioLegenda</sub> | **14** | 69 | <sub>Croatia</sub> |
-| 782 | [Goran Jurić](https://github.com/gjuric) <sub>&#64;gjuric</sub> | **14** | 60 | <sub>Zagreb, Croatia</sub> |
-| 783 | [Damir Murat](https://github.com/dmurat) <sub>&#64;dmurat</sub> | **14** | 43 | <sub>Croatia</sub> |
+| 751 | [Marin Sagovac](https://github.com/marinsagovac) <sub>&#64;marinsagovac</sub> | **15** | 16 | <sub>Croatia</sub> |
+| 752 | [Mihovil Rister](https://github.com/mrister) <sub>&#64;mrister</sub> | **15** | 16 | <sub>Croatia</sub> |
+| 753 | [Ante Burazer](https://github.com/anteburazer) <sub>&#64;anteburazer</sub> | **15** | 15 | <sub>Šibenik, Croatia</sub> |
+| 754 | [Mladen Panic](https://github.com/quadmachine) <sub>&#64;quadmachine</sub> | **15** | 15 | <sub>Croatia</sub> |
+| 755 | [Fran Fodor](https://github.com/franFodor) <sub>&#64;franFodor</sub> | **15** | 14 | <sub>Croatia</sub> |
+| 756 | [Sven Vidak](https://github.com/mister11) <sub>&#64;mister11</sub> | **15** | 14 | <sub>Zagreb, Croatia</sub> |
+| 757 | [Igor Rumiha](https://github.com/irumiha) <sub>&#64;irumiha</sub> | **15** | 13 | <sub>Zagreb, Croatia</sub> |
+| 758 | [Tomislav Mikšik](https://github.com/tomislavmiksik) <sub>&#64;tomislavmiksik</sub> | **15** | 13 | <sub>Gračac, Croatia</sub> |
+| 759 | [Dino](https://github.com/Dynosius) <sub>&#64;Dynosius</sub> | **15** | 12 | <sub>Croatia</sub> |
+| 760 | [Igor Kovacic](https://github.com/ikovacic) <sub>&#64;ikovacic</sub> | **15** | 12 | <sub>Croatia</sub> |
+| 761 | [Filip](https://github.com/fajdof) <sub>&#64;fajdof</sub> | **15** | 11 | <sub>Zagreb, Croatia</sub> |
+| 762 | [Igor Lakić](https://github.com/igorlakic) <sub>&#64;igorlakic</sub> | **15** | 11 | <sub>Europe - Croatia - Rijeka</sub> |
+| 763 | [Darko Prelec](https://github.com/dprelec) <sub>&#64;dprelec</sub> | **15** | 10 | <sub>Zagreb, Croatia</sub> |
+| 764 | [Marian Babić](https://github.com/marian-7) <sub>&#64;marian-7</sub> | **15** | 10 | <sub>Zagreb, Croatia</sub> |
+| 765 | [Sinisa Kusic](https://github.com/ku5ic) <sub>&#64;ku5ic</sub> | **15** | 8 | <sub>Rijeka, Croatia</sub> |
+| 766 | [Romano125](https://github.com/Romano125) <sub>&#64;Romano125</sub> | **15** | 8 | <sub>Rijeka, Croatia</sub> |
+| 767 | [Ivan Božić](https://github.com/ivanbozic) <sub>&#64;ivanbozic</sub> | **15** | 7 | <sub>Zagreb, Croatia</sub> |
+| 768 | [Momir Zmijanac](https://github.com/momo-gg) <sub>&#64;momo-gg</sub> | **15** | 7 | <sub>Zagreb</sub> |
+| 769 | [Igor Bebic](https://github.com/ibebic) <sub>&#64;ibebic</sub> | **15** | 5 | <sub>Split, Croatia</sub> |
+| 770 | [Josip Trupina](https://github.com/jtrupina) <sub>&#64;jtrupina</sub> | **15** | 5 | <sub>Zagreb, Croatia</sub> |
+| 771 | [Pave Aljinović](https://github.com/paljinov) <sub>&#64;paljinov</sub> | **15** | 5 | <sub>Split, Croatia</sub> |
+| 772 | [Matko Medenjak](https://github.com/mmedenjak) <sub>&#64;mmedenjak</sub> | **15** | 4 | <sub>Zagreb, Croatia</sub> |
+| 773 | [Josip Knežević](https://github.com/jknezevic) <sub>&#64;jknezevic</sub> | **15** | 3 | <sub>Croatia</sub> |
+| 774 | [melkior](https://github.com/melkior) <sub>&#64;melkior</sub> | **15** | 3 | <sub>croatia</sub> |
+| 775 | [Bruno Hemar](https://github.com/bhemar) <sub>&#64;bhemar</sub> | **15** | 2 | <sub>Zagreb, Croatia</sub> |
+| 776 | [Josip](https://github.com/jv00) <sub>&#64;jv00</sub> | **15** | 2 | <sub>Croatia</sub> |
+| 777 | [Mario Ancic](https://github.com/9A4AM) <sub>&#64;9A4AM</sub> | **14** | 239 | <sub>Kutina, Croatia</sub> |
+| 778 | [Milan Košir](https://github.com/kosirm) <sub>&#64;kosirm</sub> | **14** | 132 | <sub>Pula, Croatia</sub> |
+| 779 | [Zlatko Anušić](https://github.com/zlanusic) <sub>&#64;zlanusic</sub> | **14** | 98 | <sub>Zagreb</sub> |
+| 780 | [Mario Škrlec](https://github.com/MarioLegenda) <sub>&#64;MarioLegenda</sub> | **14** | 69 | <sub>Croatia</sub> |
+| 781 | [Goran Jurić](https://github.com/gjuric) <sub>&#64;gjuric</sub> | **14** | 60 | <sub>Zagreb, Croatia</sub> |
+| 782 | [Damir Murat](https://github.com/dmurat) <sub>&#64;dmurat</sub> | **14** | 43 | <sub>Croatia</sub> |
+| 783 | [Dean Hudek](https://github.com/deksa89) <sub>&#64;deksa89</sub> | **14** | 40 | <sub>Croatia</sub> |
 | 784 | [Marko Banusic](https://github.com/mbanusic) <sub>&#64;mbanusic</sub> | **14** | 39 | <sub>Zagreb</sub> |
 | 785 | [Ivan Jeržabek](https://github.com/jerzabek) <sub>&#64;jerzabek</sub> | **14** | 33 | <sub>Croatia</sub> |
 | 786 | [Jakša Bašić](https://github.com/jaksa-b) <sub>&#64;jaksa-b</sub> | **14** | 32 | <sub>Zadar, Croatia</sub> |

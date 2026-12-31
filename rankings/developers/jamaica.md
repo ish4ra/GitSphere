@@ -785,7 +785,7 @@
 | 151 | [Sabrina Medwinter](https://github.com/kalecream) <sub>&#64;kalecream</sub> | **11** | 26 | <sub>Kingston, Jamaica</sub> |
 | 152 | [Chennel Williams](https://github.com/chenw-3) <sub>&#64;chenw-3</sub> | **11** | 19 | <sub>Kingston, Jamaica</sub> |
 | 153 | [Daniel Rook](https://github.com/Dev-Rook) <sub>&#64;Dev-Rook</sub> | **11** | 19 | <sub>Jamaica</sub> |
-| 154 | [SHELDON SMALL](https://github.com/sheldon-small) <sub>&#64;sheldon-small</sub> | **11** | 15 | <sub>Jamaica</sub> |
+| 154 | [SHELDON SMALL](https://github.com/sheldon-small) <sub>&#64;sheldon-small</sub> | **11** | 17 | <sub>Jamaica</sub> |
 | 155 | [Dayton Outar](https://github.com/dayton-outar) <sub>&#64;dayton-outar</sub> | **11** | 7 | <sub>Jamaica</sub> |
 | 156 | [Angel Pinnock](https://github.com/AngelArtyz) <sub>&#64;AngelArtyz</sub> | **11** | 4 | <sub>Jamaica</sub> |
 | 157 | [Kemoy79](https://github.com/kemoy79) <sub>&#64;kemoy79</sub> | **11** | 4 | <sub>Jamaica</sub> |

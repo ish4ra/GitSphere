@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 26 followers</sub></td>
+<td><a href="https://github.com/kozetchanny52-gif"><img src="https://avatars.githubusercontent.com/u/265514125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kozetchanny52-gif"><b>KOZE TCHANY</b></a><br><sub>&#64;kozetchanny52-gif · 25 followers</sub></td>
 <td align="right"><b>257</b></td>
 <td align="right">242</td>
 <td align="right">0</td>
@@ -260,7 +260,7 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils · 69 followers</sub></td>
+<td><a href="https://github.com/Ahmadfils"><img src="https://avatars.githubusercontent.com/u/106875358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmadfils"><b>Ahmadfils</b></a><br><sub>&#64;Ahmadfils · 70 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">136</td>
 <td align="right">5</td>
@@ -494,7 +494,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev · 3 followers</sub></td>
+<td><a href="https://github.com/Arnauld-dev"><img src="https://avatars.githubusercontent.com/u/217293924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnauld-dev"><b>Aimé Arnauld IRANKUNDA</b></a><br><sub>&#64;Arnauld-dev · 4 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">61</td>
 <td align="right">0</td>
@@ -1147,9 +1147,9 @@
 | 303 | [&#64;Jedija](https://github.com/Kubwubuntu-Beracca) <sub>&#64;Kubwubuntu-Beracca</sub> | **1** | 0 | 0 | 0 | 0 |
 | 304 | [Mercy Plaisir](https://github.com/mercyplaisir) <sub>&#64;mercyplaisir</sub> | **1** | 0 | 0 | 0 | 0 |
 | 305 | [Niyongabo Bethel](https://github.com/niyobethel) <sub>&#64;niyobethel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Wilfried ARAKAZA](https://github.com/wilfriedpapt89) <sub>&#64;wilfriedpapt89</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [Mados Group](https://github.com/madosgroup) <sub>&#64;madosgroup</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [Darcy Mwuhiro](https://github.com/wawundinyene) <sub>&#64;wawundinyene</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [Mados Group](https://github.com/madosgroup) <sub>&#64;madosgroup</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Darcy Mwuhiro](https://github.com/wawundinyene) <sub>&#64;wawundinyene</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [Wilfried ARAKAZA](https://github.com/wilfriedpapt89) <sub>&#64;wilfriedpapt89</sub> | **1** | 0 | 0 | 0 | 0 |
 | 309 | [Nshombo Matabaro](https://github.com/4thanase) <sub>&#64;4thanase</sub> | **1** | 0 | 0 | 0 | 0 |
 | 310 | [archange](https://github.com/archangeNgabirano) <sub>&#64;archangeNgabirano</sub> | **1** | 0 | 0 | 0 | 0 |
 | 311 | [Ashley KIALA](https://github.com/ashleykiala2-prog) <sub>&#64;ashleykiala2-prog</sub> | **1** | 0 | 0 | 0 | 0 |

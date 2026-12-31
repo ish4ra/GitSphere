@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/vertical-slice-architecture-template"><b>poorna-soysa/vertical-slice-architecture-template</b></a><br><sub>Vertical Slice Architecture Template for .NET 10</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">133</td>
 <td>C#</td>
 </tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">219</td>
+<td align="right"><b>291</b></td>
+<td align="right">226</td>
 <td>—</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;186k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;186k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AR.json">JSON</a>
 
 </div>
 
@@ -892,20 +892,20 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Andrés Nicolás Tonello](https://github.com/andreuscafe) <sub>&#64;andreuscafe</sub> | **168** | 57 | <sub>Buenos Aires, Argentina</sub> |
 | 252 | [Fermin Rodriguez Penelas](https://github.com/ferminrp) <sub>&#64;ferminrp</sub> | **168** | 25 | <sub>Buenos Aires, Argentina</sub> |
-| 253 | [Federico Carles](https://github.com/fedecarles) <sub>&#64;fedecarles</sub> | **167** | 33 | <sub>Buenos Aires</sub> |
-| 254 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **166** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
-| 255 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **166** | 107 | <sub>Argentina - Buenos Aires</sub> |
+| 253 | [Ulises](https://github.com/ulysses-ck) <sub>&#64;ulysses-ck</sub> | **166** | 138 | <sub>Ciudad Autónoma de Buenos Aires…</sub> |
+| 254 | [Federico Carles](https://github.com/fedecarles) <sub>&#64;fedecarles</sub> | **166** | 33 | <sub>Buenos Aires</sub> |
+| 255 | [Angel Daniel Fuentes](https://github.com/cedavilu-web-academy) <sub>&#64;cedavilu-web-academy</sub> | **165** | 107 | <sub>Argentina - Buenos Aires</sub> |
 | 256 | [Arthur ITurres](https://github.com/ITurres) <sub>&#64;ITurres</sub> | **165** | 73 | <sub>Cordoba - Argentina</sub> |
 | 257 | [Caos binario](https://github.com/caosbinario) <sub>&#64;caosbinario</sub> | **164** | 10 | <sub>Buenos Aires, Argentina</sub> |
-| 258 | [Javier Balonga (MetalitoDev)](https://github.com/JavierBalonga) <sub>&#64;JavierBalonga</sub> | **163** | 37 | <sub>Buenos Aires - Argentina</sub> |
-| 259 | [Raul E. Lopez Briega](https://github.com/relopezbriega) <sub>&#64;relopezbriega</sub> | **163** | 12 | <sub>Buenos Aires, Argentina</sub> |
-| 260 | [Emmanuel R.](https://github.com/Emmanuel-Rojas) <sub>&#64;Emmanuel-Rojas</sub> | **163** | 4 | <sub>Paraná, Entre Ríos, Argentina</sub> |
+| 258 | [Emmanuel R.](https://github.com/Emmanuel-Rojas) <sub>&#64;Emmanuel-Rojas</sub> | **164** | 4 | <sub>Paraná, Entre Ríos, Argentina</sub> |
+| 259 | [Javier Balonga (MetalitoDev)](https://github.com/JavierBalonga) <sub>&#64;JavierBalonga</sub> | **163** | 37 | <sub>Buenos Aires - Argentina</sub> |
+| 260 | [Raul E. Lopez Briega](https://github.com/relopezbriega) <sub>&#64;relopezbriega</sub> | **163** | 12 | <sub>Buenos Aires, Argentina</sub> |
 | 261 | [Matias Vallejos](https://github.com/mativallej) <sub>&#64;mativallej</sub> | **162** | 32 | <sub>Argentina</sub> |
 | 262 | [Ramiro Olivencia](https://github.com/rolivencia) <sub>&#64;rolivencia</sub> | **162** | 31 | <sub>Santa Fe de la Vera Cruz, Argen…</sub> |
-| 263 | [ꔫㅤㅤׄㅤㅤノㅤㅤ 13 : 13 ୧](https://github.com/spawnlovrr) <sub>&#64;spawnlovrr</sub> | **162** | 1 | <sub>◞◟ I&#39;m from Argentina, Spanish…</sub> |
+| 263 | [DaniLlano](https://github.com/DaniLlano) <sub>&#64;DaniLlano</sub> | **161** | 20 | <sub>Buenos Aires, Argentina</sub> |
 | 264 | [Martín Lucas Golini](https://github.com/SpartanJ) <sub>&#64;SpartanJ</sub> | **161** | 20 | <sub>Argentina</sub> |
-| 265 | [DaniLlano](https://github.com/DaniLlano) <sub>&#64;DaniLlano</sub> | **161** | 19 | <sub>Buenos Aires, Argentina</sub> |
-| 266 | [Ignacio Amatt](https://github.com/nachoamatt) <sub>&#64;nachoamatt</sub> | **161** | 13 | <sub>Buenos Aires</sub> |
+| 265 | [Ignacio Amatt](https://github.com/nachoamatt) <sub>&#64;nachoamatt</sub> | **161** | 13 | <sub>Buenos Aires</sub> |
+| 266 | [ꔫㅤㅤׄㅤㅤノㅤㅤ 13 : 13 ୧](https://github.com/spawnlovrr) <sub>&#64;spawnlovrr</sub> | **161** | 1 | <sub>◞◟ I&#39;m from Argentina, Spanish…</sub> |
 | 267 | [Jordan Iralde](https://github.com/Jordan-Iralde) <sub>&#64;Jordan-Iralde</sub> | **160** | 28 | <sub>Cordoba, Argentina</sub> |
 | 268 | [Nicolás Díaz](https://github.com/N1CKWEB) <sub>&#64;N1CKWEB</sub> | **160** | 28 | <sub>Mendoza/Argentina</sub> |
 | 269 | [Lucas Zarandón](https://github.com/lucaszhh) <sub>&#64;lucaszhh</sub> | **160** | 12 | <sub>Mendoza, Argentina</sub> |
@@ -1680,7 +1680,7 @@
 | CABA | 7 | ▏ | #129 <a href="https://github.com/azhernan">&#64;azhernan</a> |
 | Capital Federal | 6 | ▏ | #58 <a href="https://github.com/jorgeucano">&#64;jorgeucano</a> |
 | Tandil | 5 | ▏ | #31 <a href="https://github.com/fedebayer">&#64;fedebayer</a> |
-| Paraná | 4 | ▏ | #260 <a href="https://github.com/Emmanuel-Rojas">&#64;Emmanuel-Rojas</a> |
+| Paraná | 4 | ▏ | #258 <a href="https://github.com/Emmanuel-Rojas">&#64;Emmanuel-Rojas</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

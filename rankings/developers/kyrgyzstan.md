@@ -1419,8 +1419,8 @@
 | 761 | [Alibek Altynbek uulu](https://github.com/a1i6ek) <sub>&#64;a1i6ek</sub> | **7** | 38 | <sub>Bishkek</sub> |
 | 762 | [Beku001](https://github.com/nurgazievbekbolsun) <sub>&#64;nurgazievbekbolsun</sub> | **7** | 38 | <sub>Bishkek</sub> |
 | 763 | [Rinat](https://github.com/Rinat2023) <sub>&#64;Rinat2023</sub> | **7** | 38 | <sub>Kyrgyzstan</sub> |
-| 764 | [Deni Hero](https://github.com/denihero) <sub>&#64;denihero</sub> | **7** | 37 | <sub>Kyrgystan,Bishkek</sub> |
-| 765 | [rustambekovaa](https://github.com/rustambekovaa) <sub>&#64;rustambekovaa</sub> | **7** | 36 | <sub>Kyrgyzstan</sub> |
+| 764 | [rustambekovaa](https://github.com/rustambekovaa) <sub>&#64;rustambekovaa</sub> | **7** | 38 | <sub>Kyrgyzstan</sub> |
+| 765 | [Deni Hero](https://github.com/denihero) <sub>&#64;denihero</sub> | **7** | 37 | <sub>Kyrgystan,Bishkek</sub> |
 | 766 | [Ainur](https://github.com/ainurabek) <sub>&#64;ainurabek</sub> | **7** | 35 | <sub>Kyrgyzstan</sub> |
 | 767 | [Dan Metille](https://github.com/dan-metille) <sub>&#64;dan-metille</sub> | **7** | 35 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 768 | [Emil](https://github.com/nurbekovemil) <sub>&#64;nurbekovemil</sub> | **7** | 35 | <sub>Kyrgyzstan bishkek</sub> |

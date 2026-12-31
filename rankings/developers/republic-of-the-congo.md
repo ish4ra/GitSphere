@@ -1134,9 +1134,9 @@
 | 492 | [Pierrot Bokolo](https://github.com/pbokolo) <sub>&#64;pbokolo</sub> | **0** | 16 | <sub>Beni, Congo DR</sub> |
 | 493 | [Aimbng](https://github.com/Aimbng) <sub>&#64;Aimbng</sub> | **0** | 15 | <sub>Goma, D.R. Congo</sub> |
 | 494 | [chance](https://github.com/chance20) <sub>&#64;chance20</sub> | **0** | 15 | <sub>Congo</sub> |
-| 495 | [Eusebio Ngoy](https://github.com/eusebiongoy) <sub>&#64;eusebiongoy</sub> | **0** | 15 | <sub>D.R,Congo</sub> |
-| 496 | [BITOYA BEDEL](https://github.com/BitoyaSteve) <sub>&#64;BitoyaSteve</sub> | **0** | 14 | <sub>Brazzaville, Congo</sub> |
-| 497 | [Server Gold](https://github.com/Christ-Mayala) <sub>&#64;Christ-Mayala</sub> | **0** | 14 | <sub>Brazzaville</sub> |
+| 495 | [Server Gold](https://github.com/Christ-Mayala) <sub>&#64;Christ-Mayala</sub> | **0** | 15 | <sub>Brazzaville</sub> |
+| 496 | [Eusebio Ngoy](https://github.com/eusebiongoy) <sub>&#64;eusebiongoy</sub> | **0** | 15 | <sub>D.R,Congo</sub> |
+| 497 | [BITOYA BEDEL](https://github.com/BitoyaSteve) <sub>&#64;BitoyaSteve</sub> | **0** | 14 | <sub>Brazzaville, Congo</sub> |
 | 498 | [Fabrice Iragi](https://github.com/FabriceIRAGI) <sub>&#64;FabriceIRAGI</sub> | **0** | 14 | <sub>Congo (République démocratique…</sub> |
 | 499 | [Tharcisse Ilunga](https://github.com/ithacy86) <sub>&#64;ithacy86</sub> | **0** | 14 | <sub>Mbujimayi,Democratic Republic o…</sub> |
 | 500 | [Dulcinée Nelchela Mfourga](https://github.com/Mystoche) <sub>&#64;Mystoche</sub> | **0** | 14 | <sub>Brazzavile (Congo)</sub> |

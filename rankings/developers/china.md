@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ruanyf"><img src="https://avatars.githubusercontent.com/u/905434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a><br><sub>&#64;ruanyf</sub></td>
-<td align="right"><b>88,297</b></td>
+<td align="right"><b>88,298</b></td>
 <td align="right">80</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/phodal"><img src="https://avatars.githubusercontent.com/u/472311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phodal"><b>Fengda Huang</b></a><br><sub>&#64;phodal</sub></td>
-<td align="right"><b>20,870</b></td>
+<td align="right"><b>20,871</b></td>
 <td align="right">399</td>
 <td><sub>Hangzhou, China</sub></td>
 </tr>
@@ -753,7 +753,7 @@
 | 119 | [chyyuu](https://github.com/chyyuu) <sub>&#64;chyyuu</sub> | **4,421** | 403 | <sub>Beijing, China</sub> |
 | 120 | [染陌同学](https://github.com/answershuto) <sub>&#64;answershuto</sub> | **4,392** | 30 | <sub>HangZhou, China</sub> |
 | 121 | [Yiyu He](https://github.com/dead-horse) <sub>&#64;dead-horse</sub> | **4,384** | 126 | <sub>Hangzhou, China</sub> |
-| 122 | [Sukka](https://github.com/SukkaW) <sub>&#64;SukkaW</sub> | **4,363** | 384 | <sub>City of Science which may or ma…</sub> |
+| 122 | [Sukka](https://github.com/SukkaW) <sub>&#64;SukkaW</sub> | **4,364** | 384 | <sub>City of Science which may or ma…</sub> |
 | 123 | [BySocket](https://github.com/JeffLi1993) <sub>&#64;JeffLi1993</sub> | **4,345** | 89 | <sub>HangZhou, China</sub> |
 | 124 | [HuKai](https://github.com/kesenhoo) <sub>&#64;kesenhoo</sub> | **4,332** | 22 | <sub>Shanghai , China</sub> |
 | 125 | [longpanda](https://github.com/ventoy) <sub>&#64;ventoy</sub> | **4,273** | 24 | <sub>China</sub> |
@@ -1041,9 +1041,9 @@
 | 399 | [优秀的大鹏](https://github.com/guanpengchn) <sub>&#64;guanpengchn</sub> | **1,655** | 23 | <sub>深圳市</sub> |
 | 400 | [Yang Hui](https://github.com/kyze8439690) <sub>&#64;kyze8439690</sub> | **1,650** | 71 | <sub>Guangzhou China</sub> |
 | 401 | [jiayongliang](https://github.com/anbgsl1110) <sub>&#64;anbgsl1110</sub> | **1,650** | 35 | <sub>Hangzhou, China</sub> |
-| 402 | [Yuliang Xiu](https://github.com/YuliangXiu) <sub>&#64;YuliangXiu</sub> | **1,638** | 89 | <sub>Hangzhou</sub> |
-| 403 | [iOSRE](https://github.com/iosre) <sub>&#64;iosre</sub> | **1,638** | 18 | <sub>China</sub> |
-| 404 | [t8y2](https://github.com/t8y2) <sub>&#64;t8y2</sub> | **1,636** | 60 | <sub>China</sub> |
+| 402 | [t8y2](https://github.com/t8y2) <sub>&#64;t8y2</sub> | **1,640** | 60 | <sub>China</sub> |
+| 403 | [Yuliang Xiu](https://github.com/YuliangXiu) <sub>&#64;YuliangXiu</sub> | **1,638** | 89 | <sub>Hangzhou</sub> |
+| 404 | [iOSRE](https://github.com/iosre) <sub>&#64;iosre</sub> | **1,638** | 18 | <sub>China</sub> |
 | 405 | [Kenshin Wang](https://github.com/Kenshin) <sub>&#64;Kenshin</sub> | **1,635** | 45 | <sub>China</sub> |
 | 406 | [xingshaocheng](https://github.com/xingshaocheng) <sub>&#64;xingshaocheng</sub> | **1,633** | 20 | <sub>Beijing</sub> |
 | 407 | [404notfound](https://github.com/404notf0und) <sub>&#64;404notf0und</sub> | **1,631** | 26 | <sub>Hangzhou,China</sub> |
@@ -1155,7 +1155,7 @@
 | 505 | [music-video-guide](https://github.com/zhanxiaokai) <sub>&#64;zhanxiaokai</sub> | **1,384** | 22 | <sub>Beijing China</sub> |
 | 506 | [netxfly](https://github.com/netxfly) <sub>&#64;netxfly</sub> | **1,381** | 25 | <sub>beijing</sub> |
 | 507 | [EspressifApp](https://github.com/EspressifApp) <sub>&#64;EspressifApp</sub> | **1,380** | 24 | <sub>Shanghai, China</sub> |
-| 508 | [Conners Hua](https://github.com/ConnersHua) <sub>&#64;ConnersHua</sub> | **1,377** | 9 | <sub>China</sub> |
+| 508 | [Conners Hua](https://github.com/ConnersHua) <sub>&#64;ConnersHua</sub> | **1,378** | 9 | <sub>China</sub> |
 | 509 | [roseduan](https://github.com/roseduan) <sub>&#64;roseduan</sub> | **1,374** | 57 | <sub>Beijing, China</sub> |
 | 510 | [YunYang1994](https://github.com/YunYang1994) <sub>&#64;YunYang1994</sub> | **1,374** | 11 | <sub>GuangZhou, China</sub> |
 | 511 | [visiky](https://github.com/visiky) <sub>&#64;visiky</sub> | **1,373** | 71 | <sub>Hangzhou(杭州) -&gt; Shenzhen (深圳)</sub> |
@@ -1171,7 +1171,7 @@
 | 521 | [吴多益](https://github.com/nwind) <sub>&#64;nwind</sub> | **1,345** | 28 | <sub>Beijing</sub> |
 | 522 | [咖啡伴侣](https://github.com/YueChan) <sub>&#64;YueChan</sub> | **1,345** | 4 | <sub>Peking</sub> |
 | 523 | [梁飞](https://github.com/liangfei0201) <sub>&#64;liangfei0201</sub> | **1,345** | 2 | <sub>Hangzhou, China</sub> |
-| 524 | [YuKongA](https://github.com/YuKongA) <sub>&#64;YuKongA</sub> | **1,342** | 68 | <sub>China</sub> |
+| 524 | [YuKongA](https://github.com/YuKongA) <sub>&#64;YuKongA</sub> | **1,343** | 68 | <sub>China</sub> |
 | 525 | [Dongdong Tian](https://github.com/seisman) <sub>&#64;seisman</sub> | **1,340** | 37 | <sub>Wuhan, China</sub> |
 | 526 | [GoSSIP&#64;SJTU](https://github.com/GoSSIP-SJTU) <sub>&#64;GoSSIP-SJTU</sub> | **1,335** | 11 | <sub>Shanghai, China</sub> |
 | 527 | [coderyi](https://github.com/coderyi) <sub>&#64;coderyi</sub> | **1,333** | 57 | <sub>Hangzhou, China</sub> |
@@ -1526,7 +1526,7 @@
 | 868 | [Jehoshaphat Tse](https://github.com/tsejx) <sub>&#64;tsejx</sub> | **885** | 61 | <sub>Guangzhou China</sub> |
 | 869 | [阿宝哥](https://github.com/semlinker) <sub>&#64;semlinker</sub> | **885** | 24 | <sub>Fujian/Xiamen</sub> |
 | 870 | [SatanWoo](https://github.com/SatanWoo) <sub>&#64;SatanWoo</sub> | **884** | 77 | <sub>Hangzhou</sub> |
-| 871 | [Tengchao Lv](https://github.com/Dod-o) <sub>&#64;Dod-o</sub> | **882** | 16 | <sub>China</sub> |
+| 871 | [Tengchao Lv](https://github.com/Dod-o) <sub>&#64;Dod-o</sub> | **881** | 16 | <sub>China</sub> |
 | 872 | [OrangeX4](https://github.com/OrangeX4) <sub>&#64;OrangeX4</sub> | **878** | 104 | <sub>China</sub> |
 | 873 | [cpselvis](https://github.com/cpselvis) <sub>&#64;cpselvis</sub> | **878** | 51 | <sub>Shenzhen, China</sub> |
 | 874 | [Kun Ren](https://github.com/renkun-ken) <sub>&#64;renkun-ken</sub> | **877** | 128 | <sub>Shanghai, China</sub> |

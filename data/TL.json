@@ -5,7 +5,7 @@
 "country": {"code":"TL","name":"Timor-Leste","slug":"timor-leste"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":77,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":10,"terms":49,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNzE4Nzk4MzE=","name":"Private-Nuclei-Templates","nameWithOwner":"Akokonunes/Private-Nuclei-Templates","url":"https://github.com/Akokonunes/Private-Nuclei-Templates","description":null,"stars":181,"forks":48,"primaryLanguage":null,"license":null,"createdAt":"2021-05-29T04:30:57Z","pushedAt":"2025-11-20T02:19:51Z","archived":false,"owner":{"login":"Akokonunes","name":"Roberto Nunes","type":"User","url":"https://github.com/Akokonunes","location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-31"},
   {"rank":2,"id":"R_kgDORnkR3g","name":"linux-ricing-dotfiles","nameWithOwner":"Noro18/linux-ricing-dotfiles","url":"https://github.com/Noro18/linux-ricing-dotfiles","description":null,"stars":91,"forks":2,"primaryLanguage":"CSS","license":null,"createdAt":"2026-03-15T11:40:17Z","pushedAt":"2026-10-06T06:01:31Z","archived":false,"owner":{"login":"Noro18","name":"Ezequiel Vieira Gonzaga Macedo","type":"User","url":"https://github.com/Noro18","location":"Timor Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-28"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOU0WgMg","name":"Eduka-Desktop","nameWithOwner":"hugomonizdorego/Eduka-Desktop","url":"https://github.com/hugomonizdorego/Eduka-Desktop","description":null,"stars":1,"forks":0,"primaryLanguage":"CSS","license":null,"createdAt":"2026-09-30T05:35:15Z","pushedAt":"2026-12-20T11:37:23Z","archived":false,"owner":{"login":"hugomonizdorego","name":"Hugo Moniz do Rego","type":"User","url":"https://github.com/hugomonizdorego","location":"Timor - Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOU04PDg","name":"Eduka-Konekta","nameWithOwner":"hugomonizdorego/Eduka-Konekta","url":"https://github.com/hugomonizdorego/Eduka-Konekta","description":null,"stars":1,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-09-30T10:41:19Z","pushedAt":"2026-11-03T05:42:25Z","archived":false,"owner":{"login":"hugomonizdorego","name":"Hugo Moniz do Rego","type":"User","url":"https://github.com/hugomonizdorego","location":"Timor - Leste","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "597ceb3bdbccdc2a",
-"updatedAt": "2026-12-31T20:51:27.915Z",
+"contentHash": "859b215c1a6dabc8",
+"updatedAt": "2026-12-31T23:02:43.877Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-31T20:51:27.915Z"
+"generatedAt": "2026-12-31T23:02:43.877Z"
 }

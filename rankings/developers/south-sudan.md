@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 393</sub> | <a href="../contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 396</sub> | <a href="../contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>393</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>396</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SS.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–393
+### Ranks 101–396
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–393</b></summary>
+<summary><b>Ranks 251–396</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -913,126 +913,129 @@
 | 271 | [MOH-RSS](https://github.com/MOH-RSS) <sub>&#64;MOH-RSS</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
 | 272 | [Mori Ladu](https://github.com/moriladu) <sub>&#64;moriladu</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
 | 273 | [Moses Mandela](https://github.com/Mosesmandela) <sub>&#64;Mosesmandela</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 274 | [Mubarak Nasta](https://github.com/MubarakNasta) <sub>&#64;MubarakNasta</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 275 | [Nasmadine](https://github.com/Nasmadein56) <sub>&#64;Nasmadein56</sub> | **0** | 1 | <sub>Malakal</sub> |
-| 276 | [NileGo Deliveries](https://github.com/nilegodeliveries) <sub>&#64;nilegodeliveries</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 277 | [olDBoYeCh032111S](https://github.com/olDBoYeCh032111S) <sub>&#64;olDBoYeCh032111S</sub> | **0** | 1 | <sub>Creator, south sudan</sub> |
-| 278 | [Lokiru Simon Naluk Peter](https://github.com/oneduk) <sub>&#64;oneduk</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 279 | [Peace Awareness Initiative](https://github.com/peaceawarnessinitiative-cmd) <sub>&#64;peaceawarnessinitiative-cmd</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 280 | [SpyLion](https://github.com/PicoboLtnexUS) <sub>&#64;PicoboLtnexUS</sub> | **0** | 1 | <sub>Savior, south sudan</sub> |
-| 281 | [Raila Akur](https://github.com/raila21) <sub>&#64;raila21</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 282 | [Reeng David Akech Anyieth](https://github.com/Reengakech) <sub>&#64;Reengakech</sub> | **0** | 1 | <sub>Juba ,South Sudan</sub> |
-| 283 | [ReverXOfficial](https://github.com/ReverXOfficial) <sub>&#64;ReverXOfficial</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 284 | [RocKY-STArlIGHT21](https://github.com/RocKY-STArlIGHT21) <sub>&#64;RocKY-STArlIGHT21</sub> | **0** | 1 | <sub>Cosmo, south sudan</sub> |
-| 285 | [Gurush Ketir](https://github.com/romeostm6-pixel) <sub>&#64;romeostm6-pixel</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 286 | [Jumaine R](https://github.com/Rumonsuk) <sub>&#64;Rumonsuk</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 287 | [Salva Mawut](https://github.com/salvamawut9-afk) <sub>&#64;salvamawut9-afk</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 288 | [Samuel Wei Gai](https://github.com/samuel-wei-gai) <sub>&#64;samuel-wei-gai</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 289 | [Santino Anei Malong](https://github.com/santinoaneimalong) <sub>&#64;santinoaneimalong</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 290 | [Sapano115](https://github.com/sapano115) <sub>&#64;sapano115</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 291 | [Dhiaukuei M. Tethii](https://github.com/seyyed211) <sub>&#64;seyyed211</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 292 | [Snowhvh2](https://github.com/Snowhvh2) <sub>&#64;Snowhvh2</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 293 | [Ajak David](https://github.com/StoryCashFlow) <sub>&#64;StoryCashFlow</sub> | **0** | 1 | <sub>South sudan</sub> |
-| 294 | [TeamNamedFinger](https://github.com/TeamNamedFinger) <sub>&#64;TeamNamedFinger</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 295 | [Terrah211](https://github.com/Terrah211) <sub>&#64;Terrah211</sub> | **0** | 1 | <sub>Juba, south sudan</sub> |
-| 296 | [Tung-Wal-14](https://github.com/Tung-Wal-14) <sub>&#64;Tung-Wal-14</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 297 | [Mayom-Aguek](https://github.com/Uojprojects) <sub>&#64;Uojprojects</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 298 | [vapehead](https://github.com/vapehead) <sub>&#64;vapehead</sub> | **0** | 1 | <sub>Internet/Unity</sub> |
-| 299 | [Victor Bol Dau](https://github.com/VictorBolDau) <sub>&#64;VictorBolDau</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 300 | [VILMONster](https://github.com/vilmon6916) <sub>&#64;vilmon6916</sub> | **0** | 1 | <sub>South Sudan juba</sub> |
-| 301 | [TechCaptain](https://github.com/VoIDdRiftTiDE) <sub>&#64;VoIDdRiftTiDE</sub> | **0** | 1 | <sub>Coder, South Sudan</sub> |
-| 302 | [William Jal Kuong](https://github.com/Williamjal855) <sub>&#64;Williamjal855</sub> | **0** | 1 | <sub>Unity State, South Sudan</sub> |
-| 303 | [Williams Pachuol](https://github.com/williamspachuol-tech) <sub>&#64;williamspachuol-tech</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 304 | [xiotechofficial](https://github.com/xiotechofficial) <sub>&#64;xiotechofficial</sub> | **0** | 1 | <sub>South Sudan</sub> |
-| 305 | [Yai Deng Agoot](https://github.com/Yai-Michael) <sub>&#64;Yai-Michael</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 306 | [Yulilogy](https://github.com/yelmanutaguek) <sub>&#64;yelmanutaguek</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 307 | [Yohanis Riek](https://github.com/yohanisriek) <sub>&#64;yohanisriek</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
-| 308 | [211 Apps](https://github.com/211Apps) <sub>&#64;211Apps</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 309 | [Chandit Box](https://github.com/252555) <sub>&#64;252555</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 310 | [Deng](https://github.com/26-5-1998) <sub>&#64;26-5-1998</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 311 | [Abdo \F](https://github.com/AbdoRubo) <sub>&#64;AbdoRubo</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 312 | [Achuil William](https://github.com/achuilwillaim123dau-create) <sub>&#64;achuilwillaim123dau-create</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 313 | [Adullis](https://github.com/Adullis) <sub>&#64;Adullis</sub> | **0** | 0 | <sub>south sudan</sub> |
-| 314 | [Eshkol](https://github.com/Akol211) <sub>&#64;Akol211</sub> | **0** | 0 | <sub>south sudan</sub> |
-| 315 | [Alan Service](https://github.com/Alan-Service) <sub>&#64;Alan-Service</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 316 | [Anthony Mitebie John Taratizio](https://github.com/anthomite875-ops) <sub>&#64;anthomite875-ops</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 317 | [&#64;apxlab](https://github.com/apxlab) <sub>&#64;apxlab</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 318 | [Johnathianmichael](https://github.com/Athian14) <sub>&#64;Athian14</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 319 | [Yugu Agustino](https://github.com/AyEndoz) <sub>&#64;AyEndoz</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 320 | [Baiconnect Data &amp; Analytics](https://github.com/baiconnectAnalytics) <sub>&#64;baiconnectAnalytics</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 321 | [Barnabas Reech Wol Thiik](https://github.com/BarnabasR) <sub>&#64;BarnabasR</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 322 | [Bill-Fred](https://github.com/Bill-Fred) <sub>&#64;Bill-Fred</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 323 | [Gabriel Bol Mawien](https://github.com/Bol-Mawien) <sub>&#64;Bol-Mawien</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 324 | [Chidi Enechuku](https://github.com/cenechuku) <sub>&#64;cenechuku</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 325 | [clj20xx](https://github.com/clj20xx) <sub>&#64;clj20xx</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 326 | [Emmanuel](https://github.com/codemani28) <sub>&#64;codemani28</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 327 | [CzechArtSoft](https://github.com/CzechArtSoft) <sub>&#64;CzechArtSoft</sub> | **0** | 0 | <sub>Unity</sub> |
-| 328 | [David Deng Chol Aruai](https://github.com/daviddengchol) <sub>&#64;daviddengchol</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 329 | [Deng Goc](https://github.com/denggoc) <sub>&#64;denggoc</sub> | **0** | 0 | <sub>South sudan</sub> |
-| 330 | [Deng Kuur Nhial](https://github.com/DengKuur) <sub>&#64;DengKuur</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 331 | [Diney Gatkuoth](https://github.com/DineyGatkuoth) <sub>&#64;DineyGatkuoth</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 332 | [Pajwan james](https://github.com/donp7) <sub>&#64;donp7</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 333 | [dwukropek](https://github.com/dwukropek) <sub>&#64;dwukropek</sub> | **0** | 0 | <sub>Unity</sub> |
-| 334 | [Gano Lual](https://github.com/ganojohn86-oss) <sub>&#64;ganojohn86-oss</sub> | **0** | 0 | <sub>Juba, south sudan</sub> |
-| 335 | [Garang Dut Akol](https://github.com/garangdut257-hue) <sub>&#64;garangdut257-hue</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 336 | [Kornelio Poth](https://github.com/GenKornelio) <sub>&#64;GenKornelio</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 337 | [George Dominic Oboya Ben](https://github.com/geodominiqueobwoya-prog) <sub>&#64;geodominiqueobwoya-prog</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 338 | [Bush Mapouny](https://github.com/George-Bush-mapouny) <sub>&#64;George-Bush-mapouny</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 339 | [GHULAMNABI8088GHULAMNABI](https://github.com/GHULAMNABI8088GHULAMNABI) <sub>&#64;GHULAMNABI8088GHULAMNABI</sub> | **0** | 0 | <sub>Manga mandi</sub> |
-| 340 | [Shadow Angelo Abukeaf](https://github.com/Gitshad) <sub>&#64;Gitshad</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 341 | [Humanity For All Organization](https://github.com/HAOSSD) <sub>&#64;HAOSSD</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 342 | [hawkgamez-sc](https://github.com/hawkgamez-sc) <sub>&#64;hawkgamez-sc</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 343 | [Hold the Child](https://github.com/holdthechild) <sub>&#64;holdthechild</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 344 | [Inkset Foundation](https://github.com/Inkset6) <sub>&#64;Inkset6</sub> | **0** | 0 | <sub>Bor -Jonglei state</sub> |
-| 345 | [James Aleek Majok Ameret](https://github.com/James-Aleek) <sub>&#64;James-Aleek</sub> | **0** | 0 | <sub>Wau, South Sudan</sub> |
-| 346 | [Jimmy](https://github.com/jimmyboii910-art) <sub>&#64;jimmyboii910-art</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 347 | [JOHN-JADA](https://github.com/jjada) <sub>&#64;jjada</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 348 | [Ayuen John Makuei Chiengkhou](https://github.com/JohnAyuen777) <sub>&#64;JohnAyuen777</sub> | **0** | 0 | <sub>Bor, South Sudan</sub> |
-| 349 | [johngarang](https://github.com/johngarang) <sub>&#64;johngarang</sub> | **0** | 0 | <sub>south sudan</sub> |
-| 350 | [Jonnystyles](https://github.com/Jonnystyles) <sub>&#64;Jonnystyles</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 351 | [JOSEPH ALFRED KUTU](https://github.com/Joseph-Alfred-Kutu) <sub>&#64;Joseph-Alfred-Kutu</sub> | **0** | 0 | <sub>JUBA, SOUTH SUDAN</sub> |
-| 352 | [julious mari](https://github.com/Julious2) <sub>&#64;Julious2</sub> | **0** | 0 | <sub>South sudan</sub> |
-| 353 | [khamis Simon](https://github.com/khamisjames98-create) <sub>&#64;khamisjames98-create</sub> | **0** | 0 | <sub>south Sudan</sub> |
-| 354 | [Khor](https://github.com/khorpalboth-cell) <sub>&#64;khorpalboth-cell</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 355 | [kon jurkuch](https://github.com/Konjurkuchchol) <sub>&#64;Konjurkuchchol</sub> | **0** | 0 | <sub>South Sudan juba</sub> |
-| 356 | [Kuotbul](https://github.com/Kuotbul) <sub>&#64;Kuotbul</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 357 | [Lil Meek DC](https://github.com/lilmeekdc) <sub>&#64;lilmeekdc</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 358 | [Lino Manut Mayol Ring Malith](https://github.com/linomanutmayolringmalith12-netizen) <sub>&#64;linomanutmayolringmalith12-netizen</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 359 | [AstroByte](https://github.com/lowkeyfluxkyzyxurddk) <sub>&#64;lowkeyfluxkyzyxurddk</sub> | **0** | 0 | <sub>Forger, south sudan</sub> |
-| 360 | [Mabior](https://github.com/mabiorss) <sub>&#64;mabiorss</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 361 | [Mading Anyieth Mading](https://github.com/MadingAnyiethMading) <sub>&#64;MadingAnyiethMading</sub> | **0** | 0 | <sub>South sudan</sub> |
-| 362 | [Mamdit](https://github.com/Mamdit) <sub>&#64;Mamdit</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 363 | [Mareng Dau](https://github.com/Mareng7) <sub>&#64;Mareng7</sub> | **0** | 0 | <sub>Kapoeta, South Sudan</sub> |
-| 364 | [Martinanhiem](https://github.com/Martinanhiem) <sub>&#64;Martinanhiem</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 365 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **0** | 0 | <sub>جنوب السودان</sub> |
-| 366 | [Mathiang-Mading2022](https://github.com/Mathiang-Mading) <sub>&#64;Mathiang-Mading</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 367 | [Tor Solomon](https://github.com/mayiik) <sub>&#64;mayiik</sub> | **0** | 0 | <sub>Juba, Central Equatoria, South…</sub> |
-| 368 | [Mlewa Hassan](https://github.com/mlewa78) <sub>&#64;mlewa78</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 369 | [Modi](https://github.com/moditongun) <sub>&#64;moditongun</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 370 | [SANTONY](https://github.com/monty2x) <sub>&#64;monty2x</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 371 | [Monybuk Miathiang](https://github.com/Monybuk211) <sub>&#64;Monybuk211</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 372 | [nddenb537rogq6j](https://github.com/nddenb537rogq6j) <sub>&#64;nddenb537rogq6j</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 373 | [Nicole Adhiambo](https://github.com/NicoleAdhiambo) <sub>&#64;NicoleAdhiambo</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 374 | [nyuol](https://github.com/Nyuolal) <sub>&#64;Nyuolal</sub> | **0** | 0 | <sub>South Sudan, Juba, Miasaba</sub> |
-| 375 | [OK GEORGE M](https://github.com/OKGEORGE-SYS) <sub>&#64;OKGEORGE-SYS</sub> | **0** | 0 | <sub>JUBA, SOUTH SUDAN</sub> |
-| 376 | [Pandu Satriya](https://github.com/pandaup5) <sub>&#64;pandaup5</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 377 | [PappaIsaiah&#64;ATS](https://github.com/PappaIsaiah) <sub>&#64;PappaIsaiah</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 378 | [Pieng Bol](https://github.com/pieng-IT) <sub>&#64;pieng-IT</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 379 | [qindrithgo74XEt](https://github.com/qindrithgo74XEt) <sub>&#64;qindrithgo74XEt</sub> | **0** | 0 | <sub>Specter, south sudan</sub> |
-| 380 | [Regional Corporate Technologies](https://github.com/Regional-Corporate-Technologies) <sub>&#64;Regional-Corporate-Technologies</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 381 | [Riak Mawut Angui](https://github.com/Riakmawut) <sub>&#64;Riakmawut</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 382 | [R.jTECH](https://github.com/richard-jacob-alier) <sub>&#64;richard-jacob-alier</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 383 | [Downriz](https://github.com/Shangjub-z) <sub>&#64;Shangjub-z</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 384 | [Shaker](https://github.com/Shekozy) <sub>&#64;Shekozy</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 385 | [South Sudanese Developers](https://github.com/southsudandev) <sub>&#64;southsudandev</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 386 | [South Sudan People&#39;s Defense Force&#39;s](https://github.com/sspdfpaydesk) <sub>&#64;sspdfpaydesk</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 387 | [tommypeter](https://github.com/tommypeter) <sub>&#64;tommypeter</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 388 | [Victor Tabuley Santino](https://github.com/victortabuley-eng) <sub>&#64;victortabuley-eng</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 389 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
-| 390 | [Wogayehu](https://github.com/Wogayehu) <sub>&#64;Wogayehu</sub> | **0** | 0 | <sub>Malakal</sub> |
-| 391 | [Zamba](https://github.com/xamba211) <sub>&#64;xamba211</sub> | **0** | 0 | <sub>south sudan</sub> |
-| 392 | [Jonatan Miazga](https://github.com/xgaldik) <sub>&#64;xgaldik</sub> | **0** | 0 | <sub>South Sudan</sub> |
-| 393 | [Xtion Jerry](https://github.com/XtionJerry405) <sub>&#64;XtionJerry405</sub> | **0** | 0 | <sub>South sudan</sub> |
+| 274 | [Mou malualdit](https://github.com/moumalual537-byte) <sub>&#64;moumalual537-byte</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 275 | [Mubarak Nasta](https://github.com/MubarakNasta) <sub>&#64;MubarakNasta</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 276 | [Nasmadine](https://github.com/Nasmadein56) <sub>&#64;Nasmadein56</sub> | **0** | 1 | <sub>Malakal</sub> |
+| 277 | [NileGo Deliveries](https://github.com/nilegodeliveries) <sub>&#64;nilegodeliveries</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 278 | [olDBoYeCh032111S](https://github.com/olDBoYeCh032111S) <sub>&#64;olDBoYeCh032111S</sub> | **0** | 1 | <sub>Creator, south sudan</sub> |
+| 279 | [Lokiru Simon Naluk Peter](https://github.com/oneduk) <sub>&#64;oneduk</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 280 | [Peace Awareness Initiative](https://github.com/peaceawarnessinitiative-cmd) <sub>&#64;peaceawarnessinitiative-cmd</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 281 | [SpyLion](https://github.com/PicoboLtnexUS) <sub>&#64;PicoboLtnexUS</sub> | **0** | 1 | <sub>Savior, south sudan</sub> |
+| 282 | [Raila Akur](https://github.com/raila21) <sub>&#64;raila21</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 283 | [Reeng David Akech Anyieth](https://github.com/Reengakech) <sub>&#64;Reengakech</sub> | **0** | 1 | <sub>Juba ,South Sudan</sub> |
+| 284 | [ReverXOfficial](https://github.com/ReverXOfficial) <sub>&#64;ReverXOfficial</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 285 | [RocKY-STArlIGHT21](https://github.com/RocKY-STArlIGHT21) <sub>&#64;RocKY-STArlIGHT21</sub> | **0** | 1 | <sub>Cosmo, south sudan</sub> |
+| 286 | [Gurush Ketir](https://github.com/romeostm6-pixel) <sub>&#64;romeostm6-pixel</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 287 | [Jumaine R](https://github.com/Rumonsuk) <sub>&#64;Rumonsuk</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 288 | [Salva Mawut](https://github.com/salvamawut9-afk) <sub>&#64;salvamawut9-afk</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 289 | [Samuel Wei Gai](https://github.com/samuel-wei-gai) <sub>&#64;samuel-wei-gai</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 290 | [Santino Anei Malong](https://github.com/santinoaneimalong) <sub>&#64;santinoaneimalong</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 291 | [Sapano115](https://github.com/sapano115) <sub>&#64;sapano115</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 292 | [Dhiaukuei M. Tethii](https://github.com/seyyed211) <sub>&#64;seyyed211</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 293 | [Snowhvh2](https://github.com/Snowhvh2) <sub>&#64;Snowhvh2</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 294 | [Ajak David](https://github.com/StoryCashFlow) <sub>&#64;StoryCashFlow</sub> | **0** | 1 | <sub>South sudan</sub> |
+| 295 | [TeamNamedFinger](https://github.com/TeamNamedFinger) <sub>&#64;TeamNamedFinger</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 296 | [Terrah211](https://github.com/Terrah211) <sub>&#64;Terrah211</sub> | **0** | 1 | <sub>Juba, south sudan</sub> |
+| 297 | [Tung-Wal-14](https://github.com/Tung-Wal-14) <sub>&#64;Tung-Wal-14</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 298 | [Mayom-Aguek](https://github.com/Uojprojects) <sub>&#64;Uojprojects</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 299 | [vapehead](https://github.com/vapehead) <sub>&#64;vapehead</sub> | **0** | 1 | <sub>Internet/Unity</sub> |
+| 300 | [Victor Bol Dau](https://github.com/VictorBolDau) <sub>&#64;VictorBolDau</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 301 | [VILMONster](https://github.com/vilmon6916) <sub>&#64;vilmon6916</sub> | **0** | 1 | <sub>South Sudan juba</sub> |
+| 302 | [TechCaptain](https://github.com/VoIDdRiftTiDE) <sub>&#64;VoIDdRiftTiDE</sub> | **0** | 1 | <sub>Coder, South Sudan</sub> |
+| 303 | [William Jal Kuong](https://github.com/Williamjal855) <sub>&#64;Williamjal855</sub> | **0** | 1 | <sub>Unity State, South Sudan</sub> |
+| 304 | [Williams Pachuol](https://github.com/williamspachuol-tech) <sub>&#64;williamspachuol-tech</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 305 | [xiotechofficial](https://github.com/xiotechofficial) <sub>&#64;xiotechofficial</sub> | **0** | 1 | <sub>South Sudan</sub> |
+| 306 | [Yai Deng Agoot](https://github.com/Yai-Michael) <sub>&#64;Yai-Michael</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 307 | [Yulilogy](https://github.com/yelmanutaguek) <sub>&#64;yelmanutaguek</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 308 | [Yohanis Riek](https://github.com/yohanisriek) <sub>&#64;yohanisriek</sub> | **0** | 1 | <sub>Juba, South Sudan</sub> |
+| 309 | [DIYORBEK](https://github.com/20071024DIYORBEK) <sub>&#64;20071024DIYORBEK</sub> | **0** | 0 | <sub>Samarqand viloyati Narpay tuman…</sub> |
+| 310 | [211 Apps](https://github.com/211Apps) <sub>&#64;211Apps</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 311 | [Chandit Box](https://github.com/252555) <sub>&#64;252555</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 312 | [Deng](https://github.com/26-5-1998) <sub>&#64;26-5-1998</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 313 | [Abdo \F](https://github.com/AbdoRubo) <sub>&#64;AbdoRubo</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 314 | [Achuil William](https://github.com/achuilwillaim123dau-create) <sub>&#64;achuilwillaim123dau-create</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 315 | [Adullis](https://github.com/Adullis) <sub>&#64;Adullis</sub> | **0** | 0 | <sub>south sudan</sub> |
+| 316 | [Eshkol](https://github.com/Akol211) <sub>&#64;Akol211</sub> | **0** | 0 | <sub>south sudan</sub> |
+| 317 | [Alan Service](https://github.com/Alan-Service) <sub>&#64;Alan-Service</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 318 | [Anthony Mitebie John Taratizio](https://github.com/anthomite875-ops) <sub>&#64;anthomite875-ops</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 319 | [&#64;apxlab](https://github.com/apxlab) <sub>&#64;apxlab</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 320 | [Johnathianmichael](https://github.com/Athian14) <sub>&#64;Athian14</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 321 | [Yugu Agustino](https://github.com/AyEndoz) <sub>&#64;AyEndoz</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 322 | [Baiconnect Data &amp; Analytics](https://github.com/baiconnectAnalytics) <sub>&#64;baiconnectAnalytics</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 323 | [Barnabas Reech Wol Thiik](https://github.com/BarnabasR) <sub>&#64;BarnabasR</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 324 | [Bill-Fred](https://github.com/Bill-Fred) <sub>&#64;Bill-Fred</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 325 | [Gabriel Bol Mawien](https://github.com/Bol-Mawien) <sub>&#64;Bol-Mawien</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 326 | [Chidi Enechuku](https://github.com/cenechuku) <sub>&#64;cenechuku</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 327 | [clj20xx](https://github.com/clj20xx) <sub>&#64;clj20xx</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 328 | [Emmanuel](https://github.com/codemani28) <sub>&#64;codemani28</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 329 | [CzechArtSoft](https://github.com/CzechArtSoft) <sub>&#64;CzechArtSoft</sub> | **0** | 0 | <sub>Unity</sub> |
+| 330 | [David Deng Chol Aruai](https://github.com/daviddengchol) <sub>&#64;daviddengchol</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 331 | [Deng Goc](https://github.com/denggoc) <sub>&#64;denggoc</sub> | **0** | 0 | <sub>South sudan</sub> |
+| 332 | [Deng Kuur Nhial](https://github.com/DengKuur) <sub>&#64;DengKuur</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 333 | [Diney Gatkuoth](https://github.com/DineyGatkuoth) <sub>&#64;DineyGatkuoth</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 334 | [Pajwan james](https://github.com/donp7) <sub>&#64;donp7</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 335 | [dwukropek](https://github.com/dwukropek) <sub>&#64;dwukropek</sub> | **0** | 0 | <sub>Unity</sub> |
+| 336 | [Gano Lual](https://github.com/ganojohn86-oss) <sub>&#64;ganojohn86-oss</sub> | **0** | 0 | <sub>Juba, south sudan</sub> |
+| 337 | [Garang Dut Akol](https://github.com/garangdut257-hue) <sub>&#64;garangdut257-hue</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 338 | [Kornelio Poth](https://github.com/GenKornelio) <sub>&#64;GenKornelio</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 339 | [George Dominic Oboya Ben](https://github.com/geodominiqueobwoya-prog) <sub>&#64;geodominiqueobwoya-prog</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 340 | [Bush Mapouny](https://github.com/George-Bush-mapouny) <sub>&#64;George-Bush-mapouny</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 341 | [GHULAMNABI8088GHULAMNABI](https://github.com/GHULAMNABI8088GHULAMNABI) <sub>&#64;GHULAMNABI8088GHULAMNABI</sub> | **0** | 0 | <sub>Manga mandi</sub> |
+| 342 | [Shadow Angelo Abukeaf](https://github.com/Gitshad) <sub>&#64;Gitshad</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 343 | [Humanity For All Organization](https://github.com/HAOSSD) <sub>&#64;HAOSSD</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 344 | [hawkgamez-sc](https://github.com/hawkgamez-sc) <sub>&#64;hawkgamez-sc</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 345 | [Hold the Child](https://github.com/holdthechild) <sub>&#64;holdthechild</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 346 | [Inkset Foundation](https://github.com/Inkset6) <sub>&#64;Inkset6</sub> | **0** | 0 | <sub>Bor -Jonglei state</sub> |
+| 347 | [James Aleek Majok Ameret](https://github.com/James-Aleek) <sub>&#64;James-Aleek</sub> | **0** | 0 | <sub>Wau, South Sudan</sub> |
+| 348 | [Jimmy](https://github.com/jimmyboii910-art) <sub>&#64;jimmyboii910-art</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 349 | [JOHN-JADA](https://github.com/jjada) <sub>&#64;jjada</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 350 | [Ayuen John Makuei Chiengkhou](https://github.com/JohnAyuen777) <sub>&#64;JohnAyuen777</sub> | **0** | 0 | <sub>Bor, South Sudan</sub> |
+| 351 | [johngarang](https://github.com/johngarang) <sub>&#64;johngarang</sub> | **0** | 0 | <sub>south sudan</sub> |
+| 352 | [Jonnystyles](https://github.com/Jonnystyles) <sub>&#64;Jonnystyles</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 353 | [JOSEPH ALFRED KUTU](https://github.com/Joseph-Alfred-Kutu) <sub>&#64;Joseph-Alfred-Kutu</sub> | **0** | 0 | <sub>JUBA, SOUTH SUDAN</sub> |
+| 354 | [julious mari](https://github.com/Julious2) <sub>&#64;Julious2</sub> | **0** | 0 | <sub>South sudan</sub> |
+| 355 | [khamis Simon](https://github.com/khamisjames98-create) <sub>&#64;khamisjames98-create</sub> | **0** | 0 | <sub>south Sudan</sub> |
+| 356 | [Khor](https://github.com/khorpalboth-cell) <sub>&#64;khorpalboth-cell</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 357 | [kon jurkuch](https://github.com/Konjurkuchchol) <sub>&#64;Konjurkuchchol</sub> | **0** | 0 | <sub>South Sudan juba</sub> |
+| 358 | [Kuotbul](https://github.com/Kuotbul) <sub>&#64;Kuotbul</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 359 | [Lil Meek DC](https://github.com/lilmeekdc) <sub>&#64;lilmeekdc</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 360 | [Lino Manut Mayol Ring Malith](https://github.com/linomanutmayolringmalith12-netizen) <sub>&#64;linomanutmayolringmalith12-netizen</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 361 | [AstroByte](https://github.com/lowkeyfluxkyzyxurddk) <sub>&#64;lowkeyfluxkyzyxurddk</sub> | **0** | 0 | <sub>Forger, south sudan</sub> |
+| 362 | [Mabior](https://github.com/mabiorss) <sub>&#64;mabiorss</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 363 | [Mading Anyieth Mading](https://github.com/MadingAnyiethMading) <sub>&#64;MadingAnyiethMading</sub> | **0** | 0 | <sub>South sudan</sub> |
+| 364 | [Mamdit](https://github.com/Mamdit) <sub>&#64;Mamdit</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 365 | [Mareng Dau](https://github.com/Mareng7) <sub>&#64;Mareng7</sub> | **0** | 0 | <sub>Kapoeta, South Sudan</sub> |
+| 366 | [Marhababookings-hub](https://github.com/marhababookings-hub) <sub>&#64;marhababookings-hub</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 367 | [Martinanhiem](https://github.com/Martinanhiem) <sub>&#64;Martinanhiem</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 368 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **0** | 0 | <sub>جنوب السودان</sub> |
+| 369 | [Mathiang-Mading2022](https://github.com/Mathiang-Mading) <sub>&#64;Mathiang-Mading</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 370 | [Tor Solomon](https://github.com/mayiik) <sub>&#64;mayiik</sub> | **0** | 0 | <sub>Juba, Central Equatoria, South…</sub> |
+| 371 | [Mlewa Hassan](https://github.com/mlewa78) <sub>&#64;mlewa78</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 372 | [Modi](https://github.com/moditongun) <sub>&#64;moditongun</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 373 | [SANTONY](https://github.com/monty2x) <sub>&#64;monty2x</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 374 | [Monybuk Miathiang](https://github.com/Monybuk211) <sub>&#64;Monybuk211</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 375 | [nddenb537rogq6j](https://github.com/nddenb537rogq6j) <sub>&#64;nddenb537rogq6j</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 376 | [Nicole Adhiambo](https://github.com/NicoleAdhiambo) <sub>&#64;NicoleAdhiambo</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 377 | [nyuol](https://github.com/Nyuolal) <sub>&#64;Nyuolal</sub> | **0** | 0 | <sub>South Sudan, Juba, Miasaba</sub> |
+| 378 | [OK GEORGE M](https://github.com/OKGEORGE-SYS) <sub>&#64;OKGEORGE-SYS</sub> | **0** | 0 | <sub>JUBA, SOUTH SUDAN</sub> |
+| 379 | [Pandu Satriya](https://github.com/pandaup5) <sub>&#64;pandaup5</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 380 | [PappaIsaiah&#64;ATS](https://github.com/PappaIsaiah) <sub>&#64;PappaIsaiah</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 381 | [Pieng Bol](https://github.com/pieng-IT) <sub>&#64;pieng-IT</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 382 | [qindrithgo74XEt](https://github.com/qindrithgo74XEt) <sub>&#64;qindrithgo74XEt</sub> | **0** | 0 | <sub>Specter, south sudan</sub> |
+| 383 | [Regional Corporate Technologies](https://github.com/Regional-Corporate-Technologies) <sub>&#64;Regional-Corporate-Technologies</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 384 | [Riak Mawut Angui](https://github.com/Riakmawut) <sub>&#64;Riakmawut</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 385 | [R.jTECH](https://github.com/richard-jacob-alier) <sub>&#64;richard-jacob-alier</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 386 | [Downriz](https://github.com/Shangjub-z) <sub>&#64;Shangjub-z</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 387 | [Shaker](https://github.com/Shekozy) <sub>&#64;Shekozy</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 388 | [South Sudanese Developers](https://github.com/southsudandev) <sub>&#64;southsudandev</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 389 | [South Sudan People&#39;s Defense Force&#39;s](https://github.com/sspdfpaydesk) <sub>&#64;sspdfpaydesk</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 390 | [tommypeter](https://github.com/tommypeter) <sub>&#64;tommypeter</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 391 | [Victor Tabuley Santino](https://github.com/victortabuley-eng) <sub>&#64;victortabuley-eng</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 392 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **0** | 0 | <sub>Juba, South Sudan</sub> |
+| 393 | [Wogayehu](https://github.com/Wogayehu) <sub>&#64;Wogayehu</sub> | **0** | 0 | <sub>Malakal</sub> |
+| 394 | [Zamba](https://github.com/xamba211) <sub>&#64;xamba211</sub> | **0** | 0 | <sub>south sudan</sub> |
+| 395 | [Jonatan Miazga](https://github.com/xgaldik) <sub>&#64;xgaldik</sub> | **0** | 0 | <sub>South Sudan</sub> |
+| 396 | [Xtion Jerry](https://github.com/XtionJerry405) <sub>&#64;XtionJerry405</sub> | **0** | 0 | <sub>South sudan</sub> |
 
 </details>
 
@@ -1043,7 +1046,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Juba | 151 | ████████ | #2 <a href="https://github.com/Maiz27">&#64;Maiz27</a> |
+| Juba | 153 | ████████ | #2 <a href="https://github.com/Maiz27">&#64;Maiz27</a> |
 | Unity | 6 | ▍ | #6 <a href="https://github.com/cmd2001">&#64;cmd2001</a> |
 | South Sudan juba | 4 | ▎ | #72 <a href="https://github.com/dakdiu">&#64;dakdiu</a> |
 
@@ -1056,7 +1059,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 393 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 396 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

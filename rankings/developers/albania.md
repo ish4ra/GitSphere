@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td><sub>Planet</sub></td>
 </tr>
 <tr>
@@ -778,8 +778,8 @@
 | 144 | [Vasjan Çupri](https://github.com/v4sj4n) <sub>&#64;v4sj4n</sub> | **18** | 77 | <sub>Tirana, Albania</sub> |
 | 145 | [Fabricio P.](https://github.com/fabricio-p) <sub>&#64;fabricio-p</sub> | **18** | 45 | <sub>Albania</sub> |
 | 146 | [Arsi Hoxha](https://github.com/ArsiHoxha) <sub>&#64;ArsiHoxha</sub> | **18** | 36 | <sub>Durres Albania</sub> |
-| 147 | [Silver Lila](https://github.com/silverlila) <sub>&#64;silverlila</sub> | **18** | 17 | <sub>Tirane Albania</sub> |
-| 148 | [Edison Neza](https://github.com/edisonneza) <sub>&#64;edisonneza</sub> | **18** | 16 | <sub>Durres, Albania</sub> |
+| 147 | [Edison Neza](https://github.com/edisonneza) <sub>&#64;edisonneza</sub> | **18** | 17 | <sub>Durres, Albania</sub> |
+| 148 | [Silver Lila](https://github.com/silverlila) <sub>&#64;silverlila</sub> | **18** | 17 | <sub>Tirane Albania</sub> |
 | 149 | [Çlirim Furriku](https://github.com/clirimfurriku) <sub>&#64;clirimfurriku</sub> | **18** | 14 | <sub>Albania</sub> |
 | 150 | [Eugen](https://github.com/geni94) <sub>&#64;geni94</sub> | **18** | 13 | <sub>Tirana, Albania</sub> |
 | 151 | [Algent Albrahimi](https://github.com/algent-al) <sub>&#64;algent-al</sub> | **18** | 11 | <sub>Durres, Albania</sub> |
@@ -849,8 +849,8 @@
 | 215 | [Dmytro Kovalenko](https://github.com/geekylthyosaur) <sub>&#64;geekylthyosaur</sub> | **12** | 17 | <sub>Tiranë, Albania</sub> |
 | 216 | [Keltin Mesonjesi](https://github.com/keltinMesonjesi) <sub>&#64;keltinMesonjesi</sub> | **12** | 17 | <sub>Tirana, Albania</sub> |
 | 217 | [Marsel Beqiri](https://github.com/marselbeqiri) <sub>&#64;marselbeqiri</sub> | **12** | 16 | <sub>TIrana, Albania</sub> |
-| 218 | [Alvi Dervishaj](https://github.com/AlviDervishaj) <sub>&#64;AlviDervishaj</sub> | **12** | 14 | <sub>Albania - Tirana</sub> |
-| 219 | [Orald Hysaj](https://github.com/oraldo666) <sub>&#64;oraldo666</sub> | **12** | 14 | <sub>Tirana, Albania</sub> |
+| 218 | [Orald Hysaj](https://github.com/oraldo666) <sub>&#64;oraldo666</sub> | **12** | 14 | <sub>Tirana, Albania</sub> |
+| 219 | [Alvi Dervishaj](https://github.com/AlviDervishaj) <sub>&#64;AlviDervishaj</sub> | **12** | 13 | <sub>Albania - Tirana</sub> |
 | 220 | [Joni Seraj](https://github.com/Joni1695) <sub>&#64;Joni1695</sub> | **12** | 12 | <sub>Tirane, Albania</sub> |
 | 221 | [Elian Ibaj](https://github.com/microbouji) <sub>&#64;microbouji</sub> | **12** | 12 | <sub>Albania</sub> |
 | 222 | [Fjorela Veliu](https://github.com/FjorelaV) <sub>&#64;FjorelaV</sub> | **12** | 9 | <sub>Tirana</sub> |

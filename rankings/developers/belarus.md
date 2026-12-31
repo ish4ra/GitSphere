@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;65k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;65k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BY.json">JSON</a>
 
 </div>
 
@@ -869,9 +869,9 @@
 | 235 | [Alexsandr](https://github.com/sa111zar) <sub>&#64;sa111zar</sub> | **30** | 2 | <sub>Minsk</sub> |
 | 236 | [Leanid Chaika](https://github.com/leanid) <sub>&#64;leanid</sub> | **29** | 123 | <sub>Minsk</sub> |
 | 237 | [Alexander Belov](https://github.com/AlexBelov) <sub>&#64;AlexBelov</sub> | **29** | 68 | <sub>Belarus, Minsk</sub> |
-| 238 | [Konstantin Tomashevich](https://github.com/KonstantinTomashevich) <sub>&#64;KonstantinTomashevich</sub> | **29** | 46 | <sub>Belarus, Minsk</sub> |
-| 239 | [Yan Takushevich](https://github.com/yantakus) <sub>&#64;yantakus</sub> | **29** | 46 | <sub>Minsk, Belarus</sub> |
-| 240 | [егор двач](https://github.com/neverlane) <sub>&#64;neverlane</sub> | **29** | 45 | <sub>Belarus</sub> |
+| 238 | [егор двач](https://github.com/neverlane) <sub>&#64;neverlane</sub> | **29** | 47 | <sub>Belarus</sub> |
+| 239 | [Konstantin Tomashevich](https://github.com/KonstantinTomashevich) <sub>&#64;KonstantinTomashevich</sub> | **29** | 46 | <sub>Belarus, Minsk</sub> |
+| 240 | [Yan Takushevich](https://github.com/yantakus) <sub>&#64;yantakus</sub> | **29** | 46 | <sub>Minsk, Belarus</sub> |
 | 241 | [Sasha Yakovtseva](https://github.com/sashayakovtseva) <sub>&#64;sashayakovtseva</sub> | **29** | 37 | <sub>Minsk</sub> |
 | 242 | [plgdhd](https://github.com/Plgdhd) <sub>&#64;Plgdhd</sub> | **29** | 32 | <sub>Minsk</sub> |
 | 243 | [Maksim Stashkevich](https://github.com/MakStashkevich) <sub>&#64;MakStashkevich</sub> | **29** | 26 | <sub>Belarus, Minsk</sub> |

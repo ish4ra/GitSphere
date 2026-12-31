@@ -28,7 +28,7 @@
   {"rank":19,"id":"MDQ6VXNlcjgyMzAzMTAy","login":"AAVVIronAlex","name":"Alex","url":"https://github.com/AAVVIronAlex","avatarUrl":"https://avatars.githubusercontent.com/u/82303102?s=80&v=4","followers":14,"publicRepos":20,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":20,"id":"MDQ6VXNlcjM2MDM3OTY=","login":"co-stig","name":"Constantine","url":"https://github.com/co-stig","avatarUrl":"https://avatars.githubusercontent.com/u/3603796?s=80&v=4","followers":13,"publicRepos":20,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":21,"id":"U_kgDOB4abWQ","login":"coachklng12","name":null,"url":"https://github.com/coachklng12","avatarUrl":"https://avatars.githubusercontent.com/u/126262105?s=80&v=4","followers":13,"publicRepos":7,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":22,"id":"MDQ6VXNlcjE1Njc0NjE5","login":"mortii","name":null,"url":"https://github.com/mortii","avatarUrl":"https://avatars.githubusercontent.com/u/15674619?s=80&v=4","followers":13,"publicRepos":5,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":22,"id":"MDQ6VXNlcjE1Njc0NjE5","login":"mortii","name":null,"url":"https://github.com/mortii","avatarUrl":"https://avatars.githubusercontent.com/u/15674619?s=80&v=4","followers":13,"publicRepos":5,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":23,"id":"MDQ6VXNlcjI4OTg4NTQ5","login":"loko06320","name":null,"url":"https://github.com/loko06320","avatarUrl":"https://avatars.githubusercontent.com/u/28988549?s=80&v=4","followers":12,"publicRepos":13,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":24,"id":"MDQ6VXNlcjQzMjMzNzc3","login":"JohannWojciech","name":"JohannWojciech","url":"https://github.com/JohannWojciech","avatarUrl":"https://avatars.githubusercontent.com/u/43233777?s=80&v=4","followers":11,"publicRepos":40,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":25,"id":"MDQ6VXNlcjc0OTMxODE0","login":"agrosjean","name":"Alexandre Grosjean","url":"https://github.com/agrosjean","avatarUrl":"https://avatars.githubusercontent.com/u/74931814?s=80&v=4","followers":10,"publicRepos":136,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -402,8 +402,8 @@
   {"rank":393,"id":"MDQ6VXNlcjI0OTQ1NjMz","login":"zagof","name":null,"url":"https://github.com/zagof","avatarUrl":"https://avatars.githubusercontent.com/u/24945633?s=80&v=4","followers":0,"publicRepos":0,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":394,"id":"U_kgDODMotOw","login":"Zecimia","name":"ZECIMIA","url":"https://github.com/Zecimia","avatarUrl":"https://avatars.githubusercontent.com/u/214576443?s=80&v=4","followers":0,"publicRepos":0,"location":"MONACO","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "ca1f13bff8a5459b",
-"updatedAt": "2026-12-31T19:24:08.553Z",
+"contentHash": "8120981ea5faba94",
+"updatedAt": "2026-12-31T23:02:43.877Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2026-12-31T19:24:08.553Z"
+"generatedAt": "2026-12-31T23:02:43.877Z"
 }

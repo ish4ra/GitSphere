@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/evgeniy-dammer"><img src="https://avatars.githubusercontent.com/u/57175456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgeniy-dammer"><b>Evgeniy Dammer</b></a><br><sub>&#64;evgeniy-dammer</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">46</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
@@ -1209,10 +1209,10 @@
 | 559 | [Seyitnur Atayew](https://github.com/Seyitnur) <sub>&#64;Seyitnur</sub> | **0** | 8 | <sub>Turkmenistan</sub> |
 | 560 | [blockchampions](https://github.com/blockchampions) <sub>&#64;blockchampions</sub> | **0** | 7 | <sub>Turkmenistan (TM)</sub> |
 | 561 | [Sherzod](https://github.com/sher-develop) <sub>&#64;sher-develop</sub> | **0** | 7 | <sub>Turkmenistan</sub> |
-| 562 | [Berdymyrat Ovezmyradov](https://github.com/berdymurad) <sub>&#64;berdymurad</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
-| 563 | [safe](https://github.com/safeswing) <sub>&#64;safeswing</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
-| 564 | [Suleyman](https://github.com/shayitjanov) <sub>&#64;shayitjanov</sub> | **0** | 6 | <sub>Turkmenistan, Dashoguz city, St…</sub> |
-| 565 | [Abdyrahman Döwletgulyýew](https://github.com/Abdyrahmandeveloper) <sub>&#64;Abdyrahmandeveloper</sub> | **0** | 5 | <sub>Ashgabat, Turkmenistan</sub> |
+| 562 | [Abdyrahman Döwletgulyýew](https://github.com/Abdyrahmandeveloper) <sub>&#64;Abdyrahmandeveloper</sub> | **0** | 6 | <sub>Ashgabat, Turkmenistan</sub> |
+| 563 | [Berdymyrat Ovezmyradov](https://github.com/berdymurad) <sub>&#64;berdymurad</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
+| 564 | [safe](https://github.com/safeswing) <sub>&#64;safeswing</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
+| 565 | [Suleyman](https://github.com/shayitjanov) <sub>&#64;shayitjanov</sub> | **0** | 6 | <sub>Turkmenistan, Dashoguz city, St…</sub> |
 | 566 | [Ashir Mallick](https://github.com/ashyrr07) <sub>&#64;ashyrr07</sub> | **0** | 5 | <sub>Ashgabat</sub> |
 | 567 | [Begench Charyyew](https://github.com/BegenchCharyyew) <sub>&#64;BegenchCharyyew</sub> | **0** | 5 | <sub>Turkmenistan, Mary city</sub> |
 | 568 | [Cyber X](https://github.com/CyberX1775) <sub>&#64;CyberX1775</sub> | **0** | 5 | <sub>Ashgabat</sub> |

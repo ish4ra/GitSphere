@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/telly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telly/FloatingAction"><b>telly/FloatingAction</b></a><br><sub>A basic implementation of Floating Action pattern</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">40</td>
 <td>Java</td>
 </tr>

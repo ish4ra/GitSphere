@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/0x92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x92/G.A.T.E-Research"><b>0x92/G.A.T.E-Research</b></a><br><sub>a research study dedicated about the G.A.T.E program and its occult connections</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">10</td>
 <td>HTML</td>
 </tr>
@@ -747,7 +747,7 @@
 | Ruby | 3 | █▉ | 1.4k | #17 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 356 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
-| HTML | 2 | █▎ | 297 | #69 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
+| HTML | 2 | █▎ | 298 | #69 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 322 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |

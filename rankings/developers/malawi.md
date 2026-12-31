@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/KentChunga"><img src="https://avatars.githubusercontent.com/u/76561724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentChunga"><b>Phil</b></a><br><sub>&#64;KentChunga</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">11</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/JimmyXtesla"><img src="https://avatars.githubusercontent.com/u/152719966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyXtesla"><b>Jimmy Banda</b></a><br><sub>&#64;JimmyXtesla</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">41</td>
 <td><sub>Blantyre, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/KentChunga"><img src="https://avatars.githubusercontent.com/u/76561724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KentChunga"><b>Phil</b></a><br><sub>&#64;KentChunga</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">11</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

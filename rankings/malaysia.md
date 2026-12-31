@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/kitloong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kitloong/json-server-vercel"><b>kitloong/json-server-vercel</b></a><br><sub>Deploy JSON Server to Vercel</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">765</td>
+<td align="right">764</td>
 <td>JavaScript</td>
 </tr>
 <tr>

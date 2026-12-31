@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
 
 </div>
 
@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/Max-Oliver"><img src="https://avatars.githubusercontent.com/u/37275050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max-Oliver"><b>Maximiliano Olivero</b></a><br><sub>&#64;Max-Oliver</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">46</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/leog"><img src="https://avatars.githubusercontent.com/u/467258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leog"><b>Leo Giovanetti</b></a><br><sub>&#64;leog</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">126</td>
 <td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/Max-Oliver"><img src="https://avatars.githubusercontent.com/u/37275050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Max-Oliver"><b>Maximiliano Olivero</b></a><br><sub>&#64;Max-Oliver</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">46</td>
-<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>

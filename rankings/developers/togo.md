@@ -740,7 +740,7 @@
 | 106 | [jean de dieu](https://github.com/johnOfGod33) <sub>&#64;johnOfGod33</sub> | **15** | 45 | <sub>Togo</sub> |
 | 107 | [ᴀʙᴅᴏᴜ-ᴊᴀʙᴀʀ MIKAILOU](https://github.com/Abdou-Jabar) <sub>&#64;Abdou-Jabar</sub> | **15** | 19 | <sub>Togo</sub> |
 | 108 | [Moukitat LASSISI](https://github.com/Moukitat) <sub>&#64;Moukitat</sub> | **15** | 18 | <sub>Lomé,Togo</sub> |
-| 109 | [Ørémus](https://github.com/oremuskog) <sub>&#64;oremuskog</sub> | **15** | 17 | <sub>Togo</sub> |
+| 109 | [Ørémus](https://github.com/oremuskog) <sub>&#64;oremuskog</sub> | **15** | 18 | <sub>Togo</sub> |
 | 110 | [Kenneth](https://github.com/knlb00) <sub>&#64;knlb00</sub> | **15** | 1 | <sub>Lomé</sub> |
 | 111 | [Taas S. Ekpaye](https://github.com/woueziou) <sub>&#64;woueziou</sub> | **14** | 76 | <sub>Lomé</sub> |
 | 112 | [Samtou](https://github.com/AssekoudaSamtou) <sub>&#64;AssekoudaSamtou</sub> | **14** | 73 | <sub>Lomé TOGO</sub> |

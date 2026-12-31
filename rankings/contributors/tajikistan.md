@@ -1221,34 +1221,34 @@
 | 377 | [Sovereign](https://github.com/soveregn67) <sub>&#64;soveregn67</sub> | **14** | 9 | 0 | 0 | 0 |
 | 378 | [Gholibjon](https://github.com/GholibjonMadiyarov) <sub>&#64;GholibjonMadiyarov</sub> | **13** | 13 | 0 | 0 | 0 |
 | 379 | [Madina](https://github.com/madina-92) <sub>&#64;madina-92</sub> | **13** | 13 | 0 | 0 | 0 |
-| 380 | [Am&#95;29&#95;08](https://github.com/muhammad918270070-wq) <sub>&#64;muhammad918270070-wq</sub> | **13** | 11 | 0 | 0 | 0 |
-| 381 | [Nazarali Hojizoda](https://github.com/nazarali-h) <sub>&#64;nazarali-h</sub> | **13** | 11 | 0 | 0 | 0 |
-| 382 | [fn-devX](https://github.com/fn-devX) <sub>&#64;fn-devX</sub> | **13** | 10 | 0 | 0 | 0 |
-| 383 | [MR&#95;SHER](https://github.com/MrSherJp) <sub>&#64;MrSherJp</sub> | **13** | 10 | 0 | 0 | 0 |
-| 384 | [La Liza](https://github.com/La-Liza) <sub>&#64;La-Liza</sub> | **13** | 9 | 0 | 0 | 0 |
-| 385 | [Loiq Amonbekov](https://github.com/levilq) <sub>&#64;levilq</sub> | **13** | 9 | 4 | 0 | 0 |
-| 386 | [Omina Olimova](https://github.com/ominaolimova) <sub>&#64;ominaolimova</sub> | **13** | 9 | 1 | 0 | 0 |
-| 387 | [Ruhullo Ruhullo](https://github.com/ruhullo94) <sub>&#64;ruhullo94</sub> | **13** | 8 | 0 | 0 | 0 |
-| 388 | [RahimovAbdurahmon](https://github.com/RahimovAbdurahmon) <sub>&#64;RahimovAbdurahmon</sub> | **13** | 6 | 0 | 0 | 0 |
-| 389 | [Mehrubon](https://github.com/Sekaiichi) <sub>&#64;Sekaiichi</sub> | **13** | 5 | 6 | 0 | 0 |
-| 390 | [Nozim](https://github.com/noz1m) <sub>&#64;noz1m</sub> | **13** | 5 | 0 | 0 | 0 |
-| 391 | [Aisha Madalieva](https://github.com/aishamadalieva) <sub>&#64;aishamadalieva</sub> | **12** | 10 | 0 | 0 | 0 |
-| 392 | [Firdavs Fozilov](https://github.com/f1rdavsi) <sub>&#64;f1rdavsi</sub> | **12** | 9 | 0 | 0 | 0 |
-| 393 | [Mustafoshoh](https://github.com/Mustafo-Full-Stack) <sub>&#64;Mustafo-Full-Stack</sub> | **12** | 9 | 0 | 0 | 0 |
-| 394 | [Shahboz Shodiev](https://github.com/ShahbozHalim) <sub>&#64;ShahbozHalim</sub> | **12** | 8 | 3 | 0 | 0 |
-| 395 | [David](https://github.com/Dovudshoh) <sub>&#64;Dovudshoh</sub> | **12** | 8 | 0 | 0 | 0 |
-| 396 | [mengxing](https://github.com/Masuer-mengxing) <sub>&#64;Masuer-mengxing</sub> | **12** | 8 | 0 | 0 | 0 |
-| 397 | [Firdavs](https://github.com/rabievff) <sub>&#64;rabievff</sub> | **12** | 8 | 1 | 0 | 0 |
-| 398 | [Eraj](https://github.com/akhmetov-eraj) <sub>&#64;akhmetov-eraj</sub> | **12** | 7 | 0 | 0 | 0 |
-| 399 | [Ikbol](https://github.com/IkbolNazarov) <sub>&#64;IkbolNazarov</sub> | **11** | 11 | 0 | 0 | 0 |
-| 400 | [Jasur Abduvohidov](https://github.com/jabduvohidov) <sub>&#64;jabduvohidov</sub> | **11** | 10 | 0 | 0 | 0 |
-| 401 | [Jaha&#95;Dev](https://github.com/kenjaevjahongir05-ui) <sub>&#64;kenjaevjahongir05-ui</sub> | **11** | 10 | 0 | 0 | 0 |
-| 402 | [Doniyor Niazov](https://github.com/doniyorniazov) <sub>&#64;doniyorniazov</sub> | **11** | 8 | 0 | 0 | 0 |
-| 403 | [Masrur](https://github.com/masrur-qr) <sub>&#64;masrur-qr</sub> | **11** | 8 | 0 | 0 | 0 |
-| 404 | [Malika Sharifova](https://github.com/proggirl) <sub>&#64;proggirl</sub> | **11** | 8 | 0 | 0 | 0 |
-| 405 | [Ilya Fedeev](https://github.com/ifedeev) <sub>&#64;ifedeev</sub> | **11** | 3 | 1 | 1 | 1 |
-| 406 | [Amirjon Rakhimov](https://github.com/amirjonr) <sub>&#64;amirjonr</sub> | **11** | 0 | 10 | 1 | 0 |
-| 407 | [Faridun Saidov](https://github.com/fsaidov11) <sub>&#64;fsaidov11</sub> | **10** | 9 | 0 | 0 | 0 |
+| 380 | [Faridun Saidov](https://github.com/fsaidov11) <sub>&#64;fsaidov11</sub> | **13** | 12 | 0 | 0 | 0 |
+| 381 | [Am&#95;29&#95;08](https://github.com/muhammad918270070-wq) <sub>&#64;muhammad918270070-wq</sub> | **13** | 11 | 0 | 0 | 0 |
+| 382 | [Nazarali Hojizoda](https://github.com/nazarali-h) <sub>&#64;nazarali-h</sub> | **13** | 11 | 0 | 0 | 0 |
+| 383 | [fn-devX](https://github.com/fn-devX) <sub>&#64;fn-devX</sub> | **13** | 10 | 0 | 0 | 0 |
+| 384 | [MR&#95;SHER](https://github.com/MrSherJp) <sub>&#64;MrSherJp</sub> | **13** | 10 | 0 | 0 | 0 |
+| 385 | [La Liza](https://github.com/La-Liza) <sub>&#64;La-Liza</sub> | **13** | 9 | 0 | 0 | 0 |
+| 386 | [Loiq Amonbekov](https://github.com/levilq) <sub>&#64;levilq</sub> | **13** | 9 | 4 | 0 | 0 |
+| 387 | [Omina Olimova](https://github.com/ominaolimova) <sub>&#64;ominaolimova</sub> | **13** | 9 | 1 | 0 | 0 |
+| 388 | [Ruhullo Ruhullo](https://github.com/ruhullo94) <sub>&#64;ruhullo94</sub> | **13** | 8 | 0 | 0 | 0 |
+| 389 | [RahimovAbdurahmon](https://github.com/RahimovAbdurahmon) <sub>&#64;RahimovAbdurahmon</sub> | **13** | 6 | 0 | 0 | 0 |
+| 390 | [Mehrubon](https://github.com/Sekaiichi) <sub>&#64;Sekaiichi</sub> | **13** | 5 | 6 | 0 | 0 |
+| 391 | [Nozim](https://github.com/noz1m) <sub>&#64;noz1m</sub> | **13** | 5 | 0 | 0 | 0 |
+| 392 | [Aisha Madalieva](https://github.com/aishamadalieva) <sub>&#64;aishamadalieva</sub> | **12** | 10 | 0 | 0 | 0 |
+| 393 | [Firdavs Fozilov](https://github.com/f1rdavsi) <sub>&#64;f1rdavsi</sub> | **12** | 9 | 0 | 0 | 0 |
+| 394 | [Mustafoshoh](https://github.com/Mustafo-Full-Stack) <sub>&#64;Mustafo-Full-Stack</sub> | **12** | 9 | 0 | 0 | 0 |
+| 395 | [Shahboz Shodiev](https://github.com/ShahbozHalim) <sub>&#64;ShahbozHalim</sub> | **12** | 8 | 3 | 0 | 0 |
+| 396 | [David](https://github.com/Dovudshoh) <sub>&#64;Dovudshoh</sub> | **12** | 8 | 0 | 0 | 0 |
+| 397 | [mengxing](https://github.com/Masuer-mengxing) <sub>&#64;Masuer-mengxing</sub> | **12** | 8 | 0 | 0 | 0 |
+| 398 | [Firdavs](https://github.com/rabievff) <sub>&#64;rabievff</sub> | **12** | 8 | 1 | 0 | 0 |
+| 399 | [Eraj](https://github.com/akhmetov-eraj) <sub>&#64;akhmetov-eraj</sub> | **12** | 7 | 0 | 0 | 0 |
+| 400 | [Ikbol](https://github.com/IkbolNazarov) <sub>&#64;IkbolNazarov</sub> | **11** | 11 | 0 | 0 | 0 |
+| 401 | [Jasur Abduvohidov](https://github.com/jabduvohidov) <sub>&#64;jabduvohidov</sub> | **11** | 10 | 0 | 0 | 0 |
+| 402 | [Jaha&#95;Dev](https://github.com/kenjaevjahongir05-ui) <sub>&#64;kenjaevjahongir05-ui</sub> | **11** | 10 | 0 | 0 | 0 |
+| 403 | [Doniyor Niazov](https://github.com/doniyorniazov) <sub>&#64;doniyorniazov</sub> | **11** | 8 | 0 | 0 | 0 |
+| 404 | [Masrur](https://github.com/masrur-qr) <sub>&#64;masrur-qr</sub> | **11** | 8 | 0 | 0 | 0 |
+| 405 | [Malika Sharifova](https://github.com/proggirl) <sub>&#64;proggirl</sub> | **11** | 8 | 0 | 0 | 0 |
+| 406 | [Ilya Fedeev](https://github.com/ifedeev) <sub>&#64;ifedeev</sub> | **11** | 3 | 1 | 1 | 1 |
+| 407 | [Amirjon Rakhimov](https://github.com/amirjonr) <sub>&#64;amirjonr</sub> | **11** | 0 | 10 | 1 | 0 |
 | 408 | [Karomatullo Hayoev](https://github.com/yahya-tj) <sub>&#64;yahya-tj</sub> | **10** | 8 | 0 | 0 | 0 |
 | 409 | [Abdufatokh Saidov](https://github.com/AbuSM) <sub>&#64;AbuSM</sub> | **10** | 8 | 2 | 0 | 0 |
 | 410 | [Shuhrat](https://github.com/MahmadizodaShuhrat) <sub>&#64;MahmadizodaShuhrat</sub> | **10** | 8 | 0 | 0 | 0 |
@@ -1274,74 +1274,74 @@
 | 430 | [akramjon](https://github.com/akram620) <sub>&#64;akram620</sub> | **8** | 7 | 0 | 0 | 0 |
 | 431 | [Firdavs](https://github.com/firdavskurbonov) <sub>&#64;firdavskurbonov</sub> | **8** | 7 | 0 | 0 | 0 |
 | 432 | [Khurshed](https://github.com/khurshedgulov) <sub>&#64;khurshedgulov</sub> | **8** | 6 | 0 | 0 | 0 |
-| 433 | [Naimjon](https://github.com/Naimjonsky) <sub>&#64;Naimjonsky</sub> | **8** | 6 | 1 | 0 | 0 |
-| 434 | [Elaheh Nazari &#124; AI Artist](https://github.com/double-click70) <sub>&#64;double-click70</sub> | **8** | 6 | 0 | 0 | 0 |
-| 435 | [Parvizjon Hasanov](https://github.com/parvizjon-hasanov) <sub>&#64;parvizjon-hasanov</sub> | **8** | 6 | 0 | 0 | 0 |
-| 436 | [Jahonigr](https://github.com/rrjahongir) <sub>&#64;rrjahongir</sub> | **8** | 6 | 0 | 0 | 0 |
-| 437 | [Sayod Eronshozoda](https://github.com/Eronshozoda) <sub>&#64;Eronshozoda</sub> | **8** | 5 | 0 | 0 | 0 |
-| 438 | [sadriddin-dev](https://github.com/nodirovsadriddin086-lab) <sub>&#64;nodirovsadriddin086-lab</sub> | **8** | 5 | 0 | 0 | 0 |
-| 439 | [Nasrulloh](https://github.com/Nasrulloh-b) <sub>&#64;Nasrulloh-b</sub> | **8** | 5 | 0 | 0 | 0 |
-| 440 | [OLIMJON](https://github.com/zokirovolim92-stack) <sub>&#64;zokirovolim92-stack</sub> | **8** | 5 | 0 | 0 | 0 |
-| 441 | [Kurbon](https://github.com/KurbonIsmailov92) <sub>&#64;KurbonIsmailov92</sub> | **8** | 4 | 1 | 0 | 0 |
-| 442 | [Firuz Shirinov](https://github.com/FiruzShirinov) <sub>&#64;FiruzShirinov</sub> | **8** | 4 | 0 | 0 | 0 |
-| 443 | [Khamza N.](https://github.com/khamzanabiev) <sub>&#64;khamzanabiev</sub> | **8** | 4 | 0 | 0 | 0 |
-| 444 | [Malika Bobokalonova](https://github.com/bobokalonovamalika17-boop) <sub>&#64;bobokalonovamalika17-boop</sub> | **8** | 4 | 0 | 0 | 0 |
-| 445 | [Огабек Баротов](https://github.com/ogabek0201) <sub>&#64;ogabek0201</sub> | **8** | 3 | 5 | 0 | 0 |
-| 446 | [Mehrafruz](https://github.com/Mehrafruz) <sub>&#64;Mehrafruz</sub> | **8** | 3 | 0 | 0 | 0 |
-| 447 | [Jacob Akhmedov](https://github.com/Jacobamv) <sub>&#64;Jacobamv</sub> | **7** | 7 | 0 | 0 | 0 |
-| 448 | [Umedzhon Izbasarov](https://github.com/umedsondoniyor) <sub>&#64;umedsondoniyor</sub> | **7** | 7 | 0 | 0 | 0 |
-| 449 | [pirzodah](https://github.com/pirzodah) <sub>&#64;pirzodah</sub> | **7** | 7 | 0 | 0 | 0 |
-| 450 | [Olimjon](https://github.com/TajievOlimjon) <sub>&#64;TajievOlimjon</sub> | **7** | 6 | 1 | 0 | 0 |
-| 451 | [Islom Nuridinov](https://github.com/islom-din) <sub>&#64;islom-din</sub> | **7** | 6 | 0 | 0 | 0 |
-| 452 | [Solizoda](https://github.com/BahodurSolizoda) <sub>&#64;BahodurSolizoda</sub> | **7** | 6 | 0 | 0 | 0 |
-| 453 | [Amal Gabrelian](https://github.com/a-gabrelian) <sub>&#64;a-gabrelian</sub> | **7** | 6 | 0 | 0 | 0 |
-| 454 | [Ahrorjon](https://github.com/ahrorhaidarov) <sub>&#64;ahrorhaidarov</sub> | **7** | 5 | 0 | 0 | 0 |
-| 455 | [Jovid Aminov](https://github.com/jaminzoda) <sub>&#64;jaminzoda</sub> | **7** | 5 | 1 | 0 | 1 |
-| 456 | [Субҳилло Раҳимиён](https://github.com/mahfuzzod) <sub>&#64;mahfuzzod</sub> | **7** | 5 | 0 | 0 | 0 |
-| 457 | [X.Y](https://github.com/Abdulaz1z-Avezov) <sub>&#64;Abdulaz1z-Avezov</sub> | **7** | 5 | 0 | 0 | 0 |
-| 458 | [ShujaDev1](https://github.com/ShujaDev1) <sub>&#64;ShujaDev1</sub> | **7** | 5 | 0 | 0 | 0 |
-| 459 | [Malik](https://github.com/melikmalik888-ux) <sub>&#64;melikmalik888-ux</sub> | **7** | 4 | 0 | 0 | 0 |
-| 460 | [Abdulhaq Nazarov](https://github.com/Nazzarovv) <sub>&#64;Nazzarovv</sub> | **7** | 4 | 0 | 0 | 0 |
-| 461 | [Samizode](https://github.com/ssamizode-ai) <sub>&#64;ssamizode-ai</sub> | **7** | 4 | 0 | 0 | 0 |
-| 462 | [Nematov Muhammadjon](https://github.com/SMILE-NM) <sub>&#64;SMILE-NM</sub> | **7** | 3 | 1 | 0 | 0 |
-| 463 | [Kuzibaev Muhammad](https://github.com/Islomzoda) <sub>&#64;Islomzoda</sub> | **7** | 3 | 2 | 0 | 0 |
-| 464 | [Muhammad Salimov](https://github.com/Salimofff) <sub>&#64;Salimofff</sub> | **7** | 3 | 0 | 0 | 0 |
-| 465 | [Sherzod K.](https://github.com/sherzod-kodirov) <sub>&#64;sherzod-kodirov</sub> | **7** | 3 | 0 | 0 | 0 |
-| 466 | [Umar](https://github.com/umar-backend-tjk) <sub>&#64;umar-backend-tjk</sub> | **6** | 5 | 0 | 0 | 0 |
-| 467 | [Sabzali Sabzov](https://github.com/sabzalisabzov) <sub>&#64;sabzalisabzov</sub> | **6** | 5 | 0 | 0 | 0 |
-| 468 | [OskarIT](https://github.com/MirsaidovUmed) <sub>&#64;MirsaidovUmed</sub> | **6** | 4 | 0 | 0 | 0 |
-| 469 | [Murtazoev Alijon](https://github.com/Murtazoev) <sub>&#64;Murtazoev</sub> | **6** | 4 | 0 | 0 | 0 |
-| 470 | [Sabriddin](https://github.com/sabriddin04) <sub>&#64;sabriddin04</sub> | **6** | 4 | 0 | 0 | 0 |
-| 471 | [Nuriddin](https://github.com/NuriddinJamshed) <sub>&#64;NuriddinJamshed</sub> | **6** | 4 | 0 | 0 | 0 |
-| 472 | [Abdizayi](https://github.com/Abdizayi) <sub>&#64;Abdizayi</sub> | **6** | 4 | 0 | 0 | 0 |
-| 473 | [Fopen](https://github.com/Fopen1) <sub>&#64;Fopen1</sub> | **6** | 4 | 0 | 0 | 0 |
-| 474 | [Husenzoda Orifkhon](https://github.com/OrifKhan) <sub>&#64;OrifKhan</sub> | **6** | 3 | 0 | 0 | 0 |
-| 475 | [Вафоев Мухаммадчон Умедчонович](https://github.com/Muhammad-developer) <sub>&#64;Muhammad-developer</sub> | **6** | 3 | 0 | 0 | 0 |
-| 476 | [Shukurzoda Saidmehroj](https://github.com/SaidMehroj) <sub>&#64;SaidMehroj</sub> | **6** | 2 | 2 | 1 | 1 |
-| 477 | [Suhrob](https://github.com/SuhrobJumaev) <sub>&#64;SuhrobJumaev</sub> | **6** | 2 | 2 | 0 | 0 |
-| 478 | [Evgenii Adamov](https://github.com/evadamov) <sub>&#64;evadamov</sub> | **6** | 2 | 0 | 0 | 0 |
-| 479 | [https://somoni-cert.github.io](https://github.com/musarasulzada-blip) <sub>&#64;musarasulzada-blip</sub> | **6** | 2 | 0 | 0 | 0 |
-| 480 | [Abubakr Juraev](https://github.com/Abubakr7) <sub>&#64;Abubakr7</sub> | **6** | 1 | 2 | 0 | 0 |
-| 481 | [Ravshan Yuldashev](https://github.com/rorua) <sub>&#64;rorua</sub> | **6** | 1 | 4 | 0 | 0 |
-| 482 | [Narzullozoda Sakhijon](https://github.com/aud1t) <sub>&#64;aud1t</sub> | **6** | 0 | 5 | 0 | 0 |
-| 483 | [Husniddin](https://github.com/abdukholiqovhusniddin) <sub>&#64;abdukholiqovhusniddin</sub> | **5** | 5 | 0 | 0 | 0 |
-| 484 | [Abdullo](https://github.com/Abdullo04) <sub>&#64;Abdullo04</sub> | **5** | 5 | 0 | 0 | 0 |
-| 485 | [Boturbek Imomdodov](https://github.com/callmeapplee) <sub>&#64;callmeapplee</sub> | **5** | 5 | 0 | 0 | 0 |
-| 486 | [Badriddin Nazhmudinov](https://github.com/badri70) <sub>&#64;badri70</sub> | **5** | 5 | 0 | 0 | 0 |
-| 487 | [Azam](https://github.com/AzamBayzaev) <sub>&#64;AzamBayzaev</sub> | **5** | 4 | 0 | 0 | 0 |
-| 488 | [Azizdzhon Muminov](https://github.com/azick7553) <sub>&#64;azick7553</sub> | **5** | 4 | 0 | 0 | 0 |
-| 489 | [Akmalkhon Burhonov](https://github.com/burhonoff) <sub>&#64;burhonoff</sub> | **5** | 4 | 0 | 0 | 0 |
-| 490 | [Davron Ziyoev](https://github.com/ParsifalKing) <sub>&#64;ParsifalKing</sub> | **5** | 4 | 0 | 0 | 0 |
-| 491 | [Abdujabbor](https://github.com/Abdu7007) <sub>&#64;Abdu7007</sub> | **5** | 4 | 0 | 0 | 0 |
-| 492 | [Kurbonov Muhammad](https://github.com/kurbonovDev) <sub>&#64;kurbonovDev</sub> | **5** | 3 | 0 | 0 | 0 |
-| 493 | [Bakha](https://github.com/BahodurTursunov) <sub>&#64;BahodurTursunov</sub> | **5** | 3 | 0 | 0 | 0 |
-| 494 | [ThomasMlynek](https://github.com/ThomasMlynek) <sub>&#64;ThomasMlynek</sub> | **5** | 3 | 1 | 0 | 0 |
-| 495 | [Sadaf](https://github.com/Sadafqatech) <sub>&#64;Sadafqatech</sub> | **5** | 3 | 0 | 0 | 0 |
-| 496 | [Sobirovtj](https://github.com/Sobirovtj) <sub>&#64;Sobirovtj</sub> | **5** | 3 | 0 | 0 | 0 |
-| 497 | [mubin.dev](https://github.com/xvvoidd) <sub>&#64;xvvoidd</sub> | **5** | 3 | 0 | 0 | 0 |
-| 498 | [Yusuf](https://github.com/yusuf-haidarov) <sub>&#64;yusuf-haidarov</sub> | **5** | 3 | 0 | 0 | 0 |
-| 499 | [muhammadsoleh](https://github.com/nozimovmuhammadsolehu-glitch) <sub>&#64;nozimovmuhammadsolehu-glitch</sub> | **5** | 2 | 0 | 0 | 0 |
-| 500 | [Tursunov Manuchekhr](https://github.com/manutursunov2311) <sub>&#64;manutursunov2311</sub> | **5** | 1 | 0 | 0 | 0 |
+| 433 | [Jovid Nurov](https://github.com/JovidYnwa) <sub>&#64;JovidYnwa</sub> | **8** | 6 | 0 | 0 | 0 |
+| 434 | [Naimjon](https://github.com/Naimjonsky) <sub>&#64;Naimjonsky</sub> | **8** | 6 | 1 | 0 | 0 |
+| 435 | [Elaheh Nazari &#124; AI Artist](https://github.com/double-click70) <sub>&#64;double-click70</sub> | **8** | 6 | 0 | 0 | 0 |
+| 436 | [Parvizjon Hasanov](https://github.com/parvizjon-hasanov) <sub>&#64;parvizjon-hasanov</sub> | **8** | 6 | 0 | 0 | 0 |
+| 437 | [Jahonigr](https://github.com/rrjahongir) <sub>&#64;rrjahongir</sub> | **8** | 6 | 0 | 0 | 0 |
+| 438 | [Sayod Eronshozoda](https://github.com/Eronshozoda) <sub>&#64;Eronshozoda</sub> | **8** | 5 | 0 | 0 | 0 |
+| 439 | [sadriddin-dev](https://github.com/nodirovsadriddin086-lab) <sub>&#64;nodirovsadriddin086-lab</sub> | **8** | 5 | 0 | 0 | 0 |
+| 440 | [Nasrulloh](https://github.com/Nasrulloh-b) <sub>&#64;Nasrulloh-b</sub> | **8** | 5 | 0 | 0 | 0 |
+| 441 | [OLIMJON](https://github.com/zokirovolim92-stack) <sub>&#64;zokirovolim92-stack</sub> | **8** | 5 | 0 | 0 | 0 |
+| 442 | [Kurbon](https://github.com/KurbonIsmailov92) <sub>&#64;KurbonIsmailov92</sub> | **8** | 4 | 1 | 0 | 0 |
+| 443 | [Firuz Shirinov](https://github.com/FiruzShirinov) <sub>&#64;FiruzShirinov</sub> | **8** | 4 | 0 | 0 | 0 |
+| 444 | [Khamza N.](https://github.com/khamzanabiev) <sub>&#64;khamzanabiev</sub> | **8** | 4 | 0 | 0 | 0 |
+| 445 | [Malika Bobokalonova](https://github.com/bobokalonovamalika17-boop) <sub>&#64;bobokalonovamalika17-boop</sub> | **8** | 4 | 0 | 0 | 0 |
+| 446 | [Огабек Баротов](https://github.com/ogabek0201) <sub>&#64;ogabek0201</sub> | **8** | 3 | 5 | 0 | 0 |
+| 447 | [Mehrafruz](https://github.com/Mehrafruz) <sub>&#64;Mehrafruz</sub> | **8** | 3 | 0 | 0 | 0 |
+| 448 | [Jacob Akhmedov](https://github.com/Jacobamv) <sub>&#64;Jacobamv</sub> | **7** | 7 | 0 | 0 | 0 |
+| 449 | [Umedzhon Izbasarov](https://github.com/umedsondoniyor) <sub>&#64;umedsondoniyor</sub> | **7** | 7 | 0 | 0 | 0 |
+| 450 | [pirzodah](https://github.com/pirzodah) <sub>&#64;pirzodah</sub> | **7** | 7 | 0 | 0 | 0 |
+| 451 | [Olimjon](https://github.com/TajievOlimjon) <sub>&#64;TajievOlimjon</sub> | **7** | 6 | 1 | 0 | 0 |
+| 452 | [Islom Nuridinov](https://github.com/islom-din) <sub>&#64;islom-din</sub> | **7** | 6 | 0 | 0 | 0 |
+| 453 | [Solizoda](https://github.com/BahodurSolizoda) <sub>&#64;BahodurSolizoda</sub> | **7** | 6 | 0 | 0 | 0 |
+| 454 | [Amal Gabrelian](https://github.com/a-gabrelian) <sub>&#64;a-gabrelian</sub> | **7** | 6 | 0 | 0 | 0 |
+| 455 | [Ahrorjon](https://github.com/ahrorhaidarov) <sub>&#64;ahrorhaidarov</sub> | **7** | 5 | 0 | 0 | 0 |
+| 456 | [Jovid Aminov](https://github.com/jaminzoda) <sub>&#64;jaminzoda</sub> | **7** | 5 | 1 | 0 | 1 |
+| 457 | [Субҳилло Раҳимиён](https://github.com/mahfuzzod) <sub>&#64;mahfuzzod</sub> | **7** | 5 | 0 | 0 | 0 |
+| 458 | [X.Y](https://github.com/Abdulaz1z-Avezov) <sub>&#64;Abdulaz1z-Avezov</sub> | **7** | 5 | 0 | 0 | 0 |
+| 459 | [ShujaDev1](https://github.com/ShujaDev1) <sub>&#64;ShujaDev1</sub> | **7** | 5 | 0 | 0 | 0 |
+| 460 | [Malik](https://github.com/melikmalik888-ux) <sub>&#64;melikmalik888-ux</sub> | **7** | 4 | 0 | 0 | 0 |
+| 461 | [Abdulhaq Nazarov](https://github.com/Nazzarovv) <sub>&#64;Nazzarovv</sub> | **7** | 4 | 0 | 0 | 0 |
+| 462 | [Samizode](https://github.com/ssamizode-ai) <sub>&#64;ssamizode-ai</sub> | **7** | 4 | 0 | 0 | 0 |
+| 463 | [Nematov Muhammadjon](https://github.com/SMILE-NM) <sub>&#64;SMILE-NM</sub> | **7** | 3 | 1 | 0 | 0 |
+| 464 | [Kuzibaev Muhammad](https://github.com/Islomzoda) <sub>&#64;Islomzoda</sub> | **7** | 3 | 2 | 0 | 0 |
+| 465 | [Muhammad Salimov](https://github.com/Salimofff) <sub>&#64;Salimofff</sub> | **7** | 3 | 0 | 0 | 0 |
+| 466 | [Sherzod K.](https://github.com/sherzod-kodirov) <sub>&#64;sherzod-kodirov</sub> | **7** | 3 | 0 | 0 | 0 |
+| 467 | [Umar](https://github.com/umar-backend-tjk) <sub>&#64;umar-backend-tjk</sub> | **6** | 5 | 0 | 0 | 0 |
+| 468 | [Sabzali Sabzov](https://github.com/sabzalisabzov) <sub>&#64;sabzalisabzov</sub> | **6** | 5 | 0 | 0 | 0 |
+| 469 | [OskarIT](https://github.com/MirsaidovUmed) <sub>&#64;MirsaidovUmed</sub> | **6** | 4 | 0 | 0 | 0 |
+| 470 | [Murtazoev Alijon](https://github.com/Murtazoev) <sub>&#64;Murtazoev</sub> | **6** | 4 | 0 | 0 | 0 |
+| 471 | [Sabriddin](https://github.com/sabriddin04) <sub>&#64;sabriddin04</sub> | **6** | 4 | 0 | 0 | 0 |
+| 472 | [Nuriddin](https://github.com/NuriddinJamshed) <sub>&#64;NuriddinJamshed</sub> | **6** | 4 | 0 | 0 | 0 |
+| 473 | [Abdizayi](https://github.com/Abdizayi) <sub>&#64;Abdizayi</sub> | **6** | 4 | 0 | 0 | 0 |
+| 474 | [Fopen](https://github.com/Fopen1) <sub>&#64;Fopen1</sub> | **6** | 4 | 0 | 0 | 0 |
+| 475 | [Husenzoda Orifkhon](https://github.com/OrifKhan) <sub>&#64;OrifKhan</sub> | **6** | 3 | 0 | 0 | 0 |
+| 476 | [Вафоев Мухаммадчон Умедчонович](https://github.com/Muhammad-developer) <sub>&#64;Muhammad-developer</sub> | **6** | 3 | 0 | 0 | 0 |
+| 477 | [Shukurzoda Saidmehroj](https://github.com/SaidMehroj) <sub>&#64;SaidMehroj</sub> | **6** | 2 | 2 | 1 | 1 |
+| 478 | [Suhrob](https://github.com/SuhrobJumaev) <sub>&#64;SuhrobJumaev</sub> | **6** | 2 | 2 | 0 | 0 |
+| 479 | [Evgenii Adamov](https://github.com/evadamov) <sub>&#64;evadamov</sub> | **6** | 2 | 0 | 0 | 0 |
+| 480 | [https://somoni-cert.github.io](https://github.com/musarasulzada-blip) <sub>&#64;musarasulzada-blip</sub> | **6** | 2 | 0 | 0 | 0 |
+| 481 | [Abubakr Juraev](https://github.com/Abubakr7) <sub>&#64;Abubakr7</sub> | **6** | 1 | 2 | 0 | 0 |
+| 482 | [Ravshan Yuldashev](https://github.com/rorua) <sub>&#64;rorua</sub> | **6** | 1 | 4 | 0 | 0 |
+| 483 | [Narzullozoda Sakhijon](https://github.com/aud1t) <sub>&#64;aud1t</sub> | **6** | 0 | 5 | 0 | 0 |
+| 484 | [Husniddin](https://github.com/abdukholiqovhusniddin) <sub>&#64;abdukholiqovhusniddin</sub> | **5** | 5 | 0 | 0 | 0 |
+| 485 | [Abdullo](https://github.com/Abdullo04) <sub>&#64;Abdullo04</sub> | **5** | 5 | 0 | 0 | 0 |
+| 486 | [Boturbek Imomdodov](https://github.com/callmeapplee) <sub>&#64;callmeapplee</sub> | **5** | 5 | 0 | 0 | 0 |
+| 487 | [Badriddin Nazhmudinov](https://github.com/badri70) <sub>&#64;badri70</sub> | **5** | 5 | 0 | 0 | 0 |
+| 488 | [Azam](https://github.com/AzamBayzaev) <sub>&#64;AzamBayzaev</sub> | **5** | 4 | 0 | 0 | 0 |
+| 489 | [Azizdzhon Muminov](https://github.com/azick7553) <sub>&#64;azick7553</sub> | **5** | 4 | 0 | 0 | 0 |
+| 490 | [Akmalkhon Burhonov](https://github.com/burhonoff) <sub>&#64;burhonoff</sub> | **5** | 4 | 0 | 0 | 0 |
+| 491 | [Davron Ziyoev](https://github.com/ParsifalKing) <sub>&#64;ParsifalKing</sub> | **5** | 4 | 0 | 0 | 0 |
+| 492 | [Abdujabbor](https://github.com/Abdu7007) <sub>&#64;Abdu7007</sub> | **5** | 4 | 0 | 0 | 0 |
+| 493 | [Kurbonov Muhammad](https://github.com/kurbonovDev) <sub>&#64;kurbonovDev</sub> | **5** | 3 | 0 | 0 | 0 |
+| 494 | [Bakha](https://github.com/BahodurTursunov) <sub>&#64;BahodurTursunov</sub> | **5** | 3 | 0 | 0 | 0 |
+| 495 | [ThomasMlynek](https://github.com/ThomasMlynek) <sub>&#64;ThomasMlynek</sub> | **5** | 3 | 1 | 0 | 0 |
+| 496 | [Sadaf](https://github.com/Sadafqatech) <sub>&#64;Sadafqatech</sub> | **5** | 3 | 0 | 0 | 0 |
+| 497 | [Sobirovtj](https://github.com/Sobirovtj) <sub>&#64;Sobirovtj</sub> | **5** | 3 | 0 | 0 | 0 |
+| 498 | [mubin.dev](https://github.com/xvvoidd) <sub>&#64;xvvoidd</sub> | **5** | 3 | 0 | 0 | 0 |
+| 499 | [Yusuf](https://github.com/yusuf-haidarov) <sub>&#64;yusuf-haidarov</sub> | **5** | 3 | 0 | 0 | 0 |
+| 500 | [muhammadsoleh](https://github.com/nozimovmuhammadsolehu-glitch) <sub>&#64;nozimovmuhammadsolehu-glitch</sub> | **5** | 2 | 0 | 0 | 0 |
 
 </details>
 
@@ -1350,36 +1350,36 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [Ahmad Dusmatov](https://github.com/Dusmatoff) <sub>&#64;Dusmatoff</sub> | **5** | 1 | 1 | 0 | 0 |
-| 502 | [bozraj9-blip](https://github.com/bozraj9-blip) <sub>&#64;bozraj9-blip</sub> | **5** | 1 | 0 | 0 | 0 |
-| 503 | [Zafar Abdulloev](https://github.com/zafar-apk) <sub>&#64;zafar-apk</sub> | **5** | 0 | 0 | 0 | 0 |
-| 504 | [pweoroo](https://github.com/pweoroo) <sub>&#64;pweoroo</sub> | **5** | 0 | 0 | 0 | 4 |
-| 505 | [Joseph-RY](https://github.com/Joseph-RY) <sub>&#64;Joseph-RY</sub> | **4** | 4 | 0 | 0 | 0 |
-| 506 | [Ahmadov Shodmon](https://github.com/Shodmon93) <sub>&#64;Shodmon93</sub> | **4** | 4 | 0 | 0 | 0 |
-| 507 | [Bakhtiyor](https://github.com/BakhTeeYour) <sub>&#64;BakhTeeYour</sub> | **4** | 4 | 0 | 0 | 0 |
-| 508 | [Shakhansho Shukur Sabzaliev](https://github.com/shukkkur) <sub>&#64;shukkkur</sub> | **4** | 3 | 0 | 0 | 0 |
-| 509 | [Qosim Qosimi](https://github.com/kkosim) <sub>&#64;kkosim</sub> | **4** | 3 | 0 | 0 | 0 |
-| 510 | [Shahrom Sharipov](https://github.com/shahrom123) <sub>&#64;shahrom123</sub> | **4** | 3 | 0 | 0 | 0 |
-| 511 | [Iskandar](https://github.com/Fazlis) <sub>&#64;Fazlis</sub> | **4** | 3 | 1 | 0 | 0 |
-| 512 | [Asliddin Sabitov](https://github.com/Assikk) <sub>&#64;Assikk</sub> | **4** | 3 | 0 | 0 | 0 |
-| 513 | [Hoshimov Mirzohamidullo](https://github.com/Hafizulloevich) <sub>&#64;Hafizulloevich</sub> | **4** | 3 | 0 | 0 | 0 |
-| 514 | [شاه دیدار](https://github.com/Shohdidor) <sub>&#64;Shohdidor</sub> | **4** | 2 | 0 | 0 | 0 |
-| 515 | [azimjon-nematov](https://github.com/azimjon-nematov) <sub>&#64;azimjon-nematov</sub> | **4** | 2 | 0 | 0 | 0 |
-| 516 | [Davlat Sultonov](https://github.com/davlatsultonov) <sub>&#64;davlatsultonov</sub> | **4** | 2 | 0 | 0 | 0 |
-| 517 | [Далер Хайраков](https://github.com/WayDBae) <sub>&#64;WayDBae</sub> | **4** | 2 | 0 | 0 | 0 |
-| 518 | [Bizhan](https://github.com/BizhanKhamidov) <sub>&#64;BizhanKhamidov</sub> | **4** | 2 | 0 | 0 | 0 |
-| 519 | [Habib](https://github.com/Habib-1308) <sub>&#64;Habib-1308</sub> | **4** | 2 | 0 | 0 | 0 |
-| 520 | [Имрон Гафури](https://github.com/Imron-05) <sub>&#64;Imron-05</sub> | **4** | 2 | 0 | 0 | 0 |
-| 521 | [Ikrom](https://github.com/m00r1arty) <sub>&#64;m00r1arty</sub> | **4** | 2 | 0 | 0 | 0 |
-| 522 | [Bekhzod Yusupov](https://github.com/topmusmix) <sub>&#64;topmusmix</sub> | **4** | 2 | 0 | 0 | 0 |
-| 523 | [Zafarjon&#95;coder](https://github.com/z1758489-coder) <sub>&#64;z1758489-coder</sub> | **4** | 2 | 0 | 0 | 0 |
-| 524 | [Khusrav Nasibov](https://github.com/nasiboveditor-dotcom) <sub>&#64;nasiboveditor-dotcom</sub> | **4** | 1 | 0 | 0 | 0 |
-| 525 | [Mahmudjon](https://github.com/nazzzriew) <sub>&#64;nazzzriew</sub> | **4** | 1 | 0 | 0 | 0 |
-| 526 | [shoha-dev](https://github.com/29nvfgnccd-del) <sub>&#64;29nvfgnccd-del</sub> | **4** | 0 | 0 | 0 | 0 |
-| 527 | [Firdavs](https://github.com/kinglook600-byte) <sub>&#64;kinglook600-byte</sub> | **4** | 0 | 0 | 0 | 0 |
-| 528 | [ANoldas](https://github.com/labadiena12365) <sub>&#64;labadiena12365</sub> | **4** | 0 | 1 | 0 | 3 |
-| 529 | [Akmal Rasulov](https://github.com/akirasulov) <sub>&#64;akirasulov</sub> | **3** | 3 | 0 | 0 | 0 |
-| 530 | [Jovid Nurov](https://github.com/JovidYnwa) <sub>&#64;JovidYnwa</sub> | **3** | 2 | 0 | 0 | 0 |
+| 501 | [Tursunov Manuchekhr](https://github.com/manutursunov2311) <sub>&#64;manutursunov2311</sub> | **5** | 1 | 0 | 0 | 0 |
+| 502 | [Ahmad Dusmatov](https://github.com/Dusmatoff) <sub>&#64;Dusmatoff</sub> | **5** | 1 | 1 | 0 | 0 |
+| 503 | [bozraj9-blip](https://github.com/bozraj9-blip) <sub>&#64;bozraj9-blip</sub> | **5** | 1 | 0 | 0 | 0 |
+| 504 | [Zafar Abdulloev](https://github.com/zafar-apk) <sub>&#64;zafar-apk</sub> | **5** | 0 | 0 | 0 | 0 |
+| 505 | [pweoroo](https://github.com/pweoroo) <sub>&#64;pweoroo</sub> | **5** | 0 | 0 | 0 | 4 |
+| 506 | [Joseph-RY](https://github.com/Joseph-RY) <sub>&#64;Joseph-RY</sub> | **4** | 4 | 0 | 0 | 0 |
+| 507 | [Ahmadov Shodmon](https://github.com/Shodmon93) <sub>&#64;Shodmon93</sub> | **4** | 4 | 0 | 0 | 0 |
+| 508 | [Bakhtiyor](https://github.com/BakhTeeYour) <sub>&#64;BakhTeeYour</sub> | **4** | 4 | 0 | 0 | 0 |
+| 509 | [Shakhansho Shukur Sabzaliev](https://github.com/shukkkur) <sub>&#64;shukkkur</sub> | **4** | 3 | 0 | 0 | 0 |
+| 510 | [Qosim Qosimi](https://github.com/kkosim) <sub>&#64;kkosim</sub> | **4** | 3 | 0 | 0 | 0 |
+| 511 | [Shahrom Sharipov](https://github.com/shahrom123) <sub>&#64;shahrom123</sub> | **4** | 3 | 0 | 0 | 0 |
+| 512 | [Iskandar](https://github.com/Fazlis) <sub>&#64;Fazlis</sub> | **4** | 3 | 1 | 0 | 0 |
+| 513 | [Asliddin Sabitov](https://github.com/Assikk) <sub>&#64;Assikk</sub> | **4** | 3 | 0 | 0 | 0 |
+| 514 | [Hoshimov Mirzohamidullo](https://github.com/Hafizulloevich) <sub>&#64;Hafizulloevich</sub> | **4** | 3 | 0 | 0 | 0 |
+| 515 | [شاه دیدار](https://github.com/Shohdidor) <sub>&#64;Shohdidor</sub> | **4** | 2 | 0 | 0 | 0 |
+| 516 | [azimjon-nematov](https://github.com/azimjon-nematov) <sub>&#64;azimjon-nematov</sub> | **4** | 2 | 0 | 0 | 0 |
+| 517 | [Davlat Sultonov](https://github.com/davlatsultonov) <sub>&#64;davlatsultonov</sub> | **4** | 2 | 0 | 0 | 0 |
+| 518 | [Далер Хайраков](https://github.com/WayDBae) <sub>&#64;WayDBae</sub> | **4** | 2 | 0 | 0 | 0 |
+| 519 | [Bizhan](https://github.com/BizhanKhamidov) <sub>&#64;BizhanKhamidov</sub> | **4** | 2 | 0 | 0 | 0 |
+| 520 | [Habib](https://github.com/Habib-1308) <sub>&#64;Habib-1308</sub> | **4** | 2 | 0 | 0 | 0 |
+| 521 | [Имрон Гафури](https://github.com/Imron-05) <sub>&#64;Imron-05</sub> | **4** | 2 | 0 | 0 | 0 |
+| 522 | [Ikrom](https://github.com/m00r1arty) <sub>&#64;m00r1arty</sub> | **4** | 2 | 0 | 0 | 0 |
+| 523 | [Bekhzod Yusupov](https://github.com/topmusmix) <sub>&#64;topmusmix</sub> | **4** | 2 | 0 | 0 | 0 |
+| 524 | [Zafarjon&#95;coder](https://github.com/z1758489-coder) <sub>&#64;z1758489-coder</sub> | **4** | 2 | 0 | 0 | 0 |
+| 525 | [Khusrav Nasibov](https://github.com/nasiboveditor-dotcom) <sub>&#64;nasiboveditor-dotcom</sub> | **4** | 1 | 0 | 0 | 0 |
+| 526 | [Mahmudjon](https://github.com/nazzzriew) <sub>&#64;nazzzriew</sub> | **4** | 1 | 0 | 0 | 0 |
+| 527 | [shoha-dev](https://github.com/29nvfgnccd-del) <sub>&#64;29nvfgnccd-del</sub> | **4** | 0 | 0 | 0 | 0 |
+| 528 | [Firdavs](https://github.com/kinglook600-byte) <sub>&#64;kinglook600-byte</sub> | **4** | 0 | 0 | 0 | 0 |
+| 529 | [ANoldas](https://github.com/labadiena12365) <sub>&#64;labadiena12365</sub> | **4** | 0 | 1 | 0 | 3 |
+| 530 | [Akmal Rasulov](https://github.com/akirasulov) <sub>&#64;akirasulov</sub> | **3** | 3 | 0 | 0 | 0 |
 | 531 | [SHΛHZØD](https://github.com/toatov) <sub>&#64;toatov</sub> | **3** | 2 | 0 | 0 | 0 |
 | 532 | [Ibrohim Saidov](https://github.com/iamsaidovibra) <sub>&#64;iamsaidovibra</sub> | **3** | 2 | 0 | 0 | 0 |
 | 533 | [Habibullo](https://github.com/Habibullo2003) <sub>&#64;Habibullo2003</sub> | **3** | 2 | 0 | 0 | 0 |

@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/AyuGram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AyuGram/AyuGramDocs"><b>AyuGram/AyuGramDocs</b></a><br><sub>Simple documentation. Powered by retype.</sub></td>
 <td align="right"><b>293</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>—</td>
 </tr>
 <tr>

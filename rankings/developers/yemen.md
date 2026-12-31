@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/0-d3y"><img src="https://avatars.githubusercontent.com/u/103077384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0-d3y"><b>Eng:SaMi</b></a><br><sub>&#64;0-d3y</sub></td>
 <td align="right"><b>161</b></td>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><a href="https://github.com/Alsharie"><img src="https://avatars.githubusercontent.com/u/39643416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alsharie"><b>Alsharie</b></a><br><sub>&#64;Alsharie</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>yemen</sub></td>
 </tr>
 <tr>

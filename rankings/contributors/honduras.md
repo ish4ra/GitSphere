@@ -603,8 +603,8 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/jesusherrera94"><img src="https://avatars.githubusercontent.com/u/22299078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusherrera94"><b>Jesus Herrera</b></a><br><sub>&#64;jesusherrera94 · 5 followers</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">360</td>
+<td align="right"><b>436</b></td>
+<td align="right">362</td>
 <td align="right">50</td>
 <td align="right">0</td>
 <td align="right">16</td>

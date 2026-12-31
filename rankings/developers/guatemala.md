@@ -1325,9 +1325,9 @@
 | 675 | [Isabel Ortiz Naranjo](https://github.com/isaonaranjo) <sub>&#64;isaonaranjo</sub> | **9** | 78 | <sub>Guatemala</sub> |
 | 676 | [Ana Laura Tschen](https://github.com/tsc221645) <sub>&#64;tsc221645</sub> | **9** | 73 | <sub>Guatemala City, Guatemala</sub> |
 | 677 | [Sherwin González](https://github.com/paintsis) <sub>&#64;paintsis</sub> | **9** | 72 | <sub>Guatemala</sub> |
-| 678 | [Alex Chip](https://github.com/alex-chip) <sub>&#64;alex-chip</sub> | **9** | 70 | <sub>Guatemala, Guatemala</sub> |
-| 679 | [Anggelie Velásquez](https://github.com/Anggelie) <sub>&#64;Anggelie</sub> | **9** | 70 | <sub>Guatemala, Guatemala</sub> |
-| 680 | [Alexander Garzo](https://github.com/garzo94) <sub>&#64;garzo94</sub> | **9** | 70 | <sub>Guatemala</sub> |
+| 678 | [Alexander Garzo](https://github.com/garzo94) <sub>&#64;garzo94</sub> | **9** | 71 | <sub>Guatemala</sub> |
+| 679 | [Alex Chip](https://github.com/alex-chip) <sub>&#64;alex-chip</sub> | **9** | 70 | <sub>Guatemala, Guatemala</sub> |
+| 680 | [Anggelie Velásquez](https://github.com/Anggelie) <sub>&#64;Anggelie</sub> | **9** | 70 | <sub>Guatemala, Guatemala</sub> |
 | 681 | [Franco Paiz](https://github.com/fpaiz-2022134) <sub>&#64;fpaiz-2022134</sub> | **9** | 63 | <sub>Guatemala</sub> |
 | 682 | [Kevin Contreras](https://github.com/Kevin-Contreras) <sub>&#64;Kevin-Contreras</sub> | **9** | 59 | <sub>Guatemala</sub> |
 | 683 | [Luis Ortiz](https://github.com/ChutLuis) <sub>&#64;ChutLuis</sub> | **9** | 58 | <sub>Guatemala</sub> |
@@ -1629,7 +1629,7 @@
 | 971 | [Cayetano Rosales](https://github.com/CayeRZ) <sub>&#64;CayeRZ</sub> | **6** | 86 | <sub>Guatemala</sub> |
 | 972 | [Nelson Diaz](https://github.com/siandiaz) <sub>&#64;siandiaz</sub> | **6** | 83 | <sub>Antigua Guatemala</sub> |
 | 973 | [Fernando Mendoza](https://github.com/lfmendoza) <sub>&#64;lfmendoza</sub> | **6** | 77 | <sub>Guatemala City, Guatemala</sub> |
-| 974 | [Alejandro Méndez](https://github.com/MenWic) <sub>&#64;MenWic</sub> | **6** | 73 | <sub>Quetzaltenango, Guatemala</sub> |
+| 974 | [Alejandro Méndez](https://github.com/MenWic) <sub>&#64;MenWic</sub> | **6** | 73 | <sub>Santa Cruz del Quiche, Guatemala</sub> |
 | 975 | [LouisGonzalez](https://github.com/LouisGonzalez) <sub>&#64;LouisGonzalez</sub> | **6** | 71 | <sub>Guatemala</sub> |
 | 976 | [Chris](https://github.com/csaponp1) <sub>&#64;csaponp1</sub> | **6** | 69 | <sub>Guatemala</sub> |
 | 977 | [César Tzoc](https://github.com/cesar9401) <sub>&#64;cesar9401</sub> | **6** | 67 | <sub>Guatemala City</sub> |
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Guatemala City | 89 | ████████ | #28 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
-| Quetzaltenango | 32 | ██▉ | #20 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
+| Quetzaltenango | 31 | ██▊ | #20 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
 | Ciudad de Guatemala | 13 | █▏ | #165 <a href="https://github.com/estuardodev">&#64;estuardodev</a> |
 | Antigua Guatemala | 5 | ▌ | #268 <a href="https://github.com/roboli">&#64;roboli</a> |
 | Huehuetenango | 4 | ▍ | #203 <a href="https://github.com/aalonzolu">&#64;aalonzolu</a> |
