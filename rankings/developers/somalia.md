@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MohamedAbdiaziz"><img src="https://avatars.githubusercontent.com/u/86708771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedAbdiaziz"><b>Mohamed Abdiaziz</b></a><br><sub>&#64;MohamedAbdiaziz</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">54</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -895,8 +895,8 @@
 | 253 | [Dini M. Kahie](https://github.com/Diini03) <sub>&#64;Diini03</sub> | **9** | 31 | <sub>Mogadisho-Somalia</sub> |
 | 254 | [Jamila ahmed](https://github.com/jamila-ahmed) <sub>&#64;jamila-ahmed</sub> | **9** | 26 | <sub>somalia</sub> |
 | 255 | [Mohamed Salad Mohamed](https://github.com/moha-salad64) <sub>&#64;moha-salad64</sub> | **9** | 26 | <sub>Somalia</sub> |
-| 256 | [HaniAbdi](https://github.com/Haniabdiali) <sub>&#64;Haniabdiali</sub> | **9** | 24 | <sub>Mogadishu/Somalia</sub> |
-| 257 | [Atika Isse Ali](https://github.com/atikamTech) <sub>&#64;atikamTech</sub> | **9** | 23 | <sub>Mogadishu,Somalia</sub> |
+| 256 | [Atika Isse Ali](https://github.com/atikamTech) <sub>&#64;atikamTech</sub> | **9** | 24 | <sub>Mogadishu,Somalia</sub> |
+| 257 | [HaniAbdi](https://github.com/Haniabdiali) <sub>&#64;Haniabdiali</sub> | **9** | 24 | <sub>Mogadishu/Somalia</sub> |
 | 258 | [Gouled Abdikadir Ismail](https://github.com/gouledabdikadir) <sub>&#64;gouledabdikadir</sub> | **9** | 23 | <sub>Hargeisa/Mogadishu</sub> |
 | 259 | [Eng Rahma mohamed](https://github.com/raxmomaxamed) <sub>&#64;raxmomaxamed</sub> | **9** | 23 | <sub>somalia</sub> |
 | 260 | [Daahir Moamahed Ali](https://github.com/DaahirQacle) <sub>&#64;DaahirQacle</sub> | **9** | 19 | <sub>MogadIshu Banadir Somalia</sub> |

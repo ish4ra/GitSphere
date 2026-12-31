@@ -17,8 +17,8 @@
   {"rank":8,"id":"MDQ6VXNlcjMxOTgyNzc4","login":"darjaorlova","name":"Darja Orlova","url":"https://github.com/darjaorlova","avatarUrl":"https://avatars.githubusercontent.com/u/31982778?s=80&v=4","followers":485,"publicRepos":25,"location":"Latvia, Riga","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":9,"id":"MDQ6VXNlcjc3NDM1OQ==","login":"aivars","name":"Aivars","url":"https://github.com/aivars","avatarUrl":"https://avatars.githubusercontent.com/u/774359?s=80&v=4","followers":478,"publicRepos":45,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":10,"id":"MDQ6VXNlcjQ5NjUzODc=","login":"tostercx","name":null,"url":"https://github.com/tostercx","avatarUrl":"https://avatars.githubusercontent.com/u/4965387?s=80&v=4","followers":457,"publicRepos":30,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":11,"id":"U_kgDOBsbSPA","login":"sunny250984","name":"Sunny","url":"https://github.com/sunny250984","avatarUrl":"https://avatars.githubusercontent.com/u/113693244?s=80&v=4","followers":319,"publicRepos":30,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
-  {"rank":12,"id":"MDQ6VXNlcjc1MTc0Mzc0","login":"dxHubCoin","name":"dxHub","url":"https://github.com/dxHubCoin","avatarUrl":"https://avatars.githubusercontent.com/u/75174374?s=80&v=4","followers":313,"publicRepos":0,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":11,"id":"U_kgDOBsbSPA","login":"sunny250984","name":"Sunny","url":"https://github.com/sunny250984","avatarUrl":"https://avatars.githubusercontent.com/u/113693244?s=80&v=4","followers":317,"publicRepos":30,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":12,"id":"MDQ6VXNlcjc1MTc0Mzc0","login":"dxHubCoin","name":"dxHub","url":"https://github.com/dxHubCoin","avatarUrl":"https://avatars.githubusercontent.com/u/75174374?s=80&v=4","followers":313,"publicRepos":0,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":13,"id":"MDQ6VXNlcjE2OTA1NQ==","login":"kasparsd","name":"Kaspars Dambis","url":"https://github.com/kasparsd","avatarUrl":"https://avatars.githubusercontent.com/u/169055?s=80&v=4","followers":300,"publicRepos":170,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":14,"id":"MDQ6VXNlcjcxNDAzNDQ=","login":"arturssmirnovs","name":"Arturs Smirnovs","url":"https://github.com/arturssmirnovs","avatarUrl":"https://avatars.githubusercontent.com/u/7140344?s=80&v=4","followers":293,"publicRepos":25,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":15,"id":"MDQ6VXNlcjY2MTg1OQ==","login":"cuu508","name":"Pēteris Caune","url":"https://github.com/cuu508","avatarUrl":"https://avatars.githubusercontent.com/u/661859?s=80&v=4","followers":255,"publicRepos":45,"location":"Valmiera, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQwMDA1OTQ4","login":"alcherniaev","name":"Aleksei Cherniaev","url":"https://github.com/alcherniaev","avatarUrl":"https://avatars.githubusercontent.com/u/40005948?s=80&v=4","followers":6,"publicRepos":29,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
   {"rank":1000,"id":"MDQ6VXNlcjg0NjA2","login":"EriksKlotins","name":"Eriks Klotins","url":"https://github.com/EriksKlotins","avatarUrl":"https://avatars.githubusercontent.com/u/84606?s=80&v=4","followers":6,"publicRepos":29,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "ca3664c66ea0a77b",
-"updatedAt": "2026-12-31T14:23:36.971Z",
+"contentHash": "f17c40976ef10ec0",
+"updatedAt": "2026-12-31T15:07:22.557Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T14:23:36.971Z"
+"generatedAt": "2026-12-31T15:07:22.557Z"
 }

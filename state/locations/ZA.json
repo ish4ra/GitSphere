@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:4c3b03cb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"South Africa","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-07T02:55:20Z","2025-04-02T18:27:52Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-03T12:45:09Z","2025-02-07T02:55:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-10T04:04:25Z","2024-07-03T12:45:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T10:42:57Z","2022-02-10T04:04:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:52.746Z","stats":{"splits":60,"leaves":56,"pages":478}},
+"active": {"term":"South Africa","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-07T02:55:20Z","2025-04-02T18:27:52Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2024-07-03T12:45:09Z","2025-02-07T02:55:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-10T04:04:25Z","2024-07-03T12:45:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T10:42:57Z","2022-02-10T04:04:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:52.746Z","stats":{"splits":60,"leaves":56,"pages":484}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":538,"pages":478,"accounts":21961},
+"stats": {"requests":544,"pages":484,"accounts":22261},
 "updatedAt": "2026-11-24T21:25:52.746Z"
 }

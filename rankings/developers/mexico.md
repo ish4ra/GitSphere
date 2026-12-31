@@ -584,24 +584,24 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/mig21010"><img src="https://avatars.githubusercontent.com/u/23622784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig21010"><b>Miguel Angel Escamilla</b></a><br><sub>&#64;mig21010</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">20</td>
-<td><sub>Mexico</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/zomars"><img src="https://avatars.githubusercontent.com/u/3504472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zomars"><b>Omar López</b></a><br><sub>&#64;zomars</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">179</td>
 <td><sub>Culiacán, Mexico</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/ZLCube"><img src="https://avatars.githubusercontent.com/u/116672365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZLCube"><b>Cube</b></a><br><sub>&#64;ZLCube</sub></td>
-<td align="right"><b>354</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">48</td>
 <td><sub>México</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/mig21010"><img src="https://avatars.githubusercontent.com/u/23622784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mig21010"><b>Miguel Angel Escamilla</b></a><br><sub>&#64;mig21010</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">20</td>
+<td><sub>Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/sierisimo"><img src="https://avatars.githubusercontent.com/u/1699877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sierisimo"><b>Sier</b></a><br><sub>&#64;sierisimo</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">87</td>
 <td><sub>Guadalajara, Mexico</sub></td>
 </tr>

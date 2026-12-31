@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ibrahima92"><img src="https://avatars.githubusercontent.com/u/32209399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahima92"><b>Ibrahima Ndaw</b></a><br><sub>&#64;ibrahima92</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">42</td>
 <td><sub>Senegal</sub></td>
 </tr>
@@ -750,8 +750,8 @@
 | 116 | [ShadowGarden](https://github.com/Mister-iks) <sub>&#64;Mister-iks</sub> | **38** | 0 | <sub>Sénégal</sub> |
 | 117 | [Mouhamed Diop](https://github.com/Devdiop221) <sub>&#64;Devdiop221</sub> | **37** | 110 | <sub>Dakar,SN</sub> |
 | 118 | [Cheikh Sidya Camara](https://github.com/scicasoft) <sub>&#64;scicasoft</sub> | **37** | 40 | <sub>Dakar, Senegal</sub> |
-| 119 | [Libasse THIAM](https://github.com/lmtlibass) <sub>&#64;lmtlibass</sub> | **37** | 28 | <sub>Thiès, Senegal</sub> |
-| 120 | [Moustapha Ibrahima Ba](https://github.com/mr-mib) <sub>&#64;mr-mib</sub> | **37** | 12 | <sub>Dakar, Sénégal</sub> |
+| 119 | [Moustapha Ibrahima Ba](https://github.com/mr-mib) <sub>&#64;mr-mib</sub> | **37** | 12 | <sub>Dakar, Sénégal</sub> |
+| 120 | [Libasse THIAM](https://github.com/lmtlibass) <sub>&#64;lmtlibass</sub> | **36** | 28 | <sub>Thiès, Senegal</sub> |
 | 121 | [Moussa Dieng](https://github.com/mousdieng) <sub>&#64;mousdieng</sub> | **36** | 28 | <sub>Senegal</sub> |
 | 122 | [Armand Khono](https://github.com/MrKhono) <sub>&#64;MrKhono</sub> | **36** | 26 | <sub>Dakar - Sénégal</sub> |
 | 123 | [Maodo KANTE](https://github.com/kanteMaodo) <sub>&#64;kanteMaodo</sub> | **36** | 6 | <sub>Dakar, Senegal</sub> |

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/b5119"><img src="https://avatars.githubusercontent.com/u/136012453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b5119"><b>Frank Bwalya</b></a><br><sub>&#64;b5119</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">54</td>
 <td><sub>Zambia</sub></td>
 </tr>

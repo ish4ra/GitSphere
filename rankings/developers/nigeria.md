@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/Nwokike"><img src="https://avatars.githubusercontent.com/u/194400238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nwokike"><b>Onyeka Nwokike</b></a><br><sub>&#64;Nwokike</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>357</b></td>
 <td align="right">30</td>
 <td><sub>Enugu, Nigeria</sub></td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/Wealthometer"><img src="https://avatars.githubusercontent.com/u/184154682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wealthometer"><b>Wealth Hajoh</b></a><br><sub>&#64;Wealthometer</sub></td>
-<td align="right"><b>341</b></td>
+<td align="right"><b>342</b></td>
 <td align="right">632</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/Kanegraffiti"><img src="https://avatars.githubusercontent.com/u/33545211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanegraffiti"><b>Kelechi A. Nwankwo</b></a><br><sub>&#64;Kanegraffiti</sub></td>
-<td align="right"><b>327</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">8</td>
 <td><sub>Aba, Nigeria</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/OnyebekehCode"><img src="https://avatars.githubusercontent.com/u/172449354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnyebekehCode"><b>Samuel Onyebekeh</b></a><br><sub>&#64;OnyebekehCode</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">12</td>
 <td><sub>Enugu Nigeria</sub></td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/davedav3e"><img src="https://avatars.githubusercontent.com/u/329704707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davedav3e"><b>Dave David</b></a><br><sub>&#64;davedav3e</sub></td>
-<td align="right"><b>306</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">0</td>
 <td><sub>Nigeria</sub></td>
 </tr>

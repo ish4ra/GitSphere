@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/stnguyen90"><img src="https://avatars.githubusercontent.com/u/1477010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stnguyen90"><b>Steven Nguyen</b></a><br><sub>&#64;stnguyen90</sub></td>
-<td align="right"><b>352</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">69</td>
 <td><sub>California, US</sub></td>
 </tr>
@@ -769,8 +769,8 @@
 | 135 | [Nixie](https://github.com/NixieNixi) <sub>&#64;NixieNixi</sub> | **32** | 13 | <sub>El Salvador</sub> |
 | 136 | [Ritvik Nag](https://github.com/rnag) <sub>&#64;rnag</sub> | **32** | 0 | <sub>Virginia, US</sub> |
 | 137 | [Marvin Quevedo](https://github.com/MarvinQuevedo) <sub>&#64;MarvinQuevedo</sub> | **31** | 120 | <sub>El Salvador</sub> |
-| 138 | [Juan Jose Ramirez Orellana](https://github.com/JuanROrellana) <sub>&#64;JuanROrellana</sub> | **31** | 55 | <sub>El Salvador</sub> |
-| 139 | [Arie van Luttikhuizen](https://github.com/aluttik) <sub>&#64;aluttik</sub> | **31** | 0 | <sub>San Francisco, US</sub> |
+| 138 | [Arie van Luttikhuizen](https://github.com/aluttik) <sub>&#64;aluttik</sub> | **31** | 0 | <sub>San Francisco, US</sub> |
+| 139 | [Juan Jose Ramirez Orellana](https://github.com/JuanROrellana) <sub>&#64;JuanROrellana</sub> | **30** | 55 | <sub>El Salvador</sub> |
 | 140 | [Fredy Rivera](https://github.com/FredyRivera-dev) <sub>&#64;FredyRivera-dev</sub> | **30** | 40 | <sub>El Salvador, San Vicente</sub> |
 | 141 | [Aarón Reynoza](https://github.com/aaronreynoza) <sub>&#64;aaronreynoza</sub> | **30** | 35 | <sub>El Salvador</sub> |
 | 142 | [Yaneth Villatoro](https://github.com/yanethvg) <sub>&#64;yanethvg</sub> | **30** | 30 | <sub>El Salvador</sub> |
@@ -994,7 +994,7 @@
 | 352 | [José Deodanes](https://github.com/josedev99) <sub>&#64;josedev99</sub> | **13** | 113 | <sub>El Salvador</sub> |
 | 353 | [Héctor Martínez](https://github.com/hector-manny) <sub>&#64;hector-manny</sub> | **13** | 91 | <sub>El Salvador</sub> |
 | 354 | [Jeffrey Mardoqueo](https://github.com/JeffreyMardoqueo-17) <sub>&#64;JeffreyMardoqueo-17</sub> | **13** | 74 | <sub>El Salvador</sub> |
-| 355 | [Julio Canizalez](https://github.com/juliocanizalez) <sub>&#64;juliocanizalez</sub> | **13** | 55 | <sub>Santa Ana, El Salvador</sub> |
+| 355 | [Julio Canizalez](https://github.com/juliocanizalez) <sub>&#64;juliocanizalez</sub> | **13** | 63 | <sub>Santa Ana, El Salvador</sub> |
 | 356 | [Byron Jimenez](https://github.com/bydavid1) <sub>&#64;bydavid1</sub> | **13** | 54 | <sub>El Salvador</sub> |
 | 357 | [Gabriel Contreras](https://github.com/GabContreras) <sub>&#64;GabContreras</sub> | **13** | 53 | <sub>El Salvador</sub> |
 | 358 | [Josue Rivas](https://github.com/bluediu) <sub>&#64;bluediu</sub> | **13** | 51 | <sub>El Salvador</sub> |

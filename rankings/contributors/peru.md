@@ -602,7 +602,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamk-S"><b>Melvin López</b></a><br><sub>&#64;Lamk-S · 311 followers</sub></td>
+<td><a href="https://github.com/Lamk-S"><img src="https://avatars.githubusercontent.com/u/173479017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamk-S"><b>Melvin López</b></a><br><sub>&#64;Lamk-S · 314 followers</sub></td>
 <td align="right"><b>1,245</b></td>
 <td align="right">1,044</td>
 <td align="right">196</td>
@@ -1010,8 +1010,8 @@
 | 174 | [Jhair](https://github.com/JayGhz) <sub>&#64;JayGhz</sub> | **450** | 445 | 1 | 0 | 0 |
 | 175 | [Giancarlos Isasi](https://github.com/giancarlosisasi) <sub>&#64;giancarlosisasi</sub> | **447** | 400 | 35 | 0 | 3 |
 | 176 | [Henry Keniding Tarazona Lazaro](https://github.com/Keniding) <sub>&#64;Keniding</sub> | **445** | 377 | 27 | 0 | 2 |
-| 177 | [Jose guillermo](https://github.com/jguillermo) <sub>&#64;jguillermo</sub> | **442** | 393 | 41 | 0 | 0 |
-| 178 | [Jelibeth Ramirez](https://github.com/jjramirezv) <sub>&#64;jjramirezv</sub> | **441** | 399 | 17 | 0 | 0 |
+| 177 | [Jelibeth Ramirez](https://github.com/jjramirezv) <sub>&#64;jjramirezv</sub> | **441** | 399 | 17 | 0 | 0 |
+| 178 | [Jose guillermo](https://github.com/jguillermo) <sub>&#64;jguillermo</sub> | **440** | 391 | 41 | 0 | 0 |
 | 179 | [Jhuan Reategui Solis](https://github.com/chijure) <sub>&#64;chijure</sub> | **431** | 415 | 4 | 0 | 0 |
 | 180 | [Nelson Martell](https://github.com/nelson6e65) <sub>&#64;nelson6e65</sub> | **431** | 284 | 99 | 3 | 39 |
 | 181 | [Kitox](https://github.com/aron-quito) <sub>&#64;aron-quito</sub> | **431** | 262 | 34 | 36 | 74 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,427 of 2,500 discovered developers (1,073 awaiting measurement).
+- **Measured:** 1,424 of 2,500 discovered developers (1,076 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 10 of 118 in round 1.
+- **Location discovery:** term 11 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

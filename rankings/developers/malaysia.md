@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kels-git"><img src="https://avatars.githubusercontent.com/u/83751389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kels-git"><b>Osazuwa O</b></a><br><sub>&#64;kels-git</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">20</td>
 <td><sub>Malaysia</sub></td>
 </tr>

@@ -6,9 +6,9 @@
 "terms": {"count":80,"fingerprint":"80:547a2d31"},
 "termIndex": 12,
 "specIndex": 0,
-"active": {"term":"Montevideo","kind":"users","queue":[{"metric":[0,0],"created":["2019-10-09T19:11:15Z","2022-03-06T03:49:29Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2017-05-14T10:33:00Z","2019-10-09T19:11:14Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:05:58.324Z","stats":{"splits":31,"leaves":29,"pages":125}},
+"active": {"term":"Montevideo","kind":"users","queue":[{"metric":[0,0],"created":["2019-10-09T19:11:15Z","2022-03-06T03:49:29Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,0],"created":["2017-05-14T10:33:00Z","2019-10-09T19:11:14Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:05:58.324Z","stats":{"splits":31,"leaves":29,"pages":131}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":540,"pages":446,"accounts":17479},
+"stats": {"requests":546,"pages":452,"accounts":17779},
 "updatedAt": "2026-12-26T10:07:39.042Z"
 }

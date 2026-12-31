@@ -1237,12 +1237,12 @@
 | 393 | [Bat-Enkh Badarch](https://github.com/21-5Savage) <sub>&#64;21-5Savage</sub> | **25** | 20 | 0 | 0 | 1 |
 | 394 | [Khatanbaatar](https://github.com/khatanbaatar) <sub>&#64;khatanbaatar</sub> | **25** | 19 | 3 | 0 | 0 |
 | 395 | [Usko](https://github.com/usukhbayarp34-cmyk) <sub>&#64;usukhbayarp34-cmyk</sub> | **25** | 11 | 0 | 0 | 0 |
-| 396 | [Mojuh](https://github.com/Mojurex) <sub>&#64;Mojurex</sub> | **25** | 9 | 0 | 0 | 0 |
-| 397 | [Ariunbileg](https://github.com/alphhs) <sub>&#64;alphhs</sub> | **24** | 23 | 0 | 0 | 0 |
-| 398 | [ZZkt](https://github.com/orangerkt) <sub>&#64;orangerkt</sub> | **24** | 21 | 0 | 0 | 0 |
-| 399 | [TengerS](https://github.com/Tngr0) <sub>&#64;Tngr0</sub> | **24** | 21 | 0 | 0 | 0 |
-| 400 | [Tergel Munkhdelger](https://github.com/mtergel) <sub>&#64;mtergel</sub> | **24** | 18 | 0 | 0 | 2 |
-| 401 | [Тэлмэн Жавхлан](https://github.com/bvziee) <sub>&#64;bvziee</sub> | **24** | 15 | 0 | 0 | 0 |
+| 396 | [Ariunbileg](https://github.com/alphhs) <sub>&#64;alphhs</sub> | **24** | 23 | 0 | 0 | 0 |
+| 397 | [ZZkt](https://github.com/orangerkt) <sub>&#64;orangerkt</sub> | **24** | 21 | 0 | 0 | 0 |
+| 398 | [TengerS](https://github.com/Tngr0) <sub>&#64;Tngr0</sub> | **24** | 21 | 0 | 0 | 0 |
+| 399 | [Tergel Munkhdelger](https://github.com/mtergel) <sub>&#64;mtergel</sub> | **24** | 18 | 0 | 0 | 2 |
+| 400 | [Тэлмэн Жавхлан](https://github.com/bvziee) <sub>&#64;bvziee</sub> | **24** | 15 | 0 | 0 | 0 |
+| 401 | [Mojuh](https://github.com/Mojurex) <sub>&#64;Mojurex</sub> | **24** | 9 | 0 | 0 | 0 |
 | 402 | [Temuulen](https://github.com/temuulennibno) <sub>&#64;temuulennibno</sub> | **24** | 1 | 5 | 3 | 5 |
 | 403 | [Buyankhishig Chuluunbaatar](https://github.com/buyankhishig23) <sub>&#64;buyankhishig23</sub> | **23** | 22 | 0 | 0 | 0 |
 | 404 | [Tuvshinsaikhan Tegshee](https://github.com/tuvshinml) <sub>&#64;tuvshinml</sub> | **23** | 22 | 0 | 0 | 0 |

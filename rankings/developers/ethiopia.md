@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/b0y-hunt403"><img src="https://avatars.githubusercontent.com/u/155321477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b0y-hunt403"><b>b0y403</b></a><br><sub>&#64;b0y-hunt403</sub></td>
-<td align="right"><b>343</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">34</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Yidnekachew-cmd"><img src="https://avatars.githubusercontent.com/u/104775335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yidnekachew-cmd"><b>Yidne Kassahun</b></a><br><sub>&#64;Yidnekachew-cmd</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">36</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -243,13 +243,13 @@
 <td align="right">32</td>
 <td><a href="https://github.com/motigemeda97-rgb"><img src="https://avatars.githubusercontent.com/u/249481479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motigemeda97-rgb"><b>Moti Gemeda</b></a><br><sub>&#64;motigemeda97-rgb</sub></td>
 <td align="right"><b>318</b></td>
-<td align="right">18</td>
+<td align="right">21</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/biruk1122"><img src="https://avatars.githubusercontent.com/u/97092282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biruk1122"><b>Biruk Fikadu</b></a><br><sub>&#64;biruk1122</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>315</b></td>
 <td align="right">47</td>
 <td><sub>Addis Abeba Ethiopia</sub></td>
 </tr>

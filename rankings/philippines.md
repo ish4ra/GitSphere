@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">105</td>
 <td>Java</td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/jskherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jskherman/imprecv"><b>jskherman/imprecv</b></a><br><sub>A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data.</sub></td>
-<td align="right"><b>518</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">80</td>
 <td>Typst</td>
 </tr>
@@ -755,7 +755,7 @@
 | QML | 1 | ▌ | 813 | #39 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 633 | #59 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 597 | #63 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
-| Typst | 1 | ▌ | 518 | #75 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
+| Typst | 1 | ▌ | 517 | #75 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 501 | #79 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 
 </details>

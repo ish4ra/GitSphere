@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Mavros-Lykos"><img src="https://avatars.githubusercontent.com/u/87313168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mavros-Lykos"><b>Charaka Hashan</b></a><br><sub>&#64;Mavros-Lykos</sub></td>
-<td align="right"><b>348</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">56</td>
 <td><sub>Veyangoda, Sri Lanka</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/machinelearningzuu"><img src="https://avatars.githubusercontent.com/u/41842488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/machinelearningzuu"><b>Isuru Alagiyawanna</b></a><br><sub>&#64;machinelearningzuu</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">239</td>
 <td><sub>colombo, srilanka</sub></td>
 </tr>
@@ -402,45 +402,45 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">2</td>
-<td><sub>SRI LANKA</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/dmrsuranga"><img src="https://avatars.githubusercontent.com/u/19379846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmrsuranga"><b>Ranjith Suranga</b></a><br><sub>&#64;dmrsuranga</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">6</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/udarasan"><img src="https://avatars.githubusercontent.com/u/73924968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udarasan"><b>Udara San</b></a><br><sub>&#64;udarasan</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">112</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/danujav"><img src="https://avatars.githubusercontent.com/u/71526158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danujav"><b>Danuja Greru</b></a><br><sub>&#64;danujav</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">82</td>
 <td><sub>Srilanka</sub></td>
 </tr>
 <tr>
+<td align="right">58</td>
+<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
+<td align="right"><b>317</b></td>
+<td align="right">2</td>
+<td><sub>SRI LANKA</sub></td>
+</tr>
+<tr>
 <td align="right">59</td>
+<td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">28</td>
+<td><sub>Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/prabathLK"><img src="https://avatars.githubusercontent.com/u/106251140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prabathLK"><b>PRABATH KUMARA</b></a><br><sub>&#64;prabathLK</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">21</td>
 <td><sub>Srilanka</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
-<td align="right"><b>313</b></td>
-<td align="right">28</td>
-<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

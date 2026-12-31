@@ -52,7 +52,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickmessing"><b>Nick Messing</b></a><br><sub>&#64;nickmessing</sub></td>
+<td><a href="https://github.com/nickmessing"><img src="https://avatars.githubusercontent.com/u/1633826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickmessing"><b>Nick Messing (Nicolai Moraru)</b></a><br><sub>&#64;nickmessing</sub></td>
 <td align="right"><b>346</b></td>
 <td align="right">59</td>
 <td><sub>Chisinau, Moldova</sub></td>

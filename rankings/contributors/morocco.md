@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/mohammedhrima"><img src="https://avatars.githubusercontent.com/u/71414472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedhrima"><b>mohammed hrima</b></a><br><sub>&#64;mohammedhrima · 316 followers</sub></td>
+<td><a href="https://github.com/mohammedhrima"><img src="https://avatars.githubusercontent.com/u/71414472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedhrima"><b>mohammed hrima</b></a><br><sub>&#64;mohammedhrima · 317 followers</sub></td>
 <td align="right"><b>2,798</b></td>
 <td align="right">2,747</td>
 <td align="right">24</td>
@@ -341,19 +341,19 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/hagmir7"><img src="https://avatars.githubusercontent.com/u/60521945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hagmir7"><b>Hassan Agmir</b></a><br><sub>&#64;hagmir7 · 13 followers</sub></td>
-<td align="right"><b>1,527</b></td>
-<td align="right">1,511</td>
-<td align="right">2</td>
+<td><a href="https://github.com/aymanebouljam"><img src="https://avatars.githubusercontent.com/u/235529830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanebouljam"><b>Aymane Bouljam</b></a><br><sub>&#64;aymanebouljam · 58 followers</sub></td>
+<td align="right"><b>1,526</b></td>
+<td align="right">1,255</td>
+<td align="right">236</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/aymanebouljam"><img src="https://avatars.githubusercontent.com/u/235529830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanebouljam"><b>Aymane Bouljam</b></a><br><sub>&#64;aymanebouljam · 58 followers</sub></td>
-<td align="right"><b>1,526</b></td>
-<td align="right">1,255</td>
-<td align="right">236</td>
+<td><a href="https://github.com/hagmir7"><img src="https://avatars.githubusercontent.com/u/60521945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hagmir7"><b>Hassan Agmir</b></a><br><sub>&#64;hagmir7 · 13 followers</sub></td>
+<td align="right"><b>1,496</b></td>
+<td align="right">1,481</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/heiswayi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heiswayi/the-plain"><b>heiswayi/the-plain</b></a><br><sub>A minimalist Jekyll theme, ideally designed for your personal blog use.</sub></td>
 <td align="right"><b>527</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td>SCSS</td>
 </tr>
 <tr>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,828</b></td>
+<td align="right"><b>21,831</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -319,8 +319,8 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">68</td>
+<td align="right"><b>356</b></td>
+<td align="right">69</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/ivo0509"><img src="https://avatars.githubusercontent.com/u/55908650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivo0509"><b>Ivan Yordanov</b></a><br><sub>&#64;ivo0509</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">28</td>
 <td><sub>Plovdiv,Bulgaria</sub></td>
 </tr>

@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/BandarHL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BandarHL/BHInstagram"><b>BandarHL/BHInstagram</b></a><br><sub>An awesome tweak for Instagram!</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">73</td>
 <td>Objective-C</td>
 </tr>
@@ -746,7 +746,7 @@
 | Shell | 3 | █▍ | 1.1k | #31 <a href="https://github.com/orangci/walls">orangci/walls</a> |
 | Dart | 3 | █▍ | 850 | #34 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
 | C++ | 3 | █▍ | 834 | #49 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
-| Objective-C | 2 | █ | 931 | #24 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
+| Objective-C | 2 | █ | 932 | #24 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
 | Swift | 2 | █ | 750 | #20 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
 | Ruby | 1 | ▌ | 504 | #29 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 421 | #37 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |

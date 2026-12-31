@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/fmind"><img src="https://avatars.githubusercontent.com/u/3929438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmind"><b>Médéric Hurier (Fmind)</b></a><br><sub>&#64;fmind</sub></td>
 <td align="right"><b>313</b></td>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>

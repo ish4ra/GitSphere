@@ -701,20 +701,20 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/WayneStaticScientist"><img src="https://avatars.githubusercontent.com/u/38685831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WayneStaticScientist"><b>WayneScientist</b></a><br><sub>&#64;WayneStaticScientist · 4 followers</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">405</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/TadiwanasheZvidzaRodney"><img src="https://avatars.githubusercontent.com/u/124642536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadiwanasheZvidzaRodney"><b>Tadiwanashe Zvidza</b></a><br><sub>&#64;TadiwanasheZvidzaRodney · 48 followers</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">365</td>
 <td align="right">30</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><a href="https://github.com/WayneStaticScientist"><img src="https://avatars.githubusercontent.com/u/38685831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WayneStaticScientist"><b>WayneScientist</b></a><br><sub>&#64;WayneStaticScientist · 4 followers</sub></td>
+<td align="right"><b>413</b></td>
+<td align="right">397</td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>

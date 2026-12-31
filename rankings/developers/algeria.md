@@ -964,7 +964,7 @@
 | 322 | [Anis](https://github.com/anisloum) <sub>&#64;anisloum</sub> | **59** | 2 | <sub>Algeria</sub> |
 | 323 | [LoopingLily🌸](https://github.com/hasnahadd) <sub>&#64;hasnahadd</sub> | **58** | 136 | <sub>algeria</sub> |
 | 324 | [MohammedBelkacem](https://github.com/MohammedBelkacem) <sub>&#64;MohammedBelkacem</sub> | **58** | 68 | <sub>Algeria</sub> |
-| 325 | [Abdelhak AISSAT](https://github.com/abdelhak2406) <sub>&#64;abdelhak2406</sub> | **58** | 62 | <sub>Algeria</sub> |
+| 325 | [Abdelhak AISSAT](https://github.com/abdelhak2406) <sub>&#64;abdelhak2406</sub> | **58** | 63 | <sub>Algeria</sub> |
 | 326 | [ikram messaoud](https://github.com/ikram713) <sub>&#64;ikram713</sub> | **58** | 35 | <sub>algiers - Algeria</sub> |
 | 327 | [Yakoub](https://github.com/ATOUIYakoub) <sub>&#64;ATOUIYakoub</sub> | **58** | 26 | <sub>Setif,Algeria</sub> |
 | 328 | [Mohanned Kadache](https://github.com/muohannedxd) <sub>&#64;muohannedxd</sub> | **58** | 18 | <sub>Algeria</sub> |

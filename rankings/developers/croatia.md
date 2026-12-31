@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">249</td>
 <td><sub>Split, Croatia</sub></td>
 </tr>
@@ -927,7 +927,7 @@
 | 285 | [Branimir Ričko](https://github.com/branc116) <sub>&#64;branc116</sub> | **35** | 86 | <sub>Croatia</sub> |
 | 286 | [Davor Hrg](https://github.com/hrgdavor) <sub>&#64;hrgdavor</sub> | **35** | 72 | <sub>Croatia</sub> |
 | 287 | [Igor Rinkovec](https://github.com/TheWildHorse) <sub>&#64;TheWildHorse</sub> | **35** | 52 | <sub>Croatia</sub> |
-| 288 | [Susko3](https://github.com/Susko3) <sub>&#64;Susko3</sub> | **35** | 48 | <sub>Croatia</sub> |
+| 288 | [Susko3](https://github.com/Susko3) <sub>&#64;Susko3</sub> | **35** | 49 | <sub>Croatia</sub> |
 | 289 | [Luka Blašković](https://github.com/lukablaskovic) <sub>&#64;lukablaskovic</sub> | **35** | 44 | <sub>Pula, Croatia</sub> |
 | 290 | [Mislav Vuletić](https://github.com/MasterMedo) <sub>&#64;MasterMedo</sub> | **35** | 40 | <sub>Zagreb</sub> |
 | 291 | [Antonio Pavlinović](https://github.com/apavlinovic) <sub>&#64;apavlinovic</sub> | **35** | 36 | <sub>Croatia</sub> |

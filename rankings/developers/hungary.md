@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Aayush9029"><img src="https://avatars.githubusercontent.com/u/43297314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aayush9029"><b>Aayush</b></a><br><sub>&#64;Aayush9029</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>266</b></td>
 <td align="right">120</td>
 <td><sub>SF / NY / TO</sub></td>
 </tr>

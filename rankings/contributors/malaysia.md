@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;488k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;489k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MY.json">JSON</a>
 
 </div>
 
@@ -134,21 +134,21 @@
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/ijat"><img src="https://avatars.githubusercontent.com/u/6663845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ijat"><b>Ijat</b></a><br><sub>&#64;ijat · 8 followers</sub></td>
+<td align="right"><b>5,601</b></td>
+<td align="right">5,578</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/l33tdawg"><img src="https://avatars.githubusercontent.com/u/16606836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l33tdawg"><b>L33tdawg</b></a><br><sub>&#64;l33tdawg · 75 followers</sub></td>
 <td align="right"><b>5,423</b></td>
 <td align="right">4,731</td>
 <td align="right">575</td>
 <td align="right">42</td>
 <td align="right">29</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/ijat"><img src="https://avatars.githubusercontent.com/u/6663845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ijat"><b>Ijat</b></a><br><sub>&#64;ijat · 8 followers</sub></td>
-<td align="right"><b>5,291</b></td>
-<td align="right">5,271</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">15</td>

@@ -973,13 +973,13 @@
 | 137 | [Hudson Mateque](https://github.com/Hudson512) <sub>&#64;Hudson512</sub> | **246** | 198 | 23 | 0 | 0 |
 | 138 | [Tiago&#95;vr](https://github.com/Tiago-007852) <sub>&#64;Tiago-007852</sub> | **243** | 213 | 13 | 0 | 0 |
 | 139 | [Israel Cassute](https://github.com/Israzuba0023) <sub>&#64;Israzuba0023</sub> | **242** | 150 | 2 | 0 | 0 |
-| 140 | [Edson Rodrigues](https://github.com/ImaCod3r) <sub>&#64;ImaCod3r</sub> | **240** | 222 | 0 | 0 | 0 |
-| 141 | [Diano C. Budimbo Já](https://github.com/dianobudimboja) <sub>&#64;dianobudimboja</sub> | **238** | 222 | 5 | 0 | 0 |
-| 142 | [Cláudio Victor](https://github.com/claudiovictors) <sub>&#64;claudiovictors</sub> | **235** | 208 | 1 | 0 | 0 |
-| 143 | [Braga Dos Santos](https://github.com/bragadossantos) <sub>&#64;bragadossantos</sub> | **234** | 183 | 16 | 0 | 13 |
-| 144 | [Cafu Dev](https://github.com/Emicy963) <sub>&#64;Emicy963</sub> | **233** | 214 | 10 | 0 | 0 |
-| 145 | [Alfredo Baptista](https://github.com/alfredobaptista) <sub>&#64;alfredobaptista</sub> | **233** | 213 | 0 | 0 | 0 |
-| 146 | [Dizono Vundu](https://github.com/Cxdy008) <sub>&#64;Cxdy008</sub> | **232** | 138 | 49 | 5 | 33 |
+| 140 | [Diano C. Budimbo Já](https://github.com/dianobudimboja) <sub>&#64;dianobudimboja</sub> | **238** | 222 | 5 | 0 | 0 |
+| 141 | [Cláudio Victor](https://github.com/claudiovictors) <sub>&#64;claudiovictors</sub> | **235** | 208 | 1 | 0 | 0 |
+| 142 | [Braga Dos Santos](https://github.com/bragadossantos) <sub>&#64;bragadossantos</sub> | **234** | 183 | 16 | 0 | 13 |
+| 143 | [Cafu Dev](https://github.com/Emicy963) <sub>&#64;Emicy963</sub> | **233** | 214 | 10 | 0 | 0 |
+| 144 | [Alfredo Baptista](https://github.com/alfredobaptista) <sub>&#64;alfredobaptista</sub> | **233** | 213 | 0 | 0 | 0 |
+| 145 | [Dizono Vundu](https://github.com/Cxdy008) <sub>&#64;Cxdy008</sub> | **232** | 138 | 49 | 5 | 33 |
+| 146 | [Edson Rodrigues](https://github.com/ImaCod3r) <sub>&#64;ImaCod3r</sub> | **230** | 212 | 0 | 0 | 0 |
 | 147 | [Valdniro Albino](https://github.com/valdniroalbino) <sub>&#64;valdniroalbino</sub> | **229** | 162 | 31 | 19 | 10 |
 | 148 | [Cleidy Fumança](https://github.com/cleidyDev) <sub>&#64;cleidyDev</sub> | **229** | 148 | 50 | 21 | 3 |
 | 149 | [Armando Makuayanga Kalipi](https://github.com/OManoMiro) <sub>&#64;OManoMiro</sub> | **228** | 218 | 0 | 0 | 0 |
@@ -1262,13 +1262,13 @@
 | 418 | [António Ch. Garcia](https://github.com/antoniogarciadev) <sub>&#64;antoniogarciadev</sub> | **74** | 58 | 7 | 0 | 0 |
 | 419 | [José Alberto Manuel](https://github.com/jose005111) <sub>&#64;jose005111</sub> | **74** | 54 | 7 | 0 | 0 |
 | 420 | [Ohana Bento](https://github.com/ohana-creator) <sub>&#64;ohana-creator</sub> | **74** | 53 | 3 | 0 | 10 |
-| 421 | [Josemar Vicente](https://github.com/josemarVicente) <sub>&#64;josemarVicente</sub> | **73** | 66 | 0 | 0 | 0 |
-| 422 | [Fernando Sebastião](https://github.com/fernando-sebastiao) <sub>&#64;fernando-sebastiao</sub> | **73** | 62 | 0 | 0 | 0 |
-| 423 | [Jesse Fortunato](https://github.com/bytemauta) <sub>&#64;bytemauta</sub> | **73** | 62 | 0 | 0 | 0 |
-| 424 | [Ercílio Júlio](https://github.com/ErCiLio2) <sub>&#64;ErCiLio2</sub> | **73** | 60 | 1 | 0 | 0 |
-| 425 | [Eudesmagno Manuel João Miguel](https://github.com/Eudesmagnomiguel) <sub>&#64;Eudesmagnomiguel</sub> | **72** | 69 | 0 | 0 | 0 |
-| 426 | [Dev Angolano](https://github.com/devangolano) <sub>&#64;devangolano</sub> | **72** | 69 | 0 | 0 | 0 |
-| 427 | [Adelino Sousa Manuel](https://github.com/Adilson19) <sub>&#64;Adilson19</sub> | **72** | 68 | 0 | 0 | 0 |
+| 421 | [Adelino Sousa Manuel](https://github.com/Adilson19) <sub>&#64;Adilson19</sub> | **73** | 70 | 0 | 0 | 0 |
+| 422 | [Josemar Vicente](https://github.com/josemarVicente) <sub>&#64;josemarVicente</sub> | **73** | 66 | 0 | 0 | 0 |
+| 423 | [Fernando Sebastião](https://github.com/fernando-sebastiao) <sub>&#64;fernando-sebastiao</sub> | **73** | 62 | 0 | 0 | 0 |
+| 424 | [Jesse Fortunato](https://github.com/bytemauta) <sub>&#64;bytemauta</sub> | **73** | 62 | 0 | 0 | 0 |
+| 425 | [Ercílio Júlio](https://github.com/ErCiLio2) <sub>&#64;ErCiLio2</sub> | **73** | 60 | 1 | 0 | 0 |
+| 426 | [Eudesmagno Manuel João Miguel](https://github.com/Eudesmagnomiguel) <sub>&#64;Eudesmagnomiguel</sub> | **72** | 69 | 0 | 0 | 0 |
+| 427 | [Dev Angolano](https://github.com/devangolano) <sub>&#64;devangolano</sub> | **72** | 69 | 0 | 0 | 0 |
 | 428 | [Alberto Kitumba](https://github.com/TheKitumba) <sub>&#64;TheKitumba</sub> | **72** | 67 | 0 | 0 | 0 |
 | 429 | [Anilson Da Silva Pedro](https://github.com/anilp07x) <sub>&#64;anilp07x</sub> | **72** | 64 | 0 | 0 | 0 |
 | 430 | [Djey&#64;TQ](https://github.com/djeytq) <sub>&#64;djeytq</sub> | **72** | 64 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,553 of 2,258 discovered developers (705 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 113 of 134 in round 1.
+- **Location discovery:** term 116 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

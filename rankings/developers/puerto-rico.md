@@ -1128,18 +1128,18 @@
 | 486 | [cliu822](https://github.com/cliu822) <sub>&#64;cliu822</sub> | **4** | 35 | <sub>Puerto Rico</sub> |
 | 487 | [Héctor Orellana](https://github.com/horeyes) <sub>&#64;horeyes</sub> | **4** | 35 | <sub>San Lorenzo, Puerto Rico</sub> |
 | 488 | [Gabriel](https://github.com/elpezpr) <sub>&#64;elpezpr</sub> | **4** | 34 | <sub>San Juan, Puerto Rico</sub> |
-| 489 | [Osvaldo D. Rivera, PhD](https://github.com/osvaldorivera) <sub>&#64;osvaldorivera</sub> | **4** | 31 | <sub>Puerto Rico</sub> |
-| 490 | [Jorge A Ortiz](https://github.com/jorgeortiz41) <sub>&#64;jorgeortiz41</sub> | **4** | 30 | <sub>Puerto Rico</sub> |
-| 491 | [Jose Mayo Jr.](https://github.com/MayitoPR3) <sub>&#64;MayitoPR3</sub> | **4** | 29 | <sub>Caguas, PR</sub> |
-| 492 | [José F. Reyes-Santana](https://github.com/prsws) <sub>&#64;prsws</sub> | **4** | 26 | <sub>San Juan, Puerto Rico</sub> |
-| 493 | [Bryan Ramos](https://github.com/Bryan-tech-coder) <sub>&#64;Bryan-tech-coder</sub> | **4** | 24 | <sub>Puerto Rico</sub> |
-| 494 | [José Miranda](https://github.com/joseamirandavelez) <sub>&#64;joseamirandavelez</sub> | **4** | 24 | <sub>Isabela, Puerto Rico</sub> |
-| 495 | [Esteban](https://github.com/mbbous) <sub>&#64;mbbous</sub> | **4** | 23 | <sub>Puerto Rico</sub> |
-| 496 | [Superxwolf](https://github.com/Superxwolf) <sub>&#64;Superxwolf</sub> | **4** | 22 | <sub>Puerto Rico</sub> |
-| 497 | [ardelgado](https://github.com/Albith) <sub>&#64;Albith</sub> | **4** | 20 | <sub>Puerto Rico</sub> |
-| 498 | [Jose Nieves](https://github.com/jnieves2177) <sub>&#64;jnieves2177</sub> | **4** | 20 | <sub>Puerto Rico</sub> |
-| 499 | [Alex Guadalupe](https://github.com/AlexGuadalupe) <sub>&#64;AlexGuadalupe</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
-| 500 | [Angel Vázquez](https://github.com/avazquezpr) <sub>&#64;avazquezpr</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
+| 489 | [Jorge A Ortiz](https://github.com/jorgeortiz41) <sub>&#64;jorgeortiz41</sub> | **4** | 30 | <sub>Puerto Rico</sub> |
+| 490 | [Jose Mayo Jr.](https://github.com/MayitoPR3) <sub>&#64;MayitoPR3</sub> | **4** | 29 | <sub>Caguas, PR</sub> |
+| 491 | [José F. Reyes-Santana](https://github.com/prsws) <sub>&#64;prsws</sub> | **4** | 26 | <sub>San Juan, Puerto Rico</sub> |
+| 492 | [Bryan Ramos](https://github.com/Bryan-tech-coder) <sub>&#64;Bryan-tech-coder</sub> | **4** | 24 | <sub>Puerto Rico</sub> |
+| 493 | [José Miranda](https://github.com/joseamirandavelez) <sub>&#64;joseamirandavelez</sub> | **4** | 24 | <sub>Isabela, Puerto Rico</sub> |
+| 494 | [Esteban](https://github.com/mbbous) <sub>&#64;mbbous</sub> | **4** | 23 | <sub>Puerto Rico</sub> |
+| 495 | [Superxwolf](https://github.com/Superxwolf) <sub>&#64;Superxwolf</sub> | **4** | 22 | <sub>Puerto Rico</sub> |
+| 496 | [ardelgado](https://github.com/Albith) <sub>&#64;Albith</sub> | **4** | 20 | <sub>Puerto Rico</sub> |
+| 497 | [Jose Nieves](https://github.com/jnieves2177) <sub>&#64;jnieves2177</sub> | **4** | 20 | <sub>Puerto Rico</sub> |
+| 498 | [Alex Guadalupe](https://github.com/AlexGuadalupe) <sub>&#64;AlexGuadalupe</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
+| 499 | [Angel Vázquez](https://github.com/avazquezpr) <sub>&#64;avazquezpr</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
+| 500 | [Greg-466](https://github.com/Greg-CS) <sub>&#64;Greg-CS</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
 
 </details>
 
@@ -1148,59 +1148,59 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Greg-466](https://github.com/Greg-CS) <sub>&#64;Greg-CS</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
-| 502 | [Elvin O. Ortiz Collazo](https://github.com/elvinortiz3) <sub>&#64;elvinortiz3</sub> | **4** | 18 | <sub>Cidra Puerto Rico</sub> |
-| 503 | [Bill Long](https://github.com/segfahlt) <sub>&#64;segfahlt</sub> | **4** | 18 | <sub>Puerto Rico</sub> |
-| 504 | [AbigailCastroFigueroa](https://github.com/AbigailCastroFigueroa) <sub>&#64;AbigailCastroFigueroa</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
-| 505 | [Edwin J. Estrella Ayala](https://github.com/pdeguayaba) <sub>&#64;pdeguayaba</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
-| 506 | [Ronaldo Flores Nazario](https://github.com/ronaldoflores9) <sub>&#64;ronaldoflores9</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
-| 507 | [Taimara Colón López](https://github.com/TaimaraColon) <sub>&#64;TaimaraColon</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
-| 508 | [A.M.E](https://github.com/babylon-detective) <sub>&#64;babylon-detective</sub> | **4** | 16 | <sub>San Juan, Puerto Rico</sub> |
-| 509 | [Jared Beguelin](https://github.com/GorillaFu) <sub>&#64;GorillaFu</sub> | **4** | 16 | <sub>San Juan, Puerto Rico</sub> |
-| 510 | [Luis Romero Sevilla](https://github.com/oremorsiul15) <sub>&#64;oremorsiul15</sub> | **4** | 16 | <sub>Puerto Rico</sub> |
-| 511 | [Jeremy Etienne](https://github.com/sequencejeg) <sub>&#64;sequencejeg</sub> | **4** | 15 | <sub>Puerto Rico</sub> |
-| 512 | [Kevin J. Gomez](https://github.com/kevgom018) <sub>&#64;kevgom018</sub> | **4** | 14 | <sub>Mayagüez, Puerto Rico</sub> |
-| 513 | [Mario Flores](https://github.com/Marito95) <sub>&#64;Marito95</sub> | **4** | 14 | <sub>Barranquitas Puerto Rico</sub> |
-| 514 | [Josepher Camilo Santiago](https://github.com/TechnoColliderCode) <sub>&#64;TechnoColliderCode</sub> | **4** | 14 | <sub>Toa Baja, Puerto Rico</sub> |
-| 515 | [Valeria Santiago Reyes](https://github.com/valeriadatabiz) <sub>&#64;valeriadatabiz</sub> | **4** | 14 | <sub>Puerto Rico</sub> |
-| 516 | [Mariana Pérez Méndez](https://github.com/MariPM2) <sub>&#64;MariPM2</sub> | **4** | 13 | <sub>Puerto Rico</sub> |
-| 517 | [Carlos M](https://github.com/cmorellh) <sub>&#64;cmorellh</sub> | **4** | 12 | <sub>Puerto Rico</sub> |
-| 518 | [Gerardo G Irizarry](https://github.com/CreatorCosmo) <sub>&#64;CreatorCosmo</sub> | **4** | 12 | <sub>Puerto Rico</sub> |
-| 519 | [Pedro R. Duquesne](https://github.com/EpicDuque) <sub>&#64;EpicDuque</sub> | **4** | 12 | <sub>San Juan, Puerto Rico</sub> |
-| 520 | [Saulo Almeda Nieves](https://github.com/devSaudeep) <sub>&#64;devSaudeep</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
-| 521 | [Dianne De Jesus](https://github.com/diannedejesus) <sub>&#64;diannedejesus</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
-| 522 | [Justin](https://github.com/enjoywithouthey) <sub>&#64;enjoywithouthey</sub> | **4** | 11 | <sub>San Diego &amp; Puerto Rico</sub> |
-| 523 | [Julio César Mercado Quiñones](https://github.com/juliouscm) <sub>&#64;juliouscm</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
-| 524 | [Yeshua Colon](https://github.com/Seclusion-5150) <sub>&#64;Seclusion-5150</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
-| 525 | [Alex Matias](https://github.com/AlexAbner5) <sub>&#64;AlexAbner5</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
-| 526 | [Christian Rosado](https://github.com/chrispink15) <sub>&#64;chrispink15</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
-| 527 | [Cristian R Melendez Gonzalez](https://github.com/cristianrmelendez) <sub>&#64;cristianrmelendez</sub> | **4** | 9 | <sub>Mayaguez, Puerto Rico</sub> |
-| 528 | [Luis Torres](https://github.com/lmtorres) <sub>&#64;lmtorres</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
-| 529 | [Luis A. Cátala García](https://github.com/Static-V01D) <sub>&#64;Static-V01D</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
-| 530 | [Manuel Sandoz](https://github.com/ManuelSandoz) <sub>&#64;ManuelSandoz</sub> | **4** | 8 | <sub>Puerto Rico</sub> |
-| 531 | [Nomar I. Medina Dávila](https://github.com/MedinaNomar) <sub>&#64;MedinaNomar</sub> | **4** | 8 | <sub>Mayagüez, Puerto Rico</sub> |
-| 532 | [Julien Verfaillie](https://github.com/sfacs) <sub>&#64;sfacs</sub> | **4** | 8 | <sub>Guaynabo, Puerto Rico</sub> |
-| 533 | [Brian Morales Pagan](https://github.com/BrianMorales98) <sub>&#64;BrianMorales98</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
-| 534 | [Gabriel Maldonado Colón](https://github.com/Gamaco) <sub>&#64;Gamaco</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
-| 535 | [Pepe Ortiz](https://github.com/pepeortiz) <sub>&#64;pepeortiz</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
-| 536 | [Angel Portalatin](https://github.com/Techno857) <sub>&#64;Techno857</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
-| 537 | [Juan Sanchez](https://github.com/xulgos) <sub>&#64;xulgos</sub> | **4** | 7 | <sub>Caguas, Puerto Rico</sub> |
-| 538 | [Armando](https://github.com/armandempr) <sub>&#64;armandempr</sub> | **4** | 6 | <sub>Puerto Rico</sub> |
-| 539 | [Madeline Pérez](https://github.com/MadelinePS) <sub>&#64;MadelinePS</sub> | **4** | 5 | <sub>Puerto Rico</sub> |
-| 540 | [Jessica Quintana](https://github.com/quintana0004) <sub>&#64;quintana0004</sub> | **4** | 5 | <sub>Vega Baja, Puerto Rico</sub> |
-| 541 | [Carlos Rivera](https://github.com/caarlos29) <sub>&#64;caarlos29</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
-| 542 | [Johan De Jesus](https://github.com/johandpr) <sub>&#64;johandpr</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
-| 543 | [Normando Hernández](https://github.com/normandohernandez) <sub>&#64;normandohernandez</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
-| 544 | [Carlos Alemán](https://github.com/alemandiazcarlos) <sub>&#64;alemandiazcarlos</sub> | **4** | 3 | <sub>Puerto Rico</sub> |
-| 545 | [Pao](https://github.com/alicearoman) <sub>&#64;alicearoman</sub> | **4** | 3 | <sub>Puerto Rico</sub> |
-| 546 | [Juan Gadiel Rosado Colón](https://github.com/juangadiel) <sub>&#64;juangadiel</sub> | **4** | 3 | <sub>San Juan, Puerto Rico</sub> |
-| 547 | [Juancarlos Moldes](https://github.com/JuankyMoldes) <sub>&#64;JuankyMoldes</sub> | **4** | 3 | <sub>San Juan, Puerto Rico</sub> |
-| 548 | [Francisco E. Jiménez](https://github.com/fjimenez) <sub>&#64;fjimenez</sub> | **4** | 2 | <sub>Guaynabo, pr</sub> |
-| 549 | [Francisco Martir](https://github.com/franky423) <sub>&#64;franky423</sub> | **4** | 2 | <sub>Puerto Rico</sub> |
-| 550 | [Guillermo Carrion](https://github.com/gcarrion-gfrmedia) <sub>&#64;gcarrion-gfrmedia</sub> | **4** | 2 | <sub>Puerto Rico</sub> |
-| 551 | [R3tsy](https://github.com/JimCaraballo) <sub>&#64;JimCaraballo</sub> | **4** | 2 | <sub>Mayagüez, PR</sub> |
-| 552 | [Jose Miguel Gomez](https://github.com/josemiguel100) <sub>&#64;josemiguel100</sub> | **4** | 2 | <sub>San Juan, Puerto Rico</sub> |
-| 553 | [Orlando Marrero](https://github.com/OrlandoFabian) <sub>&#64;OrlandoFabian</sub> | **4** | 2 | <sub>Caguas, Puerto Rico</sub> |
+| 501 | [Elvin O. Ortiz Collazo](https://github.com/elvinortiz3) <sub>&#64;elvinortiz3</sub> | **4** | 18 | <sub>Cidra Puerto Rico</sub> |
+| 502 | [Bill Long](https://github.com/segfahlt) <sub>&#64;segfahlt</sub> | **4** | 18 | <sub>Puerto Rico</sub> |
+| 503 | [AbigailCastroFigueroa](https://github.com/AbigailCastroFigueroa) <sub>&#64;AbigailCastroFigueroa</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
+| 504 | [Edwin J. Estrella Ayala](https://github.com/pdeguayaba) <sub>&#64;pdeguayaba</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
+| 505 | [Ronaldo Flores Nazario](https://github.com/ronaldoflores9) <sub>&#64;ronaldoflores9</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
+| 506 | [Taimara Colón López](https://github.com/TaimaraColon) <sub>&#64;TaimaraColon</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
+| 507 | [A.M.E](https://github.com/babylon-detective) <sub>&#64;babylon-detective</sub> | **4** | 16 | <sub>San Juan, Puerto Rico</sub> |
+| 508 | [Jared Beguelin](https://github.com/GorillaFu) <sub>&#64;GorillaFu</sub> | **4** | 16 | <sub>San Juan, Puerto Rico</sub> |
+| 509 | [Luis Romero Sevilla](https://github.com/oremorsiul15) <sub>&#64;oremorsiul15</sub> | **4** | 16 | <sub>Puerto Rico</sub> |
+| 510 | [Jeremy Etienne](https://github.com/sequencejeg) <sub>&#64;sequencejeg</sub> | **4** | 15 | <sub>Puerto Rico</sub> |
+| 511 | [Kevin J. Gomez](https://github.com/kevgom018) <sub>&#64;kevgom018</sub> | **4** | 14 | <sub>Mayagüez, Puerto Rico</sub> |
+| 512 | [Mario Flores](https://github.com/Marito95) <sub>&#64;Marito95</sub> | **4** | 14 | <sub>Barranquitas Puerto Rico</sub> |
+| 513 | [Josepher Camilo Santiago](https://github.com/TechnoColliderCode) <sub>&#64;TechnoColliderCode</sub> | **4** | 14 | <sub>Toa Baja, Puerto Rico</sub> |
+| 514 | [Valeria Santiago Reyes](https://github.com/valeriadatabiz) <sub>&#64;valeriadatabiz</sub> | **4** | 14 | <sub>Puerto Rico</sub> |
+| 515 | [Mariana Pérez Méndez](https://github.com/MariPM2) <sub>&#64;MariPM2</sub> | **4** | 13 | <sub>Puerto Rico</sub> |
+| 516 | [Carlos M](https://github.com/cmorellh) <sub>&#64;cmorellh</sub> | **4** | 12 | <sub>Puerto Rico</sub> |
+| 517 | [Gerardo G Irizarry](https://github.com/CreatorCosmo) <sub>&#64;CreatorCosmo</sub> | **4** | 12 | <sub>Puerto Rico</sub> |
+| 518 | [Pedro R. Duquesne](https://github.com/EpicDuque) <sub>&#64;EpicDuque</sub> | **4** | 12 | <sub>San Juan, Puerto Rico</sub> |
+| 519 | [Saulo Almeda Nieves](https://github.com/devSaudeep) <sub>&#64;devSaudeep</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
+| 520 | [Dianne De Jesus](https://github.com/diannedejesus) <sub>&#64;diannedejesus</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
+| 521 | [Justin](https://github.com/enjoywithouthey) <sub>&#64;enjoywithouthey</sub> | **4** | 11 | <sub>San Diego &amp; Puerto Rico</sub> |
+| 522 | [Julio César Mercado Quiñones](https://github.com/juliouscm) <sub>&#64;juliouscm</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
+| 523 | [Yeshua Colon](https://github.com/Seclusion-5150) <sub>&#64;Seclusion-5150</sub> | **4** | 11 | <sub>Puerto Rico</sub> |
+| 524 | [Alex Matias](https://github.com/AlexAbner5) <sub>&#64;AlexAbner5</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
+| 525 | [Christian Rosado](https://github.com/chrispink15) <sub>&#64;chrispink15</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
+| 526 | [Cristian R Melendez Gonzalez](https://github.com/cristianrmelendez) <sub>&#64;cristianrmelendez</sub> | **4** | 9 | <sub>Mayaguez, Puerto Rico</sub> |
+| 527 | [Luis Torres](https://github.com/lmtorres) <sub>&#64;lmtorres</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
+| 528 | [Luis A. Cátala García](https://github.com/Static-V01D) <sub>&#64;Static-V01D</sub> | **4** | 9 | <sub>Puerto Rico</sub> |
+| 529 | [Manuel Sandoz](https://github.com/ManuelSandoz) <sub>&#64;ManuelSandoz</sub> | **4** | 8 | <sub>Puerto Rico</sub> |
+| 530 | [Nomar I. Medina Dávila](https://github.com/MedinaNomar) <sub>&#64;MedinaNomar</sub> | **4** | 8 | <sub>Mayagüez, Puerto Rico</sub> |
+| 531 | [Julien Verfaillie](https://github.com/sfacs) <sub>&#64;sfacs</sub> | **4** | 8 | <sub>Guaynabo, Puerto Rico</sub> |
+| 532 | [Brian Morales Pagan](https://github.com/BrianMorales98) <sub>&#64;BrianMorales98</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
+| 533 | [Gabriel Maldonado Colón](https://github.com/Gamaco) <sub>&#64;Gamaco</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
+| 534 | [Pepe Ortiz](https://github.com/pepeortiz) <sub>&#64;pepeortiz</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
+| 535 | [Angel Portalatin](https://github.com/Techno857) <sub>&#64;Techno857</sub> | **4** | 7 | <sub>Puerto Rico</sub> |
+| 536 | [Juan Sanchez](https://github.com/xulgos) <sub>&#64;xulgos</sub> | **4** | 7 | <sub>Caguas, Puerto Rico</sub> |
+| 537 | [Armando](https://github.com/armandempr) <sub>&#64;armandempr</sub> | **4** | 6 | <sub>Puerto Rico</sub> |
+| 538 | [Madeline Pérez](https://github.com/MadelinePS) <sub>&#64;MadelinePS</sub> | **4** | 5 | <sub>Puerto Rico</sub> |
+| 539 | [Jessica Quintana](https://github.com/quintana0004) <sub>&#64;quintana0004</sub> | **4** | 5 | <sub>Vega Baja, Puerto Rico</sub> |
+| 540 | [Carlos Rivera](https://github.com/caarlos29) <sub>&#64;caarlos29</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
+| 541 | [Johan De Jesus](https://github.com/johandpr) <sub>&#64;johandpr</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
+| 542 | [Normando Hernández](https://github.com/normandohernandez) <sub>&#64;normandohernandez</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
+| 543 | [Carlos Alemán](https://github.com/alemandiazcarlos) <sub>&#64;alemandiazcarlos</sub> | **4** | 3 | <sub>Puerto Rico</sub> |
+| 544 | [Pao](https://github.com/alicearoman) <sub>&#64;alicearoman</sub> | **4** | 3 | <sub>Puerto Rico</sub> |
+| 545 | [Juan Gadiel Rosado Colón](https://github.com/juangadiel) <sub>&#64;juangadiel</sub> | **4** | 3 | <sub>San Juan, Puerto Rico</sub> |
+| 546 | [Juancarlos Moldes](https://github.com/JuankyMoldes) <sub>&#64;JuankyMoldes</sub> | **4** | 3 | <sub>San Juan, Puerto Rico</sub> |
+| 547 | [Francisco E. Jiménez](https://github.com/fjimenez) <sub>&#64;fjimenez</sub> | **4** | 2 | <sub>Guaynabo, pr</sub> |
+| 548 | [Francisco Martir](https://github.com/franky423) <sub>&#64;franky423</sub> | **4** | 2 | <sub>Puerto Rico</sub> |
+| 549 | [Guillermo Carrion](https://github.com/gcarrion-gfrmedia) <sub>&#64;gcarrion-gfrmedia</sub> | **4** | 2 | <sub>Puerto Rico</sub> |
+| 550 | [R3tsy](https://github.com/JimCaraballo) <sub>&#64;JimCaraballo</sub> | **4** | 2 | <sub>Mayagüez, PR</sub> |
+| 551 | [Jose Miguel Gomez](https://github.com/josemiguel100) <sub>&#64;josemiguel100</sub> | **4** | 2 | <sub>San Juan, Puerto Rico</sub> |
+| 552 | [Orlando Marrero](https://github.com/OrlandoFabian) <sub>&#64;OrlandoFabian</sub> | **4** | 2 | <sub>Caguas, Puerto Rico</sub> |
+| 553 | [Osvaldo D. Rivera, PhD](https://github.com/osvaldorivera) <sub>&#64;osvaldorivera</sub> | **4** | 2 | <sub>Puerto Rico</sub> |
 | 554 | [Seleno Development](https://github.com/SelenoDev) <sub>&#64;SelenoDev</sub> | **4** | 2 | <sub>Mayaguez, Puerto Rico</sub> |
 | 555 | [Miguel Pilar](https://github.com/GuerillaImp) <sub>&#64;GuerillaImp</sub> | **4** | 1 | <sub>Puerto Rico</sub> |
 | 556 | [Include Girls](https://github.com/Includegirl) <sub>&#64;Includegirl</sub> | **4** | 1 | <sub>Puerto Rico</sub> |

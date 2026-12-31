@@ -431,7 +431,7 @@
   {"rank":422,"id":"U_kgDOB1X_zg","login":"MrShahrom","name":"Shahrom Bobojonov","url":"https://github.com/MrShahrom","avatarUrl":"https://avatars.githubusercontent.com/u/123076558?s=80&v=4","followers":4,"publicRepos":16,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":423,"id":"U_kgDOB_q-ZQ","login":"Themirzoev","name":"MirzoAli","url":"https://github.com/Themirzoev","avatarUrl":"https://avatars.githubusercontent.com/u/133873253?s=80&v=4","followers":4,"publicRepos":14,"location":"Dushanbe, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":424,"id":"U_kgDODQ91Tg","login":"umedjon-dev","name":"Umedjon Nazarov","url":"https://github.com/umedjon-dev","avatarUrl":"https://avatars.githubusercontent.com/u/219116878?s=80&v=4","followers":4,"publicRepos":14,"location":"Dushanbe","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-26"},
-  {"rank":425,"id":"MDQ6VXNlcjcxNjg5MTg1","login":"Muhammad-developer","name":"Вафоев Мухаммадчон Умедчонович","url":"https://github.com/Muhammad-developer","avatarUrl":"https://avatars.githubusercontent.com/u/71689185?s=80&v=4","followers":4,"publicRepos":13,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
+  {"rank":425,"id":"MDQ6VXNlcjcxNjg5MTg1","login":"Muhammad-developer","name":"Вафоев Мухаммадчон Умедчонович","url":"https://github.com/Muhammad-developer","avatarUrl":"https://avatars.githubusercontent.com/u/71689185?s=80&v=4","followers":4,"publicRepos":13,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":426,"id":"U_kgDOB9LTcA","login":"usmonabdullaev","name":"Usmon","url":"https://github.com/usmonabdullaev","avatarUrl":"https://avatars.githubusercontent.com/u/131257200?s=80&v=4","followers":4,"publicRepos":13,"location":"Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":427,"id":"MDQ6VXNlcjg5MDEwNjEx","login":"akirasulov","name":"Akmal Rasulov","url":"https://github.com/akirasulov","avatarUrl":"https://avatars.githubusercontent.com/u/89010611?s=80&v=4","followers":4,"publicRepos":12,"location":"Dushanbe, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":428,"id":"U_kgDOC-rVrA","login":"noz1m","name":"Nozim","url":"https://github.com/noz1m","avatarUrl":"https://avatars.githubusercontent.com/u/199939500?s=80&v=4","followers":4,"publicRepos":12,"location":"Tajikistan(Dushanbe)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCIZY6g","login":"dimklik","name":"KodTJ","url":"https://github.com/dimklik","avatarUrl":"https://avatars.githubusercontent.com/u/143022314?s=80&v=4","followers":0,"publicRepos":2,"location":"Tajikistan/Khujand","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjY4NDk2MjIy","login":"diyorbek02","name":"RAIS","url":"https://github.com/diyorbek02","avatarUrl":"https://avatars.githubusercontent.com/u/68496222?s=80&v=4","followers":0,"publicRepos":2,"location":"Таджикистан","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "c6ebc404372ae815",
-"updatedAt": "2026-12-31T14:23:36.971Z",
+"contentHash": "cb6eb43dcd19613e",
+"updatedAt": "2026-12-31T15:07:22.557Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T14:23:36.971Z"
+"generatedAt": "2026-12-31T15:07:22.557Z"
 }

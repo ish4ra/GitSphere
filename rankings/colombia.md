@@ -369,13 +369,13 @@
 <td align="right">50</td>
 <td><img src="https://github.com/judero01col.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judero01col/GMap.NET"><b>judero01col/GMap.NET</b></a><br><sub>Open-source .NET mapping for Windows Forms, WPF, Avalonia, and Blazor (Web and MAUI Hybrid). Map tiles, caching, routin…</sub></td>
 <td align="right"><b>519</b></td>
-<td align="right">222</td>
+<td align="right">221</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/botero-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botero-dev/bl_datasmith"><b>botero-dev/bl&#95;datasmith</b></a><br><sub>UE Datasmith importer/exporter for Blender</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">70</td>
 <td>Python</td>
 </tr>

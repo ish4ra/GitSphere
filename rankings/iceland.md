@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/sverrirs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sverrirs/jekyll-paginate-v2"><b>sverrirs/jekyll-paginate-v2</b></a><br><sub>Pagination Generator for Jekyll 3 (enhanced replacement for the old built-in jekyll-paginate gem) ⛺</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">277</td>
 <td>Ruby</td>
 </tr>

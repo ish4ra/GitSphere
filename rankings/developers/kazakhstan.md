@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/PhysShell"><img src="https://avatars.githubusercontent.com/u/45852143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhysShell"><b>PhysShell</b></a><br><sub>&#64;PhysShell</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">462</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
@@ -1312,62 +1312,62 @@
 | 662 | [XOR](https://github.com/m-bikko) <sub>&#64;m-bikko</sub> | **18** | 94 | <sub>Almaty, Kazakhstan</sub> |
 | 663 | [Glebov Boris](https://github.com/avatar29A) <sub>&#64;avatar29A</sub> | **18** | 80 | <sub>Almaty</sub> |
 | 664 | [Serge K Lebedev](https://github.com/lebedev) <sub>&#64;lebedev</sub> | **18** | 65 | <sub>Almaty, Kazakhstan</sub> |
-| 665 | [Nurbek](https://github.com/NurbekGithub) <sub>&#64;NurbekGithub</sub> | **18** | 59 | <sub>Astana, Kazakhstan</sub> |
-| 666 | [yanekissayabully](https://github.com/yanekissayabully) <sub>&#64;yanekissayabully</sub> | **18** | 59 | <sub>Almaty</sub> |
-| 667 | [Jarek Šedý](https://github.com/jareksedy) <sub>&#64;jareksedy</sub> | **18** | 54 | <sub>Almaty, Kazakhstan</sub> |
-| 668 | [Bogdan Sergeev](https://github.com/bogdansergeevbes) <sub>&#64;bogdansergeevbes</sub> | **18** | 53 | <sub>Almaty</sub> |
-| 669 | [Vyacheslav Vorobyov](https://github.com/vjache) <sub>&#64;vjache</sub> | **18** | 52 | <sub>Kazakhstan</sub> |
-| 670 | [Alibek](https://github.com/Alishkoo) <sub>&#64;Alishkoo</sub> | **18** | 49 | <sub>Kazakhstan, Almaty</sub> |
-| 671 | [Nurmukhamed](https://github.com/nurmek51) <sub>&#64;nurmek51</sub> | **18** | 44 | <sub>Kazakhstan</sub> |
-| 672 | [Beknur](https://github.com/raissov) <sub>&#64;raissov</sub> | **18** | 44 | <sub>Astana, Kazakhstan</sub> |
-| 673 | [Dmitriy](https://github.com/dissesmac) <sub>&#64;dissesmac</sub> | **18** | 42 | <sub>Almaty, Kazakhstan</sub> |
-| 674 | [Ilya](https://github.com/nawm77) <sub>&#64;nawm77</sub> | **18** | 42 | <sub>Almaty</sub> |
-| 675 | [Raiymbek Nazymkhan](https://github.com/RamboXD) <sub>&#64;RamboXD</sub> | **18** | 42 | <sub>Kazakhstan</sub> |
-| 676 | [Saib Abdullayev](https://github.com/Hose9817) <sub>&#64;Hose9817</sub> | **18** | 41 | <sub>Kazakhstan, Almaty</sub> |
-| 677 | [Ibrashov Danial](https://github.com/w0ikid) <sub>&#64;w0ikid</sub> | **18** | 39 | <sub>Almaty</sub> |
-| 678 | [Alan](https://github.com/EdelAlan) <sub>&#64;EdelAlan</sub> | **18** | 38 | <sub>Almaty</sub> |
-| 679 | [Daniyar](https://github.com/DanyeIIo) <sub>&#64;DanyeIIo</sub> | **18** | 35 | <sub>Almaty</sub> |
-| 680 | [Adilzhan Baidalin](https://github.com/AdilzhanB) <sub>&#64;AdilzhanB</sub> | **18** | 33 | <sub>Almaty, Kazakhstan</sub> |
-| 681 | [Zaur](https://github.com/mestoev) <sub>&#64;mestoev</sub> | **18** | 33 | <sub>Kazakhstan</sub> |
-| 682 | [Maxim Shammasov](https://github.com/shammasov-max) <sub>&#64;shammasov-max</sub> | **18** | 33 | <sub>Almaty</sub> |
-| 683 | [Sergey Reshetnikov](https://github.com/PrVrSs) <sub>&#64;PrVrSs</sub> | **18** | 31 | <sub>Almaty</sub> |
-| 684 | [Samgar](https://github.com/sama-kun) <sub>&#64;sama-kun</sub> | **18** | 31 | <sub>Kazakhstan</sub> |
-| 685 | [Yrysbek Nessipkulov](https://github.com/yrysNM) <sub>&#64;yrysNM</sub> | **18** | 31 | <sub>Almaty</sub> |
-| 686 | [Savchenko Ivan](https://github.com/Aiving) <sub>&#64;Aiving</sub> | **18** | 30 | <sub>Kazakhstan</sub> |
-| 687 | [Akzhol Issaliyev](https://github.com/akzhol1337) <sub>&#64;akzhol1337</sub> | **18** | 29 | <sub>Kazakhstan</sub> |
-| 688 | [Denis Krumko](https://github.com/deniskrumko) <sub>&#64;deniskrumko</sub> | **18** | 28 | <sub>Almaty, Kazakhstan</sub> |
-| 689 | [Pavel Korolev](https://github.com/pavelkorolevxyz) <sub>&#64;pavelkorolevxyz</sub> | **18** | 28 | <sub>Almaty, Kazakhstan</sub> |
-| 690 | [Merey Kaliyev](https://github.com/yeahmerey) <sub>&#64;yeahmerey</sub> | **18** | 27 | <sub>Almaty</sub> |
-| 691 | [Nivaro](https://github.com/NivaroCodes) <sub>&#64;NivaroCodes</sub> | **18** | 26 | <sub>Kazakhstan</sub> |
-| 692 | [Nurtas Ilyas](https://github.com/Nurts) <sub>&#64;Nurts</sub> | **18** | 25 | <sub>Nur-Sultan (Astana), Kazakhstan</sub> |
-| 693 | [Toremurat Zholayev](https://github.com/toure20) <sub>&#64;toure20</sub> | **18** | 24 | <sub>Kazakhstan</sub> |
-| 694 | [Assylzhan Zharzhanov](https://github.com/AssylzhanZharzhanov) <sub>&#64;AssylzhanZharzhanov</sub> | **18** | 21 | <sub>Almaty, Kazakhstan</sub> |
-| 695 | [Алекс Рассудихин](https://github.com/punkmachine) <sub>&#64;punkmachine</sub> | **18** | 21 | <sub>Алматы, Казахстан</sub> |
-| 696 | [Nikolay Grebnev](https://github.com/mumiyasss) <sub>&#64;mumiyasss</sub> | **18** | 20 | <sub>Almaty</sub> |
-| 697 | [Ismail](https://github.com/koztimesin) <sub>&#64;koztimesin</sub> | **18** | 19 | <sub>Kazakhstan</sub> |
-| 698 | [Ursadon](https://github.com/Ursadon) <sub>&#64;Ursadon</sub> | **18** | 18 | <sub>Kazakhstan</sub> |
-| 699 | [Dr. Dobermann](https://github.com/dr-dobermann) <sub>&#64;dr-dobermann</sub> | **18** | 17 | <sub>Almaty, Kazakhstan</sub> |
-| 700 | [Sergey Myssak](https://github.com/SergeyMyssak) <sub>&#64;SergeyMyssak</sub> | **18** | 17 | <sub>Pavlodar, Kazakhstan</sub> |
-| 701 | [Nursultan Akim](https://github.com/ninsent) <sub>&#64;ninsent</sub> | **18** | 16 | <sub>Kazakhstan</sub> |
-| 702 | [julia semenuk](https://github.com/artefucktor) <sub>&#64;artefucktor</sub> | **18** | 14 | <sub>Kazakhstan</sub> |
-| 703 | [Islam Abdymazhit](https://github.com/abdymazhit) <sub>&#64;abdymazhit</sub> | **18** | 11 | <sub>Almaty, Kazakhstan</sub> |
-| 704 | [saint mr](https://github.com/rishq) <sub>&#64;rishq</sub> | **18** | 11 | <sub>Kazakhstan</sub> |
-| 705 | [Gennadiy Zakharov (Геннадий Захаров)](https://github.com/globa-me) <sub>&#64;globa-me</sub> | **18** | 10 | <sub>Almaty, Kazakhstan</sub> |
-| 706 | [Sansay41](https://github.com/Sansay411) <sub>&#64;Sansay411</sub> | **18** | 10 | <sub>Kazakhstan</sub> |
-| 707 | [Ibrahhim Tlektes](https://github.com/tlkt7) <sub>&#64;tlkt7</sub> | **18** | 10 | <sub>Kazakhstan, Almaty</sub> |
-| 708 | [Nurtay Zholdaskaliyev](https://github.com/wupsi) <sub>&#64;wupsi</sub> | **18** | 10 | <sub>Almaty, Kazakhstan</sub> |
-| 709 | [Poorya Sheikh](https://github.com/pooryasheikh) <sub>&#64;pooryasheikh</sub> | **18** | 7 | <sub>Almaty</sub> |
-| 710 | [Sergey Vassilyev](https://github.com/vmkcom) <sub>&#64;vmkcom</sub> | **18** | 7 | <sub>Almaty, Kazakhstan</sub> |
-| 711 | [Aisultan Khalelov](https://github.com/aissultan) <sub>&#64;aissultan</sub> | **18** | 4 | <sub>Almaty, Kazakhstan</sub> |
-| 712 | [Aitan Qamet](https://github.com/AitanQamet) <sub>&#64;AitanQamet</sub> | **18** | 4 | <sub>Almaty, Kazakstan</sub> |
-| 713 | [Askat Kuzdeuov](https://github.com/akuzdeuov) <sub>&#64;akuzdeuov</sub> | **18** | 1 | <sub>Astana, Kazakhstan</sub> |
-| 714 | [Amir](https://github.com/flutberry) <sub>&#64;flutberry</sub> | **18** | 0 | <sub>Almaty</sub> |
-| 715 | [Roman Surkoff](https://github.com/s-rb) <sub>&#64;s-rb</sub> | **17** | 200 | <sub>Kazakhstan</sub> |
-| 716 | [Vlad](https://github.com/FallenStarrr) <sub>&#64;FallenStarrr</sub> | **17** | 139 | <sub>Kazakhstan</sub> |
-| 717 | [Amir](https://github.com/amirkenesbay) <sub>&#64;amirkenesbay</sub> | **17** | 101 | <sub>Nur-Sultan, Kazakhstan</sub> |
-| 718 | [Evstifeev Roman](https://github.com/Fak3) <sub>&#64;Fak3</sub> | **17** | 99 | <sub>Almaty, Kazakhstan</sub> |
-| 719 | [Arystan](https://github.com/arys) <sub>&#64;arys</sub> | **17** | 66 | <sub>Kazakhstan, Astana</sub> |
-| 720 | [Daniil Rakhmatulin](https://github.com/qwertukg) <sub>&#64;qwertukg</sub> | **17** | 60 | <sub>Almaty, Kazakhstan</sub> |
+| 665 | [yanekissayabully](https://github.com/yanekissayabully) <sub>&#64;yanekissayabully</sub> | **18** | 59 | <sub>Almaty</sub> |
+| 666 | [Jarek Šedý](https://github.com/jareksedy) <sub>&#64;jareksedy</sub> | **18** | 54 | <sub>Almaty, Kazakhstan</sub> |
+| 667 | [Bogdan Sergeev](https://github.com/bogdansergeevbes) <sub>&#64;bogdansergeevbes</sub> | **18** | 53 | <sub>Almaty</sub> |
+| 668 | [Vyacheslav Vorobyov](https://github.com/vjache) <sub>&#64;vjache</sub> | **18** | 52 | <sub>Kazakhstan</sub> |
+| 669 | [Alibek](https://github.com/Alishkoo) <sub>&#64;Alishkoo</sub> | **18** | 49 | <sub>Kazakhstan, Almaty</sub> |
+| 670 | [Nurmukhamed](https://github.com/nurmek51) <sub>&#64;nurmek51</sub> | **18** | 44 | <sub>Kazakhstan</sub> |
+| 671 | [Beknur](https://github.com/raissov) <sub>&#64;raissov</sub> | **18** | 44 | <sub>Astana, Kazakhstan</sub> |
+| 672 | [Dmitriy](https://github.com/dissesmac) <sub>&#64;dissesmac</sub> | **18** | 42 | <sub>Almaty, Kazakhstan</sub> |
+| 673 | [Ilya](https://github.com/nawm77) <sub>&#64;nawm77</sub> | **18** | 42 | <sub>Almaty</sub> |
+| 674 | [Raiymbek Nazymkhan](https://github.com/RamboXD) <sub>&#64;RamboXD</sub> | **18** | 42 | <sub>Kazakhstan</sub> |
+| 675 | [Saib Abdullayev](https://github.com/Hose9817) <sub>&#64;Hose9817</sub> | **18** | 41 | <sub>Kazakhstan, Almaty</sub> |
+| 676 | [Ibrashov Danial](https://github.com/w0ikid) <sub>&#64;w0ikid</sub> | **18** | 39 | <sub>Almaty</sub> |
+| 677 | [Alan](https://github.com/EdelAlan) <sub>&#64;EdelAlan</sub> | **18** | 38 | <sub>Almaty</sub> |
+| 678 | [Daniyar](https://github.com/DanyeIIo) <sub>&#64;DanyeIIo</sub> | **18** | 35 | <sub>Almaty</sub> |
+| 679 | [Adilzhan Baidalin](https://github.com/AdilzhanB) <sub>&#64;AdilzhanB</sub> | **18** | 33 | <sub>Almaty, Kazakhstan</sub> |
+| 680 | [Zaur](https://github.com/mestoev) <sub>&#64;mestoev</sub> | **18** | 33 | <sub>Kazakhstan</sub> |
+| 681 | [Maxim Shammasov](https://github.com/shammasov-max) <sub>&#64;shammasov-max</sub> | **18** | 33 | <sub>Almaty</sub> |
+| 682 | [Sergey Reshetnikov](https://github.com/PrVrSs) <sub>&#64;PrVrSs</sub> | **18** | 31 | <sub>Almaty</sub> |
+| 683 | [Samgar](https://github.com/sama-kun) <sub>&#64;sama-kun</sub> | **18** | 31 | <sub>Kazakhstan</sub> |
+| 684 | [Yrysbek Nessipkulov](https://github.com/yrysNM) <sub>&#64;yrysNM</sub> | **18** | 31 | <sub>Almaty</sub> |
+| 685 | [Savchenko Ivan](https://github.com/Aiving) <sub>&#64;Aiving</sub> | **18** | 30 | <sub>Kazakhstan</sub> |
+| 686 | [Akzhol Issaliyev](https://github.com/akzhol1337) <sub>&#64;akzhol1337</sub> | **18** | 29 | <sub>Kazakhstan</sub> |
+| 687 | [Denis Krumko](https://github.com/deniskrumko) <sub>&#64;deniskrumko</sub> | **18** | 28 | <sub>Almaty, Kazakhstan</sub> |
+| 688 | [Pavel Korolev](https://github.com/pavelkorolevxyz) <sub>&#64;pavelkorolevxyz</sub> | **18** | 28 | <sub>Almaty, Kazakhstan</sub> |
+| 689 | [Merey Kaliyev](https://github.com/yeahmerey) <sub>&#64;yeahmerey</sub> | **18** | 27 | <sub>Almaty</sub> |
+| 690 | [Nivaro](https://github.com/NivaroCodes) <sub>&#64;NivaroCodes</sub> | **18** | 26 | <sub>Kazakhstan</sub> |
+| 691 | [Nurtas Ilyas](https://github.com/Nurts) <sub>&#64;Nurts</sub> | **18** | 25 | <sub>Nur-Sultan (Astana), Kazakhstan</sub> |
+| 692 | [Toremurat Zholayev](https://github.com/toure20) <sub>&#64;toure20</sub> | **18** | 24 | <sub>Kazakhstan</sub> |
+| 693 | [Assylzhan Zharzhanov](https://github.com/AssylzhanZharzhanov) <sub>&#64;AssylzhanZharzhanov</sub> | **18** | 21 | <sub>Almaty, Kazakhstan</sub> |
+| 694 | [Алекс Рассудихин](https://github.com/punkmachine) <sub>&#64;punkmachine</sub> | **18** | 21 | <sub>Алматы, Казахстан</sub> |
+| 695 | [Nikolay Grebnev](https://github.com/mumiyasss) <sub>&#64;mumiyasss</sub> | **18** | 20 | <sub>Almaty</sub> |
+| 696 | [Ismail](https://github.com/koztimesin) <sub>&#64;koztimesin</sub> | **18** | 19 | <sub>Kazakhstan</sub> |
+| 697 | [Ursadon](https://github.com/Ursadon) <sub>&#64;Ursadon</sub> | **18** | 18 | <sub>Kazakhstan</sub> |
+| 698 | [Dr. Dobermann](https://github.com/dr-dobermann) <sub>&#64;dr-dobermann</sub> | **18** | 17 | <sub>Almaty, Kazakhstan</sub> |
+| 699 | [Sergey Myssak](https://github.com/SergeyMyssak) <sub>&#64;SergeyMyssak</sub> | **18** | 17 | <sub>Pavlodar, Kazakhstan</sub> |
+| 700 | [Nursultan Akim](https://github.com/ninsent) <sub>&#64;ninsent</sub> | **18** | 16 | <sub>Kazakhstan</sub> |
+| 701 | [julia semenuk](https://github.com/artefucktor) <sub>&#64;artefucktor</sub> | **18** | 14 | <sub>Kazakhstan</sub> |
+| 702 | [Islam Abdymazhit](https://github.com/abdymazhit) <sub>&#64;abdymazhit</sub> | **18** | 11 | <sub>Almaty, Kazakhstan</sub> |
+| 703 | [saint mr](https://github.com/rishq) <sub>&#64;rishq</sub> | **18** | 11 | <sub>Kazakhstan</sub> |
+| 704 | [Gennadiy Zakharov (Геннадий Захаров)](https://github.com/globa-me) <sub>&#64;globa-me</sub> | **18** | 10 | <sub>Almaty, Kazakhstan</sub> |
+| 705 | [Sansay41](https://github.com/Sansay411) <sub>&#64;Sansay411</sub> | **18** | 10 | <sub>Kazakhstan</sub> |
+| 706 | [Ibrahhim Tlektes](https://github.com/tlkt7) <sub>&#64;tlkt7</sub> | **18** | 10 | <sub>Kazakhstan, Almaty</sub> |
+| 707 | [Nurtay Zholdaskaliyev](https://github.com/wupsi) <sub>&#64;wupsi</sub> | **18** | 10 | <sub>Almaty, Kazakhstan</sub> |
+| 708 | [Poorya Sheikh](https://github.com/pooryasheikh) <sub>&#64;pooryasheikh</sub> | **18** | 7 | <sub>Almaty</sub> |
+| 709 | [Sergey Vassilyev](https://github.com/vmkcom) <sub>&#64;vmkcom</sub> | **18** | 7 | <sub>Almaty, Kazakhstan</sub> |
+| 710 | [Aisultan Khalelov](https://github.com/aissultan) <sub>&#64;aissultan</sub> | **18** | 4 | <sub>Almaty, Kazakhstan</sub> |
+| 711 | [Aitan Qamet](https://github.com/AitanQamet) <sub>&#64;AitanQamet</sub> | **18** | 4 | <sub>Almaty, Kazakstan</sub> |
+| 712 | [Askat Kuzdeuov](https://github.com/akuzdeuov) <sub>&#64;akuzdeuov</sub> | **18** | 1 | <sub>Astana, Kazakhstan</sub> |
+| 713 | [Amir](https://github.com/flutberry) <sub>&#64;flutberry</sub> | **18** | 0 | <sub>Almaty</sub> |
+| 714 | [Roman Surkoff](https://github.com/s-rb) <sub>&#64;s-rb</sub> | **17** | 200 | <sub>Kazakhstan</sub> |
+| 715 | [Vlad](https://github.com/FallenStarrr) <sub>&#64;FallenStarrr</sub> | **17** | 139 | <sub>Kazakhstan</sub> |
+| 716 | [Amir](https://github.com/amirkenesbay) <sub>&#64;amirkenesbay</sub> | **17** | 101 | <sub>Nur-Sultan, Kazakhstan</sub> |
+| 717 | [Evstifeev Roman](https://github.com/Fak3) <sub>&#64;Fak3</sub> | **17** | 99 | <sub>Almaty, Kazakhstan</sub> |
+| 718 | [Arystan](https://github.com/arys) <sub>&#64;arys</sub> | **17** | 66 | <sub>Kazakhstan, Astana</sub> |
+| 719 | [Daniil Rakhmatulin](https://github.com/qwertukg) <sub>&#64;qwertukg</sub> | **17** | 60 | <sub>Almaty, Kazakhstan</sub> |
+| 720 | [Nurbek](https://github.com/NurbekGithub) <sub>&#64;NurbekGithub</sub> | **17** | 59 | <sub>Astana, Kazakhstan</sub> |
 | 721 | [Yuliya Niaverava](https://github.com/YuliyaMinsk) <sub>&#64;YuliyaMinsk</sub> | **17** | 57 | <sub>Almaty, Kazakhstan</sub> |
 | 722 | [Lavrentiy Rubtsov](https://github.com/Rnbsov) <sub>&#64;Rnbsov</sub> | **17** | 56 | <sub>Kazakhstan, Astana</sub> |
 | 723 | [Bibars](https://github.com/Bibars-Amangeldy) <sub>&#64;Bibars-Amangeldy</sub> | **17** | 53 | <sub>Almaty</sub> |

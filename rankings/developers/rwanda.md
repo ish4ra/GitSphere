@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/alexissengangabo07"><img src="https://avatars.githubusercontent.com/u/55744981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexissengangabo07"><b>Dr. Code</b></a><br><sub>&#64;alexissengangabo07</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">63</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/musayann"><img src="https://avatars.githubusercontent.com/u/29999003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musayann"><b>Yannick Musafiri</b></a><br><sub>&#64;musayann</sub></td>
-<td align="right"><b>96</b></td>
+<td align="right"><b>97</b></td>
 <td align="right">99</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>

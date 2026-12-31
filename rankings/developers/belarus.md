@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/t3z4"><img src="https://avatars.githubusercontent.com/u/334409533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t3z4"><b>Tezza</b></a><br><sub>&#64;t3z4</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">7</td>
 <td><sub>Hrodna</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/saldatCrus"><img src="https://avatars.githubusercontent.com/u/43013151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saldatCrus"><b>SaldatCrus Exe</b></a><br><sub>&#64;saldatCrus</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">11</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -1365,8 +1365,8 @@
 | 715 | [asyan4ik](https://github.com/asyan4ik) <sub>&#64;asyan4ik</sub> | **11** | 60 | <sub>Belarus/Minsk</sub> |
 | 716 | [hotrush](https://github.com/hotrush) <sub>&#64;hotrush</sub> | **11** | 60 | <sub>Minsk, Belarus</sub> |
 | 717 | [Misha Bireta](https://github.com/BeWoler) <sub>&#64;BeWoler</sub> | **11** | 52 | <sub>Belarus</sub> |
-| 718 | [Eugen](https://github.com/eugen0329) <sub>&#64;eugen0329</sub> | **11** | 51 | <sub>Belarus</sub> |
-| 719 | [Vyacheslav](https://github.com/SlavaUp) <sub>&#64;SlavaUp</sub> | **11** | 51 | <sub>Belarus</sub> |
+| 718 | [Vyacheslav](https://github.com/SlavaUp) <sub>&#64;SlavaUp</sub> | **11** | 52 | <sub>Belarus</sub> |
+| 719 | [Eugen](https://github.com/eugen0329) <sub>&#64;eugen0329</sub> | **11** | 51 | <sub>Belarus</sub> |
 | 720 | [Marian](https://github.com/mario-amazing) <sub>&#64;mario-amazing</sub> | **11** | 47 | <sub>Belarus</sub> |
 | 721 | [Alex Chuev](https://github.com/alex-chuev) <sub>&#64;alex-chuev</sub> | **11** | 46 | <sub>Minsk, Belarus</sub> |
 | 722 | [Vadim Zahariev](https://github.com/delfvad) <sub>&#64;delfvad</sub> | **11** | 42 | <sub>Minsk, Belarus</sub> |

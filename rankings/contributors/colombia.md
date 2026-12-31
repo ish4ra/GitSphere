@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/pandres95"><img src="https://avatars.githubusercontent.com/u/2502577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pandres95"><b>Pablo Andrés Dorado Suárez</b></a><br><sub>&#64;pandres95 · 80 followers</sub></td>
+<td align="right"><b>3,934</b></td>
+<td align="right">2,082</td>
+<td align="right">1,199</td>
+<td align="right">185</td>
+<td align="right">461</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/santiquiroz"><img src="https://avatars.githubusercontent.com/u/20863170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santiquiroz"><b>Santiago Quiroz upegui</b></a><br><sub>&#64;santiquiroz · 45 followers</sub></td>
 <td align="right"><b>3,828</b></td>
 <td align="right">3,717</td>
@@ -160,22 +169,13 @@
 <td align="right">23</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/jdvelasq"><img src="https://avatars.githubusercontent.com/u/8204100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdvelasq"><b>Juan David Velásquez-Henao</b></a><br><sub>&#64;jdvelasq · 542 followers</sub></td>
 <td align="right"><b>3,824</b></td>
 <td align="right">3,809</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/pandres95"><img src="https://avatars.githubusercontent.com/u/2502577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pandres95"><b>Pablo Andrés Dorado Suárez</b></a><br><sub>&#64;pandres95 · 80 followers</sub></td>
-<td align="right"><b>3,808</b></td>
-<td align="right">2,029</td>
-<td align="right">1,133</td>
-<td align="right">185</td>
-<td align="right">454</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -1873,7 +1873,7 @@
 | 🥉 | [Daniel](https://github.com/daniel-lxs) <sub>&#64;daniel-lxs</sub> | **1,682** | #9 |
 | 4 | [Gonzalo Peña-Castellanos](https://github.com/goanpeca) <sub>&#64;goanpeca</sub> | **1,520** | #10 |
 | 5 | [Sergio Florez](https://github.com/xergioalex) <sub>&#64;xergioalex</sub> | **1,375** | #3 |
-| 6 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **1,133** | #17 |
+| 6 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **1,199** | #15 |
 | 7 | [Jose Acuña](https://github.com/SantanderAcuna) <sub>&#64;SantanderAcuna</sub> | **953** | #31 |
 | 8 | [Alfonso Andrés López Molina](https://github.com/osnoser1) <sub>&#64;osnoser1</sub> | **847** | #27 |
 | 9 | [Santiago Velásquez](https://github.com/savelasquezs) <sub>&#64;savelasquezs</sub> | **635** | #21 |
@@ -1892,7 +1892,7 @@
 | 4 | [Diego Rodríguez Baquero](https://github.com/DiegoRBaquero) <sub>&#64;DiegoRBaquero</sub> | **220** | #354 |
 | 5 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **213** | #127 |
 | 6 | [Pablo Manjarres](https://github.com/pablomanjarres) <sub>&#64;pablomanjarres</sub> | **210** | #6 |
-| 7 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **185** | #17 |
+| 7 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **185** | #15 |
 | 8 | [Esteban Camargo](https://github.com/Estebmaister) <sub>&#64;Estebmaister</sub> | **142** | #258 |
 | 9 | [Felipe Villa Jaramillo](https://github.com/justjaaara) <sub>&#64;justjaaara</sub> | **124** | #227 |
 | 10 | [Johnny IV Young Ospino](https://github.com/johnny4young) <sub>&#64;johnny4young</sub> | **117** | #1 |
@@ -1911,7 +1911,7 @@
 | 5 | [Daniel Villamizar](https://github.com/CSA-DanielVillamizar) <sub>&#64;CSA-DanielVillamizar</sub> | **731** | #48 |
 | 6 | [Daniel](https://github.com/daniel-lxs) <sub>&#64;daniel-lxs</sub> | **556** | #9 |
 | 7 | [Sebastián Salazar](https://github.com/Sebastian906) <sub>&#64;Sebastian906</sub> | **479** | #35 |
-| 8 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **454** | #17 |
+| 8 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **461** | #15 |
 | 9 | [Hector Suarez](https://github.com/anothernocoder) <sub>&#64;anothernocoder</sub> | **411** | #112 |
 | 10 | [Vladimir Támara Patiño](https://github.com/vtamara) <sub>&#64;vtamara</sub> | **356** | #22 |
 

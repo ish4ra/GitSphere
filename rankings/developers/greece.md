@@ -452,16 +452,16 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/G-MAKROGLOU"><img src="https://avatars.githubusercontent.com/u/40071184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/G-MAKROGLOU"><b>George Makroglou</b></a><br><sub>&#64;G-MAKROGLOU</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">12</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
+<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
 <td align="right"><b>326</b></td>
-<td align="right">28,964</td>
-<td><sub>Greece</sub></td>
+<td align="right">78</td>
+<td><sub>Greece Ελλαδα</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -472,10 +472,10 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
+<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
 <td align="right"><b>325</b></td>
-<td align="right">78</td>
-<td><sub>Greece Ελλαδα</sub></td>
+<td align="right">28,974</td>
+<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

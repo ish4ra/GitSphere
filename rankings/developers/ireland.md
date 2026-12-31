@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/guibranco"><img src="https://avatars.githubusercontent.com/u/3362854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guibranco"><b>Guilherme Branco Stracini</b></a><br><sub>&#64;guibranco</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>930</b></td>
 <td align="right">89</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/kevinheavey"><img src="https://avatars.githubusercontent.com/u/24635973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinheavey"><b>Kevin Heavey</b></a><br><sub>&#64;kevinheavey</sub></td>
 <td align="right"><b>346</b></td>
-<td align="right">112</td>
+<td align="right">113</td>
 <td><sub>Dublin</sub></td>
 </tr>
 <tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/alberteije"><img src="https://avatars.githubusercontent.com/u/136610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alberteije"><b>Albert Eije Barreto Mouta</b></a><br><sub>&#64;alberteije</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>320</b></td>
 <td align="right">49</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/Nilliam"><img src="https://avatars.githubusercontent.com/u/5928938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nilliam"><b>Nilliam Ometto</b></a><br><sub>&#64;Nilliam</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">15</td>
 <td><sub>Ireland, Cork</sub></td>
 </tr>
@@ -1553,7 +1553,7 @@
 | 895 | [Roland Tritsch](https://github.com/rolandtritsch) <sub>&#64;rolandtritsch</sub> | **47** | 214 | <sub>Dublin, Ireland</sub> |
 | 896 | [Samuel Teixeira](https://github.com/samuelteixeiras) <sub>&#64;samuelteixeiras</sub> | **47** | 133 | <sub>Dublin - Ireland</sub> |
 | 897 | [Alif Al Razi](https://github.com/AlifAlRazi) <sub>&#64;AlifAlRazi</sub> | **47** | 121 | <sub>Dublin, Ireland</sub> |
-| 898 | [Seamus Mullan](https://github.com/SeamusMullan) <sub>&#64;SeamusMullan</sub> | **47** | 107 | <sub>Ireland</sub> |
+| 898 | [Seamus Mullan](https://github.com/SeamusMullan) <sub>&#64;SeamusMullan</sub> | **47** | 109 | <sub>Ireland</sub> |
 | 899 | [Maria Doyle](https://github.com/mblue9) <sub>&#64;mblue9</sub> | **47** | 94 | <sub>Ireland</sub> |
 | 900 | [carlos hernandez](https://github.com/roclas) <sub>&#64;roclas</sub> | **47** | 83 | <sub>Dublin, Ireland</sub> |
 | 901 | [Arthur Cordova Stapassoli](https://github.com/arthurcordova) <sub>&#64;arthurcordova</sub> | **47** | 69 | <sub>Ireland - Remote</sub> |

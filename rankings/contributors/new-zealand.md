@@ -125,12 +125,12 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/mynameistito"><img src="https://avatars.githubusercontent.com/u/46318667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mynameistito"><b>Tito</b></a><br><sub>&#64;mynameistito · 44 followers</sub></td>
-<td align="right"><b>9,514</b></td>
-<td align="right">6,896</td>
-<td align="right">1,920</td>
+<td><a href="https://github.com/mynameistito"><img src="https://avatars.githubusercontent.com/u/46318667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mynameistito"><b>Tito</b></a><br><sub>&#64;mynameistito · 47 followers</sub></td>
+<td align="right"><b>9,843</b></td>
+<td align="right">7,114</td>
+<td align="right">2,028</td>
 <td align="right">9</td>
-<td align="right">613</td>
+<td align="right">616</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1875,9 +1875,9 @@
 | 5 | [Erwan JOLY](https://github.com/erwan-joly) <sub>&#64;erwan-joly</sub> | **3,293** | #14 |
 | 6 | [Nathan Broadbent](https://github.com/ndbroadbent) <sub>&#64;ndbroadbent</sub> | **3,041** | #4 |
 | 7 | [Tim](https://github.com/tim-smart) <sub>&#64;tim-smart</sub> | **2,519** | #13 |
-| 8 | [Fanboynz](https://github.com/ryanbr) <sub>&#64;ryanbr</sub> | **1,961** | #1 |
-| 9 | [Jet Pang](https://github.com/jet-pang) <sub>&#64;jet-pang</sub> | **1,940** | #21 |
-| 10 | [Tito](https://github.com/mynameistito) <sub>&#64;mynameistito</sub> | **1,920** | #12 |
+| 8 | [Tito](https://github.com/mynameistito) <sub>&#64;mynameistito</sub> | **2,028** | #12 |
+| 9 | [Fanboynz](https://github.com/ryanbr) <sub>&#64;ryanbr</sub> | **1,961** | #1 |
+| 10 | [Jet Pang](https://github.com/jet-pang) <sub>&#64;jet-pang</sub> | **1,940** | #21 |
 
 </details>
 
@@ -1912,7 +1912,7 @@
 | 6 | [JavaGT](https://github.com/JavaGT) <sub>&#64;JavaGT</sub> | **942** | #36 |
 | 7 | [Berend de Boer](https://github.com/berenddeboer) <sub>&#64;berenddeboer</sub> | **643** | #59 |
 | 8 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **633** | #15 |
-| 9 | [Tito](https://github.com/mynameistito) <sub>&#64;mynameistito</sub> | **613** | #12 |
+| 9 | [Tito](https://github.com/mynameistito) <sub>&#64;mynameistito</sub> | **616** | #12 |
 | 10 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **589** | #5 |
 
 </details>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,397 of 2,495 discovered developers (1,098 awaiting measurement).
+- **Measured:** 1,396 of 2,495 discovered developers (1,099 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

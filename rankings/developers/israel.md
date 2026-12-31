@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/hoodini"><img src="https://avatars.githubusercontent.com/u/48050809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoodini"><b>Yuval Avidani</b></a><br><sub>&#64;hoodini</sub></td>
-<td align="right"><b>357</b></td>
-<td align="right">149</td>
+<td align="right"><b>359</b></td>
+<td align="right">150</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -507,23 +507,23 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/may215"><img src="https://avatars.githubusercontent.com/u/1849258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/may215"><b>Meir Shamay</b></a><br><sub>&#64;may215</sub></td>
+<td align="right"><b>310</b></td>
+<td align="right">114</td>
+<td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/LIJI32"><img src="https://avatars.githubusercontent.com/u/2345928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIJI32"><b>Lior Halphon</b></a><br><sub>&#64;LIJI32</sub></td>
 <td align="right"><b>310</b></td>
 <td align="right">34</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><a href="https://github.com/may215"><img src="https://avatars.githubusercontent.com/u/1849258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/may215"><b>Meir Shamay</b></a><br><sub>&#64;may215</sub></td>
-<td align="right"><b>309</b></td>
-<td align="right">113</td>
-<td><sub>Israel</sub></td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><a href="https://github.com/alexei-led"><img src="https://avatars.githubusercontent.com/u/1898375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexei-led"><b>Alexei Ledenev</b></a><br><sub>&#64;alexei-led</sub></td>
 <td align="right"><b>303</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -771,8 +771,8 @@
 | 137 | [Tomer Rosenfeld](https://github.com/rosenpin) <sub>&#64;rosenpin</sub> | **166** | 86 | <sub>Tel Aviv</sub> |
 | 138 | [Omri Baso](https://github.com/OmriBaso) <sub>&#64;OmriBaso</sub> | **166** | 27 | <sub>Israel</sub> |
 | 139 | [Tally Barak](https://github.com/Tallyb) <sub>&#64;Tallyb</sub> | **164** | 131 | <sub>Israel</sub> |
-| 140 | [Mark Veltzer](https://github.com/veltzer) <sub>&#64;veltzer</sub> | **163** | 224 | <sub>Holon, Israel</sub> |
-| 141 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **163** | 95 | <sub>Jerusalem Israel</sub> |
+| 140 | [Elie Gambache](https://github.com/kdroidFilter) <sub>&#64;kdroidFilter</sub> | **164** | 95 | <sub>Jerusalem Israel</sub> |
+| 141 | [Mark Veltzer](https://github.com/veltzer) <sub>&#64;veltzer</sub> | **163** | 224 | <sub>Holon, Israel</sub> |
 | 142 | [Sagie Gur-Ari](https://github.com/sagiegurari) <sub>&#64;sagiegurari</sub> | **163** | 55 | <sub>Israel</sub> |
 | 143 | [Alon Valadji](https://github.com/alonronin) <sub>&#64;alonronin</sub> | **161** | 135 | <sub>Israel</sub> |
 | 144 | [Shay Ronen](https://github.com/TheSnowGuru) <sub>&#64;TheSnowGuru</sub> | **161** | 89 | <sub>Israel</sub> |

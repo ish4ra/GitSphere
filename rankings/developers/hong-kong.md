@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/zangcc"><img src="https://avatars.githubusercontent.com/u/64825932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zangcc"><b>zangcc</b></a><br><sub>&#64;zangcc</sub></td>
-<td align="right"><b>358</b></td>
+<td align="right"><b>359</b></td>
 <td align="right">15</td>
 <td><sub>HongKong</sub></td>
 </tr>
@@ -735,18 +735,18 @@
 | 101 | [KINO](https://github.com/HViktorTsoi) <sub>&#64;HViktorTsoi</sub> | **324** | 79 | <sub>Hong Kong</sub> |
 | 102 | [Ilmari Heikkinen](https://github.com/kig) <sub>&#64;kig</sub> | **323** | 116 | <sub>Hong Kong</sub> |
 | 103 | [Rui Xu](https://github.com/Xrvitd) <sub>&#64;Xrvitd</sub> | **323** | 40 | <sub>Hong Kong</sub> |
-| 104 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **322** | 227 | <sub>Hong Kong</sub> |
-| 105 | [Jay Jijie Chen](https://github.com/jijiechen) <sub>&#64;jijiechen</sub> | **320** | 114 | <sub>Hong Kong</sub> |
-| 106 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **320** | 68 | <sub>Hong Kong</sub> |
+| 104 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **322** | 231 | <sub>Hong Kong</sub> |
+| 105 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **321** | 68 | <sub>Hong Kong</sub> |
+| 106 | [Jay Jijie Chen](https://github.com/jijiechen) <sub>&#64;jijiechen</sub> | **320** | 114 | <sub>Hong Kong</sub> |
 | 107 | [Tobias Büschel](https://github.com/tobiasbueschel) <sub>&#64;tobiasbueschel</sub> | **320** | 57 | <sub>Hong Kong</sub> |
 | 108 | [Mike Polinowski](https://github.com/mpolinowski) <sub>&#64;mpolinowski</sub> | **319** | 341 | <sub>Shenzhen/Hongkong</sub> |
-| 109 | [Alan Ho](https://github.com/alanho) <sub>&#64;alanho</sub> | **318** | 69 | <sub>Hong Kong</sub> |
-| 110 | [CyanFalse](https://github.com/ChenYFan) <sub>&#64;ChenYFan</sub> | **318** | 51 | <sub>Hongkong</sub> |
+| 109 | [CyanFalse](https://github.com/ChenYFan) <sub>&#64;ChenYFan</sub> | **319** | 51 | <sub>Hongkong</sub> |
+| 110 | [Alan Ho](https://github.com/alanho) <sub>&#64;alanho</sub> | **318** | 69 | <sub>Hong Kong</sub> |
 | 111 | [zrguo](https://github.com/LarFii) <sub>&#64;LarFii</sub> | **317** | 9 | <sub>Hong Kong</sub> |
 | 112 | [T00ls.Com](https://github.com/T00lsCom) <sub>&#64;T00lsCom</sub> | **314** | 9 | <sub>HongKong</sub> |
 | 113 | [Ben Lau](https://github.com/yanpanlau) <sub>&#64;yanpanlau</sub> | **310** | 9 | <sub>Hong Kong</sub> |
 | 114 | [Anyi Rao](https://github.com/anyirao) <sub>&#64;anyirao</sub> | **305** | 20 | <sub>Hong Kong</sub> |
-| 115 | [Skylee Yang](https://github.com/skylee03) <sub>&#64;skylee03</sub> | **303** | 78 | <sub>Hong Kong</sub> |
+| 115 | [Skylee Yang](https://github.com/skylee03) <sub>&#64;skylee03</sub> | **303** | 79 | <sub>Hong Kong</sub> |
 | 116 | [Cathie So, PhD](https://github.com/socathie) <sub>&#64;socathie</sub> | **300** | 47 | <sub>Hong Kong</sub> |
 | 117 | [Ruibin Yuan](https://github.com/a43992899) <sub>&#64;a43992899</sub> | **300** | 35 | <sub>Hong Kong</sub> |
 | 118 | [Robert Gabriel Jakabosky](https://github.com/Neopallium) <sub>&#64;Neopallium</sub> | **296** | 107 | <sub>Hong Kong</sub> |

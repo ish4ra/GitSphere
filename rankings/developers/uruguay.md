@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/tchnorider"><img src="https://avatars.githubusercontent.com/u/14133083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchnorider"><b>Laura L.</b></a><br><sub>&#64;tchnorider</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">30</td>
+<td align="right"><b>362</b></td>
+<td align="right">29</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>

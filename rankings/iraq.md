@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/munafio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munafio/chatify-demo"><b>munafio/chatify-demo</b></a><br><sub>Chatify Laravel Package Demo application</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">195</td>
 <td>PHP</td>
 </tr>

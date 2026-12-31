@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/aikenahac"><img src="https://avatars.githubusercontent.com/u/30961404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aikenahac"><b>Aiken Tine Ahac</b></a><br><sub>&#64;aikenahac</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>Slovenia</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,242 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 149 of 220 in round 1.
+- **Location discovery:** term 152 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

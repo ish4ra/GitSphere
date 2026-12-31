@@ -552,7 +552,7 @@
   {"rank":543,"id":"U_kgDOB4GgTQ","login":"noelpc03","name":"Noel Pérez Calvo","url":"https://github.com/noelpc03","avatarUrl":"https://avatars.githubusercontent.com/u/125935693?s=80&v=4","followers":5,"publicRepos":21,"location":"Havana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":544,"id":"U_kgDOCYMSYw","login":"jccarmenate","name":"Juan Carlos","url":"https://github.com/jccarmenate","avatarUrl":"https://avatars.githubusercontent.com/u/159584867?s=80&v=4","followers":5,"publicRepos":20,"location":"Havana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-29"},
   {"rank":545,"id":"U_kgDOBpPCuw","login":"ArtStyles","name":"Frank Enrique James Hernández","url":"https://github.com/ArtStyles","avatarUrl":"https://avatars.githubusercontent.com/u/110346939?s=80&v=4","followers":5,"publicRepos":19,"location":"Universidad de Ciencias Informáticas, La Habana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":546,"id":"MDQ6VXNlcjIyNzMwODQ=","login":"JuanDaniel","name":"Juan Daniel Santana Rodés","url":"https://github.com/JuanDaniel","avatarUrl":"https://avatars.githubusercontent.com/u/2273084?s=80&v=4","followers":5,"publicRepos":19,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
+  {"rank":546,"id":"MDQ6VXNlcjIyNzMwODQ=","login":"JuanDaniel","name":"Juan Daniel Santana Rodés","url":"https://github.com/JuanDaniel","avatarUrl":"https://avatars.githubusercontent.com/u/2273084?s=80&v=4","followers":5,"publicRepos":19,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":547,"id":"MDQ6VXNlcjEyNjM3MTg2","login":"vladejs","name":"Vladimir López Salvador","url":"https://github.com/vladejs","avatarUrl":"https://avatars.githubusercontent.com/u/12637186?s=80&v=4","followers":5,"publicRepos":18,"location":"Havana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":548,"id":"MDQ6VXNlcjU4NTgzNzk2","login":"nerfeoz","name":"Nerfeoz","url":"https://github.com/nerfeoz","avatarUrl":"https://avatars.githubusercontent.com/u/58583796?s=80&v=4","followers":5,"publicRepos":17,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":549,"id":"U_kgDOBysv4w","login":"saul9809","name":"Saul Fuentes","url":"https://github.com/saul9809","avatarUrl":"https://avatars.githubusercontent.com/u/120270819?s=80&v=4","followers":5,"publicRepos":17,"location":"Habana Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBfFxOg","login":"JustForeFun","name":"Daili Pedraza","url":"https://github.com/JustForeFun","avatarUrl":"https://avatars.githubusercontent.com/u/99709242?s=80&v=4","followers":2,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":1000,"id":"U_kgDOBeNTzg","login":"llastre","name":"Leo","url":"https://github.com/llastre","avatarUrl":"https://avatars.githubusercontent.com/u/98784206?s=80&v=4","followers":2,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "f5ed8883138f384e",
-"updatedAt": "2026-12-31T14:23:36.971Z",
+"contentHash": "7ce9b26baf005092",
+"updatedAt": "2026-12-31T15:07:22.557Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T14:23:36.971Z"
+"generatedAt": "2026-12-31T15:07:22.557Z"
 }

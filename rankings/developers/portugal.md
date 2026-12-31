@@ -738,24 +738,24 @@
 | 104 | [Alcides Fonseca](https://github.com/alcides) <sub>&#64;alcides</sub> | **357** | 127 | <sub>Lisboa, Portugal</sub> |
 | 105 | [Pedro Dias](https://github.com/apocas) <sub>&#64;apocas</sub> | **355** | 92 | <sub>Portugal</sub> |
 | 106 | [Vitalii Rudnykh](https://github.com/a2u) <sub>&#64;a2u</sub> | **350** | 15 | <sub>Portugal</sub> |
-| 107 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **348** | 77 | <sub>Porto - Portugal</sub> |
+| 107 | [Wenceslau Neto](https://github.com/wenceslau) <sub>&#64;wenceslau</sub> | **349** | 77 | <sub>Porto - Portugal</sub> |
 | 108 | [E L E A N D R O](https://github.com/e200) <sub>&#64;e200</sub> | **348** | 45 | <sub>Bragança, Portugal</sub> |
-| 109 | [Michel Pomerantzeff](https://github.com/MichelPomerantzeff) <sub>&#64;MichelPomerantzeff</sub> | **346** | 30 | <sub>Paços de Ferreira, Portugal</sub> |
-| 110 | [Matthias Kretschmann](https://github.com/kremalicious) <sub>&#64;kremalicious</sub> | **345** | 53 | <sub>Lisbon, Portugal</sub> |
+| 109 | [Matthias Kretschmann](https://github.com/kremalicious) <sub>&#64;kremalicious</sub> | **345** | 53 | <sub>Lisbon, Portugal</sub> |
+| 110 | [Michel Pomerantzeff](https://github.com/MichelPomerantzeff) <sub>&#64;MichelPomerantzeff</sub> | **345** | 30 | <sub>Paços de Ferreira, Portugal</sub> |
 | 111 | [Maria Rey](https://github.com/malerey) <sub>&#64;malerey</sub> | **344** | 415 | <sub>Lisboa, Portugal</sub> |
 | 112 | [JarbasAI](https://github.com/JarbasAl) <sub>&#64;JarbasAl</sub> | **343** | 40 | <sub>Portugal</sub> |
 | 113 | [Diego Arthur](https://github.com/digoarthur) <sub>&#64;digoarthur</sub> | **342** | 77 | <sub>Portugal</sub> |
 | 114 | [João Ribeiro](https://github.com/sys4soft) <sub>&#64;sys4soft</sub> | **341** | 21 | <sub>Portugal</sub> |
 | 115 | [Fabrícia Diniz](https://github.com/FabriciaDiniz) <sub>&#64;FabriciaDiniz</sub> | **339** | 29 | <sub>Fiães</sub> |
-| 116 | [Ani](https://github.com/AniLeo) <sub>&#64;AniLeo</sub> | **335** | 23 | <sub>Portugal</sub> |
+| 116 | [Ani](https://github.com/AniLeo) <sub>&#64;AniLeo</sub> | **336** | 23 | <sub>Portugal</sub> |
 | 117 | [Celso Martinho](https://github.com/celso) <sub>&#64;celso</sub> | **332** | 38 | <sub>Lisbon, Portugal</sub> |
 | 118 | [Daniel Cukier](https://github.com/danicuki) <sub>&#64;danicuki</sub> | **324** | 165 | <sub>Portugal</sub> |
-| 119 | [Gabriel Melo](https://github.com/melogabriel) <sub>&#64;melogabriel</sub> | **323** | 28 | <sub>Portugal</sub> |
-| 120 | [Francisco Madeira](https://github.com/xiCO2k) <sub>&#64;xiCO2k</sub> | **322** | 145 | <sub>Portugal</sub> |
-| 121 | [Enivaldo Queiroz](https://github.com/enivaldoqueiroz) <sub>&#64;enivaldoqueiroz</sub> | **320** | 100 | <sub>Portugal - Lisbon</sub> |
-| 122 | [André Restivo](https://github.com/arestivo) <sub>&#64;arestivo</sub> | **320** | 57 | <sub>Porto, Portugal</sub> |
+| 119 | [Francisco Madeira](https://github.com/xiCO2k) <sub>&#64;xiCO2k</sub> | **322** | 145 | <sub>Portugal</sub> |
+| 120 | [Gabriel Melo](https://github.com/melogabriel) <sub>&#64;melogabriel</sub> | **321** | 28 | <sub>Portugal</sub> |
+| 121 | [André Restivo](https://github.com/arestivo) <sub>&#64;arestivo</sub> | **320** | 57 | <sub>Porto, Portugal</sub> |
+| 122 | [Enivaldo Queiroz](https://github.com/enivaldoqueiroz) <sub>&#64;enivaldoqueiroz</sub> | **319** | 100 | <sub>Portugal - Lisbon</sub> |
 | 123 | [Bruno Mikoski](https://github.com/brunomikoski) <sub>&#64;brunomikoski</sub> | **315** | 36 | <sub>Lisbon - Portugal</sub> |
-| 124 | [Tim Sutton](https://github.com/timlinux) <sub>&#64;timlinux</sub> | **314** | 110 | <sub>Portugal</sub> |
+| 124 | [Tim Sutton](https://github.com/timlinux) <sub>&#64;timlinux</sub> | **314** | 111 | <sub>Portugal</sub> |
 | 125 | [Thibault Houdon](https://github.com/ThibH) <sub>&#64;ThibH</sub> | **313** | 28 | <sub>Portugal</sub> |
 | 126 | [Pedro Melo](https://github.com/melo) <sub>&#64;melo</sub> | **311** | 224 | <sub>Figueira da Foz, Portugal</sub> |
 | 127 | [Rui Lopes](https://github.com/rgl) <sub>&#64;rgl</sub> | **310** | 598 | <sub>Lisbon, Portugal</sub> |
@@ -1680,7 +1680,7 @@
 | lisbon portugal | 4 | ▏ | #20 <a href="https://github.com/honeydatax">&#64;honeydatax</a> |
 | Viana do Castelo | 3 | ▏ | #6 <a href="https://github.com/rochacbruno">&#64;rochacbruno</a> |
 | Castelo Branco | 3 | ▏ | #67 <a href="https://github.com/listochkin">&#64;listochkin</a> |
-| Portugal - Lisbon | 3 | ▏ | #121 <a href="https://github.com/enivaldoqueiroz">&#64;enivaldoqueiroz</a> |
+| Portugal - Lisbon | 3 | ▏ | #122 <a href="https://github.com/enivaldoqueiroz">&#64;enivaldoqueiroz</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

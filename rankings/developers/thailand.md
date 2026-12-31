@@ -409,31 +409,31 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">21</td>
-<td><sub>Bangkok, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/B12Plan"><img src="https://avatars.githubusercontent.com/u/161447350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B12Plan"><b>Krungtep</b></a><br><sub>&#64;B12Plan</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">16</td>
 <td><sub>Bangkok</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><b>Khaled</b></a><br><sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">204</td>
+<td align="right">57</td>
+<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
+<td align="right"><b>339</b></td>
+<td align="right">21</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/5argon"><img src="https://avatars.githubusercontent.com/u/5653276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5argon"><b>Sirawat Pitaksarit</b></a><br><sub>&#64;5argon</sub></td>
 <td align="right"><b>337</b></td>
 <td align="right">104</td>
 <td><sub>Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><b>Khaled</b></a><br><sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub></td>
+<td align="right"><b>336</b></td>
+<td align="right">204</td>
+<td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/jerriep"><img src="https://avatars.githubusercontent.com/u/1006420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerriep"><b>Jerrie Pelser</b></a><br><sub>&#64;jerriep</sub></td>
 <td align="right"><b>303</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>

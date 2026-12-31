@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/free-heroku-alternatives"><b>DmitryScaletta/free-heroku-alternatives</b></a><br><sub>Comparison of free Heroku alternatives for backend applications</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">33</td>
+<td align="right">35</td>
 <td>—</td>
 </tr>
 <tr>

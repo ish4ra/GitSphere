@@ -74,23 +74,23 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
-<td align="right"><b>355</b></td>
+<td align="right"><b>354</b></td>
 <td align="right">78</td>
 <td><sub>Yaoundé, CM</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/NgamiBaruch"><img src="https://avatars.githubusercontent.com/u/150728460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NgamiBaruch"><b>NgamiBaruch</b></a><br><sub>&#64;NgamiBaruch</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">24</td>
-<td><sub>Douala Cameroun</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">64</td>
 <td><sub>Cameroon, Bangangte</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/NgamiBaruch"><img src="https://avatars.githubusercontent.com/u/150728460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NgamiBaruch"><b>NgamiBaruch</b></a><br><sub>&#64;NgamiBaruch</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">24</td>
+<td><sub>Douala Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -875,7 +875,7 @@
 | 241 | [Bright Efoo](https://github.com/BrightkyEfoo) <sub>&#64;BrightkyEfoo</sub> | **27** | 115 | <sub>Cameroon</sub> |
 | 242 | [Christian Yemele](https://github.com/Christiantyemele) <sub>&#64;Christiantyemele</sub> | **27** | 104 | <sub>Cameroon</sub> |
 | 243 | [Leonard Appelgryn](https://github.com/KaptainCS3) <sub>&#64;KaptainCS3</sub> | **27** | 98 | <sub>Douala Cameroun</sub> |
-| 244 | [Caleb Russel Elat](https://github.com/calebrussel77) <sub>&#64;calebrussel77</sub> | **27** | 69 | <sub>douala, cameroon</sub> |
+| 244 | [Caleb Russel Elat](https://github.com/calebrussel77) <sub>&#64;calebrussel77</sub> | **27** | 70 | <sub>douala, cameroon</sub> |
 | 245 | [Touza Isaac](https://github.com/2zalab) <sub>&#64;2zalab</sub> | **27** | 57 | <sub>Maroua, Cameroun</sub> |
 | 246 | [Henschel NKETCHOGUE M.](https://github.com/miltonHenschel) <sub>&#64;miltonHenschel</sub> | **27** | 54 | <sub>Yaoundé, Cameroon</sub> |
 | 247 | [Alice Ndeh](https://github.com/alicendeh) <sub>&#64;alicendeh</sub> | **27** | 53 | <sub>Buea Cameroon</sub> |
@@ -1675,7 +1675,7 @@
 | Yaounde Cameroon | 14 | ▊ | #23 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |
 | Douala Cameroon | 12 | ▋ | #20 <a href="https://github.com/patrick-thadeus01">&#64;patrick-thadeus01</a> |
 | Buea Cameroon | 12 | ▋ | #247 <a href="https://github.com/alicendeh">&#64;alicendeh</a> |
-| Douala Cameroun | 10 | ▌ | #9 <a href="https://github.com/NgamiBaruch">&#64;NgamiBaruch</a> |
+| Douala Cameroun | 10 | ▌ | #10 <a href="https://github.com/NgamiBaruch">&#64;NgamiBaruch</a> |
 | Bamenda Cameroon | 7 | ▍ | #75 <a href="https://github.com/fais2017">&#64;fais2017</a> |
 | Douala-Cameroon | 7 | ▍ | #79 <a href="https://github.com/DipandaAser">&#64;DipandaAser</a> |
 | Maroua | 6 | ▎ | #245 <a href="https://github.com/2zalab">&#64;2zalab</a> |

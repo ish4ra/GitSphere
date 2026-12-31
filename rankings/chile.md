@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/richonguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richonguzman/LoRa_APRS_iGate"><b>richonguzman/LoRa&#95;APRS&#95;iGate</b></a><br><sub>LoRa APRS iGATE for ESP32 Based Board with Rx + Tx capabilities</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>552</b></td>
 <td align="right">165</td>
 <td>C++</td>
 </tr>

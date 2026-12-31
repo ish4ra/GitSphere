@@ -1450,7 +1450,7 @@
 | 792 | [Radwan Al-Maswari - Software Developer](https://github.com/radwanalmsora) <sub>&#64;radwanalmsora</sub> | **3** | 78 | <sub>Yemen</sub> |
 | 793 | [Bashar Almuntaser](https://github.com/BXR7) <sub>&#64;BXR7</sub> | **3** | 63 | <sub>Yemen</sub> |
 | 794 | [Sameh Mohammed Sultan ALsalahy](https://github.com/albasha7388) <sub>&#64;albasha7388</sub> | **3** | 55 | <sub>Yemen/Taiz</sub> |
-| 795 | [Raidan Pro](https://github.com/Raidan-Ai) <sub>&#64;Raidan-Ai</sub> | **3** | 39 | <sub>Yemen</sub> |
+| 795 | [Raidan Pro](https://github.com/Raidan-Ai) <sub>&#64;Raidan-Ai</sub> | **3** | 40 | <sub>Yemen</sub> |
 | 796 | [ibrahim wais](https://github.com/Ibrahim-wais-22) <sub>&#64;Ibrahim-wais-22</sub> | **3** | 37 | <sub>yemen</sub> |
 | 797 | [Amjed Bawan](https://github.com/sheba101) <sub>&#64;sheba101</sub> | **3** | 37 | <sub>Yemen, Hadramout, Seyoun</sub> |
 | 798 | [Ahmed Alarashi](https://github.com/Ahmed-Alarashi) <sub>&#64;Ahmed-Alarashi</sub> | **3** | 35 | <sub>sanaa yemen</sub> |

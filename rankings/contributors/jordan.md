@@ -1387,11 +1387,11 @@
 | 535 | [Firass Ziedan](https://github.com/firassziedan) <sub>&#64;firassziedan</sub> | **24** | 17 | 6 | 0 | 0 |
 | 536 | [Bahaa Odeh](https://github.com/Baha2Odeh) <sub>&#64;Baha2Odeh</sub> | **24** | 15 | 7 | 0 | 0 |
 | 537 | [Mohammad Abdullah](https://github.com/moxabdullah) <sub>&#64;moxabdullah</sub> | **24** | 9 | 1 | 0 | 0 |
-| 538 | [Mahmoud Albarghothi](https://github.com/Mahmoud-Barghouthi) <sub>&#64;Mahmoud-Barghouthi</sub> | **23** | 20 | 0 | 0 | 0 |
-| 539 | [Abdallah Ahmad](https://github.com/abd5514) <sub>&#64;abd5514</sub> | **23** | 20 | 0 | 0 | 0 |
-| 540 | [Saja AL-Rabayaa](https://github.com/Sajalourans) <sub>&#64;Sajalourans</sub> | **23** | 19 | 0 | 0 | 0 |
-| 541 | [Roua Smesim](https://github.com/RouaSmisem02) <sub>&#64;RouaSmisem02</sub> | **23** | 16 | 7 | 0 | 0 |
-| 542 | [Renad Jqaim](https://github.com/rnadjqaim) <sub>&#64;rnadjqaim</sub> | **23** | 6 | 2 | 0 | 3 |
+| 538 | [Renad Jqaim](https://github.com/rnadjqaim) <sub>&#64;rnadjqaim</sub> | **24** | 6 | 2 | 0 | 3 |
+| 539 | [Mahmoud Albarghothi](https://github.com/Mahmoud-Barghouthi) <sub>&#64;Mahmoud-Barghouthi</sub> | **23** | 20 | 0 | 0 | 0 |
+| 540 | [Abdallah Ahmad](https://github.com/abd5514) <sub>&#64;abd5514</sub> | **23** | 20 | 0 | 0 | 0 |
+| 541 | [Saja AL-Rabayaa](https://github.com/Sajalourans) <sub>&#64;Sajalourans</sub> | **23** | 19 | 0 | 0 | 0 |
+| 542 | [Roua Smesim](https://github.com/RouaSmisem02) <sub>&#64;RouaSmisem02</sub> | **23** | 16 | 7 | 0 | 0 |
 | 543 | [Taha Shweiki](https://github.com/shweiki) <sub>&#64;shweiki</sub> | **22** | 21 | 1 | 0 | 0 |
 | 544 | [Rami Suwayyed](https://github.com/Rami-Suwayyed) <sub>&#64;Rami-Suwayyed</sub> | **22** | 20 | 2 | 0 | 0 |
 | 545 | [Omar](https://github.com/Abunwer) <sub>&#64;Abunwer</sub> | **22** | 19 | 0 | 0 | 1 |

@@ -984,15 +984,15 @@
 | 148 | [Abdullahi Ismail Ali](https://github.com/AbdullahiIsmail04) <sub>&#64;AbdullahiIsmail04</sub> | **108** | 100 | 1 | 0 | 1 |
 | 149 | [Fathi mohamed](https://github.com/bisharom415-maker) <sub>&#64;bisharom415-maker</sub> | **106** | 69 | 0 | 0 | 0 |
 | 150 | [Abdihakiin Gedi Mohamed](https://github.com/Abdihakiin8393) <sub>&#64;Abdihakiin8393</sub> | **105** | 98 | 0 | 0 | 0 |
-| 151 | [Mohamed Mustaf Ahmed](https://github.com/mohstaf) <sub>&#64;mohstaf</sub> | **104** | 93 | 0 | 0 | 0 |
-| 152 | [Abdulkadir Abdullahi Dhaffe](https://github.com/AbdulkadirDhaffe) <sub>&#64;AbdulkadirDhaffe</sub> | **102** | 90 | 0 | 0 | 0 |
-| 153 | [Sumeya Mohamed Muse](https://github.com/sum-rg-blip) <sub>&#64;sum-rg-blip</sub> | **102** | 86 | 12 | 1 | 0 |
-| 154 | [Aliya yusuf](https://github.com/Skydark09) <sub>&#64;Skydark09</sub> | **102** | 71 | 8 | 0 | 2 |
-| 155 | [Hussein Hassan Abdi](https://github.com/husseinhassanabdi) <sub>&#64;husseinhassanabdi</sub> | **101** | 93 | 0 | 0 | 0 |
-| 156 | [Abdullahi Mohamud Ahmed](https://github.com/abdallammud) <sub>&#64;abdallammud</sub> | **101** | 90 | 0 | 0 | 0 |
-| 157 | [Mohamed Dahir Abdullahi](https://github.com/daqar12) <sub>&#64;daqar12</sub> | **100** | 74 | 0 | 0 | 0 |
-| 158 | [Eng Khadar Eid](https://github.com/khadareid) <sub>&#64;khadareid</sub> | **99** | 79 | 19 | 0 | 0 |
-| 159 | [Atika Isse Ali](https://github.com/atikamTech) <sub>&#64;atikamTech</sub> | **99** | 67 | 15 | 0 | 0 |
+| 151 | [Atika Isse Ali](https://github.com/atikamTech) <sub>&#64;atikamTech</sub> | **105** | 72 | 15 | 0 | 0 |
+| 152 | [Mohamed Mustaf Ahmed](https://github.com/mohstaf) <sub>&#64;mohstaf</sub> | **104** | 93 | 0 | 0 | 0 |
+| 153 | [Abdulkadir Abdullahi Dhaffe](https://github.com/AbdulkadirDhaffe) <sub>&#64;AbdulkadirDhaffe</sub> | **102** | 90 | 0 | 0 | 0 |
+| 154 | [Sumeya Mohamed Muse](https://github.com/sum-rg-blip) <sub>&#64;sum-rg-blip</sub> | **102** | 86 | 12 | 1 | 0 |
+| 155 | [Aliya yusuf](https://github.com/Skydark09) <sub>&#64;Skydark09</sub> | **102** | 71 | 8 | 0 | 2 |
+| 156 | [Hussein Hassan Abdi](https://github.com/husseinhassanabdi) <sub>&#64;husseinhassanabdi</sub> | **101** | 93 | 0 | 0 | 0 |
+| 157 | [Abdullahi Mohamud Ahmed](https://github.com/abdallammud) <sub>&#64;abdallammud</sub> | **101** | 90 | 0 | 0 | 0 |
+| 158 | [Mohamed Dahir Abdullahi](https://github.com/daqar12) <sub>&#64;daqar12</sub> | **100** | 74 | 0 | 0 | 0 |
+| 159 | [Eng Khadar Eid](https://github.com/khadareid) <sub>&#64;khadareid</sub> | **99** | 79 | 19 | 0 | 0 |
 | 160 | [ISMAIL YUSUF](https://github.com/Ismailabdullahi1) <sub>&#64;Ismailabdullahi1</sub> | **98** | 95 | 0 | 0 | 0 |
 | 161 | [Luqman Salad](https://github.com/luqman-salad) <sub>&#64;luqman-salad</sub> | **98** | 85 | 0 | 0 | 0 |
 | 162 | [Salah Yuusuf Sharafdin](https://github.com/salahsharafdin) <sub>&#64;salahsharafdin</sub> | **97** | 77 | 14 | 0 | 0 |
@@ -1020,13 +1020,13 @@
 | 184 | [Abdikani Ahmed](https://github.com/abdikani7) <sub>&#64;abdikani7</sub> | **81** | 70 | 2 | 0 | 0 |
 | 185 | [Salwa yusuf](https://github.com/Sarahlwa) <sub>&#64;Sarahlwa</sub> | **80** | 72 | 0 | 0 | 0 |
 | 186 | [Ismail Ahmed Ismail](https://github.com/Ismaaciilaxmedismaaciil) <sub>&#64;Ismaaciilaxmedismaaciil</sub> | **80** | 66 | 0 | 0 | 0 |
-| 187 | [abdi jallil](https://github.com/Abdijaliil9) <sub>&#64;Abdijaliil9</sub> | **80** | 64 | 0 | 0 | 0 |
-| 188 | [Elkenzi](https://github.com/moelkenzi) <sub>&#64;moelkenzi</sub> | **80** | 21 | 8 | 1 | 4 |
-| 189 | [Abdifitah Ahmed](https://github.com/fitaaxb2-eng) <sub>&#64;fitaaxb2-eng</sub> | **79** | 71 | 0 | 0 | 0 |
-| 190 | [Abdalla Bashir Mahmoud](https://github.com/bashirAI-lab) <sub>&#64;bashirAI-lab</sub> | **79** | 71 | 0 | 0 | 0 |
-| 191 | [Said Abdisalam](https://github.com/Said-Abdi) <sub>&#64;Said-Abdi</sub> | **79** | 62 | 0 | 0 | 0 |
-| 192 | [Ali Omar Abdi](https://github.com/Ali-Key) <sub>&#64;Ali-Key</sub> | **79** | 60 | 15 | 0 | 0 |
-| 193 | [Mohamed Dahir](https://github.com/Mohamed28Dahir) <sub>&#64;Mohamed28Dahir</sub> | **78** | 64 | 0 | 0 | 0 |
+| 187 | [Mohamed Dahir](https://github.com/Mohamed28Dahir) <sub>&#64;Mohamed28Dahir</sub> | **80** | 65 | 0 | 0 | 0 |
+| 188 | [abdi jallil](https://github.com/Abdijaliil9) <sub>&#64;Abdijaliil9</sub> | **80** | 64 | 0 | 0 | 0 |
+| 189 | [Elkenzi](https://github.com/moelkenzi) <sub>&#64;moelkenzi</sub> | **80** | 21 | 8 | 1 | 4 |
+| 190 | [Abdifitah Ahmed](https://github.com/fitaaxb2-eng) <sub>&#64;fitaaxb2-eng</sub> | **79** | 71 | 0 | 0 | 0 |
+| 191 | [Abdalla Bashir Mahmoud](https://github.com/bashirAI-lab) <sub>&#64;bashirAI-lab</sub> | **79** | 71 | 0 | 0 | 0 |
+| 192 | [Said Abdisalam](https://github.com/Said-Abdi) <sub>&#64;Said-Abdi</sub> | **79** | 62 | 0 | 0 | 0 |
+| 193 | [Ali Omar Abdi](https://github.com/Ali-Key) <sub>&#64;Ali-Key</sub> | **79** | 60 | 15 | 0 | 0 |
 | 194 | [Abdikarim Mohamud](https://github.com/Abdi-Shine) <sub>&#64;Abdi-Shine</sub> | **77** | 71 | 0 | 0 | 0 |
 | 195 | [kawsar-ahmed](https://github.com/koko-ahmed) <sub>&#64;koko-ahmed</sub> | **77** | 70 | 0 | 0 | 1 |
 | 196 | [Eng. Ismacil Dahir](https://github.com/Eng-Ismacil) <sub>&#64;Eng-Ismacil</sub> | **77** | 59 | 6 | 0 | 0 |

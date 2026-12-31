@@ -971,10 +971,10 @@
 | 135 | [Dario Avalos Reckziegel](https://github.com/DariusK1ngg) <sub>&#64;DariusK1ngg</sub> | **264** | 234 | 24 | 0 | 1 |
 | 136 | [Carlos Benitez](https://github.com/carlobeni) <sub>&#64;carlobeni</sub> | **262** | 243 | 0 | 0 | 0 |
 | 137 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **262** | 209 | 1 | 0 | 0 |
-| 138 | [Daniel Benitez](https://github.com/pyand3v) <sub>&#64;pyand3v</sub> | **255** | 188 | 63 | 1 | 0 |
-| 139 | [ThianR](https://github.com/ThianR) <sub>&#64;ThianR</sub> | **254** | 214 | 31 | 0 | 0 |
-| 140 | [todoescapeivan](https://github.com/todoescapeivan) <sub>&#64;todoescapeivan</sub> | **253** | 250 | 0 | 0 | 0 |
-| 141 | [Waldo Panozo (waldex)](https://github.com/waldopanozo) <sub>&#64;waldopanozo</sub> | **253** | 213 | 21 | 0 | 2 |
+| 138 | [Waldo Panozo (waldex)](https://github.com/waldopanozo) <sub>&#64;waldopanozo</sub> | **260** | 219 | 23 | 0 | 2 |
+| 139 | [Daniel Benitez](https://github.com/pyand3v) <sub>&#64;pyand3v</sub> | **255** | 188 | 63 | 1 | 0 |
+| 140 | [ThianR](https://github.com/ThianR) <sub>&#64;ThianR</sub> | **254** | 214 | 31 | 0 | 0 |
+| 141 | [todoescapeivan](https://github.com/todoescapeivan) <sub>&#64;todoescapeivan</sub> | **253** | 250 | 0 | 0 | 0 |
 | 142 | [Juan Andres Escobar Vega](https://github.com/juanesscobar) <sub>&#64;juanesscobar</sub> | **250** | 232 | 1 | 0 | 0 |
 | 143 | [Thiago Lopez](https://github.com/thxlopez7) <sub>&#64;thxlopez7</sub> | **250** | 227 | 9 | 0 | 0 |
 | 144 | [Jorge Enciso](https://github.com/jencisopy) <sub>&#64;jencisopy</sub> | **246** | 246 | 0 | 0 | 0 |

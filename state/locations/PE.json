@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:05:59.493Z",
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
-"termIndex": 10,
+"termIndex": 11,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Cajamarca","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T14:38:23.148Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":540,"pages":444,"accounts":17412},
-"updatedAt": "2026-12-31T12:28:20.021Z"
+"stats": {"requests":546,"pages":450,"accounts":17635},
+"updatedAt": "2026-12-31T14:38:23.148Z"
 }
