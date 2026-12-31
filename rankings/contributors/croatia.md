@@ -935,8 +935,8 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [LuckyMario](https://github.com/Mario857) <sub>&#64;Mario857</sub> | **755** | 443 | 304 | 0 | 0 |
-| 102 | [Luka Matosevic](https://github.com/lmatosevic) <sub>&#64;lmatosevic</sub> | **731** | 653 | 74 | 2 | 0 |
-| 103 | [Luka](https://github.com/knork-fork) <sub>&#64;knork-fork</sub> | **728** | 703 | 2 | 0 | 6 |
+| 102 | [Luka](https://github.com/knork-fork) <sub>&#64;knork-fork</sub> | **731** | 704 | 2 | 0 | 7 |
+| 103 | [Luka Matosevic](https://github.com/lmatosevic) <sub>&#64;lmatosevic</sub> | **731** | 653 | 74 | 2 | 0 |
 | 104 | [mamba](https://github.com/mamba73) <sub>&#64;mamba73</sub> | **727** | 707 | 1 | 0 | 1 |
 | 105 | [Leon Zjakić](https://github.com/Crynspier) <sub>&#64;Crynspier</sub> | **722** | 702 | 3 | 0 | 0 |
 | 106 | [Robert Marko](https://github.com/robimarko) <sub>&#64;robimarko</sub> | **710** | 592 | 45 | 70 | 0 |
@@ -1083,7 +1083,7 @@
 | 247 | [Bruno Rahle](https://github.com/brahle) <sub>&#64;brahle</sub> | **294** | 226 | 59 | 0 | 1 |
 | 248 | [Goran Pedić](https://github.com/gpedic) <sub>&#64;gpedic</sub> | **293** | 225 | 66 | 0 | 1 |
 | 249 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **288** | 250 | 13 | 13 | 1 |
-| 250 | [Zvonimir Stanečić](https://github.com/zstanecic) <sub>&#64;zstanecic</sub> | **286** | 180 | 89 | 0 | 10 |
+| 250 | [Andrii Zyniuk](https://github.com/andrijzyn) <sub>&#64;andrijzyn</sub> | **288** | 222 | 37 | 1 | 14 |
 
 </details>
 
@@ -1092,9 +1092,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Karlo Zrilić](https://github.com/karlozrilic) <sub>&#64;karlozrilic</sub> | **285** | 275 | 3 | 0 | 0 |
-| 252 | [Armin Lišić](https://github.com/Armin-000) <sub>&#64;Armin-000</sub> | **284** | 253 | 1 | 0 | 7 |
-| 253 | [Andrii Zyniuk](https://github.com/andrijzyn) <sub>&#64;andrijzyn</sub> | **284** | 219 | 37 | 1 | 14 |
+| 251 | [Zvonimir Stanečić](https://github.com/zstanecic) <sub>&#64;zstanecic</sub> | **286** | 180 | 89 | 0 | 10 |
+| 252 | [Karlo Zrilić](https://github.com/karlozrilic) <sub>&#64;karlozrilic</sub> | **285** | 275 | 3 | 0 | 0 |
+| 253 | [Armin Lišić](https://github.com/Armin-000) <sub>&#64;Armin-000</sub> | **284** | 253 | 1 | 0 | 7 |
 | 254 | [Lovre Tomić](https://github.com/lovretomic) <sub>&#64;lovretomic</sub> | **284** | 206 | 18 | 29 | 28 |
 | 255 | [Marijan Juresic](https://github.com/mjuresic) <sub>&#64;mjuresic</sub> | **283** | 282 | 0 | 0 | 0 |
 | 256 | [Marino Baric](https://github.com/MarinoBaric) <sub>&#64;MarinoBaric</sub> | **283** | 246 | 6 | 1 | 23 |
@@ -1175,9 +1175,9 @@
 | 331 | [Ivan Židov](https://github.com/IvanZidov) <sub>&#64;IvanZidov</sub> | **175** | 169 | 2 | 0 | 0 |
 | 332 | [Dinko Mihovilović](https://github.com/dinkom) <sub>&#64;dinkom</sub> | **175** | 162 | 0 | 0 | 0 |
 | 333 | [Karlo Ciciliani](https://github.com/Karlo11111) <sub>&#64;Karlo11111</sub> | **175** | 150 | 24 | 0 | 0 |
-| 334 | [Luka Perkov](https://github.com/lperkov) <sub>&#64;lperkov</sub> | **175** | 96 | 70 | 0 | 2 |
-| 335 | [Dario Djuric](https://github.com/dariodjuric) <sub>&#64;dariodjuric</sub> | **174** | 156 | 6 | 2 | 0 |
-| 336 | [Hrvoje Ljubas](https://github.com/zemi-taj-fromaz) <sub>&#64;zemi-taj-fromaz</sub> | **173** | 164 | 0 | 0 | 0 |
+| 334 | [Dario Djuric](https://github.com/dariodjuric) <sub>&#64;dariodjuric</sub> | **174** | 156 | 6 | 2 | 0 |
+| 335 | [Hrvoje Ljubas](https://github.com/zemi-taj-fromaz) <sub>&#64;zemi-taj-fromaz</sub> | **173** | 164 | 0 | 0 | 0 |
+| 336 | [Luka Perkov](https://github.com/lperkov) <sub>&#64;lperkov</sub> | **173** | 96 | 69 | 0 | 2 |
 | 337 | [Antonio Nesic](https://github.com/mutantkeyboard) <sub>&#64;mutantkeyboard</sub> | **172** | 127 | 24 | 11 | 1 |
 | 338 | [Domza64](https://github.com/Domza64) <sub>&#64;Domza64</sub> | **171** | 165 | 1 | 0 | 0 |
 | 339 | [Mario Ivancic](https://github.com/mivancic) <sub>&#64;mivancic</sub> | **171** | 152 | 9 | 0 | 0 |

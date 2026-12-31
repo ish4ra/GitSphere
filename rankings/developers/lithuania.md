@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
 
 </div>
 
@@ -1371,7 +1371,7 @@
 | 721 | [Virginijus Magelinskas](https://github.com/vmag) <sub>&#64;vmag</sub> | **12** | 54 | <sub>Kaunas, Lithuania</sub> |
 | 722 | [Aivaras Voveris](https://github.com/farico) <sub>&#64;farico</sub> | **12** | 53 | <sub>Vilnius, Lithuania</sub> |
 | 723 | [Aze](https://github.com/azegas) <sub>&#64;azegas</sub> | **12** | 49 | <sub>Lithuania</sub> |
-| 724 | [Martynas Kadiša](https://github.com/martynaskadisa) <sub>&#64;martynaskadisa</sub> | **12** | 47 | <sub>Lithuania</sub> |
+| 724 | [Martynas Kadiša](https://github.com/martynaskadisa) <sub>&#64;martynaskadisa</sub> | **12** | 49 | <sub>Lithuania</sub> |
 | 725 | [Evgeniy Terekhin](https://github.com/verrchu) <sub>&#64;verrchu</sub> | **12** | 47 | <sub>Vilnius, Lithuania</sub> |
 | 726 | [Marius](https://github.com/Dissimilis) <sub>&#64;Dissimilis</sub> | **12** | 43 | <sub>Vilnius, Lithuania</sub> |
 | 727 | [Yury Zhykharka](https://github.com/YuryHouse) <sub>&#64;YuryHouse</sub> | **12** | 42 | <sub>Vilnius, Lithuania</sub> |

@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/duzhi5368"><img src="https://avatars.githubusercontent.com/u/4105816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duzhi5368"><b>Frankie</b></a><br><sub>&#64;duzhi5368</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">104</td>
+<td align="right">105</td>
 <td><sub>Ecuador</sub></td>
 </tr>
 <tr>

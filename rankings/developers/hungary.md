@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/HU.json">JSON</a>
 
 </div>
 
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><a href="https://github.com/bugadani"><img src="https://avatars.githubusercontent.com/u/977627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugadani"><b>Dániel Buga</b></a><br><sub>&#64;bugadani</sub></td>
 <td align="right"><b>149</b></td>
-<td align="right">178</td>
+<td align="right">180</td>
 <td><sub>Budapest, HU</sub></td>
 </tr>
 <tr>
@@ -910,20 +910,20 @@
 | 268 | [Daniel Darabos](https://github.com/darabos) <sub>&#64;darabos</sub> | **57** | 97 | <sub>Budapest, Hungary</sub> |
 | 269 | [Bence Eros](https://github.com/erosb) <sub>&#64;erosb</sub> | **57** | 96 | <sub>Hungary, Debrecen</sub> |
 | 270 | [Máté Kovács-Nagy](https://github.com/knagymate) <sub>&#64;knagymate</sub> | **57** | 73 | <sub>Hungary</sub> |
-| 271 | [Janos Hardi](https://github.com/yaanno) <sub>&#64;yaanno</sub> | **57** | 64 | <sub>Budapest, Hungary</sub> |
-| 272 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **57** | 45 | <sub>Budapest, Hungary</sub> |
-| 273 | [Tamás Bálint Misius](https://github.com/LBPHacker) <sub>&#64;LBPHacker</sub> | **57** | 33 | <sub>Budapest, Hungary</sub> |
-| 274 | [Csaba Szugyiczki](https://github.com/szugyi) <sub>&#64;szugyi</sub> | **57** | 24 | <sub>Budapest, Hungary</sub> |
-| 275 | [albert](https://github.com/skidoodle) <sub>&#64;skidoodle</sub> | **57** | 23 | <sub>Hungary</sub> |
-| 276 | [Tamás Michelberger](https://github.com/tmichel) <sub>&#64;tmichel</sub> | **57** | 22 | <sub>Hungary</sub> |
-| 277 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
-| 278 | [Norbert Br3tt](https://github.com/Norbert-Brett) <sub>&#64;Norbert-Brett</sub> | **56** | 109 | <sub>Hungary</sub> |
+| 271 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **57** | 45 | <sub>Budapest, Hungary</sub> |
+| 272 | [Tamás Bálint Misius](https://github.com/LBPHacker) <sub>&#64;LBPHacker</sub> | **57** | 33 | <sub>Budapest, Hungary</sub> |
+| 273 | [Csaba Szugyiczki](https://github.com/szugyi) <sub>&#64;szugyi</sub> | **57** | 24 | <sub>Budapest, Hungary</sub> |
+| 274 | [albert](https://github.com/skidoodle) <sub>&#64;skidoodle</sub> | **57** | 23 | <sub>Hungary</sub> |
+| 275 | [Tamás Michelberger](https://github.com/tmichel) <sub>&#64;tmichel</sub> | **57** | 22 | <sub>Hungary</sub> |
+| 276 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
+| 277 | [Norbert Br3tt](https://github.com/Norbert-Brett) <sub>&#64;Norbert-Brett</sub> | **56** | 109 | <sub>Hungary</sub> |
+| 278 | [Janos Hardi](https://github.com/yaanno) <sub>&#64;yaanno</sub> | **56** | 64 | <sub>Budapest, Hungary</sub> |
 | 279 | [Artifex Maximus](https://github.com/artifexor) <sub>&#64;artifexor</sub> | **56** | 40 | <sub>Hungary</sub> |
-| 280 | [Alexandra Leopold](https://github.com/Axidlopoel) <sub>&#64;Axidlopoel</sub> | **56** | 25 | <sub>Budapest, Hungary</sub> |
-| 281 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **56** | 20 | <sub>Szeged, Hungary</sub> |
-| 282 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **56** | 3 | <sub>Budapest, Hungary</sub> |
-| 283 | [Evans Njogu](https://github.com/EvansNjogu) <sub>&#64;EvansNjogu</sub> | **55** | 41 | <sub>Budapest, Hungary</sub> |
-| 284 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **55** | 30 | <sub>Budapest, Hungary</sub> |
+| 280 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **56** | 30 | <sub>Budapest, Hungary</sub> |
+| 281 | [Alexandra Leopold](https://github.com/Axidlopoel) <sub>&#64;Axidlopoel</sub> | **56** | 25 | <sub>Budapest, Hungary</sub> |
+| 282 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **56** | 20 | <sub>Szeged, Hungary</sub> |
+| 283 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **56** | 3 | <sub>Budapest, Hungary</sub> |
+| 284 | [Evans Njogu](https://github.com/EvansNjogu) <sub>&#64;EvansNjogu</sub> | **55** | 41 | <sub>Budapest, Hungary</sub> |
 | 285 | [P3ti](https://github.com/P3ti) <sub>&#64;P3ti</sub> | **55** | 2 | <sub>Hungary</sub> |
 | 286 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **54** | 99 | <sub>Budapest, Hungary</sub> |
 | 287 | [Iván Szkiba](https://github.com/szkiba) <sub>&#64;szkiba</sub> | **54** | 85 | <sub>Biatorbágy, Hungary</sub> |
@@ -1681,8 +1681,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,358 attributed developers are tracked; the cutoff is 17 followers.
-- **Location discovery:** term 2 of 153 in round 1.
+- Organizations are excluded. 2,362 attributed developers are tracked; the cutoff is 17 followers.
+- **Location discovery:** term 5 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

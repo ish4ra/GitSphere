@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IL.json">JSON</a>
 
 </div>
 
@@ -786,9 +786,9 @@
 | 152 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **155** | 269 | <sub>Israel</sub> |
 | 153 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **155** | 137 | <sub>Tel Aviv, Israel</sub> |
 | 154 | [bodaybo](https://github.com/bodaybo) <sub>&#64;bodaybo</sub> | **154** | 5 | <sub>israel</sub> |
-| 155 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **153** | 111 | <sub>Israel</sub> |
-| 156 | [Arnold Robbins](https://github.com/arnoldrobbins) <sub>&#64;arnoldrobbins</sub> | **153** | 35 | <sub>Israel</sub> |
-| 157 | [Adam Kariv](https://github.com/akariv) <sub>&#64;akariv</sub> | **152** | 162 | <sub>Israel</sub> |
+| 155 | [Adam Kariv](https://github.com/akariv) <sub>&#64;akariv</sub> | **153** | 162 | <sub>Israel</sub> |
+| 156 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **153** | 111 | <sub>Israel</sub> |
+| 157 | [Arnold Robbins](https://github.com/arnoldrobbins) <sub>&#64;arnoldrobbins</sub> | **153** | 35 | <sub>Israel</sub> |
 | 158 | [Shai Alon](https://github.com/shaialon) <sub>&#64;shaialon</sub> | **151** | 106 | <sub>Israel</sub> |
 | 159 | [Shai Almog](https://github.com/shai-almog) <sub>&#64;shai-almog</sub> | **151** | 84 | <sub>Tel Aviv</sub> |
 | 160 | [Avi Avni](https://github.com/AviAvni) <sub>&#64;AviAvni</sub> | **151** | 27 | <sub>Israel</sub> |
@@ -1115,7 +1115,7 @@
 | 473 | [Liron-Mizrahi](https://github.com/lironmiz) <sub>&#64;lironmiz</sub> | **58** | 20 | <sub>Israel</sub> |
 | 474 | [Ben Kalsky](https://github.com/BenKalsky) <sub>&#64;BenKalsky</sub> | **58** | 19 | <sub>Tel Aviv, Israel</sub> |
 | 475 | [Jason Black](https://github.com/FreeGuest47) <sub>&#64;FreeGuest47</sub> | **58** | 7 | <sub>Israel</sub> |
-| 476 | [Guy Vitelson](https://github.com/v1t3ls0n) <sub>&#64;v1t3ls0n</sub> | **57** | 82 | <sub>Israel</sub> |
+| 476 | [Guy Vitelson](https://github.com/v1t3ls0n) <sub>&#64;v1t3ls0n</sub> | **57** | 83 | <sub>Israel</sub> |
 | 477 | [Haggai Eran](https://github.com/haggaie) <sub>&#64;haggaie</sub> | **57** | 66 | <sub>Yokneam, Israel</sub> |
 | 478 | [Amit Dahan](https://github.com/amitdahan) <sub>&#64;amitdahan</sub> | **57** | 62 | <sub>Tel Aviv, Israel</sub> |
 | 479 | [Pavel Kerbel](https://github.com/kerbelp) <sub>&#64;kerbelp</sub> | **57** | 46 | <sub>Israel</sub> |
@@ -1477,7 +1477,7 @@
 | 819 | [Yaron Inger](https://github.com/StatusReport) <sub>&#64;StatusReport</sub> | **35** | 6 | <sub>Israel</sub> |
 | 820 | [Ilia](https://github.com/greenblat) <sub>&#64;greenblat</sub> | **35** | 5 | <sub>Israel</sub> |
 | 821 | [Orgad Shaneh](https://github.com/orgads) <sub>&#64;orgads</sub> | **34** | 392 | <sub>Israel</sub> |
-| 822 | [Eden Nahum](https://github.com/Edenik) <sub>&#64;Edenik</sub> | **34** | 87 | <sub>Tel-Aviv, Israel</sub> |
+| 822 | [Eden Nahum](https://github.com/Edenik) <sub>&#64;Edenik</sub> | **34** | 88 | <sub>Tel-Aviv, Israel</sub> |
 | 823 | [Sagi Sarussi](https://github.com/tuxiqae) <sub>&#64;tuxiqae</sub> | **34** | 79 | <sub>Israel</sub> |
 | 824 | [GaryB](https://github.com/garyb9) <sub>&#64;garyb9</sub> | **34** | 72 | <sub>Tel Aviv, Israel 🇮🇱</sub> |
 | 825 | [Itay](https://github.com/itayB) <sub>&#64;itayB</sub> | **34** | 67 | <sub>Israel</sub> |

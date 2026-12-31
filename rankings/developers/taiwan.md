@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topjohnwu"><b>John Wu</b></a><br><sub>&#64;topjohnwu</sub></td>
-<td align="right"><b>12,508</b></td>
+<td align="right"><b>12,509</b></td>
 <td align="right">52</td>
 <td><sub>US / Taiwan</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/aszx87410"><img src="https://avatars.githubusercontent.com/u/2755720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aszx87410"><b>Huli</b></a><br><sub>&#64;aszx87410</sub></td>
-<td align="right"><b>2,065</b></td>
+<td align="right"><b>2,066</b></td>
 <td align="right">74</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -1088,11 +1088,11 @@
 | 446 | [motebus](https://github.com/motebus) <sub>&#64;motebus</sub> | **151** | 42 | <sub>Taipei</sub> |
 | 447 | [Kehan Lu](https://github.com/kehanlu) <sub>&#64;kehanlu</sub> | **151** | 29 | <sub>Taiwan</sub> |
 | 448 | [Shih-Yuan Lee](https://github.com/fourdollars) <sub>&#64;fourdollars</sub> | **150** | 109 | <sub>Taoyuan City, Taiwan</sub> |
-| 449 | [Chieh-Min Wang](https://github.com/chiehmin) <sub>&#64;chiehmin</sub> | **150** | 90 | <sub>Taiwan</sub> |
-| 450 | [KunYi Chen](https://github.com/KunYi) <sub>&#64;KunYi</sub> | **149** | 718 | <sub>Taipei, Taiwan</sub> |
-| 451 | [andydong](https://github.com/andydong1209) <sub>&#64;andydong1209</sub> | **149** | 43 | <sub>Taipei, Taiwan</sub> |
-| 452 | [Pulipuli Chen](https://github.com/pulipulichen) <sub>&#64;pulipulichen</sub> | **148** | 576 | <sub>Taiwan</sub> |
-| 453 | [jemmy](https://github.com/jemmy9211) <sub>&#64;jemmy9211</sub> | **148** | 9 | <sub>Taiwan</sub> |
+| 449 | [Chieh-Min Wang](https://github.com/chiehmin) <sub>&#64;chiehmin</sub> | **150** | 91 | <sub>Taiwan</sub> |
+| 450 | [andydong](https://github.com/andydong1209) <sub>&#64;andydong1209</sub> | **149** | 43 | <sub>Taipei, Taiwan</sub> |
+| 451 | [jemmy](https://github.com/jemmy9211) <sub>&#64;jemmy9211</sub> | **149** | 9 | <sub>Taiwan</sub> |
+| 452 | [KunYi Chen](https://github.com/KunYi) <sub>&#64;KunYi</sub> | **148** | 718 | <sub>Taipei, Taiwan</sub> |
+| 453 | [Pulipuli Chen](https://github.com/pulipulichen) <sub>&#64;pulipulichen</sub> | **148** | 576 | <sub>Taiwan</sub> |
 | 454 | [Robby](https://github.com/explooosion) <sub>&#64;explooosion</sub> | **147** | 210 | <sub>Taichung, Taiwan</sub> |
 | 455 | [FKT](https://github.com/fan9704) <sub>&#64;fan9704</sub> | **147** | 129 | <sub>Taiwan</sub> |
 | 456 | [Let&#39;s Write - August](https://github.com/letswritetw) <sub>&#64;letswritetw</sub> | **147** | 126 | <sub>taiwan</sub> |
@@ -1113,15 +1113,15 @@
 | 471 | [Whien&#95;Liou](https://github.com/madeinfree) <sub>&#64;madeinfree</sub> | **144** | 316 | <sub>Taiwan, Taipei</sub> |
 | 472 | [YuTin Liu](https://github.com/yutin1987) <sub>&#64;yutin1987</sub> | **144** | 165 | <sub>Taipei, Taiwan</sub> |
 | 473 | [Kenny Chen](https://github.com/KennyChenFight) <sub>&#64;KennyChenFight</sub> | **144** | 161 | <sub>Taiwan</sub> |
-| 474 | [Michael Wang](https://github.com/EastSun5566) <sub>&#64;EastSun5566</sub> | **144** | 105 | <sub>Taipei, Taiwan</sub> |
-| 475 | [Teng-hao Chang](https://github.com/zhusee2) <sub>&#64;zhusee2</sub> | **144** | 79 | <sub>Taiwan</sub> |
-| 476 | [Lorex](https://github.com/Lorex) <sub>&#64;Lorex</sub> | **144** | 61 | <sub>Taiwan</sub> |
-| 477 | [wildsky](https://github.com/wildskyf) <sub>&#64;wildskyf</sub> | **144** | 42 | <sub>Taiwan</sub> |
-| 478 | [Yu-Cheng Lin](https://github.com/AndroBugs) <sub>&#64;AndroBugs</sub> | **144** | 1 | <sub>Taiwan</sub> |
-| 479 | [Luka Huang](https://github.com/LukaHuang) <sub>&#64;LukaHuang</sub> | **143** | 293 | <sub>Taipei</sub> |
-| 480 | [leko](https://github.com/lekoOwO) <sub>&#64;lekoOwO</sub> | **143** | 241 | <sub>Taiwan</sub> |
-| 481 | [Johnson Liang](https://github.com/MrOrz) <sub>&#64;MrOrz</sub> | **143** | 159 | <sub>Taipei</sub> |
-| 482 | [Irvin Chen](https://github.com/irvin) <sub>&#64;irvin</sub> | **143** | 124 | <sub>Taiwan</sub> |
+| 474 | [Teng-hao Chang](https://github.com/zhusee2) <sub>&#64;zhusee2</sub> | **144** | 79 | <sub>Taiwan</sub> |
+| 475 | [Lorex](https://github.com/Lorex) <sub>&#64;Lorex</sub> | **144** | 61 | <sub>Taiwan</sub> |
+| 476 | [wildsky](https://github.com/wildskyf) <sub>&#64;wildskyf</sub> | **144** | 42 | <sub>Taiwan</sub> |
+| 477 | [Yu-Cheng Lin](https://github.com/AndroBugs) <sub>&#64;AndroBugs</sub> | **144** | 1 | <sub>Taiwan</sub> |
+| 478 | [Luka Huang](https://github.com/LukaHuang) <sub>&#64;LukaHuang</sub> | **143** | 293 | <sub>Taipei</sub> |
+| 479 | [leko](https://github.com/lekoOwO) <sub>&#64;lekoOwO</sub> | **143** | 241 | <sub>Taiwan</sub> |
+| 480 | [Johnson Liang](https://github.com/MrOrz) <sub>&#64;MrOrz</sub> | **143** | 159 | <sub>Taipei</sub> |
+| 481 | [Irvin Chen](https://github.com/irvin) <sub>&#64;irvin</sub> | **143** | 124 | <sub>Taiwan</sub> |
+| 482 | [Michael Wang](https://github.com/EastSun5566) <sub>&#64;EastSun5566</sub> | **143** | 105 | <sub>Taipei, Taiwan</sub> |
 | 483 | [Chumy](https://github.com/Jimmy01240397) <sub>&#64;Jimmy01240397</sub> | **143** | 94 | <sub>Taiwan</sub> |
 | 484 | [OsGa](https://github.com/osga24) <sub>&#64;osga24</sub> | **143** | 43 | <sub>Taiwan</sub> |
 | 485 | [Yish](https://github.com/Mombuyish) <sub>&#64;Mombuyish</sub> | **143** | 31 | <sub>Taipei, Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

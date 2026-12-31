@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/hugithordarson"><img src="https://avatars.githubusercontent.com/u/147105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugithordarson"><b>Hugi Thordarson</b></a><br><sub>&#64;hugithordarson · 34 followers</sub></td>
+<td><a href="https://github.com/hugithordarson"><img src="https://avatars.githubusercontent.com/u/147105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugithordarson"><b>Hugi Thordarson</b></a><br><sub>&#64;hugithordarson · 35 followers</sub></td>
 <td align="right"><b>5,244</b></td>
 <td align="right">4,806</td>
 <td align="right">2</td>
@@ -1267,22 +1267,22 @@
 | 423 | [Steinzi](https://github.com/steinzi) <sub>&#64;steinzi</sub> | **64** | 19 | 23 | 1 | 10 |
 | 424 | [Павел Кузьменко](https://github.com/PaulCooz) <sub>&#64;PaulCooz</sub> | **63** | 61 | 0 | 0 | 0 |
 | 425 | [Wilson Marquez](https://github.com/WillMarCta) <sub>&#64;WillMarCta</sub> | **63** | 58 | 1 | 0 | 0 |
-| 426 | [Darknet](https://github.com/darknetehf) <sub>&#64;darknetehf</sub> | **63** | 55 | 0 | 0 | 3 |
-| 427 | [Satish Bonthu](https://github.com/Satish-Bonthu) <sub>&#64;Satish-Bonthu</sub> | **63** | 48 | 1 | 1 | 0 |
-| 428 | [TychoMagneticAnomaly-1](https://github.com/TychoMagneticAnomaly-1) <sub>&#64;TychoMagneticAnomaly-1</sub> | **63** | 0 | 0 | 0 | 0 |
-| 429 | [Valdimar](https://github.com/valdi7913) <sub>&#64;valdi7913</sub> | **62** | 49 | 9 | 0 | 0 |
-| 430 | [Robert Sabec](https://github.com/rsabec) <sub>&#64;rsabec</sub> | **61** | 61 | 0 | 0 | 0 |
-| 431 | [Steinar Bragi Sigurðarson](https://github.com/steinarbragi) <sub>&#64;steinarbragi</sub> | **61** | 60 | 0 | 0 | 0 |
-| 432 | [Marks Polakovs](https://github.com/markspolakovs) <sub>&#64;markspolakovs</sub> | **61** | 44 | 7 | 1 | 4 |
-| 433 | [Ivan&#95;Thanon](https://github.com/ivanthanon) <sub>&#64;ivanthanon</sub> | **61** | 7 | 51 | 0 | 0 |
-| 434 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **60** | 59 | 0 | 0 | 0 |
-| 435 | [Ólafur Karl Stefánsson](https://github.com/olafurkarl) <sub>&#64;olafurkarl</sub> | **59** | 59 | 0 | 0 | 0 |
-| 436 | [Bjarki Þór Elvarsson](https://github.com/bthe) <sub>&#64;bthe</sub> | **59** | 52 | 3 | 0 | 2 |
-| 437 | [Anneluo](https://github.com/Funnyyanne) <sub>&#64;Funnyyanne</sub> | **59** | 46 | 9 | 0 | 0 |
-| 438 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **58** | 46 | 3 | 0 | 0 |
-| 439 | [Mathias Bachmann](https://github.com/codebeauty) <sub>&#64;codebeauty</sub> | **57** | 54 | 0 | 0 | 1 |
-| 440 | [Mozeloper](https://github.com/Mozeloper) <sub>&#64;Mozeloper</sub> | **57** | 40 | 4 | 0 | 0 |
-| 441 | [Maggi Snorrason](https://github.com/maggisnorra) <sub>&#64;maggisnorra</sub> | **56** | 55 | 0 | 0 | 0 |
+| 426 | [Satish Bonthu](https://github.com/Satish-Bonthu) <sub>&#64;Satish-Bonthu</sub> | **63** | 48 | 1 | 1 | 0 |
+| 427 | [TychoMagneticAnomaly-1](https://github.com/TychoMagneticAnomaly-1) <sub>&#64;TychoMagneticAnomaly-1</sub> | **63** | 0 | 0 | 0 | 0 |
+| 428 | [Valdimar](https://github.com/valdi7913) <sub>&#64;valdi7913</sub> | **62** | 49 | 9 | 0 | 0 |
+| 429 | [Robert Sabec](https://github.com/rsabec) <sub>&#64;rsabec</sub> | **61** | 61 | 0 | 0 | 0 |
+| 430 | [Steinar Bragi Sigurðarson](https://github.com/steinarbragi) <sub>&#64;steinarbragi</sub> | **61** | 60 | 0 | 0 | 0 |
+| 431 | [Marks Polakovs](https://github.com/markspolakovs) <sub>&#64;markspolakovs</sub> | **61** | 44 | 7 | 1 | 4 |
+| 432 | [Ivan&#95;Thanon](https://github.com/ivanthanon) <sub>&#64;ivanthanon</sub> | **61** | 7 | 51 | 0 | 0 |
+| 433 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **60** | 59 | 0 | 0 | 0 |
+| 434 | [Ólafur Karl Stefánsson](https://github.com/olafurkarl) <sub>&#64;olafurkarl</sub> | **59** | 59 | 0 | 0 | 0 |
+| 435 | [Bjarki Þór Elvarsson](https://github.com/bthe) <sub>&#64;bthe</sub> | **59** | 52 | 3 | 0 | 2 |
+| 436 | [Anneluo](https://github.com/Funnyyanne) <sub>&#64;Funnyyanne</sub> | **59** | 46 | 9 | 0 | 0 |
+| 437 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **58** | 46 | 3 | 0 | 0 |
+| 438 | [Mathias Bachmann](https://github.com/codebeauty) <sub>&#64;codebeauty</sub> | **57** | 54 | 0 | 0 | 1 |
+| 439 | [Mozeloper](https://github.com/Mozeloper) <sub>&#64;Mozeloper</sub> | **57** | 40 | 4 | 0 | 0 |
+| 440 | [Maggi Snorrason](https://github.com/maggisnorra) <sub>&#64;maggisnorra</sub> | **56** | 55 | 0 | 0 | 0 |
+| 441 | [Darknet](https://github.com/darknetehf) <sub>&#64;darknetehf</sub> | **56** | 49 | 0 | 0 | 3 |
 | 442 | [Kristján O. Ragnarsson](https://github.com/Kristjan-O-Ragnarsson) <sub>&#64;Kristjan-O-Ragnarsson</sub> | **56** | 46 | 1 | 0 | 1 |
 | 443 | [ksora](https://github.com/ksora94) <sub>&#64;ksora94</sub> | **56** | 40 | 10 | 0 | 0 |
 | 444 | [rdcl735](https://github.com/rdcl735) <sub>&#64;rdcl735</sub> | **56** | 28 | 0 | 0 | 0 |

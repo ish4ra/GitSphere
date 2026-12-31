@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:28.920Z",
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
-"termIndex": 39,
+"termIndex": 41,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Mostaganem","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T23:20:19.199Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":553,"pages":465,"accounts":16325},
-"updatedAt": "2026-12-31T21:09:38.782Z"
+"stats": {"requests":559,"pages":471,"accounts":16514},
+"updatedAt": "2026-12-31T23:20:19.199Z"
 }

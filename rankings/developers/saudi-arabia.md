@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;69k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;69k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SA.json">JSON</a>
 
 </div>
 
@@ -847,7 +847,7 @@
 | 213 | [Bashar Alasmar](https://github.com/bashar-alasmar) <sub>&#64;bashar-alasmar</sub> | **70** | 8 | <sub>Riyadh, Saudi Arabia</sub> |
 | 214 | [Hamza Ironside](https://github.com/zymawy) <sub>&#64;zymawy</sub> | **69** | 158 | <sub>Saudi Arabia, Makkah</sub> |
 | 215 | [Umar FarooQ](https://github.com/Umar-444) <sub>&#64;Umar-444</sub> | **69** | 79 | <sub>Riyadh, Saudi Arabia</sub> |
-| 216 | [Emad Youssef](https://github.com/Sy3Omda) <sub>&#64;Sy3Omda</sub> | **69** | 65 | <sub>Riyadh, Saudi Arabia</sub> |
+| 216 | [Emad Youssef](https://github.com/Sy3Omda) <sub>&#64;Sy3Omda</sub> | **69** | 66 | <sub>Riyadh, Saudi Arabia</sub> |
 | 217 | [Abdullah Alrasheed](https://github.com/TwistedHardware) <sub>&#64;TwistedHardware</sub> | **69** | 42 | <sub>Riyadh, Saudi Arabia</sub> |
 | 218 | [Humam Alwassel](https://github.com/HumamAlwassel) <sub>&#64;HumamAlwassel</sub> | **69** | 16 | <sub>Saudi Arabia</sub> |
 | 219 | [Md Mahfuzur Rahman](https://github.com/shawon922) <sub>&#64;shawon922</sub> | **68** | 109 | <sub>Riyadh, Saudi Arabia</sub> |

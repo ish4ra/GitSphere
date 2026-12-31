@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/SergSlon"><img src="https://avatars.githubusercontent.com/u/1500463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergSlon"><b>Liamin Serhii</b></a><br><sub>&#64;SergSlon · 26 followers</sub></td>
+<td><a href="https://github.com/SergSlon"><img src="https://avatars.githubusercontent.com/u/1500463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SergSlon"><b>Liamin Serhii</b></a><br><sub>&#64;SergSlon · 25 followers</sub></td>
 <td align="right"><b>2,724</b></td>
 <td align="right">2,585</td>
 <td align="right">131</td>
@@ -1092,9 +1092,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Michael Lu](https://github.com/mluts) <sub>&#64;mluts</sub> | **477** | 467 | 0 | 0 | 0 |
-| 252 | [Oleksii Slyshyk](https://github.com/slyshykO) <sub>&#64;slyshykO</sub> | **477** | 439 | 18 | 3 | 5 |
-| 253 | [Denis Talakevich](https://github.com/senid231) <sub>&#64;senid231</sub> | **475** | 290 | 136 | 18 | 8 |
+| 251 | [Denis Talakevich](https://github.com/senid231) <sub>&#64;senid231</sub> | **479** | 292 | 137 | 18 | 8 |
+| 252 | [Michael Lu](https://github.com/mluts) <sub>&#64;mluts</sub> | **477** | 467 | 0 | 0 | 0 |
+| 253 | [Oleksii Slyshyk](https://github.com/slyshykO) <sub>&#64;slyshykO</sub> | **477** | 439 | 18 | 3 | 5 |
 | 254 | [fatkodima](https://github.com/fatkodima) <sub>&#64;fatkodima</sub> | **472** | 370 | 46 | 36 | 14 |
 | 255 | [Anatolii Sakhnik](https://github.com/sakhnik) <sub>&#64;sakhnik</sub> | **471** | 464 | 2 | 0 | 1 |
 | 256 | [Roman Dovgan](https://github.com/rdovgan) <sub>&#64;rdovgan</sub> | **470** | 383 | 72 | 1 | 1 |

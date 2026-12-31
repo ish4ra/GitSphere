@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/kenjinote"><img src="https://avatars.githubusercontent.com/u/2605401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenjinote"><b>kenji</b></a><br><sub>&#64;kenjinote</sub></td>
-<td align="right"><b>23,802</b></td>
+<td align="right"><b>23,800</b></td>
 <td align="right">680</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craftzdog"><b>Takuya Matsuyama</b></a><br><sub>&#64;craftzdog</sub></td>
-<td align="right"><b>11,860</b></td>
+<td align="right"><b>11,862</b></td>
 <td align="right">171</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/zcbenz"><img src="https://avatars.githubusercontent.com/u/639601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zcbenz"><b>Cheng</b></a><br><sub>&#64;zcbenz</sub></td>
-<td align="right"><b>8,036</b></td>
+<td align="right"><b>8,035</b></td>
 <td align="right">39</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/unhappychoice"><img src="https://avatars.githubusercontent.com/u/5608948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unhappychoice"><b>Yuji Ueki</b></a><br><sub>&#64;unhappychoice</sub></td>
-<td align="right"><b>3,745</b></td>
+<td align="right"><b>3,742</b></td>
 <td align="right">106</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/brettwooldridge"><img src="https://avatars.githubusercontent.com/u/1538661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brettwooldridge"><b>Brett Wooldridge</b></a><br><sub>&#64;brettwooldridge</sub></td>
-<td align="right"><b>2,008</b></td>
+<td align="right"><b>2,009</b></td>
 <td align="right">97</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -1264,8 +1264,8 @@
 | 614 | [Naoaki Okazaki](https://github.com/chokkan) <sub>&#64;chokkan</sub> | **331** | 18 | <sub>Tokyo, Japan</sub> |
 | 615 | [Takumasa Sakao](https://github.com/sachaos) <sub>&#64;sachaos</sub> | **330** | 135 | <sub>Tokyo</sub> |
 | 616 | [Takumi HASEGAWA (unshift Inc.)](https://github.com/takumi0125) <sub>&#64;takumi0125</sub> | **330** | 40 | <sub>Japan</sub> |
-| 617 | [Kondo Uchio](https://github.com/udzura) <sub>&#64;udzura</sub> | **328** | 492 | <sub>Fukuoka, Japan</sub> |
-| 618 | [cxxxr](https://github.com/cxxxr) <sub>&#64;cxxxr</sub> | **328** | 117 | <sub>Japan</sub> |
+| 617 | [cxxxr](https://github.com/cxxxr) <sub>&#64;cxxxr</sub> | **329** | 117 | <sub>Japan</sub> |
+| 618 | [Kondo Uchio](https://github.com/udzura) <sub>&#64;udzura</sub> | **328** | 492 | <sub>Fukuoka, Japan</sub> |
 | 619 | [Satoshi Egi](https://github.com/egisatoshi) <sub>&#64;egisatoshi</sub> | **328** | 76 | <sub>Tokyo, Japan</sub> |
 | 620 | [Fran Dios](https://github.com/frandiox) <sub>&#64;frandiox</sub> | **327** | 131 | <sub>Tokyo</sub> |
 | 621 | [Kyohei Ito](https://github.com/KyoheiG3) <sub>&#64;KyoheiG3</sub> | **327** | 59 | <sub>Tokyo, Japan</sub> |
@@ -1465,10 +1465,10 @@
 | 807 | [Yu Watanabe](https://github.com/yuwata) <sub>&#64;yuwata</sub> | **271** | 58 | <sub>Tokyo, Japan</sub> |
 | 808 | [Shigeki Ohtsu](https://github.com/shigeki) <sub>&#64;shigeki</sub> | **271** | 52 | <sub>Tokyo, Japan</sub> |
 | 809 | [Takayuki Fukatsu](https://github.com/fladdict) <sub>&#64;fladdict</sub> | **271** | 23 | <sub>Japan</sub> |
-| 810 | [Mateusz Kowalczyk](https://github.com/Fuuzetsu) <sub>&#64;Fuuzetsu</sub> | **270** | 208 | <sub>福井県坂井市, Japan</sub> |
-| 811 | [vaaaaanquish](https://github.com/vaaaaanquish) <sub>&#64;vaaaaanquish</sub> | **270** | 73 | <sub>Tokyo, Japan</sub> |
-| 812 | [Daiyu Hatakeyama](https://github.com/dahatake) <sub>&#64;dahatake</sub> | **270** | 46 | <sub>Tokyo</sub> |
-| 813 | [Craig Mod](https://github.com/cmod) <sub>&#64;cmod</sub> | **270** | 16 | <sub>Japan</sub> |
+| 810 | [Craig Mod](https://github.com/cmod) <sub>&#64;cmod</sub> | **271** | 16 | <sub>Japan</sub> |
+| 811 | [Mateusz Kowalczyk](https://github.com/Fuuzetsu) <sub>&#64;Fuuzetsu</sub> | **270** | 208 | <sub>福井県坂井市, Japan</sub> |
+| 812 | [vaaaaanquish](https://github.com/vaaaaanquish) <sub>&#64;vaaaaanquish</sub> | **270** | 73 | <sub>Tokyo, Japan</sub> |
+| 813 | [Daiyu Hatakeyama](https://github.com/dahatake) <sub>&#64;dahatake</sub> | **270** | 46 | <sub>Tokyo</sub> |
 | 814 | [Anuraag (Rag) Agrawal](https://github.com/anuraaga) <sub>&#64;anuraaga</sub> | **269** | 511 | <sub>Yokohama, Japan</sub> |
 | 815 | [Syuugo](https://github.com/s1204IT) <sub>&#64;s1204IT</sub> | **269** | 97 | <sub>Japan</sub> |
 | 816 | [Yuze Jiang](https://github.com/uiryuu) <sub>&#64;uiryuu</sub> | **269** | 17 | <sub>Tokyo, Japan</sub> |

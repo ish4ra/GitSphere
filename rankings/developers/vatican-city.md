@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>103</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;329 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>103</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;328 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/xin-amen"><img src="https://avatars.githubusercontent.com/u/248952018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xin-amen"><b>⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august</b></a><br><sub>&#64;xin-amen</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">1</td>
 <td><sub>⠀⠀ ⠀⠀ ⠀⠀vatican⠀⠀ ⠀⠀ !!</sub></td>
 </tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TZ.json">JSON</a>
 
 </div>
 
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/nickyrabit"><img src="https://avatars.githubusercontent.com/u/7089058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickyrabit"><b>Nicholaus Legnard</b></a><br><sub>&#64;nickyrabit</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">32</td>
 <td><sub>Tanzania</sub></td>
 </tr>
@@ -1345,8 +1345,8 @@
 | 695 | [Donald Kimonge](https://github.com/donkim07) <sub>&#64;donkim07</sub> | **12** | 21 | <sub>Tanzania</sub> |
 | 696 | [Kelvin Remmy](https://github.com/kevoecodes) <sub>&#64;kevoecodes</sub> | **12** | 20 | <sub>Dare es Salaam, Tanzania</sub> |
 | 697 | [Zabron Msigwa](https://github.com/McGwery) <sub>&#64;McGwery</sub> | **12** | 20 | <sub>Mbeya, Tanzania</sub> |
-| 698 | [Yared Ndoya](https://github.com/yaredDev) <sub>&#64;yaredDev</sub> | **12** | 20 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 699 | [Nixon Mkindi](https://github.com/nixonmkindi) <sub>&#64;nixonmkindi</sub> | **12** | 19 | <sub>Dar es Salaam, Tanzania</sub> |
+| 698 | [Nixon Mkindi](https://github.com/nixonmkindi) <sub>&#64;nixonmkindi</sub> | **12** | 20 | <sub>Dar es Salaam, Tanzania</sub> |
+| 699 | [Yared Ndoya](https://github.com/yaredDev) <sub>&#64;yaredDev</sub> | **12** | 20 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 700 | [Nyamos Waigama](https://github.com/nyamos) <sub>&#64;nyamos</sub> | **12** | 19 | <sub>Dodoma, Tanzania</sub> |
 | 701 | [Dilunga the Great](https://github.com/dilungasr) <sub>&#64;dilungasr</sub> | **12** | 18 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 702 | [MRISHO SALUM](https://github.com/Node-Features) <sub>&#64;Node-Features</sub> | **12** | 18 | <sub>Dar es Salaam, Tanzania</sub> |

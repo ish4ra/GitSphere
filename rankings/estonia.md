@@ -626,38 +626,38 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/Munoz-gerald-81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Munoz-gerald-81/universal-audio-space-echo"><b>Munoz-gerald-81/universal-audio-space-echo</b></a><br><sub>Universal Audio&#39;s Space Echo recreates the classic Roland tape delay with its spring reverb and multi-head rhythm patte…</sub></td>
+<td align="right"><b>592</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/imapflow"><b>postalsys/imapflow</b></a><br><sub>IMAP Client library for EmailEngine Email API (https://emailengine.app)</sub></td>
 <td align="right"><b>591</b></td>
 <td align="right">87</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/Munoz-gerald-81.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Munoz-gerald-81/universal-audio-space-echo"><b>Munoz-gerald-81/universal-audio-space-echo</b></a><br><sub>Universal Audio&#39;s Space Echo recreates the classic Roland tape delay with its spring reverb and multi-head rhythm patte…</sub></td>
-<td align="right"><b>588</b></td>
+<td align="right">89</td>
+<td><img src="https://github.com/igormedia1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igormedia1/soundtoys-crystallizer"><b>igormedia1/soundtoys-crystallizer</b></a><br><sub>Applies pitch shifting and reverse echo effects to audio tracks with the Windows plugin Soundtoys Crystallizer.</sub></td>
+<td align="right"><b>590</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/openscoring.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openscoring/openscoring"><b>openscoring/openscoring</b></a><br><sub>REST web service for the true real-time scoring (&lt;1 ms) of Scikit-Learn, R and Apache Spark models</sub></td>
 <td align="right"><b>587</b></td>
 <td align="right">172</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/postal-mime"><b>postalsys/postal-mime</b></a><br><sub>Email parser for browser and serverless environments</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">52</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/igormedia1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igormedia1/soundtoys-crystallizer"><b>igormedia1/soundtoys-crystallizer</b></a><br><sub>Applies pitch shifting and reverse echo effects to audio tracks with the Windows plugin Soundtoys Crystallizer.</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 522 stars; 150 attributed candidates are tracked.
-- 79 multi-repository owners are queued for expansion.
+- 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

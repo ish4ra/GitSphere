@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KW.json">JSON</a>
 
 </div>
 
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/Mubder"><img src="https://avatars.githubusercontent.com/u/46130504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubder"><b>Mubder Alfaris</b></a><br><sub>&#64;Mubder</sub></td>
 <td align="right"><b>149</b></td>
-<td align="right">4</td>
+<td align="right">3</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -840,48 +840,48 @@
 | 206 | [Webymaster](https://github.com/webymaster) <sub>&#64;webymaster</sub> | **7** | 4 | <sub>Kuwait</sub> |
 | 207 | [Salman Ahmad Bakhsh](https://github.com/SalmanBakhsh) <sub>&#64;SalmanBakhsh</sub> | **7** | 2 | <sub>Kuwait</sub> |
 | 208 | [Bmk](https://github.com/BmkQ8) <sub>&#64;BmkQ8</sub> | **7** | 1 | <sub>Kuwait</sub> |
-| 209 | [Fahad](https://github.com/FHD2N) <sub>&#64;FHD2N</sub> | **7** | 0 | <sub>Kuwait</sub> |
-| 210 | [Mohamed Fowzan](https://github.com/Fowzan5) <sub>&#64;Fowzan5</sub> | **7** | 0 | <sub>Kuwait</sub> |
-| 211 | [fatemahAlMomen](https://github.com/fatemah-alm) <sub>&#64;fatemah-alm</sub> | **6** | 133 | <sub>Kuwait</sub> |
-| 212 | [Md Abul Kasem](https://github.com/kasem32833) <sub>&#64;kasem32833</sub> | **6** | 124 | <sub>Kuwait</sub> |
-| 213 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **6** | 67 | <sub>Kuwait</sub> |
-| 214 | [Fatima](https://github.com/codewithfatima) <sub>&#64;codewithfatima</sub> | **6** | 66 | <sub>Kuwait</sub> |
-| 215 | [Naeemul Islam](https://github.com/naeemul-online) <sub>&#64;naeemul-online</sub> | **6** | 65 | <sub>Kuwait</sub> |
-| 216 | [Dave](https://github.com/daverbj) <sub>&#64;daverbj</sub> | **6** | 59 | <sub>Kuwait</sub> |
-| 217 | [Saah](https://github.com/SaahilSabu) <sub>&#64;SaahilSabu</sub> | **6** | 34 | <sub>Kuwait</sub> |
-| 218 | [Shanza Batool](https://github.com/shanza-batool524) <sub>&#64;shanza-batool524</sub> | **6** | 26 | <sub>Kuwait</sub> |
-| 219 | [Eng. Asmaa](https://github.com/ProjectCodeKw) <sub>&#64;ProjectCodeKw</sub> | **6** | 24 | <sub>Kuwait</sub> |
-| 220 | [Yousef Almutairi](https://github.com/YDA93) <sub>&#64;YDA93</sub> | **6** | 23 | <sub>Kuwait</sub> |
-| 221 | [Timothy Issac Thomas](https://github.com/Timothy965) <sub>&#64;Timothy965</sub> | **6** | 22 | <sub>Kuwait City, Kuwait</sub> |
-| 222 | [Md Amzad](https://github.com/amzad78692) <sub>&#64;amzad78692</sub> | **6** | 19 | <sub>Kuwait</sub> |
-| 223 | [Abdulrahman Al-Sheikh](https://github.com/Abdulrahman-Al-Sheikh) <sub>&#64;Abdulrahman-Al-Sheikh</sub> | **6** | 16 | <sub>Kuwait</sub> |
-| 224 | [Abdulwahab](https://github.com/bosoud) <sub>&#64;bosoud</sub> | **6** | 14 | <sub>Kuwait</sub> |
-| 225 | [Yousef Ahmed Alabdullah](https://github.com/Y-AH) <sub>&#64;Y-AH</sub> | **6** | 13 | <sub>Kuwait</sub> |
-| 226 | [Federico Cantarelli](https://github.com/FedericoCantarelli) <sub>&#64;FedericoCantarelli</sub> | **6** | 12 | <sub>Kuwait City</sub> |
-| 227 | [Ali Hameed AlQallaf](https://github.com/Al-Qallaf) <sub>&#64;Al-Qallaf</sub> | **6** | 11 | <sub>Kuwait</sub> |
-| 228 | [Mehjabin Farsana](https://github.com/mehjabinfarsana) <sub>&#64;mehjabinfarsana</sub> | **6** | 11 | <sub>Kuwait</sub> |
-| 229 | [Ali Asger](https://github.com/aliasger-rashid) <sub>&#64;aliasger-rashid</sub> | **6** | 10 | <sub>Kuwait</sub> |
-| 230 | [ABBAS KHAJAH](https://github.com/cmpengineers) <sub>&#64;cmpengineers</sub> | **6** | 10 | <sub>Kuwait</sub> |
-| 231 | [Talal Alobaid](https://github.com/alobaid) <sub>&#64;alobaid</sub> | **6** | 9 | <sub>Kuwait</sub> |
-| 232 | [Fahad Aldhubaib](https://github.com/fahadTheTechIdea) <sub>&#64;fahadTheTechIdea</sub> | **6** | 8 | <sub>Kuwait</sub> |
-| 233 | [hanan twfeq qwaider](https://github.com/hananqwaider) <sub>&#64;hananqwaider</sub> | **6** | 8 | <sub>Kuwait</sub> |
-| 234 | [Nawaf Alsuwaiyed](https://github.com/elzeerx) <sub>&#64;elzeerx</sub> | **6** | 6 | <sub>Kuwait</sub> |
-| 235 | [Abdullah Alshmmeri](https://github.com/AbadeQ8) <sub>&#64;AbadeQ8</sub> | **6** | 5 | <sub>kuwait</sub> |
-| 236 | [Galal Hassan](https://github.com/galalhassan) <sub>&#64;galalhassan</sub> | **6** | 5 | <sub>Kuwait</sub> |
-| 237 | [Still Aching](https://github.com/StillAching) <sub>&#64;StillAching</sub> | **6** | 5 | <sub>Kuwait</sub> |
-| 238 | [Rami AlSahhar](https://github.com/SmartManQ8) <sub>&#64;SmartManQ8</sub> | **6** | 4 | <sub>Kuwait</sub> |
-| 239 | [Saleh Alsanad](https://github.com/BoSanad) <sub>&#64;BoSanad</sub> | **6** | 1 | <sub>Kuwait</sub> |
-| 240 | [Alen Baptist Dsouza](https://github.com/alendsouza) <sub>&#64;alendsouza</sub> | **6** | 0 | <sub>Kuwait</sub> |
-| 241 | [Joseph Griffin](https://github.com/griffinhere) <sub>&#64;griffinhere</sub> | **6** | 0 | <sub>Kuwait City</sub> |
-| 242 | [Muhab Abu Zeid](https://github.com/muhababuzeid) <sub>&#64;muhababuzeid</sub> | **6** | 0 | <sub>Kuwait</sub> |
-| 243 | [NaserAldeen](https://github.com/NaserAldeen) <sub>&#64;NaserAldeen</sub> | **5** | 77 | <sub>Kuwait</sub> |
-| 244 | [Saim](https://github.com/ahmed6913) <sub>&#64;ahmed6913</sub> | **5** | 60 | <sub>Kuwait</sub> |
-| 245 | [MD. Ariful islam](https://github.com/Ariful544) <sub>&#64;Ariful544</sub> | **5** | 59 | <sub>Kuwait city, kuwait</sub> |
-| 246 | [Moez Seddik](https://github.com/Mseddikoo) <sub>&#64;Mseddikoo</sub> | **5** | 43 | <sub>Kuwait</sub> |
-| 247 | [uzair inshallah](https://github.com/Uzairinshallah) <sub>&#64;Uzairinshallah</sub> | **5** | 42 | <sub>kuwait</sub> |
-| 248 | [Naji El Chemaly](https://github.com/najielchemaly) <sub>&#64;najielchemaly</sub> | **5** | 37 | <sub>Kuwait City</sub> |
-| 249 | [Chethan hn](https://github.com/chethan9) <sub>&#64;chethan9</sub> | **5** | 23 | <sub>Kuwait</sub> |
-| 250 | [Alex](https://github.com/alirayaneh) <sub>&#64;alirayaneh</sub> | **5** | 22 | <sub>Kuwait</sub> |
+| 209 | [William](https://github.com/Garrit01) <sub>&#64;Garrit01</sub> | **7** | 1 | <sub>Kuwait</sub> |
+| 210 | [Fahad](https://github.com/FHD2N) <sub>&#64;FHD2N</sub> | **7** | 0 | <sub>Kuwait</sub> |
+| 211 | [Mohamed Fowzan](https://github.com/Fowzan5) <sub>&#64;Fowzan5</sub> | **7** | 0 | <sub>Kuwait</sub> |
+| 212 | [fatemahAlMomen](https://github.com/fatemah-alm) <sub>&#64;fatemah-alm</sub> | **6** | 133 | <sub>Kuwait</sub> |
+| 213 | [Md Abul Kasem](https://github.com/kasem32833) <sub>&#64;kasem32833</sub> | **6** | 124 | <sub>Kuwait</sub> |
+| 214 | [jamal xcode](https://github.com/jamalxcode) <sub>&#64;jamalxcode</sub> | **6** | 67 | <sub>Kuwait</sub> |
+| 215 | [Fatima](https://github.com/codewithfatima) <sub>&#64;codewithfatima</sub> | **6** | 66 | <sub>Kuwait</sub> |
+| 216 | [Naeemul Islam](https://github.com/naeemul-online) <sub>&#64;naeemul-online</sub> | **6** | 65 | <sub>Kuwait</sub> |
+| 217 | [Dave](https://github.com/daverbj) <sub>&#64;daverbj</sub> | **6** | 59 | <sub>Kuwait</sub> |
+| 218 | [Saah](https://github.com/SaahilSabu) <sub>&#64;SaahilSabu</sub> | **6** | 34 | <sub>Kuwait</sub> |
+| 219 | [Shanza Batool](https://github.com/shanza-batool524) <sub>&#64;shanza-batool524</sub> | **6** | 26 | <sub>Kuwait</sub> |
+| 220 | [Eng. Asmaa](https://github.com/ProjectCodeKw) <sub>&#64;ProjectCodeKw</sub> | **6** | 24 | <sub>Kuwait</sub> |
+| 221 | [Yousef Almutairi](https://github.com/YDA93) <sub>&#64;YDA93</sub> | **6** | 23 | <sub>Kuwait</sub> |
+| 222 | [Timothy Issac Thomas](https://github.com/Timothy965) <sub>&#64;Timothy965</sub> | **6** | 22 | <sub>Kuwait City, Kuwait</sub> |
+| 223 | [Md Amzad](https://github.com/amzad78692) <sub>&#64;amzad78692</sub> | **6** | 19 | <sub>Kuwait</sub> |
+| 224 | [Abdulrahman Al-Sheikh](https://github.com/Abdulrahman-Al-Sheikh) <sub>&#64;Abdulrahman-Al-Sheikh</sub> | **6** | 16 | <sub>Kuwait</sub> |
+| 225 | [Abdulwahab](https://github.com/bosoud) <sub>&#64;bosoud</sub> | **6** | 14 | <sub>Kuwait</sub> |
+| 226 | [Yousef Ahmed Alabdullah](https://github.com/Y-AH) <sub>&#64;Y-AH</sub> | **6** | 13 | <sub>Kuwait</sub> |
+| 227 | [Federico Cantarelli](https://github.com/FedericoCantarelli) <sub>&#64;FedericoCantarelli</sub> | **6** | 12 | <sub>Kuwait City</sub> |
+| 228 | [Ali Hameed AlQallaf](https://github.com/Al-Qallaf) <sub>&#64;Al-Qallaf</sub> | **6** | 11 | <sub>Kuwait</sub> |
+| 229 | [Mehjabin Farsana](https://github.com/mehjabinfarsana) <sub>&#64;mehjabinfarsana</sub> | **6** | 11 | <sub>Kuwait</sub> |
+| 230 | [Ali Asger](https://github.com/aliasger-rashid) <sub>&#64;aliasger-rashid</sub> | **6** | 10 | <sub>Kuwait</sub> |
+| 231 | [ABBAS KHAJAH](https://github.com/cmpengineers) <sub>&#64;cmpengineers</sub> | **6** | 10 | <sub>Kuwait</sub> |
+| 232 | [Talal Alobaid](https://github.com/alobaid) <sub>&#64;alobaid</sub> | **6** | 9 | <sub>Kuwait</sub> |
+| 233 | [Fahad Aldhubaib](https://github.com/fahadTheTechIdea) <sub>&#64;fahadTheTechIdea</sub> | **6** | 8 | <sub>Kuwait</sub> |
+| 234 | [hanan twfeq qwaider](https://github.com/hananqwaider) <sub>&#64;hananqwaider</sub> | **6** | 8 | <sub>Kuwait</sub> |
+| 235 | [Nawaf Alsuwaiyed](https://github.com/elzeerx) <sub>&#64;elzeerx</sub> | **6** | 6 | <sub>Kuwait</sub> |
+| 236 | [Abdullah Alshmmeri](https://github.com/AbadeQ8) <sub>&#64;AbadeQ8</sub> | **6** | 5 | <sub>kuwait</sub> |
+| 237 | [Galal Hassan](https://github.com/galalhassan) <sub>&#64;galalhassan</sub> | **6** | 5 | <sub>Kuwait</sub> |
+| 238 | [Still Aching](https://github.com/StillAching) <sub>&#64;StillAching</sub> | **6** | 5 | <sub>Kuwait</sub> |
+| 239 | [Rami AlSahhar](https://github.com/SmartManQ8) <sub>&#64;SmartManQ8</sub> | **6** | 4 | <sub>Kuwait</sub> |
+| 240 | [Saleh Alsanad](https://github.com/BoSanad) <sub>&#64;BoSanad</sub> | **6** | 1 | <sub>Kuwait</sub> |
+| 241 | [Alen Baptist Dsouza](https://github.com/alendsouza) <sub>&#64;alendsouza</sub> | **6** | 0 | <sub>Kuwait</sub> |
+| 242 | [Joseph Griffin](https://github.com/griffinhere) <sub>&#64;griffinhere</sub> | **6** | 0 | <sub>Kuwait City</sub> |
+| 243 | [Muhab Abu Zeid](https://github.com/muhababuzeid) <sub>&#64;muhababuzeid</sub> | **6** | 0 | <sub>Kuwait</sub> |
+| 244 | [NaserAldeen](https://github.com/NaserAldeen) <sub>&#64;NaserAldeen</sub> | **5** | 77 | <sub>Kuwait</sub> |
+| 245 | [Saim](https://github.com/ahmed6913) <sub>&#64;ahmed6913</sub> | **5** | 60 | <sub>Kuwait</sub> |
+| 246 | [MD. Ariful islam](https://github.com/Ariful544) <sub>&#64;Ariful544</sub> | **5** | 59 | <sub>Kuwait city, kuwait</sub> |
+| 247 | [Moez Seddik](https://github.com/Mseddikoo) <sub>&#64;Mseddikoo</sub> | **5** | 43 | <sub>Kuwait</sub> |
+| 248 | [uzair inshallah](https://github.com/Uzairinshallah) <sub>&#64;Uzairinshallah</sub> | **5** | 42 | <sub>kuwait</sub> |
+| 249 | [Naji El Chemaly](https://github.com/najielchemaly) <sub>&#64;najielchemaly</sub> | **5** | 37 | <sub>Kuwait City</sub> |
+| 250 | [Chethan hn](https://github.com/chethan9) <sub>&#64;chethan9</sub> | **5** | 23 | <sub>Kuwait</sub> |
 
 </details>
 
@@ -890,32 +890,32 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Norsen Norelden](https://github.com/Xxnorsen) <sub>&#64;Xxnorsen</sub> | **5** | 20 | <sub>kuwait</sub> |
-| 252 | [Abbas Kagdi](https://github.com/AbbasKagdi) <sub>&#64;AbbasKagdi</sub> | **5** | 18 | <sub>Kuwait</sub> |
-| 253 | [Munir](https://github.com/MunirAmer) <sub>&#64;MunirAmer</sub> | **5** | 18 | <sub>Kuwait</sub> |
-| 254 | [nalhilal](https://github.com/nalhilal) <sub>&#64;nalhilal</sub> | **5** | 17 | <sub>Kuwait</sub> |
-| 255 | [MD RUBEL](https://github.com/DataAnalystRubel) <sub>&#64;DataAnalystRubel</sub> | **5** | 16 | <sub>Kuwait CIty</sub> |
-| 256 | [HASIB SHANTO](https://github.com/saan5) <sub>&#64;saan5</sub> | **5** | 15 | <sub>Kuwait</sub> |
-| 257 | [Fahed Elahmad](https://github.com/Falahmad) <sub>&#64;Falahmad</sub> | **5** | 10 | <sub>Kuwait</sub> |
-| 258 | [Varsha Prabhakar](https://github.com/nilevars) <sub>&#64;nilevars</sub> | **5** | 10 | <sub>Kuwait</sub> |
-| 259 | [Abdullah Almunayae](https://github.com/passion4science) <sub>&#64;passion4science</sub> | **5** | 10 | <sub>Kuwait</sub> |
-| 260 | [mohamed ali](https://github.com/playgoods) <sub>&#64;playgoods</sub> | **5** | 10 | <sub>KUWAIT</sub> |
-| 261 | [Irfan Ullah (Upwork Ibrahim Khan)](https://github.com/iukust3) <sub>&#64;iukust3</sub> | **5** | 9 | <sub>Kuwait</sub> |
-| 262 | [Ahmed Alnjjar](https://github.com/aalnjjar) <sub>&#64;aalnjjar</sub> | **5** | 7 | <sub>Kuwait</sub> |
-| 263 | [Eman Abdallah](https://github.com/Emanabdallah92) <sub>&#64;Emanabdallah92</sub> | **5** | 7 | <sub>Kuwait</sub> |
-| 264 | [Ameen](https://github.com/652112A) <sub>&#64;652112A</sub> | **5** | 6 | <sub>Kuwait</sub> |
-| 265 | [Unicorn](https://github.com/ali-tap) <sub>&#64;ali-tap</sub> | **5** | 5 | <sub>Kuwait</sub> |
-| 266 | [Ali Alosaimi](https://github.com/Binosaimi) <sub>&#64;Binosaimi</sub> | **5** | 5 | <sub>Kuwait</sub> |
-| 267 | [Devendra-Khanal](https://github.com/Khanal2023) <sub>&#64;Khanal2023</sub> | **5** | 5 | <sub>Kuwait</sub> |
-| 268 | [Saad](https://github.com/y1zv) <sub>&#64;y1zv</sub> | **5** | 4 | <sub>kuwait</sub> |
-| 269 | [brain](https://github.com/brianstokes84) <sub>&#64;brianstokes84</sub> | **5** | 3 | <sub>Kuwait</sub> |
-| 270 | [Mohammad Sayed Zahed](https://github.com/MhdSamad) <sub>&#64;MhdSamad</sub> | **5** | 3 | <sub>Kuwait</sub> |
-| 271 | [Grey8est](https://github.com/SinisterGrey) <sub>&#64;SinisterGrey</sub> | **5** | 3 | <sub>Kuwait</sub> |
-| 272 | [YacineYax](https://github.com/Yacine-Book) <sub>&#64;Yacine-Book</sub> | **5** | 3 | <sub>Kuwait</sub> |
-| 273 | [1hi1ok](https://github.com/1hi1ok) <sub>&#64;1hi1ok</sub> | **5** | 2 | <sub>Kuwait</sub> |
-| 274 | [Abdallah](https://github.com/abdllah) <sub>&#64;abdllah</sub> | **5** | 2 | <sub>Kuwait</sub> |
-| 275 | [Yousef M Alabduljader](https://github.com/Alabduljader) <sub>&#64;Alabduljader</sub> | **5** | 2 | <sub>Kuwait</sub> |
-| 276 | [William](https://github.com/Garrit01) <sub>&#64;Garrit01</sub> | **5** | 1 | <sub>Kuwait</sub> |
+| 251 | [Alex](https://github.com/alirayaneh) <sub>&#64;alirayaneh</sub> | **5** | 22 | <sub>Kuwait</sub> |
+| 252 | [Norsen Norelden](https://github.com/Xxnorsen) <sub>&#64;Xxnorsen</sub> | **5** | 20 | <sub>kuwait</sub> |
+| 253 | [Abbas Kagdi](https://github.com/AbbasKagdi) <sub>&#64;AbbasKagdi</sub> | **5** | 18 | <sub>Kuwait</sub> |
+| 254 | [Munir](https://github.com/MunirAmer) <sub>&#64;MunirAmer</sub> | **5** | 18 | <sub>Kuwait</sub> |
+| 255 | [nalhilal](https://github.com/nalhilal) <sub>&#64;nalhilal</sub> | **5** | 17 | <sub>Kuwait</sub> |
+| 256 | [MD RUBEL](https://github.com/DataAnalystRubel) <sub>&#64;DataAnalystRubel</sub> | **5** | 16 | <sub>Kuwait CIty</sub> |
+| 257 | [HASIB SHANTO](https://github.com/saan5) <sub>&#64;saan5</sub> | **5** | 15 | <sub>Kuwait</sub> |
+| 258 | [Fahed Elahmad](https://github.com/Falahmad) <sub>&#64;Falahmad</sub> | **5** | 10 | <sub>Kuwait</sub> |
+| 259 | [Varsha Prabhakar](https://github.com/nilevars) <sub>&#64;nilevars</sub> | **5** | 10 | <sub>Kuwait</sub> |
+| 260 | [Abdullah Almunayae](https://github.com/passion4science) <sub>&#64;passion4science</sub> | **5** | 10 | <sub>Kuwait</sub> |
+| 261 | [mohamed ali](https://github.com/playgoods) <sub>&#64;playgoods</sub> | **5** | 10 | <sub>KUWAIT</sub> |
+| 262 | [Irfan Ullah (Upwork Ibrahim Khan)](https://github.com/iukust3) <sub>&#64;iukust3</sub> | **5** | 9 | <sub>Kuwait</sub> |
+| 263 | [Ahmed Alnjjar](https://github.com/aalnjjar) <sub>&#64;aalnjjar</sub> | **5** | 7 | <sub>Kuwait</sub> |
+| 264 | [Eman Abdallah](https://github.com/Emanabdallah92) <sub>&#64;Emanabdallah92</sub> | **5** | 7 | <sub>Kuwait</sub> |
+| 265 | [Ameen](https://github.com/652112A) <sub>&#64;652112A</sub> | **5** | 6 | <sub>Kuwait</sub> |
+| 266 | [Unicorn](https://github.com/ali-tap) <sub>&#64;ali-tap</sub> | **5** | 5 | <sub>Kuwait</sub> |
+| 267 | [Ali Alosaimi](https://github.com/Binosaimi) <sub>&#64;Binosaimi</sub> | **5** | 5 | <sub>Kuwait</sub> |
+| 268 | [Devendra-Khanal](https://github.com/Khanal2023) <sub>&#64;Khanal2023</sub> | **5** | 5 | <sub>Kuwait</sub> |
+| 269 | [Saad](https://github.com/y1zv) <sub>&#64;y1zv</sub> | **5** | 4 | <sub>kuwait</sub> |
+| 270 | [brain](https://github.com/brianstokes84) <sub>&#64;brianstokes84</sub> | **5** | 3 | <sub>Kuwait</sub> |
+| 271 | [Mohammad Sayed Zahed](https://github.com/MhdSamad) <sub>&#64;MhdSamad</sub> | **5** | 3 | <sub>Kuwait</sub> |
+| 272 | [Grey8est](https://github.com/SinisterGrey) <sub>&#64;SinisterGrey</sub> | **5** | 3 | <sub>Kuwait</sub> |
+| 273 | [YacineYax](https://github.com/Yacine-Book) <sub>&#64;Yacine-Book</sub> | **5** | 3 | <sub>Kuwait</sub> |
+| 274 | [1hi1ok](https://github.com/1hi1ok) <sub>&#64;1hi1ok</sub> | **5** | 2 | <sub>Kuwait</sub> |
+| 275 | [Abdallah](https://github.com/abdllah) <sub>&#64;abdllah</sub> | **5** | 2 | <sub>Kuwait</sub> |
+| 276 | [Yousef M Alabduljader](https://github.com/Alabduljader) <sub>&#64;Alabduljader</sub> | **5** | 2 | <sub>Kuwait</sub> |
 | 277 | [Bokhaled](https://github.com/PBK-25) <sub>&#64;PBK-25</sub> | **5** | 1 | <sub>Kuwait City</sub> |
 | 278 | [Zack](https://github.com/Zac1kio) <sub>&#64;Zac1kio</sub> | **5** | 1 | <sub>Kuwait</sub> |
 | 279 | [Hasan Alhashemi](https://github.com/7sn) <sub>&#64;7sn</sub> | **5** | 0 | <sub>Kuwait</sub> |

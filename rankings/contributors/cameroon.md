@@ -269,21 +269,21 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Chu29"><img src="https://avatars.githubusercontent.com/u/218784251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chu29"><b>Malik Chu</b></a><br><sub>&#64;Chu29 · 43 followers</sub></td>
-<td align="right"><b>1,559</b></td>
-<td align="right">1,429</td>
-<td align="right">65</td>
-<td align="right">35</td>
-<td align="right">5</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/chestlyace"><img src="https://avatars.githubusercontent.com/u/155629608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chestlyace"><b>Chestly Ace</b></a><br><sub>&#64;chestlyace · 29 followers</sub></td>
 <td align="right"><b>1,543</b></td>
 <td align="right">1,186</td>
 <td align="right">220</td>
 <td align="right">4</td>
 <td align="right">113</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/Chu29"><img src="https://avatars.githubusercontent.com/u/218784251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chu29"><b>Malik Chu</b></a><br><sub>&#64;Chu29 · 43 followers</sub></td>
+<td align="right"><b>1,506</b></td>
+<td align="right">1,383</td>
+<td align="right">61</td>
+<td align="right">34</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel · 147 followers</sub></td>
+<td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel · 146 followers</sub></td>
 <td align="right"><b>865</b></td>
 <td align="right">753</td>
 <td align="right">29</td>
@@ -1101,7 +1101,7 @@
 | 257 | [Evar Fomuso](https://github.com/Evar-SF27) <sub>&#64;Evar-SF27</sub> | **291** | 290 | 0 | 0 | 0 |
 | 258 | [Jean Marcel Avaika Nametissa](https://github.com/MNametissa) <sub>&#64;MNametissa</sub> | **290** | 252 | 2 | 0 | 0 |
 | 259 | [Brayano](https://github.com/brayano-ux) <sub>&#64;brayano-ux</sub> | **290** | 133 | 112 | 0 | 0 |
-| 260 | [Makoge Boris](https://github.com/makogeboris) <sub>&#64;makogeboris</sub> | **287** | 168 | 111 | 0 | 0 |
+| 260 | [Makoge Boris](https://github.com/makogeboris) <sub>&#64;makogeboris</sub> | **289** | 169 | 111 | 0 | 0 |
 | 261 | [Madick Ange César](https://github.com/MadickAngeCesar) <sub>&#64;MadickAngeCesar</sub> | **286** | 237 | 24 | 0 | 0 |
 | 262 | [Adrien Noubam](https://github.com/damso667) <sub>&#64;damso667</sub> | **282** | 235 | 21 | 0 | 1 |
 | 263 | [Theryx (Pronounce Térix)](https://github.com/Theryx) <sub>&#64;Theryx</sub> | **280** | 258 | 1 | 0 | 19 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,541 of 2,397 discovered developers (856 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 82 of 115 in round 1.
+- **Location discovery:** term 85 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Home Assistant integration to monitor and control ASUSWRT-powered routers</sub></td>
+<td align="right"><b>274</b></td>
+<td align="right">35</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/andrejbauer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrejbauer/spartan-type-theory"><b>andrejbauer/spartan-type-theory</b></a><br><sub>Spartan type theory</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">18</td>
 <td>OCaml</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Vaskivskyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vaskivskyi/ha-asusrouter"><b>Vaskivskyi/ha-asusrouter</b></a><br><sub>Home Assistant integration to monitor and control ASUSWRT-powered routers</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">35</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>

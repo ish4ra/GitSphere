@@ -1437,16 +1437,16 @@
 | 585 | [Gabriel Balbuena](https://github.com/AdanGabrielBalbuenaLuna) <sub>&#64;AdanGabrielBalbuenaLuna</sub> | **88** | 59 | 27 | 0 | 0 |
 | 586 | [Pool Ortega](https://github.com/iPoolito) <sub>&#64;iPoolito</sub> | **87** | 84 | 2 | 0 | 0 |
 | 587 | [Eduardo Gómez](https://github.com/eddiesigner) <sub>&#64;eddiesigner</sub> | **87** | 80 | 0 | 1 | 1 |
-| 588 | [Francisco López](https://github.com/pacool84) <sub>&#64;pacool84</sub> | **86** | 82 | 0 | 0 | 0 |
-| 589 | [Pinotronic](https://github.com/pinotronic) <sub>&#64;pinotronic</sub> | **86** | 68 | 0 | 0 | 0 |
-| 590 | [Néstor Yzmaya](https://github.com/yzmaya) <sub>&#64;yzmaya</sub> | **86** | 62 | 1 | 3 | 0 |
+| 588 | [Pinotronic](https://github.com/pinotronic) <sub>&#64;pinotronic</sub> | **86** | 68 | 0 | 0 | 0 |
+| 589 | [Néstor Yzmaya](https://github.com/yzmaya) <sub>&#64;yzmaya</sub> | **86** | 62 | 1 | 3 | 0 |
+| 590 | [Francisco López](https://github.com/pacool84) <sub>&#64;pacool84</sub> | **85** | 81 | 0 | 0 | 0 |
 | 591 | [Xavier Ramirez](https://github.com/javieramirez90) <sub>&#64;javieramirez90</sub> | **85** | 59 | 14 | 1 | 10 |
 | 592 | [Armando Gonzalez](https://github.com/manduks) <sub>&#64;manduks</sub> | **85** | 52 | 8 | 0 | 0 |
 | 593 | [Armando Genis](https://github.com/armando-genis) <sub>&#64;armando-genis</sub> | **84** | 76 | 0 | 0 | 0 |
-| 594 | [Emiliano Nataren Del Rivero](https://github.com/EminatarenX) <sub>&#64;EminatarenX</sub> | **84** | 42 | 34 | 1 | 0 |
-| 595 | [Daniel Nieto](https://github.com/danielnieto) <sub>&#64;danielnieto</sub> | **83** | 74 | 1 | 0 | 3 |
-| 596 | [Roger Montes Ortega](https://github.com/rogerxm) <sub>&#64;rogerxm</sub> | **83** | 65 | 8 | 0 | 3 |
-| 597 | [OskarCv](https://github.com/oskarCv) <sub>&#64;oskarCv</sub> | **83** | 57 | 5 | 0 | 0 |
+| 594 | [Daniel Nieto](https://github.com/danielnieto) <sub>&#64;danielnieto</sub> | **83** | 74 | 1 | 0 | 3 |
+| 595 | [Roger Montes Ortega](https://github.com/rogerxm) <sub>&#64;rogerxm</sub> | **83** | 65 | 8 | 0 | 3 |
+| 596 | [OskarCv](https://github.com/oskarCv) <sub>&#64;oskarCv</sub> | **83** | 57 | 5 | 0 | 0 |
+| 597 | [Emiliano Nataren Del Rivero](https://github.com/EminatarenX) <sub>&#64;EminatarenX</sub> | **83** | 42 | 34 | 1 | 0 |
 | 598 | [Luis Angel](https://github.com/luisangeltech) <sub>&#64;luisangeltech</sub> | **82** | 77 | 0 | 0 | 0 |
 | 599 | [Daniel Jussef](https://github.com/Jussef) <sub>&#64;Jussef</sub> | **82** | 74 | 1 | 0 | 0 |
 | 600 | [Salvador Emmanuel](https://github.com/spartan-dev) <sub>&#64;spartan-dev</sub> | **82** | 73 | 6 | 0 | 0 |

@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Somnius"><img src="https://avatars.githubusercontent.com/u/144157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Somnius"><b>Lefteris &#64;SomniusX</b></a><br><sub>&#64;Somnius · 81 followers</sub></td>
+<td><a href="https://github.com/Somnius"><img src="https://avatars.githubusercontent.com/u/144157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Somnius"><b>Lefteris &#64;SomniusX</b></a><br><sub>&#64;Somnius · 79 followers</sub></td>
 <td align="right"><b>2,271</b></td>
 <td align="right">1,938</td>
 <td align="right">212</td>
@@ -1285,14 +1285,14 @@
 | 441 | [Devops, Pentest, S.E.O. Growth Hacker](https://github.com/jordantsap) <sub>&#64;jordantsap</sub> | **192** | 190 | 1 | 0 | 0 |
 | 442 | [Giannis Karyotakis](https://github.com/karyotakisg) <sub>&#64;karyotakisg</sub> | **192** | 189 | 1 | 0 | 0 |
 | 443 | [Kyriakos](https://github.com/KyriakosVerveridis) <sub>&#64;KyriakosVerveridis</sub> | **192** | 133 | 50 | 0 | 0 |
-| 444 | [John Torakis](https://github.com/operatorequals) <sub>&#64;operatorequals</sub> | **190** | 177 | 6 | 0 | 6 |
-| 445 | [Panos Bariamis](https://github.com/pbaris) <sub>&#64;pbaris</sub> | **190** | 169 | 13 | 0 | 3 |
-| 446 | [Themis Papameletiou](https://github.com/themicp) <sub>&#64;themicp</sub> | **190** | 72 | 39 | 78 | 1 |
-| 447 | [George Karanikolas](https://github.com/SeijinD) <sub>&#64;SeijinD</sub> | **189** | 168 | 13 | 0 | 0 |
+| 444 | [George Karanikolas](https://github.com/SeijinD) <sub>&#64;SeijinD</sub> | **191** | 170 | 13 | 0 | 0 |
+| 445 | [John Torakis](https://github.com/operatorequals) <sub>&#64;operatorequals</sub> | **190** | 177 | 6 | 0 | 6 |
+| 446 | [Panos Bariamis](https://github.com/pbaris) <sub>&#64;pbaris</sub> | **190** | 169 | 13 | 0 | 3 |
+| 447 | [Themis Papameletiou](https://github.com/themicp) <sub>&#64;themicp</sub> | **190** | 72 | 39 | 78 | 1 |
 | 448 | [Michalis Katsoulis](https://github.com/MichaelKatsoulis) <sub>&#64;MichaelKatsoulis</sub> | **188** | 25 | 33 | 122 | 5 |
 | 449 | [Babis K](https://github.com/BabisK) <sub>&#64;BabisK</sub> | **186** | 114 | 61 | 0 | 3 |
-| 450 | [jim3692](https://github.com/jim3692) <sub>&#64;jim3692</sub> | **186** | 103 | 38 | 31 | 5 |
-| 451 | [Kostas Tziridis](https://github.com/kotzir) <sub>&#64;kotzir</sub> | **184** | 184 | 0 | 0 | 0 |
+| 450 | [Kostas Tziridis](https://github.com/kotzir) <sub>&#64;kotzir</sub> | **184** | 184 | 0 | 0 | 0 |
+| 451 | [jim3692](https://github.com/jim3692) <sub>&#64;jim3692</sub> | **184** | 102 | 37 | 31 | 5 |
 | 452 | [Giannis Gasteratos](https://github.com/igaster) <sub>&#64;igaster</sub> | **183** | 176 | 2 | 0 | 1 |
 | 453 | [Nikolaos Gournakis](https://github.com/NikosGour) <sub>&#64;NikosGour</sub> | **183** | 169 | 0 | 0 | 2 |
 | 454 | [CNISIDIS](https://github.com/cnisidis) <sub>&#64;cnisidis</sub> | **183** | 146 | 25 | 0 | 1 |

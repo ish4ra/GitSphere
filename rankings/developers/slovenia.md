@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
 
 </div>
 
@@ -992,7 +992,7 @@
 | 350 | [Jaka Krajnc](https://github.com/jaka-k) <sub>&#64;jaka-k</sub> | **23** | 21 | <sub>Maribor, Slovenia</sub> |
 | 351 | [Zeljko Plesac](https://github.com/zplesac) <sub>&#64;zplesac</sub> | **23** | 20 | <sub>Ljubljana, Slovenia</sub> |
 | 352 | [UCyborg](https://github.com/UCyborg) <sub>&#64;UCyborg</sub> | **23** | 19 | <sub>Slovenia</sub> |
-| 353 | [Dusan Omercevic](https://github.com/dusano) <sub>&#64;dusano</sub> | **23** | 16 | <sub>Ljubljana, Slovenia</sub> |
+| 353 | [Dusan Omercevic](https://github.com/dusano) <sub>&#64;dusano</sub> | **23** | 17 | <sub>Ljubljana, Slovenia</sub> |
 | 354 | [Jovana Jovanovska](https://github.com/jovanovskajovana) <sub>&#64;jovanovskajovana</sub> | **23** | 13 | <sub>Ljubljana, Slovenia</sub> |
 | 355 | [Nevena Verbic](https://github.com/nverbic) <sub>&#64;nverbic</sub> | **23** | 10 | <sub>Slovenia</sub> |
 | 356 | [Matevz Dolenc](https://github.com/matevzdolenc) <sub>&#64;matevzdolenc</sub> | **23** | 6 | <sub>Ljubljana, Slovenia</sub> |

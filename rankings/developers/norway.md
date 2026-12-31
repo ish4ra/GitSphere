@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NO.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jonhoo"><img src="https://avatars.githubusercontent.com/u/176295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonhoo"><b>Jon Gjengset</b></a><br><sub>&#64;jonhoo</sub></td>
-<td align="right"><b>14,131</b></td>
+<td align="right"><b>14,132</b></td>
 <td align="right">270</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifi"><b>Mikael Finstad</b></a><br><sub>&#64;mifi</sub></td>
-<td align="right"><b>2,131</b></td>
+<td align="right"><b>2,132</b></td>
 <td align="right">199</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Flangvik"><img src="https://avatars.githubusercontent.com/u/23613997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Flangvik"><b>Melvin L</b></a><br><sub>&#64;Flangvik</sub></td>
-<td align="right"><b>1,472</b></td>
+<td align="right"><b>1,473</b></td>
 <td align="right">103</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/brettkromkamp"><img src="https://avatars.githubusercontent.com/u/160078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brettkromkamp"><b>Brett Alistair Kromkamp</b></a><br><sub>&#64;brettkromkamp</sub></td>
-<td align="right"><b>968</b></td>
+<td align="right"><b>969</b></td>
 <td align="right">12</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -910,8 +910,8 @@
 | 268 | [Ben Sadeh](https://github.com/bensadeh) <sub>&#64;bensadeh</sub> | **152** | 11 | <sub>Oslo, Norway</sub> |
 | 269 | [Bernhard Richter](https://github.com/seesharper) <sub>&#64;seesharper</sub> | **151** | 183 | <sub>Norway</sub> |
 | 270 | [Tor Hveem](https://github.com/torhve) <sub>&#64;torhve</sub> | **151** | 70 | <sub>Norway</sub> |
-| 271 | [Jo Kristian Bergum](https://github.com/jobergum) <sub>&#64;jobergum</sub> | **151** | 8 | <sub>Trondheim</sub> |
-| 272 | [Sigbjørn Skjæret](https://github.com/CISC) <sub>&#64;CISC</sub> | **150** | 15 | <sub>Norway</sub> |
+| 271 | [Sigbjørn Skjæret](https://github.com/CISC) <sub>&#64;CISC</sub> | **151** | 15 | <sub>Norway</sub> |
+| 272 | [Jo Kristian Bergum](https://github.com/jobergum) <sub>&#64;jobergum</sub> | **151** | 8 | <sub>Trondheim</sub> |
 | 273 | [Mårten Rånge](https://github.com/mrange) <sub>&#64;mrange</sub> | **148** | 198 | <sub>Norway</sub> |
 | 274 | [Eirik Brandtzæg](https://github.com/eirikb) <sub>&#64;eirikb</sub> | **148** | 119 | <sub>Ålesund, Norway</sub> |
 | 275 | [Stian Håklev](https://github.com/houshuang) <sub>&#64;houshuang</sub> | **147** | 189 | <sub>Norway</sub> |
@@ -929,7 +929,7 @@
 | 287 | [Tri Nguyen](https://github.com/tmn) <sub>&#64;tmn</sub> | **142** | 105 | <sub>Sandvika, Norway</sub> |
 | 288 | [Mikael Mortensen](https://github.com/mikaem) <sub>&#64;mikaem</sub> | **142** | 78 | <sub>Oslo</sub> |
 | 289 | [Etienne Cheynet](https://github.com/ECheynet) <sub>&#64;ECheynet</sub> | **142** | 77 | <sub>Bergen, Norway</sub> |
-| 290 | [GilbN](https://github.com/GilbN) <sub>&#64;GilbN</sub> | **142** | 49 | <sub>Norway</sub> |
+| 290 | [GilbN](https://github.com/GilbN) <sub>&#64;GilbN</sub> | **142** | 50 | <sub>Norway</sub> |
 | 291 | [Tomas Jansson](https://github.com/mastoj) <sub>&#64;mastoj</sub> | **141** | 274 | <sub>Oslo, Norway</sub> |
 | 292 | [Linda Sandaker](https://github.com/frk-sandkake) <sub>&#64;frk-sandkake</sub> | **141** | 70 | <sub>Oslo, Norway</sub> |
 | 293 | [Kristian Rosenvold](https://github.com/krosenvold) <sub>&#64;krosenvold</sub> | **141** | 64 | <sub>Oslo, Norway</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;52k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AZ.json">JSON</a>
 
 </div>
 
@@ -775,7 +775,7 @@
 | 141 | [Sadaqat Aliyeva](https://github.com/SedaqetEliyeva) <sub>&#64;SedaqetEliyeva</sub> | **68** | 2 | <sub>Baku, Azerbaijan</sub> |
 | 142 | [Taghiyev Mahammad](https://github.com/TaghiyevMahammad) <sub>&#64;TaghiyevMahammad</sub> | **67** | 42 | <sub>Baku</sub> |
 | 143 | [Jalal Manafi](https://github.com/jalalmanafi) <sub>&#64;jalalmanafi</sub> | **67** | 27 | <sub>Azerbaijan,Baku</sub> |
-| 144 | [Nahid Jamalli](https://github.com/NahidJamalli) <sub>&#64;NahidJamalli</sub> | **67** | 24 | <sub>Azerbaijan</sub> |
+| 144 | [Nahid Jamalli](https://github.com/NahidJamalli) <sub>&#64;NahidJamalli</sub> | **67** | 25 | <sub>Azerbaijan</sub> |
 | 145 | [Afig Aliyev](https://github.com/AfigAliyev) <sub>&#64;AfigAliyev</sub> | **67** | 8 | <sub>Baku, Azerbaijan</sub> |
 | 146 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **67** | 8 | <sub>Lankaran, Azerbaijan</sub> |
 | 147 | [Tuncay](https://github.com/t2ncay) <sub>&#64;t2ncay</sub> | **66** | 52 | <sub>Azerbaijan</sub> |

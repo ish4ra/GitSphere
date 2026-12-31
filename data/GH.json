@@ -5,7 +5,7 @@
 "country": {"code":"GH","name":"Ghana","slug":"ghana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":45,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":69,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":13,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":45,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":69,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":15,"terms":108,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4Mjk4MTA0Ng==","name":"QuickApp","nameWithOwner":"emonney/QuickApp","url":"https://github.com/emonney/QuickApp","description":"AI-ready reference architecture for Angular / ASP.NET Core projects. A hardened foundation with secure authentication, authorization, role and user management,…","stars":1352,"forks":619,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2017-02-23T23:22:36Z","pushedAt":"2026-12-29T23:42:13Z","archived":false,"owner":{"login":"emonney","name":"Ebenezer Monney","type":"User","url":"https://github.com/emonney","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOWSVt2w","name":"vir2-electri6ity","nameWithOwner":"liangdouglas4432/vir2-electri6ity","url":"https://github.com/liangdouglas4432/vir2-electri6ity","description":"Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitars, DI and amped signals, and 4000+ artic…","stars":774,"forks":0,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-14T00:11:45Z","pushedAt":"2026-12-31T00:24:14Z","archived":false,"owner":{"login":"liangdouglas4432","name":null,"type":"User","url":"https://github.com/liangdouglas4432","location":"Accra","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKM3d9Q","name":"CONTENT","nameWithOwner":"elidotco/CONTENT","url":"https://github.com/elidotco/CONTENT","description":null,"stars":46,"forks":13,"primaryLanguage":"CSS","license":null,"createdAt":"2023-08-29T12:36:11Z","pushedAt":"2024-08-23T21:02:28Z","archived":false,"owner":{"login":"elidotco","name":"Ebenezer Ametepeh","type":"User","url":"https://github.com/elidotco","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNTQxOTI5OTE=","name":"huaweiv3calculator","nameWithOwner":"ket-c/huaweiv3calculator","url":"https://github.com/ket-c/huaweiv3calculator","description":"Calculate the unlock code for huawei devices 3G/4G v1, v2, v3/v201","stars":45,"forks":19,"primaryLanguage":"PHP","license":null,"createdAt":"2020-04-08T20:25:52Z","pushedAt":"2023-11-12T00:24:35Z","archived":false,"owner":{"login":"ket-c","name":"Kwaku Amoh-Aboagye","type":"User","url":"https://github.com/ket-c","location":"Ghana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "13dc94cc3247a727",
-"updatedAt": "2026-12-31T23:02:43.877Z",
+"contentHash": "8a82cc04d7b5ad60",
+"updatedAt": "2026-12-31T23:47:07.779Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-31T23:02:43.877Z"
+"generatedAt": "2026-12-31T23:47:07.779Z"
 }

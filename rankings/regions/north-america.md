@@ -86,7 +86,7 @@ Every country of North America side by side. Select a count to open that ranking
 | 🇸🇻 <a href="../el-salvador.md">El Salvador</a> | 🟢 <a href="../el-salvador.md">100</a> | 93k | 🟢 <a href="../developers/el-salvador.md">1,000</a> | 🟡 <a href="../contributors/el-salvador.md">1,000</a> |
 | 🇨🇷 <a href="../costa-rica.md">Costa Rica</a> | 🟢 <a href="../costa-rica.md">100</a> | 22k | 🟡 <a href="../developers/costa-rica.md">1,000</a> | 🟡 <a href="../contributors/costa-rica.md">1,000</a> |
 | 🇬🇹 <a href="../guatemala.md">Guatemala</a> | 🟡 <a href="../guatemala.md">100</a> | 15k | 🟢 <a href="../developers/guatemala.md">1,000</a> | 🟡 <a href="../contributors/guatemala.md">1,000</a> |
-| 🇵🇦 <a href="../panama.md">Panama</a> | 🟡 <a href="../panama.md">100</a> | 13k | 🟢 <a href="../developers/panama.md">1,000</a> | 🟢 <a href="../contributors/panama.md">825</a> |
+| 🇵🇦 <a href="../panama.md">Panama</a> | 🟡 <a href="../panama.md">100</a> | 13k | 🟢 <a href="../developers/panama.md">1,000</a> | 🟡 <a href="../contributors/panama.md">825</a> |
 | 🇭🇳 <a href="../honduras.md">Honduras</a> | 🟡 <a href="../honduras.md">100</a> | 4.8k | 🟢 <a href="../developers/honduras.md">1,000</a> | 🟡 <a href="../contributors/honduras.md">961</a> |
 | 🇳🇮 <a href="../nicaragua.md">Nicaragua</a> | 🟡 <a href="../nicaragua.md">100</a> | 4.5k | 🟢 <a href="../developers/nicaragua.md">1,000</a> | 🟢 <a href="../contributors/nicaragua.md">981</a> |
 | 🇧🇿 <a href="../belize.md">Belize</a> | 🟡 <a href="../belize.md">100</a> | 807 | 🟢 <a href="../developers/belize.md">378</a> | 🟡 <a href="../contributors/belize.md">130</a> |

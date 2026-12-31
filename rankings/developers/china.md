@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/alchaincyf"><img src="https://avatars.githubusercontent.com/u/127714341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchaincyf"><b>花叔</b></a><br><sub>&#64;alchaincyf</sub></td>
-<td align="right"><b>14,165</b></td>
+<td align="right"><b>14,166</b></td>
 <td align="right">102</td>
 <td><sub>China</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel</sub></td>
-<td align="right"><b>10,442</b></td>
+<td align="right"><b>10,443</b></td>
 <td align="right">406</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/MisterBooo"><img src="https://avatars.githubusercontent.com/u/15308811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MisterBooo"><b>吴师兄学算法</b></a><br><sub>&#64;MisterBooo</sub></td>
-<td align="right"><b>8,873</b></td>
+<td align="right"><b>8,874</b></td>
 <td align="right">92</td>
 <td><sub>Guangzhou, China</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/rengwuxian"><img src="https://avatars.githubusercontent.com/u/4454687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rengwuxian"><b>Kai Zhu</b></a><br><sub>&#64;rengwuxian</sub></td>
-<td align="right"><b>7,999</b></td>
+<td align="right"><b>8,000</b></td>
 <td align="right">68</td>
 <td><sub>Zhengzhou, China</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/overtrue"><img src="https://avatars.githubusercontent.com/u/1472352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/overtrue"><b>Chris An</b></a><br><sub>&#64;overtrue</sub></td>
-<td align="right"><b>7,263</b></td>
+<td align="right"><b>7,262</b></td>
 <td align="right">144</td>
 <td><sub>Shenzhen,China</sub></td>
 </tr>
@@ -760,7 +760,7 @@
 | 126 | [Xintao](https://github.com/xinntao) <sub>&#64;xinntao</sub> | **4,189** | 68 | <sub>Shenzhen, China</sub> |
 | 127 | [youkaichao](https://github.com/youkaichao) <sub>&#64;youkaichao</sub> | **4,181** | 79 | <sub>Beijing, China</sub> |
 | 128 | [JessYan](https://github.com/JessYanCoding) <sub>&#64;JessYanCoding</sub> | **4,179** | 45 | <sub>Chengdu,China</sub> |
-| 129 | [Jimmy Song](https://github.com/rootsongjc) <sub>&#64;rootsongjc</sub> | **4,169** | 50 | <sub>Beijing, China</sub> |
+| 129 | [Jimmy Song](https://github.com/rootsongjc) <sub>&#64;rootsongjc</sub> | **4,170** | 50 | <sub>Beijing, China</sub> |
 | 130 | [Shaojin Wen](https://github.com/wenshao) <sub>&#64;wenshao</sub> | **4,158** | 143 | <sub>Hangzhou, Zhejiang, China</sub> |
 | 131 | [jimmy&#95;zeng](https://github.com/jmzeng1314) <sub>&#64;jmzeng1314</sub> | **4,154** | 67 | <sub>Shanghai-China</sub> |
 | 132 | [xcatliu](https://github.com/xcatliu) <sub>&#64;xcatliu</sub> | **4,068** | 210 | <sub>Shenzhen, China</sub> |
@@ -1407,7 +1407,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [Eisneim Terry](https://github.com/eisneim) <sub>&#64;eisneim</sub> | **992** | 44 | <sub>Shenzhen China</sub> |
-| 752 | [Yuxiang Lin](https://github.com/Lum1104) <sub>&#64;Lum1104</sub> | **990** | 47 | <sub>Shenzhen, China</sub> |
+| 752 | [Yuxiang Lin](https://github.com/Lum1104) <sub>&#64;Lum1104</sub> | **991** | 47 | <sub>Shenzhen, China</sub> |
 | 753 | [CHEN TAO](https://github.com/chentao0707) <sub>&#64;chentao0707</sub> | **990** | 38 | <sub>JiangSu,SuZhou</sub> |
 | 754 | [Song](https://github.com/z-song) <sub>&#64;z-song</sub> | **990** | 28 | <sub>Shanghai,China</sub> |
 | 755 | [witt](https://github.com/unix) <sub>&#64;unix</sub> | **987** | 158 | <sub>China Shanghai</sub> |

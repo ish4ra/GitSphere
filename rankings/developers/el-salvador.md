@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SV.json">JSON</a>
 
 </div>
 
@@ -763,7 +763,7 @@
 | 129 | [Wilmer Salazar](https://github.com/wkatir) <sub>&#64;wkatir</sub> | **33** | 23 | <sub>El Salvador</sub> |
 | 130 | [Jared Martinez](https://github.com/jaredcsv) <sub>&#64;jaredcsv</sub> | **33** | 17 | <sub>El Salvador</sub> |
 | 131 | [Edwin Díaz](https://github.com/DiazzzDev) <sub>&#64;DiazzzDev</sub> | **33** | 14 | <sub>El Salvador</sub> |
-| 132 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **32** | 44 | <sub>El Salvador</sub> |
+| 132 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **32** | 46 | <sub>El Salvador</sub> |
 | 133 | [Jorge Monge](https://github.com/Monge1h) <sub>&#64;Monge1h</sub> | **32** | 38 | <sub>El Salvador</sub> |
 | 134 | [Erick Ventura](https://github.com/erickvh) <sub>&#64;erickvh</sub> | **32** | 21 | <sub>Cuscatlán, El Salvador</sub> |
 | 135 | [Nixie](https://github.com/NixieNixi) <sub>&#64;NixieNixi</sub> | **32** | 13 | <sub>El Salvador</sub> |

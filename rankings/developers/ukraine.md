@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;217k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;217k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UA.json">JSON</a>
 
 </div>
 
@@ -925,17 +925,17 @@
 | 283 | [Artem Sadovskyi](https://github.com/Stringls) <sub>&#64;Stringls</sub> | **154** | 23 | <sub>UA</sub> |
 | 284 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 770 | <sub>Ukraine</sub> |
 | 285 | [Iryna V-N](https://github.com/Iryna-Vyshniak) <sub>&#64;Iryna-Vyshniak</sub> | **152** | 80 | <sub>Ukraine, Kyiv</sub> |
-| 286 | [Maxi](https://github.com/maksym-simonchuk) <sub>&#64;maksym-simonchuk</sub> | **151** | 67 | <sub>Kyiv. Ukraine</sub> |
-| 287 | [Kashchavtsev Denis](https://github.com/DenisKashchavtsev) <sub>&#64;DenisKashchavtsev</sub> | **151** | 20 | <sub>Kharkiv</sub> |
+| 286 | [Oleh](https://github.com/olehxch) <sub>&#64;olehxch</sub> | **152** | 8 | <sub>Ukraine</sub> |
+| 287 | [Maxi](https://github.com/maksym-simonchuk) <sub>&#64;maksym-simonchuk</sub> | **151** | 67 | <sub>Kyiv. Ukraine</sub> |
 | 288 | [Pavlo Torhashov](https://github.com/PavelTorgashov) <sub>&#64;PavelTorgashov</sub> | **151** | 18 | <sub>Ukraine</sub> |
-| 289 | [Oleh](https://github.com/olehxch) <sub>&#64;olehxch</sub> | **151** | 8 | <sub>Ukraine</sub> |
-| 290 | [DRMStuff](https://github.com/DRMStuff) <sub>&#64;DRMStuff</sub> | **150** | 36 | <sub>Ukraine</sub> |
+| 289 | [DRMStuff](https://github.com/DRMStuff) <sub>&#64;DRMStuff</sub> | **150** | 36 | <sub>Ukraine</sub> |
+| 290 | [Kashchavtsev Denis](https://github.com/DenisKashchavtsev) <sub>&#64;DenisKashchavtsev</sub> | **150** | 20 | <sub>Kharkiv</sub> |
 | 291 | [Andrii Dieiev](https://github.com/IllusionMH) <sub>&#64;IllusionMH</sub> | **149** | 23 | <sub>Ukraine, Kharkiv</sub> |
 | 292 | [Anıl ÜNAL](https://github.com/Aristona) <sub>&#64;Aristona</sub> | **148** | 45 | <sub>Lviv, Ukraine</sub> |
-| 293 | [Andrii Babintsev](https://github.com/Snokke) <sub>&#64;Snokke</sub> | **147** | 24 | <sub>Kyiv</sub> |
-| 294 | [neon-sunset](https://github.com/neon-sunset) <sub>&#64;neon-sunset</sub> | **146** | 69 | <sub>Kyiv, Ukraine</sub> |
-| 295 | [Dzhos Oleksii](https://github.com/Programistich) <sub>&#64;Programistich</sub> | **146** | 33 | <sub>Kyiv</sub> |
-| 296 | [Alexey Ugnichev](https://github.com/thaewrapt) <sub>&#64;thaewrapt</sub> | **146** | 30 | <sub>Lviv, Ukraine</sub> |
+| 293 | [Dzhos Oleksii](https://github.com/Programistich) <sub>&#64;Programistich</sub> | **147** | 33 | <sub>Kyiv</sub> |
+| 294 | [Andrii Babintsev](https://github.com/Snokke) <sub>&#64;Snokke</sub> | **147** | 24 | <sub>Kyiv</sub> |
+| 295 | [neon-sunset](https://github.com/neon-sunset) <sub>&#64;neon-sunset</sub> | **146** | 69 | <sub>Kyiv, Ukraine</sub> |
+| 296 | [Alexey Ugnichev](https://github.com/thaewrapt) <sub>&#64;thaewrapt</sub> | **146** | 31 | <sub>Lviv, Ukraine</sub> |
 | 297 | [Dimko Zhluktenko](https://github.com/d1mnewz) <sub>&#64;d1mnewz</sub> | **145** | 101 | <sub>Lviv, Ukraine</sub> |
 | 298 | [Dmytro Panin](https://github.com/dr-mod) <sub>&#64;dr-mod</sub> | **145** | 39 | <sub>Kyiv, Ukraine</sub> |
 | 299 | [LekKit](https://github.com/LekKit) <sub>&#64;LekKit</sub> | **145** | 34 | <sub>Zhytomyr, Ukraine</sub> |
@@ -944,17 +944,17 @@
 | 302 | [Anatoly Kot](https://github.com/asterindex) <sub>&#64;asterindex</sub> | **144** | 2 | <sub>Kyiv</sub> |
 | 303 | [Oleksii Shmalko](https://github.com/rasendubi) <sub>&#64;rasendubi</sub> | **143** | 117 | <sub>Ukraine</sub> |
 | 304 | [Andrew Shevchenko](https://github.com/MjHead) <sub>&#64;MjHead</sub> | **143** | 66 | <sub>Ukraine</sub> |
-| 305 | [Alexey Seleznev](https://github.com/selesnow) <sub>&#64;selesnow</sub> | **143** | 53 | <sub>Odessa, Ukraine</sub> |
+| 305 | [Alexey Seleznev](https://github.com/selesnow) <sub>&#64;selesnow</sub> | **143** | 55 | <sub>Odessa, Ukraine</sub> |
 | 306 | [dykyys](https://github.com/dykyys) <sub>&#64;dykyys</sub> | **143** | 43 | <sub>Kyiv, Ukraine</sub> |
 | 307 | [Yurii Paniv](https://github.com/robinhad) <sub>&#64;robinhad</sub> | **143** | 18 | <sub>Lviv, Ukraine</sub> |
 | 308 | [Yurii Mysochenko](https://github.com/sdex) <sub>&#64;sdex</sub> | **143** | 16 | <sub>Ukraine</sub> |
 | 309 | [Bogdan](https://github.com/bogdanvlviv) <sub>&#64;bogdanvlviv</sub> | **143** | 7 | <sub>Lviv, Ukraine</sub> |
 | 310 | [Roman Skok](https://github.com/rskok7) <sub>&#64;rskok7</sub> | **143** | 2 | <sub>Kyiv, Ukraine</sub> |
 | 311 | [Roman Miroshnychenko](https://github.com/romanvm) <sub>&#64;romanvm</sub> | **142** | 65 | <sub>Kyiv, Ukraine</sub> |
-| 312 | [Magefan - Magento 2 Extensions for Perf…](https://github.com/magefan) <sub>&#64;magefan</sub> | **141** | 143 | <sub>Ternopil, Ukraine</sub> |
-| 313 | [Alexander Drozdov](https://github.com/SnosMe) <sub>&#64;SnosMe</sub> | **141** | 10 | <sub>Ukraine</sub> |
-| 314 | [Andrey Bazhan](https://github.com/AndreyBazhan) <sub>&#64;AndreyBazhan</sub> | **141** | 7 | <sub>Kherson, Ukraine</sub> |
-| 315 | [Vitalii](https://github.com/arcanexhoax) <sub>&#64;arcanexhoax</sub> | **141** | 4 | <sub>Kyiv, Ukraine</sub> |
+| 312 | [Vitalii](https://github.com/arcanexhoax) <sub>&#64;arcanexhoax</sub> | **142** | 4 | <sub>Kyiv, Ukraine</sub> |
+| 313 | [Magefan - Magento 2 Extensions for Perf…](https://github.com/magefan) <sub>&#64;magefan</sub> | **141** | 143 | <sub>Ternopil, Ukraine</sub> |
+| 314 | [Alexander Drozdov](https://github.com/SnosMe) <sub>&#64;SnosMe</sub> | **141** | 10 | <sub>Ukraine</sub> |
+| 315 | [Andrey Bazhan](https://github.com/AndreyBazhan) <sub>&#64;AndreyBazhan</sub> | **141** | 7 | <sub>Kherson, Ukraine</sub> |
 | 316 | [Andrii Vasyliev](https://github.com/hiqsol) <sub>&#64;hiqsol</sub> | **140** | 73 | <sub>Kyiv, Ukraine</sub> |
 | 317 | [Pavlo Myroniuk](https://github.com/TheBestTvarynka) <sub>&#64;TheBestTvarynka</sub> | **140** | 45 | <sub>Ukraine</sub> |
 | 318 | [Kaplun Maxym](https://github.com/KaplunMaxym) <sub>&#64;KaplunMaxym</sub> | **140** | 24 | <sub>Ukraine</sub> |
@@ -1237,22 +1237,22 @@
 | 587 | [Sasha Syrotenko](https://github.com/Fly-Style) <sub>&#64;Fly-Style</sub> | **80** | 35 | <sub>Ukraine</sub> |
 | 588 | [Maksym Denysenko](https://github.com/wppunk) <sub>&#64;wppunk</sub> | **80** | 34 | <sub>Kyiv</sub> |
 | 589 | [Denis Beketsky](https://github.com/TatsuUkraine) <sub>&#64;TatsuUkraine</sub> | **80** | 32 | <sub>Ukraine</sub> |
-| 590 | [Andrii Zontov](https://github.com/LWJerri) <sub>&#64;LWJerri</sub> | **80** | 22 | <sub>Ukraine</sub> |
-| 591 | [Oleksiy Strelets](https://github.com/NumberOneBot) <sub>&#64;NumberOneBot</sub> | **80** | 13 | <sub>Kyiv, Ukraine</sub> |
-| 592 | [olehkorostilenko](https://github.com/olehkorostilenko) <sub>&#64;olehkorostilenko</sub> | **80** | 1 | <sub>Kropyvnytskyi, Ukraine</sub> |
-| 593 | [Oksana Petrova](https://github.com/Laguna1) <sub>&#64;Laguna1</sub> | **79** | 192 | <sub>Kharkiv, Ukraine</sub> |
-| 594 | [Alex R.](https://github.com/alxwndr) <sub>&#64;alxwndr</sub> | **79** | 64 | <sub>Kyiv, Ukraine</sub> |
-| 595 | [Konctantin](https://github.com/Konctantin) <sub>&#64;Konctantin</sub> | **79** | 51 | <sub>Ukraine</sub> |
-| 596 | [Igor Ognichenko](https://github.com/RobinCK) <sub>&#64;RobinCK</sub> | **79** | 39 | <sub>Cherkasy, Ukraine</sub> |
-| 597 | [Oleksandr Popov](https://github.com/keaukraine) <sub>&#64;keaukraine</sub> | **79** | 33 | <sub>Ukraine</sub> |
-| 598 | [Yuriy Piskun](https://github.com/yoyurec) <sub>&#64;yoyurec</sub> | **79** | 33 | <sub>Kyiv</sub> |
-| 599 | [Andriy Honcharenko](https://github.com/taburyak) <sub>&#64;taburyak</sub> | **79** | 32 | <sub>Lviv, Ukraine</sub> |
-| 600 | [Volodymyr Babak](https://github.com/volodymyr-babak) <sub>&#64;volodymyr-babak</sub> | **79** | 32 | <sub>Kyiv, Ukraine</sub> |
-| 601 | [Alexander Gaevsky](https://github.com/sasha0) <sub>&#64;sasha0</sub> | **79** | 24 | <sub>Ukraine</sub> |
-| 602 | [Kyrylo Mikos](https://github.com/mik9) <sub>&#64;mik9</sub> | **78** | 77 | <sub>Ukraine</sub> |
-| 603 | [Volodymyr Zhdanov](https://github.com/wight554) <sub>&#64;wight554</sub> | **78** | 73 | <sub>Kyiv, Ukraine</sub> |
-| 604 | [Zeith](https://github.com/Zeitheron) <sub>&#64;Zeitheron</sub> | **78** | 36 | <sub>Cherkasy, Ukraine</sub> |
-| 605 | [Yevhen Dubrovskiy](https://github.com/dubrovskiy-yevhen-stakelogic) <sub>&#64;dubrovskiy-yevhen-stakelogic</sub> | **78** | 31 | <sub>Kyiv, Ukraine</sub> |
+| 590 | [Yevhen Dubrovskiy](https://github.com/dubrovskiy-yevhen-stakelogic) <sub>&#64;dubrovskiy-yevhen-stakelogic</sub> | **80** | 31 | <sub>Kyiv, Ukraine</sub> |
+| 591 | [Andrii Zontov](https://github.com/LWJerri) <sub>&#64;LWJerri</sub> | **80** | 22 | <sub>Ukraine</sub> |
+| 592 | [Oleksiy Strelets](https://github.com/NumberOneBot) <sub>&#64;NumberOneBot</sub> | **80** | 13 | <sub>Kyiv, Ukraine</sub> |
+| 593 | [olehkorostilenko](https://github.com/olehkorostilenko) <sub>&#64;olehkorostilenko</sub> | **80** | 1 | <sub>Kropyvnytskyi, Ukraine</sub> |
+| 594 | [Oksana Petrova](https://github.com/Laguna1) <sub>&#64;Laguna1</sub> | **79** | 192 | <sub>Kharkiv, Ukraine</sub> |
+| 595 | [Alex R.](https://github.com/alxwndr) <sub>&#64;alxwndr</sub> | **79** | 64 | <sub>Kyiv, Ukraine</sub> |
+| 596 | [Konctantin](https://github.com/Konctantin) <sub>&#64;Konctantin</sub> | **79** | 51 | <sub>Ukraine</sub> |
+| 597 | [Igor Ognichenko](https://github.com/RobinCK) <sub>&#64;RobinCK</sub> | **79** | 39 | <sub>Cherkasy, Ukraine</sub> |
+| 598 | [Oleksandr Popov](https://github.com/keaukraine) <sub>&#64;keaukraine</sub> | **79** | 33 | <sub>Ukraine</sub> |
+| 599 | [Yuriy Piskun](https://github.com/yoyurec) <sub>&#64;yoyurec</sub> | **79** | 33 | <sub>Kyiv</sub> |
+| 600 | [Andriy Honcharenko](https://github.com/taburyak) <sub>&#64;taburyak</sub> | **79** | 32 | <sub>Lviv, Ukraine</sub> |
+| 601 | [Volodymyr Babak](https://github.com/volodymyr-babak) <sub>&#64;volodymyr-babak</sub> | **79** | 32 | <sub>Kyiv, Ukraine</sub> |
+| 602 | [Alexander Gaevsky](https://github.com/sasha0) <sub>&#64;sasha0</sub> | **79** | 24 | <sub>Ukraine</sub> |
+| 603 | [Kyrylo Mikos](https://github.com/mik9) <sub>&#64;mik9</sub> | **78** | 77 | <sub>Ukraine</sub> |
+| 604 | [Volodymyr Zhdanov](https://github.com/wight554) <sub>&#64;wight554</sub> | **78** | 73 | <sub>Kyiv, Ukraine</sub> |
+| 605 | [Zeith](https://github.com/Zeitheron) <sub>&#64;Zeitheron</sub> | **78** | 36 | <sub>Cherkasy, Ukraine</sub> |
 | 606 | [Oleksa Novyk](https://github.com/navix) <sub>&#64;navix</sub> | **78** | 22 | <sub>Ukraine</sub> |
 | 607 | [Włodzimierz Rożkow](https://github.com/rozhok) <sub>&#64;rozhok</sub> | **78** | 19 | <sub>Kyiv, Ukraine</sub> |
 | 608 | [Vadim Kuznetsov](https://github.com/vadim-job-hg) <sub>&#64;vadim-job-hg</sub> | **78** | 19 | <sub>Kharkiv</sub> |
@@ -1676,7 +1676,7 @@
 | Odessa | 7 | ▎ | #61 <a href="https://github.com/klimov-paul">&#64;klimov-paul</a> |
 | Ivano-Frankivsk | 5 | ▏ | #214 <a href="https://github.com/oleksii-demedetskyi">&#64;oleksii-demedetskyi</a> |
 | Ternopil | 4 | ▏ | #114 <a href="https://github.com/terrysahaidak">&#64;terrysahaidak</a> |
-| Cherkasy | 4 | ▏ | #596 <a href="https://github.com/RobinCK">&#64;RobinCK</a> |
+| Cherkasy | 4 | ▏ | #597 <a href="https://github.com/RobinCK">&#64;RobinCK</a> |
 | Zhytomyr | 3 | ▏ | #59 <a href="https://github.com/applewood101">&#64;applewood101</a> |
 | Chernivtsi | 3 | ▏ | #271 <a href="https://github.com/vladspirin">&#64;vladspirin</a> |
 

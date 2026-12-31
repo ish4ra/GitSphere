@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">6</td>
-<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">0</td>
 <td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">6</td>
+<td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -915,15 +915,15 @@
 | 273 | [Cameron Rye](https://github.com/cameronrye) <sub>&#64;cameronrye</sub> | **35** | 30 | <sub>Null Island</sub> |
 | 274 | [boogs](https://github.com/boogsbunny) <sub>&#64;boogsbunny</sub> | **35** | 27 | <sub>Sky Island</sub> |
 | 275 | [Derek Cash-Peterson](https://github.com/dcashpeterson) <sub>&#64;dcashpeterson</sub> | **35** | 24 | <sub>Reykjavik Iceland</sub> |
-| 276 | [mason](https://github.com/stitchesinstalled) <sub>&#64;stitchesinstalled</sub> | **35** | 2 | <sub>docks, party island</sub> |
-| 277 | [silvi](https://github.com/Gachadroid) <sub>&#64;Gachadroid</sub> | **35** | 0 | <sub>mainly near ponytown docks or i…</sub> |
-| 278 | [(𝔸)𝕕𝕞𝕚𝕟 ✧୧](https://github.com/Phos-IsAdmin) <sub>&#64;Phos-IsAdmin</sub> | **35** | 0 | <sub>library, island, or with friends</sub> |
-| 279 | [kXmb](https://github.com/z33ro-kxmb) <sub>&#64;z33ro-kxmb</sub> | **35** | 0 | <sub>Island of #####</sub> |
-| 280 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **34** | 145 | <sub>Reykjavík, Iceland</sub> |
-| 281 | [multivac61](https://github.com/multivac61) <sub>&#64;multivac61</sub> | **34** | 107 | <sub>Reykjavík</sub> |
-| 282 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **34** | 84 | <sub>Iceland, Reykyavik</sub> |
-| 283 | [Sulaiman Oboody](https://github.com/LSafer) <sub>&#64;LSafer</sub> | **34** | 28 | <sub>Iceland</sub> |
-| 284 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **34** | 21 | <sub>Rekjavik, Iceland</sub> |
+| 276 | [Hugi Thordarson](https://github.com/hugithordarson) <sub>&#64;hugithordarson</sub> | **35** | 21 | <sub>Rekjavik, Iceland</sub> |
+| 277 | [mason](https://github.com/stitchesinstalled) <sub>&#64;stitchesinstalled</sub> | **35** | 2 | <sub>docks, party island</sub> |
+| 278 | [silvi](https://github.com/Gachadroid) <sub>&#64;Gachadroid</sub> | **35** | 0 | <sub>mainly near ponytown docks or i…</sub> |
+| 279 | [(𝔸)𝕕𝕞𝕚𝕟 ✧୧](https://github.com/Phos-IsAdmin) <sub>&#64;Phos-IsAdmin</sub> | **35** | 0 | <sub>library, island, or with friends</sub> |
+| 280 | [kXmb](https://github.com/z33ro-kxmb) <sub>&#64;z33ro-kxmb</sub> | **35** | 0 | <sub>Island of #####</sub> |
+| 281 | [Gunnlaugur Thor Briem](https://github.com/gthb) <sub>&#64;gthb</sub> | **34** | 145 | <sub>Reykjavík, Iceland</sub> |
+| 282 | [multivac61](https://github.com/multivac61) <sub>&#64;multivac61</sub> | **34** | 107 | <sub>Reykjavík</sub> |
+| 283 | [vostok](https://github.com/V8ST8K) <sub>&#64;V8ST8K</sub> | **34** | 84 | <sub>Iceland, Reykyavik</sub> |
+| 284 | [Sulaiman Oboody](https://github.com/LSafer) <sub>&#64;LSafer</sub> | **34** | 28 | <sub>Iceland</sub> |
 | 285 | [꣑୧ miché-sama](https://github.com/hetamyu) <sub>&#64;hetamyu</sub> | **34** | 1 | <sub>hetarea, party island</sub> |
 | 286 | [flower&#95;elf](https://github.com/flower-elf) <sub>&#64;flower-elf</sub> | **33** | 70 | <sub>Sky Island</sub> |
 | 287 | [Gísli Kristjánsson](https://github.com/gislik) <sub>&#64;gislik</sub> | **33** | 57 | <sub>Reykjavik, Iceland</sub> |

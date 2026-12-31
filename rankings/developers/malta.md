@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;21k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MT.json">JSON</a>
 
 </div>
 
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/CM2Walki"><img src="https://avatars.githubusercontent.com/u/12199415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CM2Walki"><b>Walki</b></a><br><sub>&#64;CM2Walki</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">36</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -878,7 +878,7 @@
 | 244 | [Michael George Attard](https://github.com/michaelgeorgeattard) <sub>&#64;michaelgeorgeattard</sub> | **13** | 31 | <sub>Malta</sub> |
 | 245 | [Zimuzo Ejinkeonye](https://github.com/zimejin07) <sub>&#64;zimejin07</sub> | **13** | 27 | <sub>Malta</sub> |
 | 246 | [Mert Çalışkanyürek](https://github.com/mertcaliskanyurek) <sub>&#64;mertcaliskanyurek</sub> | **13** | 26 | <sub>Malta</sub> |
-| 247 | [Thomas Bonnici](https://github.com/DarthTigerson) <sub>&#64;DarthTigerson</sub> | **13** | 22 | <sub>Malta</sub> |
+| 247 | [Thomas Bonnici](https://github.com/DarthTigerson) <sub>&#64;DarthTigerson</sub> | **13** | 24 | <sub>Malta</sub> |
 | 248 | [Sylvia Engman](https://github.com/SylviaEngmann) <sub>&#64;SylviaEngmann</sub> | **13** | 22 | <sub>Malta</sub> |
 | 249 | [Kurt Aquilina](https://github.com/kurtaqui) <sub>&#64;kurtaqui</sub> | **13** | 15 | <sub>Malta</sub> |
 | 250 | [Luan Fellipe](https://github.com/LuanDc) <sub>&#64;LuanDc</sub> | **13** | 13 | <sub>Malta</sub> |
@@ -1042,51 +1042,51 @@
 | 400 | [Rostislav Dascal](https://github.com/rossanmol) <sub>&#64;rossanmol</sub> | **7** | 28 | <sub>Malta</sub> |
 | 401 | [marshall86](https://github.com/marshall86) <sub>&#64;marshall86</sub> | **7** | 26 | <sub>Malta</sub> |
 | 402 | [Mark Vella](https://github.com/mark-vella) <sub>&#64;mark-vella</sub> | **7** | 22 | <sub>Malta</sub> |
-| 403 | [Theo JEAN](https://github.com/theo-sio) <sub>&#64;theo-sio</sub> | **7** | 19 | <sub>Malta</sub> |
-| 404 | [Michael Stivala](https://github.com/michaelstivala) <sub>&#64;michaelstivala</sub> | **7** | 18 | <sub>Malta</sub> |
-| 405 | [Redeemer Pace &#124; Goku &#124; Game Dev](https://github.com/red-game-dev) <sub>&#64;red-game-dev</sub> | **7** | 17 | <sub>Malta</sub> |
-| 406 | [Radmila Mitrevska](https://github.com/radmilamitrevska) <sub>&#64;radmilamitrevska</sub> | **7** | 16 | <sub>Malta</sub> |
-| 407 | [Clayton Tabone](https://github.com/taboneclayton) <sub>&#64;taboneclayton</sub> | **7** | 16 | <sub>Malta</sub> |
-| 408 | [banozz](https://github.com/banozz0) <sub>&#64;banozz0</sub> | **7** | 14 | <sub>Malta</sub> |
-| 409 | [David Farrugia](https://github.com/DavidF-22) <sub>&#64;DavidF-22</sub> | **7** | 14 | <sub>Malta</sub> |
-| 410 | [Ivan Branets](https://github.com/ivan-branets) <sub>&#64;ivan-branets</sub> | **7** | 13 | <sub>Malta</sub> |
-| 411 | [Ivan Toneatto](https://github.com/Navito-py) <sub>&#64;Navito-py</sub> | **7** | 13 | <sub>Malta</sub> |
-| 412 | [Lazar Lazarevic](https://github.com/Lakistein) <sub>&#64;Lakistein</sub> | **7** | 12 | <sub>Malta</sub> |
-| 413 | [Kieran](https://github.com/althruist) <sub>&#64;althruist</sub> | **7** | 11 | <sub>Malta</sub> |
-| 414 | [Nicholas Vella](https://github.com/vella-nicholas) <sub>&#64;vella-nicholas</sub> | **7** | 10 | <sub>Malta</sub> |
-| 415 | [Brian Vella](https://github.com/bvella) <sub>&#64;bvella</sub> | **7** | 9 | <sub>Malta</sub> |
-| 416 | [Johan AR](https://github.com/j3valentin) <sub>&#64;j3valentin</sub> | **7** | 9 | <sub>Malta</sub> |
-| 417 | [Julian](https://github.com/julianportelli) <sub>&#64;julianportelli</sub> | **7** | 9 | <sub>Malta</sub> |
-| 418 | [Kelsey](https://github.com/kelsey-um) <sub>&#64;kelsey-um</sub> | **7** | 8 | <sub>Malta</sub> |
-| 419 | [oscarfroberg](https://github.com/oscarfroberg) <sub>&#64;oscarfroberg</sub> | **7** | 8 | <sub>Malta</sub> |
-| 420 | [David Cachia Enriquez](https://github.com/DavidCachiaEnriquez) <sub>&#64;DavidCachiaEnriquez</sub> | **7** | 7 | <sub>Malta</sub> |
-| 421 | [Mark Dingli](https://github.com/markdingli18) <sub>&#64;markdingli18</sub> | **7** | 7 | <sub>Malta</sub> |
-| 422 | [Jan Lawrence Formosa](https://github.com/M1HAJA) <sub>&#64;M1HAJA</sub> | **7** | 5 | <sub>Malta</sub> |
-| 423 | [Stephen Riolo](https://github.com/stephenriolo) <sub>&#64;stephenriolo</sub> | **7** | 5 | <sub>Malta</sub> |
-| 424 | [Matthias Falzon](https://github.com/6matthias) <sub>&#64;6matthias</sub> | **7** | 4 | <sub>Malta</sub> |
-| 425 | [Andrei Saliba](https://github.com/AndreiSaliba) <sub>&#64;AndreiSaliba</sub> | **7** | 4 | <sub>Malta</sub> |
-| 426 | [Gonzalo Fernández Suárez](https://github.com/gonfdez) <sub>&#64;gonfdez</sub> | **7** | 4 | <sub>Malta</sub> |
-| 427 | [Oleg Grech](https://github.com/oleggrech7) <sub>&#64;oleggrech7</sub> | **7** | 4 | <sub>Malta</sub> |
-| 428 | [Trapster](https://github.com/Trapster) <sub>&#64;Trapster</sub> | **7** | 4 | <sub>Malta</sub> |
-| 429 | [Michael Hall](https://github.com/deliriousMathematician) <sub>&#64;deliriousMathematician</sub> | **7** | 3 | <sub>Malta</sub> |
-| 430 | [Matthew Schembri](https://github.com/Decodory) <sub>&#64;Decodory</sub> | **7** | 2 | <sub>Malta</sub> |
-| 431 | [Matthew Cachia](https://github.com/mcac0006) <sub>&#64;mcac0006</sub> | **7** | 2 | <sub>Malta, Europe</sub> |
-| 432 | [Arif Bucpapaj](https://github.com/Arifi98) <sub>&#64;Arifi98</sub> | **7** | 1 | <sub>Malta</sub> |
-| 433 | [AtakInjector](https://github.com/AtakInjector) <sub>&#64;AtakInjector</sub> | **7** | 1 | <sub>Malta</sub> |
-| 434 | [Snapparazzi](https://github.com/Snapparazzi-io) <sub>&#64;Snapparazzi-io</sub> | **7** | 1 | <sub>Malta</sub> |
-| 435 | [Josef Cohen](https://github.com/josefcohen) <sub>&#64;josefcohen</sub> | **7** | 0 | <sub>Kirkop, Malta</sub> |
-| 436 | [Kenneth Scerri](https://github.com/kscerri) <sub>&#64;kscerri</sub> | **7** | 0 | <sub>Imsida, Malta</sub> |
-| 437 | [Vajk Turi](https://github.com/vturi) <sub>&#64;vturi</sub> | **7** | 0 | <sub>Malta</sub> |
-| 438 | [Yevhen Zakharevych](https://github.com/yevhen-zakharevych) <sub>&#64;yevhen-zakharevych</sub> | **6** | 120 | <sub>Malta</sub> |
-| 439 | [Laniakea Kamasylvia](https://github.com/kamasylvia) <sub>&#64;kamasylvia</sub> | **6** | 82 | <sub>Malta</sub> |
-| 440 | [Nicholas Markus](https://github.com/Nicxzmiller) <sub>&#64;Nicxzmiller</sub> | **6** | 68 | <sub>Malta</sub> |
-| 441 | [Zachary Cauchi](https://github.com/zachary-cauchi) <sub>&#64;zachary-cauchi</sub> | **6** | 58 | <sub>Malta</sub> |
-| 442 | [Alan C Bonnici](https://github.com/chribonn) <sub>&#64;chribonn</sub> | **6** | 54 | <sub>Malta</sub> |
-| 443 | [Agnes Lilla](https://github.com/Magnetika) <sub>&#64;Magnetika</sub> | **6** | 49 | <sub>Malta</sub> |
-| 444 | [sf](https://github.com/zeitgeistf) <sub>&#64;zeitgeistf</sub> | **6** | 45 | <sub>Malta</sub> |
-| 445 | [Matthew Croker](https://github.com/maqqju) <sub>&#64;maqqju</sub> | **6** | 29 | <sub>Malta</sub> |
-| 446 | [Yassa Salib](https://github.com/yassaasalib) <sub>&#64;yassaasalib</sub> | **6** | 25 | <sub>Malta</sub> |
-| 447 | [David Balzan](https://github.com/davidbalzan) <sub>&#64;davidbalzan</sub> | **6** | 21 | <sub>Malta</sub> |
+| 403 | [David Balzan](https://github.com/davidbalzan) <sub>&#64;davidbalzan</sub> | **7** | 21 | <sub>Malta</sub> |
+| 404 | [Theo JEAN](https://github.com/theo-sio) <sub>&#64;theo-sio</sub> | **7** | 19 | <sub>Malta</sub> |
+| 405 | [Michael Stivala](https://github.com/michaelstivala) <sub>&#64;michaelstivala</sub> | **7** | 18 | <sub>Malta</sub> |
+| 406 | [Redeemer Pace &#124; Goku &#124; Game Dev](https://github.com/red-game-dev) <sub>&#64;red-game-dev</sub> | **7** | 17 | <sub>Malta</sub> |
+| 407 | [Radmila Mitrevska](https://github.com/radmilamitrevska) <sub>&#64;radmilamitrevska</sub> | **7** | 16 | <sub>Malta</sub> |
+| 408 | [Clayton Tabone](https://github.com/taboneclayton) <sub>&#64;taboneclayton</sub> | **7** | 16 | <sub>Malta</sub> |
+| 409 | [banozz](https://github.com/banozz0) <sub>&#64;banozz0</sub> | **7** | 14 | <sub>Malta</sub> |
+| 410 | [David Farrugia](https://github.com/DavidF-22) <sub>&#64;DavidF-22</sub> | **7** | 14 | <sub>Malta</sub> |
+| 411 | [Ivan Branets](https://github.com/ivan-branets) <sub>&#64;ivan-branets</sub> | **7** | 13 | <sub>Malta</sub> |
+| 412 | [Ivan Toneatto](https://github.com/Navito-py) <sub>&#64;Navito-py</sub> | **7** | 13 | <sub>Malta</sub> |
+| 413 | [Lazar Lazarevic](https://github.com/Lakistein) <sub>&#64;Lakistein</sub> | **7** | 12 | <sub>Malta</sub> |
+| 414 | [Kieran](https://github.com/althruist) <sub>&#64;althruist</sub> | **7** | 11 | <sub>Malta</sub> |
+| 415 | [Nicholas Vella](https://github.com/vella-nicholas) <sub>&#64;vella-nicholas</sub> | **7** | 10 | <sub>Malta</sub> |
+| 416 | [Brian Vella](https://github.com/bvella) <sub>&#64;bvella</sub> | **7** | 9 | <sub>Malta</sub> |
+| 417 | [Johan AR](https://github.com/j3valentin) <sub>&#64;j3valentin</sub> | **7** | 9 | <sub>Malta</sub> |
+| 418 | [Julian](https://github.com/julianportelli) <sub>&#64;julianportelli</sub> | **7** | 9 | <sub>Malta</sub> |
+| 419 | [Kelsey](https://github.com/kelsey-um) <sub>&#64;kelsey-um</sub> | **7** | 8 | <sub>Malta</sub> |
+| 420 | [oscarfroberg](https://github.com/oscarfroberg) <sub>&#64;oscarfroberg</sub> | **7** | 8 | <sub>Malta</sub> |
+| 421 | [David Cachia Enriquez](https://github.com/DavidCachiaEnriquez) <sub>&#64;DavidCachiaEnriquez</sub> | **7** | 7 | <sub>Malta</sub> |
+| 422 | [Mark Dingli](https://github.com/markdingli18) <sub>&#64;markdingli18</sub> | **7** | 7 | <sub>Malta</sub> |
+| 423 | [Jan Lawrence Formosa](https://github.com/M1HAJA) <sub>&#64;M1HAJA</sub> | **7** | 5 | <sub>Malta</sub> |
+| 424 | [Stephen Riolo](https://github.com/stephenriolo) <sub>&#64;stephenriolo</sub> | **7** | 5 | <sub>Malta</sub> |
+| 425 | [Matthias Falzon](https://github.com/6matthias) <sub>&#64;6matthias</sub> | **7** | 4 | <sub>Malta</sub> |
+| 426 | [Andrei Saliba](https://github.com/AndreiSaliba) <sub>&#64;AndreiSaliba</sub> | **7** | 4 | <sub>Malta</sub> |
+| 427 | [Gonzalo Fernández Suárez](https://github.com/gonfdez) <sub>&#64;gonfdez</sub> | **7** | 4 | <sub>Malta</sub> |
+| 428 | [Oleg Grech](https://github.com/oleggrech7) <sub>&#64;oleggrech7</sub> | **7** | 4 | <sub>Malta</sub> |
+| 429 | [Trapster](https://github.com/Trapster) <sub>&#64;Trapster</sub> | **7** | 4 | <sub>Malta</sub> |
+| 430 | [Michael Hall](https://github.com/deliriousMathematician) <sub>&#64;deliriousMathematician</sub> | **7** | 3 | <sub>Malta</sub> |
+| 431 | [Matthew Schembri](https://github.com/Decodory) <sub>&#64;Decodory</sub> | **7** | 2 | <sub>Malta</sub> |
+| 432 | [Matthew Cachia](https://github.com/mcac0006) <sub>&#64;mcac0006</sub> | **7** | 2 | <sub>Malta, Europe</sub> |
+| 433 | [Arif Bucpapaj](https://github.com/Arifi98) <sub>&#64;Arifi98</sub> | **7** | 1 | <sub>Malta</sub> |
+| 434 | [AtakInjector](https://github.com/AtakInjector) <sub>&#64;AtakInjector</sub> | **7** | 1 | <sub>Malta</sub> |
+| 435 | [Snapparazzi](https://github.com/Snapparazzi-io) <sub>&#64;Snapparazzi-io</sub> | **7** | 1 | <sub>Malta</sub> |
+| 436 | [Josef Cohen](https://github.com/josefcohen) <sub>&#64;josefcohen</sub> | **7** | 0 | <sub>Kirkop, Malta</sub> |
+| 437 | [Kenneth Scerri](https://github.com/kscerri) <sub>&#64;kscerri</sub> | **7** | 0 | <sub>Imsida, Malta</sub> |
+| 438 | [Vajk Turi](https://github.com/vturi) <sub>&#64;vturi</sub> | **7** | 0 | <sub>Malta</sub> |
+| 439 | [Yevhen Zakharevych](https://github.com/yevhen-zakharevych) <sub>&#64;yevhen-zakharevych</sub> | **6** | 120 | <sub>Malta</sub> |
+| 440 | [Laniakea Kamasylvia](https://github.com/kamasylvia) <sub>&#64;kamasylvia</sub> | **6** | 82 | <sub>Malta</sub> |
+| 441 | [Nicholas Markus](https://github.com/Nicxzmiller) <sub>&#64;Nicxzmiller</sub> | **6** | 68 | <sub>Malta</sub> |
+| 442 | [Zachary Cauchi](https://github.com/zachary-cauchi) <sub>&#64;zachary-cauchi</sub> | **6** | 58 | <sub>Malta</sub> |
+| 443 | [Alan C Bonnici](https://github.com/chribonn) <sub>&#64;chribonn</sub> | **6** | 54 | <sub>Malta</sub> |
+| 444 | [Agnes Lilla](https://github.com/Magnetika) <sub>&#64;Magnetika</sub> | **6** | 49 | <sub>Malta</sub> |
+| 445 | [sf](https://github.com/zeitgeistf) <sub>&#64;zeitgeistf</sub> | **6** | 45 | <sub>Malta</sub> |
+| 446 | [Matthew Croker](https://github.com/maqqju) <sub>&#64;maqqju</sub> | **6** | 29 | <sub>Malta</sub> |
+| 447 | [Yassa Salib](https://github.com/yassaasalib) <sub>&#64;yassaasalib</sub> | **6** | 25 | <sub>Malta</sub> |
 | 448 | [Migel Hoxha](https://github.com/ekm1) <sub>&#64;ekm1</sub> | **6** | 21 | <sub>Malta</sub> |
 | 449 | [Paul ⏳](https://github.com/zammitpaul) <sub>&#64;zammitpaul</sub> | **6** | 19 | <sub>Malta</sub> |
 | 450 | [Mark Bonnici](https://github.com/mb6792) <sub>&#64;mb6792</sub> | **6** | 18 | <sub>Xaghra, Gozo, Malta</sub> |

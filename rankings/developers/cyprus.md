@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CY.json">JSON</a>
 
 </div>
 
@@ -339,16 +339,16 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/alexmic"><img src="https://avatars.githubusercontent.com/u/333117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmic"><b>Alex Michael</b></a><br><sub>&#64;alexmic</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">29</td>
+<td><a href="https://github.com/GreXLin85"><img src="https://avatars.githubusercontent.com/u/38141908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GreXLin85"><b>GreXLin85</b></a><br><sub>&#64;GreXLin85</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">30</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/GreXLin85"><img src="https://avatars.githubusercontent.com/u/38141908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GreXLin85"><b>GreXLin85</b></a><br><sub>&#64;GreXLin85</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">30</td>
+<td><a href="https://github.com/alexmic"><img src="https://avatars.githubusercontent.com/u/333117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmic"><b>Alex Michael</b></a><br><sub>&#64;alexmic</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">29</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
@@ -750,9 +750,9 @@
 | 116 | [Sergey Fionov](https://github.com/sfionov) <sub>&#64;sfionov</sub> | **75** | 46 | <sub>Cyprus</sub> |
 | 117 | [Oleg](https://github.com/opedge) <sub>&#64;opedge</sub> | **75** | 15 | <sub>Cyprus</sub> |
 | 118 | [Gonchik Tsymzhitov](https://github.com/gonchik) <sub>&#64;gonchik</sub> | **73** | 106 | <sub>Limassol</sub> |
-| 119 | [El&#39;Castillo🐧](https://github.com/eemir2603) <sub>&#64;eemir2603</sub> | **73** | 41 | <sub>Nicosia / Cyprus</sub> |
-| 120 | [Siya](https://github.com/siyabendoezdemir) <sub>&#64;siyabendoezdemir</sub> | **73** | 14 | <sub>Cyprus</sub> |
-| 121 | [Oles](https://github.com/olesgedz) <sub>&#64;olesgedz</sub> | **72** | 82 | <sub>Cyprus</sub> |
+| 119 | [Siya](https://github.com/siyabendoezdemir) <sub>&#64;siyabendoezdemir</sub> | **73** | 14 | <sub>Cyprus</sub> |
+| 120 | [Oles](https://github.com/olesgedz) <sub>&#64;olesgedz</sub> | **72** | 82 | <sub>Cyprus</sub> |
+| 121 | [El&#39;Castillo🐧](https://github.com/eemir2603) <sub>&#64;eemir2603</sub> | **72** | 41 | <sub>Nicosia / Cyprus</sub> |
 | 122 | [Alex](https://github.com/AlexMubarakshin) <sub>&#64;AlexMubarakshin</sub> | **71** | 78 | <sub>Cyprus</sub> |
 | 123 | [Jacek Gębal](https://github.com/jgebal) <sub>&#64;jgebal</sub> | **71** | 24 | <sub>Cyprus</sub> |
 | 124 | [Igor Chevdar](https://github.com/homuroll) <sub>&#64;homuroll</sub> | **71** | 5 | <sub>Cyprus, Paphos</sub> |

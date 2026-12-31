@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;53k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RW.json">JSON</a>
 
 </div>
 
@@ -981,7 +981,7 @@
 | 339 | [AnatholeK](https://github.com/Aimeana100) <sub>&#64;Aimeana100</sub> | **36** | 79 | <sub>Kicukiro-Kigali-Rwanda</sub> |
 | 340 | [Josue Igiraneza](https://github.com/josue-igiraneza) <sub>&#64;josue-igiraneza</sub> | **36** | 67 | <sub>kigali, Rwanda</sub> |
 | 341 | [Paulin](https://github.com/Paulin-NIYOBYOSE) <sub>&#64;Paulin-NIYOBYOSE</sub> | **36** | 67 | <sub>Kigali, Rwanda</sub> |
-| 342 | [NTWARI k. brian](https://github.com/ntwarikbrian) <sub>&#64;ntwarikbrian</sub> | **36** | 43 | <sub>kigali rwanda</sub> |
+| 342 | [NTWARI K. Brian](https://github.com/ntwarikbrian) <sub>&#64;ntwarikbrian</sub> | **36** | 43 | <sub>kigali rwanda</sub> |
 | 343 | [Yannick Gisubizo](https://github.com/Yackx-tx) <sub>&#64;Yackx-tx</sub> | **36** | 28 | <sub>Kigali, Rwanda</sub> |
 | 344 | [Thierry Donambi](https://github.com/Elthiero) <sub>&#64;Elthiero</sub> | **36** | 22 | <sub>Kigali, Rwanda</sub> |
 | 345 | [I Chrispin](https://github.com/Master-Chriss) <sub>&#64;Master-Chriss</sub> | **36** | 8 | <sub>Rwanda</sub> |

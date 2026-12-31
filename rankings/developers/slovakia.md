@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
 
 </div>
 
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/ilyar"><img src="https://avatars.githubusercontent.com/u/761285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyar"><b>Ilyar</b></a><br><sub>&#64;ilyar</sub></td>
+<td><a href="https://github.com/zpl-zak"><img src="https://avatars.githubusercontent.com/u/9026786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zpl-zak"><b>Dominik Madarász</b></a><br><sub>&#64;zpl-zak</sub></td>
 <td align="right"><b>149</b></td>
-<td align="right">260</td>
-<td><sub>Slovakia</sub></td>
+<td align="right">130</td>
+<td><sub>Slovakia, Zvolen</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/zpl-zak"><img src="https://avatars.githubusercontent.com/u/9026786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zpl-zak"><b>Dominik Madarász</b></a><br><sub>&#64;zpl-zak</sub></td>
+<td><a href="https://github.com/ilyar"><img src="https://avatars.githubusercontent.com/u/761285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyar"><b>Ilyar</b></a><br><sub>&#64;ilyar</sub></td>
 <td align="right"><b>148</b></td>
-<td align="right">130</td>
-<td><sub>Slovakia, Zvolen</sub></td>
+<td align="right">260</td>
+<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -819,11 +819,11 @@
 | 185 | [Zdenko Vrabel](https://github.com/sn3d) <sub>&#64;sn3d</sub> | **47** | 35 | <sub>Kosice, Slovakia</sub> |
 | 186 | [Lukas Mega](https://github.com/lukasMega) <sub>&#64;lukasMega</sub> | **47** | 22 | <sub>Slovakia</sub> |
 | 187 | [Peter Polacik](https://github.com/pepol) <sub>&#64;pepol</sub> | **47** | 11 | <sub>Vranov nad Toplou, Slovakia</sub> |
-| 188 | [Jakub Dubec](https://github.com/Sibyx) <sub>&#64;Sibyx</sub> | **46** | 55 | <sub>Bratislava, Slovakia</sub> |
-| 189 | [Rastislav Szabo](https://github.com/rastislavs) <sub>&#64;rastislavs</sub> | **46** | 52 | <sub>Slovakia</sub> |
-| 190 | [Serhii Khalymon](https://github.com/eirenik0) <sub>&#64;eirenik0</sub> | **46** | 31 | <sub>Bratislava</sub> |
-| 191 | [Richard Samela](https://github.com/feromakovi) <sub>&#64;feromakovi</sub> | **46** | 18 | <sub>Slovakia</sub> |
-| 192 | [Peter Kovář](https://github.com/1div0) <sub>&#64;1div0</sub> | **45** | 357 | <sub>Slovensko</sub> |
+| 188 | [Peter Kovář](https://github.com/1div0) <sub>&#64;1div0</sub> | **46** | 359 | <sub>Slovensko</sub> |
+| 189 | [Jakub Dubec](https://github.com/Sibyx) <sub>&#64;Sibyx</sub> | **46** | 55 | <sub>Bratislava, Slovakia</sub> |
+| 190 | [Rastislav Szabo](https://github.com/rastislavs) <sub>&#64;rastislavs</sub> | **46** | 52 | <sub>Slovakia</sub> |
+| 191 | [Serhii Khalymon](https://github.com/eirenik0) <sub>&#64;eirenik0</sub> | **46** | 31 | <sub>Bratislava</sub> |
+| 192 | [Richard Samela](https://github.com/feromakovi) <sub>&#64;feromakovi</sub> | **46** | 18 | <sub>Slovakia</sub> |
 | 193 | [Pawel Kruszewski](https://github.com/ktor) <sub>&#64;ktor</sub> | **45** | 50 | <sub>Bratislava, Slovakia</sub> |
 | 194 | [William Brach](https://github.com/williambrach) <sub>&#64;williambrach</sub> | **45** | 27 | <sub>Bratislava, Slovakia</sub> |
 | 195 | [Dominik Paľo](https://github.com/DominikPalo) <sub>&#64;DominikPalo</sub> | **44** | 101 | <sub>Bratislava, Slovakia</sub> |
@@ -1678,7 +1678,7 @@
 | Banská Bystrica | 4 | ▏ | #292 <a href="https://github.com/vrto">&#64;vrto</a> |
 | Senec | 3 | ▏ | #5 <a href="https://github.com/filiphric">&#64;filiphric</a> |
 | Bratislava Slovakia | 3 | ▏ | #20 <a href="https://github.com/haad">&#64;haad</a> |
-| Slovensko | 3 | ▏ | #192 <a href="https://github.com/1div0">&#64;1div0</a> |
+| Slovensko | 3 | ▏ | #188 <a href="https://github.com/1div0">&#64;1div0</a> |
 | Prešov | 3 | ▏ | #232 <a href="https://github.com/vzahradnik">&#64;vzahradnik</a> |
 | Presov | 3 | ▏ | #305 <a href="https://github.com/ptrstovka">&#64;ptrstovka</a> |
 

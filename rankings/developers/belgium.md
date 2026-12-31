@@ -915,8 +915,8 @@
 | 273 | [Eric Kok](https://github.com/erickok) <sub>&#64;erickok</sub> | **155** | 35 | <sub>Leuven, Belgium</sub> |
 | 274 | [Fabien Benetou](https://github.com/Utopiah) <sub>&#64;Utopiah</sub> | **154** | 158 | <sub>Brussels</sub> |
 | 275 | [Stijn Debrouwere](https://github.com/debrouwere) <sub>&#64;debrouwere</sub> | **153** | 77 | <sub>Ghent, Belgium</sub> |
-| 276 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **153** | 29 | <sub>Belgium</sub> |
-| 277 | [NickB](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
+| 276 | [NickB](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
+| 277 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **152** | 29 | <sub>Belgium</sub> |
 | 278 | [Ben Lauwens](https://github.com/BenLauwens) <sub>&#64;BenLauwens</sub> | **152** | 28 | <sub>Brussels</sub> |
 | 279 | [Kinho](https://github.com/kinhosz) <sub>&#64;kinhosz</sub> | **150** | 60 | <sub>Louvain-la-Neuve Belgium</sub> |
 | 280 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **149** | 126 | <sub>Belgium</sub> |
@@ -933,8 +933,8 @@
 | 291 | [Tivisse](https://github.com/tivisse) <sub>&#64;tivisse</sub> | **146** | 6 | <sub>Belgium</sub> |
 | 292 | [Geoffrey Dhuyvetters](https://github.com/geoffreydhuyvetters) <sub>&#64;geoffreydhuyvetters</sub> | **146** | 3 | <sub>Belgium</sub> |
 | 293 | [Jérôme Coupé](https://github.com/jeromecoupe) <sub>&#64;jeromecoupe</sub> | **145** | 70 | <sub>Bruxelles</sub> |
-| 294 | [ERDesigns - Ernst Reidinga](https://github.com/erdesigns-eu) <sub>&#64;erdesigns-eu</sub> | **144** | 39 | <sub>Belgium</sub> |
-| 295 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **143** | 191 | <sub>Belgium</sub> |
+| 294 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **144** | 191 | <sub>Belgium</sub> |
+| 295 | [ERDesigns - Ernst Reidinga](https://github.com/erdesigns-eu) <sub>&#64;erdesigns-eu</sub> | **144** | 39 | <sub>Belgium</sub> |
 | 296 | [Nedjima Belgacem](https://github.com/NEDJIMAbelgacem) <sub>&#64;NEDJIMAbelgacem</sub> | **143** | 32 | <sub>Belgium</sub> |
 | 297 | [Christophe Beyls](https://github.com/cbeyls) <sub>&#64;cbeyls</sub> | **143** | 27 | <sub>Belgium</sub> |
 | 298 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **143** | 1 | <sub>Brussel</sub> |

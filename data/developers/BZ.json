@@ -5,7 +5,7 @@
 "country": {"code":"BZ","name":"Belize","slug":"belize"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":378,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":48,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":378,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":48,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0MTg4NjM1","login":"AlexDev404","name":"Immanuel Daviel A. Garcia","url":"https://github.com/AlexDev404","avatarUrl":"https://avatars.githubusercontent.com/u/34188635?s=80&v=4","followers":106,"publicRepos":438,"location":"Belmopan, BZ","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-31"},
   {"rank":2,"id":"MDQ6VXNlcjg3NTAwODgy","login":"astros3x","name":"astros3x","url":"https://github.com/astros3x","avatarUrl":"https://avatars.githubusercontent.com/u/87500882?s=80&v=4","followers":44,"publicRepos":5,"location":"High","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
@@ -195,7 +195,7 @@
   {"rank":186,"id":"MDQ6VXNlcjIwNjUwNTMy","login":"BigKad","name":"BigKyle","url":"https://github.com/BigKad","avatarUrl":"https://avatars.githubusercontent.com/u/20650532?s=80&v=4","followers":0,"publicRepos":2,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":187,"id":"MDQ6VXNlcjg5MzUwMjc=","login":"c0d1ng-m0nk3y","name":"Tom","url":"https://github.com/c0d1ng-m0nk3y","avatarUrl":"https://avatars.githubusercontent.com/u/8935027?s=80&v=4","followers":0,"publicRepos":2,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":188,"id":"MDQ6VXNlcjYwODk3Njg=","login":"calle284","name":"Christian Allen","url":"https://github.com/calle284","avatarUrl":"https://avatars.githubusercontent.com/u/6089768?s=80&v=4","followers":0,"publicRepos":2,"location":"Belize City","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
-  {"rank":189,"id":"U_kgDOBmH7YQ","login":"Carlee1995","name":"Carlita Sandoval","url":"https://github.com/Carlee1995","avatarUrl":"https://avatars.githubusercontent.com/u/107084641?s=80&v=4","followers":0,"publicRepos":2,"location":"Orange Walk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
+  {"rank":189,"id":"U_kgDOBmH7YQ","login":"Carlee1995","name":"Carlita Sandoval","url":"https://github.com/Carlee1995","avatarUrl":"https://avatars.githubusercontent.com/u/107084641?s=80&v=4","followers":0,"publicRepos":2,"location":"Orange Walk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":190,"id":"MDQ6VXNlcjY2MDUwNTk0","login":"chung907","name":"Chelsea Galvez","url":"https://github.com/chung907","avatarUrl":"https://avatars.githubusercontent.com/u/66050594?s=80&v=4","followers":0,"publicRepos":2,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":191,"id":"MDQ6VXNlcjI5NTI2NTMy","login":"cryptotalk","name":"Darwin","url":"https://github.com/cryptotalk","avatarUrl":"https://avatars.githubusercontent.com/u/29526532?s=80&v=4","followers":0,"publicRepos":2,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":192,"id":"U_kgDOD6_Qow","login":"h9lix","name":null,"url":"https://github.com/h9lix","avatarUrl":"https://avatars.githubusercontent.com/u/263180451?s=80&v=4","followers":0,"publicRepos":2,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
@@ -226,7 +226,7 @@
   {"rank":217,"id":"U_kgDOCRlMFg","login":"astevensdigi","name":"Aaron Stevens","url":"https://github.com/astevensdigi","avatarUrl":"https://avatars.githubusercontent.com/u/152652822?s=80&v=4","followers":0,"publicRepos":1,"location":"Belize City","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":218,"id":"U_kgDOEl1dhg","login":"belizediscgolf","name":"Belize Disc Golf","url":"https://github.com/belizediscgolf","avatarUrl":"https://avatars.githubusercontent.com/u/308108678?s=80&v=4","followers":0,"publicRepos":1,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":219,"id":"MDQ6VXNlcjEwMTcxMDky","login":"bitokdev","name":"Bitok","url":"https://github.com/bitokdev","avatarUrl":"https://avatars.githubusercontent.com/u/10171092?s=80&v=4","followers":0,"publicRepos":1,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":220,"id":"U_kgDOD00xSQ","login":"cashthekid296-code","name":"cashthekid","url":"https://github.com/cashthekid296-code","avatarUrl":"https://avatars.githubusercontent.com/u/256717129?s=80&v=4","followers":0,"publicRepos":1,"location":"Orange walk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
+  {"rank":220,"id":"U_kgDOD00xSQ","login":"cashthekid296-code","name":"cashthekid","url":"https://github.com/cashthekid296-code","avatarUrl":"https://avatars.githubusercontent.com/u/256717129?s=80&v=4","followers":0,"publicRepos":1,"location":"Orange walk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":221,"id":"U_kgDODTd7HA","login":"cdeshield","name":"Christopher L. De Shield","url":"https://github.com/cdeshield","avatarUrl":"https://avatars.githubusercontent.com/u/221739804?s=80&v=4","followers":0,"publicRepos":1,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":222,"id":"U_kgDOBt2xrA","login":"ceydylazo","name":"Ceydy Lazo","url":"https://github.com/ceydylazo","avatarUrl":"https://avatars.githubusercontent.com/u/115192236?s=80&v=4","followers":0,"publicRepos":1,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":223,"id":"MDQ6VXNlcjMyMzQ0NDg5","login":"Chickenh4wk","name":"Charles LeMaster","url":"https://github.com/Chickenh4wk","avatarUrl":"https://avatars.githubusercontent.com/u/32344489?s=80&v=4","followers":0,"publicRepos":1,"location":"Country of Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
@@ -386,8 +386,8 @@
   {"rank":377,"id":"U_kgDODShj0Q","login":"wsanches-crncy","name":"Willian Sanches","url":"https://github.com/wsanches-crncy","avatarUrl":"https://avatars.githubusercontent.com/u/220750801?s=80&v=4","followers":0,"publicRepos":0,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":378,"id":"MDQ6VXNlcjc1NDc5NTY=","login":"Ximbalo","name":"Ximbalo","url":"https://github.com/Ximbalo","avatarUrl":"https://avatars.githubusercontent.com/u/7547956?s=80&v=4","followers":0,"publicRepos":0,"location":"San Ignacio, Belize","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "20651bd9f40ac18a",
-"updatedAt": "2026-12-31T22:18:35.593Z",
+"contentHash": "683c90f0d913e9de",
+"updatedAt": "2026-12-31T23:47:07.779Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-31T22:18:35.593Z"
+"generatedAt": "2026-12-31T23:47:07.779Z"
 }

@@ -997,14 +997,14 @@
 | 355 | [Ridwan Kasim](https://github.com/dotmarn) <sub>&#64;dotmarn</sub> | **144** | 153 | <sub>Nigeria</sub> |
 | 356 | [Adeyeye George](https://github.com/mitmelon) <sub>&#64;mitmelon</sub> | **144** | 93 | <sub>Akure, Ondo State, Nigeria</sub> |
 | 357 | [Julius Adebowale Gabriel](https://github.com/Juadebfm) <sub>&#64;Juadebfm</sub> | **144** | 45 | <sub>Lagos, Nigeria.</sub> |
-| 358 | [Farouk Olawuyi](https://github.com/freshposh-code) <sub>&#64;freshposh-code</sub> | **144** | 35 | <sub>Lagos\Nigeria</sub> |
-| 359 | [Iretiola](https://github.com/iretiola-007) <sub>&#64;iretiola-007</sub> | **144** | 19 | <sub>Lagos, Nigeria</sub> |
-| 360 | [Jerry Jat](https://github.com/jerryjat994) <sub>&#64;jerryjat994</sub> | **144** | 14 | <sub>Nigeria</sub> |
-| 361 | [Ayobami Adegoke](https://github.com/ayobamiseun) <sub>&#64;ayobamiseun</sub> | **143** | 100 | <sub>Lagos Nigeria</sub> |
-| 362 | [Peter Olumolu](https://github.com/kraziegent) <sub>&#64;kraziegent</sub> | **143** | 80 | <sub>Nigeria</sub> |
-| 363 | [Jeremy](https://github.com/jeremy0x) <sub>&#64;jeremy0x</sub> | **143** | 59 | <sub>Nigeria</sub> |
-| 364 | [Zack](https://github.com/king101-bit) <sub>&#64;king101-bit</sub> | **143** | 48 | <sub>Nigeria</sub> |
-| 365 | [Code Duchess](https://github.com/Uhiene) <sub>&#64;Uhiene</sub> | **143** | 44 | <sub>Nigeria</sub> |
+| 358 | [Iretiola](https://github.com/iretiola-007) <sub>&#64;iretiola-007</sub> | **144** | 19 | <sub>Lagos, Nigeria</sub> |
+| 359 | [Jerry Jat](https://github.com/jerryjat994) <sub>&#64;jerryjat994</sub> | **144** | 14 | <sub>Nigeria</sub> |
+| 360 | [Ayobami Adegoke](https://github.com/ayobamiseun) <sub>&#64;ayobamiseun</sub> | **143** | 101 | <sub>Lagos Nigeria</sub> |
+| 361 | [Peter Olumolu](https://github.com/kraziegent) <sub>&#64;kraziegent</sub> | **143** | 80 | <sub>Nigeria</sub> |
+| 362 | [Jeremy](https://github.com/jeremy0x) <sub>&#64;jeremy0x</sub> | **143** | 59 | <sub>Nigeria</sub> |
+| 363 | [Zack](https://github.com/king101-bit) <sub>&#64;king101-bit</sub> | **143** | 48 | <sub>Nigeria</sub> |
+| 364 | [Code Duchess](https://github.com/Uhiene) <sub>&#64;Uhiene</sub> | **143** | 45 | <sub>Nigeria</sub> |
+| 365 | [Farouk Olawuyi](https://github.com/freshposh-code) <sub>&#64;freshposh-code</sub> | **143** | 35 | <sub>Lagos\Nigeria</sub> |
 | 366 | [Bernard Ojengwa](https://github.com/ojengwa) <sub>&#64;ojengwa</sub> | **142** | 372 | <sub>Lagos, Nigeria</sub> |
 | 367 | [Ahmad Yakubu Ahmad](https://github.com/engraya) <sub>&#64;engraya</sub> | **142** | 224 | <sub>Yobe, Nigeria</sub> |
 | 368 | [Ahmed Olawale](https://github.com/ayobamy) <sub>&#64;ayobamy</sub> | **142** | 102 | <sub>Ibadan, Nigeria</sub> |

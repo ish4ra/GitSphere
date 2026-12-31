@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/Xor-el.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xor-el/HashLib4Pascal"><b>Xor-el/HashLib4Pascal</b></a><br><sub>Hashing for Modern Object Pascal</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">92</td>
 <td>Assembly</td>
 </tr>
@@ -746,7 +746,7 @@
 | Kotlin | 2 | █ | 417 | #87 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 | Dart | 1 | ▌ | 480 | #46 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
 | Vue | 1 | ▌ | 346 | #58 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
-| Assembly | 1 | ▌ | 275 | #70 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
+| Assembly | 1 | ▌ | 276 | #70 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
 | Pascal | 1 | ▌ | 270 | #72 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
 | Java | 1 | ▌ | 239 | #83 <a href="https://github.com/timigod/android-chat-ui">timigod/android-chat-ui</a> |
 

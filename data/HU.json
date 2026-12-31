@@ -5,7 +5,7 @@
 "country": {"code":"HU","name":"Hungary","slug":"hungary"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":609,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":153,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":609,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":89,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":153,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyOTExMjA0OQ==","name":"ZeroNet","nameWithOwner":"HelloZeroNet/ZeroNet","url":"https://github.com/HelloZeroNet/ZeroNet","description":"ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network","stars":18767,"forks":2279,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2015-01-12T00:41:38Z","pushedAt":"2024-01-31T07:47:58Z","archived":false,"owner":{"login":"HelloZeroNet","name":"ZeroNet","type":"User","url":"https://github.com/HelloZeroNet","location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4MDQ2NTAxMQ==","name":"wuzz","nameWithOwner":"asciimoo/wuzz","url":"https://github.com/asciimoo/wuzz","description":"Interactive cli tool for HTTP inspection","stars":10769,"forks":410,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2017-01-30T21:22:00Z","pushedAt":"2026-08-04T12:36:56Z","archived":false,"owner":{"login":"asciimoo","name":"Adam Tauber","type":"User","url":"https://github.com/asciimoo","location":"Budapest, Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4MTcwNTcy","name":"bootstrap-duallistbox","nameWithOwner":"istvan-ujjmeszaros/bootstrap-duallistbox","url":"https://github.com/istvan-ujjmeszaros/bootstrap-duallistbox","description":"Bootstrap Dual Listbox","stars":623,"forks":260,"primaryLanguage":"JavaScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-02-13T00:33:33Z","pushedAt":"2026-11-17T18:16:31Z","archived":false,"owner":{"login":"istvan-ujjmeszaros","name":"István Ujj-Mészáros","type":"User","url":"https://github.com/istvan-ujjmeszaros","location":"Hungary","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk1ODEwNjg3NA==","name":"php-malware-scanner","nameWithOwner":"scr34m/php-malware-scanner","url":"https://github.com/scr34m/php-malware-scanner","description":"Scans PHP files for malwares and known threats","stars":609,"forks":104,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2016-05-05T05:34:58Z","pushedAt":"2026-06-24T08:16:19Z","archived":false,"owner":{"login":"scr34m","name":"Győrvári Gábor","type":"User","url":"https://github.com/scr34m","location":"Vép/Hungary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "74c58368bb8c15aa",
-"updatedAt": "2026-12-31T22:18:35.593Z",
+"contentHash": "b671fa30d232fb58",
+"updatedAt": "2026-12-31T23:47:07.779Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-31T22:18:35.593Z"
+"generatedAt": "2026-12-31T23:47:07.779Z"
 }

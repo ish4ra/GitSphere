@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FJ.json">JSON</a>
 
 </div>
 
@@ -759,7 +759,7 @@
 | 125 | [John Smith](https://github.com/zionchao) <sub>&#64;zionchao</sub> | **3** | 54 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 126 | [xiaofan](https://github.com/gurlan) <sub>&#64;gurlan</sub> | **3** | 53 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 127 | [Kevin](https://github.com/codekevcode) <sub>&#64;codekevcode</sub> | **3** | 41 | <sub>Fiji</sub> |
-| 128 | [innocnet michael](https://github.com/innocnet) <sub>&#64;innocnet</sub> | **3** | 34 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 128 | [innocnet michael](https://github.com/innocnet) <sub>&#64;innocnet</sub> | **3** | 36 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 129 | [zhanglei](https://github.com/statistics-student) <sub>&#64;statistics-student</sub> | **3** | 31 | <sub>4131 Cherry Tree Drive ,Marcele…</sub> |
 | 130 | [Bob Chris](https://github.com/Zengxiaoer991214) <sub>&#64;Zengxiaoer991214</sub> | **3** | 30 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 131 | [maiwang li](https://github.com/limaiwang) <sub>&#64;limaiwang</sub> | **3** | 26 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |

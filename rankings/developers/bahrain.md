@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟢 724</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟢 723</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;5.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BH.json">JSON</a>
 
 </div>
 
@@ -626,98 +626,98 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/aiamk"><img src="https://avatars.githubusercontent.com/u/10895607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiamk"><b>aiamk</b></a><br><sub>&#64;aiamk</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">9</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/iamohdisa"><img src="https://avatars.githubusercontent.com/u/104384295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamohdisa"><b>Mohamed Isa</b></a><br><sub>&#64;iamohdisa</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/eslam-allam"><img src="https://avatars.githubusercontent.com/u/86079760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eslam-allam"><b>Eslam Allam</b></a><br><sub>&#64;eslam-allam</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">74</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/maliaistrying"><img src="https://avatars.githubusercontent.com/u/74322882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maliaistrying"><b>maleeha</b></a><br><sub>&#64;maliaistrying</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">25</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/mariamh99"><img src="https://avatars.githubusercontent.com/u/64099678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariamh99"><b>Mariam Hussein</b></a><br><sub>&#64;mariamh99</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td><sub>Bahrain / Cairo</sub></td>
 </tr>
 <tr>
+<td align="right">91</td>
+<td><a href="https://github.com/aiamk"><img src="https://avatars.githubusercontent.com/u/10895607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aiamk"><b>aiamk</b></a><br><sub>&#64;aiamk</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">9</td>
+<td><sub>Bahrain</sub></td>
+</tr>
+<tr>
 <td align="right">92</td>
+<td><a href="https://github.com/mohaabdulla"><img src="https://avatars.githubusercontent.com/u/178500250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohaabdulla"><b>Mohamed Redha Abdulla</b></a><br><sub>&#64;mohaabdulla</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">95</td>
+<td><sub>Bahrain</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/irfanmustafvi"><img src="https://avatars.githubusercontent.com/u/101461077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irfanmustafvi"><b>Muhammad Irfan</b></a><br><sub>&#64;irfanmustafvi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">54</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/anshulsingh8101"><img src="https://avatars.githubusercontent.com/u/61660509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anshulsingh8101"><b>Anshul Singh</b></a><br><sub>&#64;anshulsingh8101</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">47</td>
 <td><sub>Kingdom of Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/sahmedhusain"><img src="https://avatars.githubusercontent.com/u/160347327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahmedhusain"><b>Sayed Ahmed Husain</b></a><br><sub>&#64;sahmedhusain</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">37</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/aliaalsadadi"><img src="https://avatars.githubusercontent.com/u/126590042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliaalsadadi"><b>Ali Alaa Abdulnabi Alsadadi</b></a><br><sub>&#64;aliaalsadadi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">27</td>
 <td><sub>Manama, Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/MohammedAlhalwachi"><img src="https://avatars.githubusercontent.com/u/12036470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAlhalwachi"><b>Mohammed Alhalwachi</b></a><br><sub>&#64;MohammedAlhalwachi</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">24</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/mmaskati"><img src="https://avatars.githubusercontent.com/u/814205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmaskati"><b>mmaskati</b></a><br><sub>&#64;mmaskati</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">21</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/fatima-ali97"><img src="https://avatars.githubusercontent.com/u/144288747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatima-ali97"><b>Fatima</b></a><br><sub>&#64;fatima-ali97</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">20</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><a href="https://github.com/DrashtySoni"><img src="https://avatars.githubusercontent.com/u/52459057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrashtySoni"><b>Drashty Ranpara</b></a><br><sub>&#64;DrashtySoni</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">19</td>
-<td><sub>Bahrain</sub></td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Muzzy73"><img src="https://avatars.githubusercontent.com/u/16674535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muzzy73"><b>Muzammil Nasir</b></a><br><sub>&#64;Muzzy73</sub></td>
+<td><a href="https://github.com/DrashtySoni"><img src="https://avatars.githubusercontent.com/u/52459057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrashtySoni"><b>Drashty Ranpara</b></a><br><sub>&#64;DrashtySoni</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">19</td>
 <td><sub>Bahrain</sub></td>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Zain Mayoof](https://github.com/ZainMayoof) <sub>&#64;ZainMayoof</sub> | **11** | 19 | <sub>Bahrain</sub> |
-| 102 | [Abdulla Madan](https://github.com/Amadan04) <sub>&#64;Amadan04</sub> | **11** | 16 | <sub>Bahrain</sub> |
-| 103 | [Nayef](https://github.com/coronas2k) <sub>&#64;coronas2k</sub> | **11** | 16 | <sub>Bahrain</sub> |
-| 104 | [نواف الرميحي](https://github.com/nawafalrumaihi) <sub>&#64;nawafalrumaihi</sub> | **11** | 12 | <sub>Manama, Bahrain</sub> |
-| 105 | [Mohamed Redha Abdulla](https://github.com/mohaabdulla) <sub>&#64;mohaabdulla</sub> | **11** | 9 | <sub>Bahrain</sub> |
+| 101 | [Muzammil Nasir](https://github.com/Muzzy73) <sub>&#64;Muzzy73</sub> | **11** | 19 | <sub>Bahrain</sub> |
+| 102 | [Zain Mayoof](https://github.com/ZainMayoof) <sub>&#64;ZainMayoof</sub> | **11** | 19 | <sub>Bahrain</sub> |
+| 103 | [Abdulla Madan](https://github.com/Amadan04) <sub>&#64;Amadan04</sub> | **11** | 16 | <sub>Bahrain</sub> |
+| 104 | [Nayef](https://github.com/coronas2k) <sub>&#64;coronas2k</sub> | **11** | 16 | <sub>Bahrain</sub> |
+| 105 | [نواف الرميحي](https://github.com/nawafalrumaihi) <sub>&#64;nawafalrumaihi</sub> | **11** | 12 | <sub>Manama, Bahrain</sub> |
 | 106 | [Najim](https://github.com/NajimAlfutini) <sub>&#64;NajimAlfutini</sub> | **11** | 9 | <sub>Bahrain</sub> |
 | 107 | [Jaffar Abdulameer Jaffar Zaid](https://github.com/jaffarzaid) <sub>&#64;jaffarzaid</sub> | **11** | 7 | <sub>Bahrain</sub> |
 | 108 | [iTroy](https://github.com/iTroy0) <sub>&#64;iTroy0</sub> | **11** | 5 | <sub>Bahrain</sub> |
@@ -1497,16 +1497,16 @@
 | 839 | [Zainab Alaskari](https://github.com/ZainabAlaskari) <sub>&#64;ZainabAlaskari</sub> | **0** | 13 | <sub>Bahrain</sub> |
 | 840 | [ziyad](https://github.com/ziyadsv) <sub>&#64;ziyadsv</sub> | **0** | 13 | <sub>Bahrain</sub> |
 | 841 | [ali abdelhaleem mohamed](https://github.com/3li7aleem) <sub>&#64;3li7aleem</sub> | **0** | 12 | <sub>bahrain</sub> |
-| 842 | [Shais](https://github.com/imminent-byte) <sub>&#64;imminent-byte</sub> | **0** | 12 | <sub>Bahrain</sub> |
-| 843 | [Mariam Adel](https://github.com/MariamAdel9) <sub>&#64;MariamAdel9</sub> | **0** | 12 | <sub>Bahrain</sub> |
-| 844 | [Maryam Abdulkarim](https://github.com/marmahdi) <sub>&#64;marmahdi</sub> | **0** | 12 | <sub>Bahrain</sub> |
-| 845 | [martonz](https://github.com/martonz) <sub>&#64;martonz</sub> | **0** | 12 | <sub>Bahrain</sub> |
-| 846 | [Microcomms Technology Solutions (W.L.L)](https://github.com/microcomms) <sub>&#64;microcomms</sub> | **0** | 12 | <sub>Kingdom of Bahrain</sub> |
-| 847 | [mohammed jasim abdullah](https://github.com/nv23158-mohammed-jasim) <sub>&#64;nv23158-mohammed-jasim</sub> | **0** | 12 | <sub>JAW, BAHRAIN</sub> |
-| 848 | [r3](https://github.com/Rohin333) <sub>&#64;Rohin333</sub> | **0** | 12 | <sub>Bahrain</sub> |
-| 849 | [Obai Alashkar](https://github.com/Bump-Dev) <sub>&#64;Bump-Dev</sub> | **0** | 11 | <sub>Bahrain</sub> |
-| 850 | [Donil Jaison](https://github.com/doniljaison) <sub>&#64;doniljaison</sub> | **0** | 11 | <sub>Bahrain</sub> |
-| 851 | [Brett](https://github.com/funnelfluxassets-commits) <sub>&#64;funnelfluxassets-commits</sub> | **0** | 11 | <sub>Bahrain</sub> |
+| 842 | [Brett](https://github.com/funnelfluxassets-commits) <sub>&#64;funnelfluxassets-commits</sub> | **0** | 12 | <sub>Bahrain</sub> |
+| 843 | [Shais](https://github.com/imminent-byte) <sub>&#64;imminent-byte</sub> | **0** | 12 | <sub>Bahrain</sub> |
+| 844 | [Mariam Adel](https://github.com/MariamAdel9) <sub>&#64;MariamAdel9</sub> | **0** | 12 | <sub>Bahrain</sub> |
+| 845 | [Maryam Abdulkarim](https://github.com/marmahdi) <sub>&#64;marmahdi</sub> | **0** | 12 | <sub>Bahrain</sub> |
+| 846 | [martonz](https://github.com/martonz) <sub>&#64;martonz</sub> | **0** | 12 | <sub>Bahrain</sub> |
+| 847 | [Microcomms Technology Solutions (W.L.L)](https://github.com/microcomms) <sub>&#64;microcomms</sub> | **0** | 12 | <sub>Kingdom of Bahrain</sub> |
+| 848 | [mohammed jasim abdullah](https://github.com/nv23158-mohammed-jasim) <sub>&#64;nv23158-mohammed-jasim</sub> | **0** | 12 | <sub>JAW, BAHRAIN</sub> |
+| 849 | [r3](https://github.com/Rohin333) <sub>&#64;Rohin333</sub> | **0** | 12 | <sub>Bahrain</sub> |
+| 850 | [Obai Alashkar](https://github.com/Bump-Dev) <sub>&#64;Bump-Dev</sub> | **0** | 11 | <sub>Bahrain</sub> |
+| 851 | [Donil Jaison](https://github.com/doniljaison) <sub>&#64;doniljaison</sub> | **0** | 11 | <sub>Bahrain</sub> |
 | 852 | [Hashim Khalifa](https://github.com/hashimzs) <sub>&#64;hashimzs</sub> | **0** | 11 | <sub>Bahrain</sub> |
 | 853 | [Mattikan Tongsai](https://github.com/MattikanT) <sub>&#64;MattikanT</sub> | **0** | 11 | <sub>Bahrain</sub> |
 | 854 | [mohamed alromaihi](https://github.com/MSR9977) <sub>&#64;MSR9977</sub> | **0** | 11 | <sub>Bahrain 🇧🇭</sub> |

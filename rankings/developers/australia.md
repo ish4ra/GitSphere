@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/rvagg"><img src="https://avatars.githubusercontent.com/u/495647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvagg"><b>Rod Vagg</b></a><br><sub>&#64;rvagg</sub></td>
-<td align="right"><b>2,577</b></td>
+<td align="right"><b>2,578</b></td>
 <td align="right">190</td>
 <td><sub>NSW, Australia</sub></td>
 </tr>
@@ -868,9 +868,9 @@
 | 234 | [Aria Dolatabadian](https://github.com/Aria-Dolatabadian) <sub>&#64;Aria-Dolatabadian</sub> | **515** | 526 | <sub>Perth, Australia</sub> |
 | 235 | [Khalid Elshafie](https://github.com/abolkog) <sub>&#64;abolkog</sub> | **513** | 38 | <sub>Melbourne Australia</sub> |
 | 236 | [Erika Duan](https://github.com/erikaduan) <sub>&#64;erikaduan</sub> | **513** | 12 | <sub>Canberra, Australia</sub> |
-| 237 | [Hujjat Nazari](https://github.com/Hujjat) <sub>&#64;Hujjat</sub> | **511** | 32 | <sub>Sydney Australia</sub> |
-| 238 | [Rachel Smith](https://github.com/rachsmithcodes) <sub>&#64;rachsmithcodes</sub> | **511** | 7 | <sub>Sunshine Coast, Australia</sub> |
-| 239 | [MewX](https://github.com/MewX) <sub>&#64;MewX</sub> | **510** | 67 | <sub>Sydney, NSW</sub> |
+| 237 | [MewX](https://github.com/MewX) <sub>&#64;MewX</sub> | **511** | 67 | <sub>Sydney, NSW</sub> |
+| 238 | [Hujjat Nazari](https://github.com/Hujjat) <sub>&#64;Hujjat</sub> | **511** | 32 | <sub>Sydney Australia</sub> |
+| 239 | [Rachel Smith](https://github.com/rachsmithcodes) <sub>&#64;rachsmithcodes</sub> | **511** | 7 | <sub>Sunshine Coast, Australia</sub> |
 | 240 | [Ben Rogerson](https://github.com/ben-rogerson) <sub>&#64;ben-rogerson</sub> | **509** | 42 | <sub>Australia</sub> |
 | 241 | [Josh Hanley](https://github.com/joshhanley) <sub>&#64;joshhanley</sub> | **508** | 41 | <sub>Brisbane QLD, Australia</sub> |
 | 242 | [Tim Lucas](https://github.com/toolmantim) <sub>&#64;toolmantim</sub> | **506** | 107 | <sub>Melbourne, Australia</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NI.json">JSON</a>
 
 </div>
 
@@ -73,16 +73,16 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/Elmnik"><img src="https://avatars.githubusercontent.com/u/33378750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elmnik"><b>Elmer Aguilar</b></a><br><sub>&#64;Elmnik</sub></td>
+<td><a href="https://github.com/Victor-0rtiz"><img src="https://avatars.githubusercontent.com/u/95834947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-0rtiz"><b>Victor Oss</b></a><br><sub>&#64;Victor-0rtiz</sub></td>
 <td align="right"><b>141</b></td>
-<td align="right">10</td>
+<td align="right">21</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/Victor-0rtiz"><img src="https://avatars.githubusercontent.com/u/95834947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-0rtiz"><b>Victor Oss</b></a><br><sub>&#64;Victor-0rtiz</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">21</td>
+<td><a href="https://github.com/Elmnik"><img src="https://avatars.githubusercontent.com/u/33378750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elmnik"><b>Elmer Aguilar</b></a><br><sub>&#64;Elmnik</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">10</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>

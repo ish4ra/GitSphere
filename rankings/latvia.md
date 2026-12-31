@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/gsamat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsamat/amanu"><b>gsamat/amanu</b></a><br><sub>Records and transcribes online meetings. Automatically</sub></td>
 <td align="right"><b>272</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>Swift</td>
 </tr>
 <tr>

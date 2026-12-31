@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T02:51:48.881Z",
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
-"termIndex": 13,
+"termIndex": 15,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Volta","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T23:22:36.614Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":512,"pages":441,"accounts":18150},
-"updatedAt": "2026-12-31T21:12:06.765Z"
+"stats": {"requests":518,"pages":447,"accounts":18279},
+"updatedAt": "2026-12-31T23:22:36.614Z"
 }

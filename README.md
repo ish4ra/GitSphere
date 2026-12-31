@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>145,813 contributors ranked · 250 countries with results</sub>
+<sub>145,801 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -152,7 +152,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 436k | 1.2M |
 | 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 603k | 715k |
 | 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 458k | 1.5M |
-| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **2.0M** | 338k | 924k |
+| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **2.0M** | 338k | 930k |
 | 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 345k | 699k |
 | 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.6M** | 216k | 1.1M |
 | 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 255k | 1.1M |
@@ -163,7 +163,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | :-- | --: | --: | --: | --: | --: | --: | --: |
 | Top Repositories | 141 | 109 | 0 | 0 | 0 | 0 | 250 |
 | Top Developers | 174 | 76 | 0 | 0 | 0 | 0 | 250 |
-| Top Contributors | 113 | 137 | 0 | 0 | 0 | 0 | 250 |
+| Top Contributors | 112 | 138 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">60</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -612,24 +612,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/cma1uba"><img src="https://avatars.githubusercontent.com/u/175833401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cma1uba"><b>Maluba Choonya</b></a><br><sub>&#64;cma1uba</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">27</td>
-<td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/aubreyzulu"><img src="https://avatars.githubusercontent.com/u/20232062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aubreyzulu"><b>Aubrey Zulu</b></a><br><sub>&#64;aubreyzulu</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">145</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/timnasax"><img src="https://avatars.githubusercontent.com/u/209082902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timnasax"><b>timnasax</b></a><br><sub>&#64;timnasax</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">62</td>
 <td><sub>Tunduma south zambia</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/cma1uba"><img src="https://avatars.githubusercontent.com/u/175833401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cma1uba"><b>Maluba Choonya</b></a><br><sub>&#64;cma1uba</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">28</td>
+<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>

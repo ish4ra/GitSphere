@@ -1214,10 +1214,10 @@
 | 564 | [Jack Rusher](https://github.com/jackrusher) <sub>&#64;jackrusher</sub> | **556** | 23 | <sub>Berlin</sub> |
 | 565 | [Michael Simons](https://github.com/michael-simons) <sub>&#64;michael-simons</sub> | **554** | 142 | <sub>Aachen, Germany</sub> |
 | 566 | [ratwolf](https://github.com/ratwolfzero) <sub>&#64;ratwolfzero</sub> | **553** | 41 | <sub>Nuremberg, Germany</sub> |
-| 567 | [Haojian Wu](https://github.com/hokein) <sub>&#64;hokein</sub> | **552** | 70 | <sub>Germany</sub> |
-| 568 | [Matthias Plappert](https://github.com/matthiasplappert) <sub>&#64;matthiasplappert</sub> | **552** | 53 | <sub>Berlin, Germany</sub> |
-| 569 | [Isla](https://github.com/BeepIsla) <sub>&#64;BeepIsla</sub> | **552** | 24 | <sub>Germany</sub> |
-| 570 | [Ferdinand Mütsch](https://github.com/muety) <sub>&#64;muety</sub> | **551** | 77 | <sub>Karlsruhe, Germany</sub> |
+| 567 | [Ferdinand Mütsch](https://github.com/muety) <sub>&#64;muety</sub> | **552** | 77 | <sub>Karlsruhe, Germany</sub> |
+| 568 | [Haojian Wu](https://github.com/hokein) <sub>&#64;hokein</sub> | **552** | 70 | <sub>Germany</sub> |
+| 569 | [Matthias Plappert](https://github.com/matthiasplappert) <sub>&#64;matthiasplappert</sub> | **552** | 53 | <sub>Berlin, Germany</sub> |
+| 570 | [Isla](https://github.com/BeepIsla) <sub>&#64;BeepIsla</sub> | **552** | 24 | <sub>Germany</sub> |
 | 571 | [Laurenz](https://github.com/laurmaedje) <sub>&#64;laurmaedje</sub> | **551** | 37 | <sub>Berlin</sub> |
 | 572 | [Dilruba](https://github.com/rdilruba) <sub>&#64;rdilruba</sub> | **550** | 34 | <sub>Berlin</sub> |
 | 573 | [Christian Flothmann](https://github.com/xabbuh) <sub>&#64;xabbuh</sub> | **549** | 286 | <sub>Osnabrück, Germany</sub> |
@@ -1419,8 +1419,8 @@
 | 761 | [Lucas Servén Marín](https://github.com/squat) <sub>&#64;squat</sub> | **426** | 172 | <sub>Berlin</sub> |
 | 762 | [hrmny](https://github.com/ForsakenHarmony) <sub>&#64;ForsakenHarmony</sub> | **426** | 138 | <sub>Berlin, Germany</sub> |
 | 763 | [Marek Fořt](https://github.com/fortmarek) <sub>&#64;fortmarek</sub> | **425** | 108 | <sub>Berlin, Germany</sub> |
-| 764 | [Jonas Haag](https://github.com/jonashaag) <sub>&#64;jonashaag</sub> | **424** | 375 | <sub>Munich, Germany</sub> |
-| 765 | [Simon Hilchenbach](https://github.com/shilch) <sub>&#64;shilch</sub> | **424** | 16 | <sub>Germany</sub> |
+| 764 | [Simon Hilchenbach](https://github.com/shilch) <sub>&#64;shilch</sub> | **425** | 16 | <sub>Germany</sub> |
+| 765 | [Jonas Haag](https://github.com/jonashaag) <sub>&#64;jonashaag</sub> | **424** | 375 | <sub>Munich, Germany</sub> |
 | 766 | [Sagar Khurana](https://github.com/hellosagar) <sub>&#64;hellosagar</sub> | **423** | 100 | <sub>Berlin, Germany</sub> |
 | 767 | [Philip Müller](https://github.com/hphilm) <sub>&#64;hphilm</sub> | **423** | 59 | <sub>Germany</sub> |
 | 768 | [Shahabub Alam](https://github.com/NabidAlam) <sub>&#64;NabidAlam</sub> | **422** | 481 | <sub>Berlin</sub> |

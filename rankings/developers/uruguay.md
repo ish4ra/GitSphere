@@ -570,37 +570,37 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/san650"><img src="https://avatars.githubusercontent.com/u/1234607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san650"><b>Santiago Ferreira</b></a><br><sub>&#64;san650</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">135</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/cristopherpds"><img src="https://avatars.githubusercontent.com/u/29117443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristopherpds"><b>Cristopher Paiva</b></a><br><sub>&#64;cristopherpds</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">115</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/jmbejar"><img src="https://avatars.githubusercontent.com/u/487140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmbejar"><b>Jorge Bejar</b></a><br><sub>&#64;jmbejar</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">69</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/tat1roliv"><img src="https://avatars.githubusercontent.com/u/75686732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tat1roliv"><b>Tati Oliveira</b></a><br><sub>&#64;tat1roliv</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">50</td>
 <td><sub>Montevideo</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/yossdotpro"><img src="https://avatars.githubusercontent.com/u/98903135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yossdotpro"><b>Yoannis Sánchez Soto</b></a><br><sub>&#64;yossdotpro</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">37</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/san650"><img src="https://avatars.githubusercontent.com/u/1234607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san650"><b>Santiago Ferreira</b></a><br><sub>&#64;san650</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">135</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>

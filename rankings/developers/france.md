@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/LaurentMazare"><img src="https://avatars.githubusercontent.com/u/1041292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurentMazare"><b>Laurent Mazare</b></a><br><sub>&#64;LaurentMazare</sub></td>
-<td align="right"><b>2,854</b></td>
+<td align="right"><b>2,855</b></td>
 <td align="right">104</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Kakise](https://github.com/Kakise) <sub>&#64;Kakise</sub> | **1,397** | 78 | <sub>Paris, France</sub> |
-| 102 | [Nadim Kobeissi](https://github.com/nadimkobeissi) <sub>&#64;nadimkobeissi</sub> | **1,382** | 27 | <sub>Paris, France</sub> |
+| 102 | [Nadim Kobeissi](https://github.com/nadimkobeissi) <sub>&#64;nadimkobeissi</sub> | **1,384** | 27 | <sub>Paris, France</sub> |
 | 103 | [Stéphane ROBERT](https://github.com/stephrobert) <sub>&#64;stephrobert</sub> | **1,379** | 57 | <sub>Saint Brieuc</sub> |
 | 104 | [Remi](https://github.com/Cadene) <sub>&#64;Cadene</sub> | **1,371** | 102 | <sub>Paris</sub> |
 | 105 | [Julien Az](https://github.com/JustFS) <sub>&#64;JustFS</sub> | **1,350** | 131 | <sub>Bordeaux, France</sub> |
@@ -943,7 +943,7 @@
 | 301 | [martinRenou](https://github.com/martinRenou) <sub>&#64;martinRenou</sub> | **597** | 430 | <sub>Angers (France)</sub> |
 | 302 | [Jean Cvllr](https://github.com/CJ42) <sub>&#64;CJ42</sub> | **592** | 89 | <sub>France</sub> |
 | 303 | [David Gohel](https://github.com/davidgohel) <sub>&#64;davidgohel</sub> | **590** | 39 | <sub>Paris</sub> |
-| 304 | [Norze](https://github.com/N0rz3) <sub>&#64;N0rz3</sub> | **586** | 13 | <sub>France</sub> |
+| 304 | [Norze](https://github.com/N0rz3) <sub>&#64;N0rz3</sub> | **587** | 13 | <sub>France</sub> |
 | 305 | [Gustave Monce](https://github.com/gus33000) <sub>&#64;gus33000</sub> | **585** | 26 | <sub>France</sub> |
 | 306 | [Aymen El Amri](https://github.com/eon01) <sub>&#64;eon01</sub> | **584** | 169 | <sub>Paris</sub> |
 | 307 | [Ezéchiel Amen AGBLA](https://github.com/amilamen) <sub>&#64;amilamen</sub> | **584** | 92 | <sub>France</sub> |

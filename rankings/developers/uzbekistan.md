@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/Qoxxoraliyev"><img src="https://avatars.githubusercontent.com/u/209769000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoxxoraliyev"><b>Muhammadali</b></a><br><sub>&#64;Qoxxoraliyev</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">16</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
@@ -577,24 +577,24 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">25</td>
-<td><sub>Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/mabrur-h"><img src="https://avatars.githubusercontent.com/u/52496254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabrur-h"><b>Mabrur</b></a><br><sub>&#64;mabrur-h</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">33</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/azizbek747nayimov"><img src="https://avatars.githubusercontent.com/u/232435746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizbek747nayimov"><b>Azizbek Nayimov</b></a><br><sub>&#64;azizbek747nayimov</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">3</td>
 <td><sub>Bukhara, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">25</td>
+<td><sub>Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>887</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>887</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MV.json">JSON</a>
 
 </div>
 
@@ -1108,38 +1108,38 @@
 | 466 | [SANTHOSH KUMAR R](https://github.com/santhoshkur-hash) <sub>&#64;santhoshkur-hash</sub> | **0** | 4 | <sub>Maldives</sub> |
 | 467 | [Shahyd Legacy](https://github.com/shahydlegacyofficial-creator) <sub>&#64;shahydlegacyofficial-creator</sub> | **0** | 4 | <sub>Maldives</sub> |
 | 468 | [Sham Naseer](https://github.com/ShamR9) <sub>&#64;ShamR9</sub> | **0** | 4 | <sub>Maldives</sub> |
-| 469 | [Tuna87](https://github.com/Tuna87) <sub>&#64;Tuna87</sub> | **0** | 4 | <sub>Gaafaru, Maldives</sub> |
-| 470 | [Marius](https://github.com/xrplay) <sub>&#64;xrplay</sub> | **0** | 4 | <sub>Maldive</sub> |
-| 471 | [ZaWarud0](https://github.com/ZaWarud0) <sub>&#64;ZaWarud0</sub> | **0** | 4 | <sub>Maldives</sub> |
-| 472 | [Ahmed Zahir](https://github.com/a-zahir) <sub>&#64;a-zahir</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 473 | [Abo Ryhan](https://github.com/aboryhan) <sub>&#64;aboryhan</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 474 | [Ahmed Rivaj](https://github.com/ahmedrivaj) <sub>&#64;ahmedrivaj</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 475 | [AHOO5775](https://github.com/AHOO5775) <sub>&#64;AHOO5775</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 476 | [MusheeraMusse](https://github.com/AishathMusheera) <sub>&#64;AishathMusheera</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 477 | [Adam Nashmee](https://github.com/alphanovemba) <sub>&#64;alphanovemba</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 478 | [nabeees](https://github.com/aminath) <sub>&#64;aminath</sub> | **0** | 3 | <sub>Male&#39;, Maldives</sub> |
-| 479 | [animatfunnygun](https://github.com/animatfunnygun) <sub>&#64;animatfunnygun</sub> | **0** | 3 | <sub>Maldives (MV)</sub> |
-| 480 | [Ahmed Niyaz](https://github.com/Aniyaz0) <sub>&#64;Aniyaz0</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 481 | [Afzal&#39;s Prototyping Hub](https://github.com/aprototypingelectronix) <sub>&#64;aprototypingelectronix</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 482 | [ARK-GTX](https://github.com/ARK-GTX) <sub>&#64;ARK-GTX</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 483 | [Caryl Corpuz](https://github.com/carylcorpuz) <sub>&#64;carylcorpuz</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 484 | [Willie Stogie](https://github.com/convicthacker) <sub>&#64;convicthacker</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 485 | [CWRIEmv Ecovation](https://github.com/CWRIEmv) <sub>&#64;CWRIEmv</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 486 | [Daily News](https://github.com/dailynws) <sub>&#64;dailynws</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 487 | [Hamdhaan A Ghani](https://github.com/handhaghani) <sub>&#64;handhaghani</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 488 | [hassam](https://github.com/hassam87) <sub>&#64;hassam87</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 489 | [Hassan Hazif Shakir](https://github.com/hassanhazif) <sub>&#64;hassanhazif</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 490 | [Ishaag Rasheed](https://github.com/Isaag1982) <sub>&#64;Isaag1982</sub> | **0** | 3 | <sub>maldives</sub> |
-| 491 | [Loni164](https://github.com/Loni164) <sub>&#64;Loni164</sub> | **0** | 3 | <sub>Мальдивы</sub> |
-| 492 | [maandepp](https://github.com/maandepp) <sub>&#64;maandepp</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 493 | [Zaif](https://github.com/madebyzaif) <sub>&#64;madebyzaif</sub> | **0** | 3 | <sub>Ungoofaaru, Raa Atoll, Maldives</sub> |
-| 494 | [Maisstori](https://github.com/Maisstori) <sub>&#64;Maisstori</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 495 | [codeninja](https://github.com/manxoom) <sub>&#64;manxoom</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 496 | [m](https://github.com/misunavailable) <sub>&#64;misunavailable</sub> | **0** | 3 | <sub>male,maldives</sub> |
-| 497 | [Mohamed Iyadh](https://github.com/MohamedIyadh) <sub>&#64;MohamedIyadh</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 498 | [Aminath Musfiqa Ibrahim](https://github.com/Mushfiqa-Ibrahim) <sub>&#64;Mushfiqa-Ibrahim</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 499 | [mvBytes](https://github.com/mvBytes) <sub>&#64;mvBytes</sub> | **0** | 3 | <sub>Male&#39;, Maldives</sub> |
-| 500 | [mvtechguy](https://github.com/mvtechguy) <sub>&#64;mvtechguy</sub> | **0** | 3 | <sub>maldives</sub> |
+| 469 | [Sinaan Haadi](https://github.com/sinaanhaadi) <sub>&#64;sinaanhaadi</sub> | **0** | 4 | <sub>Maldives</sub> |
+| 470 | [Tuna87](https://github.com/Tuna87) <sub>&#64;Tuna87</sub> | **0** | 4 | <sub>Gaafaru, Maldives</sub> |
+| 471 | [Marius](https://github.com/xrplay) <sub>&#64;xrplay</sub> | **0** | 4 | <sub>Maldive</sub> |
+| 472 | [ZaWarud0](https://github.com/ZaWarud0) <sub>&#64;ZaWarud0</sub> | **0** | 4 | <sub>Maldives</sub> |
+| 473 | [Ahmed Zahir](https://github.com/a-zahir) <sub>&#64;a-zahir</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 474 | [Abo Ryhan](https://github.com/aboryhan) <sub>&#64;aboryhan</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 475 | [Ahmed Rivaj](https://github.com/ahmedrivaj) <sub>&#64;ahmedrivaj</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 476 | [AHOO5775](https://github.com/AHOO5775) <sub>&#64;AHOO5775</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 477 | [MusheeraMusse](https://github.com/AishathMusheera) <sub>&#64;AishathMusheera</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 478 | [Adam Nashmee](https://github.com/alphanovemba) <sub>&#64;alphanovemba</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 479 | [nabeees](https://github.com/aminath) <sub>&#64;aminath</sub> | **0** | 3 | <sub>Male&#39;, Maldives</sub> |
+| 480 | [animatfunnygun](https://github.com/animatfunnygun) <sub>&#64;animatfunnygun</sub> | **0** | 3 | <sub>Maldives (MV)</sub> |
+| 481 | [Ahmed Niyaz](https://github.com/Aniyaz0) <sub>&#64;Aniyaz0</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 482 | [Afzal&#39;s Prototyping Hub](https://github.com/aprototypingelectronix) <sub>&#64;aprototypingelectronix</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 483 | [ARK-GTX](https://github.com/ARK-GTX) <sub>&#64;ARK-GTX</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 484 | [Caryl Corpuz](https://github.com/carylcorpuz) <sub>&#64;carylcorpuz</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 485 | [Willie Stogie](https://github.com/convicthacker) <sub>&#64;convicthacker</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 486 | [CWRIEmv Ecovation](https://github.com/CWRIEmv) <sub>&#64;CWRIEmv</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 487 | [Daily News](https://github.com/dailynws) <sub>&#64;dailynws</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 488 | [Hamdhaan A Ghani](https://github.com/handhaghani) <sub>&#64;handhaghani</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 489 | [hassam](https://github.com/hassam87) <sub>&#64;hassam87</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 490 | [Hassan Hazif Shakir](https://github.com/hassanhazif) <sub>&#64;hassanhazif</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 491 | [Ishaag Rasheed](https://github.com/Isaag1982) <sub>&#64;Isaag1982</sub> | **0** | 3 | <sub>maldives</sub> |
+| 492 | [Loni164](https://github.com/Loni164) <sub>&#64;Loni164</sub> | **0** | 3 | <sub>Мальдивы</sub> |
+| 493 | [maandepp](https://github.com/maandepp) <sub>&#64;maandepp</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 494 | [Zaif](https://github.com/madebyzaif) <sub>&#64;madebyzaif</sub> | **0** | 3 | <sub>Ungoofaaru, Raa Atoll, Maldives</sub> |
+| 495 | [Maisstori](https://github.com/Maisstori) <sub>&#64;Maisstori</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 496 | [codeninja](https://github.com/manxoom) <sub>&#64;manxoom</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 497 | [m](https://github.com/misunavailable) <sub>&#64;misunavailable</sub> | **0** | 3 | <sub>male,maldives</sub> |
+| 498 | [Mohamed Iyadh](https://github.com/MohamedIyadh) <sub>&#64;MohamedIyadh</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 499 | [Aminath Musfiqa Ibrahim](https://github.com/Mushfiqa-Ibrahim) <sub>&#64;Mushfiqa-Ibrahim</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 500 | [mvBytes](https://github.com/mvBytes) <sub>&#64;mvBytes</sub> | **0** | 3 | <sub>Male&#39;, Maldives</sub> |
 
 </details>
 
@@ -1148,10 +1148,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Abdulla Kaleem](https://github.com/mwsckaleem) <sub>&#64;mwsckaleem</sub> | **0** | 3 | <sub>Male&#39; City, North Central Provi…</sub> |
-| 502 | [Nihaz Ali Zahir](https://github.com/nihax) <sub>&#64;nihax</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 503 | [Mohamed Aiham](https://github.com/pabotikinvestment) <sub>&#64;pabotikinvestment</sub> | **0** | 3 | <sub>Maldives</sub> |
-| 504 | [Sinaan Haadi](https://github.com/sinaanhaadi) <sub>&#64;sinaanhaadi</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 501 | [mvtechguy](https://github.com/mvtechguy) <sub>&#64;mvtechguy</sub> | **0** | 3 | <sub>maldives</sub> |
+| 502 | [Abdulla Kaleem](https://github.com/mwsckaleem) <sub>&#64;mwsckaleem</sub> | **0** | 3 | <sub>Male&#39; City, North Central Provi…</sub> |
+| 503 | [Nihaz Ali Zahir](https://github.com/nihax) <sub>&#64;nihax</sub> | **0** | 3 | <sub>Maldives</sub> |
+| 504 | [Mohamed Aiham](https://github.com/pabotikinvestment) <sub>&#64;pabotikinvestment</sub> | **0** | 3 | <sub>Maldives</sub> |
 | 505 | [Nnamdi Guy Chilaka](https://github.com/Sir-GuyC) <sub>&#64;Sir-GuyC</sub> | **0** | 3 | <sub>maldives</sub> |
 | 506 | [Hassan Humaiz](https://github.com/sleeperrman) <sub>&#64;sleeperrman</sub> | **0** | 3 | <sub>Maldives</sub> |
 | 507 | [smoochiehogcher](https://github.com/smoochiehogcher) <sub>&#64;smoochiehogcher</sub> | **0** | 3 | <sub>Maldives (MV)</sub> |

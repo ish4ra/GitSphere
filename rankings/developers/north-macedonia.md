@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MK.json">JSON</a>
 
 </div>
 
@@ -862,26 +862,26 @@
 | 228 | [Viktor Kostadinoski](https://github.com/Itonkdong) <sub>&#64;Itonkdong</sub> | **17** | 24 | <sub>Macedonia</sub> |
 | 229 | [Bojan Dinev](https://github.com/bokeee) <sub>&#64;bokeee</sub> | **17** | 23 | <sub>Skopje</sub> |
 | 230 | [Bojan](https://github.com/Bokica08) <sub>&#64;Bokica08</sub> | **17** | 22 | <sub>Skopje, Macedonia</sub> |
-| 231 | [Mejstor](https://github.com/DavidTrajkovski) <sub>&#64;DavidTrajkovski</sub> | **17** | 22 | <sub>Kumanovo, Macedonia</sub> |
-| 232 | [Stefan Trsunov](https://github.com/StefanTrsunov) <sub>&#64;StefanTrsunov</sub> | **17** | 19 | <sub>Bitola, Macedonia</sub> |
-| 233 | [Sashe Klechkovski](https://github.com/saskodh) <sub>&#64;saskodh</sub> | **17** | 18 | <sub>Skopje, Macedonia</sub> |
-| 234 | [mIDnight](https://github.com/EVOLCORE) <sub>&#64;EVOLCORE</sub> | **17** | 16 | <sub>Macedonia</sub> |
-| 235 | [Bojana Popovska](https://github.com/bPopovska) <sub>&#64;bPopovska</sub> | **17** | 14 | <sub>Skopje</sub> |
-| 236 | [Ivan Nikolov](https://github.com/IvanNikolovBT) <sub>&#64;IvanNikolovBT</sub> | **17** | 12 | <sub>Skopje</sub> |
-| 237 | [Ana Zafirovska](https://github.com/AnaZ99) <sub>&#64;AnaZ99</sub> | **17** | 5 | <sub>Skopje, Macedonia</sub> |
-| 238 | [Goran Ilievski](https://github.com/Gogomkd) <sub>&#64;Gogomkd</sub> | **17** | 5 | <sub>Skopje</sub> |
-| 239 | [Trajce](https://github.com/trajce) <sub>&#64;trajce</sub> | **17** | 5 | <sub>Macedonia</sub> |
-| 240 | [Mario Cvetkovski](https://github.com/mario-cvetkovski) <sub>&#64;mario-cvetkovski</sub> | **17** | 4 | <sub>Kumanovo, Macedonia</sub> |
-| 241 | [Dushko Bogdanovski](https://github.com/duskobogdanovski) <sub>&#64;duskobogdanovski</sub> | **17** | 3 | <sub>Macedonia, Bitola</sub> |
-| 242 | [Damjan Dimitrioski](https://github.com/gnud) <sub>&#64;gnud</sub> | **16** | 92 | <sub>Prilep/Macedonia</sub> |
-| 243 | [asanaliov](https://github.com/asanaliov) <sub>&#64;asanaliov</sub> | **16** | 40 | <sub>North Macedonia</sub> |
-| 244 | [Martin Ristov](https://github.com/martinristow) <sub>&#64;martinristow</sub> | **16** | 34 | <sub>Sveti Nikole</sub> |
-| 245 | [Andrej Shumanovski](https://github.com/andrejshuma) <sub>&#64;andrejshuma</sub> | **16** | 33 | <sub>Skopje</sub> |
-| 246 | [AgonIdrizi](https://github.com/AgonIdrizi) <sub>&#64;AgonIdrizi</sub> | **16** | 31 | <sub>Tetovo/Macedonia</sub> |
-| 247 | [Halim Azizi](https://github.com/halim-azizi) <sub>&#64;halim-azizi</sub> | **16** | 31 | <sub>North Macedonia</sub> |
-| 248 | [Maja Vuevska](https://github.com/vuevska) <sub>&#64;vuevska</sub> | **16** | 31 | <sub>Skopje, North Macedonia</sub> |
-| 249 | [Karlo](https://github.com/DamjanKarlovski) <sub>&#64;DamjanKarlovski</sub> | **16** | 26 | <sub>Macedonia</sub> |
-| 250 | [Gjorgji Dimeski](https://github.com/dimeskigj) <sub>&#64;dimeskigj</sub> | **16** | 26 | <sub>Macedonia</sub> |
+| 231 | [Stefan Trsunov](https://github.com/StefanTrsunov) <sub>&#64;StefanTrsunov</sub> | **17** | 19 | <sub>Bitola, Macedonia</sub> |
+| 232 | [Sashe Klechkovski](https://github.com/saskodh) <sub>&#64;saskodh</sub> | **17** | 18 | <sub>Skopje, Macedonia</sub> |
+| 233 | [mIDnight](https://github.com/EVOLCORE) <sub>&#64;EVOLCORE</sub> | **17** | 16 | <sub>Macedonia</sub> |
+| 234 | [Bojana Popovska](https://github.com/bPopovska) <sub>&#64;bPopovska</sub> | **17** | 14 | <sub>Skopje</sub> |
+| 235 | [Ivan Nikolov](https://github.com/IvanNikolovBT) <sub>&#64;IvanNikolovBT</sub> | **17** | 12 | <sub>Skopje</sub> |
+| 236 | [Ana Zafirovska](https://github.com/AnaZ99) <sub>&#64;AnaZ99</sub> | **17** | 5 | <sub>Skopje, Macedonia</sub> |
+| 237 | [Goran Ilievski](https://github.com/Gogomkd) <sub>&#64;Gogomkd</sub> | **17** | 5 | <sub>Skopje</sub> |
+| 238 | [Trajce](https://github.com/trajce) <sub>&#64;trajce</sub> | **17** | 5 | <sub>Macedonia</sub> |
+| 239 | [Mario Cvetkovski](https://github.com/mario-cvetkovski) <sub>&#64;mario-cvetkovski</sub> | **17** | 4 | <sub>Kumanovo, Macedonia</sub> |
+| 240 | [Dushko Bogdanovski](https://github.com/duskobogdanovski) <sub>&#64;duskobogdanovski</sub> | **17** | 3 | <sub>Macedonia, Bitola</sub> |
+| 241 | [Damjan Dimitrioski](https://github.com/gnud) <sub>&#64;gnud</sub> | **16** | 92 | <sub>Prilep/Macedonia</sub> |
+| 242 | [asanaliov](https://github.com/asanaliov) <sub>&#64;asanaliov</sub> | **16** | 40 | <sub>North Macedonia</sub> |
+| 243 | [Martin Ristov](https://github.com/martinristow) <sub>&#64;martinristow</sub> | **16** | 34 | <sub>Sveti Nikole</sub> |
+| 244 | [Andrej Shumanovski](https://github.com/andrejshuma) <sub>&#64;andrejshuma</sub> | **16** | 33 | <sub>Skopje</sub> |
+| 245 | [AgonIdrizi](https://github.com/AgonIdrizi) <sub>&#64;AgonIdrizi</sub> | **16** | 31 | <sub>Tetovo/Macedonia</sub> |
+| 246 | [Halim Azizi](https://github.com/halim-azizi) <sub>&#64;halim-azizi</sub> | **16** | 31 | <sub>North Macedonia</sub> |
+| 247 | [Maja Vuevska](https://github.com/vuevska) <sub>&#64;vuevska</sub> | **16** | 31 | <sub>Skopje, North Macedonia</sub> |
+| 248 | [Karlo](https://github.com/DamjanKarlovski) <sub>&#64;DamjanKarlovski</sub> | **16** | 26 | <sub>Macedonia</sub> |
+| 249 | [Gjorgji Dimeski](https://github.com/dimeskigj) <sub>&#64;dimeskigj</sub> | **16** | 26 | <sub>Macedonia</sub> |
+| 250 | [Mejstor](https://github.com/DavidTrajkovski) <sub>&#64;DavidTrajkovski</sub> | **16** | 22 | <sub>Kumanovo, Macedonia</sub> |
 
 </details>
 
