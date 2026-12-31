@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/finlandhl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finlandhl/kali-ios"><b>finlandhl/kali-ios</b></a><br><sub>Kali-ios brings the power and versatility of Kali Linux right at your fingertips. It allows users to access Kali in tex…</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>498</b></td>
 <td align="right">89</td>
 <td>—</td>
 </tr>
@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/andreatchori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreatchori/Fendee"><b>andreatchori/Fendee</b></a><br><sub>Fendee is a authentication KIT designed with Angular. This is a template that you can use for your next application (fo…</sub></td>
+<td><img src="https://github.com/heydredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heydredev/Fendee"><b>heydredev/Fendee</b></a><br><sub>Fendee is a authentication KIT designed with Angular. This is a template that you can use for your next application (fo…</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>SCSS</td>
@@ -388,7 +388,7 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/andreatchori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreatchori/onboard.css"><b>andreatchori/onboard.css</b></a><br><sub>🏝️🏖️💯 Introduce your customers to your app before they start using your app</sub></td>
+<td><img src="https://github.com/heydredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heydredev/onboard.css"><b>heydredev/onboard.css</b></a><br><sub>🏝️🏖️💯 Introduce your customers to your app before they start using your app</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>CSS</td>
@@ -472,7 +472,7 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/andreatchori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreatchori/UI-slideshow-transition"><b>andreatchori/UI-slideshow-transition</b></a><br><sub>A beautiful slideshow color transition</sub></td>
+<td><img src="https://github.com/heydredev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heydredev/UI-slideshow-transition"><b>heydredev/UI-slideshow-transition</b></a><br><sub>A beautiful slideshow color transition</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>CSS</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 13 | ████████ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
 | TypeScript | 13 | ████████ | 232 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| No language detected | 9 | █████▌ | 684 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| No language detected | 9 | █████▌ | 687 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
 | Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | JavaScript | 7 | ████▎ | 479 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
@@ -750,7 +750,7 @@
 | C | 2 | █▎ | 219 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | MDX | 2 | █▎ | 56 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
 | V | 2 | █▎ | 22 | #43 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
-| SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |
+| SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/heydredev/Fendee">heydredev/Fendee</a> |
 | Blade | 1 | ▋ | 7 | #97 <a href="https://github.com/gabeta/laravel-custom-sms-channels">gabeta/laravel-custom-sms-channels</a> |
 | PowerShell | 1 | ▋ | 7 | #93 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |
 

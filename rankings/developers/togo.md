@@ -949,7 +949,7 @@
 | 307 | [GhisDev&#95;](https://github.com/Reneghis1999) <sub>&#64;Reneghis1999</sub> | **5** | 26 | <sub>Lomé-Togo</sub> |
 | 308 | [Samuel ALLASSAN](https://github.com/SamuelALSN) <sub>&#64;SamuelALSN</sub> | **5** | 26 | <sub>Lomé, Togo</sub> |
 | 309 | [AGODA Marina](https://github.com/agodaMarina) <sub>&#64;agodaMarina</sub> | **5** | 24 | <sub>lomé</sub> |
-| 310 | [ERIC ADORGLOH](https://github.com/Cirecodeur) <sub>&#64;Cirecodeur</sub> | **5** | 21 | <sub>Togo</sub> |
+| 310 | [ERIC ADORGLOH](https://github.com/Cirecodeur) <sub>&#64;Cirecodeur</sub> | **5** | 22 | <sub>Togo</sub> |
 | 311 | [Ayi Daniel AJAVON](https://github.com/ghost0143) <sub>&#64;ghost0143</sub> | **5** | 20 | <sub>Togo - Lomé</sub> |
 | 312 | [AGAO Akila Rois](https://github.com/agao66) <sub>&#64;agao66</sub> | **5** | 19 | <sub>SOKODE (TOGO)</sub> |
 | 313 | [Arouna](https://github.com/Arouna-Ramdane) <sub>&#64;Arouna-Ramdane</sub> | **5** | 18 | <sub>sokode Togo</sub> |
@@ -987,9 +987,9 @@
 | 345 | [Hanna](https://github.com/HannaBaba2) <sub>&#64;HannaBaba2</sub> | **4** | 25 | <sub>Sokode,Togo</sub> |
 | 346 | [RomaricNadjire](https://github.com/RomaricNadjire) <sub>&#64;RomaricNadjire</sub> | **4** | 25 | <sub>Lomé</sub> |
 | 347 | [vilevo](https://github.com/vilevo) <sub>&#64;vilevo</sub> | **4** | 25 | <sub>lome , Togo</sub> |
-| 348 | [ASSOGBA](https://github.com/AssogbaDominique) <sub>&#64;AssogbaDominique</sub> | **4** | 24 | <sub>Lomé-Togo</sub> |
-| 349 | [&#64;GoldenDev74](https://github.com/GoldenDev74) <sub>&#64;GoldenDev74</sub> | **4** | 24 | <sub>Lomé</sub> |
-| 350 | [ADJEBADJA Abdoul-Chakour](https://github.com/adjebadjashakur) <sub>&#64;adjebadjashakur</sub> | **4** | 23 | <sub>Sokode,Togo</sub> |
+| 348 | [ADJEBADJA Abdoul-Chakour](https://github.com/adjebadjashakur) <sub>&#64;adjebadjashakur</sub> | **4** | 24 | <sub>Sokode,Togo</sub> |
+| 349 | [ASSOGBA](https://github.com/AssogbaDominique) <sub>&#64;AssogbaDominique</sub> | **4** | 24 | <sub>Lomé-Togo</sub> |
+| 350 | [&#64;GoldenDev74](https://github.com/GoldenDev74) <sub>&#64;GoldenDev74</sub> | **4** | 24 | <sub>Lomé</sub> |
 | 351 | [BELEI Abel](https://github.com/BELADEL228) <sub>&#64;BELADEL228</sub> | **4** | 23 | <sub>Togo</sub> |
 | 352 | [HOUNKPATI K. G. GODWAY](https://github.com/devflowws) <sub>&#64;devflowws</sub> | **4** | 23 | <sub>Lomé, Togo</sub> |
 | 353 | [Yao. DOGBE](https://github.com/elom354) <sub>&#64;elom354</sub> | **4** | 23 | <sub>Lomé-Togo</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟢 641</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟢 640</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -904,7 +904,7 @@
 | 262 | [PRAISE UGOCHIM GEORGEWILL](https://github.com/praise-cloud) <sub>&#64;praise-cloud</sub> | **6** | 17 | <sub>Flic en flac, Mauritius</sub> |
 | 263 | [Joshua Iwugod](https://github.com/iwugod) <sub>&#64;iwugod</sub> | **6** | 16 | <sub>Republic of Mauritius</sub> |
 | 264 | [jsweet-ui](https://github.com/kureem) <sub>&#64;kureem</sub> | **6** | 16 | <sub>Mauritius</sub> |
-| 265 | [Igor V.](https://github.com/latur) <sub>&#64;latur</sub> | **6** | 16 | <sub>Mauritius</sub> |
+| 265 | [Igor V.](https://github.com/latur) <sub>&#64;latur</sub> | **6** | 15 | <sub>Mauritius</sub> |
 | 266 | [Hisham Maudarbocus](https://github.com/samsam07) <sub>&#64;samsam07</sub> | **6** | 15 | <sub>Mauritius</sub> |
 | 267 | [Azeie Chaleca](https://github.com/Azeite) <sub>&#64;Azeite</sub> | **6** | 14 | <sub>Mauritius</sub> |
 | 268 | [Alan Tyloo](https://github.com/AlaNDGT) <sub>&#64;AlaNDGT</sub> | **6** | 13 | <sub>Mauritius</sub> |

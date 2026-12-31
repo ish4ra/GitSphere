@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><img src="https://github.com/gerazov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerazov/ollama-chat.nvim"><b>gerazov/ollama-chat.nvim</b></a><br><sub>Chat with Ollama models directly in a Neovim buffer!</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">2</td>
+<td>Lua</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><img src="https://github.com/FREEZX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FREEZX/fq777-954-chrome-app"><b>FREEZX/fq777-954-chrome-app</b></a><br><sub>Chrome app for controlling the FQ777-954 drone</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/kondinskis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kondinskis/hyperx-cloud-flight"><b>kondinskis/hyperx-cloud-flight</b></a><br><sub>Simple tray application which shows battery level for HyperX Cloud Flight Wireless Headset.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">14</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/gerazov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerazov/ollama-chat.nvim"><b>gerazov/ollama-chat.nvim</b></a><br><sub>Chat with Ollama models directly in a Neovim buffer!</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">2</td>
-<td>Lua</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -746,12 +746,12 @@
 | Jupyter Notebook | 2 | █▏ | 1.5k | #4 <a href="https://github.com/ZoranPandovski/al-go-rithms">ZoranPandovski/al-go-rithms</a> |
 | HTML | 2 | █▏ | 858 | #8 <a href="https://github.com/AdaptiveScale/lxdui">AdaptiveScale/lxdui</a> |
 | CSS | 2 | █▏ | 429 | #12 <a href="https://github.com/ZoranPandovski/awesome-testing-tools">ZoranPandovski/awesome-testing-tools</a> |
-| Rust | 2 | █▏ | 68 | #60 <a href="https://github.com/kondinskis/hyperx-cloud-flight">kondinskis/hyperx-cloud-flight</a> |
+| Rust | 2 | █▏ | 68 | #61 <a href="https://github.com/kondinskis/hyperx-cloud-flight">kondinskis/hyperx-cloud-flight</a> |
 | Dart | 1 | ▌ | 168 | #19 <a href="https://github.com/webfactorymk/flutter-template">webfactorymk/flutter-template</a> |
 | Erlang | 1 | ▌ | 81 | #35 <a href="https://github.com/gdamjan/erlang-irc-bot">gdamjan/erlang-irc-bot</a> |
 | Kotlin | 1 | ▌ | 81 | #36 <a href="https://github.com/NikolaDespotoski/BottomSheetSample">NikolaDespotoski/BottomSheetSample</a> |
 | Makefile | 1 | ▌ | 60 | #47 <a href="https://github.com/gdamjan/secure-boot">gdamjan/secure-boot</a> |
-| Lua | 1 | ▌ | 43 | #61 <a href="https://github.com/gerazov/ollama-chat.nvim">gerazov/ollama-chat.nvim</a> |
+| Lua | 1 | ▌ | 44 | #59 <a href="https://github.com/gerazov/ollama-chat.nvim">gerazov/ollama-chat.nvim</a> |
 | C | 1 | ▌ | 40 | #64 <a href="https://github.com/dragansah/tpch-dbgen">dragansah/tpch-dbgen</a> |
 | Astro | 1 | ▌ | 36 | #74 <a href="https://github.com/DBozhinovski/astro-theme-ltree">DBozhinovski/astro-theme-ltree</a> |
 | Elm | 1 | ▌ | 35 | #76 <a href="https://github.com/skopjehacklab/kalkulator.ot.mk">skopjehacklab/kalkulator.ot.mk</a> |

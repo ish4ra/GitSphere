@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Vic073"><img src="https://avatars.githubusercontent.com/u/131202211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vic073"><b>Victor Chilomo</b></a><br><sub>&#64;Vic073 · 56 followers</sub></td>
+<td><a href="https://github.com/Vic073"><img src="https://avatars.githubusercontent.com/u/131202211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vic073"><b>Victor Chilomo</b></a><br><sub>&#64;Vic073 · 53 followers</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">365</td>
 <td align="right">0</td>

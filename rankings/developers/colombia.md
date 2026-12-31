@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/CarlosMendez1997Col"><img src="https://avatars.githubusercontent.com/u/132113522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosMendez1997Col"><b>Carlos Mendez</b></a><br><sub>&#64;CarlosMendez1997Col</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">24</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/vtamara"><img src="https://avatars.githubusercontent.com/u/701221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtamara"><b>Vladimir Támara Patiño</b></a><br><sub>&#64;vtamara</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">311</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/QuitoTactico"><img src="https://avatars.githubusercontent.com/u/99926526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuitoTactico"><b>Esteban Vergara Giraldo</b></a><br><sub>&#64;QuitoTactico</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">65</td>
 <td><sub>Medellín - Colombia</sub></td>
 </tr>
@@ -1176,19 +1176,19 @@
 | 526 | [Sergio Florez](https://github.com/xergioalex) <sub>&#64;xergioalex</sub> | **63** | 127 | <sub>Pereira, Colombia</sub> |
 | 527 | [Jhon Supelano](https://github.com/jhonsu01) <sub>&#64;jhonsu01</sub> | **63** | 119 | <sub>Colombia</sub> |
 | 528 | [Saúl Morales Pacheco](https://github.com/saulmoralespa) <sub>&#64;saulmoralespa</sub> | **63** | 116 | <sub>Norte de Santander, Colombia</sub> |
-| 529 | [Solar, Earth and Planetary Physics Group](https://github.com/seap-udea) <sub>&#64;seap-udea</sub> | **63** | 77 | <sub>Medellín, Colombia</sub> |
-| 530 | [Hugo Vargas](https://github.com/vargas88hugo) <sub>&#64;vargas88hugo</sub> | **63** | 75 | <sub>Bogotá, Colombia</sub> |
-| 531 | [John B](https://github.com/Johndev85) <sub>&#64;Johndev85</sub> | **63** | 63 | <sub>Colombia</sub> |
-| 532 | [Andrés David Liu Fong](https://github.com/ADavidLiu) <sub>&#64;ADavidLiu</sub> | **63** | 52 | <sub>Bogotá, Colombia</sub> |
-| 533 | [Sebastian Lopez Herrera](https://github.com/sebaslherrera) <sub>&#64;sebaslherrera</sub> | **63** | 49 | <sub>Colombia</sub> |
-| 534 | [Denny Segura](https://github.com/devdennysegura) <sub>&#64;devdennysegura</sub> | **63** | 36 | <sub>Colombia</sub> |
-| 535 | [Oscar Estrada Betancout](https://github.com/Zay-M3) <sub>&#64;Zay-M3</sub> | **63** | 31 | <sub>Colombia</sub> |
-| 536 | [Johan Steven Aparicio](https://github.com/AparicioJohan) <sub>&#64;AparicioJohan</sub> | **63** | 27 | <sub>Cali, Colombia</sub> |
-| 537 | [Juan Carlos Hernandez](https://github.com/juanchernandezdev) <sub>&#64;juanchernandezdev</sub> | **63** | 27 | <sub>Colombia</sub> |
-| 538 | [Cesar Aguirre](https://github.com/canro91) <sub>&#64;canro91</sub> | **63** | 20 | <sub>Colombia 🇨🇴</sub> |
-| 539 | [Luis A. Núñez](https://github.com/nunezluis) <sub>&#64;nunezluis</sub> | **63** | 19 | <sub>Bucaramanga Colombia</sub> |
-| 540 | [Geovanny Mendoza](https://github.com/geovannymcode) <sub>&#64;geovannymcode</sub> | **62** | 154 | <sub>Barranquilla - Atlantico, Colom…</sub> |
-| 541 | [Mario Botero](https://github.com/mariobot) <sub>&#64;mariobot</sub> | **62** | 114 | <sub>Colombia</sub> |
+| 529 | [Mario Botero](https://github.com/mariobot) <sub>&#64;mariobot</sub> | **63** | 114 | <sub>Colombia</sub> |
+| 530 | [Solar, Earth and Planetary Physics Group](https://github.com/seap-udea) <sub>&#64;seap-udea</sub> | **63** | 77 | <sub>Medellín, Colombia</sub> |
+| 531 | [Hugo Vargas](https://github.com/vargas88hugo) <sub>&#64;vargas88hugo</sub> | **63** | 75 | <sub>Bogotá, Colombia</sub> |
+| 532 | [John B](https://github.com/Johndev85) <sub>&#64;Johndev85</sub> | **63** | 63 | <sub>Colombia</sub> |
+| 533 | [Andrés David Liu Fong](https://github.com/ADavidLiu) <sub>&#64;ADavidLiu</sub> | **63** | 52 | <sub>Bogotá, Colombia</sub> |
+| 534 | [Sebastian Lopez Herrera](https://github.com/sebaslherrera) <sub>&#64;sebaslherrera</sub> | **63** | 49 | <sub>Colombia</sub> |
+| 535 | [Denny Segura](https://github.com/devdennysegura) <sub>&#64;devdennysegura</sub> | **63** | 36 | <sub>Colombia</sub> |
+| 536 | [Oscar Estrada Betancout](https://github.com/Zay-M3) <sub>&#64;Zay-M3</sub> | **63** | 31 | <sub>Colombia</sub> |
+| 537 | [Johan Steven Aparicio](https://github.com/AparicioJohan) <sub>&#64;AparicioJohan</sub> | **63** | 27 | <sub>Cali, Colombia</sub> |
+| 538 | [Juan Carlos Hernandez](https://github.com/juanchernandezdev) <sub>&#64;juanchernandezdev</sub> | **63** | 27 | <sub>Colombia</sub> |
+| 539 | [Cesar Aguirre](https://github.com/canro91) <sub>&#64;canro91</sub> | **63** | 20 | <sub>Colombia 🇨🇴</sub> |
+| 540 | [Luis A. Núñez](https://github.com/nunezluis) <sub>&#64;nunezluis</sub> | **63** | 19 | <sub>Bucaramanga Colombia</sub> |
+| 541 | [Geovanny Mendoza](https://github.com/geovannymcode) <sub>&#64;geovannymcode</sub> | **62** | 154 | <sub>Barranquilla - Atlantico, Colom…</sub> |
 | 542 | [Andrés Eduardo Rojas Isaza](https://github.com/AndresERojasI) <sub>&#64;AndresERojasI</sub> | **62** | 78 | <sub>Medellín, Antioquia, Colombia</sub> |
 | 543 | [Leonardo Romero](https://github.com/leonardo1317) <sub>&#64;leonardo1317</sub> | **62** | 43 | <sub>Cali - Colombia</sub> |
 | 544 | [Harold Achicanoy Estrella](https://github.com/haachicanoy) <sub>&#64;haachicanoy</sub> | **62** | 34 | <sub>Cali, Colombia</sub> |
@@ -1207,26 +1207,26 @@
 | 557 | [Julian Figueroa](https://github.com/unmultimedio) <sub>&#64;unmultimedio</sub> | **61** | 36 | <sub>Colombia</sub> |
 | 558 | [naiker.codes](https://github.com/Naiker12) <sub>&#64;Naiker12</sub> | **61** | 34 | <sub>Colombia</sub> |
 | 559 | [Davis](https://github.com/Davis-3450) <sub>&#64;Davis-3450</sub> | **60** | 128 | <sub>Colombia</sub> |
-| 560 | [Miguel Prada](https://github.com/mapra99) <sub>&#64;mapra99</sub> | **60** | 110 | <sub>Bogotá, Colombia</sub> |
-| 561 | [Nicolas Vargas](https://github.com/MrUprizing) <sub>&#64;MrUprizing</sub> | **60** | 82 | <sub>Bogotá - Colombia</sub> |
-| 562 | [Nicolas Mena](https://github.com/nmenag) <sub>&#64;nmenag</sub> | **60** | 62 | <sub>Colombia</sub> |
-| 563 | [Yennifer Herrera](https://github.com/Yenniferh) <sub>&#64;Yenniferh</sub> | **60** | 58 | <sub>Barranquilla, Colombia</sub> |
-| 564 | [Fabian Perez &#42;-&#42;](https://github.com/Factral) <sub>&#64;Factral</sub> | **60** | 50 | <sub>Colombia</sub> |
-| 565 | [Camilo](https://github.com/Camilo-neck) <sub>&#64;Camilo-neck</sub> | **60** | 43 | <sub>Colombia</sub> |
-| 566 | [Julio Avellaneda](https://github.com/julitogtu) <sub>&#64;julitogtu</sub> | **60** | 43 | <sub>Colombia</sub> |
-| 567 | [Ronald Skinner](https://github.com/rskinnerc) <sub>&#64;rskinnerc</sub> | **60** | 3 | <sub>Bogotá, Colombia</sub> |
-| 568 | [Nic Rosental](https://github.com/nicdev) <sub>&#64;nicdev</sub> | **60** | 0 | <sub>ATL</sub> |
-| 569 | [Luys](https://github.com/sanchezluys) <sub>&#64;sanchezluys</sub> | **59** | 163 | <sub>Bucaramanga/Colombia</sub> |
-| 570 | [James](https://github.com/jameshell) <sub>&#64;jameshell</sub> | **59** | 99 | <sub>Bogotá, Colombia</sub> |
-| 571 | [María Fernanda Magallanes](https://github.com/MaferMazu) <sub>&#64;MaferMazu</sub> | **59** | 50 | <sub>Bogotá, Colombia</sub> |
-| 572 | [Emmanuel Giraldo](https://github.com/EmmanuelSGiraldo) <sub>&#64;EmmanuelSGiraldo</sub> | **59** | 43 | <sub>Medellin - Colombia</sub> |
-| 573 | [Nathaly Sotomayor Ampudia](https://github.com/nathsotomayor) <sub>&#64;nathsotomayor</sub> | **59** | 40 | <sub>Buenaventura, Colombia</sub> |
-| 574 | [Cristian Blandon](https://github.com/cristianblar) <sub>&#64;cristianblar</sub> | **59** | 38 | <sub>Bogotá, Colombia</sub> |
-| 575 | [Luis96920](https://github.com/Luis96920) <sub>&#64;Luis96920</sub> | **59** | 35 | <sub>Colombia</sub> |
-| 576 | [Iraida Mercedes](https://github.com/iraidamercedes) <sub>&#64;iraidamercedes</sub> | **59** | 23 | <sub>Bogotá, Colombia.</sub> |
-| 577 | [Juan Pineda](https://github.com/jdpinedac) <sub>&#64;jdpinedac</sub> | **59** | 8 | <sub>Medellín - Colombia</sub> |
-| 578 | [Joseph Palmezano](https://github.com/j0sephandres1987) <sub>&#64;j0sephandres1987</sub> | **59** | 7 | <sub>Barranquilla, Colombia</sub> |
-| 579 | [Andrés Morales](https://github.com/mora200217) <sub>&#64;mora200217</sub> | **58** | 111 | <sub>Bogota, Colombia</sub> |
+| 560 | [Nicolas Vargas](https://github.com/MrUprizing) <sub>&#64;MrUprizing</sub> | **60** | 82 | <sub>Bogotá - Colombia</sub> |
+| 561 | [Nicolas Mena](https://github.com/nmenag) <sub>&#64;nmenag</sub> | **60** | 62 | <sub>Colombia</sub> |
+| 562 | [Yennifer Herrera](https://github.com/Yenniferh) <sub>&#64;Yenniferh</sub> | **60** | 58 | <sub>Barranquilla, Colombia</sub> |
+| 563 | [Fabian Perez &#42;-&#42;](https://github.com/Factral) <sub>&#64;Factral</sub> | **60** | 50 | <sub>Colombia</sub> |
+| 564 | [Camilo](https://github.com/Camilo-neck) <sub>&#64;Camilo-neck</sub> | **60** | 43 | <sub>Colombia</sub> |
+| 565 | [Julio Avellaneda](https://github.com/julitogtu) <sub>&#64;julitogtu</sub> | **60** | 43 | <sub>Colombia</sub> |
+| 566 | [Ronald Skinner](https://github.com/rskinnerc) <sub>&#64;rskinnerc</sub> | **60** | 3 | <sub>Bogotá, Colombia</sub> |
+| 567 | [Nic Rosental](https://github.com/nicdev) <sub>&#64;nicdev</sub> | **60** | 0 | <sub>ATL</sub> |
+| 568 | [Luys](https://github.com/sanchezluys) <sub>&#64;sanchezluys</sub> | **59** | 163 | <sub>Bucaramanga/Colombia</sub> |
+| 569 | [Andrés Morales](https://github.com/mora200217) <sub>&#64;mora200217</sub> | **59** | 111 | <sub>Bogota, Colombia</sub> |
+| 570 | [Miguel Prada](https://github.com/mapra99) <sub>&#64;mapra99</sub> | **59** | 110 | <sub>Bogotá, Colombia</sub> |
+| 571 | [James](https://github.com/jameshell) <sub>&#64;jameshell</sub> | **59** | 99 | <sub>Bogotá, Colombia</sub> |
+| 572 | [María Fernanda Magallanes](https://github.com/MaferMazu) <sub>&#64;MaferMazu</sub> | **59** | 50 | <sub>Bogotá, Colombia</sub> |
+| 573 | [Emmanuel Giraldo](https://github.com/EmmanuelSGiraldo) <sub>&#64;EmmanuelSGiraldo</sub> | **59** | 43 | <sub>Medellin - Colombia</sub> |
+| 574 | [Nathaly Sotomayor Ampudia](https://github.com/nathsotomayor) <sub>&#64;nathsotomayor</sub> | **59** | 40 | <sub>Buenaventura, Colombia</sub> |
+| 575 | [Cristian Blandon](https://github.com/cristianblar) <sub>&#64;cristianblar</sub> | **59** | 38 | <sub>Bogotá, Colombia</sub> |
+| 576 | [Luis96920](https://github.com/Luis96920) <sub>&#64;Luis96920</sub> | **59** | 35 | <sub>Colombia</sub> |
+| 577 | [Iraida Mercedes](https://github.com/iraidamercedes) <sub>&#64;iraidamercedes</sub> | **59** | 23 | <sub>Bogotá, Colombia.</sub> |
+| 578 | [Juan Pineda](https://github.com/jdpinedac) <sub>&#64;jdpinedac</sub> | **59** | 8 | <sub>Medellín - Colombia</sub> |
+| 579 | [Joseph Palmezano](https://github.com/j0sephandres1987) <sub>&#64;j0sephandres1987</sub> | **59** | 7 | <sub>Barranquilla, Colombia</sub> |
 | 580 | [Maicol Aguilar Perez](https://github.com/MitchAguilar) <sub>&#64;MitchAguilar</sub> | **58** | 100 | <sub>colombia.</sub> |
 | 581 | [Daniel J](https://github.com/D4nielJ) <sub>&#64;D4nielJ</sub> | **58** | 76 | <sub>Medellín, Colombia</sub> |
 | 582 | [Jhon Carlos Colorado](https://github.com/jcolorado19) <sub>&#64;jcolorado19</sub> | **58** | 70 | <sub>Colombia</sub> |

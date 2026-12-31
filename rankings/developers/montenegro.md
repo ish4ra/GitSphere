@@ -1534,8 +1534,8 @@
 | 876 | [Balsa Asanovic](https://github.com/balsa-asanovic) <sub>&#64;balsa-asanovic</sub> | **0** | 18 | <sub>Podgorica, Montenegro</sub> |
 | 877 | [Emir Kosuta](https://github.com/emir987) <sub>&#64;emir987</sub> | **0** | 18 | <sub>Podgorica, Montenegro</sub> |
 | 878 | [Evgeniy Larin](https://github.com/JohnJoy665) <sub>&#64;JohnJoy665</sub> | **0** | 18 | <sub>Montenegro</sub> |
-| 879 | [Ivan](https://github.com/Ivan20066) <sub>&#64;Ivan20066</sub> | **0** | 17 | <sub>Montenegro</sub> |
-| 880 | [Юлия](https://github.com/Yuliya-Bryksina) <sub>&#64;Yuliya-Bryksina</sub> | **0** | 17 | <sub>Montenegro</sub> |
+| 879 | [Юлия](https://github.com/Yuliya-Bryksina) <sub>&#64;Yuliya-Bryksina</sub> | **0** | 18 | <sub>Montenegro</sub> |
+| 880 | [Ivan](https://github.com/Ivan20066) <sub>&#64;Ivan20066</sub> | **0** | 17 | <sub>Montenegro</sub> |
 | 881 | [BriksinDima](https://github.com/BriksinDima) <sub>&#64;BriksinDima</sub> | **0** | 16 | <sub>Montenegro</sub> |
 | 882 | [Mihail](https://github.com/Misha08) <sub>&#64;Misha08</sub> | **0** | 16 | <sub>Montenegro</sub> |
 | 883 | [ValeriusCrow](https://github.com/ValeriusCrow) <sub>&#64;ValeriusCrow</sub> | **0** | 16 | <sub>Montenegro</sub> |

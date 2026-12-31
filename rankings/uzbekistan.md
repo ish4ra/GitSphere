@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/iota-uz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iota-uz/iota-sdk"><b>iota-uz/iota-sdk</b></a><br><sub>IOTA-SDK - is an open-source modular ERP. An alternative to SAP, Oracle, Odoo written in Go with modern look &amp; feel</sub></td>
-<td align="right"><b>494</b></td>
+<td align="right"><b>495</b></td>
 <td align="right">89</td>
 <td>Go</td>
 </tr>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/DASAR-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DASAR-zz/ShiftColorPicker"><b>DASAR-zz/ShiftColorPicker</b></a><br><sub>Simple color picker view for Android</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">40</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/awesome-claude-output-styles"><b>smixs/awesome-claude-output-styles</b></a><br><sub>Make Claude talk like a human: 17 installable output styles for Claude Code, built on credited methodologies</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">10</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -745,7 +745,7 @@
 | C# | 3 | ▉ | 237 | #90 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 1.0k | #23 <a href="https://github.com/Karimov-Akbar/sa-coop">Karimov-Akbar/sa-coop</a> |
-| Go | 2 | ▋ | 583 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| Go | 2 | ▋ | 584 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 316 | #38 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▋ | 244 | #51 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | Dart | 2 | ▋ | 216 | #63 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |

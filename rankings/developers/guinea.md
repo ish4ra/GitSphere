@@ -812,10 +812,10 @@
 | 178 | [&#64;MFoula&#95;LY](https://github.com/pathtoscience) <sub>&#64;pathtoscience</sub> | **1** | 11 | <sub>Guinea</sub> |
 | 179 | [Sonia NGOMO](https://github.com/Soniangomo) <sub>&#64;Soniangomo</sub> | **1** | 11 | <sub>MALABO- EQUATORIAL GUINEA</sub> |
 | 180 | [Boubacar SIDIBE](https://github.com/BOUBACARSI) <sub>&#64;BOUBACARSI</sub> | **1** | 10 | <sub>Conakry</sub> |
-| 181 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **1** | 10 | <sub>Guinée, Conakry - Kountia</sub> |
-| 182 | [Amadou Tidiane Ly](https://github.com/Amadou-ly) <sub>&#64;Amadou-ly</sub> | **1** | 9 | <sub>Conakry, Guinée</sub> |
-| 183 | [Abdoul Gadiry Barry](https://github.com/GadSnow) <sub>&#64;GadSnow</sub> | **1** | 9 | <sub>Guinea</sub> |
-| 184 | [Ibrahima Sory Soumah](https://github.com/ibra-2S) <sub>&#64;ibra-2S</sub> | **1** | 9 | <sub>Conakry-Guinée</sub> |
+| 181 | [Ibrahima Sory Soumah](https://github.com/ibra-2S) <sub>&#64;ibra-2S</sub> | **1** | 10 | <sub>Conakry-Guinée</sub> |
+| 182 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **1** | 10 | <sub>Guinée, Conakry - Kountia</sub> |
+| 183 | [Amadou Tidiane Ly](https://github.com/Amadou-ly) <sub>&#64;Amadou-ly</sub> | **1** | 9 | <sub>Conakry, Guinée</sub> |
+| 184 | [Abdoul Gadiry Barry](https://github.com/GadSnow) <sub>&#64;GadSnow</sub> | **1** | 9 | <sub>Guinea</sub> |
 | 185 | [KONATE Moussa](https://github.com/konatem-mk9) <sub>&#64;konatem-mk9</sub> | **1** | 9 | <sub>CONAKRY</sub> |
 | 186 | [Amadou Doumbouya](https://github.com/amadou11doumbouya10-lgtm) <sub>&#64;amadou11doumbouya10-lgtm</sub> | **1** | 8 | <sub>Guinée. Conakry</sub> |
 | 187 | [Hamda Dabo](https://github.com/Dabohamda) <sub>&#64;Dabohamda</sub> | **1** | 8 | <sub>Conakry, Guinea</sub> |
@@ -958,8 +958,8 @@
 | 316 | [woudry](https://github.com/woudryaboubacar) <sub>&#64;woudryaboubacar</sub> | **0** | 13 | <sub>guinee</sub> |
 | 317 | [Amadou Diarra](https://github.com/Ahmadou1714) <sub>&#64;Ahmadou1714</sub> | **0** | 12 | <sub>Conakry</sub> |
 | 318 | [SOULEYMANE DIALLO](https://github.com/diallo2026) <sub>&#64;diallo2026</sub> | **0** | 12 | <sub>GUINEE</sub> |
-| 319 | [Barry](https://github.com/AmirMisra) <sub>&#64;AmirMisra</sub> | **0** | 11 | <sub>Guinea</sub> |
-| 320 | [Abdoulayebahdev](https://github.com/Abdoulayebahdev) <sub>&#64;Abdoulayebahdev</sub> | **0** | 10 | <sub>Conakry</sub> |
+| 319 | [Abdoulayebahdev](https://github.com/Abdoulayebahdev) <sub>&#64;Abdoulayebahdev</sub> | **0** | 11 | <sub>Conakry</sub> |
+| 320 | [Barry](https://github.com/AmirMisra) <sub>&#64;AmirMisra</sub> | **0** | 11 | <sub>Guinea</sub> |
 | 321 | [MhdBalde](https://github.com/Balday2) <sub>&#64;Balday2</sub> | **0** | 10 | <sub>Guinea</sub> |
 | 322 | [Oumou](https://github.com/cocci123) <sub>&#64;cocci123</sub> | **0** | 8 | <sub>Conakry</sub> |
 | 323 | [forgetfulniget](https://github.com/forgetfulniget) <sub>&#64;forgetfulniget</sub> | **0** | 8 | <sub>Guinea (GN)</sub> |

@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMaster-Pro"><b>devlive-community/DockMaster-Pro</b></a><br><sub>DockMaster Pro is a macOS Dock bar enhancement tool, aiming to upgrade the native Dock from an &quot;application launcher&quot; t…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/velokey-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/velokey-ai/awesome-seedance-2.5-prompts"><b>velokey-ai/awesome-seedance-2.5-prompts</b></a><br><sub>🎬 Curated Seedance 2.5 video prompts with preview frames — auto-generated README, EN/中文</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Clean-PHP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Clean-PHP/CleanPHP"><b>Clean-PHP/CleanPHP</b></a><br><sub>CleanPHP，快速安全的开发框架。</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/devlive-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devlive-community/DockMaster-Pro"><b>devlive-community/DockMaster-Pro</b></a><br><sub>DockMaster Pro is a macOS Dock bar enhancement tool, aiming to upgrade the native Dock from an &quot;application launcher&quot; t…</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -740,13 +740,13 @@
 | Rust | 5 | █▏ | 2.5k | #2 <a href="https://github.com/FullAgent/fulling">FullAgent/fulling</a> |
 | Go | 5 | █▏ | 897 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
 | C | 3 | ▊ | 16 | #61 <a href="https://github.com/zhuhai-and/LV9AndroidWatch">zhuhai-and/LV9AndroidWatch</a> |
-| PHP | 3 | ▊ | 11 | #67 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
+| PHP | 3 | ▊ | 11 | #68 <a href="https://github.com/Clean-PHP/CleanPHP">Clean-PHP/CleanPHP</a> |
 | C++ | 2 | ▌ | 467 | #10 <a href="https://github.com/NLPOptimize/flash-tokenizer">NLPOptimize/flash-tokenizer</a> |
 | Vim Script | 2 | ▌ | 344 | #17 <a href="https://github.com/neoclide/vim-jsx-improve">neoclide/vim-jsx-improve</a> |
 | Vue | 2 | ▌ | 304 | #30 <a href="https://github.com/devlive-community/view-shadcn-ui">devlive-community/view-shadcn-ui</a> |
 | Kotlin | 1 | ▎ | 24 | #50 <a href="https://github.com/Vpay-Collection/vpay-android">Vpay-Collection/vpay-android</a> |
 | Shell | 1 | ▎ | 10 | #57 <a href="https://github.com/mannheim-network/spacex-script">mannheim-network/spacex-script</a> |
-| HTML | 1 | ▎ | 5 | #68 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
+| HTML | 1 | ▎ | 6 | #66 <a href="https://github.com/devlive-community/DockMaster-Pro">devlive-community/DockMaster-Pro</a> |
 | Dockerfile | 1 | ▎ | 3 | #83 <a href="https://github.com/xfiretrace/stap-container">xfiretrace/stap-container</a> |
 | PowerShell | 1 | ▎ | 3 | #77 <a href="https://github.com/The-Scales-of-Themis/Claude-Niang">The-Scales-of-Themis/Claude-Niang</a> |
 | Solidity | 1 | ▎ | 2 | #98 <a href="https://github.com/WeDAOLabs/osairo-contracts-protocol">WeDAOLabs/osairo-contracts-protocol</a> |

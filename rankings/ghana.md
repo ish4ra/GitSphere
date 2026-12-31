@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/EtornamVpnFlutter"><b>iamEtornam/EtornamVpnFlutter</b></a><br><sub>A UI implementation of a VPN app in Flutter</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">52</td>
 <td>Dart</td>
 </tr>

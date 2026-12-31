@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
 <td align="right"><b>501</b></td>
-<td align="right">50</td>
+<td align="right">49</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
 <td align="right"><b>450</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>Kotlin</td>
 </tr>
 <tr>

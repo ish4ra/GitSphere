@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/mojtaba-arvin"><img src="https://avatars.githubusercontent.com/u/6056661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mojtaba-arvin"><b>Mojtaba Arvin</b></a><br><sub>&#64;mojtaba-arvin · 14 followers</sub></td>
+<td><a href="https://github.com/mojtaba-arvin"><img src="https://avatars.githubusercontent.com/u/6056661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mojtaba-arvin"><b>Mojtaba Arvin</b></a><br><sub>&#64;mojtaba-arvin · 16 followers</sub></td>
 <td align="right"><b>41,996</b></td>
 <td align="right">23,247</td>
 <td align="right">8,797</td>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 132 followers</sub></td>
+<td><a href="https://github.com/sanjeed5"><img src="https://avatars.githubusercontent.com/u/40694326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjeed5"><b>Sanjeed</b></a><br><sub>&#64;sanjeed5 · 133 followers</sub></td>
 <td align="right"><b>481</b></td>
 <td align="right">328</td>
 <td align="right">83</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 156 followers</sub></td>
+<td><a href="https://github.com/truthofmatthew"><img src="https://avatars.githubusercontent.com/u/3770570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truthofmatthew"><b>Matthew Truth</b></a><br><sub>&#64;truthofmatthew · 157 followers</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">301</td>
 <td align="right">48</td>
@@ -1053,7 +1053,7 @@
 | 217 | [Homauon](https://github.com/Homauon1992) <sub>&#64;Homauon1992</sub> | **116** | 94 | 0 | 0 | 0 |
 | 218 | [Mohammed Al kharusi](https://github.com/mokrosi) <sub>&#64;mokrosi</sub> | **114** | 102 | 2 | 0 | 1 |
 | 219 | [Mohammed](https://github.com/UncCodes) <sub>&#64;UncCodes</sub> | **114** | 81 | 23 | 0 | 8 |
-| 220 | [SultanBuilds](https://github.com/SultanMuqimi) <sub>&#64;SultanMuqimi</sub> | **109** | 70 | 12 | 2 | 1 |
+| 220 | [SultanBuilds](https://github.com/SultanMuqimi) <sub>&#64;SultanMuqimi</sub> | **114** | 75 | 12 | 2 | 1 |
 | 221 | [Omair Al Nasseri](https://github.com/PiouV2) <sub>&#64;PiouV2</sub> | **106** | 100 | 3 | 0 | 0 |
 | 222 | [Mayank Sanghi](https://github.com/mdsanghi) <sub>&#64;mdsanghi</sub> | **105** | 88 | 10 | 0 | 0 |
 | 223 | [smartboy223](https://github.com/smartboy223) <sub>&#64;smartboy223</sub> | **105** | 87 | 1 | 0 | 0 |
@@ -1808,7 +1808,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 1,398 of 1,398 discovered developers (0 awaiting measurement).
+- **Measured:** 1,397 of 1,397 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 22 Dec 2026.

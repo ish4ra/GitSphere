@@ -743,10 +743,10 @@
 | 109 | [YUSI](https://github.com/yusi-wr) <sub>&#64;yusi-wr</sub> | **5** | 5 | <sub>Africa/Mauritania</sub> |
 | 110 | [Fatimata Abdarrahmane Dia](https://github.com/fatimata-ad) <sub>&#64;fatimata-ad</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
 | 111 | [Mohamed Jiyed](https://github.com/NejmiSidaty) <sub>&#64;NejmiSidaty</sub> | **5** | 4 | <sub>Nouakchott, Mauritania</sub> |
-| 112 | [Dheib&#95;dhmn](https://github.com/dheib5520) <sub>&#64;dheib5520</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
-| 113 | [Fetouh Sadegh](https://github.com/fetouh-sadegh) <sub>&#64;fetouh-sadegh</sub> | **5** | 3 | <sub>Nouakchott, Mauritania</sub> |
-| 114 | [Mohamed Saleck LEBCHIR](https://github.com/medSaleckLebchir) <sub>&#64;medSaleckLebchir</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
-| 115 | [Ahmed Elkory](https://github.com/ahmed-elkory) <sub>&#64;ahmed-elkory</sub> | **5** | 2 | <sub>Mauritania</sub> |
+| 112 | [Ahmed Elkory](https://github.com/ahmed-elkory) <sub>&#64;ahmed-elkory</sub> | **5** | 3 | <sub>Mauritania</sub> |
+| 113 | [Dheib&#95;dhmn](https://github.com/dheib5520) <sub>&#64;dheib5520</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
+| 114 | [Fetouh Sadegh](https://github.com/fetouh-sadegh) <sub>&#64;fetouh-sadegh</sub> | **5** | 3 | <sub>Nouakchott, Mauritania</sub> |
+| 115 | [Mohamed Saleck LEBCHIR](https://github.com/medSaleckLebchir) <sub>&#64;medSaleckLebchir</sub> | **5** | 3 | <sub>Nouakchott-Mauritania</sub> |
 | 116 | [Exotev Technologies](https://github.com/exotev) <sub>&#64;exotev</sub> | **5** | 2 | <sub>Nouakchott, Mauritania</sub> |
 | 117 | [Eminoullah Hawbett](https://github.com/eminoullahh) <sub>&#64;eminoullahh</sub> | **5** | 1 | <sub>Mauritania</sub> |
 | 118 | [A La Une - Rapideinfo - Infos Mauritani…](https://github.com/Rapideinfo-Mauritanie) <sub>&#64;Rapideinfo-Mauritanie</sub> | **5** | 1 | <sub>Mauritania</sub> |

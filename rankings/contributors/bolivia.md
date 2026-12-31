@@ -629,21 +629,21 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/tokidev-ai"><img src="https://avatars.githubusercontent.com/u/11529293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokidev-ai"><b>Rodrigo Torrico Del Castillo</b></a><br><sub>&#64;tokidev-ai · 31 followers</sub></td>
+<td align="right"><b>680</b></td>
+<td align="right">227</td>
+<td align="right">19</td>
+<td align="right">3</td>
+<td align="right">397</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/JoseluisLarrazabal"><img src="https://avatars.githubusercontent.com/u/85033059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseluisLarrazabal"><b>Jose Luis Larrazabal</b></a><br><sub>&#64;JoseluisLarrazabal · 0 followers</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">394</td>
 <td align="right">271</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/tokidev-ai"><img src="https://avatars.githubusercontent.com/u/11529293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokidev-ai"><b>Rodrigo Torrico Del Castillo</b></a><br><sub>&#64;tokidev-ai · 31 followers</sub></td>
-<td align="right"><b>672</b></td>
-<td align="right">220</td>
-<td align="right">19</td>
-<td align="right">3</td>
-<td align="right">397</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -863,15 +863,6 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/guiiyanxD"><img src="https://avatars.githubusercontent.com/u/31517710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guiiyanxD"><b>Williams W. Alvarez Zabala</b></a><br><sub>&#64;guiiyanxD · 3 followers</sub></td>
-<td align="right"><b>562</b></td>
-<td align="right">534</td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/odvprogra"><img src="https://avatars.githubusercontent.com/u/198362621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odvprogra"><b>Oscar Valle</b></a><br><sub>&#64;odvprogra · 1 followers</sub></td>
 <td align="right"><b>561</b></td>
 <td align="right">378</td>
@@ -880,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/ManuelElias1999"><img src="https://avatars.githubusercontent.com/u/64552997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManuelElias1999"><b>Juan Manuel Elias Soria</b></a><br><sub>&#64;ManuelElias1999 · 11 followers</sub></td>
 <td align="right"><b>560</b></td>
 <td align="right">520</td>
@@ -889,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/franco148"><img src="https://avatars.githubusercontent.com/u/10811329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franco148"><b>Franco Arratia Lopez</b></a><br><sub>&#64;franco148 · 13 followers</sub></td>
 <td align="right"><b>557</b></td>
 <td align="right">554</td>
@@ -898,7 +889,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/brada-hub"><img src="https://avatars.githubusercontent.com/u/186746497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brada-hub"><b>Brayan David Padilla Siles</b></a><br><sub>&#64;brada-hub · 0 followers</sub></td>
 <td align="right"><b>553</b></td>
 <td align="right">528</td>
@@ -907,13 +898,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/alvarosiles"><img src="https://avatars.githubusercontent.com/u/242724234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles"><b>Alvaro Siles</b></a><br><sub>&#64;alvarosiles · 0 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">499</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/guiiyanxD"><img src="https://avatars.githubusercontent.com/u/31517710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guiiyanxD"><b>Williams W. Alvarez Zabala</b></a><br><sub>&#64;guiiyanxD · 3 followers</sub></td>
+<td align="right"><b>544</b></td>
+<td align="right">516</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1908,7 +1908,7 @@
 | 🥈 | [Arnold Gandarillas Castillo](https://github.com/arkgast) <sub>&#64;arkgast</sub> | **771** | #4 |
 | 🥉 | [LuisRocha](https://github.com/Luiss2080) <sub>&#64;Luiss2080</sub> | **641** | #2 |
 | 4 | [TeroRERO](https://github.com/terorero) <sub>&#64;terorero</sub> | **412** | #116 |
-| 5 | [Rodrigo Torrico Del Castillo](https://github.com/tokidev-ai) <sub>&#64;tokidev-ai</sub> | **397** | #69 |
+| 5 | [Rodrigo Torrico Del Castillo](https://github.com/tokidev-ai) <sub>&#64;tokidev-ai</sub> | **397** | #68 |
 | 6 | [Moises Cisneros](https://github.com/moises-cisneros) <sub>&#64;moises-cisneros</sub> | **357** | #18 |
 | 7 | [Nicolas Mejia](https://github.com/nema1502) <sub>&#64;nema1502</sub> | **336** | #8 |
 | 8 | [Douglas Rojas](https://github.com/dougc95) <sub>&#64;dougc95</sub> | **213** | #44 |

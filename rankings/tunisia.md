@@ -206,22 +206,22 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/salvia-kit"><b>salvia-kit/salvia-kit</b></a><br><sub>Provides 10 Free Beautiful dashboard templates built with Tailwind CSS for React, Next.js, Svelte, Solid, Angular, Vue…</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">44</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_zoom_drawer"><b>medyas/flutter&#95;zoom&#95;drawer</b></a><br><sub>A Flutter package with custom implementation of Drawer</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">105</td>
 <td>Dart</td>
 </tr>
 <tr>
+<td align="right">28</td>
+<td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/salvia-kit"><b>salvia-kit/salvia-kit</b></a><br><sub>Provides 10 Free Beautiful dashboard templates built with Tailwind CSS for React, Next.js, Svelte, Solid, Angular, Vue…</sub></td>
+<td align="right"><b>471</b></td>
+<td align="right">44</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">29</td>
 <td><img src="https://github.com/Loukious.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Loukious/StreamLabsTikTokStreamKeyGenerator"><b>Loukious/StreamLabsTikTokStreamKeyGenerator</b></a><br><sub>TikTok Live Stream Key Generator for OBS Studio using Streamlabs API</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
@@ -740,7 +740,7 @@
 | Kotlin | 6 | ███▍ | 5.8k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Java | 6 | ███▍ | 2.8k | #14 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
 | PHP | 6 | ███▍ | 1.6k | #33 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
-| Dart | 6 | ███▍ | 1.3k | #28 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
+| Dart | 6 | ███▍ | 1.3k | #27 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | No language detected | 4 | ██▎ | 1.2k | #15 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #47 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #72 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |

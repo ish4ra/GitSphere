@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/andyabih.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andyabih/laravel-to-uml"><b>andyabih/laravel-to-uml</b></a><br><sub>Automagically generate UML diagrams of your Laravel code.</sub></td>
 <td align="right"><b>157</b></td>
-<td align="right">17</td>
+<td align="right">16</td>
 <td>PHP</td>
 </tr>
 <tr>

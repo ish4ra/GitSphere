@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>

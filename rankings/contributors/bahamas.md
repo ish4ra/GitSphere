@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 72 followers</sub></td>
+<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 73 followers</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">279</td>
 <td align="right">3</td>

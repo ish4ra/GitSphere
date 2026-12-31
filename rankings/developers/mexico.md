@@ -732,20 +732,20 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [humbertojaimes](https://github.com/humbertojaimes) <sub>&#64;humbertojaimes</sub> | **296** | 118 | <sub>Mexico City</sub> |
-| 102 | [Amin Espinoza](https://github.com/aminespinoza) <sub>&#64;aminespinoza</sub> | **293** | 50 | <sub>México City</sub> |
-| 103 | [Elizabeth Villalejos](https://github.com/misselliev) <sub>&#64;misselliev</sub> | **292** | 161 | <sub>Mexico</sub> |
-| 104 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **291** | 104 | <sub>Tijuana, Mexico</sub> |
+| 101 | [humbertojaimes](https://github.com/humbertojaimes) <sub>&#64;humbertojaimes</sub> | **297** | 118 | <sub>Mexico City</sub> |
+| 102 | [Abimael Martell](https://github.com/abimaelmartell) <sub>&#64;abimaelmartell</sub> | **293** | 104 | <sub>Tijuana, Mexico</sub> |
+| 103 | [Amin Espinoza](https://github.com/aminespinoza) <sub>&#64;aminespinoza</sub> | **293** | 50 | <sub>México City</sub> |
+| 104 | [Elizabeth Villalejos](https://github.com/misselliev) <sub>&#64;misselliev</sub> | **292** | 161 | <sub>Mexico</sub> |
 | 105 | [Jocelyn Velarde](https://github.com/JocelynVelarde) <sub>&#64;JocelynVelarde</sub> | **290** | 125 | <sub>Mexico</sub> |
 | 106 | [Adán Miguel Sánchez Albert](https://github.com/asanchezalbert) <sub>&#64;asanchezalbert</sub> | **290** | 7 | <sub>Ciudad de México</sub> |
 | 107 | [Santiago Chio Benavides](https://github.com/schiob) <sub>&#64;schiob</sub> | **288** | 49 | <sub>México</sub> |
 | 108 | [Erik Guerrero Bravo](https://github.com/erikGuerreroBravo) <sub>&#64;erikGuerreroBravo</sub> | **286** | 67 | <sub>Tula de Allende Hidalgo.</sub> |
 | 109 | [Gareth Paul Jones (GPJ)](https://github.com/garethpaul) <sub>&#64;garethpaul</sub> | **285** | 248 | <sub>Marin, California</sub> |
 | 110 | [Héctor Iván Patricio Moreno](https://github.com/hectorip) <sub>&#64;hectorip</sub> | **283** | 391 | <sub>Mexico City</sub> |
-| 111 | [Joel Humberto Gómez Paredes](https://github.com/dezkareid) <sub>&#64;dezkareid</sub> | **282** | 174 | <sub>México</sub> |
-| 112 | [Mario Alberto Chávez](https://github.com/mariochavez) <sub>&#64;mariochavez</sub> | **276** | 194 | <sub>Colima, Mexico</sub> |
+| 111 | [Joel Humberto Gómez Paredes](https://github.com/dezkareid) <sub>&#64;dezkareid</sub> | **281** | 174 | <sub>México</sub> |
+| 112 | [Mario Alberto Chávez](https://github.com/mariochavez) <sub>&#64;mariochavez</sub> | **274** | 194 | <sub>Colima, Mexico</sub> |
 | 113 | [David Padilla](https://github.com/dabit) <sub>&#64;dabit</sub> | **273** | 121 | <sub>Colima, Mexico</sub> |
-| 114 | [Ed Roberto Brizuela](https://github.com/eggr7) <sub>&#64;eggr7</sub> | **272** | 44 | <sub>México</sub> |
+| 114 | [Ed Roberto Brizuela](https://github.com/eggr7) <sub>&#64;eggr7</sub> | **273** | 44 | <sub>México</sub> |
 | 115 | [Ricardo Mirón](https://github.com/ricardomiron) <sub>&#64;ricardomiron</sub> | **271** | 96 | <sub>Mexico</sub> |
 | 116 | [montoyita](https://github.com/montoyaguzman) <sub>&#64;montoyaguzman</sub> | **270** | 104 | <sub>CDMX</sub> |
 | 117 | [Germán Santos](https://github.com/crashbit) <sub>&#64;crashbit</sub> | **268** | 110 | <sub>CDMX</sub> |

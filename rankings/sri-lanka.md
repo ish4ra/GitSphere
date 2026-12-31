@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/menukaonline.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menukaonline/goindex-extended"><b>menukaonline/goindex-extended</b></a><br><sub>A Google Drive Index, which has a lot of extra features, running on Cloudflare Workers.</sub></td>
 <td align="right"><b>493</b></td>
-<td align="right">259</td>
+<td align="right">260</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/truethari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truethari/reactfolio"><b>truethari/reactfolio</b></a><br><sub>Reactfolio is a sleek and responsive personal portfolio template built using React, perfect for showcasing your work an…</sub></td>
 <td align="right"><b>485</b></td>
-<td align="right">314</td>
+<td align="right">313</td>
 <td>JavaScript</td>
 </tr>
 <tr>

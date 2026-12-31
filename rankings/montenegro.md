@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">27</td>
+<td align="right"><b>159</b></td>
+<td align="right">29</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Haskell | 2 | ▊ | 86 | #84 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
 | HTML | 1 | ▍ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
-| Swift | 1 | ▍ | 157 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| Swift | 1 | ▍ | 159 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
 | No language detected | 1 | ▍ | 133 | #34 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▍ | 100 | #45 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Lua | 1 | ▍ | 72 | #54 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |

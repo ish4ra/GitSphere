@@ -872,9 +872,9 @@
 | 238 | [Jean Marcelin Beaubrun](https://github.com/jmarcelinbeaubrun) <sub>&#64;jmarcelinbeaubrun</sub> | **2** | 5 | <sub>Port-au-Prince</sub> |
 | 239 | [M. H. Jeanty](https://github.com/mhj3) <sub>&#64;mhj3</sub> | **2** | 5 | <sub>Haiti</sub> |
 | 240 | [Stevengo Jean Louis](https://github.com/StevengoJeanlouis) <sub>&#64;StevengoJeanlouis</sub> | **2** | 5 | <sub>Cap Haïtien, Haïti</sub> |
-| 241 | [Antoine Josue Remy](https://github.com/AJRGeek280) <sub>&#64;AJRGeek280</sub> | **2** | 4 | <sub>Haiti</sub> |
-| 242 | [Bernst G. Nestor](https://github.com/nesty007) <sub>&#64;nesty007</sub> | **2** | 4 | <sub>#4, Rue Rosa, Canapevert, Port-…</sub> |
-| 243 | [True Dawrin](https://github.com/truedawrin) <sub>&#64;truedawrin</sub> | **2** | 4 | <sub>Haiti</sub> |
+| 241 | [Dawrin](https://github.com/truedawrin) <sub>&#64;truedawrin</sub> | **2** | 5 | <sub>Haiti</sub> |
+| 242 | [Antoine Josue Remy](https://github.com/AJRGeek280) <sub>&#64;AJRGeek280</sub> | **2** | 4 | <sub>Haiti</sub> |
+| 243 | [Bernst G. Nestor](https://github.com/nesty007) <sub>&#64;nesty007</sub> | **2** | 4 | <sub>#4, Rue Rosa, Canapevert, Port-…</sub> |
 | 244 | [Benoit Boris Samuel](https://github.com/BorisSamuel) <sub>&#64;BorisSamuel</sub> | **2** | 3 | <sub>Port-au-Prince, Haiti</sub> |
 | 245 | [elllephant](https://github.com/elllephant-code) <sub>&#64;elllephant-code</sub> | **2** | 3 | <sub>Haiti</sub> |
 | 246 | [HaitiBrand](https://github.com/haitibrand-co) <sub>&#64;haitibrand-co</sub> | **2** | 3 | <sub>Haiti</sub> |

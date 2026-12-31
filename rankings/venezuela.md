@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Mdx2025.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mdx2025/prisma-render"><b>Mdx2025/prisma-render</b></a></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/gabrielbaute.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabrielbaute/spotify-saver"><b>gabrielbaute/spotify-saver</b></a><br><sub>Download your Spotify albums from YoutubeMusic to your JellyFin music library.</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>

@@ -838,10 +838,10 @@
 | 204 | [Brayan Ayala](https://github.com/Bryan-0) <sub>&#64;Bryan-0</sub> | **11** | 50 | <sub>Honduras</sub> |
 | 205 | [Luis&#95;Estrada](https://github.com/Luis-Estrada) <sub>&#64;Luis-Estrada</sub> | **11** | 45 | <sub>Honduras</sub> |
 | 206 | [Fabian1](https://github.com/fabianlanza) <sub>&#64;fabianlanza</sub> | **11** | 42 | <sub>Honduras</sub> |
-| 207 | [Krister Chavez](https://github.com/KristerCh65) <sub>&#64;KristerCh65</sub> | **11** | 35 | <sub>SPS, Honduras</sub> |
+| 207 | [Krister Chavez](https://github.com/KristerCh65) <sub>&#64;KristerCh65</sub> | **11** | 37 | <sub>SPS, Honduras</sub> |
 | 208 | [Josué Rodríguez](https://github.com/jdrodriguezh) <sub>&#64;jdrodriguezh</sub> | **11** | 34 | <sub>Tegucigalpa, Honduras</sub> |
-| 209 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **11** | 33 | <sub>Tegucigalpa, Honduras</sub> |
-| 210 | [Luis](https://github.com/Luuiskame) <sub>&#64;Luuiskame</sub> | **11** | 33 | <sub>Honduras</sub> |
+| 209 | [Luis](https://github.com/Luuiskame) <sub>&#64;Luuiskame</sub> | **11** | 34 | <sub>Honduras</sub> |
+| 210 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **11** | 33 | <sub>Tegucigalpa, Honduras</sub> |
 | 211 | [Alex Omar Fernandez Lorenzo](https://github.com/lexfernandez) <sub>&#64;lexfernandez</sub> | **11** | 28 | <sub>San Pedro Sula, Honduras.</sub> |
 | 212 | [Luis Martinez](https://github.com/LKezHn) <sub>&#64;LKezHn</sub> | **11** | 23 | <sub>Tegucigalpa, Honduras</sub> |
 | 213 | [Fernando Irias Escher](https://github.com/FernandoEscher) <sub>&#64;FernandoEscher</sub> | **11** | 21 | <sub>Tegucigalpa, Honduras</sub> |
@@ -902,9 +902,9 @@
 | 260 | [Claudio Vasquez](https://github.com/crafael23) <sub>&#64;crafael23</sub> | **9** | 47 | <sub>San Pedro Sula, Honduras</sub> |
 | 261 | [César Morgan](https://github.com/TheXDS) <sub>&#64;TheXDS</sub> | **9** | 41 | <sub>Honduras</sub> |
 | 262 | [Marco Tulio Ruiz](https://github.com/ismarcotulio) <sub>&#64;ismarcotulio</sub> | **9** | 38 | <sub>Honduras</sub> |
-| 263 | [Kevin Pinzón](https://github.com/kevinPinzon) <sub>&#64;kevinPinzon</sub> | **9** | 35 | <sub>Honduras</sub> |
-| 264 | [Brendan Malloy](https://github.com/MalloyTheDev) <sub>&#64;MalloyTheDev</sub> | **9** | 35 | <sub>Virgina</sub> |
-| 265 | [Sonia D. Villeda](https://github.com/sovilleda07) <sub>&#64;sovilleda07</sub> | **9** | 34 | <sub>Honduras</sub> |
+| 263 | [Sonia D. Villeda](https://github.com/sovilleda07) <sub>&#64;sovilleda07</sub> | **9** | 36 | <sub>Honduras</sub> |
+| 264 | [Kevin Pinzón](https://github.com/kevinPinzon) <sub>&#64;kevinPinzon</sub> | **9** | 35 | <sub>Honduras</sub> |
+| 265 | [Brendan Malloy](https://github.com/MalloyTheDev) <sub>&#64;MalloyTheDev</sub> | **9** | 35 | <sub>Virgina</sub> |
 | 266 | [Darwin Medina](https://github.com/JoxieMedina) <sub>&#64;JoxieMedina</sub> | **9** | 29 | <sub>Honduras</sub> |
 | 267 | [Juan Isaula](https://github.com/J-Isaula) <sub>&#64;J-Isaula</sub> | **9** | 26 | <sub>Honduras</sub> |
 | 268 | [Herson](https://github.com/HersonHN) <sub>&#64;HersonHN</sub> | **9** | 25 | <sub>Honduras</sub> |

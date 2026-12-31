@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;61k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;61k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
 
 </div>
 
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/evolutionSimulator"><b>adityathebe/evolutionSimulator</b></a><br><sub>Evolution Simulator with Box2D</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">17</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/Bishalsarang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bishalsarang/Leetcode-Questions-Scraper"><b>Bishalsarang/Leetcode-Questions-Scraper</b></a><br><sub>Scrape Algorithm Questions from leetcode and generate html and epub file</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">47</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/evolutionSimulator"><b>adityathebe/evolutionSimulator</b></a><br><sub>Evolution Simulator with Box2D</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">17</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">99</td>

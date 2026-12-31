@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Meterpreter-Scripts"><b>darkoperator/Meterpreter-Scripts</b></a><br><sub>Meterpreter Scripts that I&#39;m working on</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">54</td>
+<td>Ruby</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/Sparragus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sparragus/platzi-badges"><b>Sparragus/platzi-badges</b></a><br><sub>Código del proyecto del Curso de React.js de Platzi</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">327</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/darkoperator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkoperator/Meterpreter-Scripts"><b>darkoperator/Meterpreter-Scripts</b></a><br><sub>Meterpreter Scripts that I&#39;m working on</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">54</td>
-<td>Ruby</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -741,7 +741,7 @@
 | Rust | 4 | ██ | 477 | #34 <a href="https://github.com/shawntabrizi/substrate-collectables-workshop">shawntabrizi/substrate-collectables-wor…</a> |
 | HTML | 3 | █▌ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
 | TypeScript | 3 | █▌ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
-| Ruby | 3 | █▌ | 754 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
+| Ruby | 3 | █▌ | 755 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
 | PHP | 3 | █▌ | 309 | #40 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
 | CoffeeScript | 2 | █ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
 | Jupyter Notebook | 2 | █ | 207 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |

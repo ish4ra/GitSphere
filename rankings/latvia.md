@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/kube-mods.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kube-mods/kubejs"><b>kube-mods/kubejs</b></a></td>
 <td align="right"><b>486</b></td>
-<td align="right">136</td>
+<td align="right">139</td>
 <td>Java</td>
 </tr>
 <tr>

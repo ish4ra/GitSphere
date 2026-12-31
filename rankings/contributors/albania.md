@@ -117,10 +117,10 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Orest-Z"><img src="https://avatars.githubusercontent.com/u/200836342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orest-Z"><b>Orest</b></a><br><sub>&#64;Orest-Z · 20 followers</sub></td>
-<td align="right"><b>1,789</b></td>
-<td align="right">1,691</td>
-<td align="right">58</td>
-<td align="right">3</td>
+<td align="right"><b>1,782</b></td>
+<td align="right">1,683</td>
+<td align="right">59</td>
+<td align="right">4</td>
 <td align="right">21</td>
 </tr>
 <tr>
@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri · 768 followers</sub></td>
+<td><a href="https://github.com/deniscerri"><img src="https://avatars.githubusercontent.com/u/64997243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deniscerri"><b>Denis Çerri</b></a><br><sub>&#64;deniscerri · 769 followers</sub></td>
 <td align="right"><b>595</b></td>
 <td align="right">575</td>
 <td align="right">8</td>
@@ -395,15 +395,6 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/mateokadiu"><img src="https://avatars.githubusercontent.com/u/63619143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateokadiu"><b>Mateo Kadiu</b></a><br><sub>&#64;mateokadiu · 3 followers</sub></td>
-<td align="right"><b>588</b></td>
-<td align="right">565</td>
-<td align="right">10</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/tarikcaykara"><img src="https://avatars.githubusercontent.com/u/47057914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarikcaykara"><b>Tarik Caykara</b></a><br><sub>&#64;tarikcaykara · 5 followers</sub></td>
 <td align="right"><b>583</b></td>
 <td align="right">246</td>
@@ -412,13 +403,22 @@
 <td align="right">147</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see · 154 followers</sub></td>
 <td align="right"><b>582</b></td>
 <td align="right">342</td>
 <td align="right">125</td>
 <td align="right">10</td>
 <td align="right">57</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/mateokadiu"><img src="https://avatars.githubusercontent.com/u/63619143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateokadiu"><b>Mateo Kadiu</b></a><br><sub>&#64;mateokadiu · 3 followers</sub></td>
+<td align="right"><b>581</b></td>
+<td align="right">560</td>
+<td align="right">8</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -943,7 +943,7 @@
 | 107 | [Enkeljon Gjeta](https://github.com/Ioni12) <sub>&#64;Ioni12</sub> | **217** | 186 | 8 | 0 | 0 |
 | 108 | [Erjon Fida](https://github.com/ErjonFida) <sub>&#64;ErjonFida</sub> | **214** | 176 | 31 | 0 | 0 |
 | 109 | [Frenkli PALUKU](https://github.com/FRENKLIP) <sub>&#64;FRENKLIP</sub> | **211** | 202 | 0 | 0 | 0 |
-| 110 | [Arbri](https://github.com/yxngrbree) <sub>&#64;yxngrbree</sub> | **209** | 202 | 0 | 0 | 0 |
+| 110 | [Arbri](https://github.com/yxngrbree) <sub>&#64;yxngrbree</sub> | **207** | 200 | 0 | 0 | 0 |
 | 111 | [Bjorni Tare](https://github.com/btare99) <sub>&#64;btare99</sub> | **201** | 193 | 0 | 0 | 0 |
 | 112 | [Devis Hila](https://github.com/Devvzz) <sub>&#64;Devvzz</sub> | **195** | 190 | 0 | 0 | 0 |
 | 113 | [Ledian Leka](https://github.com/Ledian63S) <sub>&#64;Ledian63S</sub> | **194** | 167 | 15 | 0 | 1 |
@@ -1870,7 +1870,7 @@
 | 5 | [Arber Zylyftari](https://github.com/arberzylyftari) <sub>&#64;arberzylyftari</sub> | **217** | #18 |
 | 6 | [Maruf Sharifi](https://github.com/marufsharifi) <sub>&#64;marufsharifi</sub> | **211** | #69 |
 | 7 | [Romarjo Balukja](https://github.com/rbalukja15) <sub>&#64;rbalukja15</sub> | **206** | #26 |
-| 8 | [Tarik Caykara](https://github.com/tarikcaykara) <sub>&#64;tarikcaykara</sub> | **182** | #43 |
+| 8 | [Tarik Caykara](https://github.com/tarikcaykara) <sub>&#64;tarikcaykara</sub> | **182** | #42 |
 | 9 | [Arbri Hamzallari](https://github.com/ArbriHamzallari) <sub>&#64;ArbriHamzallari</sub> | **173** | #40 |
 | 10 | [Rodrig Naska](https://github.com/rod-naska) <sub>&#64;rod-naska</sub> | **138** | #28 |
 
@@ -1903,7 +1903,7 @@
 | 🥈 | [Romarjo Balukja](https://github.com/rbalukja15) <sub>&#64;rbalukja15</sub> | **194** | #26 |
 | 🥉 | [Haredin](https://github.com/hgjoni20) <sub>&#64;hgjoni20</sub> | **152** | #38 |
 | 4 | [Elson](https://github.com/ElsonM) <sub>&#64;ElsonM</sub> | **150** | #79 |
-| 5 | [Tarik Caykara](https://github.com/tarikcaykara) <sub>&#64;tarikcaykara</sub> | **147** | #43 |
+| 5 | [Tarik Caykara](https://github.com/tarikcaykara) <sub>&#64;tarikcaykara</sub> | **147** | #42 |
 | 6 | [Klesti Selimaj](https://github.com/selimaj-dev) <sub>&#64;selimaj-dev</sub> | **123** | #6 |
 | 7 | [Enes Bala](https://github.com/enesbala5) <sub>&#64;enesbala5</sub> | **86** | #15 |
 | 8 | [MateosXhukellari](https://github.com/MateosXhukellari) <sub>&#64;MateosXhukellari</sub> | **70** | #66 |

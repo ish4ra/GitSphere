@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/akurgat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akurgat/automating-technical-analysis"><b>akurgat/automating-technical-analysis</b></a><br><sub>Using data analytics alongside popular trading strategies and indicators, to identify best trading actions based solely…</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>463</b></td>
 <td align="right">95</td>
 <td>Python</td>
 </tr>

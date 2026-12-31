@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/finlandhl"><img src="https://avatars.githubusercontent.com/u/38927449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finlandhl"><b>Finland L.</b></a><br><sub>&#64;finlandhl</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">2</td>
+<td><sub>Abidjan</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/azizsoule"><img src="https://avatars.githubusercontent.com/u/51265402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azizsoule"><b>Aziz Soulé</b></a><br><sub>&#64;azizsoule</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">19</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/finlandhl"><img src="https://avatars.githubusercontent.com/u/38927449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finlandhl"><b>Finland L.</b></a><br><sub>&#64;finlandhl</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">2</td>
-<td><sub>Abidjan</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Shadracthechosenone"><img src="https://avatars.githubusercontent.com/u/136488113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shadracthechosenone"><b>Shadrac</b></a><br><sub>&#64;Shadracthechosenone</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>59</b></td>
 <td align="right">13</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
@@ -339,7 +339,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/andreatchori"><img src="https://avatars.githubusercontent.com/u/29388240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreatchori"><b>Andre Atchori</b></a><br><sub>&#64;andreatchori</sub></td>
+<td><a href="https://github.com/heydredev"><img src="https://avatars.githubusercontent.com/u/29388240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heydredev"><b>Dre</b></a><br><sub>&#64;heydredev</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">69</td>
 <td><sub>Abidjan</sub></td>

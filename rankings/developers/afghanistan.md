@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jaweid123"><img src="https://avatars.githubusercontent.com/u/203692190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaweid123"><b>Jaweid Moraadi</b></a><br><sub>&#64;jaweid123</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">17</td>
 <td><sub>Kabul province</sub></td>
 </tr>
@@ -262,31 +262,31 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/PoriyaSultani"><img src="https://avatars.githubusercontent.com/u/354604027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoriyaSultani"><b>PoriyaSultani</b></a><br><sub>&#64;PoriyaSultani</sub></td>
+<td align="right"><b>96</b></td>
+<td align="right">3</td>
+<td><sub>Herat, Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/ahmadjoya"><img src="https://avatars.githubusercontent.com/u/35627961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadjoya"><b>Ahmad Joya</b></a><br><sub>&#64;ahmadjoya</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">21</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/danishyarkhwork"><img src="https://avatars.githubusercontent.com/u/131935615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danishyarkhwork"><b>Khalid Danishyar</b></a><br><sub>&#64;danishyarkhwork</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">34</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/sanam453"><img src="https://avatars.githubusercontent.com/u/55902046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanam453"><b>Sanam Hamza</b></a><br><sub>&#64;sanam453</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">22</td>
 <td><sub>kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/PoriyaSultani"><img src="https://avatars.githubusercontent.com/u/354604027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoriyaSultani"><b>PoriyaSultani</b></a><br><sub>&#64;PoriyaSultani</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">3</td>
-<td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

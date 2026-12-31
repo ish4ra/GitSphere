@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/edwardlthompson"><img src="https://avatars.githubusercontent.com/u/2056543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwardlthompson"><b>Edward Thompson</b></a><br><sub>&#64;edwardlthompson · 6 followers</sub></td>
-<td align="right"><b>4,543</b></td>
-<td align="right">4,019</td>
-<td align="right">490</td>
+<td align="right"><b>4,930</b></td>
+<td align="right">4,378</td>
+<td align="right">518</td>
 <td align="right">1</td>
 <td align="right">4</td>
 </tr>
@@ -1662,7 +1662,7 @@
 | 🥈 | [John Anderson](https://github.com/sontek) <sub>&#64;sontek</sub> | **2,848** | #3 |
 | 🥉 | [Raúl Negrón-Otero](https://github.com/rnegron) <sub>&#64;rnegron</sub> | **1,252** | #6 |
 | 4 | [Fabián Vélez Vicente](https://github.com/eresfavolosx) <sub>&#64;eresfavolosx</sub> | **699** | #11 |
-| 5 | [Edward Thompson](https://github.com/edwardlthompson) <sub>&#64;edwardlthompson</sub> | **490** | #5 |
+| 5 | [Edward Thompson](https://github.com/edwardlthompson) <sub>&#64;edwardlthompson</sub> | **518** | #5 |
 | 6 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **446** | #16 |
 | 7 | [Justin Handley](https://github.com/justinhandley) <sub>&#64;justinhandley</sub> | **431** | #7 |
 | 8 | [J.R Ibanez Romany](https://github.com/jibanez74) <sub>&#64;jibanez74</sub> | **417** | #58 |

@@ -1064,28 +1064,28 @@
 | 422 | [Kyeal Lawrence](https://github.com/KyealLawrence) <sub>&#64;KyealLawrence</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
 | 423 | [MarkR91](https://github.com/MarkR91) <sub>&#64;MarkR91</sub> | **0** | 7 | <sub>Trinidad &amp; Tobago</sub> |
 | 424 | [Maurisoft Company Limited](https://github.com/maurisoftcoltd) <sub>&#64;maurisoftcoltd</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
-| 425 | [Nicholas Gibson](https://github.com/NickPittsTT) <sub>&#64;NickPittsTT</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
-| 426 | [Ravi Tancoo](https://github.com/RaviTancoo) <sub>&#64;RaviTancoo</sub> | **0** | 7 | <sub>Trinidad &amp; Tobago</sub> |
-| 427 | [Paul Pedro](https://github.com/sablos) <sub>&#64;sablos</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
-| 428 | [skipmartines](https://github.com/skipmartines) <sub>&#64;skipmartines</sub> | **0** | 7 | <sub>Trinidad en Tobago (TT)</sub> |
-| 429 | [Kylon Tobias](https://github.com/T-code-86) <sub>&#64;T-code-86</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
-| 430 | [George Goddard](https://github.com/thePaperlessOffice) <sub>&#64;thePaperlessOffice</sub> | **0** | 7 | <sub>Trinidad &amp; Tobago, W.I.</sub> |
-| 431 | [Darnell Daniell](https://github.com/XavierDevTT) <sub>&#64;XavierDevTT</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
-| 432 | [Arvid Ramdeane](https://github.com/yashaskull) <sub>&#64;yashaskull</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
-| 433 | [courteouskronos](https://github.com/courteouskronos) <sub>&#64;courteouskronos</sub> | **0** | 6 | <sub>Trinidad en Tobago (TT)</sub> |
+| 425 | [Ravi Tancoo](https://github.com/RaviTancoo) <sub>&#64;RaviTancoo</sub> | **0** | 7 | <sub>Trinidad &amp; Tobago</sub> |
+| 426 | [Paul Pedro](https://github.com/sablos) <sub>&#64;sablos</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
+| 427 | [skipmartines](https://github.com/skipmartines) <sub>&#64;skipmartines</sub> | **0** | 7 | <sub>Trinidad en Tobago (TT)</sub> |
+| 428 | [Kylon Tobias](https://github.com/T-code-86) <sub>&#64;T-code-86</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
+| 429 | [George Goddard](https://github.com/thePaperlessOffice) <sub>&#64;thePaperlessOffice</sub> | **0** | 7 | <sub>Trinidad &amp; Tobago, W.I.</sub> |
+| 430 | [Darnell Daniell](https://github.com/XavierDevTT) <sub>&#64;XavierDevTT</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
+| 431 | [Arvid Ramdeane](https://github.com/yashaskull) <sub>&#64;yashaskull</sub> | **0** | 7 | <sub>Trinidad and Tobago</sub> |
+| 432 | [courteouskronos](https://github.com/courteouskronos) <sub>&#64;courteouskronos</sub> | **0** | 6 | <sub>Trinidad en Tobago (TT)</sub> |
+| 433 | [Gabrielle Lewis](https://github.com/GabrielleLewis90) <sub>&#64;GabrielleLewis90</sub> | **0** | 6 | <sub>Trinidad, Trinidad and Tobago</sub> |
 | 434 | [Hazel-Ann Butcher](https://github.com/h-butcher) <sub>&#64;h-butcher</sub> | **0** | 6 | <sub>Trinidad &amp; Tobago</sub> |
 | 435 | [Kevin Darren Cooper](https://github.com/kdc1919) <sub>&#64;kdc1919</sub> | **0** | 6 | <sub>Trinidad &amp; Tobago</sub> |
-| 436 | [Joshua Phillip](https://github.com/SleepyDefender) <sub>&#64;SleepyDefender</sub> | **0** | 6 | <sub>Trinidad and Tobago</sub> |
-| 437 | [zane](https://github.com/T0asted204) <sub>&#64;T0asted204</sub> | **0** | 6 | <sub>Trinidad &amp; Tobago</sub> |
-| 438 | [Trini Dev](https://github.com/triniinteractive) <sub>&#64;triniinteractive</sub> | **0** | 6 | <sub>Trinidad &amp; Tobago</sub> |
-| 439 | [Yehu Carrington](https://github.com/YehuCarrington) <sub>&#64;YehuCarrington</sub> | **0** | 6 | <sub>Trinidad and Tobago</sub> |
-| 440 | [Nuha](https://github.com/AkodaBoss) <sub>&#64;AkodaBoss</sub> | **0** | 5 | <sub>Trinidad and Tobago 🇹🇹 ♥️</sub> |
-| 441 | [alexx](https://github.com/alexfrmhillview) <sub>&#64;alexfrmhillview</sub> | **0** | 5 | <sub>Trinidad &amp; Tobago</sub> |
-| 442 | [نشين بن محمد](https://github.com/alighieridevvv) <sub>&#64;alighieridevvv</sub> | **0** | 5 | <sub>Trinidad and Tobago</sub> |
-| 443 | [AntkneeDick](https://github.com/AntkneeDick) <sub>&#64;AntkneeDick</sub> | **0** | 5 | <sub>Trinidad &amp; Tobago</sub> |
-| 444 | [Aura Whittier](https://github.com/aurawhittier) <sub>&#64;aurawhittier</sub> | **0** | 5 | <sub>Trinidad and Tobago</sub> |
-| 445 | [CleveWest](https://github.com/CleveWest) <sub>&#64;CleveWest</sub> | **0** | 5 | <sub>Trinidad and Tobago</sub> |
-| 446 | [Gabrielle Lewis](https://github.com/GabrielleLewis90) <sub>&#64;GabrielleLewis90</sub> | **0** | 5 | <sub>Trinidad, Trinidad and Tobago</sub> |
+| 436 | [Nicholas Gibson](https://github.com/NickPittsTT) <sub>&#64;NickPittsTT</sub> | **0** | 6 | <sub>Trinidad and Tobago</sub> |
+| 437 | [Joshua Phillip](https://github.com/SleepyDefender) <sub>&#64;SleepyDefender</sub> | **0** | 6 | <sub>Trinidad and Tobago</sub> |
+| 438 | [zane](https://github.com/T0asted204) <sub>&#64;T0asted204</sub> | **0** | 6 | <sub>Trinidad &amp; Tobago</sub> |
+| 439 | [Trini Dev](https://github.com/triniinteractive) <sub>&#64;triniinteractive</sub> | **0** | 6 | <sub>Trinidad &amp; Tobago</sub> |
+| 440 | [Yehu Carrington](https://github.com/YehuCarrington) <sub>&#64;YehuCarrington</sub> | **0** | 6 | <sub>Trinidad and Tobago</sub> |
+| 441 | [Nuha](https://github.com/AkodaBoss) <sub>&#64;AkodaBoss</sub> | **0** | 5 | <sub>Trinidad and Tobago 🇹🇹 ♥️</sub> |
+| 442 | [alexx](https://github.com/alexfrmhillview) <sub>&#64;alexfrmhillview</sub> | **0** | 5 | <sub>Trinidad &amp; Tobago</sub> |
+| 443 | [نشين بن محمد](https://github.com/alighieridevvv) <sub>&#64;alighieridevvv</sub> | **0** | 5 | <sub>Trinidad and Tobago</sub> |
+| 444 | [AntkneeDick](https://github.com/AntkneeDick) <sub>&#64;AntkneeDick</sub> | **0** | 5 | <sub>Trinidad &amp; Tobago</sub> |
+| 445 | [Aura Whittier](https://github.com/aurawhittier) <sub>&#64;aurawhittier</sub> | **0** | 5 | <sub>Trinidad and Tobago</sub> |
+| 446 | [CleveWest](https://github.com/CleveWest) <sub>&#64;CleveWest</sub> | **0** | 5 | <sub>Trinidad and Tobago</sub> |
 | 447 | [Alando Angatiah](https://github.com/GrandMasterHokage) <sub>&#64;GrandMasterHokage</sub> | **0** | 5 | <sub>Trinidad and Tobago</sub> |
 | 448 | [Brandon Rampersad](https://github.com/Rampii13) <sub>&#64;Rampii13</sub> | **0** | 5 | <sub>Trinidad &amp; Tobago</sub> |
 | 449 | [Samuel Nicholas](https://github.com/samuelnicholas) <sub>&#64;samuelnicholas</sub> | **0** | 5 | <sub>LP373, Southern Main Road, Ente…</sub> |
@@ -1527,7 +1527,7 @@
 | Tobago | 6 | ▏ | #155 <a href="https://github.com/mbtechtt">&#64;mbtechtt</a> |
 | San Fernando | 4 | ▏ | #81 <a href="https://github.com/jasn-armstrng">&#64;jasn-armstrng</a> |
 | Trinidad and Tobago 🇹🇹 | 4 | ▏ | #379 <a href="https://github.com/trintechdigitaldefense">&#64;trintechdigitaldefense</a> |
-| Trinidad en Tobago (TT) | 4 | ▏ | #428 <a href="https://github.com/skipmartines">&#64;skipmartines</a> |
+| Trinidad en Tobago (TT) | 4 | ▏ | #427 <a href="https://github.com/skipmartines">&#64;skipmartines</a> |
 | St. Augustine | 3 | ▏ | #124 <a href="https://github.com/TheUWICS">&#64;TheUWICS</a> |
 | Chaguanas | 3 | ▏ | #162 <a href="https://github.com/Varendraaa">&#64;Varendraaa</a> |
 | Trinidad&amp;Tobago | 3 | ▏ | #237 <a href="https://github.com/dextrrbriggs">&#64;dextrrbriggs</a> |

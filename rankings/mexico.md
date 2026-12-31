@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/gb-recompiled"><b>arcanite24/gb-recompiled</b></a><br><sub>Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>

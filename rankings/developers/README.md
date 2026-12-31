@@ -109,7 +109,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 66 | 96 | <sub>&#64;beeraw · 32</sub> |
 | 57 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 22 | 60 | <sub>&#64;suzuya1331 · 30</sub> |
 | 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 52 | 44 | <sub>&#64;soirfaneabdallah · 10</sub> |
-| 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 28 | 30 | <sub>&#64;afatinong · 8</sub> |
+| 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 28 | 32 | <sub>&#64;afatinong · 8</sub> |
 
 ### 🌏 Asia
 
@@ -223,7 +223,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 136 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 153 | 1.0k | <sub>&#64;damieng · 776</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 394 | 981 | <sub>&#64;aplatoff · 131</sub> |
-| 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 139 | 690 | <sub>&#64;kruseio · 187</sub> |
+| 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 139 | 691 | <sub>&#64;kruseio · 187</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 132 | 576 | <sub>&#64;agustingianni · 215</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 63 | 370 | <sub>&#64;10d9e · 107</sub> |
 | 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 103 | 329 | <sub>&#64;xin-amen · 147</sub> |
@@ -314,7 +314,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 9 | 🇬🇺 [Guam](./guam.md) | 🟢 186 | 535 | <sub>&#64;cshellz · 217</sub> |
 | 10 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟢 69 | 259 | <sub>&#64;BiteTheDDDDt · 70</sub> |
 | 11 | 🇹🇴 [Tonga](./tonga.md) | 🟢 116 | 249 | <sub>&#64;Cartus · 131</sub> |
-| 12 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 3 | 144 | <sub>&#64;rohwid · 144</sub> |
+| 12 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 3 | 145 | <sub>&#64;rohwid · 145</sub> |
 | 13 | 🇳🇺 [Niue](./niue.md) | 🟢 15 | 143 | <sub>&#64;Muchiachio · 131</sub> |
 | 14 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 97 | 137 | <sub>&#64;anikwai · 30</sub> |
 | 15 | 🇳🇷 [Nauru](./nauru.md) | 🟢 16 | 133 | <sub>&#64;Melonbwead · 113</sub> |

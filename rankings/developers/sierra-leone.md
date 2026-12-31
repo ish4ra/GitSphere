@@ -1088,14 +1088,14 @@
 | 446 | [Jesse Kargbo](https://github.com/Jesse-122) <sub>&#64;Jesse-122</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
 | 447 | [Jonathan Decker](https://github.com/JonathanDecker1333) <sub>&#64;JonathanDecker1333</sub> | **0** | 8 | <sub>Freetown,Sierra Leone</sub> |
 | 448 | [Adikalie Bangura](https://github.com/kambiaboy) <sub>&#64;kambiaboy</sub> | **0** | 8 | <sub>Freetown, Sierra Leone</sub> |
-| 449 | [Karim SB Momoh](https://github.com/KSBMOMOH) <sub>&#64;KSBMOMOH</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
-| 450 | [Kwaku Agyemang Frimpong](https://github.com/KwakuFrimpong230) <sub>&#64;KwakuFrimpong230</sub> | **0** | 8 | <sub>Freetown, Sierra Leone</sub> |
-| 451 | [mabinty2025](https://github.com/mabinty2025) <sub>&#64;mabinty2025</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
-| 452 | [Alieu Sulaiman Bangura](https://github.com/alieusbangura055-coder) <sub>&#64;alieusbangura055-coder</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
-| 453 | [Philip Kpaleyea](https://github.com/chillidon) <sub>&#64;chillidon</sub> | **0** | 7 | <sub>Sierra Leone</sub> |
-| 454 | [Eng. Emric Albert Bangura](https://github.com/emricb888-jpg) <sub>&#64;emricb888-jpg</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
-| 455 | [hantoskintus](https://github.com/hantoskintus) <sub>&#64;hantoskintus</sub> | **0** | 7 | <sub>Sierra Leone (SL)</sub> |
-| 456 | [KELUZ WEBSITE](https://github.com/KELUZ358-art) <sub>&#64;KELUZ358-art</sub> | **0** | 7 | <sub>Free Town Sierra Leone</sub> |
+| 449 | [KELUZ WEBSITE](https://github.com/KELUZ358-art) <sub>&#64;KELUZ358-art</sub> | **0** | 8 | <sub>Free Town Sierra Leone</sub> |
+| 450 | [Karim SB Momoh](https://github.com/KSBMOMOH) <sub>&#64;KSBMOMOH</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
+| 451 | [Kwaku Agyemang Frimpong](https://github.com/KwakuFrimpong230) <sub>&#64;KwakuFrimpong230</sub> | **0** | 8 | <sub>Freetown, Sierra Leone</sub> |
+| 452 | [mabinty2025](https://github.com/mabinty2025) <sub>&#64;mabinty2025</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
+| 453 | [Alieu Sulaiman Bangura](https://github.com/alieusbangura055-coder) <sub>&#64;alieusbangura055-coder</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
+| 454 | [Philip Kpaleyea](https://github.com/chillidon) <sub>&#64;chillidon</sub> | **0** | 7 | <sub>Sierra Leone</sub> |
+| 455 | [Eng. Emric Albert Bangura](https://github.com/emricb888-jpg) <sub>&#64;emricb888-jpg</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
+| 456 | [hantoskintus](https://github.com/hantoskintus) <sub>&#64;hantoskintus</sub> | **0** | 7 | <sub>Sierra Leone (SL)</sub> |
 | 457 | [Edmondson&#95;Alex&#95;Bangura](https://github.com/Lex2222774) <sub>&#64;Lex2222774</sub> | **0** | 7 | <sub>Sierra Leone, freetown</sub> |
 | 458 | [Solomon Amara](https://github.com/MONRIESHA) <sub>&#64;MONRIESHA</sub> | **0** | 7 | <sub>Freetown Sierra Leone</sub> |
 | 459 | [Mamadu Bah](https://github.com/nulador1998-star) <sub>&#64;nulador1998-star</sub> | **0** | 7 | <sub>Sierra Leone</sub> |
@@ -1496,7 +1496,7 @@
 | Makeni | 12 | ▍ | #126 <a href="https://github.com/awbah">&#64;awbah</a> |
 | Sierra Leone Freetown | 7 | ▎ | #34 <a href="https://github.com/joshuacharley">&#64;joshuacharley</a> |
 | Kenema | 7 | ▎ | #49 <a href="https://github.com/Mustapha-Official">&#64;Mustapha-Official</a> |
-| Sierra Leone (SL) | 6 | ▎ | #455 <a href="https://github.com/hantoskintus">&#64;hantoskintus</a> |
+| Sierra Leone (SL) | 6 | ▎ | #456 <a href="https://github.com/hantoskintus">&#64;hantoskintus</a> |
 | Makeni Sierra Leone | 5 | ▏ | #76 <a href="https://github.com/yusifu-m-barrie">&#64;yusifu-m-barrie</a> |
 | Freetown-Sierra Leone | 4 | ▏ | #24 <a href="https://github.com/Dumbuya1475">&#64;Dumbuya1475</a> |
 | Western Area | 4 | ▏ | #30 <a href="https://github.com/Saidukamara22">&#64;Saidukamara22</a> |

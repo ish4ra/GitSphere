@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/kaku2015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaku2015/PhotoVaultDocs"><b>kaku2015/PhotoVaultDocs</b></a></td>
 <td align="right"><b>27</b></td>
-<td align="right">107</td>
+<td align="right">108</td>
 <td>—</td>
 </tr>
 <tr>

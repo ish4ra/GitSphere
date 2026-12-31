@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE(FRVT) top-ranked. On-devic…</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">458</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-template"><b>icerockdev/moko-template</b></a> <sub>archived</sub><br><sub>Template project of a Mobile (Android &amp; iOS) Kotlin MultiPlatform project with the MOKO libraries and modularized archi…</sub></td>
 <td align="right"><b>458</b></td>
 <td align="right">44</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE(FRVT) top-ranked. On-devic…</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">454</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>

@@ -416,108 +416,108 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/TroveXsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TroveXsc/grok-bot-free"><b>TroveXsc/grok-bot-free</b></a><br><sub>Use Grok Bot without sign-in, connect custom models, and run a self-hosted desktop with persistent workspaces. For lear…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/SkylerSkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkylerSkr/DesignPatternDemo"><b>SkylerSkr/DesignPatternDemo</b></a><br><sub>这是高中学设计模式时，写的Demo，包含所有基础设计模式</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/anav5704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anav5704/CSS-Projects"><b>anav5704/CSS-Projects</b></a><br><sub>Collection of CCSS projects for newbies</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/anav5704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anav5704/scalable-chat"><b>anav5704/scalable-chat</b></a><br><sub>Real time scaleable chat app</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/daiHao4312.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daiHao4312/gpt-cosplay2.0"><b>daiHao4312/gpt-cosplay2.0</b></a><br><sub>可以让ai扮演角色进行对话的应用</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/wuxubj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuxubj/hexo-theme-next-wuxubj"><b>wuxubj/hexo-theme-next-wuxubj</b></a><br><sub>基于官方hexo-theme-next主题5.0.1版修改</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/xutianq999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xutianq999/pcb-design-skill"><b>xutianq999/pcb-design-skill</b></a><br><sub>KiCad PCB full-flow design &amp; review skill for AI coding agents — schematic, placement, routing, SI/PI, DRC, JLCPCB fab…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/coderlfm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderlfm/learnTs"><b>coderlfm/learnTs</b></a><br><sub>typescript 笔记</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/gta-radio-editor"><b>Geekmaxxer/gta-radio-editor</b></a><br><sub>A simple radio editor catered to GTA 5 ports that lets you swap tracks from hardcoded radio station .rpf files</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Geekmaxxer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu"><b>Geekmaxxer/GTA5NX-MG-Menu</b></a><br><sub>A simple mod menu SDK for the GTA 5-NX/Switch Port (SDK Requires GTA 5 SRC with Network Fix) Download Version: v1.0.8 (…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Scheme</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/LangfordKuo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LangfordKuo/AutoAntiCC"><b>LangfordKuo/AutoAntiCC</b></a><br><sub>通过实时监测服务器负载实现在被CC攻击时，自动调用CloudFlareAPI开盾防御CC攻击。</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/lxy2018.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxy2018/TencentCourse-Downloader"><b>lxy2018/TencentCourse-Downloader</b></a><br><sub>腾讯课堂视频下载，腾讯课堂模拟登陆，自动批量多线程下载</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/anuraganands.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anuraganands/SMOTified-GAN_release_version"><b>anuraganands/SMOTified-GAN&#95;release&#95;version</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td>Scilab</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/Sprite-Deets-App"><b>open-source-force/Sprite-Deets-App</b></a><br><sub>A tool to assist editing sprite metadata for importing into any game engine.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/salamiGeek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salamiGeek/cppTest"><b>salamiGeek/cppTest</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/TroveXsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TroveXsc/grok-bot-free"><b>TroveXsc/grok-bot-free</b></a><br><sub>Use Grok Bot without sign-in, connect custom models, and run a self-hosted desktop with persistent workspaces. For lear…</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -737,7 +737,7 @@
 | No language detected | 10 | ███▌ | 69 | #28 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
 | C# | 9 | ███▏ | 95 | #12 <a href="https://github.com/evesgf/SpaceGame">evesgf/SpaceGame</a> |
 | Java | 8 | ██▊ | 205 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
-| JavaScript | 6 | ██▏ | 688 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
+| JavaScript | 6 | ██▏ | 689 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
 | C | 4 | █▍ | 274 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |
 | Rust | 4 | █▍ | 73 | #10 <a href="https://github.com/open-source-force/dyrah">open-source-force/dyrah</a> |
 | CSS | 3 | █ | 29 | #21 <a href="https://github.com/LangfordKuo/HomePage">LangfordKuo/HomePage</a> |
@@ -752,10 +752,10 @@
 | Elixir | 1 | ▍ | 14 | #27 <a href="https://github.com/rsgrafx/TestingTalk">rsgrafx/TestingTalk</a> |
 | Dart | 1 | ▍ | 9 | #40 <a href="https://github.com/coderlfm/luckin-coffee">coderlfm/luckin-coffee</a> |
 | Svelte | 1 | ▍ | 9 | #39 <a href="https://github.com/anav5704/links.anav.dev">anav5704/links.anav.dev</a> |
-| Scheme | 1 | ▍ | 6 | #65 <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">Geekmaxxer/GTA5NX-MG-Menu</a> |
+| Scheme | 1 | ▍ | 6 | #66 <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">Geekmaxxer/GTA5NX-MG-Menu</a> |
 | Go | 1 | ▍ | 5 | #73 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
 | PHP | 1 | ▍ | 5 | #76 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
-| Scilab | 1 | ▍ | 5 | #68 <a href="https://github.com/anuraganands/SMOTified-GAN_release_version">anuraganands/SMOTified-GAN&#95;release&#95;vers…</a> |
+| Scilab | 1 | ▍ | 5 | #69 <a href="https://github.com/anuraganands/SMOTified-GAN_release_version">anuraganands/SMOTified-GAN&#95;release&#95;vers…</a> |
 | MDX | 1 | ▍ | 4 | #93 <a href="https://github.com/anav5704/anav.dev">anav5704/anav.dev</a> |
 
 </details>

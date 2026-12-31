@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NYAN-x-CAT"><img src="https://avatars.githubusercontent.com/u/32758426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYAN-x-CAT"><b>NYAN CAT</b></a><br><sub>&#64;NYAN-x-CAT</sub></td>
-<td align="right"><b>3,195</b></td>
+<td align="right"><b>3,196</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/kuwaitbinary"><img src="https://avatars.githubusercontent.com/u/1690779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kuwaitbinary"><b>Abdullah Al Mashmoum</b></a><br><sub>&#64;kuwaitbinary</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">9</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -535,23 +535,23 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/mbn0"><img src="https://avatars.githubusercontent.com/u/99621096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbn0"><b>mbn0</b></a><br><sub>&#64;mbn0</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">20</td>
+<td><sub>Kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/alibrahim"><img src="https://avatars.githubusercontent.com/u/64147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alibrahim"><b>Ahmad Al-Ibrahim</b></a><br><sub>&#64;alibrahim</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">8</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Rajnish23"><img src="https://avatars.githubusercontent.com/u/32088009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rajnish23"><b>Think Android</b></a><br><sub>&#64;Rajnish23</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">43</td>
-<td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/mbn0"><img src="https://avatars.githubusercontent.com/u/99621096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbn0"><b>mbn0</b></a><br><sub>&#64;mbn0</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">20</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -1241,8 +1241,8 @@
 | 591 | [Md Hasan Sardar](https://github.com/biscuit5) <sub>&#64;biscuit5</sub> | **1** | 30 | <sub>kuwait,Sulaibikhat</sub> |
 | 592 | [zeeshan](https://github.com/zeeshan-tufail) <sub>&#64;zeeshan-tufail</sub> | **1** | 30 | <sub>Kuwait</sub> |
 | 593 | [Aliasgar Natak](https://github.com/Ali-codesweb) <sub>&#64;Ali-codesweb</sub> | **1** | 29 | <sub>Kuwait</sub> |
-| 594 | [Isaac Rabin](https://github.com/Isaac-Rabin) <sub>&#64;Isaac-Rabin</sub> | **1** | 28 | <sub>Kuwait City, Kuwait</sub> |
-| 595 | [Dr. B](https://github.com/drbeyond) <sub>&#64;drbeyond</sub> | **1** | 27 | <sub>Kuwait</sub> |
+| 594 | [Dr. B](https://github.com/drbeyond) <sub>&#64;drbeyond</sub> | **1** | 28 | <sub>Kuwait</sub> |
+| 595 | [Isaac Rabin](https://github.com/Isaac-Rabin) <sub>&#64;Isaac-Rabin</sub> | **1** | 28 | <sub>Kuwait City, Kuwait</sub> |
 | 596 | [peter samuel](https://github.com/petersamuel10) <sub>&#64;petersamuel10</sub> | **1** | 27 | <sub>kuwait</sub> |
 | 597 | [unending universe](https://github.com/unendiverse) <sub>&#64;unendiverse</sub> | **1** | 27 | <sub>Kuwait</sub> |
 | 598 | [Ahmad Alkadi](https://github.com/AhmadAlkadi) <sub>&#64;AhmadAlkadi</sub> | **1** | 26 | <sub>kuwait</sub> |
@@ -1596,9 +1596,9 @@
 | 938 | [TAM](https://github.com/talmuha) <sub>&#64;talmuha</sub> | **0** | 24 | <sub>kuwait</sub> |
 | 939 | [ASWIN MM](https://github.com/aswin-devil) <sub>&#64;aswin-devil</sub> | **0** | 23 | <sub>Kuwait</sub> |
 | 940 | [Hasan Salem Naeem](https://github.com/Refaster24) <sub>&#64;Refaster24</sub> | **0** | 23 | <sub>Kuwait</sub> |
-| 941 | [Subin C Poonamgode](https://github.com/subinkoovery) <sub>&#64;subinkoovery</sub> | **0** | 23 | <sub>Kuwait</sub> |
-| 942 | [turkialjared](https://github.com/turkialjared) <sub>&#64;turkialjared</sub> | **0** | 23 | <sub>Kuwait</sub> |
-| 943 | [Abdul Khader](https://github.com/AbdulKhaderS) <sub>&#64;AbdulKhaderS</sub> | **0** | 22 | <sub>Kuwait</sub> |
+| 941 | [turkialjared](https://github.com/turkialjared) <sub>&#64;turkialjared</sub> | **0** | 23 | <sub>Kuwait</sub> |
+| 942 | [Abdul Khader](https://github.com/AbdulKhaderS) <sub>&#64;AbdulKhaderS</sub> | **0** | 22 | <sub>Kuwait</sub> |
+| 943 | [Subin C Poonamgode](https://github.com/subinkoovery) <sub>&#64;subinkoovery</sub> | **0** | 22 | <sub>Kuwait</sub> |
 | 944 | [Tharanga Rathnayaka](https://github.com/tharangaraju) <sub>&#64;tharangaraju</sub> | **0** | 22 | <sub>Kuwait City</sub> |
 | 945 | [Wadih Hannouch](https://github.com/wadihhannouch) <sub>&#64;wadihhannouch</sub> | **0** | 22 | <sub>Kuwait</sub> |
 | 946 | [Ahmed Ali Ghanem](https://github.com/AhmedAliGhanem) <sub>&#64;AhmedAliGhanem</sub> | **0** | 21 | <sub>kuwait</sub> |

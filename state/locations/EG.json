@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:b618dc6c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Egypt","kind":"users","queue":[{"metric":[2,2],"created":["2024-07-01T19:18:33Z","2025-09-11T20:41:17Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[2,2],"created":["2022-02-08T16:33:03Z","2024-07-01T19:18:32Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2017-04-27T11:02:02Z","2022-02-08T16:33:02Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:01Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:02.842Z","stats":{"splits":59,"leaves":55,"pages":478}},
+"active": {"term":"Egypt","kind":"users","queue":[{"metric":[2,2],"created":["2024-07-01T19:18:33Z","2025-09-11T20:41:17Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[2,2],"created":["2022-02-08T16:33:03Z","2024-07-01T19:18:32Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2017-04-27T11:02:02Z","2022-02-08T16:33:02Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:01Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:02.842Z","stats":{"splits":59,"leaves":55,"pages":484}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":537,"pages":478,"accounts":21985},
+"stats": {"requests":543,"pages":484,"accounts":22285},
 "updatedAt": "2026-11-22T22:04:02.842Z"
 }

@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ibrahima92"><img src="https://avatars.githubusercontent.com/u/32209399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahima92"><b>Ibrahima Ndaw</b></a><br><sub>&#64;ibrahima92</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">42</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/daoodaba975"><img src="https://avatars.githubusercontent.com/u/46088908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daoodaba975"><b>Daouda BA</b></a><br><sub>&#64;daoodaba975</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">64</td>
 <td><sub>Dakar, SN</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Xnil0"><img src="https://avatars.githubusercontent.com/u/122977558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xnil0"><b>J4ck</b></a><br><sub>&#64;Xnil0</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">28</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
@@ -304,16 +304,16 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Bionik6"><img src="https://avatars.githubusercontent.com/u/3647572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bionik6"><b>Bionik6</b></a><br><sub>&#64;Bionik6</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">53</td>
+<td><a href="https://github.com/Baabacar"><img src="https://avatars.githubusercontent.com/u/134747714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baabacar"><b>Babacar Ndiaye</b></a><br><sub>&#64;Baabacar</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">12</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/Baabacar"><img src="https://avatars.githubusercontent.com/u/134747714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baabacar"><b>Babacar Ndiaye</b></a><br><sub>&#64;Baabacar</sub></td>
+<td><a href="https://github.com/Bionik6"><img src="https://avatars.githubusercontent.com/u/3647572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bionik6"><b>Bionik6</b></a><br><sub>&#64;Bionik6</sub></td>
 <td align="right"><b>75</b></td>
-<td align="right">12</td>
+<td align="right">53</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
@@ -1041,7 +1041,7 @@
 | 399 | [The Code Maker](https://github.com/thecodemaker12) <sub>&#64;thecodemaker12</sub> | **10** | 35 | <sub>Ngor Almadies, Dakar, Sénégal</sub> |
 | 400 | [Moustapha](https://github.com/csof3cen) <sub>&#64;csof3cen</sub> | **10** | 33 | <sub>Dakar, Senegal</sub> |
 | 401 | [yba01](https://github.com/yba01) <sub>&#64;yba01</sub> | **10** | 30 | <sub>VDN, Dakar</sub> |
-| 402 | [KomlaviSerge](https://github.com/KomlaviSerge) <sub>&#64;KomlaviSerge</sub> | **10** | 27 | <sub>Senegal,Dakar</sub> |
+| 402 | [Komlavi Serge](https://github.com/KomlaviSerge) <sub>&#64;KomlaviSerge</sub> | **10** | 27 | <sub>Senegal,Dakar</sub> |
 | 403 | [massamba fall](https://github.com/massamba0809) <sub>&#64;massamba0809</sub> | **10** | 26 | <sub>Dakar, Senegal</sub> |
 | 404 | [Abdoulaye FAYE](https://github.com/abdfaye) <sub>&#64;abdfaye</sub> | **10** | 24 | <sub>Senegal</sub> |
 | 405 | [David Christ NZONDE M.](https://github.com/MendasD) <sub>&#64;MendasD</sub> | **10** | 24 | <sub>Dakar</sub> |

@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/somcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somcoders/somali-developers"><b>somcoders/somali-developers</b></a><br><sub>Somali Developer list</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">45</td>
+<td align="right">44</td>
 <td>—</td>
 </tr>
 <tr>

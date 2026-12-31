@@ -96,14 +96,14 @@
 <td align="right">11</td>
 <td><img src="https://github.com/msafadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msafadi/laravel-eloquent-join-with"><b>msafadi/laravel-eloquent-join-with</b></a><br><sub>Laravel Eloquent JoinWith Relationships</sub></td>
 <td align="right"><b>165</b></td>
-<td align="right">6</td>
+<td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ammar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ammar/regexp_parser"><b>ammar/regexp&#95;parser</b></a><br><sub>A regular expression parser library for Ruby</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">27</td>
+<td align="right">29</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -647,59 +647,59 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/ibrahimhajjaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimhajjaj/wa-agent"><b>ibrahimhajjaj/wa-agent</b></a><br><sub>Framework for building autonomous AI agents on WhatsApp</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/eslamalbaik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eslamalbaik/web-server"><b>eslamalbaik/web-server</b></a><br><sub>simple web server Internet database refers to a network connection server built on a physical server, always waiting fo…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/md-alramlawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/md-alramlawi/Pokemon"><b>md-alramlawi/Pokemon</b></a><br><sub>The Pokemon KMP Demo App is a Kotlin Multiplatform (KMP) project designed to showcase the capabilities of modern cross-…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Foo-Manroot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Foo-Manroot/tweet-feed"><b>Foo-Manroot/tweet-feed</b></a><br><sub>Tool to stay updated with the latest tweets, without needing a Twitter account</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Mohammad-Nayef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohammad-Nayef/Hotel-Booking"><b>Mohammad-Nayef/Hotel-Booking</b></a><br><sub>ASP.Net web API Project for booking hotels using EF Core, it applies Clean Architecture and clean coding principles.</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/tariqodeh0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects"><b>tariqodeh0/Birzeit-University-Courses-Projects</b></a><br><sub>Repository For My University Projects and Assignments At Birzeit University</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/AbualiYousef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbualiYousef/ToDoList-MVC-.NET"><b>AbualiYousef/ToDoList-MVC-.NET</b></a><br><sub>A simple To-Do List web application with CRUD operations built using .NET Core and ASP.NET 8</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ASammour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ASammour/DidYouMeanJS"><b>ASammour/DidYouMeanJS</b></a><br><sub>سكربت بسيط يقوم باستبدال الأحرف العربية إلى الإنجليزية أو العكس في حالة استخدام لوحة مفاتيح عربية-إنجليزية.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/ibrahimhajjaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimhajjaj/wa-agent"><b>ibrahimhajjaj/wa-agent</b></a><br><sub>Framework for building autonomous AI agents on WhatsApp</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -745,11 +745,11 @@
 | Vue | 3 | █▊ | 298 | #10 <a href="https://github.com/skmail/vue-free-transform">skmail/vue-free-transform</a> |
 | CSS | 3 | █▊ | 185 | #20 <a href="https://github.com/shadeed/underliner">shadeed/underliner</a> |
 | Swift | 3 | █▊ | 133 | #22 <a href="https://github.com/suzanalamassi/ParallaxEffect">suzanalamassi/ParallaxEffect</a> |
-| C# | 3 | █▊ | 46 | #93 <a href="https://github.com/Mohammad-Nayef/Hotel-Booking">Mohammad-Nayef/Hotel-Booking</a> |
+| C# | 3 | █▊ | 46 | #94 <a href="https://github.com/Mohammad-Nayef/Hotel-Booking">Mohammad-Nayef/Hotel-Booking</a> |
 | Ruby | 2 | █▏ | 186 | #12 <a href="https://github.com/ammar/regexp_parser">ammar/regexp&#95;parser</a> |
 | HTML | 1 | ▋ | 518 | #2 <a href="https://github.com/shadeed/headers-css">shadeed/headers-css</a> |
 | Dockerfile | 1 | ▋ | 24 | #61 <a href="https://github.com/mhmdio/iac-taskfile-framework">mhmdio/iac-taskfile-framework</a> |
-| C | 1 | ▋ | 16 | #94 <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects">tariqodeh0/Birzeit-University-Courses-P…</a> |
+| C | 1 | ▋ | 16 | #95 <a href="https://github.com/tariqodeh0/Birzeit-University-Courses-Projects">tariqodeh0/Birzeit-University-Courses-P…</a> |
 
 </details>
 

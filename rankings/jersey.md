@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
 
 </div>
 
@@ -88,8 +88,8 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/rhoopr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhoopr/kei"><b>rhoopr/kei</b></a><br><sub>Back up your iCloud Photos library to your own disk. Saves originals, edits, RAW and Live Photos as ordinary files, and…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">18</td>
+<td align="right"><b>169</b></td>
+<td align="right">19</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr.github.io"><b>structurizr/structurizr.github.io</b></a><br><sub>Structurizr documentation</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">28</td>
-<td>ASL</td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><img src="https://github.com/digitalbuddha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalbuddha/DaggerAndroidViewInjectior"><b>digitalbuddha/DaggerAndroidViewInjectior</b></a></td>
 <td align="right"><b>39</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr.github.io"><b>structurizr/structurizr.github.io</b></a><br><sub>Structurizr documentation</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">28</td>
+<td>ASL</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -740,7 +740,7 @@
 | No language detected | 8 | ████▎ | 141 | #19 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
 | Kotlin | 5 | ██▋ | 189 | #20 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
 | HTML | 3 | █▋ | 235 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
-| Rust | 3 | █▋ | 203 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
+| Rust | 3 | █▋ | 204 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
 | Go | 3 | █▋ | 104 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
 | C# | 3 | █▋ | 17 | #83 <a href="https://github.com/BitForgeCraftedCode/ImagePerfect">BitForgeCraftedCode/ImagePerfect</a> |
 | CSS | 2 | █▏ | 22 | #41 <a href="https://github.com/brianokeefe/sheet">brianokeefe/sheet</a> |
@@ -748,7 +748,7 @@
 | C++ | 2 | █▏ | 17 | #61 <a href="https://github.com/NickTucker42/AJARemote">NickTucker42/AJARemote</a> |
 | Shell | 2 | █▏ | 10 | #95 <a href="https://github.com/brianokeefe/Movuploader">brianokeefe/Movuploader</a> |
 | Objective-C | 1 | ▌ | 415 | #5 <a href="https://github.com/martinblampied/MBTwitterScroll">martinblampied/MBTwitterScroll</a> |
-| ASL | 1 | ▌ | 39 | #24 <a href="https://github.com/structurizr/structurizr.github.io">structurizr/structurizr.github.io</a> |
+| ASL | 1 | ▌ | 38 | #25 <a href="https://github.com/structurizr/structurizr.github.io">structurizr/structurizr.github.io</a> |
 | Jupyter Notebook | 1 | ▌ | 19 | #37 <a href="https://github.com/JsyPhil/paper-2-data">JsyPhil/paper-2-data</a> |
 | Vim Script | 1 | ▌ | 14 | #47 <a href="https://github.com/oidz1234/vimrc">oidz1234/vimrc</a> |
 | PowerShell | 1 | ▌ | 9 | #63 <a href="https://github.com/SCCMOG/SCCM-MDT">SCCMOG/SCCM-MDT</a> |

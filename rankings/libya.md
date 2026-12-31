@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/CyreneLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyreneLauncher/CyreneLauncher"><b>CyreneLauncher/CyreneLauncher</b></a><br><sub>Slopified Minecraft Java edition launcher for Orbis, PS4</sub></td>
-<td align="right"><b>26</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
@@ -740,7 +740,7 @@
 | PHP | 7 | ███ | 140 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██▏ | 152 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
 | HTML | 4 | █▋ | 127 | #9 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
-| Java | 4 | █▋ | 83 | #27 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
+| Java | 4 | █▋ | 84 | #27 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
 | Shell | 3 | █▎ | 172 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
 | Rust | 3 | █▎ | 89 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |

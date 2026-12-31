@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Galaxy-Crusader"><img src="https://avatars.githubusercontent.com/u/18381759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Galaxy-Crusader"><b>JORDAN</b></a><br><sub>&#64;Galaxy-Crusader</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">12</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/tarrific"><img src="https://avatars.githubusercontent.com/u/42011007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarrific"><b>James Tarr</b></a><br><sub>&#64;tarrific</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">1</td>
+<td align="right">0</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

@@ -762,16 +762,16 @@
 | 128 | [Montasir](https://github.com/montasirdev) <sub>&#64;montasirdev</sub> | **13** | 30 | <sub>Sudan</sub> |
 | 129 | [Hamid Abdalrahman](https://github.com/true-hamid) <sub>&#64;true-hamid</sub> | **13** | 22 | <sub>Khartoum, Sudan</sub> |
 | 130 | [Abdalla Ayman](https://github.com/abdalla-ayman) <sub>&#64;abdalla-ayman</sub> | **13** | 19 | <sub>Sudan/Khartoum</sub> |
-| 131 | [Awad](https://github.com/Awadyisif) <sub>&#64;Awadyisif</sub> | **13** | 15 | <sub>Sudan</sub> |
-| 132 | [Romeo Ronald Lomora](https://github.com/romeoplat) <sub>&#64;romeoplat</sub> | **13** | 9 | <sub>Juba South Sudan</sub> |
-| 133 | [hotaz](https://github.com/hotaz) <sub>&#64;hotaz</sub> | **13** | 4 | <sub>khartoum</sub> |
-| 134 | [Mohanad Najeeb](https://github.com/mohanad-najeeb) <sub>&#64;mohanad-najeeb</sub> | **13** | 4 | <sub>Khartoum, Sudan</sub> |
-| 135 | [Amin Elhag](https://github.com/AminElhag) <sub>&#64;AminElhag</sub> | **12** | 77 | <sub>Khartoum,Sudan</sub> |
-| 136 | [Mohammed Abdelraheim Alemam (Mopilani)](https://github.com/Mopilani) <sub>&#64;Mopilani</sub> | **12** | 56 | <sub>Sudan</sub> |
-| 137 | [Yousif Mobark](https://github.com/Yousif-Mobark) <sub>&#64;Yousif-Mobark</sub> | **12** | 38 | <sub>sudan</sub> |
-| 138 | [Musab Mohammed](https://github.com/m-HARD) <sub>&#64;m-HARD</sub> | **12** | 27 | <sub>khartoum , sudan</sub> |
-| 139 | [Awab M.Najim](https://github.com/Najim-SD) <sub>&#64;Najim-SD</sub> | **12** | 18 | <sub>Khartoum, Sudan</sub> |
-| 140 | [Osman Ali](https://github.com/CS-Osman) <sub>&#64;CS-Osman</sub> | **12** | 16 | <sub>sudan</sub> |
+| 131 | [Romeo Ronald Lomora](https://github.com/romeoplat) <sub>&#64;romeoplat</sub> | **13** | 9 | <sub>Juba South Sudan</sub> |
+| 132 | [hotaz](https://github.com/hotaz) <sub>&#64;hotaz</sub> | **13** | 4 | <sub>khartoum</sub> |
+| 133 | [Mohanad Najeeb](https://github.com/mohanad-najeeb) <sub>&#64;mohanad-najeeb</sub> | **13** | 4 | <sub>Khartoum, Sudan</sub> |
+| 134 | [Amin Elhag](https://github.com/AminElhag) <sub>&#64;AminElhag</sub> | **12** | 77 | <sub>Khartoum,Sudan</sub> |
+| 135 | [Mohammed Abdelraheim Alemam (Mopilani)](https://github.com/Mopilani) <sub>&#64;Mopilani</sub> | **12** | 56 | <sub>Sudan</sub> |
+| 136 | [Yousif Mobark](https://github.com/Yousif-Mobark) <sub>&#64;Yousif-Mobark</sub> | **12** | 38 | <sub>sudan</sub> |
+| 137 | [Musab Mohammed](https://github.com/m-HARD) <sub>&#64;m-HARD</sub> | **12** | 27 | <sub>khartoum , sudan</sub> |
+| 138 | [Awab M.Najim](https://github.com/Najim-SD) <sub>&#64;Najim-SD</sub> | **12** | 18 | <sub>Khartoum, Sudan</sub> |
+| 139 | [Osman Ali](https://github.com/CS-Osman) <sub>&#64;CS-Osman</sub> | **12** | 16 | <sub>sudan</sub> |
+| 140 | [Awad](https://github.com/Awadyisif) <sub>&#64;Awadyisif</sub> | **12** | 15 | <sub>Sudan</sub> |
 | 141 | [Mohamed Mahdi](https://github.com/mohamedmahde) <sub>&#64;mohamedmahde</sub> | **12** | 8 | <sub>sudan</sub> |
 | 142 | [Omer Ahmed](https://github.com/omer-alfiel) <sub>&#64;omer-alfiel</sub> | **12** | 4 | <sub>Sudan</sub> |
 | 143 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **11** | 50 | <sub>Sudan,Khartoum</sub> |
@@ -1016,7 +1016,7 @@
 | 374 | [Ola Karrar](https://github.com/OlaKarrar) <sub>&#64;OlaKarrar</sub> | **3** | 18 | <sub>Sudan</sub> |
 | 375 | [Salahaddin Mohammed](https://github.com/salahpepsi) <sub>&#64;salahpepsi</sub> | **3** | 18 | <sub>Khartoum-sudan</sub> |
 | 376 | [Joon Kwan](https://github.com/JoonKwan) <sub>&#64;JoonKwan</sub> | **3** | 17 | <sub>382 ,MacGyver Light ,East Ermas…</sub> |
-| 377 | [Ibrahim fatho](https://github.com/ibrahimfatho) <sub>&#64;ibrahimfatho</sub> | **3** | 16 | <sub>Sudan</sub> |
+| 377 | [Ibrahim fatho](https://github.com/ibrahimfatho) <sub>&#64;ibrahimfatho</sub> | **3** | 15 | <sub>Sudan</sub> |
 | 378 | [moh-ezz](https://github.com/MohamadEzz) <sub>&#64;MohamadEzz</sub> | **3** | 15 | <sub>Khartoum Sudan</sub> |
 | 379 | [Hussein Messi](https://github.com/HMessi) <sub>&#64;HMessi</sub> | **3** | 13 | <sub>Sudan</sub> |
 | 380 | [قصي الامين](https://github.com/qusay09140) <sub>&#64;qusay09140</sub> | **3** | 13 | <sub>Sudan</sub> |
@@ -1672,7 +1672,7 @@
 | Khartoum Sudan | 17 | ▋ | #192 <a href="https://github.com/abualshosh">&#64;abualshosh</a> |
 | Sudan-Khartoum | 15 | ▋ | #36 <a href="https://github.com/Moe-Baker">&#64;Moe-Baker</a> |
 | Sudan - Khartoum | 13 | ▌ | #14 <a href="https://github.com/MohdMuslim92">&#64;MohdMuslim92</a> |
-| Juba South Sudan | 13 | ▌ | #132 <a href="https://github.com/romeoplat">&#64;romeoplat</a> |
+| Juba South Sudan | 13 | ▌ | #131 <a href="https://github.com/romeoplat">&#64;romeoplat</a> |
 | Omdurman | 9 | ▍ | #48 <a href="https://github.com/almuez">&#64;almuez</a> |
 | Sudan Khartoum | 9 | ▍ | #65 <a href="https://github.com/Noor600">&#64;Noor600</a> |
 | السودان | 8 | ▍ | #274 <a href="https://github.com/Ahmed-Woode">&#64;Ahmed-Woode</a> |

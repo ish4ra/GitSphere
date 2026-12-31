@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NockiDevTech"><b>Lankoande Enock</b></a><br><sub>&#64;NockiDevTech · 59 followers</sub></td>
+<td><a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NockiDevTech"><b>Lankoande Enock</b></a><br><sub>&#64;NockiDevTech · 54 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">266</td>
 <td align="right">23</td>
@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/rmannnana"><img src="https://avatars.githubusercontent.com/u/110834576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmannnana"><b>B. Hermann NANA</b></a><br><sub>&#64;rmannnana · 8 followers</sub></td>
+<td><a href="https://github.com/rmannnana"><img src="https://avatars.githubusercontent.com/u/110834576?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rmannnana"><b>B. Hermann NANA</b></a><br><sub>&#64;rmannnana · 7 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">161</td>
 <td align="right">8</td>

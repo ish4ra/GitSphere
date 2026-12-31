@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">29</td>
 <td>Rust</td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/melody"><b>josejuanqm/melody</b></a><br><sub>A declarative UI framework that interprets YAML configuration and Lua scripting into fully native SwiftUI and Jetpack C…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">0</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/anndreloopez012.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anndreloopez012/campuslands-devs-javascript"><b>anndreloopez012/campuslands-devs-javascript</b></a><br><sub>Ejercicios basicos de JavaScript para estudiantes de Campuslands</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/melody"><b>josejuanqm/melody</b></a><br><sub>A declarative UI framework that interprets YAML configuration and Lua scripting into fully native SwiftUI and Jetpack C…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">0</td>
-<td>C</td>
 </tr>
 </tbody>
 </table>
@@ -747,7 +747,7 @@
 | Astro | 3 | █▌ | 332 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▌ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
-| Rust | 2 | █ | 534 | #9 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
+| Rust | 2 | █ | 537 | #9 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
 | CSS | 2 | █ | 482 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
 | Jupyter Notebook | 2 | █ | 140 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
 | Pascal | 2 | █ | 87 | #41 <a href="https://github.com/jachguate/jachLogMgr">jachguate/jachLogMgr</a> |
@@ -760,7 +760,7 @@
 | Dockerfile | 1 | ▌ | 39 | #60 <a href="https://github.com/sergioarmgpl/taller-docker">sergioarmgpl/taller-docker</a> |
 | Elixir | 1 | ▌ | 36 | #66 <a href="https://github.com/sagastume/boltx">sagastume/boltx</a> |
 | MDX | 1 | ▌ | 27 | #91 <a href="https://github.com/albizures/ThisWeekInGodot">albizures/ThisWeekInGodot</a> |
-| C | 1 | ▌ | 24 | #100 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
+| C | 1 | ▌ | 25 | #99 <a href="https://github.com/josejuanqm/melody">josejuanqm/melody</a> |
 
 </details>
 

@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/silexit8"><img src="https://avatars.githubusercontent.com/u/240969905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silexit8"><b>Walid</b></a><br><sub>&#64;silexit8 · 2 followers</sub></td>
+<td><a href="https://github.com/silexit8"><img src="https://avatars.githubusercontent.com/u/240969905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silexit8"><b>Walid</b></a><br><sub>&#64;silexit8 · 4 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">21</td>
 <td align="right">0</td>

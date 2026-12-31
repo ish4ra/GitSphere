@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/UnbreakableMJ"><img src="https://avatars.githubusercontent.com/u/34196588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnbreakableMJ"><b>Mohamed Hammad</b></a><br><sub>&#64;UnbreakableMJ · 14 followers</sub></td>
+<td><a href="https://github.com/UnbreakableMJ"><img src="https://avatars.githubusercontent.com/u/34196588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnbreakableMJ"><b>Mohamed Hammad</b></a><br><sub>&#64;UnbreakableMJ · 16 followers</sub></td>
 <td align="right"><b>3,754</b></td>
 <td align="right">2,427</td>
 <td align="right">1,212</td>
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Omix01"><img src="https://avatars.githubusercontent.com/u/126881332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omix01"><b>Omix01</b></a><br><sub>&#64;Omix01 · 8 followers</sub></td>
+<td><a href="https://github.com/Omix01"><img src="https://avatars.githubusercontent.com/u/126881332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omix01"><b>Omix01</b></a><br><sub>&#64;Omix01 · 9 followers</sub></td>
 <td align="right"><b>1,148</b></td>
 <td align="right">121</td>
 <td align="right">143</td>

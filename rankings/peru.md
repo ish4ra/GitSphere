@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;75k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;75k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PE.json">JSON</a>
 
 </div>
 
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>479</b></td>
-<td align="right">68</td>
+<td align="right"><b>485</b></td>
+<td align="right">69</td>
 <td>C</td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/enzoruiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzoruiz/3dbinpacking"><b>enzoruiz/3dbinpacking</b></a><br><sub>A python library for 3D Bin Packing</sub></td>
-<td align="right"><b>463</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">105</td>
 <td>Python</td>
 </tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/byte"><b>alainm23/byte</b></a><br><sub>A small and fast Apple Music player for the Linux desktop, built with Vala, GTK 4 and libadwaita. Unofficial, not affil…</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">19</td>
+<td>Vala</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/bregydoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bregydoc/bcidatasetIV2a"><b>bregydoc/bcidatasetIV2a</b></a><br><sub>This is a repository for BCI Competition 2008 dataset IV 2a fixed and optimized for python and numpy. This dataset is r…</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">20</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/alainm23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alainm23/byte"><b>alainm23/byte</b></a><br><sub>A small and fast Apple Music player for the Linux desktop, built with Vala, GTK 4 and libadwaita. Unofficial, not affil…</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">19</td>
-<td>Vala</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -669,8 +669,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">12</td>
+<td align="right"><b>159</b></td>
+<td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>

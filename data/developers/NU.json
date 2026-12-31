@@ -12,7 +12,7 @@
   {"rank":3,"id":"U_kgDOCPEvkQ","login":"ggai3","name":"Mark Caldwell","url":"https://github.com/ggai3","avatarUrl":"https://avatars.githubusercontent.com/u/150024081?s=80&v=4","followers":4,"publicRepos":15,"location":"South Nathantown, Niue","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":4,"id":"MDQ6VXNlcjkwNjEwNzk=","login":"Kasp42","name":"Vladislav Kasperov","url":"https://github.com/Kasp42","avatarUrl":"https://avatars.githubusercontent.com/u/9061079?s=80&v=4","followers":3,"publicRepos":20,"location":"Niue","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":5,"id":"U_kgDOCtNu2Q","login":"numbultrascream","name":null,"url":"https://github.com/numbultrascream","avatarUrl":"https://avatars.githubusercontent.com/u/181628633?s=80&v=4","followers":0,"publicRepos":4,"location":"Niue (NU)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":6,"id":"U_kgDOCTIU2w","login":"Nuggetinator","name":"Nuggetinator","url":"https://github.com/Nuggetinator","avatarUrl":"https://avatars.githubusercontent.com/u/154277083?s=80&v=4","followers":0,"publicRepos":3,"location":"Alofi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
+  {"rank":6,"id":"U_kgDOCTIU2w","login":"Nuggetinator","name":"Nuggetinator","url":"https://github.com/Nuggetinator","avatarUrl":"https://avatars.githubusercontent.com/u/154277083?s=80&v=4","followers":0,"publicRepos":3,"location":"Alofi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":7,"id":"U_kgDOCtJ_2Q","login":"rothbloodfire","name":null,"url":"https://github.com/rothbloodfire","avatarUrl":"https://avatars.githubusercontent.com/u/181567449?s=80&v=4","followers":0,"publicRepos":3,"location":"Niue (NU)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":8,"id":"U_kgDOCutyVw","login":"zninjazibookscore","name":null,"url":"https://github.com/zninjazibookscore","avatarUrl":"https://avatars.githubusercontent.com/u/183202391?s=80&v=4","followers":0,"publicRepos":3,"location":"Niue (NU)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":9,"id":"U_kgDOBbsrCg","login":"Sherdkull","name":null,"url":"https://github.com/Sherdkull","avatarUrl":"https://avatars.githubusercontent.com/u/96152330?s=80&v=4","followers":0,"publicRepos":2,"location":"Niue","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -23,8 +23,8 @@
   {"rank":14,"id":"U_kgDODdC8pQ","login":"r2hipa","name":"Ar-Tu Hipa","url":"https://github.com/r2hipa","avatarUrl":"https://avatars.githubusercontent.com/u/231783589?s=80&v=4","followers":0,"publicRepos":0,"location":"Niue","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":15,"id":"MDQ6VXNlcjYyODYxMTQ0","login":"Reign23319","name":"Reign23319","url":"https://github.com/Reign23319","avatarUrl":"https://avatars.githubusercontent.com/u/62861144?s=80&v=4","followers":0,"publicRepos":0,"location":"Niue","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "483db57688156431",
-"updatedAt": "2026-12-30T21:57:36.185Z",
+"contentHash": "ac64edd148ea6e5e",
+"updatedAt": "2026-12-31T19:24:08.553Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-30T21:57:36.185Z"
+"generatedAt": "2026-12-31T19:24:08.553Z"
 }

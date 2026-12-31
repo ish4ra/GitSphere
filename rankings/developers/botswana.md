@@ -598,59 +598,59 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/loadedcypher"><img src="https://avatars.githubusercontent.com/u/56274433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loadedcypher"><b>Tumo Dambuza</b></a><br><sub>&#64;loadedcypher</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">6</td>
+<td><sub>Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/DuncanMopuleng"><img src="https://avatars.githubusercontent.com/u/21852288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DuncanMopuleng"><b>Duncan Mopuleng</b></a><br><sub>&#64;DuncanMopuleng</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td><sub>Botswana, Thamaga</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Legakwa"><img src="https://avatars.githubusercontent.com/u/44933649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Legakwa"><b>Legakwa</b></a><br><sub>&#64;Legakwa</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">4</td>
 <td><sub>Gaborone</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/geek911"><img src="https://avatars.githubusercontent.com/u/39521116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geek911"><b>Moses Chawawa</b></a><br><sub>&#64;geek911</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">93</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/kitsoNamane"><img src="https://avatars.githubusercontent.com/u/10577404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kitsoNamane"><b>Kitso Gidion Namane</b></a><br><sub>&#64;kitsoNamane</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">61</td>
 <td><sub>Gaborone, Botswana, Africa</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/TumeloKg"><img src="https://avatars.githubusercontent.com/u/25701317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TumeloKg"><b>YoungGuru</b></a><br><sub>&#64;TumeloKg</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">29</td>
 <td><sub>Gaborone Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Modise-Kgosi"><img src="https://avatars.githubusercontent.com/u/159142681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Modise-Kgosi"><b>Modise Kgosi Moremedi</b></a><br><sub>&#64;Modise-Kgosi</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">13</td>
 <td><sub>GABORONE</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/twice"><img src="https://avatars.githubusercontent.com/u/406968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twice"><b>Twice Chwenyane</b></a><br><sub>&#64;twice</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">12</td>
 <td><sub>Gaborone, Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/loadedcypher"><img src="https://avatars.githubusercontent.com/u/56274433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loadedcypher"><b>Tumo Dambuza</b></a><br><sub>&#64;loadedcypher</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">6</td>
-<td><sub>Botswana</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

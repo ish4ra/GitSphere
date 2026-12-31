@@ -458,31 +458,31 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/atuuuuuuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atuuuuuuu/Convrt"><b>atuuuuuuu/Convrt</b></a><br><sub>Hold Shift while dragging a file to convert it. Free, open-source macOS menu bar app for images, audio, video and PDFs.…</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/biligunb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biligunb/qplugin"><b>biligunb/qplugin</b></a><br><sub>QPay WordPress plugin</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/ochko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ochko/stardict-mn-dics"><b>ochko/stardict-mn-dics</b></a><br><sub>Mongolian dictionaries for Stardict</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/datasprayio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/datasprayio/open-next-cdk"><b>datasprayio/open-next-cdk</b></a><br><sub>Deploy a NextJS application using AWS CDK</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/atuuuuuuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atuuuuuuu/Convrt"><b>atuuuuuuu/Convrt</b></a><br><sub>Hold Shift while dragging a file to convert it. Free, open-source macOS menu bar app for images, audio, video and PDFs.…</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">0</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -752,7 +752,7 @@
 | ActionScript | 1 | ▋ | 35 | #30 <a href="https://github.com/dolgion1/FlashPunk-JRPG-Engine">dolgion1/FlashPunk-JRPG-Engine</a> |
 | C | 1 | ▋ | 24 | #42 <a href="https://github.com/ochko/safeexec">ochko/safeexec</a> |
 | Scheme | 1 | ▋ | 22 | #50 <a href="https://github.com/tortuvshin/intelligo-market">tortuvshin/intelligo-market</a> |
-| Swift | 1 | ▋ | 16 | #66 <a href="https://github.com/atuuuuuuu/Convrt">atuuuuuuu/Convrt</a> |
+| Swift | 1 | ▋ | 17 | #63 <a href="https://github.com/atuuuuuuu/Convrt">atuuuuuuu/Convrt</a> |
 | Haskell | 1 | ▋ | 11 | #84 <a href="https://github.com/iohkedu-Mn2020/haskell-2020">iohkedu-Mn2020/haskell-2020</a> |
 | C# | 1 | ▋ | 10 | #92 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
 

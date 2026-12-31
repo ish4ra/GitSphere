@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated niri bootc image</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">51</td>
 <td>Shell</td>
 </tr>
@@ -479,44 +479,44 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
+<td align="right"><b>170</b></td>
+<td align="right">28</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/enriquephl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enriquephl/QuantumultX_config"><b>enriquephl/QuantumultX&#95;config</b></a><br><sub>Personal use. Just serve my purpose.</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>170</b></td>
 <td align="right">10</td>
 <td>Vim Snippet</td>
 </tr>
 <tr>
-<td align="right">67</td>
-<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">30</td>
+<td align="right">68</td>
+<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kromgo"><b>home-operations/kromgo</b></a><br><sub>Build badges and graphs from PromQL and share them in your READMEs</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/curveresearch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curveresearch/curvesim"><b>curveresearch/curvesim</b></a><br><sub>Simulates Curve Finance pools</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kromgo"><b>home-operations/kromgo</b></a><br><sub>Build badges and graphs from PromQL and share them in your READMEs</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">8</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
-<td align="right"><b>163</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">16</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">217</td>
+<td align="right"><b>161</b></td>
+<td align="right">218</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -747,11 +747,11 @@
 | Ruby | 3 | █▉ | 1.4k | #17 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 356 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
-| HTML | 2 | █▎ | 297 | #68 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
+| HTML | 2 | █▎ | 297 | #69 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 322 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
-| Vim Snippet | 1 | ▋ | 169 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
+| Vim Snippet | 1 | ▋ | 170 | #67 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
 | CSS | 1 | ▋ | 127 | #86 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
 | Swift | 1 | ▋ | 121 | #90 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |
 

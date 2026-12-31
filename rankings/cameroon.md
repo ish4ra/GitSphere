@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CM.json">JSON</a>
 
 </div>
 
@@ -144,23 +144,23 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert"><b>donaldte/azure-devops-bootcamp-zero-a-expert</b></a><br><sub>Dépôt pour apprendre Azure à partir de zéro. Ce dépôt couvre l&#39;ensemble des fondamentaux d&#39;Azure requis pour un ingénie…</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">187</td>
+<td align="right"><b>169</b></td>
+<td align="right">188</td>
 <td>HCL</td>
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/Formation-Devops"><b>donaldte/Formation-Devops</b></a><br><sub>Formation DevOps DevOps avec Linux, Shell, Git/GitHub, AWS et CI/CD, Jenkins, Terraform, K8s, Ansible, ArgoCD, Projet,…</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">201</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/Njong392.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Njong392/Abbreve"><b>Njong392/Abbreve</b></a><br><sub>A simple website, that fills out abbreviations for popular slangs.</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">186</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/donaldte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donaldte/Formation-Devops"><b>donaldte/Formation-Devops</b></a><br><sub>Formation DevOps DevOps avec Linux, Shell, Git/GitHub, AWS et CI/CD, Jenkins, Terraform, K8s, Ansible, ArgoCD, Projet,…</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">198</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -747,7 +747,7 @@
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
 | CSS | 1 | ▍ | 379 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 247 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
-| HCL | 1 | ▍ | 168 | #18 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
+| HCL | 1 | ▍ | 169 | #18 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
 | MQL5 | 1 | ▍ | 150 | #23 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |
 | VHDL | 1 | ▍ | 78 | #39 <a href="https://github.com/douggilliland/MultiComp">douggilliland/MultiComp</a> |
 | Go | 1 | ▍ | 51 | #54 <a href="https://github.com/yayolande/go-template-lsp">yayolande/go-template-lsp</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
-- **Location discovery:** term 76 of 115 in round 1.
+- **Location discovery:** term 79 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/andrewtimberlake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewtimberlake/elixir-mail"><b>andrewtimberlake/elixir-mail</b></a><br><sub>Build composable mail messages</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td>Elixir</td>
 </tr>
 <tr>

@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
+<td align="right"><b>171</b></td>
+<td align="right">45</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/mathiasgrimm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathiasgrimm/laravel-dot-env-gen"><b>mathiasgrimm/laravel-dot-env-gen</b></a> <sub>archived</sub><br><sub>generates a .env.gen file based on the existing project source code. Analises for not used .env variables and variables…</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">9</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">42</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
