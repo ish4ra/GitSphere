@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel · 10,441 followers</sub></td>
+<td><a href="https://github.com/wizardforcel"><img src="https://avatars.githubusercontent.com/u/5080126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wizardforcel"><b>布客飞龙</b></a><br><sub>&#64;wizardforcel · 10,442 followers</sub></td>
 <td align="right"><b>50,807</b></td>
 <td align="right">50,680</td>
 <td align="right">5</td>
@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/chyroc"><img src="https://avatars.githubusercontent.com/u/15604894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chyroc"><b>chyroc</b></a><br><sub>&#64;chyroc · 998 followers</sub></td>
+<td align="right"><b>17,382</b></td>
+<td align="right">5,365</td>
+<td align="right">2,450</td>
+<td align="right">7,449</td>
+<td align="right">2,082</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone · 12,818 followers</sub></td>
 <td align="right"><b>17,135</b></td>
 <td align="right">13,193</td>
 <td align="right">280</td>
 <td align="right">625</td>
 <td align="right">3,005</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/chyroc"><img src="https://avatars.githubusercontent.com/u/15604894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chyroc"><b>chyroc</b></a><br><sub>&#64;chyroc · 998 followers</sub></td>
-<td align="right"><b>16,057</b></td>
-<td align="right">4,897</td>
-<td align="right">1,988</td>
-<td align="right">7,451</td>
-<td align="right">1,685</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -710,6 +710,15 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorrycc"><b>chencheng (云谦)</b></a><br><sub>&#64;sorrycc · 14,934 followers</sub></td>
+<td align="right"><b>4,105</b></td>
+<td align="right">3,110</td>
+<td align="right">457</td>
+<td align="right">442</td>
+<td align="right">48</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/dreamsxin"><img src="https://avatars.githubusercontent.com/u/314295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamsxin"><b>Dreamszhu</b></a><br><sub>&#64;dreamsxin · 309 followers</sub></td>
 <td align="right"><b>4,085</b></td>
 <td align="right">4,003</td>
@@ -718,7 +727,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/lsongdev"><img src="https://avatars.githubusercontent.com/u/1323768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsongdev"><b>Lsong</b></a><br><sub>&#64;lsongdev · 662 followers</sub></td>
 <td align="right"><b>4,071</b></td>
 <td align="right">3,938</td>
@@ -727,7 +736,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/wangshijun"><img src="https://avatars.githubusercontent.com/u/719985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wangshijun"><b>shijun</b></a><br><sub>&#64;wangshijun · 511 followers</sub></td>
 <td align="right"><b>4,054</b></td>
 <td align="right">4,022</td>
@@ -736,22 +745,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/moonrailgun"><img src="https://avatars.githubusercontent.com/u/6964737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moonrailgun"><b>moonrailgun</b></a><br><sub>&#64;moonrailgun · 398 followers</sub></td>
 <td align="right"><b>3,988</b></td>
 <td align="right">3,789</td>
 <td align="right">144</td>
 <td align="right">0</td>
 <td align="right">20</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/sorrycc"><img src="https://avatars.githubusercontent.com/u/35128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sorrycc"><b>chencheng (云谦)</b></a><br><sub>&#64;sorrycc · 14,934 followers</sub></td>
-<td align="right"><b>3,961</b></td>
-<td align="right">2,986</td>
-<td align="right">433</td>
-<td align="right">445</td>
-<td align="right">50</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -800,7 +800,7 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/RicterZ"><img src="https://avatars.githubusercontent.com/u/5282759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicterZ"><b>Ricter Zheng</b></a><br><sub>&#64;RicterZ · 2,458 followers</sub></td>
+<td><a href="https://github.com/RicterZ"><img src="https://avatars.githubusercontent.com/u/5282759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicterZ"><b>Ricter Zheng</b></a><br><sub>&#64;RicterZ · 2,459 followers</sub></td>
 <td align="right"><b>3,777</b></td>
 <td align="right">3,521</td>
 <td align="right">216</td>
@@ -1399,16 +1399,16 @@
 | 547 | [Ru1e](https://github.com/sv3nbeast) <sub>&#64;sv3nbeast</sub> | **137** | 123 | 8 | 0 | 1 |
 | 548 | [Rocky Chen](https://github.com/Rockyzsu) <sub>&#64;Rockyzsu</sub> | **137** | 107 | 0 | 0 | 0 |
 | 549 | [Cm Wang](https://github.com/chunmingwang) <sub>&#64;chunmingwang</sub> | **136** | 40 | 13 | 2 | 19 |
-| 550 | [Crifan Li](https://github.com/crifan) <sub>&#64;crifan</sub> | **135** | 125 | 0 | 0 | 0 |
-| 551 | [Akkariin](https://github.com/kasuganosoras) <sub>&#64;kasuganosoras</sub> | **135** | 113 | 4 | 0 | 6 |
-| 552 | [JG](https://github.com/jackeyGao) <sub>&#64;jackeyGao</sub> | **134** | 126 | 4 | 0 | 1 |
-| 553 | [matrixbirds](https://github.com/Matrixbirds) <sub>&#64;Matrixbirds</sub> | **133** | 121 | 4 | 0 | 2 |
-| 554 | [Haochuan Guo](https://github.com/wooparadog) <sub>&#64;wooparadog</sub> | **133** | 102 | 17 | 2 | 3 |
-| 555 | [finscn](https://github.com/finscn) <sub>&#64;finscn</sub> | **132** | 1 | 14 | 0 | 102 |
-| 556 | [owenliang](https://github.com/owenliang) <sub>&#64;owenliang</sub> | **130** | 101 | 3 | 0 | 1 |
-| 557 | [Xuefen](https://github.com/Sprinter1999) <sub>&#64;Sprinter1999</sub> | **129** | 109 | 13 | 0 | 1 |
-| 558 | [Hakusai Zhang](https://github.com/summershrimp) <sub>&#64;summershrimp</sub> | **129** | 100 | 5 | 0 | 7 |
-| 559 | [Monkey • D • Code](https://github.com/shaonianzhentan) <sub>&#64;shaonianzhentan</sub> | **128** | 99 | 21 | 0 | 1 |
+| 550 | [Akkariin](https://github.com/kasuganosoras) <sub>&#64;kasuganosoras</sub> | **135** | 113 | 4 | 0 | 6 |
+| 551 | [JG](https://github.com/jackeyGao) <sub>&#64;jackeyGao</sub> | **134** | 126 | 4 | 0 | 1 |
+| 552 | [matrixbirds](https://github.com/Matrixbirds) <sub>&#64;Matrixbirds</sub> | **133** | 121 | 4 | 0 | 2 |
+| 553 | [Haochuan Guo](https://github.com/wooparadog) <sub>&#64;wooparadog</sub> | **133** | 102 | 17 | 2 | 3 |
+| 554 | [finscn](https://github.com/finscn) <sub>&#64;finscn</sub> | **132** | 1 | 14 | 0 | 102 |
+| 555 | [owenliang](https://github.com/owenliang) <sub>&#64;owenliang</sub> | **130** | 101 | 3 | 0 | 1 |
+| 556 | [Xuefen](https://github.com/Sprinter1999) <sub>&#64;Sprinter1999</sub> | **129** | 109 | 13 | 0 | 1 |
+| 557 | [Hakusai Zhang](https://github.com/summershrimp) <sub>&#64;summershrimp</sub> | **129** | 100 | 5 | 0 | 7 |
+| 558 | [Monkey • D • Code](https://github.com/shaonianzhentan) <sub>&#64;shaonianzhentan</sub> | **128** | 99 | 21 | 0 | 1 |
+| 559 | [Crifan Li](https://github.com/crifan) <sub>&#64;crifan</sub> | **126** | 116 | 0 | 0 | 0 |
 | 560 | [taoso](https://github.com/taoso) <sub>&#64;taoso</sub> | **125** | 109 | 9 | 0 | 3 |
 | 561 | [WeAct Studio](https://github.com/WeActStudio) <sub>&#64;WeActStudio</sub> | **125** | 93 | 0 | 0 | 0 |
 | 562 | [Frank Luo](https://github.com/longluo) <sub>&#64;longluo</sub> | **124** | 119 | 0 | 0 | 3 |
@@ -1842,7 +1842,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Yegor Bugayenko](https://github.com/yegor256) <sub>&#64;yegor256</sub> | **9,683** | #2 |
-| 🥈 | [chyroc](https://github.com/chyroc) <sub>&#64;chyroc</sub> | **7,451** | #12 |
+| 🥈 | [chyroc](https://github.com/chyroc) <sub>&#64;chyroc</sub> | **7,449** | #11 |
 | 🥉 | [Xiang Xiao](https://github.com/xiaoxiang781216) <sub>&#64;xiaoxiang781216</sub> | **6,250** | #45 |
 | 4 | [Jiahan Chen](https://github.com/chenjiahan) <sub>&#64;chenjiahan</sub> | **2,818** | #16 |
 | 5 | [Chris An](https://github.com/overtrue) <sub>&#64;overtrue</sub> | **2,436** | #13 |
@@ -1860,12 +1860,12 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [lif](https://github.com/majiayu000) <sub>&#64;majiayu000</sub> | **4,546** | #7 |
-| 🥈 | [yetone](https://github.com/yetone) <sub>&#64;yetone</sub> | **3,005** | #11 |
+| 🥈 | [yetone](https://github.com/yetone) <sub>&#64;yetone</sub> | **3,005** | #12 |
 | 🥉 | [Yegor Bugayenko](https://github.com/yegor256) <sub>&#64;yegor256</sub> | **2,660** | #2 |
 | 4 | [jolestar](https://github.com/jolestar) <sub>&#64;jolestar</sub> | **2,614** | #17 |
 | 5 | [YuTengjing](https://github.com/tjx666) <sub>&#64;tjx666</sub> | **2,493** | #23 |
 | 6 | [题叶](https://github.com/tiye) <sub>&#64;tiye</sub> | **2,437** | #5 |
-| 7 | [chyroc](https://github.com/chyroc) <sub>&#64;chyroc</sub> | **1,685** | #12 |
+| 7 | [chyroc](https://github.com/chyroc) <sub>&#64;chyroc</sub> | **2,082** | #11 |
 | 8 | [Hal](https://github.com/loonghao) <sub>&#64;loonghao</sub> | **1,556** | #6 |
 | 9 | [Marvin Zhang](https://github.com/tikazyq) <sub>&#64;tikazyq</sub> | **1,546** | #18 |
 | 10 | [Afloat](https://github.com/Afloat16) <sub>&#64;Afloat16</sub> | **988** | #22 |

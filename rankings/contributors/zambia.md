@@ -1411,19 +1411,19 @@
 | 559 | [Daniel Madalitso Phiri](https://github.com/malgamves) <sub>&#64;malgamves</sub> | **27** | 21 | 2 | 0 | 0 |
 | 560 | [Geoffrey Jay Zimba](https://github.com/jayzimba) <sub>&#64;jayzimba</sub> | **27** | 21 | 0 | 0 | 0 |
 | 561 | [Kitanga Nday](https://github.com/Kitanga) <sub>&#64;Kitanga</sub> | **27** | 20 | 1 | 0 | 0 |
-| 562 | [Chawana Maseka](https://github.com/majimba) <sub>&#64;majimba</sub> | **27** | 18 | 1 | 0 | 0 |
-| 563 | [Kondwani Nyanga](https://github.com/kondwaninyanga771) <sub>&#64;kondwaninyanga771</sub> | **27** | 17 | 2 | 2 | 0 |
-| 564 | [Bartholomew Kapepula](https://github.com/barthkapepula) <sub>&#64;barthkapepula</sub> | **26** | 25 | 0 | 0 | 0 |
-| 565 | [Joshua Chipile](https://github.com/sjtgs) <sub>&#64;sjtgs</sub> | **26** | 24 | 0 | 0 | 0 |
-| 566 | [NICKY CHIBILIKA](https://github.com/nickych) <sub>&#64;nickych</sub> | **26** | 24 | 0 | 0 | 0 |
-| 567 | [Kango Chipaila](https://github.com/KangoChipaila) <sub>&#64;KangoChipaila</sub> | **26** | 24 | 0 | 0 | 0 |
-| 568 | [Michael Phiri](https://github.com/michael-codesjs) <sub>&#64;michael-codesjs</sub> | **26** | 23 | 0 | 0 | 0 |
-| 569 | [Nixon phiri](https://github.com/Nixn-art) <sub>&#64;Nixn-art</sub> | **26** | 22 | 0 | 0 | 0 |
-| 570 | [Kēād çōdēs](https://github.com/flostar-dekead) <sub>&#64;flostar-dekead</sub> | **26** | 21 | 0 | 0 | 0 |
-| 571 | [Stephen zulu](https://github.com/szulucodx) <sub>&#64;szulucodx</sub> | **26** | 19 | 0 | 0 | 0 |
-| 572 | [Nomsa Mwansa Ngoma](https://github.com/mwansa21) <sub>&#64;mwansa21</sub> | **26** | 18 | 0 | 0 | 0 |
-| 573 | [Mirriam Nkh](https://github.com/mirriamcodes) <sub>&#64;mirriamcodes</sub> | **26** | 18 | 0 | 0 | 0 |
-| 574 | [Richard malambo](https://github.com/richardmalambo260-ai) <sub>&#64;richardmalambo260-ai</sub> | **26** | 18 | 0 | 0 | 0 |
+| 562 | [Kondwani Nyanga](https://github.com/kondwaninyanga771) <sub>&#64;kondwaninyanga771</sub> | **27** | 17 | 2 | 2 | 0 |
+| 563 | [Bartholomew Kapepula](https://github.com/barthkapepula) <sub>&#64;barthkapepula</sub> | **26** | 25 | 0 | 0 | 0 |
+| 564 | [Joshua Chipile](https://github.com/sjtgs) <sub>&#64;sjtgs</sub> | **26** | 24 | 0 | 0 | 0 |
+| 565 | [NICKY CHIBILIKA](https://github.com/nickych) <sub>&#64;nickych</sub> | **26** | 24 | 0 | 0 | 0 |
+| 566 | [Kango Chipaila](https://github.com/KangoChipaila) <sub>&#64;KangoChipaila</sub> | **26** | 24 | 0 | 0 | 0 |
+| 567 | [Michael Phiri](https://github.com/michael-codesjs) <sub>&#64;michael-codesjs</sub> | **26** | 23 | 0 | 0 | 0 |
+| 568 | [Nixon phiri](https://github.com/Nixn-art) <sub>&#64;Nixn-art</sub> | **26** | 22 | 0 | 0 | 0 |
+| 569 | [Kēād çōdēs](https://github.com/flostar-dekead) <sub>&#64;flostar-dekead</sub> | **26** | 21 | 0 | 0 | 0 |
+| 570 | [Stephen zulu](https://github.com/szulucodx) <sub>&#64;szulucodx</sub> | **26** | 19 | 0 | 0 | 0 |
+| 571 | [Nomsa Mwansa Ngoma](https://github.com/mwansa21) <sub>&#64;mwansa21</sub> | **26** | 18 | 0 | 0 | 0 |
+| 572 | [Mirriam Nkh](https://github.com/mirriamcodes) <sub>&#64;mirriamcodes</sub> | **26** | 18 | 0 | 0 | 0 |
+| 573 | [Richard malambo](https://github.com/richardmalambo260-ai) <sub>&#64;richardmalambo260-ai</sub> | **26** | 18 | 0 | 0 | 0 |
+| 574 | [Chawana Maseka](https://github.com/majimba) <sub>&#64;majimba</sub> | **26** | 17 | 1 | 0 | 0 |
 | 575 | [Chibuye Kunda](https://github.com/chibuye99) <sub>&#64;chibuye99</sub> | **26** | 16 | 5 | 0 | 0 |
 | 576 | [saraii03](https://github.com/saraii03) <sub>&#64;saraii03</sub> | **26** | 13 | 7 | 0 | 0 |
 | 577 | [Richard Mutakwa](https://github.com/Richarddd-M) <sub>&#64;Richarddd-M</sub> | **25** | 24 | 0 | 0 | 0 |

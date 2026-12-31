@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/chrhi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrhi/studio"><b>chrhi/studio</b></a><br><sub>Abdullah Agency is a sleek and engaging multi-page agency website template, skillfully crafted using Next.js, Tailwind…</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">47</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/haithamaouati.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haithamaouati/BW11"><b>haithamaouati/BW11</b></a><br><sub>Bypass Windows 11 System Requirements</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">38</td>
 <td>Batchfile</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/spyrat"><b>M4sc3r4n0/spyrat</b></a><br><sub>Python Remote Access Trojan</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">48</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/chrhi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrhi/studio"><b>chrhi/studio</b></a><br><sub>Abdullah Agency is a sleek and engaging multi-page agency website template, skillfully crafted using Next.js, Tailwind…</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">47</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -746,7 +746,7 @@
 | Jupyter Notebook | 2 | ▋ | 3.5k | #2 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
 | Vue | 2 | ▋ | 855 | #17 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
 | Swift | 2 | ▋ | 671 | #21 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
-| Batchfile | 2 | ▋ | 286 | #71 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
+| Batchfile | 2 | ▋ | 286 | #72 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | GDScript | 1 | ▎ | 368 | #31 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | Pascal | 1 | ▎ | 320 | #35 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | Rust | 1 | ▎ | 287 | #40 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |

@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ALIILAPRO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ALIILAPRO/v2rayNG-Config"><b>ALIILAPRO/v2rayNG-Config</b></a><br><sub>Get new and fast config for bypassing net.</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">53</td>
 <td>HTML</td>
 </tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/ParsaKSH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParsaKSH/spoof-tunnel"><b>ParsaKSH/spoof-tunnel</b></a><br><sub>client-server tunnel with IP-Spoofing</sub></td>
 <td align="right"><b>371</b></td>
-<td align="right">116</td>
+<td align="right">117</td>
 <td>Go</td>
 </tr>
 <tr>

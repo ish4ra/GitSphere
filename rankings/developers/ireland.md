@@ -774,18 +774,18 @@
 | 140 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **229** | 254 | <sub>Ireland</sub> |
 | 141 | [Owen Shepherd](https://github.com/414owen) <sub>&#64;414owen</sub> | **228** | 193 | <sub>Ireland</sub> |
 | 142 | [Pablo Gonzalez](https://github.com/pgonzaleznetwork) <sub>&#64;pgonzaleznetwork</sub> | **227** | 75 | <sub>Ireland</sub> |
-| 143 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **226** | 117 | <sub>Ireland, Clonmel</sub> |
+| 143 | [Dealga McArdle](https://github.com/zeffii) <sub>&#64;zeffii</sub> | **226** | 118 | <sub>Ireland, Clonmel</sub> |
 | 144 | [Ashteya Biharisingh](https://github.com/ashteya) <sub>&#64;ashteya</sub> | **225** | 19 | <sub>Cork, Ireland</sub> |
-| 145 | [David Álvarez Rosa](https://github.com/david-alvarez-rosa) <sub>&#64;david-alvarez-rosa</sub> | **220** | 32 | <sub>Dublin, Ireland</sub> |
-| 146 | [Ranga Vadhineni](https://github.com/rangav) <sub>&#64;rangav</sub> | **219** | 58 | <sub>Dublin, Ireland</sub> |
-| 147 | [Ian Duffy](https://github.com/imduffy15) <sub>&#64;imduffy15</sub> | **218** | 247 | <sub>Ireland</sub> |
+| 145 | [David Álvarez Rosa](https://github.com/david-alvarez-rosa) <sub>&#64;david-alvarez-rosa</sub> | **221** | 32 | <sub>Dublin, Ireland</sub> |
+| 146 | [Ian Duffy](https://github.com/imduffy15) <sub>&#64;imduffy15</sub> | **219** | 247 | <sub>Ireland</sub> |
+| 147 | [Ranga Vadhineni](https://github.com/rangav) <sub>&#64;rangav</sub> | **219** | 58 | <sub>Dublin, Ireland</sub> |
 | 148 | [Shish](https://github.com/shish) <sub>&#64;shish</sub> | **216** | 172 | <sub>Dublin, Ireland</sub> |
 | 149 | [Adrian Cooney](https://github.com/adriancooney) <sub>&#64;adriancooney</sub> | **215** | 137 | <sub>Ireland</sub> |
 | 150 | [Alexsandro Souza](https://github.com/apssouza22) <sub>&#64;apssouza22</sub> | **215** | 85 | <sub>Dublin - Ireland</sub> |
 | 151 | [Anton Whalley](https://github.com/No9) <sub>&#64;No9</sub> | **208** | 398 | <sub>Dublin</sub> |
-| 152 | [Fabio Cerqueira](https://github.com/fabiocerqueira) <sub>&#64;fabiocerqueira</sub> | **208** | 41 | <sub>Ireland</sub> |
-| 153 | [Matt Rudge](https://github.com/lechien73) <sub>&#64;lechien73</sub> | **207** | 154 | <sub>Dublin, Ireland</sub> |
-| 154 | [Thiago Kenji Okada](https://github.com/thiagokokada) <sub>&#64;thiagokokada</sub> | **207** | 117 | <sub>Dublin, Ireland</sub> |
+| 152 | [Matt Rudge](https://github.com/lechien73) <sub>&#64;lechien73</sub> | **207** | 154 | <sub>Dublin, Ireland</sub> |
+| 153 | [Thiago Kenji Okada](https://github.com/thiagokokada) <sub>&#64;thiagokokada</sub> | **207** | 117 | <sub>Dublin, Ireland</sub> |
+| 154 | [Fabio Cerqueira](https://github.com/fabiocerqueira) <sub>&#64;fabiocerqueira</sub> | **207** | 41 | <sub>Ireland</sub> |
 | 155 | [Aemie Jariwala](https://github.com/AemieJ) <sub>&#64;AemieJ</sub> | **206** | 77 | <sub>Dublin, Ireland</sub> |
 | 156 | [Nayeon Ryann Keum](https://github.com/NayeonKeum) <sub>&#64;NayeonKeum</sub> | **206** | 62 | <sub>Dublin</sub> |
 | 157 | [Alex Martinelli](https://github.com/5agado) <sub>&#64;5agado</sub> | **205** | 21 | <sub>Dublin, Ireland</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>94</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;343 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>94</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;342 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IO.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/silkjs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silkjs/tedis"><b>silkjs/tedis</b></a><br><sub>redis client with typescript and esnext for nodejs</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
@@ -696,7 +696,7 @@
 | Java | 6 | █▋ | 20 | #3 <a href="https://github.com/3rd-Stage-ACP-SUE-ABH/Java-Rasterizer">3rd-Stage-ACP-SUE-ABH/Java-Rasterizer</a> |
 | JavaScript | 5 | █▍ | 22 | #4 <a href="https://github.com/txdywy/ubuntu_vpn">txdywy/ubuntu&#95;vpn</a> |
 | Shell | 5 | █▍ | 5 | #31 <a href="https://github.com/LixvYang/selefra-terraform-provider-akamai">LixvYang/selefra-terraform-provider-aka…</a> |
-| TypeScript | 4 | █▏ | 147 | #1 <a href="https://github.com/silkjs/tedis">silkjs/tedis</a> |
+| TypeScript | 4 | █▏ | 146 | #1 <a href="https://github.com/silkjs/tedis">silkjs/tedis</a> |
 | C++ | 2 | ▌ | 2 | #37 <a href="https://github.com/LixvYang/TinySTL">LixvYang/TinySTL</a> |
 | Rust | 2 | ▌ | 2 | #14 <a href="https://github.com/LixvYang/mixin-sdk-rs">LixvYang/mixin-sdk-rs</a> |
 | Vue | 2 | ▌ | 2 | #22 <a href="https://github.com/LixvYang/fluxor-governance-ui">LixvYang/fluxor-governance-ui</a> |

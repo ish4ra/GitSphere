@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 66</sub> | <a href="../contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟢 18</sub></a> |
+| <a href="../mayotte.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 67</sub> | <a href="../contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>66</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;96 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;96 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
 
 </div>
 
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/Dronego"><img src="https://avatars.githubusercontent.com/u/8832607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dronego"><b>Mathey Jerome</b></a><br><sub>&#64;Dronego</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
@@ -472,13 +472,20 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/MULTISERVICEGRANDSUDMAYOTTE"><img src="https://avatars.githubusercontent.com/u/367063710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MULTISERVICEGRANDSUDMAYOTTE"><b>RASSOULOU Djaoidou</b></a><br><sub>&#64;MULTISERVICEGRANDSUDMAYOTTE</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>MAYOTTE</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/rbnlepeti72"><img src="https://avatars.githubusercontent.com/u/92257872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbnlepeti72"><b>Rbnlepeti72</b></a><br><sub>&#64;rbnlepeti72</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Mayotte</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Syl20-Ghysens"><img src="https://avatars.githubusercontent.com/u/88830312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syl20-Ghysens"><b>SYLVAIN GHYSENS</b></a><br><sub>&#64;Syl20-Ghysens</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -492,7 +499,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 66 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 67 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

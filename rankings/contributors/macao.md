@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanKung"><b>Elder Ryan</b></a><br><sub>&#64;RyanKung · 208 followers</sub></td>
+<td><a href="https://github.com/RyanKung"><img src="https://avatars.githubusercontent.com/u/662346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanKung"><b>Elder Ryan</b></a><br><sub>&#64;RyanKung · 209 followers</sub></td>
 <td align="right"><b>8,360</b></td>
 <td align="right">6,204</td>
 <td align="right">1,579</td>

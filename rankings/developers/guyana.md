@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Pikaboo-x3"><img src="https://avatars.githubusercontent.com/u/204652527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pikaboo-x3"><b>Pikaboo / Dree</b></a><br><sub>&#64;Pikaboo-x3</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">0</td>
 <td><sub>mostly around. Crk area or near spawn/above bak…</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/starfelltraveler"><img src="https://avatars.githubusercontent.com/u/178031920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starfelltraveler"><b>⑅ ． haruヽzai</b></a><br><sub>&#64;starfelltraveler</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">0</td>
 <td><sub>𓂅 docks・mcyt・gi area・w/ friends</sub></td>
 </tr>

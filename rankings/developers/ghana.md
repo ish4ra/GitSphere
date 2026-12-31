@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/evansachie"><img src="https://avatars.githubusercontent.com/u/102630199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evansachie"><b>Evans Acheampong</b></a><br><sub>&#64;evansachie</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">78</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -1086,7 +1086,7 @@
 | 444 | [Richmond Amoah](https://github.com/Richie0419) <sub>&#64;Richie0419</sub> | **46** | 18 | <sub>Accra, Ghana</sub> |
 | 445 | [Opoku Gordon](https://github.com/OMGgordon) <sub>&#64;OMGgordon</sub> | **46** | 17 | <sub>Accra, Ghana</sub> |
 | 446 | [Donald Edinam](https://github.com/Donald-Edinam) <sub>&#64;Donald-Edinam</sub> | **45** | 181 | <sub>Accra, Ghana</sub> |
-| 447 | [Seth Addo](https://github.com/seths10) <sub>&#64;seths10</sub> | **45** | 101 | <sub>Accra, Ghana</sub> |
+| 447 | [Seth Addo](https://github.com/seths10) <sub>&#64;seths10</sub> | **45** | 111 | <sub>Accra, Ghana</sub> |
 | 448 | [Ackon Samuel](https://github.com/AckonSamuel) <sub>&#64;AckonSamuel</sub> | **45** | 99 | <sub>Weija, Ghana</sub> |
 | 449 | [Addo Forison](https://github.com/Forison) <sub>&#64;Forison</sub> | **45** | 91 | <sub>GHANA</sub> |
 | 450 | [Dayo Osikoya](https://github.com/deone) <sub>&#64;deone</sub> | **45** | 77 | <sub>Accra, Ghana</sub> |

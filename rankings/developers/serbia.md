@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/mmicko"><img src="https://avatars.githubusercontent.com/u/3623496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmicko"><b>Miodrag Milanović</b></a><br><sub>&#64;mmicko</sub></td>
 <td align="right"><b>227</b></td>
-<td align="right">128</td>
+<td align="right">129</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/zoxknez"><img src="https://avatars.githubusercontent.com/u/57185461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoxknez"><b>Zoran Knežević</b></a><br><sub>&#64;zoxknez</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">51</td>
+<td><sub>Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/VladanStar"><img src="https://avatars.githubusercontent.com/u/47221439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladanStar"><b>Vladan Cupric</b></a><br><sub>&#64;VladanStar</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">384</td>
 <td><sub>Serbia, Kragujevac</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/zoxknez"><img src="https://avatars.githubusercontent.com/u/57185461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoxknez"><b>Zoran Knežević</b></a><br><sub>&#64;zoxknez</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">51</td>
-<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/L4ki"><img src="https://avatars.githubusercontent.com/u/45247573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L4ki"><b>L4ki</b></a><br><sub>&#64;L4ki</sub></td>
+<td align="right"><b>205</b></td>
+<td align="right">206</td>
+<td><sub>Serbia, Smederevska Palanka</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/ynwarcs"><img src="https://avatars.githubusercontent.com/u/108408574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ynwarcs"><b>Miloš</b></a><br><sub>&#64;ynwarcs</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">11</td>
 <td><sub>Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/L4ki"><img src="https://avatars.githubusercontent.com/u/45247573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/L4ki"><b>L4ki</b></a><br><sub>&#64;L4ki</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">206</td>
-<td><sub>Serbia, Smederevska Palanka</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -931,7 +931,7 @@
 | 289 | [Gennady Chibisov](https://github.com/chibisov) <sub>&#64;chibisov</sub> | **61** | 0 | <sub>Belgrade</sub> |
 | 290 | [Alexander](https://github.com/jabbascreeped) <sub>&#64;jabbascreeped</sub> | **61** | 0 | <sub>Belgrade</sub> |
 | 291 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **60** | 80 | <sub>Belgrade, Serbia</sub> |
-| 292 | [Ensar Hamzić](https://github.com/ensarhamzic) <sub>&#64;ensarhamzic</sub> | **60** | 61 | <sub>Novi Pazar, Serbia</sub> |
+| 292 | [Ensar Hamzić](https://github.com/ensarhamzic) <sub>&#64;ensarhamzic</sub> | **60** | 62 | <sub>Novi Pazar, Serbia</sub> |
 | 293 | [Filitov Mikhail](https://github.com/lll-phill-lll) <sub>&#64;lll-phill-lll</sub> | **60** | 59 | <sub>Serbia, Belgrade</sub> |
 | 294 | [Alexey Kurochkin](https://github.com/KurochkinAlexey) <sub>&#64;KurochkinAlexey</sub> | **60** | 0 | <sub>Belgrade</sub> |
 | 295 | [Mladen Mihajlović](https://github.com/mika76) <sub>&#64;mika76</sub> | **59** | 119 | <sub>Serbia</sub> |
@@ -1266,7 +1266,7 @@
 | 616 | [Negash](https://github.com/Negashev) <sub>&#64;Negashev</sub> | **30** | 108 | <sub>Serbia</sub> |
 | 617 | [Evgeniy Zhelenskiy](https://github.com/zhelenskiy) <sub>&#64;zhelenskiy</sub> | **30** | 88 | <sub>Belgrade, Serbia</sub> |
 | 618 | [Aleksandr Lifanov](https://github.com/alifanov) <sub>&#64;alifanov</sub> | **30** | 85 | <sub>Belgrade, Serbia</sub> |
-| 619 | [Serg Eroshe](https://github.com/itechmeat) <sub>&#64;itechmeat</sub> | **30** | 67 | <sub>Novi Sad, Serbia</sub> |
+| 619 | [Serg Eroshe](https://github.com/itechmeat) <sub>&#64;itechmeat</sub> | **30** | 68 | <sub>Novi Sad, Serbia</sub> |
 | 620 | [Ivan Korotkov](https://github.com/iskorotkov) <sub>&#64;iskorotkov</sub> | **30** | 55 | <sub>Belgrade, Serbia</sub> |
 | 621 | [Andrei Smirnov](https://github.com/pinebit) <sub>&#64;pinebit</sub> | **30** | 44 | <sub>Serbia</sub> |
 | 622 | [Zeljko](https://github.com/zeljkoX) <sub>&#64;zeljkoX</sub> | **30** | 42 | <sub>Novi Sad, Serbia</sub> |

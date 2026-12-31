@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ZoranPandovski"><img src="https://avatars.githubusercontent.com/u/7192539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZoranPandovski"><b>Zoran Pandovski</b></a><br><sub>&#64;ZoranPandovski</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">47</td>
 <td><sub>Bitola, North Macedonia</sub></td>
 </tr>

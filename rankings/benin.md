@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/JideGuru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JideGuru/epub_viewer"><b>JideGuru/epub&#95;viewer</b></a> <sub>archived</sub><br><sub>An epub reader for Flutter. Wrapped around Folioreader.(WIP)</sub></td>
 <td align="right"><b>150</b></td>
-<td align="right">78</td>
+<td align="right">77</td>
 <td>Java</td>
 </tr>
 <tr>

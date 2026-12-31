@@ -1026,7 +1026,7 @@
 | 384 | [Naeem Noor](https://github.com/naeempt) <sub>&#64;naeempt</sub> | **3** | 0 | <sub>Bahrain</sub> |
 | 385 | [Babar Bashir](https://github.com/babarbashir) <sub>&#64;babarbashir</sub> | **2** | 80 | <sub>Bahrain</sub> |
 | 386 | [enc](https://github.com/mingpen) <sub>&#64;mingpen</sub> | **2** | 65 | <sub>Bahrain</sub> |
-| 387 | [Maryam Al-Qassab](https://github.com/Mrymhussain) <sub>&#64;Mrymhussain</sub> | **2** | 60 | <sub>Bahrain</sub> |
+| 387 | [Maryam Al-Qassab](https://github.com/Mrymhussain) <sub>&#64;Mrymhussain</sub> | **2** | 61 | <sub>Bahrain</sub> |
 | 388 | [Hashem Alkhanaizi](https://github.com/Alkhanizi-hashem) <sub>&#64;Alkhanizi-hashem</sub> | **2** | 59 | <sub>Bahrain</sub> |
 | 389 | [Ali Alsaffar](https://github.com/alialsaffarcodexals) <sub>&#64;alialsaffarcodexals</sub> | **2** | 48 | <sub>Bahrain</sub> |
 | 390 | [Dana AlSaleh](https://github.com/dana12812) <sub>&#64;dana12812</sub> | **2** | 46 | <sub>Bahrain</sub> |

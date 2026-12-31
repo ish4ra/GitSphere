@@ -1292,13 +1292,13 @@
 | 448 | [Bleron Spahiu](https://github.com/spahiubleron) <sub>&#64;spahiubleron</sub> | **11** | 11 | 0 | 0 | 0 |
 | 449 | [Albin Smajli](https://github.com/AlbinSmajli22) <sub>&#64;AlbinSmajli22</sub> | **11** | 11 | 0 | 0 | 0 |
 | 450 | [Fatjon Gashi](https://github.com/fatgashi) <sub>&#64;fatgashi</sub> | **11** | 11 | 0 | 0 | 0 |
-| 451 | [Astrit Krasniqi](https://github.com/balbooaaa17) <sub>&#64;balbooaaa17</sub> | **11** | 9 | 0 | 0 | 0 |
-| 452 | [Arbnore Kajdomqaj](https://github.com/arbnoredev) <sub>&#64;arbnoredev</sub> | **11** | 6 | 0 | 0 | 0 |
-| 453 | [Shuajb Mema](https://github.com/shuajbmemaa) <sub>&#64;shuajbmemaa</sub> | **10** | 9 | 0 | 0 | 0 |
-| 454 | [Albert Hoxha](https://github.com/alberthoxha97) <sub>&#64;alberthoxha97</sub> | **10** | 9 | 0 | 0 | 0 |
-| 455 | [Muhamed Vrajolli](https://github.com/MuhamedVrajolli) <sub>&#64;MuhamedVrajolli</sub> | **10** | 9 | 0 | 0 | 0 |
-| 456 | [Lirak](https://github.com/lirakhasani) <sub>&#64;lirakhasani</sub> | **10** | 9 | 0 | 0 | 0 |
-| 457 | [Alma Latifi](https://github.com/Alma-L) <sub>&#64;Alma-L</sub> | **10** | 9 | 0 | 0 | 0 |
+| 451 | [Alma Latifi](https://github.com/Alma-L) <sub>&#64;Alma-L</sub> | **11** | 10 | 0 | 0 | 0 |
+| 452 | [Astrit Krasniqi](https://github.com/balbooaaa17) <sub>&#64;balbooaaa17</sub> | **11** | 9 | 0 | 0 | 0 |
+| 453 | [Arbnore Kajdomqaj](https://github.com/arbnoredev) <sub>&#64;arbnoredev</sub> | **11** | 6 | 0 | 0 | 0 |
+| 454 | [Shuajb Mema](https://github.com/shuajbmemaa) <sub>&#64;shuajbmemaa</sub> | **10** | 9 | 0 | 0 | 0 |
+| 455 | [Albert Hoxha](https://github.com/alberthoxha97) <sub>&#64;alberthoxha97</sub> | **10** | 9 | 0 | 0 | 0 |
+| 456 | [Muhamed Vrajolli](https://github.com/MuhamedVrajolli) <sub>&#64;MuhamedVrajolli</sub> | **10** | 9 | 0 | 0 | 0 |
+| 457 | [Lirak](https://github.com/lirakhasani) <sub>&#64;lirakhasani</sub> | **10** | 9 | 0 | 0 | 0 |
 | 458 | [Agon Ahmetaj](https://github.com/AgonAh) <sub>&#64;AgonAh</sub> | **10** | 8 | 0 | 0 | 0 |
 | 459 | [AgnesaHajdaraj](https://github.com/AgnesaHajdaraj) <sub>&#64;AgnesaHajdaraj</sub> | **10** | 8 | 0 | 0 | 0 |
 | 460 | [Orges Shala](https://github.com/orgeshala) <sub>&#64;orgeshala</sub> | **10** | 7 | 0 | 0 | 0 |

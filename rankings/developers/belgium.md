@@ -815,7 +815,7 @@
 | 181 | [Thomas Lecocq](https://github.com/ThomasLecocq) <sub>&#64;ThomasLecocq</sub> | **220** | 28 | <sub>Brussels, Belgium</sub> |
 | 182 | [Ahmed Taha](https://github.com/abotaha23) <sub>&#64;abotaha23</sub> | **220** | 24 | <sub>Belgium</sub> |
 | 183 | [Jo Van Bulck](https://github.com/jovanbulck) <sub>&#64;jovanbulck</sub> | **218** | 53 | <sub>Leuven, Belgium</sub> |
-| 184 | [JF](https://github.com/JF002) <sub>&#64;JF002</sub> | **218** | 43 | <sub>Belgium</sub> |
+| 184 | [JF](https://github.com/JF002) <sub>&#64;JF002</sub> | **218** | 44 | <sub>Belgium</sub> |
 | 185 | [Louis Hoebregts](https://github.com/Mamboleoo) <sub>&#64;Mamboleoo</sub> | **218** | 33 | <sub>Belgium</sub> |
 | 186 | [eschnou](https://github.com/eschnou) <sub>&#64;eschnou</sub> | **216** | 54 | <sub>Liège, Belgium</sub> |
 | 187 | [Rojina Kashefi](https://github.com/rojinakashefi) <sub>&#64;rojinakashefi</sub> | **216** | 38 | <sub>Belgium</sub> |
@@ -1236,7 +1236,7 @@
 | 586 | [Fabien Franzen](https://github.com/fabien) <sub>&#64;fabien</sub> | **77** | 198 | <sub>Belgium</sub> |
 | 587 | [Ian Channing](https://github.com/ianchanning) <sub>&#64;ianchanning</sub> | **77** | 101 | <sub>Lier, Belgium</sub> |
 | 588 | [Tom Janssens](https://github.com/ToJans) <sub>&#64;ToJans</sub> | **77** | 94 | <sub>Zottegem, Belgium</sub> |
-| 589 | [iooner](https://github.com/iooner) <sub>&#64;iooner</sub> | **77** | 91 | <sub>Belgium</sub> |
+| 589 | [iooner](https://github.com/iooner) <sub>&#64;iooner</sub> | **77** | 92 | <sub>Belgium</sub> |
 | 590 | [Jan Collijs](https://github.com/visibilityspots) <sub>&#64;visibilityspots</sub> | **77** | 76 | <sub>Belgium</sub> |
 | 591 | [Ovi Trif](https://github.com/ovitrif) <sub>&#64;ovitrif</sub> | **77** | 55 | <sub>Flemish region, Belgium</sub> |
 | 592 | [Joeri Sebrechts](https://github.com/jsebrech) <sub>&#64;jsebrech</sub> | **77** | 34 | <sub>Blankenberge, Belgium</sub> |

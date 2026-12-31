@@ -930,9 +930,9 @@
 | 288 | [Абдураҳмонов Хайём Орифхуҷаевич](https://github.com/Khayom1) <sub>&#64;Khayom1</sub> | **7** | 25 | <sub>Tajikistan</sub> |
 | 289 | [Parviz](https://github.com/ParvizSodatov) <sub>&#64;ParvizSodatov</sub> | **7** | 25 | <sub>Dushanbe,Tajikistan</sub> |
 | 290 | [Sudoba Mirzozoda](https://github.com/sudoba222) <sub>&#64;sudoba222</sub> | **7** | 25 | <sub>Tajikistan</sub> |
-| 291 | [r0kid3v](https://github.com/roki200) <sub>&#64;roki200</sub> | **7** | 19 | <sub>Tajikistan, Isfara</sub> |
-| 292 | [Alisher](https://github.com/caulfield27) <sub>&#64;caulfield27</sub> | **7** | 18 | <sub>Dushanbe</sub> |
-| 293 | [Jovid Nurov](https://github.com/JovidYnwa) <sub>&#64;JovidYnwa</sub> | **7** | 18 | <sub>Dushanbe</sub> |
+| 291 | [Jovid Nurov](https://github.com/JovidYnwa) <sub>&#64;JovidYnwa</sub> | **7** | 19 | <sub>Dushanbe</sub> |
+| 292 | [r0kid3v](https://github.com/roki200) <sub>&#64;roki200</sub> | **7** | 19 | <sub>Tajikistan, Isfara</sub> |
+| 293 | [Alisher](https://github.com/caulfield27) <sub>&#64;caulfield27</sub> | **7** | 18 | <sub>Dushanbe</sub> |
 | 294 | [Anushervon](https://github.com/AnushervonKhidirov) <sub>&#64;AnushervonKhidirov</sub> | **7** | 17 | <sub>Dushanbe, Tajikistan</sub> |
 | 295 | [Gamel](https://github.com/MMII0220) <sub>&#64;MMII0220</sub> | **7** | 17 | <sub>Tajikistan</sub> |
 | 296 | [Mukhammad. M. Z](https://github.com/mukhammad-mz) <sub>&#64;mukhammad-mz</sub> | **7** | 17 | <sub>Tajikistan</sub> |

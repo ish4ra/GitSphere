@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/sadaqhassan"><img src="https://avatars.githubusercontent.com/u/190603625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadaqhassan"><b>Sadak Hassan Ahmed</b></a><br><sub>&#64;sadaqhassan</sub></td>
 <td align="right"><b>219</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><sub>mogadishu-somalia</sub></td>
 </tr>
 <tr>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/abdirizak-alaaja"><img src="https://avatars.githubusercontent.com/u/102373033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdirizak-alaaja"><b>Abdirisak abdullahi hussein</b></a><br><sub>&#64;abdirizak-alaaja</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">25</td>
+<td><sub>Mogadishu , Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/sharmakeAli"><img src="https://avatars.githubusercontent.com/u/100495868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharmakeAli"><b>Sharmake Ali Kahie</b></a><br><sub>&#64;sharmakeAli</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">13</td>
 <td><sub>Mogadishu</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/abdirizak-alaaja"><img src="https://avatars.githubusercontent.com/u/102373033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdirizak-alaaja"><b>Abdirisak abdullahi hussein</b></a><br><sub>&#64;abdirizak-alaaja</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">22</td>
-<td><sub>Mogadishu , Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/iloveyuri73"><img src="https://avatars.githubusercontent.com/u/139816524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iloveyuri73"><b>yuri lover</b></a><br><sub>&#64;iloveyuri73</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">1</td>
 <td><sub>Angel island</sub></td>
 </tr>
@@ -306,20 +306,20 @@
 <td align="right">41</td>
 <td><a href="https://github.com/szhorvat"><img src="https://avatars.githubusercontent.com/u/1212871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szhorvat"><b>Szabolcs Horvát</b></a><br><sub>&#64;szhorvat</sub></td>
 <td align="right"><b>217</b></td>
-<td align="right">145</td>
+<td align="right">146</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/dahIia"><img src="https://avatars.githubusercontent.com/u/161749359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dahIia"><b>◠ ✩ 𝔇AHLIA 🦇 ﹒</b></a><br><sub>&#64;dahIia</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">1</td>
 <td><sub>+ ㅤ ㅤAlways at hyv area or on island !</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/jokull"><img src="https://avatars.githubusercontent.com/u/701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jokull"><b>Jökull Sólberg Auðunsson</b></a><br><sub>&#64;jokull</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">165</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>

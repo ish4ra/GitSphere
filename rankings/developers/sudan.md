@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 618</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -914,8 +914,8 @@
 | 272 | [abubaker](https://github.com/abubakermubarak) <sub>&#64;abubakermubarak</sub> | **5** | 20 | <sub>khartoum - sudan</sub> |
 | 273 | [Mohamed Gbreel](https://github.com/mogbreel) <sub>&#64;mogbreel</sub> | **5** | 17 | <sub>Sudan</sub> |
 | 274 | [Ahmed Abu Obida](https://github.com/Ahmed-Woode) <sub>&#64;Ahmed-Woode</sub> | **5** | 13 | <sub>السودان</sub> |
-| 275 | [Ashraf Abubakr](https://github.com/tombosh) <sub>&#64;tombosh</sub> | **5** | 12 | <sub>Sudan</sub> |
-| 276 | [YOUSIF ANI](https://github.com/yousifyou) <sub>&#64;yousifyou</sub> | **5** | 12 | <sub>Sudan</sub> |
+| 275 | [YOUSIF ANI](https://github.com/yousifyou) <sub>&#64;yousifyou</sub> | **5** | 13 | <sub>Sudan</sub> |
+| 276 | [Ashraf Abubakr](https://github.com/tombosh) <sub>&#64;tombosh</sub> | **5** | 12 | <sub>Sudan</sub> |
 | 277 | [mohammed ibrahim](https://github.com/mohammedib245) <sub>&#64;mohammedib245</sub> | **5** | 11 | <sub>sudan</sub> |
 | 278 | [mahamed ebraheem](https://github.com/moho4141) <sub>&#64;moho4141</sub> | **5** | 11 | <sub>Sudan Shandi</sub> |
 | 279 | [m7mdAlmujtaba](https://github.com/m7mdAlmujtaba) <sub>&#64;m7mdAlmujtaba</sub> | **5** | 10 | <sub>Khartoum, Sudan</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,435 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,450 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

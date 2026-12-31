@@ -793,7 +793,7 @@
 | 159 | [Malak omar alhesen](https://github.com/malak963) <sub>&#64;malak963</sub> | **17** | 17 | <sub>Syria -aleppo</sub> |
 | 160 | [Moayad Alaa Alden](https://github.com/Moayad30) <sub>&#64;Moayad30</sub> | **17** | 15 | <sub>syria</sub> |
 | 161 | [Sana Darwish](https://github.com/DevSanaDarwish) <sub>&#64;DevSanaDarwish</sub> | **17** | 12 | <sub>Syria</sub> |
-| 162 | [Samir Ajaj](https://github.com/samirajaj) <sub>&#64;samirajaj</sub> | **17** | 11 | <sub>Damascus, Syria</sub> |
+| 162 | [Samir Ajaj](https://github.com/samirajaj) <sub>&#64;samirajaj</sub> | **17** | 12 | <sub>Damascus, Syria</sub> |
 | 163 | [Youssuf Shakweh](https://github.com/youssufshakweh) <sub>&#64;youssufshakweh</sub> | **17** | 5 | <sub>Syria</sub> |
 | 164 | [Ahmad Al&#95;Frehan](https://github.com/ahmadalfrehan) <sub>&#64;ahmadalfrehan</sub> | **16** | 106 | <sub>Damascus-syria</sub> |
 | 165 | [Alaa Zamel](https://github.com/alaazamelDev) <sub>&#64;alaazamelDev</sub> | **16** | 46 | <sub>Damascus, Syria</sub> |
@@ -852,7 +852,7 @@
 | 218 | [Mohammad Karam Ahmad](https://github.com/karammaarouf) <sub>&#64;karammaarouf</sub> | **13** | 12 | <sub>Syria-aleppo</sub> |
 | 219 | [Jana Eskeef](https://github.com/Jana-Eskeef) <sub>&#64;Jana-Eskeef</sub> | **13** | 11 | <sub>Aleppo,Syria</sub> |
 | 220 | [Taha Al-Mulla](https://github.com/Taha1dev) <sub>&#64;Taha1dev</sub> | **12** | 34 | <sub>Damascus, Syria</sub> |
-| 221 | [Mounir-Almzayek](https://github.com/Mounir-Almzayek) <sub>&#64;Mounir-Almzayek</sub> | **12** | 32 | <sub>Damascus Governorate, Syria</sub> |
+| 221 | [Mounir-Almzayek](https://github.com/Mounir-Almzayek) <sub>&#64;Mounir-Almzayek</sub> | **12** | 33 | <sub>Damascus Governorate, Syria</sub> |
 | 222 | [Anas Almbark](https://github.com/Anas-Almbark) <sub>&#64;Anas-Almbark</sub> | **12** | 29 | <sub>Syria</sub> |
 | 223 | [Abdulrahman Abdulkader](https://github.com/arakium) <sub>&#64;arakium</sub> | **12** | 29 | <sub>Syria</sub> |
 | 224 | [Mohammad](https://github.com/MohammadAlhallaq) <sub>&#64;MohammadAlhallaq</sub> | **12** | 27 | <sub>Damascus, Syria</sub> |

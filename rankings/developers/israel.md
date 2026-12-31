@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222</sub></td>
-<td align="right"><b>3,293</b></td>
+<td align="right"><b>3,295</b></td>
 <td align="right">167</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/shahata"><img src="https://avatars.githubusercontent.com/u/1764161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahata"><b>Shahar Talmi</b></a><br><sub>&#64;shahata</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">6</td>
-<td><sub>Tel Aviv</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/KingYes"><img src="https://avatars.githubusercontent.com/u/902548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingYes"><b>Yakir Sitbon</b></a><br><sub>&#64;KingYes</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">38</td>
 <td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/viler-int10h"><img src="https://avatars.githubusercontent.com/u/70486476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viler-int10h"><b>VileR</b></a><br><sub>&#64;viler-int10h</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">9</td>
+<td><sub>B800:0000, Israel</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [VileR](https://github.com/viler-int10h) <sub>&#64;viler-int10h</sub> | **222** | 9 | <sub>B800:0000, Israel</sub> |
+| 101 | [Shahar Talmi](https://github.com/shahata) <sub>&#64;shahata</sub> | **222** | 6 | <sub>Tel Aviv</sub> |
 | 102 | [Tomer Eyzenberg](https://github.com/eLoopWoo) <sub>&#64;eLoopWoo</sub> | **220** | 37 | <sub>Israel</sub> |
-| 103 | [Yuval Hazaz](https://github.com/yuval-hazaz) <sub>&#64;yuval-hazaz</sub> | **220** | 23 | <sub>Tel Aviv</sub> |
+| 103 | [Yuval Hazaz](https://github.com/yuval-hazaz) <sub>&#64;yuval-hazaz</sub> | **219** | 23 | <sub>Tel Aviv</sub> |
 | 104 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **215** | 40 | <sub>Israel</sub> |
 | 105 | [Mali](https://github.com/mali053) <sub>&#64;mali053</sub> | **215** | 11 | <sub>israel</sub> |
-| 106 | [Tomer Klein](https://github.com/t0mer) <sub>&#64;t0mer</sub> | **213** | 242 | <sub>Raanana, Israel</sub> |
+| 106 | [Tomer Klein](https://github.com/t0mer) <sub>&#64;t0mer</sub> | **213** | 243 | <sub>Raanana, Israel</sub> |
 | 107 | [Elisha Hollander](https://github.com/donno2048) <sub>&#64;donno2048</sub> | **210** | 191 | <sub>Israel</sub> |
 | 108 | [Mattan S. Ben-Shachar](https://github.com/mattansb) <sub>&#64;mattansb</sub> | **208** | 30 | <sub>Israel</sub> |
 | 109 | [Michael Sutton](https://github.com/michaelsutton) <sub>&#64;michaelsutton</sub> | **207** | 28 | <sub>Israel</sub> |
@@ -968,10 +968,10 @@
 | 326 | [Doron Behar](https://github.com/doronbehar) <sub>&#64;doronbehar</sub> | **83** | 365 | <sub>Jerusalem, Israel</sub> |
 | 327 | [Idan Arye](https://github.com/idanarye) <sub>&#64;idanarye</sub> | **83** | 122 | <sub>Israel</sub> |
 | 328 | [Moshe Immerman](https://github.com/moshloop) <sub>&#64;moshloop</sub> | **83** | 104 | <sub>Israel</sub> |
-| 329 | [Maxim Veksler](https://github.com/maximveksler) <sub>&#64;maximveksler</sub> | **83** | 96 | <sub>Tel Aviv, Israel</sub> |
-| 330 | [Y-Ploni](https://github.com/Y-PLONI) <sub>&#64;Y-PLONI</sub> | **83** | 84 | <sub>Israel</sub> |
-| 331 | [Raz Eini](https://github.com/RazEini) <sub>&#64;RazEini</sub> | **83** | 14 | <sub>israel</sub> |
-| 332 | [Scott Rosenberg](https://github.com/vrabbi) <sub>&#64;vrabbi</sub> | **82** | 128 | <sub>Israel</sub> |
+| 329 | [Y-Ploni](https://github.com/Y-PLONI) <sub>&#64;Y-PLONI</sub> | **83** | 84 | <sub>Israel</sub> |
+| 330 | [Raz Eini](https://github.com/RazEini) <sub>&#64;RazEini</sub> | **83** | 14 | <sub>israel</sub> |
+| 331 | [Scott Rosenberg](https://github.com/vrabbi) <sub>&#64;vrabbi</sub> | **82** | 128 | <sub>Israel</sub> |
+| 332 | [Maxim Veksler](https://github.com/maximveksler) <sub>&#64;maximveksler</sub> | **82** | 96 | <sub>Tel Aviv, Israel</sub> |
 | 333 | [Avishay Bar](https://github.com/avishayil) <sub>&#64;avishayil</sub> | **82** | 90 | <sub>Israel</sub> |
 | 334 | [Yaakov Hatam](https://github.com/YaakovHatam) <sub>&#64;YaakovHatam</sub> | **82** | 72 | <sub>Jerusalem, Israel</sub> |
 | 335 | [Ariel Keselman](https://github.com/skariel) <sub>&#64;skariel</sub> | **81** | 51 | <sub>Haifa, Israel</sub> |

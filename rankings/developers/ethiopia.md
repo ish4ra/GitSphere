@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/yordanos-bogale5"><img src="https://avatars.githubusercontent.com/u/145749217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yordanos-bogale5"><b>Yordanos Bogale</b></a><br><sub>&#64;yordanos-bogale5</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">71</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/banadawit"><img src="https://avatars.githubusercontent.com/u/129886937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banadawit"><b>Bana Dawit</b></a><br><sub>&#64;banadawit</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>222</b></td>
 <td align="right">28</td>
 <td><sub>Harar, Ethiopia</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/BinaDev29"><img src="https://avatars.githubusercontent.com/u/201996932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BinaDev29"><b>꧁༒☬ᶜᴿᴬᶻᵞkíllє®™r☬༒꧂</b></a><br><sub>&#64;BinaDev29</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">61</td>
 <td><sub>Debre Berhan University (DBU) : Ethiopia</sub></td>
 </tr>
@@ -1090,7 +1090,7 @@
 | 448 | [Ismael](https://github.com/ismaelkedir) <sub>&#64;ismaelkedir</sub> | **39** | 82 | <sub>Addis Ababa, Ethiopia</sub> |
 | 449 | [Fitsum Mesfin](https://github.com/fitsumm12) <sub>&#64;fitsumm12</sub> | **39** | 81 | <sub>Addis Ababa, Ethiopia</sub> |
 | 450 | [Samson Tesfaye](https://github.com/haxurn) <sub>&#64;haxurn</sub> | **39** | 81 | <sub>Addis Ababa, Ethiopia</sub> |
-| 451 | [Josseph](https://github.com/jossephus) <sub>&#64;jossephus</sub> | **39** | 77 | <sub>Addis Ababa, Ethiopia</sub> |
+| 451 | [Josseph](https://github.com/jossephus) <sub>&#64;jossephus</sub> | **39** | 78 | <sub>Addis Ababa, Ethiopia</sub> |
 | 452 | [Isaac](https://github.com/Wes-Isaac) <sub>&#64;Wes-Isaac</sub> | **39** | 58 | <sub>Ethiopia/Remote</sub> |
 | 453 | [Naan Ahmed Mohammed](https://github.com/naanmohammed) <sub>&#64;naanmohammed</sub> | **39** | 46 | <sub>Addis Ababa</sub> |
 | 454 | [Nehemiah Aklil](https://github.com/NehemiahAklil) <sub>&#64;NehemiahAklil</sub> | **39** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1603,7 +1603,7 @@
 | 945 | [Firaol Terefe](https://github.com/fira-lab) <sub>&#64;fira-lab</sub> | **21** | 93 | <sub>Addis Ababa, Ethiopia</sub> |
 | 946 | [Mesfin Tsegaye](https://github.com/codewithmesfin) <sub>&#64;codewithmesfin</sub> | **21** | 90 | <sub>Addis Ababa, Ethiopia</sub> |
 | 947 | [Estif Dev](https://github.com/code-Estif) <sub>&#64;code-Estif</sub> | **21** | 78 | <sub>Ethiopia</sub> |
-| 948 | [Amira Abdurahman](https://github.com/ami798) <sub>&#64;ami798</sub> | **21** | 74 | <sub>Ethiopia</sub> |
+| 948 | [Amira Abdurahman](https://github.com/ami798) <sub>&#64;ami798</sub> | **21** | 76 | <sub>Ethiopia</sub> |
 | 949 | [Abel Mekonnen](https://github.com/bella-247) <sub>&#64;bella-247</sub> | **21** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
 | 950 | [Tamirat(Ethan)Guda Ali](https://github.com/Ammen1) <sub>&#64;Ammen1</sub> | **21** | 70 | <sub>Ethiopia</sub> |
 | 951 | [Natnael Girma](https://github.com/NathyG2524) <sub>&#64;NathyG2524</sub> | **21** | 63 | <sub>Addis Ababa, Ethiopia</sub> |

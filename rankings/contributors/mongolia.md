@@ -467,9 +467,9 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/ook-cloud"><img src="https://avatars.githubusercontent.com/u/290768114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ook-cloud"><b>Otgonbaatar</b></a><br><sub>&#64;ook-cloud · 6 followers</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">351</td>
+<td><a href="https://github.com/ook-cloud"><img src="https://avatars.githubusercontent.com/u/290768114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ook-cloud"><b>Otgonbaatar</b></a><br><sub>&#64;ook-cloud · 5 followers</sub></td>
+<td align="right"><b>444</b></td>
+<td align="right">352</td>
 <td align="right">32</td>
 <td align="right">38</td>
 <td align="right">2</td>
@@ -946,7 +946,7 @@
 | 110 | [Pekly](https://github.com/Pekly) <sub>&#64;Pekly</sub> | **241** | 234 | 1 | 0 | 4 |
 | 111 | [thedashpuntsag](https://github.com/thedashpuntsag) <sub>&#64;thedashpuntsag</sub> | **238** | 222 | 1 | 0 | 0 |
 | 112 | [GansukhB](https://github.com/GansukhB) <sub>&#64;GansukhB</sub> | **233** | 230 | 0 | 0 | 0 |
-| 113 | [Sura Kh](https://github.com/sura0111) <sub>&#64;sura0111</sub> | **231** | 182 | 49 | 0 | 0 |
+| 113 | [Sura Kh](https://github.com/sura0111) <sub>&#64;sura0111</sub> | **230** | 182 | 48 | 0 | 0 |
 | 114 | [Jargalsaikhan Erdenetsetseg](https://github.com/2khan) <sub>&#64;2khan</sub> | **228** | 208 | 19 | 0 | 1 |
 | 115 | [Temuulen Enkhtamir](https://github.com/Ar-temis) <sub>&#64;Ar-temis</sub> | **228** | 183 | 15 | 3 | 21 |
 | 116 | [Badral](https://github.com/Sezos) <sub>&#64;Sezos</sub> | **225** | 215 | 4 | 0 | 0 |

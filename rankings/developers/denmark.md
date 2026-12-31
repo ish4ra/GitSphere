@@ -807,14 +807,14 @@
 | 173 | [Mogens Heller Grabe](https://github.com/mookid8000) <sub>&#64;mookid8000</sub> | **214** | 129 | <sub>Horsens, Denmark</sub> |
 | 174 | [Kenneth Enevoldsen](https://github.com/KennethEnevoldsen) <sub>&#64;KennethEnevoldsen</sub> | **214** | 104 | <sub>Aarhus</sub> |
 | 175 | [Christian Melchior](https://github.com/cmelchior) <sub>&#64;cmelchior</sub> | **214** | 68 | <sub>Denmark</sub> |
-| 176 | [Mathias Hall-Andersen](https://github.com/rot256) <sub>&#64;rot256</sub> | **211** | 65 | <sub>Denmark</sub> |
-| 177 | [Duarte O.Carmo](https://github.com/duarteocarmo) <sub>&#64;duarteocarmo</sub> | **210** | 132 | <sub>Copenhagen, Denmark</sub> |
-| 178 | [Guðmundur Bjarni Ólafsson](https://github.com/gudmundur) <sub>&#64;gudmundur</sub> | **210** | 51 | <sub>Copenhagen, Denmark</sub> |
-| 179 | [Greg](https://github.com/datrexora) <sub>&#64;datrexora</sub> | **210** | 49 | <sub>Denmark</sub> |
+| 176 | [Mathias Hall-Andersen](https://github.com/rot256) <sub>&#64;rot256</sub> | **212** | 65 | <sub>Denmark</sub> |
+| 177 | [Greg](https://github.com/datrexora) <sub>&#64;datrexora</sub> | **211** | 49 | <sub>Denmark</sub> |
+| 178 | [Duarte O.Carmo](https://github.com/duarteocarmo) <sub>&#64;duarteocarmo</sub> | **210** | 132 | <sub>Copenhagen, Denmark</sub> |
+| 179 | [Guðmundur Bjarni Ólafsson](https://github.com/gudmundur) <sub>&#64;gudmundur</sub> | **210** | 51 | <sub>Copenhagen, Denmark</sub> |
 | 180 | [Carl Riis](https://github.com/carltheperson) <sub>&#64;carltheperson</sub> | **207** | 46 | <sub>Copenhagen</sub> |
 | 181 | [Mads Hartmann](https://github.com/mads-hartmann) <sub>&#64;mads-hartmann</sub> | **206** | 103 | <sub>Denmark</sub> |
 | 182 | [Peter Brinck](https://github.com/peterbrinck) <sub>&#64;peterbrinck</sub> | **206** | 30 | <sub>Denmark</sub> |
-| 183 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **205** | 213 | <sub>Denmark / Copenhagen</sub> |
+| 183 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **204** | 213 | <sub>Denmark / Copenhagen</sub> |
 | 184 | [Tobias Baunbæk Christensen](https://github.com/freeall) <sub>&#64;freeall</sub> | **204** | 95 | <sub>Copenhagen, Denmark</sub> |
 | 185 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **204** | 27 | <sub>Vejle, Denmark</sub> |
 | 186 | [Apoorva Joshi](https://github.com/ApoorvaJ) <sub>&#64;ApoorvaJ</sub> | **204** | 14 | <sub>Copenhagen</sub> |

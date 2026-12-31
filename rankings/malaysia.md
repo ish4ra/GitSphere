@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-scene-craft"><b>cayden970207/nb3-pixel-scene-craft</b></a><br><sub>🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled…</sub></td>
-<td align="right"><b>372</b></td>
-<td align="right">39</td>
-<td>Python</td>
+<td><img src="https://github.com/quanliew28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quanliew28/baremetal.llm"><b>quanliew28/baremetal.llm</b></a><br><sub>We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots…</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">54</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/quanliew28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/quanliew28/baremetal.llm"><b>quanliew28/baremetal.llm</b></a><br><sub>We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots…</sub></td>
-<td align="right"><b>369</b></td>
-<td align="right">53</td>
-<td>Rust</td>
+<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-scene-craft"><b>cayden970207/nb3-pixel-scene-craft</b></a><br><sub>🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled…</sub></td>
+<td align="right"><b>373</b></td>
+<td align="right">40</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>

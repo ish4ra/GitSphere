@@ -438,289 +438,289 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky-3"><b>ai-forever/Kandinsky-3</b></a></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/Kandinsky3D"><b>ai-forever/Kandinsky3D</b></a><br><sub>Image-to-3D Generation with PBR Materials</sub></td>
+<td align="right"><b>398</b></td>
+<td align="right">28</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/bagrat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bagrat/vim-buffet"><b>bagrat/vim-buffet</b></a><br><sub>IDE-like Vim tabline</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">23</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Armen101.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Armen101/AudioRecordView"><b>Armen101/AudioRecordView</b></a><br><sub>A flexible, efficient library written in Kotlin for drawing real wave forms while recording. Free, easy and convenient…</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">41</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/djmelik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djmelik/archey"><b>djmelik/archey</b></a><br><sub>Archey is a system information tool written in Python.</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">115</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/sergei-mironov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergei-mironov/xkb-switch"><b>sergei-mironov/xkb-switch</b></a><br><sub>Switch your X keyboard layouts from the command line</sub></td>
 <td align="right"><b>388</b></td>
 <td align="right">40</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/custom-floating-action-button"><b>robertlevonyan/custom-floating-action-button</b></a> <sub>archived</sub><br><sub>This view is for replacement of standard Floating Action Button from Google Support Library. It is easy to use, customi…</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">50</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Kaaveh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kaaveh/ComposeNews"><b>Kaaveh/ComposeNews</b></a><br><sub>A playground about best practices, using updated libraries and solutions in the Android world!</sub></td>
 <td align="right"><b>380</b></td>
 <td align="right">61</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/robertlevonyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robertlevonyan/camerax-demo"><b>robertlevonyan/camerax-demo</b></a><br><sub>A sample camera app with CameraX API from Android Jetpack</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/JaneySprings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JaneySprings/DotNet.Meteor"><b>JaneySprings/DotNet.Meteor</b></a><br><sub>A VSCode extension that can run and debug .NET MAUI apps</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">17</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/gevorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gevorg/http-auth"><b>gevorg/http-auth</b></a><br><sub>Node.js package for HTTP basic and digest access authentication.</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/vsdudakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsdudakov/fastadmin"><b>vsdudakov/fastadmin</b></a><br><sub>Easy-to-use admin dashboard (admin panel) for FastAPI, Flask and Django, inspired by Django Admin. Works with Tortoise…</sub></td>
 <td align="right"><b>344</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/RealyUniqueName.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RealyUniqueName/StablexUI"><b>RealyUniqueName/StablexUI</b></a><br><sub>UI engine for Haxe OpenFL designed to give as much freedom as possible in customizing UI</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">76</td>
 <td>Haxe</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/StefanPapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanPapp/investing-for-programmers"><b>StefanPapp/investing-for-programmers</b></a><br><sub>For Investing for Programmers book published by Manning</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">64</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/hakobast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakobast/DropdownTextView"><b>hakobast/DropdownTextView</b></a> <sub>archived</sub><br><sub>Simple drop-down(expandable) TextView for Android</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">38</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/YerevaNN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YerevaNN/Dynamic-memory-networks-in-Theano"><b>YerevaNN/Dynamic-memory-networks-in-Theano</b></a><br><sub>Implementation of Dynamic memory networks by Kumar et al. http://arxiv.org/abs/1506.07285</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">107</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/PlayTabLayout"><b>armcha/PlayTabLayout</b></a><br><sub>PlayTabLayout is a tab layout very similar to Google Play tab layout. The main feature is that ripple shows in a partic…</sub></td>
 <td align="right"><b>327</b></td>
 <td align="right">61</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/Vertical-Intro"><b>armcha/Vertical-Intro</b></a><br><sub>Vertical intro allows you to integrate material vertical intro to your app</sub></td>
 <td align="right"><b>318</b></td>
 <td align="right">43</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/vahe-evoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vahe-evoyan/armenian-phonetic"><b>vahe-evoyan/armenian-phonetic</b></a><br><sub>Armenian phonetic keyboard layout for Mac OSX. Հայերեն ֆոնետիկ ստեղնաշար Mac OSX-ի համար։</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/olsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olsh/Feedly-Notifier"><b>olsh/Feedly-Notifier</b></a><br><sub>Google Chrome, Firefox, Opera and Microsoft Edge extension for reading news from RSS aggregator Feedly</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">39</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/yervandsar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yervandsar/ExpandedTabBar"><b>yervandsar/ExpandedTabBar</b></a><br><sub>ExpandedTabBar is a very creative designed solution for &quot;more&quot; items in UITabBarController. It&#39;s greate experience to h…</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">19</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Feghal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Feghal/ImageDetect"><b>Feghal/ImageDetect</b></a><br><sub>✂️ Detect and crop faces, barcodes and texts in image with iOS 11 Vision api.</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">32</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/vtereshkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vtereshkov/xdpw"><b>vtereshkov/xdpw</b></a><br><sub>XD Pascal: A small embeddable self-hosting Pascal compiler for Windows. Supports Go-style methods and interfaces</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">41</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/shahen94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahen94/react-native-switch"><b>shahen94/react-native-switch</b></a><br><sub>Customisable switch component for RN</sub></td>
 <td align="right"><b>293</b></td>
 <td align="right">168</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/boxfrommars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boxfrommars/rutorika-sortable"><b>boxfrommars/rutorika-sortable</b></a><br><sub>Adds sortable behavior to Laravel Eloquent models</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">46</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/rasjonell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasjonell/dashbrew"><b>rasjonell/dashbrew</b></a><br><sub>TUI dashboard builder that lets you visualize data from scripts and APIs right in your console</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/nubick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nubick/unity-utils"><b>nubick/unity-utils</b></a><br><sub>Different help scripts for Unity engine.</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">63</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/FaceONNX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FaceONNX/FaceONNX"><b>FaceONNX/FaceONNX</b></a><br><sub>Face recognition and analytics library based on deep neural networks and ONNX runtime</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">51</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/VanHakobyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VanHakobyan/DesignPatterns"><b>VanHakobyan/DesignPatterns</b></a><br><sub>:key:Elements of Reusable Object-Oriented Software:unlock:is a software engineering book describing software design pat…</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">80</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/MoVQGAN"><b>ai-forever/MoVQGAN</b></a><br><sub>MoVQGAN - model for the image encoding and reconstruction</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">18</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/plainrussian"><b>infoculture/plainrussian</b></a><br><sub>Plain Russian Language / Понятный (простой) русский язык.</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">60</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/armcha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armcha/AutoLinkTextViewV2"><b>armcha/AutoLinkTextViewV2</b></a><br><sub>AutoLinkTextView is a TextView that supports automatic detection of Hashtags (#), Mentions (&#64;) , URLs (http://), Phone…</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">34</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/donbarbos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donbarbos/awesome-standards"><b>donbarbos/awesome-standards</b></a><br><sub>A curated list of technical standards, they may be called requests for comments, proposals, drafts, notes, specificatio…</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">15</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/lotsoftick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lotsoftick/openclaw_client"><b>lotsoftick/openclaw&#95;client</b></a><br><sub>OpenClaw web client</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ai-forever.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ai-forever/ru-dolph"><b>ai-forever/ru-dolph</b></a><br><sub>RUDOLPH: One Hyper-Tasking Transformer can be creative as DALL-E and GPT-3 and smart as CLIP</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">28</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/EngineerSpock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EngineerSpock/postgres-course-ru"><b>EngineerSpock/postgres-course-ru</b></a></td>
 <td align="right"><b>251</b></td>
 <td align="right">208</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/maximkoretskiy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maximkoretskiy/postcss-autoreset"><b>maximkoretskiy/postcss-autoreset</b></a><br><sub>PostCSS plugin for automatic rules isolation</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/infoculture.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/infoculture/awesome-datajournalism"><b>infoculture/awesome-datajournalism</b></a><br><sub>Awesome list for data journalists and future data journalists</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">46</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/bhovhannes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhovhannes/svg-url-loader"><b>bhovhannes/svg-url-loader</b></a><br><sub>A webpack loader which loads SVG file as utf-8 encoded DataUrl string.</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">34</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/suren-atoyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/suren-atoyan/monaco-loader"><b>suren-atoyan/monaco-loader</b></a><br><sub>The utility to easy setup monaco-editor into your browser</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">45</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/armgabrielyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/armgabrielyan/deadbranch"><b>armgabrielyan/deadbranch</b></a><br><sub>Clean up stale git branches safely.</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">13</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/MohammedRashad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohammedRashad/Crypto-Copy-Trader"><b>MohammedRashad/Crypto-Copy-Trader</b></a><br><sub>A copy trading tool for cryptocurrencies - Binance Exchange</sub></td>
-<td align="right"><b>237</b></td>
-<td align="right">81</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 15 | ████████ | 9.7k | #11 <a href="https://github.com/ai-forever/ru-gpts">ai-forever/ru-gpts</a> |
+| Python | 15 | ████████ | 9.9k | #11 <a href="https://github.com/ai-forever/ru-gpts">ai-forever/ru-gpts</a> |
 | JavaScript | 11 | █████▉ | 7.6k | #5 <a href="https://github.com/screeps/screeps">screeps/screeps</a> |
 | Kotlin | 11 | █████▉ | 5.7k | #19 <a href="https://github.com/robertlevonyan/material-chip-view">robertlevonyan/material-chip-view</a> |
 | TypeScript | 9 | ████▊ | 13k | #2 <a href="https://github.com/suren-atoyan/monaco-react">suren-atoyan/monaco-react</a> |
@@ -749,10 +749,10 @@
 | Go | 2 | █▏ | 1.7k | #17 <a href="https://github.com/m0n0x41d/haft">m0n0x41d/haft</a> |
 | Cuda | 1 | ▌ | 1.3k | #22 <a href="https://github.com/unum-cloud/UForm">unum-cloud/UForm</a> |
 | Vala | 1 | ▌ | 399 | #58 <a href="https://github.com/bleakgrey/tootle">bleakgrey/tootle</a> |
-| Vim Script | 1 | ▌ | 397 | #61 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
-| Haxe | 1 | ▌ | 338 | #71 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |
-| Pascal | 1 | ▌ | 297 | #81 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |
-| PLpgSQL | 1 | ▌ | 251 | #94 <a href="https://github.com/EngineerSpock/postgres-course-ru">EngineerSpock/postgres-course-ru</a> |
+| Vim Script | 1 | ▌ | 397 | #62 <a href="https://github.com/bagrat/vim-buffet">bagrat/vim-buffet</a> |
+| Haxe | 1 | ▌ | 338 | #72 <a href="https://github.com/RealyUniqueName/StablexUI">RealyUniqueName/StablexUI</a> |
+| Pascal | 1 | ▌ | 297 | #82 <a href="https://github.com/vtereshkov/xdpw">vtereshkov/xdpw</a> |
+| PLpgSQL | 1 | ▌ | 251 | #95 <a href="https://github.com/EngineerSpock/postgres-course-ru">EngineerSpock/postgres-course-ru</a> |
 
 </details>
 
@@ -761,9 +761,9 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 237 stars; 144 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 238 stars; 145 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 87 of 135 in round 1.
+- **Location discovery:** term 90 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

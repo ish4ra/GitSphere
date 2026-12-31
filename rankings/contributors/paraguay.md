@@ -1040,12 +1040,12 @@
 | 204 | [Javier Meza](https://github.com/jtsoya539) <sub>&#64;jtsoya539</sub> | **161** | 155 | 1 | 1 | 1 |
 | 205 | [Junior](https://github.com/prahzera) <sub>&#64;prahzera</sub> | **158** | 146 | 1 | 0 | 0 |
 | 206 | [Alcides Chaux, M.D., M.Sc.](https://github.com/alcideschaux) <sub>&#64;alcideschaux</sub> | **156** | 151 | 0 | 0 | 0 |
-| 207 | [Lucas](https://github.com/lucvalsal) <sub>&#64;lucvalsal</sub> | **156** | 145 | 0 | 0 | 0 |
-| 208 | [Enrique Chyrnia](https://github.com/EnriqueRiosUniversidad) <sub>&#64;EnriqueRiosUniversidad</sub> | **156** | 126 | 28 | 0 | 1 |
-| 209 | [Federico Traversi](https://github.com/Termicotra) <sub>&#64;Termicotra</sub> | **155** | 143 | 9 | 0 | 0 |
-| 210 | [FedeB](https://github.com/fedebarriosd) <sub>&#64;fedebarriosd</sub> | **155** | 141 | 6 | 0 | 1 |
-| 211 | [Alan Valenzuela](https://github.com/alan07valenzuela) <sub>&#64;alan07valenzuela</sub> | **155** | 124 | 26 | 1 | 1 |
-| 212 | [Luca Tech 01](https://github.com/Codersnake01) <sub>&#64;Codersnake01</sub> | **154** | 145 | 0 | 0 | 0 |
+| 207 | [Enrique Chyrnia](https://github.com/EnriqueRiosUniversidad) <sub>&#64;EnriqueRiosUniversidad</sub> | **156** | 126 | 28 | 0 | 1 |
+| 208 | [Federico Traversi](https://github.com/Termicotra) <sub>&#64;Termicotra</sub> | **155** | 143 | 9 | 0 | 0 |
+| 209 | [FedeB](https://github.com/fedebarriosd) <sub>&#64;fedebarriosd</sub> | **155** | 141 | 6 | 0 | 1 |
+| 210 | [Alan Valenzuela](https://github.com/alan07valenzuela) <sub>&#64;alan07valenzuela</sub> | **155** | 124 | 26 | 1 | 1 |
+| 211 | [Luca Tech 01](https://github.com/Codersnake01) <sub>&#64;Codersnake01</sub> | **154** | 145 | 0 | 0 | 0 |
+| 212 | [Lucas](https://github.com/lucvalsal) <sub>&#64;lucvalsal</sub> | **154** | 144 | 0 | 0 | 0 |
 | 213 | [Anton Shishenia](https://github.com/TonyTheCat) <sub>&#64;TonyTheCat</sub> | **154** | 115 | 26 | 2 | 8 |
 | 214 | [Ivan Ocampos](https://github.com/IvanOcampos) <sub>&#64;IvanOcampos</sub> | **153** | 130 | 4 | 0 | 0 |
 | 215 | [Edmundo Francisco López Benitez](https://github.com/EdmundoLb) <sub>&#64;EdmundoLb</sub> | **151** | 140 | 1 | 0 | 0 |

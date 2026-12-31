@@ -808,7 +808,7 @@
 | 174 | [Ólafur Waage](https://github.com/olafurw) <sub>&#64;olafurw</sub> | **220** | 19 | <sub>Oslo, Norway</sub> |
 | 175 | [August Lilleaas](https://github.com/augustl) <sub>&#64;augustl</sub> | **219** | 53 | <sub>Oslo, Norway</sub> |
 | 176 | [Mikael Svenson](https://github.com/wobba) <sub>&#64;wobba</sub> | **218** | 46 | <sub>Norway</sub> |
-| 177 | [Sverre Johansen](https://github.com/sverrejoh) <sub>&#64;sverrejoh</sub> | **217** | 96 | <sub>Oslo, Norway</sub> |
+| 177 | [Sverre Johansen](https://github.com/sverrejoh) <sub>&#64;sverrejoh</sub> | **216** | 96 | <sub>Oslo, Norway</sub> |
 | 178 | [Kristofer Giltvedt Selbekk](https://github.com/selbekk) <sub>&#64;selbekk</sub> | **214** | 168 | <sub>Oslo, Norway</sub> |
 | 179 | [Issaaf Kattan](https://github.com/issaafalkattan) <sub>&#64;issaafalkattan</sub> | **214** | 15 | <sub>Oslo, Norway</sub> |
 | 180 | [Ulf Lilleengen](https://github.com/lulf) <sub>&#64;lulf</sub> | **213** | 198 | <sub>Norway</sub> |
@@ -827,7 +827,7 @@
 | 193 | [David J. M. Karlsen](https://github.com/davidkarlsen) <sub>&#64;davidkarlsen</sub> | **204** | 246 | <sub>Bergen, Norway</sub> |
 | 194 | [Asbjørn Ulsberg](https://github.com/asbjornu) <sub>&#64;asbjornu</sub> | **204** | 188 | <sub>Oslo, Norway</sub> |
 | 195 | [Yaman Umuroglu](https://github.com/maltanar) <sub>&#64;maltanar</sub> | **204** | 70 | <sub>Trondheim, NO</sub> |
-| 196 | [Leon Sandøy](https://github.com/lemonsaurus) <sub>&#64;lemonsaurus</sub> | **204** | 26 | <sub>Norway</sub> |
+| 196 | [Leon Sandøy](https://github.com/lemonsaurus) <sub>&#64;lemonsaurus</sub> | **204** | 25 | <sub>Norway</sub> |
 | 197 | [Erlend Oftedal](https://github.com/eoftedal) <sub>&#64;eoftedal</sub> | **203** | 109 | <sub>Oslo, Norway</sub> |
 | 198 | [Lars T Hansen](https://github.com/lars-t-hansen) <sub>&#64;lars-t-hansen</sub> | **202** | 38 | <sub>Oslo, Norway</sub> |
 | 199 | [Malware](https://github.com/malware-dev) <sub>&#64;malware-dev</sub> | **202** | 16 | <sub>Norway</sub> |
@@ -1598,7 +1598,7 @@
 | 940 | [John Abrahamsen](https://github.com/kernelsauce) <sub>&#64;kernelsauce</sub> | **48** | 9 | <sub>Oslo, Norway</sub> |
 | 941 | [Leonard Sheng Sheng Lee](https://github.com/sheeeng) <sub>&#64;sheeeng</sub> | **47** | 803 | <sub>Oslo, Norway</sub> |
 | 942 | [Jørgen Vatle](https://github.com/JorgenVatle) <sub>&#64;JorgenVatle</sub> | **47** | 120 | <sub>Bergen, Norway</sub> |
-| 943 | [Adaline Valentina Simonian](https://github.com/adalinesimonian) <sub>&#64;adalinesimonian</sub> | **47** | 98 | <sub>Bergen, Norway</sub> |
+| 943 | [Adaline Valentina Simonian](https://github.com/adalinesimonian) <sub>&#64;adalinesimonian</sub> | **47** | 99 | <sub>Bergen, Norway</sub> |
 | 944 | [Radical](https://github.com/justradical) <sub>&#64;justradical</sub> | **47** | 64 | <sub>Norway</sub> |
 | 945 | [Bracken](https://github.com/brackendawson) <sub>&#64;brackendawson</sub> | **47** | 61 | <sub>Norway</sub> |
 | 946 | [James Hobson](https://github.com/yobson) <sub>&#64;yobson</sub> | **47** | 53 | <sub>Bergen, Norway</sub> |

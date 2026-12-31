@@ -108,31 +108,31 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/ShifidiMetumoN"><img src="https://avatars.githubusercontent.com/u/70482289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShifidiMetumoN"><b>ShifidiM</b></a><br><sub>&#64;ShifidiMetumoN</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">5</td>
-<td><sub>Windhoek</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/douglasmasho"><img src="https://avatars.githubusercontent.com/u/51298460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/douglasmasho"><b>Douglas Mashonganyika</b></a><br><sub>&#64;douglasmasho</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">80</td>
 <td><sub>Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/euricodande"><img src="https://avatars.githubusercontent.com/u/88681795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/euricodande"><b>Eurico Dande</b></a><br><sub>&#64;euricodande</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">25</td>
 <td><sub>Namibia-Windhoek</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Amunwe-ENE"><img src="https://avatars.githubusercontent.com/u/34211340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amunwe-ENE"><b>Erastus Amunwe</b></a><br><sub>&#64;Amunwe-ENE</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">39</td>
 <td><sub>Windhoek, Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/ShifidiMetumoN"><img src="https://avatars.githubusercontent.com/u/70482289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShifidiMetumoN"><b>ShifidiM</b></a><br><sub>&#64;ShifidiMetumoN</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">5</td>
+<td><sub>Windhoek</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>

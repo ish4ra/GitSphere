@@ -99,7 +99,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 511 | <sub>alidi-hassani/IMEI-Tracker · ★ 17</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 507 | <sub>mkantem/tikzedt · ★ 26</sub> |
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 439 | <sub>turkbull/FutureClient-v3.1 · ★ 38</sub> |
-| 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 94 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
+| 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 94 | 342 | <sub>silkjs/tedis · ★ 146</sub> |
 | 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 295 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 281 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
 | 52 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 100 | 158 | <sub>moustapha-aden/sakinah · ★ 10</sub> |

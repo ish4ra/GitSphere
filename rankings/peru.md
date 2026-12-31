@@ -319,8 +319,8 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/WhatsOSINT"><b>HackUnderway/WhatsOSINT</b></a><br><sub>View data of a WhatsApp number, including its status, photo, etc. 🕵🏽♂️</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">79</td>
+<td align="right"><b>387</b></td>
+<td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>

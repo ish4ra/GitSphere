@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/tchx84.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tchx84/Gameeky"><b>tchx84/Gameeky</b></a><br><sub>Play, create and learn</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>

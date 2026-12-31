@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MastooraTurkmen"><img src="https://avatars.githubusercontent.com/u/132576850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MastooraTurkmen"><b>Mastoora Turkmen</b></a><br><sub>&#64;MastooraTurkmen</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">157</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -796,14 +796,14 @@
 | 162 | [Nasar Ahmad Sadid](https://github.com/NasarAhmadSadid20) <sub>&#64;NasarAhmadSadid20</sub> | **29** | 61 | <sub>herat-Afghanistan</sub> |
 | 163 | [Kamran Ahmad](https://github.com/kamranahmad123) <sub>&#64;kamranahmad123</sub> | **29** | 35 | <sub>Kabul, Afghanistan</sub> |
 | 164 | [Noorullah Azizi](https://github.com/noorullahazizidxb) <sub>&#64;noorullahazizidxb</sub> | **29** | 34 | <sub>13th Street Wazir Akbar Khan, K…</sub> |
-| 165 | [Masoom Wahid](https://github.com/Masoom-Wahid) <sub>&#64;Masoom-Wahid</sub> | **29** | 29 | <sub>Kabul Afghanistan</sub> |
-| 166 | [Fereshteh Azizi](https://github.com/fereshtehazizi) <sub>&#64;fereshtehazizi</sub> | **29** | 21 | <sub>Herat, Afghanistan</sub> |
-| 167 | [Noorullah Ahmadzai](https://github.com/noor-codes) <sub>&#64;noor-codes</sub> | **29** | 8 | <sub>Kabul</sub> |
-| 168 | [Mortaza Ghorbani](https://github.com/GhorbaniMorteza) <sub>&#64;GhorbaniMorteza</sub> | **29** | 5 | <sub>Herat, Afghanistan</sub> |
-| 169 | [Hadi Alizada](https://github.com/alizada-hadi) <sub>&#64;alizada-hadi</sub> | **28** | 99 | <sub>Kabul, Afghanistan</sub> |
-| 170 | [Mohammad](https://github.com/mohammadmohammadi785-crypto) <sub>&#64;mohammadmohammadi785-crypto</sub> | **28** | 61 | <sub>Ghazni Afghanistan</sub> |
-| 171 | [Esmatullah Ahmadzai (Esmat)](https://github.com/eaesmat) <sub>&#64;eaesmat</sub> | **28** | 59 | <sub>Kabul, Afghanistan</sub> |
-| 172 | [Alawoddin khedmat](https://github.com/alawoddin) <sub>&#64;alawoddin</sub> | **28** | 49 | <sub>kabul</sub> |
+| 165 | [Fereshteh Azizi](https://github.com/fereshtehazizi) <sub>&#64;fereshtehazizi</sub> | **29** | 21 | <sub>Herat, Afghanistan</sub> |
+| 166 | [Noorullah Ahmadzai](https://github.com/noor-codes) <sub>&#64;noor-codes</sub> | **29** | 8 | <sub>Kabul</sub> |
+| 167 | [Mortaza Ghorbani](https://github.com/GhorbaniMorteza) <sub>&#64;GhorbaniMorteza</sub> | **29** | 5 | <sub>Herat, Afghanistan</sub> |
+| 168 | [Hadi Alizada](https://github.com/alizada-hadi) <sub>&#64;alizada-hadi</sub> | **28** | 99 | <sub>Kabul, Afghanistan</sub> |
+| 169 | [Mohammad](https://github.com/mohammadmohammadi785-crypto) <sub>&#64;mohammadmohammadi785-crypto</sub> | **28** | 61 | <sub>Ghazni Afghanistan</sub> |
+| 170 | [Esmatullah Ahmadzai (Esmat)](https://github.com/eaesmat) <sub>&#64;eaesmat</sub> | **28** | 59 | <sub>Kabul, Afghanistan</sub> |
+| 171 | [Alawoddin khedmat](https://github.com/alawoddin) <sub>&#64;alawoddin</sub> | **28** | 49 | <sub>kabul</sub> |
+| 172 | [Masoom Wahid](https://github.com/Masoom-Wahid) <sub>&#64;Masoom-Wahid</sub> | **28** | 29 | <sub>Kabul Afghanistan</sub> |
 | 173 | [Najibullah Khoda Rahim](https://github.com/najibkr) <sub>&#64;najibkr</sub> | **28** | 28 | <sub>Kabul, Afghanistan</sub> |
 | 174 | [Hanifullah Jamalzai](https://github.com/HanifullahJamalzai) <sub>&#64;HanifullahJamalzai</sub> | **28** | 20 | <sub>Kabul, Afghanistan</sub> |
 | 175 | [Abdullah Qasemi](https://github.com/abdullahqasemi) <sub>&#64;abdullahqasemi</sub> | **28** | 7 | <sub>Kabul, Afghanistan</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,045 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 147 of 171 in round 1.
+- **Location discovery:** term 150 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

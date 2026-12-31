@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟢 66</sub></a> | <a href="./contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟢 18</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mayotte.md">👥<br><sub>Developers</sub><br><sub>🟢 67</sub></a> | <a href="./contributors/mayotte.md">🔥<br><sub>Contributors</sub><br><sub>🟡 18</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/clarinette-sirop"><b>charlychyes/clarinette-sirop</b></a></td>
+<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/Chyes-digital"><b>charlychyes/Chyes-digital</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/crislin"><b>charlychyes/crislin</b></a></td>
+<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/clarinette-sirop"><b>charlychyes/clarinette-sirop</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/LUXAPRIBA"><b>charlychyes/LUXAPRIBA</b></a></td>
+<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/crislin"><b>charlychyes/crislin</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/luxapriba-store"><b>charlychyes/luxapriba-store</b></a></td>
+<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/LUXAPRIBA"><b>charlychyes/LUXAPRIBA</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/NODI"><b>charlychyes/NODI</b></a></td>
+<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/luxapriba-store"><b>charlychyes/luxapriba-store</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/registre-anges."><b>charlychyes/registre-anges.</b></a></td>
+<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/NODI"><b>charlychyes/NODI</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/charlychyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/charlychyes/registre-anges."><b>charlychyes/registre-anges.</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/Douhouchina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Douhouchina/Douhouchina"><b>Douhouchina/Douhouchina</b></a><br><sub>who am i? what i do?</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/CompactDebit"><b>Dronego/CompactDebit</b></a><br><sub>Débitmètre compact à base d&#39;ESP32 paramétrable, de SSD1306 pour visualisation et de YF-B7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/DroneGoLerobot"><b>Dronego/DroneGoLerobot</b></a><br><sub>gestion de nos bras robots LeRobot</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/FERMION"><b>Dronego/FERMION</b></a><br><sub>Environnemental multiparameter sensor</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/LabSpectrophotoMTR"><b>Dronego/LabSpectrophotoMTR</b></a><br><sub>Las spectrophotomètre à base de ESP32 et C1880ma</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/MwambaCam"><b>Dronego/MwambaCam</b></a><br><sub>Camera series for environnemental studies</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/MwambaWiper"><b>Dronego/MwambaWiper</b></a><br><sub>Underwater Wiper for optical sensors</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/NyambaScreen"><b>Dronego/NyambaScreen</b></a><br><sub>répéteur NMEA pour voilier (navigation, moteur (2), réserves, énergie)</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Dronego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dronego/ValidationSystem"><b>Dronego/ValidationSystem</b></a><br><sub>codes for validating sensor system before working on it or to debug</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/edesdoigts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edesdoigts/edesdoigts.github.io"><b>edesdoigts/edesdoigts.github.io</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>15 languages</b> — led by HTML (17 repositories)</summary>
+<summary><b>15 languages</b> — led by HTML (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| HTML | 17 | ████████ | 6 | #6 <a href="https://github.com/beeraw/beeraw-hex">beeraw/beeraw-hex</a> |
-| No language detected | 16 | ███████▌ | 10 | #3 <a href="https://github.com/nuthered/contrib-pool-3-984">nuthered/contrib-pool-3-984</a> |
-| JavaScript | 11 | █████▏ | 2 | #10 <a href="https://github.com/bacardeveloper/BOTPREF">bacardeveloper/BOTPREF</a> |
-| C++ | 9 | ████▎ | 3 | #5 <a href="https://github.com/ssrb/mpitb">ssrb/mpitb</a> |
-| PHP | 8 | ███▊ | 7 | #4 <a href="https://github.com/nykopol/gpsd-client">nykopol/gpsd-client</a> |
-| CSS | 8 | ███▊ | 3 | #17 <a href="https://github.com/Kavu-Dechet/Kavu-Front">Kavu-Dechet/Kavu-Front</a> |
-| Ruby | 8 | ███▊ | 0 | #36 <a href="https://github.com/anniou21/blog">anniou21/blog</a> |
-| TypeScript | 6 | ██▉ | 19 | #1 <a href="https://github.com/ssrb/mega-structure">ssrb/mega-structure</a> |
-| Python | 5 | ██▍ | 0 | #29 <a href="https://github.com/beeraw/mcp-mail-macos">beeraw/mcp-mail-macos</a> |
-| Dart | 4 | █▉ | 0 | #51 <a href="https://github.com/bacardeveloper/algo_boulou_app">bacardeveloper/algo&#95;boulou&#95;app</a> |
+| HTML | 18 | ████████ | 6 | #6 <a href="https://github.com/beeraw/beeraw-hex">beeraw/beeraw-hex</a> |
+| No language detected | 16 | ███████▏ | 10 | #3 <a href="https://github.com/nuthered/contrib-pool-3-984">nuthered/contrib-pool-3-984</a> |
+| JavaScript | 10 | ████▌ | 2 | #10 <a href="https://github.com/bacardeveloper/BOTPREF">bacardeveloper/BOTPREF</a> |
+| PHP | 8 | ███▌ | 7 | #4 <a href="https://github.com/nykopol/gpsd-client">nykopol/gpsd-client</a> |
+| C++ | 8 | ███▌ | 3 | #5 <a href="https://github.com/ssrb/mpitb">ssrb/mpitb</a> |
+| CSS | 8 | ███▌ | 3 | #17 <a href="https://github.com/Kavu-Dechet/Kavu-Front">Kavu-Dechet/Kavu-Front</a> |
+| Ruby | 8 | ███▌ | 0 | #36 <a href="https://github.com/anniou21/blog">anniou21/blog</a> |
+| TypeScript | 6 | ██▋ | 19 | #1 <a href="https://github.com/ssrb/mega-structure">ssrb/mega-structure</a> |
+| Python | 6 | ██▋ | 0 | #29 <a href="https://github.com/beeraw/mcp-mail-macos">beeraw/mcp-mail-macos</a> |
+| Dart | 4 | █▊ | 0 | #51 <a href="https://github.com/bacardeveloper/algo_boulou_app">bacardeveloper/algo&#95;boulou&#95;app</a> |
 | C | 3 | █▍ | 1 | #22 <a href="https://github.com/ssrb/ArduJoypadsToHID">ssrb/ArduJoypadsToHID</a> |
-| Swift | 2 | █ | 0 | #78 <a href="https://github.com/beeraw/kayakoma-editor">beeraw/kayakoma-editor</a> |
+| Swift | 2 | ▉ | 0 | #78 <a href="https://github.com/beeraw/kayakoma-editor">beeraw/kayakoma-editor</a> |
 | Verilog | 1 | ▌ | 7 | #2 <a href="https://github.com/ssrb/minimig">ssrb/minimig</a> |
 | OCaml | 1 | ▌ | 1 | #24 <a href="https://github.com/ssrb/tigerlang">ssrb/tigerlang</a> |
 | Rust | 1 | ▌ | 0 | #83 <a href="https://github.com/beeraw/urahafu">beeraw/urahafu</a> |

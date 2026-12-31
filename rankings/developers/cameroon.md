@@ -770,11 +770,11 @@
 | 136 | [ivantom](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **43** | 132 | <sub>Cameroon</sub> |
 | 137 | [Ngu Kingsely Junior Cho](https://github.com/Kingstalux) <sub>&#64;Kingstalux</sub> | **43** | 83 | <sub>Cameroon</sub> |
 | 138 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **43** | 60 | <sub>Yaounde , Cameroon</sub> |
-| 139 | [loic NGOU](https://github.com/loicgeek) <sub>&#64;loicgeek</sub> | **42** | 118 | <sub>Douala,Cameroon</sub> |
-| 140 | [Yann Kamche](https://github.com/YannKamche) <sub>&#64;YannKamche</sub> | **42** | 84 | <sub>BUEA, CAMEROON</sub> |
-| 141 | [TIZIH MARK MARKO](https://github.com/TIZIHMARKP) <sub>&#64;TIZIHMARKP</sub> | **42** | 66 | <sub>Cameroon</sub> |
-| 142 | [🅰️ Arolle Aguekeng](https://github.com/arolleaguekeng) <sub>&#64;arolleaguekeng</sub> | **42** | 61 | <sub>Douala</sub> |
-| 143 | [Malik Chu](https://github.com/Chu29) <sub>&#64;Chu29</sub> | **42** | 59 | <sub>Yaounde, Cameroon</sub> |
+| 139 | [Malik Chu](https://github.com/Chu29) <sub>&#64;Chu29</sub> | **43** | 59 | <sub>Yaounde, Cameroon</sub> |
+| 140 | [loic NGOU](https://github.com/loicgeek) <sub>&#64;loicgeek</sub> | **42** | 118 | <sub>Douala,Cameroon</sub> |
+| 141 | [Yann Kamche](https://github.com/YannKamche) <sub>&#64;YannKamche</sub> | **42** | 84 | <sub>BUEA, CAMEROON</sub> |
+| 142 | [TIZIH MARK MARKO](https://github.com/TIZIHMARKP) <sub>&#64;TIZIHMARKP</sub> | **42** | 66 | <sub>Cameroon</sub> |
+| 143 | [🅰️ Arolle Aguekeng](https://github.com/arolleaguekeng) <sub>&#64;arolleaguekeng</sub> | **42** | 61 | <sub>Douala</sub> |
 | 144 | [Christian Romuald MOMO TONFACK](https://github.com/momo-87) <sub>&#64;momo-87</sub> | **42** | 55 | <sub>Cameroon - Yaounde</sub> |
 | 145 | [Yvan Brunel](https://github.com/YBTopaz8) <sub>&#64;YBTopaz8</sub> | **42** | 40 | <sub>Douala, Cameroon</sub> |
 | 146 | [ASONG JUNIOR](https://github.com/ajunior9) <sub>&#64;ajunior9</sub> | **42** | 21 | <sub>Yaoundé</sub> |

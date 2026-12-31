@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/Santofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Santofer/Remindian"><b>Santofer/Remindian</b></a><br><sub>Sync Obsidian Tasks or TaskNotes with Apple Reminders or Things 3 — two-way sync, surgical edits, tag mapping, menu-bar…</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">27</td>
 <td>Swift</td>
 </tr>
@@ -751,7 +751,7 @@
 | Kotlin | 1 | ▌ | 624 | #34 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
 | C# | 1 | ▌ | 510 | #39 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
 | C | 1 | ▌ | 465 | #44 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
-| Swift | 1 | ▌ | 384 | #55 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
+| Swift | 1 | ▌ | 385 | #55 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
 | R | 1 | ▌ | 363 | #61 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
 | OCaml | 1 | ▌ | 322 | #67 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
 | Blade | 1 | ▌ | 307 | #74 <a href="https://github.com/sheafui/components">sheafui/components</a> |

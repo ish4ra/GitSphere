@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/hpdang"><img src="https://avatars.githubusercontent.com/u/1658742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hpdang"><b>Hong Phuc Dang</b></a><br><sub>&#64;hpdang</sub></td>
-<td align="right"><b>2,186</b></td>
+<td align="right"><b>2,187</b></td>
 <td align="right">5</td>
 <td><sub>Singapore</sub></td>
 </tr>
@@ -1023,8 +1023,8 @@
 | 381 | [Arjo Chakravarty](https://github.com/arjo129) <sub>&#64;arjo129</sub> | **223** | 107 | <sub>Singapore</sub> |
 | 382 | [felix-wang](https://github.com/numb3r3) <sub>&#64;numb3r3</sub> | **222** | 84 | <sub>Singapore</sub> |
 | 383 | [Alexander Matyasko](https://github.com/aam-at) <sub>&#64;aam-at</sub> | **222** | 35 | <sub>Singapore</sub> |
-| 384 | [Marco A. Gutierrez](https://github.com/marcoag) <sub>&#64;marcoag</sub> | **220** | 113 | <sub>Singapore</sub> |
-| 385 | [jinyeying](https://github.com/jinyeying) <sub>&#64;jinyeying</sub> | **220** | 25 | <sub>Singapore</sub> |
+| 384 | [Marco A. Gutierrez](https://github.com/marcoag) <sub>&#64;marcoag</sub> | **221** | 113 | <sub>Singapore</sub> |
+| 385 | [jinyeying](https://github.com/jinyeying) <sub>&#64;jinyeying</sub> | **221** | 25 | <sub>Singapore</sub> |
 | 386 | [Kevin](https://github.com/hellokvn) <sub>&#64;hellokvn</sub> | **219** | 68 | <sub>Singapore</sub> |
 | 387 | [nubela](https://github.com/nubela) <sub>&#64;nubela</sub> | **219** | 57 | <sub>Singapore</sub> |
 | 388 | [Keyan Chen](https://github.com/KyanChen) <sub>&#64;KyanChen</sub> | **218** | 72 | <sub>Singapore</sub> |
@@ -1045,9 +1045,9 @@
 | 403 | [Suyash Lakhotia](https://github.com/SuyashLakhotia) <sub>&#64;SuyashLakhotia</sub> | **211** | 33 | <sub>Singapore</sub> |
 | 404 | [Wang Tan](https://github.com/Wangt-CN) <sub>&#64;Wangt-CN</sub> | **211** | 31 | <sub>Singapore</sub> |
 | 405 | [Alan Guo Xiang Tan](https://github.com/tgxworld) <sub>&#64;tgxworld</sub> | **210** | 183 | <sub>Singapore</sub> |
-| 406 | [Tong Hui Kang](https://github.com/tonghuikang) <sub>&#64;tonghuikang</sub> | **209** | 138 | <sub>Singapore</sub> |
-| 407 | [Gita Alekhya Paul](https://github.com/gitaalekhyapaul) <sub>&#64;gitaalekhyapaul</sub> | **209** | 94 | <sub>Singapore &#124; Remote</sub> |
-| 408 | [Vivek M G](https://github.com/WiiWake3101) <sub>&#64;WiiWake3101</sub> | **209** | 51 | <sub>Singapore</sub> |
+| 406 | [Vivek M G](https://github.com/WiiWake3101) <sub>&#64;WiiWake3101</sub> | **210** | 51 | <sub>Singapore</sub> |
+| 407 | [Tong Hui Kang](https://github.com/tonghuikang) <sub>&#64;tonghuikang</sub> | **209** | 138 | <sub>Singapore</sub> |
+| 408 | [Gita Alekhya Paul](https://github.com/gitaalekhyapaul) <sub>&#64;gitaalekhyapaul</sub> | **209** | 94 | <sub>Singapore &#124; Remote</sub> |
 | 409 | [Takuya Tejima](https://github.com/tejitak) <sub>&#64;tejitak</sub> | **209** | 48 | <sub>Singapore</sub> |
 | 410 | [Damith C. Rajapakse](https://github.com/damithc) <sub>&#64;damithc</sub> | **208** | 111 | <sub>Singapore</sub> |
 | 411 | [Michael Cheng](https://github.com/miccheng) <sub>&#64;miccheng</sub> | **208** | 105 | <sub>Singapore</sub> |

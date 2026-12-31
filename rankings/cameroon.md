@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/djantche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/djantche/site-du-zero-old-pdf"><b>djantche/site-du-zero-old-pdf</b></a><br><sub>La bibliothèque du Site du Zéro : les 431 anciens tutoriels PDF (OpenClassrooms), à rechercher et télécharger en ligne.</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">197</td>
 <td>CSS</td>
 </tr>
@@ -745,7 +745,7 @@
 | Kotlin | 2 | ▊ | 787 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
 | C++ | 2 | ▊ | 549 | #8 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |
 | C | 2 | ▊ | 117 | #36 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
-| CSS | 1 | ▍ | 379 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
+| CSS | 1 | ▍ | 380 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |
 | Nix | 1 | ▍ | 247 | #14 <a href="https://github.com/elliottminns/dotfiles">elliottminns/dotfiles</a> |
 | HCL | 1 | ▍ | 169 | #18 <a href="https://github.com/donaldte/azure-devops-bootcamp-zero-a-expert">donaldte/azure-devops-bootcamp-zero-a-e…</a> |
 | MQL5 | 1 | ▍ | 150 | #22 <a href="https://github.com/nkanven/MT4-MT5-Trading-EA-Collections">nkanven/MT4-MT5-Trading-EA-Collections</a> |

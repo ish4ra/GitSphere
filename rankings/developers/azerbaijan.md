@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/muradorucov"><img src="https://avatars.githubusercontent.com/u/78502364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muradorucov"><b>Murad Orucov</b></a><br><sub>&#64;muradorucov</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">130</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/NurullaBackEnd"><img src="https://avatars.githubusercontent.com/u/182861170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NurullaBackEnd"><b>Nurulla</b></a><br><sub>&#64;NurullaBackEnd</sub></td>
-<td align="right"><b>217</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">18</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/thisisyusub"><img src="https://avatars.githubusercontent.com/u/44983544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisyusub"><b>Kanan Yusubov</b></a><br><sub>&#64;thisisyusub</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">28</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/kamranAeff"><img src="https://avatars.githubusercontent.com/u/32291715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamranAeff"><b>Kamran A-eff</b></a><br><sub>&#64;kamranAeff</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">39</td>
 <td><sub>Baku</sub></td>
 </tr>

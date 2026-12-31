@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/mbrock"><img src="https://avatars.githubusercontent.com/u/8154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbrock"><b>Mikael Brockman</b></a><br><sub>&#64;mbrock</sub></td>
 <td align="right"><b>204</b></td>
-<td align="right">186</td>
+<td align="right">187</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>

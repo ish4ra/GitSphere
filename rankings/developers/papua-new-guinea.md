@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/kirioh"><img src="https://avatars.githubusercontent.com/u/46925403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirioh"><b>Cieran Kelly</b></a><br><sub>&#64;kirioh</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">1</td>
-<td><sub>Port Moresby</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/n30dyn4m1c"><img src="https://avatars.githubusercontent.com/u/29080183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n30dyn4m1c"><b>Neo Malesa</b></a><br><sub>&#64;n30dyn4m1c</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">51</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/kirioh"><img src="https://avatars.githubusercontent.com/u/46925403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirioh"><b>Cieran Kelly</b></a><br><sub>&#64;kirioh</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">1</td>
+<td><sub>Port Moresby</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>

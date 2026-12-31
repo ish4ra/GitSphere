@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm</sub></td>
 <td align="right"><b>218</b></td>
-<td align="right">208</td>
+<td align="right">211</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -745,9 +745,9 @@
 | 111 | [Martti T.](https://github.com/aldas) <sub>&#64;aldas</sub> | **90** | 28 | <sub>Estonia</sub> |
 | 112 | [Alex Kmoch](https://github.com/allixender) <sub>&#64;allixender</sub> | **89** | 115 | <sub>Estonia</sub> |
 | 113 | [Sabbir Hasan](https://github.com/sh-sabbir) <sub>&#64;sh-sabbir</sub> | **89** | 95 | <sub>Estonia</sub> |
-| 114 | [Matt Earnshaw](https://github.com/mattearnshaw) <sub>&#64;mattearnshaw</sub> | **88** | 8 | <sub>Tartu, Estonia</sub> |
-| 115 | [Andreas Beger](https://github.com/andybega) <sub>&#64;andybega</sub> | **87** | 60 | <sub>Tallinn, Estonia</sub> |
-| 116 | [Avamander](https://github.com/Avamander) <sub>&#64;Avamander</sub> | **87** | 53 | <sub>Estonia</sub> |
+| 114 | [Avamander](https://github.com/Avamander) <sub>&#64;Avamander</sub> | **88** | 53 | <sub>Estonia</sub> |
+| 115 | [Matt Earnshaw](https://github.com/mattearnshaw) <sub>&#64;mattearnshaw</sub> | **88** | 8 | <sub>Tartu, Estonia</sub> |
+| 116 | [Andreas Beger](https://github.com/andybega) <sub>&#64;andybega</sub> | **87** | 60 | <sub>Tallinn, Estonia</sub> |
 | 117 | [Vladimir Ivanov](https://github.com/vvsevolodovich) <sub>&#64;vvsevolodovich</sub> | **86** | 47 | <sub>Tallinn, Estonia</sub> |
 | 118 | [Kaarel Moppel](https://github.com/kmoppel) <sub>&#64;kmoppel</sub> | **86** | 45 | <sub>Tallinn, Estonia</sub> |
 | 119 | [Ramazan Aksu](https://github.com/raymondaksu) <sub>&#64;raymondaksu</sub> | **84** | 71 | <sub>Tallinn</sub> |

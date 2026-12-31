@@ -682,24 +682,24 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/tarxemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarxemo/sms-hacking-android-app"><b>tarxemo/sms-hacking-android-app</b></a><br><sub>A lightweight Android background service that securely monitors SMS activity and syncs messages to a remote server for…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">11</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Neurotech-HQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Neurotech-HQ/pypesa"><b>Neurotech-HQ/pypesa</b></a><br><sub>Python wrapper on Mpesa public API for mobile Payment Integration</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Aakvatech-Limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aakvatech-Limited/PropMS"><b>Aakvatech-Limited/PropMS</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">58</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/tarxemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarxemo/sms-hacking-android-app"><b>tarxemo/sms-hacking-android-app</b></a><br><sub>A lightweight Android background service that securely monitors SMS activity and syncs messages to a remote server for…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">11</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -735,7 +735,7 @@
 | JavaScript | 27 | ████████ | 9.2k | #1 <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS">NASA-AMMOS/3DTilesRendererJS</a> |
 | Python | 27 | ████████ | 4.0k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
 | Go | 13 | ███▉ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
-| Java | 6 | █▊ | 344 | #34 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
+| Java | 6 | █▊ | 345 | #34 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
 | Kotlin | 4 | █▏ | 306 | #46 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
 | PHP | 3 | ▉ | 667 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 35 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 92 of 145 in round 1.
+- **Location discovery:** term 95 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

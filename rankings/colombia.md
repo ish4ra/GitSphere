@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/rodrigo-arenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt"><b>rodrigo-arenas/Sklearn-genetic-opt</b></a><br><sub>Genetic-algorithm hyperparameter tuning and feature selection for scikit-learn. Drop-in GridSearchCV / RandomizedSearch…</sub></td>
+<td align="right"><b>399</b></td>
+<td align="right">151</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/CafeFPS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CafeFPS/r5_flowstate"><b>CafeFPS/r5&#95;flowstate</b></a><br><sub>Flowstate scripts. Bugs fixes, new features and more content. (REPOSITORY DEPRECATED)</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">56</td>
 <td>Squirrel</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/rodrigo-arenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodrigo-arenas/Sklearn-genetic-opt"><b>rodrigo-arenas/Sklearn-genetic-opt</b></a><br><sub>Genetic-algorithm hyperparameter tuning and feature selection for scikit-learn. Drop-in GridSearchCV / RandomizedSearch…</sub></td>
-<td align="right"><b>398</b></td>
-<td align="right">151</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -750,7 +750,7 @@
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▋ | 1.1k | #13 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
 | Verilog | 1 | ▋ | 669 | #31 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
-| Squirrel | 1 | ▋ | 399 | #70 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
+| Squirrel | 1 | ▋ | 399 | #71 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 | Erlang | 1 | ▋ | 299 | #99 <a href="https://github.com/cabol/shards">cabol/shards</a> |
 
 </details>

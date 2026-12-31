@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 391</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 393</sub></a> | <a href="./contributors/south-sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 173</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/TamilanBotsZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro"><b>TamilanBotsZ/AwesomeFilterPro</b></a><br><sub>💌 AutoFilter Bot With Url Shortner Repo 🤑 Not Like Other Repo&#39;s 🤪 This Is Different 😇 Atleast Use One Time This Rep…</sub></td>
 <td align="right"><b>149</b></td>
-<td align="right">326</td>
+<td align="right">325</td>
 <td>Python</td>
 </tr>
 <tr>

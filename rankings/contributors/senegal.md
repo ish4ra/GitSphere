@@ -1571,7 +1571,7 @@
 | 719 | [Adja Yacine Bar](https://github.com/Vicenzaa) <sub>&#64;Vicenzaa</sub> | **24** | 15 | 2 | 0 | 0 |
 | 720 | [Mouhamadou Andalla Mbaye](https://github.com/mouhamadouandallambaye-prog) <sub>&#64;mouhamadouandallambaye-prog</sub> | **24** | 14 | 0 | 0 | 0 |
 | 721 | [Abdoul Aziz BALMA](https://github.com/AzizBalma) <sub>&#64;AzizBalma</sub> | **24** | 14 | 1 | 0 | 0 |
-| 722 | [Cheikh Oumar DIALLO](https://github.com/seexumar) <sub>&#64;seexumar</sub> | **24** | 9 | 2 | 0 | 0 |
+| 722 | [Cheikh Oumar DIALLO](https://github.com/seexumar) <sub>&#64;seexumar</sub> | **24** | 10 | 2 | 0 | 0 |
 | 723 | [Alioune Badara](https://github.com/abd-sultan) <sub>&#64;abd-sultan</sub> | **23** | 19 | 1 | 0 | 0 |
 | 724 | [TeddyNickDIMANCHE](https://github.com/Teddybangos) <sub>&#64;Teddybangos</sub> | **23** | 18 | 2 | 0 | 0 |
 | 725 | [Mohamadou Bamba Ndiaye](https://github.com/8moonlight8) <sub>&#64;8moonlight8</sub> | **23** | 17 | 0 | 0 | 0 |

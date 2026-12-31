@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/kawacukennedy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kawacukennedy/kuberna-labs"><b>kawacukennedy/kuberna-labs</b></a><br><sub>Kuberna Labs - The Full-Stack Platform for Agentic Web3. Build, deploy, and monetize autonomous AI agents across decent…</sub></td>
 <td align="right"><b>49</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>

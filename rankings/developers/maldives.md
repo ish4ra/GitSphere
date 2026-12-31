@@ -965,10 +965,10 @@
 | 323 | [Nonnish](https://github.com/nonnish) <sub>&#64;nonnish</sub> | **1** | 8 | <sub>Maldives</sub> |
 | 324 | [Alex Ha](https://github.com/SolidOcelot) <sub>&#64;SolidOcelot</sub> | **1** | 8 | <sub>Preferably the Maldives</sub> |
 | 325 | [Muizzu Abbas](https://github.com/muizzu) <sub>&#64;muizzu</sub> | **1** | 7 | <sub>Maldives</sub> |
-| 326 | [Adbullah Sharuwaan](https://github.com/shrvn12120) <sub>&#64;shrvn12120</sub> | **1** | 7 | <sub>Maldives</sub> |
-| 327 | [vixxerrz](https://github.com/vixxerrz) <sub>&#64;vixxerrz</sub> | **1** | 7 | <sub>Dh. Kudahuvadhoo / Maldives</sub> |
-| 328 | [Areen Naseem](https://github.com/AreeNaseem) <sub>&#64;AreeNaseem</sub> | **1** | 6 | <sub>Male&#39;, Maldives</sub> |
-| 329 | [Mohamed Amir](https://github.com/modemir00) <sub>&#64;modemir00</sub> | **1** | 6 | <sub>Male&#39;, Maldives</sub> |
+| 326 | [vixxerrz](https://github.com/vixxerrz) <sub>&#64;vixxerrz</sub> | **1** | 7 | <sub>Dh. Kudahuvadhoo / Maldives</sub> |
+| 327 | [Areen Naseem](https://github.com/AreeNaseem) <sub>&#64;AreeNaseem</sub> | **1** | 6 | <sub>Male&#39;, Maldives</sub> |
+| 328 | [Mohamed Amir](https://github.com/modemir00) <sub>&#64;modemir00</sub> | **1** | 6 | <sub>Male&#39;, Maldives</sub> |
+| 329 | [Adbullah Sharuwaan](https://github.com/shrvn12120) <sub>&#64;shrvn12120</sub> | **1** | 6 | <sub>Maldives</sub> |
 | 330 | [shuraih](https://github.com/Shuraih) <sub>&#64;Shuraih</sub> | **1** | 6 | <sub>Maldives</sub> |
 | 331 | [Zaid As&#39;ad](https://github.com/ZaidAsad) <sub>&#64;ZaidAsad</sub> | **1** | 6 | <sub>Maldives</sub> |
 | 332 | [Ali Ziyad](https://github.com/aliziyad) <sub>&#64;aliziyad</sub> | **1** | 5 | <sub>Maldives</sub> |

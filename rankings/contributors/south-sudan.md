@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 391</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 173</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 393</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 173</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 445 followers</sub></td>
+<td><a href="https://github.com/Maiz27"><img src="https://avatars.githubusercontent.com/u/91534137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maiz27"><b>Maged Faiz</b></a><br><sub>&#64;Maiz27 · 444 followers</sub></td>
 <td align="right"><b>1,374</b></td>
 <td align="right">1,204</td>
 <td align="right">84</td>
@@ -314,7 +314,7 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/cholkany"><img src="https://avatars.githubusercontent.com/u/73144638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholkany"><b>Digital</b></a><br><sub>&#64;cholkany · 17 followers</sub></td>
+<td><a href="https://github.com/cholkany"><img src="https://avatars.githubusercontent.com/u/73144638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholkany"><b>Digital</b></a><br><sub>&#64;cholkany · 16 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">55</td>
 <td align="right">0</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/mtmy1990"><img src="https://avatars.githubusercontent.com/u/76185467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtmy1990"><b>Mohammed Tarig yousif</b></a><br><sub>&#64;mtmy1990 · 6 followers</sub></td>
+<td><a href="https://github.com/mtmy1990"><img src="https://avatars.githubusercontent.com/u/76185467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtmy1990"><b>Mohammed Tarig yousif</b></a><br><sub>&#64;mtmy1990 · 8 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">29</td>
 <td align="right">0</td>
@@ -983,8 +983,8 @@
 | 147 | [John JadaYpngo](https://github.com/Johnyongo) <sub>&#64;Johnyongo</sub> | **1** | 1 | 0 | 0 | 0 |
 | 148 | [Ochudho Cham](https://github.com/OchudhoCham) <sub>&#64;OchudhoCham</sub> | **1** | 0 | 0 | 0 | 0 |
 | 149 | [David Mayak](https://github.com/david-Coder211) <sub>&#64;david-Coder211</sub> | **1** | 0 | 0 | 0 | 0 |
-| 150 | [Wella Awet](https://github.com/wellawet) <sub>&#64;wellawet</sub> | **1** | 0 | 0 | 0 | 0 |
-| 151 | [Ronjo Technologies](https://github.com/ronjotechnologies) <sub>&#64;ronjotechnologies</sub> | **1** | 0 | 0 | 0 | 0 |
+| 150 | [Ronjo Technologies](https://github.com/ronjotechnologies) <sub>&#64;ronjotechnologies</sub> | **1** | 0 | 0 | 0 | 0 |
+| 151 | [Wella Awet](https://github.com/wellawet) <sub>&#64;wellawet</sub> | **1** | 0 | 0 | 0 | 0 |
 | 152 | [Abdo \F](https://github.com/AbdoRubo) <sub>&#64;AbdoRubo</sub> | **1** | 0 | 0 | 0 | 0 |
 | 153 | [Anthony Mitebie John Taratizio](https://github.com/anthomite875-ops) <sub>&#64;anthomite875-ops</sub> | **1** | 0 | 0 | 0 | 0 |
 | 154 | [Pluto Arick](https://github.com/arick2002) <sub>&#64;arick2002</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1067,7 +1067,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 389 of 391 discovered developers (2 awaiting measurement).
+- **Measured:** 389 of 393 discovered developers (4 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/clippy"><b>EsotericSoftware/clippy</b></a><br><sub>Multifunctional Windows productivity tool for programmers and other power users</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">15</td>
 <td>C</td>
 </tr>
@@ -751,7 +751,7 @@
 | QML | 1 | ▌ | 636 | #13 <a href="https://github.com/Cuperino/QPrompt-Teleprompter">Cuperino/QPrompt-Teleprompter</a> |
 | Objective-C | 1 | ▌ | 533 | #19 <a href="https://github.com/gcollazo/mongodbapp">gcollazo/mongodbapp</a> |
 | Vim Script | 1 | ▌ | 331 | #28 <a href="https://github.com/FrenzyExists/aquarium-vim">FrenzyExists/aquarium-vim</a> |
-| C | 1 | ▌ | 145 | #51 <a href="https://github.com/EsotericSoftware/clippy">EsotericSoftware/clippy</a> |
+| C | 1 | ▌ | 146 | #51 <a href="https://github.com/EsotericSoftware/clippy">EsotericSoftware/clippy</a> |
 | CSS | 1 | ▌ | 140 | #53 <a href="https://github.com/FrenzyExists/dotfiles">FrenzyExists/dotfiles</a> |
 | Haxe | 1 | ▌ | 73 | #71 <a href="https://github.com/jegoyalu/jarisplayer">jegoyalu/jarisplayer</a> |
 | Groovy | 1 | ▌ | 59 | #86 <a href="https://github.com/mozart-analytics/sqsd">mozart-analytics/sqsd</a> |

@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl</sub></td>
-<td align="right"><b>221</b></td>
+<td align="right"><b>223</b></td>
 <td align="right">22</td>
 <td><sub>Amman ,Jordan</sub></td>
 </tr>
@@ -423,24 +423,24 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">87</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/Anas-M-Ardah"><img src="https://avatars.githubusercontent.com/u/127131278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anas-M-Ardah"><b>Anas Ardah</b></a><br><sub>&#64;Anas-M-Ardah</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">71</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/yamanalrfai"><img src="https://avatars.githubusercontent.com/u/155045988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamanalrfai"><b>Yaman Alrifai</b></a><br><sub>&#64;yamanalrfai</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">13</td>
 <td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">87</td>
-<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

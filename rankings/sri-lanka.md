@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/viduraakalanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions"><b>viduraakalanka/HDL-Bits-Solutions</b></a><br><sub>This is a repository containing solutions to the problem statements given in HDL Bits website.</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">107</td>
 <td>Verilog</td>
 </tr>
@@ -751,7 +751,7 @@
 | C++ | 1 | ▎ | 2.7k | #8 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
 | Rust | 1 | ▎ | 995 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 980 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
-| Verilog | 1 | ▎ | 380 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
+| Verilog | 1 | ▎ | 381 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
 | Astro | 1 | ▎ | 348 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
 | Dart | 1 | ▎ | 310 | #70 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
 | Blade | 1 | ▎ | 230 | #100 <a href="https://github.com/dasundev/livewire-dropzone">dasundev/livewire-dropzone</a> |

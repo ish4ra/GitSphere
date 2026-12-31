@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/OpenTor"><b>vichhka-git/OpenTor</b></a><br><sub>Tor/Dark Web access skill for AI agents (OpenCode &amp; Claude Code). Search 12 dark web engines, spider .onion sites, extr…</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>149</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>

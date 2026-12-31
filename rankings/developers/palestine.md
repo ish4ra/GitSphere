@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/ibrahim-sisar"><img src="https://avatars.githubusercontent.com/u/180776661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahim-sisar"><b>ibrahim abu al roos</b></a><br><sub>&#64;ibrahim-sisar</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>204</b></td>
 <td align="right">25</td>
 <td><sub>Gaza,Palestine</sub></td>
 </tr>
@@ -817,7 +817,7 @@
 | 183 | [Tareq Shannak](https://github.com/TareqShannak) <sub>&#64;TareqShannak</sub> | **38** | 22 | <sub>Ramallah</sub> |
 | 184 | [Ammar Ali](https://github.com/ammar) <sub>&#64;ammar</sub> | **38** | 5 | <sub>Ramallah, Palestine</sub> |
 | 185 | [Batool D Shilleh](https://github.com/batooldshilleh) <sub>&#64;batooldshilleh</sub> | **37** | 117 | <sub>Nablus - Palestine</sub> |
-| 186 | [Abdelrhman Yaseen](https://github.com/AbedrahmanYassen) <sub>&#64;AbedrahmanYassen</sub> | **37** | 43 | <sub>Palestine Gaza</sub> |
+| 186 | [Abdelrhman Yaseen](https://github.com/AbedrahmanYassen) <sub>&#64;AbedrahmanYassen</sub> | **37** | 44 | <sub>Palestine Gaza</sub> |
 | 187 | [Bara Al-Sedih](https://github.com/baraalsedih) <sub>&#64;baraalsedih</sub> | **37** | 32 | <sub>Palestine, Ramallah</sub> |
 | 188 | [Abd Alftah Salem](https://github.com/AbdAlftahSalem) <sub>&#64;AbdAlftahSalem</sub> | **37** | 26 | <sub>Gaza, Palestine</sub> |
 | 189 | [m7mood &#124; 𓂆🍉](https://github.com/Mahmoud-Azamtta) <sub>&#64;Mahmoud-Azamtta</sub> | **37** | 25 | <sub>Palestine - Jenin</sub> |
