@@ -833,16 +833,16 @@
 | 199 | [Patrick Mwila](https://github.com/patrickmwila) <sub>&#64;patrickmwila</sub> | **19** | 69 | <sub>Lusaka</sub> |
 | 200 | [Gilbert Ng’andu](https://github.com/ngandugilbert) <sub>&#64;ngandugilbert</sub> | **19** | 61 | <sub>Lusaka</sub> |
 | 201 | [namycodes](https://github.com/namycodes) <sub>&#64;namycodes</sub> | **19** | 52 | <sub>Zambia</sub> |
-| 202 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **19** | 45 | <sub>Chililabombwe, Copperbelt, Zamb…</sub> |
-| 203 | [Lwando Kasuba](https://github.com/lwandokasuba) <sub>&#64;lwandokasuba</sub> | **19** | 39 | <sub>Lusaka, Zambia</sub> |
-| 204 | [Dabwitso Mweemba](https://github.com/dvbwitso) <sub>&#64;dvbwitso</sub> | **19** | 21 | <sub>Lusaka, Zambia</sub> |
-| 205 | [Alinuswe Mwandobo](https://github.com/prototype1496) <sub>&#64;prototype1496</sub> | **19** | 19 | <sub>Lusaka</sub> |
-| 206 | [Thomas Gondwe](https://github.com/Taombawkry) <sub>&#64;Taombawkry</sub> | **19** | 17 | <sub>Zambia</sub> |
-| 207 | [Safina Nyirasafari](https://github.com/Safina-Nyirasafari) <sub>&#64;Safina-Nyirasafari</sub> | **19** | 5 | <sub>Zambia - Lusaka</sub> |
-| 208 | [Ajilo Ajilu](https://github.com/Ajilo) <sub>&#64;Ajilo</sub> | **19** | 1 | <sub>Zambia</sub> |
-| 209 | [Kausa Changaya](https://github.com/KausaChangs) <sub>&#64;KausaChangs</sub> | **18** | 51 | <sub>Lusaka, Zambia</sub> |
-| 210 | [Mwenimpako P. S.](https://github.com/allprod) <sub>&#64;allprod</sub> | **18** | 46 | <sub>Zambia</sub> |
-| 211 | [mupela nsowa](https://github.com/kizadek) <sub>&#64;kizadek</sub> | **18** | 45 | <sub>Zambia</sub> |
+| 202 | [Lwando Kasuba](https://github.com/lwandokasuba) <sub>&#64;lwandokasuba</sub> | **19** | 39 | <sub>Lusaka, Zambia</sub> |
+| 203 | [Dabwitso Mweemba](https://github.com/dvbwitso) <sub>&#64;dvbwitso</sub> | **19** | 21 | <sub>Lusaka, Zambia</sub> |
+| 204 | [Alinuswe Mwandobo](https://github.com/prototype1496) <sub>&#64;prototype1496</sub> | **19** | 19 | <sub>Lusaka</sub> |
+| 205 | [Thomas Gondwe](https://github.com/Taombawkry) <sub>&#64;Taombawkry</sub> | **19** | 17 | <sub>Zambia</sub> |
+| 206 | [Safina Nyirasafari](https://github.com/Safina-Nyirasafari) <sub>&#64;Safina-Nyirasafari</sub> | **19** | 5 | <sub>Zambia - Lusaka</sub> |
+| 207 | [Ajilo Ajilu](https://github.com/Ajilo) <sub>&#64;Ajilo</sub> | **19** | 1 | <sub>Zambia</sub> |
+| 208 | [Kausa Changaya](https://github.com/KausaChangs) <sub>&#64;KausaChangs</sub> | **18** | 51 | <sub>Lusaka, Zambia</sub> |
+| 209 | [Mwenimpako P. S.](https://github.com/allprod) <sub>&#64;allprod</sub> | **18** | 46 | <sub>Zambia</sub> |
+| 210 | [mupela nsowa](https://github.com/kizadek) <sub>&#64;kizadek</sub> | **18** | 45 | <sub>Zambia</sub> |
+| 211 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **18** | 45 | <sub>Chililabombwe, Copperbelt, Zamb…</sub> |
 | 212 | [Duncan Nkhata](https://github.com/Duncan-Nkhata) <sub>&#64;Duncan-Nkhata</sub> | **18** | 34 | <sub>Lusaka, Zambia</sub> |
 | 213 | [Charles Mwanza](https://github.com/sypher47) <sub>&#64;sypher47</sub> | **18** | 21 | <sub>Lusaka</sub> |
 | 214 | [Bruce Truth](https://github.com/brucetruth) <sub>&#64;brucetruth</sub> | **18** | 15 | <sub>Zambia</sub> |

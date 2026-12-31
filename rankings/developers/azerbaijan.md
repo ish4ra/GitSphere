@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/EminHaziyev"><img src="https://avatars.githubusercontent.com/u/113848558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminHaziyev"><b>emin</b></a><br><sub>&#64;EminHaziyev</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">49</td>
 <td><sub>Baku</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/hasanbakhtiar"><img src="https://avatars.githubusercontent.com/u/52384595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanbakhtiar"><b>Hasan</b></a><br><sub>&#64;hasanbakhtiar</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">110</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>

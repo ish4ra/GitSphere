@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kissalexandra"><img src="https://avatars.githubusercontent.com/u/83172201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissalexandra"><b>Alexa Kiss</b></a><br><sub>&#64;kissalexandra</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>617</b></td>
 <td align="right">12</td>
 <td><sub>Ville de Luxembourg</sub></td>
 </tr>

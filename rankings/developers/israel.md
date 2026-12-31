@@ -208,13 +208,13 @@
 <td align="right">27</td>
 <td><a href="https://github.com/ronreiter"><img src="https://avatars.githubusercontent.com/u/705936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronreiter"><b>Ron Reiter</b></a><br><sub>&#64;ronreiter</sub></td>
 <td align="right"><b>598</b></td>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/hmemcpy"><img src="https://avatars.githubusercontent.com/u/601206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmemcpy"><b>Igal Tabachnik</b></a><br><sub>&#64;hmemcpy</sub></td>
-<td align="right"><b>596</b></td>
+<td align="right"><b>597</b></td>
 <td align="right">117</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/idoshamun"><img src="https://avatars.githubusercontent.com/u/1993245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idoshamun"><b>Ido Shamun</b></a><br><sub>&#64;idoshamun</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">67</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1137,9 +1137,9 @@
 | 495 | [Yosef Baruch](https://github.com/yossibaruch7) <sub>&#64;yossibaruch7</sub> | **55** | 57 | <sub>Israel</sub> |
 | 496 | [Tom Yitav](https://github.com/tomyitav) <sub>&#64;tomyitav</sub> | **55** | 43 | <sub>Jerusalem, Israel</sub> |
 | 497 | [Yotam](https://github.com/yotamN) <sub>&#64;yotamN</sub> | **55** | 36 | <sub>Israel</sub> |
-| 498 | [orig](https://github.com/origranot) <sub>&#64;origranot</sub> | **55** | 25 | <sub>Israel</sub> |
-| 499 | [Mariel (Marik) Borodkin](https://github.com/marikb) <sub>&#64;marikb</sub> | **55** | 17 | <sub>Israel</sub> |
-| 500 | [Meitar Reihan](https://github.com/MeitarR) <sub>&#64;MeitarR</sub> | **55** | 17 | <sub>Israel</sub> |
+| 498 | [Mariel (Marik) Borodkin](https://github.com/marikb) <sub>&#64;marikb</sub> | **55** | 17 | <sub>Israel</sub> |
+| 499 | [Meitar Reihan](https://github.com/MeitarR) <sub>&#64;MeitarR</sub> | **55** | 17 | <sub>Israel</sub> |
+| 500 | [Gil Maimon](https://github.com/gilmaimon) <sub>&#64;gilmaimon</sub> | **55** | 13 | <sub>Israel</sub> |
 
 </details>
 
@@ -1148,14 +1148,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Gil Maimon](https://github.com/gilmaimon) <sub>&#64;gilmaimon</sub> | **55** | 13 | <sub>Israel</sub> |
-| 502 | [Ariel Malka](https://github.com/arielm) <sub>&#64;arielm</sub> | **55** | 0 | <sub>Tel Aviv</sub> |
-| 503 | [Ore Landau](https://github.com/Ore4444) <sub>&#64;Ore4444</sub> | **54** | 68 | <sub>Israel</sub> |
-| 504 | [Nir](https://github.com/nirizr) <sub>&#64;nirizr</sub> | **54** | 39 | <sub>Tel-Aviv, Israel</sub> |
-| 505 | [Oren Elbaum](https://github.com/orenelbaum) <sub>&#64;orenelbaum</sub> | **54** | 39 | <sub>Israel</sub> |
-| 506 | [OG](https://github.com/LandRover) <sub>&#64;LandRover</sub> | **54** | 34 | <sub>Tel-Aviv, Israel</sub> |
-| 507 | [Efi Jeremiah](https://github.com/efij) <sub>&#64;efij</sub> | **54** | 32 | <sub>Tel Aviv, Israel</sub> |
-| 508 | [Aluma Gelbard](https://github.com/alumag) <sub>&#64;alumag</sub> | **54** | 26 | <sub>Israel, Ashdod</sub> |
+| 501 | [Ariel Malka](https://github.com/arielm) <sub>&#64;arielm</sub> | **55** | 0 | <sub>Tel Aviv</sub> |
+| 502 | [Ore Landau](https://github.com/Ore4444) <sub>&#64;Ore4444</sub> | **54** | 68 | <sub>Israel</sub> |
+| 503 | [Nir](https://github.com/nirizr) <sub>&#64;nirizr</sub> | **54** | 39 | <sub>Tel-Aviv, Israel</sub> |
+| 504 | [Oren Elbaum](https://github.com/orenelbaum) <sub>&#64;orenelbaum</sub> | **54** | 39 | <sub>Israel</sub> |
+| 505 | [OG](https://github.com/LandRover) <sub>&#64;LandRover</sub> | **54** | 34 | <sub>Tel-Aviv, Israel</sub> |
+| 506 | [Efi Jeremiah](https://github.com/efij) <sub>&#64;efij</sub> | **54** | 32 | <sub>Tel Aviv, Israel</sub> |
+| 507 | [Aluma Gelbard](https://github.com/alumag) <sub>&#64;alumag</sub> | **54** | 26 | <sub>Israel, Ashdod</sub> |
+| 508 | [orig](https://github.com/origranot) <sub>&#64;origranot</sub> | **54** | 25 | <sub>Israel</sub> |
 | 509 | [Yoni Krichevsky](https://github.com/yoni2k) <sub>&#64;yoni2k</sub> | **54** | 24 | <sub>Tel Aviv, Israel</sub> |
 | 510 | [Omer Aplatony](https://github.com/omerap12) <sub>&#64;omerap12</sub> | **54** | 23 | <sub>Tel Aviv, Israel</sub> |
 | 511 | [Yaron Keren](https://github.com/yrnkrn) <sub>&#64;yrnkrn</sub> | **54** | 15 | <sub>Israel</sub> |

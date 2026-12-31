@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/ali-eljerrari"><img src="https://avatars.githubusercontent.com/u/33126685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-eljerrari"><b>Ali&#95;Eljerrari</b></a><br><sub>&#64;ali-eljerrari</sub></td>
 <td align="right"><b>590</b></td>
-<td align="right">345</td>
+<td align="right">353</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Zizwar"><img src="https://avatars.githubusercontent.com/u/1431864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zizwar"><b>Ibrahim BIDI</b></a><br><sub>&#64;Zizwar</sub></td>
-<td align="right"><b>555</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">254</td>
 <td><sub>Casablanca</sub></td>
 </tr>

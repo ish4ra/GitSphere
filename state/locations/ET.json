@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:d539c29e"},
 "termIndex": 15,
 "specIndex": 0,
-"active": {"term":"Addis Ababa","kind":"users","queue":[{"metric":[1,1],"created":["2022-03-06T20:58:40Z","2026-12-27T19:58:12Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[1,1],"created":["2017-05-14T21:59:07Z","2022-03-06T20:58:39Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-05-14T21:59:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T19:58:12.754Z","stats":{"splits":29,"leaves":26,"pages":98}},
+"active": {"term":"Addis Ababa","kind":"users","queue":[{"metric":[1,1],"created":["2022-03-06T20:58:40Z","2026-12-27T19:58:12Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[1,1],"created":["2017-05-14T21:59:07Z","2022-03-06T20:58:39Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-05-14T21:59:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-27T19:58:12.754Z","stats":{"splits":29,"leaves":26,"pages":104}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":540,"pages":446,"accounts":17461},
+"stats": {"requests":546,"pages":452,"accounts":17761},
 "updatedAt": "2026-12-27T19:58:12.754Z"
 }

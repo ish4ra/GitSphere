@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/JoelBesada"><img src="https://avatars.githubusercontent.com/u/688415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoelBesada"><b>Joel Besada</b></a><br><sub>&#64;JoelBesada</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>648</b></td>
 <td align="right">33</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 | 105 | [Adam Tornhill](https://github.com/adamtornhill) <sub>&#64;adamtornhill</sub> | **633** | 56 | <sub>Malmö, Sweden</sub> |
 | 106 | [Philip Jägenstedt](https://github.com/foolip) <sub>&#64;foolip</sub> | **632** | 243 | <sub>Stockholm</sub> |
 | 107 | [Filip Ekberg](https://github.com/fekberg) <sub>&#64;fekberg</sub> | **628** | 66 | <sub>Vallda</sub> |
-| 108 | [Jonas Lejon](https://github.com/jonaslejon) <sub>&#64;jonaslejon</sub> | **614** | 136 | <sub>Funäsdalen</sub> |
+| 108 | [Jonas Lejon](https://github.com/jonaslejon) <sub>&#64;jonaslejon</sub> | **614** | 138 | <sub>Funäsdalen</sub> |
 | 109 | [SebH](https://github.com/sebh) <sub>&#64;sebh</sub> | **612** | 7 | <sub>Stockholm, Sweden</sub> |
 | 110 | [Junsheng Fu](https://github.com/JunshengFu) <sub>&#64;JunshengFu</sub> | **611** | 20 | <sub>Gothenburg, Sweden</sub> |
 | 111 | [Pelle Wessman](https://github.com/voxpelli) <sub>&#64;voxpelli</sub> | **607** | 226 | <sub>Malmö, Sweden</sub> |
@@ -747,7 +747,7 @@
 | 113 | [Ulf Wiger](https://github.com/uwiger) <sub>&#64;uwiger</sub> | **591** | 43 | <sub>Sweden</sub> |
 | 114 | [bfredl](https://github.com/bfredl) <sub>&#64;bfredl</sub> | **590** | 134 | <sub>Lund, Sweden</sub> |
 | 115 | [Emma Dawson](https://github.com/EmmaDawsonDev) <sub>&#64;EmmaDawsonDev</sub> | **589** | 83 | <sub>Stockholm, Sweden</sub> |
-| 116 | [Abdel SGHIOUAR](https://github.com/boredabdel) <sub>&#64;boredabdel</sub> | **586** | 64 | <sub>Stockholm, sweden</sub> |
+| 116 | [Abdel SGHIOUAR](https://github.com/boredabdel) <sub>&#64;boredabdel</sub> | **585** | 64 | <sub>Stockholm, sweden</sub> |
 | 117 | [Soitora](https://github.com/Soitora) <sub>&#64;Soitora</sub> | **582** | 17 | <sub>Gothenburg, Sweden</sub> |
 | 118 | [Simon Lydell](https://github.com/lydell) <sub>&#64;lydell</sub> | **577** | 304 | <sub>Stockholm</sub> |
 | 119 | [Joachim Strömbergson](https://github.com/secworks) <sub>&#64;secworks</sub> | **573** | 161 | <sub>Gothenburg, Sweden</sub> |
@@ -757,12 +757,12 @@
 | 123 | [Steven V. Miller](https://github.com/svmiller) <sub>&#64;svmiller</sub> | **564** | 102 | <sub>Stockholm, Sweden</sub> |
 | 124 | [Qingwen Zhang](https://github.com/Kin-Zhang) <sub>&#64;Kin-Zhang</sub> | **561** | 54 | <sub>Stockholm, Sweden</sub> |
 | 125 | [Jimmy Wärting](https://github.com/jimmywarting) <sub>&#64;jimmywarting</sub> | **550** | 517 | <sub>Sverige</sub> |
-| 126 | [Daniel Collin](https://github.com/emoon) <sub>&#64;emoon</sub> | **537** | 104 | <sub>Karlskoga</sub> |
+| 126 | [Daniel Collin](https://github.com/emoon) <sub>&#64;emoon</sub> | **537** | 105 | <sub>Karlskoga</sub> |
 | 127 | [Roger Johansson](https://github.com/rogeralsing) <sub>&#64;rogeralsing</sub> | **528** | 124 | <sub>Stockholm, Sweden</sub> |
 | 128 | [Bjorn Stahl](https://github.com/letoram) <sub>&#64;letoram</sub> | **527** | 44 | <sub>Sweden</sub> |
 | 129 | [Daniel Marjamäki](https://github.com/danmar) <sub>&#64;danmar</sub> | **525** | 15 | <sub>Sweden, Eskilstuna</sub> |
 | 130 | [Michael Mok](https://github.com/pmmmwh) <sub>&#64;pmmmwh</sub> | **518** | 43 | <sub>Stockholm</sub> |
-| 131 | [Patrik Oldsberg](https://github.com/Rugvip) <sub>&#64;Rugvip</sub> | **510** | 72 | <sub>Stockholm</sub> |
+| 131 | [Patrik Oldsberg](https://github.com/Rugvip) <sub>&#64;Rugvip</sub> | **509** | 72 | <sub>Stockholm</sub> |
 | 132 | [Pericles Adjovi](https://github.com/Pericles001) <sub>&#64;Pericles001</sub> | **508** | 69 | <sub>Karlskrona, Sweden</sub> |
 | 133 | [Fredrik Averpil](https://github.com/fredrikaverpil) <sub>&#64;fredrikaverpil</sub> | **506** | 126 | <sub>Sweden</sub> |
 | 134 | [J-P Nurmi](https://github.com/jpnurmi) <sub>&#64;jpnurmi</sub> | **503** | 158 | <sub>Sweden</sub> |
@@ -959,8 +959,8 @@
 | 317 | [qqt](https://github.com/swnff) <sub>&#64;swnff</sub> | **261** | 20 | <sub>Sweden</sub> |
 | 318 | [Rich Haines](https://github.com/molebox) <sub>&#64;molebox</sub> | **260** | 148 | <sub>Örnsköldsvik, Sverige</sub> |
 | 319 | [Jonny Larsson](https://github.com/Garderoben) <sub>&#64;Garderoben</sub> | **260** | 16 | <sub>Örebro, Sweden</sub> |
-| 320 | [Speedi13](https://github.com/Speedi13) <sub>&#64;Speedi13</sub> | **259** | 24 | <sub>Stockholm</sub> |
-| 321 | [Andreas Smas](https://github.com/andoma) <sub>&#64;andoma</sub> | **258** | 102 | <sub>Stockholm, Sweden</sub> |
+| 320 | [Andreas Smas](https://github.com/andoma) <sub>&#64;andoma</sub> | **259** | 102 | <sub>Stockholm, Sweden</sub> |
+| 321 | [Speedi13](https://github.com/Speedi13) <sub>&#64;Speedi13</sub> | **259** | 24 | <sub>Stockholm</sub> |
 | 322 | [Anders Björklund](https://github.com/afbjorklund) <sub>&#64;afbjorklund</sub> | **257** | 238 | <sub>Göteborg, Sweden</sub> |
 | 323 | [Onur Demir](https://github.com/onurdemir55) <sub>&#64;onurdemir55</sub> | **257** | 7 | <sub>Stockholm</sub> |
 | 324 | [Chris Klug](https://github.com/ChrisKlug) <sub>&#64;ChrisKlug</sub> | **256** | 40 | <sub>Sweden</sub> |
@@ -1010,9 +1010,9 @@
 | 368 | [Anders Mörtberg](https://github.com/mortberg) <sub>&#64;mortberg</sub> | **228** | 21 | <sub>Sweden</sub> |
 | 369 | [David Müller-Widmann](https://github.com/devmotion) <sub>&#64;devmotion</sub> | **227** | 238 | <sub>Uppsala, Sweden</sub> |
 | 370 | [Carl Bergquist](https://github.com/bergquist) <sub>&#64;bergquist</sub> | **227** | 22 | <sub>Stockholm, Sweden</sub> |
-| 371 | [Dimitris Platis](https://github.com/platisd) <sub>&#64;platisd</sub> | **225** | 95 | <sub>Gothenburg, Sweden</sub> |
-| 372 | [Jonas](https://github.com/jonas-med-ett-s) <sub>&#64;jonas-med-ett-s</sub> | **225** | 5 | <sub>Sweden</sub> |
-| 373 | [Max](https://github.com/onmax) <sub>&#64;onmax</sub> | **224** | 427 | <sub>Lund, Sweden</sub> |
+| 371 | [Max](https://github.com/onmax) <sub>&#64;onmax</sub> | **225** | 427 | <sub>Lund, Sweden</sub> |
+| 372 | [Dimitris Platis](https://github.com/platisd) <sub>&#64;platisd</sub> | **225** | 95 | <sub>Gothenburg, Sweden</sub> |
+| 373 | [Jonas](https://github.com/jonas-med-ett-s) <sub>&#64;jonas-med-ett-s</sub> | **225** | 5 | <sub>Sweden</sub> |
 | 374 | [PierreGode](https://github.com/PierreGode) <sub>&#64;PierreGode</sub> | **224** | 154 | <sub>Sweden</sub> |
 | 375 | [wille](https://github.com/wille) <sub>&#64;wille</sub> | **224** | 125 | <sub>Stockholm, Sweden</sub> |
 | 376 | [Faizan Shaikh](https://github.com/faizankshaikh) <sub>&#64;faizankshaikh</sub> | **224** | 58 | <sub>Skoghall, Sweden</sub> |
@@ -1161,7 +1161,7 @@
 | 511 | [A Thousand Ships](https://github.com/AThousandShips) <sub>&#64;AThousandShips</sub> | **175** | 14 | <sub>Sweden</sub> |
 | 512 | [JHM Darbyshire](https://github.com/attack68) <sub>&#64;attack68</sub> | **175** | 10 | <sub>Stockholm, Sweden</sub> |
 | 513 | [Patrik Ragnarsson](https://github.com/dentarg) <sub>&#64;dentarg</sub> | **174** | 251 | <sub>Sweden</sub> |
-| 514 | [Simon Sawert](https://github.com/bombsimon) <sub>&#64;bombsimon</sub> | **174** | 139 | <sub>Stockholm, Sweden</sub> |
+| 514 | [Simon Sawert](https://github.com/bombsimon) <sub>&#64;bombsimon</sub> | **174** | 140 | <sub>Stockholm, Sweden</sub> |
 | 515 | [Dan Printzell](https://github.com/Vild) <sub>&#64;Vild</sub> | **174** | 95 | <sub>Sweden</sub> |
 | 516 | [Örjan Fors](https://github.com/op) <sub>&#64;op</sub> | **174** | 70 | <sub>Stockholm, Sweden</sub> |
 | 517 | [Albin Corén](https://github.com/TwoTenPvP) <sub>&#64;TwoTenPvP</sub> | **174** | 29 | <sub>Sweden, Skåne</sub> |

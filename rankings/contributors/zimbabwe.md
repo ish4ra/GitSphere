@@ -1328,20 +1328,20 @@
 | 484 | [Nelson Murerwa](https://github.com/murerwanelson) <sub>&#64;murerwanelson</sub> | **51** | 46 | 0 | 0 | 0 |
 | 485 | [Biggy](https://github.com/biggymuticha) <sub>&#64;biggymuticha</sub> | **51** | 43 | 0 | 0 | 0 |
 | 486 | [Benjamin Troy Tsuro](https://github.com/troyben) <sub>&#64;troyben</sub> | **50** | 46 | 0 | 0 | 0 |
-| 487 | [Eliakim Gunda](https://github.com/Goat773el) <sub>&#64;Goat773el</sub> | **50** | 42 | 0 | 0 | 0 |
-| 488 | [michael mpofu](https://github.com/keysviber) <sub>&#64;keysviber</sub> | **50** | 38 | 1 | 0 | 0 |
-| 489 | [Seasoned](https://github.com/SeasonedTurtle) <sub>&#64;SeasonedTurtle</sub> | **50** | 35 | 6 | 0 | 0 |
-| 490 | [Keith Ufumeli](https://github.com/keith-ufumeli) <sub>&#64;keith-ufumeli</sub> | **49** | 45 | 0 | 0 | 0 |
-| 491 | [Senpai Keith 将軍](https://github.com/iamstan13y) <sub>&#64;iamstan13y</sub> | **49** | 44 | 0 | 0 | 0 |
-| 492 | [cdiamonds](https://github.com/cdiamonds) <sub>&#64;cdiamonds</sub> | **49** | 42 | 0 | 0 | 0 |
-| 493 | [Malevolence Chipoperwa](https://github.com/LordLexx) <sub>&#64;LordLexx</sub> | **49** | 42 | 0 | 0 | 0 |
-| 494 | [Tkc&#95;Kevin](https://github.com/Tkc12344) <sub>&#64;Tkc12344</sub> | **49** | 40 | 0 | 0 | 0 |
-| 495 | [VaChikumbu](https://github.com/chikumbu-kudakwashe) <sub>&#64;chikumbu-kudakwashe</sub> | **49** | 37 | 2 | 0 | 0 |
-| 496 | [allanchizanga](https://github.com/AllanChizanga) <sub>&#64;AllanChizanga</sub> | **49** | 34 | 0 | 0 | 9 |
-| 497 | [PETER PHIRI](https://github.com/olyphiri) <sub>&#64;olyphiri</sub> | **49** | 29 | 0 | 0 | 0 |
-| 498 | [Densel Mhizha](https://github.com/Flint-swiss) <sub>&#64;Flint-swiss</sub> | **49** | 29 | 0 | 0 | 0 |
-| 499 | [McLloyd Pise](https://github.com/mclloydp) <sub>&#64;mclloydp</sub> | **48** | 44 | 0 | 0 | 0 |
-| 500 | [Trust Musikiri](https://github.com/trustwebmaster) <sub>&#64;trustwebmaster</sub> | **48** | 42 | 0 | 0 | 0 |
+| 487 | [Dylan Maupa](https://github.com/dylanmaupa) <sub>&#64;dylanmaupa</sub> | **50** | 42 | 0 | 0 | 0 |
+| 488 | [Eliakim Gunda](https://github.com/Goat773el) <sub>&#64;Goat773el</sub> | **50** | 42 | 0 | 0 | 0 |
+| 489 | [michael mpofu](https://github.com/keysviber) <sub>&#64;keysviber</sub> | **50** | 38 | 1 | 0 | 0 |
+| 490 | [Seasoned](https://github.com/SeasonedTurtle) <sub>&#64;SeasonedTurtle</sub> | **50** | 35 | 6 | 0 | 0 |
+| 491 | [Keith Ufumeli](https://github.com/keith-ufumeli) <sub>&#64;keith-ufumeli</sub> | **49** | 45 | 0 | 0 | 0 |
+| 492 | [Senpai Keith 将軍](https://github.com/iamstan13y) <sub>&#64;iamstan13y</sub> | **49** | 44 | 0 | 0 | 0 |
+| 493 | [cdiamonds](https://github.com/cdiamonds) <sub>&#64;cdiamonds</sub> | **49** | 42 | 0 | 0 | 0 |
+| 494 | [Malevolence Chipoperwa](https://github.com/LordLexx) <sub>&#64;LordLexx</sub> | **49** | 42 | 0 | 0 | 0 |
+| 495 | [Tkc&#95;Kevin](https://github.com/Tkc12344) <sub>&#64;Tkc12344</sub> | **49** | 40 | 0 | 0 | 0 |
+| 496 | [VaChikumbu](https://github.com/chikumbu-kudakwashe) <sub>&#64;chikumbu-kudakwashe</sub> | **49** | 37 | 2 | 0 | 0 |
+| 497 | [allanchizanga](https://github.com/AllanChizanga) <sub>&#64;AllanChizanga</sub> | **49** | 34 | 0 | 0 | 9 |
+| 498 | [PETER PHIRI](https://github.com/olyphiri) <sub>&#64;olyphiri</sub> | **49** | 29 | 0 | 0 | 0 |
+| 499 | [Densel Mhizha](https://github.com/Flint-swiss) <sub>&#64;Flint-swiss</sub> | **49** | 29 | 0 | 0 | 0 |
+| 500 | [McLloyd Pise](https://github.com/mclloydp) <sub>&#64;mclloydp</sub> | **48** | 44 | 0 | 0 | 0 |
 
 </details>
 
@@ -1350,11 +1350,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [ISHMAEL CHIRUME](https://github.com/ishazi) <sub>&#64;ishazi</sub> | **48** | 39 | 1 | 0 | 0 |
-| 502 | [Ngoni](https://github.com/ngonimapfumo) <sub>&#64;ngonimapfumo</sub> | **48** | 37 | 7 | 0 | 1 |
-| 503 | [Mkhululi Ndlovu](https://github.com/mk870) <sub>&#64;mk870</sub> | **48** | 34 | 1 | 0 | 0 |
-| 504 | [Tino Mazorodze](https://github.com/tinomazorodze) <sub>&#64;tinomazorodze</sub> | **47** | 41 | 0 | 0 | 1 |
-| 505 | [Dylan Maupa](https://github.com/dylanmaupa) <sub>&#64;dylanmaupa</sub> | **47** | 40 | 0 | 0 | 0 |
+| 501 | [Trust Musikiri](https://github.com/trustwebmaster) <sub>&#64;trustwebmaster</sub> | **48** | 42 | 0 | 0 | 0 |
+| 502 | [ISHMAEL CHIRUME](https://github.com/ishazi) <sub>&#64;ishazi</sub> | **48** | 39 | 1 | 0 | 0 |
+| 503 | [Ngoni](https://github.com/ngonimapfumo) <sub>&#64;ngonimapfumo</sub> | **48** | 37 | 7 | 0 | 1 |
+| 504 | [Mkhululi Ndlovu](https://github.com/mk870) <sub>&#64;mk870</sub> | **48** | 34 | 1 | 0 | 0 |
+| 505 | [Tino Mazorodze](https://github.com/tinomazorodze) <sub>&#64;tinomazorodze</sub> | **47** | 41 | 0 | 0 | 1 |
 | 506 | [Tatenda Gumbochuma](https://github.com/TatendaAngels) <sub>&#64;TatendaAngels</sub> | **47** | 40 | 1 | 0 | 0 |
 | 507 | [Malcolm](https://github.com/MalcolmMachiriM) <sub>&#64;MalcolmMachiriM</sub> | **47** | 39 | 1 | 0 | 0 |
 | 508 | [Simon Mkaro](https://github.com/mk-the-ish) <sub>&#64;mk-the-ish</sub> | **47** | 39 | 0 | 0 | 0 |

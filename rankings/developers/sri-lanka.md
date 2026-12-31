@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/rohithadassanayake"><img src="https://avatars.githubusercontent.com/u/110165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohithadassanayake"><b>ROHITHA DASSANAYAKE</b></a><br><sub>&#64;rohithadassanayake</sub></td>
-<td align="right"><b>648</b></td>
+<td align="right"><b>647</b></td>
 <td align="right">5</td>
 <td><sub>SRI LANKA</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu644"><b>Ravindu Deshan</b></a><br><sub>&#64;ravindu644</sub></td>
-<td align="right"><b>559</b></td>
+<td align="right"><b>560</b></td>
 <td align="right">239</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NipunaRanasinghe"><b>Nipuna Ranasinghe</b></a><br><sub>&#64;NipunaRanasinghe</sub></td>
-<td align="right"><b>527</b></td>
-<td align="right">325</td>
+<td align="right"><b>526</b></td>
+<td align="right">330</td>
 <td><sub>Colombo,Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/SasadaSaumya"><img src="https://avatars.githubusercontent.com/u/125494417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SasadaSaumya"><b>Sasanda Saumya Jayasekara</b></a><br><sub>&#64;SasadaSaumya</sub></td>
-<td align="right"><b>491</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">20</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>

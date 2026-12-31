@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jdnichollsc"><img src="https://avatars.githubusercontent.com/u/2154886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdnichollsc"><b>J.D Nicholls</b></a><br><sub>&#64;jdnichollsc</sub></td>
-<td align="right"><b>611</b></td>
+<td align="right"><b>610</b></td>
 <td align="right">106</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NietoDeveloper"><b>Manuel Nieto</b></a><br><sub>&#64;NietoDeveloper</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">41</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>

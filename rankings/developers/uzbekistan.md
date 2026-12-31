@@ -101,24 +101,24 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Abduraxmonnn"><img src="https://avatars.githubusercontent.com/u/90904737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduraxmonnn"><b>Abdurakhmon</b></a><br><sub>&#64;Abduraxmonnn</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">49</td>
-<td><sub>Uzbekistan, Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/Xushnudd"><img src="https://avatars.githubusercontent.com/u/107742731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xushnudd"><b>Xushnud</b></a><br><sub>&#64;Xushnudd</sub></td>
-<td align="right"><b>518</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">23</td>
 <td><sub>Uzbekistan, Samarqand</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Rakhimjon"><img src="https://avatars.githubusercontent.com/u/22024327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rakhimjon"><b>Rakhim Abdullayev</b></a><br><sub>&#64;Rakhimjon</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">293</td>
 <td><sub>Tashkent</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/Abduraxmonnn"><img src="https://avatars.githubusercontent.com/u/90904737?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abduraxmonnn"><b>Abdurakhmon</b></a><br><sub>&#64;Abduraxmonnn</sub></td>
+<td align="right"><b>490</b></td>
+<td align="right">49</td>
+<td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

@@ -6,9 +6,9 @@
 "terms": {"count":124,"fingerprint":"124:dac43f29"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Australia","kind":"users","queue":[{"metric":[4,4],"created":["2014-12-05T04:03:23Z","2017-04-27T05:24:29Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[4,4],"created":["2012-07-14T02:42:15Z","2014-12-05T04:03:22Z"],"cursor":null,"page":1},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2012-07-14T02:42:14Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:58.076Z","stats":{"splits":54,"leaves":50,"pages":481}},
+"active": {"term":"Australia","kind":"users","queue":[{"metric":[4,4],"created":["2012-07-14T02:42:15Z","2014-12-05T04:03:22Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2012-07-14T02:42:14Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:58.076Z","stats":{"splits":54,"leaves":51,"pages":487}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":535,"pages":481,"accounts":22448},
+"stats": {"requests":541,"pages":487,"accounts":22745},
 "updatedAt": "2026-11-22T10:48:58.076Z"
 }

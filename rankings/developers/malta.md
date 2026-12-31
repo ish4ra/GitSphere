@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
-<td align="right"><b>577</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">0</td>
 <td><sub>Frankfurt am Main, Malta</sub></td>
 </tr>

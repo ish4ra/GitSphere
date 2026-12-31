@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanbr"><b>Fanboynz</b></a><br><sub>&#64;ryanbr</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">44</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/robertjpayne"><img src="https://avatars.githubusercontent.com/u/214288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertjpayne"><b>Robert Payne</b></a><br><sub>&#64;robertjpayne</sub></td>
-<td align="right"><b>555</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">3</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/hieudku"><img src="https://avatars.githubusercontent.com/u/121607212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hieudku"><b>Hieu</b></a><br><sub>&#64;hieudku</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">46</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/CyrisXD"><img src="https://avatars.githubusercontent.com/u/3248638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CyrisXD"><b>Cyris</b></a><br><sub>&#64;CyrisXD</sub></td>
 <td align="right"><b>506</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/Widdershin"><img src="https://avatars.githubusercontent.com/u/398365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Widdershin"><b>Nick Johnstone</b></a><br><sub>&#64;Widdershin</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>306</b></td>
 <td align="right">247</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
@@ -749,11 +749,11 @@
 | 115 | [Brendan Hay](https://github.com/brendanhay) <sub>&#64;brendanhay</sub> | **243** | 67 | <sub>Christchurch, New Zealand</sub> |
 | 116 | [Natalia Panferova](https://github.com/nataliapanferova) <sub>&#64;nataliapanferova</sub> | **242** | 7 | <sub>Alexandra, New Zealand</sub> |
 | 117 | [Sébastien Pierre](https://github.com/sebastien) <sub>&#64;sebastien</sub> | **240** | 119 | <sub>Wellington, New Zealand</sub> |
-| 118 | [Douglas Minnaar](https://github.com/drminnaar) <sub>&#64;drminnaar</sub> | **227** | 42 | <sub>New Zealand</sub> |
-| 119 | [Cameron Hart](https://github.com/bitshifter) <sub>&#64;bitshifter</sub> | **225** | 48 | <sub>Wellington, New Zealand</sub> |
-| 120 | [Kesara Rathnayake](https://github.com/kesara) <sub>&#64;kesara</sub> | **224** | 140 | <sub>Wellington, New Zealand</sub> |
-| 121 | [Jeremy Cook](https://github.com/jeremycook123) <sub>&#64;jeremycook123</sub> | **224** | 124 | <sub>New Zealand</sub> |
-| 122 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **223** | 22 | <sub>Auckland, New Zealand</sub> |
+| 118 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **228** | 22 | <sub>Auckland, New Zealand</sub> |
+| 119 | [Douglas Minnaar](https://github.com/drminnaar) <sub>&#64;drminnaar</sub> | **227** | 42 | <sub>New Zealand</sub> |
+| 120 | [Cameron Hart](https://github.com/bitshifter) <sub>&#64;bitshifter</sub> | **225** | 48 | <sub>Wellington, New Zealand</sub> |
+| 121 | [Kesara Rathnayake](https://github.com/kesara) <sub>&#64;kesara</sub> | **224** | 140 | <sub>Wellington, New Zealand</sub> |
+| 122 | [Jeremy Cook](https://github.com/jeremycook123) <sub>&#64;jeremycook123</sub> | **224** | 124 | <sub>New Zealand</sub> |
 | 123 | [Brian Thorne](https://github.com/hardbyte) <sub>&#64;hardbyte</sub> | **221** | 106 | <sub>Christchurch, New Zealand</sub> |
 | 124 | [Chris Forbes](https://github.com/chrisforbes) <sub>&#64;chrisforbes</sub> | **221** | 83 | <sub>Wellington, New Zealand</sub> |
 | 125 | [DoI](https://github.com/denandz) <sub>&#64;denandz</sub> | **221** | 31 | <sub>Auckland, New Zealand</sub> |

@@ -733,39 +733,39 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Artur Bień](https://github.com/arturbien) <sub>&#64;arturbien</sub> | **637** | 40 | <sub>Wrocław</sub> |
-| 102 | [Dziza Yevhenii](https://github.com/ZenyaDAR) <sub>&#64;ZenyaDAR</sub> | **635** | 11 | <sub>Poland</sub> |
+| 102 | [Dziza Yevhenii](https://github.com/ZenyaDAR) <sub>&#64;ZenyaDAR</sub> | **636** | 11 | <sub>Poland</sub> |
 | 103 | [Paweł Urbanek](https://github.com/pawurb) <sub>&#64;pawurb</sub> | **631** | 120 | <sub>Poland</sub> |
-| 104 | [Maciej Małecki](https://github.com/mmalecki) <sub>&#64;mmalecki</sub> | **627** | 371 | <sub>Poznań, Poland</sub> |
+| 104 | [Maciej Małecki](https://github.com/mmalecki) <sub>&#64;mmalecki</sub> | **627** | 365 | <sub>Poznań, Poland</sub> |
 | 105 | [Jakub T. Jankiewicz](https://github.com/jcubic) <sub>&#64;jcubic</sub> | **625** | 301 | <sub>Bliżyn, Poland</sub> |
 | 106 | [Konrad Kokosa](https://github.com/kkokosa) <sub>&#64;kkokosa</sub> | **624** | 56 | <sub>Poland</sub> |
-| 107 | [Piotr Maminski](https://github.com/RooTinfinite) <sub>&#64;RooTinfinite</sub> | **623** | 52 | <sub>Poland</sub> |
+| 107 | [Piotr Maminski](https://github.com/RooTinfinite) <sub>&#64;RooTinfinite</sub> | **622** | 52 | <sub>Poland</sub> |
 | 108 | [Jacek](https://github.com/jeznacki) <sub>&#64;jeznacki</sub> | **621** | 7 | <sub>Lublin</sub> |
-| 109 | [BekBrace](https://github.com/BekBrace) <sub>&#64;BekBrace</sub> | **618** | 245 | <sub>Lodz, Poland</sub> |
+| 109 | [BekBrace](https://github.com/BekBrace) <sub>&#64;BekBrace</sub> | **618** | 246 | <sub>Lodz, Poland</sub> |
 | 110 | [Rahman Usta](https://github.com/rahmanusta) <sub>&#64;rahmanusta</sub> | **607** | 182 | <sub>Krakow, Poland</sub> |
 | 111 | [Daniel Krzyczkowski](https://github.com/Daniel-Krzyczkowski) <sub>&#64;Daniel-Krzyczkowski</sub> | **603** | 19 | <sub>Poland</sub> |
-| 112 | [Anton Karas](https://github.com/antonkarasbiz) <sub>&#64;antonkarasbiz</sub> | **592** | 27 | <sub>Lublin, Poland</sub> |
-| 113 | [Maciej Pulikowski](https://github.com/Puliczek) <sub>&#64;Puliczek</sub> | **586** | 20 | <sub>Poland</sub> |
+| 112 | [Anton Karas](https://github.com/antonkarasbiz) <sub>&#64;antonkarasbiz</sub> | **591** | 27 | <sub>Lublin, Poland</sub> |
+| 113 | [Maciej Pulikowski](https://github.com/Puliczek) <sub>&#64;Puliczek</sub> | **586** | 26 | <sub>Poland</sub> |
 | 114 | [Szymon Nowak](https://github.com/szimek) <sub>&#64;szimek</sub> | **585** | 126 | <sub>Poland</sub> |
-| 115 | [Wojciech Tyczynski](https://github.com/wojtek-t) <sub>&#64;wojtek-t</sub> | **579** | 26 | <sub>Poland</sub> |
-| 116 | [Nikodem Bartnik](https://github.com/NikodemBartnik) <sub>&#64;NikodemBartnik</sub> | **578** | 21 | <sub>Poland</sub> |
+| 115 | [Wojciech Tyczynski](https://github.com/wojtek-t) <sub>&#64;wojtek-t</sub> | **580** | 26 | <sub>Poland</sub> |
+| 116 | [Nikodem Bartnik](https://github.com/NikodemBartnik) <sub>&#64;NikodemBartnik</sub> | **579** | 21 | <sub>Poland</sub> |
 | 117 | [Dmitry Figol](https://github.com/dmfigol) <sub>&#64;dmfigol</sub> | **566** | 61 | <sub>Krakow, Poland</sub> |
 | 118 | [Dr.-Ing. Johannes Pohl](https://github.com/jopohl) <sub>&#64;jopohl</sub> | **565** | 8 | <sub>Warsaw, PL</sub> |
 | 119 | [Karol Majek](https://github.com/karolmajek) <sub>&#64;karolmajek</sub> | **557** | 234 | <sub>Warsaw, Poland</sub> |
 | 120 | [Frederic Cambus](https://github.com/fcambus) <sub>&#64;fcambus</sub> | **557** | 15 | <sub>Rzeszów, Poland</sub> |
 | 121 | [Oleg](https://github.com/electronick1) <sub>&#64;electronick1</sub> | **556** | 12 | <sub>Poland</sub> |
-| 122 | [Kirill Danshin](https://github.com/kirillDanshin) <sub>&#64;kirillDanshin</sub> | **554** | 122 | <sub>Poland</sub> |
-| 123 | [mohcodes](https://github.com/mohcodes01) <sub>&#64;mohcodes01</sub> | **554** | 18 | <sub>Hel, Poland</sub> |
-| 124 | [Piotr Kowalski](https://github.com/piecioshka) <sub>&#64;piecioshka</sub> | **551** | 445 | <sub>Warsaw, Poland</sub> |
-| 125 | [MasaGratoR](https://github.com/masagrator) <sub>&#64;masagrator</sub> | **547** | 93 | <sub>Poland</sub> |
+| 122 | [mohcodes](https://github.com/mohcodes01) <sub>&#64;mohcodes01</sub> | **555** | 18 | <sub>Hel, Poland</sub> |
+| 123 | [Kirill Danshin](https://github.com/kirillDanshin) <sub>&#64;kirillDanshin</sub> | **554** | 122 | <sub>Poland</sub> |
+| 124 | [Piotr Kowalski](https://github.com/piecioshka) <sub>&#64;piecioshka</sub> | **551** | 446 | <sub>Warsaw, Poland</sub> |
+| 125 | [MasaGratoR](https://github.com/masagrator) <sub>&#64;masagrator</sub> | **547** | 94 | <sub>Poland</sub> |
 | 126 | [Adam Stankiewicz](https://github.com/sheerun) <sub>&#64;sheerun</sub> | **546** | 433 | <sub>Poland</sub> |
 | 127 | [Ilya Siamionau](https://github.com/MarshalX) <sub>&#64;MarshalX</sub> | **540** | 78 | <sub>Warsaw, Poland</sub> |
-| 128 | [Yaro Shm](https://github.com/yshmarov) <sub>&#64;yshmarov</sub> | **540** | 77 | <sub>Warsaw, Poland</sub> |
+| 128 | [Yaro Shm](https://github.com/yshmarov) <sub>&#64;yshmarov</sub> | **540** | 78 | <sub>Warsaw, Poland</sub> |
 | 129 | [Tomasz Chabora](https://github.com/KoBeWi) <sub>&#64;KoBeWi</sub> | **540** | 40 | <sub>Poland</sub> |
 | 130 | [Ali Ogun](https://github.com/ayogun) <sub>&#64;ayogun</sub> | **540** | 35 | <sub>Warsaw</sub> |
 | 131 | [Piotr](https://github.com/pplonski) <sub>&#64;pplonski</sub> | **539** | 486 | <sub>Poland</sub> |
 | 132 | [Serghei Iakovlev](https://github.com/sergeyklay) <sub>&#64;sergeyklay</sub> | **522** | 64 | <sub>Wrocław, Poland</sub> |
 | 133 | [Jakub Kozłowski](https://github.com/kubukoz) <sub>&#64;kubukoz</sub> | **516** | 442 | <sub>Wrocław</sub> |
-| 134 | [Mateusz &quot;Serafin&quot; Gajewski](https://github.com/wendigo) <sub>&#64;wendigo</sub> | **499** | 84 | <sub>Poland</sub> |
+| 134 | [Mateusz &quot;Serafin&quot; Gajewski](https://github.com/wendigo) <sub>&#64;wendigo</sub> | **498** | 84 | <sub>Poland</sub> |
 | 135 | [Eryk Lewinson](https://github.com/erykml) <sub>&#64;erykml</sub> | **497** | 25 | <sub>Poland</sub> |
 | 136 | [Bogumił Kamiński](https://github.com/bkamins) <sub>&#64;bkamins</sub> | **485** | 88 | <sub>Poland</sub> |
 | 137 | [Arkadiusz Kondas](https://github.com/akondas) <sub>&#64;akondas</sub> | **482** | 123 | <sub>Polska</sub> |

@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/un4ckn0wl3z"><img src="https://avatars.githubusercontent.com/u/16059320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/un4ckn0wl3z"><b>unacknowledged¹³³⁷</b></a><br><sub>&#64;un4ckn0wl3z</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">916</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/yohanes"><img src="https://avatars.githubusercontent.com/u/39844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yohanes"><b>Yohanes Nugroho</b></a><br><sub>&#64;yohanes</sub></td>
-<td align="right"><b>612</b></td>
+<td align="right"><b>611</b></td>
 <td align="right">40</td>
 <td><sub>Chiang Mai</sub></td>
 </tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/lebrancconvas"><img src="https://avatars.githubusercontent.com/u/33986491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lebrancconvas"><b>Poom Yimyuean</b></a><br><sub>&#64;lebrancconvas</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">1,117</td>
 <td><sub>{&quot;Thailand&quot;: &#91;&quot;Bangkok&quot;, &quot;Surat Thani&quot;&#93;}</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/cyberbarbie"><img src="https://avatars.githubusercontent.com/u/34199879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberbarbie"><b>Tae&#39;lur Alexis</b></a><br><sub>&#64;cyberbarbie</sub></td>
-<td align="right"><b>574</b></td>
+<td align="right"><b>573</b></td>
 <td align="right">32</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/katopz"><img src="https://avatars.githubusercontent.com/u/97060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katopz"><b>Todsaporn Banjerdkit</b></a><br><sub>&#64;katopz</sub></td>
 <td align="right"><b>533</b></td>
-<td align="right">423</td>
+<td align="right">424</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Phonbopit"><img src="https://avatars.githubusercontent.com/u/1855019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phonbopit"><b>Chai Phonbopit</b></a><br><sub>&#64;Phonbopit</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>477</b></td>
 <td align="right">802</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>27,043</b></td>
+<td align="right"><b>27,044</b></td>
 <td align="right">356</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -326,23 +326,23 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/alenfour"><img src="https://avatars.githubusercontent.com/u/21028029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alenfour"><b>Alenfour</b></a><br><sub>&#64;alenfour</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">32</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/buildwitholga"><img src="https://avatars.githubusercontent.com/u/205763950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buildwitholga"><b>Olga</b></a><br><sub>&#64;buildwitholga</sub></td>
+<td align="right"><b>655</b></td>
+<td align="right">5</td>
+<td><sub>Austria</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Grarak"><img src="https://avatars.githubusercontent.com/u/2061518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Grarak"><b>Willi Ye</b></a><br><sub>&#64;Grarak</sub></td>
 <td align="right"><b>654</b></td>
 <td align="right">108</td>
 <td><sub>Vienna, Austria</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/buildwitholga"><img src="https://avatars.githubusercontent.com/u/205763950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buildwitholga"><b>Olga</b></a><br><sub>&#64;buildwitholga</sub></td>
-<td align="right"><b>654</b></td>
-<td align="right">5</td>
-<td><sub>Austria</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/clason"><img src="https://avatars.githubusercontent.com/u/2361214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clason"><b>Christian Clason</b></a><br><sub>&#64;clason</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">26</td>
 <td><sub>Graz, Austria</sub></td>
 </tr>
@@ -737,8 +737,8 @@
 | 103 | [Patrick Favre](https://github.com/patrickfav) <sub>&#64;patrickfav</sub> | **362** | 50 | <sub>Vienna</sub> |
 | 104 | [Roman Khavronenko](https://github.com/hagen1778) <sub>&#64;hagen1778</sub> | **362** | 41 | <sub>Vienna</sub> |
 | 105 | [Stefan Natter](https://github.com/natterstefan) <sub>&#64;natterstefan</sub> | **360** | 184 | <sub>Austria</sub> |
-| 106 | [Tobias Nießen](https://github.com/tniessen) <sub>&#64;tniessen</sub> | **356** | 155 | <sub>Vienna, Austria</sub> |
-| 107 | [Classic298](https://github.com/Classic298) <sub>&#64;Classic298</sub> | **355** | 17 | <sub>Austria</sub> |
+| 106 | [Classic298](https://github.com/Classic298) <sub>&#64;Classic298</sub> | **357** | 17 | <sub>Austria</sub> |
+| 107 | [Tobias Nießen](https://github.com/tniessen) <sub>&#64;tniessen</sub> | **356** | 155 | <sub>Vienna, Austria</sub> |
 | 108 | [Patrizio Bekerle](https://github.com/pbek) <sub>&#64;pbek</sub> | **354** | 175 | <sub>Graz, Austria</sub> |
 | 109 | [Rinat Abdullin](https://github.com/abdullin) <sub>&#64;abdullin</sub> | **354** | 110 | <sub>Austria, Vienna · Worldwide</sub> |
 | 110 | [Cahya Wirawan](https://github.com/cahya-wirawan) <sub>&#64;cahya-wirawan</sub> | **353** | 215 | <sub>Vienna, Austria</sub> |
@@ -811,8 +811,8 @@
 | 177 | [Pamphile Roy](https://github.com/tupui) <sub>&#64;tupui</sub> | **243** | 84 | <sub>Graz, Austria</sub> |
 | 178 | [Florian Gavilanes](https://github.com/r0f1) <sub>&#64;r0f1</sub> | **243** | 21 | <sub>Vienna, Austria</sub> |
 | 179 | [Thomas Leitner](https://github.com/gettalong) <sub>&#64;gettalong</sub> | **241** | 29 | <sub>Austria</sub> |
-| 180 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **241** | 18 | <sub>Vienna</sub> |
-| 181 | [Kevin Kern](https://github.com/regenrek) <sub>&#64;regenrek</sub> | **240** | 20 | <sub>Austria</sub> |
+| 180 | [Kevin Kern](https://github.com/regenrek) <sub>&#64;regenrek</sub> | **240** | 20 | <sub>Austria</sub> |
+| 181 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **240** | 18 | <sub>Vienna</sub> |
 | 182 | [Erik Frits](https://github.com/ErikFrits) <sub>&#64;ErikFrits</sub> | **239** | 7 | <sub>Vienna, Austria.</sub> |
 | 183 | [Samuel Gratzl](https://github.com/sgratzl) <sub>&#64;sgratzl</sub> | **238** | 74 | <sub>Austria</sub> |
 | 184 | [Renato Rocha Souza](https://github.com/rsouza) <sub>&#64;rsouza</sub> | **237** | 91 | <sub>Vienna</sub> |
@@ -924,8 +924,8 @@
 | 282 | [Rene Haas](https://github.com/KingSora) <sub>&#64;KingSora</sub> | **168** | 24 | <sub>Austria</sub> |
 | 283 | [Dhruv Thakur](https://github.com/dhth) <sub>&#64;dhth</sub> | **167** | 147 | <sub>Vienna, Austria</sub> |
 | 284 | [Manuel Bernhardt](https://github.com/manuelbernhardt) <sub>&#64;manuelbernhardt</sub> | **167** | 101 | <sub>Vienna, Austria</sub> |
-| 285 | [Oliver Zehentleitner](https://github.com/oliver-zehentleitner) <sub>&#64;oliver-zehentleitner</sub> | **167** | 31 | <sub>Vienna, Austria</sub> |
-| 286 | [Clemens Brunner](https://github.com/cbrnr) <sub>&#64;cbrnr</sub> | **166** | 63 | <sub>Graz, Austria</sub> |
+| 285 | [Clemens Brunner](https://github.com/cbrnr) <sub>&#64;cbrnr</sub> | **166** | 63 | <sub>Graz, Austria</sub> |
+| 286 | [Oliver Zehentleitner](https://github.com/oliver-zehentleitner) <sub>&#64;oliver-zehentleitner</sub> | **166** | 31 | <sub>Vienna, Austria</sub> |
 | 287 | [Thomas Allmer](https://github.com/daKmoR) <sub>&#64;daKmoR</sub> | **165** | 157 | <sub>Vienna, Austria</sub> |
 | 288 | [Martin Zimmermann](https://github.com/posativ) <sub>&#64;posativ</sub> | **165** | 42 | <sub>Klagenfurt am Wörthersee</sub> |
 | 289 | [Hannes Wallnoefer](https://github.com/hns) <sub>&#64;hns</sub> | **164** | 47 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

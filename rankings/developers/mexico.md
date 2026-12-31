@@ -269,22 +269,22 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Mata13"><img src="https://avatars.githubusercontent.com/u/36939966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mata13"><b>Space Marc 🪐</b></a><br><sub>&#64;Mata13</sub></td>
-<td align="right"><b>640</b></td>
-<td align="right">27</td>
-<td><sub>Mexico City, Mexico</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/edglaz"><img src="https://avatars.githubusercontent.com/u/48146403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edglaz"><b>edglaz</b></a><br><sub>&#64;edglaz</sub></td>
 <td align="right"><b>638</b></td>
 <td align="right">10</td>
 <td><sub>Mexico City</sub></td>
 </tr>
 <tr>
+<td align="right">37</td>
+<td><a href="https://github.com/Mata13"><img src="https://avatars.githubusercontent.com/u/36939966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mata13"><b>Space Marc 🪐</b></a><br><sub>&#64;Mata13</sub></td>
+<td align="right"><b>637</b></td>
+<td align="right">27</td>
+<td><sub>Mexico City, Mexico</sub></td>
+</tr>
+<tr>
 <td align="right">38</td>
 <td><a href="https://github.com/SymbianSyMoh"><img src="https://avatars.githubusercontent.com/u/3141848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SymbianSyMoh"><b>Mohamed A. Basset</b></a><br><sub>&#64;SymbianSyMoh</sub></td>
-<td align="right"><b>620</b></td>
+<td align="right"><b>621</b></td>
 <td align="right">117</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/xiam"><img src="https://avatars.githubusercontent.com/u/385670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiam"><b>José</b></a><br><sub>&#64;xiam</sub></td>
 <td align="right"><b>602</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><sub>Mexico City</sub></td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/Elisaelias02"><img src="https://avatars.githubusercontent.com/u/109936224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elisaelias02"><b>Elisa Elias</b></a><br><sub>&#64;Elisaelias02</sub></td>
-<td align="right"><b>512</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">32</td>
 <td><sub>Guadalajara, Jalisco.</sub></td>
 </tr>

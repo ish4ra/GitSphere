@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
+<td align="right"><b>751</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><img src="https://github.com/kossisoroyce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kossisoroyce/timber"><b>kossisoroyce/timber</b></a><br><sub>Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost &amp; ONNX models into na…</sub></td>
 <td align="right"><b>691</b></td>
 <td align="right">23</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><img src="https://github.com/joanonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joanonline1987/topogun"><b>joanonline1987/topogun</b></a><br><sub>Topogun is a retopology and baking tool for 3D artists on Windows. Includes polygon retopology, map baking and high-pol…</sub></td>
-<td align="right"><b>681</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -737,8 +737,8 @@
 | TypeScript | 12 | ██████▉ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
 | PHP | 11 | ██████▎ | 1.5k | #16 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | No language detected | 8 | ████▋ | 894 | #17 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
-| Rust | 7 | ████ | 3.4k | #2 <a href="https://github.com/liangdouglas4432/vir2-electri6ity">liangdouglas4432/vir2-electri6ity</a> |
-| Python | 7 | ████ | 2.2k | #3 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
+| Rust | 7 | ████ | 3.5k | #2 <a href="https://github.com/liangdouglas4432/vir2-electri6ity">liangdouglas4432/vir2-electri6ity</a> |
+| Python | 7 | ████ | 2.2k | #4 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ████ | 828 | #12 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | CSS | 4 | ██▎ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▊ | 422 | #15 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |

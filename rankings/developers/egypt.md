@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/helghareeb"><img src="https://avatars.githubusercontent.com/u/1383487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/helghareeb"><b>Haitham El-Ghareeb</b></a><br><sub>&#64;helghareeb</sub></td>
-<td align="right"><b>631</b></td>
+<td align="right"><b>633</b></td>
 <td align="right">23</td>
 <td><sub>Mansoura, Egypt</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/el-hassan-othman"><img src="https://avatars.githubusercontent.com/u/138313335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/el-hassan-othman"><b>El-Hassan Othman</b></a><br><sub>&#64;el-hassan-othman</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>577</b></td>
 <td align="right">3</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/yshalsager"><img src="https://avatars.githubusercontent.com/u/17043808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yshalsager"><b>Youssif Shaaban Alsager</b></a><br><sub>&#64;yshalsager</sub></td>
-<td align="right"><b>539</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">133</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/MennaSayed46"><img src="https://avatars.githubusercontent.com/u/167047195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MennaSayed46"><b>Menna Sayed</b></a><br><sub>&#64;MennaSayed46</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">29</td>
 <td><sub>Giza,Egypt</sub></td>
 </tr>
@@ -487,14 +487,14 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftEng-Islam"><b>Islam Ahmed</b></a><br><sub>&#64;SoftEng-Islam</sub></td>
-<td align="right"><b>481</b></td>
+<td align="right"><b>480</b></td>
 <td align="right">84</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/hasssanezzz"><img src="https://avatars.githubusercontent.com/u/50561287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasssanezzz"><b>Hassan Ezz</b></a><br><sub>&#64;hasssanezzz</sub></td>
-<td align="right"><b>475</b></td>
+<td align="right"><b>476</b></td>
 <td align="right">27</td>
 <td><sub>Suez, Egypt</sub></td>
 </tr>

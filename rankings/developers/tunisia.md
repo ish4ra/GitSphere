@@ -144,21 +144,21 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/jassercherif"><img src="https://avatars.githubusercontent.com/u/147918952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jassercherif"><b>jasser cherif</b></a><br><sub>&#64;jassercherif</sub></td>
-<td align="right"><b>611</b></td>
+<td align="right"><b>612</b></td>
 <td align="right">22</td>
 <td><sub>Kelibia, Nabeul, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/tekteku"><img src="https://avatars.githubusercontent.com/u/185788515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tekteku"><b>Taher Chabaane</b></a><br><sub>&#64;tekteku</sub></td>
-<td align="right"><b>604</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">40</td>
 <td><sub>Tunis</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/anissafia90"><img src="https://avatars.githubusercontent.com/u/140076273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anissafia90"><b>Anis safia</b></a><br><sub>&#64;anissafia90</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>595</b></td>
 <td align="right">80</td>
 <td><sub>Tunsia 🇹🇳</sub></td>
 </tr>

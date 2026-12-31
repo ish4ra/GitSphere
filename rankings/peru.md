@@ -150,31 +150,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/kumarguo7595.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2"><b>kumarguo7595/ansys-ls-dyna-2024-r2</b></a><br><sub>Ansys LS-DYNA 2024 R2; explicit finite element and multiphysics solver for Windows desktop; crash simulation, impact an…</sub></td>
+<td align="right"><b>755</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/PieroCastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PieroCastillo/Aura.UI"><b>PieroCastillo/Aura.UI</b></a><br><sub>A Library with a lot of Controls for AvaloniaUI</sub></td>
 <td align="right"><b>722</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-i18next"><b>sergiodxa/remix-i18next</b></a><br><sub>The easiest way to translate your React Router framework mode apps</sub></td>
 <td align="right"><b>711</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/godofredoninja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godofredoninja/simply"><b>godofredoninja/simply</b></a><br><sub>Theme for Ghost inspired on Medium</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">200</td>
 <td>Handlebars</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/kumarguo7595.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2"><b>kumarguo7595/ansys-ls-dyna-2024-r2</b></a><br><sub>Ansys LS-DYNA 2024 R2; explicit finite element and multiphysics solver for Windows desktop; crash simulation, impact an…</sub></td>
-<td align="right"><b>683</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -745,12 +745,12 @@
 | Kotlin | 3 | █▋ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |
 | HTML | 3 | █▋ | 1.8k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | Jupyter Notebook | 3 | █▋ | 1.3k | #18 <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience">DataScienceResearchPeru/OpenSource-Road…</a> |
-| C# | 3 | █▋ | 1.3k | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
+| C# | 3 | █▋ | 1.3k | #20 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
 | Dart | 3 | █▋ | 745 | #49 <a href="https://github.com/Frave07/Flutter-Delivery-App">Frave07/Flutter-Delivery-App</a> |
 | Go | 3 | █▋ | 603 | #63 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
 | Vala | 2 | █▏ | 6.0k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |
-| Handlebars | 2 | █▏ | 1.3k | #21 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
-| Rust | 2 | █▏ | 1.3k | #22 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
+| Rust | 2 | █▏ | 1.3k | #19 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
+| Handlebars | 2 | █▏ | 1.3k | #22 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
 | Lua | 1 | ▌ | 402 | #42 <a href="https://github.com/CoreyKaylor/diffbandit.nvim">CoreyKaylor/diffbandit.nvim</a> |
 | Blade | 1 | ▌ | 377 | #46 <a href="https://github.com/aleckrh/laravel-sb-admin-2">aleckrh/laravel-sb-admin-2</a> |
 | Emacs Lisp | 1 | ▌ | 356 | #47 <a href="https://github.com/emacs-pe/docker-tramp.el">emacs-pe/docker-tramp.el</a> |

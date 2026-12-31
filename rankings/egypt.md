@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/distrifuser"><b>mit-han-lab/distrifuser</b></a><br><sub>&#91;CVPR 2024 Highlight&#93; DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models</sub></td>
-<td align="right"><b>731</b></td>
-<td align="right">33</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/mcunet"><b>mit-han-lab/mcunet</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
+<td align="right"><b>730</b></td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/mcunet"><b>mit-han-lab/mcunet</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
-<td align="right"><b>729</b></td>
-<td align="right">112</td>
+<td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/distrifuser"><b>mit-han-lab/distrifuser</b></a><br><sub>&#91;CVPR 2024 Highlight&#93; DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models</sub></td>
+<td align="right"><b>730</b></td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/hart"><b>mit-han-lab/hart</b></a><br><sub>HART: Efficient Visual Generation with Hybrid Autoregressive Transformer</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>652</b></td>
 <td align="right">45</td>
 <td>Python</td>
 </tr>

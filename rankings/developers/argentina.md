@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/galva-dev"><img src="https://avatars.githubusercontent.com/u/38534728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/galva-dev"><b>Alvaro Gonzales</b></a><br><sub>&#64;galva-dev</sub></td>
-<td align="right"><b>655</b></td>
+<td align="right"><b>654</b></td>
 <td align="right">31</td>
 <td><sub>Buenos Aires - Argentina</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/mateolafalce"><img src="https://avatars.githubusercontent.com/u/98977436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mateolafalce"><b>Mateo Lafalce</b></a><br><sub>&#64;mateolafalce</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">87</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/MKiperszmid"><img src="https://avatars.githubusercontent.com/u/16141845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKiperszmid"><b>Martin Kiperszmid</b></a><br><sub>&#64;MKiperszmid</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>494</b></td>
 <td align="right">36</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/tiago1820"><img src="https://avatars.githubusercontent.com/u/14056202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiago1820"><b>Tiago de Oliveira</b></a><br><sub>&#64;tiago1820</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>477</b></td>
 <td align="right">59</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -1023,11 +1023,11 @@
 | 381 | [Andres Vazquez](https://github.com/avdata99) <sub>&#64;avdata99</sub> | **118** | 185 | <sub>Mendiolaza, Cordoba, Argentina</sub> |
 | 382 | [Gonzalo Bechara](https://github.com/cacalo) <sub>&#64;cacalo</sub> | **118** | 80 | <sub>Argentina</sub> |
 | 383 | [Alejandro](https://github.com/alejandro-medici) <sub>&#64;alejandro-medici</sub> | **117** | 464 | <sub>Argentina</sub> |
-| 384 | [Tehuel](https://github.com/tehuel) <sub>&#64;tehuel</sub> | **117** | 59 | <sub>Argentina</sub> |
-| 385 | [SeHoon Park](https://github.com/Tolchi) <sub>&#64;Tolchi</sub> | **116** | 138 | <sub>Buenos Aires, Argentina</sub> |
-| 386 | [Mikhail Rubanov](https://github.com/akaDuality) <sub>&#64;akaDuality</sub> | **116** | 52 | <sub>Buenos Aires</sub> |
-| 387 | [Elias Emanuel Copa](https://github.com/eecopa) <sub>&#64;eecopa</sub> | **116** | 32 | <sub>Argentina</sub> |
-| 388 | [Matías Battocchia](https://github.com/matiasbattocchia) <sub>&#64;matiasbattocchia</sub> | **115** | 77 | <sub>Mendoza, Argentina</sub> |
+| 384 | [Matías Battocchia](https://github.com/matiasbattocchia) <sub>&#64;matiasbattocchia</sub> | **117** | 77 | <sub>Mendoza, Argentina</sub> |
+| 385 | [Tehuel](https://github.com/tehuel) <sub>&#64;tehuel</sub> | **117** | 59 | <sub>Argentina</sub> |
+| 386 | [SeHoon Park](https://github.com/Tolchi) <sub>&#64;Tolchi</sub> | **116** | 138 | <sub>Buenos Aires, Argentina</sub> |
+| 387 | [Mikhail Rubanov](https://github.com/akaDuality) <sub>&#64;akaDuality</sub> | **116** | 52 | <sub>Buenos Aires</sub> |
+| 388 | [Elias Emanuel Copa](https://github.com/eecopa) <sub>&#64;eecopa</sub> | **116** | 32 | <sub>Argentina</sub> |
 | 389 | [Laura Therisod](https://github.com/ltherisod) <sub>&#64;ltherisod</sub> | **115** | 50 | <sub>Comodoro Rivadavia Chubut Argen…</sub> |
 | 390 | [Alan Verbner](https://github.com/AlanVerbner) <sub>&#64;AlanVerbner</sub> | **115** | 49 | <sub>BA, Argentina</sub> |
 | 391 | [Emilse Arias](https://github.com/emiarias) <sub>&#64;emiarias</sub> | **114** | 187 | <sub>Argentina</sub> |

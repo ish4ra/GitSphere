@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/prisma-trpc-generator"><b>omar-dulaimi/prisma-trpc-generator</b></a><br><sub>Prisma 2+ generator to emit fully implemented tRPC routers</sub></td>
 <td align="right"><b>740</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>TypeScript</td>
 </tr>
 <tr>

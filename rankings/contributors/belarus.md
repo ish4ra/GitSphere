@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point · 660 followers</sub></td>
+<td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point · 659 followers</sub></td>
 <td align="right"><b>2,348</b></td>
 <td align="right">1,514</td>
 <td align="right">759</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 261 followers</sub></td>
+<td><a href="https://github.com/wobqqq"><img src="https://avatars.githubusercontent.com/u/31685258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wobqqq"><b>Sergey Zakharevich</b></a><br><sub>&#64;wobqqq · 259 followers</sub></td>
 <td align="right"><b>1,988</b></td>
 <td align="right">1,395</td>
 <td align="right">576</td>
@@ -1879,7 +1879,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,299 of 2,435 discovered developers (1,136 awaiting measurement).
+- **Measured:** 1,299 of 2,448 discovered developers (1,149 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 21 of 159 in round 1.

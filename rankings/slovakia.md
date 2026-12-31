@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lalinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalinsky/zio"><b>lalinsky/zio</b></a><br><sub>Async I/O framework for Zig</sub></td>
-<td align="right"><b>729</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">60</td>
 <td>Zig</td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>696</b></td>
+<td align="right"><b>697</b></td>
 <td align="right">107</td>
 <td>Kotlin</td>
 </tr>
@@ -749,7 +749,7 @@
 | CSS | 2 | ▊ | 807 | #86 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
 | Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
-| Zig | 1 | ▍ | 729 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
+| Zig | 1 | ▍ | 730 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
 | Shell | 1 | ▍ | 553 | #56 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
 | Assembly | 1 | ▍ | 475 | #72 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
 | Objective-C | 1 | ▍ | 396 | #89 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |

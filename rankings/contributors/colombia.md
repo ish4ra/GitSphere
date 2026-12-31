@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/jdnichollsc"><img src="https://avatars.githubusercontent.com/u/2154886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdnichollsc"><b>J.D Nicholls</b></a><br><sub>&#64;jdnichollsc · 611 followers</sub></td>
+<td><a href="https://github.com/jdnichollsc"><img src="https://avatars.githubusercontent.com/u/2154886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdnichollsc"><b>J.D Nicholls</b></a><br><sub>&#64;jdnichollsc · 610 followers</sub></td>
 <td align="right"><b>1,573</b></td>
 <td align="right">1,171</td>
 <td align="right">243</td>
@@ -981,13 +981,13 @@
 | 145 | [Enderson Vizcaino](https://github.com/EndersonPro) <sub>&#64;EndersonPro</sub> | **751** | 661 | 64 | 4 | 8 |
 | 146 | [Jonattan infante v.](https://github.com/jonattan-infante) <sub>&#64;jonattan-infante</sub> | **746** | 495 | 241 | 1 | 3 |
 | 147 | [Kevin Andrey Herrera Silva](https://github.com/KevinAndrey96) <sub>&#64;KevinAndrey96</sub> | **743** | 731 | 1 | 0 | 5 |
-| 148 | [Juan Morales (Milo)](https://github.com/moralesbang) <sub>&#64;moralesbang</sub> | **735** | 558 | 95 | 2 | 73 |
-| 149 | [Jerson Tapias](https://github.com/programadorisgod) <sub>&#64;programadorisgod</sub> | **734** | 608 | 100 | 0 | 1 |
+| 148 | [ellis velandia caicedo](https://github.com/Ellisvelandia) <sub>&#64;Ellisvelandia</sub> | **742** | 731 | 2 | 0 | 0 |
+| 149 | [Juan Morales (Milo)](https://github.com/moralesbang) <sub>&#64;moralesbang</sub> | **735** | 558 | 95 | 2 | 73 |
 | 150 | [Diego Cortés](https://github.com/Diegocortes15) <sub>&#64;Diegocortes15</sub> | **733** | 570 | 153 | 0 | 4 |
 | 151 | [Juan José Gallego Mesa](https://github.com/profejuanjosegallego) <sub>&#64;profejuanjosegallego</sub> | **731** | 614 | 33 | 0 | 0 |
 | 152 | [Johan Villamil](https://github.com/johinsDev) <sub>&#64;johinsDev</sub> | **730** | 456 | 268 | 1 | 0 |
-| 153 | [Jorge Morales](https://github.com/luiferDev) <sub>&#64;luiferDev</sub> | **727** | 677 | 24 | 0 | 17 |
-| 154 | [ellis velandia caicedo](https://github.com/Ellisvelandia) <sub>&#64;Ellisvelandia</sub> | **720** | 709 | 2 | 0 | 0 |
+| 153 | [Jerson Tapias](https://github.com/programadorisgod) <sub>&#64;programadorisgod</sub> | **728** | 610 | 92 | 0 | 1 |
+| 154 | [Jorge Morales](https://github.com/luiferDev) <sub>&#64;luiferDev</sub> | **727** | 677 | 24 | 0 | 17 |
 | 155 | [César Daniel Meneses Guevara](https://github.com/cedaniel200) <sub>&#64;cedaniel200</sub> | **705** | 455 | 211 | 0 | 28 |
 | 156 | [Davis](https://github.com/Davis-3450) <sub>&#64;Davis-3450</sub> | **703** | 659 | 14 | 0 | 3 |
 | 157 | [Carla González Mina](https://github.com/Carlixgonzam) <sub>&#64;Carlixgonzam</sub> | **703** | 551 | 57 | 4 | 58 |

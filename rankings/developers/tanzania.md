@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/isaka-james"><img src="https://avatars.githubusercontent.com/u/76619967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaka-james"><b>masterplan</b></a><br><sub>&#64;isaka-james</sub></td>
-<td align="right"><b>550</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">15</td>
 <td><sub>Dodoma, Tanzania</sub></td>
 </tr>

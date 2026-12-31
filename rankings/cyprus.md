@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/silentsokolov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silentsokolov/django-admin-rangefilter"><b>silentsokolov/django-admin-rangefilter</b></a><br><sub>A Django app that lets you filter data by date range and numeric range in the admin UI</sub></td>
 <td align="right"><b>744</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/arkntools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arkntools/arknights-toolbox"><b>arkntools/arknights-toolbox</b></a><br><sub>请前往 https://gitlab.com/arkntools/arknights-toolbox &#124; 🔨 Arknights Toolbox, all servers are supported. 明日方舟工具箱，全服支持</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">77</td>
+<td align="right"><b>697</b></td>
+<td align="right">78</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Java | 2 | █▎ | 1.2k | #35 <a href="https://github.com/AdguardTeam/ContentBlocker">AdguardTeam/ContentBlocker</a> |
 | Jupyter Notebook | 2 | █▎ | 927 | #60 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
 | Shell | 2 | █▎ | 770 | #68 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
-| Vue | 1 | ▋ | 696 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
+| Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 578 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |
 | Lua | 1 | ▋ | 473 | #59 <a href="https://github.com/vladimir-kotikov/clink-completions">vladimir-kotikov/clink-completions</a> |
 | Groovy | 1 | ▋ | 385 | #79 <a href="https://github.com/jk1/Gradle-License-Report">jk1/Gradle-License-Report</a> |

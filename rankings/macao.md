@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Nature-Paper-Skills"><b>Boom5426/Nature-Paper-Skills</b></a><br><sub>An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style…</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>760</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>

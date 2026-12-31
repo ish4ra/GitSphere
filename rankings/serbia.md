@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>743</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
+<td align="right"><b>706</b></td>
+<td align="right">139</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/StefanKovac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StefanKovac/flex-layout-attribute"><b>StefanKovac/flex-layout-attribute</b></a><br><sub>HTML layout helper based on CSS flexbox specification —</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">57</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/sevdokimov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sevdokimov/log-viewer"><b>sevdokimov/log-viewer</b></a><br><sub>Web UI for viewing logs</sub></td>
-<td align="right"><b>705</b></td>
-<td align="right">139</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -501,21 +501,21 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/artginzburg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artginzburg/sudo-touchid"><b>artginzburg/sudo-touchid</b></a><br><sub> Permanent TouchID support 👆 for &#96;sudo&#96;.</sub></td>
-<td align="right"><b>688</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/itechmeat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itechmeat/open-second-brain"><b>itechmeat/open-second-brain</b></a><br><sub>Shared memory 🧠 for your AI agents across every machine you use. A nightly 😴 dream pass turns repeated corrections in…</sub></td>
-<td align="right"><b>676</b></td>
+<td align="right"><b>677</b></td>
 <td align="right">100</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/ClusterM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ClusterM/open-bamboo-networking"><b>ClusterM/open-bamboo-networking</b></a><br><sub>Open-source drop-in replacement for Bambu Studio&#39;s proprietary &#96;bambu&#95;networking&#96; plugin.</sub></td>
-<td align="right"><b>675</b></td>
+<td align="right"><b>676</b></td>
 <td align="right">158</td>
 <td>C++</td>
 </tr>
@@ -754,7 +754,7 @@
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
 | Nix | 1 | ▌ | 895 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
 | GDScript | 1 | ▌ | 851 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
-| CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
+| CSS | 1 | ▌ | 706 | #66 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 574 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
 | Lua | 1 | ▌ | 475 | #99 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |
 | ShaderLab | 1 | ▌ | 475 | #98 <a href="https://github.com/Delt06/urp-toon-shader">Delt06/urp-toon-shader</a> |

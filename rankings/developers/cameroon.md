@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit</sub></td>
-<td align="right"><b>526</b></td>
+<td align="right"><b>527</b></td>
 <td align="right">71</td>
 <td><sub>cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila</sub></td>
-<td align="right"><b>498</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">14</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -1190,7 +1190,7 @@
 | 540 | [Kiven Alaric](https://github.com/kivenalaric) <sub>&#64;kivenalaric</sub> | **12** | 81 | <sub>Cameroon, Yaounde.</sub> |
 | 541 | [Amir Toukour](https://github.com/amirtechnoide) <sub>&#64;amirtechnoide</sub> | **12** | 79 | <sub>Cameroon, Douala-city</sub> |
 | 542 | [Unix IO](https://github.com/BertinAm) <sub>&#64;BertinAm</sub> | **12** | 77 | <sub>Buea, Cameroon</sub> |
-| 543 | [Jeffrey YAJ](https://github.com/JeffreyYAJ) <sub>&#64;JeffreyYAJ</sub> | **12** | 72 | <sub>Cameroon</sub> |
+| 543 | [Jeffrey YAJ](https://github.com/JeffreyYAJ) <sub>&#64;JeffreyYAJ</sub> | **12** | 74 | <sub>Cameroon</sub> |
 | 544 | [Ebong Valentine](https://github.com/Val242) <sub>&#64;Val242</sub> | **12** | 66 | <sub>Buea, Cameroon</sub> |
 | 545 | [Delmond Bongha](https://github.com/delmond147) <sub>&#64;delmond147</sub> | **12** | 61 | <sub>Cameroon, Douala</sub> |
 | 546 | [Ngai Elizabeth](https://github.com/Ngai-E) <sub>&#64;Ngai-E</sub> | **12** | 61 | <sub>Cameroon</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 73 of 115 in round 1.
+- **Location discovery:** term 76 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

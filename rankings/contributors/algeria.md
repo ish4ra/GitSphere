@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/mohamadlounnas"><img src="https://avatars.githubusercontent.com/u/22839194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadlounnas"><b>mohamad lounnas</b></a><br><sub>&#64;mohamadlounnas · 25 followers</sub></td>
+<td align="right"><b>1,347</b></td>
+<td align="right">1,235</td>
+<td align="right">101</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/abdelouahabb"><img src="https://avatars.githubusercontent.com/u/2527234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelouahabb"><b>ALIANE Abdelouahab</b></a><br><sub>&#64;abdelouahabb · 75 followers</sub></td>
 <td align="right"><b>1,335</b></td>
 <td align="right">1,311</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/mohamadlounnas"><img src="https://avatars.githubusercontent.com/u/22839194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamadlounnas"><b>mohamad lounnas</b></a><br><sub>&#64;mohamadlounnas · 25 followers</sub></td>
-<td align="right"><b>1,320</b></td>
-<td align="right">1,209</td>
-<td align="right">100</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,522 of 2,500 discovered developers (978 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 32 of 154 in round 1.
+- **Location discovery:** term 34 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 526 followers</sub></td>
+<td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit · 527 followers</sub></td>
 <td align="right"><b>1,662</b></td>
 <td align="right">1,169</td>
 <td align="right">196</td>
@@ -764,6 +764,15 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/JeffreyYAJ"><img src="https://avatars.githubusercontent.com/u/149614683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffreyYAJ"><b>Jeffrey YAJ</b></a><br><sub>&#64;JeffreyYAJ · 12 followers</sub></td>
+<td align="right"><b>780</b></td>
+<td align="right">681</td>
+<td align="right">39</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/YBTopaz8"><img src="https://avatars.githubusercontent.com/u/41630728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YBTopaz8"><b>Yvan Brunel</b></a><br><sub>&#64;YBTopaz8 · 42 followers</sub></td>
 <td align="right"><b>763</b></td>
 <td align="right">656</td>
@@ -772,7 +781,7 @@
 <td align="right">31</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/glennfaison"><img src="https://avatars.githubusercontent.com/u/17485270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glennfaison"><b>glennfaison</b></a><br><sub>&#64;glennfaison · 37 followers</sub></td>
 <td align="right"><b>752</b></td>
 <td align="right">374</td>
@@ -781,7 +790,7 @@
 <td align="right">103</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/fanyicharllson"><img src="https://avatars.githubusercontent.com/u/150698245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fanyicharllson"><b>FANYI CHARLLSON FANYI</b></a><br><sub>&#64;fanyicharllson · 5 followers</sub></td>
 <td align="right"><b>751</b></td>
 <td align="right">645</td>
@@ -790,7 +799,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/RyanNeuville"><img src="https://avatars.githubusercontent.com/u/138274044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyanNeuville"><b>Ryan Feussi ~ XMind</b></a><br><sub>&#64;RyanNeuville · 27 followers</sub></td>
 <td align="right"><b>747</b></td>
 <td align="right">629</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Binyoh1"><img src="https://avatars.githubusercontent.com/u/102781849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Binyoh1"><b>Binyoh Langhe Theodore</b></a><br><sub>&#64;Binyoh1 · 4 followers</sub></td>
 <td align="right"><b>742</b></td>
 <td align="right">739</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/DJTJ21"><img src="https://avatars.githubusercontent.com/u/86348204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJTJ21"><b>DJETEJE MOTSEBO VADEX ROMUALD</b></a><br><sub>&#64;DJTJ21 · 1 followers</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">507</td>
@@ -817,22 +826,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/alfredmouelle"><img src="https://avatars.githubusercontent.com/u/97057046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfredmouelle"><b>Alfred MOUELLE</b></a><br><sub>&#64;alfredmouelle · 8 followers</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">505</td>
 <td align="right">109</td>
 <td align="right">0</td>
 <td align="right">95</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/JeffreyYAJ"><img src="https://avatars.githubusercontent.com/u/149614683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffreyYAJ"><b>Jeffrey YAJ</b></a><br><sub>&#64;JeffreyYAJ · 12 followers</sub></td>
-<td align="right"><b>728</b></td>
-<td align="right">630</td>
-<td align="right">37</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1162,16 +1162,16 @@
 | 318 | [landry noumbissi](https://github.com/landry237-create) <sub>&#64;landry237-create</sub> | **222** | 215 | 0 | 0 | 0 |
 | 319 | [Blessing Ngozi Uzor](https://github.com/Ngozi-uzor) <sub>&#64;Ngozi-uzor</sub> | **221** | 210 | 0 | 0 | 0 |
 | 320 | [camel DOUMTSOP](https://github.com/camelDOUMTSOP) <sub>&#64;camelDOUMTSOP</sub> | **220** | 194 | 4 | 0 | 0 |
-| 321 | [DANIEL UGHE NDZO](https://github.com/wisemandaniel) <sub>&#64;wisemandaniel</sub> | **219** | 125 | 91 | 0 | 1 |
-| 322 | [Nathan Tchinda](https://github.com/devsourcenathan) <sub>&#64;devsourcenathan</sub> | **219** | 124 | 85 | 0 | 0 |
-| 323 | [John mc knight liyou](https://github.com/Ghost590-beep) <sub>&#64;Ghost590-beep</sub> | **218** | 97 | 23 | 17 | 66 |
-| 324 | [Gaëtant Gomsu](https://github.com/gomsugaetant) <sub>&#64;gomsugaetant</sub> | **216** | 200 | 0 | 0 | 0 |
-| 325 | [Bryand237](https://github.com/Bryand237) <sub>&#64;Bryand237</sub> | **216** | 178 | 26 | 0 | 0 |
-| 326 | [ESUM BRANDON](https://github.com/esumbrandon) <sub>&#64;esumbrandon</sub> | **215** | 210 | 1 | 0 | 0 |
-| 327 | [Mengawanji](https://github.com/Mengawanji) <sub>&#64;Mengawanji</sub> | **215** | 169 | 34 | 0 | 0 |
-| 328 | [WilBrown&#95;D&#64;rkness](https://github.com/BrownofDarkness) <sub>&#64;BrownofDarkness</sub> | **214** | 176 | 20 | 5 | 1 |
-| 329 | [jagoum](https://github.com/Jagoum) <sub>&#64;Jagoum</sub> | **213** | 174 | 11 | 8 | 12 |
-| 330 | [Neba Emmanuel](https://github.com/Neba-Emmanuel) <sub>&#64;Neba-Emmanuel</sub> | **212** | 196 | 3 | 6 | 0 |
+| 321 | [Neba Emmanuel](https://github.com/Neba-Emmanuel) <sub>&#64;Neba-Emmanuel</sub> | **219** | 202 | 3 | 6 | 0 |
+| 322 | [DANIEL UGHE NDZO](https://github.com/wisemandaniel) <sub>&#64;wisemandaniel</sub> | **219** | 125 | 91 | 0 | 1 |
+| 323 | [Nathan Tchinda](https://github.com/devsourcenathan) <sub>&#64;devsourcenathan</sub> | **219** | 124 | 85 | 0 | 0 |
+| 324 | [John mc knight liyou](https://github.com/Ghost590-beep) <sub>&#64;Ghost590-beep</sub> | **218** | 97 | 23 | 17 | 66 |
+| 325 | [Gaëtant Gomsu](https://github.com/gomsugaetant) <sub>&#64;gomsugaetant</sub> | **216** | 200 | 0 | 0 | 0 |
+| 326 | [Bryand237](https://github.com/Bryand237) <sub>&#64;Bryand237</sub> | **216** | 178 | 26 | 0 | 0 |
+| 327 | [ESUM BRANDON](https://github.com/esumbrandon) <sub>&#64;esumbrandon</sub> | **215** | 210 | 1 | 0 | 0 |
+| 328 | [Mengawanji](https://github.com/Mengawanji) <sub>&#64;Mengawanji</sub> | **215** | 169 | 34 | 0 | 0 |
+| 329 | [WilBrown&#95;D&#64;rkness](https://github.com/BrownofDarkness) <sub>&#64;BrownofDarkness</sub> | **214** | 176 | 20 | 5 | 1 |
+| 330 | [jagoum](https://github.com/Jagoum) <sub>&#64;Jagoum</sub> | **213** | 174 | 11 | 8 | 12 |
 | 331 | [Demsong Tsamo Herman](https://github.com/hermandinho) <sub>&#64;hermandinho</sub> | **211** | 198 | 6 | 0 | 0 |
 | 332 | [Njong Remy Nga&#39;i](https://github.com/reyschwartz19) <sub>&#64;reyschwartz19</sub> | **209** | 185 | 7 | 0 | 0 |
 | 333 | [IFOU FOPA ANGE MIGUEL - Mc senpai](https://github.com/Senpai7Adim) <sub>&#64;Senpai7Adim</sub> | **207** | 182 | 6 | 0 | 0 |
@@ -1877,7 +1877,7 @@
 | 7 | [hotschmoe](https://github.com/hotschmoe) <sub>&#64;hotschmoe</sub> | **333** | #1 |
 | 8 | [rouftom](https://github.com/rouftom) <sub>&#64;rouftom</sub> | **315** | #70 |
 | 9 | [Ntein Precious](https://github.com/NteinPrecious) <sub>&#64;NteinPrecious</sub> | **259** | #130 |
-| 10 | [DJETEJE MOTSEBO VADEX ROMUALD](https://github.com/DJTJ21) <sub>&#64;DJTJ21</sub> | **230** | #88 |
+| 10 | [DJETEJE MOTSEBO VADEX ROMUALD](https://github.com/DJTJ21) <sub>&#64;DJTJ21</sub> | **230** | #89 |
 
 </details>
 
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,541 of 2,397 discovered developers (856 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 73 of 115 in round 1.
+- **Location discovery:** term 76 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

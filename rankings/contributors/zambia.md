@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/CHAMA18"><img src="https://avatars.githubusercontent.com/u/29226252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CHAMA18"><b>Chungu Chipimo Chama</b></a><br><sub>&#64;CHAMA18 · 7 followers</sub></td>
-<td align="right"><b>3,203</b></td>
-<td align="right">3,156</td>
-<td align="right">27</td>
+<td align="right"><b>3,196</b></td>
+<td align="right">3,148</td>
+<td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/thompsonmanda08"><img src="https://avatars.githubusercontent.com/u/34077586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thompsonmanda08"><b>Thompson Manda</b></a><br><sub>&#64;thompsonmanda08 · 15 followers</sub></td>
+<td align="right"><b>679</b></td>
+<td align="right">663</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/chrimztech"><img src="https://avatars.githubusercontent.com/u/78407321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrimztech"><b>Chrishent</b></a><br><sub>&#64;chrimztech · 2 followers</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">639</td>
@@ -259,22 +268,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ritchiemwewa"><img src="https://avatars.githubusercontent.com/u/74001397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchiemwewa"><b>Ritchie Mwewa</b></a><br><sub>&#64;ritchiemwewa · 311 followers</sub></td>
 <td align="right"><b>652</b></td>
 <td align="right">614</td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/thompsonmanda08"><img src="https://avatars.githubusercontent.com/u/34077586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thompsonmanda08"><b>Thompson Manda</b></a><br><sub>&#64;thompsonmanda08 · 15 followers</sub></td>
-<td align="right"><b>645</b></td>
-<td align="right">633</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -611,21 +611,21 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/DanielC34"><img src="https://avatars.githubusercontent.com/u/125518197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielC34"><b>Daniel Chanda</b></a><br><sub>&#64;DanielC34 · 7 followers</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">241</td>
+<td align="right">73</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/Mwimwii"><img src="https://avatars.githubusercontent.com/u/10433038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mwimwii"><b>Mwila Nyirongo</b></a><br><sub>&#64;Mwimwii · 27 followers</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">322</td>
 <td align="right">4</td>
 <td align="right">2</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/DanielC34"><img src="https://avatars.githubusercontent.com/u/125518197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielC34"><b>Daniel Chanda</b></a><br><sub>&#64;DanielC34 · 7 followers</sub></td>
-<td align="right"><b>343</b></td>
-<td align="right">239</td>
-<td align="right">76</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1103,7 +1103,7 @@
 | 259 | [Philemon Ngwira](https://github.com/Philemon-Ngwira) <sub>&#64;Philemon-Ngwira</sub> | **93** | 92 | 1 | 0 | 0 |
 | 260 | [Zeeng](https://github.com/MulleOne) <sub>&#64;MulleOne</sub> | **93** | 91 | 1 | 0 | 0 |
 | 261 | [Mweemba Obvious](https://github.com/Mweemba-3) <sub>&#64;Mweemba-3</sub> | **93** | 88 | 0 | 0 | 0 |
-| 262 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **93** | 86 | 1 | 0 | 0 |
+| 262 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **93** | 87 | 1 | 0 | 0 |
 | 263 | [Gift Banda](https://github.com/GiftBanda) <sub>&#64;GiftBanda</sub> | **93** | 82 | 0 | 0 | 0 |
 | 264 | [Abdul Rahman](https://github.com/Abdul-alt-tech) <sub>&#64;Abdul-alt-tech</sub> | **92** | 86 | 1 | 0 | 0 |
 | 265 | [Siddhartha](https://github.com/zedkooky) <sub>&#64;zedkooky</sub> | **92** | 70 | 12 | 0 | 0 |

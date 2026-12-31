@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/sigmaSd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaSd/IRust"><b>sigmaSd/IRust</b></a><br><sub>Cross Platform Rust Repl</sub></td>
-<td align="right"><b>716</b></td>
-<td align="right">38</td>
+<td align="right"><b>717</b></td>
+<td align="right">39</td>
 <td>Rust</td>
 </tr>
 <tr>

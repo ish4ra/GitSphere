@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
-<td align="right"><b>2,284</b></td>
+<td align="right"><b>2,283</b></td>
 <td align="right">89</td>
 <td>Vue</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/Mixaill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mixaill/awesome-gog-galaxy"><b>Mixaill/awesome-gog-galaxy</b></a><br><sub>A list of GOG Galaxy 2.0 integrations and upcoming features</sub></td>
-<td align="right"><b>1,891</b></td>
+<td align="right"><b>1,890</b></td>
 <td align="right">86</td>
 <td>—</td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>757</b></td>
+<td align="right"><b>758</b></td>
 <td align="right">73</td>
 <td>Swift</td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">16</td>
 <td>ASL</td>
 </tr>
@@ -760,7 +760,7 @@
 | Lua | 1 | ▋ | 191 | #78 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 183 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #81 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
-| ASL | 1 | ▋ | 167 | #89 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
+| ASL | 1 | ▋ | 168 | #89 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
 | Elixir | 1 | ▋ | 156 | #100 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 
 </details>
@@ -771,7 +771,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 156 stars; 150 attributed candidates are tracked.
-- 89 multi-repository owners are queued for expansion.
+- 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

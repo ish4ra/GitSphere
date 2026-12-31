@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/edisleka"><img src="https://avatars.githubusercontent.com/u/88153881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edisleka"><b>Edis Leka</b></a><br><sub>&#64;edisleka</sub></td>
-<td align="right"><b>546</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">42</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -270,23 +270,23 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/sotos22i"><img src="https://avatars.githubusercontent.com/u/3135304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sotos22i"><b>Sotiris Iliou</b></a><br><sub>&#64;sotos22i</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">0</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/GeorgeGkolfis"><img src="https://avatars.githubusercontent.com/u/169752219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeorgeGkolfis"><b>George Gkolfis</b></a><br><sub>&#64;GeorgeGkolfis</sub></td>
-<td align="right"><b>481</b></td>
-<td align="right">5</td>
-<td><sub>Patras, GR</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/louridas"><img src="https://avatars.githubusercontent.com/u/853616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louridas"><b>Panos Louridas</b></a><br><sub>&#64;louridas</sub></td>
 <td align="right"><b>480</b></td>
 <td align="right">39</td>
 <td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/GeorgeGkolfis"><img src="https://avatars.githubusercontent.com/u/169752219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeorgeGkolfis"><b>George Gkolfis</b></a><br><sub>&#64;GeorgeGkolfis</sub></td>
+<td align="right"><b>479</b></td>
+<td align="right">5</td>
+<td><sub>Patras, GR</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Athens | 398 | ████████ | #2 <a href="https://github.com/dioptx">&#64;dioptx</a> |
 | Thessaloniki | 100 | ██ | #1 <a href="https://github.com/gakonst">&#64;gakonst</a> |
-| Patras | 14 | ▎ | #37 <a href="https://github.com/GeorgeGkolfis">&#64;GeorgeGkolfis</a> |
+| Patras | 14 | ▎ | #38 <a href="https://github.com/GeorgeGkolfis">&#64;GeorgeGkolfis</a> |
 | Heraklion | 14 | ▎ | #109 <a href="https://github.com/AmmarkoV">&#64;AmmarkoV</a> |
 | Athens Greece | 8 | ▏ | #24 <a href="https://github.com/stevsharp">&#64;stevsharp</a> |
 | Corfu | 7 | ▏ | #123 <a href="https://github.com/iani">&#64;iani</a> |

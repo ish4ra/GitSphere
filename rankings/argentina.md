@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/matiasbattocchia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasbattocchia/open-bsp-api"><b>matiasbattocchia/open-bsp-api</b></a><br><sub>Open-source WhatsApp + Instagram + TikTok Business platform</sub></td>
+<td align="right"><b>759</b></td>
+<td align="right">374</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/marquete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marquete/kibo"><b>marquete/kibo</b></a><br><sub>A simple JavaScript library for handling keyboard events.</sub></td>
 <td align="right"><b>759</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><img src="https://github.com/matiasbattocchia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasbattocchia/open-bsp-api"><b>matiasbattocchia/open-bsp-api</b></a><br><sub>Open-source WhatsApp + Instagram + TikTok Business platform</sub></td>
-<td align="right"><b>753</b></td>
-<td align="right">370</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/fedecaccia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedecaccia/avellaneda-stoikov"><b>fedecaccia/avellaneda-stoikov</b></a><br><sub>Avellaneda-Stoikov HFT market making algorithm implementation</sub></td>
-<td align="right"><b>744</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>

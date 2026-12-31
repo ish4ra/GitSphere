@@ -9,8 +9,8 @@
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjgyMzQy","login":"ripienaar","name":"R.I.Pienaar","url":"https://github.com/ripienaar","avatarUrl":"https://avatars.githubusercontent.com/u/82342?s=80&v=4","followers":4158,"publicRepos":138,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":2,"id":"MDQ6VXNlcjQ5NTM2NTI5","login":"CarlBugeja","name":"Carl Bugeja","url":"https://github.com/CarlBugeja","avatarUrl":"https://avatars.githubusercontent.com/u/49536529?s=80&v=4","followers":664,"publicRepos":14,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":3,"id":"MDQ6VXNlcjM1MjQyODcy","login":"nothingismagick","name":null,"url":"https://github.com/nothingismagick","avatarUrl":"https://avatars.githubusercontent.com/u/35242872?s=80&v=4","followers":608,"publicRepos":113,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":4,"id":"U_kgDODkgW0Q","login":"PaulKabyn","name":"Paul Kabyn","url":"https://github.com/PaulKabyn","avatarUrl":"https://avatars.githubusercontent.com/u/239605457?s=80&v=4","followers":577,"publicRepos":0,"location":"Frankfurt am Main, Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":3,"id":"MDQ6VXNlcjM1MjQyODcy","login":"nothingismagick","name":null,"url":"https://github.com/nothingismagick","avatarUrl":"https://avatars.githubusercontent.com/u/35242872?s=80&v=4","followers":608,"publicRepos":113,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":4,"id":"U_kgDODkgW0Q","login":"PaulKabyn","name":"Paul Kabyn","url":"https://github.com/PaulKabyn","avatarUrl":"https://avatars.githubusercontent.com/u/239605457?s=80&v=4","followers":587,"publicRepos":0,"location":"Frankfurt am Main, Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":5,"id":"MDQ6VXNlcjE1OTc0MzIw","login":"ChintanTrivedi","name":"Chintan Trivedi","url":"https://github.com/ChintanTrivedi","avatarUrl":"https://avatars.githubusercontent.com/u/15974320?s=80&v=4","followers":549,"publicRepos":12,"location":"University of Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":6,"id":"MDQ6VXNlcjY2MDc2OTkx","login":"ethernity-cloud","name":"Ethernity CLOUD","url":"https://github.com/ethernity-cloud","avatarUrl":"https://avatars.githubusercontent.com/u/66076991?s=80&v=4","followers":523,"publicRepos":16,"location":"St. Julians, Malta","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":7,"id":"MDQ6VXNlcjE1NTk3NTY=","login":"xiaocong","name":"贺晓聪","url":"https://github.com/xiaocong","avatarUrl":"https://avatars.githubusercontent.com/u/1559756?s=80&v=4","followers":473,"publicRepos":94,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI5NjI3MzE3","login":"Grampun","name":"Jack Bugeja","url":"https://github.com/Grampun","avatarUrl":"https://avatars.githubusercontent.com/u/29627317?s=80&v=4","followers":1,"publicRepos":7,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjYyMDM5Nzg=","login":"itsgawlowski","name":"Przemysław Gawłowski","url":"https://github.com/itsgawlowski","avatarUrl":"https://avatars.githubusercontent.com/u/6203978?s=80&v=4","followers":1,"publicRepos":7,"location":"Malta","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "15342f76c78794e8",
-"updatedAt": "2026-12-31T12:55:35.684Z",
+"contentHash": "e27c4e758b8c84e5",
+"updatedAt": "2026-12-31T13:39:45.830Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T12:55:35.684Z"
+"generatedAt": "2026-12-31T13:39:45.830Z"
 }

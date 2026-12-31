@@ -256,21 +256,21 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Ayoola-tech2024"><img src="https://avatars.githubusercontent.com/u/184630698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoola-tech2024"><b>Ayoola Damisile Ayooluwa</b></a><br><sub>&#64;Ayoola-tech2024</sub></td>
-<td align="right"><b>652</b></td>
-<td align="right">85</td>
+<td align="right"><b>658</b></td>
+<td align="right">86</td>
 <td><sub>Ondo, Nigeria.</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/tobySolutions"><img src="https://avatars.githubusercontent.com/u/96334363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobySolutions"><b>Tobiloba Adedeji 🦀</b></a><br><sub>&#64;tobySolutions</sub></td>
-<td align="right"><b>640</b></td>
-<td align="right">267</td>
+<td align="right"><b>641</b></td>
+<td align="right">266</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/abdulboyprogramming-arch"><img src="https://avatars.githubusercontent.com/u/227305340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulboyprogramming-arch"><b>Abdulrahman Adeeyo</b></a><br><sub>&#64;abdulboyprogramming-arch</sub></td>
-<td align="right"><b>640</b></td>
+<td align="right"><b>639</b></td>
 <td align="right">11</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -291,8 +291,8 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/brianobot"><img src="https://avatars.githubusercontent.com/u/64747636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianobot"><b>Brian オボット</b></a><br><sub>&#64;brianobot</sub></td>
-<td align="right"><b>620</b></td>
-<td align="right">160</td>
+<td align="right"><b>619</b></td>
+<td align="right">159</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/blesinhub"><img src="https://avatars.githubusercontent.com/u/227793909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blesinhub"><b>Ibe Blessing .C.</b></a><br><sub>&#64;blesinhub</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">18</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/zinotrust"><img src="https://avatars.githubusercontent.com/u/68476290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinotrust"><b>Ewomazino Akpareva</b></a><br><sub>&#64;zinotrust</sub></td>
-<td align="right"><b>571</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">110</td>
 <td><sub>Abuja, Nigeria</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/ikwerre-dev"><img src="https://avatars.githubusercontent.com/u/117399956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikwerre-dev"><b>Robinson Honour</b></a><br><sub>&#64;ikwerre-dev</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">42</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/d2alphame"><img src="https://avatars.githubusercontent.com/u/3921722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d2alphame"><b>Deji Adegbite</b></a><br><sub>&#64;d2alphame</sub></td>
-<td align="right"><b>520</b></td>
-<td align="right">45</td>
-<td><sub>Lagos, Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/DavidCyrilTech"><img src="https://avatars.githubusercontent.com/u/207528589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidCyrilTech"><b>David Cyril</b></a><br><sub>&#64;DavidCyrilTech</sub></td>
 <td align="right"><b>520</b></td>
 <td align="right">20</td>
 <td><sub>Abuja, Nigeria</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/d2alphame"><img src="https://avatars.githubusercontent.com/u/3921722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d2alphame"><b>Deji Adegbite</b></a><br><sub>&#64;d2alphame</sub></td>
+<td align="right"><b>519</b></td>
+<td align="right">45</td>
+<td><sub>Lagos, Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

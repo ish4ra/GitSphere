@@ -5,7 +5,7 @@
 "country": {"code":"WS","name":"Samoa","slug":"samoa"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":1,"terms":41,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":41,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOWTxA-Q","name":"GodzillaSuper","nameWithOwner":"kali789123/GodzillaSuper","url":"https://github.com/kali789123/GodzillaSuper","description":"Godzilla Super Loader 5 (GSL5) - webshell manager","stars":39,"forks":17,"primaryLanguage":"Java","license":null,"createdAt":"2026-12-15T01:36:28Z","pushedAt":"2026-12-25T02:43:18Z","archived":false,"owner":{"login":"kali789123","name":"Xkkxxa","type":"User","url":"https://github.com/kali789123","location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-31"},
   {"rank":2,"id":"R_kgDOQDqdHw","name":"Reactor70","nameWithOwner":"njustup70/Reactor70","url":"https://github.com/njustup70/Reactor70","description":"南京理工大学 ROBOCON-Up70 机器人队 嵌入式电控框架仓库 REACTOR70框架","stars":8,"forks":14,"primaryLanguage":"C++","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-10-16T13:00:01Z","pushedAt":"2026-11-22T11:47:51Z","archived":false,"owner":{"login":"njustup70","name":"NJUST_UP70","type":"Organization","url":"https://github.com/njustup70","location":"Samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUgTCOg","name":"rscatter-plot","nameWithOwner":"drake8c3cr0cc/rscatter-plot","url":"https://github.com/drake8c3cr0cc/rscatter-plot","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2026-09-18T15:11:27Z","pushedAt":"2026-09-18T15:11:28Z","archived":false,"owner":{"login":"drake8c3cr0cc","name":"Aku Manu","type":"User","url":"https://github.com/drake8c3cr0cc","location":"Apia, Samoa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"R_kgDOIJiLKQ","name":"duchonic","nameWithOwner":"duchonic/duchonic","url":"https://github.com/duchonic/duchonic","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-10-06T19:30:02Z","pushedAt":"2023-11-24T08:33:57Z","archived":false,"owner":{"login":"duchonic","name":"duchonic","type":"User","url":"https://github.com/duchonic","location":"samoa","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "ba6c97742847d33c",
-"updatedAt": "2026-12-31T11:27:51.425Z",
+"contentHash": "0269102f252f7bf0",
+"updatedAt": "2026-12-31T13:39:45.830Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-31T11:27:51.425Z"
+"generatedAt": "2026-12-31T13:39:45.830Z"
 }

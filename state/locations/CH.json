@@ -6,9 +6,9 @@
 "terms": {"count":151,"fingerprint":"151:e53e5f7b"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Switzerland","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T11:00:01Z","2019-09-18T13:45:00Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:00.204Z","stats":{"splits":56,"leaves":54,"pages":484}},
+"active": {"term":"Switzerland","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T11:00:01Z","2019-09-18T13:45:00Z"],"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:00.204Z","stats":{"splits":56,"leaves":54,"pages":490}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":540,"pages":484,"accounts":22442},
+"stats": {"requests":546,"pages":490,"accounts":22742},
 "updatedAt": "2026-11-22T22:00:00.204Z"
 }

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/barzin144"><img src="https://avatars.githubusercontent.com/u/22778135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barzin144"><b>barzin144</b></a><br><sub>&#64;barzin144</sub></td>
-<td align="right"><b>568</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">22</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/JasonKhew96"><img src="https://avatars.githubusercontent.com/u/29531167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonKhew96"><b>Js0n</b></a><br><sub>&#64;JasonKhew96</sub></td>
-<td align="right"><b>482</b></td>
-<td align="right">110</td>
-<td><sub>Malaysia, Negeri Sembilan</sub></td>
+<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
+<td align="right"><b>483</b></td>
+<td align="right">66</td>
+<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/syarief02"><img src="https://avatars.githubusercontent.com/u/105992338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syarief02"><b>Syarief Azman</b></a><br><sub>&#64;syarief02</sub></td>
+<td><a href="https://github.com/JasonKhew96"><img src="https://avatars.githubusercontent.com/u/29531167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonKhew96"><b>Js0n</b></a><br><sub>&#64;JasonKhew96</sub></td>
 <td align="right"><b>481</b></td>
-<td align="right">66</td>
-<td><sub>Malaysia</sub></td>
+<td align="right">110</td>
+<td><sub>Malaysia, Negeri Sembilan</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Kapitany777"><img src="https://avatars.githubusercontent.com/u/18589932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kapitany777"><b>Viktor Török</b></a><br><sub>&#64;Kapitany777</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>636</b></td>
 <td align="right">82</td>
 <td><sub>Hungary</sub></td>
 </tr>
@@ -942,16 +942,16 @@
 | 300 | [Vikki](https://github.com/Virkkunen) <sub>&#64;Virkkunen</sub> | **52** | 45 | <sub>Hungary</sub> |
 | 301 | [Ervin Hegedus](https://github.com/airween) <sub>&#64;airween</sub> | **52** | 38 | <sub>Hungary</sub> |
 | 302 | [Qaisar Khan](https://github.com/Qaisar-baloch) <sub>&#64;Qaisar-baloch</sub> | **52** | 20 | <sub>Dunaújváros, Hungary</sub> |
-| 303 | [Gábor Berkesi](https://github.com/softwaretailoring) <sub>&#64;softwaretailoring</sub> | **52** | 16 | <sub>Hungary</sub> |
-| 304 | [Zoltan Bettenbuk](https://github.com/zbettenbuk) <sub>&#64;zbettenbuk</sub> | **52** | 12 | <sub>Hungary</sub> |
-| 305 | [András Marczinkó](https://github.com/andris155) <sub>&#64;andris155</sub> | **52** | 5 | <sub>Hungary</sub> |
-| 306 | [Balló György](https://github.com/City-busz) <sub>&#64;City-busz</sub> | **51** | 382 | <sub>Budapest, Hungary</sub> |
-| 307 | [Szabó Gergő](https://github.com/gergo85) <sub>&#64;gergo85</sub> | **51** | 180 | <sub>Hungary, Budapest</sub> |
-| 308 | [László Nemes](https://github.com/NemesLaszlo) <sub>&#64;NemesLaszlo</sub> | **51** | 86 | <sub>Budapest, Hungary</sub> |
-| 309 | [Tamás Gálffy](https://github.com/elementbound) <sub>&#64;elementbound</sub> | **51** | 53 | <sub>Debrecen, Hungary</sub> |
-| 310 | [Balázs Kelemen](https://github.com/prampec) <sub>&#64;prampec</sub> | **51** | 25 | <sub>Hungary</sub> |
-| 311 | [zorg](https://github.com/zorggn) <sub>&#64;zorggn</sub> | **51** | 24 | <sub>Hungary</sub> |
-| 312 | [Simon Benjámin](https://github.com/Benjaminhu) <sub>&#64;Benjaminhu</sub> | **51** | 19 | <sub>Budapest, Hungary</sub> |
+| 303 | [Zoltan Bettenbuk](https://github.com/zbettenbuk) <sub>&#64;zbettenbuk</sub> | **52** | 12 | <sub>Hungary</sub> |
+| 304 | [András Marczinkó](https://github.com/andris155) <sub>&#64;andris155</sub> | **52** | 5 | <sub>Hungary</sub> |
+| 305 | [Balló György](https://github.com/City-busz) <sub>&#64;City-busz</sub> | **51** | 382 | <sub>Budapest, Hungary</sub> |
+| 306 | [Szabó Gergő](https://github.com/gergo85) <sub>&#64;gergo85</sub> | **51** | 180 | <sub>Hungary, Budapest</sub> |
+| 307 | [László Nemes](https://github.com/NemesLaszlo) <sub>&#64;NemesLaszlo</sub> | **51** | 86 | <sub>Budapest, Hungary</sub> |
+| 308 | [Tamás Gálffy](https://github.com/elementbound) <sub>&#64;elementbound</sub> | **51** | 53 | <sub>Debrecen, Hungary</sub> |
+| 309 | [Balázs Kelemen](https://github.com/prampec) <sub>&#64;prampec</sub> | **51** | 25 | <sub>Hungary</sub> |
+| 310 | [zorg](https://github.com/zorggn) <sub>&#64;zorggn</sub> | **51** | 24 | <sub>Hungary</sub> |
+| 311 | [Simon Benjámin](https://github.com/Benjaminhu) <sub>&#64;Benjaminhu</sub> | **51** | 19 | <sub>Budapest, Hungary</sub> |
+| 312 | [Gábor Berkesi](https://github.com/softwaretailoring) <sub>&#64;softwaretailoring</sub> | **51** | 16 | <sub>Hungary</sub> |
 | 313 | [Vladimir Kobal](https://github.com/vlvkobal) <sub>&#64;vlvkobal</sub> | **51** | 4 | <sub>Budapest, Hungary</sub> |
 | 314 | [Péter Major](https://github.com/axodox) <sub>&#64;axodox</sub> | **51** | 0 | <sub>Budapest</sub> |
 | 315 | [Zalan Toth](https://github.com/zlaval) <sub>&#64;zlaval</sub> | **50** | 102 | <sub>Taksony, Hungary</sub> |

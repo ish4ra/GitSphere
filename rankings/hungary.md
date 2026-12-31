@@ -571,15 +571,15 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>738</b></td>
-<td align="right">42</td>
+<td align="right"><b>739</b></td>
+<td align="right">43</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/SwCrypt"><b>soyersoyer/SwCrypt</b></a><br><sub>RSA public/private key generation, RSA, AES encryption/decryption, RSA sign/verify in Swift with CommonCrypto in iOS an…</sub></td>
 <td align="right"><b>731</b></td>
-<td align="right">119</td>
+<td align="right">118</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/balintkissdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/balintkissdev/awesome-dos"><b>balintkissdev/awesome-dos</b></a><br><sub>Curated list of references for development of DOS applications.</sub></td>
 <td align="right"><b>655</b></td>
-<td align="right">39</td>
+<td align="right">41</td>
 <td>—</td>
 </tr>
 <tr>

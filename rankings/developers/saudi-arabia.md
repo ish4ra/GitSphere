@@ -124,13 +124,13 @@
 <td align="right">15</td>
 <td><a href="https://github.com/Nxploited"><img src="https://avatars.githubusercontent.com/u/188819918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nxploited"><b>Khaled Alenazi</b></a><br><sub>&#64;Nxploited</sub></td>
 <td align="right"><b>579</b></td>
-<td align="right">173</td>
+<td align="right">174</td>
 <td><sub>KSA</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Matrix07ksa"><img src="https://avatars.githubusercontent.com/u/33636578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matrix07ksa"><b>Matrix</b></a><br><sub>&#64;Matrix07ksa</sub></td>
-<td align="right"><b>524</b></td>
+<td align="right"><b>525</b></td>
 <td align="right">19</td>
 <td><sub>Saudi arabia</sub></td>
 </tr>

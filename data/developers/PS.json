@@ -9,8 +9,8 @@
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjgwMzg2NTk=","login":"shadeed","name":"Ahmad Shadeed","url":"https://github.com/shadeed","avatarUrl":"https://avatars.githubusercontent.com/u/8038659?s=80&v=4","followers":1862,"publicRepos":24,"location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":2,"id":"MDQ6VXNlcjY1MTUxNzAx","login":"sondosaabed","name":"Sondos Ahmad Aabed","url":"https://github.com/sondosaabed","avatarUrl":"https://avatars.githubusercontent.com/u/65151701?s=80&v=4","followers":809,"publicRepos":127,"location":"Code for Palestine, Al-Bireh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":3,"id":"U_kgDOCcETMg","login":"heba-mustafa59","name":"Heba Jalil ☆","url":"https://github.com/heba-mustafa59","avatarUrl":"https://avatars.githubusercontent.com/u/163648306?s=80&v=4","followers":646,"publicRepos":59,"location":"𝐒𝐚𝐥𝐟𝐢𝐭_𝐏𝐚𝐥𝐞𝐬𝐭𝐢𝐧𝐞","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
-  {"rank":4,"id":"MDQ6VXNlcjMwMTcwNw==","login":"msafadi","name":"Mohammed Safadi","url":"https://github.com/msafadi","avatarUrl":"https://avatars.githubusercontent.com/u/301707?s=80&v=4","followers":494,"publicRepos":43,"location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":3,"id":"U_kgDOCcETMg","login":"heba-mustafa59","name":"Heba Jalil ☆","url":"https://github.com/heba-mustafa59","avatarUrl":"https://avatars.githubusercontent.com/u/163648306?s=80&v=4","followers":646,"publicRepos":59,"location":"𝐒𝐚𝐥𝐟𝐢𝐭_𝐏𝐚𝐥𝐞𝐬𝐭𝐢𝐧𝐞","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
+  {"rank":4,"id":"MDQ6VXNlcjMwMTcwNw==","login":"msafadi","name":"Mohammed Safadi","url":"https://github.com/msafadi","avatarUrl":"https://avatars.githubusercontent.com/u/301707?s=80&v=4","followers":494,"publicRepos":43,"location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":5,"id":"MDQ6VXNlcjU5ODI4MDgy","login":"izadoesdev","name":"iza","url":"https://github.com/izadoesdev","avatarUrl":"https://avatars.githubusercontent.com/u/59828082?s=80&v=4","followers":275,"publicRepos":92,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":6,"id":"U_kgDOCzWOiQ","login":"Hadi-Badran","name":"Hadi Badran","url":"https://github.com/Hadi-Badran","avatarUrl":"https://avatars.githubusercontent.com/u/188059273?s=80&v=4","followers":274,"publicRepos":11,"location":"Palestine-Tulkarm","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":7,"id":"MDQ6VXNlcjc2NTg3ODM=","login":"hayasam","name":"Haya Samaana","url":"https://github.com/hayasam","avatarUrl":"https://avatars.githubusercontent.com/u/7658783?s=80&v=4","followers":224,"publicRepos":378,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCvzZBg","login":"Ali-Bh-yahya","name":"Ali Yahya","url":"https://github.com/Ali-Bh-yahya","avatarUrl":"https://avatars.githubusercontent.com/u/184342790?s=80&v=4","followers":8,"publicRepos":8,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOBlbFUg","login":"heleena-fadi","name":"Heleena","url":"https://github.com/heleena-fadi","avatarUrl":"https://avatars.githubusercontent.com/u/106349906?s=80&v=4","followers":8,"publicRepos":8,"location":"Gaza-strip","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-27"}
 ],
-"contentHash": "50231cdb52249548",
-"updatedAt": "2026-12-31T12:55:35.684Z",
+"contentHash": "924be9dcc3f48a12",
+"updatedAt": "2026-12-31T13:39:45.830Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-31T12:55:35.684Z"
+"generatedAt": "2026-12-31T13:39:45.830Z"
 }

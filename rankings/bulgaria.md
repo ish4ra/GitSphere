@@ -669,8 +669,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
-<td align="right"><b>755</b></td>
-<td align="right">61</td>
+<td align="right"><b>756</b></td>
+<td align="right">62</td>
 <td>—</td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/arvigeus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arvigeus/AZ-204"><b>arvigeus/AZ-204</b></a> <sub>archived</sub><br><sub>Study materials for Developing Solutions for Microsoft Azure</sub></td>
 <td align="right"><b>715</b></td>
-<td align="right">210</td>
+<td align="right">211</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 693 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

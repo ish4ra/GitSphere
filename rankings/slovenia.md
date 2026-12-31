@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/refaktor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/refaktor/rye"><b>refaktor/rye</b></a><br><sub>Programming and interaction language. Flexible about syntax, strict about state.</sub></td>
-<td align="right"><b>725</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">34</td>
 <td>Go</td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/spin311.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spin311/MicrosoftRewardsWebsite"><b>spin311/MicrosoftRewardsWebsite</b></a><br><sub>Browser extension (Chrome &amp; Firefox) that runs your daily Microsoft Rewards Bing searches for you. Free and open source…</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/metayeti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metayeti/mINI"><b>metayeti/mINI</b></a><br><sub>INI file reader and writer</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>667</b></td>
 <td align="right">119</td>
 <td>C++</td>
 </tr>

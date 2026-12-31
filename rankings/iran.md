@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/webkiller"><b>ultrasecurity/webkiller</b></a><br><sub>agentic recon &amp; exploitation engine for bug bounty &amp; pentest.</sub></td>
-<td align="right"><b>758</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">176</td>
 <td>Python</td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/JalaliDatePicker"><b>majidh1/JalaliDatePicker</b></a><br><sub>A lightweight and simple jalali datepicker. powerful javascript datepicker with no dependencies</sub></td>
 <td align="right"><b>672</b></td>
-<td align="right">91</td>
+<td align="right">90</td>
 <td>TypeScript</td>
 </tr>
 <tr>

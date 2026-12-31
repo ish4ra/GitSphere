@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-docker-security"><b>myugan/awesome-docker-security</b></a><br><sub>📚 A curated list of awesome Docker security resources</sub></td>
 <td align="right"><b>726</b></td>
-<td align="right">121</td>
+<td align="right">122</td>
 <td>—</td>
 </tr>
 <tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
-<td align="right"><b>709</b></td>
+<td align="right"><b>710</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>

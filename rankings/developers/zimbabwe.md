@@ -33,20 +33,20 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/mrfr8nk"><img src="https://avatars.githubusercontent.com/u/206129473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfr8nk"><b>𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡</b></a><br><sub>&#64;mrfr8nk</sub></td>
 <td align="right"><b>626</b></td>
-<td align="right">113</td>
+<td align="right">116</td>
 <td><sub>Zimbabwe, Harare</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/nelsonnzou-crypt"><img src="https://avatars.githubusercontent.com/u/259183177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonnzou-crypt"><b>Tapiwanashe Nelson Nzou</b></a><br><sub>&#64;nelsonnzou-crypt</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>588</b></td>
 <td align="right">43</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/BL00DYBOI"><img src="https://avatars.githubusercontent.com/u/237505733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BL00DYBOI"><b>BL00DYBOI</b></a><br><sub>&#64;BL00DYBOI</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">12</td>
 <td><sub>𝑼𝒔𝒖𝒂𝒍𝒍𝒚 𝒘 𝒎𝒚 𝒇𝒓𝒊𝒆𝒏𝒅𝒔 𝒐𝒏 𝒔𝒂…</sub></td>
 </tr>

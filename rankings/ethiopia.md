@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilmohak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilmohak/django-lms"><b>adilmohak/django-lms</b></a> <sub>archived</sub><br><sub>A learning management system using django web framework. Course add and drop, grade and assessment result management, o…</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">308</td>
 <td>Python</td>
 </tr>

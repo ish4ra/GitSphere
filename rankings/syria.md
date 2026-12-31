@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/yaser01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaser01/mkv-muxing-batch-gui"><b>yaser01/mkv-muxing-batch-gui</b></a><br><sub>App to muxing videos with audios/subtitles with so many options!</sub></td>
 <td align="right"><b>667</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>

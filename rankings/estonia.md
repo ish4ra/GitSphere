@@ -480,8 +480,8 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Braffolk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Braffolk/fable5-world-demo"><b>Braffolk/fable5-world-demo</b></a><br><sub>Laas: 3D world built by Claude Fable 5 to test its capabilities using three.js</sub></td>
-<td align="right"><b>749</b></td>
-<td align="right">119</td>
+<td align="right"><b>750</b></td>
+<td align="right">120</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
-<td align="right"><b>719</b></td>
+<td align="right"><b>721</b></td>
 <td align="right">125</td>
 <td>—</td>
 </tr>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
+<td align="right"><b>667</b></td>
+<td align="right">81</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/dullgiulio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dullgiulio/pingo"><b>dullgiulio/pingo</b></a><br><sub>Plugins for Go</sub></td>
 <td align="right"><b>666</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/transferwise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/transferwise/pipelinewise"><b>transferwise/pipelinewise</b></a><br><sub>Data Pipeline Framework using the singer.io spec</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">140</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>664</b></td>
-<td align="right">81</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">77</td>

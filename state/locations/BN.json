@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-17T06:02:03.620Z",
 "terms": {"count":47,"fingerprint":"47:224951a7"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Brunei","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T11:02:50.671Z","stats":{"pages":6}},
+"active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:51:59.408Z","completedAt":"2026-12-17T06:02:03.620Z","terms":47,"unresolved":0}
 ],
-"stats": {"requests":107,"pages":107,"accounts":742},
-"updatedAt": "2026-12-17T06:02:03.620Z"
+"stats": {"requests":113,"pages":113,"accounts":858},
+"updatedAt": "2026-12-31T13:12:57.395Z"
 }

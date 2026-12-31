@@ -339,16 +339,16 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/hli2020"><img src="https://avatars.githubusercontent.com/u/9053054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hli2020"><b>Hongyang Li</b></a><br><sub>&#64;hli2020</sub></td>
-<td align="right"><b>579</b></td>
-<td align="right">49</td>
+<td><a href="https://github.com/DarkLight1337"><img src="https://avatars.githubusercontent.com/u/44970335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkLight1337"><b>Cyrus Leung</b></a><br><sub>&#64;DarkLight1337</sub></td>
+<td align="right"><b>580</b></td>
+<td align="right">13</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/DarkLight1337"><img src="https://avatars.githubusercontent.com/u/44970335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DarkLight1337"><b>Cyrus Leung</b></a><br><sub>&#64;DarkLight1337</sub></td>
-<td align="right"><b>577</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/hli2020"><img src="https://avatars.githubusercontent.com/u/9053054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hli2020"><b>Hongyang Li</b></a><br><sub>&#64;hli2020</sub></td>
+<td align="right"><b>579</b></td>
+<td align="right">49</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/calpa"><img src="https://avatars.githubusercontent.com/u/19569045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calpa"><b>Calpa Liu</b></a><br><sub>&#64;calpa</sub></td>
 <td align="right"><b>519</b></td>
-<td align="right">188</td>
+<td align="right">189</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -424,8 +424,8 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/zhaolin820"><img src="https://avatars.githubusercontent.com/u/56995193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhaolin820"><b>Zhaolin Wang</b></a><br><sub>&#64;zhaolin820</sub></td>
-<td align="right"><b>507</b></td>
-<td align="right">20</td>
+<td align="right"><b>508</b></td>
+<td align="right">21</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -605,16 +605,16 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/YuqingWang1029"><img src="https://avatars.githubusercontent.com/u/16319629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuqingWang1029"><b>Yuqing Wang</b></a><br><sub>&#64;YuqingWang1029</sub></td>
-<td align="right"><b>370</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/yuh-yang"><img src="https://avatars.githubusercontent.com/u/43330997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuh-yang"><b>Yuhao</b></a><br><sub>&#64;yuh-yang</sub></td>
+<td align="right"><b>369</b></td>
+<td align="right">26</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/yuh-yang"><img src="https://avatars.githubusercontent.com/u/43330997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuh-yang"><b>Yuhao</b></a><br><sub>&#64;yuh-yang</sub></td>
+<td><a href="https://github.com/YuqingWang1029"><img src="https://avatars.githubusercontent.com/u/16319629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YuqingWang1029"><b>Yuqing Wang</b></a><br><sub>&#64;YuqingWang1029</sub></td>
 <td align="right"><b>369</b></td>
-<td align="right">26</td>
+<td align="right">13</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
@@ -738,8 +738,8 @@
 | 104 | [追马](https://github.com/zhuima) <sub>&#64;zhuima</sub> | **322** | 227 | <sub>Hong Kong</sub> |
 | 105 | [Jay Jijie Chen](https://github.com/jijiechen) <sub>&#64;jijiechen</sub> | **320** | 114 | <sub>Hong Kong</sub> |
 | 106 | [Jiabin Tang](https://github.com/tjb-tech) <sub>&#64;tjb-tech</sub> | **320** | 68 | <sub>Hong Kong</sub> |
-| 107 | [Mike Polinowski](https://github.com/mpolinowski) <sub>&#64;mpolinowski</sub> | **319** | 341 | <sub>Shenzhen/Hongkong</sub> |
-| 108 | [Tobias Büschel](https://github.com/tobiasbueschel) <sub>&#64;tobiasbueschel</sub> | **319** | 57 | <sub>Hong Kong</sub> |
+| 107 | [Tobias Büschel](https://github.com/tobiasbueschel) <sub>&#64;tobiasbueschel</sub> | **320** | 57 | <sub>Hong Kong</sub> |
+| 108 | [Mike Polinowski](https://github.com/mpolinowski) <sub>&#64;mpolinowski</sub> | **319** | 341 | <sub>Shenzhen/Hongkong</sub> |
 | 109 | [Alan Ho](https://github.com/alanho) <sub>&#64;alanho</sub> | **318** | 69 | <sub>Hong Kong</sub> |
 | 110 | [CyanFalse](https://github.com/ChenYFan) <sub>&#64;ChenYFan</sub> | **318** | 51 | <sub>Hongkong</sub> |
 | 111 | [zrguo](https://github.com/LarFii) <sub>&#64;LarFii</sub> | **317** | 9 | <sub>Hong Kong</sub> |
@@ -783,8 +783,8 @@
 | 149 | [Joseph Wang](https://github.com/joequant) <sub>&#64;joequant</sub> | **246** | 250 | <sub>Hong Kong</sub> |
 | 150 | [Peize-Liu](https://github.com/Peize-Liu) <sub>&#64;Peize-Liu</sub> | **245** | 63 | <sub>HongKong SAR</sub> |
 | 151 | [Adrian C. Shum](https://github.com/cshum) <sub>&#64;cshum</sub> | **244** | 38 | <sub>Hong Kong</sub> |
-| 152 | [Zili Meng](https://github.com/mengzili) <sub>&#64;mengzili</sub> | **242** | 29 | <sub>Hong Kong</sub> |
-| 153 | [YE Zhen](https://github.com/zhenye234) <sub>&#64;zhenye234</sub> | **242** | 9 | <sub>Hong Kong</sub> |
+| 152 | [YE Zhen](https://github.com/zhenye234) <sub>&#64;zhenye234</sub> | **243** | 9 | <sub>Hong Kong</sub> |
+| 153 | [Zili Meng](https://github.com/mengzili) <sub>&#64;mengzili</sub> | **242** | 29 | <sub>Hong Kong</sub> |
 | 154 | [Yajin (Andy) Zhou](https://github.com/yajin) <sub>&#64;yajin</sub> | **240** | 8 | <sub>Hong Kong</sub> |
 | 155 | [SouthWolf](https://github.com/southwolf) <sub>&#64;southwolf</sub> | **239** | 469 | <sub>Hong Kong</sub> |
 | 156 | [Connie Leung](https://github.com/railsstudent) <sub>&#64;railsstudent</sub> | **238** | 392 | <sub>Hong Kong</sub> |
@@ -1671,7 +1671,7 @@
 | Shatin | 5 | ▌ | #63 <a href="https://github.com/lixin4ever">&#64;lixin4ever</a> |
 | Kowloon | 5 | ▌ | #458 <a href="https://github.com/logere">&#64;logere</a> |
 | London | 4 | ▌ | #28 <a href="https://github.com/poyea">&#64;poyea</a> |
-| Shenzhen | 3 | ▍ | #107 <a href="https://github.com/mpolinowski">&#64;mpolinowski</a> |
+| Shenzhen | 3 | ▍ | #108 <a href="https://github.com/mpolinowski">&#64;mpolinowski</a> |
 | Sha Tin | 3 | ▍ | #580 <a href="https://github.com/Correr-Zhou">&#64;Correr-Zhou</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

@@ -612,17 +612,17 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/diamankayero"><img src="https://avatars.githubusercontent.com/u/131212748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diamankayero"><b>Yéro Diamanka</b></a><br><sub>&#64;diamankayero</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">30</td>
+<td><sub>Gueule Tappée, Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/CharlesFaye"><img src="https://avatars.githubusercontent.com/u/160646013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CharlesFaye"><b>Charles Faye</b></a><br><sub>&#64;CharlesFaye</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">30</td>
 <td><sub>Dakar</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><a href="https://github.com/diamankayero"><img src="https://avatars.githubusercontent.com/u/131212748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diamankayero"><b>Yéro Diamanka</b></a><br><sub>&#64;diamankayero</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">30</td>
-<td><sub>Gueule Tappée, Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>

@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ConradPB"><img src="https://avatars.githubusercontent.com/u/6654866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ConradPB"><b>Conrad P.B</b></a><br><sub>&#64;ConradPB</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">56</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ABAASA-BYOONA"><img src="https://avatars.githubusercontent.com/u/205238180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABAASA-BYOONA"><b>ABAASA</b></a><br><sub>&#64;ABAASA-BYOONA</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">17</td>
 <td><sub>kampala</sub></td>
 </tr>
@@ -755,8 +755,8 @@
 | 121 | [Joash Joshua Ayo](https://github.com/josh45-source) <sub>&#64;josh45-source</sub> | **63** | 65 | <sub>Kampala, Uganda</sub> |
 | 122 | [Simon Fred Lubambo](https://github.com/slubambo) <sub>&#64;slubambo</sub> | **63** | 49 | <sub>Uganda</sub> |
 | 123 | [Tobias HT](https://github.com/TobiasHT5) <sub>&#64;TobiasHT5</sub> | **63** | 4 | <sub>Uganda</sub> |
-| 124 | [Ojok Simon Peter](https://github.com/Jokmonsimon) <sub>&#64;Jokmonsimon</sub> | **61** | 110 | <sub>Uganda</sub> |
-| 125 | [Aba Nicaisse](https://github.com/abanicaisse) <sub>&#64;abanicaisse</sub> | **61** | 104 | <sub>Kampala, Uganda</sub> |
+| 124 | [Aba Nicaisse](https://github.com/abanicaisse) <sub>&#64;abanicaisse</sub> | **62** | 104 | <sub>Kampala, Uganda</sub> |
+| 125 | [Ojok Simon Peter](https://github.com/Jokmonsimon) <sub>&#64;Jokmonsimon</sub> | **61** | 110 | <sub>Uganda</sub> |
 | 126 | [Emmanuel Nsubuga](https://github.com/Cemputus) <sub>&#64;Cemputus</sub> | **61** | 99 | <sub>Kampala Uganda</sub> |
 | 127 | [Kinyera Amos](https://github.com/bigmosi) <sub>&#64;bigmosi</sub> | **61** | 96 | <sub>Kampala,Kirinya</sub> |
 | 128 | [Henry Mutegeki](https://github.com/MutegekiHenry) <sub>&#64;MutegekiHenry</sub> | **61** | 79 | <sub>Uganda, Kampala</sub> |

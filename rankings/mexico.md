@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/gbrayhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbrayhan/microservices-go"><b>gbrayhan/microservices-go</b></a><br><sub>Golang Microservice Boilerplate using PSQL, Docker and Cucumber, API REST. Gin Go and GORM with pagination and implemen…</sub></td>
 <td align="right"><b>703</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>Go</td>
 </tr>
 <tr>

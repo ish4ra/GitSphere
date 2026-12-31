@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/SireenWadi"><img src="https://avatars.githubusercontent.com/u/228326614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SireenWadi"><b>Sireen Wadi</b></a><br><sub>&#64;SireenWadi</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">20</td>
 <td><sub>serbia</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/honey0820"><img src="https://avatars.githubusercontent.com/u/129828034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honey0820"><b>Honey</b></a><br><sub>&#64;honey0820</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">18</td>
 <td><sub>Sremcica in Serbia</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 354</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 361</sub></a> | <a href="./contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/abizarleman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abizarleman/abizar-leman"><b>abizarleman/abizar-leman</b></a><br><sub>My personal website.</sub></td>
+<td><img src="https://github.com/AbeAmm999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbeAmm999/Abe-Amm-Whatsapp-BOT"><b>AbeAmm999/Abe-Amm-Whatsapp-BOT</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/nodejs-the-complete-guide"><b>acyein/nodejs-the-complete-guide</b></a><br><sub>Exercises and projects made throughout the &#39;NodeJS - The Complete Guide&#39; course</sub></td>
+<td><img src="https://github.com/AbeAmm999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbeAmm999/NasiKatok3Abdul"><b>AbeAmm999/NasiKatok3Abdul</b></a><br><sub>Nasi Katok 3 Abdul Ordering System</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/react-the-complete-guide"><b>acyein/react-the-complete-guide</b></a><br><sub>Exercises, assignments and projects made throughout the &#39;React - The Complete Guide&#39; course</sub></td>
+<td><img src="https://github.com/abizarleman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abizarleman/abizar-leman"><b>abizarleman/abizar-leman</b></a><br><sub>My personal website.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/todo-app"><b>acyein/todo-app</b></a><br><sub>A to-do web app</sub></td>
+<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/nodejs-the-complete-guide"><b>acyein/nodejs-the-complete-guide</b></a><br><sub>Exercises and projects made throughout the &#39;NodeJS - The Complete Guide&#39; course</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/react-the-complete-guide"><b>acyein/react-the-complete-guide</b></a><br><sub>Exercises, assignments and projects made throughout the &#39;React - The Complete Guide&#39; course</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/todo-app"><b>acyein/todo-app</b></a><br><sub>A to-do web app</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/acyein.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acyein/vue-expense-tracker"><b>acyein/vue-expense-tracker</b></a><br><sub>Expense tracker built with Vue.js</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/affenrahim66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim66/affenrahim"><b>affenrahim66/affenrahim</b></a></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/affenrahim88.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/affenrahim88/affenrahim88"><b>affenrahim88/affenrahim88</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>19 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>19 languages</b> — led by JavaScript (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 493 | #1 <a href="https://github.com/Qoyyuum/mcp-metatrader5-server">Qoyyuum/mcp-metatrader5-server</a> |
-| JavaScript | 19 | ████████ | 55 | #10 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
-| No language detected | 16 | ██████▊ | 32 | #32 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
-| PHP | 9 | ███▊ | 92 | #3 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
-| TypeScript | 6 | ██▌ | 48 | #8 <a href="https://github.com/Zylioth/ScanLu">Zylioth/ScanLu</a> |
-| C# | 6 | ██▌ | 21 | #16 <a href="https://github.com/NPCMS/ElementalExplorers">NPCMS/ElementalExplorers</a> |
-| HTML | 5 | ██▏ | 15 | #22 <a href="https://github.com/thewheat/brunei_map">thewheat/brunei&#95;map</a> |
+| JavaScript | 20 | ████████ | 56 | #10 <a href="https://github.com/thewheat/intercom-postman-collection">thewheat/intercom-postman-collection</a> |
+| Python | 19 | ███████▋ | 493 | #1 <a href="https://github.com/Qoyyuum/mcp-metatrader5-server">Qoyyuum/mcp-metatrader5-server</a> |
+| No language detected | 14 | █████▋ | 30 | #32 <a href="https://github.com/mfirdaus/html5-match3">mfirdaus/html5-match3</a> |
+| PHP | 9 | ███▋ | 92 | #3 <a href="https://github.com/Zylioth/Nuqtah-Inventory_Management_System">Zylioth/Nuqtah-Inventory&#95;Management&#95;Sys…</a> |
+| TypeScript | 7 | ██▊ | 49 | #8 <a href="https://github.com/Zylioth/ScanLu">Zylioth/ScanLu</a> |
+| C# | 6 | ██▍ | 21 | #16 <a href="https://github.com/NPCMS/ElementalExplorers">NPCMS/ElementalExplorers</a> |
+| HTML | 5 | ██ | 15 | #22 <a href="https://github.com/thewheat/brunei_map">thewheat/brunei&#95;map</a> |
 | C++ | 4 | █▋ | 23 | #13 <a href="https://github.com/nz-is/LiDAR-Obstacle-Detection">nz-is/LiDAR-Obstacle-Detection</a> |
 | Java | 3 | █▎ | 5 | #47 <a href="https://github.com/thewheat/Intercom-Test-App-for-Android">thewheat/Intercom-Test-App-for-Android</a> |
-| Jupyter Notebook | 2 | ▉ | 43 | #5 <a href="https://github.com/Qoyyuum/Forex-MT5-Bot">Qoyyuum/Forex-MT5-Bot</a> |
-| Lua | 2 | ▉ | 5 | #34 <a href="https://github.com/amirulmenjeni/dotfiles">amirulmenjeni/dotfiles</a> |
-| Vue | 2 | ▉ | 3 | #54 <a href="https://github.com/lordsayur/waktu-sembahyang-brunei-vue">lordsayur/waktu-sembahyang-brunei-vue</a> |
+| Jupyter Notebook | 2 | ▊ | 43 | #5 <a href="https://github.com/Qoyyuum/Forex-MT5-Bot">Qoyyuum/Forex-MT5-Bot</a> |
+| Lua | 2 | ▊ | 5 | #34 <a href="https://github.com/amirulmenjeni/dotfiles">amirulmenjeni/dotfiles</a> |
+| Vue | 2 | ▊ | 3 | #54 <a href="https://github.com/lordsayur/waktu-sembahyang-brunei-vue">lordsayur/waktu-sembahyang-brunei-vue</a> |
 | Dockerfile | 1 | ▍ | 36 | #6 <a href="https://github.com/Qoyyuum/quasar-devops">Qoyyuum/quasar-devops</a> |
 | C | 1 | ▍ | 9 | #14 <a href="https://github.com/Wollabebes/ST7789-Display-Pico-RP2040">Wollabebes/ST7789-Display-Pico-RP2040</a> |
 | MATLAB | 1 | ▍ | 6 | #21 <a href="https://github.com/nz-is/radar-target-generation-and-detection">nz-is/radar-target-generation-and-detec…</a> |
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1 stars; 150 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- 76 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

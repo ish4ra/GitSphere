@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/Petrov-victoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Petrov-victoria/tal-mod"><b>Petrov-victoria/tal-mod</b></a><br><sub>Tal Mod is a modular synthesizer plugin for music production on Windows. Includes 3-oscillator voice architecture, a pa…</sub></td>
+<td align="right"><b>754</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">106</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/Petrov-victoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Petrov-victoria/tal-mod"><b>Petrov-victoria/tal-mod</b></a><br><sub>Tal Mod is a modular synthesizer plugin for music production on Windows. Includes 3-oscillator voice architecture, a pa…</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -737,7 +737,7 @@
 | Python | 13 | ██████▏ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
 | C# | 10 | ████▊ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
 | PHP | 9 | ████▎ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
-| Rust | 7 | ███▎ | 5.5k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
+| Rust | 7 | ███▎ | 5.6k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
 | No language detected | 6 | ██▉ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
 | Shell | 3 | █▍ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | Go | 2 | █ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |

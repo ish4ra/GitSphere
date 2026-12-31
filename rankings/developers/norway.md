@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/eonist"><img src="https://avatars.githubusercontent.com/u/11816788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eonist"><b>André J</b></a><br><sub>&#64;eonist</sub></td>
 <td align="right"><b>499</b></td>
-<td align="right">111</td>
+<td align="right">122</td>
 <td><sub>Norway, Oslo</sub></td>
 </tr>
 <tr>
@@ -1106,14 +1106,14 @@
 | 464 | [Pål Trefall](https://github.com/ptrefall) <sub>&#64;ptrefall</sub> | **88** | 32 | <sub>Bergen, Norway.</sub> |
 | 465 | [Antoine Pultier](https://github.com/fungiboletus) <sub>&#64;fungiboletus</sub> | **87** | 164 | <sub>Oslo, Norway</sub> |
 | 466 | [Steffen Fredriksen](https://github.com/Hellowlol) <sub>&#64;Hellowlol</sub> | **87** | 106 | <sub>Kristiansand, Norway</sub> |
-| 467 | [Steffen Wold](https://github.com/Nullcano) <sub>&#64;Nullcano</sub> | **87** | 63 | <sub>Lillehammer, Norway</sub> |
-| 468 | [Matias Forbord](https://github.com/codeluggage) <sub>&#64;codeluggage</sub> | **87** | 43 | <sub>Norway</sub> |
-| 469 | [Petter Christian Bjelland](https://github.com/pcbje) <sub>&#64;pcbje</sub> | **87** | 18 | <sub>Oslo, Norway</sub> |
-| 470 | [Erik Engheim](https://github.com/ordovician) <sub>&#64;ordovician</sub> | **86** | 81 | <sub>Oslo, Norway</sub> |
-| 471 | [Tobias Bergkvist](https://github.com/bergkvist) <sub>&#64;bergkvist</sub> | **86** | 72 | <sub>Oslo, Norway</sub> |
-| 472 | [Anders Schau Knatten](https://github.com/knatten) <sub>&#64;knatten</sub> | **86** | 70 | <sub>Norway</sub> |
-| 473 | [Michael Nino Evensen](https://github.com/michaelevensen) <sub>&#64;michaelevensen</sub> | **86** | 70 | <sub>Oslo, Norway</sub> |
-| 474 | [Endre Moen](https://github.com/emoen) <sub>&#64;emoen</sub> | **86** | 69 | <sub>Bergen, Norway</sub> |
+| 467 | [Endre Moen](https://github.com/emoen) <sub>&#64;emoen</sub> | **87** | 69 | <sub>Bergen, Norway</sub> |
+| 468 | [Steffen Wold](https://github.com/Nullcano) <sub>&#64;Nullcano</sub> | **87** | 63 | <sub>Lillehammer, Norway</sub> |
+| 469 | [Matias Forbord](https://github.com/codeluggage) <sub>&#64;codeluggage</sub> | **87** | 43 | <sub>Norway</sub> |
+| 470 | [Petter Christian Bjelland](https://github.com/pcbje) <sub>&#64;pcbje</sub> | **87** | 18 | <sub>Oslo, Norway</sub> |
+| 471 | [Erik Engheim](https://github.com/ordovician) <sub>&#64;ordovician</sub> | **86** | 81 | <sub>Oslo, Norway</sub> |
+| 472 | [Tobias Bergkvist](https://github.com/bergkvist) <sub>&#64;bergkvist</sub> | **86** | 72 | <sub>Oslo, Norway</sub> |
+| 473 | [Anders Schau Knatten](https://github.com/knatten) <sub>&#64;knatten</sub> | **86** | 70 | <sub>Norway</sub> |
+| 474 | [Michael Nino Evensen](https://github.com/michaelevensen) <sub>&#64;michaelevensen</sub> | **86** | 70 | <sub>Oslo, Norway</sub> |
 | 475 | [Humeyra](https://github.com/Humeyr) <sub>&#64;Humeyr</sub> | **86** | 33 | <sub>Norway</sub> |
 | 476 | [Gustav Karlsson](https://github.com/kagkarlsson) <sub>&#64;kagkarlsson</sub> | **86** | 25 | <sub>Norway</sub> |
 | 477 | [Sophie Bosio](https://github.com/SophieBosio) <sub>&#64;SophieBosio</sub> | **86** | 11 | <sub>Oslo, Norway</sub> |

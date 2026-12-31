@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><a href="https://github.com/pndaza"><img src="https://avatars.githubusercontent.com/u/37981688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pndaza"><b>pndaza</b></a><br><sub>&#64;pndaza</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><sub>Mawlamyine, Myanmar</sub></td>
 </tr>
 <tr>

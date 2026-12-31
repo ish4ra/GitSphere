@@ -458,20 +458,20 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/anas-alward"><img src="https://avatars.githubusercontent.com/u/140127199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anas-alward"><b>Anas Al-Ward</b></a><br><sub>&#64;anas-alward · 9 followers</sub></td>
-<td align="right"><b>512</b></td>
-<td align="right">494</td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/salem-baqatyan"><img src="https://avatars.githubusercontent.com/u/181265702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salem-baqatyan"><b>Salem Baqatyan</b></a><br><sub>&#64;salem-baqatyan · 3 followers</sub></td>
 <td align="right"><b>510</b></td>
 <td align="right">491</td>
 <td align="right">1</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/anas-alward"><img src="https://avatars.githubusercontent.com/u/140127199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anas-alward"><b>Anas Al-Ward</b></a><br><sub>&#64;anas-alward · 9 followers</sub></td>
+<td align="right"><b>508</b></td>
+<td align="right">490</td>
+<td align="right">1</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>

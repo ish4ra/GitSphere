@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/conorheffron"><img src="https://avatars.githubusercontent.com/u/8218626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conorheffron"><b>Conor Heffron</b></a><br><sub>&#64;conorheffron</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">64</td>
 <td><sub>Kilcock, Co. Kildare, Ireland</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/rjrodger"><img src="https://avatars.githubusercontent.com/u/138608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjrodger"><b>Richard Rodger</b></a><br><sub>&#64;rjrodger</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">136</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/KevinMulhern"><img src="https://avatars.githubusercontent.com/u/7963776?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevinMulhern"><b>Kevin</b></a><br><sub>&#64;KevinMulhern</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">56</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -369,7 +369,7 @@
 <td align="right">50</td>
 <td><a href="https://github.com/enty8080"><img src="https://avatars.githubusercontent.com/u/54115104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enty8080"><b>Ivan Nikolskiy</b></a><br><sub>&#64;enty8080</sub></td>
 <td align="right"><b>498</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Ireland, Carlow</sub></td>
 </tr>
 <tr>
@@ -1351,7 +1351,7 @@
 | 701 | [Jamie](https://github.com/flaree) <sub>&#64;flaree</sub> | **60** | 0 | <sub>Dublin</sub> |
 | 702 | [AFNANAMIN](https://github.com/AFNANAMIN) <sub>&#64;AFNANAMIN</sub> | **59** | 184 | <sub>Dublin , Ireland</sub> |
 | 703 | [Chao Chen](https://github.com/tannineo) <sub>&#64;tannineo</sub> | **59** | 162 | <sub>Dublin, Ireland</sub> |
-| 704 | [TerenceLau](https://github.com/TerenceLiu98) <sub>&#64;TerenceLiu98</sub> | **59** | 111 | <sub>Dublin, Ireland</sub> |
+| 704 | [TerenceLau](https://github.com/TerenceLiu98) <sub>&#64;TerenceLiu98</sub> | **59** | 113 | <sub>Dublin, Ireland</sub> |
 | 705 | [Ankit Goel](https://github.com/crazymerlyn) <sub>&#64;crazymerlyn</sub> | **59** | 105 | <sub>Ireland</sub> |
 | 706 | [Shane](https://github.com/duairc) <sub>&#64;duairc</sub> | **59** | 83 | <sub>Dublin, Ireland</sub> |
 | 707 | [Declan Naughton](https://github.com/declann) <sub>&#64;declann</sub> | **59** | 71 | <sub>Ireland</sub> |
