@@ -306,28 +306,28 @@
 <td align="right">41</td>
 <td><img src="https://github.com/swooletw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swooletw/laravel-swoole"><b>swooletw/laravel-swoole</b></a> <sub>archived</sub><br><sub>High performance HTTP server based on Swoole. Speed up your Laravel or Lumen applications.</sub></td>
 <td align="right"><b>4,010</b></td>
-<td align="right">378</td>
+<td align="right">377</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/gyoridavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gyoridavid/ai_agents_az"><b>gyoridavid/ai&#95;agents&#95;az</b></a></td>
-<td align="right"><b>3,959</b></td>
-<td align="right">942</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><img src="https://github.com/kkdai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kkdai/youtube"><b>kkdai/youtube</b></a><br><sub>Download Youtube Video in Golang</sub></td>
-<td align="right"><b>3,958</b></td>
+<td align="right"><b>3,960</b></td>
 <td align="right">497</td>
 <td>Go</td>
 </tr>
 <tr>
+<td align="right">43</td>
+<td><img src="https://github.com/gyoridavid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gyoridavid/ai_agents_az"><b>gyoridavid/ai&#95;agents&#95;az</b></a></td>
+<td align="right"><b>3,959</b></td>
+<td align="right">943</td>
+<td>Python</td>
+</tr>
+<tr>
 <td align="right">44</td>
 <td><img src="https://github.com/runkids.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/runkids/skillshare"><b>runkids/skillshare</b></a><br><sub>📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.</sub></td>
-<td align="right"><b>3,902</b></td>
-<td align="right">291</td>
+<td align="right"><b>3,934</b></td>
+<td align="right">299</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/vn7n24fzkq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><b>vn7n24fzkq/github-profile-summary-cards</b></a><br><sub>A tool to generate your GitHub summary card for profile README</sub></td>
-<td align="right"><b>3,726</b></td>
+<td align="right"><b>3,725</b></td>
 <td align="right">527</td>
 <td>TypeScript</td>
 </tr>
@@ -361,35 +361,35 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/goby-lang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goby-lang/goby"><b>goby-lang/goby</b></a> <sub>archived</sub><br><sub>Goby - Yet another programming language written in Go</sub></td>
-<td align="right"><b>3,500</b></td>
+<td align="right"><b>3,498</b></td>
 <td align="right">175</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/lin-ycv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lin-ycv/EverythingPowerToys"><b>lin-ycv/EverythingPowerToys</b></a><br><sub>Everything search plugin for PowerToys Run</sub></td>
-<td align="right"><b>3,401</b></td>
+<td align="right"><b>3,402</b></td>
 <td align="right">69</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/kane50613.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kane50613/takumi"><b>kane50613/takumi</b></a><br><sub>Render JSX, HTML, and CSS to images, SVG, PDFs, or a paint tree without a headless browser.</sub></td>
-<td align="right"><b>3,321</b></td>
-<td align="right">97</td>
+<td align="right"><b>3,329</b></td>
+<td align="right">98</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/guillaumechereau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillaumechereau/goxel"><b>guillaumechereau/goxel</b></a><br><sub>Goxel: Free and Open Source 3D Voxel Editor</sub></td>
-<td align="right"><b>3,298</b></td>
-<td align="right">291</td>
+<td align="right"><b>3,299</b></td>
+<td align="right">292</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/LittleSurvival.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LittleSurvival/copymanga-copy20"><b>LittleSurvival/copymanga-copy20</b></a><br><sub>Mihon/Tachiyomi系列 拷貝漫畫等中文資源的書源 相關社群見readme</sub></td>
-<td align="right"><b>3,249</b></td>
+<td align="right"><b>3,252</b></td>
 <td align="right">25</td>
 <td>Kotlin</td>
 </tr>
@@ -403,28 +403,28 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/allenk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/allenk/GeminiWatermarkTool"><b>allenk/GeminiWatermarkTool</b></a><br><sub>Offline Gemini image watermark restoration with reverse alpha blending. Native C++ GUI/CLI, batch processing, and optio…</sub></td>
-<td align="right"><b>3,149</b></td>
-<td align="right">271</td>
+<td align="right"><b>3,148</b></td>
+<td align="right">270</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/audreyt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/audreyt/ethercalc"><b>audreyt/ethercalc</b></a><br><sub>Web spreadsheet — no sign-up, no install.</sub></td>
-<td align="right"><b>3,071</b></td>
+<td align="right"><b>3,072</b></td>
 <td align="right">555</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/w181496.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/w181496/Web-CTF-Cheatsheet"><b>w181496/Web-CTF-Cheatsheet</b></a><br><sub>Web CTF CheatSheet 🐈</sub></td>
-<td align="right"><b>3,012</b></td>
+<td align="right"><b>3,013</b></td>
 <td align="right">572</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/pionxzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pionxzh/chatgpt-exporter"><b>pionxzh/chatgpt-exporter</b></a><br><sub>Export and Share your ChatGPT conversation history</sub></td>
-<td align="right"><b>3,000</b></td>
+<td align="right"><b>3,002</b></td>
 <td align="right">294</td>
 <td>TypeScript</td>
 </tr>
@@ -452,8 +452,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/hothero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hothero/awesome-rails-gem"><b>hothero/awesome-rails-gem</b></a><br><sub>A collection of awesome Ruby Gems for Rails development.</sub></td>
-<td align="right"><b>2,799</b></td>
-<td align="right">281</td>
+<td align="right"><b>2,798</b></td>
+<td align="right">282</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -466,21 +466,21 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Zero6992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zero6992/chatGPT-discord-bot"><b>Zero6992/chatGPT-discord-bot</b></a><br><sub>Integrate ChatGPT into your own discord bot</sub></td>
-<td align="right"><b>2,733</b></td>
+<td align="right"><b>2,734</b></td>
 <td align="right">689</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/chihming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chihming/awesome-network-embedding"><b>chihming/awesome-network-embedding</b></a><br><sub>A curated list of network embedding techniques.</sub></td>
-<td align="right"><b>2,631</b></td>
+<td align="right"><b>2,630</b></td>
 <td align="right">490</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/hoochanlon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hoochanlon/Free-NTFS-for-Mac"><b>hoochanlon/Free-NTFS-for-Mac</b></a><br><sub>Nigate: An open-source NTFS utility for Mac. It supports Apple Silicon Macs, providing full read-write access, mounting…</sub></td>
-<td align="right"><b>2,582</b></td>
+<td align="right"><b>2,583</b></td>
 <td align="right">179</td>
 <td>Swift</td>
 </tr>
@@ -488,13 +488,13 @@
 <td align="right">67</td>
 <td><img src="https://github.com/KohakuBlueleaf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KohakuBlueleaf/LyCORIS"><b>KohakuBlueleaf/LyCORIS</b></a><br><sub>Lora beYond Conventional methods, Other Rank adaptation Implementations for Stable diffusion.</sub></td>
 <td align="right"><b>2,543</b></td>
-<td align="right">192</td>
+<td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/free5gc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/free5gc/free5gc"><b>free5gc/free5gc</b></a><br><sub>Open source 5G core network based on 3GPP R17</sub></td>
-<td align="right"><b>2,392</b></td>
+<td align="right"><b>2,393</b></td>
 <td align="right">772</td>
 <td>Shell</td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/david942j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david942j/one_gadget"><b>david942j/one&#95;gadget</b></a><br><sub>The best tool for finding one gadget RCE in libc.so.6</sub></td>
 <td align="right"><b>2,376</b></td>
-<td align="right">151</td>
+<td align="right">149</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/shanliuling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanliuling/dsh-image-gen"><b>shanliuling/dsh-image-gen</b></a><br><sub>可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit &amp; compare image…</sub></td>
 <td align="right"><b>2,253</b></td>
-<td align="right">214</td>
+<td align="right">216</td>
 <td>TypeScript</td>
 </tr>
 <tr>

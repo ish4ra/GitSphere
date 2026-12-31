@@ -742,9 +742,9 @@
 | 108 | [Kamran Pulatov](https://github.com/WrldEngine) <sub>&#64;WrldEngine</sub> | **115** | 32 | <sub>Tashkent, Uzbekistan</sub> |
 | 109 | [Botir](https://github.com/Botir) <sub>&#64;Botir</sub> | **115** | 10 | <sub>Uzbekistan Tashkent</sub> |
 | 110 | [Elzodxon Sharofaddinov](https://github.com/elzodxon) <sub>&#64;elzodxon</sub> | **114** | 61 | <sub>Tashkent</sub> |
-| 111 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **114** | 6 | <sub>Uzbekistan</sub> |
-| 112 | [Azizbek Nayimov](https://github.com/nayimov717) <sub>&#64;nayimov717</sub> | **114** | 4 | <sub>Bukhara, Uzbekistan</sub> |
-| 113 | [Farrukh Mamatkhalilov](https://github.com/webstyle) <sub>&#64;webstyle</sub> | **113** | 110 | <sub>Tashkent, Uzbekistan</sub> |
+| 111 | [Azizbek Nayimov](https://github.com/nayimov717) <sub>&#64;nayimov717</sub> | **114** | 4 | <sub>Bukhara, Uzbekistan</sub> |
+| 112 | [Farrukh Mamatkhalilov](https://github.com/webstyle) <sub>&#64;webstyle</sub> | **113** | 110 | <sub>Tashkent, Uzbekistan</sub> |
+| 113 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **113** | 6 | <sub>Uzbekistan</sub> |
 | 114 | [Raheem](https://github.com/raheemadamboev) <sub>&#64;raheemadamboev</sub> | **112** | 296 | <sub>Tashkent</sub> |
 | 115 | [Dioo](https://github.com/dioo1505) <sub>&#64;dioo1505</sub> | **112** | 54 | <sub>Namangan, Uzbekistan</sub> |
 | 116 | [O&#39;tkirbek Sobirjonov](https://github.com/sodiqjonovich) <sub>&#64;sodiqjonovich</sub> | **112** | 46 | <sub>Tashkent, Uzbekistan</sub> |
@@ -963,7 +963,7 @@
 | 321 | [Shokh](https://github.com/incrediblesy) <sub>&#64;incrediblesy</sub> | **45** | 8 | <sub>Tashkent, Uzbekistan</sub> |
 | 322 | [Islom Sultonov](https://github.com/islom929) <sub>&#64;islom929</sub> | **45** | 6 | <sub>Tashkent, Uzbekistan</sub> |
 | 323 | [bekzod](https://github.com/bekzod) <sub>&#64;bekzod</sub> | **45** | 0 | <sub>tashkent</sub> |
-| 324 | [Jakhongir Ganiev](https://github.com/ganiyevuz) <sub>&#64;ganiyevuz</sub> | **44** | 106 | <sub>Uzbekistan, Tashkent</sub> |
+| 324 | [Jakhongir Ganiev](https://github.com/ganiyevuz) <sub>&#64;ganiyevuz</sub> | **44** | 109 | <sub>Uzbekistan, Tashkent</sub> |
 | 325 | [Alisher Ortiqov](https://github.com/mcpeblocker) <sub>&#64;mcpeblocker</sub> | **44** | 70 | <sub>Uzbekistan, Khorezm</sub> |
 | 326 | [Ibrohim Rasulov](https://github.com/IbrohimRasulov) <sub>&#64;IbrohimRasulov</sub> | **44** | 60 | <sub>Uzbekistan</sub> |
 | 327 | [Shohruh](https://github.com/abduakhatov) <sub>&#64;abduakhatov</sub> | **44** | 27 | <sub>Uzbekistan</sub> |

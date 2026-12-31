@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/BEPb"><b>BEPb/BEPb</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>3,266</b></td>
+<td align="right"><b>3,265</b></td>
 <td align="right">923</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/nillerusr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nillerusr/source-engine"><b>nillerusr/source-engine</b></a><br><sub>Modified source engine (2017) developed by valve and leaked in 2020. Not for commercial purporses</sub></td>
-<td align="right"><b>2,379</b></td>
+<td align="right"><b>2,381</b></td>
 <td align="right">475</td>
 <td>C++</td>
 </tr>
@@ -75,13 +75,13 @@
 <td align="right">8</td>
 <td><img src="https://github.com/ermig1979.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ermig1979/Simd"><b>ermig1979/Simd</b></a><br><sub>C++ image processing and machine learning library with using of SIMD: SSE, AVX, AVX-512, AMX for x86/x64, NEON, SVE for…</sub></td>
 <td align="right"><b>2,286</b></td>
-<td align="right">458</td>
+<td align="right">459</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/staniel359.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/staniel359/muffon"><b>staniel359/muffon</b></a><br><sub>Advanced multi-source music streaming + discovery client for desktop. Free, clean, no login, no ads.</sub></td>
-<td align="right"><b>2,282</b></td>
+<td align="right"><b>2,284</b></td>
 <td align="right">89</td>
 <td>Vue</td>
 </tr>
@@ -298,21 +298,21 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/Python-100-days"><b>BEPb/Python-100-days</b></a><br><sub>Изучи питон / python за 100 дней</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">62</td>
+<td align="right"><b>398</b></td>
+<td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/basiliscos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/basiliscos/cpp-rotor"><b>basiliscos/cpp-rotor</b></a><br><sub>Event loop friendly C++ actor micro-framework, supervisable</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/Briclyaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Briclyaz/NLSound"><b>Briclyaz/NLSound</b></a><br><sub>System-level Android audio enhancement module for Magisk, KernelSU &amp; APatch. Removes DSP limiters, unlocks 4Hz sub-bass…</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">10</td>
 <td>Shell</td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
+<td align="right"><b>330</b></td>
+<td align="right">46</td>
+<td>Assembly</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/yzh44yzh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yzh44yzh/practical_erlang"><b>yzh44yzh/practical&#95;erlang</b></a><br><sub>Курс обучения Эрланг</sub></td>
 <td align="right"><b>329</b></td>
 <td align="right">82</td>
 <td>Erlang</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/cyneprepou4uk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly"><b>cyneprepou4uk/NES-Games-Disassembly</b></a><br><sub>Source code of some NES games</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">46</td>
-<td>Assembly</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -750,8 +750,8 @@
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
 | 1C Enterprise | 1 | ▋ | 706 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
 | Vim Script | 1 | ▋ | 352 | #44 <a href="https://github.com/eugen0329/vim-esearch">eugen0329/vim-esearch</a> |
-| Assembly | 1 | ▋ | 329 | #46 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
-| Erlang | 1 | ▋ | 329 | #45 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |
+| Assembly | 1 | ▋ | 330 | #45 <a href="https://github.com/cyneprepou4uk/NES-Games-Disassembly">cyneprepou4uk/NES-Games-Disassembly</a> |
+| Erlang | 1 | ▋ | 329 | #46 <a href="https://github.com/yzh44yzh/practical_erlang">yzh44yzh/practical&#95;erlang</a> |
 | C | 1 | ▋ | 254 | #56 <a href="https://github.com/sybrexsys/VersyPDF">sybrexsys/VersyPDF</a> |
 | Pawn | 1 | ▋ | 249 | #58 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
 | Objective-C | 1 | ▋ | 242 | #61 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |

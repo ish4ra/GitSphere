@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;940k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;941k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IT.json">JSON</a>
 
 </div>
 
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ZiggyCreatures.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZiggyCreatures/FusionCache"><b>ZiggyCreatures/FusionCache</b></a><br><sub>FusionCache is an easy to use, fast and robust hybrid cache with advanced resiliency features.</sub></td>
-<td align="right"><b>3,983</b></td>
+<td align="right"><b>3,986</b></td>
 <td align="right">217</td>
 <td>C#</td>
 </tr>
@@ -606,15 +606,15 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/pichillilorenzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pichillilorenzo/flutter_inappwebview"><b>pichillilorenzo/flutter&#95;inappwebview</b></a><br><sub>A Flutter plugin that allows you to add an inline webview, to use a headless webview, and to open an in-app browser win…</sub></td>
-<td align="right"><b>3,801</b></td>
-<td align="right">2,191</td>
+<td align="right"><b>3,800</b></td>
+<td align="right">2,192</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/pcm-dpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pcm-dpc/COVID-19"><b>pcm-dpc/COVID-19</b></a><br><sub>COVID-19 Italia - Monitoraggio situazione</sub></td>
 <td align="right"><b>3,781</b></td>
-<td align="right">2,142</td>
+<td align="right">2,141</td>
 <td>—</td>
 </tr>
 <tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/danog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danog/MadelineProto"><b>danog/MadelineProto</b></a><br><sub>Async PHP client API for the telegram MTProto protocol</sub></td>
-<td align="right"><b>3,589</b></td>
+<td align="right"><b>3,591</b></td>
 <td align="right">953</td>
 <td>PHP</td>
 </tr>
@@ -662,8 +662,8 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/shmykelsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shmykelsa/AAAD"><b>shmykelsa/AAAD</b></a><br><sub>The original application for downloading and installing apps made specifically for Android Auto outside of Google Play…</sub></td>
-<td align="right"><b>3,421</b></td>
-<td align="right">374</td>
+<td align="right"><b>3,424</b></td>
+<td align="right">375</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -676,29 +676,29 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/pNre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pNre/ExSwift"><b>pNre/ExSwift</b></a> <sub>archived</sub><br><sub>A set of Swift extensions for standard types and classes.</sub></td>
-<td align="right"><b>3,335</b></td>
+<td align="right"><b>3,334</b></td>
 <td align="right">303</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/andreamazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreamazz/AMPopTip"><b>andreamazz/AMPopTip</b></a><br><sub>An animated popover that pops out a given frame, great for subtle UI tips and onboarding.</sub></td>
-<td align="right"><b>3,322</b></td>
-<td align="right">445</td>
+<td align="right"><b>3,321</b></td>
+<td align="right">444</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
-<td align="right"><b>3,294</b></td>
-<td align="right">488</td>
+<td align="right"><b>3,296</b></td>
+<td align="right">489</td>
 <td>Ruby</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/GuidoBartoli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuidoBartoli/sherloq"><b>GuidoBartoli/sherloq</b></a><br><sub>An open-source digital image forensic toolset</sub></td>
 <td align="right"><b>3,293</b></td>
-<td align="right">320</td>
+<td align="right">321</td>
 <td>Perl</td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/enzomanuelmangano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzomanuelmangano/demos"><b>enzomanuelmangano/demos</b></a><br><sub>100+ animations running on the GPU, built with Exact, Rust and WebGPU</sub></td>
-<td align="right"><b>3,280</b></td>
+<td align="right"><b>3,281</b></td>
 <td align="right">300</td>
 <td>Rust</td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/Djdefrag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Djdefrag/QualityScaler"><b>Djdefrag/QualityScaler</b></a><br><sub>QualityScaler - image/video AI upscaler app</sub></td>
 <td align="right"><b>3,280</b></td>
-<td align="right">265</td>
+<td align="right">266</td>
 <td>Python</td>
 </tr>
 </tbody>

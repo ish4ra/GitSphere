@@ -508,8 +508,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/lazycodex"><b>code-yeongyu/lazycodex</b></a><br><sub>The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion insi…</sub></td>
-<td align="right"><b>4,031</b></td>
-<td align="right">259</td>
+<td align="right"><b>4,034</b></td>
+<td align="right">260</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/andabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andabi/deep-voice-conversion"><b>andabi/deep-voice-conversion</b></a><br><sub>Deep neural networks for voice conversion (voice style transfer) in Tensorflow</sub></td>
+<td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/abtop"><b>graykode/abtop</b></a><br><sub>Like htop, but for AI coding agents. Monitor Claude Code &amp; Codex CLI sessions, tokens, context window, rate limits, and…</sub></td>
 <td align="right"><b>3,933</b></td>
-<td align="right">815</td>
-<td>Python</td>
+<td align="right">355</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/abtop"><b>graykode/abtop</b></a><br><sub>Like htop, but for AI coding agents. Monitor Claude Code &amp; Codex CLI sessions, tokens, context window, rate limits, and…</sub></td>
+<td><img src="https://github.com/andabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andabi/deep-voice-conversion"><b>andabi/deep-voice-conversion</b></a><br><sub>Deep neural networks for voice conversion (voice style transfer) in Tensorflow</sub></td>
 <td align="right"><b>3,932</b></td>
-<td align="right">355</td>
-<td>Rust</td>
+<td align="right">816</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -557,15 +557,15 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/orioncactus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orioncactus/pretendard"><b>orioncactus/pretendard</b></a><br><sub>어느 플랫폼에서든 사용할 수 있는 system-ui 대체 글꼴 &#124; A system-ui alternative font for all cross-platform</sub></td>
-<td align="right"><b>3,715</b></td>
-<td align="right">216</td>
+<td align="right"><b>3,714</b></td>
+<td align="right">217</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/ssut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssut/payload-dumper-go"><b>ssut/payload-dumper-go</b></a><br><sub>an android OTA payload dumper written in Go</sub></td>
-<td align="right"><b>3,708</b></td>
-<td align="right">303</td>
+<td align="right"><b>3,706</b></td>
+<td align="right">302</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/baeharam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baeharam/Must-Know-About-Frontend"><b>baeharam/Must-Know-About-Frontend</b></a><br><sub>:mortar&#95;board: 취준생이라면 알면 좋을 프론트엔드 관련 지식들</sub></td>
-<td align="right"><b>3,669</b></td>
+<td align="right"><b>3,670</b></td>
 <td align="right">570</td>
 <td>—</td>
 </tr>
@@ -586,27 +586,27 @@
 <td align="right">81</td>
 <td><img src="https://github.com/awesome-devblog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awesome-devblog/awesome-devblog"><b>awesome-devblog/awesome-devblog</b></a><br><sub>어썸데브블로그. 국내 개발/기술 블로그 모음(only 실명으로).</sub></td>
 <td align="right"><b>3,585</b></td>
-<td align="right">740</td>
+<td align="right">741</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/cruisediary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cruisediary/Pastel"><b>cruisediary/Pastel</b></a><br><sub>🎨 Gradient animation effect like Instagram</sub></td>
-<td align="right"><b>3,513</b></td>
-<td align="right">186</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><img src="https://github.com/vozlt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vozlt/nginx-module-vts"><b>vozlt/nginx-module-vts</b></a><br><sub>Nginx virtual host traffic status module</sub></td>
 <td align="right"><b>3,512</b></td>
 <td align="right">488</td>
 <td>C</td>
 </tr>
 <tr>
+<td align="right">83</td>
+<td><img src="https://github.com/cruisediary.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cruisediary/Pastel"><b>cruisediary/Pastel</b></a><br><sub>🎨 Gradient animation effect like Instagram</sub></td>
+<td align="right"><b>3,512</b></td>
+<td align="right">186</td>
+<td>Swift</td>
+</tr>
+<tr>
 <td align="right">84</td>
 <td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,431</b></td>
+<td align="right"><b>3,440</b></td>
 <td align="right">610</td>
 <td>TypeScript</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/deep-diver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deep-diver/LLM-As-Chatbot"><b>deep-diver/LLM-As-Chatbot</b></a><br><sub>LLM as a Chatbot Service</sub></td>
-<td align="right"><b>3,310</b></td>
+<td align="right"><b>3,311</b></td>
 <td align="right">372</td>
 <td>Python</td>
 </tr>
@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/minar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minar09/awesome-virtual-try-on"><b>minar09/awesome-virtual-try-on</b></a><br><sub>A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.</sub></td>
-<td align="right"><b>3,241</b></td>
-<td align="right">395</td>
+<td align="right"><b>3,242</b></td>
+<td align="right">396</td>
 <td>—</td>
 </tr>
 <tr>
@@ -668,23 +668,23 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
+<td align="right"><b>3,211</b></td>
+<td align="right">485</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
 <td align="right"><b>3,208</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
-<td align="right"><b>3,207</b></td>
-<td align="right">483</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
-<td align="right"><b>3,193</b></td>
-<td align="right">242</td>
+<td align="right"><b>3,195</b></td>
+<td align="right">244</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -697,28 +697,28 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/korean-law-mcp"><b>chrisryugj/korean-law-mcp</b></a><br><sub>⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 &#124; MCP serve…</sub></td>
-<td align="right"><b>3,101</b></td>
-<td align="right">620</td>
+<td align="right"><b>3,106</b></td>
+<td align="right">622</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
+<td><img src="https://github.com/mahlernim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahlernim/google-timeline-visualizer"><b>mahlernim/google-timeline-visualizer</b></a><br><sub>Visualize your year in travel using your Google Location History (Timeline) data</sub></td>
+<td align="right"><b>3,100</b></td>
+<td align="right">429</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/kewlbear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kewlbear/FFmpeg-iOS-build-script"><b>kewlbear/FFmpeg-iOS-build-script</b></a><br><sub>Shell scripts to build FFmpeg for iOS and tvOS</sub></td>
 <td align="right"><b>3,097</b></td>
 <td align="right">887</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/mahlernim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahlernim/google-timeline-visualizer"><b>mahlernim/google-timeline-visualizer</b></a><br><sub>Visualize your year in travel using your Google Location History (Timeline) data</sub></td>
-<td align="right"><b>3,093</b></td>
-<td align="right">425</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">100</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
-<td align="right"><b>3,077</b></td>
+<td align="right"><b>3,078</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | SCSS | 1 | ▎ | 6.0k | #47 <a href="https://github.com/black7375/Firefox-UI-Fix">black7375/Firefox-UI-Fix</a> |
 | Handlebars | 1 | ▎ | 5.6k | #49 <a href="https://github.com/yeun/open-color">yeun/open-color</a> |
 | Ruby | 1 | ▎ | 5.2k | #53 <a href="https://github.com/hahwul/WebHackersWeapons">hahwul/WebHackersWeapons</a> |
-| C | 1 | ▎ | 3.5k | #83 <a href="https://github.com/vozlt/nginx-module-vts">vozlt/nginx-module-vts</a> |
+| C | 1 | ▎ | 3.5k | #82 <a href="https://github.com/vozlt/nginx-module-vts">vozlt/nginx-module-vts</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,077 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,078 stars; 150 attributed candidates are tracked.
 - 124 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

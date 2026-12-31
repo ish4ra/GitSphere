@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/zakirkun"><img src="https://avatars.githubusercontent.com/u/61570975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakirkun"><b>Muhammad Zakir Ramadhan</b></a><br><sub>&#64;zakirkun</sub></td>
-<td align="right"><b>1,209</b></td>
+<td align="right"><b>1,210</b></td>
 <td align="right">840</td>
 <td><sub>Jakarta</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/raexera"><img src="https://avatars.githubusercontent.com/u/93292023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raexera"><b>Rayhan Kafi Pratama</b></a><br><sub>&#64;raexera</sub></td>
-<td align="right"><b>691</b></td>
+<td align="right"><b>692</b></td>
 <td align="right">25</td>
 <td><sub>Indonesia</sub></td>
 </tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Fariz Ramadhan](https://github.com/farizdotid) <sub>&#64;farizdotid</sub> | **598** | 117 | <sub>Purwakarta, West Java, Indonesi…</sub> |
-| 102 | [Yudhi Armyndharis](https://github.com/rmyndharis) <sub>&#64;rmyndharis</sub> | **586** | 20 | <sub>Batam, Indonesia</sub> |
+| 102 | [Yudhi Armyndharis](https://github.com/rmyndharis) <sub>&#64;rmyndharis</sub> | **587** | 20 | <sub>Batam, Indonesia</sub> |
 | 103 | [Ican Bachors](https://github.com/bachors) <sub>&#64;bachors</sub> | **580** | 168 | <sub>Garut</sub> |
 | 104 | [Lintang Wisesa](https://github.com/LintangWisesa) <sub>&#64;LintangWisesa</sub> | **578** | 217 | <sub>Jakarta, Indonesia</sub> |
 | 105 | [Ammar Faizi](https://github.com/ammarfaizi2) <sub>&#64;ammarfaizi2</sub> | **577** | 532 | <sub>Jakarta, Indonesia</sub> |
@@ -1512,19 +1512,19 @@
 | 854 | [Agus Cahyono](https://github.com/balitax) <sub>&#64;balitax</sub> | **133** | 451 | <sub>Lumajang, East Java, Indonesia</sub> |
 | 855 | [Reza Nur Rochmat](https://github.com/RezaNurRochmat13) <sub>&#64;RezaNurRochmat13</sub> | **133** | 222 | <sub>Yogyakarta</sub> |
 | 856 | [Adam Ramadhan](https://github.com/adamramadhan) <sub>&#64;adamramadhan</sub> | **133** | 99 | <sub>Indonesia</sub> |
-| 857 | [Muhammad Farid Zia](https://github.com/mfaridzia) <sub>&#64;mfaridzia</sub> | **133** | 93 | <sub>Lombok, Indonesia</sub> |
-| 858 | [Muh. Rahmatullah](https://github.com/muhrahmatullah) <sub>&#64;muhrahmatullah</sub> | **133** | 82 | <sub>Jakarta</sub> |
-| 859 | [Muktazam Hasbi Ashidiqi](https://github.com/reorr) <sub>&#64;reorr</sub> | **133** | 68 | <sub>Semarang, Indonesia</sub> |
-| 860 | [Wernayasa](https://github.com/wernayasa) <sub>&#64;wernayasa</sub> | **133** | 47 | <sub>Indonesia</sub> |
-| 861 | [Way U](https://github.com/wayosu) <sub>&#64;wayosu</sub> | **133** | 45 | <sub>Gorontalo, Indonesia</sub> |
-| 862 | [Fikri Suheri](https://github.com/fikrisuheri) <sub>&#64;fikrisuheri</sub> | **133** | 41 | <sub>Ciamis,Indonesia</sub> |
-| 863 | [Bambang Purnomosidi D. P.](https://github.com/bpdp) <sub>&#64;bpdp</sub> | **133** | 30 | <sub>Yogyakarta</sub> |
-| 864 | [Sirilius Kevin](https://github.com/sirilius) <sub>&#64;sirilius</sub> | **133** | 5 | <sub>Indonesia</sub> |
-| 865 | [RIzki Syaputra](https://github.com/rizkipm) <sub>&#64;rizkipm</sub> | **132** | 242 | <sub>Tangerang Selatan</sub> |
-| 866 | [Hafiz Ramadhan™](https://github.com/rmdhfz) <sub>&#64;rmdhfz</sub> | **132** | 225 | <sub>Bogor, Indonesia</sub> |
-| 867 | [Adhika Setya Pramudita](https://github.com/adhikasp) <sub>&#64;adhikasp</sub> | **132** | 204 | <sub>Jakarta</sub> |
-| 868 | [ZenalArifin](https://github.com/z3n70) <sub>&#64;z3n70</sub> | **132** | 97 | <sub>Indonesia</sub> |
-| 869 | [Zhinea](https://github.com/zhinea) <sub>&#64;zhinea</sub> | **132** | 97 | <sub>Indonesia</sub> |
+| 857 | [Zhinea](https://github.com/zhinea) <sub>&#64;zhinea</sub> | **133** | 97 | <sub>Indonesia</sub> |
+| 858 | [Muhammad Farid Zia](https://github.com/mfaridzia) <sub>&#64;mfaridzia</sub> | **133** | 93 | <sub>Lombok, Indonesia</sub> |
+| 859 | [Muh. Rahmatullah](https://github.com/muhrahmatullah) <sub>&#64;muhrahmatullah</sub> | **133** | 82 | <sub>Jakarta</sub> |
+| 860 | [Muktazam Hasbi Ashidiqi](https://github.com/reorr) <sub>&#64;reorr</sub> | **133** | 68 | <sub>Semarang, Indonesia</sub> |
+| 861 | [Wernayasa](https://github.com/wernayasa) <sub>&#64;wernayasa</sub> | **133** | 47 | <sub>Indonesia</sub> |
+| 862 | [Way U](https://github.com/wayosu) <sub>&#64;wayosu</sub> | **133** | 45 | <sub>Gorontalo, Indonesia</sub> |
+| 863 | [Fikri Suheri](https://github.com/fikrisuheri) <sub>&#64;fikrisuheri</sub> | **133** | 41 | <sub>Ciamis,Indonesia</sub> |
+| 864 | [Bambang Purnomosidi D. P.](https://github.com/bpdp) <sub>&#64;bpdp</sub> | **133** | 30 | <sub>Yogyakarta</sub> |
+| 865 | [Sirilius Kevin](https://github.com/sirilius) <sub>&#64;sirilius</sub> | **133** | 5 | <sub>Indonesia</sub> |
+| 866 | [RIzki Syaputra](https://github.com/rizkipm) <sub>&#64;rizkipm</sub> | **132** | 242 | <sub>Tangerang Selatan</sub> |
+| 867 | [Hafiz Ramadhan™](https://github.com/rmdhfz) <sub>&#64;rmdhfz</sub> | **132** | 225 | <sub>Bogor, Indonesia</sub> |
+| 868 | [Adhika Setya Pramudita](https://github.com/adhikasp) <sub>&#64;adhikasp</sub> | **132** | 204 | <sub>Jakarta</sub> |
+| 869 | [ZenalArifin](https://github.com/z3n70) <sub>&#64;z3n70</sub> | **132** | 97 | <sub>Indonesia</sub> |
 | 870 | [Randy Vianda Putra](https://github.com/randyviandaputra) <sub>&#64;randyviandaputra</sub> | **132** | 63 | <sub>Bandung, Indonesia</sub> |
 | 871 | [Jan Alonzo](https://github.com/jmalonzo) <sub>&#64;jmalonzo</sub> | **132** | 59 | <sub>Jakarta, Indonesia</sub> |
 | 872 | [Nurcholish Adam](https://github.com/NurcholishAdam) <sub>&#64;NurcholishAdam</sub> | **132** | 49 | <sub>Yogyakarta</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 120 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 120 followers.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

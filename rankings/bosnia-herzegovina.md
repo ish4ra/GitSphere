@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;60k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BA.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/elvirbrk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elvirbrk/NoteHighlight2016"><b>elvirbrk/NoteHighlight2016</b></a><br><sub>Source code syntax highlighting for OneNote 2016 and OneNote for O365 . NoteHighlight 2013 port for OneNote 2016 (32-bi…</sub></td>
-<td align="right"><b>3,930</b></td>
+<td align="right"><b>3,929</b></td>
 <td align="right">389</td>
 <td>C#</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/code-forge-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-forge-io/remix-hook-form"><b>code-forge-io/remix-hook-form</b></a><br><sub>Open source wrapper for react-hook-form aimed at Remix.run</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vatri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vatri/spring-rest-ecommerce"><b>vatri/spring-rest-ecommerce</b></a><br><sub>Java Spring Boot - Ecommerce REST API</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">177</td>
+<td align="right"><b>379</b></td>
+<td align="right">176</td>
 <td>Java</td>
 </tr>
 <tr>

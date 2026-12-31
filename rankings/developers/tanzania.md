@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Kalebu"><img src="https://avatars.githubusercontent.com/u/41791983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kalebu"><b>Jordan Kalebu</b></a><br><sub>&#64;Kalebu</sub></td>
-<td align="right"><b>966</b></td>
+<td align="right"><b>965</b></td>
 <td align="right">243</td>
 <td><sub>Dar es Salaam , Tanzania</sub></td>
 </tr>
@@ -780,8 +780,8 @@
 | 146 | [Tito Oscar Mwaisengela](https://github.com/tito-devsec) <sub>&#64;tito-devsec</sub> | **52** | 29 | <sub>Tanzania,dar es salaam</sub> |
 | 147 | [will john](https://github.com/bainari8136) <sub>&#64;bainari8136</sub> | **52** | 27 | <sub>Songwe, Tanzania</sub> |
 | 148 | [Abdulbasit Rubeya](https://github.com/ibnsultan) <sub>&#64;ibnsultan</sub> | **52** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
-| 149 | [Joctan](https://github.com/intuitiversHQ) <sub>&#64;intuitiversHQ</sub> | **51** | 5 | <sub>Tanzania</sub> |
-| 150 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **50** | 78 | <sub>Tanzania</sub> |
+| 149 | [Joseph Makwaya](https://github.com/astrojose) <sub>&#64;astrojose</sub> | **51** | 24 | <sub>Tanzania</sub> |
+| 150 | [Joctan](https://github.com/intuitiversHQ) <sub>&#64;intuitiversHQ</sub> | **51** | 5 | <sub>Tanzania</sub> |
 | 151 | [Abubakary Kowero](https://github.com/abuyako) <sub>&#64;abuyako</sub> | **50** | 63 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 152 | [Benedict Steven](https://github.com/bmsteven) <sub>&#64;bmsteven</sub> | **50** | 50 | <sub>Tanzania</sub> |
 | 153 | [Gloria Robinson](https://github.com/Gloria-Robinson) <sub>&#64;Gloria-Robinson</sub> | **50** | 27 | <sub>Tanzania</sub> |
@@ -1448,10 +1448,10 @@
 | 790 | [John Kilima](https://github.com/kilimaj) <sub>&#64;kilimaj</sub> | **10** | 30 | <sub>Tanzania</sub> |
 | 791 | [jemsi-442](https://github.com/jemsi-442) <sub>&#64;jemsi-442</sub> | **10** | 29 | <sub>Dar Es Salaam - Tanzania</sub> |
 | 792 | [Hemedi Mshamu Manyinja](https://github.com/hemmy6894) <sub>&#64;hemmy6894</sub> | **10** | 28 | <sub>Dar es Salaam</sub> |
-| 793 | [Johnson Johansen](https://github.com/joh-hansen) <sub>&#64;joh-hansen</sub> | **10** | 27 | <sub>Tanzania</sub> |
-| 794 | [EmmaChalz](https://github.com/Mkhgkk) <sub>&#64;Mkhgkk</sub> | **10** | 27 | <sub>Dar es salaam, Tanzania</sub> |
-| 795 | [Esther Elisha](https://github.com/3SSI3) <sub>&#64;3SSI3</sub> | **10** | 25 | <sub>Dar es Salaam, Tanzania</sub> |
-| 796 | [Joe D](https://github.com/Allen739) <sub>&#64;Allen739</sub> | **10** | 24 | <sub>Dar es Salaam</sub> |
+| 793 | [Joe D](https://github.com/Allen739) <sub>&#64;Allen739</sub> | **10** | 27 | <sub>Dar es Salaam</sub> |
+| 794 | [Johnson Johansen](https://github.com/joh-hansen) <sub>&#64;joh-hansen</sub> | **10** | 27 | <sub>Tanzania</sub> |
+| 795 | [EmmaChalz](https://github.com/Mkhgkk) <sub>&#64;Mkhgkk</sub> | **10** | 27 | <sub>Dar es salaam, Tanzania</sub> |
+| 796 | [Esther Elisha](https://github.com/3SSI3) <sub>&#64;3SSI3</sub> | **10** | 25 | <sub>Dar es Salaam, Tanzania</sub> |
 | 797 | [apox-rider](https://github.com/apox-rider) <sub>&#64;apox-rider</sub> | **10** | 24 | <sub>TANZANIA</sub> |
 | 798 | [Chedy Breezy](https://github.com/Big-pappi) <sub>&#64;Big-pappi</sub> | **10** | 22 | <sub>Tanzania</sub> |
 | 799 | [Shabo](https://github.com/ShaboDevOps) <sub>&#64;ShaboDevOps</sub> | **10** | 22 | <sub>Dar es Salaam, Tanzania</sub> |

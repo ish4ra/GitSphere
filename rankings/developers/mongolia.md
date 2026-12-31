@@ -1373,8 +1373,8 @@
 | 723 | [Bold-Erdene Purevsuren](https://github.com/BoldErdene1221) <sub>&#64;BoldErdene1221</sub> | **1** | 30 | <sub>Mongolia</sub> |
 | 724 | [jim parker](https://github.com/n1steka) <sub>&#64;n1steka</sub> | **1** | 29 | <sub>Ulaanbaatar</sub> |
 | 725 | [Лувсанням](https://github.com/iluvya-bb) <sub>&#64;iluvya-bb</sub> | **1** | 28 | <sub>Mongolia</sub> |
-| 726 | [Zorigdavaa](https://github.com/zorigdavaa) <sub>&#64;zorigdavaa</sub> | **1** | 28 | <sub>Mongolia</sub> |
-| 727 | [Gantulga](https://github.com/gangstarmn) <sub>&#64;gangstarmn</sub> | **1** | 27 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 726 | [Gantulga](https://github.com/gangstarmn) <sub>&#64;gangstarmn</sub> | **1** | 27 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 727 | [Zorigdavaa](https://github.com/zorigdavaa) <sub>&#64;zorigdavaa</sub> | **1** | 27 | <sub>Mongolia</sub> |
 | 728 | [Dashjamts](https://github.com/rei2232) <sub>&#64;rei2232</sub> | **1** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 729 | [Dulguun](https://github.com/dullee) <sub>&#64;dullee</sub> | **1** | 23 | <sub>Ulaanbaatar</sub> |
 | 730 | [Batlkhagva Battulga](https://github.com/imthewolverine) <sub>&#64;imthewolverine</sub> | **1** | 23 | <sub>Ulanbator, Mongolia</sub> |

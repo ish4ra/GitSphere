@@ -81,15 +81,15 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/parnurzeal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parnurzeal/gorequest"><b>parnurzeal/gorequest</b></a><br><sub>GoRequest -- Simplified HTTP client ( inspired by nodejs SuperAgent )</sub></td>
-<td align="right"><b>3,505</b></td>
+<td align="right"><b>3,503</b></td>
 <td align="right">415</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/plugin87.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plugin87/ux-ui-agent-skills"><b>plugin87/ux-ui-agent-skills</b></a><br><sub>Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 des…</sub></td>
-<td align="right"><b>3,382</b></td>
-<td align="right">331</td>
+<td align="right"><b>3,406</b></td>
+<td align="right">337</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/signintech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/signintech/gopdf"><b>signintech/gopdf</b></a><br><sub>A simple library for generating PDF written in Go lang</sub></td>
 <td align="right"><b>2,953</b></td>
-<td align="right">325</td>
+<td align="right">326</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/worawit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/worawit/blutter"><b>worawit/blutter</b></a><br><sub>Flutter Mobile Application Reverse Engineering Tool</sub></td>
-<td align="right"><b>2,905</b></td>
+<td align="right"><b>2,906</b></td>
 <td align="right">418</td>
 <td>C++</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/insthync.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/insthync/awesome-unity3d"><b>insthync/awesome-unity3d</b></a><br><sub>A categorized collection of awesome opensource unity3d repos</sub></td>
 <td align="right"><b>2,756</b></td>
-<td align="right">319</td>
+<td align="right">320</td>
 <td>—</td>
 </tr>
 <tr>
@@ -137,14 +137,14 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/os6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/os6/nospeaker"><b>os6/nospeaker</b></a><br><sub>make your macbook&#39;s trackpad talk using its haptic motor</sub></td>
-<td align="right"><b>2,590</b></td>
-<td align="right">158</td>
+<td align="right"><b>2,600</b></td>
+<td align="right">159</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/IlyaRice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IlyaRice/RAG-Challenge-2"><b>IlyaRice/RAG-Challenge-2</b></a><br><sub>Implementation of my RAG system that won all categories in Enterprise RAG Challenge 2</sub></td>
-<td align="right"><b>2,482</b></td>
+<td align="right"><b>2,481</b></td>
 <td align="right">498</td>
 <td>Python</td>
 </tr>
@@ -158,21 +158,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/zoonooz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zoonooz/ZFDragableModalTransition"><b>zoonooz/ZFDragableModalTransition</b></a><br><sub>Custom animation transition for present modal view controller</sub></td>
-<td align="right"><b>2,434</b></td>
+<td align="right"><b>2,433</b></td>
 <td align="right">297</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/lukechilds.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukechilds/zsh-nvm"><b>lukechilds/zsh-nvm</b></a><br><sub>Zsh plugin for installing, updating and loading nvm</sub></td>
-<td align="right"><b>2,418</b></td>
+<td align="right"><b>2,417</b></td>
 <td align="right">121</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/kittinan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kittinan/spotify-github-profile"><b>kittinan/spotify-github-profile</b></a><br><sub>Show your Spotify playing on your Github profile</sub></td>
-<td align="right"><b>2,305</b></td>
+<td align="right"><b>2,304</b></td>
 <td align="right">898</td>
 <td>Python</td>
 </tr>

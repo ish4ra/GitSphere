@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/CleoMenezesJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CleoMenezesJr/MosaicWM"><b>CleoMenezesJr/MosaicWM</b></a><br><sub>Rethinking window management for GNOME Shell</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">26</td>
+<td align="right"><b>465</b></td>
+<td align="right">28</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/slara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slara/generator-reveal"><b>slara/generator-reveal</b></a><br><sub>Yeoman generator for Reveal.js</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">49</td>
 <td>CoffeeScript</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/rhobuild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhobuild/runpool"><b>rhobuild/runpool</b></a><br><sub>Self-hosted GitHub Actions runners that scale on a single Docker host: a fresh runner for every job, without Kubernetes.</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/vcl-styles-utils"><b>RRUZ/vcl-styles-utils</b></a><br><sub>Extend and improve the Delphi VCL Styles</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">124</td>
-<td>Pascal</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><img src="https://github.com/aochagavia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aochagavia/rocket"><b>aochagavia/rocket</b></a><br><sub>A toy game in Rust, using ggez</sub></td>
 <td align="right"><b>365</b></td>
 <td align="right">31</td>
 <td>Rust</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/vcl-styles-utils"><b>RRUZ/vcl-styles-utils</b></a><br><sub>Extend and improve the Delphi VCL Styles</sub></td>
+<td align="right"><b>364</b></td>
+<td align="right">124</td>
+<td>Pascal</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -507,22 +507,22 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
+<td align="right"><b>355</b></td>
+<td align="right">62</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/oxfist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxfist/night-owl.nvim"><b>oxfist/night-owl.nvim</b></a><br><sub>🦉 🌌 Night Owl colorscheme implementation for Neovim with support for Treesitter and semantic tokens</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">32</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>351</b></td>
-<td align="right">61</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/vinavfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinavfx/ComfyUI-for-Nuke"><b>vinavfx/ComfyUI-for-Nuke</b></a><br><sub>API to be able to use ComfyUI nodes within nuke, only using the ComfyUI server</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>352</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/XIAO-ESP32S3-Sense"><b>Mjrovai/XIAO-ESP32S3-Sense</b></a><br><sub>Seeed Studio XIAO ESP32S3 Sense integrates a camera sensor, digital microphone, and SD card support. Combining embedded…</sub></td>
-<td align="right"><b>345</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">61</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><img src="https://github.com/coyarzun89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coyarzun89/FabTransitionActivity"><b>coyarzun89/FabTransitionActivity</b></a><br><sub>Example of fab animation</sub></td>
 <td align="right"><b>334</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -578,14 +578,14 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>1101 CLI commands. Multi-operator C2. 838 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + b…</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">67</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
@@ -751,9 +751,9 @@
 | GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #31 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |
 | PowerShell | 1 | ▋ | 592 | #42 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
-| CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
-| Lua | 1 | ▋ | 353 | #70 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
-| Dart | 1 | ▋ | 351 | #71 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| CoffeeScript | 1 | ▋ | 427 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
+| Dart | 1 | ▋ | 355 | #70 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Lua | 1 | ▋ | 353 | #71 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
 | Vue | 1 | ▋ | 343 | #75 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
 | Shell | 1 | ▋ | 292 | #87 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
 | TeX | 1 | ▋ | 272 | #96 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |

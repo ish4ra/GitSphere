@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/qdm12"><img src="https://avatars.githubusercontent.com/u/15654980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qdm12"><b>Quentin McGaw</b></a><br><sub>&#64;qdm12</sub></td>
-<td align="right"><b>862</b></td>
+<td align="right"><b>863</b></td>
 <td align="right">72</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/phcollignon"><img src="https://avatars.githubusercontent.com/u/7680604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phcollignon"><b>Philippe Collignon</b></a><br><sub>&#64;phcollignon</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">35</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -1430,7 +1430,7 @@
 | 772 | [Mohammed Adams](https://github.com/moadams847) <sub>&#64;moadams847</sub> | **7** | 82 | <sub>Esch, Luxembourg</sub> |
 | 773 | [Milos Ojdanic](https://github.com/Ojda22) <sub>&#64;Ojda22</sub> | **7** | 76 | <sub>Luxembourg City</sub> |
 | 774 | [Rickdana](https://github.com/rickdana) <sub>&#64;rickdana</sub> | **7** | 57 | <sub>Luxembourg</sub> |
-| 775 | [Thomas Defise](https://github.com/tdefise) <sub>&#64;tdefise</sub> | **7** | 56 | <sub>Luxembourg</sub> |
+| 775 | [Thomas Defise](https://github.com/tdefise) <sub>&#64;tdefise</sub> | **7** | 55 | <sub>Luxembourg</sub> |
 | 776 | [Mats Brorsson](https://github.com/matsbror) <sub>&#64;matsbror</sub> | **7** | 50 | <sub>Luxembourg</sub> |
 | 777 | [Timothée Oliger](https://github.com/toliger) <sub>&#64;toliger</sub> | **7** | 49 | <sub>Sanem</sub> |
 | 778 | [Dat Nguyen](https://github.com/DatDaiGia) <sub>&#64;DatDaiGia</sub> | **7** | 39 | <sub>Belval, Luxembourg</sub> |

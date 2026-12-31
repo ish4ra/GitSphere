@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/mobile-app"><b>seerr-team/mobile-app</b></a><br><sub>The mobile app for Seerr - An open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Z3d0X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Z3d0X/filament-fabricator"><b>Z3d0X/filament-fabricator</b></a><br><sub>Block-Based Page Builder Skeleton for your Filament Apps</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">70</td>
 <td>PHP</td>
 </tr>

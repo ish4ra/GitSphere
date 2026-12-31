@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/florianmattana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florianmattana/sass-king"><b>florianmattana/sass-king</b></a><br><sub>Reverse engineering NVIDIA SASS instruction dictionary, kernel audits and pattern recognition across GPU architectures.</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">20</td>
 <td>Cuda</td>
 </tr>
@@ -744,7 +744,7 @@
 | Swift | 2 | ▊ | 360 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | Ruby | 2 | ▊ | 138 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
 | GDScript | 2 | ▊ | 79 | #42 <a href="https://github.com/ericdsw/bullet_spawner_test">ericdsw/bullet&#95;spawner&#95;test</a> |
-| Cuda | 1 | ▍ | 367 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |
+| Cuda | 1 | ▍ | 368 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |
 | Perl | 1 | ▍ | 115 | #14 <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox">Digital-Naturalism-Laboratories/Mothbox</a> |
 | CMake | 1 | ▍ | 96 | #17 <a href="https://github.com/issaiass/realsense2_description">issaiass/realsense2&#95;description</a> |
 | Vue | 1 | ▍ | 75 | #22 <a href="https://github.com/Yizack/mappedlove">Yizack/mappedlove</a> |

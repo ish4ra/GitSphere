@@ -543,28 +543,28 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/mcuadros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcuadros/ofelia"><b>mcuadros/ofelia</b></a><br><sub>A docker job scheduler (aka. crontab for docker)</sub></td>
-<td align="right"><b>4,047</b></td>
+<td align="right"><b>4,048</b></td>
 <td align="right">215</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><img src="https://github.com/mysticaltech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysticaltech/terraform-hcloud-kube-hetzner"><b>mysticaltech/terraform-hcloud-kube-hetzner</b></a><br><sub>Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command!</sub></td>
-<td align="right"><b>3,951</b></td>
-<td align="right">554</td>
-<td>HCL</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><img src="https://github.com/gonzalezreal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gonzalezreal/swift-markdown-ui"><b>gonzalezreal/swift-markdown-ui</b></a><br><sub>Maintenance mode — new development in Textual: https://github.com/gonzalezreal/textual</sub></td>
 <td align="right"><b>3,950</b></td>
 <td align="right">558</td>
 <td>Swift</td>
 </tr>
 <tr>
+<td align="right">77</td>
+<td><img src="https://github.com/mysticaltech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysticaltech/terraform-hcloud-kube-hetzner"><b>mysticaltech/terraform-hcloud-kube-hetzner</b></a><br><sub>Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command!</sub></td>
+<td align="right"><b>3,950</b></td>
+<td align="right">553</td>
+<td>HCL</td>
+</tr>
+<tr>
 <td align="right">78</td>
 <td><img src="https://github.com/a0rtega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a0rtega/pafish"><b>a0rtega/pafish</b></a> <sub>archived</sub><br><sub>Pafish is a testing tool that uses different techniques to detect virtual machines and malware analysis environments in…</sub></td>
-<td align="right"><b>3,945</b></td>
+<td align="right"><b>3,944</b></td>
 <td align="right">501</td>
 <td>C</td>
 </tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/AtalayaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtalayaLabs/OxiCloud"><b>AtalayaLabs/OxiCloud</b></a><br><sub>☁️ Ultra-fast, secure &amp; lightweight self-hosted cloud storage — your files, photos, calendars &amp; contacts, all in one pl…</sub></td>
-<td align="right"><b>3,867</b></td>
-<td align="right">214</td>
+<td align="right"><b>3,870</b></td>
+<td align="right">217</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -599,14 +599,14 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/wesammustafa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wesammustafa/Claude-Code-Quest"><b>wesammustafa/Claude-Code-Quest</b></a><br><sub>Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact c…</sub></td>
-<td align="right"><b>3,790</b></td>
+<td align="right"><b>3,792</b></td>
 <td align="right">423</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/D3Ext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3Ext/aesthetic-wallpapers"><b>D3Ext/aesthetic-wallpapers</b></a><br><sub>An awesome collection of aesthetic wallpapers</sub></td>
-<td align="right"><b>3,769</b></td>
+<td align="right"><b>3,768</b></td>
 <td align="right">172</td>
 <td>—</td>
 </tr>
@@ -620,15 +620,15 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/ctubio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctubio/Krypto-trading-bot"><b>ctubio/Krypto-trading-bot</b></a><br><sub>Self-hosted crypto trading bot (automated high frequency market making) written in C++</sub></td>
-<td align="right"><b>3,742</b></td>
-<td align="right">821</td>
+<td align="right"><b>3,740</b></td>
+<td align="right">820</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/dreamingechoes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamingechoes/awesome-mental-health"><b>dreamingechoes/awesome-mental-health</b></a><br><sub>A curated list of awesome articles, websites and resources about mental health in the software industry.</sub></td>
-<td align="right"><b>3,708</b></td>
-<td align="right">228</td>
+<td align="right"><b>3,709</b></td>
+<td align="right">227</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -655,15 +655,15 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/mrcodedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrcodedev/frontend-developer-resources"><b>mrcodedev/frontend-developer-resources</b></a><br><sub>Recursos gratuitos para empezar a ser un Frontend Developer o ampliar conocimientos</sub></td>
-<td align="right"><b>3,526</b></td>
+<td align="right"><b>3,525</b></td>
 <td align="right">463</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/krakjoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krakjoe/pthreads"><b>krakjoe/pthreads</b></a> <sub>archived</sub><br><sub>Threading for PHP - Share Nothing, Do Everything :)</sub></td>
-<td align="right"><b>3,439</b></td>
-<td align="right">492</td>
+<td align="right"><b>3,438</b></td>
+<td align="right">491</td>
 <td>C</td>
 </tr>
 <tr>
@@ -689,29 +689,29 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/guillermolg00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillermolg00/morphicons"><b>guillermolg00/morphicons</b></a><br><sub>Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 K…</sub></td>
+<td align="right"><b>3,351</b></td>
+<td align="right">110</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/aleixrodriala.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aleixrodriala/wa-tunnel"><b>aleixrodriala/wa-tunnel</b></a><br><sub>Tunneling Internet traffic over Whatsapp</sub></td>
 <td align="right"><b>3,348</b></td>
 <td align="right">164</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/guillermolg00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillermolg00/morphicons"><b>guillermolg00/morphicons</b></a><br><sub>Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 K…</sub></td>
-<td align="right"><b>3,342</b></td>
-<td align="right">108</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">98</td>
 <td><img src="https://github.com/six2dez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/six2dez/OneListForAll"><b>six2dez/OneListForAll</b></a><br><sub>Rockyou for web fuzzing</sub></td>
-<td align="right"><b>3,319</b></td>
-<td align="right">543</td>
+<td align="right"><b>3,321</b></td>
+<td align="right">544</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/TheCruZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCruZ/kdmapper"><b>TheCruZ/kdmapper</b></a><br><sub>KDMapper is a simple tool that exploits iqvw64e.sys Intel driver to manually map non-signed drivers in memory</sub></td>
-<td align="right"><b>3,304</b></td>
+<td align="right"><b>3,306</b></td>
 <td align="right">703</td>
 <td>C++</td>
 </tr>
@@ -753,7 +753,7 @@
 | SCSS | 1 | ▌ | 6.5k | #39 <a href="https://github.com/keyvanakbary/learning-notes">keyvanakbary/learning-notes</a> |
 | Jinja | 1 | ▌ | 4.5k | #68 <a href="https://github.com/autobase-tech/autobase">autobase-tech/autobase</a> |
 | Markdown | 1 | ▌ | 4.3k | #72 <a href="https://github.com/rebelytics/one-skill-to-rule-them-all">rebelytics/one-skill-to-rule-them-all</a> |
-| HCL | 1 | ▌ | 4.0k | #76 <a href="https://github.com/mysticaltech/terraform-hcloud-kube-hetzner">mysticaltech/terraform-hcloud-kube-hetz…</a> |
+| HCL | 1 | ▌ | 4.0k | #77 <a href="https://github.com/mysticaltech/terraform-hcloud-kube-hetzner">mysticaltech/terraform-hcloud-kube-hetz…</a> |
 | Lua | 1 | ▌ | 3.4k | #94 <a href="https://github.com/pwntester/octo.nvim">pwntester/octo.nvim</a> |
 
 </details>

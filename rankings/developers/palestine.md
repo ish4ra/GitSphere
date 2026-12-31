@@ -851,7 +851,7 @@
 | 217 | [Ahmad Saleh](https://github.com/AhmadSaleh2001) <sub>&#64;AhmadSaleh2001</sub> | **33** | 22 | <sub>Palestine</sub> |
 | 218 | [Ahmed Qazzaz](https://github.com/ahmedQazzaz) <sub>&#64;ahmedQazzaz</sub> | **33** | 14 | <sub>Palestine-Gaza</sub> |
 | 219 | [Moumen Alisawe](https://github.com/muisawe) <sub>&#64;muisawe</sub> | **33** | 4 | <sub>palestine</sub> |
-| 220 | [Baraa RJ](https://github.com/Baraa-Rj) <sub>&#64;Baraa-Rj</sub> | **32** | 57 | <sub>Palestine</sub> |
+| 220 | [Baraa RJ](https://github.com/Baraa-Rj) <sub>&#64;Baraa-Rj</sub> | **32** | 63 | <sub>Palestine</sub> |
 | 221 | [Feras A. Abu Alkomboz](https://github.com/firasabualkomboz) <sub>&#64;firasabualkomboz</sub> | **32** | 56 | <sub>Palestine</sub> |
 | 222 | [Hadi Irshaid](https://github.com/Hadi87s) <sub>&#64;Hadi87s</sub> | **32** | 34 | <sub>Nablus</sub> |
 | 223 | [Husain Abugosh](https://github.com/HusenAbugosh) <sub>&#64;HusenAbugosh</sub> | **32** | 32 | <sub>Palestine</sub> |

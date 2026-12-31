@@ -801,14 +801,14 @@
 | 167 | [Joseph Balikuddembe](https://github.com/baliksjosay) <sub>&#64;baliksjosay</sub> | **52** | 54 | <sub>Kampala, uganda</sub> |
 | 168 | [Abdishakur Abdi Hassan](https://github.com/abdishakur700) <sub>&#64;abdishakur700</sub> | **52** | 20 | <sub>kampala</sub> |
 | 169 | [Mazin Ahmed Ibrahim](https://github.com/mazinahmed2010) <sub>&#64;mazinahmed2010</sub> | **52** | 20 | <sub>Uganda, kiryandongo</sub> |
-| 170 | [phillipahereza](https://github.com/phillipahereza) <sub>&#64;phillipahereza</sub> | **51** | 50 | <sub>Kampala</sub> |
-| 171 | [Leader Ruvuna](https://github.com/leaderruvuna) <sub>&#64;leaderruvuna</sub> | **51** | 10 | <sub>kampala</sub> |
-| 172 | [Ambrose Alanda](https://github.com/Aurits) <sub>&#64;Aurits</sub> | **51** | 4 | <sub>Kampala, Uganda</sub> |
-| 173 | [Peter Bukama Mulinzi](https://github.com/pbmulinzi) <sub>&#64;pbmulinzi</sub> | **51** | 2 | <sub>Kampala Uganda</sub> |
-| 174 | [emmilly immaculate](https://github.com/maqamylee0) <sub>&#64;maqamylee0</sub> | **50** | 202 | <sub>Uganda</sub> |
-| 175 | [Oluka Denis](https://github.com/OlukaDenis) <sub>&#64;OlukaDenis</sub> | **50** | 168 | <sub>Uganda</sub> |
-| 176 | [Eng. Atwijukire](https://github.com/eng-atwijukire) <sub>&#64;eng-atwijukire</sub> | **50** | 131 | <sub>Kampala, Uganda</sub> |
-| 177 | [Onyancha Chrispinus](https://github.com/MrOnyancha) <sub>&#64;MrOnyancha</sub> | **50** | 124 | <sub>Uganda</sub> |
+| 170 | [Onyancha Chrispinus](https://github.com/MrOnyancha) <sub>&#64;MrOnyancha</sub> | **51** | 124 | <sub>Uganda</sub> |
+| 171 | [phillipahereza](https://github.com/phillipahereza) <sub>&#64;phillipahereza</sub> | **51** | 50 | <sub>Kampala</sub> |
+| 172 | [Leader Ruvuna](https://github.com/leaderruvuna) <sub>&#64;leaderruvuna</sub> | **51** | 10 | <sub>kampala</sub> |
+| 173 | [Ambrose Alanda](https://github.com/Aurits) <sub>&#64;Aurits</sub> | **51** | 4 | <sub>Kampala, Uganda</sub> |
+| 174 | [Peter Bukama Mulinzi](https://github.com/pbmulinzi) <sub>&#64;pbmulinzi</sub> | **51** | 2 | <sub>Kampala Uganda</sub> |
+| 175 | [emmilly immaculate](https://github.com/maqamylee0) <sub>&#64;maqamylee0</sub> | **50** | 202 | <sub>Uganda</sub> |
+| 176 | [Oluka Denis](https://github.com/OlukaDenis) <sub>&#64;OlukaDenis</sub> | **50** | 168 | <sub>Uganda</sub> |
+| 177 | [Eng. Atwijukire](https://github.com/eng-atwijukire) <sub>&#64;eng-atwijukire</sub> | **50** | 131 | <sub>Kampala, Uganda</sub> |
 | 178 | [Abdi Moha](https://github.com/Abdi-Moha) <sub>&#64;Abdi-Moha</sub> | **50** | 100 | <sub>Kampala, Uganda</sub> |
 | 179 | [Nicodemus Ojwee](https://github.com/ojaynico) <sub>&#64;ojaynico</sub> | **50** | 84 | <sub>Uganda Kampala</sub> |
 | 180 | [Geofrey Isiagi - Full-stack Web / Cloud…](https://github.com/isiagi) <sub>&#64;isiagi</sub> | **49** | 232 | <sub>Kampala Uganda</sub> |

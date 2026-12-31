@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟢 678</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟢 677</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1249,9 +1249,9 @@
 | 599 | [Esmail Abumahlola](https://github.com/ESMAILMH) <sub>&#64;ESMAILMH</sub> | **1** | 16 | <sub>Tripoli, Libya</sub> |
 | 600 | [Maram Manita](https://github.com/maram-manita) <sub>&#64;maram-manita</sub> | **1** | 16 | <sub>Libya</sub> |
 | 601 | [Abdussalam Khasheba](https://github.com/Abdu5Hussein) <sub>&#64;Abdu5Hussein</sub> | **1** | 15 | <sub>Tripoli, Libya</sub> |
-| 602 | [Adel Alawami](https://github.com/Adel1Alawami) <sub>&#64;Adel1Alawami</sub> | **1** | 14 | <sub>Libya</sub> |
-| 603 | [Mohamed Ali Abohsan](https://github.com/DevMohamedAli) <sub>&#64;DevMohamedAli</sub> | **1** | 14 | <sub>Libya</sub> |
-| 604 | [Hamida Dribika](https://github.com/Hamidadribika) <sub>&#64;Hamidadribika</sub> | **1** | 14 | <sub>Libya</sub> |
+| 602 | [Hamida Dribika](https://github.com/Hamidadribika) <sub>&#64;Hamidadribika</sub> | **1** | 15 | <sub>Libya</sub> |
+| 603 | [Adel Alawami](https://github.com/Adel1Alawami) <sub>&#64;Adel1Alawami</sub> | **1** | 14 | <sub>Libya</sub> |
+| 604 | [Mohamed Ali Abohsan](https://github.com/DevMohamedAli) <sub>&#64;DevMohamedAli</sub> | **1** | 14 | <sub>Libya</sub> |
 | 605 | [Taha Alhajni](https://github.com/Taha969) <sub>&#64;Taha969</sub> | **1** | 14 | <sub>Libya</sub> |
 | 606 | [Younis Muhammed](https://github.com/younisbosefi) <sub>&#64;younisbosefi</sub> | **1** | 14 | <sub>Tripoli, Libya</sub> |
 | 607 | [reyad muhammad alssyed](https://github.com/ReyadAlssayed) <sub>&#64;ReyadAlssayed</sub> | **1** | 13 | <sub>Zliten, Libya</sub> |

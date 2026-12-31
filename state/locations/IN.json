@@ -6,9 +6,9 @@
 "terms": {"count":184,"fingerprint":"184:66951962"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"India","kind":"users","queue":[{"metric":[26,26],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[24,25],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:18:33.678Z","stats":{"splits":50,"leaves":48,"pages":435}},
+"active": {"term":"India","kind":"users","queue":[{"metric":[25,25],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[24,24],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:18:33.678Z","stats":{"splits":51,"leaves":49,"pages":440}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":485,"pages":435,"accounts":20277},
+"stats": {"requests":491,"pages":440,"accounts":20507},
 "updatedAt": "2026-12-12T18:18:33.678Z"
 }

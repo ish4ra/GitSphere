@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/FirebasePushNotificationPlugin"><b>CrossGeeks/FirebasePushNotificationPlugin</b></a><br><sub>Firebase Push Notification Plugin for Xamarin iOS and Android</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">170</td>
 <td>C#</td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/dualra1n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dualra1n/dualra1n"><b>dualra1n/dualra1n</b></a> <sub>archived</sub><br><sub>Dualboot ios 15 and 14 iDevices to 15-13.6</sub></td>
-<td align="right"><b>298</b></td>
-<td align="right">43</td>
+<td align="right"><b>299</b></td>
+<td align="right">44</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Vue | 3 | ▊ | 946 | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
 | Go | 3 | ▊ | 912 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
 | No language detected | 3 | ▊ | 260 | #38 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
-| Shell | 2 | ▌ | 673 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
+| Shell | 2 | ▌ | 674 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
 | Dart | 2 | ▌ | 187 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
 | HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |

@@ -95,15 +95,15 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/marian2js.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marian2js/opengoat"><b>marian2js/opengoat</b></a><br><sub>Build organizations of OpenClaw agents that coordinate work across Codex, Claude Code, Cursor, OpenCode, and more 🐐 🐐…</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/crabnebula-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crabnebula-dev/devtools"><b>crabnebula-dev/devtools</b></a><br><sub>Inspect and Debug your Tauri applications in style 💃</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">16</td>
+<td align="right"><b>434</b></td>
+<td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/nevillegrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nevillegrech/gigahorse-toolchain"><b>nevillegrech/gigahorse-toolchain</b></a><br><sub>A binary lifter and analysis framework for Ethereum smart contracts</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">81</td>
 <td>HTML</td>
 </tr>

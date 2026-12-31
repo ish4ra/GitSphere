@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/devxoul"><img src="https://avatars.githubusercontent.com/u/931655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devxoul"><b>Neo Jeon</b></a><br><sub>&#64;devxoul</sub></td>
-<td align="right"><b>4,042</b></td>
+<td align="right"><b>4,043</b></td>
 <td align="right">242</td>
 <td><sub>Seoul, Korea</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/deep-diver"><img src="https://avatars.githubusercontent.com/u/26025527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deep-diver"><b>Chansung Park</b></a><br><sub>&#64;deep-diver</sub></td>
-<td align="right"><b>1,584</b></td>
+<td align="right"><b>1,583</b></td>
 <td align="right">267</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/kewlbear"><img src="https://avatars.githubusercontent.com/u/1168866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kewlbear"><b>Changbeom Ahn</b></a><br><sub>&#64;kewlbear</sub></td>
-<td align="right"><b>1,001</b></td>
+<td align="right"><b>1,000</b></td>
 <td align="right">78</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -852,7 +852,7 @@
 | 218 | [SungHyun Kim](https://github.com/witch-factory) <sub>&#64;witch-factory</sub> | **391** | 58 | <sub>Seoul, South Korea</sub> |
 | 219 | [Seo Sanghyeon](https://github.com/sanxiyn) <sub>&#64;sanxiyn</sub> | **388** | 75 | <sub>Seoul, South Korea</sub> |
 | 220 | [YoungJoong Kim](https://github.com/revsic) <sub>&#64;revsic</sub> | **388** | 48 | <sub>Seoul, Republic of Korea</sub> |
-| 221 | [Jinwoo Kim](https://github.com/pookjw) <sub>&#64;pookjw</sub> | **384** | 261 | <sub>Seoul, Republic of Korea</sub> |
+| 221 | [Jinwoo Kim](https://github.com/pookjw) <sub>&#64;pookjw</sub> | **385** | 261 | <sub>Seoul, Republic of Korea</sub> |
 | 222 | [YouJin Jung](https://github.com/jung-youjin) <sub>&#64;jung-youjin</sub> | **384** | 96 | <sub>Seoul, Korea</sub> |
 | 223 | [hojun.lee](https://github.com/paullabkorea) <sub>&#64;paullabkorea</sub> | **383** | 52 | <sub>jeju</sub> |
 | 224 | [Joohong Lee](https://github.com/roomylee) <sub>&#64;roomylee</sub> | **383** | 25 | <sub>Seoul, South Korea</sub> |
@@ -1163,9 +1163,9 @@
 | 513 | [Yun](https://github.com/HaD0Yun) <sub>&#64;HaD0Yun</sub> | **223** | 38 | <sub>Seoul, South Korea</sub> |
 | 514 | [textcube](https://github.com/textcube) <sub>&#64;textcube</sub> | **223** | 22 | <sub>Seoul, Korea</sub> |
 | 515 | [Huiwon.](https://github.com/hu1won) <sub>&#64;hu1won</sub> | **222** | 18 | <sub>Seoul, Republic of Korea</sub> |
-| 516 | [JANG KI-YOUNG](https://github.com/thomasJang) <sub>&#64;thomasJang</sub> | **221** | 169 | <sub>SEOUL</sub> |
-| 517 | [MyungJin Ko](https://github.com/rayleighko) <sub>&#64;rayleighko</sub> | **221** | 27 | <sub>Seoul, South Korea</sub> |
-| 518 | [Kil Hyung-jin](https://github.com/orioncactus) <sub>&#64;orioncactus</sub> | **221** | 3 | <sub>Seoul, Korea</sub> |
+| 516 | [Kil Hyung-jin](https://github.com/orioncactus) <sub>&#64;orioncactus</sub> | **222** | 3 | <sub>Seoul, Korea</sub> |
+| 517 | [JANG KI-YOUNG](https://github.com/thomasJang) <sub>&#64;thomasJang</sub> | **221** | 169 | <sub>SEOUL</sub> |
+| 518 | [MyungJin Ko](https://github.com/rayleighko) <sub>&#64;rayleighko</sub> | **221** | 27 | <sub>Seoul, South Korea</sub> |
 | 519 | [dongsam](https://github.com/dongsam) <sub>&#64;dongsam</sub> | **220** | 98 | <sub>South Korea</sub> |
 | 520 | [KyungEun](https://github.com/orioonyx) <sub>&#64;orioonyx</sub> | **220** | 40 | <sub>Seoul, Korea</sub> |
 | 521 | [Seong Joon Oh](https://github.com/coallaoh) <sub>&#64;coallaoh</sub> | **219** | 89 | <sub>Seoul</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,465 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

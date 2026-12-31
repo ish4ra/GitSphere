@@ -744,69 +744,69 @@
 | 110 | [Simon Pierre SAGNO](https://github.com/spierre08) <sub>&#64;spierre08</sub> | **2** | 14 | <sub>Conakry, Republic of Guinea</sub> |
 | 111 | [Aliou Ba](https://github.com/Nimba-Algo-Trading) <sub>&#64;Nimba-Algo-Trading</sub> | **2** | 13 | <sub>Conakry</sub> |
 | 112 | [ABDOULAYE BADEMBA SOW](https://github.com/sowabcode) <sub>&#64;sowabcode</sub> | **2** | 13 | <sub>Conakry</sub> |
-| 113 | [Ibrahima Dalein Diallo](https://github.com/ibrahim-dalein1003) <sub>&#64;ibrahim-dalein1003</sub> | **2** | 12 | <sub>Guinée-Conakry</sub> |
-| 114 | [Allip Lamah](https://github.com/lamahallip) <sub>&#64;lamahallip</sub> | **2** | 12 | <sub>Guinea - Conakry</sub> |
-| 115 | [SAYON](https://github.com/csvikrame) <sub>&#64;csvikrame</sub> | **2** | 11 | <sub>Conakry</sub> |
-| 116 | [Alphonse N&#39;wocé Loua](https://github.com/innovsolution-global) <sub>&#64;innovsolution-global</sub> | **2** | 10 | <sub>Conakry</sub> |
-| 117 | [Elie Monvieu Camara](https://github.com/RSDevelopper) <sub>&#64;RSDevelopper</sub> | **2** | 9 | <sub>Guinee Conakry</sub> |
-| 118 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **2** | 8 | <sub>Guinea conakry</sub> |
-| 119 | [Manké KANTE](https://github.com/manke012) <sub>&#64;manke012</sub> | **2** | 8 | <sub>CONAKRY</sub> |
-| 120 | [Paul Fata](https://github.com/PaulFata) <sub>&#64;PaulFata</sub> | **2** | 8 | <sub>Conakry</sub> |
-| 121 | [Ernest Cece Peguita](https://github.com/Peguitha90) <sub>&#64;Peguitha90</sub> | **2** | 8 | <sub>Guinea</sub> |
-| 122 | [Mamadou Dian Sow](https://github.com/Diansow) <sub>&#64;Diansow</sub> | **2** | 6 | <sub>Conakry</sub> |
-| 123 | [ISSIAGA CONDE](https://github.com/ISSIAGA-CONDE224) <sub>&#64;ISSIAGA-CONDE224</sub> | **2** | 6 | <sub>GUINEA CONAKRY</sub> |
-| 124 | [DANA](https://github.com/NDONGANDEME) <sub>&#64;NDONGANDEME</sub> | **2** | 6 | <sub>Djibloho-EQUATORIAL GUINEA</sub> |
-| 125 | [Samaké DELAMOU](https://github.com/Delamou1234) <sub>&#64;Delamou1234</sub> | **2** | 5 | <sub>Conakry</sub> |
-| 126 | [Nema-Tech](https://github.com/nema-tech) <sub>&#64;nema-tech</sub> | **2** | 5 | <sub>Conakry</sub> |
-| 127 | [Christine Gnama Sakouvogui](https://github.com/SakouvoguiChristineGnama) <sub>&#64;SakouvoguiChristineGnama</sub> | **2** | 5 | <sub>Conakry Tombolia</sub> |
-| 128 | [Aboubacar](https://github.com/aboubacarmlatamou) <sub>&#64;aboubacarmlatamou</sub> | **2** | 4 | <sub>conakry</sub> |
-| 129 | [Antoine Tokpa Lamah](https://github.com/Antoine1002) <sub>&#64;Antoine1002</sub> | **2** | 4 | <sub>Conakry Guinee</sub> |
-| 130 | [Souleymane Sy](https://github.com/KRAaToS) <sub>&#64;KRAaToS</sub> | **2** | 4 | <sub>Guinea / Conakry</sub> |
-| 131 | [SACKO](https://github.com/sacko22) <sub>&#64;sacko22</sub> | **2** | 4 | <sub>Guinea, Conakry</sub> |
-| 132 | [Zoa Pierre DRAMOU](https://github.com/ZoaPierre) <sub>&#64;ZoaPierre</sub> | **2** | 4 | <sub>Kamsar, Boké/Rép. Guinée, Conak…</sub> |
-| 133 | [Thierno Diallo](https://github.com/diallo-source) <sub>&#64;diallo-source</sub> | **2** | 3 | <sub>Guinea</sub> |
-| 134 | [Alphadio kouyate](https://github.com/Farough06) <sub>&#64;Farough06</sub> | **2** | 3 | <sub>Guinea-Conakry</sub> |
-| 135 | [MANKE KANTE](https://github.com/mankekante) <sub>&#64;mankekante</sub> | **2** | 3 | <sub>Conakry</sub> |
-| 136 | [Amadou Sidy BAH](https://github.com/amadousidy9) <sub>&#64;amadousidy9</sub> | **2** | 2 | <sub>Conakry</sub> |
-| 137 | [FARIDI HOUMADI](https://github.com/FaridiHoumadi) <sub>&#64;FaridiHoumadi</sub> | **2** | 2 | <sub>Guinee Conakry</sub> |
-| 138 | [Jean Gustave DELAMOU](https://github.com/gustavodelamou) <sub>&#64;gustavodelamou</sub> | **2** | 2 | <sub>Conakry</sub> |
-| 139 | [EcoVigil](https://github.com/Mansadiallo) <sub>&#64;Mansadiallo</sub> | **2** | 2 | <sub>Conakry</sub> |
-| 140 | [Abdoul Anzize Ibrahim](https://github.com/abdoul232) <sub>&#64;abdoul232</sub> | **2** | 1 | <sub>Conakry</sub> |
-| 141 | [Abdou Lejani](https://github.com/AbdoulejaniElanrif) <sub>&#64;AbdoulejaniElanrif</sub> | **2** | 1 | <sub>Conakry Guinee</sub> |
-| 142 | [Alimou](https://github.com/alimoubah) <sub>&#64;alimoubah</sub> | **2** | 1 | <sub>Conakry</sub> |
-| 143 | [anzex](https://github.com/anzebrown) <sub>&#64;anzebrown</sub> | **2** | 1 | <sub>ecuatorial guinea</sub> |
-| 144 | [Mamadou Bailo DIALLO](https://github.com/bailodalabagn) <sub>&#64;bailodalabagn</sub> | **2** | 1 | <sub>Conakry</sub> |
-| 145 | [Dhoiffir Ben Kalled](https://github.com/bkalled) <sub>&#64;bkalled</sub> | **2** | 1 | <sub>Conakry</sub> |
-| 146 | [Salia Camara](https://github.com/csdevlover) <sub>&#64;csdevlover</sub> | **2** | 1 | <sub>Guinea-Conakry</sub> |
-| 147 | [Mamoudou DANSO](https://github.com/ibncellou) <sub>&#64;ibncellou</sub> | **2** | 1 | <sub>conakry</sub> |
-| 148 | [Mohamed](https://github.com/M-TOURE-12) <sub>&#64;M-TOURE-12</sub> | **2** | 1 | <sub>Conakry</sub> |
-| 149 | [Magassdev](https://github.com/Magassdev) <sub>&#64;Magassdev</sub> | **2** | 1 | <sub>Conakry</sub> |
-| 150 | [Mamadi Cissé](https://github.com/mamadicisse) <sub>&#64;mamadicisse</sub> | **2** | 1 | <sub>Conakry</sub> |
-| 151 | [Mariama Galle Bah](https://github.com/MariamaGalle) <sub>&#64;MariamaGalle</sub> | **2** | 1 | <sub>Guinée, Conakry</sub> |
-| 152 | [Ousmane Tafsir Diallo](https://github.com/ousmanetafsirdiallo) <sub>&#64;ousmanetafsirdiallo</sub> | **2** | 1 | <sub>Guinea</sub> |
-| 153 | [Barry Abdoul Hakim](https://github.com/Barry-Abdoul-Hakim) <sub>&#64;Barry-Abdoul-Hakim</sub> | **2** | 0 | <sub>Conakry, Guinée</sub> |
-| 154 | [Mahmoud Danso](https://github.com/Danso88) <sub>&#64;Danso88</sub> | **2** | 0 | <sub>Conakry-Guinée</sub> |
-| 155 | [Djiba KABA](https://github.com/dkabaub) <sub>&#64;dkabaub</sub> | **2** | 0 | <sub>Guinea</sub> |
-| 156 | [Abdoulatif S. SOOBA](https://github.com/abdoullatif) <sub>&#64;abdoullatif</sub> | **1** | 107 | <sub>Africa/Guinee</sub> |
-| 157 | [Fatoumata Binta Diallo](https://github.com/FatoumataBinta99) <sub>&#64;FatoumataBinta99</sub> | **1** | 28 | <sub>guinee</sub> |
-| 158 | [BekoSagno](https://github.com/BekoSagno) <sub>&#64;BekoSagno</sub> | **1** | 26 | <sub>Conakry</sub> |
-| 159 | [Mamadou Lamarana Diallo](https://github.com/lamarana55) <sub>&#64;lamarana55</sub> | **1** | 26 | <sub>Guinea</sub> |
-| 160 | [Thierno souleymane Diallo](https://github.com/thiernomoudou) <sub>&#64;thiernomoudou</sub> | **1** | 25 | <sub>Guinea</sub> |
-| 161 | [Balde](https://github.com/Kaderbalde) <sub>&#64;Kaderbalde</sub> | **1** | 20 | <sub>Conakry</sub> |
-| 162 | [hguru](https://github.com/hguru) <sub>&#64;hguru</sub> | **1** | 19 | <sub>Guinea</sub> |
-| 163 | [ALPHA OUSMANE DIALLO](https://github.com/TIPIAIM) <sub>&#64;TIPIAIM</sub> | **1** | 19 | <sub>Guinée conakry</sub> |
-| 164 | [mabuntus](https://github.com/mabuntus) <sub>&#64;mabuntus</sub> | **1** | 18 | <sub>Guinea</sub> |
-| 165 | [Mamady Kadiatou Kande](https://github.com/Momory08) <sub>&#64;Momory08</sub> | **1** | 18 | <sub>Conakry</sub> |
-| 166 | [Alhousseny Bangoura](https://github.com/AlhsGdev) <sub>&#64;AlhsGdev</sub> | **1** | 17 | <sub>Guinée, Conakry</sub> |
-| 167 | [Mamadou Bah](https://github.com/Bahbank) <sub>&#64;Bahbank</sub> | **1** | 17 | <sub>Guinea, Conakry</sub> |
-| 168 | [Bailo Conde](https://github.com/bailoCondeGn224) <sub>&#64;bailoCondeGn224</sub> | **1** | 17 | <sub>Guinée conakry</sub> |
-| 169 | [Yaboigui](https://github.com/YabGui224) <sub>&#64;YabGui224</sub> | **1** | 17 | <sub>Guinee/Conakry</sub> |
-| 170 | [Maxime KPOGHOMOU](https://github.com/MaximeKPOGHOMOU) <sub>&#64;MaximeKPOGHOMOU</sub> | **1** | 16 | <sub>Guinee</sub> |
-| 171 | [Mamadou KABA](https://github.com/kaba2005) <sub>&#64;kaba2005</sub> | **1** | 15 | <sub>Conakry Ratoma</sub> |
-| 172 | [Amadou Diallo](https://github.com/amadoudllo) <sub>&#64;amadoudllo</sub> | **1** | 14 | <sub>Guinée, Conakry</sub> |
-| 173 | [MAMADY CHEICK SOUARE](https://github.com/mamadycheicksouare) <sub>&#64;mamadycheicksouare</sub> | **1** | 14 | <sub>Conakry</sub> |
-| 174 | [Daniel Lelano](https://github.com/daniel65684) <sub>&#64;daniel65684</sub> | **1** | 13 | <sub>Guinée-Conakry</sub> |
-| 175 | [Mamadou Oury Baldé](https://github.com/Hayy-Balde) <sub>&#64;Hayy-Balde</sub> | **1** | 12 | <sub>Guinea</sub> |
+| 113 | [Allip Lamah](https://github.com/lamahallip) <sub>&#64;lamahallip</sub> | **2** | 12 | <sub>Guinea - Conakry</sub> |
+| 114 | [SAYON](https://github.com/csvikrame) <sub>&#64;csvikrame</sub> | **2** | 11 | <sub>Conakry</sub> |
+| 115 | [Alphonse N&#39;wocé Loua](https://github.com/innovsolution-global) <sub>&#64;innovsolution-global</sub> | **2** | 10 | <sub>Conakry</sub> |
+| 116 | [Elie Monvieu Camara](https://github.com/RSDevelopper) <sub>&#64;RSDevelopper</sub> | **2** | 9 | <sub>Guinee Conakry</sub> |
+| 117 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **2** | 8 | <sub>Guinea conakry</sub> |
+| 118 | [Manké KANTE](https://github.com/manke012) <sub>&#64;manke012</sub> | **2** | 8 | <sub>CONAKRY</sub> |
+| 119 | [Paul Fata](https://github.com/PaulFata) <sub>&#64;PaulFata</sub> | **2** | 8 | <sub>Conakry</sub> |
+| 120 | [Ernest Cece Peguita](https://github.com/Peguitha90) <sub>&#64;Peguitha90</sub> | **2** | 8 | <sub>Guinea</sub> |
+| 121 | [Mamadou Dian Sow](https://github.com/Diansow) <sub>&#64;Diansow</sub> | **2** | 6 | <sub>Conakry</sub> |
+| 122 | [ISSIAGA CONDE](https://github.com/ISSIAGA-CONDE224) <sub>&#64;ISSIAGA-CONDE224</sub> | **2** | 6 | <sub>GUINEA CONAKRY</sub> |
+| 123 | [DANA](https://github.com/NDONGANDEME) <sub>&#64;NDONGANDEME</sub> | **2** | 6 | <sub>Djibloho-EQUATORIAL GUINEA</sub> |
+| 124 | [Samaké DELAMOU](https://github.com/Delamou1234) <sub>&#64;Delamou1234</sub> | **2** | 5 | <sub>Conakry</sub> |
+| 125 | [Nema-Tech](https://github.com/nema-tech) <sub>&#64;nema-tech</sub> | **2** | 5 | <sub>Conakry</sub> |
+| 126 | [Christine Gnama Sakouvogui](https://github.com/SakouvoguiChristineGnama) <sub>&#64;SakouvoguiChristineGnama</sub> | **2** | 5 | <sub>Conakry Tombolia</sub> |
+| 127 | [Aboubacar](https://github.com/aboubacarmlatamou) <sub>&#64;aboubacarmlatamou</sub> | **2** | 4 | <sub>conakry</sub> |
+| 128 | [Antoine Tokpa Lamah](https://github.com/Antoine1002) <sub>&#64;Antoine1002</sub> | **2** | 4 | <sub>Conakry Guinee</sub> |
+| 129 | [Souleymane Sy](https://github.com/KRAaToS) <sub>&#64;KRAaToS</sub> | **2** | 4 | <sub>Guinea / Conakry</sub> |
+| 130 | [SACKO](https://github.com/sacko22) <sub>&#64;sacko22</sub> | **2** | 4 | <sub>Guinea, Conakry</sub> |
+| 131 | [Zoa Pierre DRAMOU](https://github.com/ZoaPierre) <sub>&#64;ZoaPierre</sub> | **2** | 4 | <sub>Kamsar, Boké/Rép. Guinée, Conak…</sub> |
+| 132 | [Thierno Diallo](https://github.com/diallo-source) <sub>&#64;diallo-source</sub> | **2** | 3 | <sub>Guinea</sub> |
+| 133 | [Alphadio kouyate](https://github.com/Farough06) <sub>&#64;Farough06</sub> | **2** | 3 | <sub>Guinea-Conakry</sub> |
+| 134 | [MANKE KANTE](https://github.com/mankekante) <sub>&#64;mankekante</sub> | **2** | 3 | <sub>Conakry</sub> |
+| 135 | [Amadou Sidy BAH](https://github.com/amadousidy9) <sub>&#64;amadousidy9</sub> | **2** | 2 | <sub>Conakry</sub> |
+| 136 | [FARIDI HOUMADI](https://github.com/FaridiHoumadi) <sub>&#64;FaridiHoumadi</sub> | **2** | 2 | <sub>Guinee Conakry</sub> |
+| 137 | [Jean Gustave DELAMOU](https://github.com/gustavodelamou) <sub>&#64;gustavodelamou</sub> | **2** | 2 | <sub>Conakry</sub> |
+| 138 | [EcoVigil](https://github.com/Mansadiallo) <sub>&#64;Mansadiallo</sub> | **2** | 2 | <sub>Conakry</sub> |
+| 139 | [Abdoul Anzize Ibrahim](https://github.com/abdoul232) <sub>&#64;abdoul232</sub> | **2** | 1 | <sub>Conakry</sub> |
+| 140 | [Abdou Lejani](https://github.com/AbdoulejaniElanrif) <sub>&#64;AbdoulejaniElanrif</sub> | **2** | 1 | <sub>Conakry Guinee</sub> |
+| 141 | [Alimou](https://github.com/alimoubah) <sub>&#64;alimoubah</sub> | **2** | 1 | <sub>Conakry</sub> |
+| 142 | [anzex](https://github.com/anzebrown) <sub>&#64;anzebrown</sub> | **2** | 1 | <sub>ecuatorial guinea</sub> |
+| 143 | [Mamadou Bailo DIALLO](https://github.com/bailodalabagn) <sub>&#64;bailodalabagn</sub> | **2** | 1 | <sub>Conakry</sub> |
+| 144 | [Dhoiffir Ben Kalled](https://github.com/bkalled) <sub>&#64;bkalled</sub> | **2** | 1 | <sub>Conakry</sub> |
+| 145 | [Salia Camara](https://github.com/csdevlover) <sub>&#64;csdevlover</sub> | **2** | 1 | <sub>Guinea-Conakry</sub> |
+| 146 | [Mamoudou DANSO](https://github.com/ibncellou) <sub>&#64;ibncellou</sub> | **2** | 1 | <sub>conakry</sub> |
+| 147 | [Mohamed](https://github.com/M-TOURE-12) <sub>&#64;M-TOURE-12</sub> | **2** | 1 | <sub>Conakry</sub> |
+| 148 | [Magassdev](https://github.com/Magassdev) <sub>&#64;Magassdev</sub> | **2** | 1 | <sub>Conakry</sub> |
+| 149 | [Mamadi Cissé](https://github.com/mamadicisse) <sub>&#64;mamadicisse</sub> | **2** | 1 | <sub>Conakry</sub> |
+| 150 | [Mariama Galle Bah](https://github.com/MariamaGalle) <sub>&#64;MariamaGalle</sub> | **2** | 1 | <sub>Guinée, Conakry</sub> |
+| 151 | [Ousmane Tafsir Diallo](https://github.com/ousmanetafsirdiallo) <sub>&#64;ousmanetafsirdiallo</sub> | **2** | 1 | <sub>Guinea</sub> |
+| 152 | [Barry Abdoul Hakim](https://github.com/Barry-Abdoul-Hakim) <sub>&#64;Barry-Abdoul-Hakim</sub> | **2** | 0 | <sub>Conakry, Guinée</sub> |
+| 153 | [Mahmoud Danso](https://github.com/Danso88) <sub>&#64;Danso88</sub> | **2** | 0 | <sub>Conakry-Guinée</sub> |
+| 154 | [Djiba KABA](https://github.com/dkabaub) <sub>&#64;dkabaub</sub> | **2** | 0 | <sub>Guinea</sub> |
+| 155 | [Abdoulatif S. SOOBA](https://github.com/abdoullatif) <sub>&#64;abdoullatif</sub> | **1** | 107 | <sub>Africa/Guinee</sub> |
+| 156 | [Fatoumata Binta Diallo](https://github.com/FatoumataBinta99) <sub>&#64;FatoumataBinta99</sub> | **1** | 28 | <sub>guinee</sub> |
+| 157 | [BekoSagno](https://github.com/BekoSagno) <sub>&#64;BekoSagno</sub> | **1** | 26 | <sub>Conakry</sub> |
+| 158 | [Mamadou Lamarana Diallo](https://github.com/lamarana55) <sub>&#64;lamarana55</sub> | **1** | 26 | <sub>Guinea</sub> |
+| 159 | [Thierno souleymane Diallo](https://github.com/thiernomoudou) <sub>&#64;thiernomoudou</sub> | **1** | 25 | <sub>Guinea</sub> |
+| 160 | [Balde](https://github.com/Kaderbalde) <sub>&#64;Kaderbalde</sub> | **1** | 20 | <sub>Conakry</sub> |
+| 161 | [hguru](https://github.com/hguru) <sub>&#64;hguru</sub> | **1** | 19 | <sub>Guinea</sub> |
+| 162 | [ALPHA OUSMANE DIALLO](https://github.com/TIPIAIM) <sub>&#64;TIPIAIM</sub> | **1** | 19 | <sub>Guinée conakry</sub> |
+| 163 | [mabuntus](https://github.com/mabuntus) <sub>&#64;mabuntus</sub> | **1** | 18 | <sub>Guinea</sub> |
+| 164 | [Mamady Kadiatou Kande](https://github.com/Momory08) <sub>&#64;Momory08</sub> | **1** | 18 | <sub>Conakry</sub> |
+| 165 | [Alhousseny Bangoura](https://github.com/AlhsGdev) <sub>&#64;AlhsGdev</sub> | **1** | 17 | <sub>Guinée, Conakry</sub> |
+| 166 | [Mamadou Bah](https://github.com/Bahbank) <sub>&#64;Bahbank</sub> | **1** | 17 | <sub>Guinea, Conakry</sub> |
+| 167 | [Bailo Conde](https://github.com/bailoCondeGn224) <sub>&#64;bailoCondeGn224</sub> | **1** | 17 | <sub>Guinée conakry</sub> |
+| 168 | [Yaboigui](https://github.com/YabGui224) <sub>&#64;YabGui224</sub> | **1** | 17 | <sub>Guinee/Conakry</sub> |
+| 169 | [Maxime KPOGHOMOU](https://github.com/MaximeKPOGHOMOU) <sub>&#64;MaximeKPOGHOMOU</sub> | **1** | 16 | <sub>Guinee</sub> |
+| 170 | [Mamadou KABA](https://github.com/kaba2005) <sub>&#64;kaba2005</sub> | **1** | 15 | <sub>Conakry Ratoma</sub> |
+| 171 | [Amadou Diallo](https://github.com/amadoudllo) <sub>&#64;amadoudllo</sub> | **1** | 14 | <sub>Guinée, Conakry</sub> |
+| 172 | [MAMADY CHEICK SOUARE](https://github.com/mamadycheicksouare) <sub>&#64;mamadycheicksouare</sub> | **1** | 14 | <sub>Conakry</sub> |
+| 173 | [Daniel Lelano](https://github.com/daniel65684) <sub>&#64;daniel65684</sub> | **1** | 13 | <sub>Guinée-Conakry</sub> |
+| 174 | [Mamadou Oury Baldé](https://github.com/Hayy-Balde) <sub>&#64;Hayy-Balde</sub> | **1** | 12 | <sub>Guinea</sub> |
+| 175 | [Ibrahima Dalein Diallo](https://github.com/ibrahim-dalein1003) <sub>&#64;ibrahim-dalein1003</sub> | **1** | 12 | <sub>Guinée-Conakry</sub> |
 | 176 | [Mouctar](https://github.com/dmmouctar) <sub>&#64;dmmouctar</sub> | **1** | 11 | <sub>Guinée, Conakry</sub> |
 | 177 | [Diallo Mamadou](https://github.com/Mamadou-2) <sub>&#64;Mamadou-2</sub> | **1** | 11 | <sub>Conakry</sub> |
 | 178 | [&#64;MFoula&#95;LY](https://github.com/pathtoscience) <sub>&#64;pathtoscience</sub> | **1** | 11 | <sub>Guinea</sub> |
@@ -1195,7 +1195,7 @@
 | Port Moresby Papua New Guinea | 8 | ▍ | #58 <a href="https://github.com/gideonzozingao">&#64;gideonzozingao</a> |
 | Guinee Conakry | 7 | ▎ | #93 <a href="https://github.com/sekoucamara">&#64;sekoucamara</a> |
 | Guinée-Conakry | 5 | ▎ | #68 <a href="https://github.com/sbskalan">&#64;sbskalan</a> |
-| Guinea-Conakry | 5 | ▎ | #134 <a href="https://github.com/Farough06">&#64;Farough06</a> |
+| Guinea-Conakry | 5 | ▎ | #133 <a href="https://github.com/Farough06">&#64;Farough06</a> |
 | Guinee-conakry | 3 | ▏ | #75 <a href="https://github.com/Jeanos2004">&#64;Jeanos2004</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

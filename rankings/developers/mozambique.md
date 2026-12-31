@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DandelionSprout"><img src="https://avatars.githubusercontent.com/u/22780683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DandelionSprout"><b>Imre Eilertsen</b></a><br><sub>&#64;DandelionSprout</sub></td>
-<td align="right"><b>459</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">226</td>
 <td><sub>A chair.</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/luisjeremias"><img src="https://avatars.githubusercontent.com/u/67968674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisjeremias"><b>Luis Geremias</b></a><br><sub>&#64;luisjeremias</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">39</td>
 <td><sub>Mozambique</sub></td>
 </tr>
@@ -1378,8 +1378,8 @@
 | 728 | [Abiner Maleiane Jr](https://github.com/abinermaleianejr) <sub>&#64;abinermaleianejr</sub> | **3** | 33 | <sub>Maputo</sub> |
 | 729 | [Armando Monjane](https://github.com/armando-monjane) <sub>&#64;armando-monjane</sub> | **3** | 27 | <sub>Maputo, Mozambique</sub> |
 | 730 | [Yuvi Matique](https://github.com/YMatique) <sub>&#64;YMatique</sub> | **3** | 27 | <sub>Beira, Moçambique</sub> |
-| 731 | [Cairo sergio](https://github.com/CairoSergio) <sub>&#64;CairoSergio</sub> | **3** | 25 | <sub>Moçambique</sub> |
-| 732 | [Manuel Auriix](https://github.com/manuelaurix) <sub>&#64;manuelaurix</sub> | **3** | 23 | <sub>Mozambique</sub> |
+| 731 | [Manuel Auriix](https://github.com/manuelaurix) <sub>&#64;manuelaurix</sub> | **3** | 26 | <sub>Mozambique</sub> |
+| 732 | [Cairo sergio](https://github.com/CairoSergio) <sub>&#64;CairoSergio</sub> | **3** | 25 | <sub>Moçambique</sub> |
 | 733 | [Feliciano Manguele](https://github.com/FelicianoManguele) <sub>&#64;FelicianoManguele</sub> | **3** | 22 | <sub>Mozambique</sub> |
 | 734 | [Felício](https://github.com/feliciodeangela) <sub>&#64;feliciodeangela</sub> | **3** | 22 | <sub>Maputo, Mozambique</sub> |
 | 735 | [Yuran Stefan Magodine](https://github.com/YuranStephan) <sub>&#64;YuranStephan</sub> | **3** | 21 | <sub>Mozambique</sub> |

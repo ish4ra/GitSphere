@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TJ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/VolleyVision"><b>shukkkur/VolleyVision</b></a><br><sub>Applying Deep Learning Approaches to Volleyball Data</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 15 | ████████ | 158 | #7 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| Python | 13 | ██████▉ | 488 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| Python | 13 | ██████▉ | 489 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | Go | 12 | ██████▍ | 180 | #3 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | Jupyter Notebook | 11 | █████▉ | 96 | #32 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
 | C# | 11 | █████▉ | 86 | #26 <a href="https://github.com/MirolimMajidov/Jobs">MirolimMajidov/Jobs</a> |

@@ -152,14 +152,14 @@
 <td align="right">19</td>
 <td><img src="https://github.com/arainho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arainho/awesome-api-security"><b>arainho/awesome-api-security</b></a> <sub>archived</sub><br><sub>A collection of awesome API Security tools and resources. The focus goes to open-source tools and resources that benefi…</sub></td>
 <td align="right"><b>3,867</b></td>
-<td align="right">663</td>
+<td align="right">662</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/chatgpt-telegram"><b>m1guelpf/chatgpt-telegram</b></a><br><sub>Run your own GPTChat Telegram bot, with a single command!</sub></td>
 <td align="right"><b>3,866</b></td>
-<td align="right">531</td>
+<td align="right">530</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -173,14 +173,14 @@
 <td align="right">22</td>
 <td><img src="https://github.com/maciejhirsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maciejhirsz/logos"><b>maciejhirsz/logos</b></a><br><sub>Create ridiculously fast Lexers</sub></td>
 <td align="right"><b>3,611</b></td>
-<td align="right">173</td>
+<td align="right">174</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-node-bootcamp"><b>jonasschmedtmann/complete-node-bootcamp</b></a><br><sub>Starter files, final projects and FAQ for my Complete Node.js Bootcamp</sub></td>
-<td align="right"><b>3,578</b></td>
-<td align="right">3,854</td>
+<td align="right"><b>3,577</b></td>
+<td align="right">3,853</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/react-force-graph"><b>vasturiano/react-force-graph</b></a><br><sub>React component for 2D, 3D, VR and AR force directed graphs</sub></td>
-<td align="right"><b>3,407</b></td>
+<td align="right"><b>3,409</b></td>
 <td align="right">357</td>
 <td>HTML</td>
 </tr>
@@ -207,14 +207,14 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/globe.gl"><b>vasturiano/globe.gl</b></a><br><sub>UI component for Globe Data Visualization using ThreeJS/WebGL</sub></td>
-<td align="right"><b>3,283</b></td>
-<td align="right">440</td>
+<td align="right"><b>3,285</b></td>
+<td align="right">439</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/alixaxel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alixaxel/chrome-aws-lambda"><b>alixaxel/chrome-aws-lambda</b></a><br><sub>Chromium Binary for AWS Lambda and Google Cloud Functions</sub></td>
-<td align="right"><b>3,275</b></td>
+<td align="right"><b>3,276</b></td>
 <td align="right">291</td>
 <td>TypeScript</td>
 </tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/html-css-course"><b>jonasschmedtmann/html-css-course</b></a><br><sub>Starter files, final projects, and FAQ for my HTML + CSS course</sub></td>
-<td align="right"><b>3,081</b></td>
-<td align="right">2,330</td>
+<td align="right"><b>3,082</b></td>
+<td align="right">2,329</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/nunocoracao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunocoracao/blowfish"><b>nunocoracao/blowfish</b></a><br><sub>Personal Website &amp; Blog Theme for Hugo</sub></td>
 <td align="right"><b>2,973</b></td>
-<td align="right">762</td>
+<td align="right">763</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/learn-tdd"><b>dwyl/learn-tdd</b></a><br><sub>:white&#95;check&#95;mark: A brief introduction to Test Driven Development (TDD) in JavaScript (Complete Beginner&#39;s Step-by-Ste…</sub></td>
-<td align="right"><b>2,777</b></td>
+<td align="right"><b>2,776</b></td>
 <td align="right">337</td>
 <td>JavaScript</td>
 </tr>
@@ -313,14 +313,14 @@
 <td align="right">42</td>
 <td><img src="https://github.com/satazor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/satazor/js-spark-md5"><b>satazor/js-spark-md5</b></a><br><sub>Lightning fast normal and incremental md5 for javascript</sub></td>
 <td align="right"><b>2,606</b></td>
-<td align="right">449</td>
+<td align="right">448</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/joaotavora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joaotavora/eglot"><b>joaotavora/eglot</b></a><br><sub>A client for Language Server Protocol servers</sub></td>
 <td align="right"><b>2,577</b></td>
-<td align="right">212</td>
+<td align="right">211</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -340,14 +340,14 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/endurain-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/endurain-project/endurain"><b>endurain-project/endurain</b></a><br><sub>Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting envi…</sub></td>
-<td align="right"><b>2,501</b></td>
+<td align="right"><b>2,505</b></td>
 <td align="right">173</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/pakerwreah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pakerwreah/Calendr"><b>pakerwreah/Calendr</b></a><br><sub>Menu bar calendar for macOS - MVVM &#124; RxSwift &#124; AppKit &#124; SwiftUI</sub></td>
-<td align="right"><b>2,496</b></td>
+<td align="right"><b>2,495</b></td>
 <td align="right">109</td>
 <td>Swift</td>
 </tr>
@@ -382,15 +382,15 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/m1guelpf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1guelpf/auto-subtitle"><b>m1guelpf/auto-subtitle</b></a><br><sub>Automatically generate and overlay subtitles for any video.</sub></td>
-<td align="right"><b>2,305</b></td>
+<td align="right"><b>2,304</b></td>
 <td align="right">370</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/tentone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tentone/nunuStudio"><b>tentone/nunuStudio</b></a><br><sub>Web powered cross-platform 3D, WebXR game engine.</sub></td>
-<td align="right"><b>2,247</b></td>
-<td align="right">344</td>
+<td align="right"><b>2,249</b></td>
+<td align="right">345</td>
 <td>JavaScript</td>
 </tr>
 <tr>

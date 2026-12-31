@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;671 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;674 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GQ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ntu-aris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntu-aris/MMAUD"><b>ntu-aris/MMAUD</b></a><br><sub>&#91;ICRA-2024&#93; MMAUD: A comprehensive multi-modal anti-UAV dataset for modern miniature drone threats</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>307</b></td>
 <td align="right">30</td>
 <td>SCSS</td>
 </tr>
@@ -479,248 +479,248 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/alterte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alterte/Praxis"><b>alterte/Praxis</b></a><br><sub>Servicio local para encontrar profesionales, habla, negocia y acuerda cita desde la app, el solo viene y trabaja, no ha…</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/anicetondong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anicetondong/Calculadora-tarea"><b>anicetondong/Calculadora-tarea</b></a><br><sub>“Gestor de tareas simple en Python para añadir, completar y listar tareas.”</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/anicetondong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anicetondong/mi-primer-juegomat"><b>anicetondong/mi-primer-juegomat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/anicetondong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anicetondong/Mi-web"><b>anicetondong/Mi-web</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/arifbhuiyan82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifbhuiyan82/A1-Prediction-with-Back-Propagation-and-Linear-Regression"><b>arifbhuiyan82/A1-Prediction-with-Back-Propagation-and-Linear-Regression</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/arifbhuiyan82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifbhuiyan82/A4-Optimization-with-Genetic-Algorithms"><b>arifbhuiyan82/A4-Optimization-with-Genetic-Algorithms</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/arifbhuiyan82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifbhuiyan82/Classification-with-SVM-BP-and-MLR"><b>arifbhuiyan82/Classification-with-SVM-BP-and-MLR</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/arifbhuiyan82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifbhuiyan82/Optimization-with-Genetic-Algorithms"><b>arifbhuiyan82/Optimization-with-Genetic-Algorithms</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/arifbhuiyan82.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifbhuiyan82/Unsupervised-learning-with-PCA-t-SNE-k-means-AHC-and-SOM"><b>arifbhuiyan82/Unsupervised-learning-with-PCA-t-SNE-k-means-AHC-and-SOM</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Astuto02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Astuto02/menu_manila"><b>Astuto02/menu&#95;manila</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Astuto02.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Astuto02/sev_prestamos"><b>Astuto02/sev&#95;prestamos</b></a><br><sub>un pequeño sistema de prestamos de microbank</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/ci-cd-final-project"><b>barsie/ci-cd-final-project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/devops-capstone-project"><b>barsie/devops-capstone-project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/jounalying_in_programming"><b>barsie/jounalying&#95;in&#95;programming</b></a><br><sub>This repository contain all my learning demos from different programming languages, libraries and frameworks.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/journey-in-programming"><b>barsie/journey-in-programming</b></a><br><sub>A repository that contains all my learing path: technologies, projects, and learning modules. Accessible to everyone.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/login-template"><b>barsie/login-template</b></a><br><sub>login template with HTML, CSS and JS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/mongo-data-engineering"><b>barsie/mongo-data-engineering</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/safegurading-africa"><b>barsie/safegurading-africa</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/barsie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barsie/tdd-bdd-final-project"><b>barsie/tdd-bdd-final-project</b></a><br><sub>Final Project for the IBM introduction to TDD on Coursera</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/belsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belsa/boogie"><b>belsa/boogie</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/belsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/belsa/GITHUB-TEST"><b>belsa/GITHUB-TEST</b></a><br><sub>GITHUB DESKTOP DEMO</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/binmrsnowman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binmrsnowman/binmrsnowman"><b>binmrsnowman/binmrsnowman</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/100vecesguinea"><b>Calbert-72-Git/100vecesguinea</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/asesoriaeje"><b>Calbert-72-Git/asesoriaeje</b></a><br><sub>web de asesoria eje de Angel Kila</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/Calbert-72-Git"><b>Calbert-72-Git/Calbert-72-Git</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/G-NOB2"><b>Calbert-72-Git/G-NOB2</b></a><br><sub>Nuevo repositorio de G-NOB versión 2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/GnobWeb2"><b>Calbert-72-Git/GnobWeb2</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/LEAISMA"><b>Calbert-72-Git/LEAISMA</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/malabocar"><b>Calbert-72-Git/malabocar</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/MalaboCar_Oficial_V1.1"><b>Calbert-72-Git/MalaboCar&#95;Oficial&#95;V1.1</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/malabocar-php-v3"><b>Calbert-72-Git/malabocar-php-v3</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/malabocarv4.1"><b>Calbert-72-Git/malabocarv4.1</b></a><br><sub>Versión V4 del sitio web de Malabo Car</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Calbert-72-Git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Calbert-72-Git/Mi-Porfolio-2"><b>Calbert-72-Git/Mi-Porfolio-2</b></a><br><sub>Mi portafolio de presentación de mi historial académico y profesional.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/carlota-raquel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlota-raquel/CARLOTA-RAQUEL-NCHAMA"><b>carlota-raquel/CARLOTA-RAQUEL-NCHAMA</b></a><br><sub>Estudiante de Ingenieria de Informatica</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/carlota-raquel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlota-raquel/microservicios-tutorial"><b>carlota-raquel/microservicios-tutorial</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/cdoaweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cdoaweb/audio-accesible"><b>cdoaweb/audio-accesible</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -735,18 +735,18 @@
 | No language detected | 18 | ████████ | 5 | #10 <a href="https://github.com/alexis-ngoyi/alexis-ngoyi">alexis-ngoyi/alexis-ngoyi</a> |
 | Python | 17 | ███████▌ | 8 | #4 <a href="https://github.com/seamuddin/pydator">seamuddin/pydator</a> |
 | TypeScript | 14 | ██████▎ | 8 | #6 <a href="https://github.com/alexis-ngoyi/linkih-app">alexis-ngoyi/linkih-app</a> |
-| JavaScript | 11 | ████▉ | 9 | #16 <a href="https://github.com/alexis-ngoyi/HFinance">alexis-ngoyi/HFinance</a> |
 | HTML | 11 | ████▉ | 6 | #8 <a href="https://github.com/alexis-ngoyi/admin-template">alexis-ngoyi/admin-template</a> |
-| PHP | 7 | ███▏ | 7 | #5 <a href="https://github.com/alexis-ngoyi/hisoka-orm">alexis-ngoyi/hisoka-orm</a> |
+| JavaScript | 10 | ████▌ | 9 | #16 <a href="https://github.com/alexis-ngoyi/HFinance">alexis-ngoyi/HFinance</a> |
+| PHP | 8 | ███▌ | 7 | #5 <a href="https://github.com/alexis-ngoyi/hisoka-orm">alexis-ngoyi/hisoka-orm</a> |
 | Dart | 5 | ██▎ | 4 | #14 <a href="https://github.com/alexis-ngoyi/ERP-CLINIC">alexis-ngoyi/ERP-CLINIC</a> |
 | Vue | 4 | █▊ | 4 | #15 <a href="https://github.com/alexis-ngoyi/HBM">alexis-ngoyi/HBM</a> |
-| SCSS | 3 | █▍ | 546 | #1 <a href="https://github.com/ntu-aris/MMAUD">ntu-aris/MMAUD</a> |
+| SCSS | 3 | █▍ | 549 | #1 <a href="https://github.com/ntu-aris/MMAUD">ntu-aris/MMAUD</a> |
 | CSS | 3 | █▍ | 1 | #12 <a href="https://github.com/alexis-ngoyi/dropdown.css">alexis-ngoyi/dropdown.css</a> |
 | Java | 3 | █▍ | 1 | #43 <a href="https://github.com/melitonio/unge-poo">melitonio/unge-poo</a> |
 | Batchfile | 1 | ▌ | 70 | #3 <a href="https://github.com/MinhHuyNTU/windows-activation">MinhHuyNTU/windows-activation</a> |
 | Shell | 1 | ▌ | 1 | #20 <a href="https://github.com/alexis-ngoyi/learning-bash">alexis-ngoyi/learning-bash</a> |
 | Twig | 1 | ▌ | 1 | #32 <a href="https://github.com/alexis-ngoyi/webtinix-k-wedition">alexis-ngoyi/webtinix-k-wedition</a> |
-| Jupyter Notebook | 1 | ▌ | 0 | #79 <a href="https://github.com/barsie/journey-in-programming">barsie/journey-in-programming</a> |
+| Jupyter Notebook | 1 | ▌ | 0 | #80 <a href="https://github.com/barsie/journey-in-programming">barsie/journey-in-programming</a> |
 
 </details>
 
@@ -755,7 +755,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
 - **Location discovery:** round completed 16 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -221,21 +221,21 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/exyte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exyte/PopupView"><b>exyte/PopupView</b></a><br><sub>Toasts and popups library written with SwiftUI</sub></td>
-<td align="right"><b>4,065</b></td>
-<td align="right">317</td>
+<td align="right"><b>4,064</b></td>
+<td align="right">316</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/lazychaser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lazychaser/laravel-nestedset"><b>lazychaser/laravel-nestedset</b></a><br><sub>Effective tree structures in Laravel 4-8</sub></td>
 <td align="right"><b>3,799</b></td>
-<td align="right">472</td>
+<td align="right">471</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/olegos2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegos2/mobox"><b>olegos2/mobox</b></a> <sub>archived</sub></td>
-<td align="right"><b>3,766</b></td>
+<td align="right"><b>3,769</b></td>
 <td align="right">224</td>
 <td>Shell</td>
 </tr>
@@ -249,8 +249,8 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/odyssey"><b>yandex/odyssey</b></a><br><sub>Scalable PostgreSQL connection manager</sub></td>
-<td align="right"><b>3,651</b></td>
-<td align="right">234</td>
+<td align="right"><b>3,652</b></td>
+<td align="right">236</td>
 <td>C</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/AlexanderPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderPro/SmartSystemMenu"><b>AlexanderPro/SmartSystemMenu</b></a><br><sub>SmartSystemMenu extends system menu of all windows in the system</sub></td>
-<td align="right"><b>3,390</b></td>
+<td align="right"><b>3,392</b></td>
 <td align="right">179</td>
 <td>C#</td>
 </tr>
@@ -298,22 +298,22 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/InoriRus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InoriRus/Kyty"><b>InoriRus/Kyty</b></a><br><sub>PS4 &amp; PS5 emulator</sub></td>
-<td align="right"><b>3,319</b></td>
+<td align="right"><b>3,320</b></td>
 <td align="right">203</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/catamphetamine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catamphetamine/libphonenumber-js"><b>catamphetamine/libphonenumber-js</b></a><br><sub>A simpler (and smaller) rewrite of Google Android&#39;s libphonenumber library in javascript</sub></td>
-<td align="right"><b>3,011</b></td>
+<td align="right"><b>3,012</b></td>
 <td align="right">214</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/t1m0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/t1m0n/air-datepicker"><b>t1m0n/air-datepicker</b></a><br><sub>Lightweight, dependency-free JavaScript datepicker.</sub></td>
-<td align="right"><b>2,871</b></td>
-<td align="right">1,349</td>
+<td align="right"><b>2,873</b></td>
+<td align="right">1,348</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -327,20 +327,20 @@
 <td align="right">44</td>
 <td><img src="https://github.com/mrmlnc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmlnc/fast-glob"><b>mrmlnc/fast-glob</b></a><br><sub>:rocket: It&#39;s a very fast and efficient glob library for Node.js</sub></td>
 <td align="right"><b>2,833</b></td>
-<td align="right">162</td>
+<td align="right">164</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Entware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Entware/Entware"><b>Entware/Entware</b></a><br><sub>Ultimate repo for embedded devices</sub></td>
-<td align="right"><b>2,825</b></td>
+<td align="right"><b>2,826</b></td>
 <td align="right">185</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/sergree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergree/matchering"><b>sergree/matchering</b></a><br><sub>🎚️ Reference-based audio mastering in Python</sub></td>
-<td align="right"><b>2,798</b></td>
+<td align="right"><b>2,800</b></td>
 <td align="right">324</td>
 <td>Python</td>
 </tr>
@@ -354,21 +354,21 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/maypok86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maypok86/otter"><b>maypok86/otter</b></a><br><sub>A high performance caching library for Go</sub></td>
-<td align="right"><b>2,737</b></td>
-<td align="right">77</td>
+<td align="right"><b>2,738</b></td>
+<td align="right">78</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/yandex-tank"><b>yandex/yandex-tank</b></a><br><sub>Load and performance benchmark tool</sub></td>
-<td align="right"><b>2,600</b></td>
+<td align="right"><b>2,599</b></td>
 <td align="right">284</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
-<td align="right"><b>2,569</b></td>
+<td align="right"><b>2,577</b></td>
 <td align="right">120</td>
 <td>Shell</td>
 </tr>
@@ -395,50 +395,50 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/Check-Risk-WAF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Check-Risk-WAF/Check-Risk-WAF"><b>Check-Risk-WAF/Check-Risk-WAF</b></a><br><sub>Check Risk WAF is an all-in-one Web Application Firewall with Anti-Bot and Anti-DDoS protection at L3, L4, and L7. Avai…</sub></td>
+<td align="right"><b>2,525</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/VadimBoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VadimBoev/FlappyBird"><b>VadimBoev/FlappyBird</b></a><br><sub>Less than 100 Kilobytes. Works for Android 5.0 and above</sub></td>
 <td align="right"><b>2,459</b></td>
 <td align="right">152</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/grab"><b>lorien/grab</b></a><br><sub>Web Scraping Framework</sub></td>
 <td align="right"><b>2,458</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/anticensority.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anticensority/runet-censorship-bypass"><b>anticensority/runet-censorship-bypass</b></a><br><sub>Web-extension for bypassing censorship in Russia</sub></td>
-<td align="right"><b>2,438</b></td>
-<td align="right">77</td>
+<td align="right"><b>2,439</b></td>
+<td align="right">78</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/antiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antiden/macOS-cursors-for-Windows"><b>antiden/macOS-cursors-for-Windows</b></a><br><sub>Tested in Windows 10 &amp; 11, 4K (125%, 150%, 200%). With 2 versions, 2 types and 3 different sizes!</sub></td>
 <td align="right"><b>2,434</b></td>
 <td align="right">298</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/Check-Risk-WAF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Check-Risk-WAF/Check-Risk-WAF"><b>Check-Risk-WAF/Check-Risk-WAF</b></a><br><sub>Check Risk WAF is an all-in-one Web Application Firewall with Anti-Bot and Anti-DDoS protection at L3, L4, and L7. Avai…</sub></td>
-<td align="right"><b>2,431</b></td>
-<td align="right">7</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Smorodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smorodov/Multitarget-tracker"><b>Smorodov/Multitarget-tracker</b></a><br><sub>Multiple Object Tracker, Based on Hungarian algorithm + Kalman filter.</sub></td>
 <td align="right"><b>2,430</b></td>
-<td align="right">672</td>
+<td align="right">671</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/sqlserver-kit"><b>ktaranov/sqlserver-kit</b></a><br><sub>Useful links, scripts, tools and best practice for Microsoft SQL Server Database</sub></td>
-<td align="right"><b>2,408</b></td>
+<td align="right"><b>2,409</b></td>
 <td align="right">735</td>
 <td>TSQL</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/jwadow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jwadow/kiro-gateway"><b>jwadow/kiro-gateway</b></a><br><sub>👻 Proxy API gateway for Kiro IDE &amp; CLI (Amazon Q Developer / AWS CodeWhisperer). Use free Claude models with any clien…</sub></td>
-<td align="right"><b>2,367</b></td>
+<td align="right"><b>2,366</b></td>
 <td align="right">557</td>
 <td>Python</td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/Daniil-Osokin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Daniil-Osokin/lightweight-human-pose-estimation.pytorch"><b>Daniil-Osokin/lightweight-human-pose-estimation.pytorch</b></a><br><sub>Fast and accurate human pose estimation in PyTorch. Contains implementation of &quot;Real-time 2D Multi-Person Pose Estimati…</sub></td>
-<td align="right"><b>2,239</b></td>
+<td align="right"><b>2,238</b></td>
 <td align="right">493</td>
 <td>Python</td>
 </tr>

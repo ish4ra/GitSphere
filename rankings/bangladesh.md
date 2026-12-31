@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,056</b></td>
+<td align="right"><b>4,059</b></td>
 <td align="right">675</td>
 <td>Shell</td>
 </tr>
@@ -89,20 +89,20 @@
 <td align="right">10</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/Iconify"><b>Mahmud0808/Iconify</b></a><br><sub>Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification pane…</sub></td>
 <td align="right"><b>3,343</b></td>
-<td align="right">162</td>
+<td align="right">163</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/darkprinx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkprinx/break-the-ice-with-python"><b>darkprinx/break-the-ice-with-python</b></a><br><sub>100+ Python exercises for beginners in 24 days, with hints and solutions explained in different ways</sub></td>
-<td align="right"><b>3,170</b></td>
+<td align="right"><b>3,171</b></td>
 <td align="right">1,499</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/DDoS-Ripper"><b>palahsu/DDoS-Ripper</b></a><br><sub>DDos Ripper a Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure…</sub></td>
-<td align="right"><b>3,074</b></td>
+<td align="right"><b>3,076</b></td>
 <td align="right">707</td>
 <td>Python</td>
 </tr>
@@ -116,21 +116,21 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/robi56.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robi56/Deep-Learning-for-Recommendation-Systems"><b>robi56/Deep-Learning-for-Recommendation-Systems</b></a><br><sub>This repository contains Deep Learning based articles , paper and repositories for Recommender Systems</sub></td>
-<td align="right"><b>2,892</b></td>
+<td align="right"><b>2,891</b></td>
 <td align="right">691</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/ColorBlendr"><b>Mahmud0808/ColorBlendr</b></a><br><sub>An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, backgr…</sub></td>
-<td align="right"><b>2,748</b></td>
+<td align="right"><b>2,750</b></td>
 <td align="right">72</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/arifszn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifszn/gitprofile"><b>arifszn/gitprofile</b></a><br><sub>🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.</sub></td>
-<td align="right"><b>2,336</b></td>
+<td align="right"><b>2,335</b></td>
 <td align="right">2,148</td>
 <td>TypeScript</td>
 </tr>
@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/neurobin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neurobin/shc"><b>neurobin/shc</b></a><br><sub>Shell script compiler</sub></td>
 <td align="right"><b>2,263</b></td>
-<td align="right">369</td>
+<td align="right">368</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Hasnayeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hasnayeen/invobook"><b>Hasnayeen/invobook</b></a></td>
 <td align="right"><b>2,232</b></td>
-<td align="right">604</td>
+<td align="right">603</td>
 <td>Blade</td>
 </tr>
 <tr>

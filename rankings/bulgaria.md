@@ -138,14 +138,14 @@
 <td align="right">17</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
 <td align="right"><b>4,041</b></td>
-<td align="right">891</td>
+<td align="right">892</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncWebServer"><b>me-no-dev/ESPAsyncWebServer</b></a> <sub>archived</sub><br><sub>Async Web Server for ESP8266 and ESP32</sub></td>
 <td align="right"><b>4,039</b></td>
-<td align="right">1,391</td>
+<td align="right">1,392</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/imtui"><b>ggerganov/imtui</b></a><br><sub>ImTui: Immediate Mode Text-based User Interface C++ Library</sub></td>
-<td align="right"><b>3,641</b></td>
-<td align="right">156</td>
+<td align="right"><b>3,642</b></td>
+<td align="right">157</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/presmihaylov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presmihaylov/booknotes"><b>presmihaylov/booknotes</b></a><br><sub>A collection of my book notes on various subjects, mainly computer science</sub></td>
-<td align="right"><b>3,109</b></td>
+<td align="right"><b>3,110</b></td>
 <td align="right">819</td>
 <td>Java</td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/tonytomov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonytomov/jqGrid"><b>tonytomov/jqGrid</b></a><br><sub>jQuery grid plugin</sub></td>
 <td align="right"><b>2,832</b></td>
-<td align="right">1,175</td>
+<td align="right">1,174</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/kendo-ui-core"><b>telerik/kendo-ui-core</b></a><br><sub>An HTML5, jQuery-based widget library for building modern web apps.</sub></td>
-<td align="right"><b>2,582</b></td>
+<td align="right"><b>2,583</b></td>
 <td align="right">1,868</td>
 <td>JavaScript</td>
 </tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/i6mi6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/i6mi6/react-native-parallax-scroll-view"><b>i6mi6/react-native-parallax-scroll-view</b></a><br><sub>A ScrollView-like component with parallax and sticky header support.</sub></td>
-<td align="right"><b>2,327</b></td>
+<td align="right"><b>2,326</b></td>
 <td align="right">363</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/ggerganov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggerganov/wave-share"><b>ggerganov/wave-share</b></a><br><sub>Serverless, peer-to-peer, local file sharing through sound</sub></td>
-<td align="right"><b>2,315</b></td>
+<td align="right"><b>2,316</b></td>
 <td align="right">148</td>
 <td>C++</td>
 </tr>
@@ -236,13 +236,13 @@
 <td align="right">31</td>
 <td><img src="https://github.com/robbdimitrov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/robbdimitrov/RDVTabBarController"><b>robbdimitrov/RDVTabBarController</b></a><br><sub>Deeply customizable, drop-in replacement for UITabBarController, engineered to deliver bespoke navigation in iOS apps.</sub></td>
 <td align="right"><b>2,289</b></td>
-<td align="right">484</td>
+<td align="right">482</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/radi-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radi-cho/awesome-gpt4"><b>radi-cho/awesome-gpt4</b></a><br><sub>A curated list of prompts, tools, and resources regarding the GPT-4 language model.</sub></td>
-<td align="right"><b>2,232</b></td>
+<td align="right"><b>2,231</b></td>
 <td align="right">137</td>
 <td>—</td>
 </tr>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/sanjeed5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanjeed5/awesome-cursor-rules-mdc"><b>sanjeed5/awesome-cursor-rules-mdc</b></a><br><sub>Curated list of awesome Cursor Rules .mdc files</sub></td>
-<td align="right"><b>3,586</b></td>
+<td align="right"><b>3,585</b></td>
 <td align="right">456</td>
 <td>Python</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc"><b>shihabal3amri/tekken-tag-tournament-2-pc</b></a><br><sub>Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data…</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>328</b></td>
 <td align="right">33</td>
 <td>C++</td>
 </tr>
@@ -746,7 +746,7 @@
 | Rust | 2 | ▋ | 53 | #44 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | Lua | 2 | ▋ | 52 | #56 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
 | PHP | 2 | ▋ | 50 | #42 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
-| C++ | 1 | ▍ | 326 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
+| C++ | 1 | ▍ | 328 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | C | 1 | ▍ | 100 | #18 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
 | Svelte | 1 | ▍ | 76 | #22 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |

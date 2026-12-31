@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">22</td>
+<td><sub>Madagascar, Antananarivo</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Raherinotoavina"><img src="https://avatars.githubusercontent.com/u/114745728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Raherinotoavina"><b>RAHERINOTOAVINA Safidy Mariel</b></a><br><sub>&#64;Raherinotoavina</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">28</td>
 <td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Ydiboras04"><img src="https://avatars.githubusercontent.com/u/218462244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ydiboras04"><b>Nomeny Mitia ANDRIAMAHEVA</b></a><br><sub>&#64;Ydiboras04</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">22</td>
-<td><sub>Madagascar, Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

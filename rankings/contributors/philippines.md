@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.5M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PH.json">JSON</a>
 
 </div>
 
@@ -938,19 +938,19 @@
 | 102 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **1,679** | 366 | 56 | 1,243 | 3 |
 | 103 | [Mark Daniel Callejas](https://github.com/IkedaLab-Daniel) <sub>&#64;IkedaLab-Daniel</sub> | **1,670** | 1,599 | 2 | 0 | 14 |
 | 104 | [Reljod Oreta](https://github.com/Reljod) <sub>&#64;Reljod</sub> | **1,637** | 1,216 | 390 | 2 | 14 |
-| 105 | [Joshua Padilla](https://github.com/anderson895) <sub>&#64;anderson895</sub> | **1,591** | 1,510 | 19 | 0 | 0 |
-| 106 | [Alexander Galedo](https://github.com/AlexGaledo) <sub>&#64;AlexGaledo</sub> | **1,567** | 1,300 | 234 | 0 | 0 |
-| 107 | [Rafael Mendoza](https://github.com/GReturn) <sub>&#64;GReturn</sub> | **1,552** | 1,231 | 243 | 12 | 50 |
-| 108 | [Leander Lubguban](https://github.com/y4nder) <sub>&#64;y4nder</sub> | **1,544** | 809 | 526 | 4 | 182 |
-| 109 | [Mamerto Fabian Jr](https://github.com/mamertofabian) <sub>&#64;mamertofabian</sub> | **1,509** | 1,390 | 80 | 0 | 10 |
-| 110 | [Christian Blanquera](https://github.com/cblanquera) <sub>&#64;cblanquera</sub> | **1,473** | 1,373 | 6 | 20 | 46 |
-| 111 | [Lance Olana](https://github.com/lansoyyy) <sub>&#64;lansoyyy</sub> | **1,467** | 1,441 | 0 | 0 | 0 |
-| 112 | [aikhe](https://github.com/aikhe) <sub>&#64;aikhe</sub> | **1,450** | 1,334 | 63 | 5 | 27 |
-| 113 | [Clark Alesna](https://github.com/Mercurial) <sub>&#64;Mercurial</sub> | **1,450** | 574 | 816 | 15 | 26 |
-| 114 | [Robinx Prhynz Aquino](https://github.com/alienstro) <sub>&#64;alienstro</sub> | **1,443** | 1,123 | 205 | 0 | 95 |
-| 115 | [Mario Inguito](https://github.com/riomar0001) <sub>&#64;riomar0001</sub> | **1,435** | 1,326 | 50 | 8 | 20 |
-| 116 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **1,429** | 1,068 | 183 | 4 | 160 |
-| 117 | [King Rule](https://github.com/jkingz) <sub>&#64;jkingz</sub> | **1,411** | 914 | 296 | 0 | 172 |
+| 105 | [King Rule](https://github.com/jkingz) <sub>&#64;jkingz</sub> | **1,603** | 1,029 | 342 | 0 | 203 |
+| 106 | [Joshua Padilla](https://github.com/anderson895) <sub>&#64;anderson895</sub> | **1,591** | 1,510 | 19 | 0 | 0 |
+| 107 | [Alexander Galedo](https://github.com/AlexGaledo) <sub>&#64;AlexGaledo</sub> | **1,567** | 1,300 | 234 | 0 | 0 |
+| 108 | [Rafael Mendoza](https://github.com/GReturn) <sub>&#64;GReturn</sub> | **1,552** | 1,231 | 243 | 12 | 50 |
+| 109 | [Leander Lubguban](https://github.com/y4nder) <sub>&#64;y4nder</sub> | **1,544** | 809 | 526 | 4 | 182 |
+| 110 | [Mamerto Fabian Jr](https://github.com/mamertofabian) <sub>&#64;mamertofabian</sub> | **1,543** | 1,425 | 79 | 0 | 9 |
+| 111 | [Christian Blanquera](https://github.com/cblanquera) <sub>&#64;cblanquera</sub> | **1,473** | 1,373 | 6 | 20 | 46 |
+| 112 | [Lance Olana](https://github.com/lansoyyy) <sub>&#64;lansoyyy</sub> | **1,467** | 1,441 | 0 | 0 | 0 |
+| 113 | [aikhe](https://github.com/aikhe) <sub>&#64;aikhe</sub> | **1,450** | 1,334 | 63 | 5 | 27 |
+| 114 | [Clark Alesna](https://github.com/Mercurial) <sub>&#64;Mercurial</sub> | **1,450** | 574 | 816 | 15 | 26 |
+| 115 | [Robinx Prhynz Aquino](https://github.com/alienstro) <sub>&#64;alienstro</sub> | **1,443** | 1,123 | 205 | 0 | 95 |
+| 116 | [Mario Inguito](https://github.com/riomar0001) <sub>&#64;riomar0001</sub> | **1,435** | 1,326 | 50 | 8 | 20 |
+| 117 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **1,429** | 1,068 | 183 | 4 | 160 |
 | 118 | [Khian Victory D. Calderon](https://github.com/khianvictorycalderon) <sub>&#64;khianvictorycalderon</sub> | **1,399** | 1,112 | 168 | 5 | 34 |
 | 119 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **1,399** | 1,014 | 197 | 9 | 148 |
 | 120 | [Clark Tolosa](https://github.com/clakr) <sub>&#64;clakr</sub> | **1,398** | 1,201 | 40 | 0 | 151 |
@@ -1298,7 +1298,7 @@
 | 454 | [Tristaaaaan](https://github.com/Tristaaaaan) <sub>&#64;Tristaaaaan</sub> | **266** | 196 | 44 | 0 | 22 |
 | 455 | [Aldrin Reyes](https://github.com/blekthsety52-dev) <sub>&#64;blekthsety52-dev</sub> | **266** | 166 | 1 | 0 | 0 |
 | 456 | [Ben Hur](https://github.com/benhur07b) <sub>&#64;benhur07b</sub> | **265** | 247 | 7 | 0 | 1 |
-| 457 | [Xavi Ablaza](https://github.com/xaviablaza) <sub>&#64;xaviablaza</sub> | **264** | 215 | 31 | 0 | 0 |
+| 457 | [Xavi Ablaza](https://github.com/xaviablaza) <sub>&#64;xaviablaza</sub> | **265** | 215 | 31 | 0 | 0 |
 | 458 | [PanzerWeb](https://github.com/panzerweb) <sub>&#64;panzerweb</sub> | **264** | 212 | 22 | 2 | 0 |
 | 459 | [Paul Cedrick](https://github.com/paulcedrick) <sub>&#64;paulcedrick</sub> | **264** | 152 | 97 | 1 | 0 |
 | 460 | [Dixie J.](https://github.com/weedeej) <sub>&#64;weedeej</sub> | **262** | 247 | 6 | 0 | 1 |
@@ -1877,7 +1877,7 @@
 | 7 | [Jeff Martinez](https://github.com/J-Akiru5) <sub>&#64;J-Akiru5</sub> | **1,149** | #16 |
 | 8 | [Andrian Lloyd Maagma](https://github.com/andrianllmm) <sub>&#64;andrianllmm</sub> | **886** | #23 |
 | 9 | [Waren Gonzaga](https://github.com/warengonzaga) <sub>&#64;warengonzaga</sub> | **817** | #38 |
-| 10 | [Clark Alesna](https://github.com/Mercurial) <sub>&#64;Mercurial</sub> | **816** | #113 |
+| 10 | [Clark Alesna](https://github.com/Mercurial) <sub>&#64;Mercurial</sub> | **816** | #114 |
 
 </details>
 

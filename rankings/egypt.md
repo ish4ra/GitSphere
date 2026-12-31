@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/M-Abozaid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M-Abozaid/esp32-c3-adblock"><b>M-Abozaid/esp32-c3-adblock</b></a><br><sub>Pi-hole-class DNS ad-blocker on a $2 ESP32-C3 (no PSRAM): 537k domains as 40-bit FNV-1a hashes in flash, binary-searche…</sub></td>
-<td align="right"><b>4,040</b></td>
-<td align="right">465</td>
+<td align="right"><b>4,053</b></td>
+<td align="right">466</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/efficientvit"><b>mit-han-lab/efficientvit</b></a><br><sub>Efficient vision foundation models for high-resolution generation and perception.</sub></td>
-<td align="right"><b>3,379</b></td>
+<td align="right"><b>3,380</b></td>
 <td align="right">261</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/bevfusion"><b>mit-han-lab/bevfusion</b></a> <sub>archived</sub><br><sub>&#91;ICRA&#39;23&#93; BEVFusion: Multi-Task Multi-Sensor Fusion with Unified Bird&#39;s-Eye View Representation</sub></td>
-<td align="right"><b>3,235</b></td>
+<td align="right"><b>3,234</b></td>
 <td align="right">626</td>
 <td>Python</td>
 </tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/amElnagdy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amElnagdy/delegate-skills"><b>amElnagdy/delegate-skills</b></a><br><sub>Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.</sub></td>
-<td align="right"><b>2,979</b></td>
-<td align="right">248</td>
+<td align="right"><b>2,986</b></td>
+<td align="right">250</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/chemprop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chemprop/chemprop"><b>chemprop/chemprop</b></a><br><sub>Message Passing Neural Networks for Molecule Property Prediction</sub></td>
-<td align="right"><b>2,552</b></td>
+<td align="right"><b>2,553</b></td>
 <td align="right">768</td>
 <td>Python</td>
 </tr>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mhss1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhss1/MyBrain"><b>mhss1/MyBrain</b></a><br><sub>All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.</sub></td>
-<td align="right"><b>2,278</b></td>
+<td align="right"><b>2,279</b></td>
 <td align="right">203</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/abanoub-asaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abanoub-asaad/Java-Backend"><b>abanoub-asaad/Java-Backend</b></a><br><sub>These are resources, roadmaps, links to learn Java Backend :)</sub></td>
-<td align="right"><b>2,253</b></td>
+<td align="right"><b>2,255</b></td>
 <td align="right">322</td>
 <td>—</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 10 | ██▏ | 15k | #8 <a href="https://github.com/Moataz-Elmesmary/Data-Science-Roadmap">Moataz-Elmesmary/Data-Science-Roadmap</a> |
 | TypeScript | 8 | █▊ | 9.1k | #17 <a href="https://github.com/moazbuilds/CodeMachine-CLI">moazbuilds/CodeMachine-CLI</a> |
 | C++ | 7 | █▌ | 16k | #5 <a href="https://github.com/moudey/Shell">moudey/Shell</a> |
-| JavaScript | 7 | █▌ | 10k | #10 <a href="https://github.com/TarekRaafat/autoComplete.js">TarekRaafat/autoComplete.js</a> |
+| JavaScript | 7 | █▌ | 11k | #10 <a href="https://github.com/TarekRaafat/autoComplete.js">TarekRaafat/autoComplete.js</a> |
 | Jupyter Notebook | 6 | █▎ | 6.4k | #32 <a href="https://github.com/mit-han-lab/torchquantum">mit-han-lab/torchquantum</a> |
 | C# | 5 | █▏ | 17k | #3 <a href="https://github.com/dodyg/practical-aspnetcore">dodyg/practical-aspnetcore</a> |
 | HTML | 3 | ▋ | 8.0k | #6 <a href="https://github.com/AhmadIbrahiim/Website-downloader">AhmadIbrahiim/Website-downloader</a> |

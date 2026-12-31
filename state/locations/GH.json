@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T02:51:48.881Z",
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
-"termIndex": 8,
+"termIndex": 10,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Greater Accra","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T02:54:44.956Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":482,"pages":411,"accounts":17023},
-"updatedAt": "2026-12-30T22:19:05.139Z"
+"stats": {"requests":488,"pages":417,"accounts":17166},
+"updatedAt": "2026-12-31T02:54:44.956Z"
 }

@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/arddluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arddluma/awesome-list-testnet-faucets"><b>arddluma/awesome-list-testnet-faucets</b></a><br><sub>Curated list of Testnet faucets for Ropsten, Goerli, Kovan, Polygon/Mumbai, FantomTest, Sokol, Aurora etc</sub></td>
 <td align="right"><b>325</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td>—</td>
 </tr>
 <tr>

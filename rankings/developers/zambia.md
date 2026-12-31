@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">60</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/geraldmaboshe"><img src="https://avatars.githubusercontent.com/u/41299580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geraldmaboshe"><b>Gerald Maboshe</b></a><br><sub>&#64;geraldmaboshe</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">94</td>
 <td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">60</td>
-<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -743,10 +743,10 @@
 | 109 | [Isiteketo Mutau](https://github.com/teke85) <sub>&#64;teke85</sub> | **39** | 119 | <sub>Zambia</sub> |
 | 110 | [Dalitso Kasonde](https://github.com/DalitsoKasonde) <sub>&#64;DalitsoKasonde</sub> | **39** | 22 | <sub>Lusaka, Zambia</sub> |
 | 111 | [Mwiinga Cheelo](https://github.com/mwiingac) <sub>&#64;mwiingac</sub> | **39** | 12 | <sub>Lusaka</sub> |
-| 112 | [Suwilanji Trey Chellah](https://github.com/SuwilanjiTrey) <sub>&#64;SuwilanjiTrey</sub> | **38** | 54 | <sub>Zambia</sub> |
-| 113 | [Ifunga Ndana](https://github.com/SubiyaCryolite) <sub>&#64;SubiyaCryolite</sub> | **38** | 6 | <sub>Lusaka, Zambia</sub> |
-| 114 | [Berian](https://github.com/chaiwa-berian) <sub>&#64;chaiwa-berian</sub> | **37** | 108 | <sub>Chipata-Zambia</sub> |
-| 115 | [Claytone Sikasote](https://github.com/csikasote) <sub>&#64;csikasote</sub> | **37** | 70 | <sub>Lusaka, Zambia</sub> |
+| 112 | [Ifunga Ndana](https://github.com/SubiyaCryolite) <sub>&#64;SubiyaCryolite</sub> | **38** | 6 | <sub>Lusaka, Zambia</sub> |
+| 113 | [Berian](https://github.com/chaiwa-berian) <sub>&#64;chaiwa-berian</sub> | **37** | 108 | <sub>Chipata-Zambia</sub> |
+| 114 | [Claytone Sikasote](https://github.com/csikasote) <sub>&#64;csikasote</sub> | **37** | 70 | <sub>Lusaka, Zambia</sub> |
+| 115 | [Suwilanji Trey Chellah](https://github.com/SuwilanjiTrey) <sub>&#64;SuwilanjiTrey</sub> | **37** | 55 | <sub>Zambia</sub> |
 | 116 | [Lupleg Developers](https://github.com/Lupleg-dev) <sub>&#64;Lupleg-dev</sub> | **37** | 13 | <sub>Lusaka</sub> |
 | 117 | [Freddy Maliq Muhammad Mukwezalamba](https://github.com/Freddie-codes369) <sub>&#64;Freddie-codes369</sub> | **37** | 0 | <sub>Lusaka, Zambia</sub> |
 | 118 | [masumba](https://github.com/masumba) <sub>&#64;masumba</sub> | **36** | 119 | <sub>Lusaka, Zambia</sub> |
@@ -977,8 +977,8 @@
 | 335 | [Boroma Boroma Mwale](https://github.com/Boxroma) <sub>&#64;Boxroma</sub> | **11** | 5 | <sub>Lusaka, Zambia</sub> |
 | 336 | [Moses Sabao](https://github.com/mosessabao) <sub>&#64;mosessabao</sub> | **11** | 2 | <sub>Lusaka, Zambia</sub> |
 | 337 | [Joseph (Matthias) Nchimunya](https://github.com/nchimunyascripts) <sub>&#64;nchimunyascripts</sub> | **10** | 74 | <sub>Lusaka, Zambia</sub> |
-| 338 | [Alumanda Shakankale](https://github.com/alushaks) <sub>&#64;alushaks</sub> | **10** | 59 | <sub>Lusaka Zambia</sub> |
-| 339 | [Innocent Manda](https://github.com/Chipatenii) <sub>&#64;Chipatenii</sub> | **10** | 58 | <sub>Zambia</sub> |
+| 338 | [Innocent Manda](https://github.com/Chipatenii) <sub>&#64;Chipatenii</sub> | **10** | 61 | <sub>Zambia</sub> |
+| 339 | [Alumanda Shakankale](https://github.com/alushaks) <sub>&#64;alushaks</sub> | **10** | 59 | <sub>Lusaka Zambia</sub> |
 | 340 | [La ~ Esperanza](https://github.com/esperanzer) <sub>&#64;esperanzer</sub> | **10** | 50 | <sub>Lusaka</sub> |
 | 341 | [Suwilanji Chipofya](https://github.com/suwi-lanji) <sub>&#64;suwi-lanji</sub> | **10** | 45 | <sub>Remote, Solwezi</sub> |
 | 342 | [Musonda Makena](https://github.com/Mutepuka) <sub>&#64;Mutepuka</sub> | **10** | 39 | <sub>Lusaka</sub> |

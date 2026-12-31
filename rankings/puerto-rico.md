@@ -193,8 +193,8 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Chain-Love.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chain-Love/chain-love"><b>Chain-Love/chain-love</b></a><br><sub>Open-source collaborative database of all the Web3 infrastructure services. Discover, compare and access Web3 services…</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">501</td>
+<td align="right"><b>441</b></td>
+<td align="right">513</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/ImaginarySense.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ImaginarySense/Imaginary-Teleprompter"><b>ImaginarySense/Imaginary-Teleprompter</b></a><br><sub>Easy to use, free software, teleprompter app.</sub></td>
 <td align="right"><b>299</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>

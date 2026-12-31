@@ -88,22 +88,22 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_modern_ui_ux_gpt3"><b>adrianhajdin/project&#95;modern&#95;ui&#95;ux&#95;gpt3</b></a><br><sub>Master the creation of Modern UX/UI Websites</sub></td>
-<td align="right"><b>3,844</b></td>
+<td align="right"><b>3,845</b></td>
 <td align="right">865</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm"><b>Source-Robotics/PAROL6-Desktop-robot-arm</b></a><br><sub>PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.</sub></td>
-<td align="right"><b>3,780</b></td>
-<td align="right">443</td>
+<td align="right"><b>3,787</b></td>
+<td align="right">444</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio"><b>adrianhajdin/portfolio</b></a><br><sub>Modern &amp; Minimal JS Mastery Portfolio</sub></td>
-<td align="right"><b>3,652</b></td>
-<td align="right">783</td>
+<td align="right"><b>3,654</b></td>
+<td align="right">784</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -116,22 +116,22 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio_website"><b>adrianhajdin/portfolio&#95;website</b></a><br><sub>Tutorial created by Enyel Sequeira, taught by JavaScript Mastery</sub></td>
-<td align="right"><b>3,486</b></td>
+<td align="right"><b>3,487</b></td>
 <td align="right">718</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Tinche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tinche/aiofiles"><b>Tinche/aiofiles</b></a><br><sub>File support for asyncio</sub></td>
-<td align="right"><b>3,273</b></td>
-<td align="right">195</td>
+<td align="right"><b>3,274</b></td>
+<td align="right">196</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/banking"><b>adrianhajdin/banking</b></a><br><sub>Horizon is a modern banking platform for everyone.</sub></td>
-<td align="right"><b>3,249</b></td>
-<td align="right">1,015</td>
+<td align="right"><b>3,248</b></td>
+<td align="right">1,014</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_syncfusion_dashboard"><b>adrianhajdin/project&#95;syncfusion&#95;dashboard</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a an a…</sub></td>
-<td align="right"><b>3,118</b></td>
+<td align="right"><b>3,117</b></td>
 <td align="right">1,056</td>
 <td>JavaScript</td>
 </tr>
@@ -165,15 +165,15 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_hoobank"><b>adrianhajdin/project&#95;hoobank</b></a><br><sub>Modern UI/UX website using React.js &amp; Tailwind CSS</sub></td>
-<td align="right"><b>2,611</b></td>
+<td align="right"><b>2,612</b></td>
 <td align="right">894</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/ipsum"><b>stamparm/ipsum</b></a><br><sub>Daily feed of bad IPs (with blacklist hit scores)</sub></td>
-<td align="right"><b>2,478</b></td>
-<td align="right">182</td>
+<td align="right"><b>2,477</b></td>
+<td align="right">181</td>
 <td>—</td>
 </tr>
 <tr>

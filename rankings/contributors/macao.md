@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/simmzx"><img src="https://avatars.githubusercontent.com/u/110346725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simmzx"><b>Xiang Zhang</b></a><br><sub>&#64;simmzx · 14 followers</sub></td>
+<td><a href="https://github.com/simmzx"><img src="https://avatars.githubusercontent.com/u/110346725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simmzx"><b>Xiang Zhang</b></a><br><sub>&#64;simmzx · 15 followers</sub></td>
 <td align="right"><b>1,155</b></td>
 <td align="right">1,148</td>
 <td align="right">2</td>

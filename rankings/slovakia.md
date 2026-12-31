@@ -60,28 +60,28 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Gallery"><b>SimpleMobileTools/Simple-Gallery</b></a><br><sub>A premium app for managing and editing your photos, videos, GIFs without ads</sub></td>
-<td align="right"><b>4,045</b></td>
+<td align="right"><b>4,046</b></td>
 <td align="right">810</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/LumixEngine"><b>nem0/LumixEngine</b></a><br><sub>3D C++ Game Engine - yet another open source game engine</sub></td>
-<td align="right"><b>3,938</b></td>
+<td align="right"><b>3,940</b></td>
 <td align="right">449</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calendar"><b>SimpleMobileTools/Simple-Calendar</b></a><br><sub>A simple calendar with events, tasks, customizable colors, widgets and no ads.</sub></td>
-<td align="right"><b>3,646</b></td>
+<td align="right"><b>3,645</b></td>
 <td align="right">1,156</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,605</b></td>
+<td align="right"><b>3,608</b></td>
 <td align="right">124</td>
 <td>Lua</td>
 </tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/responsive-html-email-templates"><b>ckissi/responsive-html-email-templates</b></a><br><sub>Collection of Free responsive HTML templates for Startups</sub></td>
-<td align="right"><b>459</b></td>
+<td align="right"><b>460</b></td>
 <td align="right">106</td>
 <td>HTML</td>
 </tr>
@@ -557,8 +557,8 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
-<td align="right"><b>451</b></td>
-<td align="right">81</td>
+<td align="right"><b>450</b></td>
+<td align="right">82</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/MartinHeinz"><b>MartinHeinz/MartinHeinz</b></a><br><sub>My GitHub Profile README. Don&#39;t just fork, star it, so others can find it too! 👀</sub></td>
-<td align="right"><b>447</b></td>
-<td align="right">987</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">290</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/MartinHeinz"><b>MartinHeinz/MartinHeinz</b></a><br><sub>My GitHub Profile README. Don&#39;t just fork, star it, so others can find it too! 👀</sub></td>
+<td align="right"><b>446</b></td>
+<td align="right">987</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">65</td>
 <td>Rust</td>
 </tr>
@@ -627,14 +627,14 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/jbutko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbutko/AngularJS-Boilerplate"><b>jbutko/AngularJS-Boilerplate</b></a><br><sub>Simple AngularJS Boilerplate to kick start your new project with SASS support and Gulp watch/build tasks</sub></td>
-<td align="right"><b>402</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">151</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/MatusKysel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatusKysel/EMVemulator"><b>MatusKysel/EMVemulator</b></a><br><sub>This Android app collects Mag-Stripe data and CVC3 codes from PayPass cards and emulates that information.</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">103</td>
 <td>Java</td>
 </tr>
@@ -746,7 +746,7 @@
 | HTML | 3 | █ | 1.7k | #45 <a href="https://github.com/ckissi/kinetics">ckissi/kinetics</a> |
 | Rust | 3 | █ | 1.7k | #36 <a href="https://github.com/obeli-sk/obelisk">obeli-sk/obelisk</a> |
 | Makefile | 2 | ▊ | 1.5k | #28 <a href="https://github.com/MartinHeinz/python-project-blueprint">MartinHeinz/python-project-blueprint</a> |
-| CSS | 2 | ▊ | 808 | #86 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
+| CSS | 2 | ▊ | 807 | #86 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
 | Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
 | Zig | 1 | ▍ | 729 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |

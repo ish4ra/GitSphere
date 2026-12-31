@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/SwiftArchitect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SwiftArchitect/TGPControls"><b>SwiftArchitect/TGPControls</b></a><br><sub>Drop-in replacement for UISlider with ticks, images &amp; animated labels</sub></td>
 <td align="right"><b>356</b></td>
-<td align="right">75</td>
+<td align="right">74</td>
 <td>Swift</td>
 </tr>
 <tr>

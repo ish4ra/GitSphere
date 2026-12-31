@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/AlizerUncaged"><img src="https://avatars.githubusercontent.com/u/86959368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlizerUncaged"><b>Alizer</b></a><br><sub>&#64;AlizerUncaged</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">87</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -907,15 +907,15 @@
 | 265 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **119** | 4 | <sub>Philippines</sub> |
 | 266 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **117** | 65 | <sub>Philippines</sub> |
 | 267 | [Wency Gellica Casiño](https://github.com/wency01x) <sub>&#64;wency01x</sub> | **117** | 20 | <sub>CDO, Philippines</sub> |
-| 268 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **115** | 129 | <sub>Parañaque City, Philippines</sub> |
+| 268 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **116** | 129 | <sub>Parañaque City, Philippines</sub> |
 | 269 | [Jerhone](https://github.com/fjcamillo) <sub>&#64;fjcamillo</sub> | **115** | 72 | <sub>Manila, Philippines</sub> |
 | 270 | [Carlos Miguel (Cholo) Canonizado](https://github.com/cholocmc) <sub>&#64;cholocmc</sub> | **115** | 11 | <sub>Philippines</sub> |
 | 271 | [Santos](https://github.com/osakuragi) <sub>&#64;osakuragi</sub> | **115** | 0 | <sub>Oracle Redbull Racing / Real Ma…</sub> |
-| 272 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **113** | 33 | <sub>Davao City, Philippines</sub> |
-| 273 | [Reuel Albert](https://github.com/ReuelAlbert-Dev) <sub>&#64;ReuelAlbert-Dev</sub> | **112** | 34 | <sub>Philippines</sub> |
-| 274 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **111** | 203 | <sub>Philippines</sub> |
-| 275 | [Radamanthus Batnag](https://github.com/radamanthus) <sub>&#64;radamanthus</sub> | **111** | 102 | <sub>Philippines</sub> |
-| 276 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **111** | 75 | <sub>Cavite, Philippines</sub> |
+| 272 | [Reuel Albert](https://github.com/ReuelAlbert-Dev) <sub>&#64;ReuelAlbert-Dev</sub> | **113** | 34 | <sub>Philippines</sub> |
+| 273 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **112** | 75 | <sub>Cavite, Philippines</sub> |
+| 274 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **112** | 33 | <sub>Davao City, Philippines</sub> |
+| 275 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **111** | 203 | <sub>Philippines</sub> |
+| 276 | [Radamanthus Batnag](https://github.com/radamanthus) <sub>&#64;radamanthus</sub> | **111** | 102 | <sub>Philippines</sub> |
 | 277 | [David Bryan Ramboy](https://github.com/David-Ramboy) <sub>&#64;David-Ramboy</sub> | **111** | 40 | <sub>Philippines</sub> |
 | 278 | [Glenn](https://github.com/castilloglenn) <sub>&#64;castilloglenn</sub> | **111** | 29 | <sub>Philippines</sub> |
 | 279 | [Jericho Aquino](https://github.com/eru123) <sub>&#64;eru123</sub> | **109** | 146 | <sub>Palawan, Philippines</sub> |
@@ -1452,7 +1452,7 @@
 | 794 | [Jessie Caminos](https://github.com/jsonimac) <sub>&#64;jsonimac</sub> | **47** | 3 | <sub>Philippines</sub> |
 | 795 | [sobi.](https://github.com/sobelita) <sub>&#64;sobelita</sub> | **47** | 1 | <sub>Philippines</sub> |
 | 796 | [Codetinerant](https://github.com/jesraygarciano) <sub>&#64;jesraygarciano</sub> | **46** | 153 | <sub>Cebu City, Philippines</sub> |
-| 797 | [Mamerto Fabian Jr](https://github.com/mamertofabian) <sub>&#64;mamertofabian</sub> | **46** | 138 | <sub>Tanza, Cavite, Philippines</sub> |
+| 797 | [Mamerto Fabian Jr](https://github.com/mamertofabian) <sub>&#64;mamertofabian</sub> | **46** | 139 | <sub>Tanza, Cavite, Philippines</sub> |
 | 798 | [Zorex Salvo](https://github.com/zorexsalvo) <sub>&#64;zorexsalvo</sub> | **46** | 133 | <sub>Philippines</sub> |
 | 799 | [Joemar Tagpuno](https://github.com/joemar-tagpuno) <sub>&#64;joemar-tagpuno</sub> | **46** | 126 | <sub>Cebu City, Philippines/The Inte…</sub> |
 | 800 | [Eugene Oliveros](https://github.com/yujinyuz) <sub>&#64;yujinyuz</sub> | **46** | 88 | <sub>Philippines</sub> |

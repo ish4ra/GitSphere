@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/schemathesis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/schemathesis/schemathesis"><b>schemathesis/schemathesis</b></a><br><sub>Catch API bugs before your users do</sub></td>
-<td align="right"><b>3,954</b></td>
-<td align="right">255</td>
+<td align="right"><b>3,959</b></td>
+<td align="right">257</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/hanickadot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hanickadot/compile-time-regular-expressions"><b>hanickadot/compile-time-regular-expressions</b></a><br><sub>Compile Time Regular Expression in C++</sub></td>
-<td align="right"><b>3,900</b></td>
+<td align="right"><b>3,901</b></td>
 <td align="right">210</td>
 <td>C++</td>
 </tr>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/skoruba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skoruba/IdentityServer4.Admin"><b>skoruba/IdentityServer4.Admin</b></a> <sub>archived</sub><br><sub>The administration for the IdentityServer4 and Asp.Net Core Identity</sub></td>
-<td align="right"><b>3,566</b></td>
-<td align="right">1,135</td>
+<td align="right"><b>3,567</b></td>
+<td align="right">1,134</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -298,21 +298,21 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/pasky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pasky/chrome-cdp-skill"><b>pasky/chrome-cdp-skill</b></a><br><sub>Give your AI agent access to your live Chrome session — works out of the box, connects to tabs you already have open</sub></td>
-<td align="right"><b>3,291</b></td>
-<td align="right">204</td>
+<td align="right"><b>3,292</b></td>
+<td align="right">205</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/adelsz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adelsz/pgtyped"><b>adelsz/pgtyped</b></a><br><sub>pgTyped - Typesafe SQL in TypeScript</sub></td>
 <td align="right"><b>3,284</b></td>
-<td align="right">128</td>
+<td align="right">130</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/yoopta-editor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yoopta-editor/Yoopta-Editor"><b>yoopta-editor/Yoopta-Editor</b></a><br><sub>Build Notion-like, Craft-like, Coda-like, Medium-like editors with Yoopta</sub></td>
-<td align="right"><b>3,096</b></td>
+<td align="right"><b>3,095</b></td>
 <td align="right">223</td>
 <td>TypeScript</td>
 </tr>
@@ -347,36 +347,36 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/martinrotter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinrotter/rssguard"><b>martinrotter/rssguard</b></a><br><sub>Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many w…</sub></td>
-<td align="right"><b>2,883</b></td>
+<td align="right"><b>2,882</b></td>
 <td align="right">175</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/moneytoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneytoo/Player"><b>moneytoo/Player</b></a><br><sub>▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer</sub></td>
-<td align="right"><b>2,876</b></td>
+<td align="right"><b>2,877</b></td>
 <td align="right">330</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/tarpetos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarpetos/mimvox"><b>tarpetos/mimvox</b></a><br><sub>Clone your own voice on your own computer: speak any text in 70 languages and dub videos into another language in your…</sub></td>
-<td align="right"><b>2,831</b></td>
-<td align="right">307</td>
+<td align="right"><b>2,856</b></td>
+<td align="right">310</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/okbob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okbob/pspg"><b>okbob/pspg</b></a><br><sub>Unix pager (with very rich functionality) designed for work with tables. Designed for PostgreSQL, but MySQL is supporte…</sub></td>
-<td align="right"><b>2,747</b></td>
-<td align="right">93</td>
+<td align="right"><b>2,748</b></td>
+<td align="right">94</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/ondras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ondras/rot.js"><b>ondras/rot.js</b></a><br><sub>ROguelike Toolkit in JavaScript. Cool dungeon-related stuff, interactive manual, documentation, tests!</sub></td>
 <td align="right"><b>2,745</b></td>
-<td align="right">271</td>
+<td align="right">272</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/ViceVerse-cz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ViceVerse-cz/Serein"><b>ViceVerse-cz/Serein</b></a><br><sub>Tiny, Performant &amp; 100% Native client for Discord made in Rust</sub></td>
-<td align="right"><b>2,543</b></td>
-<td align="right">306</td>
+<td align="right"><b>2,553</b></td>
+<td align="right">308</td>
 <td>Rust</td>
 </tr>
 <tr>

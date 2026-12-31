@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/telly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telly/TLYShyNavBar"><b>telly/TLYShyNavBar</b></a> <sub>archived</sub><br><sub>Unlike all those arrogant UINavigationBar, this one is shy and humble! Easily create auto-scrolling navigation bars!</sub></td>
-<td align="right"><b>3,681</b></td>
+<td align="right"><b>3,680</b></td>
 <td align="right">416</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp"><b>NYAN-x-CAT/AsyncRAT-C-Sharp</b></a><br><sub>Open-Source Remote Administration Tool For Windows C# (RAT)</sub></td>
-<td align="right"><b>3,101</b></td>
+<td align="right"><b>3,100</b></td>
 <td align="right">865</td>
 <td>C#</td>
 </tr>

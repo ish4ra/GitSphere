@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>961</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>961</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
 
 </div>
 
@@ -1058,11 +1058,11 @@
 | 222 | [Steven Haces](https://github.com/haces12) <sub>&#64;haces12</sub> | **109** | 78 | 16 | 0 | 10 |
 | 223 | [Kit](https://github.com/marshallkitblep) <sub>&#64;marshallkitblep</sub> | **108** | 106 | 1 | 0 | 0 |
 | 224 | [Jehiel Martinez](https://github.com/jehielmartinez) <sub>&#64;jehielmartinez</sub> | **108** | 43 | 34 | 0 | 27 |
-| 225 | [Ulises Largaespada](https://github.com/ulisesedu7) <sub>&#64;ulisesedu7</sub> | **107** | 100 | 5 | 0 | 0 |
-| 226 | [Wilfredo Paiz](https://github.com/wpayze) <sub>&#64;wpayze</sub> | **105** | 101 | 0 | 0 | 0 |
-| 227 | [Ramiro Galindo Williams](https://github.com/RGalindo2004) <sub>&#64;RGalindo2004</sub> | **105** | 76 | 9 | 0 | 17 |
-| 228 | [Andrés Álvarez](https://github.com/aalvrz) <sub>&#64;aalvrz</sub> | **104** | 96 | 0 | 0 | 7 |
-| 229 | [Juan Morel](https://github.com/JuanMproyect) <sub>&#64;JuanMproyect</sub> | **103** | 97 | 3 | 0 | 0 |
+| 225 | [Wilfredo Paiz](https://github.com/wpayze) <sub>&#64;wpayze</sub> | **105** | 101 | 0 | 0 | 0 |
+| 226 | [Ramiro Galindo Williams](https://github.com/RGalindo2004) <sub>&#64;RGalindo2004</sub> | **105** | 76 | 9 | 0 | 17 |
+| 227 | [Andrés Álvarez](https://github.com/aalvrz) <sub>&#64;aalvrz</sub> | **104** | 96 | 0 | 0 | 7 |
+| 228 | [Juan Morel](https://github.com/JuanMproyect) <sub>&#64;JuanMproyect</sub> | **103** | 97 | 3 | 0 | 0 |
+| 229 | [Ulises Largaespada](https://github.com/ulisesedu7) <sub>&#64;ulisesedu7</sub> | **103** | 96 | 5 | 0 | 0 |
 | 230 | [Fernando E. Gómez Fú](https://github.com/Fer421331) <sub>&#64;Fer421331</sub> | **103** | 80 | 0 | 0 | 0 |
 | 231 | [Carlos Maradiaga](https://github.com/c-maradiaga) <sub>&#64;c-maradiaga</sub> | **102** | 99 | 0 | 0 | 0 |
 | 232 | [L0RD](https://github.com/frankpaz) <sub>&#64;frankpaz</sub> | **101** | 100 | 0 | 0 | 0 |
@@ -1082,8 +1082,8 @@
 | 246 | [Carlos Rios](https://github.com/carlosrios1) <sub>&#64;carlosrios1</sub> | **96** | 93 | 0 | 0 | 0 |
 | 247 | [AlejoDev](https://github.com/AlejoUziel) <sub>&#64;AlejoUziel</sub> | **96** | 72 | 15 | 0 | 0 |
 | 248 | [Olga Sarmiento](https://github.com/201800131-boop) <sub>&#64;201800131-boop</sub> | **95** | 89 | 0 | 0 | 0 |
-| 249 | [Raf](https://github.com/JRafaelLobo) <sub>&#64;JRafaelLobo</sub> | **95** | 80 | 9 | 0 | 0 |
-| 250 | [arnold funez](https://github.com/arnolds2014-cmd) <sub>&#64;arnolds2014-cmd</sub> | **94** | 85 | 0 | 0 | 0 |
+| 249 | [Jackyr Antonio Discua Calix](https://github.com/JackyrDC) <sub>&#64;JackyrDC</sub> | **95** | 80 | 1 | 0 | 0 |
+| 250 | [Raf](https://github.com/JRafaelLobo) <sub>&#64;JRafaelLobo</sub> | **95** | 80 | 9 | 0 | 0 |
 
 </details>
 
@@ -1092,9 +1092,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [German Mendoza](https://github.com/GFernando98) <sub>&#64;GFernando98</sub> | **94** | 83 | 6 | 0 | 0 |
-| 252 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **93** | 91 | 0 | 0 | 0 |
-| 253 | [Jackyr Antonio Discua Calix](https://github.com/JackyrDC) <sub>&#64;JackyrDC</sub> | **93** | 76 | 1 | 0 | 0 |
+| 251 | [arnold funez](https://github.com/arnolds2014-cmd) <sub>&#64;arnolds2014-cmd</sub> | **94** | 85 | 0 | 0 | 0 |
+| 252 | [German Mendoza](https://github.com/GFernando98) <sub>&#64;GFernando98</sub> | **94** | 83 | 6 | 0 | 0 |
+| 253 | [Daniel Alvarez](https://github.com/djag07907) <sub>&#64;djag07907</sub> | **93** | 91 | 0 | 0 | 0 |
 | 254 | [Hernan Reyes](https://github.com/hernanhrm) <sub>&#64;hernanhrm</sub> | **92** | 35 | 26 | 1 | 23 |
 | 255 | [Marlon G. Sandoval](https://github.com/mgsandoval) <sub>&#64;mgsandoval</sub> | **90** | 79 | 3 | 0 | 0 |
 | 256 | [Jose Rubio](https://github.com/Jos467) <sub>&#64;Jos467</sub> | **90** | 74 | 0 | 0 | 0 |

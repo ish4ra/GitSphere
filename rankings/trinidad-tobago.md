@@ -131,20 +131,20 @@
 <td align="right">16</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echox"><b>labstack/echox</b></a><br><sub>Echo cookbook and website</sub></td>
 <td align="right"><b>438</b></td>
-<td align="right">298</td>
+<td align="right">297</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/nimit95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS"><b>nimit95/Real-world-Design-Patterns-Node-JS</b></a><br><sub>All the 23 (GoF) design patterns implemented in Javascript with Real World Example using Node.js APIs</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">61</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/ZORG-Jailbreak-Prompt-Text"><b>trinib/ZORG-Jailbreak-Prompt-Text</b></a> <sub>archived</sub><br><sub>Bypass restricted and censored content on AI chat prompts 😈</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>329</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 13 | ██████▌ | 2.1k | #8 <a href="https://github.com/chrisdev/django-pandas">chrisdev/django-pandas</a> |
 | CSS | 12 | ██████ | 1.8k | #13 <a href="https://github.com/callmenick/Animating-Hamburger-Icons">callmenick/Animating-Hamburger-Icons</a> |
 | Go | 7 | ███▌ | 36k | #1 <a href="https://github.com/labstack/echo">labstack/echo</a> |
-| JavaScript | 7 | ███▌ | 713 | #17 <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS">nimit95/Real-world-Design-Patterns-Node…</a> |
+| JavaScript | 7 | ███▌ | 714 | #17 <a href="https://github.com/nimit95/Real-world-Design-Patterns-Node-JS">nimit95/Real-world-Design-Patterns-Node…</a> |
 | Lua | 7 | ███▌ | 583 | #19 <a href="https://github.com/creativenull/efmls-configs-nvim">creativenull/efmls-configs-nvim</a> |
 | Swift | 5 | ██▌ | 2.5k | #4 <a href="https://github.com/inket/MacSymbolicator">inket/MacSymbolicator</a> |
 | Shell | 4 | ██ | 9.8k | #2 <a href="https://github.com/toniblyx/my-arsenal-of-aws-security-tools">toniblyx/my-arsenal-of-aws-security-too…</a> |

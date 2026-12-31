@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/kasketis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasketis/netfox"><b>kasketis/netfox</b></a><br><sub>A lightweight, one line setup, iOS / OSX network debugging library! 🦊</sub></td>
-<td align="right"><b>3,754</b></td>
+<td align="right"><b>3,752</b></td>
 <td align="right">403</td>
 <td>Swift</td>
 </tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,641</b></td>
-<td align="right">328</td>
+<td align="right"><b>3,644</b></td>
+<td align="right">330</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
-<td align="right"><b>2,897</b></td>
+<td align="right"><b>2,896</b></td>
 <td align="right">1,260</td>
 <td>Python</td>
 </tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Cranot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cranot/claude-code-guide"><b>Cranot/claude-code-guide</b></a><br><sub>The Complete Claude Code CLI Guide - Live &amp; Auto-Updated Every 2 Days</sub></td>
-<td align="right"><b>2,867</b></td>
-<td align="right">311</td>
+<td align="right"><b>2,865</b></td>
+<td align="right">312</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/chrisk44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisk44/Hijacker"><b>chrisk44/Hijacker</b></a> <sub>archived</sub><br><sub>Aircrack, Airodump, Aireplay, MDK3 and Reaver GUI Application for Android</sub></td>
-<td align="right"><b>2,599</b></td>
-<td align="right">463</td>
+<td align="right"><b>2,600</b></td>
+<td align="right">464</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sfikas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfikas/medical-imaging-datasets"><b>sfikas/medical-imaging-datasets</b></a><br><sub>A list of Medical imaging datasets.</sub></td>
-<td align="right"><b>2,587</b></td>
+<td align="right"><b>2,586</b></td>
 <td align="right">444</td>
 <td>—</td>
 </tr>
@@ -263,15 +263,15 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,302</b></td>
-<td align="right">157</td>
+<td align="right"><b>2,303</b></td>
+<td align="right">158</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
 <td align="right"><b>2,259</b></td>
-<td align="right">254</td>
+<td align="right">256</td>
 <td>Python</td>
 </tr>
 <tr>

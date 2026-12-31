@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;396k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;396k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KE.json">JSON</a>
 
 </div>
 
@@ -1160,22 +1160,22 @@
 | 316 | [Benjamin Okwama](https://github.com/okwama) <sub>&#64;okwama</sub> | **259** | 241 | 1 | 0 | 0 |
 | 317 | [Maxwell Githinji](https://github.com/MuthonduG) <sub>&#64;MuthonduG</sub> | **259** | 186 | 51 | 0 | 4 |
 | 318 | [Samuel Owino](https://github.com/samuelowino) <sub>&#64;samuelowino</sub> | **259** | 134 | 4 | 56 | 59 |
-| 319 | [Charles Swaleh](https://github.com/mashm3ll0w) <sub>&#64;mashm3ll0w</sub> | **258** | 243 | 3 | 0 | 0 |
-| 320 | [PETER MUHUMUKI](https://github.com/peterkahumu) <sub>&#64;peterkahumu</sub> | **258** | 217 | 18 | 1 | 0 |
-| 321 | [Abigael Ongwae](https://github.com/abbykerry) <sub>&#64;abbykerry</sub> | **258** | 142 | 47 | 12 | 0 |
-| 322 | [Patiencewantae123](https://github.com/Patiencewantae123) <sub>&#64;Patiencewantae123</sub> | **256** | 219 | 20 | 0 | 2 |
-| 323 | [Mary Wangui](https://github.com/Zeegaths) <sub>&#64;Zeegaths</sub> | **255** | 204 | 17 | 1 | 0 |
-| 324 | [Mumbi](https://github.com/Mumbi286) <sub>&#64;Mumbi286</sub> | **254** | 194 | 8 | 0 | 0 |
-| 325 | [Wanjiru Catherine](https://github.com/WanjiruCate) <sub>&#64;WanjiruCate</sub> | **253** | 174 | 32 | 42 | 4 |
-| 326 | [Mantis](https://github.com/omaomach) <sub>&#64;omaomach</sub> | **252** | 238 | 0 | 0 | 0 |
-| 327 | [Victor Yegon](https://github.com/Kipngetich222) <sub>&#64;Kipngetich222</sub> | **252** | 178 | 67 | 0 | 0 |
-| 328 | [Austin Obimbo](https://github.com/Obimbo07) <sub>&#64;Obimbo07</sub> | **251** | 184 | 19 | 2 | 13 |
-| 329 | [sam&#95;wanyua](https://github.com/samwanyua) <sub>&#64;samwanyua</sub> | **250** | 203 | 31 | 0 | 6 |
-| 330 | [Alex Muturi](https://github.com/alex-migwi) <sub>&#64;alex-migwi</sub> | **247** | 212 | 5 | 0 | 0 |
-| 331 | [FAITH AUDISA](https://github.com/PCB-faith-audi) <sub>&#64;PCB-faith-audi</sub> | **247** | 203 | 1 | 0 | 0 |
-| 332 | [Clément Habinshuti](https://github.com/habbes) <sub>&#64;habbes</sub> | **246** | 238 | 0 | 4 | 1 |
-| 333 | [MAURICE ODHIAMBO OMBEWA](https://github.com/MauriceOmbewa) <sub>&#64;MauriceOmbewa</sub> | **246** | 233 | 0 | 0 | 0 |
-| 334 | [Clement Ochieng](https://github.com/Oclemy) <sub>&#64;Oclemy</sub> | **245** | 232 | 0 | 0 | 0 |
+| 319 | [PETER MUHUMUKI](https://github.com/peterkahumu) <sub>&#64;peterkahumu</sub> | **258** | 217 | 18 | 1 | 0 |
+| 320 | [Abigael Ongwae](https://github.com/abbykerry) <sub>&#64;abbykerry</sub> | **258** | 142 | 47 | 12 | 0 |
+| 321 | [Patiencewantae123](https://github.com/Patiencewantae123) <sub>&#64;Patiencewantae123</sub> | **256** | 219 | 20 | 0 | 2 |
+| 322 | [Mary Wangui](https://github.com/Zeegaths) <sub>&#64;Zeegaths</sub> | **255** | 204 | 17 | 1 | 0 |
+| 323 | [Mumbi](https://github.com/Mumbi286) <sub>&#64;Mumbi286</sub> | **254** | 194 | 8 | 0 | 0 |
+| 324 | [Wanjiru Catherine](https://github.com/WanjiruCate) <sub>&#64;WanjiruCate</sub> | **253** | 174 | 32 | 42 | 4 |
+| 325 | [Mantis](https://github.com/omaomach) <sub>&#64;omaomach</sub> | **252** | 238 | 0 | 0 | 0 |
+| 326 | [Victor Yegon](https://github.com/Kipngetich222) <sub>&#64;Kipngetich222</sub> | **252** | 178 | 67 | 0 | 0 |
+| 327 | [Austin Obimbo](https://github.com/Obimbo07) <sub>&#64;Obimbo07</sub> | **251** | 184 | 19 | 2 | 13 |
+| 328 | [sam&#95;wanyua](https://github.com/samwanyua) <sub>&#64;samwanyua</sub> | **250** | 203 | 31 | 0 | 6 |
+| 329 | [Alex Muturi](https://github.com/alex-migwi) <sub>&#64;alex-migwi</sub> | **247** | 212 | 5 | 0 | 0 |
+| 330 | [FAITH AUDISA](https://github.com/PCB-faith-audi) <sub>&#64;PCB-faith-audi</sub> | **247** | 203 | 1 | 0 | 0 |
+| 331 | [Clément Habinshuti](https://github.com/habbes) <sub>&#64;habbes</sub> | **246** | 238 | 0 | 4 | 1 |
+| 332 | [MAURICE ODHIAMBO OMBEWA](https://github.com/MauriceOmbewa) <sub>&#64;MauriceOmbewa</sub> | **246** | 233 | 0 | 0 | 0 |
+| 333 | [Clement Ochieng](https://github.com/Oclemy) <sub>&#64;Oclemy</sub> | **245** | 232 | 0 | 0 | 0 |
+| 334 | [Charles Swaleh](https://github.com/mashm3ll0w) <sub>&#64;mashm3ll0w</sub> | **245** | 229 | 3 | 0 | 1 |
 | 335 | [Alphius Wambua](https://github.com/Sparrowan) <sub>&#64;Sparrowan</sub> | **244** | 190 | 40 | 0 | 1 |
 | 336 | [Githu Kelvin](https://github.com/githukelvin) <sub>&#64;githukelvin</sub> | **241** | 238 | 0 | 0 | 0 |
 | 337 | [0x01](https://github.com/MurungaOwen) <sub>&#64;MurungaOwen</sub> | **241** | 202 | 14 | 4 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,383 of 2,434 discovered developers (1,051 awaiting measurement).
+- **Measured:** 1,383 of 2,444 discovered developers (1,061 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 144 in round 1.

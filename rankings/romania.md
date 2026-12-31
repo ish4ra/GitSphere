@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/micku7zu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/micku7zu/vanilla-tilt.js"><b>micku7zu/vanilla-tilt.js</b></a><br><sub>A smooth 3D tilt javascript library.</sub></td>
-<td align="right"><b>4,015</b></td>
+<td align="right"><b>4,014</b></td>
 <td align="right">184</td>
 <td>JavaScript</td>
 </tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,300</b></td>
-<td align="right">352</td>
+<td align="right"><b>3,303</b></td>
+<td align="right">351</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/cristianbote.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cristianbote/goober"><b>cristianbote/goober</b></a><br><sub>🥜 goober, a less than 1KB 🎉 css-in-js alternative with a familiar API</sub></td>
 <td align="right"><b>3,278</b></td>
-<td align="right">150</td>
+<td align="right">152</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -257,13 +257,13 @@
 <td align="right">34</td>
 <td><img src="https://github.com/react-ui-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/react-ui-kit/dribbble2react"><b>react-ui-kit/dribbble2react</b></a><br><sub>Transform Dribbble designs to React-Native code &#124; Shop UI Kit &gt;&gt;</sub></td>
 <td align="right"><b>2,554</b></td>
-<td align="right">1,335</td>
+<td align="right">1,334</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,332</b></td>
+<td align="right"><b>2,333</b></td>
 <td align="right">166</td>
 <td>TypeScript</td>
 </tr>

@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/XlsxWriter"><b>jmcnamara/XlsxWriter</b></a><br><sub>A Python module for creating Excel XLSX files.</sub></td>
 <td align="right"><b>4,009</b></td>
-<td align="right">702</td>
+<td align="right">703</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-notify"><b>rcarriga/nvim-notify</b></a><br><sub>A fancy, configurable, notification manager for NeoVim</sub></td>
-<td align="right"><b>3,571</b></td>
+<td align="right"><b>3,570</b></td>
 <td align="right">105</td>
 <td>Lua</td>
 </tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-dap-ui"><b>rcarriga/nvim-dap-ui</b></a><br><sub>A UI for nvim-dap</sub></td>
-<td align="right"><b>3,409</b></td>
+<td align="right"><b>3,410</b></td>
 <td align="right">133</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/boramalper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boramalper/magnetico"><b>boramalper/magnetico</b></a> <sub>archived</sub><br><sub>Autonomous (self-hosted) BitTorrent DHT search engine suite.</sub></td>
-<td align="right"><b>3,125</b></td>
+<td align="right"><b>3,124</b></td>
 <td align="right">363</td>
 <td>Go</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/Fido"><b>pbatard/Fido</b></a><br><sub>A PowerShell script to download Windows or UEFI Shell ISOs</sub></td>
-<td align="right"><b>2,950</b></td>
+<td align="right"><b>2,952</b></td>
 <td align="right">256</td>
 <td>PowerShell</td>
 </tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
 <td align="right"><b>2,840</b></td>
-<td align="right">265</td>
+<td align="right">264</td>
 <td>—</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/usablica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/usablica/front-end-frameworks"><b>usablica/front-end-frameworks</b></a><br><sub>A collection of best front-end frameworks for faster and easier web development.</sub></td>
-<td align="right"><b>2,777</b></td>
+<td align="right"><b>2,776</b></td>
 <td align="right">310</td>
 <td>—</td>
 </tr>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/sentriz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sentriz/gonic"><b>sentriz/gonic</b></a><br><sub>music streaming server / free-software subsonic server API implementation</sub></td>
-<td align="right"><b>2,696</b></td>
-<td align="right">191</td>
+<td align="right"><b>2,697</b></td>
+<td align="right">193</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/markdregan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markdregan/Bayesian-Modelling-in-Python"><b>markdregan/Bayesian-Modelling-in-Python</b></a><br><sub>A python tutorial on bayesian modeling techniques (PyMC3)</sub></td>
-<td align="right"><b>2,498</b></td>
+<td align="right"><b>2,497</b></td>
 <td align="right">400</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
-<td align="right"><b>2,404</b></td>
+<td align="right"><b>2,405</b></td>
 <td align="right">533</td>
 <td>C</td>
 </tr>
@@ -355,13 +355,13 @@
 <td align="right">48</td>
 <td><img src="https://github.com/moneymanagerex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moneymanagerex/moneymanagerex"><b>moneymanagerex/moneymanagerex</b></a><br><sub>Money Manager Ex is an easy to use, money management application built with wxWidgets</sub></td>
 <td align="right"><b>2,315</b></td>
-<td align="right">362</td>
+<td align="right">363</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,306</b></td>
+<td align="right"><b>2,310</b></td>
 <td align="right">123</td>
 <td>Swift</td>
 </tr>

@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/MiguelT18"><img src="https://avatars.githubusercontent.com/u/64659722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelT18"><b>Miguel Teran</b></a><br><sub>&#64;MiguelT18</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><sub>Tarija, Bolivia</sub></td>
 </tr>
 <tr>

@@ -298,15 +298,15 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/hxehex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hxehex/russia-mobile-internet-whitelist"><b>hxehex/russia-mobile-internet-whitelist</b></a><br><sub>a list of domains and ips that stay live in russia when the mobile internet gets restricted</sub></td>
-<td align="right"><b>3,862</b></td>
+<td align="right"><b>3,863</b></td>
 <td align="right">107</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/AChep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AChep/keyguard-app"><b>AChep/keyguard-app</b></a><br><sub>Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePas…</sub></td>
-<td align="right"><b>3,847</b></td>
-<td align="right">140</td>
+<td align="right"><b>3,852</b></td>
+<td align="right">142</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -320,14 +320,14 @@
 <td align="right">43</td>
 <td><img src="https://github.com/denji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denji/awesome-perf-testing"><b>denji/awesome-perf-testing</b></a><br><sub>Web services, RESTful APIs, network protocols, message brokers, databases, storage and clusters benchmark/testing/debug…</sub></td>
 <td align="right"><b>3,797</b></td>
-<td align="right">266</td>
+<td align="right">267</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeExplode"><b>Tyrrrz/YoutubeExplode</b></a><br><sub>Abstraction layer over YouTube&#39;s internal API</sub></td>
-<td align="right"><b>3,774</b></td>
-<td align="right">604</td>
+<td align="right"><b>3,777</b></td>
+<td align="right">605</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/RevenantX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RevenantX/LiteNetLib"><b>RevenantX/LiteNetLib</b></a><br><sub>Lite reliable UDP library for Mono and .NET</sub></td>
 <td align="right"><b>3,650</b></td>
-<td align="right">539</td>
+<td align="right">540</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -369,21 +369,21 @@
 <td align="right">50</td>
 <td><img src="https://github.com/web-padawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web-padawan/awesome-web-components"><b>web-padawan/awesome-web-components</b></a><br><sub>A curated list of awesome Web Components resources.</sub></td>
 <td align="right"><b>3,643</b></td>
-<td align="right">245</td>
+<td align="right">243</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/croffasia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/croffasia/itsaplan"><b>croffasia/itsaplan</b></a><br><sub>⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and…</sub></td>
-<td align="right"><b>3,547</b></td>
-<td align="right">489</td>
+<td align="right"><b>3,554</b></td>
+<td align="right">495</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/suncalc"><b>mourner/suncalc</b></a><br><sub>A tiny JavaScript library for calculating sun/moon positions and phases.</sub></td>
-<td align="right"><b>3,533</b></td>
-<td align="right">449</td>
+<td align="right"><b>3,534</b></td>
+<td align="right">450</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Persei"><b>Yalantis/Persei</b></a><br><sub>Animated top menu for UITableView / UICollectionView / UIScrollView written in Swift</sub></td>
-<td align="right"><b>3,416</b></td>
+<td align="right"><b>3,415</b></td>
 <td align="right">306</td>
 <td>Swift</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/easymodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easymodo/qimgv"><b>easymodo/qimgv</b></a><br><sub>Image viewer. Fast, easy to use. Optional video support.</sub></td>
-<td align="right"><b>3,191</b></td>
+<td align="right"><b>3,189</b></td>
 <td align="right">232</td>
 <td>C++</td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/rashevskyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rashevskyv/dbi"><b>rashevskyv/dbi</b></a><br><sub>Author is duckbill</sub></td>
-<td align="right"><b>3,038</b></td>
+<td align="right"><b>3,042</b></td>
 <td align="right">138</td>
 <td>Python</td>
 </tr>
@@ -453,20 +453,20 @@
 <td align="right">62</td>
 <td><img src="https://github.com/cawa-93.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cawa-93/vite-electron-builder"><b>cawa-93/vite-electron-builder</b></a><br><sub>Secure boilerplate for Electron app based on Vite. TypeScript + Vue/React/Angular/Svelte/Vanilla</sub></td>
 <td align="right"><b>2,992</b></td>
-<td align="right">297</td>
+<td align="right">296</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/MacPaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MacPaw/OpenAI"><b>MacPaw/OpenAI</b></a><br><sub>Swift community driven package for OpenAI public API</sub></td>
-<td align="right"><b>2,971</b></td>
-<td align="right">525</td>
+<td align="right"><b>2,972</b></td>
+<td align="right">526</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/ApplikeySolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApplikeySolutions/VegaScroll"><b>ApplikeySolutions/VegaScroll</b></a><br><sub>↕️ VegaScroll is a lightweight animation flowlayout for UICollectionView completely written in Swift 4, compatible with…</sub></td>
-<td align="right"><b>2,898</b></td>
+<td align="right"><b>2,897</b></td>
 <td align="right">175</td>
 <td>Swift</td>
 </tr>
@@ -481,13 +481,13 @@
 <td align="right">66</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/GuillotineMenu"><b>Yalantis/GuillotineMenu</b></a><br><sub>Our Guillotine Menu Transitioning Animation implemented in Swift reminds a bit of a notorious killing machine.</sub></td>
 <td align="right"><b>2,872</b></td>
-<td align="right">247</td>
+<td align="right">248</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/LightBulb"><b>Tyrrrz/LightBulb</b></a><br><sub>Reduces eye strain by adjusting screen gamma based on the current time</sub></td>
-<td align="right"><b>2,869</b></td>
+<td align="right"><b>2,871</b></td>
 <td align="right">181</td>
 <td>C#</td>
 </tr>
@@ -495,13 +495,13 @@
 <td align="right">68</td>
 <td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/rbush"><b>mourner/rbush</b></a><br><sub>RBush — a high-performance JavaScript R-tree-based 2D spatial index for points and rectangles</sub></td>
 <td align="right"><b>2,798</b></td>
-<td align="right">257</td>
+<td align="right">256</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/RazrFalcon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RazrFalcon/cargo-bloat"><b>RazrFalcon/cargo-bloat</b></a><br><sub>Find out what takes most of the space in your executable.</sub></td>
-<td align="right"><b>2,787</b></td>
+<td align="right"><b>2,786</b></td>
 <td align="right">60</td>
 <td>Rust</td>
 </tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Side-Menu.iOS"><b>Yalantis/Side-Menu.iOS</b></a><br><sub>Animated side menu with customizable UI</sub></td>
-<td align="right"><b>2,704</b></td>
-<td align="right">314</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-faker"><b>APIs-guru/graphql-faker</b></a><br><sub>🎲 Mock or extend your GraphQL API with faked data. No coding required.</sub></td>
 <td align="right"><b>2,704</b></td>
 <td align="right">226</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Side-Menu.iOS"><b>Yalantis/Side-Menu.iOS</b></a><br><sub>Animated side menu with customizable UI</sub></td>
+<td align="right"><b>2,703</b></td>
+<td align="right">314</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -557,21 +557,21 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/SnosMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SnosMe/awakened-poe-trade"><b>SnosMe/awakened-poe-trade</b></a><br><sub>:heavy&#95;dollar&#95;sign: :hammer: Path of Exile app for price checking</sub></td>
-<td align="right"><b>2,656</b></td>
-<td align="right">888</td>
+<td align="right"><b>2,657</b></td>
+<td align="right">895</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/dkrivoruchko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkrivoruchko/ScreenStream"><b>dkrivoruchko/ScreenStream</b></a><br><sub>ScreenStream Android App</sub></td>
-<td align="right"><b>2,635</b></td>
+<td align="right"><b>2,637</b></td>
 <td align="right">525</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/nortikin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nortikin/sverchok"><b>nortikin/sverchok</b></a><br><sub>Node-based visual programming for parametric 3D modeling and computational geometry in Blender</sub></td>
-<td align="right"><b>2,627</b></td>
+<td align="right"><b>2,629</b></td>
 <td align="right">257</td>
 <td>Python</td>
 </tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/SergiusTheBest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergiusTheBest/plog"><b>SergiusTheBest/plog</b></a><br><sub>Portable, simple and extensible C++ logging library</sub></td>
 <td align="right"><b>2,610</b></td>
-<td align="right">407</td>
+<td align="right">406</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -612,22 +612,22 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/simplify-js"><b>mourner/simplify-js</b></a><br><sub>High-performance JavaScript polyline simplification library</sub></td>
-<td align="right"><b>2,387</b></td>
-<td align="right">211</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
+<td align="right"><b>2,389</b></td>
+<td align="right">158</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
-<td align="right"><b>2,378</b></td>
-<td align="right">155</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/mourner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mourner/simplify-js"><b>mourner/simplify-js</b></a><br><sub>High-performance JavaScript polyline simplification library</sub></td>
+<td align="right"><b>2,387</b></td>
+<td align="right">212</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/samoshkin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samoshkin/tmux-config"><b>samoshkin/tmux-config</b></a><br><sub>Tmux configuration, that supercharges your tmux to build cozy and cool terminal environment</sub></td>
-<td align="right"><b>2,311</b></td>
+<td align="right"><b>2,312</b></td>
 <td align="right">514</td>
 <td>Shell</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/DisplaySwitcher"><b>Yalantis/DisplaySwitcher</b></a><br><sub>Custom transition between two collection view layouts</sub></td>
 <td align="right"><b>2,295</b></td>
-<td align="right">184</td>
+<td align="right">183</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/vshymanskyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshymanskyy/TinyGSM"><b>vshymanskyy/TinyGSM</b></a><br><sub>A small Arduino library for GSM modules, that just works</sub></td>
 <td align="right"><b>2,239</b></td>
-<td align="right">795</td>
+<td align="right">794</td>
 <td>C++</td>
 </tr>
 <tr>

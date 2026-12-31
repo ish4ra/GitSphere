@@ -332,23 +332,23 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">50</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/ccpend"><img src="https://avatars.githubusercontent.com/u/7973625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccpend"><b>大师</b></a><br><sub>&#64;ccpend</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">30</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/killroy42"><img src="https://avatars.githubusercontent.com/u/1201793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killroy42"><b>Sven Neumann</b></a><br><sub>&#64;killroy42</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">29</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/marian2js"><img src="https://avatars.githubusercontent.com/u/4909681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marian2js"><b>Mariano Pardo</b></a><br><sub>&#64;marian2js</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">50</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/JaminCO"><img src="https://avatars.githubusercontent.com/u/76646536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaminCO"><b>Jamin Onuegbu</b></a><br><sub>&#64;JaminCO</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
@@ -979,8 +979,8 @@
 | 337 | [Gerard Tabone](https://github.com/gertab) <sub>&#64;gertab</sub> | **9** | 17 | <sub>Malta</sub> |
 | 338 | [Joakim Koljonen](https://github.com/koljonen) <sub>&#64;koljonen</sub> | **9** | 17 | <sub>Malta</sub> |
 | 339 | [Bence Papp](https://github.com/pappbence96) <sub>&#64;pappbence96</sub> | **9** | 16 | <sub>Malta</sub> |
-| 340 | [pan](https://github.com/therealpan) <sub>&#64;therealpan</sub> | **9** | 15 | <sub>Malta, London</sub> |
-| 341 | [Mathéo Allart](https://github.com/Mallart) <sub>&#64;Mallart</sub> | **9** | 14 | <sub>Hal-Tarxien, Malta</sub> |
+| 340 | [Mathéo Allart](https://github.com/Mallart) <sub>&#64;Mallart</sub> | **9** | 15 | <sub>Hal-Tarxien, Malta</sub> |
+| 341 | [pan](https://github.com/therealpan) <sub>&#64;therealpan</sub> | **9** | 15 | <sub>Malta, London</sub> |
 | 342 | [sasamil](https://github.com/sasamil) <sub>&#64;sasamil</sub> | **9** | 13 | <sub>Malta</sub> |
 | 343 | [Aleksandrs Antonovs](https://github.com/alex-ant) <sub>&#64;alex-ant</sub> | **9** | 12 | <sub>Malta</sub> |
 | 344 | [Daryl Ruggier](https://github.com/darylruggier) <sub>&#64;darylruggier</sub> | **9** | 12 | <sub>Malta</sub> |
@@ -1436,7 +1436,7 @@
 | 778 | [Akhil M Anil](https://github.com/akhil-anil-dev) <sub>&#64;akhil-anil-dev</sub> | **2** | 40 | <sub>Malta</sub> |
 | 779 | [balop3e](https://github.com/balop3e) <sub>&#64;balop3e</sub> | **2** | 37 | <sub>Malta</sub> |
 | 780 | [Star Xu](https://github.com/Theodoer) <sub>&#64;Theodoer</sub> | **2** | 31 | <sub>Valletta</sub> |
-| 781 | [A Very Private Gentleman](https://github.com/Quekka) <sub>&#64;Quekka</sub> | **2** | 28 | <sub>Valletta, Malta</sub> |
+| 781 | [A Very Private Gentleman](https://github.com/Quekka) <sub>&#64;Quekka</sub> | **2** | 29 | <sub>Valletta, Malta</sub> |
 | 782 | [Ryan Aquilina](https://github.com/Sterlingryan) <sub>&#64;Sterlingryan</sub> | **2** | 27 | <sub>Malta</sub> |
 | 783 | [Shane Grech](https://github.com/sgrech) <sub>&#64;sgrech</sub> | **2** | 26 | <sub>Malta</sub> |
 | 784 | [Abdelrahman Ali](https://github.com/Abdelrahman-Nabil) <sub>&#64;Abdelrahman-Nabil</sub> | **2** | 25 | <sub>Naxxar, Malta</sub> |
@@ -1591,7 +1591,7 @@
 | 933 | [Yannick Roger](https://github.com/yannickro) <sub>&#64;yannickro</sub> | **2** | 0 | <sub>Malta</sub> |
 | 934 | [Angel Luis Araoz Morales](https://github.com/Angel-cuba) <sub>&#64;Angel-cuba</sub> | **1** | 133 | <sub>Pembroke, Malta</sub> |
 | 935 | [Jonathan Mallia](https://github.com/jonimatix) <sub>&#64;jonimatix</sub> | **1** | 69 | <sub>Malta</sub> |
-| 936 | [Jonathan Vella](https://github.com/Jvella94) <sub>&#64;Jvella94</sub> | **1** | 43 | <sub>Malta</sub> |
+| 936 | [Jonathan Vella](https://github.com/Jvella94) <sub>&#64;Jvella94</sub> | **1** | 44 | <sub>Malta</sub> |
 | 937 | [Ryan Agius](https://github.com/ryagi97) <sub>&#64;ryagi97</sub> | **1** | 41 | <sub>Malta</sub> |
 | 938 | [Ezekiel Ibegbunam](https://github.com/ezekielibe) <sub>&#64;ezekielibe</sub> | **1** | 36 | <sub>Malta</sub> |
 | 939 | [Olivier](https://github.com/olivierflying747-8) <sub>&#64;olivierflying747-8</sub> | **1** | 36 | <sub>Malta</sub> |

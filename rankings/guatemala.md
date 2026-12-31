@@ -102,8 +102,8 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/andrescv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrescv/jupiter"><b>andrescv/jupiter</b></a><br><sub>RISC-V Assembler and Runtime Simulator</sub></td>
-<td align="right"><b>452</b></td>
-<td align="right">40</td>
+<td align="right"><b>453</b></td>
+<td align="right">41</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 4.0k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
-| JavaScript | 10 | █████ | 971 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
+| JavaScript | 10 | █████ | 972 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
 | No language detected | 9 | ████▌ | 779 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
 | Java | 6 | ███ | 240 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |

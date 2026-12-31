@@ -61,20 +61,20 @@
 <td align="right">6</td>
 <td><img src="https://github.com/mars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mars/create-react-app-buildpack"><b>mars/create-react-app-buildpack</b></a> <sub>archived</sub><br><sub>⚛️ Heroku Buildpack for create-react-app: static hosting for React.js web apps</sub></td>
 <td align="right"><b>3,228</b></td>
-<td align="right">622</td>
+<td align="right">621</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/Xpatch"><b>WindySha/Xpatch</b></a><br><sub>This is a tool to repackage apk file, then the apk can load any xposed modules installed in the device. It is another w…</sub></td>
-<td align="right"><b>3,073</b></td>
+<td align="right"><b>3,075</b></td>
 <td align="right">429</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mvp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mvp/uhubctl"><b>mvp/uhubctl</b></a><br><sub>uhubctl - USB hub per-port power control</sub></td>
-<td align="right"><b>2,922</b></td>
+<td align="right"><b>2,921</b></td>
 <td align="right">270</td>
 <td>C</td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/yaaw"><b>binux/yaaw</b></a><br><sub>Yet Another Aria2 Webui in pure HTML/CSS/Javascirpt</sub></td>
 <td align="right"><b>2,352</b></td>
-<td align="right">397</td>
+<td align="right">396</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/ManifestEditor"><b>WindySha/ManifestEditor</b></a><br><sub>This is a tool used to modify Android Manifest binary file.</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">116</td>
 <td>Java</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-giveaways"><b>Androz2091/discord-giveaways</b></a><br><sub>🎉 Complete framework to facilitate the creation of giveaways using discord.js</sub></td>
 <td align="right"><b>331</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><img src="https://github.com/sosedoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sosedoff/gitkit"><b>sosedoff/gitkit</b></a><br><sub>Git toolkit for Go: Smart HTTP server, SSH server, hook receiver</sub></td>
 <td align="right"><b>318</b></td>
-<td align="right">52</td>
+<td align="right">51</td>
 <td>Go</td>
 </tr>
 <tr>

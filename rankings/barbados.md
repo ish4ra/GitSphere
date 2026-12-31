@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/Lacro59.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lacro59/playnite-successstory-plugin"><b>Lacro59/playnite-successstory-plugin</b></a><br><sub>This plugin shows the game achievements in Playnite.</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td>C#</td>
 </tr>
 <tr>

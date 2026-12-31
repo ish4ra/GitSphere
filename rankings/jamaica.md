@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ntfargo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntfargo/Relapse-Exploit"><b>ntfargo/Relapse-Exploit</b></a> <sub>archived</sub><br><sub>Exploit chain for PS5 7.00 - 13.60</sub></td>
-<td align="right"><b>2,780</b></td>
-<td align="right">655</td>
+<td align="right"><b>2,782</b></td>
+<td align="right">652</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Gr1mmie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr1mmie/sumrecon"><b>Gr1mmie/sumrecon</b></a><br><sub>Web recon script. No need to fear, sumrecon is here!</sub></td>
-<td align="right"><b>401</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">91</td>
 <td>Shell</td>
 </tr>
@@ -740,7 +740,7 @@
 | Jupyter Notebook | 6 | ██▌ | 546 | #20 <a href="https://github.com/profConradi/eigenfish">profConradi/eigenfish</a> |
 | HTML | 4 | █▋ | 1.4k | #3 <a href="https://github.com/marchof/java-almanac">marchof/java-almanac</a> |
 | Go | 4 | █▋ | 552 | #12 <a href="https://github.com/JonCooperWorks/judas">JonCooperWorks/judas</a> |
-| Shell | 3 | █▎ | 703 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
+| Shell | 3 | █▎ | 704 | #7 <a href="https://github.com/Gr1mmie/sumrecon">Gr1mmie/sumrecon</a> |
 | No language detected | 3 | █▎ | 375 | #10 <a href="https://github.com/tiannaparris/Data-Analysis-Portfolio">tiannaparris/Data-Analysis-Portfolio</a> |
 | C | 3 | █▎ | 291 | #30 <a href="https://github.com/lab11/polypoint">lab11/polypoint</a> |
 | PowerShell | 3 | █▎ | 212 | #50 <a href="https://github.com/HotCakeX/Privacy-Anonymity-Compartmentalization">HotCakeX/Privacy-Anonymity-Compartmenta…</a> |

@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/khoren93"><img src="https://avatars.githubusercontent.com/u/11523360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khoren93"><b>Khoren Markosyan</b></a><br><sub>&#64;khoren93</sub></td>
-<td align="right"><b>248</b></td>
+<td align="right"><b>249</b></td>
 <td align="right">42</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -1617,11 +1617,11 @@
 | 959 | [Narek](https://github.com/melixetian) <sub>&#64;melixetian</sub> | **9** | 42 | <sub>Yerevan</sub> |
 | 960 | [Aram](https://github.com/arampetrosyann) <sub>&#64;arampetrosyann</sub> | **9** | 40 | <sub>Yerevan, Armenia</sub> |
 | 961 | [Hakob Arakelyan](https://github.com/Hakob) <sub>&#64;Hakob</sub> | **9** | 40 | <sub>Yerevan</sub> |
-| 962 | [Nikita Krutoy](https://github.com/nikitakrutoy) <sub>&#64;nikitakrutoy</sub> | **9** | 40 | <sub>Armenia, Yerevan</sub> |
-| 963 | [Arsen Babajanyan](https://github.com/rikarsen) <sub>&#64;rikarsen</sub> | **9** | 40 | <sub>Yerevan Armenia</sub> |
-| 964 | [Vasily Laushkin](https://github.com/vlaushkin) <sub>&#64;vlaushkin</sub> | **9** | 40 | <sub>Armenia</sub> |
-| 965 | [Gagik Kyurkchyan](https://github.com/kyurkchyan) <sub>&#64;kyurkchyan</sub> | **9** | 39 | <sub>Yerevan</sub> |
-| 966 | [Mushegh](https://github.com/mushdavtyan) <sub>&#64;mushdavtyan</sub> | **9** | 39 | <sub>Yerevan</sub> |
+| 962 | [Mushegh](https://github.com/mushdavtyan) <sub>&#64;mushdavtyan</sub> | **9** | 40 | <sub>Yerevan</sub> |
+| 963 | [Nikita Krutoy](https://github.com/nikitakrutoy) <sub>&#64;nikitakrutoy</sub> | **9** | 40 | <sub>Armenia, Yerevan</sub> |
+| 964 | [Arsen Babajanyan](https://github.com/rikarsen) <sub>&#64;rikarsen</sub> | **9** | 40 | <sub>Yerevan Armenia</sub> |
+| 965 | [Vasily Laushkin](https://github.com/vlaushkin) <sub>&#64;vlaushkin</sub> | **9** | 40 | <sub>Armenia</sub> |
+| 966 | [Gagik Kyurkchyan](https://github.com/kyurkchyan) <sub>&#64;kyurkchyan</sub> | **9** | 39 | <sub>Yerevan</sub> |
 | 967 | [Anton Vlasov](https://github.com/druidvav) <sub>&#64;druidvav</sub> | **9** | 38 | <sub>Yerevan, Armenia</sub> |
 | 968 | [Artem Borzilov](https://github.com/uppi) <sub>&#64;uppi</sub> | **9** | 35 | <sub>Yerevan</sub> |
 | 969 | [Vahe Nikoghosyan](https://github.com/vahe-nikoghosyan) <sub>&#64;vahe-nikoghosyan</sub> | **9** | 35 | <sub>Armenia, Yerevan</sub> |

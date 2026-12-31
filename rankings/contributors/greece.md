@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;546k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;546k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GR.json">JSON</a>
 
 </div>
 
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis · 954 followers</sub></td>
+<td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis · 955 followers</sub></td>
 <td align="right"><b>2,905</b></td>
 <td align="right">2,645</td>
 <td align="right">103</td>
@@ -845,21 +845,21 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/Souvlaki42"><img src="https://avatars.githubusercontent.com/u/77171255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Souvlaki42"><b>Ilias Moulas</b></a><br><sub>&#64;Souvlaki42 · 14 followers</sub></td>
+<td align="right"><b>1,213</b></td>
+<td align="right">1,142</td>
+<td align="right">33</td>
+<td align="right">1</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/polemarxos"><img src="https://avatars.githubusercontent.com/u/8490832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polemarxos"><b>Polemarxos</b></a><br><sub>&#64;polemarxos · 1 followers</sub></td>
 <td align="right"><b>1,202</b></td>
 <td align="right">1,148</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/Souvlaki42"><img src="https://avatars.githubusercontent.com/u/77171255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Souvlaki42"><b>Ilias Moulas</b></a><br><sub>&#64;Souvlaki42 · 15 followers</sub></td>
-<td align="right"><b>1,200</b></td>
-<td align="right">1,125</td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1121,9 +1121,9 @@
 | 277 | [Kyriakos Barbounakis](https://github.com/kbarbounakis) <sub>&#64;kbarbounakis</sub> | **364** | 274 | 67 | 3 | 18 |
 | 278 | [Ilias Thalassochoritis](https://github.com/eliac7) <sub>&#64;eliac7</sub> | **363** | 350 | 9 | 1 | 0 |
 | 279 | [Vagelis P.](https://github.com/vagelisp) <sub>&#64;vagelisp</sub> | **362** | 349 | 10 | 0 | 0 |
-| 280 | [Antony Agrios](https://github.com/kozer) <sub>&#64;kozer</sub> | **360** | 306 | 11 | 0 | 6 |
-| 281 | [George Kontogiannis](https://github.com/kontogiannisg) <sub>&#64;kontogiannisg</sub> | **359** | 332 | 7 | 0 | 17 |
-| 282 | [drazioti](https://github.com/drazioti) <sub>&#64;drazioti</sub> | **357** | 347 | 0 | 0 | 5 |
+| 280 | [drazioti](https://github.com/drazioti) <sub>&#64;drazioti</sub> | **360** | 350 | 0 | 0 | 5 |
+| 281 | [Antony Agrios](https://github.com/kozer) <sub>&#64;kozer</sub> | **360** | 306 | 11 | 0 | 6 |
+| 282 | [George Kontogiannis](https://github.com/kontogiannisg) <sub>&#64;kontogiannisg</sub> | **359** | 332 | 7 | 0 | 17 |
 | 283 | [Tsaousidis Konstantinos](https://github.com/Tsaousidis) <sub>&#64;Tsaousidis</sub> | **356** | 346 | 0 | 0 | 0 |
 | 284 | [georgios Spanos](https://github.com/spaniakos) <sub>&#64;spaniakos</sub> | **356** | 281 | 62 | 0 | 6 |
 | 285 | [Nikos Benakis](https://github.com/NickolasBenakis) <sub>&#64;NickolasBenakis</sub> | **351** | 259 | 81 | 1 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,434 of 2,484 discovered developers (1,050 awaiting measurement).
+- **Measured:** 1,434 of 2,500 discovered developers (1,066 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 149 in round 1.

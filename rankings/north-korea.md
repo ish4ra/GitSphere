@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/wubianxiaoxian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wubianxiaoxian/PureCamera-Demo"><b>wubianxiaoxian/PureCamera-Demo</b></a><br><sub>A custom camera that allows for free cropping of photos upon completion.</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">67</td>
 <td>Objective-C</td>
 </tr>
@@ -742,7 +742,7 @@
 | Rust | 3 | ▉ | 139 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
 | TypeScript | 3 | ▉ | 86 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | HTML | 3 | ▉ | 15 | #57 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
-| Objective-C | 2 | ▋ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
+| Objective-C | 2 | ▋ | 375 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |
 | C++ | 2 | ▋ | 97 | #12 <a href="https://github.com/94q/valorant-internal">94q/valorant-internal</a> |
 | Shell | 2 | ▋ | 33 | #33 <a href="https://github.com/The-Red-Serpent/Red-Teaming">The-Red-Serpent/Red-Teaming</a> |
 | PHP | 1 | ▎ | 157 | #10 <a href="https://github.com/EwingYangs/weixin-order">EwingYangs/weixin-order</a> |

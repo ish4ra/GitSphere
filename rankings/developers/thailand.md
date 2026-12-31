@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lukechilds"><img src="https://avatars.githubusercontent.com/u/2123375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukechilds"><b>Luke Childs</b></a><br><sub>&#64;lukechilds</sub></td>
-<td align="right"><b>1,823</b></td>
+<td align="right"><b>1,824</b></td>
 <td align="right">226</td>
 <td><sub>Thailand</sub></td>
 </tr>
@@ -891,9 +891,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Jittapan Pluemsumran](https://github.com/secretdataz) <sub>&#64;secretdataz</sub> | **115** | 154 | <sub>Bangkok, Thailand</sub> |
-| 252 | [Suntury](https://github.com/Adivise) <sub>&#64;Adivise</sub> | **115** | 68 | <sub>Thailand</sub> |
-| 253 | [Maythiwat Chomchuen](https://github.com/maythiwat) <sub>&#64;maythiwat</sub> | **115** | 24 | <sub>Chiang Mai, Thailand</sub> |
-| 254 | [p16w](https://github.com/msp5382) <sub>&#64;msp5382</sub> | **114** | 93 | <sub>Thailand</sub> |
+| 252 | [p16w](https://github.com/msp5382) <sub>&#64;msp5382</sub> | **115** | 93 | <sub>Thailand</sub> |
+| 253 | [Suntury](https://github.com/Adivise) <sub>&#64;Adivise</sub> | **115** | 68 | <sub>Thailand</sub> |
+| 254 | [Maythiwat Chomchuen](https://github.com/maythiwat) <sub>&#64;maythiwat</sub> | **115** | 24 | <sub>Chiang Mai, Thailand</sub> |
 | 255 | [Sarin Na Wangkanai](https://github.com/wangkanai) <sub>&#64;wangkanai</sub> | **114** | 26 | <sub>Thailand</sub> |
 | 256 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **113** | 220 | <sub>Bangkok, Thailand</sub> |
 | 257 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **113** | 87 | <sub>Bangkok, Thailand</sub> |
@@ -978,7 +978,7 @@
 | 336 | [Supakorn Ieamgomol](https://github.com/supakornn) <sub>&#64;supakornn</sub> | **92** | 97 | <sub>Thailand</sub> |
 | 337 | [rezigned](https://github.com/rezigned) <sub>&#64;rezigned</sub> | **92** | 40 | <sub>Bangkok</sub> |
 | 338 | [&quot;Ta&quot; Virot C.](https://github.com/tvirot) <sub>&#64;tvirot</sub> | **92** | 9 | <sub>Bangkok, Thailand</sub> |
-| 339 | [Oralita](https://github.com/oat431) <sub>&#64;oat431</sub> | **91** | 195 | <sub>Thailand, Earth</sub> |
+| 339 | [Oralita](https://github.com/oat431) <sub>&#64;oat431</sub> | **91** | 196 | <sub>Thailand, Earth</sub> |
 | 340 | [Sahil Muthoo](https://github.com/sahilm) <sub>&#64;sahilm</sub> | **91** | 111 | <sub>Thailand</sub> |
 | 341 | [Suradet PS](https://github.com/suradet-ps) <sub>&#64;suradet-ps</sub> | **91** | 97 | <sub>Thailand</sub> |
 | 342 | [Min Thu Kyaw](https://github.com/thukyaw11) <sub>&#64;thukyaw11</sub> | **91** | 69 | <sub>Thailand</sub> |
@@ -1199,7 +1199,7 @@
 | 549 | [Krittitee Ratchanan](https://github.com/Autoratch) <sub>&#64;Autoratch</sub> | **61** | 35 | <sub>Bangkok Thailand</sub> |
 | 550 | [TizCloud](https://github.com/TizCloud) <sub>&#64;TizCloud</sub> | **61** | 2 | <sub>Bangkok, Thailand</sub> |
 | 551 | [prongbang](https://github.com/prongbang) <sub>&#64;prongbang</sub> | **60** | 776 | <sub>Bangkok, Thailand</sub> |
-| 552 | [Chaiyong Ragkhitwetsagul](https://github.com/cragkhit) <sub>&#64;cragkhit</sub> | **60** | 195 | <sub>Thailand</sub> |
+| 552 | [Chaiyong Ragkhitwetsagul](https://github.com/cragkhit) <sub>&#64;cragkhit</sub> | **60** | 196 | <sub>Thailand</sub> |
 | 553 | [Yothin M](https://github.com/yothinix) <sub>&#64;yothinix</sub> | **60** | 184 | <sub>Bangkok, Thailand</sub> |
 | 554 | [Thanawat Chookes](https://github.com/bossbossk20) <sub>&#64;bossbossk20</sub> | **60** | 119 | <sub>Bangkok, Thailand</sub> |
 | 555 | [Suphakit P.](https://github.com/dethMastery) <sub>&#64;dethMastery</sub> | **60** | 100 | <sub>Chonburi, Thailand</sub> |

@@ -1102,11 +1102,11 @@
 | 460 | [Hemrayev Dovletgeldi](https://github.com/Hemrayev) <sub>&#64;Hemrayev</sub> | **1** | 11 | <sub>Mary</sub> |
 | 461 | [Meylis Atamyradov](https://github.com/meylisatamuradov) <sub>&#64;meylisatamuradov</sub> | **1** | 11 | <sub>Turkmenistan, Mary</sub> |
 | 462 | [NHKM](https://github.com/nhkm) <sub>&#64;nhkm</sub> | **1** | 10 | <sub>Ashgabat</sub> |
-| 463 | [Seyit-design](https://github.com/Seyit-design) <sub>&#64;Seyit-design</sub> | **1** | 10 | <sub>Turkmenistan</sub> |
-| 464 | [baharbaygeldiyeva](https://github.com/baharbaygeldiyeva) <sub>&#64;baharbaygeldiyeva</sub> | **1** | 9 | <sub>Ashgabat/Turkmenistan</sub> |
-| 465 | [Nurmuhammet Kadyrov](https://github.com/hacker0709boy) <sub>&#64;hacker0709boy</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
-| 466 | [baymax22](https://github.com/Mamagul) <sub>&#64;Mamagul</sub> | **1** | 9 | <sub>Turkmenistan Ashgabat</sub> |
-| 467 | [Sadyk Abdyreshit](https://github.com/sadyk-abdyreshit) <sub>&#64;sadyk-abdyreshit</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
+| 463 | [Sadyk Abdyreshit](https://github.com/sadyk-abdyreshit) <sub>&#64;sadyk-abdyreshit</sub> | **1** | 10 | <sub>Ashgabat, Turkmenistan</sub> |
+| 464 | [Seyit-design](https://github.com/Seyit-design) <sub>&#64;Seyit-design</sub> | **1** | 10 | <sub>Turkmenistan</sub> |
+| 465 | [baharbaygeldiyeva](https://github.com/baharbaygeldiyeva) <sub>&#64;baharbaygeldiyeva</sub> | **1** | 9 | <sub>Ashgabat/Turkmenistan</sub> |
+| 466 | [Nurmuhammet Kadyrov](https://github.com/hacker0709boy) <sub>&#64;hacker0709boy</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
+| 467 | [baymax22](https://github.com/Mamagul) <sub>&#64;Mamagul</sub> | **1** | 9 | <sub>Turkmenistan Ashgabat</sub> |
 | 468 | [Agadjan Annamuradov](https://github.com/Agashkaa) <sub>&#64;Agashkaa</sub> | **1** | 8 | <sub>Turkmenistan Ashgabat</sub> |
 | 469 | [Muhammetaly](https://github.com/exstress9-hub) <sub>&#64;exstress9-hub</sub> | **1** | 7 | <sub>Turkmenistan</sub> |
 | 470 | [Rovshen Saryyev- Data Scientist](https://github.com/RovshenS) <sub>&#64;RovshenS</sub> | **1** | 7 | <sub>Ashgabat Turkmenistan</sub> |

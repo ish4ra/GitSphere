@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/plexinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plexinc/pms-docker"><b>plexinc/pms-docker</b></a><br><sub>Plex Media Server Docker repo, for all your PMS docker needs.</sub></td>
-<td align="right"><b>4,054</b></td>
-<td align="right">592</td>
+<td align="right"><b>4,055</b></td>
+<td align="right">591</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/lightly-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lightly-ai/lightly"><b>lightly-ai/lightly</b></a><br><sub>A python library for self-supervised learning and latent world models on images.</sub></td>
-<td align="right"><b>3,851</b></td>
-<td align="right">408</td>
+<td align="right"><b>3,852</b></td>
+<td align="right">412</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -606,15 +606,15 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/olivia-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivia-ai/olivia"><b>olivia-ai/olivia</b></a> <sub>archived</sub><br><sub>💁♀️Your new best friend powered by an artificial neural network</sub></td>
-<td align="right"><b>3,710</b></td>
+<td align="right"><b>3,709</b></td>
 <td align="right">342</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/vernemq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernemq/vernemq"><b>vernemq/vernemq</b></a><br><sub>A distributed MQTT message broker based on Erlang/OTP. Built for high quality &amp; Industrial use cases. The VerneMQ missi…</sub></td>
-<td align="right"><b>3,672</b></td>
-<td align="right">442</td>
+<td align="right"><b>3,671</b></td>
+<td align="right">441</td>
 <td>Erlang</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/antonmedv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonmedv/walk"><b>antonmedv/walk</b></a><br><sub>Terminal file manager</sub></td>
-<td align="right"><b>3,655</b></td>
+<td align="right"><b>3,656</b></td>
 <td align="right">118</td>
 <td>Go</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/xlwings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlwings/xlwings"><b>xlwings/xlwings</b></a><br><sub>xlwings is a Python library that makes it easy to call Python from Excel and vice versa. It works with Excel on Windows…</sub></td>
-<td align="right"><b>3,463</b></td>
+<td align="right"><b>3,462</b></td>
 <td align="right">542</td>
 <td>Python</td>
 </tr>
@@ -669,8 +669,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/root-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/root-project/root"><b>root-project/root</b></a><br><sub>The official repository for ROOT: analyzing, storing and visualizing big data, scientifically</sub></td>
-<td align="right"><b>3,401</b></td>
-<td align="right">1,667</td>
+<td align="right"><b>3,402</b></td>
+<td align="right">1,668</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -684,21 +684,21 @@
 <td align="right">95</td>
 <td><img src="https://github.com/riscv-software-src.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riscv-software-src/riscv-isa-sim"><b>riscv-software-src/riscv-isa-sim</b></a><br><sub>Spike, a RISC-V ISA Simulator</sub></td>
 <td align="right"><b>3,318</b></td>
-<td align="right">1,166</td>
+<td align="right">1,168</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/prs-eth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prs-eth/Marigold"><b>prs-eth/Marigold</b></a><br><sub>&#91;CVPR 2024 - Oral, Best Paper Award Candidate&#93; Marigold: Repurposing Diffusion-Based Image Generators for Monocular Dep…</sub></td>
-<td align="right"><b>3,286</b></td>
+<td align="right"><b>3,287</b></td>
 <td align="right">214</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/qos-ch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qos-ch/logback"><b>qos-ch/logback</b></a><br><sub>The reliable, generic, fast and flexible logging framework for Java.</sub></td>
-<td align="right"><b>3,243</b></td>
-<td align="right">1,406</td>
+<td align="right"><b>3,242</b></td>
+<td align="right">1,407</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/OpenBoard-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBoard-org/OpenBoard"><b>OpenBoard-org/OpenBoard</b></a><br><sub>OpenBoard is a cross-platform interactive whiteboard application intended for use in a classroom setting.</sub></td>
-<td align="right"><b>3,181</b></td>
+<td align="right"><b>3,190</b></td>
 <td align="right">558</td>
 <td>C++</td>
 </tr>
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,181 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,190 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

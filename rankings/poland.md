@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-sieve"><b>hasherezade/pe-sieve</b></a><br><sub>Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellco…</sub></td>
-<td align="right"><b>3,996</b></td>
+<td align="right"><b>3,998</b></td>
 <td align="right">496</td>
 <td>C++</td>
 </tr>
@@ -614,41 +614,41 @@
 <td align="right">85</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-bear"><b>hasherezade/pe-bear</b></a><br><sub>Portable Executable reversing tool with a friendly GUI</sub></td>
 <td align="right"><b>3,950</b></td>
-<td align="right">263</td>
+<td align="right">264</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/wojtekmaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojtekmaj/react-lifecycle-methods-diagram"><b>wojtekmaj/react-lifecycle-methods-diagram</b></a><br><sub>Interactive React Lifecycle Methods diagram.</sub></td>
-<td align="right"><b>3,929</b></td>
+<td align="right"><b>3,930</b></td>
 <td align="right">328</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/notscuffed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notscuffed/repkg"><b>notscuffed/repkg</b></a><br><sub>Wallpaper engine PKG extractor/TEX to image converter</sub></td>
+<td align="right"><b>3,928</b></td>
+<td align="right">309</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/the-moonwitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-moonwitch/Cozette"><b>the-moonwitch/Cozette</b></a><br><sub>A bitmap programming font optimized for coziness 💜</sub></td>
 <td align="right"><b>3,926</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/notscuffed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/notscuffed/repkg"><b>notscuffed/repkg</b></a><br><sub>Wallpaper engine PKG extractor/TEX to image converter</sub></td>
-<td align="right"><b>3,925</b></td>
-<td align="right">308</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">89</td>
 <td><img src="https://github.com/fcambus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcambus/nginx-resources"><b>fcambus/nginx-resources</b></a><br><sub>A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine</sub></td>
-<td align="right"><b>3,897</b></td>
-<td align="right">330</td>
+<td align="right"><b>3,899</b></td>
+<td align="right">329</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/htrace.sh"><b>trimstray/htrace.sh</b></a><br><sub>My simple Swiss Army knife for http/https troubleshooting and profiling.</sub></td>
-<td align="right"><b>3,866</b></td>
+<td align="right"><b>3,867</b></td>
 <td align="right">245</td>
 <td>Shell</td>
 </tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-screens"><b>software-mansion/react-native-screens</b></a><br><sub>Native navigation primitives for your React Native app.</sub></td>
 <td align="right"><b>3,780</b></td>
-<td align="right">851</td>
+<td align="right">852</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -690,35 +690,35 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/krzjoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krzjoa/awesome-python-data-science"><b>krzjoa/awesome-python-data-science</b></a><br><sub>Probably the best curated list of data science software in Python.</sub></td>
-<td align="right"><b>3,677</b></td>
-<td align="right">491</td>
+<td align="right"><b>3,678</b></td>
+<td align="right">492</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/neuronetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neuronetio/gantt-schedule-timeline-calendar"><b>neuronetio/gantt-schedule-timeline-calendar</b></a><br><sub>Gantt Gantt Gantt Timeline Schedule Calendar &#91; javascript gantt, js gantt, projects gantt, timeline, scheduler, gantt t…</sub></td>
 <td align="right"><b>3,643</b></td>
-<td align="right">384</td>
+<td align="right">383</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/ciembor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ciembor/agent-rules-books"><b>ciembor/agent-rules-books</b></a><br><sub>AGENTS.md rules / skills for AI coding agents: Codex, Cursor &amp; Claude Code. Inspired by Clean Code, Refactoring, DDD, C…</sub></td>
-<td align="right"><b>3,589</b></td>
+<td align="right"><b>3,594</b></td>
 <td align="right">624</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/wojciech-kulik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojciech-kulik/FlashSpace"><b>wojciech-kulik/FlashSpace</b></a><br><sub>FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡</sub></td>
-<td align="right"><b>3,584</b></td>
+<td align="right"><b>3,583</b></td>
 <td align="right">69</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/mikolajdobrucki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikolajdobrucki/ikonate"><b>mikolajdobrucki/ikonate</b></a><br><sub>Fully customisable &amp; accessible vector icons</sub></td>
-<td align="right"><b>3,583</b></td>
+<td align="right"><b>3,582</b></td>
 <td align="right">185</td>
 <td>JavaScript</td>
 </tr>
@@ -757,7 +757,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,583 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,582 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

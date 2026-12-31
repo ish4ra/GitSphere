@@ -423,30 +423,30 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/anamayelacampos"><img src="https://avatars.githubusercontent.com/u/1058731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamayelacampos"><b>Ana Mayela</b></a><br><sub>&#64;anamayelacampos</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">7</td>
+<td><sub>Managua, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/Luis-Palacios"><img src="https://avatars.githubusercontent.com/u/4844997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luis-Palacios"><b>Luis Palacios</b></a><br><sub>&#64;Luis-Palacios</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">60</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/luisanuneze"><img src="https://avatars.githubusercontent.com/u/48412671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisanuneze"><b>Luisa Núñez</b></a><br><sub>&#64;luisanuneze</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">22</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/mvalladaresmembreno"><img src="https://avatars.githubusercontent.com/u/52300360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvalladaresmembreno"><b>Margarita Valladares</b></a><br><sub>&#64;mvalladaresmembreno</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
-<td><sub>Managua, Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/anamayelacampos"><img src="https://avatars.githubusercontent.com/u/1058731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamayelacampos"><b>Ana Mayela</b></a><br><sub>&#64;anamayelacampos</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">7</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>

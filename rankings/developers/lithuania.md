@@ -907,7 +907,7 @@
 | 265 | [Dima Khadorkin](https://github.com/khadorkin) <sub>&#64;khadorkin</sub> | **32** | 625 | <sub>Vilnius, Lithuania</sub> |
 | 266 | [Augustas](https://github.com/AugustasV) <sub>&#64;AugustasV</sub> | **32** | 143 | <sub>Lithuania</sub> |
 | 267 | [Edmundas Mišeikis](https://github.com/ngEdmundas) <sub>&#64;ngEdmundas</sub> | **32** | 128 | <sub>Vilnius, Lithuania</sub> |
-| 268 | [Vaidas Pilkauskas](https://github.com/liucijus) <sub>&#64;liucijus</sub> | **32** | 69 | <sub>Vilnius, Lithuania</sub> |
+| 268 | [Vaidas Pilkauskas](https://github.com/liucijus) <sub>&#64;liucijus</sub> | **32** | 70 | <sub>Vilnius, Lithuania</sub> |
 | 269 | [Oleg Janeiko](https://github.com/ianeiko) <sub>&#64;ianeiko</sub> | **32** | 41 | <sub>Vilnius, Lithuania</sub> |
 | 270 | [Donatas Kučinskas](https://github.com/donce) <sub>&#64;donce</sub> | **32** | 37 | <sub>Lithuania</sub> |
 | 271 | [Tautvidas Sipavičius](https://github.com/flakas) <sub>&#64;flakas</sub> | **32** | 26 | <sub>Lithuania</sub> |

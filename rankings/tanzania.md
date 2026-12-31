@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/3DTilesRendererJS"><b>NASA-AMMOS/3DTilesRendererJS</b></a><br><sub>Renderer for 3D Tiles in Javascript using three.js, Babylon.js, and r3f</sub></td>
 <td align="right"><b>2,603</b></td>
-<td align="right">452</td>
+<td align="right">453</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/alright"><b>Kalebu/alright</b></a><br><sub>Python wrapper for WhatsApp web-based on selenium</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">117</td>
 <td>Python</td>
 </tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/Fred1e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fred1e/FEE-XMD"><b>Fred1e/FEE-XMD</b></a><br><sub>FEE-XMD is a modern, fast, and AI-powered WhatsApp Multi Device bot by FrediAI / Fee&#95;Tech. Built for 2026 with over 150…</sub></td>
 <td align="right"><b>327</b></td>
-<td align="right">1,189</td>
+<td align="right">1,190</td>
 <td>JavaScript</td>
 </tr>
 <tr>

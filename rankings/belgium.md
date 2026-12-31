@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/davideas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davideas/FlexibleAdapter"><b>davideas/FlexibleAdapter</b></a><br><sub>Fast and versatile Adapter for RecyclerView which regroups several features into one library to considerably improve th…</sub></td>
-<td align="right"><b>3,567</b></td>
+<td align="right"><b>3,566</b></td>
 <td align="right">545</td>
 <td>Java</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/ctimmerm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctimmerm/axios-mock-adapter"><b>ctimmerm/axios-mock-adapter</b></a><br><sub>Axios adapter that allows to easily mock requests</sub></td>
 <td align="right"><b>3,534</b></td>
-<td align="right">247</td>
+<td align="right">248</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/jobrunr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jobrunr/jobrunr"><b>jobrunr/jobrunr</b></a><br><sub>An extremely easy way to perform background processing in Java. Backed by persistent storage. Open and free for commerc…</sub></td>
 <td align="right"><b>3,125</b></td>
-<td align="right">332</td>
+<td align="right">333</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/nathanvda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nathanvda/cocoon"><b>nathanvda/cocoon</b></a><br><sub>Dynamic nested forms using jQuery made easy; works with formtastic, simple&#95;form or default forms</sub></td>
-<td align="right"><b>3,068</b></td>
+<td align="right"><b>3,067</b></td>
 <td align="right">375</td>
 <td>Ruby</td>
 </tr>
@@ -369,21 +369,21 @@
 <td align="right">50</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/image-optimizer"><b>spatie/image-optimizer</b></a><br><sub>Easily optimize images using PHP</sub></td>
 <td align="right"><b>2,885</b></td>
-<td align="right">223</td>
+<td align="right">222</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/sidekick.nvim"><b>folke/sidekick.nvim</b></a><br><sub>Your Neovim AI sidekick</sub></td>
 <td align="right"><b>2,854</b></td>
-<td align="right">188</td>
+<td align="right">189</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-responsecache"><b>spatie/laravel-responsecache</b></a><br><sub>Speed up a Laravel app by caching the entire response</sub></td>
 <td align="right"><b>2,830</b></td>
-<td align="right">251</td>
+<td align="right">250</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -404,13 +404,13 @@
 <td align="right">55</td>
 <td><img src="https://github.com/driesvints.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driesvints/dotfiles"><b>driesvints/dotfiles</b></a><br><sub>Get started with your own dotfiles.</sub></td>
 <td align="right"><b>2,743</b></td>
-<td align="right">670</td>
+<td align="right">669</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kikipoulet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kikipoulet/SukiUI"><b>kikipoulet/SukiUI</b></a><br><sub>UI Theme for AvaloniaUI</sub></td>
-<td align="right"><b>2,728</b></td>
+<td align="right"><b>2,729</b></td>
 <td align="right">286</td>
 <td>C#</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/sodadata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodadata/soda-core"><b>sodadata/soda-core</b></a><br><sub>Data Contracts engine for the modern data stack. https://www.soda.io</sub></td>
-<td align="right"><b>2,477</b></td>
+<td align="right"><b>2,479</b></td>
 <td align="right">309</td>
 <td>Python</td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/package-skeleton-laravel"><b>spatie/package-skeleton-laravel</b></a><br><sub>A skeleton repository for Spatie&#39;s Laravel Packages</sub></td>
-<td align="right"><b>2,427</b></td>
+<td align="right"><b>2,426</b></td>
 <td align="right">647</td>
 <td>PHP</td>
 </tr>
@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/RemiFM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9"><b>RemiFM/USB-LiDAR-VL53L9</b></a><br><sub>USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) &amp; 6-axis IMU</sub></td>
-<td align="right"><b>2,397</b></td>
-<td align="right">194</td>
+<td align="right"><b>2,403</b></td>
+<td align="right">195</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/anthdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anthdm/hollywood"><b>anthdm/hollywood</b></a><br><sub>Blazingly fast and light-weight Actor engine written in Golang</sub></td>
-<td align="right"><b>2,354</b></td>
+<td align="right"><b>2,353</b></td>
 <td align="right">182</td>
 <td>Go</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/fniessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fniessen/org-html-themes"><b>fniessen/org-html-themes</b></a><br><sub>Transform your Org mode files into stunning HTML documents in minutes with our Org mode HTML theme. Elevate your produc…</sub></td>
 <td align="right"><b>2,318</b></td>
-<td align="right">441</td>
+<td align="right">442</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -508,21 +508,21 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/dreeveapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreeveapp/dreeve"><b>dreeveapp/dreeve</b></a><br><sub>Dreeve is a self-hosted, open-source dashboard for your sports and fitness data</sub></td>
-<td align="right"><b>2,275</b></td>
-<td align="right">159</td>
+<td align="right"><b>2,277</b></td>
+<td align="right">160</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-java"><b>itext/itext-java</b></a><br><sub>iText for Java represents the next level of SDKs for developers that want to take advantage of the benefits PDF can bri…</sub></td>
 <td align="right"><b>2,257</b></td>
-<td align="right">477</td>
+<td align="right">478</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/scambier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scambier/obsidian-omnisearch"><b>scambier/obsidian-omnisearch</b></a><br><sub>A search engine that &quot;just works&quot; for Obsidian.</sub></td>
-<td align="right"><b>2,226</b></td>
+<td align="right"><b>2,230</b></td>
 <td align="right">129</td>
 <td>TypeScript</td>
 </tr>

@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/vmihailenco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vmihailenco/msgpack"><b>vmihailenco/msgpack</b></a><br><sub>msgpack.org&#91;Go&#93; MessagePack encoding for Golang</sub></td>
 <td align="right"><b>2,675</b></td>
-<td align="right">270</td>
+<td align="right">272</td>
 <td>Go</td>
 </tr>
 <tr>

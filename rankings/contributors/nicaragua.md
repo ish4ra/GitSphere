@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>983</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;159k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>983</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;159k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NI.json">JSON</a>
 
 </div>
 
@@ -1259,12 +1259,12 @@
 | 415 | [Gustavo Mejía](https://github.com/DevGustavo21) <sub>&#64;DevGustavo21</sub> | **43** | 13 | 0 | 0 | 0 |
 | 416 | [Daniel Mayorga](https://github.com/DanielMQ117) <sub>&#64;DanielMQ117</sub> | **42** | 40 | 0 | 0 | 0 |
 | 417 | [Eugenio Joaquín Blandón García](https://github.com/3ug3n10) <sub>&#64;3ug3n10</sub> | **42** | 37 | 0 | 0 | 0 |
-| 418 | [Juan Carlos Alemán](https://github.com/lemayorga) <sub>&#64;lemayorga</sub> | **42** | 33 | 4 | 0 | 0 |
-| 419 | [Walter Gaitan](https://github.com/Walter-Gaitan) <sub>&#64;Walter-Gaitan</sub> | **42** | 32 | 2 | 1 | 0 |
-| 420 | [CosmicRiverArc](https://github.com/Lycaiq) <sub>&#64;Lycaiq</sub> | **42** | 30 | 7 | 0 | 0 |
-| 421 | [Gerald González Zeledón](https://github.com/GedGonz) <sub>&#64;GedGonz</sub> | **41** | 39 | 0 | 0 | 0 |
-| 422 | [Nelson Cerros](https://github.com/nelsoncerros15-cmd) <sub>&#64;nelsoncerros15-cmd</sub> | **41** | 36 | 0 | 0 | 0 |
-| 423 | [César Urroz](https://github.com/GitCesc07) <sub>&#64;GitCesc07</sub> | **41** | 34 | 0 | 0 | 0 |
+| 418 | [César Urroz](https://github.com/GitCesc07) <sub>&#64;GitCesc07</sub> | **42** | 36 | 0 | 0 | 0 |
+| 419 | [Juan Carlos Alemán](https://github.com/lemayorga) <sub>&#64;lemayorga</sub> | **42** | 33 | 4 | 0 | 0 |
+| 420 | [Walter Gaitan](https://github.com/Walter-Gaitan) <sub>&#64;Walter-Gaitan</sub> | **42** | 32 | 2 | 1 | 0 |
+| 421 | [CosmicRiverArc](https://github.com/Lycaiq) <sub>&#64;Lycaiq</sub> | **42** | 30 | 7 | 0 | 0 |
+| 422 | [Gerald González Zeledón](https://github.com/GedGonz) <sub>&#64;GedGonz</sub> | **41** | 39 | 0 | 0 | 0 |
+| 423 | [Nelson Cerros](https://github.com/nelsoncerros15-cmd) <sub>&#64;nelsoncerros15-cmd</sub> | **41** | 36 | 0 | 0 | 0 |
 | 424 | [Matt Van Horn](https://github.com/phpn00b) <sub>&#64;phpn00b</sub> | **40** | 10 | 14 | 0 | 2 |
 | 425 | [Jairo Antonio Paniagua García](https://github.com/JpaniaguaDevs) <sub>&#64;JpaniaguaDevs</sub> | **39** | 38 | 0 | 0 | 0 |
 | 426 | [Luis Alvarenga](https://github.com/alvarengav) <sub>&#64;alvarengav</sub> | **38** | 35 | 0 | 0 | 0 |
@@ -1332,15 +1332,15 @@
 | 488 | [Ricardo Largaespada](https://github.com/rilarfer) <sub>&#64;rilarfer</sub> | **26** | 22 | 0 | 0 | 0 |
 | 489 | [Yesner Salgado](https://github.com/Yesner) <sub>&#64;Yesner</sub> | **26** | 21 | 0 | 0 | 0 |
 | 490 | [Andy Mena](https://github.com/andy-mena) <sub>&#64;andy-mena</sub> | **26** | 17 | 5 | 0 | 0 |
-| 491 | [EliezerT](https://github.com/Eliezer27) <sub>&#64;Eliezer27</sub> | **26** | 14 | 6 | 0 | 5 |
-| 492 | [Naren Castellon](https://github.com/narencastellon) <sub>&#64;narencastellon</sub> | **25** | 24 | 0 | 0 | 0 |
-| 493 | [Giovanni Orozco](https://github.com/giojodev) <sub>&#64;giojodev</sub> | **25** | 22 | 0 | 0 | 0 |
-| 494 | [🪷𖡻𝐤͟𝐞͛𝐢𔘓ᵎ](https://github.com/keity-mo) <sub>&#64;keity-mo</sub> | **25** | 22 | 0 | 0 | 0 |
-| 495 | [Olonyl Landeros](https://github.com/olonyl) <sub>&#64;olonyl</sub> | **25** | 21 | 0 | 0 | 0 |
-| 496 | [Natalie Oconor](https://github.com/Natt-Oconor) <sub>&#64;Natt-Oconor</sub> | **25** | 21 | 0 | 0 | 0 |
-| 497 | [Oscar Arias](https://github.com/Oscar-Arias2001) <sub>&#64;Oscar-Arias2001</sub> | **25** | 21 | 0 | 0 | 0 |
-| 498 | [Denis West](https://github.com/DenisRitchie) <sub>&#64;DenisRitchie</sub> | **25** | 17 | 0 | 0 | 0 |
-| 499 | [Carlos Saldaña](https://github.com/sald19) <sub>&#64;sald19</sub> | **25** | 16 | 3 | 0 | 2 |
+| 491 | [Carlos Saldaña](https://github.com/sald19) <sub>&#64;sald19</sub> | **26** | 16 | 3 | 0 | 3 |
+| 492 | [EliezerT](https://github.com/Eliezer27) <sub>&#64;Eliezer27</sub> | **26** | 14 | 6 | 0 | 5 |
+| 493 | [Naren Castellon](https://github.com/narencastellon) <sub>&#64;narencastellon</sub> | **25** | 24 | 0 | 0 | 0 |
+| 494 | [Giovanni Orozco](https://github.com/giojodev) <sub>&#64;giojodev</sub> | **25** | 22 | 0 | 0 | 0 |
+| 495 | [🪷𖡻𝐤͟𝐞͛𝐢𔘓ᵎ](https://github.com/keity-mo) <sub>&#64;keity-mo</sub> | **25** | 22 | 0 | 0 | 0 |
+| 496 | [Olonyl Landeros](https://github.com/olonyl) <sub>&#64;olonyl</sub> | **25** | 21 | 0 | 0 | 0 |
+| 497 | [Natalie Oconor](https://github.com/Natt-Oconor) <sub>&#64;Natt-Oconor</sub> | **25** | 21 | 0 | 0 | 0 |
+| 498 | [Oscar Arias](https://github.com/Oscar-Arias2001) <sub>&#64;Oscar-Arias2001</sub> | **25** | 21 | 0 | 0 | 0 |
+| 499 | [Denis West](https://github.com/DenisRitchie) <sub>&#64;DenisRitchie</sub> | **25** | 17 | 0 | 0 | 0 |
 | 500 | [Helmut Josue Colindres Brenes](https://github.com/helmut1996) <sub>&#64;helmut1996</sub> | **24** | 22 | 0 | 0 | 0 |
 
 </details>

@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/OceanTroop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OceanTroop/orca-one"><b>OceanTroop/orca-one</b></a> <sub>archived</sub><br><sub>A collection of alternatives for running Flipper Zero functions on more affordable devices such as M5Stack, Liligo and…</sub></td>
 <td align="right"><b>377</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>C++</td>
 </tr>
 <tr>

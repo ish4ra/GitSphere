@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Endermanch"><img src="https://avatars.githubusercontent.com/u/44542704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Endermanch"><b>Andrew</b></a><br><sub>&#64;Endermanch</sub></td>
-<td align="right"><b>3,468</b></td>
+<td align="right"><b>3,470</b></td>
 <td align="right">19</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/petercorke"><img src="https://avatars.githubusercontent.com/u/11801682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petercorke"><b>Peter Corke</b></a><br><sub>&#64;petercorke</sub></td>
-<td align="right"><b>2,270</b></td>
+<td align="right"><b>2,271</b></td>
 <td align="right">54</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/livinamuk"><img src="https://avatars.githubusercontent.com/u/7821313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/livinamuk"><b>Chris Burrows</b></a><br><sub>&#64;livinamuk</sub></td>
-<td align="right"><b>2,263</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">11</td>
 <td><sub>Tasmania, Australia</sub></td>
 </tr>
@@ -817,8 +817,8 @@
 | 183 | [Thomas Eizinger](https://github.com/thomaseizinger) <sub>&#64;thomaseizinger</sub> | **608** | 341 | <sub>Sydney, Australia</sub> |
 | 184 | [Matthew Draper](https://github.com/matthewd) <sub>&#64;matthewd</sub> | **608** | 85 | <sub>Adelaide, Australia</sub> |
 | 185 | [Tim Burgan](https://github.com/timburgan) <sub>&#64;timburgan</sub> | **608** | 21 | <sub>Brisbane, Australia</sub> |
-| 186 | [Bastiaan Olij](https://github.com/BastiaanOlij) <sub>&#64;BastiaanOlij</sub> | **606** | 100 | <sub>Australia</sub> |
-| 187 | [Drew Noakes](https://github.com/drewnoakes) <sub>&#64;drewnoakes</sub> | **605** | 175 | <sub>Melbourne, Australia</sub> |
+| 186 | [Drew Noakes](https://github.com/drewnoakes) <sub>&#64;drewnoakes</sub> | **606** | 175 | <sub>Melbourne, Australia</sub> |
+| 187 | [Bastiaan Olij](https://github.com/BastiaanOlij) <sub>&#64;BastiaanOlij</sub> | **606** | 100 | <sub>Australia</sub> |
 | 188 | [John Vandenberg](https://github.com/jayvdb) <sub>&#64;jayvdb</sub> | **604** | 1,694 | <sub>Perth, Australia</sub> |
 | 189 | [Martin Thomson](https://github.com/martinthomson) <sub>&#64;martinthomson</sub> | **601** | 394 | <sub>Australia</sub> |
 | 190 | [Nicholas Jamieson](https://github.com/cartant) <sub>&#64;cartant</sub> | **601** | 106 | <sub>Toowoomba, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

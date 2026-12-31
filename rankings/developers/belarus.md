@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>29,063</b></td>
+<td align="right"><b>29,065</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,831</b></td>
+<td align="right"><b>1,833</b></td>
 <td align="right">30</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -1274,9 +1274,9 @@
 | 624 | [Andrei Kamarou](https://github.com/Wishtrader) <sub>&#64;Wishtrader</sub> | **12** | 214 | <sub>Gomel</sub> |
 | 625 | [Artur Zh](https://github.com/ARTUR-ZH) <sub>&#64;ARTUR-ZH</sub> | **12** | 69 | <sub>Belarus</sub> |
 | 626 | [Falei Alina](https://github.com/faleialina) <sub>&#64;faleialina</sub> | **12** | 67 | <sub>Belarus, Minsk</sub> |
-| 627 | [Matsvei Dubaleka](https://github.com/MatsveiDubaleka) <sub>&#64;MatsveiDubaleka</sub> | **12** | 61 | <sub>Hrodna, Belarus</sub> |
-| 628 | [Nikita Puchynski](https://github.com/head-gardener) <sub>&#64;head-gardener</sub> | **12** | 60 | <sub>Belarus</sub> |
-| 629 | [VnuckDima](https://github.com/VnuckDima) <sub>&#64;VnuckDima</sub> | **12** | 60 | <sub>Minsk, Belarus</sub> |
+| 627 | [VnuckDima](https://github.com/VnuckDima) <sub>&#64;VnuckDima</sub> | **12** | 62 | <sub>Minsk, Belarus</sub> |
+| 628 | [Matsvei Dubaleka](https://github.com/MatsveiDubaleka) <sub>&#64;MatsveiDubaleka</sub> | **12** | 61 | <sub>Hrodna, Belarus</sub> |
+| 629 | [Nikita Puchynski](https://github.com/head-gardener) <sub>&#64;head-gardener</sub> | **12** | 60 | <sub>Belarus</sub> |
 | 630 | [Artsiom Lipin](https://github.com/LipinArts) <sub>&#64;LipinArts</sub> | **12** | 51 | <sub>Minsk, Belarus</sub> |
 | 631 | [Daniil Kisel](https://github.com/KislyjKisel) <sub>&#64;KislyjKisel</sub> | **12** | 48 | <sub>Grodno, Belarus</sub> |
 | 632 | [Sergey Baleyko](https://github.com/seryozhabaleyko) <sub>&#64;seryozhabaleyko</sub> | **12** | 47 | <sub>Belarus, Minsk</sub> |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,470</b></td>
+<td align="right"><b>3,469</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mecid"><img src="https://avatars.githubusercontent.com/u/324372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecid"><b>Majid Jabrayilov</b></a><br><sub>&#64;mecid</sub></td>
-<td align="right"><b>2,112</b></td>
+<td align="right"><b>2,113</b></td>
 <td align="right">27</td>
 <td><sub>Dynamic Island</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/phunterlau"><img src="https://avatars.githubusercontent.com/u/1690881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phunterlau"><b>Hongliang Liu</b></a><br><sub>&#64;phunterlau</sub></td>
-<td align="right"><b>595</b></td>
+<td align="right"><b>596</b></td>
 <td align="right">72</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -892,17 +892,17 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [patches or snail (sys)](https://github.com/cringygif) <sub>&#64;cringygif</sub> | **39** | 0 | <sub>mainly docks, spawn, osc and ro…</sub> |
 | 252 | [Carsten Keßler](https://github.com/crstn) <sub>&#64;crstn</sub> | **38** | 37 | <sub>Null Island</sub> |
-| 253 | [ksora](https://github.com/ksora94) <sub>&#64;ksora94</sub> | **38** | 37 | <sub>Iceland</sub> |
-| 254 | [Ólafur Aron Jóhannsson](https://github.com/olafurjohannsson) <sub>&#64;olafurjohannsson</sub> | **38** | 32 | <sub>Reykjavík</sub> |
-| 255 | [Ian W](https://github.com/IanWallenberg) <sub>&#64;IanWallenberg</sub> | **38** | 20 | <sub>Hyper Island</sub> |
-| 256 | [forecoggf](https://github.com/forecoggf) <sub>&#64;forecoggf</sub> | **38** | 18 | <sub>Iceland</sub> |
-| 257 | [Arni Fannar](https://github.com/arnif) <sub>&#64;arnif</sub> | **37** | 67 | <sub>Iceland</sub> |
-| 258 | [Davíð Bachmann](https://github.com/DavidBachmann) <sub>&#64;DavidBachmann</sub> | **37** | 52 | <sub>Iceland</sub> |
-| 259 | [Petar Shomov](https://github.com/pshomov) <sub>&#64;pshomov</sub> | **37** | 43 | <sub>Reykjavik, ICELAND</sub> |
-| 260 | [☆ Jane &#124;&#124; #1 mitya main —☆](https://github.com/TheTrueForgetMeNotMyosotisScorpioides) <sub>&#64;TheTrueForgetMeNotMyosotisScorpioides</sub> | **37** | 3 | <sub>Iceland, Random discord servers…</sub> |
-| 261 | [X&#95;Yuppe&#95;X](https://github.com/inestaladjadi123-byte) <sub>&#64;inestaladjadi123-byte</sub> | **37** | 0 | <sub>Country human area / sometmies…</sub> |
-| 262 | [Vitalii Filiuchkov](https://github.com/philyuchkoff) <sub>&#64;philyuchkoff</sub> | **36** | 68 | <sub>Bering Island - Kamchatka - Mos…</sub> |
-| 263 | [Steinn Eldjárn Sigurðarson](https://github.com/steinnes) <sub>&#64;steinnes</sub> | **36** | 66 | <sub>Reykjavik, Iceland</sub> |
+| 253 | [Ólafur Aron Jóhannsson](https://github.com/olafurjohannsson) <sub>&#64;olafurjohannsson</sub> | **38** | 32 | <sub>Reykjavík</sub> |
+| 254 | [Ian W](https://github.com/IanWallenberg) <sub>&#64;IanWallenberg</sub> | **38** | 20 | <sub>Hyper Island</sub> |
+| 255 | [forecoggf](https://github.com/forecoggf) <sub>&#64;forecoggf</sub> | **38** | 18 | <sub>Iceland</sub> |
+| 256 | [Arni Fannar](https://github.com/arnif) <sub>&#64;arnif</sub> | **37** | 67 | <sub>Iceland</sub> |
+| 257 | [Davíð Bachmann](https://github.com/DavidBachmann) <sub>&#64;DavidBachmann</sub> | **37** | 52 | <sub>Iceland</sub> |
+| 258 | [Petar Shomov](https://github.com/pshomov) <sub>&#64;pshomov</sub> | **37** | 43 | <sub>Reykjavik, ICELAND</sub> |
+| 259 | [☆ Jane &#124;&#124; #1 mitya main —☆](https://github.com/TheTrueForgetMeNotMyosotisScorpioides) <sub>&#64;TheTrueForgetMeNotMyosotisScorpioides</sub> | **37** | 3 | <sub>Iceland, Random discord servers…</sub> |
+| 260 | [X&#95;Yuppe&#95;X](https://github.com/inestaladjadi123-byte) <sub>&#64;inestaladjadi123-byte</sub> | **37** | 0 | <sub>Country human area / sometmies…</sub> |
+| 261 | [Vitalii Filiuchkov](https://github.com/philyuchkoff) <sub>&#64;philyuchkoff</sub> | **36** | 68 | <sub>Bering Island - Kamchatka - Mos…</sub> |
+| 262 | [Steinn Eldjárn Sigurðarson](https://github.com/steinnes) <sub>&#64;steinnes</sub> | **36** | 66 | <sub>Reykjavik, Iceland</sub> |
+| 263 | [ksora](https://github.com/ksora94) <sub>&#64;ksora94</sub> | **36** | 37 | <sub>Iceland</sub> |
 | 264 | [Hjörvar Ingi](https://github.com/Hjorvar) <sub>&#64;Hjorvar</sub> | **36** | 28 | <sub>Iceland</sub> |
 | 265 | [Clover !!](https://github.com/onecloverleaf4life) <sub>&#64;onecloverleaf4life</sub> | **36** | 0 | <sub>Docks or party island</sub> |
 | 266 | [clown &#124; #1 TSN fan](https://github.com/zydrateclown) <sub>&#64;zydrateclown</sub> | **36** | 0 | <sub>Barrel Storage OR party island…</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 89 of 107 in round 1.
+- Organizations are excluded. 2,261 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 92 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

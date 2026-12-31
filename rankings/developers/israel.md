@@ -859,13 +859,13 @@
 | 225 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
 | 226 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
 | 227 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
-| 228 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **113** | 169 | <sub>Israel</sub> |
-| 229 | [Lighto](https://github.com/adirh3) <sub>&#64;adirh3</sub> | **112** | 51 | <sub>Israel</sub> |
-| 230 | [itay hubara](https://github.com/itayhubara) <sub>&#64;itayhubara</sub> | **112** | 46 | <sub>Israel</sub> |
-| 231 | [Oran Avraham](https://github.com/oranav) <sub>&#64;oranav</sub> | **112** | 24 | <sub>Israel</sub> |
-| 232 | [Samsonov Dima](https://github.com/sdima1357) <sub>&#64;sdima1357</sub> | **112** | 22 | <sub>Israel</sub> |
-| 233 | [Tom Cohen](https://github.com/TomCo2210) <sub>&#64;TomCo2210</sub> | **112** | 17 | <sub>Tel Aviv</sub> |
-| 234 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **111** | 152 | <sub>Israel</sub> |
+| 228 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **113** | 168 | <sub>Israel</sub> |
+| 229 | [Tom Cohen](https://github.com/TomCo2210) <sub>&#64;TomCo2210</sub> | **113** | 17 | <sub>Tel Aviv</sub> |
+| 230 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **112** | 152 | <sub>Israel</sub> |
+| 231 | [Lighto](https://github.com/adirh3) <sub>&#64;adirh3</sub> | **112** | 51 | <sub>Israel</sub> |
+| 232 | [itay hubara](https://github.com/itayhubara) <sub>&#64;itayhubara</sub> | **112** | 46 | <sub>Israel</sub> |
+| 233 | [Oran Avraham](https://github.com/oranav) <sub>&#64;oranav</sub> | **112** | 24 | <sub>Israel</sub> |
+| 234 | [Samsonov Dima](https://github.com/sdima1357) <sub>&#64;sdima1357</sub> | **112** | 22 | <sub>Israel</sub> |
 | 235 | [KunYuChen](https://github.com/18z) <sub>&#64;18z</sub> | **111** | 125 | <sub>Tel Aviv</sub> |
 | 236 | [Noa Katsoer](https://github.com/noa1020) <sub>&#64;noa1020</sub> | **111** | 18 | <sub>israel</sub> |
 | 237 | [TorahBibleCodes.com](https://github.com/TorahBibleCodes) <sub>&#64;TorahBibleCodes</sub> | **111** | 15 | <sub>Jerusalem, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

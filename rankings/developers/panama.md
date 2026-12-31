@@ -778,17 +778,17 @@
 | 144 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **12** | 47 | <sub>Panama</sub> |
 | 145 | [Emmanuel Paternina](https://github.com/softd3v) <sub>&#64;softd3v</sub> | **12** | 42 | <sub>Panama</sub> |
 | 146 | [Emerson Cedeño](https://github.com/ecedenyo) <sub>&#64;ecedenyo</sub> | **12** | 40 | <sub>Panama City, Panama</sub> |
-| 147 | [Carlos Iván Solís Donoso](https://github.com/solisdonoso19) <sub>&#64;solisdonoso19</sub> | **12** | 25 | <sub>Panama, Panama City</sub> |
-| 148 | [Rey](https://github.com/kingg22) <sub>&#64;kingg22</sub> | **12** | 20 | <sub>Panama</sub> |
-| 149 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **12** | 17 | <sub>Panama</sub> |
-| 150 | [Emir Salazar](https://github.com/NeaSTDL) <sub>&#64;NeaSTDL</sub> | **12** | 12 | <sub>Panama</sub> |
-| 151 | [Anyelo Benavides](https://github.com/Dev-Anyelo) <sub>&#64;Dev-Anyelo</sub> | **12** | 11 | <sub>Panama</sub> |
-| 152 | [Enson Barker](https://github.com/ensonb) <sub>&#64;ensonb</sub> | **12** | 10 | <sub>panama</sub> |
-| 153 | [Erin Dillon](https://github.com/erinmdillon) <sub>&#64;erinmdillon</sub> | **12** | 10 | <sub>Panama City, Panama</sub> |
-| 154 | [Natália Palombo](https://github.com/nataliapalombo) <sub>&#64;nataliapalombo</sub> | **12** | 7 | <sub>Panama City, Panama</sub> |
-| 155 | [Josué Artaud](https://github.com/jartaud) <sub>&#64;jartaud</sub> | **11** | 53 | <sub>Panama</sub> |
-| 156 | [Cristiano Amici](https://github.com/AChris07) <sub>&#64;AChris07</sub> | **11** | 34 | <sub>Panama City, Panama</sub> |
-| 157 | [Ariel O. Barria](https://github.com/arielb2) <sub>&#64;arielb2</sub> | **11** | 33 | <sub>Panama</sub> |
+| 147 | [Ariel O. Barria](https://github.com/arielb2) <sub>&#64;arielb2</sub> | **12** | 33 | <sub>Panama</sub> |
+| 148 | [Carlos Iván Solís Donoso](https://github.com/solisdonoso19) <sub>&#64;solisdonoso19</sub> | **12** | 25 | <sub>Panama, Panama City</sub> |
+| 149 | [Rey](https://github.com/kingg22) <sub>&#64;kingg22</sub> | **12** | 20 | <sub>Panama</sub> |
+| 150 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **12** | 17 | <sub>Panama</sub> |
+| 151 | [Emir Salazar](https://github.com/NeaSTDL) <sub>&#64;NeaSTDL</sub> | **12** | 12 | <sub>Panama</sub> |
+| 152 | [Anyelo Benavides](https://github.com/Dev-Anyelo) <sub>&#64;Dev-Anyelo</sub> | **12** | 11 | <sub>Panama</sub> |
+| 153 | [Enson Barker](https://github.com/ensonb) <sub>&#64;ensonb</sub> | **12** | 10 | <sub>panama</sub> |
+| 154 | [Erin Dillon](https://github.com/erinmdillon) <sub>&#64;erinmdillon</sub> | **12** | 10 | <sub>Panama City, Panama</sub> |
+| 155 | [Natália Palombo](https://github.com/nataliapalombo) <sub>&#64;nataliapalombo</sub> | **12** | 7 | <sub>Panama City, Panama</sub> |
+| 156 | [Josué Artaud](https://github.com/jartaud) <sub>&#64;jartaud</sub> | **11** | 53 | <sub>Panama</sub> |
+| 157 | [Cristiano Amici](https://github.com/AChris07) <sub>&#64;AChris07</sub> | **11** | 34 | <sub>Panama City, Panama</sub> |
 | 158 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **11** | 28 | <sub>Panama</sub> |
 | 159 | [Erika Han](https://github.com/ehan16) <sub>&#64;ehan16</sub> | **11** | 21 | <sub>Panama</sub> |
 | 160 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **11** | 17 | <sub>Panama</sub> |

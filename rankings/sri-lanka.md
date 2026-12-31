@@ -53,35 +53,35 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>3,865</b></td>
-<td align="right">375</td>
+<td align="right"><b>3,874</b></td>
+<td align="right">378</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/chanakaudaya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chanakaudaya/solution-architecture-patterns"><b>chanakaudaya/solution-architecture-patterns</b></a><br><sub>Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise</sub></td>
-<td align="right"><b>3,486</b></td>
+<td align="right"><b>3,487</b></td>
 <td align="right">672</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,339</b></td>
-<td align="right">413</td>
+<td align="right"><b>3,340</b></td>
+<td align="right">414</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,722</b></td>
-<td align="right">239</td>
+<td align="right"><b>2,727</b></td>
+<td align="right">240</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,646</b></td>
+<td align="right"><b>2,650</b></td>
 <td align="right">134</td>
 <td>C</td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/darkalphaxteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkalphaxteam/CYBER-X-WHATSAPP-BOT"><b>darkalphaxteam/CYBER-X-WHATSAPP-BOT</b></a><br><sub>A 3ʳᵈ Party user bot for WhatsApp. Developed by &#64;darkalphaxteam</sub></td>
 <td align="right"><b>385</b></td>
-<td align="right">2,499</td>
+<td align="right">2,498</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/viduraakalanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions"><b>viduraakalanka/HDL-Bits-Solutions</b></a><br><sub>This is a repository containing solutions to the problem statements given in HDL Bits website.</sub></td>
-<td align="right"><b>379</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">107</td>
 <td>Verilog</td>
 </tr>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
+<td align="right"><b>357</b></td>
+<td align="right">142</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><img src="https://github.com/kadirahq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kadirahq/subs-manager"><b>kadirahq/subs-manager</b></a><br><sub>Subscriptions Manager for Meteor</sub></td>
 <td align="right"><b>357</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralino.js"><b>neutralinojs/neutralino.js</b></a><br><sub>JavaScript API for Neutralinojs</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">142</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
 <td align="right"><b>348</b></td>
-<td align="right">104</td>
+<td align="right">103</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/Sameera-Perera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App"><b>Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App</b></a><br><sub>A modern E-Commerce mobile application built with Flutter, TDD, Clean Architecture, and BLoC.</sub></td>
 <td align="right"><b>310</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -521,17 +521,17 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">55</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/grpc-demo"><b>poorna-soysa/grpc-demo</b></a><br><sub>This repository contains a sample application built with .NET 8, demonstrating the use of gRPC for high-performance rem…</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">156</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-android"><b>sameerasw/airsync-android</b></a><br><sub>Android app for AirSync - Bring the forbidden mac continuity to Android</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">55</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/vertical-slice-architecture-template"><b>poorna-soysa/vertical-slice-architecture-template</b></a><br><sub>Vertical Slice Architecture Template for .NET 10</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">134</td>
+<td align="right">133</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -751,7 +751,7 @@
 | C++ | 1 | ▎ | 2.7k | #8 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
 | Rust | 1 | ▎ | 996 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 980 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
-| Verilog | 1 | ▎ | 379 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
+| Verilog | 1 | ▎ | 380 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
 | Astro | 1 | ▎ | 348 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
 | Dart | 1 | ▎ | 310 | #70 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
 | Blade | 1 | ▎ | 230 | #99 <a href="https://github.com/dasundev/livewire-dropzone">dasundev/livewire-dropzone</a> |

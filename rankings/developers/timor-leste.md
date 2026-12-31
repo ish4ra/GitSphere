@@ -591,129 +591,129 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">8</td>
+<td><sub>Timor-Leste, Dili, Dom-Aleixo, Delta III</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/ZeffersonSavio10"><img src="https://avatars.githubusercontent.com/u/114089702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeffersonSavio10"><b>Zefferson Savio Quintas</b></a><br><sub>&#64;ZeffersonSavio10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/AbereWEB13"><img src="https://avatars.githubusercontent.com/u/173797961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbereWEB13"><b>Salvador Gomes</b></a><br><sub>&#64;AbereWEB13</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Timor-Leste,Dili,Manleuana</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/bairro-pite"><img src="https://avatars.githubusercontent.com/u/142384579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bairro-pite"><b>FRIGY7</b></a><br><sub>&#64;bairro-pite</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>TIMOR LESTE</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/cunhamarshal"><img src="https://avatars.githubusercontent.com/u/35378451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cunhamarshal"><b>cunhamarshal</b></a><br><sub>&#64;cunhamarshal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/domingos767993"><img src="https://avatars.githubusercontent.com/u/205253256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/domingos767993"><b>Domingos Madeira Soares</b></a><br><sub>&#64;domingos767993</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/guidosarmento"><img src="https://avatars.githubusercontent.com/u/36424872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guidosarmento"><b>Guido Sarmento</b></a><br><sub>&#64;guidosarmento</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Dili, Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/jio-serca"><img src="https://avatars.githubusercontent.com/u/88724365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jio-serca"><b>Sergio Soares</b></a><br><sub>&#64;jio-serca</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Dili, Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/fabiza"><img src="https://avatars.githubusercontent.com/u/20694258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabiza"><b>Fabio Rosano</b></a><br><sub>&#64;fabiza</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/jeaniniarmindo"><img src="https://avatars.githubusercontent.com/u/40534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeaniniarmindo"><b>JEANINI ARMINDO MANEMUNA RIBEIRO SOARES</b></a><br><sub>&#64;jeaniniarmindo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Timor - Leste</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/timlex17-bit"><img src="https://avatars.githubusercontent.com/u/259362710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timlex17-bit"><b>TULA-HAU</b></a><br><sub>&#64;timlex17-bit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>30 de Agosto, Comoro, Dom Aleixo, Díli, Timor-L…</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/25086luciomalik"><img src="https://avatars.githubusercontent.com/u/342847022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25086luciomalik"><b>Lucio Amaral</b></a><br><sub>&#64;25086luciomalik</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/bootcreepecraft"><img src="https://avatars.githubusercontent.com/u/183258785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bootcreepecraft"><b>bootcreepecraft</b></a><br><sub>&#64;bootcreepecraft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/dbootrego-star"><img src="https://avatars.githubusercontent.com/u/248585189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbootrego-star"><b>Julio Amaral do Rego</b></a><br><sub>&#64;dbootrego-star</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/distysousa-1996"><img src="https://avatars.githubusercontent.com/u/101489614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/distysousa-1996"><b>Disty Aparicio D&#39;Sousa</b></a><br><sub>&#64;distysousa-1996</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/durtrogaymar"><img src="https://avatars.githubusercontent.com/u/183277866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durtrogaymar"><b>durtrogaymar</b></a><br><sub>&#64;durtrogaymar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/itadseis-alt"><img src="https://avatars.githubusercontent.com/u/239285203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itadseis-alt"><b>Lybra Mendes</b></a><br><sub>&#64;itadseis-alt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/NickyNoodlePaws"><img src="https://avatars.githubusercontent.com/u/154278940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickyNoodlePaws"><b>NickyNoodlePaws</b></a><br><sub>&#64;NickyNoodlePaws</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>East Timor</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Timor-Leste, Dili, Dom-Aleixo, Delta III</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

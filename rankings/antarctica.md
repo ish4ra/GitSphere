@@ -67,15 +67,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a><br><sub>One Hub All LLMs For You &#124; 为个人打造的 LLM API 聚合网关</sub></td>
-<td align="right"><b>2,762</b></td>
+<td align="right"><b>2,763</b></td>
 <td align="right">458</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bluefin"><b>ublue-os/bluefin</b></a><br><sub>The next generation Linux workstation, designed for reliability, performance, and sustainability.</sub></td>
-<td align="right"><b>2,661</b></td>
-<td align="right">264</td>
+<td align="right"><b>2,660</b></td>
+<td align="right">263</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -206,29 +206,29 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
-<td align="right"><b>465</b></td>
+<td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated niri bootc image</sub></td>
+<td align="right"><b>467</b></td>
 <td align="right">51</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/containers"><b>home-operations/containers</b></a><br><sub>Community project for building application containers</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">55</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/DawVert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DawVert/DawVert"><b>DawVert/DawVert</b></a><br><sub>DawVert - The DAW ConVERTer</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/paulaime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulaime/awesome-privacy"><b>paulaime/awesome-privacy</b></a><br><sub>A curated list of tools and services that respect your privacy.</sub></td>
-<td align="right"><b>420</b></td>
-<td align="right">125</td>
+<td align="right"><b>421</b></td>
+<td align="right">126</td>
 <td>—</td>
 </tr>
 <tr>
@@ -270,15 +270,15 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/tuppr"><b>home-operations/tuppr</b></a><br><sub>Kubernetes controller to upgrade Talos and Kubernetes</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">33</td>
+<td align="right"><b>387</b></td>
+<td align="right">34</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpDesk"><b>swcstudiospace/PumpDesk</b></a><br><sub>PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, self-improving trading desk run…</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">127</td>
+<td align="right"><b>365</b></td>
+<td align="right">130</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/sympa-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sympa-community/sympa"><b>sympa-community/sympa</b></a><br><sub>Sympa, Mailing List Management Software</sub></td>
 <td align="right"><b>322</b></td>
-<td align="right">153</td>
+<td align="right">155</td>
 <td>Perl</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | No language detected | 7 | ████▎ | 14k | #2 <a href="https://github.com/r-lyeh/single_file_libs">r-lyeh/single&#95;file&#95;libs</a> |
 | C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
-| Dockerfile | 4 | ██▌ | 976 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Dockerfile | 4 | ██▌ | 977 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Just | 3 | █▉ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
 | Rust | 3 | █▉ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #17 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |

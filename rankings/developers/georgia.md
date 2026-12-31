@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/dimaip"><img src="https://avatars.githubusercontent.com/u/837032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimaip"><b>Dmitri Pisarev</b></a><br><sub>&#64;dimaip</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">93</td>
+<td><sub>Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/khokho"><img src="https://avatars.githubusercontent.com/u/6597974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khokho"><b>Aleksandre Khokhiashvili</b></a><br><sub>&#64;khokho</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">30</td>
 <td><sub>Georgia, Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><a href="https://github.com/dimaip"><img src="https://avatars.githubusercontent.com/u/837032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimaip"><b>Dmitri Pisarev</b></a><br><sub>&#64;dimaip</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">93</td>
-<td><sub>Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/georgegognadze"><img src="https://avatars.githubusercontent.com/u/5657445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegognadze"><b>George Gognadze</b></a><br><sub>&#64;georgegognadze</sub></td>
-<td align="right"><b>98</b></td>
+<td align="right"><b>99</b></td>
 <td align="right">23</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,191 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 113 of 166 in round 2.
+- Organizations are excluded. 2,195 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 116 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

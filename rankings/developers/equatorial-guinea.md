@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;142 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;142 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
 
 </div>
 
@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><a href="https://github.com/DavidBatton"><img src="https://avatars.githubusercontent.com/u/189167234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidBatton"><b>Francisco Ngua IWANGOU AYINGONO</b></a><br><sub>&#64;DavidBatton</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Guinea Ecuatorial</sub></td>
 </tr>
 <tr>

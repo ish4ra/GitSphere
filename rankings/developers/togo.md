@@ -1084,9 +1084,9 @@
 | 442 | [Hlontor Lossavi Ezeckiel](https://github.com/christianZekk) <sub>&#64;christianZekk</sub> | **3** | 2 | <sub>Togo-lomé</sub> |
 | 443 | [Kanabo Déodat E.](https://github.com/coorvus) <sub>&#64;coorvus</sub> | **3** | 2 | <sub>Lome, Togo</sub> |
 | 444 | [Hosefis](https://github.com/hosefis) <sub>&#64;hosefis</sub> | **3** | 2 | <sub>Lome, Togo</sub> |
-| 445 | [Awaki TCHALIM](https://github.com/awaki-tchalim) <sub>&#64;awaki-tchalim</sub> | **3** | 1 | <sub>Lomé, Togo</sub> |
-| 446 | [LEMOU E. Barashel](https://github.com/Barashel) <sub>&#64;Barashel</sub> | **3** | 1 | <sub>Togo, Lomé</sub> |
-| 447 | [Kafui Charbel EKLU](https://github.com/kafuicharbeleklu) <sub>&#64;kafuicharbeleklu</sub> | **3** | 1 | <sub>Togo-Lomé</sub> |
+| 445 | [Kafui Charbel EKLU](https://github.com/kafuicharbeleklu) <sub>&#64;kafuicharbeleklu</sub> | **3** | 2 | <sub>Togo-Lomé</sub> |
+| 446 | [Awaki TCHALIM](https://github.com/awaki-tchalim) <sub>&#64;awaki-tchalim</sub> | **3** | 1 | <sub>Lomé, Togo</sub> |
+| 447 | [LEMOU E. Barashel](https://github.com/Barashel) <sub>&#64;Barashel</sub> | **3** | 1 | <sub>Togo, Lomé</sub> |
 | 448 | [Armel bedjra](https://github.com/bedjra) <sub>&#64;bedjra</sub> | **2** | 71 | <sub>togo</sub> |
 | 449 | [Ludovic Hl](https://github.com/Ludovic130) <sub>&#64;Ludovic130</sub> | **2** | 70 | <sub>Togo</sub> |
 | 450 | [NixFull](https://github.com/NixFull) <sub>&#64;NixFull</sub> | **2** | 55 | <sub>Lomé, Togo</sub> |

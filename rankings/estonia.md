@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/egonelbre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/egonelbre/gophers"><b>egonelbre/gophers</b></a><br><sub>Free gophers</sub></td>
-<td align="right"><b>3,869</b></td>
+<td align="right"><b>3,868</b></td>
 <td align="right">180</td>
 <td>Go</td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/postalsys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/postalsys/emailengine"><b>postalsys/emailengine</b></a><br><sub>Self-hosted API for the email, calendars and contacts in Gmail, Microsoft 365 and IMAP accounts</sub></td>
-<td align="right"><b>2,264</b></td>
+<td align="right"><b>2,266</b></td>
 <td align="right">229</td>
 <td>JavaScript</td>
 </tr>

@@ -804,7 +804,7 @@
 | 170 | [Naun Telo](https://github.com/NuniTelo) <sub>&#64;NuniTelo</sub> | **15** | 128 | <sub>Albania</sub> |
 | 171 | [Sokol Paja - kolpaja28](https://github.com/kolpaja) <sub>&#64;kolpaja</sub> | **15** | 112 | <sub>Tirana</sub> |
 | 172 | [Bruno Dushi](https://github.com/bdushi) <sub>&#64;bdushi</sub> | **15** | 27 | <sub>Tirana, Albania</sub> |
-| 173 | [Matt Fowles](https://github.com/matthewfowles) <sub>&#64;matthewfowles</sub> | **15** | 24 | <sub>Tiranë, Albania</sub> |
+| 173 | [Matt Fowles](https://github.com/matthewfowles) <sub>&#64;matthewfowles</sub> | **15** | 23 | <sub>Tiranë, Albania</sub> |
 | 174 | [endrilickollari](https://github.com/endrilickollari) <sub>&#64;endrilickollari</sub> | **15** | 20 | <sub>Tirana, Albania</sub> |
 | 175 | [Hegi Gjoka](https://github.com/hegigj) <sub>&#64;hegigj</sub> | **15** | 20 | <sub>Tirane,Albania</sub> |
 | 176 | [Erion Cuni](https://github.com/erioncuni85) <sub>&#64;erioncuni85</sub> | **15** | 17 | <sub>Tirana</sub> |

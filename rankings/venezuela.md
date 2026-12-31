@@ -95,9 +95,9 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Mdx2025.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mdx2025/prisma-render"><b>Mdx2025/prisma-render</b></a></td>
-<td align="right"><b>464</b></td>
-<td align="right">35</td>
-<td>C++</td>
+<td align="right"><b>477</b></td>
+<td align="right">36</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">37</td>
 <td>Swift</td>
 </tr>
@@ -728,32 +728,32 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Python (14 repositories)</summary>
+<summary><b>22 languages</b> — led by Python (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 14 | ████████ | 1.4k | #28 <a href="https://github.com/gforcada/flake8-isort">gforcada/flake8-isort</a> |
-| Lua | 9 | █████▏ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
-| No language detected | 9 | █████▏ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
-| TypeScript | 9 | █████▏ | 1.6k | #7 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
-| PHP | 8 | ████▋ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
-| C++ | 8 | ████▋ | 1.3k | #11 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
-| JavaScript | 7 | ████ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
-| C | 5 | ██▉ | 1.6k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
-| Shell | 5 | ██▉ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
-| Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
-| Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
-| CSS | 4 | ██▎ | 875 | #13 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
+| Python | 15 | ████████ | 1.9k | #11 <a href="https://github.com/Mdx2025/prisma-render">Mdx2025/prisma-render</a> |
+| Lua | 9 | ████▊ | 5.5k | #2 <a href="https://github.com/VonHeikemen/lsp-zero.nvim">VonHeikemen/lsp-zero.nvim</a> |
+| No language detected | 9 | ████▊ | 4.4k | #3 <a href="https://github.com/samuelmarina/is-even">samuelmarina/is-even</a> |
+| TypeScript | 9 | ████▊ | 1.6k | #7 <a href="https://github.com/marsidev/react-turnstile">marsidev/react-turnstile</a> |
+| PHP | 8 | ████▎ | 1.5k | #9 <a href="https://github.com/Th3-822/rapidleech">Th3-822/rapidleech</a> |
+| JavaScript | 7 | ███▊ | 994 | #20 <a href="https://github.com/hgouveia/node-downloader-helper">hgouveia/node-downloader-helper</a> |
+| C++ | 7 | ███▊ | 823 | #25 <a href="https://github.com/NodeppOfficial/nodepp">NodeppOfficial/nodepp</a> |
+| C | 5 | ██▋ | 1.6k | #6 <a href="https://github.com/maxsteeel/nomount">maxsteeel/nomount</a> |
+| Shell | 5 | ██▋ | 550 | #23 <a href="https://github.com/DtxdF/AppJail">DtxdF/AppJail</a> |
+| Java | 5 | ██▋ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
+| Vue | 4 | ██▏ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
+| CSS | 4 | ██▏ | 875 | #13 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
 | Kotlin | 2 | █▏ | 841 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #65 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #76 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
-| Swift | 1 | ▋ | 322 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
-| Nix | 1 | ▋ | 143 | #37 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
-| Pascal | 1 | ▋ | 121 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
-| Go | 1 | ▋ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
-| Ruby | 1 | ▋ | 73 | #71 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |
-| MATLAB | 1 | ▋ | 58 | #81 <a href="https://github.com/zhanglichao/generatedTIR_tracking">zhanglichao/generatedTIR&#95;tracking</a> |
-| HTML | 1 | ▋ | 48 | #98 <a href="https://github.com/jsantanders/modular-monolith-nestjs">jsantanders/modular-monolith-nestjs</a> |
+| Swift | 1 | ▌ | 324 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
+| Nix | 1 | ▌ | 143 | #37 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
+| Pascal | 1 | ▌ | 121 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
+| Go | 1 | ▌ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
+| Ruby | 1 | ▌ | 73 | #71 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |
+| MATLAB | 1 | ▌ | 58 | #81 <a href="https://github.com/zhanglichao/generatedTIR_tracking">zhanglichao/generatedTIR&#95;tracking</a> |
+| HTML | 1 | ▌ | 48 | #98 <a href="https://github.com/jsantanders/modular-monolith-nestjs">jsantanders/modular-monolith-nestjs</a> |
 
 </details>
 

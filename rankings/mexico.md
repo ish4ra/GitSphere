@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;132k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;132k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MX.json">JSON</a>
 
 </div>
 
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/json-schema-faker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/json-schema-faker/json-schema-faker"><b>json-schema-faker/json-schema-faker</b></a><br><sub>JSON-Schema + fake data generators</sub></td>
 <td align="right"><b>3,451</b></td>
-<td align="right">349</td>
+<td align="right">353</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -465,262 +465,262 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/lata-hub-43.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lata-hub-43/eventide-h9-max-plugin-bundle"><b>lata-hub-43/eventide-h9-max-plugin-bundle</b></a><br><sub>Eventide H9 Max Plugin Bundle is an audio effects suite that runs the H9 algorithm collection inside VST, AU, and AAX h…</sub></td>
+<td align="right"><b>583</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/annadelgado23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/annadelgado23/audio-ease-indoor"><b>annadelgado23/audio-ease-indoor</b></a><br><sub>Audio Ease Indoor is a convolution reverb plugin for adding room and space ambience on Windows. Includes impulse respon…</sub></td>
+<td align="right"><b>582</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/samacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samacs/simple_html_dom"><b>samacs/simple&#95;html&#95;dom</b></a><br><sub>Just a Simple HTML DOM library fork. (http://simplehtmldom.sourceforge.net/)</sub></td>
 <td align="right"><b>581</b></td>
 <td align="right">519</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">67</td>
 <td><img src="https://github.com/jonmircha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonmircha/youtube-js"><b>jonmircha/youtube-js</b></a><br><sub>Repositorio de códigos del Curso JavaScript de &#64;jonmircha</sub></td>
 <td align="right"><b>575</b></td>
 <td align="right">580</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">68</td>
 <td><img src="https://github.com/samboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samboy/MaraDNS"><b>samboy/MaraDNS</b></a><br><sub>MaraDNS: A small open-source DNS server</sub></td>
 <td align="right"><b>575</b></td>
 <td align="right">68</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">69</td>
 <td><img src="https://github.com/maquina-app.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maquina-app/rails-mcp-server"><b>maquina-app/rails-mcp-server</b></a> <sub>archived</sub><br><sub>A Ruby gem implementation of a Model Context Protocol (MCP) server for Rails projects. This server allows LLMs (Large L…</sub></td>
 <td align="right"><b>574</b></td>
 <td align="right">36</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><img src="https://github.com/gamaral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gamaral/rpi-buildroot"><b>gamaral/rpi-buildroot</b></a><br><sub>Buildroot overlay with a few personal tweaks for the Raspberry Pi</sub></td>
 <td align="right"><b>571</b></td>
 <td align="right">138</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Juno"><b>EliverLara/Juno</b></a><br><sub>GTK themes inspired by epic vscode themes</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">24</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/baby-names-analysis"><b>PhantomInsights/baby-names-analysis</b></a><br><sub>Data ETL &amp; Analysis on the dataset &#39;Baby Names from Social Security Card Applications - National Data&#39;.</sub></td>
 <td align="right"><b>563</b></td>
 <td align="right">66</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">73</td>
 <td><img src="https://github.com/sstephenson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sstephenson/global_phone"><b>sstephenson/global&#95;phone</b></a> <sub>archived</sub><br><sub>Parse, validate, and format phone numbers in Ruby using Google&#39;s libphonenumber database</sub></td>
 <td align="right"><b>548</b></td>
 <td align="right">102</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">74</td>
 <td><img src="https://github.com/christianroman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christianroman/Doppio"><b>christianroman/Doppio</b></a><br><sub>An open source iOS app to find the nearest Starbucks store using NSURLSession, AFNetworking 2.0, Mantle and Starbucks p…</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">138</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">75</td>
 <td><img src="https://github.com/estebanpdl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/estebanpdl/osintgpt"><b>estebanpdl/osintgpt</b></a><br><sub>An open-source intelligence (OSINT) analysis tool leveraging GPT-powered embeddings and vector search engines for effic…</sub></td>
 <td align="right"><b>542</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">76</td>
 <td><img src="https://github.com/luiscarlosjayk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luiscarlosjayk/angular-facebook"><b>luiscarlosjayk/angular-facebook</b></a><br><sub>An Angularjs module to take approach of Facebook javascript sdk.</sub></td>
 <td align="right"><b>531</b></td>
 <td align="right">119</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/nanochess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nanochess/Invaders"><b>nanochess/Invaders</b></a><br><sub>Invaders game in 512 bytes (boot sector)</sub></td>
 <td align="right"><b>526</b></td>
 <td align="right">33</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
 <td><img src="https://github.com/QROkes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QROkes/webinoly"><b>QROkes/webinoly</b></a><br><sub>Production NGINX made simple: secure defaults, terminal‑first, performance‑obsessed. The production standard for modern…</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">95</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/richzertuche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/richzertuche/ZSeatSelector"><b>richzertuche/ZSeatSelector</b></a><br><sub>Create a Seat Map Layout</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">72</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/jokenox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jokenox/Goopt"><b>jokenox/Goopt</b></a><br><sub>🔍 Search Engine for a Procedural Simulation of the Web with GPT-3.</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">37</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ebobby.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebobby/tracing.js"><b>ebobby/tracing.js</b></a><br><sub>A small JS library that makes it possible to trace function calls.</sub></td>
 <td align="right"><b>514</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/rulpalacios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rulpalacios/FitnessApp"><b>rulpalacios/FitnessApp</b></a><br><sub>FitnessApp developed with ReactJS</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/subreddit-analyzer"><b>PhantomInsights/subreddit-analyzer</b></a><br><sub>A comprehensive Data and Text Mining workflow for submissions and comments from any given public subreddit.</sub></td>
 <td align="right"><b>501</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ivam3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivam3/termux-packages"><b>ivam3/termux-packages</b></a><br><sub>Set of open source tools adapted to the Android OS packaged in a .deb extension for exclusive use in Termux.</sub></td>
 <td align="right"><b>484</b></td>
 <td align="right">74</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/dgox16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgox16/oldworld.nvim"><b>dgox16/oldworld.nvim</b></a><br><sub>Dark theme with relaxing and no-saturated colors</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">31</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ElectronicCats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElectronicCats/mpu6050"><b>ElectronicCats/mpu6050</b></a><br><sub>MPU6050 Arduino Library</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">154</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/PhantomInsights.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhantomInsights/mexican-government-report"><b>PhantomInsights/mexican-government-report</b></a><br><sub>Text Mining on the 2019 Mexican Government Report, covering from extracting text from a PDF file to plotting the result…</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">79</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/gb-recompiled"><b>arcanite24/gb-recompiled</b></a><br><sub>Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.</sub></td>
 <td align="right"><b>471</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/josejesusguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejesusguzman/acordeon-az900-innovaccion"><b>josejesusguzman/acordeon-az900-innovaccion</b></a><br><sub>Aquí podrás encontrar recursos clave y adicionales para tu paso por la certificación Microsoft Azure Fundamentals AZ-900</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">276</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/Andromeda"><b>EliverLara/Andromeda</b></a><br><sub>:rocket: Dark theme for vscode</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">47</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-audio-visualizer"><b>luisbocanegra/plasma-audio-visualizer</b></a><br><sub>Audio visualizer widget powered by CAVA for the KDE Plasma Desktop</sub></td>
-<td align="right"><b>445</b></td>
-<td align="right">23</td>
+<td align="right"><b>447</b></td>
+<td align="right">24</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><img src="https://github.com/lata-hub-43.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lata-hub-43/eventide-h9-max-plugin-bundle"><b>lata-hub-43/eventide-h9-max-plugin-bundle</b></a><br><sub>Eventide H9 Max Plugin Bundle is an audio effects suite that runs the H9 algorithm collection inside VST, AU, and AAX h…</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/annadelgado23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/annadelgado23/audio-ease-indoor"><b>annadelgado23/audio-ease-indoor</b></a><br><sub>Audio Ease Indoor is a convolution reverb plugin for adding room and space ambience on Windows. Includes impulse respon…</sub></td>
-<td align="right"><b>434</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">92</td>
-<td><img src="https://github.com/rain-star71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rain-star71/inspect-ai"><b>rain-star71/inspect-ai</b></a><br><sub>For ML teams auditing model behavior, Inspect AI is the Python framework that runs structured evaluations and logs ever…</sub></td>
-<td align="right"><b>433</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><img src="https://github.com/noeldelgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noeldelgado/gemini-scrollbar"><b>noeldelgado/gemini-scrollbar</b></a><br><sub>:first&#95;quarter&#95;moon: Custom overlay-scrollbars with native scrolling mechanism for web applications</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">61</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/AlexandroMtzG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexandroMtzG/remix-page-blocks"><b>AlexandroMtzG/remix-page-blocks</b></a><br><sub>Simple page block editor with Remix and Tailwind CSS.</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/marcosrivasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosrivasr/bootstrap5-website"><b>marcosrivasr/bootstrap5-website</b></a><br><sub>Archivos para poder seguir el tutorial para crear tu primer sitio web con Boostrap 5</sub></td>
 <td align="right"><b>420</b></td>
-<td align="right">289</td>
+<td align="right">288</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/aMarCruz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMarCruz/react-native-text-size"><b>aMarCruz/react-native-text-size</b></a><br><sub>Measure text accurately before laying it out and get font information from your App.</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">107</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/EliverLara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EliverLara/firefox-nordic-theme"><b>EliverLara/firefox-nordic-theme</b></a><br><sub>:snowflake: A dark theme for firefox theme created using the awesome Nord color palette.</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">19</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/coderdiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderdiaz/vue-datasource"><b>coderdiaz/vue-datasource</b></a> <sub>archived</sub><br><sub>A vue.js component to create dynamic tables</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/LeonidasEsteban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeonidasEsteban/easybank-learning-sass"><b>LeonidasEsteban/easybank-learning-sass</b></a><br><sub>I&#39;m learning sass in a live streaming</sub></td>
 <td align="right"><b>402</b></td>
 <td align="right">27</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ONElua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONElua/AdrenalineBubbleManager"><b>ONElua/AdrenalineBubbleManager</b></a><br><sub>Create and organize your direct adrenaline bubbles.</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">32</td>
+<td align="right"><b>401</b></td>
+<td align="right">33</td>
 <td>Lua</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/omegaup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omegaup/omegaup"><b>omegaup/omegaup</b></a><br><sub>omegaUp automatic programming contest evaluator &amp; arena</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">659</td>
+<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -746,16 +746,16 @@
 | Lua | 4 | ██▎ | 2.5k | #33 <a href="https://github.com/cldrn/nmap-nse-scripts">cldrn/nmap-nse-scripts</a> |
 | QML | 3 | █▊ | 2.4k | #21 <a href="https://github.com/luisbocanegra/plasma-panel-colorizer">luisbocanegra/plasma-panel-colorizer</a> |
 | Java | 3 | █▊ | 1.9k | #44 <a href="https://github.com/ByoxCode/DrawView">ByoxCode/DrawView</a> |
-| Rust | 3 | █▊ | 1.3k | #90 <a href="https://github.com/lata-hub-43/eventide-h9-max-plugin-bundle">lata-hub-43/eventide-h9-max-plugin-bund…</a> |
+| PHP | 3 | █▊ | 1.7k | #52 <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">marcosrivasr/Curso-PHP-MySQL</a> |
 | CoffeeScript | 2 | █▏ | 2.7k | #15 <a href="https://github.com/sstephenson/eco">sstephenson/eco</a> |
 | Assembly | 2 | █▏ | 2.7k | #11 <a href="https://github.com/nanochess/bootOS">nanochess/bootOS</a> |
-| PHP | 2 | █▏ | 1.3k | #52 <a href="https://github.com/marcosrivasr/Curso-PHP-MySQL">marcosrivasr/Curso-PHP-MySQL</a> |
+| Rust | 2 | █▏ | 1.2k | #64 <a href="https://github.com/lata-hub-43/eventide-h9-max-plugin-bundle">lata-hub-43/eventide-h9-max-plugin-bund…</a> |
 | SCSS | 1 | ▋ | 1.3k | #22 <a href="https://github.com/eddiesigner/liebling">eddiesigner/liebling</a> |
 | Swift | 1 | ▋ | 1.1k | #28 <a href="https://github.com/ronaldo-avalos/Maya">ronaldo-avalos/Maya</a> |
 | Go | 1 | ▋ | 703 | #51 <a href="https://github.com/gbrayhan/microservices-go">gbrayhan/microservices-go</a> |
 | Dart | 1 | ▋ | 674 | #54 <a href="https://github.com/andresaraujo/timeago.dart">andresaraujo/timeago.dart</a> |
-| C | 1 | ▋ | 575 | #66 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
-| Makefile | 1 | ▋ | 571 | #68 <a href="https://github.com/gamaral/rpi-buildroot">gamaral/rpi-buildroot</a> |
+| C | 1 | ▋ | 575 | #68 <a href="https://github.com/samboy/MaraDNS">samboy/MaraDNS</a> |
+| Makefile | 1 | ▋ | 571 | #70 <a href="https://github.com/gamaral/rpi-buildroot">gamaral/rpi-buildroot</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 400 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 397 stars; 149 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

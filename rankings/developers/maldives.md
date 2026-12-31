@@ -1057,11 +1057,11 @@
 | 415 | [Mohamed Mauroof](https://github.com/darkenergymv) <sub>&#64;darkenergymv</sub> | **0** | 9 | <sub>Maldives</sub> |
 | 416 | [Muaz Ali](https://github.com/muazdozz) <sub>&#64;muazdozz</sub> | **0** | 9 | <sub>maldives</sub> |
 | 417 | [Raaidh Mukhuthar](https://github.com/raaidhoo) <sub>&#64;raaidhoo</sub> | **0** | 9 | <sub>Maldives</sub> |
-| 418 | [MAAIN](https://github.com/maakanaamv) <sub>&#64;maakanaamv</sub> | **0** | 8 | <sub>Maldives/male&#39;</sub> |
-| 419 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **0** | 8 | <sub>Maldives</sub> |
-| 420 | [Umar Fikry](https://github.com/umarey) <sub>&#64;umarey</sub> | **0** | 8 | <sub>Male&#39;, Maldives</sub> |
-| 421 | [VZAGB](https://github.com/YungBludz13) <sub>&#64;YungBludz13</sub> | **0** | 8 | <sub>Maldives</sub> |
-| 422 | [iMaF](https://github.com/iMaF) <sub>&#64;iMaF</sub> | **0** | 7 | <sub>Maldives</sub> |
+| 418 | [iMaF](https://github.com/iMaF) <sub>&#64;iMaF</sub> | **0** | 8 | <sub>Maldives</sub> |
+| 419 | [MAAIN](https://github.com/maakanaamv) <sub>&#64;maakanaamv</sub> | **0** | 8 | <sub>Maldives/male&#39;</sub> |
+| 420 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **0** | 8 | <sub>Maldives</sub> |
+| 421 | [Umar Fikry](https://github.com/umarey) <sub>&#64;umarey</sub> | **0** | 8 | <sub>Male&#39;, Maldives</sub> |
+| 422 | [VZAGB](https://github.com/YungBludz13) <sub>&#64;YungBludz13</sub> | **0** | 8 | <sub>Maldives</sub> |
 | 423 | [reges](https://github.com/lordDesigner) <sub>&#64;lordDesigner</sub> | **0** | 7 | <sub>maldivas</sub> |
 | 424 | [Ismail Kaleem](https://github.com/rocketscientist) <sub>&#64;rocketscientist</sub> | **0** | 7 | <sub>Maldives</sub> |
 | 425 | [SHERAN PERERA](https://github.com/sheranperera52-pixel) <sub>&#64;sheranperera52-pixel</sub> | **0** | 7 | <sub>Maldives</sub> |

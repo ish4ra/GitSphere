@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;999k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;999k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw · 1,191 followers</sub></td>
+<td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw · 1,192 followers</sub></td>
 <td align="right"><b>14,766</b></td>
 <td align="right">13,569</td>
 <td align="right">750</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu644"><b>Ravindu Deshan</b></a><br><sub>&#64;ravindu644 · 559 followers</sub></td>
+<td><a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu644"><b>Ravindu Deshan</b></a><br><sub>&#64;ravindu644 · 558 followers</sub></td>
 <td align="right"><b>4,664</b></td>
 <td align="right">4,397</td>
 <td align="right">47</td>
@@ -1174,31 +1174,31 @@
 | 330 | [Lahiru Harshana Jayasinghe](https://github.com/LahiruHarshana) <sub>&#64;LahiruHarshana</sub> | **461** | 435 | 2 | 0 | 0 |
 | 331 | [Mawantha Deeganu](https://github.com/Mawantha5336) <sub>&#64;Mawantha5336</sub> | **460** | 355 | 31 | 0 | 2 |
 | 332 | [GHDB ASHEN](https://github.com/GHDBASHEN) <sub>&#64;GHDBASHEN</sub> | **459** | 395 | 32 | 5 | 8 |
-| 333 | [Chandisa Randeni](https://github.com/chandisarandeni) <sub>&#64;chandisarandeni</sub> | **457** | 344 | 98 | 8 | 0 |
-| 334 | [Thumilan Mikunthan](https://github.com/Thumimku) <sub>&#64;Thumimku</sub> | **456** | 193 | 103 | 112 | 36 |
-| 335 | [Senanayaka S.M.H.P.](https://github.com/HasinthakaPiyumal) <sub>&#64;HasinthakaPiyumal</sub> | **454** | 374 | 44 | 7 | 3 |
-| 336 | [CR Hapuarachchi](https://github.com/0019-KDU) <sub>&#64;0019-KDU</sub> | **454** | 372 | 48 | 2 | 0 |
-| 337 | [Maryam Ziyad](https://github.com/MaryamZi) <sub>&#64;MaryamZi</sub> | **454** | 258 | 53 | 77 | 50 |
-| 338 | [devkavin](https://github.com/devkavin) <sub>&#64;devkavin</sub> | **453** | 326 | 106 | 0 | 0 |
-| 339 | [Chathura Widanage](https://github.com/chathurawidanage) <sub>&#64;chathurawidanage</sub> | **452** | 438 | 9 | 0 | 4 |
-| 340 | [YASHURA](https://github.com/yanukadeneth99) <sub>&#64;yanukadeneth99</sub> | **448** | 323 | 83 | 2 | 27 |
-| 341 | [Maneesha Yasinth Gunarathna](https://github.com/maneeshaYasinth) <sub>&#64;maneeshaYasinth</sub> | **447** | 392 | 28 | 0 | 4 |
-| 342 | [Thamindu Aluthwala](https://github.com/ThaminduR) <sub>&#64;ThaminduR</sub> | **443** | 137 | 86 | 196 | 10 |
-| 343 | [Shaheer Ahamed](https://github.com/spicybirsge) <sub>&#64;spicybirsge</sub> | **441** | 368 | 53 | 0 | 8 |
-| 344 | [Kanchana Walagambahu](https://github.com/KanchanaSW) <sub>&#64;KanchanaSW</sub> | **440** | 350 | 18 | 0 | 0 |
-| 345 | [Proto Vision Lab](https://github.com/charithmadhuranga) <sub>&#64;charithmadhuranga</sub> | **438** | 361 | 0 | 0 | 0 |
-| 346 | [Lashini Jayasekara](https://github.com/lashinijay) <sub>&#64;lashinijay</sub> | **435** | 199 | 94 | 96 | 22 |
-| 347 | [Sadeesha Perera](https://github.com/SadeeshaPerera) <sub>&#64;SadeeshaPerera</sub> | **434** | 350 | 69 | 6 | 1 |
-| 348 | [Janiru Hansaga Perera](https://github.com/janiruhansaga) <sub>&#64;janiruhansaga</sub> | **432** | 388 | 0 | 0 | 0 |
-| 349 | [Yoosuf Mohamed](https://github.com/yoosuf) <sub>&#64;yoosuf</sub> | **432** | 384 | 18 | 1 | 0 |
-| 350 | [Pathum Dissanayake](https://github.com/PathumLD) <sub>&#64;PathumLD</sub> | **432** | 376 | 30 | 0 | 0 |
-| 351 | [Vidura Priyadarshana](https://github.com/vidurapriyadarshana) <sub>&#64;vidurapriyadarshana</sub> | **431** | 336 | 68 | 0 | 0 |
-| 352 | [Sithija Shehara](https://github.com/Sithija97) <sub>&#64;Sithija97</sub> | **430** | 375 | 50 | 1 | 0 |
-| 353 | [wchamara](https://github.com/ccweerasinghe1994) <sub>&#64;ccweerasinghe1994</sub> | **430** | 152 | 28 | 4 | 241 |
-| 354 | [Lahiru Madushanka](https://github.com/GDLMadushanka) <sub>&#64;GDLMadushanka</sub> | **429** | 112 | 72 | 226 | 4 |
+| 333 | [mac&#95;knight141](https://github.com/isharax9) <sub>&#64;isharax9</sub> | **457** | 409 | 32 | 1 | 0 |
+| 334 | [Chandisa Randeni](https://github.com/chandisarandeni) <sub>&#64;chandisarandeni</sub> | **457** | 344 | 98 | 8 | 0 |
+| 335 | [Thumilan Mikunthan](https://github.com/Thumimku) <sub>&#64;Thumimku</sub> | **456** | 193 | 103 | 112 | 36 |
+| 336 | [Senanayaka S.M.H.P.](https://github.com/HasinthakaPiyumal) <sub>&#64;HasinthakaPiyumal</sub> | **454** | 374 | 44 | 7 | 3 |
+| 337 | [CR Hapuarachchi](https://github.com/0019-KDU) <sub>&#64;0019-KDU</sub> | **454** | 372 | 48 | 2 | 0 |
+| 338 | [Maryam Ziyad](https://github.com/MaryamZi) <sub>&#64;MaryamZi</sub> | **454** | 258 | 53 | 77 | 50 |
+| 339 | [devkavin](https://github.com/devkavin) <sub>&#64;devkavin</sub> | **453** | 326 | 106 | 0 | 0 |
+| 340 | [Chathura Widanage](https://github.com/chathurawidanage) <sub>&#64;chathurawidanage</sub> | **452** | 438 | 9 | 0 | 4 |
+| 341 | [YASHURA](https://github.com/yanukadeneth99) <sub>&#64;yanukadeneth99</sub> | **448** | 323 | 83 | 2 | 27 |
+| 342 | [Maneesha Yasinth Gunarathna](https://github.com/maneeshaYasinth) <sub>&#64;maneeshaYasinth</sub> | **447** | 392 | 28 | 0 | 4 |
+| 343 | [Thamindu Aluthwala](https://github.com/ThaminduR) <sub>&#64;ThaminduR</sub> | **443** | 137 | 86 | 196 | 10 |
+| 344 | [Shaheer Ahamed](https://github.com/spicybirsge) <sub>&#64;spicybirsge</sub> | **441** | 368 | 53 | 0 | 8 |
+| 345 | [Kanchana Walagambahu](https://github.com/KanchanaSW) <sub>&#64;KanchanaSW</sub> | **440** | 350 | 18 | 0 | 0 |
+| 346 | [Proto Vision Lab](https://github.com/charithmadhuranga) <sub>&#64;charithmadhuranga</sub> | **438** | 361 | 0 | 0 | 0 |
+| 347 | [Lashini Jayasekara](https://github.com/lashinijay) <sub>&#64;lashinijay</sub> | **435** | 199 | 94 | 96 | 22 |
+| 348 | [Sadeesha Perera](https://github.com/SadeeshaPerera) <sub>&#64;SadeeshaPerera</sub> | **434** | 350 | 69 | 6 | 1 |
+| 349 | [Janiru Hansaga Perera](https://github.com/janiruhansaga) <sub>&#64;janiruhansaga</sub> | **432** | 388 | 0 | 0 | 0 |
+| 350 | [Yoosuf Mohamed](https://github.com/yoosuf) <sub>&#64;yoosuf</sub> | **432** | 384 | 18 | 1 | 0 |
+| 351 | [Pathum Dissanayake](https://github.com/PathumLD) <sub>&#64;PathumLD</sub> | **432** | 376 | 30 | 0 | 0 |
+| 352 | [Vidura Priyadarshana](https://github.com/vidurapriyadarshana) <sub>&#64;vidurapriyadarshana</sub> | **431** | 336 | 68 | 0 | 0 |
+| 353 | [Sithija Shehara](https://github.com/Sithija97) <sub>&#64;Sithija97</sub> | **430** | 375 | 50 | 1 | 0 |
+| 354 | [wchamara](https://github.com/ccweerasinghe1994) <sub>&#64;ccweerasinghe1994</sub> | **430** | 152 | 28 | 4 | 241 |
 | 355 | [Dilum Darshana](https://github.com/dilumdarshana) <sub>&#64;dilumdarshana</sub> | **428** | 411 | 10 | 4 | 0 |
 | 356 | [Asanka Abeyweera](https://github.com/a5anka) <sub>&#64;a5anka</sub> | **428** | 273 | 37 | 81 | 22 |
-| 357 | [mac&#95;knight141](https://github.com/isharax9) <sub>&#64;isharax9</sub> | **425** | 380 | 31 | 1 | 0 |
+| 357 | [Lahiru Madushanka](https://github.com/GDLMadushanka) <sub>&#64;GDLMadushanka</sub> | **427** | 110 | 77 | 222 | 4 |
 | 358 | [Indunil Peramuna](https://github.com/iperamuna) <sub>&#64;iperamuna</sub> | **422** | 391 | 3 | 0 | 1 |
 | 359 | [Shashi Madushan](https://github.com/Shashi-Madushan) <sub>&#64;Shashi-Madushan</sub> | **422** | 384 | 21 | 0 | 0 |
 | 360 | [Mohammed Mirzan](https://github.com/mhdmirzan) <sub>&#64;mhdmirzan</sub> | **421** | 305 | 83 | 1 | 0 |

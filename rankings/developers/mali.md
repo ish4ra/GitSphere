@@ -1052,15 +1052,15 @@
 | 410 | [einalem1234](https://github.com/einalem1234) <sub>&#64;einalem1234</sub> | **0** | 10 | <sub>Timbuktu</sub> |
 | 411 | [Lassana DIARRA](https://github.com/familyalasko7-lang) <sub>&#64;familyalasko7-lang</sub> | **0** | 10 | <sub>Mali</sub> |
 | 412 | [ozo&#95;code](https://github.com/ozoboy-tech) <sub>&#64;ozoboy-tech</sub> | **0** | 10 | <sub>Mali,Bamako</sub> |
-| 413 | [Tiemoko Sissoko](https://github.com/alloocenter) <sub>&#64;alloocenter</sub> | **0** | 9 | <sub>Mali</sub> |
-| 414 | [Amadou Bamia](https://github.com/Amadoubamia) <sub>&#64;Amadoubamia</sub> | **0** | 9 | <sub>Bamako</sub> |
-| 415 | [Crabmites](https://github.com/crabmites-dev) <sub>&#64;crabmites-dev</sub> | **0** | 9 | <sub>Bamako</sub> |
-| 416 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
-| 417 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |
-| 418 | [Yter&#95;R](https://github.com/Yter03) <sub>&#64;Yter03</sub> | **0** | 9 | <sub>Bamako</sub> |
-| 419 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **0** | 8 | <sub>Bamako Mali</sub> |
-| 420 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
-| 421 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **0** | 8 | <sub>Mali</sub> |
+| 413 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **0** | 9 | <sub>Bamako Mali</sub> |
+| 414 | [Tiemoko Sissoko](https://github.com/alloocenter) <sub>&#64;alloocenter</sub> | **0** | 9 | <sub>Mali</sub> |
+| 415 | [Amadou Bamia](https://github.com/Amadoubamia) <sub>&#64;Amadoubamia</sub> | **0** | 9 | <sub>Bamako</sub> |
+| 416 | [Crabmites](https://github.com/crabmites-dev) <sub>&#64;crabmites-dev</sub> | **0** | 9 | <sub>Bamako</sub> |
+| 417 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **0** | 9 | <sub>Mali</sub> |
+| 418 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
+| 419 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |
+| 420 | [Yter&#95;R](https://github.com/Yter03) <sub>&#64;Yter03</sub> | **0** | 9 | <sub>Bamako</sub> |
+| 421 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
 | 422 | [ASIKA](https://github.com/Ibrahimakeita517) <sub>&#64;Ibrahimakeita517</sub> | **0** | 8 | <sub>Bamako</sub> |
 | 423 | [Aminata Touré](https://github.com/AminataToure) <sub>&#64;AminataToure</sub> | **0** | 7 | <sub>Bamako,Mali</sub> |
 | 424 | [Dramane Doumbia](https://github.com/drasdoumbia) <sub>&#64;drasdoumbia</sub> | **0** | 7 | <sub>Bamako, Mali</sub> |

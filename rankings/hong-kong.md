@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/thebaselab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thebaselab/codeapp"><b>thebaselab/codeapp</b></a><br><sub>Building a full-fledged code editor for iPad</sub></td>
-<td align="right"><b>4,020</b></td>
+<td align="right"><b>4,022</b></td>
 <td align="right">409</td>
 <td>Swift</td>
 </tr>
@@ -501,8 +501,8 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Paper2Slides"><b>HKUDS/Paper2Slides</b></a><br><sub>&quot;Paper2Slides: From Paper to Presentation in One Click&quot;</sub></td>
-<td align="right"><b>3,890</b></td>
-<td align="right">480</td>
+<td align="right"><b>3,891</b></td>
+<td align="right">481</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/End-to-end-Autonomous-Driving"><b>OpenDriveLab/End-to-end-Autonomous-Driving</b></a><br><sub>&#91;IEEE T-PAMI 2024&#93; All you need for End-to-end Autonomous Driving</sub></td>
-<td align="right"><b>3,743</b></td>
+<td align="right"><b>3,744</b></td>
 <td align="right">339</td>
 <td>—</td>
 </tr>
@@ -543,15 +543,15 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/Fast-Planner"><b>HKUST-Aerial-Robotics/Fast-Planner</b></a><br><sub>A Robust and Efficient Trajectory Planner for Quadrotors</sub></td>
-<td align="right"><b>3,492</b></td>
+<td align="right"><b>3,490</b></td>
 <td align="right">784</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/wendy7756.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wendy7756/AI-Video-Transcriber"><b>wendy7756/AI-Video-Transcriber</b></a><br><sub>Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.</sub></td>
-<td align="right"><b>3,488</b></td>
-<td align="right">444</td>
+<td align="right"><b>3,490</b></td>
+<td align="right">445</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/PixArt-alpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PixArt-alpha/PixArt-alpha"><b>PixArt-alpha/PixArt-alpha</b></a><br><sub>PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis</sub></td>
-<td align="right"><b>3,322</b></td>
+<td align="right"><b>3,321</b></td>
 <td align="right">199</td>
 <td>Python</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Akagi201.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akagi201/learning-cmake"><b>Akagi201/learning-cmake</b></a><br><sub>learning cmake</sub></td>
-<td align="right"><b>3,292</b></td>
+<td align="right"><b>3,291</b></td>
 <td align="right">773</td>
 <td>CMake</td>
 </tr>
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/AgiBot-World"><b>OpenDriveLab/AgiBot-World</b></a><br><sub>&#91;IROS 2025 Best Paper Award Finalist &amp; IEEE TRO 2026&#93; The Large-scale Manipulation Platform for Scalable and Intelligen…</sub></td>
 <td align="right"><b>3,241</b></td>
-<td align="right">224</td>
+<td align="right">225</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -620,29 +620,29 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/KOP-XIAO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KOP-XIAO/QuantumultX"><b>KOP-XIAO/QuantumultX</b></a></td>
-<td align="right"><b>3,033</b></td>
+<td align="right"><b>3,036</b></td>
 <td align="right">631</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/KubePi"><b>1Panel-dev/KubePi</b></a><br><sub>🚀 现代化、开源的 K8s 面板，1Panel 官方出品。</sub></td>
-<td align="right"><b>3,002</b></td>
-<td align="right">376</td>
+<td align="right"><b>3,003</b></td>
+<td align="right">377</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/dictcp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dictcp/awesome-git"><b>dictcp/awesome-git</b></a><br><sub>A curated list of amazingly awesome Git tools, resources and shiny things</sub></td>
-<td align="right"><b>3,000</b></td>
+<td align="right"><b>3,001</b></td>
 <td align="right">552</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/nextify-limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextify-limited/saasfly"><b>nextify-limited/saasfly</b></a><br><sub>Your Next SaaS Template or Boilerplate ! A magic trip start with &#96;bun create saasfly&#96; . The more stars, the more surpri…</sub></td>
-<td align="right"><b>2,976</b></td>
-<td align="right">435</td>
+<td align="right"><b>2,977</b></td>
+<td align="right">434</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -662,14 +662,14 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/CordysCRM"><b>1Panel-dev/CordysCRM</b></a><br><sub>🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。</sub></td>
-<td align="right"><b>2,918</b></td>
+<td align="right"><b>2,919</b></td>
 <td align="right">598</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/Saiyan-World.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Saiyan-World/goku"><b>Saiyan-World/goku</b></a><br><sub>&#91;CVPR2025 Highlight&#93; Video Generation Foundation Models: https://saiyan-world.github.io/goku/</sub></td>
-<td align="right"><b>2,909</b></td>
+<td align="right"><b>2,907</b></td>
 <td align="right">306</td>
 <td>Python</td>
 </tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/nolangz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolangz/pixel2motion"><b>nolangz/pixel2motion</b></a><br><sub>AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and moti…</sub></td>
-<td align="right"><b>2,844</b></td>
-<td align="right">231</td>
+<td><img src="https://github.com/yushui2022.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yushui2022/Moltskin-Browser"><b>yushui2022/Moltskin-Browser</b></a><br><sub>Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for…</sub></td>
+<td align="right"><b>2,852</b></td>
+<td align="right">432</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
-<td align="right"><b>2,793</b></td>
-<td align="right">465</td>
+<td><img src="https://github.com/nolangz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolangz/pixel2motion"><b>nolangz/pixel2motion</b></a><br><sub>AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and moti…</sub></td>
+<td align="right"><b>2,847</b></td>
+<td align="right">232</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/YiChenCityU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YiChenCityU/Recent_SLAM_Research"><b>YiChenCityU/Recent&#95;SLAM&#95;Research</b></a><br><sub>Track Advancement of SLAM 跟踪SLAM前沿动态【2021 version】業務調整，暫停更新</sub></td>
-<td align="right"><b>2,744</b></td>
-<td align="right">715</td>
-<td>—</td>
+<td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
+<td align="right"><b>2,798</b></td>
+<td align="right">465</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/DEEP-PolyU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DEEP-PolyU/Awesome-GraphRAG"><b>DEEP-PolyU/Awesome-GraphRAG</b></a><br><sub>&#91;TKDE2026&#93; Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on grap…</sub></td>
-<td align="right"><b>2,693</b></td>
-<td align="right">245</td>
+<td><img src="https://github.com/YiChenCityU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YiChenCityU/Recent_SLAM_Research"><b>YiChenCityU/Recent&#95;SLAM&#95;Research</b></a><br><sub>Track Advancement of SLAM 跟踪SLAM前沿动态【2021 version】業務調整，暫停更新</sub></td>
+<td align="right"><b>2,744</b></td>
+<td align="right">714</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
-<td align="right"><b>2,690</b></td>
-<td align="right">374</td>
-<td>Python</td>
+<td><img src="https://github.com/DEEP-PolyU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DEEP-PolyU/Awesome-GraphRAG"><b>DEEP-PolyU/Awesome-GraphRAG</b></a><br><sub>&#91;TKDE2026&#93; Awesome-GraphRAG: A curated list of resources (surveys, papers, benchmarks, and opensource projects) on grap…</sub></td>
+<td align="right"><b>2,694</b></td>
+<td align="right">245</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/SummerSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SummerSec/ShiroAttack2"><b>SummerSec/ShiroAttack2</b></a><br><sub>shiro反序列化漏洞综合利用（仅限授权测试使用）</sub></td>
-<td align="right"><b>2,654</b></td>
-<td align="right">292</td>
-<td>Java</td>
+<td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
+<td align="right"><b>2,693</b></td>
+<td align="right">374</td>
+<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by Python (38 repositories)</summary>
+<summary><b>17 languages</b> — led by Python (39 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 38 | ████████ | 570k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
-| JavaScript | 10 | ██▏ | 238k | #2 <a href="https://github.com/louislam/uptime-kuma">louislam/uptime-kuma</a> |
-| No language detected | 10 | ██▏ | 162k | #1 <a href="https://github.com/Anduin2017/HowToCook">Anduin2017/HowToCook</a> |
-| Go | 7 | █▌ | 64k | #9 <a href="https://github.com/1Panel-dev/1Panel">1Panel-dev/1Panel</a> |
-| C++ | 7 | █▌ | 52k | #13 <a href="https://github.com/tiann/iDroid">tiann/iDroid</a> |
+| Python | 39 | ████████ | 572k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
+| JavaScript | 10 | ██ | 238k | #2 <a href="https://github.com/louislam/uptime-kuma">louislam/uptime-kuma</a> |
+| No language detected | 10 | ██ | 162k | #1 <a href="https://github.com/Anduin2017/HowToCook">Anduin2017/HowToCook</a> |
+| Go | 7 | █▍ | 64k | #9 <a href="https://github.com/1Panel-dev/1Panel">1Panel-dev/1Panel</a> |
+| C++ | 7 | █▍ | 52k | #13 <a href="https://github.com/tiann/iDroid">tiann/iDroid</a> |
 | Jupyter Notebook | 6 | █▎ | 31k | #30 <a href="https://github.com/roboticcam/machine-learning-notes">roboticcam/machine-learning-notes</a> |
 | TypeScript | 5 | █ | 42k | #12 <a href="https://github.com/louislam/dockge">louislam/dockge</a> |
 | Kotlin | 3 | ▋ | 41k | #16 <a href="https://github.com/tiann/KernelSU">tiann/KernelSU</a> |
 | Rust | 3 | ▋ | 21k | #33 <a href="https://github.com/ccfddl/ccf-deadlines">ccfddl/ccf-deadlines</a> |
-| Java | 3 | ▋ | 10k | #58 <a href="https://github.com/tiann/epic">tiann/epic</a> |
 | Swift | 2 | ▍ | 15k | #29 <a href="https://github.com/Sjj1024/PakePlus-iOS">Sjj1024/PakePlus-iOS</a> |
+| Java | 2 | ▍ | 7.5k | #58 <a href="https://github.com/tiann/epic">tiann/epic</a> |
 | HTML | 1 | ▎ | 17k | #20 <a href="https://github.com/Sjj1024/PakePlus">Sjj1024/PakePlus</a> |
 | Lua | 1 | ▎ | 12k | #26 <a href="https://github.com/Sjj1024/PakePlus-Android">Sjj1024/PakePlus-Android</a> |
 | CSS | 1 | ▎ | 8.6k | #35 <a href="https://github.com/simeydotme/pokemon-cards-css">simeydotme/pokemon-cards-css</a> |
@@ -757,7 +757,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,654 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2,693 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

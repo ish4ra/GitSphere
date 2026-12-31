@@ -214,44 +214,44 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Ruben2776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruben2776/PicView"><b>Ruben2776/PicView</b></a><br><sub>Fast, free and customizable picture viewer</sub></td>
-<td align="right"><b>4,063</b></td>
-<td align="right">239</td>
+<td align="right"><b>4,067</b></td>
+<td align="right">240</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/electricitymaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/electricitymaps/electricitymaps-contrib"><b>electricitymaps/electricitymaps-contrib</b></a><br><sub>The open source repository for some of the Electricity Maps data parsers</sub></td>
 <td align="right"><b>4,062</b></td>
-<td align="right">1,089</td>
+<td align="right">1,091</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/release-drafter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/release-drafter/release-drafter"><b>release-drafter/release-drafter</b></a><br><sub>Drafts your next release notes as pull requests are merged into master.</sub></td>
-<td align="right"><b>3,965</b></td>
-<td align="right">391</td>
+<td align="right"><b>3,963</b></td>
+<td align="right">392</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ly4k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ly4k/Certipy"><b>ly4k/Certipy</b></a><br><sub>Tool for Active Directory Certificate Services enumeration and abuse</sub></td>
-<td align="right"><b>3,786</b></td>
+<td align="right"><b>3,787</b></td>
 <td align="right">511</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/Siccity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siccity/xNode"><b>Siccity/xNode</b></a><br><sub>Unity Node Editor: Lets you view and edit node graphs inside Unity</sub></td>
-<td align="right"><b>3,749</b></td>
-<td align="right">625</td>
-<td>C#</td>
+<td><img src="https://github.com/ramokz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokz/phantom-camera"><b>ramokz/phantom-camera</b></a><br><sub>A Camera addon for Godot 4. Inspired by Cinemachine.</sub></td>
+<td align="right"><b>3,755</b></td>
+<td align="right">163</td>
+<td>GDScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><img src="https://github.com/ramokz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokz/phantom-camera"><b>ramokz/phantom-camera</b></a><br><sub>A Camera addon for Godot 4. Inspired by Cinemachine.</sub></td>
+<td><img src="https://github.com/Siccity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siccity/xNode"><b>Siccity/xNode</b></a><br><sub>Unity Node Editor: Lets you view and edit node graphs inside Unity</sub></td>
 <td align="right"><b>3,749</b></td>
-<td align="right">162</td>
-<td>GDScript</td>
+<td align="right">624</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Geographical-Adventures"><b>SebLague/Geographical-Adventures</b></a></td>
-<td align="right"><b>3,683</b></td>
-<td align="right">547</td>
+<td align="right"><b>3,684</b></td>
+<td align="right">548</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/emilbaehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilbaehr/automatic-app-landing-page"><b>emilbaehr/automatic-app-landing-page</b></a><br><sub>A Jekyll theme for automatically generating and deploying landing page sites for mobile apps.</sub></td>
-<td align="right"><b>3,619</b></td>
+<td align="right"><b>3,620</b></td>
 <td align="right">1,773</td>
 <td>SCSS</td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/mortbopet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mortbopet/Ripes"><b>mortbopet/Ripes</b></a><br><sub>A graphical processor simulator and assembly editor for the RISC-V ISA</sub></td>
-<td align="right"><b>3,564</b></td>
+<td align="right"><b>3,566</b></td>
 <td align="right">396</td>
 <td>C++</td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/firasdib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firasdib/Regex101"><b>firasdib/Regex101</b></a><br><sub>This repository is currently only used for issue tracking for www.regex101.com</sub></td>
 <td align="right"><b>3,535</b></td>
-<td align="right">262</td>
+<td align="right">261</td>
 <td>—</td>
 </tr>
 <tr>
@@ -312,14 +312,14 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/thomasahle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasahle/sunfish"><b>thomasahle/sunfish</b></a><br><sub>Sunfish: a Python Chess Engine in 111 lines of code</sub></td>
-<td align="right"><b>3,333</b></td>
+<td align="right"><b>3,335</b></td>
 <td align="right">586</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/simonbs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simonbs/Runestone"><b>simonbs/Runestone</b></a><br><sub>📝 Performant plain text editor for iOS with syntax highlighting, line numbers, invisible characters and much more.</sub></td>
-<td align="right"><b>3,269</b></td>
+<td align="right"><b>3,270</b></td>
 <td align="right">230</td>
 <td>Swift</td>
 </tr>
@@ -348,13 +348,13 @@
 <td align="right">47</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Graphics"><b>Unity-Technologies/Graphics</b></a><br><sub>Unity Graphics - Including Scriptable Render Pipeline</sub></td>
 <td align="right"><b>3,051</b></td>
-<td align="right">885</td>
+<td align="right">884</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/watson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watson/awesome-computer-history"><b>watson/awesome-computer-history</b></a><br><sub>An Awesome List of computer history videos, documentaries and related folklore</sub></td>
-<td align="right"><b>2,986</b></td>
+<td align="right"><b>2,987</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
@@ -368,22 +368,22 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/syv-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syv-ai/HyperQwen"><b>syv-ai/HyperQwen</b></a><br><sub>Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s sing…</sub></td>
-<td align="right"><b>2,904</b></td>
-<td align="right">372</td>
+<td align="right"><b>2,906</b></td>
+<td align="right">373</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/elm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elm/core"><b>elm/core</b></a><br><sub>Elm&#39;s core libraries</sub></td>
-<td align="right"><b>2,849</b></td>
+<td align="right"><b>2,846</b></td>
 <td align="right">363</td>
 <td>Elm</td>
 </tr>
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/diku-dk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diku-dk/futhark"><b>diku-dk/futhark</b></a><br><sub>:boom::computer::boom: A data-parallel functional programming language</sub></td>
-<td align="right"><b>2,845</b></td>
-<td align="right">221</td>
+<td align="right"><b>2,846</b></td>
+<td align="right">222</td>
 <td>Haskell</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/rebus-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebus-org/Rebus"><b>rebus-org/Rebus</b></a><br><sub>:bus: Simple and lean service bus implementation for .NET</sub></td>
-<td align="right"><b>2,678</b></td>
+<td align="right"><b>2,677</b></td>
 <td align="right">380</td>
 <td>C#</td>
 </tr>
@@ -431,14 +431,14 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/thomasp85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasp85/patchwork"><b>thomasp85/patchwork</b></a><br><sub>The Composer of ggplots</sub></td>
-<td align="right"><b>2,625</b></td>
-<td align="right">169</td>
+<td align="right"><b>2,626</b></td>
+<td align="right">168</td>
 <td>R</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/eventflow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eventflow/EventFlow"><b>eventflow/EventFlow</b></a><br><sub>Async/await first CQRS+ES and DDD framework for .NET</sub></td>
-<td align="right"><b>2,566</b></td>
+<td align="right"><b>2,567</b></td>
 <td align="right">464</td>
 <td>C#</td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/sepandhaghighi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepandhaghighi/art"><b>sepandhaghighi/art</b></a><br><sub>🎨 ASCII art library for Python</sub></td>
-<td align="right"><b>2,537</b></td>
+<td align="right"><b>2,536</b></td>
 <td align="right">181</td>
 <td>Python</td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/ErikEJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErikEJ/EFCorePowerTools"><b>ErikEJ/EFCorePowerTools</b></a><br><sub>Entity Framework Core Power Tools - reverse engineering, migrations and model visualization in Visual Studio &amp; CLI</sub></td>
 <td align="right"><b>2,512</b></td>
-<td align="right">337</td>
+<td align="right">335</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -480,14 +480,14 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/AssetBundles-Browser"><b>Unity-Technologies/AssetBundles-Browser</b></a><br><sub>Editor tool for viewing and debugging asset bundle contents before and after builds</sub></td>
-<td align="right"><b>2,415</b></td>
-<td align="right">548</td>
+<td align="right"><b>2,414</b></td>
+<td align="right">547</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/casper-hansen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casper-hansen/AutoAWQ"><b>casper-hansen/AutoAWQ</b></a> <sub>archived</sub><br><sub>AutoAWQ implements the AWQ algorithm for 4-bit quantization with a 2x speedup during inference. Documentation:</sub></td>
-<td align="right"><b>2,341</b></td>
+<td align="right"><b>2,340</b></td>
 <td align="right">309</td>
 <td>Python</td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/mikker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikker/LeaderKey"><b>mikker/LeaderKey</b></a><br><sub>The &#42;faster than your launcher&#42; launcher</sub></td>
-<td align="right"><b>2,320</b></td>
+<td align="right"><b>2,319</b></td>
 <td align="right">103</td>
 <td>Swift</td>
 </tr>
@@ -749,7 +749,7 @@
 | Shell | 2 | ▌ | 4.1k | #76 <a href="https://github.com/andsens/homeshick">andsens/homeshick</a> |
 | QML | 1 | ▎ | 8.2k | #7 <a href="https://github.com/ilyamiro/serpantinum">ilyamiro/serpantinum</a> |
 | PHP | 1 | ▎ | 6.8k | #11 <a href="https://github.com/webhooksite/webhook.site">webhooksite/webhook.site</a> |
-| GDScript | 1 | ▎ | 3.7k | #33 <a href="https://github.com/ramokz/phantom-camera">ramokz/phantom-camera</a> |
+| GDScript | 1 | ▎ | 3.8k | #32 <a href="https://github.com/ramokz/phantom-camera">ramokz/phantom-camera</a> |
 | SCSS | 1 | ▎ | 3.6k | #36 <a href="https://github.com/emilbaehr/automatic-app-landing-page">emilbaehr/automatic-app-landing-page</a> |
 | Assembly | 1 | ▎ | 2.1k | #84 <a href="https://github.com/klauspost/reedsolomon">klauspost/reedsolomon</a> |
 | Rust | 1 | ▎ | 2.0k | #91 <a href="https://github.com/PhilipK/BoilR">PhilipK/BoilR</a> |

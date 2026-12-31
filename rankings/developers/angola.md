@@ -193,22 +193,22 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/tavaresevaristo"><img src="https://avatars.githubusercontent.com/u/118382424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavaresevaristo"><b>Tavares Evaristo</b></a><br><sub>&#64;tavaresevaristo</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">3</td>
 <td><sub>Angola - Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
+<td><a href="https://github.com/pedromassangocode"><img src="https://avatars.githubusercontent.com/u/67424416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedromassangocode"><b>Pedro Massango</b></a><br><sub>&#64;pedromassangocode</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">119</td>
+<td align="right">7</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/pedromassangocode"><img src="https://avatars.githubusercontent.com/u/67424416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pedromassangocode"><b>Pedro Massango</b></a><br><sub>&#64;pedromassangocode</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">119</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
@@ -741,9 +741,9 @@
 | 107 | [ferrozo](https://github.com/Ferrozo) <sub>&#64;Ferrozo</sub> | **48** | 47 | <sub>Luanda-Angola</sub> |
 | 108 | [Adário Muatelembe](https://github.com/PR37O) <sub>&#64;PR37O</sub> | **48** | 3 | <sub>Angola</sub> |
 | 109 | [Tsiangana Zau](https://github.com/Tsiangana) <sub>&#64;Tsiangana</sub> | **47** | 66 | <sub>Angola</sub> |
-| 110 | [Hokage](https://github.com/JosiaAlmeida) <sub>&#64;JosiaAlmeida</sub> | **46** | 113 | <sub>Angola</sub> |
-| 111 | [Misael Lopes](https://github.com/misaellopes01) <sub>&#64;misaellopes01</sub> | **46** | 56 | <sub>Lobito, Benguela, Angola</sub> |
-| 112 | [Aureliano Nunes](https://github.com/aurennunes) <sub>&#64;aurennunes</sub> | **46** | 54 | <sub>Angola</sub> |
+| 110 | [Aureliano Nunes](https://github.com/aurennunes) <sub>&#64;aurennunes</sub> | **47** | 54 | <sub>Angola</sub> |
+| 111 | [Hokage](https://github.com/JosiaAlmeida) <sub>&#64;JosiaAlmeida</sub> | **46** | 113 | <sub>Angola</sub> |
+| 112 | [Misael Lopes](https://github.com/misaellopes01) <sub>&#64;misaellopes01</sub> | **46** | 56 | <sub>Lobito, Benguela, Angola</sub> |
 | 113 | [Vivaldo Roque](https://github.com/Vivaldo-Roque) <sub>&#64;Vivaldo-Roque</sub> | **46** | 23 | <sub>Angola, Icolo e Bengo, Sequele</sub> |
 | 114 | [leigh-creator-tech](https://github.com/lee-creator-tech) <sub>&#64;lee-creator-tech</sub> | **45** | 8 | <sub>Luanda</sub> |
 | 115 | [Cláudio Molares](https://github.com/ClaudioMolares) <sub>&#64;ClaudioMolares</sub> | **45** | 3 | <sub>Angola</sub> |
@@ -1675,7 +1675,7 @@
 | Talatona | 8 | ▏ | #61 <a href="https://github.com/Silvano-Paulino">&#64;Silvano-Paulino</a> |
 | Benguela | 7 | ▏ | #199 <a href="https://github.com/juliaokataleko">&#64;juliaokataleko</a> |
 | Huambo | 7 | ▏ | #221 <a href="https://github.com/ngomaf">&#64;ngomaf</a> |
-| Lobito | 6 | ▏ | #111 <a href="https://github.com/misaellopes01">&#64;misaellopes01</a> |
+| Lobito | 6 | ▏ | #112 <a href="https://github.com/misaellopes01">&#64;misaellopes01</a> |
 | Lubango | 4 | ▏ | #469 <a href="https://github.com/Lord2pm">&#64;Lord2pm</a> |
 | Angola-Huíla | 3 | ▏ | #23 <a href="https://github.com/eliezerantonio">&#64;eliezerantonio</a> |
 | África | 3 | ▏ | #312 <a href="https://github.com/delciocapolo">&#64;delciocapolo</a> |

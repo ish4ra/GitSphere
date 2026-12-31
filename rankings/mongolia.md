@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/kusule1351-hue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kusule1351-hue/thought-desk"><b>kusule1351-hue/thought-desk</b></a><br><sub>A fast, local-first Notion alternative built with Rust + Tauri. Block editor, nested pages, full-text search, black-and…</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">23</td>
+<td align="right"><b>359</b></td>
+<td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -270,21 +270,21 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/antonbabenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonbabenko/pre-commit-terraform"><b>antonbabenko/pre-commit-terraform</b></a><br><sub>pre-commit git hooks to take care of Terraform configurations 🇺🇦</sub></td>
-<td align="right"><b>3,800</b></td>
+<td align="right"><b>3,799</b></td>
 <td align="right">590</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/martinothamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinothamar/Mediator"><b>martinothamar/Mediator</b></a><br><sub>A high performance implementation of Mediator pattern in .NET using source generators.</sub></td>
-<td align="right"><b>3,770</b></td>
-<td align="right">184</td>
+<td align="right"><b>3,771</b></td>
+<td align="right">183</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Acmesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Acmesec/PromptJailbreakManual"><b>Acmesec/PromptJailbreakManual</b></a><br><sub>Prompt越狱手册</sub></td>
-<td align="right"><b>3,732</b></td>
+<td align="right"><b>3,733</b></td>
 <td align="right">384</td>
 <td>—</td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/edvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edvin/tornadofx"><b>edvin/tornadofx</b></a> <sub>archived</sub><br><sub>Lightweight JavaFX Framework for Kotlin</sub></td>
 <td align="right"><b>3,620</b></td>
-<td align="right">266</td>
+<td align="right">265</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/rechsteiner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rechsteiner/Parchment"><b>rechsteiner/Parchment</b></a><br><sub>A paging view with a highly customizable menu ✨</sub></td>
-<td align="right"><b>3,459</b></td>
-<td align="right">427</td>
+<td align="right"><b>3,458</b></td>
+<td align="right">426</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/sdushantha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdushantha/wifi-password"><b>sdushantha/wifi-password</b></a><br><sub>Quickly fetch your WiFi password and if needed, generate a QR code of your WiFi to allow phones to easily connect</sub></td>
-<td align="right"><b>3,172</b></td>
+<td align="right"><b>3,171</b></td>
 <td align="right">364</td>
 <td>Python</td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/HansKristian-Work.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HansKristian-Work/vkd3d-proton"><b>HansKristian-Work/vkd3d-proton</b></a><br><sub>Fork of VKD3D. Development branches for Proton&#39;s Direct3D 12 implementation.</sub></td>
 <td align="right"><b>3,120</b></td>
-<td align="right">439</td>
+<td align="right">441</td>
 <td>C</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/xyproto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xyproto/algernon"><b>xyproto/algernon</b></a><br><sub>Small self-contained pure-Go web server with Lua, Teal, Markdown, HTTP/2, QUIC, Redis, TypeScript, npm-less React 19, S…</sub></td>
-<td align="right"><b>3,034</b></td>
+<td align="right"><b>3,035</b></td>
 <td align="right">151</td>
 <td>JavaScript</td>
 </tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><img src="https://github.com/angularsen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angularsen/UnitsNet"><b>angularsen/UnitsNet</b></a><br><sub>Makes life working with units of measurement just a little bit better.</sub></td>
 <td align="right"><b>2,976</b></td>
-<td align="right">421</td>
+<td align="right">422</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/didriksg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/didriksg/Crisp"><b>didriksg/Crisp</b></a><br><sub>Every display control macOS hides, in one menu bar app: sharp HiDPI/Retina scaling (no more blurry or tiny text), DDC b…</sub></td>
-<td align="right"><b>2,862</b></td>
-<td align="right">152</td>
+<td align="right"><b>2,872</b></td>
+<td align="right">154</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -417,14 +417,14 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/dnl-blkv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dnl-blkv/mcdowell-cv"><b>dnl-blkv/mcdowell-cv</b></a><br><sub>A Nice-looking CV template made into LaTeX</sub></td>
-<td align="right"><b>2,723</b></td>
+<td align="right"><b>2,722</b></td>
 <td align="right">848</td>
 <td>TeX</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/mathialo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mathialo/bython"><b>mathialo/bython</b></a><br><sub>Python with braces. Because python is awesome, but whitespace is awful.</sub></td>
-<td align="right"><b>2,719</b></td>
+<td align="right"><b>2,720</b></td>
 <td align="right">109</td>
 <td>Python</td>
 </tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/olefredrik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olefredrik/FoundationPress"><b>olefredrik/FoundationPress</b></a> <sub>archived</sub><br><sub>FoundationPress is a WordPress starter theme based on Foundation 6 by Zurb</sub></td>
 <td align="right"><b>2,649</b></td>
-<td align="right">802</td>
+<td align="right">801</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -452,14 +452,14 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/pokepetter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pokepetter/ursina"><b>pokepetter/ursina</b></a><br><sub>A 3D and 2D game engine for Python</sub></td>
-<td align="right"><b>2,628</b></td>
-<td align="right">364</td>
+<td align="right"><b>2,629</b></td>
+<td align="right">365</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/sanderland.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sanderland/katrain"><b>sanderland/katrain</b></a><br><sub>Improve your Baduk skills by training with KataGo!</sub></td>
-<td align="right"><b>2,590</b></td>
+<td align="right"><b>2,591</b></td>
 <td align="right">335</td>
 <td>Python</td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/magnars.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/magnars/multiple-cursors.el"><b>magnars/multiple-cursors.el</b></a><br><sub>Multiple cursors for emacs.</sub></td>
 <td align="right"><b>2,574</b></td>
-<td align="right">170</td>
+<td align="right">171</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -487,21 +487,21 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/oleeskild.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleeskild/obsidian-digital-garden"><b>oleeskild/obsidian-digital-garden</b></a></td>
-<td align="right"><b>2,558</b></td>
-<td align="right">232</td>
+<td align="right"><b>2,560</b></td>
+<td align="right">233</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/antonbabenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonbabenko/terraform-skill"><b>antonbabenko/terraform-skill</b></a><br><sub>Terraform &amp; OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns</sub></td>
-<td align="right"><b>2,550</b></td>
+<td align="right"><b>2,551</b></td>
 <td align="right">235</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/Shuffle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shuffle/Shuffle"><b>Shuffle/Shuffle</b></a><br><sub>Shuffle: A general purpose security automation platform. Our focus is on collaboration and resource sharing.</sub></td>
-<td align="right"><b>2,541</b></td>
+<td align="right"><b>2,546</b></td>
 <td align="right">452</td>
 <td>JavaScript</td>
 </tr>
@@ -516,21 +516,21 @@
 <td align="right">71</td>
 <td><img src="https://github.com/geoman-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geoman-io/leaflet-geoman"><b>geoman-io/leaflet-geoman</b></a><br><sub>🍂🗺️ The most powerful leaflet plugin for drawing and editing geometry layers</sub></td>
 <td align="right"><b>2,440</b></td>
-<td align="right">449</td>
+<td align="right">450</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/bitfocus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitfocus/companion"><b>bitfocus/companion</b></a><br><sub>Bitfocus Companion enables the Elgato Stream Deck and other controllers to be a professional shotbox surface for an inc…</sub></td>
 <td align="right"><b>2,407</b></td>
-<td align="right">608</td>
+<td align="right">607</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/0Chencc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0Chencc/clawgod"><b>0Chencc/clawgod</b></a><br><sub>ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.</sub></td>
-<td align="right"><b>2,398</b></td>
-<td align="right">386</td>
+<td align="right"><b>2,403</b></td>
+<td align="right">387</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/jonhoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonhoo/left-right"><b>jonhoo/left-right</b></a><br><sub>A lock-free, read-optimized, concurrency primitive.</sub></td>
 <td align="right"><b>2,313</b></td>
-<td align="right">118</td>
+<td align="right">119</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/zenangst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zenangst/KeyboardCowboy"><b>zenangst/KeyboardCowboy</b></a><br><sub>:keyboard: The missing keyboard shortcut utility for macOS</sub></td>
-<td align="right"><b>2,263</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">39</td>
 <td>Swift</td>
 </tr>

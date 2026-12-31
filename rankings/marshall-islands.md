@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/standards-sdk-go"><b>hashgraph-online/standards-sdk-go</b></a><br><sub>The official HOL SDK for Go, implementing the Hiero Consensus Specifications (https://github.com/hiero-ledger/hiero-con…</sub></td>
 <td align="right"><b>325</b></td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
