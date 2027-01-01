@@ -1538,7 +1538,7 @@
 | 880 | [Andrey Dashko](https://github.com/Andrey2191) <sub>&#64;Andrey2191</sub> | **12** | 44 | <sub>Minsk</sub> |
 | 881 | [Dzmitry Sidarau](https://github.com/dmitry-sidorov) <sub>&#64;dmitry-sidorov</sub> | **12** | 41 | <sub>Minsk</sub> |
 | 882 | [Denis Dankin](https://github.com/dancheella) <sub>&#64;dancheella</sub> | **12** | 40 | <sub>Minsk</sub> |
-| 883 | [Vladimir](https://github.com/zhitko) <sub>&#64;zhitko</sub> | **12** | 37 | <sub>Belarus</sub> |
+| 883 | [Vladimir](https://github.com/zhitko) <sub>&#64;zhitko</sub> | **12** | 38 | <sub>Belarus</sub> |
 | 884 | [Tikhon Grek](https://github.com/Tikhon-ql) <sub>&#64;Tikhon-ql</sub> | **12** | 32 | <sub>Belarus, Minsk</sub> |
 | 885 | [Vladislav Kondrashkov](https://github.com/vkondrashkov) <sub>&#64;vkondrashkov</sub> | **12** | 31 | <sub>Belarus, Minsk</sub> |
 | 886 | [Anna Pankova](https://github.com/anniepank) <sub>&#64;anniepank</sub> | **12** | 30 | <sub>Minsk</sub> |

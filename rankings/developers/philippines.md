@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/AnimMouse"><img src="https://avatars.githubusercontent.com/u/40349541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnimMouse"><b>Anim Mouse</b></a><br><sub>&#64;AnimMouse</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>276</b></td>
 <td align="right">103</td>
 <td><sub>Caloocan, Philippines</sub></td>
 </tr>
@@ -894,8 +894,8 @@
 | 252 | [Jee Daguman](https://github.com/Aicyraa) <sub>&#64;Aicyraa</sub> | **122** | 56 | <sub>Philippines</sub> |
 | 253 | [Zaw Zaw](https://github.com/thezawzaw) <sub>&#64;thezawzaw</sub> | **122** | 32 | <sub>Iloilo City, Western Visayas, PH</sub> |
 | 254 | [John Mark Bodegas](https://github.com/JMBodz) <sub>&#64;JMBodz</sub> | **122** | 28 | <sub>Philippines</sub> |
-| 255 | [JLBardinas](https://github.com/johnLitoBardinas) <sub>&#64;johnLitoBardinas</sub> | **121** | 13 | <sub>Bicol, Philippines</sub> |
-| 256 | [Kenneth](https://github.com/brewed-ops) <sub>&#64;brewed-ops</sub> | **121** | 11 | <sub>Philippines</sub> |
+| 255 | [Kenneth](https://github.com/brewed-ops) <sub>&#64;brewed-ops</sub> | **122** | 11 | <sub>Philippines</sub> |
+| 256 | [JLBardinas](https://github.com/johnLitoBardinas) <sub>&#64;johnLitoBardinas</sub> | **121** | 13 | <sub>Bicol, Philippines</sub> |
 | 257 | [Wxse](https://github.com/WiseHax) <sub>&#64;WiseHax</sub> | **121** | 4 | <sub>Philippines</sub> |
 | 258 | [John Paul Ada](https://github.com/johnpaulada) <sub>&#64;johnpaulada</sub> | **120** | 149 | <sub>Makati City, Philippines</sub> |
 | 259 | [Lily Gonzales](https://github.com/aishahasecs) <sub>&#64;aishahasecs</sub> | **120** | 15 | <sub>Manila, Philippines</sub> |

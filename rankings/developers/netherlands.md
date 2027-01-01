@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soxoj"><b>Soxoj</b></a><br><sub>&#64;soxoj</sub></td>
-<td align="right"><b>2,552</b></td>
+<td align="right"><b>2,558</b></td>
 <td align="right">116</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/jeroen"><img src="https://avatars.githubusercontent.com/u/216319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeroen"><b>Jeroen Ooms</b></a><br><sub>&#64;jeroen</sub></td>
-<td align="right"><b>1,886</b></td>
+<td align="right"><b>1,887</b></td>
 <td align="right">136</td>
 <td><sub>Utrecht</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/djc"><img src="https://avatars.githubusercontent.com/u/158471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djc"><b>Dirkjan Ochtman</b></a><br><sub>&#64;djc</sub></td>
-<td align="right"><b>1,637</b></td>
+<td align="right"><b>1,636</b></td>
 <td align="right">256</td>
 <td><sub>Bilthoven</sub></td>
 </tr>

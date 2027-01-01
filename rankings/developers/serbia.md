@@ -1605,7 +1605,7 @@
 | 947 | [Konstantin Popov](https://github.com/tamvodopad) <sub>&#64;tamvodopad</sub> | **21** | 30 | <sub>Serbia, Belgrade</sub> |
 | 948 | [Toma Joksimovic](https://github.com/Toma1997) <sub>&#64;Toma1997</sub> | **21** | 30 | <sub>Belgrade, Serbia</sub> |
 | 949 | [Luka Isailovic](https://github.com/lukaisailovic) <sub>&#64;lukaisailovic</sub> | **21** | 29 | <sub>Serbia</sub> |
-| 950 | [Предраг Николић](https://github.com/predragnikolic) <sub>&#64;predragnikolic</sub> | **21** | 28 | <sub>Serbia</sub> |
+| 950 | [Предраг Николић](https://github.com/predragnikolic) <sub>&#64;predragnikolic</sub> | **21** | 29 | <sub>Serbia</sub> |
 | 951 | [Samriel](https://github.com/Samriel) <sub>&#64;Samriel</sub> | **21** | 27 | <sub>Serbia, Belgrade</sub> |
 | 952 | [Mladen Đurić](https://github.com/macmladen) <sub>&#64;macmladen</sub> | **21** | 26 | <sub>Futoska 70, Novi Sad, Serbia</sub> |
 | 953 | [V01D](https://github.com/TerzicScript) <sub>&#64;TerzicScript</sub> | **21** | 26 | <sub>Serbia</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
-- **Location discovery:** term 12 of 148 in round 2.
+- **Location discovery:** term 15 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

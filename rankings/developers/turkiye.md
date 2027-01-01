@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahattinyunus"><b>Bahattin Yunus ÇETİN</b></a><br><sub>&#64;bahattinyunus</sub></td>
-<td align="right"><b>10,083</b></td>
+<td align="right"><b>10,082</b></td>
 <td align="right">461</td>
 <td><sub>Ankara</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/raxwqx"><img src="https://avatars.githubusercontent.com/u/206616063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raxwqx"><b>𝐒𝐭𝐲𝐱HQ</b></a><br><sub>&#64;raxwqx</sub></td>
-<td align="right"><b>1,118</b></td>
+<td align="right"><b>1,155</b></td>
 <td align="right">21</td>
 <td><sub>Türkiye</sub></td>
 </tr>
@@ -916,7 +916,7 @@
 | 274 | [Baran Doğanbaş](https://github.com/BaranDoganbas) <sub>&#64;BaranDoganbas</sub> | **384** | 17 | <sub>Ankara</sub> |
 | 275 | [Mehmet Salih Bozkır](https://github.com/MehmetBozkir) <sub>&#64;MehmetBozkir</sub> | **383** | 67 | <sub>İstanbul</sub> |
 | 276 | [Ebi Mhmdli](https://github.com/EbiAraz) <sub>&#64;EbiAraz</sub> | **383** | 40 | <sub>Istanbul/Turkey</sub> |
-| 277 | [Yıldız Dikme](https://github.com/YildizDikme) <sub>&#64;YildizDikme</sub> | **382** | 23 | <sub>Istanbul, Türkiye</sub> |
+| 277 | [Yıldız Dikme](https://github.com/YildizDikme) <sub>&#64;YildizDikme</sub> | **383** | 23 | <sub>Istanbul, Türkiye</sub> |
 | 278 | [girl](https://github.com/0xgirl) <sub>&#64;0xgirl</sub> | **381** | 252 | <sub>izmir</sub> |
 | 279 | [Deniz İrgin](https://github.com/Blind-Striker) <sub>&#64;Blind-Striker</sub> | **381** | 56 | <sub>Istanbul</sub> |
 | 280 | [Yigit Esmen](https://github.com/yigitesmen) <sub>&#64;yigitesmen</sub> | **381** | 8 | <sub>Izmir / Turkey</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

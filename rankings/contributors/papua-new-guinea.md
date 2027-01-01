@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 754</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 312</sub> |
+| <a href="../papua-new-guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/papua-new-guinea.md">👥<br><sub>Developers</sub><br><sub>🟢 759</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 312</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>312</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>312</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;24k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PG.json">JSON</a>
 
 </div>
 
@@ -1099,15 +1099,15 @@
 | 255 | [Cieran Kelly](https://github.com/kirioh) <sub>&#64;kirioh</sub> | **1** | 0 | 0 | 0 | 0 |
 | 256 | [JML](https://github.com/JohnMcLaren) <sub>&#64;JohnMcLaren</sub> | **1** | 0 | 0 | 0 | 1 |
 | 257 | [Jordan Mafi](https://github.com/JordanMAFIprojects) <sub>&#64;JordanMAFIprojects</sub> | **1** | 0 | 0 | 0 | 0 |
-| 258 | [COcoCOco-sluz](https://github.com/COcoCOco-sluz) <sub>&#64;COcoCOco-sluz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 259 | [Nia Vasii](https://github.com/niavasii) <sub>&#64;niavasii</sub> | **1** | 0 | 0 | 0 | 0 |
-| 260 | [Gabriel Jambert](https://github.com/riel712) <sub>&#64;riel712</sub> | **1** | 0 | 0 | 0 | 0 |
-| 261 | [A Donald](https://github.com/ADonald63) <sub>&#64;ADonald63</sub> | **1** | 0 | 0 | 0 | 1 |
-| 262 | [Samuel Wini Kila](https://github.com/akay47d1u82c162) <sub>&#64;akay47d1u82c162</sub> | **1** | 0 | 0 | 0 | 0 |
-| 263 | [Cain Siwick](https://github.com/csiwick) <sub>&#64;csiwick</sub> | **1** | 0 | 0 | 0 | 0 |
-| 264 | [Rami maxon](https://github.com/ramimaxon1234-code) <sub>&#64;ramimaxon1234-code</sub> | **1** | 0 | 0 | 0 | 0 |
-| 265 | [Dahan Timinai](https://github.com/202412232-pixel) <sub>&#64;202412232-pixel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 266 | [Warakum Stap long HAGEN](https://github.com/a1nn3) <sub>&#64;a1nn3</sub> | **1** | 0 | 0 | 0 | 0 |
+| 258 | [Warakum Stap long HAGEN](https://github.com/a1nn3) <sub>&#64;a1nn3</sub> | **1** | 0 | 0 | 0 | 0 |
+| 259 | [COcoCOco-sluz](https://github.com/COcoCOco-sluz) <sub>&#64;COcoCOco-sluz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 260 | [Nia Vasii](https://github.com/niavasii) <sub>&#64;niavasii</sub> | **1** | 0 | 0 | 0 | 0 |
+| 261 | [Gabriel Jambert](https://github.com/riel712) <sub>&#64;riel712</sub> | **1** | 0 | 0 | 0 | 0 |
+| 262 | [A Donald](https://github.com/ADonald63) <sub>&#64;ADonald63</sub> | **1** | 0 | 0 | 0 | 1 |
+| 263 | [Samuel Wini Kila](https://github.com/akay47d1u82c162) <sub>&#64;akay47d1u82c162</sub> | **1** | 0 | 0 | 0 | 0 |
+| 264 | [Cain Siwick](https://github.com/csiwick) <sub>&#64;csiwick</sub> | **1** | 0 | 0 | 0 | 0 |
+| 265 | [Rami maxon](https://github.com/ramimaxon1234-code) <sub>&#64;ramimaxon1234-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 266 | [Dahan Timinai](https://github.com/202412232-pixel) <sub>&#64;202412232-pixel</sub> | **1** | 0 | 0 | 0 | 0 |
 | 267 | [Adde Kalu](https://github.com/addekalu) <sub>&#64;addekalu</sub> | **1** | 0 | 0 | 0 | 0 |
 | 268 | [Andrew Arnold](https://github.com/andrew-arnold-omhl) <sub>&#64;andrew-arnold-omhl</sub> | **1** | 0 | 0 | 0 | 0 |
 | 269 | [Aza](https://github.com/AzariahPel) <sub>&#64;AzariahPel</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1213,8 +1213,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 754 of 754 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 754 of 759 discovered developers (5 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

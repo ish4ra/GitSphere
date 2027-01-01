@@ -910,8 +910,8 @@
 | 268 | [Jihoon Shin](https://github.com/jihoon8730) <sub>&#64;jihoon8730</sub> | **337** | 6 | <sub>Korea</sub> |
 | 269 | [Soowon Jung](https://github.com/onjsdnjs) <sub>&#64;onjsdnjs</sub> | **336** | 413 | <sub>Gyeonggi-do, Korea</sub> |
 | 270 | [Ha Joeun](https://github.com/hajoeun) <sub>&#64;hajoeun</sub> | **335** | 115 | <sub>Seoul, Korea</sub> |
-| 271 | [changhui lee](https://github.com/blurfx) <sub>&#64;blurfx</sub> | **334** | 91 | <sub>South Korea</sub> |
-| 272 | [Jinseok Seol](https://github.com/theeluwin) <sub>&#64;theeluwin</sub> | **334** | 60 | <sub>South Korea</sub> |
+| 271 | [Jinseok Seol](https://github.com/theeluwin) <sub>&#64;theeluwin</sub> | **335** | 60 | <sub>South Korea</sub> |
+| 272 | [changhui lee](https://github.com/blurfx) <sub>&#64;blurfx</sub> | **334** | 91 | <sub>South Korea</sub> |
 | 273 | [Kyuhyun Byun(Bien)](https://github.com/novemberde) <sub>&#64;novemberde</sub> | **332** | 164 | <sub>South Korea</sub> |
 | 274 | [Sungyu Kang](https://github.com/gronxb) <sub>&#64;gronxb</sub> | **331** | 89 | <sub>Seoul, Republic of Korea</sub> |
 | 275 | [Sang Park](https://github.com/likejazz) <sub>&#64;likejazz</sub> | **331** | 32 | <sub>Seoul</sub> |

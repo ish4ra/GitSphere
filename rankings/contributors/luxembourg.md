@@ -270,11 +270,11 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/amirdaraee"><img src="https://avatars.githubusercontent.com/u/28844493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirdaraee"><b>Amirhossein Daraei</b></a><br><sub>&#64;amirdaraee · 18 followers</sub></td>
-<td align="right"><b>1,793</b></td>
-<td align="right">1,605</td>
-<td align="right">115</td>
-<td align="right">9</td>
-<td align="right">50</td>
+<td align="right"><b>1,807</b></td>
+<td align="right">1,610</td>
+<td align="right">121</td>
+<td align="right">11</td>
+<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/KhadijaTheAnalyst"><img src="https://avatars.githubusercontent.com/u/170206809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhadijaTheAnalyst"><b>Khadija Mustafa</b></a><br><sub>&#64;KhadijaTheAnalyst · 13 followers</sub></td>
+<td><a href="https://github.com/KhadijaTheAnalyst"><img src="https://avatars.githubusercontent.com/u/170206809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhadijaTheAnalyst"><b>Khadija Mustafa</b></a><br><sub>&#64;KhadijaTheAnalyst · 14 followers</sub></td>
 <td align="right"><b>986</b></td>
 <td align="right">966</td>
 <td align="right">3</td>
@@ -957,7 +957,7 @@
 | 121 | [Oscar Mischler](https://github.com/Sabofxx) <sub>&#64;Sabofxx</sub> | **490** | 460 | 5 | 0 | 8 |
 | 122 | [Andrey Lechev](https://github.com/leechy) <sub>&#64;leechy</sub> | **489** | 478 | 6 | 1 | 0 |
 | 123 | [Tanguy Hardion](https://github.com/tanguyhardion) <sub>&#64;tanguyhardion</sub> | **485** | 443 | 32 | 2 | 0 |
-| 124 | [Adem Ait Fonollà](https://github.com/ademait) <sub>&#64;ademait</sub> | **479** | 439 | 22 | 4 | 7 |
+| 124 | [Adem Ait Fonollà](https://github.com/ademait) <sub>&#64;ademait</sub> | **480** | 439 | 23 | 4 | 7 |
 | 125 | [Fabian Lauer](https://github.com/FabianLauer) <sub>&#64;FabianLauer</sub> | **478** | 475 | 0 | 0 | 0 |
 | 126 | [Rizz](https://github.com/rizz360) <sub>&#64;rizz360</sub> | **476** | 382 | 49 | 2 | 34 |
 | 127 | [Mimi Lee](https://github.com/biumiamy) <sub>&#64;biumiamy</sub> | **472** | 393 | 47 | 0 | 31 |
@@ -990,7 +990,7 @@
 | 154 | [Julien Del Piccolo](https://github.com/jdel) <sub>&#64;jdel</sub> | **356** | 351 | 0 | 0 | 0 |
 | 155 | [Ka](https://github.com/KaSt) <sub>&#64;KaSt</sub> | **355** | 348 | 0 | 0 | 0 |
 | 156 | [Ha&#95;El&#95;Azz](https://github.com/Hakim-elazzouzi) <sub>&#64;Hakim-elazzouzi</sub> | **354** | 337 | 0 | 0 | 0 |
-| 157 | [Andrea](https://github.com/afrittella) <sub>&#64;afrittella</sub> | **346** | 336 | 9 | 1 | 0 |
+| 157 | [Andrea](https://github.com/afrittella) <sub>&#64;afrittella</sub> | **351** | 341 | 9 | 1 | 0 |
 | 158 | [Ümit Kaan Usta](https://github.com/umitkaanusta) <sub>&#64;umitkaanusta</sub> | **335** | 290 | 36 | 0 | 6 |
 | 159 | [defane](https://github.com/defane) <sub>&#64;defane</sub> | **334** | 301 | 9 | 1 | 20 |
 | 160 | [Yannick Welsch](https://github.com/ywelsch) <sub>&#64;ywelsch</sub> | **334** | 242 | 82 | 6 | 0 |

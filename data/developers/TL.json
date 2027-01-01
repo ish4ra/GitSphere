@@ -5,7 +5,7 @@
 "country": {"code":"TL","name":"Timor-Leste","slug":"timor-leste"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":227,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":28,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":227,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":31,"terms":49,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ2MzMyMTMx","login":"Akokonunes","name":"Roberto Nunes","url":"https://github.com/Akokonunes","avatarUrl":"https://avatars.githubusercontent.com/u/46332131?s=80&v=4","followers":77,"publicRepos":42,"location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"U_kgDOCa7Shw","login":"Noro18","name":"Ezequiel Vieira Gonzaga Macedo","url":"https://github.com/Noro18","avatarUrl":"https://avatars.githubusercontent.com/u/162452103?s=80&v=4","followers":32,"publicRepos":54,"location":"Timor Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -50,7 +50,7 @@
   {"rank":41,"id":"U_kgDOBpoiWg","login":"jackguterres","name":"Santos.void","url":"https://github.com/jackguterres","avatarUrl":"https://avatars.githubusercontent.com/u/110764634?s=80&v=4","followers":2,"publicRepos":3,"location":"Timor-leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":42,"id":"U_kgDOBvwGuw","login":"raul-amaral","name":"Raul Amaral","url":"https://github.com/raul-amaral","avatarUrl":"https://avatars.githubusercontent.com/u/117180091?s=80&v=4","followers":2,"publicRepos":3,"location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":43,"id":"MDQ6VXNlcjUwNDk0NjU4","login":"disty-apariciosousa","name":"Disty Aparicio D'Sousa","url":"https://github.com/disty-apariciosousa","avatarUrl":"https://avatars.githubusercontent.com/u/50494658?s=80&v=4","followers":2,"publicRepos":1,"location":"Dili, Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":44,"id":"U_kgDOB-tk0Q","login":"Myportofoliolucaslopes","name":"Lucas Lopes","url":"https://github.com/Myportofoliolucaslopes","avatarUrl":"https://avatars.githubusercontent.com/u/132867281?s=80&v=4","followers":2,"publicRepos":1,"location":"Tapo/Memo,Maliana,Timor-Leste.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
+  {"rank":44,"id":"U_kgDOB-tk0Q","login":"Myportofoliolucaslopes","name":"Lucas Lopes","url":"https://github.com/Myportofoliolucaslopes","avatarUrl":"https://avatars.githubusercontent.com/u/132867281?s=80&v=4","followers":2,"publicRepos":1,"location":"Tapo/Memo,Maliana,Timor-Leste.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":45,"id":"U_kgDOCxjdyg","login":"PSamiator","name":"PSamiator","url":"https://github.com/PSamiator","avatarUrl":"https://avatars.githubusercontent.com/u/186179018?s=80&v=4","followers":2,"publicRepos":0,"location":"East Timor","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":46,"id":"MDQ6VXNlcjEyNzgwMzAx","login":"marobo","name":"Onorio de Jesus Afonso","url":"https://github.com/marobo","avatarUrl":"https://avatars.githubusercontent.com/u/12780301?s=80&v=4","followers":1,"publicRepos":33,"location":"Dili, East Timor","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":47,"id":"U_kgDOBmtO3Q","login":"ajito89","name":"Ajito Nelson","url":"https://github.com/ajito89","avatarUrl":"https://avatars.githubusercontent.com/u/107695837?s=80&v=4","followers":1,"publicRepos":10,"location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
@@ -235,8 +235,8 @@
   {"rank":226,"id":"MDQ6VXNlcjQ3MDUxMjM2","login":"zelia2019","name":"Zelia pinto soares","url":"https://github.com/zelia2019","avatarUrl":"https://avatars.githubusercontent.com/u/47051236?s=80&v=4","followers":0,"publicRepos":0,"location":"Dili timor Leste","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":227,"id":"MDQ6VXNlcjkwOTAzMjE1","login":"zenithap","name":"Hiworld","url":"https://github.com/zenithap","avatarUrl":"https://avatars.githubusercontent.com/u/90903215?s=80&v=4","followers":0,"publicRepos":0,"location":"Timor-Leste","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "06a49517a45c2f35",
-"updatedAt": "2027-01-01T18:08:53.555Z",
+"contentHash": "ef7dae9d9666ab87",
+"updatedAt": "2027-01-01T20:20:19.997Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2027-01-01T18:08:53.555Z"
+"generatedAt": "2027-01-01T20:20:19.997Z"
 }

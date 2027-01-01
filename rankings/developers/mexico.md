@@ -951,11 +951,11 @@
 | 309 | [YirsisHertz](https://github.com/YirsisHertz) <sub>&#64;YirsisHertz</sub> | **129** | 122 | <sub>MX</sub> |
 | 310 | [Jorge González](https://github.com/iksaku) <sub>&#64;iksaku</sub> | **129** | 97 | <sub>México</sub> |
 | 311 | [Felipe Hernández Palafox](https://github.com/fhernandezpalafox) <sub>&#64;fhernandezpalafox</sub> | **129** | 95 | <sub>León Guanajuato México</sub> |
-| 312 | [Mario &quot;Ninho&quot; Hernández](https://github.com/ninhoProgrammer) <sub>&#64;ninhoProgrammer</sub> | **129** | 16 | <sub>San Luis Potosí, México</sub> |
-| 313 | [dianamg](https://github.com/dianilu) <sub>&#64;dianilu</sub> | **129** | 7 | <sub>Monterrey, México</sub> |
-| 314 | [Iván Chavero](https://github.com/imcsk8) <sub>&#64;imcsk8</sub> | **128** | 161 | <sub>Chihuahua, Chih. México</sub> |
-| 315 | [Tzuzul Code](https://github.com/tzuzulcode) <sub>&#64;tzuzulcode</sub> | **128** | 42 | <sub>México</sub> |
-| 316 | [Fabián Heredia Montiel](https://github.com/fabianhjr) <sub>&#64;fabianhjr</sub> | **128** | 31 | <sub>Mexico City, Mexico</sub> |
+| 312 | [Fabián Heredia Montiel](https://github.com/fabianhjr) <sub>&#64;fabianhjr</sub> | **129** | 31 | <sub>Mexico City, Mexico</sub> |
+| 313 | [Mario &quot;Ninho&quot; Hernández](https://github.com/ninhoProgrammer) <sub>&#64;ninhoProgrammer</sub> | **129** | 16 | <sub>San Luis Potosí, México</sub> |
+| 314 | [dianamg](https://github.com/dianilu) <sub>&#64;dianilu</sub> | **129** | 7 | <sub>Monterrey, México</sub> |
+| 315 | [Iván Chavero](https://github.com/imcsk8) <sub>&#64;imcsk8</sub> | **128** | 161 | <sub>Chihuahua, Chih. México</sub> |
+| 316 | [Tzuzul Code](https://github.com/tzuzulcode) <sub>&#64;tzuzulcode</sub> | **128** | 42 | <sub>México</sub> |
 | 317 | [Luis Fernando Cázares Bulbarela](https://github.com/CazaresLuis) <sub>&#64;CazaresLuis</sub> | **128** | 2 | <sub>Ciudad de México</sub> |
 | 318 | [Josué Acevedo (Neomatrix)](https://github.com/neomatrixcode) <sub>&#64;neomatrixcode</sub> | **127** | 421 | <sub>Oaxaca, Mexico</sub> |
 | 319 | [Rubén Medellín](https://github.com/chubas) <sub>&#64;chubas</sub> | **127** | 66 | <sub>México</sub> |
@@ -1565,26 +1565,26 @@
 | 907 | [Manuel Escudero](https://github.com/Jmlevick) <sub>&#64;Jmlevick</sub> | **47** | 4 | <sub>Mexico</sub> |
 | 908 | [Salvador López Mendoza](https://github.com/sallomendo) <sub>&#64;sallomendo</sub> | **47** | 1 | <sub>Mexico</sub> |
 | 909 | [Julio Cesar](https://github.com/pazthor) <sub>&#64;pazthor</sub> | **46** | 188 | <sub>Mexico</sub> |
-| 910 | [Obed N Munoz](https://github.com/obedmr) <sub>&#64;obedmr</sub> | **46** | 80 | <sub>Guadalajara, Jalisco, Mexico</sub> |
-| 911 | [Neryt Alexander Herrera Iñiguez](https://github.com/Chander-00) <sub>&#64;Chander-00</sub> | **46** | 74 | <sub>Guadalajara Mexico</sub> |
-| 912 | [irischinos](https://github.com/irischinos) <sub>&#64;irischinos</sub> | **46** | 61 | <sub>Mexico City</sub> |
-| 913 | [Arturo](https://github.com/ArturoSbr) <sub>&#64;ArturoSbr</sub> | **46** | 59 | <sub>Mexico City</sub> |
-| 914 | [Evana Puig](https://github.com/EvanaPuig) <sub>&#64;EvanaPuig</sub> | **46** | 57 | <sub>Mexico city</sub> |
-| 915 | [Sonia G. Mendizábal](https://github.com/Songeo) <sub>&#64;Songeo</sub> | **46** | 57 | <sub>Mexico City</sub> |
-| 916 | [furenku](https://github.com/furenku) <sub>&#64;furenku</sub> | **46** | 56 | <sub>Mexico</sub> |
-| 917 | [Samuel](https://github.com/sam-621) <sub>&#64;sam-621</sub> | **46** | 55 | <sub>Mexico, Sinaloa</sub> |
-| 918 | [JOSE DE JESUS GONZALEZ HERNANDEZ](https://github.com/JozGonzalez) <sub>&#64;JozGonzalez</sub> | **46** | 52 | <sub>Santa Maria Ajoloapan Hueypoxtl…</sub> |
-| 919 | [Paul Vazquez](https://github.com/srv4zk3z) <sub>&#64;srv4zk3z</sub> | **46** | 31 | <sub>Mexico</sub> |
-| 920 | [Itzel Vázquez](https://github.com/itzelvazsan) <sub>&#64;itzelvazsan</sub> | **46** | 24 | <sub>Mexico City</sub> |
-| 921 | [Jorge Barrón](https://github.com/jorge8168711) <sub>&#64;jorge8168711</sub> | **46** | 23 | <sub>Guadalajara, México</sub> |
-| 922 | [Luis Adrian Cabrera Muñoz](https://github.com/LuisAdrian5519) <sub>&#64;LuisAdrian5519</sub> | **46** | 19 | <sub>Mexico City</sub> |
-| 923 | [Roberto Quintana](https://github.com/rrQuintana) <sub>&#64;rrQuintana</sub> | **46** | 17 | <sub>Mexico City</sub> |
-| 924 | [Caleb Rascon](https://github.com/balkce) <sub>&#64;balkce</sub> | **46** | 16 | <sub>Mexico</sub> |
-| 925 | [Andres Mendez-Vazquez](https://github.com/kajuna0amendez) <sub>&#64;kajuna0amendez</sub> | **46** | 13 | <sub>Guadalajara, Jalisco, Mexico</sub> |
-| 926 | [Miguel Raggi](https://github.com/mraggi) <sub>&#64;mraggi</sub> | **46** | 0 | <sub>Morelia, Michoacán, México</sub> |
-| 927 | [Oscar Nevarez](https://github.com/oscarnevarezleal) <sub>&#64;oscarnevarezleal</sub> | **45** | 147 | <sub>Mexico</sub> |
-| 928 | [Xavier Ramirez](https://github.com/javieramirez90) <sub>&#64;javieramirez90</sub> | **45** | 143 | <sub>Mexico City</sub> |
-| 929 | [Jaime Hernandez](https://github.com/Aestial) <sub>&#64;Aestial</sub> | **45** | 83 | <sub>Mexico City. Mexico</sub> |
+| 910 | [Jaime Hernandez](https://github.com/Aestial) <sub>&#64;Aestial</sub> | **46** | 83 | <sub>Mexico City. Mexico</sub> |
+| 911 | [Obed N Munoz](https://github.com/obedmr) <sub>&#64;obedmr</sub> | **46** | 80 | <sub>Guadalajara, Jalisco, Mexico</sub> |
+| 912 | [Neryt Alexander Herrera Iñiguez](https://github.com/Chander-00) <sub>&#64;Chander-00</sub> | **46** | 74 | <sub>Guadalajara Mexico</sub> |
+| 913 | [irischinos](https://github.com/irischinos) <sub>&#64;irischinos</sub> | **46** | 61 | <sub>Mexico City</sub> |
+| 914 | [Arturo](https://github.com/ArturoSbr) <sub>&#64;ArturoSbr</sub> | **46** | 59 | <sub>Mexico City</sub> |
+| 915 | [Evana Puig](https://github.com/EvanaPuig) <sub>&#64;EvanaPuig</sub> | **46** | 57 | <sub>Mexico city</sub> |
+| 916 | [Sonia G. Mendizábal](https://github.com/Songeo) <sub>&#64;Songeo</sub> | **46** | 57 | <sub>Mexico City</sub> |
+| 917 | [furenku](https://github.com/furenku) <sub>&#64;furenku</sub> | **46** | 56 | <sub>Mexico</sub> |
+| 918 | [Samuel](https://github.com/sam-621) <sub>&#64;sam-621</sub> | **46** | 55 | <sub>Mexico, Sinaloa</sub> |
+| 919 | [JOSE DE JESUS GONZALEZ HERNANDEZ](https://github.com/JozGonzalez) <sub>&#64;JozGonzalez</sub> | **46** | 52 | <sub>Santa Maria Ajoloapan Hueypoxtl…</sub> |
+| 920 | [Paul Vazquez](https://github.com/srv4zk3z) <sub>&#64;srv4zk3z</sub> | **46** | 31 | <sub>Mexico</sub> |
+| 921 | [Itzel Vázquez](https://github.com/itzelvazsan) <sub>&#64;itzelvazsan</sub> | **46** | 24 | <sub>Mexico City</sub> |
+| 922 | [Jorge Barrón](https://github.com/jorge8168711) <sub>&#64;jorge8168711</sub> | **46** | 23 | <sub>Guadalajara, México</sub> |
+| 923 | [Luis Adrian Cabrera Muñoz](https://github.com/LuisAdrian5519) <sub>&#64;LuisAdrian5519</sub> | **46** | 19 | <sub>Mexico City</sub> |
+| 924 | [Roberto Quintana](https://github.com/rrQuintana) <sub>&#64;rrQuintana</sub> | **46** | 17 | <sub>Mexico City</sub> |
+| 925 | [Caleb Rascon](https://github.com/balkce) <sub>&#64;balkce</sub> | **46** | 16 | <sub>Mexico</sub> |
+| 926 | [Andres Mendez-Vazquez](https://github.com/kajuna0amendez) <sub>&#64;kajuna0amendez</sub> | **46** | 13 | <sub>Guadalajara, Jalisco, Mexico</sub> |
+| 927 | [Miguel Raggi](https://github.com/mraggi) <sub>&#64;mraggi</sub> | **46** | 0 | <sub>Morelia, Michoacán, México</sub> |
+| 928 | [Oscar Nevarez](https://github.com/oscarnevarezleal) <sub>&#64;oscarnevarezleal</sub> | **45** | 147 | <sub>Mexico</sub> |
+| 929 | [Xavier Ramirez](https://github.com/javieramirez90) <sub>&#64;javieramirez90</sub> | **45** | 143 | <sub>Mexico City</sub> |
 | 930 | [Héctor Olvera Vital](https://github.com/hyfi06) <sub>&#64;hyfi06</sub> | **45** | 74 | <sub>Mexico</sub> |
 | 931 | [Andrey Enrique Gonzalez Munguia](https://github.com/Andrey-Enrique-GM) <sub>&#64;Andrey-Enrique-GM</sub> | **45** | 64 | <sub>Sonora, Mexico</sub> |
 | 932 | [Efrén Carbajal](https://github.com/efrence) <sub>&#64;efrence</sub> | **45** | 52 | <sub>Guadalajara, Mexico</sub> |
@@ -1680,7 +1680,7 @@
 | Mérida | 6 | ▎ | #125 <a href="https://github.com/jerolan">&#64;jerolan</a> |
 | Querétaro | 6 | ▎ | #128 <a href="https://github.com/alexcamachogz">&#64;alexcamachogz</a> |
 | Chihuahua | 6 | ▎ | #155 <a href="https://github.com/jotredev">&#64;jotredev</a> |
-| San Luis Potosí | 6 | ▎ | #312 <a href="https://github.com/ninhoProgrammer">&#64;ninhoProgrammer</a> |
+| San Luis Potosí | 6 | ▎ | #313 <a href="https://github.com/ninhoProgrammer">&#64;ninhoProgrammer</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

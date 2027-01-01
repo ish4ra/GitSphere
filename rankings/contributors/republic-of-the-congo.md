@@ -1321,12 +1321,12 @@
 | 477 | [Valmy Roi Kenfack](https://github.com/royken) <sub>&#64;royken</sub> | **1** | 0 | 0 | 0 | 0 |
 | 478 | [Yassine Ndaye](https://github.com/djasu) <sub>&#64;djasu</sub> | **1** | 0 | 0 | 0 | 0 |
 | 479 | [Gaille Bossolo](https://github.com/dixboss) <sub>&#64;dixboss</sub> | **1** | 0 | 0 | 0 | 0 |
-| 480 | [𝐋𝐎𝐑𝐃 𝐌𝐈𝐍𝐀𝐓𝐎 𝐃𝐄𝐕](https://github.com/LORDMINATODEV) <sub>&#64;LORDMINATODEV</sub> | **1** | 0 | 0 | 0 | 0 |
-| 481 | [Sarah A.](https://github.com/saraha-dev) <sub>&#64;saraha-dev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 482 | [sarah toengaho](https://github.com/SarahToengaho) <sub>&#64;SarahToengaho</sub> | **1** | 0 | 1 | 0 | 0 |
-| 483 | [Jolly KETA](https://github.com/vincie236) <sub>&#64;vincie236</sub> | **1** | 0 | 0 | 0 | 0 |
-| 484 | [André Kabemba Tambwe](https://github.com/andrekabembatambwe) <sub>&#64;andrekabembatambwe</sub> | **1** | 0 | 0 | 0 | 0 |
-| 485 | [Mr Personne](https://github.com/DyceNKJ) <sub>&#64;DyceNKJ</sub> | **1** | 0 | 0 | 0 | 0 |
+| 480 | [Mr Personne](https://github.com/DyceNKJ) <sub>&#64;DyceNKJ</sub> | **1** | 0 | 0 | 0 | 0 |
+| 481 | [𝐋𝐎𝐑𝐃 𝐌𝐈𝐍𝐀𝐓𝐎 𝐃𝐄𝐕](https://github.com/LORDMINATODEV) <sub>&#64;LORDMINATODEV</sub> | **1** | 0 | 0 | 0 | 0 |
+| 482 | [Sarah A.](https://github.com/saraha-dev) <sub>&#64;saraha-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 483 | [sarah toengaho](https://github.com/SarahToengaho) <sub>&#64;SarahToengaho</sub> | **1** | 0 | 1 | 0 | 0 |
+| 484 | [Jolly KETA](https://github.com/vincie236) <sub>&#64;vincie236</sub> | **1** | 0 | 0 | 0 | 0 |
+| 485 | [André Kabemba Tambwe](https://github.com/andrekabembatambwe) <sub>&#64;andrekabembatambwe</sub> | **1** | 0 | 0 | 0 | 0 |
 | 486 | [elengaf](https://github.com/elengaf) <sub>&#64;elengaf</sub> | **1** | 0 | 0 | 0 | 0 |
 | 487 | [Esika Groupe](https://github.com/EsikaGroupe) <sub>&#64;EsikaGroupe</sub> | **1** | 0 | 0 | 0 | 0 |
 | 488 | [Gui-Balard](https://github.com/GuiB14) <sub>&#64;GuiB14</sub> | **1** | 0 | 0 | 0 | 0 |

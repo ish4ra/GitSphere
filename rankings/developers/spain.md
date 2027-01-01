@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/erikras"><img src="https://avatars.githubusercontent.com/u/4396759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erikras"><b>Erik Rasmussen</b></a><br><sub>&#64;erikras</sub></td>
-<td align="right"><b>2,580</b></td>
+<td align="right"><b>2,581</b></td>
 <td align="right">116</td>
 <td><sub>Spain</sub></td>
 </tr>
@@ -952,9 +952,9 @@
 | 310 | [Seyed Mostafa Hashemian](https://github.com/SMOSTAFAH1) <sub>&#64;SMOSTAFAH1</sub> | **335** | 13 | <sub>Spain, Madrid</sub> |
 | 311 | [Manuel Romero](https://github.com/mrm8488) <sub>&#64;mrm8488</sub> | **334** | 324 | <sub>Madrid, Spain</sub> |
 | 312 | [Adolfo Sanz De Diego](https://github.com/asanzdiego) <sub>&#64;asanzdiego</sub> | **332** | 91 | <sub>Madrid</sub> |
-| 313 | [Thomas Wilburn](https://github.com/thomaswilburn) <sub>&#64;thomaswilburn</sub> | **331** | 84 | <sub>Madrid, Spain</sub> |
-| 314 | [asher](https://github.com/Beelzenef) <sub>&#64;Beelzenef</sub> | **330** | 129 | <sub>Malaga, Andalusia, Spain</sub> |
-| 315 | [Nacho Sanchez Gines](https://github.com/drhelius) <sub>&#64;drhelius</sub> | **330** | 124 | <sub>Madrid, Spain</sub> |
+| 313 | [Nacho Sanchez Gines](https://github.com/drhelius) <sub>&#64;drhelius</sub> | **331** | 125 | <sub>Madrid, Spain</sub> |
+| 314 | [Thomas Wilburn](https://github.com/thomaswilburn) <sub>&#64;thomaswilburn</sub> | **331** | 84 | <sub>Madrid, Spain</sub> |
+| 315 | [asher](https://github.com/Beelzenef) <sub>&#64;Beelzenef</sub> | **330** | 129 | <sub>Malaga, Andalusia, Spain</sub> |
 | 316 | [Dominic Clifton](https://github.com/hydra) <sub>&#64;hydra</sub> | **329** | 99 | <sub>Malaga, Spain</sub> |
 | 317 | [Sergi Almar](https://github.com/salmar) <sub>&#64;salmar</sub> | **329** | 31 | <sub>Barcelona, Spain</sub> |
 | 318 | [Paula Derrenger](https://github.com/pderrenger) <sub>&#64;pderrenger</sub> | **329** | 6 | <sub>Madrid, Spain</sub> |
@@ -1651,11 +1651,11 @@
 | 993 | [Fran Raga](https://github.com/All4Gis) <sub>&#64;All4Gis</sub> | **127** | 26 | <sub>Madrid/Valencia , Spain</sub> |
 | 994 | [Eduard Ereza Martínez](https://github.com/Ereza) <sub>&#64;Ereza</sub> | **127** | 19 | <sub>Barcelona / L&#39;Espluga Calba, Ca…</sub> |
 | 995 | [Daniel](https://github.com/danielml3) <sub>&#64;danielml3</sub> | **127** | 14 | <sub>Spain</sub> |
-| 996 | [Giovanni Rosa](https://github.com/grosa1) <sub>&#64;grosa1</sub> | **126** | 262 | <sub>Spain</sub> |
-| 997 | [Johnny Magrippis](https://github.com/jmagrippis) <sub>&#64;jmagrippis</sub> | **126** | 114 | <sub>Barcelona, Spain</sub> |
-| 998 | [Javier de la Torre](https://github.com/jatorre) <sub>&#64;jatorre</sub> | **126** | 104 | <sub>Madrid</sub> |
-| 999 | [Pedro Jordano](https://github.com/pedroj) <sub>&#64;pedroj</sub> | **126** | 103 | <sub>Sevilla, Spain</sub> |
-| 1000 | [Pedro Santos](https://github.com/pedromsantos) <sub>&#64;pedromsantos</sub> | **126** | 90 | <sub>Madrid, Spain</sub> |
+| 996 | [Daniel Arenas Sedano](https://github.com/CinematicEnciclopedia) <sub>&#64;CinematicEnciclopedia</sub> | **127** | 10 | <sub>Sallent, Barcelona</sub> |
+| 997 | [Giovanni Rosa](https://github.com/grosa1) <sub>&#64;grosa1</sub> | **126** | 262 | <sub>Spain</sub> |
+| 998 | [Johnny Magrippis](https://github.com/jmagrippis) <sub>&#64;jmagrippis</sub> | **126** | 114 | <sub>Barcelona, Spain</sub> |
+| 999 | [Javier de la Torre](https://github.com/jatorre) <sub>&#64;jatorre</sub> | **126** | 104 | <sub>Madrid</sub> |
+| 1000 | [Pedro Jordano](https://github.com/pedroj) <sub>&#64;pedroj</sub> | **126** | 103 | <sub>Sevilla, Spain</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Madrid | 248 | ████████ | #7 <a href="https://github.com/carlosazaustre">&#64;carlosazaustre</a> |
+| Madrid | 247 | ████████ | #7 <a href="https://github.com/carlosazaustre">&#64;carlosazaustre</a> |
 | Barcelona | 135 | ████▍ | #2 <a href="https://github.com/ai">&#64;ai</a> |
 | Valencia | 28 | ▉ | #14 <a href="https://github.com/leonardomso">&#64;leonardomso</a> |
 | España | 16 | ▌ | #3 <a href="https://github.com/JCSIVO">&#64;JCSIVO</a> |
@@ -1680,7 +1680,7 @@
 | Vigo | 8 | ▎ | #209 <a href="https://github.com/david415">&#64;david415</a> |
 | Galicia | 8 | ▎ | #210 <a href="https://github.com/xabierlameiro">&#64;xabierlameiro</a> |
 | Seville | 7 | ▎ | #9 <a href="https://github.com/santifer">&#64;santifer</a> |
-| Malaga | 7 | ▎ | #314 <a href="https://github.com/Beelzenef">&#64;Beelzenef</a> |
+| Malaga | 7 | ▎ | #315 <a href="https://github.com/Beelzenef">&#64;Beelzenef</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

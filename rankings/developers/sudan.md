@@ -879,9 +879,9 @@
 | 245 | [Marwan Mohammed](https://github.com/JAGMWPT123) <sub>&#64;JAGMWPT123</sub> | **6** | 11 | <sub>sudan</sub> |
 | 246 | [Ahdi Hassan](https://github.com/AhdiHassan) <sub>&#64;AhdiHassan</sub> | **6** | 10 | <sub>Khartoum</sub> |
 | 247 | [Ahmed Jafer](https://github.com/AhmedJafer) <sub>&#64;AhmedJafer</sub> | **6** | 10 | <sub>Sudan</sub> |
-| 248 | [sam](https://github.com/sameryousif) <sub>&#64;sameryousif</sub> | **6** | 9 | <sub>Sudan</sub> |
-| 249 | [FilmonKT](https://github.com/FilmonKT) <sub>&#64;FilmonKT</sub> | **6** | 8 | <sub>Khartoum, Sudan</sub> |
-| 250 | [Hazem Babiker](https://github.com/hazembabiker-2004) <sub>&#64;hazembabiker-2004</sub> | **6** | 8 | <sub>Khartoum</sub> |
+| 248 | [Hazem Babiker](https://github.com/hazembabiker-2004) <sub>&#64;hazembabiker-2004</sub> | **6** | 10 | <sub>Khartoum</sub> |
+| 249 | [sam](https://github.com/sameryousif) <sub>&#64;sameryousif</sub> | **6** | 9 | <sub>Sudan</sub> |
+| 250 | [FilmonKT](https://github.com/FilmonKT) <sub>&#64;FilmonKT</sub> | **6** | 8 | <sub>Khartoum, Sudan</sub> |
 
 </details>
 
@@ -1109,11 +1109,11 @@
 | 467 | [Mustafa Mohamedin](https://github.com/MustafaMohamedin) <sub>&#64;MustafaMohamedin</sub> | **2** | 9 | <sub>Khartoum / Sudan</sub> |
 | 468 | [Mustafa Yassin](https://github.com/MustafaYassinM) <sub>&#64;MustafaYassinM</sub> | **2** | 9 | <sub>Sudan/Khartoum</sub> |
 | 469 | [Mohammed Siddig Algam](https://github.com/algum) <sub>&#64;algum</sub> | **2** | 8 | <sub>sudan</sub> |
-| 470 | [Mohammed Mamoon](https://github.com/m0o01) <sub>&#64;m0o01</sub> | **2** | 8 | <sub>Sudan</sub> |
-| 471 | [Mohammed Ibrahim](https://github.com/mohdsalah) <sub>&#64;mohdsalah</sub> | **2** | 8 | <sub>khartoum, Sudan</sub> |
-| 472 | [Mo Suliman](https://github.com/addsee) <sub>&#64;addsee</sub> | **2** | 7 | <sub>Sudan</sub> |
-| 473 | [Ayman Adam Dawood](https://github.com/aymanadam5) <sub>&#64;aymanadam5</sub> | **2** | 7 | <sub>Sudan</sub> |
-| 474 | [Ayman Altoum](https://github.com/AymanSD) <sub>&#64;AymanSD</sub> | **2** | 7 | <sub>Sudan</sub> |
+| 470 | [Ayman Altoum](https://github.com/AymanSD) <sub>&#64;AymanSD</sub> | **2** | 8 | <sub>Sudan</sub> |
+| 471 | [Mohammed Mamoon](https://github.com/m0o01) <sub>&#64;m0o01</sub> | **2** | 8 | <sub>Sudan</sub> |
+| 472 | [Mohammed Ibrahim](https://github.com/mohdsalah) <sub>&#64;mohdsalah</sub> | **2** | 8 | <sub>khartoum, Sudan</sub> |
+| 473 | [Mo Suliman](https://github.com/addsee) <sub>&#64;addsee</sub> | **2** | 7 | <sub>Sudan</sub> |
+| 474 | [Ayman Adam Dawood](https://github.com/aymanadam5) <sub>&#64;aymanadam5</sub> | **2** | 7 | <sub>Sudan</sub> |
 | 475 | [Badar adam](https://github.com/FullMoonBro) <sub>&#64;FullMoonBro</sub> | **2** | 7 | <sub>khartoum, sudan</sub> |
 | 476 | [hasan babiker](https://github.com/hasan8babiker) <sub>&#64;hasan8babiker</sub> | **2** | 7 | <sub>sudan</sub> |
 | 477 | [Malaz Elfatih](https://github.com/MalazElfatih) <sub>&#64;MalazElfatih</sub> | **2** | 7 | <sub>sudan</sub> |

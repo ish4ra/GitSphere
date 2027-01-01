@@ -944,7 +944,7 @@
 | 108 | [Franklin Méndez](https://github.com/fjosue4) <sub>&#64;fjosue4</sub> | **263** | 212 | 31 | 0 | 18 |
 | 109 | [Oscar](https://github.com/OsqY) <sub>&#64;OsqY</sub> | **262** | 239 | 8 | 0 | 3 |
 | 110 | [Ángel René Álvarez](https://github.com/aalvarezb9) <sub>&#64;aalvarezb9</sub> | **261** | 259 | 0 | 0 | 0 |
-| 111 | [Marcelo Molina](https://github.com/MirhallM) <sub>&#64;MirhallM</sub> | **260** | 170 | 38 | 9 | 37 |
+| 111 | [Marcelo Molina](https://github.com/MirhallM) <sub>&#64;MirhallM</sub> | **260** | 169 | 39 | 9 | 37 |
 | 112 | [Saul Leiva](https://github.com/DarknesCloud) <sub>&#64;DarknesCloud</sub> | **252** | 242 | 7 | 0 | 0 |
 | 113 | [Luis](https://github.com/Luuiskame) <sub>&#64;Luuiskame</sub> | **252** | 189 | 60 | 0 | 0 |
 | 114 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **251** | 167 | 27 | 47 | 0 |
@@ -1159,11 +1159,11 @@
 | 315 | [nevigo10](https://github.com/nevigo10) <sub>&#64;nevigo10</sub> | **64** | 59 | 0 | 0 | 0 |
 | 316 | [rinku](https://github.com/rinku64) <sub>&#64;rinku64</sub> | **64** | 56 | 0 | 0 | 0 |
 | 317 | [German Zaldívar](https://github.com/gerzald) <sub>&#64;gerzald</sub> | **64** | 45 | 17 | 0 | 0 |
-| 318 | [Adela I. Garay](https://github.com/AdeslaGray) <sub>&#64;AdeslaGray</sub> | **64** | 43 | 11 | 0 | 0 |
-| 319 | [Jose Enrique Peraza Santamaria](https://github.com/jperaza1) <sub>&#64;jperaza1</sub> | **63** | 59 | 1 | 0 | 0 |
-| 320 | [LuisCFunes](https://github.com/LuisCFunes) <sub>&#64;LuisCFunes</sub> | **63** | 59 | 0 | 0 | 0 |
-| 321 | [Juan Ramos](https://github.com/disturb16) <sub>&#64;disturb16</sub> | **63** | 56 | 2 | 0 | 0 |
-| 322 | [Yefri Gavarrete](https://github.com/YefriGavarrete) <sub>&#64;YefriGavarrete</sub> | **63** | 46 | 10 | 0 | 0 |
+| 318 | [Jose Enrique Peraza Santamaria](https://github.com/jperaza1) <sub>&#64;jperaza1</sub> | **63** | 59 | 1 | 0 | 0 |
+| 319 | [LuisCFunes](https://github.com/LuisCFunes) <sub>&#64;LuisCFunes</sub> | **63** | 59 | 0 | 0 | 0 |
+| 320 | [Juan Ramos](https://github.com/disturb16) <sub>&#64;disturb16</sub> | **63** | 56 | 2 | 0 | 0 |
+| 321 | [Yefri Gavarrete](https://github.com/YefriGavarrete) <sub>&#64;YefriGavarrete</sub> | **63** | 46 | 10 | 0 | 0 |
+| 322 | [Adela I. Garay](https://github.com/AdeslaGray) <sub>&#64;AdeslaGray</sub> | **63** | 43 | 11 | 0 | 0 |
 | 323 | [Ivan Lopez](https://github.com/ivan-lopez08) <sub>&#64;ivan-lopez08</sub> | **62** | 57 | 0 | 0 | 0 |
 | 324 | [ARIEL ANARIBA](https://github.com/BANARIBA) <sub>&#64;BANARIBA</sub> | **62** | 56 | 0 | 0 | 0 |
 | 325 | [German Dubón](https://github.com/gdubon8806) <sub>&#64;gdubon8806</sub> | **62** | 47 | 6 | 0 | 0 |

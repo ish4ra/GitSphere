@@ -741,7 +741,7 @@
 | 107 | [Diego Matienzo](https://github.com/diegomc365) <sub>&#64;diegomc365</sub> | **124** | 13 | <sub>Lima-Perú</sub> |
 | 108 | [Jose Mascaro](https://github.com/JoseMascaros) <sub>&#64;JoseMascaros</sub> | **124** | 10 | <sub>Lima, Peru</sub> |
 | 109 | [Nilton pv](https://github.com/NPollito) <sub>&#64;NPollito</sub> | **123** | 3 | <sub>Perú</sub> |
-| 110 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **121** | 21 | <sub>Lima, Peru</sub> |
+| 110 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **122** | 21 | <sub>Lima, Peru</sub> |
 | 111 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **121** | 14 | <sub>Chincha - Perú</sub> |
 | 112 | [Jaime Tarazona](https://github.com/JaimeTR) <sub>&#64;JaimeTR</sub> | **119** | 386 | <sub>Lima - Perú</sub> |
 | 113 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **119** | 108 | <sub>Perú</sub> |

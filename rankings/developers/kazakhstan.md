@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,687</b></td>
+<td align="right"><b>8,698</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -794,7 +794,7 @@
 | 160 | [Nurevsan Ozturan](https://github.com/nurevs) <sub>&#64;nurevs</sub> | **56** | 7 | <sub>Kazakhstan</sub> |
 | 161 | [Ilya Gulya](https://github.com/IlyaGulya) <sub>&#64;IlyaGulya</sub> | **54** | 323 | <sub>Almaty</sub> |
 | 162 | [Beknur](https://github.com/BEknUur) <sub>&#64;BEknUur</sub> | **54** | 64 | <sub>Almaty</sub> |
-| 163 | [Alexey Kostromin](https://github.com/alexkmbk) <sub>&#64;alexkmbk</sub> | **54** | 45 | <sub>Kazakhstan</sub> |
+| 163 | [Alexey Kostromin](https://github.com/alexkmbk) <sub>&#64;alexkmbk</sub> | **54** | 46 | <sub>Kazakhstan</sub> |
 | 164 | [Ali Sultan](https://github.com/shotorouu) <sub>&#64;shotorouu</sub> | **54** | 15 | <sub>Kazakhstan, Karaganda</sub> |
 | 165 | [Pidoras](https://github.com/Vova-Venom) <sub>&#64;Vova-Venom</sub> | **54** | 8 | <sub>kazahstan</sub> |
 | 166 | [Leo Trubach](https://github.com/leotrubach) <sub>&#64;leotrubach</sub> | **53** | 63 | <sub>Almaty, Kazakstan</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1630,7 +1630,7 @@
 | 972 | [Kristijan](https://github.com/krissgoshevski) <sub>&#64;krissgoshevski</sub> | **3** | 43 | <sub>Skopje</sub> |
 | 973 | [LeoPavlovski](https://github.com/LeoPavlovski) <sub>&#64;LeoPavlovski</sub> | **3** | 39 | <sub>Macedonia , tetovo</sub> |
 | 974 | [Marko Stojanovikj](https://github.com/sm791600) <sub>&#64;sm791600</sub> | **3** | 39 | <sub>Skopje</sub> |
-| 975 | [Antoan](https://github.com/anthones) <sub>&#64;anthones</sub> | **3** | 34 | <sub>Skopje</sub> |
+| 975 | [Antoan](https://github.com/anthones) <sub>&#64;anthones</sub> | **3** | 35 | <sub>Skopje</sub> |
 | 976 | [Nikola Sofeski](https://github.com/sofe1204) <sub>&#64;sofe1204</sub> | **3** | 32 | <sub>Skopje</sub> |
 | 977 | [Ilija Przeski](https://github.com/ilijaprzeski) <sub>&#64;ilijaprzeski</sub> | **3** | 28 | <sub>Skopje, North Macedonia</sub> |
 | 978 | [Mila Kirovski](https://github.com/milakirovski) <sub>&#64;milakirovski</sub> | **3** | 27 | <sub>Skopje</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,126 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,125 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 31 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

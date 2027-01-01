@@ -5,7 +5,7 @@
 "country": {"code":"NC","name":"New Caledonia","slug":"new-caledonia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":323,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":1,"terms":65,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":323,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":65,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjExOTU4MzU5","login":"AkiraLaine","name":"Akira Laine","url":"https://github.com/AkiraLaine","avatarUrl":"https://avatars.githubusercontent.com/u/11958359?s=80&v=4","followers":264,"publicRepos":45,"location":"Noumea, New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjU3NDA1NzA=","login":"ellisp","name":"Peter Ellis","url":"https://github.com/ellisp","avatarUrl":"https://avatars.githubusercontent.com/u/5740570?s=80&v=4","followers":236,"publicRepos":74,"location":"Nouméa, Nouvelle-Calédonie","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -331,8 +331,8 @@
   {"rank":322,"id":"MDQ6VXNlcjEwMDEzOTc2","login":"Y-anon","name":"Yoann Nouveau","url":"https://github.com/Y-anon","avatarUrl":"https://avatars.githubusercontent.com/u/10013976?s=80&v=4","followers":0,"publicRepos":0,"location":"Nouméa, New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":323,"id":"MDQ6VXNlcjYwOTA5MTQz","login":"Yoan-VDNnc","name":"Yoan-VDN.nc","url":"https://github.com/Yoan-VDNnc","avatarUrl":"https://avatars.githubusercontent.com/u/60909143?s=80&v=4","followers":0,"publicRepos":0,"location":"New Caledonia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "5ef490ef2ffac9a2",
-"updatedAt": "2027-01-01T18:08:53.555Z",
+"contentHash": "1ba5964271cef22b",
+"updatedAt": "2027-01-01T20:20:19.997Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2027-01-01T18:08:53.555Z"
+"generatedAt": "2027-01-01T20:20:19.997Z"
 }

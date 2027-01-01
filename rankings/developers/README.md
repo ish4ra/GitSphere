@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,602** developers ranked
+**250** countries and territories · **168,612** developers ranked
 
 <sub>🟢 180 published · 🟡 70 provisional</sub>
 
@@ -81,10 +81,10 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
 | 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 226</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 397 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
-| 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 825 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
+| 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 828 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟢 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
 | 33 | 🇧🇮 [Burundi](./burundi.md) | 🟢 696 | 3.3k | <sub>&#64;JovinMtl · 364</sub> |
-| 34 | 🇳🇪 [Niger](./niger.md) | 🟢 526 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
+| 34 | 🇳🇪 [Niger](./niger.md) | 🟢 528 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
 | 35 | 🇳🇦 [Namibia](./namibia.md) | 🟢 1,000 | 3.0k | <sub>&#64;dolotech · 185</sub> |
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟢 1,000 | 2.7k | <sub>&#64;Fuzzworth · 243</sub> |
 | 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟢 1,000 | 2.6k | <sub>&#64;chronoss09 · 220</sub> |
@@ -307,7 +307,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 2 | 🇳🇿 [New Zealand](./new-zealand.md) | 🟡 1,000 | 96k | <sub>&#64;ageron · 18k</sub> |
 | 3 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟢 45 | 2.2k | <sub>&#64;Naville · 1.3k</sub> |
 | 4 | 🇫🇯 [Fiji](./fiji.md) | 🟢 1,000 | 1.9k | <sub>&#64;vikichand · 518</sub> |
-| 5 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟢 754 | 1.7k | <sub>&#64;mohsinalimat · 653</sub> |
+| 5 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟢 759 | 1.7k | <sub>&#64;mohsinalimat · 653</sub> |
 | 6 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟢 323 | 1.3k | <sub>&#64;AkiraLaine · 264</sub> |
 | 7 | 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟢 177 | 780 | <sub>&#64;smortex · 167</sub> |
 | 8 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 13 | 752 | <sub>&#64;duboviy · 749</sub> |

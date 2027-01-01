@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/natheerne-hub"><img src="https://avatars.githubusercontent.com/u/302452906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natheerne-hub"><b>Dr. Nather Yunis Suliaman</b></a><br><sub>&#64;natheerne-hub</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">10</td>
 <td><sub>libya</sub></td>
 </tr>

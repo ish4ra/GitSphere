@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/huanchain"><img src="https://avatars.githubusercontent.com/u/13021427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huanchain"><b>Huan Capital</b></a><br><sub>&#64;huanchain</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,546</b></td>
 <td align="right">188</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuanductran"><b>Tuan Duc Tran</b></a><br><sub>&#64;tuanductran</sub></td>
-<td align="right"><b>607</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">189</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -1010,13 +1010,13 @@
 | 368 | [Son Tran](https://github.com/tranthaison1231) <sub>&#64;tranthaison1231</sub> | **127** | 159 | <sub>Viet Nam</sub> |
 | 369 | [Khanh Tran](https://github.com/khanhtranngoccva) <sub>&#64;khanhtranngoccva</sub> | **127** | 120 | <sub>Hanoi</sub> |
 | 370 | [Hiển Đào Vinh](https://github.com/hiendv) <sub>&#64;hiendv</sub> | **127** | 31 | <sub>Vietnam</sub> |
-| 371 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **127** | 20 | <sub>Vietnam</sub> |
-| 372 | [Vinh](https://github.com/vinhweb) <sub>&#64;vinhweb</sub> | **126** | 90 | <sub>Ha Noi, Viet Nam</sub> |
-| 373 | [Quan Dang](https://github.com/quan-dang) <sub>&#64;quan-dang</sub> | **126** | 58 | <sub>Vietnam</sub> |
-| 374 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **125** | 82 | <sub>Hồ Chí Minh</sub> |
-| 375 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **125** | 69 | <sub>Hanoi, Vietnam</sub> |
-| 376 | [windwp](https://github.com/windwp) <sub>&#64;windwp</sub> | **125** | 44 | <sub>VietNam</sub> |
-| 377 | [Cuong Quach Chi](https://github.com/cuongquach) <sub>&#64;cuongquach</sub> | **125** | 25 | <sub>Ho Chi Minh City</sub> |
+| 371 | [Vinh](https://github.com/vinhweb) <sub>&#64;vinhweb</sub> | **126** | 90 | <sub>Ha Noi, Viet Nam</sub> |
+| 372 | [Quan Dang](https://github.com/quan-dang) <sub>&#64;quan-dang</sub> | **126** | 58 | <sub>Vietnam</sub> |
+| 373 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **125** | 82 | <sub>Hồ Chí Minh</sub> |
+| 374 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **125** | 69 | <sub>Hanoi, Vietnam</sub> |
+| 375 | [windwp](https://github.com/windwp) <sub>&#64;windwp</sub> | **125** | 44 | <sub>VietNam</sub> |
+| 376 | [Cuong Quach Chi](https://github.com/cuongquach) <sub>&#64;cuongquach</sub> | **125** | 25 | <sub>Ho Chi Minh City</sub> |
+| 377 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **125** | 20 | <sub>Vietnam</sub> |
 | 378 | [Ho Duc Vu](https://github.com/HODUCVU) <sub>&#64;HODUCVU</sub> | **124** | 57 | <sub>Danang, Vietnam</sub> |
 | 379 | [Grosse](https://github.com/RFS-ADRENO) <sub>&#64;RFS-ADRENO</sub> | **124** | 35 | <sub>Vietnam</sub> |
 | 380 | [Jin](https://github.com/minhhungit) <sub>&#64;minhhungit</sub> | **123** | 469 | <sub>Ho Chi Minh City, Vietnam</sub> |

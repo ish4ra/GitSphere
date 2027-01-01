@@ -1354,8 +1354,8 @@
 | 704 | [Evaristo Calucango](https://github.com/Evaristopinto16) <sub>&#64;Evaristopinto16</sub> | **9** | 31 | <sub>Angola-Menongue</sub> |
 | 705 | [José Conde Pinto](https://github.com/JosephusDev) <sub>&#64;JosephusDev</sub> | **9** | 30 | <sub>Luanda, Angola</sub> |
 | 706 | [Nvuala Carvalho](https://github.com/Carva47) <sub>&#64;Carva47</sub> | **9** | 28 | <sub>Angola</sub> |
-| 707 | [Edilásio Fortunato Carlos](https://github.com/edifortcarlos) <sub>&#64;edifortcarlos</sub> | **9** | 27 | <sub>Angola</sub> |
-| 708 | [Mário Estima](https://github.com/MarioEstima) <sub>&#64;MarioEstima</sub> | **9** | 27 | <sub>Angola</sub> |
+| 707 | [Mário Estima](https://github.com/MarioEstima) <sub>&#64;MarioEstima</sub> | **9** | 28 | <sub>Angola</sub> |
+| 708 | [Edilásio Fortunato Carlos](https://github.com/edifortcarlos) <sub>&#64;edifortcarlos</sub> | **9** | 27 | <sub>Angola</sub> |
 | 709 | [Ganilson Garcia](https://github.com/ganilson) <sub>&#64;ganilson</sub> | **9** | 26 | <sub>Angola</sub> |
 | 710 | [Gideão Hernández](https://github.com/nongoantonio) <sub>&#64;nongoantonio</sub> | **9** | 26 | <sub>Luanda, Angola</sub> |
 | 711 | [Arao Domingos](https://github.com/araodomingosjoao) <sub>&#64;araodomingosjoao</sub> | **9** | 25 | <sub>Luanda, Angola</sub> |

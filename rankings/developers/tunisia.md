@@ -745,7 +745,7 @@
 | 111 | [Kout Mohamed](https://github.com/Mohamedkout15) <sub>&#64;Mohamedkout15</sub> | **129** | 15 | <sub>Zarzis , Tunisia</sub> |
 | 112 | [Nader Abdellaoui](https://github.com/Naderab) <sub>&#64;Naderab</sub> | **128** | 94 | <sub>Tunis</sub> |
 | 113 | [Hadil Ben Abdallah](https://github.com/Hadil-Ben-Abdallah) <sub>&#64;Hadil-Ben-Abdallah</sub> | **128** | 36 | <sub>Tunisia</sub> |
-| 114 | [thevpc](https://github.com/thevpc) <sub>&#64;thevpc</sub> | **127** | 72 | <sub>Tunisia</sub> |
+| 114 | [thevpc](https://github.com/thevpc) <sub>&#64;thevpc</sub> | **127** | 71 | <sub>Tunisia</sub> |
 | 115 | [Fouzai Mohamed Amine](https://github.com/AmineFouzai) <sub>&#64;AmineFouzai</sub> | **125** | 86 | <sub>Tunisia</sub> |
 | 116 | [Aymen Hmani](https://github.com/TheLime1) <sub>&#64;TheLime1</sub> | **125** | 75 | <sub>Tunisia</sub> |
 | 117 | [Iheb Elhabib](https://github.com/iheblhbib) <sub>&#64;iheblhbib</sub> | **125** | 66 | <sub>Le Bardo, Tunis, Tunisie</sub> |
@@ -824,7 +824,7 @@
 | 190 | [Bessem Hmdi &#64;BessemHmidi](https://github.com/bessemHmidi) <sub>&#64;bessemHmidi</sub> | **76** | 19 | <sub>Tunisia</sub> |
 | 191 | [Atef Najar](https://github.com/ATF19) <sub>&#64;ATF19</sub> | **76** | 16 | <sub>Tunis, Tunisia</sub> |
 | 192 | [Oussema Zouaghi](https://github.com/Mellywins) <sub>&#64;Mellywins</sub> | **75** | 73 | <sub>Tunisia</sub> |
-| 193 | [Houssem Lahmer](https://github.com/HoussemLahmar) <sub>&#64;HoussemLahmar</sub> | **75** | 53 | <sub>Tunis, Tunisia</sub> |
+| 193 | [Houssem Lahmer](https://github.com/HoussemLahmar) <sub>&#64;HoussemLahmar</sub> | **74** | 53 | <sub>Tunis, Tunisia</sub> |
 | 194 | [Manita](https://github.com/jassem-manita) <sub>&#64;jassem-manita</sub> | **74** | 41 | <sub>Tunisia</sub> |
 | 195 | [El Acheche ANIS](https://github.com/elacheche) <sub>&#64;elacheche</sub> | **74** | 34 | <sub>Tunisia</sub> |
 | 196 | [Majdi Mokhtar](https://github.com/majdimokhtar) <sub>&#64;majdimokhtar</sub> | **73** | 299 | <sub>Tunisia</sub> |

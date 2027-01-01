@@ -859,7 +859,7 @@
 | 225 | [Borna Krpan](https://github.com/xikodev) <sub>&#64;xikodev</sub> | **46** | 18 | <sub>Zagreb, Croatia</sub> |
 | 226 | [Jakov Glavina](https://github.com/fobos531) <sub>&#64;fobos531</sub> | **45** | 91 | <sub>Prelog, Croatia</sub> |
 | 227 | [Zvonimir Stanečić](https://github.com/zstanecic) <sub>&#64;zstanecic</sub> | **45** | 54 | <sub>Zagreb</sub> |
-| 228 | [Matija Novosel](https://github.com/MatijaNovosel) <sub>&#64;MatijaNovosel</sub> | **45** | 32 | <sub>Zagreb metropolitan area, Croat…</sub> |
+| 228 | [Matija Novosel](https://github.com/MatijaNovosel) <sub>&#64;MatijaNovosel</sub> | **45** | 31 | <sub>Zagreb metropolitan area, Croat…</sub> |
 | 229 | [Mihael Francekovic](https://github.com/0ximDigital) <sub>&#64;0ximDigital</sub> | **45** | 26 | <sub>Croatia</sub> |
 | 230 | [Tomislav Plavcic](https://github.com/tplavcic) <sub>&#64;tplavcic</sub> | **45** | 23 | <sub>Croatia</sub> |
 | 231 | [Lovro](https://github.com/Lovrom8) <sub>&#64;Lovrom8</sub> | **45** | 10 | <sub>Croatia</sub> |

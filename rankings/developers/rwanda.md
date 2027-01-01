@@ -780,10 +780,10 @@
 | 146 | [Niyonzima Nshuti Fabrice](https://github.com/nshutifabrice09) <sub>&#64;nshutifabrice09</sub> | **67** | 70 | <sub>Kigali, Rwanda</sub> |
 | 147 | [U. Leslie](https://github.com/u-leslie) <sub>&#64;u-leslie</sub> | **67** | 14 | <sub>Kigali - Rwanda</sub> |
 | 148 | [Christian Biringanine](https://github.com/christianbiring1) <sub>&#64;christianbiring1</sub> | **66** | 72 | <sub>Rwanda, Kigali</sub> |
-| 149 | [Divine Akisa](https://github.com/DIVINEakisa) <sub>&#64;DIVINEakisa</sub> | **66** | 39 | <sub>Kigali - Kicukiro</sub> |
-| 150 | [MBARUSHIMANA Fabrice](https://github.com/MbarushimanaFabrice) <sub>&#64;MbarushimanaFabrice</sub> | **66** | 35 | <sub>Rwanda</sub> |
-| 151 | [Mugisha chrispin](https://github.com/Mchiir) <sub>&#64;Mchiir</sub> | **65** | 47 | <sub>Kigali, Rwanda</sub> |
-| 152 | [Alpha](https://github.com/Alpha-Dev001) <sub>&#64;Alpha-Dev001</sub> | **65** | 44 | <sub>Kigali-Rwanda</sub> |
+| 149 | [MBARUSHIMANA Fabrice](https://github.com/MbarushimanaFabrice) <sub>&#64;MbarushimanaFabrice</sub> | **66** | 35 | <sub>Rwanda</sub> |
+| 150 | [Mugisha chrispin](https://github.com/Mchiir) <sub>&#64;Mchiir</sub> | **65** | 47 | <sub>Kigali, Rwanda</sub> |
+| 151 | [Alpha](https://github.com/Alpha-Dev001) <sub>&#64;Alpha-Dev001</sub> | **65** | 44 | <sub>Kigali-Rwanda</sub> |
+| 152 | [Divine Akisa](https://github.com/DIVINEakisa) <sub>&#64;DIVINEakisa</sub> | **65** | 39 | <sub>Kigali - Kicukiro</sub> |
 | 153 | [NIYOMUGABO Dan Christian](https://github.com/danchristian2) <sub>&#64;danchristian2</sub> | **65** | 30 | <sub>Kigali-Rwanda</sub> |
 | 154 | [Louis Miguel](https://github.com/ZLouisMiguel) <sub>&#64;ZLouisMiguel</sub> | **65** | 19 | <sub>Rwanda Kigali</sub> |
 | 155 | [MUNANA Clinton](https://github.com/clin2on3mun) <sub>&#64;clin2on3mun</sub> | **64** | 95 | <sub>Rwanda</sub> |

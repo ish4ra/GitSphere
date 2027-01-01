@@ -1292,7 +1292,7 @@
 | 642 | [Marufjon Niyazov](https://github.com/niyazovmaruf0820) <sub>&#64;niyazovmaruf0820</sub> | **1** | 70 | <sub>Tajikistan, Dushanbe</sub> |
 | 643 | [Muslihiddin](https://github.com/Muslihiddin01) <sub>&#64;Muslihiddin01</sub> | **1** | 60 | <sub>Dushanbe</sub> |
 | 644 | [Mukhtorov Ibrohim](https://github.com/ibrohim-mukhtorov) <sub>&#64;ibrohim-mukhtorov</sub> | **1** | 55 | <sub>Dushanbe, Tajikistan</sub> |
-| 645 | [Nekruz](https://github.com/meetmeonlinefree) <sub>&#64;meetmeonlinefree</sub> | **1** | 51 | <sub>Tajikistan</sub> |
+| 645 | [Nekruz](https://github.com/meetmeonlinefree) <sub>&#64;meetmeonlinefree</sub> | **1** | 53 | <sub>Tajikistan</sub> |
 | 646 | [Muhammadmustafa](https://github.com/MuslimIT-dev) <sub>&#64;MuslimIT-dev</sub> | **1** | 46 | <sub>Tajikistan</sub> |
 | 647 | [Khushbakht Shukurov](https://github.com/khush-byte) <sub>&#64;khush-byte</sub> | **1** | 44 | <sub>Dushanbe</sub> |
 | 648 | [Komil Guliev](https://github.com/komilguliev99) <sub>&#64;komilguliev99</sub> | **1** | 44 | <sub>Tajikistan</sub> |

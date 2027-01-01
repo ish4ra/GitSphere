@@ -6,9 +6,9 @@
 "terms": {"count":57,"fingerprint":"57:175ed6dd"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[0,0],"created":["2023-11-27T13:58:55Z","2024-07-03T03:49:58Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2023-04-23T00:07:51Z","2023-11-27T13:58:54Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T20:25:42Z","2023-04-23T00:07:50Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:08Z","2022-02-09T20:25:41Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:07Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":61,"leaves":57,"pages":529}},
+"active": {"term":"Taiwan","kind":"users","queue":[{"metric":[0,0],"created":["2023-11-27T13:58:55Z","2024-07-03T03:49:58Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2023-04-23T00:07:51Z","2023-11-27T13:58:54Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T20:25:42Z","2023-04-23T00:07:50Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:37:08Z","2022-02-09T20:25:41Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:07Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:14:15.540Z","stats":{"splits":61,"leaves":57,"pages":535}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":590,"pages":529,"accounts":24609},
+"stats": {"requests":596,"pages":535,"accounts":24909},
 "updatedAt": "2026-11-24T11:14:15.540Z"
 }

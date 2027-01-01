@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/jzr-supove"><img src="https://avatars.githubusercontent.com/u/26520665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jzr-supove"><b>Jasur Yusupov</b></a><br><sub>&#64;jzr-supove</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">28</td>
+<td><sub>Uzbekistan, Tashkent</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/ali-muhandis"><img src="https://avatars.githubusercontent.com/u/99288901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-muhandis"><b>Ali Odiljonov</b></a><br><sub>&#64;ali-muhandis</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">3</td>
 <td><sub>Karshi, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/xolmomin"><img src="https://avatars.githubusercontent.com/u/61433788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xolmomin"><b>Kholmumin</b></a><br><sub>&#64;xolmomin</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">101</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/jakhongirs"><img src="https://avatars.githubusercontent.com/u/60522700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakhongirs"><b>Jakhongir Sagdullaev</b></a><br><sub>&#64;jakhongirs</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">33</td>
 <td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/jzr-supove"><img src="https://avatars.githubusercontent.com/u/26520665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jzr-supove"><b>Jasur Yusupov</b></a><br><sub>&#64;jzr-supove</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">28</td>
-<td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 </tbody>
 </table>
@@ -834,9 +834,9 @@
 | 200 | [Abdulatifkon](https://github.com/abdulatifkhan) <sub>&#64;abdulatifkhan</sub> | **65** | 54 | <sub>Tashkent, Uzbekistan</sub> |
 | 201 | [Бобур Гуломов](https://github.com/Bobur2828) <sub>&#64;Bobur2828</sub> | **65** | 40 | <sub>Фергана, Узбекистан</sub> |
 | 202 | [Mirjaloljon Bakhtiyorov](https://github.com/MIrjaloljonBakhtiyorov) <sub>&#64;MIrjaloljonBakhtiyorov</sub> | **65** | 4 | <sub>Tashkent, Uzbekistan</sub> |
-| 203 | [Muhammadxon Najimov](https://github.com/najimovs) <sub>&#64;najimovs</sub> | **64** | 69 | <sub>Tashkent, Uzbekistan</sub> |
-| 204 | [shixnazar](https://github.com/abadovsardor45-alt) <sub>&#64;abadovsardor45-alt</sub> | **64** | 0 | <sub>xiva</sub> |
-| 205 | [Akmaljon Mordayev](https://github.com/akmaljonmordayev) <sub>&#64;akmaljonmordayev</sub> | **63** | 88 | <sub>Tashkent, Uzbekistan</sub> |
+| 203 | [shixnazar](https://github.com/abadovsardor45-alt) <sub>&#64;abadovsardor45-alt</sub> | **64** | 0 | <sub>xiva</sub> |
+| 204 | [Akmaljon Mordayev](https://github.com/akmaljonmordayev) <sub>&#64;akmaljonmordayev</sub> | **63** | 88 | <sub>Tashkent, Uzbekistan</sub> |
+| 205 | [Muhammadxon Najimov](https://github.com/najimovs) <sub>&#64;najimovs</sub> | **63** | 69 | <sub>Tashkent, Uzbekistan</sub> |
 | 206 | [Muhammad Siddiq](https://github.com/Muhammadsiddiq-code) <sub>&#64;Muhammadsiddiq-code</sub> | **63** | 49 | <sub>Uzbekistan, Namangan</sub> |
 | 207 | [Jaloliddin Mamarasulov](https://github.com/CodeAcademic) <sub>&#64;CodeAcademic</sub> | **63** | 0 | <sub>Tashkent</sub> |
 | 208 | [Khumoyun Khujamov](https://github.com/kkhujamov) <sub>&#64;kkhujamov</sub> | **62** | 584 | <sub>Uzbekistan,Tashkent</sub> |

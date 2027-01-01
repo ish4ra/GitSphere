@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Anonymous-Roys"><img src="https://avatars.githubusercontent.com/u/123913432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anonymous-Roys"><b>Arhin David Kwabena</b></a><br><sub>&#64;Anonymous-Roys</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">98</td>
 <td><sub>Virginia, US</sub></td>
 </tr>

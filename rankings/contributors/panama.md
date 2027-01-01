@@ -1368,17 +1368,17 @@
 | 516 | [Marcos Riley](https://github.com/marcosjoser155-star) <sub>&#64;marcosjoser155-star</sub> | **14** | 6 | 3 | 0 | 0 |
 | 517 | [Rodrigo de Diego](https://github.com/linuxreigns) <sub>&#64;linuxreigns</sub> | **14** | 4 | 1 | 0 | 0 |
 | 518 | [Fernando Villalobos](https://github.com/panregitt) <sub>&#64;panregitt</sub> | **14** | 3 | 4 | 0 | 0 |
-| 519 | [gilbertojesus20](https://github.com/gilbertojesus20) <sub>&#64;gilbertojesus20</sub> | **13** | 12 | 0 | 0 | 0 |
-| 520 | [Joel Carrasco](https://github.com/Joel-SD) <sub>&#64;Joel-SD</sub> | **13** | 12 | 0 | 0 | 0 |
-| 521 | [Carlos](https://github.com/solracarias) <sub>&#64;solracarias</sub> | **13** | 12 | 0 | 0 | 0 |
-| 522 | [Esteven De Leon](https://github.com/EDeLeon9) <sub>&#64;EDeLeon9</sub> | **13** | 12 | 0 | 0 | 0 |
-| 523 | [Hugo Lamos](https://github.com/hlamos11) <sub>&#64;hlamos11</sub> | **13** | 12 | 0 | 0 | 0 |
-| 524 | [Julio Chen](https://github.com/juliocw18) <sub>&#64;juliocw18</sub> | **13** | 11 | 1 | 0 | 0 |
-| 525 | [Alberto Rosas](https://github.com/arosas40) <sub>&#64;arosas40</sub> | **13** | 11 | 0 | 0 | 0 |
-| 526 | [EmilyLaMasProgramadora](https://github.com/Emilylamasprogramadora) <sub>&#64;Emilylamasprogramadora</sub> | **13** | 10 | 0 | 0 | 0 |
-| 527 | [Adam Eisenman](https://github.com/0xDigitalOil) <sub>&#64;0xDigitalOil</sub> | **13** | 8 | 2 | 0 | 1 |
-| 528 | [Luis Richard Dominguez](https://github.com/richardominq) <sub>&#64;richardominq</sub> | **13** | 6 | 1 | 0 | 0 |
-| 529 | [mixkey23](https://github.com/mixkey23) <sub>&#64;mixkey23</sub> | **13** | 0 | 1 | 0 | 3 |
+| 519 | [mixkey23](https://github.com/mixkey23) <sub>&#64;mixkey23</sub> | **14** | 0 | 1 | 0 | 3 |
+| 520 | [gilbertojesus20](https://github.com/gilbertojesus20) <sub>&#64;gilbertojesus20</sub> | **13** | 12 | 0 | 0 | 0 |
+| 521 | [Joel Carrasco](https://github.com/Joel-SD) <sub>&#64;Joel-SD</sub> | **13** | 12 | 0 | 0 | 0 |
+| 522 | [Carlos](https://github.com/solracarias) <sub>&#64;solracarias</sub> | **13** | 12 | 0 | 0 | 0 |
+| 523 | [Esteven De Leon](https://github.com/EDeLeon9) <sub>&#64;EDeLeon9</sub> | **13** | 12 | 0 | 0 | 0 |
+| 524 | [Hugo Lamos](https://github.com/hlamos11) <sub>&#64;hlamos11</sub> | **13** | 12 | 0 | 0 | 0 |
+| 525 | [Julio Chen](https://github.com/juliocw18) <sub>&#64;juliocw18</sub> | **13** | 11 | 1 | 0 | 0 |
+| 526 | [Alberto Rosas](https://github.com/arosas40) <sub>&#64;arosas40</sub> | **13** | 11 | 0 | 0 | 0 |
+| 527 | [EmilyLaMasProgramadora](https://github.com/Emilylamasprogramadora) <sub>&#64;Emilylamasprogramadora</sub> | **13** | 10 | 0 | 0 | 0 |
+| 528 | [Adam Eisenman](https://github.com/0xDigitalOil) <sub>&#64;0xDigitalOil</sub> | **13** | 8 | 2 | 0 | 1 |
+| 529 | [Luis Richard Dominguez](https://github.com/richardominq) <sub>&#64;richardominq</sub> | **13** | 6 | 1 | 0 | 0 |
 | 530 | [G Par Ris](https://github.com/garauz23) <sub>&#64;garauz23</sub> | **12** | 12 | 0 | 0 | 0 |
 | 531 | [Catherine Small](https://github.com/CatherineSData) <sub>&#64;CatherineSData</sub> | **12** | 11 | 0 | 0 | 0 |
 | 532 | [Luis Monterrosa](https://github.com/LuisGPT12) <sub>&#64;LuisGPT12</sub> | **12** | 11 | 0 | 0 | 0 |

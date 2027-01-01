@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/standardgalactic"><img src="https://avatars.githubusercontent.com/u/43516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/standardgalactic"><b>Cogito Ergo Sum</b></a><br><sub>&#64;standardgalactic</sub></td>
-<td align="right"><b>35,259</b></td>
+<td align="right"><b>35,260</b></td>
 <td align="right">24,874</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/joshwcomeau"><img src="https://avatars.githubusercontent.com/u/6692932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshwcomeau"><b>Joshua Comeau</b></a><br><sub>&#64;joshwcomeau</sub></td>
-<td align="right"><b>8,240</b></td>
+<td align="right"><b>8,241</b></td>
 <td align="right">235</td>
 <td><sub>Montreal, QC</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/anshlambagit"><img src="https://avatars.githubusercontent.com/u/187516785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anshlambagit"><b>Ansh Lamba</b></a><br><sub>&#64;anshlambagit</sub></td>
-<td align="right"><b>3,645</b></td>
+<td align="right"><b>3,646</b></td>
 <td align="right">76</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -758,7 +758,7 @@
 | 124 | [Sam Vermette](https://github.com/samvermette) <sub>&#64;samvermette</sub> | **1,389** | 9 | <sub>Montréal</sub> |
 | 125 | [Taylor Hornby](https://github.com/defuse) <sub>&#64;defuse</sub> | **1,382** | 109 | <sub>Calgary, Canada</sub> |
 | 126 | [Courtney Claessens](https://github.com/courtneycl) <sub>&#64;courtneycl</sub> | **1,376** | 42 | <sub>Peterborough, Ontario</sub> |
-| 127 | [Jessica Temporal](https://github.com/jtemporal) <sub>&#64;jtemporal</sub> | **1,375** | 151 | <sub>Canada</sub> |
+| 127 | [Jessica Temporal](https://github.com/jtemporal) <sub>&#64;jtemporal</sub> | **1,374** | 151 | <sub>Canada</sub> |
 | 128 | [Alec Jacobson](https://github.com/alecjacobson) <sub>&#64;alecjacobson</sub> | **1,361** | 262 | <sub>Toronto</sub> |
 | 129 | [Rahul Kadyan](https://github.com/znck) <sub>&#64;znck</sub> | **1,360** | 150 | <sub>Vancouver, Canada</sub> |
 | 130 | [Ali Hejazizo](https://github.com/hejazizo) <sub>&#64;hejazizo</sub> | **1,352** | 83 | <sub>Toronto, Canada</sub> |
@@ -792,7 +792,7 @@
 | 158 | [Jesse Zhou](https://github.com/enderh3art) <sub>&#64;enderh3art</sub> | **1,194** | 8 | <sub>Toronto</sub> |
 | 159 | [Jun](https://github.com/JunMa11) <sub>&#64;JunMa11</sub> | **1,189** | 57 | <sub>Toronto</sub> |
 | 160 | [Gregory Hogg](https://github.com/gahogg) <sub>&#64;gahogg</sub> | **1,175** | 27 | <sub>Toronto, Ontario</sub> |
-| 161 | [Guillaume Chevalier](https://github.com/guillaume-chevalier) <sub>&#64;guillaume-chevalier</sub> | **1,174** | 105 | <sub>Canada</sub> |
+| 161 | [Guillaume Chevalier](https://github.com/guillaume-chevalier) <sub>&#64;guillaume-chevalier</sub> | **1,173** | 105 | <sub>Canada</sub> |
 | 162 | [Millerman](https://github.com/MichaelMillerman) <sub>&#64;MichaelMillerman</sub> | **1,172** | 63 | <sub>Ottawa, Ontario</sub> |
 | 163 | [Misty De Méo](https://github.com/mistydemeo) <sub>&#64;mistydemeo</sub> | **1,170** | 363 | <sub>Vancouver, BC</sub> |
 | 164 | [Stéphane Graber](https://github.com/stgraber) <sub>&#64;stgraber</sub> | **1,159** | 40 | <sub>Shefford, QC, Canada</sub> |
@@ -851,8 +851,8 @@
 | 217 | [Nisarg Patel](https://github.com/nisargpatel28) <sub>&#64;nisargpatel28</sub> | **920** | 15 | <sub>Toronto, Ontario</sub> |
 | 218 | [Iceburg CRM](https://github.com/iceburgcrm) <sub>&#64;iceburgcrm</sub> | **915** | 5 | <sub>Toronto, Canada</sub> |
 | 219 | [Nicholas Léonard](https://github.com/nicholas-leonard) <sub>&#64;nicholas-leonard</sub> | **914** | 77 | <sub>Montreal, Canada</sub> |
-| 220 | [Michael Ikechi](https://github.com/mykeels) <sub>&#64;mykeels</sub> | **899** | 175 | <sub>Ontario, Canada</sub> |
-| 221 | [Gérald Barré](https://github.com/meziantou) <sub>&#64;meziantou</sub> | **899** | 98 | <sub>Montreal</sub> |
+| 220 | [Gérald Barré](https://github.com/meziantou) <sub>&#64;meziantou</sub> | **900** | 98 | <sub>Montreal</sub> |
+| 221 | [Michael Ikechi](https://github.com/mykeels) <sub>&#64;mykeels</sub> | **899** | 175 | <sub>Ontario, Canada</sub> |
 | 222 | [Louis Dionne](https://github.com/ldionne) <sub>&#64;ldionne</sub> | **891** | 56 | <sub>Quebec, Canada</sub> |
 | 223 | [dansup](https://github.com/dansup) <sub>&#64;dansup</sub> | **886** | 62 | <sub>Canada</sub> |
 | 224 | [Till Krüss](https://github.com/tillkruss) <sub>&#64;tillkruss</sub> | **885** | 114 | <sub>Nelson, British Columbia</sub> |
@@ -1200,9 +1200,9 @@
 | 550 | [Xingdi (Eric) Yuan](https://github.com/xingdi-eric-yuan) <sub>&#64;xingdi-eric-yuan</sub> | **414** | 53 | <sub>Montréal</sub> |
 | 551 | [Scott Walkinshaw](https://github.com/swalkinshaw) <sub>&#64;swalkinshaw</sub> | **414** | 52 | <sub>Toronto</sub> |
 | 552 | [Fardad Soleimanloo](https://github.com/fardad) <sub>&#64;fardad</sub> | **414** | 3 | <sub>Toronto / Canada</sub> |
-| 553 | [Alan 👾](https://github.com/collidingScopes) <sub>&#64;collidingScopes</sub> | **413** | 57 | <sub>Montreal</sub> |
-| 554 | [Sukhman Singh](https://github.com/SUKHMAN-SINGH-1612) <sub>&#64;SUKHMAN-SINGH-1612</sub> | **413** | 33 | <sub>Calgary, Alberta, Canada</sub> |
-| 555 | [Anthony Green](https://github.com/atgreen) <sub>&#64;atgreen</sub> | **412** | 399 | <sub>Toronto, Ontario, Canada</sub> |
+| 553 | [Anthony Green](https://github.com/atgreen) <sub>&#64;atgreen</sub> | **413** | 399 | <sub>Toronto, Ontario, Canada</sub> |
+| 554 | [Alan 👾](https://github.com/collidingScopes) <sub>&#64;collidingScopes</sub> | **413** | 57 | <sub>Montreal</sub> |
+| 555 | [Sukhman Singh](https://github.com/SUKHMAN-SINGH-1612) <sub>&#64;SUKHMAN-SINGH-1612</sub> | **413** | 33 | <sub>Calgary, Alberta, Canada</sub> |
 | 556 | [Fletcher Nichol](https://github.com/fnichol) <sub>&#64;fnichol</sub> | **412** | 165 | <sub>Edmonton, Canada</sub> |
 | 557 | [Gabriel Bull](https://github.com/gabrielbull) <sub>&#64;gabrielbull</sub> | **412** | 63 | <sub>Montréal</sub> |
 | 558 | [Victor Zhong](https://github.com/vzhong) <sub>&#64;vzhong</sub> | **412** | 11 | <sub>Waterloo, ON</sub> |

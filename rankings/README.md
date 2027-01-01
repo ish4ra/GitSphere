@@ -92,7 +92,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 39 | 🇹🇩 [Chad](./chad.md) | 🟡 100 | 1.4k | <sub>RustLangES/rust-book-es · ★ 187</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 1.0k | <sub>Ziyadsk/scc · ★ 123</sub> |
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 892 | <sub>gokoururi/homepage · ★ 133</sub> |
-| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 762 | <sub>kodjodevf/d4rt · ★ 77</sub> |
+| 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 766 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 674 | <sub>ntu-aris/MMAUD · ★ 307</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 628 | <sub>sitatec/Taluxi-Open-Source · ★ 101</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
@@ -313,7 +313,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 8 | 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟡 100 | 1.8k | <sub>ch4mpy/spring-addons · ★ 674</sub> |
 | 9 | 🇹🇴 [Tonga](./tonga.md) | 🟢 100 | 1.2k | <sub>Cartus/Automated-Fact-Checking-Reso… · ★ 580</sub> |
 | 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 100 | 491 | <sub>h-a-s-k/clewd · ★ 128</sub> |
-| 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 309 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 44</sub> |
+| 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 311 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 45</sub> |
 | 12 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 43 | 249 | <sub>duboviy/minicache · ★ 79</sub> |
 | 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 100 | 131 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 126</sub> |
 | 14 | 🇼🇸 [Samoa](./samoa.md) | 🟢 100 | 121 | <sub>kali789123/GodzillaSuper · ★ 39</sub> |

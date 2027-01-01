@@ -199,24 +199,24 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Mohammed-Alhams"><img src="https://avatars.githubusercontent.com/u/92039633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Alhams"><b>Mohammed Alhams</b></a><br><sub>&#64;Mohammed-Alhams</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">27</td>
+<td><sub>Palestine - Gaza</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/dalia2323"><img src="https://avatars.githubusercontent.com/u/104034156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalia2323"><b>dalia2323</b></a><br><sub>&#64;dalia2323</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">25</td>
 <td><sub>Qalqilya, Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/mhmdio"><img src="https://avatars.githubusercontent.com/u/11231023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhmdio"><b>Mohammed Almusaddar</b></a><br><sub>&#64;mhmdio</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">82</td>
 <td><sub>Gaza, Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/Mohammed-Alhams"><img src="https://avatars.githubusercontent.com/u/92039633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohammed-Alhams"><b>Mohammed Alhams</b></a><br><sub>&#64;Mohammed-Alhams</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">27</td>
-<td><sub>Palestine - Gaza</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Ramallah | 94 | ████████ | #16 <a href="https://github.com/MKhasib">&#64;MKhasib</a> |
 | Gaza | 64 | █████▌ | #4 <a href="https://github.com/msafadi">&#64;msafadi</a> |
-| Palestine - Gaza | 38 | ███▎ | #28 <a href="https://github.com/Mohammed-Alhams">&#64;Mohammed-Alhams</a> |
+| Palestine - Gaza | 38 | ███▎ | #26 <a href="https://github.com/Mohammed-Alhams">&#64;Mohammed-Alhams</a> |
 | Nablus | 35 | ███ | #18 <a href="https://github.com/wafa200099">&#64;wafa200099</a> |
 | Palestine-Gaza | 20 | █▊ | #88 <a href="https://github.com/YaseenOmar">&#64;YaseenOmar</a> |
 | Gaza Strip | 14 | █▎ | #57 <a href="https://github.com/MohamedAbuAmira">&#64;MohamedAbuAmira</a> |

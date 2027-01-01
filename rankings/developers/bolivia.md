@@ -682,44 +682,44 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/Mirandaaca"><img src="https://avatars.githubusercontent.com/u/113213195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirandaaca"><b>Cristopher Miranda Aramayo</b></a><br><sub>&#64;Mirandaaca</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">43</td>
+<td><sub>Santa Cruz, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/LuisaMora"><img src="https://avatars.githubusercontent.com/u/79343096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisaMora"><b>Luisa Mora</b></a><br><sub>&#64;LuisaMora</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">25</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/hcvcastro"><img src="https://avatars.githubusercontent.com/u/6153911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hcvcastro"><b>Henry Castro</b></a><br><sub>&#64;hcvcastro</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">18</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/ENez7"><img src="https://avatars.githubusercontent.com/u/27792588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENez7"><b>Enrique Núñez</b></a><br><sub>&#64;ENez7</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">15</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/tokidev-ai"><img src="https://avatars.githubusercontent.com/u/11529293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokidev-ai"><b>Rodrigo Torrico Del Castillo</b></a><br><sub>&#64;tokidev-ai</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">63</td>
 <td><sub>Bolivia, Cochabamba</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/danianmercado"><img src="https://avatars.githubusercontent.com/u/8953955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danianmercado"><b>danianmercado</b></a><br><sub>&#64;danianmercado</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">44</td>
-<td><sub>Santa Cruz, Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Mirandaaca"><img src="https://avatars.githubusercontent.com/u/113213195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirandaaca"><b>Cristopher Miranda Aramayo</b></a><br><sub>&#64;Mirandaaca</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">43</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 </tbody>
@@ -933,7 +933,7 @@
 | 291 | [Jaime Sebastian Chavarria Fuertes](https://github.com/profetaRecursivo) <sub>&#64;profetaRecursivo</sub> | **14** | 31 | <sub>Cochabamba, Bolivia</sub> |
 | 292 | [Carlos Enrique Mamani Torrez](https://github.com/Grillo26) <sub>&#64;Grillo26</sub> | **14** | 30 | <sub>Santa Cruz de la Sierra</sub> |
 | 293 | [Richard Parra Zegarra](https://github.com/richardparra99) <sub>&#64;richardparra99</sub> | **14** | 30 | <sub>Santa Cruz de la Sierra (Bolivi…</sub> |
-| 294 | [Rossmel](https://github.com/rossmelabasto) <sub>&#64;rossmelabasto</sub> | **14** | 26 | <sub>Cochabamba, Bolivia</sub> |
+| 294 | [Rossmel](https://github.com/rossmelabasto) <sub>&#64;rossmelabasto</sub> | **14** | 28 | <sub>Cochabamba, Bolivia</sub> |
 | 295 | [kurenai-ryu](https://github.com/kurenai-ryu) <sub>&#64;kurenai-ryu</sub> | **14** | 23 | <sub>La Paz, Bolivia</sub> |
 | 296 | [Enrique Eid](https://github.com/elroir) <sub>&#64;elroir</sub> | **14** | 22 | <sub>Santa cruz Bolivia</sub> |
 | 297 | [Leopoldo Crhistian Riverin Gomez](https://github.com/ozzyoss77) <sub>&#64;ozzyoss77</sub> | **14** | 22 | <sub>Bolivia, La Paz</sub> |

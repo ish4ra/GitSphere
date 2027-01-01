@@ -822,7 +822,7 @@
 | 188 | [Ismael Gómez Schmidt](https://github.com/Bustami) <sub>&#64;Bustami</sub> | **98** | 56 | <sub>Chile</sub> |
 | 189 | [JC Olivares](https://github.com/juancri) <sub>&#64;juancri</sub> | **98** | 56 | <sub>Santiago, Chile</sub> |
 | 190 | [Helton Smith Bustos Sáez](https://github.com/heltonsmith) <sub>&#64;heltonsmith</sub> | **97** | 160 | <sub>Chile</sub> |
-| 191 | [Sara Acevedo](https://github.com/Saryace) <sub>&#64;Saryace</sub> | **97** | 71 | <sub>Santiago, Chile</sub> |
+| 191 | [Sara Acevedo](https://github.com/Saryace) <sub>&#64;Saryace</sub> | **97** | 72 | <sub>Santiago, Chile</sub> |
 | 192 | [Gustavo Giménez](https://github.com/GusGA) <sub>&#64;GusGA</sub> | **97** | 33 | <sub>Santiago, Chile</sub> |
 | 193 | [John Serrano](https://github.com/PodssilDev) <sub>&#64;PodssilDev</sub> | **95** | 37 | <sub>Santiago, Chile</sub> |
 | 194 | [z411](https://github.com/z411) <sub>&#64;z411</sub> | **95** | 30 | <sub>Chile</sub> |

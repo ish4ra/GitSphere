@@ -277,8 +277,8 @@
   {"rank":268,"id":"MDQ6VXNlcjg4MTQwODY1","login":"jihoon8730","name":"Jihoon Shin","url":"https://github.com/jihoon8730","avatarUrl":"https://avatars.githubusercontent.com/u/88140865?s=80&v=4","followers":337,"publicRepos":6,"location":"Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":269,"id":"MDQ6VXNlcjI1ODUyNzU=","login":"onjsdnjs","name":"Soowon Jung","url":"https://github.com/onjsdnjs","avatarUrl":"https://avatars.githubusercontent.com/u/2585275?s=80&v=4","followers":336,"publicRepos":413,"location":"Gyeonggi-do, Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":270,"id":"MDQ6VXNlcjg4NDE1ODY=","login":"hajoeun","name":"Ha Joeun","url":"https://github.com/hajoeun","avatarUrl":"https://avatars.githubusercontent.com/u/8841586?s=80&v=4","followers":335,"publicRepos":115,"location":"Seoul, Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
-  {"rank":271,"id":"MDQ6VXNlcjIxNzM3ODk=","login":"blurfx","name":"changhui lee","url":"https://github.com/blurfx","avatarUrl":"https://avatars.githubusercontent.com/u/2173789?s=80&v=4","followers":334,"publicRepos":91,"location":"South Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
-  {"rank":272,"id":"MDQ6VXNlcjEzMDM1NDk=","login":"theeluwin","name":"Jinseok Seol","url":"https://github.com/theeluwin","avatarUrl":"https://avatars.githubusercontent.com/u/1303549?s=80&v=4","followers":334,"publicRepos":60,"location":"South Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
+  {"rank":271,"id":"MDQ6VXNlcjEzMDM1NDk=","login":"theeluwin","name":"Jinseok Seol","url":"https://github.com/theeluwin","avatarUrl":"https://avatars.githubusercontent.com/u/1303549?s=80&v=4","followers":335,"publicRepos":60,"location":"South Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
+  {"rank":272,"id":"MDQ6VXNlcjIxNzM3ODk=","login":"blurfx","name":"changhui lee","url":"https://github.com/blurfx","avatarUrl":"https://avatars.githubusercontent.com/u/2173789?s=80&v=4","followers":334,"publicRepos":91,"location":"South Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":273,"id":"MDQ6VXNlcjE4MDg1MjM3","login":"novemberde","name":"Kyuhyun Byun(Bien)","url":"https://github.com/novemberde","avatarUrl":"https://avatars.githubusercontent.com/u/18085237?s=80&v=4","followers":332,"publicRepos":164,"location":"South Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":274,"id":"MDQ6VXNlcjQxNzg5NjMz","login":"gronxb","name":"Sungyu Kang","url":"https://github.com/gronxb","avatarUrl":"https://avatars.githubusercontent.com/u/41789633?s=80&v=4","followers":331,"publicRepos":89,"location":"Seoul, Republic of Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":275,"id":"MDQ6VXNlcjEyNTAwOTU=","login":"likejazz","name":"Sang Park","url":"https://github.com/likejazz","avatarUrl":"https://avatars.githubusercontent.com/u/1250095?s=80&v=4","followers":331,"publicRepos":32,"location":"Seoul","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjcxMTgxMDY=","login":"jeonggunlee","name":"Jeong-Gun Lee","url":"https://github.com/jeonggunlee","avatarUrl":"https://avatars.githubusercontent.com/u/7118106?s=80&v=4","followers":148,"publicRepos":301,"location":"Chuncheon, Gangwon, South Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":1000,"id":"MDQ6VXNlcjEyMjcx","login":"anarcher","name":"myoung-soo,shin","url":"https://github.com/anarcher","avatarUrl":"https://avatars.githubusercontent.com/u/12271?s=80&v=4","followers":148,"publicRepos":279,"location":"Seoul,Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "d4b755f362ddb02c",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "2cad8730b29fc5b4",
+"updatedAt": "2027-01-01T20:20:19.997Z",
 "verifiedOn": "2027-01-01",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T20:20:19.997Z"
 }

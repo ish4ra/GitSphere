@@ -880,7 +880,7 @@
 | 246 | [Eduardo Brown](https://github.com/ebrwn) <sub>&#64;ebrwn</sub> | **34** | 1 | <sub>Venezuela</sub> |
 | 247 | [Pastor Soto](https://github.com/sotoblanco) <sub>&#64;sotoblanco</sub> | **33** | 137 | <sub>Venezuela</sub> |
 | 248 | [Efrén Fuentes](https://github.com/efrenfuentes) <sub>&#64;efrenfuentes</sub> | **33** | 109 | <sub>Venezuela</sub> |
-| 249 | [Jean Rondón](https://github.com/jeandv) <sub>&#64;jeandv</sub> | **33** | 55 | <sub>Venezuela</sub> |
+| 249 | [Jean Rondón](https://github.com/jeandv) <sub>&#64;jeandv</sub> | **33** | 56 | <sub>Venezuela</sub> |
 | 250 | [David Delgado](https://github.com/davidadc) <sub>&#64;davidadc</sub> | **33** | 31 | <sub>Táchira, Venezuela.</sub> |
 
 </details>
@@ -1214,7 +1214,7 @@
 | 564 | [Francisco Orozco](https://github.com/frako23) <sub>&#64;frako23</sub> | **17** | 96 | <sub>Venezuela</sub> |
 | 565 | [Armando Rojas](https://github.com/rojasarmando) <sub>&#64;rojasarmando</sub> | **17** | 85 | <sub>Acarigua, Portuguesa, Venezuela.</sub> |
 | 566 | [Gabriel Baute](https://github.com/gabrielbaute) <sub>&#64;gabrielbaute</sub> | **17** | 71 | <sub>Venezuela</sub> |
-| 567 | [Daniel Silva](https://github.com/Dan178A) <sub>&#64;Dan178A</sub> | **17** | 54 | <sub>Caracas, Venezuela · Remote</sub> |
+| 567 | [Daniel Silva](https://github.com/Dan178A) <sub>&#64;Dan178A</sub> | **17** | 56 | <sub>Caracas, Venezuela · Remote</sub> |
 | 568 | [Brayan Durán](https://github.com/brayanduranvelasquez) <sub>&#64;brayanduranvelasquez</sub> | **17** | 46 | <sub>Venezuela</sub> |
 | 569 | [Luis Rosal](https://github.com/takove) <sub>&#64;takove</sub> | **17** | 42 | <sub>Venezuela</sub> |
 | 570 | [Rafael Romero](https://github.com/Rafajrg21) <sub>&#64;Rafajrg21</sub> | **17** | 40 | <sub>Zulia, Venezuela</sub> |

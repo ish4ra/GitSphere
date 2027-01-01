@@ -1514,21 +1514,21 @@
 | 662 | [Armando Monjane](https://github.com/armando-monjane) <sub>&#64;armando-monjane</sub> | **12** | 10 | 0 | 0 | 0 |
 | 663 | [Benny Ludacrys](https://github.com/BennyLudacrys) <sub>&#64;BennyLudacrys</sub> | **12** | 10 | 0 | 0 | 0 |
 | 664 | [Alves lemos Antonio](https://github.com/ALVES-art) <sub>&#64;ALVES-art</sub> | **12** | 10 | 0 | 0 | 0 |
-| 665 | [Aurélio Maxwell](https://github.com/aurelio2) <sub>&#64;aurelio2</sub> | **12** | 10 | 0 | 0 | 0 |
-| 666 | [Filipe Manuel](https://github.com/Filipe-ma) <sub>&#64;Filipe-ma</sub> | **12** | 10 | 0 | 0 | 0 |
-| 667 | [Gildo Eugenio](https://github.com/gildodev) <sub>&#64;gildodev</sub> | **12** | 10 | 0 | 0 | 0 |
-| 668 | [Ulpio Mussane](https://github.com/ulpioarmandomussane) <sub>&#64;ulpioarmandomussane</sub> | **12** | 10 | 0 | 0 | 0 |
-| 669 | [Carlos Ivan Mutabaqueiro](https://github.com/Carllosivan) <sub>&#64;Carllosivan</sub> | **12** | 9 | 0 | 0 | 0 |
-| 670 | [Ash.Code](https://github.com/ashcodeHx) <sub>&#64;ashcodeHx</sub> | **12** | 8 | 0 | 0 | 0 |
-| 671 | [ABUDO ABUCHIR](https://github.com/abudoabuchir4404-lgtm) <sub>&#64;abudoabuchir4404-lgtm</sub> | **12** | 8 | 0 | 0 | 0 |
-| 672 | [Manuel joao Fernando Dacunha](https://github.com/Dacunha99) <sub>&#64;Dacunha99</sub> | **12** | 8 | 0 | 0 | 0 |
-| 673 | [Imidio Matata Langa](https://github.com/Imidio) <sub>&#64;Imidio</sub> | **11** | 11 | 0 | 0 | 0 |
-| 674 | [Nélzio Sitoe](https://github.com/Nelzio) <sub>&#64;Nelzio</sub> | **11** | 10 | 0 | 0 | 0 |
-| 675 | [Imildo Sitoe](https://github.com/imildositoe) <sub>&#64;imildositoe</sub> | **11** | 10 | 0 | 0 | 0 |
-| 676 | [Dinmahomed Cassamo](https://github.com/dincassamo98) <sub>&#64;dincassamo98</sub> | **11** | 10 | 0 | 0 | 0 |
-| 677 | [Jorge Mulungo](https://github.com/JMulungo) <sub>&#64;JMulungo</sub> | **11** | 10 | 0 | 0 | 0 |
-| 678 | [Epifanio Chau](https://github.com/FanyChau) <sub>&#64;FanyChau</sub> | **11** | 9 | 0 | 0 | 0 |
-| 679 | [Fernando Caluma](https://github.com/fernandocaluma) <sub>&#64;fernandocaluma</sub> | **11** | 9 | 0 | 0 | 0 |
+| 665 | [Filipe Manuel](https://github.com/Filipe-ma) <sub>&#64;Filipe-ma</sub> | **12** | 10 | 0 | 0 | 0 |
+| 666 | [Gildo Eugenio](https://github.com/gildodev) <sub>&#64;gildodev</sub> | **12** | 10 | 0 | 0 | 0 |
+| 667 | [Ulpio Mussane](https://github.com/ulpioarmandomussane) <sub>&#64;ulpioarmandomussane</sub> | **12** | 10 | 0 | 0 | 0 |
+| 668 | [Carlos Ivan Mutabaqueiro](https://github.com/Carllosivan) <sub>&#64;Carllosivan</sub> | **12** | 9 | 0 | 0 | 0 |
+| 669 | [Ash.Code](https://github.com/ashcodeHx) <sub>&#64;ashcodeHx</sub> | **12** | 8 | 0 | 0 | 0 |
+| 670 | [ABUDO ABUCHIR](https://github.com/abudoabuchir4404-lgtm) <sub>&#64;abudoabuchir4404-lgtm</sub> | **12** | 8 | 0 | 0 | 0 |
+| 671 | [Manuel joao Fernando Dacunha](https://github.com/Dacunha99) <sub>&#64;Dacunha99</sub> | **12** | 8 | 0 | 0 | 0 |
+| 672 | [Imidio Matata Langa](https://github.com/Imidio) <sub>&#64;Imidio</sub> | **11** | 11 | 0 | 0 | 0 |
+| 673 | [Nélzio Sitoe](https://github.com/Nelzio) <sub>&#64;Nelzio</sub> | **11** | 10 | 0 | 0 | 0 |
+| 674 | [Imildo Sitoe](https://github.com/imildositoe) <sub>&#64;imildositoe</sub> | **11** | 10 | 0 | 0 | 0 |
+| 675 | [Dinmahomed Cassamo](https://github.com/dincassamo98) <sub>&#64;dincassamo98</sub> | **11** | 10 | 0 | 0 | 0 |
+| 676 | [Jorge Mulungo](https://github.com/JMulungo) <sub>&#64;JMulungo</sub> | **11** | 10 | 0 | 0 | 0 |
+| 677 | [Epifanio Chau](https://github.com/FanyChau) <sub>&#64;FanyChau</sub> | **11** | 9 | 0 | 0 | 0 |
+| 678 | [Fernando Caluma](https://github.com/fernandocaluma) <sub>&#64;fernandocaluma</sub> | **11** | 9 | 0 | 0 | 0 |
+| 679 | [Aurélio Maxwell](https://github.com/aurelio2) <sub>&#64;aurelio2</sub> | **11** | 9 | 0 | 0 | 0 |
 | 680 | [OM](https://github.com/clau-mz) <sub>&#64;clau-mz</sub> | **11** | 9 | 0 | 0 | 0 |
 | 681 | [Lazaro Mbaila](https://github.com/lmbaila) <sub>&#64;lmbaila</sub> | **11** | 9 | 0 | 0 | 0 |
 | 682 | [STcritic](https://github.com/STcritic) <sub>&#64;STcritic</sub> | **11** | 9 | 0 | 0 | 0 |

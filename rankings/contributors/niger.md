@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟢 526</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 231</sub> |
+| <a href="../niger.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟢 528</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 231</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>231</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>231</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NE.json">JSON</a>
 
 </div>
 
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis · 59 followers</sub></td>
+<td><a href="https://github.com/akaletekoffilevis"><img src="https://avatars.githubusercontent.com/u/194287490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akaletekoffilevis"><b>akaletekoffilevis</b></a><br><sub>&#64;akaletekoffilevis · 62 followers</sub></td>
 <td align="right"><b>2,410</b></td>
 <td align="right">2,170</td>
 <td align="right">133</td>
@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/kidasniger"><img src="https://avatars.githubusercontent.com/u/321551555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidasniger"><b>Aboubacar Sidik Moussa Garba</b></a><br><sub>&#64;kidasniger · 35 followers</sub></td>
+<td><a href="https://github.com/kidasniger"><img src="https://avatars.githubusercontent.com/u/321551555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidasniger"><b>Aboubacar Sidik Moussa Garba</b></a><br><sub>&#64;kidasniger · 36 followers</sub></td>
 <td align="right"><b>2,086</b></td>
 <td align="right">1,979</td>
 <td align="right">88</td>
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 5 followers</sub></td>
+<td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo · 6 followers</sub></td>
 <td align="right"><b>377</b></td>
 <td align="right">331</td>
 <td align="right">12</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/mohameddiallo-fullstack16"><img src="https://avatars.githubusercontent.com/u/182219410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameddiallo-fullstack16"><b>Ibrahim Aoudi Diallo Mahamadou</b></a><br><sub>&#64;mohameddiallo-fullstack16 · 2 followers</sub></td>
+<td><a href="https://github.com/mohameddiallo-fullstack16"><img src="https://avatars.githubusercontent.com/u/182219410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameddiallo-fullstack16"><b>Mahamadou Ibrahim Aoudi Diallo</b></a><br><sub>&#64;mohameddiallo-fullstack16 · 2 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -1125,8 +1125,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 526 of 526 discovered developers (0 awaiting measurement).
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
+- **Measured:** 526 of 528 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

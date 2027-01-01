@@ -966,21 +966,21 @@
 | 130 | [Menci](https://github.com/Menci) <sub>&#64;Menci</sub> | **2,430** | 1,631 | 758 | 18 | 7 |
 | 131 | [Ikaros](https://github.com/Ikaros-521) <sub>&#64;Ikaros-521</sub> | **2,405** | 2,335 | 2 | 0 | 5 |
 | 132 | [Ray](https://github.com/DotNetAge) <sub>&#64;DotNetAge</sub> | **2,402** | 2,368 | 4 | 0 | 0 |
-| 133 | [许杰友 Jieyou Xu (Joe)](https://github.com/jieyouxu) <sub>&#64;jieyouxu</sub> | **2,375** | 970 | 222 | 1,082 | 88 |
-| 134 | [Zongle Wang](https://github.com/Goooler) <sub>&#64;Goooler</sub> | **2,359** | 1,037 | 905 | 243 | 88 |
-| 135 | [UzJu](https://github.com/UzJu) <sub>&#64;UzJu</sub> | **2,333** | 2,274 | 21 | 0 | 4 |
-| 136 | [陈杨文](https://github.com/wenerme) <sub>&#64;wenerme</sub> | **2,303** | 2,164 | 92 | 1 | 16 |
-| 137 | [lsjwzh](https://github.com/lsjwzh) <sub>&#64;lsjwzh</sub> | **2,289** | 2,268 | 8 | 0 | 2 |
-| 138 | [Next Alone](https://github.com/NextAlone) <sub>&#64;NextAlone</sub> | **2,269** | 2,169 | 33 | 11 | 20 |
-| 139 | [Baoshuo](https://github.com/renbaoshuo) <sub>&#64;renbaoshuo</sub> | **2,266** | 1,867 | 113 | 253 | 9 |
-| 140 | [OrangeX4](https://github.com/OrangeX4) <sub>&#64;OrangeX4</sub> | **2,206** | 1,995 | 107 | 92 | 1 |
-| 141 | [灵茶山艾府 &#91;0x3F&#93;](https://github.com/EndlessCheng) <sub>&#64;EndlessCheng</sub> | **2,195** | 2,149 | 0 | 0 | 46 |
-| 142 | [CYJiang](https://github.com/googs1025) <sub>&#64;googs1025</sub> | **2,163** | 1,184 | 413 | 283 | 181 |
-| 143 | [Yukari Chiba](https://github.com/YukariChiba) <sub>&#64;YukariChiba</sub> | **2,155** | 1,377 | 661 | 80 | 6 |
-| 144 | [Ning Sun](https://github.com/sunng87) <sub>&#64;sunng87</sub> | **2,151** | 810 | 440 | 534 | 353 |
-| 145 | [Tao Wen](https://github.com/taowen) <sub>&#64;taowen</sub> | **2,145** | 1,945 | 13 | 0 | 107 |
-| 146 | [Jeffrey Su](https://github.com/JeffreySu) <sub>&#64;JeffreySu</sub> | **2,143** | 1,910 | 230 | 1 | 1 |
-| 147 | [Jintao Zhang](https://github.com/tao12345666333) <sub>&#64;tao12345666333</sub> | **2,101** | 929 | 509 | 485 | 161 |
+| 133 | [Jintao Zhang](https://github.com/tao12345666333) <sub>&#64;tao12345666333</sub> | **2,399** | 1,128 | 588 | 504 | 163 |
+| 134 | [许杰友 Jieyou Xu (Joe)](https://github.com/jieyouxu) <sub>&#64;jieyouxu</sub> | **2,375** | 970 | 222 | 1,082 | 88 |
+| 135 | [Zongle Wang](https://github.com/Goooler) <sub>&#64;Goooler</sub> | **2,359** | 1,037 | 905 | 243 | 88 |
+| 136 | [UzJu](https://github.com/UzJu) <sub>&#64;UzJu</sub> | **2,333** | 2,274 | 21 | 0 | 4 |
+| 137 | [陈杨文](https://github.com/wenerme) <sub>&#64;wenerme</sub> | **2,303** | 2,164 | 92 | 1 | 16 |
+| 138 | [lsjwzh](https://github.com/lsjwzh) <sub>&#64;lsjwzh</sub> | **2,289** | 2,268 | 8 | 0 | 2 |
+| 139 | [Next Alone](https://github.com/NextAlone) <sub>&#64;NextAlone</sub> | **2,269** | 2,169 | 33 | 11 | 20 |
+| 140 | [Baoshuo](https://github.com/renbaoshuo) <sub>&#64;renbaoshuo</sub> | **2,266** | 1,867 | 113 | 253 | 9 |
+| 141 | [OrangeX4](https://github.com/OrangeX4) <sub>&#64;OrangeX4</sub> | **2,206** | 1,995 | 107 | 92 | 1 |
+| 142 | [灵茶山艾府 &#91;0x3F&#93;](https://github.com/EndlessCheng) <sub>&#64;EndlessCheng</sub> | **2,195** | 2,149 | 0 | 0 | 46 |
+| 143 | [CYJiang](https://github.com/googs1025) <sub>&#64;googs1025</sub> | **2,163** | 1,184 | 413 | 283 | 181 |
+| 144 | [Yukari Chiba](https://github.com/YukariChiba) <sub>&#64;YukariChiba</sub> | **2,155** | 1,377 | 661 | 80 | 6 |
+| 145 | [Ning Sun](https://github.com/sunng87) <sub>&#64;sunng87</sub> | **2,151** | 810 | 440 | 534 | 353 |
+| 146 | [Tao Wen](https://github.com/taowen) <sub>&#64;taowen</sub> | **2,145** | 1,945 | 13 | 0 | 107 |
+| 147 | [Jeffrey Su](https://github.com/JeffreySu) <sub>&#64;JeffreySu</sub> | **2,143** | 1,910 | 230 | 1 | 1 |
 | 148 | [李宗英](https://github.com/lizongying) <sub>&#64;lizongying</sub> | **2,095** | 1,969 | 95 | 0 | 1 |
 | 149 | [二丫讲梵](https://github.com/eryajf) <sub>&#64;eryajf</sub> | **2,091** | 1,048 | 634 | 221 | 133 |
 | 150 | [jiangplus](https://github.com/jiangplus) <sub>&#64;jiangplus</sub> | **2,080** | 2,012 | 31 | 0 | 4 |
@@ -1071,7 +1071,7 @@
 | 235 | [nihui](https://github.com/nihui) <sub>&#64;nihui</sub> | **1,195** | 650 | 357 | 136 | 34 |
 | 236 | [Zhiwei Li](https://github.com/lzwjava) <sub>&#64;lzwjava</sub> | **1,194** | 1,110 | 37 | 0 | 6 |
 | 237 | [Hongcai Ren](https://github.com/RainbowMango) <sub>&#64;RainbowMango</sub> | **1,184** | 145 | 123 | 859 | 38 |
-| 238 | [Peijie Dong](https://github.com/pprp) <sub>&#64;pprp</sub> | **1,158** | 1,120 | 13 | 0 | 0 |
+| 238 | [Peijie Dong](https://github.com/pprp) <sub>&#64;pprp</sub> | **1,167** | 1,126 | 16 | 0 | 0 |
 | 239 | [martinadamsdev](https://github.com/martinadamsdev) <sub>&#64;martinadamsdev</sub> | **1,156** | 1,115 | 6 | 0 | 23 |
 | 240 | [zccrs](https://github.com/zccrs) <sub>&#64;zccrs</sub> | **1,142** | 364 | 72 | 662 | 11 |
 | 241 | [Amos Bird](https://github.com/amosbird) <sub>&#64;amosbird</sub> | **1,136** | 1,031 | 69 | 16 | 3 |
@@ -1284,11 +1284,11 @@
 | 440 | [Wenlu Wang](https://github.com/Kingwl) <sub>&#64;Kingwl</sub> | **294** | 241 | 26 | 3 | 11 |
 | 441 | [wuxianlin](https://github.com/wuxianlin) <sub>&#64;wuxianlin</sub> | **292** | 289 | 0 | 0 | 0 |
 | 442 | [pa](https://github.com/ActivePeter) <sub>&#64;ActivePeter</sub> | **292** | 123 | 125 | 14 | 12 |
-| 443 | [之梦](https://github.com/OXOYO) <sub>&#64;OXOYO</sub> | **289** | 277 | 0 | 0 | 1 |
-| 444 | [Ran Tao](https://github.com/taoran92) <sub>&#64;taoran92</sub> | **289** | 128 | 75 | 6 | 68 |
-| 445 | [ShaoBo Wan(無尘)](https://github.com/Tinywan) <sub>&#64;Tinywan</sub> | **288** | 199 | 22 | 1 | 2 |
-| 446 | [Eric&#95;Lian](https://github.com/ExerciseBook) <sub>&#64;ExerciseBook</sub> | **285** | 268 | 7 | 2 | 0 |
-| 447 | [大表哥](https://github.com/Aaaaash) <sub>&#64;Aaaaash</sub> | **283** | 245 | 27 | 0 | 0 |
+| 443 | [Ran Tao](https://github.com/taoran92) <sub>&#64;taoran92</sub> | **289** | 128 | 75 | 6 | 68 |
+| 444 | [ShaoBo Wan(無尘)](https://github.com/Tinywan) <sub>&#64;Tinywan</sub> | **288** | 199 | 22 | 1 | 2 |
+| 445 | [Eric&#95;Lian](https://github.com/ExerciseBook) <sub>&#64;ExerciseBook</sub> | **285** | 268 | 7 | 2 | 0 |
+| 446 | [大表哥](https://github.com/Aaaaash) <sub>&#64;Aaaaash</sub> | **283** | 245 | 27 | 0 | 0 |
+| 447 | [之梦](https://github.com/OXOYO) <sub>&#64;OXOYO</sub> | **282** | 270 | 0 | 0 | 1 |
 | 448 | [夜莺](https://github.com/killop) <sub>&#64;killop</sub> | **281** | 243 | 0 | 0 | 9 |
 | 449 | [言肆](https://github.com/sendya) <sub>&#64;sendya</sub> | **280** | 242 | 27 | 3 | 1 |
 | 450 | [moxiaoxi](https://github.com/mo-xiaoxi) <sub>&#64;mo-xiaoxi</sub> | **276** | 191 | 63 | 0 | 13 |

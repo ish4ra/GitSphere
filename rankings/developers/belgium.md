@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/RobinMalfait"><img src="https://avatars.githubusercontent.com/u/1834413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RobinMalfait"><b>Robin Malfait</b></a><br><sub>&#64;RobinMalfait</sub></td>
-<td align="right"><b>2,213</b></td>
+<td align="right"><b>2,214</b></td>
 <td align="right">69</td>
 <td><sub>Ghent, Belgium</sub></td>
 </tr>
@@ -976,8 +976,8 @@
 | 334 | [Joeri Hermans](https://github.com/JoeriHermans) <sub>&#64;JoeriHermans</sub> | **132** | 32 | <sub>Belgium</sub> |
 | 335 | [Adam Helinski](https://github.com/helins) <sub>&#64;helins</sub> | **130** | 58 | <sub>Brussels, Belgium</sub> |
 | 336 | [Frank Pepermans](https://github.com/frankpepermans) <sub>&#64;frankpepermans</sub> | **130** | 39 | <sub>Antwerp, Belgium</sub> |
-| 337 | [ElNiak](https://github.com/ElNiak) <sub>&#64;ElNiak</sub> | **129** | 94 | <sub>Belgium</sub> |
-| 338 | [Steve Degosserie](https://github.com/stiiifff) <sub>&#64;stiiifff</sub> | **129** | 84 | <sub>Belgium</sub> |
+| 337 | [Steve Degosserie](https://github.com/stiiifff) <sub>&#64;stiiifff</sub> | **129** | 84 | <sub>Belgium</sub> |
+| 338 | [ElNiak](https://github.com/ElNiak) <sub>&#64;ElNiak</sub> | **128** | 94 | <sub>Belgium</sub> |
 | 339 | [Konstantin](https://github.com/kkostov) <sub>&#64;kkostov</sub> | **128** | 68 | <sub>Belgium</sub> |
 | 340 | [Bruno Wernimont](https://github.com/brunow) <sub>&#64;brunow</sub> | **128** | 62 | <sub>Belgium</sub> |
 | 341 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **128** | 5 | <sub>Brussels</sub> |

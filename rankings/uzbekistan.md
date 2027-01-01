@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/aliml92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliml92/anor"><b>aliml92/anor</b></a><br><sub>Ecommerce app written in go and htmx</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">8</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/google-docs"><b>Davronov-Alimardon/google-docs</b></a><br><sub>A full-stack Google Docs clone with real-time collaboration, commenting, advanced text editing (Tiptap), and a template…</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/aliml92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliml92/anor"><b>aliml92/anor</b></a><br><sub>Ecommerce app written in go and htmx</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">8</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -744,7 +744,7 @@
 | PHP | 3 | ▉ | 402 | #41 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 1.0k | #23 <a href="https://github.com/Karimov-Akbar/sa-coop">Karimov-Akbar/sa-coop</a> |
-| Go | 2 | ▋ | 584 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
+| Go | 2 | ▋ | 585 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 317 | #38 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Dart | 2 | ▋ | 221 | #62 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | C# | 2 | ▋ | 160 | #92 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 78 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 98 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

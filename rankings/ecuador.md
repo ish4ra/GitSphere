@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/JosephASG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JosephASG/codrops-cinematic-scroll-animations"><b>JosephASG/codrops-cinematic-scroll-animations</b></a><br><sub>Cinematic 3D Scroll Experiences with GSAP</sub></td>
-<td align="right"><b>89</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>

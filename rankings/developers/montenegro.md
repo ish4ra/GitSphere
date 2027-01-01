@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/EndrII"><img src="https://avatars.githubusercontent.com/u/12465465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EndrII"><b>Andrei Yankovich</b></a><br><sub>&#64;EndrII</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">56</td>
+<td><sub>Bar Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/ivanderbu2"><img src="https://avatars.githubusercontent.com/u/2388543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanderbu2"><b>Ivan Radunovic</b></a><br><sub>&#64;ivanderbu2</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">41</td>
 <td><sub>Montenegro</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/EndrII"><img src="https://avatars.githubusercontent.com/u/12465465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EndrII"><b>Andrei Yankovich</b></a><br><sub>&#64;EndrII</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">56</td>
-<td><sub>Bar Montenegro</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -854,7 +854,7 @@
 | 220 | [Luka](https://github.com/lukasaranovic) <sub>&#64;lukasaranovic</sub> | **8** | 1 | <sub>Montenegro</sub> |
 | 221 | [Mirko](https://github.com/mirkojovanovic) <sub>&#64;mirkojovanovic</sub> | **8** | 1 | <sub>Montenegro</sub> |
 | 222 | [Tatjana Vučinić](https://github.com/tatjanavucinic) <sub>&#64;tatjanavucinic</sub> | **8** | 1 | <sub>Montenegro</sub> |
-| 223 | [Marko](https://github.com/Makogai) <sub>&#64;Makogai</sub> | **7** | 93 | <sub>Montenegro</sub> |
+| 223 | [Marko](https://github.com/Makogai) <sub>&#64;Makogai</sub> | **7** | 94 | <sub>Montenegro</sub> |
 | 224 | [KISELEV VASILII](https://github.com/neo37) <sub>&#64;neo37</sub> | **7** | 56 | <sub>Herceg Novi</sub> |
 | 225 | [Vladimir Semashkin](https://github.com/semashkinvg) <sub>&#64;semashkinvg</sub> | **7** | 56 | <sub>Montenegro</sub> |
 | 226 | [Radoman Milos](https://github.com/MilosFe) <sub>&#64;MilosFe</sub> | **7** | 39 | <sub>Montenegro</sub> |

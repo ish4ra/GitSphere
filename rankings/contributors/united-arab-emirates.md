@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/lak-is-law"><img src="https://avatars.githubusercontent.com/u/83716229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lak-is-law"><b>Lakshya Agarwal</b></a><br><sub>&#64;lak-is-law · 2 followers</sub></td>
-<td align="right"><b>7,256</b></td>
-<td align="right">6,166</td>
+<td align="right"><b>7,069</b></td>
+<td align="right">5,979</td>
 <td align="right">1,054</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1022,9 +1022,9 @@
 | 186 | [Andrian Budantsov](https://github.com/AndrianBdn) <sub>&#64;AndrianBdn</sub> | **436** | 351 | 33 | 35 | 4 |
 | 187 | [BIBIN PRATHAP](https://github.com/bibinprathap) <sub>&#64;bibinprathap</sub> | **434** | 281 | 67 | 4 | 1 |
 | 188 | [Mohamed Noordeen Alaudeen](https://github.com/nursnaaz) <sub>&#64;nursnaaz</sub> | **432** | 333 | 55 | 3 | 18 |
-| 189 | [Divyanshu Bhargava](https://github.com/divyanshub024) <sub>&#64;divyanshub024</sub> | **432** | 264 | 108 | 33 | 23 |
-| 190 | [Munawwar Firoz](https://github.com/Munawwar) <sub>&#64;Munawwar</sub> | **430** | 406 | 7 | 0 | 0 |
-| 191 | [Eslam Kamel](https://github.com/EslamKamel89) <sub>&#64;EslamKamel89</sub> | **430** | 347 | 0 | 0 | 0 |
+| 189 | [Munawwar Firoz](https://github.com/Munawwar) <sub>&#64;Munawwar</sub> | **430** | 406 | 7 | 0 | 0 |
+| 190 | [Eslam Kamel](https://github.com/EslamKamel89) <sub>&#64;EslamKamel89</sub> | **430** | 347 | 0 | 0 | 0 |
+| 191 | [Divyanshu Bhargava](https://github.com/divyanshub024) <sub>&#64;divyanshub024</sub> | **430** | 264 | 108 | 31 | 23 |
 | 192 | [Abrar](https://github.com/Saxsori) <sub>&#64;Saxsori</sub> | **429** | 206 | 14 | 2 | 204 |
 | 193 | [Ahmed Ali](https://github.com/Ahmed-Ali) <sub>&#64;Ahmed-Ali</sub> | **421** | 410 | 0 | 0 | 3 |
 | 194 | [Mohamed Saleem](https://github.com/mohsalsaleem) <sub>&#64;mohsalsaleem</sub> | **417** | 367 | 31 | 0 | 0 |
@@ -1122,13 +1122,13 @@
 | 278 | [Franz Diaz](https://github.com/francccisss) <sub>&#64;francccisss</sub> | **267** | 254 | 5 | 0 | 1 |
 | 279 | [Eduard Simonyan](https://github.com/Eduard20) <sub>&#64;Eduard20</sub> | **267** | 172 | 47 | 1 | 40 |
 | 280 | [Zeeshan Sultan](https://github.com/ZeeshanSultan) <sub>&#64;ZeeshanSultan</sub> | **267** | 121 | 104 | 0 | 3 |
-| 281 | [Agustin Mantaras](https://github.com/amantaras) <sub>&#64;amantaras</sub> | **263** | 253 | 3 | 0 | 0 |
-| 282 | [Aditya Shibu](https://github.com/adityashibu) <sub>&#64;adityashibu</sub> | **261** | 247 | 4 | 2 | 0 |
-| 283 | [Sivakumar Mahalingam](https://github.com/sivakumar-mahalingam) <sub>&#64;sivakumar-mahalingam</sub> | **260** | 99 | 69 | 14 | 61 |
-| 284 | [Ashwani Jha](https://github.com/ashwanijha04) <sub>&#64;ashwanijha04</sub> | **258** | 218 | 16 | 1 | 8 |
-| 285 | [Behnam Khorsandian](https://github.com/behnamkhorsandian) <sub>&#64;behnamkhorsandian</sub> | **257** | 242 | 11 | 0 | 0 |
-| 286 | [Hardik Mehta](https://github.com/hardw00t) <sub>&#64;hardw00t</sub> | **257** | 228 | 17 | 0 | 3 |
-| 287 | [Gold KingZ](https://github.com/oqyh) <sub>&#64;oqyh</sub> | **253** | 240 | 0 | 0 | 0 |
+| 281 | [Gold KingZ](https://github.com/oqyh) <sub>&#64;oqyh</sub> | **264** | 251 | 0 | 0 | 0 |
+| 282 | [Agustin Mantaras](https://github.com/amantaras) <sub>&#64;amantaras</sub> | **263** | 253 | 3 | 0 | 0 |
+| 283 | [Aditya Shibu](https://github.com/adityashibu) <sub>&#64;adityashibu</sub> | **261** | 247 | 4 | 2 | 0 |
+| 284 | [Sivakumar Mahalingam](https://github.com/sivakumar-mahalingam) <sub>&#64;sivakumar-mahalingam</sub> | **260** | 99 | 69 | 14 | 61 |
+| 285 | [Ashwani Jha](https://github.com/ashwanijha04) <sub>&#64;ashwanijha04</sub> | **258** | 218 | 16 | 1 | 8 |
+| 286 | [Behnam Khorsandian](https://github.com/behnamkhorsandian) <sub>&#64;behnamkhorsandian</sub> | **257** | 242 | 11 | 0 | 0 |
+| 287 | [Hardik Mehta](https://github.com/hardw00t) <sub>&#64;hardw00t</sub> | **257** | 228 | 17 | 0 | 3 |
 | 288 | [Moeid Saleem khan](https://github.com/moeidsaleem) <sub>&#64;moeidsaleem</sub> | **253** | 225 | 15 | 0 | 0 |
 | 289 | [Zain Raisan](https://github.com/zraisan) <sub>&#64;zraisan</sub> | **253** | 215 | 14 | 0 | 2 |
 | 290 | [Nabarun](https://github.com/nabaruns) <sub>&#64;nabaruns</sub> | **252** | 208 | 17 | 0 | 0 |

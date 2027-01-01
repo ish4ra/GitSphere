@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/dagmawibabi"><img src="https://avatars.githubusercontent.com/u/44819176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dagmawibabi"><b>Dagmawi Babi</b></a><br><sub>&#64;dagmawibabi</sub></td>
-<td align="right"><b>802</b></td>
+<td align="right"><b>803</b></td>
 <td align="right">152</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frectonz"><b>Fraol Lemecha</b></a><br><sub>&#64;frectonz</sub></td>
+<td align="right"><b>686</b></td>
+<td align="right">211</td>
+<td><sub>Ethiopia, Addis Abeba</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/TadesseAsrie"><img src="https://avatars.githubusercontent.com/u/223765537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TadesseAsrie"><b>Tadesse Asrie</b></a><br><sub>&#64;TadesseAsrie</sub></td>
 <td align="right"><b>686</b></td>
 <td align="right">48</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/frectonz"><img src="https://avatars.githubusercontent.com/u/53809656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frectonz"><b>Fraol Lemecha</b></a><br><sub>&#64;frectonz</sub></td>
-<td align="right"><b>685</b></td>
-<td align="right">211</td>
-<td><sub>Ethiopia, Addis Abeba</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

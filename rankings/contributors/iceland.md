@@ -988,20 +988,20 @@
 | 152 | [Ylse Anna de Vries](https://github.com/ylseanna) <sub>&#64;ylseanna</sub> | **379** | 324 | 16 | 0 | 39 |
 | 153 | [mitenko](https://github.com/mitenko) <sub>&#64;mitenko</sub> | **375** | 292 | 78 | 0 | 0 |
 | 154 | [Sævar](https://github.com/savargeir-byte) <sub>&#64;savargeir-byte</sub> | **371** | 310 | 50 | 0 | 3 |
-| 155 | [Hafsteinn Einarsson](https://github.com/Haffi112) <sub>&#64;Haffi112</sub> | **364** | 346 | 3 | 0 | 1 |
-| 156 | [Taranpreet26311](https://github.com/Taranpreet26311) <sub>&#64;Taranpreet26311</sub> | **363** | 320 | 26 | 14 | 2 |
-| 157 | [Kristinn Thor Sigurjonsson](https://github.com/kristinnthor) <sub>&#64;kristinnthor</sub> | **363** | 160 | 53 | 0 | 136 |
-| 158 | [Signý Kristín Sigurjónsdóttir](https://github.com/signyk) <sub>&#64;signyk</sub> | **360** | 225 | 118 | 1 | 12 |
-| 159 | [Aster](https://github.com/adaster98) <sub>&#64;adaster98</sub> | **351** | 328 | 6 | 0 | 5 |
-| 160 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **348** | 305 | 16 | 0 | 10 |
-| 161 | [Siggi Bjarnason](https://github.com/siggib007) <sub>&#64;siggib007</sub> | **347** | 340 | 1 | 0 | 2 |
-| 162 | [LaoSparrow](https://github.com/LaoSparrow) <sub>&#64;LaoSparrow</sub> | **346** | 332 | 2 | 8 | 2 |
-| 163 | [Friðrik Ásmundsson](https://github.com/fridrik01) <sub>&#64;fridrik01</sub> | **343** | 103 | 132 | 84 | 24 |
-| 164 | [Gunnþór Karl Rafnsson](https://github.com/gunnthor) <sub>&#64;gunnthor</sub> | **338** | 318 | 1 | 0 | 10 |
-| 165 | [Carla Garcia Pacheco](https://github.com/Carliaal) <sub>&#64;Carliaal</sub> | **336** | 208 | 41 | 3 | 76 |
-| 166 | [Mac Tilma](https://github.com/Machess) <sub>&#64;Machess</sub> | **334** | 324 | 0 | 0 | 0 |
-| 167 | [Gunnar Cortes](https://github.com/gnarr) <sub>&#64;gnarr</sub> | **330** | 214 | 105 | 2 | 4 |
-| 168 | [Nökkvi Reyr](https://github.com/nokkvireyr) <sub>&#64;nokkvireyr</sub> | **321** | 162 | 150 | 8 | 1 |
+| 155 | [Nökkvi Reyr](https://github.com/nokkvireyr) <sub>&#64;nokkvireyr</sub> | **365** | 181 | 174 | 9 | 1 |
+| 156 | [Hafsteinn Einarsson](https://github.com/Haffi112) <sub>&#64;Haffi112</sub> | **364** | 346 | 3 | 0 | 1 |
+| 157 | [Taranpreet26311](https://github.com/Taranpreet26311) <sub>&#64;Taranpreet26311</sub> | **363** | 320 | 26 | 14 | 2 |
+| 158 | [Kristinn Thor Sigurjonsson](https://github.com/kristinnthor) <sub>&#64;kristinnthor</sub> | **363** | 160 | 53 | 0 | 136 |
+| 159 | [Signý Kristín Sigurjónsdóttir](https://github.com/signyk) <sub>&#64;signyk</sub> | **360** | 225 | 118 | 1 | 12 |
+| 160 | [Aster](https://github.com/adaster98) <sub>&#64;adaster98</sub> | **351** | 328 | 6 | 0 | 5 |
+| 161 | [Magnús Smári Smárason](https://github.com/Magnussmari) <sub>&#64;Magnussmari</sub> | **348** | 305 | 16 | 0 | 10 |
+| 162 | [Siggi Bjarnason](https://github.com/siggib007) <sub>&#64;siggib007</sub> | **347** | 340 | 1 | 0 | 2 |
+| 163 | [LaoSparrow](https://github.com/LaoSparrow) <sub>&#64;LaoSparrow</sub> | **346** | 332 | 2 | 8 | 2 |
+| 164 | [Friðrik Ásmundsson](https://github.com/fridrik01) <sub>&#64;fridrik01</sub> | **343** | 103 | 132 | 84 | 24 |
+| 165 | [Gunnþór Karl Rafnsson](https://github.com/gunnthor) <sub>&#64;gunnthor</sub> | **338** | 318 | 1 | 0 | 10 |
+| 166 | [Carla Garcia Pacheco](https://github.com/Carliaal) <sub>&#64;Carliaal</sub> | **336** | 208 | 41 | 3 | 76 |
+| 167 | [Mac Tilma](https://github.com/Machess) <sub>&#64;Machess</sub> | **334** | 324 | 0 | 0 | 0 |
+| 168 | [Gunnar Cortes](https://github.com/gnarr) <sub>&#64;gnarr</sub> | **330** | 214 | 105 | 2 | 4 |
 | 169 | [Naga Chaitanya Varma](https://github.com/Chay2203) <sub>&#64;Chay2203</sub> | **310** | 297 | 2 | 0 | 0 |
 | 170 | [Marvin](https://github.com/Marvinjon) <sub>&#64;Marvinjon</sub> | **309** | 282 | 17 | 0 | 6 |
 | 171 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **308** | 187 | 82 | 5 | 33 |

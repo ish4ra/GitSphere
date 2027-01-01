@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>177</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;780 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>177</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;780 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
 
 </div>
 
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/codeamat"><img src="https://avatars.githubusercontent.com/u/72579783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeamat"><b>CodeAmaT</b></a><br><sub>&#64;codeamat</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">46</td>
+<td><sub>TAHITI - PAPEETE</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/loistal"><img src="https://avatars.githubusercontent.com/u/11039136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loistal"><b>Loïs Talagrand</b></a><br><sub>&#64;loistal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">43</td>
 <td><sub>French Polynesia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/codeamat"><img src="https://avatars.githubusercontent.com/u/72579783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeamat"><b>CodeAmaT</b></a><br><sub>&#64;codeamat</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">42</td>
-<td><sub>TAHITI - PAPEETE</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

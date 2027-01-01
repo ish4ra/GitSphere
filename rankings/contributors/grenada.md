@@ -1249,14 +1249,14 @@
 | 405 | [Fernando Fernández Aguiló](https://github.com/FernanDezlo92) <sub>&#64;FernanDezlo92</sub> | **15** | 11 | 4 | 0 | 0 |
 | 406 | [jsh.dev](https://github.com/Edixlk) <sub>&#64;Edixlk</sub> | **15** | 10 | 0 | 0 | 0 |
 | 407 | [Mario AV](https://github.com/mario-av) <sub>&#64;mario-av</sub> | **15** | 9 | 0 | 0 | 0 |
-| 408 | [Funcio](https://github.com/CaptainFuncio) <sub>&#64;CaptainFuncio</sub> | **14** | 13 | 0 | 0 | 0 |
-| 409 | [Alejandro Jordán Durán](https://github.com/SCR4T3) <sub>&#64;SCR4T3</sub> | **14** | 13 | 0 | 0 | 0 |
-| 410 | [David Salguero García](https://github.com/nebirous) <sub>&#64;nebirous</sub> | **14** | 13 | 0 | 0 | 0 |
-| 411 | [Angel Quesada](https://github.com/AngelQuesada) <sub>&#64;AngelQuesada</sub> | **14** | 13 | 0 | 0 | 0 |
-| 412 | [Antonio Luzon](https://github.com/luzonventura) <sub>&#64;luzonventura</sub> | **14** | 13 | 0 | 0 | 0 |
-| 413 | [David Gil Bautista](https://github.com/DavidBaug) <sub>&#64;DavidBaug</sub> | **14** | 11 | 0 | 0 | 0 |
-| 414 | [dpoulols](https://github.com/dpoulols) <sub>&#64;dpoulols</sub> | **14** | 11 | 0 | 0 | 0 |
-| 415 | [Fran Navarro](https://github.com/fnavales) <sub>&#64;fnavales</sub> | **14** | 8 | 5 | 0 | 0 |
+| 408 | [Fran Navarro](https://github.com/fnavales) <sub>&#64;fnavales</sub> | **15** | 8 | 6 | 0 | 0 |
+| 409 | [Funcio](https://github.com/CaptainFuncio) <sub>&#64;CaptainFuncio</sub> | **14** | 13 | 0 | 0 | 0 |
+| 410 | [Alejandro Jordán Durán](https://github.com/SCR4T3) <sub>&#64;SCR4T3</sub> | **14** | 13 | 0 | 0 | 0 |
+| 411 | [David Salguero García](https://github.com/nebirous) <sub>&#64;nebirous</sub> | **14** | 13 | 0 | 0 | 0 |
+| 412 | [Angel Quesada](https://github.com/AngelQuesada) <sub>&#64;AngelQuesada</sub> | **14** | 13 | 0 | 0 | 0 |
+| 413 | [Antonio Luzon](https://github.com/luzonventura) <sub>&#64;luzonventura</sub> | **14** | 13 | 0 | 0 | 0 |
+| 414 | [David Gil Bautista](https://github.com/DavidBaug) <sub>&#64;DavidBaug</sub> | **14** | 11 | 0 | 0 | 0 |
+| 415 | [dpoulols](https://github.com/dpoulols) <sub>&#64;dpoulols</sub> | **14** | 11 | 0 | 0 | 0 |
 | 416 | [Luis Gallego](https://github.com/luiisgallego) <sub>&#64;luiisgallego</sub> | **14** | 0 | 4 | 10 | 0 |
 | 417 | [Julián](https://github.com/jtorh) <sub>&#64;jtorh</sub> | **14** | 0 | 0 | 14 | 0 |
 | 418 | [David Pérez Tobarra](https://github.com/dpertob) <sub>&#64;dpertob</sub> | **13** | 12 | 0 | 0 | 0 |

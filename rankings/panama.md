@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/kurai021.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurai021/HANJI"><b>kurai021/HANJI</b></a><br><sub>A markdown desktop editor for people who love to write</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/List-of-modern-Quick-Look-extensions"><b>Oil3/List-of-modern-Quick-Look-extensions</b></a><br><sub>List of modern .appex-based Quick Look Previewer extensions compatible with macOS 15 Sequoia and beyond. No deprecated…</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">7</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/kurai021.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kurai021/HANJI"><b>kurai021/HANJI</b></a><br><sub>A markdown desktop editor with steroids powered by the web</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>

@@ -6,9 +6,9 @@
 "terms": {"count":127,"fingerprint":"127:135bd9f6"},
 "termIndex": 30,
 "specIndex": 0,
-"active": {"term":"Caracas","kind":"users","queue":[{"metric":[0,12207],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:35:26.134Z","stats":{"splits":13,"leaves":13,"pages":13}},
+"active": {"term":"Caracas","kind":"users","queue":[{"metric":[0,1525],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:35:26.134Z","stats":{"splits":16,"leaves":16,"pages":16}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":594,"pages":508,"accounts":19440},
+"stats": {"requests":600,"pages":511,"accounts":19440},
 "updatedAt": "2027-01-01T03:35:26.134Z"
 }

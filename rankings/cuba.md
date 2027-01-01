@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/gsirettito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsirettito/frp_bypass"><b>gsirettito/frp&#95;bypass</b></a><br><sub>FRP bypass links</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/gia-uh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gia-uh/auditorium"><b>gia-uh/auditorium</b></a><br><sub>An HTML+CSS+JS generator from pure Python code</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">15</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/gsirettito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsirettito/frp_bypass"><b>gsirettito/frp&#95;bypass</b></a><br><sub>FRP bypass links</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">15</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -736,7 +736,7 @@
 | Shell | 8 | ██▌ | 312 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
 | TypeScript | 7 | ██▏ | 200 | #22 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | Rust | 6 | █▉ | 603 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
-| No language detected | 6 | █▉ | 429 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
+| No language detected | 6 | █▉ | 431 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Dart | 6 | █▉ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
 | JavaScript | 6 | █▉ | 158 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
 | C++ | 5 | █▌ | 791 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |

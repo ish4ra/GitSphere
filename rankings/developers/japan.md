@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,383</b></td>
+<td align="right"><b>41,385</b></td>
 <td align="right">393</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/kevinzhow"><img src="https://avatars.githubusercontent.com/u/1156192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinzhow"><b>Kevin</b></a><br><sub>&#64;kevinzhow</sub></td>
-<td align="right"><b>3,923</b></td>
+<td align="right"><b>3,924</b></td>
 <td align="right">124</td>
 <td><sub>Koshigaya, Japan</sub></td>
 </tr>
@@ -936,10 +936,10 @@
 | 294 | [Yusuke Nakada](https://github.com/nuskey8) <sub>&#64;nuskey8</sub> | **601** | 105 | <sub>Japan</sub> |
 | 295 | [Kazu Yamamoto](https://github.com/kazu-yamamoto) <sub>&#64;kazu-yamamoto</sub> | **600** | 147 | <sub>Tokyo, JAPAN</sub> |
 | 296 | [Johan Euphrosine](https://github.com/proppy) <sub>&#64;proppy</sub> | **596** | 292 | <sub>Tokyo</sub> |
-| 297 | [huydx](https://github.com/huydx) <sub>&#64;huydx</sub> | **595** | 133 | <sub>Tokyo</sub> |
-| 298 | [Toast kid](https://github.com/toastkidjp) <sub>&#64;toastkidjp</sub> | **595** | 69 | <sub>Toride city, Japan</sub> |
-| 299 | [shaoanlu](https://github.com/shaoanlu) <sub>&#64;shaoanlu</sub> | **595** | 57 | <sub>Tokyo, Japan</sub> |
-| 300 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **594** | 138 | <sub>Tokyo, Japan</sub> |
+| 297 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **595** | 138 | <sub>Tokyo, Japan</sub> |
+| 298 | [huydx](https://github.com/huydx) <sub>&#64;huydx</sub> | **595** | 133 | <sub>Tokyo</sub> |
+| 299 | [Toast kid](https://github.com/toastkidjp) <sub>&#64;toastkidjp</sub> | **595** | 69 | <sub>Toride city, Japan</sub> |
+| 300 | [shaoanlu](https://github.com/shaoanlu) <sub>&#64;shaoanlu</sub> | **595** | 57 | <sub>Tokyo, Japan</sub> |
 | 301 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **593** | 254 | <sub>Kanagawa, Japan</sub> |
 | 302 | [mpyw](https://github.com/mpyw) <sub>&#64;mpyw</sub> | **587** | 111 | <sub>Osaka, Japan</sub> |
 | 303 | [Asahi](https://github.com/qingfeng) <sub>&#64;qingfeng</sub> | **586** | 71 | <sub>Japan, Okinawan</sub> |

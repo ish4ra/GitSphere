@@ -832,7 +832,7 @@
 | 198 | [Ruslan Vasiliev](https://github.com/ervasive) <sub>&#64;ervasive</sub> | **15** | 34 | <sub>Moldova</sub> |
 | 199 | [Dmitri Trubca](https://github.com/dimatrubca) <sub>&#64;dimatrubca</sub> | **15** | 29 | <sub>Chisinau, Moldova</sub> |
 | 200 | [NiceArti](https://github.com/NiceArti) <sub>&#64;NiceArti</sub> | **15** | 27 | <sub>Moldova</sub> |
-| 201 | [Andrei Chicu](https://github.com/andyp1xe1) <sub>&#64;andyp1xe1</sub> | **15** | 25 | <sub>Chisinau, Moldova</sub> |
+| 201 | [Andrei Chicu](https://github.com/andyp1xe1) <sub>&#64;andyp1xe1</sub> | **15** | 26 | <sub>Chisinau, Moldova</sub> |
 | 202 | [Sergiu](https://github.com/rmagnum2002) <sub>&#64;rmagnum2002</sub> | **15** | 25 | <sub>Moldova, Chisinau</sub> |
 | 203 | [Grigorii Duca](https://github.com/greg-md) <sub>&#64;greg-md</sub> | **15** | 20 | <sub>Moldova</sub> |
 | 204 | [Breahna David](https://github.com/BreahnaDavid) <sub>&#64;BreahnaDavid</sub> | **15** | 16 | <sub>Moldova, Chișinău</sub> |

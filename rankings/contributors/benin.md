@@ -1038,10 +1038,10 @@
 | 202 | [KAKPO GRATIEN](https://github.com/kagrat) <sub>&#64;kagrat</sub> | **173** | 170 | 0 | 0 | 0 |
 | 203 | [Denise DAMASSOH](https://github.com/desse20) <sub>&#64;desse20</sub> | **173** | 153 | 1 | 0 | 0 |
 | 204 | [Théophile Sèdonou DOUNON](https://github.com/SEDOD) <sub>&#64;SEDOD</sub> | **173** | 147 | 4 | 0 | 0 |
-| 205 | [Caleb KPOSSOU](https://github.com/Caleb20072) <sub>&#64;Caleb20072</sub> | **172** | 40 | 25 | 2 | 97 |
-| 206 | [Kabirou ALASSANE](https://github.com/BlakvGhost) <sub>&#64;BlakvGhost</sub> | **171** | 166 | 0 | 0 | 0 |
-| 207 | [Eze Victor](https://github.com/vv0283332-dotcom) <sub>&#64;vv0283332-dotcom</sub> | **171** | 161 | 0 | 0 | 0 |
-| 208 | [Sylas EHOUAN](https://github.com/Nel584) <sub>&#64;Nel584</sub> | **169** | 111 | 51 | 0 | 0 |
+| 205 | [Kabirou ALASSANE](https://github.com/BlakvGhost) <sub>&#64;BlakvGhost</sub> | **171** | 166 | 0 | 0 | 0 |
+| 206 | [Eze Victor](https://github.com/vv0283332-dotcom) <sub>&#64;vv0283332-dotcom</sub> | **171** | 161 | 0 | 0 | 0 |
+| 207 | [Sylas EHOUAN](https://github.com/Nel584) <sub>&#64;Nel584</sub> | **169** | 111 | 51 | 0 | 0 |
+| 208 | [Caleb KPOSSOU](https://github.com/Caleb20072) <sub>&#64;Caleb20072</sub> | **169** | 38 | 25 | 2 | 97 |
 | 209 | [Takiyulai Dramane](https://github.com/Takiyulai) <sub>&#64;Takiyulai</sub> | **168** | 161 | 0 | 0 | 0 |
 | 210 | [AMIDOU Cissé](https://github.com/tcisse) <sub>&#64;tcisse</sub> | **166** | 121 | 29 | 0 | 6 |
 | 211 | [Imdad Adenon](https://github.com/intrepide-IA) <sub>&#64;intrepide-IA</sub> | **164** | 163 | 0 | 0 | 0 |
@@ -1912,7 +1912,7 @@
 | 6 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **107** | #49 |
 | 7 | [Godwin Meshach Goma GBEWEZOUN](https://github.com/meschack) <sub>&#64;meschack</sub> | **103** | #61 |
 | 8 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **98** | #23 |
-| 9 | [Caleb KPOSSOU](https://github.com/Caleb20072) <sub>&#64;Caleb20072</sub> | **97** | #205 |
+| 9 | [Caleb KPOSSOU](https://github.com/Caleb20072) <sub>&#64;Caleb20072</sub> | **97** | #208 |
 | 10 | [Eboun-Oluwa G.](https://github.com/ebounoluwa) <sub>&#64;ebounoluwa</sub> | **91** | #59 |
 
 </details>

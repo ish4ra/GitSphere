@@ -787,7 +787,7 @@
 | 153 | [Alexander Vakrilov](https://github.com/vakrilov) <sub>&#64;vakrilov</sub> | **130** | 101 | <sub>Sofia, Bulgaria</sub> |
 | 154 | [Nikolay Tsenkov](https://github.com/nicroto) <sub>&#64;nicroto</sub> | **130** | 72 | <sub>Bulgaria</sub> |
 | 155 | [Andrey Stoev](https://github.com/andy489) <sub>&#64;andy489</sub> | **130** | 49 | <sub>Sofia, Bulgaria</sub> |
-| 156 | [Vladimir Enchev](https://github.com/enchev) <sub>&#64;enchev</sub> | **130** | 11 | <sub>Sofia, Bulgaria</sub> |
+| 156 | [Vladimir Enchev](https://github.com/enchev) <sub>&#64;enchev</sub> | **129** | 11 | <sub>Sofia, Bulgaria</sub> |
 | 157 | [Vladimir Georgiev](https://github.com/VladiGGeorgiev) <sub>&#64;VladiGGeorgiev</sub> | **128** | 31 | <sub>Sofia, Bulgaria</sub> |
 | 158 | [Stoycho Kyosev](https://github.com/stoychoX) <sub>&#64;stoychoX</sub> | **126** | 21 | <sub>Sofia, Bulgaria</sub> |
 | 159 | [Nikola Dimitroff](https://github.com/nikoladimitroff) <sub>&#64;nikoladimitroff</sub> | **124** | 40 | <sub>Sofia, Bulgaria</sub> |

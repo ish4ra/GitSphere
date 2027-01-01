@@ -1089,10 +1089,10 @@
 | 447 | [Gobona Fellah](https://github.com/Smol-Tok) <sub>&#64;Smol-Tok</sub> | **1** | 15 | <sub>BW, Gaborone</sub> |
 | 448 | [Michael Maposa](https://github.com/cse25-296) <sub>&#64;cse25-296</sub> | **1** | 14 | <sub>Botswana</sub> |
 | 449 | [Polite Masego Molatlhegi](https://github.com/molatlhegipolitemasego-cyber) <sub>&#64;molatlhegipolitemasego-cyber</sub> | **1** | 14 | <sub>Botswana</sub> |
-| 450 | [Kebapetse](https://github.com/Kebapetse) <sub>&#64;Kebapetse</sub> | **1** | 13 | <sub>Gaborone, Botswana</sub> |
-| 451 | [Kobamelo Johnson](https://github.com/kobamelo-johnson) <sub>&#64;kobamelo-johnson</sub> | **1** | 13 | <sub>Gaborone</sub> |
-| 452 | [AW3 CODES](https://github.com/Matlala99) <sub>&#64;Matlala99</sub> | **1** | 13 | <sub>Botswana</sub> |
-| 453 | [Trent Daka](https://github.com/trenttprescott) <sub>&#64;trenttprescott</sub> | **1** | 13 | <sub>Botswana</sub> |
+| 450 | [Trent Daka](https://github.com/trenttprescott) <sub>&#64;trenttprescott</sub> | **1** | 14 | <sub>Botswana</sub> |
+| 451 | [Kebapetse](https://github.com/Kebapetse) <sub>&#64;Kebapetse</sub> | **1** | 13 | <sub>Gaborone, Botswana</sub> |
+| 452 | [Kobamelo Johnson](https://github.com/kobamelo-johnson) <sub>&#64;kobamelo-johnson</sub> | **1** | 13 | <sub>Gaborone</sub> |
+| 453 | [AW3 CODES](https://github.com/Matlala99) <sub>&#64;Matlala99</sub> | **1** | 13 | <sub>Botswana</sub> |
 | 454 | [Batho](https://github.com/BNM-sun) <sub>&#64;BNM-sun</sub> | **1** | 12 | <sub>Gaborone,Botswana</sub> |
 | 455 | [Janki Mochampi](https://github.com/Janki-Mochampi) <sub>&#64;Janki-Mochampi</sub> | **1** | 12 | <sub>Botswana</sub> |
 | 456 | [Loeto Nkukubane](https://github.com/LordVaiider) <sub>&#64;LordVaiider</sub> | **1** | 11 | <sub>Gaborone,Botswana</sub> |

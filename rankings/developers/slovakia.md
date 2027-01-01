@@ -430,30 +430,30 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">152</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/alailsonko"><img src="https://avatars.githubusercontent.com/u/35277996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alailsonko"><b>Alailson</b></a><br><sub>&#64;alailsonko</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">67</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/PetoLau"><img src="https://avatars.githubusercontent.com/u/8727028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetoLau"><b>Peter Laurinec</b></a><br><sub>&#64;PetoLau</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">14</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><a href="https://github.com/jsarenik"><img src="https://avatars.githubusercontent.com/u/244565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsarenik"><b>Ján Sáreník</b></a><br><sub>&#64;jsarenik</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">152</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
 <td align="right">62</td>
 <td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro</sub></td>
 <td align="right"><b>124</b></td>
-<td align="right">69</td>
+<td align="right">71</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -903,15 +903,15 @@
 | 261 | [Vladimir Polukhin](https://github.com/vovanmozg) <sub>&#64;vovanmozg</sub> | **35** | 198 | <sub>Bratislava</sub> |
 | 262 | [Lubos Belak](https://github.com/httpstersk) <sub>&#64;httpstersk</sub> | **35** | 47 | <sub>Slovakia</sub> |
 | 263 | [Marian Boda](https://github.com/marianboda) <sub>&#64;marianboda</sub> | **35** | 42 | <sub>Bratislava, Slovakia</sub> |
-| 264 | [Andrej Badin](https://github.com/Andreyco) <sub>&#64;Andreyco</sub> | **35** | 36 | <sub>Slovakia</sub> |
-| 265 | [Jan Herich](https://github.com/janherich) <sub>&#64;janherich</sub> | **35** | 34 | <sub>Bratislava, Slovakia</sub> |
-| 266 | [Martin Hanzel](https://github.com/arthanzel) <sub>&#64;arthanzel</sub> | **35** | 29 | <sub>Bratislava</sub> |
-| 267 | [Vladimir Hrusovsky](https://github.com/wladimiiir) <sub>&#64;wladimiiir</sub> | **35** | 27 | <sub>Slovakia</sub> |
-| 268 | [Pavol Hluchý](https://github.com/Lopo) <sub>&#64;Lopo</sub> | **35** | 26 | <sub>Slovakia</sub> |
-| 269 | [Pavel Revak](https://github.com/pavelrevak) <sub>&#64;pavelrevak</sub> | **35** | 26 | <sub>Slovakia</sub> |
-| 270 | [ParrotDevel0per](https://github.com/ParrotDevel0per) <sub>&#64;ParrotDevel0per</sub> | **35** | 0 | <sub>Slovakia</sub> |
-| 271 | [Viktor Nagy](https://github.com/NagyVikt) <sub>&#64;NagyVikt</sub> | **34** | 392 | <sub>Slovakia</sub> |
-| 272 | [Mohamed Hassan](https://github.com/demmojo) <sub>&#64;demmojo</sub> | **34** | 40 | <sub>Bratislava, Slovakia</sub> |
+| 264 | [Jan Herich](https://github.com/janherich) <sub>&#64;janherich</sub> | **35** | 34 | <sub>Bratislava, Slovakia</sub> |
+| 265 | [Martin Hanzel](https://github.com/arthanzel) <sub>&#64;arthanzel</sub> | **35** | 29 | <sub>Bratislava</sub> |
+| 266 | [Vladimir Hrusovsky](https://github.com/wladimiiir) <sub>&#64;wladimiiir</sub> | **35** | 27 | <sub>Slovakia</sub> |
+| 267 | [Pavol Hluchý](https://github.com/Lopo) <sub>&#64;Lopo</sub> | **35** | 26 | <sub>Slovakia</sub> |
+| 268 | [Pavel Revak](https://github.com/pavelrevak) <sub>&#64;pavelrevak</sub> | **35** | 26 | <sub>Slovakia</sub> |
+| 269 | [ParrotDevel0per](https://github.com/ParrotDevel0per) <sub>&#64;ParrotDevel0per</sub> | **35** | 0 | <sub>Slovakia</sub> |
+| 270 | [Viktor Nagy](https://github.com/NagyVikt) <sub>&#64;NagyVikt</sub> | **34** | 392 | <sub>Slovakia</sub> |
+| 271 | [Mohamed Hassan](https://github.com/demmojo) <sub>&#64;demmojo</sub> | **34** | 40 | <sub>Bratislava, Slovakia</sub> |
+| 272 | [Andrej Badin](https://github.com/Andreyco) <sub>&#64;Andreyco</sub> | **34** | 36 | <sub>Slovakia</sub> |
 | 273 | [Peter Dulačka](https://github.com/rootpd) <sub>&#64;rootpd</sub> | **34** | 34 | <sub>Bratislava, Slovakia</sub> |
 | 274 | [Martin Bielik](https://github.com/madox2) <sub>&#64;madox2</sub> | **34** | 31 | <sub>Bratislava</sub> |
 | 275 | [Rado Ondáš](https://github.com/radoondas) <sub>&#64;radoondas</sub> | **34** | 24 | <sub>Slovakia</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 71 of 150 in round 1.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 74 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
