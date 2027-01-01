@@ -1210,9 +1210,9 @@
 | 560 | [Orlindo Saraiva](https://github.com/osaraiva) <sub>&#64;osaraiva</sub> | **5** | 15 | <sub>Mozambique</sub> |
 | 561 | [Hérico Mateus Gimo](https://github.com/hericogimo) <sub>&#64;hericogimo</sub> | **5** | 14 | <sub>Moçambique</sub> |
 | 562 | [Justino Carlos Chemane](https://github.com/justinochemane) <sub>&#64;justinochemane</sub> | **5** | 14 | <sub>Maputo-city</sub> |
-| 563 | [Fáder Azevedo](https://github.com/fader-azevedo) <sub>&#64;fader-azevedo</sub> | **5** | 13 | <sub>Maputo, Mozambique</sub> |
-| 564 | [Felix Marondo](https://github.com/marondo) <sub>&#64;marondo</sub> | **5** | 13 | <sub>Mozambique</sub> |
-| 565 | [Edson Mambo](https://github.com/Edson-Mambo) <sub>&#64;Edson-Mambo</sub> | **5** | 12 | <sub>Maputo, Mozambique</sub> |
+| 563 | [Edson Mambo](https://github.com/Edson-Mambo) <sub>&#64;Edson-Mambo</sub> | **5** | 13 | <sub>Maputo, Mozambique</sub> |
+| 564 | [Fáder Azevedo](https://github.com/fader-azevedo) <sub>&#64;fader-azevedo</sub> | **5** | 13 | <sub>Maputo, Mozambique</sub> |
+| 565 | [Felix Marondo](https://github.com/marondo) <sub>&#64;marondo</sub> | **5** | 13 | <sub>Mozambique</sub> |
 | 566 | [MozDevz Bot](https://github.com/moz2devz) <sub>&#64;moz2devz</sub> | **5** | 12 | <sub>Mozambique</sub> |
 | 567 | [Samuel M Ouana](https://github.com/SamuelOuana) <sub>&#64;SamuelOuana</sub> | **5** | 12 | <sub>Moçambique, Cidade de Maputo, B…</sub> |
 | 568 | [Victor Viageiro](https://github.com/viageiro97) <sub>&#64;viageiro97</sub> | **5** | 12 | <sub>Maputo, Mozambique</sub> |

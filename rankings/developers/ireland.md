@@ -1025,18 +1025,18 @@
 | 383 | [Fintan Halpenny](https://github.com/FintanH) <sub>&#64;FintanH</sub> | **106** | 129 | <sub>Dublin</sub> |
 | 384 | [Mick Cooney](https://github.com/kaybenleroll) <sub>&#64;kaybenleroll</sub> | **106** | 72 | <sub>Dublin, Ireland</sub> |
 | 385 | [Cristi Constantin](https://github.com/croqaz) <sub>&#64;croqaz</sub> | **106** | 67 | <sub>Ireland</sub> |
-| 386 | [Jibin K John](https://github.com/jibinkj-07) <sub>&#64;jibinkj-07</sub> | **106** | 17 | <sub>Limerick &#124; Ireland</sub> |
-| 387 | [Fortune Ndlovu](https://github.com/Fortune-Ndlovu) <sub>&#64;Fortune-Ndlovu</sub> | **105** | 167 | <sub>Ireland</sub> |
-| 388 | [Bill de hÓra](https://github.com/dehora) <sub>&#64;dehora</sub> | **105** | 56 | <sub>Dublin, Ireland</sub> |
-| 389 | [Artyom Zorin](https://github.com/ArtyomZorin) <sub>&#64;ArtyomZorin</sub> | **105** | 18 | <sub>Dublin, Ireland</sub> |
-| 390 | [WRF](https://github.com/globsecure) <sub>&#64;globsecure</sub> | **105** | 7 | <sub>Longford, Co. Longford, Ireland</sub> |
-| 391 | [Hosein Emrani](https://github.com/HoseinEmrani) <sub>&#64;HoseinEmrani</sub> | **105** | 4 | <sub>Dublin, Ireland</sub> |
-| 392 | [Lais Carvalho](https://github.com/laisbsc) <sub>&#64;laisbsc</sub> | **104** | 89 | <sub>Dublin, Ireland</sub> |
-| 393 | [Thomas Cullen](https://github.com/thomascullen) <sub>&#64;thomascullen</sub> | **104** | 59 | <sub>Ireland</sub> |
-| 394 | [Chris Hegarty](https://github.com/ChrisHegarty) <sub>&#64;ChrisHegarty</sub> | **104** | 58 | <sub>Dublin, Ireland</sub> |
-| 395 | [EROUI Abdelaziz](https://github.com/Eroui) <sub>&#64;Eroui</sub> | **104** | 45 | <sub>Dublin, Ireland</sub> |
+| 386 | [EROUI Abdelaziz](https://github.com/Eroui) <sub>&#64;Eroui</sub> | **106** | 45 | <sub>Dublin, Ireland</sub> |
+| 387 | [Jibin K John](https://github.com/jibinkj-07) <sub>&#64;jibinkj-07</sub> | **106** | 17 | <sub>Limerick &#124; Ireland</sub> |
+| 388 | [Hosein Emrani](https://github.com/HoseinEmrani) <sub>&#64;HoseinEmrani</sub> | **106** | 4 | <sub>Dublin, Ireland</sub> |
+| 389 | [Fortune Ndlovu](https://github.com/Fortune-Ndlovu) <sub>&#64;Fortune-Ndlovu</sub> | **105** | 167 | <sub>Ireland</sub> |
+| 390 | [Bill de hÓra](https://github.com/dehora) <sub>&#64;dehora</sub> | **105** | 56 | <sub>Dublin, Ireland</sub> |
+| 391 | [Artyom Zorin](https://github.com/ArtyomZorin) <sub>&#64;ArtyomZorin</sub> | **105** | 18 | <sub>Dublin, Ireland</sub> |
+| 392 | [WRF](https://github.com/globsecure) <sub>&#64;globsecure</sub> | **105** | 7 | <sub>Longford, Co. Longford, Ireland</sub> |
+| 393 | [Lais Carvalho](https://github.com/laisbsc) <sub>&#64;laisbsc</sub> | **104** | 89 | <sub>Dublin, Ireland</sub> |
+| 394 | [Thomas Cullen](https://github.com/thomascullen) <sub>&#64;thomascullen</sub> | **104** | 59 | <sub>Ireland</sub> |
+| 395 | [Chris Hegarty](https://github.com/ChrisHegarty) <sub>&#64;ChrisHegarty</sub> | **104** | 58 | <sub>Dublin, Ireland</sub> |
 | 396 | [Volodymyr B.](https://github.com/sakrist) <sub>&#64;sakrist</sub> | **104** | 45 | <sub>Dublin</sub> |
-| 397 | [Nisarg Gogate](https://github.com/nisarg0) <sub>&#64;nisarg0</sub> | **104** | 34 | <sub>Dublin</sub> |
+| 397 | [Nisarg Gogate](https://github.com/nisarg0) <sub>&#64;nisarg0</sub> | **104** | 36 | <sub>Dublin</sub> |
 | 398 | [Mark Deegan](https://github.com/markdeegan) <sub>&#64;markdeegan</sub> | **104** | 32 | <sub>Dublin</sub> |
 | 399 | [Alexey Alter-Pesotskiy](https://github.com/testableapple) <sub>&#64;testableapple</sub> | **104** | 24 | <sub>Ireland</sub> |
 | 400 | [Siddhant Sadangi](https://github.com/SiddhantSadangi) <sub>&#64;SiddhantSadangi</sub> | **103** | 47 | <sub>Dublin, Ireland</sub> |

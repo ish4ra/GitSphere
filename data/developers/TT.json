@@ -5,7 +5,7 @@
 "country": {"code":"TT","name":"Trinidad & Tobago","slug":"trinidad-tobago"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":858,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":858,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":46,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcxMjA0MzQ5","login":"Spartanlasergun","name":"Narendra Singh","url":"https://github.com/Spartanlasergun","avatarUrl":"https://avatars.githubusercontent.com/u/71204349?s=80&v=4","followers":1600,"publicRepos":11,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjM5ODU0NjQ=","login":"toniblyx","name":"Toni de la Fuente","url":"https://github.com/toniblyx","avatarUrl":"https://avatars.githubusercontent.com/u/3985464?s=80&v=4","followers":856,"publicRepos":56,"location":"GRX-SFO","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
@@ -24,7 +24,7 @@
   {"rank":15,"id":"MDQ6VXNlcjI0NDYxMTgy","login":"ArmstrongSubero","name":"Armstrong Subero","url":"https://github.com/ArmstrongSubero","avatarUrl":"https://avatars.githubusercontent.com/u/24461182?s=80&v=4","followers":83,"publicRepos":54,"location":"Moruga, Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":16,"id":"MDQ6VXNlcjg2ODk2Mg==","login":"etano","name":"Ethan Brown","url":"https://github.com/etano","avatarUrl":"https://avatars.githubusercontent.com/u/868962?s=80&v=4","followers":80,"publicRepos":79,"location":"SFO","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":17,"id":"MDQ6VXNlcjYxNzY1MTQ5","login":"hyusap","name":"Ayush Paul","url":"https://github.com/hyusap","avatarUrl":"https://avatars.githubusercontent.com/u/61765149?s=80&v=4","followers":78,"publicRepos":110,"location":"sfo, clt","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
-  {"rank":18,"id":"MDQ6VXNlcjY5MTIxOA==","login":"nagwww","name":"Nag Medida","url":"https://github.com/nagwww","avatarUrl":"https://avatars.githubusercontent.com/u/691218?s=80&v=4","followers":72,"publicRepos":50,"location":"SFO","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
+  {"rank":18,"id":"MDQ6VXNlcjY5MTIxOA==","login":"nagwww","name":"Nag Medida","url":"https://github.com/nagwww","avatarUrl":"https://avatars.githubusercontent.com/u/691218?s=80&v=4","followers":72,"publicRepos":50,"location":"SFO","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":19,"id":"MDQ6VXNlcjIwMDEzNDU=","login":"kyledef","name":"Kyle E DeFreitas","url":"https://github.com/kyledef","avatarUrl":"https://avatars.githubusercontent.com/u/2001345?s=80&v=4","followers":70,"publicRepos":38,"location":"Canda / Trinidad and Tobago / St Vincent and the Grenadines","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":20,"id":"MDQ6VXNlcjcwMTY4OQ==","login":"chrisdev","name":"Christopher Clarke","url":"https://github.com/chrisdev","avatarUrl":"https://avatars.githubusercontent.com/u/701689?s=80&v=4","followers":68,"publicRepos":94,"location":"Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":21,"id":"MDQ6VXNlcjM3Njc3Mjg=","login":"creativenull","name":"Arnold Chand","url":"https://github.com/creativenull","avatarUrl":"https://avatars.githubusercontent.com/u/3767728?s=80&v=4","followers":67,"publicRepos":74,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -866,8 +866,8 @@
   {"rank":857,"id":"U_kgDOCYVTOQ","login":"Zhorryuken","name":"Marc Boyce","url":"https://github.com/Zhorryuken","avatarUrl":"https://avatars.githubusercontent.com/u/159732537?s=80&v=4","followers":0,"publicRepos":0,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":858,"id":"MDQ6VXNlcjIwNDgwMDky","login":"zuriel06","name":"Philip Knights","url":"https://github.com/zuriel06","avatarUrl":"https://avatars.githubusercontent.com/u/20480092?s=80&v=4","followers":0,"publicRepos":0,"location":"Port-Of-Spain,Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "0498e455732858f3",
-"updatedAt": "2027-01-01T21:03:28.098Z",
+"contentHash": "eae329cfee7ce633",
+"updatedAt": "2027-01-01T23:25:10.375Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T21:03:28.098Z"
+"generatedAt": "2027-01-01T23:25:10.375Z"
 }

@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/SleekZ"><img src="https://avatars.githubusercontent.com/u/40346672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SleekZ"><b>SleekZ</b></a><br><sub>&#64;SleekZ · 31 followers</sub></td>
+<td><a href="https://github.com/SleekZ"><img src="https://avatars.githubusercontent.com/u/40346672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SleekZ"><b>SleekZ</b></a><br><sub>&#64;SleekZ · 30 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">5</td>
 <td align="right">10</td>

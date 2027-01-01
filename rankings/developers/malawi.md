@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/lapfoxtrax"><img src="https://avatars.githubusercontent.com/u/203366154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapfoxtrax"><b>⦻ 𝐉𝐔𝐃𝐀𝐒 𝐕𝐀𝐋 ⦻</b></a><br><sub>&#64;lapfoxtrax</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">2</td>
 <td><sub>Sinyala • #1 Evan lover&lt;33</sub></td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/darlingson"><img src="https://avatars.githubusercontent.com/u/62630338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlingson"><b>Darlingson Makuwila</b></a><br><sub>&#64;darlingson</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td><sub>Chilomoni, Blantyre</sub></td>
 </tr>
 <tr>

@@ -1284,12 +1284,12 @@
 | 440 | [Sigmar Stefansson](https://github.com/sigmarkarl) <sub>&#64;sigmarkarl</sub> | **58** | 46 | 3 | 0 | 0 |
 | 441 | [Mathias Bachmann](https://github.com/codebeauty) <sub>&#64;codebeauty</sub> | **57** | 54 | 0 | 0 | 1 |
 | 442 | [Mozeloper](https://github.com/Mozeloper) <sub>&#64;Mozeloper</sub> | **57** | 40 | 4 | 0 | 0 |
-| 443 | [Darknet](https://github.com/darknetehf) <sub>&#64;darknetehf</sub> | **56** | 49 | 0 | 0 | 3 |
-| 444 | [Kristján O. Ragnarsson](https://github.com/Kristjan-O-Ragnarsson) <sub>&#64;Kristjan-O-Ragnarsson</sub> | **56** | 46 | 1 | 0 | 1 |
-| 445 | [ksora](https://github.com/ksora94) <sub>&#64;ksora94</sub> | **56** | 40 | 10 | 0 | 0 |
-| 446 | [rdcl735](https://github.com/rdcl735) <sub>&#64;rdcl735</sub> | **56** | 28 | 0 | 0 | 0 |
-| 447 | [EdaDyck](https://github.com/EdaDyckATpmDOTme) <sub>&#64;EdaDyckATpmDOTme</sub> | **56** | 23 | 0 | 0 | 0 |
-| 448 | [Anders Claesson](https://github.com/akc) <sub>&#64;akc</sub> | **55** | 55 | 0 | 0 | 0 |
+| 443 | [Anders Claesson](https://github.com/akc) <sub>&#64;akc</sub> | **56** | 56 | 0 | 0 | 0 |
+| 444 | [Darknet](https://github.com/darknetehf) <sub>&#64;darknetehf</sub> | **56** | 49 | 0 | 0 | 3 |
+| 445 | [Kristján O. Ragnarsson](https://github.com/Kristjan-O-Ragnarsson) <sub>&#64;Kristjan-O-Ragnarsson</sub> | **56** | 46 | 1 | 0 | 1 |
+| 446 | [ksora](https://github.com/ksora94) <sub>&#64;ksora94</sub> | **56** | 40 | 10 | 0 | 0 |
+| 447 | [rdcl735](https://github.com/rdcl735) <sub>&#64;rdcl735</sub> | **56** | 28 | 0 | 0 | 0 |
+| 448 | [EdaDyck](https://github.com/EdaDyckATpmDOTme) <sub>&#64;EdaDyckATpmDOTme</sub> | **56** | 23 | 0 | 0 | 0 |
 | 449 | [Haukur](https://github.com/haukurh) <sub>&#64;haukurh</sub> | **55** | 55 | 0 | 0 | 0 |
 | 450 | [Rene Sauve](https://github.com/Renesauve) <sub>&#64;Renesauve</sub> | **55** | 50 | 0 | 0 | 0 |
 | 451 | [Þórgnýr Thoroddsen](https://github.com/thorgnyr) <sub>&#64;thorgnyr</sub> | **54** | 52 | 0 | 0 | 1 |

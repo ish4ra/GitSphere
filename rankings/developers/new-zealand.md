@@ -933,14 +933,14 @@
 | 291 | [Shaun Lawrie](https://github.com/ShaunLawrie) <sub>&#64;ShaunLawrie</sub> | **109** | 48 | <sub>New Zealand</sub> |
 | 292 | [Jan Larres](https://github.com/janlarres) <sub>&#64;janlarres</sub> | **108** | 35 | <sub>New Zealand</sub> |
 | 293 | [Tom Clark](https://github.com/tclark) <sub>&#64;tclark</sub> | **108** | 23 | <sub>Dunedin, New Zealand</sub> |
-| 294 | [Walter Lim](https://github.com/waltzaround) <sub>&#64;waltzaround</sub> | **107** | 90 | <sub>Auckland, New Zealand</sub> |
-| 295 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
-| 296 | [Eugene Oskin](https://github.com/EvgeneOskin) <sub>&#64;EvgeneOskin</sub> | **106** | 144 | <sub>Auckland, New Zealand</sub> |
-| 297 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **106** | 129 | <sub>Auckland</sub> |
-| 298 | [Phillip Haydon](https://github.com/phillip-haydon) <sub>&#64;phillip-haydon</sub> | **106** | 73 | <sub>New Zealand</sub> |
-| 299 | [Matthew Holloway](https://github.com/holloway) <sub>&#64;holloway</sub> | **106** | 41 | <sub>Wellington, New Zealand</sub> |
-| 300 | [Andrew McRae](https://github.com/fesh0r) <sub>&#64;fesh0r</sub> | **106** | 30 | <sub>New Zealand</sub> |
-| 301 | [Phenomite](https://github.com/Phenomite) <sub>&#64;Phenomite</sub> | **106** | 23 | <sub>New Zealand</sub> |
+| 294 | [Eugene Oskin](https://github.com/EvgeneOskin) <sub>&#64;EvgeneOskin</sub> | **107** | 144 | <sub>Auckland, New Zealand</sub> |
+| 295 | [Walter Lim](https://github.com/waltzaround) <sub>&#64;waltzaround</sub> | **107** | 90 | <sub>Auckland, New Zealand</sub> |
+| 296 | [Matthew Holloway](https://github.com/holloway) <sub>&#64;holloway</sub> | **107** | 41 | <sub>Wellington, New Zealand</sub> |
+| 297 | [Kyle Martin](https://github.com/js-kyle) <sub>&#64;js-kyle</sub> | **107** | 29 | <sub>Wellington, New Zealand</sub> |
+| 298 | [Phenomite](https://github.com/Phenomite) <sub>&#64;Phenomite</sub> | **107** | 23 | <sub>New Zealand</sub> |
+| 299 | [Amir Laher](https://github.com/laher) <sub>&#64;laher</sub> | **106** | 129 | <sub>Auckland</sub> |
+| 300 | [Phillip Haydon](https://github.com/phillip-haydon) <sub>&#64;phillip-haydon</sub> | **106** | 73 | <sub>New Zealand</sub> |
+| 301 | [Andrew McRae](https://github.com/fesh0r) <sub>&#64;fesh0r</sub> | **106** | 30 | <sub>New Zealand</sub> |
 | 302 | [Tonny](https://github.com/tonnylitao) <sub>&#64;tonnylitao</sub> | **106** | 17 | <sub>Auckland NZ</sub> |
 | 303 | [Geoff Lankow](https://github.com/darktrojan) <sub>&#64;darktrojan</sub> | **105** | 46 | <sub>Auckland, New Zealand</sub> |
 | 304 | [Tom Kelly](https://github.com/TomKellyGenetics) <sub>&#64;TomKellyGenetics</sub> | **104** | 140 | <sub>Otago, New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

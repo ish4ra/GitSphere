@@ -737,8 +737,8 @@
 | 103 | [Iztok Fister Jr.](https://github.com/firefly-cpp) <sub>&#64;firefly-cpp</sub> | **65** | 84 | <sub>Slovenia</sub> |
 | 104 | [Zhivko Stoimchev](https://github.com/zstoimchev) <sub>&#64;zstoimchev</sub> | **65** | 55 | <sub>Koper, Slovenia</sub> |
 | 105 | [Uroš Trstenjak](https://github.com/trco) <sub>&#64;trco</sub> | **65** | 37 | <sub>Kidričevo, Slovenia</sub> |
-| 106 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
-| 107 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **64** | 31 | <sub>Slovenia</sub> |
+| 106 | [Sebastjan Trepca](https://github.com/trepca) <sub>&#64;trepca</sub> | **65** | 31 | <sub>Slovenia</sub> |
+| 107 | [Aurora Poppyseed](https://github.com/poppyseedDev) <sub>&#64;poppyseedDev</sub> | **64** | 122 | <sub>SubWork, Bled, Slovenia</sub> |
 | 108 | [Denis Arh](https://github.com/darh) <sub>&#64;darh</sub> | **64** | 23 | <sub>Slovenia</sub> |
 | 109 | [Anže Jenšterle](https://github.com/craftbyte) <sub>&#64;craftbyte</sub> | **63** | 58 | <sub>Novo mesto, Slovenia</sub> |
 | 110 | [Ajasja Ljubetič](https://github.com/ajasja) <sub>&#64;ajasja</sub> | **63** | 0 | <sub>Ljubljana</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,246 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 179 of 220 in round 1.
+- Organizations are excluded. 2,249 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 182 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

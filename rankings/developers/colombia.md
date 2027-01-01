@@ -940,10 +940,10 @@
 | 298 | [Carlos Marrugo](https://github.com/Carlos-Marrugo) <sub>&#64;Carlos-Marrugo</sub> | **103** | 103 | <sub>Colombia, Cartagena</sub> |
 | 299 | [Armando Ríos Gallego](https://github.com/armando555) <sub>&#64;armando555</sub> | **103** | 35 | <sub>Medellín, CO</sub> |
 | 300 | [Douglas Fugazi](https://github.com/fugazi) <sub>&#64;fugazi</sub> | **103** | 20 | <sub>Medellin, Colombia</sub> |
-| 301 | [Sebastian Rojo](https://github.com/arpagon) <sub>&#64;arpagon</sub> | **102** | 93 | <sub>medellin, colombia</sub> |
-| 302 | [Cristian Gómez](https://github.com/go-cristian) <sub>&#64;go-cristian</sub> | **102** | 78 | <sub>Medellin</sub> |
-| 303 | [Camesenin](https://github.com/camesenin) <sub>&#64;camesenin</sub> | **102** | 22 | <sub>Colombia</sub> |
-| 304 | [Darwin Ovalle](https://github.com/darwinovalle) <sub>&#64;darwinovalle</sub> | **102** | 6 | <sub>Bogota, Colombia</sub> |
+| 301 | [Darwin Ovalle](https://github.com/darwinovalle) <sub>&#64;darwinovalle</sub> | **103** | 6 | <sub>Bogota, Colombia</sub> |
+| 302 | [Sebastian Rojo](https://github.com/arpagon) <sub>&#64;arpagon</sub> | **102** | 93 | <sub>medellin, colombia</sub> |
+| 303 | [Cristian Gómez](https://github.com/go-cristian) <sub>&#64;go-cristian</sub> | **102** | 78 | <sub>Medellin</sub> |
+| 304 | [Camesenin](https://github.com/camesenin) <sub>&#64;camesenin</sub> | **102** | 22 | <sub>Colombia</sub> |
 | 305 | [Kevin Hernández](https://github.com/kevteg) <sub>&#64;kevteg</sub> | **101** | 56 | <sub>Medellin</sub> |
 | 306 | [Moisés Cantillo](https://github.com/moicanbas) <sub>&#64;moicanbas</sub> | **101** | 35 | <sub>Barranquilla</sub> |
 | 307 | [David Arias Fuentes](https://github.com/david4tech) <sub>&#64;david4tech</sub> | **101** | 17 | <sub>Medellín</sub> |
@@ -990,7 +990,7 @@
 | 348 | [Cesar Valencia Aguilar](https://github.com/cvalencia1991) <sub>&#64;cvalencia1991</sub> | **90** | 80 | <sub>Cali,Colombia</sub> |
 | 349 | [Fernando Visbal](https://github.com/ferch5003) <sub>&#64;ferch5003</sub> | **90** | 57 | <sub>Barranquilla, Colombia</sub> |
 | 350 | [Andrés Bedoya (SrHart)](https://github.com/Angelfire) <sub>&#64;Angelfire</sub> | **89** | 113 | <sub>Medellín, Colombia</sub> |
-| 351 | [Erifranck Nuñez](https://github.com/erifranck) <sub>&#64;erifranck</sub> | **89** | 85 | <sub>Bogota Colombia</sub> |
+| 351 | [Erifranck Nuñez](https://github.com/erifranck) <sub>&#64;erifranck</sub> | **89** | 84 | <sub>Bogota Colombia</sub> |
 | 352 | [Sergio Estrella](https://github.com/Djkde01) <sub>&#64;Djkde01</sub> | **89** | 75 | <sub>Pereira, Colombia</sub> |
 | 353 | [Mawfyy](https://github.com/Mawfyy) <sub>&#64;Mawfyy</sub> | **89** | 32 | <sub>Colombia</sub> |
 | 354 | [Unidad de Ciencia de Datos](https://github.com/ucd-dnp) <sub>&#64;ucd-dnp</sub> | **89** | 9 | <sub>Bogotá, Colombia</sub> |

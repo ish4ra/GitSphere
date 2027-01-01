@@ -1522,7 +1522,7 @@
 | 864 | [MartinDev](https://github.com/MartinpcDev) <sub>&#64;MartinpcDev</sub> | **12** | 71 | <sub>Peru</sub> |
 | 865 | [Luis Felipe](https://github.com/luisfelipe18) <sub>&#64;luisfelipe18</sub> | **12** | 69 | <sub>Peru</sub> |
 | 866 | [Emerson Asto](https://github.com/eastor112) <sub>&#64;eastor112</sub> | **12** | 66 | <sub>Peru</sub> |
-| 867 | [Miguel Ochoa](https://github.com/miguel8arivera) <sub>&#64;miguel8arivera</sub> | **12** | 62 | <sub>Peru</sub> |
+| 867 | [Miguel Ochoa](https://github.com/miguel8arivera) <sub>&#64;miguel8arivera</sub> | **12** | 63 | <sub>Peru</sub> |
 | 868 | [Roberto Pineda](https://github.com/rpinedaec83) <sub>&#64;rpinedaec83</sub> | **12** | 62 | <sub>Lima, Peru</sub> |
 | 869 | [Roseny Quintanilla](https://github.com/Rogocita) <sub>&#64;Rogocita</sub> | **12** | 54 | <sub>Peru</sub> |
 | 870 | [Juan Cotera](https://github.com/juancotera) <sub>&#64;juancotera</sub> | **12** | 53 | <sub>Peru</sub> |

@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/gavinsimpson"><img src="https://avatars.githubusercontent.com/u/514696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavinsimpson"><b>Gavin Simpson</b></a><br><sub>&#64;gavinsimpson</sub></td>
-<td align="right"><b>575</b></td>
+<td align="right"><b>574</b></td>
 <td align="right">249</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -1020,14 +1020,14 @@
 | 378 | [Jakob Truelsen](https://github.com/antialize) <sub>&#64;antialize</sub> | **107** | 30 | <sub>Denmark</sub> |
 | 379 | [Rune Mehlsen](https://github.com/runem) <sub>&#64;runem</sub> | **107** | 5 | <sub>Denmark</sub> |
 | 380 | [Mirza Kapetanovic](https://github.com/kapetan) <sub>&#64;kapetan</sub> | **106** | 103 | <sub>Copenhagen</sub> |
-| 381 | [Christian Kongsgaard](https://github.com/ocni-dtu) <sub>&#64;ocni-dtu</sub> | **106** | 36 | <sub>Copenhagen</sub> |
-| 382 | [Filipe G. Vieira](https://github.com/fgvieira) <sub>&#64;fgvieira</sub> | **106** | 25 | <sub>Copenhagen</sub> |
-| 383 | [Nico Lang](https://github.com/langnico) <sub>&#64;langnico</sub> | **106** | 14 | <sub>Copenhagen</sub> |
-| 384 | [Henrik Bulskov](https://github.com/bulskov) <sub>&#64;bulskov</sub> | **106** | 10 | <sub>Roskilde</sub> |
-| 385 | [Ole Gammelgaard Poulsen](https://github.com/olegam) <sub>&#64;olegam</sub> | **106** | 9 | <sub>Copenhagen</sub> |
-| 386 | [Anders Kristian Børjesson](https://github.com/andersbor) <sub>&#64;andersbor</sub> | **105** | 516 | <sub>Maglegårdsvej 2, Roskilde, Denm…</sub> |
-| 387 | [Claus Ekstrøm](https://github.com/ekstroem) <sub>&#64;ekstroem</sub> | **105** | 67 | <sub>Copenhagen, Denmark</sub> |
-| 388 | [Derguene](https://github.com/DerXter) <sub>&#64;DerXter</sub> | **105** | 41 | <sub>Copenhagen, Denmark</sub> |
+| 381 | [Derguene](https://github.com/DerXter) <sub>&#64;DerXter</sub> | **106** | 41 | <sub>Copenhagen, Denmark</sub> |
+| 382 | [Christian Kongsgaard](https://github.com/ocni-dtu) <sub>&#64;ocni-dtu</sub> | **106** | 36 | <sub>Copenhagen</sub> |
+| 383 | [Filipe G. Vieira](https://github.com/fgvieira) <sub>&#64;fgvieira</sub> | **106** | 25 | <sub>Copenhagen</sub> |
+| 384 | [Nico Lang](https://github.com/langnico) <sub>&#64;langnico</sub> | **106** | 14 | <sub>Copenhagen</sub> |
+| 385 | [Henrik Bulskov](https://github.com/bulskov) <sub>&#64;bulskov</sub> | **106** | 10 | <sub>Roskilde</sub> |
+| 386 | [Ole Gammelgaard Poulsen](https://github.com/olegam) <sub>&#64;olegam</sub> | **106** | 9 | <sub>Copenhagen</sub> |
+| 387 | [Anders Kristian Børjesson](https://github.com/andersbor) <sub>&#64;andersbor</sub> | **105** | 516 | <sub>Maglegårdsvej 2, Roskilde, Denm…</sub> |
+| 388 | [Claus Ekstrøm](https://github.com/ekstroem) <sub>&#64;ekstroem</sub> | **105** | 67 | <sub>Copenhagen, Denmark</sub> |
 | 389 | [Leon Eyrich Jessen](https://github.com/leonjessen) <sub>&#64;leonjessen</sub> | **105** | 10 | <sub>Copenhagen, Denmark</sub> |
 | 390 | [Blockchain Help](https://github.com/blockchainhelp) <sub>&#64;blockchainhelp</sub> | **104** | 134 | <sub>Denmark</sub> |
 | 391 | [Michael Krabbe Borregaard](https://github.com/mkborregaard) <sub>&#64;mkborregaard</sub> | **104** | 79 | <sub>Copenhagen, Denmark</sub> |

@@ -961,9 +961,9 @@
 | 125 | [Alanis](https://github.com/allanice001) <sub>&#64;allanice001</sub> | **1,382** | 799 | 519 | 36 | 18 |
 | 126 | [Utpal Mishra](https://github.com/Utpal-Mishra) <sub>&#64;Utpal-Mishra</sub> | **1,378** | 1,094 | 272 | 0 | 3 |
 | 127 | [Victor Martin](https://github.com/vmleon) <sub>&#64;vmleon</sub> | **1,370** | 1,350 | 3 | 0 | 0 |
-| 128 | [Gordon Murray](https://github.com/gordonmurray) <sub>&#64;gordonmurray</sub> | **1,355** | 700 | 384 | 4 | 250 |
-| 129 | [Aaron Clauson](https://github.com/sipsorcery) <sub>&#64;sipsorcery</sub> | **1,353** | 674 | 469 | 181 | 23 |
-| 130 | [AC](https://github.com/sealad886) <sub>&#64;sealad886</sub> | **1,344** | 980 | 268 | 5 | 47 |
+| 128 | [AC](https://github.com/sealad886) <sub>&#64;sealad886</sub> | **1,361** | 985 | 277 | 5 | 48 |
+| 129 | [Gordon Murray](https://github.com/gordonmurray) <sub>&#64;gordonmurray</sub> | **1,355** | 700 | 384 | 4 | 250 |
+| 130 | [Aaron Clauson](https://github.com/sipsorcery) <sub>&#64;sipsorcery</sub> | **1,353** | 674 | 469 | 181 | 23 |
 | 131 | [Christian Ledermann](https://github.com/cleder) <sub>&#64;cleder</sub> | **1,340** | 1,118 | 109 | 16 | 85 |
 | 132 | [Mahdi Dibaiee](https://github.com/mdibaiee) <sub>&#64;mdibaiee</sub> | **1,289** | 697 | 289 | 219 | 78 |
 | 133 | [Sergey Beryozkin](https://github.com/sberyozkin) <sub>&#64;sberyozkin</sub> | **1,281** | 566 | 163 | 470 | 69 |
@@ -1068,11 +1068,11 @@
 | 232 | [Mirzad Ismail](https://github.com/Mirzzie) <sub>&#64;Mirzzie</sub> | **665** | 643 | 16 | 0 | 0 |
 | 233 | [Eoin Fennessy](https://github.com/eoinfennessy) <sub>&#64;eoinfennessy</sub> | **656** | 225 | 221 | 159 | 29 |
 | 234 | [DNA.styx](https://github.com/DNA-styx) <sub>&#64;DNA-styx</sub> | **655** | 601 | 2 | 0 | 27 |
-| 235 | [Paul Komkoff](https://github.com/theraphim) <sub>&#64;theraphim</sub> | **648** | 627 | 10 | 0 | 0 |
-| 236 | [Roland Tritsch](https://github.com/rolandtritsch) <sub>&#64;rolandtritsch</sub> | **646** | 577 | 36 | 1 | 8 |
-| 237 | [dom](https://github.com/kiing-dom) <sub>&#64;kiing-dom</sub> | **644** | 603 | 7 | 0 | 18 |
-| 238 | [Subhom Kundu](https://github.com/Subhom1) <sub>&#64;Subhom1</sub> | **644** | 392 | 244 | 0 | 0 |
-| 239 | [Bob Vasic](https://github.com/bobvasic) <sub>&#64;bobvasic</sub> | **642** | 524 | 88 | 1 | 2 |
+| 235 | [Bob Vasic](https://github.com/bobvasic) <sub>&#64;bobvasic</sub> | **654** | 535 | 88 | 1 | 2 |
+| 236 | [Paul Komkoff](https://github.com/theraphim) <sub>&#64;theraphim</sub> | **648** | 627 | 10 | 0 | 0 |
+| 237 | [Roland Tritsch](https://github.com/rolandtritsch) <sub>&#64;rolandtritsch</sub> | **646** | 577 | 36 | 1 | 8 |
+| 238 | [dom](https://github.com/kiing-dom) <sub>&#64;kiing-dom</sub> | **644** | 603 | 7 | 0 | 18 |
+| 239 | [Subhom Kundu](https://github.com/Subhom1) <sub>&#64;Subhom1</sub> | **644** | 392 | 244 | 0 | 0 |
 | 240 | [Mae](https://github.com/cadrianmae) <sub>&#64;cadrianmae</sub> | **639** | 570 | 12 | 3 | 44 |
 | 241 | [Ozzy Walsh](https://github.com/ozzywalsh) <sub>&#64;ozzywalsh</sub> | **634** | 392 | 130 | 86 | 1 |
 | 242 | [Igor F. Yago](https://github.com/igorfyago) <sub>&#64;igorfyago</sub> | **633** | 620 | 0 | 0 | 0 |
@@ -1101,10 +1101,10 @@
 | 257 | [Anton](https://github.com/antonblyzniuk) <sub>&#64;antonblyzniuk</sub> | **577** | 456 | 108 | 8 | 0 |
 | 258 | [Arvinder Singh Dhoul](https://github.com/arvinder004) <sub>&#64;arvinder004</sub> | **574** | 500 | 19 | 0 | 19 |
 | 259 | [TVKain](https://github.com/TVKain) <sub>&#64;TVKain</sub> | **573** | 275 | 153 | 0 | 134 |
-| 260 | [Jack Boylan](https://github.com/jackboyla) <sub>&#64;jackboyla</sub> | **570** | 453 | 72 | 10 | 8 |
-| 261 | [douglasdeodato](https://github.com/douglasdeodato) <sub>&#64;douglasdeodato</sub> | **569** | 569 | 0 | 0 | 0 |
-| 262 | [Tim Nelson](https://github.com/TravelTimN) <sub>&#64;TravelTimN</sub> | **569** | 562 | 0 | 1 | 1 |
-| 263 | [Robert James Gabriel](https://github.com/RobertJGabriel) <sub>&#64;RobertJGabriel</sub> | **565** | 562 | 2 | 0 | 1 |
+| 260 | [douglasdeodato](https://github.com/douglasdeodato) <sub>&#64;douglasdeodato</sub> | **569** | 569 | 0 | 0 | 0 |
+| 261 | [Tim Nelson](https://github.com/TravelTimN) <sub>&#64;TravelTimN</sub> | **569** | 562 | 0 | 1 | 1 |
+| 262 | [Robert James Gabriel](https://github.com/RobertJGabriel) <sub>&#64;RobertJGabriel</sub> | **565** | 562 | 2 | 0 | 1 |
+| 263 | [Jack Boylan](https://github.com/jackboyla) <sub>&#64;jackboyla</sub> | **564** | 451 | 70 | 10 | 8 |
 | 264 | [Ciarán Curley](https://github.com/DogPawHat) <sub>&#64;DogPawHat</sub> | **560** | 433 | 76 | 12 | 2 |
 | 265 | [Adam O&#39;Brien](https://github.com/Adam0Brien) <sub>&#64;Adam0Brien</sub> | **558** | 378 | 96 | 72 | 1 |
 | 266 | [Andrew Smith](https://github.com/emertechie) <sub>&#64;emertechie</sub> | **555** | 538 | 12 | 1 | 0 |
@@ -1543,7 +1543,7 @@
 | 691 | [Michael Hausenblas](https://github.com/mhausenblas) <sub>&#64;mhausenblas</sub> | **85** | 70 | 9 | 0 | 1 |
 | 692 | [Danny Flynn](https://github.com/danfly1989) <sub>&#64;danfly1989</sub> | **85** | 50 | 19 | 0 | 0 |
 | 693 | [David Gilkeson](https://github.com/DavidGilkeson) <sub>&#64;DavidGilkeson</sub> | **84** | 82 | 0 | 0 | 0 |
-| 694 | [Martin Vician](https://github.com/vician) <sub>&#64;vician</sub> | **84** | 81 | 0 | 0 | 0 |
+| 694 | [Martin Vician](https://github.com/vician) <sub>&#64;vician</sub> | **83** | 80 | 0 | 0 | 0 |
 | 695 | [Elyes Mahjoubi](https://github.com/EM51641) <sub>&#64;EM51641</sub> | **83** | 79 | 2 | 0 | 0 |
 | 696 | [Shmavon Gazanchyan](https://github.com/MunGell) <sub>&#64;MunGell</sub> | **83** | 69 | 7 | 0 | 1 |
 | 697 | [Henna Singh](https://github.com/hennasingh) <sub>&#64;hennasingh</sub> | **82** | 69 | 0 | 0 | 0 |

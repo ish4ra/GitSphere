@@ -1521,9 +1521,9 @@
 | 863 | [oscar mulume](https://github.com/OscarMulume) <sub>&#64;OscarMulume</sub> | **1** | 27 | <sub>kinshasa</sub> |
 | 864 | [Strat mil&#39;s](https://github.com/Strategiemilambopaul) <sub>&#64;Strategiemilambopaul</sub> | **1** | 26 | <sub>kinshasa</sub> |
 | 865 | [Senior Sensei Kalambay](https://github.com/Sympa-dev) <sub>&#64;Sympa-dev</sub> | **1** | 26 | <sub>Kinshasa</sub> |
-| 866 | [Jessy Djonga](https://github.com/djelka243) <sub>&#64;djelka243</sub> | **1** | 25 | <sub>Kinshasa, RDC</sub> |
-| 867 | [Yannick Magayane](https://github.com/YannickMagayane) <sub>&#64;YannickMagayane</sub> | **1** | 25 | <sub>Lubumbashi, DR Congo</sub> |
-| 868 | [Divin Ntwali](https://github.com/divinntwali119) <sub>&#64;divinntwali119</sub> | **1** | 24 | <sub>Kinshasa</sub> |
+| 866 | [Divin Ntwali](https://github.com/divinntwali119) <sub>&#64;divinntwali119</sub> | **1** | 25 | <sub>Kinshasa</sub> |
+| 867 | [Jessy Djonga](https://github.com/djelka243) <sub>&#64;djelka243</sub> | **1** | 25 | <sub>Kinshasa, RDC</sub> |
+| 868 | [Yannick Magayane](https://github.com/YannickMagayane) <sub>&#64;YannickMagayane</sub> | **1** | 25 | <sub>Lubumbashi, DR Congo</sub> |
 | 869 | [Médard Kongolo](https://github.com/MrdKongolo) <sub>&#64;MrdKongolo</sub> | **1** | 24 | <sub>Lubumbashi, DRC</sub> |
 | 870 | [Nathan](https://github.com/Nathan-Sasa) <sub>&#64;Nathan-Sasa</sub> | **1** | 24 | <sub>Kinshasa</sub> |
 | 871 | [Mireb commercial](https://github.com/franklin-mireb) <sub>&#64;franklin-mireb</sub> | **1** | 23 | <sub>Kinshasa</sub> |

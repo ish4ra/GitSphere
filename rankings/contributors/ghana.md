@@ -692,6 +692,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/browndove"><img src="https://avatars.githubusercontent.com/u/118609391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/browndove"><b>Christian Oduro Ampeh</b></a><br><sub>&#64;browndove · 4 followers</sub></td>
+<td align="right"><b>1,099</b></td>
+<td align="right">1,076</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/nuru484"><img src="https://avatars.githubusercontent.com/u/105085371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuru484"><b>Nurudeen Abdul-Majeed</b></a><br><sub>&#64;nuru484 · 9 followers</sub></td>
 <td align="right"><b>1,093</b></td>
 <td align="right">1,085</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/AbdulSalam416"><img src="https://avatars.githubusercontent.com/u/60816007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulSalam416"><b>Abdul Salam</b></a><br><sub>&#64;AbdulSalam416 · 16 followers</sub></td>
 <td align="right"><b>1,092</b></td>
 <td align="right">1,026</td>
@@ -709,20 +718,11 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/MusheAbdulHakim"><img src="https://avatars.githubusercontent.com/u/58814410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MusheAbdulHakim"><b>Mushe Abdul-Hakim</b></a><br><sub>&#64;MusheAbdulHakim · 168 followers</sub></td>
 <td align="right"><b>1,089</b></td>
 <td align="right">1,055</td>
 <td align="right">29</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/browndove"><img src="https://avatars.githubusercontent.com/u/118609391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/browndove"><b>Christian Oduro Ampeh</b></a><br><sub>&#64;browndove · 4 followers</sub></td>
-<td align="right"><b>1,079</b></td>
-<td align="right">1,056</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1266,15 +1266,15 @@
 | 422 | [Andrews Kwesi Ankomahene](https://github.com/kwesinavilot) <sub>&#64;kwesinavilot</sub> | **166** | 148 | 14 | 0 | 0 |
 | 423 | [Jojo Young](https://github.com/youngjorisky) <sub>&#64;youngjorisky</sub> | **165** | 152 | 0 | 0 | 0 |
 | 424 | [Akintola Rahmat](https://github.com/mihrab34) <sub>&#64;mihrab34</sub> | **165** | 83 | 14 | 31 | 31 |
-| 425 | [Andrews Opoku](https://github.com/aopoku255) <sub>&#64;aopoku255</sub> | **164** | 135 | 1 | 0 | 0 |
-| 426 | [Samuel Quaigraine](https://github.com/samuel6814) <sub>&#64;samuel6814</sub> | **164** | 118 | 2 | 0 | 0 |
-| 427 | [Bright Kportiklah](https://github.com/BryteLitty) <sub>&#64;BryteLitty</sub> | **163** | 125 | 37 | 0 | 0 |
-| 428 | [Gerald Amankwah](https://github.com/geraldAp) <sub>&#64;geraldAp</sub> | **162** | 118 | 17 | 3 | 9 |
-| 429 | [Edward Osei-Nyarko](https://github.com/nana-yaw) <sub>&#64;nana-yaw</sub> | **161** | 153 | 1 | 0 | 3 |
-| 430 | [Othniel Ocansey](https://github.com/Cyclonekillzyt) <sub>&#64;Cyclonekillzyt</sub> | **161** | 146 | 1 | 0 | 0 |
-| 431 | [Ismail Ibrahim Mensah](https://github.com/DISCIPLINE55) <sub>&#64;DISCIPLINE55</sub> | **161** | 139 | 13 | 0 | 0 |
-| 432 | [Parables Boltnoel](https://github.com/Parables) <sub>&#64;Parables</sub> | **161** | 2 | 0 | 0 | 153 |
-| 433 | [Sahabia Yakubu](https://github.com/sahadevgh) <sub>&#64;sahadevgh</sub> | **160** | 139 | 17 | 0 | 0 |
+| 425 | [Samuel Quaigraine](https://github.com/samuel6814) <sub>&#64;samuel6814</sub> | **164** | 118 | 2 | 0 | 0 |
+| 426 | [Bright Kportiklah](https://github.com/BryteLitty) <sub>&#64;BryteLitty</sub> | **163** | 125 | 37 | 0 | 0 |
+| 427 | [Gerald Amankwah](https://github.com/geraldAp) <sub>&#64;geraldAp</sub> | **162** | 118 | 17 | 3 | 9 |
+| 428 | [Edward Osei-Nyarko](https://github.com/nana-yaw) <sub>&#64;nana-yaw</sub> | **161** | 153 | 1 | 0 | 3 |
+| 429 | [Othniel Ocansey](https://github.com/Cyclonekillzyt) <sub>&#64;Cyclonekillzyt</sub> | **161** | 146 | 1 | 0 | 0 |
+| 430 | [Ismail Ibrahim Mensah](https://github.com/DISCIPLINE55) <sub>&#64;DISCIPLINE55</sub> | **161** | 139 | 13 | 0 | 0 |
+| 431 | [Parables Boltnoel](https://github.com/Parables) <sub>&#64;Parables</sub> | **161** | 2 | 0 | 0 | 153 |
+| 432 | [Sahabia Yakubu](https://github.com/sahadevgh) <sub>&#64;sahadevgh</sub> | **160** | 139 | 17 | 0 | 0 |
+| 433 | [Andrews Opoku](https://github.com/aopoku255) <sub>&#64;aopoku255</sub> | **160** | 132 | 1 | 0 | 0 |
 | 434 | [EBENEZER](https://github.com/Phavour-EBEN) <sub>&#64;Phavour-EBEN</sub> | **159** | 138 | 10 | 0 | 0 |
 | 435 | [AMANKWAH MICHAEL](https://github.com/aman52kwah) <sub>&#64;aman52kwah</sub> | **159** | 135 | 6 | 0 | 0 |
 | 436 | [Jean Huit](https://github.com/JeanHuit) <sub>&#64;JeanHuit</sub> | **158** | 101 | 1 | 1 | 33 |
@@ -1911,7 +1911,7 @@
 | 5 | [Evans Djangbah](https://github.com/djangbahevans) <sub>&#64;djangbahevans</sub> | **364** | #93 |
 | 6 | [NLENJIBI TIMOTHY](https://github.com/nlenjibi) <sub>&#64;nlenjibi</sub> | **352** | #36 |
 | 7 | [David Selorm Walker](https://github.com/davidselorm) <sub>&#64;davidselorm</sub> | **308** | #2 |
-| 8 | [Parables Boltnoel](https://github.com/Parables) <sub>&#64;Parables</sub> | **153** | #432 |
+| 8 | [Parables Boltnoel](https://github.com/Parables) <sub>&#64;Parables</sub> | **153** | #431 |
 | 9 | [Edem](https://github.com/heyEdem) <sub>&#64;heyEdem</sub> | **152** | #86 |
 | 10 | [Nana Ofosuhene Adane](https://github.com/v3rse) <sub>&#64;v3rse</sub> | **149** | #175 |
 

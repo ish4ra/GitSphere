@@ -1104,16 +1104,16 @@
 | 260 | [Eivind Siqveland Larsen](https://github.com/esiqveland) <sub>&#64;esiqveland</sub> | **1,002** | 943 | 26 | 2 | 28 |
 | 261 | [Joel Kåberg](https://github.com/jkaberg) <sub>&#64;jkaberg</sub> | **985** | 823 | 82 | 6 | 38 |
 | 262 | [Ivar Fredriksen](https://github.com/ivaruf) <sub>&#64;ivaruf</sub> | **979** | 938 | 3 | 0 | 3 |
-| 263 | [Michał Szczepański](https://github.com/szczepanskimichal) <sub>&#64;szczepanskimichal</sub> | **962** | 645 | 286 | 0 | 0 |
-| 264 | [Birger Johan Nordølum](https://github.com/MindTooth) <sub>&#64;MindTooth</sub> | **957** | 513 | 334 | 27 | 46 |
-| 265 | [Gustav Eikaas](https://github.com/GustavEikaas) <sub>&#64;GustavEikaas</sub> | **957** | 408 | 437 | 60 | 37 |
-| 266 | [Aslak Knutsen](https://github.com/aslakknutsen) <sub>&#64;aslakknutsen</sub> | **955** | 255 | 192 | 279 | 209 |
-| 267 | [Stig B. Dørmænen](https://github.com/stigbd) <sub>&#64;stigbd</sub> | **953** | 703 | 159 | 2 | 82 |
-| 268 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **930** | 460 | 429 | 18 | 4 |
-| 269 | [Adaline Valentina Simonian](https://github.com/adalinesimonian) <sub>&#64;adalinesimonian</sub> | **921** | 760 | 113 | 20 | 16 |
-| 270 | [Håvard Sørbø](https://github.com/hsorbo) <sub>&#64;hsorbo</sub> | **918** | 818 | 75 | 13 | 0 |
-| 271 | [Sérgio Silveira](https://github.com/RagingKore) <sub>&#64;RagingKore</sub> | **899** | 831 | 33 | 20 | 2 |
-| 272 | [Håkon Wiik Ånes](https://github.com/hakonanes) <sub>&#64;hakonanes</sub> | **899** | 696 | 72 | 57 | 66 |
+| 263 | [Håkon Wiik Ånes](https://github.com/hakonanes) <sub>&#64;hakonanes</sub> | **963** | 747 | 78 | 62 | 68 |
+| 264 | [Michał Szczepański](https://github.com/szczepanskimichal) <sub>&#64;szczepanskimichal</sub> | **962** | 645 | 286 | 0 | 0 |
+| 265 | [Birger Johan Nordølum](https://github.com/MindTooth) <sub>&#64;MindTooth</sub> | **957** | 513 | 334 | 27 | 46 |
+| 266 | [Gustav Eikaas](https://github.com/GustavEikaas) <sub>&#64;GustavEikaas</sub> | **957** | 408 | 437 | 60 | 37 |
+| 267 | [Aslak Knutsen](https://github.com/aslakknutsen) <sub>&#64;aslakknutsen</sub> | **955** | 255 | 192 | 279 | 209 |
+| 268 | [Stig B. Dørmænen](https://github.com/stigbd) <sub>&#64;stigbd</sub> | **953** | 703 | 159 | 2 | 82 |
+| 269 | [Eirik Stanghelle Morland](https://github.com/eiriksm) <sub>&#64;eiriksm</sub> | **930** | 460 | 429 | 18 | 4 |
+| 270 | [Adaline Valentina Simonian](https://github.com/adalinesimonian) <sub>&#64;adalinesimonian</sub> | **921** | 760 | 113 | 20 | 16 |
+| 271 | [Håvard Sørbø](https://github.com/hsorbo) <sub>&#64;hsorbo</sub> | **918** | 818 | 75 | 13 | 0 |
+| 272 | [Sérgio Silveira](https://github.com/RagingKore) <sub>&#64;RagingKore</sub> | **899** | 831 | 33 | 20 | 2 |
 | 273 | [Jerzy Szajner](https://github.com/jerzyszajner) <sub>&#64;jerzyszajner</sub> | **896** | 886 | 0 | 0 | 0 |
 | 274 | [Niclas Eriksen](https://github.com/NiclasEriksen) <sub>&#64;NiclasEriksen</sub> | **891** | 876 | 1 | 0 | 2 |
 | 275 | [Thomas Alrek](https://github.com/thomas-alrek) <sub>&#64;thomas-alrek</sub> | **890** | 886 | 0 | 0 | 1 |
@@ -1159,9 +1159,9 @@
 | 315 | [Suresh KUMAR Mukhiya](https://github.com/sureshHARDIYA) <sub>&#64;sureshHARDIYA</sub> | **731** | 596 | 113 | 1 | 12 |
 | 316 | [Jakob Hansen](https://github.com/jakobkhansen) <sub>&#64;jakobkhansen</sub> | **730** | 705 | 6 | 0 | 13 |
 | 317 | [Ahmet Burak Tektas](https://github.com/Abtektas) <sub>&#64;Abtektas</sub> | **730** | 503 | 171 | 0 | 23 |
-| 318 | [Christian Ekrem](https://github.com/cekrem) <sub>&#64;cekrem</sub> | **728** | 698 | 4 | 0 | 4 |
-| 319 | [Muhammad Sohail](https://github.com/msohailse) <sub>&#64;msohailse</sub> | **728** | 682 | 35 | 1 | 0 |
-| 320 | [Ole Eskild Steensen](https://github.com/oleeskild) <sub>&#64;oleeskild</sub> | **725** | 591 | 100 | 8 | 1 |
+| 318 | [Muhammad Sohail](https://github.com/msohailse) <sub>&#64;msohailse</sub> | **728** | 682 | 35 | 1 | 0 |
+| 319 | [Ole Eskild Steensen](https://github.com/oleeskild) <sub>&#64;oleeskild</sub> | **725** | 591 | 100 | 8 | 1 |
+| 320 | [Christian Ekrem](https://github.com/cekrem) <sub>&#64;cekrem</sub> | **719** | 689 | 4 | 0 | 4 |
 | 321 | [Torje Amundsen](https://github.com/TorjeAmundsen) <sub>&#64;TorjeAmundsen</sub> | **718** | 590 | 79 | 0 | 36 |
 | 322 | [Kevin Brubeck Unhammer](https://github.com/unhammer) <sub>&#64;unhammer</sub> | **706** | 657 | 14 | 1 | 23 |
 | 323 | [Jonas Barsten](https://github.com/jonasbarsten) <sub>&#64;jonasbarsten</sub> | **705** | 615 | 84 | 0 | 1 |
@@ -1377,11 +1377,11 @@
 | 525 | [Bendik Samseth](https://github.com/bsamseth) <sub>&#64;bsamseth</sub> | **302** | 290 | 2 | 0 | 3 |
 | 526 | [Fredrik Klingenberg](https://github.com/fredrkl) <sub>&#64;fredrkl</sub> | **299** | 247 | 0 | 1 | 36 |
 | 527 | [Nadahar](https://github.com/Nadahar) <sub>&#64;Nadahar</sub> | **299** | 108 | 103 | 64 | 19 |
-| 528 | [Einar W. Høst](https://github.com/einarwh) <sub>&#64;einarwh</sub> | **297** | 297 | 0 | 0 | 0 |
-| 529 | [Håvard Gulldahl](https://github.com/havardgulldahl) <sub>&#64;havardgulldahl</sub> | **297** | 287 | 0 | 6 | 1 |
-| 530 | [Erlend Hamnaberg](https://github.com/hamnis) <sub>&#64;hamnis</sub> | **297** | 218 | 28 | 39 | 9 |
-| 531 | [Jun He](https://github.com/junhe-S) <sub>&#64;junhe-S</sub> | **294** | 239 | 0 | 0 | 1 |
-| 532 | [Fredrik Strand Oseberg](https://github.com/FredrikOseberg) <sub>&#64;FredrikOseberg</sub> | **294** | 99 | 87 | 98 | 7 |
+| 528 | [Håvard Gulldahl](https://github.com/havardgulldahl) <sub>&#64;havardgulldahl</sub> | **297** | 287 | 0 | 6 | 1 |
+| 529 | [Erlend Hamnaberg](https://github.com/hamnis) <sub>&#64;hamnis</sub> | **297** | 218 | 28 | 39 | 9 |
+| 530 | [Jun He](https://github.com/junhe-S) <sub>&#64;junhe-S</sub> | **294** | 239 | 0 | 0 | 1 |
+| 531 | [Fredrik Strand Oseberg](https://github.com/FredrikOseberg) <sub>&#64;FredrikOseberg</sub> | **294** | 99 | 87 | 98 | 7 |
+| 532 | [Einar W. Høst](https://github.com/einarwh) <sub>&#64;einarwh</sub> | **293** | 293 | 0 | 0 | 0 |
 | 533 | [Tobias V. I. Langhoff](https://github.com/tobiasvl) <sub>&#64;tobiasvl</sub> | **293** | 238 | 35 | 4 | 9 |
 | 534 | [Md. Saidul Islam](https://github.com/saidulIslam1602) <sub>&#64;saidulIslam1602</sub> | **292** | 283 | 2 | 0 | 0 |
 | 535 | [Dag Stuan](https://github.com/dagstuan) <sub>&#64;dagstuan</sub> | **292** | 239 | 51 | 0 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,414 of 2,496 discovered developers (1,082 awaiting measurement).
+- **Measured:** 1,414 of 2,500 discovered developers (1,086 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 167 in round 1.

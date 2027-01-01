@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/football_ai_commentary"><b>ChintanTrivedi/football&#95;ai&#95;commentary</b></a><br><sub>AI generating real-time football commentary</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/olljanat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olljanat/csi-plugins-for-docker-swarm"><b>olljanat/csi-plugins-for-docker-swarm</b></a></td>
 <td align="right"><b>81</b></td>
 <td align="right">13</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/football_ai_commentary"><b>ChintanTrivedi/football&#95;ai&#95;commentary</b></a><br><sub>AI generating real-time football commentary</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">13</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>

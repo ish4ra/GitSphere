@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;38k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;38k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UZ.json">JSON</a>
 
 </div>
 
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Bookkeeping"><b>abdullokhonz/Bookkeeping</b></a><br><sub>📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">7</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/autograph"><b>smixs/autograph</b></a><br><sub>Schema-as-code memory for AI agents in Obsidian: typed cards, entity dedup, link repair, update-in-place, and Ebbinghau…</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">6</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/abdullokhonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullokhonz/Bookkeeping"><b>abdullokhonz/Bookkeeping</b></a><br><sub>📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">7</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -747,7 +747,7 @@
 | Go | 2 | ▋ | 585 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
 | FreeBASIC | 2 | ▋ | 317 | #38 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Dart | 2 | ▋ | 221 | #62 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
-| C# | 2 | ▋ | 160 | #92 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
+| C# | 2 | ▋ | 161 | #91 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Vue | 1 | ▎ | 456 | #26 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | Ruby | 1 | ▎ | 287 | #33 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #48 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 78 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
+- 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

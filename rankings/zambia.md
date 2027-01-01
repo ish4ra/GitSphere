@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZM.json">JSON</a>
 
 </div>
 
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/Dexterfury.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dexterfury/flutter_chat_pro"><b>Dexterfury/flutter&#95;chat&#95;pro</b></a></td>
-<td align="right"><b>32</b></td>
-<td align="right">14</td>
+<td align="right"><b>31</b></td>
+<td align="right">13</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | Python | 21 | ███████ | 1.1k | #4 <a href="https://github.com/ritchiemwewa/oxdork">ritchiemwewa/oxdork</a> |
 | No language detected | 13 | ████▍ | 4.7k | #1 <a href="https://github.com/malgamves/CommunityWriterPrograms">malgamves/CommunityWriterPrograms</a> |
 | TypeScript | 9 | ███ | 244 | #12 <a href="https://github.com/Marktawa/blog-strapi">Marktawa/blog-strapi</a> |
-| Dart | 5 | █▋ | 175 | #9 <a href="https://github.com/dhmgroup/dart-wp">dhmgroup/dart-wp</a> |
+| Dart | 5 | █▋ | 174 | #9 <a href="https://github.com/dhmgroup/dart-wp">dhmgroup/dart-wp</a> |
 | CSS | 5 | █▋ | 60 | #63 <a href="https://github.com/Mwapsam/portifolio">Mwapsam/portifolio</a> |
 | PHP | 4 | █▍ | 69 | #35 <a href="https://github.com/Musanza/Poultry-farming-management-system">Musanza/Poultry-farming-management-syst…</a> |
 | Kotlin | 3 | █ | 96 | #15 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |

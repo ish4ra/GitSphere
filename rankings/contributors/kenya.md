@@ -711,7 +711,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/kollcibe05-creator"><img src="https://avatars.githubusercontent.com/u/227143924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kollcibe05-creator"><b>Collins Kibet</b></a><br><sub>&#64;kollcibe05-creator · 11 followers</sub></td>
-<td align="right"><b>1,042</b></td>
+<td align="right"><b>1,040</b></td>
 <td align="right">817</td>
 <td align="right">132</td>
 <td align="right">0</td>
@@ -1488,14 +1488,14 @@
 | 636 | [Marvin O](https://github.com/marvinok26) <sub>&#64;marvinok26</sub> | **91** | 81 | 0 | 0 | 1 |
 | 637 | [Nahashon](https://github.com/nahashon-source) <sub>&#64;nahashon-source</sub> | **91** | 81 | 0 | 0 | 0 |
 | 638 | [Brian Kimathi](https://github.com/kimathikim) <sub>&#64;kimathikim</sub> | **91** | 64 | 15 | 0 | 8 |
-| 639 | [Samuel Gitimu](https://github.com/Samueelx) <sub>&#64;Samueelx</sub> | **89** | 88 | 0 | 0 | 0 |
-| 640 | [David Mwiti](https://github.com/mwiti6844) <sub>&#64;mwiti6844</sub> | **89** | 75 | 4 | 0 | 4 |
-| 641 | [Wanjiru Natalie](https://github.com/Nataliewanjiru) <sub>&#64;Nataliewanjiru</sub> | **88** | 83 | 0 | 0 | 0 |
-| 642 | [Eva Maina](https://github.com/evamaina) <sub>&#64;evamaina</sub> | **88** | 81 | 0 | 1 | 0 |
-| 643 | [Eustache Kamala](https://github.com/Eustachekamala) <sub>&#64;Eustachekamala</sub> | **88** | 72 | 0 | 0 | 0 |
-| 644 | [Emmanuel Kimaru](https://github.com/kimaru355) <sub>&#64;kimaru355</sub> | **88** | 71 | 3 | 0 | 0 |
-| 645 | [General Fib](https://github.com/Kandy-Hamisi) <sub>&#64;Kandy-Hamisi</sub> | **88** | 62 | 19 | 0 | 0 |
-| 646 | [Karlfiner Robotiken](https://github.com/Karlfiner-Robotiken) <sub>&#64;Karlfiner-Robotiken</sub> | **88** | 55 | 1 | 0 | 0 |
+| 639 | [Karlfiner Robotiken](https://github.com/Karlfiner-Robotiken) <sub>&#64;Karlfiner-Robotiken</sub> | **90** | 56 | 1 | 0 | 0 |
+| 640 | [Samuel Gitimu](https://github.com/Samueelx) <sub>&#64;Samueelx</sub> | **89** | 88 | 0 | 0 | 0 |
+| 641 | [David Mwiti](https://github.com/mwiti6844) <sub>&#64;mwiti6844</sub> | **89** | 75 | 4 | 0 | 4 |
+| 642 | [Wanjiru Natalie](https://github.com/Nataliewanjiru) <sub>&#64;Nataliewanjiru</sub> | **88** | 83 | 0 | 0 | 0 |
+| 643 | [Eva Maina](https://github.com/evamaina) <sub>&#64;evamaina</sub> | **88** | 81 | 0 | 1 | 0 |
+| 644 | [Eustache Kamala](https://github.com/Eustachekamala) <sub>&#64;Eustachekamala</sub> | **88** | 72 | 0 | 0 | 0 |
+| 645 | [Emmanuel Kimaru](https://github.com/kimaru355) <sub>&#64;kimaru355</sub> | **88** | 71 | 3 | 0 | 0 |
+| 646 | [General Fib](https://github.com/Kandy-Hamisi) <sub>&#64;Kandy-Hamisi</sub> | **88** | 62 | 19 | 0 | 0 |
 | 647 | [Eugene Maina](https://github.com/eugene-maina72) <sub>&#64;eugene-maina72</sub> | **87** | 65 | 6 | 0 | 0 |
 | 648 | [Albert Byrone](https://github.com/Albert-Byrone) <sub>&#64;Albert-Byrone</sub> | **87** | 52 | 7 | 0 | 0 |
 | 649 | [Sam](https://github.com/samrasugu) <sub>&#64;samrasugu</sub> | **87** | 47 | 25 | 0 | 0 |

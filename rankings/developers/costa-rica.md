@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">68</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -830,18 +830,18 @@
 | 196 | [Juan Arce](https://github.com/arcesoftware) <sub>&#64;arcesoftware</sub> | **28** | 55 | <sub>Costa Rica</sub> |
 | 197 | [Fabian Conejo](https://github.com/facose) <sub>&#64;facose</sub> | **28** | 55 | <sub>San Jose, Costa Rica</sub> |
 | 198 | [Brandon Carrillo Álvarez](https://github.com/BrandonJafeth) <sub>&#64;BrandonJafeth</sub> | **28** | 53 | <sub>Costa Rica</sub> |
-| 199 | [Carlos Luis Rojas Aragonés](https://github.com/crojasaragonez) <sub>&#64;crojasaragonez</sub> | **28** | 42 | <sub>Costa Rica</sub> |
+| 199 | [Carlos Luis Rojas Aragonés](https://github.com/crojasaragonez) <sub>&#64;crojasaragonez</sub> | **28** | 43 | <sub>Costa Rica</sub> |
 | 200 | [Kenneth P. Barquero](https://github.com/kenpb) <sub>&#64;kenpb</sub> | **28** | 41 | <sub>Cartago, Costa Rica</sub> |
 | 201 | [José Pablo Ramírez Vargas](https://github.com/webJose) <sub>&#64;webJose</sub> | **28** | 30 | <sub>Costa Rica</sub> |
 | 202 | [Andrés Peña](https://github.com/lapc506) <sub>&#64;lapc506</sub> | **28** | 24 | <sub>Heredia, Costa Rica</sub> |
 | 203 | [Julio Arias](https://github.com/jarias) <sub>&#64;jarias</sub> | **28** | 11 | <sub>Costa Rica</sub> |
 | 204 | [Jose Vargas](https://github.com/Sleepful) <sub>&#64;Sleepful</sub> | **27** | 89 | <sub>Costa Rica</sub> |
-| 205 | [Stefano Ramirez](https://github.com/ramirezStefano) <sub>&#64;ramirezStefano</sub> | **27** | 42 | <sub>Costa Rica</sub> |
-| 206 | [Jaime Gutiérrez Alfaro](https://github.com/jamescr) <sub>&#64;jamescr</sub> | **27** | 36 | <sub>Alajuela, Latinoamérica</sub> |
-| 207 | [Alejandro Zamora Esquivel](https://github.com/alitoxSB) <sub>&#64;alitoxSB</sub> | **27** | 24 | <sub>Costa Rica</sub> |
-| 208 | [Robert Ramírez](https://github.com/robertram) <sub>&#64;robertram</sub> | **26** | 93 | <sub>San José, Costa Rica</sub> |
-| 209 | [Guayo Mena](https://github.com/guayom) <sub>&#64;guayom</sub> | **26** | 68 | <sub>Costa Rica</sub> |
-| 210 | [Alonso Viales Arrieta](https://github.com/aviales) <sub>&#64;aviales</sub> | **26** | 66 | <sub>Costa Rica</sub> |
+| 205 | [Jaime Gutiérrez Alfaro](https://github.com/jamescr) <sub>&#64;jamescr</sub> | **27** | 36 | <sub>Alajuela, Latinoamérica</sub> |
+| 206 | [Alejandro Zamora Esquivel](https://github.com/alitoxSB) <sub>&#64;alitoxSB</sub> | **27** | 24 | <sub>Costa Rica</sub> |
+| 207 | [Robert Ramírez](https://github.com/robertram) <sub>&#64;robertram</sub> | **26** | 93 | <sub>San José, Costa Rica</sub> |
+| 208 | [Guayo Mena](https://github.com/guayom) <sub>&#64;guayom</sub> | **26** | 68 | <sub>Costa Rica</sub> |
+| 209 | [Alonso Viales Arrieta](https://github.com/aviales) <sub>&#64;aviales</sub> | **26** | 66 | <sub>Costa Rica</sub> |
+| 210 | [Stefano Ramirez](https://github.com/ramirezStefano) <sub>&#64;ramirezStefano</sub> | **26** | 42 | <sub>Costa Rica</sub> |
 | 211 | [Andrés Díaz Soto](https://github.com/cienvaras) <sub>&#64;cienvaras</sub> | **26** | 35 | <sub>San José, Costa Rica</sub> |
 | 212 | [Andler](https://github.com/AndlerRL) <sub>&#64;AndlerRL</sub> | **26** | 34 | <sub>San José, Costa Rica</sub> |
 | 213 | [Keylor David Barrantes Montero](https://github.com/keylorforward-prog) <sub>&#64;keylorforward-prog</sub> | **26** | 34 | <sub>Costa Rica</sub> |

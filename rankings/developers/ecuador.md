@@ -827,18 +827,18 @@
 | 193 | [Bolo](https://github.com/BoloVEVO) <sub>&#64;BoloVEVO</sub> | **34** | 26 | <sub>Ecuador</sub> |
 | 194 | [John](https://github.com/johnbalvin) <sub>&#64;johnbalvin</sub> | **34** | 26 | <sub>Ecuador</sub> |
 | 195 | [Erick Naranjo](https://github.com/enaranjoc) <sub>&#64;enaranjoc</sub> | **34** | 12 | <sub>Ecuador</sub> |
-| 196 | [Washington Indacochea Delgado](https://github.com/wachin) <sub>&#64;wachin</sub> | **33** | 313 | <sub>Ecuador, Manabí, Jipijapa</sub> |
-| 197 | [Cristhian David Recalde](https://github.com/crycodex) <sub>&#64;crycodex</sub> | **33** | 151 | <sub>Ecuador</sub> |
-| 198 | [Ricardo Arguello](https://github.com/rarguello) <sub>&#64;rarguello</sub> | **33** | 131 | <sub>Quito, Ecuador</sub> |
-| 199 | [Juan Pablo Zaldumbide](https://github.com/jzaldumbide) <sub>&#64;jzaldumbide</sub> | **33** | 46 | <sub>Quito, Ecuador</sub> |
-| 200 | [Jorge Andrés Padilla](https://github.com/jorgeandrespadilla) <sub>&#64;jorgeandrespadilla</sub> | **33** | 45 | <sub>Quito, Ecuador</sub> |
-| 201 | [Tomás Pozo](https://github.com/tomaspozo) <sub>&#64;tomaspozo</sub> | **33** | 41 | <sub>Ecuador</sub> |
-| 202 | [Édgar Sánchez Gordón](https://github.com/edgarsanchez) <sub>&#64;edgarsanchez</sub> | **33** | 35 | <sub>Quito, Ecuador</sub> |
-| 203 | [Salvador Ortega](https://github.com/SalvadorOrt) <sub>&#64;SalvadorOrt</sub> | **33** | 27 | <sub>Ecuador</sub> |
-| 204 | [Artificial Intelligence Group from UTPL](https://github.com/VAUTPL) <sub>&#64;VAUTPL</sub> | **33** | 27 | <sub>Loja, Ecuador</sub> |
-| 205 | [Camejo Yomar](https://github.com/Yomalex) <sub>&#64;Yomalex</sub> | **33** | 19 | <sub>Ecuador</sub> |
-| 206 | [EDISON MENESES](https://github.com/EMENESES86) <sub>&#64;EMENESES86</sub> | **33** | 18 | <sub>ECUADOR</sub> |
-| 207 | [Washington Yandún Morales](https://github.com/WashingtonYandun) <sub>&#64;WashingtonYandun</sub> | **33** | 13 | <sub>Quito, Ecuador</sub> |
+| 196 | [Cristhian David Recalde](https://github.com/crycodex) <sub>&#64;crycodex</sub> | **33** | 151 | <sub>Ecuador</sub> |
+| 197 | [Ricardo Arguello](https://github.com/rarguello) <sub>&#64;rarguello</sub> | **33** | 131 | <sub>Quito, Ecuador</sub> |
+| 198 | [Juan Pablo Zaldumbide](https://github.com/jzaldumbide) <sub>&#64;jzaldumbide</sub> | **33** | 46 | <sub>Quito, Ecuador</sub> |
+| 199 | [Jorge Andrés Padilla](https://github.com/jorgeandrespadilla) <sub>&#64;jorgeandrespadilla</sub> | **33** | 45 | <sub>Quito, Ecuador</sub> |
+| 200 | [Tomás Pozo](https://github.com/tomaspozo) <sub>&#64;tomaspozo</sub> | **33** | 41 | <sub>Ecuador</sub> |
+| 201 | [Édgar Sánchez Gordón](https://github.com/edgarsanchez) <sub>&#64;edgarsanchez</sub> | **33** | 35 | <sub>Quito, Ecuador</sub> |
+| 202 | [Salvador Ortega](https://github.com/SalvadorOrt) <sub>&#64;SalvadorOrt</sub> | **33** | 27 | <sub>Ecuador</sub> |
+| 203 | [Artificial Intelligence Group from UTPL](https://github.com/VAUTPL) <sub>&#64;VAUTPL</sub> | **33** | 27 | <sub>Loja, Ecuador</sub> |
+| 204 | [Camejo Yomar](https://github.com/Yomalex) <sub>&#64;Yomalex</sub> | **33** | 19 | <sub>Ecuador</sub> |
+| 205 | [EDISON MENESES](https://github.com/EMENESES86) <sub>&#64;EMENESES86</sub> | **33** | 18 | <sub>ECUADOR</sub> |
+| 206 | [Washington Yandún Morales](https://github.com/WashingtonYandun) <sub>&#64;WashingtonYandun</sub> | **33** | 13 | <sub>Quito, Ecuador</sub> |
+| 207 | [Washington Indacochea Delgado](https://github.com/wachin) <sub>&#64;wachin</sub> | **32** | 313 | <sub>Ecuador, Manabí, Jipijapa</sub> |
 | 208 | [Vinicio Borja](https://github.com/Vinici0) <sub>&#64;Vinici0</sub> | **32** | 132 | <sub>Ecuador</sub> |
 | 209 | [Said Ruíz](https://github.com/JunLovin) <sub>&#64;JunLovin</sub> | **32** | 72 | <sub>Ecuador</sub> |
 | 210 | [Peter](https://github.com/pedrodcsjostrom) <sub>&#64;pedrodcsjostrom</sub> | **32** | 59 | <sub>Quito, Ecuador</sub> |

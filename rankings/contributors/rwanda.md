@@ -350,6 +350,15 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/yvanddniyo"><img src="https://avatars.githubusercontent.com/u/105001832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvanddniyo"><b>Yvan</b></a><br><sub>&#64;yvanddniyo · 10 followers</sub></td>
+<td align="right"><b>1,724</b></td>
+<td align="right">1,721</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/IshKevin"><img src="https://avatars.githubusercontent.com/u/85410979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshKevin"><b>Kevin</b></a><br><sub>&#64;IshKevin · 41 followers</sub></td>
 <td align="right"><b>1,715</b></td>
 <td align="right">1,588</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Nick-Lemy"><img src="https://avatars.githubusercontent.com/u/169042721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-Lemy"><b>Nick-Lemy Kayiranga</b></a><br><sub>&#64;Nick-Lemy · 43 followers</sub></td>
 <td align="right"><b>1,696</b></td>
 <td align="right">1,323</td>
@@ -367,7 +376,7 @@
 <td align="right">111</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/mulbahoplanojames"><img src="https://avatars.githubusercontent.com/u/130785096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mulbahoplanojames"><b>Oplano James Mulbah</b></a><br><sub>&#64;mulbahoplanojames · 9 followers</sub></td>
 <td align="right"><b>1,651</b></td>
 <td align="right">1,616</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/songa1"><img src="https://avatars.githubusercontent.com/u/41831989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/songa1"><b>Cishahayo Songa Achille</b></a><br><sub>&#64;songa1 · 64 followers</sub></td>
 <td align="right"><b>1,649</b></td>
 <td align="right">1,492</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Yves-Tabor"><img src="https://avatars.githubusercontent.com/u/220692036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yves-Tabor"><b>Yves Tabor Walupakah</b></a><br><sub>&#64;Yves-Tabor · 4 followers</sub></td>
 <td align="right"><b>1,647</b></td>
 <td align="right">1,547</td>
@@ -394,22 +403,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Elisee-M"><img src="https://avatars.githubusercontent.com/u/208274688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elisee-M"><b>Elisee MUGIRANEZA</b></a><br><sub>&#64;Elisee-M · 30 followers</sub></td>
 <td align="right"><b>1,551</b></td>
 <td align="right">1,505</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/yvanddniyo"><img src="https://avatars.githubusercontent.com/u/105001832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvanddniyo"><b>Yvan</b></a><br><sub>&#64;yvanddniyo · 10 followers</sub></td>
-<td align="right"><b>1,513</b></td>
-<td align="right">1,510</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -1078,11 +1078,11 @@
 | 242 | [Aime Serge UKOBIZABA](https://github.com/Aime-Serge) <sub>&#64;Aime-Serge</sub> | **451** | 409 | 29 | 0 | 0 |
 | 243 | [tita](https://github.com/tresor-01) <sub>&#64;tresor-01</sub> | **451** | 345 | 34 | 64 | 0 |
 | 244 | [Samuel Dushimimana](https://github.com/dushimsam) <sub>&#64;dushimsam</sub> | **451** | 325 | 47 | 34 | 31 |
-| 245 | [Bonheur RUKWAYA](https://github.com/Bonheur2) <sub>&#64;Bonheur2</sub> | **448** | 436 | 0 | 0 | 0 |
-| 246 | [Nikita Mpuhwe](https://github.com/MpuhweNikita) <sub>&#64;MpuhweNikita</sub> | **448** | 425 | 0 | 0 | 0 |
-| 247 | [Ndungutse Charles](https://github.com/ndungtse) <sub>&#64;ndungtse</sub> | **445** | 311 | 120 | 0 | 0 |
-| 248 | [Hikma Hamza](https://github.com/Hikma-codes) <sub>&#64;Hikma-codes</sub> | **442** | 420 | 7 | 0 | 0 |
-| 249 | [Niyonzima Nshuti Fabrice](https://github.com/nshutifabrice09) <sub>&#64;nshutifabrice09</sub> | **439** | 425 | 0 | 0 | 0 |
+| 245 | [Niyonzima Nshuti Fabrice](https://github.com/nshutifabrice09) <sub>&#64;nshutifabrice09</sub> | **450** | 436 | 0 | 0 | 0 |
+| 246 | [Bonheur RUKWAYA](https://github.com/Bonheur2) <sub>&#64;Bonheur2</sub> | **448** | 436 | 0 | 0 | 0 |
+| 247 | [Nikita Mpuhwe](https://github.com/MpuhweNikita) <sub>&#64;MpuhweNikita</sub> | **448** | 425 | 0 | 0 | 0 |
+| 248 | [Ndungutse Charles](https://github.com/ndungtse) <sub>&#64;ndungtse</sub> | **445** | 311 | 120 | 0 | 0 |
+| 249 | [Hikma Hamza](https://github.com/Hikma-codes) <sub>&#64;Hikma-codes</sub> | **442** | 420 | 7 | 0 | 0 |
 | 250 | [Alier Akuang Alier](https://github.com/apiel-max) <sub>&#64;apiel-max</sub> | **439** | 387 | 12 | 0 | 0 |
 
 </details>
@@ -1890,7 +1890,7 @@
 | 🥈 | [Muragijimana](https://github.com/richard457) <sub>&#64;richard457</sub> | **151** | #35 |
 | 🥉 | [Derrick](https://github.com/Derrick-MUGISHA) <sub>&#64;Derrick-MUGISHA</sub> | **107** | #14 |
 | 4 | [Yannick Musafiri](https://github.com/musayann) <sub>&#64;musayann</sub> | **102** | #194 |
-| 5 | [Nick-Lemy Kayiranga](https://github.com/Nick-Lemy) <sub>&#64;Nick-Lemy</sub> | **96** | #38 |
+| 5 | [Nick-Lemy Kayiranga](https://github.com/Nick-Lemy) <sub>&#64;Nick-Lemy</sub> | **96** | #39 |
 | 6 | [Samuel Mbabhazi](https://github.com/samuelmbabhazi) <sub>&#64;samuelmbabhazi</sub> | **79** | #15 |
 | 7 | [Dimitri Kwihangana](https://github.com/DimitriKwihangana) <sub>&#64;DimitriKwihangana</sub> | **67** | #388 |
 | 8 | [tita](https://github.com/tresor-01) <sub>&#64;tresor-01</sub> | **64** | #243 |
@@ -1913,7 +1913,7 @@
 | 7 | [Aime Malaika](https://github.com/aimemalaika) <sub>&#64;aimemalaika</sub> | **159** | #259 |
 | 8 | [Josephat Sangwa](https://github.com/Josephat-S) <sub>&#64;Josephat-S</sub> | **136** | #68 |
 | 9 | [Pelin Mutanguha](https://github.com/pelino250) <sub>&#64;pelino250</sub> | **134** | #358 |
-| 10 | [Nick-Lemy Kayiranga](https://github.com/Nick-Lemy) <sub>&#64;Nick-Lemy</sub> | **111** | #38 |
+| 10 | [Nick-Lemy Kayiranga](https://github.com/Nick-Lemy) <sub>&#64;Nick-Lemy</sub> | **111** | #39 |
 
 </details>
 

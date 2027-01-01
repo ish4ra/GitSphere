@@ -633,23 +633,23 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/RobertSkalko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertSkalko/Old-Mine-and-Slash"><b>RobertSkalko/Old-Mine-and-Slash</b></a><br><sub>Repo for my minecraft mod</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">30</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/pyblake2"><b>dchest/pyblake2</b></a> <sub>archived</sub><br><sub>Python extension module implementing BLAKE2 hash function</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/Ivamic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivamic/immich-steward"><b>Ivamic/immich-steward</b></a><br><sub>Self-hosted companion for Immich that finds where photos without GPS were taken. Suggestions from photos taken close in…</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>

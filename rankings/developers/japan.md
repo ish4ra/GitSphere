@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,385</b></td>
+<td align="right"><b>41,387</b></td>
 <td align="right">393</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -172,14 +172,14 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Shougo"><img src="https://avatars.githubusercontent.com/u/41495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shougo"><b>Shougo</b></a><br><sub>&#64;Shougo</sub></td>
-<td align="right"><b>5,017</b></td>
+<td align="right"><b>5,018</b></td>
 <td align="right">220</td>
 <td><sub>Japan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/AtsushiSakai"><img src="https://avatars.githubusercontent.com/u/3813847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AtsushiSakai"><b>Atsushi Sakai</b></a><br><sub>&#64;AtsushiSakai</sub></td>
-<td align="right"><b>4,905</b></td>
+<td align="right"><b>4,906</b></td>
 <td align="right">211</td>
 <td><sub>Kanagawa, Japan</sub></td>
 </tr>
@@ -1020,9 +1020,9 @@
 | 378 | [Jonathan Underwood](https://github.com/junderw) <sub>&#64;junderw</sub> | **497** | 141 | <sub>Tokyo, Japan</sub> |
 | 379 | [Satoshi Tagomori](https://github.com/tagomoris) <sub>&#64;tagomoris</sub> | **492** | 192 | <sub>Tokyo</sub> |
 | 380 | [Hiroshi Ogawa](https://github.com/hi-ogawa) <sub>&#64;hi-ogawa</sub> | **491** | 419 | <sub>Japan</sub> |
-| 381 | [Toru Komatsu](https://github.com/utam0k) <sub>&#64;utam0k</sub> | **490** | 106 | <sub>Japan</sub> |
-| 382 | [syumai](https://github.com/syumai) <sub>&#64;syumai</sub> | **489** | 246 | <sub>Tokyo, Japan</sub> |
-| 383 | [しいたけ](https://github.com/yuroyoro) <sub>&#64;yuroyoro</sub> | **489** | 156 | <sub>Tokyo</sub> |
+| 381 | [しいたけ](https://github.com/yuroyoro) <sub>&#64;yuroyoro</sub> | **490** | 156 | <sub>Tokyo</sub> |
+| 382 | [Toru Komatsu](https://github.com/utam0k) <sub>&#64;utam0k</sub> | **490** | 106 | <sub>Japan</sub> |
+| 383 | [syumai](https://github.com/syumai) <sub>&#64;syumai</sub> | **489** | 246 | <sub>Tokyo, Japan</sub> |
 | 384 | [Ryo Ota](https://github.com/nwtgck) <sub>&#64;nwtgck</sub> | **488** | 476 | <sub>Japan</sub> |
 | 385 | [κeen](https://github.com/KeenS) <sub>&#64;KeenS</sub> | **487** | 218 | <sub>Tokyo, Japan</sub> |
 | 386 | [jsakamoto](https://github.com/jsakamoto) <sub>&#64;jsakamoto</sub> | **486** | 226 | <sub>Japan</sub> |
@@ -1078,11 +1078,11 @@
 | 436 | [diwup](https://github.com/diwu) <sub>&#64;diwu</sub> | **433** | 19 | <sub>Tokyo, Japan</sub> |
 | 437 | [Kei Kamikawa](https://github.com/Code-Hex) <sub>&#64;Code-Hex</sub> | **432** | 296 | <sub>Okinawa, Japan</sub> |
 | 438 | [Manato Kameya](https://github.com/Grabacr07) <sub>&#64;Grabacr07</sub> | **432** | 14 | <sub>Tokyo, Japan</sub> |
-| 439 | [Prem Sichanugrist](https://github.com/sikachu) <sub>&#64;sikachu</sub> | **431** | 166 | <sub>Tokyo, Japan</sub> |
-| 440 | [Suguru Namura](https://github.com/suguru) <sub>&#64;suguru</sub> | **430** | 53 | <sub>Tokyo</sub> |
-| 441 | [Koki Saitoh](https://github.com/koki0702) <sub>&#64;koki0702</sub> | **430** | 22 | <sub>Tokyo</sub> |
-| 442 | [Yasuhito Nagatomo](https://github.com/ynagatomo) <sub>&#64;ynagatomo</sub> | **430** | 21 | <sub>Tokyo, Japan</sub> |
-| 443 | [Nanashi.](https://github.com/sevenc-nanashi) <sub>&#64;sevenc-nanashi</sub> | **429** | 520 | <sub>Tokyo, Japan</sub> |
+| 439 | [Nanashi.](https://github.com/sevenc-nanashi) <sub>&#64;sevenc-nanashi</sub> | **431** | 520 | <sub>Tokyo, Japan</sub> |
+| 440 | [Prem Sichanugrist](https://github.com/sikachu) <sub>&#64;sikachu</sub> | **431** | 166 | <sub>Tokyo, Japan</sub> |
+| 441 | [Suguru Namura](https://github.com/suguru) <sub>&#64;suguru</sub> | **430** | 53 | <sub>Tokyo</sub> |
+| 442 | [Koki Saitoh](https://github.com/koki0702) <sub>&#64;koki0702</sub> | **430** | 22 | <sub>Tokyo</sub> |
+| 443 | [Yasuhito Nagatomo](https://github.com/ynagatomo) <sub>&#64;ynagatomo</sub> | **430** | 21 | <sub>Tokyo, Japan</sub> |
 | 444 | [Taku Kudo](https://github.com/taku910) <sub>&#64;taku910</sub> | **429** | 23 | <sub>Tokyo, Japan</sub> |
 | 445 | [Jasonkay](https://github.com/JasonkayZK) <sub>&#64;JasonkayZK</sub> | **428** | 111 | <sub>Japan, Tokyo</sub> |
 | 446 | [Takashi Suwa](https://github.com/gfngfn) <sub>&#64;gfngfn</sub> | **428** | 90 | <sub>Kyoto, Japan</sub> |
@@ -1172,9 +1172,9 @@
 | 522 | [Shotaro Nakamura](https://github.com/nakasyou) <sub>&#64;nakasyou</sub> | **376** | 377 | <sub>Tokyo, Japan</sub> |
 | 523 | [Soutaro Matsumoto](https://github.com/soutaro) <sub>&#64;soutaro</sub> | **375** | 193 | <sub>Tokyo, Japan</sub> |
 | 524 | [Kazuki Ota](https://github.com/runceel) <sub>&#64;runceel</sub> | **373** | 507 | <sub>Japan</sub> |
-| 525 | [Kenta Iwasaki](https://github.com/iwasaki-kenta) <sub>&#64;iwasaki-kenta</sub> | **373** | 52 | <sub>Okayama, Japan</sub> |
-| 526 | [Hattori Satoshi](https://github.com/satoshi0212) <sub>&#64;satoshi0212</sub> | **373** | 29 | <sub>Tokyo</sub> |
-| 527 | [Tsutomu Kawamura](https://github.com/cognitom) <sub>&#64;cognitom</sub> | **372** | 149 | <sub>Tokyo</sub> |
+| 525 | [Tsutomu Kawamura](https://github.com/cognitom) <sub>&#64;cognitom</sub> | **373** | 149 | <sub>Tokyo</sub> |
+| 526 | [Kenta Iwasaki](https://github.com/iwasaki-kenta) <sub>&#64;iwasaki-kenta</sub> | **373** | 52 | <sub>Okayama, Japan</sub> |
+| 527 | [Hattori Satoshi](https://github.com/satoshi0212) <sub>&#64;satoshi0212</sub> | **373** | 29 | <sub>Tokyo</sub> |
 | 528 | [uhooi](https://github.com/uhooi) <sub>&#64;uhooi</sub> | **372** | 127 | <sub>Japan</sub> |
 | 529 | [Dayuan Jiang](https://github.com/DayuanJiang) <sub>&#64;DayuanJiang</sub> | **372** | 55 | <sub>Tokyo</sub> |
 | 530 | [MURAOKA Taro](https://github.com/koron) <sub>&#64;koron</sub> | **371** | 398 | <sub>Tokyo, Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 229 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 229 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bahattinyunus"><img src="https://avatars.githubusercontent.com/u/83650878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bahattinyunus"><b>Bahattin Yunus ÇETİN</b></a><br><sub>&#64;bahattinyunus</sub></td>
-<td align="right"><b>10,082</b></td>
+<td align="right"><b>10,084</b></td>
 <td align="right">461</td>
 <td><sub>Ankara</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/raxwqx"><img src="https://avatars.githubusercontent.com/u/206616063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raxwqx"><b>𝐒𝐭𝐲𝐱HQ</b></a><br><sub>&#64;raxwqx</sub></td>
-<td align="right"><b>1,162</b></td>
+<td align="right"><b>1,166</b></td>
 <td align="right">21</td>
 <td><sub>Türkiye</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/alicankiraz1"><img src="https://avatars.githubusercontent.com/u/167613664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicankiraz1"><b>Alican Kiraz</b></a><br><sub>&#64;alicankiraz1</sub></td>
-<td align="right"><b>964</b></td>
+<td align="right"><b>963</b></td>
 <td align="right">28</td>
 <td><sub>Istanbul</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 166 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 166 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

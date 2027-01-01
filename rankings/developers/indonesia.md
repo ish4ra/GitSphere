@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rasidi3112"><img src="https://avatars.githubusercontent.com/u/129738392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasidi3112"><b>Ahmad-Rasidi</b></a><br><sub>&#64;rasidi3112</sub></td>
-<td align="right"><b>6,816</b></td>
+<td align="right"><b>6,814</b></td>
 <td align="right">89</td>
 <td><sub>Lombok, Indonesia</sub></td>
 </tr>
@@ -891,9 +891,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Dika Ardianta](https://github.com/DikaArdnt) <sub>&#64;DikaArdnt</sub> | **308** | 53 | <sub>Blitar, Jawa Timur, Indonesia</sub> |
-| 252 | [Furqanil Taqwa](https://github.com/Linaqruf) <sub>&#64;Linaqruf</sub> | **308** | 13 | <sub>Padang, Indonesia</sub> |
-| 253 | [Mas Elkhanza](https://github.com/mas-elkhanza) <sub>&#64;mas-elkhanza</sub> | **308** | 4 | <sub>Yogyakarta</sub> |
-| 254 | [Linda](https://github.com/withLinda) <sub>&#64;withLinda</sub> | **307** | 42 | <sub>Indonesia</sub> |
+| 252 | [Linda](https://github.com/withLinda) <sub>&#64;withLinda</sub> | **308** | 42 | <sub>Indonesia</sub> |
+| 253 | [Furqanil Taqwa](https://github.com/Linaqruf) <sub>&#64;Linaqruf</sub> | **308** | 13 | <sub>Padang, Indonesia</sub> |
+| 254 | [Mas Elkhanza](https://github.com/mas-elkhanza) <sub>&#64;mas-elkhanza</sub> | **308** | 4 | <sub>Yogyakarta</sub> |
 | 255 | [Iqbal Rifai](https://github.com/py7hon) <sub>&#64;py7hon</sub> | **306** | 179 | <sub>Yogyakarta, Indonesia</sub> |
 | 256 | [Sri Lutfiya Dwiyeni](https://github.com/rilufiyy) <sub>&#64;rilufiyy</sub> | **306** | 39 | <sub>Bandung, Indonesia</sub> |
 | 257 | [Fikri Maulana](https://github.com/fikrimln16) <sub>&#64;fikrimln16</sub> | **305** | 49 | <sub>Bandung</sub> |

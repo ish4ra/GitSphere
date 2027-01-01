@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/JuxhinDB"><img src="https://avatars.githubusercontent.com/u/8005101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuxhinDB"><b>Juxhin</b></a><br><sub>&#64;JuxhinDB</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">47</td>
 <td><sub>Malta</sub></td>
 </tr>

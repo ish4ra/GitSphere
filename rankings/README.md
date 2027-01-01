@@ -54,7 +54,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 1 | 🇪🇬 [Egypt](./egypt.md) | 🟢 100 | 285k | <sub>D4Vinci/Scrapling · ★ 111k</sub> |
 | 2 | 🇳🇬 [Nigeria](./nigeria.md) | 🟢 100 | 138k | <sub>abiosoft/colima · ★ 32k</sub> |
 | 3 | 🇿🇦 [South Africa](./south-africa.md) | 🟢 100 | 128k | <sub>cobusgreyling/loop-engineering · ★ 12k</sub> |
-| 4 | 🇲🇦 [Morocco](./morocco.md) | 🟢 100 | 120k | <sub>NawfalMotii79/PLFM&#95;RADAR · ★ 28k</sub> |
+| 4 | 🇲🇦 [Morocco](./morocco.md) | 🟢 100 | 119k | <sub>NawfalMotii79/PLFM&#95;RADAR · ★ 28k</sub> |
 | 5 | 🇰🇪 [Kenya](./kenya.md) | 🟢 100 | 73k | <sub>maxwellito/vivus · ★ 16k</sub> |
 | 6 | 🇹🇳 [Tunisia](./tunisia.md) | 🟢 100 | 54k | <sub>rayenghanmi/RyTuneX · ★ 5.7k</sub> |
 | 7 | 🇩🇿 [Algeria](./algeria.md) | 🟢 100 | 54k | <sub>Manisso/fsociety · ★ 13k</sub> |
@@ -108,7 +108,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 55 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 100 | 66 | <sub>benildebonfim/Proj&#95;Apresentacao · ★ 2</sub> |
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 100 | 59 | <sub>ssrb/mega-structure · ★ 18</sub> |
 | 57 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 100 | 43 | <sub>nibblesoft/dictionary-thesaurus · ★ 9</sub> |
-| 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 100 | 35 | <sub>faustfizz/footup · ★ 9</sub> |
+| 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 100 | 34 | <sub>faustfizz/footup · ★ 9</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 100 | 21 | <sub>ituknown/GitBook · ★ 4</sub> |
 
 ### 🌏 Asia
@@ -198,7 +198,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
 | 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 252k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 230k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
-| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 224k | <sub>Niko1221/Strata · ★ 72k</sub> |
+| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 223k | <sub>Niko1221/Strata · ★ 72k</sub> |
 | 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 217k | <sub>the-shop/mitnc · ★ 26k</sub> |
 | 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 185k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
@@ -258,7 +258,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.3k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
 | 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 956 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
-| 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
+| 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 952 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 813 | <sub>XileHUD/poe&#95;overlay · ★ 156</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 807 | <sub>astros3x/Astri · ★ 134</sub> |

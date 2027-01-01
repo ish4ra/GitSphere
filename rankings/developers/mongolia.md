@@ -1261,10 +1261,10 @@
 | 611 | [zolko](https://github.com/zolushka1) <sub>&#64;zolushka1</sub> | **2** | 10 | <sub>Ulaanbaatar</sub> |
 | 612 | [Galkhuu Amgalanbaatar](https://github.com/Amgalanbaatar888) <sub>&#64;Amgalanbaatar888</sub> | **2** | 9 | <sub>Ulaanbaatar</sub> |
 | 613 | [Dashnyam Bayarsaikhan](https://github.com/DashnyamB) <sub>&#64;DashnyamB</sub> | **2** | 9 | <sub>Mongolia</sub> |
-| 614 | [zulnemekh](https://github.com/zulnemekh) <sub>&#64;zulnemekh</sub> | **2** | 9 | <sub>Mongolia ulaanbaatar</sub> |
-| 615 | [Badrakh](https://github.com/bbadrakh) <sub>&#64;bbadrakh</sub> | **2** | 8 | <sub>Mongolia/Ulaanbaatar</sub> |
-| 616 | [Egshiglen Enkhtuya](https://github.com/Egshiglen0317) <sub>&#64;Egshiglen0317</sub> | **2** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 617 | [ELFcoderig](https://github.com/ELF123blahblah) <sub>&#64;ELF123blahblah</sub> | **2** | 8 | <sub>Mongolia</sub> |
+| 614 | [ELFcoderig](https://github.com/ELF123blahblah) <sub>&#64;ELF123blahblah</sub> | **2** | 9 | <sub>Mongolia</sub> |
+| 615 | [zulnemekh](https://github.com/zulnemekh) <sub>&#64;zulnemekh</sub> | **2** | 9 | <sub>Mongolia ulaanbaatar</sub> |
+| 616 | [Badrakh](https://github.com/bbadrakh) <sub>&#64;bbadrakh</sub> | **2** | 8 | <sub>Mongolia/Ulaanbaatar</sub> |
+| 617 | [Egshiglen Enkhtuya](https://github.com/Egshiglen0317) <sub>&#64;Egshiglen0317</sub> | **2** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 618 | [Gantushig Saruul](https://github.com/Gantushig77) <sub>&#64;Gantushig77</sub> | **2** | 8 | <sub>Ulaanbaatar Mongolia</sub> |
 | 619 | [Ж.Дашдэмбэрэл](https://github.com/msue-mzt) <sub>&#64;msue-mzt</sub> | **2** | 8 | <sub>mongolia</sub> |
 | 620 | [Numad labs](https://github.com/numadlabs) <sub>&#64;numadlabs</sub> | **2** | 8 | <sub>Mongolia</sub> |

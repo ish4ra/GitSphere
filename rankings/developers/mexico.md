@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/LeonidasEsteban"><img src="https://avatars.githubusercontent.com/u/1150114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonidasEsteban"><b>Leonidas Esteban</b></a><br><sub>&#64;LeonidasEsteban</sub></td>
-<td align="right"><b>5,094</b></td>
+<td align="right"><b>5,093</b></td>
 <td align="right">210</td>
 <td><sub>Ciudad de México</sub></td>
 </tr>
@@ -1057,7 +1057,7 @@
 | 415 | [Ligorio Edwin](https://github.com/LigorioSalgado) <sub>&#64;LigorioSalgado</sub> | **105** | 121 | <sub>Mexico City</sub> |
 | 416 | [Rene Alejandro Calderón (Debuggeando Id…](https://github.com/alejandrocalderonhernandez) <sub>&#64;alejandrocalderonhernandez</sub> | **105** | 115 | <sub>Mexico</sub> |
 | 417 | [Juan Pablo Escobar L](https://github.com/juanpabloe) <sub>&#64;juanpabloe</sub> | **105** | 20 | <sub>México</sub> |
-| 418 | [Arandi López](https://github.com/arandilopez) <sub>&#64;arandilopez</sub> | **104** | 115 | <sub>Mexico</sub> |
+| 418 | [Arandi López](https://github.com/arandilopez) <sub>&#64;arandilopez</sub> | **104** | 117 | <sub>Mexico</sub> |
 | 419 | [Leonel González Vidales](https://github.com/leonelgv) <sub>&#64;leonelgv</sub> | **104** | 90 | <sub>México</sub> |
 | 420 | [Héctor Cerón Figueroa](https://github.com/Telematica) <sub>&#64;Telematica</sub> | **104** | 40 | <sub>Guadalajara, Jalisco; México</sub> |
 | 421 | [Zane Selvans](https://github.com/zaneselvans) <sub>&#64;zaneselvans</sub> | **104** | 27 | <sub>Chiapas, México</sub> |

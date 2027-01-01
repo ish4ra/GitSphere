@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Jamkris"><img src="https://avatars.githubusercontent.com/u/82251632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jamkris"><b>SeungHyun</b></a><br><sub>&#64;Jamkris</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>736</b></td>
 <td align="right">21</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -798,8 +798,8 @@
 | 164 | [bryandlee](https://github.com/bryandlee) <sub>&#64;bryandlee</sub> | **464** | 14 | <sub>Seoul, Korea</sub> |
 | 165 | [Hyunjae Chung](https://github.com/lidarbtc) <sub>&#64;lidarbtc</sub> | **461** | 80 | <sub>South Korea</sub> |
 | 166 | [Sungdong Kim](https://github.com/DSKSD) <sub>&#64;DSKSD</sub> | **461** | 57 | <sub>Seoul</sub> |
-| 167 | [Jaeseung Ha](https://github.com/ipkn) <sub>&#64;ipkn</sub> | **461** | 46 | <sub>Seoul, Republic of Korea</sub> |
-| 168 | [Martin Steinegger](https://github.com/martin-steinegger) <sub>&#64;martin-steinegger</sub> | **460** | 49 | <sub>Korea</sub> |
+| 167 | [Martin Steinegger](https://github.com/martin-steinegger) <sub>&#64;martin-steinegger</sub> | **461** | 49 | <sub>Korea</sub> |
+| 168 | [Jaeseung Ha](https://github.com/ipkn) <sub>&#64;ipkn</sub> | **461** | 46 | <sub>Seoul, Republic of Korea</sub> |
 | 169 | [Jinyoung Eom](https://github.com/eomjinyoung) <sub>&#64;eomjinyoung</sub> | **460** | 16 | <sub>SOUTH KOREA</sub> |
 | 170 | [Chungsub Kim](https://github.com/subicura) <sub>&#64;subicura</sub> | **459** | 116 | <sub>seoul</sub> |
 | 171 | [Heewon Jeon(gogamza)](https://github.com/haven-jeon) <sub>&#64;haven-jeon</sub> | **458** | 146 | <sub>Seoul,Korea</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 148 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 148 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

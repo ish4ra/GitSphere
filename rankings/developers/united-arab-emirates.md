@@ -743,8 +743,8 @@
 | 109 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **266** | 38 | <sub>Ras Al-Khaimah</sub> |
 | 110 | [Bilawal Hameed](https://github.com/bih) <sub>&#64;bih</sub> | **265** | 50 | <sub>Dubai, UAE</sub> |
 | 111 | [Murat Mehmet Akin](https://github.com/thedejaware) <sub>&#64;thedejaware</sub> | **264** | 23 | <sub>Dubai</sub> |
-| 112 | [Naji El Kotob](https://github.com/NajiElKotob) <sub>&#64;NajiElKotob</sub> | **262** | 139 | <sub>United Arab Emirates</sub> |
-| 113 | [Robin Ebers](https://github.com/robinebers) <sub>&#64;robinebers</sub> | **261** | 30 | <sub>Dubai</sub> |
+| 112 | [Robin Ebers](https://github.com/robinebers) <sub>&#64;robinebers</sub> | **263** | 30 | <sub>Dubai</sub> |
+| 113 | [Naji El Kotob](https://github.com/NajiElKotob) <sub>&#64;NajiElKotob</sub> | **262** | 139 | <sub>United Arab Emirates</sub> |
 | 114 | [Yankee](https://github.com/yankeexe) <sub>&#64;yankeexe</sub> | **259** | 114 | <sub>Abu Dhabi</sub> |
 | 115 | [Arsenii Kulikov](https://github.com/klkvr) <sub>&#64;klkvr</sub> | **259** | 45 | <sub>Dubai, United Arab Emirates</sub> |
 | 116 | [Tanujit Chakraborty](https://github.com/ctanujit) <sub>&#64;ctanujit</sub> | **258** | 33 | <sub>Abu Dhabi</sub> |

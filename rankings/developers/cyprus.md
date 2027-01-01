@@ -942,8 +942,8 @@
 | 300 | [PAVEL MUNTYAN](https://github.com/PavelMuntyan) <sub>&#64;PavelMuntyan</sub> | **30** | 4 | <sub>CYPRUS</sub> |
 | 301 | [HOSAM AL-HAMWI](https://github.com/hosamalhamwi) <sub>&#64;hosamalhamwi</sub> | **30** | 3 | <sub>Cyprus/Iskele</sub> |
 | 302 | [Vlad Nadymov](https://github.com/nadyyym) <sub>&#64;nadyyym</sub> | **29** | 49 | <sub>Limassol</sub> |
-| 303 | [Vladimir Sotnikov](https://github.com/vvsotnikov) <sub>&#64;vvsotnikov</sub> | **29** | 39 | <sub>Cyprus, Paphos</sub> |
-| 304 | [Dmitry Zinin](https://github.com/Kami-no) <sub>&#64;Kami-no</sub> | **29** | 31 | <sub>Cyprus</sub> |
+| 303 | [Vladimir Sotnikov](https://github.com/vvsotnikov) <sub>&#64;vvsotnikov</sub> | **29** | 40 | <sub>Cyprus, Paphos</sub> |
+| 304 | [Dmitry Zinin](https://github.com/Kami-no) <sub>&#64;Kami-no</sub> | **29** | 34 | <sub>Cyprus</sub> |
 | 305 | [Ahmet Kirmizi](https://github.com/Ahmet-Kirmizi) <sub>&#64;Ahmet-Kirmizi</sub> | **29** | 27 | <sub>Cyprus</sub> |
 | 306 | [Ali](https://github.com/alidevecioglu) <sub>&#64;alidevecioglu</sub> | **29** | 22 | <sub>Cyprus</sub> |
 | 307 | [Efstathios Stivaros](https://github.com/Stivaros) <sub>&#64;Stivaros</sub> | **29** | 22 | <sub>Limassol, Cyprus</sub> |

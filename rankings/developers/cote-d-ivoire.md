@@ -1572,13 +1572,13 @@
 | 914 | [DigitalPaye Côte d&#39;Ivoire](https://github.com/digitalpaye) <sub>&#64;digitalpaye</sub> | **1** | 7 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 915 | [Dramane ouedy](https://github.com/DramaneOuedy) <sub>&#64;DramaneOuedy</sub> | **1** | 7 | <sub>Abidjan</sub> |
 | 916 | [TRAORE Khadidia Mahamane](https://github.com/khadidiamahamane) <sub>&#64;khadidiamahamane</sub> | **1** | 7 | <sub>Abidjan , Côte d&#39;Ivoire</sub> |
-| 917 | [Samuel Yapi](https://github.com/svmi31) <sub>&#64;svmi31</sub> | **1** | 7 | <sub>Abidjan</sub> |
-| 918 | [Scooter Bug](https://github.com/yvesrolandore) <sub>&#64;yvesrolandore</sub> | **1** | 7 | <sub>Abidjan</sub> |
-| 919 | [ASSANDE ALEXANDRE ATTA](https://github.com/attaa1) <sub>&#64;attaa1</sub> | **1** | 6 | <sub>ABIDJAN</sub> |
-| 920 | [Estelle Kouassi](https://github.com/EstelleKouassi) <sub>&#64;EstelleKouassi</sub> | **1** | 6 | <sub>Yamoussoukro, Côte d&#39;Ivoire</sub> |
-| 921 | [Hermes trading IA Company](https://github.com/hermes-bot2008) <sub>&#64;hermes-bot2008</sub> | **1** | 6 | <sub>Côte d&#39;Ivoire</sub> |
-| 922 | [Jean Louis Boli](https://github.com/iambolbi) <sub>&#64;iambolbi</sub> | **1** | 6 | <sub>Côte d&#39;ivoire</sub> |
-| 923 | [Angora Loïc](https://github.com/loic04) <sub>&#64;loic04</sub> | **1** | 6 | <sub>abidjan,Côte d&#39;ivoire</sub> |
+| 917 | [Angora Loïc](https://github.com/loic04) <sub>&#64;loic04</sub> | **1** | 7 | <sub>abidjan,Côte d&#39;ivoire</sub> |
+| 918 | [Samuel Yapi](https://github.com/svmi31) <sub>&#64;svmi31</sub> | **1** | 7 | <sub>Abidjan</sub> |
+| 919 | [Scooter Bug](https://github.com/yvesrolandore) <sub>&#64;yvesrolandore</sub> | **1** | 7 | <sub>Abidjan</sub> |
+| 920 | [ASSANDE ALEXANDRE ATTA](https://github.com/attaa1) <sub>&#64;attaa1</sub> | **1** | 6 | <sub>ABIDJAN</sub> |
+| 921 | [Estelle Kouassi](https://github.com/EstelleKouassi) <sub>&#64;EstelleKouassi</sub> | **1** | 6 | <sub>Yamoussoukro, Côte d&#39;Ivoire</sub> |
+| 922 | [Hermes trading IA Company](https://github.com/hermes-bot2008) <sub>&#64;hermes-bot2008</sub> | **1** | 6 | <sub>Côte d&#39;Ivoire</sub> |
+| 923 | [Jean Louis Boli](https://github.com/iambolbi) <sub>&#64;iambolbi</sub> | **1** | 6 | <sub>Côte d&#39;ivoire</sub> |
 | 924 | [DRO LUCIEN](https://github.com/lucianoo8) <sub>&#64;lucianoo8</sub> | **1** | 6 | <sub>IVORY - COAST</sub> |
 | 925 | [Michel KOUADIO](https://github.com/micke-devs) <sub>&#64;micke-devs</sub> | **1** | 6 | <sub>Ivory Cost, Abidjan</sub> |
 | 926 | [Zoh Aubin](https://github.com/Sarrus36D) <sub>&#64;Sarrus36D</sub> | **1** | 6 | <sub>Abidjan - Côte d&#39;Ivoire</sub> |

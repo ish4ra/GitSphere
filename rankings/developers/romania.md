@@ -838,12 +838,12 @@
 | 204 | [Tarek Bohdima](https://github.com/Tarek-Bohdima) <sub>&#64;Tarek-Bohdima</sub> | **108** | 25 | <sub>Bucharest, Romania</sub> |
 | 205 | [sei](https://github.com/H3ALINGBREEZE) <sub>&#64;H3ALINGBREEZE</sub> | **108** | 0 | <sub>Safe server spawn or hoyo area.…</sub> |
 | 206 | [Kuran Kaname](https://github.com/celtare21) <sub>&#64;celtare21</sub> | **107** | 102 | <sub>Romania</sub> |
-| 207 | [Catalin Cristu](https://github.com/catalinc) <sub>&#64;catalinc</sub> | **107** | 40 | <sub>Bucharest, Romania</sub> |
-| 208 | [Cristi Pufu](https://github.com/cristipufu) <sub>&#64;cristipufu</sub> | **107** | 34 | <sub>Bucharest</sub> |
-| 209 | [Mihai Vilcu](https://github.com/mihai-vlc) <sub>&#64;mihai-vlc</sub> | **106** | 110 | <sub>Romania</sub> |
-| 210 | [Alex Objelean](https://github.com/alexo) <sub>&#64;alexo</sub> | **106** | 69 | <sub>Cluj-Napoca, Romania</sub> |
-| 211 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **106** | 59 | <sub>Bucharest</sub> |
-| 212 | [Alexandra Iordache](https://github.com/alxiord) <sub>&#64;alxiord</sub> | **106** | 41 | <sub>Bucharest</sub> |
+| 207 | [Cristi Pufu](https://github.com/cristipufu) <sub>&#64;cristipufu</sub> | **107** | 30 | <sub>Bucharest</sub> |
+| 208 | [Mihai Vilcu](https://github.com/mihai-vlc) <sub>&#64;mihai-vlc</sub> | **106** | 110 | <sub>Romania</sub> |
+| 209 | [Alex Objelean](https://github.com/alexo) <sub>&#64;alexo</sub> | **106** | 69 | <sub>Cluj-Napoca, Romania</sub> |
+| 210 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **106** | 59 | <sub>Bucharest</sub> |
+| 211 | [Alexandra Iordache](https://github.com/alxiord) <sub>&#64;alxiord</sub> | **106** | 41 | <sub>Bucharest</sub> |
+| 212 | [Catalin Cristu](https://github.com/catalinc) <sub>&#64;catalinc</sub> | **106** | 40 | <sub>Bucharest, Romania</sub> |
 | 213 | [Andrei Silviu Dragnea](https://github.com/andreisilviudragnea) <sub>&#64;andreisilviudragnea</sub> | **105** | 119 | <sub>Bucharest, Romania</sub> |
 | 214 | [Andrei Diaconu](https://github.com/andreidiaconu) <sub>&#64;andreidiaconu</sub> | **105** | 43 | <sub>Iasi, Romania</sub> |
 | 215 | [Oana Dima](https://github.com/DimaOanaTeodora) <sub>&#64;DimaOanaTeodora</sub> | **105** | 38 | <sub>Bucharest, Romania</sub> |

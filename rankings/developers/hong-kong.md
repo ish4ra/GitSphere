@@ -1280,14 +1280,14 @@
 | 630 | [Energy](https://github.com/Energy0124) <sub>&#64;Energy0124</sub> | **72** | 161 | <sub>Hong Kong</sub> |
 | 631 | [Windham (DrKN) Wong](https://github.com/windhamwong) <sub>&#64;windhamwong</sub> | **72** | 41 | <sub>Hong Kong</sub> |
 | 632 | [Viren Mohindra](https://github.com/VirenMohindra) <sub>&#64;VirenMohindra</sub> | **72** | 35 | <sub>New York &#124; New Delhi &#124; Hong Kong</sub> |
-| 633 | [Harries](https://github.com/Harries) <sub>&#64;Harries</sub> | **72** | 28 | <sub>HongKong</sub> |
-| 634 | [Julian Mak](https://github.com/julianmak) <sub>&#64;julianmak</sub> | **72** | 16 | <sub>Hong Kong</sub> |
-| 635 | [LIU Jianbang](https://github.com/Henry1iu) <sub>&#64;Henry1iu</sub> | **72** | 8 | <sub>HONG KONG</sub> |
-| 636 | [Tianshuo Yang](https://github.com/TianshuoY) <sub>&#64;TianshuoY</sub> | **72** | 7 | <sub>Hong Kong</sub> |
-| 637 | [YoungDone](https://github.com/iDone) <sub>&#64;iDone</sub> | **71** | 539 | <sub>Shenzhen,Near Hong kong.</sub> |
-| 638 | [Eric Lam](https://github.com/eric2788) <sub>&#64;eric2788</sub> | **71** | 97 | <sub>Hong Kong</sub> |
-| 639 | [Wenbo Pan](https://github.com/wbopan) <sub>&#64;wbopan</sub> | **71** | 30 | <sub>Hong Kong</sub> |
-| 640 | [Hanlin Wang](https://github.com/WangHanLinHenry) <sub>&#64;WangHanLinHenry</sub> | **71** | 29 | <sub>Hong Kong</sub> |
+| 633 | [Hanlin Wang](https://github.com/WangHanLinHenry) <sub>&#64;WangHanLinHenry</sub> | **72** | 29 | <sub>Hong Kong</sub> |
+| 634 | [Harries](https://github.com/Harries) <sub>&#64;Harries</sub> | **72** | 28 | <sub>HongKong</sub> |
+| 635 | [Julian Mak](https://github.com/julianmak) <sub>&#64;julianmak</sub> | **72** | 16 | <sub>Hong Kong</sub> |
+| 636 | [LIU Jianbang](https://github.com/Henry1iu) <sub>&#64;Henry1iu</sub> | **72** | 8 | <sub>HONG KONG</sub> |
+| 637 | [Tianshuo Yang](https://github.com/TianshuoY) <sub>&#64;TianshuoY</sub> | **72** | 7 | <sub>Hong Kong</sub> |
+| 638 | [YoungDone](https://github.com/iDone) <sub>&#64;iDone</sub> | **71** | 539 | <sub>Shenzhen,Near Hong kong.</sub> |
+| 639 | [Eric Lam](https://github.com/eric2788) <sub>&#64;eric2788</sub> | **71** | 97 | <sub>Hong Kong</sub> |
+| 640 | [Wenbo Pan](https://github.com/wbopan) <sub>&#64;wbopan</sub> | **71** | 30 | <sub>Hong Kong</sub> |
 | 641 | [Awais](https://github.com/awaisrauf) <sub>&#64;awaisrauf</sub> | **71** | 19 | <sub>Hong Kong</sub> |
 | 642 | [Shengju Qian](https://github.com/TheSouthFrog) <sub>&#64;TheSouthFrog</sub> | **71** | 18 | <sub>Hong Kong</sub> |
 | 643 | [Walter (Zhe) Wang](https://github.com/WalterZWang) <sub>&#64;WalterZWang</sub> | **71** | 13 | <sub>Hong Kong SAR</sub> |

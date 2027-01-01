@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 828</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟢 406</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 840</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 406</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>828</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>840</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–828
+### Ranks 101–840
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -920,7 +920,7 @@
 | 278 | [senjoemunu](https://github.com/SENJOEMUNU) <sub>&#64;SENJOEMUNU</sub> | **2** | 0 | <sub>sierra leone</sub> |
 | 279 | [Mohamed Yankson Sankoh](https://github.com/syankson) <sub>&#64;syankson</sub> | **2** | 0 | <sub>Sierra Leone</sub> |
 | 280 | [Fatimah](https://github.com/Timah1999) <sub>&#64;Timah1999</sub> | **2** | 0 | <sub>Sierra leone, freetown</sub> |
-| 281 | [Mohamed Kortu Konneh](https://github.com/konneh-hub) <sub>&#64;konneh-hub</sub> | **1** | 50 | <sub>Sierra Leone</sub> |
+| 281 | [Mohamed Kortu Konneh](https://github.com/konneh-hub) <sub>&#64;konneh-hub</sub> | **1** | 51 | <sub>Sierra Leone</sub> |
 | 282 | [Ayorinde John](https://github.com/giantfoe) <sub>&#64;giantfoe</sub> | **1** | 49 | <sub>Freetown Sierra Leone</sub> |
 | 283 | [pessima&#95;au](https://github.com/pessima-au) <sub>&#64;pessima-au</sub> | **1** | 37 | <sub>Freetown, Sierra Leone</sub> |
 | 284 | [Peter Daniel Chadda Turay](https://github.com/Don-Chadda) <sub>&#64;Don-Chadda</sub> | **1** | 33 | <sub>Freetown, Sierra Leone</sub> |
@@ -956,190 +956,190 @@
 | 314 | [ub79045180](https://github.com/ub79045180) <sub>&#64;ub79045180</sub> | **1** | 9 | <sub>Freetown - Sierra Leone</sub> |
 | 315 | [CHUKWUEMEKA ONYEKAODIRI](https://github.com/CDatacentric) <sub>&#64;CDatacentric</sub> | **1** | 8 | <sub>Freetown, Sierra Leone</sub> |
 | 316 | [Hussein Al-Mansour](https://github.com/Husseinalmansour) <sub>&#64;Husseinalmansour</sub> | **1** | 8 | <sub>Sierra Leone, Freetown</sub> |
-| 317 | [Leonard.B.G.Coker](https://github.com/Leonard-Coker) <sub>&#64;Leonard-Coker</sub> | **1** | 8 | <sub>Sierra Leone</sub> |
-| 318 | [Simeon Stevenson TURAY (PhD)](https://github.com/ssturay) <sub>&#64;ssturay</sub> | **1** | 8 | <sub>Freetown, Sierra Leone</sub> |
-| 319 | [Eugene Jones](https://github.com/eugenejones55808) <sub>&#64;eugenejones55808</sub> | **1** | 7 | <sub>Sierra Leone</sub> |
-| 320 | [Umar-Bolokada](https://github.com/UmarBolokada) <sub>&#64;UmarBolokada</sub> | **1** | 7 | <sub>Western Area, Freetown</sub> |
-| 321 | [George Komeh](https://github.com/Bigdream321) <sub>&#64;Bigdream321</sub> | **1** | 6 | <sub>Freetown, Sierra Leone, West Af…</sub> |
-| 322 | [Bob Davies](https://github.com/bobdavies) <sub>&#64;bobdavies</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
-| 323 | [Jallohseray](https://github.com/Jahrulo) <sub>&#64;Jahrulo</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
-| 324 | [Alhaji Mansaray](https://github.com/alhajimans2) <sub>&#64;alhajimans2</sub> | **1** | 5 | <sub>Sierra Leone</sub> |
-| 325 | [C&#95;Ray Jalloh](https://github.com/C-RayJalloh) <sub>&#64;C-RayJalloh</sub> | **1** | 5 | <sub>freetown, Sierra Leone</sub> |
-| 326 | [Abdul Salim Gani](https://github.com/Officialsalim12) <sub>&#64;Officialsalim12</sub> | **1** | 5 | <sub>Sierra Leone</sub> |
-| 327 | [Patrick](https://github.com/shorlly4u) <sub>&#64;shorlly4u</sub> | **1** | 5 | <sub>Freetown, Sierra Leone</sub> |
-| 328 | [cigen bell](https://github.com/cbelltec) <sub>&#64;cbelltec</sub> | **1** | 4 | <sub>sierra leone</sub> |
-| 329 | [FODAY BANGURA](https://github.com/fodaybangura) <sub>&#64;fodaybangura</sub> | **1** | 4 | <sub>SIERRA LEONE</sub> |
-| 330 | [Coding Ninger](https://github.com/Joshua17-source) <sub>&#64;Joshua17-source</sub> | **1** | 4 | <sub>20 Kennedy Street, Fourah Bay,…</sub> |
-| 331 | [Mohamed A. Jalloh](https://github.com/majalloh232) <sub>&#64;majalloh232</sub> | **1** | 4 | <sub>Sierra Leone</sub> |
-| 332 | [Sahr Joseph Gborie](https://github.com/sahrjosephgborie1) <sub>&#64;sahrjosephgborie1</sub> | **1** | 4 | <sub>Freetwon, Sierra Leone</sub> |
-| 333 | [Samuel Idriss Kargbo](https://github.com/Samuel-Idriss) <sub>&#64;Samuel-Idriss</sub> | **1** | 4 | <sub>Makeni, Sierra Leone</sub> |
-| 334 | [Hamidu Barrie](https://github.com/Barriski) <sub>&#64;Barriski</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
-| 335 | [Ishmael Kargbo](https://github.com/dev-isho) <sub>&#64;dev-isho</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
-| 336 | [Hadji Bailor Barrie](https://github.com/Hadji27492) <sub>&#64;Hadji27492</sub> | **1** | 3 | <sub>FREETOWN, SIERRA LEONE, WEST AF…</sub> |
-| 337 | [Oyinlola Lawal](https://github.com/O-Yin) <sub>&#64;O-Yin</sub> | **1** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 338 | [EKO HOUSE OF CREATIVES](https://github.com/Rex22des) <sub>&#64;Rex22des</sub> | **1** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 339 | [Samba Conteh](https://github.com/solomonsamba) <sub>&#64;solomonsamba</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
-| 340 | [Valentine E. Shadi-Sesay](https://github.com/VALDOX-001) <sub>&#64;VALDOX-001</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
-| 341 | [Abu Bakar](https://github.com/abkamara88) <sub>&#64;abkamara88</sub> | **1** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 342 | [Lordpayload232](https://github.com/abupro59) <sub>&#64;abupro59</sub> | **1** | 2 | <sub>Sierra Leone</sub> |
-| 343 | [webdev](https://github.com/bahwebdev) <sub>&#64;bahwebdev</sub> | **1** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 344 | [Abubakarr Barrie](https://github.com/barrie12) <sub>&#64;barrie12</sub> | **1** | 2 | <sub>Sky Compound, Genet Lane, Kingt…</sub> |
-| 345 | [deededream](https://github.com/DIMAK-iak-2023) <sub>&#64;DIMAK-iak-2023</sub> | **1** | 2 | <sub>West Africa, Sierra Leone</sub> |
-| 346 | [EduNextSL](https://github.com/EduNextSL) <sub>&#64;EduNextSL</sub> | **1** | 2 | <sub>1 Silicon Hill, Mile 91, Sierra…</sub> |
-| 347 | [James Foday Conteh](https://github.com/JamesJamie007) <sub>&#64;JamesJamie007</sub> | **1** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 348 | [joseph-kandeh](https://github.com/joseph-kandeh) <sub>&#64;joseph-kandeh</sub> | **1** | 2 | <sub>Africa (Sierra Leone)</sub> |
-| 349 | [Momodu Alie Mansaray](https://github.com/Mansaray001) <sub>&#64;Mansaray001</sub> | **1** | 2 | <sub>Makeni, Sierra Leone</sub> |
-| 350 | [Abdul B Sesay](https://github.com/abdulbsesay) <sub>&#64;abdulbsesay</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 351 | [Agnes M. O. Gbla](https://github.com/Agnesgbla) <sub>&#64;Agnesgbla</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 352 | [Alieu BH Sesay](https://github.com/bhsesay) <sub>&#64;bhsesay</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 353 | [bmolleh255](https://github.com/bmolleh255) <sub>&#64;bmolleh255</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 354 | [Cho](https://github.com/chochoma) <sub>&#64;chochoma</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 355 | [CYPA-SL](https://github.com/cypa001-sl) <sub>&#64;cypa001-sl</sub> | **1** | 1 | <sub>SIerra Leone</sub> |
-| 356 | [DANIEL JAH](https://github.com/danielhandong) <sub>&#64;danielhandong</sub> | **1** | 1 | <sub>Freetown Sierra Leone</sub> |
-| 357 | [Divine Tech](https://github.com/divinetechvusials-ux) <sub>&#64;divinetechvusials-ux</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 358 | [Ezekiel Sesay](https://github.com/Eaziking2002) <sub>&#64;Eaziking2002</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 359 | [edith ai](https://github.com/edithai1) <sub>&#64;edithai1</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 360 | [Ishmael Foday Jibao Koroma](https://github.com/fjkoroma1529-web) <sub>&#64;fjkoroma1529-web</sub> | **1** | 1 | <sub>Njala University, Njala Campus,…</sub> |
-| 361 | [Foday Jihared Conteh](https://github.com/Foday-Jihared-Conteh) <sub>&#64;Foday-Jihared-Conteh</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 362 | [Alicia G](https://github.com/GEO357357) <sub>&#64;GEO357357</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 363 | [Ibrahim Jalloh](https://github.com/Ibrahimsjay) <sub>&#64;Ibrahimsjay</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 364 | [C&#95;Ray&#95;Codes](https://github.com/Jallohseray) <sub>&#64;Jallohseray</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 365 | [Kelvin Ibrown Jaward](https://github.com/kibrown) <sub>&#64;kibrown</sub> | **1** | 1 | <sub>Freetown/Sierra Leone, 10 Fergu…</sub> |
-| 366 | [Mohamed A B Kamara](https://github.com/Kkkkk999) <sub>&#64;Kkkkk999</sub> | **1** | 1 | <sub>Sierra Leone.</sub> |
-| 367 | [Osman Conteh](https://github.com/MaosCreation) <sub>&#64;MaosCreation</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 368 | [MOHAMED KABBA](https://github.com/MKABBA2020) <sub>&#64;MKABBA2020</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 369 | [Fayia Matthew Yondah](https://github.com/Moneyface) <sub>&#64;Moneyface</sub> | **1** | 1 | <sub>9 mamba ridge Black hall road F…</sub> |
-| 370 | [Mwah Bah](https://github.com/MwahBah) <sub>&#64;MwahBah</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 371 | [Thomas Patrick Conteh](https://github.com/supremo999) <sub>&#64;supremo999</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 372 | [Dr&#95;Kain&#95;Kord](https://github.com/tamba762000) <sub>&#64;tamba762000</sub> | **1** | 1 | <sub>sierra leone</sub> |
-| 373 | [TILT](https://github.com/tourismislifetours) <sub>&#64;tourismislifetours</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
-| 374 | [Dennis](https://github.com/52Sparta) <sub>&#64;52Sparta</sub> | **1** | 0 | <sub>Freetown, sierra Leone</sub> |
-| 375 | [Alimu Mansaray](https://github.com/alman10) <sub>&#64;alman10</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 376 | [Alpha Kamara](https://github.com/alphakamara) <sub>&#64;alphakamara</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 377 | [Daniel Falama](https://github.com/Daniel123falama) <sub>&#64;Daniel123falama</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 378 | [Felicia Garcia](https://github.com/fgarcia74) <sub>&#64;fgarcia74</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 379 | [Gray Coding Sierra Leone](https://github.com/graycodingsl) <sub>&#64;graycodingsl</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 380 | [Jesse Kamara](https://github.com/JesseAK) <sub>&#64;JesseAK</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 381 | [Julius Nicholson](https://github.com/juliusnicholson) <sub>&#64;juliusnicholson</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 382 | [SHEKU DINNEH KAMARA](https://github.com/kamarashekudinneh) <sub>&#64;kamarashekudinneh</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 383 | [LanzDjalo](https://github.com/LanzDjalo) <sub>&#64;LanzDjalo</sub> | **1** | 0 | <sub>Freetown Sierra Leone</sub> |
-| 384 | [leslie warburton](https://github.com/lesliewarburton) <sub>&#64;lesliewarburton</sub> | **1** | 0 | <sub>FREETOWN SIERRA LEONE</sub> |
-| 385 | [Maellet Bundu](https://github.com/maellet20) <sub>&#64;maellet20</sub> | **1** | 0 | <sub>4 Seaview, Lakka, Freetown, Sie…</sub> |
-| 386 | [Mohamed kabia](https://github.com/Mohamedkabi) <sub>&#64;Mohamedkabi</sub> | **1** | 0 | <sub>sierra Leone</sub> |
-| 387 | [Ibrahim George Foday](https://github.com/Saloneboy111) <sub>&#64;Saloneboy111</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 388 | [IbrahimRogers](https://github.com/Success232) <sub>&#64;Success232</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 389 | [Tamba Solomon Bonga](https://github.com/Tambasolomonbonga) <sub>&#64;Tambasolomonbonga</sub> | **1** | 0 | <sub>sierra leone</sub> |
-| 390 | [Tejan Sonnie](https://github.com/tejansonniy112-dotcom) <sub>&#64;tejansonniy112-dotcom</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
-| 391 | [Timothy Olele-Ojeah](https://github.com/tojeah-byte) <sub>&#64;tojeah-byte</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 392 | [Eager beaver](https://github.com/Eager1337) <sub>&#64;Eager1337</sub> | **0** | 70 | <sub>Sierra Leone</sub> |
-| 393 | [MARK MAKAVORE](https://github.com/MARK2430) <sub>&#64;MARK2430</sub> | **0** | 42 | <sub>Sierra Leone, BO City</sub> |
-| 394 | [Sid&#95;Kamz](https://github.com/Sids-web01) <sub>&#64;Sids-web01</sub> | **0** | 40 | <sub>Sierra Leone</sub> |
-| 395 | [Kelvin Maganigani](https://github.com/Alien2002) <sub>&#64;Alien2002</sub> | **0** | 35 | <sub>boko, Dar es salaam</sub> |
-| 396 | [johnkamara](https://github.com/johnkamara) <sub>&#64;johnkamara</sub> | **0** | 28 | <sub>Makeni. Northern Sierra Leone</sub> |
-| 397 | [Ibrahim Sorie Daramy](https://github.com/daramyibrahimsorie6-bot) <sub>&#64;daramyibrahimsorie6-bot</sub> | **0** | 27 | <sub>Freetown, Sierra Leone</sub> |
-| 398 | [Kadiatou Diallo](https://github.com/KDiall) <sub>&#64;KDiall</sub> | **0** | 27 | <sub>Sierra Leone</sub> |
-| 399 | [David Alusine Jeremiah Sankoh](https://github.com/sankoh-2000) <sub>&#64;sankoh-2000</sub> | **0** | 26 | <sub>Sierra Leone</sub> |
-| 400 | [Aliya Conteh](https://github.com/Aliyaconteh) <sub>&#64;Aliyaconteh</sub> | **0** | 24 | <sub>Makeni, Freetown Sierra Leone</sub> |
-| 401 | [Alhaji Abu Koroma](https://github.com/koromaalhajiabu) <sub>&#64;koromaalhajiabu</sub> | **0** | 21 | <sub>Freetown, Sierra Leone.</sub> |
-| 402 | [Alhaji Mansaray](https://github.com/alhajimansaray) <sub>&#64;alhajimansaray</sub> | **0** | 20 | <sub>Sierra Leone</sub> |
-| 403 | [Mohamed Billoh Barry](https://github.com/BillohMBarry) <sub>&#64;BillohMBarry</sub> | **0** | 20 | <sub>Sierra Leone</sub> |
-| 404 | [Aithusa](https://github.com/Aithusa-101) <sub>&#64;Aithusa-101</sub> | **0** | 19 | <sub>Sierra Leone</sub> |
-| 405 | [Maellet Bundu](https://github.com/bmaellet) <sub>&#64;bmaellet</sub> | **0** | 19 | <sub>Sierra Leone</sub> |
-| 406 | [Mohamed Kargbo](https://github.com/kargbodmohamed23-netizen) <sub>&#64;kargbodmohamed23-netizen</sub> | **0** | 19 | <sub>Freetown, Sierra Leone</sub> |
-| 407 | [Sylvanus Fannah](https://github.com/MajorSyl) <sub>&#64;MajorSyl</sub> | **0** | 19 | <sub>Freetown, Sierra Leone</sub> |
-| 408 | [Salieu Babah](https://github.com/SalieuBabah14-ux) <sub>&#64;SalieuBabah14-ux</sub> | **0** | 18 | <sub>Imatt Hill Station Freetown Sie…</sub> |
-| 409 | [Adams Momoh](https://github.com/Adamssmomoh) <sub>&#64;Adamssmomoh</sub> | **0** | 17 | <sub>sierra leone</sub> |
-| 410 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **0** | 17 | <sub>Sierra Leone</sub> |
-| 411 | [Abdul Aziz Abdulai](https://github.com/kingabdulai001) <sub>&#64;kingabdulai001</sub> | **0** | 16 | <sub>Freetown Sierra Leone</sub> |
-| 412 | [NULLIE JAMES](https://github.com/nulliejames) <sub>&#64;nulliejames</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
-| 413 | [Osman Abass Kamara](https://github.com/Osmanabasskay) <sub>&#64;Osmanabasskay</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
-| 414 | [Alpheous Conteh](https://github.com/Alpheous10) <sub>&#64;Alpheous10</sub> | **0** | 15 | <sub>Sierra Leone, Freetown</sub> |
-| 415 | [OsmanKawusuMomoh](https://github.com/momohosmankawusu-cmyk) <sub>&#64;momohosmankawusu-cmyk</sub> | **0** | 15 | <sub>Freetown, Sierra Leone</sub> |
-| 416 | [Peter Saffa](https://github.com/Saffa00) <sub>&#64;Saffa00</sub> | **0** | 15 | <sub>Freetown sierra Leone</sub> |
-| 417 | [Peter Benson Kargbo](https://github.com/Benson10-git) <sub>&#64;Benson10-git</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
-| 418 | [Hassan Kamara](https://github.com/HassanProject) <sub>&#64;HassanProject</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
-| 419 | [Lamin Kamara](https://github.com/laminkamara) <sub>&#64;laminkamara</sub> | **0** | 13 | <sub>22 Paloko Road, Waterloo, Sierr…</sub> |
-| 420 | [Moses Lamin Massaquoi](https://github.com/Moses-Lamin-Massaquoi) <sub>&#64;Moses-Lamin-Massaquoi</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
-| 421 | [Oseh Grant](https://github.com/osehgrant) <sub>&#64;osehgrant</sub> | **0** | 13 | <sub>Sierra Leone</sub> |
-| 422 | [MOMOH MANSARAY](https://github.com/TWOGSL1) <sub>&#64;TWOGSL1</sub> | **0** | 13 | <sub>sierra leone</sub> |
-| 423 | [Ahmed Banton Koroma](https://github.com/bantonkoroma) <sub>&#64;bantonkoroma</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
-| 424 | [Momoh Sawi](https://github.com/CodeWithSawi) <sub>&#64;CodeWithSawi</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
-| 425 | [kabbajk](https://github.com/kabbajk) <sub>&#64;kabbajk</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
-| 426 | [Mustas01](https://github.com/Mustas01) <sub>&#64;Mustas01</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
-| 427 | [Wisdom-Idris](https://github.com/Wisdom-Idris-code) <sub>&#64;Wisdom-Idris-code</sub> | **0** | 12 | <sub>Freetown, Sierra Leone.</sub> |
-| 428 | [Vision](https://github.com/kargbomohameda44-hue) <sub>&#64;kargbomohameda44-hue</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
-| 429 | [Umaru Justin Rogers](https://github.com/umarujustinrogers) <sub>&#64;umarujustinrogers</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
-| 430 | [Alhaji Foday Koroma](https://github.com/alhajifodaykoroma-prog) <sub>&#64;alhajifodaykoroma-prog</sub> | **0** | 10 | <sub>Freetown, Sierra Leone</sub> |
-| 431 | [Christian Lalugba](https://github.com/christianlalugba) <sub>&#64;christianlalugba</sub> | **0** | 10 | <sub>Sierra Leone</sub> |
-| 432 | [Davidson David](https://github.com/EcoTraces) <sub>&#64;EcoTraces</sub> | **0** | 10 | <sub>Freetown Sierra Leone 🇸🇱</sub> |
-| 433 | [Issa Koroma](https://github.com/IssaKoroma) <sub>&#64;IssaKoroma</sub> | **0** | 10 | <sub>Freetown, Sierra Leone</sub> |
-| 434 | [Alpha Hamidu Jalloh ID 5193](https://github.com/Kingballer028) <sub>&#64;Kingballer028</sub> | **0** | 10 | <sub>Rokel, Freetown Sierra Leone</sub> |
-| 435 | [Mansaray Fathelae Morlai](https://github.com/medrahmanz-max) <sub>&#64;medrahmanz-max</sub> | **0** | 10 | <sub>Freetown Sierra Leone</sub> |
-| 436 | [Titus T. Bangura](https://github.com/titustbangura) <sub>&#64;titustbangura</sub> | **0** | 10 | <sub>Sierra Leone</sub> |
-| 437 | [Abdulrahim Jalloh](https://github.com/abdulrahimj) <sub>&#64;abdulrahimj</sub> | **0** | 9 | <sub>Sierra Leone, West Africa</sub> |
-| 438 | [David Hassan Bangura](https://github.com/davidhassanbangura2-pixel) <sub>&#64;davidhassanbangura2-pixel</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 439 | [Abdul Bannister Fatorma](https://github.com/fatormabannister671-ux) <sub>&#64;fatormabannister671-ux</sub> | **0** | 9 | <sub>Freetown - Sierra Leone</sub> |
-| 440 | [Francis Sesay](https://github.com/Francis0496) <sub>&#64;Francis0496</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 441 | [Joshau Claude Thompson](https://github.com/j06352811-cell) <sub>&#64;j06352811-cell</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 442 | [PlusCodeAJ](https://github.com/Jamesamadu) <sub>&#64;Jamesamadu</sub> | **0** | 9 | <sub>Freetown Sierra Leone</sub> |
-| 443 | [NOAH](https://github.com/noahtarawallie) <sub>&#64;noahtarawallie</sub> | **0** | 9 | <sub>FREETOWN, SIERRA LEONE</sub> |
-| 444 | [Samuel Luke Gbla](https://github.com/samuellukegbla) <sub>&#64;samuellukegbla</sub> | **0** | 9 | <sub>Freetown, Sierra Leone</sub> |
-| 445 | [Sydney Renner-Thomas](https://github.com/sydneyhuntalone) <sub>&#64;sydneyhuntalone</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
-| 446 | [chief](https://github.com/chief172) <sub>&#64;chief172</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
-| 447 | [DAVID HENRY SAM](https://github.com/davidhenrysam1-create) <sub>&#64;davidhenrysam1-create</sub> | **0** | 8 | <sub>SIERRA LEONE, MAKENI.</sub> |
-| 448 | [Ishmeal fofanah](https://github.com/ishmealfofanah414-blip) <sub>&#64;ishmealfofanah414-blip</sub> | **0** | 8 | <sub>Freetown Sierra Leone</sub> |
-| 449 | [Jesse Kargbo](https://github.com/Jesse-122) <sub>&#64;Jesse-122</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
-| 450 | [Jonathan Decker](https://github.com/JonathanDecker1333) <sub>&#64;JonathanDecker1333</sub> | **0** | 8 | <sub>Freetown,Sierra Leone</sub> |
-| 451 | [Adikalie Bangura](https://github.com/kambiaboy) <sub>&#64;kambiaboy</sub> | **0** | 8 | <sub>Freetown, Sierra Leone</sub> |
-| 452 | [KELUZ WEBSITE](https://github.com/KELUZ358-art) <sub>&#64;KELUZ358-art</sub> | **0** | 8 | <sub>Free Town Sierra Leone</sub> |
-| 453 | [Karim SB Momoh](https://github.com/KSBMOMOH) <sub>&#64;KSBMOMOH</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
-| 454 | [Kwaku Agyemang Frimpong](https://github.com/KwakuFrimpong230) <sub>&#64;KwakuFrimpong230</sub> | **0** | 8 | <sub>Freetown, Sierra Leone</sub> |
-| 455 | [mabinty2025](https://github.com/mabinty2025) <sub>&#64;mabinty2025</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
-| 456 | [Alieu Sulaiman Bangura](https://github.com/alieusbangura055-coder) <sub>&#64;alieusbangura055-coder</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
-| 457 | [Philip Kpaleyea](https://github.com/chillidon) <sub>&#64;chillidon</sub> | **0** | 7 | <sub>Sierra Leone</sub> |
-| 458 | [Eng. Emric Albert Bangura](https://github.com/emricb888-jpg) <sub>&#64;emricb888-jpg</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
-| 459 | [hantoskintus](https://github.com/hantoskintus) <sub>&#64;hantoskintus</sub> | **0** | 7 | <sub>Sierra Leone (SL)</sub> |
-| 460 | [Edmondson&#95;Alex&#95;Bangura](https://github.com/Lex2222774) <sub>&#64;Lex2222774</sub> | **0** | 7 | <sub>Sierra Leone, freetown</sub> |
-| 461 | [Solomon Amara](https://github.com/MONRIESHA) <sub>&#64;MONRIESHA</sub> | **0** | 7 | <sub>Freetown Sierra Leone</sub> |
-| 462 | [Mamadu Bah](https://github.com/nulador1998-star) <sub>&#64;nulador1998-star</sub> | **0** | 7 | <sub>Sierra Leone</sub> |
-| 463 | [Thaimu Bangura](https://github.com/THAIMU95) <sub>&#64;THAIMU95</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
-| 464 | [institute](https://github.com/abbangs006) <sub>&#64;abbangs006</sub> | **0** | 6 | <sub>8A Alphonson Lane, Portee, Free…</sub> |
-| 465 | [Alikalie Fofanah](https://github.com/Alikalie1) <sub>&#64;Alikalie1</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 466 | [Samuel Kamara Jr](https://github.com/BigSam8) <sub>&#64;BigSam8</sub> | **0** | 6 | <sub>Sierra Leone, West Africa</sub> |
-| 467 | [diamondonkerozerol](https://github.com/diamondonkerozerol) <sub>&#64;diamondonkerozerol</sub> | **0** | 6 | <sub>Sierra Leone (SL)</sub> |
-| 468 | [GPB](https://github.com/gidi-innovations) <sub>&#64;gidi-innovations</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 469 | [Ibrahim Mohamed Sesay](https://github.com/ibrahimmohamedsesay) <sub>&#64;ibrahimmohamedsesay</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 470 | [magnifico](https://github.com/Lansana4231) <sub>&#64;Lansana4231</sub> | **0** | 6 | <sub>Freetown, Sierra Leone</sub> |
-| 471 | [Letticia](https://github.com/LetticiaKamara) <sub>&#64;LetticiaKamara</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 472 | [Mohamed Bangura](https://github.com/Mohamed-Bangura) <sub>&#64;Mohamed-Bangura</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 473 | [Mustapha Koroma](https://github.com/MustaphaKoroma) <sub>&#64;MustaphaKoroma</sub> | **0** | 6 | <sub>Freetown, Sierra Leone</sub> |
-| 474 | [Foday Senesie](https://github.com/Senesie-foday) <sub>&#64;Senesie-foday</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 475 | [Edith Edward](https://github.com/SierraLoneDeveloper) <sub>&#64;SierraLoneDeveloper</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 476 | [Victor Walker](https://github.com/victorwalker-builds) <sub>&#64;victorwalker-builds</sub> | **0** | 6 | <sub>Freetown, Sierra Leone</sub> |
-| 477 | [Wisdom Femi Kayode](https://github.com/Wisdom-Kayode) <sub>&#64;Wisdom-Kayode</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
-| 478 | [yodamanhappynight](https://github.com/yodamanhappynight) <sub>&#64;yodamanhappynight</sub> | **0** | 6 | <sub>Sierra Leone (SL)</sub> |
-| 479 | [Mustapha Gbanie](https://github.com/z-tech-os) <sub>&#64;z-tech-os</sub> | **0** | 6 | <sub>Kenema, Sierra Leone</sub> |
-| 480 | [Amadu Jawara](https://github.com/Amadu-Jawara) <sub>&#64;Amadu-Jawara</sub> | **0** | 5 | <sub>Freetown, Sierra Leone</sub> |
-| 481 | [Alhassan Mayei](https://github.com/amayei) <sub>&#64;amayei</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 482 | [Amara Rogers](https://github.com/amrogers21) <sub>&#64;amrogers21</sub> | **0** | 5 | <sub>Koidu City, Kono, Sierra Leone</sub> |
-| 483 | [Nematulai Barrie](https://github.com/Christex323) <sub>&#64;Christex323</sub> | **0** | 5 | <sub>sierra leone</sub> |
-| 484 | [Augustine Allieu](https://github.com/codewithaugu) <sub>&#64;codewithaugu</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 485 | [Cyb3rwize](https://github.com/cyb3rwize) <sub>&#64;cyb3rwize</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 486 | [Daniel Kamara](https://github.com/Daniel32-spec) <sub>&#64;Daniel32-spec</sub> | **0** | 5 | <sub>Sierra leone</sub> |
-| 487 | [emmanuelpewa](https://github.com/emmanuelpewa1-sudo) <sub>&#64;emmanuelpewa1-sudo</sub> | **0** | 5 | <sub>Sierra Leone, Freetown</sub> |
-| 488 | [James Beale](https://github.com/J00543) <sub>&#64;J00543</sub> | **0** | 5 | <sub>Freetown, Sierra Leone</sub> |
-| 489 | [Shiaka Mustapha](https://github.com/Kingkamarasl) <sub>&#64;Kingkamarasl</sub> | **0** | 5 | <sub>Kenema, Sierra Leone</sub> |
-| 490 | [MOMODU KAMARA-KOLLEH](https://github.com/mkk2025) <sub>&#64;mkk2025</sub> | **0** | 5 | <sub>SIERRA LEONE</sub> |
-| 491 | [Mohamed Taily Bah](https://github.com/mohamedtailybah) <sub>&#64;mohamedtailybah</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 492 | [Paul Munda Beah](https://github.com/Paul-com) <sub>&#64;Paul-com</sub> | **0** | 5 | <sub>Sierra Leone, Freetown</sub> |
-| 493 | [Kxreemaa](https://github.com/Reema27-ai) <sub>&#64;Reema27-ai</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 494 | [Abdul Sahid Jalloh](https://github.com/Shaheedabdul) <sub>&#64;Shaheedabdul</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 495 | [Sheku M.Morovia](https://github.com/shekumorovia325-code) <sub>&#64;shekumorovia325-code</sub> | **0** | 5 | <sub>Sierra Leone/ Freetown</sub> |
-| 496 | [Sahid Kamara](https://github.com/SKamara84) <sub>&#64;SKamara84</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 497 | [vambalolleh](https://github.com/vambalolleh) <sub>&#64;vambalolleh</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
-| 498 | [Alusine Whyte Koroma](https://github.com/whytekay2020) <sub>&#64;whytekay2020</sub> | **0** | 5 | <sub>Freetown, Sierra Leone</sub> |
-| 499 | [Alhaji Mohamed Kanu](https://github.com/22Andrew) <sub>&#64;22Andrew</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 500 | [apexdanyamirny](https://github.com/apexdanyamirny) <sub>&#64;apexdanyamirny</sub> | **0** | 4 | <sub>Sierra Leone (SL)</sub> |
+| 317 | [IBRAHIM KABIA](https://github.com/kabiaprincesj3-dot) <sub>&#64;kabiaprincesj3-dot</sub> | **1** | 8 | <sub>Freetown, Sierra Leone</sub> |
+| 318 | [Leonard.B.G.Coker](https://github.com/Leonard-Coker) <sub>&#64;Leonard-Coker</sub> | **1** | 8 | <sub>Sierra Leone</sub> |
+| 319 | [Simeon Stevenson TURAY (PhD)](https://github.com/ssturay) <sub>&#64;ssturay</sub> | **1** | 8 | <sub>Freetown, Sierra Leone</sub> |
+| 320 | [Eugene Jones](https://github.com/eugenejones55808) <sub>&#64;eugenejones55808</sub> | **1** | 7 | <sub>Sierra Leone</sub> |
+| 321 | [Umar-Bolokada](https://github.com/UmarBolokada) <sub>&#64;UmarBolokada</sub> | **1** | 7 | <sub>Western Area, Freetown</sub> |
+| 322 | [George Komeh](https://github.com/Bigdream321) <sub>&#64;Bigdream321</sub> | **1** | 6 | <sub>Freetown, Sierra Leone, West Af…</sub> |
+| 323 | [Bob Davies](https://github.com/bobdavies) <sub>&#64;bobdavies</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
+| 324 | [Jallohseray](https://github.com/Jahrulo) <sub>&#64;Jahrulo</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
+| 325 | [Alhaji Mansaray](https://github.com/alhajimans2) <sub>&#64;alhajimans2</sub> | **1** | 5 | <sub>Sierra Leone</sub> |
+| 326 | [C&#95;Ray Jalloh](https://github.com/C-RayJalloh) <sub>&#64;C-RayJalloh</sub> | **1** | 5 | <sub>freetown, Sierra Leone</sub> |
+| 327 | [Abdul Salim Gani](https://github.com/Officialsalim12) <sub>&#64;Officialsalim12</sub> | **1** | 5 | <sub>Sierra Leone</sub> |
+| 328 | [Patrick](https://github.com/shorlly4u) <sub>&#64;shorlly4u</sub> | **1** | 5 | <sub>Freetown, Sierra Leone</sub> |
+| 329 | [cigen bell](https://github.com/cbelltec) <sub>&#64;cbelltec</sub> | **1** | 4 | <sub>sierra leone</sub> |
+| 330 | [FODAY BANGURA](https://github.com/fodaybangura) <sub>&#64;fodaybangura</sub> | **1** | 4 | <sub>SIERRA LEONE</sub> |
+| 331 | [Coding Ninger](https://github.com/Joshua17-source) <sub>&#64;Joshua17-source</sub> | **1** | 4 | <sub>20 Kennedy Street, Fourah Bay,…</sub> |
+| 332 | [Mohamed A. Jalloh](https://github.com/majalloh232) <sub>&#64;majalloh232</sub> | **1** | 4 | <sub>Sierra Leone</sub> |
+| 333 | [Sahr Joseph Gborie](https://github.com/sahrjosephgborie1) <sub>&#64;sahrjosephgborie1</sub> | **1** | 4 | <sub>Freetwon, Sierra Leone</sub> |
+| 334 | [Samuel Idriss Kargbo](https://github.com/Samuel-Idriss) <sub>&#64;Samuel-Idriss</sub> | **1** | 4 | <sub>Makeni, Sierra Leone</sub> |
+| 335 | [Hamidu Barrie](https://github.com/Barriski) <sub>&#64;Barriski</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
+| 336 | [Ishmael Kargbo](https://github.com/dev-isho) <sub>&#64;dev-isho</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
+| 337 | [Hadji Bailor Barrie](https://github.com/Hadji27492) <sub>&#64;Hadji27492</sub> | **1** | 3 | <sub>FREETOWN, SIERRA LEONE, WEST AF…</sub> |
+| 338 | [Oyinlola Lawal](https://github.com/O-Yin) <sub>&#64;O-Yin</sub> | **1** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 339 | [EKO HOUSE OF CREATIVES](https://github.com/Rex22des) <sub>&#64;Rex22des</sub> | **1** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 340 | [Samba Conteh](https://github.com/solomonsamba) <sub>&#64;solomonsamba</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
+| 341 | [Valentine E. Shadi-Sesay](https://github.com/VALDOX-001) <sub>&#64;VALDOX-001</sub> | **1** | 3 | <sub>Sierra Leone</sub> |
+| 342 | [Abu Bakar](https://github.com/abkamara88) <sub>&#64;abkamara88</sub> | **1** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 343 | [Abubakarr Bah](https://github.com/Abubakarr-bah) <sub>&#64;Abubakarr-bah</sub> | **1** | 2 | <sub>Sierra Leone</sub> |
+| 344 | [Lordpayload232](https://github.com/abupro59) <sub>&#64;abupro59</sub> | **1** | 2 | <sub>Sierra Leone</sub> |
+| 345 | [webdev](https://github.com/bahwebdev) <sub>&#64;bahwebdev</sub> | **1** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 346 | [Abubakarr Barrie](https://github.com/barrie12) <sub>&#64;barrie12</sub> | **1** | 2 | <sub>Sky Compound, Genet Lane, Kingt…</sub> |
+| 347 | [deededream](https://github.com/DIMAK-iak-2023) <sub>&#64;DIMAK-iak-2023</sub> | **1** | 2 | <sub>West Africa, Sierra Leone</sub> |
+| 348 | [EduNextSL](https://github.com/EduNextSL) <sub>&#64;EduNextSL</sub> | **1** | 2 | <sub>1 Silicon Hill, Mile 91, Sierra…</sub> |
+| 349 | [James Foday Conteh](https://github.com/JamesJamie007) <sub>&#64;JamesJamie007</sub> | **1** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 350 | [joseph-kandeh](https://github.com/joseph-kandeh) <sub>&#64;joseph-kandeh</sub> | **1** | 2 | <sub>Africa (Sierra Leone)</sub> |
+| 351 | [Momodu Alie Mansaray](https://github.com/Mansaray001) <sub>&#64;Mansaray001</sub> | **1** | 2 | <sub>Makeni, Sierra Leone</sub> |
+| 352 | [Abdul B Sesay](https://github.com/abdulbsesay) <sub>&#64;abdulbsesay</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 353 | [Agnes M. O. Gbla](https://github.com/Agnesgbla) <sub>&#64;Agnesgbla</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 354 | [Alieu BH Sesay](https://github.com/bhsesay) <sub>&#64;bhsesay</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 355 | [bmolleh255](https://github.com/bmolleh255) <sub>&#64;bmolleh255</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 356 | [Cho](https://github.com/chochoma) <sub>&#64;chochoma</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 357 | [CYPA-SL](https://github.com/cypa001-sl) <sub>&#64;cypa001-sl</sub> | **1** | 1 | <sub>SIerra Leone</sub> |
+| 358 | [DANIEL JAH](https://github.com/danielhandong) <sub>&#64;danielhandong</sub> | **1** | 1 | <sub>Freetown Sierra Leone</sub> |
+| 359 | [Divine Tech](https://github.com/divinetechvusials-ux) <sub>&#64;divinetechvusials-ux</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 360 | [Ezekiel Sesay](https://github.com/Eaziking2002) <sub>&#64;Eaziking2002</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 361 | [edith ai](https://github.com/edithai1) <sub>&#64;edithai1</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 362 | [Ishmael Foday Jibao Koroma](https://github.com/fjkoroma1529-web) <sub>&#64;fjkoroma1529-web</sub> | **1** | 1 | <sub>Njala University, Njala Campus,…</sub> |
+| 363 | [Foday Jihared Conteh](https://github.com/Foday-Jihared-Conteh) <sub>&#64;Foday-Jihared-Conteh</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 364 | [Alicia G](https://github.com/GEO357357) <sub>&#64;GEO357357</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 365 | [Ibrahim Jalloh](https://github.com/Ibrahimsjay) <sub>&#64;Ibrahimsjay</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 366 | [C&#95;Ray&#95;Codes](https://github.com/Jallohseray) <sub>&#64;Jallohseray</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 367 | [Kelvin Ibrown Jaward](https://github.com/kibrown) <sub>&#64;kibrown</sub> | **1** | 1 | <sub>Freetown/Sierra Leone, 10 Fergu…</sub> |
+| 368 | [Mohamed A B Kamara](https://github.com/Kkkkk999) <sub>&#64;Kkkkk999</sub> | **1** | 1 | <sub>Sierra Leone.</sub> |
+| 369 | [Osman Conteh](https://github.com/MaosCreation) <sub>&#64;MaosCreation</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 370 | [MOHAMED KABBA](https://github.com/MKABBA2020) <sub>&#64;MKABBA2020</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 371 | [Fayia Matthew Yondah](https://github.com/Moneyface) <sub>&#64;Moneyface</sub> | **1** | 1 | <sub>9 mamba ridge Black hall road F…</sub> |
+| 372 | [Mwah Bah](https://github.com/MwahBah) <sub>&#64;MwahBah</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 373 | [Thomas Patrick Conteh](https://github.com/supremo999) <sub>&#64;supremo999</sub> | **1** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 374 | [Dr&#95;Kain&#95;Kord](https://github.com/tamba762000) <sub>&#64;tamba762000</sub> | **1** | 1 | <sub>sierra leone</sub> |
+| 375 | [TILT](https://github.com/tourismislifetours) <sub>&#64;tourismislifetours</sub> | **1** | 1 | <sub>Sierra Leone</sub> |
+| 376 | [Dennis](https://github.com/52Sparta) <sub>&#64;52Sparta</sub> | **1** | 0 | <sub>Freetown, sierra Leone</sub> |
+| 377 | [Alimu Mansaray](https://github.com/alman10) <sub>&#64;alman10</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 378 | [Alpha Kamara](https://github.com/alphakamara) <sub>&#64;alphakamara</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 379 | [Daniel Falama](https://github.com/Daniel123falama) <sub>&#64;Daniel123falama</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 380 | [Developers Community](https://github.com/developerscommunity-design) <sub>&#64;developerscommunity-design</sub> | **1** | 0 | <sub>Makeni, Sierra Leone</sub> |
+| 381 | [Felicia Garcia](https://github.com/fgarcia74) <sub>&#64;fgarcia74</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 382 | [Gray Coding Sierra Leone](https://github.com/graycodingsl) <sub>&#64;graycodingsl</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 383 | [Jesse Kamara](https://github.com/JesseAK) <sub>&#64;JesseAK</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 384 | [Julius Nicholson](https://github.com/juliusnicholson) <sub>&#64;juliusnicholson</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 385 | [SHEKU DINNEH KAMARA](https://github.com/kamarashekudinneh) <sub>&#64;kamarashekudinneh</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 386 | [LanzDjalo](https://github.com/LanzDjalo) <sub>&#64;LanzDjalo</sub> | **1** | 0 | <sub>Freetown Sierra Leone</sub> |
+| 387 | [leslie warburton](https://github.com/lesliewarburton) <sub>&#64;lesliewarburton</sub> | **1** | 0 | <sub>FREETOWN SIERRA LEONE</sub> |
+| 388 | [Maellet Bundu](https://github.com/maellet20) <sub>&#64;maellet20</sub> | **1** | 0 | <sub>4 Seaview, Lakka, Freetown, Sie…</sub> |
+| 389 | [Mohamed kabia](https://github.com/Mohamedkabi) <sub>&#64;Mohamedkabi</sub> | **1** | 0 | <sub>sierra Leone</sub> |
+| 390 | [Ibrahim George Foday](https://github.com/Saloneboy111) <sub>&#64;Saloneboy111</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 391 | [IbrahimRogers](https://github.com/Success232) <sub>&#64;Success232</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 392 | [Tamba Solomon Bonga](https://github.com/Tambasolomonbonga) <sub>&#64;Tambasolomonbonga</sub> | **1** | 0 | <sub>sierra leone</sub> |
+| 393 | [Tejan Sonnie](https://github.com/tejansonniy112-dotcom) <sub>&#64;tejansonniy112-dotcom</sub> | **1** | 0 | <sub>Sierra Leone</sub> |
+| 394 | [Timothy Olele-Ojeah](https://github.com/tojeah-byte) <sub>&#64;tojeah-byte</sub> | **1** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 395 | [Eager beaver](https://github.com/Eager1337) <sub>&#64;Eager1337</sub> | **0** | 70 | <sub>Sierra Leone</sub> |
+| 396 | [MARK MAKAVORE](https://github.com/MARK2430) <sub>&#64;MARK2430</sub> | **0** | 42 | <sub>Sierra Leone, BO City</sub> |
+| 397 | [Sid&#95;Kamz](https://github.com/Sids-web01) <sub>&#64;Sids-web01</sub> | **0** | 40 | <sub>Sierra Leone</sub> |
+| 398 | [Kelvin Maganigani](https://github.com/Alien2002) <sub>&#64;Alien2002</sub> | **0** | 35 | <sub>boko, Dar es salaam</sub> |
+| 399 | [johnkamara](https://github.com/johnkamara) <sub>&#64;johnkamara</sub> | **0** | 28 | <sub>Makeni. Northern Sierra Leone</sub> |
+| 400 | [Ibrahim Sorie Daramy](https://github.com/daramyibrahimsorie6-bot) <sub>&#64;daramyibrahimsorie6-bot</sub> | **0** | 27 | <sub>Freetown, Sierra Leone</sub> |
+| 401 | [Kadiatou Diallo](https://github.com/KDiall) <sub>&#64;KDiall</sub> | **0** | 27 | <sub>Sierra Leone</sub> |
+| 402 | [David Alusine Jeremiah Sankoh](https://github.com/sankoh-2000) <sub>&#64;sankoh-2000</sub> | **0** | 26 | <sub>Sierra Leone</sub> |
+| 403 | [Aliya Conteh](https://github.com/Aliyaconteh) <sub>&#64;Aliyaconteh</sub> | **0** | 24 | <sub>Makeni, Freetown Sierra Leone</sub> |
+| 404 | [Alhaji Abu Koroma](https://github.com/koromaalhajiabu) <sub>&#64;koromaalhajiabu</sub> | **0** | 21 | <sub>Freetown, Sierra Leone.</sub> |
+| 405 | [Alhaji Mansaray](https://github.com/alhajimansaray) <sub>&#64;alhajimansaray</sub> | **0** | 20 | <sub>Sierra Leone</sub> |
+| 406 | [Mohamed Billoh Barry](https://github.com/BillohMBarry) <sub>&#64;BillohMBarry</sub> | **0** | 20 | <sub>Sierra Leone</sub> |
+| 407 | [Aithusa](https://github.com/Aithusa-101) <sub>&#64;Aithusa-101</sub> | **0** | 19 | <sub>Sierra Leone</sub> |
+| 408 | [Maellet Bundu](https://github.com/bmaellet) <sub>&#64;bmaellet</sub> | **0** | 19 | <sub>Sierra Leone</sub> |
+| 409 | [Mohamed Kargbo](https://github.com/kargbodmohamed23-netizen) <sub>&#64;kargbodmohamed23-netizen</sub> | **0** | 19 | <sub>Freetown, Sierra Leone</sub> |
+| 410 | [Sylvanus Fannah](https://github.com/MajorSyl) <sub>&#64;MajorSyl</sub> | **0** | 19 | <sub>Freetown, Sierra Leone</sub> |
+| 411 | [Salieu Babah](https://github.com/SalieuBabah14-ux) <sub>&#64;SalieuBabah14-ux</sub> | **0** | 18 | <sub>Imatt Hill Station Freetown Sie…</sub> |
+| 412 | [Adams Momoh](https://github.com/Adamssmomoh) <sub>&#64;Adamssmomoh</sub> | **0** | 17 | <sub>sierra leone</sub> |
+| 413 | [Elite Marcus](https://github.com/ishiakakamara43-marcus) <sub>&#64;ishiakakamara43-marcus</sub> | **0** | 17 | <sub>Freetown, Sierra Leone</sub> |
+| 414 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **0** | 17 | <sub>Sierra Leone</sub> |
+| 415 | [Abdul Aziz Abdulai](https://github.com/kingabdulai001) <sub>&#64;kingabdulai001</sub> | **0** | 16 | <sub>Freetown Sierra Leone</sub> |
+| 416 | [NULLIE JAMES](https://github.com/nulliejames) <sub>&#64;nulliejames</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
+| 417 | [Osman Abass Kamara](https://github.com/Osmanabasskay) <sub>&#64;Osmanabasskay</sub> | **0** | 16 | <sub>Freetown, Sierra Leone</sub> |
+| 418 | [Alpheous Conteh](https://github.com/Alpheous10) <sub>&#64;Alpheous10</sub> | **0** | 15 | <sub>Sierra Leone, Freetown</sub> |
+| 419 | [OsmanKawusuMomoh](https://github.com/momohosmankawusu-cmyk) <sub>&#64;momohosmankawusu-cmyk</sub> | **0** | 15 | <sub>Freetown, Sierra Leone</sub> |
+| 420 | [Peter Saffa](https://github.com/Saffa00) <sub>&#64;Saffa00</sub> | **0** | 15 | <sub>Freetown sierra Leone</sub> |
+| 421 | [Peter Benson Kargbo](https://github.com/Benson10-git) <sub>&#64;Benson10-git</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
+| 422 | [Hassan Kamara](https://github.com/HassanProject) <sub>&#64;HassanProject</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
+| 423 | [Lamin Kamara](https://github.com/laminkamara) <sub>&#64;laminkamara</sub> | **0** | 13 | <sub>22 Paloko Road, Waterloo, Sierr…</sub> |
+| 424 | [Moses Lamin Massaquoi](https://github.com/Moses-Lamin-Massaquoi) <sub>&#64;Moses-Lamin-Massaquoi</sub> | **0** | 13 | <sub>Freetown, Sierra Leone</sub> |
+| 425 | [Oseh Grant](https://github.com/osehgrant) <sub>&#64;osehgrant</sub> | **0** | 13 | <sub>Sierra Leone</sub> |
+| 426 | [MOMOH MANSARAY](https://github.com/TWOGSL1) <sub>&#64;TWOGSL1</sub> | **0** | 13 | <sub>sierra leone</sub> |
+| 427 | [Ahmed Banton Koroma](https://github.com/bantonkoroma) <sub>&#64;bantonkoroma</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
+| 428 | [Momoh Sawi](https://github.com/CodeWithSawi) <sub>&#64;CodeWithSawi</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
+| 429 | [kabbajk](https://github.com/kabbajk) <sub>&#64;kabbajk</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
+| 430 | [Mustas01](https://github.com/Mustas01) <sub>&#64;Mustas01</sub> | **0** | 12 | <sub>Sierra Leone</sub> |
+| 431 | [Wisdom-Idris](https://github.com/Wisdom-Idris-code) <sub>&#64;Wisdom-Idris-code</sub> | **0** | 12 | <sub>Freetown, Sierra Leone.</sub> |
+| 432 | [Vision](https://github.com/kargbomohameda44-hue) <sub>&#64;kargbomohameda44-hue</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
+| 433 | [Umaru Justin Rogers](https://github.com/umarujustinrogers) <sub>&#64;umarujustinrogers</sub> | **0** | 11 | <sub>Sierra Leone</sub> |
+| 434 | [Alhaji Foday Koroma](https://github.com/alhajifodaykoroma-prog) <sub>&#64;alhajifodaykoroma-prog</sub> | **0** | 10 | <sub>Freetown, Sierra Leone</sub> |
+| 435 | [Christian Lalugba](https://github.com/christianlalugba) <sub>&#64;christianlalugba</sub> | **0** | 10 | <sub>Sierra Leone</sub> |
+| 436 | [Davidson David](https://github.com/EcoTraces) <sub>&#64;EcoTraces</sub> | **0** | 10 | <sub>Freetown Sierra Leone 🇸🇱</sub> |
+| 437 | [Issa Koroma](https://github.com/IssaKoroma) <sub>&#64;IssaKoroma</sub> | **0** | 10 | <sub>Freetown, Sierra Leone</sub> |
+| 438 | [Alpha Hamidu Jalloh ID 5193](https://github.com/Kingballer028) <sub>&#64;Kingballer028</sub> | **0** | 10 | <sub>Rokel, Freetown Sierra Leone</sub> |
+| 439 | [Mansaray Fathelae Morlai](https://github.com/medrahmanz-max) <sub>&#64;medrahmanz-max</sub> | **0** | 10 | <sub>Freetown Sierra Leone</sub> |
+| 440 | [Titus T. Bangura](https://github.com/titustbangura) <sub>&#64;titustbangura</sub> | **0** | 10 | <sub>Sierra Leone</sub> |
+| 441 | [Abdulrahim Jalloh](https://github.com/abdulrahimj) <sub>&#64;abdulrahimj</sub> | **0** | 9 | <sub>Sierra Leone, West Africa</sub> |
+| 442 | [David Hassan Bangura](https://github.com/davidhassanbangura2-pixel) <sub>&#64;davidhassanbangura2-pixel</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
+| 443 | [Abdul Bannister Fatorma](https://github.com/fatormabannister671-ux) <sub>&#64;fatormabannister671-ux</sub> | **0** | 9 | <sub>Freetown - Sierra Leone</sub> |
+| 444 | [Francis Sesay](https://github.com/Francis0496) <sub>&#64;Francis0496</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
+| 445 | [Joshau Claude Thompson](https://github.com/j06352811-cell) <sub>&#64;j06352811-cell</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
+| 446 | [PlusCodeAJ](https://github.com/Jamesamadu) <sub>&#64;Jamesamadu</sub> | **0** | 9 | <sub>Freetown Sierra Leone</sub> |
+| 447 | [NOAH](https://github.com/noahtarawallie) <sub>&#64;noahtarawallie</sub> | **0** | 9 | <sub>FREETOWN, SIERRA LEONE</sub> |
+| 448 | [Samuel Luke Gbla](https://github.com/samuellukegbla) <sub>&#64;samuellukegbla</sub> | **0** | 9 | <sub>Freetown, Sierra Leone</sub> |
+| 449 | [Sydney Renner-Thomas](https://github.com/sydneyhuntalone) <sub>&#64;sydneyhuntalone</sub> | **0** | 9 | <sub>Sierra Leone</sub> |
+| 450 | [chief](https://github.com/chief172) <sub>&#64;chief172</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
+| 451 | [DAVID HENRY SAM](https://github.com/davidhenrysam1-create) <sub>&#64;davidhenrysam1-create</sub> | **0** | 8 | <sub>SIERRA LEONE, MAKENI.</sub> |
+| 452 | [Ishmeal fofanah](https://github.com/ishmealfofanah414-blip) <sub>&#64;ishmealfofanah414-blip</sub> | **0** | 8 | <sub>Freetown Sierra Leone</sub> |
+| 453 | [Jesse Kargbo](https://github.com/Jesse-122) <sub>&#64;Jesse-122</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
+| 454 | [Jonathan Decker](https://github.com/JonathanDecker1333) <sub>&#64;JonathanDecker1333</sub> | **0** | 8 | <sub>Freetown,Sierra Leone</sub> |
+| 455 | [Adikalie Bangura](https://github.com/kambiaboy) <sub>&#64;kambiaboy</sub> | **0** | 8 | <sub>Freetown, Sierra Leone</sub> |
+| 456 | [KELUZ WEBSITE](https://github.com/KELUZ358-art) <sub>&#64;KELUZ358-art</sub> | **0** | 8 | <sub>Free Town Sierra Leone</sub> |
+| 457 | [Karim SB Momoh](https://github.com/KSBMOMOH) <sub>&#64;KSBMOMOH</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
+| 458 | [Kwaku Agyemang Frimpong](https://github.com/KwakuFrimpong230) <sub>&#64;KwakuFrimpong230</sub> | **0** | 8 | <sub>Freetown, Sierra Leone</sub> |
+| 459 | [mabinty2025](https://github.com/mabinty2025) <sub>&#64;mabinty2025</sub> | **0** | 8 | <sub>Sierra Leone</sub> |
+| 460 | [Alieu Sulaiman Bangura](https://github.com/alieusbangura055-coder) <sub>&#64;alieusbangura055-coder</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
+| 461 | [Philip Kpaleyea](https://github.com/chillidon) <sub>&#64;chillidon</sub> | **0** | 7 | <sub>Sierra Leone</sub> |
+| 462 | [Eng. Emric Albert Bangura](https://github.com/emricb888-jpg) <sub>&#64;emricb888-jpg</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
+| 463 | [hantoskintus](https://github.com/hantoskintus) <sub>&#64;hantoskintus</sub> | **0** | 7 | <sub>Sierra Leone (SL)</sub> |
+| 464 | [Edmondson&#95;Alex&#95;Bangura](https://github.com/Lex2222774) <sub>&#64;Lex2222774</sub> | **0** | 7 | <sub>Sierra Leone, freetown</sub> |
+| 465 | [Solomon Amara](https://github.com/MONRIESHA) <sub>&#64;MONRIESHA</sub> | **0** | 7 | <sub>Freetown Sierra Leone</sub> |
+| 466 | [Mamadu Bah](https://github.com/nulador1998-star) <sub>&#64;nulador1998-star</sub> | **0** | 7 | <sub>Sierra Leone</sub> |
+| 467 | [Thaimu Bangura](https://github.com/THAIMU95) <sub>&#64;THAIMU95</sub> | **0** | 7 | <sub>Freetown, Sierra Leone</sub> |
+| 468 | [institute](https://github.com/abbangs006) <sub>&#64;abbangs006</sub> | **0** | 6 | <sub>8A Alphonson Lane, Portee, Free…</sub> |
+| 469 | [Alikalie Fofanah](https://github.com/Alikalie1) <sub>&#64;Alikalie1</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 470 | [Samuel Kamara Jr](https://github.com/BigSam8) <sub>&#64;BigSam8</sub> | **0** | 6 | <sub>Sierra Leone, West Africa</sub> |
+| 471 | [diamondonkerozerol](https://github.com/diamondonkerozerol) <sub>&#64;diamondonkerozerol</sub> | **0** | 6 | <sub>Sierra Leone (SL)</sub> |
+| 472 | [GPB](https://github.com/gidi-innovations) <sub>&#64;gidi-innovations</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 473 | [Ibrahim Mohamed Sesay](https://github.com/ibrahimmohamedsesay) <sub>&#64;ibrahimmohamedsesay</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 474 | [magnifico](https://github.com/Lansana4231) <sub>&#64;Lansana4231</sub> | **0** | 6 | <sub>Freetown, Sierra Leone</sub> |
+| 475 | [Letticia](https://github.com/LetticiaKamara) <sub>&#64;LetticiaKamara</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 476 | [Mohamed Bangura](https://github.com/Mohamed-Bangura) <sub>&#64;Mohamed-Bangura</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 477 | [Mustapha Koroma](https://github.com/MustaphaKoroma) <sub>&#64;MustaphaKoroma</sub> | **0** | 6 | <sub>Freetown, Sierra Leone</sub> |
+| 478 | [Foday Senesie](https://github.com/Senesie-foday) <sub>&#64;Senesie-foday</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 479 | [Edith Edward](https://github.com/SierraLoneDeveloper) <sub>&#64;SierraLoneDeveloper</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 480 | [Victor Walker](https://github.com/victorwalker-builds) <sub>&#64;victorwalker-builds</sub> | **0** | 6 | <sub>Freetown, Sierra Leone</sub> |
+| 481 | [Wisdom Femi Kayode](https://github.com/Wisdom-Kayode) <sub>&#64;Wisdom-Kayode</sub> | **0** | 6 | <sub>Sierra Leone</sub> |
+| 482 | [yodamanhappynight](https://github.com/yodamanhappynight) <sub>&#64;yodamanhappynight</sub> | **0** | 6 | <sub>Sierra Leone (SL)</sub> |
+| 483 | [Mustapha Gbanie](https://github.com/z-tech-os) <sub>&#64;z-tech-os</sub> | **0** | 6 | <sub>Kenema, Sierra Leone</sub> |
+| 484 | [Amadu Jawara](https://github.com/Amadu-Jawara) <sub>&#64;Amadu-Jawara</sub> | **0** | 5 | <sub>Freetown, Sierra Leone</sub> |
+| 485 | [Alhassan Mayei](https://github.com/amayei) <sub>&#64;amayei</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
+| 486 | [Amara Rogers](https://github.com/amrogers21) <sub>&#64;amrogers21</sub> | **0** | 5 | <sub>Koidu City, Kono, Sierra Leone</sub> |
+| 487 | [Nematulai Barrie](https://github.com/Christex323) <sub>&#64;Christex323</sub> | **0** | 5 | <sub>sierra leone</sub> |
+| 488 | [Augustine Allieu](https://github.com/codewithaugu) <sub>&#64;codewithaugu</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
+| 489 | [Cyb3rwize](https://github.com/cyb3rwize) <sub>&#64;cyb3rwize</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
+| 490 | [Daniel Kamara](https://github.com/Daniel32-spec) <sub>&#64;Daniel32-spec</sub> | **0** | 5 | <sub>Sierra leone</sub> |
+| 491 | [emmanuelpewa](https://github.com/emmanuelpewa1-sudo) <sub>&#64;emmanuelpewa1-sudo</sub> | **0** | 5 | <sub>Sierra Leone, Freetown</sub> |
+| 492 | [James Beale](https://github.com/J00543) <sub>&#64;J00543</sub> | **0** | 5 | <sub>Freetown, Sierra Leone</sub> |
+| 493 | [Shiaka Mustapha](https://github.com/Kingkamarasl) <sub>&#64;Kingkamarasl</sub> | **0** | 5 | <sub>Kenema, Sierra Leone</sub> |
+| 494 | [MOMODU KAMARA-KOLLEH](https://github.com/mkk2025) <sub>&#64;mkk2025</sub> | **0** | 5 | <sub>SIERRA LEONE</sub> |
+| 495 | [Mohamed Taily Bah](https://github.com/mohamedtailybah) <sub>&#64;mohamedtailybah</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
+| 496 | [Paul Munda Beah](https://github.com/Paul-com) <sub>&#64;Paul-com</sub> | **0** | 5 | <sub>Sierra Leone, Freetown</sub> |
+| 497 | [Kxreemaa](https://github.com/Reema27-ai) <sub>&#64;Reema27-ai</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
+| 498 | [Abdul Sahid Jalloh](https://github.com/Shaheedabdul) <sub>&#64;Shaheedabdul</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
+| 499 | [Sheku M.Morovia](https://github.com/shekumorovia325-code) <sub>&#64;shekumorovia325-code</sub> | **0** | 5 | <sub>Sierra Leone/ Freetown</sub> |
+| 500 | [Sahid Kamara](https://github.com/SKamara84) <sub>&#64;SKamara84</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
 
 </details>
 
@@ -1148,342 +1148,354 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Abu Bakarr Sillah](https://github.com/bakarrsillah) <sub>&#64;bakarrsillah</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 502 | [Brixavier](https://github.com/bbindi) <sub>&#64;bbindi</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 503 | [Code4Good&#64;etusl](https://github.com/Code4good2025) <sub>&#64;Code4good2025</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 504 | [Abdul Dainkeh](https://github.com/Dainkeh2000) <sub>&#64;Dainkeh2000</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 505 | [Denis Sowa](https://github.com/Denis-jk) <sub>&#64;Denis-jk</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 506 | [Dominic Tomking](https://github.com/Dominic-Tomking) <sub>&#64;Dominic-Tomking</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
-| 507 | [Abu Bakarr Bangura](https://github.com/edu-sl) <sub>&#64;edu-sl</sub> | **0** | 4 | <sub>8A Alphonson Lane, Portee, Free…</sub> |
-| 508 | [Elohim Tech Lab](https://github.com/elohimtechlab) <sub>&#64;elohimtechlab</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 509 | [Fayia Foray](https://github.com/FayiaForay) <sub>&#64;FayiaForay</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 510 | [LEKAD VISION-SL](https://github.com/ibrahimkoroma251-byte) <sub>&#64;ibrahimkoroma251-byte</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 511 | [STEVEN IBRAHIM TURAY](https://github.com/jessestephent-gif) <sub>&#64;jessestephent-gif</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 512 | [Daniel Kpakama](https://github.com/Kpakama) <sub>&#64;Kpakama</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 513 | [MOMOH KARGBO](https://github.com/MAK1026) <sub>&#64;MAK1026</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 514 | [Mohamed I. Mansaray](https://github.com/medmans28280-svg) <sub>&#64;medmans28280-svg</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 515 | [pirroneredtears](https://github.com/pirroneredtears) <sub>&#64;pirroneredtears</sub> | **0** | 4 | <sub>Sierra Leone (SL)</sub> |
-| 516 | [MUSA QABO](https://github.com/qaboautomation-tech) <sub>&#64;qaboautomation-tech</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 517 | [Ibrahim F Mansaray](https://github.com/Rahimfodmans) <sub>&#64;Rahimfodmans</sub> | **0** | 4 | <sub>51 Regent Road, Hill Station, F…</sub> |
-| 518 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
-| 519 | [Samuel Sillah](https://github.com/samuelsillah) <sub>&#64;samuelsillah</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
-| 520 | [David Abdulai Mansallay](https://github.com/Settasl) <sub>&#64;Settasl</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 521 | [Simeon N Bangura](https://github.com/Simeon-n) <sub>&#64;Simeon-n</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
-| 522 | [webspideronlywins](https://github.com/webspideronlywins) <sub>&#64;webspideronlywins</sub> | **0** | 4 | <sub>Sierra Leone (SL)</sub> |
-| 523 | [Wahid Skaikay](https://github.com/WorpioSK) <sub>&#64;WorpioSK</sub> | **0** | 4 | <sub>Bo, Sierra Leone</sub> |
-| 524 | [Abdul Salam Kargbo](https://github.com/abdulkargbo) <sub>&#64;abdulkargbo</sub> | **0** | 3 | <sub>30B Low-cost Housing, Kissy, Fr…</sub> |
-| 525 | [MOHAMED Alison IDRISS](https://github.com/alisonidrissashaad-stack) <sub>&#64;alisonidrissashaad-stack</sub> | **0** | 3 | <sub>IPAM University of Sierra leone</sub> |
-| 526 | [ALPHA BAH](https://github.com/AlphaGandorBah) <sub>&#64;AlphaGandorBah</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 527 | [Abdulai Posuwa](https://github.com/aposuwa273-del) <sub>&#64;aposuwa273-del</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 528 | [Abdulai Barrie](https://github.com/babae19) <sub>&#64;babae19</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 529 | [Charles Babs Johnson](https://github.com/BabsJ) <sub>&#64;BabsJ</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 530 | [Abubakarrkargbo.com](https://github.com/bakarr-dev) <sub>&#64;bakarr-dev</sub> | **0** | 3 | <sub>Freetown,Sierra Leone</sub> |
-| 531 | [Gibrilla Bangura](https://github.com/bangura1987) <sub>&#64;bangura1987</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 532 | [Edward chester](https://github.com/chester-7777) <sub>&#64;chester-7777</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 533 | [Code Mate Africa](https://github.com/CodeMateAfrica) <sub>&#64;CodeMateAfrica</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 534 | [Francis E. A Brima](https://github.com/cody-oos) <sub>&#64;cody-oos</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 535 | [Derek Pratt](https://github.com/Derek-webapp) <sub>&#64;Derek-webapp</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 536 | [Desmond D.F Cole](https://github.com/Deszii) <sub>&#64;Deszii</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 537 | [Edward S Kamara](https://github.com/EdwardSKamara) <sub>&#64;EdwardSKamara</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 538 | [ESTHERNANA LEARNING CENTRE (ELC)](https://github.com/en-learning-centre) <sub>&#64;en-learning-centre</sub> | **0** | 3 | <sub>Sierra Leone, West Africa</sub> |
-| 539 | [ALIMAMY FOFANAH](https://github.com/fofanah010) <sub>&#64;fofanah010</sub> | **0** | 3 | <sub>mile 91</sub> |
-| 540 | [GHOST-BAKI07](https://github.com/Francissannoh) <sub>&#64;Francissannoh</sub> | **0** | 3 | <sub>FREETOWN-SIERRA LEONE</sub> |
-| 541 | [Gblason](https://github.com/gblason) <sub>&#64;gblason</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 542 | [Tis Hassan](https://github.com/hassantis) <sub>&#64;hassantis</sub> | **0** | 3 | <sub>SIERRA LEONE</sub> |
-| 543 | [Henry Bobson Sesay](https://github.com/henrybobay) <sub>&#64;henrybobay</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 544 | [Heuristic of Science and Technology (HO…](https://github.com/hostsl) <sub>&#64;hostsl</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 545 | [Ina Johnson](https://github.com/Ina-Johnson) <sub>&#64;Ina-Johnson</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 546 | [James Beale](https://github.com/Jimmy-11) <sub>&#64;Jimmy-11</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 547 | [Jude Konjo Marah](https://github.com/jkmarah) <sub>&#64;jkmarah</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 548 | [lovix](https://github.com/jlkanu) <sub>&#64;jlkanu</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 549 | [HASSAN KALOKOH](https://github.com/KALOKOH026) <sub>&#64;KALOKOH026</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 550 | [ALHASSAN MOHAMED BARRIE](https://github.com/lamzeenoah001) <sub>&#64;lamzeenoah001</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 551 | [Lukas-Hassantii](https://github.com/Lukas-Hassantii) <sub>&#64;Lukas-Hassantii</sub> | **0** | 3 | <sub>Kenema Sierra Leone</sub> |
-| 552 | [Abubakarr Mansaray](https://github.com/manasseh2024) <sub>&#64;manasseh2024</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 553 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 554 | [Mbekay S Amara](https://github.com/mbekaysamara) <sub>&#64;mbekaysamara</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 555 | [MOMOH SOWA](https://github.com/Momoh-Sowa35) <sub>&#64;Momoh-Sowa35</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 556 | [Prince Edison Bangura](https://github.com/PrinceE-cyber) <sub>&#64;PrinceE-cyber</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 557 | [Alie Samba Mansaray](https://github.com/Prof-Docal) <sub>&#64;Prof-Docal</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 558 | [Ibrahim Sorie Koroma](https://github.com/Rahim94-max) <sub>&#64;Rahim94-max</sub> | **0** | 3 | <sub>Freetown Sierra Leone</sub> |
-| 559 | [Saidu Dumbuya](https://github.com/SaiduDumbuya) <sub>&#64;SaiduDumbuya</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 560 | [Alhaji Sedek Sawaneh](https://github.com/sawanehsedek) <sub>&#64;sawanehsedek</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 561 | [Mohamed Sunday Sesay](https://github.com/sesaymohameds) <sub>&#64;sesaymohameds</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 562 | [Simeon Michael](https://github.com/simeonmichael) <sub>&#64;simeonmichael</sub> | **0** | 3 | <sub>Freetown, Sierra Leone.</sub> |
-| 563 | [MoneyBank](https://github.com/Suahib803) <sub>&#64;Suahib803</sub> | **0** | 3 | <sub>Freetown Sierra Leone</sub> |
-| 564 | [Sulaiman Albert Sesay](https://github.com/Sulaiman897) <sub>&#64;Sulaiman897</sub> | **0** | 3 | <sub>Freetown Sierra Leone</sub> |
-| 565 | [BIG&#95;CARO](https://github.com/sulaimancarokabba-sketch) <sub>&#64;sulaimancarokabba-sketch</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
-| 566 | [Thaimu Turay](https://github.com/turaylogic) <sub>&#64;turaylogic</sub> | **0** | 3 | <sub>Tombo Sierra Leone</sub> |
-| 567 | [Abdulai Caleb Koroma](https://github.com/Abdulai-Caleb) <sub>&#64;Abdulai-Caleb</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 568 | [ABDUL BUNDU YILLAH](https://github.com/ABYILLAH) <sub>&#64;ABYILLAH</sub> | **0** | 2 | <sub>Lives in Freetown, Sierra Leone…</sub> |
-| 569 | [Adeel Sanwal](https://github.com/Adeel876) <sub>&#64;Adeel876</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 570 | [Alhajialpha001](https://github.com/Alhajialpha001) <sub>&#64;Alhajialpha001</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 571 | [Phyber Obtik](https://github.com/AlieuZaine) <sub>&#64;AlieuZaine</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 572 | [Ansu bartholomew](https://github.com/ANSU117) <sub>&#64;ANSU117</sub> | **0** | 2 | <sub>Freetown, Sierra leone</sub> |
-| 573 | [ANSUMANA SHERIFF](https://github.com/Ansumanasheriff) <sub>&#64;Ansumanasheriff</sub> | **0** | 2 | <sub>SIERRA LEONE</sub> |
-| 574 | [maru Bah](https://github.com/Bah548) <sub>&#64;Bah548</sub> | **0** | 2 | <sub>Kenema,Sierra Leone</sub> |
-| 575 | [Ibrahim Bah](https://github.com/bahrajj) <sub>&#64;bahrajj</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 576 | [Christopher Tucker](https://github.com/Christopher6611) <sub>&#64;Christopher6611</sub> | **0** | 2 | <sub>Sierra Leone Freetown</sub> |
-| 577 | [JONATHAN GIBRILL KARGBO](https://github.com/CodeMondu21) <sub>&#64;CodeMondu21</sub> | **0** | 2 | <sub>WESTERN RURAL, FREETOWN, SIERRA…</sub> |
-| 578 | [Alie Daboh](https://github.com/daboha06-svg) <sub>&#64;daboha06-svg</sub> | **0** | 2 | <sub>SIERRA LEONE</sub> |
-| 579 | [Dankay](https://github.com/Dankay9) <sub>&#64;Dankay9</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 580 | [Smartcharcoalbriquetteproduction](https://github.com/Deen1984) <sub>&#64;Deen1984</sub> | **0** | 2 | <sub>Freetown Sierra Leone</sub> |
-| 581 | [Emmanuel Yamba](https://github.com/Engineer-Yamba) <sub>&#64;Engineer-Yamba</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 582 | [Favour Cole](https://github.com/favourcole9) <sub>&#64;favourcole9</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 583 | [Gibrilla](https://github.com/G-coder402) <sub>&#64;G-coder402</sub> | **0** | 2 | <sub>Sierra leone</sub> |
-| 584 | [Thaimu Turay](https://github.com/illinoisinstituteof) <sub>&#64;illinoisinstituteof</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 585 | [itzphillipziggi-tech](https://github.com/itzphillipziggi-tech) <sub>&#64;itzphillipziggi-tech</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 586 | [John James Bundu](https://github.com/jamesjohnbundu-gif) <sub>&#64;jamesjohnbundu-gif</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 587 | [Jenkins Bockarie Mansaray](https://github.com/jenkbockuthman) <sub>&#64;jenkbockuthman</sub> | **0** | 2 | <sub>Freetown Sierra Leone</sub> |
-| 588 | [John Abdul Kamara](https://github.com/jkamara-sketch) <sub>&#64;jkamara-sketch</sub> | **0** | 2 | <sub>Sierra Leone, Makeni.</sub> |
-| 589 | [Joseph Kanu](https://github.com/Joseph-Kanu) <sub>&#64;Joseph-Kanu</sub> | **0** | 2 | <sub>14 Sumaila Town Freetown Sierra…</sub> |
-| 590 | [Aiah Joshua Teh](https://github.com/jTeh95) <sub>&#64;jTeh95</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 591 | [Colegbay Maraka Kargbo](https://github.com/Kargbo90) <sub>&#64;Kargbo90</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 592 | [Kisimi Kayleemasa Kamara](https://github.com/kisimikayleemasakamara) <sub>&#64;kisimikayleemasakamara</sub> | **0** | 2 | <sub>59 &amp;^ 86 Rogbaneh Road, Makeni…</sub> |
-| 593 | [Robert](https://github.com/lrk17) <sub>&#64;lrk17</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
-| 594 | [Maria Amatul Rauf](https://github.com/mari-rauf) <sub>&#64;mari-rauf</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 595 | [Mamadi Conteh](https://github.com/mceffect11) <sub>&#64;mceffect11</sub> | **0** | 2 | <sub>Freetown, Sierra leone</sub> |
-| 596 | [stemkidd](https://github.com/mjfofanah001) <sub>&#64;mjfofanah001</sub> | **0** | 2 | <sub>sierra leone</sub> |
-| 597 | [Mohamed Dakiyai](https://github.com/Mohameddakiyai) <sub>&#64;Mohameddakiyai</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 598 | [VESSEL](https://github.com/MOSESALEXCONTEH) <sub>&#64;MOSESALEXCONTEH</sub> | **0** | 2 | <sub>Sierra Leone, Freetown</sub> |
-| 599 | [Moses Bockarie Koroma](https://github.com/MosesBK) <sub>&#64;MosesBK</sub> | **0** | 2 | <sub>Makeni, Sierra Leone</sub> |
-| 600 | [abdallah icon](https://github.com/nasirabdallah00-ctrl) <sub>&#64;nasirabdallah00-ctrl</sub> | **0** | 2 | <sub>sierra leone</sub> |
-| 601 | [Emmanuel Dumbuya](https://github.com/Odumz1) <sub>&#64;Odumz1</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 602 | [Sampha-cloud](https://github.com/Sampha-cloud) <sub>&#64;Sampha-cloud</sub> | **0** | 2 | <sub>Freetown sierra leone</sub> |
-| 603 | [Sheku Zainab Sesay](https://github.com/Sheku154) <sub>&#64;Sheku154</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 604 | [Dauda sheriff](https://github.com/sheriffdauda259-cloud) <sub>&#64;sheriffdauda259-cloud</sub> | **0** | 2 | <sub>Sierra leone</sub> |
-| 605 | [Idrissa Barry Jalloh](https://github.com/sierraflixx) <sub>&#64;sierraflixx</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 606 | [Ishmael Ibrahim Tejan](https://github.com/TechTJ) <sub>&#64;TechTJ</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 607 | [Mohamed Koroma V](https://github.com/Vaama232) <sub>&#64;Vaama232</sub> | **0** | 2 | <sub>48 Main Motor Road Calaba, Free…</sub> |
-| 608 | [Joseph Fallah Yondah](https://github.com/Yondah232) <sub>&#64;Yondah232</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
-| 609 | [Mohamed Alie Koroma](https://github.com/1122admin) <sub>&#64;1122admin</sub> | **0** | 1 | <sub>Sierra Leone, Freetown, New Eng…</sub> |
-| 610 | [Ambrose Sesay](https://github.com/3333L) <sub>&#64;3333L</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 611 | [Abdulahi Barry](https://github.com/abdulahibarry3) <sub>&#64;abdulahibarry3</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 612 | [Abu Sankoh](https://github.com/abu2023200) <sub>&#64;abu2023200</sub> | **0** | 1 | <sub>Mile 91, Northern Province, Sie…</sub> |
-| 613 | [Alhaji lamin kamara](https://github.com/alhajilaminlamara-spec) <sub>&#64;alhajilaminlamara-spec</sub> | **0** | 1 | <sub>Free town, sierra leone</sub> |
-| 614 | [Alpha Kamara](https://github.com/alphagit1) <sub>&#64;alphagit1</sub> | **0** | 1 | <sub>Sierra leone</sub> |
-| 615 | [AmaduDev](https://github.com/amadubangura163) <sub>&#64;amadubangura163</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 616 | [Amadu Jalloh](https://github.com/amaduwuriejalloh) <sub>&#64;amaduwuriejalloh</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 617 | [Amadu O Bangura](https://github.com/amiduobangura890-alt) <sub>&#64;amiduobangura890-alt</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
-| 618 | [Andrew Ansu Conteh](https://github.com/Andrew-Ansu) <sub>&#64;Andrew-Ansu</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
-| 619 | [andrewjoe96](https://github.com/andrewjoe96) <sub>&#64;andrewjoe96</sub> | **0** | 1 | <sub>sierra leone</sub> |
-| 620 | [Ibrahim A Jalloh](https://github.com/Appleadstec) <sub>&#64;Appleadstec</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 621 | [Aruna Mark Sesay](https://github.com/Arunamark) <sub>&#64;Arunamark</sub> | **0** | 1 | <sub>Freetown,Sierra Leone</sub> |
-| 622 | [Augustine Sesay&#96;](https://github.com/augustinesesay) <sub>&#64;augustinesesay</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 623 | [Abu Bakarr Dansa Kamara](https://github.com/bakarrdansa-dotcom) <sub>&#64;bakarrdansa-dotcom</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 624 | [ABDUL BANNISTER FATORMA](https://github.com/banfatormagithub) <sub>&#64;banfatormagithub</sub> | **0** | 1 | <sub>Sierra Leone, West Africa</sub> |
-| 625 | [Benze](https://github.com/benzescapular414-source) <sub>&#64;benzescapular414-source</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 626 | [Kamara Mohamed Kiss](https://github.com/bigsahr) <sub>&#64;bigsahr</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 627 | [AUGUSTINE LAHAI](https://github.com/BOBSON225) <sub>&#64;BOBSON225</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 628 | [Bobson D Tech Savvy](https://github.com/BobsonDTechSavvy) <sub>&#64;BobsonDTechSavvy</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 629 | [Brian Karnue](https://github.com/briankarnue) <sub>&#64;briankarnue</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 630 | [BRIVINT LTD](https://github.com/brivint) <sub>&#64;brivint</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 631 | [codyjazzy778-crypto](https://github.com/codyjazzy778-crypto) <sub>&#64;codyjazzy778-crypto</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 632 | [cutetom406-byte](https://github.com/cutetom406-byte) <sub>&#64;cutetom406-byte</sub> | **0** | 1 | <sub>Freetown,Sierra Leone</sub> |
-| 633 | [Amadu Bockarie Dawah](https://github.com/dawahamadub) <sub>&#64;dawahamadub</sub> | **0** | 1 | <sub>Kenema Sierra Leone</sub> |
-| 634 | [Dennis Issa Mansaray](https://github.com/dennis-issa) <sub>&#64;dennis-issa</sub> | **0** | 1 | <sub>Freetown Western Area Sierra Le…</sub> |
-| 635 | [Destiny-John-Foundation (Destiny-John-F…](https://github.com/Destiny-John-Foundation) <sub>&#64;Destiny-John-Foundation</sub> | **0** | 1 | <sub>Sierra Leone, Freetown</sub> |
-| 636 | [David Massa Kanu](https://github.com/dmkanu19) <sub>&#64;dmkanu19</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 637 | [Power Emmanuel](https://github.com/Emmanuelvenn) <sub>&#64;Emmanuelvenn</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 638 | [Ernest Brima Kamara](https://github.com/ernestkumuyi) <sub>&#64;ernestkumuyi</sub> | **0** | 1 | <sub>Sierra Leone, Northwest Region,…</sub> |
-| 639 | [fenwoke](https://github.com/fenwoke) <sub>&#64;fenwoke</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 640 | [fineboynomoney12](https://github.com/fineboynomoney12) <sub>&#64;fineboynomoney12</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 641 | [FOFANAH UMARU](https://github.com/Fof-djali34) <sub>&#64;Fof-djali34</sub> | **0** | 1 | <sub>Freetown Sierra leone</sub> |
-| 642 | [ALGACIMU JALLOH](https://github.com/gassim666) <sub>&#64;gassim666</sub> | **0** | 1 | <sub>22 Main Freetown Rd Grass Field…</sub> |
-| 643 | [James Harding](https://github.com/Harding1) <sub>&#64;Harding1</sub> | **0** | 1 | <sub>6 Kogbo Road Ogoo Farm Freetown…</sub> |
-| 644 | [Yusf Hotagua](https://github.com/Hotagua) <sub>&#64;Hotagua</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 645 | [KiB Research &amp; Innovation Services](https://github.com/ibrahimbee) <sub>&#64;ibrahimbee</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 646 | [Ree100](https://github.com/ibrahimccr154) <sub>&#64;ibrahimccr154</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 647 | [Mohamed Ahmad Conteh](https://github.com/IngAhmad) <sub>&#64;IngAhmad</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 648 | [International consortium of empirical a…](https://github.com/internationalconsortiumofempir) <sub>&#64;internationalconsortiumofempir</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 649 | [Jagitay](https://github.com/Jagitay) <sub>&#64;Jagitay</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
-| 650 | [ISHMEAL M JANNEH](https://github.com/JannehA1) <sub>&#64;JannehA1</sub> | **0** | 1 | <sub>sierra leone</sub> |
-| 651 | [JJHARDING](https://github.com/jjhardingnjalaedusl) <sub>&#64;jjhardingnjalaedusl</sub> | **0** | 1 | <sub>Njala Campus, &#124;Kori Chiefdom Mo…</sub> |
-| 652 | [Jkingsleyvandi](https://github.com/Jkingsleyvandi) <sub>&#64;Jkingsleyvandi</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 653 | [Joseph Yusifu Conteh](https://github.com/Joe192011) <sub>&#64;Joe192011</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 654 | [John Alpha Kargbo](https://github.com/JohnAKargbo) <sub>&#64;JohnAKargbo</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 655 | [Jonah Tamba Yarjah](https://github.com/JonahTambaYarjah1) <sub>&#64;JonahTambaYarjah1</sub> | **0** | 1 | <sub>Kailahun Sierra Leone</sub> |
-| 656 | [Joshua Peters](https://github.com/Joshp7) <sub>&#64;Joshp7</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 657 | [ALHAJI MUSTAPHA KAMARA](https://github.com/Kamara1986-keh) <sub>&#64;Kamara1986-keh</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 658 | [Khaled Bediri](https://github.com/kbediri77) <sub>&#64;kbediri77</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 659 | [Kelfala Mansaray](https://github.com/kelfala2021) <sub>&#64;kelfala2021</sub> | **0** | 1 | <sub>Freetown, Sierra leone</sub> |
-| 660 | [Idrissa](https://github.com/kizzb77-eng) <sub>&#64;kizzb77-eng</sub> | **0** | 1 | <sub>Freetown, Sierra Leone 🇸🇱</sub> |
-| 661 | [David Kpukumu](https://github.com/kpukumudavid-source) <sub>&#64;kpukumudavid-source</sub> | **0** | 1 | <sub>Freetown,Sierra Leone</sub> |
-| 662 | [kurwa-1984217](https://github.com/kurwa-1984217) <sub>&#64;kurwa-1984217</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 663 | [Lahai Papah Fornah](https://github.com/laplorna) <sub>&#64;laplorna</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 664 | [Mohamed&#95;Wurrie&#95;Bah](https://github.com/luffiratian) <sub>&#64;luffiratian</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 665 | [Max kanu](https://github.com/m-kanu) <sub>&#64;m-kanu</sub> | **0** | 1 | <sub>Sierra leone</sub> |
-| 666 | [Mamadu Bah](https://github.com/Mamadu-bah) <sub>&#64;Mamadu-bah</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 667 | [Mahmoud Barrie](https://github.com/MB1960) <sub>&#64;MB1960</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 668 | [Mohamed Dyphan Massaquoi](https://github.com/mdyphan) <sub>&#64;mdyphan</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 669 | [Mohamed Conteh](https://github.com/mohameddkconteh3-lab) <sub>&#64;mohameddkconteh3-lab</sub> | **0** | 1 | <sub>Sierra Leone, Freetown, IMATT</sub> |
-| 670 | [Exclusive-Prescilla](https://github.com/mohamedjuniormoray-netizen) <sub>&#64;mohamedjuniormoray-netizen</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
-| 671 | [Mr.Cee](https://github.com/MrCee-website) <sub>&#64;MrCee-website</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 672 | [Joseph Amara Gbondo](https://github.com/Mufasa2002) <sub>&#64;Mufasa2002</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 673 | [Taisia Hathaway](https://github.com/mysteryengineer7) <sub>&#64;mysteryengineer7</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 674 | [Dazai](https://github.com/naiahcom-regent-news-team) <sub>&#64;naiahcom-regent-news-team</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 675 | [Osman Tarawally](https://github.com/osmantarawally19-glitch) <sub>&#64;osmantarawally19-glitch</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 676 | [FODAY KERRAH](https://github.com/pakerrah-2026fk) <sub>&#64;pakerrah-2026fk</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 677 | [Patrick Balboa](https://github.com/patiko4bayern) <sub>&#64;patiko4bayern</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 678 | [ProZee Multimedia House (SL) Ltd](https://github.com/prozeegroup) <sub>&#64;prozeegroup</sub> | **0** | 1 | <sub>Bo, Sierra Leone</sub> |
-| 679 | [Julio John Cole](https://github.com/reachmejulio-JC) <sub>&#64;reachmejulio-JC</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 680 | [Roberta Fofanah](https://github.com/robbykam) <sub>&#64;robbykam</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 681 | [ROOTNBRUSH](https://github.com/rootandbrush) <sub>&#64;rootandbrush</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 682 | [Saio Sesay](https://github.com/saioai7) <sub>&#64;saioai7</sub> | **0** | 1 | <sub>Port Loko</sub> |
-| 683 | [Samuella](https://github.com/Samuellamei-cmd) <sub>&#64;Samuellamei-cmd</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 684 | [Samuel S N Lavalie](https://github.com/samuellavalie0) <sub>&#64;samuellavalie0</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 685 | [Meshella Samura](https://github.com/samurameshella38956-spec) <sub>&#64;samurameshella38956-spec</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 686 | [Chernor Sulaiman Bah](https://github.com/sbah335-arch) <sub>&#64;sbah335-arch</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 687 | [sidique](https://github.com/Sidiqueo) <sub>&#64;Sidiqueo</sub> | **0** | 1 | <sub>sierra leone</sub> |
-| 688 | [Darklight](https://github.com/Sieh-Mans) <sub>&#64;Sieh-Mans</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 689 | [Smart H20](https://github.com/smart-H2O) <sub>&#64;smart-H2O</sub> | **0** | 1 | <sub>sierra leone</sub> |
-| 690 | [Almond Smith](https://github.com/smithalmond96-cyber) <sub>&#64;smithalmond96-cyber</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 691 | [St. Augustine Methodist church](https://github.com/staugustinemethodistchurch-coder) <sub>&#64;staugustinemethodistchurch-coder</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 692 | [Jack.swedish](https://github.com/swedishdanielj-sys) <sub>&#64;swedishdanielj-sys</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 693 | [Syed Bashir Ahmmed](https://github.com/syedbashirahmmed) <sub>&#64;syedbashirahmmed</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 694 | [Mohamed Kabia](https://github.com/Tech-kairo) <sub>&#64;Tech-kairo</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 695 | [Thaimu Kamara](https://github.com/teekay1996) <sub>&#64;teekay1996</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 696 | [Peter Temple](https://github.com/temple1) <sub>&#64;temple1</sub> | **0** | 1 | <sub>Freetown - Sierra Leone</sub> |
-| 697 | [MOHAMED TIMOTHY KABBA](https://github.com/Timothy93MK) <sub>&#64;Timothy93MK</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 698 | [Inga5150-limkok](https://github.com/tomayoringa) <sub>&#64;tomayoringa</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
-| 699 | [Moses VB](https://github.com/vbmo) <sub>&#64;vbmo</sub> | **0** | 1 | <sub>Freetown, Sierra Leone.</sub> |
-| 700 | [Samuel Bangura](https://github.com/victor5672866) <sub>&#64;victor5672866</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 701 | [Victor kamara](https://github.com/victorkamara992-commits) <sub>&#64;victorkamara992-commits</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
-| 702 | [Zano-Tech Empire](https://github.com/ZanoTechEmpire) <sub>&#64;ZanoTechEmpire</sub> | **0** | 1 | <sub>Makeni, Sierra Leone</sub> |
-| 703 | [Abass Johnson Koroma](https://github.com/abassjohnsonk) <sub>&#64;abassjohnsonk</sub> | **0** | 0 | <sub>Makeni Sierra Leone</sub> |
-| 704 | [Abdul Guest Bangura](https://github.com/abdulguestbangura209-dotcom) <sub>&#64;abdulguestbangura209-dotcom</sub> | **0** | 0 | <sub>Magburaka</sub> |
-| 705 | [Aberham](https://github.com/Aberham-Codex) <sub>&#64;Aberham-Codex</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 706 | [Abu Bakarr Awwaz Bah](https://github.com/abuawwazbah232) <sub>&#64;abuawwazbah232</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 707 | [Abubakarr Bangura](https://github.com/Abubakarr05) <sub>&#64;Abubakarr05</sub> | **0** | 0 | <sub>Sierra Leone Freetown</sub> |
-| 708 | [Samuel](https://github.com/adebayosmdaviesso6081) <sub>&#64;adebayosmdaviesso6081</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 709 | [Adikalie kholifa Kamara](https://github.com/Adikalie092003352) <sub>&#64;Adikalie092003352</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 710 | [ADIXON565](https://github.com/ADIXON565) <sub>&#64;ADIXON565</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 711 | [Patrick Freeman](https://github.com/Afiepat) <sub>&#64;Afiepat</sub> | **0** | 0 | <sub>Freetown,Sierra Leone</sub> |
-| 712 | [Sewa marrah](https://github.com/Alexsewa) <sub>&#64;Alexsewa</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 713 | [Alusineconteh](https://github.com/Alusineconteh) <sub>&#64;Alusineconteh</sub> | **0** | 0 | <sub>Western area</sub> |
-| 714 | [Amara Bockarie](https://github.com/amarabockariejr-ab) <sub>&#64;amarabockariejr-ab</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 715 | [Anisatu Rashid](https://github.com/Anlisa-crypto287) <sub>&#64;Anlisa-crypto287</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 716 | [Augustine Jusu Monzon](https://github.com/Augustine381) <sub>&#64;Augustine381</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 717 | [Augustus Osborne](https://github.com/Augustus-Osborne) <sub>&#64;Augustus-Osborne</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 718 | [Bayoh-nikz](https://github.com/Bayoh-nikz) <sub>&#64;Bayoh-nikz</sub> | **0** | 0 | <sub>Sierra Leone, Freetown, Goodric…</sub> |
-| 719 | [bitflowx](https://github.com/bitflowx) <sub>&#64;bitflowx</sub> | **0** | 0 | <sub>Sierra leone</sub> |
-| 720 | [Chop Chop Limited](https://github.com/blackbirdincsl) <sub>&#64;blackbirdincsl</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
-| 721 | [Sheku Tarawally](https://github.com/Boing2) <sub>&#64;Boing2</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 722 | [Abu Bakarr Sillah](https://github.com/bubakarr) <sub>&#64;bubakarr</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 723 | [Shaun](https://github.com/d-only-shaun) <sub>&#64;d-only-shaun</sub> | **0** | 0 | <sub>Koidu City, Sierra Leone</sub> |
-| 724 | [dalphacompanysl](https://github.com/dalphacompanysl) <sub>&#64;dalphacompanysl</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 725 | [Daniel Komba Biadie](https://github.com/danielbiadiek) <sub>&#64;danielbiadiek</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 726 | [Deekay](https://github.com/deekaymi) <sub>&#64;deekaymi</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 727 | [Deepak Varwani](https://github.com/deepakvarwani786-art) <sub>&#64;deepakvarwani786-art</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 728 | [EBKUST DEV](https://github.com/ebkustDev) <sub>&#64;ebkustDev</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 729 | [Edward Momoh Turay](https://github.com/edwardmomoh) <sub>&#64;edwardmomoh</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 730 | [EMERSON GBLA](https://github.com/Em3on) <sub>&#64;Em3on</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
-| 731 | [Eminem AKC Bockarie](https://github.com/eminemakc) <sub>&#64;eminemakc</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 732 | [ENC BIT YEAR TWO](https://github.com/encbityeartwo-create) <sub>&#64;encbityeartwo-create</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 733 | [Abu Ensah](https://github.com/ensman) <sub>&#64;ensman</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 734 | [Ernest Dumbuya](https://github.com/ernestmsdumbuya-prog) <sub>&#64;ernestmsdumbuya-prog</sub> | **0** | 0 | <sub>Freetown, Sierra Leone.</sub> |
-| 735 | [Emmanuel sankoh](https://github.com/esankoh) <sub>&#64;esankoh</sub> | **0** | 0 | <sub>moyamba District</sub> |
-| 736 | [Freetonics](https://github.com/Freetonics232) <sub>&#64;Freetonics232</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 737 | [futureleadersinitiative6-rgb](https://github.com/futureleadersinitiative6-rgb) <sub>&#64;futureleadersinitiative6-rgb</sub> | **0** | 0 | <sub>Lungi, Port Loko District, Sier…</sub> |
-| 738 | [GHULAM FEIKA](https://github.com/ghulver18-rgb) <sub>&#64;ghulver18-rgb</sub> | **0** | 0 | <sub>SIERRA LEONE</sub> |
-| 739 | [Gibriel Jalloh](https://github.com/gibrieljalloh106-sys) <sub>&#64;gibrieljalloh106-sys</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 740 | [Andrew Brima](https://github.com/gls-space) <sub>&#64;gls-space</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
-| 741 | [Francis Juma Gulama](https://github.com/gulama01) <sub>&#64;gulama01</sub> | **0** | 0 | <sub>Sierra leone</sub> |
-| 742 | [Groove Tech](https://github.com/GV-tech01) <sub>&#64;GV-tech01</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 743 | [Hamza Alusine Bundaud Sesay](https://github.com/hamza23665) <sub>&#64;hamza23665</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 744 | [Ibrahim Kamara](https://github.com/himkam) <sub>&#64;himkam</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 745 | [Abdul Kassim Bangura](https://github.com/iamlordperry) <sub>&#64;iamlordperry</sub> | **0** | 0 | <sub>Freetown, Sierra Leone.</sub> |
-| 746 | [Ibrahim Abdulai Kargbo](https://github.com/IbrahimAbdulaiKargbo) <sub>&#64;IbrahimAbdulaiKargbo</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 747 | [Paul Rica](https://github.com/Ing-Rica) <sub>&#64;Ing-Rica</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 748 | [Isaac Abu Lawson](https://github.com/isaacabulawson4-pixel) <sub>&#64;isaacabulawson4-pixel</sub> | **0** | 0 | <sub>Sierra Leone 🇸🇱</sub> |
-| 749 | [Isaac Foday](https://github.com/Isaacfoday1995) <sub>&#64;Isaacfoday1995</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 750 | [Ibrahim Jabbie](https://github.com/Jabbie982) <sub>&#64;Jabbie982</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 501 | [vambalolleh](https://github.com/vambalolleh) <sub>&#64;vambalolleh</sub> | **0** | 5 | <sub>Sierra Leone</sub> |
+| 502 | [Alusine Whyte Koroma](https://github.com/whytekay2020) <sub>&#64;whytekay2020</sub> | **0** | 5 | <sub>Freetown, Sierra Leone</sub> |
+| 503 | [Alhaji Mohamed Kanu](https://github.com/22Andrew) <sub>&#64;22Andrew</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 504 | [apexdanyamirny](https://github.com/apexdanyamirny) <sub>&#64;apexdanyamirny</sub> | **0** | 4 | <sub>Sierra Leone (SL)</sub> |
+| 505 | [Abu Bakarr Sillah](https://github.com/bakarrsillah) <sub>&#64;bakarrsillah</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 506 | [Brixavier](https://github.com/bbindi) <sub>&#64;bbindi</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 507 | [Code4Good&#64;etusl](https://github.com/Code4good2025) <sub>&#64;Code4good2025</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 508 | [Abdul Dainkeh](https://github.com/Dainkeh2000) <sub>&#64;Dainkeh2000</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 509 | [Denis Sowa](https://github.com/Denis-jk) <sub>&#64;Denis-jk</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 510 | [Dominic Tomking](https://github.com/Dominic-Tomking) <sub>&#64;Dominic-Tomking</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
+| 511 | [Abu Bakarr Bangura](https://github.com/edu-sl) <sub>&#64;edu-sl</sub> | **0** | 4 | <sub>8A Alphonson Lane, Portee, Free…</sub> |
+| 512 | [Elohim Tech Lab](https://github.com/elohimtechlab) <sub>&#64;elohimtechlab</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 513 | [Fayia Foray](https://github.com/FayiaForay) <sub>&#64;FayiaForay</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 514 | [LEKAD VISION-SL](https://github.com/ibrahimkoroma251-byte) <sub>&#64;ibrahimkoroma251-byte</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 515 | [STEVEN IBRAHIM TURAY](https://github.com/jessestephent-gif) <sub>&#64;jessestephent-gif</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 516 | [Daniel Kpakama](https://github.com/Kpakama) <sub>&#64;Kpakama</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 517 | [MOMOH KARGBO](https://github.com/MAK1026) <sub>&#64;MAK1026</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 518 | [Mohamed I. Mansaray](https://github.com/medmans28280-svg) <sub>&#64;medmans28280-svg</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 519 | [pirroneredtears](https://github.com/pirroneredtears) <sub>&#64;pirroneredtears</sub> | **0** | 4 | <sub>Sierra Leone (SL)</sub> |
+| 520 | [MUSA QABO](https://github.com/qaboautomation-tech) <sub>&#64;qaboautomation-tech</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 521 | [Ibrahim F Mansaray](https://github.com/Rahimfodmans) <sub>&#64;Rahimfodmans</sub> | **0** | 4 | <sub>51 Regent Road, Hill Station, F…</sub> |
+| 522 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
+| 523 | [Samuel Sillah](https://github.com/samuelsillah) <sub>&#64;samuelsillah</sub> | **0** | 4 | <sub>Freetown, Sierra Leone</sub> |
+| 524 | [David Abdulai Mansallay](https://github.com/Settasl) <sub>&#64;Settasl</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 525 | [Simeon N Bangura](https://github.com/Simeon-n) <sub>&#64;Simeon-n</sub> | **0** | 4 | <sub>Sierra Leone</sub> |
+| 526 | [webspideronlywins](https://github.com/webspideronlywins) <sub>&#64;webspideronlywins</sub> | **0** | 4 | <sub>Sierra Leone (SL)</sub> |
+| 527 | [Wahid Skaikay](https://github.com/WorpioSK) <sub>&#64;WorpioSK</sub> | **0** | 4 | <sub>Bo, Sierra Leone</sub> |
+| 528 | [Abdul Salam Kargbo](https://github.com/abdulkargbo) <sub>&#64;abdulkargbo</sub> | **0** | 3 | <sub>30B Low-cost Housing, Kissy, Fr…</sub> |
+| 529 | [MOHAMED Alison IDRISS](https://github.com/alisonidrissashaad-stack) <sub>&#64;alisonidrissashaad-stack</sub> | **0** | 3 | <sub>IPAM University of Sierra leone</sub> |
+| 530 | [ALPHA BAH](https://github.com/AlphaGandorBah) <sub>&#64;AlphaGandorBah</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 531 | [Abdulai Posuwa](https://github.com/aposuwa273-del) <sub>&#64;aposuwa273-del</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 532 | [Abdulai Barrie](https://github.com/babae19) <sub>&#64;babae19</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 533 | [Charles Babs Johnson](https://github.com/BabsJ) <sub>&#64;BabsJ</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 534 | [Abubakarrkargbo.com](https://github.com/bakarr-dev) <sub>&#64;bakarr-dev</sub> | **0** | 3 | <sub>Freetown,Sierra Leone</sub> |
+| 535 | [Gibrilla Bangura](https://github.com/bangura1987) <sub>&#64;bangura1987</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 536 | [Edward chester](https://github.com/chester-7777) <sub>&#64;chester-7777</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 537 | [Code Mate Africa](https://github.com/CodeMateAfrica) <sub>&#64;CodeMateAfrica</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 538 | [Francis E. A Brima](https://github.com/cody-oos) <sub>&#64;cody-oos</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 539 | [Derek Pratt](https://github.com/Derek-webapp) <sub>&#64;Derek-webapp</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 540 | [Desmond D.F Cole](https://github.com/Deszii) <sub>&#64;Deszii</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 541 | [Edward S Kamara](https://github.com/EdwardSKamara) <sub>&#64;EdwardSKamara</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 542 | [ESTHERNANA LEARNING CENTRE (ELC)](https://github.com/en-learning-centre) <sub>&#64;en-learning-centre</sub> | **0** | 3 | <sub>Sierra Leone, West Africa</sub> |
+| 543 | [ALIMAMY FOFANAH](https://github.com/fofanah010) <sub>&#64;fofanah010</sub> | **0** | 3 | <sub>mile 91</sub> |
+| 544 | [GHOST-BAKI07](https://github.com/Francissannoh) <sub>&#64;Francissannoh</sub> | **0** | 3 | <sub>FREETOWN-SIERRA LEONE</sub> |
+| 545 | [Gblason](https://github.com/gblason) <sub>&#64;gblason</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 546 | [Tis Hassan](https://github.com/hassantis) <sub>&#64;hassantis</sub> | **0** | 3 | <sub>SIERRA LEONE</sub> |
+| 547 | [Henry Bobson Sesay](https://github.com/henrybobay) <sub>&#64;henrybobay</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 548 | [Heuristic of Science and Technology (HO…](https://github.com/hostsl) <sub>&#64;hostsl</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 549 | [Ina Johnson](https://github.com/Ina-Johnson) <sub>&#64;Ina-Johnson</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 550 | [James Beale](https://github.com/Jimmy-11) <sub>&#64;Jimmy-11</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 551 | [Jude Konjo Marah](https://github.com/jkmarah) <sub>&#64;jkmarah</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 552 | [lovix](https://github.com/jlkanu) <sub>&#64;jlkanu</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 553 | [HASSAN KALOKOH](https://github.com/KALOKOH026) <sub>&#64;KALOKOH026</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 554 | [ALHASSAN MOHAMED BARRIE](https://github.com/lamzeenoah001) <sub>&#64;lamzeenoah001</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 555 | [Lukas-Hassantii](https://github.com/Lukas-Hassantii) <sub>&#64;Lukas-Hassantii</sub> | **0** | 3 | <sub>Kenema Sierra Leone</sub> |
+| 556 | [Abubakarr Mansaray](https://github.com/manasseh2024) <sub>&#64;manasseh2024</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 557 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 558 | [Mbekay S Amara](https://github.com/mbekaysamara) <sub>&#64;mbekaysamara</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 559 | [MOMOH SOWA](https://github.com/Momoh-Sowa35) <sub>&#64;Momoh-Sowa35</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 560 | [PJES](https://github.com/Pjes-Technologies) <sub>&#64;Pjes-Technologies</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 561 | [Prince Edison Bangura](https://github.com/PrinceE-cyber) <sub>&#64;PrinceE-cyber</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 562 | [Alie Samba Mansaray](https://github.com/Prof-Docal) <sub>&#64;Prof-Docal</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 563 | [Ibrahim Sorie Koroma](https://github.com/Rahim94-max) <sub>&#64;Rahim94-max</sub> | **0** | 3 | <sub>Freetown Sierra Leone</sub> |
+| 564 | [Saidu Dumbuya](https://github.com/SaiduDumbuya) <sub>&#64;SaiduDumbuya</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 565 | [Alhaji Sedek Sawaneh](https://github.com/sawanehsedek) <sub>&#64;sawanehsedek</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 566 | [Mohamed Sunday Sesay](https://github.com/sesaymohameds) <sub>&#64;sesaymohameds</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 567 | [Simeon Michael](https://github.com/simeonmichael) <sub>&#64;simeonmichael</sub> | **0** | 3 | <sub>Freetown, Sierra Leone.</sub> |
+| 568 | [MoneyBank](https://github.com/Suahib803) <sub>&#64;Suahib803</sub> | **0** | 3 | <sub>Freetown Sierra Leone</sub> |
+| 569 | [Sulaiman Albert Sesay](https://github.com/Sulaiman897) <sub>&#64;Sulaiman897</sub> | **0** | 3 | <sub>Freetown Sierra Leone</sub> |
+| 570 | [BIG&#95;CARO](https://github.com/sulaimancarokabba-sketch) <sub>&#64;sulaimancarokabba-sketch</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
+| 571 | [Thaimu Turay](https://github.com/turaylogic) <sub>&#64;turaylogic</sub> | **0** | 3 | <sub>Tombo Sierra Leone</sub> |
+| 572 | [Abdulai Caleb Koroma](https://github.com/Abdulai-Caleb) <sub>&#64;Abdulai-Caleb</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 573 | [ABDUL BUNDU YILLAH](https://github.com/ABYILLAH) <sub>&#64;ABYILLAH</sub> | **0** | 2 | <sub>Lives in Freetown, Sierra Leone…</sub> |
+| 574 | [Adeel Sanwal](https://github.com/Adeel876) <sub>&#64;Adeel876</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 575 | [Alhajialpha001](https://github.com/Alhajialpha001) <sub>&#64;Alhajialpha001</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 576 | [Phyber Obtik](https://github.com/AlieuZaine) <sub>&#64;AlieuZaine</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 577 | [Ansu bartholomew](https://github.com/ANSU117) <sub>&#64;ANSU117</sub> | **0** | 2 | <sub>Freetown, Sierra leone</sub> |
+| 578 | [ANSUMANA SHERIFF](https://github.com/Ansumanasheriff) <sub>&#64;Ansumanasheriff</sub> | **0** | 2 | <sub>SIERRA LEONE</sub> |
+| 579 | [maru Bah](https://github.com/Bah548) <sub>&#64;Bah548</sub> | **0** | 2 | <sub>Kenema,Sierra Leone</sub> |
+| 580 | [Ibrahim Bah](https://github.com/bahrajj) <sub>&#64;bahrajj</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 581 | [Christopher Tucker](https://github.com/Christopher6611) <sub>&#64;Christopher6611</sub> | **0** | 2 | <sub>Sierra Leone Freetown</sub> |
+| 582 | [JONATHAN GIBRILL KARGBO](https://github.com/CodeMondu21) <sub>&#64;CodeMondu21</sub> | **0** | 2 | <sub>WESTERN RURAL, FREETOWN, SIERRA…</sub> |
+| 583 | [Alie Daboh](https://github.com/daboha06-svg) <sub>&#64;daboha06-svg</sub> | **0** | 2 | <sub>SIERRA LEONE</sub> |
+| 584 | [Dankay](https://github.com/Dankay9) <sub>&#64;Dankay9</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 585 | [Smartcharcoalbriquetteproduction](https://github.com/Deen1984) <sub>&#64;Deen1984</sub> | **0** | 2 | <sub>Freetown Sierra Leone</sub> |
+| 586 | [Emmanuel Yamba](https://github.com/Engineer-Yamba) <sub>&#64;Engineer-Yamba</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 587 | [Favour Cole](https://github.com/favourcole9) <sub>&#64;favourcole9</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 588 | [Gibrilla](https://github.com/G-coder402) <sub>&#64;G-coder402</sub> | **0** | 2 | <sub>Sierra leone</sub> |
+| 589 | [Thaimu Turay](https://github.com/illinoisinstituteof) <sub>&#64;illinoisinstituteof</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 590 | [itzphillipziggi-tech](https://github.com/itzphillipziggi-tech) <sub>&#64;itzphillipziggi-tech</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 591 | [John James Bundu](https://github.com/jamesjohnbundu-gif) <sub>&#64;jamesjohnbundu-gif</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 592 | [Jenkins Bockarie Mansaray](https://github.com/jenkbockuthman) <sub>&#64;jenkbockuthman</sub> | **0** | 2 | <sub>Freetown Sierra Leone</sub> |
+| 593 | [John Abdul Kamara](https://github.com/jkamara-sketch) <sub>&#64;jkamara-sketch</sub> | **0** | 2 | <sub>Sierra Leone, Makeni.</sub> |
+| 594 | [Joseph Kanu](https://github.com/Joseph-Kanu) <sub>&#64;Joseph-Kanu</sub> | **0** | 2 | <sub>14 Sumaila Town Freetown Sierra…</sub> |
+| 595 | [Aiah Joshua Teh](https://github.com/jTeh95) <sub>&#64;jTeh95</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 596 | [Colegbay Maraka Kargbo](https://github.com/Kargbo90) <sub>&#64;Kargbo90</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 597 | [Kisimi Kayleemasa Kamara](https://github.com/kisimikayleemasakamara) <sub>&#64;kisimikayleemasakamara</sub> | **0** | 2 | <sub>59 &amp;^ 86 Rogbaneh Road, Makeni…</sub> |
+| 598 | [Robert](https://github.com/lrk17) <sub>&#64;lrk17</sub> | **0** | 2 | <sub>Freetown, Sierra Leone</sub> |
+| 599 | [Maria Amatul Rauf](https://github.com/mari-rauf) <sub>&#64;mari-rauf</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 600 | [Mamadi Conteh](https://github.com/mceffect11) <sub>&#64;mceffect11</sub> | **0** | 2 | <sub>Freetown, Sierra leone</sub> |
+| 601 | [stemkidd](https://github.com/mjfofanah001) <sub>&#64;mjfofanah001</sub> | **0** | 2 | <sub>sierra leone</sub> |
+| 602 | [Mohamed Dakiyai](https://github.com/Mohameddakiyai) <sub>&#64;Mohameddakiyai</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 603 | [VESSEL](https://github.com/MOSESALEXCONTEH) <sub>&#64;MOSESALEXCONTEH</sub> | **0** | 2 | <sub>Sierra Leone, Freetown</sub> |
+| 604 | [Moses Bockarie Koroma](https://github.com/MosesBK) <sub>&#64;MosesBK</sub> | **0** | 2 | <sub>Makeni, Sierra Leone</sub> |
+| 605 | [abdallah icon](https://github.com/nasirabdallah00-ctrl) <sub>&#64;nasirabdallah00-ctrl</sub> | **0** | 2 | <sub>sierra leone</sub> |
+| 606 | [Emmanuel Dumbuya](https://github.com/Odumz1) <sub>&#64;Odumz1</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 607 | [Sampha-cloud](https://github.com/Sampha-cloud) <sub>&#64;Sampha-cloud</sub> | **0** | 2 | <sub>Freetown sierra leone</sub> |
+| 608 | [Sheku Zainab Sesay](https://github.com/Sheku154) <sub>&#64;Sheku154</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 609 | [Dauda sheriff](https://github.com/sheriffdauda259-cloud) <sub>&#64;sheriffdauda259-cloud</sub> | **0** | 2 | <sub>Sierra leone</sub> |
+| 610 | [Idrissa Barry Jalloh](https://github.com/sierraflixx) <sub>&#64;sierraflixx</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 611 | [Ishmael Ibrahim Tejan](https://github.com/TechTJ) <sub>&#64;TechTJ</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 612 | [Mohamed Koroma V](https://github.com/Vaama232) <sub>&#64;Vaama232</sub> | **0** | 2 | <sub>48 Main Motor Road Calaba, Free…</sub> |
+| 613 | [Joseph Fallah Yondah](https://github.com/Yondah232) <sub>&#64;Yondah232</sub> | **0** | 2 | <sub>Sierra Leone</sub> |
+| 614 | [Mohamed Alie Koroma](https://github.com/1122admin) <sub>&#64;1122admin</sub> | **0** | 1 | <sub>Sierra Leone, Freetown, New Eng…</sub> |
+| 615 | [Ambrose Sesay](https://github.com/3333L) <sub>&#64;3333L</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 616 | [Abdulahi Barry](https://github.com/abdulahibarry3) <sub>&#64;abdulahibarry3</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 617 | [Abu Sankoh](https://github.com/abu2023200) <sub>&#64;abu2023200</sub> | **0** | 1 | <sub>Mile 91, Northern Province, Sie…</sub> |
+| 618 | [Alhaji lamin kamara](https://github.com/alhajilaminlamara-spec) <sub>&#64;alhajilaminlamara-spec</sub> | **0** | 1 | <sub>Free town, sierra leone</sub> |
+| 619 | [Alpha Kamara](https://github.com/alphagit1) <sub>&#64;alphagit1</sub> | **0** | 1 | <sub>Sierra leone</sub> |
+| 620 | [AmaduDev](https://github.com/amadubangura163) <sub>&#64;amadubangura163</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 621 | [Amadu Jalloh](https://github.com/amaduwuriejalloh) <sub>&#64;amaduwuriejalloh</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 622 | [Amadu O Bangura](https://github.com/amiduobangura890-alt) <sub>&#64;amiduobangura890-alt</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
+| 623 | [Andrew Ansu Conteh](https://github.com/Andrew-Ansu) <sub>&#64;Andrew-Ansu</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
+| 624 | [andrewjoe96](https://github.com/andrewjoe96) <sub>&#64;andrewjoe96</sub> | **0** | 1 | <sub>sierra leone</sub> |
+| 625 | [Ibrahim A Jalloh](https://github.com/Appleadstec) <sub>&#64;Appleadstec</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 626 | [Aruna Mark Sesay](https://github.com/Arunamark) <sub>&#64;Arunamark</sub> | **0** | 1 | <sub>Freetown,Sierra Leone</sub> |
+| 627 | [Augustine Sesay&#96;](https://github.com/augustinesesay) <sub>&#64;augustinesesay</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 628 | [Abu Bakarr Dansa Kamara](https://github.com/bakarrdansa-dotcom) <sub>&#64;bakarrdansa-dotcom</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 629 | [ABDUL BANNISTER FATORMA](https://github.com/banfatormagithub) <sub>&#64;banfatormagithub</sub> | **0** | 1 | <sub>Sierra Leone, West Africa</sub> |
+| 630 | [Benze](https://github.com/benzescapular414-source) <sub>&#64;benzescapular414-source</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 631 | [Kamara Mohamed Kiss](https://github.com/bigsahr) <sub>&#64;bigsahr</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 632 | [AUGUSTINE LAHAI](https://github.com/BOBSON225) <sub>&#64;BOBSON225</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 633 | [Bobson D Tech Savvy](https://github.com/BobsonDTechSavvy) <sub>&#64;BobsonDTechSavvy</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 634 | [Brian Karnue](https://github.com/briankarnue) <sub>&#64;briankarnue</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 635 | [BRIVINT LTD](https://github.com/brivint) <sub>&#64;brivint</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 636 | [codyjazzy778-crypto](https://github.com/codyjazzy778-crypto) <sub>&#64;codyjazzy778-crypto</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 637 | [cutetom406-byte](https://github.com/cutetom406-byte) <sub>&#64;cutetom406-byte</sub> | **0** | 1 | <sub>Freetown,Sierra Leone</sub> |
+| 638 | [Amadu Bockarie Dawah](https://github.com/dawahamadub) <sub>&#64;dawahamadub</sub> | **0** | 1 | <sub>Kenema Sierra Leone</sub> |
+| 639 | [Dennis Issa Mansaray](https://github.com/dennis-issa) <sub>&#64;dennis-issa</sub> | **0** | 1 | <sub>Freetown Western Area Sierra Le…</sub> |
+| 640 | [Destiny-John-Foundation (Destiny-John-F…](https://github.com/Destiny-John-Foundation) <sub>&#64;Destiny-John-Foundation</sub> | **0** | 1 | <sub>Sierra Leone, Freetown</sub> |
+| 641 | [David Massa Kanu](https://github.com/dmkanu19) <sub>&#64;dmkanu19</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 642 | [Power Emmanuel](https://github.com/Emmanuelvenn) <sub>&#64;Emmanuelvenn</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 643 | [Ernest Brima Kamara](https://github.com/ernestkumuyi) <sub>&#64;ernestkumuyi</sub> | **0** | 1 | <sub>Sierra Leone, Northwest Region,…</sub> |
+| 644 | [fenwoke](https://github.com/fenwoke) <sub>&#64;fenwoke</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 645 | [fineboynomoney12](https://github.com/fineboynomoney12) <sub>&#64;fineboynomoney12</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 646 | [Flo-Kpaka](https://github.com/Flokpaka) <sub>&#64;Flokpaka</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 647 | [FOFANAH UMARU](https://github.com/Fof-djali34) <sub>&#64;Fof-djali34</sub> | **0** | 1 | <sub>Freetown Sierra leone</sub> |
+| 648 | [ALGACIMU JALLOH](https://github.com/gassim666) <sub>&#64;gassim666</sub> | **0** | 1 | <sub>22 Main Freetown Rd Grass Field…</sub> |
+| 649 | [James Harding](https://github.com/Harding1) <sub>&#64;Harding1</sub> | **0** | 1 | <sub>6 Kogbo Road Ogoo Farm Freetown…</sub> |
+| 650 | [Yusf Hotagua](https://github.com/Hotagua) <sub>&#64;Hotagua</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 651 | [KiB Research &amp; Innovation Services](https://github.com/ibrahimbee) <sub>&#64;ibrahimbee</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 652 | [Ree100](https://github.com/ibrahimccr154) <sub>&#64;ibrahimccr154</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 653 | [Mohamed Ahmad Conteh](https://github.com/IngAhmad) <sub>&#64;IngAhmad</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 654 | [International consortium of empirical a…](https://github.com/internationalconsortiumofempir) <sub>&#64;internationalconsortiumofempir</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 655 | [Jagitay](https://github.com/Jagitay) <sub>&#64;Jagitay</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
+| 656 | [ISHMEAL M JANNEH](https://github.com/JannehA1) <sub>&#64;JannehA1</sub> | **0** | 1 | <sub>sierra leone</sub> |
+| 657 | [JJHARDING](https://github.com/jjhardingnjalaedusl) <sub>&#64;jjhardingnjalaedusl</sub> | **0** | 1 | <sub>Njala Campus, &#124;Kori Chiefdom Mo…</sub> |
+| 658 | [Jkingsleyvandi](https://github.com/Jkingsleyvandi) <sub>&#64;Jkingsleyvandi</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 659 | [Joseph Yusifu Conteh](https://github.com/Joe192011) <sub>&#64;Joe192011</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 660 | [John Alpha Kargbo](https://github.com/JohnAKargbo) <sub>&#64;JohnAKargbo</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 661 | [Jonah Tamba Yarjah](https://github.com/JonahTambaYarjah1) <sub>&#64;JonahTambaYarjah1</sub> | **0** | 1 | <sub>Kailahun Sierra Leone</sub> |
+| 662 | [Joshua Peters](https://github.com/Joshp7) <sub>&#64;Joshp7</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 663 | [ALHAJI MUSTAPHA KAMARA](https://github.com/Kamara1986-keh) <sub>&#64;Kamara1986-keh</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 664 | [Khaled Bediri](https://github.com/kbediri77) <sub>&#64;kbediri77</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 665 | [Kelfala Mansaray](https://github.com/kelfala2021) <sub>&#64;kelfala2021</sub> | **0** | 1 | <sub>Freetown, Sierra leone</sub> |
+| 666 | [Idrissa](https://github.com/kizzb77-eng) <sub>&#64;kizzb77-eng</sub> | **0** | 1 | <sub>Freetown, Sierra Leone 🇸🇱</sub> |
+| 667 | [David Kpukumu](https://github.com/kpukumudavid-source) <sub>&#64;kpukumudavid-source</sub> | **0** | 1 | <sub>Freetown,Sierra Leone</sub> |
+| 668 | [kurwa-1984217](https://github.com/kurwa-1984217) <sub>&#64;kurwa-1984217</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 669 | [Lahai Papah Fornah](https://github.com/laplorna) <sub>&#64;laplorna</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 670 | [Mohamed&#95;Wurrie&#95;Bah](https://github.com/luffiratian) <sub>&#64;luffiratian</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 671 | [Max kanu](https://github.com/m-kanu) <sub>&#64;m-kanu</sub> | **0** | 1 | <sub>Sierra leone</sub> |
+| 672 | [Mamadu Bah](https://github.com/Mamadu-bah) <sub>&#64;Mamadu-bah</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 673 | [Mahmoud Barrie](https://github.com/MB1960) <sub>&#64;MB1960</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 674 | [Mohamed Dyphan Massaquoi](https://github.com/mdyphan) <sub>&#64;mdyphan</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 675 | [Mohamed Conteh](https://github.com/mohameddkconteh3-lab) <sub>&#64;mohameddkconteh3-lab</sub> | **0** | 1 | <sub>Sierra Leone, Freetown, IMATT</sub> |
+| 676 | [Exclusive-Prescilla](https://github.com/mohamedjuniormoray-netizen) <sub>&#64;mohamedjuniormoray-netizen</sub> | **0** | 1 | <sub>Freetown Sierra Leone</sub> |
+| 677 | [Mr.Cee](https://github.com/MrCee-website) <sub>&#64;MrCee-website</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 678 | [Joseph Amara Gbondo](https://github.com/Mufasa2002) <sub>&#64;Mufasa2002</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 679 | [Taisia Hathaway](https://github.com/mysteryengineer7) <sub>&#64;mysteryengineer7</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 680 | [Dazai](https://github.com/naiahcom-regent-news-team) <sub>&#64;naiahcom-regent-news-team</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 681 | [Osman Tarawally](https://github.com/osmantarawally19-glitch) <sub>&#64;osmantarawally19-glitch</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 682 | [FODAY KERRAH](https://github.com/pakerrah-2026fk) <sub>&#64;pakerrah-2026fk</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 683 | [Patrick Balboa](https://github.com/patiko4bayern) <sub>&#64;patiko4bayern</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 684 | [ProZee Multimedia House (SL) Ltd](https://github.com/prozeegroup) <sub>&#64;prozeegroup</sub> | **0** | 1 | <sub>Bo, Sierra Leone</sub> |
+| 685 | [Julio John Cole](https://github.com/reachmejulio-JC) <sub>&#64;reachmejulio-JC</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 686 | [Roberta Fofanah](https://github.com/robbykam) <sub>&#64;robbykam</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 687 | [ROOTNBRUSH](https://github.com/rootandbrush) <sub>&#64;rootandbrush</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 688 | [Saio Sesay](https://github.com/saioai7) <sub>&#64;saioai7</sub> | **0** | 1 | <sub>Port Loko</sub> |
+| 689 | [Samuella](https://github.com/Samuellamei-cmd) <sub>&#64;Samuellamei-cmd</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 690 | [Samuel S N Lavalie](https://github.com/samuellavalie0) <sub>&#64;samuellavalie0</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 691 | [Meshella Samura](https://github.com/samurameshella38956-spec) <sub>&#64;samurameshella38956-spec</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 692 | [Chernor Sulaiman Bah](https://github.com/sbah335-arch) <sub>&#64;sbah335-arch</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 693 | [Abu Bakarr Samura](https://github.com/sidikabu) <sub>&#64;sidikabu</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 694 | [sidique](https://github.com/Sidiqueo) <sub>&#64;Sidiqueo</sub> | **0** | 1 | <sub>sierra leone</sub> |
+| 695 | [Darklight](https://github.com/Sieh-Mans) <sub>&#64;Sieh-Mans</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 696 | [Smart H20](https://github.com/smart-H2O) <sub>&#64;smart-H2O</sub> | **0** | 1 | <sub>sierra leone</sub> |
+| 697 | [Almond Smith](https://github.com/smithalmond96-cyber) <sub>&#64;smithalmond96-cyber</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 698 | [St. Augustine Methodist church](https://github.com/staugustinemethodistchurch-coder) <sub>&#64;staugustinemethodistchurch-coder</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 699 | [Jack.swedish](https://github.com/swedishdanielj-sys) <sub>&#64;swedishdanielj-sys</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 700 | [Syed Bashir Ahmmed](https://github.com/syedbashirahmmed) <sub>&#64;syedbashirahmmed</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 701 | [Mohamed Kabia](https://github.com/Tech-kairo) <sub>&#64;Tech-kairo</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 702 | [Thaimu Kamara](https://github.com/teekay1996) <sub>&#64;teekay1996</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 703 | [Peter Temple](https://github.com/temple1) <sub>&#64;temple1</sub> | **0** | 1 | <sub>Freetown - Sierra Leone</sub> |
+| 704 | [MOHAMED TIMOTHY KABBA](https://github.com/Timothy93MK) <sub>&#64;Timothy93MK</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 705 | [Inga5150-limkok](https://github.com/tomayoringa) <sub>&#64;tomayoringa</sub> | **0** | 1 | <sub>Freetown, Sierra Leone</sub> |
+| 706 | [Moses VB](https://github.com/vbmo) <sub>&#64;vbmo</sub> | **0** | 1 | <sub>Freetown, Sierra Leone.</sub> |
+| 707 | [Samuel Bangura](https://github.com/victor5672866) <sub>&#64;victor5672866</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 708 | [Victor kamara](https://github.com/victorkamara992-commits) <sub>&#64;victorkamara992-commits</sub> | **0** | 1 | <sub>Sierra Leone</sub> |
+| 709 | [Zano-Tech Empire](https://github.com/ZanoTechEmpire) <sub>&#64;ZanoTechEmpire</sub> | **0** | 1 | <sub>Makeni, Sierra Leone</sub> |
+| 710 | [Abass Johnson Koroma](https://github.com/abassjohnsonk) <sub>&#64;abassjohnsonk</sub> | **0** | 0 | <sub>Makeni Sierra Leone</sub> |
+| 711 | [Abdul Guest Bangura](https://github.com/abdulguestbangura209-dotcom) <sub>&#64;abdulguestbangura209-dotcom</sub> | **0** | 0 | <sub>Magburaka</sub> |
+| 712 | [Aberham](https://github.com/Aberham-Codex) <sub>&#64;Aberham-Codex</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 713 | [Abu Bakarr Awwaz Bah](https://github.com/abuawwazbah232) <sub>&#64;abuawwazbah232</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 714 | [Abubakarr Bangura](https://github.com/Abubakarr05) <sub>&#64;Abubakarr05</sub> | **0** | 0 | <sub>Sierra Leone Freetown</sub> |
+| 715 | [Samuel](https://github.com/adebayosmdaviesso6081) <sub>&#64;adebayosmdaviesso6081</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 716 | [Adikalie kholifa Kamara](https://github.com/Adikalie092003352) <sub>&#64;Adikalie092003352</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 717 | [ADIXON565](https://github.com/ADIXON565) <sub>&#64;ADIXON565</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 718 | [Patrick Freeman](https://github.com/Afiepat) <sub>&#64;Afiepat</sub> | **0** | 0 | <sub>Freetown,Sierra Leone</sub> |
+| 719 | [Sewa marrah](https://github.com/Alexsewa) <sub>&#64;Alexsewa</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 720 | [Alusineconteh](https://github.com/Alusineconteh) <sub>&#64;Alusineconteh</sub> | **0** | 0 | <sub>Western area</sub> |
+| 721 | [Amara Bockarie](https://github.com/amarabockariejr-ab) <sub>&#64;amarabockariejr-ab</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 722 | [Anisatu Rashid](https://github.com/Anlisa-crypto287) <sub>&#64;Anlisa-crypto287</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 723 | [Augustine Jusu Monzon](https://github.com/Augustine381) <sub>&#64;Augustine381</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 724 | [Augustus Osborne](https://github.com/Augustus-Osborne) <sub>&#64;Augustus-Osborne</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 725 | [Bayoh-nikz](https://github.com/Bayoh-nikz) <sub>&#64;Bayoh-nikz</sub> | **0** | 0 | <sub>Sierra Leone, Freetown, Goodric…</sub> |
+| 726 | [bitflowx](https://github.com/bitflowx) <sub>&#64;bitflowx</sub> | **0** | 0 | <sub>Sierra leone</sub> |
+| 727 | [Chop Chop Limited](https://github.com/blackbirdincsl) <sub>&#64;blackbirdincsl</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
+| 728 | [Sheku Tarawally](https://github.com/Boing2) <sub>&#64;Boing2</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 729 | [BringAmDev](https://github.com/BringAmDev) <sub>&#64;BringAmDev</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 730 | [Abu Bakarr Sillah](https://github.com/bubakarr) <sub>&#64;bubakarr</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 731 | [CHRIZ PAKZ](https://github.com/chrizpaz18-oss) <sub>&#64;chrizpaz18-oss</sub> | **0** | 0 | <sub>FREETOWN sierra leone</sub> |
+| 732 | [Shaun](https://github.com/d-only-shaun) <sub>&#64;d-only-shaun</sub> | **0** | 0 | <sub>Koidu City, Sierra Leone</sub> |
+| 733 | [dalphacompanysl](https://github.com/dalphacompanysl) <sub>&#64;dalphacompanysl</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 734 | [Daniel Komba Biadie](https://github.com/danielbiadiek) <sub>&#64;danielbiadiek</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 735 | [Deekay](https://github.com/deekaymi) <sub>&#64;deekaymi</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 736 | [Deepak Varwani](https://github.com/deepakvarwani786-art) <sub>&#64;deepakvarwani786-art</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 737 | [EBKUST DEV](https://github.com/ebkustDev) <sub>&#64;ebkustDev</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 738 | [Edward Momoh Turay](https://github.com/edwardmomoh) <sub>&#64;edwardmomoh</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 739 | [EMERSON GBLA](https://github.com/Em3on) <sub>&#64;Em3on</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
+| 740 | [Eminem AKC Bockarie](https://github.com/eminemakc) <sub>&#64;eminemakc</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 741 | [ENC BIT YEAR TWO](https://github.com/encbityeartwo-create) <sub>&#64;encbityeartwo-create</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 742 | [Abu Ensah](https://github.com/ensman) <sub>&#64;ensman</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 743 | [Ernest Dumbuya](https://github.com/ernestmsdumbuya-prog) <sub>&#64;ernestmsdumbuya-prog</sub> | **0** | 0 | <sub>Freetown, Sierra Leone.</sub> |
+| 744 | [Emmanuel sankoh](https://github.com/esankoh) <sub>&#64;esankoh</sub> | **0** | 0 | <sub>moyamba District</sub> |
+| 745 | [Abu David Mckenn](https://github.com/fenwokeconsultant) <sub>&#64;fenwokeconsultant</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 746 | [Freetonics](https://github.com/Freetonics232) <sub>&#64;Freetonics232</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 747 | [futureleadersinitiative6-rgb](https://github.com/futureleadersinitiative6-rgb) <sub>&#64;futureleadersinitiative6-rgb</sub> | **0** | 0 | <sub>Lungi, Port Loko District, Sier…</sub> |
+| 748 | [GHULAM FEIKA](https://github.com/ghulver18-rgb) <sub>&#64;ghulver18-rgb</sub> | **0** | 0 | <sub>SIERRA LEONE</sub> |
+| 749 | [Gibriel Jalloh](https://github.com/gibrieljalloh106-sys) <sub>&#64;gibrieljalloh106-sys</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 750 | [Andrew Brima](https://github.com/gls-space) <sub>&#64;gls-space</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 751–828</b></summary>
+<summary><b>Ranks 751–840</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Jacob John](https://github.com/Jacobtritech) <sub>&#64;Jacobtritech</sub> | **0** | 0 | <sub>F26 Bayconfields Complex, Freet…</sub> |
-| 752 | [James C. Harding Tech Hub](https://github.com/JCHTECHHUB) <sub>&#64;JCHTECHHUB</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 753 | [Jeremiah Brewah](https://github.com/Jerrysuccess) <sub>&#64;Jerrysuccess</sub> | **0** | 0 | <sub>Sierra Leone, Freetown</sub> |
-| 754 | [Jesse Nicky Kamara](https://github.com/JesseNicky232SL) <sub>&#64;JesseNicky232SL</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 755 | [Jibao Hassan Quee](https://github.com/jibao278) <sub>&#64;jibao278</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 756 | [Jeremiah Ibrahim Gbenga](https://github.com/jig20117) <sub>&#64;jig20117</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 757 | [e: Kabia Gift Card](https://github.com/kabiaalhajibai-stack) <sub>&#64;kabiaalhajibai-stack</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 758 | [Sahr Mulmin Kaimbay](https://github.com/kaimbay1985-debug) <sub>&#64;kaimbay1985-debug</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 759 | [Isaiah Pessima](https://github.com/Kaitheo) <sub>&#64;Kaitheo</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 760 | [Abdulai Aruna Kamara](https://github.com/KamaraAbdulaiAruna) <sub>&#64;KamaraAbdulaiAruna</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 761 | [abdulai Osman Kamara](https://github.com/kamaraabdulaiosman0-dot) <sub>&#64;kamaraabdulaiosman0-dot</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 762 | [Emmanuel Foday Kamara](https://github.com/kamaraemmanuelf) <sub>&#64;kamaraemmanuelf</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 763 | [Fatima A.I Kamara](https://github.com/kamaraishaabie-hue) <sub>&#64;kamaraishaabie-hue</sub> | **0** | 0 | <sub>FreeTown, Sierra Leone</sub> |
-| 764 | [Samba Sorie Kamara](https://github.com/kamarasambasorie8990-lgtm) <sub>&#64;kamarasambasorie8990-lgtm</sub> | **0** | 0 | <sub>Sierra Leone, West Africa</sub> |
-| 765 | [Alpha Sorie Kargbo](https://github.com/kargboa) <sub>&#64;kargboa</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 766 | [Kemoh Koroma](https://github.com/KemTech5510) <sub>&#64;KemTech5510</sub> | **0** | 0 | <sub>West Africa-Sierra Leone</sub> |
-| 767 | [Agnes Monica Conteh](https://github.com/kenfred258-code) <sub>&#64;kenfred258-code</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 768 | [Anonymous](https://github.com/Killmonger-Fadika) <sub>&#64;Killmonger-Fadika</sub> | **0** | 0 | <sub>Freetown, Sierra Leone.</sub> |
-| 769 | [Abdul Micheal Kamara](https://github.com/kinnimomoh) <sub>&#64;kinnimomoh</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 770 | [Sorie Ironn-Sky Turay](https://github.com/KSLP) <sub>&#64;KSLP</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 771 | [Mohamed K. Massaquoi](https://github.com/KUBMASS) <sub>&#64;KUBMASS</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 772 | [Lemuel james fofanah](https://github.com/lemueljamesfofanah) <sub>&#64;lemueljamesfofanah</sub> | **0** | 0 | <sub>sierra Leone</sub> |
-| 773 | [Lion Code Innovation](https://github.com/LionCode123) <sub>&#64;LionCode123</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 774 | [Lola Aforo](https://github.com/LolaAforo) <sub>&#64;LolaAforo</sub> | **0** | 0 | <sub>SIERRA LEONE</sub> |
-| 775 | [Maada Baimba Adam Lumeh](https://github.com/Maadalumeh) <sub>&#64;Maadalumeh</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 776 | [Brian Mandebvu](https://github.com/mandebvub) <sub>&#64;mandebvub</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 777 | [Mark Ellie](https://github.com/Markellie01) <sub>&#64;Markellie01</sub> | **0** | 0 | <sub>15 Baila Leigh Drive hill stati…</sub> |
-| 778 | [Mart1961](https://github.com/Mart1961) <sub>&#64;Mart1961</sub> | **0** | 0 | <sub>Makeni,sierra Leone</sub> |
-| 779 | [Mohamed Adams Sesay](https://github.com/masvizier-hue) <sub>&#64;masvizier-hue</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 780 | [Awet Gerrard](https://github.com/mazatrading7-bit) <sub>&#64;mazatrading7-bit</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 781 | [Med Jay](https://github.com/Med-Jay) <sub>&#64;Med-Jay</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 782 | [Mohamed Hashim Kamara](https://github.com/MHK220) <sub>&#64;MHK220</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 783 | [mkamarachernor](https://github.com/mkamarachernor) <sub>&#64;mkamarachernor</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 784 | [Mohamed Fomba Swaray](https://github.com/mohamed101swa-ops) <sub>&#64;mohamed101swa-ops</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 785 | [Mohamed Kabia](https://github.com/MohamedKabiaLAB) <sub>&#64;MohamedKabiaLAB</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 786 | [Mohamed Keita Samura](https://github.com/mohamedkeitasamura) <sub>&#64;mohamedkeitasamura</sub> | **0** | 0 | <sub>Sierra Leone Freetown</sub> |
-| 787 | [Mohamed Mustapha Kormoh](https://github.com/mohamedkormohdev-ops) <sub>&#64;mohamedkormohdev-ops</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 788 | [Mohamed Musa Kamara](https://github.com/mohamedmkamara1818-gif) <sub>&#64;mohamedmkamara1818-gif</sub> | **0** | 0 | <sub>Freetown, sierra Leone</sub> |
-| 789 | [Mohamed Sannoh](https://github.com/mohamedsannoh173) <sub>&#64;mohamedsannoh173</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 790 | [Mustapha Dassama](https://github.com/mus95-dass) <sub>&#64;mus95-dass</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 791 | [Mustapha](https://github.com/Must1998) <sub>&#64;Must1998</sub> | **0** | 0 | <sub>Kenema, Sierra Leone</sub> |
-| 792 | [Mustapha Gbanie](https://github.com/Mustapha-byte) <sub>&#64;Mustapha-byte</sub> | **0** | 0 | <sub>Kenema Sierra Leone</sub> |
-| 793 | [MOHAMED SUCCESS MUSA](https://github.com/odoupeasuccess) <sub>&#64;odoupeasuccess</sub> | **0** | 0 | <sub>FREETOWN, SIERRA LEONE</sub> |
-| 794 | [Okom Kamara](https://github.com/okomkamara100) <sub>&#64;okomkamara100</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 795 | [OpenDigital Labs](https://github.com/opendigitallabs) <sub>&#64;opendigitallabs</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 796 | [Osman Bangura](https://github.com/osmanbangura50) <sub>&#64;osmanbangura50</sub> | **0** | 0 | <sub>free towm,sierra leone</sub> |
-| 797 | [Otogu26](https://github.com/Otogu26) <sub>&#64;Otogu26</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 798 | [Patrick J Brandon](https://github.com/patrickbrandon19-glitch) <sub>&#64;patrickbrandon19-glitch</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 799 | [veridic](https://github.com/peyote-episcopacy) <sub>&#64;peyote-episcopacy</sub> | **0** | 0 | <sub>Lunsar</sub> |
-| 800 | [SOLOMON PHILIP QUINCY-TUCKER](https://github.com/Quincytee1969) <sub>&#64;Quincytee1969</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 801 | [RAYBIAZO](https://github.com/RDGBIAZO) <sub>&#64;RDGBIAZO</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 802 | [Adel Richard Fahad](https://github.com/richardadelfahad-sketch) <sub>&#64;richardadelfahad-sketch</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 803 | [Ekundayo Robin-Scott](https://github.com/robin01-blip) <sub>&#64;robin01-blip</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 804 | [Roland Mansaray](https://github.com/rolandjmansaray) <sub>&#64;rolandjmansaray</sub> | **0** | 0 | <sub>Sierra Leone, Freetown.</sub> |
-| 805 | [Saidu Kanugba](https://github.com/saidukanugba26-tech) <sub>&#64;saidukanugba26-tech</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 806 | [SAMAI-99](https://github.com/SAMAI-99) <sub>&#64;SAMAI-99</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 807 | [Paul Samuel Kargbo](https://github.com/Samuel1bit) <sub>&#64;Samuel1bit</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 808 | [Momoh Samura](https://github.com/samuram2018-ux) <sub>&#64;samuram2018-ux</sub> | **0** | 0 | <sub>Sierra Leone, West Africa.</sub> |
-| 809 | [Jackie Paolo Sierra Leone](https://github.com/sesayalpha949-p) <sub>&#64;sesayalpha949-p</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 810 | [Chernor Alusine Barrie](https://github.com/Slimdon) <sub>&#64;Slimdon</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
-| 811 | [Tamba Francis Morsay](https://github.com/stealth-technologies-sl) <sub>&#64;stealth-technologies-sl</sub> | **0** | 0 | <sub>Freetown-Sierra Leone</sub> |
-| 812 | [Sylvester Abu Gbamoi](https://github.com/sylvesterghamoi-rbsl) <sub>&#64;sylvesterghamoi-rbsl</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 813 | [Tabempa Engineering](https://github.com/TabempaEngineering) <sub>&#64;TabempaEngineering</sub> | **0** | 0 | <sub>Waterloo, Sierra Leone</sub> |
-| 814 | [Thomas James Silver](https://github.com/TomconiceDeMovie) <sub>&#64;TomconiceDeMovie</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 815 | [Tommy Conteh](https://github.com/Tommyconteh) <sub>&#64;Tommyconteh</sub> | **0** | 0 | <sub>sierra leone</sub> |
-| 816 | [Turay Issa Masalatee](https://github.com/Turayissamasalatee) <sub>&#64;Turayissamasalatee</sub> | **0** | 0 | <sub>Northern province Mile 91 sierr…</sub> |
-| 817 | [JEREMIAH](https://github.com/turayjeremiah076-cell) <sub>&#64;turayjeremiah076-cell</sub> | **0** | 0 | <sub>SIERRA LEONE</sub> |
-| 818 | [Uzoma Duru](https://github.com/uzoma24) <sub>&#64;uzoma24</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
-| 819 | [Vandi Ngombulango](https://github.com/Vandi5000) <sub>&#64;Vandi5000</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 820 | [victorkamara](https://github.com/victorkamara) <sub>&#64;victorkamara</sub> | **0** | 0 | <sub>1Kogbo Drive OgooFarm, Western…</sub> |
-| 821 | [Winifred Harolda Jones](https://github.com/winniej745) <sub>&#64;winniej745</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 822 | [Amadu Wurie Barrie](https://github.com/WurieBarrie) <sub>&#64;WurieBarrie</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 823 | [Charlotte](https://github.com/xocharrc) <sub>&#64;xocharrc</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 824 | [Yans Aly Al](https://github.com/Yansaneh-01) <sub>&#64;Yansaneh-01</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
-| 825 | [Young Ghost](https://github.com/Young-Ghost-byte) <sub>&#64;Young-Ghost-byte</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
-| 826 | [AWAKEN-YOUNG-Inc](https://github.com/youngawaken0-jcg-inc) <sub>&#64;youngawaken0-jcg-inc</sub> | **0** | 0 | <sub>Bo Sierra Leone</sub> |
-| 827 | [Yussif Sam](https://github.com/Yussifsam131870) <sub>&#64;Yussifsam131870</sub> | **0** | 0 | <sub>Kenema city, eastern Sierra Leo…</sub> |
-| 828 | [ZLYNQ (SL) LIMITED](https://github.com/Zlynq) <sub>&#64;Zlynq</sub> | **0** | 0 | <sub>30 Cockle Bay Road, Off Aberdee…</sub> |
+| 751 | [Francis Juma Gulama](https://github.com/gulama01) <sub>&#64;gulama01</sub> | **0** | 0 | <sub>Sierra leone</sub> |
+| 752 | [Groove Tech](https://github.com/GV-tech01) <sub>&#64;GV-tech01</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 753 | [Hamza Alusine Bundaud Sesay](https://github.com/hamza23665) <sub>&#64;hamza23665</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 754 | [Ibrahim Kamara](https://github.com/himkam) <sub>&#64;himkam</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 755 | [hoawelco](https://github.com/Hoawelco) <sub>&#64;Hoawelco</sub> | **0** | 0 | <sub>Africa, Sierra Leone</sub> |
+| 756 | [Abdul Kassim Bangura](https://github.com/iamlordperry) <sub>&#64;iamlordperry</sub> | **0** | 0 | <sub>Freetown, Sierra Leone.</sub> |
+| 757 | [Ibrahim Abdulai Kargbo](https://github.com/IbrahimAbdulaiKargbo) <sub>&#64;IbrahimAbdulaiKargbo</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 758 | [Paul Rica](https://github.com/Ing-Rica) <sub>&#64;Ing-Rica</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 759 | [Isaac Abu Lawson](https://github.com/isaacabulawson4-pixel) <sub>&#64;isaacabulawson4-pixel</sub> | **0** | 0 | <sub>Sierra Leone 🇸🇱</sub> |
+| 760 | [Isaac Foday](https://github.com/Isaacfoday1995) <sub>&#64;Isaacfoday1995</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 761 | [Ibrahim Jabbie](https://github.com/Jabbie982) <sub>&#64;Jabbie982</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 762 | [Jacob John](https://github.com/Jacobtritech) <sub>&#64;Jacobtritech</sub> | **0** | 0 | <sub>F26 Bayconfields Complex, Freet…</sub> |
+| 763 | [James C. Harding Tech Hub](https://github.com/JCHTECHHUB) <sub>&#64;JCHTECHHUB</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 764 | [Jeremiah Brewah](https://github.com/Jerrysuccess) <sub>&#64;Jerrysuccess</sub> | **0** | 0 | <sub>Sierra Leone, Freetown</sub> |
+| 765 | [Jesse Nicky Kamara](https://github.com/JesseNicky232SL) <sub>&#64;JesseNicky232SL</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 766 | [Jibao Hassan Quee](https://github.com/jibao278) <sub>&#64;jibao278</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 767 | [Jeremiah Ibrahim Gbenga](https://github.com/jig20117) <sub>&#64;jig20117</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 768 | [e: Kabia Gift Card](https://github.com/kabiaalhajibai-stack) <sub>&#64;kabiaalhajibai-stack</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 769 | [Sahr Mulmin Kaimbay](https://github.com/kaimbay1985-debug) <sub>&#64;kaimbay1985-debug</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 770 | [Isaiah Pessima](https://github.com/Kaitheo) <sub>&#64;Kaitheo</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 771 | [Abdulai Aruna Kamara](https://github.com/KamaraAbdulaiAruna) <sub>&#64;KamaraAbdulaiAruna</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 772 | [abdulai Osman Kamara](https://github.com/kamaraabdulaiosman0-dot) <sub>&#64;kamaraabdulaiosman0-dot</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 773 | [Emmanuel Foday Kamara](https://github.com/kamaraemmanuelf) <sub>&#64;kamaraemmanuelf</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 774 | [Fatima A.I Kamara](https://github.com/kamaraishaabie-hue) <sub>&#64;kamaraishaabie-hue</sub> | **0** | 0 | <sub>FreeTown, Sierra Leone</sub> |
+| 775 | [Samba Sorie Kamara](https://github.com/kamarasambasorie8990-lgtm) <sub>&#64;kamarasambasorie8990-lgtm</sub> | **0** | 0 | <sub>Sierra Leone, West Africa</sub> |
+| 776 | [Alpha Sorie Kargbo](https://github.com/kargboa) <sub>&#64;kargboa</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 777 | [Kemoh Koroma](https://github.com/KemTech5510) <sub>&#64;KemTech5510</sub> | **0** | 0 | <sub>West Africa-Sierra Leone</sub> |
+| 778 | [Agnes Monica Conteh](https://github.com/kenfred258-code) <sub>&#64;kenfred258-code</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 779 | [Anonymous](https://github.com/Killmonger-Fadika) <sub>&#64;Killmonger-Fadika</sub> | **0** | 0 | <sub>Freetown, Sierra Leone.</sub> |
+| 780 | [Abdul Micheal Kamara](https://github.com/kinnimomoh) <sub>&#64;kinnimomoh</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 781 | [III](https://github.com/KNIIIGHT1999) <sub>&#64;KNIIIGHT1999</sub> | **0** | 0 | <sub>SIERRA LEONE</sub> |
+| 782 | [Sorie Ironn-Sky Turay](https://github.com/KSLP) <sub>&#64;KSLP</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 783 | [Mohamed K. Massaquoi](https://github.com/KUBMASS) <sub>&#64;KUBMASS</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 784 | [Lemuel james fofanah](https://github.com/lemueljamesfofanah) <sub>&#64;lemueljamesfofanah</sub> | **0** | 0 | <sub>sierra Leone</sub> |
+| 785 | [Lion Code Innovation](https://github.com/LionCode123) <sub>&#64;LionCode123</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 786 | [Lola Aforo](https://github.com/LolaAforo) <sub>&#64;LolaAforo</sub> | **0** | 0 | <sub>SIERRA LEONE</sub> |
+| 787 | [Maada Baimba Adam Lumeh](https://github.com/Maadalumeh) <sub>&#64;Maadalumeh</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 788 | [Brian Mandebvu](https://github.com/mandebvub) <sub>&#64;mandebvub</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 789 | [Mark Ellie](https://github.com/Markellie01) <sub>&#64;Markellie01</sub> | **0** | 0 | <sub>15 Baila Leigh Drive hill stati…</sub> |
+| 790 | [Mart1961](https://github.com/Mart1961) <sub>&#64;Mart1961</sub> | **0** | 0 | <sub>Makeni,sierra Leone</sub> |
+| 791 | [Mohamed Adams Sesay](https://github.com/masvizier-hue) <sub>&#64;masvizier-hue</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 792 | [Awet Gerrard](https://github.com/mazatrading7-bit) <sub>&#64;mazatrading7-bit</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 793 | [Med Jay](https://github.com/Med-Jay) <sub>&#64;Med-Jay</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 794 | [Mohamed Hashim Kamara](https://github.com/MHK220) <sub>&#64;MHK220</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 795 | [mkamarachernor](https://github.com/mkamarachernor) <sub>&#64;mkamarachernor</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 796 | [Mohamed Fomba Swaray](https://github.com/mohamed101swa-ops) <sub>&#64;mohamed101swa-ops</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 797 | [Mohamed Kabia](https://github.com/MohamedKabiaLAB) <sub>&#64;MohamedKabiaLAB</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 798 | [Mohamed Keita Samura](https://github.com/mohamedkeitasamura) <sub>&#64;mohamedkeitasamura</sub> | **0** | 0 | <sub>Sierra Leone Freetown</sub> |
+| 799 | [Mohamed Mustapha Kormoh](https://github.com/mohamedkormohdev-ops) <sub>&#64;mohamedkormohdev-ops</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 800 | [Mohamed Musa Kamara](https://github.com/mohamedmkamara1818-gif) <sub>&#64;mohamedmkamara1818-gif</sub> | **0** | 0 | <sub>Freetown, sierra Leone</sub> |
+| 801 | [Mohamed Sannoh](https://github.com/mohamedsannoh173) <sub>&#64;mohamedsannoh173</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 802 | [Mustapha Dassama](https://github.com/mus95-dass) <sub>&#64;mus95-dass</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 803 | [Mustapha](https://github.com/Must1998) <sub>&#64;Must1998</sub> | **0** | 0 | <sub>Kenema, Sierra Leone</sub> |
+| 804 | [Mustapha Gbanie](https://github.com/Mustapha-byte) <sub>&#64;Mustapha-byte</sub> | **0** | 0 | <sub>Kenema Sierra Leone</sub> |
+| 805 | [MOHAMED SUCCESS MUSA](https://github.com/odoupeasuccess) <sub>&#64;odoupeasuccess</sub> | **0** | 0 | <sub>FREETOWN, SIERRA LEONE</sub> |
+| 806 | [Okom Kamara](https://github.com/okomkamara100) <sub>&#64;okomkamara100</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 807 | [OpenDigital Labs](https://github.com/opendigitallabs) <sub>&#64;opendigitallabs</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 808 | [Osman Bangura](https://github.com/osmanbangura50) <sub>&#64;osmanbangura50</sub> | **0** | 0 | <sub>free towm,sierra leone</sub> |
+| 809 | [Otogu26](https://github.com/Otogu26) <sub>&#64;Otogu26</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 810 | [Patrick J Brandon](https://github.com/patrickbrandon19-glitch) <sub>&#64;patrickbrandon19-glitch</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 811 | [veridic](https://github.com/peyote-episcopacy) <sub>&#64;peyote-episcopacy</sub> | **0** | 0 | <sub>Lunsar</sub> |
+| 812 | [SOLOMON PHILIP QUINCY-TUCKER](https://github.com/Quincytee1969) <sub>&#64;Quincytee1969</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 813 | [RAYBIAZO](https://github.com/RDGBIAZO) <sub>&#64;RDGBIAZO</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 814 | [Adel Richard Fahad](https://github.com/richardadelfahad-sketch) <sub>&#64;richardadelfahad-sketch</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 815 | [Ekundayo Robin-Scott](https://github.com/robin01-blip) <sub>&#64;robin01-blip</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 816 | [Roland Mansaray](https://github.com/rolandjmansaray) <sub>&#64;rolandjmansaray</sub> | **0** | 0 | <sub>Sierra Leone, Freetown.</sub> |
+| 817 | [Saidu Kanugba](https://github.com/saidukanugba26-tech) <sub>&#64;saidukanugba26-tech</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 818 | [SAMAI-99](https://github.com/SAMAI-99) <sub>&#64;SAMAI-99</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 819 | [Paul Samuel Kargbo](https://github.com/Samuel1bit) <sub>&#64;Samuel1bit</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 820 | [Momoh Samura](https://github.com/samuram2018-ux) <sub>&#64;samuram2018-ux</sub> | **0** | 0 | <sub>Sierra Leone, West Africa.</sub> |
+| 821 | [Jackie Paolo Sierra Leone](https://github.com/sesayalpha949-p) <sub>&#64;sesayalpha949-p</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 822 | [Chernor Alusine Barrie](https://github.com/Slimdon) <sub>&#64;Slimdon</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
+| 823 | [Tamba Francis Morsay](https://github.com/stealth-technologies-sl) <sub>&#64;stealth-technologies-sl</sub> | **0** | 0 | <sub>Freetown-Sierra Leone</sub> |
+| 824 | [Sylvester Abu Gbamoi](https://github.com/sylvesterghamoi-rbsl) <sub>&#64;sylvesterghamoi-rbsl</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 825 | [Tabempa Engineering](https://github.com/TabempaEngineering) <sub>&#64;TabempaEngineering</sub> | **0** | 0 | <sub>Waterloo, Sierra Leone</sub> |
+| 826 | [Thomas James Silver](https://github.com/TomconiceDeMovie) <sub>&#64;TomconiceDeMovie</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 827 | [Tommy Conteh](https://github.com/Tommyconteh) <sub>&#64;Tommyconteh</sub> | **0** | 0 | <sub>sierra leone</sub> |
+| 828 | [Turay Issa Masalatee](https://github.com/Turayissamasalatee) <sub>&#64;Turayissamasalatee</sub> | **0** | 0 | <sub>Northern province Mile 91 sierr…</sub> |
+| 829 | [JEREMIAH](https://github.com/turayjeremiah076-cell) <sub>&#64;turayjeremiah076-cell</sub> | **0** | 0 | <sub>SIERRA LEONE</sub> |
+| 830 | [Uzoma Duru](https://github.com/uzoma24) <sub>&#64;uzoma24</sub> | **0** | 0 | <sub>Freetown Sierra Leone</sub> |
+| 831 | [Vandi Ngombulango](https://github.com/Vandi5000) <sub>&#64;Vandi5000</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 832 | [victorkamara](https://github.com/victorkamara) <sub>&#64;victorkamara</sub> | **0** | 0 | <sub>1Kogbo Drive OgooFarm, Western…</sub> |
+| 833 | [Winifred Harolda Jones](https://github.com/winniej745) <sub>&#64;winniej745</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 834 | [Amadu Wurie Barrie](https://github.com/WurieBarrie) <sub>&#64;WurieBarrie</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 835 | [Charlotte](https://github.com/xocharrc) <sub>&#64;xocharrc</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 836 | [Yans Aly Al](https://github.com/Yansaneh-01) <sub>&#64;Yansaneh-01</sub> | **0** | 0 | <sub>Freetown, Sierra Leone</sub> |
+| 837 | [Young Ghost](https://github.com/Young-Ghost-byte) <sub>&#64;Young-Ghost-byte</sub> | **0** | 0 | <sub>Sierra Leone</sub> |
+| 838 | [AWAKEN-YOUNG-Inc](https://github.com/youngawaken0-jcg-inc) <sub>&#64;youngawaken0-jcg-inc</sub> | **0** | 0 | <sub>Bo Sierra Leone</sub> |
+| 839 | [Yussif Sam](https://github.com/Yussifsam131870) <sub>&#64;Yussifsam131870</sub> | **0** | 0 | <sub>Kenema city, eastern Sierra Leo…</sub> |
+| 840 | [ZLYNQ (SL) LIMITED](https://github.com/Zlynq) <sub>&#64;Zlynq</sub> | **0** | 0 | <sub>30 Cockle Bay Road, Off Aberdee…</sub> |
 
 </details>
 
@@ -1494,12 +1506,12 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Freetown | 231 | ████████ | #2 <a href="https://github.com/mmsesay">&#64;mmsesay</a> |
-| Freetown Sierra Leone | 47 | █▋ | #19 <a href="https://github.com/Onyi85">&#64;Onyi85</a> |
-| Makeni | 12 | ▍ | #126 <a href="https://github.com/awbah">&#64;awbah</a> |
+| Freetown | 235 | ████████ | #2 <a href="https://github.com/mmsesay">&#64;mmsesay</a> |
+| Freetown Sierra Leone | 48 | █▋ | #19 <a href="https://github.com/Onyi85">&#64;Onyi85</a> |
+| Makeni | 13 | ▌ | #126 <a href="https://github.com/awbah">&#64;awbah</a> |
 | Sierra Leone Freetown | 7 | ▎ | #34 <a href="https://github.com/joshuacharley">&#64;joshuacharley</a> |
 | Kenema | 7 | ▎ | #49 <a href="https://github.com/Mustapha-Official">&#64;Mustapha-Official</a> |
-| Sierra Leone (SL) | 6 | ▎ | #459 <a href="https://github.com/hantoskintus">&#64;hantoskintus</a> |
+| Sierra Leone (SL) | 6 | ▎ | #463 <a href="https://github.com/hantoskintus">&#64;hantoskintus</a> |
 | Makeni Sierra Leone | 5 | ▏ | #76 <a href="https://github.com/yusifu-m-barrie">&#64;yusifu-m-barrie</a> |
 | Freetown-Sierra Leone | 4 | ▏ | #24 <a href="https://github.com/Dumbuya1475">&#64;Dumbuya1475</a> |
 | Western Area | 4 | ▏ | #30 <a href="https://github.com/Saidukamara22">&#64;Saidukamara22</a> |
@@ -1517,7 +1529,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 828 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 840 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

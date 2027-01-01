@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Asmatullah-Elham190"><img src="https://avatars.githubusercontent.com/u/246938415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asmatullah-Elham190"><b>AsmatullahElham</b></a><br><sub>&#64;Asmatullah-Elham190</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">25</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Maryamahmadi2006"><img src="https://avatars.githubusercontent.com/u/207366056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maryamahmadi2006"><b>Maryam Ahmadi</b></a><br><sub>&#64;Maryamahmadi2006</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">18</td>
 <td><sub>Afghanistan</sub></td>
 </tr>

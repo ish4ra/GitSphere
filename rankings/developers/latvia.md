@@ -1202,8 +1202,8 @@
 | 552 | [Matiss](https://github.com/MTM123) <sub>&#64;MTM123</sub> | **12** | 50 | <sub>Latvia</sub> |
 | 553 | [Pavels Veretennikovs](https://github.com/rfvermut) <sub>&#64;rfvermut</sub> | **12** | 47 | <sub>Riga, Latvia</sub> |
 | 554 | [Kristaps Kulikovskis](https://github.com/LeKristapino) <sub>&#64;LeKristapino</sub> | **12** | 33 | <sub>Riga, Latvia</sub> |
-| 555 | [austris](https://github.com/austrisu) <sub>&#64;austrisu</sub> | **12** | 30 | <sub>Latvia</sub> |
-| 556 | [Rodrigo Sāmietis](https://github.com/sams7891) <sub>&#64;sams7891</sub> | **12** | 30 | <sub>Latvia</sub> |
+| 555 | [Rodrigo Sāmietis](https://github.com/sams7891) <sub>&#64;sams7891</sub> | **12** | 32 | <sub>Latvia</sub> |
+| 556 | [austris](https://github.com/austrisu) <sub>&#64;austrisu</sub> | **12** | 30 | <sub>Latvia</sub> |
 | 557 | [Ivars](https://github.com/indriks) <sub>&#64;indriks</sub> | **12** | 25 | <sub>Latvia</sub> |
 | 558 | [atis](https://github.com/atis) <sub>&#64;atis</sub> | **12** | 23 | <sub>Latvia</sub> |
 | 559 | [Karlis Lukstins](https://github.com/karlis) <sub>&#64;karlis</sub> | **12** | 21 | <sub>Latvia</sub> |

@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/narze"><img src="https://avatars.githubusercontent.com/u/248741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narze"><b>Manassarn &quot;Noom&quot; Manoonchai</b></a><br><sub>&#64;narze</sub></td>
-<td align="right"><b>822</b></td>
+<td align="right"><b>823</b></td>
 <td align="right">480</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -908,7 +908,7 @@
 | 266 | [Dan](https://github.com/khazifire) <sub>&#64;khazifire</sub> | **111** | 62 | <sub>Thailand</sub> |
 | 267 | [Ayuth Mangmesap](https://github.com/ayuthmang) <sub>&#64;ayuthmang</sub> | **110** | 230 | <sub>Bangkok, Thailand</sub> |
 | 268 | [Tacklezaza](https://github.com/tackleza) <sub>&#64;tackleza</sub> | **109** | 19 | <sub>Thailand, Bangkok</sub> |
-| 269 | [tumf](https://github.com/tumf) <sub>&#64;tumf</sub> | **108** | 260 | <sub>Bangkok, Thailand</sub> |
+| 269 | [tumf](https://github.com/tumf) <sub>&#64;tumf</sub> | **108** | 261 | <sub>Bangkok, Thailand</sub> |
 | 270 | [Aniket Batabyal](https://github.com/anarchymonkey) <sub>&#64;anarchymonkey</sub> | **108** | 14 | <sub>Bangkok</sub> |
 | 271 | [viruskizz](https://github.com/viruskizz) <sub>&#64;viruskizz</sub> | **107** | 100 | <sub>Bangkok, Thailand</sub> |
 | 272 | [Ivan Shumkov](https://github.com/shumkov) <sub>&#64;shumkov</sub> | **107** | 42 | <sub>Thailand</sub> |
@@ -917,7 +917,7 @@
 | 275 | [WhitePacket](https://github.com/whitepacket) <sub>&#64;whitepacket</sub> | **106** | 0 | <sub>Bangkok Thailand</sub> |
 | 276 | [Pakkapon Phongthawee](https://github.com/pureexe) <sub>&#64;pureexe</sub> | **105** | 289 | <sub>Wang Chan, Rayong, Thailand</sub> |
 | 277 | [V5n](https://github.com/ReiiYuki) <sub>&#64;ReiiYuki</sub> | **105** | 288 | <sub>Bangkok, Thailand</sub> |
-| 278 | [Strick Yak (Henry Strickland) (whence,…](https://github.com/strickyak) <sub>&#64;strickyak</sub> | **105** | 155 | <sub>SFO--SJC--ATL--BUD--BKK</sub> |
+| 278 | [Strick Yak (Henry Strickland) (whence,…](https://github.com/strickyak) <sub>&#64;strickyak</sub> | **105** | 156 | <sub>SFO--SJC--ATL--BUD--BKK</sub> |
 | 279 | [SINUT WATTANARPORN](https://github.com/Blue-Cheesecake) <sub>&#64;Blue-Cheesecake</sub> | **105** | 40 | <sub>Bangkok, Thailand</sub> |
 | 280 | [Preawpan Thamapipol](https://github.com/Tezigudo) <sub>&#64;Tezigudo</sub> | **104** | 79 | <sub>Bangkok, Thailand</sub> |
 | 281 | [Thibault Jan Beyer](https://github.com/ThibaultJanBeyer) <sub>&#64;ThibaultJanBeyer</sub> | **104** | 78 | <sub>ChiangMai, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

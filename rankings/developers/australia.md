@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ghuntley"><img src="https://avatars.githubusercontent.com/u/127353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghuntley"><b>Geoffrey Huntley</b></a><br><sub>&#64;ghuntley</sub></td>
-<td align="right"><b>3,085</b></td>
+<td align="right"><b>3,087</b></td>
 <td align="right">831</td>
 <td><sub>Kangaroo Island, Australia</sub></td>
 </tr>
@@ -769,7 +769,7 @@
 | 135 | [Geshan Manandhar](https://github.com/geshan) <sub>&#64;geshan</sub> | **778** | 228 | <sub>Sydney, Australia</sub> |
 | 136 | [John Stachurski](https://github.com/jstac) <sub>&#64;jstac</sub> | **771** | 54 | <sub>Canberra Australia</sub> |
 | 137 | [Luis Pedro Coelho](https://github.com/luispedro) <sub>&#64;luispedro</sub> | **769** | 263 | <sub>Brisbane, Australia</sub> |
-| 138 | [Huon Wilson](https://github.com/huonw) <sub>&#64;huonw</sub> | **766** | 335 | <sub>Sydney, Australia</sub> |
+| 138 | [Huon Wilson](https://github.com/huonw) <sub>&#64;huonw</sub> | **767** | 335 | <sub>Sydney, Australia</sub> |
 | 139 | [Ben Boyter](https://github.com/boyter) <sub>&#64;boyter</sub> | **765** | 108 | <sub>Sydney</sub> |
 | 140 | [Tom Coleman](https://github.com/tmeasday) <sub>&#64;tmeasday</sub> | **754** | 377 | <sub>Melbourne, Australia</sub> |
 | 141 | [Kim Morrison](https://github.com/kim-em) <sub>&#64;kim-em</sub> | **754** | 329 | <sub>Canberra</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 155 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 155 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

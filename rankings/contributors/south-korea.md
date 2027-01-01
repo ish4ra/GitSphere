@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/epicsagas"><img src="https://avatars.githubusercontent.com/u/39856742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epicsagas"><b>epic</b></a><br><sub>&#64;epicsagas · 103 followers</sub></td>
+<td><a href="https://github.com/epicsagas"><img src="https://avatars.githubusercontent.com/u/39856742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epicsagas"><b>epic</b></a><br><sub>&#64;epicsagas · 104 followers</sub></td>
 <td align="right"><b>4,885</b></td>
 <td align="right">4,362</td>
 <td align="right">333</td>
@@ -1256,9 +1256,9 @@
 | 412 | [마리임](https://github.com/mjkim0727) <sub>&#64;mjkim0727</sub> | **554** | 539 | 7 | 0 | 3 |
 | 413 | [JongHun Lee](https://github.com/whiteblackparang) <sub>&#64;whiteblackparang</sub> | **550** | 503 | 0 | 0 | 0 |
 | 414 | [Haseeb / 하시브](https://github.com/QuantumNovice) <sub>&#64;QuantumNovice</sub> | **546** | 507 | 7 | 2 | 6 |
-| 415 | [gyudoza](https://github.com/jujumilk3) <sub>&#64;jujumilk3</sub> | **543** | 522 | 2 | 0 | 0 |
-| 416 | [B.C. Wiseman Lim](https://github.com/WisemanLim) <sub>&#64;WisemanLim</sub> | **541** | 479 | 0 | 0 | 0 |
-| 417 | [Servercat](https://github.com/sarguments) <sub>&#64;sarguments</sub> | **537** | 483 | 13 | 12 | 6 |
+| 415 | [Servercat](https://github.com/sarguments) <sub>&#64;sarguments</sub> | **546** | 491 | 13 | 12 | 7 |
+| 416 | [gyudoza](https://github.com/jujumilk3) <sub>&#64;jujumilk3</sub> | **543** | 522 | 2 | 0 | 0 |
+| 417 | [B.C. Wiseman Lim](https://github.com/WisemanLim) <sub>&#64;WisemanLim</sub> | **541** | 479 | 0 | 0 | 0 |
 | 418 | [Younggun Kim](https://github.com/scari) <sub>&#64;scari</sub> | **533** | 528 | 2 | 0 | 0 |
 | 419 | [Chansung Park](https://github.com/deep-diver) <sub>&#64;deep-diver</sub> | **528** | 499 | 2 | 0 | 0 |
 | 420 | [Edison Jwa](https://github.com/EdisonJwa) <sub>&#64;EdisonJwa</sub> | **526** | 469 | 30 | 2 | 2 |
@@ -1646,8 +1646,8 @@
 | 786 | [Ordi](https://github.com/DaehunGwak) <sub>&#64;DaehunGwak</sub> | **108** | 105 | 0 | 0 | 0 |
 | 787 | [Dilshodbek / Daniel](https://github.com/MDilshodbek) <sub>&#64;MDilshodbek</sub> | **108** | 100 | 0 | 0 | 0 |
 | 788 | [gnoyeS](https://github.com/gnoyes-mik) <sub>&#64;gnoyes-mik</sub> | **108** | 86 | 8 | 0 | 4 |
-| 789 | [Jihoi Kang](https://github.com/jihoi-kang) <sub>&#64;jihoi-kang</sub> | **107** | 78 | 2 | 18 | 6 |
-| 790 | [이재윤(jaeyoon.lee)](https://github.com/sosow0212) <sub>&#64;sosow0212</sub> | **107** | 73 | 17 | 0 | 1 |
+| 789 | [이재윤(jaeyoon.lee)](https://github.com/sosow0212) <sub>&#64;sosow0212</sub> | **108** | 73 | 17 | 0 | 1 |
+| 790 | [Jihoi Kang](https://github.com/jihoi-kang) <sub>&#64;jihoi-kang</sub> | **107** | 78 | 2 | 18 | 6 |
 | 791 | [Gustavo Ruiz](https://github.com/gustavors88) <sub>&#64;gustavors88</sub> | **104** | 76 | 13 | 5 | 5 |
 | 792 | [Dongjun Na](https://github.com/nadongjun) <sub>&#64;nadongjun</sub> | **104** | 50 | 36 | 0 | 12 |
 | 793 | [mikigom](https://github.com/mikigom) <sub>&#64;mikigom</sub> | **103** | 94 | 2 | 0 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,357 of 2,497 discovered developers (1,140 awaiting measurement).
+- **Measured:** 1,357 of 2,500 discovered developers (1,143 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

@@ -1128,19 +1128,19 @@
 | 284 | [Viktor Tapovski](https://github.com/viktor-tapovski) <sub>&#64;viktor-tapovski</sub> | **86** | 56 | 21 | 3 | 2 |
 | 285 | [atletisimo](https://github.com/atletisimo) <sub>&#64;atletisimo</sub> | **85** | 79 | 0 | 0 | 0 |
 | 286 | [Monchi](https://github.com/TRkizaki) <sub>&#64;TRkizaki</sub> | **83** | 61 | 2 | 1 | 7 |
-| 287 | [Ana](https://github.com/akolovska) <sub>&#64;akolovska</sub> | **82** | 76 | 2 | 0 | 0 |
-| 288 | [Goran](https://github.com/Goran-Din) <sub>&#64;Goran-Din</sub> | **82** | 72 | 2 | 0 | 0 |
-| 289 | [Vasil Blazhevski](https://github.com/Vasilxb) <sub>&#64;Vasilxb</sub> | **82** | 70 | 3 | 0 | 0 |
-| 290 | [Teodor Dimeski](https://github.com/teodordimeski) <sub>&#64;teodordimeski</sub> | **81** | 75 | 1 | 0 | 0 |
-| 291 | [Petar Nikolov](https://github.com/PetarNikolov101) <sub>&#64;PetarNikolov101</sub> | **81** | 74 | 0 | 0 | 0 |
-| 292 | [Kiril Zafirov](https://github.com/KirilZafirov) <sub>&#64;KirilZafirov</sub> | **81** | 63 | 10 | 0 | 0 |
-| 293 | [Genti Nuhiu](https://github.com/gentinuhiu) <sub>&#64;gentinuhiu</sub> | **80** | 79 | 0 | 0 | 0 |
-| 294 | [Јордан Тодоровски](https://github.com/JordanTodorovski1) <sub>&#64;JordanTodorovski1</sub> | **80** | 71 | 0 | 0 | 0 |
-| 295 | [Zlatko Nikoloski](https://github.com/KZEN17) <sub>&#64;KZEN17</sub> | **80** | 71 | 0 | 0 | 0 |
-| 296 | [Edon Fetaji](https://github.com/EdonFetaji) <sub>&#64;EdonFetaji</sub> | **80** | 65 | 8 | 0 | 3 |
-| 297 | [Stefan Aleksovski](https://github.com/sAleksovski) <sub>&#64;sAleksovski</sub> | **79** | 77 | 0 | 2 | 0 |
-| 298 | [Damjan Serafimovski](https://github.com/SerafimovskiD) <sub>&#64;SerafimovskiD</sub> | **79** | 57 | 11 | 0 | 8 |
-| 299 | [Stanislava Mladenovska](https://github.com/Stanislava99) <sub>&#64;Stanislava99</sub> | **79** | 41 | 20 | 0 | 11 |
+| 287 | [Stanislava Mladenovska](https://github.com/Stanislava99) <sub>&#64;Stanislava99</sub> | **83** | 43 | 22 | 0 | 11 |
+| 288 | [Ana](https://github.com/akolovska) <sub>&#64;akolovska</sub> | **82** | 76 | 2 | 0 | 0 |
+| 289 | [Goran](https://github.com/Goran-Din) <sub>&#64;Goran-Din</sub> | **82** | 72 | 2 | 0 | 0 |
+| 290 | [Vasil Blazhevski](https://github.com/Vasilxb) <sub>&#64;Vasilxb</sub> | **82** | 70 | 3 | 0 | 0 |
+| 291 | [Teodor Dimeski](https://github.com/teodordimeski) <sub>&#64;teodordimeski</sub> | **81** | 75 | 1 | 0 | 0 |
+| 292 | [Petar Nikolov](https://github.com/PetarNikolov101) <sub>&#64;PetarNikolov101</sub> | **81** | 74 | 0 | 0 | 0 |
+| 293 | [Kiril Zafirov](https://github.com/KirilZafirov) <sub>&#64;KirilZafirov</sub> | **81** | 63 | 10 | 0 | 0 |
+| 294 | [Genti Nuhiu](https://github.com/gentinuhiu) <sub>&#64;gentinuhiu</sub> | **80** | 79 | 0 | 0 | 0 |
+| 295 | [Јордан Тодоровски](https://github.com/JordanTodorovski1) <sub>&#64;JordanTodorovski1</sub> | **80** | 71 | 0 | 0 | 0 |
+| 296 | [Zlatko Nikoloski](https://github.com/KZEN17) <sub>&#64;KZEN17</sub> | **80** | 71 | 0 | 0 | 0 |
+| 297 | [Edon Fetaji](https://github.com/EdonFetaji) <sub>&#64;EdonFetaji</sub> | **80** | 65 | 8 | 0 | 3 |
+| 298 | [Stefan Aleksovski](https://github.com/sAleksovski) <sub>&#64;sAleksovski</sub> | **79** | 77 | 0 | 2 | 0 |
+| 299 | [Damjan Serafimovski](https://github.com/SerafimovskiD) <sub>&#64;SerafimovskiD</sub> | **79** | 57 | 11 | 0 | 8 |
 | 300 | [Tome Petrovski](https://github.com/TomeCirun) <sub>&#64;TomeCirun</sub> | **79** | 27 | 50 | 0 | 0 |
 | 301 | [Nikola Despotoski](https://github.com/NikolaDespotoski) <sub>&#64;NikolaDespotoski</sub> | **79** | 1 | 76 | 0 | 0 |
 | 302 | [Bazzomir](https://github.com/Bazzomir) <sub>&#64;Bazzomir</sub> | **78** | 78 | 0 | 0 | 0 |

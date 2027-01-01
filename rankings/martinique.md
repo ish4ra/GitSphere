@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;951 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;952 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
 
 </div>
 
@@ -241,136 +241,136 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/ricard33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricard33/signalk-chiplog"><b>ricard33/signalk-chiplog</b></a><br><sub>An automated nautical logbook for Signal K.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/omz-theme"><b>blazux/omz-theme</b></a><br><sub>oh-my-zsh theme</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/filet-capybara"><b>diasjorge/filet-capybara</b></a><br><sub>Integration of filet and capybara</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/jsrdescamps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsrdescamps/jfractal"><b>jsrdescamps/jfractal</b></a><br><sub>A small javascript library to generate 2D fractals using HTML5 canvas</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/webmonster-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmonster-community/seo-developpeur"><b>webmonster-community/seo-developpeur</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/diasjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diasjorge/github-unwatcher"><b>diasjorge/github-unwatcher</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/esrid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esrid/js-ref"><b>esrid/js-ref</b></a><br><sub>documentation cli tool for js</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Jb-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jb-Analytics/ethereum_ELT_pipeline"><b>Jb-Analytics/ethereum&#95;ELT&#95;pipeline</b></a><br><sub>A production-ready Ethereum data platform designed for high-throughput blockchain analytics. It ingests Parquet data fr…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Jb-Analytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jb-Analytics/snowflake-dbt-tpch-medallion"><b>Jb-Analytics/snowflake-dbt-tpch-medallion</b></a><br><sub>End-to-end dbt project on Snowflake using TPC-H data. Implementing Medallion Architecture (Bronze, Silver, Gold) with d…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/jsrdescamps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsrdescamps/jpalette"><b>jsrdescamps/jpalette</b></a><br><sub>A small javascript library to generate a color palette.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Klere-Pitak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klere-Pitak/www"><b>Klere-Pitak/www</b></a><br><sub>Frise chronologique de la Martinique</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/kodzukye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kodzukye/Seeds-of-Success-Godot"><b>kodzukye/Seeds-of-Success-Godot</b></a><br><sub>A hybrid farming simulation and tower defense game built with Godot 4.4.1. Rebuild your community after destruction by…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/LaTeamPrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaTeamPrep/The_Warthog_ECU"><b>LaTeamPrep/The&#95;Warthog&#95;ECU</b></a><br><sub>DIY after market ECU based on Speeduino &amp; TunerStudio compatible!</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/MaslowCorporation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaslowCorporation/ArduinoGPTHex"><b>MaslowCorporation/ArduinoGPTHex</b></a><br><sub>A Arduino HEX Uploader for Android devices.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/mattari97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattari97/space-tourism-astro"><b>mattari97/space-tourism-astro</b></a><br><sub>Frontend Mentor Challenge &#124; Space tourism multi-page website &#124; Astro</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/ricard33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricard33/my_django_tweaks"><b>ricard33/my&#95;django&#95;tweaks</b></a><br><sub>A collection of various tools used to improve django and django rest framework developments</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/webmonster-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmonster-community/Creer-moteur-recherche-full-text"><b>webmonster-community/Creer-moteur-recherche-full-text</b></a><br><sub>Comment créer un moteur de recherche</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/webmonster-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmonster-community/Guide-Mise-en-ligne"><b>webmonster-community/Guide-Mise-en-ligne</b></a><br><sub>Checklist des choses à faire pour une mise en ligne de projet web.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/webmonster-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webmonster-community/head-generator"><b>webmonster-community/head-generator</b></a><br><sub>PHP class that generates an optimized &lt;head&gt; tag for search engine optimization (SEO)</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/ricard33.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricard33/signalk-chiplog"><b>ricard33/signalk-chiplog</b></a><br><sub>An automated nautical logbook for Signal K.</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -735,18 +735,18 @@
 | No language detected | 19 | ████████ | 41 | #10 <a href="https://github.com/MaslowCorporation/GTA-VICE-CITY-VR">MaslowCorporation/GTA-VICE-CITY-VR</a> |
 | Ruby | 13 | █████▌ | 112 | #2 <a href="https://github.com/diasjorge/redmine-cli">diasjorge/redmine-cli</a> |
 | Python | 12 | █████ | 589 | #1 <a href="https://github.com/blazux/qwen3.8-Flash-DGX">blazux/qwen3.8-Flash-DGX</a> |
-| JavaScript | 12 | █████ | 19 | #19 <a href="https://github.com/b1nj/userscripts">b1nj/userscripts</a> |
+| JavaScript | 12 | █████ | 20 | #19 <a href="https://github.com/b1nj/userscripts">b1nj/userscripts</a> |
 | Go | 7 | ███ | 38 | #7 <a href="https://github.com/blazux/prism">blazux/prism</a> |
 | HTML | 7 | ███ | 28 | #4 <a href="https://github.com/b1nj/b1njTimeline">b1nj/b1njTimeline</a> |
 | PHP | 6 | ██▌ | 33 | #3 <a href="https://github.com/thetispro/laravel5-setting">thetispro/laravel5-setting</a> |
 | TypeScript | 5 | ██▏ | 33 | #6 <a href="https://github.com/esrid/colorterm">esrid/colorterm</a> |
-| Java | 4 | █▋ | 5 | #44 <a href="https://github.com/MaslowCorporation/ArduinoGPTHex">MaslowCorporation/ArduinoGPTHex</a> |
+| Java | 4 | █▋ | 5 | #45 <a href="https://github.com/MaslowCorporation/ArduinoGPTHex">MaslowCorporation/ArduinoGPTHex</a> |
 | Emacs Lisp | 3 | █▎ | 26 | #11 <a href="https://github.com/diasjorge/emacs-load-env-vars">diasjorge/emacs-load-env-vars</a> |
 | CSS | 3 | █▎ | 15 | #9 <a href="https://github.com/freepiment/Piment-Css">freepiment/Piment-Css</a> |
-| Shell | 2 | ▉ | 3 | #32 <a href="https://github.com/blazux/omz-theme">blazux/omz-theme</a> |
+| Shell | 2 | ▉ | 3 | #33 <a href="https://github.com/blazux/omz-theme">blazux/omz-theme</a> |
 | Dockerfile | 2 | ▉ | 2 | #58 <a href="https://github.com/glefait/docker-nginx-geoip">glefait/docker-nginx-geoip</a> |
-| Astro | 1 | ▍ | 2 | #45 <a href="https://github.com/mattari97/space-tourism-astro">mattari97/space-tourism-astro</a> |
-| GDScript | 1 | ▍ | 2 | #42 <a href="https://github.com/kodzukye/Seeds-of-Success-Godot">kodzukye/Seeds-of-Success-Godot</a> |
+| Astro | 1 | ▍ | 2 | #46 <a href="https://github.com/mattari97/space-tourism-astro">mattari97/space-tourism-astro</a> |
+| GDScript | 1 | ▍ | 2 | #43 <a href="https://github.com/kodzukye/Seeds-of-Success-Godot">kodzukye/Seeds-of-Success-Godot</a> |
 | C++ | 1 | ▍ | 1 | #88 <a href="https://github.com/docVoid/offline-imposter-app">docVoid/offline-imposter-app</a> |
 | Jinja | 1 | ▍ | 1 | #78 <a href="https://github.com/cimiacybersecurity/CIMIA-OS-Baseline">cimiacybersecurity/CIMIA-OS-Baseline</a> |
 | TeX | 1 | ▍ | 1 | #87 <a href="https://github.com/docVoid/baas">docVoid/baas</a> |

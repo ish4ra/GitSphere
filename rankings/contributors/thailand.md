@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/LynchzDEV"><img src="https://avatars.githubusercontent.com/u/100924535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LynchzDEV"><b>Jinnawat Vilairat</b></a><br><sub>&#64;LynchzDEV · 34 followers</sub></td>
-<td align="right"><b>2,625</b></td>
-<td align="right">2,524</td>
+<td align="right"><b>2,633</b></td>
+<td align="right">2,536</td>
 <td align="right">71</td>
 <td align="right">4</td>
 <td align="right">7</td>
@@ -1208,16 +1208,16 @@
 | 364 | [Max](https://github.com/maxpromer) <sub>&#64;maxpromer</sub> | **326** | 321 | 4 | 0 | 1 |
 | 365 | [Pallat Anchaleechamaikorn](https://github.com/pallat) <sub>&#64;pallat</sub> | **326** | 319 | 0 | 0 | 0 |
 | 366 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **326** | 309 | 0 | 0 | 0 |
-| 367 | [Nonprawich Intakaew](https://github.com/npwitk) <sub>&#64;npwitk</sub> | **326** | 284 | 5 | 1 | 0 |
-| 368 | [Kunanon Srisuntiroj](https://github.com/sagelga) <sub>&#64;sagelga</sub> | **325** | 259 | 51 | 0 | 7 |
-| 369 | [Aditya Bharti](https://github.com/dormeneur) <sub>&#64;dormeneur</sub> | **321** | 281 | 18 | 1 | 1 |
-| 370 | [Thanakorn.S](https://github.com/bosstnk) <sub>&#64;bosstnk</sub> | **321** | 193 | 93 | 0 | 0 |
-| 371 | [Lin Myat Phyo](https://github.com/Reon1917) <sub>&#64;Reon1917</sub> | **319** | 255 | 43 | 0 | 0 |
-| 372 | [Ayuth Mangmesap](https://github.com/ayuthmang) <sub>&#64;ayuthmang</sub> | **318** | 208 | 106 | 0 | 0 |
-| 373 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **316** | 83 | 88 | 140 | 2 |
-| 374 | [Jittat Fakcharoenphol](https://github.com/jittat) <sub>&#64;jittat</sub> | **315** | 313 | 0 | 0 | 0 |
-| 375 | [Jirayu Kaewsing](https://github.com/StrixzIV) <sub>&#64;StrixzIV</sub> | **312** | 293 | 5 | 0 | 0 |
-| 376 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **312** | 281 | 10 | 6 | 0 |
+| 367 | [Kunanon Srisuntiroj](https://github.com/sagelga) <sub>&#64;sagelga</sub> | **325** | 259 | 51 | 0 | 7 |
+| 368 | [Aditya Bharti](https://github.com/dormeneur) <sub>&#64;dormeneur</sub> | **321** | 281 | 18 | 1 | 1 |
+| 369 | [Thanakorn.S](https://github.com/bosstnk) <sub>&#64;bosstnk</sub> | **321** | 193 | 93 | 0 | 0 |
+| 370 | [Lin Myat Phyo](https://github.com/Reon1917) <sub>&#64;Reon1917</sub> | **319** | 255 | 43 | 0 | 0 |
+| 371 | [Ayuth Mangmesap](https://github.com/ayuthmang) <sub>&#64;ayuthmang</sub> | **318** | 208 | 106 | 0 | 0 |
+| 372 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **316** | 83 | 88 | 140 | 2 |
+| 373 | [Jittat Fakcharoenphol](https://github.com/jittat) <sub>&#64;jittat</sub> | **315** | 313 | 0 | 0 | 0 |
+| 374 | [Jirayu Kaewsing](https://github.com/StrixzIV) <sub>&#64;StrixzIV</sub> | **312** | 293 | 5 | 0 | 0 |
+| 375 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **312** | 281 | 10 | 6 | 0 |
+| 376 | [Nonprawich Intakaew](https://github.com/npwitk) <sub>&#64;npwitk</sub> | **309** | 270 | 5 | 1 | 0 |
 | 377 | [Preeti Yuankrathok](https://github.com/earthpyy) <sub>&#64;earthpyy</sub> | **307** | 251 | 44 | 0 | 3 |
 | 378 | [Samit Koyom](https://github.com/iamsamitdev) <sub>&#64;iamsamitdev</sub> | **307** | 214 | 10 | 0 | 2 |
 | 379 | [Tin.Tnk](https://github.com/Phoebus47) <sub>&#64;Phoebus47</sub> | **307** | 184 | 118 | 1 | 0 |
@@ -1632,13 +1632,13 @@
 | 772 | [Thanarat Kuawattanaphan](https://github.com/earthchie) <sub>&#64;earthchie</sub> | **73** | 68 | 2 | 0 | 0 |
 | 773 | [Supratouch Suwatno](https://github.com/DrowningToast) <sub>&#64;DrowningToast</sub> | **73** | 59 | 11 | 0 | 0 |
 | 774 | [knotnapat](https://github.com/napatwongchr) <sub>&#64;napatwongchr</sub> | **73** | 58 | 0 | 0 | 11 |
-| 775 | [GeekSloth](https://github.com/geeksloth) <sub>&#64;geeksloth</sub> | **73** | 57 | 0 | 0 | 0 |
-| 776 | [Vitaly](https://github.com/vitaly-bogdanov) <sub>&#64;vitaly-bogdanov</sub> | **73** | 47 | 9 | 0 | 8 |
-| 777 | [Harin Thananam](https://github.com/Harin3Bone) <sub>&#64;Harin3Bone</sub> | **72** | 61 | 8 | 0 | 0 |
-| 778 | [SupawishPK](https://github.com/SupawishPK) <sub>&#64;SupawishPK</sub> | **71** | 69 | 0 | 0 | 0 |
-| 779 | [ZIN MYO SWE](https://github.com/zinmyoswe) <sub>&#64;zinmyoswe</sub> | **71** | 66 | 0 | 0 | 0 |
-| 780 | [Becram](https://github.com/Becram) <sub>&#64;Becram</sub> | **71** | 66 | 0 | 0 | 0 |
-| 781 | [s111s](https://github.com/s111s) <sub>&#64;s111s</sub> | **71** | 58 | 7 | 0 | 0 |
+| 775 | [Vitaly](https://github.com/vitaly-bogdanov) <sub>&#64;vitaly-bogdanov</sub> | **73** | 47 | 9 | 0 | 8 |
+| 776 | [Harin Thananam](https://github.com/Harin3Bone) <sub>&#64;Harin3Bone</sub> | **72** | 61 | 8 | 0 | 0 |
+| 777 | [SupawishPK](https://github.com/SupawishPK) <sub>&#64;SupawishPK</sub> | **71** | 69 | 0 | 0 | 0 |
+| 778 | [ZIN MYO SWE](https://github.com/zinmyoswe) <sub>&#64;zinmyoswe</sub> | **71** | 66 | 0 | 0 | 0 |
+| 779 | [Becram](https://github.com/Becram) <sub>&#64;Becram</sub> | **71** | 66 | 0 | 0 | 0 |
+| 780 | [s111s](https://github.com/s111s) <sub>&#64;s111s</sub> | **71** | 58 | 7 | 0 | 0 |
+| 781 | [GeekSloth](https://github.com/geeksloth) <sub>&#64;geeksloth</sub> | **71** | 54 | 0 | 0 | 0 |
 | 782 | [MidnightTale](https://github.com/MidnightTale) <sub>&#64;MidnightTale</sub> | **70** | 62 | 0 | 0 | 0 |
 | 783 | [Nimit Suwannagate](https://github.com/ethaizone) <sub>&#64;ethaizone</sub> | **69** | 60 | 1 | 0 | 2 |
 | 784 | [Siratee K.](https://github.com/sirateek) <sub>&#64;sirateek</sub> | **69** | 59 | 7 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,403 of 2,496 discovered developers (1,093 awaiting measurement).
+- **Measured:** 1,403 of 2,500 discovered developers (1,097 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

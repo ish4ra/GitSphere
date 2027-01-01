@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/soxoj"><img src="https://avatars.githubusercontent.com/u/31013580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soxoj"><b>Soxoj</b></a><br><sub>&#64;soxoj</sub></td>
-<td align="right"><b>2,558</b></td>
+<td align="right"><b>2,563</b></td>
 <td align="right">116</td>
 <td><sub>Amsterdam, Netherlands</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/BullsEye0"><img src="https://avatars.githubusercontent.com/u/33765660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BullsEye0"><b>Jolanda de Koff</b></a><br><sub>&#64;BullsEye0</sub></td>
-<td align="right"><b>1,971</b></td>
+<td align="right"><b>1,972</b></td>
 <td align="right">13</td>
 <td><sub>Utrecht</sub></td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/urish"><img src="https://avatars.githubusercontent.com/u/892318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urish"><b>Uri Shaked</b></a><br><sub>&#64;urish</sub></td>
-<td align="right"><b>1,498</b></td>
+<td align="right"><b>1,499</b></td>
 <td align="right">602</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1123,7 +1123,7 @@
 | 481 | [Erik Baauw](https://github.com/ebaauw) <sub>&#64;ebaauw</sub> | **265** | 33 | <sub>Amsterdam, The Netherlands</sub> |
 | 482 | [Thijs Schreijer](https://github.com/Tieske) <sub>&#64;Tieske</sub> | **264** | 161 | <sub>Netherlands</sub> |
 | 483 | [Sergey Sharybin](https://github.com/sergeyvfx) <sub>&#64;sergeyvfx</sub> | **264** | 84 | <sub>Amsterdam, The Netherlands</sub> |
-| 484 | [Martijn Tennekes](https://github.com/mtennekes) <sub>&#64;mtennekes</sub> | **264** | 40 | <sub>Netherlands</sub> |
+| 484 | [Martijn Tennekes](https://github.com/mtennekes) <sub>&#64;mtennekes</sub> | **263** | 40 | <sub>Netherlands</sub> |
 | 485 | [yousif](https://github.com/haram) <sub>&#64;haram</sub> | **263** | 5 | <sub>The Netherlands</sub> |
 | 486 | [Ilija Eftimov](https://github.com/fteem) <sub>&#64;fteem</sub> | **262** | 97 | <sub>Amsterdam, The Netherlands</sub> |
 | 487 | [Steph](https://github.com/zzzteph) <sub>&#64;zzzteph</sub> | **262** | 35 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

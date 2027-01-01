@@ -377,7 +377,7 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/sokoloff-rv"><img src="https://avatars.githubusercontent.com/u/47023990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokoloff-rv"><b>Roman Sokolov</b></a><br><sub>&#64;sokoloff-rv · 6 followers</sub></td>
+<td><a href="https://github.com/sokoloff-rv"><img src="https://avatars.githubusercontent.com/u/47023990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sokoloff-rv"><b>Roman Sokolov</b></a><br><sub>&#64;sokoloff-rv · 7 followers</sub></td>
 <td align="right"><b>623</b></td>
 <td align="right">601</td>
 <td align="right">16</td>
@@ -974,12 +974,12 @@
 | 138 | [Artur Shaik](https://github.com/artur-shaik) <sub>&#64;artur-shaik</sub> | **189** | 186 | 1 | 0 | 0 |
 | 139 | [Abu](https://github.com/a6uxa4) <sub>&#64;a6uxa4</sub> | **188** | 180 | 0 | 0 | 0 |
 | 140 | [Mardon-programm](https://github.com/Mardon-programm) <sub>&#64;Mardon-programm</sub> | **187** | 167 | 3 | 0 | 3 |
-| 141 | [Azim Yu.](https://github.com/abdulazim0421-cmyk) <sub>&#64;abdulazim0421-cmyk</sub> | **186** | 172 | 1 | 0 | 0 |
-| 142 | [Bekbolsun Akimov](https://github.com/SoftEngX) <sub>&#64;SoftEngX</sub> | **186** | 171 | 0 | 0 | 0 |
-| 143 | [kanat](https://github.com/esnmnvv) <sub>&#64;esnmnvv</sub> | **185** | 165 | 1 | 0 | 0 |
-| 144 | [Ariet Saipidinov](https://github.com/Archezxxx) <sub>&#64;Archezxxx</sub> | **184** | 165 | 0 | 0 | 0 |
-| 145 | [zhanel](https://github.com/nellysse) <sub>&#64;nellysse</sub> | **184** | 128 | 4 | 1 | 30 |
-| 146 | [Merk](https://github.com/merk1024) <sub>&#64;merk1024</sub> | **182** | 173 | 1 | 1 | 0 |
+| 141 | [Bekbolsun Akimov](https://github.com/SoftEngX) <sub>&#64;SoftEngX</sub> | **186** | 171 | 0 | 0 | 0 |
+| 142 | [kanat](https://github.com/esnmnvv) <sub>&#64;esnmnvv</sub> | **185** | 165 | 1 | 0 | 0 |
+| 143 | [Ariet Saipidinov](https://github.com/Archezxxx) <sub>&#64;Archezxxx</sub> | **184** | 165 | 0 | 0 | 0 |
+| 144 | [zhanel](https://github.com/nellysse) <sub>&#64;nellysse</sub> | **184** | 128 | 4 | 1 | 30 |
+| 145 | [Merk](https://github.com/merk1024) <sub>&#64;merk1024</sub> | **182** | 173 | 1 | 1 | 0 |
+| 146 | [Azim Yu.](https://github.com/abdulazim0421-cmyk) <sub>&#64;abdulazim0421-cmyk</sub> | **179** | 167 | 1 | 0 | 0 |
 | 147 | [Grebenschikov Maxim](https://github.com/MaxGre99) <sub>&#64;MaxGre99</sub> | **179** | 157 | 12 | 0 | 0 |
 | 148 | [Nurgazy A. Sydykov](https://github.com/nurgazy-sydykov) <sub>&#64;nurgazy-sydykov</sub> | **178** | 168 | 8 | 0 | 0 |
 | 149 | [Neracu](https://github.com/neracu) <sub>&#64;neracu</sub> | **174** | 158 | 1 | 0 | 0 |
@@ -1048,7 +1048,7 @@
 | 212 | [Jasurbek Sadiev](https://github.com/JasurSadiev) <sub>&#64;JasurSadiev</sub> | **115** | 95 | 9 | 0 | 0 |
 | 213 | [Manas](https://github.com/ManassAsylbek) <sub>&#64;ManassAsylbek</sub> | **114** | 106 | 5 | 0 | 0 |
 | 214 | [tolik&#95;scripter](https://github.com/Chater72) <sub>&#64;Chater72</sub> | **114** | 93 | 0 | 0 | 0 |
-| 215 | [Zhoodarbek](https://github.com/aluvse) <sub>&#64;aluvse</sub> | **113** | 91 | 1 | 0 | 1 |
+| 215 | [Zhoodarbek](https://github.com/aluvse) <sub>&#64;aluvse</sub> | **114** | 91 | 1 | 0 | 1 |
 | 216 | [Baibolot](https://github.com/archonveil) <sub>&#64;archonveil</sub> | **113** | 91 | 1 | 0 | 0 |
 | 217 | [It developer 😎](https://github.com/Nukesul) <sub>&#64;Nukesul</sub> | **112** | 104 | 0 | 0 | 0 |
 | 218 | [Oleg Katkov](https://github.com/Lezh1k) <sub>&#64;Lezh1k</sub> | **111** | 106 | 2 | 2 | 0 |

@@ -1256,7 +1256,7 @@
 | 606 | [Emmanuel Mtera](https://github.com/Emt-tz) <sub>&#64;Emt-tz</sub> | **14** | 54 | <sub>dar es salaam</sub> |
 | 607 | [Josephat Julius Mwakyusa](https://github.com/josephatJ) <sub>&#64;josephatJ</sub> | **14** | 43 | <sub>Dar es Salaam</sub> |
 | 608 | [ISAKA GEOFREY MTWEVE](https://github.com/isaka-12) <sub>&#64;isaka-12</sub> | **14** | 41 | <sub>Dar es salaam, Tanzania</sub> |
-| 609 | [Stanislav Lakhtin](https://github.com/StanislavLakhtin) <sub>&#64;StanislavLakhtin</sub> | **14** | 37 | <sub>Tanzania</sub> |
+| 609 | [Stanislav Lakhtin](https://github.com/StanislavLakhtin) <sub>&#64;StanislavLakhtin</sub> | **14** | 38 | <sub>Tanzania</sub> |
 | 610 | [Félix Maroy](https://github.com/feljor) <sub>&#64;feljor</sub> | **14** | 36 | <sub>Dar Es Salaam</sub> |
 | 611 | [Milton Isaya](https://github.com/miltonisaya) <sub>&#64;miltonisaya</sub> | **14** | 33 | <sub>Tanzania</sub> |
 | 612 | [mikemasam](https://github.com/mikemasam) <sub>&#64;mikemasam</sub> | **14** | 29 | <sub>Tanzania</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,342 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 119 of 145 in round 1.
+- **Location discovery:** term 122 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

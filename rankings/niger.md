@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟢 528</sub></a> | <a href="./contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟢 233</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/niger.md">👥<br><sub>Developers</sub><br><sub>🟢 532</sub></a> | <a href="./contributors/niger.md">🔥<br><sub>Contributors</sub><br><sub>🟡 233</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,45 +612,45 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/SaniAdamou14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaniAdamou14/Serina"><b>SaniAdamou14/Serina</b></a><br><sub>Evolutionary ecosystem simulator (C++20 engine, Node/MySQL API, React dashboard) built around the Serina: A World Witho…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/Abokai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abokai/E-commerce-Complete-Flutter-UI-master"><b>Abokai/E-commerce-Complete-Flutter-UI-master</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/feyroozecode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feyroozecode/site-portfolio-formation-dev-web1"><b>feyroozecode/site-portfolio-formation-dev-web1</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/HighAxolotol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HighAxolotol/twitter-unbookmarker"><b>HighAxolotol/twitter-unbookmarker</b></a><br><sub>A JavaScript tool for automatically removing all bookmarked tweets on X (formerly Twitter). Designed for use in the bro…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/petrozavodsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/petrozavodsky/array-fill"><b>petrozavodsky/array-fill</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/sabiou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sabiou/Takara"><b>sabiou/Takara</b></a><br><sub>Takara is a sample app that provide voters with essential information about the upcoming general election in Niger 🇳🇪</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><img src="https://github.com/SaniAdamou14.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaniAdamou14/Serina"><b>SaniAdamou14/Serina</b></a><br><sub>Evolutionary ecosystem simulator (C++20 engine, Node/MySQL API, React dashboard) built around the Serina: A World Witho…</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -749,7 +749,7 @@
 | Shell | 2 | ▉ | 6 | #82 <a href="https://github.com/HamaBarhamou/alx-system_engineering-devops">HamaBarhamou/alx-system&#95;engineering-dev…</a> |
 | Makefile | 1 | ▌ | 14 | #9 <a href="https://github.com/feyroozecode/dabara_lang_project">feyroozecode/dabara&#95;lang&#95;project</a> |
 | Ruby | 1 | ▌ | 4 | #77 <a href="https://github.com/sabiou/salaires-au-niger">sabiou/salaires-au-niger</a> |
-| Go | 1 | ▌ | 3 | #88 <a href="https://github.com/petrozavodsky/array-fill">petrozavodsky/array-fill</a> |
+| Go | 1 | ▌ | 3 | #89 <a href="https://github.com/petrozavodsky/array-fill">petrozavodsky/array-fill</a> |
 
 </details>
 

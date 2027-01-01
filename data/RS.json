@@ -5,7 +5,7 @@
 "country": {"code":"RS","name":"Serbia","slug":"serbia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":475,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":15,"terms":148,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":475,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":16,"terms":148,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOISbPOg","name":"DevOps-Roadmap","nameWithOwner":"milanm/DevOps-Roadmap","url":"https://github.com/milanm/DevOps-Roadmap","description":"DevOps Roadmap for 2026. with learning resources","stars":21166,"forks":3595,"primaryLanguage":null,"license":{"spdxId":"Apache-2.0"},"createdAt":"2022-10-23T09:19:46Z","pushedAt":"2026-12-30T12:22:47Z","archived":false,"owner":{"login":"milanm","name":"Dr Milan Milanović","type":"User","url":"https://github.com/milanm","location":"Belgrade, Serbia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2ODkzNjM4","name":"gruvbox","nameWithOwner":"morhetz/gruvbox","url":"https://github.com/morhetz/gruvbox","description":"Retro groove color scheme for Vim","stars":15882,"forks":1117,"primaryLanguage":"Vim Script","license":null,"createdAt":"2012-11-28T00:37:31Z","pushedAt":"2026-09-18T21:03:17Z","archived":false,"owner":{"login":"morhetz","name":"Pavel Pertsev","type":"User","url":"https://github.com/morhetz","location":"Serbia, Belgrade","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMjMxNjEyNDg=","name":"urp-toon-shader","nameWithOwner":"Delt06/urp-toon-shader","url":"https://github.com/Delt06/urp-toon-shader","description":"🌔 Toon shader for Unity's Universal Render Pipeline.","stars":475,"forks":44,"primaryLanguage":"ShaderLab","license":{"spdxId":"MIT"},"createdAt":"2020-12-20T20:43:05Z","pushedAt":"2023-11-16T14:37:49Z","archived":false,"owner":{"login":"Delt06","name":"Vladislav Kantaev","type":"User","url":"https://github.com/Delt06","location":"Belgrade, Serbia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"R_kgDOPZYL2g","name":"neovim-tips","nameWithOwner":"saxon1964/neovim-tips","url":"https://github.com/saxon1964/neovim-tips","description":"Discover hundreds of Neovim tips, tricks, and shortcuts — and even add your own! You’ll also get a beautifully formatted PDF book with every tip inside.","stars":475,"forks":15,"primaryLanguage":"Lua","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-08-06T14:10:26Z","pushedAt":"2026-04-19T11:44:17Z","archived":false,"owner":{"login":"saxon1964","name":"saxon","type":"User","url":"https://github.com/saxon1964","location":"Belgrade, Serbia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "26ba492c218b7327",
-"updatedAt": "2027-01-01T20:20:19.997Z",
+"contentHash": "6e86bd8778bedd77",
+"updatedAt": "2027-01-01T23:25:10.375Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2027-01-01T20:20:19.997Z"
+"generatedAt": "2027-01-01T23:25:10.375Z"
 }

@@ -6,11 +6,11 @@
 "terms": {"count":69,"fingerprint":"69:28b63fa7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Sierra Leone","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T19:55:17.282Z","stats":{"pages":6}},
+"active": {"term":"Sierra Leone","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T19:55:17.282Z","stats":{"pages":12}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-24T11:09:16.121Z","completedAt":"2026-12-18T19:49:45.885Z","terms":69,"unresolved":0}
 ],
-"stats": {"requests":161,"pages":161,"accounts":1270},
+"stats": {"requests":167,"pages":167,"accounts":1570},
 "updatedAt": "2026-12-18T19:49:45.885Z"
 }

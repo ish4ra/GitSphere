@@ -728,6 +728,15 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/RemyCodes0"><img src="https://avatars.githubusercontent.com/u/140235814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RemyCodes0"><b>Remy Christophe</b></a><br><sub>&#64;RemyCodes0 · 4 followers</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">500</td>
+<td align="right">2</td>
+<td align="right">5</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/Omar-Halloum"><img src="https://avatars.githubusercontent.com/u/145281394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omar-Halloum"><b>Omar Halloum</b></a><br><sub>&#64;Omar-Halloum · 2 followers</sub></td>
 <td align="right"><b>518</b></td>
 <td align="right">428</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/HassanMSh"><img src="https://avatars.githubusercontent.com/u/18538097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HassanMSh"><b>Hassan Shamseddine</b></a><br><sub>&#64;HassanMSh · 16 followers</sub></td>
 <td align="right"><b>517</b></td>
 <td align="right">17</td>
@@ -745,7 +754,7 @@
 <td align="right">298</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/mohamad-755"><img src="https://avatars.githubusercontent.com/u/189140061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamad-755"><b>Mohamad Ziadah</b></a><br><sub>&#64;mohamad-755 · 9 followers</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">388</td>
@@ -754,7 +763,7 @@
 <td align="right">36</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Nadim-Nahle"><img src="https://avatars.githubusercontent.com/u/47322606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadim-Nahle"><b>Nadim Nahle</b></a><br><sub>&#64;Nadim-Nahle · 15 followers</sub></td>
 <td align="right"><b>514</b></td>
 <td align="right">507</td>
@@ -763,22 +772,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/abedshaaban"><img src="https://avatars.githubusercontent.com/u/72554214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abedshaaban"><b>Abed Al Ghani Shaaban</b></a><br><sub>&#64;abedshaaban · 41 followers</sub></td>
 <td align="right"><b>514</b></td>
 <td align="right">483</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/RemyCodes0"><img src="https://avatars.githubusercontent.com/u/140235814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RemyCodes0"><b>Remy Christophe</b></a><br><sub>&#64;RemyCodes0 · 4 followers</sub></td>
-<td align="right"><b>501</b></td>
-<td align="right">483</td>
-<td align="right">2</td>
-<td align="right">5</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -1907,7 +1907,7 @@
 | 🥇 | [Raphael Fakhri](https://github.com/RaphaelFakhri) <sub>&#64;RaphaelFakhri</sub> | **1,007** | #9 |
 | 🥈 | [Abed El-Fattah Amouneh](https://github.com/AbedAmouneh) <sub>&#64;AbedAmouneh</sub> | **610** | #2 |
 | 🥉 | [Mohamad Homsi](https://github.com/1homsi) <sub>&#64;1homsi</sub> | **564** | #1 |
-| 4 | [Hassan Shamseddine](https://github.com/HassanMSh) <sub>&#64;HassanMSh</sub> | **298** | #80 |
+| 4 | [Hassan Shamseddine](https://github.com/HassanMSh) <sub>&#64;HassanMSh</sub> | **298** | #81 |
 | 5 | [Yasser Al Braidy](https://github.com/yasserbraidy) <sub>&#64;yasserbraidy</sub> | **280** | #22 |
 | 6 | [Mahmoud Chaer](https://github.com/mahmoudchaer) <sub>&#64;mahmoudchaer</sub> | **193** | #96 |
 | 7 | [Jad Tarabay](https://github.com/jat10) <sub>&#64;jat10</sub> | **189** | #20 |

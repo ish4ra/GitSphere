@@ -432,8 +432,8 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/ghosty2004"><img src="https://avatars.githubusercontent.com/u/72819231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghosty2004"><b>ghosty</b></a><br><sub>&#64;ghosty2004 · 53 followers</sub></td>
-<td align="right"><b>2,843</b></td>
-<td align="right">2,832</td>
+<td align="right"><b>2,835</b></td>
+<td align="right">2,824</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -477,9 +477,9 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/b-ionut-r"><img src="https://avatars.githubusercontent.com/u/140914697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-ionut-r"><b>Ionuț-Raul Bujor</b></a><br><sub>&#64;b-ionut-r · 5 followers</sub></td>
-<td align="right"><b>2,649</b></td>
-<td align="right">1,280</td>
-<td align="right">1,344</td>
+<td align="right"><b>2,633</b></td>
+<td align="right">1,279</td>
+<td align="right">1,329</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -1647,10 +1647,10 @@
 | 787 | [Sahetmyrat](https://github.com/Sahet-dev) <sub>&#64;Sahet-dev</sub> | **43** | 39 | 0 | 0 | 0 |
 | 788 | [Cătălin George Feștilă](https://github.com/catafest) <sub>&#64;catafest</sub> | **43** | 29 | 0 | 0 | 12 |
 | 789 | [bitdoze](https://github.com/bitdoze) <sub>&#64;bitdoze</sub> | **43** | 26 | 0 | 0 | 1 |
-| 790 | [Oprin Marius](https://github.com/oprinmarius) <sub>&#64;oprinmarius</sub> | **43** | 21 | 13 | 0 | 2 |
-| 791 | [Georgescu Ionut Ovidiu](https://github.com/GIOhnny) <sub>&#64;GIOhnny</sub> | **42** | 40 | 0 | 0 | 0 |
-| 792 | [Octavian-Luca Caracioni](https://github.com/octavian202) <sub>&#64;octavian202</sub> | **42** | 32 | 2 | 0 | 0 |
-| 793 | [Claudiu Cristea](https://github.com/claudiu-cristea) <sub>&#64;claudiu-cristea</sub> | **42** | 22 | 12 | 0 | 3 |
+| 790 | [Georgescu Ionut Ovidiu](https://github.com/GIOhnny) <sub>&#64;GIOhnny</sub> | **42** | 40 | 0 | 0 | 0 |
+| 791 | [Octavian-Luca Caracioni](https://github.com/octavian202) <sub>&#64;octavian202</sub> | **42** | 32 | 2 | 0 | 0 |
+| 792 | [Claudiu Cristea](https://github.com/claudiu-cristea) <sub>&#64;claudiu-cristea</sub> | **42** | 22 | 12 | 0 | 3 |
+| 793 | [Oprin Marius](https://github.com/oprinmarius) <sub>&#64;oprinmarius</sub> | **42** | 21 | 12 | 0 | 2 |
 | 794 | [Dragos](https://github.com/ardek66) <sub>&#64;ardek66</sub> | **41** | 40 | 0 | 0 | 0 |
 | 795 | [Bogdan Cornianu](https://github.com/bogdan-cornianu) <sub>&#64;bogdan-cornianu</sub> | **41** | 30 | 8 | 0 | 0 |
 | 796 | [Valentin Ghica](https://github.com/danvaly) <sub>&#64;danvaly</sub> | **41** | 21 | 12 | 1 | 0 |
@@ -1877,7 +1877,7 @@
 | 7 | [Cristian C](https://github.com/ccycv) <sub>&#64;ccycv</sub> | **1,794** | #9 |
 | 8 | [Cristian Crețu](https://github.com/cristicretu) <sub>&#64;cristicretu</sub> | **1,612** | #32 |
 | 9 | [Andrei Toma](https://github.com/homepods) <sub>&#64;homepods</sub> | **1,403** | #8 |
-| 10 | [Ionuț-Raul Bujor](https://github.com/b-ionut-r) <sub>&#64;b-ionut-r</sub> | **1,344** | #51 |
+| 10 | [Ionuț-Raul Bujor](https://github.com/b-ionut-r) <sub>&#64;b-ionut-r</sub> | **1,329** | #51 |
 
 </details>
 

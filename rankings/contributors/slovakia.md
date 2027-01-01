@@ -413,7 +413,7 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/vavo"><img src="https://avatars.githubusercontent.com/u/2755156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vavo"><b>Michal Vavak</b></a><br><sub>&#64;vavo · 22 followers</sub></td>
+<td><a href="https://github.com/vavo"><img src="https://avatars.githubusercontent.com/u/2755156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vavo"><b>Michal Vavak</b></a><br><sub>&#64;vavo · 23 followers</sub></td>
 <td align="right"><b>1,972</b></td>
 <td align="right">1,161</td>
 <td align="right">720</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123 · 106 followers</sub></td>
+<td><a href="https://github.com/mostypc123"><img src="https://avatars.githubusercontent.com/u/140317448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostypc123"><b>Juraj Kollár</b></a><br><sub>&#64;mostypc123 · 107 followers</sub></td>
 <td align="right"><b>1,418</b></td>
 <td align="right">1,256</td>
 <td align="right">87</td>
@@ -951,19 +951,19 @@
 | 115 | [Tomáš Kordoš](https://github.com/kordostomas) <sub>&#64;kordostomas</sub> | **790** | 723 | 56 | 2 | 5 |
 | 116 | [Lukas Mega](https://github.com/lukasMega) <sub>&#64;lukasMega</sub> | **789** | 324 | 339 | 80 | 18 |
 | 117 | [Tomas Marcincin](https://github.com/amoledwatchfaces) <sub>&#64;amoledwatchfaces</sub> | **787** | 781 | 2 | 1 | 0 |
-| 118 | [Peter Širka](https://github.com/petersirka) <sub>&#64;petersirka</sub> | **779** | 773 | 5 | 1 | 0 |
-| 119 | [Tomas Kirnak](https://github.com/tomaskir) <sub>&#64;tomaskir</sub> | **776** | 659 | 36 | 0 | 73 |
-| 120 | [Вован](https://github.com/vovawees) <sub>&#64;vovawees</sub> | **774** | 662 | 4 | 1 | 74 |
-| 121 | [Márk Kovács](https://github.com/topertz) <sub>&#64;topertz</sub> | **767** | 759 | 0 | 0 | 1 |
+| 118 | [Denys Kirin](https://github.com/KirinDenis) <sub>&#64;KirinDenis</sub> | **785** | 745 | 14 | 3 | 1 |
+| 119 | [Peter Širka](https://github.com/petersirka) <sub>&#64;petersirka</sub> | **779** | 773 | 5 | 1 | 0 |
+| 120 | [Tomas Kirnak](https://github.com/tomaskir) <sub>&#64;tomaskir</sub> | **776** | 659 | 36 | 0 | 73 |
+| 121 | [Вован](https://github.com/vovawees) <sub>&#64;vovawees</sub> | **774** | 662 | 4 | 1 | 74 |
 | 122 | [martin-kolinek](https://github.com/martin-kolinek) <sub>&#64;martin-kolinek</sub> | **763** | 146 | 184 | 428 | 4 |
-| 123 | [Peter Payter Gašparík](https://github.com/PayteR) <sub>&#64;PayteR</sub> | **756** | 749 | 1 | 0 | 1 |
-| 124 | [Peter Dulačka](https://github.com/rootpd) <sub>&#64;rootpd</sub> | **744** | 738 | 4 | 0 | 1 |
-| 125 | [patex1987](https://github.com/patex1987) <sub>&#64;patex1987</sub> | **738** | 325 | 185 | 0 | 222 |
-| 126 | [ferino](https://github.com/FGcodework) <sub>&#64;FGcodework</sub> | **736** | 703 | 3 | 0 | 3 |
-| 127 | [VladoPortos](https://github.com/VladoPortos) <sub>&#64;VladoPortos</sub> | **736** | 645 | 71 | 3 | 7 |
-| 128 | [Maksym Kulyba](https://github.com/Chorusmaster) <sub>&#64;Chorusmaster</sub> | **736** | 544 | 178 | 0 | 0 |
-| 129 | [Martin Harvan](https://github.com/martinhrvn) <sub>&#64;martinhrvn</sub> | **734** | 582 | 121 | 9 | 14 |
-| 130 | [Denys Kirin](https://github.com/KirinDenis) <sub>&#64;KirinDenis</sub> | **733** | 698 | 11 | 2 | 1 |
+| 123 | [Márk Kovács](https://github.com/topertz) <sub>&#64;topertz</sub> | **760** | 753 | 0 | 0 | 1 |
+| 124 | [Peter Payter Gašparík](https://github.com/PayteR) <sub>&#64;PayteR</sub> | **756** | 749 | 1 | 0 | 1 |
+| 125 | [Peter Dulačka](https://github.com/rootpd) <sub>&#64;rootpd</sub> | **744** | 738 | 4 | 0 | 1 |
+| 126 | [patex1987](https://github.com/patex1987) <sub>&#64;patex1987</sub> | **738** | 325 | 185 | 0 | 222 |
+| 127 | [ferino](https://github.com/FGcodework) <sub>&#64;FGcodework</sub> | **736** | 703 | 3 | 0 | 3 |
+| 128 | [VladoPortos](https://github.com/VladoPortos) <sub>&#64;VladoPortos</sub> | **736** | 645 | 71 | 3 | 7 |
+| 129 | [Maksym Kulyba](https://github.com/Chorusmaster) <sub>&#64;Chorusmaster</sub> | **736** | 544 | 178 | 0 | 0 |
+| 130 | [Martin Harvan](https://github.com/martinhrvn) <sub>&#64;martinhrvn</sub> | **734** | 582 | 121 | 9 | 14 |
 | 131 | [Miloš Lipničan](https://github.com/Lipnicanmilos) <sub>&#64;Lipnicanmilos</sub> | **728** | 719 | 1 | 0 | 0 |
 | 132 | [Fábián Varga](https://github.com/br0kenpixel) <sub>&#64;br0kenpixel</sub> | **723** | 698 | 2 | 1 | 1 |
 | 133 | [Richard Dobroň](https://github.com/richardDobron) <sub>&#64;richardDobron</sub> | **721** | 710 | 0 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,415 of 2,493 discovered developers (1,078 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 74 of 150 in round 1.
+- **Location discovery:** term 77 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

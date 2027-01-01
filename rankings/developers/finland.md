@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/amosblomqvist"><img src="https://avatars.githubusercontent.com/u/255718537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosblomqvist"><b>Eero Alvar</b></a><br><sub>&#64;amosblomqvist</sub></td>
-<td align="right"><b>1,032</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">8</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -1010,13 +1010,13 @@
 | 368 | [Antti Haapala](https://github.com/ztane) <sub>&#64;ztane</sub> | **107** | 77 | <sub>Oulu, Finland</sub> |
 | 369 | [Dmitry Yutkin](https://github.com/yutkin) <sub>&#64;yutkin</sub> | **107** | 40 | <sub>Helsini, Finland</sub> |
 | 370 | [Fabricio Freitas](https://github.com/FabricioFreitasDev) <sub>&#64;FabricioFreitasDev</sub> | **107** | 29 | <sub>Finland - Helsinki</sub> |
-| 371 | [Juuso Haavisto](https://github.com/jhvst) <sub>&#64;jhvst</sub> | **106** | 81 | <sub>Oulu, Finland</sub> |
-| 372 | [Thomas Deppisch](https://github.com/thomasdeppisch) <sub>&#64;thomasdeppisch</sub> | **106** | 20 | <sub>Espoo, Finland</sub> |
-| 373 | [Arno Solin](https://github.com/asolin) <sub>&#64;asolin</sub> | **106** | 10 | <sub>Finland</sub> |
-| 374 | [neon ball](https://github.com/ParaDoX1994) <sub>&#64;ParaDoX1994</sub> | **106** | 1 | <sub>Finland</sub> |
-| 375 | [Miikka Koskinen](https://github.com/miikka) <sub>&#64;miikka</sub> | **105** | 189 | <sub>Helsinki, Finland</sub> |
-| 376 | [Joona Heikkilä](https://github.com/cxcorp) <sub>&#64;cxcorp</sub> | **105** | 130 | <sub>Helsinki, Finland</sub> |
-| 377 | [miranda](https://github.com/ahihi) <sub>&#64;ahihi</sub> | **105** | 102 | <sub>Finland</sub> |
+| 371 | [miranda](https://github.com/ahihi) <sub>&#64;ahihi</sub> | **106** | 102 | <sub>Finland</sub> |
+| 372 | [Juuso Haavisto](https://github.com/jhvst) <sub>&#64;jhvst</sub> | **106** | 81 | <sub>Oulu, Finland</sub> |
+| 373 | [Thomas Deppisch](https://github.com/thomasdeppisch) <sub>&#64;thomasdeppisch</sub> | **106** | 20 | <sub>Espoo, Finland</sub> |
+| 374 | [Arno Solin](https://github.com/asolin) <sub>&#64;asolin</sub> | **106** | 10 | <sub>Finland</sub> |
+| 375 | [neon ball](https://github.com/ParaDoX1994) <sub>&#64;ParaDoX1994</sub> | **106** | 1 | <sub>Finland</sub> |
+| 376 | [Miikka Koskinen](https://github.com/miikka) <sub>&#64;miikka</sub> | **105** | 189 | <sub>Helsinki, Finland</sub> |
+| 377 | [Joona Heikkilä](https://github.com/cxcorp) <sub>&#64;cxcorp</sub> | **105** | 130 | <sub>Helsinki, Finland</sub> |
 | 378 | [Dursunali Keskin](https://github.com/kesali) <sub>&#64;kesali</sub> | **105** | 22 | <sub>Helsinki</sub> |
 | 379 | [Mikael Lepistö](https://github.com/elhigu) <sub>&#64;elhigu</sub> | **104** | 70 | <sub>Tampere</sub> |
 | 380 | [Konsta Purtsi](https://github.com/kovipu) <sub>&#64;kovipu</sub> | **104** | 68 | <sub>Turku, Finland</sub> |

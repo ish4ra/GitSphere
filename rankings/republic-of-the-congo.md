@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/wobbi"><b>Osiris-Balonga/wobbi</b></a><br><sub>Studio web pour créer, animer et exporter des mascottes SVG réutilisables.</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 38 | ████████ | 781 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
-| JavaScript | 13 | ██▊ | 188 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
+| JavaScript | 13 | ██▊ | 187 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
 | No language detected | 11 | ██▍ | 365 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | HTML | 10 | ██▏ | 99 | #52 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |

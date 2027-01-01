@@ -1061,7 +1061,7 @@
 | 419 | [Isho393](https://github.com/Isho393) <sub>&#64;Isho393</sub> | **4** | 8 | <sub>Cotonou, Ganhi Bénin</sub> |
 | 420 | [MOUKADIM ALASSANI](https://github.com/madevgit) <sub>&#64;madevgit</sub> | **4** | 8 | <sub>Afrique , Bénin Cotonou ,fidjro…</sub> |
 | 421 | [Mark McCracken](https://github.com/markrmccracken) <sub>&#64;markrmccracken</sub> | **4** | 8 | <sub>Benin</sub> |
-| 422 | [hollow&#95;ring0](https://github.com/As-and1911) <sub>&#64;As-and1911</sub> | **4** | 7 | <sub>Cotonou, Benin</sub> |
+| 422 | [hollow&#95;ring0](https://github.com/olalekan-bachabi) <sub>&#64;olalekan-bachabi</sub> | **4** | 8 | <sub>Cotonou, Benin</sub> |
 | 423 | [wachiousylla](https://github.com/wachiousylla) <sub>&#64;wachiousylla</sub> | **4** | 7 | <sub>Cotonou, Bénin</sub> |
 | 424 | [HOUNHOZOUNKOU Prisca (La Diva)](https://github.com/HPRISCA) <sub>&#64;HPRISCA</sub> | **4** | 6 | <sub>Cotonou</sub> |
 | 425 | [Prosper Degue](https://github.com/Prosper1107) <sub>&#64;Prosper1107</sub> | **4** | 6 | <sub>Cotonou</sub> |

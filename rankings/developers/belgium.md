@@ -1066,9 +1066,9 @@
 | 424 | [Lionh34rt](https://github.com/Lionh34rt) <sub>&#64;Lionh34rt</sub> | **105** | 11 | <sub>Belgium</sub> |
 | 425 | [redfast00](https://github.com/redfast00) <sub>&#64;redfast00</sub> | **104** | 89 | <sub>Belgium</sub> |
 | 426 | [Youri Mouton](https://github.com/nbyouri) <sub>&#64;nbyouri</sub> | **104** | 45 | <sub>Belgium</sub> |
-| 427 | [Elif Nur TÜRK](https://github.com/elifnurturk) <sub>&#64;elifnurturk</sub> | **104** | 32 | <sub>Brussels, Belgium</sub> |
-| 428 | [Taha NAKABI](https://github.com/tahanakabi) <sub>&#64;tahanakabi</sub> | **104** | 18 | <sub>Belgium</sub> |
-| 429 | [Jelle Druyts](https://github.com/jelledruyts) <sub>&#64;jelledruyts</sub> | **103** | 35 | <sub>Belgium</sub> |
+| 427 | [Taha NAKABI](https://github.com/tahanakabi) <sub>&#64;tahanakabi</sub> | **104** | 18 | <sub>Belgium</sub> |
+| 428 | [Jelle Druyts](https://github.com/jelledruyts) <sub>&#64;jelledruyts</sub> | **103** | 35 | <sub>Belgium</sub> |
+| 429 | [Elif Nur TÜRK](https://github.com/elifnurturk) <sub>&#64;elifnurturk</sub> | **103** | 32 | <sub>Brussels, Belgium</sub> |
 | 430 | [Saif Genidy](https://github.com/seifgneedy) <sub>&#64;seifgneedy</sub> | **103** | 14 | <sub>Belgium</sub> |
 | 431 | [Ayoub Karafi](https://github.com/4yuub) <sub>&#64;4yuub</sub> | **103** | 13 | <sub>Namur, Belgium</sub> |
 | 432 | [Andrea Lani](https://github.com/andrealani) <sub>&#64;andrealani</sub> | **103** | 5 | <sub>Belgium</sub> |

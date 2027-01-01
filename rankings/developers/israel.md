@@ -945,12 +945,12 @@
 | 303 | [Vlad Tansky](https://github.com/vltansky) <sub>&#64;vltansky</sub> | **87** | 172 | <sub>Israel</sub> |
 | 304 | [Dmitry Weiner](https://github.com/dmitryweiner) <sub>&#64;dmitryweiner</sub> | **87** | 117 | <sub>Haifa, Israel</sub> |
 | 305 | [Tal YAar](https://github.com/obrm) <sub>&#64;obrm</sub> | **87** | 112 | <sub>Ra&#39;anana, Israel</sub> |
-| 306 | [Eli Belash](https://github.com/Nucs) <sub>&#64;Nucs</sub> | **87** | 64 | <sub>Haifa, Israel</sub> |
-| 307 | [Egor Wexler](https://github.com/Luckykarter) <sub>&#64;Luckykarter</sub> | **87** | 50 | <sub>Israel</sub> |
-| 308 | [Natan Zalkin](https://github.com/Cozmonat) <sub>&#64;Cozmonat</sub> | **87** | 18 | <sub>Israel</sub> |
-| 309 | [Ido Ben-Hur](https://github.com/idoybh) <sub>&#64;idoybh</sub> | **87** | 13 | <sub>Israel</sub> |
-| 310 | [Tal Perry](https://github.com/talolard) <sub>&#64;talolard</sub> | **86** | 85 | <sub>Tel Aviv</sub> |
-| 311 | [Yosi Attias](https://github.com/yosiat) <sub>&#64;yosiat</sub> | **86** | 74 | <sub>Tel Aviv, Israel</sub> |
+| 306 | [Egor Wexler](https://github.com/Luckykarter) <sub>&#64;Luckykarter</sub> | **87** | 50 | <sub>Israel</sub> |
+| 307 | [Natan Zalkin](https://github.com/Cozmonat) <sub>&#64;Cozmonat</sub> | **87** | 18 | <sub>Israel</sub> |
+| 308 | [Ido Ben-Hur](https://github.com/idoybh) <sub>&#64;idoybh</sub> | **87** | 13 | <sub>Israel</sub> |
+| 309 | [Tal Perry](https://github.com/talolard) <sub>&#64;talolard</sub> | **86** | 85 | <sub>Tel Aviv</sub> |
+| 310 | [Yosi Attias](https://github.com/yosiat) <sub>&#64;yosiat</sub> | **86** | 74 | <sub>Tel Aviv, Israel</sub> |
+| 311 | [Eli Belash](https://github.com/Nucs) <sub>&#64;Nucs</sub> | **86** | 64 | <sub>Haifa, Israel</sub> |
 | 312 | [Asaf Ravid](https://github.com/asafravid) <sub>&#64;asafravid</sub> | **86** | 25 | <sub>Israel</sub> |
 | 313 | [Daniel Avinoam](https://github.com/DanielAvinoam) <sub>&#64;DanielAvinoam</sub> | **86** | 5 | <sub>Israel</sub> |
 | 314 | [wusimpl](https://github.com/wusimpl) <sub>&#64;wusimpl</sub> | **86** | 0 | <sub>耶路撒冷</sub> |

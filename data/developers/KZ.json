@@ -206,7 +206,7 @@
   {"rank":197,"id":"MDQ6VXNlcjYzMTExMTAx","login":"arynyklas","name":"Aryn","url":"https://github.com/arynyklas","avatarUrl":"https://avatars.githubusercontent.com/u/63111101?s=80&v=4","followers":46,"publicRepos":53,"location":"🇰🇿 Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":198,"id":"MDQ6VXNlcjgxODQ4ODc4","login":"Jesewe","name":"ItsJesewe","url":"https://github.com/Jesewe","avatarUrl":"https://avatars.githubusercontent.com/u/81848878?s=80&v=4","followers":46,"publicRepos":14,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":199,"id":"MDQ6VXNlcjIyODg2NDU5","login":"kgusman","name":"Kamill Gusmanov","url":"https://github.com/kgusman","avatarUrl":"https://avatars.githubusercontent.com/u/22886459?s=80&v=4","followers":46,"publicRepos":8,"location":"Almaty","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
-  {"rank":200,"id":"MDQ6VXNlcjUxMTQyNDcx","login":"indicozy","name":"Berkut Karlibay","url":"https://github.com/indicozy","avatarUrl":"https://avatars.githubusercontent.com/u/51142471?s=80&v=4","followers":45,"publicRepos":55,"location":"Astana, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
+  {"rank":200,"id":"MDQ6VXNlcjUxMTQyNDcx","login":"indicozy","name":"Berkut Karlibay","url":"https://github.com/indicozy","avatarUrl":"https://avatars.githubusercontent.com/u/51142471?s=80&v=4","followers":45,"publicRepos":55,"location":"Astana, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":201,"id":"MDQ6VXNlcjcxMDIzMw==","login":"d2r2","name":"Denis Dyakov","url":"https://github.com/d2r2","avatarUrl":"https://avatars.githubusercontent.com/u/710233?s=80&v=4","followers":45,"publicRepos":39,"location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":202,"id":"MDQ6VXNlcjQzNTE5NTgx","login":"Aitugan","name":null,"url":"https://github.com/Aitugan","avatarUrl":"https://avatars.githubusercontent.com/u/43519581?s=80&v=4","followers":45,"publicRepos":29,"location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":203,"id":"MDQ6VXNlcjk2NjkxMzQ=","login":"An4ik","name":"Akhmetov Anuar","url":"https://github.com/An4ik","avatarUrl":"https://avatars.githubusercontent.com/u/9669134?s=80&v=4","followers":45,"publicRepos":21,"location":"Kazakhstan/ Almaty","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjUwMTE4OTQz","login":"trosck","name":"Sergei Belov","url":"https://github.com/trosck","avatarUrl":"https://avatars.githubusercontent.com/u/50118943?s=80&v=4","followers":13,"publicRepos":27,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":1000,"id":"MDQ6VXNlcjE2NDc5NzEw","login":"Arkaim","name":"Islam Kaimbayev","url":"https://github.com/Arkaim","avatarUrl":"https://avatars.githubusercontent.com/u/16479710?s=80&v=4","followers":13,"publicRepos":26,"location":"Kazakhstan, Almaty","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "0bca0b4e60912e67",
-"updatedAt": "2027-01-01T21:45:26.250Z",
+"contentHash": "57156162cb9a5e70",
+"updatedAt": "2027-01-01T23:25:10.375Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T21:45:26.250Z"
+"generatedAt": "2027-01-01T23:25:10.375Z"
 }

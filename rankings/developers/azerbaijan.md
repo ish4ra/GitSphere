@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/kamranbekirovyz"><img src="https://avatars.githubusercontent.com/u/59581562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamranbekirovyz"><b>Kamran Bekirov</b></a><br><sub>&#64;kamranbekirovyz</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">13</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -1038,26 +1038,26 @@
 | 396 | [Nuran Tarlan](https://github.com/NuranTerlan) <sub>&#64;NuranTerlan</sub> | **33** | 58 | <sub>Azerbaijan</sub> |
 | 397 | [Gadir Rustamli](https://github.com/grustamli) <sub>&#64;grustamli</sub> | **33** | 57 | <sub>Baku, Azerbaijan</sub> |
 | 398 | [Fakhri Ahmadov](https://github.com/fakhriahmedoff) <sub>&#64;fakhriahmedoff</sub> | **33** | 55 | <sub>Baku, Azerbaijan</sub> |
-| 399 | [Tamerlan Mustafayev](https://github.com/tamerlankayak) <sub>&#64;tamerlankayak</sub> | **33** | 50 | <sub>Baku, Azerbaijan</sub> |
-| 400 | [Ravan Ismayilov](https://github.com/RavanIsmayilov) <sub>&#64;RavanIsmayilov</sub> | **33** | 47 | <sub>Baku, Azerbaijan</sub> |
-| 401 | [Kanan Tapdigli](https://github.com/kanantapdigli) <sub>&#64;kanantapdigli</sub> | **33** | 37 | <sub>Azerbaijan, Baku</sub> |
-| 402 | [Nurana Jafar](https://github.com/NuranaJafar) <sub>&#64;NuranaJafar</sub> | **33** | 33 | <sub>Azerbaijan, Baku</sub> |
-| 403 | [Bahram Bayramzade](https://github.com/BZBaXraM) <sub>&#64;BZBaXraM</sub> | **33** | 22 | <sub>Baku</sub> |
-| 404 | [Kanan Habibli](https://github.com/KananHabibli) <sub>&#64;KananHabibli</sub> | **33** | 21 | <sub>Baku, Azerbaijan</sub> |
-| 405 | [ZeynalMustafayev](https://github.com/ZeynalMustafayev) <sub>&#64;ZeynalMustafayev</sub> | **33** | 21 | <sub>Azerbaijan, Baku</sub> |
-| 406 | [Mirana Miriyeva](https://github.com/MiranaMiriyeva) <sub>&#64;MiranaMiriyeva</sub> | **33** | 20 | <sub>Baku</sub> |
-| 407 | [Vusal](https://github.com/vsl-dev) <sub>&#64;vsl-dev</sub> | **33** | 19 | <sub>Azerbaijan, Baku</sub> |
-| 408 | [Rasperon C](https://github.com/rasperon) <sub>&#64;rasperon</sub> | **33** | 18 | <sub>Azerbaijan, Baku</sub> |
-| 409 | [Asim Mahmudov](https://github.com/asimmakhmudov) <sub>&#64;asimmakhmudov</sub> | **33** | 15 | <sub>Azerbaijan, Baku</sub> |
-| 410 | [muradmuzaffar](https://github.com/muradmuzaffar) <sub>&#64;muradmuzaffar</sub> | **33** | 14 | <sub>Baku,Azerbaijan</sub> |
-| 411 | [Ofelia Rahmanova](https://github.com/OfeliaRv) <sub>&#64;OfeliaRv</sub> | **33** | 13 | <sub>Baku, Azerbaijan</sub> |
-| 412 | [Gunel Balayeva](https://github.com/gunelbalayeva) <sub>&#64;gunelbalayeva</sub> | **32** | 79 | <sub>Baku, Azerbaijan</sub> |
-| 413 | [Ibrahim](https://github.com/IbrahimFeteliyev) <sub>&#64;IbrahimFeteliyev</sub> | **32** | 64 | <sub>Baku, Azerbaijan</sub> |
-| 414 | [Anar Ahmadov](https://github.com/anarahmadov) <sub>&#64;anarahmadov</sub> | **32** | 61 | <sub>Baku, Azerbaijan</sub> |
-| 415 | [Nijat Soltanov](https://github.com/NijatS) <sub>&#64;NijatS</sub> | **32** | 55 | <sub>Baku</sub> |
-| 416 | [Hamid Hamidbayli](https://github.com/hamidbeyli005) <sub>&#64;hamidbeyli005</sub> | **32** | 54 | <sub>Azerbaijan/Baku</sub> |
-| 417 | [Cavid Abbasaliyev](https://github.com/14cvd) <sub>&#64;14cvd</sub> | **32** | 50 | <sub>Baku</sub> |
-| 418 | [Hidayet](https://github.com/HidayetHidayetov) <sub>&#64;HidayetHidayetov</sub> | **32** | 50 | <sub>Baku, Azerbaijan</sub> |
+| 399 | [Ravan Ismayilov](https://github.com/RavanIsmayilov) <sub>&#64;RavanIsmayilov</sub> | **33** | 47 | <sub>Baku, Azerbaijan</sub> |
+| 400 | [Kanan Tapdigli](https://github.com/kanantapdigli) <sub>&#64;kanantapdigli</sub> | **33** | 37 | <sub>Azerbaijan, Baku</sub> |
+| 401 | [Nurana Jafar](https://github.com/NuranaJafar) <sub>&#64;NuranaJafar</sub> | **33** | 33 | <sub>Azerbaijan, Baku</sub> |
+| 402 | [Bahram Bayramzade](https://github.com/BZBaXraM) <sub>&#64;BZBaXraM</sub> | **33** | 22 | <sub>Baku</sub> |
+| 403 | [Kanan Habibli](https://github.com/KananHabibli) <sub>&#64;KananHabibli</sub> | **33** | 21 | <sub>Baku, Azerbaijan</sub> |
+| 404 | [ZeynalMustafayev](https://github.com/ZeynalMustafayev) <sub>&#64;ZeynalMustafayev</sub> | **33** | 21 | <sub>Azerbaijan, Baku</sub> |
+| 405 | [Mirana Miriyeva](https://github.com/MiranaMiriyeva) <sub>&#64;MiranaMiriyeva</sub> | **33** | 20 | <sub>Baku</sub> |
+| 406 | [Vusal](https://github.com/vsl-dev) <sub>&#64;vsl-dev</sub> | **33** | 19 | <sub>Azerbaijan, Baku</sub> |
+| 407 | [Rasperon C](https://github.com/rasperon) <sub>&#64;rasperon</sub> | **33** | 18 | <sub>Azerbaijan, Baku</sub> |
+| 408 | [Asim Mahmudov](https://github.com/asimmakhmudov) <sub>&#64;asimmakhmudov</sub> | **33** | 15 | <sub>Azerbaijan, Baku</sub> |
+| 409 | [muradmuzaffar](https://github.com/muradmuzaffar) <sub>&#64;muradmuzaffar</sub> | **33** | 14 | <sub>Baku,Azerbaijan</sub> |
+| 410 | [Ofelia Rahmanova](https://github.com/OfeliaRv) <sub>&#64;OfeliaRv</sub> | **33** | 13 | <sub>Baku, Azerbaijan</sub> |
+| 411 | [Gunel Balayeva](https://github.com/gunelbalayeva) <sub>&#64;gunelbalayeva</sub> | **32** | 79 | <sub>Baku, Azerbaijan</sub> |
+| 412 | [Ibrahim](https://github.com/IbrahimFeteliyev) <sub>&#64;IbrahimFeteliyev</sub> | **32** | 64 | <sub>Baku, Azerbaijan</sub> |
+| 413 | [Anar Ahmadov](https://github.com/anarahmadov) <sub>&#64;anarahmadov</sub> | **32** | 61 | <sub>Baku, Azerbaijan</sub> |
+| 414 | [Nijat Soltanov](https://github.com/NijatS) <sub>&#64;NijatS</sub> | **32** | 55 | <sub>Baku</sub> |
+| 415 | [Hamid Hamidbayli](https://github.com/hamidbeyli005) <sub>&#64;hamidbeyli005</sub> | **32** | 54 | <sub>Azerbaijan/Baku</sub> |
+| 416 | [Cavid Abbasaliyev](https://github.com/14cvd) <sub>&#64;14cvd</sub> | **32** | 50 | <sub>Baku</sub> |
+| 417 | [Hidayet](https://github.com/HidayetHidayetov) <sub>&#64;HidayetHidayetov</sub> | **32** | 50 | <sub>Baku, Azerbaijan</sub> |
+| 418 | [Tamerlan Mustafayev](https://github.com/tamerlankayak) <sub>&#64;tamerlankayak</sub> | **32** | 50 | <sub>Baku, Azerbaijan</sub> |
 | 419 | [Rufat Ismayilov](https://github.com/rufatcode) <sub>&#64;rufatcode</sub> | **32** | 43 | <sub>Azerbaijan Baku</sub> |
 | 420 | [Ravil](https://github.com/RavilBoyukzade) <sub>&#64;RavilBoyukzade</sub> | **32** | 41 | <sub>Baku,Azerbaijan</sub> |
 | 421 | [Ughur Guliyev](https://github.com/ughurguliyev) <sub>&#64;ughurguliyev</sub> | **32** | 23 | <sub>Baku, Azerbaijan</sub> |

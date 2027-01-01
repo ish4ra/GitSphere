@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:9a5e019d"},
 "termIndex": 26,
 "specIndex": 0,
-"active": {"term":"Tashkent","kind":"users","queue":[{"metric":[763,1525],"created":null,"cursor":null,"page":1},{"metric":[0,762],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:35:11.790Z","stats":{"splits":17,"leaves":16,"pages":16}},
+"active": {"term":"Tashkent","kind":"users","queue":[{"metric":[96,190],"created":null,"cursor":null,"page":1},{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:35:11.790Z","stats":{"splits":20,"leaves":19,"pages":19}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":600,"pages":511,"accounts":19755},
+"stats": {"requests":606,"pages":514,"accounts":19778},
 "updatedAt": "2027-01-01T03:35:11.790Z"
 }

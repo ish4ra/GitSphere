@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/ARYA-mgc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ARYA-mgc/NavCore-Pixhawk"><b>ARYA-mgc/NavCore-Pixhawk</b></a><br><sub>The estimated navigation solution is published to ArduPilot through the MAVLink External Navigation interface (VISION&#95;P…</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>

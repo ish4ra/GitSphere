@@ -807,8 +807,8 @@
 | 173 | [Mohamed Aymen](https://github.com/kernel64) <sub>&#64;kernel64</sub> | **85** | 50 | <sub>Tunisia</sub> |
 | 174 | [Hazem Ben Abdallah](https://github.com/Hazem722) <sub>&#64;Hazem722</sub> | **85** | 49 | <sub>Nabeul Tunisia</sub> |
 | 175 | [Ayoub Amer](https://github.com/ayoubbuoya) <sub>&#64;ayoubbuoya</sub> | **83** | 99 | <sub>Tunisia</sub> |
-| 176 | [Oussema Sahbeni](https://github.com/Oussemasahbeni) <sub>&#64;Oussemasahbeni</sub> | **81** | 73 | <sub>Tunis, Tunisia</sub> |
-| 177 | [Ghassen Naouar](https://github.com/ghassenov) <sub>&#64;ghassenov</sub> | **81** | 52 | <sub>Tunisia</sub> |
+| 176 | [Ghassen Naouar](https://github.com/ghassenov) <sub>&#64;ghassenov</sub> | **83** | 52 | <sub>Tunisia</sub> |
+| 177 | [Oussema Sahbeni](https://github.com/Oussemasahbeni) <sub>&#64;Oussemasahbeni</sub> | **81** | 73 | <sub>Tunis, Tunisia</sub> |
 | 178 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **81** | 47 | <sub>Tunisia</sub> |
 | 179 | [Oussema Aroua](https://github.com/oussemaAr) <sub>&#64;oussemaAr</sub> | **79** | 75 | <sub>Tunisia</sub> |
 | 180 | [Imen Benamar](https://github.com/ImenBenAmar) <sub>&#64;ImenBenAmar</sub> | **79** | 28 | <sub>Tunisia</sub> |

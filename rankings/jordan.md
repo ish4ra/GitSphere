@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/TheChipMaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheChipMaker/VHDL-100-Projects"><b>TheChipMaker/VHDL-100-Projects</b></a><br><sub>A progressive set of 100 VHDL projects, from logic gates to a simple CPU and SoC.</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">4</td>
+<td>VHDL</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/casp3r0x0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casp3r0x0/LoaderGate"><b>casp3r0x0/LoaderGate</b></a><br><sub>a C# implementation for a shellcode loader that capable to bypass Cortex XDR and Sophos EDR.</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">13</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/TheChipMaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheChipMaker/VHDL-100-Projects"><b>TheChipMaker/VHDL-100-Projects</b></a><br><sub>A progressive set of 100 VHDL projects, from logic gates to a simple CPU and SoC.</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">4</td>
-<td>VHDL</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -751,7 +751,7 @@
 | PHP | 1 | ▌ | 254 | #27 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | PowerShell | 1 | ▌ | 127 | #55 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #64 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
-| VHDL | 1 | ▌ | 94 | #67 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
+| VHDL | 1 | ▌ | 95 | #66 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
 | Shell | 1 | ▌ | 87 | #72 <a href="https://github.com/mohatb/kubectl-exec">mohatb/kubectl-exec</a> |
 | HTML | 1 | ▌ | 68 | #85 <a href="https://github.com/ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel">ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel</a> |
 

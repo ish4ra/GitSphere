@@ -502,7 +502,7 @@
   {"rank":493,"id":"MDQ6VXNlcjY4NzgwMjE5","login":"he1ox","name":"Jorge López","url":"https://github.com/he1ox","avatarUrl":"https://avatars.githubusercontent.com/u/68780219?s=80&v=4","followers":12,"publicRepos":54,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":494,"id":"MDQ6VXNlcjgzNDE1NzEx","login":"MarceloDetlefsen","name":"Marcelo Detlefsen","url":"https://github.com/MarceloDetlefsen","avatarUrl":"https://avatars.githubusercontent.com/u/83415711?s=80&v=4","followers":12,"publicRepos":54,"location":"Guatemala, Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":495,"id":"MDQ6VXNlcjYwNjY3NDgw","login":"Kevinisky27","name":"Ing. Kevin Alexander Lima Recinos","url":"https://github.com/Kevinisky27","avatarUrl":"https://avatars.githubusercontent.com/u/60667480?s=80&v=4","followers":12,"publicRepos":52,"location":"Guatemala (GT)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
-  {"rank":496,"id":"MDQ6VXNlcjc0Mjc1NzQ3","login":"Carbonell-Castillo","name":"Bruce Carbonell Castillo Cifuentes","url":"https://github.com/Carbonell-Castillo","avatarUrl":"https://avatars.githubusercontent.com/u/74275747?s=80&v=4","followers":12,"publicRepos":51,"location":"Guatemala, Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":496,"id":"MDQ6VXNlcjc0Mjc1NzQ3","login":"Carbonell-Castillo","name":"Bruce Carbonell Castillo Cifuentes","url":"https://github.com/Carbonell-Castillo","avatarUrl":"https://avatars.githubusercontent.com/u/74275747?s=80&v=4","followers":12,"publicRepos":51,"location":"Guatemala, Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":497,"id":"U_kgDODaxRWQ","login":"AbnerElMasMejor","name":"Fernando","url":"https://github.com/AbnerElMasMejor","avatarUrl":"https://avatars.githubusercontent.com/u/229396825?s=80&v=4","followers":12,"publicRepos":50,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":498,"id":"MDQ6VXNlcjM2MzIwMTM4","login":"ggandream","name":"Andrea","url":"https://github.com/ggandream","avatarUrl":"https://avatars.githubusercontent.com/u/36320138?s=80&v=4","followers":12,"publicRepos":47,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":499,"id":"MDQ6VXNlcjM5MDQ2NDQ5","login":"doclaag","name":"Luis Alonzo","url":"https://github.com/doclaag","avatarUrl":"https://avatars.githubusercontent.com/u/39046449?s=80&v=4","followers":12,"publicRepos":44,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ0NjE0NzQ3","login":"Renato776","name":"Renato Flores","url":"https://github.com/Renato776","avatarUrl":"https://avatars.githubusercontent.com/u/44614747?s=80&v=4","followers":6,"publicRepos":43,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjI4NDAwMzk=","login":"stevenquiroa","name":"Steven Quiroa","url":"https://github.com/stevenquiroa","avatarUrl":"https://avatars.githubusercontent.com/u/2840039?s=80&v=4","followers":6,"publicRepos":43,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "5b95025aa6306c86",
-"updatedAt": "2027-01-01T21:45:26.250Z",
+"contentHash": "60e0c7b2c312e083",
+"updatedAt": "2027-01-01T23:25:10.375Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T21:45:26.250Z"
+"generatedAt": "2027-01-01T23:25:10.375Z"
 }

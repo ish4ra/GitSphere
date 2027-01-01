@@ -988,7 +988,7 @@
 | 152 | [Malina](https://github.com/Tuya-369) <sub>&#64;Tuya-369</sub> | **142** | 138 | 0 | 0 | 0 |
 | 153 | [J3sus](https://github.com/j3sus-code) <sub>&#64;j3sus-code</sub> | **142** | 106 | 12 | 5 | 0 |
 | 154 | [Temuulen Munkhbold](https://github.com/TroYzBoY) <sub>&#64;TroYzBoY</sub> | **141** | 128 | 1 | 0 | 0 |
-| 155 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 123 | 3 | 0 | 6 |
+| 155 | [M. Davaajargal](https://github.com/Siomai0-hi) <sub>&#64;Siomai0-hi</sub> | **141** | 124 | 3 | 0 | 6 |
 | 156 | [scharkuwitz](https://github.com/scharkuwitz) <sub>&#64;scharkuwitz</sub> | **140** | 75 | 35 | 0 | 23 |
 | 157 | [IhzayaB](https://github.com/IhzayaB) <sub>&#64;IhzayaB</sub> | **138** | 137 | 0 | 0 | 0 |
 | 158 | [arden3](https://github.com/arden3) <sub>&#64;arden3</sub> | **138** | 136 | 0 | 0 | 0 |
@@ -1107,13 +1107,13 @@
 | 263 | [Zolboo Odonkhuu](https://github.com/Zolboo21) <sub>&#64;Zolboo21</sub> | **56** | 48 | 0 | 0 | 0 |
 | 264 | [Kureha](https://github.com/Kureha0104) <sub>&#64;Kureha0104</sub> | **55** | 46 | 0 | 0 | 0 |
 | 265 | [Chinzorig Ochirbat](https://github.com/Chinzorig11) <sub>&#64;Chinzorig11</sub> | **55** | 45 | 4 | 0 | 0 |
-| 266 | [ELFcoderig](https://github.com/ELF123blahblah) <sub>&#64;ELF123blahblah</sub> | **55** | 44 | 3 | 0 | 0 |
-| 267 | [Cuz D&#39;cuy](https://github.com/x1aomei) <sub>&#64;x1aomei</sub> | **55** | 43 | 1 | 0 | 0 |
-| 268 | [Bat-Erdem Bazar](https://github.com/erdemirror) <sub>&#64;erdemirror</sub> | **55** | 36 | 16 | 0 | 1 |
-| 269 | [OthyTenk](https://github.com/OthyTenk) <sub>&#64;OthyTenk</sub> | **54** | 28 | 24 | 1 | 0 |
-| 270 | [R&#42;&#42;&#42;&#42;&#42;&#42;. B](https://github.com/whysari) <sub>&#64;whysari</sub> | **53** | 48 | 0 | 0 | 0 |
-| 271 | [Batzorig](https://github.com/kenji-07) <sub>&#64;kenji-07</sub> | **53** | 39 | 5 | 0 | 0 |
-| 272 | [erkabb](https://github.com/Erkabb) <sub>&#64;Erkabb</sub> | **52** | 47 | 5 | 0 | 0 |
+| 266 | [Cuz D&#39;cuy](https://github.com/x1aomei) <sub>&#64;x1aomei</sub> | **55** | 43 | 1 | 0 | 0 |
+| 267 | [Bat-Erdem Bazar](https://github.com/erdemirror) <sub>&#64;erdemirror</sub> | **55** | 36 | 16 | 0 | 1 |
+| 268 | [OthyTenk](https://github.com/OthyTenk) <sub>&#64;OthyTenk</sub> | **54** | 28 | 24 | 1 | 0 |
+| 269 | [R&#42;&#42;&#42;&#42;&#42;&#42;. B](https://github.com/whysari) <sub>&#64;whysari</sub> | **53** | 48 | 0 | 0 | 0 |
+| 270 | [Batzorig](https://github.com/kenji-07) <sub>&#64;kenji-07</sub> | **53** | 39 | 5 | 0 | 0 |
+| 271 | [erkabb](https://github.com/Erkabb) <sub>&#64;Erkabb</sub> | **52** | 47 | 5 | 0 | 0 |
+| 272 | [ELFcoderig](https://github.com/ELF123blahblah) <sub>&#64;ELF123blahblah</sub> | **52** | 40 | 4 | 0 | 0 |
 | 273 | [ruslan](https://github.com/ruslanaldar) <sub>&#64;ruslanaldar</sub> | **51** | 50 | 0 | 0 | 0 |
 | 274 | [Tuguldur Turkhuu](https://github.com/tuuguu21) <sub>&#64;tuuguu21</sub> | **51** | 50 | 0 | 0 | 0 |
 | 275 | [Enhjin D.](https://github.com/enkhjee) <sub>&#64;enkhjee</sub> | **51** | 47 | 1 | 0 | 0 |

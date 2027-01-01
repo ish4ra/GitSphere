@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/jaywcjlove"><img src="https://avatars.githubusercontent.com/u/1680273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaywcjlove"><b>小弟调调</b></a><br><sub>&#64;jaywcjlove · 9,617 followers</sub></td>
+<td><a href="https://github.com/jaywcjlove"><img src="https://avatars.githubusercontent.com/u/1680273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaywcjlove"><b>小弟调调</b></a><br><sub>&#64;jaywcjlove · 9,616 followers</sub></td>
 <td align="right"><b>9,335</b></td>
 <td align="right">9,158</td>
 <td align="right">24</td>
@@ -314,6 +314,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/lvyufeng"><img src="https://avatars.githubusercontent.com/u/12846585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lvyufeng"><b>nate.river</b></a><br><sub>&#64;lvyufeng · 325 followers</sub></td>
+<td align="right"><b>8,736</b></td>
+<td align="right">5,438</td>
+<td align="right">2,644</td>
+<td align="right">36</td>
+<td align="right">537</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/TUARAN"><img src="https://avatars.githubusercontent.com/u/25968749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TUARAN"><b>TUARAN</b></a><br><sub>&#64;TUARAN · 255 followers</sub></td>
 <td align="right"><b>8,536</b></td>
 <td align="right">7,044</td>
@@ -322,7 +331,7 @@
 <td align="right">622</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/hutusi"><img src="https://avatars.githubusercontent.com/u/487036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hutusi"><b>John Hu</b></a><br><sub>&#64;hutusi · 291 followers</sub></td>
 <td align="right"><b>8,417</b></td>
 <td align="right">7,587</td>
@@ -331,7 +340,7 @@
 <td align="right">37</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/drmingdrmer"><img src="https://avatars.githubusercontent.com/u/44069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmingdrmer"><b>张炎泼</b></a><br><sub>&#64;drmingdrmer · 1,486 followers</sub></td>
 <td align="right"><b>8,004</b></td>
 <td align="right">5,604</td>
@@ -340,22 +349,13 @@
 <td align="right">290</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/BlueSkyXN"><img src="https://avatars.githubusercontent.com/u/63384277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueSkyXN"><b>BlueSkyXN</b></a><br><sub>&#64;BlueSkyXN · 563 followers</sub></td>
 <td align="right"><b>7,803</b></td>
 <td align="right">6,116</td>
 <td align="right">1,587</td>
 <td align="right">11</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><a href="https://github.com/lvyufeng"><img src="https://avatars.githubusercontent.com/u/12846585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lvyufeng"><b>nate.river</b></a><br><sub>&#64;lvyufeng · 325 followers</sub></td>
-<td align="right"><b>7,800</b></td>
-<td align="right">4,661</td>
-<td align="right">2,536</td>
-<td align="right">36</td>
-<td align="right">492</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/jasl"><img src="https://avatars.githubusercontent.com/u/1024162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasl"><b>Jun Jiang</b></a><br><sub>&#64;jasl · 750 followers</sub></td>
+<td><a href="https://github.com/jasl"><img src="https://avatars.githubusercontent.com/u/1024162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasl"><b>Jun Jiang</b></a><br><sub>&#64;jasl · 749 followers</sub></td>
 <td align="right"><b>3,953</b></td>
 <td align="right">3,921</td>
 <td align="right">17</td>

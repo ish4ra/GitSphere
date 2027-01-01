@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/xgueret"><img src="https://avatars.githubusercontent.com/u/4532413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgueret"><b>GUERET Xavier(HIX)</b></a><br><sub>&#64;xgueret · 11 followers</sub></td>
+<td><a href="https://github.com/xgueret"><img src="https://avatars.githubusercontent.com/u/4532413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xgueret"><b>GUERET Xavier(HIX)</b></a><br><sub>&#64;xgueret · 10 followers</sub></td>
 <td align="right"><b>3,276</b></td>
 <td align="right">2,698</td>
 <td align="right">511</td>

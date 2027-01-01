@@ -991,7 +991,7 @@
 | 155 | [Fabio Flores](https://github.com/fabio248) <sub>&#64;fabio248</sub> | **304** | 205 | 82 | 15 | 0 |
 | 156 | [Diego Murillo Correa](https://github.com/diegomurillocorrea) <sub>&#64;diegomurillocorrea</sub> | **300** | 285 | 2 | 0 | 0 |
 | 157 | [Carlos Ayala](https://github.com/AM25008) <sub>&#64;AM25008</sub> | **297** | 218 | 42 | 8 | 26 |
-| 158 | [Roberto Martinez](https://github.com/robnez44) <sub>&#64;robnez44</sub> | **296** | 258 | 24 | 4 | 2 |
+| 158 | [Roberto Martinez](https://github.com/robnez44) <sub>&#64;robnez44</sub> | **294** | 256 | 24 | 4 | 2 |
 | 159 | [Alejandro Hernández](https://github.com/AleH14) <sub>&#64;AleH14</sub> | **294** | 245 | 23 | 7 | 10 |
 | 160 | [Jorge Ramos](https://github.com/JorgeRamos2001) <sub>&#64;JorgeRamos2001</sub> | **291** | 199 | 76 | 0 | 0 |
 | 161 | [Leo Miranda](https://github.com/MR211604) <sub>&#64;MR211604</sub> | **281** | 238 | 4 | 0 | 28 |
@@ -1013,7 +1013,7 @@
 | 177 | [Miguel Martínez](https://github.com/MMLabsDev) <sub>&#64;MMLabsDev</sub> | **269** | 257 | 2 | 0 | 1 |
 | 178 | [Jonathan Díaz](https://github.com/jl-diaz) <sub>&#64;jl-diaz</sub> | **269** | 256 | 3 | 0 | 0 |
 | 179 | [CARLOS ALFREDO PUENTE MURILLO](https://github.com/CarlosPuent) <sub>&#64;CarlosPuent</sub> | **269** | 216 | 43 | 0 | 1 |
-| 180 | [Gustavo Sánchez](https://github.com/PredatorDevs) <sub>&#64;PredatorDevs</sub> | **263** | 255 | 1 | 0 | 0 |
+| 180 | [Gustavo Sánchez](https://github.com/PredatorDevs) <sub>&#64;PredatorDevs</sub> | **266** | 258 | 1 | 0 | 0 |
 | 181 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **260** | 244 | 0 | 0 | 2 |
 | 182 | [Juan Pablo Flores Diaz](https://github.com/JuanPabloFloresDiaz) <sub>&#64;JuanPabloFloresDiaz</sub> | **259** | 234 | 9 | 6 | 0 |
 | 183 | [José Mejia](https://github.com/Jozeeh) <sub>&#64;Jozeeh</sub> | **256** | 250 | 1 | 0 | 0 |

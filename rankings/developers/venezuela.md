@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/lalan21j"><img src="https://avatars.githubusercontent.com/u/14109534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lalan21j"><b>Luis Mata</b></a><br><sub>&#64;lalan21j</sub></td>
-<td align="right"><b>383</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">16</td>
 <td><sub>Caracas - Venezuela</sub></td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/gregoryvicent"><img src="https://avatars.githubusercontent.com/u/64163594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregoryvicent"><b>Gregory Vicent</b></a><br><sub>&#64;gregoryvicent</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">53</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
@@ -736,11 +736,11 @@
 | 102 | [Miguel Alejandro Bolivar Portilla](https://github.com/Darking360) <sub>&#64;Darking360</sub> | **63** | 62 | <sub>Venezuela</sub> |
 | 103 | [John Aldana](https://github.com/johnaldana) <sub>&#64;johnaldana</sub> | **63** | 11 | <sub>Venezuela</sub> |
 | 104 | [accessmodifier364](https://github.com/accessmodifier364) <sub>&#64;accessmodifier364</sub> | **63** | 9 | <sub>Venezuela</sub> |
-| 105 | [Angel Uray](https://github.com/angeluray) <sub>&#64;angeluray</sub> | **61** | 47 | <sub>Venezuela</sub> |
-| 106 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **60** | 243 | <sub>San Felipe, Venezuela</sub> |
-| 107 | [Iván Rodríguez](https://github.com/ivanosquis10) <sub>&#64;ivanosquis10</sub> | **60** | 112 | <sub>Venezuela</sub> |
-| 108 | [Henrry Bourgeot](https://github.com/henrriusdev) <sub>&#64;henrriusdev</sub> | **60** | 63 | <sub>Venezuela</sub> |
-| 109 | [Marco](https://github.com/Marco90v) <sub>&#64;Marco90v</sub> | **60** | 53 | <sub>Venezuela</sub> |
+| 105 | [Marco](https://github.com/Marco90v) <sub>&#64;Marco90v</sub> | **61** | 53 | <sub>Venezuela</sub> |
+| 106 | [Angel Uray](https://github.com/angeluray) <sub>&#64;angeluray</sub> | **61** | 47 | <sub>Venezuela</sub> |
+| 107 | [Neftalí Yagua](https://github.com/NeftaliYagua) <sub>&#64;NeftaliYagua</sub> | **60** | 243 | <sub>San Felipe, Venezuela</sub> |
+| 108 | [Iván Rodríguez](https://github.com/ivanosquis10) <sub>&#64;ivanosquis10</sub> | **60** | 112 | <sub>Venezuela</sub> |
+| 109 | [Henrry Bourgeot](https://github.com/henrriusdev) <sub>&#64;henrriusdev</sub> | **60** | 63 | <sub>Venezuela</sub> |
 | 110 | [Fulvio Farina Arboccò](https://github.com/play-station) <sub>&#64;play-station</sub> | **60** | 9 | <sub>Venezuela</sub> |
 | 111 | [Diego Diaz](https://github.com/sodomon2) <sub>&#64;sodomon2</sub> | **59** | 224 | <sub>Venezuela</sub> |
 | 112 | [Jose Santana](https://github.com/JoseS-Dev) <sub>&#64;JoseS-Dev</sub> | **59** | 37 | <sub>Venezuela,Valencia</sub> |

@@ -495,8 +495,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/2ADA2"><img src="https://avatars.githubusercontent.com/u/87185550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2ADA2"><b>ada2</b></a><br><sub>&#64;2ADA2 · 4 followers</sub></td>
-<td align="right"><b>732</b></td>
-<td align="right">614</td>
+<td align="right"><b>731</b></td>
+<td align="right">613</td>
 <td align="right">108</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -960,7 +960,7 @@
 | 124 | [Konstantin-Dudersky](https://github.com/Konstantin-Dudersky) <sub>&#64;Konstantin-Dudersky</sub> | **291** | 284 | 0 | 0 | 0 |
 | 125 | [Oleg Karasik](https://github.com/OlegKarasik) <sub>&#64;OlegKarasik</sub> | **291** | 264 | 8 | 0 | 12 |
 | 126 | [LeonID](https://github.com/SpiriT-L) <sub>&#64;SpiriT-L</sub> | **290** | 237 | 28 | 0 | 18 |
-| 127 | [Mihail Rutskiy](https://github.com/octagony) <sub>&#64;octagony</sub> | **284** | 266 | 7 | 0 | 0 |
+| 127 | [Mihail Rutskiy](https://github.com/octagony) <sub>&#64;octagony</sub> | **285** | 268 | 7 | 0 | 0 |
 | 128 | [xLeapProtocol](https://github.com/xLeapProtocol) <sub>&#64;xLeapProtocol</sub> | **283** | 275 | 0 | 0 | 0 |
 | 129 | [Andrei Sadykau](https://github.com/KROWIEL) <sub>&#64;KROWIEL</sub> | **282** | 275 | 1 | 0 | 0 |
 | 130 | [Vital Ozierski](https://github.com/Ozerich) <sub>&#64;Ozerich</sub> | **278** | 248 | 30 | 0 | 0 |
