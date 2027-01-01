@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,678</b></td>
+<td align="right"><b>15,680</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

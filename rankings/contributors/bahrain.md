@@ -315,9 +315,9 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/almoamendev"><img src="https://avatars.githubusercontent.com/u/14903668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/almoamendev"><b>Murtadha (Hussain) Almomen</b></a><br><sub>&#64;almoamendev · 6 followers</sub></td>
-<td align="right"><b>572</b></td>
-<td align="right">554</td>
-<td align="right">18</td>
+<td align="right"><b>580</b></td>
+<td align="right">561</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -341,15 +341,6 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/falansari"><img src="https://avatars.githubusercontent.com/u/16529150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falansari"><b>Fatima Alansari</b></a><br><sub>&#64;falansari · 4 followers</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">363</td>
-<td align="right">73</td>
-<td align="right">18</td>
-<td align="right">88</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/alialsaffarcodexals"><img src="https://avatars.githubusercontent.com/u/214729637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alialsaffarcodexals"><b>Ali Alsaffar</b></a><br><sub>&#64;alialsaffarcodexals · 2 followers</sub></td>
 <td align="right"><b>542</b></td>
 <td align="right">508</td>
@@ -358,13 +349,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Mrymhussain"><img src="https://avatars.githubusercontent.com/u/182623027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrymhussain"><b>Maryam Al-Qassab</b></a><br><sub>&#64;Mrymhussain · 2 followers</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>539</b></td>
 <td align="right">475</td>
 <td align="right">7</td>
 <td align="right">1</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/falansari"><img src="https://avatars.githubusercontent.com/u/16529150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/falansari"><b>Fatima Alansari</b></a><br><sub>&#64;falansari · 4 followers</sub></td>
+<td align="right"><b>521</b></td>
+<td align="right">345</td>
+<td align="right">67</td>
+<td align="right">18</td>
+<td align="right">86</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -1602,7 +1602,7 @@
 | 🥇 | [Mitterand](https://github.com/babamottos-bit) <sub>&#64;babamottos-bit</sub> | **54** | #136 |
 | 🥈 | [Ahmed](https://github.com/FnrDev) <sub>&#64;FnrDev</sub> | **49** | #32 |
 | 🥉 | [Ahmed Tarek](https://github.com/ctarek2015-wq) <sub>&#64;ctarek2015-wq</sub> | **21** | #13 |
-| 4 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **18** | #36 |
+| 4 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **18** | #38 |
 | 5 | [r3](https://github.com/Rohin333) <sub>&#64;Rohin333</sub> | **18** | #281 |
 | 6 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **17** | #5 |
 | 7 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **16** | #18 |
@@ -1621,7 +1621,7 @@
 | 🥈 | [Khalil Khunji](https://github.com/KhalilKhunji) <sub>&#64;KhalilKhunji</sub> | **328** | #57 |
 | 🥉 | [Ahmed Alsaffaf](https://github.com/A-Alsaffaf) <sub>&#64;A-Alsaffaf</sub> | **167** | #27 |
 | 4 | [Muhammad Abubakar](https://github.com/Abubakarstu) <sub>&#64;Abubakarstu</sub> | **90** | #64 |
-| 5 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **88** | #36 |
+| 5 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **86** | #38 |
 | 6 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **56** | #8 |
 | 7 | [Salman Murtaza](https://github.com/SalmanMurtazaMinhas) <sub>&#64;SalmanMurtazaMinhas</sub> | **51** | #140 |
 | 8 | [Hajar Aljafen](https://github.com/Haaljafen) <sub>&#64;Haaljafen</sub> | **46** | #44 |

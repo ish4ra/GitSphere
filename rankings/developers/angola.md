@@ -846,13 +846,13 @@
 | 212 | [Augusto Tomás Cavimbi](https://github.com/Thomas-30) <sub>&#64;Thomas-30</sub> | **30** | 0 | <sub>Luanda, Angola</sub> |
 | 213 | [Assis Ngolo](https://github.com/figassis) <sub>&#64;figassis</sub> | **29** | 104 | <sub>Luanda, Angola</sub> |
 | 214 | [Francisco Correia](https://github.com/fcorreia18) <sub>&#64;fcorreia18</sub> | **29** | 29 | <sub>Angola</sub> |
-| 215 | [Mário Monteiro da Costa](https://github.com/mcmgeomagic1) <sub>&#64;mcmgeomagic1</sub> | **29** | 24 | <sub>Angola</sub> |
-| 216 | [Antonio Kipanda Cardoso](https://github.com/KipandaJr) <sub>&#64;KipandaJr</sub> | **29** | 22 | <sub>Luanda, Angola</sub> |
-| 217 | [Reinaldo Sambinga](https://github.com/rsambing) <sub>&#64;rsambing</sub> | **29** | 18 | <sub>Luanda, Angola</sub> |
-| 218 | [Mauro Gonçalves Manuel](https://github.com/masprog2022) <sub>&#64;masprog2022</sub> | **28** | 113 | <sub>Luanda - Talatona</sub> |
-| 219 | [angelino.valeta](https://github.com/angelino-valeta) <sub>&#64;angelino-valeta</sub> | **28** | 94 | <sub>Luanda, Angola</sub> |
-| 220 | [EdvaldoCariege](https://github.com/osvaldocariege06) <sub>&#64;osvaldocariege06</sub> | **28** | 54 | <sub>Angola</sub> |
-| 221 | [Ngoma M Fortuna](https://github.com/ngomaf) <sub>&#64;ngomaf</sub> | **28** | 36 | <sub>Huambo/Angola</sub> |
+| 215 | [Antonio Kipanda Cardoso](https://github.com/KipandaJr) <sub>&#64;KipandaJr</sub> | **29** | 22 | <sub>Luanda, Angola</sub> |
+| 216 | [Reinaldo Sambinga](https://github.com/rsambing) <sub>&#64;rsambing</sub> | **29** | 18 | <sub>Luanda, Angola</sub> |
+| 217 | [Mauro Gonçalves Manuel](https://github.com/masprog2022) <sub>&#64;masprog2022</sub> | **28** | 113 | <sub>Luanda - Talatona</sub> |
+| 218 | [angelino.valeta](https://github.com/angelino-valeta) <sub>&#64;angelino-valeta</sub> | **28** | 94 | <sub>Luanda, Angola</sub> |
+| 219 | [EdvaldoCariege](https://github.com/osvaldocariege06) <sub>&#64;osvaldocariege06</sub> | **28** | 54 | <sub>Angola</sub> |
+| 220 | [Ngoma M Fortuna](https://github.com/ngomaf) <sub>&#64;ngomaf</sub> | **28** | 36 | <sub>Huambo/Angola</sub> |
+| 221 | [Mário Monteiro da Costa](https://github.com/mcmgeomagic1) <sub>&#64;mcmgeomagic1</sub> | **28** | 24 | <sub>Angola</sub> |
 | 222 | [Mauricio Morais Zage](https://github.com/MauricioMoraisZage) <sub>&#64;MauricioMoraisZage</sub> | **28** | 20 | <sub>Angola - Luanda</sub> |
 | 223 | [Emerson Albino](https://github.com/emersonalbino20) <sub>&#64;emersonalbino20</sub> | **28** | 19 | <sub>Luanda, Angola</sub> |
 | 224 | [Monji Oilíta](https://github.com/CarlosAtilioManuel) <sub>&#64;CarlosAtilioManuel</sub> | **28** | 8 | <sub>Angola/Luanda</sub> |
@@ -1674,7 +1674,7 @@
 | Luanda Angola | 11 | ▎ | #36 <a href="https://github.com/matiasdev30">&#64;matiasdev30</a> |
 | Talatona | 8 | ▏ | #61 <a href="https://github.com/Silvano-Paulino">&#64;Silvano-Paulino</a> |
 | Benguela | 7 | ▏ | #199 <a href="https://github.com/juliaokataleko">&#64;juliaokataleko</a> |
-| Huambo | 7 | ▏ | #221 <a href="https://github.com/ngomaf">&#64;ngomaf</a> |
+| Huambo | 7 | ▏ | #220 <a href="https://github.com/ngomaf">&#64;ngomaf</a> |
 | Lobito | 6 | ▏ | #112 <a href="https://github.com/misaellopes01">&#64;misaellopes01</a> |
 | Lubango | 4 | ▏ | #468 <a href="https://github.com/Lord2pm">&#64;Lord2pm</a> |
 | Angola-Huíla | 3 | ▏ | #23 <a href="https://github.com/eliezerantonio">&#64;eliezerantonio</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,253 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,249 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

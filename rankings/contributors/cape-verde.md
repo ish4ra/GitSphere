@@ -665,15 +665,6 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/RodrigoMF545"><img src="https://avatars.githubusercontent.com/u/122645101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodrigoMF545"><b>RodrigoMFortes</b></a><br><sub>&#64;RodrigoMF545 · 11 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/mauroandrade138"><img src="https://avatars.githubusercontent.com/u/23036127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauroandrade138"><b>Mauro Alex Nobre Andrade</b></a><br><sub>&#64;mauroandrade138 · 1 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">35</td>
@@ -682,10 +673,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Dongo-28"><img src="https://avatars.githubusercontent.com/u/131269501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dongo-28"><b>Amadeu Dongo</b></a><br><sub>&#64;Dongo-28 · 2 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">33</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/RodrigoMF545"><img src="https://avatars.githubusercontent.com/u/122645101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodrigoMF545"><b>RodrigoMFortes</b></a><br><sub>&#64;RodrigoMF545 · 11 followers</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

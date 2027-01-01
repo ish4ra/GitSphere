@@ -647,30 +647,30 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/josfam"><img src="https://avatars.githubusercontent.com/u/89351923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josfam"><b>Joseph Amukun</b></a><br><sub>&#64;josfam</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">63</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/PhillipUg"><img src="https://avatars.githubusercontent.com/u/20542425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhillipUg"><b>Phillip Musiime</b></a><br><sub>&#64;PhillipUg</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">62</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/nmmapper"><img src="https://avatars.githubusercontent.com/u/57083309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmmapper"><b>Nmmapper</b></a><br><sub>&#64;nmmapper</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">22</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/amkayondo"><img src="https://avatars.githubusercontent.com/u/46356108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amkayondo"><b>Kayondo Edward</b></a><br><sub>&#64;amkayondo</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">230</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/josfam"><img src="https://avatars.githubusercontent.com/u/89351923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josfam"><b>Joseph Amukun</b></a><br><sub>&#64;josfam</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">63</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 43 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

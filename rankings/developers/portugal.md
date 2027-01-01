@@ -458,16 +458,16 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/EDGI9"><img src="https://avatars.githubusercontent.com/u/24766085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EDGI9"><b>Edgar Dias</b></a><br><sub>&#64;EDGI9</sub></td>
+<td><a href="https://github.com/RuiRomano"><img src="https://avatars.githubusercontent.com/u/10808715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuiRomano"><b>Rui Romano</b></a><br><sub>&#64;RuiRomano</sub></td>
 <td align="right"><b>549</b></td>
-<td align="right">18</td>
+<td align="right">51</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/RuiRomano"><img src="https://avatars.githubusercontent.com/u/10808715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuiRomano"><b>Rui Romano</b></a><br><sub>&#64;RuiRomano</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">51</td>
+<td><a href="https://github.com/EDGI9"><img src="https://avatars.githubusercontent.com/u/24766085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EDGI9"><b>Edgar Dias</b></a><br><sub>&#64;EDGI9</sub></td>
+<td align="right"><b>549</b></td>
+<td align="right">18</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
@@ -1072,10 +1072,10 @@
 | 430 | [Christof Torres](https://github.com/christoftorres) <sub>&#64;christoftorres</sub> | **114** | 22 | <sub>Lisbon, Portugal</sub> |
 | 431 | [Felício](https://github.com/feliciofilipe) <sub>&#64;feliciofilipe</sub> | **114** | 6 | <sub>Braga, Portugal</sub> |
 | 432 | [Sérgio Santos](https://github.com/sdsantos) <sub>&#64;sdsantos</sub> | **114** | 6 | <sub>Coimbra, Portugal</sub> |
-| 433 | [Nuno Edgar Nunes Fernandes](https://github.com/nunofernandes-plight) <sub>&#64;nunofernandes-plight</sub> | **113** | 1,438 | <sub>Lisbon, Portugal</sub> |
-| 434 | [Malik Piara](https://github.com/malikpiara) <sub>&#64;malikpiara</sub> | **113** | 48 | <sub>Lisboa, Portugal</sub> |
-| 435 | [Oleksii Shtanko](https://github.com/ashtanko) <sub>&#64;ashtanko</sub> | **113** | 37 | <sub>Lisbon, Portugal</sub> |
-| 436 | [Maru](https://github.com/marugy99) <sub>&#64;marugy99</sub> | **113** | 21 | <sub>Portugal</sub> |
+| 433 | [Malik Piara](https://github.com/malikpiara) <sub>&#64;malikpiara</sub> | **113** | 48 | <sub>Lisboa, Portugal</sub> |
+| 434 | [Oleksii Shtanko](https://github.com/ashtanko) <sub>&#64;ashtanko</sub> | **113** | 37 | <sub>Lisbon, Portugal</sub> |
+| 435 | [Maru](https://github.com/marugy99) <sub>&#64;marugy99</sub> | **113** | 21 | <sub>Portugal</sub> |
+| 436 | [Nuno Edgar Nunes Fernandes](https://github.com/nunofernandes-plight) <sub>&#64;nunofernandes-plight</sub> | **112** | 1,438 | <sub>Lisbon, Portugal</sub> |
 | 437 | [João Duarte](https://github.com/jsvd) <sub>&#64;jsvd</sub> | **112** | 220 | <sub>Portugal</sub> |
 | 438 | [Joao Trindade](https://github.com/joninvski) <sub>&#64;joninvski</sub> | **112** | 150 | <sub>Portugal</sub> |
 | 439 | [Davi Garcia](https://github.com/davivcgarcia) <sub>&#64;davivcgarcia</sub> | **112** | 84 | <sub>Lisbon, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 323</sub> | <a href="../contributors/new-caledonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 137</sub></a> |
+| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 323</sub> | <a href="../contributors/new-caledonia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 139</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>323</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>323</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NC.json">JSON</a>
 
 </div>
 
@@ -770,8 +770,8 @@
 | 136 | [Stoyann VELTEN](https://github.com/Krysto-nc-dev) <sub>&#64;Krysto-nc-dev</sub> | **0** | 38 | <sub>Nouvelle-Calédonie</sub> |
 | 137 | [Jay](https://github.com/j-nz) <sub>&#64;j-nz</sub> | **0** | 35 | <sub>New Caledonia</sub> |
 | 138 | [Dominique Colas](https://github.com/domcolas) <sub>&#64;domcolas</sub> | **0** | 23 | <sub>New Caledonia</sub> |
-| 139 | [Julien PELOILLE](https://github.com/jpeloille) <sub>&#64;jpeloille</sub> | **0** | 14 | <sub>Nouméa - Nouvelle Calédonie</sub> |
-| 140 | [Lucas](https://github.com/Guerison) <sub>&#64;Guerison</sub> | **0** | 12 | <sub>New caledonia</sub> |
+| 139 | [Lucas](https://github.com/Guerison) <sub>&#64;Guerison</sub> | **0** | 12 | <sub>New caledonia</sub> |
+| 140 | [Julien PELOILLE](https://github.com/jpeloille) <sub>&#64;jpeloille</sub> | **0** | 12 | <sub>Nouméa - Nouvelle Calédonie</sub> |
 | 141 | [Kevin Trochon](https://github.com/kevintrochon) <sub>&#64;kevintrochon</sub> | **0** | 12 | <sub>Nouvelle Calédonie</sub> |
 | 142 | [Pascal Le Léannec](https://github.com/leleannec) <sub>&#64;leleannec</sub> | **0** | 12 | <sub>Nouméa, New Caledonia</sub> |
 | 143 | [Pj](https://github.com/pjtfr) <sub>&#64;pjtfr</sub> | **0** | 12 | <sub>New Caledonia</sub> |

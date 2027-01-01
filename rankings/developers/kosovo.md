@@ -542,38 +542,38 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/bashkimhashani"><img src="https://avatars.githubusercontent.com/u/149383216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashkimhashani"><b>Bashkim</b></a><br><sub>&#64;bashkimhashani</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">6</td>
-<td><sub>Kosovo/Kamenice</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/kreshnnikgashi"><img src="https://avatars.githubusercontent.com/u/45063811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kreshnnikgashi"><b>Kreshnik Gashi</b></a><br><sub>&#64;kreshnnikgashi</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/gzimh"><img src="https://avatars.githubusercontent.com/u/18744740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gzimh"><b>Gzim Helshani</b></a><br><sub>&#64;gzimh</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ArditBaloku"><img src="https://avatars.githubusercontent.com/u/43915132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArditBaloku"><b>Ardit Baloku</b></a><br><sub>&#64;ArditBaloku</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">23</td>
 <td><sub>Kosovo</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/taulantukmata"><img src="https://avatars.githubusercontent.com/u/8060143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taulantukmata"><b>Taulant Ukmata</b></a><br><sub>&#64;taulantukmata</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">7</td>
 <td><sub>Kosovo</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/bashkimhashani"><img src="https://avatars.githubusercontent.com/u/149383216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashkimhashani"><b>Bashkim</b></a><br><sub>&#64;bashkimhashani</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">6</td>
+<td><sub>Kosovo/Kamenice</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1008,7 +1008,7 @@
 | 366 | [Olti Berisha](https://github.com/oltiberisha) <sub>&#64;oltiberisha</sub> | **6** | 0 | <sub>Kosovo</sub> |
 | 367 | [Blend Shala](https://github.com/blendshalaa) <sub>&#64;blendshalaa</sub> | **5** | 66 | <sub>Kosovo</sub> |
 | 368 | [OltLatifi](https://github.com/OltLatifi) <sub>&#64;OltLatifi</sub> | **5** | 48 | <sub>Gjilan, Kosovë</sub> |
-| 369 | [Arianit Krasniqi](https://github.com/arianitk19) <sub>&#64;arianitk19</sub> | **5** | 46 | <sub>Gjakove,Kosovo</sub> |
+| 369 | [Arianit Krasniqi](https://github.com/arianitk19) <sub>&#64;arianitk19</sub> | **5** | 45 | <sub>Gjakove,Kosovo</sub> |
 | 370 | [Sofia](https://github.com/MaDGiiRL) <sub>&#64;MaDGiiRL</sub> | **5** | 32 | <sub>Prizren, Kosovo</sub> |
 | 371 | [MarigonaN](https://github.com/MarigonaN) <sub>&#64;MarigonaN</sub> | **5** | 28 | <sub>Prizren, Kosovo</sub> |
 | 372 | [Ergin K](https://github.com/ergini) <sub>&#64;ergini</sub> | **5** | 27 | <sub>Pristina, Kosovo</sub> |
@@ -1074,7 +1074,7 @@
 | 432 | [Nesar Havolli](https://github.com/Nessario) <sub>&#64;Nessario</sub> | **5** | 0 | <sub>Pristina, Kosovo</sub> |
 | 433 | [Nita Skenderi](https://github.com/nitaskenderi) <sub>&#64;nitaskenderi</sub> | **5** | 0 | <sub>Prishtina, Kosovo</sub> |
 | 434 | [i](https://github.com/zupersponge) <sub>&#64;zupersponge</sub> | **5** | 0 | <sub>Kosovo</sub> |
-| 435 | [Laurent Maxhuni](https://github.com/LaurentMaxhuni) <sub>&#64;LaurentMaxhuni</sub> | **4** | 47 | <sub>Vushtrri</sub> |
+| 435 | [Laurent Maxhuni](https://github.com/LaurentMaxhuni) <sub>&#64;LaurentMaxhuni</sub> | **4** | 46 | <sub>Vushtrri</sub> |
 | 436 | [Altin Sadiku](https://github.com/altinsadiku33) <sub>&#64;altinsadiku33</sub> | **4** | 39 | <sub>Prishtine, Kosovo</sub> |
 | 437 | [Albi Zeka](https://github.com/albizeka) <sub>&#64;albizeka</sub> | **4** | 33 | <sub>Republic of Kosovo</sub> |
 | 438 | [Valton Gara](https://github.com/valtonngara) <sub>&#64;valtonngara</sub> | **4** | 24 | <sub>Pristina, Kosovo</sub> |

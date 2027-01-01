@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/VocaDev"><img src="https://avatars.githubusercontent.com/u/185105992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VocaDev"><b>Gentian Voca</b></a><br><sub>&#64;VocaDev · 8 followers</sub></td>
-<td align="right"><b>1,844</b></td>
-<td align="right">1,323</td>
-<td align="right">249</td>
-<td align="right">29</td>
-<td align="right">228</td>
+<td align="right"><b>1,886</b></td>
+<td align="right">1,338</td>
+<td align="right">268</td>
+<td align="right">30</td>
+<td align="right">235</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/arianitk19"><img src="https://avatars.githubusercontent.com/u/187439039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arianitk19"><b>Arianit Krasniqi</b></a><br><sub>&#64;arianitk19 · 5 followers</sub></td>
-<td align="right"><b>1,593</b></td>
-<td align="right">1,542</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/LaurentMaxhuni"><img src="https://avatars.githubusercontent.com/u/152623037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaurentMaxhuni"><b>Laurent Maxhuni</b></a><br><sub>&#64;LaurentMaxhuni · 4 followers</sub></td>
 <td align="right"><b>1,569</b></td>
 <td align="right">1,446</td>
 <td align="right">82</td>
 <td align="right">4</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><a href="https://github.com/arianitk19"><img src="https://avatars.githubusercontent.com/u/187439039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arianitk19"><b>Arianit Krasniqi</b></a><br><sub>&#64;arianitk19 · 5 followers</sub></td>
+<td align="right"><b>1,519</b></td>
+<td align="right">1,469</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/bashkimhashani"><img src="https://avatars.githubusercontent.com/u/149383216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashkimhashani"><b>Bashkim</b></a><br><sub>&#64;bashkimhashani · 22 followers</sub></td>
+<td><a href="https://github.com/bashkimhashani"><img src="https://avatars.githubusercontent.com/u/149383216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashkimhashani"><b>Bashkim</b></a><br><sub>&#64;bashkimhashani · 21 followers</sub></td>
 <td align="right"><b>701</b></td>
 <td align="right">147</td>
 <td align="right">37</td>
@@ -1574,8 +1574,8 @@
 | 🥈 | [Vigan](https://github.com/vigani1) <sub>&#64;vigani1</sub> | **1,280** | #2 |
 | 🥉 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **418** | #11 |
 | 4 | [Vegim Çarkaxhija](https://github.com/vegimcarkaxhija) <sub>&#64;vegimcarkaxhija</sub> | **416** | #4 |
-| 5 | [Ilaz Gashi](https://github.com/iligashi) <sub>&#64;iligashi</sub> | **268** | #12 |
-| 6 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **249** | #3 |
+| 5 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **268** | #3 |
+| 6 | [Ilaz Gashi](https://github.com/iligashi) <sub>&#64;iligashi</sub> | **268** | #12 |
 | 7 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **200** | #10 |
 | 8 | [Endrit Bejta](https://github.com/endritbejta) <sub>&#64;endritbejta</sub> | **129** | #18 |
 | 9 | [Etrit Neziri](https://github.com/Etriti00) <sub>&#64;Etriti00</sub> | **121** | #26 |
@@ -1593,7 +1593,7 @@
 | 🥉 | [Etrit Neziri](https://github.com/Etriti00) <sub>&#64;Etriti00</sub> | **104** | #26 |
 | 4 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **49** | #59 |
 | 5 | [Bashkim](https://github.com/bashkimhashani) <sub>&#64;bashkimhashani</sub> | **33** | #16 |
-| 6 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **29** | #3 |
+| 6 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **30** | #3 |
 | 7 | [Meriton Pylla](https://github.com/MeritonPylla) <sub>&#64;MeritonPylla</sub> | **29** | #231 |
 | 8 | [Flutura Hyseni](https://github.com/fh-umib) <sub>&#64;fh-umib</sub> | **27** | #22 |
 | 9 | [DiellFazliu](https://github.com/DiellFazliu) <sub>&#64;DiellFazliu</sub> | **23** | #29 |
@@ -1607,7 +1607,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Bashkim](https://github.com/bashkimhashani) <sub>&#64;bashkimhashani</sub> | **479** | #16 |
-| 🥈 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **228** | #3 |
+| 🥈 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **235** | #3 |
 | 🥉 | [Gezim Basha](https://github.com/gezibash) <sub>&#64;gezibash</sub> | **152** | #11 |
 | 4 | [Defrim Hasani](https://github.com/defrimhasani) <sub>&#64;defrimhasani</sub> | **78** | #106 |
 | 5 | [DiellFazliu](https://github.com/DiellFazliu) <sub>&#64;DiellFazliu</sub> | **77** | #29 |

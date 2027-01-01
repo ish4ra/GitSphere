@@ -1533,7 +1533,7 @@
 | 875 | [Kristjan Rang](https://github.com/krisrang) <sub>&#64;krisrang</sub> | **14** | 53 | <sub>Estonia</sub> |
 | 876 | [Vitalii Lakusta](https://github.com/VitaliiLakusta) <sub>&#64;VitaliiLakusta</sub> | **14** | 49 | <sub>Estonia, Tallinn</sub> |
 | 877 | [Yaroslav Luzin](https://github.com/jardev) <sub>&#64;jardev</sub> | **14** | 48 | <sub>Estonia</sub> |
-| 878 | [Nurlan Kerimov](https://github.com/kerimoff) <sub>&#64;kerimoff</sub> | **14** | 45 | <sub>Tartu, Estonia</sub> |
+| 878 | [Nurlan Kerimov](https://github.com/kerimoff) <sub>&#64;kerimoff</sub> | **14** | 47 | <sub>Tartu, Estonia</sub> |
 | 879 | [Mik Seljamaa](https://github.com/Lytecyde) <sub>&#64;Lytecyde</sub> | **14** | 45 | <sub>Tallinn</sub> |
 | 880 | [Eldaniz Akbarzade](https://github.com/EldanizAkbar) <sub>&#64;EldanizAkbar</sub> | **14** | 43 | <sub>Estonia, Tartu</sub> |
 | 881 | [Jaroslav Judin](https://github.com/jaros) <sub>&#64;jaros</sub> | **14** | 43 | <sub>Tallinn</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

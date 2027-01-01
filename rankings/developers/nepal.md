@@ -787,13 +787,13 @@
 | 153 | [Babita](https://github.com/bobbykafle) <sub>&#64;bobbykafle</sub> | **115** | 13 | <sub>Nepal</sub> |
 | 154 | [Sushan Shakya](https://github.com/SushanShakya) <sub>&#64;SushanShakya</sub> | **114** | 232 | <sub>Patan, Nepal</sub> |
 | 155 | [Dipesh Acharya](https://github.com/isDipesh) <sub>&#64;isDipesh</sub> | **114** | 18 | <sub>Kathmandu, Nepal</sub> |
-| 156 | [Roshan kc](https://github.com/Roshankc682) <sub>&#64;Roshankc682</sub> | **113** | 73 | <sub>Nepal</sub> |
-| 157 | [Rajan Bhattarai](https://github.com/cdrrazan) <sub>&#64;cdrrazan</sub> | **113** | 45 | <sub>Nepal</sub> |
-| 158 | [Suzan Rana](https://github.com/suzan-rana) <sub>&#64;suzan-rana</sub> | **113** | 32 | <sub>Kathmandu, Nepal</sub> |
-| 159 | [Bibhuti Poudyal](https://github.com/bibhuticoder) <sub>&#64;bibhuticoder</sub> | **112** | 94 | <sub>Kathmandu</sub> |
+| 156 | [Bibhuti Poudyal](https://github.com/bibhuticoder) <sub>&#64;bibhuticoder</sub> | **113** | 94 | <sub>Kathmandu</sub> |
+| 157 | [Roshan kc](https://github.com/Roshankc682) <sub>&#64;Roshankc682</sub> | **113** | 73 | <sub>Nepal</sub> |
+| 158 | [Rajan Bhattarai](https://github.com/cdrrazan) <sub>&#64;cdrrazan</sub> | **113** | 45 | <sub>Nepal</sub> |
+| 159 | [Suzan Rana](https://github.com/suzan-rana) <sub>&#64;suzan-rana</sub> | **113** | 32 | <sub>Kathmandu, Nepal</sub> |
 | 160 | [Samarajya Shrestha](https://github.com/samarajyastha) <sub>&#64;samarajyastha</sub> | **112** | 26 | <sub>Itahari, Nepal</sub> |
-| 161 | [Saran Pariyar](https://github.com/Saran-pariyar) <sub>&#64;Saran-pariyar</sub> | **111** | 61 | <sub>Ilam,Nepal</sub> |
-| 162 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **111** | 9 | <sub>Nepal</sub> |
+| 161 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **112** | 9 | <sub>Nepal</sub> |
+| 162 | [Saran Pariyar](https://github.com/Saran-pariyar) <sub>&#64;Saran-pariyar</sub> | **111** | 61 | <sub>Ilam,Nepal</sub> |
 | 163 | [Gaurav Giri](https://github.com/thegauravgiri) <sub>&#64;thegauravgiri</sub> | **109** | 79 | <sub>Nepal</sub> |
 | 164 | [Madan Sapkota](https://github.com/remotemerge) <sub>&#64;remotemerge</sub> | **109** | 8 | <sub>Kathmandu, Nepal</sub> |
 | 165 | [Darshan Paudyal](https://github.com/Darshan808) <sub>&#64;Darshan808</sub> | **108** | 86 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

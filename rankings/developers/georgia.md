@@ -486,24 +486,24 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/georgegach"><img src="https://avatars.githubusercontent.com/u/5983539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegach"><b>Giorgi Gachechiladze</b></a><br><sub>&#64;georgegach</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">26</td>
+<td><sub>Tbilisi, Georgia</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/awarebayes"><img src="https://avatars.githubusercontent.com/u/42784580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarebayes"><b>Mikhail Scherbina</b></a><br><sub>&#64;awarebayes</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">134</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/alexandrius"><img src="https://avatars.githubusercontent.com/u/5978212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexandrius"><b>Alexander Pataridze</b></a><br><sub>&#64;alexandrius</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">61</td>
 <td><sub>Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/georgegach"><img src="https://avatars.githubusercontent.com/u/5983539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/georgegach"><b>Giorgi Gachechiladze</b></a><br><sub>&#64;georgegach</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">26</td>
-<td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,196 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 149 of 166 in round 2.
+- Organizations are excluded. 2,195 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 152 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

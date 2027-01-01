@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Crew-Awesome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crew-Awesome/Weekbox"><b>Crew-Awesome/Weekbox</b></a><br><sub>A Re-Imagined Original FNF Mod Launcher</sub></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/jaguilar992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaguilar992/31030---Desarrollo-Backend-"><b>jaguilar992/31030---Desarrollo-Backend-</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/EFZR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EFZR/nvim-configs"><b>EFZR/nvim-configs</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Gdiazdiaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gdiazdiaz/My-Budget"><b>Gdiazdiaz/My-Budget</b></a><br><sub>Budd-get is a user-friendly app for managing personal finances. Create custom categories and track transactions effortl…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/jorgeabrahan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorgeabrahan/me"><b>jorgeabrahan/me</b></a><br><sub>(Responsive) (localStorage) Microverse portfolio currently in development to show my projects and skills.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/josecastellanos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josecastellanos/TeoriadeBasedeDatosII_StorageManager"><b>josecastellanos/TeoriadeBasedeDatosII&#95;StorageManager</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/KevinADeras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevinADeras/CardCss"><b>KevinADeras/CardCss</b></a><br><sub>Create a presentation card to practice css skills.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/StarSheriff2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StarSheriff2/receipe-buddies"><b>StarSheriff2/receipe-buddies</b></a><br><sub>Recipe Buddies is a desktop-first responsive app for cooking enthusiasts, built with Rails, Bootstrap, Postgresql, and…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/StarSheriff2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StarSheriff2/Salsa-Bachata-Summit-2020"><b>StarSheriff2/Salsa-Bachata-Summit-2020</b></a><br><sub>I built a fully responsive website for a Salsa conference festival, using CSS flexbox, grids, SASS, and Bootstrap.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/jamthebest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jamthebest/Numeric-Methods"><b>jamthebest/Numeric-Methods</b></a><br><sub>Codigo fuente de los metodos numericos</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">12</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/desarrollo-web.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desarrollo-web/lambdanews"><b>desarrollo-web/lambdanews</b></a><br><sub>Solución al examen del primer parcial</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ideras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ideras/EasyASM"><b>ideras/EasyASM</b></a><br><sub>MIPS32 and x86 simulator for easy learning of assembler language</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/ShinyPrismApp"><b>dansiegel/ShinyPrismApp</b></a><br><sub>The demo app created on my live stream https://twitch.tv/dansiegel</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td>C#</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,28 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by C# (20 repositories)</summary>
+<summary><b>18 languages</b> — led by C# (21 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C# | 20 | ████████ | 1.1k | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
-| TypeScript | 13 | █████▎ | 1.6k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
-| Python | 11 | ████▍ | 345 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
-| No language detected | 9 | ███▋ | 191 | #18 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |
-| JavaScript | 9 | ███▋ | 158 | #17 <a href="https://github.com/Crew-Awesome/Weekbox">Crew-Awesome/Weekbox</a> |
-| HTML | 8 | ███▎ | 97 | #31 <a href="https://github.com/serpel/Opengradebook">serpel/Opengradebook</a> |
-| CSS | 6 | ██▍ | 1.1k | #1 <a href="https://github.com/Siumauricio/rippleui">Siumauricio/rippleui</a> |
-| Java | 6 | ██▍ | 69 | #28 <a href="https://github.com/DavidBrionesFF/TrastCMS">DavidBrionesFF/TrastCMS</a> |
-| C++ | 5 | ██ | 53 | #48 <a href="https://github.com/aeljandro2/esp32-psram-stl">aeljandro2/esp32-psram-stl</a> |
+| C# | 21 | ████████ | 1.1k | #4 <a href="https://github.com/dansiegel/Mobile.BuildTools">dansiegel/Mobile.BuildTools</a> |
+| TypeScript | 13 | █████ | 1.6k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
+| Python | 11 | ████▎ | 345 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
+| No language detected | 9 | ███▍ | 191 | #18 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |
+| JavaScript | 9 | ███▍ | 159 | #17 <a href="https://github.com/Crew-Awesome/Weekbox">Crew-Awesome/Weekbox</a> |
+| HTML | 7 | ██▋ | 89 | #31 <a href="https://github.com/serpel/Opengradebook">serpel/Opengradebook</a> |
+| CSS | 6 | ██▎ | 1.1k | #1 <a href="https://github.com/Siumauricio/rippleui">Siumauricio/rippleui</a> |
+| Java | 6 | ██▎ | 69 | #28 <a href="https://github.com/DavidBrionesFF/TrastCMS">DavidBrionesFF/TrastCMS</a> |
+| C++ | 5 | █▉ | 53 | #48 <a href="https://github.com/aeljandro2/esp32-psram-stl">aeljandro2/esp32-psram-stl</a> |
 | Go | 2 | ▊ | 37 | #30 <a href="https://github.com/disturb16/go_examples">disturb16/go&#95;examples</a> |
 | Kotlin | 2 | ▊ | 33 | #39 <a href="https://github.com/kosail/Aria">kosail/Aria</a> |
 | Solidity | 2 | ▊ | 23 | #53 <a href="https://github.com/Turupawn/EcrecoverInclusionProof">Turupawn/EcrecoverInclusionProof</a> |
-| Ruby | 2 | ▊ | 16 | #92 <a href="https://github.com/Gdiazdiaz/My-Budget">Gdiazdiaz/My-Budget</a> |
+| Ruby | 2 | ▊ | 16 | #91 <a href="https://github.com/Gdiazdiaz/My-Budget">Gdiazdiaz/My-Budget</a> |
 | Swift | 1 | ▍ | 15 | #44 <a href="https://github.com/estampworld/ios-toast-alerts">estampworld/ios-toast-alerts</a> |
 | PHP | 1 | ▍ | 9 | #76 <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP">obetancourthunicah/SimplePHPMvcOPP</a> |
-| Lua | 1 | ▍ | 8 | #91 <a href="https://github.com/EFZR/nvim-configs">EFZR/nvim-configs</a> |
+| Lua | 1 | ▍ | 8 | #90 <a href="https://github.com/EFZR/nvim-configs">EFZR/nvim-configs</a> |
 | Vue | 1 | ▍ | 8 | #87 <a href="https://github.com/ajomuch92/vue-tailwind-elements">ajomuch92/vue-tailwind-elements</a> |
-| C | 1 | ▍ | 7 | #100 <a href="https://github.com/ideras/EasyASM">ideras/EasyASM</a> |
+| C | 1 | ▍ | 7 | #99 <a href="https://github.com/ideras/EasyASM">ideras/EasyASM</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 7 stars; 149 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

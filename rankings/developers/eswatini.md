@@ -736,14 +736,14 @@
 | 102 | [Mlondie Lukhele](https://github.com/Mlondiem) <sub>&#64;Mlondiem</sub> | **1** | 6 | <sub>Manzini, Eswatini</sub> |
 | 103 | [sanele khumalo](https://github.com/Saneleros) <sub>&#64;Saneleros</sub> | **1** | 6 | <sub>eswatini</sub> |
 | 104 | [Mbulelo Mabusela](https://github.com/Gatsheni) <sub>&#64;Gatsheni</sub> | **1** | 5 | <sub>Manzini, Eswatini</sub> |
-| 105 | [Nduduzo Dlamini](https://github.com/NduduzoDlamini) <sub>&#64;NduduzoDlamini</sub> | **1** | 5 | <sub>Eswatini</sub> |
-| 106 | [playwords](https://github.com/playwords) <sub>&#64;playwords</sub> | **1** | 5 | <sub>Mbabane, Swaziland</sub> |
-| 107 | [Andy Lee](https://github.com/andrewmlee) <sub>&#64;andrewmlee</sub> | **1** | 4 | <sub>Mbabane, Eswatini</sub> |
-| 108 | [Lungelo Mthupha](https://github.com/LungeloMthupha) <sub>&#64;LungeloMthupha</sub> | **1** | 4 | <sub>Eswatini</sub> |
-| 109 | [Mr NeverUndermine](https://github.com/Thando-M448) <sub>&#64;Thando-M448</sub> | **1** | 4 | <sub>Eswatini, Manzini</sub> |
-| 110 | [Wanele-Dlamini](https://github.com/Wanele-Dlamini) <sub>&#64;Wanele-Dlamini</sub> | **1** | 4 | <sub>Eswatini</sub> |
-| 111 | [Mthunzi Dlamini](https://github.com/DignifiedAI) <sub>&#64;DignifiedAI</sub> | **1** | 3 | <sub>Matsapha, Eswatini</sub> |
-| 112 | [Lwazi Shabangu](https://github.com/LwaziShabangu1) <sub>&#64;LwaziShabangu1</sub> | **1** | 3 | <sub>Mbabane Eswatini</sub> |
+| 105 | [Lwazi Shabangu](https://github.com/LwaziShabangu1) <sub>&#64;LwaziShabangu1</sub> | **1** | 5 | <sub>Mbabane Eswatini</sub> |
+| 106 | [Nduduzo Dlamini](https://github.com/NduduzoDlamini) <sub>&#64;NduduzoDlamini</sub> | **1** | 5 | <sub>Eswatini</sub> |
+| 107 | [playwords](https://github.com/playwords) <sub>&#64;playwords</sub> | **1** | 5 | <sub>Mbabane, Swaziland</sub> |
+| 108 | [Andy Lee](https://github.com/andrewmlee) <sub>&#64;andrewmlee</sub> | **1** | 4 | <sub>Mbabane, Eswatini</sub> |
+| 109 | [Lungelo Mthupha](https://github.com/LungeloMthupha) <sub>&#64;LungeloMthupha</sub> | **1** | 4 | <sub>Eswatini</sub> |
+| 110 | [Mr NeverUndermine](https://github.com/Thando-M448) <sub>&#64;Thando-M448</sub> | **1** | 4 | <sub>Eswatini, Manzini</sub> |
+| 111 | [Wanele-Dlamini](https://github.com/Wanele-Dlamini) <sub>&#64;Wanele-Dlamini</sub> | **1** | 4 | <sub>Eswatini</sub> |
+| 112 | [Mthunzi Dlamini](https://github.com/DignifiedAI) <sub>&#64;DignifiedAI</sub> | **1** | 3 | <sub>Matsapha, Eswatini</sub> |
 | 113 | [Mcebisi&#95;Nkhosi](https://github.com/Mcebisi-mk) <sub>&#64;Mcebisi-mk</sub> | **1** | 3 | <sub>Eswatini</sub> |
 | 114 | [RFK Solutions](https://github.com/rfk-solutions) <sub>&#64;rfk-solutions</sub> | **1** | 3 | <sub>Eswatini, Manzini</sub> |
 | 115 | [Thokozani](https://github.com/ThokozaniDl) <sub>&#64;ThokozaniDl</sub> | **1** | 3 | <sub>Swaziland</sub> |

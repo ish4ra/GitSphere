@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/wkhayrattee"><img src="https://avatars.githubusercontent.com/u/7369626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wkhayrattee"><b>Wasseem Khayrattee</b></a><br><sub>&#64;wkhayrattee</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">17</td>
 <td><sub>Mauritius</sub></td>
 </tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/w1am"><img src="https://avatars.githubusercontent.com/u/33353798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/w1am"><b>William Chong</b></a><br><sub>&#64;w1am</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

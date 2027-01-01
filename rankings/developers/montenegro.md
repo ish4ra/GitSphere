@@ -815,7 +815,7 @@
 | 181 | [Ivan Abramov](https://github.com/iabrmv) <sub>&#64;iabrmv</sub> | **10** | 1 | <sub>Budva, Montenegro</sub> |
 | 182 | [gezimarapaj](https://github.com/gezimarapaj) <sub>&#64;gezimarapaj</sub> | **10** | 0 | <sub>Montenegro</sub> |
 | 183 | [infnetdanpro](https://github.com/infnetdanpro) <sub>&#64;infnetdanpro</sub> | **9** | 63 | <sub>Montenegro</sub> |
-| 184 | [Max Kayander](https://github.com/mkayander) <sub>&#64;mkayander</sub> | **9** | 61 | <sub>Budva, Montenegro</sub> |
+| 184 | [Max Kayander](https://github.com/mkayander) <sub>&#64;mkayander</sub> | **9** | 62 | <sub>Budva, Montenegro</sub> |
 | 185 | [Darko Vucetic](https://github.com/g1dra) <sub>&#64;g1dra</sub> | **9** | 42 | <sub>Montenegro, Podgorica</sub> |
 | 186 | [Luka Masulovic](https://github.com/Masulaa) <sub>&#64;Masulaa</sub> | **9** | 42 | <sub>Nikšić, Montenegro</sub> |
 | 187 | [Aleksandr Ivanov](https://github.com/Alexander35) <sub>&#64;Alexander35</sub> | **9** | 39 | <sub>Montenegro</sub> |
@@ -1291,9 +1291,9 @@
 | 641 | [Evgenii Mishechkin](https://github.com/Evgenii-Mishechkin) <sub>&#64;Evgenii-Mishechkin</sub> | **1** | 17 | <sub>Bar, Montenegro</sub> |
 | 642 | [Petr](https://github.com/PokarPetr) <sub>&#64;PokarPetr</sub> | **1** | 17 | <sub>Budva, Montenegro</sub> |
 | 643 | [Radosevic Dejan](https://github.com/radosevic-dr) <sub>&#64;radosevic-dr</sub> | **1** | 17 | <sub>Montenegro</sub> |
-| 644 | [Andrey Kapustin](https://github.com/progmult) <sub>&#64;progmult</sub> | **1** | 16 | <sub>Montenegro</sub> |
-| 645 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1** | 15 | <sub>Montenegro, Bar</sub> |
-| 646 | [Igor Culafic](https://github.com/IgorCulafic) <sub>&#64;IgorCulafic</sub> | **1** | 15 | <sub>Podgorica, Montenegro</sub> |
+| 644 | [Igor Culafic](https://github.com/IgorCulafic) <sub>&#64;IgorCulafic</sub> | **1** | 16 | <sub>Podgorica, Montenegro</sub> |
+| 645 | [Andrey Kapustin](https://github.com/progmult) <sub>&#64;progmult</sub> | **1** | 16 | <sub>Montenegro</sub> |
+| 646 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1** | 15 | <sub>Montenegro, Bar</sub> |
 | 647 | [Ksenia](https://github.com/kperv) <sub>&#64;kperv</sub> | **1** | 15 | <sub>Montenegro</sub> |
 | 648 | [Irina Oksenoid](https://github.com/IrinaOksenoid) <sub>&#64;IrinaOksenoid</sub> | **1** | 14 | <sub>Montenegro</sub> |
 | 649 | [Roman Nebel](https://github.com/roman-nebel) <sub>&#64;roman-nebel</sub> | **1** | 14 | <sub>Montenegro</sub> |

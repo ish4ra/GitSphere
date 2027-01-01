@@ -1601,61 +1601,61 @@
 | 943 | [Dennis Petro](https://github.com/dennisfrancis8) <sub>&#64;dennisfrancis8</sub> | **8** | 18 | <sub>Dar es Salaam,Tanzania</sub> |
 | 944 | [Gmbeke](https://github.com/gmbeke) <sub>&#64;gmbeke</sub> | **8** | 18 | <sub>Dar es salaam Tanzania</sub> |
 | 945 | [suleiman msaba](https://github.com/sulemsaba) <sub>&#64;sulemsaba</sub> | **8** | 18 | <sub>Dar es salaam</sub> |
-| 946 | [Victor Asel Kabugumila](https://github.com/aselvicta) <sub>&#64;aselvicta</sub> | **8** | 17 | <sub>Dar es Salaam, Tanzania</sub> |
-| 947 | [Mr salehe It professional](https://github.com/motikavibes86-web123) <sub>&#64;motikavibes86-web123</sub> | **8** | 17 | <sub>Tanzania</sub> |
-| 948 | [E r i c M w i j a g e](https://github.com/softwisepro) <sub>&#64;softwisepro</sub> | **8** | 17 | <sub>Tanzania</sub> |
-| 949 | [Felix Haule](https://github.com/felix202422) <sub>&#64;felix202422</sub> | **8** | 16 | <sub>Dar es salaam, Tanzania</sub> |
-| 950 | [Yussuf Mussa](https://github.com/yussufmussa) <sub>&#64;yussufmussa</sub> | **8** | 16 | <sub>Dar es salaam</sub> |
-| 951 | [Ebenezer Richard Masanja](https://github.com/Ebencode-x) <sub>&#64;Ebencode-x</sub> | **8** | 14 | <sub>Mbeya, TANZANIA</sub> |
-| 952 | [Eric Kweyunga](https://github.com/eric-creative) <sub>&#64;eric-creative</sub> | **8** | 14 | <sub>Dar es salaam, Tanzania</sub> |
-| 953 | [Stella Hangi](https://github.com/Hangi200) <sub>&#64;Hangi200</sub> | **8** | 14 | <sub>dar es salaam Tanzania</sub> |
-| 954 | [Remmy A.](https://github.com/amakrey) <sub>&#64;amakrey</sub> | **8** | 13 | <sub>Dar es salaam</sub> |
-| 955 | [alex gabriel malisa](https://github.com/magxTz) <sub>&#64;magxTz</sub> | **8** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
-| 956 | [hancyboe](https://github.com/hancy97) <sub>&#64;hancy97</sub> | **8** | 12 | <sub>Dar&#95;Es&#95;Salaam/Tanzania</sub> |
-| 957 | [j.a.m.e.s.l.o.m.a.h](https://github.com/JamesLoma) <sub>&#64;JamesLoma</sub> | **8** | 11 | <sub>Dar es saalam, Tanzania</sub> |
-| 958 | [juliuskanyama18](https://github.com/juliuskanyama18) <sub>&#64;juliuskanyama18</sub> | **8** | 11 | <sub>Dar es Salaam, Tanzania</sub> |
-| 959 | [Elias John](https://github.com/ellyjonny) <sub>&#64;ellyjonny</sub> | **8** | 10 | <sub>Dar-es-salaam</sub> |
-| 960 | [Habibu Godo](https://github.com/HabibuGodo) <sub>&#64;HabibuGodo</sub> | **8** | 10 | <sub>Dar es salaam, Tanzania</sub> |
-| 961 | [Rayman Moses](https://github.com/iamrayman89) <sub>&#64;iamrayman89</sub> | **8** | 10 | <sub>Dar es salaam ,Tanzania.</sub> |
-| 962 | [Haule](https://github.com/HauleTZ) <sub>&#64;HauleTZ</sub> | **8** | 9 | <sub>Tanzania</sub> |
-| 963 | [Longi Bigage](https://github.com/LongiBigage) <sub>&#64;LongiBigage</sub> | **8** | 9 | <sub>Dar es Salaam, Tanzania</sub> |
-| 964 | [Ratzinger Kaholwe](https://github.com/ratzinger-kaholwe) <sub>&#64;ratzinger-kaholwe</sub> | **8** | 9 | <sub>Dar es salaam,Tanzania</sub> |
-| 965 | [Walter](https://github.com/Waltertz) <sub>&#64;Waltertz</sub> | **8** | 9 | <sub>Dar es salaam</sub> |
-| 966 | [Caroline A Lewanga](https://github.com/clewanga) <sub>&#64;clewanga</sub> | **8** | 8 | <sub>Tanzania</sub> |
-| 967 | [Shedyz Cuthbert](https://github.com/sh3dyz) <sub>&#64;sh3dyz</sub> | **8** | 8 | <sub>Tanzania</sub> |
-| 968 | [Mehdi Sheriff](https://github.com/MehdiSheriff05) <sub>&#64;MehdiSheriff05</sub> | **8** | 7 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 969 | [CONIC BRAND](https://github.com/bunih) <sub>&#64;bunih</sub> | **8** | 5 | <sub>mbeya,Dar es salaam,Manyara TZ</sub> |
-| 970 | [Egno2](https://github.com/Egnoo2) <sub>&#64;Egnoo2</sub> | **8** | 5 | <sub>Iringa, Tanzania</sub> |
-| 971 | [Kevin Kiwango](https://github.com/iamkk11) <sub>&#64;iamkk11</sub> | **8** | 5 | <sub>Dar es Salaam</sub> |
-| 972 | [Iddy Hussein](https://github.com/IddySabaly) <sub>&#64;IddySabaly</sub> | **8** | 5 | <sub>Tanga, Tanzania</sub> |
-| 973 | [Inets Company Limited](https://github.com/inetscompany) <sub>&#64;inetscompany</sub> | **8** | 5 | <sub>Dar es salaam,Tanzania</sub> |
-| 974 | [Asya Haji](https://github.com/nasby18) <sub>&#64;nasby18</sub> | **8** | 5 | <sub>Tanzania</sub> |
-| 975 | [Paul Kayowa](https://github.com/PaulKayowa) <sub>&#64;PaulKayowa</sub> | **8** | 5 | <sub>Kawe,Dar es salaam</sub> |
-| 976 | [AMIRI SENGE](https://github.com/amirisn) <sub>&#64;amirisn</sub> | **8** | 4 | <sub>Dar es salaam Tanzania</sub> |
-| 977 | [Andre](https://github.com/andre1809-debug) <sub>&#64;andre1809-debug</sub> | **8** | 4 | <sub>Mwanza, Tanzania</sub> |
-| 978 | [Elvis Kusiluka](https://github.com/elvisernest) <sub>&#64;elvisernest</sub> | **8** | 4 | <sub>Dar es Salaam</sub> |
-| 979 | [Gratis Mtuy](https://github.com/MTuy-98) <sub>&#64;MTuy-98</sub> | **8** | 4 | <sub>Dar es salaam, Tanzania</sub> |
-| 980 | [elnyxvi](https://github.com/Nyx-new1) <sub>&#64;Nyx-new1</sub> | **8** | 4 | <sub>Dar es Salaam, Tanzania</sub> |
-| 981 | [Dinales Mdollo](https://github.com/whizz15) <sub>&#64;whizz15</sub> | **8** | 3 | <sub>Dar Es Salaam</sub> |
-| 982 | [Cadabra&#95;denk](https://github.com/CadabraDenk) <sub>&#64;CadabraDenk</sub> | **8** | 2 | <sub>Tanzania</sub> |
-| 983 | [Robert Kadikilo](https://github.com/DevRobertKadikilo) <sub>&#64;DevRobertKadikilo</sub> | **8** | 2 | <sub>Dar es Salaam, Tanzania</sub> |
-| 984 | [Gregory G. Machiwa](https://github.com/gregootz) <sub>&#64;gregootz</sub> | **8** | 2 | <sub>Dodoma, Tanzania --- Remote</sub> |
-| 985 | [Kondo Ramadhani Kondo](https://github.com/kingosr) <sub>&#64;kingosr</sub> | **8** | 2 | <sub>Dar es salaam ,Tanzania</sub> |
-| 986 | [Emmanuel Masese](https://github.com/masese) <sub>&#64;masese</sub> | **8** | 2 | <sub>Tanzania</sub> |
-| 987 | [Nelson Mboya](https://github.com/nelsonmby) <sub>&#64;nelsonmby</sub> | **8** | 2 | <sub>Dar es Salaam, Tanzania</sub> |
-| 988 | [Salum Mbise](https://github.com/programmermpemba) <sub>&#64;programmermpemba</sub> | **8** | 1 | <sub>Dar es salaam, Tanzania</sub> |
-| 989 | [Raymond Msungu](https://github.com/Msungujr) <sub>&#64;Msungujr</sub> | **8** | 0 | <sub>Tanzania</sub> |
-| 990 | [Paul Msegeya](https://github.com/pmtabe1) <sub>&#64;pmtabe1</sub> | **7** | 476 | <sub>Dar es Salaam Tanzania</sub> |
-| 991 | [Manu Massawe](https://github.com/Emat12) <sub>&#64;Emat12</sub> | **7** | 152 | <sub>Dodoma , Tanzania</sub> |
-| 992 | [Abou Yaziyd](https://github.com/AbuuYaziyd) <sub>&#64;AbuuYaziyd</sub> | **7** | 112 | <sub>Tanzania</sub> |
-| 993 | [joeljamestech](https://github.com/jokathanjoka) <sub>&#64;jokathanjoka</sub> | **7** | 92 | <sub>Tanzania</sub> |
-| 994 | [Vicent](https://github.com/nkutigwa) <sub>&#64;nkutigwa</sub> | **7** | 80 | <sub>Dar es salaam, Tanzania</sub> |
-| 995 | [Yusuph Kapilimka](https://github.com/UNTU1995) <sub>&#64;UNTU1995</sub> | **7** | 69 | <sub>Dar es salaam, Tanzania</sub> |
-| 996 | [frank john](https://github.com/frank2ny) <sub>&#64;frank2ny</sub> | **7** | 67 | <sub>Tanzania</sub> |
-| 997 | [Leonard Mpande](https://github.com/leompande) <sub>&#64;leompande</sub> | **7** | 53 | <sub>Dar es Salaam Tanzania</sub> |
-| 998 | [Pro DesignTZ](https://github.com/prodesigntz) <sub>&#64;prodesigntz</sub> | **7** | 51 | <sub>Arusha</sub> |
-| 999 | [Ismail Malik](https://github.com/vesmalek) <sub>&#64;vesmalek</sub> | **7** | 48 | <sub>Dar es Salaam, Tanzania</sub> |
-| 1000 | [Nadhir Mubarak Bahayan](https://github.com/realneo) <sub>&#64;realneo</sub> | **7** | 47 | <sub>Dar es salaam</sub> |
+| 946 | [E r i c M w i j a g e](https://github.com/softwisepro) <sub>&#64;softwisepro</sub> | **8** | 17 | <sub>Tanzania</sub> |
+| 947 | [Felix Haule](https://github.com/felix202422) <sub>&#64;felix202422</sub> | **8** | 16 | <sub>Dar es salaam, Tanzania</sub> |
+| 948 | [Yussuf Mussa](https://github.com/yussufmussa) <sub>&#64;yussufmussa</sub> | **8** | 16 | <sub>Dar es salaam</sub> |
+| 949 | [Ebenezer Richard Masanja](https://github.com/Ebencode-x) <sub>&#64;Ebencode-x</sub> | **8** | 14 | <sub>Mbeya, TANZANIA</sub> |
+| 950 | [Eric Kweyunga](https://github.com/eric-creative) <sub>&#64;eric-creative</sub> | **8** | 14 | <sub>Dar es salaam, Tanzania</sub> |
+| 951 | [Stella Hangi](https://github.com/Hangi200) <sub>&#64;Hangi200</sub> | **8** | 14 | <sub>dar es salaam Tanzania</sub> |
+| 952 | [Remmy A.](https://github.com/amakrey) <sub>&#64;amakrey</sub> | **8** | 13 | <sub>Dar es salaam</sub> |
+| 953 | [alex gabriel malisa](https://github.com/magxTz) <sub>&#64;magxTz</sub> | **8** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
+| 954 | [hancyboe](https://github.com/hancy97) <sub>&#64;hancy97</sub> | **8** | 12 | <sub>Dar&#95;Es&#95;Salaam/Tanzania</sub> |
+| 955 | [j.a.m.e.s.l.o.m.a.h](https://github.com/JamesLoma) <sub>&#64;JamesLoma</sub> | **8** | 11 | <sub>Dar es saalam, Tanzania</sub> |
+| 956 | [juliuskanyama18](https://github.com/juliuskanyama18) <sub>&#64;juliuskanyama18</sub> | **8** | 11 | <sub>Dar es Salaam, Tanzania</sub> |
+| 957 | [Elias John](https://github.com/ellyjonny) <sub>&#64;ellyjonny</sub> | **8** | 10 | <sub>Dar-es-salaam</sub> |
+| 958 | [Habibu Godo](https://github.com/HabibuGodo) <sub>&#64;HabibuGodo</sub> | **8** | 10 | <sub>Dar es salaam, Tanzania</sub> |
+| 959 | [Rayman Moses](https://github.com/iamrayman89) <sub>&#64;iamrayman89</sub> | **8** | 10 | <sub>Dar es salaam ,Tanzania.</sub> |
+| 960 | [Haule](https://github.com/HauleTZ) <sub>&#64;HauleTZ</sub> | **8** | 9 | <sub>Tanzania</sub> |
+| 961 | [Longi Bigage](https://github.com/LongiBigage) <sub>&#64;LongiBigage</sub> | **8** | 9 | <sub>Dar es Salaam, Tanzania</sub> |
+| 962 | [Ratzinger Kaholwe](https://github.com/ratzinger-kaholwe) <sub>&#64;ratzinger-kaholwe</sub> | **8** | 9 | <sub>Dar es salaam,Tanzania</sub> |
+| 963 | [Walter](https://github.com/Waltertz) <sub>&#64;Waltertz</sub> | **8** | 9 | <sub>Dar es salaam</sub> |
+| 964 | [Caroline A Lewanga](https://github.com/clewanga) <sub>&#64;clewanga</sub> | **8** | 8 | <sub>Tanzania</sub> |
+| 965 | [Shedyz Cuthbert](https://github.com/sh3dyz) <sub>&#64;sh3dyz</sub> | **8** | 8 | <sub>Tanzania</sub> |
+| 966 | [Mehdi Sheriff](https://github.com/MehdiSheriff05) <sub>&#64;MehdiSheriff05</sub> | **8** | 7 | <sub>Dar Es Salaam, Tanzania</sub> |
+| 967 | [CONIC BRAND](https://github.com/bunih) <sub>&#64;bunih</sub> | **8** | 5 | <sub>mbeya,Dar es salaam,Manyara TZ</sub> |
+| 968 | [Egno2](https://github.com/Egnoo2) <sub>&#64;Egnoo2</sub> | **8** | 5 | <sub>Iringa, Tanzania</sub> |
+| 969 | [Kevin Kiwango](https://github.com/iamkk11) <sub>&#64;iamkk11</sub> | **8** | 5 | <sub>Dar es Salaam</sub> |
+| 970 | [Iddy Hussein](https://github.com/IddySabaly) <sub>&#64;IddySabaly</sub> | **8** | 5 | <sub>Tanga, Tanzania</sub> |
+| 971 | [Inets Company Limited](https://github.com/inetscompany) <sub>&#64;inetscompany</sub> | **8** | 5 | <sub>Dar es salaam,Tanzania</sub> |
+| 972 | [Asya Haji](https://github.com/nasby18) <sub>&#64;nasby18</sub> | **8** | 5 | <sub>Tanzania</sub> |
+| 973 | [Paul Kayowa](https://github.com/PaulKayowa) <sub>&#64;PaulKayowa</sub> | **8** | 5 | <sub>Kawe,Dar es salaam</sub> |
+| 974 | [AMIRI SENGE](https://github.com/amirisn) <sub>&#64;amirisn</sub> | **8** | 4 | <sub>Dar es salaam Tanzania</sub> |
+| 975 | [Andre](https://github.com/andre1809-debug) <sub>&#64;andre1809-debug</sub> | **8** | 4 | <sub>Mwanza, Tanzania</sub> |
+| 976 | [Elvis Kusiluka](https://github.com/elvisernest) <sub>&#64;elvisernest</sub> | **8** | 4 | <sub>Dar es Salaam</sub> |
+| 977 | [Gratis Mtuy](https://github.com/MTuy-98) <sub>&#64;MTuy-98</sub> | **8** | 4 | <sub>Dar es salaam, Tanzania</sub> |
+| 978 | [elnyxvi](https://github.com/Nyx-new1) <sub>&#64;Nyx-new1</sub> | **8** | 4 | <sub>Dar es Salaam, Tanzania</sub> |
+| 979 | [Dinales Mdollo](https://github.com/whizz15) <sub>&#64;whizz15</sub> | **8** | 3 | <sub>Dar Es Salaam</sub> |
+| 980 | [Cadabra&#95;denk](https://github.com/CadabraDenk) <sub>&#64;CadabraDenk</sub> | **8** | 2 | <sub>Tanzania</sub> |
+| 981 | [Robert Kadikilo](https://github.com/DevRobertKadikilo) <sub>&#64;DevRobertKadikilo</sub> | **8** | 2 | <sub>Dar es Salaam, Tanzania</sub> |
+| 982 | [Gregory G. Machiwa](https://github.com/gregootz) <sub>&#64;gregootz</sub> | **8** | 2 | <sub>Dodoma, Tanzania --- Remote</sub> |
+| 983 | [Kondo Ramadhani Kondo](https://github.com/kingosr) <sub>&#64;kingosr</sub> | **8** | 2 | <sub>Dar es salaam ,Tanzania</sub> |
+| 984 | [Emmanuel Masese](https://github.com/masese) <sub>&#64;masese</sub> | **8** | 2 | <sub>Tanzania</sub> |
+| 985 | [Nelson Mboya](https://github.com/nelsonmby) <sub>&#64;nelsonmby</sub> | **8** | 2 | <sub>Dar es Salaam, Tanzania</sub> |
+| 986 | [Salum Mbise](https://github.com/programmermpemba) <sub>&#64;programmermpemba</sub> | **8** | 1 | <sub>Dar es salaam, Tanzania</sub> |
+| 987 | [Raymond Msungu](https://github.com/Msungujr) <sub>&#64;Msungujr</sub> | **8** | 0 | <sub>Tanzania</sub> |
+| 988 | [Paul Msegeya](https://github.com/pmtabe1) <sub>&#64;pmtabe1</sub> | **7** | 476 | <sub>Dar es Salaam Tanzania</sub> |
+| 989 | [Manu Massawe](https://github.com/Emat12) <sub>&#64;Emat12</sub> | **7** | 152 | <sub>Dodoma , Tanzania</sub> |
+| 990 | [Abou Yaziyd](https://github.com/AbuuYaziyd) <sub>&#64;AbuuYaziyd</sub> | **7** | 112 | <sub>Tanzania</sub> |
+| 991 | [joeljamestech](https://github.com/jokathanjoka) <sub>&#64;jokathanjoka</sub> | **7** | 92 | <sub>Tanzania</sub> |
+| 992 | [Vicent](https://github.com/nkutigwa) <sub>&#64;nkutigwa</sub> | **7** | 80 | <sub>Dar es salaam, Tanzania</sub> |
+| 993 | [Yusuph Kapilimka](https://github.com/UNTU1995) <sub>&#64;UNTU1995</sub> | **7** | 69 | <sub>Dar es salaam, Tanzania</sub> |
+| 994 | [frank john](https://github.com/frank2ny) <sub>&#64;frank2ny</sub> | **7** | 67 | <sub>Tanzania</sub> |
+| 995 | [Leonard Mpande](https://github.com/leompande) <sub>&#64;leompande</sub> | **7** | 53 | <sub>Dar es Salaam Tanzania</sub> |
+| 996 | [Pro DesignTZ](https://github.com/prodesigntz) <sub>&#64;prodesigntz</sub> | **7** | 51 | <sub>Arusha</sub> |
+| 997 | [Ismail Malik](https://github.com/vesmalek) <sub>&#64;vesmalek</sub> | **7** | 48 | <sub>Dar es Salaam, Tanzania</sub> |
+| 998 | [Nadhir Mubarak Bahayan](https://github.com/realneo) <sub>&#64;realneo</sub> | **7** | 47 | <sub>Dar es salaam</sub> |
+| 999 | [BlackCoder](https://github.com/twahir21) <sub>&#64;twahir21</sub> | **7** | 44 | <sub>Dar es Saalaam, Tanzania</sub> |
+| 1000 | [Andrea Msilu](https://github.com/andreamsilu) <sub>&#64;andreamsilu</sub> | **7** | 43 | <sub>Dar Es Salaam,Tanzania</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,344 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,342 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 119 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

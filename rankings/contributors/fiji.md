@@ -207,8 +207,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/micahamd"><img src="https://avatars.githubusercontent.com/u/76642328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micahamd"><b>Micah Amd</b></a><br><sub>&#64;micahamd · 1 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">146</td>
+<td align="right"><b>155</b></td>
+<td align="right">152</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

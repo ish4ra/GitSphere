@@ -1239,11 +1239,11 @@
 | 589 | [ak-git](https://github.com/ak-git) <sub>&#64;ak-git</sub> | **110** | 12 | <sub>Moscow</sub> |
 | 590 | [Alexander Rodikov](https://github.com/QuantumFluxx) <sub>&#64;QuantumFluxx</sub> | **110** | 12 | <sub>Краснодар</sub> |
 | 591 | [Mohamed Lamari](https://github.com/noiseworking) <sub>&#64;noiseworking</sub> | **110** | 11 | <sub>Moscow,Russia</sub> |
-| 592 | [Vitaly Vlasov](https://github.com/inxaoc) <sub>&#64;inxaoc</sub> | **110** | 10 | <sub>St.Petersburg</sub> |
-| 593 | [Movsar Lamro](https://github.com/lamovs) <sub>&#64;lamovs</sub> | **110** | 4 | <sub>Russia</sub> |
-| 594 | [Eugene Kozlov](https://github.com/abstractart) <sub>&#64;abstractart</sub> | **109** | 25 | <sub>Saint Petersburg, Russia</sub> |
-| 595 | [Yuliya Latysheva](https://github.com/AstreyaJulia) <sub>&#64;AstreyaJulia</sub> | **109** | 18 | <sub>Russia, Moscow</sub> |
-| 596 | [Dima Bukharin](https://github.com/Dimekadze) <sub>&#64;Dimekadze</sub> | **109** | 10 | <sub>Russia</sub> |
+| 592 | [Dima Bukharin](https://github.com/Dimekadze) <sub>&#64;Dimekadze</sub> | **110** | 10 | <sub>Russia</sub> |
+| 593 | [Vitaly Vlasov](https://github.com/inxaoc) <sub>&#64;inxaoc</sub> | **110** | 10 | <sub>St.Petersburg</sub> |
+| 594 | [Movsar Lamro](https://github.com/lamovs) <sub>&#64;lamovs</sub> | **110** | 4 | <sub>Russia</sub> |
+| 595 | [Eugene Kozlov](https://github.com/abstractart) <sub>&#64;abstractart</sub> | **109** | 25 | <sub>Saint Petersburg, Russia</sub> |
+| 596 | [Yuliya Latysheva](https://github.com/AstreyaJulia) <sub>&#64;AstreyaJulia</sub> | **109** | 18 | <sub>Russia, Moscow</sub> |
 | 597 | [Piter](https://github.com/Pit2203) <sub>&#64;Pit2203</sub> | **109** | 0 | <sub>Russia</sub> |
 | 598 | [YourNoze](https://github.com/baydim) <sub>&#64;baydim</sub> | **108** | 381 | <sub>Москва 🇷🇺</sub> |
 | 599 | [Stanislav Zhelnio](https://github.com/zhelnio) <sub>&#64;zhelnio</sub> | **108** | 39 | <sub>Russia, Moscow</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

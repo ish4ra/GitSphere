@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/DiMiTriFrog"><img src="https://avatars.githubusercontent.com/u/38754548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiMiTriFrog"><b>DiMiTriFrog</b></a><br><sub>&#64;DiMiTriFrog</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>

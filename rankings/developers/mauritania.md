@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/ahmedouvadel"><img src="https://avatars.githubusercontent.com/u/100805939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedouvadel"><b>Ahmedou Vadel</b></a><br><sub>&#64;ahmedouvadel</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>

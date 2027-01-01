@@ -98,7 +98,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 512 | <sub>alidi-hassani/IMEI-Tracker · ★ 17</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 507 | <sub>mkantem/tikzedt · ★ 26</sub> |
-| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 439 | <sub>turkbull/FutureClient-v3.1 · ★ 38</sub> |
+| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 441 | <sub>turkbull/FutureClient-v3.1 · ★ 40</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 94 | 341 | <sub>silkjs/tedis · ★ 146</sub> |
 | 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 295 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 281 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |

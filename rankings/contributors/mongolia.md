@@ -1048,11 +1048,11 @@
 | 212 | [BilguunTu](https://github.com/BilguunTu) <sub>&#64;BilguunTu</sub> | **81** | 39 | 10 | 13 | 19 |
 | 213 | [Help Edu](https://github.com/weavewebhq-hash) <sub>&#64;weavewebhq-hash</sub> | **79** | 73 | 1 | 0 | 0 |
 | 214 | [orshih](https://github.com/batorshih) <sub>&#64;batorshih</sub> | **79** | 38 | 41 | 0 | 0 |
-| 215 | [Х.Тэмүүжин](https://github.com/roriau0422) <sub>&#64;roriau0422</sub> | **78** | 73 | 1 | 0 | 0 |
-| 216 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **78** | 72 | 0 | 0 | 0 |
-| 217 | [Boro](https://github.com/borooboldkhuu) <sub>&#64;borooboldkhuu</sub> | **78** | 72 | 1 | 0 | 0 |
-| 218 | [Domma Bat](https://github.com/dommabat) <sub>&#64;dommabat</sub> | **77** | 74 | 0 | 0 | 0 |
-| 219 | [Erik the purifier](https://github.com/henraii) <sub>&#64;henraii</sub> | **77** | 56 | 17 | 0 | 0 |
+| 215 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **78** | 72 | 0 | 0 | 0 |
+| 216 | [Boro](https://github.com/borooboldkhuu) <sub>&#64;borooboldkhuu</sub> | **78** | 72 | 1 | 0 | 0 |
+| 217 | [Domma Bat](https://github.com/dommabat) <sub>&#64;dommabat</sub> | **77** | 74 | 0 | 0 | 0 |
+| 218 | [Erik the purifier](https://github.com/henraii) <sub>&#64;henraii</sub> | **77** | 56 | 17 | 0 | 0 |
+| 219 | [Х.Тэмүүжин](https://github.com/roriau0422) <sub>&#64;roriau0422</sub> | **76** | 71 | 1 | 0 | 0 |
 | 220 | [Munkh-Altai](https://github.com/munkh-altai) <sub>&#64;munkh-altai</sub> | **75** | 75 | 0 | 0 | 0 |
 | 221 | [Ch.Erdenedari](https://github.com/Daria61) <sub>&#64;Daria61</sub> | **75** | 62 | 3 | 0 | 4 |
 | 222 | [Ankhbayasgalan Davaadorj](https://github.com/anhbaysgalan1) <sub>&#64;anhbaysgalan1</sub> | **74** | 64 | 2 | 0 | 1 |
@@ -1762,7 +1762,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,399 of 1,611 discovered developers (212 awaiting measurement).
+- **Measured:** 1,402 of 1,611 discovered developers (209 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

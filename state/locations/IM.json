@@ -4,13 +4,13 @@
 "round": 2,
 "roundStartedAt": "2026-12-17T06:48:41.051Z",
 "terms": {"count":39,"fingerprint":"39:d98d554f"},
-"termIndex": 24,
+"termIndex": 27,
 "specIndex": 0,
 "active": null,
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T03:01:31.014Z","completedAt":"2026-12-17T06:48:41.051Z","terms":39,"unresolved":0}
 ],
-"stats": {"requests":162,"pages":162,"accounts":1997},
-"updatedAt": "2027-01-01T19:09:58.509Z"
+"stats": {"requests":168,"pages":168,"accounts":1997},
+"updatedAt": "2027-01-01T21:20:31.333Z"
 }

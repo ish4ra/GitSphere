@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/faustfizz"><img src="https://avatars.githubusercontent.com/u/39981884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faustfizz"><b>Youssouf Mbaé AS</b></a><br><sub>&#64;faustfizz · 6 followers</sub></td>
+<td><a href="https://github.com/faustfizz"><img src="https://avatars.githubusercontent.com/u/39981884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faustfizz"><b>Youssouf Mbaé AS</b></a><br><sub>&#64;faustfizz · 7 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

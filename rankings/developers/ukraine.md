@@ -1059,7 +1059,7 @@
 | 417 | [Serhii Yeremenko](https://github.com/SmartFinn) <sub>&#64;SmartFinn</sub> | **111** | 12 | <sub>Ukraine</sub> |
 | 418 | [SthephanShi](https://github.com/SthephanShinkufag) <sub>&#64;SthephanShinkufag</sub> | **111** | 3 | <sub>Ukraine</sub> |
 | 419 | [Dmytro Chumakov](https://github.com/dmytrochumakov) <sub>&#64;dmytrochumakov</sub> | **110** | 77 | <sub>Ukraine</sub> |
-| 420 | [Yurii Sychov](https://github.com/ysichov) <sub>&#64;ysichov</sub> | **110** | 55 | <sub>Kiev, Ukraine</sub> |
+| 420 | [Yurii Sychov](https://github.com/ysichov) <sub>&#64;ysichov</sub> | **110** | 56 | <sub>Kiev, Ukraine</sub> |
 | 421 | [Thing](https://github.com/Yedboy) <sub>&#64;Yedboy</sub> | **110** | 19 | <sub>Lypyny, Volyn Region</sub> |
 | 422 | [mux-mux](https://github.com/mux-mux) <sub>&#64;mux-mux</sub> | **110** | 14 | <sub>Lviv, Ukraine</sub> |
 | 423 | [Serhii Shyran](https://github.com/sshyran) <sub>&#64;sshyran</sub> | **109** | 6,121 | <sub>Ukraine</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

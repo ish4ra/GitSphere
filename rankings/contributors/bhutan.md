@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/jigmetnamgyal"><img src="https://avatars.githubusercontent.com/u/48254704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jigmetnamgyal"><b>Jigme Namgyal</b></a><br><sub>&#64;jigmetnamgyal · 43 followers</sub></td>
+<td><a href="https://github.com/jigmetnamgyal"><img src="https://avatars.githubusercontent.com/u/48254704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jigmetnamgyal"><b>Jigme Namgyal</b></a><br><sub>&#64;jigmetnamgyal · 42 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">109</td>
 <td align="right">40</td>

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/miguelgrinberg"><img src="https://avatars.githubusercontent.com/u/2715854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelgrinberg"><b>Miguel Grinberg</b></a><br><sub>&#64;miguelgrinberg</sub></td>
-<td align="right"><b>12,970</b></td>
+<td align="right"><b>12,969</b></td>
 <td align="right">206</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -1007,7 +1007,7 @@
 | 365 | [­Sollace](https://github.com/Sollace) <sub>&#64;Sollace</sub> | **112** | 46 | <sub>Ireland</sub> |
 | 366 | [Rohan Taneja](https://github.com/rohantaneja) <sub>&#64;rohantaneja</sub> | **112** | 23 | <sub>Dublin, IE</sub> |
 | 367 | [John McClean](https://github.com/johnmcclean) <sub>&#64;johnmcclean</sub> | **112** | 11 | <sub>Dublin</sub> |
-| 368 | [Andrew Jackson](https://github.com/AndrewLJackson) <sub>&#64;AndrewLJackson</sub> | **111** | 25 | <sub>Dublin, Ireland</sub> |
+| 368 | [Andrew Jackson](https://github.com/AndrewLJackson) <sub>&#64;AndrewLJackson</sub> | **110** | 25 | <sub>Dublin, Ireland</sub> |
 | 369 | [James McDermott](https://github.com/theycallmemac) <sub>&#64;theycallmemac</sub> | **110** | 25 | <sub>Dublin</sub> |
 | 370 | [Claudine Callaghan](https://github.com/claudinecallaghan) <sub>&#64;claudinecallaghan</sub> | **110** | 11 | <sub>Ireland</sub> |
 | 371 | [Bruno Alencar](https://github.com/BrunoAlencar) <sub>&#64;BrunoAlencar</sub> | **109** | 83 | <sub>Ireland</sub> |
@@ -1371,7 +1371,7 @@
 | 721 | [Katharine](https://github.com/katharinebeaumont) <sub>&#64;katharinebeaumont</sub> | **58** | 16 | <sub>Ireland</sub> |
 | 722 | [Thibaud Rohmer](https://github.com/thibaud-rohmer) <sub>&#64;thibaud-rohmer</sub> | **58** | 14 | <sub>Dublin</sub> |
 | 723 | [Laia Escote Visa](https://github.com/laiavisa) <sub>&#64;laiavisa</sub> | **58** | 0 | <sub>Remote, Ireland</sub> |
-| 724 | [Rafael Abreu](https://github.com/grillorafael) <sub>&#64;grillorafael</sub> | **57** | 75 | <sub>Dublin, Ireland</sub> |
+| 724 | [Rafael Abreu](https://github.com/grillorafael) <sub>&#64;grillorafael</sub> | **57** | 76 | <sub>Dublin, Ireland</sub> |
 | 725 | [Tharindu Prabhath Ranathunga](https://github.com/tharindupr) <sub>&#64;tharindupr</sub> | **57** | 63 | <sub>Cork, Ireland</sub> |
 | 726 | [Ultan Kearns](https://github.com/Ultan-Kearns) <sub>&#64;Ultan-Kearns</sub> | **57** | 62 | <sub>Ireland</sub> |
 | 727 | [Gyan Shukla](https://github.com/gyanbshukla) <sub>&#64;gyanbshukla</sub> | **57** | 59 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

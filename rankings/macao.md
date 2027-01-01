@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 594</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟢 595</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/ChickenD233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChickenD233/midikey-player"><b>ChickenD233/midikey-player</b></a><br><sub>Windows MIDI 转按键播放器。把 MIDI 文件转成键盘与鼠标输入，发送到前台窗口。内置卷帘编辑器、自定义键位方案、MIDI 设备实时演奏。</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">5</td>
 <td>C#</td>
 </tr>
@@ -740,7 +740,7 @@
 | HTML | 4 | █▍ | 1.8k | #5 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 328 | #26 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | Jupyter Notebook | 3 | █ | 289 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
-| C# | 3 | █ | 163 | #64 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
+| C# | 3 | █ | 164 | #64 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | C | 2 | ▊ | 4.0k | #2 <a href="https://github.com/Lienol/openwrt">Lienol/openwrt</a> |
 | Rust | 2 | ▊ | 860 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | Makefile | 1 | ▍ | 86 | #48 <a href="https://github.com/Lienol/openwrt-packages">Lienol/openwrt-packages</a> |

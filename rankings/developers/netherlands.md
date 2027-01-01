@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/mweststrate"><img src="https://avatars.githubusercontent.com/u/1820292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mweststrate"><b>Michel Weststrate</b></a><br><sub>&#64;mweststrate</sub></td>
-<td align="right"><b>3,194</b></td>
+<td align="right"><b>3,195</b></td>
 <td align="right">79</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1052,7 +1052,7 @@
 | 410 | [Remco Verhoef](https://github.com/nl5887) <sub>&#64;nl5887</sub> | **296** | 66 | <sub>Netherlands</sub> |
 | 411 | [Gabriel Weymouth](https://github.com/weymouth) <sub>&#64;weymouth</sub> | **296** | 29 | <sub>Delft, NL</sub> |
 | 412 | [Georgios Gousios](https://github.com/gousiosg) <sub>&#64;gousiosg</sub> | **295** | 36 | <sub>Delft, The Netherlands</sub> |
-| 413 | [Guido Zuidhof](https://github.com/gzuidhof) <sub>&#64;gzuidhof</sub> | **293** | 129 | <sub>The Netherlands</sub> |
+| 413 | [Guido Zuidhof](https://github.com/gzuidhof) <sub>&#64;gzuidhof</sub> | **294** | 129 | <sub>The Netherlands</sub> |
 | 414 | [Felienne Hermans](https://github.com/Felienne) <sub>&#64;Felienne</sub> | **293** | 40 | <sub>Netherlands</sub> |
 | 415 | [Martijn Walraven](https://github.com/martijnwalraven) <sub>&#64;martijnwalraven</sub> | **293** | 38 | <sub>Amsterdam, The Netherlands</sub> |
 | 416 | [Leon van den Beukel](https://github.com/leonvandenbeukel) <sub>&#64;leonvandenbeukel</sub> | **293** | 32 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

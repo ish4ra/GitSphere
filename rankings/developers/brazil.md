@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>119,348</b></td>
+<td align="right"><b>119,350</b></td>
 <td align="right">17</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,956</b></td>
+<td align="right"><b>23,959</b></td>
 <td align="right">226</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Fernanda-Kipper"><img src="https://avatars.githubusercontent.com/u/61896274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fernanda-Kipper"><b>Fernanda Kipper</b></a><br><sub>&#64;Fernanda-Kipper</sub></td>
-<td align="right"><b>9,150</b></td>
+<td align="right"><b>9,152</b></td>
 <td align="right">84</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/vaamonde"><img src="https://avatars.githubusercontent.com/u/21218780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vaamonde"><b>Robson Vaamonde</b></a><br><sub>&#64;vaamonde</sub></td>
-<td align="right"><b>3,814</b></td>
+<td align="right"><b>3,815</b></td>
 <td align="right">89</td>
 <td><sub>São Paulo/SP</sub></td>
 </tr>
@@ -1186,10 +1186,10 @@
 | 536 | [Daniel Farias](https://github.com/danieldsf) <sub>&#64;danieldsf</sub> | **604** | 6 | <sub>Parnaíba - PI - Brazil</sub> |
 | 537 | [Andre](https://github.com/andredelima92) <sub>&#64;andredelima92</sub> | **603** | 61 | <sub>Marilia - SP</sub> |
 | 538 | [Mauricio David](https://github.com/mbdavid) <sub>&#64;mbdavid</sub> | **603** | 25 | <sub>Porto Alegre / Brazil</sub> |
-| 539 | [Lara Azevedo](https://github.com/larazevedo) <sub>&#64;larazevedo</sub> | **603** | 1 | <sub>Brasil</sub> |
-| 540 | [Fernando Bevilacqua](https://github.com/Dovyski) <sub>&#64;Dovyski</sub> | **602** | 62 | <sub>Chapecó, Brazil</sub> |
-| 541 | [Carlos Renato Simões](https://github.com/carsimoes) <sub>&#64;carsimoes</sub> | **602** | 57 | <sub>Curitiba, Paraná</sub> |
-| 542 | [Leandro Ugioni](https://github.com/ugioni) <sub>&#64;ugioni</sub> | **602** | 9 | <sub>Brazil</sub> |
+| 539 | [Leandro Ugioni](https://github.com/ugioni) <sub>&#64;ugioni</sub> | **603** | 9 | <sub>Brazil</sub> |
+| 540 | [Lara Azevedo](https://github.com/larazevedo) <sub>&#64;larazevedo</sub> | **603** | 1 | <sub>Brasil</sub> |
+| 541 | [Fernando Bevilacqua](https://github.com/Dovyski) <sub>&#64;Dovyski</sub> | **602** | 62 | <sub>Chapecó, Brazil</sub> |
+| 542 | [Carlos Renato Simões](https://github.com/carsimoes) <sub>&#64;carsimoes</sub> | **602** | 57 | <sub>Curitiba, Paraná</sub> |
 | 543 | [Rodrigo Serradura](https://github.com/serradura) <sub>&#64;serradura</sub> | **601** | 63 | <sub>Brazil, São Paulo</sub> |
 | 544 | [Rafael Xavier de Souza](https://github.com/rxaviers) <sub>&#64;rxaviers</sub> | **600** | 135 | <sub>Sao Paulo, Brazil</sub> |
 | 545 | [Bernardo Augusto Godinho de Oliveira](https://github.com/BernardoGO) <sub>&#64;BernardoGO</sub> | **600** | 68 | <sub>Belo Horizonte - Brazil</sub> |

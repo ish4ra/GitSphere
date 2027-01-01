@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>650</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;158k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>650</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;160k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -45,38 +45,38 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Fooftilly"><img src="https://avatars.githubusercontent.com/u/46610174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fooftilly"><b>Nikola Perović</b></a><br><sub>&#64;Fooftilly · 12 followers</sub></td>
-<td align="right"><b>8,187</b></td>
-<td align="right">4,381</td>
-<td align="right">2,003</td>
-<td align="right">738</td>
-<td align="right">1,057</td>
+<td align="right"><b>9,395</b></td>
+<td align="right">4,607</td>
+<td align="right">2,235</td>
+<td align="right">826</td>
+<td align="right">1,719</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/LiGoldragon"><img src="https://avatars.githubusercontent.com/u/106389965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LiGoldragon"><b>Li Goldragon</b></a><br><sub>&#64;LiGoldragon · 12 followers</sub></td>
-<td align="right"><b>7,158</b></td>
-<td align="right">7,053</td>
-<td align="right">13</td>
+<td align="right"><b>7,795</b></td>
+<td align="right">7,693</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/sondreb"><img src="https://avatars.githubusercontent.com/u/309938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondreb"><b>SondreB</b></a><br><sub>&#64;sondreb · 145 followers</sub></td>
-<td align="right"><b>5,338</b></td>
-<td align="right">4,939</td>
-<td align="right">108</td>
-<td align="right">102</td>
-<td align="right">157</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/lacodda"><img src="https://avatars.githubusercontent.com/u/5345329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lacodda"><b>Kirill Lakhtachev</b></a><br><sub>&#64;lacodda · 3 followers</sub></td>
 <td align="right"><b>5,319</b></td>
 <td align="right">5,283</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/sondreb"><img src="https://avatars.githubusercontent.com/u/309938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sondreb"><b>SondreB</b></a><br><sub>&#64;sondreb · 145 followers</sub></td>
+<td align="right"><b>5,153</b></td>
+<td align="right">4,768</td>
+<td align="right">107</td>
+<td align="right">97</td>
+<td align="right">149</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -1511,7 +1511,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **4,085** | #2 |
-| 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **2,003** | #3 |
+| 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **2,235** | #3 |
 | 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **1,646** | #7 |
 | 4 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1,309** | #13 |
 | 5 | [SashaRX](https://github.com/SashaRX) <sub>&#64;SashaRX</sub> | **1,155** | #14 |
@@ -1528,12 +1528,12 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **738** | #3 |
+| 🥇 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **826** | #3 |
 | 🥈 | [Yurii Motov](https://github.com/YuriiMotov) <sub>&#64;YuriiMotov</sub> | **238** | #23 |
 | 🥉 | [Gennadij Ivanov](https://github.com/ivanov-gv) <sub>&#64;ivanov-gv</sub> | **216** | #35 |
 | 4 | [Andrei Yankovich](https://github.com/EndrII) <sub>&#64;EndrII</sub> | **215** | #27 |
 | 5 | [Anna Novikova](https://github.com/anovik) <sub>&#64;anovik</sub> | **194** | #59 |
-| 6 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **102** | #5 |
+| 6 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **97** | #6 |
 | 7 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **94** | #2 |
 | 8 | [Vadim Laletin](https://github.com/ruscoder) <sub>&#64;ruscoder</sub> | **87** | #39 |
 | 9 | [Yurii Pasternak](https://github.com/yurii-ssv) <sub>&#64;yurii-ssv</sub> | **83** | #122 |
@@ -1547,11 +1547,11 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **3,846** | #2 |
-| 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **1,057** | #3 |
+| 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **1,719** | #3 |
 | 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **920** | #7 |
 | 4 | [Константин Зивенко](https://github.com/KonstZiv) <sub>&#64;KonstZiv</sub> | **307** | #8 |
-| 5 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **157** | #5 |
-| 6 | [Vladimir Zhilin](https://github.com/vzhn) <sub>&#64;vzhn</sub> | **154** | #54 |
+| 5 | [Vladimir Zhilin](https://github.com/vzhn) <sub>&#64;vzhn</sub> | **154** | #54 |
+| 6 | [SondreB](https://github.com/sondreb) <sub>&#64;sondreb</sub> | **149** | #6 |
 | 7 | [Andrei Yankovich](https://github.com/EndrII) <sub>&#64;EndrII</sub> | **149** | #27 |
 | 8 | [Artem Timofeev](https://github.com/atimofeev) <sub>&#64;atimofeev</sub> | **120** | #21 |
 | 9 | [Gennadij Ivanov](https://github.com/ivanov-gv) <sub>&#64;ivanov-gv</sub> | **114** | #35 |

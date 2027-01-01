@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/softwarerero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/softwarerero/meteor-accounts-t9n"><b>softwarerero/meteor-accounts-t9n</b></a><br><sub>Translations for meteor account&#39;s error messages</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>CoffeeScript</td>
 </tr>
 <tr>

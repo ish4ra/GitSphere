@@ -1457,16 +1457,16 @@
 | 799 | [Arnold Rodríguez](https://github.com/ArMisae) <sub>&#64;ArMisae</sub> | **2** | 24 | <sub>Tegucigalpa / Honduras</sub> |
 | 800 | [homeless-coder](https://github.com/homeless-coder) <sub>&#64;homeless-coder</sub> | **2** | 24 | <sub>Honduras</sub> |
 | 801 | [Eduardo](https://github.com/ArceusHN) <sub>&#64;ArceusHN</sub> | **2** | 23 | <sub>Honduras</sub> |
-| 802 | [Eliezer Rivera](https://github.com/ElyDeveloper) <sub>&#64;ElyDeveloper</sub> | **2** | 23 | <sub>Tegucigalpa, Honduras</sub> |
-| 803 | [Josue Ariel Flores](https://github.com/Jafmatute) <sub>&#64;Jafmatute</sub> | **2** | 23 | <sub>Honduras, Tegucigalpa</sub> |
-| 804 | [Oscar Indalecio Garcia Flores](https://github.com/oscaritogf) <sub>&#64;oscaritogf</sub> | **2** | 23 | <sub>Tegucigalpa, Honduras</sub> |
-| 805 | [Josué Cruz](https://github.com/DANZ1214) <sub>&#64;DANZ1214</sub> | **2** | 22 | <sub>Honduras</sub> |
-| 806 | [Francis Villalobos](https://github.com/fvillalobos14) <sub>&#64;fvillalobos14</sub> | **2** | 22 | <sub>Honduras</sub> |
-| 807 | [Guillermo Hernandez](https://github.com/GJHR-6) <sub>&#64;GJHR-6</sub> | **2** | 22 | <sub>Honduras</sub> |
-| 808 | [Jury](https://github.com/jury1945) <sub>&#64;jury1945</sub> | **2** | 22 | <sub>Honduras</sub> |
-| 809 | [Luis Lainez](https://github.com/Luigy08) <sub>&#64;Luigy08</sub> | **2** | 22 | <sub>Honduras</sub> |
-| 810 | [Jose Ramos](https://github.com/oxxi) <sub>&#64;oxxi</sub> | **2** | 22 | <sub>Tegucigalpa, Honduras</sub> |
-| 811 | [Cesar Aaron](https://github.com/cesaraaron) <sub>&#64;cesaraaron</sub> | **2** | 21 | <sub>Honduras</sub> |
+| 802 | [Cesar Aaron](https://github.com/cesaraaron) <sub>&#64;cesaraaron</sub> | **2** | 23 | <sub>Honduras</sub> |
+| 803 | [Eliezer Rivera](https://github.com/ElyDeveloper) <sub>&#64;ElyDeveloper</sub> | **2** | 23 | <sub>Tegucigalpa, Honduras</sub> |
+| 804 | [Josue Ariel Flores](https://github.com/Jafmatute) <sub>&#64;Jafmatute</sub> | **2** | 23 | <sub>Honduras, Tegucigalpa</sub> |
+| 805 | [Oscar Indalecio Garcia Flores](https://github.com/oscaritogf) <sub>&#64;oscaritogf</sub> | **2** | 23 | <sub>Tegucigalpa, Honduras</sub> |
+| 806 | [Josué Cruz](https://github.com/DANZ1214) <sub>&#64;DANZ1214</sub> | **2** | 22 | <sub>Honduras</sub> |
+| 807 | [Francis Villalobos](https://github.com/fvillalobos14) <sub>&#64;fvillalobos14</sub> | **2** | 22 | <sub>Honduras</sub> |
+| 808 | [Guillermo Hernandez](https://github.com/GJHR-6) <sub>&#64;GJHR-6</sub> | **2** | 22 | <sub>Honduras</sub> |
+| 809 | [Jury](https://github.com/jury1945) <sub>&#64;jury1945</sub> | **2** | 22 | <sub>Honduras</sub> |
+| 810 | [Luis Lainez](https://github.com/Luigy08) <sub>&#64;Luigy08</sub> | **2** | 22 | <sub>Honduras</sub> |
+| 811 | [Jose Ramos](https://github.com/oxxi) <sub>&#64;oxxi</sub> | **2** | 22 | <sub>Tegucigalpa, Honduras</sub> |
 | 812 | [Gerardo Diaz Urraco](https://github.com/Diazgerard) <sub>&#64;Diazgerard</sub> | **2** | 20 | <sub>Tegucigalpa</sub> |
 | 813 | [Moises Martinez](https://github.com/moisesmartinez) <sub>&#64;moisesmartinez</sub> | **2** | 20 | <sub>Honduras</sub> |
 | 814 | [Alexander Suazo](https://github.com/Alexanderjms) <sub>&#64;Alexanderjms</sub> | **2** | 19 | <sub>Honduras</sub> |

@@ -948,7 +948,7 @@
 | 306 | [eddie.codes](https://github.com/Eddie265) <sub>&#64;Eddie265</sub> | **9** | 13 | <sub>Lilongwe</sub> |
 | 307 | [Gomezgani kaunda](https://github.com/Skandaking) <sub>&#64;Skandaking</sub> | **9** | 13 | <sub>Malawi,Lilongwe</sub> |
 | 308 | [Francis Eneya](https://github.com/EneyaFrancis) <sub>&#64;EneyaFrancis</sub> | **9** | 9 | <sub>Malawi</sub> |
-| 309 | [Noel Ng&#39;ona](https://github.com/noel-ngona) <sub>&#64;noel-ngona</sub> | **9** | 8 | <sub>Blantyre, Malawi</sub> |
+| 309 | [Noel Ng&#39;ona](https://github.com/noel-ngona) <sub>&#64;noel-ngona</sub> | **9** | 9 | <sub>Blantyre, Malawi</sub> |
 | 310 | [ColonelBlimp](https://github.com/ColonelBlimp) <sub>&#64;ColonelBlimp</sub> | **9** | 7 | <sub>Mzuzu, Malawi</sub> |
 | 311 | [Phillip Jake Sosola](https://github.com/jake90059) <sub>&#64;jake90059</sub> | **9** | 6 | <sub>Lilongwe Malawi</sub> |
 | 312 | [Black Kankhwangwa Kasema](https://github.com/kankhwangwa) <sub>&#64;kankhwangwa</sub> | **9** | 6 | <sub>Malawi, Lilongwe</sub> |

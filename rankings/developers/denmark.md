@@ -1336,14 +1336,14 @@
 | 686 | [Bjørn Rosell](https://github.com/rosell-dk) <sub>&#64;rosell-dk</sub> | **62** | 33 | <sub>Denmark</sub> |
 | 687 | [Carlo Meroni](https://github.com/0xFFCarlo) <sub>&#64;0xFFCarlo</sub> | **62** | 21 | <sub>Copenhagen, Denmark</sub> |
 | 688 | [Fan Yang](https://github.com/panday1995) <sub>&#64;panday1995</sub> | **62** | 13 | <sub>Denmark</sub> |
-| 689 | [Søren Theilgaard](https://github.com/Theile) <sub>&#64;Theile</sub> | **62** | 13 | <sub>Denmark</sub> |
-| 690 | [Martin Jul](https://github.com/mjul) <sub>&#64;mjul</sub> | **61** | 228 | <sub>Copenhagen, Denmark</sub> |
-| 691 | [Mötz Jensen](https://github.com/Splaxi) <sub>&#64;Splaxi</sub> | **61** | 112 | <sub>Denmark</sub> |
-| 692 | [Magnus Stubman](https://github.com/magnusstubman) <sub>&#64;magnusstubman</sub> | **61** | 73 | <sub>Copenhagen, Denmark</sub> |
-| 693 | [Kenn Jacobsen](https://github.com/kjac) <sub>&#64;kjac</sub> | **61** | 60 | <sub>Aarhus, Denmark</sub> |
-| 694 | [EP](https://github.com/piqoni) <sub>&#64;piqoni</sub> | **61** | 25 | <sub>Copenhagen</sub> |
-| 695 | [Mikkel Hansen](https://github.com/ThisDevDane) <sub>&#64;ThisDevDane</sub> | **61** | 23 | <sub>Denmark</sub> |
-| 696 | [StjerneIdioten](https://github.com/StjerneIdioten) <sub>&#64;StjerneIdioten</sub> | **61** | 13 | <sub>Denmark</sub> |
+| 689 | [StjerneIdioten](https://github.com/StjerneIdioten) <sub>&#64;StjerneIdioten</sub> | **62** | 13 | <sub>Denmark</sub> |
+| 690 | [Søren Theilgaard](https://github.com/Theile) <sub>&#64;Theile</sub> | **62** | 13 | <sub>Denmark</sub> |
+| 691 | [Martin Jul](https://github.com/mjul) <sub>&#64;mjul</sub> | **61** | 228 | <sub>Copenhagen, Denmark</sub> |
+| 692 | [Mötz Jensen](https://github.com/Splaxi) <sub>&#64;Splaxi</sub> | **61** | 112 | <sub>Denmark</sub> |
+| 693 | [Magnus Stubman](https://github.com/magnusstubman) <sub>&#64;magnusstubman</sub> | **61** | 73 | <sub>Copenhagen, Denmark</sub> |
+| 694 | [Kenn Jacobsen](https://github.com/kjac) <sub>&#64;kjac</sub> | **61** | 60 | <sub>Aarhus, Denmark</sub> |
+| 695 | [EP](https://github.com/piqoni) <sub>&#64;piqoni</sub> | **61** | 25 | <sub>Copenhagen</sub> |
+| 696 | [Mikkel Hansen](https://github.com/ThisDevDane) <sub>&#64;ThisDevDane</sub> | **61** | 23 | <sub>Denmark</sub> |
 | 697 | [Adrián Salgado](https://github.com/adriansalgadoa) <sub>&#64;adriansalgadoa</sub> | **61** | 12 | <sub>Copenhagen, Denmark</sub> |
 | 698 | [Jakob Wilm](https://github.com/jakobwilm) <sub>&#64;jakobwilm</sub> | **61** | 12 | <sub>Denmark</sub> |
 | 699 | [ujco](https://github.com/ujco) <sub>&#64;ujco</sub> | **61** | 6 | <sub>denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

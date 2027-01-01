@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:00:43.942Z",
 "terms": {"count":153,"fingerprint":"153:398facee"},
-"termIndex": 20,
-"specIndex": 1,
-"active": null,
+"termIndex": 23,
+"specIndex": 0,
+"active": {"term":"Budapest","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T21:19:41.673Z","stats":{"splits":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":594,"pages":517,"accounts":21067},
-"updatedAt": "2027-01-01T19:09:09.468Z"
+"stats": {"requests":600,"pages":522,"accounts":21093},
+"updatedAt": "2027-01-01T21:19:41.673Z"
 }

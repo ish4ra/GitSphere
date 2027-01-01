@@ -1079,9 +1079,9 @@
 | 243 | [JuanPabloGaviria](https://github.com/JuanPabloGaviria) <sub>&#64;JuanPabloGaviria</sub> | **70** | 57 | 9 | 0 | 0 |
 | 244 | [Víctor Abrego](https://github.com/Elb1to) <sub>&#64;Elb1to</sub> | **69** | 65 | 1 | 0 | 0 |
 | 245 | [Estéfani Torres](https://github.com/estefaniii) <sub>&#64;estefaniii</sub> | **69** | 65 | 1 | 0 | 0 |
-| 246 | [Irving Bennett](https://github.com/irvingbennett) <sub>&#64;irvingbennett</sub> | **69** | 57 | 0 | 0 | 1 |
-| 247 | [Carlos Pimentel](https://github.com/carlospiment) <sub>&#64;carlospiment</sub> | **68** | 64 | 0 | 0 | 0 |
-| 248 | [Alexis Rivas](https://github.com/jrivasromi) <sub>&#64;jrivasromi</sub> | **68** | 63 | 1 | 0 | 0 |
+| 246 | [Alexis Rivas](https://github.com/jrivasromi) <sub>&#64;jrivasromi</sub> | **69** | 64 | 1 | 0 | 0 |
+| 247 | [Irving Bennett](https://github.com/irvingbennett) <sub>&#64;irvingbennett</sub> | **69** | 57 | 0 | 0 | 1 |
+| 248 | [Carlos Pimentel](https://github.com/carlospiment) <sub>&#64;carlospiment</sub> | **68** | 64 | 0 | 0 | 0 |
 | 249 | [Jesus Castaneda](https://github.com/jcastaneda06) <sub>&#64;jcastaneda06</sub> | **67** | 63 | 0 | 0 | 0 |
 | 250 | [Manuel Otero](https://github.com/manuel1688) <sub>&#64;manuel1688</sub> | **67** | 61 | 0 | 0 | 0 |
 

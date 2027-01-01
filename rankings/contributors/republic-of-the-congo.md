@@ -575,15 +575,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Nianga-hussein"><img src="https://avatars.githubusercontent.com/u/200837714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nianga-hussein"><b>NIANGA Claude Hussein</b></a><br><sub>&#64;Nianga-hussein · 3 followers</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">129</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/nathanbangwa243"><img src="https://avatars.githubusercontent.com/u/33934115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanbangwa243"><b>NATHAN I.L. BANGWA</b></a><br><sub>&#64;nathanbangwa243 · 19 followers</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">120</td>
@@ -592,7 +583,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/shadow3312"><img src="https://avatars.githubusercontent.com/u/30819762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadow3312"><b>Shuruzer</b></a><br><sub>&#64;shadow3312 · 17 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">87</td>
@@ -601,7 +592,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/jenov-i"><img src="https://avatars.githubusercontent.com/u/265725318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jenov-i"><b>Jenovi Dandou</b></a><br><sub>&#64;jenov-i · 1 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">132</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Holsonmp"><img src="https://avatars.githubusercontent.com/u/26468636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Holsonmp"><b>Holson Mpangala</b></a><br><sub>&#64;Holsonmp · 9 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">130</td>
@@ -619,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/1blessoff"><img src="https://avatars.githubusercontent.com/u/200461928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1blessoff"><b>Christ Gloire Kouka</b></a><br><sub>&#64;1blessoff · 6 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">130</td>
@@ -628,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Arden-13"><img src="https://avatars.githubusercontent.com/u/189243768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arden-13"><b>Arden BAYENDA</b></a><br><sub>&#64;Arden-13 · 3 followers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">92</td>
@@ -637,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Athanaze"><img src="https://avatars.githubusercontent.com/u/29517376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Athanaze"><b>Sacha Liechti</b></a><br><sub>&#64;Athanaze · 10 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">125</td>
@@ -646,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/FranckNz05"><img src="https://avatars.githubusercontent.com/u/163849734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranckNz05"><b>Franck Nz</b></a><br><sub>&#64;FranckNz05 · 2 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">120</td>
@@ -655,10 +646,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Loutaladio"><img src="https://avatars.githubusercontent.com/u/131503573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Loutaladio"><b>LOUTALADIO Danick Arcel</b></a><br><sub>&#64;Loutaladio · 3 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">107</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/Nianga-hussein"><img src="https://avatars.githubusercontent.com/u/200837714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nianga-hussein"><b>NIANGA Claude Hussein</b></a><br><sub>&#64;Nianga-hussein · 3 followers</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">110</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1453,7 +1453,7 @@
 | 7 | [Flamme Du Ciel WASS](https://github.com/Flammeduciel) <sub>&#64;Flammeduciel</sub> | **28** | #16 |
 | 8 | [Chronoss](https://github.com/chronoss09) <sub>&#64;chronoss09</sub> | **26** | #46 |
 | 9 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **19** | #15 |
-| 10 | [Shuruzer](https://github.com/shadow3312) <sub>&#64;shadow3312</sub> | **18** | #64 |
+| 10 | [Shuruzer](https://github.com/shadow3312) <sub>&#64;shadow3312</sub> | **18** | #63 |
 
 </details>
 

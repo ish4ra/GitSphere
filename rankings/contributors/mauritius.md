@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/wyxos"><img src="https://avatars.githubusercontent.com/u/23614232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wyxos"><b>Wyxos</b></a><br><sub>&#64;wyxos · 3 followers</sub></td>
-<td align="right"><b>2,584</b></td>
-<td align="right">2,563</td>
+<td align="right"><b>2,488</b></td>
+<td align="right">2,467</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Redstoneinvente"><img src="https://avatars.githubusercontent.com/u/45894815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redstoneinvente"><b>Doshagyasing Gowardun</b></a><br><sub>&#64;Redstoneinvente · 8 followers</sub></td>
-<td align="right"><b>2,250</b></td>
-<td align="right">2,188</td>
+<td align="right"><b>2,231</b></td>
+<td align="right">2,169</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">2</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟢 851</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟢 850</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/Darrylwin"><img src="https://avatars.githubusercontent.com/u/152020049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrylwin"><b>Darryl-win LOGOSSOU</b></a><br><sub>&#64;Darrylwin</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
@@ -395,30 +395,30 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/clarkhawk"><img src="https://avatars.githubusercontent.com/u/208855188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkhawk"><b>Clark Hawk</b></a><br><sub>&#64;clarkhawk</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">55</td>
+<td><sub>Togo</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/amk-7"><img src="https://avatars.githubusercontent.com/u/85028048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amk-7"><b>Abdoul Malik KONDI</b></a><br><sub>&#64;amk-7</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">52</td>
 <td><sub>Lome, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/lamiye19"><img src="https://avatars.githubusercontent.com/u/68466424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamiye19"><b>Olaitan Semiat O.</b></a><br><sub>&#64;lamiye19</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
 <td><sub>Lomé - Togo</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/dadj11"><img src="https://avatars.githubusercontent.com/u/219432048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dadj11"><b>Lamanawa Godwin DADJA</b></a><br><sub>&#64;dadj11</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
-<td><sub>Togo</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/clarkhawk"><img src="https://avatars.githubusercontent.com/u/208855188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clarkhawk"><b>Clark Hawk</b></a><br><sub>&#64;clarkhawk</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">55</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
@@ -1112,8 +1112,8 @@
 | 470 | [Nancy Flora JOHNSON](https://github.com/NANCY995) <sub>&#64;NANCY995</sub> | **2** | 25 | <sub>Lomé</sub> |
 | 471 | [AET Technology](https://github.com/ALBAN3886) <sub>&#64;ALBAN3886</sub> | **2** | 23 | <sub>Togo</sub> |
 | 472 | [Fatiha toure](https://github.com/bahtoure) <sub>&#64;bahtoure</sub> | **2** | 20 | <sub>sokode-TOGO</sub> |
-| 473 | [Maxwell AHOUNDA](https://github.com/Oni-90) <sub>&#64;Oni-90</sub> | **2** | 20 | <sub>Lomé</sub> |
-| 474 | [Kossi Georges-Noé AHOMBO](https://github.com/georgesnoe) <sub>&#64;georgesnoe</sub> | **2** | 19 | <sub>Lomé, Togo</sub> |
+| 473 | [Kossi Georges-Noé AHOMBO](https://github.com/georgesnoe) <sub>&#64;georgesnoe</sub> | **2** | 20 | <sub>Lomé, Togo</sub> |
+| 474 | [Maxwell AHOUNDA](https://github.com/Oni-90) <sub>&#64;Oni-90</sub> | **2** | 20 | <sub>Lomé</sub> |
 | 475 | [Tedi KAKATSI](https://github.com/byteboy14) <sub>&#64;byteboy14</sub> | **2** | 18 | <sub>Togo</sub> |
 | 476 | [Kas-set](https://github.com/Kas-set) <sub>&#64;Kas-set</sub> | **2** | 18 | <sub>Lomé</sub> |
 | 477 | [Nazifou Maza-Esso KPELAFIA](https://github.com/kpelafia28) <sub>&#64;kpelafia28</sub> | **2** | 17 | <sub>lomé, Togo</sub> |
@@ -1670,7 +1670,7 @@
 | Lomé-Togo | 94 | ██▏ | #4 <a href="https://github.com/kpidiba">&#64;kpidiba</a> |
 | Lome | 56 | █▎ | #23 <a href="https://github.com/agnilondapakou">&#64;agnilondapakou</a> |
 | Lome-Togo | 42 | █ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |
-| Lomé - Togo | 42 | █ | #55 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
+| Lomé - Togo | 42 | █ | #56 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
 | Lomé Togo | 30 | ▊ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
 | Kara | 16 | ▍ | #75 <a href="https://github.com/henocn">&#64;henocn</a> |
 | Lome Togo | 14 | ▍ | #101 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |

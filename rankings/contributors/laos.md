@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd · 33 followers</sub></td>
+<td><a href="https://github.com/Dan16ssd"><img src="https://avatars.githubusercontent.com/u/91204027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dan16ssd"><b>Sinthanavanh Sinsamphanh</b></a><br><sub>&#64;Dan16ssd · 37 followers</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">405</td>
 <td align="right">4</td>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/SaiHtetWaiYan"><img src="https://avatars.githubusercontent.com/u/22374687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiHtetWaiYan"><b>Sai Htet Wai Yan</b></a><br><sub>&#64;SaiHtetWaiYan · 2 followers</sub></td>
+<td><a href="https://github.com/laodc"><img src="https://avatars.githubusercontent.com/u/16093837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laodc"><b>LaoDC</b></a><br><sub>&#64;laodc · 4 followers</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">13</td>
-<td align="right">1</td>
+<td align="right">9</td>
+<td align="right">4</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">10</td>
 </tr>
 </tbody>
 </table>
@@ -934,7 +934,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **26** | 9 | 4 | 0 | 10 |
+| 101 | [Sai Htet Wai Yan](https://github.com/SaiHtetWaiYan) <sub>&#64;SaiHtetWaiYan</sub> | **25** | 13 | 1 | 0 | 0 |
 | 102 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **24** | 23 | 0 | 0 | 0 |
 | 103 | [Siliphong Lathsavong](https://github.com/ramzt3) <sub>&#64;ramzt3</sub> | **24** | 22 | 0 | 0 | 0 |
 | 104 | [Bee](https://github.com/Bee777) <sub>&#64;Bee777</sub> | **24** | 21 | 0 | 0 | 2 |
@@ -1173,7 +1173,7 @@
 | 🥉 | [Doe](https://github.com/Doe-P) <sub>&#64;Doe-P</sub> | **19** | #74 |
 | 4 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **17** | #48 |
 | 5 | [Flora](https://github.com/FloraDelilah) <sub>&#64;FloraDelilah</sub> | **13** | #85 |
-| 6 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #101 |
+| 6 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #100 |
 | 7 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #10 |
 | 8 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **5** | #3 |
 | 9 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **5** | #163 |

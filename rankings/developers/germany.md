@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,643</b></td>
+<td align="right"><b>8,645</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
@@ -790,7 +790,7 @@
 | 156 | [Lukas](https://github.com/stephanes-dev) <sub>&#64;stephanes-dev</sub> | **1,470** | 60 | <sub>Berlin, Germany</sub> |
 | 157 | [Maciej Walkowiak](https://github.com/maciejwalkowiak) <sub>&#64;maciejwalkowiak</sub> | **1,466** | 148 | <sub>Berlin, Germany</sub> |
 | 158 | [Lukas Masuch](https://github.com/lukasmasuch) <sub>&#64;lukasmasuch</sub> | **1,462** | 75 | <sub>Berlin</sub> |
-| 159 | [Sebastian Thiel](https://github.com/Byron) <sub>&#64;Byron</sub> | **1,451** | 230 | <sub>Berlin</sub> |
+| 159 | [Sebastian Thiel](https://github.com/Byron) <sub>&#64;Byron</sub> | **1,450** | 230 | <sub>Berlin</sub> |
 | 160 | [Loran Yousef](https://github.com/loranYousef) <sub>&#64;loranYousef</sub> | **1,437** | 14 | <sub>Germany - Dortmund</sub> |
 | 161 | [Soledad Galli](https://github.com/solegalli) <sub>&#64;solegalli</sub> | **1,431** | 37 | <sub>Berlin, Germany</sub> |
 | 162 | [Rom](https://github.com/brillout) <sub>&#64;brillout</sub> | **1,416** | 402 | <sub>Germany, Munich</sub> |
@@ -933,8 +933,8 @@
 | 291 | [Dominik Bamberger](https://github.com/b4mboo) <sub>&#64;b4mboo</sub> | **915** | 35 | <sub>Bamberg, Germany</sub> |
 | 292 | [meh.](https://github.com/meh) <sub>&#64;meh</sub> | **914** | 387 | <sub>Berlin</sub> |
 | 293 | [Hasan Ramezani](https://github.com/hramezani) <sub>&#64;hramezani</sub> | **913** | 97 | <sub>Berlin</sub> |
-| 294 | [Haris Muneer ⚡️](https://github.com/harismuneer) <sub>&#64;harismuneer</sub> | **908** | 41 | <sub>Berlin, Germany</sub> |
-| 295 | [Ömer Berat Sezer](https://github.com/omerbsezer) <sub>&#64;omerbsezer</sub> | **908** | 33 | <sub>Germany</sub> |
+| 294 | [Ömer Berat Sezer](https://github.com/omerbsezer) <sub>&#64;omerbsezer</sub> | **909** | 33 | <sub>Germany</sub> |
+| 295 | [Haris Muneer ⚡️](https://github.com/harismuneer) <sub>&#64;harismuneer</sub> | **908** | 41 | <sub>Berlin, Germany</sub> |
 | 296 | [Ahmad-Othman Adi](https://github.com/OthmanAdi) <sub>&#64;OthmanAdi</sub> | **901** | 224 | <sub>Berlin</sub> |
 | 297 | [Jannis](https://github.com/derhuerst) <sub>&#64;derhuerst</sub> | **897** | 600 | <sub>Berlin</sub> |
 | 298 | [Marcel Hellkamp](https://github.com/defnull) <sub>&#64;defnull</sub> | **896** | 78 | <sub>Germany</sub> |

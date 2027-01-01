@@ -770,7 +770,7 @@
 | 136 | [Mladen Plavsic](https://github.com/mladenplavsic) <sub>&#64;mladenplavsic</sub> | **117** | 25 | <sub>Bačka Palanka</sub> |
 | 137 | [Ivan Stanimirovic](https://github.com/ivandev1026) <sub>&#64;ivandev1026</sub> | **116** | 3 | <sub>Arangelovac , SE Serbia</sub> |
 | 138 | [Aleksandar Nikolić](https://github.com/alexandair) <sub>&#64;alexandair</sub> | **115** | 162 | <sub>Novi Sad, Serbia</sub> |
-| 139 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **115** | 81 | <sub>Belgrade, Serbia</sub> |
+| 139 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **115** | 83 | <sub>Belgrade, Serbia</sub> |
 | 140 | [Aldina Avdić](https://github.com/AldinaA) <sub>&#64;AldinaA</sub> | **114** | 18 | <sub>Novi Pazar, Serbia</sub> |
 | 141 | [Djordje Nedic](https://github.com/DNedic) <sub>&#64;DNedic</sub> | **114** | 15 | <sub>Belgrade</sub> |
 | 142 | [Elvin Aslanov](https://github.com/rwp0) <sub>&#64;rwp0</sub> | **113** | 88 | <sub>Belgrade, Serbia</sub> |
@@ -846,7 +846,7 @@
 | 212 | [Nikola Marčetić](https://github.com/nmarcetic) <sub>&#64;nmarcetic</sub> | **82** | 19 | <sub>Novi Sad, Serbia, Europe</sub> |
 | 213 | [Haunted-Banshee](https://github.com/Haunted-Banshee) <sub>&#64;Haunted-Banshee</sub> | **81** | 144 | <sub>Serbia</sub> |
 | 214 | [Nikola Ristić](https://github.com/rista404) <sub>&#64;rista404</sub> | **81** | 71 | <sub>Belgrade, Serbia</sub> |
-| 215 | [Pavle Goloskoković](https://github.com/pavle-goloskokovic) <sub>&#64;pavle-goloskokovic</sub> | **81** | 47 | <sub>Belgrade, Serbia</sub> |
+| 215 | [Pavle Goloskoković](https://github.com/pavle-goloskokovic) <sub>&#64;pavle-goloskokovic</sub> | **81** | 48 | <sub>Belgrade, Serbia</sub> |
 | 216 | [Aleksandar Markovic](https://github.com/markovic-aleksandar) <sub>&#64;markovic-aleksandar</sub> | **81** | 18 | <sub>Kragujevac, Republic of Serbia</sub> |
 | 217 | [Kravchenko Igor](https://github.com/Gorniv) <sub>&#64;Gorniv</sub> | **80** | 109 | <sub>Serbia</sub> |
 | 218 | [Sebastian Novak](https://github.com/kernel-memory-dump) <sub>&#64;kernel-memory-dump</sub> | **80** | 63 | <sub>Serbia</sub> |
@@ -877,11 +877,11 @@
 | 243 | [Ivan Kalinin](https://github.com/Rexagon) <sub>&#64;Rexagon</sub> | **71** | 140 | <sub>Belgrade, Serbia</sub> |
 | 244 | [Mykhailo Faraponov](https://github.com/moredure) <sub>&#64;moredure</sub> | **71** | 133 | <sub>Belgrade, Serbia</sub> |
 | 245 | [Milan Tair](https://github.com/Milantex) <sub>&#64;Milantex</sub> | **71** | 13 | <sub>Serbia</sub> |
-| 246 | [Eduard Kazakov](https://github.com/eduard-kazakov) <sub>&#64;eduard-kazakov</sub> | **70** | 44 | <sub>Novi Sad, Serbia</sub> |
-| 247 | [Valery Krasnoselsky](https://github.com/vtr0n) <sub>&#64;vtr0n</sub> | **69** | 24 | <sub>Belgrage, Serbia</sub> |
-| 248 | [Zarko Stankovic](https://github.com/ManInTheBox) <sub>&#64;ManInTheBox</sub> | **69** | 21 | <sub>Belgrade, Serbia</sub> |
-| 249 | [Stefan Markovic](https://github.com/stefansjfw) <sub>&#64;stefansjfw</sub> | **69** | 17 | <sub>Belgrade, Serbia</sub> |
-| 250 | [Velimir Radlovački](https://github.com/radlovacki) <sub>&#64;radlovacki</sub> | **69** | 14 | <sub>Vrsac, Serbia</sub> |
+| 246 | [Ilia Vereshchagin](https://github.com/wwakabobik) <sub>&#64;wwakabobik</sub> | **70** | 47 | <sub>Serbia</sub> |
+| 247 | [Eduard Kazakov](https://github.com/eduard-kazakov) <sub>&#64;eduard-kazakov</sub> | **70** | 44 | <sub>Novi Sad, Serbia</sub> |
+| 248 | [Valery Krasnoselsky](https://github.com/vtr0n) <sub>&#64;vtr0n</sub> | **69** | 24 | <sub>Belgrage, Serbia</sub> |
+| 249 | [Zarko Stankovic](https://github.com/ManInTheBox) <sub>&#64;ManInTheBox</sub> | **69** | 21 | <sub>Belgrade, Serbia</sub> |
+| 250 | [Stefan Markovic](https://github.com/stefansjfw) <sub>&#64;stefansjfw</sub> | **69** | 17 | <sub>Belgrade, Serbia</sub> |
 
 </details>
 
@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Ilia Vereshchagin](https://github.com/wwakabobik) <sub>&#64;wwakabobik</sub> | **68** | 47 | <sub>Serbia</sub> |
+| 251 | [Velimir Radlovački](https://github.com/radlovacki) <sub>&#64;radlovacki</sub> | **69** | 14 | <sub>Vrsac, Serbia</sub> |
 | 252 | [Miša Stefanović](https://github.com/MikMik1011) <sub>&#64;MikMik1011</sub> | **68** | 40 | <sub>Novi Sad, Serbia</sub> |
 | 253 | [Marko Sanković](https://github.com/markosankovic) <sub>&#64;markosankovic</sub> | **68** | 37 | <sub>Belgrade, Serbia</sub> |
 | 254 | [Mirko Mimić](https://github.com/mirkomimic) <sub>&#64;mirkomimic</sub> | **68** | 35 | <sub>Belgrade, Serbia</sub> |

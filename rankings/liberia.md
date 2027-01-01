@@ -237,7 +237,7 @@
 <td><img src="https://github.com/1989shack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1989shack/1989shack.com"><b>1989shack/1989shack.com</b></a><br><sub>Web Hosting, Domains Registrars, DNS Records with WHOIS Protection and IP Servers addresses</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
-<td>PHP</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 23 | ████████ | 39 | #18 <a href="https://github.com/mdsomah/nir-statistic-webapp">mdsomah/nir-statistic-webapp</a> |
 | No language detected | 17 | █████▉ | 145 | #3 <a href="https://github.com/RobertWeijie/IS-KnowledgeBase">RobertWeijie/IS-KnowledgeBase</a> |
-| HTML | 11 | ███▉ | 20 | #26 <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger">Kwagei/week-1-portfolio-website-Mark199…</a> |
-| PHP | 9 | ███▏ | 59 | #12 <a href="https://github.com/fhteam/laravel-amqp">fhteam/laravel-amqp</a> |
+| HTML | 12 | ████▏ | 22 | #26 <a href="https://github.com/Kwagei/week-1-portfolio-website-Mark1993Monger">Kwagei/week-1-portfolio-website-Mark199…</a> |
 | Python | 8 | ██▊ | 1.0k | #1 <a href="https://github.com/JimmyLiang-lzm/biliDownloader_GUI">JimmyLiang-lzm/biliDownloader&#95;GUI</a> |
+| PHP | 8 | ██▊ | 57 | #12 <a href="https://github.com/fhteam/laravel-amqp">fhteam/laravel-amqp</a> |
 | TypeScript | 7 | ██▍ | 15 | #19 <a href="https://github.com/RA9/tan-compose">RA9/tan-compose</a> |
 | Shell | 4 | █▍ | 114 | #4 <a href="https://github.com/ryanmsartor/RGXX-Custom-MinUI-Paks">ryanmsartor/RGXX-Custom-MinUI-Paks</a> |
 | Ruby | 3 | █ | 922 | #2 <a href="https://github.com/livingstyleguide/livingstyleguide">livingstyleguide/livingstyleguide</a> |

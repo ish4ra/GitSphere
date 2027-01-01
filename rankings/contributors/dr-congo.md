@@ -1016,24 +1016,24 @@
 | 180 | [Ir. THEODORE MUNANGA](https://github.com/theodoremunanga) <sub>&#64;theodoremunanga</sub> | **176** | 173 | 0 | 0 | 0 |
 | 181 | [Allegria kinzola](https://github.com/allegriakinzola) <sub>&#64;allegriakinzola</sub> | **174** | 155 | 0 | 0 | 0 |
 | 182 | [Tom Taylor](https://github.com/tomtaylor-kbg) <sub>&#64;tomtaylor-kbg</sub> | **173** | 171 | 0 | 0 | 0 |
-| 183 | [MrAlainZoura](https://github.com/MrAlainZoura) <sub>&#64;MrAlainZoura</sub> | **172** | 123 | 38 | 0 | 0 |
-| 184 | [Victor Kadiata](https://github.com/vick25) <sub>&#64;vick25</sub> | **168** | 158 | 2 | 0 | 1 |
-| 185 | [JorkaDev](https://github.com/Jordan-Skj) <sub>&#64;Jordan-Skj</sub> | **168** | 150 | 1 | 0 | 0 |
-| 186 | [Kasanga Kisamu Sem](https://github.com/semkasanga) <sub>&#64;semkasanga</sub> | **166** | 91 | 36 | 2 | 27 |
-| 187 | [LaGrace Lehuni](https://github.com/llehunix) <sub>&#64;llehunix</sub> | **165** | 154 | 4 | 0 | 0 |
-| 188 | [ghennysoft](https://github.com/ghennysoft) <sub>&#64;ghennysoft</sub> | **164** | 155 | 0 | 0 | 0 |
-| 189 | [Tresor kaseka](https://github.com/Tresorkaseka) <sub>&#64;Tresorkaseka</sub> | **163** | 117 | 12 | 11 | 5 |
-| 190 | [Majoie MIJI](https://github.com/MJMyjoy) <sub>&#64;MJMyjoy</sub> | **162** | 153 | 0 | 0 | 0 |
-| 191 | [KABU DIA NZAMBI DON](https://github.com/Don-kabu) <sub>&#64;Don-kabu</sub> | **160** | 150 | 1 | 0 | 0 |
-| 192 | [Daniel Damba](https://github.com/danieldamba) <sub>&#64;danieldamba</sub> | **158** | 128 | 0 | 0 | 0 |
-| 193 | [Rodrigue Basekunani](https://github.com/M3taroid) <sub>&#64;M3taroid</sub> | **156** | 149 | 7 | 0 | 0 |
-| 194 | [Kams](https://github.com/benikams03) <sub>&#64;benikams03</sub> | **155** | 122 | 24 | 0 | 0 |
-| 195 | [jephbesaus](https://github.com/jephbesaus) <sub>&#64;jephbesaus</sub> | **154** | 138 | 0 | 0 | 0 |
-| 196 | [Chadrack Ngunza](https://github.com/Schandroid243) <sub>&#64;Schandroid243</sub> | **154** | 95 | 51 | 1 | 1 |
-| 197 | [Ely Kik](https://github.com/ElyxKik) <sub>&#64;ElyxKik</sub> | **152** | 139 | 0 | 0 | 0 |
-| 198 | [israel mavu](https://github.com/Mavuisra) <sub>&#64;Mavuisra</sub> | **151** | 130 | 1 | 0 | 1 |
-| 199 | [Zgenius coders](https://github.com/zgeniuscoders) <sub>&#64;zgeniuscoders</sub> | **151** | 112 | 3 | 0 | 0 |
-| 200 | [Jonathan Mudiambat](https://github.com/Mudiambat13) <sub>&#64;Mudiambat13</sub> | **150** | 118 | 3 | 0 | 2 |
+| 183 | [Victor Kadiata](https://github.com/vick25) <sub>&#64;vick25</sub> | **168** | 158 | 2 | 0 | 1 |
+| 184 | [JorkaDev](https://github.com/Jordan-Skj) <sub>&#64;Jordan-Skj</sub> | **168** | 150 | 1 | 0 | 0 |
+| 185 | [Kasanga Kisamu Sem](https://github.com/semkasanga) <sub>&#64;semkasanga</sub> | **166** | 91 | 36 | 2 | 27 |
+| 186 | [LaGrace Lehuni](https://github.com/llehunix) <sub>&#64;llehunix</sub> | **165** | 154 | 4 | 0 | 0 |
+| 187 | [ghennysoft](https://github.com/ghennysoft) <sub>&#64;ghennysoft</sub> | **164** | 155 | 0 | 0 | 0 |
+| 188 | [Tresor kaseka](https://github.com/Tresorkaseka) <sub>&#64;Tresorkaseka</sub> | **163** | 117 | 12 | 11 | 5 |
+| 189 | [Majoie MIJI](https://github.com/MJMyjoy) <sub>&#64;MJMyjoy</sub> | **162** | 153 | 0 | 0 | 0 |
+| 190 | [KABU DIA NZAMBI DON](https://github.com/Don-kabu) <sub>&#64;Don-kabu</sub> | **160** | 150 | 1 | 0 | 0 |
+| 191 | [Daniel Damba](https://github.com/danieldamba) <sub>&#64;danieldamba</sub> | **158** | 128 | 0 | 0 | 0 |
+| 192 | [Rodrigue Basekunani](https://github.com/M3taroid) <sub>&#64;M3taroid</sub> | **156** | 149 | 7 | 0 | 0 |
+| 193 | [Kams](https://github.com/benikams03) <sub>&#64;benikams03</sub> | **155** | 122 | 24 | 0 | 0 |
+| 194 | [jephbesaus](https://github.com/jephbesaus) <sub>&#64;jephbesaus</sub> | **154** | 138 | 0 | 0 | 0 |
+| 195 | [Chadrack Ngunza](https://github.com/Schandroid243) <sub>&#64;Schandroid243</sub> | **154** | 95 | 51 | 1 | 1 |
+| 196 | [Ely Kik](https://github.com/ElyxKik) <sub>&#64;ElyxKik</sub> | **152** | 139 | 0 | 0 | 0 |
+| 197 | [israel mavu](https://github.com/Mavuisra) <sub>&#64;Mavuisra</sub> | **151** | 130 | 1 | 0 | 1 |
+| 198 | [Zgenius coders](https://github.com/zgeniuscoders) <sub>&#64;zgeniuscoders</sub> | **151** | 112 | 3 | 0 | 0 |
+| 199 | [Jonathan Mudiambat](https://github.com/Mudiambat13) <sub>&#64;Mudiambat13</sub> | **150** | 118 | 3 | 0 | 2 |
+| 200 | [MrAlainZoura](https://github.com/MrAlainZoura) <sub>&#64;MrAlainZoura</sub> | **150** | 104 | 35 | 0 | 0 |
 | 201 | [JOSUE BONDO](https://github.com/Josuebondo) <sub>&#64;Josuebondo</sub> | **147** | 110 | 27 | 0 | 1 |
 | 202 | [EMMANUEL KUBIHA - BARAKA](https://github.com/emmanuelkubiha) <sub>&#64;emmanuelkubiha</sub> | **146** | 138 | 0 | 0 | 0 |
 | 203 | [Guerth Manzala](https://github.com/Gptimus) <sub>&#64;Gptimus</sub> | **146** | 126 | 12 | 0 | 1 |
@@ -1130,24 +1130,24 @@
 | 286 | [Disidi](https://github.com/Joel-Lavia) <sub>&#64;Joel-Lavia</sub> | **91** | 73 | 9 | 0 | 1 |
 | 287 | [Roberto AHMAD](https://github.com/walikaletoworldrt-hue) <sub>&#64;walikaletoworldrt-hue</sub> | **89** | 86 | 0 | 0 | 0 |
 | 288 | [Jo Bless M](https://github.com/Jose-moyo) <sub>&#64;Jose-moyo</sub> | **89** | 67 | 1 | 0 | 2 |
-| 289 | [Michel Jules Kabinda](https://github.com/Ir-Michel-Dev) <sub>&#64;Ir-Michel-Dev</sub> | **88** | 83 | 0 | 0 | 0 |
-| 290 | [chapi123](https://github.com/chapi123) <sub>&#64;chapi123</sub> | **88** | 81 | 0 | 0 | 0 |
-| 291 | [Murhula Metre Lemoisson](https://github.com/lemoissonM) <sub>&#64;lemoissonM</sub> | **88** | 78 | 1 | 7 | 0 |
-| 292 | [Innocent PERO BUNGANDJI](https://github.com/innPero) <sub>&#64;innPero</sub> | **88** | 71 | 5 | 0 | 0 |
-| 293 | [J.Kamanda](https://github.com/JunKamanda) <sub>&#64;JunKamanda</sub> | **88** | 70 | 9 | 7 | 0 |
-| 294 | [Jacques Uwonda](https://github.com/JacquesUwonda) <sub>&#64;JacquesUwonda</sub> | **88** | 68 | 1 | 1 | 0 |
-| 295 | [Vamos Makonga](https://github.com/vamosmakonga) <sub>&#64;vamosmakonga</sub> | **87** | 80 | 0 | 0 | 0 |
-| 296 | [Masuku Henri](https://github.com/Henz2k1) <sub>&#64;Henz2k1</sub> | **87** | 72 | 8 | 0 | 0 |
-| 297 | [David Mwehu Munde](https://github.com/dave-mwehu) <sub>&#64;dave-mwehu</sub> | **87** | 67 | 12 | 0 | 0 |
-| 298 | [Polycarpe MAKOMBO](https://github.com/polymak) <sub>&#64;polymak</sub> | **86** | 80 | 0 | 0 | 0 |
-| 299 | [Junior Kambala](https://github.com/JuniorKambala) <sub>&#64;JuniorKambala</sub> | **85** | 80 | 0 | 0 | 1 |
-| 300 | [Josué Munganga](https://github.com/josumung999) <sub>&#64;josumung999</sub> | **84** | 77 | 4 | 0 | 0 |
-| 301 | [PierreJunior](https://github.com/PierreJunior) <sub>&#64;PierreJunior</sub> | **84** | 57 | 27 | 0 | 0 |
-| 302 | [Murdoch Kalonji](https://github.com/murdoch2439) <sub>&#64;murdoch2439</sub> | **83** | 81 | 0 | 0 | 0 |
-| 303 | [Norbert Le Geek](https://github.com/Bope142) <sub>&#64;Bope142</sub> | **83** | 69 | 1 | 0 | 0 |
-| 304 | [Joseph Itakala](https://github.com/Joe-Itax) <sub>&#64;Joe-Itax</sub> | **82** | 81 | 0 | 0 | 0 |
-| 305 | [BILADI RASHIDI LEVIEUX](https://github.com/biladirashidi907-ship-it) <sub>&#64;biladirashidi907-ship-it</sub> | **82** | 78 | 0 | 0 | 0 |
-| 306 | [guymadevpro](https://github.com/guylainboka) <sub>&#64;guylainboka</sub> | **82** | 59 | 0 | 0 | 0 |
+| 289 | [guymadevpro](https://github.com/guylainboka) <sub>&#64;guylainboka</sub> | **89** | 64 | 0 | 0 | 0 |
+| 290 | [Michel Jules Kabinda](https://github.com/Ir-Michel-Dev) <sub>&#64;Ir-Michel-Dev</sub> | **88** | 83 | 0 | 0 | 0 |
+| 291 | [chapi123](https://github.com/chapi123) <sub>&#64;chapi123</sub> | **88** | 81 | 0 | 0 | 0 |
+| 292 | [Murhula Metre Lemoisson](https://github.com/lemoissonM) <sub>&#64;lemoissonM</sub> | **88** | 78 | 1 | 7 | 0 |
+| 293 | [Innocent PERO BUNGANDJI](https://github.com/innPero) <sub>&#64;innPero</sub> | **88** | 71 | 5 | 0 | 0 |
+| 294 | [J.Kamanda](https://github.com/JunKamanda) <sub>&#64;JunKamanda</sub> | **88** | 70 | 9 | 7 | 0 |
+| 295 | [Jacques Uwonda](https://github.com/JacquesUwonda) <sub>&#64;JacquesUwonda</sub> | **88** | 68 | 1 | 1 | 0 |
+| 296 | [Vamos Makonga](https://github.com/vamosmakonga) <sub>&#64;vamosmakonga</sub> | **87** | 80 | 0 | 0 | 0 |
+| 297 | [Masuku Henri](https://github.com/Henz2k1) <sub>&#64;Henz2k1</sub> | **87** | 72 | 8 | 0 | 0 |
+| 298 | [David Mwehu Munde](https://github.com/dave-mwehu) <sub>&#64;dave-mwehu</sub> | **87** | 67 | 12 | 0 | 0 |
+| 299 | [Polycarpe MAKOMBO](https://github.com/polymak) <sub>&#64;polymak</sub> | **86** | 80 | 0 | 0 | 0 |
+| 300 | [Junior Kambala](https://github.com/JuniorKambala) <sub>&#64;JuniorKambala</sub> | **85** | 80 | 0 | 0 | 1 |
+| 301 | [Josué Munganga](https://github.com/josumung999) <sub>&#64;josumung999</sub> | **84** | 77 | 4 | 0 | 0 |
+| 302 | [PierreJunior](https://github.com/PierreJunior) <sub>&#64;PierreJunior</sub> | **84** | 57 | 27 | 0 | 0 |
+| 303 | [Murdoch Kalonji](https://github.com/murdoch2439) <sub>&#64;murdoch2439</sub> | **83** | 81 | 0 | 0 | 0 |
+| 304 | [Norbert Le Geek](https://github.com/Bope142) <sub>&#64;Bope142</sub> | **83** | 69 | 1 | 0 | 0 |
+| 305 | [Joseph Itakala](https://github.com/Joe-Itax) <sub>&#64;Joe-Itax</sub> | **82** | 81 | 0 | 0 | 0 |
+| 306 | [BILADI RASHIDI LEVIEUX](https://github.com/biladirashidi907-ship-it) <sub>&#64;biladirashidi907-ship-it</sub> | **82** | 78 | 0 | 0 | 0 |
 | 307 | [PadithCoding](https://github.com/Padith-code) <sub>&#64;Padith-code</sub> | **82** | 54 | 0 | 0 | 0 |
 | 308 | [didier&#95;kabelu](https://github.com/didikbl) <sub>&#64;didikbl</sub> | **82** | 32 | 0 | 0 | 43 |
 | 309 | [Mukendi Winner Gradi](https://github.com/Mukendi-Winner) <sub>&#64;Mukendi-Winner</sub> | **81** | 70 | 4 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,559 of 1,717 discovered developers (158 awaiting measurement).
+- **Measured:** 1,560 of 1,714 discovered developers (154 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulturman"><b>Arnaud Bakyono</b></a><br><sub>&#64;kulturman</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">81</td>
-<td><sub>Ouagadougou</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">78</td>
 <td><sub>Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulturman"><b>Arnaud Bakyono</b></a><br><sub>&#64;kulturman</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">81</td>
+<td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

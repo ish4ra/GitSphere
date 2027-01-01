@@ -5,7 +5,7 @@
 "country": {"code":"UA","name":"Ukraine","slug":"ukraine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":50,"candidates":2500,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":178,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":50,"candidates":2499,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":178,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE2MzU1NDg2","login":"dbunt1tled","name":"deni","url":"https://github.com/dbunt1tled","avatarUrl":"https://avatars.githubusercontent.com/u/16355486?s=80&v=4","followers":13242,"publicRepos":54,"location":"Kharkiv, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjI1Mzk1","login":"mourner","name":"Volodymyr Agafonkin","url":"https://github.com/mourner","avatarUrl":"https://avatars.githubusercontent.com/u/25395?s=80&v=4","followers":6324,"publicRepos":86,"location":"Kyiv, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -426,7 +426,7 @@
   {"rank":417,"id":"MDQ6VXNlcjgxOTE4Ng==","login":"SmartFinn","name":"Serhii Yeremenko","url":"https://github.com/SmartFinn","avatarUrl":"https://avatars.githubusercontent.com/u/819186?s=80&v=4","followers":111,"publicRepos":12,"location":"Ukraine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":418,"id":"MDQ6VXNlcjEwNTk4NzQ=","login":"SthephanShinkufag","name":"SthephanShi","url":"https://github.com/SthephanShinkufag","avatarUrl":"https://avatars.githubusercontent.com/u/1059874?s=80&v=4","followers":111,"publicRepos":3,"location":"Ukraine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":419,"id":"U_kgDOBhhSVQ","login":"dmytrochumakov","name":"Dmytro Chumakov","url":"https://github.com/dmytrochumakov","avatarUrl":"https://avatars.githubusercontent.com/u/102257237?s=80&v=4","followers":110,"publicRepos":77,"location":"Ukraine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
-  {"rank":420,"id":"MDQ6VXNlcjE4ODk4NTAy","login":"ysichov","name":"Yurii Sychov","url":"https://github.com/ysichov","avatarUrl":"https://avatars.githubusercontent.com/u/18898502?s=80&v=4","followers":110,"publicRepos":55,"location":"Kiev, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
+  {"rank":420,"id":"MDQ6VXNlcjE4ODk4NTAy","login":"ysichov","name":"Yurii Sychov","url":"https://github.com/ysichov","avatarUrl":"https://avatars.githubusercontent.com/u/18898502?s=80&v=4","followers":110,"publicRepos":56,"location":"Kiev, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":421,"id":"U_kgDOCP4I6w","login":"Yedboy","name":"Thing","url":"https://github.com/Yedboy","avatarUrl":"https://avatars.githubusercontent.com/u/150866155?s=80&v=4","followers":110,"publicRepos":19,"location":"Lypyny, Volyn Region","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2027-01-01"},
   {"rank":422,"id":"U_kgDOBtCdTg","login":"mux-mux","name":null,"url":"https://github.com/mux-mux","avatarUrl":"https://avatars.githubusercontent.com/u/114335054?s=80&v=4","followers":110,"publicRepos":14,"location":"Lviv, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":423,"id":"MDQ6VXNlcjg2MDE1ODA=","login":"sshyran","name":"Serhii Shyran","url":"https://github.com/sshyran","avatarUrl":"https://avatars.githubusercontent.com/u/8601580?s=80&v=4","followers":109,"publicRepos":6121,"location":"Ukraine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQwMzkzOTA=","login":"yurkovskiy","name":"Yuriy Bezgachnyuk","url":"https://github.com/yurkovskiy","avatarUrl":"https://avatars.githubusercontent.com/u/4039390?s=80&v=4","followers":50,"publicRepos":30,"location":"Ivano-Frankivsk, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":1000,"id":"MDQ6VXNlcjM0Mjk1MQ==","login":"lazio","name":"Sergii Diniovskiy","url":"https://github.com/lazio","avatarUrl":"https://avatars.githubusercontent.com/u/342951?s=80&v=4","followers":50,"publicRepos":26,"location":"Odesa, Ukraine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "982a183e0af69d4d",
-"updatedAt": "2027-01-01T21:03:28.098Z",
+"contentHash": "988eaecfba6a4ee1",
+"updatedAt": "2027-01-01T21:45:26.250Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T21:03:28.098Z"
+"generatedAt": "2027-01-01T21:45:26.250Z"
 }

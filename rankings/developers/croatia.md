@@ -772,9 +772,9 @@
 | 138 | [Bartol Deak](https://github.com/bdeak4) <sub>&#64;bdeak4</sub> | **71** | 60 | <sub>Split, Croatia</sub> |
 | 139 | [Marin Benčević](https://github.com/marinbenc) <sub>&#64;marinbenc</sub> | **71** | 43 | <sub>Osijek, Croatia</sub> |
 | 140 | [Ivan Weiler](https://github.com/ivanweiler) <sub>&#64;ivanweiler</sub> | **71** | 30 | <sub>Osijek, Croatia</sub> |
-| 141 | [Matej](https://github.com/dekadentno) <sub>&#64;dekadentno</sub> | **71** | 28 | <sub>Croatia</sub> |
-| 142 | [David Bojanić](https://github.com/DavidBoja) <sub>&#64;DavidBoja</sub> | **71** | 21 | <sub>Croatia</sub> |
-| 143 | [Marko](https://github.com/aussieboi) <sub>&#64;aussieboi</sub> | **70** | 49 | <sub>Croatia</sub> |
+| 141 | [David Bojanić](https://github.com/DavidBoja) <sub>&#64;DavidBoja</sub> | **71** | 21 | <sub>Croatia</sub> |
+| 142 | [Marko](https://github.com/aussieboi) <sub>&#64;aussieboi</sub> | **70** | 49 | <sub>Croatia</sub> |
+| 143 | [Matej](https://github.com/dekadentno) <sub>&#64;dekadentno</sub> | **70** | 28 | <sub>Croatia</sub> |
 | 144 | [Aleksandar Erkalović](https://github.com/aerkalov) <sub>&#64;aerkalov</sub> | **70** | 23 | <sub>Zagreb, Croatia</sub> |
 | 145 | [Juraj Hilje](https://github.com/jurajhilje) <sub>&#64;jurajhilje</sub> | **70** | 18 | <sub>Zadar, Croatia</sub> |
 | 146 | [Ante Maršić](https://github.com/amarsic1990) <sub>&#64;amarsic1990</sub> | **70** | 2 | <sub>Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 37 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

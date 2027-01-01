@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/elixer-prince"><img src="https://avatars.githubusercontent.com/u/209830530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elixer-prince"><b>Daniel Leith</b></a><br><sub>&#64;elixer-prince · 1 followers</sub></td>
-<td align="right"><b>1,340</b></td>
-<td align="right">1,190</td>
+<td align="right"><b>1,385</b></td>
+<td align="right">1,234</td>
 <td align="right">50</td>
 <td align="right">0</td>
 <td align="right">87</td>
@@ -90,17 +90,17 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/desbenn"><img src="https://avatars.githubusercontent.com/u/2454903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/desbenn"><b>Desmond Bennett</b></a><br><sub>&#64;desbenn · 4 followers</sub></td>
-<td align="right"><b>1,142</b></td>
-<td align="right">535</td>
-<td align="right">80</td>
+<td align="right"><b>1,132</b></td>
+<td align="right">531</td>
+<td align="right">81</td>
 <td align="right">0</td>
-<td align="right">518</td>
+<td align="right">511</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/willylondon"><img src="https://avatars.githubusercontent.com/u/211187223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willylondon"><b>Willy London</b></a><br><sub>&#64;willylondon · 0 followers</sub></td>
-<td align="right"><b>1,111</b></td>
-<td align="right">956</td>
+<td align="right"><b>1,120</b></td>
+<td align="right">964</td>
 <td align="right">134</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1493,7 +1493,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,845** | #1 |
-| 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **518** | #8 |
+| 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **511** | #8 |
 | 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #53 |
 | 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **108** | #86 |
 | 5 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **107** | #15 |

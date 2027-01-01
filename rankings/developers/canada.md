@@ -904,7 +904,7 @@
 | 262 | [Xiu-zhe (Roger) Luo](https://github.com/Roger-luo) <sub>&#64;Roger-luo</sub> | **794** | 292 | <sub>Toronto</sub> |
 | 263 | [Lazar Nikolov](https://github.com/nikolovlazar) <sub>&#64;nikolovlazar</sub> | **786** | 117 | <sub>Toronto, Canada</sub> |
 | 264 | [Ibraheem Ahmed](https://github.com/ibraheemdev) <sub>&#64;ibraheemdev</sub> | **785** | 41 | <sub>Toronto, Canada</sub> |
-| 265 | [Terry Jia](https://github.com/jtydhr88) <sub>&#64;jtydhr88</sub> | **783** | 125 | <sub>Toronto, Canada</sub> |
+| 265 | [Terry Jia](https://github.com/jtydhr88) <sub>&#64;jtydhr88</sub> | **784** | 125 | <sub>Toronto, Canada</sub> |
 | 266 | [Nick McCullum](https://github.com/nickmccullum) <sub>&#64;nickmccullum</sub> | **780** | 87 | <sub>Canada</sub> |
 | 267 | [Edward Gómez](https://github.com/egoan82) <sub>&#64;egoan82</sub> | **772** | 14 | <sub>Canada</sub> |
 | 268 | [Owen Ou](https://github.com/owenthereal) <sub>&#64;owenthereal</sub> | **770** | 239 | <sub>Vancouver, BC</sub> |

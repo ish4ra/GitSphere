@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/tvntvn13"><img src="https://avatars.githubusercontent.com/u/88155130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tvntvn13"><b>Taneli Mäkihannu</b></a><br><sub>&#64;tvntvn13 · 22 followers</sub></td>
+<td><a href="https://github.com/tvntvn13"><img src="https://avatars.githubusercontent.com/u/88155130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tvntvn13"><b>Taneli Mäkihannu</b></a><br><sub>&#64;tvntvn13 · 21 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">1</td>

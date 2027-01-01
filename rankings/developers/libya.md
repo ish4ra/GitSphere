@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohn93"><b>Mohaned Benmesken</b></a><br><sub>&#64;mohn93</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Libya</sub></td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Mahmoud Joma](https://github.com/Mahxmoud) <sub>&#64;Mahxmoud</sub> | **22** | 22 | <sub>Benghazi, Libya.</sub> |
 | 102 | [Abdul Rahman Rushdi](https://github.com/ABD2005LY) <sub>&#64;ABD2005LY</sub> | **22** | 19 | <sub>Benghazi, Libya 🇱🇾</sub> |
-| 103 | [Yousef Obeida](https://github.com/yousef-obeida) <sub>&#64;yousef-obeida</sub> | **22** | 16 | <sub>Benghazi, Libya</sub> |
+| 103 | [Yousef Obeida](https://github.com/yousef-obeida) <sub>&#64;yousef-obeida</sub> | **22** | 17 | <sub>Benghazi, Libya</sub> |
 | 104 | [Mahmod AlgeRiany](https://github.com/AlgeRiany01) <sub>&#64;AlgeRiany01</sub> | **22** | 15 | <sub>Libya</sub> |
 | 105 | [Walid Alshebani](https://github.com/Walid-Fahig) <sub>&#64;Walid-Fahig</sub> | **22** | 13 | <sub>Libya-Tripoli</sub> |
 | 106 | [Sara Elselawi](https://github.com/saraelselawi) <sub>&#64;saraelselawi</sub> | **22** | 5 | <sub>Benghazi, Libya</sub> |
@@ -838,7 +838,7 @@
 | 204 | [Abdullah Nori Shlgoom](https://github.com/Abdullah-Shalgam) <sub>&#64;Abdullah-Shalgam</sub> | **12** | 10 | <sub>Libya 🇱🇾</sub> |
 | 205 | [Mohamed Albosifi](https://github.com/mo-albosifi) <sub>&#64;mo-albosifi</sub> | **12** | 9 | <sub>Triloy , Libya</sub> |
 | 206 | [Hamed Ezzu](https://github.com/HamedEzzu) <sub>&#64;HamedEzzu</sub> | **12** | 6 | <sub>Tripoli, Libya</sub> |
-| 207 | [Tasneem](https://github.com/tasneemaldernawi-oss) <sub>&#64;tasneemaldernawi-oss</sub> | **12** | 6 | <sub>Benghazi</sub> |
+| 207 | [Tasneem](https://github.com/tasneemaldernawi-oss) <sub>&#64;tasneemaldernawi-oss</sub> | **12** | 5 | <sub>Benghazi</sub> |
 | 208 | [verse](https://github.com/ayakablan) <sub>&#64;ayakablan</sub> | **12** | 3 | <sub>Benghazi / Libya</sub> |
 | 209 | [lujaiiin](https://github.com/lujaiiin) <sub>&#64;lujaiiin</sub> | **11** | 40 | <sub>Libya</sub> |
 | 210 | [Mamon M. Aburawi](https://github.com/mamon-aburawi) <sub>&#64;mamon-aburawi</sub> | **11** | 21 | <sub>Libya</sub> |

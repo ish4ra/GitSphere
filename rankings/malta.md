@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><img src="https://github.com/dalerank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dalerank/tutankhamun"><b>dalerank/tutankhamun</b></a><br><sub>Open-source re-implementation of Pharaoh + Cleopatra (Impressions Games, 2000) in C: same game logic, original saves, n…</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>C</td>
 </tr>
 <tr>

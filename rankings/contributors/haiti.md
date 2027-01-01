@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/blessedwingtech"><img src="https://avatars.githubusercontent.com/u/180119526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blessedwingtech"><b>Blessed Wing Technology</b></a><br><sub>&#64;blessedwingtech · 1 followers</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">300</td>
+<td align="right"><b>313</b></td>
+<td align="right">297</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/tvntvn13"><img src="https://avatars.githubusercontent.com/u/88155130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tvntvn13"><b>Taneli Mäkihannu</b></a><br><sub>&#64;tvntvn13</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">13</td>
-<td><sub>Mariehamn, Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/weeezes"><img src="https://avatars.githubusercontent.com/u/3356380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weeezes"><b>Vesa Hagström</b></a><br><sub>&#64;weeezes</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">18</td>
 <td><sub>Degerby</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/tvntvn13"><img src="https://avatars.githubusercontent.com/u/88155130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tvntvn13"><b>Taneli Mäkihannu</b></a><br><sub>&#64;tvntvn13</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">13</td>
+<td><sub>Mariehamn, Åland Islands</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

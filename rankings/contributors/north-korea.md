@@ -458,6 +458,15 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/tarasmatsyk"><img src="https://avatars.githubusercontent.com/u/4949627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarasmatsyk"><b>Taras Matsyk</b></a><br><sub>&#64;tarasmatsyk · 34 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">26</td>
+<td align="right">3</td>
+<td align="right">2</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/YourLocalAndroidNerd"><img src="https://avatars.githubusercontent.com/u/323506655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YourLocalAndroidNerd"><b>M1</b></a><br><sub>&#64;YourLocalAndroidNerd · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
@@ -466,7 +475,7 @@
 <td align="right">20</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/dixie-normus1"><img src="https://avatars.githubusercontent.com/u/203909749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dixie-normus1"><b>Dixie Normus</b></a><br><sub>&#64;dixie-normus1 · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
@@ -475,21 +484,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/tsung-sc"><img src="https://avatars.githubusercontent.com/u/70376376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsung-sc"><b>Tsung</b></a><br><sub>&#64;tsung-sc · 8 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
 <td align="right">2</td>
 <td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/tarasmatsyk"><img src="https://avatars.githubusercontent.com/u/4949627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarasmatsyk"><b>Taras Matsyk</b></a><br><sub>&#64;tarasmatsyk · 34 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">25</td>
-<td align="right">3</td>
-<td align="right">2</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -1071,7 +1071,7 @@
 | 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #54 |
 | 🥈 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **3** | #2 |
 | 🥉 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **2** | #10 |
-| 4 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #52 |
+| 4 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #49 |
 | 5 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **1** | #12 |
 | 6 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **1** | #21 |
 | 7 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **1** | #23 |
@@ -1084,7 +1084,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [M1](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **20** | #49 |
+| 🥇 | [M1](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **20** | #50 |
 | 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #20 |
 | 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #54 |
 | 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #72 |

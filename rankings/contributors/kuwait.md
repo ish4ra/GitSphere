@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/yousefakbar"><img src="https://avatars.githubusercontent.com/u/46638531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousefakbar"><b>Yousef Akbar</b></a><br><sub>&#64;yousefakbar · 7 followers</sub></td>
+<td><a href="https://github.com/yousefakbar"><img src="https://avatars.githubusercontent.com/u/46638531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousefakbar"><b>Yousef Akbar</b></a><br><sub>&#64;yousefakbar · 8 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">171</td>
 <td align="right">15</td>

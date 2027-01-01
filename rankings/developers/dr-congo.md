@@ -788,17 +788,17 @@
 | 154 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **19** | 49 | <sub>Butembo, DRC</sub> |
 | 155 | [Alphonse Kazadi](https://github.com/alphonsekazadi) <sub>&#64;alphonsekazadi</sub> | **19** | 44 | <sub>Mbujimayi , DRC</sub> |
 | 156 | [Victoire Mupikano](https://github.com/victoiremupikano) <sub>&#64;victoiremupikano</sub> | **19** | 36 | <sub>Butembo, DRC</sub> |
-| 157 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
-| 158 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
-| 159 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
-| 160 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 114 | <sub>DRC/Lubumbashi</sub> |
-| 161 | [Francis Nduba Numbi](https://github.com/francisnnumbi) <sub>&#64;francisnnumbi</sub> | **18** | 80 | <sub>Lubumbashi</sub> |
-| 162 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 61 | <sub>Kinshasa</sub> |
-| 163 | [Valentin Nasibu](https://github.com/ItVal) <sub>&#64;ItVal</sub> | **18** | 52 | <sub>Goma, DR Congo</sub> |
-| 164 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
-| 165 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
-| 166 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 37 | <sub>Lemba-Kinshasa</sub> |
-| 167 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **18** | 33 | <sub>RD Congo</sub> |
+| 157 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **19** | 33 | <sub>RD Congo</sub> |
+| 158 | [Aggestor](https://github.com/aggestor) <sub>&#64;aggestor</sub> | **19** | 16 | <sub>Butembo, DRC</sub> |
+| 159 | [Amani Bisimwa](https://github.com/amanibisimwa) <sub>&#64;amanibisimwa</sub> | **19** | 15 | <sub>Bukavu, DR Congo</sub> |
+| 160 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
+| 161 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 114 | <sub>DRC/Lubumbashi</sub> |
+| 162 | [Francis Nduba Numbi](https://github.com/francisnnumbi) <sub>&#64;francisnnumbi</sub> | **18** | 80 | <sub>Lubumbashi</sub> |
+| 163 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 61 | <sub>Kinshasa</sub> |
+| 164 | [Valentin Nasibu](https://github.com/ItVal) <sub>&#64;ItVal</sub> | **18** | 52 | <sub>Goma, DR Congo</sub> |
+| 165 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
+| 166 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
+| 167 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 37 | <sub>Lemba-Kinshasa</sub> |
 | 168 | [Archimede Body](https://github.com/Abarchibody) <sub>&#64;Abarchibody</sub> | **18** | 32 | <sub>Kinshasa, DRC</sub> |
 | 169 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **18** | 27 | <sub>DRC, Bukavu</sub> |
 | 170 | [Alvin BAUMA](https://github.com/alvinBM) <sub>&#64;alvinBM</sub> | **18** | 25 | <sub>Goma DRC</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,717 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,714 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

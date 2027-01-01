@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/amoskortub-create"><img src="https://avatars.githubusercontent.com/u/263505817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoskortub-create"><b>Amos B Kortu</b></a><br><sub>&#64;amoskortub-create · 0 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">72</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/VesseleeART277"><img src="https://avatars.githubusercontent.com/u/115402774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VesseleeART277"><b>vesseleegflomo</b></a><br><sub>&#64;VesseleeART277 · 0 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">66</td>
@@ -529,20 +538,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Edouble01"><img src="https://avatars.githubusercontent.com/u/289409814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouble01"><b>Emmanuel Khalifa</b></a><br><sub>&#64;Edouble01 · 10 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">61</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/amoskortub-create"><img src="https://avatars.githubusercontent.com/u/263505817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoskortub-create"><b>Amos B Kortu</b></a><br><sub>&#64;amoskortub-create · 0 followers</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">71</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

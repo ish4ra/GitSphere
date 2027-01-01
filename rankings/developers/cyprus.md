@@ -868,15 +868,15 @@
 | 234 | [Egor Kolesnikov](https://github.com/freethinkel) <sub>&#64;freethinkel</sub> | **37** | 58 | <sub>Larnaca, Cyprus</sub> |
 | 235 | [Andrey K](https://github.com/rock88) <sub>&#64;rock88</sub> | **37** | 38 | <sub>Cyprus</sub> |
 | 236 | [Thomas Witt](https://github.com/thomaswitt) <sub>&#64;thomaswitt</sub> | **37** | 28 | <sub>Cyprus</sub> |
-| 237 | [Oleg](https://github.com/ffeast) <sub>&#64;ffeast</sub> | **37** | 24 | <sub>Cyprus</sub> |
-| 238 | [Kiyarash](https://github.com/kiarash-nazari) <sub>&#64;kiarash-nazari</sub> | **37** | 18 | <sub>cyprus</sub> |
-| 239 | [Alexandra Bashkirova](https://github.com/ABashkirova) <sub>&#64;ABashkirova</sub> | **37** | 12 | <sub>Limassol, Cyprus</sub> |
-| 240 | [Dmitry Rodin](https://github.com/madiedinro) <sub>&#64;madiedinro</sub> | **36** | 72 | <sub>Limassol</sub> |
-| 241 | [Denis Otkidach](https://github.com/ods) <sub>&#64;ods</sub> | **36** | 64 | <sub>Cyprus</sub> |
-| 242 | [Iacovos Constantinou](https://github.com/softius) <sub>&#64;softius</sub> | **36** | 36 | <sub>Nicosia, Cyprus</sub> |
-| 243 | [Artyom Ivanov](https://github.com/artyom-ivanov) <sub>&#64;artyom-ivanov</sub> | **36** | 31 | <sub>Cyprus, Limassol</sub> |
-| 244 | [Sergei Tachenov](https://github.com/stachenov) <sub>&#64;stachenov</sub> | **36** | 28 | <sub>Paphos, Cyprus</sub> |
-| 245 | [Roman Voropaev](https://github.com/roma-guru) <sub>&#64;roma-guru</sub> | **36** | 25 | <sub>Larnaca</sub> |
+| 237 | [Roman Voropaev](https://github.com/roma-guru) <sub>&#64;roma-guru</sub> | **37** | 25 | <sub>Larnaca</sub> |
+| 238 | [Oleg](https://github.com/ffeast) <sub>&#64;ffeast</sub> | **37** | 24 | <sub>Cyprus</sub> |
+| 239 | [Kiyarash](https://github.com/kiarash-nazari) <sub>&#64;kiarash-nazari</sub> | **37** | 18 | <sub>cyprus</sub> |
+| 240 | [Alexandra Bashkirova](https://github.com/ABashkirova) <sub>&#64;ABashkirova</sub> | **37** | 12 | <sub>Limassol, Cyprus</sub> |
+| 241 | [Dmitry Rodin](https://github.com/madiedinro) <sub>&#64;madiedinro</sub> | **36** | 72 | <sub>Limassol</sub> |
+| 242 | [Denis Otkidach](https://github.com/ods) <sub>&#64;ods</sub> | **36** | 64 | <sub>Cyprus</sub> |
+| 243 | [Iacovos Constantinou](https://github.com/softius) <sub>&#64;softius</sub> | **36** | 36 | <sub>Nicosia, Cyprus</sub> |
+| 244 | [Artyom Ivanov](https://github.com/artyom-ivanov) <sub>&#64;artyom-ivanov</sub> | **36** | 31 | <sub>Cyprus, Limassol</sub> |
+| 245 | [Sergei Tachenov](https://github.com/stachenov) <sub>&#64;stachenov</sub> | **36** | 28 | <sub>Paphos, Cyprus</sub> |
 | 246 | [Andrew Pogrebnoi](https://github.com/dAdAbird) <sub>&#64;dAdAbird</sub> | **36** | 22 | <sub>Limassol, Cyprus</sub> |
 | 247 | [Chrysovalantis Constantinou](https://github.com/cconsta1) <sub>&#64;cconsta1</sub> | **36** | 19 | <sub>Cyprus, open to relocation</sub> |
 | 248 | [Alexander Bolshakov](https://github.com/spacepatcher) <sub>&#64;spacepatcher</sub> | **36** | 16 | <sub>Limassol, Cyprus</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,202 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** round completed 31 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

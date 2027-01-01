@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 459 followers</sub></td>
+<td><a href="https://github.com/SouleymaneSy7"><img src="https://avatars.githubusercontent.com/u/110754587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SouleymaneSy7"><b>Souleymane Sy</b></a><br><sub>&#64;SouleymaneSy7 · 460 followers</sub></td>
 <td align="right"><b>2,025</b></td>
 <td align="right">2,023</td>
 <td align="right">0</td>
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/diallo2026"><img src="https://avatars.githubusercontent.com/u/272228572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diallo2026"><b>SOULEYMANE DIALLO</b></a><br><sub>&#64;diallo2026 · 0 followers</sub></td>
-<td align="right"><b>490</b></td>
-<td align="right">477</td>
+<td align="right"><b>497</b></td>
+<td align="right">484</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Hayy-Balde"><img src="https://avatars.githubusercontent.com/u/105126163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hayy-Balde"><b>Mamadou Oury Baldé</b></a><br><sub>&#64;Hayy-Balde · 1 followers</sub></td>
-<td align="right"><b>487</b></td>
-<td align="right">472</td>
-<td align="right">8</td>
+<td align="right"><b>480</b></td>
+<td align="right">467</td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

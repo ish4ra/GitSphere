@@ -665,6 +665,15 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><a href="https://github.com/HexMachine8"><img src="https://avatars.githubusercontent.com/u/276418036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HexMachine8"><b>Claudia Petrivna</b></a><br><sub>&#64;HexMachine8 · 0 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">5</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/danninagh"><img src="https://avatars.githubusercontent.com/u/111206796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danninagh"><b>Daniel Quayle</b></a><br><sub>&#64;danninagh · 1 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
@@ -673,20 +682,11 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Ifeanyi-omeck"><img src="https://avatars.githubusercontent.com/u/57332609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ifeanyi-omeck"><b>Ifeanyi Anthony Omeifejideofor</b></a><br><sub>&#64;Ifeanyi-omeck · 13 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/HexMachine8"><img src="https://avatars.githubusercontent.com/u/276418036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HexMachine8"><b>Claudia Petrivna</b></a><br><sub>&#64;HexMachine8 · 0 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">4</td>
-<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

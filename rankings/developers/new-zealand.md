@@ -928,7 +928,7 @@
 | 286 | [Simon J Greenhill](https://github.com/SimonGreenhill) <sub>&#64;SimonGreenhill</sub> | **111** | 103 | <sub>Auckland</sub> |
 | 287 | [bmgjet](https://github.com/bmgjet) <sub>&#64;bmgjet</sub> | **110** | 137 | <sub>New Zealand</sub> |
 | 288 | [Chris](https://github.com/sysr-q) <sub>&#64;sysr-q</sub> | **110** | 41 | <sub>Auckland, New Zealand</sub> |
-| 289 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **109** | 208 | <sub>Wellington, New Zealand</sub> |
+| 289 | [Josh Bailey](https://github.com/anarkiwi) <sub>&#64;anarkiwi</sub> | **109** | 210 | <sub>Wellington, New Zealand</sub> |
 | 290 | [Gareth Jones](https://github.com/G-Rath) <sub>&#64;G-Rath</sub> | **109** | 73 | <sub>New Zealand</sub> |
 | 291 | [Shaun Lawrie](https://github.com/ShaunLawrie) <sub>&#64;ShaunLawrie</sub> | **109** | 48 | <sub>New Zealand</sub> |
 | 292 | [Jan Larres](https://github.com/janlarres) <sub>&#64;janlarres</sub> | **108** | 35 | <sub>New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

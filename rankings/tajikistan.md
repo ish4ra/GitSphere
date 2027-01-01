@@ -136,24 +136,24 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/icoder-new.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icoder-new/goBomber"><b>icoder-new/goBomber</b></a><br><sub>goBomber is a simple SMS bombing tool written in Go.</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/itsisoev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsisoev/ngx-offline-sync"><b>itsisoev/ngx-offline-sync</b></a><br><sub>Angular library for queuing requests offline and syncing them automatically when the connection is restored</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/Abdughafur"><b>Abdughafur/Abdughafur</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/icoder-new.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icoder-new/goBomber"><b>icoder-new/goBomber</b></a><br><sub>goBomber is a simple SMS bombing tool written in Go.</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -732,13 +732,13 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Go | 16 | ████████ | 204 | #3 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
+| Go | 16 | ████████ | 205 | #3 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | JavaScript | 16 | ████████ | 164 | #7 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
 | Python | 13 | ██████▌ | 488 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | Jupyter Notebook | 11 | █████▌ | 96 | #31 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
 | C# | 7 | ███▌ | 55 | #26 <a href="https://github.com/MirolimMajidov/Jobs">MirolimMajidov/Jobs</a> |
 | TypeScript | 6 | ███ | 92 | #5 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
-| No language detected | 5 | ██▌ | 46 | #18 <a href="https://github.com/Abdughafur/Abdughafur">Abdughafur/Abdughafur</a> |
+| No language detected | 5 | ██▌ | 46 | #19 <a href="https://github.com/Abdughafur/Abdughafur">Abdughafur/Abdughafur</a> |
 | Java | 5 | ██▌ | 34 | #79 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
 | CSS | 3 | █▌ | 50 | #8 <a href="https://github.com/Abdughafur/Quarter">Abdughafur/Quarter</a> |
 | C++ | 3 | █▌ | 25 | #47 <a href="https://github.com/awtb/Rita">awtb/Rita</a> |

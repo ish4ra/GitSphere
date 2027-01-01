@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1268,11 +1268,11 @@
 | 618 | [Eldana Urmanova](https://github.com/ElliUri) <sub>&#64;ElliUri</sub> | **9** | 16 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 619 | [Amanbek](https://github.com/Amanbek22) <sub>&#64;Amanbek22</sub> | **9** | 15 | <sub>bishkek</sub> |
 | 620 | [Dzhanuzakova Dayana](https://github.com/skst88) <sub>&#64;skst88</sub> | **9** | 15 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 621 | [Aidar Dzhumabekov](https://github.com/theoddorrrrr) <sub>&#64;theoddorrrrr</sub> | **9** | 13 | <sub>Kyrgyzstaan, Bishkek</sub> |
-| 622 | [Atai Kebekov](https://github.com/atayson) <sub>&#64;atayson</sub> | **9** | 12 | <sub>Bishkek</sub> |
-| 623 | [Sanjar Kuliev](https://github.com/deathcore666) <sub>&#64;deathcore666</sub> | **9** | 12 | <sub>Bishkek, Kyrgyzstan (Remote)</sub> |
-| 624 | [Aman](https://github.com/kaize-alt) <sub>&#64;kaize-alt</sub> | **9** | 12 | <sub>Bishkek/Kyrgyzstan</sub> |
-| 625 | [Timur](https://github.com/kurokaw3a) <sub>&#64;kurokaw3a</sub> | **9** | 12 | <sub>Kyrgyzstan</sub> |
+| 621 | [Timur](https://github.com/kurokaw3a) <sub>&#64;kurokaw3a</sub> | **9** | 13 | <sub>Kyrgyzstan</sub> |
+| 622 | [Aidar Dzhumabekov](https://github.com/theoddorrrrr) <sub>&#64;theoddorrrrr</sub> | **9** | 13 | <sub>Kyrgyzstaan, Bishkek</sub> |
+| 623 | [Atai Kebekov](https://github.com/atayson) <sub>&#64;atayson</sub> | **9** | 12 | <sub>Bishkek</sub> |
+| 624 | [Sanjar Kuliev](https://github.com/deathcore666) <sub>&#64;deathcore666</sub> | **9** | 12 | <sub>Bishkek, Kyrgyzstan (Remote)</sub> |
+| 625 | [Aman](https://github.com/kaize-alt) <sub>&#64;kaize-alt</sub> | **9** | 12 | <sub>Bishkek/Kyrgyzstan</sub> |
 | 626 | [Daniel Gafurov](https://github.com/justDonnie) <sub>&#64;justDonnie</sub> | **9** | 10 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 627 | [Iliias Baiyshev](https://github.com/Iliiasik) <sub>&#64;Iliiasik</sub> | **9** | 7 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 628 | [nrk](https://github.com/Nurik0407) <sub>&#64;Nurik0407</sub> | **9** | 6 | <sub>Bishkek, Kyrgyzstan</sub> |

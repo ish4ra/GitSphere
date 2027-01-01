@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 627</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,87 +486,87 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/cezaryt5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cezaryt5/ciri"><b>cezaryt5/ciri</b></a><br><sub>a light weight cli that tells you what ai model can run on your machine</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">1</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/sherif414.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherif414/VFloat"><b>sherif414/VFloat</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/the94air.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the94air/twcopy"><b>the94air/twcopy</b></a><br><sub>:tornado: Easily copy Tailwindcss colors and shadows</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/beko09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beko09/foodroad"><b>beko09/foodroad</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/MGF15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MGF15/SoundGrab"><b>MGF15/SoundGrab</b></a><br><sub>Download MP3 tracks from SoundCloud</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Moh97746.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moh97746/Token-Optimization-Mastery"><b>Moh97746/Token-Optimization-Mastery</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/momenkamalx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/momenkamalx/remember-me"><b>momenkamalx/remember-me</b></a><br><sub>A reminder app for windows and linux with browser extensions TRY IT :)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/deepartificial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deepartificial/ebs"><b>deepartificial/ebs</b></a><br><sub>EBS</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/adonese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adonese/array2latex"><b>adonese/array2latex</b></a><br><sub>Easily convert NumPy arrays into LaTeX tables</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/AminOmer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AminOmer/WC-Sudan-Payment-Gateway"><b>AminOmer/WC-Sudan-Payment-Gateway</b></a><br><sub>The Bank of Khartoum Payment Gateway WordPress plugin for WooCommerce allows you to add a new payment method for WooCom…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/oovaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oovaa/ChatPDF"><b>oovaa/ChatPDF</b></a><br><sub>ALX project. document aware AI built with Langchain.js</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/cashipay-laravel"><b>amolood/cashipay-laravel</b></a><br><sub>Laravel package for the CashiPay wallet payment gateway — QR-code &amp; OTP payments, per-payment webhook authentication, a…</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/cezaryt5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cezaryt5/ciri"><b>cezaryt5/ciri</b></a><br><sub>a light weight cli that tells you what ai model can run on your machine</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -736,7 +736,7 @@
 | Python | 13 | ███████▍ | 278 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
 | No language detected | 12 | ██████▉ | 669 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
 | JavaScript | 12 | ██████▉ | 217 | #13 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
-| Go | 10 | █████▊ | 496 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
+| Go | 10 | █████▊ | 497 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
 | TypeScript | 7 | ████ | 57 | #32 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
 | Vue | 4 | ██▎ | 510 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
 | Java | 4 | ██▎ | 121 | #8 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
@@ -749,9 +749,9 @@
 | Component Pascal | 1 | ▋ | 27 | #23 <a href="https://github.com/motaz/freespider">motaz/freespider</a> |
 | Blade | 1 | ▋ | 20 | #27 <a href="https://github.com/amolood/aseer-platform">amolood/aseer-platform</a> |
 | MATLAB | 1 | ▋ | 18 | #31 <a href="https://github.com/kakao-bits/Cognitive-Radio-Matched-Filter-SS">kakao-bits/Cognitive-Radio-Matched-Filt…</a> |
-| HTML | 1 | ▋ | 8 | #69 <a href="https://github.com/beko09/foodroad">beko09/foodroad</a> |
-| Rust | 1 | ▋ | 8 | #72 <a href="https://github.com/momenkamalx/remember-me">momenkamalx/remember-me</a> |
-| Jupyter Notebook | 1 | ▋ | 7 | #74 <a href="https://github.com/adonese/array2latex">adonese/array2latex</a> |
+| HTML | 1 | ▋ | 8 | #70 <a href="https://github.com/beko09/foodroad">beko09/foodroad</a> |
+| Rust | 1 | ▋ | 8 | #73 <a href="https://github.com/momenkamalx/remember-me">momenkamalx/remember-me</a> |
+| Jupyter Notebook | 1 | ▋ | 7 | #75 <a href="https://github.com/adonese/array2latex">adonese/array2latex</a> |
 
 </details>
 

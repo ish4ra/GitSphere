@@ -945,23 +945,23 @@
 | 109 | [Florent BOUDZOUMOU](https://github.com/Florent242) <sub>&#64;Florent242</sub> | **313** | 251 | 40 | 0 | 0 |
 | 110 | [Mehdi-ahd](https://github.com/Mehdi-ahd) <sub>&#64;Mehdi-ahd</sub> | **312** | 240 | 55 | 0 | 0 |
 | 111 | [Simon AVOSSE](https://github.com/Simonaks) <sub>&#64;Simonaks</sub> | **307** | 307 | 0 | 0 | 0 |
-| 112 | [KOUTON Spynel](https://github.com/spyder20052) <sub>&#64;spyder20052</sub> | **302** | 292 | 2 | 0 | 0 |
-| 113 | [Benny HOUNSOU](https://github.com/hounsoubenny-cyber) <sub>&#64;hounsoubenny-cyber</sub> | **302** | 280 | 3 | 0 | 2 |
-| 114 | [rostand&#95;dev](https://github.com/roslove44) <sub>&#64;roslove44</sub> | **300** | 296 | 0 | 0 | 2 |
-| 115 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **298** | 88 | 12 | 1 | 194 |
-| 116 | [ISMAEL CHRISTIAN DAOUDA ABASSI](https://github.com/Hop-Syder) <sub>&#64;Hop-Syder</sub> | **291** | 240 | 11 | 0 | 0 |
-| 117 | [Wilfried HELOUSSATO](https://github.com/Wilfrieddevcreate) <sub>&#64;Wilfrieddevcreate</sub> | **289** | 264 | 0 | 0 | 0 |
-| 118 | [Roger Gnanih](https://github.com/rogerfarolix) <sub>&#64;rogerfarolix</sub> | **287** | 276 | 1 | 0 | 0 |
-| 119 | [Obed AGBOHOUN](https://github.com/Obed67) <sub>&#64;Obed67</sub> | **285** | 200 | 59 | 0 | 0 |
-| 120 | [&#64;clicalmani](https://github.com/clicalmani) <sub>&#64;clicalmani</sub> | **283** | 266 | 0 | 0 | 1 |
-| 121 | [Gopal](https://github.com/gopalsognigbe) <sub>&#64;gopalsognigbe</sub> | **283** | 254 | 13 | 1 | 1 |
-| 122 | [kamikael](https://github.com/kamikael) <sub>&#64;kamikael</sub> | **282** | 249 | 12 | 0 | 0 |
-| 123 | [Farihane ZANNOU](https://github.com/faridev18) <sub>&#64;faridev18</sub> | **282** | 235 | 40 | 0 | 0 |
-| 124 | [BABABODI Nabile](https://github.com/BABABODINabile) <sub>&#64;BABABODINabile</sub> | **279** | 265 | 8 | 0 | 0 |
-| 125 | [AceKMS-PM](https://github.com/AceKMS-PM) <sub>&#64;AceKMS-PM</sub> | **279** | 217 | 45 | 0 | 0 |
-| 126 | [Ekpinse Prince](https://github.com/prince0xdev) <sub>&#64;prince0xdev</sub> | **279** | 186 | 38 | 0 | 27 |
-| 127 | [Elonm](https://github.com/elonmj) <sub>&#64;elonmj</sub> | **278** | 269 | 3 | 0 | 0 |
-| 128 | [ARIORI O. Adéliyi](https://github.com/adariori) <sub>&#64;adariori</sub> | **278** | 244 | 18 | 0 | 0 |
+| 112 | [ARIORI O. Adéliyi](https://github.com/adariori) <sub>&#64;adariori</sub> | **303** | 259 | 26 | 0 | 0 |
+| 113 | [KOUTON Spynel](https://github.com/spyder20052) <sub>&#64;spyder20052</sub> | **302** | 292 | 2 | 0 | 0 |
+| 114 | [Benny HOUNSOU](https://github.com/hounsoubenny-cyber) <sub>&#64;hounsoubenny-cyber</sub> | **302** | 280 | 3 | 0 | 2 |
+| 115 | [rostand&#95;dev](https://github.com/roslove44) <sub>&#64;roslove44</sub> | **300** | 296 | 0 | 0 | 2 |
+| 116 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **298** | 88 | 12 | 1 | 194 |
+| 117 | [ISMAEL CHRISTIAN DAOUDA ABASSI](https://github.com/Hop-Syder) <sub>&#64;Hop-Syder</sub> | **291** | 240 | 11 | 0 | 0 |
+| 118 | [Wilfried HELOUSSATO](https://github.com/Wilfrieddevcreate) <sub>&#64;Wilfrieddevcreate</sub> | **289** | 264 | 0 | 0 | 0 |
+| 119 | [Roger Gnanih](https://github.com/rogerfarolix) <sub>&#64;rogerfarolix</sub> | **287** | 276 | 1 | 0 | 0 |
+| 120 | [Obed AGBOHOUN](https://github.com/Obed67) <sub>&#64;Obed67</sub> | **285** | 200 | 59 | 0 | 0 |
+| 121 | [&#64;clicalmani](https://github.com/clicalmani) <sub>&#64;clicalmani</sub> | **283** | 265 | 0 | 0 | 1 |
+| 122 | [Gopal](https://github.com/gopalsognigbe) <sub>&#64;gopalsognigbe</sub> | **283** | 254 | 13 | 1 | 1 |
+| 123 | [kamikael](https://github.com/kamikael) <sub>&#64;kamikael</sub> | **282** | 249 | 12 | 0 | 0 |
+| 124 | [Farihane ZANNOU](https://github.com/faridev18) <sub>&#64;faridev18</sub> | **282** | 235 | 40 | 0 | 0 |
+| 125 | [BABABODI Nabile](https://github.com/BABABODINabile) <sub>&#64;BABABODINabile</sub> | **279** | 265 | 8 | 0 | 0 |
+| 126 | [AceKMS-PM](https://github.com/AceKMS-PM) <sub>&#64;AceKMS-PM</sub> | **279** | 217 | 45 | 0 | 0 |
+| 127 | [Ekpinse Prince](https://github.com/prince0xdev) <sub>&#64;prince0xdev</sub> | **279** | 186 | 38 | 0 | 27 |
+| 128 | [Elonm](https://github.com/elonmj) <sub>&#64;elonmj</sub> | **278** | 269 | 3 | 0 | 0 |
 | 129 | [Samuel Akabassi](https://github.com/esofkesran) <sub>&#64;esofkesran</sub> | **277** | 248 | 4 | 16 | 1 |
 | 130 | [Fèmi SANYA](https://github.com/femi-cloud) <sub>&#64;femi-cloud</sub> | **273** | 253 | 1 | 0 | 0 |
 | 131 | [Akonassou Sèdjro Tchédrac SINGBO](https://github.com/akonassousedjrotchedracs-commits) <sub>&#64;akonassousedjrotchedracs-commits</sub> | **272** | 241 | 29 | 0 | 0 |
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Amadou IBRAHIM](https://github.com/tigamadou) <sub>&#64;tigamadou</sub> | **288** | #9 |
-| 🥈 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **194** | #115 |
+| 🥈 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **194** | #116 |
 | 🥉 | [Arès GNIMAGNON](https://github.com/AresGn) <sub>&#64;AresGn</sub> | **167** | #88 |
 | 4 | [Lionel SISSO](https://github.com/1i0ne1) <sub>&#64;1i0ne1</sub> | **125** | #16 |
 | 5 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **109** | #21 |

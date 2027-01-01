@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT"><b>NoxCoreDev/NOXFREEMINIBOT</b></a><br><sub>Open-source WhatsApp multi-device bot built with Node.js and Baileys, with pairing-code setup, MongoDB-backed sessions,…</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">101</td>
+<td align="right">104</td>
 <td>JavaScript</td>
 </tr>
 <tr>

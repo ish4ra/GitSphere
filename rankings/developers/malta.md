@@ -598,16 +598,16 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/stefanbuttigieg"><img src="https://avatars.githubusercontent.com/u/3967540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanbuttigieg"><b>Stefan Buttigieg</b></a><br><sub>&#64;stefanbuttigieg</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">10</td>
+<td><a href="https://github.com/cloudmark"><img src="https://avatars.githubusercontent.com/u/1745830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cloudmark"><b>Mark Galea</b></a><br><sub>&#64;cloudmark</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">66</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/cloudmark"><img src="https://avatars.githubusercontent.com/u/1745830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cloudmark"><b>Mark Galea</b></a><br><sub>&#64;cloudmark</sub></td>
+<td><a href="https://github.com/stefanbuttigieg"><img src="https://avatars.githubusercontent.com/u/3967540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanbuttigieg"><b>Stefan Buttigieg</b></a><br><sub>&#64;stefanbuttigieg</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">66</td>
+<td align="right">10</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

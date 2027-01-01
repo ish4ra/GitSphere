@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 291</sub></a> | <a href="./contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟢 108</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 291</sub></a> | <a href="./contributors/liechtenstein.md">🔥<br><sub>Contributors</sub><br><sub>🟢 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/anondotli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anondotli/awesome-privacy-tools"><b>anondotli/awesome-privacy-tools</b></a><br><sub>Awesome privacy tools: encrypted messaging, anonymous email, VPNs, Tor, password managers, secure file sharing, browser…</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">108</td>
+<td align="right">114</td>
 <td>—</td>
 </tr>
 <tr>

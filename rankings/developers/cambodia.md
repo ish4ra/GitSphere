@@ -830,17 +830,17 @@
 | 196 | [Lenghak Hok](https://github.com/lenghak) <sub>&#64;lenghak</sub> | **24** | 25 | <sub>Cambodia</sub> |
 | 197 | [Ngen Tina (Striker Eurika)](https://github.com/StrikerEurika) <sub>&#64;StrikerEurika</sub> | **24** | 22 | <sub>Cambodia</sub> |
 | 198 | [Vong Visalsambath](https://github.com/vongvisalsambath) <sub>&#64;vongvisalsambath</sub> | **24** | 22 | <sub>Phnom Penh, Cambodia</sub> |
-| 199 | [Erik Poupaert](https://github.com/eriksank) <sub>&#64;eriksank</sub> | **24** | 14 | <sub>Phnom Penh, Cambodia</sub> |
-| 200 | [Makara](https://github.com/MakaraSok) <sub>&#64;MakaraSok</sub> | **24** | 9 | <sub>Cambodia</sub> |
-| 201 | [ហ៊ែល ម៉ាប់](https://github.com/HELMAB) <sub>&#64;HELMAB</sub> | **23** | 116 | <sub>Phnom Penh, Cambodia</sub> |
-| 202 | [CHOEURN CHANTHA](https://github.com/Chantha2121) <sub>&#64;Chantha2121</sub> | **23** | 98 | <sub>Phnom Penh</sub> |
-| 203 | [Ruth](https://github.com/R-Htu) <sub>&#64;R-Htu</sub> | **23** | 64 | <sub>Cambodia</sub> |
-| 204 | [Sras](https://github.com/therealsras) <sub>&#64;therealsras</sub> | **23** | 47 | <sub>Cambodia</sub> |
-| 205 | [CyrilleLyam](https://github.com/CyrilleLyam) <sub>&#64;CyrilleLyam</sub> | **23** | 44 | <sub>Cambodia</sub> |
-| 206 | [Tang Heng](https://github.com/tangheng05) <sub>&#64;tangheng05</sub> | **23** | 38 | <sub>Cambodia</sub> |
-| 207 | [Heng Kakada](https://github.com/whospiko) <sub>&#64;whospiko</sub> | **23** | 38 | <sub>cambodia</sub> |
-| 208 | [LY MIN](https://github.com/LYMIN99) <sub>&#64;LYMIN99</sub> | **23** | 16 | <sub>Cambodia</sub> |
-| 209 | [Sovannda Kung](https://github.com/kungsovannda) <sub>&#64;kungsovannda</sub> | **23** | 15 | <sub>Cambodia</sub> |
+| 199 | [Sovannda Kung](https://github.com/kungsovannda) <sub>&#64;kungsovannda</sub> | **24** | 15 | <sub>Cambodia</sub> |
+| 200 | [Erik Poupaert](https://github.com/eriksank) <sub>&#64;eriksank</sub> | **24** | 14 | <sub>Phnom Penh, Cambodia</sub> |
+| 201 | [Makara](https://github.com/MakaraSok) <sub>&#64;MakaraSok</sub> | **24** | 9 | <sub>Cambodia</sub> |
+| 202 | [ហ៊ែល ម៉ាប់](https://github.com/HELMAB) <sub>&#64;HELMAB</sub> | **23** | 116 | <sub>Phnom Penh, Cambodia</sub> |
+| 203 | [CHOEURN CHANTHA](https://github.com/Chantha2121) <sub>&#64;Chantha2121</sub> | **23** | 98 | <sub>Phnom Penh</sub> |
+| 204 | [Ruth](https://github.com/R-Htu) <sub>&#64;R-Htu</sub> | **23** | 64 | <sub>Cambodia</sub> |
+| 205 | [Sras](https://github.com/therealsras) <sub>&#64;therealsras</sub> | **23** | 47 | <sub>Cambodia</sub> |
+| 206 | [CyrilleLyam](https://github.com/CyrilleLyam) <sub>&#64;CyrilleLyam</sub> | **23** | 44 | <sub>Cambodia</sub> |
+| 207 | [Tang Heng](https://github.com/tangheng05) <sub>&#64;tangheng05</sub> | **23** | 38 | <sub>Cambodia</sub> |
+| 208 | [Heng Kakada](https://github.com/whospiko) <sub>&#64;whospiko</sub> | **23** | 38 | <sub>cambodia</sub> |
+| 209 | [LY MIN](https://github.com/LYMIN99) <sub>&#64;LYMIN99</sub> | **23** | 16 | <sub>Cambodia</sub> |
 | 210 | [Sidara KEO](https://github.com/sidarakeo) <sub>&#64;sidarakeo</sub> | **23** | 10 | <sub>Phnom Penh,Cambodia</sub> |
 | 211 | [Yith Sopheaktra](https://github.com/YithSopheaktra8) <sub>&#64;YithSopheaktra8</sub> | **22** | 94 | <sub>Cambodia</sub> |
 | 212 | [Sopen](https://github.com/sopenlaz0) <sub>&#64;sopenlaz0</sub> | **22** | 79 | <sub>Phnom Penh</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,395 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 119 of 174 in round 2.
+- Organizations are excluded. 2,394 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 122 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

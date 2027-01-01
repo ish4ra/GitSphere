@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟢 792</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 422</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/turkmenistan.md">👥<br><sub>Developers</sub><br><sub>🟢 791</sub></a> | <a href="./contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 421</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,7 +500,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/Kemalstudio"><b>Kemalstudio/Kemalstudio</b></a></td>
+<td><img src="https://github.com/kemal-atayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kemal-atayev/kemal-atayev"><b>kemal-atayev/kemal-atayev</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
@@ -647,14 +647,14 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/-"><b>Kemalstudio/-</b></a><br><sub>A simple and fun Rock Paper Scissors game where you can play against the computer, track your score, and even try auto-…</sub></td>
+<td><img src="https://github.com/kemal-atayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kemal-atayev/-"><b>kemal-atayev/-</b></a><br><sub>A simple and fun Rock Paper Scissors game where you can play against the computer, track your score, and even try auto-…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/Kemalstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kemalstudio/burger-shop"><b>Kemalstudio/burger-shop</b></a></td>
+<td><img src="https://github.com/kemal-atayev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kemal-atayev/burger-shop"><b>kemal-atayev/burger-shop</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Blade</td>
@@ -753,7 +753,7 @@
 | AppleScript | 1 | ▋ | 12 | #38 <a href="https://github.com/apuokenas/allow-unsigned-extensions">apuokenas/allow-unsigned-extensions</a> |
 | Vue | 1 | ▋ | 10 | #44 <a href="https://github.com/Atamyrat2005/v-app">Atamyrat2005/v-app</a> |
 | KakouneScript | 1 | ▋ | 6 | #64 <a href="https://github.com/vbauerster/wezterm.kak">vbauerster/wezterm.kak</a> |
-| Blade | 1 | ▋ | 5 | #91 <a href="https://github.com/Kemalstudio/burger-shop">Kemalstudio/burger-shop</a> |
+| Blade | 1 | ▋ | 5 | #91 <a href="https://github.com/kemal-atayev/burger-shop">kemal-atayev/burger-shop</a> |
 
 </details>
 

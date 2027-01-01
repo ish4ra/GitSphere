@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/javy-fernandez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javy-fernandez/datacraft"><b>javy-fernandez/datacraft</b></a><br><sub>DataGrip-style database client for macOS, Windows and Linux.</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">13</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/bikenv"><b>simovilab/bikenv</b></a><br><sub>Análisis topográfico y topológico de la red vial de una región para un estudio de las variables ambientales que influye…</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/bucr-web"><b>simovilab/bucr-web</b></a><br><sub>Sitio web del servicio de bus interno de la Universidad de Costa Rica (primera versión estática).</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-stop-times"><b>simovilab/databus-stop-times</b></a><br><sub>Machine learning service for predicting vehicle arrival times using online and heuristic search forecasting algorithms</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-app"><b>simovilab/infobus-app</b></a><br><sub>Native mobile application for iOS and Android providing personalized transit experience with offline maps and push noti…</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ronnythedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronnythedev/dotnet-clean-architecture-skills"><b>ronnythedev/dotnet-clean-architecture-skills</b></a><br><sub>27 AI-ready skills for generating production-grade .NET code — Clean Architecture, CQRS, DDD. Works with Claude Code, G…</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/databus-admin"><b>simovilab/databus-admin</b></a><br><sub>Web-based administrative dashboard for transit operators to manage GTFS datasets and configure real-time feeds</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/simovilab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/simovilab/infobus-admin"><b>simovilab/infobus-admin</b></a><br><sub>Administrative interface for managing passenger information services and controlling content distribution across multip…</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/salazarsebas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salazarsebas/cougr"><b>salazarsebas/cougr</b></a><br><sub>ECS framework for on-chain games on Stellar 🎮</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">178</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">98</td>
-<td><img src="https://github.com/javy-fernandez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javy-fernandez/datacraft"><b>javy-fernandez/datacraft</b></a><br><sub>DataGrip-style database client for macOS, Windows and Linux.</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">13</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/pencelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pencelab/CollapsingToolbarInCompose"><b>pencelab/CollapsingToolbarInCompose</b></a><br><sub>A Coordinator Layout-like component in Jetpack Compose.</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/edurojasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edurojasr/Windows-Terminal-Night-Owl-Theme"><b>edurojasr/Windows-Terminal-Night-Owl-Theme</b></a><br><sub>Color schemes inspired by the Night Owl theme for VS Code by Sarah Drasner for Windows Terminal</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">8</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/salazarsebas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salazarsebas/cougr"><b>salazarsebas/cougr</b></a><br><sub>ECS framework for on-chain games on Stellar 🎮</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">178</td>
+<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -743,7 +743,7 @@
 | C++ | 3 | █▎ | 739 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
 | PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
 | Ruby | 3 | █▎ | 563 | #20 <a href="https://github.com/apokalipto/devise_saml_authenticatable">apokalipto/devise&#95;saml&#95;authenticatable</a> |
-| Rust | 3 | █▎ | 303 | #44 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
+| Rust | 3 | █▎ | 305 | #44 <a href="https://github.com/ixpantia/faucet">ixpantia/faucet</a> |
 | Jupyter Notebook | 2 | ▉ | 545 | #12 <a href="https://github.com/improbabilidades/PyX">improbabilidades/PyX</a> |
 | Go | 2 | ▉ | 435 | #28 <a href="https://github.com/ctreminiom/go-atlassian">ctreminiom/go-atlassian</a> |
 | CSS | 2 | ▉ | 386 | #24 <a href="https://github.com/Klerith/curso-VSCode">Klerith/curso-VSCode</a> |
@@ -752,7 +752,7 @@
 | CoffeeScript | 1 | ▍ | 492 | #8 <a href="https://github.com/darkguy2008/parallelshell">darkguy2008/parallelshell</a> |
 | C# | 1 | ▍ | 96 | #74 <a href="https://github.com/ElNinjaGaiden/Dapper.DataRepositories">ElNinjaGaiden/Dapper.DataRepositories</a> |
 | Zig | 1 | ▍ | 93 | #79 <a href="https://github.com/gruebite/zzz">gruebite/zzz</a> |
-| Kotlin | 1 | ▍ | 83 | #99 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
+| Kotlin | 1 | ▍ | 83 | #98 <a href="https://github.com/pencelab/CollapsingToolbarInCompose">pencelab/CollapsingToolbarInCompose</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 83 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 82 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

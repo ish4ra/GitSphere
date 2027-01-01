@@ -36,29 +36,29 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mohn93"><img src="https://avatars.githubusercontent.com/u/11969733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohn93"><b>Mohaned Benmesken</b></a><br><sub>&#64;mohn93 · 60 followers</sub></td>
-<td align="right"><b>2,830</b></td>
-<td align="right">2,521</td>
-<td align="right">269</td>
+<td align="right"><b>2,820</b></td>
+<td align="right">2,513</td>
+<td align="right">267</td>
 <td align="right">4</td>
 <td align="right">15</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khengari77"><b>Abdulrahman Khengari</b></a><br><sub>&#64;khengari77 · 39 followers</sub></td>
-<td align="right"><b>2,268</b></td>
-<td align="right">1,596</td>
-<td align="right">387</td>
+<td align="right"><b>2,587</b></td>
+<td align="right">1,859</td>
+<td align="right">415</td>
 <td align="right">17</td>
-<td align="right">240</td>
+<td align="right">268</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/AbdurahmanAlmehdi"><img src="https://avatars.githubusercontent.com/u/56024526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdurahmanAlmehdi"><b>Abdurahman Ibrahem</b></a><br><sub>&#64;AbdurahmanAlmehdi · 14 followers</sub></td>
-<td align="right"><b>1,822</b></td>
-<td align="right">1,385</td>
-<td align="right">277</td>
-<td align="right">2</td>
-<td align="right">100</td>
+<td align="right"><b>1,956</b></td>
+<td align="right">1,471</td>
+<td align="right">322</td>
+<td align="right">13</td>
+<td align="right">105</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1536,9 +1536,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **387** | #3 |
-| 🥈 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **277** | #4 |
-| 🥉 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **269** | #2 |
+| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **415** | #3 |
+| 🥈 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **322** | #4 |
+| 🥉 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **267** | #2 |
 | 4 | [Mohamed Elkmeshi](https://github.com/MElkmeshi) <sub>&#64;MElkmeshi</sub> | **209** | #8 |
 | 5 | [Makhlwf](https://github.com/makhlwf) <sub>&#64;makhlwf</sub> | **149** | #20 |
 | 6 | [Othman Haba (ง&#39;̀-&#39;́)ง](https://github.com/OthmanHaba) <sub>&#64;OthmanHaba</sub> | **118** | #5 |
@@ -1559,11 +1559,11 @@
 | 🥉 | [Omar Elkaleh](https://github.com/Kaleh7) <sub>&#64;Kaleh7</sub> | **16** | #110 |
 | 4 | [Abdullah Ishtiwy](https://github.com/alslimany) <sub>&#64;alslimany</sub> | **15** | #45 |
 | 5 | [Ramadan Osama Swedik](https://github.com/Ramadan-Swedik) <sub>&#64;Ramadan-Swedik</sub> | **14** | #24 |
-| 6 | [Eiad Oumer](https://github.com/eiadoumer) <sub>&#64;eiadoumer</sub> | **11** | #90 |
-| 7 | [Monther](https://github.com/Monther-bug) <sub>&#64;Monther-bug</sub> | **7** | #36 |
-| 8 | [Marwan Elamami](https://github.com/marwanelamami) <sub>&#64;marwanelamami</sub> | **6** | #47 |
-| 9 | [Ahmed Al-forjani](https://github.com/Ahmedelforjani) <sub>&#64;Ahmedelforjani</sub> | **5** | #282 |
-| 10 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **4** | #2 |
+| 6 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **13** | #4 |
+| 7 | [Eiad Oumer](https://github.com/eiadoumer) <sub>&#64;eiadoumer</sub> | **11** | #90 |
+| 8 | [Monther](https://github.com/Monther-bug) <sub>&#64;Monther-bug</sub> | **7** | #36 |
+| 9 | [Marwan Elamami](https://github.com/marwanelamami) <sub>&#64;marwanelamami</sub> | **6** | #47 |
+| 10 | [Ahmed Al-forjani](https://github.com/Ahmedelforjani) <sub>&#64;Ahmedelforjani</sub> | **5** | #282 |
 
 </details>
 
@@ -1572,10 +1572,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **240** | #3 |
+| 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **268** | #3 |
 | 🥈 | [Mohamed S. Belaid](https://github.com/x414i) <sub>&#64;x414i</sub> | **164** | #17 |
 | 🥉 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **130** | #18 |
-| 4 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **100** | #4 |
+| 4 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **105** | #4 |
 | 5 | [Makhlwf](https://github.com/makhlwf) <sub>&#64;makhlwf</sub> | **39** | #20 |
 | 6 | [Abdul Rahman Rushdi](https://github.com/ABD2005LY) <sub>&#64;ABD2005LY</sub> | **35** | #88 |
 | 7 | [Abdullah Ishtiwy](https://github.com/alslimany) <sub>&#64;alslimany</sub> | **34** | #45 |

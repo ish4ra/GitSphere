@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟢 323</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 137</sub> |
+| <a href="../new-caledonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/new-caledonia.md">👥<br><sub>Developers</sub><br><sub>🟢 323</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 139</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>137</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>139</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NC.json">JSON</a>
 
 </div>
 
@@ -908,16 +908,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/horyaounine99-eng"><img src="https://avatars.githubusercontent.com/u/313988681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horyaounine99-eng"><b>ounine</b></a><br><sub>&#64;horyaounine99-eng · 0 followers</sub></td>
+<td><a href="https://github.com/Joram-Helium"><img src="https://avatars.githubusercontent.com/u/107384074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joram-Helium"><b>Joram Rivaton</b></a><br><sub>&#64;Joram-Helium · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/LaProDZz"><img src="https://avatars.githubusercontent.com/u/214738965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaProDZz"><b>WW</b></a><br><sub>&#64;LaProDZz · 0 followers</sub></td>
+<td><a href="https://github.com/horyaounine99-eng"><img src="https://avatars.githubusercontent.com/u/313988681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horyaounine99-eng"><b>ounine</b></a><br><sub>&#64;horyaounine99-eng · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -927,50 +927,52 @@
 </tbody>
 </table>
 
-### Ranks 101–137
+### Ranks 101–139
 
 <details>
-<summary><b>Ranks 101–137</b></summary>
+<summary><b>Ranks 101–139</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ounine horya](https://github.com/yaya148) <sub>&#64;yaya148</sub> | **3** | 1 | 0 | 0 | 0 |
-| 102 | [Etienne Tack](https://github.com/etiennetack) <sub>&#64;etiennetack</sub> | **3** | 0 | 0 | 0 | 2 |
-| 103 | [Jérôme Alet](https://github.com/tamere-allo-peter) <sub>&#64;tamere-allo-peter</sub> | **3** | 0 | 0 | 0 | 3 |
-| 104 | [Daniel Santos](https://github.com/Dougniel) <sub>&#64;Dougniel</sub> | **2** | 1 | 0 | 0 | 1 |
-| 105 | [Philippe](https://github.com/2847COM) <sub>&#64;2847COM</sub> | **2** | 0 | 0 | 0 | 0 |
-| 106 | [Liam C.](https://github.com/liamcha2012) <sub>&#64;liamcha2012</sub> | **2** | 0 | 0 | 0 | 2 |
-| 107 | [lours974](https://github.com/lours974) <sub>&#64;lours974</sub> | **2** | 0 | 0 | 0 | 2 |
-| 108 | [Frederic Mone](https://github.com/fm0376) <sub>&#64;fm0376</sub> | **2** | 0 | 0 | 0 | 0 |
-| 109 | [Frederique Lesne Chesher](https://github.com/FrederiqueLesne) <sub>&#64;FrederiqueLesne</sub> | **2** | 0 | 0 | 0 | 2 |
-| 110 | [Chen Liu](https://github.com/hollis-reed580ib) <sub>&#64;hollis-reed580ib</sub> | **2** | 0 | 0 | 0 | 0 |
-| 111 | [landrygvvv](https://github.com/landrygvvv) <sub>&#64;landrygvvv</sub> | **2** | 0 | 0 | 0 | 0 |
-| 112 | [Nicolas HELLOUIN](https://github.com/nikhelnc) <sub>&#64;nikhelnc</sub> | **2** | 0 | 0 | 0 | 0 |
-| 113 | [Xavier Petit](https://github.com/XavPe) <sub>&#64;XavPe</sub> | **2** | 0 | 1 | 0 | 0 |
-| 114 | [Fabrice DUJARDIN](https://github.com/fabricedujardinportfolio) <sub>&#64;fabricedujardinportfolio</sub> | **1** | 1 | 0 | 0 | 0 |
-| 115 | [Stefan Speter](https://github.com/StefanSpeter) <sub>&#64;StefanSpeter</sub> | **1** | 1 | 0 | 0 | 0 |
-| 116 | [Zoé](https://github.com/ZoeThivet) <sub>&#64;ZoeThivet</sub> | **1** | 0 | 0 | 0 | 1 |
-| 117 | [Clara Savary](https://github.com/savarycl) <sub>&#64;savarycl</sub> | **1** | 0 | 0 | 0 | 1 |
-| 118 | [Anthony Ng pan](https://github.com/xd390) <sub>&#64;xd390</sub> | **1** | 0 | 0 | 0 | 1 |
-| 119 | [Gildas](https://github.com/gildas-declercq) <sub>&#64;gildas-declercq</sub> | **1** | 0 | 0 | 0 | 1 |
-| 120 | [Melvin Deplanque](https://github.com/melvind94) <sub>&#64;melvind94</sub> | **1** | 0 | 0 | 0 | 0 |
-| 121 | [Cynthia TAHIATA](https://github.com/5054TAH) <sub>&#64;5054TAH</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [AdagioLegacy](https://github.com/adagiolegacy-official) <sub>&#64;adagiolegacy-official</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Alicia Diacoma](https://github.com/aliciadkma29) <sub>&#64;aliciadkma29</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [Apete](https://github.com/Apete-D) <sub>&#64;Apete-D</sub> | **1** | 0 | 0 | 0 | 0 |
-| 125 | [Camille LEPORI](https://github.com/clepori) <sub>&#64;clepori</sub> | **1** | 0 | 0 | 0 | 1 |
-| 126 | [Numa NC](https://github.com/enumanc) <sub>&#64;enumanc</sub> | **1** | 0 | 0 | 0 | 1 |
-| 127 | [François Pinault](https://github.com/fpinault988) <sub>&#64;fpinault988</sub> | **1** | 0 | 0 | 0 | 0 |
-| 128 | [Jérôme Beguinot](https://github.com/jbeguinot) <sub>&#64;jbeguinot</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [FONT Lionel](https://github.com/LionelFONT) <sub>&#64;LionelFONT</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [ludNdev](https://github.com/ludNdev98) <sub>&#64;ludNdev98</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [mynetnc](https://github.com/mynetnc) <sub>&#64;mynetnc</sub> | **1** | 0 | 0 | 0 | 1 |
-| 132 | [Nadia Dubois](https://github.com/nolan830p) <sub>&#64;nolan830p</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [Rodger HAMMER](https://github.com/rodgerhammer) <sub>&#64;rodgerhammer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [Sud Tourisme](https://github.com/Sud-Tourisme) <sub>&#64;Sud-Tourisme</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
-| 136 | [Tamfraicheur](https://github.com/tamfraicheur-emilie) <sub>&#64;tamfraicheur-emilie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 137 | [Hennerick ROY](https://github.com/Workload-HR) <sub>&#64;Workload-HR</sub> | **1** | 0 | 0 | 0 | 0 |
+| 101 | [WW](https://github.com/LaProDZz) <sub>&#64;LaProDZz</sub> | **3** | 1 | 0 | 0 | 0 |
+| 102 | [Ounine horya](https://github.com/yaya148) <sub>&#64;yaya148</sub> | **3** | 1 | 0 | 0 | 0 |
+| 103 | [Etienne Tack](https://github.com/etiennetack) <sub>&#64;etiennetack</sub> | **3** | 0 | 0 | 0 | 2 |
+| 104 | [Jérôme Alet](https://github.com/tamere-allo-peter) <sub>&#64;tamere-allo-peter</sub> | **3** | 0 | 0 | 0 | 3 |
+| 105 | [Daniel Santos](https://github.com/Dougniel) <sub>&#64;Dougniel</sub> | **2** | 1 | 0 | 0 | 1 |
+| 106 | [Philippe](https://github.com/2847COM) <sub>&#64;2847COM</sub> | **2** | 0 | 0 | 0 | 0 |
+| 107 | [Liam C.](https://github.com/liamcha2012) <sub>&#64;liamcha2012</sub> | **2** | 0 | 0 | 0 | 2 |
+| 108 | [lours974](https://github.com/lours974) <sub>&#64;lours974</sub> | **2** | 0 | 0 | 0 | 2 |
+| 109 | [Frederic Mone](https://github.com/fm0376) <sub>&#64;fm0376</sub> | **2** | 0 | 0 | 0 | 0 |
+| 110 | [Frederique Lesne Chesher](https://github.com/FrederiqueLesne) <sub>&#64;FrederiqueLesne</sub> | **2** | 0 | 0 | 0 | 2 |
+| 111 | [Chen Liu](https://github.com/hollis-reed580ib) <sub>&#64;hollis-reed580ib</sub> | **2** | 0 | 0 | 0 | 0 |
+| 112 | [landrygvvv](https://github.com/landrygvvv) <sub>&#64;landrygvvv</sub> | **2** | 0 | 0 | 0 | 0 |
+| 113 | [Nicolas HELLOUIN](https://github.com/nikhelnc) <sub>&#64;nikhelnc</sub> | **2** | 0 | 0 | 0 | 0 |
+| 114 | [Xavier Petit](https://github.com/XavPe) <sub>&#64;XavPe</sub> | **2** | 0 | 1 | 0 | 0 |
+| 115 | [Fabrice DUJARDIN](https://github.com/fabricedujardinportfolio) <sub>&#64;fabricedujardinportfolio</sub> | **1** | 1 | 0 | 0 | 0 |
+| 116 | [Stefan Speter](https://github.com/StefanSpeter) <sub>&#64;StefanSpeter</sub> | **1** | 1 | 0 | 0 | 0 |
+| 117 | [Zoé](https://github.com/ZoeThivet) <sub>&#64;ZoeThivet</sub> | **1** | 0 | 0 | 0 | 1 |
+| 118 | [Clara Savary](https://github.com/savarycl) <sub>&#64;savarycl</sub> | **1** | 0 | 0 | 0 | 1 |
+| 119 | [Anthony Ng pan](https://github.com/xd390) <sub>&#64;xd390</sub> | **1** | 0 | 0 | 0 | 1 |
+| 120 | [Gildas](https://github.com/gildas-declercq) <sub>&#64;gildas-declercq</sub> | **1** | 0 | 0 | 0 | 1 |
+| 121 | [Melvin Deplanque](https://github.com/melvind94) <sub>&#64;melvind94</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [Cynthia TAHIATA](https://github.com/5054TAH) <sub>&#64;5054TAH</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [AdagioLegacy](https://github.com/adagiolegacy-official) <sub>&#64;adagiolegacy-official</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Alicia Diacoma](https://github.com/aliciadkma29) <sub>&#64;aliciadkma29</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Apete](https://github.com/Apete-D) <sub>&#64;Apete-D</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Camille LEPORI](https://github.com/clepori) <sub>&#64;clepori</sub> | **1** | 0 | 0 | 0 | 1 |
+| 127 | [Numa NC](https://github.com/enumanc) <sub>&#64;enumanc</sub> | **1** | 0 | 0 | 0 | 1 |
+| 128 | [François Pinault](https://github.com/fpinault988) <sub>&#64;fpinault988</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Jérôme Beguinot](https://github.com/jbeguinot) <sub>&#64;jbeguinot</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [FONT Lionel](https://github.com/LionelFONT) <sub>&#64;LionelFONT</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [ludNdev](https://github.com/ludNdev98) <sub>&#64;ludNdev98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 132 | [Manley.B](https://github.com/manleybouille) <sub>&#64;manleybouille</sub> | **1** | 0 | 0 | 0 | 0 |
+| 133 | [mynetnc](https://github.com/mynetnc) <sub>&#64;mynetnc</sub> | **1** | 0 | 0 | 0 | 1 |
+| 134 | [Nadia Dubois](https://github.com/nolan830p) <sub>&#64;nolan830p</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Rodger HAMMER](https://github.com/rodgerhammer) <sub>&#64;rodgerhammer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Sud Tourisme](https://github.com/Sud-Tourisme) <sub>&#64;Sud-Tourisme</sub> | **1** | 0 | 0 | 0 | 0 |
+| 137 | [Sylvain Agostini](https://github.com/SylvainAGO) <sub>&#64;SylvainAGO</sub> | **1** | 0 | 0 | 0 | 1 |
+| 138 | [Tamfraicheur](https://github.com/tamfraicheur-emilie) <sub>&#64;tamfraicheur-emilie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 139 | [Hennerick ROY](https://github.com/Workload-HR) <sub>&#64;Workload-HR</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1033,8 +1035,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 321 of 323 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 323 of 323 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

@@ -1069,9 +1069,9 @@
 | 233 | [Carlos Hoyo Liddle](https://github.com/carloshoyo) <sub>&#64;carloshoyo</sub> | **59** | 56 | 0 | 0 | 0 |
 | 234 | [Alejandro de la Plata Ramos](https://github.com/Superkorlas) <sub>&#64;Superkorlas</sub> | **59** | 51 | 6 | 0 | 0 |
 | 235 | [Pedro Vílchez Peña](https://github.com/NuMeRo-999) <sub>&#64;NuMeRo-999</sub> | **59** | 45 | 6 | 0 | 4 |
-| 236 | [pablo moliz](https://github.com/pablomlz) <sub>&#64;pablomlz</sub> | **59** | 3 | 0 | 1 | 54 |
-| 237 | [Christian](https://github.com/christianjosue) <sub>&#64;christianjosue</sub> | **58** | 57 | 0 | 0 | 0 |
-| 238 | [Tomás Serrano Borrego](https://github.com/tomaas05) <sub>&#64;tomaas05</sub> | **58** | 33 | 21 | 0 | 1 |
+| 236 | [Christian](https://github.com/christianjosue) <sub>&#64;christianjosue</sub> | **58** | 57 | 0 | 0 | 0 |
+| 237 | [Tomás Serrano Borrego](https://github.com/tomaas05) <sub>&#64;tomaas05</sub> | **58** | 33 | 21 | 0 | 1 |
+| 238 | [pablo moliz](https://github.com/pablomlz) <sub>&#64;pablomlz</sub> | **58** | 3 | 0 | 1 | 53 |
 | 239 | [David Galindo Páramo](https://github.com/davidglnd) <sub>&#64;davidglnd</sub> | **57** | 43 | 4 | 0 | 7 |
 | 240 | [Carlos López](https://github.com/carloslmo) <sub>&#64;carloslmo</sub> | **57** | 37 | 12 | 0 | 7 |
 | 241 | [amamedev](https://github.com/amamedev) <sub>&#64;amamedev</sub> | **56** | 52 | 0 | 0 | 0 |

@@ -472,255 +472,255 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/umicom-foundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umicom-foundation/Bits2Banking"><b>umicom-foundation/Bits2Banking</b></a><br><sub>An open book project teaching computing from bits to banking — operating systems, programming, databases, networking, s…</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><img src="https://github.com/shaneom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaneom/sln-opener"><b>shaneom/sln-opener</b></a><br><sub>A simple command line tool for opening visual studio solutions.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/adb-idme"><b>bengris32/adb-idme</b></a><br><sub>adb-idme is a script that patches IDME to enable ADB access (and serial console) on most Amazon MediaTek devices.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/DTS_unpacker"><b>bengris32/DTS&#95;unpacker</b></a><br><sub>Python script to unpack hisi DTS.img images</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/dive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dive/ghostty-tip-changelog"><b>dive/ghostty-tip-changelog</b></a><br><sub>A friendly changelog for Ghostty’s tip (nightly) version releases</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/PerpetualBeta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PerpetualBeta/MenuTidy"><b>PerpetualBeta/MenuTidy</b></a><br><sub>A lightweight macOS menu bar manager that collapses third-party icons behind a chevron.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/craigiswayne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craigiswayne/prototype"><b>craigiswayne/prototype</b></a><br><sub>real time front end tool</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/bcbtool"><b>bengris32/bcbtool</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/ingenic_audioplayer"><b>bengris32/ingenic&#95;audioplayer</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/PerpetualBeta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PerpetualBeta/Strataris"><b>PerpetualBeta/Strataris</b></a><br><sub>Strataris: Galactic Colony Defence — a ~1 MB native macOS mesh-terrain colony-defence shoot-&#39;em-up, with zero asset fil…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/stavinski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavinski/loopback-example-multitenancy"><b>stavinski/loopback-example-multitenancy</b></a><br><sub>Enabling multi-tenancy data partitioning in Loopback</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/AndrewIOM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewIOM/global-pollen-project_archive"><b>AndrewIOM/global-pollen-project&#95;archive</b></a> <sub>archived</sub><br><sub>The Global Pollen Project is a web application for the digitisation of pollen reference material, and the crowdsourced…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/coylemichael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coylemichael/drift"><b>coylemichael/drift</b></a><br><sub>Drift is a lightweight context engineering system for maintaining continuity across agent sessions.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/jonnyirwin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonnyirwin/zmk-config"><b>jonnyirwin/zmk-config</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Manx-forge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manx-forge/manx-forge.github.io"><b>Manx-forge/manx-forge.github.io</b></a><br><sub>A collection of computer-readable digital resources for the Manx language.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/PerpetualBeta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PerpetualBeta/Image-Director"><b>PerpetualBeta/Image-Director</b></a> <sub>archived</sub><br><sub>Image Director is a fast, versatile, non-destructive library for handling common imaging tasks on a dynamic website. Mu…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/winter0x11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winter0x11/dotfiles"><b>winter0x11/dotfiles</b></a><br><sub>My i3/sway config</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><img src="https://github.com/winter0x11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/winter0x11/Rook-Engine"><b>winter0x11/Rook-Engine</b></a><br><sub>A lightweight hobby physics engine for Linux, built with C++ and OpenGL.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><img src="https://github.com/ybubuzi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ybubuzi/electron-template"><b>ybubuzi/electron-template</b></a><br><sub>使用electron-vite搭建的ipc优雅管理的模板项目</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><img src="https://github.com/lukawarren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukawarren/Lorien-Legacies"><b>lukawarren/Lorien-Legacies</b></a> <sub>archived</sub><br><sub>A Minecraft mod that seeks to recreate Lorien Legacies</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/AndrewIOM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrewIOM/thalloo"><b>AndrewIOM/thalloo</b></a><br><sub>A simple, static framework for visualising geo-temporal datasets</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/android_kernel_realme_mt6785"><b>bengris32/android&#95;kernel&#95;realme&#95;mt6785</b></a> <sub>archived</sub><br><sub>Realme 8 kernel source</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/DanAnkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanAnkers/fldigi"><b>DanAnkers/fldigi</b></a><br><sub>FLDigi - with in progress digital voice branch</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/NiallMKelly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiallMKelly/URL-Shortener-Laravel4"><b>NiallMKelly/URL-Shortener-Laravel4</b></a><br><sub>Basic URL Shortener built with Laravel 4</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/recone83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/recone83/BloodMuUI"><b>recone83/BloodMuUI</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/AdamDIOM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdamDIOM/AdamDIOM"><b>AdamDIOM/AdamDIOM</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/andykwoods.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andykwoods/FragmentUtil"><b>andykwoods/FragmentUtil</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/antcooper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antcooper/nl2li"><b>antcooper/nl2li</b></a><br><sub>Craft CMS Twig filter for newline to list item</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/baroflix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baroflix/baroflix.github.io"><b>baroflix/baroflix.github.io</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/bengris32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bengris32/liblk"><b>bengris32/liblk</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/casinocoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casinocoin/assets"><b>casinocoin/assets</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/casinocoin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/casinocoin/casinocoin-token-wallet"><b>casinocoin/casinocoin-token-wallet</b></a><br><sub>CasinoCoin Token Wallet for the Desktop</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/dominichubble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominichubble/investor-sentiment-dashboard"><b>dominichubble/investor-sentiment-dashboard</b></a><br><sub>A Final Year Project using NLP and time-series analysis to collect data from Reddit, Twitter/X, and financial news. App…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Gwiilo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gwiilo/CrocodilesSuck"><b>Gwiilo/CrocodilesSuck</b></a><br><sub>CROCODILES SUCK</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Manx-forge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Manx-forge/loayr"><b>Manx-forge/loayr</b></a> <sub>archived</sub><br><sub>Speech transcription datasets for the evaluation of Manx speech technologies</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/observium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/observium/distroscript"><b>observium/distroscript</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/stavinski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stavinski/angular-geo-maplocation"><b>stavinski/angular-geo-maplocation</b></a><br><sub>An angular directive for marking a geo-location on a map</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,28 +728,27 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by JavaScript (14 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 14 | ████████ | 12k | #2 <a href="https://github.com/jackmoore/autosize">jackmoore/autosize</a> |
-| Python | 13 | ███████▍ | 241 | #9 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
-| TypeScript | 11 | ██████▎ | 338 | #7 <a href="https://github.com/thomas-coldwell/expo-image-editor">thomas-coldwell/expo-image-editor</a> |
-| No language detected | 10 | █████▊ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
-| C | 10 | █████▊ | 235 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |
-| C# | 6 | ███▍ | 44 | #36 <a href="https://github.com/braydie/Scientist.NET">braydie/Scientist.NET</a> |
-| CSS | 5 | ██▉ | 105 | #12 <a href="https://github.com/braydie/PragProgTips">braydie/PragProgTips</a> |
-| Swift | 5 | ██▉ | 37 | #34 <a href="https://github.com/PerpetualBeta/WindowPin">PerpetualBeta/WindowPin</a> |
-| PHP | 5 | ██▉ | 25 | #48 <a href="https://github.com/PerpetualBeta/MySQL_Diff">PerpetualBeta/MySQL&#95;Diff</a> |
-| Shell | 4 | ██▎ | 107 | #11 <a href="https://github.com/CubLinux/one">CubLinux/one</a> |
-| Go | 3 | █▊ | 130 | #8 <a href="https://github.com/iDigitalFlame/XMT">iDigitalFlame/XMT</a> |
-| Objective-C | 3 | █▊ | 68 | #21 <a href="https://github.com/PerpetualBeta/RainbowApple">PerpetualBeta/RainbowApple</a> |
-| Java | 3 | █▊ | 29 | #25 <a href="https://github.com/BambooOrg/CustomDiscs-SVC">BambooOrg/CustomDiscs-SVC</a> |
-| C++ | 3 | █▊ | 17 | #39 <a href="https://github.com/winter0x11/Deadeye">winter0x11/Deadeye</a> |
+| JavaScript | 15 | ████████ | 12k | #2 <a href="https://github.com/jackmoore/autosize">jackmoore/autosize</a> |
+| Python | 13 | ██████▉ | 241 | #9 <a href="https://github.com/aquacash5/magic-wormhole-exe">aquacash5/magic-wormhole-exe</a> |
+| TypeScript | 11 | █████▉ | 338 | #7 <a href="https://github.com/thomas-coldwell/expo-image-editor">thomas-coldwell/expo-image-editor</a> |
+| No language detected | 10 | █████▍ | 16k | #1 <a href="https://github.com/braydie/HowToBeAProgrammer">braydie/HowToBeAProgrammer</a> |
+| C | 10 | █████▍ | 235 | #13 <a href="https://github.com/agniv-the-marker/haskell-os">agniv-the-marker/haskell-os</a> |
+| C# | 6 | ███▎ | 44 | #36 <a href="https://github.com/braydie/Scientist.NET">braydie/Scientist.NET</a> |
+| CSS | 5 | ██▋ | 105 | #12 <a href="https://github.com/braydie/PragProgTips">braydie/PragProgTips</a> |
+| Swift | 5 | ██▋ | 37 | #34 <a href="https://github.com/PerpetualBeta/WindowPin">PerpetualBeta/WindowPin</a> |
+| PHP | 5 | ██▋ | 25 | #48 <a href="https://github.com/PerpetualBeta/MySQL_Diff">PerpetualBeta/MySQL&#95;Diff</a> |
+| Shell | 4 | ██▏ | 107 | #11 <a href="https://github.com/CubLinux/one">CubLinux/one</a> |
+| Go | 3 | █▋ | 130 | #8 <a href="https://github.com/iDigitalFlame/XMT">iDigitalFlame/XMT</a> |
+| Objective-C | 3 | █▋ | 68 | #21 <a href="https://github.com/PerpetualBeta/RainbowApple">PerpetualBeta/RainbowApple</a> |
+| Java | 3 | █▋ | 29 | #25 <a href="https://github.com/BambooOrg/CustomDiscs-SVC">BambooOrg/CustomDiscs-SVC</a> |
+| C++ | 3 | █▋ | 17 | #39 <a href="https://github.com/winter0x11/Deadeye">winter0x11/Deadeye</a> |
 | F# | 2 | █▏ | 21 | #35 <a href="https://github.com/AndrewIOM/bristlecone">AndrewIOM/bristlecone</a> |
-| Batchfile | 1 | ▋ | 220 | #6 <a href="https://github.com/lproven/usb-dos">lproven/usb-dos</a> |
-| Visual Basic | 1 | ▋ | 8 | #52 <a href="https://github.com/lwangenheim/RedTeam">lwangenheim/RedTeam</a> |
-| HTML | 1 | ▋ | 5 | #65 <a href="https://github.com/umicom-foundation/Bits2Banking">umicom-foundation/Bits2Banking</a> |
+| Batchfile | 1 | ▌ | 220 | #6 <a href="https://github.com/lproven/usb-dos">lproven/usb-dos</a> |
+| Visual Basic | 1 | ▌ | 8 | #52 <a href="https://github.com/lwangenheim/RedTeam">lwangenheim/RedTeam</a> |
 
 </details>
 
@@ -758,7 +757,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3 stars; 149 attributed candidates are tracked.
 - 103 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
