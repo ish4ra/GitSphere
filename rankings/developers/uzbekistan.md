@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Dilshod Murtazoyev](https://github.com/Murtazoyev) <sub>&#64;Murtazoyev</sub> | **120** | 16 | <sub>Uzbekistan, Bukhara, Tashkent</sub> |
-| 102 | [UMIDBEK](https://github.com/Matyoqubov2010) <sub>&#64;Matyoqubov2010</sub> | **119** | 83 | <sub>Uzbekistan</sub> |
+| 101 | [UMIDBEK](https://github.com/Matyoqubov2010) <sub>&#64;Matyoqubov2010</sub> | **120** | 83 | <sub>Uzbekistan</sub> |
+| 102 | [Dilshod Murtazoyev](https://github.com/Murtazoyev) <sub>&#64;Murtazoyev</sub> | **120** | 16 | <sub>Uzbekistan, Bukhara, Tashkent</sub> |
 | 103 | [zilola](https://github.com/Zilola-Nazarova) <sub>&#64;Zilola-Nazarova</sub> | **118** | 102 | <sub>Tashkent, Uzbekistan</sub> |
 | 104 | [asad](https://github.com/Acadbek) <sub>&#64;Acadbek</sub> | **118** | 91 | <sub>Fergana, Uzbekistan</sub> |
 | 105 | [Jumabek Alikhan](https://github.com/Jumabek) <sub>&#64;Jumabek</sub> | **118** | 38 | <sub>Namangan, Uzbekistan</sub> |
@@ -1054,7 +1054,7 @@
 | 412 | [Asadbek](https://github.com/Asadbek-IP) <sub>&#64;Asadbek-IP</sub> | **37** | 97 | <sub>Uzbekistan, Urgench</sub> |
 | 413 | [Mohida](https://github.com/mohiiodilbekova-ctrl) <sub>&#64;mohiiodilbekova-ctrl</sub> | **37** | 74 | <sub>Xiva, Uzbekistan</sub> |
 | 414 | [Abduvoitov](https://github.com/Muhammadqodir) <sub>&#64;Muhammadqodir</sub> | **37** | 72 | <sub>Fergana, Uzbekistan</sub> |
-| 415 | [Omonullo Raimkulov](https://github.com/omon212) <sub>&#64;omon212</sub> | **37** | 69 | <sub>Uzbekistan, Tashkent</sub> |
+| 415 | [Omonullo Raimkulov](https://github.com/omon212) <sub>&#64;omon212</sub> | **37** | 70 | <sub>Uzbekistan, Tashkent</sub> |
 | 416 | [Husan](https://github.com/hwandev12) <sub>&#64;hwandev12</sub> | **37** | 49 | <sub>Andijan</sub> |
 | 417 | [Firdavs Normurodov](https://github.com/firdavsdev07) <sub>&#64;firdavsdev07</sub> | **37** | 46 | <sub>Tashkent, Uzbekistan</sub> |
 | 418 | [Otabek Abdiraimov](https://github.com/abdiraimov-otabek) <sub>&#64;abdiraimov-otabek</sub> | **37** | 42 | <sub>Tashkent, Uzbekistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 26 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

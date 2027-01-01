@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,838</b></td>
+<td align="right"><b>1,839</b></td>
 <td align="right">32</td>
 <td><sub>Belarus</sub></td>
 </tr>

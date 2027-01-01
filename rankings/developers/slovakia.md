@@ -507,31 +507,31 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">31</td>
+<td><sub>Slovakia, Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/tomaskovacik"><img src="https://avatars.githubusercontent.com/u/4346464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaskovacik"><b>Tomáš Kováčik</b></a><br><sub>&#64;tomaskovacik</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">96</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/robertvazan"><img src="https://avatars.githubusercontent.com/u/3514517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertvazan"><b>Robert Važan</b></a><br><sub>&#64;robertvazan</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">59</td>
 <td><sub>Bratislava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/reneklacan"><img src="https://avatars.githubusercontent.com/u/1935686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneklacan"><b>René Klačan</b></a><br><sub>&#64;reneklacan</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">36</td>
 <td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">31</td>
-<td><sub>Slovakia, Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 74 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

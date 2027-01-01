@@ -984,8 +984,8 @@
 | 148 | [nohack1212](https://github.com/nohack1212) <sub>&#64;nohack1212</sub> | **219** | 207 | 0 | 0 | 0 |
 | 149 | [Pierre-Claver Koko Banywerha](https://github.com/pierreclaverkoko) <sub>&#64;pierreclaverkoko</sub> | **217** | 195 | 21 | 0 | 0 |
 | 150 | [Yves Kalume](https://github.com/yveskalume) <sub>&#64;yveskalume</sub> | **216** | 162 | 31 | 3 | 10 |
-| 151 | [Adam Chris Kayungura](https://github.com/Siri6k) <sub>&#64;Siri6k</sub> | **213** | 208 | 0 | 0 | 0 |
-| 152 | [Junior Asosa](https://github.com/BlackJr-Git) <sub>&#64;BlackJr-Git</sub> | **213** | 204 | 0 | 0 | 0 |
+| 151 | [Junior Asosa](https://github.com/BlackJr-Git) <sub>&#64;BlackJr-Git</sub> | **215** | 206 | 0 | 0 | 0 |
+| 152 | [Adam Chris Kayungura](https://github.com/Siri6k) <sub>&#64;Siri6k</sub> | **213** | 208 | 0 | 0 | 0 |
 | 153 | [super saiyan](https://github.com/alainkatayi) <sub>&#64;alainkatayi</sub> | **213** | 182 | 17 | 0 | 0 |
 | 154 | [Théo Balick](https://github.com/Balick) <sub>&#64;Balick</sub> | **213** | 165 | 42 | 2 | 0 |
 | 155 | [&#95;tegrakmd](https://github.com/tegrakmd) <sub>&#64;tegrakmd</sub> | **209** | 179 | 11 | 0 | 0 |
@@ -1123,11 +1123,11 @@
 | 279 | [octavio wina](https://github.com/octacode12) <sub>&#64;octacode12</sub> | **93** | 85 | 2 | 0 | 0 |
 | 280 | [Gaetan Abio Bamongoyo](https://github.com/Gaetan-bamongoyo) <sub>&#64;Gaetan-bamongoyo</sub> | **93** | 79 | 7 | 0 | 0 |
 | 281 | [Argon Dev](https://github.com/vongotha) <sub>&#64;vongotha</sub> | **92** | 78 | 5 | 0 | 0 |
-| 282 | [Disidi](https://github.com/Joel-Lavia) <sub>&#64;Joel-Lavia</sub> | **92** | 73 | 9 | 0 | 1 |
-| 283 | [imani](https://github.com/imani08) <sub>&#64;imani08</sub> | **92** | 61 | 5 | 0 | 15 |
-| 284 | [Gaston Lokanga](https://github.com/Gastonlok) <sub>&#64;Gastonlok</sub> | **91** | 86 | 0 | 0 | 0 |
-| 285 | [Lucius Amani](https://github.com/lucien-amani) <sub>&#64;lucien-amani</sub> | **91** | 82 | 0 | 0 | 0 |
-| 286 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **91** | 76 | 1 | 0 | 0 |
+| 282 | [imani](https://github.com/imani08) <sub>&#64;imani08</sub> | **92** | 61 | 5 | 0 | 15 |
+| 283 | [Gaston Lokanga](https://github.com/Gastonlok) <sub>&#64;Gastonlok</sub> | **91** | 86 | 0 | 0 | 0 |
+| 284 | [Lucius Amani](https://github.com/lucien-amani) <sub>&#64;lucien-amani</sub> | **91** | 82 | 0 | 0 | 0 |
+| 285 | [docre](https://github.com/docre170) <sub>&#64;docre170</sub> | **91** | 76 | 1 | 0 | 0 |
+| 286 | [Disidi](https://github.com/Joel-Lavia) <sub>&#64;Joel-Lavia</sub> | **91** | 73 | 9 | 0 | 1 |
 | 287 | [Roberto AHMAD](https://github.com/walikaletoworldrt-hue) <sub>&#64;walikaletoworldrt-hue</sub> | **89** | 86 | 0 | 0 | 0 |
 | 288 | [Jo Bless M](https://github.com/Jose-moyo) <sub>&#64;Jose-moyo</sub> | **89** | 67 | 1 | 0 | 2 |
 | 289 | [Michel Jules Kabinda](https://github.com/Ir-Michel-Dev) <sub>&#64;Ir-Michel-Dev</sub> | **88** | 83 | 0 | 0 | 0 |
@@ -1350,20 +1350,20 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [JOHN](https://github.com/weloLLDD) <sub>&#64;weloLLDD</sub> | **35** | 24 | 0 | 0 | 0 |
-| 502 | [KATUMBA TCHIBAMBE ALPHONSE](https://github.com/Alphonse243) <sub>&#64;Alphonse243</sub> | **35** | 21 | 1 | 0 | 0 |
-| 503 | [MAGENE Sem Joel](https://github.com/Jomagene) <sub>&#64;Jomagene</sub> | **34** | 31 | 1 | 0 | 0 |
-| 504 | [Parias&#64;Mukeba](https://github.com/PariasMukeba) <sub>&#64;PariasMukeba</sub> | **34** | 29 | 2 | 0 | 0 |
-| 505 | [Emmanuel BAGI](https://github.com/emmanuelbagin-eng) <sub>&#64;emmanuelbagin-eng</sub> | **34** | 28 | 0 | 0 | 0 |
-| 506 | [LeonTheEngineer](https://github.com/leonmanko) <sub>&#64;leonmanko</sub> | **34** | 27 | 4 | 0 | 0 |
-| 507 | [Eddy Okito](https://github.com/asserola) <sub>&#64;asserola</sub> | **34** | 27 | 0 | 0 | 0 |
-| 508 | [Paul Kafanda](https://github.com/paulkafanda) <sub>&#64;paulkafanda</sub> | **34** | 26 | 7 | 0 | 0 |
-| 509 | [BONCOEUR Namegabe](https://github.com/BoncSafarinamegabe) <sub>&#64;BoncSafarinamegabe</sub> | **34** | 22 | 0 | 0 | 0 |
-| 510 | [Josias Nteme](https://github.com/josias76) <sub>&#64;josias76</sub> | **34** | 21 | 1 | 0 | 0 |
-| 511 | [Rémy Mbuley](https://github.com/Remsonthebeat) <sub>&#64;Remsonthebeat</sub> | **33** | 27 | 2 | 0 | 0 |
-| 512 | [Junior Kabuya](https://github.com/zibu9) <sub>&#64;zibu9</sub> | **33** | 26 | 0 | 0 | 0 |
-| 513 | [Just&#95;&#95;Felicity ✨💻⚙️](https://github.com/JustFelicity) <sub>&#64;JustFelicity</sub> | **33** | 26 | 0 | 0 | 0 |
-| 514 | [Shadex-Nyx](https://github.com/Shadex-Nyx) <sub>&#64;Shadex-Nyx</sub> | **33** | 24 | 0 | 0 | 0 |
+| 501 | [KATUMBA TCHIBAMBE ALPHONSE](https://github.com/Alphonse243) <sub>&#64;Alphonse243</sub> | **35** | 21 | 1 | 0 | 0 |
+| 502 | [MAGENE Sem Joel](https://github.com/Jomagene) <sub>&#64;Jomagene</sub> | **34** | 31 | 1 | 0 | 0 |
+| 503 | [Parias&#64;Mukeba](https://github.com/PariasMukeba) <sub>&#64;PariasMukeba</sub> | **34** | 29 | 2 | 0 | 0 |
+| 504 | [Emmanuel BAGI](https://github.com/emmanuelbagin-eng) <sub>&#64;emmanuelbagin-eng</sub> | **34** | 28 | 0 | 0 | 0 |
+| 505 | [LeonTheEngineer](https://github.com/leonmanko) <sub>&#64;leonmanko</sub> | **34** | 27 | 4 | 0 | 0 |
+| 506 | [Eddy Okito](https://github.com/asserola) <sub>&#64;asserola</sub> | **34** | 27 | 0 | 0 | 0 |
+| 507 | [Paul Kafanda](https://github.com/paulkafanda) <sub>&#64;paulkafanda</sub> | **34** | 26 | 7 | 0 | 0 |
+| 508 | [BONCOEUR Namegabe](https://github.com/BoncSafarinamegabe) <sub>&#64;BoncSafarinamegabe</sub> | **34** | 22 | 0 | 0 | 0 |
+| 509 | [Josias Nteme](https://github.com/josias76) <sub>&#64;josias76</sub> | **34** | 21 | 1 | 0 | 0 |
+| 510 | [Rémy Mbuley](https://github.com/Remsonthebeat) <sub>&#64;Remsonthebeat</sub> | **33** | 27 | 2 | 0 | 0 |
+| 511 | [Junior Kabuya](https://github.com/zibu9) <sub>&#64;zibu9</sub> | **33** | 26 | 0 | 0 | 0 |
+| 512 | [Just&#95;&#95;Felicity ✨💻⚙️](https://github.com/JustFelicity) <sub>&#64;JustFelicity</sub> | **33** | 26 | 0 | 0 | 0 |
+| 513 | [Shadex-Nyx](https://github.com/Shadex-Nyx) <sub>&#64;Shadex-Nyx</sub> | **33** | 24 | 0 | 0 | 0 |
+| 514 | [JOHN](https://github.com/weloLLDD) <sub>&#64;weloLLDD</sub> | **33** | 23 | 0 | 0 | 0 |
 | 515 | [Yuma-Honoré](https://github.com/YumaHonore) <sub>&#64;YumaHonore</sub> | **33** | 19 | 0 | 0 | 0 |
 | 516 | [Jonathan MUSUMBA](https://github.com/jomusumba) <sub>&#64;jomusumba</sub> | **32** | 29 | 2 | 0 | 0 |
 | 517 | [PG Imani](https://github.com/gabykit) <sub>&#64;gabykit</sub> | **32** | 28 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,558 of 1,717 discovered developers (159 awaiting measurement).
+- **Measured:** 1,559 of 1,717 discovered developers (158 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

@@ -152,19 +152,19 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/rjeyDev"><img src="https://avatars.githubusercontent.com/u/86358842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjeyDev"><b>Rasul Jumaniyazov</b></a><br><sub>&#64;rjeyDev · 4 followers</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">351</td>
-<td align="right">52</td>
+<td><a href="https://github.com/yuri-w1ns"><img src="https://avatars.githubusercontent.com/u/222782870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuri-w1ns"><b>Yuri (W1ns)</b></a><br><sub>&#64;yuri-w1ns · 0 followers</sub></td>
+<td align="right"><b>408</b></td>
+<td align="right">317</td>
+<td align="right">86</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/yuri-w1ns"><img src="https://avatars.githubusercontent.com/u/222782870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuri-w1ns"><b>Yuri (W1ns)</b></a><br><sub>&#64;yuri-w1ns · 0 followers</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">313</td>
-<td align="right">81</td>
+<td><a href="https://github.com/rjeyDev"><img src="https://avatars.githubusercontent.com/u/86358842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjeyDev"><b>Rasul Jumaniyazov</b></a><br><sub>&#64;rjeyDev · 4 followers</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">351</td>
+<td align="right">52</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1278,10 +1278,10 @@
 | 🥈 | [Merdan Jumamyradov &#124; fihdeveloper](https://github.com/fihdeveloper) <sub>&#64;fihdeveloper</sub> | **374** | #4 |
 | 🥉 | [Osman MÄMEDOW](https://github.com/eliotlastdance00-art) <sub>&#64;eliotlastdance00-art</sub> | **184** | #8 |
 | 4 | [Unite Venture](https://github.com/selbibegiyeva1) <sub>&#64;selbibegiyeva1</sub> | **88** | #14 |
-| 5 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **83** | #6 |
-| 6 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **83** | #13 |
-| 7 | [Yuri (W1ns)](https://github.com/yuri-w1ns) <sub>&#64;yuri-w1ns</sub> | **81** | #16 |
-| 8 | [Rasul Jumaniyazov](https://github.com/rjeyDev) <sub>&#64;rjeyDev</sub> | **52** | #15 |
+| 5 | [Yuri (W1ns)](https://github.com/yuri-w1ns) <sub>&#64;yuri-w1ns</sub> | **86** | #15 |
+| 6 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **83** | #6 |
+| 7 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **83** | #13 |
+| 8 | [Rasul Jumaniyazov](https://github.com/rjeyDev) <sub>&#64;rjeyDev</sub> | **52** | #16 |
 | 9 | [Emran](https://github.com/EmranP) <sub>&#64;EmranP</sub> | **49** | #49 |
 | 10 | [Umyt](https://github.com/lightRain0629) <sub>&#64;lightRain0629</sub> | **47** | #33 |
 

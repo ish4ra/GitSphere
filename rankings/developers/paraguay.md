@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/PavelDoGreat"><img src="https://avatars.githubusercontent.com/u/24439787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PavelDoGreat"><b>Pavel Dobryakov</b></a><br><sub>&#64;PavelDoGreat</sub></td>
-<td align="right"><b>1,377</b></td>
+<td align="right"><b>1,379</b></td>
 <td align="right">5</td>
 <td><sub>Cosmos</sub></td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/cardozoaldama"><img src="https://avatars.githubusercontent.com/u/43677419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cardozoaldama"><b>Fernando Cardozo</b></a><br><sub>&#64;cardozoaldama</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Paraguay</sub></td>
 </tr>
 <tr>
@@ -1626,11 +1626,11 @@
 | 968 | [Datapar S.A.](https://github.com/datapar) <sub>&#64;datapar</sub> | **5** | 8 | <sub>Ciudad del Este, PY</sub> |
 | 969 | [Uliana](https://github.com/devaulyana) <sub>&#64;devaulyana</sub> | **5** | 8 | <sub>Asuncion, Paraguay</sub> |
 | 970 | [Kelly Acosta](https://github.com/KellyAcosta2005) <sub>&#64;KellyAcosta2005</sub> | **5** | 8 | <sub>Paraguay</sub> |
-| 971 | [Seiji Sasaki](https://github.com/ssasakiseiji) <sub>&#64;ssasakiseiji</sub> | **5** | 8 | <sub>Encarnación, Paraguay</sub> |
-| 972 | [Javier Bernal](https://github.com/WrathfulNico) <sub>&#64;WrathfulNico</sub> | **5** | 8 | <sub>Asunción, Paraguay</sub> |
-| 973 | [AtilioParedes](https://github.com/atilioparedes) <sub>&#64;atilioparedes</sub> | **5** | 7 | <sub>San Lorenzo, Paraguay</sub> |
-| 974 | [Robert Galeano](https://github.com/rgfpy) <sub>&#64;rgfpy</sub> | **5** | 7 | <sub>Capiatá, Paraguay</sub> |
-| 975 | [Sebastian Gonzalez](https://github.com/sebagz96) <sub>&#64;sebagz96</sub> | **5** | 7 | <sub>Paraguay</sub> |
+| 971 | [Javier Bernal](https://github.com/WrathfulNico) <sub>&#64;WrathfulNico</sub> | **5** | 8 | <sub>Asunción, Paraguay</sub> |
+| 972 | [AtilioParedes](https://github.com/atilioparedes) <sub>&#64;atilioparedes</sub> | **5** | 7 | <sub>San Lorenzo, Paraguay</sub> |
+| 973 | [Robert Galeano](https://github.com/rgfpy) <sub>&#64;rgfpy</sub> | **5** | 7 | <sub>Capiatá, Paraguay</sub> |
+| 974 | [Sebastian Gonzalez](https://github.com/sebagz96) <sub>&#64;sebagz96</sub> | **5** | 7 | <sub>Paraguay</sub> |
+| 975 | [Seiji Sasaki](https://github.com/ssasakiseiji) <sub>&#64;ssasakiseiji</sub> | **5** | 7 | <sub>Encarnación, Paraguay</sub> |
 | 976 | [Leonardo Conrado](https://github.com/c0nradLC) <sub>&#64;c0nradLC</sub> | **5** | 6 | <sub>Paraguay</sub> |
 | 977 | [SantiagoGM](https://github.com/GMSantiago-Dev) <sub>&#64;GMSantiago-Dev</sub> | **5** | 6 | <sub>Ciudad del Este, Alto Parana, P…</sub> |
 | 978 | [Horacio](https://github.com/horaul14) <sub>&#64;horaul14</sub> | **5** | 6 | <sub>Asunción, Paraguay</sub> |

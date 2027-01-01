@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>640</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>640</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;89k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/EdgarEldy"><img src="https://avatars.githubusercontent.com/u/26207338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdgarEldy"><b>EDGAR MUHAMYANGABO</b></a><br><sub>&#64;EdgarEldy · 78 followers</sub></td>
-<td align="right"><b>13,587</b></td>
-<td align="right">13,094</td>
-<td align="right">463</td>
+<td align="right"><b>15,045</b></td>
+<td align="right">14,550</td>
+<td align="right">469</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Andriamahay11master"><img src="https://avatars.githubusercontent.com/u/48830551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andriamahay11master"><b>Andriamahay Henikaja IRIMANANA</b></a><br><sub>&#64;Andriamahay11master · 49 followers</sub></td>
+<td><a href="https://github.com/Andriamahay11master"><img src="https://avatars.githubusercontent.com/u/48830551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andriamahay11master"><b>Andriamahay Henikaja IRIMANANA</b></a><br><sub>&#64;Andriamahay11master · 51 followers</sub></td>
 <td align="right"><b>1,040</b></td>
 <td align="right">1,024</td>
 <td align="right">0</td>
@@ -1501,7 +1501,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **580** | #3 |
-| 🥈 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **463** | #1 |
+| 🥈 | [EDGAR MUHAMYANGABO](https://github.com/EdgarEldy) <sub>&#64;EdgarEldy</sub> | **469** | #1 |
 | 🥉 | [Bruno Bernard](https://github.com/eznix86) <sub>&#64;eznix86</sub> | **441** | #6 |
 | 4 | [Sandeep Ramgolam](https://github.com/MrSunshyne) <sub>&#64;MrSunshyne</sub> | **270** | #9 |
 | 5 | [Abdur-Rahmaan Janhangeer](https://github.com/Abdur-rahmaanJ) <sub>&#64;Abdur-rahmaanJ</sub> | **238** | #8 |

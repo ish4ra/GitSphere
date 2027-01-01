@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/manelfera"><img src="https://avatars.githubusercontent.com/u/38794692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manelfera"><b>Manel Fernández</b></a><br><sub>&#64;manelfera · 1 followers</sub></td>
+<td align="right"><b>493</b></td>
+<td align="right">387</td>
+<td align="right">102</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/AdriaCarrera"><img src="https://avatars.githubusercontent.com/u/23333654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdriaCarrera"><b>Adrià Carrera</b></a><br><sub>&#64;AdriaCarrera · 27 followers</sub></td>
 <td align="right"><b>492</b></td>
 <td align="right">310</td>
 <td align="right">62</td>
 <td align="right">118</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/manelfera"><img src="https://avatars.githubusercontent.com/u/38794692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manelfera"><b>Manel Fernández</b></a><br><sub>&#64;manelfera · 1 followers</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">385</td>
-<td align="right">99</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1093,7 +1093,7 @@
 | 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **387** | #8 |
 | 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **311** | #12 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **191** | #3 |
-| 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #24 |
+| 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #25 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #42 |
 | 6 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **32** | #30 |
 | 7 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **31** | #52 |

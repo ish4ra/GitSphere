@@ -762,8 +762,8 @@
 | 128 | [Danijel Markovic](https://github.com/dmark1029) <sub>&#64;dmark1029</sub> | **121** | 49 | <sub>Serbia</sub> |
 | 129 | [CodeMyst](https://github.com/CodeMyst) <sub>&#64;CodeMyst</sub> | **120** | 80 | <sub>Serbia</sub> |
 | 130 | [Ermakov Petr](https://github.com/ermakovpetr) <sub>&#64;ermakovpetr</sub> | **120** | 64 | <sub>Serbia</sub> |
-| 131 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **120** | 4 | <sub>Novi Sad, Serbia</sub> |
-| 132 | [onajlikezz](https://github.com/onajlikezz) <sub>&#64;onajlikezz</sub> | **119** | 10 | <sub>Serbia</sub> |
+| 131 | [onajlikezz](https://github.com/onajlikezz) <sub>&#64;onajlikezz</sub> | **120** | 10 | <sub>Serbia</sub> |
+| 132 | [Nemanja Peruničić](https://github.com/nemper) <sub>&#64;nemper</sub> | **120** | 4 | <sub>Novi Sad, Serbia</sub> |
 | 133 | [Vadim Tsesko](https://github.com/incubos) <sub>&#64;incubos</sub> | **118** | 68 | <sub>Serbia</sub> |
 | 134 | [Lazar Telebak](https://github.com/Lazar-T) <sub>&#64;Lazar-T</sub> | **118** | 28 | <sub>Serbia</sub> |
 | 135 | [Nick Kovalsky](https://github.com/taublast) <sub>&#64;taublast</sub> | **117** | 136 | <sub>Serbia, Novi Sad</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 15 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

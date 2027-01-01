@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/egor-n"><img src="https://avatars.githubusercontent.com/u/378493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egor-n"><b>Egor Neliuba</b></a><br><sub>&#64;egor-n</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
@@ -926,8 +926,8 @@
 | 284 | [Dan](https://github.com/DanRotaru) <sub>&#64;DanRotaru</sub> | **11** | 37 | <sub>Chisinau, Moldova</sub> |
 | 285 | [Vladimir Railean](https://github.com/Raileanv) <sub>&#64;Raileanv</sub> | **11** | 29 | <sub>Chisinau, Moldova</sub> |
 | 286 | [radu-arama4](https://github.com/radu-arama4) <sub>&#64;radu-arama4</sub> | **11** | 27 | <sub>Moldova, Chișinău</sub> |
-| 287 | [Alexandru Sclearuc](https://github.com/asclearuc) <sub>&#64;asclearuc</sub> | **11** | 26 | <sub>Chisinau, Moldova</sub> |
-| 288 | [NOXX - Commiter](https://github.com/artickc) <sub>&#64;artickc</sub> | **11** | 25 | <sub>Moldova, Chisinau</sub> |
+| 287 | [NOXX - Commiter](https://github.com/artickc) <sub>&#64;artickc</sub> | **11** | 26 | <sub>Moldova, Chisinau</sub> |
+| 288 | [Alexandru Sclearuc](https://github.com/asclearuc) <sub>&#64;asclearuc</sub> | **11** | 26 | <sub>Chisinau, Moldova</sub> |
 | 289 | [Corneliu Nastas](https://github.com/binaryarchivist) <sub>&#64;binaryarchivist</sub> | **11** | 23 | <sub>Moldova, Chisinau</sub> |
 | 290 | [Daniel](https://github.com/D4N1ELL) <sub>&#64;D4N1ELL</sub> | **11** | 21 | <sub>Moldova</sub> |
 | 291 | [Golovco Ion](https://github.com/ion-golovco) <sub>&#64;ion-golovco</sub> | **11** | 21 | <sub>Moldova</sub> |
@@ -1092,8 +1092,8 @@
 | 450 | [Alexander](https://github.com/alexanderrud) <sub>&#64;alexanderrud</sub> | **8** | 0 | <sub>Moldova</sub> |
 | 451 | [Vladimir](https://github.com/DistoRRRtion) <sub>&#64;DistoRRRtion</sub> | **8** | 0 | <sub>Moldova, Tiraspol</sub> |
 | 452 | [Sergiu Zagoret](https://github.com/szagoret) <sub>&#64;szagoret</sub> | **8** | 0 | <sub>Chisinau, Moldova</sub> |
-| 453 | [Vladimir](https://github.com/AntoscencoVladimir) <sub>&#64;AntoscencoVladimir</sub> | **7** | 66 | <sub>Chisinau, Moldova</sub> |
-| 454 | [Angroys](https://github.com/Angroys) <sub>&#64;Angroys</sub> | **7** | 55 | <sub>Chisinau, Moldova</sub> |
+| 453 | [Angroys](https://github.com/Angroys) <sub>&#64;Angroys</sub> | **7** | 185 | <sub>Chisinau, Moldova</sub> |
+| 454 | [Vladimir](https://github.com/AntoscencoVladimir) <sub>&#64;AntoscencoVladimir</sub> | **7** | 66 | <sub>Chisinau, Moldova</sub> |
 | 455 | [Bajenov Dmitri](https://github.com/frontend-er) <sub>&#64;frontend-er</sub> | **7** | 52 | <sub>Chisinau, Moldova</sub> |
 | 456 | [Mândrescu Ștefan](https://github.com/RC014) <sub>&#64;RC014</sub> | **7** | 50 | <sub>Chisinau, Moldova</sub> |
 | 457 | [slprime](https://github.com/slprime) <sub>&#64;slprime</sub> | **7** | 50 | <sub>Republic of Moldova</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,665 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,664 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

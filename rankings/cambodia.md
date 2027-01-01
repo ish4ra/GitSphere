@@ -297,31 +297,31 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/rohKane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohKane/Kane-qb-hud-Nopixel-4.0-inspired"><b>rohKane/Kane-qb-hud-Nopixel-4.0-inspired</b></a><br><sub>This is a Heavily edited of QBCore Hud by kane into Nopixel 4.0 inspired design with manual transmission.</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">48</td>
-<td>Lua</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-ui-dashboard-001"><b>DJ-Raven/java-ui-dashboard-001</b></a><br><sub>java swing ui design</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">42</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/java-swing-school-management-dashboard"><b>DJ-Raven/java-swing-school-management-dashboard</b></a></td>
 <td align="right"><b>87</b></td>
 <td align="right">31</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/HeroSony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HeroSony/crud-vuejs"><b>HeroSony/crud-vuejs</b></a><br><sub>Insert, update, delete by Vue JS</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">55</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/rohKane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohKane/Kane-qb-hud-Nopixel-4.0-inspired"><b>rohKane/Kane-qb-hud-Nopixel-4.0-inspired</b></a><br><sub>This is a Heavily edited of QBCore Hud by kane into Nopixel 4.0 inspired design with manual transmission.</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">48</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -741,7 +741,7 @@
 | HTML | 4 | █▌ | 634 | #6 <a href="https://github.com/0x1iii1ii/PPPwn-Luckfox">0x1iii1ii/PPPwn-Luckfox</a> |
 | No language detected | 4 | █▌ | 392 | #23 <a href="https://github.com/rotati/wiki">rotati/wiki</a> |
 | Vue | 4 | █▌ | 373 | #19 <a href="https://github.com/amvstrm/amvstrm">amvstrm/amvstrm</a> |
-| Lua | 3 | █▏ | 274 | #25 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
+| Lua | 3 | █▏ | 273 | #25 <a href="https://github.com/0x1iii1ii/ps4_autoLL">0x1iii1ii/ps4&#95;autoLL</a> |
 | C++ | 3 | █▏ | 191 | #50 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
 | PHP | 2 | ▊ | 602 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
 | C | 2 | ▊ | 110 | #58 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |

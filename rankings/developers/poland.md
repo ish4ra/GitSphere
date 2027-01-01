@@ -1409,7 +1409,7 @@
 | 751 | [Nicolas Le Manchet](https://github.com/NicolasLM) <sub>&#64;NicolasLM</sub> | **120** | 38 | <sub>Poland</sub> |
 | 752 | [Damian Wielgosik](https://github.com/ferrante) <sub>&#64;ferrante</sub> | **120** | 15 | <sub>Poland</sub> |
 | 753 | [Wojciech Bederski](https://github.com/wuub) <sub>&#64;wuub</sub> | **119** | 106 | <sub>Warsaw, Poland</sub> |
-| 754 | [Krzysztof Strehlau](https://github.com/cziter15) <sub>&#64;cziter15</sub> | **119** | 93 | <sub>Bydgoszcz, Poland</sub> |
+| 754 | [Krzysztof Strehlau](https://github.com/cziter15) <sub>&#64;cziter15</sub> | **119** | 94 | <sub>Bydgoszcz, Poland</sub> |
 | 755 | [Dawid Weiss](https://github.com/dweiss) <sub>&#64;dweiss</sub> | **119** | 70 | <sub>Poznań, Poland</sub> |
 | 756 | [Adam Bar](https://github.com/NOtherDev) <sub>&#64;NOtherDev</sub> | **119** | 50 | <sub>Gdańsk, Poland</sub> |
 | 757 | [prefetcher](https://github.com/purifetchi) <sub>&#64;purifetchi</sub> | **119** | 49 | <sub>Lublin</sub> |
@@ -1421,14 +1421,14 @@
 | 763 | [Andrey (Andrii) Los](https://github.com/RIP21) <sub>&#64;RIP21</sub> | **118** | 56 | <sub>Krakow, Poland</sub> |
 | 764 | [Aleksander Kozłowski](https://github.com/akozdev) <sub>&#64;akozdev</sub> | **118** | 53 | <sub>Poland</sub> |
 | 765 | [Goh](https://github.com/TomaszModrzejewski) <sub>&#64;TomaszModrzejewski</sub> | **118** | 42 | <sub>Poland</sub> |
-| 766 | [Aleksander Grygier](https://github.com/allozaur) <sub>&#64;allozaur</sub> | **118** | 12 | <sub>Warsaw, Poland</sub> |
-| 767 | [Vlad Sazonau](https://github.com/VladSez) <sub>&#64;VladSez</sub> | **117** | 106 | <sub>Poland</sub> |
-| 768 | [Leszek Prabucki](https://github.com/l3l0) <sub>&#64;l3l0</sub> | **117** | 101 | <sub>Poland</sub> |
-| 769 | [Dmytro](https://github.com/cyberspacedk) <sub>&#64;cyberspacedk</sub> | **117** | 75 | <sub>Poland</sub> |
-| 770 | [Michael Threels](https://github.com/mikethreels) <sub>&#64;mikethreels</sub> | **117** | 47 | <sub>Poland</sub> |
-| 771 | [nezu](https://github.com/dumbasPL) <sub>&#64;dumbasPL</sub> | **117** | 44 | <sub>Poland</sub> |
-| 772 | [Marcin Juszkiewicz](https://github.com/hrw) <sub>&#64;hrw</sub> | **117** | 36 | <sub>Szczecin, Poland</sub> |
-| 773 | [Mateusz Najdek](https://github.com/najdek) <sub>&#64;najdek</sub> | **117** | 20 | <sub>Poland</sub> |
+| 766 | [Mateusz Najdek](https://github.com/najdek) <sub>&#64;najdek</sub> | **118** | 20 | <sub>Poland</sub> |
+| 767 | [Aleksander Grygier](https://github.com/allozaur) <sub>&#64;allozaur</sub> | **118** | 12 | <sub>Warsaw, Poland</sub> |
+| 768 | [Vlad Sazonau](https://github.com/VladSez) <sub>&#64;VladSez</sub> | **117** | 106 | <sub>Poland</sub> |
+| 769 | [Leszek Prabucki](https://github.com/l3l0) <sub>&#64;l3l0</sub> | **117** | 101 | <sub>Poland</sub> |
+| 770 | [Dmytro](https://github.com/cyberspacedk) <sub>&#64;cyberspacedk</sub> | **117** | 75 | <sub>Poland</sub> |
+| 771 | [Michael Threels](https://github.com/mikethreels) <sub>&#64;mikethreels</sub> | **117** | 47 | <sub>Poland</sub> |
+| 772 | [nezu](https://github.com/dumbasPL) <sub>&#64;dumbasPL</sub> | **117** | 44 | <sub>Poland</sub> |
+| 773 | [Marcin Juszkiewicz](https://github.com/hrw) <sub>&#64;hrw</sub> | **117** | 36 | <sub>Szczecin, Poland</sub> |
 | 774 | [Radosław Miernik](https://github.com/radekmie) <sub>&#64;radekmie</sub> | **117** | 12 | <sub>Wrocław, Poland</sub> |
 | 775 | [Sławek Sobótka](https://github.com/SlawekSobotka) <sub>&#64;SlawekSobotka</sub> | **117** | 0 | <sub>Poland</sub> |
 | 776 | [Philip Daineka](https://github.com/okendoken) <sub>&#64;okendoken</sub> | **116** | 180 | <sub>Warsaw, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/Cheikhnahoui"><img src="https://avatars.githubusercontent.com/u/285274018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cheikhnahoui"><b>Cheikh Nahoui Sidi Mohamed</b></a><br><sub>&#64;Cheikhnahoui · 0 followers</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">306</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/Zeini-23025"><img src="https://avatars.githubusercontent.com/u/191736460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeini-23025"><b>Zeini Cheikh</b></a><br><sub>&#64;Zeini-23025 · 203 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">262</td>
 <td align="right">49</td>
 <td align="right">2</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/Cheikhnahoui"><img src="https://avatars.githubusercontent.com/u/285274018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cheikhnahoui"><b>Cheikh Nahoui Sidi Mohamed</b></a><br><sub>&#64;Cheikhnahoui · 0 followers</sub></td>
-<td align="right"><b>318</b></td>
-<td align="right">286</td>
-<td align="right">18</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1113,7 +1113,7 @@
 | 🥉 | [abdy mohameden](https://github.com/mohameden19961) <sub>&#64;mohameden19961</sub> | **158** | #1 |
 | 4 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **97** | #4 |
 | 5 | [Amar](https://github.com/amarjedou1993) <sub>&#64;amarjedou1993</sub> | **84** | #18 |
-| 6 | [Zeini Cheikh](https://github.com/Zeini-23025) <sub>&#64;Zeini-23025</sub> | **49** | #15 |
+| 6 | [Zeini Cheikh](https://github.com/Zeini-23025) <sub>&#64;Zeini-23025</sub> | **49** | #16 |
 | 7 | [Amar](https://github.com/aadeina) <sub>&#64;aadeina</sub> | **35** | #28 |
 | 8 | [Mohamed El Moctarval](https://github.com/MouhamedMoukhtarval) <sub>&#64;MouhamedMoukhtarval</sub> | **32** | #31 |
 | 9 | [Saeed Bark](https://github.com/saeedbark) <sub>&#64;saeedbark</sub> | **31** | #29 |
@@ -1127,7 +1127,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Oussama Teyib](https://github.com/OussamaTeyib) <sub>&#64;OussamaTeyib</sub> | **105** | #5 |
-| 🥈 | [Zeini Cheikh](https://github.com/Zeini-23025) <sub>&#64;Zeini-23025</sub> | **2** | #15 |
+| 🥈 | [Zeini Cheikh](https://github.com/Zeini-23025) <sub>&#64;Zeini-23025</sub> | **2** | #16 |
 | 🥉 | [FOFANA BAKARY](https://github.com/FOFANA12) <sub>&#64;FOFANA12</sub> | **2** | #25 |
 | 4 | [Elhadj Malick Ndiaye](https://github.com/Th3-attacker) <sub>&#64;Th3-attacker</sub> | **1** | #2 |
 | 5 | [BABA AHMED EL BEKAY](https://github.com/TheRootBaba) <sub>&#64;TheRootBaba</sub> | **1** | #4 |

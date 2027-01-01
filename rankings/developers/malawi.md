@@ -853,7 +853,7 @@
 | 219 | [Symon265](https://github.com/Symon265) <sub>&#64;Symon265</sub> | **15** | 0 | <sub>Malawi</sub> |
 | 220 | [Manfred&#95;&#95;](https://github.com/Uchindami) <sub>&#64;Uchindami</sub> | **14** | 36 | <sub>Malawi</sub> |
 | 221 | [Alinafe Nene Chiwaya](https://github.com/NeneNafe) <sub>&#64;NeneNafe</sub> | **14** | 28 | <sub>Malawi</sub> |
-| 222 | [Benedict Zuze](https://github.com/BenedictZuze) <sub>&#64;BenedictZuze</sub> | **14** | 27 | <sub>Lilongwe, Malawi</sub> |
+| 222 | [Benedict Zuze](https://github.com/BenedictZuze) <sub>&#64;BenedictZuze</sub> | **14** | 26 | <sub>Lilongwe, Malawi</sub> |
 | 223 | [M2K Dev](https://github.com/M2KDevelopments) <sub>&#64;M2KDevelopments</sub> | **14** | 26 | <sub>Malawi</sub> |
 | 224 | [LAWRENCE PHUKA CHIKAPA](https://github.com/lawreay) <sub>&#64;lawreay</sub> | **14** | 25 | <sub>Ntcheu Malawi</sub> |
 | 225 | [Gimyk](https://github.com/Gimyk) <sub>&#64;Gimyk</sub> | **14** | 18 | <sub>Malawi</sub> |

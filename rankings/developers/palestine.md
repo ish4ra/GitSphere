@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/shadeed"><img src="https://avatars.githubusercontent.com/u/8038659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadeed"><b>Ahmad Shadeed</b></a><br><sub>&#64;shadeed</sub></td>
-<td align="right"><b>1,862</b></td>
+<td align="right"><b>1,863</b></td>
 <td align="right">24</td>
 <td><sub>Tulkarm, Palestine</sub></td>
 </tr>

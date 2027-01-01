@@ -570,31 +570,31 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">72</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a> <sub>archived</sub><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">23</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/mat1520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mat1520/telegram-bot-cc-checker-"><b>mat1520/telegram-bot-cc-checker-</b></a><br><sub>Bot de Telegram diseñado con fines educativos para validar medeiante gateways números de tarjetas generadas medainte el…</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">72</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -682,22 +682,22 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">38</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/TheLeoP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheLeoP/powershell.nvim"><b>TheLeoP/powershell.nvim</b></a><br><sub>First class powershell editor integration into Neovim</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">6</td>
 <td>Lua</td>
 </tr>
 <tr>
+<td align="right">96</td>
+<td><img src="https://github.com/josevladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josevladimir/bible-json"><b>josevladimir/bible-json</b></a><br><sub>Biblia Reina Valera 1960, organizada cada capítulo en un archivo de JavaScript que exporta por defecto un arreglo de ar…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">38</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">97</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-llm-tools"><b>jxlarrea/voice-satellite-card-llm-tools</b></a><br><sub>LLM tools for Home Assistant that extends Voice Satellite with weather, financial, image and video search capabilities.…</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
@@ -750,7 +750,7 @@
 | Ruby | 1 | ▋ | 208 | #42 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
 | Vim Script | 1 | ▋ | 208 | #43 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
 | TeX | 1 | ▋ | 140 | #66 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
-| Lua | 1 | ▋ | 87 | #96 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
+| Lua | 1 | ▋ | 87 | #95 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
 | HTML | 1 | ▋ | 80 | #99 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |
 | Makefile | 1 | ▋ | 77 | #100 <a href="https://github.com/alx741/vim_cheat_ball">alx741/vim&#95;cheat&#95;ball</a> |
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 77 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 77 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

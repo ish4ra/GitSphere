@@ -783,27 +783,27 @@
 | 149 | [Chon Lam &#91;email&#93;](https://github.com/DominguitoLamo) <sub>&#64;DominguitoLamo</sub> | **7** | 78 | <sub>Macau</sub> |
 | 150 | [Dannis Cheang](https://github.com/kaikaisd) <sub>&#64;kaikaisd</sub> | **7** | 56 | <sub>Macau</sub> |
 | 151 | [CAIPEIJUN](https://github.com/3cpj) <sub>&#64;3cpj</sub> | **7** | 43 | <sub>MACAU</sub> |
-| 152 | [brokencuph](https://github.com/brokencuph) <sub>&#64;brokencuph</sub> | **7** | 28 | <sub>Macao</sub> |
-| 153 | [Dennis](https://github.com/dennischang928) <sub>&#64;dennischang928</sub> | **7** | 28 | <sub>Macau</sub> |
-| 154 | [Magne Dina Neves](https://github.com/KRYPTON0078) <sub>&#64;KRYPTON0078</sub> | **7** | 24 | <sub>Macao SAR</sub> |
-| 155 | [Chung-Yeung Chan](https://github.com/Young-Chan2020) <sub>&#64;Young-Chan2020</sub> | **7** | 22 | <sub>Macau SAR</sub> |
-| 156 | [Samson Hoi](https://github.com/samsonhoi) <sub>&#64;samsonhoi</sub> | **7** | 19 | <sub>Macau</sub> |
-| 157 | [LTG coin](https://github.com/LTGcoin) <sub>&#64;LTGcoin</sub> | **7** | 17 | <sub>Senado Square Macau</sub> |
-| 158 | [Liu Xingchen](https://github.com/Carsonn-Liu) <sub>&#64;Carsonn-Liu</sub> | **7** | 14 | <sub>Macau</sub> |
-| 159 | [Yh1sam](https://github.com/Yh1sam) <sub>&#64;Yh1sam</sub> | **7** | 13 | <sub>Macau</sub> |
-| 160 | [Jason Sek](https://github.com/ycsek) <sub>&#64;ycsek</sub> | **7** | 12 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
-| 161 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **7** | 12 | <sub>Coloane, Macau SAR</sub> |
-| 162 | [UFeather&#95;Serpent](https://github.com/UFeatherSerpent) <sub>&#64;UFeatherSerpent</sub> | **7** | 11 | <sub>Macau</sub> |
-| 163 | [Zekang Wang](https://github.com/Aphlios) <sub>&#64;Aphlios</sub> | **7** | 10 | <sub>University of Macau</sub> |
-| 164 | [ckfChao](https://github.com/ckfChao) <sub>&#64;ckfChao</sub> | **7** | 9 | <sub>Macau</sub> |
-| 165 | [CodeBear](https://github.com/yXiangXiong) <sub>&#64;yXiangXiong</sub> | **7** | 9 | <sub>Macau</sub> |
-| 166 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **7** | 4 | <sub>Macao</sub> |
-| 167 | [Kong Haoming](https://github.com/KochouShinobu) <sub>&#64;KochouShinobu</sub> | **7** | 4 | <sub>Macau</sub> |
-| 168 | [GingerTea](https://github.com/DCTyxx) <sub>&#64;DCTyxx</sub> | **7** | 3 | <sub>MACAU</sub> |
-| 169 | [Junlang Huang](https://github.com/Dav1dch) <sub>&#64;Dav1dch</sub> | **6** | 63 | <sub>Macau</sub> |
-| 170 | [SimpleMaxR](https://github.com/SimpleMaxR) <sub>&#64;SimpleMaxR</sub> | **6** | 50 | <sub>Macau</sub> |
-| 171 | [MartinLau](https://github.com/MartinLau7) <sub>&#64;MartinLau7</sub> | **6** | 40 | <sub>Macau</sub> |
-| 172 | [Jayden Chao](https://github.com/JaydenChao101) <sub>&#64;JaydenChao101</sub> | **6** | 38 | <sub>Macau</sub> |
+| 152 | [Jayden Chao](https://github.com/JaydenChao101) <sub>&#64;JaydenChao101</sub> | **7** | 38 | <sub>Macau</sub> |
+| 153 | [brokencuph](https://github.com/brokencuph) <sub>&#64;brokencuph</sub> | **7** | 28 | <sub>Macao</sub> |
+| 154 | [Dennis](https://github.com/dennischang928) <sub>&#64;dennischang928</sub> | **7** | 28 | <sub>Macau</sub> |
+| 155 | [Magne Dina Neves](https://github.com/KRYPTON0078) <sub>&#64;KRYPTON0078</sub> | **7** | 24 | <sub>Macao SAR</sub> |
+| 156 | [Chung-Yeung Chan](https://github.com/Young-Chan2020) <sub>&#64;Young-Chan2020</sub> | **7** | 22 | <sub>Macau SAR</sub> |
+| 157 | [Samson Hoi](https://github.com/samsonhoi) <sub>&#64;samsonhoi</sub> | **7** | 19 | <sub>Macau</sub> |
+| 158 | [LTG coin](https://github.com/LTGcoin) <sub>&#64;LTGcoin</sub> | **7** | 17 | <sub>Senado Square Macau</sub> |
+| 159 | [Liu Xingchen](https://github.com/Carsonn-Liu) <sub>&#64;Carsonn-Liu</sub> | **7** | 14 | <sub>Macau</sub> |
+| 160 | [Yh1sam](https://github.com/Yh1sam) <sub>&#64;Yh1sam</sub> | **7** | 13 | <sub>Macau</sub> |
+| 161 | [Jason Sek](https://github.com/ycsek) <sub>&#64;ycsek</sub> | **7** | 12 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
+| 162 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **7** | 12 | <sub>Coloane, Macau SAR</sub> |
+| 163 | [UFeather&#95;Serpent](https://github.com/UFeatherSerpent) <sub>&#64;UFeatherSerpent</sub> | **7** | 11 | <sub>Macau</sub> |
+| 164 | [Zekang Wang](https://github.com/Aphlios) <sub>&#64;Aphlios</sub> | **7** | 10 | <sub>University of Macau</sub> |
+| 165 | [ckfChao](https://github.com/ckfChao) <sub>&#64;ckfChao</sub> | **7** | 9 | <sub>Macau</sub> |
+| 166 | [CodeBear](https://github.com/yXiangXiong) <sub>&#64;yXiangXiong</sub> | **7** | 9 | <sub>Macau</sub> |
+| 167 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **7** | 4 | <sub>Macao</sub> |
+| 168 | [Kong Haoming](https://github.com/KochouShinobu) <sub>&#64;KochouShinobu</sub> | **7** | 4 | <sub>Macau</sub> |
+| 169 | [GingerTea](https://github.com/DCTyxx) <sub>&#64;DCTyxx</sub> | **7** | 3 | <sub>MACAU</sub> |
+| 170 | [Junlang Huang](https://github.com/Dav1dch) <sub>&#64;Dav1dch</sub> | **6** | 63 | <sub>Macau</sub> |
+| 171 | [SimpleMaxR](https://github.com/SimpleMaxR) <sub>&#64;SimpleMaxR</sub> | **6** | 50 | <sub>Macau</sub> |
+| 172 | [MartinLau](https://github.com/MartinLau7) <sub>&#64;MartinLau7</sub> | **6** | 40 | <sub>Macau</sub> |
 | 173 | [Kevin Sum](https://github.com/chy89310) <sub>&#64;chy89310</sub> | **6** | 26 | <sub>Macau</sub> |
 | 174 | [AT](https://github.com/anthonyhtang) <sub>&#64;anthonyhtang</sub> | **6** | 19 | <sub>University of Macau, Macau SAR</sub> |
 | 175 | [LEONG CHI LONG](https://github.com/JinLong0314) <sub>&#64;JinLong0314</sub> | **6** | 18 | <sub>Macau</sub> |

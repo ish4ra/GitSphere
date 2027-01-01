@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bluwy"><img src="https://avatars.githubusercontent.com/u/34116392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluwy"><b>Bjorn Lu</b></a><br><sub>&#64;bluwy</sub></td>
-<td align="right"><b>1,672</b></td>
+<td align="right"><b>1,673</b></td>
 <td align="right">84</td>
 <td><sub>Kuching, Sarawak, Malaysia</sub></td>
 </tr>
@@ -792,10 +792,10 @@
 | 158 | [Nuriman Quddus](https://github.com/nrmnqdds) <sub>&#64;nrmnqdds</sub> | **118** | 90 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 159 | [Hazqeel Afyq](https://github.com/Hazqeel09) <sub>&#64;Hazqeel09</sub> | **118** | 42 | <sub>Malaysia</sub> |
 | 160 | [Nafiez](https://github.com/nafiez) <sub>&#64;nafiez</sub> | **118** | 29 | <sub>Malaysia</sub> |
-| 161 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **117** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
-| 162 | [Darwis Shathibi](https://github.com/darwishathibi) <sub>&#64;darwishathibi</sub> | **117** | 37 | <sub>Malaysia</sub> |
-| 163 | [Josep Curto](https://github.com/josepcurto) <sub>&#64;josepcurto</sub> | **117** | 16 | <sub>Malaysia</sub> |
-| 164 | [AqFad](https://github.com/AqFad2811) <sub>&#64;AqFad2811</sub> | **117** | 11 | <sub>Malaysia</sub> |
+| 161 | [Darwis Shathibi](https://github.com/darwishathibi) <sub>&#64;darwishathibi</sub> | **117** | 37 | <sub>Malaysia</sub> |
+| 162 | [Josep Curto](https://github.com/josepcurto) <sub>&#64;josepcurto</sub> | **117** | 16 | <sub>Malaysia</sub> |
+| 163 | [AqFad](https://github.com/AqFad2811) <sub>&#64;AqFad2811</sub> | **117** | 11 | <sub>Malaysia</sub> |
+| 164 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **116** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
 | 165 | [Fathul Fahmy](https://github.com/fathulfahmy) <sub>&#64;fathulfahmy</sub> | **116** | 27 | <sub>Malaysia</sub> |
 | 166 | [Melvin Chia](https://github.com/melvinchia3636) <sub>&#64;melvinchia3636</sub> | **115** | 233 | <sub>Johor, Malaysia</sub> |
 | 167 | [Hafiq](https://github.com/afiqiqmal) <sub>&#64;afiqiqmal</sub> | **115** | 119 | <sub>Malaysia</sub> |

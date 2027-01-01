@@ -875,13 +875,13 @@
 | 241 | [Sahil Mehdiyev](https://github.com/SahilMehdiyev) <sub>&#64;SahilMehdiyev</sub> | **47** | 32 | <sub>Baku</sub> |
 | 242 | [Cavid Atamoghlanov](https://github.com/CavidAtamoghlanov) <sub>&#64;CavidAtamoghlanov</sub> | **47** | 26 | <sub>Baku</sub> |
 | 243 | [Mahmood Garibov](https://github.com/thegaribov) <sub>&#64;thegaribov</sub> | **47** | 22 | <sub>Azerbaijan / Baku</sub> |
-| 244 | [Farnam Javadi](https://github.com/FarnamJavadi) <sub>&#64;FarnamJavadi</sub> | **47** | 8 | <sub>Azerbaijan</sub> |
-| 245 | [Samir Valizada Gisman](https://github.com/SamirValizade-Gisman) <sub>&#64;SamirValizade-Gisman</sub> | **47** | 5 | <sub>Baki</sub> |
-| 246 | [Sabuhi Gasimzada](https://github.com/s3bu7i) <sub>&#64;s3bu7i</sub> | **46** | 59 | <sub>Azerbaijan</sub> |
-| 247 | [Samir Yusifov](https://github.com/samiryusifov) <sub>&#64;samiryusifov</sub> | **46** | 59 | <sub>Qazax, Azerbaijan</sub> |
-| 248 | [Kanan](https://github.com/kananbayramli) <sub>&#64;kananbayramli</sub> | **46** | 55 | <sub>Azerbaijan, Baku</sub> |
-| 249 | [Ravan Zakaryali](https://github.com/ravanzakaryali) <sub>&#64;ravanzakaryali</sub> | **46** | 55 | <sub>Baku, Azerbaijan</sub> |
-| 250 | [Jamil Alisgandarov](https://github.com/jamilalisgandarov) <sub>&#64;jamilalisgandarov</sub> | **46** | 45 | <sub>Baku, Azerbaijan</sub> |
+| 244 | [Merlin Sparrow](https://github.com/ndiuky) <sub>&#64;ndiuky</sub> | **47** | 21 | <sub>Azerbaijan</sub> |
+| 245 | [Farnam Javadi](https://github.com/FarnamJavadi) <sub>&#64;FarnamJavadi</sub> | **47** | 8 | <sub>Azerbaijan</sub> |
+| 246 | [Samir Valizada Gisman](https://github.com/SamirValizade-Gisman) <sub>&#64;SamirValizade-Gisman</sub> | **47** | 5 | <sub>Baki</sub> |
+| 247 | [Sabuhi Gasimzada](https://github.com/s3bu7i) <sub>&#64;s3bu7i</sub> | **46** | 59 | <sub>Azerbaijan</sub> |
+| 248 | [Samir Yusifov](https://github.com/samiryusifov) <sub>&#64;samiryusifov</sub> | **46** | 59 | <sub>Qazax, Azerbaijan</sub> |
+| 249 | [Kanan](https://github.com/kananbayramli) <sub>&#64;kananbayramli</sub> | **46** | 55 | <sub>Azerbaijan, Baku</sub> |
+| 250 | [Ravan Zakaryali](https://github.com/ravanzakaryali) <sub>&#64;ravanzakaryali</sub> | **46** | 55 | <sub>Baku, Azerbaijan</sub> |
 
 </details>
 
@@ -890,10 +890,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Suleyman Aliyev](https://github.com/SuleymanAli) <sub>&#64;SuleymanAli</sub> | **46** | 44 | <sub>Baku, Azerbaijan</sub> |
-| 252 | [Sabuhi Gasimov](https://github.com/Sabuhi0) <sub>&#64;Sabuhi0</sub> | **46** | 29 | <sub>Baku,Azerbaijan</sub> |
-| 253 | [Jeyhun Abilov](https://github.com/Abilovv599) <sub>&#64;Abilovv599</sub> | **46** | 24 | <sub>Baku</sub> |
-| 254 | [Merlin Sparrow](https://github.com/ndiuky) <sub>&#64;ndiuky</sub> | **46** | 21 | <sub>Azerbaijan</sub> |
+| 251 | [Jamil Alisgandarov](https://github.com/jamilalisgandarov) <sub>&#64;jamilalisgandarov</sub> | **46** | 45 | <sub>Baku, Azerbaijan</sub> |
+| 252 | [Suleyman Aliyev](https://github.com/SuleymanAli) <sub>&#64;SuleymanAli</sub> | **46** | 44 | <sub>Baku, Azerbaijan</sub> |
+| 253 | [Sabuhi Gasimov](https://github.com/Sabuhi0) <sub>&#64;Sabuhi0</sub> | **46** | 29 | <sub>Baku,Azerbaijan</sub> |
+| 254 | [Jeyhun Abilov](https://github.com/Abilovv599) <sub>&#64;Abilovv599</sub> | **46** | 24 | <sub>Baku</sub> |
 | 255 | [Ilkin Rzayev](https://github.com/ilkinrzayeev) <sub>&#64;ilkinrzayeev</sub> | **46** | 20 | <sub>Baku Azerbaijan</sub> |
 | 256 | [nimanov](https://github.com/nimanov) <sub>&#64;nimanov</sub> | **46** | 15 | <sub>Baku Azerbaijan</sub> |
 | 257 | [Rafail Jabrailov](https://github.com/romasecure84) <sub>&#64;romasecure84</sub> | **45** | 33 | <sub>Sheki, Azerbaijan</sub> |
@@ -1682,7 +1682,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 16 followers.
-- **Location discovery:** term 92 of 185 in round 1.
+- **Location discovery:** term 95 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Feddy509"><img src="https://avatars.githubusercontent.com/u/210743359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feddy509"><b>Fednel&#95;Charite</b></a><br><sub>&#64;Feddy509 · 0 followers</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">236</td>
 <td align="right">53</td>
 <td align="right">0</td>
-<td align="right">34</td>
+<td align="right">35</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1213,7 +1213,7 @@
 | 🥉 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #9 |
 | 4 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #19 |
 | 5 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |
-| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **34** | #13 |
+| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **35** | #13 |
 | 7 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **5** | #26 |
 | 8 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #73 |
 | 9 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #60 |

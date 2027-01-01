@@ -848,8 +848,8 @@
 | 214 | [Victor Shimane](https://github.com/VictorShimane24) <sub>&#64;VictorShimane24</sub> | **4** | 12 | <sub>Gaborone, Botswana</sub> |
 | 215 | [Kabo Sekoto](https://github.com/iamskottk) <sub>&#64;iamskottk</sub> | **4** | 10 | <sub>Francistown</sub> |
 | 216 | [Loago Montsho](https://github.com/loagoMov) <sub>&#64;loagoMov</sub> | **4** | 10 | <sub>Gaborone Botswana</sub> |
-| 217 | [Thato Matjologwe](https://github.com/thatochocks) <sub>&#64;thatochocks</sub> | **4** | 9 | <sub>Gaborone, Botswana</sub> |
-| 218 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 8 | <sub>Botswana</sub> |
+| 217 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 9 | <sub>Botswana</sub> |
+| 218 | [Thato Matjologwe](https://github.com/thatochocks) <sub>&#64;thatochocks</sub> | **4** | 9 | <sub>Gaborone, Botswana</sub> |
 | 219 | [Timothy Monyake](https://github.com/timothymonyake) <sub>&#64;timothymonyake</sub> | **4** | 8 | <sub>Gaborone, Botswana</sub> |
 | 220 | [TrixusCode](https://github.com/TrixusCode) <sub>&#64;TrixusCode</sub> | **4** | 8 | <sub>Gaborone</sub> |
 | 221 | [Keletso Joy Ditlhotlhole](https://github.com/KeletsoJoyDitlhotlhole) <sub>&#64;KeletsoJoyDitlhotlhole</sub> | **4** | 7 | <sub>Gaborone, Botswana</sub> |

@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/codeshareman"><img src="https://avatars.githubusercontent.com/u/8360377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeshareman"><b>mrzzz</b></a><br><sub>&#64;codeshareman · 20 followers</sub></td>
-<td align="right"><b>214</b></td>
-<td align="right">211</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/Alia-124"><img src="https://avatars.githubusercontent.com/u/298633273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alia-124"><b>Nancy Salaiau</b></a><br><sub>&#64;Alia-124 · 0 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">205</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/codeshareman"><img src="https://avatars.githubusercontent.com/u/8360377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeshareman"><b>mrzzz</b></a><br><sub>&#64;codeshareman · 20 followers</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">201</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">20</td>

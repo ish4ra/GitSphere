@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/pablof7z"><img src="https://avatars.githubusercontent.com/u/779813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pablof7z"><b>Pablo Fernandez</b></a><br><sub>&#64;pablof7z</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">218</td>
 <td><sub>Kalymnos, Greece</sub></td>
 </tr>
@@ -941,11 +941,11 @@
 | 299 | [Christos Vasilakis](https://github.com/cvasilak) <sub>&#64;cvasilak</sub> | **84** | 191 | <sub>Greece</sub> |
 | 300 | [Petros Demetrakopoulos](https://github.com/petrosDemetrakopoulos) <sub>&#64;petrosDemetrakopoulos</sub> | **84** | 63 | <sub>Athens, Greece</sub> |
 | 301 | [stavros vagionitis](https://github.com/svagionitis) <sub>&#64;svagionitis</sub> | **84** | 60 | <sub>Athens, Greece</sub> |
-| 302 | [Dimitris Matsanganis](https://github.com/dmatsanganis) <sub>&#64;dmatsanganis</sub> | **84** | 47 | <sub>Athens, Greece</sub> |
-| 303 | [Dimitrios Ntempos](https://github.com/ntemposd) <sub>&#64;ntemposd</sub> | **84** | 20 | <sub>Thessaloniki, Greece</sub> |
-| 304 | [turri21](https://github.com/turri21) <sub>&#64;turri21</sub> | **83** | 415 | <sub>Greece</sub> |
-| 305 | [Manos Parzakonis](https://github.com/IronistM) <sub>&#64;IronistM</sub> | **83** | 110 | <sub>Athens, Greece</sub> |
-| 306 | [Christodoulos Fragkoudakis](https://github.com/christodoulos) <sub>&#64;christodoulos</sub> | **83** | 55 | <sub>Greece</sub> |
+| 302 | [Dimitrios Ntempos](https://github.com/ntemposd) <sub>&#64;ntemposd</sub> | **84** | 20 | <sub>Thessaloniki, Greece</sub> |
+| 303 | [turri21](https://github.com/turri21) <sub>&#64;turri21</sub> | **83** | 415 | <sub>Greece</sub> |
+| 304 | [Manos Parzakonis](https://github.com/IronistM) <sub>&#64;IronistM</sub> | **83** | 110 | <sub>Athens, Greece</sub> |
+| 305 | [Christodoulos Fragkoudakis](https://github.com/christodoulos) <sub>&#64;christodoulos</sub> | **83** | 55 | <sub>Greece</sub> |
+| 306 | [Dimitris Matsanganis](https://github.com/dmatsanganis) <sub>&#64;dmatsanganis</sub> | **83** | 47 | <sub>Athens, Greece</sub> |
 | 307 | [GiwrgosGlinias](https://github.com/GiwrgosGln) <sub>&#64;GiwrgosGln</sub> | **83** | 7 | <sub>Alexandroupoli, Greece</sub> |
 | 308 | [Yorgos Saslis](https://github.com/gsaslis) <sub>&#64;gsaslis</sub> | **82** | 157 | <sub>Crete, Greece</sub> |
 | 309 | [Aggelos Avgerinos](https://github.com/avgerin0s) <sub>&#64;avgerin0s</sub> | **82** | 77 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

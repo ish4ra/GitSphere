@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <b>🌏 Asia</b> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./asia.md#-top-repositories-in-asia">⭐<br><sub>Repositories</sub><br><sub>5,100 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-developers-in-asia">👥<br><sub>Developers</sub><br><sub>48,343 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-contributors-in-asia">🔥<br><sub>Contributors</sub><br><sub>44,030 ranked · 51 countries</sub></a> |
+| <a href="./asia.md#-top-repositories-in-asia">⭐<br><sub>Repositories</sub><br><sub>5,100 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-developers-in-asia">👥<br><sub>Developers</sub><br><sub>48,343 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-contributors-in-asia">🔥<br><sub>Contributors</sub><br><sub>44,034 ranked · 51 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,14 +38,14 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,135</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,136</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,298</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,898</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,180</b> | 🇮🇳 <a href="../developers/india.md">India</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,179</b> | 🇮🇳 <a href="../developers/india.md">India</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/20041231?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a> <sub>&#64;krishnaik06</sub> | <b>43,678</b> | 🇮🇳 <a href="../developers/india.md">India</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/11247099?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/antfu"><b>Anthony Fu</b></a> <sub>&#64;antfu</sub> | <b>41,385</b> | 🇯🇵 <a href="../developers/japan.md">Japan</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/470058?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/michaelliao"><b>Crypto Michael</b></a> <sub>&#64;michaelliao</sub> | <b>38,742</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/43399466?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla"><b>Abhishek Veeramalla</b></a> <sub>&#64;iam-veeramalla</sub> | <b>35,413</b> | 🇮🇳 <a href="../developers/india.md">India</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/43399466?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/iam-veeramalla"><b>Abhishek Veeramalla</b></a> <sub>&#64;iam-veeramalla</sub> | <b>35,414</b> | 🇮🇳 <a href="../developers/india.md">India</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/35348871?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/techwithtim"><b>Tim Ruscica</b></a> <sub>&#64;techwithtim</sub> | <b>25,343</b> | 🇦🇪 <a href="../developers/united-arab-emirates.md">United Arab Emirates</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/26037703?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/liyupi"><b>程序员鱼皮</b></a> <sub>&#64;liyupi</sub> | <b>25,305</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 
@@ -79,7 +79,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 | 🇹🇼 <a href="../taiwan.md">Taiwan</a> | 🟢 <a href="../taiwan.md">100</a> | 900k | 🟡 <a href="../developers/taiwan.md">1,000</a> | 🟡 <a href="../contributors/taiwan.md">1,000</a> |
 | 🇲🇴 <a href="../macao.md">Macao</a> | 🟡 <a href="../macao.md">100</a> | 29k | 🟢 <a href="../developers/macao.md">1,000</a> | 🟢 <a href="../contributors/macao.md">594</a> |
 | 🇰🇵 <a href="../north-korea.md">North Korea</a> | 🟡 <a href="../north-korea.md">100</a> | 11k | 🟢 <a href="../developers/north-korea.md">582</a> | 🟢 <a href="../contributors/north-korea.md">206</a> |
-| 🇲🇳 <a href="../mongolia.md">Mongolia</a> | 🟡 <a href="../mongolia.md">100</a> | 10k | 🟢 <a href="../developers/mongolia.md">1,000</a> | 🟡 <a href="../contributors/mongolia.md">840</a> |
+| 🇲🇳 <a href="../mongolia.md">Mongolia</a> | 🟡 <a href="../mongolia.md">100</a> | 10k | 🟢 <a href="../developers/mongolia.md">1,000</a> | 🟡 <a href="../contributors/mongolia.md">841</a> |
 
 ### South-eastern Asia
 
@@ -101,7 +101,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇮🇳 <a href="../india.md">India</a> | 🟢 <a href="../india.md">100</a> | 2.3M | 🟢 <a href="../developers/india.md">1,000</a> | 🟡 <a href="../contributors/india.md">983</a> |
+| 🇮🇳 <a href="../india.md">India</a> | 🟢 <a href="../india.md">100</a> | 2.3M | 🟢 <a href="../developers/india.md">1,000</a> | 🟡 <a href="../contributors/india.md">984</a> |
 | 🇵🇰 <a href="../pakistan.md">Pakistan</a> | 🟢 <a href="../pakistan.md">100</a> | 398k | 🟡 <a href="../developers/pakistan.md">1,000</a> | 🟡 <a href="../contributors/pakistan.md">1,000</a> |
 | 🇧🇩 <a href="../bangladesh.md">Bangladesh</a> | 🟢 <a href="../bangladesh.md">100</a> | 172k | 🟡 <a href="../developers/bangladesh.md">1,000</a> | 🟡 <a href="../contributors/bangladesh.md">1,000</a> |
 | 🇮🇷 <a href="../iran.md">Iran</a> | 🟢 <a href="../iran.md">100</a> | 123k | 🟢 <a href="../developers/iran.md">1,000</a> | 🟡 <a href="../contributors/iran.md">1,000</a> |
@@ -118,7 +118,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 | 🇰🇿 <a href="../kazakhstan.md">Kazakhstan</a> | 🟢 <a href="../kazakhstan.md">100</a> | 129k | 🟡 <a href="../developers/kazakhstan.md">1,000</a> | 🟡 <a href="../contributors/kazakhstan.md">1,000</a> |
 | 🇺🇿 <a href="../uzbekistan.md">Uzbekistan</a> | 🟢 <a href="../uzbekistan.md">100</a> | 38k | 🟡 <a href="../developers/uzbekistan.md">1,000</a> | 🟡 <a href="../contributors/uzbekistan.md">1,000</a> |
 | 🇹🇲 <a href="../turkmenistan.md">Turkmenistan</a> | 🟡 <a href="../turkmenistan.md">100</a> | 15k | 🟢 <a href="../developers/turkmenistan.md">792</a> | 🟢 <a href="../contributors/turkmenistan.md">422</a> |
-| 🇰🇬 <a href="../kyrgyzstan.md">Kyrgyzstan</a> | 🟡 <a href="../kyrgyzstan.md">100</a> | 9.4k | 🟢 <a href="../developers/kyrgyzstan.md">1,000</a> | 🟡 <a href="../contributors/kyrgyzstan.md">980</a> |
+| 🇰🇬 <a href="../kyrgyzstan.md">Kyrgyzstan</a> | 🟡 <a href="../kyrgyzstan.md">100</a> | 9.4k | 🟢 <a href="../developers/kyrgyzstan.md">1,000</a> | 🟡 <a href="../contributors/kyrgyzstan.md">981</a> |
 | 🇹🇯 <a href="../tajikistan.md">Tajikistan</a> | 🟡 <a href="../tajikistan.md">100</a> | 1.6k | 🟢 <a href="../developers/tajikistan.md">1,000</a> | 🟢 <a href="../contributors/tajikistan.md">689</a> |
 
 ### Western Asia
@@ -136,7 +136,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 | 🇰🇼 <a href="../kuwait.md">Kuwait</a> | 🟡 <a href="../kuwait.md">100</a> | 27k | 🟢 <a href="../developers/kuwait.md">1,000</a> | 🟢 <a href="../contributors/kuwait.md">679</a> |
 | 🇮🇶 <a href="../iraq.md">Iraq</a> | 🟡 <a href="../iraq.md">100</a> | 27k | 🟡 <a href="../developers/iraq.md">1,000</a> | 🟡 <a href="../contributors/iraq.md">1,000</a> |
 | 🇦🇿 <a href="../azerbaijan.md">Azerbaijan</a> | 🟡 <a href="../azerbaijan.md">100</a> | 26k | 🟡 <a href="../developers/azerbaijan.md">1,000</a> | 🟡 <a href="../contributors/azerbaijan.md">1,000</a> |
-| 🇯🇴 <a href="../jordan.md">Jordan</a> | 🟢 <a href="../jordan.md">100</a> | 23k | 🟡 <a href="../developers/jordan.md">1,000</a> | 🟡 <a href="../contributors/jordan.md">949</a> |
+| 🇯🇴 <a href="../jordan.md">Jordan</a> | 🟢 <a href="../jordan.md">100</a> | 23k | 🟡 <a href="../developers/jordan.md">1,000</a> | 🟡 <a href="../contributors/jordan.md">950</a> |
 | 🇱🇧 <a href="../lebanon.md">Lebanon</a> | 🟡 <a href="../lebanon.md">100</a> | 19k | 🟢 <a href="../developers/lebanon.md">1,000</a> | 🟡 <a href="../contributors/lebanon.md">1,000</a> |
 | 🇧🇭 <a href="../bahrain.md">Bahrain</a> | 🟡 <a href="../bahrain.md">100</a> | 13k | 🟢 <a href="../developers/bahrain.md">1,000</a> | 🟢 <a href="../contributors/bahrain.md">721</a> |
 | 🇸🇾 <a href="../syria.md">Syria</a> | 🟡 <a href="../syria.md">100</a> | 11k | 🟢 <a href="../developers/syria.md">1,000</a> | 🟡 <a href="../contributors/syria.md">1,000</a> |

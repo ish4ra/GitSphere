@@ -1185,7 +1185,7 @@
 | 535 | [Oscar Diaz](https://github.com/odiazjs) <sub>&#64;odiazjs</sub> | **11** | 57 | <sub>Guatemala City</sub> |
 | 536 | [José Rodrigo Barrera](https://github.com/bar20807) <sub>&#64;bar20807</sub> | **11** | 56 | <sub>Guatemala, Guatemala</sub> |
 | 537 | [Erick Villatoro](https://github.com/Villa01) <sub>&#64;Villa01</sub> | **11** | 53 | <sub>Guatemala</sub> |
-| 538 | [Jorge Andrade](https://github.com/xandradx) <sub>&#64;xandradx</sub> | **11** | 52 | <sub>Guatemala</sub> |
+| 538 | [Jorge Andrade](https://github.com/xandradx) <sub>&#64;xandradx</sub> | **11** | 53 | <sub>Guatemala</sub> |
 | 539 | [Ever Chicas](https://github.com/echicasprado2) <sub>&#64;echicasprado2</sub> | **11** | 51 | <sub>Guatemala</sub> |
 | 540 | [Ariz Hassam Hernández](https://github.com/ArizHernandez) <sub>&#64;ArizHernandez</sub> | **11** | 49 | <sub>Guatemala</sub> |
 | 541 | [José Santos](https://github.com/PabloVS044) <sub>&#64;PabloVS044</sub> | **11** | 48 | <sub>Guatemala 🇬🇹</sub> |

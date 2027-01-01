@@ -998,7 +998,7 @@
 | 356 | [Martin Myrseth](https://github.com/myme) <sub>&#64;myme</sub> | **117** | 66 | <sub>Oppegård, Norway</sub> |
 | 357 | [Diullei Gomes](https://github.com/Diullei) <sub>&#64;Diullei</sub> | **116** | 175 | <sub>Oslo, Norway</sub> |
 | 358 | [Thomas Skjølberg](https://github.com/skjolber) <sub>&#64;skjolber</sub> | **116** | 156 | <sub>Norge</sub> |
-| 359 | [Onur Gumus](https://github.com/OnurGumus) <sub>&#64;OnurGumus</sub> | **116** | 110 | <sub>Oslo, Norway</sub> |
+| 359 | [Onur Gumus](https://github.com/OnurGumus) <sub>&#64;OnurGumus</sub> | **116** | 111 | <sub>Oslo, Norway</sub> |
 | 360 | [PIPΞ RUNNΞR](https://github.com/Pipe-Runner) <sub>&#64;Pipe-Runner</sub> | **116** | 57 | <sub>Oslo, Norway</sub> |
 | 361 | [Johan Sørensen](https://github.com/js) <sub>&#64;js</sub> | **116** | 50 | <sub>Oslo, Norway</sub> |
 | 362 | [NRKBeta](https://github.com/nrkbeta) <sub>&#64;nrkbeta</sub> | **116** | 8 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

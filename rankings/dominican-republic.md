@@ -437,31 +437,31 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/RivierGrullon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivierGrullon/kirby-epic-yarn-recomp"><b>RivierGrullon/kirby-epic-yarn-recomp</b></a><br><sub>Native recompilation for Kirby&#39;s Epic Yarn (RK5E01). Requires your own game dump.</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">2</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/carlosrod723.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carlosrod723/MQL5-Trading-Bot"><b>carlosrod723/MQL5-Trading-Bot</b></a><br><sub>An MQL5 EA for MetaTrader 5 featuring fractal-based liquidity sweeps, Fibonacci zones, order blocks, partial exits, tra…</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">42</td>
 <td>MQL5</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/dionyself.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dionyself/golang-cms"><b>dionyself/golang-cms</b></a><br><sub>Simple cms based on Beego framework</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/sgermosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sgermosen/tSocialNetworkMvc"><b>sgermosen/tSocialNetworkMvc</b></a><br><sub>Is an open source social networking web application that provides a robust app on which to build all kinds of social en…</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">42</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/RivierGrullon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RivierGrullon/kirby-epic-yarn-recomp"><b>RivierGrullon/kirby-epic-yarn-recomp</b></a><br><sub>Native recompilation for Kirby&#39;s Epic Yarn (RK5E01). Requires your own game dump.</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">2</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -737,7 +737,7 @@
 | Python | 11 | ██▉ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
 | TypeScript | 10 | ██▋ | 2.1k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
 | PHP | 4 | █▏ | 792 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
-| C++ | 4 | █▏ | 332 | #54 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
+| C++ | 4 | █▏ | 334 | #54 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Vue | 3 | ▊ | 946 | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
 | Go | 3 | ▊ | 912 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
 | No language detected | 3 | ▊ | 260 | #38 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
@@ -751,7 +751,7 @@
 | Dockerfile | 1 | ▎ | 110 | #48 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
 | Java | 1 | ▎ | 99 | #56 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
 | Elixir | 1 | ▎ | 95 | #58 <a href="https://github.com/elixirprogrammer/InstagramClonePETAL">elixirprogrammer/InstagramClonePETAL</a> |
-| MQL5 | 1 | ▎ | 87 | #60 <a href="https://github.com/carlosrod723/MQL5-Trading-Bot">carlosrod723/MQL5-Trading-Bot</a> |
+| MQL5 | 1 | ▎ | 87 | #61 <a href="https://github.com/carlosrod723/MQL5-Trading-Bot">carlosrod723/MQL5-Trading-Bot</a> |
 | VBA | 1 | ▎ | 84 | #65 <a href="https://github.com/ws-garcia/VBA-CSV-interface">ws-garcia/VBA-CSV-interface</a> |
 | Kotlin | 1 | ▎ | 74 | #73 <a href="https://github.com/Animetailapp/AniTail">Animetailapp/AniTail</a> |
 | Assembly | 1 | ▎ | 72 | #75 <a href="https://github.com/sgermosen/PocketDex">sgermosen/PocketDex</a> |

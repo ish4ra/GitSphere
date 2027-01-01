@@ -656,6 +656,15 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/Michael-Craft01"><img src="https://avatars.githubusercontent.com/u/206071940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michael-Craft01"><b>Michael Ragu</b></a><br><sub>&#64;Michael-Craft01 · 3 followers</sub></td>
+<td align="right"><b>480</b></td>
+<td align="right">324</td>
+<td align="right">140</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/wilson3centaurus"><img src="https://avatars.githubusercontent.com/u/107620180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilson3centaurus"><b>Tafadzwa Wilson Sedze</b></a><br><sub>&#64;wilson3centaurus · 7 followers</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">394</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Nqobileee"><img src="https://avatars.githubusercontent.com/u/155136311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nqobileee"><b>Edith Nqobile Muyambiri</b></a><br><sub>&#64;Nqobileee · 13 followers</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">428</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Dkyellow"><img src="https://avatars.githubusercontent.com/u/186972196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dkyellow"><b>Leslie Sarai</b></a><br><sub>&#64;Dkyellow · 6 followers</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">421</td>
@@ -682,22 +691,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/AlbertNjobo"><img src="https://avatars.githubusercontent.com/u/159139694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlbertNjobo"><b>Lawrence Njobo</b></a><br><sub>&#64;AlbertNjobo · 8 followers</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">397</td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/Michael-Craft01"><img src="https://avatars.githubusercontent.com/u/206071940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Michael-Craft01"><b>Michael Ragu</b></a><br><sub>&#64;Michael-Craft01 · 3 followers</sub></td>
-<td align="right"><b>445</b></td>
-<td align="right">289</td>
-<td align="right">140</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1140,16 +1140,16 @@
 | 296 | [Tinomuda Saurombe](https://github.com/tinomudaaa) <sub>&#64;tinomudaaa</sub> | **116** | 108 | 0 | 0 | 0 |
 | 297 | [Hyfos II](https://github.com/maronkoders) <sub>&#64;maronkoders</sub> | **116** | 95 | 0 | 0 | 0 |
 | 298 | [STRIKERBOY](https://github.com/SAFEME123) <sub>&#64;SAFEME123</sub> | **115** | 100 | 4 | 0 | 2 |
-| 299 | [Sam Fukuzeya](https://github.com/Fukuzeya) <sub>&#64;Fukuzeya</sub> | **114** | 109 | 0 | 0 | 0 |
-| 300 | [Convenience Chibatamoto](https://github.com/convenience-tinashe-chibatamoto) <sub>&#64;convenience-tinashe-chibatamoto</sub> | **114** | 57 | 24 | 0 | 25 |
-| 301 | [Mbongeni](https://github.com/SKIFF1) <sub>&#64;SKIFF1</sub> | **113** | 99 | 3 | 0 | 0 |
-| 302 | [Nigel Mashayamombe](https://github.com/MashayamombeNigel) <sub>&#64;MashayamombeNigel</sub> | **113** | 87 | 17 | 0 | 0 |
-| 303 | [Barnabas Mutinhiri](https://github.com/mutinhiri) <sub>&#64;mutinhiri</sub> | **113** | 81 | 27 | 1 | 0 |
-| 304 | [Brandon Bwoni](https://github.com/brandon-bwoni) <sub>&#64;brandon-bwoni</sub> | **112** | 100 | 8 | 0 | 0 |
-| 305 | [Lebohang Sebata](https://github.com/LeboS27) <sub>&#64;LeboS27</sub> | **112** | 93 | 4 | 0 | 0 |
-| 306 | [simbarashe](https://github.com/antonychigz-boop) <sub>&#64;antonychigz-boop</sub> | **112** | 0 | 10 | 1 | 0 |
-| 307 | [Takudzwa Nyamangara](https://github.com/buildwithtaku) <sub>&#64;buildwithtaku</sub> | **111** | 96 | 1 | 0 | 0 |
-| 308 | [Bright Cheteni](https://github.com/Lovest99) <sub>&#64;Lovest99</sub> | **109** | 88 | 1 | 0 | 0 |
+| 299 | [Convenience Chibatamoto](https://github.com/convenience-tinashe-chibatamoto) <sub>&#64;convenience-tinashe-chibatamoto</sub> | **114** | 57 | 24 | 0 | 25 |
+| 300 | [Mbongeni](https://github.com/SKIFF1) <sub>&#64;SKIFF1</sub> | **113** | 99 | 3 | 0 | 0 |
+| 301 | [Nigel Mashayamombe](https://github.com/MashayamombeNigel) <sub>&#64;MashayamombeNigel</sub> | **113** | 87 | 17 | 0 | 0 |
+| 302 | [Barnabas Mutinhiri](https://github.com/mutinhiri) <sub>&#64;mutinhiri</sub> | **113** | 81 | 27 | 1 | 0 |
+| 303 | [Brandon Bwoni](https://github.com/brandon-bwoni) <sub>&#64;brandon-bwoni</sub> | **112** | 100 | 8 | 0 | 0 |
+| 304 | [Lebohang Sebata](https://github.com/LeboS27) <sub>&#64;LeboS27</sub> | **112** | 93 | 4 | 0 | 0 |
+| 305 | [simbarashe](https://github.com/antonychigz-boop) <sub>&#64;antonychigz-boop</sub> | **112** | 0 | 10 | 1 | 0 |
+| 306 | [Takudzwa Nyamangara](https://github.com/buildwithtaku) <sub>&#64;buildwithtaku</sub> | **111** | 96 | 1 | 0 | 0 |
+| 307 | [Bright Cheteni](https://github.com/Lovest99) <sub>&#64;Lovest99</sub> | **109** | 88 | 1 | 0 | 0 |
+| 308 | [Sam Fukuzeya](https://github.com/Fukuzeya) <sub>&#64;Fukuzeya</sub> | **108** | 103 | 0 | 0 | 0 |
 | 309 | [David Mudiwa](https://github.com/DavidMudiwa) <sub>&#64;DavidMudiwa</sub> | **108** | 99 | 0 | 0 | 0 |
 | 310 | [Walter Kudzai Kamanga](https://github.com/walter-kudzai-kamanga) <sub>&#64;walter-kudzai-kamanga</sub> | **108** | 91 | 0 | 0 | 0 |
 | 311 | [Blessing Manjozi](https://github.com/manjozib) <sub>&#64;manjozib</sub> | **107** | 100 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,379 of 2,030 discovered developers (651 awaiting measurement).
+- **Measured:** 1,379 of 2,029 discovered developers (650 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.

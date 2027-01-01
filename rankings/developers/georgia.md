@@ -1127,7 +1127,7 @@
 | 485 | [David Osipov](https://github.com/DavidOsipov) <sub>&#64;DavidOsipov</sub> | **21** | 35 | <sub>Tbilisi</sub> |
 | 486 | [Boris Kudriashov](https://github.com/yeroo) <sub>&#64;yeroo</sub> | **21** | 35 | <sub>Tbilisi, Georgia</sub> |
 | 487 | [Nikita Kinelovsky](https://github.com/rends-east) <sub>&#64;rends-east</sub> | **21** | 30 | <sub>Tbilisi, Georgia</sub> |
-| 488 | [Yauheni Dakuka](https://github.com/ydakuka) <sub>&#64;ydakuka</sub> | **21** | 28 | <sub>Tbilisi, Georgia</sub> |
+| 488 | [Yauheni Dakuka](https://github.com/ydakuka) <sub>&#64;ydakuka</sub> | **21** | 30 | <sub>Tbilisi, Georgia</sub> |
 | 489 | [Giga Khizanishvili](https://github.com/Khizanag) <sub>&#64;Khizanag</sub> | **21** | 25 | <sub>Tbilisi, Georgia</sub> |
 | 490 | [Tamaz Bagdavadze](https://github.com/tamazbagdavadze) <sub>&#64;tamazbagdavadze</sub> | **21** | 24 | <sub>Tbilisi</sub> |
 | 491 | [Levan Theodor](https://github.com/gulisashvili) <sub>&#64;gulisashvili</sub> | **21** | 20 | <sub>Georgia, Tbilisi</sub> |
@@ -1551,9 +1551,9 @@
 | 893 | [George Tandilashvili](https://github.com/Tandila) <sub>&#64;Tandila</sub> | **12** | 33 | <sub>Georgia Tbilisi</sub> |
 | 894 | [kostuxa](https://github.com/psevdognom) <sub>&#64;psevdognom</sub> | **12** | 32 | <sub>Tbilisi</sub> |
 | 895 | [Drew](https://github.com/ankormoreankor) <sub>&#64;ankormoreankor</sub> | **12** | 29 | <sub>Tbilisi, Georgia</sub> |
-| 896 | [Saba](https://github.com/ItsMeSaba) <sub>&#64;ItsMeSaba</sub> | **12** | 28 | <sub>Georgia Tbilisi</sub> |
-| 897 | [Maxim Shalavin](https://github.com/sansaian) <sub>&#64;sansaian</sub> | **12** | 28 | <sub>Tbilisi</sub> |
-| 898 | [misho sukhishvili](https://github.com/Suxita) <sub>&#64;Suxita</sub> | **12** | 28 | <sub>Georgia, tbilisi</sub> |
+| 896 | [misho sukhishvili](https://github.com/Suxita) <sub>&#64;Suxita</sub> | **12** | 29 | <sub>Georgia, tbilisi</sub> |
+| 897 | [Saba](https://github.com/ItsMeSaba) <sub>&#64;ItsMeSaba</sub> | **12** | 28 | <sub>Georgia Tbilisi</sub> |
+| 898 | [Maxim Shalavin](https://github.com/sansaian) <sub>&#64;sansaian</sub> | **12** | 28 | <sub>Tbilisi</sub> |
 | 899 | [Temo Gagnidze](https://github.com/LES-TWINS) <sub>&#64;LES-TWINS</sub> | **12** | 27 | <sub>TBILISI GEORGIA</sub> |
 | 900 | [Volodko Arseny](https://github.com/arsenyvolodko) <sub>&#64;arsenyvolodko</sub> | **12** | 24 | <sub>Tbilisi</sub> |
 | 901 | [Aleksandr Tkachenko](https://github.com/dev-dsp) <sub>&#64;dev-dsp</sub> | **12** | 24 | <sub>Tbilisi, Georgia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,197 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,196 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 149 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

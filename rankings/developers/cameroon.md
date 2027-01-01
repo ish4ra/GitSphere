@@ -304,31 +304,31 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/kahadjie"><img src="https://avatars.githubusercontent.com/u/274678228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahadjie"><b>Kenmoe Kahadjie Felix</b></a><br><sub>&#64;kahadjie</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">4</td>
+<td><sub>Bafoussam, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/Wandji69"><img src="https://avatars.githubusercontent.com/u/30343223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wandji69"><b>Collins Wandji</b></a><br><sub>&#64;Wandji69</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">118</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/MATRIX30"><img src="https://avatars.githubusercontent.com/u/20840015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MATRIX30"><b>Tekoh Palma Achu</b></a><br><sub>&#64;MATRIX30</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">85</td>
 <td><sub>Bamenda - Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/elhmn"><img src="https://avatars.githubusercontent.com/u/5704817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhmn"><b>Boris Mbarga</b></a><br><sub>&#64;elhmn</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">88</td>
 <td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/kahadjie"><img src="https://avatars.githubusercontent.com/u/274678228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kahadjie"><b>Kenmoe Kahadjie Felix</b></a><br><sub>&#64;kahadjie</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">4</td>
-<td><sub>Bafoussam, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 103 of 115 in round 1.
+- **Location discovery:** term 106 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

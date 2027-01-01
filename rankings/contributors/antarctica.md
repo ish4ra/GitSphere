@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>504</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;78k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>504</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite · 123 followers</sub></td>
+<td align="right"><b>1,206</b></td>
+<td align="right">1,185</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/VilnisGrinbergs2000"><img src="https://avatars.githubusercontent.com/u/240248446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VilnisGrinbergs2000"><b>VilnisGrinbergs2000</b></a><br><sub>&#64;VilnisGrinbergs2000 · 2 followers</sub></td>
 <td align="right"><b>1,147</b></td>
 <td align="right">1,037</td>
@@ -115,7 +124,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 18 followers</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">702</td>
@@ -124,7 +133,7 @@
 <td align="right">182</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 536 followers</sub></td>
 <td align="right"><b>985</b></td>
 <td align="right">871</td>
@@ -133,7 +142,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn · 42 followers</sub></td>
 <td align="right"><b>902</b></td>
 <td align="right">871</td>
@@ -142,20 +151,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/tiagompita"><img src="https://avatars.githubusercontent.com/u/39419222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagompita"><b>Tiago Pita</b></a><br><sub>&#64;tiagompita · 3 followers</sub></td>
 <td align="right"><b>840</b></td>
 <td align="right">839</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite · 123 followers</sub></td>
-<td align="right"><b>724</b></td>
-<td align="right">704</td>
-<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -521,7 +521,7 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Washi1337"><img src="https://avatars.githubusercontent.com/u/3613449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Washi1337"><b>Washi</b></a><br><sub>&#64;Washi1337 · 622 followers</sub></td>
+<td><a href="https://github.com/Washi1337"><img src="https://avatars.githubusercontent.com/u/3613449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Washi1337"><b>Washi</b></a><br><sub>&#64;Washi1337 · 623 followers</sub></td>
 <td align="right"><b>270</b></td>
 <td align="right">227</td>
 <td align="right">21</td>
@@ -1370,7 +1370,7 @@
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **507** | #1 |
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **233** | #6 |
-| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #11 |
+| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #12 |
 | 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #17 |
 | 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #24 |
 | 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #20 |
@@ -1391,7 +1391,7 @@
 | 7 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **19** | #56 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **17** | #65 |
 | 9 | [Pavel Kasila](https://github.com/pkasila) <sub>&#64;pkasila</sub> | **16** | #38 |
-| 10 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #12 |
+| 10 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #13 |
 
 </details>
 
@@ -1401,7 +1401,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **447** | #9 |
-| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **182** | #11 |
+| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **182** | #12 |
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **119** | #7 |
 | 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **73** | #8 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **64** | #6 |
@@ -1417,7 +1417,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 1,131 of 1,131 discovered developers (0 awaiting measurement).
+- **Measured:** 1,130 of 1,130 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

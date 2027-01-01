@@ -38,7 +38,7 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/3613449?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Washi1337"><b>Washi</b></a> <sub>&#64;Washi1337</sub> | <b>622</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/3613449?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Washi1337"><b>Washi</b></a> <sub>&#64;Washi1337</sub> | <b>623</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/797193?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nvk"><b>nvk</b></a> <sub>&#64;nvk</sub> | <b>536</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/35402248?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh"><b>r-lyeh</b></a> <sub>&#64;r-lyeh</sub> | <b>461</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/13424781?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/josephpoon"><b>Joseph Poon</b></a> <sub>&#64;josephpoon</sub> | <b>342</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
@@ -62,7 +62,7 @@
 | 7 | <img src="https://avatars.githubusercontent.com/u/70942788?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/enriquephl"><b>enriquephl</b></a> <sub>&#64;enriquephl</sub> | <b>2,364</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/9524628?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/shangyian"><b>Yian</b></a> <sub>&#64;shangyian</sub> | <b>2,349</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/176070311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/krwg"><b>アイダ ミール</b></a> <sub>&#64;krwg</sub> | <b>1,746</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/240248446?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/VilnisGrinbergs2000"><b>VilnisGrinbergs2000</b></a> <sub>&#64;VilnisGrinbergs2000</sub> | <b>1,147</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/68179735?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/KrLite"><b>KrLite</b></a> <sub>&#64;KrLite</sub> | <b>1,206</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 
 ## 📋 Compare countries
 

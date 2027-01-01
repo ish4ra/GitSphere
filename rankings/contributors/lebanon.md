@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Mahmoud-Al-Hajj"><img src="https://avatars.githubusercontent.com/u/129535030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahmoud-Al-Hajj"><b>Mahmoud Al Hajj</b></a><br><sub>&#64;Mahmoud-Al-Hajj · 46 followers</sub></td>
-<td align="right"><b>680</b></td>
-<td align="right">629</td>
-<td align="right">46</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/SF-47"><img src="https://avatars.githubusercontent.com/u/225863508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SF-47"><b>Sami Farhat</b></a><br><sub>&#64;SF-47 · 8 followers</sub></td>
 <td align="right"><b>678</b></td>
 <td align="right">665</td>
@@ -547,13 +538,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/muhamadjawdatsalemalakoum"><img src="https://avatars.githubusercontent.com/u/16903474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhamadjawdatsalemalakoum"><b>Muhamad J. Akoum</b></a><br><sub>&#64;muhamadjawdatsalemalakoum · 2 followers</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">573</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">75</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/Mahmoud-Al-Hajj"><img src="https://avatars.githubusercontent.com/u/129535030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahmoud-Al-Hajj"><b>Mahmoud Al Hajj</b></a><br><sub>&#64;Mahmoud-Al-Hajj · 45 followers</sub></td>
+<td align="right"><b>668</b></td>
+<td align="right">618</td>
+<td align="right">45</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,465 of 2,011 discovered developers (546 awaiting measurement).
+- **Measured:** 1,465 of 2,010 discovered developers (545 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 27 Dec 2026.

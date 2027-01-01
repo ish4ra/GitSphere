@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/Softwaiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Softwaiz/gentlemail"><b>Softwaiz/gentlemail</b></a><br><sub>Open-source Inbound, outbound and marketing email on your own Cloudflare account: webmail for all your domains, lists a…</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>

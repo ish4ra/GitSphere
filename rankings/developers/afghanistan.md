@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Zainab Sadat](https://github.com/Zainab1sadat) <sub>&#64;Zainab1sadat</sub> | **45** | 22 | <sub>Herat, Afghanistan</sub> |
-| 102 | [A L I](https://github.com/alihussainzada) <sub>&#64;alihussainzada</sub> | **45** | 17 | <sub>Afghanistan</sub> |
+| 102 | [A L I](https://github.com/alihussainzada) <sub>&#64;alihussainzada</sub> | **45** | 16 | <sub>Afghanistan</sub> |
 | 103 | [Ehsan Azizi](https://github.com/esnz) <sub>&#64;esnz</sub> | **45** | 11 | <sub>Herat, Afghanistan</sub> |
 | 104 | [Mohammad Ehsan Ehrari](https://github.com/EhsanEhrari) <sub>&#64;EhsanEhrari</sub> | **44** | 85 | <sub>Herat Afghanistan</sub> |
 | 105 | [Ahmadullah Mukhlis](https://github.com/ahmadullahmukhlis) <sub>&#64;ahmadullahmukhlis</sub> | **44** | 29 | <sub>Kabul, Afghanistan</sub> |

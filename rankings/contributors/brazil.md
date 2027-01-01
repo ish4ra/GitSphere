@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luizomf"><b>Otávio Miranda</b></a><br><sub>&#64;luizomf · 9,371 followers</sub></td>
+<td><a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luizomf"><b>Otávio Miranda</b></a><br><sub>&#64;luizomf · 9,372 followers</sub></td>
 <td align="right"><b>6,502</b></td>
 <td align="right">4,615</td>
 <td align="right">859</td>
@@ -467,21 +467,21 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/gastaldi"><img src="https://avatars.githubusercontent.com/u/54133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gastaldi"><b>George Gastaldi</b></a><br><sub>&#64;gastaldi · 452 followers</sub></td>
-<td align="right"><b>3,786</b></td>
-<td align="right">1,761</td>
-<td align="right">1,148</td>
-<td align="right">787</td>
-<td align="right">62</td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/jhonatan-oliveiradev"><img src="https://avatars.githubusercontent.com/u/85129140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonatan-oliveiradev"><b>Jhonatan Oliveira</b></a><br><sub>&#64;jhonatan-oliveiradev · 167 followers</sub></td>
 <td align="right"><b>3,774</b></td>
 <td align="right">3,305</td>
 <td align="right">447</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/gastaldi"><img src="https://avatars.githubusercontent.com/u/54133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gastaldi"><b>George Gastaldi</b></a><br><sub>&#64;gastaldi · 452 followers</sub></td>
+<td align="right"><b>3,765</b></td>
+<td align="right">1,749</td>
+<td align="right">1,155</td>
+<td align="right">771</td>
+<td align="right">62</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -503,7 +503,7 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avelino"><b>Avelino</b></a><br><sub>&#64;avelino · 6,889 followers</sub></td>
+<td><a href="https://github.com/avelino"><img src="https://avatars.githubusercontent.com/u/31996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avelino"><b>Avelino</b></a><br><sub>&#64;avelino · 6,893 followers</sub></td>
 <td align="right"><b>3,612</b></td>
 <td align="right">1,922</td>
 <td align="right">629</td>
@@ -958,10 +958,10 @@
 | 122 | [Lenon Merlo](https://github.com/lenonmerlo) <sub>&#64;lenonmerlo</sub> | **1,687** | 1,322 | 346 | 0 | 0 |
 | 123 | [Guillaume Falourd](https://github.com/GuillaumeFalourd) <sub>&#64;GuillaumeFalourd</sub> | **1,660** | 1,368 | 233 | 57 | 1 |
 | 124 | [Daniel Reis](https://github.com/danielhe4rt) <sub>&#64;danielhe4rt</sub> | **1,647** | 1,258 | 111 | 147 | 109 |
-| 125 | [Vicente Marçal](https://github.com/Riverfount) <sub>&#64;Riverfount</sub> | **1,636** | 891 | 353 | 30 | 343 |
-| 126 | [henrique cunha](https://github.com/henrycunh) <sub>&#64;henrycunh</sub> | **1,620** | 1,546 | 42 | 4 | 20 |
-| 127 | [Fabricio C Zuardi](https://github.com/fczuardi) <sub>&#64;fczuardi</sub> | **1,594** | 1,431 | 136 | 3 | 10 |
-| 128 | [Joas A Santos](https://github.com/JoasASantos) <sub>&#64;JoasASantos</sub> | **1,551** | 1,278 | 200 | 5 | 1 |
+| 125 | [Joas A Santos](https://github.com/JoasASantos) <sub>&#64;JoasASantos</sub> | **1,637** | 1,365 | 200 | 7 | 1 |
+| 126 | [Vicente Marçal](https://github.com/Riverfount) <sub>&#64;Riverfount</sub> | **1,636** | 891 | 353 | 30 | 343 |
+| 127 | [henrique cunha](https://github.com/henrycunh) <sub>&#64;henrycunh</sub> | **1,620** | 1,546 | 42 | 4 | 20 |
+| 128 | [Fabricio C Zuardi](https://github.com/fczuardi) <sub>&#64;fczuardi</sub> | **1,594** | 1,431 | 136 | 3 | 10 |
 | 129 | [Tomás Araújo](https://github.com/psatomas) <sub>&#64;psatomas</sub> | **1,551** | 1,077 | 321 | 0 | 137 |
 | 130 | [Rafael Thayto](https://github.com/rafa-thayto) <sub>&#64;rafa-thayto</sub> | **1,548** | 1,186 | 203 | 135 | 3 |
 | 131 | [Osvaldo Kalvaitir Filho](https://github.com/osvaldokalvaitir) <sub>&#64;osvaldokalvaitir</sub> | **1,543** | 1,475 | 68 | 0 | 0 |
@@ -1096,7 +1096,7 @@
 | 252 | [Michael Douglas Barbosa Araujo](https://github.com/michaeldouglas) <sub>&#64;michaeldouglas</sub> | **729** | 656 | 59 | 0 | 0 |
 | 253 | [Gabriel Gazola Damazio Milan](https://github.com/gabriel-milan) <sub>&#64;gabriel-milan</sub> | **726** | 523 | 132 | 67 | 4 |
 | 254 | [Vagner Bellacosa](https://github.com/VagnerBellacosa) <sub>&#64;VagnerBellacosa</sub> | **723** | 616 | 4 | 0 | 2 |
-| 255 | [Gustavo Feriani](https://github.com/guuhferiani) <sub>&#64;guuhferiani</sub> | **721** | 667 | 3 | 0 | 2 |
+| 255 | [Gustavo Feriani](https://github.com/guuhferiani) <sub>&#64;guuhferiani</sub> | **717** | 663 | 3 | 0 | 2 |
 | 256 | [David Sena Oliveira](https://github.com/senapk) <sub>&#64;senapk</sub> | **705** | 648 | 0 | 0 | 40 |
 | 257 | [Bruno Silva](https://github.com/brunos3d) <sub>&#64;brunos3d</sub> | **705** | 642 | 43 | 2 | 1 |
 | 258 | [Isaac Batista](https://github.com/isaacbatst) <sub>&#64;isaacbatst</sub> | **703** | 666 | 31 | 1 | 2 |
@@ -1616,12 +1616,12 @@
 | 756 | [Helena Paixão](https://github.com/helenapaixao) <sub>&#64;helenapaixao</sub> | **54** | 42 | 3 | 0 | 0 |
 | 757 | [Amanda Albuquerque](https://github.com/alalbux) <sub>&#64;alalbux</sub> | **53** | 47 | 1 | 0 | 0 |
 | 758 | [Willian Mano](https://github.com/willianmano) <sub>&#64;willianmano</sub> | **53** | 44 | 1 | 0 | 0 |
-| 759 | [Valdir Ferreira](https://github.com/ValdirFerreira) <sub>&#64;ValdirFerreira</sub> | **53** | 39 | 0 | 0 | 0 |
-| 760 | [Anna Karolina Franz](https://github.com/iannak) <sub>&#64;iannak</sub> | **53** | 30 | 1 | 0 | 21 |
-| 761 | [Pedro Francisco de Sousa Neto](https://github.com/pedrofsn) <sub>&#64;pedrofsn</sub> | **53** | 19 | 28 | 0 | 1 |
-| 762 | [João Pedro Belo](https://github.com/silvajpedro) <sub>&#64;silvajpedro</sub> | **53** | 14 | 1 | 0 | 0 |
-| 763 | [Léo Fabrício](https://github.com/leofab) <sub>&#64;leofab</sub> | **52** | 46 | 2 | 0 | 0 |
-| 764 | [Daniel de Andrade Lopes](https://github.com/danieldeandradelopes) <sub>&#64;danieldeandradelopes</sub> | **52** | 42 | 1 | 0 | 0 |
+| 759 | [Anna Karolina Franz](https://github.com/iannak) <sub>&#64;iannak</sub> | **53** | 30 | 1 | 0 | 21 |
+| 760 | [Pedro Francisco de Sousa Neto](https://github.com/pedrofsn) <sub>&#64;pedrofsn</sub> | **53** | 19 | 28 | 0 | 1 |
+| 761 | [João Pedro Belo](https://github.com/silvajpedro) <sub>&#64;silvajpedro</sub> | **53** | 14 | 1 | 0 | 0 |
+| 762 | [Léo Fabrício](https://github.com/leofab) <sub>&#64;leofab</sub> | **52** | 46 | 2 | 0 | 0 |
+| 763 | [Daniel de Andrade Lopes](https://github.com/danieldeandradelopes) <sub>&#64;danieldeandradelopes</sub> | **52** | 42 | 1 | 0 | 0 |
+| 764 | [Valdir Ferreira](https://github.com/ValdirFerreira) <sub>&#64;ValdirFerreira</sub> | **52** | 38 | 0 | 0 | 0 |
 | 765 | [Anderson Delgado Fontes](https://github.com/andersonfontes) <sub>&#64;andersonfontes</sub> | **52** | 25 | 0 | 0 | 0 |
 | 766 | [Allan Fernando](https://github.com/allanf181) <sub>&#64;allanf181</sub> | **51** | 44 | 1 | 0 | 4 |
 | 767 | [George Alan Rufo](https://github.com/georgealan) <sub>&#64;georgealan</sub> | **51** | 43 | 1 | 0 | 0 |
@@ -1892,7 +1892,7 @@
 | 4 | [Gabriel Grubba](https://github.com/Grubba27) <sub>&#64;Grubba27</sub> | **1,193** | #89 |
 | 5 | [Gabriel Cruz](https://github.com/gmelodie) <sub>&#64;gmelodie</sub> | **1,063** | #77 |
 | 6 | [Gabriel Miranda](https://github.com/gabrielmfern) <sub>&#64;gabrielmfern</sub> | **830** | #49 |
-| 7 | [George Gastaldi](https://github.com/gastaldi) <sub>&#64;gastaldi</sub> | **787** | #50 |
+| 7 | [George Gastaldi](https://github.com/gastaldi) <sub>&#64;gastaldi</sub> | **771** | #51 |
 | 8 | [Arthur Silva Sens](https://github.com/ArthurSens) <sub>&#64;ArthurSens</sub> | **746** | #85 |
 | 9 | [Guilherme Gazzo](https://github.com/ggazzo) <sub>&#64;ggazzo</sub> | **706** | #95 |
 | 10 | [Alexandre Gomes Gaigalas](https://github.com/alganet) <sub>&#64;alganet</sub> | **646** | #12 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,141 of 2,500 discovered developers (1,359 awaiting measurement).
+- **Measured:** 1,142 of 2,500 discovered developers (1,358 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 156 in round 1.

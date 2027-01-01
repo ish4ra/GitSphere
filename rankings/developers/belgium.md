@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/driesvints"><img src="https://avatars.githubusercontent.com/u/594614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/driesvints"><b>Dries Vints</b></a><br><sub>&#64;driesvints</sub></td>
-<td align="right"><b>5,494</b></td>
+<td align="right"><b>5,493</b></td>
 <td align="right">11</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -1314,7 +1314,7 @@
 | 664 | [Rien](https://github.com/rien) <sub>&#64;rien</sub> | **69** | 77 | <sub>Belgium</sub> |
 | 665 | [Benjamin Vertonghen](https://github.com/vertonghenb) <sub>&#64;vertonghenb</sub> | **69** | 62 | <sub>Ghent, Belgium</sub> |
 | 666 | [Tim Geyssens](https://github.com/TimGeyssens) <sub>&#64;TimGeyssens</sub> | **69** | 59 | <sub>Belgium</sub> |
-| 667 | [Kris Meeusen](https://github.com/lab101) <sub>&#64;lab101</sub> | **69** | 45 | <sub>belgium</sub> |
+| 667 | [Kris Meeusen](https://github.com/lab101) <sub>&#64;lab101</sub> | **69** | 46 | <sub>belgium</sub> |
 | 668 | [Nilo Menezes](https://github.com/lskbr) <sub>&#64;lskbr</sub> | **69** | 39 | <sub>Wasmes, Belgium</sub> |
 | 669 | [Vanessa Rivera-Quinones](https://github.com/vriveraq) <sub>&#64;vriveraq</sub> | **69** | 36 | <sub>Belgium</sub> |
 | 670 | [Willem](https://github.com/canihavesomecoffee) <sub>&#64;canihavesomecoffee</sub> | **69** | 30 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

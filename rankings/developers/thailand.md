@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/lifeiscontent"><img src="https://avatars.githubusercontent.com/u/180963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lifeiscontent"><b>Aaron Reisman</b></a><br><sub>&#64;lifeiscontent</sub></td>
 <td align="right"><b>240</b></td>
-<td align="right">163</td>
+<td align="right">164</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -867,8 +867,8 @@
 | 233 | [Siong-Ui Te (戴上為)](https://github.com/siongui) <sub>&#64;siongui</sub> | **121** | 97 | <sub>Ubon Ratchathani, Thailand</sub> |
 | 234 | [Kookiat Suetrong](https://github.com/kookiatsuetrong) <sub>&#64;kookiatsuetrong</sub> | **121** | 71 | <sub>Thailand</sub> |
 | 235 | [Api Phoom](https://github.com/apiphoomchu) <sub>&#64;apiphoomchu</sub> | **121** | 58 | <sub>Bangkok, Thailand</sub> |
-| 236 | [Visarut Phusua](https://github.com/aofdev) <sub>&#64;aofdev</sub> | **120** | 80 | <sub>Bangkok, Thailand</sub> |
-| 237 | [Denis Shablyko](https://github.com/violanes) <sub>&#64;violanes</sub> | **120** | 3 | <sub>Bangkok</sub> |
+| 236 | [Denis Shablyko](https://github.com/violanes) <sub>&#64;violanes</sub> | **121** | 3 | <sub>Bangkok</sub> |
+| 237 | [Visarut Phusua](https://github.com/aofdev) <sub>&#64;aofdev</sub> | **120** | 80 | <sub>Bangkok, Thailand</sub> |
 | 238 | [Ty Chermsirivatana](https://github.com/WarpWing) <sub>&#64;WarpWing</sub> | **119** | 143 | <sub>US &#124; Thailand</sub> |
 | 239 | [thee](https://github.com/betich) <sub>&#64;betich</sub> | **119** | 81 | <sub>bangkok, thailand</sub> |
 | 240 | [Pieter Bos](https://github.com/senlin) <sub>&#64;senlin</sub> | **119** | 43 | <sub>currently working from Thailand…</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -57,10 +57,10 @@
   {"rank":48,"id":"U_kgDOE0NHgA","login":"gwester-gamma","name":"Giovanni Wester","url":"https://github.com/gwester-gamma","avatarUrl":"https://avatars.githubusercontent.com/u/323176320?s=80&v=4","followers":0,"publicRepos":0,"location":"Aruba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-29T22:00:00Z","windowTo":"2026-12-29T22:00:00Z","measuredOn":"2026-12-29"}},
   {"rank":49,"id":"U_kgDOEfFpPQ","login":"jairusbarry","name":"Jai'rus Barry","url":"https://github.com/jairusbarry","avatarUrl":"https://avatars.githubusercontent.com/u/301033789?s=80&v=4","followers":0,"publicRepos":0,"location":"San Nicolas, Aruba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-29T22:00:00Z","windowTo":"2026-12-29T22:00:00Z","measuredOn":"2026-12-29"}},
   {"rank":50,"id":"U_kgDOEapX4g","login":"kermitaruba","name":"Kermit Real Estate","url":"https://github.com/kermitaruba","avatarUrl":"https://avatars.githubusercontent.com/u/296376290?s=80&v=4","followers":0,"publicRepos":0,"location":"L.G Smith Boulevard nr.330, Aruba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-29T22:00:00Z","windowTo":"2026-12-29T22:00:00Z","measuredOn":"2026-12-29"}},
-  {"rank":51,"id":"U_kgDOFj0ABA","login":"mammaloes","name":"Mammaloes","url":"https://github.com/mammaloes","avatarUrl":"https://avatars.githubusercontent.com/u/373096452?s=80&v=4","followers":0,"publicRepos":0,"location":"Balashi 24 B, Santa Cruz, Aruba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-25T12:00:00Z","windowTo":"2026-12-25T12:00:00Z","measuredOn":"2026-12-25"}}
+  {"rank":51,"id":"U_kgDOFj0ABA","login":"mammaloes","name":"Mammaloes","url":"https://github.com/mammaloes","avatarUrl":"https://avatars.githubusercontent.com/u/373096452?s=80&v=4","followers":0,"publicRepos":0,"location":"Balashi 24 B, Santa Cruz, Aruba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2026-01-01T20:00:00Z","windowTo":"2027-01-01T20:00:00Z","measuredOn":"2027-01-01"}}
 ],
-"contentHash": "dc90d273fdd45bdc",
-"updatedAt": "2027-01-01T12:56:58.789Z",
-"verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T12:56:58.789Z"
+"contentHash": "c14a5208084de4be",
+"updatedAt": "2027-01-01T21:03:28.098Z",
+"verifiedOn": "2026-12-26",
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

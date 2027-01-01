@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/sboghossian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sboghossian/master-claude-for-legal"><b>sboghossian/master-claude-for-legal</b></a><br><sub>Master skill pack for legal teams using Claude. References, starter skills, templates, and the source webinar dataset.…</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/nextpack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextpack/nextpack"><b>nextpack/nextpack</b></a><br><sub>PHP &amp; Laravel Packages Starter</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">24</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/sboghossian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sboghossian/master-claude-for-legal"><b>sboghossian/master-claude-for-legal</b></a><br><sub>Master skill pack for legal teams using Claude. References, starter skills, templates, and the source webinar dataset.…</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">18</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>

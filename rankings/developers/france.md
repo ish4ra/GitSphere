@@ -396,8 +396,8 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/angristan"><img src="https://avatars.githubusercontent.com/u/11699655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angristan"><b>Stanislas</b></a><br><sub>&#64;angristan</sub></td>
-<td align="right"><b>2,292</b></td>
-<td align="right">306</td>
+<td align="right"><b>2,291</b></td>
+<td align="right">307</td>
 <td><sub>Paris</sub></td>
 </tr>
 <tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/Papillard"><img src="https://avatars.githubusercontent.com/u/2471555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Papillard"><b>Boris Paillard</b></a><br><sub>&#64;Papillard</sub></td>
-<td align="right"><b>1,674</b></td>
+<td align="right"><b>1,673</b></td>
 <td align="right">78</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -975,8 +975,8 @@
 | 333 | [Adrien Navratil](https://github.com/Litarvan) <sub>&#64;Litarvan</sub> | **558** | 102 | <sub>Paris, France</sub> |
 | 334 | [FemtoTrader](https://github.com/femtotrader) <sub>&#64;femtotrader</sub> | **556** | 357 | <sub>France</sub> |
 | 335 | [pierre](https://github.com/millsp) <sub>&#64;millsp</sub> | **555** | 51 | <sub>France</sub> |
-| 336 | [Julien Genoud](https://github.com/JulienGenoud) <sub>&#64;JulienGenoud</sub> | **553** | 87 | <sub>Poitiers</sub> |
-| 337 | [Yoan Bernabeu](https://github.com/yoanbernabeu) <sub>&#64;yoanbernabeu</sub> | **552** | 180 | <sub>France</sub> |
+| 336 | [Yoan Bernabeu](https://github.com/yoanbernabeu) <sub>&#64;yoanbernabeu</sub> | **553** | 180 | <sub>France</sub> |
+| 337 | [Julien Genoud](https://github.com/JulienGenoud) <sub>&#64;JulienGenoud</sub> | **553** | 87 | <sub>Poitiers</sub> |
 | 338 | [Thomas Parisot](https://github.com/thom4parisot) <sub>&#64;thom4parisot</sub> | **551** | 213 | <sub>Crest, Drôme, France</sub> |
 | 339 | [Abdellatif EL MIZEB](https://github.com/aelmizeb) <sub>&#64;aelmizeb</sub> | **546** | 48 | <sub>France</sub> |
 | 340 | [naga](https://github.com/NaGaa95) <sub>&#64;NaGaa95</sub> | **539** | 77 | <sub>France</sub> |

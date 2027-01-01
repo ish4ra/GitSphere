@@ -269,24 +269,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/Order52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Order52/tinykit"><b>Order52/tinykit</b></a><br><sub>Small but useful Android tweaks in one clean menu, powered by Shizuku. No root, under 400 KB, nothing in the background.</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">4</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/engsafaaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engsafaaj/SMSystemProject"><b>engsafaaj/SMSystemProject</b></a><br><sub>Stores Managmnet System .Net Core C# برنامج ادارة المخازن متكامل</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">51</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/devs-krd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devs-krd/awesome-kurds"><b>devs-krd/awesome-kurds</b></a><br><sub>A curated list of awesome Kurds.</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">129</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/Order52.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Order52/tinykit"><b>Order52/tinykit</b></a><br><sub>Small but useful Android tweaks in one clean menu, powered by Shizuku. No root, under 400 KB, nothing in the background.</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">4</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -742,7 +742,7 @@
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | █▉ | 461 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | █▉ | 395 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
-| Java | 4 | █▌ | 262 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
+| Java | 4 | █▌ | 267 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 301 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Svelte | 2 | ▊ | 110 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |

@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/dwm-gruvbox"><b>Andrey0189/dwm-gruvbox</b></a><br><sub>My Gruvbox themed dwm configuration</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">12</td>
+<td align="right">10</td>
 <td>C</td>
 </tr>
 <tr>

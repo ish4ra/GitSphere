@@ -5,7 +5,7 @@
 "country": {"code":"BN","name":"Brunei","slug":"brunei"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":362,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":29,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":362,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":32,"terms":47,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOD2MVxw","login":"notanonymouse","name":"notanonymouse","url":"https://github.com/notanonymouse","avatarUrl":"https://avatars.githubusercontent.com/u/258151879?s=80&v=4","followers":190,"publicRepos":8,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjU1ODc1OTg=","login":"izdiwho","name":"Iz","url":"https://github.com/izdiwho","avatarUrl":"https://avatars.githubusercontent.com/u/5587598?s=80&v=4","followers":65,"publicRepos":8,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -288,7 +288,7 @@
   {"rank":279,"id":"U_kgDOC5tlQA","login":"DnshAkml","name":"Wannn","url":"https://github.com/DnshAkml","avatarUrl":"https://avatars.githubusercontent.com/u/194733376?s=80&v=4","followers":0,"publicRepos":4,"location":"Bandar Seri Begawan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":280,"id":"MDQ6VXNlcjIwOTIzMjQ2","login":"KCrossX","name":"Kadir Zaini","url":"https://github.com/KCrossX","avatarUrl":"https://avatars.githubusercontent.com/u/20923246?s=80&v=4","followers":0,"publicRepos":4,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":281,"id":"U_kgDODTXrRQ","login":"Muizzuddin75","name":"Muizzuddin_RR","url":"https://github.com/Muizzuddin75","avatarUrl":"https://avatars.githubusercontent.com/u/221637445?s=80&v=4","followers":0,"publicRepos":4,"location":"Brunei Muara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
-  {"rank":282,"id":"U_kgDODKgD-w","login":"Sablihalim","name":"Sabli","url":"https://github.com/Sablihalim","avatarUrl":"https://avatars.githubusercontent.com/u/212337659?s=80&v=4","followers":0,"publicRepos":4,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":282,"id":"U_kgDODKgD-w","login":"Sablihalim","name":"Sabli","url":"https://github.com/Sablihalim","avatarUrl":"https://avatars.githubusercontent.com/u/212337659?s=80&v=4","followers":0,"publicRepos":4,"location":"Brunei","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":283,"id":"U_kgDOC4uzcg","login":"StarLePain","name":"Mohamad Adi Asmawi Bin Arn","url":"https://github.com/StarLePain","avatarUrl":"https://avatars.githubusercontent.com/u/193704818?s=80&v=4","followers":0,"publicRepos":4,"location":"Bandar Seri Begawan","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":284,"id":"U_kgDOCu1GHQ","login":"usheenesdeadasted","name":null,"url":"https://github.com/usheenesdeadasted","avatarUrl":"https://avatars.githubusercontent.com/u/183322141?s=80&v=4","followers":0,"publicRepos":4,"location":"Brunei (BN)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":285,"id":"U_kgDOCuORpQ","login":"weeqeelingham","name":null,"url":"https://github.com/weeqeelingham","avatarUrl":"https://avatars.githubusercontent.com/u/182686117?s=80&v=4","followers":0,"publicRepos":4,"location":"Brunei (BN)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -370,8 +370,8 @@
   {"rank":361,"id":"MDQ6VXNlcjYyNTE3ODk0","login":"zaralaila","name":"Zara Laila Cheong","url":"https://github.com/zaralaila","avatarUrl":"https://avatars.githubusercontent.com/u/62517894?s=80&v=4","followers":0,"publicRepos":0,"location":"Brunei Darussalam","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":362,"id":"MDQ6VXNlcjM5NTc4MDY5","login":"zawirulakmal","name":"Awangku Zawirul Akmal","url":"https://github.com/zawirulakmal","avatarUrl":"https://avatars.githubusercontent.com/u/39578069?s=80&v=4","followers":0,"publicRepos":0,"location":"Brunei Darussalam, Kuala Belait Kc3135","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "5de7e0441bc783fd",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "a82a9aeccd4a728d",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-31",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

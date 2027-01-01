@@ -292,7 +292,7 @@
   {"rank":283,"id":"U_kgDOCJY2FA","login":"pessima-au","name":"pessima_au","url":"https://github.com/pessima-au","avatarUrl":"https://avatars.githubusercontent.com/u/144061972?s=80&v=4","followers":1,"publicRepos":37,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":284,"id":"MDQ6VXNlcjY5MTQzNTkz","login":"Don-Chadda","name":"Peter Daniel Chadda Turay","url":"https://github.com/Don-Chadda","avatarUrl":"https://avatars.githubusercontent.com/u/69143593?s=80&v=4","followers":1,"publicRepos":33,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":285,"id":"MDQ6VXNlcjQ0OTkyMjY3","login":"micdev123","name":"Michael L. Bangura","url":"https://github.com/micdev123","avatarUrl":"https://avatars.githubusercontent.com/u/44992267?s=80&v=4","followers":1,"publicRepos":31,"location":"Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
-  {"rank":286,"id":"U_kgDOCRgtpQ","login":"codelyA23","name":"mohamed sow","url":"https://github.com/codelyA23","avatarUrl":"https://avatars.githubusercontent.com/u/152579493?s=80&v=4","followers":1,"publicRepos":27,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
+  {"rank":286,"id":"U_kgDOCRgtpQ","login":"codelyA23","name":"mohamed sow","url":"https://github.com/codelyA23","avatarUrl":"https://avatars.githubusercontent.com/u/152579493?s=80&v=4","followers":1,"publicRepos":28,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":287,"id":"MDQ6VXNlcjE1MjEwNTEz","login":"ikarera","name":"Innocent KARERA","url":"https://github.com/ikarera","avatarUrl":"https://avatars.githubusercontent.com/u/15210513?s=80&v=4","followers":1,"publicRepos":27,"location":"Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":288,"id":"U_kgDOB0qdEw","login":"ibrahimgeorgefoday","name":"Ibrahim George Foday","url":"https://github.com/ibrahimgeorgefoday","avatarUrl":"https://avatars.githubusercontent.com/u/122330387?s=80&v=4","followers":1,"publicRepos":25,"location":"Sierra Leone, West Africa","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":289,"id":"U_kgDOBzw8tg","login":"Saidu45","name":"Saidu Tamim Hassan Kamara","url":"https://github.com/Saidu45","avatarUrl":"https://avatars.githubusercontent.com/u/121388214?s=80&v=4","followers":1,"publicRepos":25,"location":"Makeni, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-26"},
@@ -836,8 +836,8 @@
   {"rank":827,"id":"U_kgDOBusJNg","login":"Yussifsam131870","name":"Yussif Sam","url":"https://github.com/Yussifsam131870","avatarUrl":"https://avatars.githubusercontent.com/u/116066614?s=80&v=4","followers":0,"publicRepos":0,"location":"Kenema city, eastern Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":828,"id":"U_kgDOEQw3Iw","login":"Zlynq","name":"ZLYNQ (SL) LIMITED","url":"https://github.com/Zlynq","avatarUrl":"https://avatars.githubusercontent.com/u/286013219?s=80&v=4","followers":0,"publicRepos":0,"location":"30 Cockle Bay Road, Off Aberdeen Road Freetown, Sierra Leone","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "00e92a3cb771fdc0",
-"updatedAt": "2027-01-01T20:20:19.997Z",
+"contentHash": "e73fb388ab4e4f2b",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T20:20:19.997Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

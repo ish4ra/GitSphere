@@ -743,8 +743,8 @@
 | 109 | [Nilton pv](https://github.com/NPollito) <sub>&#64;NPollito</sub> | **123** | 3 | <sub>Perú</sub> |
 | 110 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **122** | 21 | <sub>Lima, Peru</sub> |
 | 111 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **121** | 14 | <sub>Chincha - Perú</sub> |
-| 112 | [Jaime Tarazona](https://github.com/JaimeTR) <sub>&#64;JaimeTR</sub> | **119** | 386 | <sub>Lima - Perú</sub> |
-| 113 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **119** | 108 | <sub>Perú</sub> |
+| 112 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **120** | 108 | <sub>Perú</sub> |
+| 113 | [Jaime Tarazona](https://github.com/JaimeTR) <sub>&#64;JaimeTR</sub> | **119** | 386 | <sub>Lima - Perú</sub> |
 | 114 | [Luis Alberto Correa Yancel](https://github.com/luiscorrea8) <sub>&#64;luiscorrea8</sub> | **119** | 31 | <sub>Cercado Lima - Lima - Perú</sub> |
 | 115 | [Jesus Angulo](https://github.com/jesulink2514) <sub>&#64;jesulink2514</sub> | **116** | 221 | <sub>Lima, Peru</sub> |
 | 116 | [Alex Christian](https://github.com/alexchristianqr) <sub>&#64;alexchristianqr</sub> | **116** | 61 | <sub>Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 20 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357</sub></td>
-<td align="right"><b>4,182</b></td>
+<td align="right"><b>4,183</b></td>
 <td align="right">75</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -842,7 +842,7 @@
 | 208 | [David Baumgold](https://github.com/singingwolfboy) <sub>&#64;singingwolfboy</sub> | **502** | 401 | <sub>Amsterdam, NL</sub> |
 | 209 | [Renée](https://github.com/goto-bus-stop) <sub>&#64;goto-bus-stop</sub> | **499** | 378 | <sub>Groningen, Netherlands</sub> |
 | 210 | [Evgeniy Sergeev](https://github.com/soersoft) <sub>&#64;soersoft</sub> | **496** | 22 | <sub>Utrecht, Netherlands</sub> |
-| 211 | [Alex Strick van Linschoten](https://github.com/strickvl) <sub>&#64;strickvl</sub> | **494** | 254 | <sub>Delft, The Netherlands</sub> |
+| 211 | [Alex Strick van Linschoten](https://github.com/strickvl) <sub>&#64;strickvl</sub> | **494** | 255 | <sub>Delft, The Netherlands</sub> |
 | 212 | [David Stotijn](https://github.com/dstotijn) <sub>&#64;dstotijn</sub> | **494** | 79 | <sub>Amsterdam, The Netherlands</sub> |
 | 213 | [Dirkjan Bussink](https://github.com/dbussink) <sub>&#64;dbussink</sub> | **493** | 48 | <sub>Netherlands</sub> |
 | 214 | [Reinier van der Leer](https://github.com/Pwuts) <sub>&#64;Pwuts</sub> | **493** | 40 | <sub>Delft, NL</sub> |
@@ -1321,10 +1321,10 @@
 | 671 | [Jeffery ThaGintoki](https://github.com/JefferyHus) <sub>&#64;JefferyHus</sub> | **195** | 123 | <sub>Almere, Netherlands</sub> |
 | 672 | [Alexey Korepanov](https://github.com/alexkorep) <sub>&#64;alexkorep</sub> | **195** | 92 | <sub>Amsterdam, Netherlands</sub> |
 | 673 | [Hendrikus van Katwijk](https://github.com/vankatwijk) <sub>&#64;vankatwijk</sub> | **195** | 76 | <sub>Amsterdam, Netherlands</sub> |
-| 674 | [Simon Coenen](https://github.com/simco50) <sub>&#64;simco50</sub> | **195** | 18 | <sub>Amsterdam, NL</sub> |
-| 675 | [Gabor de Mooij](https://github.com/gabordemooij) <sub>&#64;gabordemooij</sub> | **195** | 10 | <sub>Den Haag, Netherlands</sub> |
-| 676 | [Artur Barseghyan](https://github.com/barseghyanartur) <sub>&#64;barseghyanartur</sub> | **194** | 2,560 | <sub>Netherlands</sub> |
-| 677 | [Rob Janssen](https://github.com/RobThree) <sub>&#64;RobThree</sub> | **194** | 74 | <sub>Gemert, Netherlands</sub> |
+| 674 | [Rob Janssen](https://github.com/RobThree) <sub>&#64;RobThree</sub> | **195** | 74 | <sub>Gemert, Netherlands</sub> |
+| 675 | [Simon Coenen](https://github.com/simco50) <sub>&#64;simco50</sub> | **195** | 18 | <sub>Amsterdam, NL</sub> |
+| 676 | [Gabor de Mooij](https://github.com/gabordemooij) <sub>&#64;gabordemooij</sub> | **195** | 10 | <sub>Den Haag, Netherlands</sub> |
+| 677 | [Artur Barseghyan](https://github.com/barseghyanartur) <sub>&#64;barseghyanartur</sub> | **194** | 2,560 | <sub>Netherlands</sub> |
 | 678 | [Sergey Ignatov](https://github.com/ignatov) <sub>&#64;ignatov</sub> | **193** | 94 | <sub>Amsterdam, NL</sub> |
 | 679 | [Martijn Visser](https://github.com/visr) <sub>&#64;visr</sub> | **192** | 210 | <sub>The Netherlands</sub> |
 | 680 | [Roeland Jago Douma](https://github.com/rullzer) <sub>&#64;rullzer</sub> | **192** | 88 | <sub>Netherlands</sub> |

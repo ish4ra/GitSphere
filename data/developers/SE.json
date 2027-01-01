@@ -5,7 +5,7 @@
 "country": {"code":"SE","name":"Sweden","slug":"sweden"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":98,"candidates":2500,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":176,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":98,"candidates":2499,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":176,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYyOTQyOQ==","login":"hakimel","name":"Hakim El Hattab","url":"https://github.com/hakimel","avatarUrl":"https://avatars.githubusercontent.com/u/629429?s=80&v=4","followers":12813,"publicRepos":31,"location":"Sweden","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjExNDg3MTc=","login":"emilk","name":"Emil Ernerfeldt","url":"https://github.com/emilk","avatarUrl":"https://avatars.githubusercontent.com/u/1148717?s=80&v=4","followers":8369,"publicRepos":123,"location":"Stockholm, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -66,7 +66,7 @@
   {"rank":57,"id":"MDQ6VXNlcjQ1MDMxOQ==","login":"satansdeer","name":"Maksim Ivanov","url":"https://github.com/satansdeer","avatarUrl":"https://avatars.githubusercontent.com/u/450319?s=80&v=4","followers":1058,"publicRepos":232,"location":"Stockholm","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-01"},
   {"rank":58,"id":"MDQ6VXNlcjExNjQ3NDQ5","login":"rockbruno","name":"Bruno Rocha","url":"https://github.com/rockbruno","avatarUrl":"https://avatars.githubusercontent.com/u/11647449?s=80&v=4","followers":1045,"publicRepos":85,"location":"Sweden","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":59,"id":"MDQ6VXNlcjcxMzk5Mw==","login":"andreasjansson","name":"Andreas Jansson","url":"https://github.com/andreasjansson","avatarUrl":"https://avatars.githubusercontent.com/u/713993?s=80&v=4","followers":1024,"publicRepos":230,"location":"Uddevalla, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
-  {"rank":60,"id":"MDQ6VXNlcjY3MDUxNjA=","login":"williamboman","name":"William Boman","url":"https://github.com/williamboman","avatarUrl":"https://avatars.githubusercontent.com/u/6705160?s=80&v=4","followers":1022,"publicRepos":204,"location":"Stockholm, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
+  {"rank":60,"id":"MDQ6VXNlcjY3MDUxNjA=","login":"williamboman","name":"William Boman","url":"https://github.com/williamboman","avatarUrl":"https://avatars.githubusercontent.com/u/6705160?s=80&v=4","followers":1023,"publicRepos":204,"location":"Stockholm, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":61,"id":"MDQ6VXNlcjg4OTk0OQ==","login":"marmelroy","name":"Roy Marmelstein","url":"https://github.com/marmelroy","avatarUrl":"https://avatars.githubusercontent.com/u/889949?s=80&v=4","followers":992,"publicRepos":27,"location":"Stockholm, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":62,"id":"MDQ6VXNlcjIwMDYz","login":"killercup","name":"Pascal Hertleif","url":"https://github.com/killercup","avatarUrl":"https://avatars.githubusercontent.com/u/20063?s=80&v=4","followers":972,"publicRepos":358,"location":"Gothenburg, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":63,"id":"MDQ6VXNlcjI3MjMwMw==","login":"kushaldas","name":"Kushal Das","url":"https://github.com/kushaldas","avatarUrl":"https://avatars.githubusercontent.com/u/272303?s=80&v=4","followers":962,"publicRepos":233,"location":"Stockholm","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ3MTY3NTcx","login":"duynamrcv","name":"Duy-Nam Bui","url":"https://github.com/duynamrcv","avatarUrl":"https://avatars.githubusercontent.com/u/47167571?s=80&v=4","followers":98,"publicRepos":43,"location":"Linköping, Sweden","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":1000,"id":"MDQ6VXNlcjEzODQ1NDc=","login":"patrick-elmquist","name":"Patrick Elmquist","url":"https://github.com/patrick-elmquist","avatarUrl":"https://avatars.githubusercontent.com/u/1384547?s=80&v=4","followers":98,"publicRepos":37,"location":"Sweden","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "441ad718c58ab762",
-"updatedAt": "2027-01-01T20:20:19.997Z",
+"contentHash": "69c877a92a369648",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2027-01-01T20:20:19.997Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

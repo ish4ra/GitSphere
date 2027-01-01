@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Sir-ayuub"><img src="https://avatars.githubusercontent.com/u/183042137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sir-ayuub"><b>Sir Ayub</b></a><br><sub>&#64;Sir-ayuub · 18 followers</sub></td>
-<td align="right"><b>833</b></td>
-<td align="right">804</td>
+<td align="right"><b>822</b></td>
+<td align="right">793</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -584,15 +584,6 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Maamaanka12"><img src="https://avatars.githubusercontent.com/u/208848269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maamaanka12"><b>Abdirahman Mohamed Abdirahman</b></a><br><sub>&#64;Maamaanka12 · 1 followers</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">176</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/fatima-moha143"><img src="https://avatars.githubusercontent.com/u/197410448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatima-moha143"><b>Fadumo Mohamed omar</b></a><br><sub>&#64;fatima-moha143 · 0 followers</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">182</td>
@@ -601,7 +592,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/maktabadda"><img src="https://avatars.githubusercontent.com/u/16282487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maktabadda"><b>maktabadda &#124; Af-Soomaaliga</b></a><br><sub>&#64;maktabadda · 8 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">212</td>
@@ -610,13 +601,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Mohamed-saYid-Mohamed"><img src="https://avatars.githubusercontent.com/u/180472214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-saYid-Mohamed"><b>Mohamed Sayid Mohamed</b></a><br><sub>&#64;Mohamed-saYid-Mohamed · 13 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">184</td>
 <td align="right">9</td>
 <td align="right">2</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/Maamaanka12"><img src="https://avatars.githubusercontent.com/u/208848269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maamaanka12"><b>Abdirahman Mohamed Abdirahman</b></a><br><sub>&#64;Maamaanka12 · 1 followers</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">170</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -950,12 +950,12 @@
 | 114 | [Barhoomz](https://github.com/barhoomz-sudo) <sub>&#64;barhoomz-sudo</sub> | **150** | 123 | 2 | 0 | 0 |
 | 115 | [tvoja-mami](https://github.com/tvoja-mami) <sub>&#64;tvoja-mami</sub> | **148** | 97 | 50 | 0 | 0 |
 | 116 | [Ahmed A Hassan](https://github.com/ahmed-dalab) <sub>&#64;ahmed-dalab</sub> | **148** | 93 | 23 | 2 | 20 |
-| 117 | [Shadie](https://github.com/shadles404) <sub>&#64;shadles404</sub> | **147** | 140 | 0 | 0 | 0 |
-| 118 | [Mohamed Suleyman Ibrahim](https://github.com/tubeec1) <sub>&#64;tubeec1</sub> | **146** | 136 | 0 | 0 | 0 |
-| 119 | [Abdijabbaar](https://github.com/abdijabbarahmed-abdulahi) <sub>&#64;abdijabbarahmed-abdulahi</sub> | **146** | 132 | 7 | 0 | 1 |
-| 120 | [Shueib Abdi Mohamed](https://github.com/shueibabdi) <sub>&#64;shueibabdi</sub> | **143** | 128 | 7 | 1 | 1 |
-| 121 | [ina mohamett](https://github.com/isramoha33-hue) <sub>&#64;isramoha33-hue</sub> | **142** | 125 | 9 | 0 | 1 |
-| 122 | [Ibrahim Abdulkadir](https://github.com/Ibrahim-Abdulkadir-mohamed) <sub>&#64;Ibrahim-Abdulkadir-mohamed</sub> | **141** | 123 | 0 | 0 | 0 |
+| 117 | [Mohamed Suleyman Ibrahim](https://github.com/tubeec1) <sub>&#64;tubeec1</sub> | **146** | 136 | 0 | 0 | 0 |
+| 118 | [Abdijabbaar](https://github.com/abdijabbarahmed-abdulahi) <sub>&#64;abdijabbarahmed-abdulahi</sub> | **146** | 132 | 7 | 0 | 1 |
+| 119 | [Shueib Abdi Mohamed](https://github.com/shueibabdi) <sub>&#64;shueibabdi</sub> | **143** | 128 | 7 | 1 | 1 |
+| 120 | [ina mohamett](https://github.com/isramoha33-hue) <sub>&#64;isramoha33-hue</sub> | **142** | 125 | 9 | 0 | 1 |
+| 121 | [Ibrahim Abdulkadir](https://github.com/Ibrahim-Abdulkadir-mohamed) <sub>&#64;Ibrahim-Abdulkadir-mohamed</sub> | **141** | 123 | 0 | 0 | 0 |
+| 122 | [Shadie](https://github.com/shadles404) <sub>&#64;shadles404</sub> | **138** | 132 | 0 | 0 | 0 |
 | 123 | [Gurmad Harir](https://github.com/gurmadharir) <sub>&#64;gurmadharir</sub> | **136** | 135 | 0 | 0 | 0 |
 | 124 | [Nur Dirow Afrah](https://github.com/Nur-dirow888) <sub>&#64;Nur-dirow888</sub> | **135** | 131 | 0 | 0 | 0 |
 | 125 | [Yousuf safary](https://github.com/Yusufdotcom) <sub>&#64;Yusufdotcom</sub> | **134** | 124 | 6 | 0 | 0 |
@@ -1525,7 +1525,7 @@
 | 673 | [devdaryeel](https://github.com/devdaryeel) <sub>&#64;devdaryeel</sub> | **7** | 5 | 0 | 0 | 0 |
 | 674 | [Eng&#95;Suleyman1](https://github.com/EngSuleyman1) <sub>&#64;EngSuleyman1</sub> | **7** | 4 | 0 | 0 | 0 |
 | 675 | [Sawda Hassan](https://github.com/Sawda-Hassan) <sub>&#64;Sawda-Hassan</sub> | **7** | 4 | 0 | 0 | 0 |
-| 676 | [maryan xasan jimale](https://github.com/maryanjimale959-lab) <sub>&#64;maryanjimale959-lab</sub> | **7** | 4 | 1 | 0 | 0 |
+| 676 | [Maryan Xasan Jimcale](https://github.com/MaryanXasan) <sub>&#64;MaryanXasan</sub> | **7** | 4 | 1 | 0 | 0 |
 | 677 | [Ahmed Abdirahman Mohamed](https://github.com/AhmettAbdirahman) <sub>&#64;AhmettAbdirahman</sub> | **7** | 4 | 0 | 0 | 0 |
 | 678 | [Sahal Durraan Artan](https://github.com/Sahal-Sharqaawi) <sub>&#64;Sahal-Sharqaawi</sub> | **7** | 4 | 0 | 0 | 0 |
 | 679 | [RyanDev](https://github.com/tangsancoder) <sub>&#64;tangsancoder</sub> | **7** | 4 | 0 | 0 | 0 |
@@ -1869,7 +1869,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,441 of 1,525 discovered developers (84 awaiting measurement).
+- **Measured:** 1,442 of 1,525 discovered developers (83 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

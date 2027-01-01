@@ -5,7 +5,7 @@
 "country": {"code":"BZ","name":"Belize","slug":"belize"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":379,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":27,"terms":48,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":379,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":30,"terms":48,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0MTg4NjM1","login":"AlexDev404","name":"Immanuel Daviel A. Garcia","url":"https://github.com/AlexDev404","avatarUrl":"https://avatars.githubusercontent.com/u/34188635?s=80&v=4","followers":106,"publicRepos":439,"location":"Belmopan, BZ","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjg3NTAwODgy","login":"astros3x","name":"astros3x","url":"https://github.com/astros3x","avatarUrl":"https://avatars.githubusercontent.com/u/87500882?s=80&v=4","followers":44,"publicRepos":5,"location":"High","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
@@ -152,7 +152,7 @@
   {"rank":143,"id":"MDQ6VXNlcjM1ODE3ODIw","login":"CharliePlett","name":"CharliePlett","url":"https://github.com/CharliePlett","avatarUrl":"https://avatars.githubusercontent.com/u/35817820?s=80&v=4","followers":0,"publicRepos":7,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":144,"id":"U_kgDOCtPJ6A","login":"darktimealkach","name":null,"url":"https://github.com/darktimealkach","avatarUrl":"https://avatars.githubusercontent.com/u/181651944?s=80&v=4","followers":0,"publicRepos":7,"location":"Belize (BZ)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":145,"id":"U_kgDOBdKfOg","login":"MichaelBardalez","name":"Michael Bardalez","url":"https://github.com/MichaelBardalez","avatarUrl":"https://avatars.githubusercontent.com/u/97689402?s=80&v=4","followers":0,"publicRepos":7,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":146,"id":"MDQ6VXNlcjcxMTA2NTM1","login":"dwain-lab","name":"Dwain Wagner","url":"https://github.com/dwain-lab","avatarUrl":"https://avatars.githubusercontent.com/u/71106535?s=80&v=4","followers":0,"publicRepos":6,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":146,"id":"MDQ6VXNlcjcxMTA2NTM1","login":"dwain-lab","name":"Dwain Wagner","url":"https://github.com/dwain-lab","avatarUrl":"https://avatars.githubusercontent.com/u/71106535?s=80&v=4","followers":0,"publicRepos":6,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":147,"id":"U_kgDODeW86A","login":"hackerponyfan","name":"Annabel Maddison","url":"https://github.com/hackerponyfan","avatarUrl":"https://avatars.githubusercontent.com/u/233159912?s=80&v=4","followers":0,"publicRepos":6,"location":"San Ignacio, Belize","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":148,"id":"MDQ6VXNlcjY3MDY0OTM=","login":"nefologist","name":"Sean Chun","url":"https://github.com/nefologist","avatarUrl":"https://avatars.githubusercontent.com/u/6706493?s=80&v=4","followers":0,"publicRepos":6,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":149,"id":"MDQ6VXNlcjQ4MzA2NTQx","login":"OtakuReaper","name":"Michael Gomez","url":"https://github.com/OtakuReaper","avatarUrl":"https://avatars.githubusercontent.com/u/48306541?s=80&v=4","followers":0,"publicRepos":6,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -387,8 +387,8 @@
   {"rank":378,"id":"U_kgDODShj0Q","login":"wsanches-crncy","name":"Willian Sanches","url":"https://github.com/wsanches-crncy","avatarUrl":"https://avatars.githubusercontent.com/u/220750801?s=80&v=4","followers":0,"publicRepos":0,"location":"Belize","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":379,"id":"MDQ6VXNlcjc1NDc5NTY=","login":"Ximbalo","name":"Ximbalo","url":"https://github.com/Ximbalo","avatarUrl":"https://avatars.githubusercontent.com/u/7547956?s=80&v=4","followers":0,"publicRepos":0,"location":"San Ignacio, Belize","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "e3fccbb098d484d3",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "0346592088ec713a",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-31",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

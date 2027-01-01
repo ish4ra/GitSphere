@@ -6,11 +6,11 @@
 "terms": {"count":18,"fingerprint":"18:53f953fa"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Bahrain","kind":"users","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:38:12.805Z","stats":{"splits":15,"leaves":15,"pages":15}},
+"active": {"term":"Bahrain","kind":"users","queue":[{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:38:12.805Z","stats":{"splits":18,"leaves":18,"pages":18}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:51:00.813Z","completedAt":"2026-12-18T02:32:57.558Z","terms":18,"unresolved":0}
 ],
-"stats": {"requests":161,"pages":118,"accounts":2227},
+"stats": {"requests":167,"pages":121,"accounts":2228},
 "updatedAt": "2026-12-18T02:32:57.558Z"
 }

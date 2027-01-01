@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 828</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 404</sub></a> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 828</sub> | <a href="../contributors/sierra-leone.md">🔥<br><sub>Contributors</sub><br><sub>🟡 405</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -925,7 +925,7 @@
 | 283 | [pessima&#95;au](https://github.com/pessima-au) <sub>&#64;pessima-au</sub> | **1** | 37 | <sub>Freetown, Sierra Leone</sub> |
 | 284 | [Peter Daniel Chadda Turay](https://github.com/Don-Chadda) <sub>&#64;Don-Chadda</sub> | **1** | 33 | <sub>Freetown, Sierra Leone</sub> |
 | 285 | [Michael L. Bangura](https://github.com/micdev123) <sub>&#64;micdev123</sub> | **1** | 31 | <sub>Freetown, Sierra Leone</sub> |
-| 286 | [mohamed sow](https://github.com/codelyA23) <sub>&#64;codelyA23</sub> | **1** | 27 | <sub>Sierra Leone</sub> |
+| 286 | [mohamed sow](https://github.com/codelyA23) <sub>&#64;codelyA23</sub> | **1** | 28 | <sub>Sierra Leone</sub> |
 | 287 | [Innocent KARERA](https://github.com/ikarera) <sub>&#64;ikarera</sub> | **1** | 27 | <sub>Sierra Leone</sub> |
 | 288 | [Ibrahim George Foday](https://github.com/ibrahimgeorgefoday) <sub>&#64;ibrahimgeorgefoday</sub> | **1** | 25 | <sub>Sierra Leone, West Africa</sub> |
 | 289 | [Saidu Tamim Hassan Kamara](https://github.com/Saidu45) <sub>&#64;Saidu45</sub> | **1** | 25 | <sub>Makeni, Sierra Leone</sub> |

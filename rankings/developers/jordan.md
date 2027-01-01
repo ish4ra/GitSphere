@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 949</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1472,10 +1472,10 @@
 | 814 | [sami shorman](https://github.com/MrAndroi) <sub>&#64;MrAndroi</sub> | **12** | 29 | <sub>Jordan</sub> |
 | 815 | [Nma&#39;a Hawary](https://github.com/NmaaAlhawary) <sub>&#64;NmaaAlhawary</sub> | **12** | 29 | <sub>Amman, Jordan</sub> |
 | 816 | [Eng.Ahmad Abukhuit](https://github.com/AhmadAbukhuit) <sub>&#64;AhmadAbukhuit</sub> | **12** | 25 | <sub>Jordan</sub> |
-| 817 | [Masoud Nayebi](https://github.com/mesutfd) <sub>&#64;mesutfd</sub> | **12** | 23 | <sub>Jordan, Tehran</sub> |
-| 818 | [THEMUD](https://github.com/themud2001) <sub>&#64;themud2001</sub> | **12** | 23 | <sub>Jordan</sub> |
-| 819 | [Ahmad Alqunbar](https://github.com/Ahmad-Alqunbar) <sub>&#64;Ahmad-Alqunbar</sub> | **12** | 22 | <sub>Amman/Jordan</sub> |
-| 820 | [Ahmad Albarghash](https://github.com/ahmadrashed1999) <sub>&#64;ahmadrashed1999</sub> | **12** | 22 | <sub>Amman</sub> |
+| 817 | [Ahmad Albarghash](https://github.com/ahmadrashed1999) <sub>&#64;ahmadrashed1999</sub> | **12** | 23 | <sub>Amman</sub> |
+| 818 | [Masoud Nayebi](https://github.com/mesutfd) <sub>&#64;mesutfd</sub> | **12** | 23 | <sub>Jordan, Tehran</sub> |
+| 819 | [THEMUD](https://github.com/themud2001) <sub>&#64;themud2001</sub> | **12** | 23 | <sub>Jordan</sub> |
+| 820 | [Ahmad Alqunbar](https://github.com/Ahmad-Alqunbar) <sub>&#64;Ahmad-Alqunbar</sub> | **12** | 22 | <sub>Amman/Jordan</sub> |
 | 821 | [Montaser alreqeb](https://github.com/MontaserReq) <sub>&#64;MontaserReq</sub> | **12** | 22 | <sub>JORDAN</sub> |
 | 822 | [Razan Rjoub](https://github.com/Razan-Rjoub) <sub>&#64;Razan-Rjoub</sub> | **12** | 21 | <sub>Jordan</sub> |
 | 823 | [Shady BA](https://github.com/shadilytn) <sub>&#64;shadilytn</sub> | **12** | 20 | <sub>Amman - Jordan</sub> |

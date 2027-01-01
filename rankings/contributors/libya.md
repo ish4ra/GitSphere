@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Abdlrrahman"><img src="https://avatars.githubusercontent.com/u/56532938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdlrrahman"><b>Abdlrrahman Shibani</b></a><br><sub>&#64;Abdlrrahman · 18 followers</sub></td>
-<td align="right"><b>162,495</b></td>
-<td align="right">162,486</td>
+<td align="right"><b>162,337</b></td>
+<td align="right">162,328</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -566,7 +566,7 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/RodwanRamzi"><img src="https://avatars.githubusercontent.com/u/184283273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodwanRamzi"><b>RodwanRamzi</b></a><br><sub>&#64;RodwanRamzi · 14 followers</sub></td>
+<td><a href="https://github.com/RodwanRamzi"><img src="https://avatars.githubusercontent.com/u/184283273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RodwanRamzi"><b>RodwanRamzi</b></a><br><sub>&#64;RodwanRamzi · 13 followers</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">178</td>
 <td align="right">0</td>

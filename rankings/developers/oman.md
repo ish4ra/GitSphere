@@ -1038,8 +1038,8 @@
 | 396 | [jkb Coder](https://github.com/jkbroot) <sub>&#64;jkbroot</sub> | **4** | 27 | <sub>Oman</sub> |
 | 397 | [Maram suliman](https://github.com/maram-suliman-dev) <sub>&#64;maram-suliman-dev</sub> | **4** | 27 | <sub>Oman</sub> |
 | 398 | [Kareem](https://github.com/krispx2811) <sub>&#64;krispx2811</sub> | **4** | 26 | <sub>Oman</sub> |
-| 399 | [BAYAN MOHAMMED](https://github.com/17Ba-yan5) <sub>&#64;17Ba-yan5</sub> | **4** | 22 | <sub>Oman</sub> |
-| 400 | [Saqib Qamar](https://github.com/sqbqamar) <sub>&#64;sqbqamar</sub> | **4** | 22 | <sub>Sohar, Oman</sub> |
+| 399 | [Saqib Qamar](https://github.com/sqbqamar) <sub>&#64;sqbqamar</sub> | **4** | 23 | <sub>Sohar, Oman</sub> |
+| 400 | [BAYAN MOHAMMED](https://github.com/17Ba-yan5) <sub>&#64;17Ba-yan5</sub> | **4** | 22 | <sub>Oman</sub> |
 | 401 | [Boyhax &#124; Said Alhajri](https://github.com/boyhax) <sub>&#64;boyhax</sub> | **4** | 19 | <sub>muscat,oman</sub> |
 | 402 | [Reem Al Harrasi](https://github.com/ReemAlharrasi) <sub>&#64;ReemAlharrasi</sub> | **4** | 19 | <sub>Oman</sub> |
 | 403 | [Suad Al-Hashimi](https://github.com/Suadr23) <sub>&#64;Suadr23</sub> | **4** | 19 | <sub>Sultanate of Oman</sub> |

@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev · 74 followers</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">543</td>
+<td align="right"><b>593</b></td>
+<td align="right">572</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>

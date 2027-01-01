@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,418</b></td>
+<td align="right"><b>38,419</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -1227,11 +1227,11 @@
 | 577 | [Burak Özdemir](https://github.com/ozdemirburak) <sub>&#64;ozdemirburak</sub> | **198** | 9 | <sub>Spain</sub> |
 | 578 | [Néstor](https://github.com/Nsttt) <sub>&#64;Nsttt</sub> | **197** | 240 | <sub>Galicia, Spain</sub> |
 | 579 | [Helio Machado](https://github.com/0x2b3bfa0) <sub>&#64;0x2b3bfa0</sub> | **197** | 162 | <sub>Spain</sub> |
-| 580 | [Alby Hernández](https://github.com/achetronic) <sub>&#64;achetronic</sub> | **197** | 50 | <sub>Canarias, España</sub> |
-| 581 | [David Vallejo](https://github.com/thyngster) <sub>&#64;thyngster</sub> | **197** | 39 | <sub>Basque Country</sub> |
-| 582 | [Alan Rynne](https://github.com/AlanRynne) <sub>&#64;AlanRynne</sub> | **197** | 35 | <sub>Barcelona, Spain</sub> |
-| 583 | [Carlos Mañas](https://github.com/oneeyedman) <sub>&#64;oneeyedman</sub> | **196** | 142 | <sub>Alcorcón</sub> |
-| 584 | [Edu Calvo](https://github.com/educlopez) <sub>&#64;educlopez</sub> | **196** | 66 | <sub>Madrid/Spain</sub> |
+| 580 | [Edu Calvo](https://github.com/educlopez) <sub>&#64;educlopez</sub> | **197** | 66 | <sub>Madrid/Spain</sub> |
+| 581 | [Alby Hernández](https://github.com/achetronic) <sub>&#64;achetronic</sub> | **197** | 50 | <sub>Canarias, España</sub> |
+| 582 | [David Vallejo](https://github.com/thyngster) <sub>&#64;thyngster</sub> | **197** | 39 | <sub>Basque Country</sub> |
+| 583 | [Alan Rynne](https://github.com/AlanRynne) <sub>&#64;AlanRynne</sub> | **197** | 35 | <sub>Barcelona, Spain</sub> |
+| 584 | [Carlos Mañas](https://github.com/oneeyedman) <sub>&#64;oneeyedman</sub> | **196** | 142 | <sub>Alcorcón</sub> |
 | 585 | [Yonghong Zhang](https://github.com/yonghongzhang-io) <sub>&#64;yonghongzhang-io</sub> | **196** | 59 | <sub>Spain</sub> |
 | 586 | [Nacho Lopez](https://github.com/mrmans0n) <sub>&#64;mrmans0n</sub> | **196** | 41 | <sub>Spain</sub> |
 | 587 | [Lene Saile](https://github.com/madrilene) <sub>&#64;madrilene</sub> | **196** | 28 | <sub>Madrid</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

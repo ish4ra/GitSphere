@@ -269,24 +269,24 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">175</td>
-<td><sub>Togo</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/Paskod121"><img src="https://avatars.githubusercontent.com/u/191648297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paskod121"><b>PasKod</b></a><br><sub>&#64;Paskod121</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">53</td>
 <td><sub>Togo</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/HACKER2025998"><img src="https://avatars.githubusercontent.com/u/191906434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HACKER2025998"><b>ADJOGBLE Kossi Bernard Etonam</b></a><br><sub>&#64;HACKER2025998</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
 <td><sub>Lomé,Togo</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/Donchaminade"><img src="https://avatars.githubusercontent.com/u/160006595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Donchaminade"><b>chaminade Dondah Adjolou</b></a><br><sub>&#64;Donchaminade</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">176</td>
+<td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -542,38 +542,38 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henocn"><b>Henoc N&#39;GASAMA</b></a><br><sub>&#64;henocn</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">75</td>
+<td><sub>Kara, Togo</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/MaximeKELI"><img src="https://avatars.githubusercontent.com/u/172617927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKELI"><b>Maxime KELI</b></a><br><sub>&#64;MaximeKELI</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">74</td>
 <td><sub>Lome,TOGO</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/joekakone"><img src="https://avatars.githubusercontent.com/u/39957376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joekakone"><b>Joseph Konka</b></a><br><sub>&#64;joekakone</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">56</td>
 <td><sub>Lomé, Togo</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/HordRicJr"><img src="https://avatars.githubusercontent.com/u/201174849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HordRicJr"><b>ASSOUN Akomagni</b></a><br><sub>&#64;HordRicJr</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">42</td>
 <td><sub>Lomé</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Juste120"><img src="https://avatars.githubusercontent.com/u/118111865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juste120"><b>PAKOU Komi Juste</b></a><br><sub>&#64;Juste120</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">16</td>
 <td><sub>Lomé, Togo</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/henocn"><img src="https://avatars.githubusercontent.com/u/147044619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henocn"><b>Henoc N&#39;GASAMA</b></a><br><sub>&#64;henocn</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">75</td>
-<td><sub>Kara, Togo</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1672,7 +1672,7 @@
 | Lome-Togo | 42 | █ | #27 <a href="https://github.com/hezouBeke">&#64;hezouBeke</a> |
 | Lomé - Togo | 42 | █ | #55 <a href="https://github.com/lamiye19">&#64;lamiye19</a> |
 | Lomé Togo | 30 | ▊ | #33 <a href="https://github.com/adaniy">&#64;adaniy</a> |
-| Kara | 16 | ▍ | #79 <a href="https://github.com/henocn">&#64;henocn</a> |
+| Kara | 16 | ▍ | #75 <a href="https://github.com/henocn">&#64;henocn</a> |
 | Lome Togo | 14 | ▍ | #101 <a href="https://github.com/morrisdukuly">&#64;morrisdukuly</a> |
 | Togo-Lomé | 11 | ▎ | #209 <a href="https://github.com/horacioskrp">&#64;horacioskrp</a> |
 | Sokodé | 5 | ▏ | #362 <a href="https://github.com/mbaroland">&#64;mbaroland</a> |

@@ -82,7 +82,7 @@
   {"rank":73,"id":"MDQ6VXNlcjgxNjE3NDYx","login":"crazy286","name":null,"url":"https://github.com/crazy286","avatarUrl":"https://avatars.githubusercontent.com/u/81617461?s=80&v=4","followers":0,"publicRepos":10,"location":"seychelles,victoria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":74,"id":"MDQ6VXNlcjUxNzg2NzMy","login":"buckfy","name":null,"url":"https://github.com/buckfy","avatarUrl":"https://avatars.githubusercontent.com/u/51786732?s=80&v=4","followers":0,"publicRepos":9,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":75,"id":"U_kgDOCfQ_vg","login":"DanteSIT","name":"Dante Lespoir","url":"https://github.com/DanteSIT","avatarUrl":"https://avatars.githubusercontent.com/u/167002046?s=80&v=4","followers":0,"publicRepos":8,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":76,"id":"MDQ6VXNlcjU0MzM3NjI=","login":"forexnor","name":"Forex Norway","url":"https://github.com/forexnor","avatarUrl":"https://avatars.githubusercontent.com/u/5433762?s=80&v=4","followers":0,"publicRepos":8,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":76,"id":"MDQ6VXNlcjU0MzM3NjI=","login":"forexnor","name":"Forex Norway","url":"https://github.com/forexnor","avatarUrl":"https://avatars.githubusercontent.com/u/5433762?s=80&v=4","followers":0,"publicRepos":8,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":77,"id":"MDQ6VXNlcjY2MTcyMTkz","login":"DANTELESPOIR","name":"Dante Lespoir","url":"https://github.com/DANTELESPOIR","avatarUrl":"https://avatars.githubusercontent.com/u/66172193?s=80&v=4","followers":0,"publicRepos":7,"location":"Seychelles,Mahe,Grand Anse","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":78,"id":"MDQ6VXNlcjYxMDE5MzA2","login":"yves91","name":null,"url":"https://github.com/yves91","avatarUrl":"https://avatars.githubusercontent.com/u/61019306?s=80&v=4","followers":0,"publicRepos":7,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":79,"id":"U_kgDOEDKWMg","login":"tylerinpublicservice","name":"Office of Tyler Nicholas","url":"https://github.com/tylerinpublicservice","avatarUrl":"https://avatars.githubusercontent.com/u/271750706?s=80&v=4","followers":0,"publicRepos":6,"location":"Victoria, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -204,8 +204,8 @@
   {"rank":195,"id":"U_kgDOFi3G4w","login":"xoibit13","name":"XOIBIT","url":"https://github.com/xoibit13","avatarUrl":"https://avatars.githubusercontent.com/u/372098787?s=80&v=4","followers":0,"publicRepos":0,"location":"Mahe, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":196,"id":"U_kgDODOdCDQ","login":"ZroSpcter","name":"Dwayne Delorie","url":"https://github.com/ZroSpcter","avatarUrl":"https://avatars.githubusercontent.com/u/216482317?s=80&v=4","followers":0,"publicRepos":0,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "d92311cf81c9b6be",
-"updatedAt": "2027-01-01T19:36:03.900Z",
+"contentHash": "2c96e91a7745205c",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-30",
-"generatedAt": "2027-01-01T19:36:03.900Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

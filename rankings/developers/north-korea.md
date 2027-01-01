@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/tarasmatsyk"><img src="https://avatars.githubusercontent.com/u/4949627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarasmatsyk"><b>Taras Matsyk</b></a><br><sub>&#64;tarasmatsyk</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/AC-Unicorn"><img src="https://avatars.githubusercontent.com/u/10699892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AC-Unicorn"><b>Kim jong-un</b></a><br><sub>&#64;AC-Unicorn</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">7</td>
+<td><sub>North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/copilotuser713"><img src="https://avatars.githubusercontent.com/u/271062983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copilotuser713"><b>Simon K. Penny</b></a><br><sub>&#64;copilotuser713</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td><sub>Pyongyang</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/AC-Unicorn"><img src="https://avatars.githubusercontent.com/u/10699892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AC-Unicorn"><b>Kim jong-un</b></a><br><sub>&#64;AC-Unicorn</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">7</td>
-<td><sub>North Korea</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -772,21 +772,21 @@
 | 138 | [komand33448](https://github.com/komand33448) <sub>&#64;komand33448</sub> | **1** | 11 | <sub>north korea</sub> |
 | 139 | [Jaison-Rico](https://github.com/Jaison-Rico) <sub>&#64;Jaison-Rico</sub> | **1** | 10 | <sub>North Korea</sub> |
 | 140 | [JOHNXTOPS](https://github.com/johnxedge) <sub>&#64;johnxedge</sub> | **1** | 10 | <sub>North Korea</sub> |
-| 141 | [L1V](https://github.com/l1vstudios) <sub>&#64;l1vstudios</sub> | **1** | 8 | <sub>North Korea</sub> |
-| 142 | [Morhaf](https://github.com/Morhaf96) <sub>&#64;Morhaf96</sub> | **1** | 8 | <sub>North Korea</sub> |
-| 143 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 8 | <sub>North Korea</sub> |
-| 144 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **1** | 8 | <sub>Pyongyang</sub> |
-| 145 | [Kio](https://github.com/KiokiN) <sub>&#64;KiokiN</sub> | **1** | 7 | <sub>Pyongyang, DPRK</sub> |
-| 146 | [PigObsessedGameDev](https://github.com/Pigatronee) <sub>&#64;Pigatronee</sub> | **1** | 7 | <sub>North Korea</sub> |
-| 147 | [Z-one Tian](https://github.com/ZuyuanTian) <sub>&#64;ZuyuanTian</sub> | **1** | 7 | <sub>North Korea</sub> |
-| 148 | [Ashot](https://github.com/Vocasyan) <sub>&#64;Vocasyan</sub> | **1** | 6 | <sub>North Korea</sub> |
-| 149 | [ff01](https://github.com/f-f-0-1) <sub>&#64;f-f-0-1</sub> | **1** | 5 | <sub>Pyongyang, North Korea</sub> |
-| 150 | [X1r0s](https://github.com/X1r0s) <sub>&#64;X1r0s</sub> | **1** | 5 | <sub>Pyongyang</sub> |
-| 151 | [Akhila](https://github.com/akhilaapspt) <sub>&#64;akhilaapspt</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
-| 152 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 4 | <sub>North Korea</sub> |
-| 153 | [Christian](https://github.com/chr-asdfgh) <sub>&#64;chr-asdfgh</sub> | **1** | 4 | <sub>North Korea</sub> |
-| 154 | [Tpghost](https://github.com/Geistica) <sub>&#64;Geistica</sub> | **1** | 4 | <sub>North Korea</sub> |
-| 155 | [HuohuoPlaysBSD](https://github.com/HuohuoPlaysOpenBSD) <sub>&#64;HuohuoPlaysOpenBSD</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 141 | [Morhaf](https://github.com/Morhaf96) <sub>&#64;Morhaf96</sub> | **1** | 8 | <sub>North Korea</sub> |
+| 142 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 8 | <sub>North Korea</sub> |
+| 143 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **1** | 8 | <sub>Pyongyang</sub> |
+| 144 | [Kio](https://github.com/KiokiN) <sub>&#64;KiokiN</sub> | **1** | 7 | <sub>Pyongyang, DPRK</sub> |
+| 145 | [PigObsessedGameDev](https://github.com/Pigatronee) <sub>&#64;Pigatronee</sub> | **1** | 7 | <sub>North Korea</sub> |
+| 146 | [Z-one Tian](https://github.com/ZuyuanTian) <sub>&#64;ZuyuanTian</sub> | **1** | 7 | <sub>North Korea</sub> |
+| 147 | [Ashot](https://github.com/Vocasyan) <sub>&#64;Vocasyan</sub> | **1** | 6 | <sub>North Korea</sub> |
+| 148 | [ff01](https://github.com/f-f-0-1) <sub>&#64;f-f-0-1</sub> | **1** | 5 | <sub>Pyongyang, North Korea</sub> |
+| 149 | [X1r0s](https://github.com/X1r0s) <sub>&#64;X1r0s</sub> | **1** | 5 | <sub>Pyongyang</sub> |
+| 150 | [Akhila](https://github.com/akhilaapspt) <sub>&#64;akhilaapspt</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 151 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 4 | <sub>North Korea</sub> |
+| 152 | [Christian](https://github.com/chr-asdfgh) <sub>&#64;chr-asdfgh</sub> | **1** | 4 | <sub>North Korea</sub> |
+| 153 | [Tpghost](https://github.com/Geistica) <sub>&#64;Geistica</sub> | **1** | 4 | <sub>North Korea</sub> |
+| 154 | [HuohuoPlaysBSD](https://github.com/HuohuoPlaysOpenBSD) <sub>&#64;HuohuoPlaysOpenBSD</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 155 | [L1V](https://github.com/l1vstudios) <sub>&#64;l1vstudios</sub> | **1** | 4 | <sub>North Korea</sub> |
 | 156 | [toastminer](https://github.com/toastminer) <sub>&#64;toastminer</sub> | **1** | 4 | <sub>Pyongyang General Hospital, 2QH…</sub> |
 | 157 | [Adorsa08](https://github.com/adorsa-png) <sub>&#64;adorsa-png</sub> | **1** | 3 | <sub>North Korea</sub> |
 | 158 | [Chotipat&#95;Srisawangpanyakul](https://github.com/chotipats2092002) <sub>&#64;chotipats2092002</sub> | **1** | 3 | <sub>North Korea</sub> |

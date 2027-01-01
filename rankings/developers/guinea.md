@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/NoxCoreDev"><img src="https://avatars.githubusercontent.com/u/314329191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoxCoreDev"><b>NOX CORE DEV</b></a><br><sub>&#64;NoxCoreDev</sub></td>
 <td align="right"><b>74</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>GUINEA</sub></td>
 </tr>
 <tr>

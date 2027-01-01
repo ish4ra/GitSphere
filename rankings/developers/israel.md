@@ -845,7 +845,7 @@
 | 211 | [Linoy Tsaban](https://github.com/linoytsaban) <sub>&#64;linoytsaban</sub> | **122** | 25 | <sub>Tel Aviv</sub> |
 | 212 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
 | 213 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 20 | <sub>Israel</sub> |
-| 214 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **120** | 99 | <sub>Israel</sub> |
+| 214 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **120** | 100 | <sub>Israel</sub> |
 | 215 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **120** | 85 | <sub>Israel</sub> |
 | 216 | [Tomer Steinfeld](https://github.com/corevo) <sub>&#64;corevo</sub> | **120** | 51 | <sub>Tel Aviv</sub> |
 | 217 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |

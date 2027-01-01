@@ -389,7 +389,7 @@
   {"rank":380,"id":"MDQ6VXNlcjMzMTExNDQ4","login":"rafaarraez","name":"Rafael Arraez","url":"https://github.com/rafaarraez","avatarUrl":"https://avatars.githubusercontent.com/u/33111448?s=80&v=4","followers":24,"publicRepos":31,"location":"Valencia, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":381,"id":"MDQ6VXNlcjM0OTI4Mw==","login":"christian130","name":"Christian Vivas Santiago","url":"https://github.com/christian130","avatarUrl":"https://avatars.githubusercontent.com/u/349283?s=80&v=4","followers":24,"publicRepos":29,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":382,"id":"MDQ6VXNlcjQwOTY1NDc0","login":"ProgrammerDwarf","name":"Reinid Valarino","url":"https://github.com/ProgrammerDwarf","avatarUrl":"https://avatars.githubusercontent.com/u/40965474?s=80&v=4","followers":24,"publicRepos":24,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
-  {"rank":383,"id":"U_kgDOCCw6Pw","login":"druxorey","name":"Guillermo Galavis","url":"https://github.com/druxorey","avatarUrl":"https://avatars.githubusercontent.com/u/137116223?s=80&v=4","followers":24,"publicRepos":20,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
+  {"rank":383,"id":"U_kgDOCCw6Pw","login":"druxorey","name":"Guillermo Galavis","url":"https://github.com/druxorey","avatarUrl":"https://avatars.githubusercontent.com/u/137116223?s=80&v=4","followers":24,"publicRepos":20,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":384,"id":"MDQ6VXNlcjQxOTk4NDg5","login":"ArthurTorres75","name":"Arthur Torres","url":"https://github.com/ArthurTorres75","avatarUrl":"https://avatars.githubusercontent.com/u/41998489?s=80&v=4","followers":24,"publicRepos":17,"location":"Táchira, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":385,"id":"MDQ6VXNlcjM3MzU1Nzg3","login":"carlosdimatteo-zz","name":"Carlos Daniel Di Matteo","url":"https://github.com/carlosdimatteo-zz","avatarUrl":"https://avatars.githubusercontent.com/u/37355787?s=80&v=4","followers":24,"publicRepos":17,"location":"Maracaibo,Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":386,"id":"MDQ6VXNlcjczMjYzNzQx","login":"WJSA","name":"William Serrano","url":"https://github.com/WJSA","avatarUrl":"https://avatars.githubusercontent.com/u/73263741?s=80&v=4","followers":24,"publicRepos":12,"location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjIzNDM5MDI2","login":"D4veCode","name":"David Alejandro Serrada Botía","url":"https://github.com/D4veCode","avatarUrl":"https://avatars.githubusercontent.com/u/23439026?s=80&v=4","followers":11,"publicRepos":19,"location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjY5MzI2ODgw","login":"alvaroagu","name":"Alvaro Aguinagalde","url":"https://github.com/alvaroagu","avatarUrl":"https://avatars.githubusercontent.com/u/69326880?s=80&v=4","followers":11,"publicRepos":18,"location":"Puerto Ordaz, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "a80e20eef6581875",
-"updatedAt": "2027-01-01T20:20:19.997Z",
+"contentHash": "67f4cc806484c82a",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T20:20:19.997Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

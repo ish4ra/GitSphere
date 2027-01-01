@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1211,8 +1211,8 @@
 | 561 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **2** | 21 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 562 | [ekoerkhe](https://github.com/bilguunerkh) <sub>&#64;bilguunerkh</sub> | **2** | 21 | <sub>Ulaanbaatar</sub> |
 | 563 | [Tselmeeeg](https://github.com/tselmeg19) <sub>&#64;tselmeg19</sub> | **2** | 21 | <sub>DARKHAN UUL</sub> |
-| 564 | [Gan-Erdene Purevsuren](https://github.com/kazlo1290) <sub>&#64;kazlo1290</sub> | **2** | 20 | <sub>Mongolia</sub> |
-| 565 | [Ansug1](https://github.com/Ansug1) <sub>&#64;Ansug1</sub> | **2** | 19 | <sub>Mongolia</sub> |
+| 564 | [Ansug1](https://github.com/Ansug1) <sub>&#64;Ansug1</sub> | **2** | 20 | <sub>Mongolia</sub> |
+| 565 | [Gan-Erdene Purevsuren](https://github.com/kazlo1290) <sub>&#64;kazlo1290</sub> | **2** | 20 | <sub>Mongolia</sub> |
 | 566 | [Batmunkh Bilegbat](https://github.com/Batmunkhxo) <sub>&#64;Batmunkhxo</sub> | **2** | 19 | <sub>ulaanbaatar mongolia</sub> |
 | 567 | [ZEROzx1](https://github.com/ZERO1zx1) <sub>&#64;ZERO1zx1</sub> | **2** | 19 | <sub>Mongolia</sub> |
 | 568 | [gvne](https://github.com/gvnee) <sub>&#64;gvnee</sub> | **2** | 18 | <sub>Mongolia</sub> |

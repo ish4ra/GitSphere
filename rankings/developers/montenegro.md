@@ -951,9 +951,9 @@
 | 309 | [Andrey Talanin](https://github.com/AndreyTalanin0x00) <sub>&#64;AndreyTalanin0x00</sub> | **5** | 19 | <sub>Podgorica, Montenegro</sub> |
 | 310 | [Nikola Jovovic](https://github.com/NikolaJovovic98) <sub>&#64;NikolaJovovic98</sub> | **5** | 19 | <sub>Montenegro,Podgorica</sub> |
 | 311 | [Conor C. Peterson](https://github.com/wem1c) <sub>&#64;wem1c</sub> | **5** | 19 | <sub>Montenegro</sub> |
-| 312 | [Artem Knyazev](https://github.com/Buzzinoffbond) <sub>&#64;Buzzinoffbond</sub> | **5** | 15 | <sub>Montenegro</sub> |
-| 313 | [Dmitry Badeev](https://github.com/dbadeev) <sub>&#64;dbadeev</sub> | **5** | 15 | <sub>Montenegro</sub> |
-| 314 | [Gennadij Ivanov](https://github.com/ivanov-gv) <sub>&#64;ivanov-gv</sub> | **5** | 15 | <sub>Podgorica, Montenegro</sub> |
+| 312 | [Gennadij Ivanov](https://github.com/ivanov-gv) <sub>&#64;ivanov-gv</sub> | **5** | 16 | <sub>Podgorica, Montenegro</sub> |
+| 313 | [Artem Knyazev](https://github.com/Buzzinoffbond) <sub>&#64;Buzzinoffbond</sub> | **5** | 15 | <sub>Montenegro</sub> |
+| 314 | [Dmitry Badeev](https://github.com/dbadeev) <sub>&#64;dbadeev</sub> | **5** | 15 | <sub>Montenegro</sub> |
 | 315 | [Maksim Kapranov](https://github.com/lamak) <sub>&#64;lamak</sub> | **5** | 13 | <sub>Montenegro</sub> |
 | 316 | [Dmitriy.trt](https://github.com/DmitriyTrt) <sub>&#64;DmitriyTrt</sub> | **5** | 12 | <sub>Podgorica, Montenegro</sub> |
 | 317 | [Ognjen Vukotić](https://github.com/ognjen-dev) <sub>&#64;ognjen-dev</sub> | **5** | 12 | <sub>Podgorica, Montenegro</sub> |

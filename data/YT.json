@@ -5,7 +5,7 @@
 "country": {"code":"YT","name":"Mayotte","slug":"mayotte"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":23,"terms":56,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":26,"terms":56,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MTQxMzkxOA==","name":"mega-structure","nameWithOwner":"ssrb/mega-structure","url":"https://github.com/ssrb/mega-structure","description":"A web based structure synthesizer","stars":18,"forks":3,"primaryLanguage":"TypeScript","license":null,"createdAt":"2016-02-10T01:22:18Z","pushedAt":"2024-09-11T06:26:33Z","archived":false,"owner":{"login":"ssrb","name":"Sebastian","type":"User","url":"https://github.com/ssrb","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk2OTA4MzIzNQ==","name":"minimig","nameWithOwner":"ssrb/minimig","url":"https://github.com/ssrb/minimig","description":"Verilog, C and Assembly sources for Dennis van Weeren's Mini Amiga including Jakub's improved core (2008_08_04)","stars":7,"forks":4,"primaryLanguage":"Verilog","license":null,"createdAt":"2016-09-24T05:52:30Z","pushedAt":"2021-05-27T11:17:41Z","archived":false,"owner":{"login":"ssrb","name":"Sebastian","type":"User","url":"https://github.com/ssrb","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2027-01-01"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOV9vfDg","name":"MwambaWiper","nameWithOwner":"Dronego/MwambaWiper","url":"https://github.com/Dronego/MwambaWiper","description":"Underwater Wiper for optical sensors","stars":0,"forks":0,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-11-27T05:43:18Z","pushedAt":"2026-11-27T13:48:46Z","archived":false,"owner":{"login":"Dronego","name":"Mathey Jerome","type":"User","url":"https://github.com/Dronego","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"R_kgDOWJsSjg","name":"NyambaScreen","nameWithOwner":"Dronego/NyambaScreen","url":"https://github.com/Dronego/NyambaScreen","description":"répéteur NMEA pour voilier (navigation, moteur (2), réserves, énergie)","stars":0,"forks":0,"primaryLanguage":"C","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-12-07T04:52:19Z","pushedAt":"2026-12-07T04:56:08Z","archived":false,"owner":{"login":"Dronego","name":"Mathey Jerome","type":"User","url":"https://github.com/Dronego","location":"Mayotte","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "0e3e8fe2fa9ca716",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "706ddb275ad9fd42",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

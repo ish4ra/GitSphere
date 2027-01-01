@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/shamar-morrison"><img src="https://avatars.githubusercontent.com/u/79437913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamar-morrison"><b>horizon</b></a><br><sub>&#64;shamar-morrison · 11 followers</sub></td>
-<td align="right"><b>1,874</b></td>
-<td align="right">1,556</td>
-<td align="right">301</td>
+<td align="right"><b>1,799</b></td>
+<td align="right">1,499</td>
+<td align="right">284</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -1458,7 +1458,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **4,101** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **307** | #14 |
-| 🥉 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **301** | #5 |
+| 🥉 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **284** | #5 |
 | 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **224** | #10 |
 | 5 | [Jobsy](https://github.com/Machell1) <sub>&#64;Machell1</sub> | **160** | #12 |
 | 6 | [Willy London](https://github.com/willylondon) <sub>&#64;willylondon</sub> | **134** | #9 |

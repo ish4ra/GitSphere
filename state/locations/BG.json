@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:50:50.311Z",
 "terms": {"count":140,"fingerprint":"140:eeb2d722"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 1,
-"active": {"term":"Bulgaria","kind":"organizations","queue":[{"metric":[0,0],"created":["2017-05-16T07:19:47Z","2022-03-08T22:59:40Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-16T07:19:46Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T14:39:33.720Z","stats":{"splits":29,"leaves":28,"pages":67}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":598,"pages":518,"accounts":23116},
-"updatedAt": "2026-12-30T07:11:53.792Z"
+"stats": {"requests":604,"pages":524,"accounts":23215},
+"updatedAt": "2027-01-01T20:37:09.718Z"
 }

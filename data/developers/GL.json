@@ -144,7 +144,7 @@
   {"rank":135,"id":"U_kgDOD-5sfQ","login":"573f4nm4r71-wq","name":"Stefan","url":"https://github.com/573f4nm4r71-wq","avatarUrl":"https://avatars.githubusercontent.com/u/267283581?s=80&v=4","followers":0,"publicRepos":0,"location":"greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":136,"id":"U_kgDOCrn3bg","login":"a-k-nelson","name":"Abe N.","url":"https://github.com/a-k-nelson","avatarUrl":"https://avatars.githubusercontent.com/u/179959662?s=80&v=4","followers":0,"publicRepos":0,"location":"South of Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":137,"id":"U_kgDOCVF17A","login":"anon12312331","name":"anon","url":"https://github.com/anon12312331","avatarUrl":"https://avatars.githubusercontent.com/u/156333548?s=80&v=4","followers":0,"publicRepos":0,"location":"nuuk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
-  {"rank":138,"id":"MDQ6VXNlcjEyMDUwNzI=","login":"AputsiaqBlytmann","name":"Aputsiaq Blytmann Dalager","url":"https://github.com/AputsiaqBlytmann","avatarUrl":"https://avatars.githubusercontent.com/u/1205072?s=80&v=4","followers":0,"publicRepos":0,"location":"Nuuk, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":138,"id":"MDQ6VXNlcjEyMDUwNzI=","login":"AputsiaqBlytmann","name":"Aputsiaq Blytmann Dalager","url":"https://github.com/AputsiaqBlytmann","avatarUrl":"https://avatars.githubusercontent.com/u/1205072?s=80&v=4","followers":0,"publicRepos":0,"location":"Nuuk, Greenland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":139,"id":"MDQ6VXNlcjg3MzYzODk2","login":"ArcticCreative","name":"Arctic Creative","url":"https://github.com/ArcticCreative","avatarUrl":"https://avatars.githubusercontent.com/u/87363896?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":140,"id":"U_kgDOBwi97w","login":"ChloeB3RRY","name":"Chloe_B3RRY","url":"https://github.com/ChloeB3RRY","avatarUrl":"https://avatars.githubusercontent.com/u/118013423?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland, Sisimiut.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":141,"id":"MDQ6VXNlcjMzMzExOTA4","login":"copluk26","name":"Selina Sermeq","url":"https://github.com/copluk26","avatarUrl":"https://avatars.githubusercontent.com/u/33311908?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
@@ -186,8 +186,8 @@
   {"rank":177,"id":"U_kgDODskF2Q","login":"Zasen5510","name":"Zachary Sean","url":"https://github.com/Zasen5510","avatarUrl":"https://avatars.githubusercontent.com/u/248055257?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":178,"id":"U_kgDOEbB0Fw","login":"zhangjunfei611-netizen","name":"Jonathan Zhang","url":"https://github.com/zhangjunfei611-netizen","avatarUrl":"https://avatars.githubusercontent.com/u/296776727?s=80&v=4","followers":0,"publicRepos":0,"location":"Greenland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "fd75b7609cb6bfee",
-"updatedAt": "2027-01-01T17:26:14.043Z",
+"contentHash": "1401e44fbfac2dbb",
+"updatedAt": "2027-01-01T21:03:28.098Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-01T17:26:14.043Z"
+"generatedAt": "2027-01-01T21:03:28.098Z"
 }

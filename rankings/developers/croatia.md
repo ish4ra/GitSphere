@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrubisic"><b>Marin Grubišić</b></a><br><sub>&#64;mgrubisic</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">422</td>
+<td align="right">424</td>
 <td><sub>Osijek, Croatia</sub></td>
 </tr>
 <tr>
@@ -807,9 +807,9 @@
 | 173 | [Domagoj Kriskovic](https://github.com/domagojk) <sub>&#64;domagojk</sub> | **58** | 54 | <sub>Zagreb, Croatia</sub> |
 | 174 | [Vanja Radovanović](https://github.com/elvanja) <sub>&#64;elvanja</sub> | **58** | 51 | <sub>Pula, Croatia</sub> |
 | 175 | [Zlatko Čalušić](https://github.com/zcalusic) <sub>&#64;zcalusic</sub> | **58** | 12 | <sub>Zagreb, Croatia</sub> |
-| 176 | [Andrej Bartulin](https://github.com/Andrej123456789) <sub>&#64;Andrej123456789</sub> | **57** | 55 | <sub>Split, Croatia</sub> |
-| 177 | [Vjeran](https://github.com/vjerci) <sub>&#64;vjerci</sub> | **57** | 17 | <sub>croatia</sub> |
-| 178 | [Ivo Dolenc](https://github.com/ivodolenc) <sub>&#64;ivodolenc</sub> | **57** | 6 | <sub>Croatia</sub> |
+| 176 | [Ivo Dolenc](https://github.com/ivodolenc) <sub>&#64;ivodolenc</sub> | **58** | 6 | <sub>Croatia</sub> |
+| 177 | [Andrej Bartulin](https://github.com/Andrej123456789) <sub>&#64;Andrej123456789</sub> | **57** | 55 | <sub>Split, Croatia</sub> |
+| 178 | [Vjeran](https://github.com/vjerci) <sub>&#64;vjerci</sub> | **57** | 17 | <sub>croatia</sub> |
 | 179 | [Davor Kapša](https://github.com/dvrkps) <sub>&#64;dvrkps</sub> | **57** | 4 | <sub>Europe, Croatia, Bjelovar</sub> |
 | 180 | [Nikica Jokic](https://github.com/neektza) <sub>&#64;neektza</sub> | **56** | 51 | <sub>Zagreb, Croatia</sub> |
 | 181 | [Tomislav Tenodi](https://github.com/tenodi) <sub>&#64;tenodi</sub> | **56** | 10 | <sub>Zagreb</sub> |

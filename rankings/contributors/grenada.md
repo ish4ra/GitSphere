@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Jorgesnchz"><img src="https://avatars.githubusercontent.com/u/127404109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jorgesnchz"><b>Jorge Sánchez</b></a><br><sub>&#64;Jorgesnchz · 10 followers</sub></td>
-<td align="right"><b>1,461</b></td>
+<td align="right"><b>1,457</b></td>
 <td align="right">309</td>
-<td align="right">572</td>
+<td align="right">568</td>
 <td align="right">488</td>
 <td align="right">92</td>
 </tr>
@@ -1532,7 +1532,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Pablo F. Guerra](https://github.com/pabloimrik17) <sub>&#64;pabloimrik17</sub> | **639** | #4 |
 | 🥈 | [Hugo Vélez](https://github.com/hugovelez16) <sub>&#64;hugovelez16</sub> | **582** | #3 |
-| 🥉 | [Jorge Sánchez](https://github.com/Jorgesnchz) <sub>&#64;Jorgesnchz</sub> | **572** | #7 |
+| 🥉 | [Jorge Sánchez](https://github.com/Jorgesnchz) <sub>&#64;Jorgesnchz</sub> | **568** | #7 |
 | 4 | [Sergio Hervás Cobo](https://github.com/SergioHrvas) <sub>&#64;SergioHrvas</sub> | **283** | #12 |
 | 5 | [Juan Antonio](https://github.com/Mancuerna) <sub>&#64;Mancuerna</sub> | **270** | #30 |
 | 6 | [Álex Ruiz Becerra](https://github.com/AlexRuiz7) <sub>&#64;AlexRuiz7</sub> | **269** | #6 |
