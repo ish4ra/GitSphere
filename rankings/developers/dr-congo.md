@@ -797,7 +797,7 @@
 | 163 | [Valentin Nasibu](https://github.com/ItVal) <sub>&#64;ItVal</sub> | **18** | 52 | <sub>Goma, DR Congo</sub> |
 | 164 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
 | 165 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
-| 166 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 36 | <sub>Lemba-Kinshasa</sub> |
+| 166 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 37 | <sub>Lemba-Kinshasa</sub> |
 | 167 | [Selain Kasereka](https://github.com/sedjokas) <sub>&#64;sedjokas</sub> | **18** | 33 | <sub>RD Congo</sub> |
 | 168 | [Archimede Body](https://github.com/Abarchibody) <sub>&#64;Abarchibody</sub> | **18** | 32 | <sub>Kinshasa, DRC</sub> |
 | 169 | [Teddy Walter](https://github.com/teddy-walter) <sub>&#64;teddy-walter</sub> | **18** | 27 | <sub>DRC, Bukavu</sub> |
@@ -1135,7 +1135,7 @@
 | 493 | [Pascal ASHUZA](https://github.com/ASHUZA) <sub>&#64;ASHUZA</sub> | **4** | 39 | <sub>RDC/KINSHASA</sub> |
 | 494 | [Harube](https://github.com/chrioniep) <sub>&#64;chrioniep</sub> | **4** | 38 | <sub>Kinshasa</sub> |
 | 495 | [John Kalombo](https://github.com/jknweb) <sub>&#64;jknweb</sub> | **4** | 35 | <sub>Kinshasa</sub> |
-| 496 | [Ben](https://github.com/ANORAK-MATTFLY) <sub>&#64;ANORAK-MATTFLY</sub> | **4** | 33 | <sub>kinshasa</sub> |
+| 496 | [Ben](https://github.com/ANORAK-MATTFLY) <sub>&#64;ANORAK-MATTFLY</sub> | **4** | 32 | <sub>kinshasa</sub> |
 | 497 | [Ambaza](https://github.com/Ambaza) <sub>&#64;Ambaza</sub> | **4** | 31 | <sub>Goma / DRC</sub> |
 | 498 | [Gedeon Matabaro](https://github.com/guidegdm) <sub>&#64;guidegdm</sub> | **4** | 29 | <sub>Bukavu</sub> |
 | 499 | [Jeremy](https://github.com/Jeremy-Siviholya) <sub>&#64;Jeremy-Siviholya</sub> | **4** | 28 | <sub>DRC /GOMA</sub> |

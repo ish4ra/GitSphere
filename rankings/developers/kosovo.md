@@ -1171,9 +1171,9 @@
 | 521 | [Nafie Sallahu](https://github.com/nafiesallahu) <sub>&#64;nafiesallahu</sub> | **3** | 10 | <sub>Prishtina, Kosovo</sub> |
 | 522 | [Vildan Asllani](https://github.com/VildanAsllani) <sub>&#64;VildanAsllani</sub> | **3** | 10 | <sub>Kosova</sub> |
 | 523 | [Arb Rugova](https://github.com/arbrugova) <sub>&#64;arbrugova</sub> | **3** | 9 | <sub>Kosovo, Prishtina</sub> |
-| 524 | [Etnik Gashi](https://github.com/etnikg) <sub>&#64;etnikg</sub> | **3** | 9 | <sub>Prishtina, Kosovo</sub> |
-| 525 | [Gjenis Alkovaç](https://github.com/Gjenis87) <sub>&#64;Gjenis87</sub> | **3** | 9 | <sub>Kosovo</sub> |
-| 526 | [Atlantik Jashari](https://github.com/atlantikjashari) <sub>&#64;atlantikjashari</sub> | **3** | 8 | <sub>Pristina, Kosovo</sub> |
+| 524 | [Atlantik Jashari](https://github.com/atlantikjashari) <sub>&#64;atlantikjashari</sub> | **3** | 9 | <sub>Pristina, Kosovo</sub> |
+| 525 | [Etnik Gashi](https://github.com/etnikg) <sub>&#64;etnikg</sub> | **3** | 9 | <sub>Prishtina, Kosovo</sub> |
+| 526 | [Gjenis Alkovaç](https://github.com/Gjenis87) <sub>&#64;Gjenis87</sub> | **3** | 9 | <sub>Kosovo</sub> |
 | 527 | [Arber Pllana](https://github.com/arbbista) <sub>&#64;arbbista</sub> | **3** | 7 | <sub>Kosova</sub> |
 | 528 | [Delvinë Bekteshi](https://github.com/DelvineBekteshi) <sub>&#64;DelvineBekteshi</sub> | **3** | 7 | <sub>Pristina, Kosovo.</sub> |
 | 529 | [Donjetë](https://github.com/DonjeteHasani) <sub>&#64;DonjeteHasani</sub> | **3** | 7 | <sub>Kosovo</sub> |

@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Gonzih"><img src="https://avatars.githubusercontent.com/u/266275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gonzih"><b>Maksim Soltan</b></a><br><sub>&#64;Gonzih · 212 followers</sub></td>
+<td><a href="https://github.com/Gonzih"><img src="https://avatars.githubusercontent.com/u/266275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gonzih"><b>Maksim Soltan</b></a><br><sub>&#64;Gonzih · 213 followers</sub></td>
 <td align="right"><b>3,287</b></td>
 <td align="right">2,344</td>
 <td align="right">815</td>

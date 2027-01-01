@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/arkarmin-gg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arkarmin-gg/curlio"><b>arkarmin-gg/curlio</b></a><br><sub>Rewriting the cURL CLI in Rust 🦀</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>Rust</td>
 </tr>
 <tr>

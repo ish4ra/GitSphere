@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;96 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>67</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;96 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;31&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YT.json">JSON</a>
 
 </div>
 

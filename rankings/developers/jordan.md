@@ -737,8 +737,8 @@
 | 103 | [Feras Barqawi](https://github.com/fbbarqawi) <sub>&#64;fbbarqawi</sub> | **62** | 6 | <sub>jordan</sub> |
 | 104 | [ahmad](https://github.com/Eng-Ahmad-Almohammad) <sub>&#64;Eng-Ahmad-Almohammad</sub> | **61** | 151 | <sub>Amman-Jordan</sub> |
 | 105 | [Qusay Al Amarat](https://github.com/Qusay114) <sub>&#64;Qusay114</sub> | **61** | 52 | <sub>Jordan</sub> |
-| 106 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **60** | 159 | <sub>Amman, Jordan</sub> |
-| 107 | [Abdulhakim Zatar](https://github.com/AbdulhakimZatar) <sub>&#64;AbdulhakimZatar</sub> | **60** | 48 | <sub>Jordan</sub> |
+| 106 | [Abdulhakim Zatar](https://github.com/AbdulhakimZatar) <sub>&#64;AbdulhakimZatar</sub> | **61** | 48 | <sub>Jordan</sub> |
+| 107 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **60** | 159 | <sub>Amman, Jordan</sub> |
 | 108 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **60** | 23 | <sub>Amman, Jordan</sub> |
 | 109 | [Bana Tawalbeh](https://github.com/rknastenka) <sub>&#64;rknastenka</sub> | **60** | 21 | <sub>Amman, Jordan</sub> |
 | 110 | [Mohammad ALi Emran](https://github.com/maemran) <sub>&#64;maemran</sub> | **60** | 16 | <sub>Jordan</sub> |

@@ -957,9 +957,9 @@
 | 121 | [Kener Cartagena](https://github.com/Kener-Cartagena) <sub>&#64;Kener-Cartagena</sub> | **228** | 183 | 38 | 0 | 0 |
 | 122 | [Victor Peralta](https://github.com/victormekk) <sub>&#64;victormekk</sub> | **227** | 223 | 1 | 0 | 0 |
 | 123 | [Igor A. Zelaya Argueta](https://github.com/igorzelaya-io) <sub>&#64;igorzelaya-io</sub> | **226** | 181 | 34 | 1 | 0 |
-| 124 | [Edwar Cruz](https://github.com/Cruzz-IS) <sub>&#64;Cruzz-IS</sub> | **223** | 214 | 0 | 0 | 0 |
-| 125 | [Rony Turcios](https://github.com/rony728) <sub>&#64;rony728</sub> | **223** | 192 | 10 | 0 | 0 |
-| 126 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **223** | 69 | 22 | 45 | 80 |
+| 124 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **225** | 68 | 22 | 45 | 83 |
+| 125 | [Edwar Cruz](https://github.com/Cruzz-IS) <sub>&#64;Cruzz-IS</sub> | **223** | 214 | 0 | 0 | 0 |
+| 126 | [Rony Turcios](https://github.com/rony728) <sub>&#64;rony728</sub> | **223** | 192 | 10 | 0 | 0 |
 | 127 | [Jacob Escoto](https://github.com/JacobEscoto) <sub>&#64;JacobEscoto</sub> | **221** | 201 | 15 | 0 | 0 |
 | 128 | [Angel Valladares](https://github.com/angeldev96) <sub>&#64;angeldev96</sub> | **221** | 180 | 32 | 0 | 0 |
 | 129 | [Israel Salinas](https://github.com/israelsalinas-g) <sub>&#64;israelsalinas-g</sub> | **220** | 207 | 0 | 0 | 0 |
@@ -1205,13 +1205,13 @@
 | 361 | [Carlos Pineda](https://github.com/Pineda04) <sub>&#64;Pineda04</sub> | **53** | 0 | 29 | 23 | 1 |
 | 362 | [Eduin&#95;Zelaya](https://github.com/EduinZelaya) <sub>&#64;EduinZelaya</sub> | **52** | 45 | 0 | 0 | 0 |
 | 363 | [Danny Matute](https://github.com/d4nnym) <sub>&#64;d4nnym</sub> | **52** | 40 | 6 | 0 | 0 |
-| 364 | [Caled Flores](https://github.com/celpoeta) <sub>&#64;celpoeta</sub> | **52** | 32 | 9 | 0 | 8 |
-| 365 | [Lloyd Cooper](https://github.com/cooper12906) <sub>&#64;cooper12906</sub> | **51** | 50 | 0 | 0 | 0 |
-| 366 | [Alexis Matamoros](https://github.com/AEMatamoros) <sub>&#64;AEMatamoros</sub> | **51** | 44 | 1 | 0 | 0 |
-| 367 | [Paulethe Ramos](https://github.com/Paulethe) <sub>&#64;Paulethe</sub> | **51** | 39 | 5 | 0 | 0 |
-| 368 | [Luis José Ramos Sarmiento](https://github.com/Luis-RamosS) <sub>&#64;Luis-RamosS</sub> | **51** | 36 | 0 | 0 | 0 |
-| 369 | [Bryan](https://github.com/bryan-o-orellana) <sub>&#64;bryan-o-orellana</sub> | **50** | 44 | 1 | 0 | 0 |
-| 370 | [Josue Daniel Euceda](https://github.com/eucedajosue) <sub>&#64;eucedajosue</sub> | **50** | 43 | 1 | 0 | 1 |
+| 364 | [Lloyd Cooper](https://github.com/cooper12906) <sub>&#64;cooper12906</sub> | **51** | 50 | 0 | 0 | 0 |
+| 365 | [Alexis Matamoros](https://github.com/AEMatamoros) <sub>&#64;AEMatamoros</sub> | **51** | 44 | 1 | 0 | 0 |
+| 366 | [Paulethe Ramos](https://github.com/Paulethe) <sub>&#64;Paulethe</sub> | **51** | 39 | 5 | 0 | 0 |
+| 367 | [Luis José Ramos Sarmiento](https://github.com/Luis-RamosS) <sub>&#64;Luis-RamosS</sub> | **51** | 36 | 0 | 0 | 0 |
+| 368 | [Bryan](https://github.com/bryan-o-orellana) <sub>&#64;bryan-o-orellana</sub> | **50** | 44 | 1 | 0 | 0 |
+| 369 | [Josue Daniel Euceda](https://github.com/eucedajosue) <sub>&#64;eucedajosue</sub> | **50** | 43 | 1 | 0 | 1 |
+| 370 | [Caled Flores](https://github.com/celpoeta) <sub>&#64;celpoeta</sub> | **50** | 30 | 9 | 0 | 8 |
 | 371 | [Juan Calderon Santamaria](https://github.com/FisikMedik) <sub>&#64;FisikMedik</sub> | **49** | 48 | 0 | 0 | 0 |
 | 372 | [Víctor López](https://github.com/VictorTrab) <sub>&#64;VictorTrab</sub> | **49** | 46 | 1 | 0 | 0 |
 | 373 | [Anner Henriquez](https://github.com/annerh3) <sub>&#64;annerh3</sub> | **49** | 45 | 0 | 0 | 0 |
@@ -1853,7 +1853,7 @@
 | 🥉 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **69** | #84 |
 | 4 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **47** | #114 |
 | 5 | [Narjell Ebanks](https://github.com/INDIGOAZUL) <sub>&#64;INDIGOAZUL</sub> | **46** | #70 |
-| 6 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **45** | #126 |
+| 6 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **45** | #124 |
 | 7 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **38** | #177 |
 | 8 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **30** | #27 |
 | 9 | [Ricardo Chavarria](https://github.com/ricardochl) <sub>&#64;ricardochl</sub> | **28** | #94 |

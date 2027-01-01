@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">0</td>
 <td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">6</td>
 <td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
 </tr>
@@ -1128,7 +1128,7 @@
 | 486 | [Jack S](https://github.com/jacks-old-git) <sub>&#64;jacks-old-git</sub> | **17** | 29 | <sub>All over Turtle Island</sub> |
 | 487 | [Guðrún Ísabella Kjartansdóttir](https://github.com/gudrunisabella777) <sub>&#64;gudrunisabella777</sub> | **17** | 23 | <sub>Iceland</sub> |
 | 488 | [Sigurður Árni Svanbergsson](https://github.com/siggiarni) <sub>&#64;siggiarni</sub> | **17** | 18 | <sub>Iceland</sub> |
-| 489 | [Viðar Svansson](https://github.com/pjesi) <sub>&#64;pjesi</sub> | **17** | 15 | <sub>Iceland</sub> |
+| 489 | [Viðar Svansson](https://github.com/pjesi) <sub>&#64;pjesi</sub> | **17** | 17 | <sub>Iceland</sub> |
 | 490 | [Jón Trausti](https://github.com/raRaRa) <sub>&#64;raRaRa</sub> | **17** | 15 | <sub>Iceland</sub> |
 | 491 | [Zig](https://github.com/rwxzig) <sub>&#64;rwxzig</sub> | **17** | 13 | <sub>Reykjavík, Iceland</sub> |
 | 492 | [VASP Holdings](https://github.com/vaspholdings) <sub>&#64;vaspholdings</sub> | **17** | 6 | <sub>Iceland</sub> |

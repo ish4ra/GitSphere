@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,382</b></td>
+<td align="right"><b>41,383</b></td>
 <td align="right">393</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/XiaomingX"><img src="https://avatars.githubusercontent.com/u/5387930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XiaomingX"><b>Y11</b></a><br><sub>&#64;XiaomingX</sub></td>
-<td align="right"><b>11,432</b></td>
+<td align="right"><b>11,433</b></td>
 <td align="right">63</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -111,7 +111,7 @@
 <td><a href="https://github.com/drakeet"><img src="https://avatars.githubusercontent.com/u/5214214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drakeet"><b>Drakeet</b></a><br><sub>&#64;drakeet</sub></td>
 <td align="right"><b>8,030</b></td>
 <td align="right">22</td>
-<td><sub>Kyoto, Japan</sub></td>
+<td><sub>Kyoto</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/manman4"><img src="https://avatars.githubusercontent.com/u/7023566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manman4"><b>manman4</b></a><br><sub>&#64;manman4</sub></td>
-<td align="right"><b>6,652</b></td>
+<td align="right"><b>6,653</b></td>
 <td align="right">42</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/acgotaku"><img src="https://avatars.githubusercontent.com/u/1191834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acgotaku"><b>雪月秋水</b></a><br><sub>&#64;acgotaku</sub></td>
-<td align="right"><b>2,268</b></td>
+<td align="right"><b>2,267</b></td>
 <td align="right">52</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Arne Rei](https://github.com/mahirhir) <sub>&#64;mahirhir</sub> | **1,215** | 199 | <sub>Tokyo, Japan</sub> |
+| 101 | [Arne Rei](https://github.com/mahirhir) <sub>&#64;mahirhir</sub> | **1,217** | 199 | <sub>Tokyo, Japan</sub> |
 | 102 | [Matan Kushner](https://github.com/matchai) <sub>&#64;matchai</sub> | **1,200** | 169 | <sub>Tokyo, Japan</sub> |
 | 103 | [Kai Arulkumaran](https://github.com/Kaixhin) <sub>&#64;Kaixhin</sub> | **1,195** | 42 | <sub>Tokyo</sub> |
 | 104 | [syuilo](https://github.com/syuilo) <sub>&#64;syuilo</sub> | **1,194** | 107 | <sub>Japan, Kanagawa</sub> |
-| 105 | [Haruto](https://github.com/SeismicNG) <sub>&#64;SeismicNG</sub> | **1,184** | 54 | <sub>Tokyo, Japan</sub> |
+| 105 | [Haruto](https://github.com/SeismicNG) <sub>&#64;SeismicNG</sub> | **1,183** | 54 | <sub>Tokyo, Japan</sub> |
 | 106 | [Toru Nagashima](https://github.com/mysticatea) <sub>&#64;mysticatea</sub> | **1,169** | 118 | <sub>Shizuoka, Japan</sub> |
 | 107 | [yuk7](https://github.com/yuk7) <sub>&#64;yuk7</sub> | **1,167** | 78 | <sub>Tokyo, Japan</sub> |
 | 108 | [Lx 🎀](https://github.com/Lxcardoza993) <sub>&#64;Lxcardoza993</sub> | **1,154** | 90 | <sub>Tokyo, Japan 🌸</sub> |
@@ -1026,7 +1026,7 @@
 | 384 | [Ryo Ota](https://github.com/nwtgck) <sub>&#64;nwtgck</sub> | **488** | 476 | <sub>Japan</sub> |
 | 385 | [κeen](https://github.com/KeenS) <sub>&#64;KeenS</sub> | **487** | 218 | <sub>Tokyo, Japan</sub> |
 | 386 | [jsakamoto](https://github.com/jsakamoto) <sub>&#64;jsakamoto</sub> | **486** | 226 | <sub>Japan</sub> |
-| 387 | [ubugeeei](https://github.com/ubugeeei) <sub>&#64;ubugeeei</sub> | **484** | 200 | <sub>Tokyo / Japan</sub> |
+| 387 | [ubugeeei](https://github.com/ubugeeei) <sub>&#64;ubugeeei</sub> | **485** | 200 | <sub>Tokyo / Japan</sub> |
 | 388 | [ハン / Han](https://github.com/hannoeru) <sub>&#64;hannoeru</sub> | **484** | 144 | <sub>Tokyo, Japan.</sub> |
 | 389 | [Akira Shimodate](https://github.com/shimodateakira) <sub>&#64;shimodateakira</sub> | **484** | 10 | <sub>Saitama, Japan</sub> |
 | 390 | [Takeru Ohta](https://github.com/sile) <sub>&#64;sile</sub> | **482** | 332 | <sub>Tokyo, Japan</sub> |

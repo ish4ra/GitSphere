@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mustafacagri"><img src="https://avatars.githubusercontent.com/u/7488394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafacagri"><b>Mustafa Çağrı Güven</b></a><br><sub>&#64;mustafacagri</sub></td>
-<td align="right"><b>14,786</b></td>
+<td align="right"><b>14,785</b></td>
 <td align="right">45</td>
 <td><sub>İstanbul / ✈️ 🌎</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/f"><img src="https://avatars.githubusercontent.com/u/196477?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/f"><b>Fatih Kadir Akın</b></a><br><sub>&#64;f</sub></td>
-<td align="right"><b>12,085</b></td>
+<td align="right"><b>12,087</b></td>
 <td align="right">319</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/saidsurucu"><img src="https://avatars.githubusercontent.com/u/148570570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saidsurucu"><b>Said Sürücü</b></a><br><sub>&#64;saidsurucu</sub></td>
-<td align="right"><b>931</b></td>
+<td align="right"><b>932</b></td>
 <td align="right">50</td>
 <td><sub>Istanbul</sub></td>
 </tr>

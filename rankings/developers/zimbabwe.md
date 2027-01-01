@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [gwokudasam](https://github.com/gwokudasam) <sub>&#64;gwokudasam</sub> | **36** | 286 | <sub>Harare, Zimbabwe</sub> |
-| 102 | [Wilson Kumalo](https://github.com/KumaloWilson) <sub>&#64;KumaloWilson</sub> | **36** | 212 | <sub>Bulawayo Zimbabwe</sub> |
-| 103 | [Brighton Mukorera](https://github.com/bmukorera) <sub>&#64;bmukorera</sub> | **36** | 29 | <sub>Harare, Zimbabwe</sub> |
-| 104 | [Richard Muvirimi](https://github.com/richard-muvirimi) <sub>&#64;richard-muvirimi</sub> | **35** | 52 | <sub>Harare, Zimbabwe</sub> |
-| 105 | [Victor Chinyavada](https://github.com/chinyavadav) <sub>&#64;chinyavadav</sub> | **35** | 36 | <sub>Zimbabwe</sub> |
-| 106 | [Kupakwashe Makunura](https://github.com/KupaMakunura) <sub>&#64;KupaMakunura</sub> | **35** | 28 | <sub>Harare Zimbabwe</sub> |
+| 101 | [Kupakwashe Makunura](https://github.com/KupaMakunura) <sub>&#64;KupaMakunura</sub> | **37** | 28 | <sub>Harare Zimbabwe</sub> |
+| 102 | [gwokudasam](https://github.com/gwokudasam) <sub>&#64;gwokudasam</sub> | **36** | 286 | <sub>Harare, Zimbabwe</sub> |
+| 103 | [Wilson Kumalo](https://github.com/KumaloWilson) <sub>&#64;KumaloWilson</sub> | **36** | 212 | <sub>Bulawayo Zimbabwe</sub> |
+| 104 | [Brighton Mukorera](https://github.com/bmukorera) <sub>&#64;bmukorera</sub> | **36** | 29 | <sub>Harare, Zimbabwe</sub> |
+| 105 | [Richard Muvirimi](https://github.com/richard-muvirimi) <sub>&#64;richard-muvirimi</sub> | **35** | 52 | <sub>Harare, Zimbabwe</sub> |
+| 106 | [Victor Chinyavada](https://github.com/chinyavadav) <sub>&#64;chinyavadav</sub> | **35** | 36 | <sub>Zimbabwe</sub> |
 | 107 | [Tafadzwa Muteke](https://github.com/lordememphis) <sub>&#64;lordememphis</sub> | **35** | 20 | <sub>Harare, Zimbabwe</sub> |
 | 108 | [Ryan Ben](https://github.com/rbryanben) <sub>&#64;rbryanben</sub> | **35** | 19 | <sub>Zimbabwe</sub> |
 | 109 | [jowner46](https://github.com/jowner46) <sub>&#64;jowner46</sub> | **35** | 0 | <sub>zimbabwe harare</sub> |
@@ -1669,7 +1669,7 @@
 | Harare | 445 | ████████ | #1 <a href="https://github.com/sehmaluva">&#64;sehmaluva</a> |
 | Bulawayo | 64 | █▏ | #13 <a href="https://github.com/alistairholmes">&#64;alistairholmes</a> |
 | Harare Zimbabwe | 49 | ▉ | #5 <a href="https://github.com/KnowledgeSeeker101-bit">&#64;KnowledgeSeeker101-bit</a> |
-| Bulawayo Zimbabwe | 10 | ▏ | #102 <a href="https://github.com/KumaloWilson">&#64;KumaloWilson</a> |
+| Bulawayo Zimbabwe | 10 | ▏ | #103 <a href="https://github.com/KumaloWilson">&#64;KumaloWilson</a> |
 | Mutare | 9 | ▏ | #9 <a href="https://github.com/kculz">&#64;kculz</a> |
 | Masvingo | 8 | ▏ | #78 <a href="https://github.com/tate2301">&#64;tate2301</a> |
 | Gweru | 8 | ▏ | #288 <a href="https://github.com/mashcom">&#64;mashcom</a> |

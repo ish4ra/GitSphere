@@ -1102,7 +1102,7 @@
 | 460 | [Aleksei Goloviychuk](https://github.com/Alexiusxz) <sub>&#64;Alexiusxz</sub> | **50** | 3 | <sub>Bulgaria</sub> |
 | 461 | [Александър Куртаков](https://github.com/akurtakov) <sub>&#64;akurtakov</sub> | **49** | 89 | <sub>Pazardzhik, Bulgaria</sub> |
 | 462 | [Slav Ivanov](https://github.com/slavivanov) <sub>&#64;slavivanov</sub> | **49** | 78 | <sub>Sofia, Bulgaria</sub> |
-| 463 | [Angel Penchev](https://github.com/angel-penchev) <sub>&#64;angel-penchev</sub> | **49** | 50 | <sub>Sofia, Bulgaria</sub> |
+| 463 | [Angel Penchev](https://github.com/angel-penchev) <sub>&#64;angel-penchev</sub> | **49** | 49 | <sub>Sofia, Bulgaria</sub> |
 | 464 | [Yordan Ivanov](https://github.com/ivanovyordan) <sub>&#64;ivanovyordan</sub> | **49** | 37 | <sub>Plovdiv, Bulgaria</sub> |
 | 465 | [sial (lz4sl) todorov](https://github.com/sial-ari) <sub>&#64;sial-ari</sub> | **49** | 29 | <sub>Sofia;Bulgaria</sub> |
 | 466 | [Vassil Kateliev](https://github.com/kateliev) <sub>&#64;kateliev</sub> | **49** | 23 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

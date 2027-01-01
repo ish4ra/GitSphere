@@ -276,38 +276,38 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">15</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/Almantask"><img src="https://avatars.githubusercontent.com/u/40486932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Almantask"><b>Kaisinel</b></a><br><sub>&#64;Almantask</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">119</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Pawka"><img src="https://avatars.githubusercontent.com/u/2011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pawka"><b>Povilas Balzaravičius</b></a><br><sub>&#64;Pawka</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">80</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/evogytis"><img src="https://avatars.githubusercontent.com/u/1536822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evogytis"><b>Gytis Dudas</b></a><br><sub>&#64;evogytis</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">18</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Nercury"><img src="https://avatars.githubusercontent.com/u/106180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nercury"><b>Nerijus Arlauskas</b></a><br><sub>&#64;Nercury</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">84</td>
 <td><sub>Vilnius, Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">15</td>
-<td><sub>Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -908,8 +908,8 @@
 | 266 | [Alexey Kuznetsov](https://github.com/Kasheftin) <sub>&#64;Kasheftin</sub> | **35** | 98 | <sub>Vilnius, LT</sub> |
 | 267 | [Vladimir Burdukov](https://github.com/chipp) <sub>&#64;chipp</sub> | **35** | 79 | <sub>Vilnius, Lithuania</sub> |
 | 268 | [Daniiarz](https://github.com/Daniiarz) <sub>&#64;Daniiarz</sub> | **35** | 45 | <sub>Vilnius</sub> |
-| 269 | [Sharoz Tanveer](https://github.com/ShahrozTanveer) <sub>&#64;ShahrozTanveer</sub> | **35** | 40 | <sub>Vilnius, Lithuania</sub> |
-| 270 | [Sergey Kolosov](https://github.com/sergeykolosov) <sub>&#64;sergeykolosov</sub> | **35** | 39 | <sub>Vilnius, Lithuania</sub> |
+| 269 | [Sergey Kolosov](https://github.com/sergeykolosov) <sub>&#64;sergeykolosov</sub> | **35** | 40 | <sub>Vilnius, Lithuania</sub> |
+| 270 | [Sharoz Tanveer](https://github.com/ShahrozTanveer) <sub>&#64;ShahrozTanveer</sub> | **35** | 40 | <sub>Vilnius, Lithuania</sub> |
 | 271 | [Hleb Ramniou](https://github.com/glebremniov) <sub>&#64;glebremniov</sub> | **35** | 30 | <sub>Vilnius, Lithuania</sub> |
 | 272 | [Tadas Ustinavičius](https://github.com/Seitanas) <sub>&#64;Seitanas</sub> | **35** | 30 | <sub>Vilnius, Lithuania</sub> |
 | 273 | [Domas Monkus](https://github.com/tasdomas) <sub>&#64;tasdomas</sub> | **35** | 23 | <sub>Vilnius, Lithuania</sub> |

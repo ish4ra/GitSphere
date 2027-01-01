@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/ozyern.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ozyern/exhale"><b>ozyern/exhale</b></a><br><sub>Free, open-source music player for Android and Windows. Hi-Res Lossless FLAC, bit-perfect USB DAC output, word-synced l…</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">8</td>
 <td>Kotlin</td>
 </tr>

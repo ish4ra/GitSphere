@@ -946,10 +946,10 @@
 | 304 | [AKA-meows0405](https://github.com/AKA-meows0405) <sub>&#64;AKA-meows0405</sub> | **3** | 4 | <sub>Macao</sub> |
 | 305 | [az050](https://github.com/az050) <sub>&#64;az050</sub> | **3** | 4 | <sub>Macau</sub> |
 | 306 | [darker](https://github.com/Darker574) <sub>&#64;Darker574</sub> | **3** | 4 | <sub>Macau</sub> |
-| 307 | [NiaML](https://github.com/NiaML) <sub>&#64;NiaML</sub> | **3** | 4 | <sub>Macau</sub> |
-| 308 | [eesooong](https://github.com/Sestunnwed) <sub>&#64;Sestunnwed</sub> | **3** | 4 | <sub>Macau</sub> |
-| 309 | [liuchang](https://github.com/liuchang0719) <sub>&#64;liuchang0719</sub> | **3** | 3 | <sub>Macau</sub> |
-| 310 | [Ben Ao](https://github.com/mkytap) <sub>&#64;mkytap</sub> | **3** | 3 | <sub>Macau</sub> |
+| 307 | [eesooong](https://github.com/Sestunnwed) <sub>&#64;Sestunnwed</sub> | **3** | 4 | <sub>Macau</sub> |
+| 308 | [liuchang](https://github.com/liuchang0719) <sub>&#64;liuchang0719</sub> | **3** | 3 | <sub>Macau</sub> |
+| 309 | [Ben Ao](https://github.com/mkytap) <sub>&#64;mkytap</sub> | **3** | 3 | <sub>Macau</sub> |
+| 310 | [NiaML](https://github.com/NiaML) <sub>&#64;NiaML</sub> | **3** | 3 | <sub>Macau</sub> |
 | 311 | [Aicee](https://github.com/s17179XTY) <sub>&#64;s17179XTY</sub> | **3** | 3 | <sub>Macau</sub> |
 | 312 | [Tao Zhang](https://github.com/cszhangtao) <sub>&#64;cszhangtao</sub> | **3** | 2 | <sub>Macau</sub> |
 | 313 | [Hugo Teixeira](https://github.com/hgtx) <sub>&#64;hgtx</sub> | **3** | 2 | <sub>Macau</sub> |

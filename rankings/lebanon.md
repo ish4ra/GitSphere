@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/shahednasser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahednasser/quran-extension"><b>shahednasser/quran-extension</b></a><br><sub>Replace the new tab page with Quran verses and beautiful nature pictures.</sub></td>
 <td align="right"><b>96</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>

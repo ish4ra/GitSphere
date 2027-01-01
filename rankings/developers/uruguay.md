@@ -1348,7 +1348,7 @@
 | 698 | [Mariano Zunino](https://github.com/marianozunino) <sub>&#64;marianozunino</sub> | **15** | 43 | <sub>Uruguay</sub> |
 | 699 | [Sergio Mathias Curbelo](https://github.com/na7hk3r) <sub>&#64;na7hk3r</sub> | **15** | 43 | <sub>Uruguay</sub> |
 | 700 | [Matias Borba](https://github.com/19Mega) <sub>&#64;19Mega</sub> | **15** | 41 | <sub>Uruguay</sub> |
-| 701 | [Mauro Goyeneche](https://github.com/maurogoyeneche) <sub>&#64;maurogoyeneche</sub> | **15** | 40 | <sub>Uruguay</sub> |
+| 701 | [Mauro Goyeneche](https://github.com/maurogoyeneche) <sub>&#64;maurogoyeneche</sub> | **15** | 41 | <sub>Uruguay</sub> |
 | 702 | [Ezequiel Santiago Sanchez](https://github.com/squiel91) <sub>&#64;squiel91</sub> | **15** | 39 | <sub>Montevideo, Uruguay</sub> |
 | 703 | [Nacho](https://github.com/dottox) <sub>&#64;dottox</sub> | **15** | 38 | <sub>Uruguay</sub> |
 | 704 | [Ignacio Francisco Ramírez Paulino](https://github.com/nacho-pancho) <sub>&#64;nacho-pancho</sub> | **15** | 38 | <sub>Montevideo, Uruguay</sub> |

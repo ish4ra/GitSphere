@@ -96,7 +96,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 674 | <sub>ntu-aris/MMAUD · ★ 307</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 628 | <sub>sitatec/Taluxi-Open-Source · ★ 101</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
-| 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 511 | <sub>alidi-hassani/IMEI-Tracker · ★ 17</sub> |
+| 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 512 | <sub>alidi-hassani/IMEI-Tracker · ★ 17</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 507 | <sub>mkantem/tikzedt · ★ 26</sub> |
 | 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 439 | <sub>turkbull/FutureClient-v3.1 · ★ 38</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 94 | 341 | <sub>silkjs/tedis · ★ 146</sub> |
@@ -288,7 +288,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 4 | 🇵🇪 [Peru](./peru.md) | 🟢 100 | 75k | <sub>hpneo/gmaps · ★ 7.0k</sub> |
 | 5 | 🇺🇾 [Uruguay](./uruguay.md) | 🟢 100 | 71k | <sub>diegomura/react-pdf · ★ 17k</sub> |
 | 6 | 🇨🇱 [Chile](./chile.md) | 🟢 100 | 69k | <sub>chaskiq/chaskiq · ★ 3.6k</sub> |
-| 7 | 🇪🇨 [Ecuador](./ecuador.md) | 🟢 100 | 56k | <sub>eythaann/Seelen-UI · ★ 19k</sub> |
+| 7 | 🇪🇨 [Ecuador](./ecuador.md) | 🟢 100 | 55k | <sub>eythaann/Seelen-UI · ★ 19k</sub> |
 | 8 | 🇵🇾 [Paraguay](./paraguay.md) | 🟡 100 | 32k | <sub>PavelDoGreat/WebGL-Fluid-Simulation · ★ 17k</sub> |
 | 9 | 🇻🇪 [Venezuela](./venezuela.md) | 🟡 100 | 31k | <sub>lusaxweb/vuesax · ★ 5.6k</sub> |
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 100 | 16k | <sub>ospfranco/sol · ★ 3.3k</sub> |

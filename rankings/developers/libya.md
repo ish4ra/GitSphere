@@ -814,7 +814,7 @@
 | 180 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **13** | 22 | <sub>Tripoli, Libya</sub> |
 | 181 | [Abdullah Al-jehani](https://github.com/Abdullah-Jehani) <sub>&#64;Abdullah-Jehani</sub> | **13** | 21 | <sub>Benghazi Libya</sub> |
 | 182 | [Mohammed Almazouzi](https://github.com/MoeAlm) <sub>&#64;MoeAlm</sub> | **13** | 21 | <sub>Libya/Zliten</sub> |
-| 183 | [Omar](https://github.com/omarjson) <sub>&#64;omarjson</sub> | **13** | 16 | <sub>Libya</sub> |
+| 183 | [Omar](https://github.com/omarjson) <sub>&#64;omarjson</sub> | **13** | 15 | <sub>Libya</sub> |
 | 184 | [Abdullah Naseeb](https://github.com/dfangys) <sub>&#64;dfangys</sub> | **13** | 13 | <sub>Libya</sub> |
 | 185 | [kmshiii](https://github.com/kmshiii) <sub>&#64;kmshiii</sub> | **13** | 13 | <sub>Benghazi, Libya</sub> |
 | 186 | [Ahmed Rhuma](https://github.com/ahmedrhuma) <sub>&#64;ahmedrhuma</sub> | **13** | 10 | <sub>Tripoli, Libya</sub> |

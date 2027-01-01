@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/paean-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paean-ai/openpaean"><b>paean-ai/openpaean</b></a><br><sub>Paean Agent CLI</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>

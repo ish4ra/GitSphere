@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/moayedharazeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moayedharazeen/Flutter-Food-App"><b>moayedharazeen/Flutter-Food-App</b></a><br><sub>This is a food app using flutter. This app includes the category, filter food, mark as favorite, etc.</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">18</td>
+<td align="right"><b>95</b></td>
+<td align="right">19</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | JavaScript | 14 | ████████ | 543 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | █████▏ | 408 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
-| Dart | 7 | ████ | 474 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
+| Dart | 7 | ████ | 475 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
 | Kotlin | 7 | ████ | 198 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | Jupyter Notebook | 6 | ███▍ | 310 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
 | PHP | 5 | ██▉ | 303 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |

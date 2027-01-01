@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/darula-hpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darula-hpp/uigen"><b>darula-hpp/uigen</b></a><br><sub>Runtime-rendered UI for web, IoT, and embedded systems. Zero codegen</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">3</td>
+<td align="right"><b>95</b></td>
+<td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>

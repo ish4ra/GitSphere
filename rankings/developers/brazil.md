@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>119,307</b></td>
+<td align="right"><b>119,337</b></td>
 <td align="right">17</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
+<td align="right"><b>11,438</b></td>
+<td align="right">371</td>
+<td><sub>São Paulo - Brazil</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/dsacademybr"><img src="https://avatars.githubusercontent.com/u/18689183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dsacademybr"><b>Data Science Academy</b></a><br><sub>&#64;dsacademybr</sub></td>
 <td align="right"><b>11,438</b></td>
 <td align="right">4</td>
 <td><sub>Brasil</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
-<td align="right"><b>11,437</b></td>
-<td align="right">371</td>
-<td><sub>São Paulo - Brazil</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/oluiscabral"><img src="https://avatars.githubusercontent.com/u/58452540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oluiscabral"><b>oluiscabral</b></a><br><sub>&#64;oluiscabral</sub></td>
-<td align="right"><b>6,483</b></td>
+<td align="right"><b>6,484</b></td>
 <td align="right">41</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/vitor1914"><img src="https://avatars.githubusercontent.com/u/83549174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vitor1914"><b>Israel Garajau</b></a><br><sub>&#64;vitor1914</sub></td>
-<td align="right"><b>2,582</b></td>
+<td align="right"><b>2,584</b></td>
 <td align="right">57</td>
 <td><sub>Brasil, Distrito federal, Brasília</sub></td>
 </tr>
@@ -1200,7 +1200,7 @@
 | 550 | [Judson Santiago](https://github.com/JudsonSS) <sub>&#64;JudsonSS</sub> | **598** | 11 | <sub>Mossoró-RN (Brasil)</sub> |
 | 551 | [Maira Bello](https://github.com/mairatma) <sub>&#64;mairatma</sub> | **596** | 83 | <sub>Recife, Brazil</sub> |
 | 552 | [Diogo Felix](https://github.com/onlurking) <sub>&#64;onlurking</sub> | **595** | 74 | <sub>São Paulo</sub> |
-| 553 | [Julio Della Flora](https://github.com/jcldf) <sub>&#64;jcldf</sub> | **594** | 38 | <sub>Londrina</sub> |
+| 553 | [Julio Della Flora](https://github.com/jcldf) <sub>&#64;jcldf</sub> | **595** | 38 | <sub>Londrina</sub> |
 | 554 | [Alan Nicolas](https://github.com/oalanicolas) <sub>&#64;oalanicolas</sub> | **589** | 41 | <sub>Brazil</sub> |
 | 555 | [Fabio](https://github.com/fgrehm) <sub>&#64;fgrehm</sub> | **588** | 242 | <sub>Brazil</sub> |
 | 556 | [Tiago A. Silva](https://github.com/tiagotas) <sub>&#64;tiagotas</sub> | **587** | 242 | <sub>Jaú (SP)</sub> |
@@ -1677,7 +1677,7 @@
 | Brasília | 13 | ▋ | #181 <a href="https://github.com/rcaneppele">&#64;rcaneppele</a> |
 | São Paulo - SP | 12 | ▌ | #28 <a href="https://github.com/felipeAguiarCode">&#64;felipeAguiarCode</a> |
 | Sao Paulo | 11 | ▌ | #140 <a href="https://github.com/IgorHalfeld">&#64;IgorHalfeld</a> |
-| São Paulo - Brazil | 10 | ▌ | #11 <a href="https://github.com/ErickWendel">&#64;ErickWendel</a> |
+| São Paulo - Brazil | 10 | ▌ | #10 <a href="https://github.com/ErickWendel">&#64;ErickWendel</a> |
 | São José dos Campos | 9 | ▍ | #108 <a href="https://github.com/fmasanori">&#64;fmasanori</a> |
 | Santa Catarina | 8 | ▍ | #2 <a href="https://github.com/rafaballerini">&#64;rafaballerini</a> |
 | São Paulo - Brasil | 7 | ▍ | #55 <a href="https://github.com/diegosouzapw">&#64;diegosouzapw</a> |

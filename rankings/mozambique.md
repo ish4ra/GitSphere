@@ -437,17 +437,17 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/ayancodex503.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayancodex503/QUEEN-NAZUMA-MINI"><b>ayancodex503/QUEEN-NAZUMA-MINI</b></a><br><sub>✨A powerful multifunctional WhatsApp bot with a unique visual style🌟.</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">16</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/GraHms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GraHms/cardinal"><b>GraHms/cardinal</b></a><br><sub>A minimal Go framework for building USSD applications — intuitive SHOW/INPUT routing, auto-formatted menus, session man…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/ayancodex503.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayancodex503/QUEEN-NAZUMA-MINI"><b>ayancodex503/QUEEN-NAZUMA-MINI</b></a><br><sub>✨A powerful multifunctional WhatsApp bot with a unique visual style🌟.</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">16</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -736,7 +736,7 @@
 | TypeScript | 11 | ████████ | 293 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
 | HTML | 11 | ████████ | 208 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
 | Go | 10 | ███████▎ | 227 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
-| JavaScript | 9 | ██████▌ | 196 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
+| JavaScript | 9 | ██████▌ | 197 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
 | Python | 8 | █████▉ | 680 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | No language detected | 8 | █████▉ | 171 | #20 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Java | 8 | █████▉ | 143 | #26 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |

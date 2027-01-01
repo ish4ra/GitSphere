@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/canonical-weth"><b>gnosis/canonical-weth</b></a><br><sub>Canonical WETH package (see https://blog.0xproject.com/canonical-weth-a9aa7d0279dd)</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">82</td>
+<td align="right">81</td>
 <td>JavaScript</td>
 </tr>
 <tr>

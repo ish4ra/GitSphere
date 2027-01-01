@@ -1189,9 +1189,9 @@
 | 539 | [Kevin](https://github.com/kabton14) <sub>&#64;kabton14</sub> | **1** | 35 | <sub>Mandeville, Jamaica</sub> |
 | 540 | [Joshua Thomas](https://github.com/fujishimak) <sub>&#64;fujishimak</sub> | **1** | 34 | <sub>Jamaica</sub> |
 | 541 | [Tafari Beckford](https://github.com/tafari-876) <sub>&#64;tafari-876</sub> | **1** | 34 | <sub>Jamaica</sub> |
-| 542 | [glitterrock-vampire](https://github.com/glitterrock-vampire) <sub>&#64;glitterrock-vampire</sub> | **1** | 30 | <sub>Jamaica</sub> |
-| 543 | [Orlando Blagrove](https://github.com/landocodes) <sub>&#64;landocodes</sub> | **1** | 30 | <sub>Jamaica</sub> |
-| 544 | [Aisha Forrester](https://github.com/AishaForrester) <sub>&#64;AishaForrester</sub> | **1** | 29 | <sub>Jamaica</sub> |
+| 542 | [Orlando Blagrove](https://github.com/landocodes) <sub>&#64;landocodes</sub> | **1** | 30 | <sub>Jamaica</sub> |
+| 543 | [Aisha Forrester](https://github.com/AishaForrester) <sub>&#64;AishaForrester</sub> | **1** | 29 | <sub>Jamaica</sub> |
+| 544 | [glitterrock-vampire](https://github.com/glitterrock-vampire) <sub>&#64;glitterrock-vampire</sub> | **1** | 29 | <sub>Jamaica</sub> |
 | 545 | [BlakeUSD](https://github.com/BlakeUSD) <sub>&#64;BlakeUSD</sub> | **1** | 28 | <sub>Kingston, Jamaica</sub> |
 | 546 | [Javian Anderson](https://github.com/manuel1710) <sub>&#64;manuel1710</sub> | **1** | 28 | <sub>Jamaica</sub> |
 | 547 | [Lemar Gray](https://github.com/lemargray) <sub>&#64;lemargray</sub> | **1** | 27 | <sub>Jamaica</sub> |

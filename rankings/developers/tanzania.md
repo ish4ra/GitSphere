@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/innocentmasuki"><img src="https://avatars.githubusercontent.com/u/40557241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmasuki"><b>Innocent Masuki</b></a><br><sub>&#64;innocentmasuki</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">40</td>
+<td><sub>Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/adamwreuben"><img src="https://avatars.githubusercontent.com/u/41506074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamwreuben"><b>Adam Reuben</b></a><br><sub>&#64;adamwreuben</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">71</td>
 <td><sub>Dar es salaam , Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/innocentmasuki"><img src="https://avatars.githubusercontent.com/u/40557241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentmasuki"><b>Innocent Masuki</b></a><br><sub>&#64;innocentmasuki</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">40</td>
-<td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

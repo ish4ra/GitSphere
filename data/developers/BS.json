@@ -5,7 +5,7 @@
 "country": {"code":"BS","name":"Bahamas","slug":"bahamas"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":420,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":420,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":61,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0NzUwMjM5","login":"lorant-one","name":"Lorant","url":"https://github.com/lorant-one","avatarUrl":"https://avatars.githubusercontent.com/u/34750239?s=80&v=4","followers":128,"publicRepos":3,"location":"Bp","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjgxNjM1ODM5","login":"steveWDamesJr","name":"Steve","url":"https://github.com/steveWDamesJr","avatarUrl":"https://avatars.githubusercontent.com/u/81635839?s=80&v=4","followers":119,"publicRepos":77,"location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -315,7 +315,7 @@
   {"rank":306,"id":"MDQ6VXNlcjgwMjgxNjU0","login":"bvscap","name":null,"url":"https://github.com/bvscap","avatarUrl":"https://avatars.githubusercontent.com/u/80281654?s=80&v=4","followers":0,"publicRepos":2,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":307,"id":"U_kgDOBnIbvA","login":"darkfall-live","name":"Arda Fırat","url":"https://github.com/darkfall-live","avatarUrl":"https://avatars.githubusercontent.com/u/108141500?s=80&v=4","followers":0,"publicRepos":2,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":308,"id":"MDQ6VXNlcjY2MTMzMjky","login":"GALILEOWORLD","name":null,"url":"https://github.com/GALILEOWORLD","avatarUrl":"https://avatars.githubusercontent.com/u/66133292?s=80&v=4","followers":0,"publicRepos":2,"location":"Las Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
-  {"rank":309,"id":"MDQ6VXNlcjgxNDM5MDIy","login":"I-103-66-7","name":null,"url":"https://github.com/I-103-66-7","avatarUrl":"https://avatars.githubusercontent.com/u/81439022?s=80&v=4","followers":0,"publicRepos":2,"location":"Cat Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-29"},
+  {"rank":309,"id":"MDQ6VXNlcjgxNDM5MDIy","login":"I-103-66-7","name":null,"url":"https://github.com/I-103-66-7","avatarUrl":"https://avatars.githubusercontent.com/u/81439022?s=80&v=4","followers":0,"publicRepos":2,"location":"Cat Island","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":310,"id":"MDQ6VXNlcjIxMDMwODc4","login":"illumnious","name":"Shaynelle Alexus Rigby","url":"https://github.com/illumnious","avatarUrl":"https://avatars.githubusercontent.com/u/21030878?s=80&v=4","followers":0,"publicRepos":2,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":311,"id":"MDQ6VXNlcjY2MTg3NjI1","login":"jaylaforbes","name":"Jayla Forbes","url":"https://github.com/jaylaforbes","avatarUrl":"https://avatars.githubusercontent.com/u/66187625?s=80&v=4","followers":0,"publicRepos":2,"location":"Nassau, Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":312,"id":"MDQ6VXNlcjIwMjcxNzUw","login":"Lamontsforbes","name":null,"url":"https://github.com/Lamontsforbes","avatarUrl":"https://avatars.githubusercontent.com/u/20271750?s=80&v=4","followers":0,"publicRepos":2,"location":"Carmichael Road,faith Avenue. Nassau,the bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -428,8 +428,8 @@
   {"rank":419,"id":"U_kgDOC2xNuA","login":"zebraTesterAI","name":"Juan M Zatarain","url":"https://github.com/zebraTesterAI","avatarUrl":"https://avatars.githubusercontent.com/u/191647160?s=80&v=4","followers":0,"publicRepos":0,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":420,"id":"U_kgDODrUs6Q","login":"ZYoung-CBL","name":"Zhivon M Young","url":"https://github.com/ZYoung-CBL","avatarUrl":"https://avatars.githubusercontent.com/u/246754537?s=80&v=4","followers":0,"publicRepos":0,"location":"Nassau, The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "63b90441b03f2cad",
-"updatedAt": "2027-01-01T17:26:14.043Z",
+"contentHash": "ee8ad596760a1afd",
+"updatedAt": "2027-01-01T18:52:57.404Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T17:26:14.043Z"
+"generatedAt": "2027-01-01T18:52:57.404Z"
 }

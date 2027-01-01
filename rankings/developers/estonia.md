@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/rtammekivi"><img src="https://avatars.githubusercontent.com/u/1191779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtammekivi"><b>Rudolf Tammekivi</b></a><br><sub>&#64;rtammekivi</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">22</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/pearu"><img src="https://avatars.githubusercontent.com/u/402156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pearu"><b>Pearu Peterson</b></a><br><sub>&#64;pearu</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">52</td>
 <td><sub>Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/rtammekivi"><img src="https://avatars.githubusercontent.com/u/1191779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rtammekivi"><b>Rudolf Tammekivi</b></a><br><sub>&#64;rtammekivi</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">22</td>
-<td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -850,13 +850,13 @@
 | 216 | [Henri Vasserman](https://github.com/SlyEcho) <sub>&#64;SlyEcho</sub> | **55** | 18 | <sub>Tallinn</sub> |
 | 217 | [fouche](https://github.com/tetrapharmakon) <sub>&#64;tetrapharmakon</sub> | **54** | 103 | <sub>Tallinn, Estonia</sub> |
 | 218 | [Martin Valba](https://github.com/Martinvlba) <sub>&#64;Martinvlba</sub> | **54** | 72 | <sub>Parnu, Estonia</sub> |
-| 219 | [Andrea Laretto](https://github.com/iwilare) <sub>&#64;iwilare</sub> | **54** | 36 | <sub>Tallinn, Estonia</sub> |
-| 220 | [Arash Tabrizian](https://github.com/atabrizian) <sub>&#64;atabrizian</sub> | **54** | 21 | <sub>Tallinn, Estonia</sub> |
-| 221 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **54** | 13 | <sub>Estonia</sub> |
-| 222 | [Gen Vikat](https://github.com/vikatgen) <sub>&#64;vikatgen</sub> | **53** | 99 | <sub>Estonia, Saaremaa</sub> |
-| 223 | [Omar Duarte](https://github.com/omarduarte) <sub>&#64;omarduarte</sub> | **53** | 58 | <sub>Tallinn, Estonia</sub> |
-| 224 | [Jaan Jänesmäe](https://github.com/janesmae) <sub>&#64;janesmae</sub> | **53** | 54 | <sub>Estonia</sub> |
-| 225 | [Ahmet Özışık](https://github.com/aozisik) <sub>&#64;aozisik</sub> | **53** | 47 | <sub>Tallinn, Estonia</sub> |
+| 219 | [Ahmet Özışık](https://github.com/aozisik) <sub>&#64;aozisik</sub> | **54** | 47 | <sub>Tallinn, Estonia</sub> |
+| 220 | [Andrea Laretto](https://github.com/iwilare) <sub>&#64;iwilare</sub> | **54** | 36 | <sub>Tallinn, Estonia</sub> |
+| 221 | [Arash Tabrizian](https://github.com/atabrizian) <sub>&#64;atabrizian</sub> | **54** | 21 | <sub>Tallinn, Estonia</sub> |
+| 222 | [Indrek Juhkam](https://github.com/indrekj) <sub>&#64;indrekj</sub> | **54** | 13 | <sub>Estonia</sub> |
+| 223 | [Gen Vikat](https://github.com/vikatgen) <sub>&#64;vikatgen</sub> | **53** | 99 | <sub>Estonia, Saaremaa</sub> |
+| 224 | [Omar Duarte](https://github.com/omarduarte) <sub>&#64;omarduarte</sub> | **53** | 58 | <sub>Tallinn, Estonia</sub> |
+| 225 | [Jaan Jänesmäe](https://github.com/janesmae) <sub>&#64;janesmae</sub> | **53** | 54 | <sub>Estonia</sub> |
 | 226 | [Harri Siirak](https://github.com/harrisiirak) <sub>&#64;harrisiirak</sub> | **53** | 38 | <sub>Estonia</sub> |
 | 227 | [Kaur Alasoo](https://github.com/kauralasoo) <sub>&#64;kauralasoo</sub> | **53** | 31 | <sub>Tartu, Estonia</sub> |
 | 228 | [Jaan Jahilo](https://github.com/jaanjah) <sub>&#64;jaanjah</sub> | **53** | 26 | <sub>Estonia</sub> |
@@ -1179,7 +1179,7 @@
 | 529 | [Jonas alessi](https://github.com/jonasalessi) <sub>&#64;jonasalessi</sub> | **25** | 53 | <sub>Tallinn</sub> |
 | 530 | [Wael Ramadan](https://github.com/WMRamadan) <sub>&#64;WMRamadan</sub> | **25** | 49 | <sub>Tallinn, Estonia</sub> |
 | 531 | [Bernat Sampera](https://github.com/bernatsampera) <sub>&#64;bernatsampera</sub> | **25** | 47 | <sub>Tallinn, Estonia</sub> |
-| 532 | [Jorma](https://github.com/RedFox20) <sub>&#64;RedFox20</sub> | **25** | 45 | <sub>Tartu, Estonia</sub> |
+| 532 | [Jorma](https://github.com/RedFox20) <sub>&#64;RedFox20</sub> | **25** | 47 | <sub>Tartu, Estonia</sub> |
 | 533 | [Deiwin Sarjas](https://github.com/deiwin) <sub>&#64;deiwin</sub> | **25** | 42 | <sub>Tartu, Estonia</sub> |
 | 534 | [Matheus Passos](https://github.com/profmatheuspassos) <sub>&#64;profmatheuspassos</sub> | **25** | 39 | <sub>Estonia</sub> |
 | 535 | [Adil Abdurrazakli](https://github.com/Abdurrazakli) <sub>&#64;Abdurrazakli</sub> | **25** | 25 | <sub>Tartu, Estonia</sub> |

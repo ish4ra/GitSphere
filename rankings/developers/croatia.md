@@ -1443,12 +1443,12 @@
 | 785 | [Ivan Jeržabek](https://github.com/jerzabek) <sub>&#64;jerzabek</sub> | **14** | 33 | <sub>Croatia</sub> |
 | 786 | [Jakša Bašić](https://github.com/jaksa-b) <sub>&#64;jaksa-b</sub> | **14** | 32 | <sub>Zadar, Croatia</sub> |
 | 787 | [Matija Šantl](https://github.com/msantl) <sub>&#64;msantl</sub> | **14** | 32 | <sub>Croatia</sub> |
-| 788 | [Mislav Petrina](https://github.com/Petrina99) <sub>&#64;Petrina99</sub> | **14** | 28 | <sub>Croatia</sub> |
-| 789 | [Ivan Vlahov](https://github.com/vlahovivan) <sub>&#64;vlahovivan</sub> | **14** | 27 | <sub>Šibenik, Croatia</sub> |
-| 790 | [Oleksandr Ichenskyi](https://github.com/AlexIchenskiy) <sub>&#64;AlexIchenskiy</sub> | **14** | 26 | <sub>Zagreb, Croatia</sub> |
-| 791 | [Dinko Mihovilović](https://github.com/dinkom) <sub>&#64;dinkom</sub> | **14** | 26 | <sub>Zagreb, Croatia</sub> |
-| 792 | [Andro Krezić](https://github.com/akrezic1) <sub>&#64;akrezic1</sub> | **14** | 25 | <sub>Croatia</sub> |
-| 793 | [Melita](https://github.com/melbos) <sub>&#64;melbos</sub> | **14** | 24 | <sub>Croatia</sub> |
+| 788 | [Melita](https://github.com/melbos) <sub>&#64;melbos</sub> | **14** | 28 | <sub>Croatia</sub> |
+| 789 | [Mislav Petrina](https://github.com/Petrina99) <sub>&#64;Petrina99</sub> | **14** | 28 | <sub>Croatia</sub> |
+| 790 | [Ivan Vlahov](https://github.com/vlahovivan) <sub>&#64;vlahovivan</sub> | **14** | 27 | <sub>Šibenik, Croatia</sub> |
+| 791 | [Oleksandr Ichenskyi](https://github.com/AlexIchenskiy) <sub>&#64;AlexIchenskiy</sub> | **14** | 26 | <sub>Zagreb, Croatia</sub> |
+| 792 | [Dinko Mihovilović](https://github.com/dinkom) <sub>&#64;dinkom</sub> | **14** | 26 | <sub>Zagreb, Croatia</sub> |
+| 793 | [Andro Krezić](https://github.com/akrezic1) <sub>&#64;akrezic1</sub> | **14** | 25 | <sub>Croatia</sub> |
 | 794 | [Dario Široki](https://github.com/DarioSiroki) <sub>&#64;DarioSiroki</sub> | **14** | 23 | <sub>Croatia</sub> |
 | 795 | [Marin Bareta](https://github.com/mbareta) <sub>&#64;mbareta</sub> | **14** | 23 | <sub>Split, Croatia</sub> |
 | 796 | [ztodorovic](https://github.com/zorantodorovic) <sub>&#64;zorantodorovic</sub> | **14** | 23 | <sub>Zagreb, Croatia</sub> |

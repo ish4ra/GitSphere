@@ -785,12 +785,12 @@
 | 151 | [Sergio Andrés Díaz Ariza](https://github.com/Daz-Riza-Seriog) <sub>&#64;Daz-Riza-Seriog</sub> | **153** | 28 | <sub>Colombia</sub> |
 | 152 | [Sebastian Valle](https://github.com/Subv) <sub>&#64;Subv</sub> | **152** | 98 | <sub>Barranquilla, Colombia</sub> |
 | 153 | [Santiago Carrillo](https://github.com/sancarbar) <sub>&#64;sancarbar</sub> | **152** | 63 | <sub>Bogota</sub> |
-| 154 | [Andres Hernandez](https://github.com/Gothsec) <sub>&#64;Gothsec</sub> | **152** | 16 | <sub>Colombia</sub> |
-| 155 | [Juan David Garcia Rincon](https://github.com/JuandaGarcia) <sub>&#64;JuandaGarcia</sub> | **151** | 42 | <sub>Cali, Colombia 🇨🇴</sub> |
-| 156 | [Carlos Martinez](https://github.com/carlosmart626) <sub>&#64;carlosmart626</sub> | **151** | 38 | <sub>Bogotá Colombia</sub> |
-| 157 | [Jhon Alexis Ortiz Perlaza](https://github.com/jhonalexisortizperlaza) <sub>&#64;jhonalexisortizperlaza</sub> | **150** | 80 | <sub>Colombia</sub> |
-| 158 | [Carlos Yazid](https://github.com/CarlosYazid) <sub>&#64;CarlosYazid</sub> | **150** | 37 | <sub>Medellín</sub> |
-| 159 | [Sebastian Beltran](https://github.com/bjohansebas) <sub>&#64;bjohansebas</sub> | **149** | 143 | <sub>Colombia</sub> |
+| 154 | [Juan David Garcia Rincon](https://github.com/JuandaGarcia) <sub>&#64;JuandaGarcia</sub> | **151** | 42 | <sub>Cali, Colombia 🇨🇴</sub> |
+| 155 | [Carlos Martinez](https://github.com/carlosmart626) <sub>&#64;carlosmart626</sub> | **151** | 38 | <sub>Bogotá Colombia</sub> |
+| 156 | [Andres Hernandez](https://github.com/Gothsec) <sub>&#64;Gothsec</sub> | **151** | 16 | <sub>Colombia</sub> |
+| 157 | [Sebastian Beltran](https://github.com/bjohansebas) <sub>&#64;bjohansebas</sub> | **150** | 143 | <sub>Colombia</sub> |
+| 158 | [Jhon Alexis Ortiz Perlaza](https://github.com/jhonalexisortizperlaza) <sub>&#64;jhonalexisortizperlaza</sub> | **150** | 80 | <sub>Colombia</sub> |
+| 159 | [Carlos Yazid](https://github.com/CarlosYazid) <sub>&#64;CarlosYazid</sub> | **150** | 37 | <sub>Medellín</sub> |
 | 160 | [Alejandro González D.](https://github.com/AlejoG10) <sub>&#64;AlejoG10</sub> | **149** | 24 | <sub>Colombia</sub> |
 | 161 | [Andrés García](https://github.com/tech-andgar) <sub>&#64;tech-andgar</sub> | **148** | 209 | <sub>Colombia</sub> |
 | 162 | [Daniel Correa](https://github.com/danielgara) <sub>&#64;danielgara</sub> | **148** | 165 | <sub>Medellín, Colombia</sub> |
@@ -803,7 +803,7 @@
 | 169 | [I&#39;am Diego](https://github.com/DevZyxlJs) <sub>&#64;DevZyxlJs</sub> | **146** | 2 | <sub>Colombia</sub> |
 | 170 | [Ana María López Moreno](https://github.com/darkanita) <sub>&#64;darkanita</sub> | **145** | 145 | <sub>Medellin</sub> |
 | 171 | [Angel Sanchez Tenjo](https://github.com/AngelSanchezT) <sub>&#64;AngelSanchezT</sub> | **145** | 51 | <sub>Bogota, Colombia</sub> |
-| 172 | [Sebastian Higuita Castañeda](https://github.com/enspdf) <sub>&#64;enspdf</sub> | **143** | 392 | <sub>Medellín - Colombia</sub> |
+| 172 | [Sebastian Higuita Castañeda](https://github.com/enspdf) <sub>&#64;enspdf</sub> | **144** | 392 | <sub>Medellín - Colombia</sub> |
 | 173 | [Eduard Fernando Martinez Gonzalez](https://github.com/eduard-martinez) <sub>&#64;eduard-martinez</sub> | **143** | 71 | <sub>Cali, Colombia</sub> |
 | 174 | [Victor Manuel Gonzalez Buitrago](https://github.com/Victorgonbu) <sub>&#64;Victorgonbu</sub> | **143** | 60 | <sub>Colombia</sub> |
 | 175 | [Oswaldo Castañeda](https://github.com/OzCastaneda) <sub>&#64;OzCastaneda</sub> | **143** | 14 | <sub>Bogota</sub> |
@@ -999,7 +999,7 @@
 | 357 | [Francisco Quintero](https://github.com/cesc1989) <sub>&#64;cesc1989</sub> | **88** | 27 | <sub>Colombia</sub> |
 | 358 | [Gerson Lázaro](https://github.com/GersonLazaro) <sub>&#64;GersonLazaro</sub> | **88** | 15 | <sub>Bogotá, Colombia</sub> |
 | 359 | [Sebastian Ospina](https://github.com/Ethodeus) <sub>&#64;Ethodeus</sub> | **88** | 14 | <sub>Bogota, Colombia</sub> |
-| 360 | [Juan Marcos Caicedo Mejía](https://github.com/juanmarcosdev) <sub>&#64;juanmarcosdev</sub> | **87** | 86 | <sub>Cali, Colombia</sub> |
+| 360 | [Juan Marcos Caicedo Mejía](https://github.com/juanmarcosdev) <sub>&#64;juanmarcosdev</sub> | **87** | 85 | <sub>Cali, Colombia</sub> |
 | 361 | [Juan M. Reyes G.](https://github.com/seyerman) <sub>&#64;seyerman</sub> | **87** | 57 | <sub>Cali, Colombia</sub> |
 | 362 | [Leonardo Calderon](https://github.com/leocjj) <sub>&#64;leocjj</sub> | **87** | 32 | <sub>Cali, Colombia</sub> |
 | 363 | [Luisa Restrepo](https://github.com/LuisaRestrepo) <sub>&#64;LuisaRestrepo</sub> | **87** | 16 | <sub>Colombia</sub> |
@@ -1680,7 +1680,7 @@
 | Cartagena | 6 | ▌ | #260 <a href="https://github.com/jairoserrano">&#64;jairoserrano</a> |
 | Cali - Colombia | 6 | ▌ | #280 <a href="https://github.com/agzsoftsi">&#64;agzsoftsi</a> |
 | ATL | 5 | ▍ | #79 <a href="https://github.com/gpadak">&#64;gpadak</a> |
-| Bogotá Colombia | 5 | ▍ | #156 <a href="https://github.com/carlosmart626">&#64;carlosmart626</a> |
+| Bogotá Colombia | 5 | ▍ | #155 <a href="https://github.com/carlosmart626">&#64;carlosmart626</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

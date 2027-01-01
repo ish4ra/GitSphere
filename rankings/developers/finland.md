@@ -892,7 +892,7 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Oleksandr (Alex) Sosnovshchenko](https://github.com/alexsosn) <sub>&#64;alexsosn</sub> | **150** | 75 | <sub>Espoo, Finland</sub> |
 | 252 | [Jaakko Lukkari](https://github.com/orktes) <sub>&#64;orktes</sub> | **149** | 61 | <sub>Helsinki, Finland</sub> |
-| 253 | [fogfish](https://github.com/fogfish) <sub>&#64;fogfish</sub> | **148** | 202 | <sub>Finland</sub> |
+| 253 | [fogfish](https://github.com/fogfish) <sub>&#64;fogfish</sub> | **148** | 203 | <sub>Finland</sub> |
 | 254 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **148** | 192 | <sub>Finland</sub> |
 | 255 | [Matsu](https://github.com/Matsuuu) <sub>&#64;Matsuuu</sub> | **147** | 156 | <sub>Finland</sub> |
 | 256 | [Jorge Esteban Quilcate Otoya](https://github.com/jeqo) <sub>&#64;jeqo</sub> | **147** | 144 | <sub>Helsinki, Finland</sub> |
@@ -904,9 +904,9 @@
 | 262 | [Eetu Tuomala](https://github.com/laardee) <sub>&#64;laardee</sub> | **143** | 83 | <sub>Helsinki, Finland</sub> |
 | 263 | [Tomi Paananen](https://github.com/tompaana) <sub>&#64;tompaana</sub> | **143** | 29 | <sub>Tampere, Finland</sub> |
 | 264 | [Kissa](https://github.com/Meckazin) <sub>&#64;Meckazin</sub> | **143** | 7 | <sub>Finland</sub> |
-| 265 | [Houssem MENHOUR](https://github.com/husmen) <sub>&#64;husmen</sub> | **142** | 86 | <sub>Helsinki, Finland</sub> |
-| 266 | [Martin Kankaanranta](https://github.com/norkator) <sub>&#64;norkator</sub> | **142** | 43 | <sub>Finland</sub> |
-| 267 | [Joosua Santasalo](https://github.com/jsa2) <sub>&#64;jsa2</sub> | **142** | 26 | <sub>Finland</sub> |
+| 265 | [Martin Kankaanranta](https://github.com/norkator) <sub>&#64;norkator</sub> | **142** | 43 | <sub>Finland</sub> |
+| 266 | [Joosua Santasalo](https://github.com/jsa2) <sub>&#64;jsa2</sub> | **142** | 26 | <sub>Finland</sub> |
+| 267 | [Houssem MENHOUR](https://github.com/husmen) <sub>&#64;husmen</sub> | **141** | 86 | <sub>Helsinki, Finland</sub> |
 | 268 | [Mike Arvela](https://github.com/mieky) <sub>&#64;mieky</sub> | **141** | 54 | <sub>Tampere, Finland</sub> |
 | 269 | [Thiago Ferreira](https://github.com/ThiagoFerreir4) <sub>&#64;ThiagoFerreir4</sub> | **141** | 39 | <sub>Helsinki, Finland</sub> |
 | 270 | [Dave Whipp](https://github.com/davewhipp) <sub>&#64;davewhipp</sub> | **141** | 22 | <sub>Helsinki, Finland</sub> |

@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/room-404-ev"><img src="https://avatars.githubusercontent.com/u/139459025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/room-404-ev"><b>room-404-ev</b></a><br><sub>&#64;room-404-ev</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">0</td>
 <td><sub>Cotonou, Littoral, Benin</sub></td>
 </tr>

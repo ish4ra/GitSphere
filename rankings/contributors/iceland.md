@@ -975,14 +975,14 @@
 | 139 | [solonthorberg](https://github.com/solonthorberg) <sub>&#64;solonthorberg</sub> | **407** | 302 | 91 | 0 | 11 |
 | 140 | [Magnús Franklín](https://github.com/maggifrank) <sub>&#64;maggifrank</sub> | **405** | 299 | 102 | 0 | 0 |
 | 141 | [ane](https://github.com/anesth3siaaa) <sub>&#64;anesth3siaaa</sub> | **404** | 387 | 9 | 0 | 2 |
-| 142 | [Egill Sölvi Harðarson](https://github.com/jezzi23) <sub>&#64;jezzi23</sub> | **401** | 398 | 0 | 0 | 0 |
-| 143 | [Gísli Hrafn Halldórsson](https://github.com/gislih24) <sub>&#64;gislih24</sub> | **398** | 391 | 0 | 1 | 1 |
-| 144 | [Hongliang Liu](https://github.com/phunterlau) <sub>&#64;phunterlau</sub> | **398** | 352 | 33 | 0 | 0 |
-| 145 | [Kobayashi](https://github.com/kobayashi90) <sub>&#64;kobayashi90</sub> | **397** | 368 | 5 | 0 | 11 |
-| 146 | [Kristjan Broder Lund](https://github.com/MiniGod) <sub>&#64;MiniGod</sub> | **397** | 217 | 161 | 1 | 12 |
-| 147 | [ClankerConstruction](https://github.com/ClankerConstruction) <sub>&#64;ClankerConstruction</sub> | **392** | 385 | 0 | 0 | 0 |
-| 148 | [Lovísa Sól Sigríðardóttir](https://github.com/solstjarna11) <sub>&#64;solstjarna11</sub> | **391** | 316 | 33 | 0 | 35 |
-| 149 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **390** | 366 | 8 | 1 | 2 |
+| 142 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **404** | 379 | 8 | 1 | 3 |
+| 143 | [Egill Sölvi Harðarson](https://github.com/jezzi23) <sub>&#64;jezzi23</sub> | **401** | 398 | 0 | 0 | 0 |
+| 144 | [Gísli Hrafn Halldórsson](https://github.com/gislih24) <sub>&#64;gislih24</sub> | **398** | 391 | 0 | 1 | 1 |
+| 145 | [Hongliang Liu](https://github.com/phunterlau) <sub>&#64;phunterlau</sub> | **398** | 352 | 33 | 0 | 0 |
+| 146 | [Kobayashi](https://github.com/kobayashi90) <sub>&#64;kobayashi90</sub> | **397** | 368 | 5 | 0 | 11 |
+| 147 | [Kristjan Broder Lund](https://github.com/MiniGod) <sub>&#64;MiniGod</sub> | **397** | 217 | 161 | 1 | 12 |
+| 148 | [ClankerConstruction](https://github.com/ClankerConstruction) <sub>&#64;ClankerConstruction</sub> | **392** | 385 | 0 | 0 | 0 |
+| 149 | [Lovísa Sól Sigríðardóttir](https://github.com/solstjarna11) <sub>&#64;solstjarna11</sub> | **391** | 316 | 33 | 0 | 35 |
 | 150 | [Kat Toolan](https://github.com/hellosmallkat) <sub>&#64;hellosmallkat</sub> | **383** | 358 | 0 | 1 | 0 |
 | 151 | [Ylse Anna de Vries](https://github.com/ylseanna) <sub>&#64;ylseanna</sub> | **379** | 324 | 16 | 0 | 39 |
 | 152 | [mitenko](https://github.com/mitenko) <sub>&#64;mitenko</sub> | **375** | 292 | 78 | 0 | 0 |

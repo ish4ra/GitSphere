@@ -743,7 +743,7 @@
 | 109 | [Petar Ćetković](https://github.com/PetarCetkovic) <sub>&#64;PetarCetkovic</sub> | **15** | 17 | <sub>Podgorica, Montenegro</sub> |
 | 110 | [Ivan Obraztsov](https://github.com/i-obraztsov) <sub>&#64;i-obraztsov</sub> | **15** | 11 | <sub>Montenegro</sub> |
 | 111 | [Mustafa SOLAK](https://github.com/mustafaslk) <sub>&#64;mustafaslk</sub> | **15** | 1 | <sub>Montenegro</sub> |
-| 112 | [Newton Winter](https://github.com/winternewt) <sub>&#64;winternewt</sub> | **14** | 52 | <sub>Herceg Novi</sub> |
+| 112 | [Newton Winter](https://github.com/winternewt) <sub>&#64;winternewt</sub> | **14** | 53 | <sub>Herceg Novi</sub> |
 | 113 | [Sergei Nizovtsev](https://github.com/snizovtsev) <sub>&#64;snizovtsev</sub> | **14** | 35 | <sub>Montenegro</sub> |
 | 114 | [vasilieva-sasha](https://github.com/vasilieva-sasha) <sub>&#64;vasilieva-sasha</sub> | **14** | 28 | <sub>Budva</sub> |
 | 115 | [Vladimir Korolev](https://github.com/balodja) <sub>&#64;balodja</sub> | **14** | 20 | <sub>Montenegro</sub> |

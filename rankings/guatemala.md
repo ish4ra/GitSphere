@@ -353,38 +353,38 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/andrsrxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrsrxn/icons"><b>andrsrxn/icons</b></a><br><sub>Duotone icon library with 3,000+ UI icons and 250+ minimal flags. Smooth, RTL-aware, and optimized.</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/Ody"><b>josejuanqm/Ody</b></a><br><sub>Random image generator built with Swift</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">2</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Wilsmac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wilsmac/NatsukiBot"><b>Wilsmac/NatsukiBot</b></a><br><sub>Hasta pronto</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/guicho0601.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guicho0601/laravel-form-ajax-validation"><b>guicho0601/laravel-form-ajax-validation</b></a><br><sub>Make ajax validation with Laravel Requests for forms with bootstrap</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/wuelnerdotexe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wuelnerdotexe/nvim"><b>wuelnerdotexe/nvim</b></a><br><sub>My personal Neovim setup.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">3</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/andrsrxn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrsrxn/icons"><b>andrsrxn/icons</b></a><br><sub>Duotone icon library with 3,000+ UI icons and 250+ minimal flags. Smooth, RTL-aware, and optimized.</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -739,7 +739,7 @@
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 5 | ██▌ | 291 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | Swift | 4 | ██ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
-| TypeScript | 4 | ██ | 844 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
+| TypeScript | 4 | ██ | 846 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | C++ | 4 | ██ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |
 | Shell | 4 | ██ | 134 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Dart | 3 | █▌ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
@@ -755,7 +755,7 @@
 | Go | 1 | ▌ | 95 | #26 <a href="https://github.com/sergioarmgpl/operating-systems-usac-course">sergioarmgpl/operating-systems-usac-cou…</a> |
 | Kotlin | 1 | ▌ | 53 | #40 <a href="https://github.com/Daniel0110000/DeepCodeStudio">Daniel0110000/DeepCodeStudio</a> |
 | Makefile | 1 | ▌ | 48 | #46 <a href="https://github.com/Ardjlon/vendor_PixelLauncher">Ardjlon/vendor&#95;PixelLauncher</a> |
-| Lua | 1 | ▌ | 43 | #51 <a href="https://github.com/wuelnerdotexe/nvim">wuelnerdotexe/nvim</a> |
+| Lua | 1 | ▌ | 43 | #52 <a href="https://github.com/wuelnerdotexe/nvim">wuelnerdotexe/nvim</a> |
 | TeX | 1 | ▌ | 40 | #58 <a href="https://github.com/oschrenk/moderncv-template">oschrenk/moderncv-template</a> |
 | Dockerfile | 1 | ▌ | 39 | #60 <a href="https://github.com/sergioarmgpl/taller-docker">sergioarmgpl/taller-docker</a> |
 | Elixir | 1 | ▌ | 36 | #66 <a href="https://github.com/sagastume/boltx">sagastume/boltx</a> |

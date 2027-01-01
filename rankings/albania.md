@@ -633,44 +633,44 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/kocaqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kocaqi/PetStoreAndClinic"><b>kocaqi/PetStoreAndClinic</b></a><br><sub>Spring Boot + React Software for a Pet Shop and Veterinary</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">6</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><img src="https://github.com/mario-neb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mario-neb/diyflutter"><b>mario-neb/diyflutter</b></a><br><sub>Do It Yourself. A flutter starter app with production-ready architecture that follows DDD. Covers Firebase authenticati…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/js-twitter-bot"><b>redianmarku/js-twitter-bot</b></a><br><sub>A Twitter-Bot that is going to increase your followers.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/CONNXTA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CONNXTA/cloudsip.app"><b>CONNXTA/cloudsip.app</b></a><br><sub>Standalone browser-based WebRTC SIP softphone with multi-line calls, transfer, recording, contacts and call logs.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Korabi123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Korabi123/advanced-auth-guide-2024"><b>Korabi123/advanced-auth-guide-2024</b></a><br><sub>An advanced repo dedicated for authentication built with the most modern web techonologies.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
+<td align="right">92</td>
+<td><img src="https://github.com/kocaqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kocaqi/PetStoreAndClinic"><b>kocaqi/PetStoreAndClinic</b></a><br><sub>Spring Boot + React Software for a Pet Shop and Veterinary</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">6</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">93</td>
 <td><img src="https://github.com/elisvathi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elisvathi/tessera"><b>elisvathi/tessera</b></a></td>
 <td align="right"><b>28</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Zig | 1 | ▌ | 105 | #34 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
 | Common Lisp | 1 | ▌ | 62 | #48 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
 | HCL | 1 | ▌ | 38 | #76 <a href="https://github.com/zeroabsolute/Terraform-AWS-ECS">zeroabsolute/Terraform-AWS-ECS</a> |
-| Dart | 1 | ▌ | 29 | #89 <a href="https://github.com/mario-neb/diyflutter">mario-neb/diyflutter</a> |
+| Dart | 1 | ▌ | 29 | #88 <a href="https://github.com/mario-neb/diyflutter">mario-neb/diyflutter</a> |
 
 </details>
 

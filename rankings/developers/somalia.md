@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/mupashirbare"><img src="https://avatars.githubusercontent.com/u/173057945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mupashirbare"><b>Mubashir-Bashiir</b></a><br><sub>&#64;mupashirbare</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">13</td>
+<td><sub>Mogadisho somalia</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/saluumaa"><img src="https://avatars.githubusercontent.com/u/114566465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saluumaa"><b>Salma Ibrahim</b></a><br><sub>&#64;saluumaa</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">105</td>
 <td><sub>Somalia, Borama</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/mupashirbare"><img src="https://avatars.githubusercontent.com/u/173057945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mupashirbare"><b>Mubashir-Bashiir</b></a><br><sub>&#64;mupashirbare</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">13</td>
-<td><sub>Mogadisho somalia</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1678,7 +1678,7 @@
 | Mogadisho-Somalia | 8 | ▎ | #73 <a href="https://github.com/a4koshin">&#64;a4koshin</a> |
 | Mogdisho | 7 | ▎ | #23 <a href="https://github.com/ENG-CJ">&#64;ENG-CJ</a> |
 | Somalia-Mogadishu | 6 | ▏ | #4 <a href="https://github.com/Sharmasheeno">&#64;Sharmasheeno</a> |
-| Mogadisho somalia | 6 | ▏ | #41 <a href="https://github.com/mupashirbare">&#64;mupashirbare</a> |
+| Mogadisho somalia | 6 | ▏ | #40 <a href="https://github.com/mupashirbare">&#64;mupashirbare</a> |
 | Bosaso | 6 | ▏ | #306 <a href="https://github.com/aisha-eliwad">&#64;aisha-eliwad</a> |
 | Laascaanood | 5 | ▏ | #55 <a href="https://github.com/somcoders">&#64;somcoders</a> |
 

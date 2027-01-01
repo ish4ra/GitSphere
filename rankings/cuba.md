@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/syalia-srl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syalia-srl/aegis"><b>syalia-srl/aegis</b></a><br><sub>The meta-harness that brings real agentic collaboration as a first-class citizen</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>

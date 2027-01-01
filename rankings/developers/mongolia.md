@@ -939,10 +939,10 @@
 | 297 | [uadiya1012-cyber](https://github.com/uadiya1012-cyber) <sub>&#64;uadiya1012-cyber</sub> | **6** | 11 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 298 | [Boldbayar Batbold](https://github.com/Boldbayar) <sub>&#64;Boldbayar</sub> | **6** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 299 | [Osor.Ch](https://github.com/Jugee) <sub>&#64;Jugee</sub> | **6** | 10 | <sub>Ulaanbaatar Mongolia</sub> |
-| 300 | [RARI](https://github.com/Ariubilig) <sub>&#64;Ariubilig</sub> | **6** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 301 | [Bilguun](https://github.com/bmon11) <sub>&#64;bmon11</sub> | **6** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 302 | [Gantulga](https://github.com/extreme0101) <sub>&#64;extreme0101</sub> | **6** | 9 | <sub>Mongolia</sub> |
-| 303 | [Badral](https://github.com/Sezos) <sub>&#64;Sezos</sub> | **6** | 9 | <sub>Ulaanbaatar</sub> |
+| 300 | [Bilguun](https://github.com/bmon11) <sub>&#64;bmon11</sub> | **6** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 301 | [Gantulga](https://github.com/extreme0101) <sub>&#64;extreme0101</sub> | **6** | 9 | <sub>Mongolia</sub> |
+| 302 | [Badral](https://github.com/Sezos) <sub>&#64;Sezos</sub> | **6** | 9 | <sub>Ulaanbaatar</sub> |
+| 303 | [RARI](https://github.com/Ariubilig) <sub>&#64;Ariubilig</sub> | **6** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 304 | [Jamba](https://github.com/jambacx) <sub>&#64;jambacx</sub> | **6** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 305 | [Khosbayar](https://github.com/Khosbayar22) <sub>&#64;Khosbayar22</sub> | **6** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 306 | [Erdemtugs Erdenetogtokh](https://github.com/rdmeerxo) <sub>&#64;rdmeerxo</sub> | **6** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |

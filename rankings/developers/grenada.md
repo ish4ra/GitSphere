@@ -1374,10 +1374,10 @@
 | 724 | [Mario Ruiz Calvo](https://github.com/mrucal) <sub>&#64;mrucal</sub> | **2** | 16 | <sub>Granada</sub> |
 | 725 | [Ignacio Garach](https://github.com/nach00gar) <sub>&#64;nach00gar</sub> | **2** | 16 | <sub>Granada</sub> |
 | 726 | [Pedro Padilla](https://github.com/pedropadilla26) <sub>&#64;pedropadilla26</sub> | **2** | 16 | <sub>Granada</sub> |
-| 727 | [Adrian Contreras](https://github.com/acontrerasgonzalez) <sub>&#64;acontrerasgonzalez</sub> | **2** | 15 | <sub>Granada</sub> |
-| 728 | [jchermoso](https://github.com/jchermoso) <sub>&#64;jchermoso</sub> | **2** | 15 | <sub>Granada</sub> |
-| 729 | [Alberto Mateos](https://github.com/rolimat) <sub>&#64;rolimat</sub> | **2** | 15 | <sub>Granada</sub> |
-| 730 | [David Alcalá](https://github.com/Sauronato) <sub>&#64;Sauronato</sub> | **2** | 15 | <sub>Granada</sub> |
+| 727 | [David Alcalá](https://github.com/Sauronato) <sub>&#64;Sauronato</sub> | **2** | 16 | <sub>Granada</sub> |
+| 728 | [Adrian Contreras](https://github.com/acontrerasgonzalez) <sub>&#64;acontrerasgonzalez</sub> | **2** | 15 | <sub>Granada</sub> |
+| 729 | [jchermoso](https://github.com/jchermoso) <sub>&#64;jchermoso</sub> | **2** | 15 | <sub>Granada</sub> |
+| 730 | [Alberto Mateos](https://github.com/rolimat) <sub>&#64;rolimat</sub> | **2** | 15 | <sub>Granada</sub> |
 | 731 | [Jorge Leon Fernández](https://github.com/jorgeles) <sub>&#64;jorgeles</sub> | **2** | 14 | <sub>Granada</sub> |
 | 732 | [Román Salmerón Gómez](https://github.com/rnoremlas) <sub>&#64;rnoremlas</sub> | **2** | 14 | <sub>Granada</sub> |
 | 733 | [Oussama Ed Dahabi Lakhal](https://github.com/Usama2004) <sub>&#64;Usama2004</sub> | **2** | 14 | <sub>Granada</sub> |

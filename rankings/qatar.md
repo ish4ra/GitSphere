@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Mohamed-Zeghlache.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script"><b>Mohamed-Zeghlache/AD-Assessment-PowerShell-Script</b></a><br><sub>PowerShell scripts that audit Active Directory and produce interactive, offline HTML reports: topology, DCs, accounts,…</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">24</td>
 <td>PowerShell</td>
 </tr>
@@ -746,7 +746,7 @@
 | PHP | 3 | █ | 146 | #51 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 310 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 294 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
-| PowerShell | 1 | ▍ | 114 | #25 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
+| PowerShell | 1 | ▍ | 115 | #25 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
 | Dart | 1 | ▍ | 74 | #41 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |
 | CSS | 1 | ▍ | 65 | #47 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
 | TeX | 1 | ▍ | 64 | #49 <a href="https://github.com/andrewheiss/portable-pandoc-magic">andrewheiss/portable-pandoc-magic</a> |
