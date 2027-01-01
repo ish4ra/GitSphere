@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-rodrigues"><b>Bruno Rodrigues</b></a><br><sub>&#64;b-rodrigues</sub></td>
 <td align="right"><b>473</b></td>
-<td align="right">227</td>
+<td align="right">228</td>
 <td><sub>Luxembourg-City, Luxembourg</sub></td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z</sub></td>
-<td align="right"><b>387</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">11</td>
 <td><sub>Luxembourg</sub></td>
 </tr>

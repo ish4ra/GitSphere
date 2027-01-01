@@ -1622,11 +1622,11 @@
 | 964 | [Mark Virchenko](https://github.com/markvrc) <sub>&#64;markvrc</sub> | **9** | 11 | <sub>Cyprus</sub> |
 | 965 | [Alex Chernov](https://github.com/Alex-Chernv) <sub>&#64;Alex-Chernv</sub> | **9** | 10 | <sub>Cyprus, Limassol</sub> |
 | 966 | [Fedor Iskandarov](https://github.com/feisk) <sub>&#64;feisk</sub> | **9** | 10 | <sub>Limassol, Cyprus</sub> |
-| 967 | [sash](https://github.com/neoformalex) <sub>&#64;neoformalex</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 968 | [Arshia Rahmani](https://github.com/RshiaRahmani) <sub>&#64;RshiaRahmani</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 969 | [Savvas](https://github.com/savvaskoualis) <sub>&#64;savvaskoualis</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 970 | [Wadim Egorov](https://github.com/wdmegrv) <sub>&#64;wdmegrv</sub> | **9** | 9 | <sub>Cyprus</sub> |
-| 971 | [arekosandoru](https://github.com/Arekosandoru) <sub>&#64;Arekosandoru</sub> | **9** | 8 | <sub>Cyprus</sub> |
+| 967 | [arekosandoru](https://github.com/Arekosandoru) <sub>&#64;Arekosandoru</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 968 | [sash](https://github.com/neoformalex) <sub>&#64;neoformalex</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 969 | [Arshia Rahmani](https://github.com/RshiaRahmani) <sub>&#64;RshiaRahmani</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 970 | [Savvas](https://github.com/savvaskoualis) <sub>&#64;savvaskoualis</sub> | **9** | 9 | <sub>Cyprus</sub> |
+| 971 | [Wadim Egorov](https://github.com/wdmegrv) <sub>&#64;wdmegrv</sub> | **9** | 9 | <sub>Cyprus</sub> |
 | 972 | [Thibaud](https://github.com/thibdrv) <sub>&#64;thibdrv</sub> | **9** | 8 | <sub>Cyprus</sub> |
 | 973 | [Nour](https://github.com/sanava-ai) <sub>&#64;sanava-ai</sub> | **9** | 7 | <sub>Polis, Cyprus</sub> |
 | 974 | [Sofya Povarova](https://github.com/SofyaPovarova) <sub>&#64;SofyaPovarova</sub> | **9** | 7 | <sub>Limassol</sub> |

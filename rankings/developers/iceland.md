@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/AmysBakingShow"><img src="https://avatars.githubusercontent.com/u/194652051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmysBakingShow"><b>★ Amy Rose 🩷</b></a><br><sub>&#64;AmysBakingShow</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">4</td>
 <td><sub>Usually at The STH, SMB, PKMN, FNAF, Sprunki, M…</sub></td>
 </tr>

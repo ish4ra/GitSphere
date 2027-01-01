@@ -935,25 +935,25 @@
 | 293 | [Hamid Semitala](https://github.com/hsemix) <sub>&#64;hsemix</sub> | **34** | 197 | <sub>Munyonyo, Kampala, Uganda</sub> |
 | 294 | [code&#95;ZimA](https://github.com/thedarkarchitect) <sub>&#64;thedarkarchitect</sub> | **34** | 123 | <sub>kampala, uganda</sub> |
 | 295 | [Ahairwe Jordan](https://github.com/GP10DevHTS) <sub>&#64;GP10DevHTS</sub> | **34** | 85 | <sub>Kampala Uganda</sub> |
-| 296 | [Lenz Byahurwa](https://github.com/LenzB1987) <sub>&#64;LenzB1987</sub> | **34** | 75 | <sub>Kampala Uganda</sub> |
-| 297 | [David Ebukali](https://github.com/davidebukali) <sub>&#64;davidebukali</sub> | **34** | 47 | <sub>Uganda</sub> |
-| 298 | [Abdulahi1](https://github.com/Abdilahi1) <sub>&#64;Abdilahi1</sub> | **34** | 42 | <sub>Kampala,Uganda</sub> |
-| 299 | [Amwine Liam A.](https://github.com/LiamBolt) <sub>&#64;LiamBolt</sub> | **34** | 33 | <sub>Kampala-Uganda</sub> |
-| 300 | [Gabula John Stephen](https://github.com/Gabula145) <sub>&#64;Gabula145</sub> | **34** | 17 | <sub>Kampala</sub> |
-| 301 | [Uthy Labs](https://github.com/uthylabs) <sub>&#64;uthylabs</sub> | **34** | 6 | <sub>uthuman &amp; co masajja Division,…</sub> |
-| 302 | [AYEBAZIBWE ISHMAEL](https://github.com/ayebaishmo) <sub>&#64;ayebaishmo</sub> | **33** | 183 | <sub>kampala uganda</sub> |
-| 303 | [Kauta Marvin](https://github.com/marvins56) <sub>&#64;marvins56</sub> | **33** | 88 | <sub>Kampala( Uganda)</sub> |
-| 304 | [Frank Atukunda](https://github.com/fatukunda) <sub>&#64;fatukunda</sub> | **33** | 82 | <sub>Kampala, Uganda</sub> |
-| 305 | [Bwambale Benny Wolter](https://github.com/wolterbwambale) <sub>&#64;wolterbwambale</sub> | **33** | 53 | <sub>Kampala-Uganda</sub> |
-| 306 | [Nabasa Amos](https://github.com/AmosQuety) <sub>&#64;AmosQuety</sub> | **33** | 26 | <sub>Uganda</sub> |
-| 307 | [Daniel Mwiine](https://github.com/DannySye) <sub>&#64;DannySye</sub> | **33** | 22 | <sub>Kampala</sub> |
-| 308 | [Samuel Okwalinga](https://github.com/sookwalinga) <sub>&#64;sookwalinga</sub> | **33** | 9 | <sub>Kampala</sub> |
-| 309 | [Ayoo1606](https://github.com/Ayoo1606) <sub>&#64;Ayoo1606</sub> | **33** | 2 | <sub>Uganda</sub> |
-| 310 | [mangoO](https://github.com/mangoO-Microfinance) <sub>&#64;mangoO-Microfinance</sub> | **33** | 1 | <sub>Luweero, Uganda</sub> |
-| 311 | [Egesa Michael](https://github.com/egesamichael) <sub>&#64;egesamichael</sub> | **32** | 122 | <sub>Kampala</sub> |
-| 312 | [Abeinemukama Vicent](https://github.com/Abeinevincent) <sub>&#64;Abeinevincent</sub> | **32** | 118 | <sub>Mbarara - Uganda</sub> |
-| 313 | [Dawa Edina Hillary](https://github.com/dawaedina27) <sub>&#64;dawaedina27</sub> | **32** | 86 | <sub>Arua, Uganda</sub> |
-| 314 | [Nakajugo Edna](https://github.com/3Nakajugo) <sub>&#64;3Nakajugo</sub> | **32** | 78 | <sub>Uganda</sub> |
+| 296 | [David Ebukali](https://github.com/davidebukali) <sub>&#64;davidebukali</sub> | **34** | 47 | <sub>Uganda</sub> |
+| 297 | [Abdulahi1](https://github.com/Abdilahi1) <sub>&#64;Abdilahi1</sub> | **34** | 42 | <sub>Kampala,Uganda</sub> |
+| 298 | [Amwine Liam A.](https://github.com/LiamBolt) <sub>&#64;LiamBolt</sub> | **34** | 33 | <sub>Kampala-Uganda</sub> |
+| 299 | [Gabula John Stephen](https://github.com/Gabula145) <sub>&#64;Gabula145</sub> | **34** | 17 | <sub>Kampala</sub> |
+| 300 | [Uthy Labs](https://github.com/uthylabs) <sub>&#64;uthylabs</sub> | **34** | 6 | <sub>uthuman &amp; co masajja Division,…</sub> |
+| 301 | [AYEBAZIBWE ISHMAEL](https://github.com/ayebaishmo) <sub>&#64;ayebaishmo</sub> | **33** | 183 | <sub>kampala uganda</sub> |
+| 302 | [Kauta Marvin](https://github.com/marvins56) <sub>&#64;marvins56</sub> | **33** | 88 | <sub>Kampala( Uganda)</sub> |
+| 303 | [Frank Atukunda](https://github.com/fatukunda) <sub>&#64;fatukunda</sub> | **33** | 82 | <sub>Kampala, Uganda</sub> |
+| 304 | [Bwambale Benny Wolter](https://github.com/wolterbwambale) <sub>&#64;wolterbwambale</sub> | **33** | 53 | <sub>Kampala-Uganda</sub> |
+| 305 | [Nabasa Amos](https://github.com/AmosQuety) <sub>&#64;AmosQuety</sub> | **33** | 26 | <sub>Uganda</sub> |
+| 306 | [Daniel Mwiine](https://github.com/DannySye) <sub>&#64;DannySye</sub> | **33** | 22 | <sub>Kampala</sub> |
+| 307 | [Samuel Okwalinga](https://github.com/sookwalinga) <sub>&#64;sookwalinga</sub> | **33** | 9 | <sub>Kampala</sub> |
+| 308 | [Ayoo1606](https://github.com/Ayoo1606) <sub>&#64;Ayoo1606</sub> | **33** | 2 | <sub>Uganda</sub> |
+| 309 | [mangoO](https://github.com/mangoO-Microfinance) <sub>&#64;mangoO-Microfinance</sub> | **33** | 1 | <sub>Luweero, Uganda</sub> |
+| 310 | [Egesa Michael](https://github.com/egesamichael) <sub>&#64;egesamichael</sub> | **32** | 122 | <sub>Kampala</sub> |
+| 311 | [Abeinemukama Vicent](https://github.com/Abeinevincent) <sub>&#64;Abeinevincent</sub> | **32** | 118 | <sub>Mbarara - Uganda</sub> |
+| 312 | [Dawa Edina Hillary](https://github.com/dawaedina27) <sub>&#64;dawaedina27</sub> | **32** | 86 | <sub>Arua, Uganda</sub> |
+| 313 | [Nakajugo Edna](https://github.com/3Nakajugo) <sub>&#64;3Nakajugo</sub> | **32** | 78 | <sub>Uganda</sub> |
+| 314 | [Lenz Byahurwa](https://github.com/LenzB1987) <sub>&#64;LenzB1987</sub> | **32** | 75 | <sub>Kampala Uganda</sub> |
 | 315 | [Komoire Ashiraf](https://github.com/komoireashiraf) <sub>&#64;komoireashiraf</sub> | **32** | 73 | <sub>Kampala, Uganda</sub> |
 | 316 | [Ishimwe JOSEPH WazaCode](https://github.com/ishimwepati) <sub>&#64;ishimwepati</sub> | **32** | 65 | <sub>Kampala, Uganda</sub> |
 | 317 | [Kibirige John](https://github.com/John-Kibirige) <sub>&#64;John-Kibirige</sub> | **32** | 57 | <sub>Kampala Uganda</sub> |

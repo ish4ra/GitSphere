@@ -988,16 +988,16 @@
 | 346 | [Kuenzang Namgyel](https://github.com/kuenzang24) <sub>&#64;kuenzang24</sub> | **0** | 10 | <sub>Thimphu, Bhutan</sub> |
 | 347 | [Parjeet Mongar](https://github.com/Phoenix-076) <sub>&#64;Phoenix-076</sub> | **0** | 10 | <sub>Thimphu</sub> |
 | 348 | [Srijana pulami](https://github.com/Pulami07) <sub>&#64;Pulami07</sub> | **0** | 10 | <sub>Bhutan</sub> |
-| 349 | [TSHERING DEKI](https://github.com/tshering9443) <sub>&#64;tshering9443</sub> | **0** | 10 | <sub>MONGAR</sub> |
-| 350 | [Tsheten Tenzin](https://github.com/Tsheten-Tenzin) <sub>&#64;Tsheten-Tenzin</sub> | **0** | 10 | <sub>Bhutan</sub> |
-| 351 | [Ugyen Chophel](https://github.com/ugyen-chophel) <sub>&#64;ugyen-chophel</sub> | **0** | 10 | <sub>Bhutan</sub> |
-| 352 | [Ugyen Tshering](https://github.com/UgyenTshering123) <sub>&#64;UgyenTshering123</sub> | **0** | 10 | <sub>MONGAR</sub> |
-| 353 | [Yugel Tshering](https://github.com/YTR-Vampire) <sub>&#64;YTR-Vampire</sub> | **0** | 10 | <sub>Thimphu</sub> |
-| 354 | [Sonam Cheda](https://github.com/12190076) <sub>&#64;12190076</sub> | **0** | 9 | <sub>Gyelposhing,Mongar</sub> |
-| 355 | [Karma Phuntsho](https://github.com/karmaPhuntsho1) <sub>&#64;karmaPhuntsho1</sub> | **0** | 9 | <sub>Bhutan</sub> |
-| 356 | [palden](https://github.com/PaldenDuckpa) <sub>&#64;PaldenDuckpa</sub> | **0** | 9 | <sub>Thimphu Bhutan</sub> |
-| 357 | [Rajni Chhetri](https://github.com/Rajni-c) <sub>&#64;Rajni-c</sub> | **0** | 9 | <sub>Bhutan</sub> |
-| 358 | [SOLOIST](https://github.com/rjr12-blip) <sub>&#64;rjr12-blip</sub> | **0** | 9 | <sub>Bhutan🇧🇹</sub> |
+| 349 | [SOLOIST](https://github.com/rjr12-blip) <sub>&#64;rjr12-blip</sub> | **0** | 10 | <sub>Bhutan🇧🇹</sub> |
+| 350 | [TSHERING DEKI](https://github.com/tshering9443) <sub>&#64;tshering9443</sub> | **0** | 10 | <sub>MONGAR</sub> |
+| 351 | [Tsheten Tenzin](https://github.com/Tsheten-Tenzin) <sub>&#64;Tsheten-Tenzin</sub> | **0** | 10 | <sub>Bhutan</sub> |
+| 352 | [Ugyen Chophel](https://github.com/ugyen-chophel) <sub>&#64;ugyen-chophel</sub> | **0** | 10 | <sub>Bhutan</sub> |
+| 353 | [Ugyen Tshering](https://github.com/UgyenTshering123) <sub>&#64;UgyenTshering123</sub> | **0** | 10 | <sub>MONGAR</sub> |
+| 354 | [Yugel Tshering](https://github.com/YTR-Vampire) <sub>&#64;YTR-Vampire</sub> | **0** | 10 | <sub>Thimphu</sub> |
+| 355 | [Sonam Cheda](https://github.com/12190076) <sub>&#64;12190076</sub> | **0** | 9 | <sub>Gyelposhing,Mongar</sub> |
+| 356 | [Karma Phuntsho](https://github.com/karmaPhuntsho1) <sub>&#64;karmaPhuntsho1</sub> | **0** | 9 | <sub>Bhutan</sub> |
+| 357 | [palden](https://github.com/PaldenDuckpa) <sub>&#64;PaldenDuckpa</sub> | **0** | 9 | <sub>Thimphu Bhutan</sub> |
+| 358 | [Rajni Chhetri](https://github.com/Rajni-c) <sub>&#64;Rajni-c</sub> | **0** | 9 | <sub>Bhutan</sub> |
 | 359 | [Tshering Yangden](https://github.com/yangdey7) <sub>&#64;yangdey7</sub> | **0** | 9 | <sub>Thimphu, Bhutan</sub> |
 | 360 | [Ashish Rai](https://github.com/AshishRai-0197) <sub>&#64;AshishRai-0197</sub> | **0** | 8 | <sub>Thimphu</sub> |
 | 361 | [Chokila](https://github.com/chokila) <sub>&#64;chokila</sub> | **0** | 8 | <sub>Thimphu</sub> |

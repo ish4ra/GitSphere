@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/kosalgeek"><img src="https://avatars.githubusercontent.com/u/14054607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kosalgeek"><b>KosalGeek</b></a><br><sub>&#64;kosalgeek</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">21</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Kampotboy"><img src="https://avatars.githubusercontent.com/u/111836496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kampotboy"><b>Sothach Ly</b></a><br><sub>&#64;Kampotboy</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>390</b></td>
 <td align="right">1</td>
 <td><sub>Kampot, Cambodia</sub></td>
 </tr>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,405 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,403 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 107 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

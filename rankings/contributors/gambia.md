@@ -422,6 +422,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/Ous39"><img src="https://avatars.githubusercontent.com/u/64721276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ous39"><b>Ousman Jallow</b></a><br><sub>&#64;Ous39 · 1 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">51</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/Konteh"><img src="https://avatars.githubusercontent.com/u/60412669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Konteh"><b>konteh.gm</b></a><br><sub>&#64;Konteh · 2 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">67</td>
@@ -430,20 +439,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/fiture99"><img src="https://avatars.githubusercontent.com/u/50606948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiture99"><b>Lamin Jawneh</b></a><br><sub>&#64;fiture99 · 1 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">65</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/Ous39"><img src="https://avatars.githubusercontent.com/u/64721276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ous39"><b>Ousman Jallow</b></a><br><sub>&#64;Ous39 · 1 followers</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">51</td>
-<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

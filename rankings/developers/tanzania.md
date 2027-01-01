@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/tarxemo"><img src="https://avatars.githubusercontent.com/u/183597077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarxemo"><b>TarXemo</b></a><br><sub>&#64;tarxemo</sub></td>
-<td align="right"><b>459</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">134</td>
 <td><sub>Dodoma-Tanzania</sub></td>
 </tr>
@@ -1052,7 +1052,7 @@
 | 410 | [Filbert Daniel](https://github.com/FilbertKimasa) <sub>&#64;FilbertKimasa</sub> | **21** | 59 | <sub>Tanzania</sub> |
 | 411 | [Alan G Enock](https://github.com/Allan-Davincs) <sub>&#64;Allan-Davincs</sub> | **21** | 58 | <sub>TANZANIA</sub> |
 | 412 | [Zubery Pima](https://github.com/zuberypima) <sub>&#64;zuberypima</sub> | **21** | 56 | <sub>Dar es salaam-Tanzania</sub> |
-| 413 | [Gerald Ephraim Mwalwiba](https://github.com/thisissifumwike) <sub>&#64;thisissifumwike</sub> | **21** | 49 | <sub>Dar es salaam, Tanzania</sub> |
+| 413 | [Gerald Ephraim Mwalwiba](https://github.com/thisissifumwike) <sub>&#64;thisissifumwike</sub> | **21** | 50 | <sub>Dar es salaam, Tanzania</sub> |
 | 414 | [Jerry Lusato](https://github.com/jerrylusato) <sub>&#64;jerrylusato</sub> | **21** | 40 | <sub>Dar es salaam, Tanzania</sub> |
 | 415 | [Innocent Zenda](https://github.com/ZendaInnocent) <sub>&#64;ZendaInnocent</sub> | **21** | 40 | <sub>Katavi , Tanzania</sub> |
 | 416 | [&#64;Sirily](https://github.com/Sirily23) <sub>&#64;Sirily23</sub> | **21** | 34 | <sub>Dar es Salaam</sub> |
@@ -1198,7 +1198,7 @@
 | 548 | [Reuben Wedson](https://github.com/reubenwedson) <sub>&#64;reubenwedson</sub> | **16** | 59 | <sub>Tanzania</sub> |
 | 549 | [nicholauszoom](https://github.com/Nicholauszoom) <sub>&#64;Nicholauszoom</sub> | **16** | 58 | <sub>D, Tanzania</sub> |
 | 550 | [Lawrance Massanja](https://github.com/LarryMatrix) <sub>&#64;LarryMatrix</sub> | **16** | 54 | <sub>Dodoma, Tanzania</sub> |
-| 551 | [Mkindi Hasani Yahaya](https://github.com/AfroDemo) <sub>&#64;AfroDemo</sub> | **16** | 46 | <sub>Mbeya, Tanzania</sub> |
+| 551 | [Mkindi Hasani Yahaya](https://github.com/AfroDemo) <sub>&#64;AfroDemo</sub> | **16** | 47 | <sub>Mbeya, Tanzania</sub> |
 | 552 | [Sanga Manuel](https://github.com/Angeloem) <sub>&#64;Angeloem</sub> | **16** | 43 | <sub>Tanzania</sub> |
 | 553 | [Matthias Bethke](https://github.com/mbethke) <sub>&#64;mbethke</sub> | **16** | 36 | <sub>Dar es Salaam</sub> |
 | 554 | [BonusNone](https://github.com/TheSimonSays) <sub>&#64;TheSimonSays</sub> | **16** | 28 | <sub>Tanzania</sub> |

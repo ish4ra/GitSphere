@@ -1114,8 +1114,8 @@
 | 270 | [Shawon Ashraf](https://github.com/shawonashraf) <sub>&#64;shawonashraf</sub> | **1,377** | 1,244 | 50 | 0 | 12 |
 | 271 | [Wesley de Groot](https://github.com/0xWDG) <sub>&#64;0xWDG</sub> | **1,374** | 1,317 | 9 | 6 | 27 |
 | 272 | [Bob van de Vijver](https://github.com/bobvandevijver) <sub>&#64;bobvandevijver</sub> | **1,364** | 1,167 | 64 | 89 | 31 |
-| 273 | [Ramon Smits](https://github.com/ramonsmits) <sub>&#64;ramonsmits</sub> | **1,360** | 713 | 252 | 341 | 35 |
-| 274 | [Klaas van Schelven](https://github.com/vanschelven) <sub>&#64;vanschelven</sub> | **1,359** | 1,143 | 158 | 0 | 49 |
+| 273 | [Klaas van Schelven](https://github.com/vanschelven) <sub>&#64;vanschelven</sub> | **1,359** | 1,143 | 158 | 0 | 49 |
+| 274 | [Ramon Smits](https://github.com/ramonsmits) <sub>&#64;ramonsmits</sub> | **1,359** | 713 | 255 | 340 | 34 |
 | 275 | [Alessandro Vermeulen](https://github.com/spockz) <sub>&#64;spockz</sub> | **1,351** | 1,311 | 14 | 6 | 4 |
 | 276 | [Fedor Baart](https://github.com/SiggyF) <sub>&#64;SiggyF</sub> | **1,341** | 958 | 212 | 26 | 132 |
 | 277 | [Amrith](https://github.com/htirma) <sub>&#64;htirma</sub> | **1,340** | 1,308 | 7 | 0 | 21 |
@@ -1801,9 +1801,9 @@
 | 941 | [Renyi Yang](https://github.com/yryMax) <sub>&#64;yryMax</sub> | **108** | 90 | 5 | 0 | 1 |
 | 942 | [Mark Wubben](https://github.com/novemberborn) <sub>&#64;novemberborn</sub> | **108** | 48 | 31 | 18 | 2 |
 | 943 | [StricklandF](https://github.com/StricklandF) <sub>&#64;StricklandF</sub> | **108** | 35 | 0 | 0 | 0 |
-| 944 | [Dennis van der Pool](https://github.com/dennisvanderpool) <sub>&#64;dennisvanderpool</sub> | **108** | 1 | 1 | 1 | 17 |
-| 945 | [wowtqt](https://github.com/wowtqt) <sub>&#64;wowtqt</sub> | **108** | 0 | 10 | 0 | 0 |
-| 946 | [Yen-Chia Hsu](https://github.com/yenchiah) <sub>&#64;yenchiah</sub> | **107** | 101 | 3 | 0 | 0 |
+| 944 | [wowtqt](https://github.com/wowtqt) <sub>&#64;wowtqt</sub> | **108** | 0 | 10 | 0 | 0 |
+| 945 | [Yen-Chia Hsu](https://github.com/yenchiah) <sub>&#64;yenchiah</sub> | **107** | 101 | 3 | 0 | 0 |
+| 946 | [Dennis van der Pool](https://github.com/dennisvanderpool) <sub>&#64;dennisvanderpool</sub> | **107** | 1 | 1 | 1 | 17 |
 | 947 | [Arend van Waart](https://github.com/arendvw) <sub>&#64;arendvw</sub> | **106** | 75 | 19 | 0 | 2 |
 | 948 | [AI Vision Official](https://github.com/AI-Vision-Official) <sub>&#64;AI-Vision-Official</sub> | **106** | 71 | 1 | 0 | 0 |
 | 949 | [Veselin Penev](https://github.com/vesellov) <sub>&#64;vesellov</sub> | **106** | 61 | 35 | 0 | 0 |
@@ -1823,17 +1823,17 @@
 | 963 | [Carlos Montemuiño](https://github.com/cmontemuino) <sub>&#64;cmontemuino</sub> | **101** | 38 | 32 | 3 | 18 |
 | 964 | [None](https://github.com/nathweetwel-star) <sub>&#64;nathweetwel-star</sub> | **101** | 0 | 0 | 4 | 2 |
 | 965 | [Arnab Kumar Shil](https://github.com/ruddra) <sub>&#64;ruddra</sub> | **100** | 97 | 0 | 0 | 0 |
-| 966 | [Robert Klep](https://github.com/robertklep) <sub>&#64;robertklep</sub> | **100** | 88 | 1 | 1 | 7 |
-| 967 | [Daan Heikens](https://github.com/daanheikens) <sub>&#64;daanheikens</sub> | **100** | 0 | 0 | 0 | 0 |
-| 968 | [Eivind Fonn](https://github.com/TheBB) <sub>&#64;TheBB</sub> | **99** | 85 | 10 | 1 | 2 |
-| 969 | [Joël Grimberg](https://github.com/joelgrimberg) <sub>&#64;joelgrimberg</sub> | **99** | 85 | 1 | 0 | 1 |
-| 970 | [Henrique Vicente](https://github.com/henvic) <sub>&#64;henvic</sub> | **98** | 82 | 7 | 0 | 3 |
-| 971 | [Thijs Smudde](https://github.com/thijssmudde) <sub>&#64;thijssmudde</sub> | **98** | 81 | 7 | 0 | 1 |
-| 972 | [Hidde-Jan Jongsma](https://github.com/hidde-jan) <sub>&#64;hidde-jan</sub> | **98** | 59 | 21 | 1 | 11 |
-| 973 | [Georgi Valkov](https://github.com/gvalkov) <sub>&#64;gvalkov</sub> | **97** | 91 | 2 | 0 | 1 |
-| 974 | [Aditya Kushwaha](https://github.com/kaditya97) <sub>&#64;kaditya97</sub> | **97** | 90 | 0 | 0 | 0 |
-| 975 | [Grigorii Entin](https://github.com/grigorye) <sub>&#64;grigorye</sub> | **97** | 88 | 2 | 0 | 3 |
-| 976 | [loek](https://github.com/lonkaars) <sub>&#64;lonkaars</sub> | **97** | 86 | 5 | 0 | 0 |
+| 966 | [Daan Heikens](https://github.com/daanheikens) <sub>&#64;daanheikens</sub> | **100** | 0 | 0 | 0 | 0 |
+| 967 | [Eivind Fonn](https://github.com/TheBB) <sub>&#64;TheBB</sub> | **99** | 85 | 10 | 1 | 2 |
+| 968 | [Joël Grimberg](https://github.com/joelgrimberg) <sub>&#64;joelgrimberg</sub> | **99** | 85 | 1 | 0 | 1 |
+| 969 | [Henrique Vicente](https://github.com/henvic) <sub>&#64;henvic</sub> | **98** | 82 | 7 | 0 | 3 |
+| 970 | [Thijs Smudde](https://github.com/thijssmudde) <sub>&#64;thijssmudde</sub> | **98** | 81 | 7 | 0 | 1 |
+| 971 | [Hidde-Jan Jongsma](https://github.com/hidde-jan) <sub>&#64;hidde-jan</sub> | **98** | 59 | 21 | 1 | 11 |
+| 972 | [Georgi Valkov](https://github.com/gvalkov) <sub>&#64;gvalkov</sub> | **97** | 91 | 2 | 0 | 1 |
+| 973 | [Aditya Kushwaha](https://github.com/kaditya97) <sub>&#64;kaditya97</sub> | **97** | 90 | 0 | 0 | 0 |
+| 974 | [Grigorii Entin](https://github.com/grigorye) <sub>&#64;grigorye</sub> | **97** | 88 | 2 | 0 | 3 |
+| 975 | [loek](https://github.com/lonkaars) <sub>&#64;lonkaars</sub> | **97** | 86 | 5 | 0 | 0 |
+| 976 | [Robert Klep](https://github.com/robertklep) <sub>&#64;robertklep</sub> | **97** | 85 | 1 | 1 | 7 |
 | 977 | [David van Munster](https://github.com/dmun) <sub>&#64;dmun</sub> | **97** | 56 | 7 | 0 | 6 |
 | 978 | [kamalexandre](https://github.com/kamalexandre) <sub>&#64;kamalexandre</sub> | **97** | 0 | 1 | 0 | 0 |
 | 979 | [Yusuf Aji Wibowo](https://github.com/yusufaw) <sub>&#64;yusufaw</sub> | **96** | 91 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,374 of 2,498 discovered developers (1,124 awaiting measurement).
+- **Measured:** 1,374 of 2,497 discovered developers (1,123 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 155 in round 1.

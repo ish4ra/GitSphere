@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maria-rcks"><b>maria</b></a><br><sub>&#64;maria-rcks</sub></td>
-<td align="right"><b>979</b></td>
+<td align="right"><b>978</b></td>
 <td align="right">52</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ClaudiaRojasSoto"><img src="https://avatars.githubusercontent.com/u/97201255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ClaudiaRojasSoto"><b>Claudia P. R. Soto</b></a><br><sub>&#64;ClaudiaRojasSoto</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>498</b></td>
 <td align="right">104</td>
 <td><sub>Copiapó, Atacama. Chile</sub></td>
 </tr>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/agucova"><img src="https://avatars.githubusercontent.com/u/4694408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agucova"><b>Agustín Covarrubias</b></a><br><sub>&#64;agucova</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">158</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Axel-DaMage"><img src="https://avatars.githubusercontent.com/u/178504369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Axel-DaMage"><b>inop1a</b></a><br><sub>&#64;Axel-DaMage</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">34</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -892,14 +892,14 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Barbarita Andrea Lara Martínez](https://github.com/barbaritalaram) <sub>&#64;barbaritalaram</sub> | **78** | 27 | <sub>Viña del Mar, Chile</sub> |
 | 252 | [Brian Habib](https://github.com/BrianHey) <sub>&#64;BrianHey</sub> | **77** | 100 | <sub>Santiago, Chile</sub> |
-| 253 | [Giovanni Molina](https://github.com/Giovasdf) <sub>&#64;Giovasdf</sub> | **77** | 55 | <sub>Santiago, Chile</sub> |
-| 254 | [Alejandro Heredia](https://github.com/AleIHC) <sub>&#64;AleIHC</sub> | **77** | 19 | <sub>Santiago de Chile</sub> |
-| 255 | [Daniel Campos](https://github.com/dacamposk) <sub>&#64;dacamposk</sub> | **77** | 6 | <sub>Chile</sub> |
-| 256 | [Jose Germán Martínez](https://github.com/JoseGermanx) <sub>&#64;JoseGermanx</sub> | **76** | 201 | <sub>Chile</sub> |
-| 257 | [David Quezada](https://github.com/DvdQzd) <sub>&#64;DvdQzd</sub> | **76** | 80 | <sub>Valparaíso, Chile.</sub> |
-| 258 | [Nebil Kawas](https://github.com/nebil) <sub>&#64;nebil</sub> | **76** | 12 | <sub>Santiago, Chile</sub> |
-| 259 | [Marco A. Hernández Riquelme](https://github.com/MarcoHRIACC) <sub>&#64;MarcoHRIACC</sub> | **76** | 4 | <sub>Caldera, Atacama, Chile</sub> |
-| 260 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **75** | 55 | <sub>Chile</sub> |
+| 253 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **77** | 55 | <sub>Chile</sub> |
+| 254 | [Giovanni Molina](https://github.com/Giovasdf) <sub>&#64;Giovasdf</sub> | **77** | 55 | <sub>Santiago, Chile</sub> |
+| 255 | [Alejandro Heredia](https://github.com/AleIHC) <sub>&#64;AleIHC</sub> | **77** | 19 | <sub>Santiago de Chile</sub> |
+| 256 | [Daniel Campos](https://github.com/dacamposk) <sub>&#64;dacamposk</sub> | **77** | 6 | <sub>Chile</sub> |
+| 257 | [Jose Germán Martínez](https://github.com/JoseGermanx) <sub>&#64;JoseGermanx</sub> | **76** | 201 | <sub>Chile</sub> |
+| 258 | [David Quezada](https://github.com/DvdQzd) <sub>&#64;DvdQzd</sub> | **76** | 80 | <sub>Valparaíso, Chile.</sub> |
+| 259 | [Nebil Kawas](https://github.com/nebil) <sub>&#64;nebil</sub> | **76** | 12 | <sub>Santiago, Chile</sub> |
+| 260 | [Marco A. Hernández Riquelme](https://github.com/MarcoHRIACC) <sub>&#64;MarcoHRIACC</sub> | **76** | 4 | <sub>Caldera, Atacama, Chile</sub> |
 | 261 | [Alejandra Díaz](https://github.com/diazalejandra) <sub>&#64;diazalejandra</sub> | **75** | 39 | <sub>Santiago, Chile</sub> |
 | 262 | [Vicente Matus](https://github.com/vicentematus) <sub>&#64;vicentematus</sub> | **75** | 32 | <sub>Santiago, Chile</sub> |
 | 263 | [Andrés Gottlieb](https://github.com/andresgottlieb) <sub>&#64;andresgottlieb</sub> | **75** | 23 | <sub>Santiago, Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

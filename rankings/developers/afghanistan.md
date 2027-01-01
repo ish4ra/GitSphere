@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/UstadYasin"><img src="https://avatars.githubusercontent.com/u/195287241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UstadYasin"><b>Muhammad Yasin Jamal</b></a><br><sub>&#64;UstadYasin</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">18</td>
 <td><sub>Kabul</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanaTameem"><b>Sana Tameem</b></a><br><sub>&#64;SanaTameem</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">58</td>
 <td><sub>Kabul-Afghanistan</sub></td>
 </tr>

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bep"><img src="https://avatars.githubusercontent.com/u/394382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bep"><b>Bjørn Erik Pedersen</b></a><br><sub>&#64;bep</sub></td>
-<td align="right"><b>2,542</b></td>
+<td align="right"><b>2,543</b></td>
 <td align="right">368</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -570,16 +570,16 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/jurchiks33"><img src="https://avatars.githubusercontent.com/u/111147249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurchiks33"><b>Juris Slisans</b></a><br><sub>&#64;jurchiks33</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">58</td>
+<td><a href="https://github.com/andersevenrud"><img src="https://avatars.githubusercontent.com/u/161548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andersevenrud"><b>Anders Evenrud</b></a><br><sub>&#64;andersevenrud</sub></td>
+<td align="right"><b>405</b></td>
+<td align="right">128</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/andersevenrud"><img src="https://avatars.githubusercontent.com/u/161548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andersevenrud"><b>Anders Evenrud</b></a><br><sub>&#64;andersevenrud</sub></td>
-<td align="right"><b>405</b></td>
-<td align="right">128</td>
+<td><a href="https://github.com/jurchiks33"><img src="https://avatars.githubusercontent.com/u/111147249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurchiks33"><b>Juris Slisans</b></a><br><sub>&#64;jurchiks33</sub></td>
+<td align="right"><b>404</b></td>
+<td align="right">58</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>

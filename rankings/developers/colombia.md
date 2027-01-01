@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/KillerZeus666"><img src="https://avatars.githubusercontent.com/u/142058319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KillerZeus666"><b>Katheryn Guasca</b></a><br><sub>&#64;KillerZeus666</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">56</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/dfbustosus"><img src="https://avatars.githubusercontent.com/u/66847915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dfbustosus"><b>David Bustos Usta</b></a><br><sub>&#64;dfbustosus</sub></td>
 <td align="right"><b>462</b></td>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/jeanctech"><img src="https://avatars.githubusercontent.com/u/107894113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanctech"><b>JeanCarlos Jimenez</b></a><br><sub>&#64;jeanctech</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">56</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/Barmadmim"><img src="https://avatars.githubusercontent.com/u/176044194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barmadmim"><b>Bryan Andres Ramírez Márquez</b></a><br><sub>&#64;Barmadmim</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">10</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -1083,7 +1083,7 @@
 | 441 | [Carlos David Páez Ferreira](https://github.com/carlos-paezf) <sub>&#64;carlos-paezf</sub> | **72** | 103 | <sub>Santander, Colombia</sub> |
 | 442 | [Juan Batty](https://github.com/jmbl1685) <sub>&#64;jmbl1685</sub> | **72** | 66 | <sub>Cartagena, Colombia</sub> |
 | 443 | [Kevin Morales](https://github.com/iKenshu) <sub>&#64;iKenshu</sub> | **72** | 58 | <sub>Bogotá, Colombia</sub> |
-| 444 | [Robin Quintero](https://github.com/rohaquinlop) <sub>&#64;rohaquinlop</sub> | **71** | 90 | <sub>Palmira, Colombia</sub> |
+| 444 | [Robin Quintero](https://github.com/rohaquinlop) <sub>&#64;rohaquinlop</sub> | **71** | 92 | <sub>Palmira, Colombia</sub> |
 | 445 | [Leonardo Mezu](https://github.com/leonmezu1) <sub>&#64;leonmezu1</sub> | **71** | 74 | <sub>Popayán, Colombia</sub> |
 | 446 | [David Orejuela](https://github.com/daorejuela1) <sub>&#64;daorejuela1</sub> | **71** | 56 | <sub>Colombia</sub> |
 | 447 | [Verónica Alcaraz](https://github.com/Lukaina) <sub>&#64;Lukaina</sub> | **71** | 37 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

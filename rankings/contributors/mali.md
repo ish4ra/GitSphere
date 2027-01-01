@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Asunoke"><img src="https://avatars.githubusercontent.com/u/178122410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asunoke"><b>Asuno</b></a><br><sub>&#64;Asunoke · 4 followers</sub></td>
-<td align="right"><b>1,250</b></td>
-<td align="right">1,107</td>
-<td align="right">99</td>
+<td align="right"><b>1,304</b></td>
+<td align="right">1,154</td>
+<td align="right">105</td>
 <td align="right">0</td>
 <td align="right">41</td>
 </tr>
@@ -1230,7 +1230,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **273** | #3 |
 | 🥈 | [Professor Issa Minta](https://github.com/Professor-minta) <sub>&#64;Professor-minta</sub> | **213** | #8 |
-| 🥉 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **99** | #5 |
+| 🥉 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **105** | #5 |
 | 4 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **72** | #20 |
 | 5 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **67** | #7 |
 | 6 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **63** | #4 |

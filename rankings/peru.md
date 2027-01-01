@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/diffbandit"><b>CoreyKaylor/diffbandit</b></a></td>
+<td align="right"><b>165</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/utecrobotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/utecrobotics/ur5"><b>utecrobotics/ur5</b></a><br><sub>UR5 Robot with a Robotiq gripper</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">38</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ghondar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghondar/react-native-vlc-player"><b>ghondar/react-native-vlc-player</b></a><br><sub>VLC Player for react-native</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">37</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/gerardokaztro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardokaztro/cloudsec-ninja"><b>gerardokaztro/cloudsec-ninja</b></a><br><sub>Become a CloudSecurity Engineer using the AWS Cloud for free. ☁️🔐🥷</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">22</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
+<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/soymichaelpacheco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soymichaelpacheco/flores-amarillas-tres"><b>soymichaelpacheco/flores-amarillas-tres</b></a><br><sub>PROYECTO 2: FLORES AMARILLAS</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">361</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/cruzdiego.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cruzdiego/HorizontalFloatingHeaderLayout"><b>cruzdiego/HorizontalFloatingHeaderLayout</b></a><br><sub>Floating headers with horizontal scrolling layout for UICollectionView, inspired by iOS native Emoji Keyboard layout</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">21</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/hadez8877.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadez8877/awesome-opensource"><b>hadez8877/awesome-opensource</b></a><br><sub>Looking for an open-source alternative? Read me.</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
-<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">0</td>
-<td>CSS</td>
-</tr>
-<tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Benjacho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Benjacho/belongs-to-many-field-nova"><b>Benjacho/belongs-to-many-field-nova</b></a><br><sub>Belongs To Many field Laravel nova to represent many to many relationship in field.</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">87</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/DeepSecurity-Pe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeepSecurity-Pe/GoGhost"><b>DeepSecurity-Pe/GoGhost</b></a><br><sub>High Performance, lightweight, portable Open Source tool for mass SMBGhost Scan</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">28</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ernestorivero.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernestorivero/Ubigeo-Peru"><b>ernestorivero/Ubigeo-Peru</b></a><br><sub>Base de datos de departamentos, provincias y distritos del Perú (UBIGEO) actualizada al 2019 (El INEI ha actualizado ha…</sub></td>
-<td align="right"><b>152</b></td>
-<td align="right">137</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -737,11 +737,11 @@
 | Python | 10 | █████▊ | 9.2k | #9 <a href="https://github.com/rafaelmardojai/blanket">rafaelmardojai/blanket</a> |
 | CSS | 6 | ███▍ | 5.1k | #4 <a href="https://github.com/rafaelmardojai/firefox-gnome-theme">rafaelmardojai/firefox-gnome-theme</a> |
 | Java | 6 | ███▍ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
-| Rust | 5 | ██▉ | 1.9k | #19 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
-| PHP | 5 | ██▉ | 1.4k | #36 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
+| Rust | 6 | ███▍ | 2.0k | #19 <a href="https://github.com/kumarguo7595/ansys-ls-dyna-2024-r2">kumarguo7595/ansys-ls-dyna-2024-r2</a> |
 | C | 4 | ██▎ | 1.5k | #31 <a href="https://github.com/leonardo-alegria/garlic-llm">leonardo-alegria/garlic-llm</a> |
 | Swift | 4 | ██▎ | 1.3k | #25 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
 | No language detected | 4 | ██▎ | 1.2k | #37 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
+| PHP | 4 | ██▎ | 1.2k | #36 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
 | C++ | 3 | █▊ | 8.3k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
 | Kotlin | 3 | █▊ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |
 | HTML | 3 | █▊ | 1.8k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 152 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 154 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

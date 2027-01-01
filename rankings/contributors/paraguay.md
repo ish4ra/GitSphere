@@ -1152,36 +1152,36 @@
 | 308 | [ronaldbpy](https://github.com/ronaldbpy) <sub>&#64;ronaldbpy</sub> | **99** | 91 | 0 | 0 | 0 |
 | 309 | [Oscar Bartolome Valdez Sarubbi](https://github.com/bartivs) <sub>&#64;bartivs</sub> | **99** | 87 | 0 | 0 | 0 |
 | 310 | [Eduardo Rubbini](https://github.com/rubbini-en) <sub>&#64;rubbini-en</sub> | **98** | 94 | 1 | 0 | 0 |
-| 311 | [Félix Morales Mareco](https://github.com/mmfelix) <sub>&#64;mmfelix</sub> | **98** | 90 | 7 | 0 | 0 |
-| 312 | [Guille Heizen](https://github.com/guilleheizen) <sub>&#64;guilleheizen</sub> | **98** | 88 | 0 | 0 | 0 |
-| 313 | [Manuel René Pauls Toews](https://github.com/QuisVenator) <sub>&#64;QuisVenator</sub> | **98** | 77 | 12 | 0 | 1 |
-| 314 | [Alvaro Mercado](https://github.com/Alvar01o) <sub>&#64;Alvar01o</sub> | **98** | 76 | 13 | 0 | 0 |
-| 315 | [Silvana](https://github.com/silvvrodriguez) <sub>&#64;silvvrodriguez</sub> | **97** | 88 | 2 | 0 | 1 |
-| 316 | [Blas Isaias Fernández](https://github.com/blasferna) <sub>&#64;blasferna</sub> | **97** | 85 | 8 | 0 | 1 |
-| 317 | [salemi-ortiz](https://github.com/Salemi91) <sub>&#64;Salemi91</sub> | **97** | 78 | 6 | 0 | 9 |
-| 318 | [Túlio Monteiro da Silva](https://github.com/tuliomonteiro) <sub>&#64;tuliomonteiro</sub> | **97** | 42 | 52 | 0 | 0 |
-| 319 | [Isaias Solaeche](https://github.com/Isasola) <sub>&#64;Isasola</sub> | **96** | 78 | 7 | 0 | 0 |
-| 320 | [Juan Gonzalez](https://github.com/gallopelado) <sub>&#64;gallopelado</sub> | **96** | 77 | 0 | 0 | 0 |
-| 321 | [Diego](https://github.com/diegobugs) <sub>&#64;diegobugs</sub> | **96** | 69 | 21 | 1 | 4 |
-| 322 | [Matthias Schreiber](https://github.com/pyfection) <sub>&#64;pyfection</sub> | **94** | 81 | 12 | 0 | 0 |
-| 323 | [ProfDigno](https://github.com/ProfDigno) <sub>&#64;ProfDigno</sub> | **94** | 81 | 2 | 0 | 0 |
-| 324 | [Fernando Cardozo](https://github.com/cardozoaldama) <sub>&#64;cardozoaldama</sub> | **94** | 78 | 6 | 1 | 0 |
-| 325 | [Nicolas Delgado](https://github.com/clickmediapropy) <sub>&#64;clickmediapropy</sub> | **94** | 66 | 0 | 0 | 4 |
-| 326 | [Armando Rodríguez](https://github.com/armandospxp) <sub>&#64;armandospxp</sub> | **93** | 88 | 0 | 0 | 0 |
-| 327 | [Andreas Schneider](https://github.com/schneiderpy) <sub>&#64;schneiderpy</sub> | **93** | 81 | 0 | 0 | 3 |
-| 328 | [Betto Rodriguez](https://github.com/ozzbetto) <sub>&#64;ozzbetto</sub> | **93** | 52 | 26 | 1 | 8 |
-| 329 | [Efrain Ortiz](https://github.com/Efraor) <sub>&#64;Efraor</sub> | **92** | 87 | 2 | 0 | 0 |
-| 330 | [Rodolfo (Rolf) Arce Sannemann](https://github.com/rodolfoarces) <sub>&#64;rodolfoarces</sub> | **92** | 81 | 4 | 0 | 1 |
-| 331 | [Melissa](https://github.com/melissagcoral) <sub>&#64;melissagcoral</sub> | **92** | 79 | 7 | 0 | 0 |
-| 332 | [Francisco Mancuello Vazquez](https://github.com/mancuellofran) <sub>&#64;mancuellofran</sub> | **91** | 82 | 2 | 0 | 0 |
-| 333 | [Adrian Casco](https://github.com/AdrianCM21) <sub>&#64;AdrianCM21</sub> | **91** | 76 | 5 | 0 | 0 |
-| 334 | [Cristhian Benitez](https://github.com/cbenitezpy) <sub>&#64;cbenitezpy</sub> | **91** | 65 | 19 | 0 | 1 |
-| 335 | [Cristhian Traversi](https://github.com/cristtrav) <sub>&#64;cristtrav</sub> | **90** | 88 | 0 | 0 | 0 |
-| 336 | [Jose Luis Martinez](https://github.com/jlmartinezdev) <sub>&#64;jlmartinezdev</sub> | **90** | 86 | 2 | 0 | 0 |
-| 337 | [Jorge Diaz](https://github.com/jorgediazsa) <sub>&#64;jorgediazsa</sub> | **90** | 79 | 0 | 0 | 5 |
-| 338 | [Federico Acosta](https://github.com/fedechin) <sub>&#64;fedechin</sub> | **90** | 70 | 19 | 0 | 0 |
-| 339 | [Emerson Nuñez](https://github.com/EmersonCcp) <sub>&#64;EmersonCcp</sub> | **90** | 54 | 31 | 0 | 0 |
-| 340 | [Lourdes Valenzuela](https://github.com/LourdesValenzuela) <sub>&#64;LourdesValenzuela</sub> | **89** | 86 | 0 | 0 | 0 |
+| 311 | [Lourdes Valenzuela](https://github.com/LourdesValenzuela) <sub>&#64;LourdesValenzuela</sub> | **98** | 94 | 0 | 0 | 0 |
+| 312 | [Félix Morales Mareco](https://github.com/mmfelix) <sub>&#64;mmfelix</sub> | **98** | 90 | 7 | 0 | 0 |
+| 313 | [Guille Heizen](https://github.com/guilleheizen) <sub>&#64;guilleheizen</sub> | **98** | 88 | 0 | 0 | 0 |
+| 314 | [Manuel René Pauls Toews](https://github.com/QuisVenator) <sub>&#64;QuisVenator</sub> | **98** | 77 | 12 | 0 | 1 |
+| 315 | [Alvaro Mercado](https://github.com/Alvar01o) <sub>&#64;Alvar01o</sub> | **98** | 76 | 13 | 0 | 0 |
+| 316 | [Silvana](https://github.com/silvvrodriguez) <sub>&#64;silvvrodriguez</sub> | **97** | 88 | 2 | 0 | 1 |
+| 317 | [Blas Isaias Fernández](https://github.com/blasferna) <sub>&#64;blasferna</sub> | **97** | 85 | 8 | 0 | 1 |
+| 318 | [salemi-ortiz](https://github.com/Salemi91) <sub>&#64;Salemi91</sub> | **97** | 78 | 6 | 0 | 9 |
+| 319 | [Túlio Monteiro da Silva](https://github.com/tuliomonteiro) <sub>&#64;tuliomonteiro</sub> | **97** | 42 | 52 | 0 | 0 |
+| 320 | [Isaias Solaeche](https://github.com/Isasola) <sub>&#64;Isasola</sub> | **96** | 78 | 7 | 0 | 0 |
+| 321 | [Juan Gonzalez](https://github.com/gallopelado) <sub>&#64;gallopelado</sub> | **96** | 77 | 0 | 0 | 0 |
+| 322 | [Diego](https://github.com/diegobugs) <sub>&#64;diegobugs</sub> | **96** | 69 | 21 | 1 | 4 |
+| 323 | [Matthias Schreiber](https://github.com/pyfection) <sub>&#64;pyfection</sub> | **94** | 81 | 12 | 0 | 0 |
+| 324 | [ProfDigno](https://github.com/ProfDigno) <sub>&#64;ProfDigno</sub> | **94** | 81 | 2 | 0 | 0 |
+| 325 | [Fernando Cardozo](https://github.com/cardozoaldama) <sub>&#64;cardozoaldama</sub> | **94** | 78 | 6 | 1 | 0 |
+| 326 | [Nicolas Delgado](https://github.com/clickmediapropy) <sub>&#64;clickmediapropy</sub> | **94** | 66 | 0 | 0 | 4 |
+| 327 | [Armando Rodríguez](https://github.com/armandospxp) <sub>&#64;armandospxp</sub> | **93** | 88 | 0 | 0 | 0 |
+| 328 | [Andreas Schneider](https://github.com/schneiderpy) <sub>&#64;schneiderpy</sub> | **93** | 81 | 0 | 0 | 3 |
+| 329 | [Betto Rodriguez](https://github.com/ozzbetto) <sub>&#64;ozzbetto</sub> | **93** | 52 | 26 | 1 | 8 |
+| 330 | [Efrain Ortiz](https://github.com/Efraor) <sub>&#64;Efraor</sub> | **92** | 87 | 2 | 0 | 0 |
+| 331 | [Rodolfo (Rolf) Arce Sannemann](https://github.com/rodolfoarces) <sub>&#64;rodolfoarces</sub> | **92** | 81 | 4 | 0 | 1 |
+| 332 | [Melissa](https://github.com/melissagcoral) <sub>&#64;melissagcoral</sub> | **92** | 79 | 7 | 0 | 0 |
+| 333 | [Francisco Mancuello Vazquez](https://github.com/mancuellofran) <sub>&#64;mancuellofran</sub> | **91** | 82 | 2 | 0 | 0 |
+| 334 | [Adrian Casco](https://github.com/AdrianCM21) <sub>&#64;AdrianCM21</sub> | **91** | 76 | 5 | 0 | 0 |
+| 335 | [Cristhian Benitez](https://github.com/cbenitezpy) <sub>&#64;cbenitezpy</sub> | **91** | 65 | 19 | 0 | 1 |
+| 336 | [Cristhian Traversi](https://github.com/cristtrav) <sub>&#64;cristtrav</sub> | **90** | 88 | 0 | 0 | 0 |
+| 337 | [Jose Luis Martinez](https://github.com/jlmartinezdev) <sub>&#64;jlmartinezdev</sub> | **90** | 86 | 2 | 0 | 0 |
+| 338 | [Jorge Diaz](https://github.com/jorgediazsa) <sub>&#64;jorgediazsa</sub> | **90** | 79 | 0 | 0 | 5 |
+| 339 | [Federico Acosta](https://github.com/fedechin) <sub>&#64;fedechin</sub> | **90** | 70 | 19 | 0 | 0 |
+| 340 | [Emerson Nuñez](https://github.com/EmersonCcp) <sub>&#64;EmersonCcp</sub> | **90** | 54 | 31 | 0 | 0 |
 | 341 | [José A. Argüello](https://github.com/josecienty) <sub>&#64;josecienty</sub> | **89** | 79 | 1 | 0 | 1 |
 | 342 | [Esteban Jara](https://github.com/stiv89) <sub>&#64;stiv89</sub> | **89** | 79 | 2 | 1 | 0 |
 | 343 | [Jose Alberto Martinez](https://github.com/Josema229) <sub>&#64;Josema229</sub> | **88** | 86 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,508 of 1,645 discovered developers (137 awaiting measurement).
+- **Measured:** 1,509 of 1,645 discovered developers (136 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 27 Dec 2026.

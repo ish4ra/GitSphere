@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/HedonisticOpportunist"><img src="https://avatars.githubusercontent.com/u/11170254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HedonisticOpportunist"><b>HedonisticOpportunist</b></a><br><sub>&#64;HedonisticOpportunist</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">27</td>
 <td><sub>Port Talbot, Neath &amp; Vienna, Austria</sub></td>
 </tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/phax"><img src="https://avatars.githubusercontent.com/u/196219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phax"><b>Philip Helger</b></a><br><sub>&#64;phax</sub></td>
 <td align="right"><b>453</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
 <tr>
@@ -799,7 +799,7 @@
 | 165 | [Priscila Oliveira](https://github.com/priscilawebdev) <sub>&#64;priscilawebdev</sub> | **255** | 6 | <sub>Vienna, Austria</sub> |
 | 166 | [Mehmet Akif Cifci](https://github.com/themanoftalent) <sub>&#64;themanoftalent</sub> | **254** | 46 | <sub>Wien</sub> |
 | 167 | [Miklós Koren](https://github.com/korenmiklos) <sub>&#64;korenmiklos</sub> | **252** | 151 | <sub>Vienna</sub> |
-| 168 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **251** | 36 | <sub>Graz, Austria</sub> |
+| 168 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **252** | 36 | <sub>Graz, Austria</sub> |
 | 169 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **250** | 136 | <sub>Vienna, Austria</sub> |
 | 170 | [Markus Wein](https://github.com/cypher) <sub>&#64;cypher</sub> | **250** | 34 | <sub>Austria</sub> |
 | 171 | [Oskar Lang](https://github.com/rxsto) <sub>&#64;rxsto</sub> | **249** | 16 | <sub>Kufstein</sub> |
@@ -1474,7 +1474,7 @@
 | 816 | [Matthias &#39;Yolgie&#39; Holzinger](https://github.com/Yolgie) <sub>&#64;Yolgie</sub> | **64** | 83 | <sub>Austria</sub> |
 | 817 | [Shahab Ganji](https://github.com/shahabganji) <sub>&#64;shahabganji</sub> | **64** | 78 | <sub>Austria</sub> |
 | 818 | [Bernhard Wittmann](https://github.com/BerniWittmann) <sub>&#64;BerniWittmann</sub> | **64** | 76 | <sub>Innsbruck, Austria</sub> |
-| 819 | [Jan Grodowski](https://github.com/grodowski) <sub>&#64;grodowski</sub> | **64** | 71 | <sub>Salzburg, Austria</sub> |
+| 819 | [Jan Grodowski](https://github.com/grodowski) <sub>&#64;grodowski</sub> | **64** | 70 | <sub>Salzburg, Austria</sub> |
 | 820 | [Clemens](https://github.com/cbx) <sub>&#64;cbx</sub> | **64** | 50 | <sub>Austria</sub> |
 | 821 | [elftausend](https://github.com/elftausend) <sub>&#64;elftausend</sub> | **64** | 49 | <sub>Austria</sub> |
 | 822 | [Julian S.](https://github.com/Julian-AT) <sub>&#64;Julian-AT</sub> | **64** | 41 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

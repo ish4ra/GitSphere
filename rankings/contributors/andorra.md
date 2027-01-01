@@ -71,21 +71,21 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/tap1r"><img src="https://avatars.githubusercontent.com/u/8065040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tap1r"><b>Luke Prochazka</b></a><br><sub>&#64;tap1r · 5 followers</sub></td>
+<td align="right"><b>1,221</b></td>
+<td align="right">1,044</td>
+<td align="right">141</td>
+<td align="right">12</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/acastellana"><img src="https://avatars.githubusercontent.com/u/4104509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acastellana"><b>Albert Castellana</b></a><br><sub>&#64;acastellana · 56 followers</sub></td>
 <td align="right"><b>1,215</b></td>
 <td align="right">706</td>
 <td align="right">446</td>
 <td align="right">2</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/tap1r"><img src="https://avatars.githubusercontent.com/u/8065040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tap1r"><b>Luke Prochazka</b></a><br><sub>&#64;tap1r · 5 followers</sub></td>
-<td align="right"><b>1,214</b></td>
-<td align="right">1,038</td>
-<td align="right">141</td>
-<td align="right">12</td>
-<td align="right">9</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -1075,13 +1075,13 @@
 | 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **569** | #3 |
 | 🥈 | [Eric Risco de la Torre](https://github.com/ericrisco) <sub>&#64;ericrisco</sub> | **567** | #1 |
 | 🥉 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **463** | #4 |
-| 4 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **446** | #6 |
+| 4 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **446** | #7 |
 | 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **276** | #5 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **225** | #8 |
 | 7 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **202** | #12 |
 | 8 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **201** | #11 |
 | 9 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #27 |
-| 10 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **141** | #7 |
+| 10 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **141** | #6 |
 
 </details>
 

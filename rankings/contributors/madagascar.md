@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa · 397 followers</sub></td>
+<td><a href="https://github.com/hatixntsoa"><img src="https://avatars.githubusercontent.com/u/76181981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hatixntsoa"><b>Hatix Ntsoa</b></a><br><sub>&#64;hatixntsoa · 395 followers</sub></td>
 <td align="right"><b>1,082</b></td>
 <td align="right">1,041</td>
 <td align="right">6</td>
@@ -1064,9 +1064,9 @@
 | 228 | [Thiannight](https://github.com/Thiannight) <sub>&#64;Thiannight</sub> | **287** | 217 | 51 | 1 | 1 |
 | 229 | [RAHERINIRINA Jocelyn](https://github.com/HeryTal) <sub>&#64;HeryTal</sub> | **286** | 267 | 0 | 0 | 0 |
 | 230 | [Harinandrasana Steeve RAJAONERA](https://github.com/HarySteeve) <sub>&#64;HarySteeve</sub> | **285** | 256 | 21 | 4 | 1 |
-| 231 | [Stakkino](https://github.com/Stakkino) <sub>&#64;Stakkino</sub> | **282** | 264 | 8 | 0 | 0 |
-| 232 | [Miarantsoa Ainaharison](https://github.com/Miarantsoo) <sub>&#64;Miarantsoo</sub> | **281** | 243 | 29 | 1 | 0 |
-| 233 | [ANDRIAMIHAJA Ainanirina Fanantenana](https://github.com/Fafa008) <sub>&#64;Fafa008</sub> | **281** | 163 | 103 | 1 | 0 |
+| 231 | [ANDRIAMIHAJA Ainanirina Fanantenana](https://github.com/Fafa008) <sub>&#64;Fafa008</sub> | **284** | 163 | 104 | 3 | 0 |
+| 232 | [Stakkino](https://github.com/Stakkino) <sub>&#64;Stakkino</sub> | **282** | 264 | 8 | 0 | 0 |
+| 233 | [Miarantsoa Ainaharison](https://github.com/Miarantsoo) <sub>&#64;Miarantsoo</sub> | **281** | 243 | 29 | 1 | 0 |
 | 234 | [Shin](https://github.com/dofu) <sub>&#64;dofu</sub> | **275** | 215 | 49 | 0 | 2 |
 | 235 | [Yonni](https://github.com/YonniVerse) <sub>&#64;YonniVerse</sub> | **274** | 260 | 9 | 0 | 0 |
 | 236 | [Irzhy Ranaivoarivony](https://github.com/irzhywau) <sub>&#64;irzhywau</sub> | **274** | 162 | 67 | 6 | 39 |
@@ -1437,15 +1437,15 @@
 | 585 | [Amboara](https://github.com/Amboara08) <sub>&#64;Amboara08</sub> | **82** | 72 | 0 | 0 | 0 |
 | 586 | [RAONIHASINARIVO Maminirainy](https://github.com/MamyRaoni) <sub>&#64;MamyRaoni</sub> | **82** | 33 | 7 | 41 | 0 |
 | 587 | [Haritiana Adriano](https://github.com/haritianaadriano) <sub>&#64;haritianaadriano</sub> | **81** | 55 | 21 | 2 | 0 |
-| 588 | [P3RM1&#95;D3N1ED](https://github.com/Tsirimaholy) <sub>&#64;Tsirimaholy</sub> | **80** | 72 | 4 | 0 | 1 |
-| 589 | [Tchi](https://github.com/TchiRubick) <sub>&#64;TchiRubick</sub> | **80** | 69 | 0 | 9 | 0 |
-| 590 | [Nombana RAMANITRINIAINA](https://github.com/Nombana-coder) <sub>&#64;Nombana-coder</sub> | **80** | 68 | 4 | 0 | 0 |
-| 591 | [fanambi](https://github.com/fanambi76) <sub>&#64;fanambi76</sub> | **80** | 65 | 1 | 0 | 0 |
-| 592 | [Andrianambinina Fenitra Tokiniaina](https://github.com/TheKraken9) <sub>&#64;TheKraken9</sub> | **80** | 61 | 16 | 0 | 0 |
-| 593 | [Liantsoa Rabevahoaka](https://github.com/Liantsoa-Rabevahoaka) <sub>&#64;Liantsoa-Rabevahoaka</sub> | **79** | 70 | 0 | 0 | 0 |
-| 594 | [jagaimo](https://github.com/finaritrarakotonindrina-lang) <sub>&#64;finaritrarakotonindrina-lang</sub> | **79** | 65 | 0 | 0 | 0 |
-| 595 | [ferrissushi](https://github.com/ferrissushi) <sub>&#64;ferrissushi</sub> | **79** | 0 | 62 | 0 | 1 |
-| 596 | [RAKOTOARISOA Andry](https://github.com/rakotoarisoandry85) <sub>&#64;rakotoarisoandry85</sub> | **78** | 74 | 0 | 0 | 0 |
+| 588 | [Tchi](https://github.com/TchiRubick) <sub>&#64;TchiRubick</sub> | **80** | 69 | 0 | 9 | 0 |
+| 589 | [Nombana RAMANITRINIAINA](https://github.com/Nombana-coder) <sub>&#64;Nombana-coder</sub> | **80** | 68 | 4 | 0 | 0 |
+| 590 | [fanambi](https://github.com/fanambi76) <sub>&#64;fanambi76</sub> | **80** | 65 | 1 | 0 | 0 |
+| 591 | [Andrianambinina Fenitra Tokiniaina](https://github.com/TheKraken9) <sub>&#64;TheKraken9</sub> | **80** | 61 | 16 | 0 | 0 |
+| 592 | [Liantsoa Rabevahoaka](https://github.com/Liantsoa-Rabevahoaka) <sub>&#64;Liantsoa-Rabevahoaka</sub> | **79** | 70 | 0 | 0 | 0 |
+| 593 | [jagaimo](https://github.com/finaritrarakotonindrina-lang) <sub>&#64;finaritrarakotonindrina-lang</sub> | **79** | 65 | 0 | 0 | 0 |
+| 594 | [ferrissushi](https://github.com/ferrissushi) <sub>&#64;ferrissushi</sub> | **79** | 0 | 62 | 0 | 1 |
+| 595 | [RAKOTOARISOA Andry](https://github.com/rakotoarisoandry85) <sub>&#64;rakotoarisoandry85</sub> | **78** | 74 | 0 | 0 | 0 |
+| 596 | [P3RM1&#95;D3N1ED](https://github.com/Tsirimaholy) <sub>&#64;Tsirimaholy</sub> | **78** | 72 | 4 | 0 | 1 |
 | 597 | [NyAary](https://github.com/NyAary29) <sub>&#64;NyAary29</sub> | **78** | 71 | 0 | 0 | 0 |
 | 598 | [celino viviano](https://github.com/celinoviviano7-droid) <sub>&#64;celinoviviano7-droid</sub> | **78** | 65 | 2 | 0 | 0 |
 | 599 | [Mahery RAMAROJAONA](https://github.com/MaheryFN) <sub>&#64;MaheryFN</sub> | **78** | 52 | 18 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,506 of 1,965 discovered developers (459 awaiting measurement).
+- **Measured:** 1,506 of 1,964 discovered developers (458 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 01 Jan 2027.

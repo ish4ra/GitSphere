@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mogery"><img src="https://avatars.githubusercontent.com/u/66118807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mogery"><b>Gergő Móricz</b></a><br><sub>&#64;mogery</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">65</td>
 <td><sub>Budapest</sub></td>
 </tr>
@@ -1273,8 +1273,8 @@
 | 623 | [calvez](https://github.com/calvez) <sub>&#64;calvez</sub> | **27** | 212 | <sub>Budapest, Hungary</sub> |
 | 624 | [RealMann](https://github.com/sappiah085) <sub>&#64;sappiah085</sub> | **27** | 93 | <sub>Budapest, Hungary</sub> |
 | 625 | [Adam Papai](https://github.com/woohgit) <sub>&#64;woohgit</sub> | **27** | 84 | <sub>Veszprem, Hungary</sub> |
-| 626 | [Gabor Bata](https://github.com/gaborbata) <sub>&#64;gaborbata</sub> | **27** | 59 | <sub>Szeged, Hungary</sub> |
-| 627 | [Norbert Csaba Herczeg](https://github.com/noherczeg) <sub>&#64;noherczeg</sub> | **27** | 59 | <sub>Budapest, Hungary</sub> |
+| 626 | [Norbert Csaba Herczeg](https://github.com/noherczeg) <sub>&#64;noherczeg</sub> | **27** | 60 | <sub>Budapest, Hungary</sub> |
+| 627 | [Gabor Bata](https://github.com/gaborbata) <sub>&#64;gaborbata</sub> | **27** | 59 | <sub>Szeged, Hungary</sub> |
 | 628 | [Attila Bukor](https://github.com/attilabukor) <sub>&#64;attilabukor</sub> | **27** | 58 | <sub>Budapest, Hungary</sub> |
 | 629 | [Adam Wallner](https://github.com/wallneradam) <sub>&#64;wallneradam</sub> | **27** | 58 | <sub>Hungary</sub> |
 | 630 | [Peter Zsoldos](https://github.com/zsoldosp) <sub>&#64;zsoldosp</sub> | **27** | 57 | <sub>Pest County, Hungary</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 17 followers.
-- **Location discovery:** term 8 of 153 in round 1.
+- **Location discovery:** term 11 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

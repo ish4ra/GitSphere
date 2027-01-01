@@ -360,22 +360,22 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosjaime"><b>Carlos Jaime López Martínez (JIMMY)</b></a><br><sub>&#64;carlosjaime</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">317</td>
-<td><sub>Hidalgo,Mexico</sub></td>
+<td><a href="https://github.com/HarlandLohora"><img src="https://avatars.githubusercontent.com/u/26666489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarlandLohora"><b>Harland Lohora</b></a><br><sub>&#64;HarlandLohora</sub></td>
+<td align="right"><b>494</b></td>
+<td align="right">230</td>
+<td><sub>Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/HarlandLohora"><img src="https://avatars.githubusercontent.com/u/26666489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HarlandLohora"><b>Harland Lohora</b></a><br><sub>&#64;HarlandLohora</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">229</td>
-<td><sub>Mexico</sub></td>
+<td><a href="https://github.com/carlosjaime"><img src="https://avatars.githubusercontent.com/u/5743626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosjaime"><b>Carlos Jaime López Martínez (JIMMY)</b></a><br><sub>&#64;carlosjaime</sub></td>
+<td align="right"><b>489</b></td>
+<td align="right">318</td>
+<td><sub>Hidalgo,Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/diegogallegof"><img src="https://avatars.githubusercontent.com/u/20131917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegogallegof"><b>DonDiego</b></a><br><sub>&#64;diegogallegof</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">20</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Rzva03"><img src="https://avatars.githubusercontent.com/u/75653961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rzva03"><b>Víctor Rodríguez</b></a><br><sub>&#64;Rzva03</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">32</td>
 <td><sub>Oaxaca, México</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/karengonzalezdev"><img src="https://avatars.githubusercontent.com/u/69605681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karengonzalezdev"><b>Karen González</b></a><br><sub>&#64;karengonzalezdev</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">29</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/MarcoA-Pozol"><img src="https://avatars.githubusercontent.com/u/178321931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoA-Pozol"><b>MarcoAntonio.NET</b></a><br><sub>&#64;MarcoA-Pozol</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">7</td>
 <td><sub>Atlacomulco, Estado de México, México</sub></td>
 </tr>

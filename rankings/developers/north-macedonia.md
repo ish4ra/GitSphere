@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jaggedsoft"><img src="https://avatars.githubusercontent.com/u/4283360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaggedsoft"><b>jagged</b></a><br><sub>&#64;jaggedsoft</sub></td>
-<td align="right"><b>466</b></td>
-<td align="right">1,117</td>
+<td align="right"><b>465</b></td>
+<td align="right">1,119</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,140 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,139 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 31 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/OpenSooq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSooq/Gligar"><b>OpenSooq/Gligar</b></a><br><sub>📸Image Picker for Android, Pick an image from Gallery or Capture a new image with Camera.</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">35</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -743,7 +743,7 @@
 | Jupyter Notebook | 4 | ██ | 295 | #65 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 457 | #34 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | C++ | 2 | █ | 273 | #52 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
-| Kotlin | 2 | █ | 267 | #48 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
+| Kotlin | 2 | █ | 267 | #49 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #57 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 167 | #73 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | Assembly | 1 | ▌ | 481 | #15 <a href="https://github.com/abedelez/assemblium">abedelez/assemblium</a> |
@@ -764,7 +764,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 60 stars; 148 attributed candidates are tracked.
 - 76 multi-repository owners are queued for expansion.
-- **Location discovery:** term 55 of 106 in round 1.
+- **Location discovery:** term 58 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

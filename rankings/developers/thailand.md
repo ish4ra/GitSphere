@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/abc3dz"><img src="https://avatars.githubusercontent.com/u/36600317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abc3dz"><b>ABC3Dz</b></a><br><sub>&#64;abc3dz</sub></td>
-<td align="right"><b>444</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">12</td>
 <td><sub>Maesai, Chiangrai, Thailand</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/johnreginald"><img src="https://avatars.githubusercontent.com/u/8102802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnreginald"><b>Htet Wai Yan Soe (Gwi)</b></a><br><sub>&#64;johnreginald</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">7</td>
 <td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/acoshift"><img src="https://avatars.githubusercontent.com/u/6111610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acoshift"><b>Thanatat Tamtan</b></a><br><sub>&#64;acoshift</sub></td>
-<td align="right"><b>403</b></td>
+<td align="right"><b>402</b></td>
 <td align="right">171</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -355,14 +355,14 @@
 <td align="right">48</td>
 <td><a href="https://github.com/wannaphong"><img src="https://avatars.githubusercontent.com/u/8536487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wannaphong"><b>Wannaphong Phatthiyaphaibun</b></a><br><sub>&#64;wannaphong</sub></td>
 <td align="right"><b>400</b></td>
-<td align="right">695</td>
+<td align="right">696</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/masterUNG"><img src="https://avatars.githubusercontent.com/u/4507287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masterUNG"><b>มาสเตอร์ อึ่ง</b></a><br><sub>&#64;masterUNG</sub></td>
 <td align="right"><b>384</b></td>
-<td align="right">1,666</td>
+<td align="right">1,667</td>
 <td><sub>บางนา</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/amazingandyyy"><img src="https://avatars.githubusercontent.com/u/7886068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amazingandyyy"><b>Andy Chen</b></a><br><sub>&#64;amazingandyyy</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">368</td>
 <td><sub>SF, CA</sub></td>
 </tr>

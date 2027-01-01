@@ -973,7 +973,7 @@
 | 137 | [Ghost Aakash](https://github.com/Ghost9841) <sub>&#64;Ghost9841</sub> | **703** | 663 | 1 | 0 | 27 |
 | 138 | [Samir Khadka](https://github.com/Samir-Khadka) <sub>&#64;Samir-Khadka</sub> | **694** | 626 | 32 | 0 | 0 |
 | 139 | [Prashant Koirala](https://github.com/prashantkoirala465) <sub>&#64;prashantkoirala465</sub> | **692** | 669 | 6 | 0 | 7 |
-| 140 | [Dipesh Chaudhary](https://github.com/dipeshxhy) <sub>&#64;dipeshxhy</sub> | **668** | 598 | 20 | 1 | 1 |
+| 140 | [Dipesh Chaudhary](https://github.com/dipeshxhy) <sub>&#64;dipeshxhy</sub> | **671** | 602 | 20 | 1 | 1 |
 | 141 | [Badal Aryal](https://github.com/badalaryal11) <sub>&#64;badalaryal11</sub> | **664** | 655 | 1 | 0 | 0 |
 | 142 | [Sajan Rajbhandari](https://github.com/sajxraj) <sub>&#64;sajxraj</sub> | **658** | 639 | 15 | 1 | 0 |
 | 143 | [Bibek Dhakal](https://github.com/Bibek-Dhakal) <sub>&#64;Bibek-Dhakal</sub> | **658** | 611 | 5 | 0 | 0 |
@@ -1226,14 +1226,14 @@
 | 382 | [Rupesh chaudhary](https://github.com/Rupe88) <sub>&#64;Rupe88</sub> | **229** | 214 | 1 | 0 | 0 |
 | 383 | [Samir Paudel](https://github.com/paudelsamir) <sub>&#64;paudelsamir</sub> | **228** | 186 | 2 | 0 | 19 |
 | 384 | [Siddhartha Khanal](https://github.com/buffmomoeveryday) <sub>&#64;buffmomoeveryday</sub> | **228** | 166 | 28 | 0 | 13 |
-| 385 | [Ranjit Shrestha](https://github.com/rgtstha) <sub>&#64;rgtstha</sub> | **227** | 216 | 1 | 0 | 0 |
-| 386 | [Sudip Khatiwada](https://github.com/ksudip17) <sub>&#64;ksudip17</sub> | **226** | 205 | 1 | 0 | 0 |
-| 387 | [Phurba](https://github.com/Phurba-Sherpa) <sub>&#64;Phurba-Sherpa</sub> | **226** | 169 | 24 | 3 | 4 |
-| 388 | [Ankit Pariyar](https://github.com/TheZero0-ctrl) <sub>&#64;TheZero0-ctrl</sub> | **225** | 204 | 4 | 0 | 1 |
-| 389 | [Ganesh Dahal](https://github.com/GaneshxD) <sub>&#64;GaneshxD</sub> | **225** | 196 | 8 | 0 | 0 |
-| 390 | [Ashim Babu Shrestha](https://github.com/ashimbabu) <sub>&#64;ashimbabu</sub> | **225** | 179 | 0 | 0 | 0 |
-| 391 | [Prabit Adhikari](https://github.com/prabitadhikari-coder) <sub>&#64;prabitadhikari-coder</sub> | **225** | 165 | 15 | 3 | 1 |
-| 392 | [Niraj Shrestha](https://github.com/CrestNiraj12) <sub>&#64;CrestNiraj12</sub> | **224** | 214 | 4 | 0 | 2 |
+| 385 | [Sudip Khatiwada](https://github.com/ksudip17) <sub>&#64;ksudip17</sub> | **226** | 205 | 1 | 0 | 0 |
+| 386 | [Phurba](https://github.com/Phurba-Sherpa) <sub>&#64;Phurba-Sherpa</sub> | **226** | 169 | 24 | 3 | 4 |
+| 387 | [Ankit Pariyar](https://github.com/TheZero0-ctrl) <sub>&#64;TheZero0-ctrl</sub> | **225** | 204 | 4 | 0 | 1 |
+| 388 | [Ganesh Dahal](https://github.com/GaneshxD) <sub>&#64;GaneshxD</sub> | **225** | 196 | 8 | 0 | 0 |
+| 389 | [Ashim Babu Shrestha](https://github.com/ashimbabu) <sub>&#64;ashimbabu</sub> | **225** | 179 | 0 | 0 | 0 |
+| 390 | [Prabit Adhikari](https://github.com/prabitadhikari-coder) <sub>&#64;prabitadhikari-coder</sub> | **225** | 165 | 15 | 3 | 1 |
+| 391 | [Niraj Shrestha](https://github.com/CrestNiraj12) <sub>&#64;CrestNiraj12</sub> | **224** | 214 | 4 | 0 | 2 |
+| 392 | [Ranjit Shrestha](https://github.com/rgtstha) <sub>&#64;rgtstha</sub> | **224** | 213 | 1 | 0 | 0 |
 | 393 | [AADARSH B.K.](https://github.com/aadarshbk) <sub>&#64;aadarshbk</sub> | **224** | 127 | 38 | 24 | 0 |
 | 394 | [Prensu](https://github.com/Prensu) <sub>&#64;Prensu</sub> | **223** | 201 | 6 | 0 | 0 |
 | 395 | [Sanjay Guwaju](https://github.com/sanjayguwaju) <sub>&#64;sanjayguwaju</sub> | **223** | 182 | 8 | 2 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,427 of 2,497 discovered developers (1,070 awaiting measurement).
+- **Measured:** 1,427 of 2,496 discovered developers (1,069 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

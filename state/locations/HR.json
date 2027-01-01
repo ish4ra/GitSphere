@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:00:12.714Z",
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
-"termIndex": 36,
+"termIndex": 37,
 "specIndex": 0,
-"active": {"term":"Zagreb","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T16:04:21Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-27T08:08:42.681Z","stats":{"splits":31,"leaves":31,"pages":138}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":564,"pages":472,"accounts":16533},
-"updatedAt": "2026-12-27T08:08:42.681Z"
+"stats": {"requests":570,"pages":478,"accounts":16770},
+"updatedAt": "2027-01-01T09:14:27.649Z"
 }

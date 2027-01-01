@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Lionous"><img src="https://avatars.githubusercontent.com/u/111304665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionous"><b>Henry Leon</b></a><br><sub>&#64;Lionous</sub></td>
-<td align="right"><b>499</b></td>
-<td align="right">14</td>
-<td><sub>Apurímac, Perú</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/MagnoEfren"><img src="https://avatars.githubusercontent.com/u/58579707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MagnoEfren"><b>Magno Efren</b></a><br><sub>&#64;MagnoEfren</sub></td>
 <td align="right"><b>498</b></td>
 <td align="right">41</td>
 <td><sub>Perú</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/Lionous"><img src="https://avatars.githubusercontent.com/u/111304665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lionous"><b>Henry Leon</b></a><br><sub>&#64;Lionous</sub></td>
+<td align="right"><b>496</b></td>
+<td align="right">14</td>
+<td><sub>Apurímac, Perú</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">34</td>
 <td><sub>Peru</sub></td>
 </tr>

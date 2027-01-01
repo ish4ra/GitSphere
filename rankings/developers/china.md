@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liyupi"><b>程序员鱼皮</b></a><br><sub>&#64;liyupi</sub></td>
-<td align="right"><b>25,298</b></td>
+<td align="right"><b>25,301</b></td>
 <td align="right">156</td>
 <td><sub>China Shanghai</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai</sub></td>
-<td align="right"><b>24,450</b></td>
+<td align="right"><b>24,451</b></td>
 <td align="right">209</td>
 <td><sub>beijing</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/liaohuqiu"><img src="https://avatars.githubusercontent.com/u/4088573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liaohuqiu"><b>Huqiu Liao</b></a><br><sub>&#64;liaohuqiu</sub></td>
-<td align="right"><b>8,306</b></td>
+<td align="right"><b>8,307</b></td>
 <td align="right">125</td>
 <td><sub>Hangzhou</sub></td>
 </tr>
@@ -754,7 +754,7 @@
 | 120 | [染陌同学](https://github.com/answershuto) <sub>&#64;answershuto</sub> | **4,392** | 30 | <sub>HangZhou, China</sub> |
 | 121 | [Yiyu He](https://github.com/dead-horse) <sub>&#64;dead-horse</sub> | **4,385** | 126 | <sub>Hangzhou, China</sub> |
 | 122 | [Sukka](https://github.com/SukkaW) <sub>&#64;SukkaW</sub> | **4,364** | 384 | <sub>City of Science which may or ma…</sub> |
-| 123 | [BySocket](https://github.com/JeffLi1993) <sub>&#64;JeffLi1993</sub> | **4,345** | 89 | <sub>HangZhou, China</sub> |
+| 123 | [BySocket](https://github.com/JeffLi1993) <sub>&#64;JeffLi1993</sub> | **4,346** | 89 | <sub>HangZhou, China</sub> |
 | 124 | [HuKai](https://github.com/kesenhoo) <sub>&#64;kesenhoo</sub> | **4,332** | 22 | <sub>Shanghai , China</sub> |
 | 125 | [longpanda](https://github.com/ventoy) <sub>&#64;ventoy</sub> | **4,272** | 24 | <sub>China</sub> |
 | 126 | [Xintao](https://github.com/xinntao) <sub>&#64;xinntao</sub> | **4,189** | 68 | <sub>Shenzhen, China</sub> |
@@ -815,7 +815,7 @@
 | 181 | [Feei](https://github.com/FeeiCN) <sub>&#64;FeeiCN</sub> | **3,215** | 17 | <sub>Hangzhou, China</sub> |
 | 182 | [ZOMI](https://github.com/chenzomi12) <sub>&#64;chenzomi12</sub> | **3,207** | 6 | <sub>China</sub> |
 | 183 | [Orange Pi](https://github.com/orangepi-xunlong) <sub>&#64;orangepi-xunlong</sub> | **3,179** | 48 | <sub>shenzhen,guangdong,china</sub> |
-| 184 | [Andy Stewart](https://github.com/manateelazycat) <sub>&#64;manateelazycat</sub> | **3,174** | 161 | <sub>China</sub> |
+| 184 | [Andy Stewart](https://github.com/manateelazycat) <sub>&#64;manateelazycat</sub> | **3,173** | 161 | <sub>China</sub> |
 | 185 | [chybeta](https://github.com/CHYbeta) <sub>&#64;CHYbeta</sub> | **3,142** | 36 | <sub>China</sub> |
 | 186 | [Guangchuang Yu](https://github.com/GuangchuangYu) <sub>&#64;GuangchuangYu</sub> | **3,141** | 108 | <sub>Guangzhou, China</sub> |
 | 187 | [CVMart](https://github.com/extreme-assistant) <sub>&#64;extreme-assistant</sub> | **3,133** | 47 | <sub>Shenzhen,china</sub> |
@@ -840,7 +840,7 @@
 | 206 | [SmallTou](https://github.com/small-tou) <sub>&#64;small-tou</sub> | **2,875** | 170 | <sub>china</sub> |
 | 207 | [enoyao](https://github.com/Wscats) <sub>&#64;Wscats</sub> | **2,857** | 105 | <sub>ShenZhen, China</sub> |
 | 208 | [Gordon](https://github.com/woai3c) <sub>&#64;woai3c</sub> | **2,804** | 73 | <sub>Beijing, China</sub> |
-| 209 | [彭于斌](https://github.com/archibate) <sub>&#64;archibate</sub> | **2,789** | 178 | <sub>Shanghai, China</sub> |
+| 209 | [彭于斌](https://github.com/archibate) <sub>&#64;archibate</sub> | **2,788** | 178 | <sub>Shanghai, China</sub> |
 | 210 | [WeChat](https://github.com/tencent-wechat) <sub>&#64;tencent-wechat</sub> | **2,774** | 2 | <sub>China</sub> |
 | 211 | [题叶](https://github.com/tiye) <sub>&#64;tiye</sub> | **2,762** | 167 | <sub>Shanghai, China</sub> |
 | 212 | [Shiqi Yu](https://github.com/ShiqiYu) <sub>&#64;ShiqiYu</sub> | **2,756** | 13 | <sub>Shenzhen, Guangdong Province, C…</sub> |
@@ -892,7 +892,7 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [郭飞](https://github.com/guofei9987) <sub>&#64;guofei9987</sub> | **2,455** | 55 | <sub>China</sub> |
 | 252 | [Chenggang Zhao](https://github.com/LyricZhao) <sub>&#64;LyricZhao</sub> | **2,446** | 73 | <sub>Hangzhou, China</sub> |
-| 253 | [辉鸭蛋](https://github.com/huiyadanli) <sub>&#64;huiyadanli</sub> | **2,424** | 43 | <sub>Hangzhou,China</sub> |
+| 253 | [辉鸭蛋](https://github.com/huiyadanli) <sub>&#64;huiyadanli</sub> | **2,425** | 43 | <sub>Hangzhou,China</sub> |
 | 254 | [OpenGithubs](https://github.com/OpenGithubs) <sub>&#64;OpenGithubs</sub> | **2,414** | 64 | <sub>China</sub> |
 | 255 | [Benny Huo](https://github.com/bennyhuo) <sub>&#64;bennyhuo</sub> | **2,412** | 111 | <sub>Beijing</sub> |
 | 256 | [Ming Xu (徐明)](https://github.com/shibing624) <sub>&#64;shibing624</sub> | **2,412** | 95 | <sub>Beijing, China</sub> |
@@ -1126,8 +1126,8 @@
 | 484 | [二货爱吃白萝卜](https://github.com/zombieJ) <sub>&#64;zombieJ</sub> | **1,437** | 92 | <sub>Shanghai, China</sub> |
 | 485 | [Allen Sun](https://github.com/allencloud) <sub>&#64;allencloud</sub> | **1,429** | 105 | <sub>Hangzhou, China</sub> |
 | 486 | [Awe](https://github.com/hilongjw) <sub>&#64;hilongjw</sub> | **1,429** | 82 | <sub>Chengdu, China</sub> |
-| 487 | [07akioni](https://github.com/07akioni) <sub>&#64;07akioni</sub> | **1,422** | 119 | <sub>China</sub> |
-| 488 | [Huan Du](https://github.com/huandu) <sub>&#64;huandu</sub> | **1,422** | 65 | <sub>Beijing, China</sub> |
+| 487 | [Huan Du](https://github.com/huandu) <sub>&#64;huandu</sub> | **1,422** | 65 | <sub>Beijing, China</sub> |
+| 488 | [07akioni](https://github.com/07akioni) <sub>&#64;07akioni</sub> | **1,421** | 119 | <sub>China</sub> |
 | 489 | [SharingSource](https://github.com/SharingSource) <sub>&#64;SharingSource</sub> | **1,420** | 7 | <sub>China</sub> |
 | 490 | [老马啸西风](https://github.com/houbb) <sub>&#64;houbb</sub> | **1,419** | 66 | <sub>shanghai&#64;china</sub> |
 | 491 | [Jinde.Song](https://github.com/Juude) <sub>&#64;Juude</sub> | **1,417** | 85 | <sub>HangZhou,China</sub> |
@@ -1256,7 +1256,7 @@
 | 606 | [stone](https://github.com/xmuSistone) <sub>&#64;xmuSistone</sub> | **1,196** | 18 | <sub>Hangzhou, Zhejiang, China</sub> |
 | 607 | [zhang wei](https://github.com/weihuoya) <sub>&#64;weihuoya</sub> | **1,194** | 55 | <sub>China</sub> |
 | 608 | [ThinkPHP](https://github.com/liu21st) <sub>&#64;liu21st</sub> | **1,194** | 10 | <sub>ShangHai,China</sub> |
-| 609 | [Robert Shaw](https://github.com/xiaoluoboding) <sub>&#64;xiaoluoboding</sub> | **1,190** | 104 | <sub>Dali, China</sub> |
+| 609 | [Robert Shaw](https://github.com/xiaoluoboding) <sub>&#64;xiaoluoboding</sub> | **1,191** | 104 | <sub>Dali, China</sub> |
 | 610 | [w4lle](https://github.com/w4lle) <sub>&#64;w4lle</sub> | **1,186** | 47 | <sub>Hangzhou,China</sub> |
 | 611 | [程序员江湖](https://github.com/h2pl) <sub>&#64;h2pl</sub> | **1,182** | 75 | <sub>China</sub> |
 | 612 | [Fei Liang](https://github.com/liangfeidotme) <sub>&#64;liangfeidotme</sub> | **1,181** | 28 | <sub>Hangzhou, Zhejiang, China</sub> |
@@ -1552,8 +1552,8 @@
 | 894 | [ACh Sulfate](https://github.com/cinit) <sub>&#64;cinit</sub> | **859** | 39 | <sub>China</sub> |
 | 895 | [huangruiteng](https://github.com/huangruiteng) <sub>&#64;huangruiteng</sub> | **859** | 25 | <sub>Beijing</sub> |
 | 896 | [Yi Yang](https://github.com/Leopoldthecoder) <sub>&#64;Leopoldthecoder</sub> | **858** | 46 | <sub>Shanghai, China</sub> |
-| 897 | [snowdream](https://github.com/snowdream) <sub>&#64;snowdream</sub> | **856** | 102 | <sub>China</sub> |
-| 898 | [Tao Yang](https://github.com/ninehills) <sub>&#64;ninehills</sub> | **855** | 253 | <sub>Tianjin, China</sub> |
+| 897 | [Tao Yang](https://github.com/ninehills) <sub>&#64;ninehills</sub> | **856** | 253 | <sub>Tianjin, China</sub> |
+| 898 | [snowdream](https://github.com/snowdream) <sub>&#64;snowdream</sub> | **856** | 102 | <sub>China</sub> |
 | 899 | [Xiaolong Zuo](https://github.com/xiaolongzuo) <sub>&#64;xiaolongzuo</sub> | **855** | 31 | <sub>Bei Jing in China</sub> |
 | 900 | [Rui](https://github.com/ray-cast) <sub>&#64;ray-cast</sub> | **855** | 21 | <sub>Wuhan</sub> |
 | 901 | [Yan Zeng](https://github.com/zengyan-97) <sub>&#64;zengyan-97</sub> | **855** | 8 | <sub>Beijing</sub> |
@@ -1622,8 +1622,8 @@
 | 964 | [咕咚](https://github.com/maoruibin) <sub>&#64;maoruibin</sub> | **808** | 81 | <sub>Beijing</sub> |
 | 965 | [JJ Ying](https://github.com/JJYing) <sub>&#64;JJYing</sub> | **808** | 38 | <sub>Shanghai, China</sub> |
 | 966 | [Tong He](https://github.com/hetong007) <sub>&#64;hetong007</sub> | **807** | 80 | <sub>Shanghai</sub> |
-| 967 | [CHENG Jean](https://github.com/gatieme) <sub>&#64;gatieme</sub> | **807** | 53 | <sub>Hang Zhou, Zhe Jiang, China</sub> |
-| 968 | [moxiaoxi](https://github.com/mo-xiaoxi) <sub>&#64;mo-xiaoxi</sub> | **806** | 93 | <sub>China</sub> |
+| 967 | [moxiaoxi](https://github.com/mo-xiaoxi) <sub>&#64;mo-xiaoxi</sub> | **806** | 93 | <sub>China</sub> |
+| 968 | [CHENG Jean](https://github.com/gatieme) <sub>&#64;gatieme</sub> | **806** | 53 | <sub>Hang Zhou, Zhe Jiang, China</sub> |
 | 969 | [ken stone](https://github.com/kenstone2026) <sub>&#64;kenstone2026</sub> | **804** | 82 | <sub>Nanjing</sub> |
 | 970 | [kris](https://github.com/Kr1s77) <sub>&#64;Kr1s77</sub> | **804** | 12 | <sub>china</sub> |
 | 971 | [DeMinds](https://github.com/ipader) <sub>&#64;ipader</sub> | **802** | 8 | <sub>Suzhou, China</sub> |

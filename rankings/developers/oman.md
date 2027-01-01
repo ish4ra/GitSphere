@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/pylover"><img src="https://avatars.githubusercontent.com/u/1302253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pylover"><b>Vahid</b></a><br><sub>&#64;pylover</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">207</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/prp-e"><img src="https://avatars.githubusercontent.com/u/1078404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prp-e"><b>Muhammadreza Haghiri</b></a><br><sub>&#64;prp-e</sub></td>
 <td align="right"><b>398</b></td>
-<td align="right">350</td>
+<td align="right">352</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
 <tr>

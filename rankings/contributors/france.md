@@ -890,6 +890,15 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/Progi1984"><img src="https://avatars.githubusercontent.com/u/1533248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Progi1984"><b>Progi1984</b></a><br><sub>&#64;Progi1984 · 244 followers</sub></td>
+<td align="right"><b>4,699</b></td>
+<td align="right">2,309</td>
+<td align="right">646</td>
+<td align="right">1,412</td>
+<td align="right">323</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/neolao"><img src="https://avatars.githubusercontent.com/u/149506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neolao"><b>neolao</b></a><br><sub>&#64;neolao · 87 followers</sub></td>
 <td align="right"><b>4,653</b></td>
 <td align="right">4,635</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Nadrieril"><img src="https://avatars.githubusercontent.com/u/6783654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadrieril"><b>Nadrieril</b></a><br><sub>&#64;Nadrieril · 141 followers</sub></td>
 <td align="right"><b>4,633</b></td>
 <td align="right">3,834</td>
@@ -907,22 +916,13 @@
 <td align="right">58</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/angristan"><img src="https://avatars.githubusercontent.com/u/11699655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angristan"><b>Stanislas</b></a><br><sub>&#64;angristan · 2,292 followers</sub></td>
 <td align="right"><b>4,623</b></td>
 <td align="right">4,173</td>
 <td align="right">254</td>
 <td align="right">33</td>
 <td align="right">112</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/rouault"><img src="https://avatars.githubusercontent.com/u/1192433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rouault"><b>Even Rouault</b></a><br><sub>&#64;rouault · 862 followers</sub></td>
-<td align="right"><b>4,576</b></td>
-<td align="right">2,869</td>
-<td align="right">901</td>
-<td align="right">751</td>
-<td align="right">44</td>
 </tr>
 </tbody>
 </table>
@@ -934,9 +934,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Pascal Thomet](https://github.com/pthom) <sub>&#64;pthom</sub> | **4,560** | 4,453 | 62 | 0 | 23 |
-| 102 | [Christophe Hurpeau](https://github.com/christophehurpeau) <sub>&#64;christophehurpeau</sub> | **4,490** | 2,524 | 628 | 1,261 | 73 |
-| 103 | [Progi1984](https://github.com/Progi1984) <sub>&#64;Progi1984</sub> | **4,452** | 2,166 | 575 | 1,381 | 322 |
+| 101 | [Even Rouault](https://github.com/rouault) <sub>&#64;rouault</sub> | **4,576** | 2,869 | 901 | 751 | 44 |
+| 102 | [Pascal Thomet](https://github.com/pthom) <sub>&#64;pthom</sub> | **4,560** | 4,453 | 62 | 0 | 23 |
+| 103 | [Christophe Hurpeau](https://github.com/christophehurpeau) <sub>&#64;christophehurpeau</sub> | **4,490** | 2,524 | 628 | 1,261 | 73 |
 | 104 | [Christophe Dervieux](https://github.com/cderv) <sub>&#64;cderv</sub> | **4,439** | 2,986 | 767 | 256 | 376 |
 | 105 | [Joel Wurtz](https://github.com/joelwurtz) <sub>&#64;joelwurtz</sub> | **4,397** | 4,144 | 208 | 25 | 7 |
 | 106 | [Adrien Brault](https://github.com/adrienbrault) <sub>&#64;adrienbrault</sub> | **4,395** | 3,931 | 435 | 1 | 3 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,308 of 2,497 discovered developers (1,189 awaiting measurement).
+- **Measured:** 1,309 of 2,499 discovered developers (1,190 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 195 in round 1.

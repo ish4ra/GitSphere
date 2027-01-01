@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/vahan-sahakyan"><img src="https://avatars.githubusercontent.com/u/52359994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahan-sahakyan"><b>Vahan Sahakyan</b></a><br><sub>&#64;vahan-sahakyan</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>474</b></td>
 <td align="right">64</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/dannote"><img src="https://avatars.githubusercontent.com/u/2206583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannote"><b>Danila Poyarkov</b></a><br><sub>&#64;dannote</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">127</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -938,7 +938,7 @@
 | 296 | [dmartiro](https://github.com/davitMartirosyan) <sub>&#64;davitMartirosyan</sub> | **28** | 57 | <sub>Yerevan</sub> |
 | 297 | [Max Andreev](https://github.com/Maksandre) <sub>&#64;Maksandre</sub> | **28** | 54 | <sub>Armenia</sub> |
 | 298 | [Ren • rf0x3d](https://github.com/rfoxxxy) <sub>&#64;rfoxxxy</sub> | **28** | 49 | <sub>Yerevan, Armenia</sub> |
-| 299 | [Hovhannes Babayan](https://github.com/bhovhannes) <sub>&#64;bhovhannes</sub> | **28** | 35 | <sub>Yerevan, Armenia</sub> |
+| 299 | [Hovhannes Babayan](https://github.com/bhovhannes) <sub>&#64;bhovhannes</sub> | **28** | 36 | <sub>Yerevan, Armenia</sub> |
 | 300 | [Anny](https://github.com/annykh) <sub>&#64;annykh</sub> | **28** | 27 | <sub>Armenia</sub> |
 | 301 | [Ashot Khanamiryan](https://github.com/khanamiryan) <sub>&#64;khanamiryan</sub> | **28** | 27 | <sub>Yerevan</sub> |
 | 302 | [Aleksandr Grishutin](https://github.com/rationalex) <sub>&#64;rationalex</sub> | **28** | 21 | <sub>Yerevan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,427 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 102 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

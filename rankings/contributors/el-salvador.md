@@ -395,6 +395,15 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beihaili"><b>bhbtc1337</b></a><br><sub>&#64;beihaili · 34 followers</sub></td>
+<td align="right"><b>1,066</b></td>
+<td align="right">810</td>
+<td align="right">129</td>
+<td align="right">31</td>
+<td align="right">75</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/MauricioDMO"><img src="https://avatars.githubusercontent.com/u/72010162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MauricioDMO"><b>MauricioDMO</b></a><br><sub>&#64;MauricioDMO · 3 followers</sub></td>
 <td align="right"><b>1,037</b></td>
 <td align="right">997</td>
@@ -403,7 +412,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Meybe-1in"><img src="https://avatars.githubusercontent.com/u/117104583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Meybe-1in"><b>Dayana Claros</b></a><br><sub>&#64;Meybe-1in · 0 followers</sub></td>
 <td align="right"><b>1,023</b></td>
 <td align="right">778</td>
@@ -412,7 +421,7 @@
 <td align="right">32</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/kr0nicas"><img src="https://avatars.githubusercontent.com/u/1317561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kr0nicas"><b>Jorge Ochoa</b></a><br><sub>&#64;kr0nicas · 4 followers</sub></td>
 <td align="right"><b>990</b></td>
 <td align="right">805</td>
@@ -421,22 +430,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/franc1sc0sv"><img src="https://avatars.githubusercontent.com/u/105018289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franc1sc0sv"><b>Francisco Hernandez</b></a><br><sub>&#64;franc1sc0sv · 7 followers</sub></td>
 <td align="right"><b>990</b></td>
 <td align="right">663</td>
 <td align="right">289</td>
 <td align="right">14</td>
 <td align="right">6</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/beihaili"><img src="https://avatars.githubusercontent.com/u/90946134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beihaili"><b>bhbtc1337</b></a><br><sub>&#64;beihaili · 34 followers</sub></td>
-<td align="right"><b>980</b></td>
-<td align="right">720</td>
-<td align="right">130</td>
-<td align="right">31</td>
-<td align="right">75</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,569 of 1,774 discovered developers (205 awaiting measurement).
+- **Measured:** 1,571 of 1,774 discovered developers (203 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 24 Dec 2026.

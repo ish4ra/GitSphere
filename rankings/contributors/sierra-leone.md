@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/matmovesl-oss"><img src="https://avatars.githubusercontent.com/u/276712161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matmovesl-oss"><b>MatMove</b></a><br><sub>&#64;matmovesl-oss · 0 followers</sub></td>
-<td align="right"><b>1,507</b></td>
-<td align="right">1,161</td>
-<td align="right">338</td>
+<td align="right"><b>1,527</b></td>
+<td align="right">1,171</td>
+<td align="right">348</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -1257,7 +1257,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Momodu Kamara-Kolleh](https://github.com/mkk2026) <sub>&#64;mkk2026</sub> | **506** | #11 |
-| 🥈 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **338** | #6 |
+| 🥈 | [MatMove](https://github.com/matmovesl-oss) <sub>&#64;matmovesl-oss</sub> | **348** | #6 |
 | 🥉 | [Alhaji Abu Koroma](https://github.com/koromaalhajiabu) <sub>&#64;koromaalhajiabu</sub> | **314** | #1 |
 | 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **275** | #5 |
 | 5 | [Hawa Kallon](https://github.com/HawaKallon) <sub>&#64;HawaKallon</sub> | **168** | #3 |

@@ -1259,11 +1259,11 @@
 | 415 | [Vadym Raksha](https://github.com/hasdfa) <sub>&#64;hasdfa</sub> | **579** | 330 | 183 | 17 | 17 |
 | 416 | [Ondro Mihályi](https://github.com/OndroMih) <sub>&#64;OndroMih</sub> | **576** | 285 | 102 | 160 | 20 |
 | 417 | [Jakub Rak](https://github.com/KrabCode) <sub>&#64;KrabCode</sub> | **575** | 568 | 0 | 0 | 3 |
-| 418 | [David Hanina](https://github.com/duzda) <sub>&#64;duzda</sub> | **571** | 182 | 145 | 220 | 18 |
-| 419 | [Sergey Royz](https://github.com/zjor) <sub>&#64;zjor</sub> | **568** | 528 | 30 | 0 | 0 |
-| 420 | [Janko Marohnić](https://github.com/janko) <sub>&#64;janko</sub> | **565** | 479 | 24 | 24 | 28 |
-| 421 | [PetrB](https://github.com/pettik) <sub>&#64;pettik</sub> | **563** | 553 | 0 | 0 | 0 |
-| 422 | [Jan Pecha](https://github.com/janpecha) <sub>&#64;janpecha</sub> | **562** | 549 | 13 | 0 | 0 |
+| 418 | [Sergey Royz](https://github.com/zjor) <sub>&#64;zjor</sub> | **568** | 528 | 30 | 0 | 0 |
+| 419 | [Janko Marohnić](https://github.com/janko) <sub>&#64;janko</sub> | **565** | 479 | 24 | 24 | 28 |
+| 420 | [PetrB](https://github.com/pettik) <sub>&#64;pettik</sub> | **563** | 553 | 0 | 0 | 0 |
+| 421 | [Jan Pecha](https://github.com/janpecha) <sub>&#64;janpecha</sub> | **562** | 549 | 13 | 0 | 0 |
+| 422 | [David Hanina](https://github.com/duzda) <sub>&#64;duzda</sub> | **562** | 173 | 145 | 220 | 18 |
 | 423 | [Jan Kelin](https://github.com/jkelin) <sub>&#64;jkelin</sub> | **555** | 490 | 23 | 4 | 14 |
 | 424 | [Henrich Lauko](https://github.com/xlauko) <sub>&#64;xlauko</sub> | **554** | 117 | 181 | 256 | 0 |
 | 425 | [Tomáš Karabela](https://github.com/tkarabela) <sub>&#64;tkarabela</sub> | **553** | 536 | 2 | 0 | 5 |
@@ -1478,12 +1478,12 @@
 | 626 | [SonGokussj4](https://github.com/SonGokussj4) <sub>&#64;SonGokussj4</sub> | **284** | 273 | 3 | 0 | 7 |
 | 627 | [Vojtěch Perník](https://github.com/pervoj) <sub>&#64;pervoj</sub> | **283** | 268 | 8 | 0 | 2 |
 | 628 | [Soong-Vilda](https://github.com/SoongVilda) <sub>&#64;SoongVilda</sub> | **282** | 152 | 92 | 2 | 21 |
-| 629 | [Jan Heder](https://github.com/janheder) <sub>&#64;janheder</sub> | **277** | 273 | 0 | 0 | 0 |
-| 630 | [Mirek Kratochvil](https://github.com/exaexa) <sub>&#64;exaexa</sub> | **277** | 195 | 28 | 26 | 16 |
-| 631 | [Jan Novopacký](https://github.com/Newpaw) <sub>&#64;Newpaw</sub> | **276** | 250 | 14 | 0 | 0 |
-| 632 | [Lukáš Němec](https://github.com/lunemec) <sub>&#64;lunemec</sub> | **276** | 238 | 33 | 1 | 0 |
-| 633 | [Martin Michálek](https://github.com/machal) <sub>&#64;machal</sub> | **271** | 236 | 3 | 0 | 27 |
-| 634 | [Katarína Kubašková](https://github.com/katty-kub) <sub>&#64;katty-kub</sub> | **270** | 161 | 76 | 0 | 12 |
+| 629 | [Katarína Kubašková](https://github.com/katty-kub) <sub>&#64;katty-kub</sub> | **280** | 166 | 86 | 0 | 12 |
+| 630 | [Jan Heder](https://github.com/janheder) <sub>&#64;janheder</sub> | **277** | 273 | 0 | 0 | 0 |
+| 631 | [Mirek Kratochvil](https://github.com/exaexa) <sub>&#64;exaexa</sub> | **277** | 195 | 28 | 26 | 16 |
+| 632 | [Jan Novopacký](https://github.com/Newpaw) <sub>&#64;Newpaw</sub> | **276** | 250 | 14 | 0 | 0 |
+| 633 | [Lukáš Němec](https://github.com/lunemec) <sub>&#64;lunemec</sub> | **276** | 238 | 33 | 1 | 0 |
+| 634 | [Martin Michálek](https://github.com/machal) <sub>&#64;machal</sub> | **271** | 236 | 3 | 0 | 27 |
 | 635 | [Lasta Apps](https://github.com/Lastaapps) <sub>&#64;Lastaapps</sub> | **269** | 254 | 2 | 6 | 3 |
 | 636 | [Petr Knap](https://github.com/petrknap) <sub>&#64;petrknap</sub> | **269** | 172 | 92 | 2 | 0 |
 | 637 | [Tomas Sykora, jr.](https://github.com/syky27) <sub>&#64;syky27</sub> | **269** | 161 | 66 | 0 | 26 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,445 of 2,492 discovered developers (1,047 awaiting measurement).
+- **Measured:** 1,445 of 2,490 discovered developers (1,045 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.

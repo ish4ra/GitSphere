@@ -995,7 +995,7 @@
 | 353 | [Fatimata Bintou Kante](https://github.com/fatimaKantehh) <sub>&#64;fatimaKantehh</sub> | **12** | 23 | <sub>Dakar, Senegal</sub> |
 | 354 | [Marième KAMARA](https://github.com/MariemeKmr) <sub>&#64;MariemeKmr</sub> | **12** | 22 | <sub>Dakar, Senegal</sub> |
 | 355 | [Dax](https://github.com/dixxtrap) <sub>&#64;dixxtrap</sub> | **12** | 20 | <sub>Senegal/Dakar</sub> |
-| 356 | [Ibrahima Sory SANÉ](https://github.com/Tamact) <sub>&#64;Tamact</sub> | **12** | 18 | <sub>Dakar/Senegal</sub> |
+| 356 | [Ibrahima Sory SANÉ](https://github.com/Tamact) <sub>&#64;Tamact</sub> | **12** | 19 | <sub>Dakar/Senegal</sub> |
 | 357 | [ADN](https://github.com/AbabacarDieneNdiaye) <sub>&#64;AbabacarDieneNdiaye</sub> | **12** | 16 | <sub>Dakar, Sénégal</sub> |
 | 358 | [Abdou Karim Cissokho](https://github.com/akatech) <sub>&#64;akatech</sub> | **12** | 15 | <sub>Dakar Sénégal</sub> |
 | 359 | [Mouhamadou Diouf](https://github.com/LeM2003) <sub>&#64;LeM2003</sub> | **12** | 14 | <sub>Dakar, Senegal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,696 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,695 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

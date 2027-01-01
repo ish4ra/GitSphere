@@ -238,7 +238,7 @@
   {"rank":229,"id":"U_kgDOFH9GtQ","login":"iwebxstudio","name":"iwebxstudio","url":"https://github.com/iwebxstudio","avatarUrl":"https://avatars.githubusercontent.com/u/343885493?s=80&v=4","followers":2,"publicRepos":5,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":230,"id":"U_kgDOCA70aA","login":"JackyDev111","name":"HP IT | Tech","url":"https://github.com/JackyDev111","avatarUrl":"https://avatars.githubusercontent.com/u/135197800?s=80&v=4","followers":2,"publicRepos":5,"location":"Vientiane, Laos","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":231,"id":"U_kgDODfx0tw","login":"ksonex777-pixel","name":"GitHub Scratch","url":"https://github.com/ksonex777-pixel","avatarUrl":"https://avatars.githubusercontent.com/u/234648759?s=80&v=4","followers":2,"publicRepos":5,"location":"Vientiane","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
-  {"rank":232,"id":"MDQ6VXNlcjUxMTU0NDk1","login":"lomondev","name":"Lomon Sihalath","url":"https://github.com/lomondev","avatarUrl":"https://avatars.githubusercontent.com/u/51154495?s=80&v=4","followers":2,"publicRepos":5,"location":"LAOS","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":232,"id":"MDQ6VXNlcjUxMTU0NDk1","login":"lomondev","name":"Lomon Sihalath","url":"https://github.com/lomondev","avatarUrl":"https://avatars.githubusercontent.com/u/51154495?s=80&v=4","followers":2,"publicRepos":5,"location":"LAOS","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":233,"id":"U_kgDODVzJ_g","login":"rampheng27-byte","name":"PHENG","url":"https://github.com/rampheng27-byte","avatarUrl":"https://avatars.githubusercontent.com/u/224184830?s=80&v=4","followers":2,"publicRepos":5,"location":"District, P.O.Box 3147, Vientiane, Lao P.D.R","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":234,"id":"U_kgDOCsIm6A","login":"stym2156","name":"Anso","url":"https://github.com/stym2156","avatarUrl":"https://avatars.githubusercontent.com/u/180496104?s=80&v=4","followers":2,"publicRepos":5,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":235,"id":"MDQ6VXNlcjQyMzgwNjE3","login":"vrushabhranpariya","name":"Vrushabh Ranpariya","url":"https://github.com/vrushabhranpariya","avatarUrl":"https://avatars.githubusercontent.com/u/42380617?s=80&v=4","followers":2,"publicRepos":5,"location":"Vientiane, Laos","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -703,8 +703,8 @@
   {"rank":694,"id":"MDQ6VXNlcjU1Nzc0ODE5","login":"yuaomee","name":null,"url":"https://github.com/yuaomee","avatarUrl":"https://avatars.githubusercontent.com/u/55774819?s=80&v=4","followers":0,"publicRepos":0,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-27"},
   {"rank":695,"id":"U_kgDOECgUHg","login":"z113772460-sudo","name":"国旗哥哥","url":"https://github.com/z113772460-sudo","avatarUrl":"https://avatars.githubusercontent.com/u/271062046?s=80&v=4","followers":0,"publicRepos":0,"location":"laos","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "ec3d80000e2c5074",
-"updatedAt": "2027-01-01T08:54:40.583Z",
+"contentHash": "8a97c9c92f27ead7",
+"updatedAt": "2027-01-01T09:35:57.699Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T08:54:40.583Z"
+"generatedAt": "2027-01-01T09:35:57.699Z"
 }

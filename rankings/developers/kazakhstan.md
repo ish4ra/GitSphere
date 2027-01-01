@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">49</td>
-<td><sub>Kazakhstan, Atyrau</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/Alex009"><img src="https://avatars.githubusercontent.com/u/5010169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alex009"><b>Aleksey Mikhailov</b></a><br><sub>&#64;Alex009</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">85</td>
 <td><sub>Astana</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit</sub></td>
+<td align="right"><b>381</b></td>
+<td align="right">49</td>
+<td><sub>Kazakhstan, Atyrau</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>

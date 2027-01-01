@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T02:59:45.746Z",
 "terms": {"count":142,"fingerprint":"142:28ed5228"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Hong Kong","kind":"users","queue":[{"metric":[0,0],"created":["2012-07-14T06:44:57Z","2014-12-05T10:07:24Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:44:56Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:45.746Z","stats":{"splits":57,"leaves":56,"pages":514}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":571,"pages":514,"accounts":23941},
-"updatedAt": "2026-11-23T02:59:45.746Z"
+"stats": {"requests":577,"pages":520,"accounts":24200},
+"updatedAt": "2027-01-01T09:14:16.253Z"
 }

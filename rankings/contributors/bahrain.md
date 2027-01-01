@@ -143,20 +143,20 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Maaz-24503"><img src="https://avatars.githubusercontent.com/u/103533417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maaz-24503"><b>Maaz Karim</b></a><br><sub>&#64;Maaz-24503 · 16 followers</sub></td>
-<td align="right"><b>976</b></td>
-<td align="right">972</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/Kwaddo"><img src="https://avatars.githubusercontent.com/u/139044444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwaddo"><b>Quad</b></a><br><sub>&#64;Kwaddo · 13 followers</sub></td>
 <td align="right"><b>961</b></td>
 <td align="right">915</td>
 <td align="right">41</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/Maaz-24503"><img src="https://avatars.githubusercontent.com/u/103533417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maaz-24503"><b>Maaz Karim</b></a><br><sub>&#64;Maaz-24503 · 16 followers</sub></td>
+<td align="right"><b>945</b></td>
+<td align="right">941</td>
+<td align="right">2</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>

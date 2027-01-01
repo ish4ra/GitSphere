@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/sottlmarek"><img src="https://avatars.githubusercontent.com/u/40571887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sottlmarek"><b>Marek Šottl</b></a><br><sub>&#64;sottlmarek</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">12</td>
+<td><sub>Prague</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/msadowski"><img src="https://avatars.githubusercontent.com/u/6543766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msadowski"><b>Mateusz Sadowski</b></a><br><sub>&#64;msadowski</sub></td>
 <td align="right"><b>396</b></td>
 <td align="right">41</td>
 <td><sub>Prague, Czech Republic</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/sottlmarek"><img src="https://avatars.githubusercontent.com/u/40571887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sottlmarek"><b>Marek Šottl</b></a><br><sub>&#64;sottlmarek</sub></td>
-<td align="right"><b>396</b></td>
-<td align="right">12</td>
-<td><sub>Prague</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -759,7 +759,7 @@
 | 125 | [Vadim Rutkovsky](https://github.com/vrutkovs) <sub>&#64;vrutkovs</sub> | **244** | 557 | <sub>Brno, CZ</sub> |
 | 126 | [Miha Zupan](https://github.com/MihaZupan) <sub>&#64;MihaZupan</sub> | **244** | 84 | <sub>Prague, Czech Republic</sub> |
 | 127 | [jakubtomsu](https://github.com/jakubtomsu) <sub>&#64;jakubtomsu</sub> | **240** | 58 | <sub>Prague</sub> |
-| 128 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **238** | 553 | <sub>Brno, Czech republic</sub> |
+| 128 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **237** | 553 | <sub>Brno, Czech republic</sub> |
 | 129 | [Vojtech Vitek (golang.cz)](https://github.com/VojtechVitek) <sub>&#64;VojtechVitek</sub> | **235** | 83 | <sub>Prague</sub> |
 | 130 | [Josef Pihrt](https://github.com/josefpihrt) <sub>&#64;josefpihrt</sub> | **234** | 17 | <sub>Prague, Czech Republic</sub> |
 | 131 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **230** | 92 | <sub>Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

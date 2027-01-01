@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/oarabilekoore"><img src="https://avatars.githubusercontent.com/u/153186345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oarabilekoore"><b>Oarabile Koore</b></a><br><sub>&#64;oarabilekoore</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
