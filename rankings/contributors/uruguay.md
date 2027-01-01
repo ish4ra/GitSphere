@@ -350,15 +350,6 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/dcotelo"><img src="https://avatars.githubusercontent.com/u/50673035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcotelo"><b>Diego Cotelo</b></a><br><sub>&#64;dcotelo · 14 followers</sub></td>
-<td align="right"><b>1,980</b></td>
-<td align="right">961</td>
-<td align="right">558</td>
-<td align="right">104</td>
-<td align="right">336</td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/chewax"><img src="https://avatars.githubusercontent.com/u/7167355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chewax"><b>Daniel Waksman</b></a><br><sub>&#64;chewax · 12 followers</sub></td>
 <td align="right"><b>1,978</b></td>
 <td align="right">1,274</td>
@@ -367,7 +358,7 @@
 <td align="right">224</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/joaquin-p-olivera"><img src="https://avatars.githubusercontent.com/u/63006487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaquin-p-olivera"><b>Joaquín</b></a><br><sub>&#64;joaquin-p-olivera · 9 followers</sub></td>
 <td align="right"><b>1,893</b></td>
 <td align="right">777</td>
@@ -376,13 +367,22 @@
 <td align="right">350</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/IP-Mattos"><img src="https://avatars.githubusercontent.com/u/76266733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IP-Mattos"><b>Ivan Ignacio Peña Mattos</b></a><br><sub>&#64;IP-Mattos · 7 followers</sub></td>
 <td align="right"><b>1,892</b></td>
 <td align="right">1,829</td>
 <td align="right">50</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/dcotelo"><img src="https://avatars.githubusercontent.com/u/50673035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcotelo"><b>Diego Cotelo</b></a><br><sub>&#64;dcotelo · 14 followers</sub></td>
+<td align="right"><b>1,878</b></td>
+<td align="right">846</td>
+<td align="right">544</td>
+<td align="right">135</td>
+<td align="right">331</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/yanquisalexander"><img src="https://avatars.githubusercontent.com/u/53713818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanquisalexander"><b>Alexander Barrios</b></a><br><sub>&#64;yanquisalexander · 21 followers</sub></td>
-<td align="right"><b>1,631</b></td>
-<td align="right">1,619</td>
+<td align="right"><b>1,627</b></td>
+<td align="right">1,615</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">3</td>
@@ -1895,7 +1895,7 @@
 | 7 | [guidodinello](https://github.com/guidodinello) <sub>&#64;guidodinello</sub> | **320** | #17 |
 | 8 | [Juan Manuel Pereira](https://github.com/jotaemepereira) <sub>&#64;jotaemepereira</sub> | **249** | #98 |
 | 9 | [Lucas Lois](https://github.com/lucasloisp) <sub>&#64;lucasloisp</sub> | **167** | #99 |
-| 10 | [Joaquín](https://github.com/joaquin-p-olivera) <sub>&#64;joaquin-p-olivera</sub> | **134** | #39 |
+| 10 | [Diego Cotelo](https://github.com/dcotelo) <sub>&#64;dcotelo</sub> | **135** | #40 |
 
 </details>
 
@@ -1911,9 +1911,9 @@
 | 5 | [Fernando Falcon](https://github.com/ferfalcon) <sub>&#64;ferfalcon</sub> | **441** | #22 |
 | 6 | [Albert Alov](https://github.com/vola-trebla) <sub>&#64;vola-trebla</sub> | **397** | #26 |
 | 7 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **375** | #27 |
-| 8 | [Joaquín](https://github.com/joaquin-p-olivera) <sub>&#64;joaquin-p-olivera</sub> | **350** | #39 |
-| 9 | [Diego Cotelo](https://github.com/dcotelo) <sub>&#64;dcotelo</sub> | **336** | #37 |
-| 10 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **331** | #8 |
+| 8 | [Joaquín](https://github.com/joaquin-p-olivera) <sub>&#64;joaquin-p-olivera</sub> | **350** | #38 |
+| 9 | [Daniel Cadenas](https://github.com/dcadenas) <sub>&#64;dcadenas</sub> | **331** | #8 |
+| 10 | [Diego Cotelo](https://github.com/dcotelo) <sub>&#64;dcotelo</sub> | **331** | #40 |
 
 </details>
 

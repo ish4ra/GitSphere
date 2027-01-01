@@ -996,7 +996,7 @@
 | 354 | [TCHINDOU Pouwèréou Alaise](https://github.com/tchindou) <sub>&#64;tchindou</sub> | **4** | 19 | <sub>Lome, TOGO</sub> |
 | 355 | [Olalekou David](https://github.com/devOnlyPurple) <sub>&#64;devOnlyPurple</sub> | **4** | 18 | <sub>Lomé</sub> |
 | 356 | [Herbert Komlan Afangnikossou](https://github.com/Hegrada) <sub>&#64;Hegrada</sub> | **4** | 18 | <sub>Lomé, Togo</sub> |
-| 357 | [StèpheBelDa](https://github.com/tchallaStephanie) <sub>&#64;tchallaStephanie</sub> | **4** | 17 | <sub>Sokodé Togo</sub> |
+| 357 | [StèpheBelDa](https://github.com/tchallaStephanie) <sub>&#64;tchallaStephanie</sub> | **4** | 18 | <sub>Sokodé Togo</sub> |
 | 358 | [DEGBOEVI K. Pierre](https://github.com/dekopi21) <sub>&#64;dekopi21</sub> | **4** | 15 | <sub>Lomé(Adidogomé)</sub> |
 | 359 | [Charlyton-creator](https://github.com/Charlyton-creator) <sub>&#64;Charlyton-creator</sub> | **4** | 13 | <sub>Kara-Togo</sub> |
 | 360 | [Async&#95;frifri](https://github.com/Fried-06) <sub>&#64;Fried-06</sub> | **4** | 13 | <sub>Togo</sub> |

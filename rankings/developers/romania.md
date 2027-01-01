@@ -815,9 +815,9 @@
 | 181 | [Maria Sfiraiala](https://github.com/mariasfiraiala) <sub>&#64;mariasfiraiala</sub> | **118** | 77 | <sub>Bucharest, Romania</sub> |
 | 182 | [Andrei Conache](https://github.com/xpirt) <sub>&#64;xpirt</sub> | **118** | 19 | <sub>Romania</sub> |
 | 183 | [Marius Petcu](https://github.com/dapetcu21) <sub>&#64;dapetcu21</sub> | **117** | 162 | <sub>Romania</sub> |
-| 184 | [Ghiță Bizău](https://github.com/GhitaB) <sub>&#64;GhitaB</sub> | **116** | 34 | <sub>Romania</sub> |
-| 185 | [Alex Olteanu](https://github.com/mircealex) <sub>&#64;mircealex</sub> | **116** | 5 | <sub>Bucharest</sub> |
-| 186 | [FeDEX](https://github.com/Fineas) <sub>&#64;Fineas</sub> | **115** | 51 | <sub>Timisoara</sub> |
+| 184 | [Alex Olteanu](https://github.com/mircealex) <sub>&#64;mircealex</sub> | **116** | 5 | <sub>Bucharest</sub> |
+| 185 | [FeDEX](https://github.com/Fineas) <sub>&#64;Fineas</sub> | **115** | 51 | <sub>Timisoara</sub> |
+| 186 | [Ghiță Bizău](https://github.com/GhitaB) <sub>&#64;GhitaB</sub> | **115** | 34 | <sub>Romania</sub> |
 | 187 | [Supa](https://github.com/Julia-Roman) <sub>&#64;Julia-Roman</sub> | **115** | 27 | <sub>Romania</sub> |
 | 188 | [Alexandru Balan](https://github.com/alxb421) <sub>&#64;alxb421</sub> | **114** | 31 | <sub>Romania</sub> |
 | 189 | [Chelaru Ciprian](https://github.com/chelaruc) <sub>&#64;chelaruc</sub> | **114** | 7 | <sub>Bucharest</sub> |

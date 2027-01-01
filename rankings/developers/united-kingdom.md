@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/whitequark"><img src="https://avatars.githubusercontent.com/u/54771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whitequark"><b>Catherine</b></a><br><sub>&#64;whitequark</sub></td>
-<td align="right"><b>2,945</b></td>
+<td align="right"><b>2,946</b></td>
 <td align="right">197</td>
 <td><sub>UK</sub></td>
 </tr>

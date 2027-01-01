@@ -692,6 +692,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/navrocky"><img src="https://avatars.githubusercontent.com/u/6428186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navrocky"><b>Vladislav Nawrocki</b></a><br><sub>&#64;navrocky · 18 followers</sub></td>
+<td align="right"><b>1,591</b></td>
+<td align="right">1,542</td>
+<td align="right">25</td>
+<td align="right">1</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/miroi"><img src="https://avatars.githubusercontent.com/u/1047336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroi"><b>Miro Iliaš</b></a><br><sub>&#64;miroi · 10 followers</sub></td>
 <td align="right"><b>1,574</b></td>
 <td align="right">1,557</td>
@@ -700,7 +709,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/klen"><img src="https://avatars.githubusercontent.com/u/90699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/klen"><b>Kirill Klenov</b></a><br><sub>&#64;klen · 803 followers</sub></td>
 <td align="right"><b>1,552</b></td>
 <td align="right">1,544</td>
@@ -709,7 +718,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/segoon"><img src="https://avatars.githubusercontent.com/u/160934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/segoon"><b>Vasiliy Kulikov</b></a><br><sub>&#64;segoon · 28 followers</sub></td>
 <td align="right"><b>1,547</b></td>
 <td align="right">1,331</td>
@@ -718,7 +727,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Marfa"><img src="https://avatars.githubusercontent.com/u/2509171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marfa"><b>Dokuchaev Konstantin</b></a><br><sub>&#64;Marfa · 4 followers</sub></td>
 <td align="right"><b>1,534</b></td>
 <td align="right">1,429</td>
@@ -727,7 +736,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/korolevpavel"><img src="https://avatars.githubusercontent.com/u/12083359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korolevpavel"><b>Korolev Pavel</b></a><br><sub>&#64;korolevpavel · 30 followers</sub></td>
 <td align="right"><b>1,516</b></td>
 <td align="right">744</td>
@@ -736,22 +745,13 @@
 <td align="right">280</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/Ethosa"><img src="https://avatars.githubusercontent.com/u/49402667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ethosa"><b>Ethosa</b></a><br><sub>&#64;Ethosa · 99 followers</sub></td>
 <td align="right"><b>1,480</b></td>
 <td align="right">1,475</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/navrocky"><img src="https://avatars.githubusercontent.com/u/6428186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navrocky"><b>Vladislav Nawrocki</b></a><br><sub>&#64;navrocky · 17 followers</sub></td>
-<td align="right"><b>1,477</b></td>
-<td align="right">1,428</td>
-<td align="right">25</td>
-<td align="right">1</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -818,7 +818,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/andre487"><img src="https://avatars.githubusercontent.com/u/1009104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andre487"><b>Andrey Prokopyuk</b></a><br><sub>&#64;andre487 · 40 followers</sub></td>
+<td><a href="https://github.com/andre487"><img src="https://avatars.githubusercontent.com/u/1009104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andre487"><b>Andrey Prokopyuk</b></a><br><sub>&#64;andre487 · 41 followers</sub></td>
 <td align="right"><b>1,420</b></td>
 <td align="right">896</td>
 <td align="right">500</td>
@@ -1913,7 +1913,7 @@
 | 7 | [Andrew Ghostuhin](https://github.com/TorinAsakura) <sub>&#64;TorinAsakura</sub> | **501** | #22 |
 | 8 | [Semyon](https://github.com/gsvgit) <sub>&#64;gsvgit</sub> | **367** | #59 |
 | 9 | [Anton Patsev](https://github.com/patsevanton) <sub>&#64;patsevanton</sub> | **295** | #15 |
-| 10 | [Korolev Pavel](https://github.com/korolevpavel) <sub>&#64;korolevpavel</sub> | **280** | #79 |
+| 10 | [Korolev Pavel](https://github.com/korolevpavel) <sub>&#64;korolevpavel</sub> | **280** | #80 |
 
 </details>
 

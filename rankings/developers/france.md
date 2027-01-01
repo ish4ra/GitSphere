@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/Unitech"><img src="https://avatars.githubusercontent.com/u/757747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Unitech"><b>Alexandre Strzelewicz</b></a><br><sub>&#64;Unitech</sub></td>
-<td align="right"><b>1,408</b></td>
+<td align="right"><b>1,406</b></td>
 <td align="right">197</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -894,7 +894,7 @@
 | 252 | [Alexandre VANDEMOORTELE](https://github.com/GoXLd) <sub>&#64;GoXLd</sub> | **693** | 38 | <sub>France, Nord</sub> |
 | 253 | [Joan Zapata](https://github.com/JoanZapata) <sub>&#64;JoanZapata</sub> | **691** | 44 | <sub>Paris</sub> |
 | 254 | [François Best](https://github.com/franky47) <sub>&#64;franky47</sub> | **688** | 203 | <sub>Grenoble, France</sub> |
-| 255 | [Guillaume Laforge](https://github.com/glaforge) <sub>&#64;glaforge</sub> | **677** | 166 | <sub>Paris, France</sub> |
+| 255 | [Guillaume Laforge](https://github.com/glaforge) <sub>&#64;glaforge</sub> | **676** | 166 | <sub>Paris, France</sub> |
 | 256 | [mustache&#95;dev](https://github.com/mustache-dev) <sub>&#64;mustache-dev</sub> | **676** | 83 | <sub>France</sub> |
 | 257 | [Daniel Meppiel](https://github.com/danielmeppiel) <sub>&#64;danielmeppiel</sub> | **675** | 70 | <sub>France</sub> |
 | 258 | [David du Colombier](https://github.com/0intro) <sub>&#64;0intro</sub> | **675** | 57 | <sub>Paris, France</sub> |
@@ -1268,8 +1268,8 @@
 | 618 | [Emmanuel Salomon](https://github.com/ManUtopiK) <sub>&#64;ManUtopiK</sub> | **339** | 159 | <sub>France</sub> |
 | 619 | [Colin J. Brigato](https://github.com/cjbrigato) <sub>&#64;cjbrigato</sub> | **339** | 99 | <sub>Paris - France</sub> |
 | 620 | [Luc Lenôtre](https://github.com/llenotre) <sub>&#64;llenotre</sub> | **339** | 26 | <sub>France</sub> |
-| 621 | [Horacio Gonzalez](https://github.com/LostInBrittany) <sub>&#64;LostInBrittany</sub> | **337** | 198 | <sub>Brest, Brittany, France</sub> |
-| 622 | [Olivier Hagolle](https://github.com/olivierhagolle) <sub>&#64;olivierhagolle</sub> | **337** | 14 | <sub>Toulouse, France</sub> |
+| 621 | [Olivier Hagolle](https://github.com/olivierhagolle) <sub>&#64;olivierhagolle</sub> | **338** | 14 | <sub>Toulouse, France</sub> |
+| 622 | [Horacio Gonzalez](https://github.com/LostInBrittany) <sub>&#64;LostInBrittany</sub> | **337** | 198 | <sub>Brest, Brittany, France</sub> |
 | 623 | [Derar Alhussein](https://github.com/derar-alhussein) <sub>&#64;derar-alhussein</sub> | **337** | 12 | <sub>Paris</sub> |
 | 624 | [Maxime Arthaud](https://github.com/arthaud) <sub>&#64;arthaud</sub> | **336** | 45 | <sub>Lyon, France</sub> |
 | 625 | [Michael Muré](https://github.com/MichaelMure) <sub>&#64;MichaelMure</sub> | **335** | 148 | <sub>France</sub> |

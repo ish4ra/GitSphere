@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/CoreDeck"><b>devmuaz/CoreDeck</b></a><br><sub>Engineered for fast, low-overhead workflows, CoreDeck brings a sleek C++20 desktop interface to official Android SDK to…</sub></td>
-<td align="right"><b>206</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">18</td>
 <td>C++</td>
 </tr>
@@ -740,7 +740,7 @@
 | No language detected | 6 | ██▎ | 564 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | JavaScript | 6 | ██▎ | 312 | #48 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
-| C++ | 5 | █▉ | 460 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
+| C++ | 5 | █▉ | 461 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 5 | █▉ | 392 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 262 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 301 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 72 of 149 in round 2.
+- **Location discovery:** term 75 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

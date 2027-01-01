@@ -751,8 +751,8 @@
 | 117 | [ＣＩＰＨΞＲ](https://github.com/cipher-attack) <sub>&#64;cipher-attack</sub> | **116** | 37 | <sub>Addis Ababa (ethiopia)</sub> |
 | 118 | [Henok Belachew](https://github.com/Henok-Belachew) <sub>&#64;Henok-Belachew</sub> | **114** | 51 | <sub>Addis Ababa, Ethiopia</sub> |
 | 119 | [Sentayhu berhanu](https://github.com/sentayhu19) <sub>&#64;sentayhu19</sub> | **111** | 81 | <sub>Addis Ababa, Ethiopia</sub> |
-| 120 | [Jemal Tilahun](https://github.com/Jemal-Tilahun) <sub>&#64;Jemal-Tilahun</sub> | **110** | 18 | <sub>Ethiopia</sub> |
-| 121 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **109** | 42 | <sub>Addis Ababa, Ethiopia</sub> |
+| 120 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **110** | 42 | <sub>Addis Ababa, Ethiopia</sub> |
+| 121 | [Jemal Tilahun](https://github.com/Jemal-Tilahun) <sub>&#64;Jemal-Tilahun</sub> | **110** | 18 | <sub>Ethiopia</sub> |
 | 122 | [Mejid](https://github.com/netcrawlerr) <sub>&#64;netcrawlerr</sub> | **109** | 38 | <sub>Addis Ababa</sub> |
 | 123 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **107** | 27 | <sub>Ethiopia</sub> |
 | 124 | [Tsegaselassie Tadesse](https://github.com/tsega) <sub>&#64;tsega</sub> | **106** | 66 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -822,10 +822,10 @@
 | 188 | [Ruth Abiti](https://github.com/dot-ruth) <sub>&#64;dot-ruth</sub> | **76** | 56 | <sub>Addis Ababa, Ethiopia</sub> |
 | 189 | [Abdelmejid Oumer Ali](https://github.com/amejid) <sub>&#64;amejid</sub> | **75** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
 | 190 | [Eyuel Engida](https://github.com/Eul45) <sub>&#64;Eul45</sub> | **75** | 31 | <sub>Ethiopia, Addis Ababa</sub> |
-| 191 | [Fitsum Helina](https://github.com/Fitsumhelina) <sub>&#64;Fitsumhelina</sub> | **74** | 53 | <sub>Addis Ababa</sub> |
-| 192 | [Ezra K](https://github.com/ezoltech) <sub>&#64;ezoltech</sub> | **73** | 82 | <sub>Addis Ababa, Ethiopia</sub> |
-| 193 | [Henok Tilahun Lakew](https://github.com/heni8668) <sub>&#64;heni8668</sub> | **73** | 78 | <sub>Addis Ababa</sub> |
-| 194 | [Fireayehu Zekarias](https://github.com/fireayehu) <sub>&#64;fireayehu</sub> | **73** | 70 | <sub>Ethiopia</sub> |
+| 191 | [Fireayehu Zekarias](https://github.com/fireayehu) <sub>&#64;fireayehu</sub> | **74** | 70 | <sub>Ethiopia</sub> |
+| 192 | [Fitsum Helina](https://github.com/Fitsumhelina) <sub>&#64;Fitsumhelina</sub> | **74** | 53 | <sub>Addis Ababa</sub> |
+| 193 | [Ezra K](https://github.com/ezoltech) <sub>&#64;ezoltech</sub> | **73** | 82 | <sub>Addis Ababa, Ethiopia</sub> |
+| 194 | [Henok Tilahun Lakew](https://github.com/heni8668) <sub>&#64;heni8668</sub> | **73** | 78 | <sub>Addis Ababa</sub> |
 | 195 | [Osman Welela](https://github.com/ohran9) <sub>&#64;ohran9</sub> | **73** | 9 | <sub>Addis Ababa</sub> |
 | 196 | [Yisacor Dereje](https://github.com/Issachar01) <sub>&#64;Issachar01</sub> | **73** | 8 | <sub>Ethiopia</sub> |
 | 197 | [Fraol T](https://github.com/Fraol123) <sub>&#64;Fraol123</sub> | **72** | 42 | <sub>Ethiopia</sub> |

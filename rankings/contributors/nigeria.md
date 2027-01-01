@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;909k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;910k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NG.json">JSON</a>
 
 </div>
 
@@ -647,6 +647,15 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/emmanuelist"><img src="https://avatars.githubusercontent.com/u/72014364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelist"><b>emmanuelist</b></a><br><sub>&#64;emmanuelist · 34 followers</sub></td>
+<td align="right"><b>2,512</b></td>
+<td align="right">2,231</td>
+<td align="right">162</td>
+<td align="right">0</td>
+<td align="right">69</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/timothyafolami"><img src="https://avatars.githubusercontent.com/u/109224656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timothyafolami"><b>Timothy Afolami</b></a><br><sub>&#64;timothyafolami · 35 followers</sub></td>
 <td align="right"><b>2,479</b></td>
 <td align="right">2,461</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Gift-Stack"><img src="https://avatars.githubusercontent.com/u/72243506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gift-Stack"><b>Gift Opia</b></a><br><sub>&#64;Gift-Stack · 43 followers</sub></td>
 <td align="right"><b>2,444</b></td>
 <td align="right">1,938</td>
@@ -664,7 +673,7 @@
 <td align="right">54</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Immadominion"><img src="https://avatars.githubusercontent.com/u/118551746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Immadominion"><b>Nwakanma Dominion</b></a><br><sub>&#64;Immadominion · 50 followers</sub></td>
 <td align="right"><b>2,386</b></td>
 <td align="right">2,197</td>
@@ -673,22 +682,13 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/CijeTheCreator"><img src="https://avatars.githubusercontent.com/u/101515459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CijeTheCreator"><b>Chijioke (Akaolisa) Osadebe</b></a><br><sub>&#64;CijeTheCreator · 14 followers</sub></td>
 <td align="right"><b>2,355</b></td>
 <td align="right">2,314</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/emmanuelist"><img src="https://avatars.githubusercontent.com/u/72014364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuelist"><b>emmanuelist</b></a><br><sub>&#64;emmanuelist · 34 followers</sub></td>
-<td align="right"><b>2,324</b></td>
-<td align="right">2,048</td>
-<td align="right">158</td>
-<td align="right">0</td>
-<td align="right">68</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -728,6 +728,15 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/Favourof"><img src="https://avatars.githubusercontent.com/u/106915199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Favourof"><b>Favour Omotosho Ezekiel</b></a><br><sub>&#64;Favourof · 32 followers</sub></td>
+<td align="right"><b>2,113</b></td>
+<td align="right">1,175</td>
+<td align="right">177</td>
+<td align="right">2</td>
+<td align="right">665</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/Mastersam07"><img src="https://avatars.githubusercontent.com/u/31275429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mastersam07"><b>Samuel Abada</b></a><br><sub>&#64;Mastersam07 · 357 followers</sub></td>
 <td align="right"><b>2,104</b></td>
 <td align="right">1,623</td>
@@ -736,7 +745,7 @@
 <td align="right">72</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/shaaibu7"><img src="https://avatars.githubusercontent.com/u/83074207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaaibu7"><b>Shaaibu Suleiman</b></a><br><sub>&#64;shaaibu7 · 58 followers</sub></td>
 <td align="right"><b>2,096</b></td>
 <td align="right">1,851</td>
@@ -745,7 +754,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/emarkees"><img src="https://avatars.githubusercontent.com/u/85732251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emarkees"><b>Adeyemi Olusola</b></a><br><sub>&#64;emarkees · 82 followers</sub></td>
 <td align="right"><b>2,090</b></td>
 <td align="right">1,571</td>
@@ -754,7 +763,7 @@
 <td align="right">220</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/kleenpulse"><img src="https://avatars.githubusercontent.com/u/69243237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kleenpulse"><b>Vxrcel</b></a><br><sub>&#64;kleenpulse · 29 followers</sub></td>
 <td align="right"><b>2,080</b></td>
 <td align="right">1,686</td>
@@ -763,7 +772,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/anonfedora"><img src="https://avatars.githubusercontent.com/u/63799805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anonfedora"><b>Eleazar Shekoaga Musa</b></a><br><sub>&#64;anonfedora · 20 followers</sub></td>
 <td align="right"><b>2,064</b></td>
 <td align="right">822</td>
@@ -772,7 +781,7 @@
 <td align="right">602</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Sadiq-Teslim"><img src="https://avatars.githubusercontent.com/u/88238441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sadiq-Teslim"><b>Teslim Adetola Sadiq</b></a><br><sub>&#64;Sadiq-Teslim · 47 followers</sub></td>
 <td align="right"><b>2,056</b></td>
 <td align="right">1,991</td>
@@ -781,7 +790,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/EmeditWeb"><img src="https://avatars.githubusercontent.com/u/77761768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EmeditWeb"><b>Emmanuel Itighise</b></a><br><sub>&#64;EmeditWeb · 14 followers</sub></td>
 <td align="right"><b>2,047</b></td>
 <td align="right">1,067</td>
@@ -790,7 +799,7 @@
 <td align="right">388</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/thegreatfeez"><img src="https://avatars.githubusercontent.com/u/98118981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thegreatfeez"><b>Adams Afeez</b></a><br><sub>&#64;thegreatfeez · 16 followers</sub></td>
 <td align="right"><b>2,044</b></td>
 <td align="right">917</td>
@@ -799,7 +808,7 @@
 <td align="right">921</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/dadiengalfred"><img src="https://avatars.githubusercontent.com/u/133643084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dadiengalfred"><b>DADIENG ALFRED GABRIEL</b></a><br><sub>&#64;dadiengalfred · 16 followers</sub></td>
 <td align="right"><b>2,021</b></td>
 <td align="right">1,983</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/soyaya"><img src="https://avatars.githubusercontent.com/u/35530721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soyaya"><b>David Sunday David</b></a><br><sub>&#64;soyaya · 4 followers</sub></td>
 <td align="right"><b>2,006</b></td>
 <td align="right">479</td>
@@ -817,22 +826,13 @@
 <td align="right">1,345</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/9trocode"><img src="https://avatars.githubusercontent.com/u/36649843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/9trocode"><b>Alex Idowu</b></a><br><sub>&#64;9trocode · 65 followers</sub></td>
 <td align="right"><b>2,002</b></td>
 <td align="right">1,632</td>
 <td align="right">343</td>
 <td align="right">15</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/Favourof"><img src="https://avatars.githubusercontent.com/u/106915199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Favourof"><b>Favour Omotosho Ezekiel</b></a><br><sub>&#64;Favourof · 32 followers</sub></td>
-<td align="right"><b>1,984</b></td>
-<td align="right">1,097</td>
-<td align="right">168</td>
-<td align="right">2</td>
-<td align="right">625</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1893,7 +1893,7 @@
 | 5 | [portable](https://github.com/portableDD) <sub>&#64;portableDD</sub> | **385** | #14 |
 | 6 | [Geoffrey Israel](https://github.com/geoffrey1330) <sub>&#64;geoffrey1330</sub> | **376** | #159 |
 | 7 | [Xaxxoo](https://github.com/Xaxxoo) <sub>&#64;Xaxxoo</sub> | **338** | #15 |
-| 8 | [Eleazar Shekoaga Musa](https://github.com/anonfedora) <sub>&#64;anonfedora</sub> | **311** | #83 |
+| 8 | [Eleazar Shekoaga Musa](https://github.com/anonfedora) <sub>&#64;anonfedora</sub> | **311** | #84 |
 | 9 | [Mutmahinat Feyisara](https://github.com/Feyisara2108) <sub>&#64;Feyisara2108</sub> | **300** | #55 |
 | 10 | [Adefemi Adeoye](https://github.com/opeolluwa) <sub>&#64;opeolluwa</sub> | **235** | #63 |
 

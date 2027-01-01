@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>722</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;95k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>722</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;96k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/wacns"><img src="https://avatars.githubusercontent.com/u/43343208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wacns"><b>Abdullah Mohammed Salman</b></a><br><sub>&#64;wacns · 3 followers</sub></td>
-<td align="right"><b>3,849</b></td>
-<td align="right">3,296</td>
-<td align="right">533</td>
+<td align="right"><b>4,296</b></td>
+<td align="right">3,573</td>
+<td align="right">695</td>
 <td align="right">0</td>
-<td align="right">2</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1583,8 +1583,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohamed Hammad](https://github.com/UnbreakableMJ) <sub>&#64;UnbreakableMJ</sub> | **1,212** | #4 |
-| 🥈 | [Sameh Foulad](https://github.com/sfoulad) <sub>&#64;sfoulad</sub> | **628** | #11 |
-| 🥉 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **533** | #3 |
+| 🥈 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **695** | #3 |
+| 🥉 | [Sameh Foulad](https://github.com/sfoulad) <sub>&#64;sfoulad</sub> | **628** | #11 |
 | 4 | [Fatema Maitham](https://github.com/fatema-maitham) <sub>&#64;fatema-maitham</sub> | **282** | #6 |
 | 5 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **247** | #9 |
 | 6 | [Mahmood Alhawaj](https://github.com/Ma-hawaj) <sub>&#64;Ma-hawaj</sub> | **194** | #47 |

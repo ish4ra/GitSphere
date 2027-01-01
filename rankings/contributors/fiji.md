@@ -44,10 +44,10 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/anav5704"><img src="https://avatars.githubusercontent.com/u/71007258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anav5704"><b>Anav Chand</b></a><br><sub>&#64;anav5704 · 67 followers</sub></td>
-<td align="right"><b>720</b></td>
-<td align="right">593</td>
-<td align="right">33</td>
+<td><a href="https://github.com/anav5704"><img src="https://avatars.githubusercontent.com/u/71007258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anav5704"><b>Anav Chand</b></a><br><sub>&#64;anav5704 · 68 followers</sub></td>
+<td align="right"><b>703</b></td>
+<td align="right">577</td>
+<td align="right">32</td>
 <td align="right">15</td>
 <td align="right">68</td>
 </tr>
@@ -1251,7 +1251,7 @@
 | 5 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #5 |
 | 6 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **44** | #26 |
 | 7 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #21 |
-| 8 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **33** | #3 |
+| 8 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **32** | #3 |
 | 9 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **32** | #24 |
 | 10 | [Bruce Li](https://github.com/luffify) <sub>&#64;luffify</sub> | **32** | #31 |
 

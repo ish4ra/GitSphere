@@ -1538,18 +1538,18 @@
 | 686 | [sebaxakerhtc](https://github.com/sebaxakerhtc) <sub>&#64;sebaxakerhtc</sub> | **72** | 69 | 0 | 0 | 2 |
 | 687 | [Serhii Tarabanchuk](https://github.com/tss-legal-code) <sub>&#64;tss-legal-code</sub> | **72** | 68 | 0 | 0 | 0 |
 | 688 | [Venelin Valkov](https://github.com/curiousily) <sub>&#64;curiousily</sub> | **72** | 66 | 4 | 0 | 0 |
-| 689 | [Grigor Jivkov Marinov](https://github.com/GrigorM-debug) <sub>&#64;GrigorM-debug</sub> | **72** | 66 | 0 | 0 | 0 |
-| 690 | [George Petrov](https://github.com/mrge-org) <sub>&#64;mrge-org</sub> | **72** | 64 | 2 | 2 | 1 |
-| 691 | [int4&#95;t](https://github.com/RewardedIvan) <sub>&#64;RewardedIvan</sub> | **72** | 60 | 6 | 0 | 0 |
-| 692 | [BulgPride](https://github.com/Dekryptor) <sub>&#64;Dekryptor</sub> | **72** | 20 | 3 | 0 | 0 |
-| 693 | [Stefan Minchev](https://github.com/stefanMinch3v) <sub>&#64;stefanMinch3v</sub> | **71** | 42 | 11 | 0 | 14 |
-| 694 | [Kalin Harmandzhiev](https://github.com/KalinHar) <sub>&#64;KalinHar</sub> | **70** | 65 | 2 | 0 | 0 |
-| 695 | [Dilyan Marinov](https://github.com/DeltaMichael) <sub>&#64;DeltaMichael</sub> | **70** | 65 | 1 | 0 | 0 |
-| 696 | [Rusi Dimitrov](https://github.com/rddim) <sub>&#64;rddim</sub> | **70** | 42 | 22 | 1 | 4 |
-| 697 | [Radina Avramova](https://github.com/RadinaAvramova) <sub>&#64;RadinaAvramova</sub> | **69** | 53 | 0 | 0 | 0 |
-| 698 | [Volodymyr Pichkurov](https://github.com/vladimir-pitchkurov) <sub>&#64;vladimir-pitchkurov</sub> | **69** | 45 | 15 | 1 | 0 |
-| 699 | [Petar Georgiev](https://github.com/PetarGeorgiev-hash) <sub>&#64;PetarGeorgiev-hash</sub> | **69** | 33 | 18 | 7 | 2 |
-| 700 | [Biser](https://github.com/BZIvanov) <sub>&#64;BZIvanov</sub> | **68** | 67 | 0 | 0 | 0 |
+| 689 | [George Petrov](https://github.com/mrge-org) <sub>&#64;mrge-org</sub> | **72** | 64 | 2 | 2 | 1 |
+| 690 | [int4&#95;t](https://github.com/RewardedIvan) <sub>&#64;RewardedIvan</sub> | **72** | 60 | 6 | 0 | 0 |
+| 691 | [BulgPride](https://github.com/Dekryptor) <sub>&#64;Dekryptor</sub> | **72** | 20 | 3 | 0 | 0 |
+| 692 | [Stefan Minchev](https://github.com/stefanMinch3v) <sub>&#64;stefanMinch3v</sub> | **71** | 42 | 11 | 0 | 14 |
+| 693 | [Kalin Harmandzhiev](https://github.com/KalinHar) <sub>&#64;KalinHar</sub> | **70** | 65 | 2 | 0 | 0 |
+| 694 | [Dilyan Marinov](https://github.com/DeltaMichael) <sub>&#64;DeltaMichael</sub> | **70** | 65 | 1 | 0 | 0 |
+| 695 | [Rusi Dimitrov](https://github.com/rddim) <sub>&#64;rddim</sub> | **70** | 42 | 22 | 1 | 4 |
+| 696 | [Radina Avramova](https://github.com/RadinaAvramova) <sub>&#64;RadinaAvramova</sub> | **69** | 53 | 0 | 0 | 0 |
+| 697 | [Volodymyr Pichkurov](https://github.com/vladimir-pitchkurov) <sub>&#64;vladimir-pitchkurov</sub> | **69** | 45 | 15 | 1 | 0 |
+| 698 | [Petar Georgiev](https://github.com/PetarGeorgiev-hash) <sub>&#64;PetarGeorgiev-hash</sub> | **69** | 33 | 18 | 7 | 2 |
+| 699 | [Biser](https://github.com/BZIvanov) <sub>&#64;BZIvanov</sub> | **68** | 67 | 0 | 0 | 0 |
+| 700 | [Grigor Jivkov Marinov](https://github.com/GrigorM-debug) <sub>&#64;GrigorM-debug</sub> | **68** | 63 | 0 | 0 | 0 |
 | 701 | [David Mavrodiev](https://github.com/David-Mavrodiev) <sub>&#64;David-Mavrodiev</sub> | **68** | 53 | 9 | 0 | 1 |
 | 702 | [Valentin Aleksandrov](https://github.com/valentin-aleksandrov) <sub>&#64;valentin-aleksandrov</sub> | **67** | 67 | 0 | 0 | 0 |
 | 703 | [Aleksandar Dinkov](https://github.com/Siko91) <sub>&#64;Siko91</sub> | **67** | 65 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,417 of 2,466 discovered developers (1,049 awaiting measurement).
+- **Measured:** 1,418 of 2,466 discovered developers (1,048 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 140 in round 1.

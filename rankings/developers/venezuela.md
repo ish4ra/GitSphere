@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/hostelix"><img src="https://avatars.githubusercontent.com/u/7519284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hostelix"><b>Israel Lugo</b></a><br><sub>&#64;hostelix</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">64</td>
+<td><sub>Venezuela, Falcon</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Ing-Brayan-Martinez"><img src="https://avatars.githubusercontent.com/u/8975941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ing-Brayan-Martinez"><b>Brayan Martinez</b></a><br><sub>&#64;Ing-Brayan-Martinez</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">18</td>
 <td><sub>Venezuela 🇻🇪</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/hostelix"><img src="https://avatars.githubusercontent.com/u/7519284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hostelix"><b>Israel Lugo</b></a><br><sub>&#64;hostelix</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">64</td>
-<td><sub>Venezuela, Falcon</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -820,7 +820,7 @@
 | 186 | [laralq](https://github.com/laralq) <sub>&#64;laralq</sub> | **41** | 3 | <sub>Venezuela</sub> |
 | 187 | [Miguel Palazzo](https://github.com/miguelpalazzo) <sub>&#64;miguelpalazzo</sub> | **41** | 1 | <sub>Caracas, Venezuela</sub> |
 | 188 | [Mario Grieco](https://github.com/mariogrieco) <sub>&#64;mariogrieco</sub> | **40** | 192 | <sub>San Cristóbal, Táchira, Venezue…</sub> |
-| 189 | [Jesús Alberto Araujo Arteaga](https://github.com/JesusAraujoDEV) <sub>&#64;JesusAraujoDEV</sub> | **40** | 64 | <sub>Valencia, Venezuela</sub> |
+| 189 | [Jesús Alberto Araujo Arteaga](https://github.com/JesusAraujoDEV) <sub>&#64;JesusAraujoDEV</sub> | **40** | 65 | <sub>Valencia, Venezuela</sub> |
 | 190 | [Angel Rodríguez](https://github.com/angel-rs) <sub>&#64;angel-rs</sub> | **40** | 52 | <sub>Venezuela</sub> |
 | 191 | [Gabriel De Andrade](https://github.com/gabrielelpidio) <sub>&#64;gabrielelpidio</sub> | **40** | 46 | <sub>Aragua, Venezuela</sub> |
 | 192 | [Diango Gavidia](https://github.com/diangogav) <sub>&#64;diangogav</sub> | **40** | 44 | <sub>Caracas-Venezuela</sub> |

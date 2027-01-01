@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/anav5704"><img src="https://avatars.githubusercontent.com/u/71007258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anav5704"><b>Anav Chand</b></a><br><sub>&#64;anav5704</sub></td>
-<td align="right"><b>67</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">119</td>
 <td><sub>Fiji</sub></td>
 </tr>
@@ -894,10 +894,10 @@
 | 252 | [dong-ys](https://github.com/dong-ys) <sub>&#64;dong-ys</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 253 | [Bruce Li](https://github.com/luffify) <sub>&#64;luffify</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 254 | [Xiangyu Group](https://github.com/maixiangyu666) <sub>&#64;maixiangyu666</sub> | **1** | 8 | <sub>0589 ,Emelia Rest ,Marcelenepor…</sub> |
-| 255 | [Oliver Thompson](https://github.com/notEatOranges) <sub>&#64;notEatOranges</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 256 | [Lueilwitz Group](https://github.com/w854155226) <sub>&#64;w854155226</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 257 | [WangHan](https://github.com/WangHan0912) <sub>&#64;WangHan0912</sub> | **1** | 8 | <sub>0586 ,Emelia Rest ,Marcelenepor…</sub> |
-| 258 | [charley Yu](https://github.com/my-project-droid) <sub>&#64;my-project-droid</sub> | **1** | 7 | <sub>fiji</sub> |
+| 255 | [Lueilwitz Group](https://github.com/w854155226) <sub>&#64;w854155226</sub> | **1** | 8 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 256 | [WangHan](https://github.com/WangHan0912) <sub>&#64;WangHan0912</sub> | **1** | 8 | <sub>0586 ,Emelia Rest ,Marcelenepor…</sub> |
+| 257 | [charley Yu](https://github.com/my-project-droid) <sub>&#64;my-project-droid</sub> | **1** | 7 | <sub>fiji</sub> |
+| 258 | [Oliver Thompson](https://github.com/notEatOranges) <sub>&#64;notEatOranges</sub> | **1** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 259 | [GuoJiaHao](https://github.com/RuffianHao) <sub>&#64;RuffianHao</sub> | **1** | 7 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 260 | [Filimone Davui](https://github.com/felix-davui-679) <sub>&#64;felix-davui-679</sub> | **1** | 6 | <sub>Fiji</sub> |
 | 261 | [Derek Ge](https://github.com/G794206250) <sub>&#64;G794206250</sub> | **1** | 6 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |

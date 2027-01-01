@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/Nabinji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nabinji/100-DaysOf-Futter"><b>Nabinji/100-DaysOf-Futter</b></a><br><sub>Flutter UI design, API, Animation, Firebase with video on Youtube.</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">143</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>

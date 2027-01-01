@@ -770,7 +770,7 @@
 | 136 | [Mladen Plavsic](https://github.com/mladenplavsic) <sub>&#64;mladenplavsic</sub> | **117** | 25 | <sub>Bačka Palanka</sub> |
 | 137 | [Ivan Stanimirovic](https://github.com/ivandev1026) <sub>&#64;ivandev1026</sub> | **116** | 3 | <sub>Arangelovac , SE Serbia</sub> |
 | 138 | [Aleksandar Nikolić](https://github.com/alexandair) <sub>&#64;alexandair</sub> | **115** | 162 | <sub>Novi Sad, Serbia</sub> |
-| 139 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **115** | 80 | <sub>Belgrade, Serbia</sub> |
+| 139 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **115** | 81 | <sub>Belgrade, Serbia</sub> |
 | 140 | [Aldina Avdić](https://github.com/AldinaA) <sub>&#64;AldinaA</sub> | **114** | 18 | <sub>Novi Pazar, Serbia</sub> |
 | 141 | [Djordje Nedic](https://github.com/DNedic) <sub>&#64;DNedic</sub> | **114** | 15 | <sub>Belgrade</sub> |
 | 142 | [Elvin Aslanov](https://github.com/rwp0) <sub>&#64;rwp0</sub> | **113** | 88 | <sub>Belgrade, Serbia</sub> |
@@ -1638,7 +1638,7 @@
 | 980 | [cvijander](https://github.com/cvijander) <sub>&#64;cvijander</sub> | **20** | 144 | <sub>Belgrade,Serbia</sub> |
 | 981 | [Bogdan](https://github.com/damijan0034) <sub>&#64;damijan0034</sub> | **20** | 106 | <sub>Serbia</sub> |
 | 982 | [Milan Dinić](https://github.com/dimadin) <sub>&#64;dimadin</sub> | **20** | 84 | <sub>Veliki Šiljegovac, Serbia</sub> |
-| 983 | [Dijana Pavlovic](https://github.com/diksipav) <sub>&#64;diksipav</sub> | **20** | 56 | <sub>Belgrade, Serbia</sub> |
+| 983 | [Dijana Pavlovic](https://github.com/diksipav) <sub>&#64;diksipav</sub> | **20** | 57 | <sub>Belgrade, Serbia</sub> |
 | 984 | [Oleg Cherr](https://github.com/olegcherr) <sub>&#64;olegcherr</sub> | **20** | 51 | <sub>Serbia</sub> |
 | 985 | [Ajla](https://github.com/miraai) <sub>&#64;miraai</sub> | **20** | 50 | <sub>Serbia</sub> |
 | 986 | [Milos Vukadinovic](https://github.com/milosvukadinovic) <sub>&#64;milosvukadinovic</sub> | **20** | 44 | <sub>Belgrade, Serbia</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,449 attributed developers are tracked; the cutoff is 20 followers.
-- **Location discovery:** term 0 of 148 in round 2.
+- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 20 followers.
+- **Location discovery:** term 3 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

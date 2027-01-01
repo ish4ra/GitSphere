@@ -1030,11 +1030,11 @@
 | 194 | [Hervé Mashukane](https://github.com/HerveMashukane) <sub>&#64;HerveMashukane</sub> | **155** | 150 | 1 | 0 | 0 |
 | 195 | [Kams](https://github.com/benikams03) <sub>&#64;benikams03</sub> | **155** | 122 | 24 | 0 | 0 |
 | 196 | [jephbesaus](https://github.com/jephbesaus) <sub>&#64;jephbesaus</sub> | **154** | 138 | 0 | 0 | 0 |
-| 197 | [Zgenius coders](https://github.com/zgeniuscoders) <sub>&#64;zgeniuscoders</sub> | **153** | 112 | 3 | 0 | 0 |
-| 198 | [Ely Kik](https://github.com/ElyxKik) <sub>&#64;ElyxKik</sub> | **152** | 139 | 0 | 0 | 0 |
-| 199 | [israel mavu](https://github.com/Mavuisra) <sub>&#64;Mavuisra</sub> | **150** | 129 | 1 | 0 | 1 |
-| 200 | [Jonathan Mudiambat](https://github.com/Mudiambat13) <sub>&#64;Mudiambat13</sub> | **150** | 118 | 3 | 0 | 2 |
-| 201 | [Chadrack Ngunza](https://github.com/Schandroid243) <sub>&#64;Schandroid243</sub> | **150** | 95 | 47 | 1 | 1 |
+| 197 | [Chadrack Ngunza](https://github.com/Schandroid243) <sub>&#64;Schandroid243</sub> | **154** | 95 | 51 | 1 | 1 |
+| 198 | [Zgenius coders](https://github.com/zgeniuscoders) <sub>&#64;zgeniuscoders</sub> | **153** | 112 | 3 | 0 | 0 |
+| 199 | [Ely Kik](https://github.com/ElyxKik) <sub>&#64;ElyxKik</sub> | **152** | 139 | 0 | 0 | 0 |
+| 200 | [israel mavu](https://github.com/Mavuisra) <sub>&#64;Mavuisra</sub> | **150** | 129 | 1 | 0 | 1 |
+| 201 | [Jonathan Mudiambat](https://github.com/Mudiambat13) <sub>&#64;Mudiambat13</sub> | **150** | 118 | 3 | 0 | 2 |
 | 202 | [JOSUE BONDO](https://github.com/Josuebondo) <sub>&#64;Josuebondo</sub> | **147** | 110 | 27 | 0 | 1 |
 | 203 | [EMMANUEL KUBIHA - BARAKA](https://github.com/emmanuelkubiha) <sub>&#64;emmanuelkubiha</sub> | **146** | 138 | 0 | 0 | 0 |
 | 204 | [Guerth Manzala](https://github.com/Gptimus) <sub>&#64;Gptimus</sub> | **146** | 126 | 12 | 0 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,545 of 1,728 discovered developers (183 awaiting measurement).
+- **Measured:** 1,546 of 1,728 discovered developers (182 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

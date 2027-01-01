@@ -6,9 +6,9 @@
 "terms": {"count":152,"fingerprint":"152:f1f1ae27"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"South Korea","kind":"users","queue":[{"metric":[0,0],"created":["2023-11-26T18:58:41Z","2024-07-02T08:07:30Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2023-04-22T05:49:50Z","2023-11-26T18:58:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:32:09Z","2023-04-22T05:49:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:21:26Z","2022-02-09T03:32:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:21:25Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:42:51.276Z","stats":{"splits":58,"leaves":54,"pages":504}},
+"active": {"term":"South Korea","kind":"users","queue":[{"metric":[0,0],"created":["2023-11-26T18:58:41Z","2024-07-02T08:07:30Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2023-04-22T05:49:50Z","2023-11-26T18:58:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:32:09Z","2023-04-22T05:49:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:21:26Z","2022-02-09T03:32:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:21:25Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:42:51.276Z","stats":{"splits":58,"leaves":54,"pages":510}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":562,"pages":504,"accounts":23377},
+"stats": {"requests":568,"pages":510,"accounts":23677},
 "updatedAt": "2026-11-23T12:42:51.276Z"
 }

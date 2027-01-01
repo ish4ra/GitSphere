@@ -423,11 +423,11 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/KyrylR"><img src="https://avatars.githubusercontent.com/u/89979281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KyrylR"><b>Kyrylo Riabov</b></a><br><sub>&#64;KyrylR · 35 followers</sub></td>
-<td align="right"><b>2,411</b></td>
-<td align="right">1,967</td>
-<td align="right">160</td>
-<td align="right">202</td>
-<td align="right">56</td>
+<td align="right"><b>2,412</b></td>
+<td align="right">1,955</td>
+<td align="right">174</td>
+<td align="right">201</td>
+<td align="right">57</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1506,16 +1506,16 @@
 | 654 | [Dmytro Kyrychuk](https://github.com/dmytrokyrychuk) <sub>&#64;dmytrokyrychuk</sub> | **73** | 68 | 0 | 1 | 1 |
 | 655 | [Oleksii](https://github.com/x404) <sub>&#64;x404</sub> | **73** | 67 | 0 | 0 | 0 |
 | 656 | [deni](https://github.com/dbunt1tled) <sub>&#64;dbunt1tled</sub> | **72** | 65 | 1 | 0 | 1 |
-| 657 | [Andrii Pichkorskyi](https://github.com/AndriiPichkorskyi) <sub>&#64;AndriiPichkorskyi</sub> | **71** | 65 | 3 | 0 | 0 |
-| 658 | [Dmytrii Beresten](https://github.com/dmitryberesten) <sub>&#64;dmitryberesten</sub> | **71** | 62 | 1 | 0 | 0 |
-| 659 | [Andrii Radchenko](https://github.com/AndreiRadchenko) <sub>&#64;AndreiRadchenko</sub> | **71** | 50 | 15 | 0 | 0 |
-| 660 | [Alona Maliushchenko](https://github.com/alona-maliushchenko) <sub>&#64;alona-maliushchenko</sub> | **70** | 52 | 4 | 0 | 0 |
-| 661 | [Tima Gixe](https://github.com/timagixe) <sub>&#64;timagixe</sub> | **70** | 40 | 18 | 2 | 3 |
-| 662 | [Dmytro](https://github.com/tigrazone) <sub>&#64;tigrazone</sub> | **70** | 33 | 6 | 0 | 29 |
-| 663 | [skurbro](https://github.com/skurbro) <sub>&#64;skurbro</sub> | **70** | 29 | 1 | 0 | 0 |
-| 664 | [Leonid Kuznetsov](https://github.com/leonidkuznetsov18) <sub>&#64;leonidkuznetsov18</sub> | **70** | 3 | 63 | 0 | 1 |
-| 665 | [Igor Tamashchuk](https://github.com/legigor) <sub>&#64;legigor</sub> | **69** | 31 | 3 | 34 | 0 |
-| 666 | [Danylo](https://github.com/knightpp) <sub>&#64;knightpp</sub> | **69** | 15 | 14 | 5 | 25 |
+| 657 | [Danylo](https://github.com/knightpp) <sub>&#64;knightpp</sub> | **72** | 16 | 14 | 5 | 27 |
+| 658 | [Andrii Pichkorskyi](https://github.com/AndriiPichkorskyi) <sub>&#64;AndriiPichkorskyi</sub> | **71** | 65 | 3 | 0 | 0 |
+| 659 | [Dmytrii Beresten](https://github.com/dmitryberesten) <sub>&#64;dmitryberesten</sub> | **71** | 62 | 1 | 0 | 0 |
+| 660 | [Andrii Radchenko](https://github.com/AndreiRadchenko) <sub>&#64;AndreiRadchenko</sub> | **71** | 50 | 15 | 0 | 0 |
+| 661 | [Alona Maliushchenko](https://github.com/alona-maliushchenko) <sub>&#64;alona-maliushchenko</sub> | **70** | 52 | 4 | 0 | 0 |
+| 662 | [Tima Gixe](https://github.com/timagixe) <sub>&#64;timagixe</sub> | **70** | 40 | 18 | 2 | 3 |
+| 663 | [Dmytro](https://github.com/tigrazone) <sub>&#64;tigrazone</sub> | **70** | 33 | 6 | 0 | 29 |
+| 664 | [skurbro](https://github.com/skurbro) <sub>&#64;skurbro</sub> | **70** | 29 | 1 | 0 | 0 |
+| 665 | [Leonid Kuznetsov](https://github.com/leonidkuznetsov18) <sub>&#64;leonidkuznetsov18</sub> | **70** | 3 | 63 | 0 | 1 |
+| 666 | [Igor Tamashchuk](https://github.com/legigor) <sub>&#64;legigor</sub> | **69** | 31 | 3 | 34 | 0 |
 | 667 | [DTraitor](https://github.com/DTraitor) <sub>&#64;DTraitor</sub> | **68** | 65 | 0 | 0 | 0 |
 | 668 | [Artem Hurzhii](https://github.com/artemgurzhii) <sub>&#64;artemgurzhii</sub> | **68** | 64 | 2 | 0 | 0 |
 | 669 | [Oleksandr](https://github.com/sanyarud) <sub>&#64;sanyarud</sub> | **68** | 59 | 1 | 0 | 0 |

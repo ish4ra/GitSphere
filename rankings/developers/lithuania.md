@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/PovilasKorop"><img src="https://avatars.githubusercontent.com/u/1510147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PovilasKorop"><b>PovilasKorop</b></a><br><sub>&#64;PovilasKorop</sub></td>
-<td align="right"><b>2,767</b></td>
+<td align="right"><b>2,769</b></td>
 <td align="right">34</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>

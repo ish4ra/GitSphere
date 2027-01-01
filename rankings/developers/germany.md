@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/ChristianLempa"><img src="https://avatars.githubusercontent.com/u/28359525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChristianLempa"><b>Christian Lempa</b></a><br><sub>&#64;ChristianLempa</sub></td>
-<td align="right"><b>11,801</b></td>
+<td align="right"><b>11,802</b></td>
 <td align="right">18</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,405</b></td>
+<td align="right"><b>4,407</b></td>
 <td align="right">107</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/mrnugget"><img src="https://avatars.githubusercontent.com/u/1185253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrnugget"><b>Thorsten Ball</b></a><br><sub>&#64;mrnugget</sub></td>
-<td align="right"><b>3,321</b></td>
+<td align="right"><b>3,322</b></td>
 <td align="right">136</td>
 <td><sub>Bavaria, Germany</sub></td>
 </tr>

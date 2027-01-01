@@ -1078,9 +1078,9 @@
 | 436 | [Babacar NIANG](https://github.com/babsfullstack97) <sub>&#64;babsfullstack97</sub> | **9** | 26 | <sub>Dakar,Senegal</sub> |
 | 437 | [Nattyseydi](https://github.com/nattyseydi) <sub>&#64;nattyseydi</sub> | **9** | 25 | <sub>Dakar, Senegal</sub> |
 | 438 | [ourssympa](https://github.com/ourssympa) <sub>&#64;ourssympa</sub> | **9** | 23 | <sub>Dakar Sénégal</sub> |
-| 439 | [Salif Diallo](https://github.com/MrSalifDiallo) <sub>&#64;MrSalifDiallo</sub> | **9** | 22 | <sub>Dakar,Sénégal</sub> |
-| 440 | [Petit Sarr](https://github.com/petitsarr) <sub>&#64;petitsarr</sub> | **9** | 22 | <sub>Dakar,Senegal</sub> |
-| 441 | [Abdou Seye](https://github.com/abduRahman49) <sub>&#64;abduRahman49</sub> | **9** | 21 | <sub>Dakar, Senegal</sub> |
+| 439 | [Abdou Seye](https://github.com/abduRahman49) <sub>&#64;abduRahman49</sub> | **9** | 22 | <sub>Dakar, Senegal</sub> |
+| 440 | [Salif Diallo](https://github.com/MrSalifDiallo) <sub>&#64;MrSalifDiallo</sub> | **9** | 22 | <sub>Dakar,Sénégal</sub> |
+| 441 | [Petit Sarr](https://github.com/petitsarr) <sub>&#64;petitsarr</sub> | **9** | 22 | <sub>Dakar,Senegal</sub> |
 | 442 | [Abdou Khadre DIOP](https://github.com/djili) <sub>&#64;djili</sub> | **9** | 19 | <sub>Senegal</sub> |
 | 443 | [Mame Khady](https://github.com/maakhady) <sub>&#64;maakhady</sub> | **9** | 19 | <sub>Dakar</sub> |
 | 444 | [Mjdiop](https://github.com/MJ-diop) <sub>&#64;MJ-diop</sub> | **9** | 15 | <sub>Dakar SN</sub> |
@@ -1615,13 +1615,13 @@
 | 957 | [Razack Bouko](https://github.com/razack1) <sub>&#64;razack1</sub> | **2** | 24 | <sub>Senegal</sub> |
 | 958 | [Diom Yero SOW](https://github.com/sowdiomyero) <sub>&#64;sowdiomyero</sub> | **2** | 24 | <sub>Dakar, Senegal</sub> |
 | 959 | [GOURBAL MAHAMAT ISSAKH](https://github.com/gourbalissakh) <sub>&#64;gourbalissakh</sub> | **2** | 23 | <sub>Dakar</sub> |
-| 960 | [Astou LO](https://github.com/Aisha20-ESP) <sub>&#64;Aisha20-ESP</sub> | **2** | 22 | <sub>Dakar, Senegal</sub> |
-| 961 | [diarraaaa](https://github.com/diarraaaa) <sub>&#64;diarraaaa</sub> | **2** | 22 | <sub>Dakar</sub> |
-| 962 | [Hanse.Roland.Parfait](https://github.com/hanseroland) <sub>&#64;hanseroland</sub> | **2** | 22 | <sub>Dakar sénégal, Ouest-foire cité…</sub> |
-| 963 | [Ndeye Penda Sarr](https://github.com/NdeyePendaSarr) <sub>&#64;NdeyePendaSarr</sub> | **2** | 22 | <sub>Dakar, Sénégal 🇸🇳</sub> |
-| 964 | [Djibril NDIAYE](https://github.com/abousalmane) <sub>&#64;abousalmane</sub> | **2** | 21 | <sub>Dakar - Sénégal</sub> |
-| 965 | [Djibril NDAW](https://github.com/Djboundaw) <sub>&#64;Djboundaw</sub> | **2** | 21 | <sub>Dakar</sub> |
-| 966 | [Omar DIASSE](https://github.com/Jah-Say10) <sub>&#64;Jah-Say10</sub> | **2** | 21 | <sub>Dakar, Senegal</sub> |
+| 960 | [Omar DIASSE](https://github.com/Jah-Say10) <sub>&#64;Jah-Say10</sub> | **2** | 23 | <sub>Dakar, Senegal</sub> |
+| 961 | [Astou LO](https://github.com/Aisha20-ESP) <sub>&#64;Aisha20-ESP</sub> | **2** | 22 | <sub>Dakar, Senegal</sub> |
+| 962 | [diarraaaa](https://github.com/diarraaaa) <sub>&#64;diarraaaa</sub> | **2** | 22 | <sub>Dakar</sub> |
+| 963 | [Hanse.Roland.Parfait](https://github.com/hanseroland) <sub>&#64;hanseroland</sub> | **2** | 22 | <sub>Dakar sénégal, Ouest-foire cité…</sub> |
+| 964 | [Ndeye Penda Sarr](https://github.com/NdeyePendaSarr) <sub>&#64;NdeyePendaSarr</sub> | **2** | 22 | <sub>Dakar, Sénégal 🇸🇳</sub> |
+| 965 | [Djibril NDIAYE](https://github.com/abousalmane) <sub>&#64;abousalmane</sub> | **2** | 21 | <sub>Dakar - Sénégal</sub> |
+| 966 | [Djibril NDAW](https://github.com/Djboundaw) <sub>&#64;Djboundaw</sub> | **2** | 21 | <sub>Dakar</sub> |
 | 967 | [Cheikh LO](https://github.com/onyxah) <sub>&#64;onyxah</sub> | **2** | 21 | <sub>Senegal</sub> |
 | 968 | [sarrside](https://github.com/sarrside) <sub>&#64;sarrside</sub> | **2** | 21 | <sub>dakar-senegal</sub> |
 | 969 | [Aliou Thiema](https://github.com/thiemaaliou) <sub>&#64;thiemaaliou</sub> | **2** | 21 | <sub>Senegal</sub> |

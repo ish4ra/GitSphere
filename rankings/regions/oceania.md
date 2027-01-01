@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <b>🌏 Oceania</b> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,408 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,176 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,158 ranked · 28 countries</sub></a> |
+| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,408 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,177 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,159 ranked · 28 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -38,7 +38,7 @@
 
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/76661?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ageron"><b>Aurélien Geron</b></a> <sub>&#64;ageron</sub> | <b>18,126</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/76661?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ageron"><b>Aurélien Geron</b></a> <sub>&#64;ageron</sub> | <b>18,127</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5948934?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a> <sub>&#64;nicknochnack</sub> | <b>13,146</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,140</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/179065?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/haileys"><b>Hailey Somerville</b></a> <sub>&#64;haileys</sub> | <b>9,486</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
@@ -106,7 +106,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
 | 🇦🇸 <a href="../american-samoa.md">American Samoa</a> | 🟡 <a href="../american-samoa.md">100</a> | 41k | 🟢 <a href="../developers/american-samoa.md">29</a> | 🟢 <a href="../contributors/american-samoa.md">13</a> |
-| 🇵🇫 <a href="../french-polynesia.md">French Polynesia</a> | 🟡 <a href="../french-polynesia.md">100</a> | 1.8k | 🟢 <a href="../developers/french-polynesia.md">176</a> | 🟡 <a href="../contributors/french-polynesia.md">60</a> |
+| 🇵🇫 <a href="../french-polynesia.md">French Polynesia</a> | 🟡 <a href="../french-polynesia.md">100</a> | 1.8k | 🟢 <a href="../developers/french-polynesia.md">177</a> | 🟡 <a href="../contributors/french-polynesia.md">61</a> |
 | 🇹🇴 <a href="../tonga.md">Tonga</a> | 🟢 <a href="../tonga.md">100</a> | 1.2k | 🟢 <a href="../developers/tonga.md">116</a> | 🟢 <a href="../contributors/tonga.md">39</a> |
 | 🇹🇰 <a href="../tokelau.md">Tokelau</a> | 🟢 <a href="../tokelau.md">43</a> | 249 | 🟢 <a href="../developers/tokelau.md">13</a> | 🟢 <a href="../contributors/tokelau.md">4</a> |
 | 🇼🇸 <a href="../samoa.md">Samoa</a> | 🟢 <a href="../samoa.md">100</a> | 121 | 🟢 <a href="../developers/samoa.md">46</a> | 🟡 <a href="../contributors/samoa.md">18</a> |

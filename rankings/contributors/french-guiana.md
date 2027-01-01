@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 4 followers</sub></td>
-<td align="right"><b>148</b></td>
-<td align="right">59</td>
+<td align="right"><b>151</b></td>
+<td align="right">60</td>
 <td align="right">16</td>
 <td align="right">0</td>
-<td align="right">65</td>
+<td align="right">67</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -367,7 +367,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **65** | #5 |
+| 🥇 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **67** | #5 |
 | 🥈 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **8** | #6 |
 | 🥉 | [Frédéric Guiose](https://github.com/fredericguiose) <sub>&#64;fredericguiose</sub> | **1** | #4 |
 | 4 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **1** | #7 |

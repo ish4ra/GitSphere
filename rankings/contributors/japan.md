@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.8M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.9M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JP.json">JSON</a>
 
 </div>
 
@@ -161,6 +161,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/j5ik2o"><img src="https://avatars.githubusercontent.com/u/461711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j5ik2o"><b>Junichi Kato</b></a><br><sub>&#64;j5ik2o · 515 followers</sub></td>
+<td align="right"><b>24,497</b></td>
+<td align="right">14,980</td>
+<td align="right">5,540</td>
+<td align="right">301</td>
+<td align="right">3,644</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/SebastienGllmt"><img src="https://avatars.githubusercontent.com/u/2608559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebastienGllmt"><b>Sebastien Guillemot</b></a><br><sub>&#64;SebastienGllmt · 261 followers</sub></td>
 <td align="right"><b>23,669</b></td>
 <td align="right">23,547</td>
@@ -169,7 +178,7 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/furukawa1020"><img src="https://avatars.githubusercontent.com/u/184196986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/furukawa1020"><b>furukawa kotaro</b></a><br><sub>&#64;furukawa1020 · 80 followers</sub></td>
 <td align="right"><b>23,123</b></td>
 <td align="right">13,793</td>
@@ -178,7 +187,7 @@
 <td align="right">4,644</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/yhay81"><img src="https://avatars.githubusercontent.com/u/11132792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yhay81"><b>Yusuke Hayashi</b></a><br><sub>&#64;yhay81 · 71 followers</sub></td>
 <td align="right"><b>21,373</b></td>
 <td align="right">10,159</td>
@@ -187,7 +196,7 @@
 <td align="right">1,863</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/syoyo"><img src="https://avatars.githubusercontent.com/u/18676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syoyo"><b>Syoyo Fujita</b></a><br><sub>&#64;syoyo · 1,008 followers</sub></td>
 <td align="right"><b>20,883</b></td>
 <td align="right">20,730</td>
@@ -196,7 +205,7 @@
 <td align="right">28</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/yuiseki"><img src="https://avatars.githubusercontent.com/u/25507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuiseki"><b>yuiseki</b></a><br><sub>&#64;yuiseki · 747 followers</sub></td>
 <td align="right"><b>20,788</b></td>
 <td align="right">19,580</td>
@@ -205,7 +214,7 @@
 <td align="right">245</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/mizzy"><img src="https://avatars.githubusercontent.com/u/3620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mizzy"><b>Gosuke Miyashita</b></a><br><sub>&#64;mizzy · 593 followers</sub></td>
 <td align="right"><b>20,189</b></td>
 <td align="right">12,179</td>
@@ -214,7 +223,7 @@
 <td align="right">3,678</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/lhl"><img src="https://avatars.githubusercontent.com/u/2581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lhl"><b>Leonard</b></a><br><sub>&#64;lhl · 409 followers</sub></td>
 <td align="right"><b>19,790</b></td>
 <td align="right">19,510</td>
@@ -223,7 +232,7 @@
 <td align="right">161</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/kawasima"><img src="https://avatars.githubusercontent.com/u/59009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kawasima"><b>Yoshitaka Kawashima</b></a><br><sub>&#64;kawasima · 366 followers</sub></td>
 <td align="right"><b>19,526</b></td>
 <td align="right">14,872</td>
@@ -232,7 +241,7 @@
 <td align="right">1,988</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/hjosugi"><img src="https://avatars.githubusercontent.com/u/152189873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hjosugi"><b>Avishai Kofun</b></a><br><sub>&#64;hjosugi · 118 followers</sub></td>
 <td align="right"><b>19,255</b></td>
 <td align="right">9,288</td>
@@ -241,7 +250,7 @@
 <td align="right">7,545</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/ncaq"><img src="https://avatars.githubusercontent.com/u/2913112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ncaq"><b>ncaq</b></a><br><sub>&#64;ncaq · 170 followers</sub></td>
 <td align="right"><b>19,046</b></td>
 <td align="right">15,490</td>
@@ -250,7 +259,7 @@
 <td align="right">627</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/tanakamasayuki"><img src="https://avatars.githubusercontent.com/u/10301363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanakamasayuki"><b>TANAKA Masayuki</b></a><br><sub>&#64;tanakamasayuki · 139 followers</sub></td>
 <td align="right"><b>18,627</b></td>
 <td align="right">18,516</td>
@@ -259,22 +268,13 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/shogo82148"><img src="https://avatars.githubusercontent.com/u/1157344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shogo82148"><b>ICHINOSE Shogo</b></a><br><sub>&#64;shogo82148 · 386 followers</sub></td>
 <td align="right"><b>17,951</b></td>
 <td align="right">14,638</td>
 <td align="right">2,278</td>
 <td align="right">947</td>
 <td align="right">53</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/j5ik2o"><img src="https://avatars.githubusercontent.com/u/461711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j5ik2o"><b>Junichi Kato</b></a><br><sub>&#64;j5ik2o · 515 followers</sub></td>
-<td align="right"><b>17,328</b></td>
-<td align="right">10,958</td>
-<td align="right">3,854</td>
-<td align="right">235</td>
-<td align="right">2,250</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -969,11 +969,11 @@
 | 133 | [雪猫](https://github.com/SnowCait) <sub>&#64;SnowCait</sub> | **5,436** | 3,632 | 1,471 | 127 | 182 |
 | 134 | [Yuya Fujiwara](https://github.com/asonas) <sub>&#64;asonas</sub> | **5,362** | 4,836 | 132 | 27 | 315 |
 | 135 | [Chen Yu](https://github.com/Keith-CY) <sub>&#64;Keith-CY</sub> | **5,313** | 3,195 | 846 | 643 | 525 |
-| 136 | [Jetha Chan](https://github.com/jethac) <sub>&#64;jethac</sub> | **5,272** | 4,459 | 441 | 57 | 276 |
-| 137 | [ytakano](https://github.com/ytakano) <sub>&#64;ytakano</sub> | **5,264** | 5,066 | 58 | 55 | 68 |
-| 138 | [Haruki Kondo](https://github.com/mashharuki) <sub>&#64;mashharuki</sub> | **5,259** | 4,739 | 297 | 10 | 115 |
-| 139 | [Satoru Kawahara](https://github.com/Nymphium) <sub>&#64;Nymphium</sub> | **5,238** | 4,256 | 40 | 32 | 905 |
-| 140 | [Tomohisa Oda](https://github.com/linyows) <sub>&#64;linyows</sub> | **5,218** | 4,047 | 1,079 | 62 | 15 |
+| 136 | [Tomohisa Oda](https://github.com/linyows) <sub>&#64;linyows</sub> | **5,307** | 4,101 | 1,115 | 62 | 14 |
+| 137 | [Jetha Chan](https://github.com/jethac) <sub>&#64;jethac</sub> | **5,272** | 4,459 | 441 | 57 | 276 |
+| 138 | [ytakano](https://github.com/ytakano) <sub>&#64;ytakano</sub> | **5,264** | 5,066 | 58 | 55 | 68 |
+| 139 | [Haruki Kondo](https://github.com/mashharuki) <sub>&#64;mashharuki</sub> | **5,259** | 4,739 | 297 | 10 | 115 |
+| 140 | [Satoru Kawahara](https://github.com/Nymphium) <sub>&#64;Nymphium</sub> | **5,238** | 4,256 | 40 | 32 | 905 |
 | 141 | [翠](https://github.com/sapphi-red) <sub>&#64;sapphi-red</sub> | **5,192** | 2,353 | 1,213 | 1,367 | 231 |
 | 142 | [Yusuke Nakamura](https://github.com/unasuke) <sub>&#64;unasuke</sub> | **5,137** | 3,356 | 355 | 1,397 | 2 |
 | 143 | [sizumita](https://github.com/sizumita) <sub>&#64;sizumita</sub> | **5,100** | 2,968 | 1,357 | 4 | 750 |
@@ -1372,234 +1372,234 @@
 | 520 | [Kazuhiro Kubota](https://github.com/k2wanko) <sub>&#64;k2wanko</sub> | **954** | 935 | 2 | 0 | 0 |
 | 521 | [Manabu Niseki](https://github.com/ninoseki) <sub>&#64;ninoseki</sub> | **944** | 585 | 336 | 13 | 2 |
 | 522 | [mohemohe](https://github.com/mohemohe) <sub>&#64;mohemohe</sub> | **940** | 834 | 57 | 0 | 35 |
-| 523 | [Yuta Goto](https://github.com/YutaGoto) <sub>&#64;YutaGoto</sub> | **939** | 702 | 137 | 63 | 35 |
-| 524 | [Syed Mainul Hasan](https://github.com/mainul35) <sub>&#64;mainul35</sub> | **938** | 911 | 4 | 0 | 10 |
-| 525 | [Ras](https://github.com/ras0q) <sub>&#64;ras0q</sub> | **938** | 843 | 39 | 6 | 14 |
-| 526 | [Arisu Tachibana](https://github.com/aliceinwire) <sub>&#64;aliceinwire</sub> | **937** | 714 | 193 | 17 | 1 |
-| 527 | [YAMAMOTO Yuji](https://github.com/igrep) <sub>&#64;igrep</sub> | **924** | 879 | 16 | 3 | 16 |
-| 528 | [Norman Sue](https://github.com/normful) <sub>&#64;normful</sub> | **923** | 798 | 62 | 5 | 1 |
-| 529 | [Hironao OTSUBO](https://github.com/motemen) <sub>&#64;motemen</sub> | **922** | 808 | 83 | 12 | 11 |
-| 530 | [Ryoji Miyazato](https://github.com/airtoxin) <sub>&#64;airtoxin</sub> | **917** | 705 | 200 | 0 | 1 |
-| 531 | [Shingo Sato](https://github.com/sugarshin) <sub>&#64;sugarshin</sub> | **913** | 821 | 84 | 1 | 3 |
-| 532 | [Toshimaru](https://github.com/toshimaru) <sub>&#64;toshimaru</sub> | **905** | 313 | 125 | 452 | 3 |
-| 533 | [sozysozbot / hsjoihs](https://github.com/sozysozbot) <sub>&#64;sozysozbot</sub> | **904** | 882 | 6 | 0 | 4 |
-| 534 | [Taichi FURUHASHI](https://github.com/mapconcierge) <sub>&#64;mapconcierge</sub> | **904** | 670 | 39 | 0 | 133 |
-| 535 | [KOKOA](https://github.com/rassi0429) <sub>&#64;rassi0429</sub> | **902** | 645 | 145 | 7 | 82 |
-| 536 | [Atsushi NAGASE](https://github.com/ngs) <sub>&#64;ngs</sub> | **897** | 654 | 212 | 1 | 4 |
-| 537 | [Hiroshi Yoshioka](https://github.com/hyoshioka0128) <sub>&#64;hyoshioka0128</sub> | **895** | 416 | 443 | 1 | 26 |
-| 538 | [Daiki Ueno](https://github.com/ueno) <sub>&#64;ueno</sub> | **891** | 640 | 113 | 105 | 19 |
-| 539 | [Kisaragi](https://github.com/KisaragiEffective) <sub>&#64;KisaragiEffective</sub> | **891** | 542 | 145 | 31 | 130 |
-| 540 | [GitHub30](https://github.com/GitHub30) <sub>&#64;GitHub30</sub> | **885** | 772 | 30 | 0 | 2 |
-| 541 | [shirou](https://github.com/shirou) <sub>&#64;shirou</sub> | **885** | 614 | 99 | 134 | 27 |
-| 542 | [blacknon](https://github.com/blacknon) <sub>&#64;blacknon</sub> | **884** | 787 | 82 | 0 | 3 |
-| 543 | [Junya Ishihara](https://github.com/champierre) <sub>&#64;champierre</sub> | **884** | 654 | 173 | 8 | 12 |
-| 544 | [LI Long](https://github.com/baryon) <sub>&#64;baryon</sub> | **883** | 677 | 115 | 3 | 40 |
-| 545 | [zakuro](https://github.com/zakuro9715) <sub>&#64;zakuro9715</sub> | **877** | 720 | 79 | 0 | 62 |
-| 546 | [Yoichiro Tanaka](https://github.com/yoichiro) <sub>&#64;yoichiro</sub> | **876** | 816 | 47 | 0 | 3 |
-| 547 | [杜世橋 Du Shiqiao](https://github.com/lucidfrontier45) <sub>&#64;lucidfrontier45</sub> | **855** | 597 | 116 | 22 | 93 |
-| 548 | [Kento.Yamada](https://github.com/ymd65536) <sub>&#64;ymd65536</sub> | **853** | 767 | 26 | 6 | 1 |
-| 549 | [Keichi Takahashi](https://github.com/keichi) <sub>&#64;keichi</sub> | **847** | 700 | 132 | 1 | 0 |
-| 550 | [Kenichi Maehashi](https://github.com/kmaehashi) <sub>&#64;kmaehashi</sub> | **847** | 611 | 94 | 123 | 17 |
-| 551 | [John Mettraux](https://github.com/jmettraux) <sub>&#64;jmettraux</sub> | **840** | 832 | 0 | 0 | 2 |
-| 552 | [Windymelt](https://github.com/windymelt) <sub>&#64;windymelt</sub> | **831** | 616 | 146 | 0 | 21 |
-| 553 | [Tatsuya Tanaka](https://github.com/tattn) <sub>&#64;tattn</sub> | **825** | 784 | 16 | 12 | 2 |
-| 554 | [Chitoku](https://github.com/chitoku-k) <sub>&#64;chitoku-k</sub> | **824** | 523 | 286 | 3 | 5 |
-| 555 | [JJ](https://github.com/konojunya) <sub>&#64;konojunya</sub> | **823** | 531 | 257 | 1 | 11 |
-| 556 | [Shinobu Hayashi](https://github.com/Shinyaigeek) <sub>&#64;Shinyaigeek</sub> | **819** | 640 | 146 | 3 | 9 |
-| 557 | [Nakano Masaki](https://github.com/namachan10777) <sub>&#64;namachan10777</sub> | **808** | 762 | 29 | 2 | 5 |
-| 558 | [Kentaro Kuribayashi](https://github.com/kentaro) <sub>&#64;kentaro</sub> | **807** | 718 | 31 | 3 | 6 |
-| 559 | [Kohki Miki](https://github.com/giginet) <sub>&#64;giginet</sub> | **806** | 687 | 74 | 22 | 7 |
-| 560 | [Ryuichi Watanabe](https://github.com/ryuichi1208) <sub>&#64;ryuichi1208</sub> | **804** | 473 | 184 | 0 | 137 |
-| 561 | [Takuya Ueda](https://github.com/tenntenn) <sub>&#64;tenntenn</sub> | **804** | 277 | 278 | 3 | 240 |
-| 562 | [anekos](https://github.com/anekos) <sub>&#64;anekos</sub> | **802** | 744 | 3 | 0 | 0 |
-| 563 | [Takashi Fujita](https://github.com/tgfjt) <sub>&#64;tgfjt</sub> | **801** | 404 | 187 | 0 | 186 |
-| 564 | [nasa9084](https://github.com/nasa9084) <sub>&#64;nasa9084</sub> | **799** | 369 | 350 | 15 | 48 |
-| 565 | [Linda&#95;pp](https://github.com/rhysd) <sub>&#64;rhysd</sub> | **797** | 712 | 20 | 39 | 17 |
-| 566 | [sasaplus1](https://github.com/sasaplus1) <sub>&#64;sasaplus1</sub> | **797** | 660 | 127 | 7 | 0 |
-| 567 | [sh1ma](https://github.com/sh1ma) <sub>&#64;sh1ma</sub> | **793** | 611 | 143 | 0 | 18 |
-| 568 | [ongaeshi](https://github.com/ongaeshi) <sub>&#64;ongaeshi</sub> | **786** | 749 | 15 | 2 | 4 |
-| 569 | [Shogo Ochiai](https://github.com/shogochiai) <sub>&#64;shogochiai</sub> | **783** | 665 | 83 | 0 | 4 |
-| 570 | [tomoya ishida](https://github.com/tompng) <sub>&#64;tompng</sub> | **783** | 426 | 163 | 161 | 26 |
-| 571 | [Uragami Taichi](https://github.com/backpaper0) <sub>&#64;backpaper0</sub> | **779** | 545 | 76 | 0 | 134 |
-| 572 | [koduki](https://github.com/koduki) <sub>&#64;koduki</sub> | **776** | 487 | 194 | 1 | 75 |
-| 573 | [Yusuke Sakurai](https://github.com/keroxp) <sub>&#64;keroxp</sub> | **775** | 649 | 99 | 8 | 12 |
-| 574 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **772** | 741 | 10 | 0 | 2 |
-| 575 | [Kei Kamikawa](https://github.com/Code-Hex) <sub>&#64;Code-Hex</sub> | **772** | 562 | 174 | 24 | 2 |
-| 576 | [Alois Klink](https://github.com/aloisklink) <sub>&#64;aloisklink</sub> | **771** | 471 | 82 | 208 | 4 |
-| 577 | [Tetsuaki Baba](https://github.com/TetsuakiBaba) <sub>&#64;TetsuakiBaba</sub> | **770** | 749 | 5 | 1 | 3 |
-| 578 | [onozaty](https://github.com/onozaty) <sub>&#64;onozaty</sub> | **769** | 657 | 69 | 0 | 18 |
-| 579 | [Re&#42;Index. (ot&#95;inc)](https://github.com/reindex-ot) <sub>&#64;reindex-ot</sub> | **767** | 479 | 141 | 0 | 45 |
-| 580 | [Noritaka Kobayashi](https://github.com/noritaka1166) <sub>&#64;noritaka1166</sub> | **766** | 527 | 178 | 1 | 17 |
-| 581 | [Tomoya Chiba](https://github.com/tomoasleep) <sub>&#64;tomoasleep</sub> | **764** | 620 | 47 | 38 | 38 |
-| 582 | [Yukihiro Saito](https://github.com/yukkysaito) <sub>&#64;yukkysaito</sub> | **758** | 498 | 166 | 77 | 4 |
-| 583 | [Takahiro Ikeuchi](https://github.com/iktakahiro) <sub>&#64;iktakahiro</sub> | **758** | 460 | 277 | 11 | 1 |
-| 584 | [Sho Hashimoto](https://github.com/shokai) <sub>&#64;shokai</sub> | **755** | 530 | 129 | 92 | 1 |
-| 585 | [Kohei Yamada](https://github.com/iberianpig) <sub>&#64;iberianpig</sub> | **748** | 500 | 230 | 0 | 10 |
-| 586 | [Daiki Matsudate](https://github.com/d-date) <sub>&#64;d-date</sub> | **746** | 601 | 91 | 5 | 19 |
-| 587 | [karupanerura](https://github.com/karupanerura) <sub>&#64;karupanerura</sub> | **745** | 494 | 190 | 11 | 47 |
-| 588 | [Kota Kato](https://github.com/kat0h) <sub>&#64;kat0h</sub> | **743** | 415 | 117 | 25 | 180 |
-| 589 | [Kanshi TANAIKE](https://github.com/tanaikech) <sub>&#64;tanaikech</sub> | **740** | 700 | 14 | 0 | 2 |
-| 590 | [Hiroshi Kimura](https://github.com/muukii) <sub>&#64;muukii</sub> | **740** | 401 | 289 | 8 | 30 |
-| 591 | [nakajima](https://github.com/nakajima97) <sub>&#64;nakajima97</sub> | **738** | 341 | 188 | 1 | 202 |
-| 592 | [zaru](https://github.com/zaru) <sub>&#64;zaru</sub> | **735** | 679 | 31 | 0 | 11 |
-| 593 | [Wei-Cheng Pan](https://github.com/legnaleurc) <sub>&#64;legnaleurc</sub> | **730** | 705 | 5 | 8 | 1 |
-| 594 | [todesking](https://github.com/todesking) <sub>&#64;todesking</sub> | **728** | 712 | 2 | 0 | 1 |
-| 595 | [Masahiro Hiramori](https://github.com/mshr-h) <sub>&#64;mshr-h</sub> | **728** | 492 | 132 | 65 | 18 |
-| 596 | [Taku Amano](https://github.com/usualoma) <sub>&#64;usualoma</sub> | **722** | 571 | 138 | 7 | 3 |
-| 597 | [Daijiro Wachi](https://github.com/watilde) <sub>&#64;watilde</sub> | **720** | 476 | 145 | 41 | 17 |
-| 598 | [Yoichi Kawasaki](https://github.com/yokawasa) <sub>&#64;yokawasa</sub> | **712** | 545 | 125 | 2 | 20 |
-| 599 | [Weiliang Li](https://github.com/kigawas) <sub>&#64;kigawas</sub> | **707** | 406 | 226 | 5 | 60 |
-| 600 | [Toshiyuki Masui](https://github.com/masui) <sub>&#64;masui</sub> | **706** | 694 | 0 | 0 | 2 |
-| 601 | [にー兄さん / Kaito Tsutsumi](https://github.com/drumath2237) <sub>&#64;drumath2237</sub> | **705** | 537 | 60 | 17 | 74 |
-| 602 | [KusaReMKN](https://github.com/KusaReMKN) <sub>&#64;KusaReMKN</sub> | **699** | 651 | 14 | 9 | 10 |
-| 603 | [sago35](https://github.com/sago35) <sub>&#64;sago35</sub> | **699** | 592 | 65 | 30 | 3 |
-| 604 | [Chooyan](https://github.com/chooyan-eng) <sub>&#64;chooyan-eng</sub> | **695** | 464 | 216 | 1 | 0 |
-| 605 | [Acrylic Style](https://github.com/acrylic-style) <sub>&#64;acrylic-style</sub> | **693** | 656 | 15 | 14 | 0 |
-| 606 | [Paul Lam](https://github.com/Quantisan) <sub>&#64;Quantisan</sub> | **692** | 464 | 196 | 11 | 12 |
-| 607 | [uhooi](https://github.com/uhooi) <sub>&#64;uhooi</sub> | **689** | 552 | 97 | 17 | 18 |
-| 608 | [日比野 啓 (Kei Hibino)](https://github.com/khibino) <sub>&#64;khibino</sub> | **687** | 635 | 16 | 24 | 2 |
-| 609 | [Shunsuke Mano](https://github.com/progfay) <sub>&#64;progfay</sub> | **686** | 603 | 46 | 25 | 0 |
-| 610 | [jiro](https://github.com/jiro4989) <sub>&#64;jiro4989</sub> | **678** | 645 | 19 | 6 | 3 |
-| 611 | [lucas](https://github.com/lixin9311) <sub>&#64;lixin9311</sub> | **674** | 663 | 3 | 0 | 1 |
-| 612 | [koturn](https://github.com/koturn) <sub>&#64;koturn</sub> | **673** | 655 | 9 | 0 | 0 |
-| 613 | [Makito](https://github.com/sumimakito) <sub>&#64;sumimakito</sub> | **673** | 432 | 128 | 101 | 4 |
-| 614 | [Jan Henning Thorsen](https://github.com/jhthorsen) <sub>&#64;jhthorsen</sub> | **671** | 663 | 0 | 3 | 0 |
-| 615 | [Yuichiro Kikura](https://github.com/Kiikurage) <sub>&#64;Kiikurage</sub> | **669** | 256 | 176 | 0 | 230 |
-| 616 | [Mitama](https://github.com/loliGothicK) <sub>&#64;loliGothicK</sub> | **668** | 654 | 10 | 1 | 1 |
-| 617 | [tokorom](https://github.com/tokorom) <sub>&#64;tokorom</sub> | **664** | 603 | 28 | 0 | 28 |
-| 618 | [yoshinorin](https://github.com/yoshinorin) <sub>&#64;yoshinorin</sub> | **663** | 537 | 29 | 90 | 0 |
-| 619 | [Masanori Tani](https://github.com/uta8a) <sub>&#64;uta8a</sub> | **659** | 502 | 136 | 5 | 6 |
-| 620 | [kouki kamada](https://github.com/kmdkuk) <sub>&#64;kmdkuk</sub> | **659** | 436 | 145 | 0 | 66 |
-| 621 | [Yusuke Miyazaki](https://github.com/ymyzk) <sub>&#64;ymyzk</sub> | **658** | 549 | 105 | 2 | 0 |
-| 622 | [KAWAZOME Ichiro](https://github.com/ikwzm) <sub>&#64;ikwzm</sub> | **653** | 642 | 0 | 0 | 5 |
-| 623 | [Masato Ohba](https://github.com/ohbarye) <sub>&#64;ohbarye</sub> | **652** | 560 | 52 | 12 | 20 |
-| 624 | [Tatsuya Kawano](https://github.com/tatsuya6502) <sub>&#64;tatsuya6502</sub> | **652** | 486 | 92 | 34 | 33 |
-| 625 | [Yosuke Furukawa](https://github.com/yosuke-furukawa) <sub>&#64;yosuke-furukawa</sub> | **644** | 542 | 97 | 0 | 1 |
-| 626 | [UKYO Kazuma](https://github.com/yaakaito) <sub>&#64;yaakaito</sub> | **642** | 578 | 26 | 4 | 34 |
-| 627 | [こけっち](https://github.com/sim1222) <sub>&#64;sim1222</sub> | **642** | 521 | 99 | 1 | 2 |
-| 628 | [κeen](https://github.com/KeenS) <sub>&#64;KeenS</sub> | **641** | 630 | 2 | 1 | 1 |
-| 629 | [Atsushi Tadokoro](https://github.com/tado) <sub>&#64;tado</sub> | **633** | 621 | 0 | 0 | 0 |
-| 630 | [himanoa](https://github.com/himanoa) <sub>&#64;himanoa</sub> | **632** | 620 | 0 | 0 | 4 |
-| 631 | [Naoto Kaneko](https://github.com/naoty) <sub>&#64;naoty</sub> | **631** | 541 | 86 | 1 | 0 |
-| 632 | [Hiromi Ogawa](https://github.com/coord-e) <sub>&#64;coord-e</sub> | **631** | 333 | 169 | 11 | 117 |
-| 633 | [ssig33](https://github.com/ssig33) <sub>&#64;ssig33</sub> | **630** | 505 | 86 | 0 | 11 |
-| 634 | [Blaž Hrastnik](https://github.com/archseer) <sub>&#64;archseer</sub> | **630** | 400 | 59 | 163 | 5 |
-| 635 | [Yuya Takeyama](https://github.com/yuya-takeyama) <sub>&#64;yuya-takeyama</sub> | **623** | 316 | 287 | 3 | 5 |
-| 636 | [Shintaro Morikawa](https://github.com/morishin) <sub>&#64;morishin</sub> | **617** | 483 | 105 | 14 | 4 |
-| 637 | [Susisu](https://github.com/susisu) <sub>&#64;susisu</sub> | **616** | 605 | 2 | 1 | 1 |
-| 638 | [Masayoshi Wada](https://github.com/masawada) <sub>&#64;masawada</sub> | **616** | 517 | 87 | 0 | 0 |
-| 639 | [Rikito Taniguchi](https://github.com/tanishiking) <sub>&#64;tanishiking</sub> | **615** | 248 | 188 | 117 | 44 |
-| 640 | [Masatake YAMATO](https://github.com/masatake) <sub>&#64;masatake</sub> | **612** | 442 | 103 | 49 | 8 |
-| 641 | [skytomo](https://github.com/skytomo221) <sub>&#64;skytomo221</sub> | **610** | 570 | 22 | 4 | 6 |
-| 642 | [Inada Naoki](https://github.com/methane) <sub>&#64;methane</sub> | **610** | 230 | 212 | 124 | 17 |
-| 643 | [Johan Euphrosine](https://github.com/proppy) <sub>&#64;proppy</sub> | **605** | 315 | 102 | 73 | 106 |
-| 644 | [miu](https://github.com/miu200521358) <sub>&#64;miu200521358</sub> | **595** | 582 | 7 | 0 | 0 |
-| 645 | [Yuto Hayamizu](https://github.com/hayamiz) <sub>&#64;hayamiz</sub> | **593** | 577 | 11 | 0 | 0 |
-| 646 | [huok](https://github.com/vraestoren) <sub>&#64;vraestoren</sub> | **588** | 588 | 0 | 0 | 0 |
-| 647 | [Johnny Shields](https://github.com/johnnyshields) <sub>&#64;johnnyshields</sub> | **582** | 453 | 93 | 5 | 8 |
-| 648 | [Alastair Tse](https://github.com/liquidx) <sub>&#64;liquidx</sub> | **580** | 522 | 39 | 1 | 1 |
-| 649 | [Curt J. Sampson](https://github.com/0cjs) <sub>&#64;0cjs</sub> | **576** | 549 | 12 | 0 | 11 |
-| 650 | [Kyohei Fukuda](https://github.com/hand-dot) <sub>&#64;hand-dot</sub> | **575** | 421 | 138 | 1 | 12 |
-| 651 | [Takeshi Yamashita](https://github.com/takecy) <sub>&#64;takecy</sub> | **575** | 395 | 134 | 14 | 30 |
-| 652 | [basyura](https://github.com/basyura) <sub>&#64;basyura</sub> | **573** | 561 | 1 | 0 | 2 |
-| 653 | [Euan Kemp](https://github.com/euank) <sub>&#64;euank</sub> | **573** | 469 | 47 | 40 | 4 |
-| 654 | [naofum](https://github.com/naofum) <sub>&#64;naofum</sub> | **572** | 542 | 4 | 0 | 1 |
-| 655 | [Shinya Uryu](https://github.com/uribo) <sub>&#64;uribo</sub> | **572** | 494 | 49 | 0 | 22 |
-| 656 | [Y.Horie](https://github.com/u5surf) <sub>&#64;u5surf</sub> | **571** | 380 | 130 | 5 | 37 |
-| 657 | [bryful](https://github.com/bryful) <sub>&#64;bryful</sub> | **569** | 517 | 0 | 0 | 0 |
-| 658 | [Masaaki Kakimoto](https://github.com/karamage) <sub>&#64;karamage</sub> | **566** | 530 | 3 | 0 | 1 |
-| 659 | [YukiOnishi](https://github.com/YukiOnishi1129) <sub>&#64;YukiOnishi1129</sub> | **565** | 523 | 25 | 0 | 2 |
-| 660 | [改野 由尚](https://github.com/yosh1) <sub>&#64;yosh1</sub> | **565** | 453 | 55 | 0 | 46 |
-| 661 | [Takahiro Kubo](https://github.com/icoxfog417) <sub>&#64;icoxfog417</sub> | **564** | 397 | 140 | 5 | 11 |
-| 662 | [ARATA Mizuki](https://github.com/minoki) <sub>&#64;minoki</sub> | **563** | 551 | 3 | 0 | 4 |
-| 663 | [edo](https://github.com/edom18) <sub>&#64;edom18</sub> | **561** | 387 | 96 | 1 | 48 |
-| 664 | [Hiroki Noda](https://github.com/kubo39) <sub>&#64;kubo39</sub> | **561** | 383 | 101 | 0 | 52 |
-| 665 | [Kent OHASHI](https://github.com/lagenorhynque) <sub>&#64;lagenorhynque</sub> | **560** | 493 | 27 | 4 | 26 |
-| 666 | [Shinya Okano](https://github.com/tokibito) <sub>&#64;tokibito</sub> | **558** | 283 | 160 | 11 | 95 |
-| 667 | [Legokichi Duckscallion](https://github.com/legokichi) <sub>&#64;legokichi</sub> | **552** | 378 | 140 | 4 | 0 |
-| 668 | [Masachika Kamada](https://github.com/masachika-kamada) <sub>&#64;masachika-kamada</sub> | **544** | 424 | 83 | 9 | 7 |
-| 669 | [TOMIKAWA Sotaro](https://github.com/ssssota) <sub>&#64;ssssota</sub> | **544** | 318 | 78 | 100 | 10 |
-| 670 | [Nakata Nobuyuki (仲田将之)](https://github.com/nobnak) <sub>&#64;nobnak</sub> | **542** | 520 | 10 | 0 | 0 |
-| 671 | [machida](https://github.com/machida) <sub>&#64;machida</sub> | **542** | 300 | 149 | 9 | 63 |
-| 672 | [omochimetaru](https://github.com/omochi) <sub>&#64;omochi</sub> | **540** | 338 | 133 | 7 | 45 |
-| 673 | [Koichi Murase](https://github.com/akinomyoga) <sub>&#64;akinomyoga</sub> | **538** | 355 | 47 | 125 | 4 |
-| 674 | [Kazuki Suda](https://github.com/superbrothers) <sub>&#64;superbrothers</sub> | **535** | 315 | 129 | 72 | 14 |
-| 675 | [kPherox](https://github.com/kphrx) <sub>&#64;kphrx</sub> | **529** | 398 | 109 | 8 | 8 |
-| 676 | [ucan-lab](https://github.com/ucan-lab) <sub>&#64;ucan-lab</sub> | **529** | 333 | 101 | 9 | 79 |
-| 677 | [Susumu Yamazaki](https://github.com/zacky1972) <sub>&#64;zacky1972</sub> | **529** | 295 | 105 | 1 | 121 |
-| 678 | [cignoir](https://github.com/cignoir) <sub>&#64;cignoir</sub> | **528** | 502 | 0 | 0 | 0 |
-| 679 | [Shinji Nakamatsu](https://github.com/snaka) <sub>&#64;snaka</sub> | **525** | 366 | 112 | 0 | 30 |
-| 680 | [Kevin](https://github.com/kevinzhow) <sub>&#64;kevinzhow</sub> | **523** | 404 | 90 | 0 | 1 |
-| 681 | [yuu](https://github.com/xxvw) <sub>&#64;xxvw</sub> | **522** | 266 | 165 | 0 | 69 |
-| 682 | [Kozo Nishida](https://github.com/kozo2) <sub>&#64;kozo2</sub> | **521** | 388 | 75 | 2 | 30 |
-| 683 | [Jim Ryu](https://github.com/hldh214) <sub>&#64;hldh214</sub> | **520** | 507 | 5 | 0 | 0 |
-| 684 | [Yusuke Yamamoto](https://github.com/yusuke) <sub>&#64;yusuke</sub> | **518** | 513 | 0 | 2 | 0 |
-| 685 | [Fumiya Tanaka](https://github.com/fummicc1) <sub>&#64;fummicc1</sub> | **515** | 301 | 161 | 16 | 21 |
-| 686 | [Plat](https://github.com/p1atdev) <sub>&#64;p1atdev</sub> | **511** | 466 | 8 | 1 | 1 |
-| 687 | [Yuki Oshima](https://github.com/os1ma) <sub>&#64;os1ma</sub> | **511** | 387 | 80 | 4 | 0 |
-| 688 | [Ryo Matsukawa](https://github.com/ryo-manba) <sub>&#64;ryo-manba</sub> | **511** | 375 | 82 | 39 | 2 |
-| 689 | [Kenji Rikitake](https://github.com/jj1bdx) <sub>&#64;jj1bdx</sub> | **508** | 484 | 3 | 1 | 5 |
-| 690 | [Yoshio HANAWA](https://github.com/hnw) <sub>&#64;hnw</sub> | **507** | 372 | 89 | 0 | 22 |
-| 691 | [Shingo Omura](https://github.com/everpeace) <sub>&#64;everpeace</sub> | **506** | 435 | 26 | 27 | 15 |
-| 692 | [yumetodo](https://github.com/yumetodo) <sub>&#64;yumetodo</sub> | **501** | 478 | 10 | 2 | 10 |
-| 693 | [Yutaka HARA](https://github.com/yhara) <sub>&#64;yhara</sub> | **499** | 420 | 68 | 1 | 1 |
-| 694 | [Ryosuke Yabuki](https://github.com/Konboi) <sub>&#64;Konboi</sub> | **497** | 306 | 97 | 84 | 0 |
-| 695 | [Issei Naruta](https://github.com/mirakui) <sub>&#64;mirakui</sub> | **495** | 411 | 59 | 6 | 5 |
-| 696 | [Martin Heidegger](https://github.com/martinheidegger) <sub>&#64;martinheidegger</sub> | **494** | 436 | 11 | 16 | 25 |
-| 697 | [Hideyuki Tanaka](https://github.com/tanakh) <sub>&#64;tanakh</sub> | **493** | 485 | 2 | 1 | 0 |
-| 698 | [Wataru MIYAGUNI](https://github.com/gongo) <sub>&#64;gongo</sub> | **493** | 393 | 55 | 4 | 40 |
-| 699 | [Wataru Ashihara](https://github.com/wataash) <sub>&#64;wataash</sub> | **492** | 472 | 14 | 0 | 0 |
-| 700 | [Hideo Hattori](https://github.com/hhatto) <sub>&#64;hhatto</sub> | **489** | 373 | 76 | 37 | 0 |
-| 701 | [Toshiyuki Takahashi](https://github.com/tototoshi) <sub>&#64;tototoshi</sub> | **488** | 475 | 6 | 0 | 1 |
-| 702 | [kgtkr](https://github.com/kgtkr) <sub>&#64;kgtkr</sub> | **486** | 420 | 50 | 4 | 7 |
-| 703 | [Raula Gaikovina Kula](https://github.com/raux) <sub>&#64;raux</sub> | **486** | 380 | 37 | 14 | 2 |
-| 704 | [Matan Kushner](https://github.com/matchai) <sub>&#64;matchai</sub> | **483** | 339 | 108 | 11 | 9 |
-| 705 | [Mariotaku](https://github.com/mariotaku) <sub>&#64;mariotaku</sub> | **481** | 130 | 218 | 8 | 113 |
-| 706 | [kenkoooo](https://github.com/kenkoooo) <sub>&#64;kenkoooo</sub> | **478** | 410 | 26 | 36 | 1 |
-| 707 | [Kohki Makimoto](https://github.com/kohkimakimoto) <sub>&#64;kohkimakimoto</sub> | **475** | 398 | 72 | 0 | 0 |
-| 708 | [MISAWA Yoshihiro](https://github.com/PyYoshi) <sub>&#64;PyYoshi</sub> | **475** | 292 | 159 | 2 | 19 |
-| 709 | [Takayuki Maeda](https://github.com/TaKO8Ki) <sub>&#64;TaKO8Ki</sub> | **473** | 221 | 121 | 109 | 2 |
-| 710 | [Kentaro Yoshioka](https://github.com/kentaroy47) <sub>&#64;kentaroy47</sub> | **472** | 409 | 42 | 0 | 3 |
-| 711 | [OKURA Masafumi](https://github.com/okuramasafumi) <sub>&#64;okuramasafumi</sub> | **472** | 316 | 40 | 59 | 12 |
-| 712 | [yuzu-krs](https://github.com/yuzu-krs) <sub>&#64;yuzu-krs</sub> | **469** | 378 | 4 | 1 | 56 |
-| 713 | [esnya](https://github.com/esnya) <sub>&#64;esnya</sub> | **468** | 400 | 62 | 1 | 1 |
-| 714 | [okonomi](https://github.com/okonomi) <sub>&#64;okonomi</sub> | **466** | 292 | 109 | 0 | 60 |
-| 715 | [Tatsuya Yatagawa](https://github.com/tatsy) <sub>&#64;tatsy</sub> | **465** | 422 | 33 | 2 | 0 |
-| 716 | [Yosuke Kurami](https://github.com/Quramy) <sub>&#64;Quramy</sub> | **455** | 443 | 11 | 0 | 0 |
-| 717 | [Jun Kato](https://github.com/arcatdmz) <sub>&#64;arcatdmz</sub> | **453** | 429 | 9 | 1 | 6 |
-| 718 | [Damon Chan](https://github.com/chenyanming) <sub>&#64;chenyanming</sub> | **453** | 415 | 3 | 0 | 4 |
-| 719 | [Takagi Kensuke](https://github.com/januswel) <sub>&#64;januswel</sub> | **450** | 366 | 83 | 0 | 0 |
-| 720 | [Daisuke Sato](https://github.com/Tiryoh) <sub>&#64;Tiryoh</sub> | **442** | 295 | 103 | 5 | 17 |
-| 721 | [Mitsunori Komatsu](https://github.com/komamitsu) <sub>&#64;komamitsu</sub> | **441** | 161 | 71 | 207 | 0 |
-| 722 | [Hiroto Funakoshi](https://github.com/hlts2) <sub>&#64;hlts2</sub> | **439** | 366 | 52 | 18 | 0 |
-| 723 | [Yasutaka Kawamoto](https://github.com/kwmt) <sub>&#64;kwmt</sub> | **435** | 322 | 108 | 0 | 1 |
-| 724 | [Satoshi Watanabe](https://github.com/sassy) <sub>&#64;sassy</sub> | **434** | 428 | 0 | 0 | 0 |
-| 725 | [geminiyellow](https://github.com/geminiyellow) <sub>&#64;geminiyellow</sub> | **430** | 270 | 61 | 0 | 2 |
-| 726 | [Koute](https://github.com/koute) <sub>&#64;koute</sub> | **427** | 314 | 41 | 55 | 6 |
-| 727 | [ryohey](https://github.com/ryohey) <sub>&#64;ryohey</sub> | **426** | 378 | 29 | 5 | 0 |
-| 728 | [Muhammad Wildan Aldiansyah](https://github.com/Aldiwildan77) <sub>&#64;Aldiwildan77</sub> | **425** | 343 | 57 | 3 | 7 |
-| 729 | [K.Himeno](https://github.com/Himenon) <sub>&#64;Himenon</sub> | **425** | 283 | 113 | 12 | 1 |
-| 730 | [Masanori Kado](https://github.com/kdmsnr) <sub>&#64;kdmsnr</sub> | **422** | 389 | 8 | 0 | 0 |
-| 731 | [monochromegane](https://github.com/monochromegane) <sub>&#64;monochromegane</sub> | **420** | 333 | 81 | 0 | 0 |
-| 732 | [Kazuki Matsushita](https://github.com/pine) <sub>&#64;pine</sub> | **419** | 409 | 10 | 0 | 0 |
-| 733 | [Masaki Hara](https://github.com/qnighy) <sub>&#64;qnighy</sub> | **419** | 380 | 29 | 0 | 1 |
-| 734 | [tomorrow56](https://github.com/tomorrow56) <sub>&#64;tomorrow56</sub> | **416** | 341 | 20 | 0 | 4 |
-| 735 | [kye shimizu](https://github.com/kyeshmz) <sub>&#64;kyeshmz</sub> | **412** | 312 | 34 | 0 | 12 |
-| 736 | [minikomi](https://github.com/minikomi) <sub>&#64;minikomi</sub> | **408** | 391 | 4 | 1 | 1 |
-| 737 | [Yoshiki Kadoshita](https://github.com/kadoshita) <sub>&#64;kadoshita</sub> | **408** | 373 | 32 | 1 | 0 |
-| 738 | [Tomochika Hara](https://github.com/thara) <sub>&#64;thara</sub> | **406** | 383 | 7 | 0 | 6 |
-| 739 | [mosuke5](https://github.com/mosuke5) <sub>&#64;mosuke5</sub> | **405** | 396 | 2 | 0 | 0 |
-| 740 | [Takaya Funabiki](https://github.com/numa08) <sub>&#64;numa08</sub> | **403** | 308 | 73 | 12 | 0 |
-| 741 | [Anton Heestand](https://github.com/heestand-xyz) <sub>&#64;heestand-xyz</sub> | **402** | 388 | 10 | 0 | 0 |
-| 742 | [akameco](https://github.com/akameco) <sub>&#64;akameco</sub> | **400** | 370 | 7 | 14 | 2 |
-| 743 | [Kaustubh Hiware](https://github.com/kaustubhhiware) <sub>&#64;kaustubhhiware</sub> | **399** | 364 | 24 | 2 | 1 |
-| 744 | [Gunther Brunner](https://github.com/gunta) <sub>&#64;gunta</sub> | **397** | 338 | 23 | 0 | 5 |
-| 745 | [KazuhitoTakahashi](https://github.com/Kazuhito00) <sub>&#64;Kazuhito00</sub> | **394** | 371 | 0 | 0 | 0 |
-| 746 | [Paul Masurel](https://github.com/fulmicoton) <sub>&#64;fulmicoton</sub> | **392** | 110 | 124 | 135 | 18 |
-| 747 | [suin](https://github.com/suin) <sub>&#64;suin</sub> | **389** | 253 | 70 | 0 | 54 |
-| 748 | [jz5](https://github.com/jz5) <sub>&#64;jz5</sub> | **387** | 352 | 20 | 7 | 1 |
-| 749 | [Tsuzuki Tsuchiya](https://github.com/tsuzu) <sub>&#64;tsuzu</sub> | **385** | 280 | 71 | 8 | 9 |
-| 750 | [Yuta Kurosaki](https://github.com/kurochan) <sub>&#64;kurochan</sub> | **385** | 227 | 132 | 5 | 6 |
+| 523 | [Syed Mainul Hasan](https://github.com/mainul35) <sub>&#64;mainul35</sub> | **938** | 911 | 4 | 0 | 10 |
+| 524 | [Ras](https://github.com/ras0q) <sub>&#64;ras0q</sub> | **938** | 843 | 39 | 6 | 14 |
+| 525 | [Arisu Tachibana](https://github.com/aliceinwire) <sub>&#64;aliceinwire</sub> | **937** | 714 | 193 | 17 | 1 |
+| 526 | [YAMAMOTO Yuji](https://github.com/igrep) <sub>&#64;igrep</sub> | **924** | 879 | 16 | 3 | 16 |
+| 527 | [Norman Sue](https://github.com/normful) <sub>&#64;normful</sub> | **923** | 798 | 62 | 5 | 1 |
+| 528 | [Hironao OTSUBO](https://github.com/motemen) <sub>&#64;motemen</sub> | **922** | 808 | 83 | 12 | 11 |
+| 529 | [Ryoji Miyazato](https://github.com/airtoxin) <sub>&#64;airtoxin</sub> | **917** | 705 | 200 | 0 | 1 |
+| 530 | [Shingo Sato](https://github.com/sugarshin) <sub>&#64;sugarshin</sub> | **913** | 821 | 84 | 1 | 3 |
+| 531 | [Toshimaru](https://github.com/toshimaru) <sub>&#64;toshimaru</sub> | **905** | 313 | 125 | 452 | 3 |
+| 532 | [sozysozbot / hsjoihs](https://github.com/sozysozbot) <sub>&#64;sozysozbot</sub> | **904** | 882 | 6 | 0 | 4 |
+| 533 | [Taichi FURUHASHI](https://github.com/mapconcierge) <sub>&#64;mapconcierge</sub> | **904** | 670 | 39 | 0 | 133 |
+| 534 | [KOKOA](https://github.com/rassi0429) <sub>&#64;rassi0429</sub> | **902** | 645 | 145 | 7 | 82 |
+| 535 | [Atsushi NAGASE](https://github.com/ngs) <sub>&#64;ngs</sub> | **897** | 654 | 212 | 1 | 4 |
+| 536 | [Hiroshi Yoshioka](https://github.com/hyoshioka0128) <sub>&#64;hyoshioka0128</sub> | **895** | 416 | 443 | 1 | 26 |
+| 537 | [Daiki Ueno](https://github.com/ueno) <sub>&#64;ueno</sub> | **891** | 640 | 113 | 105 | 19 |
+| 538 | [Kisaragi](https://github.com/KisaragiEffective) <sub>&#64;KisaragiEffective</sub> | **891** | 542 | 145 | 31 | 130 |
+| 539 | [GitHub30](https://github.com/GitHub30) <sub>&#64;GitHub30</sub> | **885** | 772 | 30 | 0 | 2 |
+| 540 | [shirou](https://github.com/shirou) <sub>&#64;shirou</sub> | **885** | 614 | 99 | 134 | 27 |
+| 541 | [blacknon](https://github.com/blacknon) <sub>&#64;blacknon</sub> | **884** | 787 | 82 | 0 | 3 |
+| 542 | [Junya Ishihara](https://github.com/champierre) <sub>&#64;champierre</sub> | **884** | 654 | 173 | 8 | 12 |
+| 543 | [LI Long](https://github.com/baryon) <sub>&#64;baryon</sub> | **883** | 677 | 115 | 3 | 40 |
+| 544 | [zakuro](https://github.com/zakuro9715) <sub>&#64;zakuro9715</sub> | **877** | 720 | 79 | 0 | 62 |
+| 545 | [Yoichiro Tanaka](https://github.com/yoichiro) <sub>&#64;yoichiro</sub> | **876** | 816 | 47 | 0 | 3 |
+| 546 | [杜世橋 Du Shiqiao](https://github.com/lucidfrontier45) <sub>&#64;lucidfrontier45</sub> | **855** | 597 | 116 | 22 | 93 |
+| 547 | [Kento.Yamada](https://github.com/ymd65536) <sub>&#64;ymd65536</sub> | **853** | 767 | 26 | 6 | 1 |
+| 548 | [Keichi Takahashi](https://github.com/keichi) <sub>&#64;keichi</sub> | **847** | 700 | 132 | 1 | 0 |
+| 549 | [Kenichi Maehashi](https://github.com/kmaehashi) <sub>&#64;kmaehashi</sub> | **847** | 611 | 94 | 123 | 17 |
+| 550 | [John Mettraux](https://github.com/jmettraux) <sub>&#64;jmettraux</sub> | **840** | 832 | 0 | 0 | 2 |
+| 551 | [Windymelt](https://github.com/windymelt) <sub>&#64;windymelt</sub> | **831** | 616 | 146 | 0 | 21 |
+| 552 | [Tatsuya Tanaka](https://github.com/tattn) <sub>&#64;tattn</sub> | **825** | 784 | 16 | 12 | 2 |
+| 553 | [Chitoku](https://github.com/chitoku-k) <sub>&#64;chitoku-k</sub> | **824** | 523 | 286 | 3 | 5 |
+| 554 | [JJ](https://github.com/konojunya) <sub>&#64;konojunya</sub> | **823** | 531 | 257 | 1 | 11 |
+| 555 | [Shinobu Hayashi](https://github.com/Shinyaigeek) <sub>&#64;Shinyaigeek</sub> | **819** | 640 | 146 | 3 | 9 |
+| 556 | [Nakano Masaki](https://github.com/namachan10777) <sub>&#64;namachan10777</sub> | **808** | 762 | 29 | 2 | 5 |
+| 557 | [Kentaro Kuribayashi](https://github.com/kentaro) <sub>&#64;kentaro</sub> | **807** | 718 | 31 | 3 | 6 |
+| 558 | [Kohki Miki](https://github.com/giginet) <sub>&#64;giginet</sub> | **806** | 687 | 74 | 22 | 7 |
+| 559 | [Ryuichi Watanabe](https://github.com/ryuichi1208) <sub>&#64;ryuichi1208</sub> | **804** | 473 | 184 | 0 | 137 |
+| 560 | [Takuya Ueda](https://github.com/tenntenn) <sub>&#64;tenntenn</sub> | **804** | 277 | 278 | 3 | 240 |
+| 561 | [anekos](https://github.com/anekos) <sub>&#64;anekos</sub> | **802** | 744 | 3 | 0 | 0 |
+| 562 | [Takashi Fujita](https://github.com/tgfjt) <sub>&#64;tgfjt</sub> | **801** | 404 | 187 | 0 | 186 |
+| 563 | [nasa9084](https://github.com/nasa9084) <sub>&#64;nasa9084</sub> | **799** | 369 | 350 | 15 | 48 |
+| 564 | [Linda&#95;pp](https://github.com/rhysd) <sub>&#64;rhysd</sub> | **797** | 712 | 20 | 39 | 17 |
+| 565 | [sasaplus1](https://github.com/sasaplus1) <sub>&#64;sasaplus1</sub> | **797** | 660 | 127 | 7 | 0 |
+| 566 | [sh1ma](https://github.com/sh1ma) <sub>&#64;sh1ma</sub> | **793** | 611 | 143 | 0 | 18 |
+| 567 | [ongaeshi](https://github.com/ongaeshi) <sub>&#64;ongaeshi</sub> | **786** | 749 | 15 | 2 | 4 |
+| 568 | [Shogo Ochiai](https://github.com/shogochiai) <sub>&#64;shogochiai</sub> | **783** | 665 | 83 | 0 | 4 |
+| 569 | [tomoya ishida](https://github.com/tompng) <sub>&#64;tompng</sub> | **783** | 426 | 163 | 161 | 26 |
+| 570 | [Uragami Taichi](https://github.com/backpaper0) <sub>&#64;backpaper0</sub> | **779** | 545 | 76 | 0 | 134 |
+| 571 | [koduki](https://github.com/koduki) <sub>&#64;koduki</sub> | **776** | 487 | 194 | 1 | 75 |
+| 572 | [Yusuke Sakurai](https://github.com/keroxp) <sub>&#64;keroxp</sub> | **775** | 649 | 99 | 8 | 12 |
+| 573 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **772** | 741 | 10 | 0 | 2 |
+| 574 | [Kei Kamikawa](https://github.com/Code-Hex) <sub>&#64;Code-Hex</sub> | **772** | 562 | 174 | 24 | 2 |
+| 575 | [Alois Klink](https://github.com/aloisklink) <sub>&#64;aloisklink</sub> | **771** | 471 | 82 | 208 | 4 |
+| 576 | [Tetsuaki Baba](https://github.com/TetsuakiBaba) <sub>&#64;TetsuakiBaba</sub> | **770** | 749 | 5 | 1 | 3 |
+| 577 | [onozaty](https://github.com/onozaty) <sub>&#64;onozaty</sub> | **769** | 657 | 69 | 0 | 18 |
+| 578 | [Re&#42;Index. (ot&#95;inc)](https://github.com/reindex-ot) <sub>&#64;reindex-ot</sub> | **767** | 479 | 141 | 0 | 45 |
+| 579 | [Noritaka Kobayashi](https://github.com/noritaka1166) <sub>&#64;noritaka1166</sub> | **766** | 527 | 178 | 1 | 17 |
+| 580 | [Tomoya Chiba](https://github.com/tomoasleep) <sub>&#64;tomoasleep</sub> | **764** | 620 | 47 | 38 | 38 |
+| 581 | [Yukihiro Saito](https://github.com/yukkysaito) <sub>&#64;yukkysaito</sub> | **758** | 498 | 166 | 77 | 4 |
+| 582 | [Takahiro Ikeuchi](https://github.com/iktakahiro) <sub>&#64;iktakahiro</sub> | **758** | 460 | 277 | 11 | 1 |
+| 583 | [Sho Hashimoto](https://github.com/shokai) <sub>&#64;shokai</sub> | **755** | 530 | 129 | 92 | 1 |
+| 584 | [Kohei Yamada](https://github.com/iberianpig) <sub>&#64;iberianpig</sub> | **748** | 500 | 230 | 0 | 10 |
+| 585 | [Daiki Matsudate](https://github.com/d-date) <sub>&#64;d-date</sub> | **746** | 601 | 91 | 5 | 19 |
+| 586 | [karupanerura](https://github.com/karupanerura) <sub>&#64;karupanerura</sub> | **745** | 494 | 190 | 11 | 47 |
+| 587 | [Kota Kato](https://github.com/kat0h) <sub>&#64;kat0h</sub> | **743** | 415 | 117 | 25 | 180 |
+| 588 | [Kanshi TANAIKE](https://github.com/tanaikech) <sub>&#64;tanaikech</sub> | **740** | 700 | 14 | 0 | 2 |
+| 589 | [Hiroshi Kimura](https://github.com/muukii) <sub>&#64;muukii</sub> | **740** | 401 | 289 | 8 | 30 |
+| 590 | [nakajima](https://github.com/nakajima97) <sub>&#64;nakajima97</sub> | **738** | 341 | 188 | 1 | 202 |
+| 591 | [zaru](https://github.com/zaru) <sub>&#64;zaru</sub> | **735** | 679 | 31 | 0 | 11 |
+| 592 | [Wei-Cheng Pan](https://github.com/legnaleurc) <sub>&#64;legnaleurc</sub> | **730** | 705 | 5 | 8 | 1 |
+| 593 | [todesking](https://github.com/todesking) <sub>&#64;todesking</sub> | **728** | 712 | 2 | 0 | 1 |
+| 594 | [Masahiro Hiramori](https://github.com/mshr-h) <sub>&#64;mshr-h</sub> | **728** | 492 | 132 | 65 | 18 |
+| 595 | [Taku Amano](https://github.com/usualoma) <sub>&#64;usualoma</sub> | **722** | 571 | 138 | 7 | 3 |
+| 596 | [Daijiro Wachi](https://github.com/watilde) <sub>&#64;watilde</sub> | **720** | 476 | 145 | 41 | 17 |
+| 597 | [Yoichi Kawasaki](https://github.com/yokawasa) <sub>&#64;yokawasa</sub> | **712** | 545 | 125 | 2 | 20 |
+| 598 | [Weiliang Li](https://github.com/kigawas) <sub>&#64;kigawas</sub> | **707** | 406 | 226 | 5 | 60 |
+| 599 | [Toshiyuki Masui](https://github.com/masui) <sub>&#64;masui</sub> | **706** | 694 | 0 | 0 | 2 |
+| 600 | [にー兄さん / Kaito Tsutsumi](https://github.com/drumath2237) <sub>&#64;drumath2237</sub> | **705** | 537 | 60 | 17 | 74 |
+| 601 | [KusaReMKN](https://github.com/KusaReMKN) <sub>&#64;KusaReMKN</sub> | **699** | 651 | 14 | 9 | 10 |
+| 602 | [sago35](https://github.com/sago35) <sub>&#64;sago35</sub> | **699** | 592 | 65 | 30 | 3 |
+| 603 | [Chooyan](https://github.com/chooyan-eng) <sub>&#64;chooyan-eng</sub> | **695** | 464 | 216 | 1 | 0 |
+| 604 | [Acrylic Style](https://github.com/acrylic-style) <sub>&#64;acrylic-style</sub> | **693** | 656 | 15 | 14 | 0 |
+| 605 | [Paul Lam](https://github.com/Quantisan) <sub>&#64;Quantisan</sub> | **692** | 464 | 196 | 11 | 12 |
+| 606 | [uhooi](https://github.com/uhooi) <sub>&#64;uhooi</sub> | **689** | 552 | 97 | 17 | 18 |
+| 607 | [日比野 啓 (Kei Hibino)](https://github.com/khibino) <sub>&#64;khibino</sub> | **687** | 635 | 16 | 24 | 2 |
+| 608 | [Shunsuke Mano](https://github.com/progfay) <sub>&#64;progfay</sub> | **686** | 603 | 46 | 25 | 0 |
+| 609 | [jiro](https://github.com/jiro4989) <sub>&#64;jiro4989</sub> | **678** | 645 | 19 | 6 | 3 |
+| 610 | [lucas](https://github.com/lixin9311) <sub>&#64;lixin9311</sub> | **674** | 663 | 3 | 0 | 1 |
+| 611 | [koturn](https://github.com/koturn) <sub>&#64;koturn</sub> | **673** | 655 | 9 | 0 | 0 |
+| 612 | [Makito](https://github.com/sumimakito) <sub>&#64;sumimakito</sub> | **673** | 432 | 128 | 101 | 4 |
+| 613 | [Jan Henning Thorsen](https://github.com/jhthorsen) <sub>&#64;jhthorsen</sub> | **671** | 663 | 0 | 3 | 0 |
+| 614 | [Yuichiro Kikura](https://github.com/Kiikurage) <sub>&#64;Kiikurage</sub> | **669** | 256 | 176 | 0 | 230 |
+| 615 | [Mitama](https://github.com/loliGothicK) <sub>&#64;loliGothicK</sub> | **668** | 654 | 10 | 1 | 1 |
+| 616 | [tokorom](https://github.com/tokorom) <sub>&#64;tokorom</sub> | **664** | 603 | 28 | 0 | 28 |
+| 617 | [yoshinorin](https://github.com/yoshinorin) <sub>&#64;yoshinorin</sub> | **663** | 537 | 29 | 90 | 0 |
+| 618 | [Masanori Tani](https://github.com/uta8a) <sub>&#64;uta8a</sub> | **659** | 502 | 136 | 5 | 6 |
+| 619 | [kouki kamada](https://github.com/kmdkuk) <sub>&#64;kmdkuk</sub> | **659** | 436 | 145 | 0 | 66 |
+| 620 | [Yusuke Miyazaki](https://github.com/ymyzk) <sub>&#64;ymyzk</sub> | **658** | 549 | 105 | 2 | 0 |
+| 621 | [KAWAZOME Ichiro](https://github.com/ikwzm) <sub>&#64;ikwzm</sub> | **653** | 642 | 0 | 0 | 5 |
+| 622 | [Masato Ohba](https://github.com/ohbarye) <sub>&#64;ohbarye</sub> | **652** | 560 | 52 | 12 | 20 |
+| 623 | [Tatsuya Kawano](https://github.com/tatsuya6502) <sub>&#64;tatsuya6502</sub> | **652** | 486 | 92 | 34 | 33 |
+| 624 | [Yosuke Furukawa](https://github.com/yosuke-furukawa) <sub>&#64;yosuke-furukawa</sub> | **644** | 542 | 97 | 0 | 1 |
+| 625 | [UKYO Kazuma](https://github.com/yaakaito) <sub>&#64;yaakaito</sub> | **642** | 578 | 26 | 4 | 34 |
+| 626 | [こけっち](https://github.com/sim1222) <sub>&#64;sim1222</sub> | **642** | 521 | 99 | 1 | 2 |
+| 627 | [κeen](https://github.com/KeenS) <sub>&#64;KeenS</sub> | **641** | 630 | 2 | 1 | 1 |
+| 628 | [Atsushi Tadokoro](https://github.com/tado) <sub>&#64;tado</sub> | **633** | 621 | 0 | 0 | 0 |
+| 629 | [himanoa](https://github.com/himanoa) <sub>&#64;himanoa</sub> | **632** | 620 | 0 | 0 | 4 |
+| 630 | [Naoto Kaneko](https://github.com/naoty) <sub>&#64;naoty</sub> | **631** | 541 | 86 | 1 | 0 |
+| 631 | [Hiromi Ogawa](https://github.com/coord-e) <sub>&#64;coord-e</sub> | **631** | 333 | 169 | 11 | 117 |
+| 632 | [ssig33](https://github.com/ssig33) <sub>&#64;ssig33</sub> | **630** | 505 | 86 | 0 | 11 |
+| 633 | [Blaž Hrastnik](https://github.com/archseer) <sub>&#64;archseer</sub> | **630** | 400 | 59 | 163 | 5 |
+| 634 | [Yuya Takeyama](https://github.com/yuya-takeyama) <sub>&#64;yuya-takeyama</sub> | **623** | 316 | 287 | 3 | 5 |
+| 635 | [Shintaro Morikawa](https://github.com/morishin) <sub>&#64;morishin</sub> | **617** | 483 | 105 | 14 | 4 |
+| 636 | [Susisu](https://github.com/susisu) <sub>&#64;susisu</sub> | **616** | 605 | 2 | 1 | 1 |
+| 637 | [Masayoshi Wada](https://github.com/masawada) <sub>&#64;masawada</sub> | **616** | 517 | 87 | 0 | 0 |
+| 638 | [Rikito Taniguchi](https://github.com/tanishiking) <sub>&#64;tanishiking</sub> | **615** | 248 | 188 | 117 | 44 |
+| 639 | [Masatake YAMATO](https://github.com/masatake) <sub>&#64;masatake</sub> | **612** | 442 | 103 | 49 | 8 |
+| 640 | [skytomo](https://github.com/skytomo221) <sub>&#64;skytomo221</sub> | **610** | 570 | 22 | 4 | 6 |
+| 641 | [Inada Naoki](https://github.com/methane) <sub>&#64;methane</sub> | **610** | 230 | 212 | 124 | 17 |
+| 642 | [Johan Euphrosine](https://github.com/proppy) <sub>&#64;proppy</sub> | **605** | 315 | 102 | 73 | 106 |
+| 643 | [miu](https://github.com/miu200521358) <sub>&#64;miu200521358</sub> | **595** | 582 | 7 | 0 | 0 |
+| 644 | [Yuto Hayamizu](https://github.com/hayamiz) <sub>&#64;hayamiz</sub> | **593** | 577 | 11 | 0 | 0 |
+| 645 | [huok](https://github.com/vraestoren) <sub>&#64;vraestoren</sub> | **588** | 588 | 0 | 0 | 0 |
+| 646 | [Johnny Shields](https://github.com/johnnyshields) <sub>&#64;johnnyshields</sub> | **582** | 453 | 93 | 5 | 8 |
+| 647 | [Alastair Tse](https://github.com/liquidx) <sub>&#64;liquidx</sub> | **580** | 522 | 39 | 1 | 1 |
+| 648 | [Curt J. Sampson](https://github.com/0cjs) <sub>&#64;0cjs</sub> | **576** | 549 | 12 | 0 | 11 |
+| 649 | [Kyohei Fukuda](https://github.com/hand-dot) <sub>&#64;hand-dot</sub> | **575** | 421 | 138 | 1 | 12 |
+| 650 | [Takeshi Yamashita](https://github.com/takecy) <sub>&#64;takecy</sub> | **575** | 395 | 134 | 14 | 30 |
+| 651 | [basyura](https://github.com/basyura) <sub>&#64;basyura</sub> | **573** | 561 | 1 | 0 | 2 |
+| 652 | [Euan Kemp](https://github.com/euank) <sub>&#64;euank</sub> | **573** | 469 | 47 | 40 | 4 |
+| 653 | [naofum](https://github.com/naofum) <sub>&#64;naofum</sub> | **572** | 542 | 4 | 0 | 1 |
+| 654 | [Shinya Uryu](https://github.com/uribo) <sub>&#64;uribo</sub> | **572** | 494 | 49 | 0 | 22 |
+| 655 | [Y.Horie](https://github.com/u5surf) <sub>&#64;u5surf</sub> | **571** | 380 | 130 | 5 | 37 |
+| 656 | [bryful](https://github.com/bryful) <sub>&#64;bryful</sub> | **569** | 517 | 0 | 0 | 0 |
+| 657 | [Masaaki Kakimoto](https://github.com/karamage) <sub>&#64;karamage</sub> | **566** | 530 | 3 | 0 | 1 |
+| 658 | [YukiOnishi](https://github.com/YukiOnishi1129) <sub>&#64;YukiOnishi1129</sub> | **565** | 523 | 25 | 0 | 2 |
+| 659 | [改野 由尚](https://github.com/yosh1) <sub>&#64;yosh1</sub> | **565** | 453 | 55 | 0 | 46 |
+| 660 | [Takahiro Kubo](https://github.com/icoxfog417) <sub>&#64;icoxfog417</sub> | **564** | 397 | 140 | 5 | 11 |
+| 661 | [ARATA Mizuki](https://github.com/minoki) <sub>&#64;minoki</sub> | **563** | 551 | 3 | 0 | 4 |
+| 662 | [edo](https://github.com/edom18) <sub>&#64;edom18</sub> | **561** | 387 | 96 | 1 | 48 |
+| 663 | [Hiroki Noda](https://github.com/kubo39) <sub>&#64;kubo39</sub> | **561** | 383 | 101 | 0 | 52 |
+| 664 | [Kent OHASHI](https://github.com/lagenorhynque) <sub>&#64;lagenorhynque</sub> | **560** | 493 | 27 | 4 | 26 |
+| 665 | [Shinya Okano](https://github.com/tokibito) <sub>&#64;tokibito</sub> | **558** | 283 | 160 | 11 | 95 |
+| 666 | [Legokichi Duckscallion](https://github.com/legokichi) <sub>&#64;legokichi</sub> | **552** | 378 | 140 | 4 | 0 |
+| 667 | [Masachika Kamada](https://github.com/masachika-kamada) <sub>&#64;masachika-kamada</sub> | **544** | 424 | 83 | 9 | 7 |
+| 668 | [TOMIKAWA Sotaro](https://github.com/ssssota) <sub>&#64;ssssota</sub> | **544** | 318 | 78 | 100 | 10 |
+| 669 | [Nakata Nobuyuki (仲田将之)](https://github.com/nobnak) <sub>&#64;nobnak</sub> | **542** | 520 | 10 | 0 | 0 |
+| 670 | [machida](https://github.com/machida) <sub>&#64;machida</sub> | **542** | 300 | 149 | 9 | 63 |
+| 671 | [omochimetaru](https://github.com/omochi) <sub>&#64;omochi</sub> | **540** | 338 | 133 | 7 | 45 |
+| 672 | [Koichi Murase](https://github.com/akinomyoga) <sub>&#64;akinomyoga</sub> | **538** | 355 | 47 | 125 | 4 |
+| 673 | [Kazuki Suda](https://github.com/superbrothers) <sub>&#64;superbrothers</sub> | **535** | 315 | 129 | 72 | 14 |
+| 674 | [kPherox](https://github.com/kphrx) <sub>&#64;kphrx</sub> | **529** | 398 | 109 | 8 | 8 |
+| 675 | [ucan-lab](https://github.com/ucan-lab) <sub>&#64;ucan-lab</sub> | **529** | 333 | 101 | 9 | 79 |
+| 676 | [Susumu Yamazaki](https://github.com/zacky1972) <sub>&#64;zacky1972</sub> | **529** | 295 | 105 | 1 | 121 |
+| 677 | [cignoir](https://github.com/cignoir) <sub>&#64;cignoir</sub> | **528** | 502 | 0 | 0 | 0 |
+| 678 | [Shinji Nakamatsu](https://github.com/snaka) <sub>&#64;snaka</sub> | **525** | 366 | 112 | 0 | 30 |
+| 679 | [Kevin](https://github.com/kevinzhow) <sub>&#64;kevinzhow</sub> | **523** | 404 | 90 | 0 | 1 |
+| 680 | [yuu](https://github.com/xxvw) <sub>&#64;xxvw</sub> | **522** | 266 | 165 | 0 | 69 |
+| 681 | [Kozo Nishida](https://github.com/kozo2) <sub>&#64;kozo2</sub> | **521** | 388 | 75 | 2 | 30 |
+| 682 | [Jim Ryu](https://github.com/hldh214) <sub>&#64;hldh214</sub> | **520** | 507 | 5 | 0 | 0 |
+| 683 | [Yusuke Yamamoto](https://github.com/yusuke) <sub>&#64;yusuke</sub> | **518** | 513 | 0 | 2 | 0 |
+| 684 | [Fumiya Tanaka](https://github.com/fummicc1) <sub>&#64;fummicc1</sub> | **515** | 301 | 161 | 16 | 21 |
+| 685 | [Plat](https://github.com/p1atdev) <sub>&#64;p1atdev</sub> | **511** | 466 | 8 | 1 | 1 |
+| 686 | [Yuki Oshima](https://github.com/os1ma) <sub>&#64;os1ma</sub> | **511** | 387 | 80 | 4 | 0 |
+| 687 | [Ryo Matsukawa](https://github.com/ryo-manba) <sub>&#64;ryo-manba</sub> | **511** | 375 | 82 | 39 | 2 |
+| 688 | [Kenji Rikitake](https://github.com/jj1bdx) <sub>&#64;jj1bdx</sub> | **508** | 484 | 3 | 1 | 5 |
+| 689 | [Yoshio HANAWA](https://github.com/hnw) <sub>&#64;hnw</sub> | **507** | 372 | 89 | 0 | 22 |
+| 690 | [Shingo Omura](https://github.com/everpeace) <sub>&#64;everpeace</sub> | **506** | 435 | 26 | 27 | 15 |
+| 691 | [yumetodo](https://github.com/yumetodo) <sub>&#64;yumetodo</sub> | **501** | 478 | 10 | 2 | 10 |
+| 692 | [Yutaka HARA](https://github.com/yhara) <sub>&#64;yhara</sub> | **499** | 420 | 68 | 1 | 1 |
+| 693 | [Ryosuke Yabuki](https://github.com/Konboi) <sub>&#64;Konboi</sub> | **497** | 306 | 97 | 84 | 0 |
+| 694 | [Issei Naruta](https://github.com/mirakui) <sub>&#64;mirakui</sub> | **495** | 411 | 59 | 6 | 5 |
+| 695 | [Martin Heidegger](https://github.com/martinheidegger) <sub>&#64;martinheidegger</sub> | **494** | 436 | 11 | 16 | 25 |
+| 696 | [Hideyuki Tanaka](https://github.com/tanakh) <sub>&#64;tanakh</sub> | **493** | 485 | 2 | 1 | 0 |
+| 697 | [Wataru MIYAGUNI](https://github.com/gongo) <sub>&#64;gongo</sub> | **493** | 393 | 55 | 4 | 40 |
+| 698 | [Wataru Ashihara](https://github.com/wataash) <sub>&#64;wataash</sub> | **492** | 472 | 14 | 0 | 0 |
+| 699 | [Hideo Hattori](https://github.com/hhatto) <sub>&#64;hhatto</sub> | **489** | 373 | 76 | 37 | 0 |
+| 700 | [Toshiyuki Takahashi](https://github.com/tototoshi) <sub>&#64;tototoshi</sub> | **488** | 475 | 6 | 0 | 1 |
+| 701 | [kgtkr](https://github.com/kgtkr) <sub>&#64;kgtkr</sub> | **486** | 420 | 50 | 4 | 7 |
+| 702 | [Raula Gaikovina Kula](https://github.com/raux) <sub>&#64;raux</sub> | **486** | 380 | 37 | 14 | 2 |
+| 703 | [Matan Kushner](https://github.com/matchai) <sub>&#64;matchai</sub> | **483** | 339 | 108 | 11 | 9 |
+| 704 | [Mariotaku](https://github.com/mariotaku) <sub>&#64;mariotaku</sub> | **481** | 130 | 218 | 8 | 113 |
+| 705 | [kenkoooo](https://github.com/kenkoooo) <sub>&#64;kenkoooo</sub> | **478** | 410 | 26 | 36 | 1 |
+| 706 | [Kohki Makimoto](https://github.com/kohkimakimoto) <sub>&#64;kohkimakimoto</sub> | **475** | 398 | 72 | 0 | 0 |
+| 707 | [MISAWA Yoshihiro](https://github.com/PyYoshi) <sub>&#64;PyYoshi</sub> | **475** | 292 | 159 | 2 | 19 |
+| 708 | [Takayuki Maeda](https://github.com/TaKO8Ki) <sub>&#64;TaKO8Ki</sub> | **473** | 221 | 121 | 109 | 2 |
+| 709 | [Kentaro Yoshioka](https://github.com/kentaroy47) <sub>&#64;kentaroy47</sub> | **472** | 409 | 42 | 0 | 3 |
+| 710 | [OKURA Masafumi](https://github.com/okuramasafumi) <sub>&#64;okuramasafumi</sub> | **472** | 316 | 40 | 59 | 12 |
+| 711 | [yuzu-krs](https://github.com/yuzu-krs) <sub>&#64;yuzu-krs</sub> | **469** | 378 | 4 | 1 | 56 |
+| 712 | [esnya](https://github.com/esnya) <sub>&#64;esnya</sub> | **468** | 400 | 62 | 1 | 1 |
+| 713 | [okonomi](https://github.com/okonomi) <sub>&#64;okonomi</sub> | **466** | 292 | 109 | 0 | 60 |
+| 714 | [Tatsuya Yatagawa](https://github.com/tatsy) <sub>&#64;tatsy</sub> | **465** | 422 | 33 | 2 | 0 |
+| 715 | [Yosuke Kurami](https://github.com/Quramy) <sub>&#64;Quramy</sub> | **455** | 443 | 11 | 0 | 0 |
+| 716 | [Jun Kato](https://github.com/arcatdmz) <sub>&#64;arcatdmz</sub> | **453** | 429 | 9 | 1 | 6 |
+| 717 | [Damon Chan](https://github.com/chenyanming) <sub>&#64;chenyanming</sub> | **453** | 415 | 3 | 0 | 4 |
+| 718 | [Takagi Kensuke](https://github.com/januswel) <sub>&#64;januswel</sub> | **450** | 366 | 83 | 0 | 0 |
+| 719 | [Daisuke Sato](https://github.com/Tiryoh) <sub>&#64;Tiryoh</sub> | **442** | 295 | 103 | 5 | 17 |
+| 720 | [Mitsunori Komatsu](https://github.com/komamitsu) <sub>&#64;komamitsu</sub> | **441** | 161 | 71 | 207 | 0 |
+| 721 | [Hiroto Funakoshi](https://github.com/hlts2) <sub>&#64;hlts2</sub> | **439** | 366 | 52 | 18 | 0 |
+| 722 | [Yasutaka Kawamoto](https://github.com/kwmt) <sub>&#64;kwmt</sub> | **435** | 322 | 108 | 0 | 1 |
+| 723 | [Satoshi Watanabe](https://github.com/sassy) <sub>&#64;sassy</sub> | **434** | 428 | 0 | 0 | 0 |
+| 724 | [geminiyellow](https://github.com/geminiyellow) <sub>&#64;geminiyellow</sub> | **430** | 270 | 61 | 0 | 2 |
+| 725 | [Koute](https://github.com/koute) <sub>&#64;koute</sub> | **427** | 314 | 41 | 55 | 6 |
+| 726 | [ryohey](https://github.com/ryohey) <sub>&#64;ryohey</sub> | **426** | 378 | 29 | 5 | 0 |
+| 727 | [Muhammad Wildan Aldiansyah](https://github.com/Aldiwildan77) <sub>&#64;Aldiwildan77</sub> | **425** | 343 | 57 | 3 | 7 |
+| 728 | [K.Himeno](https://github.com/Himenon) <sub>&#64;Himenon</sub> | **425** | 283 | 113 | 12 | 1 |
+| 729 | [Masanori Kado](https://github.com/kdmsnr) <sub>&#64;kdmsnr</sub> | **422** | 389 | 8 | 0 | 0 |
+| 730 | [monochromegane](https://github.com/monochromegane) <sub>&#64;monochromegane</sub> | **420** | 333 | 81 | 0 | 0 |
+| 731 | [Kazuki Matsushita](https://github.com/pine) <sub>&#64;pine</sub> | **419** | 409 | 10 | 0 | 0 |
+| 732 | [Masaki Hara](https://github.com/qnighy) <sub>&#64;qnighy</sub> | **419** | 380 | 29 | 0 | 1 |
+| 733 | [tomorrow56](https://github.com/tomorrow56) <sub>&#64;tomorrow56</sub> | **416** | 341 | 20 | 0 | 4 |
+| 734 | [kye shimizu](https://github.com/kyeshmz) <sub>&#64;kyeshmz</sub> | **412** | 312 | 34 | 0 | 12 |
+| 735 | [minikomi](https://github.com/minikomi) <sub>&#64;minikomi</sub> | **408** | 391 | 4 | 1 | 1 |
+| 736 | [Yoshiki Kadoshita](https://github.com/kadoshita) <sub>&#64;kadoshita</sub> | **408** | 373 | 32 | 1 | 0 |
+| 737 | [Tomochika Hara](https://github.com/thara) <sub>&#64;thara</sub> | **406** | 383 | 7 | 0 | 6 |
+| 738 | [mosuke5](https://github.com/mosuke5) <sub>&#64;mosuke5</sub> | **405** | 396 | 2 | 0 | 0 |
+| 739 | [Takaya Funabiki](https://github.com/numa08) <sub>&#64;numa08</sub> | **403** | 308 | 73 | 12 | 0 |
+| 740 | [Anton Heestand](https://github.com/heestand-xyz) <sub>&#64;heestand-xyz</sub> | **402** | 388 | 10 | 0 | 0 |
+| 741 | [akameco](https://github.com/akameco) <sub>&#64;akameco</sub> | **400** | 370 | 7 | 14 | 2 |
+| 742 | [Kaustubh Hiware](https://github.com/kaustubhhiware) <sub>&#64;kaustubhhiware</sub> | **399** | 364 | 24 | 2 | 1 |
+| 743 | [Gunther Brunner](https://github.com/gunta) <sub>&#64;gunta</sub> | **397** | 338 | 23 | 0 | 5 |
+| 744 | [KazuhitoTakahashi](https://github.com/Kazuhito00) <sub>&#64;Kazuhito00</sub> | **394** | 371 | 0 | 0 | 0 |
+| 745 | [Paul Masurel](https://github.com/fulmicoton) <sub>&#64;fulmicoton</sub> | **392** | 110 | 124 | 135 | 18 |
+| 746 | [suin](https://github.com/suin) <sub>&#64;suin</sub> | **389** | 253 | 70 | 0 | 54 |
+| 747 | [jz5](https://github.com/jz5) <sub>&#64;jz5</sub> | **387** | 352 | 20 | 7 | 1 |
+| 748 | [Tsuzuki Tsuchiya](https://github.com/tsuzu) <sub>&#64;tsuzu</sub> | **385** | 280 | 71 | 8 | 9 |
+| 749 | [Yuta Kurosaki](https://github.com/kurochan) <sub>&#64;kurochan</sub> | **385** | 227 | 132 | 5 | 6 |
+| 750 | [SHIMIZU Taku](https://github.com/takuan-osho) <sub>&#64;takuan-osho</sub> | **382** | 290 | 79 | 2 | 2 |
 
 </details>
 
@@ -1608,256 +1608,256 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [SHIMIZU Taku](https://github.com/takuan-osho) <sub>&#64;takuan-osho</sub> | **382** | 290 | 79 | 2 | 2 |
-| 752 | [Hiroaki Nakamura](https://github.com/hnakamur) <sub>&#64;hnakamur</sub> | **382** | 287 | 45 | 5 | 10 |
-| 753 | [Yuki Toyoda](https://github.com/yuk1ty) <sub>&#64;yuk1ty</sub> | **379** | 342 | 21 | 3 | 3 |
-| 754 | [Yoshiki Obinata](https://github.com/mqcmd196) <sub>&#64;mqcmd196</sub> | **377** | 222 | 108 | 22 | 12 |
-| 755 | [Kosuke Saigusa](https://github.com/kosukesaigusa) <sub>&#64;kosukesaigusa</sub> | **376** | 297 | 73 | 2 | 0 |
-| 756 | [a-know (Daisuke Inoue)](https://github.com/a-know) <sub>&#64;a-know</sub> | **375** | 331 | 36 | 0 | 0 |
-| 757 | [Masaki Murooka](https://github.com/mmurooka) <sub>&#64;mmurooka</sub> | **374** | 350 | 3 | 1 | 1 |
-| 758 | [Segment (gpsnmeajp)](https://github.com/gpsnmeajp) <sub>&#64;gpsnmeajp</sub> | **372** | 337 | 6 | 1 | 1 |
-| 759 | [NAKAUCHI Kiyoshi](https://github.com/junkiyoshi) <sub>&#64;junkiyoshi</sub> | **369** | 367 | 2 | 0 | 0 |
-| 760 | [Kazuma Watanabe](https://github.com/wata727) <sub>&#64;wata727</sub> | **366** | 201 | 106 | 23 | 6 |
-| 761 | [Wish](https://github.com/breezewish) <sub>&#64;breezewish</sub> | **365** | 342 | 6 | 5 | 5 |
-| 762 | [uzimaru0000](https://github.com/uzimaru0000) <sub>&#64;uzimaru0000</sub> | **360** | 252 | 37 | 0 | 68 |
-| 763 | [vinhyenvodoi98](https://github.com/vinhyenvodoi98) <sub>&#64;vinhyenvodoi98</sub> | **357** | 350 | 2 | 0 | 0 |
-| 764 | [sheepla](https://github.com/sheepla) <sub>&#64;sheepla</sub> | **355** | 299 | 6 | 0 | 27 |
-| 765 | [Jari Vetoniemi](https://github.com/Cloudef) <sub>&#64;Cloudef</sub> | **352** | 312 | 17 | 0 | 10 |
-| 766 | [Andreas Offenhaeuser](https://github.com/anoff) <sub>&#64;anoff</sub> | **352** | 253 | 37 | 8 | 47 |
-| 767 | [Takafumi ONAKA](https://github.com/onk) <sub>&#64;onk</sub> | **349** | 284 | 49 | 1 | 1 |
-| 768 | [Kenshi Muto](https://github.com/kmuto) <sub>&#64;kmuto</sub> | **349** | 243 | 81 | 8 | 6 |
-| 769 | [Shohei Ueda](https://github.com/peaceiris) <sub>&#64;peaceiris</sub> | **349** | 139 | 87 | 75 | 43 |
-| 770 | [nobonobo](https://github.com/nobonobo) <sub>&#64;nobonobo</sub> | **348** | 313 | 8 | 0 | 5 |
-| 771 | [aereal](https://github.com/aereal) <sub>&#64;aereal</sub> | **346** | 255 | 80 | 0 | 3 |
-| 772 | [Yad Smood](https://github.com/ysmood) <sub>&#64;ysmood</sub> | **345** | 334 | 2 | 0 | 1 |
-| 773 | [Oji Ishimori](https://github.com/ciffelia) <sub>&#64;ciffelia</sub> | **345** | 328 | 2 | 1 | 1 |
-| 774 | [Hori Godai](https://github.com/steelydylan) <sub>&#64;steelydylan</sub> | **343** | 222 | 88 | 1 | 0 |
-| 775 | [John Lau](https://github.com/jolks) <sub>&#64;jolks</sub> | **339** | 270 | 37 | 3 | 6 |
-| 776 | [momo](https://github.com/googolmo) <sub>&#64;googolmo</sub> | **339** | 257 | 72 | 0 | 0 |
-| 777 | [Ryota Yoshikawa](https://github.com/rrreeeyyy) <sub>&#64;rrreeeyyy</sub> | **339** | 227 | 102 | 6 | 0 |
-| 778 | [koide3](https://github.com/koide3) <sub>&#64;koide3</sub> | **336** | 232 | 87 | 2 | 1 |
-| 779 | [Kazuya Ueoka](https://github.com/fromkk) <sub>&#64;fromkk</sub> | **335** | 287 | 40 | 0 | 0 |
-| 780 | [takeratta(tm)&#42;](https://github.com/takeratta) <sub>&#64;takeratta</sub> | **332** | 0 | 332 | 0 | 0 |
-| 781 | [Shinichi Kogai](https://github.com/kogai) <sub>&#64;kogai</sub> | **330** | 139 | 169 | 18 | 0 |
-| 782 | [Elias](https://github.com/era) <sub>&#64;era</sub> | **329** | 295 | 22 | 5 | 0 |
-| 783 | [fsubal](https://github.com/fsubal) <sub>&#64;fsubal</sub> | **328** | 263 | 44 | 4 | 2 |
-| 784 | [Ken Morishita](https://github.com/mokemokechicken) <sub>&#64;mokemokechicken</sub> | **325** | 210 | 60 | 0 | 52 |
-| 785 | [Nakaji Kohki](https://github.com/nkjzm) <sub>&#64;nkjzm</sub> | **323** | 318 | 2 | 0 | 0 |
-| 786 | [pandaman](https://github.com/pandaman64) <sub>&#64;pandaman64</sub> | **317** | 242 | 55 | 6 | 3 |
-| 787 | [Eito Katagiri](https://github.com/eitoball) <sub>&#64;eitoball</sub> | **317** | 214 | 68 | 5 | 24 |
-| 788 | [Agastya Darma](https://github.com/gedeagas) <sub>&#64;gedeagas</sub> | **317** | 187 | 101 | 13 | 15 |
-| 789 | [Santa](https://github.com/santa-s4nt4) <sub>&#64;santa-s4nt4</sub> | **315** | 296 | 2 | 0 | 0 |
-| 790 | [YOSHIMURA Yuu](https://github.com/y-yu) <sub>&#64;y-yu</sub> | **315** | 270 | 37 | 7 | 1 |
-| 791 | [Yoshiaki Yoshida](https://github.com/kakakakakku) <sub>&#64;kakakakakku</sub> | **313** | 175 | 79 | 44 | 0 |
-| 792 | [Atsuo Fukaya](https://github.com/fukayatsu) <sub>&#64;fukayatsu</sub> | **311** | 235 | 45 | 1 | 15 |
-| 793 | [Kohei Hasegawa](https://github.com/banyan) <sub>&#64;banyan</sub> | **310** | 297 | 6 | 2 | 0 |
-| 794 | [Jasonkay](https://github.com/JasonkayZK) <sub>&#64;JasonkayZK</sub> | **309** | 301 | 1 | 0 | 0 |
-| 795 | [Colin Woodbury](https://github.com/fosskers) <sub>&#64;fosskers</sub> | **309** | 267 | 13 | 7 | 16 |
-| 796 | [marocchino](https://github.com/marocchino) <sub>&#64;marocchino</sub> | **307** | 210 | 70 | 20 | 3 |
-| 797 | [Takumi Shotoku](https://github.com/sinsoku) <sub>&#64;sinsoku</sub> | **302** | 176 | 96 | 20 | 4 |
-| 798 | [Makoto Tateno](https://github.com/makotot) <sub>&#64;makotot</sub> | **300** | 207 | 66 | 0 | 16 |
-| 799 | [Nao Yonashiro](https://github.com/orisano) <sub>&#64;orisano</sub> | **299** | 286 | 2 | 1 | 4 |
-| 800 | [Satoshi Ebisawa](https://github.com/satococoa) <sub>&#64;satococoa</sub> | **298** | 245 | 41 | 3 | 6 |
-| 801 | [Tsutomu Kawamura](https://github.com/cognitom) <sub>&#64;cognitom</sub> | **298** | 150 | 38 | 1 | 104 |
-| 802 | [饺子w (Yumechi)](https://github.com/eternal-flame-AD) <sub>&#64;eternal-flame-AD</sub> | **296** | 190 | 18 | 73 | 4 |
-| 803 | [Soichiro Sugimoto](https://github.com/sotanmochi) <sub>&#64;sotanmochi</sub> | **295** | 279 | 11 | 0 | 1 |
-| 804 | [Yoichiro Shimizu](https://github.com/budougumi0617) <sub>&#64;budougumi0617</sub> | **294** | 290 | 3 | 0 | 0 |
-| 805 | [Yoichi Kobayashi](https://github.com/ykob) <sub>&#64;ykob</sub> | **294** | 269 | 25 | 0 | 0 |
-| 806 | [Rintaro Itokawa](https://github.com/re-taro) <sub>&#64;re-taro</sub> | **292** | 146 | 92 | 16 | 10 |
-| 807 | [Atsushi Watanabe](https://github.com/at-wat) <sub>&#64;at-wat</sub> | **292** | 93 | 87 | 89 | 22 |
-| 808 | [RISC-1145](https://github.com/HH45137) <sub>&#64;HH45137</sub> | **290** | 234 | 14 | 0 | 0 |
-| 809 | [Junichi Ito](https://github.com/JunichiIto) <sub>&#64;JunichiIto</sub> | **287** | 46 | 12 | 202 | 16 |
-| 810 | [aike](https://github.com/aike) <sub>&#64;aike</sub> | **285** | 254 | 0 | 0 | 0 |
-| 811 | [komavideo](https://github.com/komavideo) <sub>&#64;komavideo</sub> | **285** | 166 | 44 | 0 | 56 |
-| 812 | [Nauman Mustafa](https://github.com/NaxAlpha) <sub>&#64;NaxAlpha</sub> | **284** | 217 | 49 | 0 | 1 |
-| 813 | [Divam](https://github.com/dfordivam) <sub>&#64;dfordivam</sub> | **283** | 57 | 69 | 99 | 56 |
-| 814 | [Junki Ohmura](https://github.com/jojonki) <sub>&#64;jojonki</sub> | **276** | 238 | 3 | 0 | 2 |
-| 815 | [Kenji Saito](https://github.com/kenjiSpecial) <sub>&#64;kenjiSpecial</sub> | **276** | 198 | 42 | 0 | 27 |
-| 816 | [nariakiiwatani](https://github.com/nariakiiwatani) <sub>&#64;nariakiiwatani</sub> | **275** | 260 | 4 | 0 | 1 |
-| 817 | [meijin](https://github.com/TeXmeijin) <sub>&#64;TeXmeijin</sub> | **275** | 247 | 5 | 0 | 0 |
-| 818 | [Alfred Gutierrez · アル](https://github.com/alfg) <sub>&#64;alfg</sub> | **274** | 222 | 31 | 4 | 1 |
-| 819 | [raa0121](https://github.com/raa0121) <sub>&#64;raa0121</sub> | **273** | 241 | 17 | 0 | 5 |
-| 820 | [Red](https://github.com/Nuzair46) <sub>&#64;Nuzair46</sub> | **270** | 180 | 55 | 4 | 14 |
-| 821 | [kbinani](https://github.com/kbinani) <sub>&#64;kbinani</sub> | **268** | 265 | 0 | 0 | 0 |
-| 822 | [Takeshi Ishita](https://github.com/IshitaTakeshi) <sub>&#64;IshitaTakeshi</sub> | **268** | 87 | 87 | 0 | 91 |
-| 823 | [Masahiro Fujimura](https://github.com/masahiro331) <sub>&#64;masahiro331</sub> | **267** | 111 | 61 | 15 | 76 |
-| 824 | [Takafumi Ikeda](https://github.com/ikeike443) <sub>&#64;ikeike443</sub> | **264** | 140 | 46 | 62 | 9 |
-| 825 | [NIINOBE Kuuya](https://github.com/eniehack) <sub>&#64;eniehack</sub> | **263** | 227 | 24 | 2 | 3 |
-| 826 | [Shuhei Hayashibara](https://github.com/shufo) <sub>&#64;shufo</sub> | **263** | 219 | 32 | 12 | 0 |
-| 827 | [tyage](https://github.com/tyage) <sub>&#64;tyage</sub> | **262** | 228 | 18 | 2 | 3 |
-| 828 | [Daisuke Taniwaki](https://github.com/dtaniwaki) <sub>&#64;dtaniwaki</sub> | **261** | 88 | 119 | 4 | 30 |
-| 829 | [Andrew Sampson](https://github.com/andrewmd5) <sub>&#64;andrewmd5</sub> | **260** | 211 | 34 | 2 | 1 |
-| 830 | [Masafumi Yokoyama](https://github.com/myokoym) <sub>&#64;myokoym</sub> | **257** | 244 | 5 | 0 | 5 |
-| 831 | [Allister Banks](https://github.com/arubdesu) <sub>&#64;arubdesu</sub> | **257** | 202 | 33 | 0 | 6 |
-| 832 | [Fumitoshi Ogata](https://github.com/oggata) <sub>&#64;oggata</sub> | **256** | 233 | 7 | 0 | 0 |
-| 833 | [Hironori Sugino](https://github.com/sugi-cho) <sub>&#64;sugi-cho</sub> | **255** | 230 | 4 | 0 | 6 |
-| 834 | [tmaruyama](https://github.com/onokatio) <sub>&#64;onokatio</sub> | **251** | 138 | 90 | 8 | 3 |
-| 835 | [Matthew Mongeau](https://github.com/halogenandtoast) <sub>&#64;halogenandtoast</sub> | **250** | 194 | 27 | 21 | 0 |
-| 836 | [Shunsuke Wada](https://github.com/letusfly85) <sub>&#64;letusfly85</sub> | **249** | 131 | 83 | 0 | 30 |
-| 837 | [Hlaing Tin Htun](https://github.com/HlaingTinHtun) <sub>&#64;HlaingTinHtun</sub> | **248** | 248 | 0 | 0 | 0 |
-| 838 | [pei](https://github.com/pei0804) <sub>&#64;pei0804</sub> | **248** | 189 | 46 | 2 | 10 |
-| 839 | [David Helkowski](https://github.com/nanoscopic) <sub>&#64;nanoscopic</sub> | **247** | 159 | 45 | 0 | 34 |
-| 840 | [Shunta Saito](https://github.com/mitmul) <sub>&#64;mitmul</sub> | **247** | 147 | 67 | 0 | 7 |
-| 841 | [Keishi Hashmimic](https://github.com/aiinkiestism) <sub>&#64;aiinkiestism</sub> | **244** | 241 | 0 | 0 | 0 |
-| 842 | [Rex Cerbas](https://github.com/rx007) <sub>&#64;rx007</sub> | **244** | 0 | 242 | 0 | 0 |
-| 843 | [Tyler](https://github.com/dshukertjr) <sub>&#64;dshukertjr</sub> | **242** | 135 | 24 | 72 | 4 |
-| 844 | [Takashi Ogura](https://github.com/OTL) <sub>&#64;OTL</sub> | **241** | 114 | 109 | 8 | 1 |
-| 845 | [wreulicke](https://github.com/wreulicke) <sub>&#64;wreulicke</sub> | **236** | 146 | 53 | 12 | 7 |
-| 846 | [Shin&#39;ya Ueoka](https://github.com/ueokande) <sub>&#64;ueokande</sub> | **236** | 136 | 90 | 2 | 1 |
-| 847 | [Kazuki Tanaka](https://github.com/tk-aria) <sub>&#64;tk-aria</sub> | **234** | 212 | 6 | 0 | 0 |
-| 848 | [Masato Ikeda](https://github.com/a2ikm) <sub>&#64;a2ikm</sub> | **233** | 207 | 16 | 3 | 3 |
-| 849 | [sinmetal](https://github.com/sinmetal) <sub>&#64;sinmetal</sub> | **230** | 143 | 57 | 16 | 4 |
-| 850 | [Tetsuya Morimoto](https://github.com/t2y) <sub>&#64;t2y</sub> | **230** | 142 | 35 | 0 | 42 |
-| 851 | [Tomoki Takahashi](https://github.com/laddge) <sub>&#64;laddge</sub> | **229** | 215 | 0 | 0 | 2 |
-| 852 | [Masaki](https://github.com/crcrpar) <sub>&#64;crcrpar</sub> | **229** | 67 | 108 | 46 | 7 |
-| 853 | [YOSHIOKA Takuma](https://github.com/lo48576) <sub>&#64;lo48576</sub> | **227** | 183 | 14 | 2 | 28 |
-| 854 | [Akihiro Komori](https://github.com/comoc) <sub>&#64;comoc</sub> | **227** | 136 | 40 | 1 | 15 |
-| 855 | [Akihito Nakano](https://github.com/ackintosh) <sub>&#64;ackintosh</sub> | **226** | 127 | 48 | 39 | 4 |
-| 856 | [shima](https://github.com/shima11) <sub>&#64;shima11</sub> | **224** | 146 | 38 | 0 | 39 |
-| 857 | [InkoHX](https://github.com/InkoHX) <sub>&#64;InkoHX</sub> | **224** | 131 | 21 | 57 | 15 |
-| 858 | [shibafu](https://github.com/shibafu528) <sub>&#64;shibafu528</sub> | **223** | 182 | 33 | 1 | 7 |
-| 859 | [Spring&#95;MT](https://github.com/SpringMT) <sub>&#64;SpringMT</sub> | **223** | 175 | 41 | 0 | 0 |
-| 860 | [Daisuke Aritomo](https://github.com/osyoyu) <sub>&#64;osyoyu</sub> | **221** | 162 | 39 | 10 | 6 |
-| 861 | [tatsuaki watanabe](https://github.com/nabettu) <sub>&#64;nabettu</sub> | **220** | 105 | 89 | 1 | 8 |
-| 862 | [kamijin&#95;fanta](https://github.com/kamijin-fanta) <sub>&#64;kamijin-fanta</sub> | **219** | 204 | 7 | 0 | 2 |
-| 863 | [Akinori Nakajima](https://github.com/atyenoria) <sub>&#64;atyenoria</sub> | **217** | 216 | 0 | 0 | 0 |
-| 864 | [MaxMEllon](https://github.com/MaxMEllon) <sub>&#64;MaxMEllon</sub> | **217** | 185 | 28 | 0 | 0 |
-| 865 | [Emilien Kenler](https://github.com/MiLk) <sub>&#64;MiLk</sub> | **211** | 183 | 5 | 16 | 1 |
-| 866 | [Pulkit Kathuria](https://github.com/kevincobain2000) <sub>&#64;kevincobain2000</sub> | **211** | 178 | 5 | 1 | 25 |
-| 867 | [codeYu](https://github.com/codeyu) <sub>&#64;codeyu</sub> | **211** | 144 | 2 | 0 | 0 |
-| 868 | [ふぁらお加藤](https://github.com/PharaohKJ) <sub>&#64;PharaohKJ</sub> | **211** | 142 | 28 | 3 | 26 |
-| 869 | [Takatoshi Kondo](https://github.com/redboltz) <sub>&#64;redboltz</sub> | **211** | 125 | 81 | 0 | 0 |
-| 870 | [Robin Schroer](https://github.com/sulami) <sub>&#64;sulami</sub> | **209** | 187 | 14 | 3 | 0 |
-| 871 | [KITAITI Makoto](https://github.com/KitaitiMakoto) <sub>&#64;KitaitiMakoto</sub> | **208** | 141 | 37 | 11 | 8 |
-| 872 | [Yuta Tomiyama](https://github.com/yt8492) <sub>&#64;yt8492</sub> | **205** | 162 | 12 | 1 | 26 |
-| 873 | [Takayuki SHIMIZUKAWA](https://github.com/shimizukawa) <sub>&#64;shimizukawa</sub> | **205** | 142 | 32 | 20 | 6 |
-| 874 | [Yuki Ishii](https://github.com/komura-c) <sub>&#64;komura-c</sub> | **202** | 129 | 62 | 0 | 0 |
-| 875 | [Toru Komatsu](https://github.com/utam0k) <sub>&#64;utam0k</sub> | **202** | 54 | 34 | 103 | 8 |
-| 876 | [Satoru Abe](https://github.com/polamjag) <sub>&#64;polamjag</sub> | **201** | 195 | 1 | 0 | 1 |
-| 877 | [Yuji Kanagawa](https://github.com/kngwyu) <sub>&#64;kngwyu</sub> | **199** | 190 | 0 | 0 | 1 |
-| 878 | [Keisuke Nakayama](https://github.com/yammerjp) <sub>&#64;yammerjp</sub> | **199** | 183 | 10 | 0 | 1 |
-| 879 | [Yusuke Sasaki](https://github.com/ubnt-intrepid) <sub>&#64;ubnt-intrepid</sub> | **199** | 164 | 13 | 1 | 18 |
-| 880 | [ichitaso](https://github.com/ichitaso) <sub>&#64;ichitaso</sub> | **196** | 168 | 11 | 1 | 2 |
-| 881 | [Yosuke](https://github.com/inoue2002) <sub>&#64;inoue2002</sub> | **196** | 159 | 17 | 0 | 2 |
-| 882 | [Soichiro Yoshimura](https://github.com/sifue) <sub>&#64;sifue</sub> | **194** | 135 | 17 | 0 | 28 |
-| 883 | [Sixing Huang](https://github.com/dgg32) <sub>&#64;dgg32</sub> | **193** | 164 | 11 | 0 | 0 |
-| 884 | [Naoki Ainoya](https://github.com/ainoya) <sub>&#64;ainoya</sub> | **193** | 144 | 42 | 0 | 0 |
-| 885 | [Fran Dios](https://github.com/frandiox) <sub>&#64;frandiox</sub> | **192** | 60 | 45 | 87 | 0 |
-| 886 | [Kang-min Liu](https://github.com/gugod) <sub>&#64;gugod</sub> | **191** | 167 | 17 | 1 | 3 |
-| 887 | [Abu Al Shahriar Rifat](https://github.com/2019005005-Abu) <sub>&#64;2019005005-Abu</sub> | **190** | 106 | 0 | 0 | 0 |
-| 888 | [b123400](https://github.com/b123400) <sub>&#64;b123400</sub> | **189** | 136 | 41 | 2 | 0 |
-| 889 | [koyashiro](https://github.com/koyashiro) <sub>&#64;koyashiro</sub> | **188** | 173 | 9 | 4 | 0 |
-| 890 | [Ryuzo Yamamoto](https://github.com/dragon3) <sub>&#64;dragon3</sub> | **188** | 61 | 36 | 75 | 11 |
-| 891 | [Kazuhito Hokamura](https://github.com/hokaccha) <sub>&#64;hokaccha</sub> | **187** | 171 | 8 | 5 | 1 |
-| 892 | [Masahiro Wakame](https://github.com/vvakame) <sub>&#64;vvakame</sub> | **186** | 81 | 37 | 63 | 2 |
-| 893 | [Amane Suzuki](https://github.com/amaotone) <sub>&#64;amaotone</sub> | **185** | 172 | 7 | 0 | 0 |
-| 894 | [Seiei Miyagi](https://github.com/hanachin) <sub>&#64;hanachin</sub> | **185** | 164 | 19 | 0 | 0 |
-| 895 | [Fumiya Nakamura](https://github.com/nafu) <sub>&#64;nafu</sub> | **184** | 154 | 19 | 4 | 1 |
-| 896 | [Takao Akaki](https://github.com/mongonta0716) <sub>&#64;mongonta0716</sub> | **183** | 142 | 6 | 0 | 5 |
-| 897 | [Naoyoshi Aikawa](https://github.com/awakia) <sub>&#64;awakia</sub> | **183** | 137 | 36 | 0 | 5 |
-| 898 | [Takuro Hishikawa](https://github.com/hissy) <sub>&#64;hissy</sub> | **183** | 92 | 23 | 20 | 46 |
-| 899 | [Shogo Sensui](https://github.com/1000ch) <sub>&#64;1000ch</sub> | **179** | 173 | 5 | 0 | 0 |
-| 900 | [prime number](https://github.com/primenumber) <sub>&#64;primenumber</sub> | **179** | 153 | 20 | 0 | 0 |
-| 901 | [Tasuku SUENAGA a.k.a. gunyarakun](https://github.com/gunyarakun) <sub>&#64;gunyarakun</sub> | **179** | 126 | 37 | 8 | 0 |
-| 902 | [MATSUOKA Takashi](https://github.com/matsujirushi) <sub>&#64;matsujirushi</sub> | **179** | 104 | 23 | 0 | 44 |
-| 903 | [Naoki Kitamura](https://github.com/nkitamuraQC) <sub>&#64;nkitamuraQC</sub> | **176** | 115 | 3 | 0 | 0 |
-| 904 | [SATOH Fumiyasu](https://github.com/fumiyas) <sub>&#64;fumiyas</sub> | **173** | 166 | 1 | 1 | 2 |
-| 905 | [kyubuns](https://github.com/kyubuns) <sub>&#64;kyubuns</sub> | **172** | 154 | 7 | 0 | 2 |
-| 906 | [Yuya Tanaka](https://github.com/ypresto) <sub>&#64;ypresto</sub> | **171** | 159 | 6 | 0 | 3 |
-| 907 | [George Igwegbe](https://github.com/gigwegbe) <sub>&#64;gigwegbe</sub> | **170** | 147 | 8 | 0 | 2 |
-| 908 | [Kojiro Ishii](https://github.com/kjirou) <sub>&#64;kjirou</sub> | **170** | 135 | 18 | 0 | 12 |
-| 909 | [Shintaro Kaneko](https://github.com/kaneshin) <sub>&#64;kaneshin</sub> | **168** | 154 | 11 | 0 | 0 |
-| 910 | [Adam Gibson](https://github.com/agibsonccc) <sub>&#64;agibsonccc</sub> | **165** | 87 | 51 | 26 | 0 |
-| 911 | [Yuto Horikawa](https://github.com/hyrodium) <sub>&#64;hyrodium</sub> | **165** | 73 | 44 | 23 | 21 |
-| 912 | [Kengo Nakajima](https://github.com/kengonakajima) <sub>&#64;kengonakajima</sub> | **164** | 156 | 0 | 0 | 0 |
-| 913 | [Sorachi Kawamura](https://github.com/sor4chi) <sub>&#64;sor4chi</sub> | **164** | 90 | 24 | 36 | 6 |
-| 914 | [MIZUKI / Igarashi](https://github.com/MizukiSonoko) <sub>&#64;MizukiSonoko</sub> | **162** | 107 | 16 | 35 | 1 |
-| 915 | [Akihiko Odaki](https://github.com/akihikodaki) <sub>&#64;akihikodaki</sub> | **161** | 141 | 9 | 2 | 4 |
-| 916 | [INOUE Takuya](https://github.com/inouetakuya) <sub>&#64;inouetakuya</sub> | **161** | 136 | 17 | 0 | 7 |
-| 917 | [Suguru Ohki](https://github.com/SuguruOoki) <sub>&#64;SuguruOoki</sub> | **160** | 123 | 26 | 0 | 2 |
-| 918 | [gangan](https://github.com/shinGangan) <sub>&#64;shinGangan</sub> | **160** | 79 | 3 | 77 | 0 |
-| 919 | [Tomoki Aonuma](https://github.com/uasi) <sub>&#64;uasi</sub> | **158** | 140 | 4 | 1 | 2 |
-| 920 | [xeodou](https://github.com/xeodou) <sub>&#64;xeodou</sub> | **157** | 122 | 30 | 0 | 0 |
-| 921 | [manato](https://github.com/manakuro) <sub>&#64;manakuro</sub> | **157** | 83 | 60 | 0 | 7 |
-| 922 | [Stoyan Zhekov](https://github.com/zh) <sub>&#64;zh</sub> | **156** | 103 | 14 | 18 | 2 |
-| 923 | [KOBA789](https://github.com/KOBA789) <sub>&#64;KOBA789</sub> | **155** | 125 | 15 | 4 | 1 |
-| 924 | [Kohei Ota (inductor)](https://github.com/inductor) <sub>&#64;inductor</sub> | **155** | 71 | 57 | 6 | 2 |
-| 925 | [Jun Kimura](https://github.com/bluele) <sub>&#64;bluele</sub> | **153** | 110 | 26 | 12 | 0 |
-| 926 | [Yuan Yifan](https://github.com/TsingJyujing) <sub>&#64;TsingJyujing</sub> | **151** | 144 | 1 | 0 | 1 |
-| 927 | [Keitaroh Kobayashi](https://github.com/keichan34) <sub>&#64;keichan34</sub> | **150** | 128 | 17 | 2 | 1 |
-| 928 | [po3rin](https://github.com/po3rin) <sub>&#64;po3rin</sub> | **150** | 116 | 32 | 0 | 0 |
-| 929 | [Okumura Takahiro](https://github.com/hfm) <sub>&#64;hfm</sub> | **150** | 99 | 27 | 16 | 0 |
-| 930 | [Naotoshi Seo](https://github.com/sonots) <sub>&#64;sonots</sub> | **148** | 122 | 26 | 0 | 0 |
-| 931 | [Paul McMahon](https://github.com/pwim) <sub>&#64;pwim</sub> | **148** | 75 | 10 | 1 | 61 |
-| 932 | [Gua](https://github.com/Desgard) <sub>&#64;Desgard</sub> | **147** | 129 | 11 | 0 | 1 |
-| 933 | [Shuto Nakamura](https://github.com/Fyphen1223) <sub>&#64;Fyphen1223</sub> | **147** | 127 | 1 | 2 | 0 |
-| 934 | [KenjiMorita](https://github.com/kenmori) <sub>&#64;kenmori</sub> | **146** | 113 | 21 | 0 | 3 |
-| 935 | [Masahiro Sakuta](https://github.com/msakuta) <sub>&#64;msakuta</sub> | **145** | 138 | 5 | 0 | 0 |
-| 936 | [Elvis Shi](https://github.com/el-hoshino) <sub>&#64;el-hoshino</sub> | **144** | 115 | 12 | 15 | 0 |
-| 937 | [Satoru Higa](https://github.com/satoruhiga) <sub>&#64;satoruhiga</sub> | **143** | 127 | 4 | 0 | 4 |
-| 938 | [alpaca-tc](https://github.com/alpaca-tc) <sub>&#64;alpaca-tc</sub> | **142** | 92 | 33 | 9 | 2 |
-| 939 | [catindog/nardtree](https://github.com/GINK03) <sub>&#64;GINK03</sub> | **140** | 138 | 1 | 0 | 0 |
-| 940 | [tkuchiki](https://github.com/tkuchiki) <sub>&#64;tkuchiki</sub> | **140** | 77 | 36 | 20 | 0 |
-| 941 | [hnzbyte](https://github.com/hansfigo) <sub>&#64;hansfigo</sub> | **139** | 103 | 25 | 0 | 2 |
-| 942 | [Mitsuhiro Tanda](https://github.com/mtanda) <sub>&#64;mtanda</sub> | **137** | 101 | 13 | 4 | 4 |
-| 943 | [sushi money](https://github.com/hitode909) <sub>&#64;hitode909</sub> | **135** | 123 | 6 | 0 | 0 |
-| 944 | [Ar-Ray](https://github.com/Ar-Ray-code) <sub>&#64;Ar-Ray-code</sub> | **135** | 106 | 9 | 1 | 0 |
-| 945 | [Steve Clement](https://github.com/SteveClement) <sub>&#64;SteveClement</sub> | **135** | 87 | 12 | 3 | 18 |
-| 946 | [Ria](https://github.com/code-raisan) <sub>&#64;code-raisan</sub> | **134** | 109 | 7 | 1 | 5 |
-| 947 | [Nov Matake](https://github.com/nov) <sub>&#64;nov</sub> | **134** | 81 | 27 | 4 | 14 |
-| 948 | [unixfreaxjp](https://github.com/unixfreaxjp) <sub>&#64;unixfreaxjp</sub> | **131** | 116 | 0 | 0 | 0 |
-| 949 | [Hiroaki Sano](https://github.com/hiroakis) <sub>&#64;hiroakis</sub> | **131** | 97 | 17 | 10 | 2 |
-| 950 | [Jonathan Underwood](https://github.com/junderw) <sub>&#64;junderw</sub> | **131** | 72 | 28 | 19 | 1 |
-| 951 | [hrsh7th](https://github.com/hrsh7th) <sub>&#64;hrsh7th</sub> | **129** | 120 | 6 | 2 | 0 |
-| 952 | [Nikoleta Glynatsi](https://github.com/Nikoleta-v3) <sub>&#64;Nikoleta-v3</sub> | **128** | 90 | 16 | 10 | 3 |
-| 953 | [Lucas Nicodemus](https://github.com/hakusaro) <sub>&#64;hakusaro</sub> | **128** | 83 | 0 | 29 | 8 |
-| 954 | [Mitsutaka Mimura](https://github.com/takkanm) <sub>&#64;takkanm</sub> | **127** | 109 | 2 | 2 | 6 |
-| 955 | [Takumi Akiyama](https://github.com/akiym) <sub>&#64;akiym</sub> | **126** | 116 | 0 | 0 | 0 |
-| 956 | [Kohei Suzuki](https://github.com/eagletmt) <sub>&#64;eagletmt</sub> | **125** | 78 | 27 | 13 | 1 |
-| 957 | [najeira](https://github.com/najeira) <sub>&#64;najeira</sub> | **122** | 109 | 9 | 0 | 1 |
-| 958 | [nenoNaninu](https://github.com/nenoNaninu) <sub>&#64;nenoNaninu</sub> | **122** | 63 | 49 | 2 | 2 |
-| 959 | [Hiroshi Kikuchi](https://github.com/kikuchy) <sub>&#64;kikuchy</sub> | **121** | 89 | 7 | 3 | 3 |
-| 960 | [Kenta Murata](https://github.com/mrkn) <sub>&#64;mrkn</sub> | **121** | 87 | 12 | 10 | 7 |
-| 961 | [Kensuke Nagae](https://github.com/kyanny) <sub>&#64;kyanny</sub> | **120** | 106 | 7 | 0 | 1 |
-| 962 | [amay077](https://github.com/amay077) <sub>&#64;amay077</sub> | **120** | 100 | 0 | 0 | 19 |
-| 963 | [北䑓如法](https://github.com/Nyoho) <sub>&#64;Nyoho</sub> | **118** | 110 | 2 | 0 | 1 |
-| 964 | [がむ](https://github.com/gam0022) <sub>&#64;gam0022</sub> | **117** | 103 | 10 | 1 | 0 |
-| 965 | [David Cournapeau](https://github.com/cournape) <sub>&#64;cournape</sub> | **117** | 88 | 18 | 0 | 11 |
-| 966 | [stophobia](https://github.com/stophobia) <sub>&#64;stophobia</sub> | **117** | 23 | 0 | 0 | 0 |
-| 967 | [Hibariya](https://github.com/hibariya) <sub>&#64;hibariya</sub> | **116** | 111 | 2 | 0 | 1 |
-| 968 | [Y](https://github.com/ye-lin-aung) <sub>&#64;ye-lin-aung</sub> | **116** | 110 | 1 | 0 | 0 |
-| 969 | [Taiki Ono](https://github.com/taiki45) <sub>&#64;taiki45</sub> | **116** | 104 | 5 | 0 | 1 |
-| 970 | [Kazumi OHIRA](https://github.com/dzeyelid) <sub>&#64;dzeyelid</sub> | **116** | 52 | 27 | 11 | 14 |
-| 971 | [Takuji Ebinuma](https://github.com/osqzss) <sub>&#64;osqzss</sub> | **115** | 66 | 3 | 0 | 2 |
-| 972 | [WakiyamaP](https://github.com/wakiyamap) <sub>&#64;wakiyamap</sub> | **115** | 39 | 36 | 11 | 21 |
-| 973 | [Hiromi Hishida](https://github.com/77web) <sub>&#64;77web</sub> | **113** | 83 | 16 | 2 | 0 |
-| 974 | [Paul O&#39;Leary McCann](https://github.com/polm) <sub>&#64;polm</sub> | **111** | 103 | 3 | 0 | 5 |
-| 975 | [Kite](https://github.com/ixkaito) <sub>&#64;ixkaito</sub> | **110** | 104 | 4 | 1 | 0 |
-| 976 | [Prem Sichanugrist](https://github.com/sikachu) <sub>&#64;sikachu</sub> | **110** | 93 | 11 | 1 | 0 |
-| 977 | [MATSUU Takuto](https://github.com/matsuu) <sub>&#64;matsuu</sub> | **110** | 82 | 20 | 0 | 1 |
-| 978 | [Tsuyoshi Hombashi](https://github.com/thombashi) <sub>&#64;thombashi</sub> | **110** | 78 | 17 | 15 | 0 |
-| 979 | [Ro](https://github.com/programandoconro) <sub>&#64;programandoconro</sub> | **109** | 93 | 14 | 0 | 1 |
-| 980 | [Hideaki Tai](https://github.com/hideakitai) <sub>&#64;hideakitai</sub> | **108** | 90 | 10 | 1 | 5 |
-| 981 | [odan](https://github.com/odanado) <sub>&#64;odanado</sub> | **108** | 76 | 13 | 10 | 6 |
-| 982 | [minaminao](https://github.com/minaminao) <sub>&#64;minaminao</sub> | **107** | 101 | 1 | 0 | 0 |
-| 983 | [Krishna Prasad Acharya](https://github.com/Krishnabot) <sub>&#64;Krishnabot</sub> | **106** | 87 | 12 | 1 | 5 |
-| 984 | [Shuhei Hiya](https://github.com/syuhei176) <sub>&#64;syuhei176</sub> | **105** | 97 | 0 | 0 | 0 |
-| 985 | [wtnabe](https://github.com/wtnabe) <sub>&#64;wtnabe</sub> | **105** | 88 | 15 | 0 | 0 |
-| 986 | [Takuya N](https://github.com/tnir) <sub>&#64;tnir</sub> | **104** | 22 | 55 | 11 | 11 |
-| 987 | [ayato-p](https://github.com/ayato-p) <sub>&#64;ayato-p</sub> | **103** | 83 | 17 | 0 | 0 |
-| 988 | [Wen Sun](https://github.com/xwjdsh) <sub>&#64;xwjdsh</sub> | **102** | 98 | 1 | 0 | 2 |
-| 989 | [Kitano-Kaneko, Naoki](https://github.com/puripuri2100) <sub>&#64;puripuri2100</sub> | **102** | 77 | 7 | 0 | 16 |
-| 990 | [xinqiyang](https://github.com/xinqiyang) <sub>&#64;xinqiyang</sub> | **102** | 0 | 0 | 0 | 1 |
-| 991 | [Ocat](https://github.com/Coordinate-Cat) <sub>&#64;Coordinate-Cat</sub> | **99** | 89 | 3 | 0 | 2 |
-| 992 | [youchan](https://github.com/youchan) <sub>&#64;youchan</sub> | **99** | 55 | 30 | 0 | 0 |
-| 993 | [Tomoya Amachi](https://github.com/tomoyamachi) <sub>&#64;tomoyamachi</sub> | **97** | 58 | 34 | 4 | 0 |
-| 994 | [Takuya Hashimoto](https://github.com/thash) <sub>&#64;thash</sub> | **96** | 80 | 9 | 0 | 1 |
-| 995 | [nopnop2002](https://github.com/nopnop2002) <sub>&#64;nopnop2002</sub> | **96** | 22 | 1 | 0 | 54 |
-| 996 | [Richard Ramsden](https://github.com/rramsden) <sub>&#64;rramsden</sub> | **95** | 82 | 9 | 0 | 2 |
-| 997 | [Yoshiyuki Koyanagi](https://github.com/moutend) <sub>&#64;moutend</sub> | **95** | 81 | 0 | 0 | 1 |
-| 998 | [Yesterday17](https://github.com/Yesterday17) <sub>&#64;Yesterday17</sub> | **95** | 62 | 5 | 2 | 23 |
-| 999 | [&#64;tkmru](https://github.com/tkmru) <sub>&#64;tkmru</sub> | **94** | 74 | 13 | 0 | 1 |
-| 1000 | [Sho Nakatani](https://github.com/laysakura) <sub>&#64;laysakura</sub> | **94** | 66 | 15 | 13 | 0 |
+| 751 | [Hiroaki Nakamura](https://github.com/hnakamur) <sub>&#64;hnakamur</sub> | **382** | 287 | 45 | 5 | 10 |
+| 752 | [Yuki Toyoda](https://github.com/yuk1ty) <sub>&#64;yuk1ty</sub> | **379** | 342 | 21 | 3 | 3 |
+| 753 | [Yoshiki Obinata](https://github.com/mqcmd196) <sub>&#64;mqcmd196</sub> | **377** | 222 | 108 | 22 | 12 |
+| 754 | [Kosuke Saigusa](https://github.com/kosukesaigusa) <sub>&#64;kosukesaigusa</sub> | **376** | 297 | 73 | 2 | 0 |
+| 755 | [a-know (Daisuke Inoue)](https://github.com/a-know) <sub>&#64;a-know</sub> | **375** | 331 | 36 | 0 | 0 |
+| 756 | [Masaki Murooka](https://github.com/mmurooka) <sub>&#64;mmurooka</sub> | **374** | 350 | 3 | 1 | 1 |
+| 757 | [Segment (gpsnmeajp)](https://github.com/gpsnmeajp) <sub>&#64;gpsnmeajp</sub> | **372** | 337 | 6 | 1 | 1 |
+| 758 | [NAKAUCHI Kiyoshi](https://github.com/junkiyoshi) <sub>&#64;junkiyoshi</sub> | **369** | 367 | 2 | 0 | 0 |
+| 759 | [Kazuma Watanabe](https://github.com/wata727) <sub>&#64;wata727</sub> | **366** | 201 | 106 | 23 | 6 |
+| 760 | [Wish](https://github.com/breezewish) <sub>&#64;breezewish</sub> | **365** | 342 | 6 | 5 | 5 |
+| 761 | [uzimaru0000](https://github.com/uzimaru0000) <sub>&#64;uzimaru0000</sub> | **360** | 252 | 37 | 0 | 68 |
+| 762 | [vinhyenvodoi98](https://github.com/vinhyenvodoi98) <sub>&#64;vinhyenvodoi98</sub> | **357** | 350 | 2 | 0 | 0 |
+| 763 | [sheepla](https://github.com/sheepla) <sub>&#64;sheepla</sub> | **355** | 299 | 6 | 0 | 27 |
+| 764 | [Jari Vetoniemi](https://github.com/Cloudef) <sub>&#64;Cloudef</sub> | **352** | 312 | 17 | 0 | 10 |
+| 765 | [Andreas Offenhaeuser](https://github.com/anoff) <sub>&#64;anoff</sub> | **352** | 253 | 37 | 8 | 47 |
+| 766 | [Takafumi ONAKA](https://github.com/onk) <sub>&#64;onk</sub> | **349** | 284 | 49 | 1 | 1 |
+| 767 | [Kenshi Muto](https://github.com/kmuto) <sub>&#64;kmuto</sub> | **349** | 243 | 81 | 8 | 6 |
+| 768 | [Shohei Ueda](https://github.com/peaceiris) <sub>&#64;peaceiris</sub> | **349** | 139 | 87 | 75 | 43 |
+| 769 | [nobonobo](https://github.com/nobonobo) <sub>&#64;nobonobo</sub> | **348** | 313 | 8 | 0 | 5 |
+| 770 | [aereal](https://github.com/aereal) <sub>&#64;aereal</sub> | **346** | 255 | 80 | 0 | 3 |
+| 771 | [Yad Smood](https://github.com/ysmood) <sub>&#64;ysmood</sub> | **345** | 334 | 2 | 0 | 1 |
+| 772 | [Oji Ishimori](https://github.com/ciffelia) <sub>&#64;ciffelia</sub> | **345** | 328 | 2 | 1 | 1 |
+| 773 | [Hori Godai](https://github.com/steelydylan) <sub>&#64;steelydylan</sub> | **343** | 222 | 88 | 1 | 0 |
+| 774 | [John Lau](https://github.com/jolks) <sub>&#64;jolks</sub> | **339** | 270 | 37 | 3 | 6 |
+| 775 | [momo](https://github.com/googolmo) <sub>&#64;googolmo</sub> | **339** | 257 | 72 | 0 | 0 |
+| 776 | [Ryota Yoshikawa](https://github.com/rrreeeyyy) <sub>&#64;rrreeeyyy</sub> | **339** | 227 | 102 | 6 | 0 |
+| 777 | [koide3](https://github.com/koide3) <sub>&#64;koide3</sub> | **336** | 232 | 87 | 2 | 1 |
+| 778 | [Kazuya Ueoka](https://github.com/fromkk) <sub>&#64;fromkk</sub> | **335** | 287 | 40 | 0 | 0 |
+| 779 | [takeratta(tm)&#42;](https://github.com/takeratta) <sub>&#64;takeratta</sub> | **332** | 0 | 332 | 0 | 0 |
+| 780 | [Shinichi Kogai](https://github.com/kogai) <sub>&#64;kogai</sub> | **330** | 139 | 169 | 18 | 0 |
+| 781 | [Elias](https://github.com/era) <sub>&#64;era</sub> | **329** | 295 | 22 | 5 | 0 |
+| 782 | [fsubal](https://github.com/fsubal) <sub>&#64;fsubal</sub> | **328** | 263 | 44 | 4 | 2 |
+| 783 | [Ken Morishita](https://github.com/mokemokechicken) <sub>&#64;mokemokechicken</sub> | **325** | 210 | 60 | 0 | 52 |
+| 784 | [Nakaji Kohki](https://github.com/nkjzm) <sub>&#64;nkjzm</sub> | **323** | 318 | 2 | 0 | 0 |
+| 785 | [pandaman](https://github.com/pandaman64) <sub>&#64;pandaman64</sub> | **317** | 242 | 55 | 6 | 3 |
+| 786 | [Eito Katagiri](https://github.com/eitoball) <sub>&#64;eitoball</sub> | **317** | 214 | 68 | 5 | 24 |
+| 787 | [Agastya Darma](https://github.com/gedeagas) <sub>&#64;gedeagas</sub> | **317** | 187 | 101 | 13 | 15 |
+| 788 | [Santa](https://github.com/santa-s4nt4) <sub>&#64;santa-s4nt4</sub> | **315** | 296 | 2 | 0 | 0 |
+| 789 | [YOSHIMURA Yuu](https://github.com/y-yu) <sub>&#64;y-yu</sub> | **315** | 270 | 37 | 7 | 1 |
+| 790 | [Yoshiaki Yoshida](https://github.com/kakakakakku) <sub>&#64;kakakakakku</sub> | **313** | 175 | 79 | 44 | 0 |
+| 791 | [Atsuo Fukaya](https://github.com/fukayatsu) <sub>&#64;fukayatsu</sub> | **311** | 235 | 45 | 1 | 15 |
+| 792 | [Kohei Hasegawa](https://github.com/banyan) <sub>&#64;banyan</sub> | **310** | 297 | 6 | 2 | 0 |
+| 793 | [Jasonkay](https://github.com/JasonkayZK) <sub>&#64;JasonkayZK</sub> | **309** | 301 | 1 | 0 | 0 |
+| 794 | [Colin Woodbury](https://github.com/fosskers) <sub>&#64;fosskers</sub> | **309** | 267 | 13 | 7 | 16 |
+| 795 | [marocchino](https://github.com/marocchino) <sub>&#64;marocchino</sub> | **307** | 210 | 70 | 20 | 3 |
+| 796 | [Takumi Shotoku](https://github.com/sinsoku) <sub>&#64;sinsoku</sub> | **302** | 176 | 96 | 20 | 4 |
+| 797 | [Makoto Tateno](https://github.com/makotot) <sub>&#64;makotot</sub> | **300** | 207 | 66 | 0 | 16 |
+| 798 | [Nao Yonashiro](https://github.com/orisano) <sub>&#64;orisano</sub> | **299** | 286 | 2 | 1 | 4 |
+| 799 | [Satoshi Ebisawa](https://github.com/satococoa) <sub>&#64;satococoa</sub> | **298** | 245 | 41 | 3 | 6 |
+| 800 | [Tsutomu Kawamura](https://github.com/cognitom) <sub>&#64;cognitom</sub> | **298** | 150 | 38 | 1 | 104 |
+| 801 | [饺子w (Yumechi)](https://github.com/eternal-flame-AD) <sub>&#64;eternal-flame-AD</sub> | **296** | 190 | 18 | 73 | 4 |
+| 802 | [Soichiro Sugimoto](https://github.com/sotanmochi) <sub>&#64;sotanmochi</sub> | **295** | 279 | 11 | 0 | 1 |
+| 803 | [Yoichiro Shimizu](https://github.com/budougumi0617) <sub>&#64;budougumi0617</sub> | **294** | 290 | 3 | 0 | 0 |
+| 804 | [Yoichi Kobayashi](https://github.com/ykob) <sub>&#64;ykob</sub> | **294** | 269 | 25 | 0 | 0 |
+| 805 | [Rintaro Itokawa](https://github.com/re-taro) <sub>&#64;re-taro</sub> | **292** | 146 | 92 | 16 | 10 |
+| 806 | [Atsushi Watanabe](https://github.com/at-wat) <sub>&#64;at-wat</sub> | **292** | 93 | 87 | 89 | 22 |
+| 807 | [RISC-1145](https://github.com/HH45137) <sub>&#64;HH45137</sub> | **290** | 234 | 14 | 0 | 0 |
+| 808 | [Junichi Ito](https://github.com/JunichiIto) <sub>&#64;JunichiIto</sub> | **287** | 46 | 12 | 202 | 16 |
+| 809 | [aike](https://github.com/aike) <sub>&#64;aike</sub> | **285** | 254 | 0 | 0 | 0 |
+| 810 | [komavideo](https://github.com/komavideo) <sub>&#64;komavideo</sub> | **285** | 166 | 44 | 0 | 56 |
+| 811 | [Nauman Mustafa](https://github.com/NaxAlpha) <sub>&#64;NaxAlpha</sub> | **284** | 217 | 49 | 0 | 1 |
+| 812 | [Divam](https://github.com/dfordivam) <sub>&#64;dfordivam</sub> | **283** | 57 | 69 | 99 | 56 |
+| 813 | [Junki Ohmura](https://github.com/jojonki) <sub>&#64;jojonki</sub> | **276** | 238 | 3 | 0 | 2 |
+| 814 | [Kenji Saito](https://github.com/kenjiSpecial) <sub>&#64;kenjiSpecial</sub> | **276** | 198 | 42 | 0 | 27 |
+| 815 | [nariakiiwatani](https://github.com/nariakiiwatani) <sub>&#64;nariakiiwatani</sub> | **275** | 260 | 4 | 0 | 1 |
+| 816 | [meijin](https://github.com/TeXmeijin) <sub>&#64;TeXmeijin</sub> | **275** | 247 | 5 | 0 | 0 |
+| 817 | [Alfred Gutierrez · アル](https://github.com/alfg) <sub>&#64;alfg</sub> | **274** | 222 | 31 | 4 | 1 |
+| 818 | [raa0121](https://github.com/raa0121) <sub>&#64;raa0121</sub> | **273** | 241 | 17 | 0 | 5 |
+| 819 | [Red](https://github.com/Nuzair46) <sub>&#64;Nuzair46</sub> | **270** | 180 | 55 | 4 | 14 |
+| 820 | [kbinani](https://github.com/kbinani) <sub>&#64;kbinani</sub> | **268** | 265 | 0 | 0 | 0 |
+| 821 | [Takeshi Ishita](https://github.com/IshitaTakeshi) <sub>&#64;IshitaTakeshi</sub> | **268** | 87 | 87 | 0 | 91 |
+| 822 | [Masahiro Fujimura](https://github.com/masahiro331) <sub>&#64;masahiro331</sub> | **267** | 111 | 61 | 15 | 76 |
+| 823 | [Takafumi Ikeda](https://github.com/ikeike443) <sub>&#64;ikeike443</sub> | **264** | 140 | 46 | 62 | 9 |
+| 824 | [NIINOBE Kuuya](https://github.com/eniehack) <sub>&#64;eniehack</sub> | **263** | 227 | 24 | 2 | 3 |
+| 825 | [Shuhei Hayashibara](https://github.com/shufo) <sub>&#64;shufo</sub> | **263** | 219 | 32 | 12 | 0 |
+| 826 | [tyage](https://github.com/tyage) <sub>&#64;tyage</sub> | **262** | 228 | 18 | 2 | 3 |
+| 827 | [Daisuke Taniwaki](https://github.com/dtaniwaki) <sub>&#64;dtaniwaki</sub> | **261** | 88 | 119 | 4 | 30 |
+| 828 | [Andrew Sampson](https://github.com/andrewmd5) <sub>&#64;andrewmd5</sub> | **260** | 211 | 34 | 2 | 1 |
+| 829 | [Masafumi Yokoyama](https://github.com/myokoym) <sub>&#64;myokoym</sub> | **257** | 244 | 5 | 0 | 5 |
+| 830 | [Allister Banks](https://github.com/arubdesu) <sub>&#64;arubdesu</sub> | **257** | 202 | 33 | 0 | 6 |
+| 831 | [Fumitoshi Ogata](https://github.com/oggata) <sub>&#64;oggata</sub> | **256** | 233 | 7 | 0 | 0 |
+| 832 | [Hironori Sugino](https://github.com/sugi-cho) <sub>&#64;sugi-cho</sub> | **255** | 230 | 4 | 0 | 6 |
+| 833 | [tmaruyama](https://github.com/onokatio) <sub>&#64;onokatio</sub> | **251** | 138 | 90 | 8 | 3 |
+| 834 | [Matthew Mongeau](https://github.com/halogenandtoast) <sub>&#64;halogenandtoast</sub> | **250** | 194 | 27 | 21 | 0 |
+| 835 | [Shunsuke Wada](https://github.com/letusfly85) <sub>&#64;letusfly85</sub> | **249** | 131 | 83 | 0 | 30 |
+| 836 | [Hlaing Tin Htun](https://github.com/HlaingTinHtun) <sub>&#64;HlaingTinHtun</sub> | **248** | 248 | 0 | 0 | 0 |
+| 837 | [pei](https://github.com/pei0804) <sub>&#64;pei0804</sub> | **248** | 189 | 46 | 2 | 10 |
+| 838 | [David Helkowski](https://github.com/nanoscopic) <sub>&#64;nanoscopic</sub> | **247** | 159 | 45 | 0 | 34 |
+| 839 | [Shunta Saito](https://github.com/mitmul) <sub>&#64;mitmul</sub> | **247** | 147 | 67 | 0 | 7 |
+| 840 | [Keishi Hashmimic](https://github.com/aiinkiestism) <sub>&#64;aiinkiestism</sub> | **244** | 241 | 0 | 0 | 0 |
+| 841 | [Rex Cerbas](https://github.com/rx007) <sub>&#64;rx007</sub> | **244** | 0 | 242 | 0 | 0 |
+| 842 | [Tyler](https://github.com/dshukertjr) <sub>&#64;dshukertjr</sub> | **242** | 135 | 24 | 72 | 4 |
+| 843 | [Takashi Ogura](https://github.com/OTL) <sub>&#64;OTL</sub> | **241** | 114 | 109 | 8 | 1 |
+| 844 | [wreulicke](https://github.com/wreulicke) <sub>&#64;wreulicke</sub> | **236** | 146 | 53 | 12 | 7 |
+| 845 | [Shin&#39;ya Ueoka](https://github.com/ueokande) <sub>&#64;ueokande</sub> | **236** | 136 | 90 | 2 | 1 |
+| 846 | [Kazuki Tanaka](https://github.com/tk-aria) <sub>&#64;tk-aria</sub> | **234** | 212 | 6 | 0 | 0 |
+| 847 | [Masato Ikeda](https://github.com/a2ikm) <sub>&#64;a2ikm</sub> | **233** | 207 | 16 | 3 | 3 |
+| 848 | [sinmetal](https://github.com/sinmetal) <sub>&#64;sinmetal</sub> | **230** | 143 | 57 | 16 | 4 |
+| 849 | [Tetsuya Morimoto](https://github.com/t2y) <sub>&#64;t2y</sub> | **230** | 142 | 35 | 0 | 42 |
+| 850 | [Tomoki Takahashi](https://github.com/laddge) <sub>&#64;laddge</sub> | **229** | 215 | 0 | 0 | 2 |
+| 851 | [Masaki](https://github.com/crcrpar) <sub>&#64;crcrpar</sub> | **229** | 67 | 108 | 46 | 7 |
+| 852 | [YOSHIOKA Takuma](https://github.com/lo48576) <sub>&#64;lo48576</sub> | **227** | 183 | 14 | 2 | 28 |
+| 853 | [Akihiro Komori](https://github.com/comoc) <sub>&#64;comoc</sub> | **227** | 136 | 40 | 1 | 15 |
+| 854 | [Akihito Nakano](https://github.com/ackintosh) <sub>&#64;ackintosh</sub> | **226** | 127 | 48 | 39 | 4 |
+| 855 | [shima](https://github.com/shima11) <sub>&#64;shima11</sub> | **224** | 146 | 38 | 0 | 39 |
+| 856 | [InkoHX](https://github.com/InkoHX) <sub>&#64;InkoHX</sub> | **224** | 131 | 21 | 57 | 15 |
+| 857 | [shibafu](https://github.com/shibafu528) <sub>&#64;shibafu528</sub> | **223** | 182 | 33 | 1 | 7 |
+| 858 | [Daisuke Aritomo](https://github.com/osyoyu) <sub>&#64;osyoyu</sub> | **221** | 162 | 39 | 10 | 6 |
+| 859 | [tatsuaki watanabe](https://github.com/nabettu) <sub>&#64;nabettu</sub> | **220** | 105 | 89 | 1 | 8 |
+| 860 | [kamijin&#95;fanta](https://github.com/kamijin-fanta) <sub>&#64;kamijin-fanta</sub> | **219** | 204 | 7 | 0 | 2 |
+| 861 | [Akinori Nakajima](https://github.com/atyenoria) <sub>&#64;atyenoria</sub> | **217** | 216 | 0 | 0 | 0 |
+| 862 | [MaxMEllon](https://github.com/MaxMEllon) <sub>&#64;MaxMEllon</sub> | **217** | 185 | 28 | 0 | 0 |
+| 863 | [Emilien Kenler](https://github.com/MiLk) <sub>&#64;MiLk</sub> | **211** | 183 | 5 | 16 | 1 |
+| 864 | [Pulkit Kathuria](https://github.com/kevincobain2000) <sub>&#64;kevincobain2000</sub> | **211** | 178 | 5 | 1 | 25 |
+| 865 | [codeYu](https://github.com/codeyu) <sub>&#64;codeyu</sub> | **211** | 144 | 2 | 0 | 0 |
+| 866 | [ふぁらお加藤](https://github.com/PharaohKJ) <sub>&#64;PharaohKJ</sub> | **211** | 142 | 28 | 3 | 26 |
+| 867 | [Takatoshi Kondo](https://github.com/redboltz) <sub>&#64;redboltz</sub> | **211** | 125 | 81 | 0 | 0 |
+| 868 | [Robin Schroer](https://github.com/sulami) <sub>&#64;sulami</sub> | **209** | 187 | 14 | 3 | 0 |
+| 869 | [KITAITI Makoto](https://github.com/KitaitiMakoto) <sub>&#64;KitaitiMakoto</sub> | **208** | 141 | 37 | 11 | 8 |
+| 870 | [Yuta Tomiyama](https://github.com/yt8492) <sub>&#64;yt8492</sub> | **205** | 162 | 12 | 1 | 26 |
+| 871 | [Takayuki SHIMIZUKAWA](https://github.com/shimizukawa) <sub>&#64;shimizukawa</sub> | **205** | 142 | 32 | 20 | 6 |
+| 872 | [Yuki Ishii](https://github.com/komura-c) <sub>&#64;komura-c</sub> | **202** | 129 | 62 | 0 | 0 |
+| 873 | [Toru Komatsu](https://github.com/utam0k) <sub>&#64;utam0k</sub> | **202** | 54 | 34 | 103 | 8 |
+| 874 | [Satoru Abe](https://github.com/polamjag) <sub>&#64;polamjag</sub> | **201** | 195 | 1 | 0 | 1 |
+| 875 | [Yuji Kanagawa](https://github.com/kngwyu) <sub>&#64;kngwyu</sub> | **199** | 190 | 0 | 0 | 1 |
+| 876 | [Keisuke Nakayama](https://github.com/yammerjp) <sub>&#64;yammerjp</sub> | **199** | 183 | 10 | 0 | 1 |
+| 877 | [Yusuke Sasaki](https://github.com/ubnt-intrepid) <sub>&#64;ubnt-intrepid</sub> | **199** | 164 | 13 | 1 | 18 |
+| 878 | [ichitaso](https://github.com/ichitaso) <sub>&#64;ichitaso</sub> | **196** | 168 | 11 | 1 | 2 |
+| 879 | [Yosuke](https://github.com/inoue2002) <sub>&#64;inoue2002</sub> | **196** | 159 | 17 | 0 | 2 |
+| 880 | [Soichiro Yoshimura](https://github.com/sifue) <sub>&#64;sifue</sub> | **194** | 135 | 17 | 0 | 28 |
+| 881 | [Sixing Huang](https://github.com/dgg32) <sub>&#64;dgg32</sub> | **193** | 164 | 11 | 0 | 0 |
+| 882 | [Naoki Ainoya](https://github.com/ainoya) <sub>&#64;ainoya</sub> | **193** | 144 | 42 | 0 | 0 |
+| 883 | [Fran Dios](https://github.com/frandiox) <sub>&#64;frandiox</sub> | **192** | 60 | 45 | 87 | 0 |
+| 884 | [Kang-min Liu](https://github.com/gugod) <sub>&#64;gugod</sub> | **191** | 167 | 17 | 1 | 3 |
+| 885 | [Abu Al Shahriar Rifat](https://github.com/2019005005-Abu) <sub>&#64;2019005005-Abu</sub> | **190** | 106 | 0 | 0 | 0 |
+| 886 | [b123400](https://github.com/b123400) <sub>&#64;b123400</sub> | **189** | 136 | 41 | 2 | 0 |
+| 887 | [koyashiro](https://github.com/koyashiro) <sub>&#64;koyashiro</sub> | **188** | 173 | 9 | 4 | 0 |
+| 888 | [Ryuzo Yamamoto](https://github.com/dragon3) <sub>&#64;dragon3</sub> | **188** | 61 | 36 | 75 | 11 |
+| 889 | [Kazuhito Hokamura](https://github.com/hokaccha) <sub>&#64;hokaccha</sub> | **187** | 171 | 8 | 5 | 1 |
+| 890 | [Masahiro Wakame](https://github.com/vvakame) <sub>&#64;vvakame</sub> | **186** | 81 | 37 | 63 | 2 |
+| 891 | [Amane Suzuki](https://github.com/amaotone) <sub>&#64;amaotone</sub> | **185** | 172 | 7 | 0 | 0 |
+| 892 | [Seiei Miyagi](https://github.com/hanachin) <sub>&#64;hanachin</sub> | **185** | 164 | 19 | 0 | 0 |
+| 893 | [Fumiya Nakamura](https://github.com/nafu) <sub>&#64;nafu</sub> | **184** | 154 | 19 | 4 | 1 |
+| 894 | [Takao Akaki](https://github.com/mongonta0716) <sub>&#64;mongonta0716</sub> | **183** | 142 | 6 | 0 | 5 |
+| 895 | [Naoyoshi Aikawa](https://github.com/awakia) <sub>&#64;awakia</sub> | **183** | 137 | 36 | 0 | 5 |
+| 896 | [Takuro Hishikawa](https://github.com/hissy) <sub>&#64;hissy</sub> | **183** | 92 | 23 | 20 | 46 |
+| 897 | [Shogo Sensui](https://github.com/1000ch) <sub>&#64;1000ch</sub> | **179** | 173 | 5 | 0 | 0 |
+| 898 | [prime number](https://github.com/primenumber) <sub>&#64;primenumber</sub> | **179** | 153 | 20 | 0 | 0 |
+| 899 | [Tasuku SUENAGA a.k.a. gunyarakun](https://github.com/gunyarakun) <sub>&#64;gunyarakun</sub> | **179** | 126 | 37 | 8 | 0 |
+| 900 | [MATSUOKA Takashi](https://github.com/matsujirushi) <sub>&#64;matsujirushi</sub> | **179** | 104 | 23 | 0 | 44 |
+| 901 | [Naoki Kitamura](https://github.com/nkitamuraQC) <sub>&#64;nkitamuraQC</sub> | **176** | 115 | 3 | 0 | 0 |
+| 902 | [SATOH Fumiyasu](https://github.com/fumiyas) <sub>&#64;fumiyas</sub> | **173** | 166 | 1 | 1 | 2 |
+| 903 | [kyubuns](https://github.com/kyubuns) <sub>&#64;kyubuns</sub> | **172** | 154 | 7 | 0 | 2 |
+| 904 | [Yuya Tanaka](https://github.com/ypresto) <sub>&#64;ypresto</sub> | **171** | 159 | 6 | 0 | 3 |
+| 905 | [George Igwegbe](https://github.com/gigwegbe) <sub>&#64;gigwegbe</sub> | **170** | 147 | 8 | 0 | 2 |
+| 906 | [Kojiro Ishii](https://github.com/kjirou) <sub>&#64;kjirou</sub> | **170** | 135 | 18 | 0 | 12 |
+| 907 | [Shintaro Kaneko](https://github.com/kaneshin) <sub>&#64;kaneshin</sub> | **168** | 154 | 11 | 0 | 0 |
+| 908 | [Adam Gibson](https://github.com/agibsonccc) <sub>&#64;agibsonccc</sub> | **165** | 87 | 51 | 26 | 0 |
+| 909 | [Yuto Horikawa](https://github.com/hyrodium) <sub>&#64;hyrodium</sub> | **165** | 73 | 44 | 23 | 21 |
+| 910 | [Kengo Nakajima](https://github.com/kengonakajima) <sub>&#64;kengonakajima</sub> | **164** | 156 | 0 | 0 | 0 |
+| 911 | [Sorachi Kawamura](https://github.com/sor4chi) <sub>&#64;sor4chi</sub> | **164** | 90 | 24 | 36 | 6 |
+| 912 | [MIZUKI / Igarashi](https://github.com/MizukiSonoko) <sub>&#64;MizukiSonoko</sub> | **162** | 107 | 16 | 35 | 1 |
+| 913 | [Akihiko Odaki](https://github.com/akihikodaki) <sub>&#64;akihikodaki</sub> | **161** | 141 | 9 | 2 | 4 |
+| 914 | [INOUE Takuya](https://github.com/inouetakuya) <sub>&#64;inouetakuya</sub> | **161** | 136 | 17 | 0 | 7 |
+| 915 | [Suguru Ohki](https://github.com/SuguruOoki) <sub>&#64;SuguruOoki</sub> | **160** | 123 | 26 | 0 | 2 |
+| 916 | [gangan](https://github.com/shinGangan) <sub>&#64;shinGangan</sub> | **160** | 79 | 3 | 77 | 0 |
+| 917 | [Tomoki Aonuma](https://github.com/uasi) <sub>&#64;uasi</sub> | **158** | 140 | 4 | 1 | 2 |
+| 918 | [xeodou](https://github.com/xeodou) <sub>&#64;xeodou</sub> | **157** | 122 | 30 | 0 | 0 |
+| 919 | [manato](https://github.com/manakuro) <sub>&#64;manakuro</sub> | **157** | 83 | 60 | 0 | 7 |
+| 920 | [Stoyan Zhekov](https://github.com/zh) <sub>&#64;zh</sub> | **156** | 103 | 14 | 18 | 2 |
+| 921 | [KOBA789](https://github.com/KOBA789) <sub>&#64;KOBA789</sub> | **155** | 125 | 15 | 4 | 1 |
+| 922 | [Kohei Ota (inductor)](https://github.com/inductor) <sub>&#64;inductor</sub> | **155** | 71 | 57 | 6 | 2 |
+| 923 | [Jun Kimura](https://github.com/bluele) <sub>&#64;bluele</sub> | **153** | 110 | 26 | 12 | 0 |
+| 924 | [Yuan Yifan](https://github.com/TsingJyujing) <sub>&#64;TsingJyujing</sub> | **151** | 144 | 1 | 0 | 1 |
+| 925 | [Keitaroh Kobayashi](https://github.com/keichan34) <sub>&#64;keichan34</sub> | **150** | 128 | 17 | 2 | 1 |
+| 926 | [po3rin](https://github.com/po3rin) <sub>&#64;po3rin</sub> | **150** | 116 | 32 | 0 | 0 |
+| 927 | [Okumura Takahiro](https://github.com/hfm) <sub>&#64;hfm</sub> | **150** | 99 | 27 | 16 | 0 |
+| 928 | [Naotoshi Seo](https://github.com/sonots) <sub>&#64;sonots</sub> | **148** | 122 | 26 | 0 | 0 |
+| 929 | [Paul McMahon](https://github.com/pwim) <sub>&#64;pwim</sub> | **148** | 75 | 10 | 1 | 61 |
+| 930 | [Gua](https://github.com/Desgard) <sub>&#64;Desgard</sub> | **147** | 129 | 11 | 0 | 1 |
+| 931 | [Shuto Nakamura](https://github.com/Fyphen1223) <sub>&#64;Fyphen1223</sub> | **147** | 127 | 1 | 2 | 0 |
+| 932 | [KenjiMorita](https://github.com/kenmori) <sub>&#64;kenmori</sub> | **146** | 113 | 21 | 0 | 3 |
+| 933 | [Masahiro Sakuta](https://github.com/msakuta) <sub>&#64;msakuta</sub> | **145** | 138 | 5 | 0 | 0 |
+| 934 | [Elvis Shi](https://github.com/el-hoshino) <sub>&#64;el-hoshino</sub> | **144** | 115 | 12 | 15 | 0 |
+| 935 | [Satoru Higa](https://github.com/satoruhiga) <sub>&#64;satoruhiga</sub> | **143** | 127 | 4 | 0 | 4 |
+| 936 | [alpaca-tc](https://github.com/alpaca-tc) <sub>&#64;alpaca-tc</sub> | **142** | 92 | 33 | 9 | 2 |
+| 937 | [catindog/nardtree](https://github.com/GINK03) <sub>&#64;GINK03</sub> | **140** | 138 | 1 | 0 | 0 |
+| 938 | [tkuchiki](https://github.com/tkuchiki) <sub>&#64;tkuchiki</sub> | **140** | 77 | 36 | 20 | 0 |
+| 939 | [hnzbyte](https://github.com/hansfigo) <sub>&#64;hansfigo</sub> | **139** | 103 | 25 | 0 | 2 |
+| 940 | [Mitsuhiro Tanda](https://github.com/mtanda) <sub>&#64;mtanda</sub> | **137** | 101 | 13 | 4 | 4 |
+| 941 | [sushi money](https://github.com/hitode909) <sub>&#64;hitode909</sub> | **135** | 123 | 6 | 0 | 0 |
+| 942 | [Ar-Ray](https://github.com/Ar-Ray-code) <sub>&#64;Ar-Ray-code</sub> | **135** | 106 | 9 | 1 | 0 |
+| 943 | [Steve Clement](https://github.com/SteveClement) <sub>&#64;SteveClement</sub> | **135** | 87 | 12 | 3 | 18 |
+| 944 | [Ria](https://github.com/code-raisan) <sub>&#64;code-raisan</sub> | **134** | 109 | 7 | 1 | 5 |
+| 945 | [Nov Matake](https://github.com/nov) <sub>&#64;nov</sub> | **134** | 81 | 27 | 4 | 14 |
+| 946 | [unixfreaxjp](https://github.com/unixfreaxjp) <sub>&#64;unixfreaxjp</sub> | **131** | 116 | 0 | 0 | 0 |
+| 947 | [Hiroaki Sano](https://github.com/hiroakis) <sub>&#64;hiroakis</sub> | **131** | 97 | 17 | 10 | 2 |
+| 948 | [Jonathan Underwood](https://github.com/junderw) <sub>&#64;junderw</sub> | **131** | 72 | 28 | 19 | 1 |
+| 949 | [hrsh7th](https://github.com/hrsh7th) <sub>&#64;hrsh7th</sub> | **129** | 120 | 6 | 2 | 0 |
+| 950 | [Nikoleta Glynatsi](https://github.com/Nikoleta-v3) <sub>&#64;Nikoleta-v3</sub> | **128** | 90 | 16 | 10 | 3 |
+| 951 | [Lucas Nicodemus](https://github.com/hakusaro) <sub>&#64;hakusaro</sub> | **128** | 83 | 0 | 29 | 8 |
+| 952 | [Mitsutaka Mimura](https://github.com/takkanm) <sub>&#64;takkanm</sub> | **127** | 109 | 2 | 2 | 6 |
+| 953 | [Takumi Akiyama](https://github.com/akiym) <sub>&#64;akiym</sub> | **126** | 116 | 0 | 0 | 0 |
+| 954 | [Kohei Suzuki](https://github.com/eagletmt) <sub>&#64;eagletmt</sub> | **125** | 78 | 27 | 13 | 1 |
+| 955 | [najeira](https://github.com/najeira) <sub>&#64;najeira</sub> | **122** | 109 | 9 | 0 | 1 |
+| 956 | [nenoNaninu](https://github.com/nenoNaninu) <sub>&#64;nenoNaninu</sub> | **122** | 63 | 49 | 2 | 2 |
+| 957 | [Hiroshi Kikuchi](https://github.com/kikuchy) <sub>&#64;kikuchy</sub> | **121** | 89 | 7 | 3 | 3 |
+| 958 | [Kenta Murata](https://github.com/mrkn) <sub>&#64;mrkn</sub> | **121** | 87 | 12 | 10 | 7 |
+| 959 | [Kensuke Nagae](https://github.com/kyanny) <sub>&#64;kyanny</sub> | **120** | 106 | 7 | 0 | 1 |
+| 960 | [amay077](https://github.com/amay077) <sub>&#64;amay077</sub> | **120** | 100 | 0 | 0 | 19 |
+| 961 | [北䑓如法](https://github.com/Nyoho) <sub>&#64;Nyoho</sub> | **118** | 110 | 2 | 0 | 1 |
+| 962 | [がむ](https://github.com/gam0022) <sub>&#64;gam0022</sub> | **117** | 103 | 10 | 1 | 0 |
+| 963 | [David Cournapeau](https://github.com/cournape) <sub>&#64;cournape</sub> | **117** | 88 | 18 | 0 | 11 |
+| 964 | [stophobia](https://github.com/stophobia) <sub>&#64;stophobia</sub> | **117** | 23 | 0 | 0 | 0 |
+| 965 | [Hibariya](https://github.com/hibariya) <sub>&#64;hibariya</sub> | **116** | 111 | 2 | 0 | 1 |
+| 966 | [Y](https://github.com/ye-lin-aung) <sub>&#64;ye-lin-aung</sub> | **116** | 110 | 1 | 0 | 0 |
+| 967 | [Taiki Ono](https://github.com/taiki45) <sub>&#64;taiki45</sub> | **116** | 104 | 5 | 0 | 1 |
+| 968 | [Kazumi OHIRA](https://github.com/dzeyelid) <sub>&#64;dzeyelid</sub> | **116** | 52 | 27 | 11 | 14 |
+| 969 | [Takuji Ebinuma](https://github.com/osqzss) <sub>&#64;osqzss</sub> | **115** | 66 | 3 | 0 | 2 |
+| 970 | [WakiyamaP](https://github.com/wakiyamap) <sub>&#64;wakiyamap</sub> | **115** | 39 | 36 | 11 | 21 |
+| 971 | [Hiromi Hishida](https://github.com/77web) <sub>&#64;77web</sub> | **113** | 83 | 16 | 2 | 0 |
+| 972 | [Paul O&#39;Leary McCann](https://github.com/polm) <sub>&#64;polm</sub> | **111** | 103 | 3 | 0 | 5 |
+| 973 | [Kite](https://github.com/ixkaito) <sub>&#64;ixkaito</sub> | **110** | 104 | 4 | 1 | 0 |
+| 974 | [Prem Sichanugrist](https://github.com/sikachu) <sub>&#64;sikachu</sub> | **110** | 93 | 11 | 1 | 0 |
+| 975 | [MATSUU Takuto](https://github.com/matsuu) <sub>&#64;matsuu</sub> | **110** | 82 | 20 | 0 | 1 |
+| 976 | [Tsuyoshi Hombashi](https://github.com/thombashi) <sub>&#64;thombashi</sub> | **110** | 78 | 17 | 15 | 0 |
+| 977 | [Ro](https://github.com/programandoconro) <sub>&#64;programandoconro</sub> | **109** | 93 | 14 | 0 | 1 |
+| 978 | [Hideaki Tai](https://github.com/hideakitai) <sub>&#64;hideakitai</sub> | **108** | 90 | 10 | 1 | 5 |
+| 979 | [odan](https://github.com/odanado) <sub>&#64;odanado</sub> | **108** | 76 | 13 | 10 | 6 |
+| 980 | [minaminao](https://github.com/minaminao) <sub>&#64;minaminao</sub> | **107** | 101 | 1 | 0 | 0 |
+| 981 | [Krishna Prasad Acharya](https://github.com/Krishnabot) <sub>&#64;Krishnabot</sub> | **106** | 87 | 12 | 1 | 5 |
+| 982 | [Shuhei Hiya](https://github.com/syuhei176) <sub>&#64;syuhei176</sub> | **105** | 97 | 0 | 0 | 0 |
+| 983 | [wtnabe](https://github.com/wtnabe) <sub>&#64;wtnabe</sub> | **105** | 88 | 15 | 0 | 0 |
+| 984 | [Takuya N](https://github.com/tnir) <sub>&#64;tnir</sub> | **104** | 22 | 55 | 11 | 11 |
+| 985 | [ayato-p](https://github.com/ayato-p) <sub>&#64;ayato-p</sub> | **103** | 83 | 17 | 0 | 0 |
+| 986 | [Wen Sun](https://github.com/xwjdsh) <sub>&#64;xwjdsh</sub> | **102** | 98 | 1 | 0 | 2 |
+| 987 | [Kitano-Kaneko, Naoki](https://github.com/puripuri2100) <sub>&#64;puripuri2100</sub> | **102** | 77 | 7 | 0 | 16 |
+| 988 | [xinqiyang](https://github.com/xinqiyang) <sub>&#64;xinqiyang</sub> | **102** | 0 | 0 | 0 | 1 |
+| 989 | [Ocat](https://github.com/Coordinate-Cat) <sub>&#64;Coordinate-Cat</sub> | **99** | 89 | 3 | 0 | 2 |
+| 990 | [youchan](https://github.com/youchan) <sub>&#64;youchan</sub> | **99** | 55 | 30 | 0 | 0 |
+| 991 | [Tomoya Amachi](https://github.com/tomoyamachi) <sub>&#64;tomoyamachi</sub> | **97** | 58 | 34 | 4 | 0 |
+| 992 | [Takuya Hashimoto](https://github.com/thash) <sub>&#64;thash</sub> | **96** | 80 | 9 | 0 | 1 |
+| 993 | [nopnop2002](https://github.com/nopnop2002) <sub>&#64;nopnop2002</sub> | **96** | 22 | 1 | 0 | 54 |
+| 994 | [Richard Ramsden](https://github.com/rramsden) <sub>&#64;rramsden</sub> | **95** | 82 | 9 | 0 | 2 |
+| 995 | [Yoshiyuki Koyanagi](https://github.com/moutend) <sub>&#64;moutend</sub> | **95** | 81 | 0 | 0 | 1 |
+| 996 | [Yesterday17](https://github.com/Yesterday17) <sub>&#64;Yesterday17</sub> | **95** | 62 | 5 | 2 | 23 |
+| 997 | [&#64;tkmru](https://github.com/tkmru) <sub>&#64;tkmru</sub> | **94** | 74 | 13 | 0 | 1 |
+| 998 | [Sho Nakatani](https://github.com/laysakura) <sub>&#64;laysakura</sub> | **94** | 66 | 15 | 13 | 0 |
+| 999 | [Yoko Harada](https://github.com/yokolet) <sub>&#64;yokolet</sub> | **92** | 87 | 4 | 0 | 0 |
+| 1000 | [Kodai Matsumoto](https://github.com/0918nobita) <sub>&#64;0918nobita</sub> | **91** | 86 | 1 | 0 | 0 |
 
 </details>
 
@@ -1873,7 +1873,7 @@
 | 🥉 | [Takeshi Watanabe](https://github.com/take-cheeze) <sub>&#64;take-cheeze</sub> | **9,870** | #10 |
 | 4 | [kuu(Fumiya Kume)](https://github.com/fumiya-kume) <sub>&#64;fumiya-kume</sub> | **9,054** | #9 |
 | 5 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **9,004** | #6 |
-| 6 | [Yusuke Hayashi](https://github.com/yhay81) <sub>&#64;yhay81</sub> | **8,888** | #18 |
+| 6 | [Yusuke Hayashi](https://github.com/yhay81) <sub>&#64;yhay81</sub> | **8,888** | #19 |
 | 7 | [CHIKAMATSU Naohiro](https://github.com/nao1215) <sub>&#64;nao1215</sub> | **6,732** | #11 |
 | 8 | [Yuji Ueki](https://github.com/unhappychoice) <sub>&#64;unhappychoice</sub> | **6,421** | #3 |
 | 9 | [Hiroshi Shinaoka](https://github.com/shinaoka) <sub>&#64;shinaoka</sub> | **6,237** | #13 |
@@ -1905,15 +1905,15 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [naari3](https://github.com/naari3) <sub>&#64;naari3</sub> | **9,482** | #38 |
-| 🥈 | [Avishai Kofun](https://github.com/hjosugi) <sub>&#64;hjosugi</sub> | **7,545** | #24 |
+| 🥈 | [Avishai Kofun](https://github.com/hjosugi) <sub>&#64;hjosugi</sub> | **7,545** | #25 |
 | 🥉 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **6,497** | #2 |
 | 4 | [Takeshi Takatsudo](https://github.com/Takazudo) <sub>&#64;Takazudo</sub> | **4,901** | #5 |
 | 5 | [Yuji Ueki](https://github.com/unhappychoice) <sub>&#64;unhappychoice</sub> | **4,748** | #3 |
 | 6 | [ubugeeei](https://github.com/ubugeeei) <sub>&#64;ubugeeei</sub> | **4,724** | #7 |
-| 7 | [furukawa kotaro](https://github.com/furukawa1020) <sub>&#64;furukawa1020</sub> | **4,644** | #17 |
+| 7 | [furukawa kotaro](https://github.com/furukawa1020) <sub>&#64;furukawa1020</sub> | **4,644** | #18 |
 | 8 | [USAMI Kenta](https://github.com/zonuexe) <sub>&#64;zonuexe</sub> | **4,066** | #8 |
 | 9 | [Hiroshi Shinaoka](https://github.com/shinaoka) <sub>&#64;shinaoka</sub> | **3,793** | #13 |
-| 10 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **3,678** | #21 |
+| 10 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **3,678** | #22 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,299 of 2,500 discovered developers (1,201 awaiting measurement).
+- **Measured:** 1,298 of 2,500 discovered developers (1,202 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 162 in round 1.

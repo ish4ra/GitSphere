@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/josevalim"><img src="https://avatars.githubusercontent.com/u/9582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josevalim"><b>José Valim</b></a><br><sub>&#64;josevalim</sub></td>
-<td align="right"><b>16,471</b></td>
+<td align="right"><b>16,472</b></td>
 <td align="right">37</td>
 <td><sub>Kraków, Poland</sub></td>
 </tr>
@@ -1459,7 +1459,7 @@
 | 801 | [Egemen Erin](https://github.com/EgemenErin) <sub>&#64;EgemenErin</sub> | **113** | 102 | <sub>Poland</sub> |
 | 802 | [Artur Czemiel](https://github.com/aexol) <sub>&#64;aexol</sub> | **113** | 74 | <sub>Białystok</sub> |
 | 803 | [Ihor Vorotnov](https://github.com/ihorvorotnov) <sub>&#64;ihorvorotnov</sub> | **113** | 48 | <sub>Kraków, Poland</sub> |
-| 804 | [Spicy Marinara](https://github.com/SpicyMarinara) <sub>&#64;SpicyMarinara</sub> | **113** | 11 | <sub>Poland</sub> |
+| 804 | [Spicy Marinara](https://github.com/SpicyMarinara) <sub>&#64;SpicyMarinara</sub> | **113** | 10 | <sub>Poland</sub> |
 | 805 | [Rex Dex](https://github.com/rexdex) <sub>&#64;rexdex</sub> | **113** | 7 | <sub>Warsaw, Poland</sub> |
 | 806 | [Konstantin Kl.](https://github.com/KonstantinKlepikov) <sub>&#64;KonstantinKlepikov</sub> | **112** | 807 | <sub>Poland</sub> |
 | 807 | [Lunyaaa~](https://github.com/griffi-gh) <sub>&#64;griffi-gh</sub> | **112** | 97 | <sub>Poland</sub> |
@@ -1467,29 +1467,29 @@
 | 809 | [MrKnow](https://github.com/mrknow) <sub>&#64;mrknow</sub> | **112** | 4 | <sub>Poland</sub> |
 | 810 | [Bernard Potocki](https://github.com/imanel) <sub>&#64;imanel</sub> | **111** | 99 | <sub>Warsaw, Poland</sub> |
 | 811 | [Pavel Gabriel](https://github.com/alovak) <sub>&#64;alovak</sub> | **111** | 80 | <sub>Poland</sub> |
-| 812 | [Michał Jażdżyk](https://github.com/michaljaz) <sub>&#64;michaljaz</sub> | **111** | 45 | <sub>Poland</sub> |
-| 813 | [KoMaR1911](https://github.com/KoMaR1911) <sub>&#64;KoMaR1911</sub> | **111** | 28 | <sub>Poland, Warsaw</sub> |
-| 814 | [Johni Algarbi](https://github.com/JohniAlgarbi99) <sub>&#64;JohniAlgarbi99</sub> | **111** | 26 | <sub>Poland</sub> |
-| 815 | [Klaudia Klubińska](https://github.com/klubinskak) <sub>&#64;klubinskak</sub> | **111** | 25 | <sub>Poland</sub> |
-| 816 | [Sinem Ercumert](https://github.com/sinemercumert) <sub>&#64;sinemercumert</sub> | **111** | 8 | <sub>Łódź, Poland</sub> |
-| 817 | [macbury](https://github.com/macbury) <sub>&#64;macbury</sub> | **110** | 367 | <sub>Poland</sub> |
-| 818 | [tranzystorekk](https://github.com/tranzystorekk) <sub>&#64;tranzystorekk</sub> | **110** | 190 | <sub>Poland</sub> |
-| 819 | [Maciej Sikorski](https://github.com/Sikora00) <sub>&#64;Sikora00</sub> | **110** | 69 | <sub>Warsaw</sub> |
-| 820 | [Jack&#39;lul](https://github.com/jacklul) <sub>&#64;jacklul</sub> | **110** | 61 | <sub>Katowice, Poland</sub> |
-| 821 | [Kacper Łukawski](https://github.com/kacperlukawski) <sub>&#64;kacperlukawski</sub> | **110** | 58 | <sub>Cracow, Poland</sub> |
-| 822 | [Bartłomiej Klocek](https://github.com/barthap) <sub>&#64;barthap</sub> | **110** | 56 | <sub>Kraków, Poland</sub> |
-| 823 | [Jakub Czekański](https://github.com/JaCzekanski) <sub>&#64;JaCzekanski</sub> | **110** | 51 | <sub>Poland</sub> |
-| 824 | [Michał Skowronek](https://github.com/coderitual) <sub>&#64;coderitual</sub> | **110** | 24 | <sub>Poland</sub> |
-| 825 | [vivirinter](https://github.com/Vivirinter) <sub>&#64;Vivirinter</sub> | **110** | 18 | <sub>Kraków, Poland</sub> |
-| 826 | [⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹](https://github.com/scxver) <sub>&#64;scxver</sub> | **110** | 1 | <sub>polska góra</sub> |
-| 827 | [Paweł Kaczor](https://github.com/pawelkaczor) <sub>&#64;pawelkaczor</sub> | **109** | 124 | <sub>Poland</sub> |
-| 828 | [Bartek Igielski](https://github.com/Igloczek) <sub>&#64;Igloczek</sub> | **109** | 108 | <sub>Bielsko-Biała, Poland</sub> |
-| 829 | [Rafał](https://github.com/RafalFilipek) <sub>&#64;RafalFilipek</sub> | **109** | 107 | <sub>Warsaw/Poland</sub> |
-| 830 | [OlgaChernytska](https://github.com/OlgaChernytska) <sub>&#64;OlgaChernytska</sub> | **109** | 19 | <sub>Poland</sub> |
-| 831 | [Dawid Dyrcz](https://github.com/dawiddyrcz) <sub>&#64;dawiddyrcz</sub> | **109** | 15 | <sub>Poland</sub> |
-| 832 | [Janek Nowak](https://github.com/lschmidtvtn) <sub>&#64;lschmidtvtn</sub> | **109** | 15 | <sub>Warsaw, Poland</sub> |
-| 833 | [Szymon Pilip](https://github.com/ErgenosSW) <sub>&#64;ErgenosSW</sub> | **109** | 14 | <sub>Warsaw, Poland</sub> |
-| 834 | [Gabriela Ochoa Dąderska](https://github.com/GabrielaOchoaDaderska) <sub>&#64;GabrielaOchoaDaderska</sub> | **109** | 10 | <sub>Poland</sub> |
+| 812 | [KoMaR1911](https://github.com/KoMaR1911) <sub>&#64;KoMaR1911</sub> | **111** | 28 | <sub>Poland, Warsaw</sub> |
+| 813 | [Johni Algarbi](https://github.com/JohniAlgarbi99) <sub>&#64;JohniAlgarbi99</sub> | **111** | 26 | <sub>Poland</sub> |
+| 814 | [Klaudia Klubińska](https://github.com/klubinskak) <sub>&#64;klubinskak</sub> | **111** | 25 | <sub>Poland</sub> |
+| 815 | [macbury](https://github.com/macbury) <sub>&#64;macbury</sub> | **110** | 367 | <sub>Poland</sub> |
+| 816 | [tranzystorekk](https://github.com/tranzystorekk) <sub>&#64;tranzystorekk</sub> | **110** | 190 | <sub>Poland</sub> |
+| 817 | [Maciej Sikorski](https://github.com/Sikora00) <sub>&#64;Sikora00</sub> | **110** | 69 | <sub>Warsaw</sub> |
+| 818 | [Jack&#39;lul](https://github.com/jacklul) <sub>&#64;jacklul</sub> | **110** | 61 | <sub>Katowice, Poland</sub> |
+| 819 | [Kacper Łukawski](https://github.com/kacperlukawski) <sub>&#64;kacperlukawski</sub> | **110** | 58 | <sub>Cracow, Poland</sub> |
+| 820 | [Bartłomiej Klocek](https://github.com/barthap) <sub>&#64;barthap</sub> | **110** | 57 | <sub>Kraków, Poland</sub> |
+| 821 | [Jakub Czekański](https://github.com/JaCzekanski) <sub>&#64;JaCzekanski</sub> | **110** | 51 | <sub>Poland</sub> |
+| 822 | [Michał Jażdżyk](https://github.com/michaljaz) <sub>&#64;michaljaz</sub> | **110** | 45 | <sub>Poland</sub> |
+| 823 | [Michał Skowronek](https://github.com/coderitual) <sub>&#64;coderitual</sub> | **110** | 24 | <sub>Poland</sub> |
+| 824 | [vivirinter](https://github.com/Vivirinter) <sub>&#64;Vivirinter</sub> | **110** | 18 | <sub>Kraków, Poland</sub> |
+| 825 | [Sinem Ercumert](https://github.com/sinemercumert) <sub>&#64;sinemercumert</sub> | **110** | 8 | <sub>Łódź, Poland</sub> |
+| 826 | [Paweł Kaczor](https://github.com/pawelkaczor) <sub>&#64;pawelkaczor</sub> | **109** | 124 | <sub>Poland</sub> |
+| 827 | [Bartek Igielski](https://github.com/Igloczek) <sub>&#64;Igloczek</sub> | **109** | 108 | <sub>Bielsko-Biała, Poland</sub> |
+| 828 | [Rafał](https://github.com/RafalFilipek) <sub>&#64;RafalFilipek</sub> | **109** | 107 | <sub>Warsaw/Poland</sub> |
+| 829 | [OlgaChernytska](https://github.com/OlgaChernytska) <sub>&#64;OlgaChernytska</sub> | **109** | 19 | <sub>Poland</sub> |
+| 830 | [Dawid Dyrcz](https://github.com/dawiddyrcz) <sub>&#64;dawiddyrcz</sub> | **109** | 15 | <sub>Poland</sub> |
+| 831 | [Janek Nowak](https://github.com/lschmidtvtn) <sub>&#64;lschmidtvtn</sub> | **109** | 15 | <sub>Warsaw, Poland</sub> |
+| 832 | [Szymon Pilip](https://github.com/ErgenosSW) <sub>&#64;ErgenosSW</sub> | **109** | 14 | <sub>Warsaw, Poland</sub> |
+| 833 | [Gabriela Ochoa Dąderska](https://github.com/GabrielaOchoaDaderska) <sub>&#64;GabrielaOchoaDaderska</sub> | **109** | 10 | <sub>Poland</sub> |
+| 834 | [⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹](https://github.com/scxver) <sub>&#64;scxver</sub> | **109** | 1 | <sub>polska góra</sub> |
 | 835 | [Slawomir Jaranowski](https://github.com/slawekjaranowski) <sub>&#64;slawekjaranowski</sub> | **108** | 161 | <sub>Poland, Poznań</sub> |
 | 836 | [Krzysztof Szumny](https://github.com/noisy) <sub>&#64;noisy</sub> | **108** | 156 | <sub>Wrocław/Oława</sub> |
 | 837 | [Michał J. Gajda](https://github.com/mgajda) <sub>&#64;mgajda</sub> | **108** | 145 | <sub>Warsaw</sub> |

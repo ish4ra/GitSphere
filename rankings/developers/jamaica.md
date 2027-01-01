@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/Khalspi"><img src="https://avatars.githubusercontent.com/u/10362284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khalspi"><b>Khalspi</b></a><br><sub>&#64;Khalspi</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td><sub>Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/dramalcolm"><img src="https://avatars.githubusercontent.com/u/5769109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dramalcolm"><b>Douglas A. Malcolm</b></a><br><sub>&#64;dramalcolm</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">230</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/adastra-react"><img src="https://avatars.githubusercontent.com/u/70965512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adastra-react"><b>Suneil England</b></a><br><sub>&#64;adastra-react</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">54</td>
 <td><sub>Montego Bay, Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/crypto-cmd"><img src="https://avatars.githubusercontent.com/u/54287503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crypto-cmd"><b>Orville Daley</b></a><br><sub>&#64;crypto-cmd</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">54</td>
 <td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Dadadon"><img src="https://avatars.githubusercontent.com/u/30298520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dadadon"><b>Davian Beroni</b></a><br><sub>&#64;Dadadon</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">54</td>
-<td><sub>Kingston, Jamaica</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,14 +732,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Matthew Patterson](https://github.com/Osvaldr) <sub>&#64;Osvaldr</sub> | **18** | 30 | <sub>Jamaica</sub> |
-| 102 | [Radcliffe Robinson](https://github.com/Steams) <sub>&#64;Steams</sub> | **18** | 24 | <sub>Jamaica</sub> |
-| 103 | [Rojay Simpson](https://github.com/harry-sm) <sub>&#64;harry-sm</sub> | **18** | 15 | <sub>Jamaica</sub> |
-| 104 | [Teino Boswell](https://github.com/Teino1978-Corp) <sub>&#64;Teino1978-Corp</sub> | **17** | 686 | <sub>Ocho Rios, Jamaica</sub> |
-| 105 | [Amar Campbell](https://github.com/Amarusinggithub) <sub>&#64;Amarusinggithub</sub> | **17** | 29 | <sub>Kingston,Jamaica</sub> |
-| 106 | [Kevin Hall](https://github.com/Kevin-Halll) <sub>&#64;Kevin-Halll</sub> | **17** | 25 | <sub>Jamaica</sub> |
-| 107 | [Kayon-Marie Douglas](https://github.com/Kayon-Marie) <sub>&#64;Kayon-Marie</sub> | **17** | 21 | <sub>Jamaica</sub> |
-| 108 | [Khalspi](https://github.com/Khalspi) <sub>&#64;Khalspi</sub> | **17** | 0 | <sub>Jamaica</sub> |
+| 101 | [Davian Beroni](https://github.com/Dadadon) <sub>&#64;Dadadon</sub> | **18** | 54 | <sub>Kingston, Jamaica</sub> |
+| 102 | [Matthew Patterson](https://github.com/Osvaldr) <sub>&#64;Osvaldr</sub> | **18** | 30 | <sub>Jamaica</sub> |
+| 103 | [Radcliffe Robinson](https://github.com/Steams) <sub>&#64;Steams</sub> | **18** | 24 | <sub>Jamaica</sub> |
+| 104 | [Rojay Simpson](https://github.com/harry-sm) <sub>&#64;harry-sm</sub> | **18** | 15 | <sub>Jamaica</sub> |
+| 105 | [Teino Boswell](https://github.com/Teino1978-Corp) <sub>&#64;Teino1978-Corp</sub> | **17** | 686 | <sub>Ocho Rios, Jamaica</sub> |
+| 106 | [Amar Campbell](https://github.com/Amarusinggithub) <sub>&#64;Amarusinggithub</sub> | **17** | 29 | <sub>Kingston,Jamaica</sub> |
+| 107 | [Kevin Hall](https://github.com/Kevin-Halll) <sub>&#64;Kevin-Halll</sub> | **17** | 25 | <sub>Jamaica</sub> |
+| 108 | [Kayon-Marie Douglas](https://github.com/Kayon-Marie) <sub>&#64;Kayon-Marie</sub> | **17** | 21 | <sub>Jamaica</sub> |
 | 109 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **16** | 51 | <sub>Jamaica</sub> |
 | 110 | [Keno C](https://github.com/dons20) <sub>&#64;dons20</sub> | **16** | 38 | <sub>Jamaica</sub> |
 | 111 | [Debra-Kaye](https://github.com/debrakayeelliott) <sub>&#64;debrakayeelliott</sub> | **16** | 4 | <sub>Jamaica, West Indies</sub> |
@@ -1673,7 +1673,7 @@
 | St. Catherine | 6 | ▎ | #281 <a href="https://github.com/Shane4368">&#64;Shane4368</a> |
 | Mandeville | 5 | ▏ | #175 <a href="https://github.com/darrylnoakes">&#64;darrylnoakes</a> |
 | Alps | 4 | ▏ | #6 <a href="https://github.com/profConradi">&#64;profConradi</a> |
-| Ocho Rios | 3 | ▏ | #104 <a href="https://github.com/Teino1978-Corp">&#64;Teino1978-Corp</a> |
+| Ocho Rios | 3 | ▏ | #105 <a href="https://github.com/Teino1978-Corp">&#64;Teino1978-Corp</a> |
 | Kinston | 3 | ▏ | #149 <a href="https://github.com/akinyele">&#64;akinyele</a> |
 | Mandeville Jamaica | 3 | ▏ | #169 <a href="https://github.com/Daniija">&#64;Daniija</a> |
 

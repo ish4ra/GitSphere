@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/rhoopr"><img src="https://avatars.githubusercontent.com/u/239364548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhoopr"><b>Rob Hooper</b></a><br><sub>&#64;rhoopr · 3 followers</sub></td>
-<td align="right"><b>1,871</b></td>
-<td align="right">583</td>
-<td align="right">806</td>
+<td align="right"><b>1,981</b></td>
+<td align="right">602</td>
+<td align="right">871</td>
 <td align="right">96</td>
-<td align="right">366</td>
+<td align="right">392</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1081,7 +1081,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,315** | #2 |
-| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **806** | #3 |
+| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **871** | #3 |
 | 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **410** | #4 |
 | 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **337** | #6 |
 | 5 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **223** | #11 |
@@ -1117,7 +1117,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,098** | #2 |
-| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **366** | #3 |
+| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **392** | #3 |
 | 🥉 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **73** | #12 |
 | 4 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **66** | #10 |
 | 5 | [Roberto Moller](https://github.com/papapitufo) <sub>&#64;papapitufo</sub> | **65** | #23 |

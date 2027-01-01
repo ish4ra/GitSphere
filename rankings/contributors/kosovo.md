@@ -521,21 +521,21 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/fgash1"><img src="https://avatars.githubusercontent.com/u/133712577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgash1"><b>Fatjon Gashi</b></a><br><sub>&#64;fgash1 · 5 followers</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">248</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/Leka74"><img src="https://avatars.githubusercontent.com/u/791494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leka74"><b>Lekë Dobruna</b></a><br><sub>&#64;Leka74 · 14 followers</sub></td>
 <td align="right"><b>251</b></td>
 <td align="right">215</td>
 <td align="right">25</td>
 <td align="right">0</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/fgash1"><img src="https://avatars.githubusercontent.com/u/133712577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fgash1"><b>Fatjon Gashi</b></a><br><sub>&#64;fgash1 · 5 followers</sub></td>
+<td align="right"><b>248</b></td>
+<td align="right">243</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">58</td>

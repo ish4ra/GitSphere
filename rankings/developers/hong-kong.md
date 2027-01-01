@@ -1032,10 +1032,10 @@
 | 390 | [KaKa](https://github.com/climba03003) <sub>&#64;climba03003</sub> | **114** | 38 | <sub>Hong Kong</sub> |
 | 391 | [Wei Huang](https://github.com/Aaronhuang-778) <sub>&#64;Aaronhuang-778</sub> | **114** | 28 | <sub>Hong Kong</sub> |
 | 392 | [Philip Paeps](https://github.com/ppaeps) <sub>&#64;ppaeps</sub> | **114** | 13 | <sub>Hong Kong</sub> |
-| 393 | [Eden Wang](https://github.com/DrEden33773) <sub>&#64;DrEden33773</sub> | **113** | 287 | <sub>Hong Kong</sub> |
-| 394 | [Bin Liang (梁 斌)](https://github.com/BinLiang-NLP) <sub>&#64;BinLiang-NLP</sub> | **113** | 192 | <sub>Hong Kong</sub> |
-| 395 | [Kaiziron](https://github.com/Kaiziron) <sub>&#64;Kaiziron</sub> | **113** | 47 | <sub>Hong Kong</sub> |
-| 396 | [Yazhou Xing](https://github.com/yzxing87) <sub>&#64;yzxing87</sub> | **113** | 10 | <sub>Hong Kong</sub> |
+| 393 | [Bin Liang (梁 斌)](https://github.com/BinLiang-NLP) <sub>&#64;BinLiang-NLP</sub> | **113** | 192 | <sub>Hong Kong</sub> |
+| 394 | [Kaiziron](https://github.com/Kaiziron) <sub>&#64;Kaiziron</sub> | **113** | 47 | <sub>Hong Kong</sub> |
+| 395 | [Yazhou Xing](https://github.com/yzxing87) <sub>&#64;yzxing87</sub> | **113** | 10 | <sub>Hong Kong</sub> |
+| 396 | [Eden Wang](https://github.com/DrEden33773) <sub>&#64;DrEden33773</sub> | **112** | 287 | <sub>Hong Kong</sub> |
 | 397 | [cYd1αtεr](https://github.com/Cydiater) <sub>&#64;Cydiater</sub> | **112** | 39 | <sub>Hong Kong</sub> |
 | 398 | [Kongduino](https://github.com/Kongduino) <sub>&#64;Kongduino</sub> | **111** | 251 | <sub>Hong Kong</sub> |
 | 399 | [Ma Chang](https://github.com/chang-github-00) <sub>&#64;chang-github-00</sub> | **111** | 52 | <sub>Hong Kong</sub> |
@@ -1046,10 +1046,10 @@
 | 404 | [Dr. Martin Choy](https://github.com/mtchoy) <sub>&#64;mtchoy</sub> | **111** | 11 | <sub>Hong Kong</sub> |
 | 405 | [Chao YIN (尹超)](https://github.com/PointCloudYC) <sub>&#64;PointCloudYC</sub> | **110** | 196 | <sub>Hong Kong</sub> |
 | 406 | [Zac Wellmer](https://github.com/zacwellmer) <sub>&#64;zacwellmer</sub> | **110** | 8 | <sub>Hong Kong</sub> |
-| 407 | [Wong Hoi Sing Edison](https://github.com/hswong3i) <sub>&#64;hswong3i</sub> | **109** | 49 | <sub>Hong Kong</sub> |
-| 408 | [Alexey Zhokhov](https://github.com/donbeave) <sub>&#64;donbeave</sub> | **109** | 26 | <sub>Hong Kong</sub> |
-| 409 | [Tuler](https://github.com/tulerfeng) <sub>&#64;tulerfeng</sub> | **109** | 13 | <sub>Hong Kong</sub> |
-| 410 | [WANG,JIANLIN](https://github.com/wjl110) <sub>&#64;wjl110</sub> | **108** | 179 | <sub>HongKong</sub> |
+| 407 | [WANG,JIANLIN](https://github.com/wjl110) <sub>&#64;wjl110</sub> | **109** | 179 | <sub>HongKong</sub> |
+| 408 | [Wong Hoi Sing Edison](https://github.com/hswong3i) <sub>&#64;hswong3i</sub> | **109** | 49 | <sub>Hong Kong</sub> |
+| 409 | [Alexey Zhokhov](https://github.com/donbeave) <sub>&#64;donbeave</sub> | **109** | 26 | <sub>Hong Kong</sub> |
+| 410 | [Tuler](https://github.com/tulerfeng) <sub>&#64;tulerfeng</sub> | **109** | 13 | <sub>Hong Kong</sub> |
 | 411 | [Lucky-Lance](https://github.com/Lucky-Lance) <sub>&#64;Lucky-Lance</sub> | **108** | 7 | <sub>Hong Kong SAR</sub> |
 | 412 | [ChenYCL](https://github.com/ChenYCL) <sub>&#64;ChenYCL</sub> | **107** | 164 | <sub>HongKong</sub> |
 | 413 | [Junming Wang](https://github.com/jmwang0117) <sub>&#64;jmwang0117</sub> | **107** | 96 | <sub>Hong Kong SAR</sub> |
@@ -1360,22 +1360,22 @@
 | 710 | [wangshaonan](https://github.com/wangshaonan) <sub>&#64;wangshaonan</sub> | **64** | 19 | <sub>Hong Kong</sub> |
 | 711 | [Raymond Lai](https://github.com/TranceLove) <sub>&#64;TranceLove</sub> | **64** | 17 | <sub>Hong Kong</sub> |
 | 712 | [Hou Lu](https://github.com/houlu369) <sub>&#64;houlu369</sub> | **64** | 15 | <sub>Hong Kong</sub> |
-| 713 | [Zhenjie Yang](https://github.com/jayyoung0802) <sub>&#64;jayyoung0802</sub> | **64** | 10 | <sub>Hong Kong</sub> |
-| 714 | [Chenguang Zheng](https://github.com/fake0fan) <sub>&#64;fake0fan</sub> | **64** | 6 | <sub>Hong Kong</sub> |
-| 715 | [Zonghao Feng](https://github.com/unisolate) <sub>&#64;unisolate</sub> | **64** | 2 | <sub>Hong Kong</sub> |
-| 716 | [Huayi Wang](https://github.com/why618188) <sub>&#64;why618188</sub> | **64** | 0 | <sub>Hong Kong</sub> |
-| 717 | [Utkarsh Goel](https://github.com/utkarsh867) <sub>&#64;utkarsh867</sub> | **63** | 77 | <sub>Hong Kong</sub> |
-| 718 | [Hs&#95;Yeah](https://github.com/Hs-Yeah) <sub>&#64;Hs-Yeah</sub> | **63** | 61 | <sub>Not in Hong Kong</sub> |
-| 719 | [Abdelrehim, Ahmed Yaser Farouk](https://github.com/AhmedYasser5) <sub>&#64;AhmedYasser5</sub> | **63** | 26 | <sub>Hong Kong</sub> |
-| 720 | [Ben Cheng](https://github.com/chpapa) <sub>&#64;chpapa</sub> | **63** | 25 | <sub>Hong Kong</sub> |
-| 721 | [Tarun Sudhams](https://github.com/sudhamstarun) <sub>&#64;sudhamstarun</sub> | **63** | 25 | <sub>Hong Kong</sub> |
-| 722 | [Mu Yuan (袁牧)](https://github.com/yuanmu97) <sub>&#64;yuanmu97</sub> | **63** | 19 | <sub>Hong Kong</sub> |
-| 723 | [liyongqi](https://github.com/liyongqi67) <sub>&#64;liyongqi67</sub> | **63** | 15 | <sub>Hong Kong</sub> |
-| 724 | [Pythonix Huang](https://github.com/HrsPythonix) <sub>&#64;HrsPythonix</sub> | **63** | 14 | <sub>Hong Kong</sub> |
-| 725 | [Hirsun Han (Jiaming)](https://github.com/guomaimang) <sub>&#64;guomaimang</sub> | **63** | 13 | <sub>Hong Kong SAR</sub> |
-| 726 | [朱 Eddie](https://github.com/eddiechu) <sub>&#64;eddiechu</sub> | **63** | 12 | <sub>Hong Kong</sub> |
-| 727 | [Vector](https://github.com/vectorisvector) <sub>&#64;vectorisvector</sub> | **63** | 12 | <sub>Hong Kong</sub> |
-| 728 | [Javis](https://github.com/Javis603) <sub>&#64;Javis603</sub> | **63** | 11 | <sub>Hong Kong</sub> |
+| 713 | [Javis](https://github.com/Javis603) <sub>&#64;Javis603</sub> | **64** | 11 | <sub>Hong Kong</sub> |
+| 714 | [Zhenjie Yang](https://github.com/jayyoung0802) <sub>&#64;jayyoung0802</sub> | **64** | 10 | <sub>Hong Kong</sub> |
+| 715 | [Chenguang Zheng](https://github.com/fake0fan) <sub>&#64;fake0fan</sub> | **64** | 6 | <sub>Hong Kong</sub> |
+| 716 | [Zonghao Feng](https://github.com/unisolate) <sub>&#64;unisolate</sub> | **64** | 2 | <sub>Hong Kong</sub> |
+| 717 | [Huayi Wang](https://github.com/why618188) <sub>&#64;why618188</sub> | **64** | 0 | <sub>Hong Kong</sub> |
+| 718 | [Utkarsh Goel](https://github.com/utkarsh867) <sub>&#64;utkarsh867</sub> | **63** | 77 | <sub>Hong Kong</sub> |
+| 719 | [Hs&#95;Yeah](https://github.com/Hs-Yeah) <sub>&#64;Hs-Yeah</sub> | **63** | 61 | <sub>Not in Hong Kong</sub> |
+| 720 | [Abdelrehim, Ahmed Yaser Farouk](https://github.com/AhmedYasser5) <sub>&#64;AhmedYasser5</sub> | **63** | 26 | <sub>Hong Kong</sub> |
+| 721 | [Ben Cheng](https://github.com/chpapa) <sub>&#64;chpapa</sub> | **63** | 25 | <sub>Hong Kong</sub> |
+| 722 | [Tarun Sudhams](https://github.com/sudhamstarun) <sub>&#64;sudhamstarun</sub> | **63** | 25 | <sub>Hong Kong</sub> |
+| 723 | [Mu Yuan (袁牧)](https://github.com/yuanmu97) <sub>&#64;yuanmu97</sub> | **63** | 19 | <sub>Hong Kong</sub> |
+| 724 | [liyongqi](https://github.com/liyongqi67) <sub>&#64;liyongqi67</sub> | **63** | 15 | <sub>Hong Kong</sub> |
+| 725 | [Pythonix Huang](https://github.com/HrsPythonix) <sub>&#64;HrsPythonix</sub> | **63** | 14 | <sub>Hong Kong</sub> |
+| 726 | [Hirsun Han (Jiaming)](https://github.com/guomaimang) <sub>&#64;guomaimang</sub> | **63** | 13 | <sub>Hong Kong SAR</sub> |
+| 727 | [朱 Eddie](https://github.com/eddiechu) <sub>&#64;eddiechu</sub> | **63** | 12 | <sub>Hong Kong</sub> |
+| 728 | [Vector](https://github.com/vectorisvector) <sub>&#64;vectorisvector</sub> | **63** | 12 | <sub>Hong Kong</sub> |
 | 729 | [Alvin Xue](https://github.com/VinaLx) <sub>&#64;VinaLx</sub> | **63** | 9 | <sub>Hong Kong</sub> |
 | 730 | [Heartsome](https://github.com/heartsome) <sub>&#64;heartsome</sub> | **63** | 0 | <sub>Hongkong</sub> |
 | 731 | [VansonLeung](https://github.com/VansonLeung) <sub>&#64;VansonLeung</sub> | **62** | 280 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

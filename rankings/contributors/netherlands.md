@@ -152,21 +152,21 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/martijn00"><img src="https://avatars.githubusercontent.com/u/6221156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martijn00"><b>Martijn van Dijk</b></a><br><sub>&#64;martijn00 · 814 followers</sub></td>
+<td align="right"><b>12,640</b></td>
+<td align="right">10,216</td>
+<td align="right">1,811</td>
+<td align="right">0</td>
+<td align="right">569</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/rajbos"><img src="https://avatars.githubusercontent.com/u/6085745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rajbos"><b>Rob Bos</b></a><br><sub>&#64;rajbos · 191 followers</sub></td>
 <td align="right"><b>12,584</b></td>
 <td align="right">8,376</td>
 <td align="right">2,969</td>
 <td align="right">561</td>
 <td align="right">654</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/martijn00"><img src="https://avatars.githubusercontent.com/u/6221156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martijn00"><b>Martijn van Dijk</b></a><br><sub>&#64;martijn00 · 814 followers</sub></td>
-<td align="right"><b>12,116</b></td>
-<td align="right">9,823</td>
-<td align="right">1,693</td>
-<td align="right">0</td>
-<td align="right">556</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -737,21 +737,21 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/joaoh82"><img src="https://avatars.githubusercontent.com/u/208517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaoh82"><b>Josh Machado Silva</b></a><br><sub>&#64;joaoh82 · 136 followers</sub></td>
+<td align="right"><b>4,210</b></td>
+<td align="right">2,580</td>
+<td align="right">1,236</td>
+<td align="right">352</td>
+<td align="right">16</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/olavloite"><img src="https://avatars.githubusercontent.com/u/1196707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olavloite"><b>Knut Olav Løite</b></a><br><sub>&#64;olavloite · 42 followers</sub></td>
 <td align="right"><b>4,130</b></td>
 <td align="right">1,089</td>
 <td align="right">962</td>
 <td align="right">1,993</td>
 <td align="right">78</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/joaoh82"><img src="https://avatars.githubusercontent.com/u/208517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaoh82"><b>Josh Machado Silva</b></a><br><sub>&#64;joaoh82 · 136 followers</sub></td>
-<td align="right"><b>4,092</b></td>
-<td align="right">2,514</td>
-<td align="right">1,194</td>
-<td align="right">342</td>
-<td align="right">16</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1402,9 +1402,9 @@
 | 550 | [Bert Hajee](https://github.com/hajee) <sub>&#64;hajee</sub> | **461** | 440 | 12 | 0 | 8 |
 | 551 | [Geert Roumen](https://github.com/lemio) <sub>&#64;lemio</sub> | **461** | 355 | 24 | 3 | 48 |
 | 552 | [Peter Jaap Blaakmeer](https://github.com/peterjaap) <sub>&#64;peterjaap</sub> | **460** | 332 | 71 | 26 | 24 |
-| 553 | [IJsbrand van de Lindt](https://github.com/ijvadeli) <sub>&#64;ijvadeli</sub> | **458** | 366 | 42 | 1 | 1 |
-| 554 | [Raphael Kubo da Costa](https://github.com/rakuco) <sub>&#64;rakuco</sub> | **458** | 118 | 249 | 91 | 0 |
-| 555 | [Alejandro Serrano](https://github.com/serras) <sub>&#64;serras</sub> | **457** | 308 | 66 | 63 | 10 |
+| 553 | [Alejandro Serrano](https://github.com/serras) <sub>&#64;serras</sub> | **459** | 310 | 66 | 63 | 10 |
+| 554 | [IJsbrand van de Lindt](https://github.com/ijvadeli) <sub>&#64;ijvadeli</sub> | **458** | 366 | 42 | 1 | 1 |
+| 555 | [Raphael Kubo da Costa](https://github.com/rakuco) <sub>&#64;rakuco</sub> | **458** | 118 | 249 | 91 | 0 |
 | 556 | [Richard Lindhout](https://github.com/RichardLindhout) <sub>&#64;RichardLindhout</sub> | **455** | 318 | 118 | 4 | 7 |
 | 557 | [Walter Huf](https://github.com/hufman) <sub>&#64;hufman</sub> | **454** | 91 | 6 | 4 | 347 |
 | 558 | [Ties de Kock](https://github.com/ties) <sub>&#64;ties</sub> | **452** | 316 | 104 | 13 | 9 |
@@ -1590,15 +1590,15 @@
 | 738 | [LN Liberda](https://github.com/selfisekai) <sub>&#64;selfisekai</sub> | **252** | 200 | 25 | 1 | 14 |
 | 739 | [Alexander Varwijk](https://github.com/Kingdutch) <sub>&#64;Kingdutch</sub> | **252** | 192 | 47 | 4 | 7 |
 | 740 | [Smelov Vladimir](https://github.com/vsmelov) <sub>&#64;vsmelov</sub> | **251** | 229 | 0 | 0 | 0 |
-| 741 | [Florian Beijers](https://github.com/zersiax) <sub>&#64;zersiax</sub> | **250** | 202 | 14 | 0 | 14 |
-| 742 | [Cees Timmerman](https://github.com/CTimmerman) <sub>&#64;CTimmerman</sub> | **247** | 203 | 3 | 2 | 19 |
-| 743 | [Dave Bitter](https://github.com/DaveBitter) <sub>&#64;DaveBitter</sub> | **246** | 206 | 11 | 24 | 0 |
-| 744 | [Johan](https://github.com/Jopie64) <sub>&#64;Jopie64</sub> | **245** | 134 | 75 | 5 | 15 |
-| 745 | [Roy Cornelissen](https://github.com/roycornelissen) <sub>&#64;roycornelissen</sub> | **244** | 206 | 5 | 3 | 25 |
-| 746 | [Wellington Avelino dos Santos](https://github.com/wellavelino) <sub>&#64;wellavelino</sub> | **242** | 152 | 56 | 1 | 26 |
-| 747 | [Harm Aarts](https://github.com/haarts) <sub>&#64;haarts</sub> | **241** | 223 | 1 | 0 | 9 |
-| 748 | [Ryan de Jonge](https://github.com/Naamloos) <sub>&#64;Naamloos</sub> | **241** | 200 | 9 | 10 | 9 |
-| 749 | [Simon de Haan](https://github.com/smn) <sub>&#64;smn</sub> | **241** | 126 | 52 | 56 | 4 |
+| 741 | [Simon de Haan](https://github.com/smn) <sub>&#64;smn</sub> | **251** | 130 | 57 | 57 | 4 |
+| 742 | [Florian Beijers](https://github.com/zersiax) <sub>&#64;zersiax</sub> | **250** | 202 | 14 | 0 | 14 |
+| 743 | [Cees Timmerman](https://github.com/CTimmerman) <sub>&#64;CTimmerman</sub> | **247** | 203 | 3 | 2 | 19 |
+| 744 | [Dave Bitter](https://github.com/DaveBitter) <sub>&#64;DaveBitter</sub> | **246** | 206 | 11 | 24 | 0 |
+| 745 | [Johan](https://github.com/Jopie64) <sub>&#64;Jopie64</sub> | **245** | 134 | 75 | 5 | 15 |
+| 746 | [Roy Cornelissen](https://github.com/roycornelissen) <sub>&#64;roycornelissen</sub> | **244** | 206 | 5 | 3 | 25 |
+| 747 | [Wellington Avelino dos Santos](https://github.com/wellavelino) <sub>&#64;wellavelino</sub> | **242** | 152 | 56 | 1 | 26 |
+| 748 | [Harm Aarts](https://github.com/haarts) <sub>&#64;haarts</sub> | **241** | 223 | 1 | 0 | 9 |
+| 749 | [Ryan de Jonge](https://github.com/Naamloos) <sub>&#64;Naamloos</sub> | **241** | 200 | 9 | 10 | 9 |
 | 750 | [Eugene Levenetc](https://github.com/elevenetc) <sub>&#64;elevenetc</sub> | **240** | 226 | 9 | 0 | 1 |
 
 </details>
@@ -1627,7 +1627,7 @@
 | 767 | [Sander van de Velde](https://github.com/sandervandevelde) <sub>&#64;sandervandevelde</sub> | **225** | 186 | 3 | 0 | 7 |
 | 768 | [Shaho Toofani](https://github.com/shaho) <sub>&#64;shaho</sub> | **225** | 177 | 27 | 0 | 3 |
 | 769 | [Shing Lyu](https://github.com/shinglyu) <sub>&#64;shinglyu</sub> | **224** | 181 | 3 | 5 | 28 |
-| 770 | [Joost van Dijk](https://github.com/joostd) <sub>&#64;joostd</sub> | **222** | 181 | 8 | 4 | 2 |
+| 770 | [Joost van Dijk](https://github.com/joostd) <sub>&#64;joostd</sub> | **223** | 181 | 8 | 4 | 2 |
 | 771 | [Noeri Huisman](https://github.com/mrxz) <sub>&#64;mrxz</sub> | **221** | 103 | 70 | 39 | 4 |
 | 772 | [Hamzeen. H.](https://github.com/hamzeen) <sub>&#64;hamzeen</sub> | **220** | 214 | 0 | 0 | 0 |
 | 773 | [Albert Tanure](https://github.com/tanure) <sub>&#64;tanure</sub> | **220** | 166 | 27 | 5 | 9 |
@@ -1893,7 +1893,7 @@
 | 5 | [Sean Molenaar](https://github.com/SMillerDev) <sub>&#64;SMillerDev</sub> | **3,815** | #60 |
 | 6 | [Dirkjan Ochtman](https://github.com/djc) <sub>&#64;djc</sub> | **3,423** | #41 |
 | 7 | [Sebastiaan van Stijn](https://github.com/thaJeztah) <sub>&#64;thaJeztah</sub> | **2,824** | #23 |
-| 8 | [Knut Olav Løite](https://github.com/olavloite) <sub>&#64;olavloite</sub> | **1,993** | #80 |
+| 8 | [Knut Olav Løite](https://github.com/olavloite) <sub>&#64;olavloite</sub> | **1,993** | #81 |
 | 9 | [Fokko Driesprong](https://github.com/Fokko) <sub>&#64;Fokko</sub> | **1,680** | #182 |
 | 10 | [Gideon](https://github.com/GideonBear) <sub>&#64;GideonBear</sub> | **1,617** | #98 |
 

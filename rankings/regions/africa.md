@@ -10,7 +10,7 @@
 
 <sub><b>🌍 Africa</b> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./africa.md#-top-repositories-in-africa">⭐<br><sub>Repositories</sub><br><sub>5,894 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-developers-in-africa">👥<br><sub>Developers</sub><br><sub>40,972 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-contributors-in-africa">🔥<br><sub>Contributors</sub><br><sub>33,072 ranked · 59 countries</sub></a> |
+| <a href="./africa.md#-top-repositories-in-africa">⭐<br><sub>Repositories</sub><br><sub>5,894 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-developers-in-africa">👥<br><sub>Developers</sub><br><sub>40,972 ranked · 59 countries</sub></a> | <a href="./africa.md#-top-contributors-in-africa">🔥<br><sub>Contributors</sub><br><sub>33,073 ranked · 59 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -113,7 +113,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇨🇫 <a href="../central-african-republic.md">Central African Republic</a> | 🟢 <a href="../central-african-republic.md">100</a> | 1.5k | 🟢 <a href="../developers/central-african-republic.md">34</a> | 🟢 <a href="../contributors/central-african-republic.md">13</a> |
 | 🇹🇩 <a href="../chad.md">Chad</a> | 🟡 <a href="../chad.md">100</a> | 1.4k | 🟢 <a href="../developers/chad.md">337</a> | 🟢 <a href="../contributors/chad.md">152</a> |
 | 🇬🇶 <a href="../equatorial-guinea.md">Equatorial Guinea</a> | 🟢 <a href="../equatorial-guinea.md">100</a> | 674 | 🟢 <a href="../developers/equatorial-guinea.md">88</a> | 🟢 <a href="../contributors/equatorial-guinea.md">42</a> |
-| 🇬🇦 <a href="../gabon.md">Gabon</a> | 🟡 <a href="../gabon.md">100</a> | 295 | 🟢 <a href="../developers/gabon.md">385</a> | 🟡 <a href="../contributors/gabon.md">172</a> |
+| 🇬🇦 <a href="../gabon.md">Gabon</a> | 🟡 <a href="../gabon.md">100</a> | 295 | 🟢 <a href="../developers/gabon.md">385</a> | 🟡 <a href="../contributors/gabon.md">173</a> |
 | 🇸🇹 <a href="../sao-tome-principe.md">São Tomé &amp; Príncipe</a> | 🟢 <a href="../sao-tome-principe.md">100</a> | 66 | 🟢 <a href="../developers/sao-tome-principe.md">22</a> | 🟢 <a href="../contributors/sao-tome-principe.md">7</a> |
 
 ### Eastern Africa
@@ -126,7 +126,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇺🇬 <a href="../uganda.md">Uganda</a> | 🟡 <a href="../uganda.md">100</a> | 12k | 🟡 <a href="../developers/uganda.md">1,000</a> | 🟡 <a href="../contributors/uganda.md">1,000</a> |
 | 🇸🇸 <a href="../south-sudan.md">South Sudan</a> | 🟡 <a href="../south-sudan.md">100</a> | 11k | 🟢 <a href="../developers/south-sudan.md">397</a> | 🟡 <a href="../contributors/south-sudan.md">173</a> |
 | 🇲🇺 <a href="../mauritius.md">Mauritius</a> | 🟡 <a href="../mauritius.md">100</a> | 10k | 🟢 <a href="../developers/mauritius.md">1,000</a> | 🟢 <a href="../contributors/mauritius.md">640</a> |
-| 🇲🇬 <a href="../madagascar.md">Madagascar</a> | 🟡 <a href="../madagascar.md">100</a> | 8.7k | 🟡 <a href="../developers/madagascar.md">1,000</a> | 🟡 <a href="../contributors/madagascar.md">1,000</a> |
+| 🇲🇬 <a href="../madagascar.md">Madagascar</a> | 🟡 <a href="../madagascar.md">100</a> | 8.7k | 🟢 <a href="../developers/madagascar.md">1,000</a> | 🟡 <a href="../contributors/madagascar.md">1,000</a> |
 | 🇿🇲 <a href="../zambia.md">Zambia</a> | 🟡 <a href="../zambia.md">100</a> | 7.7k | 🟢 <a href="../developers/zambia.md">1,000</a> | 🟡 <a href="../contributors/zambia.md">1,000</a> |
 | 🇿🇼 <a href="../zimbabwe.md">Zimbabwe</a> | 🟡 <a href="../zimbabwe.md">100</a> | 7.5k | 🟢 <a href="../developers/zimbabwe.md">1,000</a> | 🟡 <a href="../contributors/zimbabwe.md">1,000</a> |
 | 🇷🇼 <a href="../rwanda.md">Rwanda</a> | 🟡 <a href="../rwanda.md">100</a> | 6.2k | 🟢 <a href="../developers/rwanda.md">1,000</a> | 🟡 <a href="../contributors/rwanda.md">1,000</a> |

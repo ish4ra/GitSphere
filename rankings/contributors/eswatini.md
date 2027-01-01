@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/MneTheDev"><img src="https://avatars.githubusercontent.com/u/222260487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MneTheDev"><b>Mnelisi Simelane</b></a><br><sub>&#64;MneTheDev · 1 followers</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">356</td>
+<td align="right"><b>380</b></td>
+<td align="right">370</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>

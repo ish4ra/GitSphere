@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/faust93"><img src="https://avatars.githubusercontent.com/u/4245918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faust93"><b>Vlad</b></a><br><sub>&#64;faust93</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">75</td>
-<td><sub>Eesti</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/itsbalamurali"><img src="https://avatars.githubusercontent.com/u/1926303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsbalamurali"><b>Balamurali Pandranki</b></a><br><sub>&#64;itsbalamurali</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">239</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Gizmotronn"><img src="https://avatars.githubusercontent.com/u/31812229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gizmotronn"><b>Liam Martin</b></a><br><sub>&#64;Gizmotronn</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">130</td>
 <td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/faust93"><img src="https://avatars.githubusercontent.com/u/4245918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faust93"><b>Vlad</b></a><br><sub>&#64;faust93</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">75</td>
+<td><sub>Eesti</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

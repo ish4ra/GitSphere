@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/puffnfresh"><img src="https://avatars.githubusercontent.com/u/37715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puffnfresh"><b>Brian McKenna</b></a><br><sub>&#64;puffnfresh</sub></td>
-<td align="right"><b>1,292</b></td>
+<td align="right"><b>1,293</b></td>
 <td align="right">342</td>
 <td><sub>Tasmania, Australia</sub></td>
 </tr>

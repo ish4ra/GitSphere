@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;59k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -634,30 +634,30 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">1</td>
 <td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/Spiderlov3rr"><img src="https://avatars.githubusercontent.com/u/176604285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spiderlov3rr"><b>×◁~ ゞSpidey-Boiゞ ~▷×</b></a><br><sub>&#64;Spiderlov3rr</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>110</b></td>
 <td align="right">2</td>
 <td><sub>The Cat island!!</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">1</td>
-<td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/victor-shepardson"><img src="https://avatars.githubusercontent.com/u/4522484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor-shepardson"><b>Victor Shepardson</b></a><br><sub>&#64;victor-shepardson</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">61</td>
 <td><sub>Reykjavík, Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">1</td>
+<td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1689,10 +1689,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,265 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 107 of 107 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 2,264 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

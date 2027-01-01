@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/laanwj"><img src="https://avatars.githubusercontent.com/u/126646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laanwj"><b>Mara van der Laan</b></a><br><sub>&#64;laanwj</sub></td>
-<td align="right"><b>4,814</b></td>
+<td align="right"><b>4,815</b></td>
 <td align="right">117</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -765,9 +765,9 @@
 | 131 | [Divy](https://github.com/littledivy) <sub>&#64;littledivy</sub> | **790** | 401 | <sub>Netherlands</sub> |
 | 132 | [Shawn McCool](https://github.com/ShawnMcCool) <sub>&#64;ShawnMcCool</sub> | **786** | 85 | <sub>Utrecht, Netherlands</sub> |
 | 133 | [Maarten Breddels](https://github.com/maartenbreddels) <sub>&#64;maartenbreddels</sub> | **784** | 194 | <sub>the Netherlands</sub> |
-| 134 | [Bouke van der Bijl](https://github.com/bouk) <sub>&#64;bouk</sub> | **779** | 332 | <sub>Netherlands</sub> |
+| 134 | [Bouke van der Bijl](https://github.com/bouk) <sub>&#64;bouk</sub> | **780** | 332 | <sub>Netherlands</sub> |
 | 135 | [Kevin van Zonneveld](https://github.com/kvz) <sub>&#64;kvz</sub> | **779** | 73 | <sub>Amsterdam, The Netherlands</sub> |
-| 136 | [Exeldro](https://github.com/exeldro) <sub>&#64;exeldro</sub> | **777** | 59 | <sub>Netherlands</sub> |
+| 136 | [Exeldro](https://github.com/exeldro) <sub>&#64;exeldro</sub> | **778** | 59 | <sub>Netherlands</sub> |
 | 137 | [Sven Slootweg](https://github.com/joepie91) <sub>&#64;joepie91</sub> | **774** | 229 | <sub>Netherlands</sub> |
 | 138 | [Deepu K Sasidharan](https://github.com/deepu105) <sub>&#64;deepu105</sub> | **757** | 180 | <sub>Netherlands</sub> |
 | 139 | [Robbert van der Helm](https://github.com/robbert-vdh) <sub>&#64;robbert-vdh</sub> | **752** | 77 | <sub>Utrecht, the Netherlands</sub> |

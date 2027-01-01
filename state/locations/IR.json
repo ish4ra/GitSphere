@@ -6,9 +6,9 @@
 "terms": {"count":159,"fingerprint":"159:3afc33bb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Iran","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T13:31:06Z","2019-09-18T16:53:52Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:05Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:10.742Z","stats":{"splits":58,"leaves":56,"pages":506}},
+"active": {"term":"Iran","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T13:31:06Z","2019-09-18T16:53:52Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:05Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:10.742Z","stats":{"splits":58,"leaves":56,"pages":512}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":564,"pages":506,"accounts":23647},
+"stats": {"requests":570,"pages":512,"accounts":23947},
 "updatedAt": "2026-11-23T03:02:10.742Z"
 }

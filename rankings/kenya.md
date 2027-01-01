@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/alanorth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alanorth/hugo-theme-bootstrap4-blog"><b>alanorth/hugo-theme-bootstrap4-blog</b></a><br><sub>A blogging-centric Bootstrap v4 theme for the Hugo static site generator.</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">124</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/age-calculator"><b>JohnMwendwa/age-calculator</b></a><br><sub>This is an age calculator app that calculates your age in years, months and days from your birth date</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">90</td>

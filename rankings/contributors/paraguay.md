@@ -960,15 +960,15 @@
 | 124 | [Elías Álvarez](https://github.com/simplementeUnPorito) <sub>&#64;simplementeUnPorito</sub> | **275** | 250 | 2 | 0 | 5 |
 | 125 | [Sebastian Zehner](https://github.com/sebastianzehner) <sub>&#64;sebastianzehner</sub> | **273** | 263 | 1 | 0 | 5 |
 | 126 | [Kevin Corv](https://github.com/Kevincorv) <sub>&#64;Kevincorv</sub> | **272** | 263 | 0 | 0 | 0 |
-| 127 | [Iván Ortiz](https://github.com/ortiz-ivan) <sub>&#64;ortiz-ivan</sub> | **272** | 256 | 1 | 0 | 2 |
-| 128 | [Marcelo Acevedo](https://github.com/marcelodevelop) <sub>&#64;marcelodevelop</sub> | **271** | 196 | 73 | 0 | 0 |
-| 129 | [Alejandro Lafourcade Despaigne](https://github.com/alafourcadev) <sub>&#64;alafourcadev</sub> | **270** | 262 | 3 | 0 | 0 |
-| 130 | [tito](https://github.com/Zamphiropolos) <sub>&#64;Zamphiropolos</sub> | **266** | 265 | 0 | 0 | 0 |
-| 131 | [waytooeasy](https://github.com/waytooeasy) <sub>&#64;waytooeasy</sub> | **266** | 126 | 102 | 0 | 36 |
-| 132 | [Alexis Nahuel Idoyaga Guerrero](https://github.com/alexisNahu) <sub>&#64;alexisNahu</sub> | **265** | 252 | 0 | 0 | 0 |
-| 133 | [Nicolás Vargas](https://github.com/nicolasvargaszz) <sub>&#64;nicolasvargaszz</sub> | **264** | 246 | 10 | 0 | 0 |
-| 134 | [Gustavo Ariel Gamarra Rojas](https://github.com/GustavoGamarra95) <sub>&#64;GustavoGamarra95</sub> | **264** | 242 | 10 | 0 | 2 |
-| 135 | [Dario Avalos Reckziegel](https://github.com/DariusK1ngg) <sub>&#64;DariusK1ngg</sub> | **264** | 234 | 24 | 0 | 1 |
+| 127 | [Marcelo Acevedo](https://github.com/marcelodevelop) <sub>&#64;marcelodevelop</sub> | **271** | 196 | 73 | 0 | 0 |
+| 128 | [Alejandro Lafourcade Despaigne](https://github.com/alafourcadev) <sub>&#64;alafourcadev</sub> | **270** | 262 | 3 | 0 | 0 |
+| 129 | [tito](https://github.com/Zamphiropolos) <sub>&#64;Zamphiropolos</sub> | **266** | 265 | 0 | 0 | 0 |
+| 130 | [waytooeasy](https://github.com/waytooeasy) <sub>&#64;waytooeasy</sub> | **266** | 126 | 102 | 0 | 36 |
+| 131 | [Alexis Nahuel Idoyaga Guerrero](https://github.com/alexisNahu) <sub>&#64;alexisNahu</sub> | **265** | 252 | 0 | 0 | 0 |
+| 132 | [Nicolás Vargas](https://github.com/nicolasvargaszz) <sub>&#64;nicolasvargaszz</sub> | **264** | 246 | 10 | 0 | 0 |
+| 133 | [Gustavo Ariel Gamarra Rojas](https://github.com/GustavoGamarra95) <sub>&#64;GustavoGamarra95</sub> | **264** | 242 | 10 | 0 | 2 |
+| 134 | [Dario Avalos Reckziegel](https://github.com/DariusK1ngg) <sub>&#64;DariusK1ngg</sub> | **264** | 234 | 24 | 0 | 1 |
+| 135 | [Iván Ortiz](https://github.com/ortiz-ivan) <sub>&#64;ortiz-ivan</sub> | **262** | 247 | 1 | 0 | 2 |
 | 136 | [Carlos Benitez](https://github.com/carlobeni) <sub>&#64;carlobeni</sub> | **262** | 243 | 0 | 0 | 0 |
 | 137 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **262** | 209 | 1 | 0 | 0 |
 | 138 | [Waldo Panozo (waldex)](https://github.com/waldopanozo) <sub>&#64;waldopanozo</sub> | **260** | 219 | 23 | 0 | 2 |

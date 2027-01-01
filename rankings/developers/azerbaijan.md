@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/ibyatovadinara"><img src="https://avatars.githubusercontent.com/u/110693844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibyatovadinara"><b>di&#95;ibyatova</b></a><br><sub>&#64;ibyatovadinara</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">2</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -939,17 +939,17 @@
 | 297 | [Vuqar](https://github.com/Vuqar111) <sub>&#64;Vuqar111</sub> | **40** | 60 | <sub>Azerbaijan, Baku</sub> |
 | 298 | [Anar Mammadli](https://github.com/Adron55) <sub>&#64;Adron55</sub> | **40** | 31 | <sub>Azerbaijan</sub> |
 | 299 | [Rufat Aliyev](https://github.com/rufatalv) <sub>&#64;rufatalv</sub> | **40** | 24 | <sub>Baku, Azerbaijan</sub> |
-| 300 | [Səyyar Heydərov](https://github.com/seyyar95) <sub>&#64;seyyar95</sub> | **40** | 24 | <sub>Azerbaijan</sub> |
-| 301 | [ExeFix ✅](https://github.com/Exe-Fix) <sub>&#64;Exe-Fix</sub> | **40** | 22 | <sub>Azerbaijan</sub> |
-| 302 | [Rasim Mammadov](https://github.com/rasimatics) <sub>&#64;rasimatics</sub> | **40** | 17 | <sub>Azerbaijan</sub> |
-| 303 | [Ali Ramazanov](https://github.com/aliramazanov) <sub>&#64;aliramazanov</sub> | **40** | 10 | <sub>Baku, Azerbaijan</sub> |
-| 304 | [Murad](https://github.com/muradheydarov) <sub>&#64;muradheydarov</sub> | **39** | 142 | <sub>Azerbaijan, Baku</sub> |
-| 305 | [Hasan Musayev](https://github.com/hsmyv) <sub>&#64;hsmyv</sub> | **39** | 103 | <sub>Azerbaijan</sub> |
-| 306 | [Intigam Guluzade](https://github.com/intiqamquluzada) <sub>&#64;intiqamquluzada</sub> | **39** | 89 | <sub>Baku</sub> |
-| 307 | [Eltac](https://github.com/eltac-malik) <sub>&#64;eltac-malik</sub> | **39** | 75 | <sub>Azerbaijan/Baku</sub> |
-| 308 | [Leyla Badalzada](https://github.com/leylabadalzada) <sub>&#64;leylabadalzada</sub> | **39** | 62 | <sub>Baku, Azerbaijan</sub> |
-| 309 | [Gabil Gurbanov](https://github.com/ggurbanv) <sub>&#64;ggurbanv</sub> | **39** | 48 | <sub>Baku, Azerbaijan</sub> |
-| 310 | [Ayxan Isgenderzade](https://github.com/Isgnderx) <sub>&#64;Isgnderx</sub> | **39** | 36 | <sub>Azerbaijan</sub> |
+| 300 | [ExeFix ✅](https://github.com/Exe-Fix) <sub>&#64;Exe-Fix</sub> | **40** | 22 | <sub>Azerbaijan</sub> |
+| 301 | [Rasim Mammadov](https://github.com/rasimatics) <sub>&#64;rasimatics</sub> | **40** | 17 | <sub>Azerbaijan</sub> |
+| 302 | [Ali Ramazanov](https://github.com/aliramazanov) <sub>&#64;aliramazanov</sub> | **40** | 10 | <sub>Baku, Azerbaijan</sub> |
+| 303 | [Murad](https://github.com/muradheydarov) <sub>&#64;muradheydarov</sub> | **39** | 142 | <sub>Azerbaijan, Baku</sub> |
+| 304 | [Hasan Musayev](https://github.com/hsmyv) <sub>&#64;hsmyv</sub> | **39** | 103 | <sub>Azerbaijan</sub> |
+| 305 | [Intigam Guluzade](https://github.com/intiqamquluzada) <sub>&#64;intiqamquluzada</sub> | **39** | 89 | <sub>Baku</sub> |
+| 306 | [Eltac](https://github.com/eltac-malik) <sub>&#64;eltac-malik</sub> | **39** | 75 | <sub>Azerbaijan/Baku</sub> |
+| 307 | [Leyla Badalzada](https://github.com/leylabadalzada) <sub>&#64;leylabadalzada</sub> | **39** | 62 | <sub>Baku, Azerbaijan</sub> |
+| 308 | [Gabil Gurbanov](https://github.com/ggurbanv) <sub>&#64;ggurbanv</sub> | **39** | 48 | <sub>Baku, Azerbaijan</sub> |
+| 309 | [Ayxan Isgenderzade](https://github.com/Isgnderx) <sub>&#64;Isgnderx</sub> | **39** | 36 | <sub>Azerbaijan</sub> |
+| 310 | [Səyyar Heydərov](https://github.com/seyyar95) <sub>&#64;seyyar95</sub> | **39** | 24 | <sub>Azerbaijan</sub> |
 | 311 | [Kamran](https://github.com/kamurano) <sub>&#64;kamurano</sub> | **39** | 22 | <sub>Azerbaijan</sub> |
 | 312 | [Ayna Amrah](https://github.com/Ayna-Amrahova) <sub>&#64;Ayna-Amrahova</sub> | **39** | 20 | <sub>Baku, Azerbaijan</sub> |
 | 313 | [rafok2v9c](https://github.com/rafosw) <sub>&#64;rafosw</sub> | **39** | 12 | <sub>Azerbaijan</sub> |

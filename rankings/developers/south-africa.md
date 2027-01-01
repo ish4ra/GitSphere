@@ -827,10 +827,10 @@
 | 193 | [Simanga Mchunu](https://github.com/Simacoder) <sub>&#64;Simacoder</sub> | **114** | 198 | <sub>Soweto</sub> |
 | 194 | [Rehan van der Merwe](https://github.com/rehanvdm) <sub>&#64;rehanvdm</sub> | **114** | 64 | <sub>South Africa</sub> |
 | 195 | [Johann Kellerman](https://github.com/kellerza) <sub>&#64;kellerza</sub> | **114** | 43 | <sub>South Africa</sub> |
-| 196 | [Margaret Thomas](https://github.com/MargaretThomas) <sub>&#64;MargaretThomas</sub> | **114** | 16 | <sub>Cape Town</sub> |
+| 196 | [Margaret Thomas](https://github.com/MargaretThomas) <sub>&#64;MargaretThomas</sub> | **114** | 17 | <sub>Cape Town</sub> |
 | 197 | [Michael E.](https://github.com/okmich) <sub>&#64;okmich</sub> | **113** | 52 | <sub>Johannesburg, South Africa</sub> |
-| 198 | [ordnmash](https://github.com/Ordnmash) <sub>&#64;Ordnmash</sub> | **112** | 19 | <sub>South Africa, Mpumalanga, Mkhuh…</sub> |
-| 199 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **112** | 11 | <sub>South Africa, Rustenburg</sub> |
+| 198 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **113** | 11 | <sub>South Africa, Rustenburg</sub> |
+| 199 | [ordnmash](https://github.com/Ordnmash) <sub>&#64;Ordnmash</sub> | **112** | 19 | <sub>South Africa, Mpumalanga, Mkhuh…</sub> |
 | 200 | [Alexander Oloo](https://github.com/alekcz) <sub>&#64;alekcz</sub> | **111** | 81 | <sub>Pretoria, Gauteng, South Africa</sub> |
 | 201 | [Tshepang Masia](https://github.com/TSH3PH4NG) <sub>&#64;TSH3PH4NG</sub> | **111** | 7 | <sub>South Africa</sub> |
 | 202 | [Rashaad Essop](https://github.com/skopp) <sub>&#64;skopp</sub> | **110** | 839 | <sub>Johannesburg, South Africa</sub> |

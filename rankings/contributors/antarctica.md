@@ -107,21 +107,21 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/VilnisGrinbergs2000"><img src="https://avatars.githubusercontent.com/u/240248446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VilnisGrinbergs2000"><b>VilnisGrinbergs2000</b></a><br><sub>&#64;VilnisGrinbergs2000 · 2 followers</sub></td>
+<td align="right"><b>1,147</b></td>
+<td align="right">1,037</td>
+<td align="right">98</td>
+<td align="right">0</td>
+<td align="right">5</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 18 followers</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">702</td>
 <td align="right">172</td>
 <td align="right">0</td>
 <td align="right">182</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/VilnisGrinbergs2000"><img src="https://avatars.githubusercontent.com/u/240248446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VilnisGrinbergs2000"><b>VilnisGrinbergs2000</b></a><br><sub>&#64;VilnisGrinbergs2000 · 2 followers</sub></td>
-<td align="right"><b>1,113</b></td>
-<td align="right">1,013</td>
-<td align="right">93</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1370,7 +1370,7 @@
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **507** | #1 |
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **233** | #6 |
-| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #10 |
+| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #11 |
 | 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #17 |
 | 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #25 |
 | 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #20 |
@@ -1401,7 +1401,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **447** | #9 |
-| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **182** | #10 |
+| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **182** | #11 |
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **119** | #7 |
 | 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **73** | #8 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **64** | #6 |

@@ -98,21 +98,21 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs · 2 followers</sub></td>
+<td align="right"><b>277</b></td>
+<td align="right">147</td>
+<td align="right">81</td>
+<td align="right">0</td>
+<td align="right">44</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/BlueRoyy"><img src="https://avatars.githubusercontent.com/u/14985608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueRoyy"><b>Kenroy Ronnie Roach</b></a><br><sub>&#64;BlueRoyy · 1 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">230</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs · 2 followers</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">128</td>
-<td align="right">61</td>
-<td align="right">0</td>
-<td align="right">38</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -990,9 +990,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **4,498** | #1 |
 | 🥈 | [Lacro59](https://github.com/Lacro59) <sub>&#64;Lacro59</sub> | **114** | #2 |
-| 🥉 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **78** | #8 |
-| 4 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **64** | #4 |
-| 5 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **61** | #10 |
+| 🥉 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **81** | #9 |
+| 4 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **78** | #8 |
+| 5 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **64** | #4 |
 | 6 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #11 |
 | 7 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #20 |
 | 8 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #28 |
@@ -1025,7 +1025,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ian Hambleton](https://github.com/ianhambleton) <sub>&#64;ianhambleton</sub> | **183** | #3 |
-| 🥈 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **38** | #10 |
+| 🥈 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **44** | #9 |
 | 🥉 | [Joshua Layne](https://github.com/jlayne246) <sub>&#64;jlayne246</sub> | **35** | #7 |
 | 4 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **20** | #16 |
 | 5 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **15** | #11 |

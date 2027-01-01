@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/munchy-bytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munchy-bytes/FreeDevCertifications"><b>munchy-bytes/FreeDevCertifications</b></a><br><sub>A list of professional certifications provided at no cost.</sub></td>
 <td align="right"><b>205</b></td>
-<td align="right">14</td>
+<td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>

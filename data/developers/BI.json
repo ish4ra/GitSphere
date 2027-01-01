@@ -23,7 +23,7 @@
   {"rank":14,"id":"MDQ6VXNlcjQ0MjgwMTcy","login":"ArtcalO","name":"The Lone Wolf","url":"https://github.com/ArtcalO","avatarUrl":"https://avatars.githubusercontent.com/u/44280172?s=80&v=4","followers":64,"publicRepos":73,"location":"Bujumbura, BURUNDI","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":15,"id":"MDQ6VXNlcjQyNDkxNzgw","login":"WCanirinka","name":"Wilfried Canirinka","url":"https://github.com/WCanirinka","avatarUrl":"https://avatars.githubusercontent.com/u/42491780?s=80&v=4","followers":61,"publicRepos":106,"location":"Bujumbura, Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":16,"id":"MDQ6VXNlcjQzNDk5NzQ3","login":"hakichris","name":"Christian Hakizimana","url":"https://github.com/hakichris","avatarUrl":"https://avatars.githubusercontent.com/u/43499747?s=80&v=4","followers":46,"publicRepos":54,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":17,"id":"U_kgDOBYCVZg","login":"klauskira07","name":"Klaus KIRA","url":"https://github.com/klauskira07","avatarUrl":"https://avatars.githubusercontent.com/u/92312934?s=80&v=4","followers":43,"publicRepos":22,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":17,"id":"U_kgDOBYCVZg","login":"klauskira07","name":"Klaus KIRA","url":"https://github.com/klauskira07","avatarUrl":"https://avatars.githubusercontent.com/u/92312934?s=80&v=4","followers":43,"publicRepos":22,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":18,"id":"MDQ6VXNlcjkwNDkyNjA=","login":"ntzwilly","name":"Willy NTAZAMA","url":"https://github.com/ntzwilly","avatarUrl":"https://avatars.githubusercontent.com/u/9049260?s=80&v=4","followers":42,"publicRepos":59,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":19,"id":"MDQ6VXNlcjY2NDMzODU5","login":"ahishakiyeyv","name":"Yvan Igor AHISHAKIYE","url":"https://github.com/ahishakiyeyv","avatarUrl":"https://avatars.githubusercontent.com/u/66433859?s=80&v=4","followers":42,"publicRepos":40,"location":"Bujumbura, Burundi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":20,"id":"MDQ6VXNlcjY4NzI5NjAy","login":"munyeshaka14","name":"Aimable MUNYESHAKA","url":"https://github.com/munyeshaka14","avatarUrl":"https://avatars.githubusercontent.com/u/68729602?s=80&v=4","followers":42,"publicRepos":33,"location":"Bujumbura","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
@@ -703,8 +703,8 @@
   {"rank":694,"id":"MDQ6VXNlcjg2MzQxMzYx","login":"Zebulonkuzo","name":"Zebulon KUZORYIMANA","url":"https://github.com/Zebulonkuzo","avatarUrl":"https://avatars.githubusercontent.com/u/86341361?s=80&v=4","followers":0,"publicRepos":0,"location":"Burundi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":695,"id":"U_kgDOBjEqSw","login":"ZEREFsky","name":"Mary Sanek","url":"https://github.com/ZEREFsky","avatarUrl":"https://avatars.githubusercontent.com/u/103885387?s=80&v=4","followers":0,"publicRepos":0,"location":"Bubanza","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "f030eb54e79df4d9",
-"updatedAt": "2027-01-01T01:52:56.490Z",
+"contentHash": "c166ec22b8165316",
+"updatedAt": "2027-01-01T03:18:04.967Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T01:52:56.490Z"
+"generatedAt": "2027-01-01T03:18:04.967Z"
 }

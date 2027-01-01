@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:5ddcdf81"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"KSA","kind":"users","queue":[{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T22:33:59.776Z","stats":{"splits":4,"leaves":4,"pages":4}},
+"active": {"term":"KSA","kind":"users","queue":[{"metric":[0,781250],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T22:33:59.776Z","stats":{"splits":7,"leaves":7,"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":560,"pages":475,"accounts":20468},
+"stats": {"requests":566,"pages":478,"accounts":20468},
 "updatedAt": "2026-12-31T22:33:59.776Z"
 }

@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/gangosimeon"><img src="https://avatars.githubusercontent.com/u/121047233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gangosimeon"><b>GANGO Siméon</b></a><br><sub>&#64;gangosimeon · 5 followers</sub></td>
-<td align="right"><b>793</b></td>
-<td align="right">771</td>
+<td align="right"><b>810</b></td>
+<td align="right">788</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>

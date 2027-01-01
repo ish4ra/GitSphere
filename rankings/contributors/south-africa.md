@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;549k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;550k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZA.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/melusi-k"><img src="https://avatars.githubusercontent.com/u/6814707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melusi-k"><b>Melusi Khumalo</b></a><br><sub>&#64;melusi-k · 6 followers</sub></td>
+<td align="right"><b>7,857</b></td>
+<td align="right">6,429</td>
+<td align="right">1,054</td>
+<td align="right">17</td>
+<td align="right">317</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/iamenochchirima"><img src="https://avatars.githubusercontent.com/u/103517240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamenochchirima"><b>Enoch Chirima</b></a><br><sub>&#64;iamenochchirima · 25 followers</sub></td>
 <td align="right"><b>7,806</b></td>
 <td align="right">7,157</td>
@@ -115,22 +124,13 @@
 <td align="right">151</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/datashaman"><img src="https://avatars.githubusercontent.com/u/59514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/datashaman"><b>datashaman</b></a><br><sub>&#64;datashaman · 93 followers</sub></td>
 <td align="right"><b>7,371</b></td>
 <td align="right">4,803</td>
 <td align="right">1,677</td>
 <td align="right">8</td>
 <td align="right">825</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/melusi-k"><img src="https://avatars.githubusercontent.com/u/6814707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melusi-k"><b>Melusi Khumalo</b></a><br><sub>&#64;melusi-k · 7 followers</sub></td>
-<td align="right"><b>6,806</b></td>
-<td align="right">5,595</td>
-<td align="right">924</td>
-<td align="right">17</td>
-<td align="right">230</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1871,13 +1871,13 @@
 | 🥇 | [Matthew Leibowitz](https://github.com/mattleibow) <sub>&#64;mattleibow</sub> | **2,007** | #19 |
 | 🥈 | [Miguel Rodo](https://github.com/MiguelRodo) <sub>&#64;MiguelRodo</sub> | **1,938** | #5 |
 | 🥉 | [Schalk Neethling](https://github.com/schalkneethling) <sub>&#64;schalkneethling</sub> | **1,804** | #7 |
-| 4 | [datashaman](https://github.com/datashaman) <sub>&#64;datashaman</sub> | **1,677** | #11 |
+| 4 | [datashaman](https://github.com/datashaman) <sub>&#64;datashaman</sub> | **1,677** | #12 |
 | 5 | [Raydo M](https://github.com/burnt-exe) <sub>&#64;burnt-exe</sub> | **1,541** | #8 |
 | 6 | [Jannik Richter](https://github.com/nikrich) <sub>&#64;nikrich</sub> | **1,310** | #36 |
 | 7 | [Luke](https://github.com/valkyriweb) <sub>&#64;valkyriweb</sub> | **1,280** | #62 |
 | 8 | [Richard Wooding](https://github.com/richardwooding) <sub>&#64;richardwooding</sub> | **1,214** | #23 |
 | 9 | [Ash Shaw](https://github.com/ashleyshaw) <sub>&#64;ashleyshaw</sub> | **1,112** | #20 |
-| 10 | [Justin van der Merwe](https://github.com/justinvdm) <sub>&#64;justinvdm</sub> | **954** | #84 |
+| 10 | [Melusi Khumalo](https://github.com/melusi-k) <sub>&#64;melusi-k</sub> | **1,054** | #10 |
 
 </details>
 
@@ -1909,7 +1909,7 @@
 | 🥉 | [Fritz Meissner](https://github.com/iftheshoefritz) <sub>&#64;iftheshoefritz</sub> | **1,578** | #39 |
 | 4 | [Marc Magon](https://github.com/GedMarc) <sub>&#64;GedMarc</sub> | **869** | #9 |
 | 5 | [Miguel Rodo](https://github.com/MiguelRodo) <sub>&#64;MiguelRodo</sub> | **835** | #5 |
-| 6 | [datashaman](https://github.com/datashaman) <sub>&#64;datashaman</sub> | **825** | #11 |
+| 6 | [datashaman](https://github.com/datashaman) <sub>&#64;datashaman</sub> | **825** | #12 |
 | 7 | [Rameez Khan](https://github.com/rameezk) <sub>&#64;rameezk</sub> | **760** | #38 |
 | 8 | [Wilco Boshoff](https://github.com/DigiBanks99) <sub>&#64;DigiBanks99</sub> | **560** | #42 |
 | 9 | [Peter Pistorius](https://github.com/peterp) <sub>&#64;peterp</sub> | **557** | #22 |

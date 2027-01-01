@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-10T03:14:59.069Z",
 "terms": {"count":148,"fingerprint":"148:31f6f0b7"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Serbia","kind":"organizations","queue":[{"metric":[0,0],"created":null,"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-30T00:29:43.012Z","stats":{"splits":27,"leaves":27,"pages":57}},
+"termIndex": 3,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":528,"pages":453,"accounts":19985},
-"updatedAt": "2026-12-29T21:52:57.875Z"
+"stats": {"requests":534,"pages":459,"accounts":20084},
+"updatedAt": "2027-01-01T02:57:30.032Z"
 }

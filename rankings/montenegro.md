@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/anlar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anlar/tewi"><b>anlar/tewi</b></a><br><sub>Text-based interface for BitTorrent clients (Transmission, qBittorrent, Deluge, rTorrent)</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>

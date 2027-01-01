@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>119,299</b></td>
+<td align="right"><b>119,305</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,946</b></td>
+<td align="right"><b>23,945</b></td>
 <td align="right">226</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -865,7 +865,7 @@
 | 231 | [Carlos Antonio da Silva](https://github.com/carlosantoniodasilva) <sub>&#64;carlosantoniodasilva</sub> | **1,128** | 77 | <sub>Rio do Sul, SC, Brasil</sub> |
 | 232 | [OSINT Brazuca](https://github.com/osintbrazuca) <sub>&#64;osintbrazuca</sub> | **1,128** | 9 | <sub>Brazil</sub> |
 | 233 | [Leonardo Castillo Lacruz](https://github.com/ljcl79) <sub>&#64;ljcl79</sub> | **1,123** | 162 | <sub>Brasil</sub> |
-| 234 | [Fernando Mercês](https://github.com/merces) <sub>&#64;merces</sub> | **1,120** | 26 | <sub>Brazil</sub> |
+| 234 | [Fernando Mercês](https://github.com/merces) <sub>&#64;merces</sub> | **1,119** | 26 | <sub>Brazil</sub> |
 | 235 | [Hugo Duarte](https://github.com/fhugoduarte) <sub>&#64;fhugoduarte</sub> | **1,110** | 55 | <sub>Pedra Branca-CE, Brazil</sub> |
 | 236 | [Laís Lima](https://github.com/lalizita) <sub>&#64;lalizita</sub> | **1,103** | 79 | <sub>São Paulo</sub> |
 | 237 | [Marcus Vinicius](https://github.com/vininjr) <sub>&#64;vininjr</sub> | **1,101** | 31 | <sub>Fortaleza - CE</sub> |
@@ -874,7 +874,7 @@
 | 240 | [RafaelPrincival](https://github.com/RafaelPrincival) <sub>&#64;RafaelPrincival</sub> | **1,096** | 38 | <sub>Curitiba Brasil</sub> |
 | 241 | [Francielle Dellamora](https://github.com/dellamora) <sub>&#64;dellamora</sub> | **1,091** | 57 | <sub>Florianópolis</sub> |
 | 242 | [Luciano dii Souza](https://github.com/lucianodiisouza) <sub>&#64;lucianodiisouza</sub> | **1,078** | 281 | <sub>Belo Horizonte</sub> |
-| 243 | [Lucas Teske](https://github.com/racerxdl) <sub>&#64;racerxdl</sub> | **1,075** | 298 | <sub>São Paulo, SP, Brasil</sub> |
+| 243 | [Lucas Teske](https://github.com/racerxdl) <sub>&#64;racerxdl</sub> | **1,076** | 298 | <sub>São Paulo, SP, Brasil</sub> |
 | 244 | [Nathally Souza](https://github.com/nathsouzadev) <sub>&#64;nathsouzadev</sub> | **1,068** | 100 | <sub>São Paulo, SP</sub> |
 | 245 | [Pachi Parra](https://github.com/pachicodes) <sub>&#64;pachicodes</sub> | **1,066** | 86 | <sub>Brasil</sub> |
 | 246 | [Erlan Lúcio](https://github.com/lucioerlan) <sub>&#64;lucioerlan</sub> | **1,062** | 48 | <sub>Belo Horizonte, Brazil</sub> |

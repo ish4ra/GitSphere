@@ -409,23 +409,23 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/egmtm"><img src="https://avatars.githubusercontent.com/u/275528374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmtm"><b>EGM™</b></a><br><sub>&#64;egmtm</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">2</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/vectorhacker"><img src="https://avatars.githubusercontent.com/u/14634765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vectorhacker"><b>vectorhacker</b></a><br><sub>&#64;vectorhacker</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">49</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/ElDominio"><img src="https://avatars.githubusercontent.com/u/5685108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElDominio"><b>AlphaX</b></a><br><sub>&#64;ElDominio</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">27</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/egmtm"><img src="https://avatars.githubusercontent.com/u/275528374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmtm"><b>EGM™</b></a><br><sub>&#64;egmtm</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">2</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

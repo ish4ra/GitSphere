@@ -774,12 +774,12 @@
 | 140 | [Yasser Null](https://github.com/YasserNull) <sub>&#64;YasserNull</sub> | **117** | 23 | <sub>Algeria</sub> |
 | 141 | [Mino](https://github.com/wanderman0) <sub>&#64;wanderman0</sub> | **116** | 1 | <sub>Algeria 🇩🇿</sub> |
 | 142 | [Syphax Ait oubelli](https://github.com/syphh) <sub>&#64;syphh</sub> | **114** | 17 | <sub>Algiers</sub> |
-| 143 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **113** | 194 | <sub>Algiers, Algeria</sub> |
-| 144 | [Sami Mazouz](https://github.com/SychO9) <sub>&#64;SychO9</sub> | **113** | 62 | <sub>Algeria</sub> |
-| 145 | [Amine Khalil](https://github.com/kittisaksrisuwan) <sub>&#64;kittisaksrisuwan</sub> | **113** | 15 | <sub>Algiers, Algeria</sub> |
-| 146 | [Khalil Stark](https://github.com/KhaliLounis) <sub>&#64;KhaliLounis</sub> | **113** | 12 | <sub>Algeria</sub> |
-| 147 | [Ayoub Benderdouch](https://github.com/Ayoubbenderdouch) <sub>&#64;Ayoubbenderdouch</sub> | **111** | 115 | <sub>Algerien</sub> |
-| 148 | [Tayeb](https://github.com/lumbrjx) <sub>&#64;lumbrjx</sub> | **111** | 49 | <sub>Algeria</sub> |
+| 143 | [Sami Mazouz](https://github.com/SychO9) <sub>&#64;SychO9</sub> | **113** | 62 | <sub>Algeria</sub> |
+| 144 | [Khalil Stark](https://github.com/KhaliLounis) <sub>&#64;KhaliLounis</sub> | **113** | 12 | <sub>Algeria</sub> |
+| 145 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **112** | 194 | <sub>Algiers, Algeria</sub> |
+| 146 | [Ayoub Benderdouch](https://github.com/Ayoubbenderdouch) <sub>&#64;Ayoubbenderdouch</sub> | **111** | 115 | <sub>Algerien</sub> |
+| 147 | [Tayeb](https://github.com/lumbrjx) <sub>&#64;lumbrjx</sub> | **111** | 49 | <sub>Algeria</sub> |
+| 148 | [Amine Khalil](https://github.com/kittisaksrisuwan) <sub>&#64;kittisaksrisuwan</sub> | **111** | 15 | <sub>Algiers, Algeria</sub> |
 | 149 | [Mouayed Keziz](https://github.com/mouayed-keziz) <sub>&#64;mouayed-keziz</sub> | **110** | 51 | <sub>Khenchela, Algeria</sub> |
 | 150 | [bcx](https://github.com/Amine-bc) <sub>&#64;Amine-bc</sub> | **110** | 14 | <sub>Algiers, Algeria</sub> |
 | 151 | [Nassima Chelik](https://github.com/Chelik-Nassima) <sub>&#64;Chelik-Nassima</sub> | **110** | 6 | <sub>Algeria, Tiaret</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 43 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

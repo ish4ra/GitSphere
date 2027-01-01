@@ -1021,7 +1021,7 @@
 | 185 | [Ali Saleh](https://github.com/ali-a-saleh) <sub>&#64;ali-a-saleh</sub> | **105** | 100 | 0 | 0 | 0 |
 | 186 | [Danish Malik](https://github.com/cyanide9102) <sub>&#64;cyanide9102</sub> | **104** | 99 | 0 | 0 | 0 |
 | 187 | [samuel joseph (samstickkz)](https://github.com/samstickkz) <sub>&#64;samstickkz</sub> | **104** | 98 | 0 | 0 | 0 |
-| 188 | [Muhammad Shehbaz Asif](https://github.com/shehbazasif) <sub>&#64;shehbazasif</sub> | **104** | 97 | 3 | 1 | 0 |
+| 188 | [Muhammad Shehbaz Asif](https://github.com/shehbazasif) <sub>&#64;shehbazasif</sub> | **104** | 96 | 3 | 1 | 0 |
 | 189 | [Aneeha Sohail](https://github.com/AneehaSohail) <sub>&#64;AneehaSohail</sub> | **104** | 92 | 0 | 0 | 0 |
 | 190 | [ARUNKUMAR THAMILARASU](https://github.com/tktarun03) <sub>&#64;tktarun03</sub> | **104** | 77 | 9 | 0 | 2 |
 | 191 | [Muhammed Thaha Uwais](https://github.com/Muhammedthwaha) <sub>&#64;Muhammedthwaha</sub> | **103** | 96 | 0 | 0 | 0 |

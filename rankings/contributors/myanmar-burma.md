@@ -369,8 +369,8 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/thurahtetaung"><img src="https://avatars.githubusercontent.com/u/35367674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thurahtetaung"><b>Thura Htet Aung</b></a><br><sub>&#64;thurahtetaung · 16 followers</sub></td>
-<td align="right"><b>786</b></td>
-<td align="right">433</td>
+<td align="right"><b>788</b></td>
+<td align="right">435</td>
 <td align="right">329</td>
 <td align="right">18</td>
 <td align="right">1</td>
@@ -746,15 +746,6 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/mrlinnth"><img src="https://avatars.githubusercontent.com/u/4952597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrlinnth"><b>Yan</b></a><br><sub>&#64;mrlinnth · 27 followers</sub></td>
-<td align="right"><b>435</b></td>
-<td align="right">384</td>
-<td align="right">30</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/ZayRTun"><img src="https://avatars.githubusercontent.com/u/31787822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZayRTun"><b>Zayar Tun</b></a><br><sub>&#64;ZayRTun · 1 followers</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">335</td>
@@ -763,7 +754,7 @@
 <td align="right">90</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/faster24"><img src="https://avatars.githubusercontent.com/u/45783468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faster24"><b>Nyi Ye Naing</b></a><br><sub>&#64;faster24 · 6 followers</sub></td>
 <td align="right"><b>430</b></td>
 <td align="right">345</td>
@@ -772,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Zenonia-9"><img src="https://avatars.githubusercontent.com/u/126369753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zenonia-9"><b>Thein Htoo Aung</b></a><br><sub>&#64;Zenonia-9 · 0 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">369</td>
@@ -781,7 +772,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/kaungpainghein-dev"><img src="https://avatars.githubusercontent.com/u/169125309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaungpainghein-dev"><b>Kaung Paing Hein</b></a><br><sub>&#64;kaungpainghein-dev · 19 followers</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">363</td>
@@ -790,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Mr-Zer0"><img src="https://avatars.githubusercontent.com/u/2142972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Zer0"><b>Yan Naing (ရန်နိင်)</b></a><br><sub>&#64;Mr-Zer0 · 29 followers</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">400</td>
@@ -799,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/MgKyalNgar"><img src="https://avatars.githubusercontent.com/u/90185877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MgKyalNgar"><b>Mg Kyal Ngar (Starfish Boy)</b></a><br><sub>&#64;MgKyalNgar · 0 followers</sub></td>
 <td align="right"><b>415</b></td>
 <td align="right">400</td>
@@ -808,13 +799,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/duckeydev"><img src="https://avatars.githubusercontent.com/u/171411578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duckeydev"><b>duckeydev</b></a><br><sub>&#64;duckeydev · 28 followers</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">337</td>
 <td align="right">34</td>
 <td align="right">10</td>
 <td align="right">12</td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/mrlinnth"><img src="https://avatars.githubusercontent.com/u/4952597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrlinnth"><b>Yan</b></a><br><sub>&#64;mrlinnth · 27 followers</sub></td>
+<td align="right"><b>413</b></td>
+<td align="right">363</td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1911,7 +1911,7 @@
 | 5 | [Aung Ko Man](https://github.com/aungkoman) <sub>&#64;aungkoman</sub> | **130** | #17 |
 | 6 | [Peter](https://github.com/peterlianpi) <sub>&#64;peterlianpi</sub> | **121** | #4 |
 | 7 | [Aung Phone Khant](https://github.com/Morris-Zin) <sub>&#64;Morris-Zin</sub> | **103** | #14 |
-| 8 | [Zayar Tun](https://github.com/ZayRTun) <sub>&#64;ZayRTun</sub> | **90** | #82 |
+| 8 | [Zayar Tun](https://github.com/ZayRTun) <sub>&#64;ZayRTun</sub> | **90** | #81 |
 | 9 | [(Hein Min Htet) Raven](https://github.com/ravendevhub) <sub>&#64;ravendevhub</sub> | **80** | #69 |
 | 10 | [Ko Ko Htet](https://github.com/k2htet) <sub>&#64;k2htet</sub> | **51** | #185 |
 
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,365 of 2,295 discovered developers (930 awaiting measurement).
+- **Measured:** 1,365 of 2,296 discovered developers (931 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 118 of 161 in round 1.
+- **Location discovery:** term 121 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

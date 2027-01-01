@@ -98,7 +98,7 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/BurnyCoder"><img src="https://avatars.githubusercontent.com/u/34103661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BurnyCoder"><b>Burny</b></a><br><sub>&#64;BurnyCoder · 108 followers</sub></td>
+<td><a href="https://github.com/BurnyCoder"><img src="https://avatars.githubusercontent.com/u/34103661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BurnyCoder"><b>Burny</b></a><br><sub>&#64;BurnyCoder · 109 followers</sub></td>
 <td align="right"><b>14,300</b></td>
 <td align="right">11,964</td>
 <td align="right">2,216</td>
@@ -1144,9 +1144,9 @@
 | 300 | [BART!](https://github.com/bartholomej) <sub>&#64;bartholomej</sub> | **856** | 697 | 150 | 1 | 0 |
 | 301 | [Honza S. Copak](https://github.com/octopusengine) <sub>&#64;octopusengine</sub> | **855** | 843 | 0 | 0 | 0 |
 | 302 | [Vivi Veras](https://github.com/Veras-D) <sub>&#64;Veras-D</sub> | **854** | 829 | 2 | 0 | 13 |
-| 303 | [Viktor Číhal](https://github.com/Reblexis) <sub>&#64;Reblexis</sub> | **847** | 634 | 202 | 0 | 1 |
-| 304 | [Martin Janiczek](https://github.com/Janiczek) <sub>&#64;Janiczek</sub> | **844** | 685 | 40 | 20 | 70 |
-| 305 | [David Stranava](https://github.com/stranavad) <sub>&#64;stranavad</sub> | **843** | 788 | 44 | 1 | 4 |
+| 303 | [Martin Janiczek](https://github.com/Janiczek) <sub>&#64;Janiczek</sub> | **844** | 685 | 40 | 20 | 70 |
+| 304 | [David Stranava](https://github.com/stranavad) <sub>&#64;stranavad</sub> | **843** | 788 | 44 | 1 | 4 |
+| 305 | [Viktor Číhal](https://github.com/Reblexis) <sub>&#64;Reblexis</sub> | **839** | 624 | 204 | 0 | 1 |
 | 306 | [Egor Shamardin](https://github.com/LightOfHeaven1994) <sub>&#64;LightOfHeaven1994</sub> | **824** | 282 | 275 | 251 | 1 |
 | 307 | [Ludek Stehlik](https://github.com/lstehlik2809) <sub>&#64;lstehlik2809</sub> | **823** | 743 | 36 | 0 | 0 |
 | 308 | [Jan Šimek](https://github.com/JanSimek) <sub>&#64;JanSimek</sub> | **823** | 509 | 291 | 4 | 11 |
@@ -1235,7 +1235,7 @@
 | 391 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **622** | 417 | 97 | 20 | 59 |
 | 392 | [Adam Burdík](https://github.com/AdamBurdik) <sub>&#64;AdamBurdik</sub> | **621** | 556 | 11 | 1 | 2 |
 | 393 | [Dan Homola](https://github.com/no23reason) <sub>&#64;no23reason</sub> | **621** | 350 | 62 | 198 | 5 |
-| 394 | [Hayk Hovsepyan](https://github.com/hhovsepy) <sub>&#64;hhovsepy</sub> | **621** | 133 | 223 | 229 | 30 |
+| 394 | [Hayk Hovsepyan](https://github.com/hhovsepy) <sub>&#64;hhovsepy</sub> | **620** | 133 | 221 | 230 | 30 |
 | 395 | [Aleš Hakl](https://github.com/adh) <sub>&#64;adh</sub> | **617** | 568 | 41 | 3 | 0 |
 | 396 | [Libor Kramoliš](https://github.com/shamoh) <sub>&#64;shamoh</sub> | **614** | 515 | 93 | 0 | 0 |
 | 397 | [Petr Beneš](https://github.com/wbenny) <sub>&#64;wbenny</sub> | **613** | 600 | 7 | 0 | 4 |
@@ -1543,9 +1543,9 @@
 | 691 | [Honza Černý](https://github.com/chemix) <sub>&#64;chemix</sub> | **222** | 195 | 3 | 0 | 3 |
 | 692 | [Pitriss V.](https://github.com/Pitriss) <sub>&#64;Pitriss</sub> | **222** | 195 | 3 | 0 | 4 |
 | 693 | [Martin Kapal](https://github.com/mkapal) <sub>&#64;mkapal</sub> | **222** | 178 | 15 | 1 | 20 |
-| 694 | [Patrik Simek](https://github.com/patriksimek) <sub>&#64;patriksimek</sub> | **221** | 164 | 35 | 21 | 1 |
-| 695 | [Tomas Kozak](https://github.com/kozaktomas) <sub>&#64;kozaktomas</sub> | **220** | 203 | 10 | 0 | 2 |
-| 696 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **220** | 202 | 0 | 9 | 0 |
+| 694 | [Tomas Kozak](https://github.com/kozaktomas) <sub>&#64;kozaktomas</sub> | **220** | 203 | 10 | 0 | 2 |
+| 695 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **220** | 202 | 0 | 9 | 0 |
+| 696 | [Patrik Simek](https://github.com/patriksimek) <sub>&#64;patriksimek</sub> | **220** | 164 | 34 | 21 | 1 |
 | 697 | [Ondřej Weis](https://github.com/xsebek) <sub>&#64;xsebek</sub> | **219** | 119 | 46 | 37 | 12 |
 | 698 | [Pavel Sušický](https://github.com/susickypavel) <sub>&#64;susickypavel</sub> | **218** | 211 | 2 | 0 | 2 |
 | 699 | [Jan Andrle](https://github.com/jaandrle) <sub>&#64;jaandrle</sub> | **218** | 183 | 7 | 1 | 16 |
@@ -1816,7 +1816,7 @@
 | 956 | [Gaël Écorchard](https://github.com/galou) <sub>&#64;galou</sub> | **92** | 25 | 31 | 5 | 10 |
 | 957 | [Pondin Babin](https://github.com/Pondin489) <sub>&#64;Pondin489</sub> | **91** | 86 | 0 | 0 | 0 |
 | 958 | [Eri](https://github.com/Noxyntious) <sub>&#64;Noxyntious</sub> | **91** | 75 | 3 | 1 | 1 |
-| 959 | [Michael Tesař](https://github.com/michtesar) <sub>&#64;michtesar</sub> | **91** | 48 | 25 | 1 | 4 |
+| 959 | [Michael Tesař](https://github.com/anachrnx) <sub>&#64;anachrnx</sub> | **91** | 48 | 25 | 1 | 4 |
 | 960 | [Jan Jůna](https://github.com/junajan) <sub>&#64;junajan</sub> | **90** | 85 | 0 | 0 | 0 |
 | 961 | [Jan Bednář](https://github.com/Creeperface01) <sub>&#64;Creeperface01</sub> | **90** | 79 | 3 | 0 | 1 |
 | 962 | [Lukáš Pšeja](https://github.com/pseja) <sub>&#64;pseja</sub> | **90** | 75 | 6 | 0 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,445 of 2,499 discovered developers (1,054 awaiting measurement).
+- **Measured:** 1,445 of 2,498 discovered developers (1,053 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.

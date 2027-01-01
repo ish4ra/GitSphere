@@ -756,7 +756,7 @@
 | 122 | [Rudolf Hornig](https://github.com/rhornig) <sub>&#64;rhornig</sub> | **110** | 8 | <sub>Hungary</sub> |
 | 123 | [Dávid Csákvári](https://github.com/dodie) <sub>&#64;dodie</sub> | **109** | 72 | <sub>Hungary</sub> |
 | 124 | [Anton Zinovyev](https://github.com/xobotyi) <sub>&#64;xobotyi</sub> | **109** | 29 | <sub>Budapest</sub> |
-| 125 | [Domonkos P. Tomcsanyi](https://github.com/domi007) <sub>&#64;domi007</sub> | **109** | 22 | <sub>Budapest, HU</sub> |
+| 125 | [Domonkos P. Tomcsanyi](https://github.com/domi007) <sub>&#64;domi007</sub> | **109** | 23 | <sub>Budapest, HU</sub> |
 | 126 | [Tibor Szász](https://github.com/tiborsaas) <sub>&#64;tiborsaas</sub> | **108** | 78 | <sub>Budapest, Hungary</sub> |
 | 127 | [Daniel A. Nagy](https://github.com/nagydani) <sub>&#64;nagydani</sub> | **108** | 61 | <sub>Budapest, Hungary</sub> |
 | 128 | [Ramon Borges](https://github.com/StuxxNet) <sub>&#64;StuxxNet</sub> | **108** | 31 | <sub>Budapest</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,406 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 7 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

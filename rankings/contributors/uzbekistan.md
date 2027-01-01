@@ -1137,9 +1137,9 @@
 | 293 | [Dilshod Rofiyev](https://github.com/rof1yev) <sub>&#64;rof1yev</sub> | **229** | 175 | 33 | 0 | 1 |
 | 294 | [Lutfullo Rizoyev](https://github.com/Lutfullo17) <sub>&#64;Lutfullo17</sub> | **229** | 167 | 20 | 0 | 0 |
 | 295 | [bossd](https://github.com/javlonovic) <sub>&#64;javlonovic</sub> | **228** | 189 | 0 | 0 | 7 |
-| 296 | [asm1127](https://github.com/asm1127) <sub>&#64;asm1127</sub> | **226** | 152 | 0 | 0 | 0 |
-| 297 | [Sanjar553](https://github.com/Sanjar553) <sub>&#64;Sanjar553</sub> | **224** | 184 | 0 | 0 | 0 |
-| 298 | [Shaxzodbek Qambaraliyev](https://github.com/shaxzodbek-uzb) <sub>&#64;shaxzodbek-uzb</sub> | **223** | 169 | 35 | 0 | 0 |
+| 296 | [Shaxzodbek Qambaraliyev](https://github.com/shaxzodbek-uzb) <sub>&#64;shaxzodbek-uzb</sub> | **228** | 172 | 37 | 0 | 0 |
+| 297 | [asm1127](https://github.com/asm1127) <sub>&#64;asm1127</sub> | **226** | 152 | 0 | 0 | 0 |
+| 298 | [Sanjar553](https://github.com/Sanjar553) <sub>&#64;Sanjar553</sub> | **224** | 184 | 0 | 0 | 0 |
 | 299 | [Yulduz Oromova](https://github.com/oromova) <sub>&#64;oromova</sub> | **223** | 154 | 59 | 0 | 0 |
 | 300 | [Qobiljon Xayrullayev](https://github.com/qobiljons) <sub>&#64;qobiljons</sub> | **220** | 210 | 1 | 0 | 0 |
 | 301 | [Abdurohman Karim](https://github.com/abdurohman-karim) <sub>&#64;abdurohman-karim</sub> | **220** | 202 | 0 | 0 | 1 |
@@ -1304,7 +1304,7 @@
 | 460 | [Mahammadov Nodirjon](https://github.com/nodirbekmahammdov-creater) <sub>&#64;nodirbekmahammdov-creater</sub> | **113** | 62 | 0 | 0 | 0 |
 | 461 | [Rustam Tolipov](https://github.com/rustam-tolipov) <sub>&#64;rustam-tolipov</sub> | **112** | 74 | 21 | 1 | 14 |
 | 462 | [Abdujafar Rashidov](https://github.com/JeffSkillRill) <sub>&#64;JeffSkillRill</sub> | **111** | 104 | 0 | 0 | 0 |
-| 463 | [Farruh Zoirov](https://github.com/farruhzoirov) <sub>&#64;farruhzoirov</sub> | **110** | 104 | 0 | 0 | 0 |
+| 463 | [Farruh Zoirov](https://github.com/farruhzoirov) <sub>&#64;farruhzoirov</sub> | **111** | 104 | 0 | 0 | 0 |
 | 464 | [Davlatjon Rajabov](https://github.com/rajabovdavlat) <sub>&#64;rajabovdavlat</sub> | **110** | 91 | 0 | 0 | 0 |
 | 465 | [CodeFather](https://github.com/abuabdulloh-tech) <sub>&#64;abuabdulloh-tech</sub> | **110** | 90 | 0 | 0 | 2 |
 | 466 | [X.O Beka Codex](https://github.com/bekacodex) <sub>&#64;bekacodex</sub> | **109** | 108 | 0 | 0 | 0 |

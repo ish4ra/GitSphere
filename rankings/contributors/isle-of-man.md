@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sico-vibes"><img src="https://avatars.githubusercontent.com/u/226794643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sico-vibes"><b>Bassem Hesham</b></a><br><sub>&#64;sico-vibes · 0 followers</sub></td>
-<td align="right"><b>1,607</b></td>
-<td align="right">1,482</td>
-<td align="right">109</td>
+<td align="right"><b>1,650</b></td>
+<td align="right">1,516</td>
+<td align="right">118</td>
 <td align="right">0</td>
 <td align="right">11</td>
 </tr>
@@ -987,7 +987,7 @@
 | 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **365** | #3 |
 | 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #8 |
 | 🥉 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **154** | #6 |
-| 4 | [Bassem Hesham](https://github.com/sico-vibes) <sub>&#64;sico-vibes</sub> | **109** | #2 |
+| 4 | [Bassem Hesham](https://github.com/sico-vibes) <sub>&#64;sico-vibes</sub> | **118** | #2 |
 | 5 | [Craig Wayne](https://github.com/craigiswayne) <sub>&#64;craigiswayne</sub> | **84** | #9 |
 | 6 | [MDysangco](https://github.com/MDysangco) <sub>&#64;MDysangco</sub> | **54** | #23 |
 | 7 | [Matt Wilson](https://github.com/mattwilson02) <sub>&#64;mattwilson02</sub> | **48** | #17 |

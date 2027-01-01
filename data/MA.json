@@ -5,7 +5,7 @@
 "country": {"code":"MA","name":"Morocco","slug":"morocco"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":231,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":173,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":231,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":173,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORh2H-Q","name":"PLFM_RADAR","nameWithOwner":"NawfalMotii79/PLFM_RADAR","url":"https://github.com/NawfalMotii79/PLFM_RADAR","description":"Open-source, low-cost 10.5 GHz PLFM phased array RADAR system","stars":27773,"forks":6183,"primaryLanguage":"PLSQL","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-03-08T23:20:58Z","pushedAt":"2026-12-09T00:51:43Z","archived":false,"owner":{"login":"NawfalMotii79","name":null,"type":"User","url":"https://github.com/NawfalMotii79","location":"Casablanca, MOROCCO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4OTg2Nzcz","name":"stackedit","nameWithOwner":"benweet/stackedit","url":"https://github.com/benweet/stackedit","description":"In-browser Markdown editor","stars":23123,"forks":2813,"primaryLanguage":"JavaScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2013-03-24T13:46:06Z","pushedAt":"2023-07-04T16:12:06Z","archived":false,"owner":{"login":"benweet","name":"Benoit Schweblin","type":"User","url":"https://github.com/benweet","location":"Marrakech, Morocco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk0ODEzNDE0Ng==","name":"I-Miss-You","nameWithOwner":"Bahlaouane-Hamza/I-Miss-You","url":"https://github.com/Bahlaouane-Hamza/I-Miss-You","description":"jQuery plugin to change the title & favicon of the page when the user is not viewing your website","stars":231,"forks":33,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2015-12-16T20:43:58Z","pushedAt":"2024-03-30T09:14:33Z","archived":false,"owner":{"login":"Bahlaouane-Hamza","name":"Hamza Bahlaouane","type":"User","url":"https://github.com/Bahlaouane-Hamza","location":"Morocco","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-31"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDc3OTYwMjY=","name":"vue-firestore","nameWithOwner":"gdg-tangier/vue-firestore","url":"https://github.com/gdg-tangier/vue-firestore","description":":cloud: Cloud Firestore binding in realtime with Vuejs","stars":231,"forks":27,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-10-21T16:24:29Z","pushedAt":"2020-01-20T21:54:34Z","archived":false,"owner":{"login":"gdg-tangier","name":"GDG Tangier","type":"Organization","url":"https://github.com/gdg-tangier","location":"Tangier, Morocco","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-26"}
 ],
-"contentHash": "702ac832de3dbbde",
-"updatedAt": "2026-12-31T23:02:43.877Z",
+"contentHash": "d98ead6a1e9ef675",
+"updatedAt": "2027-01-01T03:18:04.967Z",
 "verifiedOn": "2026-12-26",
-"generatedAt": "2026-12-31T23:02:43.877Z"
+"generatedAt": "2027-01-01T03:18:04.967Z"
 }

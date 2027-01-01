@@ -892,15 +892,15 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Jittapan Pluemsumran](https://github.com/secretdataz) <sub>&#64;secretdataz</sub> | **115** | 154 | <sub>Bangkok, Thailand</sub> |
 | 252 | [p16w](https://github.com/msp5382) <sub>&#64;msp5382</sub> | **115** | 93 | <sub>Thailand</sub> |
-| 253 | [Suntury](https://github.com/Adivise) <sub>&#64;Adivise</sub> | **115** | 68 | <sub>Thailand</sub> |
+| 253 | [Suntury](https://github.com/Adivise) <sub>&#64;Adivise</sub> | **115** | 69 | <sub>Thailand</sub> |
 | 254 | [Maythiwat Chomchuen](https://github.com/maythiwat) <sub>&#64;maythiwat</sub> | **115** | 24 | <sub>Chiang Mai, Thailand</sub> |
 | 255 | [Dustin Yuchen Teng](https://github.com/danyuchn) <sub>&#64;danyuchn</sub> | **114** | 28 | <sub>Bangkok, Thailand</sub> |
 | 256 | [Sarin Na Wangkanai](https://github.com/wangkanai) <sub>&#64;wangkanai</sub> | **114** | 26 | <sub>Thailand</sub> |
-| 257 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **113** | 220 | <sub>Bangkok, Thailand</sub> |
-| 258 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **113** | 87 | <sub>Bangkok, Thailand</sub> |
-| 259 | [Atten/HS5TQA](https://github.com/nakhonthai) <sub>&#64;nakhonthai</sub> | **113** | 83 | <sub>Bangkok Thailand.</sub> |
-| 260 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
-| 261 | [Thapakon Niwongsa](https://github.com/Thapakon-thai) <sub>&#64;Thapakon-thai</sub> | **113** | 7 | <sub>Thailand</sub> |
+| 257 | [Thapakon Niwongsa](https://github.com/Thapakon-thai) <sub>&#64;Thapakon-thai</sub> | **114** | 7 | <sub>Thailand</sub> |
+| 258 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **113** | 221 | <sub>Bangkok, Thailand</sub> |
+| 259 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **113** | 87 | <sub>Bangkok, Thailand</sub> |
+| 260 | [Atten/HS5TQA](https://github.com/nakhonthai) <sub>&#64;nakhonthai</sub> | **113** | 83 | <sub>Bangkok Thailand.</sub> |
+| 261 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
 | 262 | [Jose Barbosa](https://github.com/kidchenko) <sub>&#64;kidchenko</sub> | **112** | 120 | <sub>Bangkok</sub> |
 | 263 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **112** | 64 | <sub>Bangkok Thailand</sub> |
 | 264 | [Jirayut Nimsaeng (Dear)](https://github.com/winggundamth) <sub>&#64;winggundamth</sub> | **112** | 38 | <sub>Bangkok, Thailand</sub> |

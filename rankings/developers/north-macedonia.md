@@ -612,31 +612,31 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/ewigelisse"><img src="https://avatars.githubusercontent.com/u/127046210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ewigelisse"><b>Muhterem Hoser</b></a><br><sub>&#64;ewigelisse</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">6</td>
-<td><sub>North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/dragansah"><img src="https://avatars.githubusercontent.com/u/474636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dragansah"><b>Dragan Sahpaski</b></a><br><sub>&#64;dragansah</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">28</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/arsovskidario"><img src="https://avatars.githubusercontent.com/u/29378234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsovskidario"><b>Dario Arsovski</b></a><br><sub>&#64;arsovskidario</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">15</td>
 <td><sub>Kumanovo, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Darko"><img src="https://avatars.githubusercontent.com/u/10568927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darko"><b>Darko Efremov</b></a><br><sub>&#64;Darko</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">10</td>
 <td><sub>Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/ewigelisse"><img src="https://avatars.githubusercontent.com/u/127046210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ewigelisse"><b>Muhterem Hoser</b></a><br><sub>&#64;ewigelisse</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">6</td>
+<td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>

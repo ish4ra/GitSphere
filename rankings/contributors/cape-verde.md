@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/raphaelvigee"><img src="https://avatars.githubusercontent.com/u/6249491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelvigee"><b>Raphaël Vigée</b></a><br><sub>&#64;raphaelvigee · 69 followers</sub></td>
-<td align="right"><b>2,132</b></td>
-<td align="right">1,136</td>
-<td align="right">941</td>
-<td align="right">29</td>
-<td align="right">24</td>
+<td align="right"><b>2,287</b></td>
+<td align="right">1,203</td>
+<td align="right">1,018</td>
+<td align="right">33</td>
+<td align="right">31</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1056,7 +1056,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **941** | #3 |
+| 🥇 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **1,018** | #3 |
 | 🥈 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **815** | #2 |
 | 🥉 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **565** | #1 |
 | 4 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **191** | #6 |
@@ -1074,7 +1074,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **29** | #3 |
+| 🥇 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **33** | #3 |
 | 🥈 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **22** | #1 |
 | 🥉 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **13** | #6 |
 | 4 | [Tiago](https://github.com/TiagoDongo) <sub>&#64;TiagoDongo</sub> | **10** | #30 |
@@ -1097,7 +1097,7 @@
 | 🥉 | [Benjamin C. Soosay Iwuchukwu](https://github.com/Benjaminsoosay) <sub>&#64;Benjaminsoosay</sub> | **63** | #10 |
 | 4 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **37** | #1 |
 | 5 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **37** | #14 |
-| 6 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **24** | #3 |
+| 6 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **31** | #3 |
 | 7 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **9** | #7 |
 | 8 | [Tiago Pires](https://github.com/tiagorspires) <sub>&#64;tiagorspires</sub> | **8** | #52 |
 | 9 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **7** | #6 |

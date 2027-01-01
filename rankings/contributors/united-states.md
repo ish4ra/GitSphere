@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>829</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.9M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>829</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.0M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/US.json">JSON</a>
 
 </div>
 
@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/joelparkerhenderson"><img src="https://avatars.githubusercontent.com/u/27145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelparkerhenderson"><b>Joel Parker Henderson</b></a><br><sub>&#64;joelparkerhenderson · 1,757 followers</sub></td>
+<td align="right"><b>45,128</b></td>
+<td align="right">44,046</td>
+<td align="right">914</td>
+<td align="right">15</td>
+<td align="right">42</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/tony"><img src="https://avatars.githubusercontent.com/u/26336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tony"><b>Tony Narlock</b></a><br><sub>&#64;tony · 424 followers</sub></td>
 <td align="right"><b>44,815</b></td>
 <td align="right">37,950</td>
 <td align="right">4,463</td>
 <td align="right">37</td>
 <td align="right">2,351</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/joelparkerhenderson"><img src="https://avatars.githubusercontent.com/u/27145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelparkerhenderson"><b>Joel Parker Henderson</b></a><br><sub>&#64;joelparkerhenderson · 1,757 followers</sub></td>
-<td align="right"><b>36,869</b></td>
-<td align="right">36,084</td>
-<td align="right">617</td>
-<td align="right">15</td>
-<td align="right">42</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/ccheever"><img src="https://avatars.githubusercontent.com/u/56719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccheever"><b>Charlie Cheever</b></a><br><sub>&#64;ccheever · 757 followers</sub></td>
+<td><a href="https://github.com/ccheever"><img src="https://avatars.githubusercontent.com/u/56719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccheever"><b>Charlie Cheever</b></a><br><sub>&#64;ccheever · 759 followers</sub></td>
 <td align="right"><b>29,309</b></td>
 <td align="right">24,337</td>
 <td align="right">4,521</td>
@@ -512,7 +512,7 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,228 followers</sub></td>
+<td><a href="https://github.com/kentcdodds"><img src="https://avatars.githubusercontent.com/u/1500684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kentcdodds"><b>Kent C. Dodds</b></a><br><sub>&#64;kentcdodds · 36,229 followers</sub></td>
 <td align="right"><b>12,922</b></td>
 <td align="right">7,893</td>
 <td align="right">4,808</td>
@@ -1742,7 +1742,7 @@
 | 7 | [Jorge O. Castro](https://github.com/castrojo) <sub>&#64;castrojo</sub> | **3,063** | #21 |
 | 8 | [Sean Davis](https://github.com/seandavi) <sub>&#64;seandavi</sub> | **2,893** | #48 |
 | 9 | [Mike North](https://github.com/mike-north) <sub>&#64;mike-north</sub> | **2,477** | #50 |
-| 10 | [Tony Narlock](https://github.com/tony) <sub>&#64;tony</sub> | **2,351** | #7 |
+| 10 | [Tony Narlock](https://github.com/tony) <sub>&#64;tony</sub> | **2,351** | #8 |
 
 </details>
 

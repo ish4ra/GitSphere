@@ -626,24 +626,24 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/indexer"><img src="https://avatars.githubusercontent.com/u/1067074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indexer"><b>Indexer</b></a><br><sub>&#64;indexer</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">44</td>
+<td><sub>Yangon Myanmar..</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/kotharthar"><img src="https://avatars.githubusercontent.com/u/780857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kotharthar"><b>Thar Htet</b></a><br><sub>&#64;kotharthar</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">37</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/zwelhtetyan"><img src="https://avatars.githubusercontent.com/u/89287841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zwelhtetyan"><b>Zwel</b></a><br><sub>&#64;zwelhtetyan</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">50</td>
 <td><sub>Bago, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/indexer"><img src="https://avatars.githubusercontent.com/u/1067074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indexer"><b>Indexer</b></a><br><sub>&#64;indexer</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">44</td>
-<td><sub>Yangon Myanmar..</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1675,7 +1675,7 @@
 | Yangon Myanmar | 6 | ▏ | #67 <a href="https://github.com/thetmyoekhaing">&#64;thetmyoekhaing</a> |
 | Myeik | 5 | ▏ | #55 <a href="https://github.com/Kaung-Myat-Hun">&#64;Kaung-Myat-Hun</a> |
 | Rakhine State | 5 | ▏ | #189 <a href="https://github.com/thandar-kw">&#64;thandar-kw</a> |
-| Bago | 3 | ▏ | #88 <a href="https://github.com/zwelhtetyan">&#64;zwelhtetyan</a> |
+| Bago | 3 | ▏ | #89 <a href="https://github.com/zwelhtetyan">&#64;zwelhtetyan</a> |
 | Pyay | 3 | ▏ | #358 <a href="https://github.com/WinKoKoNaing">&#64;WinKoKoNaing</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,295 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 118 of 161 in round 1.
+- Organizations are excluded. 2,296 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 121 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

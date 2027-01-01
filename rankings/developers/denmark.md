@@ -1006,12 +1006,12 @@
 | 364 | [Jan Aagaard Meier](https://github.com/janmeier) <sub>&#64;janmeier</sub> | **110** | 34 | <sub>Denmark</sub> |
 | 365 | [WORLDofPEACE](https://github.com/worldofpeace) <sub>&#64;worldofpeace</sub> | **109** | 133 | <sub>they/them</sub> |
 | 366 | [Carsten Kragelund Jørgensen](https://github.com/nyxkrage) <sub>&#64;nyxkrage</sub> | **109** | 102 | <sub>Denmark</sub> |
-| 367 | [Jonas Rudloff](https://github.com/kokjo) <sub>&#64;kokjo</sub> | **109** | 49 | <sub>Denmark</sub> |
-| 368 | [Asger Nyman Christiansen](https://github.com/asny) <sub>&#64;asny</sub> | **109** | 25 | <sub>Denmark</sub> |
-| 369 | [Dmytro Pasko](https://github.com/dimapasko) <sub>&#64;dimapasko</sub> | **109** | 12 | <sub>Copenhagen, Denmark</sub> |
-| 370 | [Malthe Borch](https://github.com/malthe) <sub>&#64;malthe</sub> | **108** | 185 | <sub>Copenhagen</sub> |
-| 371 | [Mikkel T. Høgh](https://github.com/mikl) <sub>&#64;mikl</sub> | **108** | 153 | <sub>Møn, Denmark</sub> |
-| 372 | [Andri Óskarsson](https://github.com/andrioid) <sub>&#64;andrioid</sub> | **108** | 65 | <sub>Aalborg, Denmark</sub> |
+| 367 | [Andri Óskarsson](https://github.com/andrioid) <sub>&#64;andrioid</sub> | **109** | 65 | <sub>Aalborg, Denmark</sub> |
+| 368 | [Jonas Rudloff](https://github.com/kokjo) <sub>&#64;kokjo</sub> | **109** | 49 | <sub>Denmark</sub> |
+| 369 | [Asger Nyman Christiansen](https://github.com/asny) <sub>&#64;asny</sub> | **109** | 25 | <sub>Denmark</sub> |
+| 370 | [Dmytro Pasko](https://github.com/dimapasko) <sub>&#64;dimapasko</sub> | **109** | 12 | <sub>Copenhagen, Denmark</sub> |
+| 371 | [Malthe Borch](https://github.com/malthe) <sub>&#64;malthe</sub> | **108** | 185 | <sub>Copenhagen</sub> |
+| 372 | [Mikkel T. Høgh](https://github.com/mikl) <sub>&#64;mikl</sub> | **108** | 153 | <sub>Møn, Denmark</sub> |
 | 373 | [Pierre Bresson](https://github.com/PierreBresson) <sub>&#64;PierreBresson</sub> | **108** | 16 | <sub>Copenhagen</sub> |
 | 374 | [Eva Dupont](https://github.com/edupont04) <sub>&#64;edupont04</sub> | **108** | 1 | <sub>Copenhagen, Denmark</sub> |
 | 375 | [Martin Høgh](https://github.com/mapcentia) <sub>&#64;mapcentia</sub> | **107** | 114 | <sub>Aalborg, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
