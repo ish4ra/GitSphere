@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:8302be46"},
 "termIndex": 17,
 "specIndex": 0,
-"active": {"term":"Almaty","kind":"users","queue":[{"metric":[1,1],"created":["2017-05-15T18:53:04Z","2026-12-29T13:46:07Z"],"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-05-15T18:53:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T13:46:07.212Z","stats":{"splits":28,"leaves":26,"pages":94}},
+"active": {"term":"Almaty","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T13:46:07.212Z","stats":{"splits":28,"leaves":28,"pages":100}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":546,"pages":453,"accounts":17466},
+"stats": {"requests":552,"pages":459,"accounts":17715},
 "updatedAt": "2026-12-29T13:46:07.212Z"
 }

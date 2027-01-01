@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/honzajavorek"><img src="https://avatars.githubusercontent.com/u/283441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honzajavorek"><b>Honza Javorek</b></a><br><sub>&#64;honzajavorek · 316 followers</sub></td>
+<td><a href="https://github.com/honzajavorek"><img src="https://avatars.githubusercontent.com/u/283441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honzajavorek"><b>Honza Javorek</b></a><br><sub>&#64;honzajavorek · 317 followers</sub></td>
 <td align="right"><b>4,809</b></td>
 <td align="right">3,838</td>
 <td align="right">590</td>
@@ -1034,9 +1034,9 @@
 | 198 | [Matej Bransky](https://github.com/MatejBransky) <sub>&#64;MatejBransky</sub> | **1,299** | 1,036 | 143 | 67 | 11 |
 | 199 | [Martin Bartoš](https://github.com/mabartos) <sub>&#64;mabartos</sub> | **1,296** | 403 | 309 | 348 | 224 |
 | 200 | [yesseruser](https://github.com/yesseruser) <sub>&#64;yesseruser</sub> | **1,294** | 1,163 | 67 | 5 | 35 |
-| 201 | [Štěpán Krouský](https://github.com/krouskystepan) <sub>&#64;krouskystepan</sub> | **1,275** | 1,102 | 164 | 1 | 1 |
-| 202 | [Honza Kašík](https://github.com/honza-kasik) <sub>&#64;honza-kasik</sub> | **1,274** | 825 | 309 | 87 | 40 |
-| 203 | [Aliaksandr Skuratovich](https://github.com/SkuratovichA) <sub>&#64;SkuratovichA</sub> | **1,272** | 1,003 | 245 | 0 | 15 |
+| 201 | [Honza Kašík](https://github.com/honza-kasik) <sub>&#64;honza-kasik</sub> | **1,274** | 825 | 309 | 87 | 40 |
+| 202 | [Aliaksandr Skuratovich](https://github.com/SkuratovichA) <sub>&#64;SkuratovichA</sub> | **1,272** | 1,003 | 245 | 0 | 15 |
+| 203 | [Štěpán Krouský](https://github.com/krouskystepan) <sub>&#64;krouskystepan</sub> | **1,259** | 1,088 | 164 | 1 | 1 |
 | 204 | [Boris Letocha](https://github.com/Bobris) <sub>&#64;Bobris</sub> | **1,253** | 1,240 | 8 | 3 | 0 |
 | 205 | [sparesparrow](https://github.com/sparesparrow) <sub>&#64;sparesparrow</sub> | **1,236** | 552 | 499 | 9 | 161 |
 | 206 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **1,235** | 952 | 184 | 1 | 38 |

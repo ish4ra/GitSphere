@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/amarjedou1993"><img src="https://avatars.githubusercontent.com/u/31528768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amarjedou1993"><b>Amar</b></a><br><sub>&#64;amarjedou1993</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/sidiya-dev"><img src="https://avatars.githubusercontent.com/u/228447209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidiya-dev"><b>Sidiya</b></a><br><sub>&#64;sidiya-dev</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>mauritania</sub></td>
 </tr>
 <tr>
@@ -788,8 +788,8 @@
 | 154 | [Sidi Sid&#39;Ahmed](https://github.com/sidisid7med) <sub>&#64;sidisid7med</sub> | **3** | 20 | <sub>Nouakchott</sub> |
 | 155 | [Aboubacry Oumar Tall](https://github.com/Aboubacry-Tall) <sub>&#64;Aboubacry-Tall</sub> | **3** | 16 | <sub>Nouakchott</sub> |
 | 156 | [YAHYA ZEGHMANE](https://github.com/yahyazeghmane) <sub>&#64;yahyazeghmane</sub> | **3** | 15 | <sub>NOUADHIBOU-MAURITANIE</sub> |
-| 157 | [MoLemine](https://github.com/MoLemine) <sub>&#64;MoLemine</sub> | **3** | 12 | <sub>Nouakchott</sub> |
-| 158 | [Teyeb&#95;sidi](https://github.com/Teyeb911) <sub>&#64;Teyeb911</sub> | **3** | 12 | <sub>Mauritania</sub> |
+| 157 | [Teyeb&#95;sidi](https://github.com/Teyeb911) <sub>&#64;Teyeb911</sub> | **3** | 13 | <sub>Mauritania</sub> |
+| 158 | [MoLemine](https://github.com/MoLemine) <sub>&#64;MoLemine</sub> | **3** | 12 | <sub>Nouakchott</sub> |
 | 159 | [Eyoub](https://github.com/Eyoubdylla) <sub>&#64;Eyoubdylla</sub> | **3** | 9 | <sub>Mauritanie</sub> |
 | 160 | [Aboubacar AhmedMaouloud](https://github.com/ahmedmaouloud-aboubacar) <sub>&#64;ahmedmaouloud-aboubacar</sub> | **3** | 8 | <sub>Nouakchott-Mauritania</sub> |
 | 161 | [El Mokhtar Sidi](https://github.com/mokhtar-sidi) <sub>&#64;mokhtar-sidi</sub> | **3** | 8 | <sub>Nouakchott, Mauritania</sub> |

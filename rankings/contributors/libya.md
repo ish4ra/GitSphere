@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khengari77"><b>Abdulrahman Khengari</b></a><br><sub>&#64;khengari77 · 38 followers</sub></td>
+<td><a href="https://github.com/khengari77"><img src="https://avatars.githubusercontent.com/u/56775117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khengari77"><b>Abdulrahman Khengari</b></a><br><sub>&#64;khengari77 · 39 followers</sub></td>
 <td align="right"><b>2,268</b></td>
 <td align="right">1,596</td>
 <td align="right">387</td>
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/AbdurahmanAlmehdi"><img src="https://avatars.githubusercontent.com/u/56024526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdurahmanAlmehdi"><b>Abdurahman Ibrahem</b></a><br><sub>&#64;AbdurahmanAlmehdi · 11 followers</sub></td>
+<td><a href="https://github.com/AbdurahmanAlmehdi"><img src="https://avatars.githubusercontent.com/u/56024526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdurahmanAlmehdi"><b>Abdurahman Ibrahem</b></a><br><sub>&#64;AbdurahmanAlmehdi · 14 followers</sub></td>
 <td align="right"><b>1,822</b></td>
 <td align="right">1,385</td>
 <td align="right">277</td>

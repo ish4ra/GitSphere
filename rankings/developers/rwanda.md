@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/itsgratien"><img src="https://avatars.githubusercontent.com/u/27460888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgratien"><b>gratien</b></a><br><sub>&#64;itsgratien</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">74</td>
-<td><sub>Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/nshimiyeemmy"><img src="https://avatars.githubusercontent.com/u/52126336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshimiyeemmy"><b>Nshimiye Emmy</b></a><br><sub>&#64;nshimiyeemmy</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">62</td>
 <td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/itsgratien"><img src="https://avatars.githubusercontent.com/u/27460888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgratien"><b>gratien</b></a><br><sub>&#64;itsgratien</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">74</td>
+<td><sub>Rwanda</sub></td>
 </tr>
 </tbody>
 </table>

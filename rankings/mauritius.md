@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Rife-Tensorrt"><b>yuvraj108c/ComfyUI-Rife-Tensorrt</b></a><br><sub>Ultra fast frame interpolation using Rife Tensorrt inside ComfyUI ⚡</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>

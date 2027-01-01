@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>791</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;199k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>791</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;202k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/MikalaiKryvusha"><img src="https://avatars.githubusercontent.com/u/59587509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikalaiKryvusha"><b>Mikalai Kryvusha</b></a><br><sub>&#64;MikalaiKryvusha · 21 followers</sub></td>
-<td align="right"><b>10,191</b></td>
-<td align="right">9,677</td>
-<td align="right">71</td>
+<td align="right"><b>12,842</b></td>
+<td align="right">12,160</td>
+<td align="right">91</td>
 <td align="right">1</td>
-<td align="right">406</td>
+<td align="right">552</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/AlesiaSherstneva"><img src="https://avatars.githubusercontent.com/u/91740141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlesiaSherstneva"><b>Алеся Шерстнёва</b></a><br><sub>&#64;AlesiaSherstneva · 20 followers</sub></td>
-<td align="right"><b>2,905</b></td>
-<td align="right">2,904</td>
+<td align="right"><b>2,904</b></td>
+<td align="right">2,903</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -206,20 +206,20 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/koloideal"><img src="https://avatars.githubusercontent.com/u/154599184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koloideal"><b>kolo</b></a><br><sub>&#64;koloideal · 32 followers</sub></td>
+<td align="right"><b>1,506</b></td>
+<td align="right">1,361</td>
+<td align="right">108</td>
+<td align="right">20</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/mykytapilec"><img src="https://avatars.githubusercontent.com/u/49827813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mykytapilec"><b>MIKITA PILETS</b></a><br><sub>&#64;mykytapilec · 1 followers</sub></td>
 <td align="right"><b>1,486</b></td>
 <td align="right">998</td>
 <td align="right">439</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/koloideal"><img src="https://avatars.githubusercontent.com/u/154599184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koloideal"><b>kolo</b></a><br><sub>&#64;koloideal · 32 followers</sub></td>
-<td align="right"><b>1,472</b></td>
-<td align="right">1,327</td>
-<td align="right">108</td>
-<td align="right">20</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1006,12 +1006,12 @@
 | 170 | [MOKO](https://github.com/mokoserver) <sub>&#64;mokoserver</sub> | **205** | 185 | 0 | 0 | 0 |
 | 171 | [Vasily Melenchuk](https://github.com/bzzzil) <sub>&#64;bzzzil</sub> | **205** | 145 | 43 | 6 | 8 |
 | 172 | [Dzmitry Neviadomski](https://github.com/nevack) <sub>&#64;nevack</sub> | **205** | 130 | 49 | 18 | 3 |
-| 173 | [Dzmitry Charnukha](https://github.com/lambotik) <sub>&#64;lambotik</sub> | **204** | 199 | 1 | 0 | 0 |
-| 174 | [Andrei Muzarau](https://github.com/amuzarau) <sub>&#64;amuzarau</sub> | **204** | 197 | 0 | 0 | 0 |
-| 175 | [Maksim Sikolenko](https://github.com/masikol) <sub>&#64;masikol</sub> | **203** | 190 | 0 | 0 | 9 |
-| 176 | [gasada](https://github.com/gasada-dev) <sub>&#64;gasada-dev</sub> | **202** | 173 | 19 | 0 | 2 |
-| 177 | [Anton Sergeenkov](https://github.com/ixxvivxxi) <sub>&#64;ixxvivxxi</sub> | **199** | 187 | 2 | 0 | 1 |
-| 178 | [Andrei Kamarou](https://github.com/Wishtrader) <sub>&#64;Wishtrader</sub> | **197** | 167 | 3 | 0 | 0 |
+| 173 | [Andrei Muzarau](https://github.com/amuzarau) <sub>&#64;amuzarau</sub> | **204** | 197 | 0 | 0 | 0 |
+| 174 | [Maksim Sikolenko](https://github.com/masikol) <sub>&#64;masikol</sub> | **203** | 190 | 0 | 0 | 9 |
+| 175 | [gasada](https://github.com/gasada-dev) <sub>&#64;gasada-dev</sub> | **202** | 173 | 19 | 0 | 2 |
+| 176 | [Anton Sergeenkov](https://github.com/ixxvivxxi) <sub>&#64;ixxvivxxi</sub> | **199** | 187 | 2 | 0 | 1 |
+| 177 | [Andrei Kamarou](https://github.com/Wishtrader) <sub>&#64;Wishtrader</sub> | **197** | 167 | 3 | 0 | 0 |
+| 178 | [Dzmitry Charnukha](https://github.com/lambotik) <sub>&#64;lambotik</sub> | **195** | 191 | 1 | 0 | 0 |
 | 179 | [Nikita Puchynski](https://github.com/head-gardener) <sub>&#64;head-gardener</sub> | **192** | 179 | 5 | 0 | 2 |
 | 180 | [Vitaly Kot](https://github.com/vitalycatt) <sub>&#64;vitalycatt</sub> | **190** | 180 | 1 | 0 | 1 |
 | 181 | [dzmitryNz](https://github.com/dzmitryNz) <sub>&#64;dzmitryNz</sub> | **188** | 170 | 10 | 0 | 0 |
@@ -1667,7 +1667,7 @@
 | 6 | [Roman](https://github.com/Nice3point) <sub>&#64;Nice3point</sub> | **759** | #13 |
 | 7 | [Sergey Zakharevich](https://github.com/wobqqq) <sub>&#64;wobqqq</sub> | **576** | #16 |
 | 8 | [Andrei Soroka](https://github.com/JavaCoDED78) <sub>&#64;JavaCoDED78</sub> | **481** | #19 |
-| 9 | [MIKITA PILETS](https://github.com/mykytapilec) <sub>&#64;mykytapilec</sub> | **439** | #21 |
+| 9 | [MIKITA PILETS](https://github.com/mykytapilec) <sub>&#64;mykytapilec</sub> | **439** | #22 |
 | 10 | [Astralcircle](https://github.com/Astralcircle) <sub>&#64;Astralcircle</sub> | **393** | #28 |
 
 </details>
@@ -1698,7 +1698,7 @@
 | 🥇 | [Dmitry Kurochkin](https://github.com/kudima03) <sub>&#64;kudima03</sub> | **1,447** | #1 |
 | 🥈 | [Stanislav Kozachenko](https://github.com/StanislavKozachenko) <sub>&#64;StanislavKozachenko</sub> | **1,006** | #6 |
 | 🥉 | [Kirill Rozov](https://github.com/kirich1409) <sub>&#64;kirich1409</sub> | **979** | #9 |
-| 4 | [Mikalai Kryvusha](https://github.com/MikalaiKryvusha) <sub>&#64;MikalaiKryvusha</sub> | **406** | #2 |
+| 4 | [Mikalai Kryvusha](https://github.com/MikalaiKryvusha) <sub>&#64;MikalaiKryvusha</sub> | **552** | #2 |
 | 5 | [Vitaly Zdanevich](https://github.com/vitaly-zdanevich) <sub>&#64;vitaly-zdanevich</sub> | **214** | #11 |
 | 6 | [Bandarenka Yura](https://github.com/bndby) <sub>&#64;bndby</sub> | **205** | #47 |
 | 7 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **198** | #34 |

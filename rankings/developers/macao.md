@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/raywongstudy"><img src="https://avatars.githubusercontent.com/u/44193890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raywongstudy"><b>Raywong</b></a><br><sub>&#64;raywongstudy</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
@@ -577,66 +577,66 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/RetroZhou"><img src="https://avatars.githubusercontent.com/u/42091637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RetroZhou"><b>RetroZhou</b></a><br><sub>&#64;RetroZhou</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">37</td>
+<td><sub>Macau</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/0xAliya"><img src="https://avatars.githubusercontent.com/u/84666792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xAliya"><b>0xAliya</b></a><br><sub>&#64;0xAliya</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">32</td>
 <td><sub>MACAU</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/lyk7539511"><img src="https://avatars.githubusercontent.com/u/26186177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyk7539511"><b>Yuankun Liu</b></a><br><sub>&#64;lyk7539511</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">23</td>
 <td><sub>Macau S.A.R.</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/ngsiolei"><img src="https://avatars.githubusercontent.com/u/882052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngsiolei"><b>Ng Sio Lei</b></a><br><sub>&#64;ngsiolei</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">21</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/ChrisLeeUM"><img src="https://avatars.githubusercontent.com/u/33370820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisLeeUM"><b>ChrisLee</b></a><br><sub>&#64;ChrisLeeUM</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/dapenghao"><img src="https://avatars.githubusercontent.com/u/34309900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dapenghao"><b>Dapeng Hao</b></a><br><sub>&#64;dapenghao</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">9</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/gestadieu"><img src="https://avatars.githubusercontent.com/u/116859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gestadieu"><b>Gerald Estadieu</b></a><br><sub>&#64;gestadieu</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">8</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/FinalDes"><img src="https://avatars.githubusercontent.com/u/1146609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FinalDes"><b>Alexandre Alonso</b></a><br><sub>&#64;FinalDes</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">71</td>
 <td><sub>Macau</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Abner199"><img src="https://avatars.githubusercontent.com/u/16055614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abner199"><b>NIE WEI</b></a><br><sub>&#64;Abner199</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">54</td>
 <td><sub>University of Macau</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><a href="https://github.com/RetroZhou"><img src="https://avatars.githubusercontent.com/u/42091637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RetroZhou"><b>RetroZhou</b></a><br><sub>&#64;RetroZhou</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">37</td>
-<td><sub>Macau</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -990,16 +990,16 @@
 | 348 | [Haoyu Niu](https://github.com/niuniuhaoyu) <sub>&#64;niuniuhaoyu</sub> | **2** | 10 | <sub>macau</sub> |
 | 349 | [Ip Hou Nam](https://github.com/sandelist) <sub>&#64;sandelist</sub> | **2** | 10 | <sub>Macau</sub> |
 | 350 | [Xingyuan Lin](https://github.com/suolun) <sub>&#64;suolun</sub> | **2** | 10 | <sub>Macau</sub> |
-| 351 | [Dash](https://github.com/DamonXie11) <sub>&#64;DamonXie11</sub> | **2** | 8 | <sub>Macau</sub> |
-| 352 | [WEI.Tengbin](https://github.com/dhwtb2009) <sub>&#64;dhwtb2009</sub> | **2** | 8 | <sub>University of Macau Avenida da…</sub> |
-| 353 | [Jiachen Zhong](https://github.com/julightzhong10) <sub>&#64;julightzhong10</sub> | **2** | 8 | <sub>Weifang-&gt;Macao-&gt;LA-&gt;Shanghai</sub> |
-| 354 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **2** | 8 | <sub>Macau</sub> |
-| 355 | [LIU MENG](https://github.com/cityu-lm) <sub>&#64;cityu-lm</sub> | **2** | 7 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
-| 356 | [MayQueen](https://github.com/MayQueen) <sub>&#64;MayQueen</sub> | **2** | 7 | <sub>Macau</sub> |
-| 357 | [Jiang Rui](https://github.com/xxxxxray) <sub>&#64;xxxxxray</sub> | **2** | 7 | <sub>中国澳门特别行政区</sub> |
-| 358 | [Leo](https://github.com/YKunlee) <sub>&#64;YKunlee</sub> | **2** | 7 | <sub>Macau</sub> |
-| 359 | [zhengliang](https://github.com/zggo) <sub>&#64;zggo</sub> | **2** | 7 | <sub>macau</sub> |
-| 360 | [Qi He](https://github.com/Jokersama2021) <sub>&#64;Jokersama2021</sub> | **2** | 6 | <sub>Macau</sub> |
+| 351 | [LIU MENG](https://github.com/cityu-lm) <sub>&#64;cityu-lm</sub> | **2** | 9 | <sub>Avenida Padre Tomás Pereira Tai…</sub> |
+| 352 | [Dash](https://github.com/DamonXie11) <sub>&#64;DamonXie11</sub> | **2** | 8 | <sub>Macau</sub> |
+| 353 | [WEI.Tengbin](https://github.com/dhwtb2009) <sub>&#64;dhwtb2009</sub> | **2** | 8 | <sub>University of Macau Avenida da…</sub> |
+| 354 | [Qi He](https://github.com/Jokersama2021) <sub>&#64;Jokersama2021</sub> | **2** | 8 | <sub>Macau</sub> |
+| 355 | [Jiachen Zhong](https://github.com/julightzhong10) <sub>&#64;julightzhong10</sub> | **2** | 8 | <sub>Weifang-&gt;Macao-&gt;LA-&gt;Shanghai</sub> |
+| 356 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **2** | 8 | <sub>Macau</sub> |
+| 357 | [MayQueen](https://github.com/MayQueen) <sub>&#64;MayQueen</sub> | **2** | 7 | <sub>Macau</sub> |
+| 358 | [Jiang Rui](https://github.com/xxxxxray) <sub>&#64;xxxxxray</sub> | **2** | 7 | <sub>中国澳门特别行政区</sub> |
+| 359 | [Leo](https://github.com/YKunlee) <sub>&#64;YKunlee</sub> | **2** | 7 | <sub>Macau</sub> |
+| 360 | [zhengliang](https://github.com/zggo) <sub>&#64;zggo</sub> | **2** | 7 | <sub>macau</sub> |
 | 361 | [Thomas Wu](https://github.com/thomaswlh) <sub>&#64;thomaswlh</sub> | **2** | 6 | <sub>Macau</sub> |
 | 362 | [LUO YUANG](https://github.com/asidfuah) <sub>&#64;asidfuah</sub> | **2** | 5 | <sub>University of Macau</sub> |
 | 363 | [SakuraTear](https://github.com/SakuraTearDuDu) <sub>&#64;SakuraTearDuDu</sub> | **2** | 5 | <sub>Macao</sub> |
@@ -1666,8 +1666,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| University of Macau | 19 | ████████ | #87 <a href="https://github.com/Abner199">&#64;Abner199</a> |
-| 中国澳门特别行政区 | 16 | ██████▊ | #357 <a href="https://github.com/xxxxxray">&#64;xxxxxray</a> |
+| University of Macau | 19 | ████████ | #88 <a href="https://github.com/Abner199">&#64;Abner199</a> |
+| 中国澳门特别行政区 | 16 | ██████▊ | #358 <a href="https://github.com/xxxxxray">&#64;xxxxxray</a> |
 | Taipa | 10 | ████▎ | #6 <a href="https://github.com/DoongLi">&#64;DoongLi</a> |
 | 中国澳门 | 8 | ███▍ | #427 <a href="https://github.com/bossyufeng">&#64;bossyufeng</a> |
 | Macau SAR van China (MO) | 4 | █▋ | #581 <a href="https://github.com/dimplesgrippen">&#64;dimplesgrippen</a> |

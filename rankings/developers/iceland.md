@@ -368,13 +368,13 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/gaiabulous"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaiabulous"><b>˚⟡🔮 ◞ gaia / elly / earth</b></a><br><sub>&#64;gaiabulous</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">0</td>
 <td><sub>📍﹒ you will usually see me in the solarballs a…</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🩸</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
+<td><a href="https://github.com/CL0UDVEIL"><img src="https://avatars.githubusercontent.com/u/122629336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CL0UDVEIL"><b>. Pip ︵︵︵ 🌹</b></a><br><sub>&#64;CL0UDVEIL</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">1</td>
 <td><sub>𐐩 : Island , docks , md area</sub></td>

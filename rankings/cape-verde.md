@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/Rikinshah787.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rikinshah787/dotpals"><b>Rikinshah787/dotpals</b></a><br><sub>See what your coding agent actually did. A desktop pal and notch for Claude Code, Codex, Cursor, Gemini CLI and any age…</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>

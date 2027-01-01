@@ -909,10 +909,10 @@
 | 267 | [Arilson do Rosário](https://github.com/arilsonjorge1-lang) <sub>&#64;arilsonjorge1-lang</sub> | **0** | 12 | <sub>Mindelo, Cabo Verde</sub> |
 | 268 | [Gabriel Portugal](https://github.com/GabrielPTuga) <sub>&#64;GabrielPTuga</sub> | **0** | 11 | <sub>Cape Verde</sub> |
 | 269 | [Danildo Silva](https://github.com/Homexoe) <sub>&#64;Homexoe</sub> | **0** | 10 | <sub>Cape Verde</sub> |
-| 270 | [Somos.Cv](https://github.com/SomosCv) <sub>&#64;SomosCv</sub> | **0** | 10 | <sub>Praia, Cabo Verde</sub> |
-| 271 | [Anilton Cabral](https://github.com/aniltoncabral) <sub>&#64;aniltoncabral</sub> | **0** | 9 | <sub>Praia, Cabo-Verde</sub> |
-| 272 | [Helton Ribeiro](https://github.com/Heltonrib) <sub>&#64;Heltonrib</sub> | **0** | 9 | <sub>Ilha Santiago Cabo Verde</sub> |
-| 273 | [Marvin Neves](https://github.com/Nivram2001) <sub>&#64;Nivram2001</sub> | **0** | 9 | <sub>Praia, Cabo Verde</sub> |
+| 270 | [Marvin Neves](https://github.com/Nivram2001) <sub>&#64;Nivram2001</sub> | **0** | 10 | <sub>Praia, Cabo Verde</sub> |
+| 271 | [Somos.Cv](https://github.com/SomosCv) <sub>&#64;SomosCv</sub> | **0** | 10 | <sub>Praia, Cabo Verde</sub> |
+| 272 | [Anilton Cabral](https://github.com/aniltoncabral) <sub>&#64;aniltoncabral</sub> | **0** | 9 | <sub>Praia, Cabo-Verde</sub> |
+| 273 | [Helton Ribeiro](https://github.com/Heltonrib) <sub>&#64;Heltonrib</sub> | **0** | 9 | <sub>Ilha Santiago Cabo Verde</sub> |
 | 274 | [Bernaldino centeio Fernandes](https://github.com/DevBernaldino-Fernandes) <sub>&#64;DevBernaldino-Fernandes</sub> | **0** | 8 | <sub>Cabo verde - Praia - Palmarejo…</sub> |
 | 275 | [Kleivy Gomes](https://github.com/KleivyGomes) <sub>&#64;KleivyGomes</sub> | **0** | 8 | <sub>Cape Verde</sub> |
 | 276 | [TJ](https://github.com/quatemu) <sub>&#64;quatemu</sub> | **0** | 8 | <sub>Cape Verde</sub> |

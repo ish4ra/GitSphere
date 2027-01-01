@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟢 963</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟢 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1375,11 +1375,11 @@
 | 725 | [Sahid Villela](https://github.com/sahidv) <sub>&#64;sahidv</sub> | **3** | 7 | <sub>Honduras</sub> |
 | 726 | [Josh Mitchell](https://github.com/thejoshuamitchell) <sub>&#64;thejoshuamitchell</sub> | **3** | 7 | <sub>Honduras</sub> |
 | 727 | [David Fernando Raudales](https://github.com/draudales) <sub>&#64;draudales</sub> | **3** | 6 | <sub>Honduras</sub> |
-| 728 | [Narjell Ebanks](https://github.com/INDIGOAZUL) <sub>&#64;INDIGOAZUL</sub> | **3** | 6 | <sub>Honduras</sub> |
-| 729 | [Leo Torres](https://github.com/l3t022) <sub>&#64;l3t022</sub> | **3** | 6 | <sub>Valle de Angeles, Honduras</sub> |
-| 730 | [Oscar Padilla](https://github.com/0scarpadilla) <sub>&#64;0scarpadilla</sub> | **3** | 5 | <sub>Honduras</sub> |
-| 731 | [Carlos Irias](https://github.com/carlosirias) <sub>&#64;carlosirias</sub> | **3** | 5 | <sub>Catacamas,Olancho</sub> |
-| 732 | [Franshesco Alessandro Ordóñez Molina](https://github.com/franshesco79) <sub>&#64;franshesco79</sub> | **3** | 5 | <sub>Honduras</sub> |
+| 728 | [Franshesco Alessandro Ordóñez Molina](https://github.com/franshesco79) <sub>&#64;franshesco79</sub> | **3** | 6 | <sub>Honduras</sub> |
+| 729 | [Narjell Ebanks](https://github.com/INDIGOAZUL) <sub>&#64;INDIGOAZUL</sub> | **3** | 6 | <sub>Honduras</sub> |
+| 730 | [Leo Torres](https://github.com/l3t022) <sub>&#64;l3t022</sub> | **3** | 6 | <sub>Valle de Angeles, Honduras</sub> |
+| 731 | [Oscar Padilla](https://github.com/0scarpadilla) <sub>&#64;0scarpadilla</sub> | **3** | 5 | <sub>Honduras</sub> |
+| 732 | [Carlos Irias](https://github.com/carlosirias) <sub>&#64;carlosirias</sub> | **3** | 5 | <sub>Catacamas,Olancho</sub> |
 | 733 | [Joaquín Izaguirre](https://github.com/jizaguirreg) <sub>&#64;jizaguirreg</sub> | **3** | 5 | <sub>Honduras, San Pedro Sula</sub> |
 | 734 | [Fredy Acosta](https://github.com/jredyboy) <sub>&#64;jredyboy</sub> | **3** | 5 | <sub>Honduras</sub> |
 | 735 | [Andres Vasquez](https://github.com/oavasquez) <sub>&#64;oavasquez</sub> | **3** | 5 | <sub>Honduras</sub> |

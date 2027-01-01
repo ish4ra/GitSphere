@@ -1232,10 +1232,10 @@
 | 388 | [Fabrizio Diaz](https://github.com/FabriziOki) <sub>&#64;FabriziOki</sub> | **74** | 67 | 0 | 0 | 2 |
 | 389 | [Fito](https://github.com/fito422480) <sub>&#64;fito422480</sub> | **74** | 62 | 0 | 0 | 0 |
 | 390 | [Julio Guerrero](https://github.com/sho220183) <sub>&#64;sho220183</sub> | **74** | 46 | 16 | 0 | 0 |
-| 391 | [Osmar Gonzalez](https://github.com/oegpyg) <sub>&#64;oegpyg</sub> | **73** | 68 | 0 | 0 | 0 |
-| 392 | [Victor Riveros](https://github.com/vdriveros) <sub>&#64;vdriveros</sub> | **73** | 67 | 0 | 0 | 0 |
-| 393 | [Björn Schmidtke](https://github.com/pA1nD) <sub>&#64;pA1nD</sub> | **73** | 60 | 2 | 0 | 1 |
-| 394 | [Héctor Ramiro Estigarribia Barreto](https://github.com/hectorpyco) <sub>&#64;hectorpyco</sub> | **72** | 68 | 0 | 0 | 0 |
+| 391 | [Héctor Ramiro Estigarribia Barreto](https://github.com/hectorpyco) <sub>&#64;hectorpyco</sub> | **73** | 68 | 0 | 0 | 0 |
+| 392 | [Osmar Gonzalez](https://github.com/oegpyg) <sub>&#64;oegpyg</sub> | **73** | 68 | 0 | 0 | 0 |
+| 393 | [Victor Riveros](https://github.com/vdriveros) <sub>&#64;vdriveros</sub> | **73** | 67 | 0 | 0 | 0 |
+| 394 | [Björn Schmidtke](https://github.com/pA1nD) <sub>&#64;pA1nD</sub> | **73** | 60 | 2 | 0 | 1 |
 | 395 | [Victor Avila](https://github.com/Victor211) <sub>&#64;Victor211</sub> | **72** | 68 | 0 | 0 | 0 |
 | 396 | [Andrew Halley](https://github.com/Kuroashi1995) <sub>&#64;Kuroashi1995</sub> | **71** | 68 | 0 | 0 | 0 |
 | 397 | [RobertM](https://github.com/robertdmr) <sub>&#64;robertdmr</sub> | **71** | 68 | 0 | 0 | 0 |
@@ -1648,21 +1648,21 @@
 | 788 | [Nahuel Cabral](https://github.com/bearcito) <sub>&#64;bearcito</sub> | **11** | 9 | 1 | 0 | 0 |
 | 789 | [Italo Golin](https://github.com/xbacon14) <sub>&#64;xbacon14</sub> | **11** | 9 | 1 | 0 | 0 |
 | 790 | [Ramón López Castiñeira](https://github.com/ramoncasti) <sub>&#64;ramoncasti</sub> | **11** | 9 | 0 | 0 | 0 |
-| 791 | [Julio](https://github.com/jotur96) <sub>&#64;jotur96</sub> | **11** | 8 | 0 | 0 | 1 |
-| 792 | [Edu Escobar](https://github.com/eduescobarpy) <sub>&#64;eduescobarpy</sub> | **11** | 8 | 0 | 0 | 0 |
-| 793 | [Carlos Silva](https://github.com/starkgines) <sub>&#64;starkgines</sub> | **11** | 7 | 0 | 0 | 0 |
-| 794 | [David Páez](https://github.com/paezdavid) <sub>&#64;paezdavid</sub> | **11** | 6 | 3 | 0 | 0 |
-| 795 | [Kharma](https://github.com/KharmaDev) <sub>&#64;KharmaDev</sub> | **11** | 5 | 0 | 0 | 0 |
-| 796 | [Sergio Alcaraz](https://github.com/sergioalcaraz) <sub>&#64;sergioalcaraz</sub> | **11** | 3 | 4 | 0 | 0 |
-| 797 | [Juan Carlos YJ Lin](https://github.com/juancarloslin) <sub>&#64;juancarloslin</sub> | **11** | 2 | 0 | 0 | 0 |
-| 798 | [BlackZoneJweak](https://github.com/BlackZoneJweak) <sub>&#64;BlackZoneJweak</sub> | **11** | 0 | 0 | 0 | 0 |
-| 799 | [Lex is Candy](https://github.com/LexisCandyShip) <sub>&#64;LexisCandyShip</sub> | **11** | 0 | 0 | 0 | 0 |
-| 800 | [arields](https://github.com/arields-py) <sub>&#64;arields-py</sub> | **11** | 0 | 0 | 0 | 0 |
-| 801 | [Ronald Riveros](https://github.com/r0npy) <sub>&#64;r0npy</sub> | **10** | 9 | 0 | 0 | 0 |
-| 802 | [Fernando Escurra](https://github.com/FernandoEscurra96) <sub>&#64;FernandoEscurra96</sub> | **10** | 9 | 0 | 0 | 0 |
-| 803 | [Sofia Espinola](https://github.com/leoegonz) <sub>&#64;leoegonz</sub> | **10** | 9 | 0 | 0 | 0 |
-| 804 | [Ignacio Rojas](https://github.com/imroca) <sub>&#64;imroca</sub> | **10** | 8 | 0 | 0 | 2 |
-| 805 | [Pablo Ortega](https://github.com/ortegaps) <sub>&#64;ortegaps</sub> | **10** | 8 | 1 | 0 | 0 |
+| 791 | [Edu Escobar](https://github.com/eduescobarpy) <sub>&#64;eduescobarpy</sub> | **11** | 8 | 0 | 0 | 0 |
+| 792 | [Carlos Silva](https://github.com/starkgines) <sub>&#64;starkgines</sub> | **11** | 7 | 0 | 0 | 0 |
+| 793 | [David Páez](https://github.com/paezdavid) <sub>&#64;paezdavid</sub> | **11** | 6 | 3 | 0 | 0 |
+| 794 | [Kharma](https://github.com/KharmaDev) <sub>&#64;KharmaDev</sub> | **11** | 5 | 0 | 0 | 0 |
+| 795 | [Sergio Alcaraz](https://github.com/sergioalcaraz) <sub>&#64;sergioalcaraz</sub> | **11** | 3 | 4 | 0 | 0 |
+| 796 | [Juan Carlos YJ Lin](https://github.com/juancarloslin) <sub>&#64;juancarloslin</sub> | **11** | 2 | 0 | 0 | 0 |
+| 797 | [BlackZoneJweak](https://github.com/BlackZoneJweak) <sub>&#64;BlackZoneJweak</sub> | **11** | 0 | 0 | 0 | 0 |
+| 798 | [Lex is Candy](https://github.com/LexisCandyShip) <sub>&#64;LexisCandyShip</sub> | **11** | 0 | 0 | 0 | 0 |
+| 799 | [arields](https://github.com/arields-py) <sub>&#64;arields-py</sub> | **11** | 0 | 0 | 0 | 0 |
+| 800 | [Ronald Riveros](https://github.com/r0npy) <sub>&#64;r0npy</sub> | **10** | 9 | 0 | 0 | 0 |
+| 801 | [Fernando Escurra](https://github.com/FernandoEscurra96) <sub>&#64;FernandoEscurra96</sub> | **10** | 9 | 0 | 0 | 0 |
+| 802 | [Sofia Espinola](https://github.com/leoegonz) <sub>&#64;leoegonz</sub> | **10** | 9 | 0 | 0 | 0 |
+| 803 | [Ignacio Rojas](https://github.com/imroca) <sub>&#64;imroca</sub> | **10** | 8 | 0 | 0 | 2 |
+| 804 | [Pablo Ortega](https://github.com/ortegaps) <sub>&#64;ortegaps</sub> | **10** | 8 | 1 | 0 | 0 |
+| 805 | [Julio](https://github.com/jotur96) <sub>&#64;jotur96</sub> | **10** | 8 | 0 | 0 | 0 |
 | 806 | [Cesar Alejandro Reina Morinigo](https://github.com/Promipi) <sub>&#64;Promipi</sub> | **10** | 7 | 0 | 0 | 0 |
 | 807 | [Julio César Saucedo González](https://github.com/juliocsg) <sub>&#64;juliocsg</sub> | **10** | 6 | 0 | 0 | 0 |
 | 808 | [Rebecca Vázquez Torales](https://github.com/Rebeccatj) <sub>&#64;Rebeccatj</sub> | **10** | 6 | 0 | 0 | 0 |

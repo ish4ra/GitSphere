@@ -818,18 +818,18 @@
 | 184 | [Tyler Gannon](https://github.com/tylergannon) <sub>&#64;tylergannon</sub> | **29** | 88 | <sub>Santa Ana, Costa Rica</sub> |
 | 185 | [Kesymaru](https://github.com/Kesymaru) <sub>&#64;Kesymaru</sub> | **29** | 87 | <sub>Costa Rica</sub> |
 | 186 | [Casey R](https://github.com/caser) <sub>&#64;caser</sub> | **29** | 45 | <sub>Costa Rica</sub> |
-| 187 | [Marcelo Retana](https://github.com/m-ret) <sub>&#64;m-ret</sub> | **29** | 36 | <sub>Costa Rica</sub> |
-| 188 | [Abdel](https://github.com/abdelav) <sub>&#64;abdelav</sub> | **29** | 30 | <sub>Costa Rica</sub> |
-| 189 | [Daniel Saavedra](https://github.com/mantrax314) <sub>&#64;mantrax314</sub> | **29** | 30 | <sub>Costa Rica</sub> |
-| 190 | [Alejandro Bermúdez Vargas](https://github.com/mejorandro) <sub>&#64;mejorandro</sub> | **29** | 21 | <sub>Costa Rica</sub> |
-| 191 | [Emi GM](https://github.com/aka-emi) <sub>&#64;aka-emi</sub> | **29** | 9 | <sub>Costa Rica</sub> |
-| 192 | [DevCheck](https://github.com/StevensBenavides) <sub>&#64;StevensBenavides</sub> | **28** | 282 | <sub>Heredia, Costa Rica</sub> |
-| 193 | [Jonathan Villalobos Mora](https://github.com/MuscleGeek) <sub>&#64;MuscleGeek</sub> | **28** | 70 | <sub>Costa Rica</sub> |
-| 194 | [Juan Carballo](https://github.com/juaquercv) <sub>&#64;juaquercv</sub> | **28** | 66 | <sub>Costa Rica</sub> |
-| 195 | [Juan Arce](https://github.com/arcesoftware) <sub>&#64;arcesoftware</sub> | **28** | 55 | <sub>Costa Rica</sub> |
-| 196 | [Fabian Conejo](https://github.com/facose) <sub>&#64;facose</sub> | **28** | 55 | <sub>San Jose, Costa Rica</sub> |
-| 197 | [Brandon Carrillo Álvarez](https://github.com/BrandonJafeth) <sub>&#64;BrandonJafeth</sub> | **28** | 53 | <sub>Costa Rica</sub> |
-| 198 | [Joseph Vargas](https://github.com/JosephTico) <sub>&#64;JosephTico</sub> | **28** | 45 | <sub>Costa Rica</sub> |
+| 187 | [Joseph Vargas](https://github.com/JosephTico) <sub>&#64;JosephTico</sub> | **29** | 45 | <sub>Costa Rica</sub> |
+| 188 | [Marcelo Retana](https://github.com/m-ret) <sub>&#64;m-ret</sub> | **29** | 36 | <sub>Costa Rica</sub> |
+| 189 | [Abdel](https://github.com/abdelav) <sub>&#64;abdelav</sub> | **29** | 30 | <sub>Costa Rica</sub> |
+| 190 | [Daniel Saavedra](https://github.com/mantrax314) <sub>&#64;mantrax314</sub> | **29** | 30 | <sub>Costa Rica</sub> |
+| 191 | [Alejandro Bermúdez Vargas](https://github.com/mejorandro) <sub>&#64;mejorandro</sub> | **29** | 21 | <sub>Costa Rica</sub> |
+| 192 | [Emi GM](https://github.com/aka-emi) <sub>&#64;aka-emi</sub> | **29** | 9 | <sub>Costa Rica</sub> |
+| 193 | [DevCheck](https://github.com/StevensBenavides) <sub>&#64;StevensBenavides</sub> | **28** | 282 | <sub>Heredia, Costa Rica</sub> |
+| 194 | [Jonathan Villalobos Mora](https://github.com/MuscleGeek) <sub>&#64;MuscleGeek</sub> | **28** | 70 | <sub>Costa Rica</sub> |
+| 195 | [Juan Carballo](https://github.com/juaquercv) <sub>&#64;juaquercv</sub> | **28** | 66 | <sub>Costa Rica</sub> |
+| 196 | [Juan Arce](https://github.com/arcesoftware) <sub>&#64;arcesoftware</sub> | **28** | 55 | <sub>Costa Rica</sub> |
+| 197 | [Fabian Conejo](https://github.com/facose) <sub>&#64;facose</sub> | **28** | 55 | <sub>San Jose, Costa Rica</sub> |
+| 198 | [Brandon Carrillo Álvarez](https://github.com/BrandonJafeth) <sub>&#64;BrandonJafeth</sub> | **28** | 53 | <sub>Costa Rica</sub> |
 | 199 | [Carlos Luis Rojas Aragonés](https://github.com/crojasaragonez) <sub>&#64;crojasaragonez</sub> | **28** | 42 | <sub>Costa Rica</sub> |
 | 200 | [Kenneth P. Barquero](https://github.com/kenpb) <sub>&#64;kenpb</sub> | **28** | 41 | <sub>Cartago, Costa Rica</sub> |
 | 201 | [José Pablo Ramírez Vargas](https://github.com/webJose) <sub>&#64;webJose</sub> | **28** | 30 | <sub>Costa Rica</sub> |
@@ -897,7 +897,7 @@
 | 255 | [Kevin Aguilar](https://github.com/KaguilarA) <sub>&#64;KaguilarA</sub> | **23** | 51 | <sub>San José, Costa Rica</sub> |
 | 256 | [Maikel Mendez](https://github.com/maikelonu) <sub>&#64;maikelonu</sub> | **23** | 33 | <sub>Costa Rica</sub> |
 | 257 | [diego](https://github.com/greenscript) <sub>&#64;greenscript</sub> | **23** | 30 | <sub>San José, Costa Rica.</sub> |
-| 258 | [Jose Pablo Feng](https://github.com/JPF3N998) <sub>&#64;JPF3N998</sub> | **23** | 24 | <sub>Costa Rica</sub> |
+| 258 | [JP Feng](https://github.com/JPF3N998) <sub>&#64;JPF3N998</sub> | **23** | 25 | <sub>Costa Rica</sub> |
 | 259 | [Leiner117](https://github.com/Leiner117) <sub>&#64;Leiner117</sub> | **23** | 21 | <sub>Costa Rica</sub> |
 | 260 | [Jose Bogarín Solano](https://github.com/jbogarin) <sub>&#64;jbogarin</sub> | **23** | 18 | <sub>Costa Rica</sub> |
 | 261 | [Daniel Araya](https://github.com/arayaroma) <sub>&#64;arayaroma</sub> | **23** | 15 | <sub>Costa Rica</sub> |
@@ -1563,9 +1563,9 @@
 | 905 | [Sammy Arburola](https://github.com/vainillaGlasses) <sub>&#64;vainillaGlasses</sub> | **8** | 26 | <sub>Costa Rica</sub> |
 | 906 | [Fabian A. Solano Madriz](https://github.com/dutsuwak) <sub>&#64;dutsuwak</sub> | **8** | 25 | <sub>Costa Rica</sub> |
 | 907 | [Federico Torres](https://github.com/Fedetorres210) <sub>&#64;Fedetorres210</sub> | **8** | 25 | <sub>San Jose, Costa Rica</sub> |
-| 908 | [Marco Sanabria](https://github.com/Maximus1285) <sub>&#64;Maximus1285</sub> | **8** | 25 | <sub>Costa Rica, Cartago</sub> |
-| 909 | [Adán Mora-Fallas](https://github.com/AdanMora) <sub>&#64;AdanMora</sub> | **8** | 24 | <sub>Costa Rica</sub> |
-| 910 | [Gezele14](https://github.com/Gezele14) <sub>&#64;Gezele14</sub> | **8** | 24 | <sub>Costa Rica</sub> |
+| 908 | [Gezele14](https://github.com/Gezele14) <sub>&#64;Gezele14</sub> | **8** | 25 | <sub>Costa Rica</sub> |
+| 909 | [Marco Sanabria](https://github.com/Maximus1285) <sub>&#64;Maximus1285</sub> | **8** | 25 | <sub>Costa Rica, Cartago</sub> |
+| 910 | [Adán Mora-Fallas](https://github.com/AdanMora) <sub>&#64;AdanMora</sub> | **8** | 24 | <sub>Costa Rica</sub> |
 | 911 | [KERIL VALLE VASQUEZ](https://github.com/Keril-valle) <sub>&#64;Keril-valle</sub> | **8** | 24 | <sub>Costa Rica</sub> |
 | 912 | [Jose Pablo Brenes Alfaro](https://github.com/PabloBrenesA97) <sub>&#64;PabloBrenesA97</sub> | **8** | 24 | <sub>San Jose, Costa Rica</sub> |
 | 913 | [Sebastian Zumbado](https://github.com/S3B4SZ17) <sub>&#64;S3B4SZ17</sub> | **8** | 24 | <sub>Costa Rica</sub> |

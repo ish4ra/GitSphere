@@ -852,8 +852,8 @@
 | 218 | [azimjon-nematov](https://github.com/azimjon-nematov) <sub>&#64;azimjon-nematov</sub> | **10** | 13 | <sub>Tajikistan</sub> |
 | 219 | [George](https://github.com/OdinManiac) <sub>&#64;OdinManiac</sub> | **10** | 11 | <sub>Tajikistan</sub> |
 | 220 | [Fitrat Gulmamadov](https://github.com/fitratgulmamadov) <sub>&#64;fitratgulmamadov</sub> | **10** | 10 | <sub>Dushanbe, Tajikistan</sub> |
-| 221 | [Shohrukh Ahrorzoda](https://github.com/ahrorzoda) <sub>&#64;ahrorzoda</sub> | **10** | 9 | <sub>Dushanbe</sub> |
-| 222 | [Shahrom Kurbonov](https://github.com/shahromako) <sub>&#64;shahromako</sub> | **10** | 9 | <sub>Tajikistan, Dushanbe</sub> |
+| 221 | [Shahrom Kurbonov](https://github.com/shahromako) <sub>&#64;shahromako</sub> | **10** | 10 | <sub>Tajikistan, Dushanbe</sub> |
+| 222 | [Shohrukh Ahrorzoda](https://github.com/ahrorzoda) <sub>&#64;ahrorzoda</sub> | **10** | 9 | <sub>Dushanbe</sub> |
 | 223 | [zeecher Game](https://github.com/zeecher) <sub>&#64;zeecher</sub> | **10** | 9 | <sub>Tajikistan, Dushanbe</sub> |
 | 224 | [Nurmuhammad Rabiev](https://github.com/rabievn) <sub>&#64;rabievn</sub> | **10** | 8 | <sub>Tajikistan</sub> |
 | 225 | [Yorzoda Behzod](https://github.com/Yorzoda) <sub>&#64;Yorzoda</sub> | **10** | 8 | <sub>Tajikistan</sub> |

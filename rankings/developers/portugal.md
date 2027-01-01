@@ -901,9 +901,9 @@
 | 259 | [Rui Antunes](https://github.com/ruiantunes) <sub>&#64;ruiantunes</sub> | **167** | 9 | <sub>Aveiro, Portugal</sub> |
 | 260 | [James Campbell](https://github.com/jcampbell05) <sub>&#64;jcampbell05</sub> | **166** | 115 | <sub>Lisbon, Portugal</sub> |
 | 261 | [David Alves de Souza](https://github.com/davidalves1) <sub>&#64;davidalves1</sub> | **165** | 253 | <sub>Porto - PT</sub> |
-| 262 | [Joaquim Rocha](https://github.com/joaquimrocha) <sub>&#64;joaquimrocha</sub> | **165** | 55 | <sub>Portugal</sub> |
-| 263 | [José Carneiro](https://github.com/josecarneiro) <sub>&#64;josecarneiro</sub> | **164** | 167 | <sub>Lisbon, Portugal</sub> |
-| 264 | [kaká cordovil](https://github.com/kakacordovil) <sub>&#64;kakacordovil</sub> | **164** | 78 | <sub>Porto, Portugal</sub> |
+| 262 | [kaká cordovil](https://github.com/kakacordovil) <sub>&#64;kakacordovil</sub> | **165** | 78 | <sub>Porto, Portugal</sub> |
+| 263 | [Joaquim Rocha](https://github.com/joaquimrocha) <sub>&#64;joaquimrocha</sub> | **165** | 55 | <sub>Portugal</sub> |
+| 264 | [José Carneiro](https://github.com/josecarneiro) <sub>&#64;josecarneiro</sub> | **164** | 167 | <sub>Lisbon, Portugal</sub> |
 | 265 | [Vitor George](https://github.com/vgeorge) <sub>&#64;vgeorge</sub> | **164** | 26 | <sub>Portugal</sub> |
 | 266 | [Francisco Cabrita](https://github.com/include) <sub>&#64;include</sub> | **163** | 31 | <sub>Porto, Portugal</sub> |
 | 267 | [Rui Ferrão](https://github.com/ferrao) <sub>&#64;ferrao</sub> | **161** | 90 | <sub>Portugal</sub> |
@@ -1171,11 +1171,11 @@
 | 521 | [James Homer](https://github.com/homerjam) <sub>&#64;homerjam</sub> | **98** | 191 | <sub>Lisbon, Portugal</sub> |
 | 522 | [Albert Tugushev](https://github.com/atugushev) <sub>&#64;atugushev</sub> | **98** | 92 | <sub>Portugal</sub> |
 | 523 | [Ricardo Barros](https://github.com/ricardofbarros) <sub>&#64;ricardofbarros</sub> | **98** | 64 | <sub>Lisbon, Portugal</sub> |
-| 524 | [Daniel Leal](https://github.com/danielgek) <sub>&#64;danielgek</sub> | **98** | 52 | <sub>Lisbon, Portugal</sub> |
-| 525 | [Joaquim](https://github.com/joa-quim) <sub>&#64;joa-quim</sub> | **98** | 25 | <sub>Faro, Portugal</sub> |
-| 526 | [MiguelNdeCarvalho](https://github.com/MiguelNdeCarvalho) <sub>&#64;MiguelNdeCarvalho</sub> | **97** | 99 | <sub>Portugal</sub> |
-| 527 | [Dani](https://github.com/Ca-moes) <sub>&#64;Ca-moes</sub> | **97** | 83 | <sub>Porto, Portugal</sub> |
-| 528 | [Binny V A](https://github.com/binnyva) <sub>&#64;binnyva</sub> | **97** | 67 | <sub>Lisbon, Portugal</sub> |
+| 524 | [Joaquim](https://github.com/joa-quim) <sub>&#64;joa-quim</sub> | **98** | 25 | <sub>Faro, Portugal</sub> |
+| 525 | [MiguelNdeCarvalho](https://github.com/MiguelNdeCarvalho) <sub>&#64;MiguelNdeCarvalho</sub> | **97** | 99 | <sub>Portugal</sub> |
+| 526 | [Dani](https://github.com/Ca-moes) <sub>&#64;Ca-moes</sub> | **97** | 83 | <sub>Porto, Portugal</sub> |
+| 527 | [Binny V A](https://github.com/binnyva) <sub>&#64;binnyva</sub> | **97** | 67 | <sub>Lisbon, Portugal</sub> |
+| 528 | [Daniel Leal](https://github.com/danielgek) <sub>&#64;danielgek</sub> | **97** | 53 | <sub>Lisbon, Portugal</sub> |
 | 529 | [José Gonçalves](https://github.com/jgoncalves8080) <sub>&#64;jgoncalves8080</sub> | **97** | 51 | <sub>Porto, Portugal</sub> |
 | 530 | [Renan Santana](https://github.com/prenansantana) <sub>&#64;prenansantana</sub> | **97** | 50 | <sub>Covilhã - Castelo Branco - Port…</sub> |
 | 531 | [Exey Panteleev](https://github.com/Exey) <sub>&#64;Exey</sub> | **97** | 33 | <sub>Madeira, Portugal</sub> |

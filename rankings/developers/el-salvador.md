@@ -764,7 +764,7 @@
 | 130 | [Jared Martinez](https://github.com/jaredcsv) <sub>&#64;jaredcsv</sub> | **33** | 17 | <sub>El Salvador</sub> |
 | 131 | [Edwin Díaz](https://github.com/DiazzzDev) <sub>&#64;DiazzzDev</sub> | **33** | 14 | <sub>El Salvador</sub> |
 | 132 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **32** | 46 | <sub>El Salvador</sub> |
-| 133 | [Jorge Monge](https://github.com/Monge1h) <sub>&#64;Monge1h</sub> | **32** | 38 | <sub>El Salvador</sub> |
+| 133 | [Jorge Monge](https://github.com/Monge1h) <sub>&#64;Monge1h</sub> | **32** | 39 | <sub>El Salvador</sub> |
 | 134 | [Erick Ventura](https://github.com/erickvh) <sub>&#64;erickvh</sub> | **32** | 21 | <sub>Cuscatlán, El Salvador</sub> |
 | 135 | [Nixie](https://github.com/NixieNixi) <sub>&#64;NixieNixi</sub> | **32** | 13 | <sub>El Salvador</sub> |
 | 136 | [Ritvik Nag](https://github.com/rnag) <sub>&#64;rnag</sub> | **32** | 0 | <sub>Virginia, US</sub> |
@@ -952,8 +952,8 @@
 | 310 | [Eduardo Ezequiel](https://github.com/eduardoezequieel) <sub>&#64;eduardoezequieel</sub> | **15** | 67 | <sub>San Salvador, El Salvador</sub> |
 | 311 | [Frederick Mejia](https://github.com/fjdevel) <sub>&#64;fjdevel</sub> | **15** | 44 | <sub>El Salvador</sub> |
 | 312 | [DennisMartel](https://github.com/DennisMartel) <sub>&#64;DennisMartel</sub> | **15** | 41 | <sub>el salvador</sub> |
-| 313 | [chris zaldana](https://github.com/chriszaldana) <sub>&#64;chriszaldana</sub> | **15** | 38 | <sub>El Salvador</sub> |
-| 314 | [Edgar Fernando Lopez Zavaleta](https://github.com/FerNIX1) <sub>&#64;FerNIX1</sub> | **15** | 38 | <sub>El Salvador/San Salvador</sub> |
+| 313 | [Edgar Fernando Lopez Zavaleta](https://github.com/FerNIX1) <sub>&#64;FerNIX1</sub> | **15** | 39 | <sub>El Salvador/San Salvador</sub> |
+| 314 | [chris zaldana](https://github.com/chriszaldana) <sub>&#64;chriszaldana</sub> | **15** | 38 | <sub>El Salvador</sub> |
 | 315 | [JOSUÉ DANIEL DUEÑAS BOLAÑOS](https://github.com/JosueDuenas1995) <sub>&#64;JosueDuenas1995</sub> | **15** | 33 | <sub>El Salvador</sub> |
 | 316 | [Marcela Rosales](https://github.com/KMarceR) <sub>&#64;KMarceR</sub> | **15** | 32 | <sub>El Salvador</sub> |
 | 317 | [Adonay Gutiérrez](https://github.com/adogrz) <sub>&#64;adogrz</sub> | **15** | 25 | <sub>San Salvador, El Salvador</sub> |

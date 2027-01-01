@@ -945,11 +945,11 @@
 | 109 | [Abderrahim](https://github.com/abderrahim1210) <sub>&#64;abderrahim1210</sub> | **664** | 626 | 0 | 0 | 0 |
 | 110 | [ilyas taouaou](https://github.com/CodesOtakuYT) <sub>&#64;CodesOtakuYT</sub> | **663** | 622 | 2 | 1 | 4 |
 | 111 | [ibrahim sohofi](https://github.com/ibrahimsohofi) <sub>&#64;ibrahimsohofi</sub> | **658** | 644 | 0 | 0 | 0 |
-| 112 | [Ali Yara](https://github.com/aliyara290) <sub>&#64;aliyara290</sub> | **656** | 562 | 78 | 0 | 0 |
-| 113 | [El Bachir](https://github.com/elbachir-one) <sub>&#64;elbachir-one</sub> | **656** | 404 | 248 | 0 | 1 |
-| 114 | [Cortex](https://github.com/Youssef-AMARZOU) <sub>&#64;Youssef-AMARZOU</sub> | **649** | 512 | 49 | 1 | 25 |
-| 115 | [karani Abdellah](https://github.com/KaraniAbdellah) <sub>&#64;KaraniAbdellah</sub> | **646** | 598 | 9 | 0 | 3 |
-| 116 | [Soufiane El hamri](https://github.com/sel-hamr) <sub>&#64;sel-hamr</sub> | **644** | 462 | 89 | 0 | 70 |
+| 112 | [El Bachir](https://github.com/elbachir-one) <sub>&#64;elbachir-one</sub> | **656** | 404 | 248 | 0 | 1 |
+| 113 | [Cortex](https://github.com/Youssef-AMARZOU) <sub>&#64;Youssef-AMARZOU</sub> | **649** | 512 | 49 | 1 | 25 |
+| 114 | [karani Abdellah](https://github.com/KaraniAbdellah) <sub>&#64;KaraniAbdellah</sub> | **646** | 598 | 9 | 0 | 3 |
+| 115 | [Soufiane El hamri](https://github.com/sel-hamr) <sub>&#64;sel-hamr</sub> | **644** | 462 | 89 | 0 | 70 |
+| 116 | [Ali Yara](https://github.com/aliyara290) <sub>&#64;aliyara290</sub> | **642** | 547 | 78 | 0 | 0 |
 | 117 | [vxid](https://github.com/Abdogouhmad) <sub>&#64;Abdogouhmad</sub> | **641** | 485 | 75 | 0 | 64 |
 | 118 | [Zaka Salah Eddine](https://github.com/zakasalaheddine) <sub>&#64;zakasalaheddine</sub> | **635** | 506 | 49 | 1 | 50 |
 | 119 | [Ar7al](https://github.com/AbdelilahOu) <sub>&#64;AbdelilahOu</sub> | **629** | 543 | 51 | 2 | 22 |
@@ -1742,15 +1742,15 @@
 | 882 | [Noureddine Hamid](https://github.com/nhamidn) <sub>&#64;nhamidn</sub> | **23** | 22 | 0 | 0 | 0 |
 | 883 | [Abdelouahed SENANE](https://github.com/Abdelouahed-SENANE) <sub>&#64;Abdelouahed-SENANE</sub> | **23** | 22 | 0 | 0 | 0 |
 | 884 | [Issam ABOULFADL](https://github.com/Issam-AB) <sub>&#64;Issam-AB</sub> | **23** | 21 | 0 | 0 | 0 |
-| 885 | [Laasri Said](https://github.com/Said-laasri) <sub>&#64;Said-laasri</sub> | **23** | 20 | 3 | 0 | 0 |
-| 886 | [Lahcen Lamkirich](https://github.com/LahcenLamkirich) <sub>&#64;LahcenLamkirich</sub> | **23** | 20 | 1 | 0 | 0 |
-| 887 | [abdelhakim benbouanane](https://github.com/mrbenboyy) <sub>&#64;mrbenboyy</sub> | **23** | 19 | 0 | 0 | 0 |
-| 888 | [M&#39;didech Abdelaziz](https://github.com/mdidech) <sub>&#64;mdidech</sub> | **23** | 18 | 0 | 0 | 0 |
-| 889 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **23** | 17 | 0 | 0 | 0 |
-| 890 | [Belasri Imad](https://github.com/belasriimad) <sub>&#64;belasriimad</sub> | **23** | 14 | 0 | 0 | 0 |
-| 891 | [Taha Jadid](https://github.com/tahajadid) <sub>&#64;tahajadid</sub> | **23** | 11 | 10 | 0 | 0 |
-| 892 | [3aMMaRi](https://github.com/ANAS-AAMMARI) <sub>&#64;ANAS-AAMMARI</sub> | **22** | 21 | 0 | 0 | 0 |
-| 893 | [Mohamed yahya](https://github.com/Mohamed-Yahyaa) <sub>&#64;Mohamed-Yahyaa</sub> | **22** | 20 | 0 | 0 | 0 |
+| 885 | [Mohamed yahya](https://github.com/Mohamed-Yahyaa) <sub>&#64;Mohamed-Yahyaa</sub> | **23** | 21 | 0 | 0 | 0 |
+| 886 | [Laasri Said](https://github.com/Said-laasri) <sub>&#64;Said-laasri</sub> | **23** | 20 | 3 | 0 | 0 |
+| 887 | [Lahcen Lamkirich](https://github.com/LahcenLamkirich) <sub>&#64;LahcenLamkirich</sub> | **23** | 20 | 1 | 0 | 0 |
+| 888 | [abdelhakim benbouanane](https://github.com/mrbenboyy) <sub>&#64;mrbenboyy</sub> | **23** | 19 | 0 | 0 | 0 |
+| 889 | [M&#39;didech Abdelaziz](https://github.com/mdidech) <sub>&#64;mdidech</sub> | **23** | 18 | 0 | 0 | 0 |
+| 890 | [Carlos Alognon](https://github.com/Piscarocarlos) <sub>&#64;Piscarocarlos</sub> | **23** | 17 | 0 | 0 | 0 |
+| 891 | [Belasri Imad](https://github.com/belasriimad) <sub>&#64;belasriimad</sub> | **23** | 14 | 0 | 0 | 0 |
+| 892 | [Taha Jadid](https://github.com/tahajadid) <sub>&#64;tahajadid</sub> | **23** | 11 | 10 | 0 | 0 |
+| 893 | [3aMMaRi](https://github.com/ANAS-AAMMARI) <sub>&#64;ANAS-AAMMARI</sub> | **22** | 21 | 0 | 0 | 0 |
 | 894 | [Ramzi Chahbani](https://github.com/Ramzy842) <sub>&#64;Ramzy842</sub> | **22** | 18 | 0 | 0 | 0 |
 | 895 | [ayoub](https://github.com/ayoubelmohamedi) <sub>&#64;ayoubelmohamedi</sub> | **22** | 16 | 1 | 0 | 0 |
 | 896 | [Mounir Ikine](https://github.com/mounirikine) <sub>&#64;mounirikine</sub> | **22** | 16 | 0 | 0 | 0 |
@@ -1876,7 +1876,7 @@
 | 6 | [Abdelkader Boudih](https://github.com/seuros) <sub>&#64;seuros</sub> | **922** | #4 |
 | 7 | [Massine AMAKHTARI](https://github.com/ME-Massine) <sub>&#64;ME-Massine</sub> | **319** | #29 |
 | 8 | [Anass Ez-zouaine](https://github.com/ansezz) <sub>&#64;ansezz</sub> | **279** | #62 |
-| 9 | [El Bachir](https://github.com/elbachir-one) <sub>&#64;elbachir-one</sub> | **248** | #113 |
+| 9 | [El Bachir](https://github.com/elbachir-one) <sub>&#64;elbachir-one</sub> | **248** | #112 |
 | 10 | [Mohamed Rhorba](https://github.com/rhorba) <sub>&#64;rhorba</sub> | **245** | #21 |
 
 </details>

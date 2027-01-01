@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/fede-alvarez"><img src="https://avatars.githubusercontent.com/u/1901780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fede-alvarez"><b>Fede</b></a><br><sub>&#64;fede-alvarez</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">21</td>
+<td><sub>Colonia / Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/SantiagoGdaR"><img src="https://avatars.githubusercontent.com/u/7714322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SantiagoGdaR"><b>Santiago García da Rosa</b></a><br><sub>&#64;SantiagoGdaR</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">21</td>
 <td><sub>Montevideo</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/mirland"><img src="https://avatars.githubusercontent.com/u/8472881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirland"><b>Matías Irland</b></a><br><sub>&#64;mirland</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">61</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/beathyate"><img src="https://avatars.githubusercontent.com/u/119947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beathyate"><b>Gustavo Beathyate</b></a><br><sub>&#64;beathyate</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">30</td>
 <td><sub>Punta del Este, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/fede-alvarez"><img src="https://avatars.githubusercontent.com/u/1901780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fede-alvarez"><b>Fede</b></a><br><sub>&#64;fede-alvarez</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">21</td>
-<td><sub>Colonia / Uruguay</sub></td>
 </tr>
 </tbody>
 </table>

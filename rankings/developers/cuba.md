@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Cabero07"><img src="https://avatars.githubusercontent.com/u/128192925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cabero07"><b>Lázaro Javier</b></a><br><sub>&#64;Cabero07</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">13</td>
-<td><sub>Santa Clara, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/x80486"><img src="https://avatars.githubusercontent.com/u/34633617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x80486"><b>x80486</b></a><br><sub>&#64;x80486</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">2</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/CfM47"><img src="https://avatars.githubusercontent.com/u/127993286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CfM47"><b>Jossué Arteche Muñoz</b></a><br><sub>&#64;CfM47</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">31</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/andaniel05"><img src="https://avatars.githubusercontent.com/u/21297818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andaniel05"><b>Andy Daniel Navarro Taño</b></a><br><sub>&#64;andaniel05</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">25</td>
 <td><sub>Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/SuperiomEx"><img src="https://avatars.githubusercontent.com/u/166497873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuperiomEx"><b>Anthoan de Jesus Linea Perez</b></a><br><sub>&#64;SuperiomEx</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">16</td>
+<td><sub>La Havana</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Anthoan de Jesus Linea Perez](https://github.com/SuperiomEx) <sub>&#64;SuperiomEx</sub> | **24** | 16 | <sub>La Havana</sub> |
-| 102 | [Jackson](https://github.com/jackverneda) <sub>&#64;jackverneda</sub> | **24** | 14 | <sub>La Habana, Cuba</sub> |
+| 101 | [Jackson](https://github.com/jackverneda) <sub>&#64;jackverneda</sub> | **24** | 14 | <sub>La Habana, Cuba</sub> |
+| 102 | [Lázaro Javier Rojas Alonso](https://github.com/Cabero07) <sub>&#64;Cabero07</sub> | **24** | 13 | <sub>Santa Clara, Cuba</sub> |
 | 103 | [Shorazi Azizov](https://github.com/shorazi) <sub>&#64;shorazi</sub> | **24** | 9 | <sub>Cienfuegos, Cuba</sub> |
 | 104 | [Javier Marrero](https://github.com/JavierMarrero) <sub>&#64;JavierMarrero</sub> | **24** | 8 | <sub>Havana, Cuba.</sub> |
 | 105 | [Armando](https://github.com/Armando284) <sub>&#64;Armando284</sub> | **23** | 95 | <sub>Banes, Holguín, Cuba</sub> |
@@ -918,43 +918,43 @@
 | 276 | [Yandi](https://github.com/yandivd) <sub>&#64;yandivd</sub> | **11** | 18 | <sub>Artemisa, Cuba</sub> |
 | 277 | [Camilo Noa](https://github.com/noakmilo) <sub>&#64;noakmilo</sub> | **11** | 17 | <sub>Cuba</sub> |
 | 278 | [Pochy](https://github.com/pochy-ja) <sub>&#64;pochy-ja</sub> | **11** | 15 | <sub>Havana, Cuba</sub> |
-| 279 | [David Velázquez Morales](https://github.com/DaytonPlus) <sub>&#64;DaytonPlus</sub> | **11** | 7 | <sub>Cuba, La Habana</sub> |
-| 280 | [Lian Carlos Gené Galvez](https://github.com/MelquiadesXIII) <sub>&#64;MelquiadesXIII</sub> | **11** | 6 | <sub>La Habana, Cuba</sub> |
-| 281 | [Gabriel Fernandez Lorenzo](https://github.com/Gabriel0617) <sub>&#64;Gabriel0617</sub> | **11** | 5 | <sub>Havana</sub> |
-| 282 | [Henry L.](https://github.com/khorne07) <sub>&#64;khorne07</sub> | **11** | 5 | <sub>Matanzas, Cuba</sub> |
-| 283 | [Álvaro Izquierdo Díaz](https://github.com/Alvin-code1) <sub>&#64;Alvin-code1</sub> | **11** | 4 | <sub>La Habana, Cuba</sub> |
-| 284 | [Daniel](https://github.com/dansrubio) <sub>&#64;dansrubio</sub> | **11** | 4 | <sub>Cuba</sub> |
-| 285 | [Elier Padilla Gómez](https://github.com/elierpg) <sub>&#64;elierpg</sub> | **11** | 4 | <sub>santa clara cuba</sub> |
-| 286 | [Aarom Cárdenas](https://github.com/4rch-96) <sub>&#64;4rch-96</sub> | **11** | 3 | <sub>Havana - Cuba</sub> |
-| 287 | [Patricia Gómez Suárez](https://github.com/patrigs) <sub>&#64;patrigs</sub> | **11** | 1 | <sub>La Habana, Cuba</sub> |
-| 288 | [Raúl J. Fernández de la Torre](https://github.com/rfdzt) <sub>&#64;rfdzt</sub> | **11** | 0 | <sub>Cuba</sub> |
-| 289 | [YAFcode](https://github.com/YAFcod3) <sub>&#64;YAFcod3</sub> | **10** | 79 | <sub>Habana,Cuba</sub> |
-| 290 | [Luis Guillermo Pérez Rodríguez](https://github.com/GuillermoPerez32) <sub>&#64;GuillermoPerez32</sub> | **10** | 71 | <sub>Havana, Cuba</sub> |
-| 291 | [MarcosHCK](https://github.com/MarcosHCK) <sub>&#64;MarcosHCK</sub> | **10** | 41 | <sub>San José de las Lajas, Mayabequ…</sub> |
-| 292 | [Pep3 Márquez](https://github.com/Pep3M) <sub>&#64;Pep3M</sub> | **10** | 39 | <sub>Havana, Cuba</sub> |
-| 293 | [Guillermo Enrique Rodríguez Galban](https://github.com/guillerg01) <sub>&#64;guillerg01</sub> | **10** | 38 | <sub>Cuba</sub> |
-| 294 | [SiretT](https://github.com/gsirettito) <sub>&#64;gsirettito</sub> | **10** | 36 | <sub>In Habana</sub> |
-| 295 | [&lt;reysel&gt;](https://github.com/Reysel1) <sub>&#64;Reysel1</sub> | **10** | 36 | <sub>Cuba, Matanzas &#124; Spain, Vlc</sub> |
-| 296 | [strange](https://github.com/humankernel) <sub>&#64;humankernel</sub> | **10** | 34 | <sub>Havana</sub> |
-| 297 | [Carlos César Harris Castillo](https://github.com/ccharris940406) <sub>&#64;ccharris940406</sub> | **10** | 30 | <sub>Santiago de Cuba</sub> |
-| 298 | [Acniel Williams](https://github.com/acnielwilliams08) <sub>&#64;acnielwilliams08</sub> | **10** | 29 | <sub>Cuba/ La Habana</sub> |
-| 299 | [Victor Albarran](https://github.com/v3k70r) <sub>&#64;v3k70r</sub> | **10** | 28 | <sub>Santiago, República de Chile</sub> |
-| 300 | [Lazaro Altedill Hernandez](https://github.com/lazaroah02) <sub>&#64;lazaroah02</sub> | **10** | 26 | <sub>Cuba</sub> |
-| 301 | [Hect0r Xorius](https://github.com/Hect0rius) <sub>&#64;Hect0rius</sub> | **10** | 25 | <sub>Cuba</sub> |
-| 302 | [Wiki](https://github.com/MrWiki15) <sub>&#64;MrWiki15</sub> | **10** | 22 | <sub>Cuba</sub> |
-| 303 | [Alexis](https://github.com/alexpro99) <sub>&#64;alexpro99</sub> | **10** | 21 | <sub>Cuba</sub> |
-| 304 | [Daniel Alejandro Arrechea Jerez](https://github.com/DaniDeDos) <sub>&#64;DaniDeDos</sub> | **10** | 21 | <sub>Cuba</sub> |
-| 305 | [Enmanuel Cabrera](https://github.com/manudev97) <sub>&#64;manudev97</sub> | **10** | 20 | <sub>La Habana, Cuba</sub> |
-| 306 | [Rafael Planas](https://github.com/mybess00) <sub>&#64;mybess00</sub> | **10** | 19 | <sub>Cuba</sub> |
-| 307 | [Ernesto Bárcena Trujillo](https://github.com/Barcena05) <sub>&#64;Barcena05</sub> | **10** | 18 | <sub>Havana Cuba</sub> |
-| 308 | [Claudia Alvarez](https://github.com/ClauAlvarez01) <sub>&#64;ClauAlvarez01</sub> | **10** | 18 | <sub>Havana, Cuba</sub> |
-| 309 | [David Sardiñas Lima](https://github.com/Sardlimad) <sub>&#64;Sardlimad</sub> | **10** | 18 | <sub>La Habana, Cuba</sub> |
-| 310 | [Pavel Perez](https://github.com/PavelCode5426) <sub>&#64;PavelCode5426</sub> | **10** | 16 | <sub>La Habana, Cuba</sub> |
-| 311 | [Claudia Olavarrieta](https://github.com/ClaudiaOM) <sub>&#64;ClaudiaOM</sub> | **10** | 15 | <sub>Havana</sub> |
-| 312 | [Amanda González](https://github.com/amyGB99) <sub>&#64;amyGB99</sub> | **10** | 14 | <sub>Havana, Cuba</sub> |
-| 313 | [JoeZ99](https://github.com/JoeZ99) <sub>&#64;JoeZ99</sub> | **10** | 14 | <sub>Havana</sub> |
-| 314 | [Lisset González](https://github.com/LissetGR) <sub>&#64;LissetGR</sub> | **10** | 14 | <sub>La Habana, Cuba</sub> |
-| 315 | [William](https://github.com/WBilly-dev) <sub>&#64;WBilly-dev</sub> | **10** | 14 | <sub>Havana</sub> |
+| 279 | [William](https://github.com/WBilly-dev) <sub>&#64;WBilly-dev</sub> | **11** | 14 | <sub>Havana</sub> |
+| 280 | [David Velázquez Morales](https://github.com/DaytonPlus) <sub>&#64;DaytonPlus</sub> | **11** | 7 | <sub>Cuba, La Habana</sub> |
+| 281 | [Lian Carlos Gené Galvez](https://github.com/MelquiadesXIII) <sub>&#64;MelquiadesXIII</sub> | **11** | 6 | <sub>La Habana, Cuba</sub> |
+| 282 | [Gabriel Fernandez Lorenzo](https://github.com/Gabriel0617) <sub>&#64;Gabriel0617</sub> | **11** | 5 | <sub>Havana</sub> |
+| 283 | [Henry L.](https://github.com/khorne07) <sub>&#64;khorne07</sub> | **11** | 5 | <sub>Matanzas, Cuba</sub> |
+| 284 | [Álvaro Izquierdo Díaz](https://github.com/Alvin-code1) <sub>&#64;Alvin-code1</sub> | **11** | 4 | <sub>La Habana, Cuba</sub> |
+| 285 | [Daniel](https://github.com/dansrubio) <sub>&#64;dansrubio</sub> | **11** | 4 | <sub>Cuba</sub> |
+| 286 | [Elier Padilla Gómez](https://github.com/elierpg) <sub>&#64;elierpg</sub> | **11** | 4 | <sub>santa clara cuba</sub> |
+| 287 | [Aarom Cárdenas](https://github.com/4rch-96) <sub>&#64;4rch-96</sub> | **11** | 3 | <sub>Havana - Cuba</sub> |
+| 288 | [Patricia Gómez Suárez](https://github.com/patrigs) <sub>&#64;patrigs</sub> | **11** | 1 | <sub>La Habana, Cuba</sub> |
+| 289 | [Raúl J. Fernández de la Torre](https://github.com/rfdzt) <sub>&#64;rfdzt</sub> | **11** | 0 | <sub>Cuba</sub> |
+| 290 | [YAFcode](https://github.com/YAFcod3) <sub>&#64;YAFcod3</sub> | **10** | 79 | <sub>Habana,Cuba</sub> |
+| 291 | [Luis Guillermo Pérez Rodríguez](https://github.com/GuillermoPerez32) <sub>&#64;GuillermoPerez32</sub> | **10** | 71 | <sub>Havana, Cuba</sub> |
+| 292 | [MarcosHCK](https://github.com/MarcosHCK) <sub>&#64;MarcosHCK</sub> | **10** | 41 | <sub>San José de las Lajas, Mayabequ…</sub> |
+| 293 | [Pep3 Márquez](https://github.com/Pep3M) <sub>&#64;Pep3M</sub> | **10** | 39 | <sub>Havana, Cuba</sub> |
+| 294 | [Guillermo Enrique Rodríguez Galban](https://github.com/guillerg01) <sub>&#64;guillerg01</sub> | **10** | 38 | <sub>Cuba</sub> |
+| 295 | [SiretT](https://github.com/gsirettito) <sub>&#64;gsirettito</sub> | **10** | 36 | <sub>In Habana</sub> |
+| 296 | [&lt;reysel&gt;](https://github.com/Reysel1) <sub>&#64;Reysel1</sub> | **10** | 36 | <sub>Cuba, Matanzas &#124; Spain, Vlc</sub> |
+| 297 | [strange](https://github.com/humankernel) <sub>&#64;humankernel</sub> | **10** | 34 | <sub>Havana</sub> |
+| 298 | [Carlos César Harris Castillo](https://github.com/ccharris940406) <sub>&#64;ccharris940406</sub> | **10** | 30 | <sub>Santiago de Cuba</sub> |
+| 299 | [Acniel Williams](https://github.com/acnielwilliams08) <sub>&#64;acnielwilliams08</sub> | **10** | 29 | <sub>Cuba/ La Habana</sub> |
+| 300 | [Victor Albarran](https://github.com/v3k70r) <sub>&#64;v3k70r</sub> | **10** | 28 | <sub>Santiago, República de Chile</sub> |
+| 301 | [Lazaro Altedill Hernandez](https://github.com/lazaroah02) <sub>&#64;lazaroah02</sub> | **10** | 26 | <sub>Cuba</sub> |
+| 302 | [Hect0r Xorius](https://github.com/Hect0rius) <sub>&#64;Hect0rius</sub> | **10** | 25 | <sub>Cuba</sub> |
+| 303 | [Wiki](https://github.com/MrWiki15) <sub>&#64;MrWiki15</sub> | **10** | 22 | <sub>Cuba</sub> |
+| 304 | [Alexis](https://github.com/alexpro99) <sub>&#64;alexpro99</sub> | **10** | 21 | <sub>Cuba</sub> |
+| 305 | [Daniel Alejandro Arrechea Jerez](https://github.com/DaniDeDos) <sub>&#64;DaniDeDos</sub> | **10** | 21 | <sub>Cuba</sub> |
+| 306 | [Enmanuel Cabrera](https://github.com/manudev97) <sub>&#64;manudev97</sub> | **10** | 20 | <sub>La Habana, Cuba</sub> |
+| 307 | [Rafael Planas](https://github.com/mybess00) <sub>&#64;mybess00</sub> | **10** | 19 | <sub>Cuba</sub> |
+| 308 | [Ernesto Bárcena Trujillo](https://github.com/Barcena05) <sub>&#64;Barcena05</sub> | **10** | 18 | <sub>Havana Cuba</sub> |
+| 309 | [Claudia Alvarez](https://github.com/ClauAlvarez01) <sub>&#64;ClauAlvarez01</sub> | **10** | 18 | <sub>Havana, Cuba</sub> |
+| 310 | [David Sardiñas Lima](https://github.com/Sardlimad) <sub>&#64;Sardlimad</sub> | **10** | 18 | <sub>La Habana, Cuba</sub> |
+| 311 | [Pavel Perez](https://github.com/PavelCode5426) <sub>&#64;PavelCode5426</sub> | **10** | 16 | <sub>La Habana, Cuba</sub> |
+| 312 | [Claudia Olavarrieta](https://github.com/ClaudiaOM) <sub>&#64;ClaudiaOM</sub> | **10** | 15 | <sub>Havana</sub> |
+| 313 | [Amanda González](https://github.com/amyGB99) <sub>&#64;amyGB99</sub> | **10** | 14 | <sub>Havana, Cuba</sub> |
+| 314 | [JoeZ99](https://github.com/JoeZ99) <sub>&#64;JoeZ99</sub> | **10** | 14 | <sub>Havana</sub> |
+| 315 | [Lisset González](https://github.com/LissetGR) <sub>&#64;LissetGR</sub> | **10** | 14 | <sub>La Habana, Cuba</sub> |
 | 316 | [Yan Carlos Escobar Pupo](https://github.com/yangitart) <sub>&#64;yangitart</sub> | **10** | 13 | <sub>Cuba</sub> |
 | 317 | [Alexeider Castillo Coello](https://github.com/alexeiderc) <sub>&#64;alexeiderc</sub> | **10** | 12 | <sub>Cuba</sub> |
 | 318 | [Angel Abraham Estupiñan González](https://github.com/angelestupinan) <sub>&#64;angelestupinan</sub> | **10** | 12 | <sub>Cuba</sub> |
@@ -1646,16 +1646,16 @@
 | 988 | [Ronelvys Fuentes Sánchez](https://github.com/Rony-Js) <sub>&#64;Rony-Js</sub> | **2** | 2 | <sub>Cárdenas, Matanzas, Cuba</sub> |
 | 989 | [Roymer Hidalgo Fernández](https://github.com/RoymerYadiel) <sub>&#64;RoymerYadiel</sub> | **2** | 2 | <sub>Cuba</sub> |
 | 990 | [Carlos Pérez Sánchez](https://github.com/stdevCrow) <sub>&#64;stdevCrow</sub> | **2** | 2 | <sub>Havana, Cuba.</sub> |
-| 991 | [Aurelio Crespo](https://github.com/SynnergyDev47) <sub>&#64;SynnergyDev47</sub> | **2** | 2 | <sub>Cuba</sub> |
-| 992 | [Gustavo Viamonte Veloz](https://github.com/tavocuba86) <sub>&#64;tavocuba86</sub> | **2** | 2 | <sub>BAYAMO</sub> |
-| 993 | [Alain](https://github.com/Alainsr) <sub>&#64;Alainsr</sub> | **2** | 1 | <sub>Cuba</sub> |
-| 994 | [Alaín Yoel Barrio Carralero](https://github.com/AlainYoel04) <sub>&#64;AlainYoel04</sub> | **2** | 1 | <sub>Havana - Cuba</sub> |
-| 995 | [Insulino36](https://github.com/AleJefe36) <sub>&#64;AleJefe36</sub> | **2** | 1 | <sub>Cuba</sub> |
-| 996 | [AresDzaDeveloper](https://github.com/AreSYupii) <sub>&#64;AreSYupii</sub> | **2** | 1 | <sub>Cuba</sub> |
-| 997 | [Arthur González](https://github.com/ArthurGonzal3z) <sub>&#64;ArthurGonzal3z</sub> | **2** | 1 | <sub>Cuba</sub> |
-| 998 | [Angel Gabriel Valdés Sarduy](https://github.com/avaldes86) <sub>&#64;avaldes86</sub> | **2** | 1 | <sub>Varadero, Cuba</sub> |
-| 999 | [Ruben](https://github.com/DeathAdder666) <sub>&#64;DeathAdder666</sub> | **2** | 1 | <sub>Cuba</sub> |
-| 1000 | [Ernesto M. Alfonso Campos](https://github.com/DevofHmdll) <sub>&#64;DevofHmdll</sub> | **2** | 1 | <sub>Santa Clara, Cuba.</sub> |
+| 991 | [Gustavo Viamonte Veloz](https://github.com/tavocuba86) <sub>&#64;tavocuba86</sub> | **2** | 2 | <sub>BAYAMO</sub> |
+| 992 | [Alain](https://github.com/Alainsr) <sub>&#64;Alainsr</sub> | **2** | 1 | <sub>Cuba</sub> |
+| 993 | [Alaín Yoel Barrio Carralero](https://github.com/AlainYoel04) <sub>&#64;AlainYoel04</sub> | **2** | 1 | <sub>Havana - Cuba</sub> |
+| 994 | [Insulino36](https://github.com/AleJefe36) <sub>&#64;AleJefe36</sub> | **2** | 1 | <sub>Cuba</sub> |
+| 995 | [AresDzaDeveloper](https://github.com/AreSYupii) <sub>&#64;AreSYupii</sub> | **2** | 1 | <sub>Cuba</sub> |
+| 996 | [Arthur González](https://github.com/ArthurGonzal3z) <sub>&#64;ArthurGonzal3z</sub> | **2** | 1 | <sub>Cuba</sub> |
+| 997 | [Angel Gabriel Valdés Sarduy](https://github.com/avaldes86) <sub>&#64;avaldes86</sub> | **2** | 1 | <sub>Varadero, Cuba</sub> |
+| 998 | [Ruben](https://github.com/DeathAdder666) <sub>&#64;DeathAdder666</sub> | **2** | 1 | <sub>Cuba</sub> |
+| 999 | [Ernesto M. Alfonso Campos](https://github.com/DevofHmdll) <sub>&#64;DevofHmdll</sub> | **2** | 1 | <sub>Santa Clara, Cuba.</sub> |
+| 1000 | [Felix Manuel Cala Barredo](https://github.com/fmbarredo) <sub>&#64;fmbarredo</sub> | **2** | 1 | <sub>Cuba</sub> |
 
 </details>
 
@@ -1676,7 +1676,7 @@
 | Cienfuegos | 12 | ▌ | #66 <a href="https://github.com/cccaballero">&#64;cccaballero</a> |
 | Havana - Cuba | 11 | ▌ | #268 <a href="https://github.com/H4XG0D">&#64;H4XG0D</a> |
 | Camagüey | 9 | ▍ | #18 <a href="https://github.com/stdevPavelmc">&#64;stdevPavelmc</a> |
-| La Havana | 7 | ▎ | #101 <a href="https://github.com/SuperiomEx">&#64;SuperiomEx</a> |
+| La Havana | 7 | ▎ | #100 <a href="https://github.com/SuperiomEx">&#64;SuperiomEx</a> |
 | Ciego de Ávila | 6 | ▎ | #376 <a href="https://github.com/yasmramos">&#64;yasmramos</a> |
 | Las Tunas | 5 | ▎ | #542 <a href="https://github.com/ElectroZombie">&#64;ElectroZombie</a> |
 | Villa Clara | 4 | ▏ | #44 <a href="https://github.com/acferriol">&#64;acferriol</a> |

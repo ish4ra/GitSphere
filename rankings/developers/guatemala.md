@@ -1516,12 +1516,12 @@
 | 858 | [DiegoGarV](https://github.com/DiegoGarV) <sub>&#64;DiegoGarV</sub> | **7** | 77 | <sub>Guatemala</sub> |
 | 859 | [Carlos Altán](https://github.com/carlosaltan18) <sub>&#64;carlosaltan18</sub> | **7** | 73 | <sub>Guatemala</sub> |
 | 860 | [Marcos Gutierrez](https://github.com/MaaarcosG) <sub>&#64;MaaarcosG</sub> | **7** | 71 | <sub>Guatemala</sub> |
-| 861 | [Samuel Marroquín](https://github.com/ssmg-sg) <sub>&#64;ssmg-sg</sub> | **7** | 67 | <sub>Guatemala</sub> |
-| 862 | [Rodrigo Alvarado](https://github.com/alv16106) <sub>&#64;alv16106</sub> | **7** | 65 | <sub>Guatemala</sub> |
-| 863 | [Fernando Orozco](https://github.com/Fer-dev-gt) <sub>&#64;Fer-dev-gt</sub> | **7** | 61 | <sub>Guatemala City</sub> |
-| 864 | [Alexxus](https://github.com/AlexisOl) <sub>&#64;AlexisOl</sub> | **7** | 57 | <sub>Guatemala</sub> |
-| 865 | [Edwin Castañeda](https://github.com/edwincastaneda) <sub>&#64;edwincastaneda</sub> | **7** | 57 | <sub>Guatemala</sub> |
-| 866 | [Erick Daniel Morales Xicará](https://github.com/9601dani) <sub>&#64;9601dani</sub> | **7** | 56 | <sub>Guatemala</sub> |
+| 861 | [Erick Daniel Morales Xicará](https://github.com/9601dani) <sub>&#64;9601dani</sub> | **7** | 70 | <sub>Guatemala</sub> |
+| 862 | [Samuel Marroquín](https://github.com/ssmg-sg) <sub>&#64;ssmg-sg</sub> | **7** | 67 | <sub>Guatemala</sub> |
+| 863 | [Rodrigo Alvarado](https://github.com/alv16106) <sub>&#64;alv16106</sub> | **7** | 65 | <sub>Guatemala</sub> |
+| 864 | [Fernando Orozco](https://github.com/Fer-dev-gt) <sub>&#64;Fer-dev-gt</sub> | **7** | 61 | <sub>Guatemala City</sub> |
+| 865 | [Alexxus](https://github.com/AlexisOl) <sub>&#64;AlexisOl</sub> | **7** | 57 | <sub>Guatemala</sub> |
+| 866 | [Edwin Castañeda](https://github.com/edwincastaneda) <sub>&#64;edwincastaneda</sub> | **7** | 57 | <sub>Guatemala</sub> |
 | 867 | [Michelle Bloomfield](https://github.com/bloomfieldfong) <sub>&#64;bloomfieldfong</sub> | **7** | 55 | <sub>Guatemala</sub> |
 | 868 | [Mario Cerna](https://github.com/MarioC3rna) <sub>&#64;MarioC3rna</sub> | **7** | 54 | <sub>Guatemala</sub> |
 | 869 | [Alexander](https://github.com/jonwk-19) <sub>&#64;jonwk-19</sub> | **7** | 47 | <sub>Guatemala</sub> |
@@ -1637,8 +1637,8 @@
 | 979 | [Jessica Ortiz](https://github.com/JessicaOI) <sub>&#64;JessicaOI</sub> | **6** | 60 | <sub>Guatemala</sub> |
 | 980 | [Ruth de León](https://github.com/Anaru03) <sub>&#64;Anaru03</sub> | **6** | 58 | <sub>Guatemala, Guatemala</sub> |
 | 981 | [Michele Benvenuto](https://github.com/michelebenvenuto) <sub>&#64;michelebenvenuto</sub> | **6** | 58 | <sub>Guatemala</sub> |
-| 982 | [Miguel Yax](https://github.com/MiguelYax) <sub>&#64;MiguelYax</sub> | **6** | 57 | <sub>Guatemala, Guatemala</sub> |
-| 983 | [TAmy Vivas](https://github.com/TAmyG) <sub>&#64;TAmyG</sub> | **6** | 57 | <sub>Guatemala</sub> |
+| 982 | [TAmy Vivas](https://github.com/TAmyG) <sub>&#64;TAmyG</sub> | **6** | 58 | <sub>Guatemala</sub> |
+| 983 | [Miguel Yax](https://github.com/MiguelYax) <sub>&#64;MiguelYax</sub> | **6** | 57 | <sub>Guatemala, Guatemala</sub> |
 | 984 | [Rudy Aarón Gopal Marroquín Garcia](https://github.com/AaronGMG2000) <sub>&#64;AaronGMG2000</sub> | **6** | 55 | <sub>Guatemala</sub> |
 | 985 | [Oscar Paredez](https://github.com/oscarparedez) <sub>&#64;oscarparedez</sub> | **6** | 51 | <sub>Guatemala</sub> |
 | 986 | [German Archila](https://github.com/4rchila) <sub>&#64;4rchila</sub> | **6** | 50 | <sub>Guatemala</sub> |

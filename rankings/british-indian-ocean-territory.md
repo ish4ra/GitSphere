@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>94</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;342 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>94</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;341 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IO.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/LixvYang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation"><b>LixvYang/Writing-a-Interpreter-in-Go-Translation</b></a><br><sub>Writing a Interpreter in Go翻译</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">26</td>
 <td>—</td>
 </tr>
@@ -690,7 +690,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 29 | ████████ | 106 | #2 <a href="https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation">LixvYang/Writing-a-Interpreter-in-Go-Tr…</a> |
+| No language detected | 29 | ████████ | 105 | #2 <a href="https://github.com/LixvYang/Writing-a-Interpreter-in-Go-Translation">LixvYang/Writing-a-Interpreter-in-Go-Tr…</a> |
 | Go | 16 | ████▍ | 28 | #6 <a href="https://github.com/LixvYang/polymarket-sdk-go">LixvYang/polymarket-sdk-go</a> |
 | Python | 13 | ███▋ | 5 | #12 <a href="https://github.com/txdywy/toptoon">txdywy/toptoon</a> |
 | Java | 6 | █▋ | 20 | #3 <a href="https://github.com/3rd-Stage-ACP-SUE-ABH/Java-Rasterizer">3rd-Stage-ACP-SUE-ABH/Java-Rasterizer</a> |

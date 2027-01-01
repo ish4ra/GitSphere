@@ -1542,7 +1542,7 @@
 | 884 | [Ravindu Lakshan Kariyapperuma](https://github.com/ravindukariyapperuma) <sub>&#64;ravindukariyapperuma</sub> | **37** | 108 | <sub>Siyambalape, Sri Lanka</sub> |
 | 885 | [Sachindu-Nethmin](https://github.com/Sachindu-Nethmin) <sub>&#64;Sachindu-Nethmin</sub> | **37** | 104 | <sub>Matara, Sri Lanka</sub> |
 | 886 | [Navod Nirmal Nawarathna](https://github.com/navodnirmalnawarathna98) <sub>&#64;navodnirmalnawarathna98</sub> | **37** | 100 | <sub>Sri Lanka</sub> |
-| 887 | [Lakmal](https://github.com/l4km47) <sub>&#64;l4km47</sub> | **37** | 95 | <sub>sri lanka</sub> |
+| 887 | [Lakmal](https://github.com/l4km47) <sub>&#64;l4km47</sub> | **37** | 97 | <sub>sri lanka</sub> |
 | 888 | [Akila Wickey](https://github.com/akilawickey) <sub>&#64;akilawickey</sub> | **37** | 77 | <sub>Sri Lanka</sub> |
 | 889 | [Rashmitha De Silva](https://github.com/RashmithaDeSilva) <sub>&#64;RashmithaDeSilva</sub> | **37** | 70 | <sub>Sri Lanka</sub> |
 | 890 | [savinda jayasekara](https://github.com/savindaJ) <sub>&#64;savindaJ</sub> | **37** | 68 | <sub>Sri lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

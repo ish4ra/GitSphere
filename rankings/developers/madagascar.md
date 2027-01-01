@@ -975,7 +975,7 @@
 | 333 | [Bryan&#95;garrix&#95;dev](https://github.com/bry4ng4rrix) <sub>&#64;bry4ng4rrix</sub> | **15** | 68 | <sub>Antananarivo</sub> |
 | 334 | [Abi](https://github.com/Abi-Nf) <sub>&#64;Abi-Nf</sub> | **15** | 52 | <sub>Antananarivo, Madagascar</sub> |
 | 335 | [Harimbola Santatra](https://github.com/HarimbolaSantatra) <sub>&#64;HarimbolaSantatra</sub> | **15** | 33 | <sub>Antananarivo, Madagascar</sub> |
-| 336 | [Santatra Andrianirina](https://github.com/Tatsumi96) <sub>&#64;Tatsumi96</sub> | **15** | 26 | <sub>Madagascar</sub> |
+| 336 | [Santatra Andrianirina](https://github.com/Tatsumi96) <sub>&#64;Tatsumi96</sub> | **15** | 27 | <sub>Madagascar</sub> |
 | 337 | [RAMANANTSOA Rotsiniaina](https://github.com/NOOBIERAM) <sub>&#64;NOOBIERAM</sub> | **15** | 20 | <sub>Madagascar</sub> |
 | 338 | [FALISOA Kevin](https://github.com/Kevinfal383) <sub>&#64;Kevinfal383</sub> | **15** | 19 | <sub>Antananarivo , Madagascar</sub> |
 | 339 | [Charla Masy](https://github.com/Charla19) <sub>&#64;Charla19</sub> | **15** | 15 | <sub>Antananarivo - Madagasikara</sub> |
@@ -1280,9 +1280,9 @@
 | 630 | [Heriniaina](https://github.com/andriananjamarotafika) <sub>&#64;andriananjamarotafika</sub> | **8** | 12 | <sub>Madagascar</sub> |
 | 631 | [Jimmy Raz](https://github.com/rajim123) <sub>&#64;rajim123</sub> | **8** | 12 | <sub>Antananarivo</sub> |
 | 632 | [Riantsoa Sandratra](https://github.com/riantsoa007) <sub>&#64;riantsoa007</sub> | **8** | 12 | <sub>Madagascar</sub> |
-| 633 | [Ratsi0ry](https://github.com/Ratsi0ry) <sub>&#64;Ratsi0ry</sub> | **8** | 11 | <sub>Madagascar</sub> |
-| 634 | [Tojo Razakanirina](https://github.com/tojoRz) <sub>&#64;tojoRz</sub> | **8** | 11 | <sub>Lot IAV 221 D Iavoloha-Antanana…</sub> |
-| 635 | [ANDRIANARAHINJAKA Yohannee Aintsoa](https://github.com/Yohannee13) <sub>&#64;Yohannee13</sub> | **8** | 11 | <sub>Antananarivo</sub> |
+| 633 | [ANDRIANARAHINJAKA Yohannee Aintsoa](https://github.com/Yohannee13) <sub>&#64;Yohannee13</sub> | **8** | 12 | <sub>Antananarivo</sub> |
+| 634 | [Ratsi0ry](https://github.com/Ratsi0ry) <sub>&#64;Ratsi0ry</sub> | **8** | 11 | <sub>Madagascar</sub> |
+| 635 | [Tojo Razakanirina](https://github.com/tojoRz) <sub>&#64;tojoRz</sub> | **8** | 11 | <sub>Lot IAV 221 D Iavoloha-Antanana…</sub> |
 | 636 | [Mejanirina Avotra RAKOTONDRATSIMBA](https://github.com/avotrarakotondratsimba) <sub>&#64;avotrarakotondratsimba</sub> | **8** | 10 | <sub>Madagascar</sub> |
 | 637 | [Fanilo Hajaniaina](https://github.com/FaniloHajaniaina) <sub>&#64;FaniloHajaniaina</sub> | **8** | 9 | <sub>Madagascar</sub> |
 | 638 | [aeternalis](https://github.com/fitiarahari) <sub>&#64;fitiarahari</sub> | **8** | 9 | <sub>Antananarivo</sub> |

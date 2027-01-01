@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/noelzappy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noelzappy/chatgpt-whatsapp"><b>noelzappy/chatgpt-whatsapp</b></a><br><sub>A simple WhatsApp bot that uses OpenAI&#39;s ChatGPT to respond to user inputs. Includes a cron to enable ChatGPT to send m…</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>

@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/rithinskaria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rithinskaria/AZ-104"><b>rithinskaria/AZ-104</b></a><br><sub>Azure scripts</sub></td>
 <td align="right"><b>102</b></td>
-<td align="right">240</td>
+<td align="right">239</td>
 <td>Python</td>
 </tr>
 <tr>

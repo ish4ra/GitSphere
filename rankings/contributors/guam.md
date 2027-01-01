@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/ThaumX"><img src="https://avatars.githubusercontent.com/u/30677680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThaumX"><b>ThaumX</b></a><br><sub>&#64;ThaumX · 8 followers</sub></td>
+<td><a href="https://github.com/ThaumX"><img src="https://avatars.githubusercontent.com/u/30677680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThaumX"><b>ThaumX</b></a><br><sub>&#64;ThaumX · 9 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">9</td>
 <td align="right">0</td>

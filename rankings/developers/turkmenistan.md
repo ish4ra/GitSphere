@@ -381,38 +381,38 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/wepashka"><img src="https://avatars.githubusercontent.com/u/76197847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wepashka"><b>Vepa Sabyrow</b></a><br><sub>&#64;wepashka</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">2</td>
-<td><sub>Ashgabat</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/AysheSammy"><img src="https://avatars.githubusercontent.com/u/72293795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AysheSammy"><b>Aishe</b></a><br><sub>&#64;AysheSammy</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/wekilos"><img src="https://avatars.githubusercontent.com/u/72508537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wekilos"><b>Wekil</b></a><br><sub>&#64;wekilos</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">14</td>
 <td><sub>Ashgabat Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/AnnaPaytakov"><img src="https://avatars.githubusercontent.com/u/147969551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnnaPaytakov"><b>AnnaPaytakov</b></a><br><sub>&#64;AnnaPaytakov</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/MaximTechIT"><img src="https://avatars.githubusercontent.com/u/170665077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximTechIT"><b>MaximTechIT</b></a><br><sub>&#64;MaximTechIT</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
 <td><sub>Turkmenistan,Ashgabat</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/wepashka"><img src="https://avatars.githubusercontent.com/u/76197847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wepashka"><b>Vepa Sabyrow</b></a><br><sub>&#64;wepashka</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">2</td>
+<td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1462,7 +1462,7 @@
 | Balkan | 20 | ▌ | #2 <a href="https://github.com/mxhm11cr">&#64;mxhm11cr</a> |
 | Mary | 18 | ▌ | #189 <a href="https://github.com/yazkhanov93">&#64;yazkhanov93</a> |
 | Turkmenabat | 11 | ▎ | #20 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
-| Ashgabat Turkmenistan | 7 | ▎ | #54 <a href="https://github.com/wekilos">&#64;wekilos</a> |
+| Ashgabat Turkmenistan | 7 | ▎ | #53 <a href="https://github.com/wekilos">&#64;wekilos</a> |
 | Turkmenistan Ashgabat | 6 | ▏ | #74 <a href="https://github.com/Ezkahan">&#64;Ezkahan</a> |
 | Türkmenistan | 6 | ▏ | #249 <a href="https://github.com/MUSA-ANN1">&#64;MUSA-ANN1</a> |
 | Balkanabat | 5 | ▏ | #307 <a href="https://github.com/netijeli">&#64;netijeli</a> |

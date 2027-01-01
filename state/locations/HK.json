@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:28ed5228"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Hong Kong","kind":"organizations","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:11:58.153Z","stats":{"splits":3,"leaves":3,"pages":3}},
+"active": {"term":"Hong Kong","kind":"organizations","queue":[{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:11:58.153Z","stats":{"splits":6,"leaves":6,"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":583,"pages":523,"accounts":24200},
+"stats": {"requests":589,"pages":526,"accounts":24200},
 "updatedAt": "2027-01-01T09:14:16.253Z"
 }

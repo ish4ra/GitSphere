@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/interview-full-stack"><b>nicobytes/interview-full-stack</b></a><br><sub>AI Interview Simulator is an web application designed to improve your interview preparation.</sub></td>
 <td align="right"><b>97</b></td>
-<td align="right">35</td>
+<td align="right">34</td>
 <td>TypeScript</td>
 </tr>
 <tr>

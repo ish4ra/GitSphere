@@ -1465,12 +1465,12 @@
 | 613 | [Phone Thet Naing (Breezy)](https://github.com/phone-thet-naing) <sub>&#64;phone-thet-naing</sub> | **34** | 30 | 0 | 0 | 0 |
 | 614 | [Myint Myint Thi](https://github.com/myintmyintthi761) <sub>&#64;myintmyintthi761</sub> | **34** | 19 | 6 | 0 | 0 |
 | 615 | [Si Thu Tun](https://github.com/SiThuTun22) <sub>&#64;SiThuTun22</sub> | **34** | 16 | 1 | 0 | 0 |
-| 616 | [Paing Thu Htwe](https://github.com/paingthuhtwe) <sub>&#64;paingthuhtwe</sub> | **33** | 32 | 0 | 0 | 0 |
-| 617 | [Kaung Kin Kyal](https://github.com/kaungkinkyal2006) <sub>&#64;kaungkinkyal2006</sub> | **33** | 29 | 0 | 0 | 0 |
-| 618 | [Min Thway Khant](https://github.com/iz-dmo) <sub>&#64;iz-dmo</sub> | **33** | 25 | 4 | 0 | 0 |
-| 619 | [Kyaw Zin Htet](https://github.com/Ryan-100) <sub>&#64;Ryan-100</sub> | **33** | 25 | 0 | 0 | 0 |
-| 620 | [Soe Nyi Nyi Aung](https://github.com/soenyinyiaung) <sub>&#64;soenyinyiaung</sub> | **33** | 25 | 0 | 0 | 0 |
-| 621 | [0xsecurity](https://github.com/0xsecurity21) <sub>&#64;0xsecurity21</sub> | **33** | 17 | 1 | 0 | 0 |
+| 616 | [Kaung Kin Kyal](https://github.com/kaungkinkyal2006) <sub>&#64;kaungkinkyal2006</sub> | **33** | 29 | 0 | 0 | 0 |
+| 617 | [Min Thway Khant](https://github.com/iz-dmo) <sub>&#64;iz-dmo</sub> | **33** | 25 | 4 | 0 | 0 |
+| 618 | [Kyaw Zin Htet](https://github.com/Ryan-100) <sub>&#64;Ryan-100</sub> | **33** | 25 | 0 | 0 | 0 |
+| 619 | [Soe Nyi Nyi Aung](https://github.com/soenyinyiaung) <sub>&#64;soenyinyiaung</sub> | **33** | 25 | 0 | 0 | 0 |
+| 620 | [0xsecurity](https://github.com/0xsecurity21) <sub>&#64;0xsecurity21</sub> | **33** | 17 | 1 | 0 | 0 |
+| 621 | [Paing Thu Htwe](https://github.com/paingthuhtwe) <sub>&#64;paingthuhtwe</sub> | **32** | 31 | 0 | 0 | 0 |
 | 622 | [Ronald](https://github.com/ronaldaug) <sub>&#64;ronaldaug</sub> | **32** | 29 | 1 | 0 | 0 |
 | 623 | [Wai Han Ko](https://github.com/waihanko) <sub>&#64;waihanko</sub> | **32** | 29 | 0 | 0 | 1 |
 | 624 | [Shin](https://github.com/stkaung) <sub>&#64;stkaung</sub> | **32** | 28 | 0 | 0 | 0 |

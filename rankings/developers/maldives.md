@@ -740,16 +740,16 @@
 | 106 | [Yoonus Shazeel](https://github.com/y0onus) <sub>&#64;y0onus</sub> | **10** | 13 | <sub>Maldives</sub> |
 | 107 | [avon](https://github.com/avonrylew) <sub>&#64;avonrylew</sub> | **10** | 7 | <sub>Maldives</sub> |
 | 108 | [estk](https://github.com/estkk) <sub>&#64;estkk</sub> | **10** | 3 | <sub>Maldives</sub> |
-| 109 | [Affan](https://github.com/Affan07) <sub>&#64;Affan07</sub> | **10** | 0 | <sub>Maldives</sub> |
-| 110 | [Fahudh Haneef](https://github.com/ixzy24) <sub>&#64;ixzy24</sub> | **10** | 0 | <sub>Maldives</sub> |
-| 111 | [Mohamed Shiyam](https://github.com/siyamex) <sub>&#64;siyamex</sub> | **9** | 112 | <sub>Maldives</sub> |
-| 112 | [moonalisa1337](https://github.com/xXehub) <sub>&#64;xXehub</sub> | **9** | 50 | <sub>Maldives</sub> |
-| 113 | [baan](https://github.com/intelligenced) <sub>&#64;intelligenced</sub> | **9** | 49 | <sub>Maldives</sub> |
-| 114 | [Ahmed Shan](https://github.com/thaanu) <sub>&#64;thaanu</sub> | **9** | 37 | <sub>Male&#39;, Maldives</sub> |
-| 115 | [esmyl](https://github.com/rocketscientist911) <sub>&#64;rocketscientist911</sub> | **9** | 31 | <sub>Maldives</sub> |
-| 116 | [Asham Sabir](https://github.com/ashamnx) <sub>&#64;ashamnx</sub> | **9** | 18 | <sub>Maldives</sub> |
-| 117 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **9** | 10 | <sub>Maldives</sub> |
-| 118 | [Shafiu](https://github.com/Husainshafiu) <sub>&#64;Husainshafiu</sub> | **9** | 1 | <sub>Maldives</sub> |
+| 109 | [Shafiu](https://github.com/Husainshafiu) <sub>&#64;Husainshafiu</sub> | **10** | 2 | <sub>Maldives</sub> |
+| 110 | [Affan](https://github.com/Affan07) <sub>&#64;Affan07</sub> | **10** | 0 | <sub>Maldives</sub> |
+| 111 | [Fahudh Haneef](https://github.com/ixzy24) <sub>&#64;ixzy24</sub> | **10** | 0 | <sub>Maldives</sub> |
+| 112 | [Mohamed Shiyam](https://github.com/siyamex) <sub>&#64;siyamex</sub> | **9** | 112 | <sub>Maldives</sub> |
+| 113 | [moonalisa1337](https://github.com/xXehub) <sub>&#64;xXehub</sub> | **9** | 50 | <sub>Maldives</sub> |
+| 114 | [baan](https://github.com/intelligenced) <sub>&#64;intelligenced</sub> | **9** | 49 | <sub>Maldives</sub> |
+| 115 | [Ahmed Shan](https://github.com/thaanu) <sub>&#64;thaanu</sub> | **9** | 37 | <sub>Male&#39;, Maldives</sub> |
+| 116 | [esmyl](https://github.com/rocketscientist911) <sub>&#64;rocketscientist911</sub> | **9** | 31 | <sub>Maldives</sub> |
+| 117 | [Asham Sabir](https://github.com/ashamnx) <sub>&#64;ashamnx</sub> | **9** | 18 | <sub>Maldives</sub> |
+| 118 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **9** | 10 | <sub>Maldives</sub> |
 | 119 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **9** | 1 | <sub>Maldives</sub> |
 | 120 | [Leewaan](https://github.com/shad0wcrypt) <sub>&#64;shad0wcrypt</sub> | **9** | 1 | <sub>Maldives</sub> |
 | 121 | [Sam Crooz](https://github.com/Samcrooz-007) <sub>&#64;Samcrooz-007</sub> | **8** | 45 | <sub>Maldives</sub> |

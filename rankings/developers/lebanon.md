@@ -598,38 +598,38 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/mhamadelitawi"><img src="https://avatars.githubusercontent.com/u/13029510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhamadelitawi"><b>Mhamad El Itawi</b></a><br><sub>&#64;mhamadelitawi</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">28</td>
-<td><sub>Lebanon</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/danieldia-dev"><img src="https://avatars.githubusercontent.com/u/80521722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieldia-dev"><b>Daniel Dia</b></a><br><sub>&#64;danieldia-dev</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">12</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/HDZD"><img src="https://avatars.githubusercontent.com/u/11045893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HDZD"><b>HDZD</b></a><br><sub>&#64;HDZD</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">11</td>
 <td><sub>Beirut, Lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/shawazone"><img src="https://avatars.githubusercontent.com/u/115423263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shawazone"><b>mohamad alshawa</b></a><br><sub>&#64;shawazone</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">6</td>
 <td><sub>lebanon</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/OMAR-DIB"><img src="https://avatars.githubusercontent.com/u/157814977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OMAR-DIB"><b>Omar Dib</b></a><br><sub>&#64;OMAR-DIB</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">48</td>
 <td><sub>Tripoli / Lebanon</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/mhamadelitawi"><img src="https://avatars.githubusercontent.com/u/13029510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhamadelitawi"><b>Mhamad El Itawi</b></a><br><sub>&#64;mhamadelitawi</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">28</td>
+<td><sub>Lebanon</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -1646,8 +1646,8 @@
 | 988 | [Ihab Abou Ghannam](https://github.com/ihab-ag) <sub>&#64;ihab-ag</sub> | **4** | 32 | <sub>Beirut, Lebanon</sub> |
 | 989 | [Yahya Darwich](https://github.com/YahyaDarwich) <sub>&#64;YahyaDarwich</sub> | **4** | 32 | <sub>Lebanon</sub> |
 | 990 | [Mohammad Rostom](https://github.com/MohammadRstm) <sub>&#64;MohammadRstm</sub> | **4** | 30 | <sub>Beirut - Lebanon</sub> |
-| 991 | [hadihakim](https://github.com/hadihakim) <sub>&#64;hadihakim</sub> | **4** | 29 | <sub>Beirut, Lebanon</sub> |
-| 992 | [Youssef Al-Hassan](https://github.com/youssef-hsn) <sub>&#64;youssef-hsn</sub> | **4** | 29 | <sub>Halba, Lebanon</sub> |
+| 991 | [Youssef Al-Hassan](https://github.com/youssef-hsn) <sub>&#64;youssef-hsn</sub> | **4** | 30 | <sub>Halba, Lebanon</sub> |
+| 992 | [hadihakim](https://github.com/hadihakim) <sub>&#64;hadihakim</sub> | **4** | 29 | <sub>Beirut, Lebanon</sub> |
 | 993 | [Abbas Abdallah](https://github.com/abbasabdallah13) <sub>&#64;abbasabdallah13</sub> | **4** | 28 | <sub>Beirut, Lebanon</sub> |
 | 994 | [Abdallah Nehme](https://github.com/abdallahnh) <sub>&#64;abdallahnh</sub> | **4** | 28 | <sub>Lebanon</sub> |
 | 995 | [Lucas Purdy](https://github.com/uqAw) <sub>&#64;uqAw</sub> | **4** | 28 | <sub>Beirut, Lebanon</sub> |

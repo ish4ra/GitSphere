@@ -1487,17 +1487,17 @@
 | 829 | [Tuvshinsaikhan](https://github.com/Tuvshinsaikhan) <sub>&#64;Tuvshinsaikhan</sub> | **1** | 7 | <sub>Ulaanbaatar</sub> |
 | 830 | [Ulziibayar](https://github.com/Ulziibayar) <sub>&#64;Ulziibayar</sub> | **1** | 7 | <sub>Mongolia</sub> |
 | 831 | [R&#42;&#42;&#42;&#42;&#42;&#42;. B](https://github.com/whysari) <sub>&#64;whysari</sub> | **1** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 832 | [Asad](https://github.com/AsadTuruu) <sub>&#64;AsadTuruu</sub> | **1** | 6 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 833 | [Banzragch](https://github.com/Banzragch-coder) <sub>&#64;Banzragch-coder</sub> | **1** | 6 | <sub>Mongolia</sub> |
-| 834 | [Bat-Erdene](https://github.com/bataa07) <sub>&#64;bataa07</sub> | **1** | 6 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 835 | [Temuujin](https://github.com/dev-temu) <sub>&#64;dev-temu</sub> | **1** | 6 | <sub>Mongolia</sub> |
-| 836 | [Amarjargal Boldbaatar](https://github.com/ghost-amra) <sub>&#64;ghost-amra</sub> | **1** | 6 | <sub>Ulaanbaatar</sub> |
-| 837 | [javkhlantugs](https://github.com/javkhlantugs-bot) <sub>&#64;javkhlantugs-bot</sub> | **1** | 6 | <sub>Ulaanbaatar</sub> |
-| 838 | [Nyamjargal](https://github.com/thenyamjargal) <sub>&#64;thenyamjargal</sub> | **1** | 6 | <sub>Ulaanbaatar Mongolia</sub> |
-| 839 | [Tsolmon Tseesorogdorj](https://github.com/tsoomo446) <sub>&#64;tsoomo446</sub> | **1** | 6 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 840 | [tugsuu](https://github.com/tugsuu) <sub>&#64;tugsuu</sub> | **1** | 6 | <sub>Mongolia, Darkhan City.</sub> |
-| 841 | [Ulaankhuu](https://github.com/Ulaankhuu) <sub>&#64;Ulaankhuu</sub> | **1** | 6 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 842 | [ivan](https://github.com/91nedlawnavi) <sub>&#64;91nedlawnavi</sub> | **1** | 5 | <sub>Mongolia</sub> |
+| 832 | [ivan](https://github.com/91nedlawnavi) <sub>&#64;91nedlawnavi</sub> | **1** | 6 | <sub>Mongolia</sub> |
+| 833 | [Asad](https://github.com/AsadTuruu) <sub>&#64;AsadTuruu</sub> | **1** | 6 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 834 | [Banzragch](https://github.com/Banzragch-coder) <sub>&#64;Banzragch-coder</sub> | **1** | 6 | <sub>Mongolia</sub> |
+| 835 | [Bat-Erdene](https://github.com/bataa07) <sub>&#64;bataa07</sub> | **1** | 6 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 836 | [Temuujin](https://github.com/dev-temu) <sub>&#64;dev-temu</sub> | **1** | 6 | <sub>Mongolia</sub> |
+| 837 | [Amarjargal Boldbaatar](https://github.com/ghost-amra) <sub>&#64;ghost-amra</sub> | **1** | 6 | <sub>Ulaanbaatar</sub> |
+| 838 | [javkhlantugs](https://github.com/javkhlantugs-bot) <sub>&#64;javkhlantugs-bot</sub> | **1** | 6 | <sub>Ulaanbaatar</sub> |
+| 839 | [Nyamjargal](https://github.com/thenyamjargal) <sub>&#64;thenyamjargal</sub> | **1** | 6 | <sub>Ulaanbaatar Mongolia</sub> |
+| 840 | [Tsolmon Tseesorogdorj](https://github.com/tsoomo446) <sub>&#64;tsoomo446</sub> | **1** | 6 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 841 | [tugsuu](https://github.com/tugsuu) <sub>&#64;tugsuu</sub> | **1** | 6 | <sub>Mongolia, Darkhan City.</sub> |
+| 842 | [Ulaankhuu](https://github.com/Ulaankhuu) <sub>&#64;Ulaankhuu</sub> | **1** | 6 | <sub>Mongolia, Ulaanbaatar</sub> |
 | 843 | [Badamjav](https://github.com/Badamjav369) <sub>&#64;Badamjav369</sub> | **1** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 844 | [Galbadrakh Ulzii](https://github.com/bamdaa) <sub>&#64;bamdaa</sub> | **1** | 5 | <sub>Mongolia, Ulaanbaatar</sub> |
 | 845 | [Bolormaa Nergui](https://github.com/BolormaaNergui) <sub>&#64;BolormaaNergui</sub> | **1** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |

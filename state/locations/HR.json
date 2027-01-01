@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
 "termIndex": 37,
 "specIndex": 0,
-"active": {"term":"Split","kind":"users","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:12:08.895Z","stats":{"splits":3,"leaves":3,"pages":3}},
+"active": {"term":"Split","kind":"users","queue":[{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:12:08.895Z","stats":{"splits":6,"leaves":6,"pages":6}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":576,"pages":481,"accounts":16770},
+"stats": {"requests":582,"pages":484,"accounts":16770},
 "updatedAt": "2027-01-01T09:14:27.649Z"
 }

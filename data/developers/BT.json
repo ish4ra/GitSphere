@@ -446,7 +446,7 @@
   {"rank":437,"id":"MDQ6VXNlcjE0ODExMTc=","login":"ThuktenDendup","name":"Thukten Dendup","url":"https://github.com/ThuktenDendup","avatarUrl":"https://avatars.githubusercontent.com/u/1481117?s=80&v=4","followers":0,"publicRepos":4,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":438,"id":"MDQ6VXNlcjg5MTc1NzU5","login":"torcoxk","name":"Tashi Namgay","url":"https://github.com/torcoxk","avatarUrl":"https://avatars.githubusercontent.com/u/89175759?s=80&v=4","followers":0,"publicRepos":4,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":439,"id":"U_kgDOCvA5TQ","login":"travispidoras","name":null,"url":"https://github.com/travispidoras","avatarUrl":"https://avatars.githubusercontent.com/u/183515469?s=80&v=4","followers":0,"publicRepos":4,"location":"Bhutan (BT)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":440,"id":"MDQ6VXNlcjYxMjAxNjM5","login":"Tsheringe102","name":null,"url":"https://github.com/Tsheringe102","avatarUrl":"https://avatars.githubusercontent.com/u/61201639?s=80&v=4","followers":0,"publicRepos":4,"location":"phuntsholing","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
+  {"rank":440,"id":"MDQ6VXNlcjYxMjAxNjM5","login":"Tsheringe102","name":null,"url":"https://github.com/Tsheringe102","avatarUrl":"https://avatars.githubusercontent.com/u/61201639?s=80&v=4","followers":0,"publicRepos":4,"location":"phuntsholing","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":441,"id":"U_kgDOCHCsoA","login":"TsheringGyeltshenNDI","name":"Tshering Gyeltshen","url":"https://github.com/TsheringGyeltshenNDI","avatarUrl":"https://avatars.githubusercontent.com/u/141601952?s=80&v=4","followers":0,"publicRepos":4,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":442,"id":"MDQ6VXNlcjcwOTQzODYw","login":"twangchen123","name":"TWang","url":"https://github.com/twangchen123","avatarUrl":"https://avatars.githubusercontent.com/u/70943860?s=80&v=4","followers":0,"publicRepos":4,"location":"Thimphu","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":443,"id":"U_kgDOBZaYew","login":"ugyen1998","name":"Ugyen Tsho","url":"https://github.com/ugyen1998","avatarUrl":"https://avatars.githubusercontent.com/u/93755515?s=80&v=4","followers":0,"publicRepos":4,"location":"Thimphu","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
@@ -806,8 +806,8 @@
   {"rank":797,"id":"U_kgDOCZ0RvA","login":"younten-dk","name":"Younten Jamtsho","url":"https://github.com/younten-dk","avatarUrl":"https://avatars.githubusercontent.com/u/161288636?s=80&v=4","followers":0,"publicRepos":0,"location":"Thimphu, Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":798,"id":"U_kgDODqasBA","login":"zeendeen1992","name":"Ugyen Tenzin","url":"https://github.com/zeendeen1992","avatarUrl":"https://avatars.githubusercontent.com/u/245804036?s=80&v=4","followers":0,"publicRepos":0,"location":"Samtse Bhutan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "5b5d4c2b71643063",
-"updatedAt": "2027-01-01T12:56:58.789Z",
+"contentHash": "31ed28da82684509",
+"updatedAt": "2027-01-01T17:26:14.043Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T12:56:58.789Z"
+"generatedAt": "2027-01-01T17:26:14.043Z"
 }

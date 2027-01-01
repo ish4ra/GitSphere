@@ -855,9 +855,9 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/AmmDuncan"><img src="https://avatars.githubusercontent.com/u/53538084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmmDuncan"><b>Ammiel Yawson</b></a><br><sub>&#64;AmmDuncan · 12 followers</sub></td>
-<td align="right"><b>946</b></td>
-<td align="right">853</td>
-<td align="right">85</td>
+<td align="right"><b>949</b></td>
+<td align="right">855</td>
+<td align="right">86</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -1281,8 +1281,8 @@
 | 437 | [Antwi Isaac Benoah](https://github.com/iykex) <sub>&#64;iykex</sub> | **157** | 144 | 0 | 0 | 0 |
 | 438 | [kris&#95;wale](https://github.com/kristiankf) <sub>&#64;kristiankf</sub> | **156** | 143 | 9 | 0 | 0 |
 | 439 | [Joseph K. L Lartey](https://github.com/Joe-Lvrtey) <sub>&#64;Joe-Lvrtey</sub> | **156** | 142 | 5 | 0 | 0 |
-| 440 | [Agyenim Boateng Barfi](https://github.com/lacasera) <sub>&#64;lacasera</sub> | **156** | 129 | 14 | 1 | 1 |
-| 441 | [Joe Boadi Orion](https://github.com/joe-boadi) <sub>&#64;joe-boadi</sub> | **155** | 133 | 16 | 1 | 0 |
+| 440 | [Joe Boadi Orion](https://github.com/joe-boadi) <sub>&#64;joe-boadi</sub> | **155** | 133 | 16 | 1 | 0 |
+| 441 | [Agyenim Boateng Barfi](https://github.com/lacasera) <sub>&#64;lacasera</sub> | **155** | 130 | 14 | 1 | 1 |
 | 442 | [Divine Niiquaye Ibok](https://github.com/divineniiquaye) <sub>&#64;divineniiquaye</sub> | **155** | 85 | 39 | 0 | 19 |
 | 443 | [Barbara Asiamah](https://github.com/barbara99) <sub>&#64;barbara99</sub> | **154** | 152 | 0 | 0 | 0 |
 | 444 | [Eric Clinton Appiah-Kubi](https://github.com/eca-kubi) <sub>&#64;eca-kubi</sub> | **154** | 146 | 0 | 0 | 2 |

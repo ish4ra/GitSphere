@@ -989,8 +989,8 @@
 | 347 | [Darot](https://github.com/darot-chen) <sub>&#64;darot-chen</sub> | **15** | 40 | <sub>Toul Kok, Phnom Penh, Cambodia</sub> |
 | 348 | [Teng Chantola](https://github.com/LaaSexy) <sub>&#64;LaaSexy</sub> | **15** | 39 | <sub>Songkat Khmounh, Khan Sensok, P…</sub> |
 | 349 | [Phana Chhean](https://github.com/cphana) <sub>&#64;cphana</sub> | **15** | 37 | <sub>Phnom Penh, Cambodia</sub> |
-| 350 | [LILAY](https://github.com/li-lay) <sub>&#64;li-lay</sub> | **15** | 33 | <sub>Cambodia</sub> |
-| 351 | [Doeun Bunheng](https://github.com/doeunbunheng) <sub>&#64;doeunbunheng</sub> | **15** | 32 | <sub>PHNOM PENH</sub> |
+| 350 | [Doeun Bunheng](https://github.com/doeunbunheng) <sub>&#64;doeunbunheng</sub> | **15** | 34 | <sub>PHNOM PENH</sub> |
+| 351 | [LILAY](https://github.com/li-lay) <sub>&#64;li-lay</sub> | **15** | 33 | <sub>Cambodia</sub> |
 | 352 | [GoodDay](https://github.com/GoodDay360) <sub>&#64;GoodDay360</sub> | **15** | 31 | <sub>Cambodia</sub> |
 | 353 | [Sokminea Lim](https://github.com/Tevaada) <sub>&#64;Tevaada</sub> | **15** | 30 | <sub>Phnom Penh</sub> |
 | 354 | [Mengly CHENG](https://github.com/menglycheng) <sub>&#64;menglycheng</sub> | **15** | 29 | <sub>Cambodia</sub> |
@@ -1440,11 +1440,11 @@
 | 782 | [Yem Daro](https://github.com/darororo) <sub>&#64;darororo</sub> | **7** | 37 | <sub>Cambodia</sub> |
 | 783 | [coin](https://github.com/newVkDing2) <sub>&#64;newVkDing2</sub> | **7** | 36 | <sub>柬埔寨</sub> |
 | 784 | [Lach Sokhour](https://github.com/Lachsokhour) <sub>&#64;Lachsokhour</sub> | **7** | 35 | <sub>Cambodia</sub> |
-| 785 | [Chamreun Vira](https://github.com/ChamreunVira) <sub>&#64;ChamreunVira</sub> | **7** | 34 | <sub>Phnom Penh</sub> |
-| 786 | [Te Sopheak](https://github.com/TeSopheak) <sub>&#64;TeSopheak</sub> | **7** | 33 | <sub>Phnom Penh, Cambodia</sub> |
-| 787 | [Chorn THOEN](https://github.com/chornthoen) <sub>&#64;chornthoen</sub> | **7** | 32 | <sub>Phnom Penh, Cambodia.</sub> |
-| 788 | [Kao Vichet](https://github.com/net-specter) <sub>&#64;net-specter</sub> | **7** | 32 | <sub>Cambodia</sub> |
-| 789 | [Ren Makara](https://github.com/RenMakara) <sub>&#64;RenMakara</sub> | **7** | 32 | <sub>Phnom Penh</sub> |
+| 785 | [Chamreun Vira](https://github.com/ChamreunVira) <sub>&#64;ChamreunVira</sub> | **7** | 33 | <sub>Phnom Penh</sub> |
+| 786 | [Ren Makara](https://github.com/RenMakara) <sub>&#64;RenMakara</sub> | **7** | 33 | <sub>Phnom Penh</sub> |
+| 787 | [Te Sopheak](https://github.com/TeSopheak) <sub>&#64;TeSopheak</sub> | **7** | 33 | <sub>Phnom Penh, Cambodia</sub> |
+| 788 | [Chorn THOEN](https://github.com/chornthoen) <sub>&#64;chornthoen</sub> | **7** | 32 | <sub>Phnom Penh, Cambodia.</sub> |
+| 789 | [Kao Vichet](https://github.com/net-specter) <sub>&#64;net-specter</sub> | **7** | 32 | <sub>Cambodia</sub> |
 | 790 | [Sengheng Measheanh](https://github.com/SenghengMeasheanh) <sub>&#64;SenghengMeasheanh</sub> | **7** | 32 | <sub>#6B, Street610, Sangkat Boeng K…</sub> |
 | 791 | [Ieng kimlong](https://github.com/Stoic-123) <sub>&#64;Stoic-123</sub> | **7** | 32 | <sub>Cambodia</sub> |
 | 792 | [Thaichor Seng](https://github.com/thaichors3000) <sub>&#64;thaichors3000</sub> | **7** | 29 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1681,7 +1681,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,395 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 113 of 174 in round 2.
+- **Location discovery:** term 116 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,600</b></td>
+<td align="right"><b>37,601</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -741,9 +741,9 @@
 | 107 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **93** | 37 | <sub>Croatia</sub> |
 | 108 | [Marin Heđeš](https://github.com/SincerelyFaust) <sub>&#64;SincerelyFaust</sub> | **91** | 13 | <sub>Croatia</sub> |
 | 109 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **90** | 62 | <sub>Zagreb, Croatia</sub> |
-| 110 | [Miro](https://github.com/MiroDojkic) <sub>&#64;MiroDojkic</sub> | **90** | 34 | <sub>Split, Croatia / Johannesburg,…</sub> |
-| 111 | [Denis Kasak](https://github.com/dkasak) <sub>&#64;dkasak</sub> | **89** | 147 | <sub>Croatia</sub> |
-| 112 | [Filip Lauc](https://github.com/flauc) <sub>&#64;flauc</sub> | **89** | 40 | <sub>Osijek, Croatia</sub> |
+| 110 | [Denis Kasak](https://github.com/dkasak) <sub>&#64;dkasak</sub> | **89** | 147 | <sub>Croatia</sub> |
+| 111 | [Filip Lauc](https://github.com/flauc) <sub>&#64;flauc</sub> | **89** | 40 | <sub>Osijek, Croatia</sub> |
+| 112 | [Miro](https://github.com/MiroDojkic) <sub>&#64;MiroDojkic</sub> | **89** | 34 | <sub>Split, Croatia / Johannesburg,…</sub> |
 | 113 | [Aleksandar Topuzović](https://github.com/atopuzov) <sub>&#64;atopuzov</sub> | **88** | 181 | <sub>Zagreb, Croatia</sub> |
 | 114 | [Filip Sodić](https://github.com/sodic) <sub>&#64;sodic</sub> | **88** | 33 | <sub>Zagreb, Croatia</sub> |
 | 115 | [Lovro Zagar](https://github.com/lovrozagar) <sub>&#64;lovrozagar</sub> | **87** | 90 | <sub>Zagreb, Croatia</sub> |

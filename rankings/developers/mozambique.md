@@ -842,19 +842,19 @@
 | 208 | [Dalin Ezequiel](https://github.com/dalinezequiel) <sub>&#64;dalinezequiel</sub> | **17** | 8 | <sub>Maputo, Mozambique</sub> |
 | 209 | [Vlad Van Nguila](https://github.com/Hunchovan) <sub>&#64;Hunchovan</sub> | **17** | 6 | <sub>Mozambique\</sub> |
 | 210 | [Shaquil F. Daude](https://github.com/ShaquilFaizal) <sub>&#64;ShaquilFaizal</sub> | **17** | 6 | <sub>Mozambique</sub> |
-| 211 | [Ernesto Alberto Matine](https://github.com/ernestoalberto301-hash) <sub>&#64;ernestoalberto301-hash</sub> | **17** | 4 | <sub>Maputo</sub> |
-| 212 | [Moisés Salomão Madade Júnior](https://github.com/madadejr) <sub>&#64;madadejr</sub> | **17** | 2 | <sub>Mozambique, Maputo</sub> |
-| 213 | [Elias Manhicana](https://github.com/EliasManhicana) <sub>&#64;EliasManhicana</sub> | **17** | 1 | <sub>1 de Maio, Maputo - Moçambique</sub> |
-| 214 | [Penas Nipute](https://github.com/penasNipute) <sub>&#64;penasNipute</sub> | **16** | 64 | <sub>Maputo, Mocambique</sub> |
-| 215 | [Elton Cavele](https://github.com/EltonCavele) <sub>&#64;EltonCavele</sub> | **16** | 53 | <sub>Mozambique,Maputo</sub> |
-| 216 | [Marino Ricardo](https://github.com/marinoricardo) <sub>&#64;marinoricardo</sub> | **16** | 49 | <sub>Mozambique</sub> |
-| 217 | [Arlindo Boa](https://github.com/bboa3) <sub>&#64;bboa3</sub> | **16** | 47 | <sub>Moçambique/Maputo</sub> |
-| 218 | [Al Yasir](https://github.com/samjamsh) <sub>&#64;samjamsh</sub> | **16** | 36 | <sub>Mozambique</sub> |
-| 219 | [gelsonmatavela](https://github.com/gelsonmatavela) <sub>&#64;gelsonmatavela</sub> | **16** | 34 | <sub>Beira - Sofala: Mozambique</sub> |
-| 220 | [Firmino Massango](https://github.com/FirminoMassango) <sub>&#64;FirminoMassango</sub> | **16** | 27 | <sub>Maputo - Mozambique</sub> |
-| 221 | [Gledse&#95;Jamisse](https://github.com/Gledse) <sub>&#64;Gledse</sub> | **16** | 24 | <sub>Mozambique</sub> |
-| 222 | [Neves António](https://github.com/nevesantonio-pilale) <sub>&#64;nevesantonio-pilale</sub> | **16** | 23 | <sub>Nampula, Moçambique</sub> |
-| 223 | [Singelo Dux](https://github.com/singelodux) <sub>&#64;singelodux</sub> | **16** | 8 | <sub>Maputo, Moçambique</sub> |
+| 211 | [Moisés Salomão Madade Júnior](https://github.com/madadejr) <sub>&#64;madadejr</sub> | **17** | 2 | <sub>Mozambique, Maputo</sub> |
+| 212 | [Elias Manhicana](https://github.com/EliasManhicana) <sub>&#64;EliasManhicana</sub> | **17** | 1 | <sub>1 de Maio, Maputo - Moçambique</sub> |
+| 213 | [Penas Nipute](https://github.com/penasNipute) <sub>&#64;penasNipute</sub> | **16** | 64 | <sub>Maputo, Mocambique</sub> |
+| 214 | [Elton Cavele](https://github.com/EltonCavele) <sub>&#64;EltonCavele</sub> | **16** | 53 | <sub>Mozambique,Maputo</sub> |
+| 215 | [Marino Ricardo](https://github.com/marinoricardo) <sub>&#64;marinoricardo</sub> | **16** | 49 | <sub>Mozambique</sub> |
+| 216 | [Arlindo Boa](https://github.com/bboa3) <sub>&#64;bboa3</sub> | **16** | 47 | <sub>Moçambique/Maputo</sub> |
+| 217 | [Al Yasir](https://github.com/samjamsh) <sub>&#64;samjamsh</sub> | **16** | 36 | <sub>Mozambique</sub> |
+| 218 | [gelsonmatavela](https://github.com/gelsonmatavela) <sub>&#64;gelsonmatavela</sub> | **16** | 34 | <sub>Beira - Sofala: Mozambique</sub> |
+| 219 | [Firmino Massango](https://github.com/FirminoMassango) <sub>&#64;FirminoMassango</sub> | **16** | 27 | <sub>Maputo - Mozambique</sub> |
+| 220 | [Gledse&#95;Jamisse](https://github.com/Gledse) <sub>&#64;Gledse</sub> | **16** | 24 | <sub>Mozambique</sub> |
+| 221 | [Neves António](https://github.com/nevesantonio-pilale) <sub>&#64;nevesantonio-pilale</sub> | **16** | 23 | <sub>Nampula, Moçambique</sub> |
+| 222 | [Singelo Dux](https://github.com/singelodux) <sub>&#64;singelodux</sub> | **16** | 8 | <sub>Maputo, Moçambique</sub> |
+| 223 | [Ernesto Alberto Matine](https://github.com/ernestoalberto301-hash) <sub>&#64;ernestoalberto301-hash</sub> | **16** | 4 | <sub>Maputo</sub> |
 | 224 | [Delfim Marime](https://github.com/Delfimarime) <sub>&#64;Delfimarime</sub> | **16** | 2 | <sub>Mozambique,Maputo City</sub> |
 | 225 | [Joao Farisse Chirindja](https://github.com/JoaoFarisseChirindja) <sub>&#64;JoaoFarisseChirindja</sub> | **15** | 72 | <sub>Maputo</sub> |
 | 226 | [August Chissano](https://github.com/Augusto-Chissano) <sub>&#64;Augusto-Chissano</sub> | **15** | 30 | <sub>Maputo</sub> |
@@ -1290,10 +1290,10 @@
 | 640 | [Germano Zucule](https://github.com/GermanoZucule) <sub>&#64;GermanoZucule</sub> | **4** | 17 | <sub>Moçambique, Maputo</sub> |
 | 641 | [Ivan Lhambela Albano Mangunyane](https://github.com/Ivanitchoo) <sub>&#64;Ivanitchoo</sub> | **4** | 17 | <sub>Mozambique</sub> |
 | 642 | [Gaspar Bucuane](https://github.com/gasparbucuane) <sub>&#64;gasparbucuane</sub> | **4** | 16 | <sub>Maputo, Mozambique</sub> |
-| 643 | [Joao-Roberto13](https://github.com/Joao-Roberto13) <sub>&#64;Joao-Roberto13</sub> | **4** | 15 | <sub>Mozambique</sub> |
-| 644 | [Marcos Chichava](https://github.com/M-Chichava) <sub>&#64;M-Chichava</sub> | **4** | 15 | <sub>Mozambique</sub> |
-| 645 | [Miquisse](https://github.com/Miquissefelix) <sub>&#64;Miquissefelix</sub> | **4** | 15 | <sub>Mozambique</sub> |
-| 646 | [Dinis Matavele](https://github.com/DinisM02) <sub>&#64;DinisM02</sub> | **4** | 14 | <sub>Maputo, Mozambique</sub> |
+| 643 | [Dinis Matavele](https://github.com/DinisM02) <sub>&#64;DinisM02</sub> | **4** | 15 | <sub>Maputo, Mozambique</sub> |
+| 644 | [Joao-Roberto13](https://github.com/Joao-Roberto13) <sub>&#64;Joao-Roberto13</sub> | **4** | 15 | <sub>Mozambique</sub> |
+| 645 | [Marcos Chichava](https://github.com/M-Chichava) <sub>&#64;M-Chichava</sub> | **4** | 15 | <sub>Mozambique</sub> |
+| 646 | [Miquisse](https://github.com/Miquissefelix) <sub>&#64;Miquissefelix</sub> | **4** | 15 | <sub>Mozambique</sub> |
 | 647 | [Amal Vitorino](https://github.com/amalvitorino) <sub>&#64;amalvitorino</sub> | **4** | 13 | <sub>Moçambique</sub> |
 | 648 | [felix junior](https://github.com/felixjunior2) <sub>&#64;felixjunior2</sub> | **4** | 13 | <sub>inhambane, mozambique</sub> |
 | 649 | [Estanislau Marques](https://github.com/marquestanislau) <sub>&#64;marquestanislau</sub> | **4** | 13 | <sub>Maputo, Mozambique</sub> |
