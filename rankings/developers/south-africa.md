@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cazzwastaken"><img src="https://avatars.githubusercontent.com/u/86018767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cazzwastaken"><b>cazz</b></a><br><sub>&#64;cazzwastaken</sub></td>
-<td align="right"><b>1,551</b></td>
+<td align="right"><b>1,558</b></td>
 <td align="right">10</td>
 <td><sub>South Africa</sub></td>
 </tr>
@@ -757,10 +757,10 @@
 | 123 | [Richard Larkin](https://github.com/Zen-CODE) <sub>&#64;Zen-CODE</sub> | **155** | 11 | <sub>South Africa</sub> |
 | 124 | [Lehlohonolo Radebe D](https://github.com/VaporFoxLash) <sub>&#64;VaporFoxLash</sub> | **154** | 88 | <sub>South Africa.</sub> |
 | 125 | [Khulyso John](https://github.com/KhulisoJohn) <sub>&#64;KhulisoJohn</sub> | **153** | 10 | <sub>Fripp, Limpopo</sub> |
-| 126 | [Thembile M.](https://github.com/muhammadalkhaya) <sub>&#64;muhammadalkhaya</sub> | **153** | 1 | <sub>Polokwane, South Africa</sub> |
-| 127 | [Koveshan Munsami](https://github.com/kovymun) <sub>&#64;kovymun</sub> | **152** | 16 | <sub>Durban, South Africa</sub> |
-| 128 | [Weo Sikho Fuzile](https://github.com/red-outrunner) <sub>&#64;red-outrunner</sub> | **152** | 16 | <sub>East London, South Africa</sub> |
-| 129 | [Waqas Karim CCIE](https://github.com/waqaskarimccie) <sub>&#64;waqaskarimccie</sub> | **152** | 10 | <sub>Johannesburg, South Africa</sub> |
+| 126 | [Koveshan Munsami](https://github.com/kovymun) <sub>&#64;kovymun</sub> | **152** | 16 | <sub>Durban, South Africa</sub> |
+| 127 | [Weo Sikho Fuzile](https://github.com/red-outrunner) <sub>&#64;red-outrunner</sub> | **152** | 16 | <sub>East London, South Africa</sub> |
+| 128 | [Waqas Karim CCIE](https://github.com/waqaskarimccie) <sub>&#64;waqaskarimccie</sub> | **152** | 10 | <sub>Johannesburg, South Africa</sub> |
+| 129 | [Thembile M.](https://github.com/muhammadalkhaya) <sub>&#64;muhammadalkhaya</sub> | **152** | 1 | <sub>Polokwane, South Africa</sub> |
 | 130 | [Matt Cohen](https://github.com/mattyza) <sub>&#64;mattyza</sub> | **150** | 44 | <sub>Cape Town, South Africa</sub> |
 | 131 | [Djalil Ayed](https://github.com/djalilayed) <sub>&#64;djalilayed</sub> | **150** | 9 | <sub>South Africa</sub> |
 | 132 | [Anton Vinogradov](https://github.com/awinogradov) <sub>&#64;awinogradov</sub> | **149** | 64 | <sub>Cape Town</sub> |
@@ -1679,8 +1679,8 @@
 | Remote | 3 | ▏ | #34 <a href="https://github.com/mrackwitz">&#64;mrackwitz</a> |
 | Port Elizabeth | 3 | ▏ | #55 <a href="https://github.com/ChappyInnova">&#64;ChappyInnova</a> |
 | George | 3 | ▏ | #109 <a href="https://github.com/Louisvdw">&#64;Louisvdw</a> |
-| Polokwane | 3 | ▏ | #126 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
-| East London | 3 | ▏ | #128 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
+| East London | 3 | ▏ | #127 <a href="https://github.com/red-outrunner">&#64;red-outrunner</a> |
+| Polokwane | 3 | ▏ | #129 <a href="https://github.com/muhammadalkhaya">&#64;muhammadalkhaya</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

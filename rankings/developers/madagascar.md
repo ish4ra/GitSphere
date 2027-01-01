@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/valisoa01"><img src="https://avatars.githubusercontent.com/u/167887165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valisoa01"><b>Valisoa Tolotriniaina</b></a><br><sub>&#64;valisoa01</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">99</td>
 <td><sub>Antananarivo</sub></td>
 </tr>

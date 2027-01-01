@@ -893,8 +893,8 @@
 | 251 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 157 | <sub>Norway</sub> |
 | 252 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **161** | 64 | <sub>Oslo</sub> |
 | 253 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **161** | 62 | <sub>Oslo</sub> |
-| 254 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **160** | 56 | <sub>Oslo, Norway</sub> |
-| 255 | [Ronny Bergmann](https://github.com/kellertuer) <sub>&#64;kellertuer</sub> | **160** | 32 | <sub>Trondheim</sub> |
+| 254 | [Ronny Bergmann](https://github.com/kellertuer) <sub>&#64;kellertuer</sub> | **161** | 32 | <sub>Trondheim</sub> |
+| 255 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **160** | 57 | <sub>Oslo, Norway</sub> |
 | 256 | [Alfred Bratterud](https://github.com/alfreb) <sub>&#64;alfreb</sub> | **160** | 28 | <sub>Oslo, Norway</sub> |
 | 257 | [Anders Olsen Sandvik](https://github.com/Andersos) <sub>&#64;Andersos</sub> | **159** | 76 | <sub>Norway</sub> |
 | 258 | [Mustafa Gezen](https://github.com/mstg) <sub>&#64;mstg</sub> | **158** | 95 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

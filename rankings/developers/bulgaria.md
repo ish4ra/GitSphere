@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ggerganov"><img src="https://avatars.githubusercontent.com/u/1991296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggerganov"><b>Georgi Gerganov</b></a><br><sub>&#64;ggerganov</sub></td>
-<td align="right"><b>21,834</b></td>
+<td align="right"><b>21,840</b></td>
 <td align="right">73</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/krasimir"><img src="https://avatars.githubusercontent.com/u/528677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krasimir"><b>Krasimir Tsonev</b></a><br><sub>&#64;krasimir</sub></td>
-<td align="right"><b>2,047</b></td>
+<td align="right"><b>2,048</b></td>
 <td align="right">229</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -746,7 +746,7 @@
 | 112 | [Salif Mehmed](https://github.com/salif) <sub>&#64;salif</sub> | **169** | 85 | <sub>Bulgaria</sub> |
 | 113 | [Slavomir Kaslev](https://github.com/skaslev) <sub>&#64;skaslev</sub> | **165** | 61 | <sub>Sofia, Bulgaria</sub> |
 | 114 | [Ivan Yonkov](https://github.com/RoYaLBG) <sub>&#64;RoYaLBG</sub> | **164** | 36 | <sub>Sofia, Bulgaria</sub> |
-| 115 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **162** | 26 | <sub>Plovdiv, Bulgaria</sub> |
+| 115 | [Nikolay Vitkov](https://github.com/Lightning00Blade) <sub>&#64;Lightning00Blade</sub> | **163** | 26 | <sub>Plovdiv, Bulgaria</sub> |
 | 116 | [Simeon Radivoev](https://github.com/simeonradivoev) <sub>&#64;simeonradivoev</sub> | **160** | 67 | <sub>Plovdiv, Bulgaria</sub> |
 | 117 | [Ivan Vasilev](https://github.com/ivan-vasilev) <sub>&#64;ivan-vasilev</sub> | **159** | 13 | <sub>Sofia, Bulgaria</sub> |
 | 118 | [Stoyan Cheresharov](https://github.com/wingman007) <sub>&#64;wingman007</sub> | **158** | 53 | <sub>Bulgaria</sub> |

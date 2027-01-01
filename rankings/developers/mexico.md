@@ -876,8 +876,8 @@
 | 242 | [Jesús Vélez Santiago](https://github.com/jvelezmagic) <sub>&#64;jvelezmagic</sub> | **154** | 36 | <sub>Mexico</sub> |
 | 243 | [Jovanny](https://github.com/jovsz) <sub>&#64;jovsz</sub> | **154** | 9 | <sub>Tijuana</sub> |
 | 244 | [Carlos Flores](https://github.com/carlos-ssh) <sub>&#64;carlos-ssh</sub> | **153** | 176 | <sub>Querétaro, Mx.</sub> |
-| 245 | [Pedro Flores Palmeros](https://github.com/pedropalmeros) <sub>&#64;pedropalmeros</sub> | **153** | 95 | <sub>México</sub> |
-| 246 | [Jonathan Eduardo García García](https://github.com/Jon2G) <sub>&#64;Jon2G</sub> | **152** | 172 | <sub>México - CDMX</sub> |
+| 245 | [Jonathan Eduardo García García](https://github.com/Jon2G) <sub>&#64;Jon2G</sub> | **153** | 172 | <sub>México - CDMX</sub> |
+| 246 | [Pedro Flores Palmeros](https://github.com/pedropalmeros) <sub>&#64;pedropalmeros</sub> | **153** | 95 | <sub>México</sub> |
 | 247 | [&#64;hiram.dev](https://github.com/hiramgabriel1) <sub>&#64;hiramgabriel1</sub> | **152** | 165 | <sub>CDMX</sub> |
 | 248 | [Berenice Medel](https://github.com/bemesa21) <sub>&#64;bemesa21</sub> | **151** | 25 | <sub>Mexico City</sub> |
 | 249 | [Rich](https://github.com/richglez) <sub>&#64;richglez</sub> | **151** | 23 | <sub>Mexico</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

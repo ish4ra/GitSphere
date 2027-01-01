@@ -770,9 +770,9 @@
 | 136 | [Andreas Kollaros](https://github.com/akDeveloper) <sub>&#64;akDeveloper</sub> | **160** | 22 | <sub>Athens, Greece</sub> |
 | 137 | [Spiros Economakis](https://github.com/spirosoik) <sub>&#64;spirosoik</sub> | **159** | 67 | <sub>Sparta, Greece</sub> |
 | 138 | [George Arvanitis](https://github.com/georgerv85) <sub>&#64;georgerv85</sub> | **159** | 21 | <sub>Greece - Athens</sub> |
-| 139 | [stellamarma](https://github.com/stellamarma) <sub>&#64;stellamarma</sub> | **159** | 15 | <sub>Thessaloniki</sub> |
-| 140 | [Panos Sakkos](https://github.com/le4ker) <sub>&#64;le4ker</sub> | **159** | 11 | <sub>Athens, Greece</sub> |
-| 141 | [George Kouros](https://github.com/gkouros) <sub>&#64;gkouros</sub> | **158** | 57 | <sub>Heraklion, Greece</sub> |
+| 139 | [Panos Sakkos](https://github.com/le4ker) <sub>&#64;le4ker</sub> | **159** | 11 | <sub>Athens, Greece</sub> |
+| 140 | [George Kouros](https://github.com/gkouros) <sub>&#64;gkouros</sub> | **158** | 57 | <sub>Heraklion, Greece</sub> |
+| 141 | [stellamarma](https://github.com/stellamarma) <sub>&#64;stellamarma</sub> | **158** | 15 | <sub>Thessaloniki</sub> |
 | 142 | [Angelos Orfanakos](https://github.com/angorf) <sub>&#64;angorf</sub> | **157** | 14 | <sub>Athens, Greece</sub> |
 | 143 | [Filippos Vasilakis](https://github.com/vasilakisfil) <sub>&#64;vasilakisfil</sub> | **155** | 65 | <sub>Athens, Greece</sub> |
 | 144 | [Rantouan Achmet](https://github.com/rept0id) <sub>&#64;rept0id</sub> | **155** | 45 | <sub>Pireaus, Attiki, Greece</sub> |

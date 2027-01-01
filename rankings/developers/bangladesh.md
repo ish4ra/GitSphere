@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/learnwithsumit"><img src="https://avatars.githubusercontent.com/u/73503432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/learnwithsumit"><b>Learn with Sumit</b></a><br><sub>&#64;learnwithsumit</sub></td>
-<td align="right"><b>7,614</b></td>
+<td align="right"><b>7,615</b></td>
 <td align="right">94</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
@@ -1169,10 +1169,10 @@
 | 519 | [Akhlasur Rahman (Mashpy)](https://github.com/Mashpy) <sub>&#64;Mashpy</sub> | **165** | 107 | <sub>Bangladesh</sub> |
 | 520 | [Arnob](https://github.com/arn-ob) <sub>&#64;arn-ob</sub> | **164** | 454 | <sub>Dhaka,Bangladesh</sub> |
 | 521 | [Sazzadur Rahman](https://github.com/sazzad-git) <sub>&#64;sazzad-git</sub> | **164** | 94 | <sub>Dhaka</sub> |
-| 522 | [Mehedi Islam Ripon](https://github.com/mehediislamripon) <sub>&#64;mehediislamripon</sub> | **164** | 80 | <sub>Dhaka, Bangladesh</sub> |
-| 523 | [Mobassir](https://github.com/mobassir94) <sub>&#64;mobassir94</sub> | **164** | 60 | <sub>Tangail</sub> |
-| 524 | [Md. Hasibul Kabir](https://github.com/HasibulKabir) <sub>&#64;HasibulKabir</sub> | **164** | 24 | <sub>Tangail, Bangladesh</sub> |
-| 525 | [Jisan Mia](https://github.com/Jisan-mia) <sub>&#64;Jisan-mia</sub> | **163** | 215 | <sub>Dhaka, Bangladesh</sub> |
+| 522 | [Mobassir](https://github.com/mobassir94) <sub>&#64;mobassir94</sub> | **164** | 60 | <sub>Tangail</sub> |
+| 523 | [Md. Hasibul Kabir](https://github.com/HasibulKabir) <sub>&#64;HasibulKabir</sub> | **164** | 24 | <sub>Tangail, Bangladesh</sub> |
+| 524 | [Jisan Mia](https://github.com/Jisan-mia) <sub>&#64;Jisan-mia</sub> | **163** | 215 | <sub>Dhaka, Bangladesh</sub> |
+| 525 | [Mehedi Islam Ripon](https://github.com/mehediislamripon) <sub>&#64;mehediislamripon</sub> | **163** | 80 | <sub>Dhaka, Bangladesh</sub> |
 | 526 | [MEHEDI HASAN](https://github.com/mhasansagor) <sub>&#64;mhasansagor</sub> | **163** | 38 | <sub>Dhaka, Bangladesh</sub> |
 | 527 | [Abdallah Daiyan](https://github.com/coderDaiyan) <sub>&#64;coderDaiyan</sub> | **162** | 160 | <sub>Chittagong,Bangladesh</sub> |
 | 528 | [Dibakar](https://github.com/dibakarsutradhar) <sub>&#64;dibakarsutradhar</sub> | **162** | 75 | <sub>Dhaka, Bangladesh</sub> |
@@ -1196,20 +1196,20 @@
 | 546 | [Emruz Hossain](https://github.com/hossainemruz) <sub>&#64;hossainemruz</sub> | **157** | 36 | <sub>Bangladesh</sub> |
 | 547 | [The Wandering Algorithm](https://github.com/shamspias) <sub>&#64;shamspias</sub> | **156** | 120 | <sub>Dhaka,Bangladesh</sub> |
 | 548 | [Maksudul Haque](https://github.com/saadmk11) <sub>&#64;saadmk11</sub> | **156** | 85 | <sub>Dhaka, Bangladesh</sub> |
-| 549 | [Rafed Muhammad Yasir](https://github.com/rafed) <sub>&#64;rafed</sub> | **156** | 48 | <sub>Bangladesh</sub> |
-| 550 | [Md Feroz Ahmed](https://github.com/feroz-afm) <sub>&#64;feroz-afm</sub> | **156** | 46 | <sub>Bogura, Bangladesh</sub> |
+| 549 | [Zahid Hasan](https://github.com/Druvo) <sub>&#64;Druvo</sub> | **156** | 69 | <sub>Dhaka, Bangladesh</sub> |
+| 550 | [Rafed Muhammad Yasir](https://github.com/rafed) <sub>&#64;rafed</sub> | **156** | 48 | <sub>Bangladesh</sub> |
 | 551 | [Labiba Kanij Rupty](https://github.com/rupaai) <sub>&#64;rupaai</sub> | **156** | 35 | <sub>Dhaka, Bangladesh</sub> |
 | 552 | [MD. ASRAFUZZAMAN SUVON](https://github.com/EASHOVON) <sub>&#64;EASHOVON</sub> | **155** | 114 | <sub>Uttara Sector-4, Dhaka</sub> |
-| 553 | [Zahid Hasan](https://github.com/Druvo) <sub>&#64;Druvo</sub> | **155** | 68 | <sub>Dhaka, Bangladesh</sub> |
+| 553 | [Emet Das](https://github.com/emetdas) <sub>&#64;emetdas</sub> | **155** | 92 | <sub>Chittagong , Bangladesh</sub> |
 | 554 | [Towhid Khan](https://github.com/KnockOutEZ) <sub>&#64;KnockOutEZ</sub> | **155** | 65 | <sub>Dhaka, Bangladesh</sub> |
 | 555 | [Rakibul Asib Redoy](https://github.com/Asib177) <sub>&#64;Asib177</sub> | **155** | 59 | <sub>Dhaka, Bangladesh</sub> |
-| 556 | [Al Asad Nur Riyad](https://github.com/nurRiyad) <sub>&#64;nurRiyad</sub> | **155** | 30 | <sub>Dhaka Bangladesh</sub> |
-| 557 | [Anjan Shomodder](https://github.com/thatanjan) <sub>&#64;thatanjan</sub> | **154** | 150 | <sub>Dhaka, Bangladesh</sub> |
-| 558 | [Samin Yeasar Abir](https://github.com/Y3454R) <sub>&#64;Y3454R</sub> | **154** | 107 | <sub>Dhaka</sub> |
-| 559 | [Md. Ashikur Rahman Arzu](https://github.com/ArzuAshik) <sub>&#64;ArzuAshik</sub> | **154** | 101 | <sub>Bogra Sadar, Bogra, Bangladesh</sub> |
-| 560 | [Emet Das](https://github.com/emetdas) <sub>&#64;emetdas</sub> | **154** | 92 | <sub>Chittagong , Bangladesh</sub> |
+| 556 | [Md Feroz Ahmed](https://github.com/feroz-afm) <sub>&#64;feroz-afm</sub> | **155** | 46 | <sub>Bogura, Bangladesh</sub> |
+| 557 | [Al Asad Nur Riyad](https://github.com/nurRiyad) <sub>&#64;nurRiyad</sub> | **155** | 30 | <sub>Dhaka Bangladesh</sub> |
+| 558 | [Anjan Shomodder](https://github.com/thatanjan) <sub>&#64;thatanjan</sub> | **154** | 150 | <sub>Dhaka, Bangladesh</sub> |
+| 559 | [Samin Yeasar Abir](https://github.com/Y3454R) <sub>&#64;Y3454R</sub> | **154** | 108 | <sub>Dhaka</sub> |
+| 560 | [Md. Ashikur Rahman Arzu](https://github.com/ArzuAshik) <sub>&#64;ArzuAshik</sub> | **154** | 101 | <sub>Bogra Sadar, Bogra, Bangladesh</sub> |
 | 561 | [Md. Faruk Alam](https://github.com/farukalamai) <sub>&#64;farukalamai</sub> | **154** | 42 | <sub>Rangamati, Bangladesh</sub> |
-| 562 | [FARHAN MUH TASIM](https://github.com/Gtajisan) <sub>&#64;Gtajisan</sub> | **153** | 488 | <sub>Dhaka, Bangladesh</sub> |
+| 562 | [FARHAN MUH TASIM](https://github.com/Gtajisan) <sub>&#64;Gtajisan</sub> | **153** | 491 | <sub>Dhaka, Bangladesh</sub> |
 | 563 | [Rakibul Yeasin](https://github.com/dreygur) <sub>&#64;dreygur</sub> | **153** | 89 | <sub>Dhaka, Bangladesh</sub> |
 | 564 | [Mrinmoy Kumer Ray](https://github.com/MrinmoyBaust98) <sub>&#64;MrinmoyBaust98</sub> | **153** | 36 | <sub>Bangladesh</sub> |
 | 565 | [AL Mamun Khan](https://github.com/almamunrub) <sub>&#64;almamunrub</sub> | **152** | 233 | <sub>Pabna, Dhaka, Bangladesh</sub> |

@@ -1394,8 +1394,8 @@
 | 542 | [Karey H. Powell](https://github.com/kareypowell) <sub>&#64;kareypowell</sub> | **1** | 0 | 0 | 0 | 0 |
 | 543 | [Noel Washington Black](https://github.com/noelb1) <sub>&#64;noelb1</sub> | **1** | 0 | 0 | 0 | 0 |
 | 544 | [Orandi Harris](https://github.com/OrandiH) <sub>&#64;OrandiH</sub> | **1** | 0 | 0 | 0 | 0 |
-| 545 | [Jonathan Smith](https://github.com/jonnyesmith) <sub>&#64;jonnyesmith</sub> | **1** | 0 | 0 | 0 | 0 |
-| 546 | [caribbeanyute](https://github.com/caribbeanyute) <sub>&#64;caribbeanyute</sub> | **1** | 0 | 0 | 0 | 0 |
+| 545 | [caribbeanyute](https://github.com/caribbeanyute) <sub>&#64;caribbeanyute</sub> | **1** | 0 | 0 | 0 | 0 |
+| 546 | [Jonathan Smith](https://github.com/jonnyesmith) <sub>&#64;jonnyesmith</sub> | **1** | 0 | 0 | 0 | 0 |
 | 547 | [Dowen Robinson](https://github.com/enahsor) <sub>&#64;enahsor</sub> | **1** | 0 | 0 | 0 | 0 |
 | 548 | [Mario Dennis](https://github.com/mdennis10) <sub>&#64;mdennis10</sub> | **1** | 0 | 0 | 0 | 1 |
 | 549 | [Angel Pinnock](https://github.com/AngelArtyz) <sub>&#64;AngelArtyz</sub> | **1** | 0 | 0 | 0 | 0 |

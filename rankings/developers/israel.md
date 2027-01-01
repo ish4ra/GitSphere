@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jondot"><img src="https://avatars.githubusercontent.com/u/83390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondot"><b>Dotan J. Nahum</b></a><br><sub>&#64;jondot</sub></td>
-<td align="right"><b>1,711</b></td>
+<td align="right"><b>1,713</b></td>
 <td align="right">434</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>

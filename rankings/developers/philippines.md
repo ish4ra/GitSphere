@@ -808,11 +808,11 @@
 | 174 | [Earl Willan](https://github.com/EARL146) <sub>&#64;EARL146</sub> | **164** | 30 | <sub>New bataan Davao de oro</sub> |
 | 175 | [Pochi](https://github.com/starkfire) <sub>&#64;starkfire</sub> | **164** | 30 | <sub>Philippines</sub> |
 | 176 | [Erna-kristi Martinez](https://github.com/emartinezUBaguio) <sub>&#64;emartinezUBaguio</sub> | **164** | 7 | <sub>Baguio City, Philippines</sub> |
-| 177 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **161** | 95 | <sub>Davao City</sub> |
-| 178 | [Nicole Shayne Elim](https://github.com/ncleshyne) <sub>&#64;ncleshyne</sub> | **160** | 86 | <sub>Philippines</sub> |
+| 177 | [Nicole Shayne Elim](https://github.com/ncleshyne) <sub>&#64;ncleshyne</sub> | **160** | 86 | <sub>Philippines</sub> |
+| 178 | [ZYRO](https://github.com/ZyroGlitch) <sub>&#64;ZyroGlitch</sub> | **159** | 95 | <sub>Davao City</sub> |
 | 179 | [Danielle Meer](https://github.com/ALGOREX-PH) <sub>&#64;ALGOREX-PH</sub> | **159** | 85 | <sub>Makati City, PH</sub> |
 | 180 | [Joshua Solidum](https://github.com/vmmandalorian) <sub>&#64;vmmandalorian</sub> | **159** | 9 | <sub>Philippines</sub> |
-| 181 | [Vustronus](https://github.com/Vustron) <sub>&#64;Vustron</sub> | **158** | 75 | <sub>Somewhere on the Philippines</sub> |
+| 181 | [Vustronus](https://github.com/Vustron) <sub>&#64;Vustron</sub> | **158** | 76 | <sub>Somewhere on the Philippines</sub> |
 | 182 | [TechBuilder](https://github.com/AngeloCasi) <sub>&#64;AngeloCasi</sub> | **157** | 1 | <sub>Metro Manila, Philippines</sub> |
 | 183 | [Benjamin Intal](https://github.com/bfintal) <sub>&#64;bfintal</sub> | **156** | 56 | <sub>Philippines</sub> |
 | 184 | [Ayman Cabotaje](https://github.com/apcabotaje) <sub>&#64;apcabotaje</sub> | **156** | 36 | <sub>Manila, Philippines</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

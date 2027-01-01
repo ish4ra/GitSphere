@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,693</b></td>
+<td align="right"><b>24,694</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -894,7 +894,7 @@
 | 252 | [Thomas T. Jarløv](https://github.com/ThomasTJdev) <sub>&#64;ThomasTJdev</sub> | **152** | 122 | <sub>Denmark</sub> |
 | 253 | [Christian Horsdal](https://github.com/horsdal) <sub>&#64;horsdal</sub> | **152** | 31 | <sub>Aarhus, Denmark</sub> |
 | 254 | [Rasmus Wulff Jensen](https://github.com/rwjdk) <sub>&#64;rwjdk</sub> | **152** | 25 | <sub>Denmark</sub> |
-| 255 | [mikkelkrogsholm](https://github.com/mikkelkrogsholm) <sub>&#64;mikkelkrogsholm</sub> | **151** | 153 | <sub>Denmark</sub> |
+| 255 | [mikkelkrogsholm](https://github.com/mikkelkrogsholm) <sub>&#64;mikkelkrogsholm</sub> | **151** | 155 | <sub>Denmark</sub> |
 | 256 | [Kristian Wichmann](https://github.com/kwichmann) <sub>&#64;kwichmann</sub> | **151** | 115 | <sub>Copenhagen</sub> |
 | 257 | [Casper Bottelet](https://github.com/Bottelet) <sub>&#64;Bottelet</sub> | **151** | 21 | <sub>Denmark - Copenhagen</sub> |
 | 258 | [Joe Roe](https://github.com/joeroe) <sub>&#64;joeroe</sub> | **150** | 81 | <sub>Denmark</sub> |
@@ -1522,8 +1522,8 @@
 | 864 | [rud](https://github.com/rud) <sub>&#64;rud</sub> | **49** | 130 | <sub>Aarhus, Denmark</sub> |
 | 865 | [Lars Olesen](https://github.com/lsolesen) <sub>&#64;lsolesen</sub> | **49** | 110 | <sub>Vejle, Denmark</sub> |
 | 866 | [Kevin Østerkilde](https://github.com/Kosai106) <sub>&#64;Kosai106</sub> | **49** | 99 | <sub>Copenhagen, Denmark</sub> |
-| 867 | [Bjarne Riis](https://github.com/briis) <sub>&#64;briis</sub> | **49** | 76 | <sub>Denmark</sub> |
-| 868 | [Daniel Strøm](https://github.com/Danielss89) <sub>&#64;Danielss89</sub> | **49** | 75 | <sub>Copenhagen, Denmark</sub> |
+| 867 | [Daniel Strøm](https://github.com/Danielss89) <sub>&#64;Danielss89</sub> | **49** | 75 | <sub>Copenhagen, Denmark</sub> |
+| 868 | [Bjarne Riis](https://github.com/briis) <sub>&#64;briis</sub> | **49** | 74 | <sub>Denmark</sub> |
 | 869 | [Vincent Briglia](https://github.com/vincentbriglia) <sub>&#64;vincentbriglia</sub> | **49** | 42 | <sub>Billund, Denmark</sub> |
 | 870 | [Lukas Alexandre](https://github.com/lukelex) <sub>&#64;lukelex</sub> | **49** | 41 | <sub>Copenhagen, Denmark</sub> |
 | 871 | [Tomek Gryszkiewicz](https://github.com/grych) <sub>&#64;grych</sub> | **49** | 37 | <sub>Copenhagen/Denmark; Warsaw/Pola…</sub> |

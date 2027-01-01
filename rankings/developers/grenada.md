@@ -863,8 +863,8 @@
 | 229 | [Mario Ortega](https://github.com/Mariortega83) <sub>&#64;Mariortega83</sub> | **10** | 39 | <sub>Granada</sub> |
 | 230 | [Juan E. GM](https://github.com/juane619) <sub>&#64;juane619</sub> | **10** | 38 | <sub>Granada</sub> |
 | 231 | [Adriano García-Giralda Milena](https://github.com/adrianoggm) <sub>&#64;adrianoggm</sub> | **10** | 33 | <sub>Granada</sub> |
-| 232 | [Bianca Mesa](https://github.com/BiancaMesa) <sub>&#64;BiancaMesa</sub> | **10** | 18 | <sub>Granada</sub> |
-| 233 | [Alberto](https://github.com/4lverto) <sub>&#64;4lverto</sub> | **10** | 17 | <sub>Granada</sub> |
+| 232 | [Alberto](https://github.com/4lverto) <sub>&#64;4lverto</sub> | **10** | 18 | <sub>Granada</sub> |
+| 233 | [Bianca Mesa](https://github.com/BiancaMesa) <sub>&#64;BiancaMesa</sub> | **10** | 18 | <sub>Granada</sub> |
 | 234 | [Marina Muñoz](https://github.com/marinamuca) <sub>&#64;marinamuca</sub> | **10** | 16 | <sub>Granada</sub> |
 | 235 | [Rubén Perblac](https://github.com/perblac) <sub>&#64;perblac</sub> | **10** | 16 | <sub>Granada</sub> |
 | 236 | [Jose Bolivar](https://github.com/Brolivar) <sub>&#64;Brolivar</sub> | **10** | 12 | <sub>Granada</sub> |

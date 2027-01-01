@@ -542,16 +542,16 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/hmarr"><img src="https://avatars.githubusercontent.com/u/110275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmarr"><b>Harry Marr</b></a><br><sub>&#64;hmarr</sub></td>
-<td align="right"><b>781</b></td>
-<td align="right">91</td>
+<td><a href="https://github.com/fabaff"><img src="https://avatars.githubusercontent.com/u/116184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabaff"><b>Fabian Affolter</b></a><br><sub>&#64;fabaff</sub></td>
+<td align="right"><b>780</b></td>
+<td align="right">167</td>
 <td><sub>Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/fabaff"><img src="https://avatars.githubusercontent.com/u/116184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabaff"><b>Fabian Affolter</b></a><br><sub>&#64;fabaff</sub></td>
+<td><a href="https://github.com/hmarr"><img src="https://avatars.githubusercontent.com/u/110275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmarr"><b>Harry Marr</b></a><br><sub>&#64;hmarr</sub></td>
 <td align="right"><b>780</b></td>
-<td align="right">167</td>
+<td align="right">91</td>
 <td><sub>Switzerland</sub></td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | 110 | [c22dev](https://github.com/c22dev) <sub>&#64;c22dev</sub> | **568** | 20 | <sub>Switzerland</sub> |
 | 111 | [Skander Boudawara](https://github.com/skanderboudawara) <sub>&#64;skanderboudawara</sub> | **566** | 16 | <sub>Switzerland</sub> |
 | 112 | [Pascal Vizeli](https://github.com/pvizeli) <sub>&#64;pvizeli</sub> | **558** | 54 | <sub>Switzerland</sub> |
-| 113 | [Denys Vitali](https://github.com/denysvitali) <sub>&#64;denysvitali</sub> | **548** | 538 | <sub>Zürich, Switzerland</sub> |
+| 113 | [Denys Vitali](https://github.com/denysvitali) <sub>&#64;denysvitali</sub> | **549** | 538 | <sub>Zürich, Switzerland</sub> |
 | 114 | [Adriaan Moors](https://github.com/adriaanm) <sub>&#64;adriaanm</sub> | **547** | 131 | <sub>Lausanne</sub> |
 | 115 | [Antenore Gatta](https://github.com/antenore) <sub>&#64;antenore</sub> | **539** | 25 | <sub>Lausanne, Switzerland</sub> |
 | 116 | [SP Mohanty](https://github.com/spMohanty) <sub>&#64;spMohanty</sub> | **538** | 217 | <sub>Geneva, Switzerland</sub> |
@@ -1177,12 +1177,12 @@
 | 527 | [François Reynaud](https://github.com/freynaud) <sub>&#64;freynaud</sub> | **160** | 37 | <sub>Altendorf, Switzerland</sub> |
 | 528 | [Oliver Schwendener](https://github.com/oliverschwendener) <sub>&#64;oliverschwendener</sub> | **160** | 11 | <sub>Switzerland</sub> |
 | 529 | [ramzerk](https://github.com/ramzerk) <sub>&#64;ramzerk</sub> | **159** | 17 | <sub>Lausanne</sub> |
-| 530 | [Alexis Jackson.](https://github.com/Laurel-el-los-Angeles) <sub>&#64;Laurel-el-los-Angeles</sub> | **158** | 0 | <sub>Europe, Switzerland.</sub> |
-| 531 | [Pierre Spring](https://github.com/caillou) <sub>&#64;caillou</sub> | **157** | 159 | <sub>Zürich, Switzerland</sub> |
-| 532 | [Noel Tock](https://github.com/noeltock) <sub>&#64;noeltock</sub> | **157** | 26 | <sub>Zurich, Switzerland</sub> |
-| 533 | [Kjell Jorner](https://github.com/kjelljorner) <sub>&#64;kjelljorner</sub> | **157** | 10 | <sub>Zürich, Switzerland</sub> |
-| 534 | [kota-zo](https://github.com/kota-zo) <sub>&#64;kota-zo</sub> | **157** | 5 | <sub>Switzerland</sub> |
-| 535 | [Stefan Steiger](https://github.com/ststeiger) <sub>&#64;ststeiger</sub> | **156** | 574 | <sub>Switzerland</sub> |
+| 530 | [kota-zo](https://github.com/kota-zo) <sub>&#64;kota-zo</sub> | **158** | 5 | <sub>Switzerland</sub> |
+| 531 | [Alexis Jackson.](https://github.com/Laurel-el-los-Angeles) <sub>&#64;Laurel-el-los-Angeles</sub> | **158** | 0 | <sub>Europe, Switzerland.</sub> |
+| 532 | [Pierre Spring](https://github.com/caillou) <sub>&#64;caillou</sub> | **157** | 159 | <sub>Zürich, Switzerland</sub> |
+| 533 | [Noel Tock](https://github.com/noeltock) <sub>&#64;noeltock</sub> | **157** | 26 | <sub>Zurich, Switzerland</sub> |
+| 534 | [Kjell Jorner](https://github.com/kjelljorner) <sub>&#64;kjelljorner</sub> | **157** | 10 | <sub>Zürich, Switzerland</sub> |
+| 535 | [Stefan Steiger](https://github.com/ststeiger) <sub>&#64;ststeiger</sub> | **156** | 576 | <sub>Switzerland</sub> |
 | 536 | [Lorenz Walthert](https://github.com/lorenzwalthert) <sub>&#64;lorenzwalthert</sub> | **156** | 216 | <sub>Allschwil, Switzerland</sub> |
 | 537 | [Emanuel Duss](https://github.com/emanuelduss) <sub>&#64;emanuelduss</sub> | **156** | 61 | <sub>Switzerland</sub> |
 | 538 | [Mathias Soeken](https://github.com/msoeken) <sub>&#64;msoeken</sub> | **156** | 60 | <sub>Switzerland</sub> |

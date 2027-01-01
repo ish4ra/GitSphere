@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>27,049</b></td>
+<td align="right"><b>27,053</b></td>
 <td align="right">357</td>
 <td><sub>Austria</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/NeuralNine"><img src="https://avatars.githubusercontent.com/u/49538132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeuralNine"><b>Florian Dedov</b></a><br><sub>&#64;NeuralNine</sub></td>
-<td align="right"><b>11,150</b></td>
+<td align="right"><b>11,148</b></td>
 <td align="right">21</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/nefarius"><img src="https://avatars.githubusercontent.com/u/286631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nefarius"><b>Benjamin Höglinger-Stelzer</b></a><br><sub>&#64;nefarius</sub></td>
-<td align="right"><b>1,660</b></td>
+<td align="right"><b>1,661</b></td>
 <td align="right">251</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -944,15 +944,15 @@
 | 302 | [mikex86](https://github.com/mikex86) <sub>&#64;mikex86</sub> | **157** | 38 | <sub>Austria</sub> |
 | 303 | [Martin Mandl](https://github.com/m2mtech) <sub>&#64;m2mtech</sub> | **156** | 65 | <sub>Vienna, Austria</sub> |
 | 304 | [leecher1337](https://github.com/leecher1337) <sub>&#64;leecher1337</sub> | **156** | 62 | <sub>Vienna</sub> |
-| 305 | [Steve Preu](https://github.com/unbraind) <sub>&#64;unbraind</sub> | **156** | 54 | <sub>Austria</sub> |
-| 306 | [Aaron Cruz](https://github.com/mraaroncruz) <sub>&#64;mraaroncruz</sub> | **155** | 127 | <sub>Vienna, Austria</sub> |
+| 305 | [Aaron Cruz](https://github.com/mraaroncruz) <sub>&#64;mraaroncruz</sub> | **155** | 127 | <sub>Vienna, Austria</sub> |
+| 306 | [Steve Preu](https://github.com/unbraind) <sub>&#64;unbraind</sub> | **155** | 54 | <sub>Austria</sub> |
 | 307 | [jyc.dev](https://github.com/jycouet) <sub>&#64;jycouet</sub> | **154** | 190 | <sub>Vienna, Austria</sub> |
 | 308 | [Christian Haschek](https://github.com/geek-at) <sub>&#64;geek-at</sub> | **154** | 48 | <sub>Austria</sub> |
-| 309 | [Saeid Darvish](https://github.com/saeiddrv) <sub>&#64;saeiddrv</sub> | **154** | 11 | <sub>Austria</sub> |
-| 310 | [Hans Schnedlitz](https://github.com/hschne) <sub>&#64;hschne</sub> | **153** | 135 | <sub>Vienna, Austria</sub> |
-| 311 | [Christof Schwarz](https://github.com/ChristofSchwarz) <sub>&#64;ChristofSchwarz</sub> | **153** | 86 | <sub>Vienna, Austria</sub> |
-| 312 | [Bernhard Manfred Gruber](https://github.com/bernhardmgruber) <sub>&#64;bernhardmgruber</sub> | **153** | 65 | <sub>Traunkirchen, Austria</sub> |
-| 313 | [Leo](https://github.com/leojimeneza) <sub>&#64;leojimeneza</sub> | **153** | 46 | <sub>Austria</sub> |
+| 309 | [Leo](https://github.com/leojimeneza) <sub>&#64;leojimeneza</sub> | **154** | 46 | <sub>Austria</sub> |
+| 310 | [Saeid Darvish](https://github.com/saeiddrv) <sub>&#64;saeiddrv</sub> | **154** | 11 | <sub>Austria</sub> |
+| 311 | [Hans Schnedlitz](https://github.com/hschne) <sub>&#64;hschne</sub> | **153** | 135 | <sub>Vienna, Austria</sub> |
+| 312 | [Christof Schwarz](https://github.com/ChristofSchwarz) <sub>&#64;ChristofSchwarz</sub> | **153** | 86 | <sub>Vienna, Austria</sub> |
+| 313 | [Bernhard Manfred Gruber](https://github.com/bernhardmgruber) <sub>&#64;bernhardmgruber</sub> | **153** | 65 | <sub>Traunkirchen, Austria</sub> |
 | 314 | [Florian Haas](https://github.com/fghaas) <sub>&#64;fghaas</sub> | **152** | 230 | <sub>Austria</sub> |
 | 315 | [Martin Gamsjaeger](https://github.com/snusnu) <sub>&#64;snusnu</sub> | **152** | 54 | <sub>Linz/Austria</sub> |
 | 316 | [Colonel Panic](https://github.com/xtools-at) <sub>&#64;xtools-at</sub> | **152** | 37 | <sub>Vienna, Austria</sub> |

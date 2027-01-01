@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/aras-p"><img src="https://avatars.githubusercontent.com/u/348087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aras-p"><b>Aras Pranckevičius</b></a><br><sub>&#64;aras-p</sub></td>
-<td align="right"><b>2,560</b></td>
+<td align="right"><b>2,559</b></td>
 <td align="right">112</td>
 <td><sub>Kaunas, Lithuania</sub></td>
 </tr>

@@ -89,15 +89,6 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/1GoodCod1"><img src="https://avatars.githubusercontent.com/u/63252425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1GoodCod1"><b>Ilie Luca</b></a><br><sub>&#64;1GoodCod1 · 0 followers</sub></td>
-<td align="right"><b>969</b></td>
-<td align="right">946</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/Joseph-Abdullaah"><img src="https://avatars.githubusercontent.com/u/197768955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-Abdullaah"><b>Joseph Abdullaahi</b></a><br><sub>&#64;Joseph-Abdullaah · 20 followers</sub></td>
 <td align="right"><b>921</b></td>
 <td align="right">849</td>
@@ -106,13 +97,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/muraa-p"><img src="https://avatars.githubusercontent.com/u/85794781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muraa-p"><b>muraa-p</b></a><br><sub>&#64;muraa-p · 7 followers</sub></td>
 <td align="right"><b>885</b></td>
 <td align="right">598</td>
 <td align="right">253</td>
 <td align="right">0</td>
 <td align="right">7</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/1GoodCod1"><img src="https://avatars.githubusercontent.com/u/63252425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1GoodCod1"><b>Ilie Luca</b></a><br><sub>&#64;1GoodCod1 · 0 followers</sub></td>
+<td align="right"><b>843</b></td>
+<td align="right">821</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1816,7 +1816,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **253** | #10 |
+| 🥇 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **253** | #9 |
 | 🥈 | [Abdisalam mohamed](https://github.com/apdizalam) <sub>&#64;apdizalam</sub> | **233** | #7 |
 | 🥉 | [Abdilahi mohamed](https://github.com/Abdilahi-mohamed) <sub>&#64;Abdilahi-mohamed</sub> | **180** | #17 |
 | 4 | [oogabooga-dev](https://github.com/oogabooga-dev) <sub>&#64;oogabooga-dev</sub> | **68** | #206 |
@@ -1825,7 +1825,7 @@
 | 7 | [khalid Hussein](https://github.com/khalidhussein957) <sub>&#64;khalidhussein957</sub> | **47** | #49 |
 | 8 | [Abdisalam Nor](https://github.com/engacs) <sub>&#64;engacs</sub> | **44** | #72 |
 | 9 | [Eng. Mohamed Ahmed Yusuf (Engineer Hone…](https://github.com/injineerdaacad) <sub>&#64;injineerdaacad</sub> | **42** | #93 |
-| 10 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **40** | #9 |
+| 10 | [Joseph Abdullaahi](https://github.com/Joseph-Abdullaah) <sub>&#64;Joseph-Abdullaah</sub> | **40** | #8 |
 
 </details>
 
@@ -1860,7 +1860,7 @@
 | 6 | [Omar Tood](https://github.com/omartood) <sub>&#64;omartood</sub> | **16** | #5 |
 | 7 | [Mohamed Osman](https://github.com/mohaaosman) <sub>&#64;mohaaosman</sub> | **12** | #167 |
 | 8 | [Mohamed Aweys Iman](https://github.com/MaxamedAweis90) <sub>&#64;MaxamedAweis90</sub> | **8** | #20 |
-| 9 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **7** | #10 |
+| 9 | [muraa-p](https://github.com/muraa-p) <sub>&#64;muraa-p</sub> | **7** | #9 |
 | 10 | [Hobaydi](https://github.com/hubaydi) <sub>&#64;hubaydi</sub> | **7** | #56 |
 
 </details>

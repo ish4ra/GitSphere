@@ -225,11 +225,11 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Hiviexd"><img src="https://avatars.githubusercontent.com/u/62819481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hiviexd"><b>Hivie</b></a><br><sub>&#64;Hiviexd · 48 followers</sub></td>
-<td align="right"><b>2,021</b></td>
-<td align="right">1,573</td>
-<td align="right">217</td>
-<td align="right">204</td>
-<td align="right">14</td>
+<td align="right"><b>2,007</b></td>
+<td align="right">1,564</td>
+<td align="right">222</td>
+<td align="right">195</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -899,7 +899,7 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/malekkadri"><img src="https://avatars.githubusercontent.com/u/93520204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malekkadri"><b>Malek Kadri</b></a><br><sub>&#64;malekkadri · 156 followers</sub></td>
+<td><a href="https://github.com/malekkadri"><img src="https://avatars.githubusercontent.com/u/93520204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malekkadri"><b>Malek Kadri</b></a><br><sub>&#64;malekkadri · 155 followers</sub></td>
 <td align="right"><b>575</b></td>
 <td align="right">342</td>
 <td align="right">215</td>
@@ -1890,7 +1890,7 @@
 | 🥈 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **337** | #4 |
 | 🥉 | [Youssef Omar Bouden](https://github.com/blacksoxx) <sub>&#64;blacksoxx</sub> | **271** | #42 |
 | 4 | [Malek Gara-Hellal](https://github.com/FindMalek) <sub>&#64;FindMalek</sub> | **263** | #5 |
-| 5 | [Hivie](https://github.com/Hiviexd) <sub>&#64;Hiviexd</sub> | **204** | #23 |
+| 5 | [Hivie](https://github.com/Hiviexd) <sub>&#64;Hiviexd</sub> | **195** | #23 |
 | 6 | [Riadh](https://github.com/KiKoS0) <sub>&#64;KiKoS0</sub> | **154** | #139 |
 | 7 | [Bazmahou](https://github.com/hamzabouissi) <sub>&#64;hamzabouissi</sub> | **93** | #95 |
 | 8 | [Nour-Yahyaoui](https://github.com/Nour-yahyaoui) <sub>&#64;Nour-yahyaoui</sub> | **71** | #1 |

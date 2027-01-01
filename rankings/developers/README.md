@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,599** developers ranked
+**250** countries and territories · **168,602** developers ranked
 
 <sub>🟢 177 published · 🟡 73 provisional</sub>
 
@@ -308,7 +308,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 3 | 🇲🇭 [Marshall Islands](./marshall-islands.md) | 🟢 45 | 2.2k | <sub>&#64;Naville · 1.3k</sub> |
 | 4 | 🇫🇯 [Fiji](./fiji.md) | 🟢 1,000 | 1.9k | <sub>&#64;vikichand · 518</sub> |
 | 5 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟢 754 | 1.7k | <sub>&#64;mohsinalimat · 653</sub> |
-| 6 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟢 320 | 1.3k | <sub>&#64;AkiraLaine · 264</sub> |
+| 6 | 🇳🇨 [New Caledonia](./new-caledonia.md) | 🟢 323 | 1.3k | <sub>&#64;AkiraLaine · 264</sub> |
 | 7 | 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟢 177 | 780 | <sub>&#64;smortex · 167</sub> |
 | 8 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 13 | 752 | <sub>&#64;duboviy · 749</sub> |
 | 9 | 🇬🇺 [Guam](./guam.md) | 🟢 186 | 536 | <sub>&#64;cshellz · 217</sub> |

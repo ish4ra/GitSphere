@@ -841,7 +841,7 @@
 | 207 | [Ruben Bartelink](https://github.com/bartelink) <sub>&#64;bartelink</sub> | **163** | 84 | <sub>Dublin, Ireland</sub> |
 | 208 | [Brian Quinn](https://github.com/BDQ) <sub>&#64;BDQ</sub> | **163** | 79 | <sub>Dublin, Ireland</sub> |
 | 209 | [cybercoder](https://github.com/Barqawiz) <sub>&#64;Barqawiz</sub> | **163** | 51 | <sub>Dublin</sub> |
-| 210 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 30 | <sub>Ireland</sub> |
+| 210 | [GoldenSky](https://github.com/Gamr13) <sub>&#64;Gamr13</sub> | **163** | 31 | <sub>Ireland</sub> |
 | 211 | [Jim Duggan](https://github.com/JimDuggan) <sub>&#64;JimDuggan</sub> | **162** | 88 | <sub>Galway, Ireland.</sub> |
 | 212 | [Lucas Rabelo](https://github.com/marreapato) <sub>&#64;marreapato</sub> | **162** | 65 | <sub>Ireland</sub> |
 | 213 | [Harry van Haaren](https://github.com/harryhaaren) <sub>&#64;harryhaaren</sub> | **162** | 59 | <sub>Ireland</sub> |
@@ -849,7 +849,7 @@
 | 215 | [Andrew Pruski](https://github.com/dbafromthecold) <sub>&#64;dbafromthecold</sub> | **161** | 53 | <sub>Ireland</sub> |
 | 216 | [Chris Manson](https://github.com/mansona) <sub>&#64;mansona</sub> | **160** | 338 | <sub>Wicklow, Ireland</sub> |
 | 217 | [Pamir](https://github.com/Pamir) <sub>&#64;Pamir</sub> | **160** | 260 | <sub>Dublin</sub> |
-| 218 | [Steffen Müller](https://github.com/tsee) <sub>&#64;tsee</sub> | **160** | 119 | <sub>Dublin, Ireland</sub> |
+| 218 | [Steffen Müller](https://github.com/tsee) <sub>&#64;tsee</sub> | **160** | 120 | <sub>Dublin, Ireland</sub> |
 | 219 | [Michel Lind](https://github.com/michel-slm) <sub>&#64;michel-slm</sub> | **158** | 323 | <sub>Dublin, Ireland</sub> |
 | 220 | [Sadhbh Code](https://github.com/sadhbh-c0d3) <sub>&#64;sadhbh-c0d3</sub> | **158** | 22 | <sub>Ireland</sub> |
 | 221 | [tsk](https://github.com/thesimplekid) <sub>&#64;thesimplekid</sub> | **157** | 150 | <sub>Dublin, Ireland</sub> |
@@ -864,9 +864,9 @@
 | 230 | [Sarah Hodne](https://github.com/sarahhodne) <sub>&#64;sarahhodne</sub> | **153** | 187 | <sub>Dún Laoghaire, Éire</sub> |
 | 231 | [Niall Maher](https://github.com/NiallJoeMaher) <sub>&#64;NiallJoeMaher</sub> | **153** | 64 | <sub>Dublin, Ireland</sub> |
 | 232 | [Chris Dermody](https://github.com/Chippd) <sub>&#64;Chippd</sub> | **153** | 45 | <sub>Dublin, Ireland</sub> |
-| 233 | [John McFarlane](https://github.com/johnmcfarlane) <sub>&#64;johnmcfarlane</sub> | **152** | 70 | <sub>Ennis, Co. Clare, Ireland</sub> |
-| 234 | [Sergii Ivashchenko](https://github.com/sivaschenko) <sub>&#64;sivaschenko</sub> | **152** | 43 | <sub>Dublin</sub> |
-| 235 | [Massimiliano Pronesti](https://github.com/mspronesti) <sub>&#64;mspronesti</sub> | **152** | 42 | <sub>Dublin, Ireland</sub> |
+| 233 | [Massimiliano Pronesti](https://github.com/mspronesti) <sub>&#64;mspronesti</sub> | **153** | 42 | <sub>Dublin, Ireland</sub> |
+| 234 | [John McFarlane](https://github.com/johnmcfarlane) <sub>&#64;johnmcfarlane</sub> | **152** | 70 | <sub>Ennis, Co. Clare, Ireland</sub> |
+| 235 | [Sergii Ivashchenko](https://github.com/sivaschenko) <sub>&#64;sivaschenko</sub> | **152** | 43 | <sub>Dublin</sub> |
 | 236 | [Chenghao Mou](https://github.com/ChenghaoMou) <sub>&#64;ChenghaoMou</sub> | **152** | 38 | <sub>Ireland</sub> |
 | 237 | [Marco Forte](https://github.com/MarcoForte) <sub>&#64;MarcoForte</sub> | **152** | 29 | <sub>Ireland</sub> |
 | 238 | [Cássio Molin](https://github.com/cassiomolin) <sub>&#64;cassiomolin</sub> | **152** | 14 | <sub>Dublin, Ireland</sub> |

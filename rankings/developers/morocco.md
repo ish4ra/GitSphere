@@ -832,8 +832,8 @@
 | 198 | [Belasri Imad](https://github.com/belasriimad) <sub>&#64;belasriimad</sub> | **158** | 127 | <sub>Morocco</sub> |
 | 199 | [Said Mounaim](https://github.com/saidMounaim) <sub>&#64;saidMounaim</sub> | **157** | 129 | <sub>Casablanca, Morocco</sub> |
 | 200 | [Faouzi Mohamed](https://github.com/faouziMohamed) <sub>&#64;faouziMohamed</sub> | **156** | 61 | <sub>Rabat</sub> |
-| 201 | [Mohamed Benhida](https://github.com/simoebenhida) <sub>&#64;simoebenhida</sub> | **155** | 109 | <sub>Marrakesh</sub> |
-| 202 | [Abdelhadi HADDADI](https://github.com/a8delhadi) <sub>&#64;a8delhadi</sub> | **154** | 135 | <sub>Tangier, Morocco</sub> |
+| 201 | [Abdelhadi HADDADI](https://github.com/a8delhadi) <sub>&#64;a8delhadi</sub> | **155** | 135 | <sub>Tangier, Morocco</sub> |
+| 202 | [Mohamed Benhida](https://github.com/simoebenhida) <sub>&#64;simoebenhida</sub> | **155** | 109 | <sub>Marrakesh</sub> |
 | 203 | [Haytam Zanid](https://github.com/zHaytam) <sub>&#64;zHaytam</sub> | **154** | 66 | <sub>Morocco</sub> |
 | 204 | [vmod](https://github.com/msidqi) <sub>&#64;msidqi</sub> | **154** | 47 | <sub>Morocco</sub> |
 | 205 | [Lahlou ibrahim](https://github.com/IbLahlou) <sub>&#64;IbLahlou</sub> | **153** | 63 | <sub>Casablanca</sub> |

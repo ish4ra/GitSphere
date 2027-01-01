@@ -773,7 +773,7 @@
 | 139 | [Irina Dominte(Scurtu)](https://github.com/irinascurtu) <sub>&#64;irinascurtu</sub> | **157** | 81 | <sub>Romania</sub> |
 | 140 | [Stefan](https://github.com/StefanSelfTaught) <sub>&#64;StefanSelfTaught</sub> | **157** | 53 | <sub>Romania</sub> |
 | 141 | [Lucian Ghinda](https://github.com/lucianghinda) <sub>&#64;lucianghinda</sub> | **156** | 117 | <sub>Bucharest</sub> |
-| 142 | [Ale &#124; Mrs. Oliveira](https://github.com/freakedoutgirl) <sub>&#64;freakedoutgirl</sub> | **155** | 1 | <sub>Romania</sub> |
+| 142 | [Ale &#124; Mrs. Oliveira](https://github.com/freakedoutgirl) <sub>&#64;freakedoutgirl</sub> | **154** | 1 | <sub>Romania</sub> |
 | 143 | [Andrei Ignat](https://github.com/ignatandrei) <sub>&#64;ignatandrei</sub> | **153** | 184 | <sub>Romania</sub> |
 | 144 | [Andrei Cioban](https://github.com/andreicioban) <sub>&#64;andreicioban</sub> | **153** | 47 | <sub>Romania</sub> |
 | 145 | [Richard Vencu](https://github.com/rvencu) <sub>&#64;rvencu</sub> | **153** | 29 | <sub>Sibiu, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

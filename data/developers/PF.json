@@ -5,7 +5,7 @@
 "country": {"code":"PF","name":"French Polynesia","slug":"french-polynesia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":177,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":20,"terms":55,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":177,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":23,"terms":55,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE0ODcyMQ==","login":"smortex","name":"Romain Tartière","url":"https://github.com/smortex","avatarUrl":"https://avatars.githubusercontent.com/u/148721?s=80&v=4","followers":167,"publicRepos":309,"location":"Faa'a, Tahiti, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjU3NTQzMDc=","login":"ch4mpy","name":"Jérôme Wacongne","url":"https://github.com/ch4mpy","avatarUrl":"https://avatars.githubusercontent.com/u/5754307?s=80&v=4","followers":113,"publicRepos":37,"location":"Papeete, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -185,8 +185,8 @@
   {"rank":176,"id":"U_kgDODdbhNw","login":"ValDbs987","name":"hown987","url":"https://github.com/ValDbs987","avatarUrl":"https://avatars.githubusercontent.com/u/232186167?s=80&v=4","followers":0,"publicRepos":0,"location":"Tahiti, French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":177,"id":"U_kgDOCcfBRg","login":"XxMaui987xX","name":"Maui Brillant","url":"https://github.com/XxMaui987xX","avatarUrl":"https://avatars.githubusercontent.com/u/164086086?s=80&v=4","followers":0,"publicRepos":0,"location":"French Polynesia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "1bb34283dc51c2f5",
-"updatedAt": "2027-01-01T12:56:58.789Z",
+"contentHash": "0ff72e9d4832406c",
+"updatedAt": "2027-01-01T18:08:53.555Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-01T12:56:58.789Z"
+"generatedAt": "2027-01-01T18:08:53.555Z"
 }

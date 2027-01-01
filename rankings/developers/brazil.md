@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/turicas"><img src="https://avatars.githubusercontent.com/u/186126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turicas"><b>Álvaro Justen</b></a><br><sub>&#64;turicas</sub></td>
-<td align="right"><b>2,390</b></td>
+<td align="right"><b>2,391</b></td>
 <td align="right">163</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>

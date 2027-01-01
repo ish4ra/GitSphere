@@ -757,8 +757,8 @@
 | 123 | [Thada Wangthammang](https://github.com/mildronize) <sub>&#64;mildronize</sub> | **187** | 278 | <sub>Hatyai, Songkhla, Thailand</sub> |
 | 124 | [Anuchit Prasertsang](https://github.com/AnuchitO) <sub>&#64;AnuchitO</sub> | **186** | 553 | <sub>Kalasin, Thailand</sub> |
 | 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 432 | <sub>Bangkok</sub> |
-| 126 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **185** | 225 | <sub>Chiang Mai, Thailand</sub> |
-| 127 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **185** | 99 | <sub>Koh Samui, Thailand</sub> |
+| 126 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **186** | 99 | <sub>Koh Samui, Thailand</sub> |
+| 127 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **185** | 225 | <sub>Chiang Mai, Thailand</sub> |
 | 128 | [Thammarat Thamma](https://github.com/thammarat-ai) <sub>&#64;thammarat-ai</sub> | **185** | 91 | <sub>Phayao, Thailand</sub> |
 | 129 | [Andreas Tiefenthaler](https://github.com/pxlpnk) <sub>&#64;pxlpnk</sub> | **183** | 83 | <sub>Bangkok</sub> |
 | 130 | [Oleg Proskurin](https://github.com/usulpro) <sub>&#64;usulpro</sub> | **182** | 122 | <sub>Glob, Thailand, Remote</sub> |
@@ -794,9 +794,9 @@
 | 160 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **156** | 245 | <sub>Bangkok, Thailand</sub> |
 | 161 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **156** | 16 | <sub>Bangkok</sub> |
 | 162 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **155** | 361 | <sub>Bangkok, Thailand</sub> |
-| 163 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **154** | 318 | <sub>Thailand</sub> |
-| 164 | [Nathachai Thongniran](https://github.com/jojoee) <sub>&#64;jojoee</sub> | **154** | 98 | <sub>Bangkok Thailand</sub> |
-| 165 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **153** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
+| 163 | [Nathachai Thongniran](https://github.com/jojoee) <sub>&#64;jojoee</sub> | **155** | 98 | <sub>Bangkok Thailand</sub> |
+| 164 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **154** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
+| 165 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **154** | 318 | <sub>Thailand</sub> |
 | 166 | [Markus Moenig](https://github.com/markusmoenig) <sub>&#64;markusmoenig</sub> | **153** | 63 | <sub>Phrae, Thailand</sub> |
 | 167 | [Monody Le](https://github.com/monodyle) <sub>&#64;monodyle</sub> | **152** | 64 | <sub>NOT from Krungthepmahanakhonamo…</sub> |
 | 168 | [Di Warachet S.](https://github.com/zdk) <sub>&#64;zdk</sub> | **150** | 88 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

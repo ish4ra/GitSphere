@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju</sub></td>
-<td align="right"><b>1,381</b></td>
+<td align="right"><b>1,382</b></td>
 <td align="right">77</td>
 <td><sub>Buraydah, Kingdom of Saudi Arabia (KSA)</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Nxploited"><img src="https://avatars.githubusercontent.com/u/188819918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nxploited"><b>Khaled Alenazi</b></a><br><sub>&#64;Nxploited</sub></td>
-<td align="right"><b>579</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">174</td>
 <td><sub>KSA</sub></td>
 </tr>
@@ -606,8 +606,8 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/nn6n"><img src="https://avatars.githubusercontent.com/u/90692015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nn6n"><b>nn6n</b></a><br><sub>&#64;nn6n</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">527</td>
+<td align="right"><b>156</b></td>
+<td align="right">529</td>
 <td><sub>Saudi Arabia</sub></td>
 </tr>
 <tr>

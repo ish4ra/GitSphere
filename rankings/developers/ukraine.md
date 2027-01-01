@@ -914,14 +914,14 @@
 | 272 | [Sergey](https://github.com/DrynkinSergey) <sub>&#64;DrynkinSergey</sub> | **159** | 83 | <sub>Ukraine</sub> |
 | 273 | [Anton Maminov](https://github.com/mamantoha) <sub>&#64;mamantoha</sub> | **158** | 104 | <sub>Ternopil, Ukraine</sub> |
 | 274 | [Alexandr Tovmach](https://github.com/alexandrtovmach) <sub>&#64;alexandrtovmach</sub> | **157** | 101 | <sub>Ukraine</sub> |
-| 275 | [Artur](https://github.com/vap1024) <sub>&#64;vap1024</sub> | **157** | 34 | <sub>Kyiv, Ukraine</sub> |
-| 276 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **157** | 5 | <sub>ukraine</sub> |
-| 277 | [Alexey Rykhalskiy](https://github.com/djnzx) <sub>&#64;djnzx</sub> | **156** | 209 | <sub>Kyiv, Ukraine</sub> |
-| 278 | [Mykhaylo Yali](https://github.com/michaelyali) <sub>&#64;michaelyali</sub> | **156** | 19 | <sub>Mariupol, Ukraine</sub> |
-| 279 | [Oleg Zinchenko](https://github.com/cystbear) <sub>&#64;cystbear</sub> | **155** | 81 | <sub>Ukraine</sub> |
-| 280 | [Oleksandr Semenets](https://github.com/seemyoon) <sub>&#64;seemyoon</sub> | **155** | 71 | <sub>Ukraine</sub> |
-| 281 | [Vitaly Drogan](https://github.com/dvush) <sub>&#64;dvush</sub> | **155** | 42 | <sub>Ukraine</sub> |
-| 282 | [levanse](https://github.com/levanse) <sub>&#64;levanse</sub> | **155** | 14 | <sub>Ukraine</sub> |
+| 275 | [Artur](https://github.com/vap1024) <sub>&#64;vap1024</sub> | **157** | 44 | <sub>Kyiv, Ukraine</sub> |
+| 276 | [levanse](https://github.com/levanse) <sub>&#64;levanse</sub> | **157** | 14 | <sub>Ukraine</sub> |
+| 277 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **157** | 5 | <sub>ukraine</sub> |
+| 278 | [Alexey Rykhalskiy](https://github.com/djnzx) <sub>&#64;djnzx</sub> | **156** | 209 | <sub>Kyiv, Ukraine</sub> |
+| 279 | [Oleksandr Semenets](https://github.com/seemyoon) <sub>&#64;seemyoon</sub> | **156** | 71 | <sub>Ukraine</sub> |
+| 280 | [Mykhaylo Yali](https://github.com/michaelyali) <sub>&#64;michaelyali</sub> | **156** | 19 | <sub>Mariupol, Ukraine</sub> |
+| 281 | [Oleg Zinchenko](https://github.com/cystbear) <sub>&#64;cystbear</sub> | **155** | 81 | <sub>Ukraine</sub> |
+| 282 | [Vitaly Drogan](https://github.com/dvush) <sub>&#64;dvush</sub> | **155** | 42 | <sub>Ukraine</sub> |
 | 283 | [Artem Sadovskyi](https://github.com/Stringls) <sub>&#64;Stringls</sub> | **154** | 23 | <sub>UA</sub> |
 | 284 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 770 | <sub>Ukraine</sub> |
 | 285 | [Iryna V-N](https://github.com/Iryna-Vyshniak) <sub>&#64;Iryna-Vyshniak</sub> | **152** | 80 | <sub>Ukraine, Kyiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

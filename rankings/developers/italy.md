@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antirez"><img src="https://avatars.githubusercontent.com/u/65632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antirez"><b>Salvatore Sanfilippo</b></a><br><sub>&#64;antirez</sub></td>
-<td align="right"><b>33,212</b></td>
+<td align="right"><b>33,218</b></td>
 <td align="right">117</td>
 <td><sub>Catania, Sicily, Italy</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina</sub></td>
-<td align="right"><b>11,537</b></td>
+<td align="right"><b>11,538</b></td>
 <td align="right">671</td>
 <td><sub>Forlì, Italy</sub></td>
 </tr>
@@ -1227,17 +1227,17 @@
 | 577 | [Alessandro Amato del Monte](https://github.com/aadm) <sub>&#64;aadm</sub> | **156** | 25 | <sub>Milano, Italy</sub> |
 | 578 | [Salvatore Gentile](https://github.com/SalGnt) <sub>&#64;SalGnt</sub> | **156** | 15 | <sub>Italy</sub> |
 | 579 | [Marco Breveglieri](https://github.com/marcobreveglieri) <sub>&#64;marcobreveglieri</sub> | **156** | 9 | <sub>Reggio Emilia</sub> |
-| 580 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **155** | 225 | <sub>Rome, Italy</sub> |
+| 580 | [Marcello Barnaba](https://github.com/vjt) <sub>&#64;vjt</sub> | **155** | 226 | <sub>Rome, Italy</sub> |
 | 581 | [Davide](https://github.com/BearToCode) <sub>&#64;BearToCode</sub> | **155** | 23 | <sub>Italy</sub> |
-| 582 | [Alessandro Sanino](https://github.com/saniales) <sub>&#64;saniales</sub> | **155** | 23 | <sub>Bandito, Bra CN (Italy)</sub> |
-| 583 | [ShiSHcat](https://github.com/ShiSHcat) <sub>&#64;ShiSHcat</sub> | **155** | 22 | <sub>Monza, Italy</sub> |
-| 584 | [Michele Venturi](https://github.com/dardo82) <sub>&#64;dardo82</sub> | **155** | 7 | <sub>Firenze</sub> |
-| 585 | [Fashad Ahmed](https://github.com/Fashad-Ahmed) <sub>&#64;Fashad-Ahmed</sub> | **154** | 162 | <sub>Bologna, Italy</sub> |
-| 586 | [Roberto Orgiu](https://github.com/tiwiz) <sub>&#64;tiwiz</sub> | **154** | 105 | <sub>Fossano</sub> |
-| 587 | [Massimo Artizzu](https://github.com/MaxArt2501) <sub>&#64;MaxArt2501</sub> | **154** | 66 | <sub>Italy</sub> |
-| 588 | [Moritz](https://github.com/ebastler) <sub>&#64;ebastler</sub> | **154** | 43 | <sub>Italy</sub> |
-| 589 | [Thomas](https://github.com/Hackjaku) <sub>&#64;Hackjaku</sub> | **154** | 35 | <sub>Italy</sub> |
-| 590 | [Diana Bernabei](https://github.com/dianaberna) <sub>&#64;dianaberna</sub> | **154** | 28 | <sub>Marche, Italy</sub> |
+| 582 | [ShiSHcat](https://github.com/ShiSHcat) <sub>&#64;ShiSHcat</sub> | **155** | 22 | <sub>Monza, Italy</sub> |
+| 583 | [Michele Venturi](https://github.com/dardo82) <sub>&#64;dardo82</sub> | **155** | 7 | <sub>Firenze</sub> |
+| 584 | [Fashad Ahmed](https://github.com/Fashad-Ahmed) <sub>&#64;Fashad-Ahmed</sub> | **154** | 162 | <sub>Bologna, Italy</sub> |
+| 585 | [Roberto Orgiu](https://github.com/tiwiz) <sub>&#64;tiwiz</sub> | **154** | 105 | <sub>Fossano</sub> |
+| 586 | [Massimo Artizzu](https://github.com/MaxArt2501) <sub>&#64;MaxArt2501</sub> | **154** | 66 | <sub>Italy</sub> |
+| 587 | [Moritz](https://github.com/ebastler) <sub>&#64;ebastler</sub> | **154** | 43 | <sub>Italy</sub> |
+| 588 | [Thomas](https://github.com/Hackjaku) <sub>&#64;Hackjaku</sub> | **154** | 35 | <sub>Italy</sub> |
+| 589 | [Diana Bernabei](https://github.com/dianaberna) <sub>&#64;dianaberna</sub> | **154** | 28 | <sub>Marche, Italy</sub> |
+| 590 | [Alessandro Sanino](https://github.com/saniales) <sub>&#64;saniales</sub> | **154** | 23 | <sub>Bandito, Bra CN (Italy)</sub> |
 | 591 | [Mirko Campari](https://github.com/MaSTERmIKK) <sub>&#64;MaSTERmIKK</sub> | **153** | 388 | <sub>Turin, Italy</sub> |
 | 592 | [Lorenzo Gabriele](https://github.com/lolgab) <sub>&#64;lolgab</sub> | **153** | 303 | <sub>San Demetrio Corone, Italy</sub> |
 | 593 | [Ludovico Russo](https://github.com/ludusrusso) <sub>&#64;ludusrusso</sub> | **153** | 194 | <sub>Milan, Italy</sub> |
@@ -1251,13 +1251,13 @@
 | 601 | [Giulio Cervera](https://github.com/Kali-) <sub>&#64;Kali-</sub> | **152** | 93 | <sub>Roma, IT</sub> |
 | 602 | [Giovanni Gualtieri](https://github.com/Giovix92) <sub>&#64;Giovix92</sub> | **152** | 26 | <sub>Catanzaro, Italy</sub> |
 | 603 | [Davide Beatrici](https://github.com/davidebeatrici) <sub>&#64;davidebeatrici</sub> | **151** | 85 | <sub>Italy</sub> |
-| 604 | [THE R3DXPL0IT](https://github.com/r3dxpl0it) <sub>&#64;r3dxpl0it</sub> | **151** | 46 | <sub>Italy</sub> |
-| 605 | [Federico Guerinoni](https://github.com/guerinoni) <sub>&#64;guerinoni</sub> | **151** | 33 | <sub>Italy</sub> |
-| 606 | [Volkan Ozsarac](https://github.com/volkanozsarac) <sub>&#64;volkanozsarac</sub> | **151** | 26 | <sub>Pavia, Italy</sub> |
-| 607 | [Maurizio Petrelli](https://github.com/petrelli-m) <sub>&#64;petrelli-m</sub> | **151** | 6 | <sub>Perugia</sub> |
-| 608 | [Lorenzo Ponticelli](https://github.com/Lorezz) <sub>&#64;Lorezz</sub> | **150** | 77 | <sub>italy</sub> |
-| 609 | [Luís Rodrigues](https://github.com/goblindegook) <sub>&#64;goblindegook</sub> | **150** | 67 | <sub>Rome, Italy</sub> |
-| 610 | [Amirhosein Ataei](https://github.com/ataeiamirhosein) <sub>&#64;ataeiamirhosein</sub> | **150** | 56 | <sub>Milan, Italy</sub> |
+| 604 | [Amirhosein Ataei](https://github.com/ataeiamirhosein) <sub>&#64;ataeiamirhosein</sub> | **151** | 56 | <sub>Milan, Italy</sub> |
+| 605 | [THE R3DXPL0IT](https://github.com/r3dxpl0it) <sub>&#64;r3dxpl0it</sub> | **151** | 46 | <sub>Italy</sub> |
+| 606 | [Federico Guerinoni](https://github.com/guerinoni) <sub>&#64;guerinoni</sub> | **151** | 33 | <sub>Italy</sub> |
+| 607 | [Volkan Ozsarac](https://github.com/volkanozsarac) <sub>&#64;volkanozsarac</sub> | **151** | 26 | <sub>Pavia, Italy</sub> |
+| 608 | [Maurizio Petrelli](https://github.com/petrelli-m) <sub>&#64;petrelli-m</sub> | **151** | 6 | <sub>Perugia</sub> |
+| 609 | [Lorenzo Ponticelli](https://github.com/Lorezz) <sub>&#64;Lorezz</sub> | **150** | 77 | <sub>italy</sub> |
+| 610 | [Luís Rodrigues](https://github.com/goblindegook) <sub>&#64;goblindegook</sub> | **150** | 67 | <sub>Rome, Italy</sub> |
 | 611 | [Javad Zandiyeh](https://github.com/JavadZandiyeh) <sub>&#64;JavadZandiyeh</sub> | **150** | 40 | <sub>Milan, Lombardy, Italy</sub> |
 | 612 | [pierluigi colangeli](https://github.com/piecol) <sub>&#64;piecol</sub> | **150** | 40 | <sub>Modica, Italy</sub> |
 | 613 | [Riccardo Binetti](https://github.com/rbino) <sub>&#64;rbino</sub> | **149** | 154 | <sub>Padova, Italy</sub> |

@@ -1507,7 +1507,7 @@
 | 849 | [Kees Schollaart](https://github.com/keesschollaart81) <sub>&#64;keesschollaart81</sub> | **161** | 82 | <sub>Netherlands, Amsterdam</sub> |
 | 850 | [Hossein Mousavi](https://github.com/Hossein13M) <sub>&#64;Hossein13M</sub> | **161** | 50 | <sub>The Netherlands</sub> |
 | 851 | [Emmanuel Ogah](https://github.com/Emmy-github-webdev) <sub>&#64;Emmy-github-webdev</sub> | **160** | 155 | <sub>Netherlands</sub> |
-| 852 | [Borewit](https://github.com/Borewit) <sub>&#64;Borewit</sub> | **160** | 152 | <sub>The Netherlands</sub> |
+| 852 | [Borewit](https://github.com/Borewit) <sub>&#64;Borewit</sub> | **160** | 153 | <sub>The Netherlands</sub> |
 | 853 | [Arnab Kumar Shil](https://github.com/ruddra) <sub>&#64;ruddra</sub> | **160** | 125 | <sub>Eindhoven, Netherlands</sub> |
 | 854 | [Remkus de Vries](https://github.com/remkus) <sub>&#64;remkus</sub> | **160** | 33 | <sub>the Netherlands</sub> |
 | 855 | [Lars Werkman](https://github.com/LarsWerkman) <sub>&#64;LarsWerkman</sub> | **160** | 17 | <sub>Netherlands</sub> |
@@ -1553,19 +1553,19 @@
 | 895 | [Saskia Hiltemann](https://github.com/shiltemann) <sub>&#64;shiltemann</sub> | **154** | 83 | <sub>Netherlands</sub> |
 | 896 | [Wido den Hollander](https://github.com/wido) <sub>&#64;wido</sub> | **154** | 49 | <sub>Netherlands</sub> |
 | 897 | [Rashad Ansari](https://github.com/RashadAnsari) <sub>&#64;RashadAnsari</sub> | **154** | 38 | <sub>Utrecht, Netherlands</sub> |
-| 898 | [Atsamaz Gatsoev](https://github.com/1M50RRY) <sub>&#64;1M50RRY</sub> | **154** | 21 | <sub>Netherlands, Rotterdam</sub> |
-| 899 | [Chris Coutinho](https://github.com/cbcoutinho) <sub>&#64;cbcoutinho</sub> | **153** | 140 | <sub>The Netherlands</sub> |
+| 898 | [Rutger van Bergen](https://github.com/rbergen) <sub>&#64;rbergen</sub> | **154** | 36 | <sub>Netherlands</sub> |
+| 899 | [Atsamaz Gatsoev](https://github.com/1M50RRY) <sub>&#64;1M50RRY</sub> | **154** | 21 | <sub>Netherlands, Rotterdam</sub> |
 | 900 | [Mamadou Babaei](https://github.com/NuLL3rr0r) <sub>&#64;NuLL3rr0r</sub> | **153** | 132 | <sub>/dev/earth0/Nederland</sub> |
 | 901 | [Alireza Sheikholmolouki](https://github.com/Alireza29675) <sub>&#64;Alireza29675</sub> | **153** | 118 | <sub>Amsterdam, Netherlands</sub> |
 | 902 | [Tommy van der Vorst](https://github.com/pixelspark) <sub>&#64;pixelspark</sub> | **153** | 64 | <sub>The Netherlands</sub> |
 | 903 | [Lunaphied](https://github.com/Lunaphied) <sub>&#64;Lunaphied</sub> | **153** | 51 | <sub>Netherlands</sub> |
 | 904 | [Luuk de Gram](https://github.com/Luukdegram) <sub>&#64;Luukdegram</sub> | **153** | 36 | <sub>The Netherlands</sub> |
-| 905 | [Rutger van Bergen](https://github.com/rbergen) <sub>&#64;rbergen</sub> | **153** | 36 | <sub>Netherlands</sub> |
-| 906 | [Léon Gersen](https://github.com/leongersen) <sub>&#64;leongersen</sub> | **153** | 23 | <sub>The Netherlands</sub> |
-| 907 | [Andrei Panov](https://github.com/AndreyPanov) <sub>&#64;AndreyPanov</sub> | **153** | 22 | <sub>Amsterdam, Netherlands</sub> |
-| 908 | [Marc Lelijveld](https://github.com/marclelijveld) <sub>&#64;marclelijveld</sub> | **153** | 18 | <sub>The Netherlands</sub> |
-| 909 | [oguzalb](https://github.com/oguzalb) <sub>&#64;oguzalb</sub> | **153** | 16 | <sub>Amsterdam, Netherlands</sub> |
-| 910 | [Matijs van Zuijlen](https://github.com/mvz) <sub>&#64;mvz</sub> | **152** | 160 | <sub>Amsterdam, The Netherlands</sub> |
+| 905 | [Léon Gersen](https://github.com/leongersen) <sub>&#64;leongersen</sub> | **153** | 23 | <sub>The Netherlands</sub> |
+| 906 | [Andrei Panov](https://github.com/AndreyPanov) <sub>&#64;AndreyPanov</sub> | **153** | 22 | <sub>Amsterdam, Netherlands</sub> |
+| 907 | [Marc Lelijveld](https://github.com/marclelijveld) <sub>&#64;marclelijveld</sub> | **153** | 18 | <sub>The Netherlands</sub> |
+| 908 | [oguzalb](https://github.com/oguzalb) <sub>&#64;oguzalb</sub> | **153** | 16 | <sub>Amsterdam, Netherlands</sub> |
+| 909 | [Matijs van Zuijlen](https://github.com/mvz) <sub>&#64;mvz</sub> | **152** | 160 | <sub>Amsterdam, The Netherlands</sub> |
+| 910 | [Chris Coutinho](https://github.com/cbcoutinho) <sub>&#64;cbcoutinho</sub> | **152** | 140 | <sub>The Netherlands</sub> |
 | 911 | [Maythee Anegboonlap](https://github.com/llun) <sub>&#64;llun</sub> | **152** | 68 | <sub>Bennekom, Netherlands</sub> |
 | 912 | [Vlad Beskrovny](https://github.com/vlad20012) <sub>&#64;vlad20012</sub> | **152** | 34 | <sub>The Hague, Netherlands</sub> |
 | 913 | [Kees](https://github.com/Sicos1977) <sub>&#64;Sicos1977</sub> | **152** | 31 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -852,7 +852,7 @@
 | 218 | [Jamal Salem](https://github.com/jamal-salem) <sub>&#64;jamal-salem</sub> | **160** | 18 | <sub>UAE - AL ain - Abu Dhabi</sub> |
 | 219 | [Mohamed Ashraf](https://github.com/MohmmedAshraf) <sub>&#64;MohmmedAshraf</sub> | **159** | 38 | <sub>UAE, Dubai</sub> |
 | 220 | [Huzaifa Ahmed](https://github.com/Huzaifaahmed20) <sub>&#64;Huzaifaahmed20</sub> | **158** | 162 | <sub>Dubai, United Arab Emirates</sub> |
-| 221 | [MohammadReza Tayyebi](https://github.com/tayyebi) <sub>&#64;tayyebi</sub> | **158** | 115 | <sub>Abu-Dhabi, UAE</sub> |
+| 221 | [MohammadReza Tayyebi](https://github.com/tayyebi) <sub>&#64;tayyebi</sub> | **158** | 116 | <sub>Abu-Dhabi, UAE</sub> |
 | 222 | [Prashanth Sams](https://github.com/prashanth-sams) <sub>&#64;prashanth-sams</sub> | **157** | 130 | <sub>United Arab Emirates</sub> |
 | 223 | [Samuel Cardillo](https://github.com/samuelcardillo) <sub>&#64;samuelcardillo</sub> | **157** | 37 | <sub>Dubai, UAE</sub> |
 | 224 | [Khang Nhat Hoang Vo](https://github.com/nhatkhangcs) <sub>&#64;nhatkhangcs</sub> | **157** | 24 | <sub>Masdar City, Abu Dhabi, United…</sub> |
@@ -1476,8 +1476,8 @@
 | 818 | [Mustafa Balila](https://github.com/mohammedbalila) <sub>&#64;mohammedbalila</sub> | **40** | 68 | <sub>UAE</sub> |
 | 819 | [Muhamed Adil](https://github.com/adilzubair) <sub>&#64;adilzubair</sub> | **40** | 64 | <sub>Abu Dhabi, UAE</sub> |
 | 820 | [Harshvardhan](https://github.com/harshvardhaniimi) <sub>&#64;harshvardhaniimi</sub> | **40** | 54 | <sub>Sharjah, UAE</sub> |
-| 821 | [Abraham Xiao](https://github.com/ProfessorX) <sub>&#64;ProfessorX</sub> | **40** | 53 | <sub>Masdar City, Khalifa City A, Ab…</sub> |
-| 822 | [aryan](https://github.com/dhotrey) <sub>&#64;dhotrey</sub> | **40** | 52 | <sub>UQ</sub> |
+| 821 | [aryan](https://github.com/dhotrey) <sub>&#64;dhotrey</sub> | **40** | 53 | <sub>UQ</sub> |
+| 822 | [Abraham Xiao](https://github.com/ProfessorX) <sub>&#64;ProfessorX</sub> | **40** | 53 | <sub>Masdar City, Khalifa City A, Ab…</sub> |
 | 823 | [Yasmine](https://github.com/omguhh) <sub>&#64;omguhh</sub> | **40** | 47 | <sub>Dubai,UAE</sub> |
 | 824 | [digitaldina](https://github.com/digitaldina) <sub>&#64;digitaldina</sub> | **40** | 42 | <sub>Dubai, UAE</sub> |
 | 825 | [Sarfaraz Iraqui](https://github.com/sziraqui) <sub>&#64;sziraqui</sub> | **40** | 42 | <sub>United Arab Emirates</sub> |

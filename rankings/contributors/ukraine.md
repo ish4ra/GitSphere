@@ -593,15 +593,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/vero-code"><img src="https://avatars.githubusercontent.com/u/79207983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vero-code"><b>Veronika Kashtanova</b></a><br><sub>&#64;vero-code · 23 followers</sub></td>
-<td align="right"><b>1,836</b></td>
-<td align="right">1,808</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/vyahello"><img src="https://avatars.githubusercontent.com/u/30525728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vyahello"><b>Volodymyr Yahello</b></a><br><sub>&#64;vyahello · 255 followers</sub></td>
 <td align="right"><b>1,833</b></td>
 <td align="right">1,800</td>
@@ -610,7 +601,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/AlexMost"><img src="https://avatars.githubusercontent.com/u/1831767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexMost"><b>Alexander</b></a><br><sub>&#64;AlexMost · 81 followers</sub></td>
 <td align="right"><b>1,824</b></td>
 <td align="right">1,442</td>
@@ -619,13 +610,22 @@
 <td align="right">161</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/andriyor"><img src="https://avatars.githubusercontent.com/u/11459840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriyor"><b>Andrii Oriekhov</b></a><br><sub>&#64;andriyor · 206 followers</sub></td>
 <td align="right"><b>1,808</b></td>
 <td align="right">1,574</td>
 <td align="right">111</td>
 <td align="right">0</td>
 <td align="right">56</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/vero-code"><img src="https://avatars.githubusercontent.com/u/79207983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vero-code"><b>Veronika Kashtanova</b></a><br><sub>&#64;vero-code · 23 followers</sub></td>
+<td align="right"><b>1,806</b></td>
+<td align="right">1,780</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1381,9 +1381,9 @@
 | 529 | [Denys Denysov](https://github.com/denji) <sub>&#64;denji</sub> | **138** | 61 | 10 | 1 | 3 |
 | 530 | [Shmaraiev Oleksandr](https://github.com/artaleks9) <sub>&#64;artaleks9</sub> | **137** | 33 | 32 | 65 | 6 |
 | 531 | [Sviatoslav Holovin](https://github.com/GGsmou) <sub>&#64;GGsmou</sub> | **135** | 135 | 0 | 0 | 0 |
-| 532 | [Vlad Chepurnyi](https://github.com/VladChepurnoj) <sub>&#64;VladChepurnoj</sub> | **134** | 102 | 21 | 0 | 0 |
-| 533 | [Romka](https://github.com/Roman15122022) <sub>&#64;Roman15122022</sub> | **134** | 99 | 6 | 0 | 20 |
-| 534 | [Evheniy](https://github.com/evheniy) <sub>&#64;evheniy</sub> | **133** | 129 | 1 | 0 | 0 |
+| 532 | [Evheniy](https://github.com/evheniy) <sub>&#64;evheniy</sub> | **134** | 130 | 1 | 0 | 0 |
+| 533 | [Vlad Chepurnyi](https://github.com/VladChepurnoj) <sub>&#64;VladChepurnoj</sub> | **134** | 102 | 21 | 0 | 0 |
+| 534 | [Romka](https://github.com/Roman15122022) <sub>&#64;Roman15122022</sub> | **134** | 99 | 6 | 0 | 20 |
 | 535 | [Alex](https://github.com/Alex-Kostenko) <sub>&#64;Alex-Kostenko</sub> | **133** | 124 | 2 | 0 | 0 |
 | 536 | [Valentyn](https://github.com/ValentynFediuk) <sub>&#64;ValentynFediuk</sub> | **133** | 117 | 8 | 0 | 0 |
 | 537 | [Oleksandr Khotemskyi](https://github.com/Xotabu4) <sub>&#64;Xotabu4</sub> | **133** | 64 | 18 | 47 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,325 of 2,498 discovered developers (1,173 awaiting measurement).
+- **Measured:** 1,325 of 2,500 discovered developers (1,175 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 178 in round 2.

@@ -584,23 +584,23 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/abebegetchawzz"><img src="https://avatars.githubusercontent.com/u/318339012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abebegetchawzz"><b>Aizat Khalid</b></a><br><sub>&#64;abebegetchawzz</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">2</td>
-<td><sub>Kuala Lumpur, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
 <td><a href="https://github.com/omarqe"><img src="https://avatars.githubusercontent.com/u/13319066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omarqe"><b>Omar Mokhtar</b></a><br><sub>&#64;omarqe</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">65</td>
 <td><sub>Cyberjaya</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/cchitsiang"><img src="https://avatars.githubusercontent.com/u/343107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cchitsiang"><b>Chew Chit Siang</b></a><br><sub>&#64;cchitsiang</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">51</td>
+<td><sub>Kuala Lumpur, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/abebegetchawzz"><img src="https://avatars.githubusercontent.com/u/318339012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abebegetchawzz"><b>Aizat Khalid</b></a><br><sub>&#64;abebegetchawzz</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">2</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
@@ -682,24 +682,24 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadLuqman-99"><b>Muhammad Luqman</b></a><br><sub>&#64;MuhammadLuqman-99</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">68</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/mdsohelmia"><img src="https://avatars.githubusercontent.com/u/40440531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdsohelmia"><b>Sohel</b></a><br><sub>&#64;mdsohelmia</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">484</td>
 <td><sub>Kuala Lumpur,Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/zulfajuniadi"><img src="https://avatars.githubusercontent.com/u/207807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zulfajuniadi"><b>Zulfa Juniadi</b></a><br><sub>&#64;zulfajuniadi</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">83</td>
 <td><sub>Kuantan, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/MuhammadLuqman-99"><img src="https://avatars.githubusercontent.com/u/92778267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhammadLuqman-99"><b>Muhammad Luqman</b></a><br><sub>&#64;MuhammadLuqman-99</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">68</td>
+<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

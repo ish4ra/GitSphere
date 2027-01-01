@@ -24,7 +24,7 @@
   {"rank":15,"id":"MDQ6VXNlcjc0OTE3OTQw","login":"Mohammad-Abohasan","name":"Mohammad Abohasan","url":"https://github.com/Mohammad-Abohasan","avatarUrl":"https://avatars.githubusercontent.com/u/74917940?s=80&v=4","followers":168,"publicRepos":30,"location":"Jenin, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":16,"id":"MDQ6VXNlcjU3NTYyMDk2","login":"MKhasib","name":"Majd Khasib","url":"https://github.com/MKhasib","avatarUrl":"https://avatars.githubusercontent.com/u/57562096?s=80&v=4","followers":165,"publicRepos":18,"location":"Ramallah,Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":17,"id":"MDQ6VXNlcjM0MTMzMTg3","login":"MrM8BRH","name":null,"url":"https://github.com/MrM8BRH","avatarUrl":"https://avatars.githubusercontent.com/u/34133187?s=80&v=4","followers":164,"publicRepos":81,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
-  {"rank":18,"id":"MDQ6VXNlcjc5MDQxNjcw","login":"wafa200099","name":"wafa alomour","url":"https://github.com/wafa200099","avatarUrl":"https://avatars.githubusercontent.com/u/79041670?s=80&v=4","followers":159,"publicRepos":47,"location":"nablus","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
+  {"rank":18,"id":"MDQ6VXNlcjc5MDQxNjcw","login":"wafa200099","name":"wafa alomour","url":"https://github.com/wafa200099","avatarUrl":"https://avatars.githubusercontent.com/u/79041670?s=80&v=4","followers":159,"publicRepos":47,"location":"nablus","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":19,"id":"MDQ6VXNlcjYxOTE4NDk=","login":"Bamieh","name":"Ahmad Bamieh","url":"https://github.com/Bamieh","avatarUrl":"https://avatars.githubusercontent.com/u/6191849?s=80&v=4","followers":153,"publicRepos":120,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":20,"id":"MDQ6VXNlcjM2MzA2OTIy","login":"abasjr","name":"Abas D. Baskoro","url":"https://github.com/abasjr","avatarUrl":"https://avatars.githubusercontent.com/u/36306922?s=80&v=4","followers":149,"publicRepos":50,"location":"Al Quds, Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":21,"id":"U_kgDOBoIiVw","login":"DiaeddinTahboub","name":"Diaeddin Tahboub","url":"https://github.com/DiaeddinTahboub","avatarUrl":"https://avatars.githubusercontent.com/u/109191767?s=80&v=4","followers":148,"publicRepos":7,"location":"Palestine - Ramallah","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBbKReQ","login":"maslma","name":"Maslma Al Zebda","url":"https://github.com/maslma","avatarUrl":"https://avatars.githubusercontent.com/u/95588729?s=80&v=4","followers":8,"publicRepos":8,"location":"palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"MDQ6VXNlcjQ3NzkwNDEy","login":"wejdanmurad","name":"Wejdan Murad","url":"https://github.com/wejdanmurad","avatarUrl":"https://avatars.githubusercontent.com/u/47790412?s=80&v=4","followers":8,"publicRepos":8,"location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "579153a85c030e87",
-"updatedAt": "2027-01-01T17:26:14.043Z",
+"contentHash": "1c3f6892ef6deb32",
+"updatedAt": "2027-01-01T18:08:53.555Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T17:26:14.043Z"
+"generatedAt": "2027-01-01T18:08:53.555Z"
 }

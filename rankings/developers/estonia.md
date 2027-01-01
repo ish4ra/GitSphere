@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/joe-bell"><img src="https://avatars.githubusercontent.com/u/7349341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joe-bell"><b>Joe Bell</b></a><br><sub>&#64;joe-bell</sub></td>
-<td align="right"><b>1,031</b></td>
+<td align="right"><b>1,032</b></td>
 <td align="right">17</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -1327,8 +1327,8 @@
 | 677 | [Rasmus Koit](https://github.com/RasmusKoit) <sub>&#64;RasmusKoit</sub> | **19** | 69 | <sub>Estonia</sub> |
 | 678 | [Jorge Guzman](https://github.com/jorguzman100) <sub>&#64;jorguzman100</sub> | **19** | 64 | <sub>Tallinn, Estonia</sub> |
 | 679 | [Tarmo Johannes](https://github.com/tarmoj) <sub>&#64;tarmoj</sub> | **19** | 60 | <sub>Tallinn, Estonia</sub> |
-| 680 | [Ilayda Dastan](https://github.com/ilaydadastan) <sub>&#64;ilaydadastan</sub> | **19** | 48 | <sub>Tallinn, Estonia</sub> |
-| 681 | [Jaak Laineste](https://github.com/jaakla) <sub>&#64;jaakla</sub> | **19** | 47 | <sub>Estonia</sub> |
+| 680 | [Jaak Laineste](https://github.com/jaakla) <sub>&#64;jaakla</sub> | **19** | 51 | <sub>Estonia</sub> |
+| 681 | [Ilayda Dastan](https://github.com/ilaydadastan) <sub>&#64;ilaydadastan</sub> | **19** | 48 | <sub>Tallinn, Estonia</sub> |
 | 682 | [Mario Metshein](https://github.com/metshein) <sub>&#64;metshein</sub> | **19** | 42 | <sub>Haapsalu</sub> |
 | 683 | [MiX](https://github.com/iNViTiON) <sub>&#64;iNViTiON</sub> | **19** | 40 | <sub>Tallinn</sub> |
 | 684 | [Artem Halas](https://github.com/artem-galas) <sub>&#64;artem-galas</sub> | **19** | 39 | <sub>Estonia</sub> |

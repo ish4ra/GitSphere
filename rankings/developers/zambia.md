@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Comfort Chambeshi](https://github.com/comfortchambeshi) <sub>&#64;comfortchambeshi</sub> | **42** | 20 | <sub>Lusaka, Zambia</sub> |
+| 101 | [Comfort Chambeshi](https://github.com/comfortchambeshi) <sub>&#64;comfortchambeshi</sub> | **42** | 21 | <sub>Lusaka, Zambia</sub> |
 | 102 | [Thulani Tembo](https://github.com/thulani196) <sub>&#64;thulani196</sub> | **41** | 49 | <sub>Lusaka, Zambia.</sub> |
 | 103 | [Kayonga Chiteta](https://github.com/Kayonga99) <sub>&#64;Kayonga99</sub> | **41** | 47 | <sub>Ndola zambia</sub> |
 | 104 | [Desire Irankunda](https://github.com/Deewiliams) <sub>&#64;Deewiliams</sub> | **41** | 37 | <sub>Africa,Zambia</sub> |

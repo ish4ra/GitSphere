@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,117 followers</sub></td>
+<td><a href="https://github.com/martian56"><img src="https://avatars.githubusercontent.com/u/150589141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martian56"><b>Martian</b></a><br><sub>&#64;martian56 · 2,121 followers</sub></td>
 <td align="right"><b>13,143</b></td>
 <td align="right">9,408</td>
 <td align="right">2,019</td>
@@ -233,21 +233,21 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/AladdinBiyabangerd"><img src="https://avatars.githubusercontent.com/u/175250456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AladdinBiyabangerd"><b>Aladdin Biyabangerd</b></a><br><sub>&#64;AladdinBiyabangerd · 3 followers</sub></td>
+<td align="right"><b>1,622</b></td>
+<td align="right">1,586</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/khayalsan"><img src="https://avatars.githubusercontent.com/u/79930118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khayalsan"><b>Khayal Alizada</b></a><br><sub>&#64;khayalsan · 9 followers</sub></td>
 <td align="right"><b>1,601</b></td>
 <td align="right">1,233</td>
 <td align="right">343</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/AladdinBiyabangerd"><img src="https://avatars.githubusercontent.com/u/175250456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AladdinBiyabangerd"><b>Aladdin Biyabangerd</b></a><br><sub>&#64;AladdinBiyabangerd · 3 followers</sub></td>
-<td align="right"><b>1,559</b></td>
-<td align="right">1,522</td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1876,7 +1876,7 @@
 | 6 | [Michael Hose](https://github.com/hose1021) <sub>&#64;hose1021</sub> | **717** | #18 |
 | 7 | [Subhan Gadirli](https://github.com/subhangadirli) <sub>&#64;subhangadirli</sub> | **508** | #13 |
 | 8 | [Ismat Babirli](https://github.com/ismatBabirli) <sub>&#64;ismatBabirli</sub> | **358** | #35 |
-| 9 | [Khayal Alizada](https://github.com/khayalsan) <sub>&#64;khayalsan</sub> | **343** | #24 |
+| 9 | [Khayal Alizada](https://github.com/khayalsan) <sub>&#64;khayalsan</sub> | **343** | #25 |
 | 10 | [Yusif Aliyev](https://github.com/yusifaliyevpro) <sub>&#64;yusifaliyevpro</sub> | **291** | #15 |
 
 </details>

@@ -312,30 +312,30 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">0</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
+<td align="right"><b>160</b></td>
+<td align="right">7</td>
+<td><sub>Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">129</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/mkottman"><img src="https://avatars.githubusercontent.com/u/144990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkottman"><b>Michal Kottman</b></a><br><sub>&#64;mkottman</sub></td>
 <td align="right"><b>159</b></td>
 <td align="right">35</td>
 <td><sub>Bratislava, Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/vikiluk"><img src="https://avatars.githubusercontent.com/u/86417627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vikiluk"><b>𝒱𝒾𝓀𝒾</b></a><br><sub>&#64;vikiluk</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">7</td>
-<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1423,8 +1423,8 @@
 | 765 | [CxuLo](https://github.com/cxulo) <sub>&#64;cxulo</sub> | **12** | 44 | <sub>Slovakia, Bratislava</sub> |
 | 766 | [Kamil Janeček](https://github.com/kamko) <sub>&#64;kamko</sub> | **12** | 42 | <sub>Slovakia</sub> |
 | 767 | [Michal Urban](https://github.com/michqo) <sub>&#64;michqo</sub> | **12** | 39 | <sub>Bratislava</sub> |
-| 768 | [Maros](https://github.com/marosc) <sub>&#64;marosc</sub> | **12** | 38 | <sub>Slovakia</sub> |
-| 769 | [Tomáš Kelemen](https://github.com/ToKe79) <sub>&#64;ToKe79</sub> | **12** | 38 | <sub>Bratislava, Slovakia</sub> |
+| 768 | [Tomáš Kelemen](https://github.com/ToKe79) <sub>&#64;ToKe79</sub> | **12** | 39 | <sub>Bratislava, Slovakia</sub> |
+| 769 | [Maros](https://github.com/marosc) <sub>&#64;marosc</sub> | **12** | 38 | <sub>Slovakia</sub> |
 | 770 | [Ľubomír Jesze](https://github.com/Ruby184) <sub>&#64;Ruby184</sub> | **12** | 37 | <sub>Slovakia</sub> |
 | 771 | [Lubomir Kaplan](https://github.com/castorw) <sub>&#64;castorw</sub> | **12** | 35 | <sub>Bratislava, Slovakia</sub> |
 | 772 | [Lukáš Homza](https://github.com/realshadow) <sub>&#64;realshadow</sub> | **12** | 31 | <sub>Slovakia</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 68 of 150 in round 1.
+- **Location discovery:** term 71 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;337k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;340k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CR.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>18 Dec 2025</b> to <b>18 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MauLang18"><img src="https://avatars.githubusercontent.com/u/106346768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MauLang18"><b>Maurice Lang</b></a><br><sub>&#64;MauLang18 · 1 followers</sub></td>
-<td align="right"><b>25,618</b></td>
-<td align="right">19,968</td>
-<td align="right">5,551</td>
+<td align="right"><b>28,640</b></td>
+<td align="right">21,780</td>
+<td align="right">6,761</td>
 <td align="right">0</td>
 <td align="right">99</td>
 </tr>
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Maurice Lang](https://github.com/MauLang18) <sub>&#64;MauLang18</sub> | **5,551** | #1 |
+| 🥇 | [Maurice Lang](https://github.com/MauLang18) <sub>&#64;MauLang18</sub> | **6,761** | #1 |
 | 🥈 | [Ignacio Van Droogenbroeck](https://github.com/xe-nvdk) <sub>&#64;xe-nvdk</sub> | **1,479** | #7 |
 | 🥉 | [Diego Dompe](https://github.com/ddompe) <sub>&#64;ddompe</sub> | **1,238** | #14 |
 | 4 | [Sebastián Salazar Solano](https://github.com/salazarsebas) <sub>&#64;salazarsebas</sub> | **994** | #5 |

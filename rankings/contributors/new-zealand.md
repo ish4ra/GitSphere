@@ -1144,11 +1144,11 @@
 | 300 | [Ben Lawrence](https://github.com/Bentheminernz) <sub>&#64;Bentheminernz</sub> | **452** | 398 | 27 | 5 | 6 |
 | 301 | [Cameron Hart](https://github.com/bitshifter) <sub>&#64;bitshifter</sub> | **452** | 278 | 144 | 11 | 15 |
 | 302 | [James Thompson](https://github.com/1jamesthompson1) <sub>&#64;1jamesthompson1</sub> | **445** | 372 | 29 | 2 | 31 |
-| 303 | [Bryn Lewis](https://github.com/KiwiBryn) <sub>&#64;KiwiBryn</sub> | **444** | 423 | 5 | 0 | 0 |
-| 304 | [Jon Swain](https://github.com/jonswain) <sub>&#64;jonswain</sub> | **440** | 362 | 13 | 3 | 55 |
-| 305 | [Joel Brenstrum](https://github.com/JoelBrenstrum) <sub>&#64;JoelBrenstrum</sub> | **439** | 342 | 75 | 0 | 7 |
-| 306 | [Sean Harvey](https://github.com/halkyon) <sub>&#64;halkyon</sub> | **437** | 410 | 19 | 7 | 0 |
-| 307 | [Jacksonchiu](https://github.com/kwannz) <sub>&#64;kwannz</sub> | **437** | 334 | 7 | 0 | 5 |
+| 303 | [Jacksonchiu](https://github.com/kwannz) <sub>&#64;kwannz</sub> | **445** | 338 | 13 | 0 | 5 |
+| 304 | [Bryn Lewis](https://github.com/KiwiBryn) <sub>&#64;KiwiBryn</sub> | **444** | 423 | 5 | 0 | 0 |
+| 305 | [Jon Swain](https://github.com/jonswain) <sub>&#64;jonswain</sub> | **440** | 362 | 13 | 3 | 55 |
+| 306 | [Joel Brenstrum](https://github.com/JoelBrenstrum) <sub>&#64;JoelBrenstrum</sub> | **439** | 342 | 75 | 0 | 7 |
+| 307 | [Sean Harvey](https://github.com/halkyon) <sub>&#64;halkyon</sub> | **437** | 410 | 19 | 7 | 0 |
 | 308 | [Thomas Mansencal](https://github.com/thomasmansencal) <sub>&#64;thomasmansencal</sub> | **435** | 409 | 13 | 9 | 3 |
 | 309 | [Cyris](https://github.com/CyrisXD) <sub>&#64;CyrisXD</sub> | **432** | 394 | 19 | 0 | 3 |
 | 310 | [qiao](https://github.com/qiaopan) <sub>&#64;qiaopan</sub> | **432** | 298 | 116 | 0 | 0 |
@@ -1280,12 +1280,12 @@
 | 436 | [Hilary James Oliver](https://github.com/hjoliver) <sub>&#64;hjoliver</sub> | **244** | 113 | 37 | 77 | 16 |
 | 437 | [Douglas Minnaar](https://github.com/drminnaar) <sub>&#64;drminnaar</sub> | **243** | 242 | 0 | 0 | 0 |
 | 438 | [Simran Dhiman](https://github.com/simran2104) <sub>&#64;simran2104</sub> | **243** | 212 | 17 | 1 | 0 |
-| 439 | [Armand Surbakti](https://github.com/ArmandFS) <sub>&#64;ArmandFS</sub> | **241** | 227 | 0 | 0 | 0 |
-| 440 | [Christiaan Swanepoel](https://github.com/christiaanjs) <sub>&#64;christiaanjs</sub> | **241** | 100 | 106 | 3 | 19 |
-| 441 | [Ben Edwards](https://github.com/benedwards44) <sub>&#64;benedwards44</sub> | **240** | 233 | 1 | 0 | 0 |
-| 442 | [David Antliff](https://github.com/DavidAntliff) <sub>&#64;DavidAntliff</sub> | **240** | 204 | 3 | 0 | 13 |
-| 443 | [Tom Henderson](https://github.com/tom-henderson) <sub>&#64;tom-henderson</sub> | **240** | 147 | 77 | 0 | 13 |
-| 444 | [Michael Fry](https://github.com/nth-commit) <sub>&#64;nth-commit</sub> | **239** | 231 | 0 | 0 | 1 |
+| 439 | [Christiaan Swanepoel](https://github.com/christiaanjs) <sub>&#64;christiaanjs</sub> | **241** | 100 | 106 | 3 | 19 |
+| 440 | [Ben Edwards](https://github.com/benedwards44) <sub>&#64;benedwards44</sub> | **240** | 233 | 1 | 0 | 0 |
+| 441 | [David Antliff](https://github.com/DavidAntliff) <sub>&#64;DavidAntliff</sub> | **240** | 204 | 3 | 0 | 13 |
+| 442 | [Tom Henderson](https://github.com/tom-henderson) <sub>&#64;tom-henderson</sub> | **240** | 147 | 77 | 0 | 13 |
+| 443 | [Michael Fry](https://github.com/nth-commit) <sub>&#64;nth-commit</sub> | **239** | 231 | 0 | 0 | 1 |
+| 444 | [Armand Surbakti](https://github.com/ArmandFS) <sub>&#64;ArmandFS</sub> | **239** | 225 | 0 | 0 | 0 |
 | 445 | [Cole Diffin](https://github.com/arcticShadow) <sub>&#64;arcticShadow</sub> | **238** | 117 | 24 | 1 | 86 |
 | 446 | [Purvesh](https://github.com/indpurvesh) <sub>&#64;indpurvesh</sub> | **237** | 176 | 25 | 0 | 34 |
 | 447 | [Hoani Bryson](https://github.com/hoani) <sub>&#64;hoani</sub> | **235** | 230 | 0 | 0 | 0 |
@@ -1357,10 +1357,10 @@
 | 505 | [Peter Mangin](https://github.com/peteinakl) <sub>&#64;peteinakl</sub> | **182** | 159 | 0 | 0 | 0 |
 | 506 | [Karen Cárcamo](https://github.com/karencfv) <sub>&#64;karencfv</sub> | **182** | 36 | 45 | 73 | 27 |
 | 507 | [Thomas Han](https://github.com/KijongHan) <sub>&#64;KijongHan</sub> | **181** | 143 | 11 | 1 | 6 |
-| 508 | [Jeremy Yeo](https://github.com/jeremyyeo) <sub>&#64;jeremyyeo</sub> | **180** | 83 | 29 | 2 | 63 |
-| 509 | [Ackermann Yuriy](https://github.com/yackermann) <sub>&#64;yackermann</sub> | **179** | 168 | 4 | 1 | 1 |
-| 510 | [Richard](https://github.com/doingnz) <sub>&#64;doingnz</sub> | **179** | 134 | 13 | 0 | 14 |
-| 511 | [Farley Farley (yes, really)](https://github.com/AndrewFarley) <sub>&#64;AndrewFarley</sub> | **178** | 115 | 43 | 1 | 7 |
+| 508 | [Ackermann Yuriy](https://github.com/yackermann) <sub>&#64;yackermann</sub> | **179** | 168 | 4 | 1 | 1 |
+| 509 | [Richard](https://github.com/doingnz) <sub>&#64;doingnz</sub> | **179** | 134 | 13 | 0 | 14 |
+| 510 | [Farley Farley (yes, really)](https://github.com/AndrewFarley) <sub>&#64;AndrewFarley</sub> | **178** | 115 | 43 | 1 | 7 |
+| 511 | [Jeremy Yeo](https://github.com/jeremyyeo) <sub>&#64;jeremyyeo</sub> | **178** | 83 | 29 | 2 | 61 |
 | 512 | [Natalya (Natasha) Smith](https://github.com/drnsmith) <sub>&#64;drnsmith</sub> | **177** | 158 | 0 | 0 | 0 |
 | 513 | [Jonathan Lyon](https://github.com/jonathanlyon) <sub>&#64;jonathanlyon</sub> | **176** | 166 | 3 | 0 | 0 |
 | 514 | [andrewchambers](https://github.com/andrewchambers) <sub>&#64;andrewchambers</sub> | **173** | 156 | 0 | 0 | 3 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,396 of 2,496 discovered developers (1,100 awaiting measurement).
+- **Measured:** 1,396 of 2,500 discovered developers (1,104 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

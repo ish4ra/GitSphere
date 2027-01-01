@@ -781,8 +781,8 @@
 | 147 | [Milawd](https://github.com/miladbonakdar) <sub>&#64;miladbonakdar</sub> | **52** | 4 | <sub>Yerevan - Armenia</sub> |
 | 148 | [Hossein N.](https://github.com/hsn0najafi) <sub>&#64;hsn0najafi</sub> | **51** | 72 | <sub>Yerevan, Armenia</sub> |
 | 149 | [Arash](https://github.com/ara6i) <sub>&#64;ara6i</sub> | **51** | 60 | <sub>Yerevan , Armenia</sub> |
-| 150 | [Saneyuki Tadokoro](https://github.com/Saneyan) <sub>&#64;Saneyan</sub> | **50** | 55 | <sub>Yerevan, Armenia</sub> |
-| 151 | [Rafayel Hovhannisyan](https://github.com/hosembafer) <sub>&#64;hosembafer</sub> | **50** | 33 | <sub>Yerevan, Armenia</sub> |
+| 150 | [Rafayel Hovhannisyan](https://github.com/hosembafer) <sub>&#64;hosembafer</sub> | **51** | 33 | <sub>Yerevan, Armenia</sub> |
+| 151 | [Saneyuki Tadokoro](https://github.com/Saneyan) <sub>&#64;Saneyan</sub> | **50** | 55 | <sub>Yerevan, Armenia</sub> |
 | 152 | [Edgar](https://github.com/emarukyan) <sub>&#64;emarukyan</sub> | **50** | 29 | <sub>Armenia</sub> |
 | 153 | [Vadim Pashkov](https://github.com/vpashkov) <sub>&#64;vpashkov</sub> | **50** | 19 | <sub>Yerevan</sub> |
 | 154 | [Khachatur Gevorgyan](https://github.com/gevorgyankhachatur) <sub>&#64;gevorgyankhachatur</sub> | **50** | 11 | <sub>Armenia</sub> |

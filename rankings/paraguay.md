@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/melizeche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melizeche/ayudapy"><b>melizeche/ayudapy</b></a><br><sub>Humanitarian platform to help people help people</sub></td>
 <td align="right"><b>119</b></td>
-<td align="right">60</td>
+<td align="right">61</td>
 <td>JavaScript</td>
 </tr>
 <tr>

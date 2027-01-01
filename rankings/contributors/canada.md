@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/leehack"><img src="https://avatars.githubusercontent.com/u/1233094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leehack"><b>Jhin Lee</b></a><br><sub>&#64;leehack · 99 followers</sub></td>
+<td><a href="https://github.com/leehack"><img src="https://avatars.githubusercontent.com/u/1233094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leehack"><b>Jhin Lee</b></a><br><sub>&#64;leehack · 98 followers</sub></td>
 <td align="right"><b>9,378</b></td>
 <td align="right">4,187</td>
 <td align="right">3,208</td>
@@ -996,9 +996,9 @@
 | 160 | [Patrick Gaskin](https://github.com/pgaskin) <sub>&#64;pgaskin</sub> | **2,543** | 2,392 | 53 | 43 | 21 |
 | 161 | [Ali-Akber Saifee](https://github.com/alisaifee) <sub>&#64;alisaifee</sub> | **2,533** | 2,435 | 45 | 30 | 12 |
 | 162 | [Bastian Müller](https://github.com/turbolent) <sub>&#64;turbolent</sub> | **2,526** | 1,891 | 366 | 229 | 10 |
-| 163 | [Mumtahin Farabi 🐞](https://github.com/MFarabi619) <sub>&#64;MFarabi619</sub> | **2,500** | 2,449 | 4 | 1 | 5 |
-| 164 | [Diogenesoftoronto](https://github.com/Diogenesoftoronto) <sub>&#64;Diogenesoftoronto</sub> | **2,483** | 2,416 | 14 | 0 | 15 |
-| 165 | [Mariatta](https://github.com/Mariatta) <sub>&#64;Mariatta</sub> | **2,469** | 1,552 | 754 | 88 | 61 |
+| 163 | [Diogenesoftoronto](https://github.com/Diogenesoftoronto) <sub>&#64;Diogenesoftoronto</sub> | **2,483** | 2,416 | 14 | 0 | 15 |
+| 164 | [Mariatta](https://github.com/Mariatta) <sub>&#64;Mariatta</sub> | **2,469** | 1,552 | 754 | 88 | 61 |
+| 165 | [Mumtahin Farabi 🐞](https://github.com/MFarabi619) <sub>&#64;MFarabi619</sub> | **2,468** | 2,417 | 3 | 1 | 5 |
 | 166 | [Josh Smith](https://github.com/cmyui) <sub>&#64;cmyui</sub> | **2,448** | 1,324 | 990 | 87 | 6 |
 | 167 | [Brent Vatne](https://github.com/brentvatne) <sub>&#64;brentvatne</sub> | **2,446** | 1,850 | 389 | 141 | 30 |
 | 168 | [hanzi](https://github.com/hanzili) <sub>&#64;hanzili</sub> | **2,439** | 1,872 | 349 | 14 | 112 |
@@ -1133,10 +1133,10 @@
 | 289 | [Nando Vieira](https://github.com/fnando) <sub>&#64;fnando</sub> | **1,349** | 847 | 284 | 158 | 50 |
 | 290 | [Tomer Figenblat](https://github.com/TomerFi) <sub>&#64;TomerFi</sub> | **1,348** | 395 | 202 | 710 | 21 |
 | 291 | [John Hawthorn](https://github.com/jhawthorn) <sub>&#64;jhawthorn</sub> | **1,336** | 914 | 279 | 118 | 2 |
-| 292 | [Dan Gilleland](https://github.com/dgilleland) <sub>&#64;dgilleland</sub> | **1,314** | 1,262 | 6 | 0 | 32 |
-| 293 | [Tristan](https://github.com/starcraft66) <sub>&#64;starcraft66</sub> | **1,314** | 1,239 | 31 | 26 | 9 |
-| 294 | [Ali Najafizadeh](https://github.com/alinz) <sub>&#64;alinz</sub> | **1,299** | 1,268 | 29 | 0 | 0 |
-| 295 | [Nuruzzaman Milon](https://github.com/milon) <sub>&#64;milon</sub> | **1,299** | 1,266 | 3 | 10 | 2 |
+| 292 | [Tristan](https://github.com/starcraft66) <sub>&#64;starcraft66</sub> | **1,314** | 1,239 | 31 | 26 | 9 |
+| 293 | [Ali Najafizadeh](https://github.com/alinz) <sub>&#64;alinz</sub> | **1,299** | 1,268 | 29 | 0 | 0 |
+| 294 | [Nuruzzaman Milon](https://github.com/milon) <sub>&#64;milon</sub> | **1,299** | 1,266 | 3 | 10 | 2 |
+| 295 | [Dan Gilleland](https://github.com/dgilleland) <sub>&#64;dgilleland</sub> | **1,297** | 1,248 | 6 | 0 | 31 |
 | 296 | [Misty De Méo](https://github.com/mistydemeo) <sub>&#64;mistydemeo</sub> | **1,293** | 400 | 361 | 476 | 48 |
 | 297 | [Sophia Castellarin](https://github.com/soapy1) <sub>&#64;soapy1</sub> | **1,282** | 584 | 272 | 285 | 40 |
 | 298 | [David Muto](https://github.com/pseudomuto) <sub>&#64;pseudomuto</sub> | **1,279** | 806 | 279 | 178 | 2 |

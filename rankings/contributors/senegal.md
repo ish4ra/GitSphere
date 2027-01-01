@@ -1739,23 +1739,23 @@
 | 879 | [Saint-Pierre KASSI](https://github.com/pierre1907) <sub>&#64;pierre1907</sub> | **11** | 5 | 0 | 0 | 0 |
 | 880 | [Marème Soda SEYE](https://github.com/SodaSEYE2003) <sub>&#64;SodaSEYE2003</sub> | **11** | 3 | 0 | 0 | 0 |
 | 881 | [Ibrahima SY](https://github.com/syibrahima31) <sub>&#64;syibrahima31</sub> | **11** | 1 | 1 | 0 | 0 |
-| 882 | [Modou Aicha Diop](https://github.com/modouaicha023) <sub>&#64;modouaicha023</sub> | **10** | 10 | 0 | 0 | 0 |
-| 883 | [Papa Ibrahima SOW](https://github.com/papaibrahima12) <sub>&#64;papaibrahima12</sub> | **10** | 9 | 0 | 0 | 0 |
-| 884 | [Pape Djibril Sene](https://github.com/baaymurit14) <sub>&#64;baaymurit14</sub> | **10** | 9 | 0 | 0 | 0 |
-| 885 | [babacar ndiaye](https://github.com/babacar97) <sub>&#64;babacar97</sub> | **10** | 9 | 0 | 0 | 0 |
-| 886 | [jibbril-mb](https://github.com/jibbril-mb) <sub>&#64;jibbril-mb</sub> | **10** | 8 | 0 | 0 | 0 |
-| 887 | [Patrice Weisz](https://github.com/PatriceWeisz) <sub>&#64;PatriceWeisz</sub> | **10** | 8 | 0 | 0 | 0 |
-| 888 | [Ahouangba Othniel ETEDJI](https://github.com/winnerdev15) <sub>&#64;winnerdev15</sub> | **10** | 8 | 0 | 0 | 0 |
-| 889 | [Ibrahima NDIAYE](https://github.com/dabrahim) <sub>&#64;dabrahim</sub> | **10** | 7 | 1 | 0 | 0 |
-| 890 | [Papa Alassane Seck](https://github.com/LeRegulus) <sub>&#64;LeRegulus</sub> | **10** | 6 | 0 | 0 | 0 |
-| 891 | [Lamine Fall](https://github.com/Lamine2908) <sub>&#64;Lamine2908</sub> | **10** | 6 | 0 | 0 | 0 |
-| 892 | [Mouhamed Sylla](https://github.com/metzenden) <sub>&#64;metzenden</sub> | **10** | 6 | 0 | 0 | 0 |
-| 893 | [SEYDOU DIALLO](https://github.com/douseyx03) <sub>&#64;douseyx03</sub> | **10** | 5 | 1 | 0 | 0 |
-| 894 | [Donald Okoth](https://github.com/3Ajode) <sub>&#64;3Ajode</sub> | **10** | 5 | 0 | 0 | 0 |
-| 895 | [Mamadou Lamine SENE](https://github.com/mamadousene) <sub>&#64;mamadousene</sub> | **10** | 5 | 1 | 0 | 0 |
-| 896 | [El Hadji Boubacar Diallo](https://github.com/HozilDiallo) <sub>&#64;HozilDiallo</sub> | **10** | 2 | 0 | 0 | 0 |
-| 897 | [Conde](https://github.com/condesaloumbajr-maker) <sub>&#64;condesaloumbajr-maker</sub> | **10** | 2 | 0 | 0 | 0 |
-| 898 | [Tamsir SENE](https://github.com/tamsir) <sub>&#64;tamsir</sub> | **10** | 0 | 0 | 0 | 0 |
+| 882 | [Papa Ibrahima SOW](https://github.com/papaibrahima12) <sub>&#64;papaibrahima12</sub> | **10** | 9 | 0 | 0 | 0 |
+| 883 | [Pape Djibril Sene](https://github.com/baaymurit14) <sub>&#64;baaymurit14</sub> | **10** | 9 | 0 | 0 | 0 |
+| 884 | [babacar ndiaye](https://github.com/babacar97) <sub>&#64;babacar97</sub> | **10** | 9 | 0 | 0 | 0 |
+| 885 | [jibbril-mb](https://github.com/jibbril-mb) <sub>&#64;jibbril-mb</sub> | **10** | 8 | 0 | 0 | 0 |
+| 886 | [Patrice Weisz](https://github.com/PatriceWeisz) <sub>&#64;PatriceWeisz</sub> | **10** | 8 | 0 | 0 | 0 |
+| 887 | [Ahouangba Othniel ETEDJI](https://github.com/winnerdev15) <sub>&#64;winnerdev15</sub> | **10** | 8 | 0 | 0 | 0 |
+| 888 | [Ibrahima NDIAYE](https://github.com/dabrahim) <sub>&#64;dabrahim</sub> | **10** | 7 | 1 | 0 | 0 |
+| 889 | [Papa Alassane Seck](https://github.com/LeRegulus) <sub>&#64;LeRegulus</sub> | **10** | 6 | 0 | 0 | 0 |
+| 890 | [Lamine Fall](https://github.com/Lamine2908) <sub>&#64;Lamine2908</sub> | **10** | 6 | 0 | 0 | 0 |
+| 891 | [Mouhamed Sylla](https://github.com/metzenden) <sub>&#64;metzenden</sub> | **10** | 6 | 0 | 0 | 0 |
+| 892 | [SEYDOU DIALLO](https://github.com/douseyx03) <sub>&#64;douseyx03</sub> | **10** | 5 | 1 | 0 | 0 |
+| 893 | [Donald Okoth](https://github.com/3Ajode) <sub>&#64;3Ajode</sub> | **10** | 5 | 0 | 0 | 0 |
+| 894 | [Mamadou Lamine SENE](https://github.com/mamadousene) <sub>&#64;mamadousene</sub> | **10** | 5 | 1 | 0 | 0 |
+| 895 | [El Hadji Boubacar Diallo](https://github.com/HozilDiallo) <sub>&#64;HozilDiallo</sub> | **10** | 2 | 0 | 0 | 0 |
+| 896 | [Conde](https://github.com/condesaloumbajr-maker) <sub>&#64;condesaloumbajr-maker</sub> | **10** | 2 | 0 | 0 | 0 |
+| 897 | [Tamsir SENE](https://github.com/tamsir) <sub>&#64;tamsir</sub> | **10** | 0 | 0 | 0 | 0 |
+| 898 | [Modou Aicha Diop](https://github.com/modouaicha023) <sub>&#64;modouaicha023</sub> | **9** | 9 | 0 | 0 | 0 |
 | 899 | [mamadou SY](https://github.com/dmx1254) <sub>&#64;dmx1254</sub> | **9** | 9 | 0 | 0 | 0 |
 | 900 | [Metra Phirielle](https://github.com/Moouh2) <sub>&#64;Moouh2</sub> | **9** | 9 | 0 | 0 | 0 |
 | 901 | [Bastian Malack](https://github.com/steb1) <sub>&#64;steb1</sub> | **9** | 8 | 0 | 0 | 0 |

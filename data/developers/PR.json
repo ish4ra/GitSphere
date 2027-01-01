@@ -21,7 +21,7 @@
   {"rank":12,"id":"MDQ6VXNlcjQ3OTg2NDcw","login":"FrenzyExists","name":"Detective Pikachu","url":"https://github.com/FrenzyExists","avatarUrl":"https://avatars.githubusercontent.com/u/47986470?s=80&v=4","followers":198,"publicRepos":115,"location":"Aguadilla, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":13,"id":"MDQ6VXNlcjU2MDU2NDE=","login":"bvelez","name":"Bienvenido Vélez","url":"https://github.com/bvelez","avatarUrl":"https://avatars.githubusercontent.com/u/5605641?s=80&v=4","followers":173,"publicRepos":13,"location":"Mayagüez, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":14,"id":"MDQ6VXNlcjIzODgwMjQ=","login":"RhettCreighton","name":"Rhett Creighton","url":"https://github.com/RhettCreighton","avatarUrl":"https://avatars.githubusercontent.com/u/2388024?s=80&v=4","followers":169,"publicRepos":5,"location":"San Juan, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
-  {"rank":15,"id":"MDQ6VXNlcjUyODMzOTk5","login":"aryxns","name":"Aryan Sharma","url":"https://github.com/aryxns","avatarUrl":"https://avatars.githubusercontent.com/u/52833999?s=80&v=4","followers":157,"publicRepos":108,"location":"puerto rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":15,"id":"MDQ6VXNlcjUyODMzOTk5","login":"aryxns","name":"Aryan Sharma","url":"https://github.com/aryxns","avatarUrl":"https://avatars.githubusercontent.com/u/52833999?s=80&v=4","followers":157,"publicRepos":108,"location":"puerto rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":16,"id":"U_kgDOCG9hsw","login":"perazaharmonics","name":"J. Enrique Peraza, MEngEE","url":"https://github.com/perazaharmonics","avatarUrl":"https://avatars.githubusercontent.com/u/141517235?s=80&v=4","followers":150,"publicRepos":8,"location":"Hatillo, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":17,"id":"MDQ6VXNlcjE4NDQ5OTU=","login":"danysantiago","name":"Daniel Santiago","url":"https://github.com/danysantiago","avatarUrl":"https://avatars.githubusercontent.com/u/1844995?s=80&v=4","followers":147,"publicRepos":60,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":18,"id":"MDQ6VXNlcjM0NDk3MjQ=","login":"Xiomara7","name":"Xiomara Figueroa","url":"https://github.com/Xiomara7","avatarUrl":"https://avatars.githubusercontent.com/u/3449724?s=80&v=4","followers":137,"publicRepos":30,"location":"San Juan, PR","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ4ODA3MTIx","login":"crisCSB","name":"Cristian Salvá","url":"https://github.com/crisCSB","avatarUrl":"https://avatars.githubusercontent.com/u/48807121?s=80&v=4","followers":1,"publicRepos":8,"location":"Dorado Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":1000,"id":"MDQ6VXNlcjM2ODk5MTU0","login":"ealemar8","name":"Emanuelle Alemar","url":"https://github.com/ealemar8","avatarUrl":"https://avatars.githubusercontent.com/u/36899154?s=80&v=4","followers":1,"publicRepos":8,"location":"San Juan, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "dca229754e80305f",
-"updatedAt": "2027-01-01T17:26:14.043Z",
+"contentHash": "9da68eab47f11179",
+"updatedAt": "2027-01-01T18:08:53.555Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T17:26:14.043Z"
+"generatedAt": "2027-01-01T18:08:53.555Z"
 }
