@@ -395,31 +395,31 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">16</td>
+<td><sub>rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/Mugisha146"><img src="https://avatars.githubusercontent.com/u/84930421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mugisha146"><b>El MUGISHA</b></a><br><sub>&#64;Mugisha146</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">16</td>
 <td><sub>Kigali-Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/ericmaniraguha"><img src="https://avatars.githubusercontent.com/u/44385819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericmaniraguha"><b>Eric Maniraguha</b></a><br><sub>&#64;ericmaniraguha</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">130</td>
 <td><sub>Kigali, Rwanda.</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jazzybruno"><b>Jazzy Bruno</b></a><br><sub>&#64;jazzybruno</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">69</td>
 <td><sub>Kigali , Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">16</td>
-<td><sub>rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>

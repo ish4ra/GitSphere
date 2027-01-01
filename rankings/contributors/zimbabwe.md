@@ -936,10 +936,10 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Tanaka Mambinge](https://github.com/tanaka-mambinge) <sub>&#64;tanaka-mambinge</sub> | **333** | 319 | 0 | 0 | 0 |
 | 102 | [Josphat Ndhlovu](https://github.com/eisax) <sub>&#64;eisax</sub> | **331** | 259 | 4 | 0 | 0 |
-| 103 | [Samuel Jarai](https://github.com/jaggerjack61) <sub>&#64;jaggerjack61</sub> | **329** | 306 | 1 | 0 | 0 |
-| 104 | [Tatenda Karl Muzunze](https://github.com/karlo990) <sub>&#64;karlo990</sub> | **326** | 255 | 57 | 0 | 0 |
-| 105 | [Panashe Arthur Mhonde](https://github.com/PhaseOfficial) <sub>&#64;PhaseOfficial</sub> | **325** | 271 | 0 | 0 | 1 |
-| 106 | [Faison Robert](https://github.com/Faison2) <sub>&#64;Faison2</sub> | **323** | 304 | 0 | 0 | 0 |
+| 103 | [Faison Robert](https://github.com/Faison2) <sub>&#64;Faison2</sub> | **330** | 311 | 0 | 0 | 0 |
+| 104 | [Samuel Jarai](https://github.com/jaggerjack61) <sub>&#64;jaggerjack61</sub> | **329** | 306 | 1 | 0 | 0 |
+| 105 | [Tatenda Karl Muzunze](https://github.com/karlo990) <sub>&#64;karlo990</sub> | **326** | 255 | 57 | 0 | 0 |
+| 106 | [Panashe Arthur Mhonde](https://github.com/PhaseOfficial) <sub>&#64;PhaseOfficial</sub> | **325** | 271 | 0 | 0 | 1 |
 | 107 | [Delane Nyaruni](https://github.com/delane-nyaruni) <sub>&#64;delane-nyaruni</sub> | **321** | 315 | 0 | 0 | 0 |
 | 108 | [Noby](https://github.com/nobytechy) <sub>&#64;nobytechy</sub> | **319** | 294 | 4 | 0 | 0 |
 | 109 | [Dilan-Tadiwa-Inno-Junior-Manyenya](https://github.com/DilanTadiwaManyenya) <sub>&#64;DilanTadiwaManyenya</sub> | **317** | 293 | 1 | 0 | 0 |
@@ -1080,10 +1080,10 @@
 | 244 | [Emmanuel M Mamvura](https://github.com/ManexTechnologies) <sub>&#64;ManexTechnologies</sub> | **154** | 140 | 0 | 0 | 0 |
 | 245 | [Kelvin zawala](https://github.com/Zawala) <sub>&#64;Zawala</sub> | **154** | 128 | 8 | 0 | 0 |
 | 246 | [Terryktee](https://github.com/Terryktee) <sub>&#64;Terryktee</sub> | **153** | 126 | 18 | 0 | 0 |
-| 247 | [Panashe Mapika](https://github.com/panda-zw) <sub>&#64;panda-zw</sub> | **152** | 145 | 0 | 0 | 0 |
-| 248 | [AstraMinds](https://github.com/astra-vlabs) <sub>&#64;astra-vlabs</sub> | **152** | 87 | 0 | 0 | 0 |
-| 249 | [Tadiwa Pfachi](https://github.com/onlypfachi) <sub>&#64;onlypfachi</sub> | **151** | 129 | 15 | 0 | 1 |
-| 250 | [fabilous Lashidi](https://github.com/fabber04) <sub>&#64;fabber04</sub> | **149** | 111 | 3 | 0 | 10 |
+| 247 | [AstraMinds](https://github.com/astra-vlabs) <sub>&#64;astra-vlabs</sub> | **152** | 87 | 0 | 0 | 0 |
+| 248 | [Tadiwa Pfachi](https://github.com/onlypfachi) <sub>&#64;onlypfachi</sub> | **151** | 129 | 15 | 0 | 1 |
+| 249 | [fabilous Lashidi](https://github.com/fabber04) <sub>&#64;fabber04</sub> | **149** | 111 | 3 | 0 | 10 |
+| 250 | [Tarmica](https://github.com/lordskyzw) <sub>&#64;lordskyzw</sub> | **148** | 143 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,7 +1092,7 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [Tarmica](https://github.com/lordskyzw) <sub>&#64;lordskyzw</sub> | **148** | 143 | 0 | 0 | 0 |
+| 251 | [Panashe Mapika](https://github.com/panda-zw) <sub>&#64;panda-zw</sub> | **148** | 141 | 0 | 0 | 0 |
 | 252 | [Sydney Chinzvende](https://github.com/mschinzvende) <sub>&#64;mschinzvende</sub> | **146** | 144 | 1 | 0 | 0 |
 | 253 | [Sean C Ngwenya](https://github.com/sean-ngwenya) <sub>&#64;sean-ngwenya</sub> | **145** | 125 | 7 | 0 | 0 |
 | 254 | [John Mugabe](https://github.com/johnmugabe) <sub>&#64;johnmugabe</sub> | **144** | 118 | 5 | 0 | 0 |

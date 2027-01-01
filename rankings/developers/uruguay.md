@@ -1471,9 +1471,9 @@
 | 813 | [Ale](https://github.com/ale-uy) <sub>&#64;ale-uy</sub> | **13** | 71 | <sub>Uruguay</sub> |
 | 814 | [jhonnierandrey](https://github.com/jhonnierandrey) <sub>&#64;jhonnierandrey</sub> | **13** | 60 | <sub>Montevideo, Uruguay</sub> |
 | 815 | [Federico Giust](https://github.com/fedegiust) <sub>&#64;fedegiust</sub> | **13** | 55 | <sub>Piriapolis, Uruguay</sub> |
-| 816 | [Sebalies](https://github.com/sebalies) <sub>&#64;sebalies</sub> | **13** | 47 | <sub>Uruguay</sub> |
-| 817 | [Sebastián Rodríguez](https://github.com/sebasrodriguez) <sub>&#64;sebasrodriguez</sub> | **13** | 47 | <sub>Montevideo</sub> |
-| 818 | [Rafael Sanchez](https://github.com/ARKye03) <sub>&#64;ARKye03</sub> | **13** | 46 | <sub>Montevideo, Uruguay</sub> |
+| 816 | [Rafael Sanchez](https://github.com/ARKye03) <sub>&#64;ARKye03</sub> | **13** | 48 | <sub>Montevideo, Uruguay</sub> |
+| 817 | [Sebalies](https://github.com/sebalies) <sub>&#64;sebalies</sub> | **13** | 47 | <sub>Uruguay</sub> |
+| 818 | [Sebastián Rodríguez](https://github.com/sebasrodriguez) <sub>&#64;sebasrodriguez</sub> | **13** | 47 | <sub>Montevideo</sub> |
 | 819 | [Anthony Guekdjian](https://github.com/AGuekdjian) <sub>&#64;AGuekdjian</sub> | **13** | 39 | <sub>Montevideo, Uruguay</sub> |
 | 820 | [Maximo Piva](https://github.com/maxpiva) <sub>&#64;maxpiva</sub> | **13** | 39 | <sub>Montevideo, Uruguay</sub> |
 | 821 | [Álvaro Cabana](https://github.com/almadana) <sub>&#64;almadana</sub> | **13** | 36 | <sub>Montevideo, Uruguay</sub> |

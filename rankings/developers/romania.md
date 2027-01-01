@@ -803,7 +803,7 @@
 | 169 | [Dragoș Rotaru](https://github.com/rdragos) <sub>&#64;rdragos</sub> | **126** | 36 | <sub>Bucharest, Romania</sub> |
 | 170 | [Dread Knight](https://github.com/DreadKnight) <sub>&#64;DreadKnight</sub> | **125** | 41 | <sub>Romania</sub> |
 | 171 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **124** | 49 | <sub>Bucharest, Romania</sub> |
-| 172 | [Dan Cojocar](https://github.com/dancojocar) <sub>&#64;dancojocar</sub> | **123** | 134 | <sub>Cluj-Napoca</sub> |
+| 172 | [Dan Cojocar](https://github.com/dancojocar) <sub>&#64;dancojocar</sub> | **123** | 136 | <sub>Cluj-Napoca</sub> |
 | 173 | [Andrei Radulescu](https://github.com/andiradulescu) <sub>&#64;andiradulescu</sub> | **122** | 116 | <sub>Romania</sub> |
 | 174 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **122** | 87 | <sub>Cluj-Napoca, Romania</sub> |
 | 175 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **121** | 190 | <sub>Bucharest, Romania</sub> |
@@ -929,9 +929,9 @@
 | 287 | [Ionut Nechita](https://github.com/ionutnechita) <sub>&#64;ionutnechita</sub> | **81** | 16 | <sub>Galati, Romania</sub> |
 | 288 | [Flavius Matis](https://github.com/flaviusmatis) <sub>&#64;flaviusmatis</sub> | **81** | 7 | <sub>Cluj-Napoca, Romania</sub> |
 | 289 | [Mihnea-Octavian Manolache](https://github.com/mihneamanolache) <sub>&#64;mihneamanolache</sub> | **81** | 0 | <sub>Bucharest, RO</sub> |
-| 290 | [Timotei Dolean](https://github.com/timotei) <sub>&#64;timotei</sub> | **80** | 55 | <sub>Romania</sub> |
-| 291 | [Andrei Toma](https://github.com/andreitoma8) <sub>&#64;andreitoma8</sub> | **80** | 51 | <sub>Romania</sub> |
-| 292 | [Radu Ursache](https://github.com/rursache) <sub>&#64;rursache</sub> | **79** | 62 | <sub>Romania</sub> |
+| 290 | [Radu Ursache](https://github.com/rursache) <sub>&#64;rursache</sub> | **80** | 62 | <sub>Romania</sub> |
+| 291 | [Timotei Dolean](https://github.com/timotei) <sub>&#64;timotei</sub> | **80** | 55 | <sub>Romania</sub> |
+| 292 | [Andrei Toma](https://github.com/andreitoma8) <sub>&#64;andreitoma8</sub> | **80** | 51 | <sub>Romania</sub> |
 | 293 | [Mihai Olteanu](https://github.com/mihaiolteanu) <sub>&#64;mihaiolteanu</sub> | **79** | 25 | <sub>Cluj-Napoca / Romania</sub> |
 | 294 | [Florinel Chis](https://github.com/florinel-chis) <sub>&#64;florinel-chis</sub> | **78** | 86 | <sub>Bucharest, Romania</sub> |
 | 295 | [Motea Marius](https://github.com/mariusmotea) <sub>&#64;mariusmotea</sub> | **78** | 24 | <sub>Romania</sub> |

@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mustafacagri"><img src="https://avatars.githubusercontent.com/u/7488394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustafacagri"><b>Mustafa Çağrı Güven</b></a><br><sub>&#64;mustafacagri</sub></td>
-<td align="right"><b>14,792</b></td>
+<td align="right"><b>14,790</b></td>
 <td align="right">45</td>
 <td><sub>İstanbul / ✈️ 🌎</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/fatih"><img src="https://avatars.githubusercontent.com/u/438920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatih"><b>Fatih Arslan</b></a><br><sub>&#64;fatih</sub></td>
-<td align="right"><b>9,174</b></td>
+<td align="right"><b>9,176</b></td>
 <td align="right">66</td>
 <td><sub>Ankara, TR</sub></td>
 </tr>

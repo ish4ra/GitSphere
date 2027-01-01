@@ -1186,15 +1186,15 @@
 | 536 | [Daniel Tseng](https://github.com/kpman) <sub>&#64;kpman</sub> | **125** | 70 | <sub>Taiwan</sub> |
 | 537 | [Gao Dalie (高達烈)](https://github.com/GaoDalie) <sub>&#64;GaoDalie</sub> | **125** | 45 | <sub>taiwan</sub> |
 | 538 | [Tse-Ching Ho](https://github.com/tsechingho) <sub>&#64;tsechingho</sub> | **125** | 38 | <sub>Taipei, Taiwan</sub> |
-| 539 | [David Ko](https://github.com/innobead) <sub>&#64;innobead</sub> | **125** | 9 | <sub>Taiwan</sub> |
-| 540 | [Wang Pin Shih](https://github.com/wpsteak) <sub>&#64;wpsteak</sub> | **124** | 156 | <sub>Taipei, Taiwan</sub> |
-| 541 | [David Peng](https://github.com/DanSnow) <sub>&#64;DanSnow</sub> | **124** | 137 | <sub>Taiwan</sub> |
-| 542 | [ChenYuHsu](https://github.com/ChenYuHsu413) <sub>&#64;ChenYuHsu413</sub> | **124** | 34 | <sub>Taichung, Taiwan</sub> |
+| 539 | [ChenYuHsu](https://github.com/ChenYuHsu413) <sub>&#64;ChenYuHsu413</sub> | **125** | 34 | <sub>Taichung, Taiwan</sub> |
+| 540 | [David Ko](https://github.com/innobead) <sub>&#64;innobead</sub> | **125** | 9 | <sub>Taiwan</sub> |
+| 541 | [Wang Pin Shih](https://github.com/wpsteak) <sub>&#64;wpsteak</sub> | **124** | 156 | <sub>Taipei, Taiwan</sub> |
+| 542 | [David Peng](https://github.com/DanSnow) <sub>&#64;DanSnow</sub> | **124** | 137 | <sub>Taiwan</sub> |
 | 543 | [CSY54](https://github.com/CSY54) <sub>&#64;CSY54</sub> | **124** | 18 | <sub>Taiwan</sub> |
 | 544 | [劉育維 Simon Liu](https://github.com/LiuYuWei) <sub>&#64;LiuYuWei</sub> | **123** | 141 | <sub>Taiwan</sub> |
 | 545 | [JayChung](https://github.com/xJkit) <sub>&#64;xJkit</sub> | **123** | 129 | <sub>Taipei, Taiwan.</sub> |
 | 546 | [Amo Wu](https://github.com/amowu) <sub>&#64;amowu</sub> | **123** | 103 | <sub>Taipei, Taiwan</sub> |
-| 547 | [Migu Cheng](https://github.com/ianlkl11234s) <sub>&#64;ianlkl11234s</sub> | **123** | 38 | <sub>Taiwan</sub> |
+| 547 | [Migu Cheng](https://github.com/ianlkl11234s) <sub>&#64;ianlkl11234s</sub> | **123** | 35 | <sub>Taiwan</sub> |
 | 548 | [Bruno Antinomio](https://github.com/Mosoc) <sub>&#64;Mosoc</sub> | **122** | 202 | <sub>Taiwan</sub> |
 | 549 | [Clyde Huang (黃漢軒)](https://github.com/c1ydehhx) <sub>&#64;c1ydehhx</sub> | **122** | 91 | <sub>Taiwan, Hsinchu</sub> |
 | 550 | [Maojui](https://github.com/maojui) <sub>&#64;maojui</sub> | **122** | 15 | <sub>Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

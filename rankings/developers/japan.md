@@ -790,7 +790,7 @@
 | 156 | [Ryo Nakamura](https://github.com/r7kamura) <sub>&#64;r7kamura</sub> | **896** | 424 | <sub>Japan</sub> |
 | 157 | [Kia King](https://github.com/kiaking) <sub>&#64;kiaking</sub> | **892** | 26 | <sub>Kanagawa, Japan</sub> |
 | 158 | [Hlaing Tin Htun](https://github.com/HlaingTinHtun) <sub>&#64;HlaingTinHtun</sub> | **890** | 112 | <sub>Osaka</sub> |
-| 159 | [Masahiro Wakame](https://github.com/vvakame) <sub>&#64;vvakame</sub> | **888** | 204 | <sub>Tokyo, Japan</sub> |
+| 159 | [Masahiro Wakame](https://github.com/vvakame) <sub>&#64;vvakame</sub> | **889** | 204 | <sub>Tokyo, Japan</sub> |
 | 160 | [Francisco Presencia](https://github.com/franciscop) <sub>&#64;franciscop</sub> | **886** | 95 | <sub>Tokyo, Japan</sub> |
 | 161 | [Tatsuya Fujisaki](https://github.com/tatsuyafujisaki) <sub>&#64;tatsuyafujisaki</sub> | **876** | 54 | <sub>Japan</sub> |
 | 162 | [九条 春(Kujo Haru)](https://github.com/harukujo227) <sub>&#64;harukujo227</sub> | **876** | 33 | <sub>静岡, 日本</sub> |
@@ -859,7 +859,7 @@
 | 225 | [Chase Zhang](https://github.com/shanzi) <sub>&#64;shanzi</sub> | **726** | 51 | <sub>Tokyo, Japan</sub> |
 | 226 | [codeninja819.eth](https://github.com/codeninja819) <sub>&#64;codeninja819</sub> | **724** | 46 | <sub>Tokyo, Japan</sub> |
 | 227 | [Steve](https://github.com/hez2010) <sub>&#64;hez2010</sub> | **722** | 139 | <sub>Tokyo, Japan</sub> |
-| 228 | [Jun](https://github.com/junnplus) <sub>&#64;junnplus</sub> | **720** | 146 | <sub>Japan</sub> |
+| 228 | [Jun](https://github.com/junnplus) <sub>&#64;junnplus</sub> | **721** | 146 | <sub>Japan</sub> |
 | 229 | [Yuta Katayama](https://github.com/yutkat) <sub>&#64;yutkat</sub> | **720** | 134 | <sub>Tokyo, Japan</sub> |
 | 230 | [LeviDing](https://github.com/leviding) <sub>&#64;leviding</sub> | **719** | 2 | <sub>Tokyo, Japan</sub> |
 | 231 | [Suguru Inatomi](https://github.com/lacolaco) <sub>&#64;lacolaco</sub> | **718** | 223 | <sub>Tokyo, Japan</sub> |

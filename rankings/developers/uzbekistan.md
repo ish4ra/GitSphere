@@ -626,17 +626,17 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/uzbekdev1"><img src="https://avatars.githubusercontent.com/u/4530991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzbekdev1"><b>Elyor Latipov</b></a><br><sub>&#64;uzbekdev1</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">2,813</td>
-<td><sub>Uzbekistan,Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/Nasibali144"><img src="https://avatars.githubusercontent.com/u/72644180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nasibali144"><b>Nasibali</b></a><br><sub>&#64;Nasibali144</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">115</td>
 <td><sub>Uzbekistan Tashkent</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/uzbekdev1"><img src="https://avatars.githubusercontent.com/u/4530991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uzbekdev1"><b>Elyor Latipov</b></a><br><sub>&#64;uzbekdev1</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">2,813</td>
+<td><sub>Uzbekistan,Tashkent</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Tashkent | 314 | ████████ | #1 <a href="https://github.com/anvarnarz">&#64;anvarnarz</a> |
-| Uzbekistan Tashkent | 30 | ▊ | #88 <a href="https://github.com/Nasibali144">&#64;Nasibali144</a> |
+| Uzbekistan Tashkent | 30 | ▊ | #87 <a href="https://github.com/Nasibali144">&#64;Nasibali144</a> |
 | Fergana | 16 | ▍ | #86 <a href="https://github.com/mirjr">&#64;mirjr</a> |
 | Tashkent Uzbekistan | 13 | ▍ | #213 <a href="https://github.com/xam1dullo">&#64;xam1dullo</a> |
 | Andijan | 11 | ▎ | #83 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 18 followers.
-- **Location discovery:** term 23 of 147 in round 1.
+- **Location discovery:** term 25 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

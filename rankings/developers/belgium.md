@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/plexus"><img src="https://avatars.githubusercontent.com/u/32212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plexus"><b>Arne Brasseur</b></a><br><sub>&#64;plexus</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">372</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -980,17 +980,17 @@
 | 338 | [Steve Degosserie](https://github.com/stiiifff) <sub>&#64;stiiifff</sub> | **129** | 84 | <sub>Belgium</sub> |
 | 339 | [Konstantin](https://github.com/kkostov) <sub>&#64;kkostov</sub> | **128** | 68 | <sub>Belgium</sub> |
 | 340 | [Bruno Wernimont](https://github.com/brunow) <sub>&#64;brunow</sub> | **128** | 62 | <sub>Belgium</sub> |
-| 341 | [Sven Van Caekenberghe](https://github.com/svenvc) <sub>&#64;svenvc</sub> | **127** | 79 | <sub>Hasselt, Belgium</sub> |
-| 342 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **127** | 5 | <sub>Brussels</sub> |
+| 341 | [Remi De Coster](https://github.com/RemiFM) <sub>&#64;RemiFM</sub> | **128** | 5 | <sub>Brussels</sub> |
+| 342 | [Sven Van Caekenberghe](https://github.com/svenvc) <sub>&#64;svenvc</sub> | **127** | 79 | <sub>Hasselt, Belgium</sub> |
 | 343 | [John Slegers](https://github.com/jslegers) <sub>&#64;jslegers</sub> | **126** | 176 | <sub>Belgium</sub> |
 | 344 | [Frederik Carlier](https://github.com/qmfrederik) <sub>&#64;qmfrederik</sub> | **125** | 53 | <sub>Brussels, Belgium</sub> |
 | 345 | [Weihong Wang](https://github.com/podiumdesu) <sub>&#64;podiumdesu</sub> | **125** | 44 | <sub>Belgium</sub> |
-| 346 | [Jérome Eertmans](https://github.com/jeertmans) <sub>&#64;jeertmans</sub> | **124** | 125 | <sub>Belgium</sub> |
-| 347 | [Aryan](https://github.com/aryxenv) <sub>&#64;aryxenv</sub> | **124** | 61 | <sub>Antwerp, Belgium</sub> |
-| 348 | [Frederik Jacques](https://github.com/frederik-jacques) <sub>&#64;frederik-jacques</sub> | **124** | 53 | <sub>Brussels, Belgium</sub> |
-| 349 | [Robbe Derks](https://github.com/robbederks) <sub>&#64;robbederks</sub> | **124** | 34 | <sub>Belgium</sub> |
-| 350 | [Martin André](https://github.com/Martichou) <sub>&#64;Martichou</sub> | **124** | 30 | <sub>Belgium</sub> |
-| 351 | [Willy De Keyser](https://github.com/wdkeyser02) <sub>&#64;wdkeyser02</sub> | **123** | 139 | <sub>Belgium</sub> |
+| 346 | [Robbe Derks](https://github.com/robbederks) <sub>&#64;robbederks</sub> | **125** | 34 | <sub>Belgium</sub> |
+| 347 | [Jérome Eertmans](https://github.com/jeertmans) <sub>&#64;jeertmans</sub> | **124** | 125 | <sub>Belgium</sub> |
+| 348 | [Aryan](https://github.com/aryxenv) <sub>&#64;aryxenv</sub> | **124** | 61 | <sub>Antwerp, Belgium</sub> |
+| 349 | [Martin André](https://github.com/Martichou) <sub>&#64;Martichou</sub> | **124** | 30 | <sub>Belgium</sub> |
+| 350 | [Willy De Keyser](https://github.com/wdkeyser02) <sub>&#64;wdkeyser02</sub> | **123** | 139 | <sub>Belgium</sub> |
+| 351 | [Frederik Jacques](https://github.com/frederik-jacques) <sub>&#64;frederik-jacques</sub> | **123** | 53 | <sub>Brussels, Belgium</sub> |
 | 352 | [CodeDead](https://github.com/CodeDead) <sub>&#64;CodeDead</sub> | **123** | 33 | <sub>Belgium</sub> |
 | 353 | [Francis De Brabandere](https://github.com/francisdb) <sub>&#64;francisdb</sub> | **122** | 132 | <sub>Ghent, Belgium</sub> |
 | 354 | [Jos Polfliet](https://github.com/JosPolfliet) <sub>&#64;JosPolfliet</sub> | **122** | 21 | <sub>Antwerp, Belgium</sub> |

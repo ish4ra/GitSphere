@@ -1380,10 +1380,10 @@
 | 730 | [Kalle Persson](https://github.com/kallepersson) <sub>&#64;kallepersson</sub> | **130** | 0 | <sub>Stockholm</sub> |
 | 731 | [Steve Brazier](https://github.com/meadsteve) <sub>&#64;meadsteve</sub> | **129** | 147 | <sub>Stockholm</sub> |
 | 732 | [Erik Dalén](https://github.com/dalen) <sub>&#64;dalen</sub> | **129** | 105 | <sub>Stockholm</sub> |
-| 733 | [Oskar Segersvärd](https://github.com/Victorystick) <sub>&#64;Victorystick</sub> | **128** | 58 | <sub>Stockholm, Sweden</sub> |
-| 734 | [sodiboo](https://github.com/sodiboo) <sub>&#64;sodiboo</sub> | **128** | 53 | <sub>Sweden</sub> |
+| 733 | [sodiboo](https://github.com/sodiboo) <sub>&#64;sodiboo</sub> | **129** | 53 | <sub>Sweden</sub> |
+| 734 | [Oskar Segersvärd](https://github.com/Victorystick) <sub>&#64;Victorystick</sub> | **128** | 58 | <sub>Stockholm, Sweden</sub> |
 | 735 | [Pierre Ståhl](https://github.com/postlund) <sub>&#64;postlund</sub> | **128** | 46 | <sub>Sweden</sub> |
-| 736 | [Conny Gustafsson](https://github.com/cogu) <sub>&#64;cogu</sub> | **128** | 19 | <sub>Gothenburg, Sweden</sub> |
+| 736 | [Conny Gustafsson](https://github.com/cogu) <sub>&#64;cogu</sub> | **128** | 20 | <sub>Gothenburg, Sweden</sub> |
 | 737 | [Nizar Selander](https://github.com/nizos) <sub>&#64;nizos</sub> | **128** | 14 | <sub>Sweden</sub> |
 | 738 | [hamed](https://github.com/HamedMP) <sub>&#64;HamedMP</sub> | **127** | 226 | <sub>Stockholm</sub> |
 | 739 | [Fuyang Liu](https://github.com/liufuyang) <sub>&#64;liufuyang</sub> | **127** | 178 | <sub>Stockholm</sub> |
@@ -1407,7 +1407,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 751 | [Linus Walleij](https://github.com/linusw) <sub>&#64;linusw</sub> | **126** | 22 | <sub>Sweden</sub> |
-| 752 | [Edward Patel](https://github.com/epatel) <sub>&#64;epatel</sub> | **125** | 181 | <sub>Stockholm, Sweden</sub> |
+| 752 | [Edward Patel](https://github.com/epatel) <sub>&#64;epatel</sub> | **125** | 182 | <sub>Stockholm, Sweden</sub> |
 | 753 | [Francois Parquet](https://github.com/francoispqt) <sub>&#64;francoispqt</sub> | **125** | 49 | <sub>Stockholm</sub> |
 | 754 | [Grokzen](https://github.com/Grokzen) <sub>&#64;Grokzen</sub> | **125** | 49 | <sub>Sweden</sub> |
 | 755 | [Rahul Ranjan](https://github.com/fluffybeing) <sub>&#64;fluffybeing</sub> | **125** | 43 | <sub>Stockholm</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;513k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;515k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
 
 </div>
 
@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/lazarevtill"><img src="https://avatars.githubusercontent.com/u/15636892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarevtill"><b>Anatoly (Till) Lazarev</b></a><br><sub>&#64;lazarevtill · 29 followers</sub></td>
+<td align="right"><b>5,783</b></td>
+<td align="right">5,047</td>
+<td align="right">700</td>
+<td align="right">3</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/Antiokh"><img src="https://avatars.githubusercontent.com/u/4112893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antiokh"><b>Anton Nazarov</b></a><br><sub>&#64;Antiokh · 13 followers</sub></td>
 <td align="right"><b>5,677</b></td>
 <td align="right">4,540</td>
@@ -151,7 +160,7 @@
 <td align="right">160</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/gen2brain"><img src="https://avatars.githubusercontent.com/u/17418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gen2brain"><b>Milan Nikolic</b></a><br><sub>&#64;gen2brain · 438 followers</sub></td>
 <td align="right"><b>5,658</b></td>
 <td align="right">5,613</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/maratik123"><img src="https://avatars.githubusercontent.com/u/2657740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maratik123"><b>maratik123</b></a><br><sub>&#64;maratik123 · 6 followers</sub></td>
 <td align="right"><b>5,627</b></td>
 <td align="right">4,532</td>
@@ -169,7 +178,7 @@
 <td align="right">516</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/dvoyni"><img src="https://avatars.githubusercontent.com/u/694908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvoyni"><b>Sergey Dvoynikov</b></a><br><sub>&#64;dvoyni · 7 followers</sub></td>
 <td align="right"><b>5,485</b></td>
 <td align="right">3,450</td>
@@ -178,7 +187,7 @@
 <td align="right">1,894</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proffesor-for-testing"><b>Dragan Spiridonov</b></a><br><sub>&#64;proffesor-for-testing · 333 followers</sub></td>
 <td align="right"><b>5,097</b></td>
 <td align="right">3,326</td>
@@ -187,7 +196,7 @@
 <td align="right">670</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/andgineer"><img src="https://avatars.githubusercontent.com/u/1568089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andgineer"><b>Andrey Sorokin</b></a><br><sub>&#64;andgineer · 54 followers</sub></td>
 <td align="right"><b>4,909</b></td>
 <td align="right">4,774</td>
@@ -196,7 +205,7 @@
 <td align="right">113</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/itechmeat"><img src="https://avatars.githubusercontent.com/u/42838667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itechmeat"><b>Serg Eroshe</b></a><br><sub>&#64;itechmeat · 30 followers</sub></td>
 <td align="right"><b>4,462</b></td>
 <td align="right">3,374</td>
@@ -205,22 +214,13 @@
 <td align="right">141</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/T-Damer"><img src="https://avatars.githubusercontent.com/u/49658988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T-Damer"><b>Daniil Pankov</b></a><br><sub>&#64;T-Damer · 33 followers</sub></td>
 <td align="right"><b>4,295</b></td>
 <td align="right">4,058</td>
 <td align="right">153</td>
 <td align="right">0</td>
 <td align="right">57</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/lazarevtill"><img src="https://avatars.githubusercontent.com/u/15636892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarevtill"><b>Anatoly (Till) Lazarev</b></a><br><sub>&#64;lazarevtill · 29 followers</sub></td>
-<td align="right"><b>4,026</b></td>
-<td align="right">3,557</td>
-<td align="right">439</td>
-<td align="right">0</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -999,9 +999,9 @@
 | 163 | [Arkadii Shvartsman](https://github.com/dygy) <sub>&#64;dygy</sub> | **629** | 538 | 75 | 0 | 15 |
 | 164 | [Stas Karkavin](https://github.com/xdefrag) <sub>&#64;xdefrag</sub> | **626** | 539 | 79 | 1 | 1 |
 | 165 | [Evgenii Shershnev](https://github.com/joshuan) <sub>&#64;joshuan</sub> | **617** | 592 | 3 | 15 | 0 |
-| 166 | [Aleksandar Tomašević](https://github.com/atomashevic) <sub>&#64;atomashevic</sub> | **605** | 461 | 114 | 1 | 1 |
-| 167 | [Mihajlo Milojević](https://github.com/MihajloMilojevic) <sub>&#64;MihajloMilojevic</sub> | **605** | 356 | 76 | 75 | 83 |
-| 168 | [Vojislav77](https://github.com/Vojislav77) <sub>&#64;Vojislav77</sub> | **602** | 565 | 1 | 0 | 0 |
+| 166 | [Mihajlo Milojević](https://github.com/MihajloMilojevic) <sub>&#64;MihajloMilojevic</sub> | **605** | 356 | 76 | 75 | 83 |
+| 167 | [Vojislav77](https://github.com/Vojislav77) <sub>&#64;Vojislav77</sub> | **602** | 565 | 1 | 0 | 0 |
+| 168 | [Aleksandar Tomašević](https://github.com/atomashevic) <sub>&#64;atomashevic</sub> | **597** | 453 | 115 | 1 | 1 |
 | 169 | [Ajla](https://github.com/miraai) <sub>&#64;miraai</sub> | **588** | 445 | 93 | 42 | 8 |
 | 170 | [Luka Bradić](https://github.com/Bruda04) <sub>&#64;Bruda04</sub> | **587** | 551 | 22 | 7 | 0 |
 | 171 | [Boris Manojlovic](https://github.com/bmanojlovic) <sub>&#64;bmanojlovic</sub> | **587** | 521 | 45 | 0 | 7 |
@@ -1093,159 +1093,159 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 251 | [Viktor Babanov](https://github.com/viktorprogger) <sub>&#64;viktorprogger</sub> | **376** | 278 | 29 | 11 | 47 |
-| 252 | [Egor Kuzmin](https://github.com/keelfy) <sub>&#64;keelfy</sub> | **374** | 356 | 9 | 0 | 1 |
-| 253 | [Egor Rakitin](https://github.com/glocker) <sub>&#64;glocker</sub> | **373** | 340 | 28 | 0 | 0 |
-| 254 | [Ivan Kalinin](https://github.com/Rexagon) <sub>&#64;Rexagon</sub> | **373** | 263 | 19 | 71 | 7 |
-| 255 | [Petar Spasic](https://github.com/petar-spasic) <sub>&#64;petar-spasic</sub> | **371** | 265 | 0 | 0 | 94 |
-| 256 | [Aleksa Mitic](https://github.com/alexomon018) <sub>&#64;alexomon018</sub> | **370** | 224 | 141 | 2 | 0 |
-| 257 | [Mikhail Dunaev](https://github.com/STmihan) <sub>&#64;STmihan</sub> | **369** | 304 | 40 | 1 | 4 |
-| 258 | [Stefan Đokić](https://github.com/StefanTheCode) <sub>&#64;StefanTheCode</sub> | **368** | 323 | 8 | 0 | 15 |
-| 259 | [Igor «InoY» Zviagintsev](https://github.com/inoyakaigor) <sub>&#64;inoyakaigor</sub> | **367** | 342 | 7 | 0 | 10 |
-| 260 | [Mikhail Maksimov](https://github.com/davilkus-dev) <sub>&#64;davilkus-dev</sub> | **366** | 219 | 140 | 0 | 0 |
-| 261 | [Vukašin Vojinović](https://github.com/git-f0x) <sub>&#64;git-f0x</sub> | **363** | 205 | 132 | 9 | 2 |
-| 262 | [Lazar Bojanic](https://github.com/LazarBojanic) <sub>&#64;LazarBojanic</sub> | **360** | 354 | 0 | 0 | 0 |
-| 263 | [Nikola Ristić](https://github.com/rista404) <sub>&#64;rista404</sub> | **360** | 160 | 113 | 85 | 1 |
-| 264 | [Vitali Nikulenka](https://github.com/nikulenka) <sub>&#64;nikulenka</sub> | **359** | 326 | 1 | 0 | 0 |
-| 265 | [Petar Obradovic](https://github.com/Pikqi) <sub>&#64;Pikqi</sub> | **357** | 345 | 1 | 0 | 1 |
-| 266 | [Stefan Martinov](https://github.com/smartinov) <sub>&#64;smartinov</sub> | **356** | 275 | 70 | 1 | 3 |
-| 267 | [Jovan Cvijanović](https://github.com/AStroCvijo) <sub>&#64;AStroCvijo</sub> | **356** | 210 | 31 | 72 | 32 |
-| 268 | [Emin Kocan](https://github.com/kcne) <sub>&#64;kcne</sub> | **356** | 201 | 86 | 0 | 65 |
-| 269 | [Filip Rastovic](https://github.com/FilipRastovic) <sub>&#64;FilipRastovic</sub> | **355** | 347 | 0 | 0 | 0 |
-| 270 | [Kirill Poletaev](https://github.com/Keroosha) <sub>&#64;Keroosha</sub> | **353** | 297 | 36 | 1 | 4 |
-| 271 | [Paul](https://github.com/paullukic) <sub>&#64;paullukic</sub> | **353** | 253 | 68 | 0 | 26 |
-| 272 | [Arthur Ginzburg](https://github.com/artginzburg) <sub>&#64;artginzburg</sub> | **352** | 312 | 18 | 0 | 6 |
-| 273 | [Stefan Nožinić](https://github.com/fantastic001) <sub>&#64;fantastic001</sub> | **351** | 346 | 2 | 0 | 0 |
-| 274 | [Mihajlo Stoiljković](https://github.com/MIhajloS07) <sub>&#64;MIhajloS07</sub> | **348** | 316 | 0 | 0 | 0 |
-| 275 | [Marko Jovanović](https://github.com/remaxsrb) <sub>&#64;remaxsrb</sub> | **347** | 312 | 34 | 0 | 0 |
-| 276 | [Sergey Pechenko](https://github.com/tnt4brain) <sub>&#64;tnt4brain</sub> | **340** | 295 | 32 | 2 | 7 |
-| 277 | [Dusko](https://github.com/deskomor) <sub>&#64;deskomor</sub> | **335** | 321 | 0 | 0 | 1 |
-| 278 | [Pavle Goloskoković](https://github.com/pavle-goloskokovic) <sub>&#64;pavle-goloskokovic</sub> | **333** | 321 | 3 | 0 | 0 |
-| 279 | [Dušan Stoiljkovic](https://github.com/DusanStoiljkovic) <sub>&#64;DusanStoiljkovic</sub> | **333** | 303 | 8 | 0 | 0 |
-| 280 | [Uroš Aksentijević](https://github.com/theaksaa) <sub>&#64;theaksaa</sub> | **329** | 312 | 0 | 0 | 0 |
-| 281 | [Sandorex](https://github.com/sandorex) <sub>&#64;sandorex</sub> | **329** | 308 | 2 | 0 | 4 |
-| 282 | [Ivan Katkov](https://github.com/Pseudolukian) <sub>&#64;Pseudolukian</sub> | **328** | 266 | 44 | 1 | 10 |
-| 283 | [Dejan Žegarac](https://github.com/OpenSource03) <sub>&#64;OpenSource03</sub> | **325** | 278 | 26 | 3 | 6 |
-| 284 | [Vladimir Petrzhikovskii](https://github.com/0xdeafbeef) <sub>&#64;0xdeafbeef</sub> | **325** | 148 | 69 | 54 | 22 |
-| 285 | [Dr Milan Milanović](https://github.com/milanm) <sub>&#64;milanm</sub> | **324** | 290 | 11 | 3 | 3 |
-| 286 | [Vladimir Aleksic](https://github.com/vladavoX) <sub>&#64;vladavoX</sub> | **324** | 178 | 101 | 23 | 14 |
-| 287 | [Vasily Belolapotkov](https://github.com/vbelolapotkov) <sub>&#64;vbelolapotkov</sub> | **321** | 136 | 121 | 62 | 1 |
-| 288 | [Radoš Milićev](https://github.com/rammba) <sub>&#64;rammba</sub> | **320** | 129 | 84 | 80 | 5 |
-| 289 | [Dušan Mitrović](https://github.com/dusnm) <sub>&#64;dusnm</sub> | **319** | 308 | 2 | 0 | 0 |
-| 290 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **318** | 88 | 35 | 175 | 3 |
-| 291 | [insxa](https://github.com/insxa) <sub>&#64;insxa</sub> | **317** | 17 | 1 | 0 | 272 |
-| 292 | [Jaksa Malisic](https://github.com/jaksm) <sub>&#64;jaksm</sub> | **315** | 298 | 2 | 0 | 1 |
-| 293 | [Richard](https://github.com/Ricsi1231) <sub>&#64;Ricsi1231</sub> | **311** | 257 | 28 | 0 | 12 |
-| 294 | [Ognjen Jevremović](https://github.com/ognjenjevremovic) <sub>&#64;ognjenjevremovic</sub> | **303** | 301 | 0 | 0 | 0 |
-| 295 | [Nenad Palinkasevic](https://github.com/yippee-ki-yay) <sub>&#64;yippee-ki-yay</sub> | **302** | 294 | 3 | 0 | 0 |
-| 296 | [Alexey](https://github.com/alekseikogan) <sub>&#64;alekseikogan</sub> | **301** | 294 | 0 | 0 | 0 |
-| 297 | [Digital Cube Belgrade](https://github.com/digital-cube) <sub>&#64;digital-cube</sub> | **301** | 207 | 84 | 0 | 0 |
-| 298 | [Dimitrije Svilenković](https://github.com/Svilenkovic) <sub>&#64;Svilenkovic</sub> | **299** | 295 | 0 | 0 | 0 |
-| 299 | [Bojan Delić](https://github.com/delicb) <sub>&#64;delicb</sub> | **298** | 273 | 19 | 1 | 2 |
-| 300 | [Andrey Samsonov](https://github.com/kryzhovnik) <sub>&#64;kryzhovnik</sub> | **297** | 247 | 23 | 0 | 7 |
-| 301 | [Luka Sotra](https://github.com/sholle7) <sub>&#64;sholle7</sub> | **295** | 293 | 2 | 0 | 0 |
-| 302 | [Max Poletaev](https://github.com/maxpoletaev) <sub>&#64;maxpoletaev</sub> | **292** | 281 | 4 | 0 | 1 |
-| 303 | [Sukhorosov Aleksey](https://github.com/alexdrydew) <sub>&#64;alexdrydew</sub> | **292** | 235 | 51 | 1 | 0 |
-| 304 | [Alakov Ilia](https://github.com/ialakey) <sub>&#64;ialakey</sub> | **289** | 250 | 23 | 0 | 0 |
-| 305 | [Talko Denis](https://github.com/TalkoDenis) <sub>&#64;TalkoDenis</sub> | **287** | 271 | 0 | 0 | 0 |
-| 306 | [Doğu Abaris](https://github.com/doguabaris) <sub>&#64;doguabaris</sub> | **287** | 256 | 12 | 1 | 6 |
-| 307 | [Arsen Đurđev](https://github.com/Krupanjac) <sub>&#64;Krupanjac</sub> | **286** | 266 | 5 | 1 | 4 |
-| 308 | [Dejan Milicic](https://github.com/DejanMilicic) <sub>&#64;DejanMilicic</sub> | **285** | 5 | 9 | 258 | 5 |
-| 309 | [Bokan96](https://github.com/Bokan96) <sub>&#64;Bokan96</sub> | **280** | 268 | 0 | 1 | 0 |
-| 310 | [Vahid E](https://github.com/fvaha) <sub>&#64;fvaha</sub> | **277** | 245 | 7 | 0 | 3 |
-| 311 | [Stefan](https://github.com/mladicstefan) <sub>&#64;mladicstefan</sub> | **277** | 232 | 25 | 0 | 2 |
-| 312 | [Milijan Mosić](https://github.com/milijan-mosic) <sub>&#64;milijan-mosic</sub> | **274** | 271 | 0 | 0 | 0 |
-| 313 | [Arseniy](https://github.com/LeeNDyy) <sub>&#64;LeeNDyy</sub> | **274** | 257 | 6 | 0 | 0 |
-| 314 | [Петронић Часлав](https://github.com/ChuckySRB) <sub>&#64;ChuckySRB</sub> | **274** | 233 | 5 | 7 | 15 |
-| 315 | [Filip Bekić](https://github.com/filipbekic01) <sub>&#64;filipbekic01</sub> | **274** | 229 | 35 | 1 | 1 |
-| 316 | [Danila](https://github.com/DanilaTravkov) <sub>&#64;DanilaTravkov</sub> | **272** | 220 | 40 | 0 | 1 |
-| 317 | [Andor Salamon](https://github.com/Andor123) <sub>&#64;Andor123</sub> | **271** | 269 | 0 | 0 | 0 |
-| 318 | [Luka Petrović](https://github.com/Qwerasdzxc) <sub>&#64;Qwerasdzxc</sub> | **270** | 269 | 0 | 0 | 1 |
-| 319 | [Nikola Tasić](https://github.com/7aske) <sub>&#64;7aske</sub> | **269** | 255 | 1 | 1 | 1 |
-| 320 | [Nemanja Avramović](https://github.com/avramovic) <sub>&#64;avramovic</sub> | **267** | 261 | 1 | 0 | 2 |
-| 321 | [Nikola Kušlaković](https://github.com/nkusla) <sub>&#64;nkusla</sub> | **266** | 259 | 0 | 0 | 0 |
-| 322 | [DeniKucevic](https://github.com/DeniKucevic) <sub>&#64;DeniKucevic</sub> | **266** | 254 | 4 | 0 | 1 |
-| 323 | [Dragan Pilipovic](https://github.com/dragan2234) <sub>&#64;dragan2234</sub> | **266** | 230 | 26 | 0 | 1 |
-| 324 | [Luka Jeremic](https://github.com/theShus) <sub>&#64;theShus</sub> | **266** | 206 | 56 | 0 | 0 |
-| 325 | [Pavle Milanov](https://github.com/pavlee-m) <sub>&#64;pavlee-m</sub> | **264** | 255 | 0 | 0 | 0 |
-| 326 | [Andrey Osipov](https://github.com/haku4130) <sub>&#64;haku4130</sub> | **262** | 245 | 7 | 0 | 1 |
-| 327 | [Nemanja Karaklajic](https://github.com/letStayFoolish) <sub>&#64;letStayFoolish</sub> | **262** | 196 | 59 | 0 | 0 |
-| 328 | [Nikita Iudenkov](https://github.com/nyudenkov) <sub>&#64;nyudenkov</sub> | **260** | 222 | 22 | 1 | 12 |
-| 329 | [Dmitrii Shashkov](https://github.com/seltee) <sub>&#64;seltee</sub> | **256** | 248 | 0 | 0 | 1 |
-| 330 | [NenadGvozdenac](https://github.com/NenadGvozdenac) <sub>&#64;NenadGvozdenac</sub> | **255** | 237 | 12 | 0 | 0 |
-| 331 | [Aleksandr Aksentev](https://github.com/sanasol) <sub>&#64;sanasol</sub> | **253** | 210 | 19 | 1 | 4 |
-| 332 | [Vanja Komadinovic](https://github.com/vanjakom) <sub>&#64;vanjakom</sub> | **252** | 244 | 0 | 0 | 0 |
-| 333 | [Предраг Николић](https://github.com/predragnikolic) <sub>&#64;predragnikolic</sub> | **252** | 70 | 22 | 142 | 10 |
-| 334 | [Sergey Aksenov](https://github.com/SergeAx) <sub>&#64;SergeAx</sub> | **249** | 195 | 20 | 0 | 16 |
-| 335 | [Amer](https://github.com/Amertos) <sub>&#64;Amertos</sub> | **248** | 200 | 8 | 0 | 0 |
-| 336 | [Pavlovic Bojan](https://github.com/pavlovic-bojan) <sub>&#64;pavlovic-bojan</sub> | **247** | 236 | 1 | 0 | 0 |
-| 337 | [Vlad Borovtsov](https://github.com/vladborovtsov) <sub>&#64;vladborovtsov</sub> | **247** | 214 | 16 | 0 | 10 |
-| 338 | [Dragan Okanovic](https://github.com/abstractalgo) <sub>&#64;abstractalgo</sub> | **247** | 210 | 11 | 1 | 8 |
-| 339 | [Vladimir](https://github.com/shabanovve) <sub>&#64;shabanovve</sub> | **246** | 244 | 0 | 0 | 1 |
-| 340 | [Yaroslav](https://github.com/ypklementev) <sub>&#64;ypklementev</sub> | **246** | 211 | 11 | 1 | 0 |
-| 341 | [Evgenii Guzhikhin](https://github.com/gpont) <sub>&#64;gpont</sub> | **245** | 235 | 3 | 3 | 1 |
-| 342 | [Stefan Kupresak](https://github.com/dev-cyprium) <sub>&#64;dev-cyprium</sub> | **245** | 223 | 10 | 0 | 5 |
-| 343 | [Alexander Sapozhnikov](https://github.com/shoorick) <sub>&#64;shoorick</sub> | **244** | 229 | 1 | 0 | 8 |
-| 344 | [NenadBanjeglav](https://github.com/NenadBanjeglav) <sub>&#64;NenadBanjeglav</sub> | **241** | 228 | 3 | 1 | 0 |
-| 345 | [Melnikov Sergei](https://github.com/peplxx) <sub>&#64;peplxx</sub> | **240** | 141 | 78 | 6 | 1 |
-| 346 | [Milan Petrović](https://github.com/milllan) <sub>&#64;milllan</sub> | **239** | 48 | 162 | 0 | 24 |
-| 347 | [Dimitrije Jovanovic](https://github.com/narandza) <sub>&#64;narandza</sub> | **238** | 235 | 0 | 0 | 0 |
-| 348 | [Richard Cooper](https://github.com/quenbyako) <sub>&#64;quenbyako</sub> | **237** | 190 | 43 | 2 | 0 |
-| 349 | [Jovan Davidovic](https://github.com/xepoctpat) <sub>&#64;xepoctpat</sub> | **236** | 177 | 12 | 13 | 2 |
-| 350 | [Matija Dodović](https://github.com/mdodovic) <sub>&#64;mdodovic</sub> | **234** | 233 | 0 | 0 | 0 |
-| 351 | [Mateja Stankovic](https://github.com/matejadb) <sub>&#64;matejadb</sub> | **234** | 197 | 22 | 2 | 0 |
-| 352 | [boda](https://github.com/bodasooqa) <sub>&#64;bodasooqa</sub> | **233** | 162 | 58 | 0 | 4 |
-| 353 | [Bojan Zivanovic](https://github.com/bojanz) <sub>&#64;bojanz</sub> | **230** | 177 | 19 | 19 | 11 |
-| 354 | [Miloš Rašić](https://github.com/MilosRasic) <sub>&#64;MilosRasic</sub> | **227** | 215 | 0 | 0 | 11 |
-| 355 | [ijustseen](https://github.com/ijustseen) <sub>&#64;ijustseen</sub> | **227** | 205 | 6 | 1 | 0 |
-| 356 | [valentinka](https://github.com/ValentinStars) <sub>&#64;ValentinStars</sub> | **227** | 194 | 1 | 0 | 0 |
-| 357 | [Marko Mladenovic](https://github.com/bbugdigger) <sub>&#64;bbugdigger</sub> | **227** | 185 | 18 | 0 | 0 |
-| 358 | [Alexey Borsky](https://github.com/volotat) <sub>&#64;volotat</sub> | **221** | 215 | 0 | 0 | 0 |
-| 359 | [Milan](https://github.com/milanzivanov) <sub>&#64;milanzivanov</sub> | **217** | 194 | 14 | 0 | 0 |
-| 360 | [Nebojsa1005](https://github.com/Nebojsa1005) <sub>&#64;Nebojsa1005</sub> | **217** | 169 | 46 | 0 | 0 |
-| 361 | [Teodor Stevanovic](https://github.com/TeodorStevanovic) <sub>&#64;TeodorStevanovic</sub> | **216** | 209 | 0 | 0 | 0 |
-| 362 | [Aleksandar Skrbic](https://github.com/aleksandarskrbic) <sub>&#64;aleksandarskrbic</sub> | **216** | 184 | 24 | 0 | 4 |
-| 363 | [Anita](https://github.com/anita-tpj) <sub>&#64;anita-tpj</sub> | **214** | 150 | 64 | 0 | 0 |
-| 364 | [Eugene Chekan](https://github.com/hom3chuk) <sub>&#64;hom3chuk</sub> | **213** | 200 | 3 | 0 | 2 |
-| 365 | [Željko Popov](https://github.com/neurozeljko) <sub>&#64;neurozeljko</sub> | **213** | 176 | 0 | 0 | 0 |
-| 366 | [Aleksei Pavlov](https://github.com/Alexey-Pavlov) <sub>&#64;Alexey-Pavlov</sub> | **213** | 24 | 23 | 165 | 0 |
-| 367 | [Slobodan Obradovic](https://github.com/obradovicsl) <sub>&#64;obradovicsl</sub> | **210** | 196 | 5 | 0 | 0 |
-| 368 | [Руслан Корнев](https://github.com/woto) <sub>&#64;woto</sub> | **209** | 205 | 0 | 0 | 0 |
-| 369 | [.com](https://github.com/Reyzdor) <sub>&#64;Reyzdor</sub> | **209** | 195 | 0 | 0 | 0 |
-| 370 | [Alexey Demidov](https://github.com/AlexeyDemidov) <sub>&#64;AlexeyDemidov</sub> | **208** | 205 | 0 | 0 | 2 |
-| 371 | [Andrija Stefanović](https://github.com/Shikicaaa) <sub>&#64;Shikicaaa</sub> | **208** | 155 | 14 | 0 | 26 |
-| 372 | [Aleksandr Uvarov](https://github.com/Applemoon) <sub>&#64;Applemoon</sub> | **206** | 200 | 0 | 0 | 1 |
-| 373 | [Vuk](https://github.com/wolfvxerxz) <sub>&#64;wolfvxerxz</sub> | **206** | 200 | 0 | 0 | 0 |
-| 374 | [Petar Skrbic](https://github.com/NoToolsNoCraft) <sub>&#64;NoToolsNoCraft</sub> | **206** | 189 | 0 | 0 | 0 |
-| 375 | [Vladimir Filipovic](https://github.com/vladofilipovic) <sub>&#64;vladofilipovic</sub> | **205** | 195 | 1 | 2 | 0 |
-| 376 | [Dejan](https://github.com/Dejan85) <sub>&#64;Dejan85</sub> | **203** | 198 | 0 | 0 | 0 |
-| 377 | [Branislav Đumić](https://github.com/lordofdestiny) <sub>&#64;lordofdestiny</sub> | **203** | 148 | 15 | 3 | 32 |
-| 378 | [danslapman](https://github.com/danslapman) <sub>&#64;danslapman</sub> | **202** | 176 | 18 | 0 | 2 |
-| 379 | [Goran Gajic](https://github.com/gorangajic) <sub>&#64;gorangajic</sub> | **202** | 80 | 47 | 73 | 0 |
-| 380 | [Vladimir Aseev](https://github.com/MillerRabin) <sub>&#64;MillerRabin</sub> | **201** | 195 | 1 | 0 | 0 |
-| 381 | [melonges](https://github.com/melonges) <sub>&#64;melonges</sub> | **200** | 177 | 9 | 2 | 2 |
-| 382 | [Jelena Kocic](https://github.com/kocicjelena) <sub>&#64;kocicjelena</sub> | **200** | 165 | 2 | 0 | 0 |
-| 383 | [Milos Subotic](https://github.com/MilosSubotic) <sub>&#64;MilosSubotic</sub> | **199** | 191 | 0 | 0 | 0 |
-| 384 | [Felix Haffk](https://github.com/thehaffk) <sub>&#64;thehaffk</sub> | **199** | 162 | 22 | 8 | 2 |
-| 385 | [Jovan Ljusic](https://github.com/JovanOps) <sub>&#64;JovanOps</sub> | **197** | 177 | 2 | 0 | 0 |
-| 386 | [Ali Alekperov](https://github.com/rhazarian) <sub>&#64;rhazarian</sub> | **195** | 195 | 0 | 0 | 0 |
-| 387 | [Konstantin Morozov](https://github.com/k-morozov) <sub>&#64;k-morozov</sub> | **194** | 59 | 59 | 59 | 5 |
-| 388 | [Sergej Sakac](https://github.com/Szegoo) <sub>&#64;Szegoo</sub> | **194** | 47 | 55 | 89 | 1 |
-| 389 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **193** | 116 | 62 | 2 | 8 |
-| 390 | [Artem Musalitin](https://github.com/MrRTi) <sub>&#64;MrRTi</sub> | **192** | 192 | 0 | 0 | 0 |
-| 391 | [Lazar Stojanović](https://github.com/Coolbylaki) <sub>&#64;Coolbylaki</sub> | **192** | 182 | 0 | 0 | 0 |
-| 392 | [Radovan Radivojevic](https://github.com/rasa79) <sub>&#64;rasa79</sub> | **192** | 160 | 0 | 0 | 0 |
-| 393 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **192** | 78 | 104 | 0 | 4 |
-| 394 | [Nemanja](https://github.com/slepimis120) <sub>&#64;slepimis120</sub> | **189** | 105 | 47 | 33 | 0 |
-| 395 | [Mihajlo Sasic](https://github.com/kibshh) <sub>&#64;kibshh</sub> | **188** | 181 | 0 | 0 | 0 |
-| 396 | [Bojan Jagetic](https://github.com/basskibo) <sub>&#64;basskibo</sub> | **188** | 160 | 13 | 0 | 0 |
-| 397 | [Dusko Vokic](https://github.com/D-vokic) <sub>&#64;D-vokic</sub> | **187** | 185 | 0 | 0 | 0 |
-| 398 | [Ivan Reshetnikov](https://github.com/resivalex) <sub>&#64;resivalex</sub> | **186** | 181 | 0 | 0 | 0 |
-| 399 | [Edin Mavric](https://github.com/edinmavric) <sub>&#64;edinmavric</sub> | **186** | 174 | 0 | 0 | 0 |
-| 400 | [Vladimir Lazić](https://github.com/vlazic) <sub>&#64;vlazic</sub> | **186** | 164 | 8 | 0 | 4 |
-| 401 | [Aleksa Siriški](https://github.com/aleksasiriski) <sub>&#64;aleksasiriski</sub> | **185** | 173 | 2 | 2 | 4 |
-| 402 | [Ivan Pešić](https://github.com/IvanIvPe) <sub>&#64;IvanIvPe</sub> | **184** | 155 | 23 | 0 | 0 |
-| 403 | [Vladimir Nikolic](https://github.com/vladimirnikolic1) <sub>&#64;vladimirnikolic1</sub> | **182** | 170 | 0 | 0 | 4 |
-| 404 | [Ivan Dugalic](https://github.com/idugalic) <sub>&#64;idugalic</sub> | **181** | 179 | 2 | 0 | 0 |
+| 252 | [Matija Dodović](https://github.com/mdodovic) <sub>&#64;mdodovic</sub> | **375** | 373 | 1 | 0 | 0 |
+| 253 | [Egor Kuzmin](https://github.com/keelfy) <sub>&#64;keelfy</sub> | **374** | 356 | 9 | 0 | 1 |
+| 254 | [Egor Rakitin](https://github.com/glocker) <sub>&#64;glocker</sub> | **373** | 340 | 28 | 0 | 0 |
+| 255 | [Ivan Kalinin](https://github.com/Rexagon) <sub>&#64;Rexagon</sub> | **373** | 263 | 19 | 71 | 7 |
+| 256 | [Petar Spasic](https://github.com/petar-spasic) <sub>&#64;petar-spasic</sub> | **371** | 265 | 0 | 0 | 94 |
+| 257 | [Aleksa Mitic](https://github.com/alexomon018) <sub>&#64;alexomon018</sub> | **370** | 224 | 141 | 2 | 0 |
+| 258 | [Mikhail Dunaev](https://github.com/STmihan) <sub>&#64;STmihan</sub> | **369** | 304 | 40 | 1 | 4 |
+| 259 | [Stefan Đokić](https://github.com/StefanTheCode) <sub>&#64;StefanTheCode</sub> | **368** | 323 | 8 | 0 | 15 |
+| 260 | [Igor «InoY» Zviagintsev](https://github.com/inoyakaigor) <sub>&#64;inoyakaigor</sub> | **367** | 342 | 7 | 0 | 10 |
+| 261 | [Mikhail Maksimov](https://github.com/davilkus-dev) <sub>&#64;davilkus-dev</sub> | **366** | 219 | 140 | 0 | 0 |
+| 262 | [Vukašin Vojinović](https://github.com/git-f0x) <sub>&#64;git-f0x</sub> | **363** | 205 | 132 | 9 | 2 |
+| 263 | [Lazar Bojanic](https://github.com/LazarBojanic) <sub>&#64;LazarBojanic</sub> | **360** | 354 | 0 | 0 | 0 |
+| 264 | [Nikola Ristić](https://github.com/rista404) <sub>&#64;rista404</sub> | **360** | 160 | 113 | 85 | 1 |
+| 265 | [Vitali Nikulenka](https://github.com/nikulenka) <sub>&#64;nikulenka</sub> | **359** | 326 | 1 | 0 | 0 |
+| 266 | [Petar Obradovic](https://github.com/Pikqi) <sub>&#64;Pikqi</sub> | **357** | 345 | 1 | 0 | 1 |
+| 267 | [Stefan Martinov](https://github.com/smartinov) <sub>&#64;smartinov</sub> | **356** | 275 | 70 | 1 | 3 |
+| 268 | [Jovan Cvijanović](https://github.com/AStroCvijo) <sub>&#64;AStroCvijo</sub> | **356** | 210 | 31 | 72 | 32 |
+| 269 | [Emin Kocan](https://github.com/kcne) <sub>&#64;kcne</sub> | **356** | 201 | 86 | 0 | 65 |
+| 270 | [Filip Rastovic](https://github.com/FilipRastovic) <sub>&#64;FilipRastovic</sub> | **355** | 347 | 0 | 0 | 0 |
+| 271 | [Kirill Poletaev](https://github.com/Keroosha) <sub>&#64;Keroosha</sub> | **353** | 297 | 36 | 1 | 4 |
+| 272 | [Paul](https://github.com/paullukic) <sub>&#64;paullukic</sub> | **353** | 253 | 68 | 0 | 26 |
+| 273 | [Arthur Ginzburg](https://github.com/artginzburg) <sub>&#64;artginzburg</sub> | **352** | 312 | 18 | 0 | 6 |
+| 274 | [Stefan Nožinić](https://github.com/fantastic001) <sub>&#64;fantastic001</sub> | **351** | 346 | 2 | 0 | 0 |
+| 275 | [Mihajlo Stoiljković](https://github.com/MIhajloS07) <sub>&#64;MIhajloS07</sub> | **348** | 316 | 0 | 0 | 0 |
+| 276 | [Marko Jovanović](https://github.com/remaxsrb) <sub>&#64;remaxsrb</sub> | **347** | 312 | 34 | 0 | 0 |
+| 277 | [Sergey Pechenko](https://github.com/tnt4brain) <sub>&#64;tnt4brain</sub> | **340** | 295 | 32 | 2 | 7 |
+| 278 | [Dusko](https://github.com/deskomor) <sub>&#64;deskomor</sub> | **335** | 321 | 0 | 0 | 1 |
+| 279 | [Pavle Goloskoković](https://github.com/pavle-goloskokovic) <sub>&#64;pavle-goloskokovic</sub> | **333** | 321 | 3 | 0 | 0 |
+| 280 | [Dušan Stoiljkovic](https://github.com/DusanStoiljkovic) <sub>&#64;DusanStoiljkovic</sub> | **333** | 303 | 8 | 0 | 0 |
+| 281 | [Uroš Aksentijević](https://github.com/theaksaa) <sub>&#64;theaksaa</sub> | **329** | 312 | 0 | 0 | 0 |
+| 282 | [Sandorex](https://github.com/sandorex) <sub>&#64;sandorex</sub> | **329** | 308 | 2 | 0 | 4 |
+| 283 | [Ivan Katkov](https://github.com/Pseudolukian) <sub>&#64;Pseudolukian</sub> | **328** | 266 | 44 | 1 | 10 |
+| 284 | [Dejan Žegarac](https://github.com/OpenSource03) <sub>&#64;OpenSource03</sub> | **325** | 278 | 26 | 3 | 6 |
+| 285 | [Vladimir Petrzhikovskii](https://github.com/0xdeafbeef) <sub>&#64;0xdeafbeef</sub> | **325** | 148 | 69 | 54 | 22 |
+| 286 | [Dr Milan Milanović](https://github.com/milanm) <sub>&#64;milanm</sub> | **324** | 290 | 11 | 3 | 3 |
+| 287 | [Vladimir Aleksic](https://github.com/vladavoX) <sub>&#64;vladavoX</sub> | **324** | 178 | 101 | 23 | 14 |
+| 288 | [Vasily Belolapotkov](https://github.com/vbelolapotkov) <sub>&#64;vbelolapotkov</sub> | **321** | 136 | 121 | 62 | 1 |
+| 289 | [Radoš Milićev](https://github.com/rammba) <sub>&#64;rammba</sub> | **320** | 129 | 84 | 80 | 5 |
+| 290 | [Dušan Mitrović](https://github.com/dusnm) <sub>&#64;dusnm</sub> | **319** | 308 | 2 | 0 | 0 |
+| 291 | [Kivooeo](https://github.com/Kivooeo) <sub>&#64;Kivooeo</sub> | **318** | 88 | 35 | 175 | 3 |
+| 292 | [insxa](https://github.com/insxa) <sub>&#64;insxa</sub> | **317** | 17 | 1 | 0 | 272 |
+| 293 | [Jaksa Malisic](https://github.com/jaksm) <sub>&#64;jaksm</sub> | **315** | 298 | 2 | 0 | 1 |
+| 294 | [Richard](https://github.com/Ricsi1231) <sub>&#64;Ricsi1231</sub> | **311** | 257 | 28 | 0 | 12 |
+| 295 | [Ognjen Jevremović](https://github.com/ognjenjevremovic) <sub>&#64;ognjenjevremovic</sub> | **303** | 301 | 0 | 0 | 0 |
+| 296 | [Nenad Palinkasevic](https://github.com/yippee-ki-yay) <sub>&#64;yippee-ki-yay</sub> | **302** | 294 | 3 | 0 | 0 |
+| 297 | [Alexey](https://github.com/alekseikogan) <sub>&#64;alekseikogan</sub> | **301** | 294 | 0 | 0 | 0 |
+| 298 | [Digital Cube Belgrade](https://github.com/digital-cube) <sub>&#64;digital-cube</sub> | **301** | 207 | 84 | 0 | 0 |
+| 299 | [Dimitrije Svilenković](https://github.com/Svilenkovic) <sub>&#64;Svilenkovic</sub> | **299** | 295 | 0 | 0 | 0 |
+| 300 | [Bojan Delić](https://github.com/delicb) <sub>&#64;delicb</sub> | **298** | 273 | 19 | 1 | 2 |
+| 301 | [Andrey Samsonov](https://github.com/kryzhovnik) <sub>&#64;kryzhovnik</sub> | **297** | 247 | 23 | 0 | 7 |
+| 302 | [Luka Sotra](https://github.com/sholle7) <sub>&#64;sholle7</sub> | **295** | 293 | 2 | 0 | 0 |
+| 303 | [Max Poletaev](https://github.com/maxpoletaev) <sub>&#64;maxpoletaev</sub> | **292** | 281 | 4 | 0 | 1 |
+| 304 | [Sukhorosov Aleksey](https://github.com/alexdrydew) <sub>&#64;alexdrydew</sub> | **292** | 235 | 51 | 1 | 0 |
+| 305 | [Alakov Ilia](https://github.com/ialakey) <sub>&#64;ialakey</sub> | **289** | 250 | 23 | 0 | 0 |
+| 306 | [Talko Denis](https://github.com/TalkoDenis) <sub>&#64;TalkoDenis</sub> | **287** | 271 | 0 | 0 | 0 |
+| 307 | [Doğu Abaris](https://github.com/doguabaris) <sub>&#64;doguabaris</sub> | **287** | 256 | 12 | 1 | 6 |
+| 308 | [Arsen Đurđev](https://github.com/Krupanjac) <sub>&#64;Krupanjac</sub> | **286** | 266 | 5 | 1 | 4 |
+| 309 | [Dejan Milicic](https://github.com/DejanMilicic) <sub>&#64;DejanMilicic</sub> | **285** | 5 | 9 | 258 | 5 |
+| 310 | [Bokan96](https://github.com/Bokan96) <sub>&#64;Bokan96</sub> | **280** | 268 | 0 | 1 | 0 |
+| 311 | [Vahid E](https://github.com/fvaha) <sub>&#64;fvaha</sub> | **277** | 245 | 7 | 0 | 3 |
+| 312 | [Stefan](https://github.com/mladicstefan) <sub>&#64;mladicstefan</sub> | **277** | 232 | 25 | 0 | 2 |
+| 313 | [Milijan Mosić](https://github.com/milijan-mosic) <sub>&#64;milijan-mosic</sub> | **274** | 271 | 0 | 0 | 0 |
+| 314 | [Arseniy](https://github.com/LeeNDyy) <sub>&#64;LeeNDyy</sub> | **274** | 257 | 6 | 0 | 0 |
+| 315 | [Петронић Часлав](https://github.com/ChuckySRB) <sub>&#64;ChuckySRB</sub> | **274** | 233 | 5 | 7 | 15 |
+| 316 | [Filip Bekić](https://github.com/filipbekic01) <sub>&#64;filipbekic01</sub> | **274** | 229 | 35 | 1 | 1 |
+| 317 | [Danila](https://github.com/DanilaTravkov) <sub>&#64;DanilaTravkov</sub> | **272** | 220 | 40 | 0 | 1 |
+| 318 | [Andor Salamon](https://github.com/Andor123) <sub>&#64;Andor123</sub> | **271** | 269 | 0 | 0 | 0 |
+| 319 | [Luka Petrović](https://github.com/Qwerasdzxc) <sub>&#64;Qwerasdzxc</sub> | **270** | 269 | 0 | 0 | 1 |
+| 320 | [Vanja Komadinovic](https://github.com/vanjakom) <sub>&#64;vanjakom</sub> | **270** | 261 | 0 | 0 | 1 |
+| 321 | [Nikola Tasić](https://github.com/7aske) <sub>&#64;7aske</sub> | **269** | 255 | 1 | 1 | 1 |
+| 322 | [Nemanja Avramović](https://github.com/avramovic) <sub>&#64;avramovic</sub> | **267** | 261 | 1 | 0 | 2 |
+| 323 | [Nikola Kušlaković](https://github.com/nkusla) <sub>&#64;nkusla</sub> | **266** | 259 | 0 | 0 | 0 |
+| 324 | [DeniKucevic](https://github.com/DeniKucevic) <sub>&#64;DeniKucevic</sub> | **266** | 254 | 4 | 0 | 1 |
+| 325 | [Dragan Pilipovic](https://github.com/dragan2234) <sub>&#64;dragan2234</sub> | **266** | 230 | 26 | 0 | 1 |
+| 326 | [Luka Jeremic](https://github.com/theShus) <sub>&#64;theShus</sub> | **266** | 206 | 56 | 0 | 0 |
+| 327 | [Pavle Milanov](https://github.com/pavlee-m) <sub>&#64;pavlee-m</sub> | **264** | 255 | 0 | 0 | 0 |
+| 328 | [Andrey Osipov](https://github.com/haku4130) <sub>&#64;haku4130</sub> | **262** | 245 | 7 | 0 | 1 |
+| 329 | [Nemanja Karaklajic](https://github.com/letStayFoolish) <sub>&#64;letStayFoolish</sub> | **262** | 196 | 59 | 0 | 0 |
+| 330 | [Nikita Iudenkov](https://github.com/nyudenkov) <sub>&#64;nyudenkov</sub> | **260** | 222 | 22 | 1 | 12 |
+| 331 | [Dmitrii Shashkov](https://github.com/seltee) <sub>&#64;seltee</sub> | **256** | 248 | 0 | 0 | 1 |
+| 332 | [NenadGvozdenac](https://github.com/NenadGvozdenac) <sub>&#64;NenadGvozdenac</sub> | **255** | 237 | 12 | 0 | 0 |
+| 333 | [Aleksandr Aksentev](https://github.com/sanasol) <sub>&#64;sanasol</sub> | **253** | 210 | 19 | 1 | 4 |
+| 334 | [Предраг Николић](https://github.com/predragnikolic) <sub>&#64;predragnikolic</sub> | **252** | 70 | 22 | 142 | 10 |
+| 335 | [Sergey Aksenov](https://github.com/SergeAx) <sub>&#64;SergeAx</sub> | **249** | 195 | 20 | 0 | 16 |
+| 336 | [Amer](https://github.com/Amertos) <sub>&#64;Amertos</sub> | **248** | 200 | 8 | 0 | 0 |
+| 337 | [Pavlovic Bojan](https://github.com/pavlovic-bojan) <sub>&#64;pavlovic-bojan</sub> | **247** | 236 | 1 | 0 | 0 |
+| 338 | [Vlad Borovtsov](https://github.com/vladborovtsov) <sub>&#64;vladborovtsov</sub> | **247** | 214 | 16 | 0 | 10 |
+| 339 | [Dragan Okanovic](https://github.com/abstractalgo) <sub>&#64;abstractalgo</sub> | **247** | 210 | 11 | 1 | 8 |
+| 340 | [Vladimir](https://github.com/shabanovve) <sub>&#64;shabanovve</sub> | **246** | 244 | 0 | 0 | 1 |
+| 341 | [Yaroslav](https://github.com/ypklementev) <sub>&#64;ypklementev</sub> | **246** | 211 | 11 | 1 | 0 |
+| 342 | [Evgenii Guzhikhin](https://github.com/gpont) <sub>&#64;gpont</sub> | **245** | 235 | 3 | 3 | 1 |
+| 343 | [Stefan Kupresak](https://github.com/dev-cyprium) <sub>&#64;dev-cyprium</sub> | **245** | 223 | 10 | 0 | 5 |
+| 344 | [Alexander Sapozhnikov](https://github.com/shoorick) <sub>&#64;shoorick</sub> | **244** | 229 | 1 | 0 | 8 |
+| 345 | [Ivan Reshetnikov](https://github.com/resivalex) <sub>&#64;resivalex</sub> | **241** | 236 | 0 | 0 | 0 |
+| 346 | [NenadBanjeglav](https://github.com/NenadBanjeglav) <sub>&#64;NenadBanjeglav</sub> | **241** | 228 | 3 | 1 | 0 |
+| 347 | [Melnikov Sergei](https://github.com/peplxx) <sub>&#64;peplxx</sub> | **240** | 141 | 78 | 6 | 1 |
+| 348 | [Milan Petrović](https://github.com/milllan) <sub>&#64;milllan</sub> | **239** | 48 | 162 | 0 | 24 |
+| 349 | [Dimitrije Jovanovic](https://github.com/narandza) <sub>&#64;narandza</sub> | **238** | 235 | 0 | 0 | 0 |
+| 350 | [Richard Cooper](https://github.com/quenbyako) <sub>&#64;quenbyako</sub> | **237** | 190 | 43 | 2 | 0 |
+| 351 | [Jovan Davidovic](https://github.com/xepoctpat) <sub>&#64;xepoctpat</sub> | **236** | 177 | 12 | 13 | 2 |
+| 352 | [Mateja Stankovic](https://github.com/matejadb) <sub>&#64;matejadb</sub> | **234** | 197 | 22 | 2 | 0 |
+| 353 | [boda](https://github.com/bodasooqa) <sub>&#64;bodasooqa</sub> | **233** | 162 | 58 | 0 | 4 |
+| 354 | [Bojan Zivanovic](https://github.com/bojanz) <sub>&#64;bojanz</sub> | **230** | 177 | 19 | 19 | 11 |
+| 355 | [Miloš Rašić](https://github.com/MilosRasic) <sub>&#64;MilosRasic</sub> | **227** | 215 | 0 | 0 | 11 |
+| 356 | [ijustseen](https://github.com/ijustseen) <sub>&#64;ijustseen</sub> | **227** | 205 | 6 | 1 | 0 |
+| 357 | [valentinka](https://github.com/ValentinStars) <sub>&#64;ValentinStars</sub> | **227** | 194 | 1 | 0 | 0 |
+| 358 | [Marko Mladenovic](https://github.com/bbugdigger) <sub>&#64;bbugdigger</sub> | **227** | 185 | 18 | 0 | 0 |
+| 359 | [Alexey Borsky](https://github.com/volotat) <sub>&#64;volotat</sub> | **221** | 215 | 0 | 0 | 0 |
+| 360 | [Milan](https://github.com/milanzivanov) <sub>&#64;milanzivanov</sub> | **217** | 194 | 14 | 0 | 0 |
+| 361 | [Nebojsa1005](https://github.com/Nebojsa1005) <sub>&#64;Nebojsa1005</sub> | **217** | 169 | 46 | 0 | 0 |
+| 362 | [Teodor Stevanovic](https://github.com/TeodorStevanovic) <sub>&#64;TeodorStevanovic</sub> | **216** | 209 | 0 | 0 | 0 |
+| 363 | [Aleksandar Skrbic](https://github.com/aleksandarskrbic) <sub>&#64;aleksandarskrbic</sub> | **216** | 184 | 24 | 0 | 4 |
+| 364 | [Anita](https://github.com/anita-tpj) <sub>&#64;anita-tpj</sub> | **214** | 150 | 64 | 0 | 0 |
+| 365 | [Eugene Chekan](https://github.com/hom3chuk) <sub>&#64;hom3chuk</sub> | **213** | 200 | 3 | 0 | 2 |
+| 366 | [Željko Popov](https://github.com/neurozeljko) <sub>&#64;neurozeljko</sub> | **213** | 176 | 0 | 0 | 0 |
+| 367 | [Aleksei Pavlov](https://github.com/Alexey-Pavlov) <sub>&#64;Alexey-Pavlov</sub> | **213** | 24 | 23 | 165 | 0 |
+| 368 | [Slobodan Obradovic](https://github.com/obradovicsl) <sub>&#64;obradovicsl</sub> | **210** | 196 | 5 | 0 | 0 |
+| 369 | [Руслан Корнев](https://github.com/woto) <sub>&#64;woto</sub> | **209** | 205 | 0 | 0 | 0 |
+| 370 | [.com](https://github.com/Reyzdor) <sub>&#64;Reyzdor</sub> | **209** | 195 | 0 | 0 | 0 |
+| 371 | [Alexey Demidov](https://github.com/AlexeyDemidov) <sub>&#64;AlexeyDemidov</sub> | **208** | 205 | 0 | 0 | 2 |
+| 372 | [Andrija Stefanović](https://github.com/Shikicaaa) <sub>&#64;Shikicaaa</sub> | **208** | 155 | 14 | 0 | 26 |
+| 373 | [Aleksandr Uvarov](https://github.com/Applemoon) <sub>&#64;Applemoon</sub> | **206** | 200 | 0 | 0 | 1 |
+| 374 | [Vuk](https://github.com/wolfvxerxz) <sub>&#64;wolfvxerxz</sub> | **206** | 200 | 0 | 0 | 0 |
+| 375 | [Petar Skrbic](https://github.com/NoToolsNoCraft) <sub>&#64;NoToolsNoCraft</sub> | **206** | 189 | 0 | 0 | 0 |
+| 376 | [Vladimir Filipovic](https://github.com/vladofilipovic) <sub>&#64;vladofilipovic</sub> | **205** | 195 | 1 | 2 | 0 |
+| 377 | [Dejan](https://github.com/Dejan85) <sub>&#64;Dejan85</sub> | **203** | 198 | 0 | 0 | 0 |
+| 378 | [Branislav Đumić](https://github.com/lordofdestiny) <sub>&#64;lordofdestiny</sub> | **203** | 148 | 15 | 3 | 32 |
+| 379 | [danslapman](https://github.com/danslapman) <sub>&#64;danslapman</sub> | **202** | 176 | 18 | 0 | 2 |
+| 380 | [Goran Gajic](https://github.com/gorangajic) <sub>&#64;gorangajic</sub> | **202** | 80 | 47 | 73 | 0 |
+| 381 | [Vladimir Aseev](https://github.com/MillerRabin) <sub>&#64;MillerRabin</sub> | **201** | 195 | 1 | 0 | 0 |
+| 382 | [melonges](https://github.com/melonges) <sub>&#64;melonges</sub> | **200** | 177 | 9 | 2 | 2 |
+| 383 | [Jelena Kocic](https://github.com/kocicjelena) <sub>&#64;kocicjelena</sub> | **200** | 165 | 2 | 0 | 0 |
+| 384 | [Milos Subotic](https://github.com/MilosSubotic) <sub>&#64;MilosSubotic</sub> | **199** | 191 | 0 | 0 | 0 |
+| 385 | [Felix Haffk](https://github.com/thehaffk) <sub>&#64;thehaffk</sub> | **199** | 162 | 22 | 8 | 2 |
+| 386 | [Jovan Ljusic](https://github.com/JovanOps) <sub>&#64;JovanOps</sub> | **197** | 177 | 2 | 0 | 0 |
+| 387 | [Ali Alekperov](https://github.com/rhazarian) <sub>&#64;rhazarian</sub> | **195** | 195 | 0 | 0 | 0 |
+| 388 | [Konstantin Morozov](https://github.com/k-morozov) <sub>&#64;k-morozov</sub> | **194** | 59 | 59 | 59 | 5 |
+| 389 | [Sergej Sakac](https://github.com/Szegoo) <sub>&#64;Szegoo</sub> | **194** | 47 | 55 | 89 | 1 |
+| 390 | [Hajime Yamasaki Vukelic](https://github.com/foxbunny) <sub>&#64;foxbunny</sub> | **193** | 116 | 62 | 2 | 8 |
+| 391 | [Artem Musalitin](https://github.com/MrRTi) <sub>&#64;MrRTi</sub> | **192** | 192 | 0 | 0 | 0 |
+| 392 | [Lazar Stojanović](https://github.com/Coolbylaki) <sub>&#64;Coolbylaki</sub> | **192** | 182 | 0 | 0 | 0 |
+| 393 | [Radovan Radivojevic](https://github.com/rasa79) <sub>&#64;rasa79</sub> | **192** | 160 | 0 | 0 | 0 |
+| 394 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **192** | 78 | 104 | 0 | 4 |
+| 395 | [Nemanja](https://github.com/slepimis120) <sub>&#64;slepimis120</sub> | **189** | 105 | 47 | 33 | 0 |
+| 396 | [Mihajlo Sasic](https://github.com/kibshh) <sub>&#64;kibshh</sub> | **188** | 181 | 0 | 0 | 0 |
+| 397 | [Bojan Jagetic](https://github.com/basskibo) <sub>&#64;basskibo</sub> | **188** | 160 | 13 | 0 | 0 |
+| 398 | [Dusko Vokic](https://github.com/D-vokic) <sub>&#64;D-vokic</sub> | **187** | 185 | 0 | 0 | 0 |
+| 399 | [Vladimir Lazić](https://github.com/vlazic) <sub>&#64;vlazic</sub> | **186** | 164 | 8 | 0 | 4 |
+| 400 | [Aleksa Siriški](https://github.com/aleksasiriski) <sub>&#64;aleksasiriski</sub> | **185** | 173 | 2 | 2 | 4 |
+| 401 | [Ivan Pešić](https://github.com/IvanIvPe) <sub>&#64;IvanIvPe</sub> | **184** | 155 | 23 | 0 | 0 |
+| 402 | [Vladimir Nikolic](https://github.com/vladimirnikolic1) <sub>&#64;vladimirnikolic1</sub> | **182** | 170 | 0 | 0 | 4 |
+| 403 | [Ivan Dugalic](https://github.com/idugalic) <sub>&#64;idugalic</sub> | **181** | 179 | 2 | 0 | 0 |
+| 404 | [Edin Mavric](https://github.com/edinmavric) <sub>&#64;edinmavric</sub> | **180** | 168 | 0 | 0 | 0 |
 | 405 | [Miloš Živković](https://github.com/zivkovicmilos) <sub>&#64;zivkovicmilos</sub> | **180** | 128 | 6 | 44 | 2 |
 | 406 | [Mladen Đurić](https://github.com/macmladen) <sub>&#64;macmladen</sub> | **177** | 171 | 2 | 0 | 2 |
 | 407 | [Trifonova Ekaterina](https://github.com/ekatrif) <sub>&#64;ekatrif</sub> | **177** | 166 | 1 | 0 | 2 |
@@ -1877,7 +1877,7 @@
 | 7 | [Aleksandr Kovalko](https://github.com/gistrec) <sub>&#64;gistrec</sub> | **994** | #27 |
 | 8 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **990** | #43 |
 | 9 | [Anton Petrov](https://github.com/Rasslabsya4el) <sub>&#64;Rasslabsya4el</sub> | **937** | #9 |
-| 10 | [Anton Nazarov](https://github.com/Antiokh) <sub>&#64;Antiokh</sub> | **889** | #14 |
+| 10 | [Anton Nazarov](https://github.com/Antiokh) <sub>&#64;Antiokh</sub> | **889** | #15 |
 
 </details>
 
@@ -1890,7 +1890,7 @@
 | 🥈 | [Sergei Fedorov](https://github.com/zmij) <sub>&#64;zmij</sub> | **1,154** | #54 |
 | 🥉 | [Marko Mudrinić](https://github.com/xmudrii) <sub>&#64;xmudrii</sub> | **569** | #93 |
 | 4 | [Nenad](https://github.com/0xNeshi) <sub>&#64;0xNeshi</sub> | **486** | #98 |
-| 5 | [Serg Eroshe](https://github.com/itechmeat) <sub>&#64;itechmeat</sub> | **405** | #20 |
+| 5 | [Serg Eroshe](https://github.com/itechmeat) <sub>&#64;itechmeat</sub> | **405** | #21 |
 | 6 | [Milos Dzepina](https://github.com/milosh86) <sub>&#64;milosh86</sub> | **395** | #113 |
 | 7 | [Aleksandar Nikolić](https://github.com/alexandair) <sub>&#64;alexandair</sub> | **312** | #192 |
 | 8 | [Osip Fatkullin](https://github.com/osipxd) <sub>&#64;osipxd</sub> | **310** | #77 |
@@ -1904,13 +1904,13 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sergey Dvoynikov](https://github.com/dvoyni) <sub>&#64;dvoyni</sub> | **1,894** | #17 |
+| 🥇 | [Sergey Dvoynikov](https://github.com/dvoyni) <sub>&#64;dvoyni</sub> | **1,894** | #18 |
 | 🥈 | [Anton Petrov](https://github.com/Rasslabsya4el) <sub>&#64;Rasslabsya4el</sub> | **1,835** | #9 |
 | 🥉 | [Advaita Kṛṣṇa Dāsa](https://github.com/akdasa) <sub>&#64;akdasa</sub> | **1,780** | #2 |
-| 4 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **670** | #18 |
+| 4 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **670** | #19 |
 | 5 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **621** | #43 |
 | 6 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **596** | #23 |
-| 7 | [maratik123](https://github.com/maratik123) <sub>&#64;maratik123</sub> | **516** | #16 |
+| 7 | [maratik123](https://github.com/maratik123) <sub>&#64;maratik123</sub> | **516** | #17 |
 | 8 | [Miodrag Milić](https://github.com/majkinetor) <sub>&#64;majkinetor</sub> | **439** | #37 |
 | 9 | [Sergei Fedorov](https://github.com/zmij) <sub>&#64;zmij</sub> | **333** | #54 |
 | 10 | [Aleksandr Lihih](https://github.com/sanshan) <sub>&#64;sanshan</sub> | **325** | #63 |

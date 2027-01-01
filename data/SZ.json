@@ -5,7 +5,7 @@
 "country": {"code":"SZ","name":"Eswatini","slug":"eswatini"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":62,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":25,"terms":36,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":62,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":28,"terms":36,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMTzMDQ","name":"InventorySystem","nameWithOwner":"Njabulo240/InventorySystem","url":"https://github.com/Njabulo240/InventorySystem","description":"An advanced Inventory Management System for managing IT assets, providing features such as inventory tracking, user management, reports and analytics, asset ma…","stars":39,"forks":23,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2024-07-09T03:50:30Z","pushedAt":"2024-07-25T12:43:48Z","archived":false,"owner":{"login":"Njabulo240","name":"Njabulo Mamba","type":"User","url":"https://github.com/Njabulo240","location":"Eswatini, Manzini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"R_kgDOL3VJfw","name":"QuickStart","nameWithOwner":"Njabulo240/QuickStart","url":"https://github.com/Njabulo240/QuickStart","description":"Matech QuickStart is an ASP.NET Core / Angular / Admin starter project featuring SOLID architecture, advanced authentication & authorization, user and role man…","stars":24,"forks":5,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2024-05-05T09:40:15Z","pushedAt":"2024-07-08T00:24:33Z","archived":false,"owner":{"login":"Njabulo240","name":"Njabulo Mamba","type":"User","url":"https://github.com/Njabulo240","location":"Eswatini, Manzini","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOUpCmLA","name":"Python-Basics-2","nameWithOwner":"AI-Eswatini/Python-Basics-2","url":"https://github.com/AI-Eswatini/Python-Basics-2","description":null,"stars":1,"forks":0,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2026-09-24T09:58:07Z","pushedAt":"2026-09-24T09:58:50Z","archived":false,"owner":{"login":"AI-Eswatini","name":"AI Eswatini","type":"Organization","url":"https://github.com/AI-Eswatini","location":"Swaziland","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOUjxlbw","name":"ChronoShift-","nameWithOwner":"alexos01/ChronoShift-","url":"https://github.com/alexos01/ChronoShift-","description":null,"stars":1,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2026-09-21T12:25:19Z","pushedAt":"2026-09-23T11:59:55Z","archived":false,"owner":{"login":"alexos01","name":"Lwandile Dlamini","type":"User","url":"https://github.com/alexos01","location":"Eswatini","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "d70d184b92bbb556",
-"updatedAt": "2026-12-31T23:02:43.877Z",
+"contentHash": "ef2340d95d176d4d",
+"updatedAt": "2027-01-01T01:52:56.490Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-31T23:02:43.877Z"
+"generatedAt": "2027-01-01T01:52:56.490Z"
 }

@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/eddieoz"><img src="https://avatars.githubusercontent.com/u/3277320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddieoz"><b>Edilson Osorio Jr</b></a><br><sub>&#64;eddieoz</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">111</td>
 <td><sub>Tallinn - Estonia</sub></td>
 </tr>
@@ -486,16 +486,16 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/mrzslr"><img src="https://avatars.githubusercontent.com/u/5070181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrzslr"><b>MohammadReza Salari</b></a><br><sub>&#64;mrzslr</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">32</td>
+<td><a href="https://github.com/lkraav"><img src="https://avatars.githubusercontent.com/u/147228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lkraav"><b>Leho Kraav</b></a><br><sub>&#64;lkraav</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">106</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/lkraav"><img src="https://avatars.githubusercontent.com/u/147228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lkraav"><b>Leho Kraav</b></a><br><sub>&#64;lkraav</sub></td>
+<td><a href="https://github.com/mrzslr"><img src="https://avatars.githubusercontent.com/u/5070181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrzslr"><b>MohammadReza Salari</b></a><br><sub>&#64;mrzslr</sub></td>
 <td align="right"><b>130</b></td>
-<td align="right">106</td>
+<td align="right">32</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>

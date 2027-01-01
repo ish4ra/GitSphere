@@ -1010,15 +1010,15 @@
 | 368 | [Bruno Oliveira](https://github.com/Process-ing) <sub>&#64;Process-ing</sub> | **126** | 41 | <sub>Vila Nova de Gaia, Portugal</sub> |
 | 369 | [Nick](https://github.com/stanch) <sub>&#64;stanch</sub> | **126** | 35 | <sub>Lisbon, Portugal</sub> |
 | 370 | [Ruandré Janse van Rensburg](https://github.com/ruandre) <sub>&#64;ruandre</sub> | **126** | 5 | <sub>Castelo Branco, Portugal</sub> |
-| 371 | [Luís Portela Afonso](https://github.com/portellaa) <sub>&#64;portellaa</sub> | **125** | 83 | <sub>Vila Praia de Âncora</sub> |
-| 372 | [Samuel](https://github.com/samyuh) <sub>&#64;samyuh</sub> | **125** | 51 | <sub>Porto, Portugal</sub> |
-| 373 | [Humberto Gomes](https://github.com/voidbert) <sub>&#64;voidbert</sub> | **125** | 45 | <sub>Braga, Portugal</sub> |
-| 374 | [João Matos](https://github.com/tritao) <sub>&#64;tritao</sub> | **124** | 198 | <sub>Portugal</sub> |
-| 375 | [João Galego](https://github.com/JGalego) <sub>&#64;JGalego</sub> | **124** | 190 | <sub>Lisbon, Portugal</sub> |
-| 376 | [Henrique Melanda](https://github.com/hjdesigner) <sub>&#64;hjdesigner</sub> | **124** | 189 | <sub>Porto, Portugal</sub> |
-| 377 | [Sergii Onufriienko](https://github.com/sonufrienko) <sub>&#64;sonufrienko</sub> | **124** | 78 | <sub>Portugal</sub> |
-| 378 | [Pedro Gaspar](https://github.com/pgaspar) <sub>&#64;pgaspar</sub> | **124** | 60 | <sub>Coimbra, Portugal</sub> |
-| 379 | [Luís Duarte](https://github.com/LuisDuarte1) <sub>&#64;LuisDuarte1</sub> | **124** | 52 | <sub>Portugal</sub> |
+| 371 | [Samuel](https://github.com/samyuh) <sub>&#64;samyuh</sub> | **125** | 51 | <sub>Porto, Portugal</sub> |
+| 372 | [João Matos](https://github.com/tritao) <sub>&#64;tritao</sub> | **124** | 198 | <sub>Portugal</sub> |
+| 373 | [João Galego](https://github.com/JGalego) <sub>&#64;JGalego</sub> | **124** | 192 | <sub>Lisbon, Portugal</sub> |
+| 374 | [Henrique Melanda](https://github.com/hjdesigner) <sub>&#64;hjdesigner</sub> | **124** | 189 | <sub>Porto, Portugal</sub> |
+| 375 | [Luís Portela Afonso](https://github.com/portellaa) <sub>&#64;portellaa</sub> | **124** | 83 | <sub>Vila Praia de Âncora</sub> |
+| 376 | [Sergii Onufriienko](https://github.com/sonufrienko) <sub>&#64;sonufrienko</sub> | **124** | 78 | <sub>Portugal</sub> |
+| 377 | [Pedro Gaspar](https://github.com/pgaspar) <sub>&#64;pgaspar</sub> | **124** | 60 | <sub>Coimbra, Portugal</sub> |
+| 378 | [Luís Duarte](https://github.com/LuisDuarte1) <sub>&#64;LuisDuarte1</sub> | **124** | 52 | <sub>Portugal</sub> |
+| 379 | [Humberto Gomes](https://github.com/voidbert) <sub>&#64;voidbert</sub> | **124** | 45 | <sub>Braga, Portugal</sub> |
 | 380 | [João Pereira](https://github.com/joaopereirawd) <sub>&#64;joaopereirawd</sub> | **124** | 29 | <sub>Porto, Portugal</sub> |
 | 381 | [Vernon de Goede](https://github.com/vernondegoede) <sub>&#64;vernondegoede</sub> | **123** | 60 | <sub>Lisbon, PT</sub> |
 | 382 | [David Pereira](https://github.com/BOLT04) <sub>&#64;BOLT04</sub> | **123** | 26 | <sub>Lisbon / Portugal</sub> |
@@ -1227,7 +1227,7 @@
 | 577 | [Gonçalo Polido](https://github.com/goncalopolido) <sub>&#64;goncalopolido</sub> | **91** | 5 | <sub>Porto, Portugal</sub> |
 | 578 | [devlongs](https://github.com/devlongs) <sub>&#64;devlongs</sub> | **90** | 208 | <sub>Porto, Portugal</sub> |
 | 579 | [Francisco Bischoff](https://github.com/franzbischoff) <sub>&#64;franzbischoff</sub> | **90** | 202 | <sub>Portugal</sub> |
-| 580 | [Sienna Meridian Satterwhite](https://github.com/siennathesane) <sub>&#64;siennathesane</sub> | **90** | 86 | <sub>Portugal</sub> |
+| 580 | [Sienna Meridian Satterwhite](https://github.com/siennathesane) <sub>&#64;siennathesane</sub> | **90** | 89 | <sub>Portugal</sub> |
 | 581 | [Andre Leiradella](https://github.com/leiradel) <sub>&#64;leiradel</sub> | **90** | 63 | <sub>Portugal</sub> |
 | 582 | [Lenon Leite](https://github.com/lenonleite) <sub>&#64;lenonleite</sub> | **90** | 59 | <sub>Portugal - Lisboa</sub> |
 | 583 | [Guilherme Cardoso](https://github.com/luminoso) <sub>&#64;luminoso</sub> | **90** | 54 | <sub>Portugal</sub> |

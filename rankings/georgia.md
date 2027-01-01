@@ -586,22 +586,22 @@
 <td align="right">81</td>
 <td><img src="https://github.com/m-burst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-burst/flake8-pytest-style"><b>m-burst/flake8-pytest-style</b></a><br><sub>A flake8 plugin checking common style issues or inconsistencies with pytest-based tests.</sub></td>
 <td align="right"><b>245</b></td>
-<td align="right">24</td>
+<td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. DevilMusic plays the YouTube Music catalog and your own files with synced lyrics,…</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">19</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/Heyosseus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Heyosseus/sloppy"><b>Heyosseus/sloppy</b></a><br><sub>Static analysis for the debt AI agents leave in PHP: 34 rules, Claude Code hooks, git-diff review, a Rector and Pint fi…</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">5</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Pronexsteam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Pronexsteam/deviload"><b>Pronexsteam/deviload</b></a><br><sub>Free desktop app for music and video. DevilMusic plays the YouTube Music catalog and your own files with synced lyrics,…</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">19</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">84</td>

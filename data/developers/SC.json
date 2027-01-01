@@ -5,9 +5,9 @@
 "country": {"code":"SC","name":"Seychelles","slug":"seychelles"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":196,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":28,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":196,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":31,"terms":39,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjQ5MDU2NTUx","login":"PandaVPN","name":"PandaVPN®","url":"https://github.com/PandaVPN","avatarUrl":"https://avatars.githubusercontent.com/u/49056551?s=80&v=4","followers":129,"publicRepos":1,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
+  {"rank":1,"id":"MDQ6VXNlcjQ5MDU2NTUx","login":"PandaVPN","name":"PandaVPN®","url":"https://github.com/PandaVPN","avatarUrl":"https://avatars.githubusercontent.com/u/49056551?s=80&v=4","followers":129,"publicRepos":1,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"U_kgDOBhfnZw","login":"mirailovers","name":"Mirai Botnet Lovers","url":"https://github.com/mirailovers","avatarUrl":"https://avatars.githubusercontent.com/u/102229863?s=80&v=4","followers":44,"publicRepos":7,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":3,"id":"MDQ6VXNlcjY3OTE0MjQ=","login":"proxysh","name":"Proxy.sh","url":"https://github.com/proxysh","avatarUrl":"https://avatars.githubusercontent.com/u/6791424?s=80&v=4","followers":29,"publicRepos":7,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
   {"rank":4,"id":"MDQ6VXNlcjgyOTYyODcz","login":"0xMasayoshi","name":"Masayoshi","url":"https://github.com/0xMasayoshi","avatarUrl":"https://avatars.githubusercontent.com/u/82962873?s=80&v=4","followers":25,"publicRepos":48,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
@@ -204,8 +204,8 @@
   {"rank":195,"id":"U_kgDOFi3G4w","login":"xoibit13","name":"XOIBIT","url":"https://github.com/xoibit13","avatarUrl":"https://avatars.githubusercontent.com/u/372098787?s=80&v=4","followers":0,"publicRepos":0,"location":"Mahe, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":196,"id":"U_kgDODOdCDQ","login":"ZroSpcter","name":"Dwayne Delorie","url":"https://github.com/ZroSpcter","avatarUrl":"https://avatars.githubusercontent.com/u/216482317?s=80&v=4","followers":0,"publicRepos":0,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "11741b6ce43e4fe8",
-"updatedAt": "2026-12-31T23:02:43.877Z",
+"contentHash": "0bec70209220177b",
+"updatedAt": "2027-01-01T01:52:56.490Z",
 "verifiedOn": "2026-12-30",
-"generatedAt": "2026-12-31T23:02:43.877Z"
+"generatedAt": "2027-01-01T01:52:56.490Z"
 }

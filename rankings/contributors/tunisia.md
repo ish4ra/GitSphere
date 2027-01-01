@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/YassWorks"><img src="https://avatars.githubusercontent.com/u/166346524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassWorks"><b>Mohamed Yassine Kallel</b></a><br><sub>&#64;YassWorks · 103 followers</sub></td>
+<td><a href="https://github.com/YassWorks"><img src="https://avatars.githubusercontent.com/u/166346524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YassWorks"><b>Mohamed Yassine Kallel</b></a><br><sub>&#64;YassWorks · 102 followers</sub></td>
 <td align="right"><b>1,371</b></td>
 <td align="right">991</td>
 <td align="right">362</td>
@@ -1004,22 +1004,22 @@
 | 168 | [Badii Boutar](https://github.com/Xdabier) <sub>&#64;Xdabier</sub> | **357** | 262 | 18 | 2 | 62 |
 | 169 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **353** | 321 | 28 | 0 | 0 |
 | 170 | [Amjad Ben Hedhili](https://github.com/AmjadHD) <sub>&#64;AmjadHD</sub> | **349** | 164 | 124 | 2 | 52 |
-| 171 | [Hamza Missaoui](https://github.com/hamzaMissewi) <sub>&#64;hamzaMissewi</sub> | **347** | 265 | 36 | 2 | 2 |
-| 172 | [Soltani Ghaith](https://github.com/ghaithsoltani) <sub>&#64;ghaithsoltani</sub> | **345** | 264 | 11 | 0 | 17 |
-| 173 | [Mejri02](https://github.com/mejri02) <sub>&#64;mejri02</sub> | **343** | 308 | 9 | 0 | 19 |
-| 174 | [Kouki Badr](https://github.com/koukibadr) <sub>&#64;koukibadr</sub> | **343** | 211 | 91 | 4 | 22 |
-| 175 | [Rawen Zgarni](https://github.com/zgarnirawen) <sub>&#64;zgarnirawen</sub> | **342** | 260 | 45 | 0 | 14 |
-| 176 | [Amine Kammoun](https://github.com/aminkammoun) <sub>&#64;aminkammoun</sub> | **342** | 170 | 170 | 1 | 0 |
-| 177 | [Chater Marzougui](https://github.com/chater-marzougui) <sub>&#64;chater-marzougui</sub> | **340** | 323 | 3 | 3 | 0 |
-| 178 | [Khalil Hammami](https://github.com/khammami) <sub>&#64;khammami</sub> | **339** | 250 | 27 | 30 | 11 |
-| 179 | [malek aziz hassayoun](https://github.com/m2l33k) <sub>&#64;m2l33k</sub> | **338** | 316 | 3 | 0 | 2 |
-| 180 | [Mohamed Ali Sekri](https://github.com/Medalisekri) <sub>&#64;Medalisekri</sub> | **335** | 287 | 0 | 0 | 0 |
-| 181 | [Ayoub Nasraoui](https://github.com/Ayoub-45) <sub>&#64;Ayoub-45</sub> | **334** | 275 | 24 | 7 | 15 |
-| 182 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **333** | 313 | 3 | 0 | 0 |
-| 183 | [Ayman Rebai](https://github.com/HappySlappyFace) <sub>&#64;HappySlappyFace</sub> | **333** | 300 | 28 | 0 | 3 |
-| 184 | [Mohamed Ali](https://github.com/MohamedAli1937) <sub>&#64;MohamedAli1937</sub> | **333** | 267 | 22 | 0 | 19 |
-| 185 | [mohamed](https://github.com/m9cherif) <sub>&#64;m9cherif</sub> | **332** | 290 | 2 | 0 | 1 |
-| 186 | [Khaled Battiche](https://github.com/SuperBatata) <sub>&#64;SuperBatata</sub> | **323** | 245 | 47 | 31 | 0 |
+| 171 | [Khaled Battiche](https://github.com/SuperBatata) <sub>&#64;SuperBatata</sub> | **347** | 265 | 47 | 35 | 0 |
+| 172 | [Hamza Missaoui](https://github.com/hamzaMissewi) <sub>&#64;hamzaMissewi</sub> | **347** | 265 | 36 | 2 | 2 |
+| 173 | [Soltani Ghaith](https://github.com/ghaithsoltani) <sub>&#64;ghaithsoltani</sub> | **345** | 264 | 11 | 0 | 17 |
+| 174 | [Mejri02](https://github.com/mejri02) <sub>&#64;mejri02</sub> | **343** | 308 | 9 | 0 | 19 |
+| 175 | [Kouki Badr](https://github.com/koukibadr) <sub>&#64;koukibadr</sub> | **343** | 211 | 91 | 4 | 22 |
+| 176 | [Rawen Zgarni](https://github.com/zgarnirawen) <sub>&#64;zgarnirawen</sub> | **342** | 260 | 45 | 0 | 14 |
+| 177 | [Amine Kammoun](https://github.com/aminkammoun) <sub>&#64;aminkammoun</sub> | **342** | 170 | 170 | 1 | 0 |
+| 178 | [Chater Marzougui](https://github.com/chater-marzougui) <sub>&#64;chater-marzougui</sub> | **340** | 323 | 3 | 3 | 0 |
+| 179 | [Khalil Hammami](https://github.com/khammami) <sub>&#64;khammami</sub> | **339** | 250 | 27 | 30 | 11 |
+| 180 | [malek aziz hassayoun](https://github.com/m2l33k) <sub>&#64;m2l33k</sub> | **338** | 316 | 3 | 0 | 2 |
+| 181 | [Mohamed Ali Sekri](https://github.com/Medalisekri) <sub>&#64;Medalisekri</sub> | **335** | 287 | 0 | 0 | 0 |
+| 182 | [Ayoub Nasraoui](https://github.com/Ayoub-45) <sub>&#64;Ayoub-45</sub> | **334** | 275 | 24 | 7 | 15 |
+| 183 | [Ibrahim El Othmani](https://github.com/ibrahimelothmani) <sub>&#64;ibrahimelothmani</sub> | **333** | 313 | 3 | 0 | 0 |
+| 184 | [Ayman Rebai](https://github.com/HappySlappyFace) <sub>&#64;HappySlappyFace</sub> | **333** | 300 | 28 | 0 | 3 |
+| 185 | [Mohamed Ali](https://github.com/MohamedAli1937) <sub>&#64;MohamedAli1937</sub> | **333** | 267 | 22 | 0 | 19 |
+| 186 | [mohamed](https://github.com/m9cherif) <sub>&#64;m9cherif</sub> | **332** | 290 | 2 | 0 | 1 |
 | 187 | [Zied Ben Haj Salah](https://github.com/ziedhajsalah) <sub>&#64;ziedhajsalah</sub> | **322** | 236 | 75 | 1 | 0 |
 | 188 | [Khlif Ahmed](https://github.com/ahmed-khlif) <sub>&#64;ahmed-khlif</sub> | **321** | 300 | 3 | 0 | 1 |
 | 189 | [Rayen Brahem](https://github.com/rayenbrh) <sub>&#64;rayenbrh</sub> | **320** | 296 | 5 | 0 | 0 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,337 of 2,500 discovered developers (1,163 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 5 of 154 in round 1.
+- **Location discovery:** term 6 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

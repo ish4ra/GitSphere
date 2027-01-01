@@ -1045,12 +1045,12 @@
 | 403 | [Mahdiye](https://github.com/Mahaf68) <sub>&#64;Mahaf68</sub> | **99** | 10 | <sub>Finland</sub> |
 | 404 | [Nahid Hassan Bulbul](https://github.com/0nahid) <sub>&#64;0nahid</sub> | **98** | 266 | <sub>Finland</sub> |
 | 405 | [Taavi Väänänen](https://github.com/supertassu) <sub>&#64;supertassu</sub> | **98** | 124 | <sub>Tampere, Finland</sub> |
-| 406 | [Tomi P. Hakala](https://github.com/tphakala) <sub>&#64;tphakala</sub> | **98** | 76 | <sub>Muurame, Finland</sub> |
-| 407 | [Dániel Szabó](https://github.com/szabodanika) <sub>&#64;szabodanika</sub> | **98** | 65 | <sub>Oulu, Finland</sub> |
-| 408 | [Wesley Moses](https://github.com/wes337) <sub>&#64;wes337</sub> | **98** | 56 | <sub>Helsinki, Finland</sub> |
-| 409 | [Ari Palo](https://github.com/aripalo) <sub>&#64;aripalo</sub> | **98** | 51 | <sub>Finland</sub> |
-| 410 | [Olaf Yunus Laitinen Imanov](https://github.com/olaflaitinen) <sub>&#64;olaflaitinen</sub> | **98** | 26 | <sub>Helsinki, Finland</sub> |
-| 411 | [Andrew Quinn](https://github.com/hiAndrewQuinn) <sub>&#64;hiAndrewQuinn</sub> | **97** | 87 | <sub>Finland</sub> |
+| 406 | [Andrew Quinn](https://github.com/hiAndrewQuinn) <sub>&#64;hiAndrewQuinn</sub> | **98** | 87 | <sub>Finland</sub> |
+| 407 | [Tomi P. Hakala](https://github.com/tphakala) <sub>&#64;tphakala</sub> | **98** | 76 | <sub>Muurame, Finland</sub> |
+| 408 | [Dániel Szabó](https://github.com/szabodanika) <sub>&#64;szabodanika</sub> | **98** | 65 | <sub>Oulu, Finland</sub> |
+| 409 | [Wesley Moses](https://github.com/wes337) <sub>&#64;wes337</sub> | **98** | 56 | <sub>Helsinki, Finland</sub> |
+| 410 | [Ari Palo](https://github.com/aripalo) <sub>&#64;aripalo</sub> | **98** | 51 | <sub>Finland</sub> |
+| 411 | [Olaf Yunus Laitinen Imanov](https://github.com/olaflaitinen) <sub>&#64;olaflaitinen</sub> | **98** | 26 | <sub>Helsinki, Finland</sub> |
 | 412 | [Jouni Helske](https://github.com/helske) <sub>&#64;helske</sub> | **97** | 61 | <sub>Finland</sub> |
 | 413 | [Okko Hakola](https://github.com/hakolao) <sub>&#64;hakolao</sub> | **97** | 47 | <sub>Helsinki, Finland</sub> |
 | 414 | [Janne Sinivirta](https://github.com/vertti) <sub>&#64;vertti</sub> | **97** | 44 | <sub>Finland</sub> |

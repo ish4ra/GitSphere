@@ -1050,13 +1050,13 @@
 | 214 | [Henadzi Vasukovich](https://github.com/BrBrov) <sub>&#64;BrBrov</sub> | **160** | 134 | 20 | 0 | 3 |
 | 215 | [An3step](https://github.com/An3step) <sub>&#64;An3step</sub> | **159** | 127 | 0 | 0 | 10 |
 | 216 | [Roman Bulgakov](https://github.com/bifenbecker) <sub>&#64;bifenbecker</sub> | **158** | 56 | 44 | 7 | 48 |
-| 217 | [Yahor Labanau](https://github.com/lawb4) <sub>&#64;lawb4</sub> | **154** | 139 | 9 | 0 | 4 |
-| 218 | [Pathologic](https://github.com/Pathologic) <sub>&#64;Pathologic</sub> | **154** | 112 | 32 | 2 | 3 |
-| 219 | [aabytt](https://github.com/aabytt) <sub>&#64;aabytt</sub> | **153** | 114 | 28 | 2 | 2 |
-| 220 | [eao197](https://github.com/eao197) <sub>&#64;eao197</sub> | **151** | 125 | 6 | 0 | 5 |
-| 221 | [Vlad](https://github.com/Transistor427) <sub>&#64;Transistor427</sub> | **150** | 127 | 19 | 0 | 0 |
-| 222 | [st1ch](https://github.com/MSt1ch) <sub>&#64;MSt1ch</sub> | **150** | 65 | 18 | 62 | 3 |
-| 223 | [егор двач](https://github.com/neverlane) <sub>&#64;neverlane</sub> | **149** | 127 | 5 | 0 | 1 |
+| 217 | [егор двач](https://github.com/neverlane) <sub>&#64;neverlane</sub> | **157** | 130 | 5 | 0 | 2 |
+| 218 | [Yahor Labanau](https://github.com/lawb4) <sub>&#64;lawb4</sub> | **154** | 139 | 9 | 0 | 4 |
+| 219 | [Pathologic](https://github.com/Pathologic) <sub>&#64;Pathologic</sub> | **154** | 112 | 32 | 2 | 3 |
+| 220 | [aabytt](https://github.com/aabytt) <sub>&#64;aabytt</sub> | **153** | 114 | 28 | 2 | 2 |
+| 221 | [eao197](https://github.com/eao197) <sub>&#64;eao197</sub> | **151** | 125 | 6 | 0 | 5 |
+| 222 | [Vlad](https://github.com/Transistor427) <sub>&#64;Transistor427</sub> | **150** | 127 | 19 | 0 | 0 |
+| 223 | [st1ch](https://github.com/MSt1ch) <sub>&#64;MSt1ch</sub> | **150** | 65 | 18 | 62 | 3 |
 | 224 | [Yaroslav Syed](https://github.com/Senkoslav) <sub>&#64;Senkoslav</sub> | **144** | 139 | 0 | 0 | 0 |
 | 225 | [Kirill](https://github.com/KirillDolzhenkov) <sub>&#64;KirillDolzhenkov</sub> | **143** | 92 | 24 | 10 | 2 |
 | 226 | [Katrin Novik](https://github.com/KatrinaNov) <sub>&#64;KatrinaNov</sub> | **141** | 135 | 0 | 3 | 0 |
@@ -1809,7 +1809,7 @@
 | 6 | [Alex](https://github.com/AlexIHavr) <sub>&#64;AlexIHavr</sub> | **102** | #210 |
 | 7 | [Andrei](https://github.com/Intrstng) <sub>&#64;Intrstng</sub> | **91** | #73 |
 | 8 | [Alexander Gramovich](https://github.com/ggramal) <sub>&#64;ggramal</sub> | **83** | #84 |
-| 9 | [st1ch](https://github.com/MSt1ch) <sub>&#64;MSt1ch</sub> | **62** | #222 |
+| 9 | [st1ch](https://github.com/MSt1ch) <sub>&#64;MSt1ch</sub> | **62** | #223 |
 | 10 | [Stanislav Kozachenko](https://github.com/StanislavKozachenko) <sub>&#64;StanislavKozachenko</sub> | **59** | #6 |
 
 </details>

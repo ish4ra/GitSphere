@@ -1637,8 +1637,8 @@
 | 979 | [Miguel Angel Chinchay Huarcaya](https://github.com/MiguDeveloper) <sub>&#64;MiguDeveloper</sub> | **10** | 164 | <sub>Lima-Peru</sub> |
 | 980 | [Paulo Rodriguez](https://github.com/paulocrr) <sub>&#64;paulocrr</sub> | **10** | 85 | <sub>Arequipa, Peru</sub> |
 | 981 | [Tineo](https://github.com/tineojf) <sub>&#64;tineojf</sub> | **10** | 84 | <sub>Lima, Peru</sub> |
-| 982 | [Julio Mitac](https://github.com/JMitac) <sub>&#64;JMitac</sub> | **10** | 76 | <sub>Lima, Peru</sub> |
-| 983 | [Patricio Marroquin](https://github.com/patricio0312rev) <sub>&#64;patricio0312rev</sub> | **10** | 76 | <sub>Peru</sub> |
+| 982 | [Patricio Marroquin](https://github.com/patricio0312rev) <sub>&#64;patricio0312rev</sub> | **10** | 78 | <sub>Peru</sub> |
+| 983 | [Julio Mitac](https://github.com/JMitac) <sub>&#64;JMitac</sub> | **10** | 76 | <sub>Lima, Peru</sub> |
 | 984 | [Jorge M. Chavez](https://github.com/jorgechavez6816) <sub>&#64;jorgechavez6816</sub> | **10** | 71 | <sub>Peru</sub> |
 | 985 | [Luis Sullca H](https://github.com/Louiso) <sub>&#64;Louiso</sub> | **10** | 71 | <sub>Lima, Peru</sub> |
 | 986 | [Juanjo](https://github.com/juanleondev) <sub>&#64;juanleondev</sub> | **10** | 67 | <sub>Arequipa, Peru</sub> |

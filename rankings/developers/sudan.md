@@ -81,14 +81,14 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/retroskaters"><img src="https://avatars.githubusercontent.com/u/168597690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retroskaters"><b>kasper ノ infected</b></a><br><sub>&#64;retroskaters</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">0</td>
 <td><sub>dw, spawn, or near docks</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/skateshow"><img src="https://avatars.githubusercontent.com/u/188383756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skateshow"><b>skateshow</b></a><br><sub>&#64;skateshow</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">3</td>
 <td><sub>◞ osc, dw, roblox (mostly roblox tho)</sub></td>
 </tr>

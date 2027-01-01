@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <b>🌏 Asia</b> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./asia.md#-top-repositories-in-asia">⭐<br><sub>Repositories</sub><br><sub>5,100 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-developers-in-asia">👥<br><sub>Developers</sub><br><sub>48,341 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-contributors-in-asia">🔥<br><sub>Contributors</sub><br><sub>43,986 ranked · 51 countries</sub></a> |
+| <a href="./asia.md#-top-repositories-in-asia">⭐<br><sub>Repositories</sub><br><sub>5,100 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-developers-in-asia">👥<br><sub>Developers</sub><br><sub>48,342 ranked · 51 countries</sub></a> | <a href="./asia.md#-top-contributors-in-asia">🔥<br><sub>Contributors</sub><br><sub>43,986 ranked · 51 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,7 +40,7 @@
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/499550?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/yyx990803"><b>Evan You</b></a> <sub>&#64;yyx990803</sub> | <b>111,136</b> | 🇸🇬 <a href="../developers/singapore.md">Singapore</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/905434?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a> <sub>&#64;ruanyf</sub> | <b>88,298</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,899</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/12994887?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/peng-zhihui"><b>稚晖</b></a> <sub>&#64;peng-zhihui</sub> | <b>87,898</b> | 🇨🇳 <a href="../developers/china.md">China</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,166</b> | 🇮🇳 <a href="../developers/india.md">India</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/20041231?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a> <sub>&#64;krishnaik06</sub> | <b>43,672</b> | 🇮🇳 <a href="../developers/india.md">India</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/11247099?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/antfu"><b>Anthony Fu</b></a> <sub>&#64;antfu</sub> | <b>41,377</b> | 🇯🇵 <a href="../developers/japan.md">Japan</a> |
@@ -94,7 +94,7 @@ Every country of Asia side by side. Select a count to open that ranking; the dot
 | 🇰🇭 <a href="../cambodia.md">Cambodia</a> | 🟡 <a href="../cambodia.md">100</a> | 14k | 🟡 <a href="../developers/cambodia.md">1,000</a> | 🟡 <a href="../contributors/cambodia.md">1,000</a> |
 | 🇲🇲 <a href="../myanmar-burma.md">Myanmar (Burma)</a> | 🟡 <a href="../myanmar-burma.md">100</a> | 12k | 🟡 <a href="../developers/myanmar-burma.md">1,000</a> | 🟡 <a href="../contributors/myanmar-burma.md">1,000</a> |
 | 🇱🇦 <a href="../laos.md">Laos</a> | 🟢 <a href="../laos.md">100</a> | 1.9k | 🟢 <a href="../developers/laos.md">695</a> | 🟢 <a href="../contributors/laos.md">280</a> |
-| 🇧🇳 <a href="../brunei.md">Brunei</a> | 🟡 <a href="../brunei.md">100</a> | 899 | 🟢 <a href="../developers/brunei.md">361</a> | 🟡 <a href="../contributors/brunei.md">107</a> |
+| 🇧🇳 <a href="../brunei.md">Brunei</a> | 🟡 <a href="../brunei.md">100</a> | 899 | 🟢 <a href="../developers/brunei.md">362</a> | 🟡 <a href="../contributors/brunei.md">107</a> |
 | 🇹🇱 <a href="../timor-leste.md">Timor-Leste</a> | 🟡 <a href="../timor-leste.md">100</a> | 495 | 🟢 <a href="../developers/timor-leste.md">227</a> | 🟡 <a href="../contributors/timor-leste.md">78</a> |
 
 ### Southern Asia

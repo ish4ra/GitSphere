@@ -549,7 +549,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/Phyomyatmin646"><img src="https://avatars.githubusercontent.com/u/184794070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phyomyatmin646"><b>Phyo Myat Min</b></a><br><sub>&#64;Phyomyatmin646 · 11 followers</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">453</td>
 <td align="right">109</td>
 <td align="right">0</td>
@@ -890,6 +890,15 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/retrouser955"><img src="https://avatars.githubusercontent.com/u/70205403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retrouser955"><b>Retro</b></a><br><sub>&#64;retrouser955 · 25 followers</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">355</td>
+<td align="right">13</td>
+<td align="right">8</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/isaaclk91207-oss"><img src="https://avatars.githubusercontent.com/u/259761622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isaaclk91207-oss"><b>Isaac&#95;CODE</b></a><br><sub>&#64;isaaclk91207-oss · 69 followers</sub></td>
 <td align="right"><b>390</b></td>
 <td align="right">360</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/kyawsoe-dev"><img src="https://avatars.githubusercontent.com/u/68783159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyawsoe-dev"><b>Kyaw Soe</b></a><br><sub>&#64;kyawsoe-dev · 38 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">368</td>
@@ -907,20 +916,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/htoomthait"><img src="https://avatars.githubusercontent.com/u/46110517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/htoomthait"><b>Htoo Maung Thait</b></a><br><sub>&#64;htoomthait · 20 followers</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">315</td>
 <td align="right">65</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Nye1nChanSoe"><img src="https://avatars.githubusercontent.com/u/70578677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nye1nChanSoe"><b>Nyein Chan Soe</b></a><br><sub>&#64;Nye1nChanSoe · 13 followers</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">358</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -934,22 +934,22 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Htet Oo Wai](https://github.com/htetoowai219) <sub>&#64;htetoowai219</sub> | **373** | 275 | 67 | 0 | 8 |
-| 102 | [Bhone Myat Hein](https://github.com/BMH999) <sub>&#64;BMH999</sub> | **363** | 307 | 2 | 0 | 1 |
-| 103 | [Nay Ba La](https://github.com/naybala) <sub>&#64;naybala</sub> | **362** | 349 | 1 | 0 | 0 |
-| 104 | [YawStar](https://github.com/YawStar) <sub>&#64;YawStar</sub> | **362** | 346 | 1 | 0 | 0 |
-| 105 | [Thu Kha Kyawe](https://github.com/thukhakyawe) <sub>&#64;thukhakyawe</sub> | **361** | 359 | 0 | 0 | 0 |
-| 106 | [Aung Kyaw Phyo](https://github.com/kirankarki) <sub>&#64;kirankarki</sub> | **359** | 225 | 124 | 0 | 0 |
-| 107 | [Kyaw Kyaw Hsan](https://github.com/Kyaw-Kyaw-Sann) <sub>&#64;Kyaw-Kyaw-Sann</sub> | **357** | 249 | 84 | 0 | 1 |
-| 108 | [Khaing Myel Khant](https://github.com/khaingmyel) <sub>&#64;khaingmyel</sub> | **355** | 345 | 1 | 0 | 0 |
-| 109 | [Aung Moe Myint Thu](https://github.com/aungmoe32) <sub>&#64;aungmoe32</sub> | **353** | 335 | 1 | 0 | 0 |
-| 110 | [Miracle](https://github.com/Nyi-Nyi-Zin) <sub>&#64;Nyi-Nyi-Zin</sub> | **353** | 291 | 44 | 0 | 0 |
-| 111 | [Min Lwin](https://github.com/minlwin) <sub>&#64;minlwin</sub> | **351** | 347 | 0 | 0 | 0 |
-| 112 | [Phone Myint Myat](https://github.com/bhonemyintmyat) <sub>&#64;bhonemyintmyat</sub> | **350** | 280 | 53 | 0 | 0 |
-| 113 | [Min Nyi That Tant (မင်းညီသက်တံ့)](https://github.com/MinNyiThatTant) <sub>&#64;MinNyiThatTant</sub> | **349** | 337 | 0 | 0 | 0 |
-| 114 | [Aung Paing Soe](https://github.com/aungpaingsoedev) <sub>&#64;aungpaingsoedev</sub> | **346** | 313 | 4 | 0 | 9 |
-| 115 | [Aung Myat Moe](https://github.com/theaungmyatmoe) <sub>&#64;theaungmyatmoe</sub> | **344** | 333 | 2 | 0 | 2 |
-| 116 | [Retro](https://github.com/retrouser955) <sub>&#64;retrouser955</sub> | **343** | 309 | 11 | 8 | 2 |
+| 101 | [Nyein Chan Soe](https://github.com/Nye1nChanSoe) <sub>&#64;Nye1nChanSoe</sub> | **374** | 358 | 0 | 0 | 0 |
+| 102 | [Htet Oo Wai](https://github.com/htetoowai219) <sub>&#64;htetoowai219</sub> | **373** | 275 | 67 | 0 | 8 |
+| 103 | [Bhone Myat Hein](https://github.com/BMH999) <sub>&#64;BMH999</sub> | **363** | 307 | 2 | 0 | 1 |
+| 104 | [Nay Ba La](https://github.com/naybala) <sub>&#64;naybala</sub> | **362** | 349 | 1 | 0 | 0 |
+| 105 | [YawStar](https://github.com/YawStar) <sub>&#64;YawStar</sub> | **362** | 346 | 1 | 0 | 0 |
+| 106 | [Thu Kha Kyawe](https://github.com/thukhakyawe) <sub>&#64;thukhakyawe</sub> | **361** | 359 | 0 | 0 | 0 |
+| 107 | [Aung Kyaw Phyo](https://github.com/kirankarki) <sub>&#64;kirankarki</sub> | **359** | 225 | 124 | 0 | 0 |
+| 108 | [Kyaw Kyaw Hsan](https://github.com/Kyaw-Kyaw-Sann) <sub>&#64;Kyaw-Kyaw-Sann</sub> | **357** | 249 | 84 | 0 | 1 |
+| 109 | [Khaing Myel Khant](https://github.com/khaingmyel) <sub>&#64;khaingmyel</sub> | **355** | 345 | 1 | 0 | 0 |
+| 110 | [Aung Moe Myint Thu](https://github.com/aungmoe32) <sub>&#64;aungmoe32</sub> | **353** | 335 | 1 | 0 | 0 |
+| 111 | [Miracle](https://github.com/Nyi-Nyi-Zin) <sub>&#64;Nyi-Nyi-Zin</sub> | **353** | 291 | 44 | 0 | 0 |
+| 112 | [Min Lwin](https://github.com/minlwin) <sub>&#64;minlwin</sub> | **351** | 347 | 0 | 0 | 0 |
+| 113 | [Phone Myint Myat](https://github.com/bhonemyintmyat) <sub>&#64;bhonemyintmyat</sub> | **350** | 280 | 53 | 0 | 0 |
+| 114 | [Min Nyi That Tant (မင်းညီသက်တံ့)](https://github.com/MinNyiThatTant) <sub>&#64;MinNyiThatTant</sub> | **349** | 337 | 0 | 0 | 0 |
+| 115 | [Aung Paing Soe](https://github.com/aungpaingsoedev) <sub>&#64;aungpaingsoedev</sub> | **346** | 313 | 4 | 0 | 9 |
+| 116 | [Aung Myat Moe](https://github.com/theaungmyatmoe) <sub>&#64;theaungmyatmoe</sub> | **344** | 333 | 2 | 0 | 2 |
 | 117 | [Arkar Linn](https://github.com/arkarpro) <sub>&#64;arkarpro</sub> | **342** | 336 | 0 | 0 | 0 |
 | 118 | [Pyae Bhone Khant](https://github.com/pyae-bhone-khant) <sub>&#64;pyae-bhone-khant</sub> | **338** | 314 | 0 | 0 | 0 |
 | 119 | [XENNIXGAMING](https://github.com/loram999) <sub>&#64;loram999</sub> | **338** | 281 | 1 | 0 | 0 |

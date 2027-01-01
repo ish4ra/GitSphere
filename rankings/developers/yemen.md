@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><a href="https://github.com/SalemNabeelSalem"><img src="https://avatars.githubusercontent.com/u/50844007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalemNabeelSalem"><b>Salem Nabeel Salem</b></a><br><sub>&#64;SalemNabeelSalem</sub></td>
 <td align="right"><b>46</b></td>
-<td align="right">28</td>
+<td align="right">20</td>
 <td><sub>Aden, Yemen</sub></td>
 </tr>
 <tr>

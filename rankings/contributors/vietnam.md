@@ -558,11 +558,11 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/kokorolx"><img src="https://avatars.githubusercontent.com/u/35665527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kokorolx"><b>TamL.</b></a><br><sub>&#64;kokorolx · 57 followers</sub></td>
-<td align="right"><b>2,793</b></td>
-<td align="right">1,611</td>
-<td align="right">540</td>
+<td align="right"><b>2,802</b></td>
+<td align="right">1,610</td>
+<td align="right">547</td>
 <td align="right">18</td>
-<td align="right">603</td>
+<td align="right">606</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -773,6 +773,15 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/HSGamer"><img src="https://avatars.githubusercontent.com/u/25300232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HSGamer"><b>Huynh Tien</b></a><br><sub>&#64;HSGamer · 72 followers</sub></td>
+<td align="right"><b>1,929</b></td>
+<td align="right">1,855</td>
+<td align="right">28</td>
+<td align="right">20</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/minhhungit"><img src="https://avatars.githubusercontent.com/u/2279508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minhhungit"><b>Jin</b></a><br><sub>&#64;minhhungit · 123 followers</sub></td>
 <td align="right"><b>1,920</b></td>
 <td align="right">1,862</td>
@@ -781,7 +790,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/HuongNV13"><img src="https://avatars.githubusercontent.com/u/11548406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HuongNV13"><b>Huong Nguyen</b></a><br><sub>&#64;HuongNV13 · 32 followers</sub></td>
 <td align="right"><b>1,904</b></td>
 <td align="right">1,833</td>
@@ -790,7 +799,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/shadichy"><img src="https://avatars.githubusercontent.com/u/60534636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadichy"><b>Shadichy</b></a><br><sub>&#64;shadichy · 45 followers</sub></td>
 <td align="right"><b>1,883</b></td>
 <td align="right">1,833</td>
@@ -799,7 +808,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/thuyphuocthinh"><img src="https://avatars.githubusercontent.com/u/104757603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thuyphuocthinh"><b>Thủy Phước Thịnh</b></a><br><sub>&#64;thuyphuocthinh · 48 followers</sub></td>
 <td align="right"><b>1,880</b></td>
 <td align="right">1,610</td>
@@ -808,7 +817,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/hashcott"><img src="https://avatars.githubusercontent.com/u/29016691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashcott"><b>Nguyen Duc Hanh</b></a><br><sub>&#64;hashcott · 27 followers</sub></td>
 <td align="right"><b>1,843</b></td>
 <td align="right">1,819</td>
@@ -817,22 +826,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/trannamtrung1st"><img src="https://avatars.githubusercontent.com/u/40495531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trannamtrung1st"><b>Trung Tran</b></a><br><sub>&#64;trannamtrung1st · 27 followers</sub></td>
 <td align="right"><b>1,816</b></td>
 <td align="right">1,789</td>
 <td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/HSGamer"><img src="https://avatars.githubusercontent.com/u/25300232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HSGamer"><b>Huynh Tien</b></a><br><sub>&#64;HSGamer · 72 followers</sub></td>
-<td align="right"><b>1,811</b></td>
-<td align="right">1,739</td>
-<td align="right">28</td>
-<td align="right">20</td>
-<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1256,19 +1256,19 @@
 | 412 | [itisbryan](https://github.com/itisbryan) <sub>&#64;itisbryan</sub> | **330** | 281 | 17 | 2 | 3 |
 | 413 | [La Quốc Thắng](https://github.com/quocthang0507) <sub>&#64;quocthang0507</sub> | **328** | 315 | 8 | 1 | 0 |
 | 414 | [Hoang Long](https://github.com/Kamiya1337) <sub>&#64;Kamiya1337</sub> | **324** | 232 | 0 | 0 | 0 |
-| 415 | [Linh Nguyen](https://github.com/linhnguyen15492) <sub>&#64;linhnguyen15492</sub> | **322** | 229 | 4 | 0 | 0 |
-| 416 | [Huy Phan](https://github.com/huyphan2210) <sub>&#64;huyphan2210</sub> | **320** | 264 | 46 | 0 | 0 |
-| 417 | [Van Phu DO](https://github.com/abeobk) <sub>&#64;abeobk</sub> | **319** | 313 | 0 | 0 | 0 |
-| 418 | [Nguyễn Huỳnh Nguyên](https://github.com/PlayerNguyen) <sub>&#64;PlayerNguyen</sub> | **318** | 136 | 102 | 23 | 46 |
-| 419 | [Mad Dinh](https://github.com/dennytosp) <sub>&#64;dennytosp</sub> | **317** | 140 | 152 | 0 | 4 |
-| 420 | [Viet Hung Nguyen](https://github.com/hvnsweeting) <sub>&#64;hvnsweeting</sub> | **315** | 297 | 9 | 1 | 3 |
-| 421 | [Phuong Bui](https://github.com/phuongbv00) <sub>&#64;phuongbv00</sub> | **315** | 297 | 4 | 0 | 2 |
-| 422 | [Nguyễn Tuấn](https://github.com/chidokun) <sub>&#64;chidokun</sub> | **314** | 302 | 0 | 0 | 0 |
-| 423 | [Trần Nam Anh](https://github.com/namanhishere) <sub>&#64;namanhishere</sub> | **314** | 281 | 4 | 0 | 0 |
-| 424 | [Nam Dam](https://github.com/namqdam) <sub>&#64;namqdam</sub> | **313** | 300 | 0 | 0 | 4 |
-| 425 | [Tuan](https://github.com/tuanpmt) <sub>&#64;tuanpmt</sub> | **313** | 278 | 9 | 1 | 17 |
-| 426 | [Hieu Vu](https://github.com/hieuwu) <sub>&#64;hieuwu</sub> | **312** | 274 | 17 | 3 | 13 |
-| 427 | [An](https://github.com/nahkd123) <sub>&#64;nahkd123</sub> | **311** | 268 | 10 | 1 | 21 |
+| 415 | [An](https://github.com/nahkd123) <sub>&#64;nahkd123</sub> | **322** | 280 | 10 | 1 | 22 |
+| 416 | [Linh Nguyen](https://github.com/linhnguyen15492) <sub>&#64;linhnguyen15492</sub> | **322** | 229 | 4 | 0 | 0 |
+| 417 | [Huy Phan](https://github.com/huyphan2210) <sub>&#64;huyphan2210</sub> | **320** | 264 | 46 | 0 | 0 |
+| 418 | [Van Phu DO](https://github.com/abeobk) <sub>&#64;abeobk</sub> | **319** | 313 | 0 | 0 | 0 |
+| 419 | [Nguyễn Huỳnh Nguyên](https://github.com/PlayerNguyen) <sub>&#64;PlayerNguyen</sub> | **318** | 136 | 102 | 23 | 46 |
+| 420 | [Mad Dinh](https://github.com/dennytosp) <sub>&#64;dennytosp</sub> | **317** | 140 | 152 | 0 | 4 |
+| 421 | [Viet Hung Nguyen](https://github.com/hvnsweeting) <sub>&#64;hvnsweeting</sub> | **315** | 297 | 9 | 1 | 3 |
+| 422 | [Phuong Bui](https://github.com/phuongbv00) <sub>&#64;phuongbv00</sub> | **315** | 297 | 4 | 0 | 2 |
+| 423 | [Nguyễn Tuấn](https://github.com/chidokun) <sub>&#64;chidokun</sub> | **314** | 302 | 0 | 0 | 0 |
+| 424 | [Trần Nam Anh](https://github.com/namanhishere) <sub>&#64;namanhishere</sub> | **314** | 281 | 4 | 0 | 0 |
+| 425 | [Nam Dam](https://github.com/namqdam) <sub>&#64;namqdam</sub> | **313** | 300 | 0 | 0 | 4 |
+| 426 | [Tuan](https://github.com/tuanpmt) <sub>&#64;tuanpmt</sub> | **313** | 278 | 9 | 1 | 17 |
+| 427 | [Hieu Vu](https://github.com/hieuwu) <sub>&#64;hieuwu</sub> | **312** | 274 | 17 | 3 | 13 |
 | 428 | [Nguyen Phi Hung](https://github.com/josephkirk) <sub>&#64;josephkirk</sub> | **309** | 255 | 13 | 2 | 8 |
 | 429 | [4nt0ny](https://github.com/tony-antonelli) <sub>&#64;tony-antonelli</sub> | **308** | 260 | 33 | 1 | 2 |
 | 430 | [Nguyễn Hữu Thắng](https://github.com/nguyen-huu-thang) <sub>&#64;nguyen-huu-thang</sub> | **302** | 283 | 0 | 0 | 1 |
@@ -1762,23 +1762,23 @@
 | 902 | [Xuan Phuc Tran](https://github.com/XuanPhuc269) <sub>&#64;XuanPhuc269</sub> | **37** | 35 | 0 | 0 | 0 |
 | 903 | [Hanh Van](https://github.com/ajvan2808) <sub>&#64;ajvan2808</sub> | **37** | 21 | 3 | 0 | 0 |
 | 904 | [Hoa Ngo](https://github.com/eveningcafe) <sub>&#64;eveningcafe</sub> | **37** | 4 | 6 | 0 | 8 |
-| 905 | [Khoa Pham](https://github.com/pbtkhoa) <sub>&#64;pbtkhoa</sub> | **36** | 34 | 0 | 0 | 0 |
-| 906 | [Nguyễn Cao Thiêm](https://github.com/ThiemJson) <sub>&#64;ThiemJson</sub> | **36** | 31 | 0 | 0 | 0 |
-| 907 | [A. J. Andreasian](https://github.com/a-jean-andreasian) <sub>&#64;a-jean-andreasian</sub> | **36** | 29 | 0 | 0 | 1 |
-| 908 | [Vinh Do Ngoc](https://github.com/vinhdn) <sub>&#64;vinhdn</sub> | **36** | 21 | 0 | 0 | 0 |
-| 909 | [royt93](https://github.com/royt93) <sub>&#64;royt93</sub> | **36** | 15 | 6 | 0 | 0 |
-| 910 | [Hoang Manh Khiem](https://github.com/hoangmanhkhiem) <sub>&#64;hoangmanhkhiem</sub> | **35** | 31 | 1 | 0 | 1 |
-| 911 | [JPham](https://github.com/phamthangnd) <sub>&#64;phamthangnd</sub> | **35** | 31 | 0 | 0 | 1 |
-| 912 | [Dinh Viet Phu](https://github.com/vietphu) <sub>&#64;vietphu</sub> | **35** | 29 | 3 | 0 | 0 |
-| 913 | [n3r0](https://github.com/n3r0-b1n4ry) <sub>&#64;n3r0-b1n4ry</sub> | **35** | 28 | 1 | 0 | 0 |
-| 914 | [Le Nhut Nam](https://github.com/lnhutnam) <sub>&#64;lnhutnam</sub> | **35** | 27 | 0 | 0 | 0 |
-| 915 | [Vu Dao](https://github.com/vumdao) <sub>&#64;vumdao</sub> | **35** | 25 | 3 | 2 | 1 |
-| 916 | [Thien Tran](https://github.com/thien0291) <sub>&#64;thien0291</sub> | **35** | 23 | 6 | 0 | 0 |
-| 917 | [Vũ Văn Học](https://github.com/2vhoc) <sub>&#64;2vhoc</sub> | **35** | 20 | 2 | 0 | 1 |
-| 918 | [andynvt](https://github.com/andynvt) <sub>&#64;andynvt</sub> | **35** | 20 | 5 | 0 | 0 |
-| 919 | [Tuyến Trần](https://github.com/boy8xnoname) <sub>&#64;boy8xnoname</sub> | **35** | 11 | 0 | 0 | 15 |
-| 920 | [Hung Vu](https://github.com/hungdev) <sub>&#64;hungdev</sub> | **35** | 3 | 0 | 0 | 10 |
-| 921 | [Ngo Dinh Nguyen](https://github.com/nguyenngodinh) <sub>&#64;nguyenngodinh</sub> | **35** | 2 | 0 | 0 | 0 |
+| 905 | [Ngo Dinh Nguyen](https://github.com/nguyenngodinh) <sub>&#64;nguyenngodinh</sub> | **37** | 2 | 0 | 0 | 0 |
+| 906 | [Khoa Pham](https://github.com/pbtkhoa) <sub>&#64;pbtkhoa</sub> | **36** | 34 | 0 | 0 | 0 |
+| 907 | [Nguyễn Cao Thiêm](https://github.com/ThiemJson) <sub>&#64;ThiemJson</sub> | **36** | 31 | 0 | 0 | 0 |
+| 908 | [A. J. Andreasian](https://github.com/a-jean-andreasian) <sub>&#64;a-jean-andreasian</sub> | **36** | 29 | 0 | 0 | 1 |
+| 909 | [Vinh Do Ngoc](https://github.com/vinhdn) <sub>&#64;vinhdn</sub> | **36** | 21 | 0 | 0 | 0 |
+| 910 | [royt93](https://github.com/royt93) <sub>&#64;royt93</sub> | **36** | 15 | 6 | 0 | 0 |
+| 911 | [Hoang Manh Khiem](https://github.com/hoangmanhkhiem) <sub>&#64;hoangmanhkhiem</sub> | **35** | 31 | 1 | 0 | 1 |
+| 912 | [JPham](https://github.com/phamthangnd) <sub>&#64;phamthangnd</sub> | **35** | 31 | 0 | 0 | 1 |
+| 913 | [Dinh Viet Phu](https://github.com/vietphu) <sub>&#64;vietphu</sub> | **35** | 29 | 3 | 0 | 0 |
+| 914 | [n3r0](https://github.com/n3r0-b1n4ry) <sub>&#64;n3r0-b1n4ry</sub> | **35** | 28 | 1 | 0 | 0 |
+| 915 | [Le Nhut Nam](https://github.com/lnhutnam) <sub>&#64;lnhutnam</sub> | **35** | 27 | 0 | 0 | 0 |
+| 916 | [Vu Dao](https://github.com/vumdao) <sub>&#64;vumdao</sub> | **35** | 25 | 3 | 2 | 1 |
+| 917 | [Thien Tran](https://github.com/thien0291) <sub>&#64;thien0291</sub> | **35** | 23 | 6 | 0 | 0 |
+| 918 | [Vũ Văn Học](https://github.com/2vhoc) <sub>&#64;2vhoc</sub> | **35** | 20 | 2 | 0 | 1 |
+| 919 | [andynvt](https://github.com/andynvt) <sub>&#64;andynvt</sub> | **35** | 20 | 5 | 0 | 0 |
+| 920 | [Tuyến Trần](https://github.com/boy8xnoname) <sub>&#64;boy8xnoname</sub> | **35** | 11 | 0 | 0 | 15 |
+| 921 | [Hung Vu](https://github.com/hungdev) <sub>&#64;hungdev</sub> | **35** | 3 | 0 | 0 | 10 |
 | 922 | [JoeB](https://github.com/hoai97nam) <sub>&#64;hoai97nam</sub> | **34** | 31 | 0 | 0 | 0 |
 | 923 | [Peter Do](https://github.com/dophatgl) <sub>&#64;dophatgl</sub> | **34** | 21 | 0 | 0 | 0 |
 | 924 | [Linh M. Tran](https://github.com/linhmtran168) <sub>&#64;linhmtran168</sub> | **34** | 19 | 7 | 5 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,370 of 2,497 discovered developers (1,127 awaiting measurement).
+- **Measured:** 1,369 of 2,500 discovered developers (1,131 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 170 in round 1.

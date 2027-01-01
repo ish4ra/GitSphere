@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:13:20.722Z",
 "terms": {"count":154,"fingerprint":"154:7b9879"},
-"termIndex": 5,
+"termIndex": 6,
 "specIndex": 0,
-"active": {"term":"Tunis","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T00:01:08Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-28T00:02:17.680Z","stats":{"splits":30,"leaves":30,"pages":117}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":555,"pages":459,"accounts":18785},
-"updatedAt": "2026-12-28T00:02:17.680Z"
+"stats": {"requests":561,"pages":465,"accounts":19013},
+"updatedAt": "2027-01-01T01:26:45.761Z"
 }

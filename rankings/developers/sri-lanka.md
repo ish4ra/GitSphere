@@ -801,12 +801,12 @@
 | 167 | [Kesavan Selvarajah](https://github.com/KesavanSelvarajah) <sub>&#64;KesavanSelvarajah</sub> | **128** | 8 | <sub>Kelaniya, SriLanka</sub> |
 | 168 | [Chatura Dilan](https://github.com/chaturadilan) <sub>&#64;chaturadilan</sub> | **127** | 56 | <sub>Colombo, Sri Lanka</sub> |
 | 169 | [Theena Kumaragurunathan](https://github.com/MiragianCycle) <sub>&#64;MiragianCycle</sub> | **127** | 56 | <sub>Sri Lanka</sub> |
-| 170 | [Suran Sandeepa](https://github.com/SuranSandeepa) <sub>&#64;SuranSandeepa</sub> | **126** | 95 | <sub>Sri Lanka</sub> |
-| 171 | [Sanjula De Alwis](https://github.com/SanjulaD) <sub>&#64;SanjulaD</sub> | **126** | 93 | <sub>Sri Lanka</sub> |
-| 172 | [Fiqri Ismail](https://github.com/fiqriismail) <sub>&#64;fiqriismail</sub> | **126** | 76 | <sub>Sri Lanka</sub> |
-| 173 | [Hirantha peiris](https://github.com/hiranthaPeiris) <sub>&#64;hiranthaPeiris</sub> | **126** | 53 | <sub>Panadura, Sri Lanka</sub> |
-| 174 | [maak 123](https://github.com/maak123) <sub>&#64;maak123</sub> | **126** | 38 | <sub>Sri Lanka</sub> |
-| 175 | [Senith Kuruvitage](https://github.com/senithkuruvitage) <sub>&#64;senithkuruvitage</sub> | **126** | 10 | <sub>Colombo, SriLanka</sub> |
+| 170 | [Senith Kuruvitage](https://github.com/senithkuruvitage) <sub>&#64;senithkuruvitage</sub> | **127** | 10 | <sub>Colombo, SriLanka</sub> |
+| 171 | [Suran Sandeepa](https://github.com/SuranSandeepa) <sub>&#64;SuranSandeepa</sub> | **126** | 95 | <sub>Sri Lanka</sub> |
+| 172 | [Sanjula De Alwis](https://github.com/SanjulaD) <sub>&#64;SanjulaD</sub> | **126** | 93 | <sub>Sri Lanka</sub> |
+| 173 | [Fiqri Ismail](https://github.com/fiqriismail) <sub>&#64;fiqriismail</sub> | **126** | 76 | <sub>Sri Lanka</sub> |
+| 174 | [Hirantha peiris](https://github.com/hiranthaPeiris) <sub>&#64;hiranthaPeiris</sub> | **126** | 53 | <sub>Panadura, Sri Lanka</sub> |
+| 175 | [maak 123](https://github.com/maak123) <sub>&#64;maak123</sub> | **126** | 38 | <sub>Sri Lanka</sub> |
 | 176 | [Pasindu sandeep](https://github.com/pasindu201) <sub>&#64;pasindu201</sub> | **125** | 25 | <sub>Ratnapura</sub> |
 | 177 | [Kasun Hasanga](https://github.com/KasunHasanga) <sub>&#64;KasunHasanga</sub> | **124** | 85 | <sub>Sri Lanka</sub> |
 | 178 | [Nirmal Savinda](https://github.com/nsavinda) <sub>&#64;nsavinda</sub> | **124** | 75 | <sub>Sri Lanka</sub> |
@@ -1674,7 +1674,7 @@
 | Jaffna | 8 | ▎ | #130 <a href="https://github.com/sahithyandev">&#64;sahithyandev</a> |
 | Kurunegala | 7 | ▎ | #92 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
 | Kalutara | 6 | ▎ | #80 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |
-| Panadura | 6 | ▎ | #173 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
+| Panadura | 6 | ▎ | #174 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
 | Horana | 5 | ▏ | #19 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |
 | Negombo | 5 | ▏ | #274 <a href="https://github.com/HarshaG2005">&#64;HarshaG2005</a> |
 | Kegalle | 5 | ▏ | #277 <a href="https://github.com/Randula98">&#64;Randula98</a> |

@@ -765,11 +765,11 @@
 | 131 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **132** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
 | 132 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
 | 133 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **131** | 17 | <sub>UTM, Skudai, Johor</sub> |
-| 134 | [&#64;Capcon Asia I Headhunter I Executive S…](https://github.com/Capcon-Asia) <sub>&#64;Capcon-Asia</sub> | **130** | 2 | <sub>Kuala Lumpur</sub> |
-| 135 | [LeonardDev](https://github.com/Leonardoleo) <sub>&#64;Leonardoleo</sub> | **129** | 103 | <sub>Selangor,Malaysia</sub> |
+| 134 | [LeonardDev](https://github.com/Leonardoleo) <sub>&#64;Leonardoleo</sub> | **130** | 103 | <sub>Selangor,Malaysia</sub> |
+| 135 | [&#64;Capcon Asia I Headhunter I Executive S…](https://github.com/Capcon-Asia) <sub>&#64;Capcon-Asia</sub> | **130** | 2 | <sub>Kuala Lumpur</sub> |
 | 136 | [Azizul Hakimi Mohd Yussuf Izzudin](https://github.com/ahmyi) <sub>&#64;ahmyi</sub> | **128** | 53 | <sub>Malaysia</sub> |
 | 137 | [zypeh](https://github.com/zypeh) <sub>&#64;zypeh</sub> | **127** | 121 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 138 | [black kaiser](https://github.com/khrnchn) <sub>&#64;khrnchn</sub> | **126** | 37 | <sub>Malaysia</sub> |
+| 138 | [black kaiser](https://github.com/khrnchn) <sub>&#64;khrnchn</sub> | **126** | 29 | <sub>Malaysia</sub> |
 | 139 | [Hasan Mahmud Rhidoy](https://github.com/rhidoyhasanmahmud) <sub>&#64;rhidoyhasanmahmud</sub> | **125** | 137 | <sub>Malaysia</sub> |
 | 140 | [Ema Fazillah Abu Bakar](https://github.com/emafazillah) <sub>&#64;emafazillah</sub> | **125** | 38 | <sub>Malaysia</sub> |
 | 141 | [Kit Loong](https://github.com/kitloong) <sub>&#64;kitloong</sub> | **125** | 18 | <sub>Kuala Lumpur, Malaysia</sub> |

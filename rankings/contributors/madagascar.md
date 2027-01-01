@@ -854,19 +854,19 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/Williest-Andry"><img src="https://avatars.githubusercontent.com/u/151832923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Williest-Andry"><b>Williest-Andry</b></a><br><sub>&#64;Williest-Andry · 3 followers</sub></td>
-<td align="right"><b>620</b></td>
-<td align="right">500</td>
-<td align="right">108</td>
+<td><a href="https://github.com/ImRanto"><img src="https://avatars.githubusercontent.com/u/151634164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImRanto"><b>Ranto Rafalimanana</b></a><br><sub>&#64;ImRanto · 13 followers</sub></td>
+<td align="right"><b>618</b></td>
+<td align="right">534</td>
+<td align="right">72</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/ImRanto"><img src="https://avatars.githubusercontent.com/u/151634164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ImRanto"><b>Ranto Rafalimanana</b></a><br><sub>&#64;ImRanto · 13 followers</sub></td>
-<td align="right"><b>618</b></td>
-<td align="right">534</td>
-<td align="right">72</td>
+<td><a href="https://github.com/Williest-Andry"><img src="https://avatars.githubusercontent.com/u/151832923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Williest-Andry"><b>Williest-Andry</b></a><br><sub>&#64;Williest-Andry · 3 followers</sub></td>
+<td align="right"><b>611</b></td>
+<td align="right">490</td>
+<td align="right">109</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -997,15 +997,15 @@
 | 161 | [Nomeny Mitia ANDRIAMAHEVA](https://github.com/Ydiboras04) <sub>&#64;Ydiboras04</sub> | **412** | 380 | 12 | 1 | 0 |
 | 162 | [Ranaivonampoizina Mikajy](https://github.com/gilbert-sudo) <sub>&#64;gilbert-sudo</sub> | **411** | 404 | 0 | 0 | 0 |
 | 163 | [RAFANOMEZANTSOA Zaraniaina Emilson](https://github.com/Zaraniaina) <sub>&#64;Zaraniaina</sub> | **410** | 359 | 37 | 0 | 0 |
-| 164 | [Falinantenaina](https://github.com/falinantenaina) <sub>&#64;falinantenaina</sub> | **407** | 391 | 1 | 0 | 0 |
-| 165 | [Mihary Joel](https://github.com/miharyjoe) <sub>&#64;miharyjoe</sub> | **404** | 394 | 3 | 0 | 0 |
-| 166 | [Micaël Jerry](https://github.com/micael-jerry) <sub>&#64;micael-jerry</sub> | **403** | 368 | 32 | 0 | 0 |
-| 167 | [Doneli Dzyanino](https://github.com/dzyanino) <sub>&#64;dzyanino</sub> | **398** | 374 | 12 | 0 | 5 |
-| 168 | [Jean Diolin RAZAFIMAHATRATRA](https://github.com/Jordio-Dio) <sub>&#64;Jordio-Dio</sub> | **396** | 382 | 1 | 0 | 0 |
-| 169 | [nyamyjese](https://github.com/nyamyjese) <sub>&#64;nyamyjese</sub> | **396** | 316 | 57 | 0 | 0 |
-| 170 | [Henintsoa](https://github.com/HenintsoaJunior) <sub>&#64;HenintsoaJunior</sub> | **395** | 339 | 47 | 0 | 0 |
-| 171 | [Styjii Rht](https://github.com/styjii) <sub>&#64;styjii</sub> | **394** | 377 | 2 | 0 | 0 |
-| 172 | [AINAMBININA Johny Olivier](https://github.com/Johny-olivier) <sub>&#64;Johny-olivier</sub> | **394** | 319 | 41 | 0 | 0 |
+| 164 | [AINAMBININA Johny Olivier](https://github.com/Johny-olivier) <sub>&#64;Johny-olivier</sub> | **408** | 333 | 41 | 0 | 0 |
+| 165 | [Falinantenaina](https://github.com/falinantenaina) <sub>&#64;falinantenaina</sub> | **407** | 391 | 1 | 0 | 0 |
+| 166 | [Mihary Joel](https://github.com/miharyjoe) <sub>&#64;miharyjoe</sub> | **404** | 394 | 3 | 0 | 0 |
+| 167 | [Micaël Jerry](https://github.com/micael-jerry) <sub>&#64;micael-jerry</sub> | **403** | 368 | 32 | 0 | 0 |
+| 168 | [Doneli Dzyanino](https://github.com/dzyanino) <sub>&#64;dzyanino</sub> | **398** | 374 | 12 | 0 | 5 |
+| 169 | [Jean Diolin RAZAFIMAHATRATRA](https://github.com/Jordio-Dio) <sub>&#64;Jordio-Dio</sub> | **396** | 382 | 1 | 0 | 0 |
+| 170 | [nyamyjese](https://github.com/nyamyjese) <sub>&#64;nyamyjese</sub> | **396** | 316 | 57 | 0 | 0 |
+| 171 | [Henintsoa](https://github.com/HenintsoaJunior) <sub>&#64;HenintsoaJunior</sub> | **395** | 339 | 47 | 0 | 0 |
+| 172 | [Styjii Rht](https://github.com/styjii) <sub>&#64;styjii</sub> | **394** | 377 | 2 | 0 | 0 |
 | 173 | [RANDRIAMBOLOLONA Tafita Anaël](https://github.com/tafita37) <sub>&#64;tafita37</sub> | **394** | 278 | 109 | 0 | 0 |
 | 174 | [Ny Antsa](https://github.com/antsamadagascar) <sub>&#64;antsamadagascar</sub> | **392** | 362 | 19 | 1 | 0 |
 | 175 | [Student SAYNA](https://github.com/balisama21) <sub>&#64;balisama21</sub> | **392** | 194 | 197 | 0 | 0 |
@@ -1068,10 +1068,10 @@
 | 232 | [ANDRIAMIHAJA Ainanirina Fanantenana](https://github.com/Fafa008) <sub>&#64;Fafa008</sub> | **281** | 163 | 103 | 1 | 0 |
 | 233 | [Shin](https://github.com/dofu) <sub>&#64;dofu</sub> | **275** | 215 | 49 | 0 | 2 |
 | 234 | [Yonni](https://github.com/YonniVerse) <sub>&#64;YonniVerse</sub> | **274** | 260 | 9 | 0 | 0 |
-| 235 | [Toavina](https://github.com/Toavina-Ambinintsoa) <sub>&#64;Toavina-Ambinintsoa</sub> | **274** | 199 | 52 | 1 | 0 |
-| 236 | [Irzhy Ranaivoarivony](https://github.com/irzhywau) <sub>&#64;irzhywau</sub> | **274** | 162 | 67 | 6 | 39 |
-| 237 | [Abdourahamane AbdelWahab](https://github.com/AbdelWahab28) <sub>&#64;AbdelWahab28</sub> | **272** | 264 | 0 | 0 | 0 |
-| 238 | [HERITIANA Julien](https://github.com/momode12) <sub>&#64;momode12</sub> | **270** | 230 | 22 | 0 | 0 |
+| 235 | [Irzhy Ranaivoarivony](https://github.com/irzhywau) <sub>&#64;irzhywau</sub> | **274** | 162 | 67 | 6 | 39 |
+| 236 | [Abdourahamane AbdelWahab](https://github.com/AbdelWahab28) <sub>&#64;AbdelWahab28</sub> | **272** | 264 | 0 | 0 | 0 |
+| 237 | [HERITIANA Julien](https://github.com/momode12) <sub>&#64;momode12</sub> | **270** | 230 | 22 | 0 | 0 |
+| 238 | [Toavina](https://github.com/Toavina-Ambinintsoa) <sub>&#64;Toavina-Ambinintsoa</sub> | **270** | 196 | 52 | 1 | 0 |
 | 239 | [Idealy Andritiana](https://github.com/LxrdShadow) <sub>&#64;LxrdShadow</sub> | **269** | 231 | 28 | 0 | 0 |
 | 240 | [Jessy Tsiriniaina](https://github.com/JessyTsiriniaina) <sub>&#64;JessyTsiriniaina</sub> | **268** | 194 | 64 | 0 | 3 |
 | 241 | [Avotra Ader](https://github.com/AvotraAder) <sub>&#64;AvotraAder</sub> | **267** | 227 | 26 | 0 | 0 |

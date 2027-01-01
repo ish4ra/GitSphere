@@ -1212,7 +1212,7 @@
 | 562 | [Idriss Ahmad Abou Fakher Hamoud](https://github.com/Drisstein) <sub>&#64;Drisstein</sub> | **6** | 32 | <sub>Senegal</sub> |
 | 563 | [Ishag](https://github.com/shag-limam) <sub>&#64;shag-limam</sub> | **6** | 32 | <sub>Dakar</sub> |
 | 564 | [ByFall Code](https://github.com/ByFallCode) <sub>&#64;ByFallCode</sub> | **6** | 30 | <sub>Dakar, Senegal</sub> |
-| 565 | [Descode313](https://github.com/CheikhMohamedD) <sub>&#64;CheikhMohamedD</sub> | **6** | 29 | <sub>Dakar, Senegal</sub> |
+| 565 | [Descode313](https://github.com/CheikhMohamedD) <sub>&#64;CheikhMohamedD</sub> | **6** | 30 | <sub>Dakar, Senegal</sub> |
 | 566 | [UN JOOP](https://github.com/DiopBassirou) <sub>&#64;DiopBassirou</sub> | **6** | 29 | <sub>Mbour</sub> |
 | 567 | [Babacar Mbengue](https://github.com/babacarMbengue12) <sub>&#64;babacarMbengue12</sub> | **6** | 28 | <sub>Dakar,Sénégal</sub> |
 | 568 | [dakyh](https://github.com/dakyh) <sub>&#64;dakyh</sub> | **6** | 28 | <sub>Dakar</sub> |

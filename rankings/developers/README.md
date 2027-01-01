@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,578** developers ranked
+**250** countries and territories · **168,581** developers ranked
 
 <sub>🟢 174 published · 🟡 76 provisional</sub>
 
@@ -80,10 +80,10 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟢 1,000 | 5.4k | <sub>&#64;Langageneo · 399</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
 | 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 228</sub> |
-| 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 396 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
+| 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 397 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
 | 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 825 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟢 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
-| 33 | 🇧🇮 [Burundi](./burundi.md) | 🟢 694 | 3.3k | <sub>&#64;JovinMtl · 364</sub> |
+| 33 | 🇧🇮 [Burundi](./burundi.md) | 🟢 695 | 3.3k | <sub>&#64;JovinMtl · 364</sub> |
 | 34 | 🇳🇪 [Niger](./niger.md) | 🟢 526 | 3.2k | <sub>&#64;petrozavodsky · 1.2k</sub> |
 | 35 | 🇳🇦 [Namibia](./namibia.md) | 🟢 1,000 | 3.0k | <sub>&#64;dolotech · 185</sub> |
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟢 1,000 | 2.7k | <sub>&#64;Fuzzworth · 243</sub> |
@@ -166,7 +166,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 624</sub> |
 | 48 | 🇰🇵 [North Korea](./north-korea.md) | 🟢 582 | 1.8k | <sub>&#64;lijiaxing1997 · 219</sub> |
 | 49 | 🇧🇹 [Bhutan](./bhutan.md) | 🟢 797 | 1.7k | <sub>&#64;kinleyrabgay · 139</sub> |
-| 50 | 🇧🇳 [Brunei](./brunei.md) | 🟢 361 | 1.0k | <sub>&#64;notanonymouse · 190</sub> |
+| 50 | 🇧🇳 [Brunei](./brunei.md) | 🟢 362 | 1.0k | <sub>&#64;notanonymouse · 190</sub> |
 | 51 | 🇹🇱 [Timor-Leste](./timor-leste.md) | 🟢 227 | 394 | <sub>&#64;Akokonunes · 77</sub> |
 
 ### 🌍 Europe
@@ -250,7 +250,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 14 | 🇬🇩 [Grenada](./grenada.md) | 🟢 1,000 | 5.5k | <sub>&#64;bukosabino · 679</sub> |
 | 15 | 🇵🇦 [Panama](./panama.md) | 🟢 1,000 | 4.4k | <sub>&#64;alebeta06 · 351</sub> |
 | 16 | 🇬🇱 [Greenland](./greenland.md) | 🟢 178 | 3.9k | <sub>&#64;aantoooon · 1.5k</sub> |
-| 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 281 | 3.1k | <sub>&#64;raggi · 912</sub> |
+| 17 | 🇧🇲 [Bermuda](./bermuda.md) | 🟢 281 | 3.1k | <sub>&#64;raggi · 913</sub> |
 | 18 | 🇭🇹 [Haiti](./haiti.md) | 🟢 778 | 3.0k | <sub>&#64;DEVPRIMIS · 321</sub> |
 | 19 | 🇧🇧 [Barbados](./barbados.md) | 🟢 375 | 2.9k | <sub>&#64;daley-mottley · 541</sub> |
 | 20 | 🇧🇸 [Bahamas](./bahamas.md) | 🟢 416 | 1.6k | <sub>&#64;lorant-one · 128</sub> |

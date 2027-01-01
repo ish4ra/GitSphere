@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/emersion"><img src="https://avatars.githubusercontent.com/u/506932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emersion"><b>Simon Ser</b></a><br><sub>&#64;emersion</sub></td>
-<td align="right"><b>2,207</b></td>
+<td align="right"><b>2,208</b></td>
 <td align="right">283</td>
 <td><sub>France</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/deepnight"><img src="https://avatars.githubusercontent.com/u/1671695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deepnight"><b>Sébastien Benard</b></a><br><sub>&#64;deepnight</sub></td>
-<td align="right"><b>1,685</b></td>
+<td align="right"><b>1,686</b></td>
 <td align="right">70</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
@@ -737,7 +737,7 @@
 | 103 | [Stéphane ROBERT](https://github.com/stephrobert) <sub>&#64;stephrobert</sub> | **1,379** | 57 | <sub>Saint Brieuc</sub> |
 | 104 | [Remi](https://github.com/Cadene) <sub>&#64;Cadene</sub> | **1,371** | 102 | <sub>Paris</sub> |
 | 105 | [Julien Az](https://github.com/JustFS) <sub>&#64;JustFS</sub> | **1,350** | 131 | <sub>Bordeaux, France</sub> |
-| 106 | [Xuan-Son Nguyen](https://github.com/ngxson) <sub>&#64;ngxson</sub> | **1,347** | 182 | <sub>France</sub> |
+| 106 | [Xuan-Son Nguyen](https://github.com/ngxson) <sub>&#64;ngxson</sub> | **1,348** | 182 | <sub>France</sub> |
 | 107 | [Aymeric Augustin](https://github.com/aaugustin) <sub>&#64;aaugustin</sub> | **1,327** | 25 | <sub>Paris, France</sub> |
 | 108 | [Martin Görner](https://github.com/martin-gorner) <sub>&#64;martin-gorner</sub> | **1,327** | 6 | <sub>Lyon, France</sub> |
 | 109 | [Cyrille Rossant](https://github.com/rossant) <sub>&#64;rossant</sub> | **1,326** | 86 | <sub>Paris</sub> |
@@ -859,8 +859,8 @@
 | 225 | [Nicolas Perriault](https://github.com/n1k0) <sub>&#64;n1k0</sub> | **774** | 117 | <sub>Montpellier, France</sub> |
 | 226 | [Mia Combeau](https://github.com/mcombeau) <sub>&#64;mcombeau</sub> | **773** | 29 | <sub>Paris, France</sub> |
 | 227 | [ACIDS](https://github.com/acids-ircam) <sub>&#64;acids-ircam</sub> | **771** | 34 | <sub>Paris</sub> |
-| 228 | [Baptiste Arnaud](https://github.com/baptisteArno) <sub>&#64;baptisteArno</sub> | **766** | 149 | <sub>Paris, France</sub> |
-| 229 | [Charles Bochet](https://github.com/charlesBochet) <sub>&#64;charlesBochet</sub> | **766** | 22 | <sub>Paris</sub> |
+| 228 | [Charles Bochet](https://github.com/charlesBochet) <sub>&#64;charlesBochet</sub> | **767** | 22 | <sub>Paris</sub> |
+| 229 | [Baptiste Arnaud](https://github.com/baptisteArno) <sub>&#64;baptisteArno</sub> | **766** | 149 | <sub>Paris, France</sub> |
 | 230 | [Sylvestre Ledru](https://github.com/sylvestre) <sub>&#64;sylvestre</sub> | **765** | 275 | <sub>France</sub> |
 | 231 | [techschool](https://github.com/techschool) <sub>&#64;techschool</sub> | **762** | 3 | <sub>France</sub> |
 | 232 | [Christophe Porteneuve](https://github.com/tdd) <sub>&#64;tdd</sub> | **760** | 76 | <sub>Paris, France</sub> |
@@ -1197,9 +1197,9 @@
 | 547 | [Fredrik Johansson](https://github.com/fredrik-johansson) <sub>&#64;fredrik-johansson</sub> | **365** | 41 | <sub>Bordeaux, France</sub> |
 | 548 | [Arthur Monney](https://github.com/mckenziearts) <sub>&#64;mckenziearts</sub> | **365** | 24 | <sub>Lille, France</sub> |
 | 549 | [Ali Karagoz](https://github.com/alikaragoz) <sub>&#64;alikaragoz</sub> | **364** | 53 | <sub>Angers, France</sub> |
-| 550 | [Vadim Kantorov](https://github.com/vadimkantorov) <sub>&#64;vadimkantorov</sub> | **363** | 99 | <sub>Paris, France</sub> |
-| 551 | [nicolas barradeau](https://github.com/nicoptere) <sub>&#64;nicoptere</sub> | **363** | 39 | <sub>Paris</sub> |
-| 552 | [Rodz Labs](https://github.com/RodZill4) <sub>&#64;RodZill4</sub> | **363** | 32 | <sub>France</sub> |
+| 550 | [Rodz Labs](https://github.com/RodZill4) <sub>&#64;RodZill4</sub> | **364** | 32 | <sub>France</sub> |
+| 551 | [Vadim Kantorov](https://github.com/vadimkantorov) <sub>&#64;vadimkantorov</sub> | **363** | 99 | <sub>Paris, France</sub> |
+| 552 | [nicolas barradeau](https://github.com/nicoptere) <sub>&#64;nicoptere</sub> | **363** | 39 | <sub>Paris</sub> |
 | 553 | [Yanlry](https://github.com/Yanlry) <sub>&#64;Yanlry</sub> | **363** | 28 | <sub>Lille, France</sub> |
 | 554 | [Benjamin Piouffle](https://github.com/Betree) <sub>&#64;Betree</sub> | **362** | 73 | <sub>La Ciotat, France</sub> |
 | 555 | [Alexandre Demode](https://github.com/Alex-D) <sub>&#64;Alex-D</sub> | **362** | 14 | <sub>Lille, France</sub> |

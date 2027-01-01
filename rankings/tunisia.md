@@ -374,7 +374,7 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><img src="https://github.com/YassWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YassWorks/Ally"><b>YassWorks/Ally</b></a><br><sub>A private, provider-agnostic AI agent for your terminal.</sub></td>
+<td><img src="https://github.com/YassWorks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YassWorks/Ally"><b>YassWorks/Ally</b></a><br><sub>A private, provider-agnostic AI agent for your terminal. Edits files, runs commands, searches the web and chats with yo…</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">17</td>
 <td>Python</td>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
-- **Location discovery:** term 5 of 154 in round 1.
+- **Location discovery:** term 6 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

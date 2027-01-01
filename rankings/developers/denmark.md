@@ -938,8 +938,8 @@
 | 296 | [Alex Uldahl Pedersen](https://github.com/uldahlalex) <sub>&#64;uldahlalex</sub> | **130** | 172 | <sub>Denmark</sub> |
 | 297 | [utz82](https://github.com/utz82) <sub>&#64;utz82</sub> | **130** | 28 | <sub>Denmark</sub> |
 | 298 | [Arshad Khan](https://github.com/ar5had) <sub>&#64;ar5had</sub> | **129** | 200 | <sub>Copenhagen</sub> |
-| 299 | [Joseph Petersen](https://github.com/jetersen) <sub>&#64;jetersen</sub> | **129** | 68 | <sub>Denmark</sub> |
-| 300 | [Morten Knudsen](https://github.com/KnudsenMorten) <sub>&#64;KnudsenMorten</sub> | **129** | 40 | <sub>Kolding, Denmark</sub> |
+| 299 | [Joseph Petersen](https://github.com/jetersen) <sub>&#64;jetersen</sub> | **129** | 69 | <sub>Denmark</sub> |
+| 300 | [Morten Knudsen](https://github.com/KnudsenMorten) <sub>&#64;KnudsenMorten</sub> | **129** | 41 | <sub>Kolding, Denmark</sub> |
 | 301 | [Thomas Jensen](https://github.com/tjconcept) <sub>&#64;tjconcept</sub> | **129** | 31 | <sub>Aarhus, Denmark</sub> |
 | 302 | [Harry Vangberg](https://github.com/vangberg) <sub>&#64;vangberg</sub> | **128** | 42 | <sub>Aalborg, Denmark</sub> |
 | 303 | [Marina Vatmakhter](https://github.com/hybridcattt) <sub>&#64;hybridcattt</sub> | **128** | 26 | <sub>Copenhagen</sub> |

@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/Eng-Hasan-Hajjar"><img src="https://avatars.githubusercontent.com/u/110938732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eng-Hasan-Hajjar"><b>Eng Hasan Hajjar</b></a><br><sub>&#64;Eng-Hasan-Hajjar</sub></td>
 <td align="right"><b>124</b></td>
-<td align="right">169</td>
+<td align="right">170</td>
 <td><sub>Aleppo - Syria</sub></td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/MohammedAbdelkarem"><img src="https://avatars.githubusercontent.com/u/152021672?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammedAbdelkarem"><b>Mohammed Abdelkarem</b></a><br><sub>&#64;MohammedAbdelkarem</sub></td>
-<td align="right"><b>51</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">25</td>
 <td><sub>Damascus - Syria</sub></td>
 </tr>

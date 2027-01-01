@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/goldbergyoni"><img src="https://avatars.githubusercontent.com/u/8571500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldbergyoni"><b>Yoni Goldberg</b></a><br><sub>&#64;goldbergyoni</sub></td>
-<td align="right"><b>4,962</b></td>
+<td align="right"><b>4,955</b></td>
 <td align="right">38</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -823,8 +823,8 @@
 | 189 | [Raya Klein](https://github.com/rayahazi) <sub>&#64;rayahazi</sub> | **128** | 15 | <sub>Israel</sub> |
 | 190 | [Yossi Adi](https://github.com/adiyoss) <sub>&#64;adiyoss</sub> | **127** | 29 | <sub>Tel Aviv</sub> |
 | 191 | [Amit Davidson](https://github.com/amit-davidson) <sub>&#64;amit-davidson</sub> | **127** | 15 | <sub>Tel Aviv, Israel</sub> |
-| 192 | [Prof. Adam Kapelner](https://github.com/kapelner) <sub>&#64;kapelner</sub> | **126** | 91 | <sub>Jerusalem, Israel</sub> |
-| 193 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **125** | 185 | <sub>Israel</sub> |
+| 192 | [Prof. Adam Kapelner](https://github.com/kapelner) <sub>&#64;kapelner</sub> | **126** | 92 | <sub>Jerusalem, Israel</sub> |
+| 193 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **125** | 186 | <sub>Israel</sub> |
 | 194 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **125** | 85 | <sub>Israel</sub> |
 | 195 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **125** | 85 | <sub>Israel</sub> |
 | 196 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **125** | 46 | <sub>Israel</sub> |

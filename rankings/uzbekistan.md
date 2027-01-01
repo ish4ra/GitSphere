@@ -284,22 +284,22 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/XusinboyBekchanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XusinboyBekchanov/VisualFBEditor"><b>XusinboyBekchanov/VisualFBEditor</b></a><br><sub>IDE for FreeBasic</sub></td>
-<td align="right"><b>236</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">49</td>
 <td>FreeBASIC</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/skill-conductor"><b>smixs/skill-conductor</b></a><br><sub>Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated…</sub></td>
+<td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
 <td align="right"><b>232</b></td>
-<td align="right">27</td>
+<td align="right">84</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">84</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/skill-conductor"><b>smixs/skill-conductor</b></a><br><sub>Architecture-first skill lifecycle for AI agents. BinEval binary scoring with threshold-blind, cross-family-calibrated…</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | Shell | 2 | ▋ | 1.9k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
 | C++ | 2 | ▋ | 1.0k | #23 <a href="https://github.com/Karimov-Akbar/sa-coop">Karimov-Akbar/sa-coop</a> |
 | Go | 2 | ▋ | 584 | #25 <a href="https://github.com/iota-uz/iota-sdk">iota-uz/iota-sdk</a> |
-| FreeBASIC | 2 | ▋ | 316 | #38 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
+| FreeBASIC | 2 | ▋ | 317 | #38 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▋ | 244 | #51 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | Dart | 2 | ▋ | 221 | #60 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | Vue | 1 | ▎ | 456 | #26 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
@@ -768,7 +768,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 75 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 23 of 147 in round 1.
+- **Location discovery:** term 25 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -978,8 +978,8 @@
 | 336 | [Munkhdelger.D](https://github.com/saanagai) <sub>&#64;saanagai</sub> | **5** | 21 | <sub>Mongolia</sub> |
 | 337 | [Otgonbaatar](https://github.com/ook-cloud) <sub>&#64;ook-cloud</sub> | **5** | 19 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 338 | [Turuu](https://github.com/turuuschs) <sub>&#64;turuuschs</sub> | **5** | 17 | <sub>UB, Mongolia</sub> |
-| 339 | [HelenZaya](https://github.com/HelenZaya) <sub>&#64;HelenZaya</sub> | **5** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 340 | [Bilguun B](https://github.com/bil9uun) <sub>&#64;bil9uun</sub> | **5** | 15 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 339 | [Bilguun B](https://github.com/bil9uun) <sub>&#64;bil9uun</sub> | **5** | 16 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 340 | [HelenZaya](https://github.com/HelenZaya) <sub>&#64;HelenZaya</sub> | **5** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 341 | [Usukhbayar Ganbaatar](https://github.com/Fr099y) <sub>&#64;Fr099y</sub> | **5** | 15 | <sub>Mongolia</sub> |
 | 342 | [Cuz D&#39;cuy](https://github.com/x1aomei) <sub>&#64;x1aomei</sub> | **5** | 15 | <sub>mongolia,ulaanbaator</sub> |
 | 343 | [Bilguun.G](https://github.com/Bilguungantogos) <sub>&#64;Bilguungantogos</sub> | **5** | 13 | <sub>Ulaanbaatar, Mongolia</sub> |

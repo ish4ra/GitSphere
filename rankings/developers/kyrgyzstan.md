@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/YaiLung"><img src="https://avatars.githubusercontent.com/u/124432226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaiLung"><b>Олег Владимирович</b></a><br><sub>&#64;YaiLung</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">22</td>
 <td><sub>Bishkek</sub></td>
 </tr>

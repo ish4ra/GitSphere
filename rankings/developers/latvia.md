@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/oleg-andreyev"><img src="https://avatars.githubusercontent.com/u/1244112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleg-andreyev"><b>Oleg Andreyev</b></a><br><sub>&#64;oleg-andreyev</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">234</td>
-<td><sub>Riga, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/ugisozols"><img src="https://avatars.githubusercontent.com/u/148708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ugisozols"><b>Uģis Ozols</b></a><br><sub>&#64;ugisozols</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">42</td>
 <td><sub>Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/oleg-andreyev"><img src="https://avatars.githubusercontent.com/u/1244112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oleg-andreyev"><b>Oleg Andreyev</b></a><br><sub>&#64;oleg-andreyev</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">234</td>
+<td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1157,7 +1157,7 @@
 | 507 | [Renārs Kudiņš](https://github.com/retriku) <sub>&#64;retriku</sub> | **13** | 69 | <sub>Riga, Latvia</sub> |
 | 508 | [Sergey Telshevsky](https://github.com/vlakarados) <sub>&#64;vlakarados</sub> | **13** | 50 | <sub>Riga, Latvia</sub> |
 | 509 | [RonnyLV](https://github.com/RonnyLV) <sub>&#64;RonnyLV</sub> | **13** | 44 | <sub>Riga, Latvia</sub> |
-| 510 | [Dāvis](https://github.com/dmednis) <sub>&#64;dmednis</sub> | **13** | 42 | <sub>Riga, Latvia</sub> |
+| 510 | [Dāvis](https://github.com/dmednis) <sub>&#64;dmednis</sub> | **13** | 43 | <sub>Riga, Latvia</sub> |
 | 511 | [Vitālijs Gaičuks](https://github.com/vgaicuks) <sub>&#64;vgaicuks</sub> | **13** | 42 | <sub>Riga, Latvia</sub> |
 | 512 | [Anatoliy Korsakov](https://github.com/Akorsa) <sub>&#64;Akorsa</sub> | **13** | 33 | <sub>Riga, Latvia</sub> |
 | 513 | [Miku Laitinen](https://github.com/mlaitinen) <sub>&#64;mlaitinen</sub> | **13** | 31 | <sub>Latvia</sub> |

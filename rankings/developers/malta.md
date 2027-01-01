@@ -304,14 +304,14 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/alchimya"><img src="https://avatars.githubusercontent.com/u/5986857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchimya"><b>Domenico Vacchiano</b></a><br><sub>&#64;alchimya</sub></td>
-<td align="right"><b>59</b></td>
+<td><a href="https://github.com/mccxiv"><img src="https://avatars.githubusercontent.com/u/1700359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mccxiv"><b>Andrea Stella</b></a><br><sub>&#64;mccxiv</sub></td>
+<td align="right"><b>60</b></td>
 <td align="right">45</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/mccxiv"><img src="https://avatars.githubusercontent.com/u/1700359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mccxiv"><b>Andrea Stella</b></a><br><sub>&#64;mccxiv</sub></td>
+<td><a href="https://github.com/alchimya"><img src="https://avatars.githubusercontent.com/u/5986857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchimya"><b>Domenico Vacchiano</b></a><br><sub>&#64;alchimya</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">45</td>
 <td><sub>Malta</sub></td>

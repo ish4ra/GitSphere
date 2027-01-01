@@ -6,9 +6,9 @@
 "terms": {"count":80,"fingerprint":"80:547a2d31"},
 "termIndex": 12,
 "specIndex": 0,
-"active": {"term":"Montevideo","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:05:58.324Z","stats":{"splits":31,"leaves":31,"pages":143}},
+"active": {"term":"Montevideo","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:32:59Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:05:58.324Z","stats":{"splits":31,"leaves":31,"pages":149}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":558,"pages":464,"accounts":18317},
+"stats": {"requests":564,"pages":470,"accounts":18617},
 "updatedAt": "2026-12-26T10:07:39.042Z"
 }

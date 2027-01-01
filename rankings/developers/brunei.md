@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 361</sub> | <a href="../contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
+| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 362</sub> | <a href="../contributors/brunei.md">🔥<br><sub>Contributors</sub><br><sub>🟡 107</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>361</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>362</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;31&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BN.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–361
+### Ranks 101–362
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–361</b></summary>
+<summary><b>Ranks 251–362</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -977,30 +977,31 @@
 | 335 | [danialyusuf-wq](https://github.com/danialyusuf-wq) <sub>&#64;danialyusuf-wq</sub> | **0** | 0 | <sub>Brunei</sub> |
 | 336 | [EGNC Ammar](https://github.com/egnc-ammar) <sub>&#64;egnc-ammar</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
 | 337 | [FJTechnologyBN](https://github.com/FJTechnology) <sub>&#64;FJTechnology</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 338 | [HellzeqPB](https://github.com/HellzeqPB) <sub>&#64;HellzeqPB</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
-| 339 | [ISO Digital](https://github.com/isodigitalgroup) <sub>&#64;isodigitalgroup</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 340 | [Kadir Zaini](https://github.com/KadirZaini) <sub>&#64;KadirZaini</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 341 | [Nurariffin Bin Mansor](https://github.com/Krozo4498) <sub>&#64;Krozo4498</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 342 | [LawSipCafe2425](https://github.com/LawSipCafe2425) <sub>&#64;LawSipCafe2425</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
-| 343 | [JPY](https://github.com/lenardrecto24-pixel) <sub>&#64;lenardrecto24-pixel</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 344 | [Ms Liyanajd](https://github.com/Liyanajd) <sub>&#64;Liyanajd</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 345 | [Mirza Muqri](https://github.com/MirzaMuqri-Imagine) <sub>&#64;MirzaMuqri-Imagine</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 346 | [deru](https://github.com/moidori) <sub>&#64;moidori</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 347 | [Myo Thura Maung](https://github.com/Myotm18) <sub>&#64;Myotm18</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 348 | [nezousv](https://github.com/nezousv) <sub>&#64;nezousv</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 349 | [norbayu hj ibrahim](https://github.com/norbayu) <sub>&#64;norbayu</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
-| 350 | [Rajakabdhamid](https://github.com/Rajakhamid) <sub>&#64;Rajakhamid</sub> | **0** | 0 | <sub>Bandar seri Begawan</sub> |
-| 351 | [Yazid](https://github.com/Raptor224) <sub>&#64;Raptor224</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 352 | [rava8xhglvy](https://github.com/rava8xhglvy) <sub>&#64;rava8xhglvy</sub> | **0** | 0 | <sub>Bandar Seri Begawan, Brunei</sub> |
-| 353 | [Muhammad Abdus Salam](https://github.com/Salambrunei) <sub>&#64;Salambrunei</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 354 | [A͎͍͐s͎͍͐h͎͍͐r͎͍͐a͎͍͐f͎͍͐ S͎͍͐h͎͍͐e͎͍͐k͎…](https://github.com/sf61) <sub>&#64;sf61</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 355 | [skyneps](https://github.com/skyneps) <sub>&#64;skyneps</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 356 | [ksyhmii](https://github.com/syhmiiv) <sub>&#64;syhmiiv</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 357 | [Muhammad Rafiq&#39; bin Zaini](https://github.com/tarobuscat) <sub>&#64;tarobuscat</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 358 | [TGS-admn](https://github.com/TGS-admn) <sub>&#64;TGS-admn</sub> | **0** | 0 | <sub>Brunei</sub> |
-| 359 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
-| 360 | [Zara Laila Cheong](https://github.com/zaralaila) <sub>&#64;zaralaila</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
-| 361 | [Awangku Zawirul Akmal](https://github.com/zawirulakmal) <sub>&#64;zawirulakmal</sub> | **0** | 0 | <sub>Brunei Darussalam, Kuala Belait…</sub> |
+| 338 | [hanah-itpss](https://github.com/hanah-itpss) <sub>&#64;hanah-itpss</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
+| 339 | [HellzeqPB](https://github.com/HellzeqPB) <sub>&#64;HellzeqPB</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
+| 340 | [ISO Digital](https://github.com/isodigitalgroup) <sub>&#64;isodigitalgroup</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 341 | [Kadir Zaini](https://github.com/KadirZaini) <sub>&#64;KadirZaini</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 342 | [Nurariffin Bin Mansor](https://github.com/Krozo4498) <sub>&#64;Krozo4498</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 343 | [LawSipCafe2425](https://github.com/LawSipCafe2425) <sub>&#64;LawSipCafe2425</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
+| 344 | [JPY](https://github.com/lenardrecto24-pixel) <sub>&#64;lenardrecto24-pixel</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 345 | [Ms Liyanajd](https://github.com/Liyanajd) <sub>&#64;Liyanajd</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 346 | [Mirza Muqri](https://github.com/MirzaMuqri-Imagine) <sub>&#64;MirzaMuqri-Imagine</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 347 | [deru](https://github.com/moidori) <sub>&#64;moidori</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 348 | [Myo Thura Maung](https://github.com/Myotm18) <sub>&#64;Myotm18</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 349 | [nezousv](https://github.com/nezousv) <sub>&#64;nezousv</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 350 | [norbayu hj ibrahim](https://github.com/norbayu) <sub>&#64;norbayu</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
+| 351 | [Rajakabdhamid](https://github.com/Rajakhamid) <sub>&#64;Rajakhamid</sub> | **0** | 0 | <sub>Bandar seri Begawan</sub> |
+| 352 | [Yazid](https://github.com/Raptor224) <sub>&#64;Raptor224</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 353 | [rava8xhglvy](https://github.com/rava8xhglvy) <sub>&#64;rava8xhglvy</sub> | **0** | 0 | <sub>Bandar Seri Begawan, Brunei</sub> |
+| 354 | [Muhammad Abdus Salam](https://github.com/Salambrunei) <sub>&#64;Salambrunei</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 355 | [A͎͍͐s͎͍͐h͎͍͐r͎͍͐a͎͍͐f͎͍͐ S͎͍͐h͎͍͐e͎͍͐k͎…](https://github.com/sf61) <sub>&#64;sf61</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 356 | [skyneps](https://github.com/skyneps) <sub>&#64;skyneps</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 357 | [ksyhmii](https://github.com/syhmiiv) <sub>&#64;syhmiiv</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 358 | [Muhammad Rafiq&#39; bin Zaini](https://github.com/tarobuscat) <sub>&#64;tarobuscat</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 359 | [TGS-admn](https://github.com/TGS-admn) <sub>&#64;TGS-admn</sub> | **0** | 0 | <sub>Brunei</sub> |
+| 360 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **0** | 0 | <sub>Bandar Seri Begawan</sub> |
+| 361 | [Zara Laila Cheong](https://github.com/zaralaila) <sub>&#64;zaralaila</sub> | **0** | 0 | <sub>Brunei Darussalam</sub> |
+| 362 | [Awangku Zawirul Akmal](https://github.com/zawirulakmal) <sub>&#64;zawirulakmal</sub> | **0** | 0 | <sub>Brunei Darussalam, Kuala Belait…</sub> |
 
 </details>
 
@@ -1011,8 +1012,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Bandar Seri Begawan | 25 | ████████ | #28 <a href="https://github.com/MadHazz">&#64;MadHazz</a> |
-| Brunei (BN) | 3 | █ | #284 <a href="https://github.com/usheenesdeadasted">&#64;usheenesdeadasted</a> |
+| Bandar Seri Begawan | 26 | ████████ | #28 <a href="https://github.com/MadHazz">&#64;MadHazz</a> |
+| Brunei (BN) | 3 | ▉ | #284 <a href="https://github.com/usheenesdeadasted">&#64;usheenesdeadasted</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1023,7 +1024,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 361 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 362 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/tim-smart"><img src="https://avatars.githubusercontent.com/u/40680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tim-smart"><b>Tim</b></a><br><sub>&#64;tim-smart</sub></td>
-<td align="right"><b>913</b></td>
+<td align="right"><b>912</b></td>
 <td align="right">230</td>
 <td><sub>Tauranga, New Zealand</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [Richard Schneider](https://github.com/richardschneider) <sub>&#64;richardschneider</sub> | **125** | 92 | <sub>Alive and well in Whangaroa Har…</sub> |
 | 248 | [Neo Sun](https://github.com/sunhuachuang) <sub>&#64;sunhuachuang</sub> | **125** | 84 | <sub>Auckland, NZ</sub> |
 | 249 | [Chris Barrett](https://github.com/chrisbarrett) <sub>&#64;chrisbarrett</sub> | **125** | 69 | <sub>Auckland, NZ</sub> |
-| 250 | [Ruslan Golovinskii](https://github.com/golxzn) <sub>&#64;golxzn</sub> | **125** | 40 | <sub>Auckland, New Zealand</sub> |
+| 250 | [Ruslan Golovinskii](https://github.com/golxzn) <sub>&#64;golxzn</sub> | **125** | 41 | <sub>Auckland, New Zealand</sub> |
 
 </details>
 
@@ -1184,7 +1184,7 @@
 | 534 | [Sean Harvey](https://github.com/halkyon) <sub>&#64;halkyon</sub> | **64** | 43 | <sub>New Zealand</sub> |
 | 535 | [Dominic Scheirlinck](https://github.com/dominics) <sub>&#64;dominics</sub> | **64** | 42 | <sub>Auckland, New Zealand</sub> |
 | 536 | [Amanda Wagener](https://github.com/awagener) <sub>&#64;awagener</sub> | **64** | 29 | <sub>New Zealand</sub> |
-| 537 | [Maurice van Cooten](https://github.com/mauricevancooten) <sub>&#64;mauricevancooten</sub> | **64** | 17 | <sub>Auckland, New Zealand</sub> |
+| 537 | [Maurice V](https://github.com/mauricevancooten) <sub>&#64;mauricevancooten</sub> | **64** | 17 | <sub>Auckland, New Zealand</sub> |
 | 538 | [Anthony R Davidson](https://github.com/davan690) <sub>&#64;davan690</sub> | **63** | 644 | <sub>New Zealand</sub> |
 | 539 | [Elliott.Wen](https://github.com/elliott-wen) <sub>&#64;elliott-wen</sub> | **63** | 129 | <sub>New Zealand</sub> |
 | 540 | [Jay Harris](https://github.com/fallaciousreasoning) <sub>&#64;fallaciousreasoning</sub> | **63** | 121 | <sub>Christchurch, New Zealand</sub> |

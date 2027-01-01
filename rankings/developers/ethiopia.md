@@ -734,10 +734,10 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Besufekad Negussie Gebregziabher](https://github.com/abuti) <sub>&#64;abuti</sub> | **132** | 23 | <sub>Ethiopia</sub> |
 | 102 | [Tadaeel Shewarega](https://github.com/iamTadaeltadi) <sub>&#64;iamTadaeltadi</sub> | **130** | 47 | <sub>Ethiopia</sub> |
-| 103 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **125** | 23 | <sub>Addis Ababa</sub> |
-| 104 | [Amanuael Kebede](https://github.com/Manuel-heav) <sub>&#64;Manuel-heav</sub> | **124** | 109 | <sub>Addis Ababa, Ethiopia</sub> |
-| 105 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 89 | <sub>Ethiopia , Addis Ababa</sub> |
-| 106 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **123** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
+| 103 | [Amanuael Kebede](https://github.com/Manuel-heav) <sub>&#64;Manuel-heav</sub> | **124** | 109 | <sub>Addis Ababa, Ethiopia</sub> |
+| 104 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 89 | <sub>Ethiopia , Addis Ababa</sub> |
+| 105 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **123** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
+| 106 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **123** | 23 | <sub>Addis Ababa</sub> |
 | 107 | [Abdulfetah Jemal](https://github.com/Abdulfetahjemal) <sub>&#64;Abdulfetahjemal</sub> | **122** | 5 | <sub>Addis Ababa, Ethiopia</sub> |
 | 108 | [KALEB DAWIT](https://github.com/kaleb2343) <sub>&#64;kaleb2343</sub> | **122** | 5 | <sub>ETHIOPIA , ADDIS ABABA</sub> |
 | 109 | [Aysanew Yonas](https://github.com/aysi143) <sub>&#64;aysi143</sub> | **121** | 95 | <sub>Addis Ababa</sub> |
@@ -1670,7 +1670,7 @@
 | Addis Abeba | 20 | ▎ | #47 <a href="https://github.com/SamAsEnd">&#64;SamAsEnd</a> |
 | Adama | 15 | ▎ | #69 <a href="https://github.com/noble-ch">&#64;noble-ch</a> |
 | Addis Ababa Ethiopia | 9 | ▏ | #9 <a href="https://github.com/bayisagit">&#64;bayisagit</a> |
-| Bahir Dar | 9 | ▏ | #106 <a href="https://github.com/jenberu">&#64;jenberu</a> |
+| Bahir Dar | 9 | ▏ | #105 <a href="https://github.com/jenberu">&#64;jenberu</a> |
 | Jimma | 6 | ▏ | #62 <a href="https://github.com/bonatolasa">&#64;bonatolasa</a> |
 | Dire Dawa | 5 | ▏ | #303 <a href="https://github.com/zdnahom">&#64;zdnahom</a> |
 | Debre Berhan | 4 | ▏ | #71 <a href="https://github.com/Bushra-KB">&#64;Bushra-KB</a> |

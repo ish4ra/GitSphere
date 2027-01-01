@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/ABGEO"><img src="https://avatars.githubusercontent.com/u/19558543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABGEO"><b>Temuri Takalandze</b></a><br><sub>&#64;ABGEO</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><a href="https://github.com/watscho"><img src="https://avatars.githubusercontent.com/u/35995947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watscho"><b>vacho</b></a><br><sub>&#64;watscho</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Tbilisi, Georgia.</sub></td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.2k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MH.json">JSON</a>
 
 </div>
 
@@ -87,31 +87,31 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/blood-scanner"><b>hashgraph-online/blood-scanner</b></a><br><sub>Security scanner and linter for the Blood programming language (blood-lang). Static analysis checks Blood packages and…</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">7</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><img src="https://github.com/Charles-Hello.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Charles-Hello/rustv8"><b>Charles-Hello/rustv8</b></a><br><sub>ast完整视频课程学习，魔改浏览器chromium，通杀全网devtool检测，某音jsvmp解释器、recaptcha、cf、阿里x82y231纯算,阿里滑块234,140算法，瑞数6vmp全套，京东，小红书x-s,x-comm,头条、…</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/portable-lce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portable-lce/portable-lce"><b>portable-lce/portable-lce</b></a><br><sub>Portable version of your favorite block game.</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/skill-publish"><b>hashgraph-online/skill-publish</b></a><br><sub>GitHub Action and CLI to validate, monitor, and publish verifiable skills (SKILL.md) via Registry Broker</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/blood-scanner"><b>hashgraph-online/blood-scanner</b></a><br><sub>Security scanner and linter for the Blood programming language (blood-lang). Static analysis checks Blood packages and…</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 41 | ████████ | 3.8k | #1 <a href="https://github.com/hashgraph-online/awesome-codex-plugins">hashgraph-online/awesome-codex-plugins</a> |
 | TypeScript | 15 | ██▉ | 1.8k | #4 <a href="https://github.com/hashgraph-online/standards-sdk">hashgraph-online/standards-sdk</a> |
-| No language detected | 14 | ██▊ | 1.2k | #6 <a href="https://github.com/hashgraph-online/awesome-blood">hashgraph-online/awesome-blood</a> |
-| JavaScript | 8 | █▌ | 210 | #12 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
-| C++ | 6 | █▏ | 306 | #11 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
+| No language detected | 14 | ██▊ | 1.4k | #6 <a href="https://github.com/hashgraph-online/awesome-blood">hashgraph-online/awesome-blood</a> |
+| JavaScript | 8 | █▌ | 210 | #13 <a href="https://github.com/hashgraph-online/skill-publish">hashgraph-online/skill-publish</a> |
+| C++ | 6 | █▏ | 306 | #12 <a href="https://github.com/portable-lce/portable-lce">portable-lce/portable-lce</a> |
 | Objective-C | 4 | ▊ | 83 | #16 <a href="https://github.com/Naville/WallpaperKit">Naville/WallpaperKit</a> |
 | C | 3 | ▋ | 84 | #15 <a href="https://github.com/Naville/MobileGestaltHooking">Naville/MobileGestaltHooking</a> |
 | Rust | 2 | ▍ | 1.3k | #3 <a href="https://github.com/hashgraph-online/hol-guard">hashgraph-online/hol-guard</a> |

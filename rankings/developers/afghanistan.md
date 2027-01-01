@@ -998,8 +998,8 @@
 | 356 | [Mohammad Ehsan Nicksarisht](https://github.com/Ehsan2022) <sub>&#64;Ehsan2022</sub> | **13** | 45 | <sub>Afghanistan</sub> |
 | 357 | [sohaehrari](https://github.com/sohaehrari) <sub>&#64;sohaehrari</sub> | **13** | 38 | <sub>herat, Afghanistan</sub> |
 | 358 | [Alisina Sadat](https://github.com/alisina123) <sub>&#64;alisina123</sub> | **13** | 34 | <sub>Kabul</sub> |
-| 359 | [Muhammad Elias Muhammadi](https://github.com/Muhammad-Elias-Muhammadi) <sub>&#64;Muhammad-Elias-Muhammadi</sub> | **13** | 28 | <sub>Afghanistan/Kabul</sub> |
-| 360 | [Benazir Hedayat](https://github.com/behedayat) <sub>&#64;behedayat</sub> | **13** | 27 | <sub>Kabul, Afghanistan</sub> |
+| 359 | [Benazir Hedayat](https://github.com/behedayat) <sub>&#64;behedayat</sub> | **13** | 27 | <sub>Kabul, Afghanistan</sub> |
+| 360 | [Muhammad Elias Muhammadi](https://github.com/Muhammad-Elias-Muhammadi) <sub>&#64;Muhammad-Elias-Muhammadi</sub> | **13** | 26 | <sub>Afghanistan/Kabul</sub> |
 | 361 | [noorzaie](https://github.com/noorzaie) <sub>&#64;noorzaie</sub> | **13** | 23 | <sub>Afghanistan</sub> |
 | 362 | [Shokrullah Haqdost](https://github.com/ShokrullahHaqdost) <sub>&#64;ShokrullahHaqdost</sub> | **13** | 23 | <sub>Kabul,Afghnistan</sub> |
 | 363 | [Timor shah Tahib](https://github.com/timorshahtahib) <sub>&#64;timorshahtahib</sub> | **13** | 18 | <sub>Herat, Afghanistan</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,045 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 153 of 171 in round 1.
+- Organizations are excluded. 2,044 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 156 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

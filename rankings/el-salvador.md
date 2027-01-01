@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/zhm-real.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhm-real/CurvesGenerator"><b>zhm-real/CurvesGenerator</b></a><br><sub>Common used curves for motion planning.</sub></td>
-<td align="right"><b>242</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>

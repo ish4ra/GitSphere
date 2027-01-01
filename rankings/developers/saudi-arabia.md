@@ -733,9 +733,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Mohammed Faleh](https://github.com/M7medfaleh) <sub>&#64;M7medfaleh</sub> | **129** | 18 | <sub>Saudi Arabia</sub> |
-| 102 | [Khatab Wedatalla](https://github.com/khatabwedaa) <sub>&#64;khatabwedaa</sub> | **127** | 20 | <sub>Riyadh, Saudi Arabia</sub> |
-| 103 | [Amnash Anwar](https://github.com/amnashanwar) <sub>&#64;amnashanwar</sub> | **126** | 131 | <sub>Saudi Arabia</sub> |
-| 104 | [BrCraft131313 🇸🇦](https://github.com/BrCraft131313) <sub>&#64;BrCraft131313</sub> | **126** | 22 | <sub>Saudi Arabia</sub> |
+| 102 | [BrCraft131313 🇸🇦](https://github.com/BrCraft131313) <sub>&#64;BrCraft131313</sub> | **128** | 23 | <sub>Saudi Arabia</sub> |
+| 103 | [Khatab Wedatalla](https://github.com/khatabwedaa) <sub>&#64;khatabwedaa</sub> | **127** | 20 | <sub>Riyadh, Saudi Arabia</sub> |
+| 104 | [Amnash Anwar](https://github.com/amnashanwar) <sub>&#64;amnashanwar</sub> | **126** | 131 | <sub>Saudi Arabia</sub> |
 | 105 | [zeeshan](https://github.com/Zeeshan138063) <sub>&#64;Zeeshan138063</sub> | **125** | 361 | <sub>Saudi Arabia</sub> |
 | 106 | [Timofey Mukha](https://github.com/timofeymukha) <sub>&#64;timofeymukha</sub> | **125** | 51 | <sub>Thuwal</sub> |
 | 107 | [Rayed Alrashed](https://github.com/rayed) <sub>&#64;rayed</sub> | **125** | 21 | <sub>Riyadh Saudi Arabia</sub> |

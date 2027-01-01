@@ -769,7 +769,7 @@
 | 135 | [Dinesh Singh Dhami](https://github.com/dineshsinghdhami) <sub>&#64;dineshsinghdhami</sub> | **127** | 25 | <sub>Kathmandu, Nepal</sub> |
 | 136 | [Yadab Raj Ojha](https://github.com/yrojha4ever) <sub>&#64;yrojha4ever</sub> | **126** | 100 | <sub>Kathmandu, Nepal</sub> |
 | 137 | [Santosh Bhandari](https://github.com/bsantosh909) <sub>&#64;bsantosh909</sub> | **125** | 96 | <sub>Kathmandu, Nepal</sub> |
-| 138 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **125** | 88 | <sub>Kathmandu, Nepal</sub> |
+| 138 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **125** | 89 | <sub>Kathmandu, Nepal</sub> |
 | 139 | [Aashish KC](https://github.com/kcaashish) <sub>&#64;kcaashish</sub> | **124** | 46 | <sub>Kathmandu, Nepal</sub> |
 | 140 | [Pankaj Koirala](https://github.com/koiralapankaj7) <sub>&#64;koiralapankaj7</sub> | **122** | 113 | <sub>Kathmandu Nepal</sub> |
 | 141 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **121** | 22 | <sub>Nepal</sub> |
@@ -1100,8 +1100,8 @@
 | 458 | [legendjs](https://github.com/legend-js-dev) <sub>&#64;legend-js-dev</sub> | **54** | 17 | <sub>Nepal</sub> |
 | 459 | [Rachana Paudel](https://github.com/rachana-paudel) <sub>&#64;rachana-paudel</sub> | **54** | 8 | <sub>Kathmandu, Nepal</sub> |
 | 460 | [Ganesh K.](https://github.com/gkunwar) <sub>&#64;gkunwar</sub> | **53** | 119 | <sub>Kathmandu, Nepal</sub> |
-| 461 | [Bipin Manandhar](https://github.com/bipinmdr07) <sub>&#64;bipinmdr07</sub> | **53** | 83 | <sub>Nepal</sub> |
-| 462 | [Bimal Dhital](https://github.com/833M0L3) <sub>&#64;833M0L3</sub> | **53** | 82 | <sub>Nepal</sub> |
+| 461 | [Bimal Dhital](https://github.com/833M0L3) <sub>&#64;833M0L3</sub> | **53** | 83 | <sub>Nepal</sub> |
+| 462 | [Bipin Manandhar](https://github.com/bipinmdr07) <sub>&#64;bipinmdr07</sub> | **53** | 83 | <sub>Nepal</sub> |
 | 463 | [Yuba Raj Kalathoki](https://github.com/yubarajkalathoki) <sub>&#64;yubarajkalathoki</sub> | **53** | 68 | <sub>Nepal</sub> |
 | 464 | [Bishal Pahari](https://github.com/Bishal-Pahari) <sub>&#64;Bishal-Pahari</sub> | **53** | 56 | <sub>Kathmandu, Nepal</sub> |
 | 465 | [Pramod Laha](https://github.com/pramodlaha08) <sub>&#64;pramodlaha08</sub> | **53** | 47 | <sub>Nepal</sub> |

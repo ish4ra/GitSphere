@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/fatihacet"><img src="https://avatars.githubusercontent.com/u/712419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatihacet"><b>Fatih Acet</b></a><br><sub>&#64;fatihacet</sub></td>
-<td align="right"><b>2,730</b></td>
+<td align="right"><b>2,729</b></td>
 <td align="right">76</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/dirkjanm"><img src="https://avatars.githubusercontent.com/u/1773762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dirkjanm"><b>Dirk-jan</b></a><br><sub>&#64;dirkjanm</sub></td>
-<td align="right"><b>2,522</b></td>
+<td align="right"><b>2,521</b></td>
 <td align="right">47</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
