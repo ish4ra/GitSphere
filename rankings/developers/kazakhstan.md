@@ -845,13 +845,13 @@
 | 211 | [Dossan Alseiit](https://github.com/dossanalseiit) <sub>&#64;dossanalseiit</sub> | **44** | 12 | <sub>Astana, Kazakhstan</sub> |
 | 212 | [Andrey Korablin](https://github.com/monaxide) <sub>&#64;monaxide</sub> | **44** | 6 | <sub>Almaty</sub> |
 | 213 | [Vladimir Solodkov](https://github.com/VladimirSolo) <sub>&#64;VladimirSolo</sub> | **43** | 117 | <sub>Kazakhstan</sub> |
-| 214 | [mfhonley](https://github.com/mfhonley) <sub>&#64;mfhonley</sub> | **43** | 32 | <sub>Kazakhstan</sub> |
-| 215 | [yu.lexa](https://github.com/Yuliya-Shamshiyeva) <sub>&#64;Yuliya-Shamshiyeva</sub> | **43** | 23 | <sub>Kazakhstan</sub> |
-| 216 | [TensorForger](https://github.com/tensorforger) <sub>&#64;tensorforger</sub> | **43** | 11 | <sub>Astana, Kazakhstan</sub> |
-| 217 | [tektology](https://github.com/mduisenov) <sub>&#64;mduisenov</sub> | **43** | 0 | <sub>Alma-ata</sub> |
-| 218 | [Nurmukhammed](https://github.com/nuromirzak) <sub>&#64;nuromirzak</sub> | **42** | 53 | <sub>Kazakhstan</sub> |
-| 219 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **42** | 49 | <sub>Almaty, Kazakhstan</sub> |
-| 220 | [Mukhammedali Beriktassuly](https://github.com/beriktassuly) <sub>&#64;beriktassuly</sub> | **42** | 48 | <sub>Astana, Kazakhstan</sub> |
+| 214 | [Mukhammedali Beriktassuly](https://github.com/beriktassuly) <sub>&#64;beriktassuly</sub> | **43** | 50 | <sub>Astana, Kazakhstan</sub> |
+| 215 | [mfhonley](https://github.com/mfhonley) <sub>&#64;mfhonley</sub> | **43** | 32 | <sub>Kazakhstan</sub> |
+| 216 | [yu.lexa](https://github.com/Yuliya-Shamshiyeva) <sub>&#64;Yuliya-Shamshiyeva</sub> | **43** | 23 | <sub>Kazakhstan</sub> |
+| 217 | [TensorForger](https://github.com/tensorforger) <sub>&#64;tensorforger</sub> | **43** | 11 | <sub>Astana, Kazakhstan</sub> |
+| 218 | [tektology](https://github.com/mduisenov) <sub>&#64;mduisenov</sub> | **43** | 0 | <sub>Alma-ata</sub> |
+| 219 | [Nurmukhammed](https://github.com/nuromirzak) <sub>&#64;nuromirzak</sub> | **42** | 53 | <sub>Kazakhstan</sub> |
+| 220 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **42** | 49 | <sub>Almaty, Kazakhstan</sub> |
 | 221 | [Beknur](https://github.com/mrbelka12000) <sub>&#64;mrbelka12000</sub> | **42** | 46 | <sub>Kazakhstan/Astana</sub> |
 | 222 | [Vladislav](https://github.com/Lazynx) <sub>&#64;Lazynx</sub> | **42** | 39 | <sub>Almaty Kazakhstan</sub> |
 | 223 | [Anuar Suleimenov](https://github.com/treoa) <sub>&#64;treoa</sub> | **42** | 37 | <sub>Kazakhstan</sub> |

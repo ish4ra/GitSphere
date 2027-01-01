@@ -269,7 +269,7 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Dev4Bht"><img src="https://avatars.githubusercontent.com/u/219616033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev4Bht"><b>Phurpa</b></a><br><sub>&#64;Dev4Bht · 7 followers</sub></td>
+<td><a href="https://github.com/Dev4Bht"><img src="https://avatars.githubusercontent.com/u/219616033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev4Bht"><b>Phurpa</b></a><br><sub>&#64;Dev4Bht · 8 followers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">117</td>
 <td align="right">5</td>
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Rinchencoding"><img src="https://avatars.githubusercontent.com/u/233122692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rinchencoding"><b>Rinchen Dawa</b></a><br><sub>&#64;Rinchencoding · 2 followers</sub></td>
+<td><a href="https://github.com/Rinchencoding"><img src="https://avatars.githubusercontent.com/u/233122692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rinchencoding"><b>Rinchen Dawa</b></a><br><sub>&#64;Rinchencoding · 3 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">46</td>
 <td align="right">2</td>

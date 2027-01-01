@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/JoviDeCroock"><img src="https://avatars.githubusercontent.com/u/17125876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoviDeCroock"><b>Jovi De Croock</b></a><br><sub>&#64;JoviDeCroock</sub></td>
-<td align="right"><b>786</b></td>
+<td align="right"><b>787</b></td>
 <td align="right">308</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/burtenshaw"><img src="https://avatars.githubusercontent.com/u/19620375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burtenshaw"><b>burtenshaw</b></a><br><sub>&#64;burtenshaw</sub></td>
-<td align="right"><b>736</b></td>
+<td align="right"><b>735</b></td>
 <td align="right">96</td>
 <td><sub>Brussels</sub></td>
 </tr>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/ja7ad"><img src="https://avatars.githubusercontent.com/u/56496801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ja7ad"><b>Javad Rajabzadeh</b></a><br><sub>&#64;ja7ad</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">224</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/lynn"><img src="https://avatars.githubusercontent.com/u/16232127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynn"><b>Lynn</b></a><br><sub>&#64;lynn</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">188</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

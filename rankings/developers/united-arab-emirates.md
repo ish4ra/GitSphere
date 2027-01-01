@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/anefzaoui"><img src="https://avatars.githubusercontent.com/u/1832078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anefzaoui"><b>Ahmed Nefzaoui</b></a><br><sub>&#64;anefzaoui</sub></td>
-<td align="right"><b>697</b></td>
+<td align="right"><b>698</b></td>
 <td align="right">133</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>

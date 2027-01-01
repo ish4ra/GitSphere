@@ -1052,8 +1052,8 @@
 | 216 | [Kerim Nuryyev](https://github.com/Kerim-N) <sub>&#64;Kerim-N</sub> | **13** | 11 | 0 | 0 | 0 |
 | 217 | [Emir Merdanov](https://github.com/Merdanov11) <sub>&#64;Merdanov11</sub> | **13** | 11 | 0 | 0 | 0 |
 | 218 | [Mekan Hojaberdiev](https://github.com/merri23) <sub>&#64;merri23</sub> | **13** | 10 | 0 | 0 | 0 |
-| 219 | [Rahman Gurbanmuhammedow](https://github.com/kleemannn) <sub>&#64;kleemannn</sub> | **13** | 9 | 0 | 0 | 0 |
-| 220 | [ruthless](https://github.com/WelmyratDev) <sub>&#64;WelmyratDev</sub> | **13** | 9 | 1 | 0 | 0 |
+| 219 | [ruthless](https://github.com/WelmyratDev) <sub>&#64;WelmyratDev</sub> | **13** | 9 | 1 | 0 | 0 |
+| 220 | [Rahman Gurbanmuhammedow](https://github.com/kleemannn) <sub>&#64;kleemannn</sub> | **13** | 9 | 0 | 0 | 0 |
 | 221 | [Enza](https://github.com/enzadevs) <sub>&#64;enzadevs</sub> | **13** | 8 | 0 | 0 | 0 |
 | 222 | [FocusDev](https://github.com/focusdev2024) <sub>&#64;focusdev2024</sub> | **13** | 6 | 0 | 0 | 0 |
 | 223 | [Penguin](https://github.com/Didar99) <sub>&#64;Didar99</sub> | **12** | 12 | 0 | 0 | 0 |

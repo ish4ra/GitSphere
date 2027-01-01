@@ -1122,9 +1122,9 @@
 | 480 | [Hadi Hamoud](https://github.com/hadikhamoud) <sub>&#64;hadikhamoud</sub> | **10** | 52 | <sub>Beirut, Lebanon</sub> |
 | 481 | [Mohamad Tarhini](https://github.com/MhdTarhini) <sub>&#64;MhdTarhini</sub> | **10** | 42 | <sub>Beirut,Lebanon</sub> |
 | 482 | [Omair Khoder](https://github.com/OmAiR1Kh) <sub>&#64;OmAiR1Kh</sub> | **10** | 35 | <sub>Tripoli, Lebanon</sub> |
-| 483 | [Amen](https://github.com/amen6) <sub>&#64;amen6</sub> | **10** | 31 | <sub>Lebanon</sub> |
-| 484 | [Ramzi Rich](https://github.com/ramzirich) <sub>&#64;ramzirich</sub> | **10** | 31 | <sub>Sidon, Lebanon</sub> |
-| 485 | [Pierre Sabbagh](https://github.com/sabbaghpierre) <sub>&#64;sabbaghpierre</sub> | **10** | 31 | <sub>Biaqout, Lebanon</sub> |
+| 483 | [Pierre Sabbagh](https://github.com/sabbaghpierre) <sub>&#64;sabbaghpierre</sub> | **10** | 32 | <sub>Biaqout, Lebanon</sub> |
+| 484 | [Amen](https://github.com/amen6) <sub>&#64;amen6</sub> | **10** | 31 | <sub>Lebanon</sub> |
+| 485 | [Ramzi Rich](https://github.com/ramzirich) <sub>&#64;ramzirich</sub> | **10** | 31 | <sub>Sidon, Lebanon</sub> |
 | 486 | [Ali El Mowed](https://github.com/Ali-ElMowed) <sub>&#64;Ali-ElMowed</sub> | **10** | 28 | <sub>Lebanon</sub> |
 | 487 | [Charbel Mansour](https://github.com/charbelmansour005) <sub>&#64;charbelmansour005</sub> | **10** | 26 | <sub>Beirut, Lebanon</sub> |
 | 488 | [Moustafa Ismail](https://github.com/MoustafaIsm) <sub>&#64;MoustafaIsm</sub> | **10** | 26 | <sub>Beirut, Lebanon</sub> |

@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/SuprDewd"><img src="https://avatars.githubusercontent.com/u/187109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuprDewd"><b>Bjarki Ágúst Guðmundsson</b></a><br><sub>&#64;SuprDewd</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">73</td>
 <td><sub>Iceland</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/cola-addict"><img src="https://avatars.githubusercontent.com/u/231642402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cola-addict"><b>‧₊˚ ᕼᗩᑎᗩKO-Kᑌᑎ ˚₊‧ ౨ৎ ˚₊‧꒰ა❤︎໒꒱ ‧₊˚ ౨ৎ</b></a><br><sub>&#64;cola-addict</sub></td>
-<td align="right"><b>617</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">1</td>
 <td><sub>➟ Im mostly on my island, though every now and…</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Printerbattle"><img src="https://avatars.githubusercontent.com/u/165456425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Printerbattle"><b>Confetti / Apple</b></a><br><sub>&#64;Printerbattle</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">2</td>
 <td><sub>Near docks, party island (usually at Fashion Ro…</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/skippadonn"><img src="https://avatars.githubusercontent.com/u/214052626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skippadonn"><b>sega</b></a><br><sub>&#64;skippadonn</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">11</td>
 <td><sub>bakery , sonic area , island , docs</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/starrylumi"><img src="https://avatars.githubusercontent.com/u/171023859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starrylumi"><b>࿔𝜗𝜚‧₊&#96;Lumi‹𝟹༉‧₊˚.</b></a><br><sub>&#64;starrylumi</sub></td>
-<td align="right"><b>549</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">3</td>
 <td><sub>mostly at gi area, sometimes at docks/island, u…</sub></td>
 </tr>

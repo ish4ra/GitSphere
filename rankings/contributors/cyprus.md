@@ -467,6 +467,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/hsw"><img src="https://avatars.githubusercontent.com/u/47301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsw"><b>Sergei Khomenkov</b></a><br><sub>&#64;hsw · 18 followers</sub></td>
+<td align="right"><b>1,918</b></td>
+<td align="right">1,563</td>
+<td align="right">292</td>
+<td align="right">0</td>
+<td align="right">41</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/zifter"><img src="https://avatars.githubusercontent.com/u/1105370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zifter"><b>Aleh Strakachuk</b></a><br><sub>&#64;zifter · 19 followers</sub></td>
 <td align="right"><b>1,857</b></td>
 <td align="right">1,414</td>
@@ -475,7 +484,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/davidbalian"><img src="https://avatars.githubusercontent.com/u/42671674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidbalian"><b>David Balyan</b></a><br><sub>&#64;davidbalian · 3 followers</sub></td>
 <td align="right"><b>1,786</b></td>
 <td align="right">1,779</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/svojsu"><img src="https://avatars.githubusercontent.com/u/34720457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svojsu"><b>Levan Chikvaidze</b></a><br><sub>&#64;svojsu · 10 followers</sub></td>
 <td align="right"><b>1,720</b></td>
 <td align="right">1,407</td>
@@ -493,22 +502,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/zloirock"><img src="https://avatars.githubusercontent.com/u/2213682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zloirock"><b>Denis Pushkarev</b></a><br><sub>&#64;zloirock · 7,525 followers</sub></td>
 <td align="right"><b>1,700</b></td>
 <td align="right">1,450</td>
 <td align="right">8</td>
 <td align="right">62</td>
 <td align="right">179</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/hsw"><img src="https://avatars.githubusercontent.com/u/47301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsw"><b>Sergei Khomenkov</b></a><br><sub>&#64;hsw · 18 followers</sub></td>
-<td align="right"><b>1,691</b></td>
-<td align="right">1,409</td>
-<td align="right">237</td>
-<td align="right">0</td>
-<td align="right">25</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1894,7 +1894,7 @@
 | 6 | [Waqas Ahmed](https://github.com/wakqasahmed) <sub>&#64;wakqasahmed</sub> | **347** | #33 |
 | 7 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **209** | #80 |
 | 8 | [Dmitry Chepurovskiy](https://github.com/dm3ch) <sub>&#64;dm3ch</sub> | **194** | #110 |
-| 9 | [Levan Chikvaidze](https://github.com/svojsu) <sub>&#64;svojsu</sub> | **176** | #52 |
+| 9 | [Levan Chikvaidze](https://github.com/svojsu) <sub>&#64;svojsu</sub> | **176** | #53 |
 | 10 | [therealmarv](https://github.com/therealmarv) <sub>&#64;therealmarv</sub> | **151** | #38 |
 
 </details>

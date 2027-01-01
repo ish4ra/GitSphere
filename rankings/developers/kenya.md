@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/ADAMSmugwe"><img src="https://avatars.githubusercontent.com/u/200044252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ADAMSmugwe"><b>Adams Mugwe</b></a><br><sub>&#64;ADAMSmugwe</sub></td>
-<td align="right"><b>794</b></td>
+<td align="right"><b>792</b></td>
 <td align="right">32</td>
 <td><sub>Nairobi,Kenya.</sub></td>
 </tr>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/SpenceLabs"><img src="https://avatars.githubusercontent.com/u/173307172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpenceLabs"><b>Spence Labs International</b></a><br><sub>&#64;SpenceLabs</sub></td>
-<td align="right"><b>757</b></td>
+<td align="right"><b>756</b></td>
 <td align="right">12</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Gidayi-dev"><img src="https://avatars.githubusercontent.com/u/172958492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gidayi-dev"><b>Gidayi Millyannah</b></a><br><sub>&#64;Gidayi-dev</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">79</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -382,30 +382,30 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/clinton-mwachia"><img src="https://avatars.githubusercontent.com/u/45009387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clinton-mwachia"><b>ClintonMoshe</b></a><br><sub>&#64;clinton-mwachia</sub></td>
-<td align="right"><b>609</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">44</td>
 <td><sub>kenya</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/alphacodeke"><img src="https://avatars.githubusercontent.com/u/173244870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphacodeke"><b>Anthony Karanja</b></a><br><sub>&#64;alphacodeke</sub></td>
-<td align="right"><b>600</b></td>
-<td align="right">40</td>
-<td><sub>Kenya, Africa</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/Allanoallashe"><img src="https://avatars.githubusercontent.com/u/113612155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allanoallashe"><b>ALLAN LENNY</b></a><br><sub>&#64;Allanoallashe</sub></td>
 <td align="right"><b>600</b></td>
 <td align="right">36</td>
 <td><sub>Nairobi Kenya</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/cherucole"><img src="https://avatars.githubusercontent.com/u/16066764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cherucole"><b>Cheruiyot Collins</b></a><br><sub>&#64;cherucole</sub></td>
 <td align="right"><b>599</b></td>
 <td align="right">164</td>
 <td><sub>Nairobi</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/alphacodeke"><img src="https://avatars.githubusercontent.com/u/173244870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphacodeke"><b>Anthony Karanja</b></a><br><sub>&#64;alphacodeke</sub></td>
+<td align="right"><b>599</b></td>
+<td align="right">40</td>
+<td><sub>Kenya, Africa</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/jebitok-dev"><img src="https://avatars.githubusercontent.com/u/60254117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jebitok-dev"><b>jebitok-dev</b></a><br><sub>&#64;jebitok-dev</sub></td>
-<td align="right"><b>578</b></td>
+<td align="right"><b>579</b></td>
 <td align="right">210</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Elly739"><img src="https://avatars.githubusercontent.com/u/195096877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elly739"><b>Okello Elly</b></a><br><sub>&#64;Elly739</sub></td>
-<td align="right"><b>538</b></td>
+<td align="right"><b>537</b></td>
 <td align="right">33</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>

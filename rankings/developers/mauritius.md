@@ -1043,8 +1043,8 @@
 | 401 | [Vyos](https://github.com/shift-keshav-pudaruth) <sub>&#64;shift-keshav-pudaruth</sub> | **3** | 14 | <sub>Mauritius</sub> |
 | 402 | [Khidir Peeroo](https://github.com/khidir-peeroo) <sub>&#64;khidir-peeroo</sub> | **3** | 13 | <sub>Phoenix, Mauritius</sub> |
 | 403 | [Ayush](https://github.com/ayushb16) <sub>&#64;ayushb16</sub> | **3** | 12 | <sub>Mauritius</sub> |
-| 404 | [Heervesh Lallbahadur](https://github.com/Heervesh) <sub>&#64;Heervesh</sub> | **3** | 11 | <sub>Mauritius</sub> |
-| 405 | [Khritish bhoodhoo](https://github.com/khritish29) <sub>&#64;khritish29</sub> | **3** | 11 | <sub>Mauritius</sub> |
+| 404 | [Khritish bhoodhoo](https://github.com/khritish29) <sub>&#64;khritish29</sub> | **3** | 12 | <sub>Mauritius</sub> |
+| 405 | [Heervesh Lallbahadur](https://github.com/Heervesh) <sub>&#64;Heervesh</sub> | **3** | 11 | <sub>Mauritius</sub> |
 | 406 | [Dinitri Ragoo](https://github.com/dinitri) <sub>&#64;dinitri</sub> | **3** | 10 | <sub>Moka, Mauritius</sub> |
 | 407 | [Njiva Olaf](https://github.com/njivaolaf) <sub>&#64;njivaolaf</sub> | **3** | 10 | <sub>Mauritius</sub> |
 | 408 | [POHUR Navindranath](https://github.com/pohurn) <sub>&#64;pohurn</sub> | **3** | 10 | <sub>Paradise island of Mauritius</sub> |

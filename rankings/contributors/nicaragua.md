@@ -974,11 +974,11 @@
 | 138 | [Everth](https://github.com/EverthSarantes) <sub>&#64;EverthSarantes</sub> | **246** | 235 | 1 | 0 | 8 |
 | 139 | [Oscar](https://github.com/Oscar131-maker) <sub>&#64;Oscar131-maker</sub> | **244** | 223 | 0 | 0 | 0 |
 | 140 | [Francisco Javier Ibarra Valle](https://github.com/56ibarra89) <sub>&#64;56ibarra89</sub> | **244** | 193 | 46 | 0 | 0 |
-| 141 | [Odvin Rivera](https://github.com/Odvin123) <sub>&#64;Odvin123</sub> | **242** | 236 | 0 | 0 | 0 |
-| 142 | [Mr&#95;Marvinz](https://github.com/marvinzuniga19) <sub>&#64;marvinzuniga19</sub> | **242** | 176 | 1 | 0 | 0 |
-| 143 | [Harold Espinoza](https://github.com/hespinoza01) <sub>&#64;hespinoza01</sub> | **238** | 227 | 2 | 0 | 1 |
-| 144 | [&lt;Adan.fig&gt;](https://github.com/Adan909) <sub>&#64;Adan909</sub> | **238** | 201 | 1 | 0 | 1 |
-| 145 | [atlasfoo](https://github.com/atlasfoo) <sub>&#64;atlasfoo</sub> | **237** | 183 | 41 | 6 | 2 |
+| 141 | [atlasfoo](https://github.com/atlasfoo) <sub>&#64;atlasfoo</sub> | **243** | 188 | 42 | 6 | 2 |
+| 142 | [Odvin Rivera](https://github.com/Odvin123) <sub>&#64;Odvin123</sub> | **242** | 236 | 0 | 0 | 0 |
+| 143 | [Mr&#95;Marvinz](https://github.com/marvinzuniga19) <sub>&#64;marvinzuniga19</sub> | **242** | 176 | 1 | 0 | 0 |
+| 144 | [Harold Espinoza](https://github.com/hespinoza01) <sub>&#64;hespinoza01</sub> | **238** | 227 | 2 | 0 | 1 |
+| 145 | [&lt;Adan.fig&gt;](https://github.com/Adan909) <sub>&#64;Adan909</sub> | **238** | 201 | 1 | 0 | 1 |
 | 146 | [Moises Trigueros](https://github.com/MoisesTR) <sub>&#64;MoisesTR</sub> | **235** | 231 | 1 | 0 | 0 |
 | 147 | [Diego Chamendy](https://github.com/Thunderstrom11) <sub>&#64;Thunderstrom11</sub> | **235** | 177 | 39 | 0 | 0 |
 | 148 | [Gabriel Mayorga](https://github.com/GabrielMayorga) <sub>&#64;GabrielMayorga</sub> | **233** | 206 | 12 | 0 | 4 |
@@ -1073,13 +1073,13 @@
 | 237 | [Engel](https://github.com/Engel-s) <sub>&#64;Engel-s</sub> | **130** | 114 | 12 | 0 | 1 |
 | 238 | [Kenny Saenz](https://github.com/kenny1504) <sub>&#64;kenny1504</sub> | **129** | 118 | 0 | 0 | 0 |
 | 239 | [Kevin Icabalzeta](https://github.com/kjxxyc) <sub>&#64;kjxxyc</sub> | **128** | 125 | 0 | 0 | 0 |
-| 240 | [Daniel Alaniz](https://github.com/DevLearnsAl) <sub>&#64;DevLearnsAl</sub> | **128** | 101 | 0 | 0 | 0 |
-| 241 | [ToxiPain](https://github.com/ToxiPain) <sub>&#64;ToxiPain</sub> | **127** | 124 | 0 | 0 | 1 |
-| 242 | [Daniel Tijerino](https://github.com/DanielTCc) <sub>&#64;DanielTCc</sub> | **127** | 118 | 3 | 1 | 0 |
-| 243 | [José Daniel Narváez Flores](https://github.com/jdanieln) <sub>&#64;jdanieln</sub> | **126** | 108 | 0 | 0 | 0 |
-| 244 | [Johan](https://github.com/johs7) <sub>&#64;johs7</sub> | **126** | 76 | 17 | 0 | 32 |
-| 245 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **126** | 39 | 25 | 59 | 2 |
-| 246 | [Allan Silva](https://github.com/Xeppyz) <sub>&#64;Xeppyz</sub> | **125** | 112 | 8 | 0 | 0 |
+| 240 | [ToxiPain](https://github.com/ToxiPain) <sub>&#64;ToxiPain</sub> | **127** | 124 | 0 | 0 | 1 |
+| 241 | [Daniel Tijerino](https://github.com/DanielTCc) <sub>&#64;DanielTCc</sub> | **127** | 118 | 3 | 1 | 0 |
+| 242 | [José Daniel Narváez Flores](https://github.com/jdanieln) <sub>&#64;jdanieln</sub> | **126** | 108 | 0 | 0 | 0 |
+| 243 | [Johan](https://github.com/johs7) <sub>&#64;johs7</sub> | **126** | 76 | 17 | 0 | 32 |
+| 244 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **126** | 39 | 25 | 59 | 2 |
+| 245 | [Allan Silva](https://github.com/Xeppyz) <sub>&#64;Xeppyz</sub> | **125** | 112 | 8 | 0 | 0 |
+| 246 | [Daniel Alaniz](https://github.com/DevLearnsAl) <sub>&#64;DevLearnsAl</sub> | **125** | 100 | 0 | 0 | 0 |
 | 247 | [Rubén Saavedra Prado](https://github.com/rubone) <sub>&#64;rubone</sub> | **125** | 86 | 34 | 0 | 0 |
 | 248 | [Freddy Cruz Estrada](https://github.com/macfredd) <sub>&#64;macfredd</sub> | **124** | 121 | 0 | 0 | 0 |
 | 249 | [Walter Joel](https://github.com/WalterJoelCode) <sub>&#64;WalterJoelCode</sub> | **123** | 71 | 44 | 0 | 1 |
@@ -1869,7 +1869,7 @@
 | 🥈 | [Antony Giomar Hernández](https://github.com/antonygiomarxdev) <sub>&#64;antonygiomarxdev</sub> | **119** | #3 |
 | 🥉 | [Kisnner Obando](https://github.com/kisnner26) <sub>&#64;kisnner26</sub> | **64** | #2 |
 | 4 | [Carlos Eduardo Rodríguez Flores](https://github.com/cerf007) <sub>&#64;cerf007</sub> | **59** | #119 |
-| 5 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **59** | #245 |
+| 5 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **59** | #244 |
 | 6 | [Roberto Fabio Tercero](https://github.com/robertofabiot) <sub>&#64;robertofabiot</sub> | **54** | #20 |
 | 7 | [Johnny](https://github.com/SeqLaz) <sub>&#64;SeqLaz</sub> | **46** | #68 |
 | 8 | [Ezone](https://github.com/ErvingMiranda) <sub>&#64;ErvingMiranda</sub> | **28** | #11 |

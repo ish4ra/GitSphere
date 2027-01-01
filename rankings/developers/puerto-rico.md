@@ -1028,9 +1028,9 @@
 | 386 | [Jan M Montalvo](https://github.com/JanMichaelSE) <sub>&#64;JanMichaelSE</sub> | **6** | 28 | <sub>Puerto Rico</sub> |
 | 387 | [Jaime Martinez](https://github.com/jemn21819) <sub>&#64;jemn21819</sub> | **6** | 28 | <sub>Puerto Rico</sub> |
 | 388 | [Yahsai Santana](https://github.com/Yahsai) <sub>&#64;Yahsai</sub> | **6** | 27 | <sub>Caguas, Puerto Rico</sub> |
-| 389 | [Micael Velez Rodriguez](https://github.com/MicaelVR04) <sub>&#64;MicaelVR04</sub> | **6** | 25 | <sub>Puerto Rico</sub> |
-| 390 | [Sergio Santiago](https://github.com/PolopTechnology) <sub>&#64;PolopTechnology</sub> | **6** | 25 | <sub>Puerto Rico</sub> |
-| 391 | [Edyan Antonio Cruz](https://github.com/JuanDelPueblo) <sub>&#64;JuanDelPueblo</sub> | **6** | 22 | <sub>Puerto Rico</sub> |
+| 389 | [Edyan Antonio Cruz](https://github.com/JuanDelPueblo) <sub>&#64;JuanDelPueblo</sub> | **6** | 25 | <sub>Puerto Rico</sub> |
+| 390 | [Micael Velez Rodriguez](https://github.com/MicaelVR04) <sub>&#64;MicaelVR04</sub> | **6** | 25 | <sub>Puerto Rico</sub> |
+| 391 | [Sergio Santiago](https://github.com/PolopTechnology) <sub>&#64;PolopTechnology</sub> | **6** | 25 | <sub>Puerto Rico</sub> |
 | 392 | [Ojani](https://github.com/Ojani) <sub>&#64;Ojani</sub> | **6** | 22 | <sub>Puerto Rico</sub> |
 | 393 | [Antonio Santos](https://github.com/Otolock) <sub>&#64;Otolock</sub> | **6** | 20 | <sub>Puerto Rico</sub> |
 | 394 | [Jvstinoo](https://github.com/Jvstinoo) <sub>&#64;Jvstinoo</sub> | **6** | 19 | <sub>Puerto Rico</sub> |

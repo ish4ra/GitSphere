@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/YangJiiii"><img src="https://avatars.githubusercontent.com/u/66435047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YangJiiii"><b>YangJiii</b></a><br><sub>&#64;YangJiiii</sub></td>
-<td align="right"><b>718</b></td>
+<td align="right"><b>719</b></td>
 <td align="right">18</td>
 <td><sub>Việt Nam</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/DanielKehoe"><img src="https://avatars.githubusercontent.com/u/950301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielKehoe"><b>Daniel Kehoe</b></a><br><sub>&#64;DanielKehoe</sub></td>
-<td align="right"><b>690</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">11</td>
 <td><sub>Da Nang, Vietnam</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/vinhnx"><img src="https://avatars.githubusercontent.com/u/1097578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinhnx"><b>Vinh Nguyen</b></a><br><sub>&#64;vinhnx</sub></td>
-<td align="right"><b>624</b></td>
+<td align="right"><b>625</b></td>
 <td align="right">255</td>
 <td><sub>Chau Doc, An Giang. Vietnam</sub></td>
 </tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/tuanductran"><img src="https://avatars.githubusercontent.com/u/69758022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuanductran"><b>Tuan Duc Tran</b></a><br><sub>&#64;tuanductran</sub></td>
 <td align="right"><b>607</b></td>
-<td align="right">187</td>
+<td align="right">189</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/tanbaycu"><img src="https://avatars.githubusercontent.com/u/166855109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanbaycu"><b>Tran Minh Tan</b></a><br><sub>&#64;tanbaycu</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>550</b></td>
 <td align="right">60</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -1556,25 +1556,25 @@
 | 898 | [NamNamIoT](https://github.com/NamNamIoT) <sub>&#64;NamNamIoT</sub> | **54** | 5 | <sub>Danang Vietnam</sub> |
 | 899 | [Tyler](https://github.com/SvnFrs) <sub>&#64;SvnFrs</sub> | **54** | 1 | <sub>Vietnam</sub> |
 | 900 | [Dong Nguyen](https://github.com/dongnguyenvie) <sub>&#64;dongnguyenvie</sub> | **54** | 0 | <sub>Viet Nam</sub> |
-| 901 | [Hung Viet Dang](https://github.com/danghung1202) <sub>&#64;danghung1202</sub> | **53** | 131 | <sub>Vietnam</sub> |
-| 902 | [Khánh](https://github.com/ngankhanh98) <sub>&#64;ngankhanh98</sub> | **53** | 84 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 903 | [Levi](https://github.com/vantuan88291) <sub>&#64;vantuan88291</sub> | **53** | 48 | <sub>vietnam</sub> |
-| 904 | [vancanhuit](https://github.com/vancanhuit) <sub>&#64;vancanhuit</sub> | **53** | 47 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 905 | [Thien Chi Vi](https://github.com/tvc12) <sub>&#64;tvc12</sub> | **53** | 46 | <sub>Ho Chi Minh, VietNam</sub> |
-| 906 | [Hieu C B](https://github.com/cobaohieu) <sub>&#64;cobaohieu</sub> | **53** | 44 | <sub>HoChiMinh City, Vietnam</sub> |
-| 907 | [Toan Tran](https://github.com/tdvtoan) <sub>&#64;tdvtoan</sub> | **53** | 22 | <sub>VietNam</sub> |
-| 908 | [&#91;26730120&#93; Nguyễn Quang Nhân](https://github.com/nhannqgh) <sub>&#64;nhannqgh</sub> | **53** | 19 | <sub>Ho Chi Minh - Vietnam</sub> |
-| 909 | [patrickhartono](https://github.com/patrickhartono) <sub>&#64;patrickhartono</sub> | **53** | 18 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 910 | [Frank Ha](https://github.com/frahua) <sub>&#64;frahua</sub> | **53** | 11 | <sub>Vietnam</sub> |
-| 911 | [chocopie](https://github.com/chocopie69) <sub>&#64;chocopie69</sub> | **53** | 9 | <sub>Hanoi, Vietnam</sub> |
-| 912 | [Tu Nguyen](https://github.com/nguyentumine) <sub>&#64;nguyentumine</sub> | **53** | 6 | <sub>Vietnam</sub> |
-| 913 | [vajdaj](https://github.com/AnhTran68) <sub>&#64;AnhTran68</sub> | **53** | 2 | <sub>vietnam</sub> |
-| 914 | [samsubin](https://github.com/samsubin) <sub>&#64;samsubin</sub> | **53** | 1 | <sub>vietnam</sub> |
-| 915 | [Thanh](https://github.com/GraphicDThanh) <sub>&#64;GraphicDThanh</sub> | **53** | 0 | <sub>Da Nang, Viet Nam</sub> |
-| 916 | [Hieu Dang](https://github.com/hieudang9) <sub>&#64;hieudang9</sub> | **53** | 0 | <sub>Vietnam</sub> |
-| 917 | [Quoc Nguyen](https://github.com/quocvn) <sub>&#64;quocvn</sub> | **53** | 0 | <sub>MeKong, Viet Nam</sub> |
-| 918 | [Anh Le](https://github.com/hoanganh25991) <sub>&#64;hoanganh25991</sub> | **52** | 250 | <sub>Vietnam</sub> |
-| 919 | [Rin](https://github.com/RinZ27) <sub>&#64;RinZ27</sub> | **52** | 242 | <sub>Vietnam</sub> |
+| 901 | [Khánh](https://github.com/ngankhanh98) <sub>&#64;ngankhanh98</sub> | **53** | 84 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 902 | [Levi](https://github.com/vantuan88291) <sub>&#64;vantuan88291</sub> | **53** | 48 | <sub>vietnam</sub> |
+| 903 | [vancanhuit](https://github.com/vancanhuit) <sub>&#64;vancanhuit</sub> | **53** | 47 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 904 | [Thien Chi Vi](https://github.com/tvc12) <sub>&#64;tvc12</sub> | **53** | 46 | <sub>Ho Chi Minh, VietNam</sub> |
+| 905 | [Hieu C B](https://github.com/cobaohieu) <sub>&#64;cobaohieu</sub> | **53** | 44 | <sub>HoChiMinh City, Vietnam</sub> |
+| 906 | [Toan Tran](https://github.com/tdvtoan) <sub>&#64;tdvtoan</sub> | **53** | 22 | <sub>VietNam</sub> |
+| 907 | [&#91;26730120&#93; Nguyễn Quang Nhân](https://github.com/nhannqgh) <sub>&#64;nhannqgh</sub> | **53** | 19 | <sub>Ho Chi Minh - Vietnam</sub> |
+| 908 | [patrickhartono](https://github.com/patrickhartono) <sub>&#64;patrickhartono</sub> | **53** | 18 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 909 | [Frank Ha](https://github.com/frahua) <sub>&#64;frahua</sub> | **53** | 11 | <sub>Vietnam</sub> |
+| 910 | [chocopie](https://github.com/chocopie69) <sub>&#64;chocopie69</sub> | **53** | 9 | <sub>Hanoi, Vietnam</sub> |
+| 911 | [Tu Nguyen](https://github.com/nguyentumine) <sub>&#64;nguyentumine</sub> | **53** | 6 | <sub>Vietnam</sub> |
+| 912 | [vajdaj](https://github.com/AnhTran68) <sub>&#64;AnhTran68</sub> | **53** | 2 | <sub>vietnam</sub> |
+| 913 | [samsubin](https://github.com/samsubin) <sub>&#64;samsubin</sub> | **53** | 1 | <sub>vietnam</sub> |
+| 914 | [Thanh](https://github.com/GraphicDThanh) <sub>&#64;GraphicDThanh</sub> | **53** | 0 | <sub>Da Nang, Viet Nam</sub> |
+| 915 | [Hieu Dang](https://github.com/hieudang9) <sub>&#64;hieudang9</sub> | **53** | 0 | <sub>Vietnam</sub> |
+| 916 | [Quoc Nguyen](https://github.com/quocvn) <sub>&#64;quocvn</sub> | **53** | 0 | <sub>MeKong, Viet Nam</sub> |
+| 917 | [Anh Le](https://github.com/hoanganh25991) <sub>&#64;hoanganh25991</sub> | **52** | 250 | <sub>Vietnam</sub> |
+| 918 | [Rin](https://github.com/RinZ27) <sub>&#64;RinZ27</sub> | **52** | 242 | <sub>Vietnam</sub> |
+| 919 | [Hung Viet Dang](https://github.com/danghung1202) <sub>&#64;danghung1202</sub> | **52** | 132 | <sub>Vietnam</sub> |
 | 920 | [Ha Link](https://github.com/halink0803) <sub>&#64;halink0803</sub> | **52** | 79 | <sub>Hanoi, Vietnam</sub> |
 | 921 | [Royce](https://github.com/roycephan) <sub>&#64;roycephan</sub> | **52** | 74 | <sub>Vietnam</sub> |
 | 922 | [Brian Nguyen](https://github.com/hoangdesu) <sub>&#64;hoangdesu</sub> | **52** | 70 | <sub>Ho Chi Minh city, Vietnam</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 48 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 48 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

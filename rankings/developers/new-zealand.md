@@ -966,8 +966,8 @@
 | 324 | [Neil Blake](https://github.com/neibla) <sub>&#64;neibla</sub> | **101** | 11 | <sub>Auckland, New Zealand</sub> |
 | 325 | [Jacob Torrey](https://github.com/ranok) <sub>&#64;ranok</sub> | **100** | 65 | <sub>NZ</sub> |
 | 326 | [Hamish MacDonald](https://github.com/kormyen) <sub>&#64;kormyen</sub> | **100** | 16 | <sub>New Zealand</sub> |
-| 327 | [Frank Mullenger](https://github.com/frankmullenger) <sub>&#64;frankmullenger</sub> | **99** | 44 | <sub>Auckland, New Zealand</sub> |
-| 328 | [Charlie Coppinger](https://github.com/coppinger) <sub>&#64;coppinger</sub> | **98** | 86 | <sub>Wellington, New Zealand</sub> |
+| 327 | [Charlie Coppinger](https://github.com/coppinger) <sub>&#64;coppinger</sub> | **99** | 86 | <sub>Wellington, New Zealand</sub> |
+| 328 | [Frank Mullenger](https://github.com/frankmullenger) <sub>&#64;frankmullenger</sub> | **99** | 44 | <sub>Auckland, New Zealand</sub> |
 | 329 | [Bruce Hoult](https://github.com/brucehoult) <sub>&#64;brucehoult</sub> | **97** | 60 | <sub>Kerikeri, New Zealand</sub> |
 | 330 | [Nilesh Verma](https://github.com/TechyNilesh) <sub>&#64;TechyNilesh</sub> | **97** | 50 | <sub>Auckland, New Zealand</sub> |
 | 331 | [Calum Chamberlain](https://github.com/calum-chamberlain) <sub>&#64;calum-chamberlain</sub> | **97** | 39 | <sub>Wellington, New Zealand</sub> |

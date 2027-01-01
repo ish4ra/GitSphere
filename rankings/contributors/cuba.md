@@ -1304,23 +1304,23 @@
 | 460 | [inti](https://github.com/inti04) <sub>&#64;inti04</sub> | **45** | 38 | 2 | 0 | 0 |
 | 461 | [Frank Aguilar Caraballo](https://github.com/faguilarc) <sub>&#64;faguilarc</sub> | **45** | 32 | 4 | 0 | 0 |
 | 462 | [rcomas91](https://github.com/rcomas91) <sub>&#64;rcomas91</sub> | **45** | 30 | 1 | 0 | 0 |
-| 463 | [Daymar J. de G. Liza](https://github.com/sseleman95) <sub>&#64;sseleman95</sub> | **44** | 42 | 0 | 0 | 0 |
-| 464 | [José Francisco Barban Arencibia](https://github.com/Jfbarban) <sub>&#64;Jfbarban</sub> | **44** | 41 | 0 | 0 | 0 |
-| 465 | [NidroySoft](https://github.com/NidroySoft) <sub>&#64;NidroySoft</sub> | **44** | 40 | 1 | 0 | 0 |
-| 466 | [GeekZone Studio](https://github.com/SamuelLeyva) <sub>&#64;SamuelLeyva</sub> | **44** | 39 | 0 | 0 | 0 |
-| 467 | [Adrián Fernández](https://github.com/adrianfdez469) <sub>&#64;adrianfdez469</sub> | **44** | 38 | 2 | 0 | 0 |
-| 468 | [Deyvis](https://github.com/Deyvisross) <sub>&#64;Deyvisross</sub> | **44** | 0 | 0 | 0 | 0 |
-| 469 | [FelixCodex](https://github.com/FelixCodex) <sub>&#64;FelixCodex</sub> | **43** | 42 | 0 | 0 | 0 |
-| 470 | [Victor Hernández Salcedo](https://github.com/VictorHerdz10) <sub>&#64;VictorHerdz10</sub> | **43** | 39 | 2 | 0 | 0 |
-| 471 | [Daniel Miller González](https://github.com/dmillerg) <sub>&#64;dmillerg</sub> | **43** | 39 | 2 | 0 | 1 |
-| 472 | [Alex Pineda](https://github.com/alexdevzz) <sub>&#64;alexdevzz</sub> | **43** | 37 | 0 | 0 | 0 |
-| 473 | [Lazaro Javier](https://github.com/lashi02) <sub>&#64;lashi02</sub> | **43** | 33 | 1 | 0 | 1 |
-| 474 | [Pedro Manduley](https://github.com/wizzeart) <sub>&#64;wizzeart</sub> | **43** | 32 | 0 | 0 | 0 |
-| 475 | [Diana Martínez Almanza](https://github.com/Dimoon2) <sub>&#64;Dimoon2</sub> | **43** | 22 | 15 | 1 | 1 |
-| 476 | [Liván Rodríguez Pérez](https://github.com/L1vDev) <sub>&#64;L1vDev</sub> | **42** | 42 | 0 | 0 | 0 |
-| 477 | [Ariel Juan Lorenzo](https://github.com/ArielPlayit) <sub>&#64;ArielPlayit</sub> | **42** | 40 | 1 | 0 | 0 |
-| 478 | [Valter Valik Alfonso Rivero](https://github.com/valtervalik) <sub>&#64;valtervalik</sub> | **42** | 40 | 0 | 0 | 0 |
-| 479 | [Adrian Perez Osorio](https://github.com/PerezO12) <sub>&#64;PerezO12</sub> | **42** | 40 | 0 | 0 | 0 |
+| 463 | [Adrian Perez Osorio](https://github.com/PerezO12) <sub>&#64;PerezO12</sub> | **44** | 42 | 0 | 0 | 0 |
+| 464 | [Daymar J. de G. Liza](https://github.com/sseleman95) <sub>&#64;sseleman95</sub> | **44** | 42 | 0 | 0 | 0 |
+| 465 | [José Francisco Barban Arencibia](https://github.com/Jfbarban) <sub>&#64;Jfbarban</sub> | **44** | 41 | 0 | 0 | 0 |
+| 466 | [NidroySoft](https://github.com/NidroySoft) <sub>&#64;NidroySoft</sub> | **44** | 40 | 1 | 0 | 0 |
+| 467 | [GeekZone Studio](https://github.com/SamuelLeyva) <sub>&#64;SamuelLeyva</sub> | **44** | 39 | 0 | 0 | 0 |
+| 468 | [Adrián Fernández](https://github.com/adrianfdez469) <sub>&#64;adrianfdez469</sub> | **44** | 38 | 2 | 0 | 0 |
+| 469 | [Deyvis](https://github.com/Deyvisross) <sub>&#64;Deyvisross</sub> | **44** | 0 | 0 | 0 | 0 |
+| 470 | [FelixCodex](https://github.com/FelixCodex) <sub>&#64;FelixCodex</sub> | **43** | 42 | 0 | 0 | 0 |
+| 471 | [Victor Hernández Salcedo](https://github.com/VictorHerdz10) <sub>&#64;VictorHerdz10</sub> | **43** | 39 | 2 | 0 | 0 |
+| 472 | [Daniel Miller González](https://github.com/dmillerg) <sub>&#64;dmillerg</sub> | **43** | 39 | 2 | 0 | 1 |
+| 473 | [Alex Pineda](https://github.com/alexdevzz) <sub>&#64;alexdevzz</sub> | **43** | 37 | 0 | 0 | 0 |
+| 474 | [Lazaro Javier](https://github.com/lashi02) <sub>&#64;lashi02</sub> | **43** | 33 | 1 | 0 | 1 |
+| 475 | [Pedro Manduley](https://github.com/wizzeart) <sub>&#64;wizzeart</sub> | **43** | 32 | 0 | 0 | 0 |
+| 476 | [Diana Martínez Almanza](https://github.com/Dimoon2) <sub>&#64;Dimoon2</sub> | **43** | 22 | 15 | 1 | 1 |
+| 477 | [Liván Rodríguez Pérez](https://github.com/L1vDev) <sub>&#64;L1vDev</sub> | **42** | 42 | 0 | 0 | 0 |
+| 478 | [Ariel Juan Lorenzo](https://github.com/ArielPlayit) <sub>&#64;ArielPlayit</sub> | **42** | 40 | 1 | 0 | 0 |
+| 479 | [Valter Valik Alfonso Rivero](https://github.com/valtervalik) <sub>&#64;valtervalik</sub> | **42** | 40 | 0 | 0 | 0 |
 | 480 | [Luis Gear](https://github.com/GearFox98) <sub>&#64;GearFox98</sub> | **42** | 40 | 0 | 0 | 0 |
 | 481 | [Abrahan Cano](https://github.com/acano99) <sub>&#64;acano99</sub> | **42** | 39 | 0 | 0 | 0 |
 | 482 | [Harlet Reyes](https://github.com/Haral05) <sub>&#64;Haral05</sub> | **42** | 38 | 0 | 0 | 0 |

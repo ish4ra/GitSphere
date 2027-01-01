@@ -1480,7 +1480,7 @@
 | 822 | [Ferray Digital Solutions](https://github.com/ferrayds) <sub>&#64;ferrayds</sub> | **1** | 2 | <sub>Abomey-Calavi</sub> |
 | 823 | [Fgarba86](https://github.com/Fgarba86) <sub>&#64;Fgarba86</sub> | **1** | 2 | <sub>Parakou, Bénin</sub> |
 | 824 | [Michelle GBAYE](https://github.com/gbamichelle1997) <sub>&#64;gbamichelle1997</sub> | **1** | 2 | <sub>Cotonou, Benin</sub> |
-| 825 | [June](https://github.com/JuneX310) <sub>&#64;JuneX310</sub> | **1** | 2 | <sub>Abomey Calavi, Benin</sub> |
+| 825 | [Sèdjro Junior Often HOUNYE](https://github.com/JuneX310) <sub>&#64;JuneX310</sub> | **1** | 2 | <sub>Abomey Calavi, Benin</sub> |
 | 826 | [Parfait Junior](https://github.com/juniorthedev) <sub>&#64;juniorthedev</sub> | **1** | 2 | <sub>Cotonou, Bénin</sub> |
 | 827 | [Jean-Kénel AZANDOSSESSI](https://github.com/Localhost30) <sub>&#64;Localhost30</sub> | **1** | 2 | <sub>Cotonou, Bénin</sub> |
 | 828 | [Dotou Padonou](https://github.com/mikdotou) <sub>&#64;mikdotou</sub> | **1** | 2 | <sub>Benin</sub> |

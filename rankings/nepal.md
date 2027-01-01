@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">37</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/telegramForwarder"><b>adityathebe/telegramForwarder</b></a> <sub>archived</sub><br><sub>Telegram bot to forward messages</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/nodebeats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodebeats/nodebeats"><b>nodebeats/nodebeats</b></a><br><sub>An Open Source Content Management System built using MEAN Framework</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/exendahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exendahal/ecommerce_maui"><b>exendahal/ecommerce&#95;maui</b></a><br><sub>An e-commerce UI sample built with .NET MAUI on .NET 11. Explore how to build shopping screens with C#, XAML and MVVM u…</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">56</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">37</td>
-<td>Python</td>
+<td align="right">97</td>
+<td><img src="https://github.com/dedzi1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dedzi1987/vagrant-desktop-2"><b>dedzi1987/vagrant-desktop-2</b></a><br><sub>Vagrant Desktop 2 is a local virtual machine manager that builds and runs reproducible development environments from a…</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/sunil9813.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunil9813/Education-Website-Using-ReactJS"><b>sunil9813/Education-Website-Using-ReactJS</b></a></td>
 <td align="right"><b>167</b></td>
 <td align="right">136</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/evolutionSimulator"><b>adityathebe/evolutionSimulator</b></a><br><sub>Evolution Simulator with Box2D</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Bishalsarang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bishalsarang/Leetcode-Questions-Scraper"><b>Bishalsarang/Leetcode-Questions-Scraper</b></a><br><sub>Scrape Algorithm Questions from leetcode and generate html and epub file</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">47</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/vijaydwivedi75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaydwivedi75/lrgb"><b>vijaydwivedi75/lrgb</b></a><br><sub>Long Range Graph Benchmark, NeurIPS 2022 Track on D&amp;B</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">25</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -736,20 +736,20 @@
 | JavaScript | 16 | ██████▊ | 5.3k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
 | Dart | 14 | █████▉ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
 | No language detected | 10 | ████▎ | 4.9k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
+| Rust | 9 | ███▊ | 3.9k | #18 <a href="https://github.com/romansantoso34/antares-throat">romansantoso34/antares-throat</a> |
 | TypeScript | 8 | ███▍ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
-| Rust | 8 | ███▍ | 3.7k | #18 <a href="https://github.com/romansantoso34/antares-throat">romansantoso34/antares-throat</a> |
 | Kotlin | 4 | █▋ | 4.1k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | PHP | 4 | █▋ | 1.8k | #13 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
 | HTML | 4 | █▋ | 1.4k | #29 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
 | Java | 3 | █▎ | 1.1k | #37 <a href="https://github.com/gtiwari333/spring-boot-real-world-web-application-example">gtiwari333/spring-boot-real-world-web-a…</a> |
 | Go | 2 | ▉ | 965 | #28 <a href="https://github.com/dipeshdulal/clean-gin">dipeshdulal/clean-gin</a> |
-| Jupyter Notebook | 2 | ▉ | 900 | #19 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | Shell | 1 | ▍ | 1.1k | #12 <a href="https://github.com/QaidVoid/Complete-Single-GPU-Passthrough">QaidVoid/Complete-Single-GPU-Passthrough</a> |
+| Jupyter Notebook | 1 | ▍ | 735 | #19 <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing">ghimiresunil/LLM-PowerHouse-A-Curated-G…</a> |
 | PowerShell | 1 | ▍ | 458 | #30 <a href="https://github.com/shishir0x/GoogleUnlimited">shishir0x/GoogleUnlimited</a> |
 | Svelte | 1 | ▍ | 434 | #35 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
 | CSS | 1 | ▍ | 218 | #75 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |
 | Zig | 1 | ▍ | 207 | #78 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
-| C# | 1 | ▍ | 172 | #95 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
+| C# | 1 | ▍ | 172 | #96 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 165 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 166 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

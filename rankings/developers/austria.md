@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/alenfour"><img src="https://avatars.githubusercontent.com/u/21028029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alenfour"><b>Alenfour</b></a><br><sub>&#64;alenfour</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">32</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/triska"><img src="https://avatars.githubusercontent.com/u/7482140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triska"><b>Markus Triska</b></a><br><sub>&#64;triska</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>594</b></td>
 <td align="right">17</td>
 <td><sub>Vienna</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/m1k1o"><img src="https://avatars.githubusercontent.com/u/7534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m1k1o"><b>Miroslav Šedivý</b></a><br><sub>&#64;m1k1o</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">42</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -852,8 +852,8 @@
 | 218 | [Julian Rubisch](https://github.com/julianrubisch) <sub>&#64;julianrubisch</sub> | **207** | 195 | <sub>Vienna, Austria</sub> |
 | 219 | [Andreas Klinger](https://github.com/andreasklinger) <sub>&#64;andreasklinger</sub> | **206** | 17 | <sub>Vienna</sub> |
 | 220 | [Arthur Ficial](https://github.com/Arthur-Ficial) <sub>&#64;Arthur-Ficial</sub> | **204** | 37 | <sub>Vienna, Austria</sub> |
-| 221 | [Thomas Pöchtrager](https://github.com/tpoechtrager) <sub>&#64;tpoechtrager</sub> | **203** | 57 | <sub>Austria</sub> |
-| 222 | [Andreas Happe](https://github.com/andreashappe) <sub>&#64;andreashappe</sub> | **203** | 16 | <sub>Vienna, Austria, Europe</sub> |
+| 221 | [Andreas Happe](https://github.com/andreashappe) <sub>&#64;andreashappe</sub> | **204** | 16 | <sub>Vienna, Austria, Europe</sub> |
+| 222 | [Thomas Pöchtrager](https://github.com/tpoechtrager) <sub>&#64;tpoechtrager</sub> | **203** | 57 | <sub>Austria</sub> |
 | 223 | [Meinrad Recheis](https://github.com/henon) <sub>&#64;henon</sub> | **202** | 71 | <sub>Austria</sub> |
 | 224 | [Mario Hahn](https://github.com/mariohahn) <sub>&#64;mariohahn</sub> | **202** | 40 | <sub>Vienna</sub> |
 | 225 | [Michael Egger](https://github.com/gcarq) <sub>&#64;gcarq</sub> | **201** | 36 | <sub>Austria</sub> |
@@ -1154,11 +1154,11 @@
 | 504 | [Wolfgang Kreminger](https://github.com/r4pt0s) <sub>&#64;r4pt0s</sub> | **106** | 48 | <sub>Austria</sub> |
 | 505 | [Konrad Pozniak](https://github.com/connyduck) <sub>&#64;connyduck</sub> | **106** | 46 | <sub>Vienna</sub> |
 | 506 | [Armin Ruech](https://github.com/arminru) <sub>&#64;arminru</sub> | **106** | 19 | <sub>Vienna, Austria</sub> |
-| 507 | [Vadim Smakhtin](https://github.com/smakhtin) <sub>&#64;smakhtin</sub> | **105** | 63 | <sub>Innsbruck</sub> |
-| 508 | [Ograh Joshua Oghenerukevwe](https://github.com/JasperMyles) <sub>&#64;JasperMyles</sub> | **105** | 35 | <sub>Graz, Austria.</sub> |
-| 509 | [Miguel Ángel Moreno](https://github.com/nitrico) <sub>&#64;nitrico</sub> | **105** | 13 | <sub>Vienna, Austria</sub> |
-| 510 | [Philipp A. Hartmann](https://github.com/pah) <sub>&#64;pah</sub> | **105** | 12 | <sub>Linz, Austria</sub> |
-| 511 | [Admiral H. Curtiss](https://github.com/AdmiralCurtiss) <sub>&#64;AdmiralCurtiss</sub> | **104** | 170 | <sub>Austria</sub> |
+| 507 | [Admiral H. Curtiss](https://github.com/AdmiralCurtiss) <sub>&#64;AdmiralCurtiss</sub> | **105** | 170 | <sub>Austria</sub> |
+| 508 | [Vadim Smakhtin](https://github.com/smakhtin) <sub>&#64;smakhtin</sub> | **105** | 63 | <sub>Innsbruck</sub> |
+| 509 | [Ograh Joshua Oghenerukevwe](https://github.com/JasperMyles) <sub>&#64;JasperMyles</sub> | **105** | 35 | <sub>Graz, Austria.</sub> |
+| 510 | [Miguel Ángel Moreno](https://github.com/nitrico) <sub>&#64;nitrico</sub> | **105** | 13 | <sub>Vienna, Austria</sub> |
+| 511 | [Philipp A. Hartmann](https://github.com/pah) <sub>&#64;pah</sub> | **105** | 12 | <sub>Linz, Austria</sub> |
 | 512 | [Lukas Bachschwell](https://github.com/s00500) <sub>&#64;s00500</sub> | **104** | 115 | <sub>Vienna</sub> |
 | 513 | [Atrox](https://github.com/Atrox) <sub>&#64;Atrox</sub> | **104** | 84 | <sub>Austria</sub> |
 | 514 | [Flo Lee](https://github.com/Flohack74) <sub>&#64;Flohack74</sub> | **104** | 74 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

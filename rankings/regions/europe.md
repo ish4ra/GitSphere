@@ -39,7 +39,7 @@
 | # | Developer | Followers | Country |
 | --: | :-- | --: | :-- |
 | 🥇 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>64,124</b> | 🇨🇭 <a href="../developers/switzerland.md">Switzerland</a> |
-| 🥈 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,669</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
+| 🥈 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>62,695</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/4921183?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a> <sub>&#64;nilbuild</sub> | <b>41,741</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/42698533?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kunal-kushwaha"><b>Kunal Kushwaha</b></a> <sub>&#64;kunal-kushwaha</sub> | <b>38,561</b> | 🇬🇧 <a href="../developers/united-kingdom.md">United Kingdom</a> |
 | 5 | <img src="https://avatars.githubusercontent.com/u/17043402?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mouredev"><b>Brais Moure</b></a> <sub>&#64;mouredev</sub> | <b>38,412</b> | 🇪🇸 <a href="../developers/spain.md">Spain</a> |

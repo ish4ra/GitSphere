@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ehabest"><img src="https://avatars.githubusercontent.com/u/11926230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ehabest"><b>Ehab ELKady</b></a><br><sub>&#64;ehabest</sub></td>
-<td align="right"><b>613</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">3</td>
 <td><sub>kuwait</sub></td>
 </tr>
@@ -948,10 +948,10 @@
 | 306 | [Siddharth Singhai](https://github.com/Sidoku) <sub>&#64;Sidoku</sub> | **4** | 17 | <sub>Kuwait</sub> |
 | 307 | [Esraa Elgemiei](https://github.com/Esraa-Elgemiei) <sub>&#64;Esraa-Elgemiei</sub> | **4** | 13 | <sub>kuwait</sub> |
 | 308 | [Amal Yosri](https://github.com/amalyosri) <sub>&#64;amalyosri</sub> | **4** | 12 | <sub>Kuwait</sub> |
-| 309 | [Naeem Ahmed](https://github.com/Nakash2u) <sub>&#64;Nakash2u</sub> | **4** | 12 | <sub>Kuwait</sub> |
-| 310 | [omnia abdulkader](https://github.com/OmniaAbdulkaderAli) <sub>&#64;OmniaAbdulkaderAli</sub> | **4** | 12 | <sub>kuwait</sub> |
-| 311 | [Ferhat](https://github.com/ferhatbulut) <sub>&#64;ferhatbulut</sub> | **4** | 11 | <sub>Kuwait</sub> |
-| 312 | [Lee Haam](https://github.com/leehaamdev) <sub>&#64;leehaamdev</sub> | **4** | 11 | <sub>Kuwait</sub> |
+| 309 | [Lee Haam](https://github.com/leehaamdev) <sub>&#64;leehaamdev</sub> | **4** | 12 | <sub>Kuwait</sub> |
+| 310 | [Naeem Ahmed](https://github.com/Nakash2u) <sub>&#64;Nakash2u</sub> | **4** | 12 | <sub>Kuwait</sub> |
+| 311 | [omnia abdulkader](https://github.com/OmniaAbdulkaderAli) <sub>&#64;OmniaAbdulkaderAli</sub> | **4** | 12 | <sub>kuwait</sub> |
+| 312 | [Ferhat](https://github.com/ferhatbulut) <sub>&#64;ferhatbulut</sub> | **4** | 11 | <sub>Kuwait</sub> |
 | 313 | [alansari.teach](https://github.com/alansariteach) <sub>&#64;alansariteach</sub> | **4** | 10 | <sub>kuwait</sub> |
 | 314 | [farah34agario](https://github.com/farah34agario) <sub>&#64;farah34agario</sub> | **4** | 10 | <sub>Kuwait</sub> |
 | 315 | [&#39;wickedSyntax](https://github.com/itsWickedSyntax) <sub>&#64;itsWickedSyntax</sub> | **4** | 10 | <sub>Kuwait 🇰🇼</sub> |

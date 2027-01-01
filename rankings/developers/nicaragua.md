@@ -779,15 +779,15 @@
 | 145 | [VatoDev](https://github.com/ElVatoEste) <sub>&#64;ElVatoEste</sub> | **19** | 26 | <sub>Nicaragua</sub> |
 | 146 | [Engels Baca Sevilla](https://github.com/Engveloper) <sub>&#64;Engveloper</sub> | **19** | 21 | <sub>Managua, Nicaragua</sub> |
 | 147 | [Víctor Hugo Rodríguez Salguera](https://github.com/VHugo-85) <sub>&#64;VHugo-85</sub> | **19** | 13 | <sub>Managua, Nicaragua</sub> |
-| 148 | [Gabriel Juárez](https://github.com/GabJuarez) <sub>&#64;GabJuarez</sub> | **19** | 5 | <sub>Nicaragua</sub> |
-| 149 | [Alicia Estrada](https://github.com/AliciaEA) <sub>&#64;AliciaEA</sub> | **18** | 55 | <sub>Managua, Nicaragua</sub> |
-| 150 | [Jarbit Lira](https://github.com/jarbitlira) <sub>&#64;jarbitlira</sub> | **18** | 53 | <sub>Nicaragua</sub> |
-| 151 | [Octavio Menocal Cordero](https://github.com/omenocal) <sub>&#64;omenocal</sub> | **18** | 51 | <sub>Nicaragua</sub> |
-| 152 | [Marat Joseph Lanza Meitchouk](https://github.com/Meitchouk) <sub>&#64;Meitchouk</sub> | **18** | 41 | <sub>Managua, Nicaragua.</sub> |
-| 153 | [Ernesto Ruiz](https://github.com/ernestoruiz89) <sub>&#64;ernestoruiz89</sub> | **18** | 37 | <sub>Nicaragua</sub> |
-| 154 | [Justin Campos SIlva](https://github.com/justin-campos) <sub>&#64;justin-campos</sub> | **18** | 29 | <sub>Nicaragua, Managua</sub> |
-| 155 | [Agustín Gutiérrez](https://github.com/agostino64) <sub>&#64;agostino64</sub> | **18** | 26 | <sub>Nicaragua</sub> |
-| 156 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **18** | 11 | <sub>Nicaragua</sub> |
+| 148 | [Alicia Estrada](https://github.com/AliciaEA) <sub>&#64;AliciaEA</sub> | **18** | 55 | <sub>Managua, Nicaragua</sub> |
+| 149 | [Jarbit Lira](https://github.com/jarbitlira) <sub>&#64;jarbitlira</sub> | **18** | 53 | <sub>Nicaragua</sub> |
+| 150 | [Octavio Menocal Cordero](https://github.com/omenocal) <sub>&#64;omenocal</sub> | **18** | 51 | <sub>Nicaragua</sub> |
+| 151 | [Marat Joseph Lanza Meitchouk](https://github.com/Meitchouk) <sub>&#64;Meitchouk</sub> | **18** | 41 | <sub>Managua, Nicaragua.</sub> |
+| 152 | [Ernesto Ruiz](https://github.com/ernestoruiz89) <sub>&#64;ernestoruiz89</sub> | **18** | 37 | <sub>Nicaragua</sub> |
+| 153 | [Justin Campos SIlva](https://github.com/justin-campos) <sub>&#64;justin-campos</sub> | **18** | 29 | <sub>Nicaragua, Managua</sub> |
+| 154 | [Agustín Gutiérrez](https://github.com/agostino64) <sub>&#64;agostino64</sub> | **18** | 26 | <sub>Nicaragua</sub> |
+| 155 | [Venancio Orozco](https://github.com/v3nant) <sub>&#64;v3nant</sub> | **18** | 11 | <sub>Nicaragua</sub> |
+| 156 | [Gabriel Juárez](https://github.com/GabJuarez) <sub>&#64;GabJuarez</sub> | **18** | 5 | <sub>Nicaragua</sub> |
 | 157 | [Oscar Danilo Molina](https://github.com/oscarMolina1523) <sub>&#64;oscarMolina1523</sub> | **17** | 81 | <sub>Nicaragua</sub> |
 | 158 | [William Ballesteros](https://github.com/willR30) <sub>&#64;willR30</sub> | **17** | 49 | <sub>Managua, Nicaragua</sub> |
 | 159 | [Joaz Rivera](https://github.com/m3chas) <sub>&#64;m3chas</sub> | **17** | 39 | <sub>Nicaragua</sub> |

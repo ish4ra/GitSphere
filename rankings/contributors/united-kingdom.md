@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/DRMacIver"><img src="https://avatars.githubusercontent.com/u/28623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DRMacIver"><b>David R. MacIver</b></a><br><sub>&#64;DRMacIver · 416 followers</sub></td>
+<td><a href="https://github.com/DRMacIver"><img src="https://avatars.githubusercontent.com/u/28623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DRMacIver"><b>David R. MacIver</b></a><br><sub>&#64;DRMacIver · 417 followers</sub></td>
 <td align="right"><b>18,975</b></td>
 <td align="right">16,174</td>
 <td align="right">2,296</td>
@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock · 62,669 followers</sub></td>
+<td><a href="https://github.com/mattpocock"><img src="https://avatars.githubusercontent.com/u/28293365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattpocock"><b>Matt Pocock</b></a><br><sub>&#64;mattpocock · 62,695 followers</sub></td>
 <td align="right"><b>14,022</b></td>
 <td align="right">7,878</td>
 <td align="right">2,601</td>
@@ -359,7 +359,7 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/LalitMaganti"><img src="https://avatars.githubusercontent.com/u/679100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LalitMaganti"><b>Lalit Maganti</b></a><br><sub>&#64;LalitMaganti · 555 followers</sub></td>
+<td><a href="https://github.com/LalitMaganti"><img src="https://avatars.githubusercontent.com/u/679100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LalitMaganti"><b>Lalit Maganti</b></a><br><sub>&#64;LalitMaganti · 556 followers</sub></td>
 <td align="right"><b>8,941</b></td>
 <td align="right">4,105</td>
 <td align="right">2,833</td>
@@ -1448,10 +1448,10 @@
 | 596 | [James Coglan](https://github.com/jcoglan) <sub>&#64;jcoglan</sub> | **370** | 357 | 7 | 1 | 4 |
 | 597 | [Uberto Barbini](https://github.com/uberto) <sub>&#64;uberto</sub> | **368** | 358 | 1 | 0 | 0 |
 | 598 | [Evadne Wu](https://github.com/evadne) <sub>&#64;evadne</sub> | **366** | 320 | 12 | 0 | 6 |
-| 599 | [Alex Bucknall](https://github.com/Bucknalla) <sub>&#64;Bucknalla</sub> | **366** | 138 | 96 | 120 | 1 |
-| 600 | [Noel Welsh](https://github.com/noelwelsh) <sub>&#64;noelwelsh</sub> | **365** | 311 | 9 | 11 | 29 |
-| 601 | [David Nadlinger](https://github.com/dnadlinger) <sub>&#64;dnadlinger</sub> | **365** | 295 | 46 | 9 | 12 |
-| 602 | [Martin O&#39;Hanlon](https://github.com/martinohanlon) <sub>&#64;martinohanlon</sub> | **365** | 260 | 78 | 12 | 5 |
+| 599 | [Noel Welsh](https://github.com/noelwelsh) <sub>&#64;noelwelsh</sub> | **365** | 311 | 9 | 11 | 29 |
+| 600 | [David Nadlinger](https://github.com/dnadlinger) <sub>&#64;dnadlinger</sub> | **365** | 295 | 46 | 9 | 12 |
+| 601 | [Martin O&#39;Hanlon](https://github.com/martinohanlon) <sub>&#64;martinohanlon</sub> | **365** | 260 | 78 | 12 | 5 |
+| 602 | [Alex Bucknall](https://github.com/Bucknalla) <sub>&#64;Bucknalla</sub> | **365** | 138 | 95 | 120 | 1 |
 | 603 | [Yasuhiro Inami](https://github.com/inamiy) <sub>&#64;inamiy</sub> | **363** | 274 | 80 | 0 | 5 |
 | 604 | [Jiao Sun (孙娇)](https://github.com/sun-jiao) <sub>&#64;sun-jiao</sub> | **362** | 330 | 14 | 0 | 5 |
 | 605 | [Andy Jeffries](https://github.com/andyjeffries) <sub>&#64;andyjeffries</sub> | **362** | 329 | 5 | 0 | 8 |

@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonnyBurger"><b>Jonny Burger</b></a><br><sub>&#64;JonnyBurger</sub></td>
-<td align="right"><b>3,417</b></td>
+<td align="right"><b>3,419</b></td>
 <td align="right">268</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/fabxc"><img src="https://avatars.githubusercontent.com/u/4948210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabxc"><b>Fabian Reinartz</b></a><br><sub>&#64;fabxc</sub></td>
-<td align="right"><b>775</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">40</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><a href="https://github.com/anishLearnsToCode"><img src="https://avatars.githubusercontent.com/u/38917450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anishLearnsToCode"><b>Anish Sachdeva</b></a><br><sub>&#64;anishLearnsToCode</sub></td>
-<td align="right"><b>643</b></td>
+<td align="right"><b>644</b></td>
 <td align="right">205</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -1091,8 +1091,8 @@
 | 449 | [Davide Franco](https://github.com/dfranco) <sub>&#64;dfranco</sub> | **185** | 16 | <sub>Switzerland</sub> |
 | 450 | [Markus Eicher](https://github.com/MarkusEicher) <sub>&#64;MarkusEicher</sub> | **184** | 52 | <sub>Switzerland</sub> |
 | 451 | [Akos Pasztor](https://github.com/akospasztor) <sub>&#64;akospasztor</sub> | **184** | 17 | <sub>Zürich, Switzerland</sub> |
-| 452 | [Chun-Hung Tseng](https://github.com/henrybear327) <sub>&#64;henrybear327</sub> | **183** | 155 | <sub>Zurich, Switzerland</sub> |
-| 453 | [LotteryAi.app](https://github.com/CorvusCodex) <sub>&#64;CorvusCodex</sub> | **183** | 74 | <sub>Root</sub> |
+| 452 | [LotteryAi.app](https://github.com/CorvusCodex) <sub>&#64;CorvusCodex</sub> | **183** | 74 | <sub>Root</sub> |
+| 453 | [Chun-Hung Tseng](https://github.com/henrybear327) <sub>&#64;henrybear327</sub> | **182** | 155 | <sub>Zurich, Switzerland</sub> |
 | 454 | [Yushuo Xiao](https://github.com/Dev-XYS) <sub>&#64;Dev-XYS</sub> | **182** | 35 | <sub>Zürich, Switzerland</sub> |
 | 455 | [Chang Xu](https://github.com/Chasel-Tsui) <sub>&#64;Chasel-Tsui</sub> | **182** | 18 | <sub>Lausanne</sub> |
 | 456 | [Robin Hahling](https://github.com/rolinh) <sub>&#64;rolinh</sub> | **182** | 14 | <sub>Switzerland</sub> |

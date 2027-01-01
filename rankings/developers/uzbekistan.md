@@ -778,7 +778,7 @@
 | 144 | [Abbosbek Akhmedov](https://github.com/abbossth) <sub>&#64;abbossth</sub> | **95** | 68 | <sub>Tashkent, Uzbekistan</sub> |
 | 145 | [Ogabek](https://github.com/DevOgabek) <sub>&#64;DevOgabek</sub> | **95** | 12 | <sub>Uzbekistan</sub> |
 | 146 | [jamikdev](https://github.com/jamikdev) <sub>&#64;jamikdev</sub> | **94** | 11 | <sub>Uzbekistan</sub> |
-| 147 | [Bekhruz Nutfilloev](https://github.com/bnutfilloyev) <sub>&#64;bnutfilloyev</sub> | **93** | 74 | <sub>Tashkent, Uzbekistan</sub> |
+| 147 | [Bekhruz Nutfilloev](https://github.com/bnutfilloyev) <sub>&#64;bnutfilloyev</sub> | **93** | 75 | <sub>Tashkent, Uzbekistan</sub> |
 | 148 | [Sardor Sohinazarov](https://github.com/SardorSohinazarov) <sub>&#64;SardorSohinazarov</sub> | **93** | 74 | <sub>Tashkent &#124; Uzbekistan</sub> |
 | 149 | [Kamronbek Osimjonov](https://github.com/kamronbek29) <sub>&#64;kamronbek29</sub> | **92** | 36 | <sub>Tashkent, Uzbekistan</sub> |
 | 150 | [Abdukhoshimov Khondamir](https://github.com/iCloudBMX) <sub>&#64;iCloudBMX</sub> | **91** | 37 | <sub>Tashkent, Uzbekistan</sub> |
@@ -976,7 +976,7 @@
 | 334 | [Ergashev Adizbek](https://github.com/Adizbek) <sub>&#64;Adizbek</sub> | **43** | 125 | <sub>Tashkent, Uzbekistan</sub> |
 | 335 | [Asilbek Bekmurodov](https://github.com/Asilbek-Bekmurodov) <sub>&#64;Asilbek-Bekmurodov</sub> | **43** | 98 | <sub>Tashkent Uzbekistan</sub> |
 | 336 | [Sanjarbek Otabekov](https://github.com/sanjarbek404) <sub>&#64;sanjarbek404</sub> | **43** | 82 | <sub>Uzbekistan</sub> |
-| 337 | [Ajmal](https://github.com/Brahm03) <sub>&#64;Brahm03</sub> | **43** | 77 | <sub>Tashkent, Uzbekistan</sub> |
+| 337 | [Ajmal](https://github.com/Brahm03) <sub>&#64;Brahm03</sub> | **43** | 78 | <sub>Tashkent, Uzbekistan</sub> |
 | 338 | [Mukhammadi Toshtemirov](https://github.com/WebCONuz) <sub>&#64;WebCONuz</sub> | **43** | 58 | <sub>Tashkent, Uzbekistan</sub> |
 | 339 | [bekzodbek](https://github.com/bekzodbek12) <sub>&#64;bekzodbek12</sub> | **43** | 56 | <sub>O&#39;zbekiston Namangan</sub> |
 | 340 | [Abdulbosit Alijonov](https://github.com/AlijonovUz) <sub>&#64;AlijonovUz</sub> | **43** | 51 | <sub>Fergana, Uzbekistan</sub> |

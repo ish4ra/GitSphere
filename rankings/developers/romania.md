@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/aypeg"><img src="https://avatars.githubusercontent.com/u/204620829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aypeg"><b>SIMON/WILL</b></a><br><sub>&#64;aypeg</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>599</b></td>
 <td align="right">1</td>
 <td><sub>cod/crk area or mcyt area! (ponytown)</sub></td>
 </tr>
@@ -1378,7 +1378,7 @@
 | 728 | [Telechi Nicolae](https://github.com/tux2nicolae) <sub>&#64;tux2nicolae</sub> | **35** | 15 | <sub>Romania</sub> |
 | 729 | [Matei Păunescu](https://github.com/Matei4GHz) <sub>&#64;Matei4GHz</sub> | **35** | 6 | <sub>Bucharest, Romania</sub> |
 | 730 | [Dan Dromereschi](https://github.com/ddanny) <sub>&#64;ddanny</sub> | **35** | 0 | <sub>Cluj-Napoca</sub> |
-| 731 | [Himel .](https://github.com/Swe-HimelRana) <sub>&#64;Swe-HimelRana</sub> | **34** | 192 | <sub>Romania</sub> |
+| 731 | [Himel .](https://github.com/Swe-HimelRana) <sub>&#64;Swe-HimelRana</sub> | **34** | 193 | <sub>Romania</sub> |
 | 732 | [Adrian Scripcă](https://github.com/benishor) <sub>&#64;benishor</sub> | **34** | 105 | <sub>Brasov, Romania</sub> |
 | 733 | [Adrian Rosian](https://github.com/rredpoppy) <sub>&#64;rredpoppy</sub> | **34** | 81 | <sub>Romania</sub> |
 | 734 | [Viorel Stirbu](https://github.com/viorels) <sub>&#64;viorels</sub> | **34** | 58 | <sub>Bucharest, Romania</sub> |

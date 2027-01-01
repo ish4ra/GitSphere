@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/iamdanajr"><img src="https://avatars.githubusercontent.com/u/46923804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdanajr"><b>Dana JR✨</b></a><br><sub>&#64;iamdanajr</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">4</td>
+<td><sub>Mali</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/Abdoul03"><img src="https://avatars.githubusercontent.com/u/101934271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul03"><b>Abdoul Ibrahima Samaké</b></a><br><sub>&#64;Abdoul03</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">41</td>
 <td><sub>Bamako</sub></td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/sudoping01"><img src="https://avatars.githubusercontent.com/u/84201601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoping01"><b>sed</b></a><br><sub>&#64;sudoping01</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">76</td>
 <td><sub>Bamako</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/iamdanajr"><img src="https://avatars.githubusercontent.com/u/46923804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdanajr"><b>Dana JR✨</b></a><br><sub>&#64;iamdanajr</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">4</td>
-<td><sub>Mali</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -276,52 +276,52 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/Justin7916"><img src="https://avatars.githubusercontent.com/u/44269384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Justin7916"><b>Ousmane Justin N&#39;Guiro</b></a><br><sub>&#64;Justin7916</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">1</td>
-<td><sub>Bamako, Mali</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/Mamdy017"><img src="https://avatars.githubusercontent.com/u/107038833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamdy017"><b>Mamdy017</b></a><br><sub>&#64;Mamdy017</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">39</td>
 <td><sub>Bamako</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/fadiga"><img src="https://avatars.githubusercontent.com/u/354071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fadiga"><b>Ibrahima Fadiga</b></a><br><sub>&#64;fadiga</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">32</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Mohva-kira"><img src="https://avatars.githubusercontent.com/u/41686904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohva-kira"><b>Tandjigora Mohamed</b></a><br><sub>&#64;Mohva-kira</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">29</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/s7d11"><img src="https://avatars.githubusercontent.com/u/26676922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s7d11"><b>Sebastien.</b></a><br><sub>&#64;s7d11</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">8</td>
 <td><sub>Bamako, ML</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/MrSakine"><img src="https://avatars.githubusercontent.com/u/115190839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrSakine"><b>MrSakine</b></a><br><sub>&#64;MrSakine</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">65</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/munjata"><img src="https://avatars.githubusercontent.com/u/39881583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munjata"><b>Munjata KEITA</b></a><br><sub>&#64;munjata</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
 <td><sub>Mali, Bamako</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/Justin7916"><img src="https://avatars.githubusercontent.com/u/44269384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Justin7916"><b>Ousmane Justin N&#39;Guiro</b></a><br><sub>&#64;Justin7916</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">1</td>
+<td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -761,8 +761,8 @@
 | 127 | [Ousmane Mahamane Maïga](https://github.com/djounnoureyni) <sub>&#64;djounnoureyni</sub> | **4** | 7 | <sub>Bamako, Mali</sub> |
 | 128 | [Lasco](https://github.com/lasco) <sub>&#64;lasco</sub> | **4** | 7 | <sub>MALI</sub> |
 | 129 | [Dr Fousseyni KANE](https://github.com/fseynikane) <sub>&#64;fseynikane</sub> | **4** | 5 | <sub>Bamako, Mali</sub> |
-| 130 | [Mamadou Gando Diallo](https://github.com/Gandoa) <sub>&#64;Gandoa</sub> | **4** | 4 | <sub>Bamako</sub> |
-| 131 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **4** | 3 | <sub>Bamako, Mali</sub> |
+| 130 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **4** | 4 | <sub>Bamako, Mali</sub> |
+| 131 | [Mamadou Gando Diallo](https://github.com/Gandoa) <sub>&#64;Gandoa</sub> | **4** | 4 | <sub>Bamako</sub> |
 | 132 | [Cheickna Omar DIAKITE](https://github.com/Cheikh-T) <sub>&#64;Cheikh-T</sub> | **4** | 3 | <sub>Bamako, bco djicoroni ACI</sub> |
 | 133 | [O330oei](https://github.com/O330oei) <sub>&#64;O330oei</sub> | **3** | 182 | <sub>Timbuktu</sub> |
 | 134 | [Mohamed El Béchir](https://github.com/Mohamedelbechir) <sub>&#64;Mohamedelbechir</sub> | **3** | 61 | <sub>Mali</sub> |

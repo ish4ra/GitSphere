@@ -954,23 +954,23 @@
 | 118 | [Alejandro Lopez Osornio](https://github.com/alopezo) <sub>&#64;alopezo</sub> | **643** | 622 | 9 | 0 | 0 |
 | 119 | [Yoannis Sánchez Soto](https://github.com/yossdotpro) <sub>&#64;yossdotpro</sub> | **640** | 584 | 39 | 0 | 13 |
 | 120 | [Martin M.](https://github.com/skydiver) <sub>&#64;skydiver</sub> | **637** | 600 | 16 | 1 | 0 |
-| 121 | [federico goncalvez](https://github.com/fedegonc) <sub>&#64;fedegonc</sub> | **625** | 610 | 3 | 0 | 1 |
-| 122 | [Cyan Ogilvie](https://github.com/cyanogilvie) <sub>&#64;cyanogilvie</sub> | **620** | 588 | 18 | 0 | 8 |
-| 123 | [Tincho](https://github.com/MBerguer) <sub>&#64;MBerguer</sub> | **611** | 572 | 22 | 3 | 3 |
-| 124 | [Max Techera](https://github.com/maxtechera) <sub>&#64;maxtechera</sub> | **600** | 278 | 217 | 10 | 69 |
-| 125 | [Enzo Thome](https://github.com/enzoth7) <sub>&#64;enzoth7</sub> | **596** | 578 | 0 | 0 | 0 |
-| 126 | [Franco Aguiar](https://github.com/FrancoAguiar) <sub>&#64;FrancoAguiar</sub> | **593** | 572 | 0 | 0 | 0 |
-| 127 | [Alex](https://github.com/alexcuadroo) <sub>&#64;alexcuadroo</sub> | **590** | 526 | 43 | 0 | 0 |
-| 128 | [Aarón](https://github.com/netaru3) <sub>&#64;netaru3</sub> | **564** | 546 | 2 | 0 | 1 |
-| 129 | [Nacho Lorenzo](https://github.com/notnxcho) <sub>&#64;notnxcho</sub> | **559** | 555 | 0 | 0 | 0 |
-| 130 | [Sofía Bordagorry](https://github.com/sofiabordagorry) <sub>&#64;sofiabordagorry</sub> | **558** | 228 | 106 | 67 | 143 |
-| 131 | [Marcelo Scaldaferro](https://github.com/Scaldy) <sub>&#64;Scaldy</sub> | **555** | 0 | 0 | 0 | 554 |
-| 132 | [Ignacio Sánchez](https://github.com/sanchezign) <sub>&#64;sanchezign</sub> | **548** | 436 | 92 | 0 | 0 |
-| 133 | [Jorge Bejar](https://github.com/jmbejar) <sub>&#64;jmbejar</sub> | **546** | 410 | 113 | 0 | 18 |
-| 134 | [Matías Irland](https://github.com/mirland) <sub>&#64;mirland</sub> | **545** | 335 | 200 | 5 | 4 |
-| 135 | [Enmanuel Delgado](https://github.com/enmanuel52) <sub>&#64;enmanuel52</sub> | **538** | 516 | 16 | 0 | 0 |
-| 136 | [Gonzalo](https://github.com/Nyasper) <sub>&#64;Nyasper</sub> | **537** | 518 | 2 | 0 | 2 |
-| 137 | [Vicemi](https://github.com/Vicemi) <sub>&#64;Vicemi</sub> | **537** | 516 | 3 | 0 | 1 |
+| 121 | [Vicemi](https://github.com/Vicemi) <sub>&#64;Vicemi</sub> | **626** | 605 | 3 | 0 | 1 |
+| 122 | [federico goncalvez](https://github.com/fedegonc) <sub>&#64;fedegonc</sub> | **625** | 610 | 3 | 0 | 1 |
+| 123 | [Cyan Ogilvie](https://github.com/cyanogilvie) <sub>&#64;cyanogilvie</sub> | **620** | 588 | 18 | 0 | 8 |
+| 124 | [Tincho](https://github.com/MBerguer) <sub>&#64;MBerguer</sub> | **611** | 572 | 22 | 3 | 3 |
+| 125 | [Max Techera](https://github.com/maxtechera) <sub>&#64;maxtechera</sub> | **600** | 278 | 217 | 10 | 69 |
+| 126 | [Enzo Thome](https://github.com/enzoth7) <sub>&#64;enzoth7</sub> | **596** | 578 | 0 | 0 | 0 |
+| 127 | [Franco Aguiar](https://github.com/FrancoAguiar) <sub>&#64;FrancoAguiar</sub> | **593** | 572 | 0 | 0 | 0 |
+| 128 | [Alex](https://github.com/alexcuadroo) <sub>&#64;alexcuadroo</sub> | **590** | 526 | 43 | 0 | 0 |
+| 129 | [Aarón](https://github.com/netaru3) <sub>&#64;netaru3</sub> | **564** | 546 | 2 | 0 | 1 |
+| 130 | [Nacho Lorenzo](https://github.com/notnxcho) <sub>&#64;notnxcho</sub> | **559** | 555 | 0 | 0 | 0 |
+| 131 | [Sofía Bordagorry](https://github.com/sofiabordagorry) <sub>&#64;sofiabordagorry</sub> | **558** | 228 | 106 | 67 | 143 |
+| 132 | [Marcelo Scaldaferro](https://github.com/Scaldy) <sub>&#64;Scaldy</sub> | **555** | 0 | 0 | 0 | 554 |
+| 133 | [Ignacio Sánchez](https://github.com/sanchezign) <sub>&#64;sanchezign</sub> | **548** | 436 | 92 | 0 | 0 |
+| 134 | [Jorge Bejar](https://github.com/jmbejar) <sub>&#64;jmbejar</sub> | **546** | 410 | 113 | 0 | 18 |
+| 135 | [Matías Irland](https://github.com/mirland) <sub>&#64;mirland</sub> | **545** | 335 | 200 | 5 | 4 |
+| 136 | [Enmanuel Delgado](https://github.com/enmanuel52) <sub>&#64;enmanuel52</sub> | **538** | 516 | 16 | 0 | 0 |
+| 137 | [Gonzalo](https://github.com/Nyasper) <sub>&#64;Nyasper</sub> | **537** | 518 | 2 | 0 | 2 |
 | 138 | [Sebastian](https://github.com/bmsebastian2) <sub>&#64;bmsebastian2</sub> | **529** | 514 | 2 | 0 | 0 |
 | 139 | [Iosvany Alvarez](https://github.com/lucasgio) <sub>&#64;lucasgio</sub> | **522** | 337 | 172 | 11 | 0 |
 | 140 | [Mauro Barrales](https://github.com/maurobarrales25) <sub>&#64;maurobarrales25</sub> | **520** | 347 | 82 | 60 | 25 |
@@ -995,7 +995,7 @@
 | 159 | [Diego Muracciole](https://github.com/diegomura) <sub>&#64;diegomura</sub> | **446** | 216 | 172 | 54 | 4 |
 | 160 | [Walber Zaldivar Herrera](https://github.com/wzaldivar) <sub>&#64;wzaldivar</sub> | **442** | 342 | 87 | 0 | 2 |
 | 161 | [Mathias Ramilo](https://github.com/mathiramilo) <sub>&#64;mathiramilo</sub> | **442** | 217 | 162 | 3 | 58 |
-| 162 | [Sergio Mathias Curbelo](https://github.com/na7hk3r) <sub>&#64;na7hk3r</sub> | **426** | 390 | 17 | 1 | 6 |
+| 162 | [Sergio Mathias Curbelo](https://github.com/na7hk3r) <sub>&#64;na7hk3r</sub> | **433** | 397 | 17 | 1 | 6 |
 | 163 | [Joaquin Araujo](https://github.com/Baraujo25) <sub>&#64;Baraujo25</sub> | **423** | 269 | 83 | 65 | 1 |
 | 164 | [Ignacio Villarreal](https://github.com/ignacioVillarreal2003) <sub>&#64;ignacioVillarreal2003</sub> | **421** | 371 | 40 | 0 | 0 |
 | 165 | [Victor Crespo](https://github.com/vicc3d) <sub>&#64;vicc3d</sub> | **420** | 364 | 23 | 0 | 11 |
@@ -1907,7 +1907,7 @@
 | 🥇 | [Matias Zanolli](https://github.com/matiaszanolli) <sub>&#64;matiaszanolli</sub> | **7,054** | #1 |
 | 🥈 | [VLADIMIR KOBZEV](https://github.com/kobzevvv) <sub>&#64;kobzevvv</sub> | **1,849** | #3 |
 | 🥉 | [Matias Martinez](https://github.com/matintosh) <sub>&#64;matintosh</sub> | **597** | #35 |
-| 4 | [Marcelo Scaldaferro](https://github.com/Scaldy) <sub>&#64;Scaldy</sub> | **554** | #131 |
+| 4 | [Marcelo Scaldaferro](https://github.com/Scaldy) <sub>&#64;Scaldy</sub> | **554** | #132 |
 | 5 | [Fernando Falcon](https://github.com/ferfalcon) <sub>&#64;ferfalcon</sub> | **441** | #22 |
 | 6 | [Albert Alov](https://github.com/vola-trebla) <sub>&#64;vola-trebla</sub> | **397** | #26 |
 | 7 | [Sebastian](https://github.com/sebastianlujan) <sub>&#64;sebastianlujan</sub> | **375** | #27 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,497 discovered developers (1,197 awaiting measurement).
+- **Measured:** 1,300 of 2,498 discovered developers (1,198 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 12 of 80 in round 1.
+- **Location discovery:** term 13 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

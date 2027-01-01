@@ -973,8 +973,8 @@
 | 331 | [Hanz Tapia Choque](https://github.com/TANHEHANZ) <sub>&#64;TANHEHANZ</sub> | **12** | 58 | <sub>bolivia</sub> |
 | 332 | [Mauricio Barroso Benavides](https://github.com/mauriciobarroso) <sub>&#64;mauriciobarroso</sub> | **12** | 51 | <sub>Tupiza, Bolivia</sub> |
 | 333 | [Angel Benjamin Cussi Callisaya](https://github.com/abcussi) <sub>&#64;abcussi</sub> | **12** | 49 | <sub>Bolivia, La paz</sub> |
-| 334 | [Fernando Terrazas](https://github.com/nandex7) <sub>&#64;nandex7</sub> | **12** | 48 | <sub>Bolivia</sub> |
-| 335 | [Fernando Mercado Saby](https://github.com/fernando59) <sub>&#64;fernando59</sub> | **12** | 47 | <sub>Bolivia</sub> |
+| 334 | [Fernando Mercado Saby](https://github.com/fernando59) <sub>&#64;fernando59</sub> | **12** | 48 | <sub>Bolivia</sub> |
+| 335 | [Fernando Terrazas](https://github.com/nandex7) <sub>&#64;nandex7</sub> | **12** | 48 | <sub>Bolivia</sub> |
 | 336 | [Alberto Baigorria](https://github.com/uialberto) <sub>&#64;uialberto</sub> | **12** | 43 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 337 | [Marco Leonardini](https://github.com/marcoleonardini) <sub>&#64;marcoleonardini</sub> | **12** | 37 | <sub>Bolivia</sub> |
 | 338 | [OscarCampohermoso](https://github.com/OscarCampohermoso) <sub>&#64;OscarCampohermoso</sub> | **12** | 37 | <sub>La Paz, Bolivia</sub> |

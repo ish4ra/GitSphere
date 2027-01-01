@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/abuaboud"><img src="https://avatars.githubusercontent.com/u/1812998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuaboud"><b>Mo AbuAboud</b></a><br><sub>&#64;abuaboud · 513 followers</sub></td>
+<td><a href="https://github.com/abuaboud"><img src="https://avatars.githubusercontent.com/u/1812998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuaboud"><b>Mo AbuAboud</b></a><br><sub>&#64;abuaboud · 514 followers</sub></td>
 <td align="right"><b>1,503</b></td>
 <td align="right">653</td>
 <td align="right">459</td>
@@ -729,8 +729,8 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/kazoya"><img src="https://avatars.githubusercontent.com/u/17102545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kazoya"><b>SUHAIB ASRAWI</b></a><br><sub>&#64;kazoya · 1 followers</sub></td>
-<td align="right"><b>541</b></td>
-<td align="right">435</td>
+<td align="right"><b>543</b></td>
+<td align="right">437</td>
 <td align="right">32</td>
 <td align="right">0</td>
 <td align="right">2</td>

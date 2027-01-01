@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/abdorizak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdorizak/Expense-Tracker-App"><b>abdorizak/Expense-Tracker-App</b></a><br><sub>Expense Tracker 🫰 is a financial app that used to track daily Expense from you Income</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>Swift</td>
 </tr>
 <tr>

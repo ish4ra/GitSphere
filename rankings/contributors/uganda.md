@@ -252,10 +252,10 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Jexsie"><img src="https://avatars.githubusercontent.com/u/104269786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jexsie"><b>Jessy</b></a><br><sub>&#64;Jexsie · 29 followers</sub></td>
-<td align="right"><b>1,824</b></td>
-<td align="right">1,127</td>
-<td align="right">266</td>
-<td align="right">224</td>
+<td align="right"><b>1,814</b></td>
+<td align="right">1,115</td>
+<td align="right">265</td>
+<td align="right">227</td>
 <td align="right">185</td>
 </tr>
 <tr>
@@ -940,29 +940,29 @@
 | 104 | [Hamid Semitala](https://github.com/hsemix) <sub>&#64;hsemix</sub> | **605** | 468 | 111 | 0 | 1 |
 | 105 | [Alouzious](https://github.com/Alouzious) <sub>&#64;Alouzious</sub> | **604** | 495 | 28 | 13 | 4 |
 | 106 | [Pius Rubangakene](https://github.com/pirupius) <sub>&#64;pirupius</sub> | **603** | 328 | 190 | 84 | 0 |
-| 107 | [SAVIOUR NAJUNA](https://github.com/SAVIOUR26) <sub>&#64;SAVIOUR26</sub> | **588** | 309 | 246 | 0 | 0 |
-| 108 | [Oluka Gibson](https://github.com/OlukaGibson) <sub>&#64;OlukaGibson</sub> | **582** | 423 | 152 | 6 | 0 |
-| 109 | [Arafat Magezi](https://github.com/arafats1) <sub>&#64;arafats1</sub> | **580** | 576 | 0 | 0 | 0 |
-| 110 | [Awongo Fahadi Rashid](https://github.com/Afrah-create) <sub>&#64;Afrah-create</sub> | **576** | 558 | 6 | 0 | 0 |
-| 111 | [Andama Ezra](https://github.com/andamagodwin) <sub>&#64;andamagodwin</sub> | **575** | 512 | 35 | 0 | 0 |
-| 112 | [Kavuma&#95;Hakim](https://github.com/KavumaHakim) <sub>&#64;KavumaHakim</sub> | **567** | 512 | 39 | 0 | 2 |
-| 113 | [Bill Cheptoyek](https://github.com/BILL-CHEPTOYEK) <sub>&#64;BILL-CHEPTOYEK</sub> | **563** | 542 | 1 | 0 | 9 |
-| 114 | [Kayiira Edward](https://github.com/edkaydev) <sub>&#64;edkaydev</sub> | **563** | 535 | 0 | 0 | 0 |
-| 115 | [Phillip Seryazi](https://github.com/phillipseryazi) <sub>&#64;phillipseryazi</sub> | **562** | 478 | 84 | 0 | 0 |
-| 116 | [Joshua Katumba](https://github.com/joshuakatumba) <sub>&#64;joshuakatumba</sub> | **561** | 463 | 32 | 7 | 0 |
-| 117 | [ishabarundo](https://github.com/JORO-NIMO) <sub>&#64;JORO-NIMO</sub> | **558** | 414 | 101 | 1 | 2 |
-| 118 | [David Ebukali](https://github.com/davidebukali) <sub>&#64;davidebukali</sub> | **555** | 542 | 6 | 0 | 0 |
-| 119 | [亚历山大大帝](https://github.com/Alexxfromgit) <sub>&#64;Alexxfromgit</sub> | **552** | 330 | 158 | 13 | 6 |
-| 120 | [Matia Mathias](https://github.com/nm1999) <sub>&#64;nm1999</sub> | **550** | 422 | 120 | 0 | 0 |
-| 121 | [kisibo Jonathan](https://github.com/GamingHazard) <sub>&#64;GamingHazard</sub> | **545** | 541 | 0 | 0 | 0 |
-| 122 | [BUKENYA HUZAIFA](https://github.com/huzaifa137) <sub>&#64;huzaifa137</sub> | **544** | 516 | 10 | 0 | 0 |
-| 123 | [Dieudonne Bahati](https://github.com/dieudonne-ai) <sub>&#64;dieudonne-ai</sub> | **542** | 320 | 195 | 0 | 0 |
-| 124 | [Patrick Walukagga](https://github.com/PatrickCmd) <sub>&#64;PatrickCmd</sub> | **540** | 481 | 36 | 3 | 0 |
-| 125 | [Mark Paul M](https://github.com/mugmarp) <sub>&#64;mugmarp</sub> | **539** | 523 | 4 | 0 | 0 |
-| 126 | [Jonathan Ssali Kiggundu](https://github.com/jod35) <sub>&#64;jod35</sub> | **532** | 442 | 71 | 2 | 0 |
+| 107 | [Oluka Gibson](https://github.com/OlukaGibson) <sub>&#64;OlukaGibson</sub> | **582** | 423 | 152 | 6 | 0 |
+| 108 | [Arafat Magezi](https://github.com/arafats1) <sub>&#64;arafats1</sub> | **580** | 576 | 0 | 0 | 0 |
+| 109 | [Awongo Fahadi Rashid](https://github.com/Afrah-create) <sub>&#64;Afrah-create</sub> | **576** | 558 | 6 | 0 | 0 |
+| 110 | [Andama Ezra](https://github.com/andamagodwin) <sub>&#64;andamagodwin</sub> | **575** | 512 | 35 | 0 | 0 |
+| 111 | [Kavuma&#95;Hakim](https://github.com/KavumaHakim) <sub>&#64;KavumaHakim</sub> | **567** | 512 | 39 | 0 | 2 |
+| 112 | [Bill Cheptoyek](https://github.com/BILL-CHEPTOYEK) <sub>&#64;BILL-CHEPTOYEK</sub> | **563** | 542 | 1 | 0 | 9 |
+| 113 | [Kayiira Edward](https://github.com/edkaydev) <sub>&#64;edkaydev</sub> | **563** | 535 | 0 | 0 | 0 |
+| 114 | [Phillip Seryazi](https://github.com/phillipseryazi) <sub>&#64;phillipseryazi</sub> | **562** | 478 | 84 | 0 | 0 |
+| 115 | [Joshua Katumba](https://github.com/joshuakatumba) <sub>&#64;joshuakatumba</sub> | **561** | 463 | 32 | 7 | 0 |
+| 116 | [ishabarundo](https://github.com/JORO-NIMO) <sub>&#64;JORO-NIMO</sub> | **558** | 414 | 101 | 1 | 2 |
+| 117 | [David Ebukali](https://github.com/davidebukali) <sub>&#64;davidebukali</sub> | **555** | 542 | 6 | 0 | 0 |
+| 118 | [亚历山大大帝](https://github.com/Alexxfromgit) <sub>&#64;Alexxfromgit</sub> | **552** | 330 | 158 | 13 | 6 |
+| 119 | [Matia Mathias](https://github.com/nm1999) <sub>&#64;nm1999</sub> | **550** | 422 | 120 | 0 | 0 |
+| 120 | [kisibo Jonathan](https://github.com/GamingHazard) <sub>&#64;GamingHazard</sub> | **545** | 541 | 0 | 0 | 0 |
+| 121 | [BUKENYA HUZAIFA](https://github.com/huzaifa137) <sub>&#64;huzaifa137</sub> | **544** | 516 | 10 | 0 | 0 |
+| 122 | [Dieudonne Bahati](https://github.com/dieudonne-ai) <sub>&#64;dieudonne-ai</sub> | **542** | 320 | 195 | 0 | 0 |
+| 123 | [Patrick Walukagga](https://github.com/PatrickCmd) <sub>&#64;PatrickCmd</sub> | **540** | 481 | 36 | 3 | 0 |
+| 124 | [Mark Paul M](https://github.com/mugmarp) <sub>&#64;mugmarp</sub> | **539** | 523 | 4 | 0 | 0 |
+| 125 | [Jonathan Ssali Kiggundu](https://github.com/jod35) <sub>&#64;jod35</sub> | **532** | 442 | 71 | 2 | 0 |
+| 126 | [SAVIOUR NAJUNA](https://github.com/SAVIOUR26) <sub>&#64;SAVIOUR26</sub> | **531** | 280 | 220 | 0 | 0 |
 | 127 | [Eric Jagwara](https://github.com/ericjagwara) <sub>&#64;ericjagwara</sub> | **527** | 486 | 22 | 0 | 1 |
-| 128 | [Kakoma](https://github.com/kakoma) <sub>&#64;kakoma</sub> | **514** | 385 | 78 | 41 | 9 |
-| 129 | [Toliva Solomon Iwutung](https://github.com/salmonswan) <sub>&#64;salmonswan</sub> | **513** | 435 | 34 | 24 | 14 |
+| 128 | [Toliva Solomon Iwutung](https://github.com/salmonswan) <sub>&#64;salmonswan</sub> | **519** | 438 | 37 | 24 | 14 |
+| 129 | [Kakoma](https://github.com/kakoma) <sub>&#64;kakoma</sub> | **514** | 385 | 78 | 41 | 9 |
 | 130 | [Uthuman Moody](https://github.com/uthumany) <sub>&#64;uthumany</sub> | **496** | 400 | 6 | 1 | 0 |
 | 131 | [GEORGE WILLIAM KIDDE](https://github.com/kidde60) <sub>&#64;kidde60</sub> | **488** | 476 | 5 | 0 | 0 |
 | 132 | [Unforgivable](https://github.com/BananaChristian) <sub>&#64;BananaChristian</sub> | **484** | 436 | 38 | 0 | 0 |
@@ -1890,7 +1890,7 @@
 | 🥈 | [Daniel Ntege](https://github.com/danielmarv) <sub>&#64;danielmarv</sub> | **660** | #17 |
 | 🥉 | [Noah Tayebwa](https://github.com/Ndacyayisenga-droid) <sub>&#64;Ndacyayisenga-droid</sub> | **517** | #21 |
 | 4 | [jwnasambu](https://github.com/jwnasambu) <sub>&#64;jwnasambu</sub> | **229** | #192 |
-| 5 | [Jessy](https://github.com/Jexsie) <sub>&#64;Jexsie</sub> | **224** | #26 |
+| 5 | [Jessy](https://github.com/Jexsie) <sub>&#64;Jexsie</sub> | **227** | #26 |
 | 6 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **189** | #22 |
 | 7 | [Edwin P. Magezi](https://github.com/edwinmp) <sub>&#64;edwinmp</sub> | **160** | #348 |
 | 8 | [APIPAWE KATOTO](https://github.com/Katotodan) <sub>&#64;Katotodan</sub> | **120** | #61 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,390 of 2,416 discovered developers (1,026 awaiting measurement).
+- **Measured:** 1,390 of 2,436 discovered developers (1,046 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 43 of 169 in round 1.

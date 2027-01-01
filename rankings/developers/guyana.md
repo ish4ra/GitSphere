@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Valmpyre"><img src="https://avatars.githubusercontent.com/u/105160904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmpyre"><b>🎴 Val/ Vix</b></a><br><sub>&#64;Valmpyre</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">0</td>
 <td><sub>Safe: Move around atm ✛ 18+: W/ friends!</sub></td>
 </tr>

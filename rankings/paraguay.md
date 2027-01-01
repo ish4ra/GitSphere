@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/skyvanguard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skyvanguard/awesome-ai-pentesting"><b>skyvanguard/awesome-ai-pentesting</b></a><br><sub>A curated list of AI-powered pentesting tools, frameworks, MCP servers, and resources for autonomous cybersecurity oper…</sub></td>
-<td align="right"><b>171</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">45</td>
 <td>Python</td>
 </tr>

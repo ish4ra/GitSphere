@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/MohamedKhattat"><img src="https://avatars.githubusercontent.com/u/76012233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedKhattat"><b>Mohamed Habib Khattat</b></a><br><sub>&#64;MohamedKhattat</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">76</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>
@@ -137,21 +137,21 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ShaheenJawadi"><img src="https://avatars.githubusercontent.com/u/25234311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShaheenJawadi"><b>Shaheen Jawadi</b></a><br><sub>&#64;ShaheenJawadi</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>638</b></td>
 <td align="right">60</td>
 <td><sub>Ariana, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/jassercherif"><img src="https://avatars.githubusercontent.com/u/147918952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jassercherif"><b>jasser cherif</b></a><br><sub>&#64;jassercherif</sub></td>
-<td align="right"><b>612</b></td>
+<td align="right"><b>613</b></td>
 <td align="right">22</td>
 <td><sub>Kelibia, Nabeul, Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/tekteku"><img src="https://avatars.githubusercontent.com/u/185788515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tekteku"><b>Taher Chabaane</b></a><br><sub>&#64;tekteku</sub></td>
-<td align="right"><b>605</b></td>
+<td align="right"><b>603</b></td>
 <td align="right">40</td>
 <td><sub>Tunis</sub></td>
 </tr>
@@ -901,7 +901,7 @@
 | 259 | [Soussi](https://github.com/datalink747) <sub>&#64;datalink747</sub> | **58** | 795 | <sub>Sousse,Tunisie, TN</sub> |
 | 260 | [Achraf Ben Abdallah](https://github.com/Ashref-dev) <sub>&#64;Ashref-dev</sub> | **58** | 76 | <sub>Tunisia</sub> |
 | 261 | [Hejer Laouani](https://github.com/L-Hejer) <sub>&#64;L-Hejer</sub> | **58** | 65 | <sub>Tunis, Tunisia</sub> |
-| 262 | [Ghassen EL ABED](https://github.com/Ghassen2001) <sub>&#64;Ghassen2001</sub> | **58** | 34 | <sub>Tunisia</sub> |
+| 262 | [Ghassen EL ABED](https://github.com/Ghassen2001) <sub>&#64;Ghassen2001</sub> | **58** | 35 | <sub>Tunisia</sub> |
 | 263 | [Firas Amara](https://github.com/BarnoTD) <sub>&#64;BarnoTD</sub> | **58** | 24 | <sub>Tunis, Tunsia</sub> |
 | 264 | [Chayma](https://github.com/ChaymaRhaiem) <sub>&#64;ChaymaRhaiem</sub> | **58** | 21 | <sub>Tunisia</sub> |
 | 265 | [Mohamed iheb hichri](https://github.com/mediheb-codes) <sub>&#64;mediheb-codes</sub> | **58** | 18 | <sub>tunisia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 6 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

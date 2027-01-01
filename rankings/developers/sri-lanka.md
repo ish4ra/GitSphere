@@ -157,22 +157,22 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Dilshan-Kumarasingha"><img src="https://avatars.githubusercontent.com/u/106438829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilshan-Kumarasingha"><b>Dilshan Kumarasingha</b></a><br><sub>&#64;Dilshan-Kumarasingha</sub></td>
-<td align="right"><b>752</b></td>
-<td align="right">4</td>
-<td><sub>Colombo, Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/hirushavinushka99"><img src="https://avatars.githubusercontent.com/u/169069562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hirushavinushka99"><b>Hirusha De Silva</b></a><br><sub>&#64;hirushavinushka99</sub></td>
-<td align="right"><b>751</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">9</td>
 <td><sub>Negambo, Sri lanka</sub></td>
 </tr>
 <tr>
+<td align="right">21</td>
+<td><a href="https://github.com/Dilshan-Kumarasingha"><img src="https://avatars.githubusercontent.com/u/106438829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dilshan-Kumarasingha"><b>Dilshan Kumarasingha</b></a><br><sub>&#64;Dilshan-Kumarasingha</sub></td>
+<td align="right"><b>749</b></td>
+<td align="right">4</td>
+<td><sub>Colombo, Sri Lanka</sub></td>
+</tr>
+<tr>
 <td align="right">22</td>
 <td><a href="https://github.com/shenald-dev"><img src="https://avatars.githubusercontent.com/u/245350826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shenald-dev"><b>Shenal Diluksha</b></a><br><sub>&#64;shenald-dev</sub></td>
-<td align="right"><b>737</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">21</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -200,21 +200,21 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Ihsas01"><img src="https://avatars.githubusercontent.com/u/161559652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ihsas01"><b>Mohamed Ihsas</b></a><br><sub>&#64;Ihsas01</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>637</b></td>
 <td align="right">31</td>
 <td><sub>Colombo , Srilanka</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/chanitha-abey"><img src="https://avatars.githubusercontent.com/u/88194333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanitha-abey"><b>Chanitha</b></a><br><sub>&#64;chanitha-abey</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">20</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/ravindu644"><img src="https://avatars.githubusercontent.com/u/126038496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu644"><b>Ravindu Deshan</b></a><br><sub>&#64;ravindu644</sub></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">239</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -236,13 +236,13 @@
 <td align="right">31</td>
 <td><a href="https://github.com/NipunaRanasinghe"><img src="https://avatars.githubusercontent.com/u/29032600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NipunaRanasinghe"><b>Nipuna Ranasinghe</b></a><br><sub>&#64;NipunaRanasinghe</sub></td>
 <td align="right"><b>526</b></td>
-<td align="right">330</td>
+<td align="right">338</td>
 <td><sub>Colombo,Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/sachithdh"><img src="https://avatars.githubusercontent.com/u/110117965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sachithdh"><b>Sachith</b></a><br><sub>&#64;sachithdh</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">60</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -1237,7 +1237,7 @@
 | 587 | [Chamara Sandanayake](https://github.com/scssandanayake) <sub>&#64;scssandanayake</sub> | **53** | 34 | <sub>Kesbewa , Sri Lanka</sub> |
 | 588 | [Aseem Ibn Imthiyas](https://github.com/Aseem-ibn-imthiyas) <sub>&#64;Aseem-ibn-imthiyas</sub> | **53** | 27 | <sub>Saintamaruthu, Ampara, Sri Lanka</sub> |
 | 589 | [Deshadeeth Thisarana](https://github.com/Deshadeeth-Thisarana) <sub>&#64;Deshadeeth-Thisarana</sub> | **53** | 27 | <sub>Matara / Sri Lanka</sub> |
-| 590 | [Wathsala Vishwajith](https://github.com/wathsala-vishwajith) <sub>&#64;wathsala-vishwajith</sub> | **52** | 94 | <sub>Sri Lanka</sub> |
+| 590 | [Wathsala Vishwajith](https://github.com/wathsala-vishwajith) <sub>&#64;wathsala-vishwajith</sub> | **52** | 95 | <sub>Sri Lanka</sub> |
 | 591 | [Athiththan Kathirgamasegaran](https://github.com/athiththan11) <sub>&#64;athiththan11</sub> | **52** | 81 | <sub>Colombo, Sri Lanka</sub> |
 | 592 | [Nisal Chandira De Zoysa](https://github.com/NisalDeZoysa) <sub>&#64;NisalDeZoysa</sub> | **52** | 76 | <sub>Matara, Sri Lanka</sub> |
 | 593 | [Sayuru Akash Amarasinghe](https://github.com/sayuru-akash) <sub>&#64;sayuru-akash</sub> | **52** | 76 | <sub>Sri Lanka</sub> |

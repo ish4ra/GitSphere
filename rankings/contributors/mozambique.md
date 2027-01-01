@@ -144,7 +144,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/EdilBorg"><img src="https://avatars.githubusercontent.com/u/203006110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdilBorg"><b>edil borge figueiredo</b></a><br><sub>&#64;EdilBorg · 0 followers</sub></td>
-<td align="right"><b>821</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">794</td>
 <td align="right">11</td>
 <td align="right">0</td>
@@ -958,17 +958,17 @@
 | 122 | [Valente Cuambe](https://github.com/Valente6305) <sub>&#64;Valente6305</sub> | **161** | 146 | 4 | 2 | 7 |
 | 123 | [Hélio Carlitos](https://github.com/heliocarlitos) <sub>&#64;heliocarlitos</sub> | **160** | 150 | 0 | 0 | 2 |
 | 124 | [Samuel Eugénio Sumbane](https://github.com/samuelsumbane) <sub>&#64;samuelsumbane</sub> | **158** | 146 | 3 | 0 | 1 |
-| 125 | [rock vicente](https://github.com/RockVicente) <sub>&#64;RockVicente</sub> | **158** | 146 | 0 | 0 | 0 |
-| 126 | [Delcio Leonardo Rofino](https://github.com/delcioleonardorofino) <sub>&#64;delcioleonardorofino</sub> | **157** | 141 | 2 | 1 | 0 |
-| 127 | [Domingos Francisco Lequechane](https://github.com/domingoslequechane) <sub>&#64;domingoslequechane</sub> | **156** | 154 | 0 | 0 | 0 |
-| 128 | [René Descartes Muala](https://github.com/ReneMuala) <sub>&#64;ReneMuala</sub> | **156** | 144 | 1 | 0 | 1 |
-| 129 | [Nataniel A. Uqueio](https://github.com/nataniel-uqueio) <sub>&#64;nataniel-uqueio</sub> | **155** | 150 | 2 | 0 | 0 |
-| 130 | [Evgueni Nenane](https://github.com/Evgueni-Nenane) <sub>&#64;Evgueni-Nenane</sub> | **155** | 147 | 0 | 0 | 1 |
-| 131 | [Anibal&#95;CODE](https://github.com/Anibal-code79) <sub>&#64;Anibal-code79</sub> | **155** | 134 | 0 | 0 | 0 |
-| 132 | [Ivandro Macheque](https://github.com/IvandroMacheque) <sub>&#64;IvandroMacheque</sub> | **153** | 144 | 0 | 0 | 0 |
-| 133 | [Yuran Stefan Magodine](https://github.com/YuranStephan) <sub>&#64;YuranStephan</sub> | **153** | 89 | 43 | 1 | 5 |
-| 134 | [MiliceMuhate](https://github.com/MiliceMuhate) <sub>&#64;MiliceMuhate</sub> | **152** | 138 | 7 | 0 | 0 |
-| 135 | [NOÉ SAMUEL VILANCULOS](https://github.com/noevilanculos-code) <sub>&#64;noevilanculos-code</sub> | **151** | 135 | 0 | 0 | 0 |
+| 125 | [Delcio Leonardo Rofino](https://github.com/delcioleonardorofino) <sub>&#64;delcioleonardorofino</sub> | **157** | 141 | 2 | 1 | 0 |
+| 126 | [Domingos Francisco Lequechane](https://github.com/domingoslequechane) <sub>&#64;domingoslequechane</sub> | **156** | 154 | 0 | 0 | 0 |
+| 127 | [René Descartes Muala](https://github.com/ReneMuala) <sub>&#64;ReneMuala</sub> | **156** | 144 | 1 | 0 | 1 |
+| 128 | [Nataniel A. Uqueio](https://github.com/nataniel-uqueio) <sub>&#64;nataniel-uqueio</sub> | **155** | 150 | 2 | 0 | 0 |
+| 129 | [Evgueni Nenane](https://github.com/Evgueni-Nenane) <sub>&#64;Evgueni-Nenane</sub> | **155** | 147 | 0 | 0 | 1 |
+| 130 | [Anibal&#95;CODE](https://github.com/Anibal-code79) <sub>&#64;Anibal-code79</sub> | **155** | 134 | 0 | 0 | 0 |
+| 131 | [Ivandro Macheque](https://github.com/IvandroMacheque) <sub>&#64;IvandroMacheque</sub> | **153** | 144 | 0 | 0 | 0 |
+| 132 | [Yuran Stefan Magodine](https://github.com/YuranStephan) <sub>&#64;YuranStephan</sub> | **153** | 89 | 43 | 1 | 5 |
+| 133 | [MiliceMuhate](https://github.com/MiliceMuhate) <sub>&#64;MiliceMuhate</sub> | **152** | 138 | 7 | 0 | 0 |
+| 134 | [NOÉ SAMUEL VILANCULOS](https://github.com/noevilanculos-code) <sub>&#64;noevilanculos-code</sub> | **151** | 135 | 0 | 0 | 0 |
+| 135 | [rock vicente](https://github.com/RockVicente) <sub>&#64;RockVicente</sub> | **150** | 138 | 0 | 0 | 0 |
 | 136 | [Eloid Novela](https://github.com/eloid-novela) <sub>&#64;eloid-novela</sub> | **150** | 120 | 14 | 2 | 0 |
 | 137 | [Shelton Eduardo](https://github.com/Shelton-Eduardo) <sub>&#64;Shelton-Eduardo</sub> | **149** | 136 | 3 | 0 | 5 |
 | 138 | [Yuri Manhiça](https://github.com/yurimanhica-dev) <sub>&#64;yurimanhica-dev</sub> | **149** | 124 | 13 | 1 | 0 |

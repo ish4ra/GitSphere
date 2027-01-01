@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/piXelicidio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/piXelicidio/locas-ants"><b>piXelicidio/locas-ants</b></a><br><sub>A modern Lua+Löve2D remake of my Ant Colony Simulation</sub></td>
 <td align="right"><b>167</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td>Lua</td>
 </tr>
 <tr>

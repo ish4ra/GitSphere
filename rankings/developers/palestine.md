@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/heba-mustafa59"><img src="https://avatars.githubusercontent.com/u/163648306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heba-mustafa59"><b>Heba Jalil ☆</b></a><br><sub>&#64;heba-mustafa59</sub></td>
-<td align="right"><b>646</b></td>
+<td align="right"><b>645</b></td>
 <td align="right">59</td>
 <td><sub>𝐒𝐚𝐥𝐟𝐢𝐭&#95;𝐏𝐚𝐥𝐞𝐬𝐭𝐢𝐧𝐞</sub></td>
 </tr>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/mabushelbaia"><img src="https://avatars.githubusercontent.com/u/47891125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabushelbaia"><b>Mohammad Abu-Shelbaia</b></a><br><sub>&#64;mabushelbaia</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">40</td>
-<td><sub>Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/RawanFarakhnah"><img src="https://avatars.githubusercontent.com/u/61967715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RawanFarakhnah"><b>Rawan Farakhna</b></a><br><sub>&#64;RawanFarakhnah</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">13</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Sameeh-hussein"><img src="https://avatars.githubusercontent.com/u/86573596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sameeh-hussein"><b>Sameeh Hussein</b></a><br><sub>&#64;Sameeh-hussein</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">11</td>
 <td><sub>Ramallah, Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/wesamhamed"><img src="https://avatars.githubusercontent.com/u/19163652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesamhamed"><b>wesamhamed</b></a><br><sub>&#64;wesamhamed</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">101</td>
 <td><sub>palestine-gaza</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/nabeelkayed"><img src="https://avatars.githubusercontent.com/u/54063987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nabeelkayed"><b>Nabeel Kayed</b></a><br><sub>&#64;nabeelkayed</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">27</td>
 <td><sub>Remote &#124; Based in Nablus, Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/hshahwan"><img src="https://avatars.githubusercontent.com/u/32449667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hshahwan"><b>Haneen E.Shahwan</b></a><br><sub>&#64;hshahwan</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">15</td>
+<td><sub>Gaza,Palestine</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Haneen E.Shahwan](https://github.com/hshahwan) <sub>&#64;hshahwan</sub> | **52** | 15 | <sub>Gaza,Palestine</sub> |
-| 102 | [Abdulhamid Abuzanunah](https://github.com/abozanona) <sub>&#64;abozanona</sub> | **51** | 46 | <sub>Palestine</sub> |
+| 101 | [Abdulhamid Abuzanunah](https://github.com/abozanona) <sub>&#64;abozanona</sub> | **51** | 46 | <sub>Palestine</sub> |
+| 102 | [Mohammad Abu-Shelbaia](https://github.com/mabushelbaia) <sub>&#64;mabushelbaia</sub> | **51** | 40 | <sub>Palestine</sub> |
 | 103 | [Fara7](https://github.com/Farah315) <sub>&#64;Farah315</sub> | **51** | 32 | <sub>khan Younis , Palestine</sub> |
 | 104 | [Eslam AlBaik](https://github.com/eslamalbaik) <sub>&#64;eslamalbaik</sub> | **50** | 100 | <sub>palestine</sub> |
 | 105 | [Deema Isleem](https://github.com/dee2323) <sub>&#64;dee2323</sub> | **50** | 36 | <sub>Qaliqlia,Palestine</sub> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Mardo-k12"><img src="https://avatars.githubusercontent.com/u/193703333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mardo-k12"><b>Mardo</b></a><br><sub>&#64;Mardo-k12</sub></td>
-<td align="right"><b>688</b></td>
+<td align="right"><b>687</b></td>
 <td align="right">10</td>
 <td><sub>kinshasa</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/jlmbaka"><img src="https://avatars.githubusercontent.com/u/3709092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlmbaka"><b>Jean-Louis Mbaka</b></a><br><sub>&#64;jlmbaka</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>83</b></td>
 <td align="right">37</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
@@ -381,23 +381,23 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/stark275"><img src="https://avatars.githubusercontent.com/u/26912355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stark275"><b>MUMBERE MALULE Jacques</b></a><br><sub>&#64;stark275</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">48</td>
+<td><sub>Kinshasa</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/lyabs243"><img src="https://avatars.githubusercontent.com/u/40790631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyabs243"><b>Loïc Yabili</b></a><br><sub>&#64;lyabs243</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">49</td>
 <td><sub>Lubumbashi - DR Congo</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/sambiss1"><img src="https://avatars.githubusercontent.com/u/69329689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sambiss1"><b>Sam Bisselele</b></a><br><sub>&#64;sambiss1</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">49</td>
-<td><sub>Kinshasa</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/stark275"><img src="https://avatars.githubusercontent.com/u/26912355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stark275"><b>MUMBERE MALULE Jacques</b></a><br><sub>&#64;stark275</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">48</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
 <tr>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/moskysarah"><img src="https://avatars.githubusercontent.com/u/156421084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moskysarah"><b>Sarah Ngoya</b></a><br><sub>&#64;moskysarah</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
 <tr>
@@ -668,38 +668,38 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/josephb613"><img src="https://avatars.githubusercontent.com/u/125418594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephb613"><b>joseph basix</b></a><br><sub>&#64;josephb613</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">51</td>
-<td><sub>Kinshasa/Rdc</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/lemoissonM"><img src="https://avatars.githubusercontent.com/u/49560334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemoissonM"><b>Murhula Metre Lemoisson</b></a><br><sub>&#64;lemoissonM</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">41</td>
 <td><sub>RD Congo, Goma</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Gaetan-bamongoyo"><img src="https://avatars.githubusercontent.com/u/89685699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gaetan-bamongoyo"><b>Gaetan Abio Bamongoyo</b></a><br><sub>&#64;Gaetan-bamongoyo</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">39</td>
 <td><sub>Democratic Republic of the Congo</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/juniorngangeli"><img src="https://avatars.githubusercontent.com/u/22567572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juniorngangeli"><b>Junior Ngangeli</b></a><br><sub>&#64;juniorngangeli</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">28</td>
 <td><sub>Congo Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/danielsafari143"><img src="https://avatars.githubusercontent.com/u/113584219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielsafari143"><b>Safari Hamuli</b></a><br><sub>&#64;danielsafari143</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">102</td>
 <td><sub>DR Congo</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/josephb613"><img src="https://avatars.githubusercontent.com/u/125418594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephb613"><b>joseph basix</b></a><br><sub>&#64;josephb613</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">51</td>
+<td><sub>Kinshasa/Rdc</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Leon-Masakuna"><img src="https://avatars.githubusercontent.com/u/106077127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leon-Masakuna"><b>Léon M. Masakuna</b></a><br><sub>&#64;Leon-Masakuna</sub></td>
+<td><a href="https://github.com/Theodorebinda"><img src="https://avatars.githubusercontent.com/u/133812059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theodorebinda"><b>Theodore SAMBA</b></a><br><sub>&#64;Theodorebinda</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">24</td>
-<td><sub>Congo Kinshasa</sub></td>
+<td align="right">37</td>
+<td><sub>kinshasa</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Arthur KAZA](https://github.com/ArthurStarks) <sub>&#64;ArthurStarks</sub> | **27** | 70 | <sub>Kinshasa, DRC</sub> |
-| 102 | [Heritier EDEMAGA](https://github.com/Edemaga-Heritier) <sub>&#64;Edemaga-Heritier</sub> | **27** | 45 | <sub>Kinshasa</sub> |
-| 103 | [Jude](https://github.com/judempoyo) <sub>&#64;judempoyo</sub> | **27** | 40 | <sub>Kolwezi, RDC</sub> |
-| 104 | [Theodore SAMBA](https://github.com/Theodorebinda) <sub>&#64;Theodorebinda</sub> | **27** | 37 | <sub>kinshasa</sub> |
+| 101 | [Léon M. Masakuna](https://github.com/Leon-Masakuna) <sub>&#64;Leon-Masakuna</sub> | **28** | 24 | <sub>Congo Kinshasa</sub> |
+| 102 | [Arthur KAZA](https://github.com/ArthurStarks) <sub>&#64;ArthurStarks</sub> | **27** | 70 | <sub>Kinshasa, DRC</sub> |
+| 103 | [Heritier EDEMAGA](https://github.com/Edemaga-Heritier) <sub>&#64;Edemaga-Heritier</sub> | **27** | 45 | <sub>Kinshasa</sub> |
+| 104 | [Jude](https://github.com/judempoyo) <sub>&#64;judempoyo</sub> | **27** | 40 | <sub>Kolwezi, RDC</sub> |
 | 105 | [Joel Tondozi](https://github.com/Joetdz) <sub>&#64;Joetdz</sub> | **27** | 29 | <sub>Congo Kinshasa</sub> |
 | 106 | [Alain ELOMA](https://github.com/rougeEloma) <sub>&#64;rougeEloma</sub> | **27** | 17 | <sub>Kinshasa</sub> |
 | 107 | [Vincent ASANI](https://github.com/vincejs77) <sub>&#64;vincejs77</sub> | **26** | 104 | <sub>Kinshasa - DRC</sub> |

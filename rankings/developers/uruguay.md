@@ -850,15 +850,15 @@
 | 216 | [Leonardo Añez Vladimirovna](https://github.com/toborochi) <sub>&#64;toborochi</sub> | **40** | 27 | <sub>Montevideo, UY</sub> |
 | 217 | [Andrés Montañez](https://github.com/andres-montanez) <sub>&#64;andres-montanez</sub> | **40** | 13 | <sub>Montevideo, Uruguay</sub> |
 | 218 | [N1ghtStorm](https://github.com/N1ghtStorm) <sub>&#64;N1ghtStorm</sub> | **39** | 128 | <sub>Uruguay</sub> |
-| 219 | [Gonzalo Duarte](https://github.com/duartegonzaloariel) <sub>&#64;duartegonzaloariel</sub> | **39** | 43 | <sub>Uruguay</sub> |
-| 220 | [Juan Manuel Azambuja](https://github.com/juanazam) <sub>&#64;juanazam</sub> | **39** | 38 | <sub>Montevideo, Uruguay</sub> |
-| 221 | [Guillermo Céspedes Tabárez](https://github.com/dertin) <sub>&#64;dertin</sub> | **39** | 36 | <sub>Uruguay</sub> |
-| 222 | [German Alvarez](https://github.com/germanalvarez15) <sub>&#64;germanalvarez15</sub> | **39** | 26 | <sub>Montevideo,Uruguay</sub> |
-| 223 | [Florencia Mestre](https://github.com/FloLys) <sub>&#64;FloLys</sub> | **39** | 20 | <sub>Montevideo, Uruguay</sub> |
-| 224 | [Agustín Pérez](https://github.com/Agustin3100) <sub>&#64;Agustin3100</sub> | **39** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 225 | [Guzman Monne](https://github.com/guzmonne) <sub>&#64;guzmonne</sub> | **38** | 104 | <sub>Montevideo, Uruguay</sub> |
-| 226 | [Marco Fiorito](https://github.com/Marcoo09) <sub>&#64;Marcoo09</sub> | **38** | 68 | <sub>Montevideo</sub> |
-| 227 | [ximimoments](https://github.com/ximimoments) <sub>&#64;ximimoments</sub> | **38** | 61 | <sub>Uruguay, San José de mayo</sub> |
+| 219 | [Juan Manuel Azambuja](https://github.com/juanazam) <sub>&#64;juanazam</sub> | **39** | 38 | <sub>Montevideo, Uruguay</sub> |
+| 220 | [Guillermo Céspedes Tabárez](https://github.com/dertin) <sub>&#64;dertin</sub> | **39** | 36 | <sub>Uruguay</sub> |
+| 221 | [German Alvarez](https://github.com/germanalvarez15) <sub>&#64;germanalvarez15</sub> | **39** | 26 | <sub>Montevideo,Uruguay</sub> |
+| 222 | [Florencia Mestre](https://github.com/FloLys) <sub>&#64;FloLys</sub> | **39** | 20 | <sub>Montevideo, Uruguay</sub> |
+| 223 | [Agustín Pérez](https://github.com/Agustin3100) <sub>&#64;Agustin3100</sub> | **39** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 224 | [Guzman Monne](https://github.com/guzmonne) <sub>&#64;guzmonne</sub> | **38** | 104 | <sub>Montevideo, Uruguay</sub> |
+| 225 | [Marco Fiorito](https://github.com/Marcoo09) <sub>&#64;Marcoo09</sub> | **38** | 68 | <sub>Montevideo</sub> |
+| 226 | [ximimoments](https://github.com/ximimoments) <sub>&#64;ximimoments</sub> | **38** | 61 | <sub>Uruguay, San José de mayo</sub> |
+| 227 | [Gonzalo Duarte](https://github.com/duartegonzaloariel) <sub>&#64;duartegonzaloariel</sub> | **38** | 43 | <sub>Uruguay</sub> |
 | 228 | [Agustina Corvo](https://github.com/aguscorvo) <sub>&#64;aguscorvo</sub> | **38** | 35 | <sub>Montevideo, Uruguay</sub> |
 | 229 | [Nicolas Castellanos](https://github.com/nicastelo) <sub>&#64;nicastelo</sub> | **38** | 30 | <sub>Montevideo, Uruguay</sub> |
 | 230 | [Gleb Alekseev](https://github.com/galekseev) <sub>&#64;galekseev</sub> | **38** | 13 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 12 of 80 in round 1.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 13 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

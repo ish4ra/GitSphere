@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 416</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟢 118</sub></a> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 417</sub> | <a href="../contributors/bahamas.md">🔥<br><sub>Contributors</sub><br><sub>🟡 118</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>416</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>417</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BS.json">JSON</a>
 
 </div>
 
@@ -67,35 +67,35 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ivoinestrachan"><img src="https://avatars.githubusercontent.com/u/70272280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivoinestrachan"><b>Ivoine Strachan</b></a><br><sub>&#64;ivoinestrachan</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>67</b></td>
 <td align="right">125</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/btcwoot"><img src="https://avatars.githubusercontent.com/u/221912156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btcwoot"><b>btcwoot</b></a><br><sub>&#64;btcwoot</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">10</td>
-<td><sub>bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/mikkqu"><img src="https://avatars.githubusercontent.com/u/14262975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikkqu"><b>Mikhail Kalashnikov</b></a><br><sub>&#64;mikkqu</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">5</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
+<td align="right">9</td>
+<td><a href="https://github.com/btcwoot"><img src="https://avatars.githubusercontent.com/u/221912156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/btcwoot"><b>btcwoot</b></a><br><sub>&#64;btcwoot</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">10</td>
+<td><sub>bahamas</sub></td>
+</tr>
+<tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jsphpndr"><img src="https://avatars.githubusercontent.com/u/30876622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsphpndr"><b>Joseph Pinder</b></a><br><sub>&#64;jsphpndr</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">8</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Johndiddles"><img src="https://avatars.githubusercontent.com/u/48492384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johndiddles"><b>Johndiddles</b></a><br><sub>&#64;Johndiddles</sub></td>
-<td align="right"><b>37</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">128</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
@@ -227,45 +227,45 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Azuregold22"><img src="https://avatars.githubusercontent.com/u/99828951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azuregold22"><b>Christopher Oliver</b></a><br><sub>&#64;Azuregold22</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">6</td>
+<td><sub>The Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/ItsSim"><img src="https://avatars.githubusercontent.com/u/35347872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItsSim"><b>Sim</b></a><br><sub>&#64;ItsSim</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/lmayorga1980"><img src="https://avatars.githubusercontent.com/u/3172378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmayorga1980"><b>lmayorga</b></a><br><sub>&#64;lmayorga1980</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">36</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Tavette"><img src="https://avatars.githubusercontent.com/u/63060035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tavette"><b>Tavette</b></a><br><sub>&#64;Tavette</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">35</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/JarriqTheTechie"><img src="https://avatars.githubusercontent.com/u/36413952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarriqTheTechie"><b>Jarriq Rolle</b></a><br><sub>&#64;JarriqTheTechie</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">20</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/dbraganca"><img src="https://avatars.githubusercontent.com/u/46991155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbraganca"><b>dbraganca</b></a><br><sub>&#64;dbraganca</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td><sub>Bahamas</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Azuregold22"><img src="https://avatars.githubusercontent.com/u/99828951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azuregold22"><b>Christopher Oliver</b></a><br><sub>&#64;Azuregold22</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">6</td>
-<td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -311,147 +311,147 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><a href="https://github.com/DJohnson242"><img src="https://avatars.githubusercontent.com/u/22354184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DJohnson242"><b>Danair M. Johnson</b></a><br><sub>&#64;DJohnson242</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">3</td>
+<td><sub>The Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><a href="https://github.com/Ragdeap"><img src="https://avatars.githubusercontent.com/u/65538839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ragdeap"><b>Alex Drask Ivanov</b></a><br><sub>&#64;Ragdeap</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/ryanandersen"><img src="https://avatars.githubusercontent.com/u/2391455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanandersen"><b>Peter Andersen</b></a><br><sub>&#64;ryanandersen</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Lucaya, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/deepmindstech"><img src="https://avatars.githubusercontent.com/u/35752804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deepmindstech"><b>Deep Minds</b></a><br><sub>&#64;deepmindstech</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorson755"><b>Dorson Williams</b></a><br><sub>&#64;dorson755</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">74</td>
 <td><sub>Nassau Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ejay010"><img src="https://avatars.githubusercontent.com/u/6069216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ejay010"><b>Eulond Kelly III</b></a><br><sub>&#64;ejay010</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">31</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Reheight"><img src="https://avatars.githubusercontent.com/u/49356068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reheight"><b>Reheight</b></a><br><sub>&#64;Reheight</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">25</td>
 <td><sub>Hopefully somewhere in the Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Kris-Cy"><img src="https://avatars.githubusercontent.com/u/47043263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kris-Cy"><b>Kris Cy</b></a><br><sub>&#64;Kris-Cy</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">18</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/zotz"><img src="https://avatars.githubusercontent.com/u/614926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zotz"><b>drew Roberts</b></a><br><sub>&#64;zotz</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">9</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><img src="https://avatars.githubusercontent.com/u/128667552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><b>S.Bullard</b></a><br><sub>&#64;TheOneAndOnlyHolyBreadKing</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/mefederer"><img src="https://avatars.githubusercontent.com/u/95209810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mefederer"><b>Melissa Federer</b></a><br><sub>&#64;mefederer</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/TerryJG"><img src="https://avatars.githubusercontent.com/u/149449194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TerryJG"><b>Terrance</b></a><br><sub>&#64;TerryJG</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Gnombo"><img src="https://avatars.githubusercontent.com/u/18594299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gnombo"><b>Gnombo</b></a><br><sub>&#64;Gnombo</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>Las Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/amcollie"><img src="https://avatars.githubusercontent.com/u/1966219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amcollie"><b>Alexandros Collie</b></a><br><sub>&#64;amcollie</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">103</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/JayRKyd"><img src="https://avatars.githubusercontent.com/u/63754188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JayRKyd"><b>Jay Knowles</b></a><br><sub>&#64;JayRKyd</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">69</td>
 <td><sub>Grand Bahama, The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/balasubramanian-rengasamy"><img src="https://avatars.githubusercontent.com/u/12533223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balasubramanian-rengasamy"><b>Bala</b></a><br><sub>&#64;balasubramanian-rengasamy</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">68</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/gtsbahamas"><img src="https://avatars.githubusercontent.com/u/164244816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gtsbahamas"><b>Ty Wells</b></a><br><sub>&#64;gtsbahamas</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">42</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Ancilleno"><img src="https://avatars.githubusercontent.com/u/35229500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ancilleno"><b>Ancilleno Orlando Davis, PhD</b></a><br><sub>&#64;Ancilleno</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Wraami"><img src="https://avatars.githubusercontent.com/u/83980439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wraami"><b>Wraami</b></a><br><sub>&#64;Wraami</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">10</td>
 <td><sub>Cat Island, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/carlswann"><img src="https://avatars.githubusercontent.com/u/11665573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlswann"><b>Carl Swann</b></a><br><sub>&#64;carlswann</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Freeport, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><a href="https://github.com/evilcore29"><img src="https://avatars.githubusercontent.com/u/37900445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilcore29"><b>Dmitry</b></a><br><sub>&#64;evilcore29</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>The Bahamas</sub></td>
-</tr>
-<tr>
 <td align="right">62</td>
-<td><a href="https://github.com/tayteadderley"><img src="https://avatars.githubusercontent.com/u/27514533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tayteadderley"><b>Tayte M. Adderley</b></a><br><sub>&#64;tayteadderley</sub></td>
+<td><a href="https://github.com/evilcore29"><img src="https://avatars.githubusercontent.com/u/37900445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilcore29"><b>Dmitry</b></a><br><sub>&#64;evilcore29</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>The Bahamas</sub></td>
@@ -528,257 +528,257 @@
 </tr>
 <tr>
 <td align="right">73</td>
+<td><a href="https://github.com/tayteadderley"><img src="https://avatars.githubusercontent.com/u/27514533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tayteadderley"><b>Tayte M. Adderley</b></a><br><sub>&#64;tayteadderley</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">6</td>
+<td><sub>The Bahamas</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
 <td><a href="https://github.com/johnsmith233"><img src="https://avatars.githubusercontent.com/u/6439188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnsmith233"><b>Jonathan Turnquest</b></a><br><sub>&#64;johnsmith233</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/LuckyGFans"><img src="https://avatars.githubusercontent.com/u/118645681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuckyGFans"><b>luckygf</b></a><br><sub>&#64;LuckyGFans</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Rap12k"><img src="https://avatars.githubusercontent.com/u/20720086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rap12k"><b>Robert Pitter</b></a><br><sub>&#64;Rap12k</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">4</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/janajmccardy"><img src="https://avatars.githubusercontent.com/u/107567787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janajmccardy"><b>Jana JM</b></a><br><sub>&#64;janajmccardy</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Nassau, The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/FLIPPING-PROFITS"><img src="https://avatars.githubusercontent.com/u/211458520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FLIPPING-PROFITS"><b>FLIPPING PROFITS</b></a><br><sub>&#64;FLIPPING-PROFITS</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/OppnedKatt"><img src="https://avatars.githubusercontent.com/u/68151654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OppnedKatt"><b>OppnedKatt</b></a><br><sub>&#64;OppnedKatt</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Cat-island</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Azuregold242"><img src="https://avatars.githubusercontent.com/u/65314895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azuregold242"><b>Azure Gold</b></a><br><sub>&#64;Azuregold242</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Nassau Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/csbrown3"><img src="https://avatars.githubusercontent.com/u/14968720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/csbrown3"><b>C. Stephan Brown</b></a><br><sub>&#64;csbrown3</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>72 Collins Avenue, Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/IndyZR"><img src="https://avatars.githubusercontent.com/u/153393774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IndyZR"><b>Indy</b></a><br><sub>&#64;IndyZR</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/smokie-j"><img src="https://avatars.githubusercontent.com/u/99466423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smokie-j"><b>Joan S</b></a><br><sub>&#64;smokie-j</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td><sub>not-the-bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/scott-mackenzie"><img src="https://avatars.githubusercontent.com/u/1774915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scott-mackenzie"><b>Scott E. MacKenzie</b></a><br><sub>&#64;scott-mackenzie</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">46</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Hydrodone"><img src="https://avatars.githubusercontent.com/u/127539027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hydrodone"><b>Julia Kim</b></a><br><sub>&#64;Hydrodone</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">29</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/snsmith92"><img src="https://avatars.githubusercontent.com/u/23176055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snsmith92"><b>Sherzel Smith</b></a><br><sub>&#64;snsmith92</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/kristenmo20"><img src="https://avatars.githubusercontent.com/u/59523096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristenmo20"><b>Kristen Moss</b></a><br><sub>&#64;kristenmo20</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">18</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/GustavoHRX"><img src="https://avatars.githubusercontent.com/u/126605730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GustavoHRX"><b>Gustavo Rodrigues</b></a><br><sub>&#64;GustavoHRX</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">17</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/fluffyseapig"><img src="https://avatars.githubusercontent.com/u/93351766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluffyseapig"><b>Seapig</b></a><br><sub>&#64;fluffyseapig</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
 <td><sub>Exuma</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/tyriem"><img src="https://avatars.githubusercontent.com/u/65630605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyriem"><b>Tyrie Moss</b></a><br><sub>&#64;tyriem</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/nsburrows"><img src="https://avatars.githubusercontent.com/u/19806800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nsburrows"><b>Nigel Burrows</b></a><br><sub>&#64;nsburrows</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Ernestforbes12"><img src="https://avatars.githubusercontent.com/u/104239785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ernestforbes12"><b>Ernest Forbes Jr</b></a><br><sub>&#64;Ernestforbes12</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/ManInTheSky"><img src="https://avatars.githubusercontent.com/u/33927324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ManInTheSky"><b>ManInTheSky</b></a><br><sub>&#64;ManInTheSky</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/daninthiaf"><img src="https://avatars.githubusercontent.com/u/47549629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daninthiaf"><b>Daninthia Fox</b></a><br><sub>&#64;daninthiaf</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/a9eesh"><img src="https://avatars.githubusercontent.com/u/107434247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a9eesh"><b>a9eesh</b></a><br><sub>&#64;a9eesh</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/LOXARTS"><img src="https://avatars.githubusercontent.com/u/8333503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LOXARTS"><b>Kino Lockhart</b></a><br><sub>&#64;LOXARTS</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">5</td>
 <td><sub>Nassau , The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/nhayling"><img src="https://avatars.githubusercontent.com/u/96629617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nhayling"><b>Noah Hayling</b></a><br><sub>&#64;nhayling</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Nassau, The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Lost-Haveck"><img src="https://avatars.githubusercontent.com/u/97534205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lost-Haveck"><b>Philemon Petit</b></a><br><sub>&#64;Lost-Haveck</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td><sub>Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/VedaBeans"><img src="https://avatars.githubusercontent.com/u/135769001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VedaBeans"><b>Aveda Samuels</b></a><br><sub>&#64;VedaBeans</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/dreamrsunite"><img src="https://avatars.githubusercontent.com/u/36281831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreamrsunite"><b>Dreamr Labs</b></a><br><sub>&#64;dreamrsunite</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td><sub>Nassau, Bahamas</sub></td>
 </tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Munnyo"><img src="https://avatars.githubusercontent.com/u/88697470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munnyo"><b>Sharma</b></a><br><sub>&#64;Munnyo</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td><sub>The Bahamas</sub></td>
-</tr>
 </tbody>
 </table>
 
-### Ranks 101–416
+### Ranks 101–417
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Shone Nairn](https://github.com/ShoneNairn) <sub>&#64;ShoneNairn</sub> | **4** | 1 | <sub>Nassau, Bahamas</sub> |
-| 102 | [Felicia Woodside](https://github.com/feliciawoodside) <sub>&#64;feliciawoodside</sub> | **4** | 0 | <sub>The Bahamas</sub> |
-| 103 | [Maner Puyawan](https://github.com/manerpuyawan) <sub>&#64;manerpuyawan</sub> | **4** | 0 | <sub>Nassau, Bahamas</sub> |
-| 104 | [Nadario Ferguson](https://github.com/NadarioFerguson) <sub>&#64;NadarioFerguson</sub> | **4** | 0 | <sub>Nassau Bahamas</sub> |
-| 105 | [Wheep Bot](https://github.com/wheepbot) <sub>&#64;wheepbot</sub> | **4** | 0 | <sub>Bahamas</sub> |
-| 106 | [Justin Glinton](https://github.com/Glint-web18) <sub>&#64;Glint-web18</sub> | **3** | 15 | <sub>Nassau,Bahamas</sub> |
-| 107 | [Tajh Seymour](https://github.com/TajhSeymour) <sub>&#64;TajhSeymour</sub> | **3** | 13 | <sub>New Providence, Bahamas</sub> |
-| 108 | [Ziona](https://github.com/Tec4Sho) <sub>&#64;Tec4Sho</sub> | **3** | 10 | <sub>Nassau, Bahamas</sub> |
-| 109 | [Samuel Adderley](https://github.com/newb2pro) <sub>&#64;newb2pro</sub> | **3** | 5 | <sub>The Bahamas</sub> |
-| 110 | [Tamar Pinder](https://github.com/tamarpinder) <sub>&#64;tamarpinder</sub> | **3** | 5 | <sub>The Bahamas</sub> |
-| 111 | [Andy Taylor](https://github.com/andyctaylor) <sub>&#64;andyctaylor</sub> | **3** | 4 | <sub>Bahamas</sub> |
-| 112 | [Duval Cash](https://github.com/bvdmind) <sub>&#64;bvdmind</sub> | **3** | 4 | <sub>Eleuthera, Bahamas</sub> |
-| 113 | [abbie](https://github.com/byabbie) <sub>&#64;byabbie</sub> | **3** | 4 | <sub>the bahamas</sub> |
-| 114 | [Skydomain](https://github.com/Skydomain242) <sub>&#64;Skydomain242</sub> | **3** | 3 | <sub>Bahamas</sub> |
-| 115 | [Shaynelle Alexus Rigby](https://github.com/Illumniousart) <sub>&#64;Illumniousart</sub> | **3** | 2 | <sub>Bahamas</sub> |
-| 116 | [Nathan](https://github.com/NtGitG) <sub>&#64;NtGitG</sub> | **3** | 2 | <sub>Bahamas</sub> |
-| 117 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **3** | 1 | <sub>Nassau, Bahamas</sub> |
-| 118 | [FEM STEM Bahamas](https://github.com/FEMSTEM242) <sub>&#64;FEMSTEM242</sub> | **3** | 1 | <sub>The Bahamas</sub> |
-| 119 | [Vincent Rahming](https://github.com/FromTheGenesys) <sub>&#64;FromTheGenesys</sub> | **3** | 1 | <sub>New Providence, The Bahamas</sub> |
-| 120 | [Jasper Haeward](https://github.com/jasperhaeward) <sub>&#64;jasperhaeward</sub> | **3** | 1 | <sub>The Bahamas</sub> |
-| 121 | [Mario Castro](https://github.com/mcastroga) <sub>&#64;mcastroga</sub> | **3** | 1 | <sub>Las Bahamas</sub> |
-| 122 | [JP Advisory](https://github.com/jpadvisory) <sub>&#64;jpadvisory</sub> | **3** | 0 | <sub>Nassau, Bahamas, 11801</sub> |
-| 123 | [Charles Miller](https://github.com/Millercb242) <sub>&#64;Millercb242</sub> | **3** | 0 | <sub>Bahamas</sub> |
-| 124 | [KINO LOCKHART](https://github.com/KINOLOCK) <sub>&#64;KINOLOCK</sub> | **2** | 35 | <sub>Nassau, Bahamas</sub> |
-| 125 | [charlieboi](https://github.com/charlieboi0) <sub>&#64;charlieboi0</sub> | **2** | 19 | <sub>The Bahamas</sub> |
-| 126 | [Hélder Rodrígues](https://github.com/helder0xff) <sub>&#64;helder0xff</sub> | **2** | 13 | <sub>Bahamas</sub> |
-| 127 | [Malissa McIntosh](https://github.com/Malissa0216) <sub>&#64;Malissa0216</sub> | **2** | 13 | <sub>Bahamas</sub> |
-| 128 | [VP](https://github.com/islandteks) <sub>&#64;islandteks</sub> | **2** | 12 | <sub>Bahamas</sub> |
-| 129 | [Isaac Fountain](https://github.com/isaacfountain242) <sub>&#64;isaacfountain242</sub> | **2** | 10 | <sub>Bahamas</sub> |
-| 130 | [Corey Mckenzie](https://github.com/CoreyMckenzie) <sub>&#64;CoreyMckenzie</sub> | **2** | 9 | <sub>Nassau, The Bahamas</sub> |
-| 131 | [Emmanuel Alcime](https://github.com/EmmanuelAlcime) <sub>&#64;EmmanuelAlcime</sub> | **2** | 9 | <sub>Nassau, The Bahamas</sub> |
-| 132 | [Brandon Morrison](https://github.com/bmo242) <sub>&#64;bmo242</sub> | **2** | 8 | <sub>Nassau, Bahamas</sub> |
-| 133 | [Rico](https://github.com/whereIsRico) <sub>&#64;whereIsRico</sub> | **2** | 8 | <sub>The Bahamas, New Providence</sub> |
-| 134 | [von](https://github.com/davonrolle) <sub>&#64;davonrolle</sub> | **2** | 6 | <sub>Bahamas</sub> |
-| 135 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **2** | 6 | <sub>The Bahamas</sub> |
-| 136 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **2** | 5 | <sub>Nassau, Bahamas</sub> |
-| 137 | [GittinNowhereFast](https://github.com/Runderw1) <sub>&#64;Runderw1</sub> | **2** | 5 | <sub>The Bahamas</sub> |
-| 138 | [Tizigamerrrr08](https://github.com/Tizigamerrrr08) <sub>&#64;Tizigamerrrr08</sub> | **2** | 5 | <sub>Bahamas, The</sub> |
-| 139 | [Torian Neymour](https://github.com/Torianneymour) <sub>&#64;Torianneymour</sub> | **2** | 5 | <sub>The Bahamas</sub> |
-| 140 | [Jacob Bond](https://github.com/bondjacobbond) <sub>&#64;bondjacobbond</sub> | **2** | 4 | <sub>Casino Royale, Nassau, Bahamas</sub> |
-| 141 | [Henry](https://github.com/henryvprwv) <sub>&#64;henryvprwv</sub> | **2** | 4 | <sub>Cat Island</sub> |
-| 142 | [Valentin](https://github.com/valentin-mn) <sub>&#64;valentin-mn</sub> | **2** | 4 | <sub>Bahamas</sub> |
-| 143 | [cyber](https://github.com/Cyber-x3z) <sub>&#64;Cyber-x3z</sub> | **2** | 3 | <sub>bahamas</sub> |
-| 144 | [Centavo](https://github.com/littlehaiti) <sub>&#64;littlehaiti</sub> | **2** | 3 | <sub>Nassau, The Bahamas</sub> |
-| 145 | [QBTP](https://github.com/QuentB989) <sub>&#64;QuentB989</sub> | **2** | 3 | <sub>Bahamas</sub> |
-| 146 | [winterarchive](https://github.com/bangwoolprotecter) <sub>&#64;bangwoolprotecter</sub> | **2** | 2 | <sub>Cat island</sub> |
-| 147 | [Danair M. Johnson](https://github.com/DJohnson242) <sub>&#64;DJohnson242</sub> | **2** | 2 | <sub>The Bahamas</sub> |
+| 101 | [Sharma](https://github.com/Munnyo) <sub>&#64;Munnyo</sub> | **4** | 1 | <sub>The Bahamas</sub> |
+| 102 | [Shone Nairn](https://github.com/ShoneNairn) <sub>&#64;ShoneNairn</sub> | **4** | 1 | <sub>Nassau, Bahamas</sub> |
+| 103 | [Felicia Woodside](https://github.com/feliciawoodside) <sub>&#64;feliciawoodside</sub> | **4** | 0 | <sub>The Bahamas</sub> |
+| 104 | [Maner Puyawan](https://github.com/manerpuyawan) <sub>&#64;manerpuyawan</sub> | **4** | 0 | <sub>Nassau, Bahamas</sub> |
+| 105 | [Nadario Ferguson](https://github.com/NadarioFerguson) <sub>&#64;NadarioFerguson</sub> | **4** | 0 | <sub>Nassau Bahamas</sub> |
+| 106 | [Wheep Bot](https://github.com/wheepbot) <sub>&#64;wheepbot</sub> | **4** | 0 | <sub>Bahamas</sub> |
+| 107 | [Justin Glinton](https://github.com/Glint-web18) <sub>&#64;Glint-web18</sub> | **3** | 15 | <sub>Nassau,Bahamas</sub> |
+| 108 | [Tajh Seymour](https://github.com/TajhSeymour) <sub>&#64;TajhSeymour</sub> | **3** | 13 | <sub>New Providence, Bahamas</sub> |
+| 109 | [Ziona](https://github.com/Tec4Sho) <sub>&#64;Tec4Sho</sub> | **3** | 10 | <sub>Nassau, Bahamas</sub> |
+| 110 | [Samuel Adderley](https://github.com/newb2pro) <sub>&#64;newb2pro</sub> | **3** | 5 | <sub>The Bahamas</sub> |
+| 111 | [Tamar Pinder](https://github.com/tamarpinder) <sub>&#64;tamarpinder</sub> | **3** | 5 | <sub>The Bahamas</sub> |
+| 112 | [Andy Taylor](https://github.com/andyctaylor) <sub>&#64;andyctaylor</sub> | **3** | 4 | <sub>Bahamas</sub> |
+| 113 | [Duval Cash](https://github.com/bvdmind) <sub>&#64;bvdmind</sub> | **3** | 4 | <sub>Eleuthera, Bahamas</sub> |
+| 114 | [abbie](https://github.com/byabbie) <sub>&#64;byabbie</sub> | **3** | 4 | <sub>the bahamas</sub> |
+| 115 | [Skydomain](https://github.com/Skydomain242) <sub>&#64;Skydomain242</sub> | **3** | 3 | <sub>Bahamas</sub> |
+| 116 | [Shaynelle Alexus Rigby](https://github.com/Illumniousart) <sub>&#64;Illumniousart</sub> | **3** | 2 | <sub>Bahamas</sub> |
+| 117 | [Nathan](https://github.com/NtGitG) <sub>&#64;NtGitG</sub> | **3** | 2 | <sub>Bahamas</sub> |
+| 118 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **3** | 1 | <sub>Nassau, Bahamas</sub> |
+| 119 | [FEM STEM Bahamas](https://github.com/FEMSTEM242) <sub>&#64;FEMSTEM242</sub> | **3** | 1 | <sub>The Bahamas</sub> |
+| 120 | [Vincent Rahming](https://github.com/FromTheGenesys) <sub>&#64;FromTheGenesys</sub> | **3** | 1 | <sub>New Providence, The Bahamas</sub> |
+| 121 | [Jasper Haeward](https://github.com/jasperhaeward) <sub>&#64;jasperhaeward</sub> | **3** | 1 | <sub>The Bahamas</sub> |
+| 122 | [Mario Castro](https://github.com/mcastroga) <sub>&#64;mcastroga</sub> | **3** | 1 | <sub>Las Bahamas</sub> |
+| 123 | [JP Advisory](https://github.com/jpadvisory) <sub>&#64;jpadvisory</sub> | **3** | 0 | <sub>Nassau, Bahamas, 11801</sub> |
+| 124 | [Charles Miller](https://github.com/Millercb242) <sub>&#64;Millercb242</sub> | **3** | 0 | <sub>Bahamas</sub> |
+| 125 | [KINO LOCKHART](https://github.com/KINOLOCK) <sub>&#64;KINOLOCK</sub> | **2** | 35 | <sub>Nassau, Bahamas</sub> |
+| 126 | [charlieboi](https://github.com/charlieboi0) <sub>&#64;charlieboi0</sub> | **2** | 19 | <sub>The Bahamas</sub> |
+| 127 | [Hélder Rodrígues](https://github.com/helder0xff) <sub>&#64;helder0xff</sub> | **2** | 13 | <sub>Bahamas</sub> |
+| 128 | [Malissa McIntosh](https://github.com/Malissa0216) <sub>&#64;Malissa0216</sub> | **2** | 13 | <sub>Bahamas</sub> |
+| 129 | [VP](https://github.com/islandteks) <sub>&#64;islandteks</sub> | **2** | 12 | <sub>Bahamas</sub> |
+| 130 | [Isaac Fountain](https://github.com/isaacfountain242) <sub>&#64;isaacfountain242</sub> | **2** | 10 | <sub>Bahamas</sub> |
+| 131 | [Corey Mckenzie](https://github.com/CoreyMckenzie) <sub>&#64;CoreyMckenzie</sub> | **2** | 9 | <sub>Nassau, The Bahamas</sub> |
+| 132 | [Emmanuel Alcime](https://github.com/EmmanuelAlcime) <sub>&#64;EmmanuelAlcime</sub> | **2** | 9 | <sub>Nassau, The Bahamas</sub> |
+| 133 | [Brandon Morrison](https://github.com/bmo242) <sub>&#64;bmo242</sub> | **2** | 8 | <sub>Nassau, Bahamas</sub> |
+| 134 | [Rico](https://github.com/whereIsRico) <sub>&#64;whereIsRico</sub> | **2** | 8 | <sub>The Bahamas, New Providence</sub> |
+| 135 | [von](https://github.com/davonrolle) <sub>&#64;davonrolle</sub> | **2** | 6 | <sub>Bahamas</sub> |
+| 136 | [KSSOMSMIL3S](https://github.com/KSSOMSMIL3S) <sub>&#64;KSSOMSMIL3S</sub> | **2** | 6 | <sub>The Bahamas</sub> |
+| 137 | [Caynetic](https://github.com/caynetic) <sub>&#64;caynetic</sub> | **2** | 5 | <sub>Nassau, Bahamas</sub> |
+| 138 | [GittinNowhereFast](https://github.com/Runderw1) <sub>&#64;Runderw1</sub> | **2** | 5 | <sub>The Bahamas</sub> |
+| 139 | [Tizigamerrrr08](https://github.com/Tizigamerrrr08) <sub>&#64;Tizigamerrrr08</sub> | **2** | 5 | <sub>Bahamas, The</sub> |
+| 140 | [Torian Neymour](https://github.com/Torianneymour) <sub>&#64;Torianneymour</sub> | **2** | 5 | <sub>The Bahamas</sub> |
+| 141 | [Jacob Bond](https://github.com/bondjacobbond) <sub>&#64;bondjacobbond</sub> | **2** | 4 | <sub>Casino Royale, Nassau, Bahamas</sub> |
+| 142 | [Henry](https://github.com/henryvprwv) <sub>&#64;henryvprwv</sub> | **2** | 4 | <sub>Cat Island</sub> |
+| 143 | [Valentin](https://github.com/valentin-mn) <sub>&#64;valentin-mn</sub> | **2** | 4 | <sub>Bahamas</sub> |
+| 144 | [cyber](https://github.com/Cyber-x3z) <sub>&#64;Cyber-x3z</sub> | **2** | 3 | <sub>bahamas</sub> |
+| 145 | [Centavo](https://github.com/littlehaiti) <sub>&#64;littlehaiti</sub> | **2** | 3 | <sub>Nassau, The Bahamas</sub> |
+| 146 | [QBTP](https://github.com/QuentB989) <sub>&#64;QuentB989</sub> | **2** | 3 | <sub>Bahamas</sub> |
+| 147 | [winterarchive](https://github.com/bangwoolprotecter) <sub>&#64;bangwoolprotecter</sub> | **2** | 2 | <sub>Cat island</sub> |
 | 148 | [Montel Burrows](https://github.com/millerdun11) <sub>&#64;millerdun11</sub> | **2** | 2 | <sub>Nassau,Bahamas</sub> |
 | 149 | [Navarro Bowe](https://github.com/navarrobowe) <sub>&#64;navarrobowe</sub> | **2** | 2 | <sub>Exuma, Bahamas</sub> |
 | 150 | [Andre](https://github.com/andrerahming) <sub>&#64;andrerahming</sub> | **2** | 1 | <sub>Bahamas</sub> |
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–416</b></summary>
+<summary><b>Ranks 251–417</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -975,87 +975,88 @@
 | 333 | [Marchello Burnside](https://github.com/mbproductions242-svg) <sub>&#64;mbproductions242-svg</sub> | **0** | 1 | <sub>Nassau, Bahamas,NP</sub> |
 | 334 | [Jaycee Sochi](https://github.com/Pyxlette) <sub>&#64;Pyxlette</sub> | **0** | 1 | <sub>Bahamas</sub> |
 | 335 | [Rojay L Arinze](https://github.com/RLA-Dev23) <sub>&#64;RLA-Dev23</sub> | **0** | 1 | <sub>The Bahamas</sub> |
-| 336 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **0** | 1 | <sub>Nassau,The Bahamas</sub> |
-| 337 | [Vincent](https://github.com/VJones417) <sub>&#64;VJones417</sub> | **0** | 1 | <sub>New York &amp; Bahamas</sub> |
-| 338 | [W](https://github.com/wdotxyz) <sub>&#64;wdotxyz</sub> | **0** | 1 | <sub>Nassau, Bahamas</sub> |
-| 339 | [weince00](https://github.com/weince00) <sub>&#64;weince00</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 340 | [516 Socials](https://github.com/516socials) <sub>&#64;516socials</sub> | **0** | 0 | <sub>Nassau County, Long Island</sub> |
-| 341 | [Accounting Futures &amp; Options Exchange](https://github.com/accounting-futures-options-exchange) <sub>&#64;accounting-futures-options-exchange</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 342 | [Alex S](https://github.com/alesuadubai-ux) <sub>&#64;alesuadubai-ux</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 343 | [Phoenix ROF](https://github.com/AlexMullings) <sub>&#64;AlexMullings</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 344 | [Andre Rolle](https://github.com/andrerolle) <sub>&#64;andrerolle</sub> | **0** | 0 | <sub>Freeport, Grand Bahama The Baha…</sub> |
-| 345 | [ashleysaunders](https://github.com/ashleysaunders) <sub>&#64;ashleysaunders</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
-| 346 | [Ted](https://github.com/axeman68-sketch) <sub>&#64;axeman68-sketch</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
-| 347 | [BAF-IT](https://github.com/BAF-IT) <sub>&#64;BAF-IT</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 348 | [lasalle](https://github.com/bahamas242) <sub>&#64;bahamas242</sub> | **0** | 0 | <sub>nassau bahamas</sub> |
-| 349 | [Bahamas Multinational](https://github.com/bahamasmultinational) <sub>&#64;bahamasmultinational</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 350 | [sc](https://github.com/chrlsc) <sub>&#64;chrlsc</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 351 | [ClawedCards](https://github.com/clawedcards) <sub>&#64;clawedcards</sub> | **0** | 0 | <sub>Cat Island</sub> |
-| 352 | [Cooper](https://github.com/cooper-btvi) <sub>&#64;cooper-btvi</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 353 | [Jayesh Patel](https://github.com/Crazyheadlock) <sub>&#64;Crazyheadlock</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 354 | [Creative Eco Adventures &amp; Tours](https://github.com/creativeecoadventures) <sub>&#64;creativeecoadventures</sub> | **0** | 0 | <sub>Spanish Main, Mather Town Dr, F…</sub> |
-| 355 | [DEV UPS](https://github.com/devups1z) <sub>&#64;devups1z</sub> | **0** | 0 | <sub>BAHAMAS</sub> |
-| 356 | [Dexter Vacations](https://github.com/DEXTERVACATION) <sub>&#64;DEXTERVACATION</sub> | **0** | 0 | <sub>bahamas</sub> |
-| 357 | [Divine Auto Rental](https://github.com/divineautorental) <sub>&#64;divineautorental</sub> | **0** | 0 | <sub>Soldier Road, Bahamas</sub> |
-| 358 | [DMC222](https://github.com/DMC-222) <sub>&#64;DMC-222</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 359 | [James johnson](https://github.com/donking2u) <sub>&#64;donking2u</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 360 | [Drew](https://github.com/drewthentic) <sub>&#64;drewthentic</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 361 | [Emmanuel Alcime](https://github.com/emmanuelal242) <sub>&#64;emmanuelal242</sub> | **0** | 0 | <sub>Nassau, The Bahamas</sub> |
-| 362 | [Empress366](https://github.com/Empress366) <sub>&#64;Empress366</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 363 | [Exploiting Inefficiencies](https://github.com/eyetrade) <sub>&#64;eyetrade</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 364 | [Hannes Van der merwe](https://github.com/Hanest0) <sub>&#64;Hanest0</sub> | **0** | 0 | <sub>BAHAMAS</sub> |
-| 365 | [harboursidebahamas](https://github.com/harboursidebahamas524) <sub>&#64;harboursidebahamas524</sub> | **0** | 0 | <sub>Spanish Wells, Bahamas</sub> |
-| 366 | [Joey Lifaite](https://github.com/http-shade) <sub>&#64;http-shade</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 367 | [Avante ibogaine](https://github.com/ibogaineavante) <sub>&#64;ibogaineavante</sub> | **0** | 0 | <sub>MediCentre Plaza - Prince Charl…</sub> |
-| 368 | [Inego-DEV](https://github.com/Inego13) <sub>&#64;Inego13</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 369 | [Infinite Dragon Technologies](https://github.com/infinitedragontech) <sub>&#64;infinitedragontech</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 370 | [InQueue](https://github.com/InQueueLimited) <sub>&#64;InQueueLimited</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 371 | [Iseeyouver](https://github.com/Iseeyouver) <sub>&#64;Iseeyouver</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 372 | [Niko](https://github.com/ItzzzNiks08) <sub>&#64;ItzzzNiks08</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 373 | [Jason Neil](https://github.com/jasonneil388-lgtm) <sub>&#64;jasonneil388-lgtm</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 374 | [Jasmine Cunningham](https://github.com/jc02468) <sub>&#64;jc02468</sub> | **0** | 0 | <sub>Nassau, New Providence, Bahamas</sub> |
-| 375 | [Jayuice123](https://github.com/jermainevdouglas-byte) <sub>&#64;jermainevdouglas-byte</sub> | **0** | 0 | <sub>The bahamas</sub> |
-| 376 | [Jose Saporito](https://github.com/jose-hirooks) <sub>&#64;jose-hirooks</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 377 | [Jotave T.I](https://github.com/Jotaveti) <sub>&#64;Jotaveti</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 378 | [zae](https://github.com/july195417) <sub>&#64;july195417</sub> | **0** | 0 | <sub>⋆ cat island</sub> |
-| 379 | [KickFBI](https://github.com/k1ckfb1) <sub>&#64;k1ckfb1</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 380 | [Klein](https://github.com/Kleinbeertjie) <sub>&#64;Kleinbeertjie</sub> | **0** | 0 | <sub>Exuma</sub> |
-| 381 | [Len MacBain](https://github.com/Len-MacBain) <sub>&#64;Len-MacBain</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 382 | [Jami Hepburn](https://github.com/LizzyJami242) <sub>&#64;LizzyJami242</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 383 | [Lucayan Developers](https://github.com/lucayandevelopers) <sub>&#64;lucayandevelopers</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 384 | [Macadacious](https://github.com/Macadacious) <sub>&#64;Macadacious</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 385 | [MangroveHR-admin](https://github.com/MangroveHR-admin) <sub>&#64;MangroveHR-admin</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 386 | [Maurice-Saunders](https://github.com/Maurice-Saunders) <sub>&#64;Maurice-Saunders</sub> | **0** | 0 | <sub>Freeport, Bahamas</sub> |
-| 387 | [Mccarroll Realestate](https://github.com/Mccarrealestate03) <sub>&#64;Mccarrealestate03</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 388 | [McCarroll Real Estate](https://github.com/mccarrollrealestate12-afk) <sub>&#64;mccarrollrealestate12-afk</sub> | **0** | 0 | <sub>McCarrol Real Estate P.O. Box C…</sub> |
-| 389 | [Michael](https://github.com/Michael-BFCS) <sub>&#64;Michael-BFCS</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 390 | [michaelrowe1](https://github.com/michaelrowe1) <sub>&#64;michaelrowe1</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 391 | [Moonflower on Eleuthera](https://github.com/moonflowerbs) <sub>&#64;moonflowerbs</sub> | **0** | 0 | <sub>Gaulding Cay Beach, North Eleut…</sub> |
-| 392 | [Munchies](https://github.com/munchies-bs) <sub>&#64;munchies-bs</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 393 | [neku](https://github.com/ne-ku) <sub>&#64;ne-ku</sub> | **0** | 0 | <sub>Cat Island</sub> |
-| 394 | [Minted](https://github.com/Omrikelly) <sub>&#64;Omrikelly</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 395 | [Osaz0](https://github.com/Osaz0) <sub>&#64;Osaz0</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 396 | [PACTIMGlobal](https://github.com/pactimglobal) <sub>&#64;pactimglobal</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 397 | [Holybump](https://github.com/PCarrete) <sub>&#64;PCarrete</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 398 | [poshwell nessandaesthetics](https://github.com/poshwellnessandaesthetics) <sub>&#64;poshwellnessandaesthetics</sub> | **0** | 0 | <sub>23 Madeira Street, Palmdale, Na…</sub> |
-| 399 | [Alan](https://github.com/pryke2) <sub>&#64;pryke2</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
-| 400 | [ReegieeHomeCat](https://github.com/ReegieeHomeCat) <sub>&#64;ReegieeHomeCat</sub> | **0** | 0 | <sub>Cat Island</sub> |
-| 401 | [RenSoAbrupt](https://github.com/RenSoAbrupt) <sub>&#64;RenSoAbrupt</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 402 | [Rk](https://github.com/RkDimarola17) <sub>&#64;RkDimarola17</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 403 | [Azim](https://github.com/ronin-altf4) <sub>&#64;ronin-altf4</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 404 | [Ryan Davis](https://github.com/rsdavis-242) <sub>&#64;rsdavis-242</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 405 | [h13io](https://github.com/ruiyao918384-coder) <sub>&#64;ruiyao918384-coder</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 406 | [Sitemapp](https://github.com/sitemapp) <sub>&#64;sitemapp</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 407 | [SWV-BJB](https://github.com/SWV-BJB) <sub>&#64;SWV-BJB</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 408 | [TAB Innovations](https://github.com/tabinnov) <sub>&#64;tabinnov</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 409 | [ta3den](https://github.com/taeden) <sub>&#64;taeden</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 410 | [TechKnowledgeit](https://github.com/Techknowledgeit) <sub>&#64;Techknowledgeit</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 411 | [Pegasus Stealth](https://github.com/tok300404-hub) <sub>&#64;tok300404-hub</sub> | **0** | 0 | <sub>bahamas</sub> |
-| 412 | [Tom Vukota](https://github.com/tomvukota) <sub>&#64;tomvukota</sub> | **0** | 0 | <sub>The Bahamas</sub> |
-| 413 | [Werner Gruner](https://github.com/wernergruner) <sub>&#64;wernergruner</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
-| 414 | [Yorick Brown](https://github.com/Yorickbrown) <sub>&#64;Yorickbrown</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 415 | [Juan M Zatarain](https://github.com/zebraTesterAI) <sub>&#64;zebraTesterAI</sub> | **0** | 0 | <sub>Bahamas</sub> |
-| 416 | [Zhivon M Young](https://github.com/ZYoung-CBL) <sub>&#64;ZYoung-CBL</sub> | **0** | 0 | <sub>Nassau, The Bahamas</sub> |
+| 336 | [Jean Claude Busch](https://github.com/smf-workbench) <sub>&#64;smf-workbench</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 337 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **0** | 1 | <sub>Nassau,The Bahamas</sub> |
+| 338 | [Vincent](https://github.com/VJones417) <sub>&#64;VJones417</sub> | **0** | 1 | <sub>New York &amp; Bahamas</sub> |
+| 339 | [W](https://github.com/wdotxyz) <sub>&#64;wdotxyz</sub> | **0** | 1 | <sub>Nassau, Bahamas</sub> |
+| 340 | [weince00](https://github.com/weince00) <sub>&#64;weince00</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 341 | [516 Socials](https://github.com/516socials) <sub>&#64;516socials</sub> | **0** | 0 | <sub>Nassau County, Long Island</sub> |
+| 342 | [Accounting Futures &amp; Options Exchange](https://github.com/accounting-futures-options-exchange) <sub>&#64;accounting-futures-options-exchange</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 343 | [Alex S](https://github.com/alesuadubai-ux) <sub>&#64;alesuadubai-ux</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 344 | [Phoenix ROF](https://github.com/AlexMullings) <sub>&#64;AlexMullings</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 345 | [Andre Rolle](https://github.com/andrerolle) <sub>&#64;andrerolle</sub> | **0** | 0 | <sub>Freeport, Grand Bahama The Baha…</sub> |
+| 346 | [ashleysaunders](https://github.com/ashleysaunders) <sub>&#64;ashleysaunders</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
+| 347 | [Ted](https://github.com/axeman68-sketch) <sub>&#64;axeman68-sketch</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
+| 348 | [BAF-IT](https://github.com/BAF-IT) <sub>&#64;BAF-IT</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 349 | [lasalle](https://github.com/bahamas242) <sub>&#64;bahamas242</sub> | **0** | 0 | <sub>nassau bahamas</sub> |
+| 350 | [Bahamas Multinational](https://github.com/bahamasmultinational) <sub>&#64;bahamasmultinational</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 351 | [sc](https://github.com/chrlsc) <sub>&#64;chrlsc</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 352 | [ClawedCards](https://github.com/clawedcards) <sub>&#64;clawedcards</sub> | **0** | 0 | <sub>Cat Island</sub> |
+| 353 | [Cooper](https://github.com/cooper-btvi) <sub>&#64;cooper-btvi</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 354 | [Jayesh Patel](https://github.com/Crazyheadlock) <sub>&#64;Crazyheadlock</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 355 | [Creative Eco Adventures &amp; Tours](https://github.com/creativeecoadventures) <sub>&#64;creativeecoadventures</sub> | **0** | 0 | <sub>Spanish Main, Mather Town Dr, F…</sub> |
+| 356 | [DEV UPS](https://github.com/devups1z) <sub>&#64;devups1z</sub> | **0** | 0 | <sub>BAHAMAS</sub> |
+| 357 | [Dexter Vacations](https://github.com/DEXTERVACATION) <sub>&#64;DEXTERVACATION</sub> | **0** | 0 | <sub>bahamas</sub> |
+| 358 | [Divine Auto Rental](https://github.com/divineautorental) <sub>&#64;divineautorental</sub> | **0** | 0 | <sub>Soldier Road, Bahamas</sub> |
+| 359 | [DMC222](https://github.com/DMC-222) <sub>&#64;DMC-222</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 360 | [James johnson](https://github.com/donking2u) <sub>&#64;donking2u</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 361 | [Drew](https://github.com/drewthentic) <sub>&#64;drewthentic</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 362 | [Emmanuel Alcime](https://github.com/emmanuelal242) <sub>&#64;emmanuelal242</sub> | **0** | 0 | <sub>Nassau, The Bahamas</sub> |
+| 363 | [Empress366](https://github.com/Empress366) <sub>&#64;Empress366</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 364 | [Exploiting Inefficiencies](https://github.com/eyetrade) <sub>&#64;eyetrade</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 365 | [Hannes Van der merwe](https://github.com/Hanest0) <sub>&#64;Hanest0</sub> | **0** | 0 | <sub>BAHAMAS</sub> |
+| 366 | [harboursidebahamas](https://github.com/harboursidebahamas524) <sub>&#64;harboursidebahamas524</sub> | **0** | 0 | <sub>Spanish Wells, Bahamas</sub> |
+| 367 | [Joey Lifaite](https://github.com/http-shade) <sub>&#64;http-shade</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 368 | [Avante ibogaine](https://github.com/ibogaineavante) <sub>&#64;ibogaineavante</sub> | **0** | 0 | <sub>MediCentre Plaza - Prince Charl…</sub> |
+| 369 | [Inego-DEV](https://github.com/Inego13) <sub>&#64;Inego13</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 370 | [Infinite Dragon Technologies](https://github.com/infinitedragontech) <sub>&#64;infinitedragontech</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 371 | [InQueue](https://github.com/InQueueLimited) <sub>&#64;InQueueLimited</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 372 | [Iseeyouver](https://github.com/Iseeyouver) <sub>&#64;Iseeyouver</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 373 | [Niko](https://github.com/ItzzzNiks08) <sub>&#64;ItzzzNiks08</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 374 | [Jason Neil](https://github.com/jasonneil388-lgtm) <sub>&#64;jasonneil388-lgtm</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 375 | [Jasmine Cunningham](https://github.com/jc02468) <sub>&#64;jc02468</sub> | **0** | 0 | <sub>Nassau, New Providence, Bahamas</sub> |
+| 376 | [Jayuice123](https://github.com/jermainevdouglas-byte) <sub>&#64;jermainevdouglas-byte</sub> | **0** | 0 | <sub>The bahamas</sub> |
+| 377 | [Jose Saporito](https://github.com/jose-hirooks) <sub>&#64;jose-hirooks</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 378 | [Jotave T.I](https://github.com/Jotaveti) <sub>&#64;Jotaveti</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 379 | [zae](https://github.com/july195417) <sub>&#64;july195417</sub> | **0** | 0 | <sub>⋆ cat island</sub> |
+| 380 | [KickFBI](https://github.com/k1ckfb1) <sub>&#64;k1ckfb1</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 381 | [Klein](https://github.com/Kleinbeertjie) <sub>&#64;Kleinbeertjie</sub> | **0** | 0 | <sub>Exuma</sub> |
+| 382 | [Len MacBain](https://github.com/Len-MacBain) <sub>&#64;Len-MacBain</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 383 | [Jami Hepburn](https://github.com/LizzyJami242) <sub>&#64;LizzyJami242</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 384 | [Lucayan Developers](https://github.com/lucayandevelopers) <sub>&#64;lucayandevelopers</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 385 | [Macadacious](https://github.com/Macadacious) <sub>&#64;Macadacious</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 386 | [MangroveHR-admin](https://github.com/MangroveHR-admin) <sub>&#64;MangroveHR-admin</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 387 | [Maurice-Saunders](https://github.com/Maurice-Saunders) <sub>&#64;Maurice-Saunders</sub> | **0** | 0 | <sub>Freeport, Bahamas</sub> |
+| 388 | [Mccarroll Realestate](https://github.com/Mccarrealestate03) <sub>&#64;Mccarrealestate03</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 389 | [McCarroll Real Estate](https://github.com/mccarrollrealestate12-afk) <sub>&#64;mccarrollrealestate12-afk</sub> | **0** | 0 | <sub>McCarrol Real Estate P.O. Box C…</sub> |
+| 390 | [Michael](https://github.com/Michael-BFCS) <sub>&#64;Michael-BFCS</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 391 | [michaelrowe1](https://github.com/michaelrowe1) <sub>&#64;michaelrowe1</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 392 | [Moonflower on Eleuthera](https://github.com/moonflowerbs) <sub>&#64;moonflowerbs</sub> | **0** | 0 | <sub>Gaulding Cay Beach, North Eleut…</sub> |
+| 393 | [Munchies](https://github.com/munchies-bs) <sub>&#64;munchies-bs</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 394 | [neku](https://github.com/ne-ku) <sub>&#64;ne-ku</sub> | **0** | 0 | <sub>Cat Island</sub> |
+| 395 | [Minted](https://github.com/Omrikelly) <sub>&#64;Omrikelly</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 396 | [Osaz0](https://github.com/Osaz0) <sub>&#64;Osaz0</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 397 | [PACTIMGlobal](https://github.com/pactimglobal) <sub>&#64;pactimglobal</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 398 | [Holybump](https://github.com/PCarrete) <sub>&#64;PCarrete</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 399 | [poshwell nessandaesthetics](https://github.com/poshwellnessandaesthetics) <sub>&#64;poshwellnessandaesthetics</sub> | **0** | 0 | <sub>23 Madeira Street, Palmdale, Na…</sub> |
+| 400 | [Alan](https://github.com/pryke2) <sub>&#64;pryke2</sub> | **0** | 0 | <sub>Nassau Bahamas</sub> |
+| 401 | [ReegieeHomeCat](https://github.com/ReegieeHomeCat) <sub>&#64;ReegieeHomeCat</sub> | **0** | 0 | <sub>Cat Island</sub> |
+| 402 | [RenSoAbrupt](https://github.com/RenSoAbrupt) <sub>&#64;RenSoAbrupt</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 403 | [Rk](https://github.com/RkDimarola17) <sub>&#64;RkDimarola17</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 404 | [Azim](https://github.com/ronin-altf4) <sub>&#64;ronin-altf4</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 405 | [Ryan Davis](https://github.com/rsdavis-242) <sub>&#64;rsdavis-242</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 406 | [h13io](https://github.com/ruiyao918384-coder) <sub>&#64;ruiyao918384-coder</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 407 | [Sitemapp](https://github.com/sitemapp) <sub>&#64;sitemapp</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 408 | [SWV-BJB](https://github.com/SWV-BJB) <sub>&#64;SWV-BJB</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 409 | [TAB Innovations](https://github.com/tabinnov) <sub>&#64;tabinnov</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 410 | [ta3den](https://github.com/taeden) <sub>&#64;taeden</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 411 | [TechKnowledgeit](https://github.com/Techknowledgeit) <sub>&#64;Techknowledgeit</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 412 | [Pegasus Stealth](https://github.com/tok300404-hub) <sub>&#64;tok300404-hub</sub> | **0** | 0 | <sub>bahamas</sub> |
+| 413 | [Tom Vukota](https://github.com/tomvukota) <sub>&#64;tomvukota</sub> | **0** | 0 | <sub>The Bahamas</sub> |
+| 414 | [Werner Gruner](https://github.com/wernergruner) <sub>&#64;wernergruner</sub> | **0** | 0 | <sub>Nassau, Bahamas</sub> |
+| 415 | [Yorick Brown](https://github.com/Yorickbrown) <sub>&#64;Yorickbrown</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 416 | [Juan M Zatarain](https://github.com/zebraTesterAI) <sub>&#64;zebraTesterAI</sub> | **0** | 0 | <sub>Bahamas</sub> |
+| 417 | [Zhivon M Young](https://github.com/ZYoung-CBL) <sub>&#64;ZYoung-CBL</sub> | **0** | 0 | <sub>Nassau, The Bahamas</sub> |
 
 </details>
 
@@ -1069,12 +1070,12 @@
 | Nassau | 91 | ████████ | #3 <a href="https://github.com/PingPaid">&#64;PingPaid</a> |
 | The Bahamas | 72 | ██████▍ | #2 <a href="https://github.com/steveWDamesJr">&#64;steveWDamesJr</a> |
 | Cat Island | 16 | █▍ | #6 <a href="https://github.com/meruw">&#64;meruw</a> |
-| Nassau Bahamas | 12 | █ | #45 <a href="https://github.com/dorson755">&#64;dorson755</a> |
-| Freeport | 5 | ▌ | #60 <a href="https://github.com/carlswann">&#64;carlswann</a> |
+| Nassau Bahamas | 12 | █ | #46 <a href="https://github.com/dorson755">&#64;dorson755</a> |
+| Freeport | 5 | ▌ | #61 <a href="https://github.com/carlswann">&#64;carlswann</a> |
 | Bahamas (BS) | 4 | ▍ | #289 <a href="https://github.com/dwertipyhappynight">&#64;dwertipyhappynight</a> |
-| Las Bahamas | 3 | ▎ | #53 <a href="https://github.com/Gnombo">&#64;Gnombo</a> |
+| Las Bahamas | 3 | ▎ | #54 <a href="https://github.com/Gnombo">&#64;Gnombo</a> |
 | New Providence | 3 | ▎ | #67 <a href="https://github.com/Jace-Mc">&#64;Jace-Mc</a> |
-| Exuma | 3 | ▎ | #88 <a href="https://github.com/fluffyseapig">&#64;fluffyseapig</a> |
+| Exuma | 3 | ▎ | #89 <a href="https://github.com/fluffyseapig">&#64;fluffyseapig</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1085,7 +1086,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 416 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 417 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

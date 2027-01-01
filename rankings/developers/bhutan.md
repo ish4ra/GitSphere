@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rewathkafley"><img src="https://avatars.githubusercontent.com/u/9987781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rewathkafley"><b>rewathkafley</b></a><br><sub>&#64;rewathkafley</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">81</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/bugloper"><img src="https://avatars.githubusercontent.com/u/92887110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bugloper"><b>Nima Yonten</b></a><br><sub>&#64;bugloper</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td><sub>Thimphu Babesa</sub></td>
 </tr>
 <tr>
@@ -493,94 +493,94 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/Dev4Bht"><img src="https://avatars.githubusercontent.com/u/219616033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev4Bht"><b>Phurpa</b></a><br><sub>&#64;Dev4Bht</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">10</td>
+<td><sub>Thimphu, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/KarmaTensel"><img src="https://avatars.githubusercontent.com/u/42111043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaTensel"><b>ice</b></a><br><sub>&#64;KarmaTensel</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">10</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/pemagaley"><img src="https://avatars.githubusercontent.com/u/17139726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pemagaley"><b>Pema Galey</b></a><br><sub>&#64;pemagaley</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Phuentsholing, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/D-Yonten"><img src="https://avatars.githubusercontent.com/u/112377976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D-Yonten"><b>Damchoe Yonten</b></a><br><sub>&#64;D-Yonten</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td><sub>Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/SonamUX13"><img src="https://avatars.githubusercontent.com/u/112390220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SonamUX13"><b>Sonam Dema</b></a><br><sub>&#64;SonamUX13</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td><sub>Techpark, Babesa, Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/poojan007"><img src="https://avatars.githubusercontent.com/u/8935939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/poojan007"><b>Poojan Sharma</b></a><br><sub>&#64;poojan007</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">89</td>
 <td><sub>Thimphu</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ps-ruby"><img src="https://avatars.githubusercontent.com/u/23139057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ps-ruby"><b>Prakash Sanyasi</b></a><br><sub>&#64;ps-ruby</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">33</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/rnzdoj"><img src="https://avatars.githubusercontent.com/u/57749259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rnzdoj"><b>Rinzin Dorji</b></a><br><sub>&#64;rnzdoj</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">28</td>
 <td><sub>Thimphu, BHUTAN</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/suzWaks"><img src="https://avatars.githubusercontent.com/u/93968120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suzWaks"><b>Suzal Wakhley</b></a><br><sub>&#64;suzWaks</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Tenzin-06"><img src="https://avatars.githubusercontent.com/u/183214382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tenzin-06"><b>Tenzin Tobgay</b></a><br><sub>&#64;Tenzin-06</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">22</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/guruwangchuk7"><img src="https://avatars.githubusercontent.com/u/181871771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guruwangchuk7"><b>Guru Wangchuk</b></a><br><sub>&#64;guruwangchuk7</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">20</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/kinley2-glitch"><img src="https://avatars.githubusercontent.com/u/80943717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kinley2-glitch"><b>Kinley Rabgay</b></a><br><sub>&#64;kinley2-glitch</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Phuetsholing, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/phuens"><img src="https://avatars.githubusercontent.com/u/21346016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phuens"><b>Phuntsho Norbu</b></a><br><sub>&#64;phuens</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">14</td>
 <td><sub>Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/Dev4Bht"><img src="https://avatars.githubusercontent.com/u/219616033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dev4Bht"><b>Phurpa</b></a><br><sub>&#64;Dev4Bht</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">10</td>
-<td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -776,43 +776,43 @@
 | 142 | [Pema Namgay](https://github.com/pemanamgay710) <sub>&#64;pemanamgay710</sub> | **3** | 9 | <sub>Phuntsholing, Bhutan</sub> |
 | 143 | [Sangay Wangdi](https://github.com/SangayWdee) <sub>&#64;SangayWdee</sub> | **3** | 8 | <sub>Bhutan</sub> |
 | 144 | [Nyima](https://github.com/NimaThinley) <sub>&#64;NimaThinley</sub> | **3** | 5 | <sub>GEIPL, Thimphu, Bhutan</sub> |
-| 145 | [virtualbhutan](https://github.com/virtualbhutan) <sub>&#64;virtualbhutan</sub> | **3** | 4 | <sub>Thimphu, Bhutan</sub> |
-| 146 | [Kinley Lhendup](https://github.com/Kuenleyl) <sub>&#64;Kuenleyl</sub> | **3** | 3 | <sub>Bhutan</sub> |
-| 147 | [Sujan Mongar](https://github.com/sujanmongar) <sub>&#64;sujanmongar</sub> | **3** | 2 | <sub>Chang Gidaphu, Thimphu, Bhutan</sub> |
-| 148 | [Krishna Powdyel](https://github.com/KrishnaEcentric) <sub>&#64;KrishnaEcentric</sub> | **3** | 1 | <sub>Babesa, Thimphu</sub> |
-| 149 | [aBit](https://github.com/abitbhutan) <sub>&#64;abitbhutan</sub> | **3** | 0 | <sub>Thimphu, Bhutan</sub> |
-| 150 | [Jigme](https://github.com/jigmetsheringpenjor) <sub>&#64;jigmetsheringpenjor</sub> | **3** | 0 | <sub>Punakha,bhutan</sub> |
-| 151 | [Sonam Phuntsho](https://github.com/sonamphuntsho12) <sub>&#64;sonamphuntsho12</sub> | **3** | 0 | <sub>Thimphu, Bhutan</sub> |
-| 152 | [Sonam Chophel](https://github.com/chophel9808) <sub>&#64;chophel9808</sub> | **2** | 32 | <sub>Thimphu, Bhutan</sub> |
-| 153 | [Tshering Norphel](https://github.com/N0rphel) <sub>&#64;N0rphel</sub> | **2** | 26 | <sub>Bhutan</sub> |
-| 154 | [Pralad Mishra](https://github.com/PraMishra-s) <sub>&#64;PraMishra-s</sub> | **2** | 25 | <sub>Bhutan</sub> |
-| 155 | [Suraj Mukhia](https://github.com/sumukus) <sub>&#64;sumukus</sub> | **2** | 24 | <sub>Bhutan</sub> |
-| 156 | [Ugyen Tech](https://github.com/ugyentech) <sub>&#64;ugyentech</sub> | **2** | 21 | <sub>Thimphu,Bhutan</sub> |
-| 157 | [Pema Wangdi](https://github.com/pedi406) <sub>&#64;pedi406</sub> | **2** | 18 | <sub>Thimphu, Bhutan</sub> |
-| 158 | [Tshering Dorji](https://github.com/TsheringDorji23) <sub>&#64;TsheringDorji23</sub> | **2** | 17 | <sub>Thimphu, Bhutan</sub> |
-| 159 | [Uzal](https://github.com/uuzall) <sub>&#64;uuzall</sub> | **2** | 17 | <sub>Bhutan</sub> |
-| 160 | [Tenzin Gaphel](https://github.com/Gaphell) <sub>&#64;Gaphell</sub> | **2** | 16 | <sub>Thimphu, Bhutan</sub> |
-| 161 | [Tashi Tshering](https://github.com/dcd-innovation) <sub>&#64;dcd-innovation</sub> | **2** | 15 | <sub>Bhutan</sub> |
-| 162 | [Namgay Tenzin](https://github.com/Namgay19) <sub>&#64;Namgay19</sub> | **2** | 14 | <sub>Bhutan</sub> |
-| 163 | [Nima Tashi](https://github.com/Nimabai1121) <sub>&#64;Nimabai1121</sub> | **2** | 13 | <sub>Phuntsholing</sub> |
-| 164 | [Kinley Wangmo](https://github.com/Kinleywangmo1777) <sub>&#64;Kinleywangmo1777</sub> | **2** | 12 | <sub>Bhutan</sub> |
-| 165 | [pasang tenzin](https://github.com/PasangvmtTenzin) <sub>&#64;PasangvmtTenzin</sub> | **2** | 12 | <sub>Bhutan</sub> |
-| 166 | [Sherab Namgay](https://github.com/SherabNamgay) <sub>&#64;SherabNamgay</sub> | **2** | 11 | <sub>Thimphu, Bhutan</sub> |
-| 167 | [Megnath Sharma](https://github.com/mns-26) <sub>&#64;mns-26</sub> | **2** | 10 | <sub>Thimphu, Bhutan</sub> |
-| 168 | [Neeraj Pradhan](https://github.com/Neeraj-1994) <sub>&#64;Neeraj-1994</sub> | **2** | 10 | <sub>Thimphu, Bhutan</sub> |
-| 169 | [SALIM PRADHAN](https://github.com/salim-bt) <sub>&#64;salim-bt</sub> | **2** | 10 | <sub>Wangchu Taba, Thimphu TechPark…</sub> |
-| 170 | [Asish Khandal](https://github.com/Asish-khandal) <sub>&#64;Asish-khandal</sub> | **2** | 9 | <sub>Bhutan</sub> |
-| 171 | [Nitish Rk](https://github.com/nitish-rk) <sub>&#64;nitish-rk</sub> | **2** | 9 | <sub>Bhutan</sub> |
-| 172 | [John Caudill](https://github.com/Pelkhil-John) <sub>&#64;Pelkhil-John</sub> | **2** | 9 | <sub>Thimphu, Bhutan</sub> |
-| 173 | [Akash Gajmer](https://github.com/Akash42-bot) <sub>&#64;Akash42-bot</sub> | **2** | 8 | <sub>Gelephu,Bhutan</sub> |
-| 174 | [bishalneopaney](https://github.com/bishalneopaney) <sub>&#64;bishalneopaney</sub> | **2** | 7 | <sub>Thimphu</sub> |
-| 175 | [devXXX](https://github.com/Devknowsnothing) <sub>&#64;Devknowsnothing</sub> | **2** | 7 | <sub>Thimphu</sub> |
-| 176 | [Sherab Wangchuk](https://github.com/Mebar-prog) <sub>&#64;Mebar-prog</sub> | **2** | 7 | <sub>Thimphu, Bhutan</sub> |
-| 177 | [Phurpa Thinley](https://github.com/PhurpaTTT) <sub>&#64;PhurpaTTT</sub> | **2** | 7 | <sub>Bhutan</sub> |
-| 178 | [Tashi Tam$](https://github.com/tashitams) <sub>&#64;tashitams</sub> | **2** | 7 | <sub>Bhutan</sub> |
-| 179 | [Karan Bir Urao](https://github.com/karanurao) <sub>&#64;karanurao</sub> | **2** | 6 | <sub>Thimphu, Bhutan</sub> |
-| 180 | [Kailash Rai](https://github.com/misterkailash) <sub>&#64;misterkailash</sub> | **2** | 5 | <sub>Thimphu: Bhutan</sub> |
-| 181 | [Rinchen Dawa](https://github.com/Rinchencoding) <sub>&#64;Rinchencoding</sub> | **2** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 145 | [Rinchen Dawa](https://github.com/Rinchencoding) <sub>&#64;Rinchencoding</sub> | **3** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 146 | [virtualbhutan](https://github.com/virtualbhutan) <sub>&#64;virtualbhutan</sub> | **3** | 4 | <sub>Thimphu, Bhutan</sub> |
+| 147 | [Kinley Lhendup](https://github.com/Kuenleyl) <sub>&#64;Kuenleyl</sub> | **3** | 3 | <sub>Bhutan</sub> |
+| 148 | [Sujan Mongar](https://github.com/sujanmongar) <sub>&#64;sujanmongar</sub> | **3** | 2 | <sub>Chang Gidaphu, Thimphu, Bhutan</sub> |
+| 149 | [Krishna Powdyel](https://github.com/KrishnaEcentric) <sub>&#64;KrishnaEcentric</sub> | **3** | 1 | <sub>Babesa, Thimphu</sub> |
+| 150 | [aBit](https://github.com/abitbhutan) <sub>&#64;abitbhutan</sub> | **3** | 0 | <sub>Thimphu, Bhutan</sub> |
+| 151 | [Jigme](https://github.com/jigmetsheringpenjor) <sub>&#64;jigmetsheringpenjor</sub> | **3** | 0 | <sub>Punakha,bhutan</sub> |
+| 152 | [Sonam Phuntsho](https://github.com/sonamphuntsho12) <sub>&#64;sonamphuntsho12</sub> | **3** | 0 | <sub>Thimphu, Bhutan</sub> |
+| 153 | [Sonam Chophel](https://github.com/chophel9808) <sub>&#64;chophel9808</sub> | **2** | 32 | <sub>Thimphu, Bhutan</sub> |
+| 154 | [Tshering Norphel](https://github.com/N0rphel) <sub>&#64;N0rphel</sub> | **2** | 26 | <sub>Bhutan</sub> |
+| 155 | [Pralad Mishra](https://github.com/PraMishra-s) <sub>&#64;PraMishra-s</sub> | **2** | 25 | <sub>Bhutan</sub> |
+| 156 | [Suraj Mukhia](https://github.com/sumukus) <sub>&#64;sumukus</sub> | **2** | 24 | <sub>Bhutan</sub> |
+| 157 | [Ugyen Tech](https://github.com/ugyentech) <sub>&#64;ugyentech</sub> | **2** | 21 | <sub>Thimphu,Bhutan</sub> |
+| 158 | [Pema Wangdi](https://github.com/pedi406) <sub>&#64;pedi406</sub> | **2** | 18 | <sub>Thimphu, Bhutan</sub> |
+| 159 | [Tshering Dorji](https://github.com/TsheringDorji23) <sub>&#64;TsheringDorji23</sub> | **2** | 17 | <sub>Thimphu, Bhutan</sub> |
+| 160 | [Uzal](https://github.com/uuzall) <sub>&#64;uuzall</sub> | **2** | 17 | <sub>Bhutan</sub> |
+| 161 | [Tenzin Gaphel](https://github.com/Gaphell) <sub>&#64;Gaphell</sub> | **2** | 16 | <sub>Thimphu, Bhutan</sub> |
+| 162 | [Tashi Tshering](https://github.com/dcd-innovation) <sub>&#64;dcd-innovation</sub> | **2** | 15 | <sub>Bhutan</sub> |
+| 163 | [Namgay Tenzin](https://github.com/Namgay19) <sub>&#64;Namgay19</sub> | **2** | 14 | <sub>Bhutan</sub> |
+| 164 | [Nima Tashi](https://github.com/Nimabai1121) <sub>&#64;Nimabai1121</sub> | **2** | 13 | <sub>Phuntsholing</sub> |
+| 165 | [Kinley Wangmo](https://github.com/Kinleywangmo1777) <sub>&#64;Kinleywangmo1777</sub> | **2** | 12 | <sub>Bhutan</sub> |
+| 166 | [pasang tenzin](https://github.com/PasangvmtTenzin) <sub>&#64;PasangvmtTenzin</sub> | **2** | 12 | <sub>Bhutan</sub> |
+| 167 | [Sherab Namgay](https://github.com/SherabNamgay) <sub>&#64;SherabNamgay</sub> | **2** | 11 | <sub>Thimphu, Bhutan</sub> |
+| 168 | [Megnath Sharma](https://github.com/mns-26) <sub>&#64;mns-26</sub> | **2** | 10 | <sub>Thimphu, Bhutan</sub> |
+| 169 | [Neeraj Pradhan](https://github.com/Neeraj-1994) <sub>&#64;Neeraj-1994</sub> | **2** | 10 | <sub>Thimphu, Bhutan</sub> |
+| 170 | [SALIM PRADHAN](https://github.com/salim-bt) <sub>&#64;salim-bt</sub> | **2** | 10 | <sub>Wangchu Taba, Thimphu TechPark…</sub> |
+| 171 | [Asish Khandal](https://github.com/Asish-khandal) <sub>&#64;Asish-khandal</sub> | **2** | 9 | <sub>Bhutan</sub> |
+| 172 | [Nitish Rk](https://github.com/nitish-rk) <sub>&#64;nitish-rk</sub> | **2** | 9 | <sub>Bhutan</sub> |
+| 173 | [John Caudill](https://github.com/Pelkhil-John) <sub>&#64;Pelkhil-John</sub> | **2** | 9 | <sub>Thimphu, Bhutan</sub> |
+| 174 | [Akash Gajmer](https://github.com/Akash42-bot) <sub>&#64;Akash42-bot</sub> | **2** | 8 | <sub>Gelephu,Bhutan</sub> |
+| 175 | [bishalneopaney](https://github.com/bishalneopaney) <sub>&#64;bishalneopaney</sub> | **2** | 7 | <sub>Thimphu</sub> |
+| 176 | [devXXX](https://github.com/Devknowsnothing) <sub>&#64;Devknowsnothing</sub> | **2** | 7 | <sub>Thimphu</sub> |
+| 177 | [Sherab Wangchuk](https://github.com/Mebar-prog) <sub>&#64;Mebar-prog</sub> | **2** | 7 | <sub>Thimphu, Bhutan</sub> |
+| 178 | [Phurpa Thinley](https://github.com/PhurpaTTT) <sub>&#64;PhurpaTTT</sub> | **2** | 7 | <sub>Bhutan</sub> |
+| 179 | [Tashi Tam$](https://github.com/tashitams) <sub>&#64;tashitams</sub> | **2** | 7 | <sub>Bhutan</sub> |
+| 180 | [Karan Bir Urao](https://github.com/karanurao) <sub>&#64;karanurao</sub> | **2** | 6 | <sub>Thimphu, Bhutan</sub> |
+| 181 | [Kailash Rai](https://github.com/misterkailash) <sub>&#64;misterkailash</sub> | **2** | 5 | <sub>Thimphu: Bhutan</sub> |
 | 182 | [Sonam Namgyel](https://github.com/sonamnamgyel) <sub>&#64;sonamnamgyel</sub> | **2** | 3 | <sub>Thimphu, Bhutan</sub> |
 | 183 | [ThinleyNorbu12](https://github.com/ThinleyNorbu12) <sub>&#64;ThinleyNorbu12</sub> | **2** | 3 | <sub>Bhutan</sub> |
 | 184 | [Thsedup Gyeltshen](https://github.com/tshedup-wq) <sub>&#64;tshedup-wq</sub> | **2** | 3 | <sub>Thimphu</sub> |
@@ -1472,8 +1472,8 @@
 | Samtse | 5 | ▏ | #203 <a href="https://github.com/Y0geshsharma">&#64;Y0geshsharma</a> |
 | Kabesa | 4 | ▏ | #331 <a href="https://github.com/nidupt8050-source">&#64;nidupt8050-source</a> |
 | Trashigang | 4 | ▏ | #483 <a href="https://github.com/chenjur-joker">&#64;chenjur-joker</a> |
-| Punakha | 3 | ▏ | #150 <a href="https://github.com/jigmetsheringpenjor">&#64;jigmetsheringpenjor</a> |
-| Thimphu: Bhutan | 3 | ▏ | #180 <a href="https://github.com/misterkailash">&#64;misterkailash</a> |
+| Punakha | 3 | ▏ | #151 <a href="https://github.com/jigmetsheringpenjor">&#64;jigmetsheringpenjor</a> |
+| Thimphu: Bhutan | 3 | ▏ | #181 <a href="https://github.com/misterkailash">&#64;misterkailash</a> |
 | Kabjisa | 3 | ▏ | #208 <a href="https://github.com/pemachozom">&#64;pemachozom</a> |
 | Thimphu : Bhutan | 3 | ▏ | #307 <a href="https://github.com/NorGyel03">&#64;NorGyel03</a> |
 | Paro | 3 | ▏ | #418 <a href="https://github.com/DeepakGhalley">&#64;DeepakGhalley</a> |

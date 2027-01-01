@@ -804,7 +804,7 @@
 | 170 | [Altanbagana](https://github.com/baganaakh) <sub>&#64;baganaakh</sub> | **11** | 19 | <sub>Mongolia Ulanbator</sub> |
 | 171 | [T U K A](https://github.com/godless-developer) <sub>&#64;godless-developer</sub> | **11** | 16 | <sub>Ulan-bator</sub> |
 | 172 | [Tuguldur](https://github.com/TuguldurJ) <sub>&#64;TuguldurJ</sub> | **11** | 16 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 173 | [Temuulen](https://github.com/TemuulenBM) <sub>&#64;TemuulenBM</sub> | **11** | 11 | <sub>Mongolia</sub> |
+| 173 | [Temuulen Bayanmunkh](https://github.com/TemuulenBM) <sub>&#64;TemuulenBM</sub> | **11** | 10 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 174 | [luchinog](https://github.com/luchinog) <sub>&#64;luchinog</sub> | **11** | 9 | <sub>Ulaanbaatar Mongolia</sub> |
 | 175 | [Buyandelger.J](https://github.com/olsujabu) <sub>&#64;olsujabu</sub> | **11** | 8 | <sub>Ulaanbaatar Mongolia</sub> |
 | 176 | [Ariunbold G](https://github.com/g-ariunbold) <sub>&#64;g-ariunbold</sub> | **11** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Ulaanbaatar | 472 | ████████ | #2 <a href="https://github.com/doljko">&#64;doljko</a> |
+| Ulaanbaatar | 473 | ████████ | #2 <a href="https://github.com/doljko">&#64;doljko</a> |
 | Ulaanbaatar Mongolia | 35 | ▋ | #29 <a href="https://github.com/suumiizxc">&#64;suumiizxc</a> |
 | Mongolia Ulaanbaatar | 19 | ▍ | #75 <a href="https://github.com/ITsoftMN">&#64;ITsoftMN</a> |
 | UB | 13 | ▎ | #253 <a href="https://github.com/gantulgats">&#64;gantulgats</a> |

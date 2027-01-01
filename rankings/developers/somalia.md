@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CanoGel"><img src="https://avatars.githubusercontent.com/u/190362716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CanoGel"><b>Ahmad Isse Farah</b></a><br><sub>&#64;CanoGel</sub></td>
-<td align="right"><b>779</b></td>
+<td align="right"><b>778</b></td>
 <td align="right">22</td>
 <td><sub>Mogadishu</sub></td>
 </tr>
@@ -1008,7 +1008,7 @@
 | 366 | [Muscab Dahir Ali](https://github.com/mosab-gaafow) <sub>&#64;mosab-gaafow</sub> | **6** | 27 | <sub>Mogadishu, Somalia</sub> |
 | 367 | [AbduLaahi&#95;Ahmed](https://github.com/Abdilaahi0190) <sub>&#64;Abdilaahi0190</sub> | **6** | 21 | <sub>somalia</sub> |
 | 368 | [Ahmed Salah Bube](https://github.com/ASBube) <sub>&#64;ASBube</sub> | **6** | 18 | <sub>Mogadishu, Somalia</sub> |
-| 369 | [Abdirahin Ibrahim Mowliid](https://github.com/apdirahin-ibra) <sub>&#64;apdirahin-ibra</sub> | **6** | 16 | <sub>mogadhishu,somalia</sub> |
+| 369 | [Abdirahin Ibrahim Mowliid](https://github.com/apdirahin-ibra) <sub>&#64;apdirahin-ibra</sub> | **6** | 17 | <sub>mogadhishu,somalia</sub> |
 | 370 | [Ahmed Khaliif Muumin](https://github.com/muuminbaargeele) <sub>&#64;muuminbaargeele</sub> | **6** | 16 | <sub>Mogadishu - Somalia</sub> |
 | 371 | [Eyman Abdulkadir](https://github.com/Eyman45) <sub>&#64;Eyman45</sub> | **6** | 15 | <sub>Mogadishu,Somalia</sub> |
 | 372 | [mohamuud mohamed](https://github.com/mohamuud) <sub>&#64;mohamuud</sub> | **6** | 13 | <sub>mogadishu</sub> |

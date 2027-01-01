@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>567</b></td>
 <td align="right">90</td>
 <td><sub>Bratislava</sub></td>
 </tr>
@@ -750,8 +750,8 @@
 | 116 | [z00m](https://github.com/z00m128) <sub>&#64;z00m128</sub> | **72** | 0 | <sub>Smolenice</sub> |
 | 117 | [Robin Cussol](https://github.com/RobinCsl) <sub>&#64;RobinCsl</sub> | **70** | 63 | <sub>Trenčín, Slovakia</sub> |
 | 118 | [Tomáš Jašek](https://github.com/tomsik68) <sub>&#64;tomsik68</sub> | **69** | 101 | <sub>Bratislava, Slovakia</sub> |
-| 119 | [Marek Jakub](https://github.com/marek-jakub) <sub>&#64;marek-jakub</sub> | **69** | 16 | <sub>Slovakia</sub> |
-| 120 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **68** | 43 | <sub>Bratislava, Slovakia</sub> |
+| 119 | [Rastislav Vysoky](https://github.com/recrof) <sub>&#64;recrof</sub> | **69** | 43 | <sub>Bratislava, Slovakia</sub> |
+| 120 | [Marek Jakub](https://github.com/marek-jakub) <sub>&#64;marek-jakub</sub> | **69** | 16 | <sub>Slovakia</sub> |
 | 121 | [Pavol Pidanič](https://github.com/PaulNoth) <sub>&#64;PaulNoth</sub> | **68** | 17 | <sub>Slovakia</sub> |
 | 122 | [Mykyta S.](https://github.com/MykytaSalykin) <sub>&#64;MykytaSalykin</sub> | **68** | 8 | <sub>Slovakia</sub> |
 | 123 | [Jan Margeta](https://github.com/jmargeta) <sub>&#64;jmargeta</sub> | **67** | 107 | <sub>Trencianska Tepla, Slovakia</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":140,"fingerprint":"140:eeb2d722"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Bulgaria","kind":"organizations","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T14:39:33.720Z","stats":{"splits":27,"leaves":26,"pages":45}},
+"active": {"term":"Bulgaria","kind":"organizations","queue":[{"metric":[0,0],"created":["2022-03-08T22:59:41Z","2026-12-30T14:39:33Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2017-05-16T07:19:47Z","2022-03-08T22:59:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-16T07:19:46Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-30T14:39:33.720Z","stats":{"splits":29,"leaves":27,"pages":49}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":574,"pages":496,"accounts":22079},
+"stats": {"requests":580,"pages":500,"accounts":22247},
 "updatedAt": "2026-12-30T07:11:53.792Z"
 }

@@ -880,8 +880,8 @@
 | 246 | [Raph049](https://github.com/Raph049) <sub>&#64;Raph049</sub> | **15** | 19 | <sub>Zambia</sub> |
 | 247 | [Elias Phiri](https://github.com/Elias504) <sub>&#64;Elias504</sub> | **15** | 15 | <sub>Lusaka, Zambia</sub> |
 | 248 | [sosten](https://github.com/sosten303) <sub>&#64;sosten303</sub> | **15** | 14 | <sub>Lusaka,Zambia</sub> |
-| 249 | [Chella Kamina](https://github.com/rkchellah) <sub>&#64;rkchellah</sub> | **15** | 13 | <sub>Lusaka, Zambia</sub> |
-| 250 | [Zwelithini Mphanza](https://github.com/ZwelithiniMphanza) <sub>&#64;ZwelithiniMphanza</sub> | **15** | 12 | <sub>Lusaka Zambia</sub> |
+| 249 | [Zwelithini Mphanza](https://github.com/ZwelithiniMphanza) <sub>&#64;ZwelithiniMphanza</sub> | **15** | 12 | <sub>Lusaka Zambia</sub> |
+| 250 | [Temwani Msiska](https://github.com/temwani-msiska) <sub>&#64;temwani-msiska</sub> | **15** | 11 | <sub>Lusaka, Zambia</sub> |
 
 </details>
 
@@ -890,23 +890,23 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Temwani Msiska](https://github.com/temwani-msiska) <sub>&#64;temwani-msiska</sub> | **15** | 11 | <sub>Lusaka, Zambia</sub> |
-| 252 | [Isreal chilawa](https://github.com/Israel-chilawa) <sub>&#64;Israel-chilawa</sub> | **15** | 10 | <sub>Solwezi Zambia</sub> |
-| 253 | [Mumbi Chishimba](https://github.com/mumbichishimba) <sub>&#64;mumbichishimba</sub> | **15** | 10 | <sub>Kabwe, Zambia</sub> |
-| 254 | [Luis Roy Zulu](https://github.com/LuisRoyZulu06) <sub>&#64;LuisRoyZulu06</sub> | **15** | 8 | <sub>Lusaka, Zambia</sub> |
-| 255 | [Fidelis Musamba](https://github.com/DevFidelis) <sub>&#64;DevFidelis</sub> | **15** | 6 | <sub>Lusaka, Zambia.</sub> |
-| 256 | [Mwango](https://github.com/Kandeta) <sub>&#64;Kandeta</sub> | **15** | 6 | <sub>Lusaka</sub> |
-| 257 | [ANICADE Tech](https://github.com/TresforWrld) <sub>&#64;TresforWrld</sub> | **14** | 94 | <sub>Zambia</sub> |
-| 258 | [Mukela Katungu](https://github.com/Mukela12) <sub>&#64;Mukela12</sub> | **14** | 76 | <sub>Lusaka</sub> |
-| 259 | [Bokele Wakiza Franck](https://github.com/bokele) <sub>&#64;bokele</sub> | **14** | 68 | <sub>zambia-Lusaka</sub> |
-| 260 | [Wazama](https://github.com/Wazanyirenda) <sub>&#64;Wazanyirenda</sub> | **14** | 50 | <sub>Lusaka, Lusaka, Zambia</sub> |
-| 261 | [Kaweme](https://github.com/KawemeKowa) <sub>&#64;KawemeKowa</sub> | **14** | 29 | <sub>Lusaka</sub> |
-| 262 | [David Nkana](https://github.com/DavidNkana) <sub>&#64;DavidNkana</sub> | **14** | 28 | <sub>Lusaka, Zambia</sub> |
-| 263 | [Bernard Namangala](https://github.com/Bernard-Namangala) <sub>&#64;Bernard-Namangala</sub> | **14** | 24 | <sub>Zambia</sub> |
-| 264 | [Nkole Natasha Chuza](https://github.com/NatashaChuza) <sub>&#64;NatashaChuza</sub> | **14** | 23 | <sub>Zambia</sub> |
-| 265 | [Chisomo Mwanza](https://github.com/betan9ne) <sub>&#64;betan9ne</sub> | **14** | 21 | <sub>Zambia</sub> |
-| 266 | [Pendo Manjele](https://github.com/MissPenny) <sub>&#64;MissPenny</sub> | **14** | 20 | <sub>Zambia</sub> |
-| 267 | [Hellen Zulu](https://github.com/hellen004) <sub>&#64;hellen004</sub> | **14** | 14 | <sub>Lusaka, Zambia</sub> |
+| 251 | [Isreal chilawa](https://github.com/Israel-chilawa) <sub>&#64;Israel-chilawa</sub> | **15** | 10 | <sub>Solwezi Zambia</sub> |
+| 252 | [Mumbi Chishimba](https://github.com/mumbichishimba) <sub>&#64;mumbichishimba</sub> | **15** | 10 | <sub>Kabwe, Zambia</sub> |
+| 253 | [Luis Roy Zulu](https://github.com/LuisRoyZulu06) <sub>&#64;LuisRoyZulu06</sub> | **15** | 8 | <sub>Lusaka, Zambia</sub> |
+| 254 | [Fidelis Musamba](https://github.com/DevFidelis) <sub>&#64;DevFidelis</sub> | **15** | 6 | <sub>Lusaka, Zambia.</sub> |
+| 255 | [Mwango](https://github.com/Kandeta) <sub>&#64;Kandeta</sub> | **15** | 6 | <sub>Lusaka</sub> |
+| 256 | [ANICADE Tech](https://github.com/TresforWrld) <sub>&#64;TresforWrld</sub> | **14** | 94 | <sub>Zambia</sub> |
+| 257 | [Mukela Katungu](https://github.com/Mukela12) <sub>&#64;Mukela12</sub> | **14** | 76 | <sub>Lusaka</sub> |
+| 258 | [Bokele Wakiza Franck](https://github.com/bokele) <sub>&#64;bokele</sub> | **14** | 68 | <sub>zambia-Lusaka</sub> |
+| 259 | [Wazama](https://github.com/Wazanyirenda) <sub>&#64;Wazanyirenda</sub> | **14** | 50 | <sub>Lusaka, Lusaka, Zambia</sub> |
+| 260 | [Kaweme](https://github.com/KawemeKowa) <sub>&#64;KawemeKowa</sub> | **14** | 29 | <sub>Lusaka</sub> |
+| 261 | [David Nkana](https://github.com/DavidNkana) <sub>&#64;DavidNkana</sub> | **14** | 28 | <sub>Lusaka, Zambia</sub> |
+| 262 | [Bernard Namangala](https://github.com/Bernard-Namangala) <sub>&#64;Bernard-Namangala</sub> | **14** | 24 | <sub>Zambia</sub> |
+| 263 | [Nkole Natasha Chuza](https://github.com/NatashaChuza) <sub>&#64;NatashaChuza</sub> | **14** | 23 | <sub>Zambia</sub> |
+| 264 | [Chisomo Mwanza](https://github.com/betan9ne) <sub>&#64;betan9ne</sub> | **14** | 21 | <sub>Zambia</sub> |
+| 265 | [Pendo Manjele](https://github.com/MissPenny) <sub>&#64;MissPenny</sub> | **14** | 20 | <sub>Zambia</sub> |
+| 266 | [Hellen Zulu](https://github.com/hellen004) <sub>&#64;hellen004</sub> | **14** | 14 | <sub>Lusaka, Zambia</sub> |
+| 267 | [Chella Kamina](https://github.com/rkchellah) <sub>&#64;rkchellah</sub> | **14** | 14 | <sub>Lusaka, Zambia</sub> |
 | 268 | [Rabson J Phiri](https://github.com/rabsonj) <sub>&#64;rabsonj</sub> | **14** | 13 | <sub>Zambia</sub> |
 | 269 | [GerradChibuye](https://github.com/GerradChibuye) <sub>&#64;GerradChibuye</sub> | **14** | 11 | <sub>Lusaka,Zambia</sub> |
 | 270 | [Mwambu Kaumba](https://github.com/Mwambu1) <sub>&#64;Mwambu1</sub> | **14** | 9 | <sub>Lusaka, Zambia</sub> |
@@ -1676,7 +1676,7 @@
 | Kitwe Zambia | 4 | ▏ | #503 <a href="https://github.com/KMusonda">&#64;KMusonda</a> |
 | Livingstone | 3 | ▏ | #41 <a href="https://github.com/Mutalenic">&#64;Mutalenic</a> |
 | Africa | 3 | ▏ | #104 <a href="https://github.com/Deewiliams">&#64;Deewiliams</a> |
-| Kabwe | 3 | ▏ | #253 <a href="https://github.com/mumbichishimba">&#64;mumbichishimba</a> |
+| Kabwe | 3 | ▏ | #252 <a href="https://github.com/mumbichishimba">&#64;mumbichishimba</a> |
 | Chingola | 3 | ▏ | #366 <a href="https://github.com/David3D-AndweM">&#64;David3D-AndweM</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
