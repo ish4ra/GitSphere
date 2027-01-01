@@ -1429,10 +1429,10 @@
 | 771 | [Lenyn Alcántara](https://github.com/NightZpy) <sub>&#64;NightZpy</sub> | **13** | 76 | <sub>Venezuela</sub> |
 | 772 | [Jhonatan Hernández](https://github.com/JhonatanHern) <sub>&#64;JhonatanHern</sub> | **13** | 75 | <sub>Venezuela</sub> |
 | 773 | [Richard Jardine](https://github.com/rhjardine) <sub>&#64;rhjardine</sub> | **13** | 72 | <sub>Caracas, Venezuela</sub> |
-| 774 | [Christian La Cruz](https://github.com/CH19) <sub>&#64;CH19</sub> | **13** | 67 | <sub>Caracas/Venezuela</sub> |
-| 775 | [Alessandro Varuzza](https://github.com/alessandrovaru) <sub>&#64;alessandrovaru</sub> | **13** | 63 | <sub>Venezuela</sub> |
-| 776 | [Christian Guevara](https://github.com/chrisjgr) <sub>&#64;chrisjgr</sub> | **13** | 63 | <sub>Venezuela</sub> |
-| 777 | [Eduardo Montilva](https://github.com/edumntg) <sub>&#64;edumntg</sub> | **13** | 63 | <sub>Venezuela</sub> |
+| 774 | [Eduardo Montilva](https://github.com/edumntg) <sub>&#64;edumntg</sub> | **13** | 69 | <sub>Venezuela</sub> |
+| 775 | [Christian La Cruz](https://github.com/CH19) <sub>&#64;CH19</sub> | **13** | 67 | <sub>Caracas/Venezuela</sub> |
+| 776 | [Alessandro Varuzza](https://github.com/alessandrovaru) <sub>&#64;alessandrovaru</sub> | **13** | 63 | <sub>Venezuela</sub> |
+| 777 | [Christian Guevara](https://github.com/chrisjgr) <sub>&#64;chrisjgr</sub> | **13** | 63 | <sub>Venezuela</sub> |
 | 778 | [Carlos D&#39;Lacoste](https://github.com/carlosdlacoste) <sub>&#64;carlosdlacoste</sub> | **13** | 56 | <sub>Venezuela</sub> |
 | 779 | [Miguel Arreaza](https://github.com/MgArreaza13) <sub>&#64;MgArreaza13</sub> | **13** | 54 | <sub>Maturin-Estado Monagas Venezuela</sub> |
 | 780 | [Daniel](https://github.com/dan-netrunner) <sub>&#64;dan-netrunner</sub> | **13** | 49 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 30 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -125,21 +125,21 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/3looolyyy"><img src="https://avatars.githubusercontent.com/u/141499436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3looolyyy"><b>Archo</b></a><br><sub>&#64;3looolyyy · 0 followers</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">154</td>
+<td align="right">75</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/dofera"><img src="https://avatars.githubusercontent.com/u/60768559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofera"><b>Dofera</b></a><br><sub>&#64;dofera · 26 followers</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">228</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/3looolyyy"><img src="https://avatars.githubusercontent.com/u/141499436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3looolyyy"><b>Archo</b></a><br><sub>&#64;3looolyyy · 0 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">150</td>
-<td align="right">71</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1052,7 +1052,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **353** | #2 |
 | 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **84** | #10 |
-| 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **71** | #13 |
+| 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **75** | #12 |
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #11 |
 | 5 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **39** | #14 |
 | 6 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **36** | #24 |
@@ -1072,7 +1072,7 @@
 | 🥈 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **3** | #2 |
 | 🥉 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **2** | #10 |
 | 4 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #52 |
-| 5 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **1** | #13 |
+| 5 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **1** | #12 |
 | 6 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **1** | #22 |
 | 7 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **1** | #24 |
 | 8 | [Yang Wu](https://github.com/Detectiveyw) <sub>&#64;Detectiveyw</sub> | **1** | #129 |

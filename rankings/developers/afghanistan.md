@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sghr-sdqi"><img src="https://avatars.githubusercontent.com/u/345816476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sghr-sdqi"><b>Saghar Sadeqi</b></a><br><sub>&#64;sghr-sdqi</sub></td>
-<td align="right"><b>914</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">4</td>
 <td><sub>Afghanistan-Herat</sub></td>
 </tr>
@@ -749,12 +749,12 @@
 | 115 | [Saeed Habibi](https://github.com/SaeedHabibi23) <sub>&#64;SaeedHabibi23</sub> | **41** | 55 | <sub>Afghanistan</sub> |
 | 116 | [Hafiz Rasa](https://github.com/hafiz1379) <sub>&#64;hafiz1379</sub> | **41** | 54 | <sub>Kabul, Afghanistan</sub> |
 | 117 | [Wahid Sharifi](https://github.com/wahidahsharifi) <sub>&#64;wahidahsharifi</sub> | **41** | 34 | <sub>Herat/Afghanistan</sub> |
-| 118 | [Layla Wakily](https://github.com/Laylawakily) <sub>&#64;Laylawakily</sub> | **41** | 6 | <sub>Afghanistan</sub> |
-| 119 | [Shahira Sadat](https://github.com/shahira-sadat) <sub>&#64;shahira-sadat</sub> | **40** | 66 | <sub>Kabul, Afghanistan</sub> |
-| 120 | [Qasim Sarwari](https://github.com/Qasim345) <sub>&#64;Qasim345</sub> | **40** | 54 | <sub>Mazar-i-sharif, Balkh Afghanist…</sub> |
-| 121 | [Basir Mohammadi](https://github.com/Basir-Mohammadi) <sub>&#64;Basir-Mohammadi</sub> | **40** | 45 | <sub>Kabul, Afghanistan</sub> |
-| 122 | [Amir Mahdi Sultani](https://github.com/amirmahdi1390) <sub>&#64;amirmahdi1390</sub> | **40** | 24 | <sub>Afghanistan, Herat</sub> |
-| 123 | [MohamadReza Mohamadi](https://github.com/MohamadReza274) <sub>&#64;MohamadReza274</sub> | **40** | 17 | <sub>Afghanistan</sub> |
+| 118 | [Shahira Sadat](https://github.com/shahira-sadat) <sub>&#64;shahira-sadat</sub> | **40** | 66 | <sub>Kabul, Afghanistan</sub> |
+| 119 | [Qasim Sarwari](https://github.com/Qasim345) <sub>&#64;Qasim345</sub> | **40** | 54 | <sub>Mazar-i-sharif, Balkh Afghanist…</sub> |
+| 120 | [Basir Mohammadi](https://github.com/Basir-Mohammadi) <sub>&#64;Basir-Mohammadi</sub> | **40** | 45 | <sub>Kabul, Afghanistan</sub> |
+| 121 | [Amir Mahdi Sultani](https://github.com/amirmahdi1390) <sub>&#64;amirmahdi1390</sub> | **40** | 24 | <sub>Afghanistan, Herat</sub> |
+| 122 | [MohamadReza Mohamadi](https://github.com/MohamadReza274) <sub>&#64;MohamadReza274</sub> | **40** | 17 | <sub>Afghanistan</sub> |
+| 123 | [Layla Wakily](https://github.com/Laylawakily) <sub>&#64;Laylawakily</sub> | **40** | 6 | <sub>Afghanistan</sub> |
 | 124 | [Iqbal Elham](https://github.com/Iqbal-Elham) <sub>&#64;Iqbal-Elham</sub> | **39** | 77 | <sub>Kabul, Afghanistan</sub> |
 | 125 | [Mohammad Ashraf Omid](https://github.com/ashrafomid2025) <sub>&#64;ashrafomid2025</sub> | **39** | 57 | <sub>Kabul</sub> |
 | 126 | [Qurbansulymani](https://github.com/Qurbansulymani) <sub>&#64;Qurbansulymani</sub> | **39** | 5 | <sub>Afghanistan, Kabul, fourth Makr…</sub> |

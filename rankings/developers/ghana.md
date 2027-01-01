@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ortonb110"><img src="https://avatars.githubusercontent.com/u/32983314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ortonb110"><b>Bright Kobe Orton</b></a><br><sub>&#64;ortonb110</sub></td>
-<td align="right"><b>1,576</b></td>
+<td align="right"><b>1,575</b></td>
 <td align="right">137</td>
 <td><sub>Accra Ghana</sub></td>
 </tr>
@@ -848,15 +848,15 @@
 | 214 | [kelvin obiri](https://github.com/obirikan) <sub>&#64;obirikan</sub> | **77** | 133 | <sub>Ghana</sub> |
 | 215 | [Brilliant Kwakye](https://github.com/kwakyebrilliant) <sub>&#64;kwakyebrilliant</sub> | **77** | 125 | <sub>Accra, Ghana</sub> |
 | 216 | [Linus-Tabari](https://github.com/Tabari-Linus) <sub>&#64;Tabari-Linus</sub> | **77** | 93 | <sub>Kumasi, Ghana</sub> |
-| 217 | [Cosmos Hagan](https://github.com/Cosmosha) <sub>&#64;Cosmosha</sub> | **76** | 66 | <sub>Ghana</sub> |
-| 218 | [benacq](https://github.com/benacq) <sub>&#64;benacq</sub> | **76** | 52 | <sub>Accra, Ghana</sub> |
-| 219 | [Richmond Adu-Kyere](https://github.com/assadounto) <sub>&#64;assadounto</sub> | **75** | 97 | <sub>Accra , Ghana</sub> |
-| 220 | [Raymond Akornor](https://github.com/akornor) <sub>&#64;akornor</sub> | **75** | 33 | <sub>Accra, Ghana</sub> |
-| 221 | [Francis Hammond](https://github.com/iamkiddy) <sub>&#64;iamkiddy</sub> | **75** | 8 | <sub>Accra,Ghana</sub> |
-| 222 | [yussif mohammed](https://github.com/yussifm) <sub>&#64;yussifm</sub> | **74** | 224 | <sub>Wa, Ghana</sub> |
-| 223 | [John Okyere](https://github.com/mhiskall282) <sub>&#64;mhiskall282</sub> | **74** | 155 | <sub>Accra Ghana</sub> |
-| 224 | [Emmanuel Yeboah](https://github.com/noelzappy) <sub>&#64;noelzappy</sub> | **74** | 147 | <sub>Ghana</sub> |
-| 225 | [Emmanuel Opoku Ameyaw](https://github.com/Ameyaw-Salvatore) <sub>&#64;Ameyaw-Salvatore</sub> | **74** | 87 | <sub>Ghana</sub> |
+| 217 | [Emmanuel Opoku Ameyaw](https://github.com/Ameyaw-Salvatore) <sub>&#64;Ameyaw-Salvatore</sub> | **76** | 88 | <sub>Ghana</sub> |
+| 218 | [Cosmos Hagan](https://github.com/Cosmosha) <sub>&#64;Cosmosha</sub> | **76** | 66 | <sub>Ghana</sub> |
+| 219 | [benacq](https://github.com/benacq) <sub>&#64;benacq</sub> | **76** | 52 | <sub>Accra, Ghana</sub> |
+| 220 | [Richmond Adu-Kyere](https://github.com/assadounto) <sub>&#64;assadounto</sub> | **75** | 97 | <sub>Accra , Ghana</sub> |
+| 221 | [Raymond Akornor](https://github.com/akornor) <sub>&#64;akornor</sub> | **75** | 33 | <sub>Accra, Ghana</sub> |
+| 222 | [Francis Hammond](https://github.com/iamkiddy) <sub>&#64;iamkiddy</sub> | **75** | 8 | <sub>Accra,Ghana</sub> |
+| 223 | [yussif mohammed](https://github.com/yussifm) <sub>&#64;yussifm</sub> | **74** | 224 | <sub>Wa, Ghana</sub> |
+| 224 | [John Okyere](https://github.com/mhiskall282) <sub>&#64;mhiskall282</sub> | **74** | 155 | <sub>Accra Ghana</sub> |
+| 225 | [Emmanuel Yeboah](https://github.com/noelzappy) <sub>&#64;noelzappy</sub> | **74** | 147 | <sub>Ghana</sub> |
 | 226 | [Emmanuel Lordgreat-Adri](https://github.com/Lordgreatadri) <sub>&#64;Lordgreatadri</sub> | **74** | 70 | <sub>Ghana</sub> |
 | 227 | [Mohammed Ali](https://github.com/Pundit4Real) <sub>&#64;Pundit4Real</sub> | **74** | 68 | <sub>Ghana</sub> |
 | 228 | [Tetteh Kodjo-Sarso](https://github.com/Reggeditt) <sub>&#64;Reggeditt</sub> | **74** | 64 | <sub>Kumasi, Ghana</sub> |
@@ -1678,7 +1678,7 @@
 | Kumasi-Ghana | 4 | ▏ | #198 <a href="https://github.com/codingbagh">&#64;codingbagh</a> |
 | Cape Coast | 4 | ▏ | #307 <a href="https://github.com/georgeankumensah">&#64;georgeankumensah</a> |
 | Ghana Accra | 3 | ▏ | #144 <a href="https://github.com/jevisexcell024">&#64;jevisexcell024</a> |
-| Wa | 3 | ▏ | #222 <a href="https://github.com/yussifm">&#64;yussifm</a> |
+| Wa | 3 | ▏ | #223 <a href="https://github.com/yussifm">&#64;yussifm</a> |
 | Ghana - Accra | 3 | ▏ | #432 <a href="https://github.com/kwadw0">&#64;kwadw0</a> |
 | Greater Accra | 3 | ▏ | #644 <a href="https://github.com/Senam-Kudjo">&#64;Senam-Kudjo</a> |
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,446 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 15 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

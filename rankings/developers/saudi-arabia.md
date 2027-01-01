@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Elbagoury"><img src="https://avatars.githubusercontent.com/u/9639673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elbagoury"><b>Elbagoury</b></a><br><sub>&#64;Elbagoury</sub></td>
-<td align="right"><b>1,518</b></td>
+<td align="right"><b>1,516</b></td>
 <td align="right">24</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju</sub></td>
-<td align="right"><b>1,379</b></td>
+<td align="right"><b>1,381</b></td>
 <td align="right">77</td>
 <td><sub>Buraydah, Kingdom of Saudi Arabia (KSA)</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/drmakerr"><img src="https://avatars.githubusercontent.com/u/233486384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drmakerr"><b>Dr. Maker</b></a><br><sub>&#64;drmakerr</sub></td>
-<td align="right"><b>1,050</b></td>
+<td align="right"><b>1,051</b></td>
 <td align="right">6</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,357 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,356 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 1 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

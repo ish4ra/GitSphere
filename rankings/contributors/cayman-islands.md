@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/tarrific"><img src="https://avatars.githubusercontent.com/u/42011007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarrific"><b>James Tarr</b></a><br><sub>&#64;tarrific · 7 followers</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">4</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">8</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/0xaander"><img src="https://avatars.githubusercontent.com/u/177585397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xaander"><b>Xander</b></a><br><sub>&#64;0xaander · 4 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/BaltasarAroso"><img src="https://avatars.githubusercontent.com/u/32339441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaltasarAroso"><b>Baltasar Aroso</b></a><br><sub>&#64;BaltasarAroso · 10 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">9</td>
@@ -394,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/babynames-market"><img src="https://avatars.githubusercontent.com/u/271240064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babynames-market"><b>BabyNames.Market</b></a><br><sub>&#64;babynames-market · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">13</td>
@@ -403,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/aramir"><img src="https://avatars.githubusercontent.com/u/2984000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aramir"><b>Anton Parygin</b></a><br><sub>&#64;aramir · 2 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">8</td>
@@ -412,7 +421,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/MattDeFox"><img src="https://avatars.githubusercontent.com/u/96014086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MattDeFox"><b>Matt Fox</b></a><br><sub>&#64;MattDeFox · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ProjectTreasure"><img src="https://avatars.githubusercontent.com/u/263304559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectTreasure"><b>Treasure</b></a><br><sub>&#64;ProjectTreasure · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/TreasureMagicAI"><img src="https://avatars.githubusercontent.com/u/262788422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TreasureMagicAI"><b>Treasure</b></a><br><sub>&#64;TreasureMagicAI · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
@@ -439,22 +448,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Blankinfinity"><img src="https://avatars.githubusercontent.com/u/17241078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blankinfinity"><b>Keith Pearce</b></a><br><sub>&#64;Blankinfinity · 5 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/tarrific"><img src="https://avatars.githubusercontent.com/u/42011007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarrific"><b>James Tarr</b></a><br><sub>&#64;tarrific · 7 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -852,7 +852,7 @@
 | 6 | [Paras Jain](https://github.com/shinchann221) <sub>&#64;shinchann221</sub> | **8** | #31 |
 | 7 | [Damola Olutoke](https://github.com/Adedamola18) <sub>&#64;Adedamola18</sub> | **3** | #12 |
 | 8 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **1** | #2 |
-| 9 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **1** | #43 |
+| 9 | [Anton Parygin](https://github.com/aramir) <sub>&#64;aramir</sub> | **1** | #44 |
 | 10 | [Alessandro Di Felice](https://github.com/difelice) <sub>&#64;difelice</sub> | **1** | #57 |
 
 </details>
@@ -869,7 +869,7 @@
 | 5 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **22** | #2 |
 | 6 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **12** | #19 |
 | 7 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #16 |
-| 8 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **8** | #48 |
+| 8 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **8** | #40 |
 | 9 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #32 |
 | 10 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **3** | #30 |
 

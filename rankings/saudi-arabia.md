@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/namkomarov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/namkomarov/raycast-teams"><b>namkomarov/raycast-teams</b></a><br><sub>Raycast Teams is a shared extension and command platform for teams on Windows and macOS. Includes shared snippets, team…</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/5alidz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/5alidz/tiny-schema-validator"><b>5alidz/tiny-schema-validator</b></a><br><sub>JSON schema validator</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
+<td><img src="https://github.com/manojwest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manojwest/icloud-for-windows-16"><b>manojwest/icloud-for-windows-16</b></a><br><sub>Apple builds iCloud for Windows 16 to sync photos, files, and passwords between its devices and PCs, with shared albums…</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/Dev-Salem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dev-Salem/notat"><b>Dev-Salem/notat</b></a><br><sub>a simple note-taking app with a markdown editor, built with Flutter and Firebase</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
+<td><img src="https://github.com/harrison-henry91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harrison-henry91/listary-pro-lifetime"><b>harrison-henry91/listary-pro-lifetime</b></a><br><sub>Listary Pro Lifetime is a desktop file search utility for Windows from Listary, built for quick file lookup and folder…</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><img src="https://github.com/Siddharthm78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Siddharthm78/rectangle-pro-mac"><b>Siddharthm78/rectangle-pro-mac</b></a><br><sub>Rectangle Pro by Rectangle brings the Mac window manager to your desktop, adding snap zones and keyboard-driven layouts…</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">84</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Touseefelahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Touseefelahi/GigeVision"><b>Touseefelahi/GigeVision</b></a><br><sub>Simple GigeVision implementation, GVSP, GVCP protocol implemented</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">52</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/paulgavrikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulgavrikov/xiaomi-miband-cocoa"><b>paulgavrikov/xiaomi-miband-cocoa</b></a><br><sub>Access Xiaomi MiBand from OS X via Bluetooth LE.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">41</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/Discord-Bots-Hack"><b>REVENGE977/Discord-Bots-Hack</b></a><br><sub>Discord Bots Hacking</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">122</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/KMP-Compose-Template"><b>SEAbdulbasit/KMP-Compose-Template</b></a><br><sub>This repo is a template from getting started with Compose Multiplatform or Kotlin Multiplatform with support for Androi…</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">14</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Jaseemakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaseemakhtar/ComposeCG"><b>Jaseemakhtar/ComposeCG</b></a></td>
-<td align="right"><b>165</b></td>
-<td align="right">7</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Shoogn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shoogn/OAuth20Server"><b>Shoogn/OAuth20Server</b></a><br><sub>This is OAtuh 2.0 Server and OpenId Connect Provider, implemented by ASP.NET Core</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">74</td>
-<td>SCSS</td>
 </tr>
 </tbody>
 </table>
@@ -728,18 +728,18 @@
 ## 🧩 By language
 
 <details>
-<summary><b>23 languages</b> — led by Python (17 repositories)</summary>
+<summary><b>22 languages</b> — led by Python (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 8.2k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
-| Rust | 10 | ████▊ | 5.3k | #12 <a href="https://github.com/bytecool2/hofa-iq-series">bytecool2/hofa-iq-series</a> |
+| Rust | 14 | ██████▋ | 6.0k | #12 <a href="https://github.com/bytecool2/hofa-iq-series">bytecool2/hofa-iq-series</a> |
 | No language detected | 9 | ████▎ | 5.6k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
-| JavaScript | 9 | ████▎ | 2.6k | #15 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
+| JavaScript | 8 | ███▊ | 2.4k | #15 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
 | Jupyter Notebook | 6 | ██▉ | 3.2k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
-| Kotlin | 6 | ██▉ | 3.0k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | C | 4 | █▉ | 3.5k | #2 <a href="https://github.com/BandarHL/BHTwitter">BandarHL/BHTwitter</a> |
+| Kotlin | 4 | █▉ | 2.7k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | PHP | 4 | █▉ | 2.5k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |
 | Java | 4 | █▉ | 1.4k | #28 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
 | Go | 3 | █▍ | 1.5k | #25 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
@@ -753,8 +753,7 @@
 | Astro | 1 | ▌ | 345 | #46 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #69 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
 | Makefile | 1 | ▌ | 181 | #89 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
-| C# | 1 | ▌ | 170 | #94 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
-| SCSS | 1 | ▌ | 164 | #100 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
+| C# | 1 | ▌ | 170 | #98 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
 
 </details>
 
@@ -763,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 168 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

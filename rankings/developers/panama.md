@@ -1383,10 +1383,10 @@
 | 733 | [Marco](https://github.com/maco-data) <sub>&#64;maco-data</sub> | **1** | 19 | <sub>Panama</sub> |
 | 734 | [Ficsi](https://github.com/Fxiz1386) <sub>&#64;Fxiz1386</sub> | **1** | 18 | <sub>Panama</sub> |
 | 735 | [Zhang](https://github.com/JoseM-Zhang) <sub>&#64;JoseM-Zhang</sub> | **1** | 18 | <sub>Panama</sub> |
-| 736 | [A. Santana](https://github.com/SantanaAndres) <sub>&#64;SantanaAndres</sub> | **1** | 18 | <sub>Panama</sub> |
-| 737 | [anilysRodriguez](https://github.com/anilysRodriguez) <sub>&#64;anilysRodriguez</sub> | **1** | 17 | <sub>Panama</sub> |
-| 738 | [Daniel Maestre](https://github.com/DanielMes888) <sub>&#64;DanielMes888</sub> | **1** | 17 | <sub>Panama</sub> |
-| 739 | [Pablo Meniño](https://github.com/pablomenino) <sub>&#64;pablomenino</sub> | **1** | 17 | <sub>Panama</sub> |
+| 736 | [Pablo Meniño](https://github.com/pablomenino) <sub>&#64;pablomenino</sub> | **1** | 18 | <sub>Panama</sub> |
+| 737 | [A. Santana](https://github.com/SantanaAndres) <sub>&#64;SantanaAndres</sub> | **1** | 18 | <sub>Panama</sub> |
+| 738 | [anilysRodriguez](https://github.com/anilysRodriguez) <sub>&#64;anilysRodriguez</sub> | **1** | 17 | <sub>Panama</sub> |
+| 739 | [Daniel Maestre](https://github.com/DanielMes888) <sub>&#64;DanielMes888</sub> | **1** | 17 | <sub>Panama</sub> |
 | 740 | [Ariel Batista](https://github.com/aebb27) <sub>&#64;aebb27</sub> | **1** | 16 | <sub>Panama City, Panama</sub> |
 | 741 | [Yoseph Araúz](https://github.com/Calcifer1331) <sub>&#64;Calcifer1331</sub> | **1** | 16 | <sub>Bocas del Toro, Panamá</sub> |
 | 742 | [Fidel de J. Miranda Gallego](https://github.com/fjmg84) <sub>&#64;fjmg84</sub> | **1** | 16 | <sub>Panama City, Panama</sub> |

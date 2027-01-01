@@ -938,7 +938,7 @@
 | 296 | [Madara Uchiha](https://github.com/MadaraUchiha) <sub>&#64;MadaraUchiha</sub> | **92** | 125 | <sub>Israel</sub> |
 | 297 | [Evgeny Zislis](https://github.com/kesor) <sub>&#64;kesor</sub> | **92** | 91 | <sub>Israel</sub> |
 | 298 | [Ron Gross](https://github.com/ripper234) <sub>&#64;ripper234</sub> | **91** | 135 | <sub>Israel</sub> |
-| 299 | [Bill Burdick](https://github.com/zot) <sub>&#64;zot</sub> | **90** | 78 | <sub>Jerusalem, Israel</sub> |
+| 299 | [Bill Burdick](https://github.com/zot) <sub>&#64;zot</sub> | **90** | 79 | <sub>Jerusalem, Israel</sub> |
 | 300 | [Yehuda Neufeld](https://github.com/Yiddishe-Kop) <sub>&#64;Yiddishe-Kop</sub> | **90** | 68 | <sub>Bet Shemesh, Israel</sub> |
 | 301 | [ladymey](https://github.com/ladymeyy) <sub>&#64;ladymeyy</sub> | **89** | 27 | <sub>Tel Aviv,Israel</sub> |
 | 302 | [Baruch Odem (Rothkoff)](https://github.com/baruchiro) <sub>&#64;baruchiro</sub> | **88** | 180 | <sub>Israel</sub> |
@@ -961,14 +961,14 @@
 | 319 | [Ynon Perek](https://github.com/ynonp) <sub>&#64;ynonp</sub> | **84** | 388 | <sub>Israel</sub> |
 | 320 | [Eliezer Gensburger](https://github.com/eliezergensburger) <sub>&#64;eliezergensburger</sub> | **84** | 165 | <sub>Jerusalem, ISRAEL</sub> |
 | 321 | [zvizvi](https://github.com/zvizvi) <sub>&#64;zvizvi</sub> | **84** | 131 | <sub>Jerusalem</sub> |
-| 322 | [Alex Puschinsky](https://github.com/alexpusch) <sub>&#64;alexpusch</sub> | **84** | 80 | <sub>Israel</sub> |
-| 323 | [Boris Dinkevich](https://github.com/borisd) <sub>&#64;borisd</sub> | **84** | 62 | <sub>Israel</sub> |
-| 324 | [Nadav Har&#39;El](https://github.com/nyh) <sub>&#64;nyh</sub> | **84** | 30 | <sub>Manof, Israel</sub> |
-| 325 | [Mati Horowitz](https://github.com/matipojo) <sub>&#64;matipojo</sub> | **84** | 25 | <sub>Israel</sub> |
-| 326 | [Doron Behar](https://github.com/doronbehar) <sub>&#64;doronbehar</sub> | **83** | 365 | <sub>Jerusalem, Israel</sub> |
-| 327 | [Idan Arye](https://github.com/idanarye) <sub>&#64;idanarye</sub> | **83** | 122 | <sub>Israel</sub> |
-| 328 | [Moshe Immerman](https://github.com/moshloop) <sub>&#64;moshloop</sub> | **83** | 104 | <sub>Israel</sub> |
-| 329 | [Y-Ploni](https://github.com/Y-PLONI) <sub>&#64;Y-PLONI</sub> | **83** | 84 | <sub>Israel</sub> |
+| 322 | [Y-Ploni](https://github.com/Y-PLONI) <sub>&#64;Y-PLONI</sub> | **84** | 85 | <sub>Israel</sub> |
+| 323 | [Alex Puschinsky](https://github.com/alexpusch) <sub>&#64;alexpusch</sub> | **84** | 80 | <sub>Israel</sub> |
+| 324 | [Boris Dinkevich](https://github.com/borisd) <sub>&#64;borisd</sub> | **84** | 62 | <sub>Israel</sub> |
+| 325 | [Nadav Har&#39;El](https://github.com/nyh) <sub>&#64;nyh</sub> | **84** | 30 | <sub>Manof, Israel</sub> |
+| 326 | [Mati Horowitz](https://github.com/matipojo) <sub>&#64;matipojo</sub> | **84** | 25 | <sub>Israel</sub> |
+| 327 | [Doron Behar](https://github.com/doronbehar) <sub>&#64;doronbehar</sub> | **83** | 365 | <sub>Jerusalem, Israel</sub> |
+| 328 | [Idan Arye](https://github.com/idanarye) <sub>&#64;idanarye</sub> | **83** | 122 | <sub>Israel</sub> |
+| 329 | [Moshe Immerman](https://github.com/moshloop) <sub>&#64;moshloop</sub> | **83** | 104 | <sub>Israel</sub> |
 | 330 | [Raz Eini](https://github.com/RazEini) <sub>&#64;RazEini</sub> | **83** | 14 | <sub>israel</sub> |
 | 331 | [Scott Rosenberg](https://github.com/vrabbi) <sub>&#64;vrabbi</sub> | **82** | 128 | <sub>Israel</sub> |
 | 332 | [Maxim Veksler](https://github.com/maximveksler) <sub>&#64;maximveksler</sub> | **82** | 96 | <sub>Tel Aviv, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

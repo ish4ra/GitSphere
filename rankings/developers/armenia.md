@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vardan444"><img src="https://avatars.githubusercontent.com/u/119045624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vardan444"><b>vardan444</b></a><br><sub>&#64;vardan444</sub></td>
-<td align="right"><b>1,104</b></td>
+<td align="right"><b>1,101</b></td>
 <td align="right">604</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/TaronVardanyan"><img src="https://avatars.githubusercontent.com/u/87315789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaronVardanyan"><b>Taron Vardanyan</b></a><br><sub>&#64;TaronVardanyan</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,095</b></td>
 <td align="right">32</td>
 <td><sub>Yerevan</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Gor-Hoveyan"><img src="https://avatars.githubusercontent.com/u/89770925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gor-Hoveyan"><b>Gor Hoveyan</b></a><br><sub>&#64;Gor-Hoveyan</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>928</b></td>
 <td align="right">17</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -736,9 +736,9 @@
 | 102 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **69** | 67 | <sub>Armenia, Yerevan</sub> |
 | 103 | [Adolf Macro](https://github.com/AdolfMacro) <sub>&#64;AdolfMacro</sub> | **69** | 19 | <sub>Yerevan / Armenia</sub> |
 | 104 | [ivan zakutni](https://github.com/m0n0x41d) <sub>&#64;m0n0x41d</sub> | **68** | 82 | <sub>Armenia</sub> |
-| 105 | [Sviatoslav](https://github.com/iggisv9t) <sub>&#64;iggisv9t</sub> | **68** | 25 | <sub>Yerevan, Armenia</sub> |
-| 106 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **67** | 74 | <sub>Yerevan, Armenia</sub> |
-| 107 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
+| 105 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **68** | 37 | <sub>Yerevan, Armenia</sub> |
+| 106 | [Sviatoslav](https://github.com/iggisv9t) <sub>&#64;iggisv9t</sub> | **68** | 25 | <sub>Yerevan, Armenia</sub> |
+| 107 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **67** | 74 | <sub>Yerevan, Armenia</sub> |
 | 108 | [Alik Aslanyan](https://github.com/In-line) <sub>&#64;In-line</sub> | **66** | 93 | <sub>Yerevan</sub> |
 | 109 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **65** | 60 | <sub>Armenia, Yerevan</sub> |
 | 110 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **65** | 47 | <sub>Armenia</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,428 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 99 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

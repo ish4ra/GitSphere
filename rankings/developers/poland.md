@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/keen9955"><img src="https://avatars.githubusercontent.com/u/171054513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keen9955"><b>Kacper</b></a><br><sub>&#64;keen9955</sub></td>
-<td align="right"><b>1,537</b></td>
+<td align="right"><b>1,538</b></td>
 <td align="right">49</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/kjk"><img src="https://avatars.githubusercontent.com/u/7935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjk"><b>Krzysztof Kowalczyk</b></a><br><sub>&#64;kjk</sub></td>
-<td align="right"><b>1,356</b></td>
+<td align="right"><b>1,357</b></td>
 <td align="right">15</td>
 <td><sub>Krakow, Poland</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/czlonkowski"><img src="https://avatars.githubusercontent.com/u/56956555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/czlonkowski"><b>Romuald Członkowski</b></a><br><sub>&#64;czlonkowski</sub></td>
-<td align="right"><b>1,277</b></td>
+<td align="right"><b>1,278</b></td>
 <td align="right">31</td>
 <td><sub>Warsaw</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/juliocesarfort"><img src="https://avatars.githubusercontent.com/u/47504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliocesarfort"><b>Julio</b></a><br><sub>&#64;juliocesarfort</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>964</b></td>
 <td align="right">43</td>
 <td><sub>Krakow, Poland</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/exelban"><img src="https://avatars.githubusercontent.com/u/13332412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exelban"><b>Serhiy Mytrovtsiy</b></a><br><sub>&#64;exelban</sub></td>
-<td align="right"><b>949</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">20</td>
 <td><sub>Warsaw, Poland</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/tstamborski"><img src="https://avatars.githubusercontent.com/u/30195684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tstamborski"><b>telex operator</b></a><br><sub>&#64;tstamborski</sub></td>
-<td align="right"><b>917</b></td>
+<td align="right"><b>913</b></td>
 <td align="right">17</td>
 <td><sub>Poland</sub></td>
 </tr>

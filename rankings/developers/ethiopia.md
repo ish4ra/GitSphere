@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Ruth12mak"><img src="https://avatars.githubusercontent.com/u/120684326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ruth12mak"><b>Ruth Simon</b></a><br><sub>&#64;Ruth12mak</sub></td>
-<td align="right"><b>2,225</b></td>
+<td align="right"><b>2,224</b></td>
 <td align="right">14</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/game-ale"><img src="https://avatars.githubusercontent.com/u/186712687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/game-ale"><b>Gemechu Alemu Bedasa</b></a><br><sub>&#64;game-ale</sub></td>
-<td align="right"><b>1,635</b></td>
+<td align="right"><b>1,636</b></td>
 <td align="right">54</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Yonatankinfe"><img src="https://avatars.githubusercontent.com/u/158090444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonatankinfe"><b>Yonatan Kinfe</b></a><br><sub>&#64;Yonatankinfe</sub></td>
-<td align="right"><b>1,171</b></td>
+<td align="right"><b>1,170</b></td>
 <td align="right">71</td>
 <td><sub>Ethiopia/Addis Ababa</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Nathanage3"><img src="https://avatars.githubusercontent.com/u/118963179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathanage3"><b>Nathan Hailu</b></a><br><sub>&#64;Nathanage3</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">43</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

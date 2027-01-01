@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/OsamaAlmamri"><img src="https://avatars.githubusercontent.com/u/43526628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsamaAlmamri"><b>Osama Al-mamari</b></a><br><sub>&#64;OsamaAlmamri</sub></td>
-<td align="right"><b>921</b></td>
+<td align="right"><b>920</b></td>
 <td align="right">129</td>
 <td><sub>Sana&#39;a ,Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SaraAhmed1999"><img src="https://avatars.githubusercontent.com/u/125925124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraAhmed1999"><b>Sara Ahmed</b></a><br><sub>&#64;SaraAhmed1999</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">1</td>
 <td><sub>Yemen</sub></td>
 </tr>

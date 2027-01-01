@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/robbin"><img src="https://avatars.githubusercontent.com/u/55448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbin"><b>Fan Kai</b></a><br><sub>&#64;robbin</sub></td>
-<td align="right"><b>1,053</b></td>
+<td align="right"><b>1,054</b></td>
 <td align="right">18</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/zinping"><img src="https://avatars.githubusercontent.com/u/169669370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinping"><b>Top plus talented developer</b></a><br><sub>&#64;zinping</sub></td>
-<td align="right"><b>1,015</b></td>
+<td align="right"><b>1,014</b></td>
 <td align="right">33</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/simeydotme"><img src="https://avatars.githubusercontent.com/u/2817396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simeydotme"><b>Simon Goellner</b></a><br><sub>&#64;simeydotme</sub></td>
-<td align="right"><b>837</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">52</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1172,12 +1172,12 @@
 | 522 | [Changbin Zhang](https://github.com/zhangchbin) <sub>&#64;zhangchbin</sub> | **88** | 23 | <sub>Hong Kong SAR</sub> |
 | 523 | [Yixuan Li](https://github.com/yixuanli98) <sub>&#64;yixuanli98</sub> | **88** | 7 | <sub>Hong Kong SAR</sub> |
 | 524 | [Sean Ng](https://github.com/seanng) <sub>&#64;seanng</sub> | **87** | 128 | <sub>Hong Kong</sub> |
-| 525 | [Alex Fang](https://github.com/Neural-Finance) <sub>&#64;Neural-Finance</sub> | **87** | 75 | <sub>Hong Kong</sub> |
-| 526 | [Renjie PI](https://github.com/pipilurj) <sub>&#64;pipilurj</sub> | **87** | 27 | <sub>Hongkong</sub> |
-| 527 | [Jiahao Shao](https://github.com/jiahao-shao1) <sub>&#64;jiahao-shao1</sub> | **87** | 21 | <sub>Hong Kong</sub> |
-| 528 | [ckt1031](https://github.com/ckt1031) <sub>&#64;ckt1031</sub> | **87** | 14 | <sub>Hong Kong</sub> |
-| 529 | [Aaron Law](https://github.com/AaronLaw) <sub>&#64;AaronLaw</sub> | **86** | 380 | <sub>Hong Kong</sub> |
-| 530 | [Giovanni Lion](https://github.com/venetanji) <sub>&#64;venetanji</sub> | **86** | 118 | <sub>Hong Kong</sub> |
+| 525 | [Renjie PI](https://github.com/pipilurj) <sub>&#64;pipilurj</sub> | **87** | 27 | <sub>Hongkong</sub> |
+| 526 | [Jiahao Shao](https://github.com/jiahao-shao1) <sub>&#64;jiahao-shao1</sub> | **87** | 21 | <sub>Hong Kong</sub> |
+| 527 | [ckt1031](https://github.com/ckt1031) <sub>&#64;ckt1031</sub> | **87** | 14 | <sub>Hong Kong</sub> |
+| 528 | [Aaron Law](https://github.com/AaronLaw) <sub>&#64;AaronLaw</sub> | **86** | 380 | <sub>Hong Kong</sub> |
+| 529 | [Giovanni Lion](https://github.com/venetanji) <sub>&#64;venetanji</sub> | **86** | 118 | <sub>Hong Kong</sub> |
+| 530 | [Alex Fang](https://github.com/Neural-Finance) <sub>&#64;Neural-Finance</sub> | **86** | 75 | <sub>Hong Kong</sub> |
 | 531 | [chakming](https://github.com/chakming) <sub>&#64;chakming</sub> | **86** | 62 | <sub>Hong Kong</sub> |
 | 532 | [Dolores](https://github.com/Dolores2333) <sub>&#64;Dolores2333</sub> | **86** | 25 | <sub>Hong Kong</sub> |
 | 533 | [Sijin Chen](https://github.com/ch3cook-fdu) <sub>&#64;ch3cook-fdu</sub> | **86** | 5 | <sub>Hong Kong &#124; Shanghai &#124; Beijing</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

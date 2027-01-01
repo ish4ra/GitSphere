@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/auvents-brave"><img src="https://avatars.githubusercontent.com/u/148355601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auvents-brave"><b>Stéphane</b></a><br><sub>&#64;auvents-brave · 1 followers</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">205</td>
-<td align="right">76</td>
+<td align="right"><b>278</b></td>
+<td align="right">195</td>
+<td align="right">78</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -999,7 +999,7 @@
 | 4 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **249** | #8 |
 | 5 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **88** | #14 |
 | 6 | [Trantorian1](https://github.com/Trantorian1) <sub>&#64;Trantorian1</sub> | **82** | #6 |
-| 7 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **76** | #9 |
+| 7 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **78** | #9 |
 | 8 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **48** | #10 |
 | 9 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #7 |
 | 10 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #11 |

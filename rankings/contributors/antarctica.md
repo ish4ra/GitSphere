@@ -431,6 +431,15 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/DoctorM4id"><img src="https://avatars.githubusercontent.com/u/125159516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoctorM4id"><b>DoctorM4id</b></a><br><sub>&#64;DoctorM4id · 0 followers</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">290</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/theA1guy123"><img src="https://avatars.githubusercontent.com/u/300692716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theA1guy123"><b>&#124;&#95;Slash72&#95;&#124;</b></a><br><sub>&#64;theA1guy123 · 6 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">282</td>
@@ -439,7 +448,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/muhmdtamam"><img src="https://avatars.githubusercontent.com/u/174295689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhmdtamam"><b>muhmdtamam</b></a><br><sub>&#64;muhmdtamam · 16 followers</sub></td>
 <td align="right"><b>294</b></td>
 <td align="right">278</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/vysciera"><img src="https://avatars.githubusercontent.com/u/77761679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vysciera"><b>jam</b></a><br><sub>&#64;vysciera · 14 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">270</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69 · 262 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">256</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/kr1sal"><img src="https://avatars.githubusercontent.com/u/68711982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kr1sal"><b>Kr1saL</b></a><br><sub>&#64;kr1sal · 6 followers</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">238</td>
@@ -475,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/jeet-ganguly"><img src="https://avatars.githubusercontent.com/u/140434020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeet-ganguly"><b>Jeet Ganguly</b></a><br><sub>&#64;jeet-ganguly · 40 followers</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">275</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/pr0paganda-panda"><img src="https://avatars.githubusercontent.com/u/77340016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pr0paganda-panda"><b>Propaganda Panda</b></a><br><sub>&#64;pr0paganda-panda · 0 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">278</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/versecafe"><img src="https://avatars.githubusercontent.com/u/147033096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versecafe"><b>versecafe</b></a><br><sub>&#64;versecafe · 60 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">94</td>
@@ -502,22 +511,13 @@
 <td align="right">53</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/echo108471"><img src="https://avatars.githubusercontent.com/u/66149270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo108471"><b>Eugene Cho</b></a><br><sub>&#64;echo108471 · 31 followers</sub></td>
 <td align="right"><b>274</b></td>
 <td align="right">247</td>
 <td align="right">24</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/DoctorM4id"><img src="https://avatars.githubusercontent.com/u/125159516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoctorM4id"><b>DoctorM4id</b></a><br><sub>&#64;DoctorM4id · 0 followers</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">264</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1406,7 +1406,7 @@
 | 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **73** | #8 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **64** | #6 |
 | 6 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #83 |
-| 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **53** | #53 |
+| 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **53** | #54 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **48** | #63 |
 | 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #28 |
 | 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **37** | #1 |

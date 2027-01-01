@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/alas2026"><img src="https://avatars.githubusercontent.com/u/211020726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alas2026"><b>Alagie Bah</b></a><br><sub>&#64;alas2026 · 0 followers</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">110</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/harunaabaldeh"><img src="https://avatars.githubusercontent.com/u/49987952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/harunaabaldeh"><b>Haruna A Baldeh</b></a><br><sub>&#64;harunaabaldeh · 21 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">103</td>
@@ -295,20 +304,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Rohey-Jatta"><img src="https://avatars.githubusercontent.com/u/139296236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rohey-Jatta"><b>Rho</b></a><br><sub>&#64;Rohey-Jatta · 0 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">119</td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/alas2026"><img src="https://avatars.githubusercontent.com/u/211020726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alas2026"><b>Alagie Bah</b></a><br><sub>&#64;alas2026 · 0 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">102</td>
-<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1039,7 +1039,7 @@
 | 7 | [Musa Jawo](https://github.com/Musbi8788) <sub>&#64;Musbi8788</sub> | **32** | #19 |
 | 8 | [Dawda Börje Kujabi](https://github.com/Dawdaborje) <sub>&#64;Dawdaborje</sub> | **30** | #3 |
 | 9 | [Momodou khan](https://github.com/khanmomodou101) <sub>&#64;khanmomodou101</sub> | **28** | #13 |
-| 10 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **25** | #30 |
+| 10 | [Haruna A Baldeh](https://github.com/harunaabaldeh) <sub>&#64;harunaabaldeh</sub> | **25** | #31 |
 
 </details>
 

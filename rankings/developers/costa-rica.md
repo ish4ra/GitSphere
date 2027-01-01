@@ -1200,7 +1200,7 @@
 | 550 | [Treisy Jiménez Vega](https://github.com/Treisy) <sub>&#64;Treisy</sub> | **12** | 65 | <sub>Costa Rica</sub> |
 | 551 | [Randall Castro - https://www.vauxoo.com](https://github.com/randall-vx) <sub>&#64;randall-vx</sub> | **12** | 51 | <sub>Costa Rica</sub> |
 | 552 | [Isaac Rodríguez](https://github.com/rodzy) <sub>&#64;rodzy</sub> | **12** | 51 | <sub>Alajuela, Costa Rica</sub> |
-| 553 | [Alvaro Segura Del Barco](https://github.com/rngkll) <sub>&#64;rngkll</sub> | **12** | 49 | <sub>Costa Rica</sub> |
+| 553 | [Alvaro Segura Del Barco](https://github.com/rngkll) <sub>&#64;rngkll</sub> | **12** | 50 | <sub>Costa Rica</sub> |
 | 554 | [Carlos Treminio](https://github.com/ctreminiom) <sub>&#64;ctreminiom</sub> | **12** | 46 | <sub>Costa Rica</sub> |
 | 555 | [José Navarro](https://github.com/JoseNA12) <sub>&#64;JoseNA12</sub> | **12** | 46 | <sub>Costa Rica</sub> |
 | 556 | [Kevin Zeledón Salazar](https://github.com/kevv87) <sub>&#64;kevv87</sub> | **12** | 45 | <sub>Costa Rica</sub> |

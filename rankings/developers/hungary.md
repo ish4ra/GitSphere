@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/zkochan"><img src="https://avatars.githubusercontent.com/u/1927579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkochan"><b>Zoltan Kochan</b></a><br><sub>&#64;zkochan</sub></td>
-<td align="right"><b>2,287</b></td>
+<td align="right"><b>2,288</b></td>
 <td align="right">298</td>
 <td><sub>Budapest 🇭🇺</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasbacsai"><b>Andras Bacsai</b></a><br><sub>&#64;andrasbacsai</sub></td>
-<td align="right"><b>2,029</b></td>
+<td align="right"><b>2,030</b></td>
 <td align="right">9</td>
 <td><sub>Székesfehérvár, Hungary</sub></td>
 </tr>
@@ -1000,12 +1000,12 @@
 | 358 | [Mikey77](https://github.com/Myk8) <sub>&#64;Myk8</sub> | **46** | 5 | <sub>Hungary Budapest</sub> |
 | 359 | [Viktor Hubert](https://github.com/ZeeCoder) <sub>&#64;ZeeCoder</sub> | **46** | 0 | <sub>Budapest</sub> |
 | 360 | [David Barton](https://github.com/theDavidBarton) <sub>&#64;theDavidBarton</sub> | **45** | 97 | <sub>Hungary</sub> |
-| 361 | [Peter Viszt](https://github.com/passatgt) <sub>&#64;passatgt</sub> | **45** | 64 | <sub>Hungary</sub> |
-| 362 | [LGB](https://github.com/lgblgblgb) <sub>&#64;lgblgblgb</sub> | **45** | 37 | <sub>Hungary</sub> |
-| 363 | [Adam Granicz](https://github.com/granicz) <sub>&#64;granicz</sub> | **45** | 21 | <sub>Budapest, Hungary</sub> |
-| 364 | [Győrvári Gábor](https://github.com/scr34m) <sub>&#64;scr34m</sub> | **44** | 119 | <sub>Vép/Hungary</sub> |
-| 365 | [Hegyi Áron Ferenc](https://github.com/Rettend) <sub>&#64;Rettend</sub> | **44** | 109 | <sub>Hungary</sub> |
-| 366 | [You-Wei (Adam) Chang](https://github.com/adamteddychang) <sub>&#64;adamteddychang</sub> | **44** | 70 | <sub>Hungary</sub> |
+| 361 | [LGB](https://github.com/lgblgblgb) <sub>&#64;lgblgblgb</sub> | **45** | 37 | <sub>Hungary</sub> |
+| 362 | [Adam Granicz](https://github.com/granicz) <sub>&#64;granicz</sub> | **45** | 21 | <sub>Budapest, Hungary</sub> |
+| 363 | [Győrvári Gábor](https://github.com/scr34m) <sub>&#64;scr34m</sub> | **44** | 119 | <sub>Vép/Hungary</sub> |
+| 364 | [Hegyi Áron Ferenc](https://github.com/Rettend) <sub>&#64;Rettend</sub> | **44** | 109 | <sub>Hungary</sub> |
+| 365 | [You-Wei (Adam) Chang](https://github.com/adamteddychang) <sub>&#64;adamteddychang</sub> | **44** | 70 | <sub>Hungary</sub> |
+| 366 | [Peter Viszt](https://github.com/passatgt) <sub>&#64;passatgt</sub> | **44** | 64 | <sub>Hungary</sub> |
 | 367 | [Akos Kiss](https://github.com/akosthekiss) <sub>&#64;akosthekiss</sub> | **44** | 30 | <sub>Szeged, Hungary</sub> |
 | 368 | [Péter Marton](https://github.com/martonp96) <sub>&#64;martonp96</sub> | **44** | 28 | <sub>Hungary</sub> |
 | 369 | [16A9DA](https://github.com/16A9DA) <sub>&#64;16A9DA</sub> | **44** | 25 | <sub>Debrecen,Hungary</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,420 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 8 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

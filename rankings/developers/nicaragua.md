@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz</sub></td>
-<td align="right"><b>2,031</b></td>
+<td align="right"><b>2,029</b></td>
 <td align="right">20</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -753,7 +753,7 @@
 | 119 | [Carlos Duarte](https://github.com/CarlosDuarte17) <sub>&#64;CarlosDuarte17</sub> | **22** | 11 | <sub>Nicaragua</sub> |
 | 120 | [Denis López](https://github.com/denuxs) <sub>&#64;denuxs</sub> | **22** | 2 | <sub>Nicaragua</sub> |
 | 121 | [Cesar Abel](https://github.com/xangcastle) <sub>&#64;xangcastle</sub> | **21** | 181 | <sub>Nicaragua</sub> |
-| 122 | [Carlos Andrés Perez Ubeda](https://github.com/cswni) <sub>&#64;cswni</sub> | **21** | 102 | <sub>Jalapa, Nueva Segovia</sub> |
+| 122 | [Carlos Andrés Perez Ubeda](https://github.com/cswni) <sub>&#64;cswni</sub> | **21** | 103 | <sub>Jalapa, Nueva Segovia</sub> |
 | 123 | [Ezequiel G](https://github.com/ezekielgn) <sub>&#64;ezekielgn</sub> | **21** | 47 | <sub>Managua, Nicaragua</sub> |
 | 124 | [DeyvidA](https://github.com/DeyvidA) <sub>&#64;DeyvidA</sub> | **21** | 23 | <sub>Managua, Nicaragua</sub> |
 | 125 | [Luis](https://github.com/LuiisDev21) <sub>&#64;LuiisDev21</sub> | **21** | 20 | <sub>Managua, Nicaragua</sub> |

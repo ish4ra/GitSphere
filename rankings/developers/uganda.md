@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/uthumany"><img src="https://avatars.githubusercontent.com/u/129793568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthumany"><b>Uthuman Moody</b></a><br><sub>&#64;uthumany</sub></td>
-<td align="right"><b>1,050</b></td>
+<td align="right"><b>1,048</b></td>
 <td align="right">157</td>
 <td><sub>uthuman 7H6P+H8, Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/judeotine"><img src="https://avatars.githubusercontent.com/u/75664161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/judeotine"><b>Judeotine</b></a><br><sub>&#64;judeotine</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>923</b></td>
 <td align="right">68</td>
 <td><sub>Uganda</sub></td>
 </tr>
@@ -839,19 +839,19 @@
 | 205 | [NAMATOVU CHRISTINE](https://github.com/NAMATOVU-CHRISTINE) <sub>&#64;NAMATOVU-CHRISTINE</sub> | **45** | 316 | <sub>Kampala</sub> |
 | 206 | [Muhwezi Deo](https://github.com/MuhweziDeo) <sub>&#64;MuhweziDeo</sub> | **45** | 150 | <sub>Uganda</sub> |
 | 207 | [Phemia Ampaire](https://github.com/ampaire) <sub>&#64;ampaire</sub> | **45** | 93 | <sub>Uganda</sub> |
-| 208 | [ishabarundo](https://github.com/JORO-NIMO) <sub>&#64;JORO-NIMO</sub> | **45** | 79 | <sub>Uganda</sub> |
-| 209 | [Victoria Tumwebaze](https://github.com/Victoria129) <sub>&#64;Victoria129</sub> | **45** | 41 | <sub>Kampala - Uganda</sub> |
-| 210 | [Nanyonjo Irene](https://github.com/mbabaliiryn) <sub>&#64;mbabaliiryn</sub> | **45** | 20 | <sub>Kampala, Uganda</sub> |
-| 211 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **44** | 153 | <sub>Wakiso, uganda</sub> |
-| 212 | [Joel Kugonza](https://github.com/Joel-100) <sub>&#64;Joel-100</sub> | **44** | 75 | <sub>Uganda,Kampala</sub> |
-| 213 | [Balikuddembe Emmanuel](https://github.com/Balikuddembe) <sub>&#64;Balikuddembe</sub> | **44** | 71 | <sub>Uganda-Kampala</sub> |
-| 214 | [Nnyenje Ibrahim](https://github.com/ibra56) <sub>&#64;ibra56</sub> | **44** | 46 | <sub>Uganda</sub> |
-| 215 | [BATYA BOYO](https://github.com/batyaboyo) <sub>&#64;batyaboyo</sub> | **44** | 11 | <sub>Uganda</sub> |
-| 216 | [Noah Tayebwa](https://github.com/Ndacyayisenga-droid) <sub>&#64;Ndacyayisenga-droid</sub> | **43** | 242 | <sub>Uganda</sub> |
-| 217 | [MAKMOT JOHNSON](https://github.com/makmot256) <sub>&#64;makmot256</sub> | **43** | 175 | <sub>Kampala, Uganda</sub> |
-| 218 | [Wafula Allan Isaac](https://github.com/engWafula) <sub>&#64;engWafula</sub> | **43** | 135 | <sub>kampala</sub> |
-| 219 | [Luzinda Douglas](https://github.com/LDouglasOT) <sub>&#64;LDouglasOT</sub> | **43** | 84 | <sub>Kampala - Uganda</sub> |
-| 220 | [Jean Jacques Buhendwa](https://github.com/jeanbuhendwa) <sub>&#64;jeanbuhendwa</sub> | **43** | 79 | <sub>Kampala Uganda</sub> |
+| 208 | [Victoria Tumwebaze](https://github.com/Victoria129) <sub>&#64;Victoria129</sub> | **45** | 41 | <sub>Kampala - Uganda</sub> |
+| 209 | [Nanyonjo Irene](https://github.com/mbabaliiryn) <sub>&#64;mbabaliiryn</sub> | **45** | 20 | <sub>Kampala, Uganda</sub> |
+| 210 | [Herman Muhereza](https://github.com/mherman22) <sub>&#64;mherman22</sub> | **44** | 153 | <sub>Wakiso, uganda</sub> |
+| 211 | [Joel Kugonza](https://github.com/Joel-100) <sub>&#64;Joel-100</sub> | **44** | 75 | <sub>Uganda,Kampala</sub> |
+| 212 | [Balikuddembe Emmanuel](https://github.com/Balikuddembe) <sub>&#64;Balikuddembe</sub> | **44** | 71 | <sub>Uganda-Kampala</sub> |
+| 213 | [Nnyenje Ibrahim](https://github.com/ibra56) <sub>&#64;ibra56</sub> | **44** | 46 | <sub>Uganda</sub> |
+| 214 | [BATYA BOYO](https://github.com/batyaboyo) <sub>&#64;batyaboyo</sub> | **44** | 11 | <sub>Uganda</sub> |
+| 215 | [Noah Tayebwa](https://github.com/Ndacyayisenga-droid) <sub>&#64;Ndacyayisenga-droid</sub> | **43** | 242 | <sub>Uganda</sub> |
+| 216 | [MAKMOT JOHNSON](https://github.com/makmot256) <sub>&#64;makmot256</sub> | **43** | 175 | <sub>Kampala, Uganda</sub> |
+| 217 | [Wafula Allan Isaac](https://github.com/engWafula) <sub>&#64;engWafula</sub> | **43** | 135 | <sub>kampala</sub> |
+| 218 | [Luzinda Douglas](https://github.com/LDouglasOT) <sub>&#64;LDouglasOT</sub> | **43** | 84 | <sub>Kampala - Uganda</sub> |
+| 219 | [Jean Jacques Buhendwa](https://github.com/jeanbuhendwa) <sub>&#64;jeanbuhendwa</sub> | **43** | 79 | <sub>Kampala Uganda</sub> |
+| 220 | [ishabarundo](https://github.com/JORO-NIMO) <sub>&#64;JORO-NIMO</sub> | **43** | 79 | <sub>Uganda</sub> |
 | 221 | [Joseph M. Matembu](https://github.com/jmatembu) <sub>&#64;jmatembu</sub> | **43** | 27 | <sub>Kampala - Uganda</sub> |
 | 222 | [Dev-Inno](https://github.com/innocentodaga) <sub>&#64;innocentodaga</sub> | **43** | 19 | <sub>Uganda</sub> |
 | 223 | [Felix Masai](https://github.com/0xMasai) <sub>&#64;0xMasai</sub> | **43** | 3 | <sub>Uganda</sub> |
@@ -1674,7 +1674,7 @@
 | Entebbe | 8 | ▏ | #162 <a href="https://github.com/francis951">&#64;francis951</a> |
 | Uganda kampala | 7 | ▏ | #100 <a href="https://github.com/Kyomuhe">&#64;Kyomuhe</a> |
 | Kampala -Uganda | 3 | ▏ | #12 <a href="https://github.com/MUKE-coder">&#64;MUKE-coder</a> |
-| Uganda-Kampala | 3 | ▏ | #213 <a href="https://github.com/Balikuddembe">&#64;Balikuddembe</a> |
+| Uganda-Kampala | 3 | ▏ | #212 <a href="https://github.com/Balikuddembe">&#64;Balikuddembe</a> |
 | Kampala- Uganda | 3 | ▏ | #330 <a href="https://github.com/Daniel-Kigozi">&#64;Daniel-Kigozi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

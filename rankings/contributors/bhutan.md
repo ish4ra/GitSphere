@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 797</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 323</sub> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 797</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 324</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>323</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>324</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–323
+### Ranks 101–324
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–323</b></summary>
+<summary><b>Ranks 251–324</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1141,30 +1141,31 @@
 | 297 | [Deki Lhadon](https://github.com/dekilhaden2003-tech) <sub>&#64;dekilhaden2003-tech</sub> | **1** | 0 | 0 | 0 | 0 |
 | 298 | [Krishna Acharya](https://github.com/FiomaOrg) <sub>&#64;FiomaOrg</sub> | **1** | 0 | 0 | 0 | 0 |
 | 299 | [Sonam Wangchuk](https://github.com/Gaybo77jr) <sub>&#64;Gaybo77jr</sub> | **1** | 0 | 0 | 0 | 0 |
-| 300 | [Karma Drukpa](https://github.com/Kardruk) <sub>&#64;Kardruk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 301 | [Kinley wangdi](https://github.com/kinleywang123) <sub>&#64;kinleywang123</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Kinzang Namgay](https://github.com/kinxang2020-netizen) <sub>&#64;kinxang2020-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 303 | [Krishna K Acharya](https://github.com/KRiS-Na1) <sub>&#64;KRiS-Na1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [Krishna Kumar Karki](https://github.com/krishnabtkarki69-ops) <sub>&#64;krishnabtkarki69-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [Kuzu Eats](https://github.com/KuzuEats) <sub>&#64;KuzuEats</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Lhatsho Melam](https://github.com/lhatshokss) <sub>&#64;lhatshokss</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [Jigme lepcha](https://github.com/ljigem) <sub>&#64;ljigem</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [NeedrupTCOSMEOW](https://github.com/needruk007-beep) <sub>&#64;needruk007-beep</sub> | **1** | 0 | 0 | 0 | 0 |
-| 309 | [Norbu Samdrup](https://github.com/ntsamdrup) <sub>&#64;ntsamdrup</sub> | **1** | 0 | 0 | 0 | 0 |
-| 310 | [Parjeet Mongar](https://github.com/parjeet-mongar) <sub>&#64;parjeet-mongar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 311 | [Surekha Subba](https://github.com/R4DAR03) <sub>&#64;R4DAR03</sub> | **1** | 0 | 0 | 0 | 0 |
-| 312 | [retr0n1te](https://github.com/retr0n1te) <sub>&#64;retr0n1te</sub> | **1** | 0 | 0 | 0 | 0 |
-| 313 | [Rushad Razib](https://github.com/rushad-abit) <sub>&#64;rushad-abit</sub> | **1** | 0 | 0 | 0 | 0 |
-| 314 | [Singye Dorji](https://github.com/Singye-D0rji) <sub>&#64;Singye-D0rji</sub> | **1** | 0 | 0 | 0 | 0 |
-| 315 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
-| 316 | [Sonam Phuntsho](https://github.com/sphuntsho088-glitch) <sub>&#64;sphuntsho088-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 317 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
-| 318 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
-| 319 | [Tandin wangchuk](https://github.com/tandinwangs77-BIG) <sub>&#64;tandinwangs77-BIG</sub> | **1** | 0 | 0 | 0 | 0 |
-| 320 | [TLF Bhutan](https://github.com/tlfbhutan1-arch) <sub>&#64;tlfbhutan1-arch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 321 | [Dechen Tshomo](https://github.com/tshocst) <sub>&#64;tshocst</sub> | **1** | 0 | 0 | 0 | 0 |
-| 322 | [udit](https://github.com/uditbaraily-cmyk) <sub>&#64;uditbaraily-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 323 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
+| 300 | [JWT](https://github.com/JWTwangyel) <sub>&#64;JWTwangyel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 301 | [Karma Drukpa](https://github.com/Kardruk) <sub>&#64;Kardruk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 302 | [Kinley wangdi](https://github.com/kinleywang123) <sub>&#64;kinleywang123</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Kinzang Namgay](https://github.com/kinxang2020-netizen) <sub>&#64;kinxang2020-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 304 | [Krishna K Acharya](https://github.com/KRiS-Na1) <sub>&#64;KRiS-Na1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [Krishna Kumar Karki](https://github.com/krishnabtkarki69-ops) <sub>&#64;krishnabtkarki69-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [Kuzu Eats](https://github.com/KuzuEats) <sub>&#64;KuzuEats</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Lhatsho Melam](https://github.com/lhatshokss) <sub>&#64;lhatshokss</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [Jigme lepcha](https://github.com/ljigem) <sub>&#64;ljigem</sub> | **1** | 0 | 0 | 0 | 0 |
+| 309 | [NeedrupTCOSMEOW](https://github.com/needruk007-beep) <sub>&#64;needruk007-beep</sub> | **1** | 0 | 0 | 0 | 0 |
+| 310 | [Norbu Samdrup](https://github.com/ntsamdrup) <sub>&#64;ntsamdrup</sub> | **1** | 0 | 0 | 0 | 0 |
+| 311 | [Parjeet Mongar](https://github.com/parjeet-mongar) <sub>&#64;parjeet-mongar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 312 | [Surekha Subba](https://github.com/R4DAR03) <sub>&#64;R4DAR03</sub> | **1** | 0 | 0 | 0 | 0 |
+| 313 | [retr0n1te](https://github.com/retr0n1te) <sub>&#64;retr0n1te</sub> | **1** | 0 | 0 | 0 | 0 |
+| 314 | [Rushad Razib](https://github.com/rushad-abit) <sub>&#64;rushad-abit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 315 | [Singye Dorji](https://github.com/Singye-D0rji) <sub>&#64;Singye-D0rji</sub> | **1** | 0 | 0 | 0 | 0 |
+| 316 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
+| 317 | [Sonam Phuntsho](https://github.com/sphuntsho088-glitch) <sub>&#64;sphuntsho088-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 318 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
+| 319 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
+| 320 | [Tandin wangchuk](https://github.com/tandinwangs77-BIG) <sub>&#64;tandinwangs77-BIG</sub> | **1** | 0 | 0 | 0 | 0 |
+| 321 | [TLF Bhutan](https://github.com/tlfbhutan1-arch) <sub>&#64;tlfbhutan1-arch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 322 | [Dechen Tshomo](https://github.com/tshocst) <sub>&#64;tshocst</sub> | **1** | 0 | 0 | 0 | 0 |
+| 323 | [udit](https://github.com/uditbaraily-cmyk) <sub>&#64;uditbaraily-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 324 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1227,8 +1228,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 796 of 797 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 797 of 797 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

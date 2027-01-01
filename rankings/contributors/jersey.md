@@ -108,10 +108,10 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/adecler"><img src="https://avatars.githubusercontent.com/u/16853390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adecler"><b>Arnaud Declercq</b></a><br><sub>&#64;adecler · 24 followers</sub></td>
-<td align="right"><b>660</b></td>
-<td align="right">328</td>
+<td align="right"><b>664</b></td>
+<td align="right">330</td>
 <td align="right">79</td>
-<td align="right">187</td>
+<td align="right">189</td>
 <td align="right">66</td>
 </tr>
 <tr>
@@ -1098,7 +1098,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **187** | #10 |
+| 🥇 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **189** | #10 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **96** | #3 |
 | 🥉 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **68** | #19 |
 | 4 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **39** | #2 |

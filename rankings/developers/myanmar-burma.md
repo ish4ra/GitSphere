@@ -40,13 +40,13 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
 <td align="right"><b>1,091</b></td>
-<td align="right">478</td>
+<td align="right">479</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/ScorpioFento"><img src="https://avatars.githubusercontent.com/u/200630441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScorpioFento"><b>Pyae Sone Tun</b></a><br><sub>&#64;ScorpioFento</sub></td>
-<td align="right"><b>882</b></td>
+<td align="right"><b>881</b></td>
 <td align="right">5</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -774,7 +774,7 @@
 | 140 | [Ye Naing Tun](https://github.com/yenaingtun-dev) <sub>&#64;yenaingtun-dev</sub> | **45** | 74 | <sub>Yangon</sub> |
 | 141 | [Mr.BL43K](https://github.com/RizeKishimaro) <sub>&#64;RizeKishimaro</sub> | **45** | 54 | <sub>Myanmar</sub> |
 | 142 | [Kyi Win Htin](https://github.com/kyiwinhtin) <sub>&#64;kyiwinhtin</sub> | **45** | 48 | <sub>Yangon , Myanmar</sub> |
-| 143 | [Min Than Htike](https://github.com/MINTHANHTIKE25) <sub>&#64;MINTHANHTIKE25</sub> | **45** | 31 | <sub>Mynanmar,yangon</sub> |
+| 143 | [Min Than Htike](https://github.com/MINTHANHTIKE25) <sub>&#64;MINTHANHTIKE25</sub> | **45** | 32 | <sub>Mynanmar,yangon</sub> |
 | 144 | [Htet Wai Yan](https://github.com/gyiptgyipt) <sub>&#64;gyiptgyipt</sub> | **44** | 143 | <sub>Myanmar</sub> |
 | 145 | [Phone Khaing Hein](https://github.com/Phone-Khaing-Hein) <sub>&#64;Phone-Khaing-Hein</sub> | **44** | 70 | <sub>Yangon, Myanmar</sub> |
 | 146 | [May Zwei](https://github.com/githubzwei) <sub>&#64;githubzwei</sub> | **44** | 13 | <sub>Yangon, Myanmar</sub> |
@@ -1208,8 +1208,8 @@
 | 558 | [Thet Win Htwe](https://github.com/thetwinhtwe) <sub>&#64;thetwinhtwe</sub> | **13** | 53 | <sub>Yangon</sub> |
 | 559 | [Htet Lin Ko](https://github.com/HtetLin27) <sub>&#64;HtetLin27</sub> | **13** | 51 | <sub>Yangon</sub> |
 | 560 | [Kyaw Zin Lin](https://github.com/KyawZinLin3) <sub>&#64;KyawZinLin3</sub> | **13** | 45 | <sub>Yangon,Myanmar</sub> |
-| 561 | [Nyein Chan Soe](https://github.com/Nye1nChanSoe) <sub>&#64;Nye1nChanSoe</sub> | **13** | 43 | <sub>Yangon, Myanmar</sub> |
-| 562 | [Wunna Kyaw](https://github.com/HeronKyaw) <sub>&#64;HeronKyaw</sub> | **13** | 42 | <sub>Myanmar</sub> |
+| 561 | [Wunna Kyaw](https://github.com/HeronKyaw) <sub>&#64;HeronKyaw</sub> | **13** | 43 | <sub>Myanmar</sub> |
+| 562 | [Nyein Chan Soe](https://github.com/Nye1nChanSoe) <sub>&#64;Nye1nChanSoe</sub> | **13** | 43 | <sub>Yangon, Myanmar</sub> |
 | 563 | [Ye Myint Oo](https://github.com/YeMyintOo) <sub>&#64;YeMyintOo</sub> | **13** | 36 | <sub>Mandalay</sub> |
 | 564 | [Berry](https://github.com/thinhtethtetzaw) <sub>&#64;thinhtethtetzaw</sub> | **13** | 35 | <sub>Yangon, Myanmar</sub> |
 | 565 | [Phyo Aung Naing Tun](https://github.com/Phyo-Aung-Naing-Tun) <sub>&#64;Phyo-Aung-Naing-Tun</sub> | **13** | 34 | <sub>Yangon</sub> |
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,297 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 121 of 161 in round 1.
+- **Location discovery:** term 124 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

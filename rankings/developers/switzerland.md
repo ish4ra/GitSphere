@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/nyancrimew"><img src="https://avatars.githubusercontent.com/u/13785669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyancrimew"><b>maia arson crimew</b></a><br><sub>&#64;nyancrimew</sub></td>
-<td align="right"><b>1,871</b></td>
+<td align="right"><b>1,872</b></td>
 <td align="right">103</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/stapelberg"><img src="https://avatars.githubusercontent.com/u/55506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stapelberg"><b>Michael Stapelberg</b></a><br><sub>&#64;stapelberg</sub></td>
-<td align="right"><b>1,736</b></td>
+<td align="right"><b>1,737</b></td>
 <td align="right">275</td>
 <td><sub>Zürich, Switzerland</sub></td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/pschatzmann"><img src="https://avatars.githubusercontent.com/u/2078916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pschatzmann"><b>Phil Schatzmann</b></a><br><sub>&#64;pschatzmann</sub></td>
 <td align="right"><b>970</b></td>
-<td align="right">224</td>
+<td align="right">226</td>
 <td><sub>Valais, Switzerland</sub></td>
 </tr>
 <tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><a href="https://github.com/mikehearn"><img src="https://avatars.githubusercontent.com/u/971089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikehearn"><b>Mike Hearn</b></a><br><sub>&#64;mikehearn</sub></td>
 <td align="right"><b>905</b></td>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><sub>Switzerland</sub></td>
 </tr>
 <tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/targos"><img src="https://avatars.githubusercontent.com/u/2352663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/targos"><b>Michaël Zasso</b></a><br><sub>&#64;targos</sub></td>
-<td align="right"><b>890</b></td>
+<td align="right"><b>889</b></td>
 <td align="right">227</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

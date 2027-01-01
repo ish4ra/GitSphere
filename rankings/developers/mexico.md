@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/deromafilossali"><img src="https://avatars.githubusercontent.com/u/87487520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deromafilossali"><b>Rodrigo</b></a><br><sub>&#64;deromafilossali</sub></td>
-<td align="right"><b>2,274</b></td>
+<td align="right"><b>2,272</b></td>
 <td align="right">2</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sergiornelas"><img src="https://avatars.githubusercontent.com/u/42797252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiornelas"><b>Sergio Ornelas</b></a><br><sub>&#64;sergiornelas</sub></td>
-<td align="right"><b>1,456</b></td>
+<td align="right"><b>1,451</b></td>
 <td align="right">26</td>
 <td><sub>Guadalajara, Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/doguedogue"><img src="https://avatars.githubusercontent.com/u/23409026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doguedogue"><b>Rafael Vilches</b></a><br><sub>&#64;doguedogue</sub></td>
-<td align="right"><b>1,378</b></td>
+<td align="right"><b>1,376</b></td>
 <td align="right">84</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/condabeta"><img src="https://avatars.githubusercontent.com/u/61369488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/condabeta"><b>condabeta</b></a><br><sub>&#64;condabeta</sub></td>
-<td align="right"><b>884</b></td>
+<td align="right"><b>886</b></td>
 <td align="right">26</td>
 <td><sub>Mexico city</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

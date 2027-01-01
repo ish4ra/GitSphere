@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/eggchann"><img src="https://avatars.githubusercontent.com/u/228252054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eggchann"><b>eggchann</b></a><br><sub>&#64;eggchann</sub></td>
-<td align="right"><b>801</b></td>
+<td align="right"><b>799</b></td>
 <td align="right">0</td>
 <td><sub>docks / party island / pmoon area</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/sveinbjornt"><img src="https://avatars.githubusercontent.com/u/654045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sveinbjornt"><b>Sveinbjorn Thordarson</b></a><br><sub>&#64;sveinbjornt</sub></td>
-<td align="right"><b>611</b></td>
+<td align="right"><b>612</b></td>
 <td align="right">42</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -821,11 +821,11 @@
 | 187 | [noahwilliamsson](https://github.com/noahwilliamsson) <sub>&#64;noahwilliamsson</sub> | **56** | 44 | <sub>Reykjavík, Iceland</sub> |
 | 188 | [Stefan Kjartansson](https://github.com/StefanKjartansson) <sub>&#64;StefanKjartansson</sub> | **55** | 88 | <sub>Reykjavík, Iceland</sub> |
 | 189 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 44 | <sub>Reykjavik, Iceland</sub> |
-| 190 | [Kiwi](https://github.com/kiwi515) <sub>&#64;kiwi515</sub> | **55** | 24 | <sub>Wuhu Island</sub> |
-| 191 | [Stephkitti](https://github.com/Stephkitti) <sub>&#64;Stephkitti</sub> | **55** | 1 | <sub>˖ usually just sitting around b…</sub> |
-| 192 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **54** | 38 | <sub>Reykjavík, Iceland</sub> |
-| 193 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **54** | 35 | <sub>Iceland</sub> |
-| 194 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **54** | 34 | <sub>Remote Island</sub> |
+| 190 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **55** | 34 | <sub>Remote Island</sub> |
+| 191 | [Kiwi](https://github.com/kiwi515) <sub>&#64;kiwi515</sub> | **55** | 24 | <sub>Wuhu Island</sub> |
+| 192 | [Stephkitti](https://github.com/Stephkitti) <sub>&#64;Stephkitti</sub> | **55** | 1 | <sub>˖ usually just sitting around b…</sub> |
+| 193 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **54** | 38 | <sub>Reykjavík, Iceland</sub> |
+| 194 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **54** | 35 | <sub>Iceland</sub> |
 | 195 | [William Grosset](https://github.com/williamgrosset) <sub>&#64;williamgrosset</sub> | **54** | 30 | <sub>Vancouver Island</sub> |
 | 196 | [Pac.](https://github.com/pacman2108) <sub>&#64;pacman2108</sub> | **52** | 180 | <sub>Reykjavik</sub> |
 | 197 | [Yara Polana](https://github.com/yarapolana) <sub>&#64;yarapolana</sub> | **52** | 47 | <sub>Iceland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,261 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1022,10 +1022,10 @@
 | 186 | [Stéphane Konan](https://github.com/stephanekonan) <sub>&#64;stephanekonan</sub> | **148** | 120 | 21 | 0 | 0 |
 | 187 | [Zakaria Dev](https://github.com/ZakariaDev000) <sub>&#64;ZakariaDev000</sub> | **148** | 91 | 0 | 0 | 0 |
 | 188 | [KARAMOKO Deto Léandre](https://github.com/LendroDuCode) <sub>&#64;LendroDuCode</sub> | **146** | 146 | 0 | 0 | 0 |
-| 189 | [Elsa Zougouri](https://github.com/Elsa224) <sub>&#64;Elsa224</sub> | **145** | 6 | 130 | 0 | 0 |
-| 190 | [GNAGNAN Jean Chrysostome](https://github.com/Chrysostomedev) <sub>&#64;Chrysostomedev</sub> | **144** | 112 | 4 | 1 | 0 |
-| 191 | [TRE BI Armand Davy](https://github.com/trebi7) <sub>&#64;trebi7</sub> | **142** | 127 | 0 | 0 | 0 |
-| 192 | [Warner Zeez](https://github.com/azeeznoumaneamao4446-maker) <sub>&#64;azeeznoumaneamao4446-maker</sub> | **141** | 99 | 32 | 0 | 0 |
+| 189 | [Warner Zeez](https://github.com/azeeznoumaneamao4446-maker) <sub>&#64;azeeznoumaneamao4446-maker</sub> | **146** | 102 | 33 | 0 | 0 |
+| 190 | [Elsa Zougouri](https://github.com/Elsa224) <sub>&#64;Elsa224</sub> | **145** | 6 | 130 | 0 | 0 |
+| 191 | [GNAGNAN Jean Chrysostome](https://github.com/Chrysostomedev) <sub>&#64;Chrysostomedev</sub> | **144** | 112 | 4 | 1 | 0 |
+| 192 | [TRE BI Armand Davy](https://github.com/trebi7) <sub>&#64;trebi7</sub> | **142** | 127 | 0 | 0 | 0 |
 | 193 | [Ange Kevin Amlaman](https://github.com/charveey) <sub>&#64;charveey</sub> | **140** | 108 | 22 | 0 | 2 |
 | 194 | [Bret Walda](https://github.com/Ja-Code-del) <sub>&#64;Ja-Code-del</sub> | **139** | 134 | 1 | 0 | 0 |
 | 195 | [Norgil OUSSOU](https://github.com/5yn0r) <sub>&#64;5yn0r</sub> | **139** | 124 | 4 | 0 | 0 |
@@ -1041,7 +1041,7 @@
 | 205 | [Alexandre Alley KOUASSI](https://github.com/seinbugroup-alt) <sub>&#64;seinbugroup-alt</sub> | **128** | 123 | 0 | 0 | 0 |
 | 206 | [HAMEDE YAGO](https://github.com/hamyago) <sub>&#64;hamyago</sub> | **128** | 120 | 1 | 0 | 0 |
 | 207 | [Abraham KONE](https://github.com/endeavor225) <sub>&#64;endeavor225</sub> | **127** | 124 | 0 | 0 | 0 |
-| 208 | [Timmy Kouadio-Bhegnin](https://github.com/abjshawty) <sub>&#64;abjshawty</sub> | **127** | 111 | 9 | 0 | 1 |
+| 208 | [Timmy Kouadio-Bhegnin](https://github.com/abjshawty) <sub>&#64;abjshawty</sub> | **126** | 110 | 9 | 0 | 1 |
 | 209 | [Mohamed Doumbia](https://github.com/momostifler96) <sub>&#64;momostifler96</sub> | **126** | 105 | 0 | 0 | 5 |
 | 210 | [Idrys](https://github.com/Idrysdev) <sub>&#64;Idrysdev</sub> | **125** | 123 | 1 | 0 | 0 |
 | 211 | [Yacouba OUATTARA](https://github.com/OUATTyac) <sub>&#64;OUATTyac</sub> | **124** | 122 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,529 of 1,686 discovered developers (157 awaiting measurement).
+- **Measured:** 1,531 of 1,686 discovered developers (155 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

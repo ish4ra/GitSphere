@@ -323,6 +323,15 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/aldadj"><img src="https://avatars.githubusercontent.com/u/160789371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldadj"><b>Aldadj Tech</b></a><br><sub>&#64;aldadj · 1 followers</sub></td>
+<td align="right"><b>391</b></td>
+<td align="right">380</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/rxzkie"><img src="https://avatars.githubusercontent.com/u/54205705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rxzkie"><b>rxzkie</b></a><br><sub>&#64;rxzkie · 25 followers</sub></td>
 <td align="right"><b>371</b></td>
 <td align="right">362</td>
@@ -331,20 +340,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Warma226"><img src="https://avatars.githubusercontent.com/u/215240452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Warma226"><b>Warma226</b></a><br><sub>&#64;Warma226 · 1 followers</sub></td>
 <td align="right"><b>362</b></td>
 <td align="right">217</td>
 <td align="right">134</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/aldadj"><img src="https://avatars.githubusercontent.com/u/160789371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldadj"><b>Aldadj Tech</b></a><br><sub>&#64;aldadj · 1 followers</sub></td>
-<td align="right"><b>349</b></td>
-<td align="right">338</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -369,9 +369,9 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NockiDevTech"><b>Lankoande Enock</b></a><br><sub>&#64;NockiDevTech · 54 followers</sub></td>
-<td align="right"><b>314</b></td>
-<td align="right">266</td>
-<td align="right">23</td>
+<td align="right"><b>319</b></td>
+<td align="right">268</td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1466,7 +1466,7 @@
 | 7 | [Idogo Emmanuel Azhoulougou](https://github.com/Emma226bf) <sub>&#64;Emma226bf</sub> | **144** | #28 |
 | 8 | [ISSA HAMADOU DICKO](https://github.com/issadicko) <sub>&#64;issadicko</sub> | **141** | #37 |
 | 9 | [PARE Mibienpan Joseph](https://github.com/mibienpanjoe) <sub>&#64;mibienpanjoe</sub> | **134** | #7 |
-| 10 | [Warma226](https://github.com/Warma226) <sub>&#64;Warma226</sub> | **134** | #35 |
+| 10 | [Warma226](https://github.com/Warma226) <sub>&#64;Warma226</sub> | **134** | #36 |
 
 </details>
 

@@ -6,9 +6,9 @@
 "terms": {"count":200,"fingerprint":"200:d0b4a2b7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Russia","kind":"users","queue":[{"metric":[2,2],"created":["2022-02-09T12:51:44Z","2023-04-22T15:56:02Z"],"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[2,2],"created":["2017-04-28T00:34:29Z","2022-02-09T12:51:43Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:28Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:57.218Z","stats":{"splits":61,"leaves":58,"pages":504}},
+"active": {"term":"Russia","kind":"users","queue":[{"metric":[2,2],"created":["2020-11-29T09:47:26Z","2022-02-09T12:51:43Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[2,2],"created":["2019-09-19T06:43:07Z","2020-11-29T09:47:25Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2017-04-28T00:34:29Z","2019-09-19T06:43:06Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:28Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:08:57.218Z","stats":{"splits":63,"leaves":59,"pages":508}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":565,"pages":504,"accounts":23243},
+"stats": {"requests":571,"pages":508,"accounts":23402},
 "updatedAt": "2026-11-24T01:08:57.218Z"
 }

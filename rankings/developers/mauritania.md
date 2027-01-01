@@ -437,45 +437,45 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/medballa7"><img src="https://avatars.githubusercontent.com/u/106741754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medballa7"><b>Med Balla</b></a><br><sub>&#64;medballa7</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">2</td>
-<td><sub>Nouakchott, Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><a href="https://github.com/MoustaphaCheikhJidou"><img src="https://avatars.githubusercontent.com/u/115373052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoustaphaCheikhJidou"><b>EL Moustapha Cheikh Jiddou</b></a><br><sub>&#64;MoustaphaCheikhJidou</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">40</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameden19961"><b>abdy mohameden</b></a><br><sub>&#64;mohameden19961</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">20</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/sidiya-dev"><img src="https://avatars.githubusercontent.com/u/228447209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidiya-dev"><b>Sidiya</b></a><br><sub>&#64;sidiya-dev</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">13</td>
 <td><sub>mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Saleck07"><img src="https://avatars.githubusercontent.com/u/185401166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saleck07"><b>Saleck Med Vadel Ameine</b></a><br><sub>&#64;Saleck07</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td><sub>Nouakchott-Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/medsalem-code"><img src="https://avatars.githubusercontent.com/u/262008441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsalem-code"><b>Med salem</b></a><br><sub>&#64;medsalem-code</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/medballa7"><img src="https://avatars.githubusercontent.com/u/106741754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medballa7"><b>Med Balla</b></a><br><sub>&#64;medballa7</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">2</td>
+<td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

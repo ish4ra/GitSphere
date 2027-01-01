@@ -493,234 +493,234 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/judyc09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judyc09/unity-plus-2023"><b>judyc09/unity-plus-2023</b></a><br><sub>Unity Plus 2023; real-time 3D development platform for Windows desktop; scene editor, physics simulation and multiplatf…</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/SkillPrompts"><b>Ademking/SkillPrompts</b></a><br><sub>A browser extension to create, organize, and reuse customizable AI prompts across multiple AI chat platforms for faster…</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/use-nemo"><b>Ademking/use-nemo</b></a><br><sub>Custom React directives</sub></td>
 <td align="right"><b>169</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Cyb0r9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyb0r9/quasar"><b>Cyb0r9/quasar</b></a><br><sub>Quasar : An Information Gathering Framework For Lazy Penetration Testers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">48</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/MohamedRejeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamedRejeb/Card-Game-Animation"><b>MohamedRejeb/Card-Game-Animation</b></a><br><sub>Sample card game app made using Jetpack Compose. Contains some complex animations.</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">12</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/postagga"><b>turbopape/postagga</b></a><br><sub>A Library to parse natural language in pure Clojure and ClojureScript</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">15</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/state-municipality-tunisia"><b>mn-youssef/state-municipality-tunisia</b></a></td>
 <td align="right"><b>162</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/thevpc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thevpc/nuts"><b>thevpc/nuts</b></a><br><sub>Nuts Java Package Manager</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">25</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">52</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/medyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyas/flutter_qiblah"><b>medyas/flutter&#95;qiblah</b></a><br><sub>Flutter Qiblah is a plugin that allows you to display Qiblah direction in you app with support for both Android and iOS.</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">107</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/how"><b>Ademking/how</b></a><br><sub>Terminal assistant generating accurate shell commands</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">35</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/abdennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdennour/certified-kubernetes-security-specialist"><b>abdennour/certified-kubernetes-security-specialist</b></a><br><sub>References for CKS Exam Objectives - Certified Kubernetes Security Specialist</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/flutter_overlay_window"><b>X-SLAYER/flutter&#95;overlay&#95;window</b></a><br><sub>Flutter plugin for displaying flutter app over other apps on the screen</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">200</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/scheje"><b>turbopape/scheje</b></a><br><sub>A little scheme implementation on top of Clojure</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">11</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/tn-municipality-api"><b>mn-youssef/tn-municipality-api</b></a></td>
 <td align="right"><b>147</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/mal1k-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mal1k-me/bunny-cdn-drm-video-dl"><b>mal1k-me/bunny-cdn-drm-video-dl</b></a> <sub>archived</sub><br><sub>A Python tool to download Bunny CDN&#39;s &quot;DRM&quot; videos using yt-dlp</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/blaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blaiti/Wallety"><b>blaiti/Wallety</b></a><br><sub>Wallety is a budget tracker for personal finance and budget planning.</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/mohamedHassanKa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedHassanKa/ProductAppCourse"><b>mohamedHassanKa/ProductAppCourse</b></a><br><sub>Flutter — Firebase FireStore CRUD Operations Using Provider</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">39</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/svelte-dashboards"><b>salvia-kit/svelte-dashboards</b></a><br><sub>Salvia-kit Svelte dashboards templates</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">21</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/api-design"><b>JawherKl/api-design</b></a><br><sub>Welcome to the API Design Study Repository! This project is a hands-on exploration of API-design, covering REST API, Gr…</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/koukicons_flutter"><b>Ademking/koukicons&#95;flutter</b></a><br><sub>🍪 Colorful Icons for your Flutter App</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">27</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/next-dashboards"><b>salvia-kit/next-dashboards</b></a><br><sub>Salvia-kit Next.js dashboards templates</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/MakerLabTunisia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakerLabTunisia/CARVER_X5"><b>MakerLabTunisia/CARVER&#95;X5</b></a><br><sub>CARVER X5 is an OpenSourceHarware 5 Axis CNC Carving Machine - by MakerLabTunisia</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/FirasLatrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FirasLatrech/reqlog"><b>FirasLatrech/reqlog</b></a></td>
 <td align="right"><b>137</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/svdwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svdwi/OSWE-Labs-Poc"><b>svdwi/OSWE-Labs-Poc</b></a><br><sub>Dockerized labs For Web Expert (OSWE) certification. Preparation for coming AWAE Training ...</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Goodnight77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goodnight77/Just-RAG"><b>Goodnight77/Just-RAG</b></a><br><sub>A collection of some RAG tutorials where i share what i learned in my own way.</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/nodejs-microservices"><b>JawherKl/nodejs-microservices</b></a><br><sub>Scalable and modular microservices system ready for production built with Node.js, PostgreSQL, MongoDB, RabbitMQ and Do…</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/melissaplus01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melissaplus01/amd-adrenalin-24-12"><b>melissaplus01/amd-adrenalin-24-12</b></a><br><sub>AMD Adrenalin 24.12; GPU driver and control suite for native Windows; game profiles, per-app tuning and performance met…</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as…</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">357</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/ai-models-integration"><b>JawherKl/ai-models-integration</b></a><br><sub>Node.js backend that unifies multiple AI models into one API featuring rate limiting, caching, input validation, stream…</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/milestones"><b>turbopape/milestones</b></a><br><sub>The Automagic Project Planner</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">21</td>
-<td>Clojure</td>
 </tr>
 </tbody>
 </table>
@@ -735,7 +735,7 @@
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
 | TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
 | JavaScript | 11 | ██████▎ | 2.8k | #30 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
-| Rust | 8 | ████▋ | 7.4k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
+| Rust | 9 | █████▏ | 7.6k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Shell | 8 | ████▋ | 6.6k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
 | Kotlin | 6 | ███▍ | 5.8k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Java | 6 | ███▍ | 2.8k | #14 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
@@ -743,9 +743,9 @@
 | Dart | 6 | ███▍ | 1.3k | #27 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | No language detected | 4 | ██▎ | 1.2k | #15 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #47 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
-| Clojure | 3 | █▊ | 429 | #72 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | HTML | 2 | █▏ | 868 | #18 <a href="https://github.com/hamedbaatour/minimus">hamedbaatour/minimus</a> |
 | Svelte | 2 | █▏ | 378 | #52 <a href="https://github.com/RiadhAdrani/slick-portfolio-svelte">RiadhAdrani/slick-portfolio-svelte</a> |
+| Clojure | 2 | █▏ | 310 | #73 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
 | C# | 1 | ▋ | 5.7k | #1 <a href="https://github.com/rayenghanmi/RyTuneX">rayenghanmi/RyTuneX</a> |
 | Go | 1 | ▋ | 4.0k | #2 <a href="https://github.com/Adembc/lazyssh">Adembc/lazyssh</a> |
 | ASL | 1 | ▋ | 1.0k | #11 <a href="https://github.com/Zephkek/Asus-ROG-Aml-Deep-Dive">Zephkek/Asus-ROG-Aml-Deep-Dive</a> |
@@ -753,8 +753,8 @@
 | CSS | 1 | ▋ | 350 | #41 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
 | C++ | 1 | ▋ | 319 | #42 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #65 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
-| Dockerfile | 1 | ▋ | 156 | #76 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
-| Astro | 1 | ▋ | 128 | #98 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
+| Dockerfile | 1 | ▋ | 156 | #77 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
+| Astro | 1 | ▋ | 128 | #99 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 125 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 6 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

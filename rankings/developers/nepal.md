@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar</sub></td>
 <td align="right"><b>2,094</b></td>
-<td align="right">202</td>
+<td align="right">203</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/devsargam"><img src="https://avatars.githubusercontent.com/u/76874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devsargam"><b>Sargam</b></a><br><sub>&#64;devsargam</sub></td>
 <td align="right"><b>2,020</b></td>
-<td align="right">140</td>
+<td align="right">141</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ritesh-chauhan0x1"><img src="https://avatars.githubusercontent.com/u/155845254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritesh-chauhan0x1"><b>Ritesh Chauhan</b></a><br><sub>&#64;ritesh-chauhan0x1</sub></td>
-<td align="right"><b>838</b></td>
+<td align="right"><b>839</b></td>
 <td align="right">99</td>
 <td><sub>Birgunj , Nepal</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/HeyIamMarasiniAmrit"><img src="https://avatars.githubusercontent.com/u/101445427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyIamMarasiniAmrit"><b>Amrit Marasini</b></a><br><sub>&#64;HeyIamMarasiniAmrit</sub></td>
-<td align="right"><b>823</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">131</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

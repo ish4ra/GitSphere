@@ -1381,20 +1381,20 @@
 | 529 | [Hussein AlGhafri](https://github.com/7ussein97) <sub>&#64;7ussein97</sub> | **18** | 8 | 0 | 0 | 0 |
 | 530 | [Mahmoud Gamal](https://github.com/mahmooudgamal) <sub>&#64;mahmooudgamal</sub> | **18** | 0 | 0 | 0 | 0 |
 | 531 | [Muhammad Sifat Hossain](https://github.com/h-sifat) <sub>&#64;h-sifat</sub> | **17** | 16 | 0 | 0 | 0 |
-| 532 | [Faizan Sana](https://github.com/faizansana) <sub>&#64;faizansana</sub> | **17** | 16 | 0 | 0 | 1 |
-| 533 | [Mahmoud AlAsad](https://github.com/alasad311) <sub>&#64;alasad311</sub> | **17** | 16 | 0 | 0 | 0 |
-| 534 | [ANCEL RION DSOUZA](https://github.com/ancelisrich) <sub>&#64;ancelisrich</sub> | **17** | 14 | 0 | 0 | 0 |
-| 535 | [Mojtaba](https://github.com/Anisi) <sub>&#64;Anisi</sub> | **17** | 13 | 2 | 0 | 1 |
-| 536 | [Leytzher](https://github.com/leytzher) <sub>&#64;leytzher</sub> | **17** | 13 | 1 | 0 | 0 |
-| 537 | [Sara Juma](https://github.com/sara-juma2001) <sub>&#64;sara-juma2001</sub> | **17** | 13 | 0 | 0 | 0 |
-| 538 | [Faisal Jaafar](https://github.com/F-J3fr) <sub>&#64;F-J3fr</sub> | **17** | 12 | 0 | 0 | 0 |
-| 539 | [mootoo11](https://github.com/mootoo11) <sub>&#64;mootoo11</sub> | **17** | 11 | 0 | 0 | 1 |
-| 540 | [Omaima Al Muqrashi](https://github.com/Omaimadevl) <sub>&#64;Omaimadevl</sub> | **17** | 10 | 0 | 0 | 0 |
-| 541 | [Hamzah Adil AlNofli](https://github.com/AsusBit) <sub>&#64;AsusBit</sub> | **17** | 9 | 0 | 0 | 6 |
-| 542 | [Ali Al Sulaimani](https://github.com/im3li) <sub>&#64;im3li</sub> | **17** | 9 | 0 | 0 | 1 |
-| 543 | [Naveed Mehboob](https://github.com/naveedmehboob75-code) <sub>&#64;naveedmehboob75-code</sub> | **17** | 8 | 0 | 0 | 5 |
-| 544 | [Omar Al Raisi](https://github.com/Omar-Alraisi) <sub>&#64;Omar-Alraisi</sub> | **17** | 5 | 2 | 5 | 4 |
-| 545 | [AlkindiX](https://github.com/AlkindiX) <sub>&#64;AlkindiX</sub> | **17** | 4 | 10 | 0 | 0 |
+| 532 | [Mahmoud AlAsad](https://github.com/alasad311) <sub>&#64;alasad311</sub> | **17** | 16 | 0 | 0 | 0 |
+| 533 | [ANCEL RION DSOUZA](https://github.com/ancelisrich) <sub>&#64;ancelisrich</sub> | **17** | 14 | 0 | 0 | 0 |
+| 534 | [Mojtaba](https://github.com/Anisi) <sub>&#64;Anisi</sub> | **17** | 13 | 2 | 0 | 1 |
+| 535 | [Leytzher](https://github.com/leytzher) <sub>&#64;leytzher</sub> | **17** | 13 | 1 | 0 | 0 |
+| 536 | [Sara Juma](https://github.com/sara-juma2001) <sub>&#64;sara-juma2001</sub> | **17** | 13 | 0 | 0 | 0 |
+| 537 | [Faisal Jaafar](https://github.com/F-J3fr) <sub>&#64;F-J3fr</sub> | **17** | 12 | 0 | 0 | 0 |
+| 538 | [mootoo11](https://github.com/mootoo11) <sub>&#64;mootoo11</sub> | **17** | 11 | 0 | 0 | 1 |
+| 539 | [Omaima Al Muqrashi](https://github.com/Omaimadevl) <sub>&#64;Omaimadevl</sub> | **17** | 10 | 0 | 0 | 0 |
+| 540 | [Hamzah Adil AlNofli](https://github.com/AsusBit) <sub>&#64;AsusBit</sub> | **17** | 9 | 0 | 0 | 6 |
+| 541 | [Ali Al Sulaimani](https://github.com/im3li) <sub>&#64;im3li</sub> | **17** | 9 | 0 | 0 | 1 |
+| 542 | [Naveed Mehboob](https://github.com/naveedmehboob75-code) <sub>&#64;naveedmehboob75-code</sub> | **17** | 8 | 0 | 0 | 5 |
+| 543 | [Omar Al Raisi](https://github.com/Omar-Alraisi) <sub>&#64;Omar-Alraisi</sub> | **17** | 5 | 2 | 5 | 4 |
+| 544 | [AlkindiX](https://github.com/AlkindiX) <sub>&#64;AlkindiX</sub> | **17** | 4 | 10 | 0 | 0 |
+| 545 | [Faizan Sana](https://github.com/faizansana) <sub>&#64;faizansana</sub> | **16** | 16 | 0 | 0 | 0 |
 | 546 | [Azizur Rahman](https://github.com/flyazizur) <sub>&#64;flyazizur</sub> | **16** | 15 | 0 | 0 | 0 |
 | 547 | [Wael](https://github.com/WaelSaid9) <sub>&#64;WaelSaid9</sub> | **16** | 15 | 0 | 0 | 0 |
 | 548 | [Farshad](https://github.com/krfarshad) <sub>&#64;krfarshad</sub> | **16** | 14 | 0 | 0 | 0 |

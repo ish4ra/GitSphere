@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/josean-dev"><img src="https://avatars.githubusercontent.com/u/114825290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josean-dev"><b>Josean Martinez</b></a><br><sub>&#64;josean-dev</sub></td>
-<td align="right"><b>1,395</b></td>
+<td align="right"><b>1,396</b></td>
 <td align="right">8</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>

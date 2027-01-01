@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 362</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 111</sub> |
+| <a href="../brunei.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/brunei.md">👥<br><sub>Developers</sub><br><sub>🟢 362</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 113</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>111</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>113</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–111
+### Ranks 101–113
 
 <details>
-<summary><b>Ranks 101–111</b></summary>
+<summary><b>Ranks 101–113</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -938,13 +938,15 @@
 | 102 | [NUR ALIF SAIFULLAH BIN ANIDEWATA](https://github.com/AlifSaifullah-UBD) <sub>&#64;AlifSaifullah-UBD</sub> | **1** | 0 | 0 | 0 | 0 |
 | 103 | [Ammar](https://github.com/Ammar25b6005) <sub>&#64;Ammar25b6005</sub> | **1** | 0 | 0 | 0 | 0 |
 | 104 | [Azri](https://github.com/Azri-Azih) <sub>&#64;Azri-Azih</sub> | **1** | 0 | 0 | 0 | 0 |
-| 105 | [NoorhamizahZulkeflee](https://github.com/hamizahz) <sub>&#64;hamizahz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 106 | [JPY](https://github.com/lenardrecto24-pixel) <sub>&#64;lenardrecto24-pixel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 107 | [Rahimin Amin](https://github.com/rahiminabdulamin) <sub>&#64;rahiminabdulamin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 108 | [Yazid](https://github.com/Raptor224) <sub>&#64;Raptor224</sub> | **1** | 0 | 0 | 0 | 0 |
-| 109 | [rava8xhglvy](https://github.com/rava8xhglvy) <sub>&#64;rava8xhglvy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 110 | [Muhammad Abdus Salam](https://github.com/Salambrunei) <sub>&#64;Salambrunei</sub> | **1** | 0 | 0 | 0 | 0 |
-| 111 | [Muhammad Rafiq&#39; bin Zaini](https://github.com/tarobuscat) <sub>&#64;tarobuscat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [Balqis](https://github.com/balqisbatrisyia93-spec) <sub>&#64;balqisbatrisyia93-spec</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [BruBuild Sdn Bhd](https://github.com/brubuildsdnbhd) <sub>&#64;brubuildsdnbhd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 107 | [NoorhamizahZulkeflee](https://github.com/hamizahz) <sub>&#64;hamizahz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [JPY](https://github.com/lenardrecto24-pixel) <sub>&#64;lenardrecto24-pixel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 109 | [Rahimin Amin](https://github.com/rahiminabdulamin) <sub>&#64;rahiminabdulamin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [Yazid](https://github.com/Raptor224) <sub>&#64;Raptor224</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [rava8xhglvy](https://github.com/rava8xhglvy) <sub>&#64;rava8xhglvy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Muhammad Abdus Salam](https://github.com/Salambrunei) <sub>&#64;Salambrunei</sub> | **1** | 0 | 0 | 0 | 0 |
+| 113 | [Muhammad Rafiq&#39; bin Zaini](https://github.com/tarobuscat) <sub>&#64;tarobuscat</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1004,7 +1006,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 356 of 362 discovered developers (6 awaiting measurement).
+- **Measured:** 358 of 362 discovered developers (4 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

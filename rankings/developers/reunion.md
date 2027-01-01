@@ -780,8 +780,8 @@
 | 146 | [Laurent FONTAINE](https://github.com/laurentfontaine1967) <sub>&#64;laurentfontaine1967</sub> | **1** | 25 | <sub>Saint-Louis, Ile de la Réunion</sub> |
 | 147 | [Alain Bastide](https://github.com/alainbastide) <sub>&#64;alainbastide</sub> | **1** | 23 | <sub>Réunion</sub> |
 | 148 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **1** | 21 | <sub>La Réunion</sub> |
-| 149 | [SOYOO](https://github.com/SOYOO974) <sub>&#64;SOYOO974</sub> | **1** | 18 | <sub>Réunion</sub> |
-| 150 | [Florian Ah-Yane](https://github.com/DarksZ974) <sub>&#64;DarksZ974</sub> | **1** | 17 | <sub>Saint André, La Réunion</sub> |
+| 149 | [Florian Ah-Yane](https://github.com/DarksZ974) <sub>&#64;DarksZ974</sub> | **1** | 17 | <sub>Saint André, La Réunion</sub> |
+| 150 | [SOYOO](https://github.com/SOYOO974) <sub>&#64;SOYOO974</sub> | **1** | 17 | <sub>Réunion</sub> |
 | 151 | [KLM PRT](https://github.com/GITKLM) <sub>&#64;GITKLM</sub> | **1** | 16 | <sub>Saint-Denis, La Réunion</sub> |
 | 152 | [Gabriel VILLEMONTE](https://github.com/DrakoGabi) <sub>&#64;DrakoGabi</sub> | **1** | 12 | <sub>La Réunion</sub> |
 | 153 | [Rayan ROWER](https://github.com/Nathan17reunion) <sub>&#64;Nathan17reunion</sub> | **1** | 12 | <sub>La Réunion</sub> |

@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/ruthgunes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruthgunes/screenhunter-pro-7"><b>ruthgunes/screenhunter-pro-7</b></a><br><sub>For support teams capturing bug reports, Screenhunter Pro 7 is the Windows tool that grabs scrolling screenshots and an…</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/isDipesh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/isDipesh/gnome-shell-extension-sensors"><b>isDipesh/gnome-shell-extension-sensors</b></a><br><sub>Gnome shell extension: Shows CPU temperature, HDD temperature, voltage and fan RPM</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/telegramForwarder"><b>adityathebe/telegramForwarder</b></a> <sub>archived</sub><br><sub>Telegram bot to forward messages</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">111</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/nodebeats.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodebeats/nodebeats"><b>nodebeats/nodebeats</b></a><br><sub>An Open Source Content Management System built using MEAN Framework</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/exendahal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exendahal/ecommerce_maui"><b>exendahal/ecommerce&#95;maui</b></a><br><sub>An e-commerce UI sample built with .NET MAUI on .NET 11. Explore how to build shopping screens with C#, XAML and MVVM u…</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">56</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/TimilsinaBimal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TimilsinaBimal/Watchly"><b>TimilsinaBimal/Watchly</b></a><br><sub>Stremio and Nuvio addon for movie and series recommendation</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/sunil9813.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunil9813/Education-Website-Using-ReactJS"><b>sunil9813/Education-Website-Using-ReactJS</b></a></td>
 <td align="right"><b>167</b></td>
 <td align="right">136</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/adityathebe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adityathebe/evolutionSimulator"><b>adityathebe/evolutionSimulator</b></a><br><sub>Evolution Simulator with Box2D</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Bishalsarang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bishalsarang/Leetcode-Questions-Scraper"><b>Bishalsarang/Leetcode-Questions-Scraper</b></a><br><sub>Scrape Algorithm Questions from leetcode and generate html and epub file</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/vijaydwivedi75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaydwivedi75/lrgb"><b>vijaydwivedi75/lrgb</b></a><br><sub>Long Range Graph Benchmark, NeurIPS 2022 Track on D&amp;B</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">25</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Azathothas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azathothas/Toolpacks"><b>Azathothas/Toolpacks</b></a> <sub>archived</sub><br><sub>Moved to:: https://github.com/pkgforge/soarpkgs</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">18</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -735,9 +735,9 @@
 | Python | 19 | ████████ | 15k | #2 <a href="https://github.com/casualsnek/waydroid_script">casualsnek/waydroid&#95;script</a> |
 | JavaScript | 16 | ██████▊ | 5.3k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
 | Dart | 14 | █████▉ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
-| No language detected | 11 | ████▋ | 5.1k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
+| No language detected | 10 | ████▎ | 4.9k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
 | TypeScript | 8 | ███▍ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
-| Rust | 7 | ███ | 3.6k | #18 <a href="https://github.com/romansantoso34/antares-throat">romansantoso34/antares-throat</a> |
+| Rust | 8 | ███▍ | 3.7k | #18 <a href="https://github.com/romansantoso34/antares-throat">romansantoso34/antares-throat</a> |
 | Kotlin | 4 | █▋ | 4.1k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |
 | PHP | 4 | █▋ | 1.8k | #13 <a href="https://github.com/Prajwal100/Complete-Ecommerce-in-laravel-10">Prajwal100/Complete-Ecommerce-in-larave…</a> |
 | HTML | 4 | █▋ | 1.4k | #29 <a href="https://github.com/NischalDawadi/Hyprlust">NischalDawadi/Hyprlust</a> |
@@ -749,7 +749,7 @@
 | Svelte | 1 | ▍ | 434 | #35 <a href="https://github.com/friendofsvelte/tipex">friendofsvelte/tipex</a> |
 | CSS | 1 | ▍ | 218 | #75 <a href="https://github.com/roopaish/CSS-RoadMap">roopaish/CSS-RoadMap</a> |
 | Zig | 1 | ▍ | 207 | #78 <a href="https://github.com/prajwalch/yazap">prajwalch/yazap</a> |
-| C# | 1 | ▍ | 172 | #94 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
+| C# | 1 | ▍ | 172 | #95 <a href="https://github.com/exendahal/ecommerce_maui">exendahal/ecommerce&#95;maui</a> |
 
 </details>
 

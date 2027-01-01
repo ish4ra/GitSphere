@@ -763,20 +763,20 @@
 | 129 | [Nurmuhamad1201](https://github.com/nurmuhamad1201) <sub>&#64;nurmuhamad1201</sub> | **14** | 41 | <sub>Dushanbe,Tajikistan</sub> |
 | 130 | [Khushdil Ikhtiyori](https://github.com/khushdil1201) <sub>&#64;khushdil1201</sub> | **14** | 32 | <sub>Dushanbe</sub> |
 | 131 | [Ardasher Bobokalonov](https://github.com/millordd) <sub>&#64;millordd</sub> | **14** | 30 | <sub>Tajikistan/Dushanbe</sub> |
-| 132 | [Shodikhuja](https://github.com/shodikhuja83) <sub>&#64;shodikhuja83</sub> | **14** | 24 | <sub>Isfara</sub> |
-| 133 | [Alisher Murodov](https://github.com/alishermurodov) <sub>&#64;alishermurodov</sub> | **14** | 19 | <sub>Dushanbe, Tajikistan</sub> |
-| 134 | [Shohjahon](https://github.com/umarmrv) <sub>&#64;umarmrv</sub> | **14** | 19 | <sub>Tajikistan , Khujand</sub> |
-| 135 | [Idibek Rahimov](https://github.com/idibek2002) <sub>&#64;idibek2002</sub> | **14** | 18 | <sub>Dushanbe Tajikistan</sub> |
-| 136 | [Daler Alyamov](https://github.com/AlyamovD) <sub>&#64;AlyamovD</sub> | **14** | 13 | <sub>Tajikistan/ Dushanbe</sub> |
-| 137 | [Burhonkhon Idriskhonov](https://github.com/burhon97) <sub>&#64;burhon97</sub> | **14** | 12 | <sub>Dushanbe</sub> |
-| 138 | [Rustamov Yusuf](https://github.com/rustamovy9) <sub>&#64;rustamovy9</sub> | **14** | 12 | <sub>Dushanbe,Tajikistan</sub> |
-| 139 | [Khaled Sharifov](https://github.com/khaledsharifov) <sub>&#64;khaledsharifov</sub> | **14** | 7 | <sub>Dushanbe Tajikistan</sub> |
-| 140 | [Saidamir Sharipov](https://github.com/saidamir101) <sub>&#64;saidamir101</sub> | **14** | 6 | <sub>Dushanbe, Tajikistan</sub> |
-| 141 | [Alisher Narzulloev](https://github.com/AlisherNarzulloev) <sub>&#64;AlisherNarzulloev</sub> | **14** | 4 | <sub>Dushanbe, Tajikistan</sub> |
-| 142 | [Shakhzod Niyozov](https://github.com/shakhzodniyozov) <sub>&#64;shakhzodniyozov</sub> | **14** | 4 | <sub>Tajikistan</sub> |
-| 143 | [Nazirov Ilhomjon](https://github.com/NazirovJr) <sub>&#64;NazirovJr</sub> | **13** | 49 | <sub>Penjikent, Tajikistan · Remote</sub> |
-| 144 | [Qaroev](https://github.com/Qaroev) <sub>&#64;Qaroev</sub> | **13** | 47 | <sub>Dushanbe</sub> |
-| 145 | [parvizboymurodov](https://github.com/ParvizBoymurodov) <sub>&#64;ParvizBoymurodov</sub> | **13** | 24 | <sub>Tajikistan</sub> |
+| 132 | [Alisher Murodov](https://github.com/alishermurodov) <sub>&#64;alishermurodov</sub> | **14** | 19 | <sub>Dushanbe, Tajikistan</sub> |
+| 133 | [Shohjahon](https://github.com/umarmrv) <sub>&#64;umarmrv</sub> | **14** | 19 | <sub>Tajikistan , Khujand</sub> |
+| 134 | [Idibek Rahimov](https://github.com/idibek2002) <sub>&#64;idibek2002</sub> | **14** | 18 | <sub>Dushanbe Tajikistan</sub> |
+| 135 | [Daler Alyamov](https://github.com/AlyamovD) <sub>&#64;AlyamovD</sub> | **14** | 13 | <sub>Tajikistan/ Dushanbe</sub> |
+| 136 | [Burhonkhon Idriskhonov](https://github.com/burhon97) <sub>&#64;burhon97</sub> | **14** | 12 | <sub>Dushanbe</sub> |
+| 137 | [Rustamov Yusuf](https://github.com/rustamovy9) <sub>&#64;rustamovy9</sub> | **14** | 12 | <sub>Dushanbe,Tajikistan</sub> |
+| 138 | [Khaled Sharifov](https://github.com/khaledsharifov) <sub>&#64;khaledsharifov</sub> | **14** | 7 | <sub>Dushanbe Tajikistan</sub> |
+| 139 | [Saidamir Sharipov](https://github.com/saidamir101) <sub>&#64;saidamir101</sub> | **14** | 6 | <sub>Dushanbe, Tajikistan</sub> |
+| 140 | [Alisher Narzulloev](https://github.com/AlisherNarzulloev) <sub>&#64;AlisherNarzulloev</sub> | **14** | 4 | <sub>Dushanbe, Tajikistan</sub> |
+| 141 | [Shakhzod Niyozov](https://github.com/shakhzodniyozov) <sub>&#64;shakhzodniyozov</sub> | **14** | 4 | <sub>Tajikistan</sub> |
+| 142 | [Nazirov Ilhomjon](https://github.com/NazirovJr) <sub>&#64;NazirovJr</sub> | **13** | 49 | <sub>Penjikent, Tajikistan · Remote</sub> |
+| 143 | [Qaroev](https://github.com/Qaroev) <sub>&#64;Qaroev</sub> | **13** | 47 | <sub>Dushanbe</sub> |
+| 144 | [parvizboymurodov](https://github.com/ParvizBoymurodov) <sub>&#64;ParvizBoymurodov</sub> | **13** | 24 | <sub>Tajikistan</sub> |
+| 145 | [Shodikhuja](https://github.com/shodikhuja83) <sub>&#64;shodikhuja83</sub> | **13** | 24 | <sub>Isfara</sub> |
 | 146 | [Parviz](https://github.com/parviz-93) <sub>&#64;parviz-93</sub> | **13** | 21 | <sub>Tajikistan</sub> |
 | 147 | [Bilal Ismonov](https://github.com/2406Bilal) <sub>&#64;2406Bilal</sub> | **13** | 20 | <sub>Tajikistan Dushanbe</sub> |
 | 148 | [Abduqahhor Ismonov](https://github.com/Abduqahhor2005) <sub>&#64;Abduqahhor2005</sub> | **13** | 20 | <sub>Tajikistan, Dushanbe</sub> |

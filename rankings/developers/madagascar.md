@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kenainy-aizen"><img src="https://avatars.githubusercontent.com/u/212337443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenainy-aizen"><b>RAVELOMANANA Mahasoa Kelly</b></a><br><sub>&#64;Kenainy-aizen</sub></td>
-<td align="right"><b>1,200</b></td>
+<td align="right"><b>1,197</b></td>
 <td align="right">44</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -1038,7 +1038,7 @@
 | 396 | [Andi](https://github.com/RanjaKen) <sub>&#64;RanjaKen</sub> | **13** | 45 | <sub>Madagascar</sub> |
 | 397 | [Nofiniaina RANDRIAMBOLA](https://github.com/Nofiniaina) <sub>&#64;Nofiniaina</sub> | **13** | 37 | <sub>Ampatsaka Isoraka, Antananarivo…</sub> |
 | 398 | [Mario Francisco R.](https://github.com/happymalyo) <sub>&#64;happymalyo</sub> | **13** | 34 | <sub>Antananarivo, Madagascar</sub> |
-| 399 | [Ranto Rafalimanana](https://github.com/ImRanto) <sub>&#64;ImRanto</sub> | **13** | 32 | <sub>Antananarivo Madagascar</sub> |
+| 399 | [Ranto Rafalimanana](https://github.com/ImRanto) <sub>&#64;ImRanto</sub> | **13** | 34 | <sub>Antananarivo Madagascar</sub> |
 | 400 | [Ny Antsa](https://github.com/antsamadagascar) <sub>&#64;antsamadagascar</sub> | **13** | 31 | <sub>Madagascar</sub> |
 | 401 | [Antsa Malala RANIRIAMANJAKA](https://github.com/raantss18) <sub>&#64;raantss18</sub> | **13** | 31 | <sub>Antananarivo</sub> |
 | 402 | [Herimanjaka Razakasoa](https://github.com/Herimanjaka007) <sub>&#64;Herimanjaka007</sub> | **13** | 28 | <sub>Antananarivo Madagascar</sub> |
@@ -1414,7 +1414,7 @@
 | 756 | [Franklin Hyriol RAZAFINANDRASANA](https://github.com/Franklin-hyriol) <sub>&#64;Franklin-hyriol</sub> | **6** | 36 | <sub>Madagascar</sub> |
 | 757 | [Hervé R.](https://github.com/HerveRasolofoarijaona) <sub>&#64;HerveRasolofoarijaona</sub> | **6** | 35 | <sub>Madagascar</sub> |
 | 758 | [RABOTOVAO Hery](https://github.com/hmanprod) <sub>&#64;hmanprod</sub> | **6** | 34 | <sub>Madagascar</sub> |
-| 759 | [Matthieu Heritiana](https://github.com/matthieu-rmh) <sub>&#64;matthieu-rmh</sub> | **6** | 32 | <sub>Madagascar</sub> |
+| 759 | [Matthieu Heritiana](https://github.com/matthieu-rmh) <sub>&#64;matthieu-rmh</sub> | **6** | 33 | <sub>Madagascar</sub> |
 | 760 | [TOVONIAINA Schorio Ignace](https://github.com/schorio) <sub>&#64;schorio</sub> | **6** | 32 | <sub>Madagascar</sub> |
 | 761 | [Ranaivonampoizina Mikajy](https://github.com/gilbert-sudo) <sub>&#64;gilbert-sudo</sub> | **6** | 31 | <sub>Madagascar</sub> |
 | 762 | [Psychose](https://github.com/Psychose11) <sub>&#64;Psychose11</sub> | **6** | 31 | <sub>Madagascar</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,966 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,965 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

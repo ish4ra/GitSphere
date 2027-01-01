@@ -179,6 +179,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/Seydylla"><img src="https://avatars.githubusercontent.com/u/204043193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seydylla"><b>Seýdylla Gurbangeldiýew</b></a><br><sub>&#64;Seydylla · 2 followers</sub></td>
+<td align="right"><b>389</b></td>
+<td align="right">380</td>
+<td align="right">1</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Seyit47"><img src="https://avatars.githubusercontent.com/u/69235451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seyit47"><b>Seyitmyrat Geldiyew</b></a><br><sub>&#64;Seyit47 · 23 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">372</td>
@@ -187,21 +196,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/azamatos"><img src="https://avatars.githubusercontent.com/u/87179356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamatos"><b>Azamat Jorayev</b></a><br><sub>&#64;azamatos · 13 followers</sub></td>
 <td align="right"><b>387</b></td>
 <td align="right">368</td>
 <td align="right">13</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/Seydylla"><img src="https://avatars.githubusercontent.com/u/204043193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seydylla"><b>Seýdylla Gurbangeldiýew</b></a><br><sub>&#64;Seydylla · 2 followers</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">371</td>
-<td align="right">1</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/MUSA-ANN1"><img src="https://avatars.githubusercontent.com/u/165836306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUSA-ANN1"><b>Mᴜsᴀ</b></a><br><sub>&#64;MUSA-ANN1 · 5 followers</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">335</td>
+<td align="right"><b>353</b></td>
+<td align="right">341</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1300,7 +1300,7 @@
 | 6 | [Erkin Ovlyagulyyev](https://github.com/erknvl) <sub>&#64;erknvl</sub> | **2** | #109 |
 | 7 | [Bruno](https://github.com/bruno-keiko) <sub>&#64;bruno-keiko</sub> | **2** | #139 |
 | 8 | [Mekan Baymyradov](https://github.com/mekanbaymyradov) <sub>&#64;mekanbaymyradov</sub> | **1** | #13 |
-| 9 | [Seýdylla Gurbangeldiýew](https://github.com/Seydylla) <sub>&#64;Seydylla</sub> | **1** | #20 |
+| 9 | [Seýdylla Gurbangeldiýew](https://github.com/Seydylla) <sub>&#64;Seydylla</sub> | **1** | #18 |
 | 10 | [TheAýnazarSylyýew](https://github.com/aynazar-sylyyew-dev) <sub>&#64;aynazar-sylyyew-dev</sub> | **1** | #23 |
 
 </details>

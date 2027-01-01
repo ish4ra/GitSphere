@@ -868,7 +868,7 @@
 | 234 | [Yevhenii Nakoneshnyi](https://github.com/Enakoneschniy) <sub>&#64;Enakoneschniy</sub> | **38** | 73 | <sub>Bratislava</sub> |
 | 235 | [Maroš Prejsa](https://github.com/rgnter) <sub>&#64;rgnter</sub> | **38** | 53 | <sub>Slovakia</sub> |
 | 236 | [Matus Tomlein](https://github.com/matus-tomlein) <sub>&#64;matus-tomlein</sub> | **38** | 48 | <sub>Slovakia</sub> |
-| 237 | [Sebastian Andil](https://github.com/selrond) <sub>&#64;selrond</sub> | **38** | 42 | <sub>Slovakia</sub> |
+| 237 | [Sebastian Andil](https://github.com/selrond) <sub>&#64;selrond</sub> | **38** | 43 | <sub>Slovakia</sub> |
 | 238 | [Vlαdo Magyar](https://github.com/microo8) <sub>&#64;microo8</sub> | **38** | 19 | <sub>Bratislava, Slovakia</sub> |
 | 239 | [Branislav Kontur](https://github.com/bkontur) <sub>&#64;bkontur</sub> | **38** | 17 | <sub>Bratislava, Slovakia</sub> |
 | 240 | [ProgressBar HackerSpace](https://github.com/progressbarsk) <sub>&#64;progressbarsk</sub> | **38** | 3 | <sub>Bratislava</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 59 of 150 in round 1.
+- **Location discovery:** term 62 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

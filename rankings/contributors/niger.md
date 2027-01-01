@@ -638,15 +638,6 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/dchaibou"><img src="https://avatars.githubusercontent.com/u/105089532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dchaibou"><b>Djibril CHAIBOU M. MADO</b></a><br><sub>&#64;dchaibou · 2 followers</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">22</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/mouhamedsouleymane"><img src="https://avatars.githubusercontent.com/u/199851816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhamedsouleymane"><b>Mouhamed MSI.Dev</b></a><br><sub>&#64;mouhamedsouleymane · 1 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">22</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/MellonScott"><img src="https://avatars.githubusercontent.com/u/159820250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MellonScott"><b>deepdeepson</b></a><br><sub>&#64;MellonScott · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">18</td>
@@ -664,11 +655,20 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Abdoul7473"><img src="https://avatars.githubusercontent.com/u/128699706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul7473"><b>Marou Kimba Abdoul Aziz</b></a><br><sub>&#64;Abdoul7473 · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">22</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/dchaibou"><img src="https://avatars.githubusercontent.com/u/105089532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dchaibou"><b>Djibril CHAIBOU M. MADO</b></a><br><sub>&#64;dchaibou · 2 followers</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">20</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

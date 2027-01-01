@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><sub>Francistown, Botswana</sub></td>
 </tr>
 <tr>
@@ -829,10 +829,10 @@
 | 195 | [Titus Diphale](https://github.com/tdiphale) <sub>&#64;tdiphale</sub> | **4** | 33 | <sub>Botswana</sub> |
 | 196 | [Obakeng Maikano](https://github.com/obmaikano) <sub>&#64;obmaikano</sub> | **4** | 27 | <sub>Francistown, Botswana</sub> |
 | 197 | [Itumeleng Kesebonye](https://github.com/coolname101) <sub>&#64;coolname101</sub> | **4** | 26 | <sub>Gaborone, Botswana</sub> |
-| 198 | [Ofentse Jabari](https://github.com/ofentsejabari) <sub>&#64;ofentsejabari</sub> | **4** | 26 | <sub>Botswana</sub> |
-| 199 | [Goitsemang Lebane](https://github.com/GoitsemangLebane) <sub>&#64;GoitsemangLebane</sub> | **4** | 25 | <sub>Botswana, Gaborone</sub> |
-| 200 | [mohammed](https://github.com/mohammed-bw) <sub>&#64;mohammed-bw</sub> | **4** | 25 | <sub>Gaborone</sub> |
-| 201 | [Mooketsi Vincent Magwaza](https://github.com/MooketsiMagwaza) <sub>&#64;MooketsiMagwaza</sub> | **4** | 23 | <sub>Botswana, Gaborone</sub> |
+| 198 | [Mooketsi Vincent Magwaza](https://github.com/MooketsiMagwaza) <sub>&#64;MooketsiMagwaza</sub> | **4** | 26 | <sub>Botswana, Gaborone</sub> |
+| 199 | [Ofentse Jabari](https://github.com/ofentsejabari) <sub>&#64;ofentsejabari</sub> | **4** | 26 | <sub>Botswana</sub> |
+| 200 | [Goitsemang Lebane](https://github.com/GoitsemangLebane) <sub>&#64;GoitsemangLebane</sub> | **4** | 25 | <sub>Botswana, Gaborone</sub> |
+| 201 | [mohammed](https://github.com/mohammed-bw) <sub>&#64;mohammed-bw</sub> | **4** | 25 | <sub>Gaborone</sub> |
 | 202 | [Anthony Ndulamo Prassad Morima jr](https://github.com/AnthonyBeerus) <sub>&#64;AnthonyBeerus</sub> | **4** | 20 | <sub>Gaborone, Botswana</sub> |
 | 203 | [Brandon Kongwe](https://github.com/brandonkongwe) <sub>&#64;brandonkongwe</sub> | **4** | 20 | <sub>Botswana</sub> |
 | 204 | [Oduetse Moaletsane](https://github.com/omoaletsane) <sub>&#64;omoaletsane</sub> | **4** | 20 | <sub>Botswana</sub> |

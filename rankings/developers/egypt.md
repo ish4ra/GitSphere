@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Abdullahsaleh203"><img src="https://avatars.githubusercontent.com/u/132389571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdullahsaleh203"><b>Abdallah Saleh</b></a><br><sub>&#64;Abdullahsaleh203</sub></td>
-<td align="right"><b>1,966</b></td>
+<td align="right"><b>1,965</b></td>
 <td align="right">84</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/YoussefMoHlemyAlpha"><img src="https://avatars.githubusercontent.com/u/161648183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YoussefMoHlemyAlpha"><b>Youssef MO Helmy</b></a><br><sub>&#64;YoussefMoHlemyAlpha</sub></td>
-<td align="right"><b>1,899</b></td>
+<td align="right"><b>1,897</b></td>
 <td align="right">60</td>
 <td><sub>Alexandria , Egypt</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Mohamed-Ahmed-SWE"><img src="https://avatars.githubusercontent.com/u/200943539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Ahmed-SWE"><b>Mohamed Ahmed</b></a><br><sub>&#64;Mohamed-Ahmed-SWE</sub></td>
-<td align="right"><b>1,718</b></td>
+<td align="right"><b>1,717</b></td>
 <td align="right">25</td>
 <td><sub>Hurghada</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Mohamed20384"><img src="https://avatars.githubusercontent.com/u/137315462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed20384"><b>Mohamed Whdan</b></a><br><sub>&#64;Mohamed20384</sub></td>
-<td align="right"><b>1,013</b></td>
+<td align="right"><b>1,014</b></td>
 <td align="right">30</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/AhmadElsagheer"><img src="https://avatars.githubusercontent.com/u/16364930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadElsagheer"><b>Ahmad Elsagheer</b></a><br><sub>&#64;AhmadElsagheer</sub></td>
-<td align="right"><b>849</b></td>
+<td align="right"><b>850</b></td>
 <td align="right">42</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

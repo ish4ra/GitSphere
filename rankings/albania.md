@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/bet-blocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bet-blocker/bet-blocker"><b>bet-blocker/bet-blocker</b></a><br><sub>A ideia desse software e servidor como um bloqueador de sites de apostas</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>

@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144</sub></td>
-<td align="right"><b>1,916</b></td>
+<td align="right"><b>1,917</b></td>
 <td align="right">95</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ikuzweelisa"><img src="https://avatars.githubusercontent.com/u/163114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikuzweelisa"><b>Ikuzwe</b></a><br><sub>&#64;ikuzweelisa</sub></td>
-<td align="right"><b>1,657</b></td>
+<td align="right"><b>1,656</b></td>
 <td align="right">30</td>
 <td><sub>Rwanda</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thepiratehub"><b>home of source code</b></a><br><sub>&#64;thepiratehub</sub></td>
-<td align="right"><b>1,485</b></td>
+<td align="right"><b>1,484</b></td>
 <td align="right">54</td>
 <td><sub>kigali rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye</sub></td>
-<td align="right"><b>1,426</b></td>
+<td align="right"><b>1,425</b></td>
 <td align="right">50</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
@@ -749,10 +749,10 @@
 | 115 | [Dieudonne DUSHIME](https://github.com/duxdudu) <sub>&#64;duxdudu</sub> | **78** | 50 | <sub>kigal-rwanda</sub> |
 | 116 | [Ziga Larissa](https://github.com/ZigaLarissa) <sub>&#64;ZigaLarissa</sub> | **77** | 64 | <sub>Kigali-Rwanda</sub> |
 | 117 | [Tuyishimire Eric](https://github.com/TuyishimireEric) <sub>&#64;TuyishimireEric</sub> | **76** | 107 | <sub>Kigali, Rwanda</sub> |
-| 118 | [Valens Niyonsenga](https://github.com/valens200) <sub>&#64;valens200</sub> | **76** | 80 | <sub>Nyabihu, Rwanda</sub> |
-| 119 | [Neale Batra](https://github.com/nsbatra) <sub>&#64;nsbatra</sub> | **76** | 6 | <sub>Rwanda</sub> |
-| 120 | [Moussa Kalam AMZAT](https://github.com/Moussa-Kalam) <sub>&#64;Moussa-Kalam</sub> | **75** | 148 | <sub>Kigali, Rwanda</sub> |
-| 121 | [Alvin Fiston](https://github.com/ALVINdimpos) <sub>&#64;ALVINdimpos</sub> | **75** | 95 | <sub>kigali</sub> |
+| 118 | [Neale Batra](https://github.com/nsbatra) <sub>&#64;nsbatra</sub> | **76** | 6 | <sub>Rwanda</sub> |
+| 119 | [Moussa Kalam AMZAT](https://github.com/Moussa-Kalam) <sub>&#64;Moussa-Kalam</sub> | **75** | 148 | <sub>Kigali, Rwanda</sub> |
+| 120 | [Alvin Fiston](https://github.com/ALVINdimpos) <sub>&#64;ALVINdimpos</sub> | **75** | 95 | <sub>kigali</sub> |
+| 121 | [Valens Niyonsenga](https://github.com/valens200) <sub>&#64;valens200</sub> | **75** | 80 | <sub>Nyabihu, Rwanda</sub> |
 | 122 | [KWIZERA Steven](https://github.com/Stevenkwizera06) <sub>&#64;Stevenkwizera06</sub> | **75** | 51 | <sub>Kigali-Rwanda</sub> |
 | 123 | [RUBAGUMYA M. Galen](https://github.com/mgalen007) <sub>&#64;mgalen007</sub> | **75** | 41 | <sub>Kigali, Rwanda</sub> |
 | 124 | [Fiacre Dev](https://github.com/fiacredev) <sub>&#64;fiacredev</sub> | **74** | 49 | <sub>Nyarugenge Kigali Rwanda</sub> |
@@ -846,7 +846,7 @@
 | 212 | [Chrysostome](https://github.com/chrisostome01) <sub>&#64;chrisostome01</sub> | **50** | 148 | <sub>Kigali , Rwanda</sub> |
 | 213 | [Iradukunda Irenee](https://github.com/iradukundairenee) <sub>&#64;iradukundairenee</sub> | **50** | 146 | <sub>kigali,Rwanda</sub> |
 | 214 | [NIYONKURU Wilson](https://github.com/niyonkuruwilson82) <sub>&#64;niyonkuruwilson82</sub> | **50** | 94 | <sub>Rwanda</sub> |
-| 215 | [ihirwepatrick](https://github.com/ihirwepatrick) <sub>&#64;ihirwepatrick</sub> | **50** | 81 | <sub>Nyabihu, Rwanda</sub> |
+| 215 | [ihirwepatrick](https://github.com/ihirwepatrick) <sub>&#64;ihirwepatrick</sub> | **50** | 80 | <sub>Nyabihu, Rwanda</sub> |
 | 216 | [Steven Ntakirutimana](https://github.com/sntakirutimana72) <sub>&#64;sntakirutimana72</sub> | **50** | 67 | <sub>Rwanda</sub> |
 | 217 | [nzambazaMR rosine](https://github.com/gajurosine) <sub>&#64;gajurosine</sub> | **50** | 53 | <sub>Kigali, Rwanda</sub> |
 | 218 | [Kwitonda Sam Divin](https://github.com/SamDivin) <sub>&#64;SamDivin</sub> | **50** | 24 | <sub>Kigali City, Rwanda</sub> |
@@ -1065,21 +1065,21 @@
 | 423 | [Nora Mugisha Ineza](https://github.com/Norah-bj) <sub>&#64;Norah-bj</sub> | **30** | 64 | <sub>Rwanda</sub> |
 | 424 | [Niyobuhungiro Yves](https://github.com/yvesniyo) <sub>&#64;yvesniyo</sub> | **30** | 47 | <sub>Kigali Rwanda</sub> |
 | 425 | [Gilles Kagarama](https://github.com/kagaramag) <sub>&#64;kagaramag</sub> | **30** | 43 | <sub>Kigali, Rwanda</sub> |
-| 426 | [Florien Niyongabo](https://github.com/wakaflorien) <sub>&#64;wakaflorien</sub> | **30** | 34 | <sub>Kigali, Nyarugenge</sub> |
-| 427 | [Linaa](https://github.com/Linaa0) <sub>&#64;Linaa0</sub> | **30** | 24 | <sub>Kigali, Rwanda</sub> |
-| 428 | [Iragena Aime Divin](https://github.com/aimedivin) <sub>&#64;aimedivin</sub> | **30** | 18 | <sub>Kigali,Rwanda</sub> |
-| 429 | [MUGISHA ISAAC](https://github.com/Mugisha-isaac) <sub>&#64;Mugisha-isaac</sub> | **29** | 198 | <sub>Rwanda</sub> |
-| 430 | [Kwizera Emmanuel](https://github.com/Emmanuel-kwizera) <sub>&#64;Emmanuel-kwizera</sub> | **29** | 150 | <sub>kigali Rwanda</sub> |
-| 431 | [Aristide ISINGIZWE](https://github.com/AristideI) <sub>&#64;AristideI</sub> | **29** | 145 | <sub>Rwanda</sub> |
-| 432 | [jodos](https://github.com/jodosjodos) <sub>&#64;jodosjodos</sub> | **29** | 121 | <sub>Nyanza , Rwanda</sub> |
-| 433 | [buildsbybega](https://github.com/gaellebega) <sub>&#64;gaellebega</sub> | **29** | 95 | <sub>Kigali,Rwanda</sub> |
-| 434 | [Kagheni mbale Christian](https://github.com/Kaghenimbale) <sub>&#64;Kaghenimbale</sub> | **29** | 73 | <sub>Rwanda kigali</sub> |
-| 435 | [Stanley Diki](https://github.com/standiki) <sub>&#64;standiki</sub> | **29** | 73 | <sub>Kigali, Rwanda</sub> |
-| 436 | [Christian&#95;t](https://github.com/christian783) <sub>&#64;christian783</sub> | **29** | 53 | <sub>Rwanda</sub> |
-| 437 | [Verlon Roel Mbingui](https://github.com/VerlonRoelMBINGUI) <sub>&#64;VerlonRoelMBINGUI</sub> | **29** | 51 | <sub>Kigali, Rwanda</sub> |
-| 438 | [Ange Nicole Mukundwa](https://github.com/AngeNicole) <sub>&#64;AngeNicole</sub> | **29** | 45 | <sub>Rwanda</sub> |
-| 439 | [Leandre](https://github.com/dreking) <sub>&#64;dreking</sub> | **29** | 44 | <sub>Kigali, RW</sub> |
-| 440 | [Troy](https://github.com/iranzithierry) <sub>&#64;iranzithierry</sub> | **29** | 41 | <sub>Kigali, Rwanda</sub> |
+| 426 | [Troy](https://github.com/iranzithierry) <sub>&#64;iranzithierry</sub> | **30** | 41 | <sub>Kigali, Rwanda</sub> |
+| 427 | [Florien Niyongabo](https://github.com/wakaflorien) <sub>&#64;wakaflorien</sub> | **30** | 34 | <sub>Kigali, Nyarugenge</sub> |
+| 428 | [Linaa](https://github.com/Linaa0) <sub>&#64;Linaa0</sub> | **30** | 24 | <sub>Kigali, Rwanda</sub> |
+| 429 | [Iragena Aime Divin](https://github.com/aimedivin) <sub>&#64;aimedivin</sub> | **30** | 18 | <sub>Kigali,Rwanda</sub> |
+| 430 | [MUGISHA ISAAC](https://github.com/Mugisha-isaac) <sub>&#64;Mugisha-isaac</sub> | **29** | 198 | <sub>Rwanda</sub> |
+| 431 | [Kwizera Emmanuel](https://github.com/Emmanuel-kwizera) <sub>&#64;Emmanuel-kwizera</sub> | **29** | 150 | <sub>kigali Rwanda</sub> |
+| 432 | [Aristide ISINGIZWE](https://github.com/AristideI) <sub>&#64;AristideI</sub> | **29** | 145 | <sub>Rwanda</sub> |
+| 433 | [jodos](https://github.com/jodosjodos) <sub>&#64;jodosjodos</sub> | **29** | 121 | <sub>Nyanza , Rwanda</sub> |
+| 434 | [buildsbybega](https://github.com/gaellebega) <sub>&#64;gaellebega</sub> | **29** | 95 | <sub>Kigali,Rwanda</sub> |
+| 435 | [Kagheni mbale Christian](https://github.com/Kaghenimbale) <sub>&#64;Kaghenimbale</sub> | **29** | 73 | <sub>Rwanda kigali</sub> |
+| 436 | [Stanley Diki](https://github.com/standiki) <sub>&#64;standiki</sub> | **29** | 73 | <sub>Kigali, Rwanda</sub> |
+| 437 | [Christian&#95;t](https://github.com/christian783) <sub>&#64;christian783</sub> | **29** | 53 | <sub>Rwanda</sub> |
+| 438 | [Verlon Roel Mbingui](https://github.com/VerlonRoelMBINGUI) <sub>&#64;VerlonRoelMBINGUI</sub> | **29** | 51 | <sub>Kigali, Rwanda</sub> |
+| 439 | [Ange Nicole Mukundwa](https://github.com/AngeNicole) <sub>&#64;AngeNicole</sub> | **29** | 45 | <sub>Rwanda</sub> |
+| 440 | [Leandre](https://github.com/dreking) <sub>&#64;dreking</sub> | **29** | 44 | <sub>Kigali, RW</sub> |
 | 441 | [Teta Butera Nelly](https://github.com/nellybutera) <sub>&#64;nellybutera</sub> | **29** | 41 | <sub>Rwanda</sub> |
 | 442 | [Ivan Sugira](https://github.com/Navyn27) <sub>&#64;Navyn27</sub> | **29** | 38 | <sub>KIGALI - RWANDA</sub> |
 | 443 | [RUTARO NGABONZIZA Didace](https://github.com/Marvin1ngabo) <sub>&#64;Marvin1ngabo</sub> | **29** | 37 | <sub>Kigali</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,312 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,311 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

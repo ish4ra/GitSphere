@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>69</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FO.json">JSON</a>
 
 </div>
 
@@ -503,15 +503,6 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/SigmundurMorkore"><img src="https://avatars.githubusercontent.com/u/39065262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SigmundurMorkore"><b>Sigmundur Mørkøre</b></a><br><sub>&#64;SigmundurMorkore · 4 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/ingipingi"><img src="https://avatars.githubusercontent.com/u/6177153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ingipingi"><b>Ingi á Steinamørk</b></a><br><sub>&#64;ingipingi · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -520,13 +511,22 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/simunherm"><img src="https://avatars.githubusercontent.com/u/48226950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simunherm"><b>Símun Hermundarson</b></a><br><sub>&#64;simunherm · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/SigmundurMorkore"><img src="https://avatars.githubusercontent.com/u/39065262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SigmundurMorkore"><b>Sigmundur Mørkøre</b></a><br><sub>&#64;SigmundurMorkore · 4 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">57</td>

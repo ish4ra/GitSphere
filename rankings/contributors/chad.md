@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/fmarazi"><img src="https://avatars.githubusercontent.com/u/219822104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmarazi"><b>Florian Ndjerie Marazi</b></a><br><sub>&#64;fmarazi · 6 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/Khayarion"><img src="https://avatars.githubusercontent.com/u/67801684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khayarion"><b>Hamid</b></a><br><sub>&#64;Khayarion · 3 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">32</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/leScythekill"><img src="https://avatars.githubusercontent.com/u/72173884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leScythekill"><b>leScythekill</b></a><br><sub>&#64;leScythekill · 4 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
@@ -385,19 +394,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/ernestpayang"><img src="https://avatars.githubusercontent.com/u/101984164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ernestpayang"><b>HOUSSOUBE PAYANG Ernest</b></a><br><sub>&#64;ernestpayang · 4 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">26</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/fmarazi"><img src="https://avatars.githubusercontent.com/u/219822104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmarazi"><b>Florian Ndjerie Marazi</b></a><br><sub>&#64;fmarazi · 6 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

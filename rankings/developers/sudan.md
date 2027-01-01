@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 619</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1190,7 +1190,7 @@
 | 540 | [SiddiqHamed](https://github.com/SiddiqHamed) <sub>&#64;SiddiqHamed</sub> | **2** | 2 | <sub>Sudan , Khartoum</sub> |
 | 541 | [Albaraa Altjani Mohammed Osman](https://github.com/Winter-Soldier-Sp) <sub>&#64;Winter-Soldier-Sp</sub> | **2** | 2 | <sub>Sudan</sub> |
 | 542 | [Ali Alsmani](https://github.com/AliMAlsmani) <sub>&#64;AliMAlsmani</sub> | **2** | 1 | <sub>Sudan 🇸🇩</sub> |
-| 543 | [Ali Tajelsir](https://github.com/alitajelsir) <sub>&#64;alitajelsir</sub> | **2** | 1 | <sub>Khartoum, Sudan</sub> |
+| 543 | [Ali Alkurdi](https://github.com/alitajelsir) <sub>&#64;alitajelsir</sub> | **2** | 1 | <sub>Khartoum, Sudan</sub> |
 | 544 | [Aus-tin484](https://github.com/Aus-tin484) <sub>&#64;Aus-tin484</sub> | **2** | 1 | <sub>Juba south Sudan</sub> |
 | 545 | [DaliaOmarabi](https://github.com/DaliaOmarabi) <sub>&#64;DaliaOmarabi</sub> | **2** | 1 | <sub>Khartoum</sub> |
 | 546 | [Mario Mabuoch Ngor](https://github.com/mabuoch) <sub>&#64;mabuoch</sub> | **2** | 1 | <sub>Khartoum, Sudan</sub> |

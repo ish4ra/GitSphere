@@ -779,17 +779,17 @@
 | 145 | [Alejandro Dubon](https://github.com/DubAvenXP) <sub>&#64;DubAvenXP</sub> | **29** | 82 | <sub>Guatemala</sub> |
 | 146 | [Eduardo Barrios](https://github.com/EbarriosCode) <sub>&#64;EbarriosCode</sub> | **29** | 71 | <sub>Guatemala</sub> |
 | 147 | [Herman Morales](https://github.com/hackemateninja) <sub>&#64;hackemateninja</sub> | **29** | 64 | <sub>Guatemala</sub> |
-| 148 | [Kevin Lajpop](https://github.com/Adiel13) <sub>&#64;Adiel13</sub> | **29** | 61 | <sub>Guatemala</sub> |
-| 149 | [Randy López](https://github.com/ralfxdev) <sub>&#64;ralfxdev</sub> | **29** | 55 | <sub>Guatemala</sub> |
-| 150 | [Luis Saavedra](https://github.com/nriqu322) <sub>&#64;nriqu322</sub> | **29** | 51 | <sub>Guatemala</sub> |
-| 151 | [Luis Arana](https://github.com/LuisArana631) <sub>&#64;LuisArana631</sub> | **29** | 37 | <sub>Guatemala</sub> |
-| 152 | [Javier I. Hernández](https://github.com/Javier022) <sub>&#64;Javier022</sub> | **29** | 27 | <sub>Guatemala City</sub> |
-| 153 | [Luis Pérez](https://github.com/mrlpm) <sub>&#64;mrlpm</sub> | **29** | 27 | <sub>Guatemala</sub> |
-| 154 | [César Alejandro Sosa Enríquez](https://github.com/Alejandro5852) <sub>&#64;Alejandro5852</sub> | **29** | 17 | <sub>Guatemala</sub> |
-| 155 | [SER.LZB](https://github.com/Wilsmac) <sub>&#64;Wilsmac</sub> | **29** | 15 | <sub>Guatemala</sub> |
-| 156 | [Luis Alfredo Lemus Paz](https://github.com/luislemuspaz) <sub>&#64;luislemuspaz</sub> | **29** | 6 | <sub>Guatemala</sub> |
-| 157 | [Alejandro José Gómez Hernández](https://github.com/aleg001) <sub>&#64;aleg001</sub> | **28** | 114 | <sub>Guatemala</sub> |
-| 158 | [Didier Domínguez](https://github.com/dadu0699) <sub>&#64;dadu0699</sub> | **28** | 80 | <sub>Guatemala</sub> |
+| 148 | [Randy López](https://github.com/ralfxdev) <sub>&#64;ralfxdev</sub> | **29** | 55 | <sub>Guatemala</sub> |
+| 149 | [Luis Saavedra](https://github.com/nriqu322) <sub>&#64;nriqu322</sub> | **29** | 51 | <sub>Guatemala</sub> |
+| 150 | [Luis Arana](https://github.com/LuisArana631) <sub>&#64;LuisArana631</sub> | **29** | 37 | <sub>Guatemala</sub> |
+| 151 | [Javier I. Hernández](https://github.com/Javier022) <sub>&#64;Javier022</sub> | **29** | 27 | <sub>Guatemala City</sub> |
+| 152 | [Luis Pérez](https://github.com/mrlpm) <sub>&#64;mrlpm</sub> | **29** | 27 | <sub>Guatemala</sub> |
+| 153 | [César Alejandro Sosa Enríquez](https://github.com/Alejandro5852) <sub>&#64;Alejandro5852</sub> | **29** | 17 | <sub>Guatemala</sub> |
+| 154 | [SER.LZB](https://github.com/Wilsmac) <sub>&#64;Wilsmac</sub> | **29** | 15 | <sub>Guatemala</sub> |
+| 155 | [Luis Alfredo Lemus Paz](https://github.com/luislemuspaz) <sub>&#64;luislemuspaz</sub> | **29** | 6 | <sub>Guatemala</sub> |
+| 156 | [Alejandro José Gómez Hernández](https://github.com/aleg001) <sub>&#64;aleg001</sub> | **28** | 114 | <sub>Guatemala</sub> |
+| 157 | [Didier Domínguez](https://github.com/dadu0699) <sub>&#64;dadu0699</sub> | **28** | 80 | <sub>Guatemala</sub> |
+| 158 | [Kevin Lajpop](https://github.com/Adiel13) <sub>&#64;Adiel13</sub> | **28** | 61 | <sub>Guatemala</sub> |
 | 159 | [Alexis Borges](https://github.com/alextuadev) <sub>&#64;alextuadev</sub> | **28** | 59 | <sub>Guatemala, Guatemala</sub> |
 | 160 | [Jose Ordoñez](https://github.com/josema88) <sub>&#64;josema88</sub> | **28** | 55 | <sub>Guatemala</sub> |
 | 161 | [Carlos Moreno](https://github.com/clmoreno) <sub>&#64;clmoreno</sub> | **28** | 45 | <sub>Guatemala city</sub> |
@@ -953,7 +953,7 @@
 | 311 | [Diana de León](https://github.com/dianaxime) <sub>&#64;dianaxime</sub> | **17** | 73 | <sub>Guatemala</sub> |
 | 312 | [Carlos Soto](https://github.com/Desconocido502) <sub>&#64;Desconocido502</sub> | **17** | 64 | <sub>Guatemala City, Guatemala</sub> |
 | 313 | [Roberto SLopez](https://github.com/roberto-slopez) <sub>&#64;roberto-slopez</sub> | **17** | 63 | <sub>Guatemala</sub> |
-| 314 | [Ruldin Ayala](https://github.com/ruldin) <sub>&#64;ruldin</sub> | **17** | 61 | <sub>Guatemala</sub> |
+| 314 | [Ruldin Ayala](https://github.com/ruldin) <sub>&#64;ruldin</sub> | **17** | 63 | <sub>Guatemala</sub> |
 | 315 | [Enner Mendizabal](https://github.com/ennero) <sub>&#64;ennero</sub> | **17** | 55 | <sub>Guatemala, Guatemala city</sub> |
 | 316 | [Pablo Muralles](https://github.com/PabloMuralles) <sub>&#64;PabloMuralles</sub> | **17** | 41 | <sub>Guatemala City</sub> |
 | 317 | [Luis Ramos](https://github.com/guicho0601) <sub>&#64;guicho0601</sub> | **17** | 39 | <sub>Guatemala</sub> |

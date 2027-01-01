@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bxcodec"><img src="https://avatars.githubusercontent.com/u/11002383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bxcodec"><b>Iman Tumorang</b></a><br><sub>&#64;bxcodec</sub></td>
-<td align="right"><b>997</b></td>
+<td align="right"><b>996</b></td>
 <td align="right">41</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/antonarhipov"><img src="https://avatars.githubusercontent.com/u/177047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonarhipov"><b>Anton Arhipov</b></a><br><sub>&#64;antonarhipov</sub></td>
-<td align="right"><b>633</b></td>
+<td align="right"><b>634</b></td>
 <td align="right">106</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/girishramnani"><img src="https://avatars.githubusercontent.com/u/6551988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/girishramnani"><b>Girish Ramnani</b></a><br><sub>&#64;girishramnani</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">90</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -776,12 +776,12 @@
 | 142 | [Sander Saares](https://github.com/sandersaares) <sub>&#64;sandersaares</sub> | **74** | 90 | <sub>Estonia</sub> |
 | 143 | [Ömer Faruk YILDIRIM](https://github.com/mervfar) <sub>&#64;mervfar</sub> | **73** | 60 | <sub>Tallinn</sub> |
 | 144 | [Mattia Marchese](https://github.com/FLAK-ZOSO) <sub>&#64;FLAK-ZOSO</sub> | **73** | 55 | <sub>Tallinn</sub> |
-| 145 | [Leo Nikkilä](https://github.com/lnikkila) <sub>&#64;lnikkila</sub> | **73** | 15 | <sub>Tallinn, Estonia</sub> |
-| 146 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 115 | <sub>Tallinn, Estonia</sub> |
-| 147 | [Tony Benoy](https://github.com/tonybenoy) <sub>&#64;tonybenoy</sub> | **72** | 114 | <sub>Tallinn, Estonia</sub> |
-| 148 | [Marcelo Barbosa](https://github.com/firemanxbr) <sub>&#64;firemanxbr</sub> | **72** | 108 | <sub>Järveküla - Estonia</sub> |
-| 149 | [Andres Vahter](https://github.com/andresv) <sub>&#64;andresv</sub> | **72** | 74 | <sub>Estonia</sub> |
-| 150 | [Romet Tagobert](https://github.com/amPerl) <sub>&#64;amPerl</sub> | **72** | 39 | <sub>Estonia</sub> |
+| 145 | [Romet Tagobert](https://github.com/amPerl) <sub>&#64;amPerl</sub> | **73** | 39 | <sub>Estonia</sub> |
+| 146 | [Leo Nikkilä](https://github.com/lnikkila) <sub>&#64;lnikkila</sub> | **73** | 15 | <sub>Tallinn, Estonia</sub> |
+| 147 | [Arti Zirk](https://github.com/artizirk) <sub>&#64;artizirk</sub> | **72** | 115 | <sub>Tallinn, Estonia</sub> |
+| 148 | [Tony Benoy](https://github.com/tonybenoy) <sub>&#64;tonybenoy</sub> | **72** | 114 | <sub>Tallinn, Estonia</sub> |
+| 149 | [Marcelo Barbosa](https://github.com/firemanxbr) <sub>&#64;firemanxbr</sub> | **72** | 108 | <sub>Järveküla - Estonia</sub> |
+| 150 | [Andres Vahter](https://github.com/andresv) <sub>&#64;andresv</sub> | **72** | 74 | <sub>Estonia</sub> |
 | 151 | [Anton Egorov](https://github.com/satyrius) <sub>&#64;satyrius</sub> | **72** | 26 | <sub>Tallinn, Estonia</sub> |
 | 152 | [Kaido Järvemets](https://github.com/Kaidja) <sub>&#64;Kaidja</sub> | **72** | 17 | <sub>Estonia</sub> |
 | 153 | [Mike Hoolehan](https://github.com/ilikerobots) <sub>&#64;ilikerobots</sub> | **71** | 81 | <sub>Tallinn, Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 72 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,031 followers</sub></td>
+<td><a href="https://github.com/CrisLottz"><img src="https://avatars.githubusercontent.com/u/106290528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrisLottz"><b>Cris Lottz</b></a><br><sub>&#64;CrisLottz · 2,029 followers</sub></td>
 <td align="right"><b>1,662</b></td>
 <td align="right">959</td>
 <td align="right">418</td>
@@ -958,15 +958,15 @@
 | 122 | [Samuel Barberena](https://github.com/SamBarFu) <sub>&#64;SamBarFu</sub> | **284** | 259 | 14 | 10 | 1 |
 | 123 | [Jose](https://github.com/jdramos) <sub>&#64;jdramos</sub> | **276** | 268 | 0 | 0 | 0 |
 | 124 | [Juan Sobalvarro](https://github.com/JuanSobalvarro) <sub>&#64;JuanSobalvarro</sub> | **275** | 244 | 10 | 0 | 9 |
-| 125 | [juan roman romero mejia](https://github.com/RomanVark) <sub>&#64;RomanVark</sub> | **269** | 218 | 4 | 0 | 0 |
-| 126 | [Adrián David Laínez Hernández](https://github.com/SProtector04) <sub>&#64;SProtector04</sub> | **265** | 235 | 17 | 1 | 0 |
-| 127 | [Jose Salgado](https://github.com/EtherealWeb5167) <sub>&#64;EtherealWeb5167</sub> | **265** | 195 | 60 | 0 | 0 |
-| 128 | [Free 公園](https://github.com/FreeAoi) <sub>&#64;FreeAoi</sub> | **260** | 248 | 4 | 6 | 0 |
-| 129 | [Esmir Roque Castellano](https://github.com/castellano17) <sub>&#64;castellano17</sub> | **260** | 222 | 29 | 0 | 0 |
-| 130 | [Carlos Andrés Perez Ubeda](https://github.com/cswni) <sub>&#64;cswni</sub> | **255** | 215 | 31 | 0 | 0 |
+| 125 | [Carlos Andrés Perez Ubeda](https://github.com/cswni) <sub>&#64;cswni</sub> | **271** | 230 | 31 | 0 | 0 |
+| 126 | [juan roman romero mejia](https://github.com/RomanVark) <sub>&#64;RomanVark</sub> | **269** | 218 | 4 | 0 | 0 |
+| 127 | [Adrián David Laínez Hernández](https://github.com/SProtector04) <sub>&#64;SProtector04</sub> | **265** | 235 | 17 | 1 | 0 |
+| 128 | [Jose Salgado](https://github.com/EtherealWeb5167) <sub>&#64;EtherealWeb5167</sub> | **265** | 195 | 60 | 0 | 0 |
+| 129 | [Free 公園](https://github.com/FreeAoi) <sub>&#64;FreeAoi</sub> | **260** | 248 | 4 | 6 | 0 |
+| 130 | [Esmir Roque Castellano](https://github.com/castellano17) <sub>&#64;castellano17</sub> | **260** | 222 | 29 | 0 | 0 |
 | 131 | [Mauro Delgado](https://github.com/masodel) <sub>&#64;masodel</sub> | **254** | 205 | 18 | 0 | 0 |
 | 132 | [Reyes Studio](https://github.com/Waljrg) <sub>&#64;Waljrg</sub> | **253** | 247 | 0 | 0 | 0 |
-| 133 | [Gabriel Guerrero](https://github.com/GuerreroG01) <sub>&#64;GuerreroG01</sub> | **251** | 245 | 0 | 0 | 0 |
+| 133 | [Gabriel Guerrero](https://github.com/GuerreroG01) <sub>&#64;GuerreroG01</sub> | **250** | 244 | 0 | 0 | 0 |
 | 134 | [David Antonio Gonzalez](https://github.com/dvg2311a) <sub>&#64;dvg2311a</sub> | **249** | 243 | 1 | 0 | 0 |
 | 135 | [NickTorrez](https://github.com/NickTorrez) <sub>&#64;NickTorrez</sub> | **249** | 241 | 0 | 0 | 0 |
 | 136 | [Cristian Rojas](https://github.com/RojasCristianE) <sub>&#64;RojasCristianE</sub> | **249** | 208 | 3 | 6 | 18 |
@@ -1107,11 +1107,11 @@
 | 263 | [Rojer](https://github.com/Spastio14) <sub>&#64;Spastio14</sub> | **111** | 81 | 25 | 0 | 0 |
 | 264 | [Erickson Andrés López](https://github.com/Andres18-pixel) <sub>&#64;Andres18-pixel</sub> | **110** | 88 | 1 | 0 | 0 |
 | 265 | [Franya Gutierrez](https://github.com/franygutz) <sub>&#64;franygutz</sub> | **108** | 89 | 3 | 0 | 0 |
-| 266 | [Katherine Delgado](https://github.com/Kate505) <sub>&#64;Kate505</sub> | **108** | 89 | 18 | 0 | 0 |
-| 267 | [Franklin Tardencilla](https://github.com/FranTar1991) <sub>&#64;FranTar1991</sub> | **107** | 98 | 0 | 0 | 0 |
-| 268 | [Kevin Aguilar](https://github.com/AguilarKevin) <sub>&#64;AguilarKevin</sub> | **106** | 99 | 0 | 1 | 0 |
-| 269 | [Gerald Aburto Urroz](https://github.com/gerabu) <sub>&#64;gerabu</sub> | **105** | 92 | 6 | 0 | 0 |
-| 270 | [Carlos M](https://github.com/Cema2019) <sub>&#64;Cema2019</sub> | **105** | 90 | 12 | 1 | 0 |
+| 266 | [Franklin Tardencilla](https://github.com/FranTar1991) <sub>&#64;FranTar1991</sub> | **107** | 98 | 0 | 0 | 0 |
+| 267 | [Kevin Aguilar](https://github.com/AguilarKevin) <sub>&#64;AguilarKevin</sub> | **106** | 99 | 0 | 1 | 0 |
+| 268 | [Gerald Aburto Urroz](https://github.com/gerabu) <sub>&#64;gerabu</sub> | **105** | 92 | 6 | 0 | 0 |
+| 269 | [Carlos M](https://github.com/Cema2019) <sub>&#64;Cema2019</sub> | **105** | 90 | 12 | 1 | 0 |
+| 270 | [Katherine Delgado](https://github.com/Kate505) <sub>&#64;Kate505</sub> | **105** | 86 | 18 | 0 | 0 |
 | 271 | [Everts Chavez](https://github.com/300Ech) <sub>&#64;300Ech</sub> | **104** | 96 | 0 | 0 | 0 |
 | 272 | [Matthew Reyes](https://github.com/Bymatt10) <sub>&#64;Bymatt10</sub> | **104** | 87 | 0 | 0 | 0 |
 | 273 | [Lester Antonio Rodríguez Tenorio](https://github.com/LRodriguez30) <sub>&#64;LRodriguez30</sub> | **104** | 87 | 4 | 0 | 0 |

@@ -117,20 +117,20 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sfoulad"><img src="https://avatars.githubusercontent.com/u/53208725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sfoulad"><b>Sameh Foulad</b></a><br><sub>&#64;sfoulad · 7 followers</sub></td>
-<td align="right"><b>1,343</b></td>
-<td align="right">694</td>
-<td align="right">628</td>
+<td align="right"><b>1,426</b></td>
+<td align="right">695</td>
+<td align="right">710</td>
 <td align="right">5</td>
 <td align="right">7</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Omix01"><img src="https://avatars.githubusercontent.com/u/126881332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Omix01"><b>Omix01</b></a><br><sub>&#64;Omix01 · 9 followers</sub></td>
-<td align="right"><b>1,148</b></td>
-<td align="right">121</td>
-<td align="right">143</td>
+<td align="right"><b>1,246</b></td>
+<td align="right">191</td>
+<td align="right">168</td>
 <td align="right">0</td>
-<td align="right">873</td>
+<td align="right">874</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1583,15 +1583,15 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mohamed Hammad](https://github.com/UnbreakableMJ) <sub>&#64;UnbreakableMJ</sub> | **1,340** | #4 |
-| 🥈 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **695** | #3 |
-| 🥉 | [Sameh Foulad](https://github.com/sfoulad) <sub>&#64;sfoulad</sub> | **628** | #11 |
+| 🥈 | [Sameh Foulad](https://github.com/sfoulad) <sub>&#64;sfoulad</sub> | **710** | #11 |
+| 🥉 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **695** | #3 |
 | 4 | [Fatema Maitham](https://github.com/fatema-maitham) <sub>&#64;fatema-maitham</sub> | **282** | #6 |
 | 5 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **247** | #9 |
 | 6 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **198** | #5 |
 | 7 | [Mahmood Alhawaj](https://github.com/Ma-hawaj) <sub>&#64;Ma-hawaj</sub> | **194** | #47 |
 | 8 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **182** | #8 |
-| 9 | [Ali Almahoozi](https://github.com/mahoozi97) <sub>&#64;mahoozi97</sub> | **161** | #20 |
-| 10 | [Omix01](https://github.com/Omix01) <sub>&#64;Omix01</sub> | **143** | #12 |
+| 9 | [Omix01](https://github.com/Omix01) <sub>&#64;Omix01</sub> | **168** | #12 |
+| 10 | [Ali Almahoozi](https://github.com/mahoozi97) <sub>&#64;mahoozi97</sub> | **161** | #20 |
 
 </details>
 
@@ -1618,7 +1618,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Omix01](https://github.com/Omix01) <sub>&#64;Omix01</sub> | **873** | #12 |
+| 🥇 | [Omix01](https://github.com/Omix01) <sub>&#64;Omix01</sub> | **874** | #12 |
 | 🥈 | [Khalil Khunji](https://github.com/KhalilKhunji) <sub>&#64;KhalilKhunji</sub> | **328** | #57 |
 | 🥉 | [Ahmed Alsaffaf](https://github.com/A-Alsaffaf) <sub>&#64;A-Alsaffaf</sub> | **167** | #28 |
 | 4 | [Muhammad Abubakar](https://github.com/Abubakarstu) <sub>&#64;Abubakarstu</sub> | **90** | #64 |

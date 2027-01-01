@@ -157,101 +157,101 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/sunilding1999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunilding1999/sql-compare-15-pro"><b>sunilding1999/sql-compare-15-pro</b></a><br><sub>Compares schema and data across SQL Server databases, generates migration scripts, and highlights drift in the Windows…</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">21</td>
+<td><img src="https://github.com/PutraRamos76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PutraRamos76/soundiron-olympus-mini-light"><b>PutraRamos76/soundiron-olympus-mini-light</b></a><br><sub>For film composers on a tight budget, Soundiron Olympus Mini Light is the Windows library that delivers compact choir a…</sub></td>
+<td align="right"><b>174</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/Bereky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bereky/mern-ecommerce"><b>Bereky/mern-ecommerce</b></a><br><sub>Ecommerce application &#124; React &#124; Node &#124; Express &#124; MongoDB &#124; MERN</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Estifanos12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Estifanos12/OpenType"><b>Estifanos12/OpenType</b></a><br><sub>A minimalistic typing speed testing app</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">23</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/PutraRamos76.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PutraRamos76/soundiron-olympus-mini-light"><b>PutraRamos76/soundiron-olympus-mini-light</b></a><br><sub>For film composers on a tight budget, Soundiron Olympus Mini Light is the Windows library that delivers compact choir a…</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/pm3"><b>frectonz/pm3</b></a><br><sub>A process manager with TOML configuration.</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/betsha1830.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betsha1830/navispot"><b>betsha1830/navispot</b></a><br><sub>Export Spotify playlists to Navidrome.</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/yilkalargaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yilkalargaw/org-auto-tangle"><b>yilkalargaw/org-auto-tangle</b></a><br><sub>a simple emacs package to allow org file tangling upon save</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">17</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/daveragos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daveragos/telegrive"><b>daveragos/telegrive</b></a><br><sub>Your Telegram account as an unlimited drive, with automatic photo backup.</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">17</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/frectonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frectonz/penny"><b>frectonz/penny</b></a><br><sub>Serverless for your servers.</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">5</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/codingWithElias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codingWithElias/Login-System-PHP-and-MYSQL"><b>codingWithElias/Login-System-PHP-and-MYSQL</b></a><br><sub>Login System Using PHP and MYSQL</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">119</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Markstudio08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Markstudio08/ableton-live-12-education"><b>Markstudio08/ableton-live-12-education</b></a><br><sub>Arranges MIDI clips, edits warp markers and exports lesson projects from the Windows classroom build of Ableton Live 12…</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/telegram-member-scraper-adder"><b>YafetGetu/telegram-member-scraper-adder</b></a><br><sub>Free Telegram Member Manager(adder/scraper) - A Python tool for educational API learning. Includes member scraping and…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Muller9596.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muller9596/foxigrow"><b>Muller9596/foxigrow</b></a><br><sub>http://github.com/pacifio/atlas</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/NativeChat"><b>dagmawibabi/NativeChat</b></a><br><sub>NativeChat is a powerful application designed to bring seamless, context-aware interactions to your mobile device. Usin…</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">18</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/sunilding1999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunilding1999/sql-compare-15-pro"><b>sunilding1999/sql-compare-15-pro</b></a><br><sub>Compares schema and data across SQL Server databases, generates migration scripts, and highlights drift in the Windows…</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -740,12 +740,12 @@
 | TypeScript | 9 | ████▊ | 1.0k | #12 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | No language detected | 8 | ████▎ | 739 | #15 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 6 | ███▎ | 376 | #65 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
-| JavaScript | 4 | ██▏ | 370 | #20 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
+| JavaScript | 4 | ██▏ | 370 | #22 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 953 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |
 | Svelte | 2 | █▏ | 192 | #36 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
 | Java | 1 | ▌ | 240 | #14 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
-| Emacs Lisp | 1 | ▌ | 156 | #25 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
+| Emacs Lisp | 1 | ▌ | 156 | #26 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
 | Go | 1 | ▌ | 92 | #43 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #45 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #55 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |

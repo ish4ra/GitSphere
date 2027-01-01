@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/bytelabwind44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytelabwind44/libreoffice-still-24"><b>bytelabwind44/libreoffice-still-24</b></a><br><sub>LibreOffice Still 24 is an office productivity suite for documents, spreadsheets and presentations. Includes Writer wor…</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/mehmerey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mehmerey/komodo-ide-12"><b>mehmerey/komodo-ide-12</b></a><br><sub>Edits code across multiple languages with syntax checking, debugging and version control integration in the Windows IDE…</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/ngonzalvez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ngonzalvez/rest-facade"><b>ngonzalvez/rest-facade</b></a><br><sub>Node.js module that abstracts the process of consuming a REST endpoint.</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
+<td><img src="https://github.com/Alekseevpaula2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alekseevpaula2000/sharepoint-sync-client"><b>Alekseevpaula2000/sharepoint-sync-client</b></a><br><sub>Sharepoint Sync Client; document library sync tool for the Windows desktop; selective folder sync, offline file access…</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite-plugin-full-reload"><b>ElMassimo/vite-plugin-full-reload</b></a><br><sub>♻️ Automatically reload the page when files are modified</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/titoBouzout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titoBouzout/EncodingHelper"><b>titoBouzout/EncodingHelper</b></a><br><sub>Guess encoding of files, show in status bar, convert to UTF-8 from a variete of encodings..</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/damiansire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damiansire/web-worker-patterns"><b>damiansire/web-worker-patterns</b></a><br><sub>An interactive platform demonstrating advanced Web Worker patterns and architectural strategies.</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/santimattius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/santimattius/structured-coroutines"><b>santimattius/structured-coroutines</b></a><br><sub>The definitive toolkit for enforcing safety, predictability, and efficiency in Kotlin Coroutines.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/oj_serializers"><b>ElMassimo/oj&#95;serializers</b></a><br><sub>⚡️ Faster JSON serialization for Ruby on Rails. Easily migrate away from Active Model Serializers.</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">10</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/germanalvarez15.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/germanalvarez15/nfsmw-vita"><b>germanalvarez15/nfsmw-vita</b></a><br><sub>Need for Speed: Most Wanted (PS2) port to PS Vita</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/creyesp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creyesp/Awesome-recsys"><b>creyesp/Awesome-recsys</b></a><br><sub>Curated list of recommnedation system topics</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/mollerjorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mollerjorge/gulpie-web"><b>mollerjorge/gulpie-web</b></a><br><sub>This is the marketing site for a fictitious company called Gulpie</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">18</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/pln-fing-udelar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pln-fing-udelar/fast-krippendorff"><b>pln-fing-udelar/fast-krippendorff</b></a><br><sub>Fast computation of Krippendorff&#39;s alpha agreement measure in Python.</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">20</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/ionic-forms-and-validations"><b>ionicthemes/ionic-forms-and-validations</b></a><br><sub>📝 Ionic Tutorial - Learn to use Forms and Validations in Ionic Angular apps. Get a FREE Ionic 5 Forms Starter App and…</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/celador.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celador/ForceCode"><b>celador/ForceCode</b></a><br><sub>ForceCode is a Visual Studio Code extension for Salesforce development</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">66</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ElMassimo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ElMassimo/vite-plugin-environment"><b>ElMassimo/vite-plugin-environment</b></a><br><sub>Easily expose environment variables in Vite.js</sub></td>
-<td align="right"><b>161</b></td>
-<td align="right">10</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/kohesive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kohesive/kovert"><b>kohesive/kovert</b></a><br><sub>The invisible REST and web framework</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">10</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/cyanogilvie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyanogilvie/Tcl.js"><b>cyanogilvie/Tcl.js</b></a><br><sub>Javascript implementation of the Tcl language</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">6</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,24 @@
 ## 🧩 By language
 
 <details>
-<summary><b>25 languages</b> — led by TypeScript (20 repositories)</summary>
+<summary><b>25 languages</b> — led by TypeScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 20 | ████████ | 29k | #1 <a href="https://github.com/diegomura/react-pdf">diegomura/react-pdf</a> |
-| Python | 17 | ██████▊ | 13k | #3 <a href="https://github.com/omab/python-social-auth">omab/python-social-auth</a> |
-| JavaScript | 15 | ██████ | 5.7k | #14 <a href="https://github.com/hernansartorio/react-nice-dates">hernansartorio/react-nice-dates</a> |
-| Rust | 7 | ██▊ | 3.4k | #18 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
+| TypeScript | 19 | ████████ | 29k | #1 <a href="https://github.com/diegomura/react-pdf">diegomura/react-pdf</a> |
+| Python | 17 | ███████▏ | 13k | #3 <a href="https://github.com/omab/python-social-auth">omab/python-social-auth</a> |
+| JavaScript | 14 | █████▉ | 5.5k | #14 <a href="https://github.com/hernansartorio/react-nice-dates">hernansartorio/react-nice-dates</a> |
+| Rust | 10 | ████▎ | 4.0k | #18 <a href="https://github.com/Spandey399/ansys-sherlock-2024">Spandey399/ansys-sherlock-2024</a> |
 | Ruby | 4 | █▋ | 2.3k | #9 <a href="https://github.com/ElMassimo/vite_ruby">ElMassimo/vite&#95;ruby</a> |
 | Shell | 4 | █▋ | 2.0k | #11 <a href="https://github.com/pote/gpm">pote/gpm</a> |
 | C# | 4 | █▋ | 1.3k | #32 <a href="https://github.com/HorusSoftwareUY/Xamarin.Forms.Skeleton">HorusSoftwareUY/Xamarin.Forms.Skeleton</a> |
 | Swift | 3 | █▎ | 2.8k | #6 <a href="https://github.com/itaybre/CameraController">itaybre/CameraController</a> |
 | No language detected | 3 | █▎ | 1.3k | #20 <a href="https://github.com/mathiasuy/Soluciones-Klenberg">mathiasuy/Soluciones-Klenberg</a> |
 | HTML | 3 | █▎ | 1.1k | #19 <a href="https://github.com/zzseba78/Kick-Off">zzseba78/Kick-Off</a> |
-| Kotlin | 3 | █▎ | 565 | #65 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
-| Jupyter Notebook | 2 | ▊ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
-| C++ | 2 | ▊ | 861 | #23 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
-| Clojure | 2 | ▊ | 365 | #81 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
+| Jupyter Notebook | 2 | ▉ | 1.8k | #15 <a href="https://github.com/gmonce/scikit-learn-book">gmonce/scikit-learn-book</a> |
+| C++ | 2 | ▉ | 861 | #23 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
+| Kotlin | 2 | ▉ | 406 | #65 <a href="https://github.com/kohesive/injekt">kohesive/injekt</a> |
+| Clojure | 2 | ▉ | 365 | #81 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
 | Dart | 1 | ▍ | 1.4k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
 | Batchfile | 1 | ▍ | 816 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
 | PHP | 1 | ▍ | 682 | #22 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 159 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 162 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
 - **Location discovery:** term 12 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

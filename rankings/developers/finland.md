@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/mxgmn"><img src="https://avatars.githubusercontent.com/u/14931730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxgmn"><b>Maxim Gumin</b></a><br><sub>&#64;mxgmn</sub></td>
-<td align="right"><b>2,485</b></td>
+<td align="right"><b>2,487</b></td>
 <td align="right">9</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><a href="https://github.com/unitycoder"><img src="https://avatars.githubusercontent.com/u/5438317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unitycoder"><b>mika</b></a><br><sub>&#64;unitycoder</sub></td>
 <td align="right"><b>1,014</b></td>
-<td align="right">4,910</td>
+<td align="right">4,913</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/mavi888"><img src="https://avatars.githubusercontent.com/u/7993283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mavi888"><b>Mavi</b></a><br><sub>&#64;mavi888</sub></td>
-<td align="right"><b>993</b></td>
+<td align="right"><b>992</b></td>
 <td align="right">192</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Larhzu"><img src="https://avatars.githubusercontent.com/u/120408189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Larhzu"><b>Lasse Collin</b></a><br><sub>&#64;Larhzu</sub></td>
-<td align="right"><b>805</b></td>
+<td align="right"><b>806</b></td>
 <td align="right">1</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/PetteriAimonen"><img src="https://avatars.githubusercontent.com/u/922265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetteriAimonen"><b>Petteri Aimonen</b></a><br><sub>&#64;PetteriAimonen</sub></td>
 <td align="right"><b>375</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Jyväskylä, Finland</sub></td>
 </tr>
 <tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

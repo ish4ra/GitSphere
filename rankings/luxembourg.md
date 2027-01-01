@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/Mitchell592.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mitchell592/suitcase-fusion-22"><b>Mitchell592/suitcase-fusion-22</b></a><br><sub>For graphic designers managing large font libraries, Suitcase Fusion 22 activates, organizes, and auto-activates fonts…</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/leobenkel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leobenkel/ZparkIO"><b>leobenkel/ZparkIO</b></a><br><sub>Boiler plate framework to use Spark and ZIO together.</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">29</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jbszczepaniak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbszczepaniak/spotify-cli"><b>jbszczepaniak/spotify-cli</b></a><br><sub>Terminal client for Spotify</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/gz_moveit2_examples"><b>AndrejOrsula/gz&#95;moveit2&#95;examples</b></a><br><sub>C++ &amp; Python examples of using MoveIt 2 inside Gazebo</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/gene"><b>0xrawsec/gene</b></a><br><sub>Signature engine for all your logs</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">18</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/0xrawsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xrawsec/golang-evtx"><b>0xrawsec/golang-evtx</b></a></td>
 <td align="right"><b>171</b></td>
 <td align="right">29</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/tinesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tinesoft/ngx-cookieconsent"><b>tinesoft/ngx-cookieconsent</b></a><br><sub>Cookie :cookie: Consent module for Angular.</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">31</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/boringthegod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boringthegod/postmaniac"><b>boringthegod/postmaniac</b></a><br><sub>Postman OSINT tool to extract creds, token, username, email &amp; more from Postman Public Workspaces</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">18</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by Python (21 repositories)</summary>
+<summary><b>24 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 21 | ████████ | 37k | #1 <a href="https://github.com/RunaCapital/awesome-oss-alternatives">RunaCapital/awesome-oss-alternatives</a> |
-| No language detected | 9 | ███▍ | 16k | #2 <a href="https://github.com/255kb/stack-on-a-budget">255kb/stack-on-a-budget</a> |
-| Go | 8 | ███ | 6.3k | #7 <a href="https://github.com/qdm12/ddns-updater">qdm12/ddns-updater</a> |
-| PHP | 7 | ██▋ | 2.7k | #20 <a href="https://github.com/alaouy/YouTube">alaouy/YouTube</a> |
-| TypeScript | 6 | ██▎ | 11k | #4 <a href="https://github.com/mockoon/mockoon">mockoon/mockoon</a> |
-| Rust | 6 | ██▎ | 4.2k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
-| Java | 5 | █▉ | 7.6k | #6 <a href="https://github.com/Vedenin/useful-java-links">Vedenin/useful-java-links</a> |
-| C++ | 5 | █▉ | 2.5k | #14 <a href="https://github.com/kimwalisch/primesieve">kimwalisch/primesieve</a> |
-| JavaScript | 4 | █▌ | 2.0k | #13 <a href="https://github.com/koosoli/ESPHomeDesigner">koosoli/ESPHomeDesigner</a> |
-| C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
-| C | 4 | █▌ | 1.2k | #32 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
-| Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
-| HTML | 3 | █▏ | 651 | #64 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
+| Python | 20 | ████████ | 36k | #1 <a href="https://github.com/RunaCapital/awesome-oss-alternatives">RunaCapital/awesome-oss-alternatives</a> |
+| No language detected | 9 | ███▋ | 16k | #2 <a href="https://github.com/255kb/stack-on-a-budget">255kb/stack-on-a-budget</a> |
+| Go | 8 | ███▎ | 6.3k | #7 <a href="https://github.com/qdm12/ddns-updater">qdm12/ddns-updater</a> |
+| Rust | 7 | ██▊ | 4.4k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
+| PHP | 7 | ██▊ | 2.7k | #20 <a href="https://github.com/alaouy/YouTube">alaouy/YouTube</a> |
+| TypeScript | 6 | ██▍ | 11k | #4 <a href="https://github.com/mockoon/mockoon">mockoon/mockoon</a> |
+| Java | 5 | ██ | 7.6k | #6 <a href="https://github.com/Vedenin/useful-java-links">Vedenin/useful-java-links</a> |
+| C++ | 5 | ██ | 2.5k | #14 <a href="https://github.com/kimwalisch/primesieve">kimwalisch/primesieve</a> |
+| JavaScript | 4 | █▋ | 2.0k | #13 <a href="https://github.com/koosoli/ESPHomeDesigner">koosoli/ESPHomeDesigner</a> |
+| C# | 4 | █▋ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
+| C | 4 | █▋ | 1.2k | #32 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
+| Swift | 3 | █▎ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
+| HTML | 3 | █▎ | 651 | #64 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
 | CSS | 2 | ▊ | 1.3k | #18 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
 | Pascal | 2 | ▊ | 634 | #47 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
@@ -755,7 +755,7 @@
 | Visual Basic .NET | 1 | ▍ | 216 | #79 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
 | Svelte | 1 | ▍ | 214 | #82 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
 | Prolog | 1 | ▍ | 211 | #84 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
-| Scala | 1 | ▍ | 176 | #94 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
+| Scala | 1 | ▍ | 176 | #95 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 168 stars; 147 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 170 stars; 148 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

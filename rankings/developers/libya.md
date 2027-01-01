@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/Wefaq-Bakkar"><img src="https://avatars.githubusercontent.com/u/81031971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wefaq-Bakkar"><b>Wefaq Bakkar</b></a><br><sub>&#64;Wefaq-Bakkar</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">7</td>
-<td><sub>Libya Tripoli</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/Laith-o1"><img src="https://avatars.githubusercontent.com/u/40047343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laith-o1"><b>Laith Alferjani</b></a><br><sub>&#64;Laith-o1</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">15</td>
 <td><sub>Benghazi, Libya</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/Wefaq-Bakkar"><img src="https://avatars.githubusercontent.com/u/81031971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wefaq-Bakkar"><b>Wefaq Bakkar</b></a><br><sub>&#64;Wefaq-Bakkar</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">7</td>
+<td><sub>Libya Tripoli</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -1675,7 +1675,7 @@
 | Libya - Tripoli | 11 | ▌ | #49 <a href="https://github.com/lKryml">&#64;lKryml</a> |
 | Libya-Tripoli | 10 | ▍ | #105 <a href="https://github.com/Walid-Fahig">&#64;Walid-Fahig</a> |
 | Misrata | 10 | ▍ | #169 <a href="https://github.com/abdullatif-alsnousi">&#64;abdullatif-alsnousi</a> |
-| Libya Tripoli | 8 | ▍ | #69 <a href="https://github.com/Wefaq-Bakkar">&#64;Wefaq-Bakkar</a> |
+| Libya Tripoli | 8 | ▍ | #70 <a href="https://github.com/Wefaq-Bakkar">&#64;Wefaq-Bakkar</a> |
 | Zliten | 6 | ▎ | #243 <a href="https://github.com/attayeb">&#64;attayeb</a> |
 | ليبيا | 5 | ▎ | #824 <a href="https://github.com/abdofull">&#64;abdofull</a> |
 | Benghazi - Libya | 4 | ▏ | #30 <a href="https://github.com/hamedelasma">&#64;hamedelasma</a> |

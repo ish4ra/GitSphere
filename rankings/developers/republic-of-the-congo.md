@@ -981,20 +981,20 @@
 | 339 | [MESSI MBOLA](https://github.com/messimbola54-collab) <sub>&#64;messimbola54-collab</sub> | **1** | 5 | <sub>Congo-Brazzaville</sub> |
 | 340 | [Messie ONGOA](https://github.com/mondesirongoa) <sub>&#64;mondesirongoa</sub> | **1** | 5 | <sub>Brazzaville,Congo</sub> |
 | 341 | [Ben](https://github.com/omangaben) <sub>&#64;omangaben</sub> | **1** | 5 | <sub>Goma DR Congo</sub> |
-| 342 | [arian](https://github.com/arian-lagaffe) <sub>&#64;arian-lagaffe</sub> | **1** | 4 | <sub>Brazzaville</sub> |
-| 343 | [Valéry](https://github.com/ipanga) <sub>&#64;ipanga</sub> | **1** | 4 | <sub>D.R. Congo</sub> |
-| 344 | [Thierry Exaucé Judhlain NGOUALA MBOUNGOU](https://github.com/judhlain02) <sub>&#64;judhlain02</sub> | **1** | 4 | <sub>Pointe-Noire</sub> |
-| 345 | [golvic KOUKOUTHA](https://github.com/KTgDeveloperTech) <sub>&#64;KTgDeveloperTech</sub> | **1** | 4 | <sub>Brazzaville</sub> |
-| 346 | [LNK structures](https://github.com/lnkstructures) <sub>&#64;lnkstructures</sub> | **1** | 4 | <sub>Brazzaville, République du Congo</sub> |
-| 347 | [Justin Célestin Stephane Mulumba](https://github.com/lotshangamulumba-creator) <sub>&#64;lotshangamulumba-creator</sub> | **1** | 4 | <sub>Republic of Congo Brazzaville</sub> |
-| 348 | [bokota](https://github.com/lowdiscov) <sub>&#64;lowdiscov</sub> | **1** | 4 | <sub>congo-brazzaville</sub> |
-| 349 | [Bonheur](https://github.com/massonamabonheur04-ctrl) <sub>&#64;massonamabonheur04-ctrl</sub> | **1** | 4 | <sub>Brazzaville</sub> |
-| 350 | [MG-PIANO](https://github.com/MG-PIANO) <sub>&#64;MG-PIANO</sub> | **1** | 4 | <sub>Brazzaville</sub> |
-| 351 | [morgan m&#39;pandi](https://github.com/mpmorgan) <sub>&#64;mpmorgan</sub> | **1** | 4 | <sub>brazzaville</sub> |
-| 352 | [AMBORABE Rojeca Espoir Fleury](https://github.com/PilgrimMindset97) <sub>&#64;PilgrimMindset97</sub> | **1** | 4 | <sub>Congo Brazzaville</sub> |
-| 353 | [Axel Micha](https://github.com/Racine-Menga) <sub>&#64;Racine-Menga</sub> | **1** | 4 | <sub>Congo Brazzaville</sub> |
-| 354 | [Ravel BITOUNGUI](https://github.com/ravel777) <sub>&#64;ravel777</sub> | **1** | 4 | <sub>Pointe-Noire, Republic of Congo</sub> |
-| 355 | [Richnia DEKOUBOU](https://github.com/Richnia) <sub>&#64;Richnia</sub> | **1** | 4 | <sub>BRAZZAVILLE</sub> |
+| 342 | [Richnia DEKOUBOU](https://github.com/Richnia) <sub>&#64;Richnia</sub> | **1** | 5 | <sub>BRAZZAVILLE</sub> |
+| 343 | [arian](https://github.com/arian-lagaffe) <sub>&#64;arian-lagaffe</sub> | **1** | 4 | <sub>Brazzaville</sub> |
+| 344 | [Valéry](https://github.com/ipanga) <sub>&#64;ipanga</sub> | **1** | 4 | <sub>D.R. Congo</sub> |
+| 345 | [Thierry Exaucé Judhlain NGOUALA MBOUNGOU](https://github.com/judhlain02) <sub>&#64;judhlain02</sub> | **1** | 4 | <sub>Pointe-Noire</sub> |
+| 346 | [golvic KOUKOUTHA](https://github.com/KTgDeveloperTech) <sub>&#64;KTgDeveloperTech</sub> | **1** | 4 | <sub>Brazzaville</sub> |
+| 347 | [LNK structures](https://github.com/lnkstructures) <sub>&#64;lnkstructures</sub> | **1** | 4 | <sub>Brazzaville, République du Congo</sub> |
+| 348 | [Justin Célestin Stephane Mulumba](https://github.com/lotshangamulumba-creator) <sub>&#64;lotshangamulumba-creator</sub> | **1** | 4 | <sub>Republic of Congo Brazzaville</sub> |
+| 349 | [bokota](https://github.com/lowdiscov) <sub>&#64;lowdiscov</sub> | **1** | 4 | <sub>congo-brazzaville</sub> |
+| 350 | [Bonheur](https://github.com/massonamabonheur04-ctrl) <sub>&#64;massonamabonheur04-ctrl</sub> | **1** | 4 | <sub>Brazzaville</sub> |
+| 351 | [MG-PIANO](https://github.com/MG-PIANO) <sub>&#64;MG-PIANO</sub> | **1** | 4 | <sub>Brazzaville</sub> |
+| 352 | [morgan m&#39;pandi](https://github.com/mpmorgan) <sub>&#64;mpmorgan</sub> | **1** | 4 | <sub>brazzaville</sub> |
+| 353 | [AMBORABE Rojeca Espoir Fleury](https://github.com/PilgrimMindset97) <sub>&#64;PilgrimMindset97</sub> | **1** | 4 | <sub>Congo Brazzaville</sub> |
+| 354 | [Axel Micha](https://github.com/Racine-Menga) <sub>&#64;Racine-Menga</sub> | **1** | 4 | <sub>Congo Brazzaville</sub> |
+| 355 | [Ravel BITOUNGUI](https://github.com/ravel777) <sub>&#64;ravel777</sub> | **1** | 4 | <sub>Pointe-Noire, Republic of Congo</sub> |
 | 356 | [NAWESSI I.A STUDIO](https://github.com/Ridel-Black) <sub>&#64;Ridel-Black</sub> | **1** | 4 | <sub>Brazzaville</sub> |
 | 357 | [Mr Personne](https://github.com/DyceNKJ) <sub>&#64;DyceNKJ</sub> | **1** | 3 | <sub>Brazzaville - Congo</sub> |
 | 358 | [Francis-ny Itoua](https://github.com/Francisny03) <sub>&#64;Francisny03</sub> | **1** | 3 | <sub>Brazzaville</sub> |

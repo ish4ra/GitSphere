@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/elifbel98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elifbel98/suitcase-attache-5"><b>elifbel98/suitcase-attache-5</b></a><br><sub>Suitcase Attache 5 is a file archiving utility that packs and extracts folders into compressed archives on Windows.</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
