@@ -311,23 +311,23 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/alchimya"><img src="https://avatars.githubusercontent.com/u/5986857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchimya"><b>Domenico Vacchiano</b></a><br><sub>&#64;alchimya</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">45</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/BrendonCurmi"><img src="https://avatars.githubusercontent.com/u/40634809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrendonCurmi"><b>Brendon</b></a><br><sub>&#64;BrendonCurmi</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">18</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/duanecreates"><img src="https://avatars.githubusercontent.com/u/47541368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duanecreates"><b>Duane Chetcuti</b></a><br><sub>&#64;duanecreates</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">5</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/alchimya"><img src="https://avatars.githubusercontent.com/u/5986857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchimya"><b>Domenico Vacchiano</b></a><br><sub>&#64;alchimya</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">45</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
@@ -1605,8 +1605,8 @@
 | 947 | [Alex Cusenza](https://github.com/Alex92C) <sub>&#64;Alex92C</sub> | **1** | 18 | <sub>Malta</sub> |
 | 948 | [Bennet Vella](https://github.com/BenVella) <sub>&#64;BenVella</sub> | **1** | 18 | <sub>Malta</sub> |
 | 949 | [Edward Portelli](https://github.com/eportelli) <sub>&#64;eportelli</sub> | **1** | 17 | <sub>Malta</sub> |
-| 950 | [Neil Zammit](https://github.com/neil-zammit) <sub>&#64;neil-zammit</sub> | **1** | 17 | <sub>Malta</sub> |
-| 951 | [Jonathan A.](https://github.com/Jonathanmzd) <sub>&#64;Jonathanmzd</sub> | **1** | 16 | <sub>Malta</sub> |
+| 950 | [Jonathan A.](https://github.com/Jonathanmzd) <sub>&#64;Jonathanmzd</sub> | **1** | 17 | <sub>Malta</sub> |
+| 951 | [Neil Zammit](https://github.com/neil-zammit) <sub>&#64;neil-zammit</sub> | **1** | 17 | <sub>Malta</sub> |
 | 952 | [Luke Grech](https://github.com/lukegrc) <sub>&#64;lukegrc</sub> | **1** | 16 | <sub>Malta</sub> |
 | 953 | [Edinson Acevedo](https://github.com/edacevedo) <sub>&#64;edacevedo</sub> | **1** | 15 | <sub>Malta</sub> |
 | 954 | [Lydean](https://github.com/LydeanCollins) <sub>&#64;LydeanCollins</sub> | **1** | 15 | <sub>Malta</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,499 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,495 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

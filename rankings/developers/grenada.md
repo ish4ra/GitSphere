@@ -766,7 +766,7 @@
 | 132 | [Sergio Vela](https://github.com/sergiovp) <sub>&#64;sergiovp</sub> | **17** | 22 | <sub>Granada</sub> |
 | 133 | [Luis Sanchez](https://github.com/hfegetude) <sub>&#64;hfegetude</sub> | **17** | 19 | <sub>Granada</sub> |
 | 134 | [Guillermo Gómez](https://github.com/guillermogotre) <sub>&#64;guillermogotre</sub> | **17** | 13 | <sub>Granada</sub> |
-| 135 | [Jesús Salmeron](https://github.com/SalmeronDevZone) <sub>&#64;SalmeronDevZone</sub> | **17** | 9 | <sub>Granada</sub> |
+| 135 | [Jesús Salmeron](https://github.com/SalmeronDevZone) <sub>&#64;SalmeronDevZone</sub> | **17** | 11 | <sub>Granada</sub> |
 | 136 | [Sergio Fernández](https://github.com/sergioffdez) <sub>&#64;sergioffdez</sub> | **17** | 8 | <sub>Granada</sub> |
 | 137 | [kerron gordon](https://github.com/kerrongordon) <sub>&#64;kerrongordon</sub> | **16** | 120 | <sub>Grenada</sub> |
 | 138 | [Javier Cantón](https://github.com/javicanton) <sub>&#64;javicanton</sub> | **16** | 66 | <sub>Granada</sub> |

@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/MokarmDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MokarmDev/flutter-clean-architecture-template"><b>MokarmDev/flutter-clean-architecture-template</b></a><br><sub>Production ready Flutter template with feature-first Clean Architecture, Cubit/BLoC, GetIt, GoRouter, flavors, and Maso…</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">14</td>
 <td>Dart</td>
 </tr>
@@ -325,31 +325,31 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/kid1194.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kid1194/erpnext_expenses"><b>kid1194/erpnext&#95;expenses</b></a><br><sub>An expenses management module for ERPNext.</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">39</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/Anwar-alhitar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anwar-alhitar/Deepseek.Asp.Client"><b>Anwar-alhitar/Deepseek.Asp.Client</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">11</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/mrpythonfpi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrpythonfpi/CloudScanX"><b>mrpythonfpi/CloudScanX</b></a><br><sub>A tool that performs a general and comprehensive scan of the domains hosted by any company, regardless of the type of s…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/WatheqAlshowaiter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WatheqAlshowaiter/backup-tables"><b>WatheqAlshowaiter/backup-tables</b></a><br><sub>Backup single or multiple database tables with ease.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/kid1194.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kid1194/erpnext_expenses"><b>kid1194/erpnext&#95;expenses</b></a><br><sub>An expenses management module for ERPNext.</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">39</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -732,12 +732,12 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 26 | ████████ | 972 | #11 <a href="https://github.com/YemenOpenSource/Yemen-info">YemenOpenSource/Yemen-info</a> |
+| Python | 26 | ████████ | 973 | #11 <a href="https://github.com/YemenOpenSource/Yemen-info">YemenOpenSource/Yemen-info</a> |
 | PHP | 23 | ███████▏ | 1.3k | #2 <a href="https://github.com/aymanalhattami/filament-page-with-sidebar">aymanalhattami/filament-page-with-sideb…</a> |
 | JavaScript | 8 | ██▌ | 430 | #3 <a href="https://github.com/malzariey/filament-daterangepicker-filter">malzariey/filament-daterangepicker-filt…</a> |
 | No language detected | 7 | ██▏ | 329 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
 | C# | 6 | █▉ | 273 | #6 <a href="https://github.com/hishamco/My.Extensions.Localization.Json">hishamco/My.Extensions.Localization.Json</a> |
-| Dart | 6 | █▉ | 231 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
+| Dart | 6 | █▉ | 232 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
 | HTML | 5 | █▌ | 161 | #22 <a href="https://github.com/mbahomaid/freecodecamp-labs">mbahomaid/freecodecamp-labs</a> |
 | TypeScript | 5 | █▌ | 153 | #34 <a href="https://github.com/O2sa/DevImpact">O2sa/DevImpact</a> |
 | Kotlin | 2 | ▋ | 187 | #8 <a href="https://github.com/arduia/ProExpense">arduia/ProExpense</a> |

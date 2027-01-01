@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/dejanciev-dev"><img src="https://avatars.githubusercontent.com/u/8184978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dejanciev-dev"><b>Dejan Ciev</b></a><br><sub>&#64;dejanciev-dev</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">7</td>
-<td><sub>Skopje, Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/Nuri1977"><img src="https://avatars.githubusercontent.com/u/58023246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nuri1977"><b>Nuri Lacka</b></a><br><sub>&#64;Nuri1977</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">128</td>
 <td><sub>Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/dejanciev-dev"><img src="https://avatars.githubusercontent.com/u/8184978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dejanciev-dev"><b>Dejan Ciev</b></a><br><sub>&#64;dejanciev-dev</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">7</td>
+<td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -339,38 +339,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/Pecevski"><img src="https://avatars.githubusercontent.com/u/49444973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pecevski"><b>Ilija Pecevski</b></a><br><sub>&#64;Pecevski</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">18</td>
+<td><sub>Skopje, Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/davidtrpchevski"><img src="https://avatars.githubusercontent.com/u/13114412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidtrpchevski"><b>David Trpchevski</b></a><br><sub>&#64;davidtrpchevski</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">6</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/kalevski"><img src="https://avatars.githubusercontent.com/u/10467454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalevski"><b>Daniel Kalevski</b></a><br><sub>&#64;kalevski</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">10</td>
 <td><sub>Bitola, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/afilipovski"><img src="https://avatars.githubusercontent.com/u/69673676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afilipovski"><b>Aleksandar Filipovski</b></a><br><sub>&#64;afilipovski</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">26</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/vasilaking"><img src="https://avatars.githubusercontent.com/u/46768443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vasilaking"><b>Vasilaki Totsili</b></a><br><sub>&#64;vasilaking</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">20</td>
 <td><sub>Skopje, N. Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/Pecevski"><img src="https://avatars.githubusercontent.com/u/49444973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pecevski"><b>Ilija Pecevski</b></a><br><sub>&#64;Pecevski</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">18</td>
-<td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,134 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,130 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 31 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,24 +283,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/manuelbento19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelbento19/piettro"><b>manuelbento19/piettro</b></a><br><sub>An open-source desktop application for orchestrating multiple AI agents working collaboratively on software projects.</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/matiasdev30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasdev30/flutter_map_draw_route"><b>matiasdev30/flutter&#95;map&#95;draw&#95;route</b></a><br><sub>A simple example to calculate driving route between 2 points, using Flutter Map and OpenStreet Map</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/ricardocamisa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricardocamisa/clsTextBox"><b>ricardocamisa/clsTextBox</b></a><br><sub>clsTextBox is a VBA Project that allows you to leave the vba userfom textbox and comboboxes with a sleek appearance and…</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">7</td>
 <td>VBA</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/manuelbento19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manuelbento19/piettro"><b>manuelbento19/piettro</b></a><br><sub>An open-source desktop application for orchestrating multiple AI agents working collaboratively on software projects.</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/mctlisboa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mctlisboa/chatwoot-identity-validation"><b>mctlisboa/chatwoot-identity-validation</b></a></td>
-<td align="right"><b>16</b></td>
-<td align="right">3</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/aocpc-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aocpc-community/aocpc-training-camp-2024"><b>aocpc-community/aocpc-training-camp-2024</b></a><br><sub>Treinamento anual de programação competitiva para os participantes do AoCPC, organizado pela AoCPC Community, num perío…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/CarlCr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CarlCr/AsteroidJS"><b>CarlCr/AsteroidJS</b></a><br><sub>This a game made with HTML5 and Javascript</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/himori123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/himori123/-CVE-2023-30845"><b>himori123/-CVE-2023-30845</b></a><br><sub>Explore CVE 2023-30845 automatically across multiple subdomains</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mr-body.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-body/docker-inspect-api"><b>mr-body/docker-inspect-api</b></a><br><sub>Este projeto permite inspecionar e listar informações do ambiente Docker de forma simples através de endpoints HTTP, in…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/azevedotau-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azevedotau-ai/HookBank-Webiste"><b>azevedotau-ai/HookBank-Webiste</b></a><br><sub>Leading Page Website Using ReactJS For a Bank</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">17</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -734,16 +734,16 @@
 | :-- | --: | :-- | --: | :-- |
 | Dart | 29 | ████████ | 3.1k | #2 <a href="https://github.com/braulio94/menu_flutter">braulio94/menu&#95;flutter</a> |
 | No language detected | 12 | ███▎ | 632 | #6 <a href="https://github.com/kurogai/100-mitre-attack-projects">kurogai/100-mitre-attack-projects</a> |
-| TypeScript | 12 | ███▎ | 338 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| TypeScript | 12 | ███▎ | 340 | #19 <a href="https://github.com/AdilsonFuxe/auth-microservice">AdilsonFuxe/auth-microservice</a> |
+| JavaScript | 8 | ██▎ | 222 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
 | Python | 7 | █▉ | 3.3k | #1 <a href="https://github.com/kurogai/100-redteam-projects">kurogai/100-redteam-projects</a> |
-| JavaScript | 7 | █▉ | 207 | #20 <a href="https://github.com/interjs/inter">interjs/inter</a> |
 | Kotlin | 6 | █▋ | 200 | #18 <a href="https://github.com/manuelernesto/meu_kumbu">manuelernesto/meu&#95;kumbu</a> |
 | C++ | 4 | █▏ | 100 | #32 <a href="https://github.com/antonio-nicolau/chaleno">antonio-nicolau/chaleno</a> |
-| PHP | 4 | █▏ | 81 | #55 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |
 | Shell | 4 | █▏ | 76 | #67 <a href="https://github.com/runtechx/oss-stack">runtechx/oss-stack</a> |
 | Go | 3 | ▉ | 97 | #25 <a href="https://github.com/ortizdavid/go-nopain">ortizdavid/go-nopain</a> |
 | HTML | 3 | ▉ | 67 | #42 <a href="https://github.com/angolaosc/mentorship">angolaosc/mentorship</a> |
-| VBA | 2 | ▌ | 53 | #39 <a href="https://github.com/ricardocamisa/clsTextBox">ricardocamisa/clsTextBox</a> |
+| PHP | 3 | ▉ | 65 | #55 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |
+| VBA | 2 | ▌ | 53 | #40 <a href="https://github.com/ricardocamisa/clsTextBox">ricardocamisa/clsTextBox</a> |
 | CSS | 2 | ▌ | 49 | #52 <a href="https://github.com/matheus-x91q/site-simples-com-html-e-css-">matheus-x91q/site-simples-com-html-e-cs…</a> |
 | Nix | 1 | ▎ | 295 | #5 <a href="https://github.com/SenchoPens/base16.nix">SenchoPens/base16.nix</a> |
 | C | 1 | ▎ | 23 | #59 <a href="https://github.com/Creuma-Kuzola/Biblioteca-de-provas-e-materiais">Creuma-Kuzola/Biblioteca-de-provas-e-ma…</a> |
@@ -758,9 +758,9 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 16 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 131 of 134 in round 1.
+- **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

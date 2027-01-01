@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/yangfengzzz"><img src="https://avatars.githubusercontent.com/u/5378042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangfengzzz"><b>yangfengzzz</b></a><br><sub>&#64;yangfengzzz</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">92</td>
 <td><sub>Macau</sub></td>
 </tr>

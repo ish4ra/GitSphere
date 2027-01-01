@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Topdev1234"><img src="https://avatars.githubusercontent.com/u/171462020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Topdev1234"><b>Topdev</b></a><br><sub>&#64;Topdev1234</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">3</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,995 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 1,994 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

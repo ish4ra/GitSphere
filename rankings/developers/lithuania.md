@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/curse-manipulation"><img src="https://avatars.githubusercontent.com/u/153243731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curse-manipulation"><b>law</b></a><br><sub>&#64;curse-manipulation</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">1</td>
 <td><sub>dei was here ;3 and big pimp daddy zyn (hmu) an…</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/TheNeovimmer"><img src="https://avatars.githubusercontent.com/u/163532480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheNeovimmer"><b>TheNeovimmer</b></a><br><sub>&#64;TheNeovimmer</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">115</td>
 <td><sub>Lithuania</sub></td>
 </tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,352 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,348 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 63 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

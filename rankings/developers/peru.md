@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sergiodxa"><img src="https://avatars.githubusercontent.com/u/1312018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiodxa"><b>Sergio Xalambrí</b></a><br><sub>&#64;sergiodxa</sub></td>
-<td align="right"><b>2,200</b></td>
+<td align="right"><b>2,201</b></td>
 <td align="right">156</td>
 <td><sub>Lima, Perú</sub></td>
 </tr>
@@ -1470,8 +1470,8 @@
 | 812 | [Lubeck Huaman](https://github.com/LubeckHuaman) <sub>&#64;LubeckHuaman</sub> | **13** | 75 | <sub>peru</sub> |
 | 813 | [César Perales](https://github.com/CdeCasurpie) <sub>&#64;CdeCasurpie</sub> | **13** | 73 | <sub>Peru, Lima</sub> |
 | 814 | [Alexander Rusvell Apaza Torres](https://github.com/alrus2797) <sub>&#64;alrus2797</sub> | **13** | 71 | <sub>Arequipa, Perú</sub> |
-| 815 | [Edgar Mejia Vasquez](https://github.com/Edgarmejiav) <sub>&#64;Edgarmejiav</sub> | **13** | 69 | <sub>peru</sub> |
-| 816 | [David Vargas](https://github.com/thedavos) <sub>&#64;thedavos</sub> | **13** | 69 | <sub>Peru</sub> |
+| 815 | [David Vargas](https://github.com/thedavos) <sub>&#64;thedavos</sub> | **13** | 69 | <sub>Peru</sub> |
+| 816 | [Edgar Mejia Vasquez](https://github.com/Edgarmejiav) <sub>&#64;Edgarmejiav</sub> | **13** | 68 | <sub>peru</sub> |
 | 817 | [Bryam Rodriguez](https://github.com/bryamrrr) <sub>&#64;bryamrrr</sub> | **13** | 52 | <sub>Ica, Perú</sub> |
 | 818 | [Christian Rivero Arnez](https://github.com/DwijanX) <sub>&#64;DwijanX</sub> | **13** | 51 | <sub>Peru</sub> |
 | 819 | [Jedion Melbin](https://github.com/jedionmelbin) <sub>&#64;jedionmelbin</sub> | **13** | 46 | <sub>Lima Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 20 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

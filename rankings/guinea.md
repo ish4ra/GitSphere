@@ -136,7 +136,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/sitatec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitatec/Waico"><b>sitatec/Waico</b></a><br><sub>Your Wellbeing AI Companion - A fully offline wellbeing mobile app powered by on-device AI</sub></td>
+<td><img src="https://github.com/sitatec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitatec/Waico"><b>sitatec/Waico</b></a><br><sub>Your Wellbeing AI Companion - A fully offline wellbeing mobile app powered by on-device AI (Realtime Voice Agent)</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Dart</td>

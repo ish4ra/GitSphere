@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl · 20 followers</sub></td>
+<td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl · 21 followers</sub></td>
 <td align="right"><b>1,041</b></td>
 <td align="right">593</td>
 <td align="right">410</td>

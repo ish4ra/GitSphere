@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/itzmeanjan"><img src="https://avatars.githubusercontent.com/u/45074836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itzmeanjan"><b>Anjan Roy</b></a><br><sub>&#64;itzmeanjan</sub></td>
 <td align="right"><b>300</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><sub>United Arab Emirates</sub></td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | 108 | [Igor Aleksanov](https://github.com/popzxc) <sub>&#64;popzxc</sub> | **266** | 63 | <sub>Dubai, UAE</sub> |
 | 109 | [Verónica López](https://github.com/Verolop) <sub>&#64;Verolop</sub> | **266** | 38 | <sub>Ras Al-Khaimah</sub> |
 | 110 | [Bilawal Hameed](https://github.com/bih) <sub>&#64;bih</sub> | **265** | 50 | <sub>Dubai, UAE</sub> |
-| 111 | [Murat Mehmet Akin](https://github.com/thedejaware) <sub>&#64;thedejaware</sub> | **265** | 23 | <sub>Dubai</sub> |
+| 111 | [Murat Mehmet Akin](https://github.com/thedejaware) <sub>&#64;thedejaware</sub> | **264** | 23 | <sub>Dubai</sub> |
 | 112 | [Naji El Kotob](https://github.com/NajiElKotob) <sub>&#64;NajiElKotob</sub> | **262** | 139 | <sub>United Arab Emirates</sub> |
 | 113 | [Robin Ebers](https://github.com/robinebers) <sub>&#64;robinebers</sub> | **261** | 30 | <sub>Dubai</sub> |
 | 114 | [Yankee](https://github.com/yankeexe) <sub>&#64;yankeexe</sub> | **259** | 114 | <sub>Abu Dhabi</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 1 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

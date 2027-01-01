@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sophiajt"><img src="https://avatars.githubusercontent.com/u/547158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophiajt"><b>Sophia J. Turner</b></a><br><sub>&#64;sophiajt</sub></td>
-<td align="right"><b>1,591</b></td>
+<td align="right"><b>1,590</b></td>
 <td align="right">127</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/cyplx"><img src="https://avatars.githubusercontent.com/u/86808954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyplx"><b>cyplx</b></a><br><sub>&#64;cyplx</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">9</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -1114,8 +1114,8 @@
 | 472 | [Michael Heuberger](https://github.com/binarykitchen) <sub>&#64;binarykitchen</sub> | **71** | 0 | <sub>Auckland</sub> |
 | 473 | [Oliver Batchelor](https://github.com/oliver-batchelor) <sub>&#64;oliver-batchelor</sub> | **70** | 133 | <sub>Christchurch, New Zealand</sub> |
 | 474 | [Menno Finlay-Smits](https://github.com/mjs) <sub>&#64;mjs</sub> | **70** | 91 | <sub>Christchurch, New Zealand</sub> |
-| 475 | [John Louis Del Rosario](https://github.com/john2x) <sub>&#64;john2x</sub> | **70** | 84 | <sub>Auckland, New Zealand</sub> |
-| 476 | [kylesnowschwartz](https://github.com/kylesnowschwartz) <sub>&#64;kylesnowschwartz</sub> | **70** | 84 | <sub>New Zealand</sub> |
+| 475 | [kylesnowschwartz](https://github.com/kylesnowschwartz) <sub>&#64;kylesnowschwartz</sub> | **70** | 86 | <sub>New Zealand</sub> |
+| 476 | [John Louis Del Rosario](https://github.com/john2x) <sub>&#64;john2x</sub> | **70** | 84 | <sub>Auckland, New Zealand</sub> |
 | 477 | [ahnwarez](https://github.com/ahnwarez) <sub>&#64;ahnwarez</sub> | **70** | 62 | <sub>New Zealand</sub> |
 | 478 | [Alex Z. Li](https://github.com/alex-zige) <sub>&#64;alex-zige</sub> | **70** | 35 | <sub>Wellington, New Zealand</sub> |
 | 479 | [Brian E Carpenter](https://github.com/becarpenter) <sub>&#64;becarpenter</sub> | **70** | 27 | <sub>Auckland, NZ</sub> |
@@ -1190,11 +1190,11 @@
 | 540 | [Jay Harris](https://github.com/fallaciousreasoning) <sub>&#64;fallaciousreasoning</sub> | **63** | 121 | <sub>Christchurch, New Zealand</sub> |
 | 541 | [Tom Setkowski](https://github.com/tomzo) <sub>&#64;tomzo</sub> | **63** | 95 | <sub>New Zealand</sub> |
 | 542 | [Mick Staugaard](https://github.com/staugaard) <sub>&#64;staugaard</sub> | **63** | 85 | <sub>Auckland, New Zealand</sub> |
-| 543 | [vincent](https://github.com/d-exclaimation) <sub>&#64;d-exclaimation</sub> | **63** | 84 | <sub>New Zealand</sub> |
-| 544 | [Adrian Croucher](https://github.com/acroucher) <sub>&#64;acroucher</sub> | **63** | 8 | <sub>New Zealand</sub> |
-| 545 | [Josh McArthur](https://github.com/joshmcarthur) <sub>&#64;joshmcarthur</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
-| 546 | [Michael Homer](https://github.com/mwh) <sub>&#64;mwh</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
-| 547 | [Jarrod Mosen](https://github.com/wub) <sub>&#64;wub</sub> | **62** | 89 | <sub>New Zealand</sub> |
+| 543 | [Adrian Croucher](https://github.com/acroucher) <sub>&#64;acroucher</sub> | **63** | 8 | <sub>New Zealand</sub> |
+| 544 | [Josh McArthur](https://github.com/joshmcarthur) <sub>&#64;joshmcarthur</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
+| 545 | [Michael Homer](https://github.com/mwh) <sub>&#64;mwh</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
+| 546 | [Jarrod Mosen](https://github.com/wub) <sub>&#64;wub</sub> | **62** | 89 | <sub>New Zealand</sub> |
+| 547 | [vincent](https://github.com/d-exclaimation) <sub>&#64;d-exclaimation</sub> | **62** | 84 | <sub>New Zealand</sub> |
 | 548 | [Paul Grey](https://github.com/paulgnz) <sub>&#64;paulgnz</sub> | **62** | 71 | <sub>New Zealand</sub> |
 | 549 | [Jamie Sanson](https://github.com/jamiesanson) <sub>&#64;jamiesanson</sub> | **62** | 16 | <sub>New Zealand</sub> |
 | 550 | [Kieran Pilkington](https://github.com/KieranP) <sub>&#64;KieranP</sub> | **62** | 14 | <sub>New Zealand</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

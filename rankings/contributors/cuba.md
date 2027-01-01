@@ -1130,9 +1130,9 @@
 | 286 | [Javier Ramos Nistal](https://github.com/JaviRamosLab) <sub>&#64;JaviRamosLab</sub> | **103** | 95 | 0 | 3 | 2 |
 | 287 | [Geo B.R.](https://github.com/geobarrod) <sub>&#64;geobarrod</sub> | **102** | 96 | 0 | 3 | 0 |
 | 288 | [Eduin Garcia Cordero](https://github.com/eduinlight) <sub>&#64;eduinlight</sub> | **102** | 96 | 0 | 0 | 0 |
-| 289 | [Lázaro Campos](https://github.com/lazxdev) <sub>&#64;lazxdev</sub> | **102** | 95 | 0 | 0 | 1 |
-| 290 | [Carlos César Harris Castillo](https://github.com/ccharris940406) <sub>&#64;ccharris940406</sub> | **102** | 92 | 3 | 0 | 0 |
-| 291 | [William Javier Pérez Batista](https://github.com/WillyPbatista) <sub>&#64;WillyPbatista</sub> | **101** | 85 | 10 | 0 | 0 |
+| 289 | [Carlos César Harris Castillo](https://github.com/ccharris940406) <sub>&#64;ccharris940406</sub> | **102** | 92 | 3 | 0 | 0 |
+| 290 | [William Javier Pérez Batista](https://github.com/WillyPbatista) <sub>&#64;WillyPbatista</sub> | **101** | 85 | 10 | 0 | 0 |
+| 291 | [Lázaro Campos](https://github.com/lazxdev) <sub>&#64;lazxdev</sub> | **100** | 94 | 0 | 0 | 1 |
 | 292 | [Alejandro Jesús Pirez Prendes](https://github.com/ajpirez) <sub>&#64;ajpirez</sub> | **100** | 90 | 1 | 0 | 0 |
 | 293 | [Sol Macarena Arias](https://github.com/SolAriass) <sub>&#64;SolAriass</sub> | **100** | 82 | 18 | 0 | 0 |
 | 294 | [Julio Cesar Hernández Pedraza](https://github.com/jchp95) <sub>&#64;jchp95</sub> | **99** | 92 | 0 | 0 | 0 |

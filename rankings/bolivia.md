@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/todo-app-ngrx"><b>nicobytes/todo-app-ngrx</b></a> <sub>archived</sub><br><sub>TodoMV&#42; - Angular + Redux (ngrx)</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">15</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><img src="https://github.com/AndyIbanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyIbanez/modern-concurrency-on-apple-platforms-book-code"><b>AndyIbanez/modern-concurrency-on-apple-platforms-book-code</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">11</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/yracnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yracnet/vite-plugin-api-routes"><b>yracnet/vite-plugin-api-routes</b></a><br><sub>Create API routes from path directory like to Nextjs</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/todo-app-ngrx"><b>nicobytes/todo-app-ngrx</b></a> <sub>archived</sub><br><sub>TodoMV&#42; - Angular + Redux (ngrx)</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/my-demos"><b>nicobytes/my-demos</b></a></td>
+<td align="right"><b>36</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/VictorRancesCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VictorRancesCode/FlaskObjectDetection"><b>VictorRancesCode/FlaskObjectDetection</b></a><br><sub>Flask Object Detection - TensorFlow</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">19</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/my-demos"><b>nicobytes/my-demos</b></a></td>
-<td align="right"><b>35</b></td>
-<td align="right">11</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -738,7 +738,7 @@
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | C | 5 | █▋ | 158 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
-| JavaScript | 5 | █▋ | 155 | #44 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
+| JavaScript | 5 | █▋ | 155 | #43 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
 | Dart | 4 | █▍ | 368 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | C# | 3 | █ | 128 | #27 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |

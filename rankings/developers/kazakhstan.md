@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">173</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/danialtrehan"><img src="https://avatars.githubusercontent.com/u/107317392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danialtrehan"><b>DANIIL</b></a><br><sub>&#64;danialtrehan</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">2</td>
 <td><sub>Astana</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
-<td align="right"><b>263</b></td>
-<td align="right">173</td>
-<td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

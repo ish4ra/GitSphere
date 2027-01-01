@@ -920,7 +920,7 @@
 | 278 | [EDWARD PHIRI](https://github.com/edwards698) <sub>&#64;edwards698</sub> | **13** | 29 | <sub>Lusaka, Zambia</sub> |
 | 279 | [joseph mbuzi](https://github.com/josephmbuzi) <sub>&#64;josephmbuzi</sub> | **13** | 26 | <sub>Lusaka, Zambia</sub> |
 | 280 | [Chisulo Mukabe](https://github.com/NuMellow) <sub>&#64;NuMellow</sub> | **13** | 25 | <sub>Lusaka, Zambia</sub> |
-| 281 | [Kondwani Zulu](https://github.com/kzcipherr404) <sub>&#64;kzcipherr404</sub> | **13** | 22 | <sub>Ndola, Zambia</sub> |
+| 281 | [Kondwani Zulu](https://github.com/kzcipherr404) <sub>&#64;kzcipherr404</sub> | **13** | 23 | <sub>Ndola, Zambia</sub> |
 | 282 | [Chisanga Louis Siwale](https://github.com/csiwale) <sub>&#64;csiwale</sub> | **13** | 21 | <sub>Lusaka</sub> |
 | 283 | [JeremiahPhiri8](https://github.com/JEREMIAHPHIRI) <sub>&#64;JEREMIAHPHIRI</sub> | **13** | 16 | <sub>ZAMBIA</sub> |
 | 284 | [Levy Mbewe](https://github.com/L3VyM) <sub>&#64;L3VyM</sub> | **13** | 8 | <sub>Lusaka</sub> |

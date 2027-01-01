@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/docs"><b>OmniFlix/docs</b></a><br><sub>OmniFlix Network documentation and related resources.</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">32</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><img src="https://github.com/flare-labs-ltd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flare-labs-ltd/fassets"><b>flare-labs-ltd/fassets</b></a> <sub>archived</sub><br><sub>A repo for f-asset protocol.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/docs"><b>OmniFlix/docs</b></a><br><sub>OmniFlix Network documentation and related resources.</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">32</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/denostr-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denostr-lab/denny"><b>denostr-lab/denny</b></a><br><sub>a nostr client for encrypted group chat</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/Galxe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Galxe/identity-protocol"><b>Galxe/identity-protocol</b></a><br><sub>Monorepo of Galxe Identity Protocol</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">12</td>
 <td>Circom</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/denostr-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denostr-lab/denny"><b>denostr-lab/denny</b></a><br><sub>a nostr client for encrypted group chat</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">2</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/mainnet"><b>OmniFlix/mainnet</b></a><br><sub>OmniFlix Hub Mainnet Resources</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">63</td>
+<td align="right">62</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/flayerlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flayerlabs/flaunch-sdk"><b>flayerlabs/flaunch-sdk</b></a><br><sub>A TypeScript SDK to make interacting with the Flaunch protocol &amp; Uniswap V4 easier.</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -732,20 +732,20 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 25 | ████████ | 410 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
+| TypeScript | 25 | ████████ | 411 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
 | JavaScript | 16 | █████▏ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
 | Rust | 14 | ████▌ | 331 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
 | No language detected | 9 | ██▉ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
 | Solidity | 7 | ██▎ | 279 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
 | Shell | 5 | █▋ | 101 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |
 | Go | 4 | █▎ | 102 | #12 <a href="https://github.com/OmniFlix/omniflixhub">OmniFlix/omniflixhub</a> |
-| Python | 4 | █▎ | 52 | #17 <a href="https://github.com/OmniFlix/docs">OmniFlix/docs</a> |
+| Python | 4 | █▎ | 50 | #18 <a href="https://github.com/OmniFlix/docs">OmniFlix/docs</a> |
 | Java | 2 | ▋ | 30 | #27 <a href="https://github.com/Shadow-Government/MinestomLauncher">Shadow-Government/MinestomLauncher</a> |
 | C++ | 2 | ▋ | 17 | #40 <a href="https://github.com/justmoon/curvebench">justmoon/curvebench</a> |
 | C | 2 | ▋ | 11 | #70 <a href="https://github.com/justmoon/bzing">justmoon/bzing</a> |
 | C# | 1 | ▍ | 83 | #7 <a href="https://github.com/Dener1111/LowRes">Dener1111/LowRes</a> |
 | Dockerfile | 1 | ▍ | 32 | #21 <a href="https://github.com/overliner/ocash-mining-pool">overliner/ocash-mining-pool</a> |
-| Circom | 1 | ▍ | 25 | #24 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
+| Circom | 1 | ▍ | 25 | #25 <a href="https://github.com/Galxe/identity-protocol">Galxe/identity-protocol</a> |
 | MDX | 1 | ▍ | 16 | #32 <a href="https://github.com/Galxe/docs">Galxe/docs</a> |
 | PHP | 1 | ▍ | 9 | #48 <a href="https://github.com/justmoon/krumo">justmoon/krumo</a> |
 | Rhai | 1 | ▍ | 8 | #53 <a href="https://github.com/unytco/smart_agreement_library">unytco/smart&#95;agreement&#95;library</a> |

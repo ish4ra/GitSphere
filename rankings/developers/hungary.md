@@ -264,13 +264,13 @@
 <td align="right">35</td>
 <td><a href="https://github.com/conan513"><img src="https://avatars.githubusercontent.com/u/459246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conan513"><b>ConanHUN</b></a><br><sub>&#64;conan513</sub></td>
 <td align="right"><b>282</b></td>
-<td align="right">259</td>
+<td align="right">262</td>
 <td><sub>Dalmand, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Nagraggini"><img src="https://avatars.githubusercontent.com/u/62719085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nagraggini"><b>Andrea Freud</b></a><br><sub>&#64;Nagraggini</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">27</td>
 <td><sub>Budapest</sub></td>
 </tr>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/Aayush9029"><img src="https://avatars.githubusercontent.com/u/43297314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aayush9029"><b>Aayush</b></a><br><sub>&#64;Aayush9029</sub></td>
 <td align="right"><b>266</b></td>
-<td align="right">121</td>
+<td align="right">120</td>
 <td><sub>SF / NY / TO</sub></td>
 </tr>
 <tr>
@@ -1275,8 +1275,8 @@
 | 625 | [Adam Papai](https://github.com/woohgit) <sub>&#64;woohgit</sub> | **27** | 84 | <sub>Veszprem, Hungary</sub> |
 | 626 | [Norbert Csaba Herczeg](https://github.com/noherczeg) <sub>&#64;noherczeg</sub> | **27** | 60 | <sub>Budapest, Hungary</sub> |
 | 627 | [Gabor Bata](https://github.com/gaborbata) <sub>&#64;gaborbata</sub> | **27** | 59 | <sub>Szeged, Hungary</sub> |
-| 628 | [Attila Bukor](https://github.com/attilabukor) <sub>&#64;attilabukor</sub> | **27** | 58 | <sub>Budapest, Hungary</sub> |
-| 629 | [Adam Wallner](https://github.com/wallneradam) <sub>&#64;wallneradam</sub> | **27** | 58 | <sub>Hungary</sub> |
+| 628 | [Adam Wallner](https://github.com/wallneradam) <sub>&#64;wallneradam</sub> | **27** | 59 | <sub>Hungary</sub> |
+| 629 | [Attila Bukor](https://github.com/attilabukor) <sub>&#64;attilabukor</sub> | **27** | 58 | <sub>Budapest, Hungary</sub> |
 | 630 | [Peter Zsoldos](https://github.com/zsoldosp) <sub>&#64;zsoldosp</sub> | **27** | 57 | <sub>Pest County, Hungary</sub> |
 | 631 | [András Sevcsik-Zajácz](https://github.com/sevcsik) <sub>&#64;sevcsik</sub> | **27** | 49 | <sub>Budapest, Hungary</sub> |
 | 632 | [Marcell Toth](https://github.com/marcelltoth) <sub>&#64;marcelltoth</sub> | **27** | 48 | <sub>Hungary</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,413 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 11 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

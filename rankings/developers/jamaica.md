@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/JordanMicahBennett"><img src="https://avatars.githubusercontent.com/u/3666405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JordanMicahBennett"><b>Cosmos Bennett</b></a><br><sub>&#64;JordanMicahBennett</sub></td>
-<td align="right"><b>93</b></td>
+<td align="right"><b>92</b></td>
 <td align="right">237</td>
 <td><sub>Jamaica</sub></td>
 </tr>

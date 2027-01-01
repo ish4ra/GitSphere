@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AO.json">JSON</a>
 
 </div>
 
@@ -500,24 +500,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/manuelbento19"><img src="https://avatars.githubusercontent.com/u/65732773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelbento19"><b>Manuel Bento</b></a><br><sub>&#64;manuelbento19</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">53</td>
+<td><sub>Angola, Luanda, Cazenga</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/JovanyNegocio"><img src="https://avatars.githubusercontent.com/u/25402503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovanyNegocio"><b>Jeovany Negócio</b></a><br><sub>&#64;JovanyNegocio</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">50</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/RubenManuel24"><img src="https://avatars.githubusercontent.com/u/94210781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubenManuel24"><b>RUBEN MANUEL</b></a><br><sub>&#64;RubenManuel24</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">85</td>
 <td><sub>Luanda-Angola</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/manuelbento19"><img src="https://avatars.githubusercontent.com/u/65732773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelbento19"><b>Manuel Bento</b></a><br><sub>&#64;manuelbento19</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">53</td>
-<td><sub>Angola, Luanda, Cazenga</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1687,10 +1687,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,257 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 131 of 134 in round 1.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
+- Organizations are excluded. 2,256 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** round completed 01 Jan 2027.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

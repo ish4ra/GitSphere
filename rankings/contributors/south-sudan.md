@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/admindau"><img src="https://avatars.githubusercontent.com/u/232372263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admindau"><b>Savvy Rilla Technologies</b></a><br><sub>&#64;admindau · 0 followers</sub></td>
-<td align="right"><b>355</b></td>
-<td align="right">353</td>
+<td align="right"><b>338</b></td>
+<td align="right">336</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/NebuTNBMiner"><img src="https://avatars.githubusercontent.com/u/261852673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NebuTNBMiner"><b>NebuTNBMiner</b></a><br><sub>&#64;NebuTNBMiner · 0 followers</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">106</td>
+<td align="right"><b>114</b></td>
+<td align="right">105</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

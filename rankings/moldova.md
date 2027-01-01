@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/cijic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cijic/phpmorphy"><b>cijic/phpmorphy</b></a><br><sub>phpMorphy - morphological analyzer library for Russian, English, German and Ukrainian languages.</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">42</td>
 <td>PHP</td>
 </tr>

@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/enkhee-Osiris"><img src="https://avatars.githubusercontent.com/u/14227502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enkhee-Osiris"><b>Enkh-Erdene (osiris)</b></a><br><sub>&#64;enkhee-Osiris</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">44</td>
 <td><sub>Ulaanbaatar, Mongolia</sub></td>
 </tr>
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,614 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,612 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

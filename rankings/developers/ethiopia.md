@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/xautiik"><img src="https://avatars.githubusercontent.com/u/185494575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xautiik"><b>Olyad T.</b></a><br><sub>&#64;xautiik</sub></td>
-<td align="right"><b>261</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">77</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -765,9 +765,9 @@
 | 131 | [Sifhoran Regassa](https://github.com/sidocoder) <sub>&#64;sidocoder</sub> | **104** | 26 | <sub>Adama,Ethiopia</sub> |
 | 132 | [Biruk Worku](https://github.com/birukbr7) <sub>&#64;birukbr7</sub> | **104** | 17 | <sub>Addis abeba</sub> |
 | 133 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
-| 134 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **102** | 86 | <sub>Addis Ababa, Ethiopia</sub> |
-| 135 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **102** | 72 | <sub>Ethiopia</sub> |
-| 136 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **102** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
+| 134 | [Robel Biruk](https://github.com/Robibiruk) <sub>&#64;Robibiruk</sub> | **103** | 34 | <sub>Addis Ababa, Ethiopia</sub> |
+| 135 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **102** | 86 | <sub>Addis Ababa, Ethiopia</sub> |
+| 136 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **102** | 72 | <sub>Ethiopia</sub> |
 | 137 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
 | 138 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **100** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
 | 139 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **100** | 19 | <sub>Ethiopia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 15 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

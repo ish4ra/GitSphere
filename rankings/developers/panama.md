@@ -1362,9 +1362,9 @@
 | 712 | [Fredy Ramirez](https://github.com/formateli) <sub>&#64;formateli</sub> | **1** | 42 | <sub>Panama, Panama</sub> |
 | 713 | [Rodrigo Gutierrez](https://github.com/Rodrigo507) <sub>&#64;Rodrigo507</sub> | **1** | 33 | <sub>Panama</sub> |
 | 714 | [A. Perez&#64;Perez18](https://github.com/Perez18) <sub>&#64;Perez18</sub> | **1** | 32 | <sub>Panama</sub> |
-| 715 | [abaco](https://github.com/cornelioroyer) <sub>&#64;cornelioroyer</sub> | **1** | 29 | <sub>Panama</sub> |
-| 716 | [Jose Arosemena](https://github.com/jarosemena) <sub>&#64;jarosemena</sub> | **1** | 29 | <sub>Panama</sub> |
-| 717 | [Adrián Perez](https://github.com/AdriP-maker) <sub>&#64;AdriP-maker</sub> | **1** | 27 | <sub>Cocle,Panamá</sub> |
+| 715 | [Adrián Perez](https://github.com/AdriP-maker) <sub>&#64;AdriP-maker</sub> | **1** | 29 | <sub>Cocle,Panamá</sub> |
+| 716 | [abaco](https://github.com/cornelioroyer) <sub>&#64;cornelioroyer</sub> | **1** | 29 | <sub>Panama</sub> |
+| 717 | [Jose Arosemena](https://github.com/jarosemena) <sub>&#64;jarosemena</sub> | **1** | 29 | <sub>Panama</sub> |
 | 718 | [Ricardo Domínguez González](https://github.com/inusui) <sub>&#64;inusui</sub> | **1** | 27 | <sub>Panama</sub> |
 | 719 | [Pedro Salazar](https://github.com/SalazarPaulo) <sub>&#64;SalazarPaulo</sub> | **1** | 27 | <sub>Panama, Panama</sub> |
 | 720 | [Euclides Flores](https://github.com/euclidesflores) <sub>&#64;euclidesflores</sub> | **1** | 26 | <sub>Panama</sub> |

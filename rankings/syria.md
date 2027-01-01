@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arakium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arakium/IRST-VMD-Drivers"><b>arakium/IRST-VMD-Drivers</b></a><br><sub>Raw Intel Rapid Storage Technology (RST) VMD drivers for Windows installation on 8th-15th Gen Intel platforms. Useful f…</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/GKID-Kernels"><b>ahmed-alnassif/GKID-Kernels</b></a><br><sub>Blazing-fast GKI kernels with KernelSU / ReSukiSU + SUSFS, Baseband Guard, 300Hz, BBRv3, MGLRU &amp; battery/performance op…</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">72</td>
+<td align="right"><b>113</b></td>
+<td align="right">73</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | Blade | 6 | ██▌ | 207 | #50 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 301 | #24 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 156 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |
-| Shell | 4 | █▋ | 357 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
+| Shell | 4 | █▋ | 356 | #10 <a href="https://github.com/firasuke/mussel">firasuke/mussel</a> |
 | NetLogo | 2 | ▉ | 68 | #71 <a href="https://github.com/Eng-Hasan-Hajjar/Simulating-Concurrent-and-Balanced-Forces-in-Dynamic-Systems-Using-NetLogo">Eng-Hasan-Hajjar/Simulating-Concurrent-…</a> |
 | C# | 2 | ▉ | 55 | #89 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |

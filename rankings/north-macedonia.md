@@ -409,24 +409,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/Shekswess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shekswess/ai-project-template"><b>Shekswess/ai-project-template</b></a><br><sub>This is the code repository for the AI project template. The idea of this template is to have a code framework prepared…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">9</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/digitalnodecom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalnodecom/substrate"><b>digitalnodecom/substrate</b></a><br><sub>AI MCP for Development with Bedrock, Acorn, Sage.</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/kbajalc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kbajalc/parquets"><b>kbajalc/parquets</b></a> <sub>archived</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><img src="https://github.com/Shekswess.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shekswess/ai-project-template"><b>Shekswess/ai-project-template</b></a><br><sub>This is the code repository for the AI project template. The idea of this template is to have a code framework prepared…</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">9</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>

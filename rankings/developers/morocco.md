@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/Younessboumlik"><img src="https://avatars.githubusercontent.com/u/104656844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Younessboumlik"><b>Youness Boumlik</b></a><br><sub>&#64;Younessboumlik</sub></td>
-<td align="right"><b>306</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">54</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><a href="https://github.com/MrMugiwara"><img src="https://avatars.githubusercontent.com/u/7062695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrMugiwara"><b>Soufiane Boussali</b></a><br><sub>&#64;MrMugiwara</sub></td>
 <td align="right"><b>304</b></td>
-<td align="right">746</td>
+<td align="right">747</td>
 <td><sub>Casablanca</sub></td>
 </tr>
 <tr>
@@ -591,30 +591,30 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/madanimkhitar22-beep"><img src="https://avatars.githubusercontent.com/u/228516289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madanimkhitar22-beep"><b>El Madani El mkhitar (madani004)</b></a><br><sub>&#64;madanimkhitar22-beep</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">13</td>
-<td><sub>Morocco</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/Abdenasser"><img src="https://avatars.githubusercontent.com/u/8364240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdenasser"><b>Abdenasser Elidrissi</b></a><br><sub>&#64;Abdenasser</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">95</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Akramz"><img src="https://avatars.githubusercontent.com/u/11509740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akramz"><b>Akram Zaytar</b></a><br><sub>&#64;Akramz</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">26</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Lahoucine-hrird"><img src="https://avatars.githubusercontent.com/u/59397036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lahoucine-hrird"><b>lahoucine hrird</b></a><br><sub>&#64;Lahoucine-hrird</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">11</td>
+<td><sub>Morocco</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/madanimkhitar22-beep"><img src="https://avatars.githubusercontent.com/u/228516289?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madanimkhitar22-beep"><b>El Madani El mkhitar (madani004)</b></a><br><sub>&#64;madanimkhitar22-beep</sub></td>
+<td align="right"><b>289</b></td>
+<td align="right">13</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
@@ -640,22 +640,22 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/aka1976mb"><img src="https://avatars.githubusercontent.com/u/244008467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aka1976mb"><b>MUSTAPHA BARKI</b></a><br><sub>&#64;aka1976mb</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">121</td>
-<td><sub>RABAT</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/kylebragger"><img src="https://avatars.githubusercontent.com/u/36622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylebragger"><b>Kyle Bragger</b></a><br><sub>&#64;kylebragger</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">41</td>
 <td><sub>Around</sub></td>
 </tr>
 <tr>
+<td align="right">90</td>
+<td><a href="https://github.com/aka1976mb"><img src="https://avatars.githubusercontent.com/u/244008467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aka1976mb"><b>MUSTAPHA BARKI</b></a><br><sub>&#64;aka1976mb</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">121</td>
+<td><sub>RABAT</sub></td>
+</tr>
+<tr>
 <td align="right">91</td>
 <td><a href="https://github.com/ghanmijad2016"><img src="https://avatars.githubusercontent.com/u/280149673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghanmijad2016"><b>ghanmijad2016</b></a><br><sub>&#64;ghanmijad2016</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">11</td>
 <td><sub>morocco</sub></td>
 </tr>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/Hichaminventor10"><img src="https://avatars.githubusercontent.com/u/182263498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hichaminventor10"><b>Hichamkaber</b></a><br><sub>&#64;Hichaminventor10</sub></td>
-<td align="right"><b>272</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">16</td>
 <td><sub>morocco</sub></td>
 </tr>
@@ -824,12 +824,12 @@
 | 190 | [Ayoub Bahmad](https://github.com/ayoubbahmad) <sub>&#64;ayoubbahmad</sub> | **163** | 113 | <sub>Casablanca, Morocco</sub> |
 | 191 | [Khadija Rejjaoui](https://github.com/Khadijarejjaoui99) <sub>&#64;Khadijarejjaoui99</sub> | **162** | 29 | <sub>Morocco</sub> |
 | 192 | [Amine LAHRIM](https://github.com/AmineLAHRIM) <sub>&#64;AmineLAHRIM</sub> | **160** | 61 | <sub>Marrakech</sub> |
-| 193 | [EL MAJNI Khaoula](https://github.com/KhaoulaElmajni) <sub>&#64;KhaoulaElmajni</sub> | **159** | 54 | <sub>MOROCCO, Casablanca</sub> |
-| 194 | [Saad Sahraoui](https://github.com/saadshr) <sub>&#64;saadshr</sub> | **159** | 17 | <sub>Maroc</sub> |
-| 195 | [Hamza Es-saady](https://github.com/hamzaessaady) <sub>&#64;hamzaessaady</sub> | **159** | 14 | <sub>Marrakesh, Morocco</sub> |
-| 196 | [Inani El Houssain](https://github.com/akiyamaSM) <sub>&#64;akiyamaSM</sub> | **158** | 156 | <sub>Morocco, Rabat</sub> |
-| 197 | [Belasri Imad](https://github.com/belasriimad) <sub>&#64;belasriimad</sub> | **158** | 127 | <sub>Morocco</sub> |
-| 198 | [Taibi EL Yakouti](https://github.com/xDweeb) <sub>&#64;xDweeb</sub> | **158** | 65 | <sub>Morocco</sub> |
+| 193 | [Taibi EL Yakouti](https://github.com/xDweeb) <sub>&#64;xDweeb</sub> | **159** | 65 | <sub>Morocco</sub> |
+| 194 | [EL MAJNI Khaoula](https://github.com/KhaoulaElmajni) <sub>&#64;KhaoulaElmajni</sub> | **159** | 54 | <sub>MOROCCO, Casablanca</sub> |
+| 195 | [Saad Sahraoui](https://github.com/saadshr) <sub>&#64;saadshr</sub> | **159** | 17 | <sub>Maroc</sub> |
+| 196 | [Hamza Es-saady](https://github.com/hamzaessaady) <sub>&#64;hamzaessaady</sub> | **159** | 14 | <sub>Marrakesh, Morocco</sub> |
+| 197 | [Inani El Houssain](https://github.com/akiyamaSM) <sub>&#64;akiyamaSM</sub> | **158** | 156 | <sub>Morocco, Rabat</sub> |
+| 198 | [Belasri Imad](https://github.com/belasriimad) <sub>&#64;belasriimad</sub> | **158** | 127 | <sub>Morocco</sub> |
 | 199 | [Said Mounaim](https://github.com/saidMounaim) <sub>&#64;saidMounaim</sub> | **157** | 129 | <sub>Casablanca, Morocco</sub> |
 | 200 | [Faouzi Mohamed](https://github.com/faouziMohamed) <sub>&#64;faouziMohamed</sub> | **156** | 61 | <sub>Rabat</sub> |
 | 201 | [Mohamed Benhida](https://github.com/simoebenhida) <sub>&#64;simoebenhida</sub> | **155** | 109 | <sub>Marrakesh</sub> |
@@ -1679,7 +1679,7 @@
 | Kenitra | 6 | ▍ | #161 <a href="https://github.com/amilemia">&#64;amilemia</a> |
 | Fez | 6 | ▍ | #353 <a href="https://github.com/AmineSoukara">&#64;AmineSoukara</a> |
 | Tetouan | 5 | ▍ | #18 <a href="https://github.com/walidbosso">&#64;walidbosso</a> |
-| Around | 5 | ▍ | #90 <a href="https://github.com/kylebragger">&#64;kylebragger</a> |
+| Around | 5 | ▍ | #89 <a href="https://github.com/kylebragger">&#64;kylebragger</a> |
 | casablanca morocco | 5 | ▍ | #462 <a href="https://github.com/toustab">&#64;toustab</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 2 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

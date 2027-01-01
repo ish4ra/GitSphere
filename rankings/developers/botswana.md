@@ -775,9 +775,9 @@
 | 141 | [Mandla](https://github.com/Mandla-tech) <sub>&#64;Mandla-tech</sub> | **6** | 12 | <sub>Botswana</sub> |
 | 142 | [the&#95;awesome&#95;fayy](https://github.com/mwalefaith2021) <sub>&#64;mwalefaith2021</sub> | **6** | 12 | <sub>Botswana,Gaborone</sub> |
 | 143 | [Gaone09](https://github.com/Gaone09) <sub>&#64;Gaone09</sub> | **6** | 11 | <sub>Botswana</sub> |
-| 144 | [Kabo Ratladi](https://github.com/ratladi) <sub>&#64;ratladi</sub> | **6** | 11 | <sub>Gaborone, Botswana</sub> |
-| 145 | [localhostapps](https://github.com/localhostapps) <sub>&#64;localhostapps</sub> | **6** | 9 | <sub>Botswana</sub> |
-| 146 | [Njabulo Jb](https://github.com/NjabuloJf) <sub>&#64;NjabuloJf</sub> | **6** | 9 | <sub>Botswana</sub> |
+| 144 | [Njabulo Jb](https://github.com/NjabuloJf) <sub>&#64;NjabuloJf</sub> | **6** | 11 | <sub>Botswana</sub> |
+| 145 | [Kabo Ratladi](https://github.com/ratladi) <sub>&#64;ratladi</sub> | **6** | 11 | <sub>Gaborone, Botswana</sub> |
+| 146 | [localhostapps](https://github.com/localhostapps) <sub>&#64;localhostapps</sub> | **6** | 9 | <sub>Botswana</sub> |
 | 147 | [Thabiso Morapedi](https://github.com/ManBizzy) <sub>&#64;ManBizzy</sub> | **6** | 8 | <sub>Botswana, Palapye</sub> |
 | 148 | [Boago](https://github.com/boago) <sub>&#64;boago</sub> | **6** | 7 | <sub>Gaborone</sub> |
 | 149 | [Allen G Meti](https://github.com/AllenGMeti) <sub>&#64;AllenGMeti</sub> | **6** | 6 | <sub>Palapye, Botswana</sub> |

@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/tunein-cli"><b>tsirysndr/tunein-cli</b></a><br><sub>Browse and listen to thousands of radio stations across the globe right from your terminal 🌎 📻 🎵✨</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">10</td>
+<td align="right"><b>117</b></td>
+<td align="right">11</td>
 <td>PureScript</td>
 </tr>
 <tr>
@@ -241,24 +241,24 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
+<td align="right"><b>49</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><img src="https://github.com/Tiavina22.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tiavina22/dash"><b>Tiavina22/dash</b></a><br><sub>View your GitHub statistics in an elegant and modern way. Get insights into your contributions, languages used, and muc…</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/envhub"><b>tsirysndr/envhub</b></a><br><sub>Manage your dotfiles, secrets and packages with ease. Define your $HOME as Code and re-use it everywhere (local machine…</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">3</td>
 <td>PureScript</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
-<td align="right"><b>47</b></td>
-<td align="right">10</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -739,8 +739,8 @@
 | PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | C | 5 | █▉ | 126 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | Lua | 4 | █▌ | 988 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
-| JavaScript | 4 | █▌ | 171 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
-| PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
+| JavaScript | 4 | █▌ | 173 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
+| PureScript | 2 | ▊ | 165 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 2 | ▊ | 144 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
 | Java | 2 | ▊ | 78 | #37 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
 | Dart | 2 | ▊ | 41 | #85 <a href="https://github.com/josoavj/lvlmindapp">josoavj/lvlmindapp</a> |

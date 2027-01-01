@@ -749,7 +749,7 @@
 | 115 | [Mainor Aguilar](https://github.com/Nor01) <sub>&#64;Nor01</sub> | **17** | 54 | <sub>San Pedro Sula, Honduras</sub> |
 | 116 | [Misael Landero](https://github.com/Misael1998) <sub>&#64;Misael1998</sub> | **17** | 32 | <sub>Tegucigalpa, Honduras</sub> |
 | 117 | [Marcelo Martínez](https://github.com/marcelomrtnz) <sub>&#64;marcelomrtnz</sub> | **17** | 20 | <sub>San Pedro Sula, Honduras</sub> |
-| 118 | [Esdras Clother](https://github.com/esdrasclth) <sub>&#64;esdrasclth</sub> | **17** | 12 | <sub>San Pedro Sula, Honduras</sub> |
+| 118 | [Esdras Clother](https://github.com/esdrasclth) <sub>&#64;esdrasclth</sub> | **17** | 13 | <sub>San Pedro Sula, Honduras</sub> |
 | 119 | [Jose Antonio Aguilar](https://github.com/jaguilar992) <sub>&#64;jaguilar992</sub> | **17** | 12 | <sub>Honduras</sub> |
 | 120 | [Denzell Griffith](https://github.com/EnriqueDll) <sub>&#64;EnriqueDll</sub> | **17** | 0 | <sub>Tegucigalpa, Honduras</sub> |
 | 121 | [Walter Velasquez](https://github.com/Sirvelasque) <sub>&#64;Sirvelasque</sub> | **16** | 41 | <sub>Honduras, Francisco Morazan, Te…</sub> |
@@ -1452,10 +1452,10 @@
 | 794 | [Yhonny Aplicano](https://github.com/Heryweik) <sub>&#64;Heryweik</sub> | **2** | 26 | <sub>Tegucigalpa, Honduras</sub> |
 | 795 | [José Mario Ibarra](https://github.com/jmibarrad) <sub>&#64;jmibarrad</sub> | **2** | 26 | <sub>Cortés, Honduras</sub> |
 | 796 | [David Antonio Fajardo Ponce](https://github.com/dantonifa) <sub>&#64;dantonifa</sub> | **2** | 25 | <sub>San Pedro Sula, Honduras</sub> |
-| 797 | [Allan Ramiro Flores Murillo](https://github.com/arfloreshn) <sub>&#64;arfloreshn</sub> | **2** | 24 | <sub>Honduras</sub> |
-| 798 | [Arnold Rodríguez](https://github.com/ArMisae) <sub>&#64;ArMisae</sub> | **2** | 24 | <sub>Tegucigalpa / Honduras</sub> |
-| 799 | [homeless-coder](https://github.com/homeless-coder) <sub>&#64;homeless-coder</sub> | **2** | 24 | <sub>Honduras</sub> |
-| 800 | [Andrés Meoñez](https://github.com/JoseanMeonez) <sub>&#64;JoseanMeonez</sub> | **2** | 24 | <sub>Puerto Cortés, Honduras</sub> |
+| 797 | [Andrés Meoñez](https://github.com/JoseanMeonez) <sub>&#64;JoseanMeonez</sub> | **2** | 25 | <sub>Puerto Cortés, Honduras</sub> |
+| 798 | [Allan Ramiro Flores Murillo](https://github.com/arfloreshn) <sub>&#64;arfloreshn</sub> | **2** | 24 | <sub>Honduras</sub> |
+| 799 | [Arnold Rodríguez](https://github.com/ArMisae) <sub>&#64;ArMisae</sub> | **2** | 24 | <sub>Tegucigalpa / Honduras</sub> |
+| 800 | [homeless-coder](https://github.com/homeless-coder) <sub>&#64;homeless-coder</sub> | **2** | 24 | <sub>Honduras</sub> |
 | 801 | [Eduardo](https://github.com/ArceusHN) <sub>&#64;ArceusHN</sub> | **2** | 23 | <sub>Honduras</sub> |
 | 802 | [Eliezer Rivera](https://github.com/ElyDeveloper) <sub>&#64;ElyDeveloper</sub> | **2** | 23 | <sub>Tegucigalpa, Honduras</sub> |
 | 803 | [Josue Ariel Flores](https://github.com/Jafmatute) <sub>&#64;Jafmatute</sub> | **2** | 23 | <sub>Honduras, Tegucigalpa</sub> |

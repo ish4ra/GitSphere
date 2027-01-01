@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Cloth-Simulation-With-python---Verlet-Integration"><b>Josephbakulikira/Cloth-Simulation-With-python---Verlet-Integration</b></a></td>
-<td align="right"><b>45</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
@@ -360,66 +360,66 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/3d-bmi-calculator"><b>Osiris-Balonga/3d-bmi-calculator</b></a><br><sub>Responsive BMI calculator with an adaptive 3D mannequin</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/catalogue-produits"><b>Osiris-Balonga/catalogue-produits</b></a><br><sub>Catalogue de produits responsive avec filtres, tri et thèmes clair et sombre</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/countries-explorer"><b>Osiris-Balonga/countries-explorer</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/IMA-WorldHealth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMA-WorldHealth/bhima-1.X"><b>IMA-WorldHealth/bhima-1.X</b></a> <sub>archived</sub><br><sub>A hospital information system for developing countries.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">14</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/sleirsgoevyhost702"><b>chronoss09/sleirsgoevyhost702</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/4D-hypercube-with-pygame-aka-tesseract"><b>Josephbakulikira/4D-hypercube-with-pygame-aka-tesseract</b></a><br><sub>4D hypercube with pygame</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Hilbert-Curve-space-filling-with-pygame"><b>Josephbakulikira/Hilbert-Curve-space-filling-with-pygame</b></a><br><sub>Hilbert Curve Fractal with pygame (python)</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/josuebrunel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josuebrunel/caddy-ja3ja4"><b>josuebrunel/caddy-ja3ja4</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/leloeduk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leloeduk/trouvemoi"><b>leloeduk/trouvemoi</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/Osiris-Balonga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osiris-Balonga/3d-bmi-calculator"><b>Osiris-Balonga/3d-bmi-calculator</b></a><br><sub>Responsive BMI calculator with an adaptive 3D mannequin</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -732,16 +732,16 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 38 | ████████ | 780 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
-| JavaScript | 13 | ██▊ | 187 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
+| Python | 38 | ████████ | 781 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
+| JavaScript | 13 | ██▊ | 188 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
 | No language detected | 11 | ██▍ | 365 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
-| HTML | 10 | ██▏ | 99 | #51 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
+| HTML | 10 | ██▏ | 99 | #52 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 5 | █ | 60 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |
 | Go | 4 | ▉ | 93 | #5 <a href="https://github.com/josuebrunel/ezauth">josuebrunel/ezauth</a> |
 | PHP | 4 | ▉ | 65 | #19 <a href="https://github.com/hkfmz/monoShop">hkfmz/monoShop</a> |
 | Lua | 1 | ▎ | 29 | #14 <a href="https://github.com/chronoss09/Script-Mod-PS4">chronoss09/Script-Mod-PS4</a> |
-| Dart | 1 | ▎ | 10 | #56 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
+| Dart | 1 | ▎ | 10 | #57 <a href="https://github.com/leloeduk/trouvemoi">leloeduk/trouvemoi</a> |
 | C# | 1 | ▎ | 9 | #76 <a href="https://github.com/DanKyungu/OverSheet">DanKyungu/OverSheet</a> |
 | Java | 1 | ▎ | 8 | #86 <a href="https://github.com/hkfmz/monopoly_jeu">hkfmz/monopoly&#95;jeu</a> |
 | Ruby | 1 | ▎ | 7 | #92 <a href="https://github.com/destino92/freelance">destino92/freelance</a> |

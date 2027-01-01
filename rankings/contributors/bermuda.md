@@ -206,7 +206,7 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 87 followers</sub></td>
+<td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey · 88 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">20</td>
 <td align="right">0</td>

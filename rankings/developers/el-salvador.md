@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/binux"><img src="https://avatars.githubusercontent.com/u/646451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/binux"><b>Roy Binux</b></a><br><sub>&#64;binux</sub></td>
-<td align="right"><b>2,794</b></td>
+<td align="right"><b>2,793</b></td>
 <td align="right">26</td>
 <td><sub>San Jose, US</sub></td>
 </tr>
@@ -897,18 +897,18 @@
 | 255 | [sovtech](https://github.com/SovereignTechnology) <sub>&#64;SovereignTechnology</sub> | **18** | 70 | <sub>El Salvador</sub> |
 | 256 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **18** | 47 | <sub>San Salvador, El Salvador</sub> |
 | 257 | [Erick B. Gómez](https://github.com/ErickBGomez) <sub>&#64;ErickBGomez</sub> | **18** | 43 | <sub>El Salvador</sub> |
-| 258 | [Daniel&#95;Benavides](https://github.com/DaniBenavi) <sub>&#64;DaniBenavi</sub> | **18** | 40 | <sub>El salvador</sub> |
-| 259 | [Israel Alfaro](https://github.com/iKronyck) <sub>&#64;iKronyck</sub> | **18** | 39 | <sub>El Salvador</sub> |
-| 260 | [Ernesto Flores](https://github.com/netoFlores) <sub>&#64;netoFlores</sub> | **18** | 23 | <sub>El Salvador</sub> |
-| 261 | [Randhal](https://github.com/fenixburnaby) <sub>&#64;fenixburnaby</sub> | **18** | 22 | <sub>El Salvador</sub> |
-| 262 | [Kendal Sosa](https://github.com/kendalalfonso37) <sub>&#64;kendalalfonso37</sub> | **18** | 21 | <sub>San Salvador, El Salvador</sub> |
-| 263 | [Adiel Hercules](https://github.com/adielhercules) <sub>&#64;adielhercules</sub> | **18** | 20 | <sub>El Salvador</sub> |
-| 264 | [erikadelao13](https://github.com/erikadelao13) <sub>&#64;erikadelao13</sub> | **18** | 19 | <sub>El Salvador</sub> |
-| 265 | [Diego Rivas](https://github.com/rivasdiego-dev) <sub>&#64;rivasdiego-dev</sub> | **18** | 19 | <sub>El Salvador</sub> |
-| 266 | [Villalta Flores](https://github.com/jr-villalta) <sub>&#64;jr-villalta</sub> | **18** | 18 | <sub>El Salvador</sub> |
-| 267 | [clusk](https://github.com/twocitizenships) <sub>&#64;twocitizenships</sub> | **18** | 4 | <sub>El Salvador</sub> |
-| 268 | [Mauricio Martínez](https://github.com/mavriciomart) <sub>&#64;mavriciomart</sub> | **18** | 3 | <sub>El Salvador</sub> |
-| 269 | [Mirna Zuleyma Lemus Recinos](https://github.com/Tec-Mirna) <sub>&#64;Tec-Mirna</sub> | **17** | 42 | <sub>Sonsonate, El Salvador</sub> |
+| 258 | [Israel Alfaro](https://github.com/iKronyck) <sub>&#64;iKronyck</sub> | **18** | 39 | <sub>El Salvador</sub> |
+| 259 | [Ernesto Flores](https://github.com/netoFlores) <sub>&#64;netoFlores</sub> | **18** | 23 | <sub>El Salvador</sub> |
+| 260 | [Randhal](https://github.com/fenixburnaby) <sub>&#64;fenixburnaby</sub> | **18** | 22 | <sub>El Salvador</sub> |
+| 261 | [Kendal Sosa](https://github.com/kendalalfonso37) <sub>&#64;kendalalfonso37</sub> | **18** | 21 | <sub>San Salvador, El Salvador</sub> |
+| 262 | [Adiel Hercules](https://github.com/adielhercules) <sub>&#64;adielhercules</sub> | **18** | 20 | <sub>El Salvador</sub> |
+| 263 | [erikadelao13](https://github.com/erikadelao13) <sub>&#64;erikadelao13</sub> | **18** | 19 | <sub>El Salvador</sub> |
+| 264 | [Diego Rivas](https://github.com/rivasdiego-dev) <sub>&#64;rivasdiego-dev</sub> | **18** | 19 | <sub>El Salvador</sub> |
+| 265 | [Villalta Flores](https://github.com/jr-villalta) <sub>&#64;jr-villalta</sub> | **18** | 18 | <sub>El Salvador</sub> |
+| 266 | [clusk](https://github.com/twocitizenships) <sub>&#64;twocitizenships</sub> | **18** | 4 | <sub>El Salvador</sub> |
+| 267 | [Mauricio Martínez](https://github.com/mavriciomart) <sub>&#64;mavriciomart</sub> | **18** | 3 | <sub>El Salvador</sub> |
+| 268 | [Mirna Zuleyma Lemus Recinos](https://github.com/Tec-Mirna) <sub>&#64;Tec-Mirna</sub> | **17** | 42 | <sub>Sonsonate, El Salvador</sub> |
+| 269 | [Daniel&#95;Benavides](https://github.com/DaniBenavi) <sub>&#64;DaniBenavi</sub> | **17** | 40 | <sub>El salvador</sub> |
 | 270 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **17** | 39 | <sub>San Salvador, El Salvador</sub> |
 | 271 | [Ricardo Castaneda](https://github.com/rcastaneda-dev) <sub>&#64;rcastaneda-dev</sub> | **17** | 39 | <sub>San Salvador, El Salvador</sub> |
 | 272 | [Daniel An](https://github.com/DaniAn2002) <sub>&#64;DaniAn2002</sub> | **17** | 28 | <sub>San Salvador, El Salvador</sub> |
@@ -1051,7 +1051,7 @@
 | 409 | [Julio](https://github.com/julioolivares90) <sub>&#64;julioolivares90</sub> | **11** | 48 | <sub>san salvador El Salvador</sub> |
 | 410 | [Victor José López Rivera](https://github.com/vjlr20) <sub>&#64;vjlr20</sub> | **11** | 46 | <sub>El Salvador</sub> |
 | 411 | [ISAAC OSVALDO CASTILLO QUINTEROS](https://github.com/epmyas2022) <sub>&#64;epmyas2022</sub> | **11** | 45 | <sub>San Salvador, El Salvador</sub> |
-| 412 | [HardCode](https://github.com/Hardcode275) <sub>&#64;Hardcode275</sub> | **11** | 41 | <sub>El Salvador</sub> |
+| 412 | [HardCode](https://github.com/Hardcode275) <sub>&#64;Hardcode275</sub> | **11** | 42 | <sub>El Salvador</sub> |
 | 413 | [Elias Torres](https://github.com/eliato) <sub>&#64;eliato</sub> | **11** | 39 | <sub>El Salvador</sub> |
 | 414 | [Roberto Morán](https://github.com/itsRoberOOF) <sub>&#64;itsRoberOOF</sub> | **11** | 36 | <sub>El Salvador</sub> |
 | 415 | [Andrés Chapetón](https://github.com/AChapeton) <sub>&#64;AChapeton</sub> | **11** | 35 | <sub>El Salvador</sub> |
@@ -1670,7 +1670,7 @@
 | California | 38 | ███ | #2 <a href="https://github.com/huytd">&#64;huytd</a> |
 | Santa Ana | 23 | █▊ | #158 <a href="https://github.com/castillorobin">&#64;castillorobin</a> |
 | San Francisco | 14 | █▏ | #3 <a href="https://github.com/Androz2091">&#64;Androz2091</a> |
-| Sonsonate | 11 | ▉ | #269 <a href="https://github.com/Tec-Mirna">&#64;Tec-Mirna</a> |
+| Sonsonate | 11 | ▉ | #268 <a href="https://github.com/Tec-Mirna">&#64;Tec-Mirna</a> |
 | San Miguel | 9 | ▊ | #32 <a href="https://github.com/chepecarlos">&#64;chepecarlos</a> |
 | Virginia | 7 | ▌ | #28 <a href="https://github.com/grempe">&#64;grempe</a> |
 | La Libertad | 7 | ▌ | #120 <a href="https://github.com/dashfuentes">&#64;dashfuentes</a> |

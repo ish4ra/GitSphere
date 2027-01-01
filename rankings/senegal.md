@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/eliaswalyba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliaswalyba/books"><b>eliaswalyba/books</b></a><br><sub>A repository where I put all the books I have already read.</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">45</td>
 <td>—</td>
 </tr>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/GalsenDev221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GalsenDev221/map"><b>GalsenDev221/map</b></a><br><sub>Où sont les devs aux Sénégal ?</sub></td>
 <td align="right"><b>41</b></td>
-<td align="right">50</td>
+<td align="right">51</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/GalsenDev221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GalsenDev221/first.contributions"><b>GalsenDev221/first.contributions</b></a><br><sub>👨🏽💻🙌🏽 Help beginners contribute to open source projects.</sub></td>
 <td align="right"><b>34</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td>—</td>
 </tr>
 <tr>

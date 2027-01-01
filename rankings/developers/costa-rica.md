@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/richin13"><img src="https://avatars.githubusercontent.com/u/8370058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richin13"><b>Ricardo Madriz</b></a><br><sub>&#64;richin13</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">43</td>
 <td><sub>Costa Rica</sub></td>
 </tr>

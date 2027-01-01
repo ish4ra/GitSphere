@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sanjayadanushka712"><img src="https://avatars.githubusercontent.com/u/345766647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sanjayadanushka712"><b>Dev Whale</b></a><br><sub>&#64;sanjayadanushka712</sub></td>
-<td align="right"><b>1,020</b></td>
+<td align="right"><b>1,019</b></td>
 <td align="right">35</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -748,7 +748,7 @@
 | 114 | [Madhushika Jayawansa](https://github.com/MadhushikaJayawansa) <sub>&#64;MadhushikaJayawansa</sub> | **162** | 8 | <sub>Sri Lanka</sub> |
 | 115 | [sithi](https://github.com/Supersonic) <sub>&#64;Supersonic</sub> | **160** | 14 | <sub>Sri Lanka</sub> |
 | 116 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **159** | 78 | <sub>Sri Lanka</sub> |
-| 117 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **158** | 106 | <sub>Colombo, Sri Lanka</sub> |
+| 117 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **158** | 107 | <sub>Colombo, Sri Lanka</sub> |
 | 118 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **158** | 23 | <sub>Sri Lanka</sub> |
 | 119 | [Maneesha Gunawardhana](https://github.com/mgunawardhana) <sub>&#64;mgunawardhana</sub> | **157** | 103 | <sub>Sri Lanka</sub> |
 | 120 | [Wickramaranga Abeygunawardhana](https://github.com/umstek) <sub>&#64;umstek</sub> | **157** | 88 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/eddiegulay"><img src="https://avatars.githubusercontent.com/u/88213379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddiegulay"><b>Eddie Gulay</b></a><br><sub>&#64;eddiegulay</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>78</b></td>
 <td align="right">87</td>
 <td><sub>Dar Es Salaam, Tanzania Republic of</sub></td>
 </tr>
@@ -1124,7 +1124,7 @@
 | 482 | [Casto MALIMALI](https://github.com/casto-malimali) <sub>&#64;casto-malimali</sub> | **18** | 50 | <sub>Arusha</sub> |
 | 483 | [Maximillian Urio](https://github.com/airiermonster) <sub>&#64;airiermonster</sub> | **18** | 48 | <sub>Arusha, Tanzania</sub> |
 | 484 | [David Godbless Tenga](https://github.com/MasterCode112) <sub>&#64;MasterCode112</sub> | **18** | 48 | <sub>Dodoma</sub> |
-| 485 | [David Mmari](https://github.com/theRealDavidC) <sub>&#64;theRealDavidC</sub> | **18** | 47 | <sub>Dar es salaam, Tanzania.</sub> |
+| 485 | [David Mmari](https://github.com/theRealDavidC) <sub>&#64;theRealDavidC</sub> | **18** | 48 | <sub>Dar es salaam, Tanzania.</sub> |
 | 486 | [David Anderson Ndaga](https://github.com/brainArt16) <sub>&#64;brainArt16</sub> | **18** | 46 | <sub>Tanzania</sub> |
 | 487 | [Tony Rite](https://github.com/TonyRite) <sub>&#64;TonyRite</sub> | **18** | 45 | <sub>Kilimanjaro</sub> |
 | 488 | [Isaya Bendera](https://github.com/isayaeli) <sub>&#64;isayaeli</sub> | **18** | 44 | <sub>Dar es salaam, Tanzania</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,344 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 107 of 145 in round 1.
+- Organizations are excluded. 2,345 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 110 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

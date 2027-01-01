@@ -761,7 +761,7 @@
 | 127 | [Michael Szell](https://github.com/mszell) <sub>&#64;mszell</sub> | **278** | 61 | <sub>Copenhagen</sub> |
 | 128 | [Morten N.O. Nørgaard Henriksen](https://github.com/raix) <sub>&#64;raix</sub> | **276** | 8 | <sub>Kingdom of Denmark</sub> |
 | 129 | [Antoine Savine](https://github.com/asavine) <sub>&#64;asavine</sub> | **274** | 9 | <sub>Copenhagen, Denmark</sub> |
-| 130 | [Rokas Rudzianskas](https://github.com/rookasrudzianskas) <sub>&#64;rookasrudzianskas</sub> | **273** | 616 | <sub>Copenhagen, Denmark</sub> |
+| 130 | [Rokas Rudzianskas](https://github.com/rookasrudzianskas) <sub>&#64;rookasrudzianskas</sub> | **273** | 617 | <sub>Copenhagen, Denmark</sub> |
 | 131 | [Edoardo](https://github.com/n3d1117) <sub>&#64;n3d1117</sub> | **273** | 52 | <sub>Copenhagen, Denmark</sub> |
 | 132 | [Jens Hilligsøe](https://github.com/hilli) <sub>&#64;hilli</sub> | **270** | 109 | <sub>Aarhus, Denmark</sub> |
 | 133 | [Sarah Masud](https://github.com/sara-02) <sub>&#64;sara-02</sub> | **267** | 151 | <sub>Copenhagen</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

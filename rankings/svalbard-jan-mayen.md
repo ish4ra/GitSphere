@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/loathers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loathers/garbage-collector"><b>loathers/garbage-collector</b></a><br><sub>Script for farming meat (and garbage) in 2003 web RPG Kingdom of Loathing</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">78</td>
 <td>TypeScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 21 | ████████ | 153 | #7 <a href="https://github.com/loathers/garbage-collector">loathers/garbage-collector</a> |
+| TypeScript | 21 | ████████ | 154 | #7 <a href="https://github.com/loathers/garbage-collector">loathers/garbage-collector</a> |
 | PHP | 14 | █████▍ | 911 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
 | Python | 9 | ███▍ | 76 | #9 <a href="https://github.com/sunnyerteit/crackDesignStudy">sunnyerteit/crackDesignStudy</a> |
 | No language detected | 8 | ███ | 49 | #14 <a href="https://github.com/adventure-js/about">adventure-js/about</a> |

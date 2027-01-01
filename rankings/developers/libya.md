@@ -472,24 +472,24 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/mohamed-okasha"><img src="https://avatars.githubusercontent.com/u/6838651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-okasha"><b>Mohamed Okasha</b></a><br><sub>&#64;mohamed-okasha</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">27</td>
-<td><sub>Tripoli - Libya</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/ebrahimmansur"><img src="https://avatars.githubusercontent.com/u/34646327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebrahimmansur"><b>Ebrahim Mansur</b></a><br><sub>&#64;ebrahimmansur</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td><sub>Tripoli-libya</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/moneermasoud"><img src="https://avatars.githubusercontent.com/u/26126404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moneermasoud"><b>Moneer Masoud</b></a><br><sub>&#64;moneermasoud</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">7</td>
 <td><sub>Libya</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/mohamed-okasha"><img src="https://avatars.githubusercontent.com/u/6838651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamed-okasha"><b>Mohamed Okasha</b></a><br><sub>&#64;mohamed-okasha</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">27</td>
+<td><sub>Tripoli - Libya</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1669,7 +1669,7 @@
 | Tripoli | 196 | ████████ | #1 <a href="https://github.com/tahaelfitouri">&#64;tahaelfitouri</a> |
 | Benghazi | 79 | ███▎ | #3 <a href="https://github.com/badriyahaddad">&#64;badriyahaddad</a> |
 | Tripoli - Libya | 26 | █ | #20 <a href="https://github.com/asonni">&#64;asonni</a> |
-| Tripoli-Libya | 19 | ▊ | #66 <a href="https://github.com/ebrahimmansur">&#64;ebrahimmansur</a> |
+| Tripoli-Libya | 19 | ▊ | #65 <a href="https://github.com/ebrahimmansur">&#64;ebrahimmansur</a> |
 | Misurata | 16 | ▋ | #63 <a href="https://github.com/almontasser">&#64;almontasser</a> |
 | Tripoli Libya | 12 | ▌ | #50 <a href="https://github.com/AmeraAbdallah">&#64;AmeraAbdallah</a> |
 | Libya - Tripoli | 11 | ▌ | #49 <a href="https://github.com/lKryml">&#64;lKryml</a> |

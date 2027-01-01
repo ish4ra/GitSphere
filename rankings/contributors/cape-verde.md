@@ -467,19 +467,19 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/MarcoFortes"><img src="https://avatars.githubusercontent.com/u/138716483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoFortes"><b>MarcoFortes</b></a><br><sub>&#64;MarcoFortes · 5 followers</sub></td>
+<td><a href="https://github.com/gabrielfilippe"><img src="https://avatars.githubusercontent.com/u/146259619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielfilippe"><b>Gabriel Filippe</b></a><br><sub>&#64;gabrielfilippe · 11 followers</sub></td>
 <td align="right"><b>82</b></td>
-<td align="right">78</td>
-<td align="right">0</td>
+<td align="right">67</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/gabrielfilippe"><img src="https://avatars.githubusercontent.com/u/146259619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabrielfilippe"><b>Gabriel Filippe</b></a><br><sub>&#64;gabrielfilippe · 11 followers</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">67</td>
-<td align="right">11</td>
+<td><a href="https://github.com/MarcoFortes"><img src="https://avatars.githubusercontent.com/u/138716483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcoFortes"><b>MarcoFortes</b></a><br><sub>&#64;MarcoFortes · 5 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">77</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

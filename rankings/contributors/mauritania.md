@@ -949,21 +949,21 @@
 | 113 | [sidattBelkhair](https://github.com/sidattBelkhair) <sub>&#64;sidattBelkhair</sub> | **27** | 13 | 0 | 0 | 0 |
 | 114 | [Aicha el Atigh](https://github.com/striving-16) <sub>&#64;striving-16</sub> | **26** | 22 | 0 | 0 | 0 |
 | 115 | [Lala Aicha El Vadel](https://github.com/leloufadel) <sub>&#64;leloufadel</sub> | **25** | 23 | 0 | 0 | 0 |
-| 116 | [MMJ](https://github.com/medmjoud) <sub>&#64;medmjoud</sub> | **24** | 22 | 0 | 0 | 0 |
-| 117 | [Abdel Kader Maguiraga](https://github.com/Kader198) <sub>&#64;Kader198</sub> | **24** | 21 | 0 | 0 | 0 |
-| 118 | [Fall-Brahim](https://github.com/Fall-Brahim) <sub>&#64;Fall-Brahim</sub> | **24** | 19 | 0 | 0 | 1 |
-| 119 | [Ismail DIOP](https://github.com/tafirka) <sub>&#64;tafirka</sub> | **22** | 21 | 0 | 0 | 0 |
-| 120 | [AichaMdData](https://github.com/Aicha234) <sub>&#64;Aicha234</sub> | **20** | 16 | 0 | 0 | 0 |
-| 121 | [Mekfoule](https://github.com/MekfouleElbechir) <sub>&#64;MekfouleElbechir</sub> | **20** | 15 | 0 | 0 | 0 |
-| 122 | [Djariata SOW](https://github.com/djaryatasow2) <sub>&#64;djaryatasow2</sub> | **20** | 15 | 0 | 0 | 0 |
-| 123 | [bahamodou](https://github.com/hamodouba) <sub>&#64;hamodouba</sub> | **19** | 16 | 0 | 0 | 0 |
-| 124 | [Toulfih](https://github.com/Toulfih-dev) <sub>&#64;Toulfih-dev</sub> | **19** | 16 | 0 | 0 | 1 |
-| 125 | [Mohamed Youssouf sow](https://github.com/sow3847) <sub>&#64;sow3847</sub> | **19** | 14 | 0 | 0 | 0 |
-| 126 | [lwelly Bah](https://github.com/Bahlwelly) <sub>&#64;Bahlwelly</sub> | **18** | 15 | 0 | 0 | 0 |
-| 127 | [Kamaranka kawou](https://github.com/24606-eng) <sub>&#64;24606-eng</sub> | **18** | 14 | 0 | 0 | 0 |
-| 128 | [Sheikh El-Moctar](https://github.com/SheikhElMoctarG) <sub>&#64;SheikhElMoctarG</sub> | **17** | 15 | 0 | 0 | 0 |
-| 129 | [Mohamed Yahye El Joud](https://github.com/myeljoud) <sub>&#64;myeljoud</sub> | **17** | 14 | 1 | 0 | 0 |
-| 130 | [Ahmed Elkory](https://github.com/ahmed-elkory) <sub>&#64;ahmed-elkory</sub> | **16** | 15 | 0 | 0 | 0 |
+| 116 | [Ahmed Elkory](https://github.com/ahmed-elkory) <sub>&#64;ahmed-elkory</sub> | **25** | 22 | 1 | 0 | 0 |
+| 117 | [MMJ](https://github.com/medmjoud) <sub>&#64;medmjoud</sub> | **24** | 22 | 0 | 0 | 0 |
+| 118 | [Abdel Kader Maguiraga](https://github.com/Kader198) <sub>&#64;Kader198</sub> | **24** | 21 | 0 | 0 | 0 |
+| 119 | [Fall-Brahim](https://github.com/Fall-Brahim) <sub>&#64;Fall-Brahim</sub> | **24** | 19 | 0 | 0 | 1 |
+| 120 | [Toulfih](https://github.com/Toulfih-dev) <sub>&#64;Toulfih-dev</sub> | **23** | 19 | 0 | 0 | 1 |
+| 121 | [Ismail DIOP](https://github.com/tafirka) <sub>&#64;tafirka</sub> | **22** | 21 | 0 | 0 | 0 |
+| 122 | [AichaMdData](https://github.com/Aicha234) <sub>&#64;Aicha234</sub> | **20** | 16 | 0 | 0 | 0 |
+| 123 | [Mekfoule](https://github.com/MekfouleElbechir) <sub>&#64;MekfouleElbechir</sub> | **20** | 15 | 0 | 0 | 0 |
+| 124 | [Djariata SOW](https://github.com/djaryatasow2) <sub>&#64;djaryatasow2</sub> | **20** | 15 | 0 | 0 | 0 |
+| 125 | [bahamodou](https://github.com/hamodouba) <sub>&#64;hamodouba</sub> | **19** | 16 | 0 | 0 | 0 |
+| 126 | [Mohamed Youssouf sow](https://github.com/sow3847) <sub>&#64;sow3847</sub> | **19** | 14 | 0 | 0 | 0 |
+| 127 | [lwelly Bah](https://github.com/Bahlwelly) <sub>&#64;Bahlwelly</sub> | **18** | 15 | 0 | 0 | 0 |
+| 128 | [Kamaranka kawou](https://github.com/24606-eng) <sub>&#64;24606-eng</sub> | **18** | 14 | 0 | 0 | 0 |
+| 129 | [Sheikh El-Moctar](https://github.com/SheikhElMoctarG) <sub>&#64;SheikhElMoctarG</sub> | **17** | 15 | 0 | 0 | 0 |
+| 130 | [Mohamed Yahye El Joud](https://github.com/myeljoud) <sub>&#64;myeljoud</sub> | **17** | 14 | 1 | 0 | 0 |
 | 131 | [Baye Dieng](https://github.com/bayedieng) <sub>&#64;bayedieng</sub> | **15** | 13 | 0 | 0 | 0 |
 | 132 | [Djilit Abdellahi](https://github.com/Djilit-Abdellahi) <sub>&#64;Djilit-Abdellahi</sub> | **15** | 12 | 3 | 0 | 0 |
 | 133 | [Hussein Sedoum](https://github.com/HousseinSA) <sub>&#64;HousseinSA</sub> | **15** | 10 | 2 | 0 | 0 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 856</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟢 327</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 857</sub></a> | <a href="./contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟢 328</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,7 +647,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-mason"><b>triniwiz/nativescript-mason</b></a><br><sub>Web layout for NativeScript: flexbox, grid and HTML-like native elements on iOS, Android, Windows and Linux, powered by…</sub></td>
+<td><img src="https://github.com/triniwiz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/triniwiz/nativescript-mason"><b>triniwiz/nativescript-mason</b></a><br><sub>Web layout for NativeScript: flexbox, grid and HTML-like native elements on iOS, Android, Windows, Linux and HarmonyOS,…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">6</td>
 <td>Rust</td>

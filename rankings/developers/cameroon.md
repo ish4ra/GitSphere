@@ -102,30 +102,30 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>297</b></td>
 <td align="right">18</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
+<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">83</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
 <td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">109</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/tchafros"><img src="https://avatars.githubusercontent.com/u/10420295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchafros"><b>Pr.-Dr.-Ing. Franklin Tchakounté</b></a><br><sub>&#64;tchafros</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">8</td>
 <td><sub>Ngaoundéré</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/AssahBismarkabah"><img src="https://avatars.githubusercontent.com/u/134822946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AssahBismarkabah"><b>Assah Bismark</b></a><br><sub>&#64;AssahBismarkabah</sub></td>
-<td align="right"><b>279</b></td>
-<td align="right">83</td>
-<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1088,7 +1088,7 @@
 | 446 | [TAMWO FEUWO FRANCK VALERE](https://github.com/ValereTamwo) <sub>&#64;ValereTamwo</sub> | **15** | 57 | <sub>Cameroon</sub> |
 | 447 | [Ghislain1](https://github.com/Ghislain1) <sub>&#64;Ghislain1</sub> | **15** | 55 | <sub>Douala-Cameroon</sub> |
 | 448 | [ROBERTO](https://github.com/ngueagho) <sub>&#64;ngueagho</sub> | **15** | 53 | <sub>EMIA-CAMEROUN</sub> |
-| 449 | [MedSoft-Tech](https://github.com/Davila-Zonko) <sub>&#64;Davila-Zonko</sub> | **15** | 50 | <sub>Cameroon, Yaounde</sub> |
+| 449 | [MedSoft-Tech](https://github.com/Davila-Zonko) <sub>&#64;Davila-Zonko</sub> | **15** | 51 | <sub>Cameroon, Yaounde</sub> |
 | 450 | [Guy Stephane](https://github.com/iamguystephane) <sub>&#64;iamguystephane</sub> | **15** | 45 | <sub>Yaounde, Cameroon</sub> |
 | 451 | [Stevy Endaman](https://github.com/StevyMarlino) <sub>&#64;StevyMarlino</sub> | **15** | 38 | <sub>cameroon</sub> |
 | 452 | [Ngumih Fien](https://github.com/Fienne) <sub>&#64;Fienne</sub> | **15** | 36 | <sub>Bamenda, Cameroon</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,387 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 94 of 115 in round 1.
+- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 97 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

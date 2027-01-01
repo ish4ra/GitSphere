@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 385</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 187</sub> |
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 385</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 190</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>187</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>190</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–187
+### Ranks 101–190
 
 <details>
-<summary><b>Ranks 101–187</b></summary>
+<summary><b>Ranks 101–190</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -993,34 +993,37 @@
 | 157 | [Marcel ASSOUMOUH](https://github.com/marcelassoumouh-afk) <sub>&#64;marcelassoumouh-afk</sub> | **2** | 0 | 0 | 0 | 0 |
 | 158 | [Yoruhime241](https://github.com/Yoruhime241) <sub>&#64;Yoruhime241</sub> | **2** | 0 | 0 | 0 | 0 |
 | 159 | [Arthur Crown](https://github.com/Arthur241g) <sub>&#64;Arthur241g</sub> | **1** | 1 | 0 | 0 | 0 |
-| 160 | [Mouckeytou Moulongui](https://github.com/dynamo63) <sub>&#64;dynamo63</sub> | **1** | 0 | 0 | 0 | 1 |
-| 161 | [Ebamco Djatto](https://github.com/EbamcoDjatto) <sub>&#64;EbamcoDjatto</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [Espérance Engineer](https://github.com/esperanceengineer) <sub>&#64;esperanceengineer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [Paterne DIBACKA](https://github.com/tbadepat) <sub>&#64;tbadepat</sub> | **1** | 0 | 0 | 0 | 0 |
-| 164 | [AK](https://github.com/Big-Dawg-AK) <sub>&#64;Big-Dawg-AK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Darius nguema](https://github.com/89psngf8qf-stack) <sub>&#64;89psngf8qf-stack</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [LeNephta](https://github.com/abounenephta-dev) <sub>&#64;abounenephta-dev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 167 | [AlainObame](https://github.com/AlainObame) <sub>&#64;AlainObame</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [Branoskery](https://github.com/Branoskery) <sub>&#64;Branoskery</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Devs-Solutions-Code&#95;Ops](https://github.com/devssolutionscode-max) <sub>&#64;devssolutionscode-max</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Ėnøçk Offishal](https://github.com/Enock-Offishal) <sub>&#64;Enock-Offishal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Steve](https://github.com/eriasgabon-hash) <sub>&#64;eriasgabon-hash</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [Herl-OneME](https://github.com/gabomanewbusiness-gif) <sub>&#64;gabomanewbusiness-gif</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [GBMSuite](https://github.com/gbmsuite) <sub>&#64;gbmsuite</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [Gildas Nzikoune](https://github.com/gildasnzikoune-coder) <sub>&#64;gildasnzikoune-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 175 | [Legeniex](https://github.com/legenuis-h) <sub>&#64;legenuis-h</sub> | **1** | 0 | 0 | 0 | 0 |
-| 176 | [NZE NDONG LOREL JUNIOR](https://github.com/loreljunior) <sub>&#64;loreljunior</sub> | **1** | 0 | 0 | 0 | 0 |
-| 177 | [Masongo keka crepin](https://github.com/makecrepin) <sub>&#64;makecrepin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 178 | [MAVOUNGOU Serge Murlain](https://github.com/MAVOUNGOU-Serge-Murlain) <sub>&#64;MAVOUNGOU-Serge-Murlain</sub> | **1** | 0 | 0 | 0 | 0 |
-| 179 | [MaxVortex👨💻](https://github.com/ndoatougoumax-design) <sub>&#64;ndoatougoumax-design</sub> | **1** | 0 | 0 | 0 | 0 |
-| 180 | [ASI CONSULTING](https://github.com/nicolassoule-ASI) <sub>&#64;nicolassoule-ASI</sub> | **1** | 0 | 0 | 0 | 0 |
-| 181 | [Redford Nkoghe](https://github.com/nkogheredford-stack) <sub>&#64;nkogheredford-stack</sub> | **1** | 0 | 0 | 0 | 0 |
-| 182 | [Papağan WonderWorld](https://github.com/papaganwonderworld) <sub>&#64;papaganwonderworld</sub> | **1** | 0 | 0 | 0 | 0 |
-| 183 | [Paul NKOGHE](https://github.com/PARON-1902) <sub>&#64;PARON-1902</sub> | **1** | 0 | 0 | 0 | 0 |
-| 184 | [prosturox](https://github.com/prosturox) <sub>&#64;prosturox</sub> | **1** | 0 | 0 | 0 | 0 |
-| 185 | [RODNELL ANGOUE](https://github.com/RODNEllANGOUE-cloud) <sub>&#64;RODNEllANGOUE-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
-| 186 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
-| 187 | [ZeusAmorin](https://github.com/ZeusAmorin) <sub>&#64;ZeusAmorin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 160 | [ONDOUO LOUBALOUBA Path Omri Farel](https://github.com/fareltz69) <sub>&#64;fareltz69</sub> | **1** | 1 | 0 | 0 | 0 |
+| 161 | [Mouckeytou Moulongui](https://github.com/dynamo63) <sub>&#64;dynamo63</sub> | **1** | 0 | 0 | 0 | 1 |
+| 162 | [Ebamco Djatto](https://github.com/EbamcoDjatto) <sub>&#64;EbamcoDjatto</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [Espérance Engineer](https://github.com/esperanceengineer) <sub>&#64;esperanceengineer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [Paterne DIBACKA](https://github.com/tbadepat) <sub>&#64;tbadepat</sub> | **1** | 0 | 0 | 0 | 0 |
+| 165 | [AK](https://github.com/Big-Dawg-AK) <sub>&#64;Big-Dawg-AK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [Darius nguema](https://github.com/89psngf8qf-stack) <sub>&#64;89psngf8qf-stack</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [LeNephta](https://github.com/abounenephta-dev) <sub>&#64;abounenephta-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [AlainObame](https://github.com/AlainObame) <sub>&#64;AlainObame</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Branoskery](https://github.com/Branoskery) <sub>&#64;Branoskery</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Devs-Solutions-Code&#95;Ops](https://github.com/devssolutionscode-max) <sub>&#64;devssolutionscode-max</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Ėnøçk Offishal](https://github.com/Enock-Offishal) <sub>&#64;Enock-Offishal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [Steve](https://github.com/eriasgabon-hash) <sub>&#64;eriasgabon-hash</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Herl-OneME](https://github.com/gabomanewbusiness-gif) <sub>&#64;gabomanewbusiness-gif</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [GBMSuite](https://github.com/gbmsuite) <sub>&#64;gbmsuite</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [Gildas Nzikoune](https://github.com/gildasnzikoune-coder) <sub>&#64;gildasnzikoune-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 176 | [Gleen-Staël MOUKIMA-LEBOLA](https://github.com/gmoukimalebola-beep) <sub>&#64;gmoukimalebola-beep</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [3DDEVELOPMENT](https://github.com/LaurentBelaud) <sub>&#64;LaurentBelaud</sub> | **1** | 0 | 0 | 0 | 0 |
+| 178 | [Legeniex](https://github.com/legenuis-h) <sub>&#64;legenuis-h</sub> | **1** | 0 | 0 | 0 | 0 |
+| 179 | [NZE NDONG LOREL JUNIOR](https://github.com/loreljunior) <sub>&#64;loreljunior</sub> | **1** | 0 | 0 | 0 | 0 |
+| 180 | [Masongo keka crepin](https://github.com/makecrepin) <sub>&#64;makecrepin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 181 | [MAVOUNGOU Serge Murlain](https://github.com/MAVOUNGOU-Serge-Murlain) <sub>&#64;MAVOUNGOU-Serge-Murlain</sub> | **1** | 0 | 0 | 0 | 0 |
+| 182 | [MaxVortex👨💻](https://github.com/ndoatougoumax-design) <sub>&#64;ndoatougoumax-design</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [ASI CONSULTING](https://github.com/nicolassoule-ASI) <sub>&#64;nicolassoule-ASI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 184 | [Redford Nkoghe](https://github.com/nkogheredford-stack) <sub>&#64;nkogheredford-stack</sub> | **1** | 0 | 0 | 0 | 0 |
+| 185 | [Papağan WonderWorld](https://github.com/papaganwonderworld) <sub>&#64;papaganwonderworld</sub> | **1** | 0 | 0 | 0 | 0 |
+| 186 | [Paul NKOGHE](https://github.com/PARON-1902) <sub>&#64;PARON-1902</sub> | **1** | 0 | 0 | 0 | 0 |
+| 187 | [prosturox](https://github.com/prosturox) <sub>&#64;prosturox</sub> | **1** | 0 | 0 | 0 | 0 |
+| 188 | [RODNELL ANGOUE](https://github.com/RODNEllANGOUE-cloud) <sub>&#64;RODNEllANGOUE-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
+| 189 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
+| 190 | [ZeusAmorin](https://github.com/ZeusAmorin) <sub>&#64;ZeusAmorin</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1082,7 +1085,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 378 of 385 discovered developers (7 awaiting measurement).
+- **Measured:** 382 of 385 discovered developers (3 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

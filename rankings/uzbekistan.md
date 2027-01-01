@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">9</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/FROWNINGdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FROWNINGdev/orm-lens"><b>FROWNINGdev/orm-lens</b></a><br><sub>ER diagrams, N+1 detection, schema drift &amp; migration-risk linting for Django, SQLAlchemy, Prisma, Drizzle, Rails, EF Co…</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">83</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/gbtb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gbtb/nix-stable-diffusion"><b>gbtb/nix-stable-diffusion</b></a><br><sub>Flake for running SD on NixOS</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">25</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Shamsiddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shamsiddin/SHMultipleSelect"><b>Shamsiddin/SHMultipleSelect</b></a><br><sub>Multiple selection view for iOS 7.0+.</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">29</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/thesayfulla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesayfulla/pylings"><b>thesayfulla/pylings</b></a><br><sub>Learn Python by fixing code. Exercises from easy to hard level</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">6</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/Erkinbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Erkinbek/bigtext"><b>Erkinbek/bigtext</b></a><br><sub>Free large file editor and log viewer for Windows, Linux and macOS. Opens, searches and edits 50 GB text, log, CSV and…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">9</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -756,7 +756,7 @@
 | Swift | 1 | ▎ | 141 | #65 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
 | Erlang | 1 | ▎ | 130 | #68 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
 | HTML | 1 | ▎ | 129 | #69 <a href="https://github.com/aislam23/links">aislam23/links</a> |
-| Objective-C | 1 | ▎ | 118 | #73 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
+| Objective-C | 1 | ▎ | 118 | #74 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
 | C | 1 | ▎ | 86 | #88 <a href="https://github.com/Andrey0189/dwm-gruvbox">Andrey0189/dwm-gruvbox</a> |
 
 </details>

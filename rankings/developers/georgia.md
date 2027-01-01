@@ -770,8 +770,8 @@
 | 136 | [Max Voloshinskii](https://github.com/voloshinskii) <sub>&#64;voloshinskii</sub> | **64** | 59 | <sub>Tbilisi</sub> |
 | 137 | [George Meshveliani](https://github.com/George1Meshveliani) <sub>&#64;George1Meshveliani</sub> | **64** | 27 | <sub>Tbilisi</sub> |
 | 138 | [Tengiz Kiknadze](https://github.com/BoogieManN8) <sub>&#64;BoogieManN8</sub> | **64** | 19 | <sub>Tbilisi, Georgia</sub> |
-| 139 | [Giga](https://github.com/Chkhikvadze) <sub>&#64;Chkhikvadze</sub> | **62** | 138 | <sub>Georgia Tbilisi</sub> |
-| 140 | [Dato Diasamidze](https://github.com/Datodia) <sub>&#64;Datodia</sub> | **62** | 108 | <sub>Tbilisi, Georgia</sub> |
+| 139 | [Dato Diasamidze](https://github.com/Datodia) <sub>&#64;Datodia</sub> | **63** | 108 | <sub>Tbilisi, Georgia</sub> |
+| 140 | [Giga](https://github.com/Chkhikvadze) <sub>&#64;Chkhikvadze</sub> | **62** | 138 | <sub>Georgia Tbilisi</sub> |
 | 141 | [Levan Jmukhadze](https://github.com/levart) <sub>&#64;levart</sub> | **62** | 91 | <sub>Georgia, Tbilisi</sub> |
 | 142 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **61** | 61 | <sub>Tbilisi</sub> |
 | 143 | [Levan Katsadze](https://github.com/leodevbro) <sub>&#64;leodevbro</sub> | **61** | 39 | <sub>Tbilisi, Georgia</sub> |

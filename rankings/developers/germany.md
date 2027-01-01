@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,642</b></td>
+<td align="right"><b>8,643</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/floooh"><img src="https://avatars.githubusercontent.com/u/1699414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/floooh"><b>Andre Weissflog</b></a><br><sub>&#64;floooh</sub></td>
-<td align="right"><b>3,175</b></td>
+<td align="right"><b>3,174</b></td>
 <td align="right">163</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -1211,7 +1211,7 @@
 | 561 | [Goutham Veeramachaneni](https://github.com/gouthamve) <sub>&#64;gouthamve</sub> | **557** | 197 | <sub>Berlin, Germany</sub> |
 | 562 | [Roland Kuhn](https://github.com/rkuhn) <sub>&#64;rkuhn</sub> | **557** | 58 | <sub>Kassel, Germany</sub> |
 | 563 | [Jack Rusher](https://github.com/jackrusher) <sub>&#64;jackrusher</sub> | **557** | 23 | <sub>Berlin</sub> |
-| 564 | [Michael Simons](https://github.com/michael-simons) <sub>&#64;michael-simons</sub> | **554** | 142 | <sub>Aachen, Germany</sub> |
+| 564 | [Michael Simons](https://github.com/michael-simons) <sub>&#64;michael-simons</sub> | **553** | 142 | <sub>Aachen, Germany</sub> |
 | 565 | [Ferdinand Mütsch](https://github.com/muety) <sub>&#64;muety</sub> | **552** | 77 | <sub>Karlsruhe, Germany</sub> |
 | 566 | [Haojian Wu](https://github.com/hokein) <sub>&#64;hokein</sub> | **552** | 70 | <sub>Germany</sub> |
 | 567 | [Matthias Plappert](https://github.com/matthiasplappert) <sub>&#64;matthiasplappert</sub> | **552** | 53 | <sub>Berlin, Germany</sub> |

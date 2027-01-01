@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/ShafiqSadat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShafiqSadat/IPTVTelegramBot"><b>ShafiqSadat/IPTVTelegramBot</b></a><br><sub>Access channels, movies, and shows effortlessly. Watch via bot. Enjoy seamless streaming.</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">9</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/MERN-Stack-CRUD"><b>Nasratullah-Shafiq/MERN-Stack-CRUD</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/ShafiqSadat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShafiqSadat/IPTVTelegramBot"><b>ShafiqSadat/IPTVTelegramBot</b></a><br><sub>Access channels, movies, and shows effortlessly. Watch via bot. Enjoy seamless streaming.</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">9</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -738,7 +738,7 @@
 | PHP | 10 | ██▌ | 546 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | Go | 6 | █▌ | 941 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | Python | 6 | █▌ | 368 | #27 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
-| Java | 5 | █▎ | 978 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
+| Java | 5 | █▎ | 979 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
 | CSS | 3 | ▊ | 112 | #65 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
 | Rust | 2 | ▌ | 674 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
-- **Location discovery:** term 162 of 171 in round 1.
+- **Location discovery:** term 165 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

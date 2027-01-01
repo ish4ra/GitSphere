@@ -409,31 +409,31 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/ysb33r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ysb33r/ivypot-gradle-plugin"><b>ysb33r/ivypot-gradle-plugin</b></a> <sub>archived</sub><br><sub>Ivypot is a Gradle plugin to help managing a local off-line repository for builds in restricted environments</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">14</td>
-<td>Groovy</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/cetrainer-unpacker"><b>AlexAltea/cetrainer-unpacker</b></a><br><sub>Extract and decrypt CheatEngine trainers from executables</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/infojobs-hackaton"><b>ericrisco/infojobs-hackaton</b></a><br><sub>InfojobsGPT is a Telegram bot that streamlines job searching and profile generation using OpenAI and Infojobs APIs.</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/solso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solso/insomnia"><b>solso/insomnia</b></a><br><sub>Pause/resume traffic to your API (or Backend) using Nginx and Lua</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">1</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><img src="https://github.com/ysb33r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ysb33r/ivypot-gradle-plugin"><b>ysb33r/ivypot-gradle-plugin</b></a> <sub>archived</sub><br><sub>Ivypot is a Gradle plugin to help managing a local off-line repository for builds in restricted environments</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">14</td>
+<td>Groovy</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -742,10 +742,10 @@
 | Dockerfile | 4 | █▋ | 422 | #20 <a href="https://github.com/roboticswithjulia/ros2_rust_workshop">roboticswithjulia/ros2&#95;rust&#95;workshop</a> |
 | HTML | 3 | █▎ | 165 | #34 <a href="https://github.com/AlexAltea/keystone.js">AlexAltea/keystone.js</a> |
 | Ruby | 3 | █▎ | 130 | #42 <a href="https://github.com/solso/source2swagger">solso/source2swagger</a> |
-| No language detected | 3 | █▎ | 85 | #59 <a href="https://github.com/solso/insomnia">solso/insomnia</a> |
+| No language detected | 3 | █▎ | 85 | #58 <a href="https://github.com/solso/insomnia">solso/insomnia</a> |
 | Objective-C | 2 | ▉ | 4.9k | #1 <a href="https://github.com/John-Lluch/SWRevealViewController">John-Lluch/SWRevealViewController</a> |
 | Java | 2 | ▉ | 418 | #16 <a href="https://github.com/facundomedica/fast_qr_reader_view">facundomedica/fast&#95;qr&#95;reader&#95;view</a> |
-| Groovy | 2 | ▉ | 108 | #43 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
+| Groovy | 2 | ▉ | 107 | #43 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
 | Pascal | 2 | ▉ | 60 | #71 <a href="https://github.com/cadetill/gmlib_v1">cadetill/gmlib&#95;v1</a> |
 | Shell | 2 | ▉ | 51 | #70 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
 | Go | 1 | ▍ | 559 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |

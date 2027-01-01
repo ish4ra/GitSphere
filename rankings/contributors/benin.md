@@ -936,18 +936,18 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Tawhid Hassane](https://github.com/novahiz) <sub>&#64;novahiz</sub> | **330** | 322 | 6 | 0 | 0 |
 | 102 | [Judicaël Karol DOBOEVI](https://github.com/Judikardo14) <sub>&#64;Judikardo14</sub> | **328** | 294 | 10 | 0 | 0 |
-| 103 | [Eskay&#95;dev](https://github.com/53800499) <sub>&#64;53800499</sub> | **322** | 293 | 0 | 0 | 0 |
-| 104 | [Mohamed GNAHOUI](https://github.com/Momansa96) <sub>&#64;Momansa96</sub> | **317** | 308 | 1 | 0 | 0 |
-| 105 | [Samuel Hounsou](https://github.com/hsu-sam) <sub>&#64;hsu-sam</sub> | **316** | 309 | 0 | 0 | 0 |
-| 106 | [David Tonon &#124; AI engineering](https://github.com/david15tonon) <sub>&#64;david15tonon</sub> | **315** | 231 | 14 | 3 | 4 |
-| 107 | [Florent BOUDZOUMOU](https://github.com/Florent242) <sub>&#64;Florent242</sub> | **313** | 251 | 40 | 0 | 0 |
-| 108 | [Mehdi-ahd](https://github.com/Mehdi-ahd) <sub>&#64;Mehdi-ahd</sub> | **312** | 240 | 55 | 0 | 0 |
-| 109 | [Stevens Akpovi](https://github.com/STEVECROWN01) <sub>&#64;STEVECROWN01</sub> | **311** | 303 | 0 | 0 | 0 |
-| 110 | [KOUTON Spynel](https://github.com/spyder20052) <sub>&#64;spyder20052</sub> | **311** | 299 | 2 | 0 | 0 |
-| 111 | [Simon AVOSSE](https://github.com/Simonaks) <sub>&#64;Simonaks</sub> | **307** | 307 | 0 | 0 | 0 |
+| 103 | [Stevens Akpovi](https://github.com/STEVECROWN01) <sub>&#64;STEVECROWN01</sub> | **327** | 318 | 0 | 0 | 0 |
+| 104 | [Eskay&#95;dev](https://github.com/53800499) <sub>&#64;53800499</sub> | **322** | 293 | 0 | 0 | 0 |
+| 105 | [Mohamed GNAHOUI](https://github.com/Momansa96) <sub>&#64;Momansa96</sub> | **317** | 308 | 1 | 0 | 0 |
+| 106 | [Samuel Hounsou](https://github.com/hsu-sam) <sub>&#64;hsu-sam</sub> | **316** | 309 | 0 | 0 | 0 |
+| 107 | [David Tonon &#124; AI engineering](https://github.com/david15tonon) <sub>&#64;david15tonon</sub> | **315** | 231 | 14 | 3 | 4 |
+| 108 | [Florent BOUDZOUMOU](https://github.com/Florent242) <sub>&#64;Florent242</sub> | **313** | 251 | 40 | 0 | 0 |
+| 109 | [Mehdi-ahd](https://github.com/Mehdi-ahd) <sub>&#64;Mehdi-ahd</sub> | **312** | 240 | 55 | 0 | 0 |
+| 110 | [Simon AVOSSE](https://github.com/Simonaks) <sub>&#64;Simonaks</sub> | **307** | 307 | 0 | 0 | 0 |
+| 111 | [KOUTON Spynel](https://github.com/spyder20052) <sub>&#64;spyder20052</sub> | **302** | 292 | 2 | 0 | 0 |
 | 112 | [Benny HOUNSOU](https://github.com/hounsoubenny-cyber) <sub>&#64;hounsoubenny-cyber</sub> | **302** | 280 | 3 | 0 | 2 |
-| 113 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **301** | 90 | 12 | 1 | 195 |
-| 114 | [rostand&#95;dev](https://github.com/roslove44) <sub>&#64;roslove44</sub> | **300** | 296 | 0 | 0 | 2 |
+| 113 | [rostand&#95;dev](https://github.com/roslove44) <sub>&#64;roslove44</sub> | **300** | 296 | 0 | 0 | 2 |
+| 114 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **298** | 88 | 12 | 1 | 194 |
 | 115 | [Samuel Akabassi](https://github.com/esofkesran) <sub>&#64;esofkesran</sub> | **297** | 269 | 4 | 14 | 1 |
 | 116 | [Ipamma Marcellin SAMBIENI](https://github.com/Marcellin752) <sub>&#64;Marcellin752</sub> | **297** | 246 | 43 | 0 | 0 |
 | 117 | [ISMAEL CHRISTIAN DAOUDA ABASSI](https://github.com/Hop-Syder) <sub>&#64;Hop-Syder</sub> | **291** | 240 | 11 | 0 | 0 |
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Amadou IBRAHIM](https://github.com/tigamadou) <sub>&#64;tigamadou</sub> | **288** | #9 |
-| 🥈 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **195** | #113 |
+| 🥈 | [DOSSEH Shalom](https://github.com/AnalyticAce) <sub>&#64;AnalyticAce</sub> | **194** | #114 |
 | 🥉 | [Arès GNIMAGNON](https://github.com/AresGn) <sub>&#64;AresGn</sub> | **167** | #88 |
 | 4 | [Lionel SISSO](https://github.com/1i0ne1) <sub>&#64;1i0ne1</sub> | **125** | #16 |
 | 5 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **109** | #21 |

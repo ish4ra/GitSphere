@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/ndepend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndepend/NDepend.MCP.Server"><b>ndepend/NDepend.MCP.Server</b></a><br><sub>A suite of MCP tools that provides in-depth workspace analysis, advanced code inspection, and automated code-fix capabi…</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 13 | ███▍ | 1.5k | #2 <a href="https://github.com/thatstraw/Cybersecurity-Roadmap">thatstraw/Cybersecurity-Roadmap</a> |
 | Shell | 8 | ██▏ | 1.7k | #1 <a href="https://github.com/rahul-thakoor/balena-rpiplay">rahul-thakoor/balena-rpiplay</a> |
 | JavaScript | 8 | ██▏ | 777 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
-| C# | 7 | █▊ | 538 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
+| C# | 7 | █▊ | 539 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
 | Go | 4 | █ | 420 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |

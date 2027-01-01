@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Tsuey"><img src="https://avatars.githubusercontent.com/u/71397129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tsuey"><b>Steve</b></a><br><sub>&#64;Tsuey</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">289</td>
 <td><sub>Bermuda</sub></td>
 </tr>
@@ -241,37 +241,37 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/gchiaramonte"><img src="https://avatars.githubusercontent.com/u/416412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gchiaramonte"><b>Gene Chiaramonte</b></a><br><sub>&#64;gchiaramonte</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">12</td>
+<td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/gabriel-jones"><img src="https://avatars.githubusercontent.com/u/11369361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-jones"><b>Gabriel Jones</b></a><br><sub>&#64;gabriel-jones</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/srdavidson"><img src="https://avatars.githubusercontent.com/u/13353897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srdavidson"><b>Stephen Davidson</b></a><br><sub>&#64;srdavidson</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/argoat"><img src="https://avatars.githubusercontent.com/u/9568237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argoat"><b>The Great Manu</b></a><br><sub>&#64;argoat</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/wuwenrufeng"><img src="https://avatars.githubusercontent.com/u/45844514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wuwenrufeng"><b>wuwenrufeng</b></a><br><sub>&#64;wuwenrufeng</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">30</td>
-<td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/gchiaramonte"><img src="https://avatars.githubusercontent.com/u/416412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gchiaramonte"><b>Gene Chiaramonte</b></a><br><sub>&#64;gchiaramonte</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">12</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>

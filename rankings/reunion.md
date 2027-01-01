@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/pixelhumain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixelhumain/buildingCommons"><b>pixelhumain/buildingCommons</b></a><br><sub>This is a Cross Project for dev-Common structures, listing all final ontoliogy structures of any common good application</sub></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
@@ -742,7 +742,7 @@
 | Haskell | 4 | ██▎ | 106 | #10 <a href="https://github.com/guibou/PyF">guibou/PyF</a> |
 | CSS | 4 | ██▎ | 24 | #65 <a href="https://github.com/fvsch/sass-mq-build">fvsch/sass-mq-build</a> |
 | Lua | 4 | ██▎ | 23 | #52 <a href="https://github.com/theo-futol/xImpots">theo-futol/xImpots</a> |
-| HTML | 3 | █▊ | 120 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |
+| HTML | 3 | █▊ | 119 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |
 | Perl | 3 | █▊ | 44 | #18 <a href="https://github.com/DSIMB/SWORD2">DSIMB/SWORD2</a> |
 | Jupyter Notebook | 3 | █▊ | 31 | #24 <a href="https://github.com/DSIMB/PoincareMSA">DSIMB/PoincareMSA</a> |
 | C | 3 | █▊ | 20 | #38 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |

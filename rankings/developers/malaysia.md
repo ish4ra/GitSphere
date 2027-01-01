@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/johnlennonsjoyfulnight"><img src="https://avatars.githubusercontent.com/u/189540924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnlennonsjoyfulnight"><b>⌖</b></a><br><sub>&#64;johnlennonsjoyfulnight</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">1</td>
-<td><sub>̣̣ 𓏫 ͜͝ &#124; ྀི ,, &#64; SS2, spawn / bakery, ;; 𓏼✚…</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/ziinede"><img src="https://avatars.githubusercontent.com/u/256926105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ziinede"><b>hijo</b></a><br><sub>&#64;ziinede</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">9</td>
 <td><sub>Malaysia, Sarawak</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/johnlennonsjoyfulnight"><img src="https://avatars.githubusercontent.com/u/189540924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnlennonsjoyfulnight"><b>⌖</b></a><br><sub>&#64;johnlennonsjoyfulnight</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">1</td>
+<td><sub>̣̣ 𓏫 ͜͝ &#124; ྀི ,, &#64; SS2, spawn / bakery, ;; 𓏼✚…</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

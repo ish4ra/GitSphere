@@ -1251,8 +1251,8 @@
 | 601 | [Shehan Sumudhitha](https://github.com/japndisal) <sub>&#64;japndisal</sub> | **1** | 22 | <sub>Kuwait</sub> |
 | 602 | [Shamil KP](https://github.com/Shamilzbr-bt) <sub>&#64;Shamilzbr-bt</sub> | **1** | 22 | <sub>Kuwait</sub> |
 | 603 | [Adelead](https://github.com/Adeleid) <sub>&#64;Adeleid</sub> | **1** | 21 | <sub>kuwait</sub> |
-| 604 | [Farah Hisham Alhayek](https://github.com/hayooka) <sub>&#64;hayooka</sub> | **1** | 21 | <sub>Kuwait City</sub> |
-| 605 | [Zaid](https://github.com/DarkJoyless) <sub>&#64;DarkJoyless</sub> | **1** | 20 | <sub>Kuwait</sub> |
+| 604 | [Zaid](https://github.com/DarkJoyless) <sub>&#64;DarkJoyless</sub> | **1** | 21 | <sub>Kuwait</sub> |
+| 605 | [Farah Hisham Alhayek](https://github.com/hayooka) <sub>&#64;hayooka</sub> | **1** | 21 | <sub>Kuwait City</sub> |
 | 606 | [Khaled Hamdy](https://github.com/khaledhamdySalem) <sub>&#64;khaledhamdySalem</sub> | **1** | 20 | <sub>KUWAIT</sub> |
 | 607 | [Samy A. Abdellatif](https://github.com/samyabdellatif) <sub>&#64;samyabdellatif</sub> | **1** | 20 | <sub>Kuwait</sub> |
 | 608 | [Hasan](https://github.com/HasanQ8) <sub>&#64;HasanQ8</sub> | **1** | 19 | <sub>Kuwait</sub> |

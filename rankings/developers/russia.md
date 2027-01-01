@@ -789,15 +789,15 @@
 | 155 | [Alexander Chepurnoy](https://github.com/kushti) <sub>&#64;kushti</sub> | **301** | 38 | <sub>Russia</sub> |
 | 156 | [Webzar](https://github.com/Webzarium) <sub>&#64;Webzarium</sub> | **300** | 12 | <sub>Moscow</sub> |
 | 157 | [Andrei Ovsiankin](https://github.com/EvilBeaver) <sub>&#64;EvilBeaver</sub> | **299** | 72 | <sub>Russia</sub> |
-| 158 | [Sam](https://github.com/JustS-js) <sub>&#64;JustS-js</sub> | **298** | 55 | <sub>Russia</sub> |
+| 158 | [Sam](https://github.com/JustS-js) <sub>&#64;JustS-js</sub> | **298** | 56 | <sub>Russia</sub> |
 | 159 | [Konstantin Pavlov](https://github.com/pConst) <sub>&#64;pConst</sub> | **294** | 20 | <sub>Saint-Petersburg, Russia</sub> |
 | 160 | [Viktor Solovev](https://github.com/dreddsa5dies) <sub>&#64;dreddsa5dies</sub> | **291** | 40 | <sub>Moscow</sub> |
 | 161 | [Jeferson de Lemos](https://github.com/jfferson) <sub>&#64;jfferson</sub> | **291** | 3 | <sub>Petropolis</sub> |
-| 162 | [Lex](https://github.com/xelvhk) <sub>&#64;xelvhk</sub> | **290** | 31 | <sub>Saint-Petersburg</sub> |
+| 162 | [Lex](https://github.com/xelvhk) <sub>&#64;xelvhk</sub> | **289** | 31 | <sub>Saint-Petersburg</sub> |
 | 163 | [Lesovsky Alexey](https://github.com/lesovsky) <sub>&#64;lesovsky</sub> | **284** | 25 | <sub>Yekaterinburg, Russian Federati…</sub> |
-| 164 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **281** | 10 | <sub>Russia, Moscow</sub> |
-| 165 | [Mikhail Trofimov](https://github.com/geffy) <sub>&#64;geffy</sub> | **280** | 13 | <sub>Moscow</sub> |
-| 166 | [Arthur Stolyar](https://github.com/NekR) <sub>&#64;NekR</sub> | **279** | 95 | <sub>Russia, St. Petersburg</sub> |
+| 164 | [Mikhail Trofimov](https://github.com/geffy) <sub>&#64;geffy</sub> | **280** | 13 | <sub>Moscow</sub> |
+| 165 | [Arthur Stolyar](https://github.com/NekR) <sub>&#64;NekR</sub> | **279** | 95 | <sub>Russia, St. Petersburg</sub> |
+| 166 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **279** | 10 | <sub>Russia, Moscow</sub> |
 | 167 | [Sergey](https://github.com/ufocoder) <sub>&#64;ufocoder</sub> | **278** | 113 | <sub>Russia</sub> |
 | 168 | [Vitalij Ryndin](https://github.com/crashmax-dev) <sub>&#64;crashmax-dev</sub> | **278** | 104 | <sub>Russia</sub> |
 | 169 | [Dmitriy Afanasyev](https://github.com/Skeltex) <sub>&#64;Skeltex</sub> | **278** | 8 | <sub>Saratov, Russia</sub> |
@@ -812,8 +812,8 @@
 | 178 | [Dmitry](https://github.com/autowp) <sub>&#64;autowp</sub> | **268** | 82 | <sub>Moscow</sub> |
 | 179 | [Vadim Petrochenkov](https://github.com/petrochenkov) <sub>&#64;petrochenkov</sub> | **268** | 42 | <sub>Moscow, Russia</sub> |
 | 180 | [Ilya Kurdyukov](https://github.com/ilyakurdyukov) <sub>&#64;ilyakurdyukov</sub> | **263** | 29 | <sub>Novosibirsk</sub> |
-| 181 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **262** | 23 | <sub>Moscow, Russia</sub> |
-| 182 | [Artur Kuzin](https://github.com/n01z3) <sub>&#64;n01z3</sub> | **261** | 24 | <sub>Moscow</sub> |
+| 181 | [Artur Kuzin](https://github.com/n01z3) <sub>&#64;n01z3</sub> | **261** | 24 | <sub>Moscow</sub> |
+| 182 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **261** | 23 | <sub>Moscow, Russia</sub> |
 | 183 | [Vladimir Dubrovin](https://github.com/z3APA3A) <sub>&#64;z3APA3A</sub> | **261** | 5 | <sub>Nizhny Novgorod, Russia</sub> |
 | 184 | [Lilia](https://github.com/LiliaKhazieva) <sub>&#64;LiliaKhazieva</sub> | **260** | 22 | <sub>Yekaterinburg</sub> |
 | 185 | [swwwolf](https://github.com/swwwolf) <sub>&#64;swwwolf</sub> | **259** | 4 | <sub>Russian Federation</sub> |
@@ -1587,7 +1587,7 @@
 | 929 | [Gog](https://github.com/re7gog) <sub>&#64;re7gog</sub> | **70** | 15 | <sub>Moscow, Russia</sub> |
 | 930 | [Nikita Starichkov](https://github.com/demist) <sub>&#64;demist</sub> | **70** | 10 | <sub>Moscow, Russia</sub> |
 | 931 | [Oleg Chirukhin](https://github.com/olegchir) <sub>&#64;olegchir</sub> | **70** | 0 | <sub>Saint Petersburg</sub> |
-| 932 | [John RaM](https://github.com/CyberSys) <sub>&#64;CyberSys</sub> | **69** | 7,788 | <sub>Russian Federation</sub> |
+| 932 | [John RaM](https://github.com/CyberSys) <sub>&#64;CyberSys</sub> | **69** | 7,833 | <sub>Russian Federation</sub> |
 | 933 | [Sergei Tiufiakin](https://github.com/sergio-de-tuf) <sub>&#64;sergio-de-tuf</sub> | **69** | 142 | <sub>Russia. Lipetsk</sub> |
 | 934 | [Dmitry Bolshakov](https://github.com/DymOK93) <sub>&#64;DymOK93</sub> | **69** | 115 | <sub>Russia, Moscow</sub> |
 | 935 | [Artem Krotov](https://github.com/timmson) <sub>&#64;timmson</sub> | **69** | 85 | <sub>Moscow, Russia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

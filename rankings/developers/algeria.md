@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/ahmed-amo"><img src="https://avatars.githubusercontent.com/u/101888701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-amo"><b>Ahmed Amokrane</b></a><br><sub>&#64;ahmed-amo</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>292</b></td>
 <td align="right">10</td>
 <td><sub>Algeria, Constantine</sub></td>
 </tr>
@@ -332,16 +332,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/neon-x-hub"><img src="https://avatars.githubusercontent.com/u/146082188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neon-x-hub"><b>Abderrahmane MEMMOU</b></a><br><sub>&#64;neon-x-hub</sub></td>
+<td><a href="https://github.com/badach6199"><img src="https://avatars.githubusercontent.com/u/273378259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badach6199"><b>Joe</b></a><br><sub>&#64;badach6199</sub></td>
 <td align="right"><b>275</b></td>
-<td align="right">36</td>
+<td align="right">15</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/badach6199"><img src="https://avatars.githubusercontent.com/u/273378259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badach6199"><b>Joe</b></a><br><sub>&#64;badach6199</sub></td>
-<td align="right"><b>274</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/neon-x-hub"><img src="https://avatars.githubusercontent.com/u/146082188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neon-x-hub"><b>Abderrahmane MEMMOU</b></a><br><sub>&#64;neon-x-hub</sub></td>
+<td align="right"><b>273</b></td>
+<td align="right">36</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 47 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

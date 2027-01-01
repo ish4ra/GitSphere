@@ -789,10 +789,10 @@
 | 155 | [José Ayrám](https://github.com/joseayram) <sub>&#64;joseayram</sub> | **47** | 16 | <sub>San Felipe, Yaracuy, Venezuela</sub> |
 | 156 | [Alejandro Mujica](https://github.com/Ezzz-dev) <sub>&#64;Ezzz-dev</sub> | **47** | 12 | <sub>Venezuela</sub> |
 | 157 | [Ernesto L. Chapon](https://github.com/ernestochapon) <sub>&#64;ernestochapon</sub> | **46** | 48 | <sub>Guanare, Venezuela</sub> |
-| 158 | [Phanor Coll](https://github.com/phanorcoll) <sub>&#64;phanorcoll</sub> | **46** | 46 | <sub>Merida, Venezuela</sub> |
-| 159 | [Luis Daniel](https://github.com/daniklean) <sub>&#64;daniklean</sub> | **46** | 42 | <sub>Caracas, Venezuela</sub> |
-| 160 | [Alejandro Roa](https://github.com/Alejandro04) <sub>&#64;Alejandro04</sub> | **46** | 19 | <sub>Michelena - Táchira - Venezuela</sub> |
-| 161 | [Aitchdee&#95;HD](https://github.com/achede22) <sub>&#64;achede22</sub> | **45** | 46 | <sub>Venezuela</sub> |
+| 158 | [Luis Daniel](https://github.com/daniklean) <sub>&#64;daniklean</sub> | **46** | 42 | <sub>Caracas, Venezuela</sub> |
+| 159 | [Alejandro Roa](https://github.com/Alejandro04) <sub>&#64;Alejandro04</sub> | **46** | 19 | <sub>Michelena - Táchira - Venezuela</sub> |
+| 160 | [Aitchdee&#95;HD](https://github.com/achede22) <sub>&#64;achede22</sub> | **45** | 46 | <sub>Venezuela</sub> |
+| 161 | [Phanor Coll](https://github.com/phanorcoll) <sub>&#64;phanorcoll</sub> | **45** | 46 | <sub>Merida, Venezuela</sub> |
 | 162 | [dovlym](https://github.com/dovlym) <sub>&#64;dovlym</sub> | **45** | 28 | <sub>Venezuela</sub> |
 | 163 | [willian](https://github.com/williann) <sub>&#64;williann</sub> | **45** | 25 | <sub>barcelona, venezuela</sub> |
 | 164 | [Educa2](https://github.com/somoseduca2) <sub>&#64;somoseduca2</sub> | **45** | 22 | <sub>Venezuela</sub> |
@@ -839,17 +839,17 @@
 | 205 | [Alejandro Lopez](https://github.com/alejandro0619) <sub>&#64;alejandro0619</sub> | **38** | 46 | <sub>Maracaibo, Venezuela</sub> |
 | 206 | [William Páez](https://github.com/willez88) <sub>&#64;willez88</sub> | **38** | 27 | <sub>Mérida, Venezuela</sub> |
 | 207 | [Manuel Guillermo Gil Bermudez](https://github.com/manuelguillegil) <sub>&#64;manuelguillegil</sub> | **38** | 26 | <sub>Caracas. Venezuela</sub> |
-| 208 | [Adrián Prado](https://github.com/apradoc) <sub>&#64;apradoc</sub> | **38** | 2 | <sub>Caracas, Venezuela</sub> |
-| 209 | [Jose Velasquez](https://github.com/Jdvd01) <sub>&#64;Jdvd01</sub> | **37** | 68 | <sub>Venezuela</sub> |
-| 210 | [Yordan Soares](https://github.com/YordanSoares) <sub>&#64;YordanSoares</sub> | **37** | 57 | <sub>Caracas, Venezuela</sub> |
-| 211 | [Anthony Martin](https://github.com/anthonymr) <sub>&#64;anthonymr</sub> | **37** | 53 | <sub>Zulia, Venezuela</sub> |
-| 212 | [Jesús Alfredo Reyes Vargas](https://github.com/jesusareyesv) <sub>&#64;jesusareyesv</sub> | **37** | 25 | <sub>San Cristóbal, Venezuela</sub> |
-| 213 | [Jonathan Salomón Mendoza](https://github.com/JonathanM2ndoza) <sub>&#64;JonathanM2ndoza</sub> | **37** | 25 | <sub>Venezuela</sub> |
-| 214 | [Luis Monsalve](https://github.com/TheElegantCoding) <sub>&#64;TheElegantCoding</sub> | **37** | 25 | <sub>Venezuela</sub> |
-| 215 | [Anthony Hurtado](https://github.com/anhurtadop) <sub>&#64;anhurtadop</sub> | **37** | 10 | <sub>Venezuela</sub> |
-| 216 | [Jose Lopez](https://github.com/jose803196) <sub>&#64;jose803196</sub> | **37** | 9 | <sub>Caracas, Venezuela</sub> |
-| 217 | [Pedro Enmanuel Sanchez Noriega](https://github.com/PESN3) <sub>&#64;PESN3</sub> | **37** | 7 | <sub>Lara, Venezuela</sub> |
-| 218 | [Gabriel Hernandez](https://github.com/YV3399) <sub>&#64;YV3399</sub> | **37** | 6 | <sub>Venezuela</sub> |
+| 208 | [Gabriel Hernandez](https://github.com/YV3399) <sub>&#64;YV3399</sub> | **38** | 6 | <sub>Venezuela</sub> |
+| 209 | [Adrián Prado](https://github.com/apradoc) <sub>&#64;apradoc</sub> | **38** | 2 | <sub>Caracas, Venezuela</sub> |
+| 210 | [Jose Velasquez](https://github.com/Jdvd01) <sub>&#64;Jdvd01</sub> | **37** | 68 | <sub>Venezuela</sub> |
+| 211 | [Yordan Soares](https://github.com/YordanSoares) <sub>&#64;YordanSoares</sub> | **37** | 57 | <sub>Caracas, Venezuela</sub> |
+| 212 | [Anthony Martin](https://github.com/anthonymr) <sub>&#64;anthonymr</sub> | **37** | 53 | <sub>Zulia, Venezuela</sub> |
+| 213 | [Jesús Alfredo Reyes Vargas](https://github.com/jesusareyesv) <sub>&#64;jesusareyesv</sub> | **37** | 25 | <sub>San Cristóbal, Venezuela</sub> |
+| 214 | [Jonathan Salomón Mendoza](https://github.com/JonathanM2ndoza) <sub>&#64;JonathanM2ndoza</sub> | **37** | 25 | <sub>Venezuela</sub> |
+| 215 | [Luis Monsalve](https://github.com/TheElegantCoding) <sub>&#64;TheElegantCoding</sub> | **37** | 25 | <sub>Venezuela</sub> |
+| 216 | [Anthony Hurtado](https://github.com/anhurtadop) <sub>&#64;anhurtadop</sub> | **37** | 10 | <sub>Venezuela</sub> |
+| 217 | [Jose Lopez](https://github.com/jose803196) <sub>&#64;jose803196</sub> | **37** | 9 | <sub>Caracas, Venezuela</sub> |
+| 218 | [Pedro Enmanuel Sanchez Noriega](https://github.com/PESN3) <sub>&#64;PESN3</sub> | **37** | 7 | <sub>Lara, Venezuela</sub> |
 | 219 | [Brayan Esteves](https://github.com/brayanesteves) <sub>&#64;brayanesteves</sub> | **36** | 205 | <sub>Venezuela</sub> |
 | 220 | [Jesus Navas](https://github.com/JSNavas) <sub>&#64;JSNavas</sub> | **36** | 38 | <sub>Venezuela, Falcon</sub> |
 | 221 | [JustCarluX](https://github.com/justcarlux) <sub>&#64;justcarlux</sub> | **36** | 38 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 30 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

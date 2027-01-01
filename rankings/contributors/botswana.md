@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/NjabuloJf"><img src="https://avatars.githubusercontent.com/u/244965870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NjabuloJf"><b>Njabulo Jb</b></a><br><sub>&#64;NjabuloJf · 6 followers</sub></td>
+<td align="right"><b>585</b></td>
+<td align="right">577</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/Scheke"><img src="https://avatars.githubusercontent.com/u/186203693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Scheke"><b>Boipuso Rante</b></a><br><sub>&#64;Scheke · 3 followers</sub></td>
 <td align="right"><b>551</b></td>
 <td align="right">547</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Sesame-alpha"><img src="https://avatars.githubusercontent.com/u/259571339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sesame-alpha"><b>SESAME DITHUPA</b></a><br><sub>&#64;Sesame-alpha · 2 followers</sub></td>
 <td align="right"><b>547</b></td>
 <td align="right">526</td>
@@ -169,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/TheZimbabweanKarabo"><img src="https://avatars.githubusercontent.com/u/227762879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheZimbabweanKarabo"><b>Karabo Machanja</b></a><br><sub>&#64;TheZimbabweanKarabo · 18 followers</sub></td>
 <td align="right"><b>494</b></td>
 <td align="right">457</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/loag0"><img src="https://avatars.githubusercontent.com/u/97680285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loag0"><b>Loago Moremi</b></a><br><sub>&#64;loag0 · 16 followers</sub></td>
 <td align="right"><b>489</b></td>
 <td align="right">482</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/Serumola"><img src="https://avatars.githubusercontent.com/u/205918995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Serumola"><b>Pako Serumola</b></a><br><sub>&#64;Serumola · 7 followers</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">287</td>
@@ -196,21 +205,12 @@
 <td align="right">42</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Sephatodi"><img src="https://avatars.githubusercontent.com/u/182411831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sephatodi"><b>Aobakwe Ramoleko</b></a><br><sub>&#64;Sephatodi · 0 followers</sub></td>
 <td align="right"><b>397</b></td>
 <td align="right">310</td>
 <td align="right">81</td>
 <td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/NjabuloJf"><img src="https://avatars.githubusercontent.com/u/244965870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NjabuloJf"><b>Njabulo Jb</b></a><br><sub>&#64;NjabuloJf · 6 followers</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">386</td>
-<td align="right">0</td>
-<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1472,8 +1472,8 @@
 | 4 | [Arnold Tyvern Madamombe](https://github.com/arnold1990-cell) <sub>&#64;arnold1990-cell</sub> | **202** | #10 |
 | 5 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **129** | #6 |
 | 6 | [Mopati Ramaologa](https://github.com/Mopati123) <sub>&#64;Mopati123</sub> | **94** | #13 |
-| 7 | [Aobakwe Ramoleko](https://github.com/Sephatodi) <sub>&#64;Sephatodi</sub> | **81** | #20 |
-| 8 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **65** | #19 |
+| 7 | [Aobakwe Ramoleko](https://github.com/Sephatodi) <sub>&#64;Sephatodi</sub> | **81** | #21 |
+| 8 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **65** | #20 |
 | 9 | [Oarabile Koore](https://github.com/oarabilekoore) <sub>&#64;oarabilekoore</sub> | **64** | #12 |
 | 10 | [Kagiso Lesley Setilo](https://github.com/lesley-cyborg) <sub>&#64;lesley-cyborg</sub> | **57** | #25 |
 
@@ -1488,7 +1488,7 @@
 | 🥈 | [Kagiso Lesley Setilo](https://github.com/lesley-cyborg) <sub>&#64;lesley-cyborg</sub> | **6** | #25 |
 | 🥉 | [Phemelo Moloi](https://github.com/WyvernPirate) <sub>&#64;WyvernPirate</sub> | **5** | #26 |
 | 4 | [Olebogeng Mbedzi](https://github.com/darula-hpp) <sub>&#64;darula-hpp</sub> | **4** | #7 |
-| 5 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **3** | #19 |
+| 5 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **3** | #20 |
 | 6 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **3** | #186 |
 | 7 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **2** | #46 |
 | 8 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **2** | #52 |
@@ -1504,7 +1504,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Mehdi Acho](https://github.com/mehdiacho) <sub>&#64;mehdiacho</sub> | **185** | #6 |
 | 🥈 | [Mooketsi Vincent Magwaza](https://github.com/MooketsiMagwaza) <sub>&#64;MooketsiMagwaza</sub> | **66** | #3 |
-| 🥉 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **42** | #19 |
+| 🥉 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **42** | #20 |
 | 4 | [justin](https://github.com/justindotdevv) <sub>&#64;justindotdevv</sub> | **28** | #24 |
 | 5 | [Malcolm](https://github.com/iam-malc) <sub>&#64;iam-malc</sub> | **27** | #194 |
 | 6 | [Keletso Ronald Mosidila](https://github.com/Kelronmos) <sub>&#64;Kelronmos</sub> | **17** | #9 |

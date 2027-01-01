@@ -304,16 +304,16 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/rskikuli"><img src="https://avatars.githubusercontent.com/u/17770262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rskikuli"><b>Redon Skikuli</b></a><br><sub>&#64;rskikuli</sub></td>
+<td><a href="https://github.com/detjonmataj"><img src="https://avatars.githubusercontent.com/u/84277348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detjonmataj"><b>Detjon Mataj</b></a><br><sub>&#64;detjonmataj</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">5</td>
+<td align="right">16</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/detjonmataj"><img src="https://avatars.githubusercontent.com/u/84277348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/detjonmataj"><b>Detjon Mataj</b></a><br><sub>&#64;detjonmataj</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/rskikuli"><img src="https://avatars.githubusercontent.com/u/17770262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rskikuli"><b>Redon Skikuli</b></a><br><sub>&#64;rskikuli</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">5</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/itsmaclol"><img src="https://avatars.githubusercontent.com/u/130684812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmaclol"><b>Mac</b></a><br><sub>&#64;itsmaclol</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">36</td>
+<td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/Zatvobor"><img src="https://avatars.githubusercontent.com/u/69053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zatvobor"><b>O.Z11I</b></a><br><sub>&#64;Zatvobor</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">26</td>
 <td><sub>CET</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/itsmaclol"><img src="https://avatars.githubusercontent.com/u/130684812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmaclol"><b>Mac</b></a><br><sub>&#64;itsmaclol</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">36</td>
-<td><sub>Albania</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>

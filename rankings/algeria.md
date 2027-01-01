@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/bkader.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkader/Skada-WoTLK"><b>bkader/Skada-WoTLK</b></a><br><sub>Skada for WoTLK, Revisited. If you have issues, suggestions or ideas, feel free to use GitHub issues or to report them…</sub></td>
 <td align="right"><b>146</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/Kind-Unes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kind-Unes/HabitNow"><b>Kind-Unes/HabitNow</b></a><br><sub>Free, open-source Flutter app for Android and iOS that combines a habit tracker, a to-do list, recurring tasks and a fo…</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">41</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/goarabic"><b>01walid/goarabic</b></a><br><sub>A Go Lang package for dealing with Arabic text.</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">27</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Fennec-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fennec-hub/ThreeOrbitControlsGizmo"><b>Fennec-hub/ThreeOrbitControlsGizmo</b></a> <sub>archived</sub><br><sub>Blender like orientation gizmo for Three.js OrbitControls</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/Kind-Unes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kind-Unes/HabitNow"><b>Kind-Unes/HabitNow</b></a><br><sub>Free, open-source Flutter app for Android and iOS that combines a habit tracker, a to-do list, recurring tasks and a fo…</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">41</td>
+<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 114 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
 - **Location discovery:** term 47 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

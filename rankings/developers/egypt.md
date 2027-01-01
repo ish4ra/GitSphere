@@ -763,24 +763,24 @@
 | 129 | [Sara El-Metwally](https://github.com/SaraEl-Metwally) <sub>&#64;SaraEl-Metwally</sub> | **314** | 27 | <sub>Egypt</sub> |
 | 130 | [Mohammed Hammad](https://github.com/hammad36) <sub>&#64;hammad36</sub> | **310** | 9 | <sub>Cairo , Egypt</sub> |
 | 131 | [Mo&#39;men Sherif](https://github.com/MomenSherif) <sub>&#64;MomenSherif</sub> | **305** | 76 | <sub>Cairo</sub> |
-| 132 | [Himasaif](https://github.com/himasaif) <sub>&#64;himasaif</sub> | **305** | 17 | <sub>Cairo, Egypt</sub> |
+| 132 | [Himasaif](https://github.com/himasaif) <sub>&#64;himasaif</sub> | **304** | 17 | <sub>Cairo, Egypt</sub> |
 | 133 | [Abdelaziz Soliman](https://github.com/AbdelazizSoliman) <sub>&#64;AbdelazizSoliman</sub> | **300** | 106 | <sub>Egypt, Assuit</sub> |
 | 134 | [Ali Alaa](https://github.com/alialaa) <sub>&#64;alialaa</sub> | **299** | 67 | <sub>Giza, Egypt</sub> |
-| 135 | [Omar Assem](https://github.com/oassem) <sub>&#64;oassem</sub> | **297** | 18 | <sub>Alexandria, Egypt</sub> |
-| 136 | [Abdulrahman Masoud](https://github.com/AbdulrahmanMasoud) <sub>&#64;AbdulrahmanMasoud</sub> | **296** | 69 | <sub>Egypt</sub> |
+| 135 | [Abdulrahman Masoud](https://github.com/AbdulrahmanMasoud) <sub>&#64;AbdulrahmanMasoud</sub> | **296** | 69 | <sub>Egypt</sub> |
+| 136 | [Omar Assem](https://github.com/oassem) <sub>&#64;oassem</sub> | **296** | 18 | <sub>Alexandria, Egypt</sub> |
 | 137 | [Osama Soliman](https://github.com/solimanware) <sub>&#64;solimanware</sub> | **295** | 108 | <sub>Egypt</sub> |
-| 138 | [Samy Shaawat](https://github.com/SamyShaawat) <sub>&#64;SamyShaawat</sub> | **293** | 45 | <sub>Alexandria, Egypt</sub> |
-| 139 | [Reda Salem](https://github.com/redasalem) <sub>&#64;redasalem</sub> | **292** | 87 | <sub>Egypt</sub> |
+| 138 | [Samy Shaawat](https://github.com/SamyShaawat) <sub>&#64;SamyShaawat</sub> | **292** | 45 | <sub>Alexandria, Egypt</sub> |
+| 139 | [Reda Salem](https://github.com/redasalem) <sub>&#64;redasalem</sub> | **291** | 87 | <sub>Egypt</sub> |
 | 140 | [Mohsen Ibrhaim](https://github.com/0xM0HS3N) <sub>&#64;0xM0HS3N</sub> | **291** | 16 | <sub>Cairo</sub> |
-| 141 | [Ammar Abdalkber AbdelQader](https://github.com/3mmar3bdalkber) <sub>&#64;3mmar3bdalkber</sub> | **290** | 13 | <sub>Cairo</sub> |
-| 142 | [Ahmed Abu Qahf](https://github.com/ahmedsomaa) <sub>&#64;ahmedsomaa</sub> | **289** | 48 | <sub>Tanta, GH, Egypt</sub> |
+| 141 | [Ahmed Abu Qahf](https://github.com/ahmedsomaa) <sub>&#64;ahmedsomaa</sub> | **289** | 48 | <sub>Tanta, GH, Egypt</sub> |
+| 142 | [Ammar Abdalkber AbdelQader](https://github.com/3mmar3bdalkber) <sub>&#64;3mmar3bdalkber</sub> | **289** | 13 | <sub>Cairo</sub> |
 | 143 | [Mohamed Elkashef](https://github.com/mohamedelkashef15) <sub>&#64;mohamedelkashef15</sub> | **287** | 72 | <sub>Egypt</sub> |
-| 144 | [Ossama Hashim](https://github.com/SamoTech) <sub>&#64;SamoTech</sub> | **285** | 50 | <sub>Cairo</sub> |
-| 145 | [SAMA](https://github.com/Sam-Gyu) <sub>&#64;Sam-Gyu</sub> | **285** | 35 | <sub>Egypt</sub> |
+| 144 | [SAMA](https://github.com/Sam-Gyu) <sub>&#64;Sam-Gyu</sub> | **285** | 35 | <sub>Egypt</sub> |
+| 145 | [Ossama Hashim](https://github.com/SamoTech) <sub>&#64;SamoTech</sub> | **284** | 50 | <sub>Cairo</sub> |
 | 146 | [Mohamed Hany](https://github.com/MohamedhanySakr) <sub>&#64;MohamedhanySakr</sub> | **283** | 15 | <sub>Cairo, Egypt</sub> |
 | 147 | [xmonader](https://github.com/xmonader) <sub>&#64;xmonader</sub> | **282** | 808 | <sub>Egypt</sub> |
-| 148 | [Mahmood Salah Elbadri](https://github.com/MahmoodElbadri) <sub>&#64;MahmoodElbadri</sub> | **282** | 85 | <sub>Cairo, Egypt</sub> |
-| 149 | [أمين علي إبراهيم أمين](https://github.com/salem2400) <sub>&#64;salem2400</sub> | **282** | 26 | <sub>Cairo</sub> |
+| 148 | [أمين علي إبراهيم أمين](https://github.com/salem2400) <sub>&#64;salem2400</sub> | **282** | 26 | <sub>Cairo</sub> |
+| 149 | [Mahmood Salah Elbadri](https://github.com/MahmoodElbadri) <sub>&#64;MahmoodElbadri</sub> | **281** | 85 | <sub>Cairo, Egypt</sub> |
 | 150 | [Ahmed Elsayed](https://github.com/AhmedLSayed9) <sub>&#64;AhmedLSayed9</sub> | **281** | 32 | <sub>Egypt</sub> |
 | 151 | [Amr Elsekilly](https://github.com/amrsekilly) <sub>&#64;amrsekilly</sub> | **279** | 230 | <sub>Dahab, South Sinai, Egypt</sub> |
 | 152 | [Ahmed Nassar](https://github.com/AhmedNassar7) <sub>&#64;AhmedNassar7</sub> | **279** | 50 | <sub>Cairo, Egypt</sub> |
@@ -791,8 +791,8 @@
 | 157 | [Mokhtar M. Ramadan](https://github.com/mokhtarmramadan) <sub>&#64;mokhtarmramadan</sub> | **272** | 34 | <sub>Cairo-Egypt</sub> |
 | 158 | [Fady Mondy](https://github.com/fadymondy) <sub>&#64;fadymondy</sub> | **263** | 123 | <sub>Cairo, Egypt</sub> |
 | 159 | [ahmed menisy](https://github.com/ahmed-menisy) <sub>&#64;ahmed-menisy</sub> | **263** | 75 | <sub>Egypt</sub> |
-| 160 | [rennie / spencer ( - ω - )](https://github.com/renvq) <sub>&#64;renvq</sub> | **262** | 1 | <sub># . safe spanish / portuguese s…</sub> |
-| 161 | [Moustafa Shaaban](https://github.com/moustafa-shaaban) <sub>&#64;moustafa-shaaban</sub> | **261** | 27 | <sub>Alexandria, Egypt</sub> |
+| 160 | [Moustafa Shaaban](https://github.com/moustafa-shaaban) <sub>&#64;moustafa-shaaban</sub> | **261** | 27 | <sub>Alexandria, Egypt</sub> |
+| 161 | [rennie / spencer ( - ω - )](https://github.com/renvq) <sub>&#64;renvq</sub> | **260** | 1 | <sub># . safe spanish / portuguese s…</sub> |
 | 162 | [Abdel Aziz Hassan](https://github.com/zizohassan) <sub>&#64;zizohassan</sub> | **259** | 55 | <sub>Egypt</sub> |
 | 163 | [Sarah Hesham](https://github.com/Sarah-Hesham-2022) <sub>&#64;Sarah-Hesham-2022</sub> | **259** | 52 | <sub>Cairo, Egypt</sub> |
 | 164 | [ahmed khalifa](https://github.com/Ahm7dKhalifa) <sub>&#64;Ahm7dKhalifa</sub> | **258** | 82 | <sub>Egypt</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

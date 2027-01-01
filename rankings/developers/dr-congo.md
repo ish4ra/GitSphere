@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/fordimalanda"><img src="https://avatars.githubusercontent.com/u/131183274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fordimalanda"><b>Fordi Malanda</b></a><br><sub>&#64;fordimalanda</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">23</td>
 <td><sub>Kinshasa, DRC</sub></td>
 </tr>
@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/bienvni"><img src="https://avatars.githubusercontent.com/u/221630368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienvni"><b>Bienvni Keba</b></a><br><sub>&#64;bienvni</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">12</td>
-<td><sub>Kinshasa DRC</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/joekabusako-dot"><img src="https://avatars.githubusercontent.com/u/264938801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joekabusako-dot"><b>Joe Kabusako Iviti</b></a><br><sub>&#64;joekabusako-dot</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td><sub>DR Congo 🇨🇩</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/moskysarah"><img src="https://avatars.githubusercontent.com/u/156421084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moskysarah"><b>Sarah Ngoya</b></a><br><sub>&#64;moskysarah</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">77</td>
 <td><sub>Kinshasa</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/lys-0243"><img src="https://avatars.githubusercontent.com/u/102465652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lys-0243"><b>Sylvain Tshiasuma Lys</b></a><br><sub>&#64;lys-0243</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">42</td>
 <td><sub>RD Congo</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/alexskapene"><img src="https://avatars.githubusercontent.com/u/188174850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexskapene"><b>alexsKapene</b></a><br><sub>&#64;alexskapene</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">25</td>
 <td><sub>Goma/Drc</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/bienvni"><img src="https://avatars.githubusercontent.com/u/221630368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bienvni"><b>Bienvni Keba</b></a><br><sub>&#64;bienvni</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">11</td>
+<td><sub>Kinshasa DRC</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,722 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,719 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

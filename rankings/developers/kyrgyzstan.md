@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -940,8 +940,8 @@
 | 298 | [Sanjar](https://github.com/kylychbekovi4) <sub>&#64;kylychbekovi4</sub> | **16** | 28 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 299 | [Vitalii](https://github.com/pehas) <sub>&#64;pehas</sub> | **16** | 22 | <sub>Bishkek</sub> |
 | 300 | [EM](https://github.com/eeemmm29) <sub>&#64;eeemmm29</sub> | **16** | 18 | <sub>Kyrgyzstan</sub> |
-| 301 | [Elnura Dubanaeva](https://github.com/ElnuraDubanaeva) <sub>&#64;ElnuraDubanaeva</sub> | **16** | 13 | <sub>Kyrgyzstan</sub> |
-| 302 | [Azimkozho Kenzhebek uulu](https://github.com/Azim-Kenzh) <sub>&#64;Azim-Kenzh</sub> | **16** | 12 | <sub>Bishkek</sub> |
+| 301 | [Azimkozho Kenzhebek uulu](https://github.com/Azim-Kenzh) <sub>&#64;Azim-Kenzh</sub> | **16** | 14 | <sub>Bishkek</sub> |
+| 302 | [Elnura Dubanaeva](https://github.com/ElnuraDubanaeva) <sub>&#64;ElnuraDubanaeva</sub> | **16** | 13 | <sub>Kyrgyzstan</sub> |
 | 303 | [sultanaliev-s](https://github.com/sultanaliev-s) <sub>&#64;sultanaliev-s</sub> | **16** | 11 | <sub>Bishkek</sub> |
 | 304 | [TEMIRLAN](https://github.com/Temirlan1212) <sub>&#64;Temirlan1212</sub> | **16** | 11 | <sub>Kyrgyzstan</sub> |
 | 305 | [Timurlan Abylkasymov](https://github.com/Timoshka996) <sub>&#64;Timoshka996</sub> | **16** | 8 | <sub>Kyrgyzstan</sub> |

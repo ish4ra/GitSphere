@@ -220,31 +220,31 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">33</td>
+<td><sub>JERSEY</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/shiaoligreen"><img src="https://avatars.githubusercontent.com/u/36471120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiaoligreen"><b>Shiao-li Green</b></a><br><sub>&#64;shiaoligreen</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">22</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Chrisedmo"><img src="https://avatars.githubusercontent.com/u/255639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chrisedmo"><b>Chris Mousdale</b></a><br><sub>&#64;Chrisedmo</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/garyedwards"><img src="https://avatars.githubusercontent.com/u/122412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garyedwards"><b>Gary Edwards</b></a><br><sub>&#64;garyedwards</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">17</td>
 <td><sub>Jersey, Channel Islands</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">33</td>
-<td><sub>JERSEY</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

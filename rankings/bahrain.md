@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/sfoulad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfoulad/midad-by-foulad"><b>sfoulad/midad-by-foulad</b></a><br><sub>Midad by Foulad — Arabic-first e-reader firmware for Xteink X4/X3. Fork of CrossPoint Reader with full Arabic UI, RTL,…</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>C</td>
 </tr>
 <tr>
@@ -367,38 +367,38 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">5</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/0xRar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xRar/SecNotes"><b>0xRar/SecNotes</b></a><br><sub>cyber security notes for your consumption.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/ExTBH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ExTBH/01StudentTester"><b>ExTBH/01StudentTester</b></a><br><sub>A simple local tester for https://learn.reboot01.com 01 school</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/ihamadfuad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI"><b>ihamadfuad/AppStoreReviewsAPI</b></a><br><sub>Retrieve customer reviews for your app and display most helpful reviews.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/HusnainTaseer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HusnainTaseer/QPanel-for-FreePBX"><b>HusnainTaseer/QPanel-for-FreePBX</b></a><br><sub>QPanel is a wonderful Queue statistics dashboard designed by Rodrigo Ramírez, which can be integrated with asterisk and…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/ShiftCalendar"><b>iTroy0/ShiftCalendar</b></a><br><sub>Free shift calendar for Android. Pick your rotation (2-2-2, 4-on 4-off, Panama, DuPont, Continental and more) and see e…</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">5</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -743,8 +743,8 @@
 | C++ | 3 | █▎ | 242 | #6 <a href="https://github.com/a7md0/WakeOnLan">a7md0/WakeOnLan</a> |
 | C | 3 | █▎ | 94 | #25 <a href="https://github.com/sfoulad/midad-by-foulad">sfoulad/midad-by-foulad</a> |
 | Objective-C | 3 | █▎ | 83 | #16 <a href="https://github.com/ExTBH/JodelEmproved">ExTBH/JodelEmproved</a> |
-| Swift | 3 | █▎ | 30 | #52 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
-| TypeScript | 2 | ▊ | 20 | #54 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
+| Swift | 3 | █▎ | 30 | #53 <a href="https://github.com/ihamadfuad/AppStoreReviewsAPI">ihamadfuad/AppStoreReviewsAPI</a> |
+| TypeScript | 2 | ▊ | 21 | #50 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
 | Rust | 1 | ▍ | 68 | #15 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
 | Java | 1 | ▍ | 47 | #23 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |

@@ -900,7 +900,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/git-notion"><img src="https://avatars.githubusercontent.com/u/155753021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/git-notion"><b>notion</b></a><br><sub>&#64;git-notion · 6 followers</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">104</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/CJ-Cate"><img src="https://avatars.githubusercontent.com/u/168867196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Cate"><b>CJ-Cate</b></a><br><sub>&#64;CJ-Cate · 3 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">104</td>
-<td align="right">4</td>
+<td><a href="https://github.com/Skeptiqality"><img src="https://avatars.githubusercontent.com/u/177306285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skeptiqality"><b>Skeptiqality</b></a><br><sub>&#64;Skeptiqality · 0 followers</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">106</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 </tbody>
 </table>
@@ -934,18 +934,18 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Skeptiqality](https://github.com/Skeptiqality) <sub>&#64;Skeptiqality</sub> | **113** | 106 | 0 | 0 | 0 |
-| 102 | [Zachary Brandt](https://github.com/zbrandt) <sub>&#64;zbrandt</sub> | **108** | 107 | 0 | 0 | 0 |
-| 103 | [pipl](https://github.com/piplup7575) <sub>&#64;piplup7575</sub> | **104** | 102 | 0 | 1 | 0 |
-| 104 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **104** | 100 | 0 | 0 | 0 |
-| 105 | [ExcaliBeaR](https://github.com/rpxgit) <sub>&#64;rpxgit</sub> | **102** | 92 | 2 | 0 | 0 |
-| 106 | [Muhammadamin](https://github.com/Mr-Muhammadamin) <sub>&#64;Mr-Muhammadamin</sub> | **101** | 87 | 0 | 1 | 0 |
-| 107 | [千山万径](https://github.com/10086ggqq) <sub>&#64;10086ggqq</sub> | **101** | 82 | 0 | 0 | 2 |
-| 108 | [Alex](https://github.com/tastydata0) <sub>&#64;tastydata0</sub> | **97** | 96 | 0 | 0 | 0 |
-| 109 | [Avesta Molaei](https://github.com/avmolaei) <sub>&#64;avmolaei</sub> | **96** | 93 | 1 | 0 | 0 |
-| 110 | [SUBFROST霜](https://github.com/subfrostdev) <sub>&#64;subfrostdev</sub> | **95** | 90 | 3 | 0 | 0 |
-| 111 | [ೀ fynn 。 ( ˶°ㅁ°) !!](https://github.com/afurrydoingcodingbecauseyes) <sub>&#64;afurrydoingcodingbecauseyes</sub> | **94** | 93 | 0 | 0 | 0 |
-| 112 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **93** | 86 | 1 | 0 | 2 |
+| 101 | [Zachary Brandt](https://github.com/zbrandt) <sub>&#64;zbrandt</sub> | **108** | 107 | 0 | 0 | 0 |
+| 102 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **104** | 100 | 0 | 0 | 0 |
+| 103 | [ExcaliBeaR](https://github.com/rpxgit) <sub>&#64;rpxgit</sub> | **102** | 92 | 2 | 0 | 0 |
+| 104 | [Muhammadamin](https://github.com/Mr-Muhammadamin) <sub>&#64;Mr-Muhammadamin</sub> | **101** | 87 | 0 | 1 | 0 |
+| 105 | [千山万径](https://github.com/10086ggqq) <sub>&#64;10086ggqq</sub> | **101** | 82 | 0 | 0 | 2 |
+| 106 | [Alex](https://github.com/tastydata0) <sub>&#64;tastydata0</sub> | **97** | 96 | 0 | 0 | 0 |
+| 107 | [pipl](https://github.com/piplup7575) <sub>&#64;piplup7575</sub> | **97** | 95 | 0 | 1 | 0 |
+| 108 | [Avesta Molaei](https://github.com/avmolaei) <sub>&#64;avmolaei</sub> | **96** | 93 | 1 | 0 | 0 |
+| 109 | [SUBFROST霜](https://github.com/subfrostdev) <sub>&#64;subfrostdev</sub> | **95** | 90 | 3 | 0 | 0 |
+| 110 | [ೀ fynn 。 ( ˶°ㅁ°) !!](https://github.com/afurrydoingcodingbecauseyes) <sub>&#64;afurrydoingcodingbecauseyes</sub> | **94** | 93 | 0 | 0 | 0 |
+| 111 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **93** | 86 | 1 | 0 | 2 |
+| 112 | [CJ-Cate](https://github.com/CJ-Cate) <sub>&#64;CJ-Cate</sub> | **93** | 83 | 4 | 0 | 1 |
 | 113 | [Catrious](https://github.com/Catrious) <sub>&#64;Catrious</sub> | **93** | 74 | 0 | 0 | 8 |
 | 114 | [Jeff](https://github.com/TheJeff) <sub>&#64;TheJeff</sub> | **91** | 79 | 5 | 0 | 0 |
 | 115 | [Alarich Winterhalter](https://github.com/Jagirium) <sub>&#64;Jagirium</sub> | **89** | 88 | 0 | 0 | 0 |

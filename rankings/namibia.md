@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/rigred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rigred/kicad-retro"><b>rigred/kicad-retro</b></a><br><sub>Collection of KiCad symbols and Footprints for retro hardware</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/LucasErkana"><b>Lucas-Erkana/LucasErkana</b></a><br><sub>My professional portfolio showcases my skills and experience using React JS, HTML, and CSS. It includes projects I have…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/rigred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rigred/kicad-retro"><b>rigred/kicad-retro</b></a><br><sub>Collection of KiCad symbols and Footprints for retro hardware</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">2</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -675,49 +675,49 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/rigred.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rigred/spd_tool"><b>rigred/spd&#95;tool</b></a><br><sub>Python CLI+GUI for decoding, analyzing, diffing, and patching RAM SPD EEPROM data (SDR,DDR,DDR2,DDR3) with JEDEC, XMP,…</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nitrx"><b>Eckhardt-D/nitrx</b></a><br><sub>HTMX everywhere with Nitro 🔥</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Accessibility"><b>Lucas-Erkana/Accessibility</b></a><br><sub>Accessibility is making your webpage easy for all people to use – even people with disabilities. In this course, you&#39;ll…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/CodeWise"><b>Lucas-Erkana/CodeWise</b></a><br><sub>A coding challenge platform for technical interview prep, offering diverse problems in data structures, algorithms, and…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/hello-rails-react"><b>Lucas-Erkana/hello-rails-react</b></a><br><sub>Hello Rails React is a project that combines the power of Ruby on Rails and React.js to create a dynamic web applicatio…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/HelloRails"><b>Lucas-Erkana/HelloRails</b></a><br><sub>As you know by now, we have a clear path from the browser to the routes file to the Controller action, which can pull d…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/LucasErkana-Backend"><b>Lucas-Erkana/LucasErkana-Backend</b></a></td>
-<td align="right"><b>6</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/random_quotes"><b>Lucas-Erkana/random&#95;quotes</b></a><br><sub>This is a project created for the FreeCodeCamp curriculum, where I built a simple web app that generates random quotes…</sub></td>
+<td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/LucasErkana-Backend"><b>Lucas-Erkana/LucasErkana-Backend</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
@@ -728,22 +728,22 @@
 ## 🧩 By language
 
 <details>
-<summary><b>17 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>17 languages</b> — led by JavaScript (17 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 244 | #19 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
-| TypeScript | 16 | ███████▏ | 228 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
-| Python | 12 | █████▍ | 625 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
-| Ruby | 10 | ████▌ | 81 | #45 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
-| HTML | 8 | ███▌ | 246 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
-| CSS | 8 | ███▌ | 102 | #14 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
-| No language detected | 7 | ███▏ | 167 | #15 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
-| C++ | 4 | █▊ | 88 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
-| Java | 4 | █▊ | 69 | #21 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
+| JavaScript | 17 | ████████ | 238 | #19 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
+| TypeScript | 16 | ███████▌ | 228 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
+| Python | 13 | ██████▏ | 631 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
+| Ruby | 10 | ████▊ | 81 | #45 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
+| HTML | 8 | ███▊ | 246 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
+| CSS | 8 | ███▊ | 102 | #14 <a href="https://github.com/TylerByte666/gitea-matrix-template">TylerByte666/gitea-matrix-template</a> |
+| No language detected | 7 | ███▎ | 168 | #15 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
+| C++ | 4 | █▉ | 88 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
+| Java | 4 | █▉ | 69 | #21 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
 | PHP | 3 | █▍ | 75 | #16 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
 | Shell | 3 | █▍ | 46 | #29 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
-| Vue | 2 | ▉ | 89 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
+| Vue | 2 | █ | 89 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
 | Vim Script | 1 | ▌ | 2.1k | #1 <a href="https://github.com/dolotech/ebook">dolotech/ebook</a> |
 | Go | 1 | ▌ | 176 | #3 <a href="https://github.com/dolotech/Texas-Hold-em-Poker">dolotech/Texas-Hold-em-Poker</a> |
 | C | 1 | ▌ | 35 | #18 <a href="https://github.com/rigred/BattlefieldRespawn">rigred/BattlefieldRespawn</a> |

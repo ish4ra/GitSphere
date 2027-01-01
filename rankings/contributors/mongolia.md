@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/enkhee-Osiris"><img src="https://avatars.githubusercontent.com/u/14227502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enkhee-Osiris"><b>Enkh-Erdene (osiris)</b></a><br><sub>&#64;enkhee-Osiris · 95 followers</sub></td>
+<td><a href="https://github.com/enkhee-Osiris"><img src="https://avatars.githubusercontent.com/u/14227502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enkhee-Osiris"><b>Enkh-Erdene (osiris)</b></a><br><sub>&#64;enkhee-Osiris · 96 followers</sub></td>
 <td align="right"><b>306</b></td>
 <td align="right">291</td>
 <td align="right">2</td>
@@ -1032,27 +1032,27 @@
 | 196 | [Batmandal Byamba](https://github.com/batmandal) <sub>&#64;batmandal</sub> | **98** | 88 | 4 | 0 | 0 |
 | 197 | [Chris&#95;403](https://github.com/V01D-404) <sub>&#64;V01D-404</sub> | **97** | 68 | 12 | 0 | 0 |
 | 198 | [Yako](https://github.com/EnvyGod-dev) <sub>&#64;EnvyGod-dev</sub> | **97** | 48 | 47 | 0 | 0 |
-| 199 | [Erik the purifier](https://github.com/henraii) <sub>&#64;henraii</sub> | **96** | 69 | 23 | 0 | 0 |
-| 200 | [MAyorla](https://github.com/mayorla247) <sub>&#64;mayorla247</sub> | **95** | 75 | 6 | 0 | 1 |
-| 201 | [Temuulen Ganchuluun](https://github.com/lnn-hub) <sub>&#64;lnn-hub</sub> | **93** | 90 | 0 | 0 | 0 |
-| 202 | [Vrvntslmn](https://github.com/vrvntslmn) <sub>&#64;vrvntslmn</sub> | **92** | 86 | 1 | 0 | 0 |
-| 203 | [Tsogoo](https://github.com/tsogoo) <sub>&#64;tsogoo</sub> | **91** | 88 | 1 | 0 | 0 |
-| 204 | [Ariunbayar Enkhtaivan](https://github.com/ariuxklc) <sub>&#64;ariuxklc</sub> | **91** | 84 | 1 | 0 | 0 |
-| 205 | [Zolboo Otgonbat](https://github.com/Viuax) <sub>&#64;Viuax</sub> | **91** | 78 | 6 | 0 | 0 |
-| 206 | [Tumendelger](https://github.com/Tumeyo) <sub>&#64;Tumeyo</sub> | **88** | 86 | 0 | 0 | 0 |
-| 207 | [temujin6](https://github.com/temujin6) <sub>&#64;temujin6</sub> | **86** | 83 | 0 | 0 | 0 |
-| 208 | [Uuganbat Bat-Erdene](https://github.com/uuganbat) <sub>&#64;uuganbat</sub> | **85** | 61 | 23 | 0 | 0 |
-| 209 | [Bilguun Ochirbat](https://github.com/bilguun0203) <sub>&#64;bilguun0203</sub> | **84** | 78 | 0 | 0 | 0 |
-| 210 | [GanaTuka](https://github.com/GanaTuka) <sub>&#64;GanaTuka</sub> | **84** | 74 | 2 | 0 | 0 |
-| 211 | [Zolboo Oktyabri](https://github.com/soulforger1) <sub>&#64;soulforger1</sub> | **81** | 76 | 3 | 0 | 0 |
-| 212 | [Dorjbymba Uuganbadrakh](https://github.com/saintbdrh) <sub>&#64;saintbdrh</sub> | **81** | 47 | 19 | 0 | 0 |
-| 213 | [BilguunTu](https://github.com/BilguunTu) <sub>&#64;BilguunTu</sub> | **81** | 39 | 10 | 13 | 19 |
-| 214 | [Help Edu](https://github.com/weavewebhq-hash) <sub>&#64;weavewebhq-hash</sub> | **79** | 73 | 1 | 0 | 0 |
-| 215 | [orshih](https://github.com/batorshih) <sub>&#64;batorshih</sub> | **79** | 38 | 41 | 0 | 0 |
-| 216 | [Х.Тэмүүжин](https://github.com/roriau0422) <sub>&#64;roriau0422</sub> | **78** | 73 | 1 | 0 | 0 |
-| 217 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **78** | 72 | 0 | 0 | 0 |
-| 218 | [Boro](https://github.com/borooboldkhuu) <sub>&#64;borooboldkhuu</sub> | **78** | 72 | 1 | 0 | 0 |
-| 219 | [Domma Bat](https://github.com/dommabat) <sub>&#64;dommabat</sub> | **77** | 74 | 0 | 0 | 0 |
+| 199 | [MAyorla](https://github.com/mayorla247) <sub>&#64;mayorla247</sub> | **95** | 75 | 6 | 0 | 1 |
+| 200 | [Temuulen Ganchuluun](https://github.com/lnn-hub) <sub>&#64;lnn-hub</sub> | **93** | 90 | 0 | 0 | 0 |
+| 201 | [Vrvntslmn](https://github.com/vrvntslmn) <sub>&#64;vrvntslmn</sub> | **92** | 86 | 1 | 0 | 0 |
+| 202 | [Tsogoo](https://github.com/tsogoo) <sub>&#64;tsogoo</sub> | **91** | 88 | 1 | 0 | 0 |
+| 203 | [Ariunbayar Enkhtaivan](https://github.com/ariuxklc) <sub>&#64;ariuxklc</sub> | **91** | 84 | 1 | 0 | 0 |
+| 204 | [Zolboo Otgonbat](https://github.com/Viuax) <sub>&#64;Viuax</sub> | **91** | 78 | 6 | 0 | 0 |
+| 205 | [Tumendelger](https://github.com/Tumeyo) <sub>&#64;Tumeyo</sub> | **88** | 86 | 0 | 0 | 0 |
+| 206 | [temujin6](https://github.com/temujin6) <sub>&#64;temujin6</sub> | **86** | 83 | 0 | 0 | 0 |
+| 207 | [Uuganbat Bat-Erdene](https://github.com/uuganbat) <sub>&#64;uuganbat</sub> | **85** | 61 | 23 | 0 | 0 |
+| 208 | [Bilguun Ochirbat](https://github.com/bilguun0203) <sub>&#64;bilguun0203</sub> | **84** | 78 | 0 | 0 | 0 |
+| 209 | [GanaTuka](https://github.com/GanaTuka) <sub>&#64;GanaTuka</sub> | **84** | 74 | 2 | 0 | 0 |
+| 210 | [Zolboo Oktyabri](https://github.com/soulforger1) <sub>&#64;soulforger1</sub> | **81** | 76 | 3 | 0 | 0 |
+| 211 | [Dorjbymba Uuganbadrakh](https://github.com/saintbdrh) <sub>&#64;saintbdrh</sub> | **81** | 47 | 19 | 0 | 0 |
+| 212 | [BilguunTu](https://github.com/BilguunTu) <sub>&#64;BilguunTu</sub> | **81** | 39 | 10 | 13 | 19 |
+| 213 | [Help Edu](https://github.com/weavewebhq-hash) <sub>&#64;weavewebhq-hash</sub> | **79** | 73 | 1 | 0 | 0 |
+| 214 | [orshih](https://github.com/batorshih) <sub>&#64;batorshih</sub> | **79** | 38 | 41 | 0 | 0 |
+| 215 | [Х.Тэмүүжин](https://github.com/roriau0422) <sub>&#64;roriau0422</sub> | **78** | 73 | 1 | 0 | 0 |
+| 216 | [Munkh-Ochir](https://github.com/Tribo310) <sub>&#64;Tribo310</sub> | **78** | 72 | 0 | 0 | 0 |
+| 217 | [Boro](https://github.com/borooboldkhuu) <sub>&#64;borooboldkhuu</sub> | **78** | 72 | 1 | 0 | 0 |
+| 218 | [Domma Bat](https://github.com/dommabat) <sub>&#64;dommabat</sub> | **77** | 74 | 0 | 0 | 0 |
+| 219 | [Erik the purifier](https://github.com/henraii) <sub>&#64;henraii</sub> | **77** | 56 | 17 | 0 | 0 |
 | 220 | [Munkh-Altai](https://github.com/munkh-altai) <sub>&#64;munkh-altai</sub> | **75** | 75 | 0 | 0 | 0 |
 | 221 | [Ch.Erdenedari](https://github.com/Daria61) <sub>&#64;Daria61</sub> | **75** | 62 | 3 | 0 | 4 |
 | 222 | [Ankhbayasgalan Davaadorj](https://github.com/anhbaysgalan1) <sub>&#64;anhbaysgalan1</sub> | **74** | 64 | 2 | 0 | 1 |
@@ -1762,7 +1762,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,392 of 1,614 discovered developers (222 awaiting measurement).
+- **Measured:** 1,394 of 1,612 discovered developers (218 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

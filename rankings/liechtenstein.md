@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/PhilippHGerber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilippHGerber/quantify"><b>PhilippHGerber/quantify</b></a><br><sub>A type-safe units of measurement library for Dart</sub></td>
+<td><img src="https://github.com/anondotli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anondotli/anon.li"><b>anondotli/anon.li</b></a><br><sub>Privacy toolkit: anonymous email forwarding, zero-knowledge E2EE file sharing, and encrypted forms.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
-<td>Dart</td>
+<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -737,7 +737,7 @@
 | Erlang | 8 | ██▉ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
 | Go | 7 | ██▌ | 171 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
 | Vue | 7 | ██▌ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
-| TypeScript | 5 | █▉ | 523 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| TypeScript | 6 | ██▏ | 533 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 125 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
@@ -745,7 +745,7 @@
 | Elixir | 3 | █▏ | 259 | #10 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
 | Nix | 3 | █▏ | 85 | #33 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
 | Java | 3 | █▏ | 72 | #32 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |
-| Dart | 3 | █▏ | 61 | #38 <a href="https://github.com/PhilippHGerber/textf">PhilippHGerber/textf</a> |
+| Dart | 2 | ▊ | 51 | #38 <a href="https://github.com/PhilippHGerber/textf">PhilippHGerber/textf</a> |
 | C# | 1 | ▍ | 335 | #5 <a href="https://github.com/danheron/Heron.MudCalendar">danheron/Heron.MudCalendar</a> |
 | Makefile | 1 | ▍ | 112 | #16 <a href="https://github.com/teamniteo/handbook">teamniteo/handbook</a> |
 | C | 1 | ▍ | 31 | #35 <a href="https://github.com/secures92/CADMouse">secures92/CADMouse</a> |

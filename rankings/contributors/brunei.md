@@ -233,6 +233,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/scarliere"><img src="https://avatars.githubusercontent.com/u/52782459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scarliere"><b>Scarliere</b></a><br><sub>&#64;scarliere · 1 followers</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">77</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/zam-hs"><img src="https://avatars.githubusercontent.com/u/230079124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zam-hs"><b>Zam HS</b></a><br><sub>&#64;zam-hs · 0 followers</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">58</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/jailanihar"><img src="https://avatars.githubusercontent.com/u/16147064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jailanihar"><b>Jailani Abdul Rahman</b></a><br><sub>&#64;jailanihar · 25 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">68</td>
@@ -241,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">27</td>
 <td><a href="https://github.com/nathanielcwm"><img src="https://avatars.githubusercontent.com/u/22572406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathanielcwm"><b>Nathaniel</b></a><br><sub>&#64;nathanielcwm · 12 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">64</td>
@@ -250,16 +268,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><a href="https://github.com/zam-hs"><img src="https://avatars.githubusercontent.com/u/230079124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zam-hs"><b>Zam HS</b></a><br><sub>&#64;zam-hs · 0 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">53</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ChiE-71"><img src="https://avatars.githubusercontent.com/u/229587890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChiE-71"><b>Chua Qi Yi</b></a><br><sub>&#64;ChiE-71 · 0 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">59</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/OmarDST"><img src="https://avatars.githubusercontent.com/u/177183447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OmarDST"><b>Omar Ibrahim</b></a><br><sub>&#64;OmarDST · 4 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">57</td>
@@ -277,7 +286,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/notanonymouse"><img src="https://avatars.githubusercontent.com/u/258151879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/notanonymouse"><b>notanonymouse</b></a><br><sub>&#64;notanonymouse · 190 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">51</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/unjust26"><img src="https://avatars.githubusercontent.com/u/248025272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unjust26"><b>&#91;email&#93;</b></a><br><sub>&#64;unjust26 · 0 followers</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">45</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Hifdzullah"><img src="https://avatars.githubusercontent.com/u/36398754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hifdzullah"><b>Zul</b></a><br><sub>&#64;Hifdzullah · 1 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">55</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/snek5"><img src="https://avatars.githubusercontent.com/u/87108466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snek5"><b>Azim Anuar</b></a><br><sub>&#64;snek5 · 13 followers</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">43</td>
@@ -313,22 +322,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/hfzizz"><img src="https://avatars.githubusercontent.com/u/110881644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfzizz"><b>Hafiz Izzuddin</b></a><br><sub>&#64;hfzizz · 5 followers</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
 <td align="right">6</td>
 <td align="right">2</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/scarliere"><img src="https://avatars.githubusercontent.com/u/52782459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scarliere"><b>Scarliere</b></a><br><sub>&#64;scarliere · 1 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">48</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -980,7 +980,7 @@
 | 🥇 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **15** | #21 |
 | 🥈 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **4** | #7 |
 | 🥉 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **4** | #23 |
-| 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #33 |
+| 4 | [Hafiz Izzuddin](https://github.com/hfzizz) <sub>&#64;hfzizz</sub> | **2** | #34 |
 | 5 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **1** | #3 |
 | 6 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **1** | #9 |
 
@@ -998,8 +998,8 @@
 | 5 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **10** | #64 |
 | 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **5** | #13 |
 | 7 | [Syahnur Nizam](https://github.com/syahnur197) <sub>&#64;syahnur197</sub> | **4** | #17 |
-| 8 | [Nathaniel](https://github.com/nathanielcwm) <sub>&#64;nathanielcwm</sub> | **4** | #25 |
-| 9 | [Zam HS](https://github.com/zam-hs) <sub>&#64;zam-hs</sub> | **4** | #26 |
+| 8 | [Zam HS](https://github.com/zam-hs) <sub>&#64;zam-hs</sub> | **4** | #25 |
+| 9 | [Nathaniel](https://github.com/nathanielcwm) <sub>&#64;nathanielcwm</sub> | **4** | #27 |
 | 10 | [Arif Salleh](https://github.com/arifdev67) <sub>&#64;arifdev67</sub> | **4** | #57 |
 
 </details>

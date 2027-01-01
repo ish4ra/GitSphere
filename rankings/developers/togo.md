@@ -1127,8 +1127,8 @@
 | 485 | [Nyuiwola](https://github.com/JosueKodeur) <sub>&#64;JosueKodeur</sub> | **2** | 15 | <sub>Togo</sub> |
 | 486 | [Achile Douti](https://github.com/Prechile) <sub>&#64;Prechile</sub> | **2** | 15 | <sub>Togo</sub> |
 | 487 | [aemtechnology](https://github.com/ayolamoiselab-dot) <sub>&#64;ayolamoiselab-dot</sub> | **2** | 14 | <sub>Togo, Lomé</sub> |
-| 488 | [Mansour YERIMA](https://github.com/MansourYerima) <sub>&#64;MansourYerima</sub> | **2** | 14 | <sub>Atakpamé, TOGO</sub> |
-| 489 | [Grace KABLEGNON](https://github.com/gramiztech) <sub>&#64;gramiztech</sub> | **2** | 13 | <sub>Lome-Togo</sub> |
+| 488 | [Grace KABLEGNON](https://github.com/gramiztech) <sub>&#64;gramiztech</sub> | **2** | 14 | <sub>Lome-Togo</sub> |
+| 489 | [Mansour YERIMA](https://github.com/MansourYerima) <sub>&#64;MansourYerima</sub> | **2** | 14 | <sub>Atakpamé, TOGO</sub> |
 | 490 | [Fernand Azianti](https://github.com/Honofer) <sub>&#64;Honofer</sub> | **2** | 13 | <sub>Lomé-TG</sub> |
 | 491 | [Lidao ABIYI](https://github.com/LidXo) <sub>&#64;LidXo</sub> | **2** | 13 | <sub>Lomé</sub> |
 | 492 | [YAWO Martin](https://github.com/martinosearch) <sub>&#64;martinosearch</sub> | **2** | 13 | <sub>TOGO</sub> |

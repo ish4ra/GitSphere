@@ -6,9 +6,9 @@
 "terms": {"count":113,"fingerprint":"113:a7e59b47"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Chile","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-05T07:56:45Z","2025-05-25T14:17:22Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2024-07-01T19:15:29Z","2025-02-05T07:56:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:30:25Z","2024-07-01T19:15:28Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:00:17Z","2022-02-08T16:30:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:16Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:32.221Z","stats":{"splits":61,"leaves":57,"pages":513}},
+"active": {"term":"Chile","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-05T07:56:45Z","2025-05-25T14:17:22Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":["2024-07-01T19:15:29Z","2025-02-05T07:56:44Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:30:25Z","2024-07-01T19:15:28Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:00:17Z","2022-02-08T16:30:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:16Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:00:32.221Z","stats":{"splits":61,"leaves":57,"pages":519}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":574,"pages":513,"accounts":23866},
+"stats": {"requests":580,"pages":519,"accounts":24166},
 "updatedAt": "2026-11-22T22:00:32.221Z"
 }

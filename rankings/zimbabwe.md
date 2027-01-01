@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/DonnC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DonnC/kinetiframe"><b>DonnC/kinetiframe</b></a><br><sub>Free, open-source 2D animation studio for Android: frame-by-frame drawing, rigged actors, recorded performances and cam…</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/zinyando.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinyando/awesome-crewai"><b>zinyando/awesome-crewai</b></a><br><sub>A list of CrewAI resources</sub></td>
 <td align="right"><b>23</b></td>
-<td align="right">26</td>
+<td align="right">28</td>
 <td>—</td>
 </tr>
 <tr>

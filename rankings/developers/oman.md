@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/uiamirali"><img src="https://avatars.githubusercontent.com/u/121941324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uiamirali"><b>Amirali Jalalvand</b></a><br><sub>&#64;uiamirali</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">21</td>
 <td><sub>Muscat, Oman</sub></td>
 </tr>
@@ -842,8 +842,8 @@
 | 208 | [Ahsan Iftikhar Qureshi](https://github.com/ahsan-iftikhar) <sub>&#64;ahsan-iftikhar</sub> | **10** | 48 | <sub>Muscat, Oman</sub> |
 | 209 | [Khaloud](https://github.com/Khaloud97) <sub>&#64;Khaloud97</sub> | **10** | 36 | <sub>Oman</sub> |
 | 210 | [Abdulaziz Al-sharji](https://github.com/abdulaziz5alsharji) <sub>&#64;abdulaziz5alsharji</sub> | **10** | 29 | <sub>oman</sub> |
-| 211 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **10** | 25 | <sub>Oman</sub> |
-| 212 | [Mohammed Al kharusi](https://github.com/mokrosi) <sub>&#64;mokrosi</sub> | **10** | 25 | <sub>Oman</sub> |
+| 211 | [Mohammed Al kharusi](https://github.com/mokrosi) <sub>&#64;mokrosi</sub> | **10** | 26 | <sub>Oman</sub> |
+| 212 | [Mohammed Al Abri](https://github.com/6qzr) <sub>&#64;6qzr</sub> | **10** | 25 | <sub>Oman</sub> |
 | 213 | [AL MUHANNAD SAIF ALI AL-NABHA](https://github.com/almuhannad1) <sub>&#64;almuhannad1</sub> | **10** | 19 | <sub>Oman</sub> |
 | 214 | [Faizan Sana](https://github.com/faizansana) <sub>&#64;faizansana</sub> | **10** | 19 | <sub>Muscat, Oman</sub> |
 | 215 | [Al-Faris Mujahid Hamood AlZakwani](https://github.com/faris-zak) <sub>&#64;faris-zak</sub> | **10** | 18 | <sub>Oman</sub> |

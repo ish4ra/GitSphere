@@ -760,11 +760,11 @@
 | 126 | [Tawanda Munongo](https://github.com/tmunongo) <sub>&#64;tmunongo</sub> | **31** | 16 | <sub>Harare</sub> |
 | 127 | [Barnabas Mutinhiri](https://github.com/mutinhiri) <sub>&#64;mutinhiri</sub> | **30** | 88 | <sub>Zimbabwe</sub> |
 | 128 | [Tauya Mtowodzwa](https://github.com/Tauya2003) <sub>&#64;Tauya2003</sub> | **30** | 59 | <sub>Harare, Zimbabwe</sub> |
-| 129 | [tsitsi-flora](https://github.com/tsitsiflora) <sub>&#64;tsitsiflora</sub> | **30** | 30 | <sub>Harare ,Zimbabwe</sub> |
-| 130 | [Rodney Mupanduki](https://github.com/rodney-m) <sub>&#64;rodney-m</sub> | **29** | 117 | <sub>Zimbabwe</sub> |
-| 131 | [Farai Mugaviri](https://github.com/foxxmg) <sub>&#64;foxxmg</sub> | **29** | 61 | <sub>Harare, Zimbabwe</sub> |
-| 132 | [Shelton shamuyarira](https://github.com/sheltshamu) <sub>&#64;sheltshamu</sub> | **29** | 47 | <sub>Zimbabwe</sub> |
-| 133 | [Extacia Fakero](https://github.com/Extacia21) <sub>&#64;Extacia21</sub> | **29** | 30 | <sub>Zimbabwe</sub> |
+| 129 | [Extacia Fakero](https://github.com/Extacia21) <sub>&#64;Extacia21</sub> | **30** | 30 | <sub>Zimbabwe</sub> |
+| 130 | [tsitsi-flora](https://github.com/tsitsiflora) <sub>&#64;tsitsiflora</sub> | **30** | 30 | <sub>Harare ,Zimbabwe</sub> |
+| 131 | [Rodney Mupanduki](https://github.com/rodney-m) <sub>&#64;rodney-m</sub> | **29** | 117 | <sub>Zimbabwe</sub> |
+| 132 | [Farai Mugaviri](https://github.com/foxxmg) <sub>&#64;foxxmg</sub> | **29** | 61 | <sub>Harare, Zimbabwe</sub> |
+| 133 | [Shelton shamuyarira](https://github.com/sheltshamu) <sub>&#64;sheltshamu</sub> | **29** | 47 | <sub>Zimbabwe</sub> |
 | 134 | [Mpumelelo Nyathi](https://github.com/mpumzee) <sub>&#64;mpumzee</sub> | **29** | 30 | <sub>Bulawayo, ZImbabwe</sub> |
 | 135 | [Charle...](https://github.com/charle-k) <sub>&#64;charle-k</sub> | **29** | 16 | <sub>Harare, Zimbabwe</sub> |
 | 136 | [Takudzwa Nyanhanga](https://github.com/abcdOfficialzw) <sub>&#64;abcdOfficialzw</sub> | **28** | 58 | <sub>Harare, Zimbabwe</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,032 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,031 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

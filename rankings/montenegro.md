@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/hedza06.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hedza06/spring-boot-otp"><b>hedza06/spring-boot-otp</b></a><br><sub>Spring Boot OTP technique.</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">80</td>
 <td>Java</td>
 </tr>
@@ -735,7 +735,7 @@
 | JavaScript | 22 | ████████ | 4.1k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
 | Go | 11 | ████ | 4.1k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
 | C++ | 10 | ███▋ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
-| Java | 10 | ███▋ | 918 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
+| Java | 10 | ███▋ | 919 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
 | Python | 9 | ███▎ | 2.4k | #4 <a href="https://github.com/mifth/mifthtools">mifth/mifthtools</a> |
 | TypeScript | 6 | ██▏ | 1.0k | #7 <a href="https://github.com/gornostay25/svelte-adapter-bun">gornostay25/svelte-adapter-bun</a> |
 | Shell | 3 | █▏ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |

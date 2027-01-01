@@ -803,9 +803,9 @@
 | 169 | [Mashael](https://github.com/iMishaDev) <sub>&#64;iMishaDev</sub> | **86** | 9 | <sub>Saudi Arabia, Riyadh</sub> |
 | 170 | [Abu Yami](https://github.com/AbuYami) <sub>&#64;AbuYami</sub> | **86** | 0 | <sub>Saudi Arabia, Ar Riyadh</sub> |
 | 171 | [Ahmad Shahwaiz](https://github.com/shahwaiz90) <sub>&#64;shahwaiz90</sub> | **85** | 109 | <sub>Riyadh, Saudi Arabia</sub> |
-| 172 | [Saleh Alanazi](https://github.com/Sal7one) <sub>&#64;Sal7one</sub> | **84** | 77 | <sub>Saudi Arabia</sub> |
-| 173 | [Usman Bashir](https://github.com/usmanbashir) <sub>&#64;usmanbashir</sub> | **84** | 37 | <sub>Riyadh, Saudi Arabia</sub> |
-| 174 | [Emran AlHaddad](https://github.com/emran-alhaddad) <sub>&#64;emran-alhaddad</sub> | **84** | 16 | <sub>Saudi Arabia - Jeddah</sub> |
+| 172 | [Emran AlHaddad](https://github.com/emran-alhaddad) <sub>&#64;emran-alhaddad</sub> | **85** | 16 | <sub>Saudi Arabia - Jeddah</sub> |
+| 173 | [Saleh Alanazi](https://github.com/Sal7one) <sub>&#64;Sal7one</sub> | **84** | 77 | <sub>Saudi Arabia</sub> |
+| 174 | [Usman Bashir](https://github.com/usmanbashir) <sub>&#64;usmanbashir</sub> | **84** | 37 | <sub>Riyadh, Saudi Arabia</sub> |
 | 175 | [Jehad Alqurashi](https://github.com/JehadAlqurashi) <sub>&#64;JehadAlqurashi</sub> | **83** | 29 | <sub>Saudi Arabia</sub> |
 | 176 | [Rana Alharbi](https://github.com/JustRana) <sub>&#64;JustRana</sub> | **83** | 5 | <sub>Saudi Arabia</sub> |
 | 177 | [Nmsh](https://github.com/nm1-Dev) <sub>&#64;nm1-Dev</sub> | **81** | 32 | <sub>Saudi Arabia</sub> |
@@ -1520,7 +1520,7 @@
 | 862 | [yonan](https://github.com/MrOsta) <sub>&#64;MrOsta</sub> | **17** | 81 | <sub>Saudi Arabia</sub> |
 | 863 | [Maher &#124; ماهر](https://github.com/slorksmo) <sub>&#64;slorksmo</sub> | **17** | 69 | <sub>Saudi Arabia</sub> |
 | 864 | [Armaghan Hayat](https://github.com/Armaghan15) <sub>&#64;Armaghan15</sub> | **17** | 63 | <sub>Riyadh, Saudi Arabia</sub> |
-| 865 | [Abdullah Alhusaini](https://github.com/a-alhusaini) <sub>&#64;a-alhusaini</sub> | **17** | 58 | <sub>Saudi Arabia, Riyadh</sub> |
+| 865 | [Abdullah Alhusaini](https://github.com/a-alhusaini) <sub>&#64;a-alhusaini</sub> | **17** | 59 | <sub>Saudi Arabia, Riyadh</sub> |
 | 866 | [Dius Montenegro](https://github.com/DiusMontenegro) <sub>&#64;DiusMontenegro</sub> | **17** | 58 | <sub>Riyadh, Saudi Arabia</sub> |
 | 867 | [TurkyGary](https://github.com/tag2000sa) <sub>&#64;tag2000sa</sub> | **17** | 57 | <sub>Jeddah, Saudi Arabia</sub> |
 | 868 | [Khaled Mohammed](https://github.com/khaledMohammed000) <sub>&#64;khaledMohammed000</sub> | **17** | 55 | <sub>Saudi Arabia</sub> |
@@ -1674,7 +1674,7 @@
 | Saudi Arabia - Riyadh | 9 | ▎ | #129 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
 | Riyadh - Saudi Arabia | 8 | ▎ | #69 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
 | Al Khobar | 7 | ▎ | #162 <a href="https://github.com/alioh">&#64;alioh</a> |
-| Saudi Arabia - Jeddah | 7 | ▎ | #174 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |
+| Saudi Arabia - Jeddah | 7 | ▎ | #172 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |
 | Khobar | 6 | ▏ | #34 <a href="https://github.com/vinayakumarr">&#64;vinayakumarr</a> |
 | Riyadh Saudi Arabia | 6 | ▏ | #107 <a href="https://github.com/rayed">&#64;rayed</a> |
 | Makkah | 5 | ▏ | #382 <a href="https://github.com/mikbalarikan">&#64;mikbalarikan</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,354 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,353 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 1 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
