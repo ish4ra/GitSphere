@@ -6,9 +6,9 @@
 "terms": {"count":150,"fingerprint":"150:aabe95c2"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Israel","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T13:30:41Z","2017-12-02T02:21:20Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:30:40Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:20.446Z","stats":{"splits":56,"leaves":55,"pages":501}},
+"active": {"term":"Israel","kind":"users","queue":[{"metric":[0,0],"created":["2014-12-05T10:08:01Z","2017-04-27T13:30:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2012-07-14T06:45:21Z","2014-12-05T10:08:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:45:20Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:01:20.446Z","stats":{"splits":58,"leaves":56,"pages":505}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":557,"pages":501,"accounts":23326},
+"stats": {"requests":563,"pages":505,"accounts":23519},
 "updatedAt": "2026-11-23T03:01:20.446Z"
 }

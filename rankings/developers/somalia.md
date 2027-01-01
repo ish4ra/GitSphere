@@ -1293,9 +1293,9 @@
 | 643 | [Nuradin Ismail](https://github.com/nuradin01) <sub>&#64;nuradin01</sub> | **2** | 21 | <sub>Mogadishu</sub> |
 | 644 | [Ahmed Raggeh](https://github.com/Raggeh) <sub>&#64;Raggeh</sub> | **2** | 21 | <sub>Mogadishu, Somalia</sub> |
 | 645 | [Abdirahiin Jamaal Abdullahi](https://github.com/abdirahiinjamaal) <sub>&#64;abdirahiinjamaal</sub> | **2** | 20 | <sub>Mogadishu, Somalia</sub> |
-| 646 | [Hafsa Abdullahi](https://github.com/haphuu5056) <sub>&#64;haphuu5056</sub> | **2** | 20 | <sub>Mogadishu, Somalia</sub> |
-| 647 | [Nasra Mohamed](https://github.com/nasra111) <sub>&#64;nasra111</sub> | **2** | 20 | <sub>Mogadishu, Somalia</sub> |
-| 648 | [Abdul-hassan-04](https://github.com/abdul-hasan-04) <sub>&#64;abdul-hasan-04</sub> | **2** | 19 | <sub>Mogadishu,Somalia</sub> |
+| 646 | [Abdul-hassan-04](https://github.com/abdul-hasan-04) <sub>&#64;abdul-hasan-04</sub> | **2** | 20 | <sub>Mogadishu,Somalia</sub> |
+| 647 | [Hafsa Abdullahi](https://github.com/haphuu5056) <sub>&#64;haphuu5056</sub> | **2** | 20 | <sub>Mogadishu, Somalia</sub> |
+| 648 | [Nasra Mohamed](https://github.com/nasra111) <sub>&#64;nasra111</sub> | **2** | 20 | <sub>Mogadishu, Somalia</sub> |
 | 649 | [Muxammed Bootaan](https://github.com/bootaan0) <sub>&#64;bootaan0</sub> | **2** | 19 | <sub>Mogadishu</sub> |
 | 650 | [Hani Ximbil](https://github.com/haniximbil-ai) <sub>&#64;haniximbil-ai</sub> | **2** | 19 | <sub>📍 Mogadishu, Somalia</sub> |
 | 651 | [Ahmed Suleiman](https://github.com/himilo123) <sub>&#64;himilo123</sub> | **2** | 19 | <sub>Somalia</sub> |

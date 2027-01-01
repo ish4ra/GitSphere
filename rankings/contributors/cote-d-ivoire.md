@@ -1287,22 +1287,22 @@
 | 443 | [Sandrine Yapo](https://github.com/chambo14) <sub>&#64;chambo14</sub> | **42** | 32 | 0 | 0 | 0 |
 | 444 | [Calixx](https://github.com/calixmnt) <sub>&#64;calixmnt</sub> | **41** | 39 | 0 | 0 | 0 |
 | 445 | [Souleymane Tieba](https://github.com/SouleymaneTieba) <sub>&#64;SouleymaneTieba</sub> | **41** | 36 | 0 | 0 | 0 |
-| 446 | [Samuel Kébé](https://github.com/samuelkebe) <sub>&#64;samuelkebe</sub> | **41** | 34 | 2 | 0 | 0 |
-| 447 | [Hans-Vernier Begou](https://github.com/hverby) <sub>&#64;hverby</sub> | **41** | 32 | 8 | 0 | 0 |
-| 448 | [Fannan Luc Coulibaly](https://github.com/coulbyl) <sub>&#64;coulbyl</sub> | **41** | 32 | 7 | 0 | 0 |
-| 449 | [Neda](https://github.com/neweradigitaleagency-tech) <sub>&#64;neweradigitaleagency-tech</sub> | **41** | 31 | 0 | 0 | 0 |
-| 450 | [Cayeniga Anthelme Zakaria Coulibaly](https://github.com/hack1-z) <sub>&#64;hack1-z</sub> | **41** | 30 | 1 | 0 | 0 |
-| 451 | [Cissé Yaya Trésor](https://github.com/bocissetresor) <sub>&#64;bocissetresor</sub> | **40** | 38 | 0 | 0 | 0 |
-| 452 | [Coulibaly Kaniguy Adams](https://github.com/kaniguy) <sub>&#64;kaniguy</sub> | **40** | 38 | 0 | 0 | 0 |
-| 453 | [Yobwweh](https://github.com/yobwweh) <sub>&#64;yobwweh</sub> | **40** | 37 | 0 | 0 | 0 |
-| 454 | [pare](https://github.com/mrpare645-stack) <sub>&#64;mrpare645-stack</sub> | **40** | 35 | 0 | 0 | 0 |
-| 455 | [Ruben.Kouame](https://github.com/kouameruben) <sub>&#64;kouameruben</sub> | **40** | 33 | 0 | 0 | 0 |
-| 456 | [sanogo Issouf](https://github.com/SANOGO-dev) <sub>&#64;SANOGO-dev</sub> | **40** | 28 | 2 | 0 | 0 |
-| 457 | [TheDataWiz](https://github.com/Samiiii5) <sub>&#64;Samiiii5</sub> | **40** | 25 | 3 | 0 | 0 |
-| 458 | [Ahamadou OUATTARA](https://github.com/TechNov) <sub>&#64;TechNov</sub> | **40** | 0 | 0 | 0 | 0 |
-| 459 | [Ouedraogo Aboubakari](https://github.com/OAboubakari) <sub>&#64;OAboubakari</sub> | **39** | 37 | 0 | 0 | 0 |
-| 460 | [Constant Djamba Foksouna](https://github.com/djambaconstant) <sub>&#64;djambaconstant</sub> | **39** | 36 | 0 | 0 | 0 |
-| 461 | [Cedrick Oka](https://github.com/CedrickOka) <sub>&#64;CedrickOka</sub> | **39** | 35 | 1 | 0 | 0 |
+| 446 | [Hans-Vernier Begou](https://github.com/hverby) <sub>&#64;hverby</sub> | **41** | 32 | 8 | 0 | 0 |
+| 447 | [Fannan Luc Coulibaly](https://github.com/coulbyl) <sub>&#64;coulbyl</sub> | **41** | 32 | 7 | 0 | 0 |
+| 448 | [Neda](https://github.com/neweradigitaleagency-tech) <sub>&#64;neweradigitaleagency-tech</sub> | **41** | 31 | 0 | 0 | 0 |
+| 449 | [Cayeniga Anthelme Zakaria Coulibaly](https://github.com/hack1-z) <sub>&#64;hack1-z</sub> | **41** | 30 | 1 | 0 | 0 |
+| 450 | [Cissé Yaya Trésor](https://github.com/bocissetresor) <sub>&#64;bocissetresor</sub> | **40** | 38 | 0 | 0 | 0 |
+| 451 | [Coulibaly Kaniguy Adams](https://github.com/kaniguy) <sub>&#64;kaniguy</sub> | **40** | 38 | 0 | 0 | 0 |
+| 452 | [Yobwweh](https://github.com/yobwweh) <sub>&#64;yobwweh</sub> | **40** | 37 | 0 | 0 | 0 |
+| 453 | [pare](https://github.com/mrpare645-stack) <sub>&#64;mrpare645-stack</sub> | **40** | 35 | 0 | 0 | 0 |
+| 454 | [Ruben.Kouame](https://github.com/kouameruben) <sub>&#64;kouameruben</sub> | **40** | 33 | 0 | 0 | 0 |
+| 455 | [sanogo Issouf](https://github.com/SANOGO-dev) <sub>&#64;SANOGO-dev</sub> | **40** | 28 | 2 | 0 | 0 |
+| 456 | [TheDataWiz](https://github.com/Samiiii5) <sub>&#64;Samiiii5</sub> | **40** | 25 | 3 | 0 | 0 |
+| 457 | [Ahamadou OUATTARA](https://github.com/TechNov) <sub>&#64;TechNov</sub> | **40** | 0 | 0 | 0 | 0 |
+| 458 | [Ouedraogo Aboubakari](https://github.com/OAboubakari) <sub>&#64;OAboubakari</sub> | **39** | 37 | 0 | 0 | 0 |
+| 459 | [Constant Djamba Foksouna](https://github.com/djambaconstant) <sub>&#64;djambaconstant</sub> | **39** | 36 | 0 | 0 | 0 |
+| 460 | [Cedrick Oka](https://github.com/CedrickOka) <sub>&#64;CedrickOka</sub> | **39** | 35 | 1 | 0 | 0 |
+| 461 | [Samuel Kébé](https://github.com/samuelkebe) <sub>&#64;samuelkebe</sub> | **39** | 33 | 2 | 0 | 0 |
 | 462 | [ROGER DAGO](https://github.com/redtonny) <sub>&#64;redtonny</sub> | **39** | 32 | 3 | 0 | 0 |
 | 463 | [Ya Konan](https://github.com/Yvesya) <sub>&#64;Yvesya</sub> | **39** | 30 | 1 | 0 | 8 |
 | 464 | [&#64;Its&#95;VitvL](https://github.com/EbroVital) <sub>&#64;EbroVital</sub> | **39** | 28 | 0 | 0 | 0 |

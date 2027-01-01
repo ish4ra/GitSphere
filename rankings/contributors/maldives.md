@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/reallynattu"><img src="https://avatars.githubusercontent.com/u/2539454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reallynattu"><b>Nattu Adnan</b></a><br><sub>&#64;reallynattu · 137 followers</sub></td>
+<td><a href="https://github.com/reallynattu"><img src="https://avatars.githubusercontent.com/u/2539454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reallynattu"><b>Nattu Adnan</b></a><br><sub>&#64;reallynattu · 138 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">40</td>
 <td align="right">47</td>

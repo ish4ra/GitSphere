@@ -1566,7 +1566,7 @@
 | 908 | [Raimond Garcia](https://github.com/voodoorai2000) <sub>&#64;voodoorai2000</sub> | **134** | 52 | <sub>Madrid</sub> |
 | 909 | [Oliver Montes](https://github.com/olivermontes) <sub>&#64;olivermontes</sub> | **134** | 36 | <sub>Spain / Alicante</sub> |
 | 910 | [Edu Torregrosa](https://github.com/aulaenlanube) <sub>&#64;aulaenlanube</sub> | **134** | 16 | <sub>Xàtiva</sub> |
-| 911 | [Raphael D. Pinheiro](https://github.com/raphaklaus) <sub>&#64;raphaklaus</sub> | **133** | 185 | <sub>Spain</sub> |
+| 911 | [Jon Ander Peñalba](https://github.com/jonan) <sub>&#64;jonan</sub> | **134** | 13 | <sub>Bilbao, Spain</sub> |
 | 912 | [Felipe Martin](https://github.com/fmartingr) <sub>&#64;fmartingr</sub> | **133** | 132 | <sub>Spain</sub> |
 | 913 | [Inma Gijón](https://github.com/igijon) <sub>&#64;igijon</sub> | **133** | 114 | <sub>Puertollano</sub> |
 | 914 | [gigaherz](https://github.com/gigaherz) <sub>&#64;gigaherz</sub> | **133** | 105 | <sub>Spain</sub> |
@@ -1576,9 +1576,9 @@
 | 918 | [Virgilio Gómez-Rubio](https://github.com/becarioprecario) <sub>&#64;becarioprecario</sub> | **133** | 41 | <sub>Albacete, Spain</sub> |
 | 919 | [Almudena Rendón Fernández](https://github.com/Almudena-Rendon) <sub>&#64;Almudena-Rendon</sub> | **133** | 26 | <sub>Spain</sub> |
 | 920 | [Mariluz Congosto](https://github.com/congosto) <sub>&#64;congosto</sub> | **133** | 21 | <sub>Madrid, Spain</sub> |
-| 921 | [Jon Ander Peñalba](https://github.com/jonan) <sub>&#64;jonan</sub> | **133** | 13 | <sub>Bilbao, Spain</sub> |
-| 922 | [Jiri Kuncar](https://github.com/jirikuncar) <sub>&#64;jirikuncar</sub> | **132** | 259 | <sub>Bilbao, Spain</sub> |
-| 923 | [Luis Martinez](https://github.com/lasote) <sub>&#64;lasote</sub> | **132** | 200 | <sub>Madrid</sub> |
+| 921 | [Jiri Kuncar](https://github.com/jirikuncar) <sub>&#64;jirikuncar</sub> | **132** | 259 | <sub>Bilbao, Spain</sub> |
+| 922 | [Luis Martinez](https://github.com/lasote) <sub>&#64;lasote</sub> | **132** | 200 | <sub>Madrid</sub> |
+| 923 | [Raphael D. Pinheiro](https://github.com/raphaklaus) <sub>&#64;raphaklaus</sub> | **132** | 185 | <sub>Spain</sub> |
 | 924 | [Thiago Justo](https://github.com/thiagocruzrj) <sub>&#64;thiagocruzrj</sub> | **132** | 112 | <sub>Madrid - Spain</sub> |
 | 925 | [Gabriel C](https://github.com/dokkillo) <sub>&#64;dokkillo</sub> | **132** | 99 | <sub>Madrid</sub> |
 | 926 | [Antonio Navarro Perez](https://github.com/ajnavarro) <sub>&#64;ajnavarro</sub> | **132** | 92 | <sub>Spain</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"JO","name":"Jordan","slug":"jordan"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":60,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":46,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":60,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":76,"candidates":148,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":49,"terms":106,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDMyODg0MA==","name":"AngularJSAuthentication","nameWithOwner":"tjoudeh/AngularJSAuthentication","url":"https://github.com/tjoudeh/AngularJSAuthentication","description":"Tutorial shows Authentication in AngularJS with ASP.NET Web API 2 and Owin Middle-ware using access tokens and refresh tokens approach","stars":1166,"forks":736,"primaryLanguage":"C#","license":null,"createdAt":"2014-05-30T12:43:22Z","pushedAt":"2017-05-17T20:42:39Z","archived":false,"owner":{"login":"tjoudeh","name":"Taiseer Joudeh","type":"User","url":"https://github.com/tjoudeh","location":"Jordan-Amman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOHTH5iA","name":"prisma-zod-generator","nameWithOwner":"omar-dulaimi/prisma-zod-generator","url":"https://github.com/omar-dulaimi/prisma-zod-generator","description":"Prisma 2+ generator to emit Zod schemas from your Prisma schema","stars":826,"forks":77,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-05-08T00:57:16Z","pushedAt":"2026-12-29T13:46:28Z","archived":false,"owner":{"login":"omar-dulaimi","name":"Omar Dulaimi","type":"User","url":"https://github.com/omar-dulaimi","location":"Jordan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5OTY4ODEzMQ==","name":"SwiftTransition","nameWithOwner":"malkouz/SwiftTransition","url":"https://github.com/malkouz/SwiftTransition","description":"Beautiful transition animation like bubbles.","stars":61,"forks":5,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2017-08-08T12:03:28Z","pushedAt":"2018-10-18T07:28:20Z","archived":false,"owner":{"login":"malkouz","name":"Moayad Al Kouz","type":"User","url":"https://github.com/malkouz","location":"Amman - Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNjI2NzYzNw==","name":"bootstrap-print","nameWithOwner":"Natshah/bootstrap-print","url":"https://github.com/Natshah/bootstrap-print","description":"To manage print media for Twitter Bootstrap v3.","stars":60,"forks":23,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2014-11-06T11:46:42Z","pushedAt":"2017-04-01T08:31:58Z","archived":false,"owner":{"login":"Natshah","name":"Rajab Natshah","type":"User","url":"https://github.com/Natshah","location":"Amman, Jordan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "ebe4dd870a9b0115",
-"updatedAt": "2026-12-31T23:47:07.779Z",
+"contentHash": "67ce98a1efb7725d",
+"updatedAt": "2027-01-01T01:10:26.334Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-31T23:47:07.779Z"
+"generatedAt": "2027-01-01T01:10:26.334Z"
 }

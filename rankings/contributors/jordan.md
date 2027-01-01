@@ -1451,19 +1451,19 @@
 | 599 | [Abdelrhman Shaweesh](https://github.com/Abddelrhman) <sub>&#64;Abddelrhman</sub> | **15** | 13 | 0 | 0 | 0 |
 | 600 | [Mohammed Abufurha](https://github.com/Moh-abufurha) <sub>&#64;Moh-abufurha</sub> | **15** | 9 | 0 | 0 | 0 |
 | 601 | [Hussein ElRyalat](https://github.com/hussc) <sub>&#64;hussc</sub> | **15** | 8 | 1 | 0 | 2 |
-| 602 | [Farivo](https://github.com/Farivo) <sub>&#64;Farivo</sub> | **15** | 8 | 1 | 0 | 0 |
-| 603 | [Mohmmed Eloustah](https://github.com/mohmmedwee) <sub>&#64;mohmmedwee</sub> | **15** | 6 | 0 | 0 | 0 |
-| 604 | [Mohammadshaderma02](https://github.com/Mohammadshaderma02) <sub>&#64;Mohammadshaderma02</sub> | **15** | 5 | 2 | 0 | 1 |
-| 605 | [Mohammad Alwaked](https://github.com/m7mdalwaked762) <sub>&#64;m7mdalwaked762</sub> | **15** | 3 | 0 | 0 | 0 |
-| 606 | [Anas Jaber](https://github.com/anasjaber) <sub>&#64;anasjaber</sub> | **15** | 1 | 7 | 0 | 0 |
-| 607 | [Faisal Al-Zaben](https://github.com/fzaben993) <sub>&#64;fzaben993</sub> | **15** | 1 | 7 | 0 | 0 |
-| 608 | [tariqshaban](https://github.com/tariqshaban) <sub>&#64;tariqshaban</sub> | **14** | 13 | 0 | 0 | 0 |
-| 609 | [Sham Al-Jalam](https://github.com/ShamAhmad2022) <sub>&#64;ShamAhmad2022</sub> | **14** | 12 | 1 | 0 | 0 |
-| 610 | [Mohammad Abedalnabi](https://github.com/Abedalnabi) <sub>&#64;Abedalnabi</sub> | **14** | 12 | 0 | 0 | 0 |
-| 611 | [moayad&#95;khader](https://github.com/moayad-khader) <sub>&#64;moayad-khader</sub> | **14** | 11 | 0 | 0 | 0 |
-| 612 | [Mohammad Abdelhadi](https://github.com/Mohammad-Abdelhadi) <sub>&#64;Mohammad-Abdelhadi</sub> | **14** | 11 | 0 | 0 | 0 |
-| 613 | [Mansour El-Bashabsheh](https://github.com/mansourelbash) <sub>&#64;mansourelbash</sub> | **14** | 11 | 0 | 0 | 0 |
-| 614 | [Ahmad Sirbel](https://github.com/adamcenterjor) <sub>&#64;adamcenterjor</sub> | **14** | 10 | 0 | 0 | 0 |
+| 602 | [Mohmmed Eloustah](https://github.com/mohmmedwee) <sub>&#64;mohmmedwee</sub> | **15** | 6 | 0 | 0 | 0 |
+| 603 | [Mohammadshaderma02](https://github.com/Mohammadshaderma02) <sub>&#64;Mohammadshaderma02</sub> | **15** | 5 | 2 | 0 | 1 |
+| 604 | [Mohammad Alwaked](https://github.com/m7mdalwaked762) <sub>&#64;m7mdalwaked762</sub> | **15** | 3 | 0 | 0 | 0 |
+| 605 | [Anas Jaber](https://github.com/anasjaber) <sub>&#64;anasjaber</sub> | **15** | 1 | 7 | 0 | 0 |
+| 606 | [Faisal Al-Zaben](https://github.com/fzaben993) <sub>&#64;fzaben993</sub> | **15** | 1 | 7 | 0 | 0 |
+| 607 | [tariqshaban](https://github.com/tariqshaban) <sub>&#64;tariqshaban</sub> | **14** | 13 | 0 | 0 | 0 |
+| 608 | [Sham Al-Jalam](https://github.com/ShamAhmad2022) <sub>&#64;ShamAhmad2022</sub> | **14** | 12 | 1 | 0 | 0 |
+| 609 | [Mohammad Abedalnabi](https://github.com/Abedalnabi) <sub>&#64;Abedalnabi</sub> | **14** | 12 | 0 | 0 | 0 |
+| 610 | [moayad&#95;khader](https://github.com/moayad-khader) <sub>&#64;moayad-khader</sub> | **14** | 11 | 0 | 0 | 0 |
+| 611 | [Mohammad Abdelhadi](https://github.com/Mohammad-Abdelhadi) <sub>&#64;Mohammad-Abdelhadi</sub> | **14** | 11 | 0 | 0 | 0 |
+| 612 | [Mansour El-Bashabsheh](https://github.com/mansourelbash) <sub>&#64;mansourelbash</sub> | **14** | 11 | 0 | 0 | 0 |
+| 613 | [Ahmad Sirbel](https://github.com/adamcenterjor) <sub>&#64;adamcenterjor</sub> | **14** | 10 | 0 | 0 | 0 |
+| 614 | [Farivo](https://github.com/Farivo) <sub>&#64;Farivo</sub> | **14** | 8 | 1 | 0 | 0 |
 | 615 | [abdalrahman obeidat](https://github.com/A-Obeidat01) <sub>&#64;A-Obeidat01</sub> | **14** | 4 | 0 | 0 | 0 |
 | 616 | [Ahmad E&#39;mar](https://github.com/ahmada3mar) <sub>&#64;ahmada3mar</sub> | **13** | 11 | 0 | 0 | 0 |
 | 617 | [Ismail Al amir](https://github.com/IsmailAlamir) <sub>&#64;IsmailAlamir</sub> | **13** | 11 | 0 | 0 | 0 |
@@ -1861,7 +1861,7 @@
 - **Measured:** 1,300 of 2,368 discovered developers (1,068 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 46 of 106 in round 1.
+- **Location discovery:** term 49 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

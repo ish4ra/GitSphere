@@ -792,7 +792,7 @@
 | 158 | [Zoe Paraskevopoulou](https://github.com/zoep) <sub>&#64;zoep</sub> | **144** | 29 | <sub>Athens, Greece</sub> |
 | 159 | [Marios Kanellopoulos](https://github.com/mariosknl) <sub>&#64;mariosknl</sub> | **142** | 214 | <sub>Patras, Greece</sub> |
 | 160 | [Yannis Gravezas](https://github.com/wizgrav) <sub>&#64;wizgrav</sub> | **141** | 90 | <sub>Greece</sub> |
-| 161 | [Spilios Dimakopoulos](https://github.com/SpiliosDimakopoulos) <sub>&#64;SpiliosDimakopoulos</sub> | **140** | 130 | <sub>Athens, Greece</sub> |
+| 161 | [Spilios Dimakopoulos](https://github.com/SpiliosDimakopoulos) <sub>&#64;SpiliosDimakopoulos</sub> | **140** | 136 | <sub>Athens, Greece</sub> |
 | 162 | [Dimitrios Effrosynidis](https://github.com/Deffro) <sub>&#64;Deffro</sub> | **140** | 9 | <sub>Athens, Greece</sub> |
 | 163 | [Stavros Skamagkis](https://github.com/stavrossk) <sub>&#64;stavrossk</sub> | **139** | 311 | <sub>Thessaloniki, Greece</sub> |
 | 164 | [Antonis Geralis](https://github.com/planetis-m) <sub>&#64;planetis-m</sub> | **139** | 174 | <sub>Greece</sub> |
@@ -1154,7 +1154,7 @@
 | 504 | [Nikolaos Pothitos](https://github.com/pothitos) <sub>&#64;pothitos</sub> | **55** | 12 | <sub>Athens, Greece</sub> |
 | 505 | [Nikos Kokkalis](https://github.com/nkokkalis) <sub>&#64;nkokkalis</sub> | **55** | 8 | <sub>Piraeus, Greece</sub> |
 | 506 | [Konstantinos Kamaropoulos](https://github.com/Kamaropoulos) <sub>&#64;Kamaropoulos</sub> | **54** | 109 | <sub>Athens, Greece</sub> |
-| 507 | [Nikolaos Triantafyllis](https://github.com/nikosT) <sub>&#64;nikosT</sub> | **54** | 60 | <sub>Athens, Greece</sub> |
+| 507 | [Nikolaos Triantafyllis](https://github.com/nikosT) <sub>&#64;nikosT</sub> | **54** | 61 | <sub>Athens, Greece</sub> |
 | 508 | [Charalampos Mitrodimas](https://github.com/charmitro) <sub>&#64;charmitro</sub> | **54** | 53 | <sub>Corinth, Greece</sub> |
 | 509 | [George G.](https://github.com/KreAch3R) <sub>&#64;KreAch3R</sub> | **54** | 33 | <sub>Greece</sub> |
 | 510 | [Dimitris Michalakos](https://github.com/jmike) <sub>&#64;jmike</sub> | **54** | 27 | <sub>Athens, Greece</sub> |

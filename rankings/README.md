@@ -293,7 +293,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 9 | 🇻🇪 [Venezuela](./venezuela.md) | 🟡 100 | 31k | <sub>lusaxweb/vuesax · ★ 5.6k</sub> |
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 100 | 16k | <sub>ospfranco/sol · ★ 3.3k</sub> |
 | 11 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 100 | 3.4k | <sub>Equim-chan/Mortal · ★ 1.7k</sub> |
-| 12 | 🇬🇾 [Guyana](./guyana.md) | 🟡 100 | 1.5k | <sub>LUCKYS1NGHH/ChillPill-Shell · ★ 249</sub> |
+| 12 | 🇬🇾 [Guyana](./guyana.md) | 🟡 100 | 1.5k | <sub>LUCKYS1NGHH/ChillPill-Shell · ★ 250</sub> |
 | 13 | 🇸🇷 [Suriname](./suriname.md) | 🟡 100 | 1.2k | <sub>giannisanni/pulsar · ★ 245</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 52 | 8 | <sub>hewn-py/hewn · ★ 2</sub> |
 

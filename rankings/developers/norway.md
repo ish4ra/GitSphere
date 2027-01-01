@@ -944,7 +944,7 @@
 | 302 | [Roberth Strand](https://github.com/roberthstrand) <sub>&#64;roberthstrand</sub> | **137** | 84 | <sub>Norway</sub> |
 | 303 | [Cihat Köse](https://github.com/cihat-kose) <sub>&#64;cihat-kose</sub> | **137** | 48 | <sub>Trondheim, Trøndelag, Norway</sub> |
 | 304 | [Martin Rechsteiner](https://github.com/rechsteiner) <sub>&#64;rechsteiner</sub> | **137** | 15 | <sub>Bergen, Norway</sub> |
-| 305 | [Dan Michael O. Heggø](https://github.com/danmichaelo) <sub>&#64;danmichaelo</sub> | **136** | 328 | <sub>Oslo, Norway</sub> |
+| 305 | [Dan Michael O. Heggø](https://github.com/danmichaelo) <sub>&#64;danmichaelo</sub> | **136** | 329 | <sub>Oslo, Norway</sub> |
 | 306 | [Ole-Martin Bratteng](https://github.com/omBratteng) <sub>&#64;omBratteng</sub> | **134** | 40 | <sub>Skatval, Norway</sub> |
 | 307 | [Araz Abishov](https://github.com/arazabishov) <sub>&#64;arazabishov</sub> | **134** | 12 | <sub>Oslo, Norway</sub> |
 | 308 | [rtdsx](https://github.com/notrtdsx) <sub>&#64;notrtdsx</sub> | **134** | 12 | <sub>Norway</sub> |

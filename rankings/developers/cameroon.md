@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">80</td>
+<td><sub>Bangante, Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/mystroken"><img src="https://avatars.githubusercontent.com/u/9021722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mystroken"><b>Mystro Ken</b></a><br><sub>&#64;mystroken</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">60</td>
 <td><sub>Yaounde, Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/micheal-ndoh"><img src="https://avatars.githubusercontent.com/u/180943047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-ndoh"><b>Micheal Ndoh</b></a><br><sub>&#64;micheal-ndoh</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">80</td>
-<td><sub>Bangante, Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>

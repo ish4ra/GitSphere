@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/ZITZ-bit"><img src="https://avatars.githubusercontent.com/u/191728792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZITZ-bit"><b>Andrew Carrero</b></a><br><sub>&#64;ZITZ-bit</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">7</td>
 <td><sub>Venezuela / Caracas</sub></td>
 </tr>

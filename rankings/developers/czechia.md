@@ -892,14 +892,14 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Martin Malý](https://github.com/maly) <sub>&#64;maly</sub> | **139** | 75 | <sub>Prague</sub> |
 | 252 | [John](https://github.com/Johnng007) <sub>&#64;Johnng007</sub> | **139** | 28 | <sub>Prague</sub> |
-| 253 | [Jonathas Ribeiro](https://github.com/jonathas) <sub>&#64;jonathas</sub> | **138** | 109 | <sub>Prague, Czech Republic</sub> |
-| 254 | [Lukáš Vlček](https://github.com/lukas-vlcek) <sub>&#64;lukas-vlcek</sub> | **138** | 101 | <sub>Brno, Czech Republic</sub> |
-| 255 | [Alexey](https://github.com/usharik) <sub>&#64;usharik</sub> | **138** | 73 | <sub>Prague</sub> |
-| 256 | [Veronica Valeros](https://github.com/verovaleros) <sub>&#64;verovaleros</sub> | **138** | 24 | <sub>Czechia</sub> |
-| 257 | [Yury Tsarev](https://github.com/ytsarev) <sub>&#64;ytsarev</sub> | **137** | 150 | <sub>Prague</sub> |
-| 258 | [David Strejc](https://github.com/david-strejc) <sub>&#64;david-strejc</sub> | **137** | 111 | <sub>Prague</sub> |
-| 259 | [Jan Čermák](https://github.com/sairon) <sub>&#64;sairon</sub> | **137** | 77 | <sub>Prague, Czech Republic</sub> |
-| 260 | [Miccy](https://github.com/miccy) <sub>&#64;miccy</sub> | **137** | 10 | <sub>Czech Republic</sub> |
+| 253 | [Miccy](https://github.com/miccy) <sub>&#64;miccy</sub> | **139** | 10 | <sub>Czech Republic</sub> |
+| 254 | [Jonathas Ribeiro](https://github.com/jonathas) <sub>&#64;jonathas</sub> | **138** | 109 | <sub>Prague, Czech Republic</sub> |
+| 255 | [Lukáš Vlček](https://github.com/lukas-vlcek) <sub>&#64;lukas-vlcek</sub> | **138** | 101 | <sub>Brno, Czech Republic</sub> |
+| 256 | [Alexey](https://github.com/usharik) <sub>&#64;usharik</sub> | **138** | 73 | <sub>Prague</sub> |
+| 257 | [Veronica Valeros](https://github.com/verovaleros) <sub>&#64;verovaleros</sub> | **138** | 24 | <sub>Czechia</sub> |
+| 258 | [Yury Tsarev](https://github.com/ytsarev) <sub>&#64;ytsarev</sub> | **137** | 150 | <sub>Prague</sub> |
+| 259 | [David Strejc](https://github.com/david-strejc) <sub>&#64;david-strejc</sub> | **137** | 111 | <sub>Prague</sub> |
+| 260 | [Jan Čermák](https://github.com/sairon) <sub>&#64;sairon</sub> | **137** | 77 | <sub>Prague, Czech Republic</sub> |
 | 261 | [Petr Nalevka](https://github.com/petrnalevka) <sub>&#64;petrnalevka</sub> | **137** | 7 | <sub>Prague</sub> |
 | 262 | [Igor Raits](https://github.com/igor-raits) <sub>&#64;igor-raits</sub> | **136** | 652 | <sub>Prague, Czech Republic</sub> |
 | 263 | [Tom Pažourek](https://github.com/tompazourek) <sub>&#64;tompazourek</sub> | **136** | 33 | <sub>Brno, Czech Republic</sub> |
@@ -910,8 +910,8 @@
 | 268 | [Martin Kouba](https://github.com/mkouba) <sub>&#64;mkouba</sub> | **134** | 194 | <sub>Czech Republic</sub> |
 | 269 | [James Fuller](https://github.com/xquery) <sub>&#64;xquery</sub> | **134** | 83 | <sub>Prague</sub> |
 | 270 | [rtuna](https://github.com/rtunazzz) <sub>&#64;rtunazzz</sub> | **134** | 22 | <sub>Prague</sub> |
-| 271 | [Mariusz Kotas](https://github.com/Marfusios) <sub>&#64;Marfusios</sub> | **133** | 57 | <sub>Czech Republic</sub> |
-| 272 | [Tack](https://github.com/Tackx) <sub>&#64;Tackx</sub> | **133** | 18 | <sub>Czech Republic, EU</sub> |
+| 271 | [Tack](https://github.com/Tackx) <sub>&#64;Tackx</sub> | **134** | 18 | <sub>Czech Republic, EU</sub> |
+| 272 | [Mariusz Kotas](https://github.com/Marfusios) <sub>&#64;Marfusios</sub> | **133** | 57 | <sub>Czech Republic</sub> |
 | 273 | [Karel Bilek](https://github.com/karelbilek) <sub>&#64;karelbilek</sub> | **132** | 144 | <sub>Prague</sub> |
 | 274 | [Jan Kučera](https://github.com/hclivess) <sub>&#64;hclivess</sub> | **132** | 88 | <sub>Ostrava</sub> |
 | 275 | [Roman Podymov](https://github.com/RomanPodymov) <sub>&#64;RomanPodymov</sub> | **132** | 48 | <sub>Pilsen, Czech republic</sub> |

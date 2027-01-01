@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/fatihdas12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fatihdas12/gforce-oberheim-obx"><b>fatihdas12/gforce-oberheim-obx</b></a><br><sub>Gforce Oberheim Obx is a software synthesizer that recreates the classic Oberheim OB-X polyphonic analog sound for musi…</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -557,23 +557,23 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>259</b></td>
 <td align="right">4,063</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/Aldeshov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aldeshov/ADBFileExplorer"><b>Aldeshov/ADBFileExplorer</b></a><br><sub>File Explorer for Android devices</sub></td>
+<td align="right"><b>256</b></td>
+<td align="right">37</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/libs.kmp.icerock.dev"><b>icerockdev/libs.kmp.icerock.dev</b></a><br><sub>Kotlin Multiplatform libraries list with info auto-fetch</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Aldeshov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aldeshov/ADBFileExplorer"><b>Aldeshov/ADBFileExplorer</b></a><br><sub>File Explorer for Android devices</sub></td>
-<td align="right"><b>255</b></td>
-<td align="right">37</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 196 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 17 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

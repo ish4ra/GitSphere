@@ -785,12 +785,12 @@
 | 151 | [Dumildes Paulo](https://github.com/DumiJDev) <sub>&#64;DumiJDev</sub> | **38** | 71 | <sub>Luanda, Angola</sub> |
 | 152 | [Jormaedes Luís](https://github.com/jormaedes) <sub>&#64;jormaedes</sub> | **38** | 53 | <sub>Angola</sub> |
 | 153 | [Gildo Komba](https://github.com/gkomba) <sub>&#64;gkomba</sub> | **38** | 37 | <sub>Luanda/Angola</sub> |
-| 154 | [Bernardo Martins](https://github.com/bernardo630) <sub>&#64;bernardo630</sub> | **38** | 34 | <sub>Luanda, Angola</sub> |
-| 155 | [marseloo](https://github.com/bigmarselo) <sub>&#64;bigmarselo</sub> | **38** | 0 | <sub>Angola</sub> |
-| 156 | [RomeuCajamba](https://github.com/romeucajamba) <sub>&#64;romeucajamba</sub> | **37** | 67 | <sub>Luanda</sub> |
-| 157 | [Adelino Sousa Manuel](https://github.com/Adilson19) <sub>&#64;Adilson19</sub> | **37** | 43 | <sub>Moçâmedes, Namibe, Angola</sub> |
-| 158 | [José Lopes](https://github.com/curioussdev) <sub>&#64;curioussdev</sub> | **37** | 43 | <sub>Luanda -Angola</sub> |
-| 159 | [manuel](https://github.com/nuelst) <sub>&#64;nuelst</sub> | **37** | 35 | <sub>Angola</sub> |
+| 154 | [marseloo](https://github.com/bigmarselo) <sub>&#64;bigmarselo</sub> | **38** | 0 | <sub>Angola</sub> |
+| 155 | [RomeuCajamba](https://github.com/romeucajamba) <sub>&#64;romeucajamba</sub> | **37** | 67 | <sub>Luanda</sub> |
+| 156 | [Adelino Sousa Manuel](https://github.com/Adilson19) <sub>&#64;Adilson19</sub> | **37** | 43 | <sub>Moçâmedes, Namibe, Angola</sub> |
+| 157 | [José Lopes](https://github.com/curioussdev) <sub>&#64;curioussdev</sub> | **37** | 43 | <sub>Luanda -Angola</sub> |
+| 158 | [manuel](https://github.com/nuelst) <sub>&#64;nuelst</sub> | **37** | 35 | <sub>Angola</sub> |
+| 159 | [Bernardo Martins](https://github.com/bernardo630) <sub>&#64;bernardo630</sub> | **37** | 34 | <sub>Luanda, Angola</sub> |
 | 160 | [Lando Rafael](https://github.com/lrafa3l) <sub>&#64;lrafa3l</sub> | **37** | 17 | <sub>Luanda - Angola</sub> |
 | 161 | [Sedrac Calupeteca](https://github.com/sedrac-slc) <sub>&#64;sedrac-slc</sub> | **37** | 8 | <sub>Angola</sub> |
 | 162 | [João Jamba](https://github.com/JambaGoDevCode) <sub>&#64;JambaGoDevCode</sub> | **36** | 116 | <sub>Angola, Luanda</sub> |

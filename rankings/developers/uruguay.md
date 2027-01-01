@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Miguel22247"><img src="https://avatars.githubusercontent.com/u/66649043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel22247"><b>Miguel Pacheco</b></a><br><sub>&#64;Miguel22247</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">57</td>
-<td><sub>Florida, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/tpiaggio"><img src="https://avatars.githubusercontent.com/u/11969755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpiaggio"><b>Tomas Piaggio</b></a><br><sub>&#64;tpiaggio</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">33</td>
 <td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/Miguel22247"><img src="https://avatars.githubusercontent.com/u/66649043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miguel22247"><b>Miguel Pacheco</b></a><br><sub>&#64;Miguel22247</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">57</td>
+<td><sub>Florida, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -1610,7 +1610,7 @@
 | 952 | [Leandro Mesa](https://github.com/Leancen22) <sub>&#64;Leancen22</sub> | **11** | 51 | <sub>Montevideo, Uruguay</sub> |
 | 953 | [Alejandro Tocar](https://github.com/aletocar) <sub>&#64;aletocar</sub> | **11** | 49 | <sub>Montevideo - Uruguay</sub> |
 | 954 | [Ignacio Alvarez-Castro](https://github.com/nachalca) <sub>&#64;nachalca</sub> | **11** | 49 | <sub>Montevideo, Uruguay</sub> |
-| 955 | [Elwin Ernst](https://github.com/ElwinErnst) <sub>&#64;ElwinErnst</sub> | **11** | 47 | <sub>Montevideo, Uruguay</sub> |
+| 955 | [Elwin Ernst](https://github.com/ElwinErnst) <sub>&#64;ElwinErnst</sub> | **11** | 48 | <sub>Montevideo, Uruguay</sub> |
 | 956 | [Juan Vargas](https://github.com/JuanNitram) <sub>&#64;JuanNitram</sub> | **11** | 46 | <sub>Montevideo, UY</sub> |
 | 957 | [ANDRE ABREO](https://github.com/AndreAbreo) <sub>&#64;AndreAbreo</sub> | **11** | 45 | <sub>Uruguay</sub> |
 | 958 | [Manu Farfaro](https://github.com/manufarfaro) <sub>&#64;manufarfaro</sub> | **11** | 44 | <sub>Colonia del Sacramento, Uruguay</sub> |

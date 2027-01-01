@@ -737,9 +737,9 @@
 | 103 | [Jaafar Harabi](https://github.com/jaafar-harabi) <sub>&#64;jaafar-harabi</sub> | **136** | 54 | <sub>Tunisia</sub> |
 | 104 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **135** | 27 | <sub>Tunisia</sub> |
 | 105 | [B0u3Zizi](https://github.com/B0u3Zizi) <sub>&#64;B0u3Zizi</sub> | **135** | 0 | <sub>Tunisia</sub> |
-| 106 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **134** | 109 | <sub>Ariana, Tunisia</sub> |
-| 107 | [Firas Melliti](https://github.com/firasmlt) <sub>&#64;firasmlt</sub> | **131** | 10 | <sub>Tunisia</sub> |
-| 108 | [Ons Hafi](https://github.com/onyxvail) <sub>&#64;onyxvail</sub> | **130** | 25 | <sub>Tunisia</sub> |
+| 106 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **133** | 109 | <sub>Ariana, Tunisia</sub> |
+| 107 | [Ons Hafi](https://github.com/onyxvail) <sub>&#64;onyxvail</sub> | **131** | 25 | <sub>Tunisia</sub> |
+| 108 | [Firas Melliti](https://github.com/firasmlt) <sub>&#64;firasmlt</sub> | **131** | 10 | <sub>Tunisia</sub> |
 | 109 | [Sahbi Bannour](https://github.com/sahbibannour) <sub>&#64;sahbibannour</sub> | **130** | 14 | <sub>tunisia</sub> |
 | 110 | [Hadil Ben Abdallah](https://github.com/Hadil-Ben-Abdallah) <sub>&#64;Hadil-Ben-Abdallah</sub> | **129** | 36 | <sub>Tunisia</sub> |
 | 111 | [Nader Abdellaoui](https://github.com/Naderab) <sub>&#64;Naderab</sub> | **128** | 94 | <sub>Tunis</sub> |

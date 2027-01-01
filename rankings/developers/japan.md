@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,374</b></td>
+<td align="right"><b>41,377</b></td>
 <td align="right">393</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn</sub></td>
-<td align="right"><b>13,538</b></td>
+<td align="right"><b>13,539</b></td>
 <td align="right">2,268</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -753,7 +753,7 @@
 | 119 | [湊大典](https://github.com/ab25cq) <sub>&#64;ab25cq</sub> | **1,085** | 59 | <sub>Kyoto, Japan</sub> |
 | 120 | [Robert Johansson](https://github.com/jrjohansson) <sub>&#64;jrjohansson</sub> | **1,084** | 28 | <sub>Tokyo</sub> |
 | 121 | [Jason Yu](https://github.com/Becavalier) <sub>&#64;Becavalier</sub> | **1,075** | 111 | <sub>Japan, Tokyo</sub> |
-| 122 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **1,055** | 949 | <sub>Tokyo, Japan</sub> |
+| 122 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **1,056** | 949 | <sub>Tokyo, Japan</sub> |
 | 123 | [komavideo](https://github.com/komavideo) <sub>&#64;komavideo</sub> | **1,048** | 159 | <sub>Japan</sub> |
 | 124 | [Nobuyoshi Nakada](https://github.com/nobu) <sub>&#64;nobu</sub> | **1,045** | 201 | <sub>Kanuma, Tochigi, Japan</sub> |
 | 125 | [Raphaël Benitte](https://github.com/plouc) <sub>&#64;plouc</sub> | **1,042** | 101 | <sub>Tokyo</sub> |
@@ -1247,8 +1247,8 @@
 | 597 | [えだまめ](https://github.com/EdamAme-x) <sub>&#64;EdamAme-x</sub> | **338** | 414 | <sub>Japan Tokio</sub> |
 | 598 | [june29](https://github.com/june29) <sub>&#64;june29</sub> | **338** | 83 | <sub>Japan</sub> |
 | 599 | [Aria Ghora Prabono](https://github.com/ariaghora) <sub>&#64;ariaghora</sub> | **337** | 77 | <sub>Tokyo</sub> |
-| 600 | [ieb](https://github.com/iebb) <sub>&#64;iebb</sub> | **335** | 145 | <sub>Fukuoka City, Japan</sub> |
-| 601 | [noppe](https://github.com/noppefoxwolf) <sub>&#64;noppefoxwolf</sub> | **334** | 465 | <sub>Shibuya - JP</sub> |
+| 600 | [noppe](https://github.com/noppefoxwolf) <sub>&#64;noppefoxwolf</sub> | **335** | 465 | <sub>Shibuya - JP</sub> |
+| 601 | [ieb](https://github.com/iebb) <sub>&#64;iebb</sub> | **335** | 145 | <sub>Fukuoka City, Japan</sub> |
 | 602 | [hatoo](https://github.com/hatoo) <sub>&#64;hatoo</sub> | **334** | 140 | <sub>Kawasaki, Japan</sub> |
 | 603 | [Thinh Pham](https://github.com/nhim175) <sub>&#64;nhim175</sub> | **334** | 85 | <sub>Shibuya, Japan</sub> |
 | 604 | [Atsushi Togo](https://github.com/atztogo) <sub>&#64;atztogo</sub> | **334** | 40 | <sub>Japan</sub> |

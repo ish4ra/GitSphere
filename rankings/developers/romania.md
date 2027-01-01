@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>16,008</b></td>
+<td align="right"><b>16,009</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -792,8 +792,8 @@
 | 158 | [Anton Kulaga](https://github.com/antonkulaga) <sub>&#64;antonkulaga</sub> | **136** | 252 | <sub>Bucharest, Romania</sub> |
 | 159 | [Bogdan Iancu](https://github.com/BogdanIancu) <sub>&#64;BogdanIancu</sub> | **136** | 31 | <sub>Bucharest, Romania</sub> |
 | 160 | [Canciu Costin](https://github.com/CanciuCostin) <sub>&#64;CanciuCostin</sub> | **136** | 15 | <sub>Bucharest</sub> |
-| 161 | [Ajero Franklin](https://github.com/Franklindot04) <sub>&#64;Franklindot04</sub> | **132** | 33 | <sub>Bucharest</sub> |
-| 162 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **132** | 29 | <sub>Bucharest</sub> |
+| 161 | [Ajero Franklin](https://github.com/Franklindot04) <sub>&#64;Franklindot04</sub> | **133** | 34 | <sub>Bucharest</sub> |
+| 162 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **133** | 29 | <sub>Bucharest</sub> |
 | 163 | [Stefan Cosma](https://github.com/stefanbc) <sub>&#64;stefanbc</sub> | **130** | 21 | <sub>Sibiu, Romania</sub> |
 | 164 | [Florin C](https://github.com/voltlog) <sub>&#64;voltlog</sub> | **129** | 26 | <sub>Constanta, Romania</sub> |
 | 165 | [vycdev](https://github.com/vycdev) <sub>&#64;vycdev</sub> | **128** | 64 | <sub>Romania</sub> |
@@ -944,7 +944,7 @@
 | 302 | [Peter Buga](https://github.com/peterbuga) <sub>&#64;peterbuga</sub> | **75** | 0 | <sub>Bucharest</sub> |
 | 303 | [Cristian Bica](https://github.com/cristianbica) <sub>&#64;cristianbica</sub> | **74** | 148 | <sub>Bucharest, Romania</sub> |
 | 304 | [Victor Nițu](https://github.com/victor-nitu) <sub>&#64;victor-nitu</sub> | **74** | 110 | <sub>Timișoara, Romania</sub> |
-| 305 | [philogicae](https://github.com/philogicae) <sub>&#64;philogicae</sub> | **74** | 73 | <sub>Bucharest, Romania</sub> |
+| 305 | [philogicae](https://github.com/philogicae) <sub>&#64;philogicae</sub> | **74** | 75 | <sub>Bucharest, Romania</sub> |
 | 306 | [Alin Pisica](https://github.com/alinpisica) <sub>&#64;alinpisica</sub> | **74** | 49 | <sub>Bucharest, Romania</sub> |
 | 307 | [Andrei Marinica](https://github.com/andrei-marinica) <sub>&#64;andrei-marinica</sub> | **74** | 7 | <sub>Sibiu, Romania</sub> |
 | 308 | [Iulian Margarintescu](https://github.com/etishor) <sub>&#64;etishor</sub> | **73** | 38 | <sub>Cluj-Napoca, Romania</sub> |

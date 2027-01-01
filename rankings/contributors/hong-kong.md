@@ -881,21 +881,21 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/JimmyShi22"><img src="https://avatars.githubusercontent.com/u/12178678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyShi22"><b>jimmyshi</b></a><br><sub>&#64;JimmyShi22 · 70 followers</sub></td>
+<td align="right"><b>1,679</b></td>
+<td align="right">1,362</td>
+<td align="right">152</td>
+<td align="right">135</td>
+<td align="right">14</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/lukel97"><img src="https://avatars.githubusercontent.com/u/2488460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukel97"><b>Luke Lau</b></a><br><sub>&#64;lukel97 · 160 followers</sub></td>
 <td align="right"><b>1,671</b></td>
 <td align="right">383</td>
 <td align="right">396</td>
 <td align="right">853</td>
 <td align="right">38</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/JimmyShi22"><img src="https://avatars.githubusercontent.com/u/12178678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JimmyShi22"><b>jimmyshi</b></a><br><sub>&#64;JimmyShi22 · 70 followers</sub></td>
-<td align="right"><b>1,641</b></td>
-<td align="right">1,330</td>
-<td align="right">139</td>
-<td align="right">142</td>
-<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1353,7 +1353,7 @@
 | 501 | [longjl1](https://github.com/longjl1) <sub>&#64;longjl1</sub> | **187** | 154 | 8 | 0 | 0 |
 | 502 | [Chunyat, Jimmy Wu](https://github.com/ArchiMickey) <sub>&#64;ArchiMickey</sub> | **186** | 172 | 2 | 0 | 1 |
 | 503 | [James Kong](https://github.com/fishkingsin) <sub>&#64;fishkingsin</sub> | **186** | 168 | 12 | 0 | 0 |
-| 504 | [Niko](https://github.com/nikosheng) <sub>&#64;nikosheng</sub> | **186** | 152 | 6 | 0 | 0 |
+| 504 | [Niko](https://github.com/nikosheng) <sub>&#64;nikosheng</sub> | **185** | 152 | 6 | 0 | 0 |
 | 505 | [Marc Lopez Rubio](https://github.com/marclop) <sub>&#64;marclop</sub> | **185** | 34 | 43 | 92 | 4 |
 | 506 | [花吃了阿九](https://github.com/qq200774491) <sub>&#64;qq200774491</sub> | **182** | 153 | 1 | 0 | 0 |
 | 507 | [Fredo TRAN](https://github.com/fredotran) <sub>&#64;fredotran</sub> | **181** | 126 | 31 | 0 | 0 |
@@ -1698,16 +1698,16 @@
 | 838 | [Xin Zhang](https://github.com/initzhang) <sub>&#64;initzhang</sub> | **43** | 25 | 10 | 0 | 0 |
 | 839 | [HOU Zengtao](https://github.com/houzengtao) <sub>&#64;houzengtao</sub> | **43** | 25 | 0 | 0 | 0 |
 | 840 | [Raymond Yeung](https://github.com/Raymondycp) <sub>&#64;Raymondycp</sub> | **43** | 18 | 2 | 0 | 0 |
-| 841 | [Cheng](https://github.com/nee207) <sub>&#64;nee207</sub> | **43** | 3 | 1 | 0 | 2 |
-| 842 | [Bartlomiej Zawadka](https://github.com/bzawadka) <sub>&#64;bzawadka</sub> | **42** | 41 | 0 | 0 | 0 |
-| 843 | [Taylor luk](https://github.com/speedmax) <sub>&#64;speedmax</sub> | **42** | 40 | 0 | 1 | 1 |
-| 844 | [NOK](https://github.com/potatochick2020) <sub>&#64;potatochick2020</sub> | **42** | 39 | 0 | 0 | 0 |
-| 845 | [John Mak](https://github.com/JMVoid) <sub>&#64;JMVoid</sub> | **42** | 34 | 0 | 0 | 0 |
-| 846 | [Ho Yeung, Lee](https://github.com/hoyeunglee) <sub>&#64;hoyeunglee</sub> | **42** | 33 | 0 | 0 | 0 |
-| 847 | [Zachion Torracron](https://github.com/zacgule) <sub>&#64;zacgule</sub> | **42** | 32 | 0 | 0 | 0 |
-| 848 | [Charles](https://github.com/charlesjiangxm) <sub>&#64;charlesjiangxm</sub> | **42** | 27 | 3 | 0 | 1 |
-| 849 | [Richard Guerre](https://github.com/richardguerre) <sub>&#64;richardguerre</sub> | **42** | 26 | 10 | 0 | 0 |
-| 850 | [Simon Tse](https://github.com/ghostintheshellarise) <sub>&#64;ghostintheshellarise</sub> | **42** | 15 | 2 | 0 | 0 |
+| 841 | [Simon Tse](https://github.com/ghostintheshellarise) <sub>&#64;ghostintheshellarise</sub> | **43** | 15 | 3 | 0 | 0 |
+| 842 | [Cheng](https://github.com/nee207) <sub>&#64;nee207</sub> | **43** | 3 | 1 | 0 | 2 |
+| 843 | [Bartlomiej Zawadka](https://github.com/bzawadka) <sub>&#64;bzawadka</sub> | **42** | 41 | 0 | 0 | 0 |
+| 844 | [Taylor luk](https://github.com/speedmax) <sub>&#64;speedmax</sub> | **42** | 40 | 0 | 1 | 1 |
+| 845 | [NOK](https://github.com/potatochick2020) <sub>&#64;potatochick2020</sub> | **42** | 39 | 0 | 0 | 0 |
+| 846 | [John Mak](https://github.com/JMVoid) <sub>&#64;JMVoid</sub> | **42** | 34 | 0 | 0 | 0 |
+| 847 | [Ho Yeung, Lee](https://github.com/hoyeunglee) <sub>&#64;hoyeunglee</sub> | **42** | 33 | 0 | 0 | 0 |
+| 848 | [Zachion Torracron](https://github.com/zacgule) <sub>&#64;zacgule</sub> | **42** | 32 | 0 | 0 | 0 |
+| 849 | [Charles](https://github.com/charlesjiangxm) <sub>&#64;charlesjiangxm</sub> | **42** | 27 | 3 | 0 | 1 |
+| 850 | [Richard Guerre](https://github.com/richardguerre) <sub>&#64;richardguerre</sub> | **42** | 26 | 10 | 0 | 0 |
 | 851 | [Gawain](https://github.com/3vand0ng) <sub>&#64;3vand0ng</sub> | **42** | 11 | 0 | 0 | 1 |
 | 852 | [Alex Kent](https://github.com/AlexKent3141) <sub>&#64;AlexKent3141</sub> | **41** | 40 | 0 | 0 | 0 |
 | 853 | [Jack Ling](https://github.com/0xJackLing) <sub>&#64;0xJackLing</sub> | **41** | 40 | 0 | 0 | 0 |
@@ -1889,7 +1889,7 @@
 | 🥇 | [Clement Pang](https://github.com/panghy) <sub>&#64;panghy</sub> | **4,160** | #1 |
 | 🥈 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **1,172** | #62 |
 | 🥉 | [PikachuEXE](https://github.com/PikachuEXE) <sub>&#64;PikachuEXE</sub> | **902** | #104 |
-| 4 | [Luke Lau](https://github.com/lukel97) <sub>&#64;lukel97</sub> | **853** | #96 |
+| 4 | [Luke Lau](https://github.com/lukel97) <sub>&#64;lukel97</sub> | **853** | #97 |
 | 5 | [Ng Wing Tat, David](https://github.com/nwingt) <sub>&#64;nwingt</sub> | **847** | #59 |
 | 6 | [SummerSec](https://github.com/SummerSec) <sub>&#64;SummerSec</sub> | **595** | #7 |
 | 7 | [Samit](https://github.com/SamitHuang) <sub>&#64;SamitHuang</sub> | **531** | #157 |

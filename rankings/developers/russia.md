@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kwynto"><img src="https://avatars.githubusercontent.com/u/31433211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwynto"><b>Constantine Zavezeon</b></a><br><sub>&#64;Kwynto</sub></td>
-<td align="right"><b>15,253</b></td>
+<td align="right"><b>15,256</b></td>
 <td align="right">20</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -1102,17 +1102,17 @@
 | 460 | [Roman Busygin](https://github.com/rbsgn) <sub>&#64;rbsgn</sub> | **135** | 9 | <sub>Moscow</sub> |
 | 461 | [Mike Kazantsev](https://github.com/mk-fg) <sub>&#64;mk-fg</sub> | **134** | 93 | <sub>Yekaterinburg, RU</sub> |
 | 462 | [雪狸](https://github.com/nekosilverfox) <sub>&#64;nekosilverfox</sub> | **134** | 82 | <sub>Saint Petersburg</sub> |
-| 463 | [Daniil Aleksandrov](https://github.com/BaggerFast) <sub>&#64;BaggerFast</sub> | **134** | 24 | <sub>Russia, Vladimir</sub> |
+| 463 | [Irina Voronkova](https://github.com/Afkeomre) <sub>&#64;Afkeomre</sub> | **134** | 15 | <sub>Russia, Kazan</sub> |
 | 464 | [Dmitriy Stupin](https://github.com/DmitriyStupin) <sub>&#64;DmitriyStupin</sub> | **133** | 35 | <sub>Russia, Krasnoyarsk</sub> |
 | 465 | [Agustin](https://github.com/JuanAgustinBruno) <sub>&#64;JuanAgustinBruno</sub> | **133** | 14 | <sub>Moskovsky Oblast, Russia</sub> |
 | 466 | [DRCrypter RU](https://github.com/drcrypterdotru) <sub>&#64;drcrypterdotru</sub> | **133** | 12 | <sub>Russia</sub> |
-| 467 | [Dmitry Kashirin](https://github.com/DimDimich-creator) <sub>&#64;DimDimich-creator</sub> | **133** | 7 | <sub>Russia, Moscow</sub> |
-| 468 | [Mikan Harada](https://github.com/mitian233) <sub>&#64;mitian233</sub> | **132** | 133 | <sub>Sankt-Peterburgskoye Shosse, 10…</sub> |
-| 469 | [Akzhan Abdulin](https://github.com/akzhan) <sub>&#64;akzhan</sub> | **132** | 73 | <sub>Moscow</sub> |
-| 470 | [Victor Tereschenko](https://github.com/sibvic) <sub>&#64;sibvic</sub> | **132** | 55 | <sub>Omsk, Russia</sub> |
-| 471 | [Sergey Mochalov](https://github.com/proweb) <sub>&#64;proweb</sub> | **132** | 30 | <sub>Kazan</sub> |
+| 467 | [Mikan Harada](https://github.com/mitian233) <sub>&#64;mitian233</sub> | **132** | 133 | <sub>Sankt-Peterburgskoye Shosse, 10…</sub> |
+| 468 | [Akzhan Abdulin](https://github.com/akzhan) <sub>&#64;akzhan</sub> | **132** | 73 | <sub>Moscow</sub> |
+| 469 | [Victor Tereschenko](https://github.com/sibvic) <sub>&#64;sibvic</sub> | **132** | 55 | <sub>Omsk, Russia</sub> |
+| 470 | [Sergey Mochalov](https://github.com/proweb) <sub>&#64;proweb</sub> | **132** | 30 | <sub>Kazan</sub> |
+| 471 | [Daniil Aleksandrov](https://github.com/BaggerFast) <sub>&#64;BaggerFast</sub> | **132** | 24 | <sub>Russia, Vladimir</sub> |
 | 472 | [Sergey Shuchkin](https://github.com/shuchkin) <sub>&#64;shuchkin</sub> | **132** | 16 | <sub>Russia, Omsk</sub> |
-| 473 | [Irina Voronkova](https://github.com/Afkeomre) <sub>&#64;Afkeomre</sub> | **132** | 15 | <sub>Russia, Kazan</sub> |
+| 473 | [Dmitry Kashirin](https://github.com/DimDimich-creator) <sub>&#64;DimDimich-creator</sub> | **132** | 7 | <sub>Russia, Moscow</sub> |
 | 474 | [comol](https://github.com/comol) <sub>&#64;comol</sub> | **131** | 39 | <sub>Moscow</sub> |
 | 475 | [Evgeniy Ivlev](https://github.com/k5prrr) <sub>&#64;k5prrr</sub> | **131** | 13 | <sub>Самара</sub> |
 | 476 | [Vasilii Karpenko](https://github.com/invweb) <sub>&#64;invweb</sub> | **130** | 96 | <sub>Russia, Saint Petersburg</sub> |
@@ -1477,7 +1477,7 @@
 | 819 | [Halima Altyn](https://github.com/halimaaltyn2026) <sub>&#64;halimaaltyn2026</sub> | **80** | 9 | <sub>Russia</sub> |
 | 820 | [Kirill Korniakov](https://github.com/kirill-korniakov) <sub>&#64;kirill-korniakov</sub> | **80** | 3 | <sub>Nizhny Novgorod, Russia</sub> |
 | 821 | [Sam Bulatov](https://github.com/mephistorine) <sub>&#64;mephistorine</sub> | **79** | 103 | <sub>Russia, Krasnodar</sub> |
-| 822 | [Sergey Pinus](https://github.com/bropines) <sub>&#64;bropines</sub> | **79** | 89 | <sub>Russia, Ekaterinburg</sub> |
+| 822 | [Sergey Pinus](https://github.com/bropines) <sub>&#64;bropines</sub> | **79** | 92 | <sub>Russia, Ekaterinburg</sub> |
 | 823 | [Alexander](https://github.com/avtomatik) <sub>&#64;avtomatik</sub> | **79** | 75 | <sub>Moscow, Russia</sub> |
 | 824 | [Myst33d](https://github.com/notmyst33d) <sub>&#64;notmyst33d</sub> | **79** | 60 | <sub>Russia, Omsk</sub> |
 | 825 | [Dmitriy Din](https://github.com/dmdin) <sub>&#64;dmdin</sub> | **79** | 49 | <sub>Russia, Moscow</sub> |

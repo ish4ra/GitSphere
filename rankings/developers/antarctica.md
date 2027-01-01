@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">25</td>
+<td align="right">23</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

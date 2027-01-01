@@ -5,7 +5,7 @@
 "country": {"code":"PW","name":"Palau","slug":"palau"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":86,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":30,"terms":40,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":86,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":33,"terms":40,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOG6OwYg","name":"missing","nameWithOwner":"tekinged/missing","url":"https://github.com/tekinged/missing","description":"The repository where the tekinged.com committee tracks and defines missing words. Anyone can join!","stars":8,"forks":0,"primaryLanguage":null,"license":{"spdxId":"Apache-2.0"},"createdAt":"2022-02-26T00:22:54Z","pushedAt":"2022-10-17T14:09:45Z","archived":false,"owner":{"login":"tekinged","name":"tekinged","type":"Organization","url":"https://github.com/tekinged","location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"R_kgDOG6OvxQ","name":"tekinged.com","nameWithOwner":"tekinged/tekinged.com","url":"https://github.com/tekinged/tekinged.com","description":"The repository to hold the code for tekinged.com","stars":6,"forks":2,"primaryLanguage":"HTML","license":null,"createdAt":"2022-02-26T00:21:50Z","pushedAt":"2024-10-07T02:55:06Z","archived":false,"owner":{"login":"tekinged","name":"tekinged","type":"Organization","url":"https://github.com/tekinged","location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
@@ -94,8 +94,8 @@
   {"rank":85,"id":"R_kgDOWQaWQQ","name":"qgis-arcgis-style-ui","nameWithOwner":"yukihikohatta/qgis-arcgis-style-ui","url":"https://github.com/yukihikohatta/qgis-arcgis-style-ui","description":"QGIS plugins that make QGIS look like ArcGIS Pro (ribbon) or ArcMap 10.8 (classic menus and toolbars)","stars":0,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2026-12-12T06:52:25Z","pushedAt":"2026-12-12T07:53:52Z","archived":false,"owner":{"login":"yukihikohatta","name":"Yukihiko Hatta","type":"User","url":"https://github.com/yukihikohatta","location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":86,"id":"R_kgDOV1jpmQ","name":"Weather-Effects-on-Commercial-Routes","nameWithOwner":"yukihikohatta/Weather-Effects-on-Commercial-Routes","url":"https://github.com/yukihikohatta/Weather-Effects-on-Commercial-Routes","description":"Live weather impact and arrival forecasts for Salt Lake City freight corridors.","stars":0,"forks":0,"primaryLanguage":"C#","license":null,"createdAt":"2026-11-20T13:09:50Z","pushedAt":"2026-12-25T12:20:02Z","archived":false,"owner":{"login":"yukihikohatta","name":"Yukihiko Hatta","type":"User","url":"https://github.com/yukihikohatta","location":"Palau","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "37b9c796c2357e79",
-"updatedAt": "2026-12-31T22:18:35.593Z",
+"contentHash": "c97f203d255a38e6",
+"updatedAt": "2027-01-01T01:10:26.334Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2026-12-31T22:18:35.593Z"
+"generatedAt": "2027-01-01T01:10:26.334Z"
 }

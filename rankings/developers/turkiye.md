@@ -926,7 +926,7 @@
 | 284 | [ADEM DAYAN](https://github.com/Ademdayan) <sub>&#64;Ademdayan</sub> | **377** | 23 | <sub>İSTANBUL</sub> |
 | 285 | [Muhammed Oğuz](https://github.com/muhammedogz) <sub>&#64;muhammedogz</sub> | **376** | 40 | <sub>Istanbul, Turkey</sub> |
 | 286 | [Dogan Can Bakir](https://github.com/dogancanbakir) <sub>&#64;dogancanbakir</sub> | **376** | 34 | <sub>Amed (Diyarbakir)</sub> |
-| 287 | [ÖZCAN YARIMDÜNYA](https://github.com/ozcanyarimdunya) <sub>&#64;ozcanyarimdunya</sub> | **375** | 138 | <sub>Istanbul, Turkey</sub> |
+| 287 | [ÖZCAN YARIMDÜNYA](https://github.com/ozcanyarimdunya) <sub>&#64;ozcanyarimdunya</sub> | **374** | 138 | <sub>Istanbul, Turkey</sub> |
 | 288 | [Besim Gürpınar](https://github.com/besimgurpinar) <sub>&#64;besimgurpinar</sub> | **374** | 95 | <sub>Ankara</sub> |
 | 289 | [Denis Subbotin](https://github.com/mr-tron) <sub>&#64;mr-tron</sub> | **374** | 76 | <sub>Istanbul</sub> |
 | 290 | [izni burak demirtaş](https://github.com/izniburak) <sub>&#64;izniburak</sub> | **374** | 55 | <sub>Ankara, Turkey</sub> |

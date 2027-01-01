@@ -985,13 +985,13 @@
 | 149 | [Roland](https://github.com/Roland525) <sub>&#64;Roland525</sub> | **365** | 303 | 57 | 0 | 0 |
 | 150 | [Gleb Tcivie](https://github.com/tcivie) <sub>&#64;tcivie</sub> | **365** | 181 | 82 | 85 | 8 |
 | 151 | [Kristian](https://github.com/Quintui) <sub>&#64;Quintui</sub> | **362** | 306 | 5 | 0 | 1 |
-| 152 | [Dmitri Marov](https://github.com/DmitriVanGuard) <sub>&#64;DmitriVanGuard</sub> | **359** | 97 | 31 | 231 | 0 |
-| 153 | [Alexey Buzdin](https://github.com/AlexeyBuzdin) <sub>&#64;AlexeyBuzdin</sub> | **358** | 303 | 55 | 0 | 0 |
-| 154 | [Alex](https://github.com/aik099) <sub>&#64;aik099</sub> | **358** | 186 | 88 | 22 | 45 |
-| 155 | [Nikita](https://github.com/capynq) <sub>&#64;capynq</sub> | **353** | 347 | 2 | 0 | 0 |
-| 156 | [Alex LV](https://github.com/alexlvcom) <sub>&#64;alexlvcom</sub> | **351** | 342 | 0 | 0 | 2 |
-| 157 | [Arnis Armans](https://github.com/yl3gbc) <sub>&#64;yl3gbc</sub> | **351** | 307 | 25 | 0 | 6 |
-| 158 | [chakhan](https://github.com/cagkanacarbay) <sub>&#64;cagkanacarbay</sub> | **349** | 275 | 24 | 0 | 44 |
+| 152 | [Alexey Buzdin](https://github.com/AlexeyBuzdin) <sub>&#64;AlexeyBuzdin</sub> | **358** | 303 | 55 | 0 | 0 |
+| 153 | [Alex](https://github.com/aik099) <sub>&#64;aik099</sub> | **358** | 186 | 88 | 22 | 45 |
+| 154 | [Nikita](https://github.com/capynq) <sub>&#64;capynq</sub> | **353** | 347 | 2 | 0 | 0 |
+| 155 | [Alex LV](https://github.com/alexlvcom) <sub>&#64;alexlvcom</sub> | **351** | 342 | 0 | 0 | 2 |
+| 156 | [Arnis Armans](https://github.com/yl3gbc) <sub>&#64;yl3gbc</sub> | **351** | 307 | 25 | 0 | 6 |
+| 157 | [chakhan](https://github.com/cagkanacarbay) <sub>&#64;cagkanacarbay</sub> | **349** | 275 | 24 | 0 | 44 |
+| 158 | [Dmitri Marov](https://github.com/DmitriVanGuard) <sub>&#64;DmitriVanGuard</sub> | **344** | 97 | 30 | 217 | 0 |
 | 159 | [sakuraaah](https://github.com/sakuraaah) <sub>&#64;sakuraaah</sub> | **336** | 332 | 0 | 0 | 0 |
 | 160 | [Vitaliy Medvedev](https://github.com/imevs) <sub>&#64;imevs</sub> | **335** | 307 | 23 | 0 | 0 |
 | 161 | [Mihails Birjukovs](https://github.com/Mihails-Birjukovs) <sub>&#64;Mihails-Birjukovs</sub> | **329** | 219 | 88 | 1 | 17 |
@@ -1891,7 +1891,7 @@
 | 🥉 | [Gennady Yonov](https://github.com/gennadyyonov) <sub>&#64;gennadyyonov</sub> | **491** | #111 |
 | 4 | [Dmitri Fedotov](https://github.com/defo89) <sub>&#64;defo89</sub> | **349** | #67 |
 | 5 | [Lauris B](https://github.com/lafriks) <sub>&#64;lafriks</sub> | **240** | #87 |
-| 6 | [Dmitri Marov](https://github.com/DmitriVanGuard) <sub>&#64;DmitriVanGuard</sub> | **231** | #152 |
+| 6 | [Dmitri Marov](https://github.com/DmitriVanGuard) <sub>&#64;DmitriVanGuard</sub> | **217** | #158 |
 | 7 | [Aleksei Larkov](https://github.com/gmlexx) <sub>&#64;gmlexx</sub> | **205** | #99 |
 | 8 | [Krisjanis Lejejs](https://github.com/klejejs) <sub>&#64;klejejs</sub> | **161** | #137 |
 | 9 | [andrejs](https://github.com/andrcuns) <sub>&#64;andrcuns</sub> | **150** | #68 |
@@ -1924,7 +1924,7 @@
 - **Measured:** 1,356 of 2,430 discovered developers (1,074 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 79 of 136 in round 1.
+- **Location discovery:** term 82 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,572** developers ranked
+**250** countries and territories · **168,578** developers ranked
 
 <sub>🟢 174 published · 🟡 76 provisional</sub>
 
@@ -90,7 +90,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟢 1,000 | 2.6k | <sub>&#64;chronoss09 · 220</sub> |
 | 38 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 2.1k | <sub>&#64;Zeini-23025 · 202</sub> |
 | 39 | 🇲🇱 [Mali](./mali.md) | 🟢 777 | 2.0k | <sub>&#64;ibrahimkelly · 195</sub> |
-| 40 | 🇱🇷 [Liberia](./liberia.md) | 🟢 903 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
+| 40 | 🇱🇷 [Liberia](./liberia.md) | 🟢 909 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 529 | 1.8k | <sub>&#64;SouleymaneSy7 · 459</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 461 | 1.6k | <sub>&#64;pquentin · 192</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 385 | 1.4k | <sub>&#64;yvan-ngoahitsi · 120</sub> |

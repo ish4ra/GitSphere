@@ -948,8 +948,8 @@
 | 112 | [Nadir Zamanov](https://github.com/Zamanof) <sub>&#64;Zamanof</sub> | **468** | 434 | 2 | 0 | 0 |
 | 113 | [nazrinhuseynova](https://github.com/nazrinhuseynova) <sub>&#64;nazrinhuseynova</sub> | **459** | 366 | 0 | 0 | 0 |
 | 114 | [Tunar](https://github.com/projectnovruzzade) <sub>&#64;projectnovruzzade</sub> | **458** | 425 | 16 | 0 | 0 |
-| 115 | [Zarifa](https://github.com/zarifatb-15) <sub>&#64;zarifatb-15</sub> | **457** | 396 | 24 | 0 | 0 |
-| 116 | [Toghrul Abdullayev](https://github.com/toghrulabdullayev) <sub>&#64;toghrulabdullayev</sub> | **455** | 425 | 13 | 0 | 0 |
+| 115 | [Toghrul Abdullayev](https://github.com/toghrulabdullayev) <sub>&#64;toghrulabdullayev</sub> | **455** | 425 | 13 | 0 | 0 |
+| 116 | [Zarifa](https://github.com/zarifatb-15) <sub>&#64;zarifatb-15</sub> | **449** | 388 | 24 | 0 | 0 |
 | 117 | [Ahmad Cholluyev](https://github.com/ahmcho) <sub>&#64;ahmcho</sub> | **441** | 408 | 0 | 0 | 29 |
 | 118 | [Wht Mst](https://github.com/whtmst) <sub>&#64;whtmst</sub> | **440** | 430 | 0 | 0 | 3 |
 | 119 | [Ali Aghayev](https://github.com/AliAghayev132) <sub>&#64;AliAghayev132</sub> | **436** | 409 | 2 | 0 | 0 |

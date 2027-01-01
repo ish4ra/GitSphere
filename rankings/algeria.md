@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/redouane59.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redouane59/twittered"><b>redouane59/twittered</b></a><br><sub>Twitter API client for Java developers</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">63</td>
 <td>Java</td>
 </tr>
@@ -742,7 +742,7 @@
 | Shell | 4 | █▏ | 1.8k | #9 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
 | PHP | 4 | █▏ | 610 | #45 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Go | 3 | ▉ | 983 | #25 <a href="https://github.com/mustafachyi/NordVPN-WireGuard-Config-Generator">mustafachyi/NordVPN-WireGuard-Config-Ge…</a> |
-| Java | 3 | ▉ | 692 | #42 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
+| Java | 3 | ▉ | 691 | #42 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #2 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
 | Vue | 2 | ▋ | 855 | #17 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
 | Swift | 2 | ▋ | 671 | #21 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |

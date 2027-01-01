@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -822,7 +822,7 @@
 | 188 | [Bat-orgil](https://github.com/batorgilmm) <sub>&#64;batorgilmm</sub> | **10** | 16 | <sub>Ulaanbaatar Mongolia</sub> |
 | 189 | [Bilguun Purevsuren](https://github.com/bilguuk124) <sub>&#64;bilguuk124</sub> | **10** | 16 | <sub>Ulaanbaatar</sub> |
 | 190 | [Boldbat](https://github.com/boldbat) <sub>&#64;boldbat</sub> | **10** | 15 | <sub>Mongolia</sub> |
-| 191 | [Dashnyam Batbayar](https://github.com/xicko) <sub>&#64;xicko</sub> | **10** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 191 | [Dashnyam Batbayar](https://github.com/xicko) <sub>&#64;xicko</sub> | **10** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 192 | [Begu](https://github.com/begunew) <sub>&#64;begunew</sub> | **10** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 193 | [Erdenejargal MunkhErdene](https://github.com/Erdenejargal-dev) <sub>&#64;Erdenejargal-dev</sub> | **10** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 194 | [Batmunkh Dinaajav](https://github.com/Hutagt) <sub>&#64;Hutagt</sub> | **10** | 9 | <sub>Ulaanbaatar, Mongolia</sub> |

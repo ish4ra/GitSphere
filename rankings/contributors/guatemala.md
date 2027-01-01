@@ -1044,10 +1044,10 @@
 | 208 | [Gerardo Santoveña](https://github.com/gsantovena) <sub>&#64;gsantovena</sub> | **247** | 198 | 46 | 2 | 0 |
 | 209 | [Benyamin Galeano](https://github.com/gbenm) <sub>&#64;gbenm</sub> | **246** | 173 | 7 | 0 | 60 |
 | 210 | [David Rodriguez](https://github.com/rod08018) <sub>&#64;rod08018</sub> | **245** | 244 | 0 | 0 | 0 |
-| 211 | [alwcc](https://github.com/alwff) <sub>&#64;alwff</sub> | **243** | 239 | 0 | 0 | 0 |
-| 212 | [John Mora](https://github.com/JPaulMora) <sub>&#64;JPaulMora</sub> | **242** | 226 | 2 | 0 | 2 |
-| 213 | [Poposit](https://github.com/Dcextrim) <sub>&#64;Dcextrim</sub> | **242** | 213 | 0 | 0 | 0 |
-| 214 | [Iran Trinidad](https://github.com/devlewiso) <sub>&#64;devlewiso</sub> | **241** | 207 | 3 | 0 | 17 |
+| 211 | [Iran Trinidad](https://github.com/devlewiso) <sub>&#64;devlewiso</sub> | **245** | 211 | 3 | 0 | 17 |
+| 212 | [alwcc](https://github.com/alwff) <sub>&#64;alwff</sub> | **243** | 239 | 0 | 0 | 0 |
+| 213 | [John Mora](https://github.com/JPaulMora) <sub>&#64;JPaulMora</sub> | **242** | 226 | 2 | 0 | 2 |
+| 214 | [Poposit](https://github.com/Dcextrim) <sub>&#64;Dcextrim</sub> | **242** | 213 | 0 | 0 | 0 |
 | 215 | [Miguel Dubois](https://github.com/MiguelDP4) <sub>&#64;MiguelDP4</sub> | **239** | 228 | 1 | 0 | 0 |
 | 216 | [Geovanny Alcon](https://github.com/g4usSi) <sub>&#64;g4usSi</sub> | **239** | 222 | 6 | 0 | 3 |
 | 217 | [Fernando Navarijo](https://github.com/fnavarijo) <sub>&#64;fnavarijo</sub> | **239** | 201 | 9 | 1 | 15 |

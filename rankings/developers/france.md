@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/dunglas"><img src="https://avatars.githubusercontent.com/u/57224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunglas"><b>Kévin Dunglas</b></a><br><sub>&#64;dunglas</sub></td>
-<td align="right"><b>4,674</b></td>
+<td align="right"><b>4,675</b></td>
 <td align="right">498</td>
 <td><sub>Lille, France</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/mxrch"><img src="https://avatars.githubusercontent.com/u/17338428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxrch"><b>mxrch</b></a><br><sub>&#64;mxrch</sub></td>
-<td align="right"><b>1,984</b></td>
+<td align="right"><b>1,985</b></td>
 <td align="right">101</td>
 <td><sub>France</sub></td>
 </tr>
@@ -1214,12 +1214,12 @@
 | 564 | [S4cha](https://github.com/s4cha) <sub>&#64;s4cha</sub> | **358** | 46 | <sub>Bordeaux, France</sub> |
 | 565 | [Sergei Winitzki](https://github.com/winitzki) <sub>&#64;winitzki</sub> | **357** | 101 | <sub>Neuilly-sur-Seine, France</sub> |
 | 566 | [Sebastien Blanc](https://github.com/sebastienblanc) <sub>&#64;sebastienblanc</sub> | **356** | 416 | <sub>Vallauris</sub> |
-| 567 | [Frank Taillandier](https://github.com/DirtyF) <sub>&#64;DirtyF</sub> | **356** | 106 | <sub>Toulouse, France</sub> |
-| 568 | [Victor Meunier (MrEliptik)](https://github.com/MrEliptik) <sub>&#64;MrEliptik</sub> | **356** | 77 | <sub>France</sub> |
-| 569 | [MscrmTools](https://github.com/MscrmTools) <sub>&#64;MscrmTools</sub> | **356** | 73 | <sub>Nantes, France</sub> |
-| 570 | [Funtowicz Morgan](https://github.com/mfuntowicz) <sub>&#64;mfuntowicz</sub> | **356** | 44 | <sub>Paris, France</sub> |
-| 571 | [Iliyas Jorio](https://github.com/jorio) <sub>&#64;jorio</sub> | **356** | 25 | <sub>France</sub> |
-| 572 | [Mizux Seiha](https://github.com/Mizux) <sub>&#64;Mizux</sub> | **355** | 174 | <sub>Tours, France</sub> |
+| 567 | [Mizux Seiha](https://github.com/Mizux) <sub>&#64;Mizux</sub> | **356** | 174 | <sub>Tours, France</sub> |
+| 568 | [Frank Taillandier](https://github.com/DirtyF) <sub>&#64;DirtyF</sub> | **356** | 106 | <sub>Toulouse, France</sub> |
+| 569 | [Victor Meunier (MrEliptik)](https://github.com/MrEliptik) <sub>&#64;MrEliptik</sub> | **356** | 77 | <sub>France</sub> |
+| 570 | [MscrmTools](https://github.com/MscrmTools) <sub>&#64;MscrmTools</sub> | **356** | 73 | <sub>Nantes, France</sub> |
+| 571 | [Funtowicz Morgan](https://github.com/mfuntowicz) <sub>&#64;mfuntowicz</sub> | **356** | 44 | <sub>Paris, France</sub> |
+| 572 | [Iliyas Jorio](https://github.com/jorio) <sub>&#64;jorio</sub> | **356** | 25 | <sub>France</sub> |
 | 573 | [Abonia Sojasingarayar](https://github.com/Abonia1) <sub>&#64;Abonia1</sub> | **355** | 118 | <sub>Paris,France</sub> |
 | 574 | [Simon](https://github.com/fyhertz) <sub>&#64;fyhertz</sub> | **355** | 13 | <sub>Paris</sub> |
 | 575 | [Eric Torreborre](https://github.com/etorreborre) <sub>&#64;etorreborre</sub> | **354** | 226 | <sub>Alençon, France</sub> |

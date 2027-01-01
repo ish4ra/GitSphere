@@ -1633,18 +1633,18 @@
 | 773 | [Fabio Costa](https://github.com/fabiocosta89) <sub>&#64;fabiocosta89</sub> | **11** | 8 | 2 | 0 | 0 |
 | 774 | [Thierry](https://github.com/Kaweechelchen) <sub>&#64;Kaweechelchen</sub> | **11** | 7 | 3 | 0 | 0 |
 | 775 | [Parsa](https://github.com/parsavares) <sub>&#64;parsavares</sub> | **11** | 7 | 2 | 0 | 0 |
-| 776 | [Ismaël Ech-cherrate](https://github.com/E-Ismail) <sub>&#64;E-Ismail</sub> | **11** | 7 | 2 | 0 | 0 |
-| 777 | [Lara Lima](https://github.com/laradev-lx) <sub>&#64;laradev-lx</sub> | **11** | 7 | 0 | 0 | 0 |
-| 778 | [Camilo Prada Latorre](https://github.com/CPradaL) <sub>&#64;CPradaL</sub> | **11** | 5 | 2 | 0 | 0 |
-| 779 | [Sylvain](https://github.com/syarra) <sub>&#64;syarra</sub> | **11** | 4 | 4 | 0 | 2 |
-| 780 | [Gui](https://github.com/guieCo) <sub>&#64;guieCo</sub> | **11** | 0 | 0 | 0 | 1 |
-| 781 | [Boghos Youseef](https://github.com/BoghosYouseef) <sub>&#64;BoghosYouseef</sub> | **10** | 10 | 0 | 0 | 0 |
-| 782 | [Yewei](https://github.com/Etamin) <sub>&#64;Etamin</sub> | **10** | 9 | 0 | 0 | 0 |
-| 783 | [Jakub Janovič](https://github.com/kubocob) <sub>&#64;kubocob</sub> | **10** | 9 | 0 | 0 | 0 |
-| 784 | [Fred Philippy](https://github.com/fredxlpy) <sub>&#64;fredxlpy</sub> | **10** | 9 | 0 | 0 | 0 |
-| 785 | [Amandine D](https://github.com/aduclos2016) <sub>&#64;aduclos2016</sub> | **10** | 8 | 0 | 0 | 0 |
-| 786 | [Amine Basli](https://github.com/aminebasly) <sub>&#64;aminebasly</sub> | **10** | 8 | 0 | 0 | 1 |
-| 787 | [Diogo S.C. Fernandes](https://github.com/diogoscf) <sub>&#64;diogoscf</sub> | **10** | 7 | 0 | 1 | 1 |
+| 776 | [Lara Lima](https://github.com/laradev-lx) <sub>&#64;laradev-lx</sub> | **11** | 7 | 0 | 0 | 0 |
+| 777 | [Camilo Prada Latorre](https://github.com/CPradaL) <sub>&#64;CPradaL</sub> | **11** | 5 | 2 | 0 | 0 |
+| 778 | [Sylvain](https://github.com/syarra) <sub>&#64;syarra</sub> | **11** | 4 | 4 | 0 | 2 |
+| 779 | [Gui](https://github.com/guieCo) <sub>&#64;guieCo</sub> | **11** | 0 | 0 | 0 | 1 |
+| 780 | [Boghos Youseef](https://github.com/BoghosYouseef) <sub>&#64;BoghosYouseef</sub> | **10** | 10 | 0 | 0 | 0 |
+| 781 | [Yewei](https://github.com/Etamin) <sub>&#64;Etamin</sub> | **10** | 9 | 0 | 0 | 0 |
+| 782 | [Jakub Janovič](https://github.com/kubocob) <sub>&#64;kubocob</sub> | **10** | 9 | 0 | 0 | 0 |
+| 783 | [Fred Philippy](https://github.com/fredxlpy) <sub>&#64;fredxlpy</sub> | **10** | 9 | 0 | 0 | 0 |
+| 784 | [Amandine D](https://github.com/aduclos2016) <sub>&#64;aduclos2016</sub> | **10** | 8 | 0 | 0 | 0 |
+| 785 | [Amine Basli](https://github.com/aminebasly) <sub>&#64;aminebasly</sub> | **10** | 8 | 0 | 0 | 1 |
+| 786 | [Diogo S.C. Fernandes](https://github.com/diogoscf) <sub>&#64;diogoscf</sub> | **10** | 7 | 0 | 1 | 1 |
+| 787 | [Ismaël Ech-cherrate](https://github.com/E-Ismail) <sub>&#64;E-Ismail</sub> | **10** | 7 | 2 | 0 | 0 |
 | 788 | [Leonor Brigas](https://github.com/LeonorBrigas) <sub>&#64;LeonorBrigas</sub> | **10** | 7 | 0 | 0 | 0 |
 | 789 | [Henri HOYEZ](https://github.com/Henri-Hoyez) <sub>&#64;Henri-Hoyez</sub> | **10** | 7 | 0 | 0 | 0 |
 | 790 | [Y.S.](https://github.com/eliz-amst) <sub>&#64;eliz-amst</sub> | **10** | 6 | 2 | 0 | 0 |

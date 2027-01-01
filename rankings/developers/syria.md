@@ -914,7 +914,7 @@
 | 272 | [Mohamad Ghazi Mohamad](https://github.com/MohamadGhMohamad37) <sub>&#64;MohamadGhMohamad37</sub> | **10** | 35 | <sub>Syria/Latakia</sub> |
 | 273 | [Wassem Tenbakji](https://github.com/Wass76) <sub>&#64;Wass76</sub> | **10** | 31 | <sub>Syria/Damascus</sub> |
 | 274 | [Owis AlHammoud](https://github.com/aouees) <sub>&#64;aouees</sub> | **10** | 28 | <sub>syria</sub> |
-| 275 | [HamzaSyrage](https://github.com/HamzaSyrage) <sub>&#64;HamzaSyrage</sub> | **10** | 26 | <sub>Damascus, Syria</sub> |
+| 275 | [HamzaSyrage](https://github.com/HamzaSyrage) <sub>&#64;HamzaSyrage</sub> | **10** | 25 | <sub>Damascus, Syria</sub> |
 | 276 | [Mohammed Alakhras](https://github.com/mohammedalakhras) <sub>&#64;mohammedalakhras</sub> | **10** | 25 | <sub>Hama city , Syria</sub> |
 | 277 | [Abdelaziz Aushar](https://github.com/AbdelazizAushar) <sub>&#64;AbdelazizAushar</sub> | **10** | 24 | <sub>Damascus, Syria</sub> |
 | 278 | [Abdullah Alatrash](https://github.com/oiu85) <sub>&#64;oiu85</sub> | **10** | 24 | <sub>Aleppo Syria</sub> |

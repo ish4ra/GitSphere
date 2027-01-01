@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jonmircha"><img src="https://avatars.githubusercontent.com/u/11139429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonmircha"><b>Jonathan MirCha</b></a><br><sub>&#64;jonmircha</sub></td>
-<td align="right"><b>3,345</b></td>
+<td align="right"><b>3,346</b></td>
 <td align="right">17</td>
 <td><sub>México, CDMX</sub></td>
 </tr>
@@ -924,22 +924,22 @@
 | 282 | [Charles Silva](https://github.com/devCharles) <sub>&#64;devCharles</sub> | **141** | 11 | <sub>México City</sub> |
 | 283 | [Esteban Ponce de Leon](https://github.com/estebanpdl) <sub>&#64;estebanpdl</sub> | **141** | 11 | <sub>MEXICO</sub> |
 | 284 | [Mackaber (Miguel Bravo)](https://github.com/Mackaber) <sub>&#64;Mackaber</sub> | **140** | 175 | <sub>Mexico</sub> |
-| 285 | [Michael Naumov](https://github.com/mnaoumov) <sub>&#64;mnaoumov</sub> | **140** | 158 | <sub>Queretaro, Mexico</sub> |
+| 285 | [Michael Naumov](https://github.com/mnaoumov) <sub>&#64;mnaoumov</sub> | **140** | 160 | <sub>Queretaro, Mexico</sub> |
 | 286 | [Paula Johana](https://github.com/paulasaguz) <sub>&#64;paulasaguz</sub> | **140** | 41 | <sub>Ciudad de Mexico</sub> |
-| 287 | [Joshua Saucedo](https://github.com/joshuansu0897) <sub>&#64;joshuansu0897</sub> | **139** | 91 | <sub>Sonora</sub> |
+| 287 | [CARLOSMARES](https://github.com/CARLOSMARES) <sub>&#64;CARLOSMARES</sub> | **139** | 37 | <sub>Aguascalientes México</sub> |
 | 288 | [Oscar Rios Flores](https://github.com/odrf) <sub>&#64;odrf</sub> | **139** | 3 | <sub>Mexico City</sub> |
-| 289 | [Emmanuel Alejandro Ruiz Garcia](https://github.com/emmaprofemx) <sub>&#64;emmaprofemx</sub> | **138** | 72 | <sub>Tampico , Tamaulipas , Mexico.</sub> |
-| 290 | [CARLOSMARES](https://github.com/CARLOSMARES) <sub>&#64;CARLOSMARES</sub> | **138** | 35 | <sub>Aguascalientes México</sub> |
+| 289 | [Joshua Saucedo](https://github.com/joshuansu0897) <sub>&#64;joshuansu0897</sub> | **138** | 91 | <sub>Sonora</sub> |
+| 290 | [Emmanuel Alejandro Ruiz Garcia](https://github.com/emmaprofemx) <sub>&#64;emmaprofemx</sub> | **138** | 72 | <sub>Tampico , Tamaulipas , Mexico.</sub> |
 | 291 | [Oscar David Jaramillo Zuluaga](https://github.com/odjaramilloz) <sub>&#64;odjaramilloz</sub> | **138** | 15 | <sub>Guadalajara, Mexico</sub> |
 | 292 | [inso](https://github.com/Aldo-Ezequiel-Rodriguez-Mendez) <sub>&#64;Aldo-Ezequiel-Rodriguez-Mendez</sub> | **138** | 12 | <sub>Monterrey</sub> |
 | 293 | [Iddar Olivares](https://github.com/iddar) <sub>&#64;iddar</sub> | **137** | 132 | <sub>Merida, Yucatan, México.</sub> |
 | 294 | [Charly Román](https://github.com/Carlangueitor) <sub>&#64;Carlangueitor</sub> | **137** | 36 | <sub>México</sub> |
-| 295 | [Enki Barra M.](https://github.com/EAbarmel97) <sub>&#64;EAbarmel97</sub> | **136** | 10 | <sub>México CDMX</sub> |
-| 296 | [Juan Pablo Gutierrez](https://github.com/jpgtzg) <sub>&#64;jpgtzg</sub> | **135** | 72 | <sub>Mexico</sub> |
-| 297 | [Ricardo Raúl Basurto Álvarez](https://github.com/Kelebra28) <sub>&#64;Kelebra28</sub> | **134** | 94 | <sub>Mexico City</sub> |
-| 298 | [Diego Ponce](https://github.com/diegowifi) <sub>&#64;diegowifi</sub> | **134** | 82 | <sub>Monterrey, México.</sub> |
-| 299 | [Carlos Moisés](https://github.com/carlitos) <sub>&#64;carlitos</sub> | **134** | 27 | <sub>Leon, Guanajuato. Mexico</sub> |
-| 300 | [Dave Lobos](https://github.com/DaveLobos) <sub>&#64;DaveLobos</sub> | **134** | 1 | <sub>Mexico City</sub> |
+| 295 | [Juan Pablo Gutierrez](https://github.com/jpgtzg) <sub>&#64;jpgtzg</sub> | **136** | 72 | <sub>Mexico</sub> |
+| 296 | [Enki Barra M.](https://github.com/EAbarmel97) <sub>&#64;EAbarmel97</sub> | **135** | 10 | <sub>México CDMX</sub> |
+| 297 | [Dave Lobos](https://github.com/DaveLobos) <sub>&#64;DaveLobos</sub> | **135** | 1 | <sub>Mexico City</sub> |
+| 298 | [Ricardo Raúl Basurto Álvarez](https://github.com/Kelebra28) <sub>&#64;Kelebra28</sub> | **134** | 94 | <sub>Mexico City</sub> |
+| 299 | [Diego Ponce](https://github.com/diegowifi) <sub>&#64;diegowifi</sub> | **134** | 82 | <sub>Monterrey, México.</sub> |
+| 300 | [Carlos Moisés](https://github.com/carlitos) <sub>&#64;carlitos</sub> | **134** | 27 | <sub>Leon, Guanajuato. Mexico</sub> |
 | 301 | [Martin Trejo](https://github.com/chillicoder) <sub>&#64;chillicoder</sub> | **133** | 177 | <sub>Mexico City</sub> |
 | 302 | [Héctor Vega](https://github.com/terranigmark) <sub>&#64;terranigmark</sub> | **133** | 115 | <sub>La Paz, Baja California Sur, Mé…</sub> |
 | 303 | [Irving Vasquez](https://github.com/irvingvasquez) <sub>&#64;irvingvasquez</sub> | **133** | 85 | <sub>Mexico City</sub> |

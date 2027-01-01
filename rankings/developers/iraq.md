@@ -743,7 +743,7 @@
 | 109 | [Sajjad Abdulaziz](https://github.com/Sajadio) <sub>&#64;Sajadio</sub> | **57** | 17 | <sub>Iraq</sub> |
 | 110 | [Alaa Aqeel](https://github.com/alaa-aqeel) <sub>&#64;alaa-aqeel</sub> | **56** | 70 | <sub>Kut, Iraq</sub> |
 | 111 | [Revan Sarbast](https://github.com/Revan99) <sub>&#64;Revan99</sub> | **56** | 65 | <sub>Erbil</sub> |
-| 112 | [Arin Abdulmajeed](https://github.com/ArinFaraj) <sub>&#64;ArinFaraj</sub> | **56** | 45 | <sub>Sulaymaniyah, Iraq</sub> |
+| 112 | [Arin Abdulmajeed](https://github.com/ArinFaraj) <sub>&#64;ArinFaraj</sub> | **56** | 46 | <sub>Sulaymaniyah, Iraq</sub> |
 | 113 | [Bushra Fateh](https://github.com/Bushra-18aug) <sub>&#64;Bushra-18aug</sub> | **56** | 7 | <sub>Kurdistan-Iraq</sub> |
 | 114 | [ＳＡＩＦ](https://github.com/JUSTSAIF) <sub>&#64;JUSTSAIF</sub> | **55** | 40 | <sub>Iraq, Baghdad</sub> |
 | 115 | [Murtadha Riyadh (keko)](https://github.com/kekoDev) <sub>&#64;kekoDev</sub> | **55** | 27 | <sub>iraq</sub> |
@@ -1169,7 +1169,7 @@
 | 519 | [haneen hassan](https://github.com/haneen5) <sub>&#64;haneen5</sub> | **17** | 2 | <sub>iraq-wasit</sub> |
 | 520 | [Ara](https://github.com/Ara-Kawa) <sub>&#64;Ara-Kawa</sub> | **17** | 0 | <sub>Erbil, Iraq</sub> |
 | 521 | [Matin Surchi](https://github.com/matinSurchi) <sub>&#64;matinSurchi</sub> | **17** | 0 | <sub>Erbil Iraq</sub> |
-| 522 | [Hasan](https://github.com/HasanAlqaisi) <sub>&#64;HasanAlqaisi</sub> | **16** | 43 | <sub>Baghdad, Iraq</sub> |
+| 522 | [Hasan](https://github.com/HasanAlqaisi) <sub>&#64;HasanAlqaisi</sub> | **16** | 44 | <sub>Baghdad, Iraq</sub> |
 | 523 | [AKM04](https://github.com/AbdulghaniKM) <sub>&#64;AbdulghaniKM</sub> | **16** | 40 | <sub>Iraq</sub> |
 | 524 | [Ali Waseem](https://github.com/aliwaseem27) <sub>&#64;aliwaseem27</sub> | **16** | 38 | <sub>Iraq, Karbala</sub> |
 | 525 | [Mohammed Nawfal](https://github.com/specOper99) <sub>&#64;specOper99</sub> | **16** | 37 | <sub>Mosul, Iraq</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 69 of 149 in round 2.
+- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 72 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

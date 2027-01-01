@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/nextjs-dashboard"><b>JohnMwendwa/nextjs-dashboard</b></a><br><sub>An admin dashboard built with Next.js and Tailwind css</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
@@ -503,7 +503,7 @@
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">950</td>
-<td>JavaScript</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>24 languages</b> — led by JavaScript (14 repositories)</summary>
+<summary><b>24 languages</b> — led by JavaScript (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 14 | ████████ | 22k | #1 <a href="https://github.com/maxwellito/vivus">maxwellito/vivus</a> |
-| TypeScript | 13 | ███████▍ | 6.9k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
-| No language detected | 11 | ██████▎ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
-| Python | 11 | ██████▎ | 6.1k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
-| Kotlin | 10 | █████▊ | 3.3k | #19 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
-| Rust | 9 | █████▏ | 4.1k | #15 <a href="https://github.com/zavora-ai/adk-rust">zavora-ai/adk-rust</a> |
-| PHP | 5 | ██▉ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
-| C# | 4 | ██▎ | 928 | #68 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
-| Dart | 3 | █▊ | 1.1k | #24 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
-| C++ | 3 | █▊ | 742 | #60 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
-| Shell | 2 | █▏ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
-| HTML | 2 | █▏ | 472 | #65 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
-| CSS | 2 | █▏ | 418 | #83 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
+| JavaScript | 13 | ████████ | 21k | #1 <a href="https://github.com/maxwellito/vivus">maxwellito/vivus</a> |
+| TypeScript | 13 | ████████ | 6.9k | #4 <a href="https://github.com/st3v3nmw/obsidian-spaced-repetition">st3v3nmw/obsidian-spaced-repetition</a> |
+| No language detected | 11 | ██████▊ | 12k | #2 <a href="https://github.com/dan1471/FREE-openai-api-keys">dan1471/FREE-openai-api-keys</a> |
+| Python | 11 | ██████▊ | 6.1k | #10 <a href="https://github.com/ranjian0/building_tools">ranjian0/building&#95;tools</a> |
+| Kotlin | 10 | ██████▏ | 3.3k | #19 <a href="https://github.com/VictorKabata/Notflix">VictorKabata/Notflix</a> |
+| Rust | 9 | █████▌ | 4.1k | #15 <a href="https://github.com/zavora-ai/adk-rust">zavora-ai/adk-rust</a> |
+| PHP | 5 | ███▏ | 3.2k | #7 <a href="https://github.com/JohnTroony/php-webshells">JohnTroony/php-webshells</a> |
+| C# | 4 | ██▌ | 928 | #68 <a href="https://github.com/MeshackMusundi/SignalChat">MeshackMusundi/SignalChat</a> |
+| Dart | 3 | █▉ | 1.1k | #24 <a href="https://github.com/jama5262/jiffy">jama5262/jiffy</a> |
+| C++ | 3 | █▉ | 742 | #60 <a href="https://github.com/fbiego/ESP32_BLE_OTA_Arduino">fbiego/ESP32&#95;BLE&#95;OTA&#95;Arduino</a> |
+| HTML | 3 | █▉ | 730 | #65 <a href="https://github.com/peter-kimanzi/food-ecommerce">peter-kimanzi/food-ecommerce</a> |
+| Shell | 2 | █▎ | 1.9k | #9 <a href="https://github.com/Benexl/yt-x">Benexl/yt-x</a> |
+| CSS | 2 | █▎ | 418 | #83 <a href="https://github.com/Rogendo/Mental-health-Chatbot">Rogendo/Mental-health-Chatbot</a> |
 | Dockerfile | 1 | ▋ | 3.0k | #3 <a href="https://github.com/Dark-Xploit/CypherX">Dark-Xploit/CypherX</a> |
 | Jupyter Notebook | 1 | ▋ | 2.6k | #5 <a href="https://github.com/larymak/Python-project-Scripts">larymak/Python-project-Scripts</a> |
 | Assembly | 1 | ▋ | 1.2k | #11 <a href="https://github.com/alvin-tosh/Malware-Exhibit">alvin-tosh/Malware-Exhibit</a> |

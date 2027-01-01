@@ -1499,12 +1499,12 @@
 | 647 | [Thaís Silveira](https://github.com/thaislsilveira) <sub>&#64;thaislsilveira</sub> | **107** | 106 | 0 | 0 | 0 |
 | 648 | [Deivid Marques - DvD](https://github.com/deividmarques) <sub>&#64;deividmarques</sub> | **106** | 97 | 3 | 0 | 0 |
 | 649 | [João Vitor De Lima](https://github.com/joaolima16) <sub>&#64;joaolima16</sub> | **106** | 91 | 0 | 0 | 0 |
-| 650 | [Elton Minetto](https://github.com/eminetto) <sub>&#64;eminetto</sub> | **103** | 94 | 4 | 1 | 0 |
-| 651 | [LucasCapSilva](https://github.com/LucasCapSilva) <sub>&#64;LucasCapSilva</sub> | **103** | 89 | 0 | 0 | 0 |
-| 652 | [Vinicius Mesel](https://github.com/vmesel) <sub>&#64;vmesel</sub> | **103** | 42 | 32 | 2 | 19 |
-| 653 | [Rodolfo Mori](https://github.com/rodolfomori) <sub>&#64;rodolfomori</sub> | **102** | 71 | 15 | 0 | 0 |
-| 654 | [Ana Carolyne](https://github.com/anadevti) <sub>&#64;anadevti</sub> | **102** | 55 | 23 | 0 | 13 |
-| 655 | [Daniel Jesus](https://github.com/djesusnet) <sub>&#64;djesusnet</sub> | **101** | 93 | 3 | 0 | 0 |
+| 650 | [LucasCapSilva](https://github.com/LucasCapSilva) <sub>&#64;LucasCapSilva</sub> | **103** | 89 | 0 | 0 | 0 |
+| 651 | [Vinicius Mesel](https://github.com/vmesel) <sub>&#64;vmesel</sub> | **103** | 42 | 32 | 2 | 19 |
+| 652 | [Rodolfo Mori](https://github.com/rodolfomori) <sub>&#64;rodolfomori</sub> | **102** | 71 | 15 | 0 | 0 |
+| 653 | [Ana Carolyne](https://github.com/anadevti) <sub>&#64;anadevti</sub> | **102** | 55 | 23 | 0 | 13 |
+| 654 | [Daniel Jesus](https://github.com/djesusnet) <sub>&#64;djesusnet</sub> | **101** | 93 | 3 | 0 | 0 |
+| 655 | [Elton Minetto](https://github.com/eminetto) <sub>&#64;eminetto</sub> | **101** | 92 | 4 | 1 | 0 |
 | 656 | [Ana Neri](https://github.com/ananeridev) <sub>&#64;ananeridev</sub> | **101** | 71 | 11 | 1 | 11 |
 | 657 | [Samuel Macêdo](https://github.com/samuelmacedo83) <sub>&#64;samuelmacedo83</sub> | **100** | 67 | 25 | 0 | 0 |
 | 658 | [Roberto Costa](https://github.com/robertheory) <sub>&#64;robertheory</sub> | **98** | 74 | 21 | 0 | 0 |

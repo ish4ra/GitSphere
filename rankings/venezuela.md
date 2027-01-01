@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/hgouveia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hgouveia/node-downloader-helper"><b>hgouveia/node-downloader-helper</b></a><br><sub>A simple http file downloader for node.js</sub></td>
 <td align="right"><b>260</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td>JavaScript</td>
 </tr>
 <tr>

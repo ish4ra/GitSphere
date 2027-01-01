@@ -752,16 +752,16 @@
 | 118 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **139** | 155 | <sub>Bharatpur 5, Nepal</sub> |
 | 119 | [Bipin Thapa](https://github.com/bipin0x01) <sub>&#64;bipin0x01</sub> | **139** | 130 | <sub>Nepal</sub> |
 | 120 | [Rujal Acharya](https://github.com/RujalAcharya) <sub>&#64;RujalAcharya</sub> | **139** | 54 | <sub>Kathmandu, Nepal</sub> |
-| 121 | [NIranjan Lamichhane](https://github.com/NiranjanNlc) <sub>&#64;NiranjanNlc</sub> | **136** | 120 | <sub>Kathmandu, Nepal</sub> |
+| 121 | [Niranjan Lamichhane](https://github.com/NiranjanNlc) <sub>&#64;NiranjanNlc</sub> | **136** | 120 | <sub>Kathmandu, Nepal</sub> |
 | 122 | [Shankar Acharya](https://github.com/ShankarXD) <sub>&#64;ShankarXD</sub> | **136** | 24 | <sub>Nepal</sub> |
 | 123 | [Roshan Chaudhary](https://github.com/Roshanchau) <sub>&#64;Roshanchau</sub> | **135** | 66 | <sub>Kathmandu/Nepal</sub> |
 | 124 | [kushal](https://github.com/kushalsubedi) <sub>&#64;kushalsubedi</sub> | **134** | 62 | <sub>Pokhara,Nepal</sub> |
 | 125 | [Sagar Tamang](https://github.com/mi5t4n) <sub>&#64;mi5t4n</sub> | **134** | 58 | <sub>Biratnagar, Nepal</sub> |
 | 126 | [Nishan Bajracharya](https://github.com/nishanbajracharya) <sub>&#64;nishanbajracharya</sub> | **133** | 129 | <sub>Kathmandu</sub> |
 | 127 | [Phil Davis](https://github.com/phil-davis) <sub>&#64;phil-davis</sub> | **133** | 122 | <sub>Nepal</sub> |
-| 128 | [Sudarshan Dhakal](https://github.com/realsudarshan) <sub>&#64;realsudarshan</sub> | **133** | 64 | <sub>Kathmandu,Nepal</sub> |
-| 129 | [Shiva Poudel](https://github.com/shivapoudel) <sub>&#64;shivapoudel</sub> | **132** | 13 | <sub>Pokhara, Nepal</sub> |
-| 130 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **131** | 58 | <sub>Gauradaha - jhapa</sub> |
+| 128 | [Sudarshan Dhakal](https://github.com/realsudarshan) <sub>&#64;realsudarshan</sub> | **132** | 65 | <sub>Kathmandu,Nepal</sub> |
+| 129 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **132** | 58 | <sub>Gauradaha - jhapa</sub> |
+| 130 | [Shiva Poudel](https://github.com/shivapoudel) <sub>&#64;shivapoudel</sub> | **132** | 13 | <sub>Pokhara, Nepal</sub> |
 | 131 | [Nishant Sapkota](https://github.com/thenishantsapkota) <sub>&#64;thenishantsapkota</sub> | **130** | 82 | <sub>Nepal</sub> |
 | 132 | [Hemraj Adhikari](https://github.com/Hemraj-Adhikari) <sub>&#64;Hemraj-Adhikari</sub> | **130** | 15 | <sub>Kathmandu,Nepal</sub> |
 | 133 | [Bibek Oli](https://github.com/bibekoli) <sub>&#64;bibekoli</sub> | **129** | 16 | <sub>Jhapa, Nepal</sub> |
@@ -880,8 +880,8 @@
 | 246 | [Sadhana Panthi](https://github.com/Sadhana-Panthi) <sub>&#64;Sadhana-Panthi</sub> | **82** | 51 | <sub>Kathmandu ,Nepal</sub> |
 | 247 | [Sandesh Rimal](https://github.com/sandesh101) <sub>&#64;sandesh101</sub> | **82** | 33 | <sub>Kathmandu,Nepal</sub> |
 | 248 | [Sandip Basnet](https://github.com/mondyfy) <sub>&#64;mondyfy</sub> | **81** | 90 | <sub>Kathmandu,Nepal</sub> |
-| 249 | [Raktim Shrestha](https://github.com/raktim-shrestha) <sub>&#64;raktim-shrestha</sub> | **81** | 84 | <sub>Kathmandu, Nepal</sub> |
-| 250 | [Santosh](https://github.com/exendahal) <sub>&#64;exendahal</sub> | **81** | 83 | <sub>Nepal</sub> |
+| 249 | [Santosh](https://github.com/exendahal) <sub>&#64;exendahal</sub> | **81** | 84 | <sub>Nepal</sub> |
+| 250 | [Raktim Shrestha](https://github.com/raktim-shrestha) <sub>&#64;raktim-shrestha</sub> | **81** | 84 | <sub>Kathmandu, Nepal</sub> |
 
 </details>
 

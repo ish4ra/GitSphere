@@ -774,12 +774,12 @@
 | 140 | [Bilel Khlaifia](https://github.com/khlaifiabilel) <sub>&#64;khlaifiabilel</sub> | **144** | 270 | <sub>Cape Town, South Africa</sub> |
 | 141 | [Mukwevho](https://github.com/GeredaDotNet) <sub>&#64;GeredaDotNet</sub> | **143** | 2 | <sub>Johannesburg</sub> |
 | 142 | [Thabo Moyo](https://github.com/karimbrahim) <sub>&#64;karimbrahim</sub> | **141** | 2 | <sub>Johannesburg, South Africa</sub> |
-| 143 | [Kevin Kotze](https://github.com/KevinKotze) <sub>&#64;KevinKotze</sub> | **139** | 66 | <sub>Cape Town</sub> |
-| 144 | [Minenhle Nkosi](https://github.com/MinenhleNkosi) <sub>&#64;MinenhleNkosi</sub> | **139** | 60 | <sub>Midrand, Gauteng</sub> |
-| 145 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **139** | 28 | <sub>uMhlanga, Durban.</sub> |
-| 146 | [Silindile Comfort Mashele](https://github.com/mashelesc) <sub>&#64;mashelesc</sub> | **139** | 5 | <sub>JHB, South Africa</sub> |
-| 147 | [Jon Calder](https://github.com/jonmcalder) <sub>&#64;jonmcalder</sub> | **138** | 167 | <sub>Cape Town, South Africa</sub> |
-| 148 | [dunxen](https://github.com/dunxen) <sub>&#64;dunxen</sub> | **138** | 142 | <sub>South Africa</sub> |
+| 143 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **140** | 28 | <sub>uMhlanga, Durban.</sub> |
+| 144 | [Kevin Kotze](https://github.com/KevinKotze) <sub>&#64;KevinKotze</sub> | **139** | 66 | <sub>Cape Town</sub> |
+| 145 | [Minenhle Nkosi](https://github.com/MinenhleNkosi) <sub>&#64;MinenhleNkosi</sub> | **139** | 60 | <sub>Midrand, Gauteng</sub> |
+| 146 | [Jon Calder](https://github.com/jonmcalder) <sub>&#64;jonmcalder</sub> | **138** | 167 | <sub>Cape Town, South Africa</sub> |
+| 147 | [dunxen](https://github.com/dunxen) <sub>&#64;dunxen</sub> | **138** | 142 | <sub>South Africa</sub> |
+| 148 | [Silindile Comfort Mashele](https://github.com/mashelesc) <sub>&#64;mashelesc</sub> | **138** | 5 | <sub>JHB, South Africa</sub> |
 | 149 | [Maciej Fijalkowski](https://github.com/fijal) <sub>&#64;fijal</sub> | **137** | 43 | <sub>Cape Town</sub> |
 | 150 | [Greg Kempe](https://github.com/longhotsummer) <sub>&#64;longhotsummer</sub> | **137** | 27 | <sub>Cape Town, South Africa</sub> |
 | 151 | [Mashy](https://github.com/Mashiane) <sub>&#64;Mashiane</sub> | **136** | 625 | <sub>South Africa</sub> |
@@ -791,8 +791,8 @@
 | 157 | [SSIMBWA BASHIR](https://github.com/bashirssimbwa) <sub>&#64;bashirssimbwa</sub> | **134** | 30 | <sub>Johannesburg, South Africa</sub> |
 | 158 | [Mathabathe Tokelo](https://github.com/MathabatheTokelo) <sub>&#64;MathabatheTokelo</sub> | **134** | 13 | <sub>South Africa</sub> |
 | 159 | [Petrus Theron](https://github.com/theronic) <sub>&#64;theronic</sub> | **133** | 167 | <sub>Cape Town, South Africa</sub> |
-| 160 | [Gift](https://github.com/GiftMothusi) <sub>&#64;GiftMothusi</sub> | **133** | 49 | <sub>South Africa</sub> |
-| 161 | [Keith Makan](https://github.com/k3170makan) <sub>&#64;k3170makan</sub> | **132** | 32 | <sub>Cape Town</sub> |
+| 160 | [Keith Makan](https://github.com/k3170makan) <sub>&#64;k3170makan</sub> | **132** | 32 | <sub>Cape Town</sub> |
+| 161 | [Gift](https://github.com/GiftMothusi) <sub>&#64;GiftMothusi</sub> | **131** | 49 | <sub>South Africa</sub> |
 | 162 | [Ben Nortier](https://github.com/bjnortier) <sub>&#64;bjnortier</sub> | **130** | 140 | <sub>Cape Town</sub> |
 | 163 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **130** | 113 | <sub>Pretoria</sub> |
 | 164 | [Lloyd Hughes](https://github.com/system123) <sub>&#64;system123</sub> | **130** | 46 | <sub>Cape Town</sub> |

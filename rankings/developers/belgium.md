@@ -1354,21 +1354,21 @@
 | 704 | [Luk Vermeulen](https://github.com/lvermeulen) <sub>&#64;lvermeulen</sub> | **66** | 102 | <sub>Belgium</sub> |
 | 705 | [Arno van Wyk](https://github.com/arnovandash) <sub>&#64;arnovandash</sub> | **66** | 70 | <sub>Belgium</sub> |
 | 706 | [Maxime Thiebaut](https://github.com/0xThiebaut) <sub>&#64;0xThiebaut</sub> | **66** | 56 | <sub>Belgium</sub> |
-| 707 | [Karim Vaes](https://github.com/kvaes) <sub>&#64;kvaes</sub> | **66** | 46 | <sub>Heist-op-den-Berg, Belgium</sub> |
-| 708 | [Günther Debrauwer](https://github.com/gdebrauwer) <sub>&#64;gdebrauwer</sub> | **66** | 45 | <sub>Roeselare, Belgium</sub> |
-| 709 | [Antoine Passemiers](https://github.com/AntoinePassemiers) <sub>&#64;AntoinePassemiers</sub> | **66** | 37 | <sub>Belgium</sub> |
-| 710 | [Bart Mesuere](https://github.com/bmesuere) <sub>&#64;bmesuere</sub> | **66** | 28 | <sub>Ghent, Belgium</sub> |
-| 711 | [daqhris](https://github.com/daqhris) <sub>&#64;daqhris</sub> | **66** | 23 | <sub>Belgium</sub> |
-| 712 | [Damien Bouvy](https://github.com/bouvyd) <sub>&#64;bouvyd</sub> | **66** | 15 | <sub>Belgium</sub> |
-| 713 | [Cristian Vasquez](https://github.com/cristianvasquez) <sub>&#64;cristianvasquez</sub> | **65** | 142 | <sub>Brussels, Belgium</sub> |
-| 714 | [Ben](https://github.com/benmerckx) <sub>&#64;benmerckx</sub> | **65** | 127 | <sub>Belgium</sub> |
-| 715 | [Mandy Schoep](https://github.com/OhMyMndy) <sub>&#64;OhMyMndy</sub> | **65** | 116 | <sub>Antwerp, Belgium</sub> |
-| 716 | [Renaud Allard](https://github.com/renaudallard) <sub>&#64;renaudallard</sub> | **65** | 91 | <sub>Belgium</sub> |
-| 717 | [Wouter Sioen](https://github.com/WouterSioen) <sub>&#64;WouterSioen</sub> | **65** | 81 | <sub>Ghent, Belgium</sub> |
-| 718 | [bddvlpr](https://github.com/bddvlpr) <sub>&#64;bddvlpr</sub> | **65** | 73 | <sub>Antwerp, Belgium</sub> |
-| 719 | [Mirko Bozzetto](https://github.com/mirkobozzetto) <sub>&#64;mirkobozzetto</sub> | **65** | 72 | <sub>Brussels</sub> |
-| 720 | [Pieter Heyvaert](https://github.com/pheyvaer) <sub>&#64;pheyvaer</sub> | **65** | 59 | <sub>Belgium</sub> |
-| 721 | [Kerem Kiliç](https://github.com/keremimo) <sub>&#64;keremimo</sub> | **65** | 46 | <sub>Leuven, Belgium</sub> |
+| 707 | [Kerem Kiliç](https://github.com/keremimo) <sub>&#64;keremimo</sub> | **66** | 46 | <sub>Leuven, Belgium</sub> |
+| 708 | [Karim Vaes](https://github.com/kvaes) <sub>&#64;kvaes</sub> | **66** | 46 | <sub>Heist-op-den-Berg, Belgium</sub> |
+| 709 | [Günther Debrauwer](https://github.com/gdebrauwer) <sub>&#64;gdebrauwer</sub> | **66** | 45 | <sub>Roeselare, Belgium</sub> |
+| 710 | [Antoine Passemiers](https://github.com/AntoinePassemiers) <sub>&#64;AntoinePassemiers</sub> | **66** | 37 | <sub>Belgium</sub> |
+| 711 | [Bart Mesuere](https://github.com/bmesuere) <sub>&#64;bmesuere</sub> | **66** | 28 | <sub>Ghent, Belgium</sub> |
+| 712 | [daqhris](https://github.com/daqhris) <sub>&#64;daqhris</sub> | **66** | 23 | <sub>Belgium</sub> |
+| 713 | [Damien Bouvy](https://github.com/bouvyd) <sub>&#64;bouvyd</sub> | **66** | 15 | <sub>Belgium</sub> |
+| 714 | [Cristian Vasquez](https://github.com/cristianvasquez) <sub>&#64;cristianvasquez</sub> | **65** | 142 | <sub>Brussels, Belgium</sub> |
+| 715 | [Ben](https://github.com/benmerckx) <sub>&#64;benmerckx</sub> | **65** | 127 | <sub>Belgium</sub> |
+| 716 | [Mandy Schoep](https://github.com/OhMyMndy) <sub>&#64;OhMyMndy</sub> | **65** | 116 | <sub>Antwerp, Belgium</sub> |
+| 717 | [Renaud Allard](https://github.com/renaudallard) <sub>&#64;renaudallard</sub> | **65** | 91 | <sub>Belgium</sub> |
+| 718 | [Wouter Sioen](https://github.com/WouterSioen) <sub>&#64;WouterSioen</sub> | **65** | 81 | <sub>Ghent, Belgium</sub> |
+| 719 | [bddvlpr](https://github.com/bddvlpr) <sub>&#64;bddvlpr</sub> | **65** | 73 | <sub>Antwerp, Belgium</sub> |
+| 720 | [Mirko Bozzetto](https://github.com/mirkobozzetto) <sub>&#64;mirkobozzetto</sub> | **65** | 72 | <sub>Brussels</sub> |
+| 721 | [Pieter Heyvaert](https://github.com/pheyvaer) <sub>&#64;pheyvaer</sub> | **65** | 59 | <sub>Belgium</sub> |
 | 722 | [Charlotte Van Petegem](https://github.com/chvp) <sub>&#64;chvp</sub> | **65** | 26 | <sub>Ghent, Belgium</sub> |
 | 723 | [Maxime Lucas](https://github.com/maximelucas) <sub>&#64;maximelucas</sub> | **65** | 15 | <sub>Brussels, Belgium</sub> |
 | 724 | [Kleuter](https://github.com/kleuter) <sub>&#64;kleuter</sub> | **65** | 7 | <sub>Belgium</sub> |

@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">33</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -835,12 +835,12 @@
 | 201 | [Adrian Smijulj](https://github.com/adrians5j) <sub>&#64;adrians5j</sub> | **50** | 49 | <sub>Rijeka, Croatia</sub> |
 | 202 | [Nikola Tanković](https://github.com/ntankovic) <sub>&#64;ntankovic</sub> | **50** | 30 | <sub>Pula, Croatia</sub> |
 | 203 | [Marko Petrlić](https://github.com/markopoloparadox) <sub>&#64;markopoloparadox</sub> | **50** | 28 | <sub>Croatia</sub> |
-| 204 | [Tomislav Filipcic](https://github.com/tomislav) <sub>&#64;tomislav</sub> | **50** | 12 | <sub>Croatia</sub> |
-| 205 | [Dario Radečić](https://github.com/daradecic) <sub>&#64;daradecic</sub> | **50** | 4 | <sub>Zagreb</sub> |
-| 206 | [Ivica Batinić](https://github.com/isBatak) <sub>&#64;isBatak</sub> | **49** | 93 | <sub>Croatia</sub> |
-| 207 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 31 | <sub>Croatia</sub> |
-| 208 | [Luka Blašković](https://github.com/lblasc) <sub>&#64;lblasc</sub> | **49** | 24 | <sub>Zagreb</sub> |
-| 209 | [Brando Koch](https://github.com/brandokoch) <sub>&#64;brandokoch</sub> | **49** | 15 | <sub>Croatia</sub> |
+| 204 | [Brando Koch](https://github.com/brandokoch) <sub>&#64;brandokoch</sub> | **50** | 15 | <sub>Croatia</sub> |
+| 205 | [Tomislav Filipcic](https://github.com/tomislav) <sub>&#64;tomislav</sub> | **50** | 12 | <sub>Croatia</sub> |
+| 206 | [Dario Radečić](https://github.com/daradecic) <sub>&#64;daradecic</sub> | **50** | 4 | <sub>Zagreb</sub> |
+| 207 | [Ivica Batinić](https://github.com/isBatak) <sub>&#64;isBatak</sub> | **49** | 93 | <sub>Croatia</sub> |
+| 208 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 31 | <sub>Croatia</sub> |
+| 209 | [Luka Blašković](https://github.com/lblasc) <sub>&#64;lblasc</sub> | **49** | 24 | <sub>Zagreb</sub> |
 | 210 | [Luka Brecic](https://github.com/lbrecic) <sub>&#64;lbrecic</sub> | **49** | 12 | <sub>Osijek, Croatia</sub> |
 | 211 | [Matija Stepanic](https://github.com/stepanic) <sub>&#64;stepanic</sub> | **48** | 122 | <sub>Zagreb, Croatia</sub> |
 | 212 | [David Abram](https://github.com/davidabram) <sub>&#64;davidabram</sub> | **48** | 99 | <sub>Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 36 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

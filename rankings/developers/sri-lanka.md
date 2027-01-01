@@ -775,16 +775,16 @@
 | 141 | [Sachintha Madhawa](https://github.com/sachintha00) <sub>&#64;sachintha00</sub> | **143** | 89 | <sub>Matara, Sri Lanka</sub> |
 | 142 | [Dimuth De Zoysa](https://github.com/GH0STH4CKER) <sub>&#64;GH0STH4CKER</sub> | **142** | 145 | <sub>Ambalangoda / Galle</sub> |
 | 143 | [Seniya Gajadeera](https://github.com/SeniyaGaje) <sub>&#64;SeniyaGaje</sub> | **141** | 26 | <sub>Colombo,Sri Lanka</sub> |
-| 144 | [Ishara Lakshan](https://github.com/ish4ra) <sub>&#64;ish4ra</sub> | **138** | 509 | <sub>Kalutara South, Srilanka</sub> |
+| 144 | [Ishara Lakshan](https://github.com/ish4ra) <sub>&#64;ish4ra</sub> | **138** | 510 | <sub>Kalutara South, Srilanka</sub> |
 | 145 | [Sameera Perera](https://github.com/Sameera-Perera) <sub>&#64;Sameera-Perera</sub> | **138** | 46 | <sub>Sri lanka</sub> |
-| 146 | [Lasith Chathuranga](https://github.com/Chathuranga-l) <sub>&#64;Chathuranga-l</sub> | **138** | 2 | <sub>Sri lanka</sub> |
-| 147 | [Ashfaaq Rifath](https://github.com/ashfaaqrifath) <sub>&#64;ashfaaqrifath</sub> | **137** | 59 | <sub>Sri Lanka</sub> |
-| 148 | [Oshan Mendis](https://github.com/Oshan96) <sub>&#64;Oshan96</sub> | **137** | 25 | <sub>Sri Lanka</sub> |
-| 149 | [Rashmika Dhananjaya](https://github.com/Rash200217) <sub>&#64;Rash200217</sub> | **137** | 7 | <sub>Sri Lanka, 130/Horana Road, Wet…</sub> |
+| 146 | [Rashmika Dhananjaya](https://github.com/Rash200217) <sub>&#64;Rash200217</sub> | **138** | 7 | <sub>Sri Lanka, 130/Horana Road, Wet…</sub> |
+| 147 | [Lasith Chathuranga](https://github.com/Chathuranga-l) <sub>&#64;Chathuranga-l</sub> | **138** | 2 | <sub>Sri lanka</sub> |
+| 148 | [Ashfaaq Rifath](https://github.com/ashfaaqrifath) <sub>&#64;ashfaaqrifath</sub> | **137** | 59 | <sub>Sri Lanka</sub> |
+| 149 | [Oshan Mendis](https://github.com/Oshan96) <sub>&#64;Oshan96</sub> | **137** | 25 | <sub>Sri Lanka</sub> |
 | 150 | [Sameera Madushan](https://github.com/sameeramperera) <sub>&#64;sameeramperera</sub> | **137** | 6 | <sub>Sri Lanka</sub> |
-| 151 | [Muhammad Muhsin](https://github.com/m-muhsin) <sub>&#64;m-muhsin</sub> | **135** | 52 | <sub>Colombo, Sri Lanka</sub> |
-| 152 | [Iruka Mihishan](https://github.com/dqwe223) <sub>&#64;dqwe223</sub> | **135** | 22 | <sub>Kottawa</sub> |
-| 153 | [DanuZz](https://github.com/dnuzi) <sub>&#64;dnuzi</sub> | **135** | 17 | <sub>Sri Lanka, Ratnapura</sub> |
+| 151 | [DanuZz](https://github.com/dnuzi) <sub>&#64;dnuzi</sub> | **136** | 17 | <sub>Sri Lanka, Ratnapura</sub> |
+| 152 | [Muhammad Muhsin](https://github.com/m-muhsin) <sub>&#64;m-muhsin</sub> | **135** | 52 | <sub>Colombo, Sri Lanka</sub> |
+| 153 | [Iruka Mihishan](https://github.com/dqwe223) <sub>&#64;dqwe223</sub> | **135** | 22 | <sub>Kottawa</sub> |
 | 154 | [Sasindu umesh](https://github.com/coolsasindu) <sub>&#64;coolsasindu</sub> | **134** | 75 | <sub>Srilanka LK</sub> |
 | 155 | [Chamod Udara](https://github.com/uchamod) <sub>&#64;uchamod</sub> | **133** | 100 | <sub>Colombo,Sri Lanka</sub> |
 | 156 | [Harindu Fonseka](https://github.com/Harindulk) <sub>&#64;Harindulk</sub> | **133** | 99 | <sub>Colombo, Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

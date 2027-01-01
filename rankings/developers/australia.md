@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/nicknochnack"><img src="https://avatars.githubusercontent.com/u/5948934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a><br><sub>&#64;nicknochnack</sub></td>
-<td align="right"><b>13,145</b></td>
+<td align="right"><b>13,146</b></td>
 <td align="right">221</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Endermanch"><img src="https://avatars.githubusercontent.com/u/44542704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Endermanch"><b>Andrew</b></a><br><sub>&#64;Endermanch</sub></td>
-<td align="right"><b>3,470</b></td>
+<td align="right"><b>3,471</b></td>
 <td align="right">19</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/007revad"><img src="https://avatars.githubusercontent.com/u/39733752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/007revad"><b>Dave Russell</b></a><br><sub>&#64;007revad</sub></td>
-<td align="right"><b>1,278</b></td>
+<td align="right"><b>1,279</b></td>
 <td align="right">156</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -991,8 +991,8 @@
 | 349 | [Suman Sharma](https://github.com/iam8uman) <sub>&#64;iam8uman</sub> | **382** | 73 | <sub>Australia</sub> |
 | 350 | [Bart Jellema](https://github.com/bartjellema) <sub>&#64;bartjellema</sub> | **382** | 37 | <sub>Sydney, Australia</sub> |
 | 351 | [Tao Wang](https://github.com/twang2218) <sub>&#64;twang2218</sub> | **381** | 91 | <sub>Sydney, Australia</sub> |
-| 352 | [Eduardo Rosas](https://github.com/LaloCo) <sub>&#64;LaloCo</sub> | **380** | 174 | <sub>Australia</sub> |
-| 353 | [Oleg Lebedev](https://github.com/olebedev) <sub>&#64;olebedev</sub> | **380** | 68 | <sub>Sydney, Australia</sub> |
+| 352 | [Oleg Lebedev](https://github.com/olebedev) <sub>&#64;olebedev</sub> | **381** | 68 | <sub>Sydney, Australia</sub> |
+| 353 | [Eduardo Rosas](https://github.com/LaloCo) <sub>&#64;LaloCo</sub> | **380** | 174 | <sub>Australia</sub> |
 | 354 | [Peter Barker](https://github.com/peterbarker) <sub>&#64;peterbarker</sub> | **379** | 77 | <sub>Canberra, Australia</sub> |
 | 355 | [Paulina Szklarska](https://github.com/pszklarska) <sub>&#64;pszklarska</sub> | **379** | 28 | <sub>Sydney, Australia</sub> |
 | 356 | [dmex](https://github.com/dmex) <sub>&#64;dmex</sub> | **376** | 18 | <sub>Australia</sub> |

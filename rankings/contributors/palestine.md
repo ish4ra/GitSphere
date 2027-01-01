@@ -19,19 +19,19 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/AhmedMElhalaby"><img src="https://avatars.githubusercontent.com/u/28507946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedMElhalaby"><b>Ahmed M. Elhalaby</b></a><br><sub>&#64;AhmedMElhalaby · 6 followers</sub></td>
-<td align="right"><b>10,832</b></td>
-<td align="right">8,513</td>
-<td align="right">2,314</td>
+<td><a href="https://github.com/AhmedMElhalaby"><img src="https://avatars.githubusercontent.com/u/28507946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedMElhalaby"><b>Ahmed M. Elhalaby</b></a><br><sub>&#64;AhmedMElhalaby · 5 followers</sub></td>
+<td align="right"><b>11,392</b></td>
+<td align="right">8,977</td>
+<td align="right">2,408</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -1201,13 +1201,13 @@
 | 357 | [abdalrheem salah](https://github.com/AbdalrheemHasanSalah) <sub>&#64;AbdalrheemHasanSalah</sub> | **112** | 81 | 14 | 4 | 0 |
 | 358 | [Aya Musamih](https://github.com/AyaMusamih) <sub>&#64;AyaMusamih</sub> | **111** | 102 | 2 | 0 | 0 |
 | 359 | [Raghad Murad Bouzia](https://github.com/raghad-murad) <sub>&#64;raghad-murad</sub> | **111** | 98 | 1 | 0 | 0 |
-| 360 | [Othman Shbeir](https://github.com/othman-shbeir) <sub>&#64;othman-shbeir</sub> | **111** | 97 | 13 | 0 | 0 |
-| 361 | [Tareq Ali](https://github.com/TareqAli-CS) <sub>&#64;TareqAli-CS</sub> | **111** | 95 | 6 | 0 | 2 |
-| 362 | [NasirAldeen Ishtaiah](https://github.com/NasirAldeen) <sub>&#64;NasirAldeen</sub> | **111** | 86 | 8 | 0 | 0 |
-| 363 | [Imad Shatali](https://github.com/Amoodaa) <sub>&#64;Amoodaa</sub> | **110** | 79 | 5 | 10 | 11 |
-| 364 | [Afnan Ala-Eddin Abu-Asal](https://github.com/AfnanAbuasal) <sub>&#64;AfnanAbuasal</sub> | **109** | 109 | 0 | 0 | 0 |
-| 365 | [Maymona Khanfar](https://github.com/Maymonakh) <sub>&#64;Maymonakh</sub> | **108** | 82 | 10 | 0 | 0 |
-| 366 | [Mayar Qasrawi](https://github.com/MayarQasrawi) <sub>&#64;MayarQasrawi</sub> | **107** | 94 | 8 | 0 | 0 |
+| 360 | [Tareq Ali](https://github.com/TareqAli-CS) <sub>&#64;TareqAli-CS</sub> | **111** | 95 | 6 | 0 | 2 |
+| 361 | [NasirAldeen Ishtaiah](https://github.com/NasirAldeen) <sub>&#64;NasirAldeen</sub> | **111** | 86 | 8 | 0 | 0 |
+| 362 | [Imad Shatali](https://github.com/Amoodaa) <sub>&#64;Amoodaa</sub> | **110** | 79 | 5 | 10 | 11 |
+| 363 | [Afnan Ala-Eddin Abu-Asal](https://github.com/AfnanAbuasal) <sub>&#64;AfnanAbuasal</sub> | **109** | 109 | 0 | 0 | 0 |
+| 364 | [Maymona Khanfar](https://github.com/Maymonakh) <sub>&#64;Maymonakh</sub> | **108** | 82 | 10 | 0 | 0 |
+| 365 | [Mayar Qasrawi](https://github.com/MayarQasrawi) <sub>&#64;MayarQasrawi</sub> | **107** | 94 | 8 | 0 | 0 |
+| 366 | [Othman Shbeir](https://github.com/othman-shbeir) <sub>&#64;othman-shbeir</sub> | **107** | 93 | 13 | 0 | 0 |
 | 367 | [Khaleel Shaheen](https://github.com/KhaleelSH) <sub>&#64;KhaleelSH</sub> | **107** | 87 | 13 | 1 | 2 |
 | 368 | [Qusay Taradeh](https://github.com/qusay-taradeh) <sub>&#64;qusay-taradeh</sub> | **107** | 72 | 30 | 0 | 0 |
 | 369 | [Eid Jbehe](https://github.com/EidJbehe) <sub>&#64;EidJbehe</sub> | **105** | 95 | 4 | 0 | 0 |
@@ -1868,7 +1868,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ahmed M. Elhalaby](https://github.com/AhmedMElhalaby) <sub>&#64;AhmedMElhalaby</sub> | **2,314** | #1 |
+| 🥇 | [Ahmed M. Elhalaby](https://github.com/AhmedMElhalaby) <sub>&#64;AhmedMElhalaby</sub> | **2,408** | #1 |
 | 🥈 | [Abed Murrar](https://github.com/abedmurrar) <sub>&#64;abedmurrar</sub> | **1,004** | #15 |
 | 🥉 | [Aya almadhon](https://github.com/Ayaalmadhon2004) <sub>&#64;Ayaalmadhon2004</sub> | **904** | #2 |
 | 4 | [Basel Alaa Mohammed Ghunaim](https://github.com/Basel-Ghonaim) <sub>&#64;Basel-Ghonaim</sub> | **592** | #3 |

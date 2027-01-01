@@ -6,9 +6,9 @@
 "terms": {"count":170,"fingerprint":"170:711736f6"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Poland","kind":"users","queue":[{"metric":[3,3],"created":["2022-02-09T12:50:16Z","2026-11-24T01:07:00Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[3,3],"created":["2017-04-28T00:33:31Z","2022-02-09T12:50:15Z"],"cursor":null,"page":1},{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:30Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:00.494Z","stats":{"splits":56,"leaves":53,"pages":499}},
+"active": {"term":"Poland","kind":"users","queue":[{"metric":[3,3],"created":["2022-02-09T12:50:16Z","2026-11-24T01:07:00Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[3,3],"created":["2017-04-28T00:33:31Z","2022-02-09T12:50:15Z"],"cursor":null,"page":1},{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:30Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:07:00.494Z","stats":{"splits":56,"leaves":53,"pages":505}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":555,"pages":499,"accounts":23206},
+"stats": {"requests":561,"pages":505,"accounts":23506},
 "updatedAt": "2026-11-24T01:07:00.494Z"
 }

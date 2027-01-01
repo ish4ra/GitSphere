@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/diegosouzapw"><img src="https://avatars.githubusercontent.com/u/8016841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegosouzapw"><b>Diego Rodrigues de Sa e Souza</b></a><br><sub>&#64;diegosouzapw</sub></td>
-<td align="right"><b>3,359</b></td>
+<td align="right"><b>3,362</b></td>
 <td align="right">70</td>
 <td><sub>São Paulo - Brasil</sub></td>
 </tr>
@@ -1200,7 +1200,7 @@
 | 550 | [Judson Santiago](https://github.com/JudsonSS) <sub>&#64;JudsonSS</sub> | **598** | 11 | <sub>Mossoró-RN (Brasil)</sub> |
 | 551 | [Maira Bello](https://github.com/mairatma) <sub>&#64;mairatma</sub> | **596** | 83 | <sub>Recife, Brazil</sub> |
 | 552 | [Diogo Felix](https://github.com/onlurking) <sub>&#64;onlurking</sub> | **595** | 74 | <sub>São Paulo</sub> |
-| 553 | [Julio Della Flora](https://github.com/jcldf) <sub>&#64;jcldf</sub> | **595** | 38 | <sub>Londrina</sub> |
+| 553 | [Julio Della Flora](https://github.com/jcldf) <sub>&#64;jcldf</sub> | **594** | 38 | <sub>Londrina</sub> |
 | 554 | [Alan Nicolas](https://github.com/oalanicolas) <sub>&#64;oalanicolas</sub> | **589** | 41 | <sub>Brazil</sub> |
 | 555 | [Fabio](https://github.com/fgrehm) <sub>&#64;fgrehm</sub> | **588** | 242 | <sub>Brazil</sub> |
 | 556 | [Tiago A. Silva](https://github.com/tiagotas) <sub>&#64;tiagotas</sub> | **587** | 242 | <sub>Jaú (SP)</sub> |
@@ -1307,9 +1307,9 @@
 | 657 | [Fernanda Caramico](https://github.com/fernandacaramico) <sub>&#64;fernandacaramico</sub> | **507** | 19 | <sub>São Paulo</sub> |
 | 658 | [Cleiton Leonel Creton](https://github.com/cleitonleonel) <sub>&#64;cleitonleonel</sub> | **506** | 226 | <sub>Cariacica-ES</sub> |
 | 659 | [Luiz Felipe Anunciato Nobre](https://github.com/LuizAnunciato) <sub>&#64;LuizAnunciato</sub> | **505** | 9 | <sub>Jacareí, SP</sub> |
-| 660 | [Vinicius Finger](https://github.com/viniciusfinger) <sub>&#64;viniciusfinger</sub> | **503** | 62 | <sub>Porto Alegre, Brazil</sub> |
-| 661 | [Gilberto Alves](https://github.com/gibascript) <sub>&#64;gibascript</sub> | **503** | 57 | <sub>Brazil</sub> |
-| 662 | [Guilherme França](https://github.com/guiireal) <sub>&#64;guiireal</sub> | **502** | 126 | <sub>São Paulo, SP</sub> |
+| 660 | [Guilherme França](https://github.com/guiireal) <sub>&#64;guiireal</sub> | **503** | 126 | <sub>São Paulo, SP</sub> |
+| 661 | [Vinicius Finger](https://github.com/viniciusfinger) <sub>&#64;viniciusfinger</sub> | **503** | 62 | <sub>Porto Alegre, Brazil</sub> |
+| 662 | [Gilberto Alves](https://github.com/gibascript) <sub>&#64;gibascript</sub> | **503** | 57 | <sub>Brazil</sub> |
 | 663 | [Eduardo Matos](https://github.com/eduardojmatos) <sub>&#64;eduardojmatos</sub> | **502** | 73 | <sub>São Paulo/SP, Brazil</sub> |
 | 664 | [Wouerner Brandão](https://github.com/wouerner) <sub>&#64;wouerner</sub> | **501** | 206 | <sub>Brasilia</sub> |
 | 665 | [Eric Dallo](https://github.com/ericdallo) <sub>&#64;ericdallo</sub> | **501** | 158 | <sub>São Paulo, Brazil</sub> |

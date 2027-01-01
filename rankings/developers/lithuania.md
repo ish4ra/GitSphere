@@ -304,37 +304,37 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">15</td>
+<td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/viliusle"><img src="https://avatars.githubusercontent.com/u/3708786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viliusle"><b>Vilius</b></a><br><sub>&#64;viliusle</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">4</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/lugovsky"><img src="https://avatars.githubusercontent.com/u/2788046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lugovsky"><b>Vladimir Lugovsky</b></a><br><sub>&#64;lugovsky</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">42</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/vb100"><img src="https://avatars.githubusercontent.com/u/29836346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vb100"><b>Vytautas Bielinskas</b></a><br><sub>&#64;vb100</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">83</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/maksim-volkmann"><img src="https://avatars.githubusercontent.com/u/15999593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maksim-volkmann"><b>Maksim</b></a><br><sub>&#64;maksim-volkmann</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">55</td>
-<td><sub>Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/TheJustas228"><img src="https://avatars.githubusercontent.com/u/59165658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJustas228"><b>Justas</b></a><br><sub>&#64;TheJustas228</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">15</td>
 <td><sub>Lithuania</sub></td>
 </tr>
 <tr>

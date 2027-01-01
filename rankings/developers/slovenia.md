@@ -1036,7 +1036,7 @@
 | 394 | [Rok Gregorič](https://github.com/rokgregoric) <sub>&#64;rokgregoric</sub> | **20** | 55 | <sub>Ljubljana, Slovenia</sub> |
 | 395 | [Slavko](https://github.com/szitnik) <sub>&#64;szitnik</sub> | **20** | 48 | <sub>Slovenia, Ljubljana</sub> |
 | 396 | [Moustafa Khalil](https://github.com/mostafa901) <sub>&#64;mostafa901</sub> | **20** | 47 | <sub>Ljubljana, Slovenia</sub> |
-| 397 | [Gasper Oblak](https://github.com/bl4ko) <sub>&#64;bl4ko</sub> | **20** | 44 | <sub>Slovenia</sub> |
+| 397 | [Gasper Oblak](https://github.com/bl4ko) <sub>&#64;bl4ko</sub> | **20** | 46 | <sub>Slovenia</sub> |
 | 398 | [Lin Čadež](https://github.com/lin-cadez) <sub>&#64;lin-cadez</sub> | **20** | 29 | <sub>Ljubljana, Slovenia</sub> |
 | 399 | [Taja Kuzman Pungeršek](https://github.com/TajaKuzman) <sub>&#64;TajaKuzman</sub> | **20** | 27 | <sub>Ljubljana, Slovenia</sub> |
 | 400 | [Andrej Pangercic](https://github.com/andrejpan) <sub>&#64;andrejpan</sub> | **20** | 18 | <sub>Krško, Slovenia</sub> |

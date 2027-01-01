@@ -846,7 +846,7 @@
 | 212 | [Talent Muchairi](https://github.com/Talent365) <sub>&#64;Talent365</sub> | **20** | 6 | <sub>Harare, Zimbabwe</sub> |
 | 213 | [B0ng12](https://github.com/B0ng12) <sub>&#64;B0ng12</sub> | **20** | 4 | <sub>Zimbabwe</sub> |
 | 214 | [Duncan Moyo](https://github.com/DuncanMoyo) <sub>&#64;DuncanMoyo</sub> | **19** | 115 | <sub>Zimbabwe</sub> |
-| 215 | [Mgcini Shaun Moyo](https://github.com/mgcinishaun524-source) <sub>&#64;mgcinishaun524-source</sub> | **19** | 37 | <sub>Zimbabwe Bulawayo</sub> |
+| 215 | [Mgcini Shaun Moyo](https://github.com/mgcinishaun524-source) <sub>&#64;mgcinishaun524-source</sub> | **19** | 38 | <sub>Zimbabwe Bulawayo</sub> |
 | 216 | [Kelvin zawala](https://github.com/Zawala) <sub>&#64;Zawala</sub> | **19** | 35 | <sub>Harare, Zimbabwe</sub> |
 | 217 | [Anesu Chimbi](https://github.com/Anesu-Chimbi) <sub>&#64;Anesu-Chimbi</sub> | **19** | 17 | <sub>Zimbabwe</sub> |
 | 218 | [Dilonne Muchingami](https://github.com/dilonne) <sub>&#64;dilonne</sub> | **19** | 13 | <sub>Harare, Zimbabwe</sub> |

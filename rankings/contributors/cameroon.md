@@ -260,15 +260,6 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Kynmmarshall"><img src="https://avatars.githubusercontent.com/u/170787460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kynmmarshall"><b>Kamdeu Yamdjeuson Neil Marshall</b></a><br><sub>&#64;Kynmmarshall · 20 followers</sub></td>
-<td align="right"><b>1,566</b></td>
-<td align="right">1,381</td>
-<td align="right">64</td>
-<td align="right">5</td>
-<td align="right">74</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/chestlyace"><img src="https://avatars.githubusercontent.com/u/155629608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chestlyace"><b>Chestly Ace</b></a><br><sub>&#64;chestlyace · 29 followers</sub></td>
 <td align="right"><b>1,543</b></td>
 <td align="right">1,186</td>
@@ -277,7 +268,7 @@
 <td align="right">113</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Chu29"><img src="https://avatars.githubusercontent.com/u/218784251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chu29"><b>Malik Chu</b></a><br><sub>&#64;Chu29 · 43 followers</sub></td>
 <td align="right"><b>1,506</b></td>
 <td align="right">1,383</td>
@@ -286,13 +277,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/JOELNATHAN544"><img src="https://avatars.githubusercontent.com/u/180976964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOELNATHAN544"><b>Joel Nathan Wanko</b></a><br><sub>&#64;JOELNATHAN544 · 1,414 followers</sub></td>
 <td align="right"><b>1,505</b></td>
 <td align="right">1,241</td>
 <td align="right">132</td>
 <td align="right">46</td>
 <td align="right">78</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/Kynmmarshall"><img src="https://avatars.githubusercontent.com/u/170787460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kynmmarshall"><b>Kamdeu Yamdjeuson Neil Marshall</b></a><br><sub>&#64;Kynmmarshall · 20 followers</sub></td>
+<td align="right"><b>1,479</b></td>
+<td align="right">1,310</td>
+<td align="right">56</td>
+<td align="right">3</td>
+<td align="right">71</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1218,14 +1218,14 @@
 | 374 | [ulrichleblack](https://github.com/54blackghost) <sub>&#64;54blackghost</sub> | **180** | 146 | 1 | 0 | 21 |
 | 375 | [Ro](https://github.com/trey-rosius) <sub>&#64;trey-rosius</sub> | **180** | 138 | 32 | 0 | 0 |
 | 376 | [Ngoue David Roger Yannick](https://github.com/TheBeyonder237) <sub>&#64;TheBeyonder237</sub> | **179** | 171 | 6 | 0 | 0 |
-| 377 | [Gaston Che](https://github.com/gastonche) <sub>&#64;gastonche</sub> | **179** | 169 | 3 | 0 | 1 |
-| 378 | [KONGBI ZION NFOR](https://github.com/Kongbi-Zion) <sub>&#64;Kongbi-Zion</sub> | **178** | 175 | 0 | 0 | 0 |
-| 379 | [NOMO Gabriel](https://github.com/NOMO-Gabriel) <sub>&#64;NOMO-Gabriel</sub> | **177** | 172 | 0 | 0 | 0 |
-| 380 | [Jonathan GuiGui](https://github.com/GuiGui2401) <sub>&#64;GuiGui2401</sub> | **176** | 167 | 3 | 0 | 0 |
-| 381 | [NGIATE KAMNANG INGRID](https://github.com/ngiateingrid43-stack) <sub>&#64;ngiateingrid43-stack</sub> | **176** | 153 | 3 | 0 | 0 |
-| 382 | [Oumarou Sanda Souley](https://github.com/OumarouSandaSouley) <sub>&#64;OumarouSandaSouley</sub> | **176** | 136 | 29 | 0 | 1 |
-| 383 | [Gaetan X Ekoro](https://github.com/Gaetan5) <sub>&#64;Gaetan5</sub> | **175** | 170 | 2 | 0 | 0 |
-| 384 | [Munje Munje Fritz](https://github.com/munjemunjegiovani-crypto) <sub>&#64;munjemunjegiovani-crypto</sub> | **175** | 150 | 0 | 0 | 0 |
+| 377 | [KONGBI ZION NFOR](https://github.com/Kongbi-Zion) <sub>&#64;Kongbi-Zion</sub> | **178** | 175 | 0 | 0 | 0 |
+| 378 | [NOMO Gabriel](https://github.com/NOMO-Gabriel) <sub>&#64;NOMO-Gabriel</sub> | **177** | 172 | 0 | 0 | 0 |
+| 379 | [Jonathan GuiGui](https://github.com/GuiGui2401) <sub>&#64;GuiGui2401</sub> | **176** | 167 | 3 | 0 | 0 |
+| 380 | [NGIATE KAMNANG INGRID](https://github.com/ngiateingrid43-stack) <sub>&#64;ngiateingrid43-stack</sub> | **176** | 153 | 3 | 0 | 0 |
+| 381 | [Oumarou Sanda Souley](https://github.com/OumarouSandaSouley) <sub>&#64;OumarouSandaSouley</sub> | **176** | 136 | 29 | 0 | 1 |
+| 382 | [Gaetan X Ekoro](https://github.com/Gaetan5) <sub>&#64;Gaetan5</sub> | **175** | 170 | 2 | 0 | 0 |
+| 383 | [Munje Munje Fritz](https://github.com/munjemunjegiovani-crypto) <sub>&#64;munjemunjegiovani-crypto</sub> | **175** | 150 | 0 | 0 | 0 |
+| 384 | [Gaston Che](https://github.com/gastonche) <sub>&#64;gastonche</sub> | **174** | 164 | 3 | 0 | 1 |
 | 385 | [Pacome Kengali Fegue](https://github.com/PacomeKFP) <sub>&#64;PacomeKFP</sub> | **174** | 156 | 4 | 1 | 0 |
 | 386 | [KMD](https://github.com/felixxkamdjo) <sub>&#64;felixxkamdjo</sub> | **174** | 153 | 5 | 0 | 0 |
 | 387 | [Luku Geraud](https://github.com/GeraudLuku) <sub>&#64;GeraudLuku</sub> | **173** | 119 | 53 | 0 | 0 |
@@ -1382,8 +1382,8 @@
 | 530 | [Dan LOUBOVE](https://github.com/dloubove) <sub>&#64;dloubove</sub> | **117** | 65 | 25 | 0 | 0 |
 | 531 | [Franck ALPHA](https://github.com/FranckALPHA) <sub>&#64;FranckALPHA</sub> | **116** | 87 | 0 | 0 | 0 |
 | 532 | [TIWA DELAN NDIKA](https://github.com/TIWASTRANGE) <sub>&#64;TIWASTRANGE</sub> | **116** | 84 | 29 | 0 | 0 |
-| 533 | [Tony-Clex](https://github.com/tony-clex) <sub>&#64;tony-clex</sub> | **115** | 59 | 44 | 5 | 0 |
-| 534 | [NGUE UM](https://github.com/Ngue-Um) <sub>&#64;Ngue-Um</sub> | **114** | 110 | 0 | 0 | 0 |
+| 533 | [NGUE UM](https://github.com/Ngue-Um) <sub>&#64;Ngue-Um</sub> | **114** | 110 | 0 | 0 | 0 |
+| 534 | [Tony-Clex](https://github.com/tony-clex) <sub>&#64;tony-clex</sub> | **114** | 58 | 44 | 5 | 0 |
 | 535 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **113** | 108 | 0 | 0 | 0 |
 | 536 | [Bassilekin jean simonet](https://github.com/BassilekinJean) <sub>&#64;BassilekinJean</sub> | **113** | 96 | 5 | 1 | 4 |
 | 537 | [Glenn Tanze](https://github.com/G4EVA-dev) <sub>&#64;G4EVA-dev</sub> | **113** | 95 | 5 | 0 | 0 |

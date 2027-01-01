@@ -80,24 +80,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/COPPSARY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/COPPSARY/skylight"><b>COPPSARY/skylight</b></a><br><sub>The best lightweight Dynamic Island for Windows, macOS and Linux.💙</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">27</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/lim-anggun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lim-anggun/FgSegNet"><b>lim-anggun/FgSegNet</b></a><br><sub>FgSegNet: Foreground Segmentation Network, Foreground Segmentation Using Convolutional Neural Networks for Multiscale F…</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">71</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/moul-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moul-labs/moul-archive"><b>moul-labs/moul-archive</b></a><br><sub>&#91;Rewrite&#93; The minimalist publishing tool for photographers</sub></td>
 <td align="right"><b>249</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/COPPSARY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/COPPSARY/skylight"><b>COPPSARY/skylight</b></a><br><sub>The best lightweight Dynamic Island for Windows, macOS and Linux.💙</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">26</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -745,8 +745,8 @@
 | C++ | 3 | █▏ | 191 | #50 <a href="https://github.com/ggonnella/gfaviz">ggonnella/gfaviz</a> |
 | PHP | 2 | ▊ | 602 | #5 <a href="https://github.com/angkosal/laravel-pos">angkosal/laravel-pos</a> |
 | C | 2 | ▊ | 110 | #58 <a href="https://github.com/len/korg-prologue">len/korg-prologue</a> |
-| Jupyter Notebook | 1 | ▍ | 249 | #9 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
-| Rust | 1 | ▍ | 246 | #11 <a href="https://github.com/COPPSARY/skylight">COPPSARY/skylight</a> |
+| Rust | 1 | ▍ | 254 | #9 <a href="https://github.com/COPPSARY/skylight">COPPSARY/skylight</a> |
+| Jupyter Notebook | 1 | ▍ | 249 | #10 <a href="https://github.com/lim-anggun/FgSegNet">lim-anggun/FgSegNet</a> |
 | C# | 1 | ▍ | 76 | #49 <a href="https://github.com/sophada/IPSW-to-iBoot">sophada/IPSW-to-iBoot</a> |
 | Objective-C | 1 | ▍ | 69 | #56 <a href="https://github.com/rathahin/RHRefreshControl">rathahin/RHRefreshControl</a> |
 | Swift | 1 | ▍ | 51 | #77 <a href="https://github.com/cheat2001/eyebreak">cheat2001/eyebreak</a> |
@@ -760,7 +760,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 42 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 98 of 174 in round 2.
+- **Location discovery:** term 101 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

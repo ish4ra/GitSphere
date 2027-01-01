@@ -5,12 +5,12 @@
 "roundStartedAt": "2026-12-17T06:48:41.051Z",
 "terms": {"count":39,"fingerprint":"39:d98d554f"},
 "termIndex": 6,
-"specIndex": 0,
-"active": {"term":"Man (Isle of)","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-31T21:49:21.759Z","stats":{"pages":3}},
+"specIndex": 1,
+"active": {"term":"Man (Isle of)","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T00:41:59.676Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-23T03:01:31.014Z","completedAt":"2026-12-17T06:48:41.051Z","terms":39,"unresolved":0}
 ],
-"stats": {"requests":120,"pages":120,"accounts":1646},
-"updatedAt": "2026-12-31T21:49:21.759Z"
+"stats": {"requests":126,"pages":126,"accounts":1911},
+"updatedAt": "2027-01-01T00:41:59.676Z"
 }

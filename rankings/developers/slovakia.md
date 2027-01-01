@@ -760,11 +760,11 @@
 | 126 | [Stanislav](https://github.com/sv222) <sub>&#64;sv222</sub> | **65** | 16 | <sub>Bratislava</sub> |
 | 127 | [Ivan Mincik](https://github.com/imincik) <sub>&#64;imincik</sub> | **64** | 110 | <sub>Slovakia</sub> |
 | 128 | [Michal Chovanec](https://github.com/michalnand) <sub>&#64;michalnand</sub> | **63** | 100 | <sub>Slovakia</sub> |
-| 129 | [Peter Kaššák](https://github.com/cache-sk) <sub>&#64;cache-sk</sub> | **63** | 34 | <sub>Slovakia</sub> |
-| 130 | [Filip Papranec](https://github.com/filippofilip95) <sub>&#64;filippofilip95</sub> | **63** | 29 | <sub>Slovakia</sub> |
-| 131 | [Juraj Borza](https://github.com/jborza) <sub>&#64;jborza</sub> | **62** | 197 | <sub>Slovakia</sub> |
-| 132 | [Tomáš Hromník](https://github.com/Elfoslav) <sub>&#64;Elfoslav</sub> | **62** | 93 | <sub>Slovakia</sub> |
-| 133 | [Robert Starsi](https://github.com/klevo) <sub>&#64;klevo</sub> | **62** | 46 | <sub>Slovakia</sub> |
+| 129 | [Robert Starsi](https://github.com/klevo) <sub>&#64;klevo</sub> | **63** | 46 | <sub>Slovakia</sub> |
+| 130 | [Peter Kaššák](https://github.com/cache-sk) <sub>&#64;cache-sk</sub> | **63** | 34 | <sub>Slovakia</sub> |
+| 131 | [Filip Papranec](https://github.com/filippofilip95) <sub>&#64;filippofilip95</sub> | **63** | 29 | <sub>Slovakia</sub> |
+| 132 | [Juraj Borza](https://github.com/jborza) <sub>&#64;jborza</sub> | **62** | 197 | <sub>Slovakia</sub> |
+| 133 | [Tomáš Hromník](https://github.com/Elfoslav) <sub>&#64;Elfoslav</sub> | **62** | 93 | <sub>Slovakia</sub> |
 | 134 | [Zden](https://github.com/zden) <sub>&#64;zden</sub> | **62** | 5 | <sub>Bratislava</sub> |
 | 135 | [inetic](https://github.com/inetic) <sub>&#64;inetic</sub> | **61** | 52 | <sub>Slovakia</sub> |
 | 136 | [AndraxDev](https://github.com/AndraxDev) <sub>&#64;AndraxDev</sub> | **61** | 48 | <sub>Slovakia</sub> |

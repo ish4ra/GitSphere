@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/reblox01"><img src="https://avatars.githubusercontent.com/u/74146687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reblox01"><b>0x8D</b></a><br><sub>&#64;reblox01 · 131 followers</sub></td>
+<td><a href="https://github.com/reblox01"><img src="https://avatars.githubusercontent.com/u/74146687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reblox01"><b>0x8D</b></a><br><sub>&#64;reblox01 · 134 followers</sub></td>
 <td align="right"><b>1,190</b></td>
 <td align="right">1,077</td>
 <td align="right">65</td>
@@ -1106,17 +1106,17 @@
 | 262 | [sakuun&#95;aah](https://github.com/amineaith3) <sub>&#64;amineaith3</sub> | **312** | 241 | 25 | 0 | 26 |
 | 263 | [Mahdi iltireh](https://github.com/MahdiDevSo) <sub>&#64;MahdiDevSo</sub> | **312** | 231 | 45 | 1 | 1 |
 | 264 | [Abdelkader Benajiba](https://github.com/AbdoCooder) <sub>&#64;AbdoCooder</sub> | **309** | 218 | 40 | 10 | 25 |
-| 265 | [fati OR](https://github.com/Fatima-OR) <sub>&#64;Fatima-OR</sub> | **308** | 290 | 0 | 0 | 0 |
-| 266 | [othmane amaadour](https://github.com/othmaneamaa) <sub>&#64;othmaneamaa</sub> | **307** | 295 | 1 | 0 | 0 |
-| 267 | [Khalil Selyan](https://github.com/KhalilSelyan) <sub>&#64;KhalilSelyan</sub> | **307** | 234 | 6 | 0 | 57 |
-| 268 | [bx1mdhz](https://github.com/bx1mdhz) <sub>&#64;bx1mdhz</sub> | **307** | 206 | 0 | 0 | 0 |
-| 269 | [Worcrow](https://github.com/OussamaEl-Asri) <sub>&#64;OussamaEl-Asri</sub> | **306** | 281 | 7 | 0 | 0 |
-| 270 | [Mouad Benali](https://github.com/MouadBNL) <sub>&#64;MouadBNL</sub> | **306** | 256 | 19 | 2 | 15 |
-| 271 | [Saad&#95;AIT&#95;YAHIA](https://github.com/Saad-programmer) <sub>&#64;Saad-programmer</sub> | **306** | 236 | 1 | 0 | 0 |
-| 272 | [Amine](https://github.com/atam84) <sub>&#64;atam84</sub> | **305** | 287 | 9 | 0 | 0 |
-| 273 | [Sora](https://github.com/soramon0) <sub>&#64;soramon0</sub> | **302** | 232 | 44 | 20 | 1 |
-| 274 | [Marouane Souda](https://github.com/marsou001) <sub>&#64;marsou001</sub> | **300** | 293 | 2 | 1 | 1 |
-| 275 | [OTHMANE AOUBID](https://github.com/Othmane-aoubid) <sub>&#64;Othmane-aoubid</sub> | **299** | 268 | 14 | 0 | 0 |
+| 265 | [othmane amaadour](https://github.com/othmaneamaa) <sub>&#64;othmaneamaa</sub> | **307** | 295 | 1 | 0 | 0 |
+| 266 | [Khalil Selyan](https://github.com/KhalilSelyan) <sub>&#64;KhalilSelyan</sub> | **307** | 234 | 6 | 0 | 57 |
+| 267 | [bx1mdhz](https://github.com/bx1mdhz) <sub>&#64;bx1mdhz</sub> | **307** | 206 | 0 | 0 | 0 |
+| 268 | [Worcrow](https://github.com/OussamaEl-Asri) <sub>&#64;OussamaEl-Asri</sub> | **306** | 281 | 7 | 0 | 0 |
+| 269 | [Mouad Benali](https://github.com/MouadBNL) <sub>&#64;MouadBNL</sub> | **306** | 256 | 19 | 2 | 15 |
+| 270 | [Saad&#95;AIT&#95;YAHIA](https://github.com/Saad-programmer) <sub>&#64;Saad-programmer</sub> | **306** | 236 | 1 | 0 | 0 |
+| 271 | [Amine](https://github.com/atam84) <sub>&#64;atam84</sub> | **305** | 287 | 9 | 0 | 0 |
+| 272 | [Sora](https://github.com/soramon0) <sub>&#64;soramon0</sub> | **302** | 232 | 44 | 20 | 1 |
+| 273 | [Marouane Souda](https://github.com/marsou001) <sub>&#64;marsou001</sub> | **300** | 293 | 2 | 1 | 1 |
+| 274 | [OTHMANE AOUBID](https://github.com/Othmane-aoubid) <sub>&#64;Othmane-aoubid</sub> | **299** | 268 | 14 | 0 | 0 |
+| 275 | [fati OR](https://github.com/Fatima-OR) <sub>&#64;Fatima-OR</sub> | **297** | 285 | 0 | 0 | 0 |
 | 276 | [ayoub ahnaou](https://github.com/ayoub-ahnaou) <sub>&#64;ayoub-ahnaou</sub> | **295** | 259 | 31 | 0 | 0 |
 | 277 | [Akram Bouchama](https://github.com/bochamaakram) <sub>&#64;bochamaakram</sub> | **295** | 257 | 6 | 0 | 3 |
 | 278 | [Walid BOUSSOU](https://github.com/canbellius) <sub>&#64;canbellius</sub> | **295** | 240 | 9 | 0 | 3 |
@@ -1847,17 +1847,17 @@
 | 987 | [Brahim Elkaceh](https://github.com/brahimelkaceh) <sub>&#64;brahimelkaceh</sub> | **14** | 3 | 0 | 1 | 9 |
 | 988 | [Mehdi Dinari](https://github.com/MehdiDinari) <sub>&#64;MehdiDinari</sub> | **14** | 1 | 12 | 0 | 0 |
 | 989 | [Youssef Achtatal](https://github.com/regex-33) <sub>&#64;regex-33</sub> | **14** | 0 | 0 | 0 | 0 |
-| 990 | [Abel Losada](https://github.com/abel-losada) <sub>&#64;abel-losada</sub> | **14** | 0 | 0 | 0 | 0 |
-| 991 | [Nabil CHABAB](https://github.com/NabilChabab) <sub>&#64;NabilChabab</sub> | **13** | 12 | 0 | 0 | 0 |
-| 992 | [Ayman Benchamkha](https://github.com/psymanops) <sub>&#64;psymanops</sub> | **13** | 11 | 0 | 0 | 0 |
-| 993 | [Mourad EL MEHAMMEDI](https://github.com/MouradElmehammedi) <sub>&#64;MouradElmehammedi</sub> | **13** | 11 | 0 | 0 | 0 |
-| 994 | [Mohammed El Fraiji](https://github.com/momoel00) <sub>&#64;momoel00</sub> | **13** | 10 | 0 | 0 | 0 |
-| 995 | [Abdellah Abnoune](https://github.com/abdel2000-dply) <sub>&#64;abdel2000-dply</sub> | **13** | 9 | 0 | 0 | 0 |
-| 996 | [Senior WordPress &amp; React developer](https://github.com/younes-dro) <sub>&#64;younes-dro</sub> | **13** | 9 | 3 | 0 | 1 |
-| 997 | [Omar EL HASSANI](https://github.com/omarelhassani12) <sub>&#64;omarelhassani12</sub> | **13** | 9 | 0 | 0 | 0 |
-| 998 | [Rachid Bendaghor](https://github.com/rachidbend) <sub>&#64;rachidbend</sub> | **13** | 9 | 2 | 0 | 0 |
-| 999 | [El Merrouni Marouane](https://github.com/marouaneunix) <sub>&#64;marouaneunix</sub> | **13** | 6 | 3 | 0 | 0 |
-| 1000 | [Yassine Afaila](https://github.com/Yassineafaila) <sub>&#64;Yassineafaila</sub> | **13** | 3 | 6 | 0 | 0 |
+| 990 | [Nabil CHABAB](https://github.com/NabilChabab) <sub>&#64;NabilChabab</sub> | **13** | 12 | 0 | 0 | 0 |
+| 991 | [Ayman Benchamkha](https://github.com/psymanops) <sub>&#64;psymanops</sub> | **13** | 11 | 0 | 0 | 0 |
+| 992 | [Mourad EL MEHAMMEDI](https://github.com/MouradElmehammedi) <sub>&#64;MouradElmehammedi</sub> | **13** | 11 | 0 | 0 | 0 |
+| 993 | [Mohammed El Fraiji](https://github.com/momoel00) <sub>&#64;momoel00</sub> | **13** | 10 | 0 | 0 | 0 |
+| 994 | [Abdellah Abnoune](https://github.com/abdel2000-dply) <sub>&#64;abdel2000-dply</sub> | **13** | 9 | 0 | 0 | 0 |
+| 995 | [Senior WordPress &amp; React developer](https://github.com/younes-dro) <sub>&#64;younes-dro</sub> | **13** | 9 | 3 | 0 | 1 |
+| 996 | [Omar EL HASSANI](https://github.com/omarelhassani12) <sub>&#64;omarelhassani12</sub> | **13** | 9 | 0 | 0 | 0 |
+| 997 | [Rachid Bendaghor](https://github.com/rachidbend) <sub>&#64;rachidbend</sub> | **13** | 9 | 2 | 0 | 0 |
+| 998 | [El Merrouni Marouane](https://github.com/marouaneunix) <sub>&#64;marouaneunix</sub> | **13** | 6 | 3 | 0 | 0 |
+| 999 | [Yassine Afaila](https://github.com/Yassineafaila) <sub>&#64;Yassineafaila</sub> | **13** | 3 | 6 | 0 | 0 |
+| 1000 | [Youssef Apiwi](https://github.com/YuSuFApiwi) <sub>&#64;YuSuFApiwi</sub> | **13** | 1 | 0 | 0 | 0 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,394 of 2,414 discovered developers (1,020 awaiting measurement).
+- **Measured:** 1,394 of 2,415 discovered developers (1,021 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.
