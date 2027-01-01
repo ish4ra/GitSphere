@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/tr4cex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tr4cex/TikTok-Encryption"><b>tr4cex/TikTok-Encryption</b></a><br><sub>Free &amp; open-source TikTok encryption algorithms - Includes x-argus, x-ladon, x-gorgon, x-khronos, x-ss-req-ticket, x-tt…</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>

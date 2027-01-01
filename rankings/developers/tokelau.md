@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;752 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;752 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;31&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TK.json">JSON</a>
 
 </div>
 
@@ -80,24 +80,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/p4c1f1cu5"><img src="https://avatars.githubusercontent.com/u/123193558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4c1f1cu5"><b>p4c1f1cu5</b></a><br><sub>&#64;p4c1f1cu5</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Nukunonu, Tokelau</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Mou-tk"><img src="https://avatars.githubusercontent.com/u/220655561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mou-tk"><b>Mou</b></a><br><sub>&#64;Mou-tk</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Tokelau</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/k400r"><img src="https://avatars.githubusercontent.com/u/8430757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k400r"><b>K400r</b></a><br><sub>&#64;k400r</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Tokelau-Tk</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/p4c1f1cu5"><img src="https://avatars.githubusercontent.com/u/123193558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/p4c1f1cu5"><b>p4c1f1cu5</b></a><br><sub>&#64;p4c1f1cu5</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td><sub>Nukunonu, Tokelau</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

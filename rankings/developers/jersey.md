@@ -150,10 +150,10 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/timkrins"><img src="https://avatars.githubusercontent.com/u/531798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timkrins"><b>Tim Krins</b></a><br><sub>&#64;timkrins</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">118</td>
-<td><sub>Jersey, Channel Islands</sub></td>
+<td><a href="https://github.com/r-moore"><img src="https://avatars.githubusercontent.com/u/366280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-moore"><b>Richard Moore</b></a><br><sub>&#64;r-moore</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">3</td>
+<td><sub>Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -164,10 +164,10 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/r-moore"><img src="https://avatars.githubusercontent.com/u/366280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-moore"><b>Richard Moore</b></a><br><sub>&#64;r-moore</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">3</td>
-<td><sub>Jersey</sub></td>
+<td><a href="https://github.com/timkrins"><img src="https://avatars.githubusercontent.com/u/531798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timkrins"><b>Tim Krins</b></a><br><sub>&#64;timkrins</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">118</td>
+<td><sub>Jersey, Channel Islands</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

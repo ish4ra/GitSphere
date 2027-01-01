@@ -66,17 +66,17 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/bchat-android"><b>Beldex-Coin/bchat-android</b></a><br><sub>Decentralized and confidential peer-to-peer messaging app for Android, built on the Beldex network with privacy and use…</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">13</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/belnet-app"><b>Beldex-Coin/belnet-app</b></a><br><sub>A decentralized VPN built on the Beldex blockchain which provides a secure and anonymous way for users to browse the in…</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">5</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/bchat-android"><b>Beldex-Coin/bchat-android</b></a><br><sub>Decentralized and confidential peer-to-peer messaging app for Android, built on the Beldex network with privacy and use…</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">13</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/Beldex-Coin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Beldex-Coin/bchat-ios"><b>Beldex-Coin/bchat-ios</b></a><br><sub>A decentralized confidential messaging app that runs on Beldex network - For IOS</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | JavaScript | 6 | ██▍ | 30 | #15 <a href="https://github.com/ocornu/webmonkey">ocornu/webmonkey</a> |
 | PHP | 6 | ██▍ | 20 | #14 <a href="https://github.com/messor-network/messor-opencart">messor-network/messor-opencart</a> |
 | C++ | 5 | ██ | 918 | #1 <a href="https://github.com/BitMEX/api-connectors">BitMEX/api-connectors</a> |
-| Dart | 4 | █▋ | 58 | #7 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
+| Dart | 4 | █▋ | 58 | #8 <a href="https://github.com/Beldex-Coin/belnet-app">Beldex-Coin/belnet-app</a> |
 | C | 4 | █▋ | 38 | #9 <a href="https://github.com/proxysh/Safejumper-for-Android">proxysh/Safejumper-for-Android</a> |
 | Rust | 4 | █▋ | 18 | #21 <a href="https://github.com/myriadsocial/myriad-node">myriadsocial/myriad-node</a> |
 | Solidity | 4 | █▋ | 5 | #67 <a href="https://github.com/Red-Pill-Dev/traincraft">Red-Pill-Dev/traincraft</a> |
@@ -749,7 +749,7 @@
 | Go | 2 | ▊ | 5 | #46 <a href="https://github.com/GDCC-COIN/gdcc-chain">GDCC-COIN/gdcc-chain</a> |
 | Ruby | 2 | ▊ | 5 | #39 <a href="https://github.com/ndexvictoria/Qexpeatio">ndexvictoria/Qexpeatio</a> |
 | CSS | 2 | ▊ | 3 | #65 <a href="https://github.com/ndexnetwork/ndxportal">ndexnetwork/ndxportal</a> |
-| Kotlin | 1 | ▍ | 30 | #8 <a href="https://github.com/Beldex-Coin/bchat-android">Beldex-Coin/bchat-android</a> |
+| Kotlin | 1 | ▍ | 31 | #7 <a href="https://github.com/Beldex-Coin/bchat-android">Beldex-Coin/bchat-android</a> |
 | Dockerfile | 1 | ▍ | 5 | #33 <a href="https://github.com/Beldex-Coin/beldex-docs">Beldex-Coin/beldex-docs</a> |
 | Java | 1 | ▍ | 3 | #54 <a href="https://github.com/ndexnetwork/ndex">ndexnetwork/ndex</a> |
 | Makefile | 1 | ▍ | 2 | #66 <a href="https://github.com/opensequencer/raft-tests">opensequencer/raft-tests</a> |

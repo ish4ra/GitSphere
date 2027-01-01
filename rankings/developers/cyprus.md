@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/asimcanyagiz"><img src="https://avatars.githubusercontent.com/u/89473605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimcanyagiz"><b>Asım Can Yağız</b></a><br><sub>&#64;asimcanyagiz</sub></td>
-<td align="right"><b>253</b></td>
-<td align="right">26</td>
-<td><sub>Famagusta, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/mdevaev"><img src="https://avatars.githubusercontent.com/u/416259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdevaev"><b>Maxim Devaev</b></a><br><sub>&#64;mdevaev</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">55</td>
 <td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/asimcanyagiz"><img src="https://avatars.githubusercontent.com/u/89473605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asimcanyagiz"><b>Asım Can Yağız</b></a><br><sub>&#64;asimcanyagiz</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">26</td>
+<td><sub>Famagusta, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -768,9 +768,9 @@
 | 134 | [ClevCode Ltd](https://github.com/clevcode) <sub>&#64;clevcode</sub> | **64** | 20 | <sub>Limassol, Cyprus</sub> |
 | 135 | [Waqas Ahmed](https://github.com/wakqasahmed) <sub>&#64;wakqasahmed</sub> | **63** | 280 | <sub>Cyprus</sub> |
 | 136 | [Aleksey Lovchikov](https://github.com/alekseylovchikov) <sub>&#64;alekseylovchikov</sub> | **63** | 152 | <sub>Cyprus</sub> |
-| 137 | [Artem Vorobev](https://github.com/artall64) <sub>&#64;artall64</sub> | **63** | 65 | <sub>Cyprus, Limassol</sub> |
-| 138 | [Rafael Papallas](https://github.com/rpapallas) <sub>&#64;rpapallas</sub> | **63** | 37 | <sub>Pafos, Cyprus</sub> |
-| 139 | [Anton Sukhachev](https://github.com/mrsuh) <sub>&#64;mrsuh</sub> | **62** | 77 | <sub>Cyprus</sub> |
+| 137 | [Rafael Papallas](https://github.com/rpapallas) <sub>&#64;rpapallas</sub> | **63** | 37 | <sub>Pafos, Cyprus</sub> |
+| 138 | [Anton Sukhachev](https://github.com/mrsuh) <sub>&#64;mrsuh</sub> | **62** | 77 | <sub>Cyprus</sub> |
+| 139 | [Artem Vorobev](https://github.com/artall64) <sub>&#64;artall64</sub> | **62** | 65 | <sub>Cyprus, Limassol</sub> |
 | 140 | [alepop](https://github.com/alepop) <sub>&#64;alepop</sub> | **62** | 61 | <sub>Cyprus</sub> |
 | 141 | [Ivan Agarkov](https://github.com/annmuor) <sub>&#64;annmuor</sub> | **62** | 44 | <sub>Nicosia, Cyprus</sub> |
 | 142 | [Timur Nurlygayanov](https://github.com/TimurNurlygayanov) <sub>&#64;TimurNurlygayanov</sub> | **61** | 77 | <sub>Cyprus</sub> |
@@ -1671,7 +1671,7 @@
 | Paphos | 50 | █▉ | #16 <a href="https://github.com/fedosejev">&#64;fedosejev</a> |
 | Larnaca | 22 | ▊ | #8 <a href="https://github.com/bravit">&#64;bravit</a> |
 | Terra | 11 | ▍ | #22 <a href="https://github.com/shahules786">&#64;shahules786</a> |
-| Famagusta | 11 | ▍ | #24 <a href="https://github.com/asimcanyagiz">&#64;asimcanyagiz</a> |
+| Famagusta | 11 | ▍ | #25 <a href="https://github.com/asimcanyagiz">&#64;asimcanyagiz</a> |
 | North Cyprus | 7 | ▎ | #284 <a href="https://github.com/Pamphilemkp">&#64;Pamphilemkp</a> |
 | Northern Cyprus | 5 | ▏ | #5 <a href="https://github.com/lyushher">&#64;lyushher</a> |
 | Pafos | 5 | ▏ | #23 <a href="https://github.com/atercattus">&#64;atercattus</a> |

@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/guhhhhaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guhhhhaa/wula-scifi"><b>guhhhhaa/wula-scifi</b></a><br><sub>chinese NLP corpus of chinese science fiction, chinese science fiction corpus: Archive of the Ark Plan of Ula Science F…</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>

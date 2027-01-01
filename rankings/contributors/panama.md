@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12 · 32 followers</sub></td>
+<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12 · 33 followers</sub></td>
 <td align="right"><b>1,474</b></td>
 <td align="right">1,447</td>
 <td align="right">11</td>
@@ -1069,8 +1069,8 @@
 | 233 | [Gabriel Martínez](https://github.com/Gab1nh0) <sub>&#64;Gab1nh0</sub> | **78** | 68 | 2 | 0 | 0 |
 | 234 | [Winston Franco](https://github.com/wfranco09) <sub>&#64;wfranco09</sub> | **78** | 63 | 0 | 0 | 0 |
 | 235 | [Jose Fuentes](https://github.com/joseafg94) <sub>&#64;joseafg94</sub> | **77** | 69 | 0 | 0 | 0 |
-| 236 | [Edgar Rosario](https://github.com/berserk50) <sub>&#64;berserk50</sub> | **73** | 67 | 5 | 0 | 0 |
-| 237 | [Juan Iturbe](https://github.com/ituPhi) <sub>&#64;ituPhi</sub> | **72** | 68 | 1 | 0 | 1 |
+| 236 | [Juan Iturbe](https://github.com/ituPhi) <sub>&#64;ituPhi</sub> | **73** | 69 | 1 | 0 | 1 |
+| 237 | [Edgar Rosario](https://github.com/berserk50) <sub>&#64;berserk50</sub> | **73** | 67 | 5 | 0 | 0 |
 | 238 | [Fabricio Moreno](https://github.com/azbadger-dev) <sub>&#64;azbadger-dev</sub> | **71** | 65 | 0 | 0 | 0 |
 | 239 | [Juan Antonio Zamora Arosemena](https://github.com/juanzeta33) <sub>&#64;juanzeta33</sub> | **70** | 62 | 2 | 1 | 0 |
 | 240 | [Viviana Nieto](https://github.com/nanabexa) <sub>&#64;nanabexa</sub> | **70** | 59 | 0 | 0 | 6 |

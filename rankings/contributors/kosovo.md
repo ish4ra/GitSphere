@@ -1223,15 +1223,15 @@
 | 379 | [Agon Gashi](https://github.com/agonmagic) <sub>&#64;agonmagic</sub> | **18** | 18 | 0 | 0 | 0 |
 | 380 | [Ilija Stojanović](https://github.com/Sailybro72) <sub>&#64;Sailybro72</sub> | **18** | 17 | 0 | 0 | 0 |
 | 381 | [Fortan Pireva](https://github.com/FortanPireva) <sub>&#64;FortanPireva</sub> | **18** | 15 | 0 | 0 | 0 |
-| 382 | [Mal Klinaku](https://github.com/lamziii) <sub>&#64;lamziii</sub> | **18** | 15 | 0 | 0 | 0 |
-| 383 | [BLND](https://github.com/blendsylqevci) <sub>&#64;blendsylqevci</sub> | **18** | 15 | 0 | 0 | 0 |
-| 384 | [Altin Sadiku](https://github.com/altinsadiku33) <sub>&#64;altinsadiku33</sub> | **18** | 12 | 0 | 0 | 0 |
-| 385 | [Yakup Yildirim](https://github.com/yakup-yildirim) <sub>&#64;yakup-yildirim</sub> | **18** | 12 | 0 | 0 | 0 |
-| 386 | [Elton Makolli](https://github.com/eltonmakolli) <sub>&#64;eltonmakolli</sub> | **18** | 8 | 0 | 0 | 5 |
-| 387 | [Leondrit](https://github.com/leondrits0) <sub>&#64;leondrits0</sub> | **17** | 16 | 0 | 0 | 0 |
-| 388 | [Dimal Maloku](https://github.com/DimalMaloku1) <sub>&#64;DimalMaloku1</sub> | **17** | 15 | 0 | 0 | 0 |
-| 389 | [Labinot Brahimi](https://github.com/labinot-b) <sub>&#64;labinot-b</sub> | **17** | 15 | 0 | 0 | 0 |
-| 390 | [Fatlum Gjinofci](https://github.com/FatlumGjinofci) <sub>&#64;FatlumGjinofci</sub> | **17** | 14 | 0 | 0 | 0 |
+| 382 | [Fatlum Gjinofci](https://github.com/FatlumGjinofci) <sub>&#64;FatlumGjinofci</sub> | **18** | 15 | 0 | 0 | 0 |
+| 383 | [Mal Klinaku](https://github.com/lamziii) <sub>&#64;lamziii</sub> | **18** | 15 | 0 | 0 | 0 |
+| 384 | [BLND](https://github.com/blendsylqevci) <sub>&#64;blendsylqevci</sub> | **18** | 15 | 0 | 0 | 0 |
+| 385 | [Altin Sadiku](https://github.com/altinsadiku33) <sub>&#64;altinsadiku33</sub> | **18** | 12 | 0 | 0 | 0 |
+| 386 | [Yakup Yildirim](https://github.com/yakup-yildirim) <sub>&#64;yakup-yildirim</sub> | **18** | 12 | 0 | 0 | 0 |
+| 387 | [Elton Makolli](https://github.com/eltonmakolli) <sub>&#64;eltonmakolli</sub> | **18** | 8 | 0 | 0 | 5 |
+| 388 | [Leondrit](https://github.com/leondrits0) <sub>&#64;leondrits0</sub> | **17** | 16 | 0 | 0 | 0 |
+| 389 | [Dimal Maloku](https://github.com/DimalMaloku1) <sub>&#64;DimalMaloku1</sub> | **17** | 15 | 0 | 0 | 0 |
+| 390 | [Labinot Brahimi](https://github.com/labinot-b) <sub>&#64;labinot-b</sub> | **17** | 15 | 0 | 0 | 0 |
 | 391 | [Atlantik Jashari](https://github.com/atlantikjashari) <sub>&#64;atlantikjashari</sub> | **17** | 13 | 0 | 0 | 0 |
 | 392 | [Anila Ibrahimi](https://github.com/anilaib27-png) <sub>&#64;anilaib27-png</sub> | **17** | 13 | 0 | 0 | 0 |
 | 393 | [Eliron Kryeziu](https://github.com/elironkryeziu) <sub>&#64;elironkryeziu</sub> | **17** | 10 | 6 | 0 | 0 |

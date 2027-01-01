@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/enghassan8"><img src="https://avatars.githubusercontent.com/u/190366845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enghassan8"><b>Eng Hassan Abdi Yusuf</b></a><br><sub>&#64;enghassan8</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">54</td>
 <td><sub>mogadisho</sub></td>
 </tr>
@@ -1037,7 +1037,7 @@
 | 395 | [Abdikhaaliq Mohamed Aden](https://github.com/Abdiwali-Eid) <sub>&#64;Abdiwali-Eid</sub> | **5** | 88 | <sub>mogadishu</sub> |
 | 396 | [Masud Ahmed](https://github.com/masuud-ahmed) <sub>&#64;masuud-ahmed</sub> | **5** | 66 | <sub>Somalia</sub> |
 | 397 | [Mohamed Isaac Abdullah](https://github.com/Mohamedisaac) <sub>&#64;Mohamedisaac</sub> | **5** | 47 | <sub>Somalia</sub> |
-| 398 | [Aisha Mohamed Elmi](https://github.com/Aisha-mohaa) <sub>&#64;Aisha-mohaa</sub> | **5** | 43 | <sub>somalia</sub> |
+| 398 | [Aisha Mohamed Elmi](https://github.com/Aisha-mohaa) <sub>&#64;Aisha-mohaa</sub> | **5** | 44 | <sub>somalia</sub> |
 | 399 | [Juweria Elmi](https://github.com/Juweria86) <sub>&#64;Juweria86</sub> | **5** | 41 | <sub>somalia</sub> |
 | 400 | [manaat hassan](https://github.com/Manaathassan692) <sub>&#64;Manaathassan692</sub> | **5** | 41 | <sub>Mugadishu -Somalia</sub> |
 | 401 | [Luqman Salad](https://github.com/luqman-salad) <sub>&#64;luqman-salad</sub> | **5** | 36 | <sub>Mogadishu-Somalia</sub> |
@@ -1456,10 +1456,10 @@
 | 798 | [Ali-Salad](https://github.com/Ali-Salad) <sub>&#64;Ali-Salad</sub> | **1** | 26 | <sub>mogadishu-somalia</sub> |
 | 799 | [Kadar Seid](https://github.com/kaseid) <sub>&#64;kaseid</sub> | **1** | 26 | <sub>Somalia</sub> |
 | 800 | [mohamed liibaan mohamed ali](https://github.com/liipaan) <sub>&#64;liipaan</sub> | **1** | 26 | <sub>somalia</sub> |
-| 801 | [zupeirupdi](https://github.com/zupeirupdi) <sub>&#64;zupeirupdi</sub> | **1** | 25 | <sub>Mogadishu</sub> |
-| 802 | [Abdullahi Abdiaziz Hussein](https://github.com/Abdullahi2153) <sub>&#64;Abdullahi2153</sub> | **1** | 24 | <sub>Garowe, Somalia</sub> |
-| 803 | [Hamza-Mohamed](https://github.com/Hamza-Idiris) <sub>&#64;Hamza-Idiris</sub> | **1** | 24 | <sub>Mogadishu, Somalia</sub> |
-| 804 | [KHADAR&#95;STACK sm](https://github.com/khadar-easy-solutions) <sub>&#64;khadar-easy-solutions</sub> | **1** | 23 | <sub>Mogadishu Somalia</sub> |
+| 801 | [KHADAR&#95;STACK sm](https://github.com/khadar-easy-solutions) <sub>&#64;khadar-easy-solutions</sub> | **1** | 25 | <sub>Mogadishu Somalia</sub> |
+| 802 | [zupeirupdi](https://github.com/zupeirupdi) <sub>&#64;zupeirupdi</sub> | **1** | 25 | <sub>Mogadishu</sub> |
+| 803 | [Abdullahi Abdiaziz Hussein](https://github.com/Abdullahi2153) <sub>&#64;Abdullahi2153</sub> | **1** | 24 | <sub>Garowe, Somalia</sub> |
+| 804 | [Hamza-Mohamed](https://github.com/Hamza-Idiris) <sub>&#64;Hamza-Idiris</sub> | **1** | 24 | <sub>Mogadishu, Somalia</sub> |
 | 805 | [Rosan Lent](https://github.com/rosanlent) <sub>&#64;rosanlent</sub> | **1** | 23 | <sub>Mogadishu</sub> |
 | 806 | [Eng Abdiwali](https://github.com/Abdiweli-Gaayac) <sub>&#64;Abdiweli-Gaayac</sub> | **1** | 22 | <sub>Mogadishu</sub> |
 | 807 | [Asma Arizona](https://github.com/asmaarizona-gith) <sub>&#64;asmaarizona-gith</sub> | **1** | 22 | <sub>Las-Anod Somalia</sub> |

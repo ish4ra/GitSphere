@@ -521,31 +521,31 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/swe-sanad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swe-sanad/LibreOffice-MCP"><b>swe-sanad/LibreOffice-MCP</b></a><br><sub>Zero-dependency LibreOffice MCP server (226+ tools for Calc, Writer, Impress, Draw, PDF inspection/rendering &amp; RTL form…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/TypingSpeedTest"><b>Nojaid-Ad/TypingSpeedTest</b></a><br><sub>This website developed by Nojaid-Ad</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/almapro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almapro/AlMA.PRO.SPY"><b>almapro/AlMA.PRO.SPY</b></a><br><sub>AlMA.PRO.SPY - An open-source Botnet.</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ibrahimelaradi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimelaradi/react-template"><b>ibrahimelaradi/react-template</b></a><br><sub>Template for developing react app with structure inspired by Ignite CLI&#39;s react native boilerplate</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/swe-sanad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swe-sanad/LibreOffice-MCP"><b>swe-sanad/LibreOffice-MCP</b></a><br><sub>LibreOffice .oxt extension + MCPB and a +210 tool MCP server that lets agents drive LibreOffice.</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 19 | ████████ | 645 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
+| Python | 19 | ████████ | 646 | #3 <a href="https://github.com/absholi7ly/POC-CVE-2025-24813">absholi7ly/POC-CVE-2025-24813</a> |
 | No language detected | 14 | █████▉ | 288 | #14 <a href="https://github.com/absholi7ly/Bypass-authentication-GitHub-Enterprise-Server">absholi7ly/Bypass-authentication-GitHub…</a> |
 | Kotlin | 8 | ███▍ | 539 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | JavaScript | 8 | ███▍ | 171 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |

@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/brendmung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendmung/AbodeLLM"><b>brendmung/AbodeLLM</b></a><br><sub>AbodeLLM is an offline AI assistant built for Android devices, powered by various compact language models. It runs enti…</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/flixtechs-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flixtechs-labs/laravel-authorizer"><b>flixtechs-labs/laravel-authorizer</b></a><br><sub>Generate robust laravel athorization without writing a single line of code.</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">4</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/brendmung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brendmung/AbodeLLM"><b>brendmung/AbodeLLM</b></a><br><sub>AbodeLLM is an offline AI assistant built for Android devices, powered by various compact language models. It runs enti…</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">41</td>

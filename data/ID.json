@@ -5,7 +5,7 @@
 "country": {"code":"ID","name":"Indonesia","slug":"indonesia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":958,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":958,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":183,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOJXFz5Q","name":"GhostTrack","nameWithOwner":"HunxByts/GhostTrack","url":"https://github.com/HunxByts/GhostTrack","description":"Useful tool to track location or mobile number","stars":21279,"forks":2917,"primaryLanguage":"Python","license":null,"createdAt":"2023-04-15T07:20:47Z","pushedAt":"2024-01-11T15:36:46Z","archived":true,"owner":{"login":"HunxByts","name":"K1LLU","type":"User","url":"https://github.com/HunxByts","location":"Kaltimantan, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"R_kgDORGyANg","name":"OpenWA","nameWithOwner":"rmyndharis/OpenWA","url":"https://github.com/rmyndharis/OpenWA","description":"Free, Open Source, Self-Hosted WhatsApp API Gateway","stars":18167,"forks":4224,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-02-02T12:14:45Z","pushedAt":"2026-12-30T15:49:52Z","archived":false,"owner":{"login":"rmyndharis","name":"Yudhi Armyndharis","type":"User","url":"https://github.com/rmyndharis","location":"Batam, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOLRI4aw","name":"shadcn_flutter","nameWithOwner":"sunarya-thito/shadcn_flutter","url":"https://github.com/sunarya-thito/shadcn_flutter","description":"A cohesive shadcn/ui ecosystem for Flutter","stars":961,"forks":130,"primaryLanguage":"Dart","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2024-02-12T05:24:42Z","pushedAt":"2026-12-25T12:29:45Z","archived":false,"owner":{"login":"sunarya-thito","name":"Thito Yalasatria Sunarya","type":"User","url":"https://github.com/sunarya-thito","location":"Bandung, Jawa Barat, Indonesia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-30"},
   {"rank":100,"id":"R_kgDOHIF8vw","name":"jaksel-language","nameWithOwner":"RioChndr/jaksel-language","url":"https://github.com/RioChndr/jaksel-language","description":"Jaksel Script, Programming language very modern and Indonesian style","stars":958,"forks":96,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2022-04-05T18:13:13Z","pushedAt":"2024-08-05T11:27:18Z","archived":true,"owner":{"login":"RioChndr","name":"Rio Chandra","type":"User","url":"https://github.com/RioChndr","location":"Indonesia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "d1c484623577b2d0",
-"updatedAt": "2026-12-31T12:11:29.062Z",
+"contentHash": "0a01507008c311a0",
+"updatedAt": "2027-01-01T11:37:51.304Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-31T12:11:29.062Z"
+"generatedAt": "2027-01-01T11:37:51.304Z"
 }

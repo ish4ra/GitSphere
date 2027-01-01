@@ -780,15 +780,15 @@
 | 146 | [Cesar](https://github.com/cesarju) <sub>&#64;cesarju</sub> | **24** | 26 | <sub>La Paz - Bolivia</sub> |
 | 147 | [irvin](https://github.com/irvin373) <sub>&#64;irvin373</sub> | **24** | 26 | <sub>Cochabamba, Bolivia</sub> |
 | 148 | [Daniel Torres Sandi](https://github.com/DanielTorres1) <sub>&#64;DanielTorres1</sub> | **24** | 21 | <sub>Bolivia</sub> |
-| 149 | [Alex Salvatierra](https://github.com/axelfoxII) <sub>&#64;axelfoxII</sub> | **23** | 84 | <sub>Bolivia</sub> |
-| 150 | [ChibaMai](https://github.com/ChibaMai) <sub>&#64;ChibaMai</sub> | **23** | 43 | <sub>Bolivia</sub> |
-| 151 | [Gino Baptista](https://github.com/ginimessersmith) <sub>&#64;ginimessersmith</sub> | **23** | 41 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 152 | [Rodrigo Fernandez Testa](https://github.com/Coding-Rod) <sub>&#64;Coding-Rod</sub> | **23** | 39 | <sub>La Paz, Bolivia</sub> |
-| 153 | [Milton Alcides Chino Mamani](https://github.com/MiltonChino) <sub>&#64;MiltonChino</sub> | **23** | 35 | <sub>La Paz, Bolivia</sub> |
-| 154 | [Hugo Acosta](https://github.com/nex23) <sub>&#64;nex23</sub> | **23** | 32 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 155 | [Pablo Noya](https://github.com/pablonoya) <sub>&#64;pablonoya</sub> | **23** | 23 | <sub>Sucre, Bolivia</sub> |
-| 156 | [Bianca Romero Guzman](https://github.com/BiancaRomeroG) <sub>&#64;BiancaRomeroG</sub> | **23** | 20 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 157 | [Alex Pizarro](https://github.com/alexpizarroj) <sub>&#64;alexpizarroj</sub> | **23** | 16 | <sub>Santa Cruz, Bolivia</sub> |
+| 149 | [Alex Pizarro](https://github.com/alexpizarroj) <sub>&#64;alexpizarroj</sub> | **24** | 16 | <sub>Santa Cruz, Bolivia</sub> |
+| 150 | [Alex Salvatierra](https://github.com/axelfoxII) <sub>&#64;axelfoxII</sub> | **23** | 84 | <sub>Bolivia</sub> |
+| 151 | [ChibaMai](https://github.com/ChibaMai) <sub>&#64;ChibaMai</sub> | **23** | 43 | <sub>Bolivia</sub> |
+| 152 | [Gino Baptista](https://github.com/ginimessersmith) <sub>&#64;ginimessersmith</sub> | **23** | 41 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
+| 153 | [Rodrigo Fernandez Testa](https://github.com/Coding-Rod) <sub>&#64;Coding-Rod</sub> | **23** | 39 | <sub>La Paz, Bolivia</sub> |
+| 154 | [Milton Alcides Chino Mamani](https://github.com/MiltonChino) <sub>&#64;MiltonChino</sub> | **23** | 35 | <sub>La Paz, Bolivia</sub> |
+| 155 | [Hugo Acosta](https://github.com/nex23) <sub>&#64;nex23</sub> | **23** | 32 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
+| 156 | [Pablo Noya](https://github.com/pablonoya) <sub>&#64;pablonoya</sub> | **23** | 23 | <sub>Sucre, Bolivia</sub> |
+| 157 | [Bianca Romero Guzman](https://github.com/BiancaRomeroG) <sub>&#64;BiancaRomeroG</sub> | **23** | 20 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 158 | [Mateo Andres Soto Gareca](https://github.com/Mats2208) <sub>&#64;Mats2208</sub> | **23** | 14 | <sub>Santa Cruz, Bolivia</sub> |
 | 159 | [Rodrigo Soliz](https://github.com/Rodrifer) <sub>&#64;Rodrifer</sub> | **23** | 7 | <sub>Cochabamba, Bolivia</sub> |
 | 160 | [Andy Macias](https://github.com/xandyx2014) <sub>&#64;xandyx2014</sub> | **22** | 211 | <sub>Santa cruz Bolivia</sub> |
@@ -899,7 +899,7 @@
 | 257 | [Paolo Castro](https://github.com/paolo) <sub>&#64;paolo</sub> | **16** | 13 | <sub>Cochabamba, Bolivia</sub> |
 | 258 | [Nicole Numberg](https://github.com/nicolenumbergg) <sub>&#64;nicolenumbergg</sub> | **16** | 4 | <sub>Santa Cruz, Bolivia</sub> |
 | 259 | [Thomas Simon](https://github.com/t0m-a) <sub>&#64;t0m-a</sub> | **16** | 3 | <sub>La Paz Bolivia</sub> |
-| 260 | [Ricardo Rojas Cruz](https://github.com/kiritodeveloper) <sub>&#64;kiritodeveloper</sub> | **15** | 581 | <sub>Bolivia</sub> |
+| 260 | [Ricardo Rojas Cruz](https://github.com/kiritodeveloper) <sub>&#64;kiritodeveloper</sub> | **15** | 582 | <sub>Bolivia</sub> |
 | 261 | [Cristian Fernando Villca Gutierrez](https://github.com/crisdux) <sub>&#64;crisdux</sub> | **15** | 118 | <sub>La Paz-Bolivia</sub> |
 | 262 | [patty](https://github.com/mamanipatricia) <sub>&#64;mamanipatricia</sub> | **15** | 117 | <sub>Bolivia</sub> |
 | 263 | [Arturo Aliaga](https://github.com/Aliaga23) <sub>&#64;Aliaga23</sub> | **15** | 77 | <sub>Santa Cruz, Bolivia</sub> |

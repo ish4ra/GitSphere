@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/ronnywang"><img src="https://avatars.githubusercontent.com/u/527063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnywang"><b>Ronny Wang</b></a><br><sub>&#64;ronnywang · 465 followers</sub></td>
+<td align="right"><b>6,161</b></td>
+<td align="right">6,146</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/iamcxa"><img src="https://avatars.githubusercontent.com/u/1522808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamcxa"><b>Kent Chen</b></a><br><sub>&#64;iamcxa · 64 followers</sub></td>
 <td align="right"><b>6,124</b></td>
 <td align="right">4,422</td>
@@ -376,7 +385,7 @@
 <td align="right">183</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/damody"><img src="https://avatars.githubusercontent.com/u/6639075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damody"><b>damody</b></a><br><sub>&#64;damody · 24 followers</sub></td>
 <td align="right"><b>6,099</b></td>
 <td align="right">6,074</td>
@@ -385,22 +394,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/lmxxf"><img src="https://avatars.githubusercontent.com/u/743174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lmxxf"><b>Kien Ngam^2</b></a><br><sub>&#64;lmxxf · 50 followers</sub></td>
 <td align="right"><b>6,044</b></td>
 <td align="right">5,987</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/ronnywang"><img src="https://avatars.githubusercontent.com/u/527063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnywang"><b>Ronny Wang</b></a><br><sub>&#64;ronnywang · 465 followers</sub></td>
-<td align="right"><b>5,976</b></td>
-<td align="right">5,961</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -956,8 +956,8 @@
 | 120 | [XLion](https://github.com/xlionjuan) <sub>&#64;xlionjuan</sub> | **2,799** | 2,173 | 214 | 8 | 372 |
 | 121 | [尤理衡 (Li-Heng Yu)](https://github.com/seadog007) <sub>&#64;seadog007</sub> | **2,752** | 2,730 | 10 | 0 | 3 |
 | 122 | [SamHacker](https://github.com/510208) <sub>&#64;510208</sub> | **2,749** | 2,689 | 41 | 2 | 4 |
-| 123 | [ChrisTorng](https://github.com/ChrisTorng) <sub>&#64;ChrisTorng</sub> | **2,701** | 2,137 | 505 | 0 | 7 |
-| 124 | [Daniel Kao](https://github.com/plateaukao) <sub>&#64;plateaukao</sub> | **2,695** | 2,597 | 32 | 1 | 7 |
+| 123 | [Daniel Kao](https://github.com/plateaukao) <sub>&#64;plateaukao</sub> | **2,722** | 2,623 | 32 | 1 | 7 |
+| 124 | [ChrisTorng](https://github.com/ChrisTorng) <sub>&#64;ChrisTorng</sub> | **2,701** | 2,137 | 505 | 0 | 7 |
 | 125 | [Jonathan Knowles](https://github.com/jonathanknowles) <sub>&#64;jonathanknowles</sub> | **2,623** | 2,161 | 341 | 0 | 102 |
 | 126 | [Oberon Lai](https://github.com/oberonlai) <sub>&#64;oberonlai</sub> | **2,607** | 1,438 | 663 | 0 | 448 |
 | 127 | [Eric Lam](https://github.com/voidful) <sub>&#64;voidful</sub> | **2,592** | 2,333 | 203 | 0 | 12 |
@@ -1221,7 +1221,7 @@
 | 377 | [leng leng](https://github.com/lltx) <sub>&#64;lltx</sub> | **662** | 579 | 63 | 0 | 5 |
 | 378 | [ShannonHung](https://github.com/ShannonHung) <sub>&#64;ShannonHung</sub> | **661** | 521 | 99 | 0 | 35 |
 | 379 | [Zero Huang](https://github.com/johnroyer) <sub>&#64;johnroyer</sub> | **655** | 614 | 6 | 0 | 20 |
-| 380 | [T.U. Lin](https://github.com/Xanonymous-GitHub) <sub>&#64;Xanonymous-GitHub</sub> | **654** | 566 | 37 | 25 | 5 |
+| 380 | [T.U. Lin](https://github.com/Xanonymous-GitHub) <sub>&#64;Xanonymous-GitHub</sub> | **653** | 575 | 34 | 20 | 5 |
 | 381 | [Chun-Kai Wang](https://github.com/chunkai1312) <sub>&#64;chunkai1312</sub> | **649** | 644 | 0 | 0 | 0 |
 | 382 | [Michael Chen (Mics)](https://github.com/mics8128) <sub>&#64;mics8128</sub> | **639** | 573 | 28 | 0 | 16 |
 | 383 | [Andy Lee](https://github.com/a110605) <sub>&#64;a110605</sub> | **639** | 213 | 207 | 198 | 19 |
@@ -1414,18 +1414,18 @@
 | 562 | [dm4](https://github.com/dm4) <sub>&#64;dm4</sub> | **298** | 181 | 6 | 106 | 1 |
 | 563 | [Koios](https://github.com/Koios1143) <sub>&#64;Koios1143</sub> | **297** | 278 | 0 | 0 | 1 |
 | 564 | [Howard Cheng](https://github.com/HowardWhile) <sub>&#64;HowardWhile</sub> | **297** | 271 | 1 | 0 | 0 |
-| 565 | [David Chiu](https://github.com/ywchiu) <sub>&#64;ywchiu</sub> | **294** | 276 | 3 | 0 | 0 |
-| 566 | [洧杰 廖](https://github.com/gonsakon) <sub>&#64;gonsakon</sub> | **294** | 273 | 5 | 0 | 0 |
-| 567 | [Han Lin](https://github.com/hotdogee) <sub>&#64;hotdogee</sub> | **292** | 271 | 16 | 0 | 0 |
-| 568 | [Leo Lin](https://github.com/leolin310148) <sub>&#64;leolin310148</sub> | **291** | 271 | 1 | 4 | 4 |
-| 569 | [Joe](https://github.com/joe94113) <sub>&#64;joe94113</sub> | **291** | 267 | 15 | 0 | 0 |
-| 570 | [Jason Hsieh](https://github.com/JiaWeiXie) <sub>&#64;JiaWeiXie</sub> | **290** | 253 | 27 | 0 | 0 |
-| 571 | [Payton Chou](https://github.com/payton-chou-ms) <sub>&#64;payton-chou-ms</sub> | **289** | 230 | 6 | 5 | 33 |
-| 572 | [xiao xigua](https://github.com/xiaoxigua-1) <sub>&#64;xiaoxigua-1</sub> | **288** | 281 | 0 | 0 | 1 |
-| 573 | [idben](https://github.com/idben) <sub>&#64;idben</sub> | **288** | 271 | 1 | 0 | 3 |
-| 574 | [Conrad Yang](https://github.com/cpyang) <sub>&#64;cpyang</sub> | **287** | 241 | 3 | 0 | 0 |
-| 575 | [零式的天空](https://github.com/DsTansice) <sub>&#64;DsTansice</sub> | **287** | 189 | 2 | 0 | 3 |
-| 576 | [戴均民](https://github.com/taichunmin) <sub>&#64;taichunmin</sub> | **286** | 166 | 60 | 1 | 51 |
+| 565 | [戴均民](https://github.com/taichunmin) <sub>&#64;taichunmin</sub> | **297** | 177 | 63 | 1 | 48 |
+| 566 | [David Chiu](https://github.com/ywchiu) <sub>&#64;ywchiu</sub> | **294** | 276 | 3 | 0 | 0 |
+| 567 | [洧杰 廖](https://github.com/gonsakon) <sub>&#64;gonsakon</sub> | **294** | 273 | 5 | 0 | 0 |
+| 568 | [Han Lin](https://github.com/hotdogee) <sub>&#64;hotdogee</sub> | **292** | 271 | 16 | 0 | 0 |
+| 569 | [Leo Lin](https://github.com/leolin310148) <sub>&#64;leolin310148</sub> | **291** | 271 | 1 | 4 | 4 |
+| 570 | [Joe](https://github.com/joe94113) <sub>&#64;joe94113</sub> | **291** | 267 | 15 | 0 | 0 |
+| 571 | [Jason Hsieh](https://github.com/JiaWeiXie) <sub>&#64;JiaWeiXie</sub> | **290** | 253 | 27 | 0 | 0 |
+| 572 | [Payton Chou](https://github.com/payton-chou-ms) <sub>&#64;payton-chou-ms</sub> | **289** | 230 | 6 | 5 | 33 |
+| 573 | [xiao xigua](https://github.com/xiaoxigua-1) <sub>&#64;xiaoxigua-1</sub> | **288** | 281 | 0 | 0 | 1 |
+| 574 | [idben](https://github.com/idben) <sub>&#64;idben</sub> | **288** | 271 | 1 | 0 | 3 |
+| 575 | [Conrad Yang](https://github.com/cpyang) <sub>&#64;cpyang</sub> | **287** | 241 | 3 | 0 | 0 |
+| 576 | [零式的天空](https://github.com/DsTansice) <sub>&#64;DsTansice</sub> | **287** | 189 | 2 | 0 | 3 |
 | 577 | [Justin Lin](https://github.com/justinlin099) <sub>&#64;justinlin099</sub> | **284** | 248 | 5 | 0 | 0 |
 | 578 | [wiasliaw](https://github.com/wiasliaw) <sub>&#64;wiasliaw</sub> | **284** | 208 | 58 | 1 | 2 |
 | 579 | [Kyle Lin](https://github.com/ChAoSUnItY) <sub>&#64;ChAoSUnItY</sub> | **283** | 227 | 25 | 16 | 8 |
@@ -1583,23 +1583,23 @@
 | 731 | [Chiang Shang-Hsuan](https://github.com/AndyChiangSH) <sub>&#64;AndyChiangSH</sub> | **152** | 143 | 0 | 0 | 0 |
 | 732 | [Elliot Chen](https://github.com/keoy7am) <sub>&#64;keoy7am</sub> | **150** | 117 | 4 | 0 | 0 |
 | 733 | [Yueh-Hua Tu](https://github.com/yuehhua) <sub>&#64;yuehhua</sub> | **148** | 141 | 0 | 0 | 0 |
-| 734 | [Chang, Wan-Mei](https://github.com/onemay-ui) <sub>&#64;onemay-ui</sub> | **148** | 89 | 0 | 0 | 0 |
-| 735 | [KID](https://github.com/KID421) <sub>&#64;KID421</sub> | **148** | 84 | 59 | 0 | 0 |
-| 736 | [Tim Lin](https://github.com/tingminitime) <sub>&#64;tingminitime</sub> | **147** | 137 | 1 | 0 | 0 |
-| 737 | [Dada878](https://github.com/dada878) <sub>&#64;dada878</sub> | **147** | 78 | 44 | 0 | 13 |
-| 738 | [Jun Hu](https://github.com/culdo) <sub>&#64;culdo</sub> | **146** | 146 | 0 | 0 | 0 |
-| 739 | [Hsu Chih-Ting](https://github.com/hsuchihting) <sub>&#64;hsuchihting</sub> | **146** | 131 | 6 | 0 | 0 |
-| 740 | [Yu-Hao Chang](https://github.com/vava24680) <sub>&#64;vava24680</sub> | **145** | 144 | 0 | 0 | 0 |
-| 741 | [Shueny](https://github.com/shueny) <sub>&#64;shueny</sub> | **145** | 90 | 44 | 0 | 0 |
-| 742 | [Blake](https://github.com/BlakeLin-LSY) <sub>&#64;BlakeLin-LSY</sub> | **144** | 88 | 0 | 0 | 0 |
-| 743 | [ChinYikMing](https://github.com/ChinYikMing) <sub>&#64;ChinYikMing</sub> | **144** | 83 | 33 | 19 | 8 |
-| 744 | [WJ Programmer](https://github.com/wjprogramer) <sub>&#64;wjprogramer</sub> | **143** | 136 | 0 | 0 | 0 |
-| 745 | [Bright Kittiteeranurak](https://github.com/underdogdude) <sub>&#64;underdogdude</sub> | **142** | 139 | 0 | 0 | 0 |
-| 746 | [Alfred](https://github.com/ChiHaoLu) <sub>&#64;ChiHaoLu</sub> | **142** | 133 | 1 | 0 | 0 |
-| 747 | [Wang-Yang, Li](https://github.com/LFsWang) <sub>&#64;LFsWang</sub> | **141** | 91 | 21 | 4 | 15 |
-| 748 | [Wei](https://github.com/aliceric27) <sub>&#64;aliceric27</sub> | **141** | 90 | 12 | 1 | 0 |
-| 749 | [kerkerj](https://github.com/kerkerj) <sub>&#64;kerkerj</sub> | **140** | 136 | 1 | 0 | 0 |
-| 750 | [Changwu](https://github.com/changwu-tw) <sub>&#64;changwu-tw</sub> | **140** | 61 | 17 | 62 | 0 |
+| 734 | [雨蒼](https://github.com/billy3321) <sub>&#64;billy3321</sub> | **148** | 138 | 8 | 0 | 0 |
+| 735 | [Chang, Wan-Mei](https://github.com/onemay-ui) <sub>&#64;onemay-ui</sub> | **148** | 89 | 0 | 0 | 0 |
+| 736 | [KID](https://github.com/KID421) <sub>&#64;KID421</sub> | **148** | 84 | 59 | 0 | 0 |
+| 737 | [Tim Lin](https://github.com/tingminitime) <sub>&#64;tingminitime</sub> | **147** | 137 | 1 | 0 | 0 |
+| 738 | [Dada878](https://github.com/dada878) <sub>&#64;dada878</sub> | **147** | 78 | 44 | 0 | 13 |
+| 739 | [Jun Hu](https://github.com/culdo) <sub>&#64;culdo</sub> | **146** | 146 | 0 | 0 | 0 |
+| 740 | [Hsu Chih-Ting](https://github.com/hsuchihting) <sub>&#64;hsuchihting</sub> | **146** | 131 | 6 | 0 | 0 |
+| 741 | [Yu-Hao Chang](https://github.com/vava24680) <sub>&#64;vava24680</sub> | **145** | 144 | 0 | 0 | 0 |
+| 742 | [Shueny](https://github.com/shueny) <sub>&#64;shueny</sub> | **145** | 90 | 44 | 0 | 0 |
+| 743 | [Blake](https://github.com/BlakeLin-LSY) <sub>&#64;BlakeLin-LSY</sub> | **144** | 88 | 0 | 0 | 0 |
+| 744 | [ChinYikMing](https://github.com/ChinYikMing) <sub>&#64;ChinYikMing</sub> | **144** | 83 | 33 | 19 | 8 |
+| 745 | [WJ Programmer](https://github.com/wjprogramer) <sub>&#64;wjprogramer</sub> | **143** | 136 | 0 | 0 | 0 |
+| 746 | [Bright Kittiteeranurak](https://github.com/underdogdude) <sub>&#64;underdogdude</sub> | **142** | 139 | 0 | 0 | 0 |
+| 747 | [Alfred](https://github.com/ChiHaoLu) <sub>&#64;ChiHaoLu</sub> | **142** | 133 | 1 | 0 | 0 |
+| 748 | [Wang-Yang, Li](https://github.com/LFsWang) <sub>&#64;LFsWang</sub> | **141** | 91 | 21 | 4 | 15 |
+| 749 | [Wei](https://github.com/aliceric27) <sub>&#64;aliceric27</sub> | **141** | 90 | 12 | 1 | 0 |
+| 750 | [kerkerj](https://github.com/kerkerj) <sub>&#64;kerkerj</sub> | **140** | 136 | 1 | 0 | 0 |
 
 </details>
 
@@ -1608,12 +1608,12 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Aaron Liao](https://github.com/myliao2007) <sub>&#64;myliao2007</sub> | **138** | 112 | 11 | 0 | 0 |
-| 752 | [Yirga Belay, PhD](https://github.com/Yirga-16) <sub>&#64;Yirga-16</sub> | **137** | 136 | 0 | 0 | 0 |
-| 753 | [Sheng-Hao Ma](https://github.com/aaaddress1) <sub>&#64;aaaddress1</sub> | **137** | 129 | 0 | 1 | 0 |
-| 754 | [Max-C](https://github.com/p513817) <sub>&#64;p513817</sub> | **137** | 114 | 14 | 0 | 0 |
-| 755 | [Clayton Faria](https://github.com/claytonfaria) <sub>&#64;claytonfaria</sub> | **137** | 51 | 57 | 0 | 16 |
-| 756 | [雨蒼](https://github.com/billy3321) <sub>&#64;billy3321</sub> | **136** | 130 | 4 | 0 | 0 |
+| 751 | [Changwu](https://github.com/changwu-tw) <sub>&#64;changwu-tw</sub> | **140** | 61 | 17 | 62 | 0 |
+| 752 | [Aaron Liao](https://github.com/myliao2007) <sub>&#64;myliao2007</sub> | **138** | 112 | 11 | 0 | 0 |
+| 753 | [Yirga Belay, PhD](https://github.com/Yirga-16) <sub>&#64;Yirga-16</sub> | **137** | 136 | 0 | 0 | 0 |
+| 754 | [Sheng-Hao Ma](https://github.com/aaaddress1) <sub>&#64;aaaddress1</sub> | **137** | 129 | 0 | 1 | 0 |
+| 755 | [Max-C](https://github.com/p513817) <sub>&#64;p513817</sub> | **137** | 114 | 14 | 0 | 0 |
+| 756 | [Clayton Faria](https://github.com/claytonfaria) <sub>&#64;claytonfaria</sub> | **137** | 51 | 57 | 0 | 16 |
 | 757 | [Kevin Cheng](https://github.com/dcvsling) <sub>&#64;dcvsling</sub> | **136** | 81 | 53 | 0 | 0 |
 | 758 | [Gergely Imreh](https://github.com/imrehg) <sub>&#64;imrehg</sub> | **136** | 56 | 12 | 1 | 54 |
 | 759 | [iigmir](https://github.com/iigmir) <sub>&#64;iigmir</sub> | **135** | 119 | 11 | 0 | 3 |
@@ -1673,18 +1673,18 @@
 | 813 | [Kyle Mo](https://github.com/kylemocode) <sub>&#64;kylemocode</sub> | **113** | 110 | 0 | 0 | 0 |
 | 814 | [June Wu](https://github.com/s414june) <sub>&#64;s414june</sub> | **112** | 101 | 2 | 0 | 0 |
 | 815 | [Eddy Chang](https://github.com/eyesofkids) <sub>&#64;eyesofkids</sub> | **112** | 99 | 4 | 0 | 0 |
-| 816 | [Vongola](https://github.com/vongola12324) <sub>&#64;vongola12324</sub> | **112** | 92 | 16 | 0 | 0 |
-| 817 | [陳松林（小松XiaoSong）](https://github.com/120061203) <sub>&#64;120061203</sub> | **112** | 86 | 6 | 0 | 1 |
-| 818 | [Dennies Hong](https://github.com/DforDennies) <sub>&#64;DforDennies</sub> | **112** | 12 | 1 | 0 | 1 |
-| 819 | [ppodds](https://github.com/ppodds) <sub>&#64;ppodds</sub> | **111** | 69 | 22 | 0 | 14 |
-| 820 | [larrynung](https://github.com/larrynung) <sub>&#64;larrynung</sub> | **111** | 0 | 13 | 0 | 0 |
-| 821 | [HaoLi](https://github.com/haoolii) <sub>&#64;haoolii</sub> | **110** | 89 | 0 | 0 | 1 |
-| 822 | [SkyrookieYu](https://github.com/SkyrookieYu) <sub>&#64;SkyrookieYu</sub> | **109** | 21 | 2 | 0 | 0 |
-| 823 | [Jay Wen](https://github.com/yaga1183) <sub>&#64;yaga1183</sub> | **109** | 10 | 0 | 0 | 0 |
-| 824 | [Chumy](https://github.com/Jimmy01240397) <sub>&#64;Jimmy01240397</sub> | **108** | 100 | 1 | 0 | 0 |
-| 825 | [PastLeo](https://github.com/pastleo) <sub>&#64;pastleo</sub> | **108** | 94 | 4 | 0 | 0 |
-| 826 | [Frank Hu](https://github.com/frankhu1089) <sub>&#64;frankhu1089</sub> | **108** | 94 | 0 | 0 | 0 |
-| 827 | [nbswords](https://github.com/nbswords) <sub>&#64;nbswords</sub> | **108** | 91 | 5 | 0 | 0 |
+| 816 | [陳松林（小松XiaoSong）](https://github.com/120061203) <sub>&#64;120061203</sub> | **112** | 86 | 6 | 0 | 1 |
+| 817 | [Dennies Hong](https://github.com/DforDennies) <sub>&#64;DforDennies</sub> | **112** | 12 | 1 | 0 | 1 |
+| 818 | [ppodds](https://github.com/ppodds) <sub>&#64;ppodds</sub> | **111** | 69 | 22 | 0 | 14 |
+| 819 | [larrynung](https://github.com/larrynung) <sub>&#64;larrynung</sub> | **111** | 0 | 13 | 0 | 0 |
+| 820 | [HaoLi](https://github.com/haoolii) <sub>&#64;haoolii</sub> | **110** | 89 | 0 | 0 | 1 |
+| 821 | [SkyrookieYu](https://github.com/SkyrookieYu) <sub>&#64;SkyrookieYu</sub> | **109** | 21 | 2 | 0 | 0 |
+| 822 | [Jay Wen](https://github.com/yaga1183) <sub>&#64;yaga1183</sub> | **109** | 10 | 0 | 0 | 0 |
+| 823 | [Chumy](https://github.com/Jimmy01240397) <sub>&#64;Jimmy01240397</sub> | **108** | 100 | 1 | 0 | 0 |
+| 824 | [PastLeo](https://github.com/pastleo) <sub>&#64;pastleo</sub> | **108** | 94 | 4 | 0 | 0 |
+| 825 | [Frank Hu](https://github.com/frankhu1089) <sub>&#64;frankhu1089</sub> | **108** | 94 | 0 | 0 | 0 |
+| 826 | [nbswords](https://github.com/nbswords) <sub>&#64;nbswords</sub> | **108** | 91 | 5 | 0 | 0 |
+| 827 | [Vongola](https://github.com/vongola12324) <sub>&#64;vongola12324</sub> | **108** | 88 | 16 | 0 | 0 |
 | 828 | [NightFeather](https://github.com/NightFeather0615) <sub>&#64;NightFeather0615</sub> | **107** | 90 | 3 | 1 | 0 |
 | 829 | [officemaxwell](https://github.com/officemaxwell) <sub>&#64;officemaxwell</sub> | **107** | 5 | 0 | 0 | 0 |
 | 830 | [Eric Hsin](https://github.com/go38) <sub>&#64;go38</sub> | **105** | 70 | 7 | 0 | 0 |

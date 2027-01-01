@@ -332,31 +332,31 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/lodjim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodjim/wolof-subtitle-generator"><b>lodjim/wolof-subtitle-generator</b></a><br><sub>wolof-subtiles-generator permet de générer des sous-titres en wolof pour des fichiers audio et de créer des vidéos avec…</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">2</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/MedouneSGB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MedouneSGB/Waxtane"><b>MedouneSGB/Waxtane</b></a><br><sub>Discussion made easy!</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">35</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/ibrahima92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahima92/react-testing-library-guide"><b>ibrahima92/react-testing-library-guide</b></a><br><sub>A complete guide to testing React Apps using React Testing Library and Jest</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/ibrahima92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahima92/apollo-graphql-full-stack"><b>ibrahima92/apollo-graphql-full-stack</b></a><br><sub>Full-stack Apollo GraphQL app using React and Node JS</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><img src="https://github.com/lodjim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lodjim/wolof-subtitle-generator"><b>lodjim/wolof-subtitle-generator</b></a><br><sub>wolof-subtiles-generator permet de générer des sous-titres en wolof pour des fichiers audio et de créer des vidéos avec…</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">2</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -735,7 +735,7 @@
 | TypeScript | 19 | ████████ | 12k | #1 <a href="https://github.com/iib0011/omni-tools">iib0011/omni-tools</a> |
 | No language detected | 15 | ██████▍ | 1.8k | #2 <a href="https://github.com/aimerou/awesome-ai-papers">aimerou/awesome-ai-papers</a> |
 | JavaScript | 15 | ██████▍ | 889 | #4 <a href="https://github.com/ibrahima92/pwa-with-vanilla-js">ibrahima92/pwa-with-vanilla-js</a> |
-| Python | 15 | ██████▍ | 546 | #11 <a href="https://github.com/donsolo-khalifa/FootballKeyPointsExtraction">donsolo-khalifa/FootballKeyPointsExtrac…</a> |
+| Python | 15 | ██████▍ | 547 | #11 <a href="https://github.com/donsolo-khalifa/FootballKeyPointsExtraction">donsolo-khalifa/FootballKeyPointsExtrac…</a> |
 | Go | 6 | ██▌ | 181 | #17 <a href="https://github.com/cheikhshift/cleo">cheikhshift/cleo</a> |
 | Jupyter Notebook | 4 | █▋ | 89 | #50 <a href="https://github.com/eliaswalyba/2021-deep-learning-gift-course">eliaswalyba/2021-deep-learning-gift-cou…</a> |
 | C++ | 3 | █▎ | 146 | #10 <a href="https://github.com/Moussa-Ball/BorderlessWindowQt-Modern-Gui">Moussa-Ball/BorderlessWindowQt-Modern-G…</a> |
@@ -748,7 +748,7 @@
 | PHP | 2 | ▉ | 55 | #31 <a href="https://github.com/ngorseckframework/samanemvc">ngorseckframework/samanemvc</a> |
 | HTML | 2 | ▉ | 49 | #40 <a href="https://github.com/GalsenDev221/galsen.ui">GalsenDev221/galsen.ui</a> |
 | Dart | 1 | ▍ | 64 | #15 <a href="https://github.com/babstrap/babstrap_settings_screen">babstrap/babstrap&#95;settings&#95;screen</a> |
-| Svelte | 1 | ▍ | 31 | #45 <a href="https://github.com/MedouneSGB/Waxtane">MedouneSGB/Waxtane</a> |
+| Svelte | 1 | ▍ | 31 | #46 <a href="https://github.com/MedouneSGB/Waxtane">MedouneSGB/Waxtane</a> |
 | PostScript | 1 | ▍ | 27 | #54 <a href="https://github.com/makhtardiouf/d2d">makhtardiouf/d2d</a> |
 | Swift | 1 | ▍ | 22 | #73 <a href="https://github.com/Bionik6/VenusWeather">Bionik6/VenusWeather</a> |
 | Rust | 1 | ▍ | 21 | #80 <a href="https://github.com/abdoufermat5/bayesian-ssh">abdoufermat5/bayesian-ssh</a> |

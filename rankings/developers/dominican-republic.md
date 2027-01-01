@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/ArgenisValdez"><img src="https://avatars.githubusercontent.com/u/175414764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArgenisValdez"><b>Argenis Valdez</b></a><br><sub>&#64;ArgenisValdez</sub></td>
-<td align="right"><b>70</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">15</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
@@ -514,66 +514,66 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/mataHash"><img src="https://avatars.githubusercontent.com/u/173734827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mataHash"><b>Jorysniel Mata Núñez</b></a><br><sub>&#64;mataHash</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">15</td>
-<td><sub>Dominican republic</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/wilmerterrero"><img src="https://avatars.githubusercontent.com/u/59232366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilmerterrero"><b>Wilmer Terrero</b></a><br><sub>&#64;wilmerterrero</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">64</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/mcmchris"><img src="https://avatars.githubusercontent.com/u/49886387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcmchris"><b>Christopher Méndez</b></a><br><sub>&#64;mcmchris</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">58</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Victor1890"><img src="https://avatars.githubusercontent.com/u/46900196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor1890"><b>Victor Rosario</b></a><br><sub>&#64;Victor1890</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">129</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/valentineg8"><img src="https://avatars.githubusercontent.com/u/57881358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentineg8"><b>Lorenzo Araujo</b></a><br><sub>&#64;valentineg8</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">13</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/buttercubz"><img src="https://avatars.githubusercontent.com/u/47539192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/buttercubz"><b>Erick Sosa Garcia</b></a><br><sub>&#64;buttercubz</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">38</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
+<td align="right">76</td>
+<td><a href="https://github.com/rcarlosjorge"><img src="https://avatars.githubusercontent.com/u/73889269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarlosjorge"><b>Carlos Jorge</b></a><br><sub>&#64;rcarlosjorge</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">18</td>
+<td><sub>Santo Domingo, Dominican Republic</sub></td>
+</tr>
+<tr>
 <td align="right">77</td>
+<td><a href="https://github.com/mataHash"><img src="https://avatars.githubusercontent.com/u/173734827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mataHash"><b>Jorysniel Mata Núñez</b></a><br><sub>&#64;mataHash</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">15</td>
+<td><sub>Dominican republic</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/vc743"><img src="https://avatars.githubusercontent.com/u/88216894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vc743"><b>Victor Alejandro Contreras Vargas</b></a><br><sub>&#64;vc743</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">46</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/hectoraristy"><img src="https://avatars.githubusercontent.com/u/7122532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hectoraristy"><b>Hector Aristy</b></a><br><sub>&#64;hectoraristy</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">22</td>
 <td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/rcarlosjorge"><img src="https://avatars.githubusercontent.com/u/73889269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarlosjorge"><b>Carlos Jorge</b></a><br><sub>&#64;rcarlosjorge</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">18</td>
-<td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

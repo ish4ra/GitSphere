@@ -283,192 +283,192 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/LBreda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LBreda/cv"><b>LBreda/cv</b></a><br><sub>Curriculum Vitae</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td>TeX</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/meereuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meereuk/HSSSS"><b>meereuk/HSSSS</b></a><br><sub>Custom Alloy Shader</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>HLSL</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/stanlin21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stanlin21/OldNextAnarchyWebSite"><b>stanlin21/OldNextAnarchyWebSite</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/gen_bizz_erp"><b>arturoregueira/gen&#95;bizz&#95;erp</b></a><br><sub>Greetings sons of Adam! I trust that Providence has smiled favorably upon you in these days. I stand before you in the…</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/B00Mjack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/B00Mjack/PyVanguard"><b>B00Mjack/PyVanguard</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/b0o0q.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b0o0q/qwq.github.io"><b>b0o0q/qwq.github.io</b></a><br><sub>QwQ</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Cosmic-Stars-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cosmic-Stars-Team/Cosmic-Stars-Prototype"><b>Cosmic-Stars-Team/Cosmic-Stars-Prototype</b></a><br><sub>Used for verifying the feasibility of the Cosmic Stars project backend and physical testing.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Cosmic-Stars-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cosmic-Stars-Team/rebound-bind"><b>Cosmic-Stars-Team/rebound-bind</b></a><br><sub>Low-level Rust FFI bindings for the REBOUND N-body simulation C library.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Czuowuek-SOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Czuowuek-SOS/Arcflux"><b>Czuowuek-SOS/Arcflux</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Czuowuek-SOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Czuowuek-SOS/cumming-simulator-2023"><b>Czuowuek-SOS/cumming-simulator-2023</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Difficulty-Immersion-Quality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Difficulty-Immersion-Quality/Goon-Gear-Throwing-Overhaul"><b>Difficulty-Immersion-Quality/Goon-Gear-Throwing-Overhaul</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Difficulty-Immersion-Quality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Difficulty-Immersion-Quality/Lone-Wolf"><b>Difficulty-Immersion-Quality/Lone-Wolf</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/Difficulty-Immersion-Quality.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Difficulty-Immersion-Quality/UnpackedData"><b>Difficulty-Immersion-Quality/UnpackedData</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Wolfram Language</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/dru91ce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dru91ce/EmailClient"><b>dru91ce/EmailClient</b></a><br><sub>Name isn&#39;t final</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/dru91ce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dru91ce/NeuralNetwork"><b>dru91ce/NeuralNetwork</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/EddCova11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EddCova11/Solidity-Ideas"><b>EddCova11/Solidity-Ideas</b></a><br><sub>Simple ideas in solidity</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/facilitative.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facilitative/github-label-presets"><b>facilitative/github-label-presets</b></a> <sub>archived</sub><br><sub>Preset labels curated for: https://github.com/Financial-Times/github-label-sync</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/fishstrap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fishstrap/mods"><b>fishstrap/mods</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/gadhra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gadhra/php-barebones"><b>gadhra/php-barebones</b></a><br><sub>barebones website using Flight, mvp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/halavah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halavah/halavah"><b>halavah/halavah</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/halavah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halavah/kiro-travel"><b>halavah/kiro-travel</b></a><br><sub>旅游服务平台，基于Next.js 16 + SQLite，支持免费部署到Render</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/halavah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halavah/libra-boot-low"><b>halavah/libra-boot-low</b></a><br><sub>Low-code generator — 基于 YAML 配置 + Jinja2 模板的低代码生成器，一键生成 Spring Boot + Vue3 完整业务骨架</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jinja</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/halavah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/halavah/quartz-online"><b>halavah/quartz-online</b></a><br><sub>挂载html博客，基于Next.js，支持免费部署到Render、Vercel</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/JumperLiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JumperLiu/Catalog-V1"><b>JumperLiu/Catalog-V1</b></a><br><sub>Dotnet 5 REST API with MongoDB in Docker image.</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/kubonnt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kubonnt/Basic-Engine"><b>kubonnt/Basic-Engine</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/LBreda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LBreda/antenati-dl"><b>LBreda/antenati-dl</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/LBreda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LBreda/cp0-ethernet-tester"><b>LBreda/cp0-ethernet-tester</b></a><br><sub>Ethernet tester for Cardputer Zero</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><img src="https://github.com/LBreda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LBreda/cv"><b>LBreda/cv</b></a><br><sub>Curriculum Vitae</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td>TeX</td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -736,27 +736,27 @@
 | JavaScript | 15 | ██████ | 32 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
 | Python | 14 | █████▋ | 68 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
 | PHP | 8 | ███▎ | 138 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
-| HTML | 5 | ██ | 3 | #42 <a href="https://github.com/b0o0q/qwq.github.io">b0o0q/qwq.github.io</a> |
+| HTML | 5 | ██ | 3 | #43 <a href="https://github.com/b0o0q/qwq.github.io">b0o0q/qwq.github.io</a> |
 | C | 4 | █▋ | 4 | #24 <a href="https://github.com/Czuowuek-SOS/C-RidEdid">Czuowuek-SOS/C-RidEdid</a> |
-| C++ | 4 | █▋ | 2 | #45 <a href="https://github.com/Czuowuek-SOS/Arcflux">Czuowuek-SOS/Arcflux</a> |
+| C++ | 4 | █▋ | 2 | #46 <a href="https://github.com/Czuowuek-SOS/Arcflux">Czuowuek-SOS/Arcflux</a> |
 | Rust | 3 | █▎ | 4 | #23 <a href="https://github.com/Cosmic-Stars-Team/rebound-rs">Cosmic-Stars-Team/rebound-rs</a> |
 | TeX | 3 | █▎ | 4 | #22 <a href="https://github.com/LBreda/libretto-matrimonio">LBreda/libretto-matrimonio</a> |
 | TypeScript | 3 | █▎ | 4 | #19 <a href="https://github.com/Ventexx/rovyl-custom">Ventexx/rovyl-custom</a> |
-| C# | 3 | █▎ | 1 | #60 <a href="https://github.com/JumperLiu/Catalog-V1">JumperLiu/Catalog-V1</a> |
+| C# | 3 | █▎ | 1 | #61 <a href="https://github.com/JumperLiu/Catalog-V1">JumperLiu/Catalog-V1</a> |
 | Ruby | 2 | ▊ | 75 | #2 <a href="https://github.com/derails/derails">derails/derails</a> |
-| Lua | 2 | ▊ | 2 | #47 <a href="https://github.com/Difficulty-Immersion-Quality/Goon-Gear-Throwing-Overhaul">Difficulty-Immersion-Quality/Goon-Gear-…</a> |
+| Lua | 2 | ▊ | 2 | #48 <a href="https://github.com/Difficulty-Immersion-Quality/Goon-Gear-Throwing-Overhaul">Difficulty-Immersion-Quality/Goon-Gear-…</a> |
 | Java | 2 | ▊ | 1 | #75 <a href="https://github.com/xFaiafokkusu/Road-to-Assembly">xFaiafokkusu/Road-to-Assembly</a> |
 | Objective-C | 1 | ▍ | 47 | #3 <a href="https://github.com/xiaoye88/hackintosh-5600X-b450Mortar-max">xiaoye88/hackintosh-5600X-b450Mortar-max</a> |
 | Dart | 1 | ▍ | 3 | #17 <a href="https://github.com/Gli-Informatici-Bestemmiatori-Seriali/gibs_generatore_bestemmie">Gli-Informatici-Bestemmiatori-Seriali/g…</a> |
 | CSS | 1 | ▍ | 2 | #31 <a href="https://github.com/stanlin21/kek">stanlin21/kek</a> |
 | Hack | 1 | ▍ | 2 | #32 <a href="https://github.com/stanlin21/NextAnarchySite">stanlin21/NextAnarchySite</a> |
 | Go | 1 | ▍ | 1 | #67 <a href="https://github.com/MVerseZ/cerera">MVerseZ/cerera</a> |
-| HLSL | 1 | ▍ | 1 | #38 <a href="https://github.com/meereuk/HSSSS">meereuk/HSSSS</a> |
-| Jinja | 1 | ▍ | 1 | #58 <a href="https://github.com/halavah/libra-boot-low">halavah/libra-boot-low</a> |
+| HLSL | 1 | ▍ | 1 | #39 <a href="https://github.com/meereuk/HSSSS">meereuk/HSSSS</a> |
+| Jinja | 1 | ▍ | 1 | #59 <a href="https://github.com/halavah/libra-boot-low">halavah/libra-boot-low</a> |
 | MDX | 1 | ▍ | 1 | #34 <a href="https://github.com/fishstrap/docs">fishstrap/docs</a> |
 | NSIS | 1 | ▍ | 1 | #69 <a href="https://github.com/sourusophy/Xantes.gmx">sourusophy/Xantes.gmx</a> |
 | Svelte | 1 | ▍ | 1 | #37 <a href="https://github.com/fishstrap/fishstrap.app">fishstrap/fishstrap.app</a> |
-| Wolfram Language | 1 | ▍ | 1 | #49 <a href="https://github.com/Difficulty-Immersion-Quality/UnpackedData">Difficulty-Immersion-Quality/UnpackedDa…</a> |
+| Wolfram Language | 1 | ▍ | 1 | #50 <a href="https://github.com/Difficulty-Immersion-Quality/UnpackedData">Difficulty-Immersion-Quality/UnpackedDa…</a> |
 | PowerShell | 1 | ▍ | 0 | #98 <a href="https://github.com/arturoregueira/usbpcap-control">arturoregueira/usbpcap-control</a> |
 
 </details>

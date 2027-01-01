@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/agent-zero"><b>agent0ai/agent-zero</b></a><br><sub>Agent Zero AI framework</sub></td>
-<td align="right"><b>20,255</b></td>
-<td align="right">3,945</td>
+<td align="right"><b>20,259</b></td>
+<td align="right">3,946</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpstan"><b>phpstan/phpstan</b></a><br><sub>PHP Static Analysis Tool - discover bugs in your code without running it!</sub></td>
 <td align="right"><b>14,190</b></td>
-<td align="right">976</td>
+<td align="right">975</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/WeblateOrg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WeblateOrg/weblate"><b>WeblateOrg/weblate</b></a><br><sub>Web based localization tool with tight version control integration.</sub></td>
-<td align="right"><b>6,229</b></td>
-<td align="right">1,424</td>
+<td align="right"><b>6,230</b></td>
+<td align="right">1,425</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/agent0ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agent0ai/dox"><b>agent0ai/dox</b></a><br><sub>Self-documenting AGENTS.md</sub></td>
-<td align="right"><b>1,566</b></td>
+<td align="right"><b>1,567</b></td>
 <td align="right">207</td>
 <td>—</td>
 </tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/phpstan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpstan/phpdoc-parser"><b>phpstan/phpdoc-parser</b></a><br><sub>Next-gen phpDoc parser with support for intersection types and generics</sub></td>
 <td align="right"><b>1,549</b></td>
-<td align="right">86</td>
+<td align="right">88</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/slevomat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slevomat/coding-standard"><b>slevomat/coding-standard</b></a><br><sub>Slevomat Coding Standard for PHP&#95;CodeSniffer provides many useful sniffs</sub></td>
 <td align="right"><b>1,480</b></td>
-<td align="right">206</td>
+<td align="right">211</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -768,7 +768,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,480 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac · 39 followers</sub></td>
+<td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac · 38 followers</sub></td>
 <td align="right"><b>1,360</b></td>
 <td align="right">1,301</td>
 <td align="right">11</td>
@@ -188,7 +188,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue · 61 followers</sub></td>
+<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue · 52 followers</sub></td>
 <td align="right"><b>639</b></td>
 <td align="right">482</td>
 <td align="right">57</td>

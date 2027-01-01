@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/rohitg00"><img src="https://avatars.githubusercontent.com/u/48523873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohitg00"><b>Rohit Ghumare</b></a><br><sub>&#64;rohitg00</sub></td>
-<td align="right"><b>8,092</b></td>
+<td align="right"><b>8,094</b></td>
 <td align="right">362</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/sdiehl"><img src="https://avatars.githubusercontent.com/u/236767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdiehl"><b>Stephen Diehl</b></a><br><sub>&#64;sdiehl</sub></td>
-<td align="right"><b>3,523</b></td>
+<td align="right"><b>3,522</b></td>
 <td align="right">181</td>
 <td><sub>London</sub></td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/laurent22"><img src="https://avatars.githubusercontent.com/u/1285584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurent22"><b>Laurent Cozic</b></a><br><sub>&#64;laurent22</sub></td>
-<td align="right"><b>2,759</b></td>
+<td align="right"><b>2,760</b></td>
 <td align="right">196</td>
 <td><sub>London</sub></td>
 </tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/soulwire"><img src="https://avatars.githubusercontent.com/u/346311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulwire"><b>Justin Windle</b></a><br><sub>&#64;soulwire</sub></td>
-<td align="right"><b>2,656</b></td>
-<td align="right">30</td>
-<td><sub>London</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><a href="https://github.com/paullewis"><img src="https://avatars.githubusercontent.com/u/617438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paullewis"><b>Paul Lewis</b></a><br><sub>&#64;paullewis</sub></td>
 <td align="right"><b>2,656</b></td>
 <td align="right">9</td>
 <td><sub>London, United Kingdom</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/soulwire"><img src="https://avatars.githubusercontent.com/u/346311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soulwire"><b>Justin Windle</b></a><br><sub>&#64;soulwire</sub></td>
+<td align="right"><b>2,655</b></td>
+<td align="right">30</td>
+<td><sub>London</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -761,8 +761,8 @@
 | 127 | [Kieron Quinn](https://github.com/KieronQuinn) <sub>&#64;KieronQuinn</sub> | **1,901** | 38 | <sub>Salford, UK</sub> |
 | 128 | [Rob Allen](https://github.com/akrabat) <sub>&#64;akrabat</sub> | **1,898** | 260 | <sub>Worcester, UK</sub> |
 | 129 | [Nicholas Jackson](https://github.com/nicholasjackson) <sub>&#64;nicholasjackson</sub> | **1,890** | 325 | <sub>London</sub> |
-| 130 | [Rachel Andrew](https://github.com/rachelandrew) <sub>&#64;rachelandrew</sub> | **1,886** | 46 | <sub>UK</sub> |
-| 131 | [eva](https://github.com/xyzeva) <sub>&#64;xyzeva</sub> | **1,886** | 8 | <sub>the internet, but sometimes the…</sub> |
+| 130 | [eva](https://github.com/xyzeva) <sub>&#64;xyzeva</sub> | **1,886** | 8 | <sub>the internet, but sometimes the…</sub> |
+| 131 | [Rachel Andrew](https://github.com/rachelandrew) <sub>&#64;rachelandrew</sub> | **1,885** | 46 | <sub>UK</sub> |
 | 132 | [James Reeves](https://github.com/weavejester) <sub>&#64;weavejester</sub> | **1,869** | 175 | <sub>London, UK</sub> |
 | 133 | [Robbie](https://github.com/random-robbie) <sub>&#64;random-robbie</sub> | **1,868** | 325 | <sub>UK</sub> |
 | 134 | [Phil Pluckthun](https://github.com/kitten) <sub>&#64;kitten</sub> | **1,867** | 134 | <sub>London</sub> |
@@ -842,7 +842,7 @@
 | 208 | [Chris Sainty](https://github.com/chrissainty) <sub>&#64;chrissainty</sub> | **1,386** | 73 | <sub>United Kingdom</sub> |
 | 209 | [sadra soleimani](https://github.com/sadrax4) <sub>&#64;sadrax4</sub> | **1,382** | 27 | <sub>United Kingdom</sub> |
 | 210 | [Jack Franklin](https://github.com/jackfranklin) <sub>&#64;jackfranklin</sub> | **1,378** | 328 | <sub>London</sub> |
-| 211 | [Dmitry Ulyanov](https://github.com/DmitryUlyanov) <sub>&#64;DmitryUlyanov</sub> | **1,369** | 70 | <sub>London</sub> |
+| 211 | [Dmitry Ulyanov](https://github.com/DmitryUlyanov) <sub>&#64;DmitryUlyanov</sub> | **1,368** | 70 | <sub>London</sub> |
 | 212 | [Drew Neil](https://github.com/nelstrom) <sub>&#64;nelstrom</sub> | **1,367** | 126 | <sub>London, UK</sub> |
 | 213 | [Ahmed Farghal](https://github.com/AhmedSoliman) <sub>&#64;AhmedSoliman</sub> | **1,366** | 74 | <sub>London, UK</sub> |
 | 214 | [Andrey Breslav](https://github.com/abreslav) <sub>&#64;abreslav</sub> | **1,363** | 76 | <sub>London, UK</sub> |

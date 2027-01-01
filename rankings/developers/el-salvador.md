@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/WindySha"><img src="https://avatars.githubusercontent.com/u/5637479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindySha"><b>Jake</b></a><br><sub>&#64;WindySha</sub></td>
-<td align="right"><b>662</b></td>
+<td align="right"><b>663</b></td>
 <td align="right">79</td>
 <td><sub>US，San Jose</sub></td>
 </tr>
@@ -1214,8 +1214,8 @@
 | 564 | [jlsn2007](https://github.com/jlsn2007) <sub>&#64;jlsn2007</sub> | **8** | 43 | <sub>El Salvador 🇸🇻</sub> |
 | 565 | [emiliomorles](https://github.com/emiliomorles) <sub>&#64;emiliomorles</sub> | **8** | 42 | <sub>EL Salvador</sub> |
 | 566 | [Christopher Marroquín](https://github.com/ChrisM2309) <sub>&#64;ChrisM2309</sub> | **8** | 41 | <sub>El Salvador</sub> |
-| 567 | [Eyvind Mendoza](https://github.com/eyvindx) <sub>&#64;eyvindx</sub> | **8** | 41 | <sub>el salvador</sub> |
-| 568 | [Emely Chávez](https://github.com/EmelyChavez) <sub>&#64;EmelyChavez</sub> | **8** | 40 | <sub>San Salvador, El Salvador</sub> |
+| 567 | [Emely Chávez](https://github.com/EmelyChavez) <sub>&#64;EmelyChavez</sub> | **8** | 41 | <sub>San Salvador, El Salvador</sub> |
+| 568 | [Eyvind Mendoza](https://github.com/eyvindx) <sub>&#64;eyvindx</sub> | **8** | 41 | <sub>el salvador</sub> |
 | 569 | [Cruz Gerardo](https://github.com/cruzgerardo3) <sub>&#64;cruzgerardo3</sub> | **8** | 38 | <sub>San Salvador, El Salvador</sub> |
 | 570 | [Diego Hurtado](https://github.com/diegohurtado925) <sub>&#64;diegohurtado925</sub> | **8** | 38 | <sub>El Salvador</sub> |
 | 571 | [Diego Mejia](https://github.com/diegomejia17) <sub>&#64;diegomejia17</sub> | **8** | 38 | <sub>El Salvador</sub> |

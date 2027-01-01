@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bagder"><img src="https://avatars.githubusercontent.com/u/177011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagder"><b>Daniel Stenberg</b></a><br><sub>&#64;bagder</sub></td>
-<td align="right"><b>8,178</b></td>
+<td align="right"><b>8,180</b></td>
 <td align="right">53</td>
 <td><sub>the curl factory, Sweden - close to Nebraska</sub></td>
 </tr>
@@ -964,14 +964,14 @@
 | 322 | [Speedi13](https://github.com/Speedi13) <sub>&#64;Speedi13</sub> | **259** | 24 | <sub>Stockholm</sub> |
 | 323 | [Anders Björklund](https://github.com/afbjorklund) <sub>&#64;afbjorklund</sub> | **257** | 238 | <sub>Göteborg, Sweden</sub> |
 | 324 | [Chris Klug](https://github.com/ChrisKlug) <sub>&#64;ChrisKlug</sub> | **256** | 40 | <sub>Sweden</sub> |
-| 325 | [Onur Demir](https://github.com/onurdemir55) <sub>&#64;onurdemir55</sub> | **256** | 7 | <sub>Stockholm</sub> |
-| 326 | [Wei Ouyang](https://github.com/oeway) <sub>&#64;oeway</sub> | **254** | 230 | <sub>Stockholm</sub> |
-| 327 | [Björn Fahller](https://github.com/rollbear) <sub>&#64;rollbear</sub> | **254** | 28 | <sub>Stockholm</sub> |
+| 325 | [Wei Ouyang](https://github.com/oeway) <sub>&#64;oeway</sub> | **254** | 230 | <sub>Stockholm</sub> |
+| 326 | [Björn Fahller](https://github.com/rollbear) <sub>&#64;rollbear</sub> | **254** | 28 | <sub>Stockholm</sub> |
+| 327 | [Onur Demir](https://github.com/onurdemir55) <sub>&#64;onurdemir55</sub> | **253** | 7 | <sub>Stockholm</sub> |
 | 328 | [Wictor Wilén](https://github.com/wictorwilen) <sub>&#64;wictorwilen</sub> | **251** | 107 | <sub>Stockholm, Sweden</sub> |
 | 329 | [Simon Aronsson](https://github.com/simonaronsson) <sub>&#64;simonaronsson</sub> | **251** | 20 | <sub>Norrköping</sub> |
 | 330 | [Rocío Mercado Oropeza](https://github.com/rociomer) <sub>&#64;rociomer</sub> | **251** | 12 | <sub>Gothenburg, Sweden</sub> |
-| 331 | [Oğuz Gündoğdu](https://github.com/oguzgundogdu) <sub>&#64;oguzgundogdu</sub> | **250** | 14 | <sub>Lund, Sweden</sub> |
-| 332 | [Angelo Gazzola](https://github.com/nglgzz) <sub>&#64;nglgzz</sub> | **248** | 17 | <sub>Malmö, Sweden</sub> |
+| 331 | [Angelo Gazzola](https://github.com/nglgzz) <sub>&#64;nglgzz</sub> | **248** | 17 | <sub>Malmö, Sweden</sub> |
+| 332 | [Oğuz Gündoğdu](https://github.com/oguzgundogdu) <sub>&#64;oguzgundogdu</sub> | **248** | 14 | <sub>Lund, Sweden</sub> |
 | 333 | [Abenezer Anglo](https://github.com/AbaSheger) <sub>&#64;AbaSheger</sub> | **247** | 60 | <sub>Borlänge, Dalarna</sub> |
 | 334 | [V-Dem Institute](https://github.com/vdeminstitute) <sub>&#64;vdeminstitute</sub> | **246** | 9 | <sub>Gothenburg, Sweden</sub> |
 | 335 | [Ali Razmjoo](https://github.com/Ali-Razmjoo) <sub>&#64;Ali-Razmjoo</sub> | **244** | 25 | <sub>Stockholm</sub> |

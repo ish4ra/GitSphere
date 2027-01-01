@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/O2sa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/O2sa/CCNA-Labs"><b>O2sa/CCNA-Labs</b></a><br><sub>A comprehensive collection of Cisco Packet Tracer labs for CCNA. Covers Routing (OSPF, EIGRP), Switching (VLANs), Secur…</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/mrpythonfpi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrpythonfpi/CloudScanX"><b>mrpythonfpi/CloudScanX</b></a><br><sub>A tool that performs a general and comprehensive scan of the domains hosted by any company, regardless of the type of s…</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Python | 26 | ████████ | 973 | #11 <a href="https://github.com/YemenOpenSource/Yemen-info">YemenOpenSource/Yemen-info</a> |
 | PHP | 23 | ███████▏ | 1.3k | #2 <a href="https://github.com/aymanalhattami/filament-page-with-sidebar">aymanalhattami/filament-page-with-sideb…</a> |
 | JavaScript | 8 | ██▌ | 430 | #3 <a href="https://github.com/malzariey/filament-daterangepicker-filter">malzariey/filament-daterangepicker-filt…</a> |
-| No language detected | 7 | ██▏ | 329 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
+| No language detected | 7 | ██▏ | 332 | #7 <a href="https://github.com/O2sa/CCNA-Labs">O2sa/CCNA-Labs</a> |
 | C# | 6 | █▉ | 273 | #6 <a href="https://github.com/hishamco/My.Extensions.Localization.Json">hishamco/My.Extensions.Localization.Json</a> |
 | Dart | 6 | █▉ | 232 | #18 <a href="https://github.com/PSHTeam/masterkey_core">PSHTeam/masterkey&#95;core</a> |
 | HTML | 5 | █▌ | 161 | #22 <a href="https://github.com/mbahomaid/freecodecamp-labs">mbahomaid/freecodecamp-labs</a> |

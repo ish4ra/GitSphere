@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/DaninGH"><img src="https://avatars.githubusercontent.com/u/216622469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaninGH"><b>DanInPonytown</b></a><br><sub>&#64;DaninGH</sub></td>
-<td align="right"><b>249</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">3</td>
 <td><sub>Serbia</sub></td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/mmicko"><img src="https://avatars.githubusercontent.com/u/3623496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmicko"><b>Miodrag Milanović</b></a><br><sub>&#64;mmicko</sub></td>
-<td align="right"><b>227</b></td>
+<td align="right"><b>228</b></td>
 <td align="right">129</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>

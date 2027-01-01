@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/eyaadh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyaadh/baboonCaptcha"><b>eyaadh/baboonCaptcha</b></a><br><sub>A telegram bot that requires new joiners to a chat group to be verified by issuing them a captcha to solve. Say no to b…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">28</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><img src="https://github.com/siyamex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siyamex/Free-domain"><b>siyamex/Free-domain</b></a><br><sub>d3v.pro Free Domain For Everyone</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -736,7 +736,7 @@
 | PHP | 20 | █████▍ | 1.0k | #4 <a href="https://github.com/Z3d0X/filament-logger">Z3d0X/filament-logger</a> |
 | TypeScript | 11 | ██▉ | 14k | #1 <a href="https://github.com/seerr-team/seerr">seerr-team/seerr</a> |
 | JavaScript | 7 | █▉ | 329 | #6 <a href="https://github.com/raftalks/ravel">raftalks/ravel</a> |
-| No language detected | 7 | █▉ | 128 | #25 <a href="https://github.com/siyamex/Free-domain">siyamex/Free-domain</a> |
+| No language detected | 7 | █▉ | 129 | #24 <a href="https://github.com/siyamex/Free-domain">siyamex/Free-domain</a> |
 | C++ | 4 | █▏ | 1.1k | #2 <a href="https://github.com/Raais/ImStudio">Raais/ImStudio</a> |
 | Shell | 4 | █▏ | 172 | #9 <a href="https://github.com/ameer1234567890/OnlineNandroid">ameer1234567890/OnlineNandroid</a> |
 | HTML | 3 | ▊ | 57 | #31 <a href="https://github.com/hadithmv/hadithmv.github.io">hadithmv/hadithmv.github.io</a> |

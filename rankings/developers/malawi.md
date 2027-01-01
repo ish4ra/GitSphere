@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/IsaacKalambo22"><img src="https://avatars.githubusercontent.com/u/95420213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsaacKalambo22"><b>Isaac Kalambo</b></a><br><sub>&#64;IsaacKalambo22</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">24</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/nbolok-code"><img src="https://avatars.githubusercontent.com/u/251292855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbolok-code"><b>Nathan Bolokonya</b></a><br><sub>&#64;nbolok-code</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">10</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Bright-Phiri"><img src="https://avatars.githubusercontent.com/u/75673222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bright-Phiri"><b>Bright Issah</b></a><br><sub>&#64;Bright-Phiri</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">32</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
@@ -1184,8 +1184,8 @@
 | 534 | [Kingsley](https://github.com/MotionPhix) <sub>&#64;MotionPhix</sub> | **3** | 22 | <sub>Lilongwe, Malawi</sub> |
 | 535 | [Zione Kamtambe](https://github.com/Zionie111) <sub>&#64;Zionie111</sub> | **3** | 22 | <sub>Lilongwe</sub> |
 | 536 | [Amin](https://github.com/Amin-Matola) <sub>&#64;Amin-Matola</sub> | **3** | 21 | <sub>Blantyre, Malawi</sub> |
-| 537 | [Madalitso Misomali](https://github.com/madamis) <sub>&#64;madamis</sub> | **3** | 20 | <sub>Malawi</sub> |
-| 538 | [Mwiza Sichinga](https://github.com/Munyuam) <sub>&#64;Munyuam</sub> | **3** | 20 | <sub>Blantyre,Malawi</sub> |
+| 537 | [Mwiza Sichinga](https://github.com/Munyuam) <sub>&#64;Munyuam</sub> | **3** | 21 | <sub>Blantyre,Malawi</sub> |
+| 538 | [Madalitso Misomali](https://github.com/madamis) <sub>&#64;madamis</sub> | **3** | 20 | <sub>Malawi</sub> |
 | 539 | [tsogz](https://github.com/tsogollo) <sub>&#64;tsogollo</sub> | **3** | 20 | <sub>Blantyre, Malawi</sub> |
 | 540 | [Wiza Munthali](https://github.com/Wiza-Munthali) <sub>&#64;Wiza-Munthali</sub> | **3** | 19 | <sub>Lilongwe, Malawi</sub> |
 | 541 | [Chikondi Banda](https://github.com/chikondibanda) <sub>&#64;chikondibanda</sub> | **3** | 18 | <sub>Malawi</sub> |

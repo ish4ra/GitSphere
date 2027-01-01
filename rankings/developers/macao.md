@@ -787,7 +787,7 @@
 | 153 | [Dennis](https://github.com/dennischang928) <sub>&#64;dennischang928</sub> | **7** | 28 | <sub>Macau</sub> |
 | 154 | [Magne Dina Neves](https://github.com/KRYPTON0078) <sub>&#64;KRYPTON0078</sub> | **7** | 24 | <sub>Macao SAR</sub> |
 | 155 | [Chung-Yeung Chan](https://github.com/Young-Chan2020) <sub>&#64;Young-Chan2020</sub> | **7** | 22 | <sub>Macau SAR</sub> |
-| 156 | [Samson Hoi](https://github.com/samsonhoi) <sub>&#64;samsonhoi</sub> | **7** | 18 | <sub>Macau</sub> |
+| 156 | [Samson Hoi](https://github.com/samsonhoi) <sub>&#64;samsonhoi</sub> | **7** | 19 | <sub>Macau</sub> |
 | 157 | [LTG coin](https://github.com/LTGcoin) <sub>&#64;LTGcoin</sub> | **7** | 17 | <sub>Senado Square Macau</sub> |
 | 158 | [Liu Xingchen](https://github.com/Carsonn-Liu) <sub>&#64;Carsonn-Liu</sub> | **7** | 14 | <sub>Macau</sub> |
 | 159 | [Yh1sam](https://github.com/Yh1sam) <sub>&#64;Yh1sam</sub> | **7** | 13 | <sub>Macau</sub> |

@@ -35,9 +35,9 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,242 followers</sub></td>
-<td align="right"><b>899</b></td>
-<td align="right">754</td>
+<td><a href="https://github.com/filzehoka"><img src="https://avatars.githubusercontent.com/u/85108412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filzehoka"><b>Filze</b></a><br><sub>&#64;filzehoka · 1,243 followers</sub></td>
+<td align="right"><b>897</b></td>
+<td align="right">752</td>
 <td align="right">73</td>
 <td align="right">0</td>
 <td align="right">1</td>

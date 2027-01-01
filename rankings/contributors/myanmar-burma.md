@@ -314,19 +314,19 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/acehidan"><img src="https://avatars.githubusercontent.com/u/87842630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acehidan"><b>Aung Aung Oo</b></a><br><sub>&#64;acehidan · 9 followers</sub></td>
-<td align="right"><b>993</b></td>
-<td align="right">988</td>
-<td align="right">0</td>
+<td><a href="https://github.com/letyarworks"><img src="https://avatars.githubusercontent.com/u/141192688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/letyarworks"><b>Aung Bo Bo Kyaw</b></a><br><sub>&#64;letyarworks · 0 followers</sub></td>
+<td align="right"><b>955</b></td>
+<td align="right">920</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/letyarworks"><img src="https://avatars.githubusercontent.com/u/141192688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/letyarworks"><b>Aung Bo Bo Kyaw</b></a><br><sub>&#64;letyarworks · 0 followers</sub></td>
-<td align="right"><b>955</b></td>
-<td align="right">920</td>
-<td align="right">3</td>
+<td><a href="https://github.com/acehidan"><img src="https://avatars.githubusercontent.com/u/87842630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/acehidan"><b>Aung Aung Oo</b></a><br><sub>&#64;acehidan · 9 followers</sub></td>
+<td align="right"><b>921</b></td>
+<td align="right">914</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1191,7 +1191,7 @@
 | 347 | [ZweAungNaing](https://github.com/Adam26114) <sub>&#64;Adam26114</sub> | **96** | 26 | 27 | 0 | 31 |
 | 348 | [MANGO AI](https://github.com/mango-ai-lab) <sub>&#64;mango-ai-lab</sub> | **95** | 93 | 0 | 0 | 0 |
 | 349 | [Mr.47M](https://github.com/AungThuMyint) <sub>&#64;AungThuMyint</sub> | **95** | 91 | 0 | 0 | 1 |
-| 350 | [KhaingKyaw Min](https://github.com/kkm1991) <sub>&#64;kkm1991</sub> | **95** | 88 | 0 | 0 | 0 |
+| 350 | [KhaingKyaw Min](https://github.com/kkm1991) <sub>&#64;kkm1991</sub> | **94** | 88 | 0 | 0 | 0 |
 | 351 | [Min Thu Khant](https://github.com/SPADE-VEXZY) <sub>&#64;SPADE-VEXZY</sub> | **94** | 65 | 18 | 0 | 1 |
 | 352 | [Sithu Naing](https://github.com/sithu-developer) <sub>&#64;sithu-developer</sub> | **93** | 90 | 1 | 0 | 0 |
 | 353 | [Thadar Shin Htet](https://github.com/Thadar01) <sub>&#64;Thadar01</sub> | **93** | 88 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,374 of 2,294 discovered developers (920 awaiting measurement).
+- **Measured:** 1,374 of 2,293 discovered developers (919 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 127 of 161 in round 1.

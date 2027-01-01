@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10 · 79 followers</sub></td>
+<td><a href="https://github.com/NunoLima10"><img src="https://avatars.githubusercontent.com/u/84800684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NunoLima10"><b>Nuno Lima</b></a><br><sub>&#64;NunoLima10 · 80 followers</sub></td>
 <td align="right"><b>513</b></td>
 <td align="right">359</td>
 <td align="right">145</td>
@@ -161,7 +161,7 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Brocy"><img src="https://avatars.githubusercontent.com/u/7512554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brocy"><b>Brocy Centeio</b></a><br><sub>&#64;Brocy · 22 followers</sub></td>
+<td><a href="https://github.com/Brocy"><img src="https://avatars.githubusercontent.com/u/7512554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brocy"><b>Brocy Centeio</b></a><br><sub>&#64;Brocy · 23 followers</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">160</td>
 <td align="right">78</td>
@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/AgdaScript"><img src="https://avatars.githubusercontent.com/u/176329945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgdaScript"><b>Agda Lopes</b></a><br><sub>&#64;AgdaScript · 48 followers</sub></td>
+<td><a href="https://github.com/AgdaScript"><img src="https://avatars.githubusercontent.com/u/176329945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AgdaScript"><b>Agda Lopes</b></a><br><sub>&#64;AgdaScript · 49 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">180</td>
 <td align="right">7</td>

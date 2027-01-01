@@ -1265,14 +1265,14 @@
 | 421 | [Roman](https://github.com/r0m43k) <sub>&#64;r0m43k</sub> | **123** | 106 | 2 | 0 | 0 |
 | 422 | [Zumrat Kochshegulov](https://github.com/topcoderkz) <sub>&#64;topcoderkz</sub> | **122** | 118 | 0 | 0 | 0 |
 | 423 | [Samat Kalshabekov](https://github.com/Fatdrfrog) <sub>&#64;Fatdrfrog</sub> | **122** | 113 | 1 | 0 | 0 |
-| 424 | [Gleb Ustimenko](https://github.com/nogai3) <sub>&#64;nogai3</sub> | **122** | 91 | 7 | 0 | 0 |
-| 425 | [Saveliy Dmitriyev](https://github.com/Saveliy113) <sub>&#64;Saveliy113</sub> | **122** | 84 | 31 | 0 | 0 |
-| 426 | [N. J.](https://github.com/Coobeliues) <sub>&#64;Coobeliues</sub> | **121** | 116 | 0 | 0 | 0 |
-| 427 | [Ulan Aitbay](https://github.com/enganese) <sub>&#64;enganese</sub> | **121** | 112 | 8 | 0 | 0 |
-| 428 | [Zharken Utegenov](https://github.com/Zhar04) <sub>&#64;Zhar04</sub> | **121** | 112 | 0 | 0 | 0 |
-| 429 | [altaev](https://github.com/veatla) <sub>&#64;veatla</sub> | **121** | 106 | 0 | 0 | 3 |
-| 430 | [Abilmansur](https://github.com/ab1lmns) <sub>&#64;ab1lmns</sub> | **121** | 100 | 0 | 0 | 0 |
-| 431 | [Vladimir Kreslin](https://github.com/BJCreslin) <sub>&#64;BJCreslin</sub> | **120** | 118 | 1 | 0 | 0 |
+| 424 | [Saveliy Dmitriyev](https://github.com/Saveliy113) <sub>&#64;Saveliy113</sub> | **122** | 84 | 31 | 0 | 0 |
+| 425 | [N. J.](https://github.com/Coobeliues) <sub>&#64;Coobeliues</sub> | **121** | 116 | 0 | 0 | 0 |
+| 426 | [Ulan Aitbay](https://github.com/enganese) <sub>&#64;enganese</sub> | **121** | 112 | 8 | 0 | 0 |
+| 427 | [Zharken Utegenov](https://github.com/Zhar04) <sub>&#64;Zhar04</sub> | **121** | 112 | 0 | 0 | 0 |
+| 428 | [altaev](https://github.com/veatla) <sub>&#64;veatla</sub> | **121** | 106 | 0 | 0 | 3 |
+| 429 | [Abilmansur](https://github.com/ab1lmns) <sub>&#64;ab1lmns</sub> | **121** | 100 | 0 | 0 | 0 |
+| 430 | [Vladimir Kreslin](https://github.com/BJCreslin) <sub>&#64;BJCreslin</sub> | **120** | 118 | 1 | 0 | 0 |
+| 431 | [Gleb Ustimenko](https://github.com/nogai3) <sub>&#64;nogai3</sub> | **120** | 90 | 7 | 0 | 0 |
 | 432 | [Dmitry](https://github.com/zerobias) <sub>&#64;zerobias</sub> | **120** | 87 | 16 | 16 | 1 |
 | 433 | [Aibatyr](https://github.com/Aibatyr11) <sub>&#64;Aibatyr11</sub> | **119** | 109 | 2 | 0 | 2 |
 | 434 | [Ruslan Gusseinov](https://github.com/rgusseinov) <sub>&#64;rgusseinov</sub> | **118** | 109 | 3 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,176 of 2,500 discovered developers (1,324 awaiting measurement).
+- **Measured:** 1,177 of 2,500 discovered developers (1,323 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 17 of 144 in round 2.

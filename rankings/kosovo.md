@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/amiraliuks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amiraliuks/silent-hill-3-enhanced"><b>amiraliuks/silent-hill-3-enhanced</b></a><br><sub>Project that makes the PC version of Silent Hill 3 run properly on modern systems, with widescreen, 60 FPS, controller…</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
@@ -647,49 +647,49 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/UvejsGj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UvejsGj/Windfall"><b>UvejsGj/Windfall</b></a><br><sub>An AirDrop implementation for Windows, built from scratch by reverse-engineering the protocol. Interoperates with opend…</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">1</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/vjanz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vjanz/flask-serverless-template"><b>vjanz/flask-serverless-template</b></a><br><sub>A reusable template for the projects on Flask and Serverless Framework</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/eneshamzaj328.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneshamzaj328/OOP-To-Do-List-in-JS"><b>eneshamzaj328/OOP-To-Do-List-in-JS</b></a><br><sub>Simple OOP To-Do List in JavaScript</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/albeniskerqeli10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/albeniskerqeli10/Website-UI-Design"><b>albeniskerqeli10/Website-UI-Design</b></a><br><sub>⚡️ Modern UI Website design using only CSS and HTML and vectors from undraw.co⚡️</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/gentritabazi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gentritabazi/vuejs-adminkit-starter"><b>gentritabazi/vuejs-adminkit-starter</b></a><br><sub>Admin Kit Dashboard Starter In Vue Js.</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/EmirXK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EmirXK/bad_apple"><b>EmirXK/bad&#95;apple</b></a><br><sub>Bad Apple but it&#39;s rendered in ASCII</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
-<td><img src="https://github.com/edongashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edongashi/CommandlineChildVerbs"><b>edongashi/CommandlineChildVerbs</b></a><br><sub>Command parsing and IoC pattern for CLI apps</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">96</td>
-<td><img src="https://github.com/UvejsGj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UvejsGj/Windfall"><b>UvejsGj/Windfall</b></a><br><sub>An AirDrop implementation for Windows, built from scratch by reverse-engineering the protocol. Interoperates with opend…</sub></td>
+<td><img src="https://github.com/edongashi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edongashi/CommandlineChildVerbs"><b>edongashi/CommandlineChildVerbs</b></a><br><sub>Command parsing and IoC pattern for CLI apps</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">1</td>
 <td>C#</td>
@@ -736,14 +736,14 @@
 | TypeScript | 12 | █████ | 595 | #9 <a href="https://github.com/kutia-software-company/express-typescript-starter">kutia-software-company/express-typescri…</a> |
 | PHP | 9 | ███▊ | 1.0k | #3 <a href="https://github.com/kutia-software-company/larafirebase">kutia-software-company/larafirebase</a> |
 | JavaScript | 9 | ███▊ | 497 | #8 <a href="https://github.com/Eltion/Facebook-SSL-Pinning-Bypass">Eltion/Facebook-SSL-Pinning-Bypass</a> |
-| C# | 7 | ███ | 283 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
+| C# | 7 | ███ | 284 | #24 <a href="https://github.com/ledjon-behluli/OrleanSpaces">ledjon-behluli/OrleanSpaces</a> |
 | Swift | 6 | ██▌ | 196 | #33 <a href="https://github.com/egzonpllana/interactive-image-view-ios">egzonpllana/interactive-image-view-ios</a> |
 | CSS | 6 | ██▌ | 150 | #27 <a href="https://github.com/gentritabazi/vuejs-soft-ui-starter">gentritabazi/vuejs-soft-ui-starter</a> |
 | Java | 5 | ██▏ | 229 | #14 <a href="https://github.com/majlindavdylaj/ChatAppTutorial">majlindavdylaj/ChatAppTutorial</a> |
 | No language detected | 4 | █▋ | 1.3k | #1 <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers">arddluma/awesome-list-rpc-nodes-provide…</a> |
 | Go | 4 | █▋ | 971 | #2 <a href="https://github.com/kujtimiihoxha/kit">kujtimiihoxha/kit</a> |
 | Vue | 4 | █▋ | 286 | #10 <a href="https://github.com/Jettonn/originui-vue">Jettonn/originui-vue</a> |
-| C++ | 3 | █▎ | 77 | #45 <a href="https://github.com/amiraliuks/silent-hill-3-enhanced">amiraliuks/silent-hill-3-enhanced</a> |
+| C++ | 3 | █▎ | 78 | #45 <a href="https://github.com/amiraliuks/silent-hill-3-enhanced">amiraliuks/silent-hill-3-enhanced</a> |
 | HTML | 2 | ▉ | 68 | #43 <a href="https://github.com/lendk/Lint-HTML-with-SCSS-CSS">lendk/Lint-HTML-with-SCSS-CSS</a> |
 | Dart | 2 | ▉ | 39 | #65 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | C | 2 | ▉ | 36 | #71 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |

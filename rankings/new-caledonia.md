@@ -192,30 +192,30 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/schemacrawler-deb"><b>adriens/schemacrawler-deb</b></a><br><sub>Debian package for schemacrawler</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">3</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/ellisp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisp/frs-r-package"><b>ellisp/frs-r-package</b></a><br><sub>R package for miscellaneous functions associated with Peter&#39;s Stats Stuff</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/sidneywm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidneywm/iconic-multiselect"><b>sidneywm/iconic-multiselect</b></a><br><sub>📝 A multiselect component in Pure JS - Compatible with IE11</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/pmietlicki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pmietlicki/docker-sogo-from-sources"><b>pmietlicki/docker-sogo-from-sources</b></a></td>
 <td align="right"><b>10</b></td>
-<td align="right">4</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/schemacrawler-deb"><b>adriens/schemacrawler-deb</b></a><br><sub>Debian package for schemacrawler</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">3</td>
+<td align="right">5</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | █████▌ | 118 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
 | Python | 10 | ████▎ | 177 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
 | HTML | 7 | ███ | 250 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
-| Shell | 7 | ███ | 62 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
+| Shell | 7 | ███ | 63 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
 | C | 6 | ██▌ | 41 | #34 <a href="https://github.com/loxK/kernel-hero">loxK/kernel-hero</a> |
 | No language detected | 5 | ██▏ | 58 | #19 <a href="https://github.com/adriens/ollama-models">adriens/ollama-models</a> |
 | C++ | 4 | █▋ | 29 | #22 <a href="https://github.com/loxK/android_device_htc_hero">loxK/android&#95;device&#95;htc&#95;hero</a> |

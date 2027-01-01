@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/damienmaguire"><img src="https://avatars.githubusercontent.com/u/9742117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damienmaguire"><b>Damien Maguire</b></a><br><sub>&#64;damienmaguire</sub></td>
-<td align="right"><b>1,115</b></td>
+<td align="right"><b>1,116</b></td>
 <td align="right">116</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -1079,12 +1079,12 @@
 | 437 | [Amine Remache](https://github.com/amineremache) <sub>&#64;amineremache</sub> | **94** | 38 | <sub>Dublin, Ireland</sub> |
 | 438 | [Enda Mullally](https://github.com/enda-mullally) <sub>&#64;enda-mullally</sub> | **94** | 7 | <sub>Ireland</sub> |
 | 439 | [CJ](https://github.com/CjS77) <sub>&#64;CjS77</sub> | **93** | 82 | <sub>Ireland</sub> |
-| 440 | [Dave Hunt](https://github.com/climberhunt) <sub>&#64;climberhunt</sub> | **93** | 21 | <sub>Ireland</sub> |
-| 441 | [Jason Rogena](https://github.com/jasonrogena) <sub>&#64;jasonrogena</sub> | **92** | 84 | <sub>Dublin, Ireland</sub> |
-| 442 | [Shahjada Talukdar](https://github.com/destromas1) <sub>&#64;destromas1</sub> | **92** | 62 | <sub>Ireland</sub> |
-| 443 | [Théo Morales](https://github.com/DubiousCactus) <sub>&#64;DubiousCactus</sub> | **92** | 54 | <sub>Dublin, Ireland</sub> |
-| 444 | [Edgar Zavala](https://github.com/ezavile) <sub>&#64;ezavile</sub> | **92** | 30 | <sub>Dublin, Ireland</sub> |
-| 445 | [PluMGMK](https://github.com/PluMGMK) <sub>&#64;PluMGMK</sub> | **92** | 30 | <sub>Ireland</sub> |
+| 440 | [PluMGMK](https://github.com/PluMGMK) <sub>&#64;PluMGMK</sub> | **93** | 30 | <sub>Ireland</sub> |
+| 441 | [Dave Hunt](https://github.com/climberhunt) <sub>&#64;climberhunt</sub> | **93** | 21 | <sub>Ireland</sub> |
+| 442 | [Jason Rogena](https://github.com/jasonrogena) <sub>&#64;jasonrogena</sub> | **92** | 84 | <sub>Dublin, Ireland</sub> |
+| 443 | [Shahjada Talukdar](https://github.com/destromas1) <sub>&#64;destromas1</sub> | **92** | 62 | <sub>Ireland</sub> |
+| 444 | [Théo Morales](https://github.com/DubiousCactus) <sub>&#64;DubiousCactus</sub> | **92** | 54 | <sub>Dublin, Ireland</sub> |
+| 445 | [Edgar Zavala](https://github.com/ezavile) <sub>&#64;ezavile</sub> | **92** | 30 | <sub>Dublin, Ireland</sub> |
 | 446 | [Chenhe](https://github.com/ichenhe) <sub>&#64;ichenhe</sub> | **92** | 25 | <sub>Ireland</sub> |
 | 447 | [Brian King](https://github.com/brianking) <sub>&#64;brianking</sub> | **92** | 20 | <sub>Ireland</sub> |
 | 448 | [Philip Cardiff](https://github.com/philipcardiff) <sub>&#64;philipcardiff</sub> | **91** | 56 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

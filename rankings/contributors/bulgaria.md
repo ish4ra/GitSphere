@@ -1049,12 +1049,12 @@
 | 213 | [Stanimira Vlaeva](https://github.com/sis0k0) <sub>&#64;sis0k0</sub> | **559** | 425 | 103 | 16 | 1 |
 | 214 | [Ivan Ivanov](https://github.com/0xivanov) <sub>&#64;0xivanov</sub> | **557** | 421 | 60 | 61 | 7 |
 | 215 | [varosi](https://github.com/varosi) <sub>&#64;varosi</sub> | **551** | 547 | 1 | 0 | 1 |
-| 216 | [Bigisoft](https://github.com/Bigisoft) <sub>&#64;Bigisoft</sub> | **540** | 510 | 8 | 0 | 2 |
-| 217 | [Antonov-S](https://github.com/Antonov-S) <sub>&#64;Antonov-S</sub> | **539** | 510 | 24 | 0 | 1 |
-| 218 | [Dimitar Raychev](https://github.com/dimitarraychev) <sub>&#64;dimitarraychev</sub> | **538** | 514 | 0 | 0 | 3 |
-| 219 | [Tony Ganchev](https://github.com/tonyganchev) <sub>&#64;tonyganchev</sub> | **535** | 351 | 131 | 4 | 3 |
-| 220 | [Venedykt](https://github.com/ChewBaccaYeti) <sub>&#64;ChewBaccaYeti</sub> | **526** | 515 | 1 | 4 | 0 |
-| 221 | [Dimitar](https://github.com/bulgariamitko) <sub>&#64;bulgariamitko</sub> | **526** | 486 | 19 | 0 | 0 |
+| 216 | [Dimitar](https://github.com/bulgariamitko) <sub>&#64;bulgariamitko</sub> | **545** | 504 | 19 | 0 | 0 |
+| 217 | [Bigisoft](https://github.com/Bigisoft) <sub>&#64;Bigisoft</sub> | **540** | 510 | 8 | 0 | 2 |
+| 218 | [Antonov-S](https://github.com/Antonov-S) <sub>&#64;Antonov-S</sub> | **539** | 510 | 24 | 0 | 1 |
+| 219 | [Dimitar Raychev](https://github.com/dimitarraychev) <sub>&#64;dimitarraychev</sub> | **538** | 514 | 0 | 0 | 3 |
+| 220 | [Tony Ganchev](https://github.com/tonyganchev) <sub>&#64;tonyganchev</sub> | **535** | 351 | 131 | 4 | 3 |
+| 221 | [Venedykt](https://github.com/ChewBaccaYeti) <sub>&#64;ChewBaccaYeti</sub> | **526** | 515 | 1 | 4 | 0 |
 | 222 | [Ivan Arabadzhiyski](https://github.com/18ivan18) <sub>&#64;18ivan18</sub> | **523** | 363 | 19 | 3 | 132 |
 | 223 | [Alexander Gekov](https://github.com/alexander-gekov) <sub>&#64;alexander-gekov</sub> | **523** | 217 | 141 | 144 | 0 |
 | 224 | [Daniil Halytskyi](https://github.com/haldaniko) <sub>&#64;haldaniko</sub> | **519** | 492 | 2 | 1 | 0 |
@@ -1355,23 +1355,23 @@
 | 503 | [Denis Dinkov](https://github.com/Denis-Dinkov) <sub>&#64;Denis-Dinkov</sub> | **148** | 139 | 3 | 0 | 0 |
 | 504 | [JNedelinov](https://github.com/JNedelinov) <sub>&#64;JNedelinov</sub> | **148** | 136 | 0 | 0 | 0 |
 | 505 | [Georgi Terziev](https://github.com/GeorgiTerziev02) <sub>&#64;GeorgiTerziev02</sub> | **147** | 146 | 0 | 0 | 0 |
-| 506 | [Vasil Kolev](https://github.com/krokodilerian) <sub>&#64;krokodilerian</sub> | **144** | 135 | 2 | 0 | 6 |
-| 507 | [Vrab1ca](https://github.com/Vrab1ca) <sub>&#64;Vrab1ca</sub> | **144** | 129 | 2 | 0 | 0 |
-| 508 | [Martin Dobrev](https://github.com/RAMTO) <sub>&#64;RAMTO</sub> | **143** | 124 | 8 | 0 | 0 |
-| 509 | [Dobromir](https://github.com/dvelkow) <sub>&#64;dvelkow</sub> | **143** | 109 | 22 | 0 | 0 |
-| 510 | [Martin Dimitrov](https://github.com/sachmata) <sub>&#64;sachmata</sub> | **142** | 129 | 1 | 0 | 0 |
-| 511 | [Ivo Petkov](https://github.com/ivopetkov) <sub>&#64;ivopetkov</sub> | **141** | 141 | 0 | 0 | 0 |
-| 512 | [Mustafa Buhov](https://github.com/MustyX23) <sub>&#64;MustyX23</sub> | **141** | 83 | 35 | 5 | 6 |
-| 513 | [Georgi Dobrishinov](https://github.com/dobrishinov) <sub>&#64;dobrishinov</sub> | **141** | 76 | 1 | 0 | 45 |
-| 514 | [Kiril Pecev](https://github.com/KirilPecev) <sub>&#64;KirilPecev</sub> | **140** | 140 | 0 | 0 | 0 |
-| 515 | [Simeon Mladenov](https://github.com/simo8902) <sub>&#64;simo8902</sub> | **140** | 120 | 5 | 0 | 0 |
-| 516 | [Noncho Savov](https://github.com/foumart) <sub>&#64;foumart</sub> | **139** | 136 | 1 | 0 | 0 |
-| 517 | [Todor Mitev](https://github.com/siper92) <sub>&#64;siper92</sub> | **139** | 135 | 0 | 0 | 0 |
-| 518 | [Georgi Atanasov](https://github.com/nigosto) <sub>&#64;nigosto</sub> | **139** | 131 | 0 | 0 | 0 |
-| 519 | [Stanimir Bonev](https://github.com/bonev-st) <sub>&#64;bonev-st</sub> | **139** | 118 | 5 | 0 | 1 |
-| 520 | [Hristo Anastasov](https://github.com/hanastasov) <sub>&#64;hanastasov</sub> | **139** | 89 | 17 | 22 | 11 |
-| 521 | [Kiril Kaloyanov](https://github.com/KirilKaloyanov) <sub>&#64;KirilKaloyanov</sub> | **139** | 83 | 31 | 1 | 20 |
-| 522 | [Yavor Radulov](https://github.com/raduloov) <sub>&#64;raduloov</sub> | **138** | 131 | 0 | 0 | 0 |
+| 506 | [Vrab1ca](https://github.com/Vrab1ca) <sub>&#64;Vrab1ca</sub> | **144** | 129 | 2 | 0 | 0 |
+| 507 | [Martin Dobrev](https://github.com/RAMTO) <sub>&#64;RAMTO</sub> | **143** | 124 | 8 | 0 | 0 |
+| 508 | [Dobromir](https://github.com/dvelkow) <sub>&#64;dvelkow</sub> | **143** | 109 | 22 | 0 | 0 |
+| 509 | [Martin Dimitrov](https://github.com/sachmata) <sub>&#64;sachmata</sub> | **142** | 129 | 1 | 0 | 0 |
+| 510 | [Ivo Petkov](https://github.com/ivopetkov) <sub>&#64;ivopetkov</sub> | **141** | 141 | 0 | 0 | 0 |
+| 511 | [Mustafa Buhov](https://github.com/MustyX23) <sub>&#64;MustyX23</sub> | **141** | 83 | 35 | 5 | 6 |
+| 512 | [Georgi Dobrishinov](https://github.com/dobrishinov) <sub>&#64;dobrishinov</sub> | **141** | 76 | 1 | 0 | 45 |
+| 513 | [Kiril Pecev](https://github.com/KirilPecev) <sub>&#64;KirilPecev</sub> | **140** | 140 | 0 | 0 | 0 |
+| 514 | [Simeon Mladenov](https://github.com/simo8902) <sub>&#64;simo8902</sub> | **140** | 120 | 5 | 0 | 0 |
+| 515 | [Noncho Savov](https://github.com/foumart) <sub>&#64;foumart</sub> | **139** | 136 | 1 | 0 | 0 |
+| 516 | [Todor Mitev](https://github.com/siper92) <sub>&#64;siper92</sub> | **139** | 135 | 0 | 0 | 0 |
+| 517 | [Georgi Atanasov](https://github.com/nigosto) <sub>&#64;nigosto</sub> | **139** | 131 | 0 | 0 | 0 |
+| 518 | [Stanimir Bonev](https://github.com/bonev-st) <sub>&#64;bonev-st</sub> | **139** | 118 | 5 | 0 | 1 |
+| 519 | [Hristo Anastasov](https://github.com/hanastasov) <sub>&#64;hanastasov</sub> | **139** | 89 | 17 | 22 | 11 |
+| 520 | [Kiril Kaloyanov](https://github.com/KirilKaloyanov) <sub>&#64;KirilKaloyanov</sub> | **139** | 83 | 31 | 1 | 20 |
+| 521 | [Yavor Radulov](https://github.com/raduloov) <sub>&#64;raduloov</sub> | **138** | 131 | 0 | 0 | 0 |
+| 522 | [Vasil Kolev](https://github.com/krokodilerian) <sub>&#64;krokodilerian</sub> | **138** | 130 | 2 | 0 | 5 |
 | 523 | [Nikolay Nikolaev](https://github.com/nickolaev) <sub>&#64;nickolaev</sub> | **138** | 78 | 30 | 10 | 11 |
 | 524 | [Georgi Angelov](https://github.com/Gogo200202) <sub>&#64;Gogo200202</sub> | **137** | 122 | 7 | 0 | 0 |
 | 525 | [Adam Ayash](https://github.com/AdamAyash) <sub>&#64;AdamAyash</sub> | **137** | 103 | 10 | 6 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,423 of 2,454 discovered developers (1,031 awaiting measurement).
+- **Measured:** 1,423 of 2,453 discovered developers (1,030 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 140 in round 1.

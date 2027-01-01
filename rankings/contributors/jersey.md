@@ -674,7 +674,7 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/timkrins"><img src="https://avatars.githubusercontent.com/u/531798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timkrins"><b>Tim Krins</b></a><br><sub>&#64;timkrins · 27 followers</sub></td>
+<td><a href="https://github.com/timkrins"><img src="https://avatars.githubusercontent.com/u/531798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timkrins"><b>Tim Krins</b></a><br><sub>&#64;timkrins · 26 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">35</td>
 <td align="right">0</td>

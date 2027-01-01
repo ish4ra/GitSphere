@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/c10udburst-discord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/c10udburst-discord/vendetta-plugins"><b>c10udburst-discord/vendetta-plugins</b></a></td>
 <td align="right"><b>4</b></td>
-<td align="right">11</td>
+<td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>

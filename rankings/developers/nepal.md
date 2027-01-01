@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/kzwkt"><img src="https://avatars.githubusercontent.com/u/9437935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kzwkt"><b>kzwkt</b></a><br><sub>&#64;kzwkt</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">1,230</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/sumanashrestha"><img src="https://avatars.githubusercontent.com/u/166157818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sumanashrestha"><b>Sumana Shrestha</b></a><br><sub>&#64;sumanashrestha</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">0</td>
 <td><sub>Kathmandu</sub></td>
 </tr>
@@ -826,15 +826,15 @@
 | 192 | [Nalem7](https://github.com/nabim777) <sub>&#64;nabim777</sub> | **100** | 41 | <sub>Nepal</sub> |
 | 193 | [Shooman Khatri](https://github.com/ShoomanKhatri) <sub>&#64;ShoomanKhatri</sub> | **98** | 142 | <sub>Kathmandu, Nepal</sub> |
 | 194 | [Sabin Subedi](https://github.com/Sabin-Subedi) <sub>&#64;Sabin-Subedi</sub> | **97** | 112 | <sub>kathmandu,Nepal</sub> |
-| 195 | [Neeraj Lamsal](https://github.com/objecthuman) <sub>&#64;objecthuman</sub> | **97** | 69 | <sub>Kathmandu,Nepal</sub> |
+| 195 | [Neeraj Lamsal](https://github.com/objecthuman) <sub>&#64;objecthuman</sub> | **97** | 70 | <sub>Kathmandu,Nepal</sub> |
 | 196 | [Jeet Saru](https://github.com/JeetSaru) <sub>&#64;JeetSaru</sub> | **97** | 16 | <sub>Butwal, Nepal</sub> |
 | 197 | [Hridaya Prajapati](https://github.com/hridaya2004) <sub>&#64;hridaya2004</sub> | **97** | 13 | <sub>Nepal</sub> |
 | 198 | [Mukesh Kumar Chaudhary](https://github.com/mukezhz) <sub>&#64;mukezhz</sub> | **97** | 0 | <sub>Kathmandu</sub> |
 | 199 | [Banshaj Paudel (Bhairu)](https://github.com/Banshaj-Paudel) <sub>&#64;Banshaj-Paudel</sub> | **96** | 47 | <sub>Kathmandu, Nepal</sub> |
-| 200 | [Ojesh Manandhar](https://github.com/OjeshManandhar) <sub>&#64;OjeshManandhar</sub> | **95** | 64 | <sub>Kathmandu, Nepal</sub> |
-| 201 | [Sajid Ansari](https://github.com/SajidAnTechie) <sub>&#64;SajidAnTechie</sub> | **95** | 52 | <sub>Kathmandu, Nepal</sub> |
-| 202 | [Pratik Karki](https://github.com/prertik) <sub>&#64;prertik</sub> | **94** | 87 | <sub>Kathmandu,Nepal</sub> |
-| 203 | [Nischal Shakya](https://github.com/Nischal2015) <sub>&#64;Nischal2015</sub> | **94** | 72 | <sub>Kathmandu, Nepal</sub> |
+| 200 | [Nischal Shakya](https://github.com/Nischal2015) <sub>&#64;Nischal2015</sub> | **95** | 72 | <sub>Kathmandu, Nepal</sub> |
+| 201 | [Ojesh Manandhar](https://github.com/OjeshManandhar) <sub>&#64;OjeshManandhar</sub> | **95** | 64 | <sub>Kathmandu, Nepal</sub> |
+| 202 | [Sajid Ansari](https://github.com/SajidAnTechie) <sub>&#64;SajidAnTechie</sub> | **95** | 52 | <sub>Kathmandu, Nepal</sub> |
+| 203 | [Pratik Karki](https://github.com/prertik) <sub>&#64;prertik</sub> | **94** | 87 | <sub>Kathmandu,Nepal</sub> |
 | 204 | [Sudip Parajuli](https://github.com/sudipnext) <sub>&#64;sudipnext</sub> | **94** | 67 | <sub>Nepal</sub> |
 | 205 | [Sahil Khadka](https://github.com/sahilxkhadka) <sub>&#64;sahilxkhadka</sub> | **94** | 35 | <sub>Kathmandu, Nepal</sub> |
 | 206 | [peshal](https://github.com/curtainteddy) <sub>&#64;curtainteddy</sub> | **94** | 17 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

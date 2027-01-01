@@ -79,7 +79,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.6k | <sub>&#64;sealsoro · 446</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟢 1,000 | 5.4k | <sub>&#64;Langageneo · 400</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 379</sub> |
-| 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 228</sub> |
+| 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.2k | <sub>&#64;tahaelfitouri · 226</sub> |
 | 30 | 🇸🇸 [South Sudan](./south-sudan.md) | 🟢 397 | 4.0k | <sub>&#64;samccone · 2.3k</sub> |
 | 31 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟢 825 | 3.7k | <sub>&#64;lshariprasad · 1.8k</sub> |
 | 32 | 🇧🇫 [Burkina Faso](./burkina-faso.md) | 🟢 1,000 | 3.6k | <sub>&#64;Yonaba · 375</sub> |
@@ -108,7 +108,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 55 | 🇸🇭 [St. Helena](./st-helena.md) | 🟢 38 | 98 | <sub>&#64;Gabegi · 27</sub> |
 | 56 | 🇾🇹 [Mayotte](./mayotte.md) | 🟢 67 | 96 | <sub>&#64;beeraw · 32</sub> |
 | 57 | 🇪🇭 [Western Sahara](./western-sahara.md) | 🟢 22 | 60 | <sub>&#64;suzuya1331 · 30</sub> |
-| 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 52 | 44 | <sub>&#64;soirfaneabdallah · 10</sub> |
+| 58 | 🇰🇲 [Comoros](./comoros.md) | 🟢 52 | 46 | <sub>&#64;soirfaneabdallah · 12</sub> |
 | 59 | 🇪🇷 [Eritrea](./eritrea.md) | 🟢 28 | 32 | <sub>&#64;afatinong · 8</sub> |
 
 ### 🌏 Asia
@@ -160,7 +160,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟢 1,000 | 7.5k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 6.1k | <sub>&#64;Lienol · 955</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 792 | 4.6k | <sub>&#64;kemal-atayev · 246</sub> |
-| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.2k | <sub>&#64;RahimovAbdurahmon · 286</sub> |
+| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.1k | <sub>&#64;RahimovAbdurahmon · 286</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 722</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 209</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 622</sub> |

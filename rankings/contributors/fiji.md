@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/LangfordKuo"><img src="https://avatars.githubusercontent.com/u/77762632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LangfordKuo"><b>Langford</b></a><br><sub>&#64;LangfordKuo · 4 followers</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">284</td>
+<td align="right"><b>297</b></td>
+<td align="right">281</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>

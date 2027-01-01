@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/Gblack98"><img src="https://avatars.githubusercontent.com/u/76962264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gblack98"><b>Ibrahima Gabar Diop</b></a><br><sub>&#64;Gblack98</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>88</b></td>
 <td align="right">65</td>
 <td><sub>Thies, Senegal</sub></td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/lodjim"><img src="https://avatars.githubusercontent.com/u/60322462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lodjim"><b>Djim Momar Lo</b></a><br><sub>&#64;lodjim</sub></td>
 <td align="right"><b>74</b></td>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><sub>senegal</sub></td>
 </tr>
 <tr>

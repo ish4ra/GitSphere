@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ab3masta"><img src="https://avatars.githubusercontent.com/u/57944650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ab3masta"><b>Abdou Abarchi Aboubacar</b></a><br><sub>&#64;ab3masta</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">60</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>
@@ -290,80 +290,80 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><img src="https://avatars.githubusercontent.com/u/245087319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><b>Abdoulrazak Moustapha Souley</b></a><br><sub>&#64;moustaphasouleyabdoulrazak739-star</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">11</td>
-<td><sub>Niamey Niger</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/lepronet85"><img src="https://avatars.githubusercontent.com/u/85879837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepronet85"><b>Soumanou Salifou Abdoul azize</b></a><br><sub>&#64;lepronet85</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">67</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/ramanesdr"><img src="https://avatars.githubusercontent.com/u/98531797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramanesdr"><b>Abdourahamane Saley Haougui</b></a><br><sub>&#64;ramanesdr</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">46</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/MasubaCoder10"><img src="https://avatars.githubusercontent.com/u/124436859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MasubaCoder10"><b>MasubaCoder</b></a><br><sub>&#64;MasubaCoder10</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">43</td>
 <td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Issoufouiha"><img src="https://avatars.githubusercontent.com/u/124552114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Issoufouiha"><b>Ayouba Issoufou</b></a><br><sub>&#64;Issoufouiha</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">39</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/hmandela"><img src="https://avatars.githubusercontent.com/u/33883241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmandela"><b>Mandela HOUNGNIBO</b></a><br><sub>&#64;hmandela</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">25</td>
 <td><sub>Niamey, NIGER</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Dickson2020"><img src="https://avatars.githubusercontent.com/u/75673864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dickson2020"><b>Dickson</b></a><br><sub>&#64;Dickson2020</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">13</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Szumir"><img src="https://avatars.githubusercontent.com/u/69767301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Szumir"><b>Szumir</b></a><br><sub>&#64;Szumir</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/CS-IMMS"><img src="https://avatars.githubusercontent.com/u/64371436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CS-IMMS"><b>Ismael Mahamadou Moussa</b></a><br><sub>&#64;CS-IMMS</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">62</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Brahmahamadou"><img src="https://avatars.githubusercontent.com/u/124585116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brahmahamadou"><b>Brahmahamadou</b></a><br><sub>&#64;Brahmahamadou</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">57</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Le0Staf"><img src="https://avatars.githubusercontent.com/u/118734071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Le0Staf"><b>Leo Staf</b></a><br><sub>&#64;Le0Staf</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">25</td>
 <td><sub>Niger</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><img src="https://avatars.githubusercontent.com/u/245087319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moustaphasouleyabdoulrazak739-star"><b>Abdoulrazak Moustapha Souley</b></a><br><sub>&#64;moustaphasouleyabdoulrazak739-star</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">11</td>
+<td><sub>Niamey Niger</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -381,45 +381,45 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/Carbouba"><img src="https://avatars.githubusercontent.com/u/173389986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carbouba"><b>BOUBACAR MAMANE SANI CHEFFOU</b></a><br><sub>&#64;Carbouba</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">11</td>
+<td><sub>Niamey-Niger</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/F3T1W"><img src="https://avatars.githubusercontent.com/u/45319119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/F3T1W"><b>Vlad Matiushin</b></a><br><sub>&#64;F3T1W</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Zinder, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/mamariam"><img src="https://avatars.githubusercontent.com/u/124029399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamariam"><b>Mariam</b></a><br><sub>&#64;mamariam</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/professeur01"><img src="https://avatars.githubusercontent.com/u/124563602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/professeur01"><b>Awalou Massaoudou</b></a><br><sub>&#64;professeur01</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">47</td>
 <td><sub>Niamey/Niger</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Mamadousalifou"><img src="https://avatars.githubusercontent.com/u/83241011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadousalifou"><b>Mscodeur</b></a><br><sub>&#64;Mamadousalifou</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">41</td>
 <td><sub>Niger(Niamey)</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Abokai"><img src="https://avatars.githubusercontent.com/u/80283864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abokai"><b>ABOKAI</b></a><br><sub>&#64;Abokai</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">14</td>
 <td><sub>Niamey,Niger</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/Carbouba"><img src="https://avatars.githubusercontent.com/u/173389986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carbouba"><b>BOUBACAR MAMANE SANI CHEFFOU</b></a><br><sub>&#64;Carbouba</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">12</td>
-<td><sub>Niamey-Niger</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1187,7 +1187,7 @@
 | Niamey | 178 | ████████ | #2 <a href="https://github.com/kodjodevf">&#64;kodjodevf</a> |
 | Niamey-Niger | 25 | █▏ | #14 <a href="https://github.com/ab3masta">&#64;ab3masta</a> |
 | Niamey Niger | 17 | ▊ | #30 <a href="https://github.com/Transega">&#64;Transega</a> |
-| Zinder | 10 | ▌ | #52 <a href="https://github.com/F3T1W">&#64;F3T1W</a> |
+| Zinder | 10 | ▌ | #53 <a href="https://github.com/F3T1W">&#64;F3T1W</a> |
 | Tahoua | 8 | ▍ | #64 <a href="https://github.com/AbdoulRDaddy">&#64;AbdoulRDaddy</a> |
 | Maradi | 5 | ▎ | #4 <a href="https://github.com/sabiou">&#64;sabiou</a> |
 | Niamey - Niger | 5 | ▎ | #234 <a href="https://github.com/kylsoft">&#64;kylsoft</a> |

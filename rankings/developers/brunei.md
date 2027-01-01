@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/izdiwho"><img src="https://avatars.githubusercontent.com/u/5587598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izdiwho"><b>Iz</b></a><br><sub>&#64;izdiwho</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">8</td>
 <td><sub>Brunei</sub></td>
 </tr>

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:03:28.920Z",
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
-"termIndex": 47,
-"specIndex": 0,
-"active": {"term":"Sidi Bel Abbes","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T09:11:18.833Z","stats":{"pages":1}},
+"termIndex": 49,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":577,"pages":489,"accounts":16939},
-"updatedAt": "2027-01-01T09:11:18.833Z"
+"stats": {"requests":583,"pages":495,"accounts":17091},
+"updatedAt": "2027-01-01T11:09:08.061Z"
 }

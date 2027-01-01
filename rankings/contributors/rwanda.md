@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,917 followers</sub></td>
+<td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144 · 1,918 followers</sub></td>
 <td align="right"><b>1,463</b></td>
 <td align="right">1,347</td>
 <td align="right">24</td>
@@ -938,19 +938,19 @@
 | 102 | [Fulgence](https://github.com/IraduFulgence) <sub>&#64;IraduFulgence</sub> | **894** | 814 | 66 | 0 | 2 |
 | 103 | [Ssozi Jamillah](https://github.com/sjamillah) <sub>&#64;sjamillah</sub> | **891** | 791 | 80 | 1 | 0 |
 | 104 | [Uwase Sandra](https://github.com/LFGA-10) <sub>&#64;LFGA-10</sub> | **886** | 782 | 4 | 1 | 0 |
-| 105 | [NIYONSHUTI Emmanuel](https://github.com/EmmanuelNiyonshuti) <sub>&#64;EmmanuelNiyonshuti</sub> | **868** | 692 | 74 | 32 | 12 |
-| 106 | [Kingsley Kipkoech](https://github.com/kingsleykipkoech) <sub>&#64;kingsleykipkoech</sub> | **865** | 805 | 16 | 1 | 1 |
-| 107 | [Robert](https://github.com/NIRoberto) <sub>&#64;NIRoberto</sub> | **848** | 825 | 9 | 0 | 0 |
-| 108 | [Bénise Rukundo Gihozo](https://github.com/RUKUNDO7) <sub>&#64;RUKUNDO7</sub> | **837** | 808 | 2 | 0 | 0 |
-| 109 | [Christian MUCYO](https://github.com/Mucyo-chris) <sub>&#64;Mucyo-chris</sub> | **837** | 771 | 42 | 0 | 3 |
-| 110 | [ntwari josue](https://github.com/JoshTalent) <sub>&#64;JoshTalent</sub> | **829** | 806 | 0 | 0 | 0 |
-| 111 | [Mugirase Emmanuel](https://github.com/descholar-ceo) <sub>&#64;descholar-ceo</sub> | **826** | 748 | 70 | 0 | 1 |
-| 112 | [Florien Niyongabo](https://github.com/wakaflorien) <sub>&#64;wakaflorien</sub> | **817** | 757 | 55 | 0 | 2 |
-| 113 | [Eddy Irasetsa](https://github.com/Eddydev-ALU) <sub>&#64;Eddydev-ALU</sub> | **816** | 727 | 68 | 0 | 0 |
-| 114 | [Bienvenu Cyuzuzo](https://github.com/bienvenudev) <sub>&#64;bienvenudev</sub> | **809** | 673 | 34 | 25 | 41 |
-| 115 | [Arnold Jabo Landry](https://github.com/jabo-arnold-landry) <sub>&#64;jabo-arnold-landry</sub> | **799** | 753 | 17 | 16 | 0 |
-| 116 | [Alain Pacifique UWENAYO](https://github.com/uwenayoallain) <sub>&#64;uwenayoallain</sub> | **797** | 772 | 10 | 0 | 2 |
-| 117 | [NIYOMWUNGERI Josue](https://github.com/njosuedev) <sub>&#64;njosuedev</sub> | **796** | 790 | 2 | 0 | 0 |
+| 105 | [NIYOMWUNGERI Josue](https://github.com/njosuedev) <sub>&#64;njosuedev</sub> | **871** | 865 | 2 | 0 | 0 |
+| 106 | [NIYONSHUTI Emmanuel](https://github.com/EmmanuelNiyonshuti) <sub>&#64;EmmanuelNiyonshuti</sub> | **868** | 692 | 74 | 32 | 12 |
+| 107 | [Kingsley Kipkoech](https://github.com/kingsleykipkoech) <sub>&#64;kingsleykipkoech</sub> | **865** | 805 | 16 | 1 | 1 |
+| 108 | [Robert](https://github.com/NIRoberto) <sub>&#64;NIRoberto</sub> | **848** | 825 | 9 | 0 | 0 |
+| 109 | [Bénise Rukundo Gihozo](https://github.com/RUKUNDO7) <sub>&#64;RUKUNDO7</sub> | **837** | 808 | 2 | 0 | 0 |
+| 110 | [Christian MUCYO](https://github.com/Mucyo-chris) <sub>&#64;Mucyo-chris</sub> | **837** | 771 | 42 | 0 | 3 |
+| 111 | [ntwari josue](https://github.com/JoshTalent) <sub>&#64;JoshTalent</sub> | **829** | 806 | 0 | 0 | 0 |
+| 112 | [Mugirase Emmanuel](https://github.com/descholar-ceo) <sub>&#64;descholar-ceo</sub> | **826** | 748 | 70 | 0 | 1 |
+| 113 | [Florien Niyongabo](https://github.com/wakaflorien) <sub>&#64;wakaflorien</sub> | **817** | 757 | 55 | 0 | 2 |
+| 114 | [Eddy Irasetsa](https://github.com/Eddydev-ALU) <sub>&#64;Eddydev-ALU</sub> | **816** | 727 | 68 | 0 | 0 |
+| 115 | [Bienvenu Cyuzuzo](https://github.com/bienvenudev) <sub>&#64;bienvenudev</sub> | **809** | 673 | 34 | 25 | 41 |
+| 116 | [Arnold Jabo Landry](https://github.com/jabo-arnold-landry) <sub>&#64;jabo-arnold-landry</sub> | **799** | 753 | 17 | 16 | 0 |
+| 117 | [Alain Pacifique UWENAYO](https://github.com/uwenayoallain) <sub>&#64;uwenayoallain</sub> | **797** | 772 | 10 | 0 | 2 |
 | 118 | [Sostene Bananayo](https://github.com/Bananayosostene) <sub>&#64;Bananayosostene</sub> | **795** | 613 | 173 | 3 | 0 |
 | 119 | [Ange Uwizera](https://github.com/Ange290) <sub>&#64;Ange290</sub> | **782** | 767 | 7 | 0 | 0 |
 | 120 | [Izere Shema Leandre](https://github.com/leandre000) <sub>&#64;leandre000</sub> | **782** | 711 | 46 | 0 | 0 |

@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Will-create"><b>Louis Bertson</b></a><br><sub>&#64;Will-create</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">120</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -129,24 +129,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">19</td>
-<td><sub>Koudougou, Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/wendtoinissaka"><img src="https://avatars.githubusercontent.com/u/150938876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wendtoinissaka"><b>wendtoinissaka</b></a><br><sub>&#64;wendtoinissaka</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">37</td>
 <td><sub>Ouagadougou, BURKINA FASO 🇧🇫❤️</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NockiDevTech"><b>Lankoande Enock</b></a><br><sub>&#64;NockiDevTech</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">42</td>
 <td><sub>Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Zangafigue"><img src="https://avatars.githubusercontent.com/u/205786929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangafigue"><b>Zangafigué Mathias TRAORE</b></a><br><sub>&#64;Zangafigue</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">19</td>
+<td><sub>Koudougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -178,24 +178,24 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">78</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/PANK4SS"><img src="https://avatars.githubusercontent.com/u/187225425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PANK4SS"><b>Pankassi Jean-Louis Rayane BICABA</b></a><br><sub>&#64;PANK4SS</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">9</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulturman"><b>Arnaud Bakyono</b></a><br><sub>&#64;kulturman</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">81</td>
 <td><sub>Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/ArielShadrac"><img src="https://avatars.githubusercontent.com/u/155587622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielShadrac"><b>Ouedraogo Fildouindé Ariel Shadrac</b></a><br><sub>&#64;ArielShadrac</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">78</td>
+<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1670,7 +1670,7 @@
 | Bobo-Dioulasso | 18 | ▍ | #148 <a href="https://github.com/SergeAlain96">&#64;SergeAlain96</a> |
 | Bobo Dioulasso | 12 | ▎ | #73 <a href="https://github.com/syounoussa">&#64;syounoussa</a> |
 | Ouagadougou Burkina Faso | 11 | ▎ | #89 <a href="https://github.com/Miracle-Zidouemba">&#64;Miracle-Zidouemba</a> |
-| Koudougou | 10 | ▏ | #16 <a href="https://github.com/Zangafigue">&#64;Zangafigue</a> |
+| Koudougou | 10 | ▏ | #18 <a href="https://github.com/Zangafigue">&#64;Zangafigue</a> |
 | Burkina-Faso | 7 | ▏ | #9 <a href="https://github.com/faso-dev">&#64;faso-dev</a> |
 | Ouagadougou (Burkina Faso) | 5 | ▏ | #1 <a href="https://github.com/Yonaba">&#64;Yonaba</a> |
 | Burkina Faso - Ouagadougou | 4 | ▏ | #12 <a href="https://github.com/bsrodrigue">&#64;bsrodrigue</a> |

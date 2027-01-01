@@ -784,9 +784,9 @@
 | 150 | [BuggerBag Team](https://github.com/BuggerBag) <sub>&#64;BuggerBag</sub> | **249** | 59 | <sub>Norway (softgroup) &#91;remote&#93; &amp; I…</sub> |
 | 151 | [Jørgen Schartum Dokken](https://github.com/jorgensd) <sub>&#64;jorgensd</sub> | **248** | 96 | <sub>Oslo</sub> |
 | 152 | [Terje Io](https://github.com/terjeio) <sub>&#64;terjeio</sub> | **248** | 38 | <sub>Norway</sub> |
-| 153 | [Fred](https://github.com/daster79) <sub>&#64;daster79</sub> | **247** | 144 | <sub>Norway</sub> |
+| 153 | [Fred](https://github.com/daster79) <sub>&#64;daster79</sub> | **246** | 144 | <sub>Norway</sub> |
 | 154 | [tebl](https://github.com/tebl) <sub>&#64;tebl</sub> | **245** | 62 | <sub>Norway</sub> |
-| 155 | [Andreas Nilsen](https://github.com/adde88) <sub>&#64;adde88</sub> | **239** | 256 | <sub>Norway</sub> |
+| 155 | [Andreas Nilsen](https://github.com/adde88) <sub>&#64;adde88</sub> | **239** | 257 | <sub>Norway</sub> |
 | 156 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **239** | 214 | <sub>Oslo, Norway</sub> |
 | 157 | [Vasiliy Ermolovich](https://github.com/nashby) <sub>&#64;nashby</sub> | **235** | 152 | <sub>Norway, Oslo</sub> |
 | 158 | [Erik Faye-Lund](https://github.com/kusma) <sub>&#64;kusma</sub> | **235** | 109 | <sub>Oslo, Norway</sub> |
@@ -799,9 +799,9 @@
 | 165 | [eju](https://github.com/uggedal) <sub>&#64;uggedal</sub> | **227** | 47 | <sub>Oslo, Norway</sub> |
 | 166 | [Thomas Lekanger](https://github.com/datagutt) <sub>&#64;datagutt</sub> | **226** | 142 | <sub>Oslo, Norway</sub> |
 | 167 | [Serdar](https://github.com/serdardurmus) <sub>&#64;serdardurmus</sub> | **226** | 24 | <sub>Oslo</sub> |
-| 168 | [Robert Smallshire](https://github.com/rob-smallshire) <sub>&#64;rob-smallshire</sub> | **225** | 142 | <sub>Oslo, Norway</sub> |
-| 169 | [Peter Salomonsen](https://github.com/petersalomonsen) <sub>&#64;petersalomonsen</sub> | **225** | 87 | <sub>Norway</sub> |
-| 170 | [Sinan Sarıkaya](https://github.com/sinansarikaya) <sub>&#64;sinansarikaya</sub> | **225** | 55 | <sub>Stavanger, Norway</sub> |
+| 168 | [Robert Smallshire](https://github.com/rob-smallshire) <sub>&#64;rob-smallshire</sub> | **225** | 143 | <sub>Oslo, Norway</sub> |
+| 169 | [Sinan Sarıkaya](https://github.com/sinansarikaya) <sub>&#64;sinansarikaya</sub> | **225** | 55 | <sub>Stavanger, Norway</sub> |
+| 170 | [Peter Salomonsen](https://github.com/petersalomonsen) <sub>&#64;petersalomonsen</sub> | **224** | 87 | <sub>Norway</sub> |
 | 171 | [Arfat Salman](https://github.com/ArfatSalman) <sub>&#64;ArfatSalman</sub> | **221** | 83 | <sub>Oslo</sub> |
 | 172 | [Christian Stigen Larsen](https://github.com/cslarsen) <sub>&#64;cslarsen</sub> | **221** | 83 | <sub>Sandnes, Norway</sub> |
 | 173 | [Tommy](https://github.com/tommyod) <sub>&#64;tommyod</sub> | **221** | 26 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

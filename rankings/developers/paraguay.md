@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">66</td>
+<td><sub>Asunción, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/fermellone"><img src="https://avatars.githubusercontent.com/u/38559436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fermellone"><b>Fernando Mellone</b></a><br><sub>&#64;fermellone</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">61</td>
 <td><sub>Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/juanhuttemann"><img src="https://avatars.githubusercontent.com/u/6674725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanhuttemann"><b>Juan Hüttemann</b></a><br><sub>&#64;juanhuttemann</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">66</td>
-<td><sub>Asunción, Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

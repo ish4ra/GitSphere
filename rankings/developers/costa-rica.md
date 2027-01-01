@@ -444,72 +444,72 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/david-marin-0xff"><img src="https://avatars.githubusercontent.com/u/239684065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-marin-0xff"><b>El&#95;Güero&#95;0xDEADC0DE</b></a><br><sub>&#64;david-marin-0xff</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">38</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/elpuas"><img src="https://avatars.githubusercontent.com/u/3707088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elpuas"><b>Alfredo Navas Fernandini</b></a><br><sub>&#64;elpuas</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">216</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/mikeguzman"><img src="https://avatars.githubusercontent.com/u/53465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikeguzman"><b>Maikol Guzmán Alán</b></a><br><sub>&#64;mikeguzman</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">25</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/alterx"><img src="https://avatars.githubusercontent.com/u/1593752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alterx"><b>Carlos Vega</b></a><br><sub>&#64;alterx</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">73</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/brav88"><img src="https://avatars.githubusercontent.com/u/36654323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brav88"><b>Braulio Sandi</b></a><br><sub>&#64;brav88</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">65</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/arturocr"><img src="https://avatars.githubusercontent.com/u/390770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arturocr"><b>Arturo Campos</b></a><br><sub>&#64;arturocr</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">40</td>
 <td><sub>Cartago, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/ronnycoding"><img src="https://avatars.githubusercontent.com/u/16639855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronnycoding"><b>Ronny Freites</b></a><br><sub>&#64;ronnycoding</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">238</td>
 <td><sub>San José, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/ErickOF"><img src="https://avatars.githubusercontent.com/u/22231306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickOF"><b>Erick Andrés Obregón Fonseca</b></a><br><sub>&#64;ErickOF</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">103</td>
 <td><sub>Cartago, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/g3ortega"><img src="https://avatars.githubusercontent.com/u/3050965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g3ortega"><b>Gerardo Ortega</b></a><br><sub>&#64;g3ortega</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">76</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/jgatjens"><img src="https://avatars.githubusercontent.com/u/1598461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgatjens"><b>Jairo Gätjens</b></a><br><sub>&#64;jgatjens</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">70</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/david-marin-0xff"><img src="https://avatars.githubusercontent.com/u/239684065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david-marin-0xff"><b>El&#95;Güero&#95;0xDEADC0DE</b></a><br><sub>&#64;david-marin-0xff</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">38</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 51 of 58 in round 1.
+- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 54 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

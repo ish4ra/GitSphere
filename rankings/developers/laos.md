@@ -736,8 +736,8 @@
 | 102 | [Z&#91;0&#93;NEN](https://github.com/Z0NEN) <sub>&#64;Z0NEN</sub> | **5** | 4 | <sub>Laos</sub> |
 | 103 | [Oudone Phengkhamlar](https://github.com/OudonePKL) <sub>&#64;OudonePKL</sub> | **4** | 73 | <sub>Vientiane, Laos</sub> |
 | 104 | [vilasone455](https://github.com/vilasone455) <sub>&#64;vilasone455</sub> | **4** | 42 | <sub>Laos</sub> |
-| 105 | [DevSin](https://github.com/Stylezaa) <sub>&#64;Stylezaa</sub> | **4** | 30 | <sub>Vientiane , LAOS</sub> |
-| 106 | [VTBCREATIVE](https://github.com/rbeer789) <sub>&#64;rbeer789</sub> | **4** | 26 | <sub>16w, Phonthong district Champas…</sub> |
+| 105 | [VTBCREATIVE](https://github.com/rbeer789) <sub>&#64;rbeer789</sub> | **4** | 30 | <sub>16w, Phonthong district Champas…</sub> |
+| 106 | [DevSin](https://github.com/Stylezaa) <sub>&#64;Stylezaa</sub> | **4** | 30 | <sub>Vientiane , LAOS</sub> |
 | 107 | [BirdKeonavong](https://github.com/Bird9249) <sub>&#64;Bird9249</sub> | **4** | 24 | <sub>Laos, Vientiane</sub> |
 | 108 | [clover576](https://github.com/clover576) <sub>&#64;clover576</sub> | **4** | 23 | <sub>Laos</sub> |
 | 109 | [Kiewlamphone SOUVANLIT](https://github.com/nokieng17) <sub>&#64;nokieng17</sub> | **4** | 22 | <sub>Vientiane, Laos</sub> |

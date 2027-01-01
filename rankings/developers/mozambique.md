@@ -949,8 +949,8 @@
 | 307 | [Leonel Chamanhonga](https://github.com/LeoChamanhonga) <sub>&#64;LeoChamanhonga</sub> | **10** | 52 | <sub>Manica, Mozambique</sub> |
 | 308 | [Nilvandro Muianga](https://github.com/nmuianga) <sub>&#64;nmuianga</sub> | **10** | 52 | <sub>Maputo</sub> |
 | 309 | [Leusio jose filimone](https://github.com/Leusiojosefilimone) <sub>&#64;Leusiojosefilimone</sub> | **10** | 27 | <sub>Inhambane Mozambique</sub> |
-| 310 | [Mutizo de J. Maita](https://github.com/Badfox16) <sub>&#64;Badfox16</sub> | **10** | 25 | <sub>Beira, Sofala, Mozambique</sub> |
-| 311 | [Niuro Orlando Gabriel Langa](https://github.com/Blaze380) <sub>&#64;Blaze380</sub> | **10** | 25 | <sub>Mozambique</sub> |
+| 310 | [Niuro Orlando Gabriel Langa](https://github.com/Blaze380) <sub>&#64;Blaze380</sub> | **10** | 26 | <sub>Mozambique</sub> |
+| 311 | [Mutizo de J. Maita](https://github.com/Badfox16) <sub>&#64;Badfox16</sub> | **10** | 25 | <sub>Beira, Sofala, Mozambique</sub> |
 | 312 | [Euclides Rosário De Azevedo](https://github.com/euclidesrosario) <sub>&#64;euclidesrosario</sub> | **10** | 25 | <sub>Mozambique,Maputo</sub> |
 | 313 | [Ussene C. Matato](https://github.com/ussenematato) <sub>&#64;ussenematato</sub> | **10** | 24 | <sub>Maputo, Mozambique</sub> |
 | 314 | [nicolasmuchate](https://github.com/nmmuchate) <sub>&#64;nmmuchate</sub> | **10** | 21 | <sub>Maputo,Mozambique</sub> |

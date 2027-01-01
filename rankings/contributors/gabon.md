@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 385</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 190</sub> |
+| <a href="../gabon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gabon.md">👥<br><sub>Developers</sub><br><sub>🟢 385</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 191</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>190</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>191</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–190
+### Ranks 101–191
 
 <details>
-<summary><b>Ranks 101–190</b></summary>
+<summary><b>Ranks 101–191</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1015,15 +1015,16 @@
 | 179 | [NZE NDONG LOREL JUNIOR](https://github.com/loreljunior) <sub>&#64;loreljunior</sub> | **1** | 0 | 0 | 0 | 0 |
 | 180 | [Masongo keka crepin](https://github.com/makecrepin) <sub>&#64;makecrepin</sub> | **1** | 0 | 0 | 0 | 0 |
 | 181 | [MAVOUNGOU Serge Murlain](https://github.com/MAVOUNGOU-Serge-Murlain) <sub>&#64;MAVOUNGOU-Serge-Murlain</sub> | **1** | 0 | 0 | 0 | 0 |
-| 182 | [MaxVortex👨💻](https://github.com/ndoatougoumax-design) <sub>&#64;ndoatougoumax-design</sub> | **1** | 0 | 0 | 0 | 0 |
-| 183 | [ASI CONSULTING](https://github.com/nicolassoule-ASI) <sub>&#64;nicolassoule-ASI</sub> | **1** | 0 | 0 | 0 | 0 |
-| 184 | [Redford Nkoghe](https://github.com/nkogheredford-stack) <sub>&#64;nkogheredford-stack</sub> | **1** | 0 | 0 | 0 | 0 |
-| 185 | [Papağan WonderWorld](https://github.com/papaganwonderworld) <sub>&#64;papaganwonderworld</sub> | **1** | 0 | 0 | 0 | 0 |
-| 186 | [Paul NKOGHE](https://github.com/PARON-1902) <sub>&#64;PARON-1902</sub> | **1** | 0 | 0 | 0 | 0 |
-| 187 | [prosturox](https://github.com/prosturox) <sub>&#64;prosturox</sub> | **1** | 0 | 0 | 0 | 0 |
-| 188 | [RODNELL ANGOUE](https://github.com/RODNEllANGOUE-cloud) <sub>&#64;RODNEllANGOUE-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
-| 189 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
-| 190 | [ZeusAmorin](https://github.com/ZeusAmorin) <sub>&#64;ZeusAmorin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 182 | [MBK Devs](https://github.com/MBKDevs) <sub>&#64;MBKDevs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [MaxVortex👨💻](https://github.com/ndoatougoumax-design) <sub>&#64;ndoatougoumax-design</sub> | **1** | 0 | 0 | 0 | 0 |
+| 184 | [ASI CONSULTING](https://github.com/nicolassoule-ASI) <sub>&#64;nicolassoule-ASI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 185 | [Redford Nkoghe](https://github.com/nkogheredford-stack) <sub>&#64;nkogheredford-stack</sub> | **1** | 0 | 0 | 0 | 0 |
+| 186 | [Papağan WonderWorld](https://github.com/papaganwonderworld) <sub>&#64;papaganwonderworld</sub> | **1** | 0 | 0 | 0 | 0 |
+| 187 | [Paul NKOGHE](https://github.com/PARON-1902) <sub>&#64;PARON-1902</sub> | **1** | 0 | 0 | 0 | 0 |
+| 188 | [prosturox](https://github.com/prosturox) <sub>&#64;prosturox</sub> | **1** | 0 | 0 | 0 | 0 |
+| 189 | [RODNELL ANGOUE](https://github.com/RODNEllANGOUE-cloud) <sub>&#64;RODNEllANGOUE-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
+| 190 | [Sevan Kedesh IKISSA PENDY](https://github.com/Sevan1110) <sub>&#64;Sevan1110</sub> | **1** | 0 | 0 | 0 | 0 |
+| 191 | [ZeusAmorin](https://github.com/ZeusAmorin) <sub>&#64;ZeusAmorin</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1085,7 +1086,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 382 of 385 discovered developers (3 awaiting measurement).
+- **Measured:** 383 of 385 discovered developers (2 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

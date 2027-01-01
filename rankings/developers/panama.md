@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">45</td>
+<td><sub>Panama City, Panama</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/codingtima"><img src="https://avatars.githubusercontent.com/u/103159028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codingtima"><b>Fatima</b></a><br><sub>&#64;codingtima</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/ArkoSammy12"><img src="https://avatars.githubusercontent.com/u/121594394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArkoSammy12"><b>James Villarreal</b></a><br><sub>&#64;ArkoSammy12</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">45</td>
-<td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

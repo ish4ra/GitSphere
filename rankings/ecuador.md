@@ -143,22 +143,22 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/gang-solutions-3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gang-solutions-3/waves-cla-bass"><b>gang-solutions-3/waves-cla-bass</b></a><br><sub>Waves CLA Bass is a bass processing plugin for Windows and macOS DAWs. Includes three-band EQ, compressor and sub-bass…</sub></td>
+<td align="right"><b>636</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/Avci-farai413.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avci-farai413/openrouter-sdk"><b>Avci-farai413/openrouter-sdk</b></a><br><sub>Streams chat completions and model listings across providers through a typed client library for Openrouter Sdk</sub></td>
 <td align="right"><b>594</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/kelechil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelechil/ik-multimedia-arc-system-4"><b>kelechil/ik-multimedia-arc-system-4</b></a><br><sub>IK Multimedia Arc System 4 is room correction software that measures your studio and applies a calibration filter to yo…</sub></td>
 <td align="right"><b>579</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/gang-solutions-3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gang-solutions-3/waves-cla-bass"><b>gang-solutions-3/waves-cla-bass</b></a><br><sub>Waves CLA Bass is a bass processing plugin for Windows and macOS DAWs. Includes three-band EQ, compressor and sub-bass…</sub></td>
-<td align="right"><b>576</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -761,7 +761,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 80 stars; 150 attributed candidates are tracked.
-- 87 multi-repository owners are queued for expansion.
+- 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

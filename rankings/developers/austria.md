@@ -800,7 +800,7 @@
 | 166 | [Mehmet Akif Cifci](https://github.com/themanoftalent) <sub>&#64;themanoftalent</sub> | **254** | 46 | <sub>Wien</sub> |
 | 167 | [Miklós Koren](https://github.com/korenmiklos) <sub>&#64;korenmiklos</sub> | **252** | 151 | <sub>Vienna</sub> |
 | 168 | [Benjamin Hackl](https://github.com/behackl) <sub>&#64;behackl</sub> | **252** | 36 | <sub>Graz, Austria</sub> |
-| 169 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **250** | 136 | <sub>Vienna, Austria</sub> |
+| 169 | [Anto Subash](https://github.com/antosubash) <sub>&#64;antosubash</sub> | **250** | 138 | <sub>Vienna, Austria</sub> |
 | 170 | [Markus Wein](https://github.com/cypher) <sub>&#64;cypher</sub> | **250** | 34 | <sub>Austria</sub> |
 | 171 | [Oskar Lang](https://github.com/rxsto) <sub>&#64;rxsto</sub> | **249** | 16 | <sub>Kufstein</sub> |
 | 172 | [Senior Full Stack Engineer](https://github.com/ericlewis966) <sub>&#64;ericlewis966</sub> | **248** | 69 | <sub>Viallch, Carinthia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

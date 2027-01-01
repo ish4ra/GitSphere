@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/meshahid973.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meshahid973/localtify"><b>meshahid973/localtify</b></a><br><sub>Spotify style local music player with playlists, downloads, Discord RPC, custom themes, and pixel-art covers.</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><img src="https://github.com/WDI-SEA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WDI-SEA/command-line-murder-mystery"><b>WDI-SEA/command-line-murder-mystery</b></a><br><sub>&#91;cli&#93;</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">774</td>
+<td align="right">773</td>
 <td>—</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 20 | ████████ | 301 | #17 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
+| JavaScript | 20 | ████████ | 302 | #17 <a href="https://github.com/FnrDev/slash-commands">FnrDev/slash-commands</a> |
 | Python | 15 | ██████ | 449 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
 | C# | 12 | ████▊ | 1.3k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
 | No language detected | 11 | ████▍ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |

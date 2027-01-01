@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;44 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;46 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/soirfaneabdallah"><img src="https://avatars.githubusercontent.com/u/204439368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soirfaneabdallah"><b>Abdallah Houmad SOIRFANE</b></a><br><sub>&#64;soirfaneabdallah</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">23</td>
+<td align="right"><b>12</b></td>
+<td align="right">22</td>
 <td><sub>Comores-Moroni</sub></td>
 </tr>
 <tr>
@@ -150,45 +150,45 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/uchahidi-arch"><img src="https://avatars.githubusercontent.com/u/270368034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchahidi-arch"><b>U-DATA</b></a><br><sub>&#64;uchahidi-arch</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Comores</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/abdallahsoulaimana"><img src="https://avatars.githubusercontent.com/u/67747492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallahsoulaimana"><b>Abdallah Soulaimana</b></a><br><sub>&#64;abdallahsoulaimana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Comores</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/daroussilab88"><img src="https://avatars.githubusercontent.com/u/69198083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daroussilab88"><b>SOIDRI DAROUSSI</b></a><br><sub>&#64;daroussilab88</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>COMOROS</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/deadmorosemarksman"><img src="https://avatars.githubusercontent.com/u/183310365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deadmorosemarksman"><b>deadmorosemarksman</b></a><br><sub>&#64;deadmorosemarksman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Comoren (KM)</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/epkaz-ecole-priveekaz"><img src="https://avatars.githubusercontent.com/u/271564065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epkaz-ecole-priveekaz"><b>https://epkaz.github.io/Epkaz</b></a><br><sub>&#64;epkaz-ecole-priveekaz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/numberoneduke"><img src="https://avatars.githubusercontent.com/u/182451655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/numberoneduke"><b>numberoneduke</b></a><br><sub>&#64;numberoneduke</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Comoros (KM)</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/uchahidi-arch"><img src="https://avatars.githubusercontent.com/u/270368034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchahidi-arch"><b>U-DATA</b></a><br><sub>&#64;uchahidi-arch</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Comores</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

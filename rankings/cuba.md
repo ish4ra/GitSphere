@@ -577,7 +577,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/rodnye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodnye/codepicker"><b>rodnye/codepicker</b></a><br><sub>👌🏻 Pick code into Markdown. Apply Markdown to code. Built for LLMs and quick backups.</sub></td>
+<td><img src="https://github.com/rodnye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodnye/codepicker"><b>rodnye/codepicker</b></a><br><sub>👌🏻 Turns any chat LLM into a coding agent by-steps over your local project</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>

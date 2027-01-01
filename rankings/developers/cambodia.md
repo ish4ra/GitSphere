@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/nouenthary"><img src="https://avatars.githubusercontent.com/u/54056498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nouenthary"><b>Nouen Thary</b></a><br><sub>&#64;nouenthary</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">34</td>
 <td><sub>phnom penh</sub></td>
 </tr>
@@ -493,31 +493,31 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><a href="https://github.com/chea-saktra"><img src="https://avatars.githubusercontent.com/u/206974195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chea-saktra"><b>Chea Saktra</b></a><br><sub>&#64;chea-saktra</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">21</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/khavoudom"><img src="https://avatars.githubusercontent.com/u/127710222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khavoudom"><b>Dom</b></a><br><sub>&#64;khavoudom</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">9</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/hangsopheak"><img src="https://avatars.githubusercontent.com/u/6565274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hangsopheak"><b>Hang Sopheak</b></a><br><sub>&#64;hangsopheak</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">104</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/samreachyan"><img src="https://avatars.githubusercontent.com/u/32268364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samreachyan"><b>Yan Samreach</b></a><br><sub>&#64;samreachyan</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">77</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><a href="https://github.com/chea-saktra"><img src="https://avatars.githubusercontent.com/u/206974195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chea-saktra"><b>Chea Saktra</b></a><br><sub>&#64;chea-saktra</sub></td>
-<td align="right"><b>53</b></td>
-<td align="right">20</td>
-<td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -811,7 +811,7 @@
 | 177 | [ROTHA DAPRAVITH](https://github.com/Dapravith) <sub>&#64;Dapravith</sub> | **25** | 131 | <sub>Phnom Penh, Cambodia</sub> |
 | 178 | [rav](https://github.com/cheamnorakpanha) <sub>&#64;cheamnorakpanha</sub> | **25** | 70 | <sub>Phnom Penh, Cambodia</sub> |
 | 179 | [Sovichea Tep](https://github.com/Sovichea) <sub>&#64;Sovichea</sub> | **25** | 54 | <sub>Phnom Penh, Cambodia</sub> |
-| 180 | [Pisey Khenchandara](https://github.com/piseyKhenchandara) <sub>&#64;piseyKhenchandara</sub> | **25** | 49 | <sub>Cambodia</sub> |
+| 180 | [Pisey Khenchandara](https://github.com/piseyKhenchandara) <sub>&#64;piseyKhenchandara</sub> | **25** | 51 | <sub>Cambodia</sub> |
 | 181 | [Hiro](https://github.com/KanSovichai) <sub>&#64;KanSovichai</sub> | **25** | 35 | <sub>Phnom Penh, Cambodia</sub> |
 | 182 | [Sou Many](https://github.com/soumany) <sub>&#64;soumany</sub> | **25** | 35 | <sub>Phnom Penh, Cambodia</sub> |
 | 183 | [Vital Sowath](https://github.com/vitalsowath) <sub>&#64;vitalsowath</sub> | **25** | 30 | <sub>Phnom Penh, Cambodia</sub> |
@@ -984,7 +984,7 @@
 | 342 | [CHAK Saray](https://github.com/chaksaray) <sub>&#64;chaksaray</sub> | **15** | 63 | <sub>Phnom Penh, Cambodia</sub> |
 | 343 | [Roeun Chanthou](https://github.com/Arda-Lyhu) <sub>&#64;Arda-Lyhu</sub> | **15** | 58 | <sub>Phnom Penh, Cambodia</sub> |
 | 344 | [Sovannara Pov](https://github.com/sovannarapov) <sub>&#64;sovannarapov</sub> | **15** | 53 | <sub>Phnom Penh, Cambodia</sub> |
-| 345 | [Chansocheat Sok](https://github.com/cheat2001) <sub>&#64;cheat2001</sub> | **15** | 49 | <sub>Cambodia</sub> |
+| 345 | [Chansocheat Sok](https://github.com/cheat2001) <sub>&#64;cheat2001</sub> | **15** | 50 | <sub>Cambodia</sub> |
 | 346 | [Rith Seyhak](https://github.com/R-Seyhak) <sub>&#64;R-Seyhak</sub> | **15** | 49 | <sub>Phnom Penh, Cambodia</sub> |
 | 347 | [Darot](https://github.com/darot-chen) <sub>&#64;darot-chen</sub> | **15** | 40 | <sub>Toul Kok, Phnom Penh, Cambodia</sub> |
 | 348 | [Teng Chantola](https://github.com/LaaSexy) <sub>&#64;LaaSexy</sub> | **15** | 39 | <sub>Songkat Khmounh, Khan Sensok, P…</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 110 of 174 in round 2.
+- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 113 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -733,18 +733,18 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [armlynobinguar](https://github.com/armlynobinguar) <sub>&#64;armlynobinguar</sub> | **254** | 65 | <sub>Manila, Philippines</sub> |
-| 102 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **253** | 58 | <sub>Baguio City</sub> |
-| 103 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **248** | 195 | <sub>Philippines</sub> |
-| 104 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **239** | 71 | <sub>Philippines</sub> |
-| 105 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **238** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
-| 106 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **237** | 106 | <sub>Manila, Philippines</sub> |
-| 107 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **234** | 177 | <sub>Taytay, Philippines</sub> |
-| 108 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **232** | 52 | <sub>Philippines, Cavite</sub> |
-| 109 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
-| 110 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **230** | 15 | <sub>Philippines</sub> |
-| 111 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **229** | 260 | <sub>Philippines</sub> |
-| 112 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **226** | 25 | <sub>Pangasinan, Philippines</sub> |
-| 113 | [Rui Reogo](https://github.com/ruingl) <sub>&#64;ruingl</sub> | **223** | 138 | <sub>Phillipines</sub> |
+| 102 | [Rui Reogo](https://github.com/ruingl) <sub>&#64;ruingl</sub> | **253** | 138 | <sub>Phillipines</sub> |
+| 103 | [Abakus](https://github.com/TonYacapin) <sub>&#64;TonYacapin</sub> | **253** | 58 | <sub>Baguio City</sub> |
+| 104 | [Stimmie](https://github.com/smmariquit) <sub>&#64;smmariquit</sub> | **248** | 195 | <sub>Philippines</sub> |
+| 105 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **239** | 71 | <sub>Philippines</sub> |
+| 106 | [Bradley J Potts](https://github.com/bradpotts) <sub>&#64;bradpotts</sub> | **239** | 7 | <sub>Lapu-Lapu, Central Visayas, Phi…</sub> |
+| 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **237** | 106 | <sub>Manila, Philippines</sub> |
+| 108 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **234** | 177 | <sub>Taytay, Philippines</sub> |
+| 109 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **232** | 52 | <sub>Philippines, Cavite</sub> |
+| 110 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
+| 111 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **231** | 15 | <sub>Philippines</sub> |
+| 112 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **228** | 260 | <sub>Philippines</sub> |
+| 113 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **226** | 25 | <sub>Pangasinan, Philippines</sub> |
 | 114 | [Alexander R Torrijos](https://github.com/stormwild) <sub>&#64;stormwild</sub> | **222** | 1,448 | <sub>Philippines</sub> |
 | 115 | [Jeferson Mari](https://github.com/JefMari) <sub>&#64;JefMari</sub> | **222** | 36 | <sub>Manila</sub> |
 | 116 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **220** | 8 | <sub>negros occidental</sub> |
@@ -980,7 +980,7 @@
 | 338 | [Conquerors &amp; Coheirs of Christ](https://github.com/conquerorscoheirs-ag) <sub>&#64;conquerorscoheirs-ag</sub> | **95** | 20 | <sub>MQ38+RH4, Kalilangan, Bukidnon,…</sub> |
 | 339 | [ItsMeRiooooPH](https://github.com/ItsMeRioooo) <sub>&#64;ItsMeRioooo</sub> | **95** | 13 | <sub>Manila, Philippines</sub> |
 | 340 | [Xavi Ablaza](https://github.com/xaviablaza) <sub>&#64;xaviablaza</sub> | **94** | 138 | <sub>Manila, Philippines</sub> |
-| 341 | [Pao Dayag](https://github.com/WisdomSky) <sub>&#64;WisdomSky</sub> | **94** | 88 | <sub>Philippines</sub> |
+| 341 | [Pao Dayag](https://github.com/WisdomSky) <sub>&#64;WisdomSky</sub> | **94** | 87 | <sub>Philippines</sub> |
 | 342 | [C-jay Badong Lavapie](https://github.com/EruzaDev) <sub>&#64;EruzaDev</sub> | **94** | 38 | <sub>Philippines</sub> |
 | 343 | [IT&#95;CRIZ](https://github.com/Crizneil) <sub>&#64;Crizneil</sub> | **94** | 22 | <sub>Philippines</sub> |
 | 344 | [John Paul E Balandan](https://github.com/paulbalandan) <sub>&#64;paulbalandan</sub> | **94** | 14 | <sub>San Pablo City, Laguna, Philipp…</sub> |
@@ -1675,7 +1675,7 @@
 | Cavite | 11 | ▉ | #119 <a href="https://github.com/DezzaAnnePeregrina">&#64;DezzaAnnePeregrina</a> |
 | Makati City | 9 | ▋ | #163 <a href="https://github.com/aquinofroilan">&#64;aquinofroilan</a> |
 | Makati | 6 | ▌ | #80 <a href="https://github.com/zakame">&#64;zakame</a> |
-| Baguio City | 6 | ▌ | #102 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
+| Baguio City | 6 | ▌ | #103 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
 | Laguna | 6 | ▌ | #390 <a href="https://github.com/Erol">&#64;Erol</a> |
 | Bulacan | 5 | ▍ | #96 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
 | Lucena City | 4 | ▎ | #28 <a href="https://github.com/JohnAxel04">&#64;JohnAxel04</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/JaafarRezk"><img src="https://avatars.githubusercontent.com/u/112689012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaafarRezk"><b>Jaafar Yousef Rezk</b></a><br><sub>&#64;JaafarRezk</sub></td>
-<td align="right"><b>69</b></td>
+<td align="right"><b>68</b></td>
 <td align="right">20</td>
 <td><sub>Syria-Damascus</sub></td>
 </tr>
@@ -1200,8 +1200,8 @@
 | 550 | [mohammad al azmeh](https://github.com/Mhd-Az100) <sub>&#64;Mhd-Az100</sub> | **5** | 29 | <sub>Syria</sub> |
 | 551 | [Mohammad Saeed Dalil](https://github.com/MohammadDAlil0) <sub>&#64;MohammadDAlil0</sub> | **5** | 29 | <sub>Syria/Aleoop</sub> |
 | 552 | [amjadoof](https://github.com/amjadoof) <sub>&#64;amjadoof</sub> | **5** | 28 | <sub>Syria</sub> |
-| 553 | [Zein Alabdeen Ghrra](https://github.com/zeinghra) <sub>&#64;zeinghra</sub> | **5** | 27 | <sub>Lattakia Syria</sub> |
-| 554 | [Ahmed GH](https://github.com/GH-ZX) <sub>&#64;GH-ZX</sub> | **5** | 26 | <sub>Syria</sub> |
+| 553 | [Ahmed GH](https://github.com/GH-ZX) <sub>&#64;GH-ZX</sub> | **5** | 27 | <sub>Syria</sub> |
+| 554 | [Zein Alabdeen Ghrra](https://github.com/zeinghra) <sub>&#64;zeinghra</sub> | **5** | 27 | <sub>Lattakia Syria</sub> |
 | 555 | [Ibrahim Ibrahim](https://github.com/IbrahimIbrahim2001) <sub>&#64;IbrahimIbrahim2001</sub> | **5** | 25 | <sub>Latakia, Syria</sub> |
 | 556 | [AhmadAlabed](https://github.com/AhmadAlabed) <sub>&#64;AhmadAlabed</sub> | **5** | 24 | <sub>Syria</sub> |
 | 557 | [Bit](https://github.com/bit-01) <sub>&#64;bit-01</sub> | **5** | 22 | <sub>Syria</sub> |

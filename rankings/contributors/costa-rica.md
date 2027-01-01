@@ -1011,7 +1011,7 @@
 | 175 | [Jurgen Clausen](https://github.com/jurgen1c) <sub>&#64;jurgen1c</sub> | **409** | 238 | 163 | 1 | 0 |
 | 176 | [Kevin Porras](https://github.com/kporras07) <sub>&#64;kporras07</sub> | **409** | 203 | 105 | 93 | 2 |
 | 177 | [Angel Salazar](https://github.com/AngelDST13) <sub>&#64;AngelDST13</sub> | **406** | 376 | 2 | 0 | 0 |
-| 178 | [César Jerez](https://github.com/strps) <sub>&#64;strps</sub> | **404** | 397 | 1 | 0 | 0 |
+| 178 | [César Jerez](https://github.com/strps) <sub>&#64;strps</sub> | **404** | 397 | 2 | 0 | 0 |
 | 179 | [Saxthor](https://github.com/PotatoMan291) <sub>&#64;PotatoMan291</sub> | **404** | 303 | 78 | 0 | 0 |
 | 180 | [Ariel Espinoza](https://github.com/ArielEspinoza07) <sub>&#64;ArielEspinoza07</sub> | **398** | 371 | 12 | 5 | 0 |
 | 181 | [Fabian Chinchilla Mayorga](https://github.com/arg3ni5) <sub>&#64;arg3ni5</sub> | **396** | 339 | 22 | 23 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,382 of 2,480 discovered developers (1,098 awaiting measurement).
+- **Measured:** 1,382 of 2,479 discovered developers (1,097 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 51 of 58 in round 1.
+- **Location discovery:** term 54 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

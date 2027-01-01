@@ -668,7 +668,7 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/divengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divengine/ways"><b>divengine/ways</b></a><br><sub>Div PHP Ways adapts Service-Oriented Architecture (SOA) to PHP apps, seamlessly integrating components in a hybrid syst…</sub></td>
+<td><img src="https://github.com/divengine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divengine/ways"><b>divengine/ways</b></a><br><sub>Divengine PHP Ways adapts Service-Oriented Architecture (SOA) to PHP apps, seamlessly integrating components in a hybri…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>PHP</td>

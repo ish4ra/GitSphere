@@ -269,16 +269,16 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/David-Donaldson"><img src="https://avatars.githubusercontent.com/u/20446545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Donaldson"><b>David D.</b></a><br><sub>&#64;David-Donaldson</sub></td>
+<td><a href="https://github.com/FikraDev"><img src="https://avatars.githubusercontent.com/u/64227756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FikraDev"><b>Ryan Campbell</b></a><br><sub>&#64;FikraDev</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">8</td>
+<td align="right">26</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/FikraDev"><img src="https://avatars.githubusercontent.com/u/64227756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FikraDev"><b>Ryan Campbell</b></a><br><sub>&#64;FikraDev</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/David-Donaldson"><img src="https://avatars.githubusercontent.com/u/20446545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/David-Donaldson"><b>David D.</b></a><br><sub>&#64;David-Donaldson</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">8</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
@@ -817,7 +817,7 @@
 | 183 | [Jason Williams](https://github.com/Rift3000) <sub>&#64;Rift3000</sub> | **9** | 71 | <sub>Jamaica</sub> |
 | 184 | [Adrian Thompson](https://github.com/emperorjm) <sub>&#64;emperorjm</sub> | **9** | 64 | <sub>Jamaica</sub> |
 | 185 | [Shemar Jones](https://github.com/S-TJones) <sub>&#64;S-TJones</sub> | **9** | 50 | <sub>Jamaica</sub> |
-| 186 | [sgtcadet](https://github.com/sgtcadet) <sub>&#64;sgtcadet</sub> | **9** | 44 | <sub>Jamaica</sub> |
+| 186 | [sgtcadet](https://github.com/sgtcadet) <sub>&#64;sgtcadet</sub> | **9** | 45 | <sub>Jamaica</sub> |
 | 187 | [Jiinngerbread](https://github.com/Jiinngerbread) <sub>&#64;Jiinngerbread</sub> | **9** | 40 | <sub>Jamaica</sub> |
 | 188 | [Raheem Wilson](https://github.com/RaheemWilson) <sub>&#64;RaheemWilson</sub> | **9** | 39 | <sub>Jamaica</sub> |
 | 189 | [Alrick Grandison (Algodal)](https://github.com/Rickodesea) <sub>&#64;Rickodesea</sub> | **9** | 38 | <sub>Jamaica</sub> |

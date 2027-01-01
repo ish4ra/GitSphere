@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Firdaous-srifi"><img src="https://avatars.githubusercontent.com/u/119794153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Firdaous-srifi"><b>Fifi</b></a><br><sub>&#64;Firdaous-srifi</sub></td>
-<td align="right"><b>254</b></td>
-<td align="right">18</td>
-<td><sub>Morocco</sub></td>
+<td><a href="https://github.com/Joknaa"><img src="https://avatars.githubusercontent.com/u/54961980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joknaa"><b>Mohammad Laadidaoui</b></a><br><sub>&#64;Joknaa</sub></td>
+<td align="right"><b>253</b></td>
+<td align="right">134</td>
+<td><sub>Marrakech, Morocco</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mohammad Laadidaoui](https://github.com/Joknaa) <sub>&#64;Joknaa</sub> | **252** | 134 | <sub>Marrakech, Morocco</sub> |
+| 101 | [Fifi](https://github.com/Firdaous-srifi) <sub>&#64;Firdaous-srifi</sub> | **253** | 18 | <sub>Morocco</sub> |
 | 102 | [Amine Ait Ouazghour](https://github.com/amaitou) <sub>&#64;amaitou</sub> | **246** | 35 | <sub>Morocco - Casablaca</sub> |
 | 103 | [adil alouan](https://github.com/vedil17) <sub>&#64;vedil17</sub> | **246** | 21 | <sub>Casablanca</sub> |
 | 104 | [Youssef](https://github.com/Luffixos) <sub>&#64;Luffixos</sub> | **244** | 7 | <sub>Morocco</sub> |
 | 105 | [Hamza El Maarouf](https://github.com/itsmaarouf) <sub>&#64;itsmaarouf</sub> | **242** | 7 | <sub>Morocco, Tangier</sub> |
-| 106 | [YassiNe](https://github.com/badriyassine) <sub>&#64;badriyassine</sub> | **239** | 26 | <sub>Morocco</sub> |
-| 107 | [Bennacer Douirat](https://github.com/Douirat) <sub>&#64;Douirat</sub> | **237** | 64 | <sub>Oujda</sub> |
+| 106 | [Bennacer Douirat](https://github.com/Douirat) <sub>&#64;Douirat</sub> | **239** | 64 | <sub>Oujda</sub> |
+| 107 | [YassiNe](https://github.com/badriyassine) <sub>&#64;badriyassine</sub> | **238** | 26 | <sub>Morocco</sub> |
 | 108 | [!лубна](https://github.com/Loubna-ALFIDI) <sub>&#64;Loubna-ALFIDI</sub> | **233** | 35 | <sub>Morocco</sub> |
 | 109 | [Siham Ben Daia](https://github.com/SihamBen) <sub>&#64;SihamBen</sub> | **233** | 26 | <sub>Morocco</sub> |
 | 110 | [EVIE Tipsy Doll](https://github.com/evielm9awda) <sub>&#64;evielm9awda</sub> | **233** | 20 | <sub>Tanger</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 40 followers.
+- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 40 followers.
 - **Location discovery:** term 2 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

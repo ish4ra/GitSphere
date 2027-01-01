@@ -269,22 +269,22 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/MIK4GE-RE0"><img src="https://avatars.githubusercontent.com/u/228300541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MIK4GE-RE0"><b>ReoReo</b></a><br><sub>&#64;MIK4GE-RE0</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">1</td>
-<td><sub>bllk/ Pjsk/ Hsr/ Bakery/ Island/ moots +tied up…</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/Mitxsukii"><img src="https://avatars.githubusercontent.com/u/238949708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitxsukii"><b>𐐪⠀Eve⠀ɞ</b></a><br><sub>&#64;Mitxsukii</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">1</td>
 <td><sub>★ ⏖ mostly in the library or outside it, someti…</sub></td>
 </tr>
 <tr>
+<td align="right">37</td>
+<td><a href="https://github.com/MIK4GE-RE0"><img src="https://avatars.githubusercontent.com/u/228300541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MIK4GE-RE0"><b>ReoReo</b></a><br><sub>&#64;MIK4GE-RE0</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">1</td>
+<td><sub>bllk/ Pjsk/ Hsr/ Bakery/ Island/ moots +tied up…</sub></td>
+</tr>
+<tr>
 <td align="right">38</td>
 <td><a href="https://github.com/ritzevermore"><img src="https://avatars.githubusercontent.com/u/177121341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritzevermore"><b>ritz</b></a><br><sub>&#64;ritzevermore</sub></td>
-<td align="right"><b>230</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">2</td>
 <td><sub>AROUND DOCKS. OR PARTY ISLAND.</sub></td>
 </tr>
@@ -815,17 +815,17 @@
 | 181 | [Joohee Lee](https://github.com/zoohee) <sub>&#64;zoohee</sub> | **58** | 11 | <sub>Dynamic Island</sub> |
 | 182 | [lvii](https://github.com/hyp3rdeath) <sub>&#64;hyp3rdeath</sub> | **58** | 3 | <sub>depends - sometimes in PH! area…</sub> |
 | 183 | [Vera💗/Luna](https://github.com/VeraTomato) <sub>&#64;VeraTomato</sub> | **58** | 3 | <sub>pony town! (will often be at is…</sub> |
-| 184 | [AZARIAH](https://github.com/0bsecuriities) <sub>&#64;0bsecuriities</sub> | **57** | 0 | <sub>above docks / island 🐯</sub> |
-| 185 | [fritz \ medic \ doc .](https://github.com/fritzludwig) <sub>&#64;fritzludwig</sub> | **57** | 0 | <sub>tf2 area \ party island &#64;</sub> |
-| 186 | [David Blurton](https://github.com/davidblurton) <sub>&#64;davidblurton</sub> | **56** | 85 | <sub>Reykjavik, Iceland</sub> |
-| 187 | [noahwilliamsson](https://github.com/noahwilliamsson) <sub>&#64;noahwilliamsson</sub> | **56** | 44 | <sub>Reykjavík, Iceland</sub> |
-| 188 | [Stefan Kjartansson](https://github.com/StefanKjartansson) <sub>&#64;StefanKjartansson</sub> | **55** | 88 | <sub>Reykjavík, Iceland</sub> |
-| 189 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 44 | <sub>Reykjavik, Iceland</sub> |
-| 190 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **55** | 34 | <sub>Remote Island</sub> |
-| 191 | [Kiwi](https://github.com/kiwi515) <sub>&#64;kiwi515</sub> | **55** | 24 | <sub>Wuhu Island</sub> |
-| 192 | [Stephkitti](https://github.com/Stephkitti) <sub>&#64;Stephkitti</sub> | **55** | 1 | <sub>˖ usually just sitting around b…</sub> |
-| 193 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **54** | 38 | <sub>Reykjavík, Iceland</sub> |
-| 194 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **54** | 35 | <sub>Iceland</sub> |
+| 184 | [Halldór Eldjárn](https://github.com/halldorel) <sub>&#64;halldorel</sub> | **57** | 35 | <sub>Iceland</sub> |
+| 185 | [AZARIAH](https://github.com/0bsecuriities) <sub>&#64;0bsecuriities</sub> | **57** | 0 | <sub>above docks / island 🐯</sub> |
+| 186 | [fritz \ medic \ doc .](https://github.com/fritzludwig) <sub>&#64;fritzludwig</sub> | **57** | 0 | <sub>tf2 area \ party island &#64;</sub> |
+| 187 | [David Blurton](https://github.com/davidblurton) <sub>&#64;davidblurton</sub> | **56** | 85 | <sub>Reykjavik, Iceland</sub> |
+| 188 | [noahwilliamsson](https://github.com/noahwilliamsson) <sub>&#64;noahwilliamsson</sub> | **56** | 44 | <sub>Reykjavík, Iceland</sub> |
+| 189 | [Stefan Kjartansson](https://github.com/StefanKjartansson) <sub>&#64;StefanKjartansson</sub> | **55** | 88 | <sub>Reykjavík, Iceland</sub> |
+| 190 | [Gunnar Torfi Steinarsson](https://github.com/gunnartorfis) <sub>&#64;gunnartorfis</sub> | **55** | 44 | <sub>Reykjavik, Iceland</sub> |
+| 191 | [Dev Ned](https://github.com/Nader-Sl) <sub>&#64;Nader-Sl</sub> | **55** | 34 | <sub>Remote Island</sub> |
+| 192 | [Kiwi](https://github.com/kiwi515) <sub>&#64;kiwi515</sub> | **55** | 24 | <sub>Wuhu Island</sub> |
+| 193 | [Stephkitti](https://github.com/Stephkitti) <sub>&#64;Stephkitti</sub> | **55** | 1 | <sub>˖ usually just sitting around b…</sub> |
+| 194 | [Hugi Hlynsson](https://github.com/hugihlynsson) <sub>&#64;hugihlynsson</sub> | **54** | 38 | <sub>Reykjavík, Iceland</sub> |
 | 195 | [William Grosset](https://github.com/williamgrosset) <sub>&#64;williamgrosset</sub> | **54** | 30 | <sub>Vancouver Island</sub> |
 | 196 | [Pac.](https://github.com/pacman2108) <sub>&#64;pacman2108</sub> | **52** | 180 | <sub>Reykjavik</sub> |
 | 197 | [Yara Polana](https://github.com/yarapolana) <sub>&#64;yarapolana</sub> | **52** | 47 | <sub>Iceland</sub> |

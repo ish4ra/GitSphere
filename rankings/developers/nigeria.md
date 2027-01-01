@@ -771,12 +771,12 @@
 | 137 | [Daniel Njoku](https://github.com/njokdan) <sub>&#64;njokdan</sub> | **245** | 1,018 | <sub>Lagos, Nigeria</sub> |
 | 138 | [Afolabi Ridwan Damilare](https://github.com/mercyharbo) <sub>&#64;mercyharbo</sub> | **245** | 48 | <sub>Osogbo, Nigeria</sub> |
 | 139 | [Timidan](https://github.com/Timidan) <sub>&#64;Timidan</sub> | **244** | 162 | <sub>Akure,Nigeria</sub> |
-| 140 | [Oyefule Oluwatayo](https://github.com/gentcod) <sub>&#64;gentcod</sub> | **244** | 62 | <sub>Lagos, Nigeria</sub> |
-| 141 | [VICTOR AGESE](https://github.com/AgeseVictor) <sub>&#64;AgeseVictor</sub> | **244** | 53 | <sub>Port Harcourt, Nigeria.</sub> |
-| 142 | [Daniel Nwaobi](https://github.com/CrazyChickenDev) <sub>&#64;CrazyChickenDev</sub> | **243** | 308 | <sub>Lagos, Nigeria</sub> |
-| 143 | [Stephen Jude](https://github.com/stephenjude) <sub>&#64;stephenjude</sub> | **242** | 56 | <sub>Abuja, Nigeria</sub> |
-| 144 | [HNDRX](https://github.com/FeezyHendrix) <sub>&#64;FeezyHendrix</sub> | **241** | 40 | <sub>Lagos, Nigeria.</sub> |
-| 145 | [ALIPHATIC D. فؤاد](https://github.com/ALIPHATICHYD) <sub>&#64;ALIPHATICHYD</sub> | **240** | 121 | <sub>Lagos, Nigeria</sub> |
+| 140 | [VICTOR AGESE](https://github.com/AgeseVictor) <sub>&#64;AgeseVictor</sub> | **244** | 53 | <sub>Port Harcourt, Nigeria.</sub> |
+| 141 | [Daniel Nwaobi](https://github.com/CrazyChickenDev) <sub>&#64;CrazyChickenDev</sub> | **243** | 308 | <sub>Lagos, Nigeria</sub> |
+| 142 | [Stephen Jude](https://github.com/stephenjude) <sub>&#64;stephenjude</sub> | **242** | 56 | <sub>Abuja, Nigeria</sub> |
+| 143 | [HNDRX](https://github.com/FeezyHendrix) <sub>&#64;FeezyHendrix</sub> | **241** | 40 | <sub>Lagos, Nigeria.</sub> |
+| 144 | [ALIPHATIC D. فؤاد](https://github.com/ALIPHATICHYD) <sub>&#64;ALIPHATICHYD</sub> | **240** | 121 | <sub>Lagos, Nigeria</sub> |
+| 145 | [Oyefule Oluwatayo](https://github.com/gentcod) <sub>&#64;gentcod</sub> | **240** | 62 | <sub>Lagos, Nigeria</sub> |
 | 146 | [Coco](https://github.com/Cocosol1) <sub>&#64;Cocosol1</sub> | **240** | 5 | <sub>Nigeria,Lagos state</sub> |
 | 147 | [Temitope Olotin](https://github.com/olotintemitope) <sub>&#64;olotintemitope</sub> | **239** | 129 | <sub>Lagos, Nigeria</sub> |
 | 148 | [Adaeze Ndupu](https://github.com/vermilion4) <sub>&#64;vermilion4</sub> | **238** | 150 | <sub>Lagos, Nigeria</sub> |
@@ -788,7 +788,7 @@
 | 154 | [Austin Wopara](https://github.com/Ze-Austin) <sub>&#64;Ze-Austin</sub> | **230** | 27 | <sub>Lagos, Nigeria</sub> |
 | 155 | [Nwankwo Christian Uche](https://github.com/Bond0010) <sub>&#64;Bond0010</sub> | **230** | 6 | <sub>Nigeria</sub> |
 | 156 | [David Kezi](https://github.com/Mrkezii) <sub>&#64;Mrkezii</sub> | **229** | 74 | <sub>Lagos, Nigeria</sub> |
-| 157 | [Mcquendie Obodos](https://github.com/mcObd) <sub>&#64;mcObd</sub> | **229** | 23 | <sub>Lagos</sub> |
+| 157 | [Mcquendie Obodos](https://github.com/mcObd) <sub>&#64;mcObd</sub> | **228** | 23 | <sub>Lagos</sub> |
 | 158 | [Kyrian Obikwelu](https://github.com/CodeWithKyrian) <sub>&#64;CodeWithKyrian</sub> | **227** | 64 | <sub>Nigeria</sub> |
 | 159 | [A. O Emmanuel](https://github.com/Emirate111) <sub>&#64;Emirate111</sub> | **226** | 14 | <sub>Abuja Nigeria</sub> |
 | 160 | [Olusegun Emmanuel](https://github.com/CodewithSegNet) <sub>&#64;CodewithSegNet</sub> | **225** | 61 | <sub>Abuja, Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

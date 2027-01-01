@@ -5,7 +5,7 @@
 "country": {"code":"GW","name":"Guinea-Bissau","slug":"guinea-bissau"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":61,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":24,"terms":49,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":61,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":27,"terms":49,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM1NjU3Njgz","login":"snrpato","name":"PA Mensah","url":"https://github.com/snrpato","avatarUrl":"https://avatars.githubusercontent.com/u/35657683?s=80&v=4","followers":103,"publicRepos":9,"location":"Cape","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"U_kgDOB5Mckw","login":"atchutchi","name":"Atchutchi B Ferreira","url":"https://github.com/atchutchi","avatarUrl":"https://avatars.githubusercontent.com/u/127081619?s=80&v=4","followers":8,"publicRepos":63,"location":"Bissau, Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -24,7 +24,7 @@
   {"rank":15,"id":"MDQ6VXNlcjQ0OTc4OTEx","login":"NB-17-lab","name":"NB","url":"https://github.com/NB-17-lab","avatarUrl":"https://avatars.githubusercontent.com/u/44978911?s=80&v=4","followers":1,"publicRepos":0,"location":"Bissau/Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":16,"id":"U_kgDOBtGHng","login":"oritambade3","name":"Galileu José Oritambadé","url":"https://github.com/oritambade3","avatarUrl":"https://avatars.githubusercontent.com/u/114395038?s=80&v=4","followers":1,"publicRepos":0,"location":"Guiné-Bissau, Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":17,"id":"U_kgDOBhoSag","login":"theadventurerdude","name":"Kia","url":"https://github.com/theadventurerdude","avatarUrl":"https://avatars.githubusercontent.com/u/102371946?s=80&v=4","followers":1,"publicRepos":0,"location":"Bissau, Guinea Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":18,"id":"U_kgDODU8zGg","login":"diolindo14","name":"Diosives Pedro Nunes Crobute","url":"https://github.com/diolindo14","avatarUrl":"https://avatars.githubusercontent.com/u/223294234?s=80&v=4","followers":0,"publicRepos":11,"location":"Bissau Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
+  {"rank":18,"id":"U_kgDODU8zGg","login":"diolindo14","name":"Diosives Pedro Nunes Crobute","url":"https://github.com/diolindo14","avatarUrl":"https://avatars.githubusercontent.com/u/223294234?s=80&v=4","followers":0,"publicRepos":11,"location":"Bissau Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":19,"id":"MDQ6VXNlcjQ4MjExNzU1","login":"alawysal","name":"Alawy Sal","url":"https://github.com/alawysal","avatarUrl":"https://avatars.githubusercontent.com/u/48211755?s=80&v=4","followers":0,"publicRepos":7,"location":"Bissau, Guinea Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":20,"id":"MDQ6VXNlcjMyOTYyMzcz","login":"bruyby","name":"Caitson Canpintam","url":"https://github.com/bruyby","avatarUrl":"https://avatars.githubusercontent.com/u/32962373?s=80&v=4","followers":0,"publicRepos":6,"location":"Guinea-Bissau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":21,"id":"U_kgDOCu4ySQ","login":"whiteblackskydog","name":null,"url":"https://github.com/whiteblackskydog","avatarUrl":"https://avatars.githubusercontent.com/u/183382601?s=80&v=4","followers":0,"publicRepos":6,"location":"Guinee-Bissau (GW)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -69,8 +69,8 @@
   {"rank":60,"id":"U_kgDOBpfSkg","login":"MDjaloTech","name":"Mamadu Mutar S Djalo","url":"https://github.com/MDjaloTech","avatarUrl":"https://avatars.githubusercontent.com/u/110613138?s=80&v=4","followers":0,"publicRepos":0,"location":"Bissau, Guiné-Bissau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":61,"id":"U_kgDODAetnw","login":"quintinoramalho","name":null,"url":"https://github.com/quintinoramalho","avatarUrl":"https://avatars.githubusercontent.com/u/201829791?s=80&v=4","followers":0,"publicRepos":0,"location":"Guiné Bissau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "029809dd3c0de006",
-"updatedAt": "2027-01-01T09:35:57.699Z",
+"contentHash": "41be3ed288f21a94",
+"updatedAt": "2027-01-01T11:37:51.304Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2027-01-01T09:35:57.699Z"
+"generatedAt": "2027-01-01T11:37:51.304Z"
 }

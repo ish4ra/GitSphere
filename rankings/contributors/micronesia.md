@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../micronesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/micronesia.md">👥<br><sub>Developers</sub><br><sub>🟢 26</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 5</sub> |
+| <a href="../micronesia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/micronesia.md">👥<br><sub>Developers</sub><br><sub>🟢 26</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FM.json">JSON</a>
 
 </div>
 
@@ -53,15 +53,6 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Retrakor"><img src="https://avatars.githubusercontent.com/u/26718603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Retrakor"><b>Retrakor</b></a><br><sub>&#64;Retrakor · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">5</td>
 <td><a href="https://github.com/K3rryY9teM0"><img src="https://avatars.githubusercontent.com/u/269935216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K3rryY9teM0"><b>K3rry&#95;Y9te&#95;M0</b></a><br><sub>&#64;K3rryY9teM0 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

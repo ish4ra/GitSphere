@@ -6,9 +6,9 @@
 "terms": {"count":184,"fingerprint":"184:66951962"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"India","kind":"users","queue":[{"metric":[23,23],"created":["2017-05-07T09:09:17Z","2026-12-12T18:18:33Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[23,23],"created":["2007-10-01T00:00:00Z","2017-05-07T09:09:16Z"],"cursor":null,"page":1},{"metric":[21,22],"created":null,"cursor":null,"page":1},{"metric":[18,20],"created":null,"cursor":null,"page":1},{"metric":[12,17],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:18:33.678Z","stats":{"splits":56,"leaves":51,"pages":483}},
+"active": {"term":"India","kind":"users","queue":[{"metric":[23,23],"created":["2017-05-07T09:09:17Z","2026-12-12T18:18:33Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[23,23],"created":["2007-10-01T00:00:00Z","2017-05-07T09:09:16Z"],"cursor":null,"page":1},{"metric":[21,22],"created":null,"cursor":null,"page":1},{"metric":[18,20],"created":null,"cursor":null,"page":1},{"metric":[12,17],"created":null,"cursor":null,"page":1},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:18:33.678Z","stats":{"splits":56,"leaves":51,"pages":489}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":539,"pages":483,"accounts":22610},
+"stats": {"requests":545,"pages":489,"accounts":22910},
 "updatedAt": "2026-12-12T18:18:33.678Z"
 }

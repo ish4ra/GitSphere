@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/sss"><b>SergioRibera/sss</b></a><br><sub>SSS (Super ScreenShot): CLI/Lib to take amazing screenshot of code or screen with selector ui and OCR built-in</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">6</td>
 <td>Rust</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/parduccinward.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parduccinward/qr-ticket-management-system"><b>parduccinward/qr-ticket-management-system</b></a><br><sub>This repository contains an application to manage events and control the entry of customers through encrypted QR codes.…</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>34</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
@@ -734,11 +734,11 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
 | No language detected | 9 | ███ | 850 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
-| Rust | 8 | ██▋ | 465 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
+| Rust | 8 | ██▋ | 466 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | C | 5 | █▋ | 158 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
-| JavaScript | 5 | █▋ | 155 | #43 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
+| JavaScript | 5 | █▋ | 156 | #43 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
 | Dart | 4 | █▍ | 368 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | C# | 3 | █ | 128 | #27 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |

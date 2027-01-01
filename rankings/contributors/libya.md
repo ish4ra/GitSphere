@@ -477,8 +477,8 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/Sokanon"><img src="https://avatars.githubusercontent.com/u/53493508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sokanon"><b>So</b></a><br><sub>&#64;Sokanon · 11 followers</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">187</td>
+<td align="right"><b>253</b></td>
+<td align="right">190</td>
 <td align="right">43</td>
 <td align="right">1</td>
 <td align="right">4</td>

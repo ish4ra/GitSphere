@@ -108,16 +108,16 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/sayed3li97"><img src="https://avatars.githubusercontent.com/u/11590794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayed3li97"><b>Sayed Ali Alkamel</b></a><br><sub>&#64;sayed3li97</sub></td>
+<td><a href="https://github.com/xCuzSkillz"><img src="https://avatars.githubusercontent.com/u/56883100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xCuzSkillz"><b>Ali M.</b></a><br><sub>&#64;xCuzSkillz</sub></td>
 <td align="right"><b>62</b></td>
-<td align="right">39</td>
+<td align="right">51</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/xCuzSkillz"><img src="https://avatars.githubusercontent.com/u/56883100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xCuzSkillz"><b>Ali M.</b></a><br><sub>&#64;xCuzSkillz</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">51</td>
+<td><a href="https://github.com/sayed3li97"><img src="https://avatars.githubusercontent.com/u/11590794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayed3li97"><b>Sayed Ali Alkamel</b></a><br><sub>&#64;sayed3li97</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">39</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/NooraWael"><img src="https://avatars.githubusercontent.com/u/69541927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NooraWael"><b>Noora Wael</b></a><br><sub>&#64;NooraWael</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Bahrain</sub></td>
 </tr>
 <tr>
@@ -948,7 +948,7 @@
 | 306 | [ali hadi](https://github.com/alihadi202) <sub>&#64;alihadi202</sub> | **3** | 59 | <sub>Bahrain</sub> |
 | 307 | [Kamal Khalaf](https://github.com/KamalKhalaf) <sub>&#64;KamalKhalaf</sub> | **3** | 47 | <sub>Bahrain</sub> |
 | 308 | [Fadhel Alsaegh](https://github.com/fadelyking) <sub>&#64;fadelyking</sub> | **3** | 45 | <sub>Bahrain</sub> |
-| 309 | [Code Crafter](https://github.com/codecrafter05) <sub>&#64;codecrafter05</sub> | **3** | 40 | <sub>Manama, Bahrain</sub> |
+| 309 | [Code Crafter](https://github.com/codecrafter05) <sub>&#64;codecrafter05</sub> | **3** | 42 | <sub>Manama, Bahrain</sub> |
 | 310 | [Eng-Abdelhakeem Qotob](https://github.com/abdelhakiam) <sub>&#64;abdelhakiam</sub> | **3** | 34 | <sub>Bahrain</sub> |
 | 311 | [حسن سديف &#124; Hasan Sdaif](https://github.com/hasan-sdaif) <sub>&#64;hasan-sdaif</sub> | **3** | 34 | <sub>Bahrain</sub> |
 | 312 | [Ghassan Yusuf](https://github.com/GhassanYusuf) <sub>&#64;GhassanYusuf</sub> | **3** | 31 | <sub>Kingdom Of Bahrain</sub> |
@@ -1448,8 +1448,8 @@
 | 790 | [Komail Aljanabi](https://github.com/KomailAljanabi) <sub>&#64;KomailAljanabi</sub> | **0** | 35 | <sub>Bahrain</sub> |
 | 791 | [Shaima Ahmed](https://github.com/Shaima-AA) <sub>&#64;Shaima-AA</sub> | **0** | 34 | <sub>Bahrain</sub> |
 | 792 | [Fahad](https://github.com/FahadJanahi10) <sub>&#64;FahadJanahi10</sub> | **0** | 32 | <sub>Bahrain</sub> |
-| 793 | [Tasnim Shamsuddin](https://github.com/tasnim-shamsuddin) <sub>&#64;tasnim-shamsuddin</sub> | **0** | 32 | <sub>Bahrain</sub> |
-| 794 | [Hussain Ali Shamlooh](https://github.com/hshamlooh6) <sub>&#64;hshamlooh6</sub> | **0** | 31 | <sub>Bahrain</sub> |
+| 793 | [Hussain Ali Shamlooh](https://github.com/hshamlooh6) <sub>&#64;hshamlooh6</sub> | **0** | 32 | <sub>Bahrain</sub> |
+| 794 | [Tasnim Shamsuddin](https://github.com/tasnim-shamsuddin) <sub>&#64;tasnim-shamsuddin</sub> | **0** | 32 | <sub>Bahrain</sub> |
 | 795 | [Mohamed Riyas](https://github.com/mohamedriyas21) <sub>&#64;mohamedriyas21</sub> | **0** | 31 | <sub>Bahrain</sub> |
 | 796 | [Pratyush Bindal](https://github.com/PatB1234) <sub>&#64;PatB1234</sub> | **0** | 31 | <sub>Bahrain</sub> |
 | 797 | [Batool Alkhabbaz](https://github.com/btlsharf) <sub>&#64;btlsharf</sub> | **0** | 30 | <sub>Bahrain</sub> |

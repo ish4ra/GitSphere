@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
 "termIndex": 37,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Split","kind":"users","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:12:08.895Z","stats":{"splits":3,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":570,"pages":478,"accounts":16770},
+"stats": {"requests":576,"pages":481,"accounts":16770},
 "updatedAt": "2027-01-01T09:14:27.649Z"
 }

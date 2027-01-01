@@ -479,14 +479,14 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/Fox520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fox520/TalkieTut"><b>Fox520/TalkieTut</b></a><br><sub>Simple GUI Chat Application</sub></td>
+<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/naga-control"><b>Rainexn0b/naga-control</b></a><br><sub>Best-effort personal control panel for the Razer Naga V3 Pro on Linux (remapping + hardware settings via OpenRazer, evd…</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
-<td><img src="https://github.com/Rainexn0b.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rainexn0b/naga-control"><b>Rainexn0b/naga-control</b></a><br><sub>Best-effort personal control panel for the Razer Naga V3 Pro on Linux (remapping + hardware settings via OpenRazer, evd…</sub></td>
+<td><img src="https://github.com/Fox520.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fox520/TalkieTut"><b>Fox520/TalkieTut</b></a><br><sub>Simple GUI Chat Application</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>Python</td>

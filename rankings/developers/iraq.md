@@ -528,87 +528,87 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/huseinst2004-dev"><img src="https://avatars.githubusercontent.com/u/352169248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseinst2004-dev"><b>Hussein A. Al-hilaly</b></a><br><sub>&#64;huseinst2004-dev</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">52</td>
-<td><sub>Iraq</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/Gruce"><img src="https://avatars.githubusercontent.com/u/5357529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gruce"><b>Hasan Alkarnosy</b></a><br><sub>&#64;Gruce</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">44</td>
 <td><sub>Iraq, Basra</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/itsmbaqer"><img src="https://avatars.githubusercontent.com/u/29139715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsmbaqer"><b>Muhammed Baqer Ahmed</b></a><br><sub>&#64;itsmbaqer</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">32</td>
 <td><sub>Iraq , Baghdad</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/is-L7N"><img src="https://avatars.githubusercontent.com/u/175503197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/is-L7N"><b>L7N</b></a><br><sub>&#64;is-L7N</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">24</td>
 <td><sub>iraq</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/omer73364"><img src="https://avatars.githubusercontent.com/u/61283834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omer73364"><b>Omer Anwar</b></a><br><sub>&#64;omer73364</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">17</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Mustafa-Ahmed1"><img src="https://avatars.githubusercontent.com/u/42946875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mustafa-Ahmed1"><b>Mustafa Ahmed</b></a><br><sub>&#64;Mustafa-Ahmed1</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">9</td>
 <td><sub>Iraq, Misan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/diyar214"><img src="https://avatars.githubusercontent.com/u/101934484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diyar214"><b>Diyar</b></a><br><sub>&#64;diyar214</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">13</td>
 <td><sub>Iraq, Baghdad</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/baraa0abd"><img src="https://avatars.githubusercontent.com/u/168970211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baraa0abd"><b>Baraa Abdulrahman</b></a><br><sub>&#64;baraa0abd</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">19</td>
 <td><sub>Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/vazhin"><img src="https://avatars.githubusercontent.com/u/63600888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vazhin"><b>Vazhin Tayeb</b></a><br><sub>&#64;vazhin</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">105</td>
 <td><sub>Erbil, Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/wesamnabeel99"><img src="https://avatars.githubusercontent.com/u/64896000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesamnabeel99"><b>Wesam Nabeel</b></a><br><sub>&#64;wesamnabeel99</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">26</td>
 <td><sub>Baghdad, Iraq</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Mo7amedSMahdi"><img src="https://avatars.githubusercontent.com/u/10416681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo7amedSMahdi"><b>Mohammed Salah Mahdi</b></a><br><sub>&#64;Mo7amedSMahdi</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">92</td>
 <td><sub>Iraq,Najaf</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/abdullah-19-8"><img src="https://avatars.githubusercontent.com/u/80915741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullah-19-8"><b>Abdullah Ahmed ShekhMohamed</b></a><br><sub>&#64;abdullah-19-8</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">64</td>
 <td><sub>Erbil, iraq</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/huseinst2004-dev"><img src="https://avatars.githubusercontent.com/u/352169248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huseinst2004-dev"><b>Hussein A. Al-hilaly</b></a><br><sub>&#64;huseinst2004-dev</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">64</td>
+<td><sub>Iraq</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/HediMuhamad"><img src="https://avatars.githubusercontent.com/u/60695654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HediMuhamad"><b>Hedi M. Aziz</b></a><br><sub>&#64;HediMuhamad</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">35</td>
-<td><sub>Iraq, Kurdistan</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/arentalb"><img src="https://avatars.githubusercontent.com/u/70669302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arentalb"><b>aren talb</b></a><br><sub>&#64;arentalb</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">1</td>
 <td><sub>iraq</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/HediMuhamad"><img src="https://avatars.githubusercontent.com/u/60695654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HediMuhamad"><b>Hedi M. Aziz</b></a><br><sub>&#64;HediMuhamad</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">35</td>
+<td><sub>Iraq, Kurdistan</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 81 of 149 in round 2.
+- **Location discovery:** term 84 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

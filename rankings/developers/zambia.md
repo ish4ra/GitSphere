@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/KMKCODER"><img src="https://avatars.githubusercontent.com/u/66021442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KMKCODER"><b>Kapembwa Kangali</b></a><br><sub>&#64;KMKCODER</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">36</td>
 <td><sub>Ndola, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Joshk21758"><img src="https://avatars.githubusercontent.com/u/147214909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joshk21758"><b>Mwansa kunda</b></a><br><sub>&#64;Joshk21758</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">11</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
@@ -535,16 +535,16 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/mwenku"><img src="https://avatars.githubusercontent.com/u/64831126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwenku"><b>Mwelwa</b></a><br><sub>&#64;mwenku</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">113</td>
+<td><a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mwapsam"><b>Samuel Chimfwembe</b></a><br><sub>&#64;Mwapsam</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">111</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Mwapsam"><img src="https://avatars.githubusercontent.com/u/43408618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mwapsam"><b>Samuel Chimfwembe</b></a><br><sub>&#64;Mwapsam</sub></td>
+<td><a href="https://github.com/mwenku"><img src="https://avatars.githubusercontent.com/u/64831126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwenku"><b>Mwelwa</b></a><br><sub>&#64;mwenku</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">111</td>
+<td align="right">113</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>

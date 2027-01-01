@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/ArkoSammy12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArkoSammy12/jemu"><b>ArkoSammy12/jemu</b></a><br><sub>Multi-system emulator written in Java</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">4</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/maryito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maryito/Analisis-lexico-sintactico-Python"><b>maryito/Analisis-lexico-sintactico-Python</b></a><br><sub>Analizador de léxico y sintáctico usando PLY ( Implementación de herramienta de análisis Lex-Yacc para Python)</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/ArkoSammy12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArkoSammy12/jemu"><b>ArkoSammy12/jemu</b></a><br><sub>Multi-system emulator written in Java</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">4</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -736,7 +736,7 @@
 | TypeScript | 14 | █████▋ | 7.7k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
 | No language detected | 9 | ███▋ | 703 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
 | C++ | 9 | ███▋ | 271 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
-| Java | 8 | ███▎ | 219 | #29 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
+| Java | 8 | ███▎ | 220 | #29 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | PHP | 7 | ██▊ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
 | C | 6 | ██▍ | 306 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▋ | 210 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |

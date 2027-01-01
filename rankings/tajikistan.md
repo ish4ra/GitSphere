@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟠 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 689</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟢 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟠&nbsp;Stale &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Go &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TJ.json">JSON</a>
 
 </div>
 
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/Abdughafur"><b>Abdughafur/Abdughafur</b></a></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/icoder-new.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icoder-new/goBomber"><b>icoder-new/goBomber</b></a><br><sub>goBomber is a simple SMS bombing tool written in Go.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/Abdughafur"><b>Abdughafur/Abdughafur</b></a></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -738,7 +738,7 @@
 | Jupyter Notebook | 11 | █████▌ | 96 | #31 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
 | C# | 7 | ███▌ | 55 | #26 <a href="https://github.com/MirolimMajidov/Jobs">MirolimMajidov/Jobs</a> |
 | TypeScript | 6 | ███ | 92 | #5 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
-| No language detected | 5 | ██▌ | 45 | #19 <a href="https://github.com/Abdughafur/Abdughafur">Abdughafur/Abdughafur</a> |
+| No language detected | 5 | ██▌ | 46 | #18 <a href="https://github.com/Abdughafur/Abdughafur">Abdughafur/Abdughafur</a> |
 | Java | 5 | ██▌ | 34 | #79 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
 | CSS | 3 | █▌ | 50 | #8 <a href="https://github.com/Abdughafur/Quarter">Abdughafur/Quarter</a> |
 | C++ | 3 | █▌ | 25 | #47 <a href="https://github.com/awtb/Rita">awtb/Rita</a> |
@@ -757,7 +757,7 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Stale. Some entries have not been re-verified in the last 14 days.
+- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 6 stars; 134 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.

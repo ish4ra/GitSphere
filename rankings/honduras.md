@@ -192,7 +192,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/eliac-d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliac-d/kirito-Bot-MD"><b>eliac-d/kirito-Bot-MD</b></a> <sub>archived</sub><br><sub>Repositorio oficial de kirito-Bot MD...</sub></td>
+<td><img src="https://github.com/eliac-d.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliac-d/kirito-Bot-MD"><b>eliac-d/kirito-Bot-MD</b></a><br><sub>Repositorio oficial de kirito-Bot MD...</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>

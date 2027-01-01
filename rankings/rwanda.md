@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/gracelungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gracelungu/cosprite"><b>gracelungu/cosprite</b></a><br><sub>Cooperative sprite making with AI</sub></td>
-<td align="right"><b>140</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">17</td>
 <td>JavaScript</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 31 | ████████ | 2.4k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
-| JavaScript | 20 | █████▏ | 587 | #11 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
+| JavaScript | 20 | █████▏ | 588 | #11 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
 | Python | 12 | ███▏ | 494 | #14 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
 | Dart | 10 | ██▋ | 1.8k | #2 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
 | Kotlin | 4 | █ | 203 | #16 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |

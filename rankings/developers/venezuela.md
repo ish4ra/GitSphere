@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><a href="https://github.com/aristides1000"><img src="https://avatars.githubusercontent.com/u/42152103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aristides1000"><b>Arístides José Molina Pérez</b></a><br><sub>&#64;aristides1000</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">268</td>
+<td align="right">275</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 </tbody>

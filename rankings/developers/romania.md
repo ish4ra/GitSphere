@@ -981,7 +981,7 @@
 | 339 | [Luca Constantin](https://github.com/LucaConstantin) <sub>&#64;LucaConstantin</sub> | **69** | 11 | <sub>Romania, Arges, Pitesti</sub> |
 | 340 | [Eduard Agavriloae](https://github.com/saw-your-packet) <sub>&#64;saw-your-packet</sub> | **69** | 9 | <sub>Romania</sub> |
 | 341 | [Silviu Stroe](https://github.com/s1lviu) <sub>&#64;s1lviu</sub> | **68** | 107 | <sub>Romania</sub> |
-| 342 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **68** | 89 | <sub>Timisoara, Romania</sub> |
+| 342 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **68** | 90 | <sub>Timisoara, Romania</sub> |
 | 343 | [Serban Petrescu](https://github.com/serban-petrescu) <sub>&#64;serban-petrescu</sub> | **68** | 64 | <sub>Cluj-Napoca, Romania</sub> |
 | 344 | [Eduard](https://github.com/MrAugu) <sub>&#64;MrAugu</sub> | **68** | 52 | <sub>Romania</sub> |
 | 345 | [Digi](https://github.com/THDigi) <sub>&#64;THDigi</sub> | **68** | 40 | <sub>Romania</sub> |

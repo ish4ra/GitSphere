@@ -1119,8 +1119,8 @@
 | 275 | [Salim Bamahfoodh](https://github.com/Salimer) <sub>&#64;Salimer</sub> | **95** | 86 | 1 | 0 | 1 |
 | 276 | [Qusai Adam Abdullah](https://github.com/QusaiAl-mahmoudi) <sub>&#64;QusaiAl-mahmoudi</sub> | **95** | 85 | 3 | 0 | 1 |
 | 277 | [OSAMA AL&#95;WAJIH](https://github.com/wajihosam6-dot) <sub>&#64;wajihosam6-dot</sub> | **95** | 81 | 1 | 0 | 0 |
-| 278 | [Al-Hamza Antar](https://github.com/Al-HamzaAntar) <sub>&#64;Al-HamzaAntar</sub> | **94** | 92 | 0 | 0 | 0 |
-| 279 | [ابوبكر حسان](https://github.com/AbobakrHassan2024) <sub>&#64;AbobakrHassan2024</sub> | **94** | 87 | 0 | 0 | 0 |
+| 278 | [ابوبكر حسان](https://github.com/AbobakrHassan2024) <sub>&#64;AbobakrHassan2024</sub> | **94** | 87 | 0 | 0 | 0 |
+| 279 | [Al-Hamza Antar](https://github.com/Al-HamzaAntar) <sub>&#64;Al-HamzaAntar</sub> | **93** | 91 | 0 | 0 | 0 |
 | 280 | [Moayad](https://github.com/Moayadai) <sub>&#64;Moayadai</sub> | **93** | 84 | 0 | 0 | 0 |
 | 281 | [Ashraf Almayah](https://github.com/ashrafalmayah) <sub>&#64;ashrafalmayah</sub> | **92** | 88 | 0 | 0 | 1 |
 | 282 | [اللجنة العلمية المركزية](https://github.com/USF21unevercity) <sub>&#64;USF21unevercity</sub> | **92** | 77 | 6 | 0 | 0 |
@@ -1323,16 +1323,16 @@
 | 479 | [Saleh Mohammed](https://github.com/saleh-bin-sumida) <sub>&#64;saleh-bin-sumida</sub> | **41** | 32 | 0 | 1 | 2 |
 | 480 | [Ahmed Al-Zabr](https://github.com/ahmedsalehalzabr) <sub>&#64;ahmedsalehalzabr</sub> | **41** | 32 | 0 | 0 | 0 |
 | 481 | [Abdulmajeed Adel](https://github.com/majeedev) <sub>&#64;majeedev</sub> | **40** | 38 | 0 | 0 | 0 |
-| 482 | [Saeed](https://github.com/sb3lr) <sub>&#64;sb3lr</sub> | **40** | 34 | 1 | 0 | 1 |
-| 483 | [Ahmed Sheikh Aldeen Mohammed Ali Yousef](https://github.com/ahmedsheikhjoseph-oss) <sub>&#64;ahmedsheikhjoseph-oss</sub> | **40** | 34 | 0 | 0 | 0 |
-| 484 | [ShakeebDev](https://github.com/ShakeebDev) <sub>&#64;ShakeebDev</sub> | **40** | 34 | 0 | 0 | 0 |
-| 485 | [Raidan Al-khateeb](https://github.com/RAIDAN44) <sub>&#64;RAIDAN44</sub> | **40** | 33 | 0 | 0 | 0 |
-| 486 | [Ahmed Alwahib](https://github.com/alwahib) <sub>&#64;alwahib</sub> | **40** | 22 | 16 | 0 | 0 |
-| 487 | [Khalid Ahmed](https://github.com/khalid99io) <sub>&#64;khalid99io</sub> | **39** | 37 | 0 | 0 | 0 |
-| 488 | [Osama aldlali](https://github.com/osamaaldlaly) <sub>&#64;osamaaldlaly</sub> | **39** | 37 | 0 | 0 | 0 |
-| 489 | [Sarmad Alkadasi](https://github.com/sarmadalkadasi) <sub>&#64;sarmadalkadasi</sub> | **39** | 33 | 0 | 0 | 0 |
-| 490 | [MOHAMMED ABDO THABIT MOHAMMED](https://github.com/swdesign2024) <sub>&#64;swdesign2024</sub> | **39** | 20 | 0 | 0 | 0 |
-| 491 | [Bilal Alshami](https://github.com/Bilal-AlShami) <sub>&#64;Bilal-AlShami</sub> | **38** | 34 | 0 | 0 | 0 |
+| 482 | [Ahmed Sheikh Aldeen Mohammed Ali Yousef](https://github.com/ahmedsheikhjoseph-oss) <sub>&#64;ahmedsheikhjoseph-oss</sub> | **40** | 34 | 0 | 0 | 0 |
+| 483 | [ShakeebDev](https://github.com/ShakeebDev) <sub>&#64;ShakeebDev</sub> | **40** | 34 | 0 | 0 | 0 |
+| 484 | [Raidan Al-khateeb](https://github.com/RAIDAN44) <sub>&#64;RAIDAN44</sub> | **40** | 33 | 0 | 0 | 0 |
+| 485 | [Ahmed Alwahib](https://github.com/alwahib) <sub>&#64;alwahib</sub> | **40** | 22 | 16 | 0 | 0 |
+| 486 | [Khalid Ahmed](https://github.com/khalid99io) <sub>&#64;khalid99io</sub> | **39** | 37 | 0 | 0 | 0 |
+| 487 | [Osama aldlali](https://github.com/osamaaldlaly) <sub>&#64;osamaaldlaly</sub> | **39** | 37 | 0 | 0 | 0 |
+| 488 | [Sarmad Alkadasi](https://github.com/sarmadalkadasi) <sub>&#64;sarmadalkadasi</sub> | **39** | 33 | 0 | 0 | 0 |
+| 489 | [MOHAMMED ABDO THABIT MOHAMMED](https://github.com/swdesign2024) <sub>&#64;swdesign2024</sub> | **39** | 20 | 0 | 0 | 0 |
+| 490 | [Bilal Alshami](https://github.com/Bilal-AlShami) <sub>&#64;Bilal-AlShami</sub> | **38** | 34 | 0 | 0 | 0 |
+| 491 | [Saeed](https://github.com/sb3lr) <sub>&#64;sb3lr</sub> | **38** | 33 | 1 | 0 | 1 |
 | 492 | [Abrar Alkhorasani](https://github.com/Abrar-Abdulwahed) <sub>&#64;Abrar-Abdulwahed</sub> | **38** | 29 | 0 | 0 | 0 |
 | 493 | [Eng.Anasalalwei](https://github.com/anasalalawei) <sub>&#64;anasalalawei</sub> | **38** | 25 | 0 | 1 | 5 |
 | 494 | [عبدالقادر داود موفعه](https://github.com/AbdulqaderMaofaa) <sub>&#64;AbdulqaderMaofaa</sub> | **38** | 24 | 6 | 2 | 3 |

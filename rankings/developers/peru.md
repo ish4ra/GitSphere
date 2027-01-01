@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jaderytm"><img src="https://avatars.githubusercontent.com/u/44056860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaderytm"><b>Jade</b></a><br><sub>&#64;jaderytm</sub></td>
-<td align="right"><b>1,162</b></td>
+<td align="right"><b>1,163</b></td>
 <td align="right">62</td>
 <td><sub>Lima</sub></td>
 </tr>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><a href="https://github.com/edelveart"><img src="https://avatars.githubusercontent.com/u/106992045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edelveart"><b>Edgar Delgado Vega</b></a><br><sub>&#64;edelveart</sub></td>
 <td align="right"><b>254</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><sub>Perú</sub></td>
 </tr>
 <tr>
@@ -784,8 +784,8 @@
 | 150 | [Nikole](https://github.com/MistyBlunch) <sub>&#64;MistyBlunch</sub> | **99** | 71 | <sub>Peru</sub> |
 | 151 | [Edgar Marca](https://github.com/matiskay) <sub>&#64;matiskay</sub> | **99** | 61 | <sub>Arequipa, Perú</sub> |
 | 152 | [Raymi Saldomando](https://github.com/raymi-sm) <sub>&#64;raymi-sm</sub> | **99** | 40 | <sub>Lima, Peru</sub> |
-| 153 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **95** | 163 | <sub>Peru</sub> |
-| 154 | [Carlos Igreda](https://github.com/CarlosIgreda) <sub>&#64;CarlosIgreda</sub> | **95** | 32 | <sub>Peru</sub> |
+| 153 | [Carlos Igreda](https://github.com/CarlosIgreda) <sub>&#64;CarlosIgreda</sub> | **95** | 32 | <sub>Peru</sub> |
+| 154 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **94** | 163 | <sub>Peru</sub> |
 | 155 | [Italo Lon kan](https://github.com/storres20) <sub>&#64;storres20</sub> | **94** | 109 | <sub>PERU</sub> |
 | 156 | [Camilo Galdos AkA Dedalo](https://github.com/Dedal0) <sub>&#64;Dedal0</sub> | **94** | 36 | <sub>Peru</sub> |
 | 157 | [Julio Isaac Montenegro Gambini](https://github.com/Hydroenvironment) <sub>&#64;Hydroenvironment</sub> | **94** | 21 | <sub>Peru</sub> |
@@ -843,7 +843,7 @@
 | 209 | [KenyiGM](https://github.com/KenyiGM) <sub>&#64;KenyiGM</sub> | **67** | 6 | <sub>Peru</sub> |
 | 210 | [Juan-Pablo Scaletti](https://github.com/jpsca) <sub>&#64;jpsca</sub> | **67** | 0 | <sub>Lima, Perú</sub> |
 | 211 | [purpe](https://github.com/purpesec) <sub>&#64;purpesec</sub> | **67** | 0 | <sub>Lima-Perú</sub> |
-| 212 | [Pablo](https://github.com/pablodz) <sub>&#64;pablodz</sub> | **66** | 175 | <sub>Peru</sub> |
+| 212 | [Pablo](https://github.com/pablodz) <sub>&#64;pablodz</sub> | **66** | 176 | <sub>Peru</sub> |
 | 213 | [Bryan Alegria](https://github.com/bralegz) <sub>&#64;bralegz</sub> | **66** | 27 | <sub>Peru</sub> |
 | 214 | [Josue Mazco Puma](https://github.com/JossMP) <sub>&#64;JossMP</sub> | **66** | 0 | <sub>Perú</sub> |
 | 215 | [Joel Pasapera](https://github.com/JoelPasapera) <sub>&#64;JoelPasapera</sub> | **65** | 69 | <sub>Peru</sub> |

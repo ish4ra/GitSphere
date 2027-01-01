@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khangaikhuu"><b>khangaikhuu</b></a><br><sub>&#64;khangaikhuu · 143 followers</sub></td>
+<td align="right"><b>449</b></td>
+<td align="right">291</td>
+<td align="right">57</td>
+<td align="right">6</td>
+<td align="right">89</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Zombie-01"><img src="https://avatars.githubusercontent.com/u/91112558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zombie-01"><b>adiyadorj badamsereejid</b></a><br><sub>&#64;Zombie-01 · 2 followers</sub></td>
 <td align="right"><b>448</b></td>
 <td align="right">418</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/ook-cloud"><img src="https://avatars.githubusercontent.com/u/290768114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ook-cloud"><b>Otgonbaatar</b></a><br><sub>&#64;ook-cloud · 5 followers</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">352</td>
@@ -493,7 +502,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/mchigm"><img src="https://avatars.githubusercontent.com/u/91188641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mchigm"><b>Yueming CHEN</b></a><br><sub>&#64;mchigm · 57 followers</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">328</td>
@@ -502,7 +511,7 @@
 <td align="right">62</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Erxsss"><img src="https://avatars.githubusercontent.com/u/208418945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Erxsss"><b>Erkhes</b></a><br><sub>&#64;Erxsss · 5 followers</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">370</td>
@@ -511,20 +520,11 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Munkh-Erdene8989"><img src="https://avatars.githubusercontent.com/u/60598614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munkh-Erdene8989"><b>Munkh-Erdene</b></a><br><sub>&#64;Munkh-Erdene8989 · 1 followers</sub></td>
 <td align="right"><b>421</b></td>
 <td align="right">404</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/CodeTemka"><img src="https://avatars.githubusercontent.com/u/198303479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeTemka"><b>Temuulen Tuvshinjargal</b></a><br><sub>&#64;CodeTemka · 0 followers</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">332</td>
-<td align="right">80</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -773,15 +773,6 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khangaikhuu"><b>khangaikhuu</b></a><br><sub>&#64;khangaikhuu · 143 followers</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">177</td>
-<td align="right">18</td>
-<td align="right">5</td>
-<td align="right">85</td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/pomegranar"><img src="https://avatars.githubusercontent.com/u/134216031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pomegranar"><b>Anar Nyambayar</b></a><br><sub>&#64;pomegranar · 14 followers</sub></td>
 <td align="right"><b>286</b></td>
 <td align="right">250</td>
@@ -790,13 +781,22 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/JinreP"><img src="https://avatars.githubusercontent.com/u/222339116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinreP"><b>Subeedei</b></a><br><sub>&#64;JinreP · 13 followers</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">127</td>
 <td align="right">49</td>
 <td align="right">42</td>
 <td align="right">56</td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/CodeTemka"><img src="https://avatars.githubusercontent.com/u/198303479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeTemka"><b>Temuulen Tuvshinjargal</b></a><br><sub>&#64;CodeTemka · 0 followers</sub></td>
+<td align="right"><b>280</b></td>
+<td align="right">219</td>
+<td align="right">55</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1751,8 +1751,8 @@
 | 4 | [BzY&#42;FuZy](https://github.com/bzyfuzy) <sub>&#64;bzyfuzy</sub> | **138** | #61 |
 | 5 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **91** | #28 |
 | 6 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **90** | #14 |
-| 7 | [Namuun](https://github.com/Namuun0521) <sub>&#64;Namuun0521</sub> | **88** | #45 |
-| 8 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **85** | #84 |
+| 7 | [khangaikhuu](https://github.com/khangaikhuu) <sub>&#64;khangaikhuu</sub> | **89** | #51 |
+| 8 | [Namuun](https://github.com/Namuun0521) <sub>&#64;Namuun0521</sub> | **88** | #45 |
 | 9 | [Enkhee](https://github.com/Enkhee-iu) <sub>&#64;Enkhee-iu</sub> | **72** | #22 |
 | 10 | [kyuna0312](https://github.com/kyuna0312) <sub>&#64;kyuna0312</sub> | **71** | #18 |
 
@@ -1762,7 +1762,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,394 of 1,612 discovered developers (218 awaiting measurement).
+- **Measured:** 1,395 of 1,612 discovered developers (217 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

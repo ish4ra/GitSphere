@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;687 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>11</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;688 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BQ.json">JSON</a>
 
 </div>
 
@@ -36,7 +36,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/UncleJ4ck"><img src="https://avatars.githubusercontent.com/u/52085661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleJ4ck"><b>Sc4r3Cr0w</b></a><br><sub>&#64;UncleJ4ck · 150 followers</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">63</td>
 <td align="right">115</td>
 <td align="right">0</td>

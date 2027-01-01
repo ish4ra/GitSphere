@@ -776,7 +776,7 @@
 | 142 | [Jorge Perez](https://github.com/jorgeluis11) <sub>&#64;jorgeluis11</sub> | **18** | 35 | <sub>Puerto Rico</sub> |
 | 143 | [Marko Schütz-Schmuck](https://github.com/MarkoSchuetz) <sub>&#64;MarkoSchuetz</sub> | **18** | 35 | <sub>Puerto Rico</sub> |
 | 144 | [Christopher Soriano](https://github.com/csoriano2832) <sub>&#64;csoriano2832</sub> | **18** | 24 | <sub>Puerto Rico</sub> |
-| 145 | [Clawd Brunner](https://github.com/clawdbrunner) <sub>&#64;clawdbrunner</sub> | **18** | 18 | <sub>Puerto Rico</sub> |
+| 145 | [Clawd Brunner](https://github.com/clawdbrunner) <sub>&#64;clawdbrunner</sub> | **18** | 21 | <sub>Puerto Rico</sub> |
 | 146 | [Rafael O. Vega Rodriguez](https://github.com/rvegarodz) <sub>&#64;rvegarodz</sub> | **18** | 16 | <sub>Puerto Rico</sub> |
 | 147 | [Genesis Rivera](https://github.com/genesisrrios) <sub>&#64;genesisrrios</sub> | **18** | 11 | <sub>Puerto Rico</sub> |
 | 148 | [franck nouyrigat](https://github.com/peignoir) <sub>&#64;peignoir</sub> | **18** | 8 | <sub>Puerto Rico</sub> |
@@ -1191,7 +1191,7 @@
 | 541 | [Johan De Jesus](https://github.com/johandpr) <sub>&#64;johandpr</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
 | 542 | [Normando Hernández](https://github.com/normandohernandez) <sub>&#64;normandohernandez</sub> | **4** | 4 | <sub>Puerto Rico</sub> |
 | 543 | [Carlos Alemán](https://github.com/alemandiazcarlos) <sub>&#64;alemandiazcarlos</sub> | **4** | 3 | <sub>Puerto Rico</sub> |
-| 544 | [Pao](https://github.com/alicearoman) <sub>&#64;alicearoman</sub> | **4** | 3 | <sub>Puerto Rico</sub> |
+| 544 | [pAR](https://github.com/alicearoman) <sub>&#64;alicearoman</sub> | **4** | 3 | <sub>Puerto Rico</sub> |
 | 545 | [Juan Gadiel Rosado Colón](https://github.com/juangadiel) <sub>&#64;juangadiel</sub> | **4** | 3 | <sub>San Juan, Puerto Rico</sub> |
 | 546 | [Juancarlos Moldes](https://github.com/JuankyMoldes) <sub>&#64;JuankyMoldes</sub> | **4** | 3 | <sub>San Juan, Puerto Rico</sub> |
 | 547 | [Francisco E. Jiménez](https://github.com/fjimenez) <sub>&#64;fjimenez</sub> | **4** | 2 | <sub>Guaynabo, pr</sub> |

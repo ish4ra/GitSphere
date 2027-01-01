@@ -763,12 +763,12 @@
 | 129 | [ONANA GREGOIRE LEGRAND](https://github.com/psycho237-prog) <sub>&#64;psycho237-prog</sub> | **45** | 74 | <sub>Cameroon</sub> |
 | 130 | [Kongnyuy Livingston Tardzenyuy](https://github.com/LivingstonTardzenyuy) <sub>&#64;LivingstonTardzenyuy</sub> | **45** | 72 | <sub>Cameroon-Bamenda</sub> |
 | 131 | [&#95;Wrath&#95;](https://github.com/KENMOEmarc) <sub>&#64;KENMOEmarc</sub> | **45** | 45 | <sub>Cameroon</sub> |
-| 132 | [Chapdel KAMGA](https://github.com/chapdel) <sub>&#64;chapdel</sub> | **44** | 241 | <sub>Yaounde, Cameroon</sub> |
+| 132 | [Chapdel KAMGA](https://github.com/chapdel) <sub>&#64;chapdel</sub> | **44** | 242 | <sub>Yaounde, Cameroon</sub> |
 | 133 | [Fomonyuytar Joseph](https://github.com/Fomonyuytar-Joseph) <sub>&#64;Fomonyuytar-Joseph</sub> | **44** | 118 | <sub>Buea ,Cameroon</sub> |
 | 134 | [AKANA SIGNING JOSIAS AARON](https://github.com/Josiasange37) <sub>&#64;Josiasange37</sub> | **44** | 101 | <sub>Cameroon</sub> |
 | 135 | [Tambe Salome](https://github.com/giftcup) <sub>&#64;giftcup</sub> | **44** | 76 | <sub>Cameroon</sub> |
 | 136 | [Awasum Yannick](https://github.com/awasum) <sub>&#64;awasum</sub> | **43** | 149 | <sub>Buea, Cameroon</sub> |
-| 137 | [ivantom](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **43** | 132 | <sub>Cameroon</sub> |
+| 137 | [Tomdieu ivan](https://github.com/Tomdieu) <sub>&#64;Tomdieu</sub> | **43** | 133 | <sub>Cameroon</sub> |
 | 138 | [Ngu Kingsely Junior Cho](https://github.com/Kingstalux) <sub>&#64;Kingstalux</sub> | **43** | 83 | <sub>Cameroon</sub> |
 | 139 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **43** | 60 | <sub>Yaounde , Cameroon</sub> |
 | 140 | [Malik Chu](https://github.com/Chu29) <sub>&#64;Chu29</sub> | **43** | 59 | <sub>Yaounde, Cameroon</sub> |

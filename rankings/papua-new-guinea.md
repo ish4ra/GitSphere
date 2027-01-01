@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;308 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;309 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PG.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/n30dyn4m1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n30dyn4m1c/crt-turtlesoup-ea"><b>n30dyn4m1c/crt-turtlesoup-ea</b></a><br><sub>MetaTrader 5 Expert Advisors for Candle Range Theory Turtle Soup alerts across M15–Monthly timeframes</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">5</td>
 <td>MQL5</td>
 </tr>
@@ -738,7 +738,7 @@
 | HTML | 11 | ████▉ | 11 | #49 <a href="https://github.com/Amesi/dohw-intranet">Amesi/dohw-intranet</a> |
 | TypeScript | 7 | ███▏ | 10 | #22 <a href="https://github.com/MFave-xtc/sdos">MFave-xtc/sdos</a> |
 | C++ | 6 | ██▋ | 8 | #28 <a href="https://github.com/JohnMcLaren/QTarantool">JohnMcLaren/QTarantool</a> |
-| MQL5 | 4 | █▊ | 78 | #1 <a href="https://github.com/n30dyn4m1c/gold-pro-scalper">n30dyn4m1c/gold-pro-scalper</a> |
+| MQL5 | 4 | █▊ | 79 | #1 <a href="https://github.com/n30dyn4m1c/gold-pro-scalper">n30dyn4m1c/gold-pro-scalper</a> |
 | PHP | 4 | █▊ | 6 | #25 <a href="https://github.com/darrenpp/CPA_Admin">darrenpp/CPA&#95;Admin</a> |
 | Rust | 3 | █▍ | 8 | #9 <a href="https://github.com/karma-coin/karmachain">karma-coin/karmachain</a> |
 | CSS | 3 | █▍ | 5 | #17 <a href="https://github.com/undp-png/lukim-gather-mobile">undp-png/lukim-gather-mobile</a> |

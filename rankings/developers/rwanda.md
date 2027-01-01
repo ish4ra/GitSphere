@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144</sub></td>
-<td align="right"><b>1,917</b></td>
+<td align="right"><b>1,918</b></td>
 <td align="right">95</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/Timtech4u"><img src="https://avatars.githubusercontent.com/u/11256481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timtech4u"><b>Timothy Olaleke</b></a><br><sub>&#64;Timtech4u</sub></td>
 <td align="right"><b>250</b></td>
-<td align="right">161</td>
+<td align="right">160</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/leandre000"><img src="https://avatars.githubusercontent.com/u/147309980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandre000"><b>Izere Shema Leandre</b></a><br><sub>&#64;leandre000</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">167</td>
+<td><sub>Kigali,Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/nguwenezapchristian"><img src="https://avatars.githubusercontent.com/u/82439746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguwenezapchristian"><b>Nguweneza P Christian</b></a><br><sub>&#64;nguwenezapchristian</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">47</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/tugane"><img src="https://avatars.githubusercontent.com/u/69383438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tugane"><b>Tugane Amiel</b></a><br><sub>&#64;tugane</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">0</td>
 <td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/leandre000"><img src="https://avatars.githubusercontent.com/u/147309980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandre000"><b>Izere Shema Leandre</b></a><br><sub>&#64;leandre000</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">169</td>
-<td><sub>Kigali,Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/Chiki-tella"><img src="https://avatars.githubusercontent.com/u/182369638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chiki-tella"><b>Christella Munezero Impano</b></a><br><sub>&#64;Chiki-tella</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">44</td>
+<td><sub>Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/aimemalaika"><img src="https://avatars.githubusercontent.com/u/28307960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimemalaika"><b>Aime Malaika</b></a><br><sub>&#64;aimemalaika</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">116</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/itsgratien"><img src="https://avatars.githubusercontent.com/u/27460888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itsgratien"><b>gratien</b></a><br><sub>&#64;itsgratien</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">74</td>
 <td><sub>Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/nshimiyeemmy"><img src="https://avatars.githubusercontent.com/u/52126336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nshimiyeemmy"><b>Nshimiye Emmy</b></a><br><sub>&#64;nshimiyeemmy</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">62</td>
 <td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Chiki-tella"><img src="https://avatars.githubusercontent.com/u/182369638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chiki-tella"><b>Christella Munezero Impano</b></a><br><sub>&#64;Chiki-tella</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">44</td>
-<td><sub>Rwanda</sub></td>
 </tr>
 </tbody>
 </table>
@@ -803,12 +803,12 @@
 | 169 | [zinilla-uwimpuhwe](https://github.com/nasiira) <sub>&#64;nasiira</sub> | **62** | 6 | <sub>kigali</sub> |
 | 170 | [Ivad Yves HABIMANA](https://github.com/Yvad60) <sub>&#64;Yvad60</sub> | **61** | 94 | <sub>Kigali, Rwanda</sub> |
 | 171 | [Major vargas](https://github.com/Uwihanganyeobed) <sub>&#64;Uwihanganyeobed</sub> | **60** | 148 | <sub>Rwanda</sub> |
-| 172 | [Victor KARANGWA](https://github.com/victkarangwa) <sub>&#64;victkarangwa</sub> | **60** | 67 | <sub>Kigali</sub> |
-| 173 | [Nancy teta kwizera (ZERA)](https://github.com/nancyzera) <sub>&#64;nancyzera</sub> | **60** | 45 | <sub>Rwanda</sub> |
-| 174 | [Felix DUSENGIMANA](https://github.com/felixdusengimana) <sub>&#64;felixdusengimana</sub> | **60** | 13 | <sub>Kigali</sub> |
-| 175 | [Mutoni Denyse](https://github.com/dmutoni) <sub>&#64;dmutoni</sub> | **59** | 109 | <sub>Kigali</sub> |
-| 176 | [Blessed Madukoma](https://github.com/blessedmadukoma) <sub>&#64;blessedmadukoma</sub> | **59** | 81 | <sub>Kigali, Rwanda</sub> |
-| 177 | [Ghis8](https://github.com/Ghis8) <sub>&#64;Ghis8</sub> | **59** | 77 | <sub>Rwanda</sub> |
+| 172 | [Ghis8](https://github.com/Ghis8) <sub>&#64;Ghis8</sub> | **60** | 77 | <sub>Rwanda</sub> |
+| 173 | [Victor KARANGWA](https://github.com/victkarangwa) <sub>&#64;victkarangwa</sub> | **60** | 67 | <sub>Kigali</sub> |
+| 174 | [Nancy teta kwizera (ZERA)](https://github.com/nancyzera) <sub>&#64;nancyzera</sub> | **60** | 45 | <sub>Rwanda</sub> |
+| 175 | [Felix DUSENGIMANA](https://github.com/felixdusengimana) <sub>&#64;felixdusengimana</sub> | **60** | 13 | <sub>Kigali</sub> |
+| 176 | [Mutoni Denyse](https://github.com/dmutoni) <sub>&#64;dmutoni</sub> | **59** | 109 | <sub>Kigali</sub> |
+| 177 | [Blessed Madukoma](https://github.com/blessedmadukoma) <sub>&#64;blessedmadukoma</sub> | **59** | 81 | <sub>Kigali, Rwanda</sub> |
 | 178 | [NSABIMANA Issa](https://github.com/mansurissa) <sub>&#64;mansurissa</sub> | **59** | 54 | <sub>Kigali, Rwanda</sub> |
 | 179 | [Denis Niwemugisha](https://github.com/istafrica-dennw) <sub>&#64;istafrica-dennw</sub> | **59** | 37 | <sub>KIgali</sub> |
 | 180 | [Tresor Manzi](https://github.com/manzitresor) <sub>&#64;manzitresor</sub> | **58** | 90 | <sub>Kigali,Rwanda</sub> |

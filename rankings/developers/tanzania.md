@@ -570,38 +570,38 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnkogift"><b>Gift Nnko</b></a><br><sub>&#64;nnkogift</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">153</td>
+<td><sub>Dar Es Salaam, Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/0xb0rn3"><img src="https://avatars.githubusercontent.com/u/154826956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xb0rn3"><b>0xb0rn3 &#124; スティングレイ</b></a><br><sub>&#64;0xb0rn3</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">24</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/rafiiramii"><img src="https://avatars.githubusercontent.com/u/43995039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rafiiramii"><b>Rafia&#95;Ramadhani</b></a><br><sub>&#64;rafiiramii</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">18</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/kilemensi"><img src="https://avatars.githubusercontent.com/u/1779590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kilemensi"><b>Clemence Kyara</b></a><br><sub>&#64;kilemensi</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">2</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/nelsonfrank"><img src="https://avatars.githubusercontent.com/u/36732037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonfrank"><b>Nelson Frank</b></a><br><sub>&#64;nelsonfrank</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">163</td>
 <td><sub>Dar es Salaam,Tanzania..</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/nnkogift"><img src="https://avatars.githubusercontent.com/u/30342309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nnkogift"><b>Gift Nnko</b></a><br><sub>&#64;nnkogift</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">153</td>
-<td><sub>Dar Es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/Heed725"><img src="https://avatars.githubusercontent.com/u/86722789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heed725"><b>Hemed Lungo</b></a><br><sub>&#64;Heed725</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">185</td>
+<td align="right">191</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>

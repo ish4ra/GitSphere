@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;8.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LI.json">JSON</a>
 
 </div>
 
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/teamniteo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamniteo/handbook"><b>teamniteo/handbook</b></a><br><sub>The Niteo Handbook</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">29</td>
 <td>Makefile</td>
 </tr>
@@ -747,7 +747,7 @@
 | Java | 3 | █▏ | 72 | #32 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |
 | Dart | 2 | ▊ | 51 | #38 <a href="https://github.com/PhilippHGerber/textf">PhilippHGerber/textf</a> |
 | C# | 1 | ▍ | 335 | #5 <a href="https://github.com/danheron/Heron.MudCalendar">danheron/Heron.MudCalendar</a> |
-| Makefile | 1 | ▍ | 112 | #16 <a href="https://github.com/teamniteo/handbook">teamniteo/handbook</a> |
+| Makefile | 1 | ▍ | 113 | #16 <a href="https://github.com/teamniteo/handbook">teamniteo/handbook</a> |
 | C | 1 | ▍ | 31 | #35 <a href="https://github.com/secures92/CADMouse">secures92/CADMouse</a> |
 | F# | 1 | ▍ | 30 | #37 <a href="https://github.com/OwnMarket/OwnBlockchain">OwnMarket/OwnBlockchain</a> |
 | TeX | 1 | ▍ | 27 | #42 <a href="https://github.com/aeternity/whitepaper">aeternity/whitepaper</a> |

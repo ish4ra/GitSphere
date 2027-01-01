@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Mario-Coxe"><img src="https://avatars.githubusercontent.com/u/94186890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mario-Coxe"><b>Mário Coxe</b></a><br><sub>&#64;Mario-Coxe</sub></td>
+<td><a href="https://github.com/TyperGuy"><img src="https://avatars.githubusercontent.com/u/60783000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TyperGuy"><b>Ray</b></a><br><sub>&#64;TyperGuy</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">212</td>
-<td><sub>Angola, Luanda</sub></td>
+<td align="right">81</td>
+<td><sub>Angola/Luanda</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Ray](https://github.com/TyperGuy) <sub>&#64;TyperGuy</sub> | **50** | 81 | <sub>Angola/Luanda</sub> |
-| 102 | [djoao](https://github.com/11StarLord) <sub>&#64;11StarLord</sub> | **50** | 13 | <sub>Angola - Luanda</sub> |
+| 101 | [djoao](https://github.com/11StarLord) <sub>&#64;11StarLord</sub> | **50** | 13 | <sub>Angola - Luanda</sub> |
+| 102 | [Mário Coxe](https://github.com/Mario-Coxe) <sub>&#64;Mario-Coxe</sub> | **49** | 213 | <sub>Angola, Luanda</sub> |
 | 103 | [Edson Paulo Gregório](https://github.com/EdsonPaulo) <sub>&#64;EdsonPaulo</sub> | **49** | 44 | <sub>Luanda - Angola</sub> |
 | 104 | [Aldair André](https://github.com/aldairandre) <sub>&#64;aldairandre</sub> | **49** | 37 | <sub>Angola</sub> |
 | 105 | [Dagmar de Matos Mpheio](https://github.com/DagmarMpheio) <sub>&#64;DagmarMpheio</sub> | **48** | 74 | <sub>Angola</sub> |
@@ -969,7 +969,7 @@
 | 327 | [João Manuel Correia Cabanga](https://github.com/cabanga) <sub>&#64;cabanga</sub> | **21** | 33 | <sub>Luanda, Angola</sub> |
 | 328 | [Clésio Carvalho](https://github.com/Carvalho2019) <sub>&#64;Carvalho2019</sub> | **21** | 32 | <sub>Luanda, Angola</sub> |
 | 329 | [Eden](https://github.com/jusce17) <sub>&#64;jusce17</sub> | **21** | 30 | <sub>Luanda, Angola</sub> |
-| 330 | [Geek Fabio](https://github.com/geekfabio) <sub>&#64;geekfabio</sub> | **21** | 28 | <sub>Angola, Luanda</sub> |
+| 330 | [Geek Fabio](https://github.com/geekfabio) <sub>&#64;geekfabio</sub> | **21** | 29 | <sub>Angola, Luanda</sub> |
 | 331 | [Clemilson de Azevedo](https://github.com/ClemilsonAzevedo) <sub>&#64;ClemilsonAzevedo</sub> | **21** | 26 | <sub>Luanda, Angola</sub> |
 | 332 | [Wilson Mateus Domingos](https://github.com/wilsondomingos) <sub>&#64;wilsondomingos</sub> | **21** | 23 | <sub>Angola/Luanda</sub> |
 | 333 | [Eliseu Gaspar Gonçalves](https://github.com/EliseuGaspar) <sub>&#64;EliseuGaspar</sub> | **21** | 20 | <sub>Angola</sub> |

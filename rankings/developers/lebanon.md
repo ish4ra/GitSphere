@@ -975,7 +975,7 @@
 | 333 | [Ali Al Abbassi](https://github.com/AliAlAbbassi) <sub>&#64;AliAlAbbassi</sub> | **14** | 45 | <sub>Beirut, Lebanon</sub> |
 | 334 | [Nehme Roumani](https://github.com/nehmeroumani) <sub>&#64;nehmeroumani</sub> | **14** | 32 | <sub>Lebanon</sub> |
 | 335 | [Fatima Al-Zahraa Hammoud](https://github.com/fatima-alzahraa-hammoud) <sub>&#64;fatima-alzahraa-hammoud</sub> | **14** | 29 | <sub>Lebanon</sub> |
-| 336 | [Layth Ayache](https://github.com/laythayache) <sub>&#64;laythayache</sub> | **14** | 28 | <sub>Beirut, Lebanon</sub> |
+| 336 | [Layth Ayache](https://github.com/laythayache) <sub>&#64;laythayache</sub> | **14** | 27 | <sub>Beirut, Lebanon</sub> |
 | 337 | [nfakih](https://github.com/fakihnourzahraa) <sub>&#64;fakihnourzahraa</sub> | **14** | 25 | <sub>Beirut, Lebanon</sub> |
 | 338 | [Raja Baz](https://github.com/raja-baz) <sub>&#64;raja-baz</sub> | **14** | 24 | <sub>Beirut, Lebanon</sub> |
 | 339 | [Hussein Nasrallah](https://github.com/Husein81) <sub>&#64;Husein81</sub> | **14** | 23 | <sub>Lebanon</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,013 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,012 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

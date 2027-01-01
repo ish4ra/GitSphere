@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Jeanos2004"><img src="https://avatars.githubusercontent.com/u/173686329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeanos2004"><b>Jeanos Ouamouno</b></a><br><sub>&#64;Jeanos2004 · 3 followers</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">223</td>
+<td align="right"><b>242</b></td>
+<td align="right">221</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>

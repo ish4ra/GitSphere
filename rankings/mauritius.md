@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/BarbUk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BarbUk/snippy"><b>BarbUk/snippy</b></a><br><sub>Snippet manager with rofi and fzf</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>Shell</td>
 </tr>
 <tr>
