@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Lacro59.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lacro59/playnite-gameactivity-plugin"><b>Lacro59/playnite-gameactivity-plugin</b></a><br><sub>This plugin creates datas for your game activities and shows many statistics.</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">16</td>
+<td align="right"><b>108</b></td>
+<td align="right">17</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | TypeScript | 13 | █████ | 186 | #7 <a href="https://github.com/iRoachie/react-native-material-tabs">iRoachie/react-native-material-tabs</a> |
 | Java | 10 | ███▊ | 2.0k | #1 <a href="https://github.com/kaku2015/ColorfulNews">kaku2015/ColorfulNews</a> |
 | Python | 8 | ███ | 100 | #17 <a href="https://github.com/hammertoe/crypto_balancer">hammertoe/crypto&#95;balancer</a> |
-| C# | 7 | ██▋ | 723 | #3 <a href="https://github.com/Lacro59/playnite-successstory-plugin">Lacro59/playnite-successstory-plugin</a> |
+| C# | 7 | ██▋ | 724 | #3 <a href="https://github.com/Lacro59/playnite-successstory-plugin">Lacro59/playnite-successstory-plugin</a> |
 | HTML | 7 | ██▋ | 96 | #11 <a href="https://github.com/kaku2015/PrivacySafeDocs">kaku2015/PrivacySafeDocs</a> |
 | PHP | 4 | █▌ | 33 | #25 <a href="https://github.com/daley-mottley/customer-support-bot">daley-mottley/customer-support-bot</a> |
 | SCSS | 2 | ▊ | 47 | #20 <a href="https://github.com/daley-mottley/portfolio">daley-mottley/portfolio</a> |

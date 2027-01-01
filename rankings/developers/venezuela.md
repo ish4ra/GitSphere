@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/GaboInsane6489"><img src="https://avatars.githubusercontent.com/u/218426526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaboInsane6489"><b>Gabriel González</b></a><br><sub>&#64;GaboInsane6489</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">31</td>
-<td><sub>Venezuela, Distrito Capital</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/thevacs"><img src="https://avatars.githubusercontent.com/u/8504550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thevacs"><b>Juan Rivas</b></a><br><sub>&#64;thevacs</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">7</td>
 <td><sub>La Guaira, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/GaboInsane6489"><img src="https://avatars.githubusercontent.com/u/218426526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaboInsane6489"><b>Gabriel González</b></a><br><sub>&#64;GaboInsane6489</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">31</td>
+<td><sub>Venezuela, Distrito Capital</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -808,12 +808,12 @@
 | 174 | [JhonnyPrz](https://github.com/Yusuke1998) <sub>&#64;Yusuke1998</sub> | **43** | 77 | <sub>Venezuela</sub> |
 | 175 | [Clemir Rondón](https://github.com/clemir) <sub>&#64;clemir</sub> | **43** | 31 | <sub>Venezuela</sub> |
 | 176 | [Diegø P.](https://github.com/Grimcall) <sub>&#64;Grimcall</sub> | **43** | 16 | <sub>Venezuela</sub> |
-| 177 | [David Brito](https://github.com/davbrito) <sub>&#64;davbrito</sub> | **42** | 33 | <sub>Puerto Ordaz, Venezuela</sub> |
-| 178 | [Adolfo Jimenez](https://github.com/adolfojmnz) <sub>&#64;adolfojmnz</sub> | **42** | 31 | <sub>Venezuela</sub> |
-| 179 | [Lenin A. Nava](https://github.com/leninnava) <sub>&#64;leninnava</sub> | **42** | 22 | <sub>Zulia, Venezuela</sub> |
-| 180 | [Wonder Diaz](https://github.com/MetalSyntax) <sub>&#64;MetalSyntax</sub> | **41** | 120 | <sub>Venezuela</sub> |
-| 181 | [Fran](https://github.com/FranLMSP) <sub>&#64;FranLMSP</sub> | **41** | 61 | <sub>Venezuela</sub> |
-| 182 | [Zedmous](https://github.com/Zedmous) <sub>&#64;Zedmous</sub> | **41** | 59 | <sub>Barquisimeto, Venezuela</sub> |
+| 177 | [Zedmous](https://github.com/Zedmous) <sub>&#64;Zedmous</sub> | **42** | 59 | <sub>Barquisimeto, Venezuela</sub> |
+| 178 | [David Brito](https://github.com/davbrito) <sub>&#64;davbrito</sub> | **42** | 33 | <sub>Puerto Ordaz, Venezuela</sub> |
+| 179 | [Adolfo Jimenez](https://github.com/adolfojmnz) <sub>&#64;adolfojmnz</sub> | **42** | 31 | <sub>Venezuela</sub> |
+| 180 | [Lenin A. Nava](https://github.com/leninnava) <sub>&#64;leninnava</sub> | **42** | 22 | <sub>Zulia, Venezuela</sub> |
+| 181 | [Wonder Diaz](https://github.com/MetalSyntax) <sub>&#64;MetalSyntax</sub> | **41** | 120 | <sub>Venezuela</sub> |
+| 182 | [Fran](https://github.com/FranLMSP) <sub>&#64;FranLMSP</sub> | **41** | 61 | <sub>Venezuela</sub> |
 | 183 | [Javier Díaz](https://github.com/javierd79) <sub>&#64;javierd79</sub> | **41** | 49 | <sub>Venezuela</sub> |
 | 184 | [Sebastián Noguera](https://github.com/Wiar8) <sub>&#64;Wiar8</sub> | **41** | 14 | <sub>Venezuela</sub> |
 | 185 | [Juan Villa](https://github.com/juanevillam) <sub>&#64;juanevillam</sub> | **41** | 13 | <sub>Venezuela</sub> |
@@ -1675,7 +1675,7 @@
 | Caracas Venezuela | 8 | ▍ | #83 <a href="https://github.com/ekisler">&#64;ekisler</a> |
 | San Cristóbal | 8 | ▍ | #134 <a href="https://github.com/Richzendy">&#64;Richzendy</a> |
 | Puerto Ordaz | 7 | ▍ | #129 <a href="https://github.com/drfcozapata">&#64;drfcozapata</a> |
-| Zulia | 7 | ▍ | #179 <a href="https://github.com/leninnava">&#64;leninnava</a> |
+| Zulia | 7 | ▍ | #180 <a href="https://github.com/leninnava">&#64;leninnava</a> |
 | Maracay | 5 | ▎ | #29 <a href="https://github.com/LuisAlejandro">&#64;LuisAlejandro</a> |
 | Aragua | 5 | ▎ | #191 <a href="https://github.com/gabrielelpidio">&#64;gabrielelpidio</a> |
 | Merida | 4 | ▎ | #54 <a href="https://github.com/davidhdz">&#64;davidhdz</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 30 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

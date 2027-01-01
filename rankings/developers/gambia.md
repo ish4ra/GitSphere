@@ -129,31 +129,31 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/babajallow91"><img src="https://avatars.githubusercontent.com/u/58966448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babajallow91"><b>Momodou Salieu Jallow</b></a><br><sub>&#64;babajallow91</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">34</td>
+<td><sub>Serekunda, The Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/babasalieu360"><img src="https://avatars.githubusercontent.com/u/209797488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babasalieu360"><b>Momodou Salieu Jallow</b></a><br><sub>&#64;babasalieu360</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">13</td>
 <td><sub>Banjul, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Dawdaborje"><img src="https://avatars.githubusercontent.com/u/99279232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dawdaborje"><b>Dawda Börje Kujabi</b></a><br><sub>&#64;Dawdaborje</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">91</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/ndimzKM"><img src="https://avatars.githubusercontent.com/u/36171086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndimzKM"><b>Alieu Ndimbalane</b></a><br><sub>&#64;ndimzKM</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">53</td>
 <td><sub>Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/babajallow91"><img src="https://avatars.githubusercontent.com/u/58966448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babajallow91"><b>Momodou Salieu Jallow</b></a><br><sub>&#64;babajallow91</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">34</td>
-<td><sub>Serekunda, The Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1095,7 +1095,7 @@
 | The Gambia | 144 | ████████ | #1 <a href="https://github.com/tamsirdev">&#64;tamsirdev</a> |
 | Banjul | 56 | ███▏ | #13 <a href="https://github.com/deedevs">&#64;deedevs</a> |
 | Brikama | 5 | ▎ | #14 <a href="https://github.com/kamariana">&#64;kamariana</a> |
-| Serekunda | 5 | ▎ | #19 <a href="https://github.com/babajallow91">&#64;babajallow91</a> |
+| Serekunda | 5 | ▎ | #16 <a href="https://github.com/babajallow91">&#64;babajallow91</a> |
 | Bijilo | 5 | ▎ | #24 <a href="https://github.com/mahad8v">&#64;mahad8v</a> |
 | Kololi | 5 | ▎ | #131 <a href="https://github.com/PamaSeng00">&#64;PamaSeng00</a> |
 | The Gambia 🇬🇲 | 4 | ▎ | #7 <a href="https://github.com/pabicamz">&#64;pabicamz</a> |

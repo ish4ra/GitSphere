@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed</sub></td>
-<td align="right"><b>2,953</b></td>
+<td align="right"><b>2,958</b></td>
 <td align="right">46</td>
 <td><sub>Dublin</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

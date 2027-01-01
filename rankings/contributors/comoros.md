@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
 
 </div>
 
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/uchahidi-arch"><img src="https://avatars.githubusercontent.com/u/270368034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uchahidi-arch"><b>U-DATA</b></a><br><sub>&#64;uchahidi-arch · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">20</td>
+<td align="right"><b>23</b></td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

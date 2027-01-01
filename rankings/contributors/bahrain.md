@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>722</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;96k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>722</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;97k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/coronas2k"><img src="https://avatars.githubusercontent.com/u/37157638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coronas2k"><b>Nayef</b></a><br><sub>&#64;coronas2k · 11 followers</sub></td>
+<td align="right"><b>744</b></td>
+<td align="right">555</td>
+<td align="right">142</td>
+<td align="right">0</td>
+<td align="right">36</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/todouro"><img src="https://avatars.githubusercontent.com/u/234600039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/todouro"><b>todouro</b></a><br><sub>&#64;todouro · 1 followers</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">600</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/zbaloch"><img src="https://avatars.githubusercontent.com/u/8920243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zbaloch"><b>Zaheer Baloch</b></a><br><sub>&#64;zbaloch · 5 followers</sub></td>
 <td align="right"><b>705</b></td>
 <td align="right">578</td>
@@ -241,7 +250,7 @@
 <td align="right">33</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/afkhan-fardeen"><img src="https://avatars.githubusercontent.com/u/141129566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afkhan-fardeen"><b>Afkhan Fardeen Khan</b></a><br><sub>&#64;afkhan-fardeen · 4 followers</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">675</td>
@@ -250,22 +259,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/A-Alsaffaf"><img src="https://avatars.githubusercontent.com/u/180531440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/A-Alsaffaf"><b>Ahmed Alsaffaf</b></a><br><sub>&#64;A-Alsaffaf · 0 followers</sub></td>
 <td align="right"><b>688</b></td>
 <td align="right">419</td>
 <td align="right">63</td>
 <td align="right">0</td>
 <td align="right">167</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/coronas2k"><img src="https://avatars.githubusercontent.com/u/37157638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coronas2k"><b>Nayef</b></a><br><sub>&#64;coronas2k · 11 followers</sub></td>
-<td align="right"><b>643</b></td>
-<td align="right">510</td>
-<td align="right">95</td>
-<td align="right">0</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1620,14 +1620,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Omix01](https://github.com/Omix01) <sub>&#64;Omix01</sub> | **874** | #12 |
 | 🥈 | [Khalil Khunji](https://github.com/KhalilKhunji) <sub>&#64;KhalilKhunji</sub> | **328** | #57 |
-| 🥉 | [Ahmed Alsaffaf](https://github.com/A-Alsaffaf) <sub>&#64;A-Alsaffaf</sub> | **167** | #26 |
+| 🥉 | [Ahmed Alsaffaf](https://github.com/A-Alsaffaf) <sub>&#64;A-Alsaffaf</sub> | **167** | #27 |
 | 4 | [Muhammad Abubakar](https://github.com/Abubakarstu) <sub>&#64;Abubakarstu</sub> | **90** | #64 |
 | 5 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **88** | #37 |
 | 6 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **56** | #8 |
 | 7 | [Salman Murtaza](https://github.com/SalmanMurtazaMinhas) <sub>&#64;SalmanMurtazaMinhas</sub> | **51** | #140 |
 | 8 | [Hajar Aljafen](https://github.com/Haaljafen) <sub>&#64;Haaljafen</sub> | **46** | #44 |
-| 9 | [Naser Hussain](https://github.com/nasoooor29) <sub>&#64;nasoooor29</sub> | **34** | #30 |
-| 10 | [Zaheer Baloch](https://github.com/zbaloch) <sub>&#64;zbaloch</sub> | **33** | #24 |
+| 9 | [Nayef](https://github.com/coronas2k) <sub>&#64;coronas2k</sub> | **36** | #23 |
+| 10 | [Naser Hussain](https://github.com/nasoooor29) <sub>&#64;nasoooor29</sub> | **34** | #30 |
 
 </details>
 

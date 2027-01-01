@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Atoryx1s"><img src="https://avatars.githubusercontent.com/u/208981253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atoryx1s"><b>Nazar Adamenko</b></a><br><sub>&#64;Atoryx1s</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">7</td>
 <td><sub>Košice, Slovakia</sub></td>
 </tr>
@@ -1215,8 +1215,8 @@
 | 565 | [Anton](https://github.com/ikvict07) <sub>&#64;ikvict07</sub> | **17** | 22 | <sub>Slovakia</sub> |
 | 566 | [Sam](https://github.com/yungsamd17) <sub>&#64;yungsamd17</sub> | **17** | 22 | <sub>Slovakia</sub> |
 | 567 | [Ruslan Khamitov](https://github.com/blsd-ruslan) <sub>&#64;blsd-ruslan</sub> | **17** | 19 | <sub>Bratislava, Slovakia</sub> |
-| 568 | [Himdeve](https://github.com/himdeve) <sub>&#64;himdeve</sub> | **17** | 18 | <sub>Slovakia</sub> |
-| 569 | [Štefan Bačkor](https://github.com/stefanbackor) <sub>&#64;stefanbackor</sub> | **17** | 18 | <sub>Slovakia</sub> |
+| 568 | [Štefan Bačkor](https://github.com/stefanbackor) <sub>&#64;stefanbackor</sub> | **17** | 19 | <sub>Slovakia</sub> |
+| 569 | [Himdeve](https://github.com/himdeve) <sub>&#64;himdeve</sub> | **17** | 18 | <sub>Slovakia</sub> |
 | 570 | [Horvath Darius](https://github.com/HorvathDarius) <sub>&#64;HorvathDarius</sub> | **17** | 16 | <sub>Bratislava, Slovakia</sub> |
 | 571 | [Martin Linkov](https://github.com/marfi) <sub>&#64;marfi</sub> | **17** | 15 | <sub>Bratislava, Slovakia</sub> |
 | 572 | [Ladislav Rajcsányi](https://github.com/Raychani1) <sub>&#64;Raychani1</sub> | **17** | 14 | <sub>Slovakia</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 65 of 150 in round 1.
+- **Location discovery:** term 68 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

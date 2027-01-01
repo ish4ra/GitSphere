@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/osamaalek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osamaalek/Kiosk-Launcher"><b>osamaalek/Kiosk-Launcher</b></a><br><sub>Kiosk Launcher for android devices</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">45</td>
-<td>Kotlin</td>
+<td><img src="https://github.com/syrianzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syrianzone/syrianzone"><b>syrianzone/syrianzone</b></a><br><sub>جهد تعاوني مفتوح المصدر يهدف إلى توفير أدوات وموارد متنوعة تتعلق بالشأن السوري. يهدف المشروع إلى أن يكون مساحة للمشاريع…</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">32</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/syrianzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syrianzone/syrianzone"><b>syrianzone/syrianzone</b></a><br><sub>جهد تعاوني مفتوح المصدر يهدف إلى توفير أدوات وموارد متنوعة تتعلق بالشأن السوري. يهدف المشروع إلى أن يكون مساحة للمشاريع…</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">31</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/osamaalek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osamaalek/Kiosk-Launcher"><b>osamaalek/Kiosk-Launcher</b></a><br><sub>Kiosk Launcher for android devices</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">44</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -735,7 +735,7 @@
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
 | JavaScript | 13 | █████▌ | 1.0k | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
-| TypeScript | 8 | ███▍ | 593 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
+| TypeScript | 8 | ███▍ | 597 | #14 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 399 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
 | Dart | 7 | ███ | 380 | #16 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | Blade | 6 | ██▌ | 207 | #50 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
@@ -746,7 +746,7 @@
 | C# | 2 | ▉ | 55 | #89 <a href="https://github.com/omar-mahfouz/Evolution-of-Deep-Neural-Network-Using-Genetic-ALgorithm-For-Self-Car-Driven">omar-mahfouz/Evolution-of-Deep-Neural-N…</a> |
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Swift | 1 | ▍ | 172 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
-| Kotlin | 1 | ▍ | 106 | #14 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
+| Kotlin | 1 | ▍ | 106 | #15 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
 | Nim | 1 | ▍ | 35 | #57 <a href="https://github.com/glaucuslinux/rad">glaucuslinux/rad</a> |
 | Tcl | 1 | ▍ | 33 | #76 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
 | Go | 1 | ▍ | 32 | #85 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |

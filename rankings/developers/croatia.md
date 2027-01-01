@@ -974,17 +974,17 @@
 | 332 | [Vedran Grgo Vatavuk](https://github.com/Vatavuk) <sub>&#64;Vatavuk</sub> | **32** | 29 | <sub>Zagreb</sub> |
 | 333 | [Filip Karlo Došilović](https://github.com/fkdosilovic) <sub>&#64;fkdosilovic</sub> | **32** | 23 | <sub>Zagreb</sub> |
 | 334 | [Luka Saric](https://github.com/lukasaric) <sub>&#64;lukasaric</sub> | **32** | 19 | <sub>Split, Croatia</sub> |
-| 335 | [Ivo Limić](https://github.com/ilimic1) <sub>&#64;ilimic1</sub> | **32** | 17 | <sub>Kaštela, Split, Croatia</sub> |
-| 336 | [Ivo Leko](https://github.com/ivoleko) <sub>&#64;ivoleko</sub> | **32** | 14 | <sub>Split, Croatia</sub> |
-| 337 | [Elenore23](https://github.com/Elenore23) <sub>&#64;Elenore23</sub> | **31** | 272 | <sub>Croatia</sub> |
-| 338 | [Anamarija Papić](https://github.com/anamarijapapic) <sub>&#64;anamarijapapic</sub> | **31** | 63 | <sub>Split, Croatia</sub> |
-| 339 | [Šimun Strukan](https://github.com/Struki84) <sub>&#64;Struki84</sub> | **31** | 50 | <sub>Zagreb</sub> |
-| 340 | [DoDo](https://github.com/DoDoENT) <sub>&#64;DoDoENT</sub> | **31** | 39 | <sub>Zagreb</sub> |
-| 341 | [Factory.dev](https://github.com/factoryhr) <sub>&#64;factoryhr</sub> | **31** | 38 | <sub>Osijek, Croatia</sub> |
-| 342 | [Ante Primorac](https://github.com/anteprimorac) <sub>&#64;anteprimorac</sub> | **31** | 35 | <sub>Croatia</sub> |
-| 343 | [Boris](https://github.com/borisbabic) <sub>&#64;borisbabic</sub> | **31** | 32 | <sub>Zagreb, Croatia</sub> |
-| 344 | [anTONIos](https://github.com/antonioseric) <sub>&#64;antonioseric</sub> | **31** | 21 | <sub>Split, Croatia</sub> |
-| 345 | [Boris Martinovic](https://github.com/martinovicdev) <sub>&#64;martinovicdev</sub> | **31** | 18 | <sub>Zagreb</sub> |
+| 335 | [Ivo Leko](https://github.com/ivoleko) <sub>&#64;ivoleko</sub> | **32** | 14 | <sub>Split, Croatia</sub> |
+| 336 | [Elenore23](https://github.com/Elenore23) <sub>&#64;Elenore23</sub> | **31** | 272 | <sub>Croatia</sub> |
+| 337 | [Anamarija Papić](https://github.com/anamarijapapic) <sub>&#64;anamarijapapic</sub> | **31** | 63 | <sub>Split, Croatia</sub> |
+| 338 | [Šimun Strukan](https://github.com/Struki84) <sub>&#64;Struki84</sub> | **31** | 50 | <sub>Zagreb</sub> |
+| 339 | [DoDo](https://github.com/DoDoENT) <sub>&#64;DoDoENT</sub> | **31** | 39 | <sub>Zagreb</sub> |
+| 340 | [Factory.dev](https://github.com/factoryhr) <sub>&#64;factoryhr</sub> | **31** | 38 | <sub>Osijek, Croatia</sub> |
+| 341 | [Ante Primorac](https://github.com/anteprimorac) <sub>&#64;anteprimorac</sub> | **31** | 35 | <sub>Croatia</sub> |
+| 342 | [Boris](https://github.com/borisbabic) <sub>&#64;borisbabic</sub> | **31** | 32 | <sub>Zagreb, Croatia</sub> |
+| 343 | [anTONIos](https://github.com/antonioseric) <sub>&#64;antonioseric</sub> | **31** | 21 | <sub>Split, Croatia</sub> |
+| 344 | [Boris Martinovic](https://github.com/martinovicdev) <sub>&#64;martinovicdev</sub> | **31** | 18 | <sub>Zagreb</sub> |
+| 345 | [Ivo Limić](https://github.com/ilimic1) <sub>&#64;ilimic1</sub> | **31** | 17 | <sub>Kaštela, Split, Croatia</sub> |
 | 346 | [Luka Mesaric](https://github.com/LMesaric) <sub>&#64;LMesaric</sub> | **31** | 16 | <sub>Zagreb, Croatia</sub> |
 | 347 | [Maja Kuzman](https://github.com/MaKuzman) <sub>&#64;MaKuzman</sub> | **31** | 10 | <sub>Zagreb</sub> |
 | 348 | [Sandro Scansi](https://github.com/scansisandro) <sub>&#64;scansisandro</sub> | **31** | 6 | <sub>Zagreb</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 37 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdiin"><b>Botshelo Brandon Tidimalo</b></a><br><sub>&#64;mrdiin</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">32</td>
+<td><sub>Gaborone</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/Laomoalosi"><img src="https://avatars.githubusercontent.com/u/36770604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laomoalosi"><b>Laone Moalosi</b></a><br><sub>&#64;Laomoalosi</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">27</td>
 <td><sub>Gaborone, Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdiin"><b>Botshelo Brandon Tidimalo</b></a><br><sub>&#64;mrdiin</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">32</td>
-<td><sub>Gaborone</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>

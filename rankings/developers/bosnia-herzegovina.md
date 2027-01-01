@@ -565,7 +565,7 @@
 <td align="right">78</td>
 <td><a href="https://github.com/alicmerjem"><img src="https://avatars.githubusercontent.com/u/183868105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicmerjem"><b>Merjem Alić</b></a><br><sub>&#64;alicmerjem</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>

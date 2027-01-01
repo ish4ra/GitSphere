@@ -252,10 +252,10 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/WyvernPirate"><img src="https://avatars.githubusercontent.com/u/164012202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WyvernPirate"><b>Phemelo Moloi</b></a><br><sub>&#64;WyvernPirate · 35 followers</sub></td>
-<td align="right"><b>360</b></td>
-<td align="right">336</td>
+<td align="right"><b>354</b></td>
+<td align="right">332</td>
 <td align="right">17</td>
-<td align="right">5</td>
+<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -656,7 +656,7 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdiin"><b>Botshelo Brandon Tidimalo</b></a><br><sub>&#64;mrdiin · 24 followers</sub></td>
+<td><a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdiin"><b>Botshelo Brandon Tidimalo</b></a><br><sub>&#64;mrdiin · 25 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">82</td>
 <td align="right">10</td>
@@ -1486,9 +1486,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Shaun Lefika](https://github.com/shaundotdev) <sub>&#64;shaundotdev</sub> | **27** | #30 |
 | 🥈 | [Kagiso Lesley Setilo](https://github.com/lesley-cyborg) <sub>&#64;lesley-cyborg</sub> | **6** | #18 |
-| 🥉 | [Phemelo Moloi](https://github.com/WyvernPirate) <sub>&#64;WyvernPirate</sub> | **5** | #26 |
-| 4 | [Olebogeng Mbedzi](https://github.com/darula-hpp) <sub>&#64;darula-hpp</sub> | **4** | #7 |
-| 5 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **3** | #21 |
+| 🥉 | [Olebogeng Mbedzi](https://github.com/darula-hpp) <sub>&#64;darula-hpp</sub> | **4** | #7 |
+| 4 | [Pako Serumola](https://github.com/Serumola) <sub>&#64;Serumola</sub> | **3** | #21 |
+| 5 | [Phemelo Moloi](https://github.com/WyvernPirate) <sub>&#64;WyvernPirate</sub> | **3** | #26 |
 | 6 | [Unity Ndimande](https://github.com/UnityNdimande) <sub>&#64;UnityNdimande</sub> | **3** | #186 |
 | 7 | [ISOTOPE &#124; THEMBA](https://github.com/Goitseone-Themba) <sub>&#64;Goitseone-Themba</sub> | **2** | #46 |
 | 8 | [Alakanani Itireleng](https://github.com/alakanani) <sub>&#64;alakanani</sub> | **2** | #52 |

@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/lemire"><img src="https://avatars.githubusercontent.com/u/391987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lemire"><b>Daniel Lemire</b></a><br><sub>&#64;lemire</sub></td>
-<td align="right"><b>8,528</b></td>
+<td align="right"><b>8,529</b></td>
 <td align="right">421</td>
 <td><sub>Montreal, Quebec, Canada</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/reinink"><img src="https://avatars.githubusercontent.com/u/882133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinink"><b>Jonathan Reinink</b></a><br><sub>&#64;reinink</sub></td>
-<td align="right"><b>3,374</b></td>
+<td align="right"><b>3,375</b></td>
 <td align="right">27</td>
 <td><sub>Beamsville, Ontario</sub></td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/rkhal101"><img src="https://avatars.githubusercontent.com/u/19655290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rkhal101"><b>Rana Khalil</b></a><br><sub>&#64;rkhal101</sub></td>
-<td align="right"><b>1,625</b></td>
+<td align="right"><b>1,626</b></td>
 <td align="right">16</td>
 <td><sub>Ottawa, ON.</sub></td>
 </tr>
@@ -759,7 +759,7 @@
 | 125 | [Taylor Hornby](https://github.com/defuse) <sub>&#64;defuse</sub> | **1,382** | 109 | <sub>Calgary, Canada</sub> |
 | 126 | [Courtney Claessens](https://github.com/courtneycl) <sub>&#64;courtneycl</sub> | **1,376** | 42 | <sub>Peterborough, Ontario</sub> |
 | 127 | [Jessica Temporal](https://github.com/jtemporal) <sub>&#64;jtemporal</sub> | **1,375** | 151 | <sub>Canada</sub> |
-| 128 | [Alec Jacobson](https://github.com/alecjacobson) <sub>&#64;alecjacobson</sub> | **1,360** | 262 | <sub>Toronto</sub> |
+| 128 | [Alec Jacobson](https://github.com/alecjacobson) <sub>&#64;alecjacobson</sub> | **1,361** | 262 | <sub>Toronto</sub> |
 | 129 | [Rahul Kadyan](https://github.com/znck) <sub>&#64;znck</sub> | **1,360** | 150 | <sub>Vancouver, Canada</sub> |
 | 130 | [Ali Hejazizo](https://github.com/hejazizo) <sub>&#64;hejazizo</sub> | **1,352** | 83 | <sub>Toronto, Canada</sub> |
 | 131 | [Fred Hebert](https://github.com/ferd) <sub>&#64;ferd</sub> | **1,337** | 132 | <sub>Saguenay, Qc, Canada</sub> |
@@ -846,7 +846,7 @@
 | 212 | [Thibaut Courouble](https://github.com/Thibaut) <sub>&#64;Thibaut</sub> | **937** | 11 | <sub>Ottawa, Canada</sub> |
 | 213 | [Michael Dawson](https://github.com/mhdawson) <sub>&#64;mhdawson</sub> | **936** | 249 | <sub>ottawa, ontario</sub> |
 | 214 | [Ben Bolker](https://github.com/bbolker) <sub>&#64;bbolker</sub> | **926** | 317 | <sub>Hamilton, Ontario</sub> |
-| 215 | [Xuebin Qin](https://github.com/xuebinqin) <sub>&#64;xuebinqin</sub> | **926** | 53 | <sub>Edmonton, Alberta, Canada</sub> |
+| 215 | [Xuebin Qin](https://github.com/xuebinqin) <sub>&#64;xuebinqin</sub> | **925** | 53 | <sub>Edmonton, Alberta, Canada</sub> |
 | 216 | [Ian Sutherland](https://github.com/iansu) <sub>&#64;iansu</sub> | **921** | 157 | <sub>Calgary, AB</sub> |
 | 217 | [Nisarg Patel](https://github.com/nisargpatel28) <sub>&#64;nisargpatel28</sub> | **920** | 15 | <sub>Toronto, Ontario</sub> |
 | 218 | [Iceburg CRM](https://github.com/iceburgcrm) <sub>&#64;iceburgcrm</sub> | **915** | 5 | <sub>Toronto, Canada</sub> |

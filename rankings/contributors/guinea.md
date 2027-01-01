@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/MaximeKPOGHOMOU"><img src="https://avatars.githubusercontent.com/u/169429545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaximeKPOGHOMOU"><b>Maxime KPOGHOMOU</b></a><br><sub>&#64;MaximeKPOGHOMOU · 1 followers</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">104</td>
+<td align="right"><b>107</b></td>
+<td align="right">101</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

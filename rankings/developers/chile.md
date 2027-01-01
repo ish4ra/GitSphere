@@ -852,7 +852,7 @@
 | 218 | [Leonardo Gatica](https://github.com/lgaticaq) <sub>&#64;lgaticaq</sub> | **86** | 96 | <sub>Chiguayante, Chile</sub> |
 | 219 | [Tobias Wenzel](https://github.com/MakerTobey) <sub>&#64;MakerTobey</sub> | **86** | 37 | <sub>Santiago, Chile</sub> |
 | 220 | [Ignacio Andrés Molina](https://github.com/Strocs) <sub>&#64;Strocs</sub> | **86** | 37 | <sub>Chile</sub> |
-| 221 | [madKoding](https://github.com/madkoding) <sub>&#64;madkoding</sub> | **85** | 47 | <sub>Chile</sub> |
+| 221 | [madKoding](https://github.com/madkoding) <sub>&#64;madkoding</sub> | **85** | 49 | <sub>Chile</sub> |
 | 222 | [Rafael Fernández](https://github.com/rafafdz) <sub>&#64;rafafdz</sub> | **85** | 39 | <sub>Santiago, Chile</sub> |
 | 223 | [Cristian Morales](https://github.com/cris-achiardi) <sub>&#64;cris-achiardi</sub> | **85** | 21 | <sub>Chile</sub> |
 | 224 | [Cristian Ruz](https://github.com/cruz) <sub>&#64;cruz</sub> | **85** | 9 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

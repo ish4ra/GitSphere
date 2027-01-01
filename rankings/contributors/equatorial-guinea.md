@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DavidBatton"><img src="https://avatars.githubusercontent.com/u/189167234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidBatton"><b>Francisco Ngua IWANGOU AYINGONO</b></a><br><sub>&#64;DavidBatton · 0 followers</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">138</td>
+<td align="right"><b>146</b></td>
+<td align="right">139</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/barsie"><img src="https://avatars.githubusercontent.com/u/62159229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barsie"><b>Sirineo Barila</b></a><br><sub>&#64;barsie · 0 followers</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">79</td>
+<td align="right"><b>101</b></td>
+<td align="right">63</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">24</td>

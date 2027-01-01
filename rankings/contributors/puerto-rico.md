@@ -1010,18 +1010,18 @@
 | 174 | [Tasha Ruiz](https://github.com/TashaRuiz) <sub>&#64;TashaRuiz</sub> | **128** | 111 | 2 | 0 | 0 |
 | 175 | [Ray Pabonnie](https://github.com/rpabonnie) <sub>&#64;rpabonnie</sub> | **128** | 91 | 29 | 4 | 0 |
 | 176 | [A.M.E](https://github.com/babylon-detective) <sub>&#64;babylon-detective</sub> | **127** | 123 | 0 | 0 | 0 |
-| 177 | [Neowizen](https://github.com/Yamil-Serrano) <sub>&#64;Yamil-Serrano</sub> | **126** | 116 | 0 | 0 | 1 |
-| 178 | [Edwin A. Santiago Rodriguez](https://github.com/EdwinSanti) <sub>&#64;EdwinSanti</sub> | **124** | 16 | 54 | 1 | 0 |
-| 179 | [Luis Cruz](https://github.com/LuisJCruz) <sub>&#64;LuisJCruz</sub> | **123** | 36 | 22 | 28 | 33 |
-| 180 | [Liliz Black](https://github.com/lilizblack) <sub>&#64;lilizblack</sub> | **122** | 116 | 2 | 0 | 0 |
-| 181 | [Alessandro Ubriaco](https://github.com/aubriaco) <sub>&#64;aubriaco</sub> | **121** | 117 | 1 | 0 | 0 |
-| 182 | [Arnold Rodriguez-Hilario](https://github.com/arodzh-sudo) <sub>&#64;arodzh-sudo</sub> | **120** | 99 | 16 | 0 | 0 |
-| 183 | [Carlos Rosario](https://github.com/AdditiveCraftsman) <sub>&#64;AdditiveCraftsman</sub> | **119** | 95 | 5 | 0 | 4 |
-| 184 | [Erik Rivera](https://github.com/ErikfRivera) <sub>&#64;ErikfRivera</sub> | **119** | 58 | 56 | 0 | 0 |
-| 185 | [Ricardo Olazabal](https://github.com/rolazabal) <sub>&#64;rolazabal</sub> | **117** | 115 | 0 | 0 | 0 |
-| 186 | [Rhett Creighton](https://github.com/RhettCreighton) <sub>&#64;RhettCreighton</sub> | **117** | 36 | 76 | 4 | 1 |
-| 187 | [Michael G. Rivera Arroyo](https://github.com/mgriveraarroyo) <sub>&#64;mgriveraarroyo</sub> | **114** | 107 | 0 | 0 | 0 |
-| 188 | [José Daniel](https://github.com/josedancruzm) <sub>&#64;josedancruzm</sub> | **113** | 109 | 0 | 0 | 0 |
+| 177 | [Edwin A. Santiago Rodriguez](https://github.com/EdwinSanti) <sub>&#64;EdwinSanti</sub> | **124** | 16 | 54 | 1 | 0 |
+| 178 | [Luis Cruz](https://github.com/LuisJCruz) <sub>&#64;LuisJCruz</sub> | **123** | 36 | 22 | 28 | 33 |
+| 179 | [Liliz Black](https://github.com/lilizblack) <sub>&#64;lilizblack</sub> | **122** | 116 | 2 | 0 | 0 |
+| 180 | [Alessandro Ubriaco](https://github.com/aubriaco) <sub>&#64;aubriaco</sub> | **121** | 117 | 1 | 0 | 0 |
+| 181 | [Arnold Rodriguez-Hilario](https://github.com/arodzh-sudo) <sub>&#64;arodzh-sudo</sub> | **120** | 99 | 16 | 0 | 0 |
+| 182 | [Carlos Rosario](https://github.com/AdditiveCraftsman) <sub>&#64;AdditiveCraftsman</sub> | **119** | 95 | 5 | 0 | 4 |
+| 183 | [Erik Rivera](https://github.com/ErikfRivera) <sub>&#64;ErikfRivera</sub> | **119** | 58 | 56 | 0 | 0 |
+| 184 | [Ricardo Olazabal](https://github.com/rolazabal) <sub>&#64;rolazabal</sub> | **117** | 115 | 0 | 0 | 0 |
+| 185 | [Rhett Creighton](https://github.com/RhettCreighton) <sub>&#64;RhettCreighton</sub> | **117** | 36 | 76 | 4 | 1 |
+| 186 | [Michael G. Rivera Arroyo](https://github.com/mgriveraarroyo) <sub>&#64;mgriveraarroyo</sub> | **114** | 107 | 0 | 0 | 0 |
+| 187 | [José Daniel](https://github.com/josedancruzm) <sub>&#64;josedancruzm</sub> | **113** | 109 | 0 | 0 | 0 |
+| 188 | [Neowizen](https://github.com/Yamil-Serrano) <sub>&#64;Yamil-Serrano</sub> | **113** | 104 | 0 | 0 | 1 |
 | 189 | [Javier Elías Crespo](https://github.com/javierxelias-svg) <sub>&#64;javierxelias-svg</sub> | **113** | 96 | 7 | 2 | 0 |
 | 190 | [Fabiola Z. Torres Maldonado](https://github.com/FabiolaZTorres) <sub>&#64;FabiolaZTorres</sub> | **113** | 27 | 31 | 27 | 28 |
 | 191 | [Xavier](https://github.com/XV1R) <sub>&#64;XV1R</sub> | **111** | 104 | 5 | 1 | 0 |
@@ -1709,7 +1709,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,453 of 1,498 discovered developers (45 awaiting measurement).
+- **Measured:** 1,454 of 1,498 discovered developers (44 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

@@ -807,8 +807,8 @@
 | 173 | [Tommy](https://github.com/tommyod) <sub>&#64;tommyod</sub> | **221** | 26 | <sub>Oslo, Norway</sub> |
 | 174 | [Ólafur Waage](https://github.com/olafurw) <sub>&#64;olafurw</sub> | **220** | 19 | <sub>Oslo, Norway</sub> |
 | 175 | [August Lilleaas](https://github.com/augustl) <sub>&#64;augustl</sub> | **219** | 53 | <sub>Oslo, Norway</sub> |
-| 176 | [Mikael Svenson](https://github.com/wobba) <sub>&#64;wobba</sub> | **218** | 46 | <sub>Norway</sub> |
-| 177 | [Sverre Johansen](https://github.com/sverrejoh) <sub>&#64;sverrejoh</sub> | **217** | 96 | <sub>Oslo, Norway</sub> |
+| 176 | [Sverre Johansen](https://github.com/sverrejoh) <sub>&#64;sverrejoh</sub> | **218** | 96 | <sub>Oslo, Norway</sub> |
+| 177 | [Mikael Svenson](https://github.com/wobba) <sub>&#64;wobba</sub> | **218** | 48 | <sub>Norway</sub> |
 | 178 | [Kristofer Giltvedt Selbekk](https://github.com/selbekk) <sub>&#64;selbekk</sub> | **214** | 168 | <sub>Oslo, Norway</sub> |
 | 179 | [Issaaf Kattan](https://github.com/issaafalkattan) <sub>&#64;issaafalkattan</sub> | **214** | 15 | <sub>Oslo, Norway</sub> |
 | 180 | [Ulf Lilleengen](https://github.com/lulf) <sub>&#64;lulf</sub> | **213** | 198 | <sub>Norway</sub> |
@@ -831,7 +831,7 @@
 | 197 | [Erlend Oftedal](https://github.com/eoftedal) <sub>&#64;eoftedal</sub> | **203** | 109 | <sub>Oslo, Norway</sub> |
 | 198 | [Lars T Hansen](https://github.com/lars-t-hansen) <sub>&#64;lars-t-hansen</sub> | **202** | 38 | <sub>Oslo, Norway</sub> |
 | 199 | [Malware](https://github.com/malware-dev) <sub>&#64;malware-dev</sub> | **202** | 16 | <sub>Norway</sub> |
-| 200 | [Mannuel Ferreira](https://github.com/mannuelf) <sub>&#64;mannuelf</sub> | **200** | 282 | <sub>Oslo</sub> |
+| 200 | [Mannuel Ferreira](https://github.com/mannuelf) <sub>&#64;mannuelf</sub> | **201** | 282 | <sub>Oslo</sub> |
 | 201 | [Pavel Korolev](https://github.com/borodust) <sub>&#64;borodust</sub> | **200** | 212 | <sub>Norge</sub> |
 | 202 | [Chris Magnussen](https://github.com/ChrisRM) <sub>&#64;ChrisRM</sub> | **200** | 2 | <sub>Norway</sub> |
 | 203 | [Kasra Khosravi](https://github.com/kasrakhosravi) <sub>&#64;kasrakhosravi</sub> | **198** | 94 | <sub>Oslo</sub> |
@@ -1187,7 +1187,7 @@
 | 537 | [Adrian Dvergsdal](https://github.com/atmoz) <sub>&#64;atmoz</sub> | **78** | 41 | <sub>Bergen, Norway</sub> |
 | 538 | [Camilo G. Angarita](https://github.com/jcamiloangarita) <sub>&#64;jcamiloangarita</sub> | **78** | 13 | <sub>Norway</sub> |
 | 539 | [Andreas Åkre Solberg](https://github.com/andreassolberg) <sub>&#64;andreassolberg</sub> | **77** | 97 | <sub>Trondheim, Norway</sub> |
-| 540 | [Joachim Haagen Skeie](https://github.com/joachimhs) <sub>&#64;joachimhs</sub> | **77** | 82 | <sub>Oslo, Norway</sub> |
+| 540 | [Joachim Haagen Skeie](https://github.com/joachimhs) <sub>&#64;joachimhs</sub> | **77** | 83 | <sub>Oslo, Norway</sub> |
 | 541 | [Magnus Allison](https://github.com/HolyBarrel) <sub>&#64;HolyBarrel</sub> | **77** | 32 | <sub>Trondheim, Norway</sub> |
 | 542 | [Lars-Erik Roald](https://github.com/lroal) <sub>&#64;lroal</sub> | **77** | 26 | <sub>Trondheim, Norway</sub> |
 | 543 | [Michael Karén](https://github.com/melcor76) <sub>&#64;melcor76</sub> | **77** | 17 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

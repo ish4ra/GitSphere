@@ -1127,7 +1127,7 @@
 | 485 | [Jabier Espinal](https://github.com/darkwarz) <sub>&#64;darkwarz</sub> | **17** | 68 | <sub>Providence Rhode Island</sub> |
 | 486 | [Jack S](https://github.com/jacks-old-git) <sub>&#64;jacks-old-git</sub> | **17** | 29 | <sub>All over Turtle Island</sub> |
 | 487 | [Guðrún Ísabella Kjartansdóttir](https://github.com/gudrunisabella777) <sub>&#64;gudrunisabella777</sub> | **17** | 23 | <sub>Iceland</sub> |
-| 488 | [Sigurður Árni Svanbergsson](https://github.com/siggiarni) <sub>&#64;siggiarni</sub> | **17** | 17 | <sub>Iceland</sub> |
+| 488 | [Sigurður Árni Svanbergsson](https://github.com/siggiarni) <sub>&#64;siggiarni</sub> | **17** | 18 | <sub>Iceland</sub> |
 | 489 | [Viðar Svansson](https://github.com/pjesi) <sub>&#64;pjesi</sub> | **17** | 15 | <sub>Iceland</sub> |
 | 490 | [Jón Trausti](https://github.com/raRaRa) <sub>&#64;raRaRa</sub> | **17** | 15 | <sub>Iceland</sub> |
 | 491 | [Zig](https://github.com/rwxzig) <sub>&#64;rwxzig</sub> | **17** | 13 | <sub>Reykjavík, Iceland</sub> |

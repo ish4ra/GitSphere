@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/vsix8625"><img src="https://avatars.githubusercontent.com/u/193472312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsix8625"><b>vsix8625</b></a><br><sub>&#64;vsix8625</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">9</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -795,13 +795,13 @@
 | 161 | [Maria](https://github.com/marsty5) <sub>&#64;marsty5</sub> | **52** | 21 | <sub>Cyprus, London, Barcelona</sub> |
 | 162 | [Oleg Makarenko](https://github.com/JacKeTUs) <sub>&#64;JacKeTUs</sub> | **51** | 48 | <sub>Paphos</sub> |
 | 163 | [Mr. Code (&#64;mymakarim)](https://github.com/mymakarim) <sub>&#64;mymakarim</sub> | **51** | 37 | <sub>Nicosia, Cyprus</sub> |
-| 164 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **51** | 33 | <sub>Cyprus</sub> |
-| 165 | [Barış Parlan](https://github.com/bparlan) <sub>&#64;bparlan</sub> | **51** | 29 | <sub>Cyprus</sub> |
-| 166 | [Sergei Peshalov](https://github.com/desfpc) <sub>&#64;desfpc</sub> | **51** | 20 | <sub>Cyprus, Limassol</sub> |
-| 167 | [Baris ALTINSOY](https://github.com/barisaltinsoy) <sub>&#64;barisaltinsoy</sub> | **51** | 13 | <sub>Cyprus</sub> |
-| 168 | [Evgeny Avsievich](https://github.com/eavsievich) <sub>&#64;eavsievich</sub> | **51** | 7 | <sub>Limassol, Cyprus</sub> |
-| 169 | [Vasilis Nicolaou](https://github.com/vaslabs) <sub>&#64;vaslabs</sub> | **50** | 141 | <sub>Cyprus</sub> |
-| 170 | [Ramazan Bakır](https://github.com/RamazanBakir) <sub>&#64;RamazanBakir</sub> | **50** | 35 | <sub>Cyprus, Nicosia</sub> |
+| 164 | [Ramazan Bakır](https://github.com/RamazanBakir) <sub>&#64;RamazanBakir</sub> | **51** | 35 | <sub>Cyprus, Nicosia</sub> |
+| 165 | [Sergey Yakovlev](https://github.com/selfuryon) <sub>&#64;selfuryon</sub> | **51** | 33 | <sub>Cyprus</sub> |
+| 166 | [Barış Parlan](https://github.com/bparlan) <sub>&#64;bparlan</sub> | **51** | 29 | <sub>Cyprus</sub> |
+| 167 | [Sergei Peshalov](https://github.com/desfpc) <sub>&#64;desfpc</sub> | **51** | 20 | <sub>Cyprus, Limassol</sub> |
+| 168 | [Baris ALTINSOY](https://github.com/barisaltinsoy) <sub>&#64;barisaltinsoy</sub> | **51** | 13 | <sub>Cyprus</sub> |
+| 169 | [Evgeny Avsievich](https://github.com/eavsievich) <sub>&#64;eavsievich</sub> | **51** | 7 | <sub>Limassol, Cyprus</sub> |
+| 170 | [Vasilis Nicolaou](https://github.com/vaslabs) <sub>&#64;vaslabs</sub> | **50** | 141 | <sub>Cyprus</sub> |
 | 171 | [Rustam Saryev](https://github.com/rsaryev) <sub>&#64;rsaryev</sub> | **50** | 25 | <sub>Cyprus</sub> |
 | 172 | [Veronika Iaitskikh](https://github.com/VeronikaTkach) <sub>&#64;VeronikaTkach</sub> | **50** | 25 | <sub>Cyprus</sub> |
 | 173 | [Michael Mavris](https://github.com/mavris) <sub>&#64;mavris</sub> | **50** | 18 | <sub>Cyprus</sub> |

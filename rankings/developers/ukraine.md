@@ -834,14 +834,14 @@
 | 200 | [Alex Efros](https://github.com/powerman) <sub>&#64;powerman</sub> | **211** | 195 | <sub>Ukraine, Kharkov</sub> |
 | 201 | [VBrazhnik](https://github.com/VBrazhnik) <sub>&#64;VBrazhnik</sub> | **211** | 27 | <sub>Ukraine, Kyiv City</sub> |
 | 202 | [Artem Henvald](https://github.com/fre5h) <sub>&#64;fre5h</sub> | **209** | 13 | <sub>Ukraine, Khmelnytskyi</sub> |
-| 203 | [Yuriy Tkach](https://github.com/yuriytkach) <sub>&#64;yuriytkach</sub> | **206** | 54 | <sub>Kyiv, Ukraine</sub> |
-| 204 | [Andrii Oriekhov](https://github.com/andriyor) <sub>&#64;andriyor</sub> | **205** | 246 | <sub>Ukraine, Cherkasy</sub> |
+| 203 | [Andrii Oriekhov](https://github.com/andriyor) <sub>&#64;andriyor</sub> | **206** | 246 | <sub>Ukraine, Cherkasy</sub> |
+| 204 | [Yuriy Tkach](https://github.com/yuriytkach) <sub>&#64;yuriytkach</sub> | **206** | 54 | <sub>Kyiv, Ukraine</sub> |
 | 205 | [Vitalii Mudriy](https://github.com/tapinambur0508) <sub>&#64;tapinambur0508</sub> | **205** | 58 | <sub>Kyiv, Ukraine</sub> |
 | 206 | [Sergeant](https://github.com/Sergeant4) <sub>&#64;Sergeant4</sub> | **203** | 194 | <sub>Ukraine</sub> |
 | 207 | [Denys Otrishko](https://github.com/lundibundi) <sub>&#64;lundibundi</sub> | **203** | 48 | <sub>Kyiv, Ukraine</sub> |
 | 208 | [Vitaliy Stoliarov](https://github.com/Ni55aN) <sub>&#64;Ni55aN</sub> | **202** | 36 | <sub>Kharkiv, Ukraine</sub> |
-| 209 | [Alex Dragokas](https://github.com/dragokas) <sub>&#64;dragokas</sub> | **200** | 71 | <sub>Ukraine</sub> |
-| 210 | [Vladyslav Skopenko](https://github.com/VladSkopenko) <sub>&#64;VladSkopenko</sub> | **199** | 85 | <sub>Odesa, Ukraine</sub> |
+| 209 | [Vladyslav Skopenko](https://github.com/VladSkopenko) <sub>&#64;VladSkopenko</sub> | **200** | 85 | <sub>Odesa, Ukraine</sub> |
+| 210 | [Alex Dragokas](https://github.com/dragokas) <sub>&#64;dragokas</sub> | **200** | 71 | <sub>Ukraine</sub> |
 | 211 | [Dmytro Dumanskiy](https://github.com/doom369) <sub>&#64;doom369</sub> | **198** | 7 | <sub>Kyiv, Ukraine</sub> |
 | 212 | [Ruslan Shevchenko](https://github.com/rssh) <sub>&#64;rssh</sub> | **197** | 131 | <sub>Kiev, Ukraine</sub> |
 | 213 | [Yevhenii Chykalov](https://github.com/bloodybaker) <sub>&#64;bloodybaker</sub> | **197** | 47 | <sub>Ukraine</sub> |
@@ -1252,17 +1252,17 @@
 | 602 | [Alexander Gaevsky](https://github.com/sasha0) <sub>&#64;sasha0</sub> | **79** | 24 | <sub>Ukraine</sub> |
 | 603 | [Kyrylo Mikos](https://github.com/mik9) <sub>&#64;mik9</sub> | **78** | 77 | <sub>Ukraine</sub> |
 | 604 | [Volodymyr Zhdanov](https://github.com/wight554) <sub>&#64;wight554</sub> | **78** | 73 | <sub>Kyiv, Ukraine</sub> |
-| 605 | [Zeith](https://github.com/Zeitheron) <sub>&#64;Zeitheron</sub> | **78** | 36 | <sub>Cherkasy, Ukraine</sub> |
-| 606 | [Oleksa Novyk](https://github.com/navix) <sub>&#64;navix</sub> | **78** | 22 | <sub>Ukraine</sub> |
-| 607 | [Włodzimierz Rożkow](https://github.com/rozhok) <sub>&#64;rozhok</sub> | **78** | 19 | <sub>Kyiv, Ukraine</sub> |
-| 608 | [Vadim Kuznetsov](https://github.com/vadim-job-hg) <sub>&#64;vadim-job-hg</sub> | **78** | 19 | <sub>Kharkiv</sub> |
-| 609 | [Dmytro Lukianenko](https://github.com/Dmi3yy) <sub>&#64;Dmi3yy</sub> | **78** | 0 | <sub>Kiev</sub> |
-| 610 | [Denys Holius](https://github.com/denisgolius) <sub>&#64;denisgolius</sub> | **77** | 383 | <sub>Ukraine, Sumy</sub> |
-| 611 | [Serhii A](https://github.com/serhii73) <sub>&#64;serhii73</sub> | **77** | 179 | <sub>Ukraine</sub> |
-| 612 | [Єgor Gumeniuk](https://github.com/boo1ean) <sub>&#64;boo1ean</sub> | **77** | 144 | <sub>Ukraine</sub> |
-| 613 | [Victor Dzeba](https://github.com/friz25) <sub>&#64;friz25</sub> | **77** | 61 | <sub>Ukraine, Odessa</sub> |
-| 614 | [Alex](https://github.com/Troush) <sub>&#64;Troush</sub> | **77** | 54 | <sub>Kiev, Ukraine</sub> |
-| 615 | [Alex Kovalov](https://github.com/xairaven) <sub>&#64;xairaven</sub> | **77** | 54 | <sub>Ukraine, Kyiv</sub> |
+| 605 | [Alex Kovalov](https://github.com/xairaven) <sub>&#64;xairaven</sub> | **78** | 54 | <sub>Ukraine, Kyiv</sub> |
+| 606 | [Zeith](https://github.com/Zeitheron) <sub>&#64;Zeitheron</sub> | **78** | 36 | <sub>Cherkasy, Ukraine</sub> |
+| 607 | [Oleksa Novyk](https://github.com/navix) <sub>&#64;navix</sub> | **78** | 22 | <sub>Ukraine</sub> |
+| 608 | [Włodzimierz Rożkow](https://github.com/rozhok) <sub>&#64;rozhok</sub> | **78** | 19 | <sub>Kyiv, Ukraine</sub> |
+| 609 | [Vadim Kuznetsov](https://github.com/vadim-job-hg) <sub>&#64;vadim-job-hg</sub> | **78** | 19 | <sub>Kharkiv</sub> |
+| 610 | [Dmytro Lukianenko](https://github.com/Dmi3yy) <sub>&#64;Dmi3yy</sub> | **78** | 0 | <sub>Kiev</sub> |
+| 611 | [Denys Holius](https://github.com/denisgolius) <sub>&#64;denisgolius</sub> | **77** | 383 | <sub>Ukraine, Sumy</sub> |
+| 612 | [Serhii A](https://github.com/serhii73) <sub>&#64;serhii73</sub> | **77** | 179 | <sub>Ukraine</sub> |
+| 613 | [Єgor Gumeniuk](https://github.com/boo1ean) <sub>&#64;boo1ean</sub> | **77** | 144 | <sub>Ukraine</sub> |
+| 614 | [Victor Dzeba](https://github.com/friz25) <sub>&#64;friz25</sub> | **77** | 61 | <sub>Ukraine, Odessa</sub> |
+| 615 | [Alex](https://github.com/Troush) <sub>&#64;Troush</sub> | **77** | 54 | <sub>Kiev, Ukraine</sub> |
 | 616 | [Volodymyr Shaitan](https://github.com/VladimirShaitan) <sub>&#64;VladimirShaitan</sub> | **77** | 44 | <sub>Odess, Ukraine</sub> |
 | 617 | [Alexander Kremenchuk](https://github.com/saawhitelife) <sub>&#64;saawhitelife</sub> | **77** | 28 | <sub>Ukraine</sub> |
 | 618 | [Croff](https://github.com/croffasia) <sub>&#64;croffasia</sub> | **77** | 25 | <sub>Ukraine, Kyiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

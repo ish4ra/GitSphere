@@ -800,13 +800,13 @@
 | 166 | [Prince Solomon 💻](https://github.com/Princexz) <sub>&#64;Princexz</sub> | **221** | 80 | <sub>Lagos, Nigeria</sub> |
 | 167 | [Adedoyin Emmanuel Adeniyi](https://github.com/Adedoyin-Emmanuel) <sub>&#64;Adedoyin-Emmanuel</sub> | **219** | 184 | <sub>Lagos state Nigeria</sub> |
 | 168 | [David Disu](https://github.com/ioedeveloper) <sub>&#64;ioedeveloper</sub> | **219** | 112 | <sub>Nigeria</sub> |
-| 169 | [Weyinmi Madamedon](https://github.com/weyinmi-dev) <sub>&#64;weyinmi-dev</sub> | **218** | 32 | <sub>Lekki, Lagos</sub> |
+| 169 | [Weyinmi Madamedon](https://github.com/weyinmi-dev) <sub>&#64;weyinmi-dev</sub> | **217** | 33 | <sub>Lekki, Lagos</sub> |
 | 170 | [Victor Williams](https://github.com/victorcodess) <sub>&#64;victorcodess</sub> | **216** | 75 | <sub>Lagos, Nigeria</sub> |
 | 171 | [Junior Ohanyere](https://github.com/juniorohanyere) <sub>&#64;juniorohanyere</sub> | **216** | 50 | <sub>3, Ifelodun street, Estate Onip…</sub> |
 | 172 | [dapoadedire](https://github.com/dapoadedire) <sub>&#64;dapoadedire</sub> | **215** | 80 | <sub>Nigeria</sub> |
 | 173 | [WILLIAMS EZE](https://github.com/mysticwillz) <sub>&#64;mysticwillz</sub> | **214** | 39 | <sub>Lagos, Nigeria</sub> |
-| 174 | [ArkhAngelLifeJiggy](https://github.com/LifeJiggy) <sub>&#64;LifeJiggy</sub> | **212** | 849 | <sub>Nigeria</sub> |
-| 175 | [Oluwatoyurc](https://github.com/olucode) <sub>&#64;olucode</sub> | **212** | 12 | <sub>Lagos, Nigeria</sub> |
+| 174 | [Oluwatoyurc](https://github.com/olucode) <sub>&#64;olucode</sub> | **212** | 12 | <sub>Lagos, Nigeria</sub> |
+| 175 | [ArkhAngelLifeJiggy](https://github.com/LifeJiggy) <sub>&#64;LifeJiggy</sub> | **211** | 849 | <sub>Nigeria</sub> |
 | 176 | [Oluwole Adebiyi](https://github.com/kingflamez) <sub>&#64;kingflamez</sub> | **210** | 75 | <sub>Lagos</sub> |
 | 177 | [Ayomide Ayodele-Soyebo](https://github.com/AyomideA-S) <sub>&#64;AyomideA-S</sub> | **210** | 73 | <sub>Lagos, Nigeria.</sub> |
 | 178 | [Ibrahim Adeyemi](https://github.com/IbrahimAdey) <sub>&#64;IbrahimAdey</sub> | **210** | 33 | <sub>Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/DJ-Raven.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DJ-Raven/swing-toast-notifications"><b>DJ-Raven/swing-toast-notifications</b></a><br><sub>Swing toast notifications use for java desktop application</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">19</td>
 <td>Java</td>
 </tr>

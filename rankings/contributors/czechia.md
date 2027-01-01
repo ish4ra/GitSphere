@@ -791,7 +791,7 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/OzzyCzech"><img src="https://avatars.githubusercontent.com/u/105520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OzzyCzech"><b>Roman Ožana</b></a><br><sub>&#64;OzzyCzech · 87 followers</sub></td>
+<td><a href="https://github.com/OzzyCzech"><img src="https://avatars.githubusercontent.com/u/105520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OzzyCzech"><b>Roman Ožana</b></a><br><sub>&#64;OzzyCzech · 88 followers</sub></td>
 <td align="right"><b>2,456</b></td>
 <td align="right">2,280</td>
 <td align="right">95</td>
@@ -1586,13 +1586,13 @@
 | 734 | [Jan Marek](https://github.com/janmarek) <sub>&#64;janmarek</sub> | **197** | 187 | 5 | 0 | 0 |
 | 735 | [Petr Simecek](https://github.com/simecek) <sub>&#64;simecek</sub> | **197** | 158 | 20 | 1 | 1 |
 | 736 | [Petr Zemek](https://github.com/s3rvac) <sub>&#64;s3rvac</sub> | **195** | 191 | 0 | 1 | 1 |
-| 737 | [Jiří Kadlec](https://github.com/jirikadlec2) <sub>&#64;jirikadlec2</sub> | **195** | 187 | 4 | 2 | 1 |
-| 738 | [Alex Demicev](https://github.com/alexander-demicev) <sub>&#64;alexander-demicev</sub> | **194** | 29 | 60 | 85 | 16 |
-| 739 | [devvie](https://github.com/9551-Dev) <sub>&#64;9551-Dev</sub> | **193** | 169 | 3 | 1 | 8 |
-| 740 | [Martin Dybal](https://github.com/martindybal) <sub>&#64;martindybal</sub> | **193** | 138 | 25 | 6 | 19 |
-| 741 | [Tomáš Glozar](https://github.com/lenticularis39) <sub>&#64;lenticularis39</sub> | **192** | 171 | 6 | 3 | 10 |
-| 742 | [Jakub Janata](https://github.com/janatjak) <sub>&#64;janatjak</sub> | **192** | 144 | 29 | 0 | 14 |
-| 743 | [Ondřej Nový](https://github.com/onovy) <sub>&#64;onovy</sub> | **192** | 136 | 45 | 0 | 1 |
+| 737 | [Alex Demicev](https://github.com/alexander-demicev) <sub>&#64;alexander-demicev</sub> | **194** | 29 | 60 | 85 | 16 |
+| 738 | [devvie](https://github.com/9551-Dev) <sub>&#64;9551-Dev</sub> | **193** | 169 | 3 | 1 | 8 |
+| 739 | [Martin Dybal](https://github.com/martindybal) <sub>&#64;martindybal</sub> | **193** | 138 | 25 | 6 | 19 |
+| 740 | [Tomáš Glozar](https://github.com/lenticularis39) <sub>&#64;lenticularis39</sub> | **192** | 171 | 6 | 3 | 10 |
+| 741 | [Jakub Janata](https://github.com/janatjak) <sub>&#64;janatjak</sub> | **192** | 144 | 29 | 0 | 14 |
+| 742 | [Ondřej Nový](https://github.com/onovy) <sub>&#64;onovy</sub> | **192** | 136 | 45 | 0 | 1 |
+| 743 | [Jiří Kadlec](https://github.com/jirikadlec2) <sub>&#64;jirikadlec2</sub> | **191** | 183 | 4 | 2 | 1 |
 | 744 | [Hosu](https://github.com/hosu-kim) <sub>&#64;hosu-kim</sub> | **191** | 179 | 0 | 0 | 0 |
 | 745 | [Martin Schätz](https://github.com/martinschatz-cz) <sub>&#64;martinschatz-cz</sub> | **191** | 150 | 21 | 0 | 8 |
 | 746 | [Richard Veselý](https://github.com/Richard-Vesely) <sub>&#64;Richard-Vesely</sub> | **191** | 103 | 54 | 0 | 16 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,447 of 2,481 discovered developers (1,034 awaiting measurement).
+- **Measured:** 1,447 of 2,479 discovered developers (1,032 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 1 of 178 in round 1.

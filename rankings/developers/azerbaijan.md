@@ -1569,7 +1569,7 @@
 | 911 | [Aykhan](https://github.com/AyxanAxn) <sub>&#64;AyxanAxn</sub> | **17** | 56 | <sub>Azerbaijan</sub> |
 | 912 | [İlkin-Sadıqov](https://github.com/Sadiqovilkin) <sub>&#64;Sadiqovilkin</sub> | **17** | 54 | <sub>BAKU</sub> |
 | 913 | [KepaMax](https://github.com/KepaMax) <sub>&#64;KepaMax</sub> | **17** | 49 | <sub>Azerbaijan</sub> |
-| 914 | [Sadig Akhund](https://github.com/sadigaxund) <sub>&#64;sadigaxund</sub> | **17** | 49 | <sub>Baku, Azerbaijan</sub> |
+| 914 | [Sadig Akhund](https://github.com/sadigaxund) <sub>&#64;sadigaxund</sub> | **17** | 46 | <sub>Baku, Azerbaijan</sub> |
 | 915 | [Tarkhan Gurbanli](https://github.com/TarkhanGurbanli) <sub>&#64;TarkhanGurbanli</sub> | **17** | 45 | <sub>Azerbaijan</sub> |
 | 916 | [Aliakbar](https://github.com/aliakbarimanov) <sub>&#64;aliakbarimanov</sub> | **17** | 43 | <sub>Azerbaijan, Baku</sub> |
 | 917 | [Seljan Zeynalova](https://github.com/seljanzeynalovacode) <sub>&#64;seljanzeynalovacode</sub> | **17** | 40 | <sub>Baku, Azerbaijan</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

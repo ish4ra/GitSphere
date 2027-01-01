@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>23</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AG.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jeantkg"><img src="https://avatars.githubusercontent.com/u/102908437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeantkg"><b>Jean</b></a><br><sub>&#64;jeantkg · 12 followers</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">334</td>
+<td align="right"><b>370</b></td>
+<td align="right">354</td>
 <td align="right">9</td>
 <td align="right">2</td>
 <td align="right">0</td>

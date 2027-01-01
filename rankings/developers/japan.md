@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro</sub></td>
-<td align="right"><b>24,020</b></td>
+<td align="right"><b>24,021</b></td>
 <td align="right">975</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/mattn"><img src="https://avatars.githubusercontent.com/u/10111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattn"><b>mattn</b></a><br><sub>&#64;mattn</sub></td>
-<td align="right"><b>13,539</b></td>
+<td align="right"><b>13,540</b></td>
 <td align="right">2,269</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/xqq"><img src="https://avatars.githubusercontent.com/u/4645762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xqq"><b>xqq</b></a><br><sub>&#64;xqq</sub></td>
-<td align="right"><b>2,876</b></td>
+<td align="right"><b>2,875</b></td>
 <td align="right">45</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 229 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 229 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

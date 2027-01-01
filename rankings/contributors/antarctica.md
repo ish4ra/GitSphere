@@ -566,6 +566,15 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/cilegordev"><img src="https://avatars.githubusercontent.com/u/123652808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cilegordev"><b>Narogong Guy</b></a><br><sub>&#64;cilegordev · 7 followers</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">238</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/NachoGPT7007"><img src="https://avatars.githubusercontent.com/u/180178527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NachoGPT7007"><b>Ne0nR4bbit</b></a><br><sub>&#64;NachoGPT7007 · 0 followers</sub></td>
 <td align="right"><b>244</b></td>
 <td align="right">234</td>
@@ -574,7 +583,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/George-102"><img src="https://avatars.githubusercontent.com/u/182461099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/George-102"><b>Christopher Chang</b></a><br><sub>&#64;George-102 · 5 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">227</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/mesqme"><img src="https://avatars.githubusercontent.com/u/33297177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mesqme"><b>mesq</b></a><br><sub>&#64;mesqme · 54 followers</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">206</td>
@@ -592,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/SM260845"><img src="https://avatars.githubusercontent.com/u/331074219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SM260845"><b>Harry White</b></a><br><sub>&#64;SM260845 · 5 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">105</td>
@@ -601,20 +610,11 @@
 <td align="right">48</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/FreshPenguin112"><img src="https://avatars.githubusercontent.com/u/93781766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreshPenguin112"><b>FreshPenguin112</b></a><br><sub>&#64;FreshPenguin112 · 49 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">193</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/cilegordev"><img src="https://avatars.githubusercontent.com/u/123652808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cilegordev"><b>Narogong Guy</b></a><br><sub>&#64;cilegordev · 7 followers</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">188</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1389,7 +1389,7 @@
 | 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #17 |
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
 | 7 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **19** | #56 |
-| 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **17** | #64 |
+| 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **17** | #65 |
 | 9 | [Pavel Kasila](https://github.com/pkasila) <sub>&#64;pkasila</sub> | **16** | #38 |
 | 10 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #12 |
 
@@ -1407,7 +1407,7 @@
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **64** | #6 |
 | 6 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #84 |
 | 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **53** | #54 |
-| 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **48** | #64 |
+| 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **48** | #65 |
 | 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #28 |
 | 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **37** | #1 |
 

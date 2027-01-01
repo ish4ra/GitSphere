@@ -367,38 +367,38 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><img src="https://github.com/Alexandro521.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandro521/Tanko"><b>Alexandro521/Tanko</b></a><br><sub>Tanko is a tool for reading and downloading manga from the terminal</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/vuedals"><b>javisperez/vuedals</b></a><br><sub>Vue modals with a single component</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">40</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/CustomNavigationBarSample"><b>CrossGeeks/CustomNavigationBarSample</b></a><br><sub>Navigation Bar Customization in Xamarin Forms</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">35</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/CrossGeeks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrossGeeks/FacebookClientPlugin"><b>CrossGeeks/FacebookClientPlugin</b></a><br><sub>Facebook Client Plugin for Xamarin iOS and Android</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">30</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/lab-cosmo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lab-cosmo/sphericart"><b>lab-cosmo/sphericart</b></a><br><sub>Multi-language library for the calculation of spherical harmonics in Cartesian coordinates</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">18</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/Alexandro521.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexandro521/Tanko"><b>Alexandro521/Tanko</b></a><br><sub>Tanko is a tool for reading and downloading manga from the terminal</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">7</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -737,7 +737,7 @@
 | Python | 11 | ██▉ | 4.2k | #1 <a href="https://github.com/KevRojo/Dulus">KevRojo/Dulus</a> |
 | TypeScript | 10 | ██▋ | 2.1k | #4 <a href="https://github.com/crewdevio/Trex">crewdevio/Trex</a> |
 | PHP | 4 | █▏ | 792 | #8 <a href="https://github.com/rmariuzzo/Laravel-JS-Localization">rmariuzzo/Laravel-JS-Localization</a> |
-| C++ | 4 | █▏ | 332 | #53 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
+| C++ | 4 | █▏ | 332 | #54 <a href="https://github.com/lab-cosmo/sphericart">lab-cosmo/sphericart</a> |
 | Vue | 3 | ▊ | 946 | #3 <a href="https://github.com/javisperez/tailwindcolorshades">javisperez/tailwindcolorshades</a> |
 | Go | 3 | ▊ | 912 | #5 <a href="https://github.com/xhit/go-simple-mail">xhit/go-simple-mail</a> |
 | No language detected | 3 | ▊ | 260 | #38 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |

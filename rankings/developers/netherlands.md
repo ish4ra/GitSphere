@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/arendst"><img src="https://avatars.githubusercontent.com/u/11044339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arendst"><b>Theo Arends</b></a><br><sub>&#64;arendst</sub></td>
-<td align="right"><b>1,716</b></td>
+<td align="right"><b>1,717</b></td>
 <td align="right">31</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -1231,12 +1231,12 @@
 | 581 | [Sander ten Veldhuis](https://github.com/Sandertv) <sub>&#64;Sandertv</sub> | **222** | 5 | <sub>Delft, The Netherlands</sub> |
 | 582 | [Ananya Lohani](https://github.com/ananyalohani) <sub>&#64;ananyalohani</sub> | **221** | 46 | <sub>Delft, Netherlands</sub> |
 | 583 | [Narcis Bugeag](https://github.com/leonardssh) <sub>&#64;leonardssh</sub> | **220** | 481 | <sub>Rotterdam, the Netherlands</sub> |
-| 584 | [fiddyresearch](https://github.com/bout3fiddy) <sub>&#64;bout3fiddy</sub> | **220** | 77 | <sub>Utrecht, Netheerlands</sub> |
-| 585 | [Daniel Laskewitz](https://github.com/Laskewitz) <sub>&#64;Laskewitz</sub> | **220** | 44 | <sub>Utrecht, The Netherlands</sub> |
-| 586 | [Drew McCormack](https://github.com/drewmccormack) <sub>&#64;drewmccormack</sub> | **220** | 29 | <sub>Amstelveen, The Netherlands</sub> |
-| 587 | [Eugene Levenetc](https://github.com/elevenetc) <sub>&#64;elevenetc</sub> | **219** | 109 | <sub>Netherlands, Amsterdam</sub> |
-| 588 | [Daniela Huppenkothen](https://github.com/dhuppenkothen) <sub>&#64;dhuppenkothen</sub> | **219** | 102 | <sub>Utrecht, Netherlands</sub> |
-| 589 | [Simon Tiger](https://github.com/simon-tiger) <sub>&#64;simon-tiger</sub> | **219** | 82 | <sub>Antwerpen, Belgium and Amsterda…</sub> |
+| 584 | [Daniel Laskewitz](https://github.com/Laskewitz) <sub>&#64;Laskewitz</sub> | **220** | 44 | <sub>Utrecht, The Netherlands</sub> |
+| 585 | [Drew McCormack](https://github.com/drewmccormack) <sub>&#64;drewmccormack</sub> | **220** | 29 | <sub>Amstelveen, The Netherlands</sub> |
+| 586 | [Eugene Levenetc](https://github.com/elevenetc) <sub>&#64;elevenetc</sub> | **219** | 109 | <sub>Netherlands, Amsterdam</sub> |
+| 587 | [Daniela Huppenkothen](https://github.com/dhuppenkothen) <sub>&#64;dhuppenkothen</sub> | **219** | 102 | <sub>Utrecht, Netherlands</sub> |
+| 588 | [Simon Tiger](https://github.com/simon-tiger) <sub>&#64;simon-tiger</sub> | **219** | 82 | <sub>Antwerpen, Belgium and Amsterda…</sub> |
+| 589 | [fiddyresearch](https://github.com/bout3fiddy) <sub>&#64;bout3fiddy</sub> | **219** | 77 | <sub>Utrecht, Netheerlands</sub> |
 | 590 | [Jeremiah van Oosten](https://github.com/jpvanoosten) <sub>&#64;jpvanoosten</sub> | **219** | 36 | <sub>Breda, The Netherlands</sub> |
 | 591 | [Nico Jansen](https://github.com/nicojs) <sub>&#64;nicojs</sub> | **218** | 183 | <sub>Veenendaal</sub> |
 | 592 | [Martijn Faassen](https://github.com/faassen) <sub>&#64;faassen</sub> | **218** | 102 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 
@@ -81,9 +81,9 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/bearavax"><img src="https://avatars.githubusercontent.com/u/79617465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bearavax"><b>bear</b></a><br><sub>&#64;bearavax · 10 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">29</td>
-<td align="right">15</td>
+<td align="right"><b>83</b></td>
+<td align="right">41</td>
+<td align="right">34</td>
 <td align="right">0</td>
 <td align="right">7</td>
 </tr>
@@ -307,7 +307,7 @@
 | 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **533** | #1 |
 | 🥈 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **242** | #3 |
 | 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **197** | #2 |
-| 4 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **15** | #7 |
+| 4 | [bear](https://github.com/bearavax) <sub>&#64;bearavax</sub> | **34** | #7 |
 | 5 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **10** | #4 |
 | 6 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |
 | 7 | [bue8](https://github.com/bue8) <sub>&#64;bue8</sub> | **2** | #9 |

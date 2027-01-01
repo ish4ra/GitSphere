@@ -1012,8 +1012,8 @@
 | 176 | [Ayurzana Badarch](https://github.com/Ayurzana) <sub>&#64;Ayurzana</sub> | **114** | 112 | 0 | 0 | 0 |
 | 177 | [Oyunbldd](https://github.com/Oyunbldd) <sub>&#64;Oyunbldd</sub> | **114** | 34 | 34 | 0 | 41 |
 | 178 | [Tomorsukh](https://github.com/Tomorsukh-Munkhtur) <sub>&#64;Tomorsukh-Munkhtur</sub> | **113** | 108 | 1 | 0 | 0 |
-| 179 | [Munkhzul](https://github.com/losermuug) <sub>&#64;losermuug</sub> | **112** | 87 | 5 | 0 | 0 |
-| 180 | [Erdenee](https://github.com/Rudensama) <sub>&#64;Rudensama</sub> | **110** | 99 | 0 | 0 | 0 |
+| 179 | [Erdenee](https://github.com/Rudensama) <sub>&#64;Rudensama</sub> | **113** | 102 | 0 | 0 | 0 |
+| 180 | [Munkhzul](https://github.com/losermuug) <sub>&#64;losermuug</sub> | **112** | 87 | 5 | 0 | 0 |
 | 181 | [Temuujin](https://github.com/Temka24) <sub>&#64;Temka24</sub> | **109** | 107 | 0 | 0 | 0 |
 | 182 | [Zorig](https://github.com/Zorig) <sub>&#64;Zorig</sub> | **108** | 91 | 10 | 0 | 1 |
 | 183 | [Tuguldur Chultemsuren](https://github.com/tgldrchn) <sub>&#64;tgldrchn</sub> | **108** | 87 | 9 | 0 | 0 |
@@ -1762,7 +1762,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,395 of 1,612 discovered developers (217 awaiting measurement).
+- **Measured:** 1,397 of 1,612 discovered developers (215 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

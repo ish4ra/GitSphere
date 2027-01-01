@@ -1574,8 +1574,8 @@
 | 722 | [Alasala](https://github.com/alasalainform-pixel) <sub>&#64;alasalainform-pixel</sub> | **5** | 3 | 0 | 0 | 0 |
 | 723 | [Anwar Ahmed Sharif](https://github.com/anwarahmedsharif) <sub>&#64;anwarahmedsharif</sub> | **5** | 3 | 0 | 0 | 0 |
 | 724 | [Mariya Al Shaaibi](https://github.com/MariyaMoh) <sub>&#64;MariyaMoh</sub> | **5** | 2 | 1 | 0 | 0 |
-| 725 | [Duaa Ahmed](https://github.com/du3a3) <sub>&#64;du3a3</sub> | **5** | 2 | 0 | 0 | 0 |
-| 726 | [Pixel-Pro](https://github.com/PixelPro-Oman) <sub>&#64;PixelPro-Oman</sub> | **5** | 2 | 2 | 0 | 0 |
+| 725 | [Pixel-Pro](https://github.com/PixelPro-Oman) <sub>&#64;PixelPro-Oman</sub> | **5** | 2 | 2 | 0 | 0 |
+| 726 | [Duaa Ahmed](https://github.com/du3a3) <sub>&#64;du3a3</sub> | **5** | 2 | 0 | 0 | 0 |
 | 727 | [Shaheed Sam](https://github.com/shaheedsam) <sub>&#64;shaheedsam</sub> | **5** | 2 | 1 | 0 | 1 |
 | 728 | [Hossein Shabani](https://github.com/HosseinShabani) <sub>&#64;HosseinShabani</sub> | **5** | 1 | 1 | 0 | 0 |
 | 729 | [AKRAM](https://github.com/Akram335) <sub>&#64;Akram335</sub> | **5** | 1 | 2 | 0 | 0 |

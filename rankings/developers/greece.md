@@ -961,10 +961,10 @@
 | 319 | [nasser](https://github.com/nasservb) <sub>&#64;nasservb</sub> | **81** | 31 | <sub>Greece</sub> |
 | 320 | [Apostolis Taxidaridis](https://github.com/apostoiis) <sub>&#64;apostoiis</sub> | **81** | 30 | <sub>Athens, Greece</sub> |
 | 321 | [Xenofon Spafaridis](https://github.com/nohponex) <sub>&#64;nohponex</sub> | **81** | 25 | <sub>Greece</sub> |
-| 322 | [Thanos Tagaris](https://github.com/djib2011) <sub>&#64;djib2011</sub> | **81** | 15 | <sub>Greece</sub> |
-| 323 | [Eren KECHAGIA](https://github.com/Erenk1412) <sub>&#64;Erenk1412</sub> | **81** | 5 | <sub>Bursa/Turkey &amp; Xanthi/Greece</sub> |
-| 324 | [Anastasios Antoniadis](https://github.com/anantoni) <sub>&#64;anantoni</sub> | **80** | 61 | <sub>Athens, Greece</sub> |
-| 325 | [Georgios Gkagkloidis](https://github.com/gkagklo) <sub>&#64;gkagklo</sub> | **80** | 16 | <sub>Greece, Thessaloniki</sub> |
+| 322 | [Eren KECHAGIA](https://github.com/Erenk1412) <sub>&#64;Erenk1412</sub> | **81** | 5 | <sub>Bursa/Turkey &amp; Xanthi/Greece</sub> |
+| 323 | [Anastasios Antoniadis](https://github.com/anantoni) <sub>&#64;anantoni</sub> | **80** | 61 | <sub>Athens, Greece</sub> |
+| 324 | [Georgios Gkagkloidis](https://github.com/gkagklo) <sub>&#64;gkagklo</sub> | **80** | 16 | <sub>Greece, Thessaloniki</sub> |
+| 325 | [Thanos Tagaris](https://github.com/djib2011) <sub>&#64;djib2011</sub> | **80** | 15 | <sub>Greece</sub> |
 | 326 | [Nik Tsekouras](https://github.com/ntsekouras) <sub>&#64;ntsekouras</sub> | **80** | 13 | <sub>Volos, Greece</sub> |
 | 327 | [Lefteris &#64;SomniusX](https://github.com/Somnius) <sub>&#64;Somnius</sub> | **79** | 64 | <sub>Greece</sub> |
 | 328 | [Vasilis Charalampakis](https://github.com/charbgr) <sub>&#64;charbgr</sub> | **79** | 43 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

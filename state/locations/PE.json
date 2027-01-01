@@ -6,9 +6,9 @@
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Lima","kind":"users","queue":[{"metric":[25000001,50000000],"created":null,"cursor":null,"page":1},{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T09:54:16.334Z","stats":{"splits":2,"leaves":1,"pages":1}},
+"active": {"term":"Lima","kind":"users","queue":[{"metric":[3125001,6250000],"created":null,"cursor":null,"page":1},{"metric":[0,3125000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T09:54:16.334Z","stats":{"splits":5,"leaves":4,"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":582,"pages":484,"accounts":18544},
+"stats": {"requests":588,"pages":487,"accounts":18544},
 "updatedAt": "2027-01-01T09:54:16.334Z"
 }

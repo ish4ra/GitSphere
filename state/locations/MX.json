@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:ffae17a9"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Mexico","kind":"users","queue":[{"metric":[0,0],"created":["2026-02-23T08:25:07Z","2026-04-18T23:42:22Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2025-12-30T17:07:50Z","2026-02-23T08:25:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-12T10:33:16Z","2025-12-30T17:07:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-02T08:15:03Z","2025-09-12T10:33:15Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:38:37Z","2024-07-02T08:15:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:25:45Z","2022-02-09T03:38:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:28.864Z","stats":{"splits":63,"leaves":57,"pages":519}},
+"active": {"term":"Mexico","kind":"users","queue":[{"metric":[0,0],"created":["2026-02-23T08:25:07Z","2026-04-18T23:42:22Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2025-12-30T17:07:50Z","2026-02-23T08:25:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2025-09-12T10:33:16Z","2025-12-30T17:07:49Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-07-02T08:15:03Z","2025-09-12T10:33:15Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T03:38:37Z","2024-07-02T08:15:02Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T18:25:45Z","2022-02-09T03:38:36Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T18:25:44Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:51:28.864Z","stats":{"splits":63,"leaves":57,"pages":525}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":582,"pages":519,"accounts":24206},
+"stats": {"requests":588,"pages":525,"accounts":24506},
 "updatedAt": "2026-11-23T12:51:28.864Z"
 }

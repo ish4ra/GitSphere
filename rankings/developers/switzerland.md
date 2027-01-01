@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IDouble"><img src="https://avatars.githubusercontent.com/u/18186995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a><br><sub>&#64;IDouble</sub></td>
-<td align="right"><b>64,127</b></td>
+<td align="right"><b>64,128</b></td>
 <td align="right">61</td>
 <td><sub>Alpen, Schweiz</sub></td>
 </tr>
@@ -1026,7 +1026,7 @@
 | 384 | [Sergi Caelles](https://github.com/scaelles) <sub>&#64;scaelles</sub> | **210** | 9 | <sub>Switzerland</sub> |
 | 385 | [Jan Eglinger](https://github.com/imagejan) <sub>&#64;imagejan</sub> | **209** | 220 | <sub>Basel, Switzerland</sub> |
 | 386 | [Juan Leni](https://github.com/jleni) <sub>&#64;jleni</sub> | **209** | 101 | <sub>Switzerland</sub> |
-| 387 | [Extraltodeus](https://github.com/Extraltodeus) <sub>&#64;Extraltodeus</sub> | **208** | 80 | <sub>Geneva, Switzerland</sub> |
+| 387 | [Extraltodeus](https://github.com/Extraltodeus) <sub>&#64;Extraltodeus</sub> | **208** | 81 | <sub>Geneva, Switzerland</sub> |
 | 388 | [Edoardo Debenedetti](https://github.com/dedeswim) <sub>&#64;dedeswim</sub> | **208** | 23 | <sub>Switzerland</sub> |
 | 389 | [Yucheng Yang](https://github.com/yangycpku) <sub>&#64;yangycpku</sub> | **207** | 69 | <sub>Zurich, Switzerland</sub> |
 | 390 | [Samuel Défago](https://github.com/defagos) <sub>&#64;defagos</sub> | **207** | 53 | <sub>Geneva (Switzerland)</sub> |
@@ -1035,7 +1035,7 @@
 | 393 | [Kyle Graehl](https://github.com/kzahel) <sub>&#64;kzahel</sub> | **205** | 148 | <sub>Zürich, Switzerland</sub> |
 | 394 | [Sein Coray](https://github.com/s3inlc) <sub>&#64;s3inlc</sub> | **205** | 16 | <sub>Switzerland</sub> |
 | 395 | [Tianfei Zhou](https://github.com/tfzhou) <sub>&#64;tfzhou</sub> | **204** | 26 | <sub>Switzerland</sub> |
-| 396 | [Philipp Lindenberger](https://github.com/Phil26AT) <sub>&#64;Phil26AT</sub> | **203** | 9 | <sub>Switzerland</sub> |
+| 396 | [Philipp Lindenberger](https://github.com/Phil26AT) <sub>&#64;Phil26AT</sub> | **204** | 9 | <sub>Switzerland</sub> |
 | 397 | [Thomas Kurth](https://github.com/ThomasKur) <sub>&#64;ThomasKur</sub> | **202** | 39 | <sub>Switzerland</sub> |
 | 398 | [Maximilian Antoni](https://github.com/mantoni) <sub>&#64;mantoni</sub> | **201** | 104 | <sub>Zürich, Switzerland</sub> |
 | 399 | [Andrin Bertschi](https://github.com/abertschi) <sub>&#64;abertschi</sub> | **201** | 61 | <sub>Zurich, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

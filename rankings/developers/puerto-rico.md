@@ -903,7 +903,7 @@
 | 261 | [Norman T. Padovani](https://github.com/ntpadovani) <sub>&#64;ntpadovani</sub> | **10** | 22 | <sub>Puerto Rico</sub> |
 | 262 | [Jean Barbosa](https://github.com/JeanBarbosa-hue) <sub>&#64;JeanBarbosa-hue</sub> | **10** | 21 | <sub>Toa Baja PR</sub> |
 | 263 | [Nadja Schnuppe](https://github.com/nadeshda18) <sub>&#64;nadeshda18</sub> | **10** | 20 | <sub>Puerto Rico</sub> |
-| 264 | [Neowizen](https://github.com/Yamil-Serrano) <sub>&#64;Yamil-Serrano</sub> | **10** | 18 | <sub>Puerto Rico</sub> |
+| 264 | [Neowizen](https://github.com/Yamil-Serrano) <sub>&#64;Yamil-Serrano</sub> | **10** | 19 | <sub>Puerto Rico</sub> |
 | 265 | [Justin Handley](https://github.com/justinhandley) <sub>&#64;justinhandley</sub> | **10** | 16 | <sub>Puerto Rico</sub> |
 | 266 | [Nordiel E. Martinez Cardona](https://github.com/nordiel) <sub>&#64;nordiel</sub> | **10** | 14 | <sub>Puerto Rico</sub> |
 | 267 | [Sofía M. Barrera Vega (They/She)](https://github.com/smbv) <sub>&#64;smbv</sub> | **10** | 13 | <sub>Mayagüez, Puerto Rico</sub> |

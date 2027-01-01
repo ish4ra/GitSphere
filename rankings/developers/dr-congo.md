@@ -763,27 +763,27 @@
 | 129 | [Gradi Kamingu Lubwele](https://github.com/gradikamingu) <sub>&#64;gradikamingu</sub> | **22** | 13 | <sub>Kinshasa</sub> |
 | 130 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **22** | 8 | <sub>Lubumbashi</sub> |
 | 131 | [fomadev-bot](https://github.com/fomadev-bot) <sub>&#64;fomadev-bot</sub> | **22** | 1 | <sub>Kinshasa, DRC</sub> |
-| 132 | [Siméon zilu](https://github.com/ExcaliburSims) <sub>&#64;ExcaliburSims</sub> | **21** | 96 | <sub>Kinshasa, CD</sub> |
-| 133 | [Aaron-KASONGO](https://github.com/Aaron-KASONGO) <sub>&#64;Aaron-KASONGO</sub> | **21** | 66 | <sub>Lubumbashi</sub> |
-| 134 | [Rooney Kalumba](https://github.com/rooneyi) <sub>&#64;rooneyi</sub> | **21** | 45 | <sub>RDC, Lubumbashi</sub> |
-| 135 | [Kevin Tshimanga Ngoy Kalolo](https://github.com/ktngoykalolo) <sub>&#64;ktngoykalolo</sub> | **21** | 33 | <sub>Kinshasa , DRC</sub> |
-| 136 | [Simon Mwepu](https://github.com/Shidory) <sub>&#64;Shidory</sub> | **21** | 33 | <sub>Lubumbashi</sub> |
-| 137 | [BBasabana](https://github.com/bbasabana) <sub>&#64;bbasabana</sub> | **21** | 30 | <sub>Kinshasa, CD</sub> |
-| 138 | [MogoloMG08](https://github.com/michaelmogolo) <sub>&#64;michaelmogolo</sub> | **21** | 25 | <sub>Kinshasa &#124;Drc</sub> |
-| 139 | [Louis Musole](https://github.com/LouisMusole) <sub>&#64;LouisMusole</sub> | **21** | 20 | <sub>DRC</sub> |
-| 140 | [Thibaut Tbc Bujiriri](https://github.com/thibaut-tbc-bujiriri) <sub>&#64;thibaut-tbc-bujiriri</sub> | **21** | 19 | <sub>goma , rd congo</sub> |
-| 141 | [Ebamba Kambwa Gédéon](https://github.com/gedeon-E) <sub>&#64;gedeon-E</sub> | **21** | 18 | <sub>République Démocratique du Cong…</sub> |
-| 142 | [TSHIOKUFILA MAKASHIENY Shekinah](https://github.com/ShekMak) <sub>&#64;ShekMak</sub> | **21** | 17 | <sub>Lubumbashi</sub> |
-| 143 | [o.kanangila](https://github.com/Os-humble-man) <sub>&#64;Os-humble-man</sub> | **21** | 6 | <sub>lubumbashi DRC</sub> |
-| 144 | [Abel M.](https://github.com/Therighteous2) <sub>&#64;Therighteous2</sub> | **21** | 4 | <sub>Mbujimayi, DRC</sub> |
-| 145 | [Bruce Mbayo](https://github.com/mbayopanda) <sub>&#64;mbayopanda</sub> | **20** | 198 | <sub>Kinshasa, DR Congo</sub> |
-| 146 | [Kastin Kasende](https://github.com/uitscu) <sub>&#64;uitscu</sub> | **20** | 120 | <sub>Kinshasa</sub> |
-| 147 | [Jean luc kawel](https://github.com/jeanluckawel) <sub>&#64;jeanluckawel</sub> | **20** | 102 | <sub>Lubumbashi</sub> |
-| 148 | [Johnny Andedi](https://github.com/nazaawa) <sub>&#64;nazaawa</sub> | **20** | 55 | <sub>kinshasa</sub> |
-| 149 | [Marcel Senga](https://github.com/sengawasenga) <sub>&#64;sengawasenga</sub> | **20** | 49 | <sub>Kinshasa</sub> |
-| 150 | [chrinore Esambu](https://github.com/chrinoreEsambu) <sub>&#64;chrinoreEsambu</sub> | **20** | 32 | <sub>Congo Drc</sub> |
-| 151 | [James Badibanga (Criho James)](https://github.com/CrihoJamesB) <sub>&#64;CrihoJamesB</sub> | **20** | 14 | <sub>DRC / Kinshasa</sub> |
-| 152 | [Kevin Armache](https://github.com/KevinArmache) <sub>&#64;KevinArmache</sub> | **20** | 12 | <sub>Kinshasa</sub> |
+| 132 | [Aaron-KASONGO](https://github.com/Aaron-KASONGO) <sub>&#64;Aaron-KASONGO</sub> | **21** | 66 | <sub>Lubumbashi</sub> |
+| 133 | [Rooney Kalumba](https://github.com/rooneyi) <sub>&#64;rooneyi</sub> | **21** | 45 | <sub>RDC, Lubumbashi</sub> |
+| 134 | [Kevin Tshimanga Ngoy Kalolo](https://github.com/ktngoykalolo) <sub>&#64;ktngoykalolo</sub> | **21** | 33 | <sub>Kinshasa , DRC</sub> |
+| 135 | [Simon Mwepu](https://github.com/Shidory) <sub>&#64;Shidory</sub> | **21** | 33 | <sub>Lubumbashi</sub> |
+| 136 | [BBasabana](https://github.com/bbasabana) <sub>&#64;bbasabana</sub> | **21** | 30 | <sub>Kinshasa, CD</sub> |
+| 137 | [MogoloMG08](https://github.com/michaelmogolo) <sub>&#64;michaelmogolo</sub> | **21** | 25 | <sub>Kinshasa &#124;Drc</sub> |
+| 138 | [Louis Musole](https://github.com/LouisMusole) <sub>&#64;LouisMusole</sub> | **21** | 20 | <sub>DRC</sub> |
+| 139 | [Thibaut Tbc Bujiriri](https://github.com/thibaut-tbc-bujiriri) <sub>&#64;thibaut-tbc-bujiriri</sub> | **21** | 19 | <sub>goma , rd congo</sub> |
+| 140 | [Ebamba Kambwa Gédéon](https://github.com/gedeon-E) <sub>&#64;gedeon-E</sub> | **21** | 18 | <sub>République Démocratique du Cong…</sub> |
+| 141 | [TSHIOKUFILA MAKASHIENY Shekinah](https://github.com/ShekMak) <sub>&#64;ShekMak</sub> | **21** | 17 | <sub>Lubumbashi</sub> |
+| 142 | [o.kanangila](https://github.com/Os-humble-man) <sub>&#64;Os-humble-man</sub> | **21** | 6 | <sub>lubumbashi DRC</sub> |
+| 143 | [Abel M.](https://github.com/Therighteous2) <sub>&#64;Therighteous2</sub> | **21** | 4 | <sub>Mbujimayi, DRC</sub> |
+| 144 | [Bruce Mbayo](https://github.com/mbayopanda) <sub>&#64;mbayopanda</sub> | **20** | 198 | <sub>Kinshasa, DR Congo</sub> |
+| 145 | [Kastin Kasende](https://github.com/uitscu) <sub>&#64;uitscu</sub> | **20** | 120 | <sub>Kinshasa</sub> |
+| 146 | [Jean luc kawel](https://github.com/jeanluckawel) <sub>&#64;jeanluckawel</sub> | **20** | 102 | <sub>Lubumbashi</sub> |
+| 147 | [Johnny Andedi](https://github.com/nazaawa) <sub>&#64;nazaawa</sub> | **20** | 55 | <sub>kinshasa</sub> |
+| 148 | [Marcel Senga](https://github.com/sengawasenga) <sub>&#64;sengawasenga</sub> | **20** | 49 | <sub>Kinshasa</sub> |
+| 149 | [chrinore Esambu](https://github.com/chrinoreEsambu) <sub>&#64;chrinoreEsambu</sub> | **20** | 32 | <sub>Congo Drc</sub> |
+| 150 | [James Badibanga (Criho James)](https://github.com/CrihoJamesB) <sub>&#64;CrihoJamesB</sub> | **20** | 14 | <sub>DRC / Kinshasa</sub> |
+| 151 | [Kevin Armache](https://github.com/KevinArmache) <sub>&#64;KevinArmache</sub> | **20** | 12 | <sub>Kinshasa</sub> |
+| 152 | [Siméon zilu](https://github.com/ExcaliburSims) <sub>&#64;ExcaliburSims</sub> | **19** | 96 | <sub>Kinshasa, CD</sub> |
 | 153 | [minganda](https://github.com/jeereq) <sub>&#64;jeereq</sub> | **19** | 68 | <sub>rdc/kinshasa</sub> |
 | 154 | [Alfred Syatsukwa](https://github.com/IrAlfred) <sub>&#64;IrAlfred</sub> | **19** | 49 | <sub>Butembo, DRC</sub> |
 | 155 | [Alphonse Kazadi](https://github.com/alphonsekazadi) <sub>&#64;alphonsekazadi</sub> | **19** | 44 | <sub>Mbujimayi , DRC</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,719 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,717 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

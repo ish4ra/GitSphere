@@ -333,9 +333,9 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/mhoareau"><img src="https://avatars.githubusercontent.com/u/517581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhoareau"><b>Mickaël Hoareau</b></a><br><sub>&#64;mhoareau · 11 followers</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>169</b></td>
 <td align="right">145</td>
-<td align="right">18</td>
+<td align="right">19</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>

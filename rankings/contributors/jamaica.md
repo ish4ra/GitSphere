@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>596</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;74k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>596</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;75k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,17 +27,17 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/erskingardner"><img src="https://avatars.githubusercontent.com/u/202880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erskingardner"><b>JeffG</b></a><br><sub>&#64;erskingardner · 291 followers</sub></td>
-<td align="right"><b>15,817</b></td>
-<td align="right">6,816</td>
-<td align="right">3,638</td>
-<td align="right">1,545</td>
-<td align="right">3,793</td>
+<td align="right"><b>16,856</b></td>
+<td align="right">7,274</td>
+<td align="right">4,101</td>
+<td align="right">1,610</td>
+<td align="right">3,845</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 106 followers</sub></td>
-<td align="right"><b>5,400</b></td>
-<td align="right">5,395</td>
+<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 105 followers</sub></td>
+<td align="right"><b>5,116</b></td>
+<td align="right">5,111</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1456,7 +1456,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,638** | #1 |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **4,101** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **307** | #14 |
 | 🥉 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **301** | #5 |
 | 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **224** | #10 |
@@ -1474,7 +1474,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,545** | #1 |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,610** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #14 |
 | 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **120** | #13 |
 | 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **85** | #6 |
@@ -1492,7 +1492,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,793** | #1 |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,845** | #1 |
 | 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **518** | #8 |
 | 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #53 |
 | 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **108** | #86 |

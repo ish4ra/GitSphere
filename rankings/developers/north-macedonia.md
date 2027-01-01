@@ -1266,8 +1266,8 @@
 | 616 | [Asaf Rushiti](https://github.com/Asaf53) <sub>&#64;Asaf53</sub> | **6** | 24 | <sub>Gostivar</sub> |
 | 617 | [Viktor Sadikovic](https://github.com/viktorsadikovic) <sub>&#64;viktorsadikovic</sub> | **6** | 23 | <sub>Skopje, Macedonia</sub> |
 | 618 | [Blagoja Bozinovski](https://github.com/blagojabozinovski) <sub>&#64;blagojabozinovski</sub> | **6** | 21 | <sub>Bitola</sub> |
-| 619 | [Mile Milosheski](https://github.com/mmilosheski) <sub>&#64;mmilosheski</sub> | **6** | 21 | <sub>Skopje</sub> |
-| 620 | [David Anastasov](https://github.com/davidanastasov) <sub>&#64;davidanastasov</sub> | **6** | 20 | <sub>Skopje, Macedonia</sub> |
+| 619 | [David Anastasov](https://github.com/davidanastasov) <sub>&#64;davidanastasov</sub> | **6** | 21 | <sub>Skopje, Macedonia</sub> |
+| 620 | [Mile Milosheski](https://github.com/mmilosheski) <sub>&#64;mmilosheski</sub> | **6** | 21 | <sub>Skopje</sub> |
 | 621 | [Nikola Stanojkovski](https://github.com/nikolaStanojkovski) <sub>&#64;nikolaStanojkovski</sub> | **6** | 20 | <sub>Skopje, North Macedonia</sub> |
 | 622 | [Stefan-Davido](https://github.com/Stefan-Davido) <sub>&#64;Stefan-Davido</sub> | **6** | 20 | <sub>Skopje Macedonia</sub> |
 | 623 | [Boban](https://github.com/BobanNikolov) <sub>&#64;BobanNikolov</sub> | **6** | 19 | <sub>Macedonia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,129 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,127 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 31 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

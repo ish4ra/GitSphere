@@ -1262,7 +1262,7 @@
 | 612 | [Fausto Sanchez](https://github.com/fausanchez) <sub>&#64;fausanchez</sub> | **18** | 2 | <sub>Uruguay</sub> |
 | 613 | [Sebastian Wald](https://github.com/sebaswalden) <sub>&#64;sebaswalden</sub> | **18** | 2 | <sub>Montevideo, Uruguay</sub> |
 | 614 | [Juan Ramirez](https://github.com/ichramm) <sub>&#64;ichramm</sub> | **17** | 74 | <sub>Montevideo, Uruguay</sub> |
-| 615 | [AFornio](https://github.com/AFornio) <sub>&#64;AFornio</sub> | **17** | 42 | <sub>Uruguay</sub> |
+| 615 | [AFornio](https://github.com/AFornio) <sub>&#64;AFornio</sub> | **17** | 46 | <sub>Uruguay</sub> |
 | 616 | [Noelia Bentancor](https://github.com/NoeliaBentancor) <sub>&#64;NoeliaBentancor</sub> | **17** | 38 | <sub>Uruguay</sub> |
 | 617 | [Lucas Pintos](https://github.com/lucaspintos909) <sub>&#64;lucaspintos909</sub> | **17** | 36 | <sub>Uruguay</sub> |
 | 618 | [Antonella](https://github.com/antonellaclavero) <sub>&#64;antonellaclavero</sub> | **17** | 33 | <sub>Montevideo</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 15 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

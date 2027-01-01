@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:d24ede8c"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Türkiye","kind":"organizations","queue":[{"metric":[390626,781250],"created":null,"cursor":null,"page":1},{"metric":[0,390625],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:33:41.230Z","stats":{"splits":8,"leaves":7,"pages":7}},
+"active": {"term":"Türkiye","kind":"organizations","queue":[{"metric":[48829,97656],"created":null,"cursor":null,"page":1},{"metric":[0,48828],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:33:41.230Z","stats":{"splits":11,"leaves":10,"pages":10}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":544,"pages":482,"accounts":21986},
+"stats": {"requests":550,"pages":485,"accounts":21986},
 "updatedAt": "2027-01-01T03:33:41.230Z"
 }

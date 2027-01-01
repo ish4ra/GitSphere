@@ -6,9 +6,9 @@
 "terms": {"count":69,"fingerprint":"69:ba016c6e"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Nepal","kind":"organizations","queue":[{"metric":[763,1525],"created":null,"cursor":null,"page":1},{"metric":[0,762],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T19:45:28.153Z","stats":{"splits":17,"leaves":16,"pages":16}},
+"active": {"term":"Nepal","kind":"organizations","queue":[{"metric":[96,190],"created":null,"cursor":null,"page":1},{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T19:45:28.153Z","stats":{"splits":20,"leaves":19,"pages":19}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":582,"pages":508,"accounts":22727},
+"stats": {"requests":588,"pages":511,"accounts":22731},
 "updatedAt": "2026-12-31T19:45:28.153Z"
 }

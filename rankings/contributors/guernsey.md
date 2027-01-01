@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>53</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
 
 </div>
 
@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/nick-vermeulen"><img src="https://avatars.githubusercontent.com/u/26499619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-vermeulen"><b>Nick</b></a><br><sub>&#64;nick-vermeulen · 5 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">17</td>
+<td align="right">8</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/marcwinn76"><img src="https://avatars.githubusercontent.com/u/63457505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcwinn76"><b>Marc Winn</b></a><br><sub>&#64;marcwinn76 · 0 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">10</td>
@@ -160,20 +169,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Geelhem"><img src="https://avatars.githubusercontent.com/u/63026023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Geelhem"><b>Geelhem</b></a><br><sub>&#64;Geelhem · 0 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">14</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/nick-vermeulen"><img src="https://avatars.githubusercontent.com/u/26499619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nick-vermeulen"><b>Nick</b></a><br><sub>&#64;nick-vermeulen · 5 followers</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">15</td>
-<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -520,7 +520,7 @@
 | 7 | [Ormer Modular](https://github.com/ormermodular) <sub>&#64;ormermodular</sub> | **21** | #5 |
 | 8 | [Mani](https://github.com/ManiDavis) <sub>&#64;ManiDavis</sub> | **16** | #11 |
 | 9 | [Elania](https://github.com/Elania-Marvers) <sub>&#64;Elania-Marvers</sub> | **10** | #10 |
-| 10 | [Daniel Lake](https://github.com/laked0601) <sub>&#64;laked0601</sub> | **7** | #14 |
+| 10 | [Nick](https://github.com/nick-vermeulen) <sub>&#64;nick-vermeulen</sub> | **8** | #15 |
 
 </details>
 

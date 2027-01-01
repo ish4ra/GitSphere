@@ -982,13 +982,13 @@
 | 340 | [Ayush Pokhrel](https://github.com/ayush-pokhrel) <sub>&#64;ayush-pokhrel</sub> | **67** | 11 | <sub>kathmandu,Nepal</sub> |
 | 341 | [busy-mac](https://github.com/busy-mac) <sub>&#64;busy-mac</sub> | **67** | 7 | <sub>Nepal</sub> |
 | 342 | [Kushal Niroula](https://github.com/niroula-kushal) <sub>&#64;niroula-kushal</sub> | **66** | 111 | <sub>Laxmipur, Nepal</sub> |
-| 343 | [sagar karki](https://github.com/bytesagar) <sub>&#64;bytesagar</sub> | **66** | 47 | <sub>Kathmandu,Nepal</sub> |
-| 344 | [Mandip Bhattarai](https://github.com/Mandipbhattarai) <sub>&#64;Mandipbhattarai</sub> | **66** | 46 | <sub>Nepal</sub> |
-| 345 | [Rupesh Nepal](https://github.com/rex9840) <sub>&#64;rex9840</sub> | **66** | 37 | <sub>Kathmandu,Nepal</sub> |
-| 346 | [Baibhav Bista](https://github.com/baibhavbista) <sub>&#64;baibhavbista</sub> | **66** | 32 | <sub>Pulchowk, Lalitpur, Nepal</sub> |
-| 347 | [Unique Shrestha](https://github.com/un1u3) <sub>&#64;un1u3</sub> | **66** | 29 | <sub>Nepal</sub> |
-| 348 | [RowHeat](https://github.com/rowheat02) <sub>&#64;rowheat02</sub> | **66** | 17 | <sub>Kathmandu, Nepal</sub> |
-| 349 | [Binay](https://github.com/AdBinay) <sub>&#64;AdBinay</sub> | **65** | 76 | <sub>Pokhara, Nepal</sub> |
+| 343 | [Binay](https://github.com/AdBinay) <sub>&#64;AdBinay</sub> | **66** | 76 | <sub>Pokhara, Nepal</sub> |
+| 344 | [sagar karki](https://github.com/bytesagar) <sub>&#64;bytesagar</sub> | **66** | 47 | <sub>Kathmandu,Nepal</sub> |
+| 345 | [Mandip Bhattarai](https://github.com/Mandipbhattarai) <sub>&#64;Mandipbhattarai</sub> | **66** | 46 | <sub>Nepal</sub> |
+| 346 | [Rupesh Nepal](https://github.com/rex9840) <sub>&#64;rex9840</sub> | **66** | 37 | <sub>Kathmandu,Nepal</sub> |
+| 347 | [Baibhav Bista](https://github.com/baibhavbista) <sub>&#64;baibhavbista</sub> | **66** | 32 | <sub>Pulchowk, Lalitpur, Nepal</sub> |
+| 348 | [Unique Shrestha](https://github.com/un1u3) <sub>&#64;un1u3</sub> | **66** | 29 | <sub>Nepal</sub> |
+| 349 | [RowHeat](https://github.com/rowheat02) <sub>&#64;rowheat02</sub> | **66** | 17 | <sub>Kathmandu, Nepal</sub> |
 | 350 | [Pratap Sharma](https://github.com/Pratap22) <sub>&#64;Pratap22</sub> | **65** | 75 | <sub>Pokhara, Nepal</sub> |
 | 351 | [Udit Kumar Mahato](https://github.com/uditmahato) <sub>&#64;uditmahato</sub> | **65** | 66 | <sub>Kathmandu,Nepal</sub> |
 | 352 | [Avaaj Gyawali](https://github.com/awazgyawali) <sub>&#64;awazgyawali</sub> | **65** | 64 | <sub>Kathmandu, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

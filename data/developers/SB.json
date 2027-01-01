@@ -89,7 +89,7 @@
   {"rank":80,"id":"U_kgDODanopw","login":"Nara5ia","name":"Sosimo Narasia","url":"https://github.com/Nara5ia","avatarUrl":"https://avatars.githubusercontent.com/u/229238951?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":81,"id":"MDQ6VXNlcjM2NDY3MzM5","login":"opwaso","name":null,"url":"https://github.com/opwaso","avatarUrl":"https://avatars.githubusercontent.com/u/36467339?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara, Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":82,"id":"U_kgDODbmXpA","login":"osenipitu","name":"Obed","url":"https://github.com/osenipitu","avatarUrl":"https://avatars.githubusercontent.com/u/230266788?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-30"},
-  {"rank":83,"id":"U_kgDOEMgWFQ","login":"pac-myk","name":"pac-man","url":"https://github.com/pac-myk","avatarUrl":"https://avatars.githubusercontent.com/u/281548309?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands, Honiara","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
+  {"rank":83,"id":"U_kgDOEMgWFQ","login":"pac-myk","name":"pac-man","url":"https://github.com/pac-myk","avatarUrl":"https://avatars.githubusercontent.com/u/281548309?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands, Honiara","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":84,"id":"MDQ6VXNlcjczMTU1MzU2","login":"Patzy97","name":"Patteson Jnr Beuka","url":"https://github.com/Patzy97","avatarUrl":"https://avatars.githubusercontent.com/u/73155356?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":85,"id":"U_kgDOBxqhMg","login":"Rachelbara","name":"Rachel bara","url":"https://github.com/Rachelbara","avatarUrl":"https://avatars.githubusercontent.com/u/119185714?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":86,"id":"MDQ6VXNlcjYxNDg2MzY2","login":"RJS-MC4164","name":"Reuben Sulu","url":"https://github.com/RJS-MC4164","avatarUrl":"https://avatars.githubusercontent.com/u/61486366?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara, Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -105,8 +105,8 @@
   {"rank":96,"id":"MDQ6VXNlcjc1NjU4NTA1","login":"tokenteamhub","name":"Token","url":"https://github.com/tokenteamhub","avatarUrl":"https://avatars.githubusercontent.com/u/75658505?s=80&v=4","followers":0,"publicRepos":0,"location":"Solomon Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":97,"id":"MDQ6VXNlcjkyOTExNTg=","login":"wanikwai","name":"wanikwai","url":"https://github.com/wanikwai","avatarUrl":"https://avatars.githubusercontent.com/u/9291158?s=80&v=4","followers":0,"publicRepos":0,"location":"Honiara","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"}
 ],
-"contentHash": "53b9ddfcc3c10d50",
-"updatedAt": "2027-01-01T10:53:33.886Z",
+"contentHash": "f27b470abc782ce7",
+"updatedAt": "2027-01-01T12:18:35.163Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2027-01-01T10:53:33.886Z"
+"generatedAt": "2027-01-01T12:18:35.163Z"
 }

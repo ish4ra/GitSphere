@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/R-cloud-git"><img src="https://avatars.githubusercontent.com/u/204374121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-cloud-git"><b>Ralph D.M. Vaye</b></a><br><sub>&#64;R-cloud-git · 1 followers</sub></td>
-<td align="right"><b>2,003</b></td>
-<td align="right">2,002</td>
+<td align="right"><b>1,918</b></td>
+<td align="right">1,917</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

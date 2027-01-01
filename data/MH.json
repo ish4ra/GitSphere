@@ -5,7 +5,7 @@
 "country": {"code":"MH","name":"Marshall Islands","slug":"marshall-islands"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":31,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":62,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":31,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":62,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDORy3CbQ","name":"awesome-codex-plugins","nameWithOwner":"hashgraph-online/awesome-codex-plugins","url":"https://github.com/hashgraph-online/awesome-codex-plugins","description":"A curated list of awesome OpenAI Codex / ChatGPT plugins, skills, and resources. The #1 Codex Marketplace. See live plugins at: https://hol.org/plugins/best-co…","stars":1818,"forks":826,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-03-28T02:38:44Z","pushedAt":"2027-01-01T00:27:46Z","archived":false,"owner":{"login":"hashgraph-online","name":"HOL (Hashgraph Online)","type":"Organization","url":"https://github.com/hashgraph-online","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOR8Yayg","name":"awesome-ai-plugins","nameWithOwner":"hashgraph-online/awesome-ai-plugins","url":"https://github.com/hashgraph-online/awesome-ai-plugins","description":"A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, OpenCo…","stars":1388,"forks":1744,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-04-07T18:49:58Z","pushedAt":"2026-12-31T08:45:59Z","archived":false,"owner":{"login":"hashgraph-online","name":"HOL (Hashgraph Online)","type":"Organization","url":"https://github.com/hashgraph-online","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4OTY4MjUxMw==","name":"MA-Anonymization-ETL","nameWithOwner":"jaSunny/MA-Anonymization-ETL","url":"https://github.com/jaSunny/MA-Anonymization-ETL","description":"using in-memory applications based on SAP HANA for exact anonymization through suppression, generalization, perturbation and compartmentation.","stars":1,"forks":1,"primaryLanguage":"Python","license":null,"createdAt":"2017-04-28T07:56:08Z","pushedAt":"2019-01-04T20:14:36Z","archived":false,"owner":{"login":"jaSunny","name":null,"type":"User","url":"https://github.com/jaSunny","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOIQ8VqQ","name":"ui-sample","nameWithOwner":"bonq-ch/ui-sample","url":"https://github.com/bonq-ch/ui-sample","description":null,"stars":1,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-10-20T06:13:04Z","pushedAt":"2022-10-20T06:18:25Z","archived":false,"owner":{"login":"bonq-ch","name":"3A DAO","type":"Organization","url":"https://github.com/bonq-ch","location":"Marshall Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "93f268924eefbfb6",
-"updatedAt": "2027-01-01T11:37:51.304Z",
+"contentHash": "82452d02b0cdf6c9",
+"updatedAt": "2027-01-01T12:18:35.163Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-01T11:37:51.304Z"
+"generatedAt": "2027-01-01T12:18:35.163Z"
 }

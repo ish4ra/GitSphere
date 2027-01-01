@@ -819,10 +819,10 @@
 | 185 | [Petr Molchanov](https://github.com/kurkul608) <sub>&#64;kurkul608</sub> | **224** | 23 | <sub>Argentina</sub> |
 | 186 | [Juan Wajnerman](https://github.com/waj) <sub>&#64;waj</sub> | **221** | 85 | <sub>Buenos Aires, Argentina</sub> |
 | 187 | [Afip SDK](https://github.com/AfipSDK) <sub>&#64;AfipSDK</sub> | **220** | 16 | <sub>Argentina</sub> |
-| 188 | [Pablo Zizzutti](https://github.com/pablozizzutti) <sub>&#64;pablozizzutti</sub> | **220** | 11 | <sub>Buenos Aires, Argentina</sub> |
-| 189 | [Fab](https://github.com/FabSignal) <sub>&#64;FabSignal</sub> | **219** | 51 | <sub>Argentina</sub> |
-| 190 | [Andrea Diaz](https://github.com/AndreaDiazCorreia) <sub>&#64;AndreaDiazCorreia</sub> | **218** | 50 | <sub>Argentina</sub> |
-| 191 | [Rodrigo Dominguez](https://github.com/rodrigomartind) <sub>&#64;rodrigomartind</sub> | **218** | 15 | <sub>Juana Koslay, San Luis, Argenti…</sub> |
+| 188 | [Fab](https://github.com/FabSignal) <sub>&#64;FabSignal</sub> | **219** | 51 | <sub>Argentina</sub> |
+| 189 | [Andrea Diaz](https://github.com/AndreaDiazCorreia) <sub>&#64;AndreaDiazCorreia</sub> | **218** | 50 | <sub>Argentina</sub> |
+| 190 | [Rodrigo Dominguez](https://github.com/rodrigomartind) <sub>&#64;rodrigomartind</sub> | **218** | 15 | <sub>Juana Koslay, San Luis, Argenti…</sub> |
+| 191 | [Pablo Zizzutti](https://github.com/pablozizzutti) <sub>&#64;pablozizzutti</sub> | **218** | 11 | <sub>Buenos Aires, Argentina</sub> |
 | 192 | [Matias Woloski](https://github.com/woloski) <sub>&#64;woloski</sub> | **217** | 58 | <sub>Buenos Aires, Argentina</sub> |
 | 193 | [ezelf](https://github.com/ezelf) <sub>&#64;ezelf</sub> | **216** | 19 | <sub>Buenos Aires</sub> |
 | 194 | [Agustín Benassi](https://github.com/abenassi) <sub>&#64;abenassi</sub> | **215** | 62 | <sub>Buenos Aires, Argentina</sub> |
@@ -1380,22 +1380,22 @@
 | 730 | [Nacho Mandagaran](https://github.com/ignmandagaran) <sub>&#64;ignmandagaran</sub> | **72** | 20 | <sub>Mar del Plata, Argentina</sub> |
 | 731 | [Elian Paredes](https://github.com/elianparedes) <sub>&#64;elianparedes</sub> | **72** | 15 | <sub>Buenos Aires, Argentina</sub> |
 | 732 | [Josué Oroya](https://github.com/joshuacba08) <sub>&#64;joshuacba08</sub> | **71** | 112 | <sub>Cordoba, Argentina</sub> |
-| 733 | [Luis Videla](https://github.com/luisvid) <sub>&#64;luisvid</sub> | **71** | 80 | <sub>Mendoza, Argentina</sub> |
-| 734 | [Gastón Ramos](https://github.com/gramos) <sub>&#64;gramos</sub> | **71** | 71 | <sub>Santa Fe, Argentina</sub> |
-| 735 | [Cristian Sebastian Rocha](https://github.com/csrocha) <sub>&#64;csrocha</sub> | **71** | 63 | <sub>Buenos Aires, Argentina</sub> |
-| 736 | [IGNACIO JOSE ROCHA](https://github.com/ignacio-Jose-Rocha) <sub>&#64;ignacio-Jose-Rocha</sub> | **71** | 59 | <sub>buenos aires, Argentina</sub> |
-| 737 | [Max Ferrer](https://github.com/PandaFoss) <sub>&#64;PandaFoss</sub> | **71** | 45 | <sub>Argentina</sub> |
-| 738 | [Martín D. Maas](https://github.com/mdmaas) <sub>&#64;mdmaas</sub> | **71** | 31 | <sub>Argentina</sub> |
-| 739 | [Matias Bontempo](https://github.com/matiasbontempo) <sub>&#64;matiasbontempo</sub> | **71** | 28 | <sub>Buenos Aires, Argentina</sub> |
-| 740 | [Facu](https://github.com/FacuSecX) <sub>&#64;FacuSecX</sub> | **71** | 25 | <sub>Argentina</sub> |
-| 741 | [Necsoft](https://github.com/necsoft) <sub>&#64;necsoft</sub> | **71** | 24 | <sub>Argentina</sub> |
-| 742 | [Luis Argerich](https://github.com/lrargerich) <sub>&#64;lrargerich</sub> | **71** | 22 | <sub>Buenos Aires, Argentina</sub> |
-| 743 | [Tamara Piccinni](https://github.com/TamaraPiccinni) <sub>&#64;TamaraPiccinni</sub> | **71** | 22 | <sub>Córdoba Argentina</sub> |
-| 744 | [Adrian Werle](https://github.com/adrianwerle) <sub>&#64;adrianwerle</sub> | **71** | 19 | <sub>Argentina</sub> |
-| 745 | [BenjaTK](https://github.com/BenjaTK) <sub>&#64;BenjaTK</sub> | **71** | 19 | <sub>Argentina</sub> |
-| 746 | [Flor](https://github.com/Flor91) <sub>&#64;Flor91</sub> | **71** | 19 | <sub>Buenos Aires, Argentina</sub> |
-| 747 | [Luciano Treachi](https://github.com/LucianoTreachi) <sub>&#64;LucianoTreachi</sub> | **71** | 19 | <sub>Córdoba, Argentina</sub> |
-| 748 | [Matías Benary](https://github.com/matiasbenary) <sub>&#64;matiasbenary</sub> | **70** | 166 | <sub>Buenos Aires, Argentina</sub> |
+| 733 | [Gastón Ramos](https://github.com/gramos) <sub>&#64;gramos</sub> | **71** | 71 | <sub>Santa Fe, Argentina</sub> |
+| 734 | [Cristian Sebastian Rocha](https://github.com/csrocha) <sub>&#64;csrocha</sub> | **71** | 63 | <sub>Buenos Aires, Argentina</sub> |
+| 735 | [IGNACIO JOSE ROCHA](https://github.com/ignacio-Jose-Rocha) <sub>&#64;ignacio-Jose-Rocha</sub> | **71** | 59 | <sub>buenos aires, Argentina</sub> |
+| 736 | [Max Ferrer](https://github.com/PandaFoss) <sub>&#64;PandaFoss</sub> | **71** | 45 | <sub>Argentina</sub> |
+| 737 | [Martín D. Maas](https://github.com/mdmaas) <sub>&#64;mdmaas</sub> | **71** | 31 | <sub>Argentina</sub> |
+| 738 | [Matias Bontempo](https://github.com/matiasbontempo) <sub>&#64;matiasbontempo</sub> | **71** | 28 | <sub>Buenos Aires, Argentina</sub> |
+| 739 | [Facu](https://github.com/FacuSecX) <sub>&#64;FacuSecX</sub> | **71** | 25 | <sub>Argentina</sub> |
+| 740 | [Necsoft](https://github.com/necsoft) <sub>&#64;necsoft</sub> | **71** | 24 | <sub>Argentina</sub> |
+| 741 | [Luis Argerich](https://github.com/lrargerich) <sub>&#64;lrargerich</sub> | **71** | 22 | <sub>Buenos Aires, Argentina</sub> |
+| 742 | [Tamara Piccinni](https://github.com/TamaraPiccinni) <sub>&#64;TamaraPiccinni</sub> | **71** | 22 | <sub>Córdoba Argentina</sub> |
+| 743 | [Adrian Werle](https://github.com/adrianwerle) <sub>&#64;adrianwerle</sub> | **71** | 19 | <sub>Argentina</sub> |
+| 744 | [BenjaTK](https://github.com/BenjaTK) <sub>&#64;BenjaTK</sub> | **71** | 19 | <sub>Argentina</sub> |
+| 745 | [Flor](https://github.com/Flor91) <sub>&#64;Flor91</sub> | **71** | 19 | <sub>Buenos Aires, Argentina</sub> |
+| 746 | [Luciano Treachi](https://github.com/LucianoTreachi) <sub>&#64;LucianoTreachi</sub> | **71** | 19 | <sub>Córdoba, Argentina</sub> |
+| 747 | [Matías Benary](https://github.com/matiasbenary) <sub>&#64;matiasbenary</sub> | **70** | 166 | <sub>Buenos Aires, Argentina</sub> |
+| 748 | [Luis Videla](https://github.com/luisvid) <sub>&#64;luisvid</sub> | **70** | 80 | <sub>Mendoza, Argentina</sub> |
 | 749 | [Arturo Busleiman aka Buanzo](https://github.com/buanzo) <sub>&#64;buanzo</sub> | **70** | 60 | <sub>Buenos Aires, Argentina</sub> |
 | 750 | [Alejandro Hernández](https://github.com/picanteverde) <sub>&#64;picanteverde</sub> | **70** | 58 | <sub>Córdoba Argentina</sub> |
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

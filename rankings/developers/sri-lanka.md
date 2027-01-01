@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/thenuka99"><img src="https://avatars.githubusercontent.com/u/65975721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenuka99"><b>Janith Thenuka Herath</b></a><br><sub>&#64;thenuka99</sub></td>
 <td align="right"><b>220</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Dehiwala-Mount Lavinia ,Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -606,14 +606,14 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/sihina3436"><img src="https://avatars.githubusercontent.com/u/140624453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sihina3436"><b>H.K.Sihina Nimnada</b></a><br><sub>&#64;sihina3436</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>207</b></td>
 <td align="right">32</td>
 <td><sub>Matara Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/charithmadhuranga"><img src="https://avatars.githubusercontent.com/u/23694205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charithmadhuranga"><b>Proto Vision Lab</b></a><br><sub>&#64;charithmadhuranga</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">846</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -926,10 +926,10 @@
 | 284 | [Fathima Nufla](https://github.com/FathimaNufla2000) <sub>&#64;FathimaNufla2000</sub> | **89** | 39 | <sub>Ampara District , Eastern Provi…</sub> |
 | 285 | [Lakshan Perera](https://github.com/0xlakshan) <sub>&#64;0xlakshan</sub> | **88** | 98 | <sub>🏝️ Colombo , Sri Lanka</sub> |
 | 286 | [Pubudu Wanigasekara](https://github.com/pubuduwanigasekara) <sub>&#64;pubuduwanigasekara</sub> | **87** | 103 | <sub>Colombo, Sri Lanka</sub> |
-| 287 | [Janindu Lokitha](https://github.com/jlokitha) <sub>&#64;jlokitha</sub> | **87** | 22 | <sub>Sri Lanka</sub> |
-| 288 | [Pasindu Dilshan](https://github.com/alwaysPasindu) <sub>&#64;alwaysPasindu</sub> | **87** | 20 | <sub>Sri Lanka</sub> |
-| 289 | [Thushan Vithana](https://github.com/thushanvithana) <sub>&#64;thushanvithana</sub> | **86** | 97 | <sub>Sri Lanka</sub> |
-| 290 | [Hashika Maduranga](https://github.com/hashika2) <sub>&#64;hashika2</sub> | **86** | 91 | <sub>Galle, Sri Lanka</sub> |
+| 287 | [Hashika Maduranga](https://github.com/hashika2) <sub>&#64;hashika2</sub> | **87** | 91 | <sub>Galle, Sri Lanka</sub> |
+| 288 | [Janindu Lokitha](https://github.com/jlokitha) <sub>&#64;jlokitha</sub> | **87** | 22 | <sub>Sri Lanka</sub> |
+| 289 | [Pasindu Dilshan](https://github.com/alwaysPasindu) <sub>&#64;alwaysPasindu</sub> | **87** | 20 | <sub>Sri Lanka</sub> |
+| 290 | [Thushan Vithana](https://github.com/thushanvithana) <sub>&#64;thushanvithana</sub> | **86** | 97 | <sub>Sri Lanka</sub> |
 | 291 | [Anjula Shanaka](https://github.com/anjula-sack) <sub>&#64;anjula-sack</sub> | **86** | 90 | <sub>Sri Lanka</sub> |
 | 292 | [Srimal Fernando](https://github.com/srimalonline) <sub>&#64;srimalonline</sub> | **86** | 80 | <sub>Sri Lanka</sub> |
 | 293 | [S. T. Jayaweera](https://github.com/SupunJayaweera) <sub>&#64;SupunJayaweera</sub> | **86** | 56 | <sub>Western Province, Negombo, Sri…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

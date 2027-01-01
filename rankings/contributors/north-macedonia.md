@@ -558,8 +558,8 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/Marioboseski"><img src="https://avatars.githubusercontent.com/u/210702933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marioboseski"><b>Mario Boseski</b></a><br><sub>&#64;Marioboseski · 0 followers</sub></td>
-<td align="right"><b>477</b></td>
-<td align="right">456</td>
+<td align="right"><b>476</b></td>
+<td align="right">455</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -702,8 +702,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/Dimitar-04"><img src="https://avatars.githubusercontent.com/u/157629018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dimitar-04"><b>Dimitar Arsov</b></a><br><sub>&#64;Dimitar-04 · 15 followers</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">384</td>
+<td align="right"><b>401</b></td>
+<td align="right">386</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -944,21 +944,21 @@
 | 108 | [Vladimir Lazarevski](https://github.com/lazyvlad) <sub>&#64;lazyvlad</sub> | **301** | 300 | 1 | 0 | 0 |
 | 109 | [RobertGjoshevski](https://github.com/RobertGjoshevski) <sub>&#64;RobertGjoshevski</sub> | **300** | 276 | 7 | 0 | 0 |
 | 110 | [Stefan Bojkovski](https://github.com/xStephx) <sub>&#64;xStephx</sub> | **286** | 286 | 0 | 0 | 0 |
-| 111 | [filipmazev](https://github.com/filipmazev) <sub>&#64;filipmazev</sub> | **278** | 277 | 0 | 0 | 0 |
-| 112 | [Bojan Angjelkoski](https://github.com/bangjelkoski) <sub>&#64;bangjelkoski</sub> | **277** | 222 | 24 | 31 | 0 |
-| 113 | [Angel Stojmanovski](https://github.com/CubicActivity) <sub>&#64;CubicActivity</sub> | **275** | 267 | 0 | 0 | 0 |
-| 114 | [Antonio Trajkovski](https://github.com/AntonioT5) <sub>&#64;AntonioT5</sub> | **275** | 263 | 0 | 0 | 0 |
-| 115 | [Dimitar Georgievski](https://github.com/DimitarGeorgievski) <sub>&#64;DimitarGeorgievski</sub> | **270** | 246 | 6 | 0 | 10 |
-| 116 | [Gorazd](https://github.com/gotch27) <sub>&#64;gotch27</sub> | **269** | 236 | 14 | 0 | 1 |
-| 117 | [Stefan Kajchevski](https://github.com/stefank3) <sub>&#64;stefank3</sub> | **267** | 154 | 106 | 0 | 0 |
-| 118 | [Daniel Kostoski](https://github.com/Dkostoski30) <sub>&#64;Dkostoski30</sub> | **266** | 256 | 5 | 0 | 0 |
-| 119 | [Ljupcho Atanasov](https://github.com/AtanasovCode) <sub>&#64;AtanasovCode</sub> | **265** | 253 | 0 | 0 | 0 |
-| 120 | [Darko](https://github.com/darkoatanasovski) <sub>&#64;darkoatanasovski</sub> | **261** | 93 | 122 | 46 | 0 |
-| 121 | [Ilija Vishinov](https://github.com/ilijavishinov) <sub>&#64;ilijavishinov</sub> | **260** | 245 | 2 | 0 | 0 |
-| 122 | [Bojan Dulevski](https://github.com/BojanDulevski) <sub>&#64;BojanDulevski</sub> | **260** | 229 | 14 | 0 | 1 |
-| 123 | [Rste Panovski](https://github.com/ristep) <sub>&#64;ristep</sub> | **254** | 250 | 4 | 0 | 0 |
-| 124 | [Adrijan Mitrov](https://github.com/adrijan9) <sub>&#64;adrijan9</sub> | **251** | 244 | 2 | 0 | 0 |
-| 125 | [David Anastasov](https://github.com/davidanastasov) <sub>&#64;davidanastasov</sub> | **249** | 166 | 8 | 9 | 63 |
+| 111 | [David Anastasov](https://github.com/davidanastasov) <sub>&#64;davidanastasov</sub> | **286** | 192 | 17 | 9 | 64 |
+| 112 | [filipmazev](https://github.com/filipmazev) <sub>&#64;filipmazev</sub> | **278** | 277 | 0 | 0 | 0 |
+| 113 | [Bojan Angjelkoski](https://github.com/bangjelkoski) <sub>&#64;bangjelkoski</sub> | **277** | 222 | 24 | 31 | 0 |
+| 114 | [Angel Stojmanovski](https://github.com/CubicActivity) <sub>&#64;CubicActivity</sub> | **275** | 267 | 0 | 0 | 0 |
+| 115 | [Antonio Trajkovski](https://github.com/AntonioT5) <sub>&#64;AntonioT5</sub> | **275** | 263 | 0 | 0 | 0 |
+| 116 | [Dimitar Georgievski](https://github.com/DimitarGeorgievski) <sub>&#64;DimitarGeorgievski</sub> | **270** | 246 | 6 | 0 | 10 |
+| 117 | [Gorazd](https://github.com/gotch27) <sub>&#64;gotch27</sub> | **269** | 236 | 14 | 0 | 1 |
+| 118 | [Stefan Kajchevski](https://github.com/stefank3) <sub>&#64;stefank3</sub> | **267** | 154 | 106 | 0 | 0 |
+| 119 | [Daniel Kostoski](https://github.com/Dkostoski30) <sub>&#64;Dkostoski30</sub> | **266** | 256 | 5 | 0 | 0 |
+| 120 | [Ljupcho Atanasov](https://github.com/AtanasovCode) <sub>&#64;AtanasovCode</sub> | **265** | 253 | 0 | 0 | 0 |
+| 121 | [Darko](https://github.com/darkoatanasovski) <sub>&#64;darkoatanasovski</sub> | **261** | 93 | 122 | 46 | 0 |
+| 122 | [Ilija Vishinov](https://github.com/ilijavishinov) <sub>&#64;ilijavishinov</sub> | **260** | 245 | 2 | 0 | 0 |
+| 123 | [Bojan Dulevski](https://github.com/BojanDulevski) <sub>&#64;BojanDulevski</sub> | **260** | 229 | 14 | 0 | 1 |
+| 124 | [Rste Panovski](https://github.com/ristep) <sub>&#64;ristep</sub> | **254** | 250 | 4 | 0 | 0 |
+| 125 | [Adrijan Mitrov](https://github.com/adrijan9) <sub>&#64;adrijan9</sub> | **251** | 244 | 2 | 0 | 0 |
 | 126 | [ViksaaSkool](https://github.com/ViksaaSkool) <sub>&#64;ViksaaSkool</sub> | **243** | 188 | 48 | 0 | 1 |
 | 127 | [Slavcho Mickovski](https://github.com/slavcho-m) <sub>&#64;slavcho-m</sub> | **242** | 233 | 5 | 0 | 0 |
 | 128 | [Filip](https://github.com/0x96f) <sub>&#64;0x96f</sub> | **242** | 218 | 7 | 0 | 2 |
@@ -1006,10 +1006,10 @@
 | 170 | [Viktor Kuzmanov](https://github.com/ViktorKuzmanov) <sub>&#64;ViktorKuzmanov</sub> | **176** | 162 | 0 | 0 | 0 |
 | 171 | [Denis Aleksandrov](https://github.com/denal05) <sub>&#64;denal05</sub> | **175** | 168 | 0 | 0 | 1 |
 | 172 | [Marko Ivanovski](https://github.com/Marko-Ivanovski) <sub>&#64;Marko-Ivanovski</sub> | **174** | 151 | 14 | 0 | 0 |
-| 173 | [Boris Djotov](https://github.com/borisdz) <sub>&#64;borisdz</sub> | **174** | 49 | 17 | 0 | 103 |
-| 174 | [Claxten](https://github.com/claxten10) <sub>&#64;claxten10</sub> | **171** | 160 | 4 | 0 | 1 |
-| 175 | [Evgenija](https://github.com/popchanovska) <sub>&#64;popchanovska</sub> | **171** | 141 | 20 | 0 | 0 |
-| 176 | [David Dukoski](https://github.com/ddukoski) <sub>&#64;ddukoski</sub> | **171** | 114 | 29 | 19 | 5 |
+| 173 | [Claxten](https://github.com/claxten10) <sub>&#64;claxten10</sub> | **171** | 160 | 4 | 0 | 1 |
+| 174 | [Evgenija](https://github.com/popchanovska) <sub>&#64;popchanovska</sub> | **171** | 141 | 20 | 0 | 0 |
+| 175 | [David Dukoski](https://github.com/ddukoski) <sub>&#64;ddukoski</sub> | **171** | 114 | 29 | 19 | 5 |
+| 176 | [Boris Djotov](https://github.com/borisdz) <sub>&#64;borisdz</sub> | **169** | 45 | 17 | 0 | 103 |
 | 177 | [nikola.nnaumovski](https://github.com/NikolaGoranNaumovski) <sub>&#64;NikolaGoranNaumovski</sub> | **168** | 56 | 66 | 42 | 0 |
 | 178 | [Yiğit Dellaloğlu](https://github.com/yigitdellaloglu) <sub>&#64;yigitdellaloglu</sub> | **167** | 159 | 2 | 0 | 0 |
 | 179 | [LATIVM](https://github.com/bng0401974-eng) <sub>&#64;bng0401974-eng</sub> | **167** | 149 | 0 | 0 | 0 |
@@ -1902,7 +1902,7 @@
 | 6 | [Boro Sitnikovski](https://github.com/bor0) <sub>&#64;bor0</sub> | **150** | #15 |
 | 7 | [Mahmut](https://github.com/mahmutmft) <sub>&#64;mahmutmft</sub> | **114** | #29 |
 | 8 | [asanaliov](https://github.com/asanaliov) <sub>&#64;asanaliov</sub> | **110** | #25 |
-| 9 | [Boris Djotov](https://github.com/borisdz) <sub>&#64;borisdz</sub> | **103** | #173 |
+| 9 | [Boris Djotov](https://github.com/borisdz) <sub>&#64;borisdz</sub> | **103** | #176 |
 | 10 | [Darko Bozhinovski](https://github.com/DBozhinovski) <sub>&#64;DBozhinovski</sub> | **77** | #62 |
 
 </details>
@@ -1911,7 +1911,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,333 of 2,129 discovered developers (796 awaiting measurement).
+- **Measured:** 1,333 of 2,127 discovered developers (794 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 31 Dec 2026.

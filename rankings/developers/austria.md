@@ -831,8 +831,8 @@
 | 197 | [Dave Cottlehuber](https://github.com/dch) <sub>&#64;dch</sub> | **223** | 110 | <sub>Vienna, Austria</sub> |
 | 198 | [Manfred Moitzi](https://github.com/mozman) <sub>&#64;mozman</sub> | **221** | 13 | <sub>Austria</sub> |
 | 199 | [Peter Kofler](https://github.com/codecop) <sub>&#64;codecop</sub> | **220** | 123 | <sub>Austria</sub> |
-| 200 | [Alexander Musichen](https://github.com/musichen) <sub>&#64;musichen</sub> | **220** | 98 | <sub>Austria, Vienna</sub> |
-| 201 | [Christoph](https://github.com/auchri) <sub>&#64;auchri</sub> | **220** | 22 | <sub>Austria</sub> |
+| 200 | [Christoph](https://github.com/auchri) <sub>&#64;auchri</sub> | **220** | 22 | <sub>Austria</sub> |
+| 201 | [Alexander Musichen](https://github.com/musichen) <sub>&#64;musichen</sub> | **219** | 98 | <sub>Austria, Vienna</sub> |
 | 202 | [Berkay Alan](https://github.com/berkayalan) <sub>&#64;berkayalan</sub> | **219** | 30 | <sub>Vienna</sub> |
 | 203 | [ㅤ ㅤ](https://github.com/pitbleh) <sub>&#64;pitbleh</sub> | **219** | 2 | <sub>Vie/Safe</sub> |
 | 204 | [Viktor Hofer](https://github.com/ViktorHofer) <sub>&#64;ViktorHofer</sub> | **217** | 116 | <sub>Austria, Europe</sub> |
@@ -851,9 +851,9 @@
 | 217 | [Günter Obiltschnig](https://github.com/obiltschnig) <sub>&#64;obiltschnig</sub> | **208** | 14 | <sub>Carinthia, Austria</sub> |
 | 218 | [Julian Rubisch](https://github.com/julianrubisch) <sub>&#64;julianrubisch</sub> | **207** | 195 | <sub>Vienna, Austria</sub> |
 | 219 | [Andreas Klinger](https://github.com/andreasklinger) <sub>&#64;andreasklinger</sub> | **206** | 17 | <sub>Vienna</sub> |
-| 220 | [Arthur Ficial](https://github.com/Arthur-Ficial) <sub>&#64;Arthur-Ficial</sub> | **204** | 37 | <sub>Vienna, Austria</sub> |
-| 221 | [Andreas Happe](https://github.com/andreashappe) <sub>&#64;andreashappe</sub> | **204** | 16 | <sub>Vienna, Austria, Europe</sub> |
-| 222 | [Thomas Pöchtrager](https://github.com/tpoechtrager) <sub>&#64;tpoechtrager</sub> | **203** | 57 | <sub>Austria</sub> |
+| 220 | [Thomas Pöchtrager](https://github.com/tpoechtrager) <sub>&#64;tpoechtrager</sub> | **204** | 57 | <sub>Austria</sub> |
+| 221 | [Arthur Ficial](https://github.com/Arthur-Ficial) <sub>&#64;Arthur-Ficial</sub> | **204** | 37 | <sub>Vienna, Austria</sub> |
+| 222 | [Andreas Happe](https://github.com/andreashappe) <sub>&#64;andreashappe</sub> | **204** | 16 | <sub>Vienna, Austria, Europe</sub> |
 | 223 | [Meinrad Recheis](https://github.com/henon) <sub>&#64;henon</sub> | **202** | 71 | <sub>Austria</sub> |
 | 224 | [Mario Hahn](https://github.com/mariohahn) <sub>&#64;mariohahn</sub> | **202** | 40 | <sub>Vienna</sub> |
 | 225 | [Michael Egger](https://github.com/gcarq) <sub>&#64;gcarq</sub> | **201** | 36 | <sub>Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

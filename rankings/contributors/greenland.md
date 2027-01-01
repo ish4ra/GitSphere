@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>57</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>57</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ibdj"><img src="https://avatars.githubusercontent.com/u/33222877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibdj"><b>ibdj</b></a><br><sub>&#64;ibdj · 0 followers</sub></td>
-<td align="right"><b>666</b></td>
-<td align="right">661</td>
+<td align="right"><b>653</b></td>
+<td align="right">648</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ProjectAtlantis-dev"><img src="https://avatars.githubusercontent.com/u/16494473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProjectAtlantis-dev"><b>hello kitty</b></a><br><sub>&#64;ProjectAtlantis-dev · 5 followers</sub></td>
-<td align="right"><b>280</b></td>
-<td align="right">271</td>
+<td align="right"><b>305</b></td>
+<td align="right">295</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

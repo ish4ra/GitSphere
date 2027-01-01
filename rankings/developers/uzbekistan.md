@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/cristianoronaldo22092011-dev"><img src="https://avatars.githubusercontent.com/u/226124205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristianoronaldo22092011-dev"><b>Asadbek&#95;cw</b></a><br><sub>&#64;cristianoronaldo22092011-dev</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">8</td>
 <td><sub>Uzbekistan, Namangan</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/amriddin26"><img src="https://avatars.githubusercontent.com/u/136697714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amriddin26"><b>Amriddin Jo&#39;rayev</b></a><br><sub>&#64;amriddin26</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">29</td>
 <td><sub>O&#39;zbekiston</sub></td>
 </tr>
@@ -779,7 +779,7 @@
 | 145 | [Ogabek](https://github.com/DevOgabek) <sub>&#64;DevOgabek</sub> | **95** | 12 | <sub>Uzbekistan</sub> |
 | 146 | [jamikdev](https://github.com/jamikdev) <sub>&#64;jamikdev</sub> | **94** | 11 | <sub>Uzbekistan</sub> |
 | 147 | [Bekhruz Nutfilloev](https://github.com/bnutfilloyev) <sub>&#64;bnutfilloyev</sub> | **93** | 75 | <sub>Tashkent, Uzbekistan</sub> |
-| 148 | [Sardor Sohinazarov](https://github.com/SardorSohinazarov) <sub>&#64;SardorSohinazarov</sub> | **93** | 74 | <sub>Tashkent &#124; Uzbekistan</sub> |
+| 148 | [Sardor Sohinazarov](https://github.com/SardorSohinazarov) <sub>&#64;SardorSohinazarov</sub> | **93** | 73 | <sub>Tashkent &#124; Uzbekistan</sub> |
 | 149 | [Kamronbek Osimjonov](https://github.com/kamronbek29) <sub>&#64;kamronbek29</sub> | **92** | 36 | <sub>Tashkent, Uzbekistan</sub> |
 | 150 | [Abdukhoshimov Khondamir](https://github.com/iCloudBMX) <sub>&#64;iCloudBMX</sub> | **91** | 37 | <sub>Tashkent, Uzbekistan</sub> |
 | 151 | [Davronmirzayev Asadbek](https://github.com/neymarjunior11jr22-hub) <sub>&#64;neymarjunior11jr22-hub</sub> | **91** | 1 | <sub>Namangan</sub> |
@@ -791,8 +791,8 @@
 | 157 | [Yako](https://github.com/yakohere) <sub>&#64;yakohere</sub> | **87** | 26 | <sub>Uzbekistan</sub> |
 | 158 | [Dilshod Gaibnazarov](https://github.com/dilshod-gaibnazarov) <sub>&#64;dilshod-gaibnazarov</sub> | **87** | 2 | <sub>Tashkent, Uzbekistan</sub> |
 | 159 | [Arslonbek Alimbayev](https://github.com/arslonbekXX) <sub>&#64;arslonbekXX</sub> | **85** | 51 | <sub>Uzbekistan</sub> |
-| 160 | [Azizbek Rahimjonov](https://github.com/azizbekrakhimjonov) <sub>&#64;azizbekrakhimjonov</sub> | **84** | 118 | <sub>Namangan</sub> |
-| 161 | [Sardor](https://github.com/Tojimurodovsardor25) <sub>&#64;Tojimurodovsardor25</sub> | **84** | 46 | <sub>Uzbekistan</sub> |
+| 160 | [Sardor](https://github.com/Tojimurodovsardor25) <sub>&#64;Tojimurodovsardor25</sub> | **85** | 46 | <sub>Uzbekistan</sub> |
+| 161 | [Azizbek Rahimjonov](https://github.com/azizbekrakhimjonov) <sub>&#64;azizbekrakhimjonov</sub> | **84** | 118 | <sub>Namangan</sub> |
 | 162 | [Abdurasulov Akbarjon](https://github.com/Abdurasuloff) <sub>&#64;Abdurasuloff</sub> | **84** | 39 | <sub>Fergana, Uzbekistan</sub> |
 | 163 | [Adkhambek](https://github.com/MrAdkhambek) <sub>&#64;MrAdkhambek</sub> | **84** | 31 | <sub>Uzbekistan Tashkent</sub> |
 | 164 | [Urinboeva Dilbar](https://github.com/udilbar) <sub>&#64;udilbar</sub> | **83** | 176 | <sub>Tashkent, Uzbekistan</sub> |
@@ -989,7 +989,7 @@
 | 347 | [Diyorbek](https://github.com/diotimmee) <sub>&#64;diotimmee</sub> | **43** | 10 | <sub>Uzbekistan Tashkent</sub> |
 | 348 | [Javohirbek](https://github.com/javokhirbekmakhmudov) <sub>&#64;javokhirbekmakhmudov</sub> | **43** | 0 | <sub>Tashkent, Uzbekistan</sub> |
 | 349 | [SarvarKhalimov](https://github.com/SarvarKh) <sub>&#64;SarvarKh</sub> | **42** | 139 | <sub>Uzbekistan</sub> |
-| 350 | [Diyorbek Olimov](https://github.com/diyorbek0309) <sub>&#64;diyorbek0309</sub> | **42** | 73 | <sub>Urgench, Uzbekistan</sub> |
+| 350 | [Diyorbek Olimov](https://github.com/diyorbek0309) <sub>&#64;diyorbek0309</sub> | **42** | 74 | <sub>Urgench, Uzbekistan</sub> |
 | 351 | [Asadbek](https://github.com/aad05) <sub>&#64;aad05</sub> | **42** | 68 | <sub>Uzbekistan, Namangan</sub> |
 | 352 | [Mirafzal Shavkatov](https://github.com/mirafzal) <sub>&#64;mirafzal</sub> | **42** | 65 | <sub>Tashkent, Uzbekistan</sub> |
 | 353 | [Elbekjon](https://github.com/KhayitboevElbekjon) <sub>&#64;KhayitboevElbekjon</sub> | **42** | 31 | <sub>Uzbekistan,Fergana,Kokand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 26 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

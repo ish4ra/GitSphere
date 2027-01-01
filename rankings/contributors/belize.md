@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/JerryHamm"><img src="https://avatars.githubusercontent.com/u/106247774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryHamm"><b>Jeremiah Hammond</b></a><br><sub>&#64;JerryHamm · 3 followers</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">200</td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">23</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/ezlosswm"><img src="https://avatars.githubusercontent.com/u/80317213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezlosswm"><b>Carlos Gomez</b></a><br><sub>&#64;ezlosswm · 3 followers</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">190</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/TheGhostly41"><img src="https://avatars.githubusercontent.com/u/115301798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheGhostly41"><b>Jose Urbina</b></a><br><sub>&#64;TheGhostly41 · 1 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">184</td>
@@ -133,7 +142,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/alvarohulse"><img src="https://avatars.githubusercontent.com/u/67383925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarohulse"><b>Alvaro Hulse</b></a><br><sub>&#64;alvarohulse · 0 followers</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">1</td>
@@ -142,7 +151,7 @@
 <td align="right">70</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Redfooxx"><img src="https://avatars.githubusercontent.com/u/128202068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Redfooxx"><b>Andre L Castillo</b></a><br><sub>&#64;Redfooxx · 0 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">146</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ReynerioSamos"><img src="https://avatars.githubusercontent.com/u/132478955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReynerioSamos"><b>Reynerio Samos</b></a><br><sub>&#64;ReynerioSamos · 0 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">101</td>
@@ -160,7 +169,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/OGhureviowner-eng"><img src="https://avatars.githubusercontent.com/u/246770708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OGhureviowner-eng"><b>OGhurevi</b></a><br><sub>&#64;OGhureviowner-eng · 0 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">97</td>
@@ -169,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Anivia1337"><img src="https://avatars.githubusercontent.com/u/102522579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anivia1337"><b>Me</b></a><br><sub>&#64;Anivia1337 · 3 followers</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">89</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/raycadle"><img src="https://avatars.githubusercontent.com/u/93884664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raycadle"><b>Ray Cadle</b></a><br><sub>&#64;raycadle · 7 followers</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">101</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/JennineHamilton"><img src="https://avatars.githubusercontent.com/u/114506752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JennineHamilton"><b>Jennine Hamilton</b></a><br><sub>&#64;JennineHamilton · 0 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">103</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Luser101"><img src="https://avatars.githubusercontent.com/u/228629536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luser101"><b>Adrian Allan Morris</b></a><br><sub>&#64;Luser101 · 0 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">87</td>
@@ -205,22 +214,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/kylealibz"><img src="https://avatars.githubusercontent.com/u/321680917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kylealibz"><b>Kyle Ali</b></a><br><sub>&#64;kylealibz · 0 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">69</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/JerryHamm"><img src="https://avatars.githubusercontent.com/u/106247774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerryHamm"><b>Jeremiah Hammond</b></a><br><sub>&#64;JerryHamm · 3 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">38</td>
-<td align="right">20</td>
-<td align="right">0</td>
-<td align="right">23</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -982,12 +982,12 @@
 | 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **493** | #1 |
 | 🥈 | [Karl Hulse](https://github.com/Kx96xx) <sub>&#64;Kx96xx</sub> | **214** | #6 |
 | 🥉 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **187** | #5 |
-| 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **107** | #13 |
+| 4 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **107** | #14 |
 | 5 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **54** | #4 |
 | 6 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **53** | #8 |
 | 7 | [Jim Idle](https://github.com/jimidle) <sub>&#64;jimidle</sub> | **24** | #23 |
 | 8 | [Teryn-Guzman](https://github.com/Teryn-Guzman) <sub>&#64;Teryn-Guzman</sub> | **21** | #9 |
-| 9 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **20** | #22 |
+| 9 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **21** | #11 |
 | 10 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **19** | #7 |
 
 </details>
@@ -1002,7 +1002,7 @@
 | 🥉 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **3** | #2 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **1** | #5 |
 | 5 | [Jennessa Sierra](https://github.com/jennxsierra) <sub>&#64;jennxsierra</sub> | **1** | #10 |
-| 6 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **1** | #13 |
+| 6 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **1** | #14 |
 
 </details>
 
@@ -1012,15 +1012,15 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Compot Developer](https://github.com/compot-dev) <sub>&#64;compot-dev</sub> | **396** | #1 |
-| 🥈 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **70** | #13 |
+| 🥈 | [Alvaro Hulse](https://github.com/alvarohulse) <sub>&#64;alvarohulse</sub> | **70** | #14 |
 | 🥉 | [kris](https://github.com/krispyre) <sub>&#64;krispyre</sub> | **45** | #4 |
 | 4 | [Carlos Freund](https://github.com/happyherp) <sub>&#64;happyherp</sub> | **37** | #5 |
 | 5 | [Ingenious AI](https://github.com/Iceman2050) <sub>&#64;Iceman2050</sub> | **35** | #7 |
 | 6 | [CharliePlett](https://github.com/CharliePlett) <sub>&#64;CharliePlett</sub> | **32** | #29 |
-| 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **23** | #22 |
+| 7 | [Jeremiah Hammond](https://github.com/JerryHamm) <sub>&#64;JerryHamm</sub> | **23** | #11 |
 | 8 | [Andres Hung](https://github.com/andreshungbz) <sub>&#64;andreshungbz</sub> | **8** | #2 |
 | 9 | [Immanuel Daviel A. Garcia](https://github.com/AlexDev404) <sub>&#64;AlexDev404</sub> | **7** | #8 |
-| 10 | [Reynerio Samos](https://github.com/ReynerioSamos) <sub>&#64;ReynerioSamos</sub> | **7** | #15 |
+| 10 | [Reynerio Samos](https://github.com/ReynerioSamos) <sub>&#64;ReynerioSamos</sub> | **7** | #16 |
 
 </details>
 

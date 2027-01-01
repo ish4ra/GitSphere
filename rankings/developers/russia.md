@@ -877,11 +877,11 @@
 | 243 | [Leon KL](https://github.com/le0nklcpp) <sub>&#64;le0nklcpp</sub> | **221** | 11 | <sub>Russia</sub> |
 | 244 | [Vitaliy](https://github.com/kuviman) <sub>&#64;kuviman</sub> | **220** | 154 | <sub>Saratov, Russia</sub> |
 | 245 | [Andrey Sozykin](https://github.com/sozykin) <sub>&#64;sozykin</sub> | **220** | 16 | <sub>Yekaterinburg, Russia</sub> |
-| 246 | [Bulat-Ziganshin](https://github.com/Bulat-Ziganshin) <sub>&#64;Bulat-Ziganshin</sub> | **219** | 47 | <sub>Moscow</sub> |
+| 246 | [Bulat-Ziganshin](https://github.com/Bulat-Ziganshin) <sub>&#64;Bulat-Ziganshin</sub> | **218** | 47 | <sub>Moscow</sub> |
 | 247 | [Adam Jafarov](https://github.com/theVakhovskeIsTaken) <sub>&#64;theVakhovskeIsTaken</sub> | **216** | 14 | <sub>Moscow, Russia</sub> |
-| 248 | [Sergey Mashkov](https://github.com/cy6erGn0m) <sub>&#64;cy6erGn0m</sub> | **215** | 99 | <sub>Russia, Saint-Petersburg</sub> |
-| 249 | [Grigory Dryapak](https://github.com/disintegration) <sub>&#64;disintegration</sub> | **215** | 6 | <sub>Moscow, Russia</sub> |
-| 250 | [Valentin V. Bartenev](https://github.com/VBart) <sub>&#64;VBart</sub> | **215** | 5 | <sub>Moscow, Russia</sub> |
+| 248 | [Valentin V. Bartenev](https://github.com/VBart) <sub>&#64;VBart</sub> | **216** | 5 | <sub>Moscow, Russia</sub> |
+| 249 | [Sergey Mashkov](https://github.com/cy6erGn0m) <sub>&#64;cy6erGn0m</sub> | **215** | 99 | <sub>Russia, Saint-Petersburg</sub> |
+| 250 | [Grigory Dryapak](https://github.com/disintegration) <sub>&#64;disintegration</sub> | **215** | 6 | <sub>Moscow, Russia</sub> |
 
 </details>
 
@@ -898,10 +898,10 @@
 | 256 | [Anna Blok](https://github.com/annblok) <sub>&#64;annblok</sub> | **210** | 40 | <sub>Yekaterinburg, Russia</sub> |
 | 257 | [AleksandraAleksandrovna](https://github.com/AleksandraAleksandrovna) <sub>&#64;AleksandraAleksandrovna</sub> | **210** | 33 | <sub>MOSCOW, RUSSIAN</sub> |
 | 258 | [Roman Vasilev](https://github.com/unlight) <sub>&#64;unlight</sub> | **209** | 312 | <sub>Saratov, Russia</sub> |
-| 259 | [Sergey Kuzyukov](https://github.com/bestdeejay-design) <sub>&#64;bestdeejay-design</sub> | **209** | 89 | <sub>St. Petersburg, Russia</sub> |
-| 260 | [IgorTimofeev](https://github.com/IgorTimofeev) <sub>&#64;IgorTimofeev</sub> | **209** | 77 | <sub>Saint-Petersburg</sub> |
-| 261 | [Artem Zhiganov](https://github.com/SnowVolf) <sub>&#64;SnowVolf</sub> | **209** | 50 | <sub>Salair, Russia</sub> |
-| 262 | [Aleksander Milenkin](https://github.com/a-milenkin) <sub>&#64;a-milenkin</sub> | **208** | 94 | <sub>Moscow</sub> |
+| 259 | [IgorTimofeev](https://github.com/IgorTimofeev) <sub>&#64;IgorTimofeev</sub> | **209** | 77 | <sub>Saint-Petersburg</sub> |
+| 260 | [Artem Zhiganov](https://github.com/SnowVolf) <sub>&#64;SnowVolf</sub> | **209** | 50 | <sub>Salair, Russia</sub> |
+| 261 | [Aleksander Milenkin](https://github.com/a-milenkin) <sub>&#64;a-milenkin</sub> | **208** | 94 | <sub>Moscow</sub> |
+| 262 | [Sergey Kuzyukov](https://github.com/bestdeejay-design) <sub>&#64;bestdeejay-design</sub> | **208** | 89 | <sub>St. Petersburg, Russia</sub> |
 | 263 | [Denis Kuzmin](https://github.com/3F) <sub>&#64;3F</sub> | **208** | 57 | <sub>Moscow, Russia</sub> |
 | 264 | [Moonglow](https://github.com/moonglow) <sub>&#64;moonglow</sub> | **208** | 12 | <sub>Russian Federation</sub> |
 | 265 | [Denis Efremov](https://github.com/Piterden) <sub>&#64;Piterden</sub> | **207** | 351 | <sub>Saint Petersburg, Russia</sub> |
@@ -910,8 +910,8 @@
 | 268 | [Anton Khlynovskiy](https://github.com/subzey) <sub>&#64;subzey</sub> | **206** | 119 | <sub>Rostov-on-Don, Russia</sub> |
 | 269 | [Pavel Durov](https://github.com/durov) <sub>&#64;durov</sub> | **206** | 0 | <sub>St. Petersburg, Russia</sub> |
 | 270 | [Zar Zakharov](https://github.com/Severenit) <sub>&#64;Severenit</sub> | **205** | 47 | <sub>St.Petersburg</sub> |
-| 271 | [Andrey Rezvov](https://github.com/hroff-1902) <sub>&#64;hroff-1902</sub> | **205** | 20 | <sub>Moscow</sub> |
-| 272 | [Filipp](https://github.com/Gyxer513) <sub>&#64;Gyxer513</sub> | **204** | 32 | <sub>Moscow</sub> |
+| 271 | [Filipp](https://github.com/Gyxer513) <sub>&#64;Gyxer513</sub> | **204** | 32 | <sub>Moscow</sub> |
+| 272 | [Andrey Rezvov](https://github.com/hroff-1902) <sub>&#64;hroff-1902</sub> | **204** | 20 | <sub>Moscow</sub> |
 | 273 | [Arkadiy Podtyazhkin](https://github.com/Arkadiy2907) <sub>&#64;Arkadiy2907</sub> | **204** | 15 | <sub>Saint Petersburg</sub> |
 | 274 | [Dmitriev Sergey](https://github.com/antirek) <sub>&#64;antirek</sub> | **203** | 535 | <sub>Krasnoyarsk</sub> |
 | 275 | [Anton Kholomiov](https://github.com/anton-k) <sub>&#64;anton-k</sub> | **203** | 83 | <sub>Russia, Moscow region, Podolsk</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

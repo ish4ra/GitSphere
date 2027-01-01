@@ -323,18 +323,18 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/Moses-com"><img src="https://avatars.githubusercontent.com/u/210231108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-com"><b>Moses Malou Majok</b></a><br><sub>&#64;Moses-com · 1 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">47</td>
+<td><a href="https://github.com/Tutgatluak-bol"><img src="https://avatars.githubusercontent.com/u/242669909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tutgatluak-bol"><b>Tut Gatluak-bol</b></a><br><sub>&#64;Tutgatluak-bol · 0 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Tutgatluak-bol"><img src="https://avatars.githubusercontent.com/u/242669909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tutgatluak-bol"><b>Tut Gatluak-bol</b></a><br><sub>&#64;Tutgatluak-bol · 0 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">51</td>
+<td><a href="https://github.com/Moses-com"><img src="https://avatars.githubusercontent.com/u/210231108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moses-com"><b>Moses Malou Majok</b></a><br><sub>&#64;Moses-com · 1 followers</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">47</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

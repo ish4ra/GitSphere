@@ -788,9 +788,9 @@
 | 154 | [Abdelrahman Astro](https://github.com/0xastro) <sub>&#64;0xastro</sub> | **38** | 83 | <sub>Luxembourg</sub> |
 | 155 | [David Tonhofer](https://github.com/dtonhofer) <sub>&#64;dtonhofer</sub> | **38** | 40 | <sub>Luxembourg</sub> |
 | 156 | [Yuri Golikov](https://github.com/meetmatt) <sub>&#64;meetmatt</sub> | **38** | 34 | <sub>Luxembourg</sub> |
-| 157 | [Sen](https://github.com/diptaraj23) <sub>&#64;diptaraj23</sub> | **38** | 29 | <sub>Luxembourg</sub> |
-| 158 | [Julien Del Piccolo](https://github.com/jdel) <sub>&#64;jdel</sub> | **38** | 19 | <sub>Luxembourg</sub> |
-| 159 | [Lukas.J.Han](https://github.com/lukasjhan) <sub>&#64;lukasjhan</sub> | **37** | 249 | <sub>Luxembourg / Luxembourg</sub> |
+| 157 | [Julien Del Piccolo](https://github.com/jdel) <sub>&#64;jdel</sub> | **38** | 19 | <sub>Luxembourg</sub> |
+| 158 | [Lukas.J.Han](https://github.com/lukasjhan) <sub>&#64;lukasjhan</sub> | **37** | 249 | <sub>Luxembourg / Luxembourg</sub> |
+| 159 | [Sen](https://github.com/diptaraj23) <sub>&#64;diptaraj23</sub> | **37** | 29 | <sub>Luxembourg</sub> |
 | 160 | [Okyanus Oral](https://github.com/OOkyanus) <sub>&#64;OOkyanus</sub> | **37** | 8 | <sub>Luxembourg</sub> |
 | 161 | [Othmane Mahfoud](https://github.com/othmane-mahfoud) <sub>&#64;othmane-mahfoud</sub> | **36** | 38 | <sub>Luxembourg</sub> |
 | 162 | [Kevin Gonzalez](https://github.com/typekev) <sub>&#64;typekev</sub> | **36** | 18 | <sub>Luxembourg</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,696 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,694 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

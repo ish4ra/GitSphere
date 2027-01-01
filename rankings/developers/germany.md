@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun</sub></td>
-<td align="right"><b>5,643</b></td>
+<td align="right"><b>5,642</b></td>
 <td align="right">552</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -1011,7 +1011,7 @@
 | 369 | [increpare](https://github.com/increpare) <sub>&#64;increpare</sub> | **772** | 176 | <sub>Berlin, Germany</sub> |
 | 370 | [Ingo Bürk](https://github.com/Airblader) <sub>&#64;Airblader</sub> | **772** | 69 | <sub>Munich, Germany</sub> |
 | 371 | [Marwan Al-Soltany](https://github.com/MarwanAlsoltany) <sub>&#64;MarwanAlsoltany</sub> | **772** | 21 | <sub>Germany</sub> |
-| 372 | [Mish Ushakov](https://github.com/mishushakov) <sub>&#64;mishushakov</sub> | **769** | 51 | <sub>Berlin, Germany</sub> |
+| 372 | [Mish Ushakov](https://github.com/mishushakov) <sub>&#64;mishushakov</sub> | **768** | 51 | <sub>Berlin, Germany</sub> |
 | 373 | [Burak Can](https://github.com/burakcan) <sub>&#64;burakcan</sub> | **767** | 77 | <sub>Berlin</sub> |
 | 374 | [Maksudur Rahman Maateen](https://github.com/maateen) <sub>&#64;maateen</sub> | **767** | 24 | <sub>Berlin, Germany</sub> |
 | 375 | [­Jason Prime](https://github.com/Brainhub24) <sub>&#64;Brainhub24</sub> | **765** | 1,393 | <sub>HAMBURG</sub> |

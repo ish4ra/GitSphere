@@ -5,12 +5,12 @@
 "roundStartedAt": "2026-12-18T04:35:47.037Z",
 "terms": {"count":46,"fingerprint":"46:15cdf55b"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Trinidad & Tobago","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T08:25:57.739Z","stats":{"pages":12}},
+"specIndex": 1,
+"active": {"term":"Trinidad & Tobago","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:59:01.009Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-24T11:13:50.064Z","completedAt":"2026-12-18T04:35:47.037Z","terms":46,"unresolved":0}
 ],
-"stats": {"requests":140,"pages":140,"accounts":2560},
-"updatedAt": "2026-12-18T04:35:47.037Z"
+"stats": {"requests":146,"pages":146,"accounts":2848},
+"updatedAt": "2027-01-01T11:59:01.009Z"
 }

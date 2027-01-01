@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/luffify"><img src="https://avatars.githubusercontent.com/u/59006366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luffify"><b>Bruce Li</b></a><br><sub>&#64;luffify · 1 followers</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">69</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/alvinkumar18"><img src="https://avatars.githubusercontent.com/u/180596260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvinkumar18"><b>Alvin Kumar</b></a><br><sub>&#64;alvinkumar18 · 19 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">104</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/chen941503216"><img src="https://avatars.githubusercontent.com/u/43461243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chen941503216"><b>XiangYuChen</b></a><br><sub>&#64;chen941503216 · 1 followers</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">83</td>
@@ -286,22 +295,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/NotPranshu"><img src="https://avatars.githubusercontent.com/u/95940915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NotPranshu"><b>Pranshu Ayush</b></a><br><sub>&#64;NotPranshu · 3 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">90</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/luffify"><img src="https://avatars.githubusercontent.com/u/59006366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luffify"><b>Bruce Li</b></a><br><sub>&#64;luffify · 1 followers</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">65</td>
-<td align="right">32</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1252,8 +1252,8 @@
 | 6 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **44** | #27 |
 | 7 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **40** | #12 |
 | 8 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #22 |
-| 9 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **32** | #3 |
-| 10 | [Bruce Li](https://github.com/luffify) <sub>&#64;luffify</sub> | **32** | #31 |
+| 9 | [Bruce Li](https://github.com/luffify) <sub>&#64;luffify</sub> | **36** | #28 |
+| 10 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **32** | #3 |
 
 </details>
 

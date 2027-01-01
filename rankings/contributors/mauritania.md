@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Zeini-23025"><img src="https://avatars.githubusercontent.com/u/191736460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeini-23025"><b>Zeini Cheikh</b></a><br><sub>&#64;Zeini-23025 · 202 followers</sub></td>
+<td><a href="https://github.com/Zeini-23025"><img src="https://avatars.githubusercontent.com/u/191736460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zeini-23025"><b>Zeini Cheikh</b></a><br><sub>&#64;Zeini-23025 · 203 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">262</td>
 <td align="right">49</td>

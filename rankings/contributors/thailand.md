@@ -976,17 +976,17 @@
 | 140 | [Jakkaphat Chalermphanaphan](https://github.com/gxjakkap) <sub>&#64;gxjakkap</sub> | **1,112** | 741 | 192 | 91 | 62 |
 | 141 | [Piya Miang-Lae](https://github.com/Piya-Boy) <sub>&#64;Piya-Boy</sub> | **1,094** | 1,013 | 47 | 0 | 1 |
 | 142 | [TantaiHaha](https://github.com/tantaihaha4487) <sub>&#64;tantaihaha4487</sub> | **1,088** | 964 | 49 | 16 | 14 |
-| 143 | [Bank Thanakit](https://github.com/thanakitpw) <sub>&#64;thanakitpw</sub> | **1,077** | 1,015 | 10 | 0 | 0 |
-| 144 | [Wittawas Nakkasem](https://github.com/vittee) <sub>&#64;vittee</sub> | **1,070** | 1,060 | 1 | 0 | 2 |
-| 145 | [Sonthep Simmalee](https://github.com/Sonthep) <sub>&#64;Sonthep</sub> | **1,067** | 1,036 | 8 | 0 | 0 |
-| 146 | [Dhanabordee Mekintharanggur](https://github.com/pointmekin) <sub>&#64;pointmekin</sub> | **1,061** | 791 | 214 | 0 | 42 |
-| 147 | [Rindra Ambinintsoa Razafinjatovo](https://github.com/tambanivohitra007) <sub>&#64;tambanivohitra007</sub> | **1,060** | 1,022 | 0 | 0 | 0 |
-| 148 | [&#91;email&#93;](https://github.com/preedep) <sub>&#64;preedep</sub> | **1,055** | 936 | 93 | 0 | 0 |
-| 149 | [Santi Lertsumran](https://github.com/unclequin) <sub>&#64;unclequin</sub> | **1,046** | 514 | 281 | 48 | 197 |
-| 150 | [Intouch Charoenphon](https://github.com/windme2) <sub>&#64;windme2</sub> | **1,045** | 1,017 | 0 | 0 | 1 |
-| 151 | [Undaman Nopnapaporn](https://github.com/PHUICMT) <sub>&#64;PHUICMT</sub> | **1,043** | 1,032 | 2 | 0 | 0 |
-| 152 | [Peerasak Unsakon](https://github.com/peerasak-u) <sub>&#64;peerasak-u</sub> | **1,040** | 865 | 109 | 0 | 36 |
-| 153 | [boon4681](https://github.com/boon4681) <sub>&#64;boon4681</sub> | **1,037** | 990 | 23 | 1 | 0 |
+| 143 | [boon4681](https://github.com/boon4681) <sub>&#64;boon4681</sub> | **1,080** | 1,032 | 23 | 1 | 0 |
+| 144 | [Bank Thanakit](https://github.com/thanakitpw) <sub>&#64;thanakitpw</sub> | **1,077** | 1,015 | 10 | 0 | 0 |
+| 145 | [Wittawas Nakkasem](https://github.com/vittee) <sub>&#64;vittee</sub> | **1,070** | 1,060 | 1 | 0 | 2 |
+| 146 | [Sonthep Simmalee](https://github.com/Sonthep) <sub>&#64;Sonthep</sub> | **1,067** | 1,036 | 8 | 0 | 0 |
+| 147 | [Dhanabordee Mekintharanggur](https://github.com/pointmekin) <sub>&#64;pointmekin</sub> | **1,061** | 791 | 214 | 0 | 42 |
+| 148 | [Rindra Ambinintsoa Razafinjatovo](https://github.com/tambanivohitra007) <sub>&#64;tambanivohitra007</sub> | **1,060** | 1,022 | 0 | 0 | 0 |
+| 149 | [&#91;email&#93;](https://github.com/preedep) <sub>&#64;preedep</sub> | **1,055** | 936 | 93 | 0 | 0 |
+| 150 | [Santi Lertsumran](https://github.com/unclequin) <sub>&#64;unclequin</sub> | **1,046** | 514 | 281 | 48 | 197 |
+| 151 | [Intouch Charoenphon](https://github.com/windme2) <sub>&#64;windme2</sub> | **1,045** | 1,017 | 0 | 0 | 1 |
+| 152 | [Undaman Nopnapaporn](https://github.com/PHUICMT) <sub>&#64;PHUICMT</sub> | **1,043** | 1,032 | 2 | 0 | 0 |
+| 153 | [Peerasak Unsakon](https://github.com/peerasak-u) <sub>&#64;peerasak-u</sub> | **1,040** | 865 | 109 | 0 | 36 |
 | 154 | [Kiren Paul](https://github.com/paulkiren) <sub>&#64;paulkiren</sub> | **1,035** | 959 | 73 | 0 | 0 |
 | 155 | [Yanavut Rojanapron](https://github.com/ChokunPlayZ) <sub>&#64;ChokunPlayZ</sub> | **1,026** | 998 | 6 | 0 | 0 |
 | 156 | [Tawin Tangsukson](https://github.com/kaorii-ako) <sub>&#64;kaorii-ako</sub> | **1,011** | 832 | 79 | 0 | 15 |
@@ -1066,9 +1066,9 @@
 | 230 | [Alex Stansfield](https://github.com/AlexStansfield) <sub>&#64;AlexStansfield</sub> | **689** | 569 | 109 | 0 | 4 |
 | 231 | [KRITTANAI B.](https://github.com/Kritternai) <sub>&#64;Kritternai</sub> | **685** | 399 | 113 | 12 | 99 |
 | 232 | [Anirach Mingkhwan](https://github.com/Anirach) <sub>&#64;Anirach</sub> | **672** | 643 | 5 | 0 | 0 |
-| 233 | [chn-benmat](https://github.com/chn-benmat) <sub>&#64;chn-benmat</sub> | **664** | 552 | 80 | 0 | 0 |
-| 234 | [Phaolap Kulteera](https://github.com/PhoengZ) <sub>&#64;PhoengZ</sub> | **656** | 586 | 46 | 1 | 0 |
-| 235 | [Thanabordee Nammungkhun](https://github.com/ThanabordeeN) <sub>&#64;ThanabordeeN</sub> | **650** | 479 | 108 | 1 | 29 |
+| 233 | [Thanabordee Nammungkhun](https://github.com/ThanabordeeN) <sub>&#64;ThanabordeeN</sub> | **669** | 498 | 108 | 1 | 29 |
+| 234 | [chn-benmat](https://github.com/chn-benmat) <sub>&#64;chn-benmat</sub> | **664** | 552 | 80 | 0 | 0 |
+| 235 | [Phaolap Kulteera](https://github.com/PhoengZ) <sub>&#64;PhoengZ</sub> | **656** | 586 | 46 | 1 | 0 |
 | 236 | [Jose Barbosa](https://github.com/kidchenko) <sub>&#64;kidchenko</sub> | **648** | 545 | 84 | 0 | 4 |
 | 237 | [Nutthapat Pongtanyavichai](https://github.com/leomotors) <sub>&#64;leomotors</sub> | **645** | 596 | 28 | 10 | 7 |
 | 238 | [Pasit Nusso](https://github.com/montionugera) <sub>&#64;montionugera</sub> | **642** | 272 | 281 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,403 of 2,494 discovered developers (1,091 awaiting measurement).
+- **Measured:** 1,403 of 2,499 discovered developers (1,096 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 185 in round 1.

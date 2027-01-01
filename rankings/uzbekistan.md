@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/ksinn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ksinn/python-telegram-bot-pagination"><b>ksinn/python-telegram-bot-pagination</b></a><br><sub>Python inline keyboard pagination for Telegram Bot API</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>

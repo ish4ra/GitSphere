@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/gnosis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gnosis/GECO"><b>gnosis/GECO</b></a> <sub>archived</sub><br><sub>Gnosis Ecosystem Fund</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">138</td>
 <td>—</td>
 </tr>
@@ -744,7 +744,7 @@
 | CSS | 3 | ▉ | 157 | #35 <a href="https://github.com/TokenMarketNet/ethereum-smart-contract-transaction-demo">TokenMarketNet/ethereum-smart-contract-…</a> |
 | C# | 2 | ▋ | 591 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
 | C | 2 | ▋ | 433 | #7 <a href="https://github.com/miohtama/python-Levenshtein">miohtama/python-Levenshtein</a> |
-| No language detected | 2 | ▋ | 162 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
+| No language detected | 2 | ▋ | 161 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
 | Kotlin | 1 | ▎ | 528 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
 | Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
 | TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |

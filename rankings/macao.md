@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Lienol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lienol/openwrt"><b>Lienol/openwrt</b></a><br><sub>Lienol&#39;s Modified OpenWrt source</sub></td>
-<td align="right"><b>3,659</b></td>
-<td align="right">1,737</td>
+<td align="right"><b>3,660</b></td>
+<td align="right">1,736</td>
 <td>C</td>
 </tr>
 <tr>
@@ -654,72 +654,72 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/Lienol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lienol/openwrt-luci"><b>Lienol/openwrt-luci</b></a><br><sub>This LuCI repository is only suitable for Lienol fork OpenWRT source code.</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">71</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-firebase-example"><b>wahengchang/nodejs-firebase-example</b></a></td>
 <td align="right"><b>43</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/sou350121.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sou350121/Spatial-Intelligence-Handbook"><b>sou350121/Spatial-Intelligence-Handbook</b></a><br><sub>空間智能的跨 embodiment 手冊 —— 把 SLAM / VIO / 3D 表徵 / 感測器堆疊 / 部署坑 在 機械臂 / 無人機 / 自駕 / 人形 / 水下 之間橫向比較，底層共用 3DGS / VGGT / depth f…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Ruiyang-061X.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruiyang-061X/Awesome-Search-RL"><b>Ruiyang-061X/Awesome-Search-RL</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/bolt-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolt-research/popgym-arcade"><b>bolt-research/popgym-arcade</b></a><br><sub>Atari-style POMDPs</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Phenotypic-Drug-Discovery"><b>Boom5426/Awesome-Phenotypic-Drug-Discovery</b></a><br><sub>PDD: Awesome Phenotypic Drug Discovery</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/UM-Tao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UM-Tao/ADFCNN-MI"><b>UM-Tao/ADFCNN-MI</b></a></td>
 <td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/IMRL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IMRL/UMAD"><b>IMRL/UMAD</b></a><br><sub>&#91;IROS 2024&#93; UMAD: University of Macau Anomaly Detection Benchmark Dataset</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">3</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/wahengchang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wahengchang/nodejs-cron-job-must-know"><b>wahengchang/nodejs-cron-job-must-know</b></a><br><sub>it is an example of running node.js script with every certain period(cron job)</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Shihang-Wang-58.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shihang-Wang-58/DeepSA"><b>Shihang-Wang-58/DeepSA</b></a><br><sub>A Deep-learning Driven Predictor of Compound Synthesis Accessibility</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">9</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/MOCSCTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MOCSCTF/CTF-Write-UP"><b>MOCSCTF/CTF-Write-UP</b></a><br><sub>澳門網絡安全暨奪旗競賽協會(Macau Cyber Security and Capture The Flag Association)MOCSCTF/MOCTF</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">7</td>
 <td>Python</td>
 </tr>
 </tbody>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by Python (24 repositories)</summary>
+<summary><b>18 languages</b> — led by No language detected (23 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 24 | ████████ | 2.8k | #6 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
-| No language detected | 23 | ███████▋ | 4.8k | #4 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
-| JavaScript | 14 | ████▋ | 1.5k | #16 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
-| Shell | 8 | ██▋ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
+| No language detected | 23 | ████████ | 4.8k | #4 <a href="https://github.com/ken0225/RIS-Codes-Collection">ken0225/RIS-Codes-Collection</a> |
+| Python | 23 | ████████ | 2.8k | #6 <a href="https://github.com/Boom5426/Nature-Paper-Skills">Boom5426/Nature-Paper-Skills</a> |
+| JavaScript | 15 | █████▎ | 1.6k | #16 <a href="https://github.com/jarvisaoieong/redux-architecture">jarvisaoieong/redux-architecture</a> |
+| Shell | 8 | ██▊ | 11k | #1 <a href="https://github.com/spiritLHLS/ecs">spiritLHLS/ecs</a> |
 | C++ | 7 | ██▍ | 556 | #32 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
 | HTML | 4 | █▍ | 1.8k | #5 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
 | TypeScript | 3 | █ | 328 | #26 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | Jupyter Notebook | 3 | █ | 289 | #25 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | C# | 3 | █ | 163 | #64 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
-| C | 2 | ▋ | 4.0k | #2 <a href="https://github.com/Lienol/openwrt">Lienol/openwrt</a> |
-| Rust | 2 | ▋ | 860 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
+| C | 2 | ▊ | 4.0k | #2 <a href="https://github.com/Lienol/openwrt">Lienol/openwrt</a> |
+| Rust | 2 | ▊ | 860 | #7 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | Makefile | 1 | ▍ | 86 | #48 <a href="https://github.com/Lienol/openwrt-packages">Lienol/openwrt-packages</a> |
 | MATLAB | 1 | ▍ | 83 | #50 <a href="https://github.com/ken0225/Framework-of-Robust-Transmission-Design-for-IRS-Aided-MISO-Communications">ken0225/Framework-of-Robust-Transmissio…</a> |
 | Go | 1 | ▍ | 79 | #53 <a href="https://github.com/chenjy16/go-grpc-kit">chenjy16/go-grpc-kit</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 40 stars; 150 attributed candidates are tracked.
-- 100 multi-repository owners are queued for expansion.
+- 99 multi-repository owners are queued for expansion.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

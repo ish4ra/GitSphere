@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>14</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>14</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SH.json">JSON</a>
 
 </div>
 
@@ -71,6 +71,15 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><a href="https://github.com/neverzov1337"><img src="https://avatars.githubusercontent.com/u/230760057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neverzov1337"><b>neverzov</b></a><br><sub>&#64;neverzov1337 · 0 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><a href="https://github.com/divineubg"><img src="https://avatars.githubusercontent.com/u/257407644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/divineubg"><b>DivineUBG</b></a><br><sub>&#64;divineubg · 0 followers</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">15</td>
@@ -79,18 +88,9 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><a href="https://github.com/HeyNicollasHey"><img src="https://avatars.githubusercontent.com/u/104599053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HeyNicollasHey"><b>João Nicollas</b></a><br><sub>&#64;HeyNicollasHey · 9 followers</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/neverzov1337"><img src="https://avatars.githubusercontent.com/u/230760057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neverzov1337"><b>neverzov</b></a><br><sub>&#64;neverzov1337 · 0 followers</sub></td>
-<td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>

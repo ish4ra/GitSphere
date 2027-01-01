@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;756k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;31&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;756k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;01&nbsp;Jan&nbsp;2027 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FR.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>26,022</b></td>
+<td align="right"><b>26,024</b></td>
 <td align="right">50</td>
 <td><sub>France</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/johnBuffer"><img src="https://avatars.githubusercontent.com/u/9960400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnBuffer"><b>Jean Tampon</b></a><br><sub>&#64;johnBuffer</sub></td>
-<td align="right"><b>3,407</b></td>
+<td align="right"><b>3,406</b></td>
 <td align="right">104</td>
 <td><sub>France</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/cyrildiagne"><img src="https://avatars.githubusercontent.com/u/144372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyrildiagne"><b>Cyril Diagne</b></a><br><sub>&#64;cyrildiagne</sub></td>
-<td align="right"><b>2,572</b></td>
+<td align="right"><b>2,571</b></td>
 <td align="right">81</td>
 <td><sub>Paris - France</sub></td>
 </tr>
@@ -1633,13 +1633,13 @@
 | 975 | [Nicolas Froidure](https://github.com/nfroidure) <sub>&#64;nfroidure</sub> | **223** | 189 | <sub>Lille - Nord Pas-de-Calais</sub> |
 | 976 | [Romain Tavenard](https://github.com/rtavenar) <sub>&#64;rtavenar</sub> | **223** | 95 | <sub>Rennes, France</sub> |
 | 977 | [Victor Schmidt](https://github.com/vict0rsch) <sub>&#64;vict0rsch</sub> | **223** | 79 | <sub>Paris, France</sub> |
-| 978 | [Xavier Ordoquy](https://github.com/xordoquy) <sub>&#64;xordoquy</sub> | **223** | 29 | <sub>Paris, France</sub> |
-| 979 | [Théo VIEL](https://github.com/TheoViel) <sub>&#64;TheoViel</sub> | **223** | 26 | <sub>Paris</sub> |
-| 980 | [🎸 sarah / dozer / purple](https://github.com/purplepuppup) <sub>&#64;purplepuppup</sub> | **223** | 1 | <sub>offline - busy/sleeping</sub> |
-| 981 | [Paul Merlin](https://github.com/eskatos) <sub>&#64;eskatos</sub> | **222** | 126 | <sub>France</sub> |
-| 982 | [Matt Ketmo](https://github.com/MattKetmo) <sub>&#64;MattKetmo</sub> | **222** | 123 | <sub>Paris</sub> |
-| 983 | [Mathieu Deous](https://github.com/mdeous) <sub>&#64;mdeous</sub> | **222** | 73 | <sub>Paris, France</sub> |
-| 984 | [Alexandre Daubois](https://github.com/alexandre-daubois) <sub>&#64;alexandre-daubois</sub> | **222** | 62 | <sub>Lyon, France</sub> |
+| 978 | [Alexandre Daubois](https://github.com/alexandre-daubois) <sub>&#64;alexandre-daubois</sub> | **223** | 62 | <sub>Lyon, France</sub> |
+| 979 | [Xavier Ordoquy](https://github.com/xordoquy) <sub>&#64;xordoquy</sub> | **223** | 29 | <sub>Paris, France</sub> |
+| 980 | [Théo VIEL](https://github.com/TheoViel) <sub>&#64;TheoViel</sub> | **223** | 26 | <sub>Paris</sub> |
+| 981 | [🎸 sarah / dozer / purple](https://github.com/purplepuppup) <sub>&#64;purplepuppup</sub> | **223** | 1 | <sub>offline - busy/sleeping</sub> |
+| 982 | [Paul Merlin](https://github.com/eskatos) <sub>&#64;eskatos</sub> | **222** | 126 | <sub>France</sub> |
+| 983 | [Matt Ketmo](https://github.com/MattKetmo) <sub>&#64;MattKetmo</sub> | **222** | 123 | <sub>Paris</sub> |
+| 984 | [Mathieu Deous](https://github.com/mdeous) <sub>&#64;mdeous</sub> | **222** | 73 | <sub>Paris, France</sub> |
 | 985 | [Matthieu &quot;Puckel&#95;&quot; Roisil](https://github.com/puckel) <sub>&#64;puckel</sub> | **222** | 34 | <sub>France</sub> |
 | 986 | [Foucart Julien](https://github.com/foucsi) <sub>&#64;foucsi</sub> | **222** | 28 | <sub>France</sub> |
 | 987 | [Jeanne Londiche](https://github.com/jlondiche) <sub>&#64;jlondiche</sub> | **222** | 4 | <sub>Paris</sub> |
@@ -1649,13 +1649,13 @@
 | 991 | [Mathieu Santostefano](https://github.com/welcoMattic) <sub>&#64;welcoMattic</sub> | **220** | 235 | <sub>Niort</sub> |
 | 992 | [Julien Blanchard](https://github.com/julienXX) <sub>&#64;julienXX</sub> | **220** | 139 | <sub>Paris, France</sub> |
 | 993 | [Christophe Rosset](https://github.com/topheman) <sub>&#64;topheman</sub> | **220** | 114 | <sub>Paris</sub> |
-| 994 | [Mathieu Carbou](https://github.com/mathieucarbou) <sub>&#64;mathieucarbou</sub> | **220** | 79 | <sub>France, 64 (remote)</sub> |
+| 994 | [Mathieu Carbou](https://github.com/mathieucarbou) <sub>&#64;mathieucarbou</sub> | **220** | 78 | <sub>France, 64 (remote)</sub> |
 | 995 | [Adrien Gibrat](https://github.com/adriengibrat) <sub>&#64;adriengibrat</sub> | **220** | 64 | <sub>Toulouse, France</sub> |
 | 996 | [Thomas Dimnet](https://github.com/tdimnet) <sub>&#64;tdimnet</sub> | **219** | 133 | <sub>Paris, France</sub> |
 | 997 | [Romain Gautier](https://github.com/mykiwi) <sub>&#64;mykiwi</sub> | **219** | 59 | <sub>Nantes, France</sub> |
-| 998 | [BeardedBear](https://github.com/BeardedBear) <sub>&#64;BeardedBear</sub> | **219** | 14 | <sub>Paris</sub> |
-| 999 | [Valentin](https://github.com/4sval) <sub>&#64;4sval</sub> | **219** | 2 | <sub>France</sub> |
-| 1000 | [Romain Lenzotti](https://github.com/Romakita) <sub>&#64;Romakita</sub> | **218** | 195 | <sub>Ile-de-france, France</sub> |
+| 998 | [Damien Martin-Guillerez](https://github.com/damienmg) <sub>&#64;damienmg</sub> | **219** | 30 | <sub>France</sub> |
+| 999 | [BeardedBear](https://github.com/BeardedBear) <sub>&#64;BeardedBear</sub> | **219** | 14 | <sub>Paris</sub> |
+| 1000 | [Valentin](https://github.com/4sval) <sub>&#64;4sval</sub> | **219** | 2 | <sub>France</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 218 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 219 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

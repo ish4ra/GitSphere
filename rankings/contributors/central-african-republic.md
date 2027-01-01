@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;798 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;799 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CF.json">JSON</a>
 
 </div>
 
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ExoticTraveler"><img src="https://avatars.githubusercontent.com/u/217196749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExoticTraveler"><b>Fueling Central African Republic🇨🇫</b></a><br><sub>&#64;ExoticTraveler · 0 followers</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">16</td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td align="right">10</td>
 <td align="right">1</td>
 </tr>
@@ -151,7 +151,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Fueling Central African Republic🇨🇫](https://github.com/ExoticTraveler) <sub>&#64;ExoticTraveler</sub> | **15** | #3 |
+| 🥇 | [Fueling Central African Republic🇨🇫](https://github.com/ExoticTraveler) <sub>&#64;ExoticTraveler</sub> | **16** | #3 |
 | 🥈 | [Alphonso Darel](https://github.com/yadiOs-a-darel) <sub>&#64;yadiOs-a-darel</sub> | **7** | #2 |
 | 🥉 | [Selwyn](https://github.com/xusenlin) <sub>&#64;xusenlin</sub> | **2** | #1 |
 
