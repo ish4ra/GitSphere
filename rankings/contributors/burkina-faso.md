@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ouali-nat"><img src="https://avatars.githubusercontent.com/u/224253015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouali-nat"><b>Kevin OUALI</b></a><br><sub>&#64;ouali-nat · 0 followers</sub></td>
-<td align="right"><b>4,288</b></td>
-<td align="right">3,969</td>
-<td align="right">306</td>
+<td align="right"><b>4,471</b></td>
+<td align="right">4,094</td>
+<td align="right">364</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1460,7 +1460,7 @@
 | 🥇 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **574** | #11 |
 | 🥈 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **444** | #5 |
 | 🥉 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **418** | #1 |
-| 4 | [Kevin OUALI](https://github.com/ouali-nat) <sub>&#64;ouali-nat</sub> | **306** | #2 |
+| 4 | [Kevin OUALI](https://github.com/ouali-nat) <sub>&#64;ouali-nat</sub> | **364** | #2 |
 | 5 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **243** | #6 |
 | 6 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **192** | #3 |
 | 7 | [ISSA HAMADOU DICKO](https://github.com/issadicko) <sub>&#64;issadicko</sub> | **144** | #36 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 797</sub></a> | <a href="./contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 318</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 797</sub></a> | <a href="./contributors/bhutan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 319</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/bhutanio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhutanio/torrent-bencode"><b>bhutanio/torrent-bencode</b></a> <sub>archived</sub><br><sub>PHP Library for decoding and encoding BitTorrent BEncoded data &#91;Abandoned Repo&#93; &#91;Please use: https://github.com/bhutani…</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>PHP</td>
 </tr>
 <tr>

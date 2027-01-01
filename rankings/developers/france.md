@@ -925,7 +925,7 @@
 | 283 | [Quentin Lhoest](https://github.com/lhoestq) <sub>&#64;lhoestq</sub> | **640** | 63 | <sub>Paris</sub> |
 | 284 | [Alexis Jacomy](https://github.com/jacomyal) <sub>&#64;jacomyal</sub> | **639** | 63 | <sub>Nantes, France</sub> |
 | 285 | [Pierre Grimaud](https://github.com/pgrimaud) <sub>&#64;pgrimaud</sub> | **634** | 116 | <sub>Paris, France</sub> |
-| 286 | [Haroen Viaene](https://github.com/Haroenv) <sub>&#64;Haroenv</sub> | **631** | 806 | <sub>Paris, France</sub> |
+| 286 | [Haroen Viaene](https://github.com/Haroenv) <sub>&#64;Haroenv</sub> | **630** | 806 | <sub>Paris, France</sub> |
 | 287 | [Florian Morel](https://github.com/ayamflow) <sub>&#64;ayamflow</sub> | **630** | 74 | <sub>Nantes, France</sub> |
 | 288 | [Franck Gaspoz](https://github.com/franck-gaspoz) <sub>&#64;franck-gaspoz</sub> | **628** | 38 | <sub>France - Grenoble</sub> |
 | 289 | [Timothée Mazzucotelli](https://github.com/pawamoy) <sub>&#64;pawamoy</sub> | **627** | 116 | <sub>France</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 218 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 218 followers.
 - **Location discovery:** term 0 of 195 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

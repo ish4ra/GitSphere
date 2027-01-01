@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;253k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;253k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AZ.json">JSON</a>
 
 </div>
 
@@ -377,21 +377,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/ayxan20145-prog"><img src="https://avatars.githubusercontent.com/u/262879837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayxan20145-prog"><b>ayxan</b></a><br><sub>&#64;ayxan20145-prog · 16 followers</sub></td>
+<td align="right"><b>1,122</b></td>
+<td align="right">1,023</td>
+<td align="right">35</td>
+<td align="right">4</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/FaridAlieff"><img src="https://avatars.githubusercontent.com/u/66561769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaridAlieff"><b>FaridAlieff</b></a><br><sub>&#64;FaridAlieff · 10 followers</sub></td>
 <td align="right"><b>1,093</b></td>
 <td align="right">1,090</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/ayxan20145-prog"><img src="https://avatars.githubusercontent.com/u/262879837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayxan20145-prog"><b>ayxan</b></a><br><sub>&#64;ayxan20145-prog · 16 followers</sub></td>
-<td align="right"><b>1,070</b></td>
-<td align="right">974</td>
-<td align="right">35</td>
-<td align="right">4</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1268,7 +1268,7 @@
 | 424 | [Maharramoff](https://github.com/Maharramoff) <sub>&#64;Maharramoff</sub> | **80** | 32 | 32 | 0 | 8 |
 | 425 | [Habib Mustafa](https://github.com/habibmustafa) <sub>&#64;habibmustafa</sub> | **79** | 69 | 8 | 0 | 0 |
 | 426 | [Faril Mammadov](https://github.com/farildev) <sub>&#64;farildev</sub> | **78** | 73 | 0 | 0 | 0 |
-| 427 | [Rustam](https://github.com/rustemmanafov) <sub>&#64;rustemmanafov</sub> | **77** | 69 | 1 | 0 | 0 |
+| 427 | [Rustam](https://github.com/rustemmanafov) <sub>&#64;rustemmanafov</sub> | **78** | 70 | 1 | 0 | 0 |
 | 428 | [Elvin Aghalarov](https://github.com/elvinaqalarov99) <sub>&#64;elvinaqalarov99</sub> | **77** | 68 | 2 | 0 | 0 |
 | 429 | [Nihat Mammadli](https://github.com/nihatmv) <sub>&#64;nihatmv</sub> | **77** | 65 | 6 | 0 | 0 |
 | 430 | [Kanan Bandaliyev](https://github.com/kenddly) <sub>&#64;kenddly</sub> | **77** | 62 | 8 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,337 of 2,500 discovered developers (1,163 awaiting measurement).
+- **Measured:** 1,337 of 2,499 discovered developers (1,162 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 89 of 185 in round 1.

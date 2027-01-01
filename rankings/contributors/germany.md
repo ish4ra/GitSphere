@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.3M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.3M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/DE.json">JSON</a>
 
 </div>
 
@@ -737,15 +737,6 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/splitbrain"><img src="https://avatars.githubusercontent.com/u/86426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/splitbrain"><b>Andreas Gohr</b></a><br><sub>&#64;splitbrain · 696 followers</sub></td>
-<td align="right"><b>6,319</b></td>
-<td align="right">2,186</td>
-<td align="right">117</td>
-<td align="right">12</td>
-<td align="right">3,974</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/mjmirza"><img src="https://avatars.githubusercontent.com/u/34001140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjmirza"><b>Mirza Iqbal</b></a><br><sub>&#64;mjmirza · 158 followers</sub></td>
 <td align="right"><b>6,269</b></td>
 <td align="right">1,715</td>
@@ -754,7 +745,7 @@
 <td align="right">95</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/schochastics"><img src="https://avatars.githubusercontent.com/u/17147355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schochastics"><b>David Schoch</b></a><br><sub>&#64;schochastics · 477 followers</sub></td>
 <td align="right"><b>6,205</b></td>
 <td align="right">4,558</td>
@@ -763,13 +754,22 @@
 <td align="right">127</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/adamcharnock"><img src="https://avatars.githubusercontent.com/u/138215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamcharnock"><b>Adam Charnock</b></a><br><sub>&#64;adamcharnock · 146 followers</sub></td>
 <td align="right"><b>6,095</b></td>
 <td align="right">5,245</td>
 <td align="right">808</td>
 <td align="right">0</td>
 <td align="right">38</td>
+</tr>
+<tr>
+<td align="right">83</td>
+<td><a href="https://github.com/splitbrain"><img src="https://avatars.githubusercontent.com/u/86426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/splitbrain"><b>Andreas Gohr</b></a><br><sub>&#64;splitbrain · 696 followers</sub></td>
+<td align="right"><b>6,051</b></td>
+<td align="right">2,208</td>
+<td align="right">118</td>
+<td align="right">13</td>
+<td align="right">3,683</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1548,7 +1548,7 @@
 | 696 | [Hermann](https://github.com/brummer10) <sub>&#64;brummer10</sub> | **345** | 328 | 0 | 4 | 4 |
 | 697 | [Shahriar](https://github.com/yazdipour) <sub>&#64;yazdipour</sub> | **339** | 277 | 18 | 1 | 14 |
 | 698 | [Arya Soni](https://github.com/aryasoni98) <sub>&#64;aryasoni98</sub> | **338** | 217 | 70 | 0 | 41 |
-| 699 | [DevLeon](https://github.com/lmachens) <sub>&#64;lmachens</sub> | **334** | 317 | 12 | 0 | 1 |
+| 699 | [DevLeon](https://github.com/lmachens) <sub>&#64;lmachens</sub> | **336** | 319 | 13 | 0 | 1 |
 | 700 | [Shahabub Alam](https://github.com/NabidAlam) <sub>&#64;NabidAlam</sub> | **332** | 277 | 10 | 0 | 0 |
 | 701 | [Tim Prüssing](https://github.com/timbru31) <sub>&#64;timbru31</sub> | **332** | 190 | 53 | 68 | 20 |
 | 702 | [Ingo Blechschmidt](https://github.com/iblech) <sub>&#64;iblech</sub> | **331** | 318 | 9 | 2 | 0 |
@@ -1908,7 +1908,7 @@
 | 🥈 | [Alexey Grigorev](https://github.com/alexeygrigorev) <sub>&#64;alexeygrigorev</sub> | **6,246** | #2 |
 | 🥉 | [Cristian Magherusan-Stanciu](https://github.com/cristim) <sub>&#64;cristim</sub> | **4,070** | #8 |
 | 4 | [Alain Schlesser](https://github.com/schlessera) <sub>&#64;schlessera</sub> | **4,023** | #30 |
-| 5 | [Andreas Gohr](https://github.com/splitbrain) <sub>&#64;splitbrain</sub> | **3,974** | #80 |
+| 5 | [Andreas Gohr](https://github.com/splitbrain) <sub>&#64;splitbrain</sub> | **3,683** | #83 |
 | 6 | [Lars Trieloff](https://github.com/trieloff) <sub>&#64;trieloff</sub> | **3,356** | #5 |
 | 7 | [Markus Mayer](https://github.com/sunsided) <sub>&#64;sunsided</sub> | **1,956** | #17 |
 | 8 | [Christian Parpart](https://github.com/christianparpart) <sub>&#64;christianparpart</sub> | **1,353** | #19 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,213 of 2,500 discovered developers (1,287 awaiting measurement).
+- **Measured:** 1,214 of 2,500 discovered developers (1,286 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 137 in round 1.

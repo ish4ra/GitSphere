@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">33</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/carlosplanchon"><img src="https://avatars.githubusercontent.com/u/7545890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosplanchon"><b>Carlos A. Planchón</b></a><br><sub>&#64;carlosplanchon</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">75</td>
 <td><sub>Dolores, Soriano, Uruguay</sub></td>
 </tr>

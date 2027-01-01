@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/cobanov"><img src="https://avatars.githubusercontent.com/u/29142615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cobanov"><b>Mert Cobanov</b></a><br><sub>&#64;cobanov</sub></td>
-<td align="right"><b>3,186</b></td>
+<td align="right"><b>3,185</b></td>
 <td align="right">132</td>
 <td><sub>Kocaeli, Turkey</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/hikalkan"><img src="https://avatars.githubusercontent.com/u/1210527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hikalkan"><b>Halil İbrahim Kalkan</b></a><br><sub>&#64;hikalkan</sub></td>
-<td align="right"><b>2,770</b></td>
+<td align="right"><b>2,769</b></td>
 <td align="right">37</td>
 <td><sub>Istanbul, Turkey</sub></td>
 </tr>
@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdogruyol"><b>Serdar Dogruyol - Sedo セド</b></a><br><sub>&#64;sdogruyol</sub></td>
+<td align="right"><b>1,297</b></td>
+<td align="right">169</td>
+<td><sub>Istanbul</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/OsmanMR99"><img src="https://avatars.githubusercontent.com/u/141644708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsmanMR99"><b>Osman Kara</b></a><br><sub>&#64;OsmanMR99</sub></td>
 <td align="right"><b>1,296</b></td>
 <td align="right">21</td>
 <td><sub>Türkiye</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/sdogruyol"><img src="https://avatars.githubusercontent.com/u/990485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdogruyol"><b>Serdar Dogruyol - Sedo セド</b></a><br><sub>&#64;sdogruyol</sub></td>
-<td align="right"><b>1,295</b></td>
-<td align="right">169</td>
-<td><sub>Istanbul</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

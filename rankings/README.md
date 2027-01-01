@@ -94,7 +94,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 892 | <sub>gokoururi/homepage · ★ 133</sub> |
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 761 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 674 | <sub>ntu-aris/MMAUD · ★ 307</sub> |
-| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 626 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
+| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 627 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 511 | <sub>alidi-hassani/IMEI-Tracker · ★ 17</sub> |
 | 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 507 | <sub>mkantem/tikzedt · ★ 26</sub> |
@@ -257,8 +257,8 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 21 | 🇬🇱 [Greenland](./greenland.md) | 🟡 100 | 3.9k | <sub>Jiiks/BetterDiscordApp · ★ 1.3k</sub> |
 | 22 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟡 100 | 2.8k | <sub>justmoon/node-bignum · ★ 417</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟡 100 | 2.3k | <sub>iamcryptoki/snowden-archive · ★ 1.4k</sub> |
-| 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 952 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
-| 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 950 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
+| 24 | 🇨🇼 [Curaçao](./curacao.md) | 🟡 100 | 955 | <sub>Whale-io/lets-play-a-game · ★ 133</sub> |
+| 25 | 🇲🇶 [Martinique](./martinique.md) | 🟡 100 | 951 | <sub>blazux/qwen3.8-Flash-DGX · ★ 564</sub> |
 | 26 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 100 | 816 | <sub>saveourtool/diktat · ★ 571</sub> |
 | 27 | 🇧🇸 [Bahamas](./bahamas.md) | 🟡 100 | 812 | <sub>XileHUD/poe&#95;overlay · ★ 155</sub> |
 | 28 | 🇧🇿 [Belize](./belize.md) | 🟡 100 | 807 | <sub>astros3x/Astri · ★ 134</sub> |
@@ -315,7 +315,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 100 | 491 | <sub>h-a-s-k/clewd · ★ 128</sub> |
 | 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 308 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 44</sub> |
 | 12 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 43 | 249 | <sub>duboviy/minicache · ★ 79</sub> |
-| 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 100 | 130 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 125</sub> |
+| 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 100 | 131 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 126</sub> |
 | 14 | 🇼🇸 [Samoa](./samoa.md) | 🟢 100 | 121 | <sub>kali789123/GodzillaSuper · ★ 39</sub> |
 | 15 | 🇬🇺 [Guam](./guam.md) | 🟢 100 | 120 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
 | 16 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 100 | 106 | <sub>realjarvis69/NintenDeck · ★ 25</sub> |

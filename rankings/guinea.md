@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;626 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Jupyter&nbsp;Notebook &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;627 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Jupyter&nbsp;Notebook &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
 
 </div>
 
@@ -346,157 +346,157 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/TheRealBerete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRealBerete/psvita-stream-bridge"><b>TheRealBerete/psvita-stream-bridge</b></a><br><sub>Stream live TV on a PS Vita via NetStream — a small HTTP bridge with health-checked channels, country/category browsing…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/Noxhostingtheme"><b>NoxCoreDev/Noxhostingtheme</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/hadpro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadpro24/Model-regression-linear-from-scratch"><b>hadpro24/Model-regression-linear-from-scratch</b></a><br><sub>Implement model regression linear simple and multiple form scratch and compare it the sklearn model</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/hadpro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadpro24/nimba-framework"><b>hadpro24/nimba-framework</b></a><br><sub>Nimba is a python web framework for lazy developers, just focus on your codes.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/sitatec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sitatec/SH-Books"><b>sitatec/SH-Books</b></a><br><sub>A second hand books store build with Typescript, Nodejs, Nextjs, Kubernetes, Google Cloud, with a microservices archite…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/EORBAH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EORBAH/JavaScript-Tutorial"><b>EORBAH/JavaScript-Tutorial</b></a><br><sub>A comprehensive guide to learning JavaScript, from basics to advanced concepts, including practical projects.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/evanxg852000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanxg852000/memdb"><b>evanxg852000/memdb</b></a><br><sub>A simple, fast and pure Javascript key-value in memory database for Node JS.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/moudjames23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudjames23/osmsconnect"><b>moudjames23/osmsconnect</b></a><br><sub>This java library allows you to easily integrate the SMS sending API from Orange</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/nimbasms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimbasms/nimbasms-flutter"><b>nimbasms/nimbasms-flutter</b></a><br><sub>A flutter module for communicating with Nimba SMS API.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/nimbasms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nimbasms/nimbasms-keycloak-2fa"><b>nimbasms/nimbasms-keycloak-2fa</b></a><br><sub>Keycloak Authentication Provider to Achieve Two-Factor Authentication with OTP/Code/Token Sending via Nimba SMS</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/SouleymaneSy7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SouleymaneSy7/dev-challenges-simple-coffee-listing"><b>SouleymaneSy7/dev-challenges-simple-coffee-listing</b></a><br><sub>Simple Coffee Listing App Challenges From Devchallenges.io. Built with Vue js, Composition API, Axios and Tailwind CSS!</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/aradradev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aradradev/myportfolio"><b>aradradev/myportfolio</b></a><br><sub>My portfolio website develop with only js css and html</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/Analyse_semantique_latente"><b>camara94/Analyse&#95;semantique&#95;latente</b></a><br><sub>Cet article passe en revue l&#39;analyse sémantique latente (LSA), une théorie de la signification ainsi qu&#39;une méthode pou…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/object-localization-tensorflow"><b>camara94/object-localization-tensorflow</b></a><br><sub>Welcome to this 2 hour long guided project on creating and training an Object Localization model with TensorFlow. In th…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/EORBAH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EORBAH/30-Days-of-Python-on-Termux"><b>EORBAH/30-Days-of-Python-on-Termux</b></a><br><sub>30-Days-Of-Python-Termux&quot; est un cours intensif pour apprendre Python en utilisant Termux sur Android. Chaque jour, de…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/hadpro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadpro24/perceptron-scratch"><b>hadpro24/perceptron-scratch</b></a><br><sub>Implement neuronal form scratch</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/hadpro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadpro24/scratch-binary-linear-classification"><b>hadpro24/scratch-binary-linear-classification</b></a><br><sub>binary linear classification from scratch with sigmoid function based gradient decente</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/mamadou6c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamadou6c/Phone-Lookup"><b>mamadou6c/Phone-Lookup</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/massazoum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massazoum/To-Do-list-project"><b>massazoum/To-Do-list-project</b></a><br><sub>This to do list projet is a mini app to save task for our journey in this app we add remove and update</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/moudjames23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moudjames23/meetup-intro-docker"><b>moudjames23/meetup-intro-docker</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ouryhub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouryhub/portefolio"><b>ouryhub/portefolio</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/SouleymaneSy7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SouleymaneSy7/FEM-Todo-App"><b>SouleymaneSy7/FEM-Todo-App</b></a><br><sub>A Todo App From Frontend Mentor Challenge. Made with Vue js, Option API and Sass</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/TheRealBerete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheRealBerete/psvita-stream-bridge"><b>TheRealBerete/psvita-stream-bridge</b></a><br><sub>Stream live TV on a PS Vita via NetStream — a small HTTP bridge with health-checked channels, country/category browsing…</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -735,7 +735,7 @@
 | Jupyter Notebook | 15 | ████████ | 84 | #6 <a href="https://github.com/camara94/natural-language-processing-tensorflow">camara94/natural-language-processing-te…</a> |
 | JavaScript | 13 | ██████▉ | 52 | #7 <a href="https://github.com/NoxCoreDev/NOXFREEMINIBOT">NoxCoreDev/NOXFREEMINIBOT</a> |
 | Dart | 11 | █████▉ | 143 | #1 <a href="https://github.com/sitatec/Taluxi-Open-Source">sitatec/Taluxi-Open-Source</a> |
-| Python | 11 | █████▉ | 69 | #3 <a href="https://github.com/sudomarc/NETWATCH">sudomarc/NETWATCH</a> |
+| Python | 11 | █████▉ | 70 | #3 <a href="https://github.com/sudomarc/NETWATCH">sudomarc/NETWATCH</a> |
 | Java | 9 | ████▊ | 46 | #13 <a href="https://github.com/sitatec/RealEstateManager">sitatec/RealEstateManager</a> |
 | No language detected | 7 | ███▊ | 45 | #4 <a href="https://github.com/camara94/ms-power-bi">camara94/ms-power-bi</a> |
 | HTML | 7 | ███▊ | 27 | #18 <a href="https://github.com/aradradev/abdulsportfolio">aradradev/abdulsportfolio</a> |

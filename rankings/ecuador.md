@@ -143,15 +143,15 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><img src="https://github.com/kelechil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelechil/ik-multimedia-arc-system-4"><b>kelechil/ik-multimedia-arc-system-4</b></a><br><sub>IK Multimedia Arc System 4 is room correction software that measures your studio and applies a calibration filter to yo…</sub></td>
-<td align="right"><b>579</b></td>
+<td><img src="https://github.com/Avci-farai413.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avci-farai413/openrouter-sdk"><b>Avci-farai413/openrouter-sdk</b></a><br><sub>Streams chat completions and model listings across providers through a typed client library for Openrouter Sdk</sub></td>
+<td align="right"><b>594</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/Avci-farai413.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avci-farai413/openrouter-sdk"><b>Avci-farai413/openrouter-sdk</b></a><br><sub>Streams chat completions and model listings across providers through a typed client library for Openrouter Sdk</sub></td>
-<td align="right"><b>578</b></td>
+<td><img src="https://github.com/kelechil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kelechil/ik-multimedia-arc-system-4"><b>kelechil/ik-multimedia-arc-system-4</b></a><br><sub>IK Multimedia Arc System 4 is room correction software that measures your studio and applies a calibration filter to yo…</sub></td>
+<td align="right"><b>579</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><img src="https://github.com/jreyesr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jreyesr/n8n-nodes-tesseractjs"><b>jreyesr/n8n-nodes-tesseractjs</b></a><br><sub>A N8N node that exposes the Tesseract OCR engine for converting images to text</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 76 stars; 150 attributed candidates are tracked.
-- 90 multi-repository owners are queued for expansion.
+- 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 27 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

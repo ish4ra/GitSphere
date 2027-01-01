@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/glittercowboy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glittercowboy/plugin-freedom-system"><b>glittercowboy/plugin-freedom-system</b></a><br><sub>AI-assisted JUCE plugin development system for MacOS by TÂCHES</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">74</td>
 <td>HTML</td>
 </tr>
@@ -738,7 +738,7 @@
 | JavaScript | 8 | ███▍ | 1.7k | #4 <a href="https://github.com/Klerith/mas-talento">Klerith/mas-talento</a> |
 | Java | 5 | ██▏ | 1.9k | #5 <a href="https://github.com/labexp/osmtracker-android">labexp/osmtracker-android</a> |
 | Dart | 5 | ██▏ | 905 | #17 <a href="https://github.com/Klerith/animate_do_package">Klerith/animate&#95;do&#95;package</a> |
-| HTML | 5 | ██▏ | 716 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
+| HTML | 5 | ██▏ | 717 | #27 <a href="https://github.com/glittercowboy/plugin-freedom-system">glittercowboy/plugin-freedom-system</a> |
 | Shell | 4 | █▋ | 1.0k | #11 <a href="https://github.com/Klerith/fernando-skills">Klerith/fernando-skills</a> |
 | C++ | 3 | █▎ | 739 | #6 <a href="https://github.com/cafali/SnapKey">cafali/SnapKey</a> |
 | PHP | 3 | █▎ | 730 | #15 <a href="https://github.com/Orphail/laravel-ddd">Orphail/laravel-ddd</a> |
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 83 stars; 150 attributed candidates are tracked.
 - 106 multi-repository owners are queued for expansion.
-- **Location discovery:** term 42 of 58 in round 1.
+- **Location discovery:** term 45 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/SRPatch-X"><b>KhunHtetzNaing/SRPatch-X</b></a><br><sub>Android APK signature killer supporting PMS, IO, and SVC hooking methods</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">36</td>
 <td>Kotlin</td>
 </tr>
@@ -741,7 +741,7 @@
 | C++ | 5 | ██▌ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
 | PHP | 5 | ██▌ | 662 | #12 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | Dart | 4 | ██ | 226 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
-| Kotlin | 3 | █▌ | 245 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| Kotlin | 3 | █▌ | 246 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
 | HTML | 3 | █▌ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
 | Shell | 3 | █▌ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
 | PowerShell | 2 | █ | 306 | #18 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |

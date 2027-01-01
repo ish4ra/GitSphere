@@ -1350,7 +1350,7 @@
 | 700 | [Eivind Bøhler](https://github.com/eivindbohler) <sub>&#64;eivindbohler</sub> | **62** | 36 | <sub>Oslo, Norway</sub> |
 | 701 | [Simen Andresen](https://github.com/simenandresen) <sub>&#64;simenandresen</sub> | **62** | 28 | <sub>Oslo</sub> |
 | 702 | [Thomas Pedersen](https://github.com/thedersen) <sub>&#64;thedersen</sub> | **62** | 28 | <sub>Ålesund, Norway</sub> |
-| 703 | [Eline Henriksen](https://github.com/eliihen) <sub>&#64;eliihen</sub> | **61** | 90 | <sub>Norway</sub> |
+| 703 | [Eline Henriksen](https://github.com/eliihen) <sub>&#64;eliihen</sub> | **61** | 91 | <sub>Norway</sub> |
 | 704 | [Andreas Røssland](https://github.com/roessland) <sub>&#64;roessland</sub> | **61** | 76 | <sub>Norway, Oslo</sub> |
 | 705 | [Markus / Mark](https://github.com/marksverdhei) <sub>&#64;marksverdhei</sub> | **61** | 74 | <sub>Norway</sub> |
 | 706 | [Q.Liu](https://github.com/samleoqh) <sub>&#64;samleoqh</sub> | **61** | 67 | <sub>Oslo, Norway</sub> |

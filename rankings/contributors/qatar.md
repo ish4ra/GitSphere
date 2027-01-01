@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>947</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;147k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>947</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;147k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/QA.json">JSON</a>
 
 </div>
 
@@ -1213,7 +1213,7 @@
 | 369 | [Luca Bondi](https://github.com/luca-bondi) <sub>&#64;luca-bondi</sub> | **42** | 36 | 0 | 0 | 6 |
 | 370 | [Predrag Petrovic](https://github.com/0xrick-dev) <sub>&#64;0xrick-dev</sub> | **42** | 31 | 5 | 0 | 0 |
 | 371 | [AB&#95;QTR TECH](https://github.com/Abdlhadi974Qatar) <sub>&#64;Abdlhadi974Qatar</sub> | **42** | 31 | 2 | 0 | 0 |
-| 372 | [Mohamed Ali Hefnawy](https://github.com/m-hefnawy) <sub>&#64;m-hefnawy</sub> | **42** | 21 | 1 | 7 | 7 |
+| 372 | [Mohamed Ali Hefnawy](https://github.com/m-hefnawy) <sub>&#64;m-hefnawy</sub> | **42** | 21 | 2 | 7 | 6 |
 | 373 | [Fatima Zakaria](https://github.com/fatima-fz1800424) <sub>&#64;fatima-fz1800424</sub> | **41** | 39 | 0 | 0 | 0 |
 | 374 | [Bryan Robertson Misa](https://github.com/bryanmisa) <sub>&#64;bryanmisa</sub> | **41** | 39 | 1 | 0 | 0 |
 | 375 | [Abdalaziz A. Badawi](https://github.com/Abdalaziz-Badawi) <sub>&#64;Abdalaziz-Badawi</sub> | **41** | 38 | 0 | 0 | 0 |

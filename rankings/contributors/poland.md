@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.2M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.2M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PL.json">JSON</a>
 
 </div>
 
@@ -845,6 +845,15 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/mmstick"><img src="https://avatars.githubusercontent.com/u/4143535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmstick"><b>Michael Murphy</b></a><br><sub>&#64;mmstick · 853 followers</sub></td>
+<td align="right"><b>2,772</b></td>
+<td align="right">1,085</td>
+<td align="right">345</td>
+<td align="right">1,335</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/adamw"><img src="https://avatars.githubusercontent.com/u/60503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamw"><b>Adam Warski</b></a><br><sub>&#64;adamw · 810 followers</sub></td>
 <td align="right"><b>2,767</b></td>
 <td align="right">2,078</td>
@@ -853,7 +862,7 @@
 <td align="right">61</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/WojciechMazur"><img src="https://avatars.githubusercontent.com/u/19353690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WojciechMazur"><b>Wojciech Mazur</b></a><br><sub>&#64;WojciechMazur · 101 followers</sub></td>
 <td align="right"><b>2,753</b></td>
 <td align="right">1,129</td>
@@ -862,7 +871,7 @@
 <td align="right">183</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/xSAVIKx"><img src="https://avatars.githubusercontent.com/u/5675689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xSAVIKx"><b>Yurii Serhiichuk</b></a><br><sub>&#64;xSAVIKx · 62 followers</sub></td>
 <td align="right"><b>2,731</b></td>
 <td align="right">2,075</td>
@@ -871,7 +880,7 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/romz-pl"><img src="https://avatars.githubusercontent.com/u/32552206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romz-pl"><b>Zbigniew Romanowski</b></a><br><sub>&#64;romz-pl · 14 followers</sub></td>
 <td align="right"><b>2,727</b></td>
 <td align="right">2,638</td>
@@ -880,22 +889,13 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/celunah"><img src="https://avatars.githubusercontent.com/u/71488561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/celunah"><b>- 𝘭 𝘶 𝘯 𝘢 𝘩 -</b></a><br><sub>&#64;celunah · 27 followers</sub></td>
 <td align="right"><b>2,716</b></td>
 <td align="right">2,662</td>
 <td align="right">37</td>
 <td align="right">0</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/mmstick"><img src="https://avatars.githubusercontent.com/u/4143535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmstick"><b>Michael Murphy</b></a><br><sub>&#64;mmstick · 853 followers</sub></td>
-<td align="right"><b>2,712</b></td>
-<td align="right">1,088</td>
-<td align="right">340</td>
-<td align="right">1,277</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1289,14 +1289,14 @@
 | 445 | [Mikołaj](https://github.com/kostyrko) <sub>&#64;kostyrko</sub> | **544** | 523 | 14 | 0 | 0 |
 | 446 | [Kacper Wikieł](https://github.com/kwikiel) <sub>&#64;kwikiel</sub> | **542** | 447 | 62 | 0 | 21 |
 | 447 | [Ahmet Cetin](https://github.com/ahmetcetin) <sub>&#64;ahmetcetin</sub> | **539** | 476 | 53 | 0 | 3 |
-| 448 | [Jonatan Witoszek](https://github.com/witoszekdev) <sub>&#64;witoszekdev</sub> | **537** | 175 | 106 | 251 | 0 |
-| 449 | [ArekStasko](https://github.com/ArekStasko) <sub>&#64;ArekStasko</sub> | **535** | 471 | 56 | 0 | 0 |
-| 450 | [Ilya Buziuk](https://github.com/ibuziuk) <sub>&#64;ibuziuk</sub> | **525** | 185 | 79 | 212 | 34 |
-| 451 | [Mateusz Szostok](https://github.com/mszostok) <sub>&#64;mszostok</sub> | **524** | 112 | 288 | 109 | 11 |
-| 452 | [blueMesaEngineering](https://github.com/blueMesaEngineering) <sub>&#64;blueMesaEngineering</sub> | **523** | 506 | 0 | 0 | 0 |
-| 453 | [Adi](https://github.com/madrigals1) <sub>&#64;madrigals1</sub> | **521** | 506 | 0 | 0 | 0 |
-| 454 | [Maciej Biłas](https://github.com/maciej) <sub>&#64;maciej</sub> | **520** | 409 | 64 | 0 | 27 |
-| 455 | [Vladimir Petrigo](https://github.com/vpetrigo) <sub>&#64;vpetrigo</sub> | **519** | 466 | 39 | 2 | 3 |
+| 448 | [ArekStasko](https://github.com/ArekStasko) <sub>&#64;ArekStasko</sub> | **535** | 471 | 56 | 0 | 0 |
+| 449 | [Ilya Buziuk](https://github.com/ibuziuk) <sub>&#64;ibuziuk</sub> | **525** | 185 | 79 | 212 | 34 |
+| 450 | [Mateusz Szostok](https://github.com/mszostok) <sub>&#64;mszostok</sub> | **524** | 112 | 288 | 109 | 11 |
+| 451 | [blueMesaEngineering](https://github.com/blueMesaEngineering) <sub>&#64;blueMesaEngineering</sub> | **523** | 506 | 0 | 0 | 0 |
+| 452 | [Adi](https://github.com/madrigals1) <sub>&#64;madrigals1</sub> | **521** | 506 | 0 | 0 | 0 |
+| 453 | [Maciej Biłas](https://github.com/maciej) <sub>&#64;maciej</sub> | **520** | 409 | 64 | 0 | 27 |
+| 454 | [Vladimir Petrigo](https://github.com/vpetrigo) <sub>&#64;vpetrigo</sub> | **519** | 466 | 39 | 2 | 3 |
+| 455 | [Jonatan Witoszek](https://github.com/witoszekdev) <sub>&#64;witoszekdev</sub> | **516** | 170 | 101 | 239 | 0 |
 | 456 | [Kintaro](https://github.com/KintaroModding) <sub>&#64;KintaroModding</sub> | **512** | 422 | 1 | 0 | 5 |
 | 457 | [Tomasz Nycz](https://github.com/merkato) <sub>&#64;merkato</sub> | **510** | 476 | 13 | 0 | 6 |
 | 458 | [Piotr Brzozowski](https://github.com/stirante) <sub>&#64;stirante</sub> | **510** | 461 | 18 | 9 | 3 |
@@ -1629,9 +1629,9 @@
 | 769 | [Marcin Wróblewski](https://github.com/wrbl606) <sub>&#64;wrbl606</sub> | **159** | 112 | 31 | 1 | 6 |
 | 770 | [ErickSkrauch](https://github.com/erickskrauch) <sub>&#64;erickskrauch</sub> | **158** | 149 | 3 | 1 | 3 |
 | 771 | [Sebastian Czech](https://github.com/sebastianczech) <sub>&#64;sebastianczech</sub> | **158** | 142 | 4 | 2 | 0 |
-| 772 | [Karol Brejna](https://github.com/karol-brejna-i) <sub>&#64;karol-brejna-i</sub> | **158** | 23 | 18 | 1 | 105 |
-| 773 | [Cezary Piątek](https://github.com/cezarypiatek) <sub>&#64;cezarypiatek</sub> | **156** | 132 | 6 | 1 | 7 |
-| 774 | [Łukasz Chruściel](https://github.com/lchrusciel) <sub>&#64;lchrusciel</sub> | **156** | 81 | 47 | 1 | 24 |
+| 772 | [Łukasz Chruściel](https://github.com/lchrusciel) <sub>&#64;lchrusciel</sub> | **158** | 81 | 48 | 1 | 25 |
+| 773 | [Karol Brejna](https://github.com/karol-brejna-i) <sub>&#64;karol-brejna-i</sub> | **158** | 23 | 18 | 1 | 105 |
+| 774 | [Cezary Piątek](https://github.com/cezarypiatek) <sub>&#64;cezarypiatek</sub> | **156** | 132 | 6 | 1 | 7 |
 | 775 | [Leonid Logvinov](https://github.com/LogvinovLeon) <sub>&#64;LogvinovLeon</sub> | **156** | 56 | 67 | 29 | 2 |
 | 776 | [radekaadek](https://github.com/radekaadek) <sub>&#64;radekaadek</sub> | **154** | 139 | 0 | 0 | 1 |
 | 777 | [Marek Gibek](https://github.com/marek-g) <sub>&#64;marek-g</sub> | **152** | 151 | 0 | 0 | 1 |
@@ -1893,7 +1893,7 @@
 | 5 | [Bartek Iwańczuk](https://github.com/bartlomieju) <sub>&#64;bartlomieju</sub> | **1,695** | #27 |
 | 6 | [Maciej Mensfeld](https://github.com/mensfeld) <sub>&#64;mensfeld</sub> | **1,591** | #12 |
 | 7 | [Patryk Małek](https://github.com/pmalek) <sub>&#64;pmalek</sub> | **1,544** | #70 |
-| 8 | [Michael Murphy](https://github.com/mmstick) <sub>&#64;mmstick</sub> | **1,277** | #97 |
+| 8 | [Michael Murphy](https://github.com/mmstick) <sub>&#64;mmstick</sub> | **1,335** | #92 |
 | 9 | [Wojciech Smoliński](https://github.com/wojsmol) <sub>&#64;wojsmol</sub> | **1,270** | #155 |
 | 10 | [Slawomir Jaranowski](https://github.com/slawekjaranowski) <sub>&#64;slawekjaranowski</sub> | **1,077** | #67 |
 

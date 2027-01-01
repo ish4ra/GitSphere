@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/vybraan"><img src="https://avatars.githubusercontent.com/u/74556942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vybraan"><b>Ailton Baúque</b></a><br><sub>&#64;vybraan</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">78</td>
+<td><sub>Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/paichato"><img src="https://avatars.githubusercontent.com/u/65548563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paichato"><b>Marlon Strong</b></a><br><sub>&#64;paichato</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">65</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/vybraan"><img src="https://avatars.githubusercontent.com/u/74556942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vybraan"><b>Ailton Baúque</b></a><br><sub>&#64;vybraan</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">78</td>
-<td><sub>Maputo</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -290,24 +290,24 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/ErnestoArgentina"><img src="https://avatars.githubusercontent.com/u/41967811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErnestoArgentina"><b>Ernesto Argentina</b></a><br><sub>&#64;ErnestoArgentina</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">64</td>
+<td><sub>Mozambique, Maputo</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/HercoZauZau"><img src="https://avatars.githubusercontent.com/u/83808377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HercoZauZau"><b>Hérco Zau Zau</b></a><br><sub>&#64;HercoZauZau</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">29</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/ArmandoDevJr258"><img src="https://avatars.githubusercontent.com/u/216496208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmandoDevJr258"><b>ArmandoDevJr258</b></a><br><sub>&#64;ArmandoDevJr258</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">28</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/ErnestoArgentina"><img src="https://avatars.githubusercontent.com/u/41967811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErnestoArgentina"><b>Ernesto Argentina</b></a><br><sub>&#64;ErnestoArgentina</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">64</td>
-<td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -360,24 +360,24 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/themisterpaps"><img src="https://avatars.githubusercontent.com/u/50568515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themisterpaps"><b>Mister Paps</b></a><br><sub>&#64;themisterpaps</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">26</td>
+<td><sub>Maputo, Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/HenkBeula"><img src="https://avatars.githubusercontent.com/u/57590260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HenkBeula"><b>Henk Beula</b></a><br><sub>&#64;HenkBeula</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">16</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/MelvinNunes"><img src="https://avatars.githubusercontent.com/u/100516506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelvinNunes"><b>Melvin Nunes</b></a><br><sub>&#64;MelvinNunes</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">12</td>
 <td><sub>Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/themisterpaps"><img src="https://avatars.githubusercontent.com/u/50568515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themisterpaps"><b>Mister Paps</b></a><br><sub>&#64;themisterpaps</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">26</td>
-<td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

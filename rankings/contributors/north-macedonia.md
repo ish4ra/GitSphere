@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>987</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;136k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>987</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;136k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MK.json">JSON</a>
 
 </div>
 
@@ -1056,24 +1056,24 @@
 | 220 | [Antonio Puceski](https://github.com/AntonioPuceski) <sub>&#64;AntonioPuceski</sub> | **121** | 97 | 13 | 0 | 0 |
 | 221 | [Marko Chrulinoski](https://github.com/CHukioo) <sub>&#64;CHukioo</sub> | **121** | 5 | 105 | 1 | 0 |
 | 222 | [jagged](https://github.com/jaggedsoft) <sub>&#64;jaggedsoft</sub> | **119** | 15 | 2 | 0 | 1 |
-| 223 | [Vladislav Angelovski](https://github.com/vladislavangelovski) <sub>&#64;vladislavangelovski</sub> | **118** | 114 | 1 | 0 | 1 |
-| 224 | [Darko Trajanov](https://github.com/trajanovd) <sub>&#64;trajanovd</sub> | **118** | 109 | 0 | 0 | 0 |
-| 225 | [Ervin Abedin](https://github.com/ErvinAB) <sub>&#64;ErvinAB</sub> | **116** | 50 | 6 | 0 | 47 |
-| 226 | [Sanela Nikodinoska](https://github.com/sanelanikodinoska) <sub>&#64;sanelanikodinoska</sub> | **115** | 101 | 0 | 0 | 0 |
-| 227 | [Muhterem Hoser](https://github.com/ewigelisse) <sub>&#64;ewigelisse</sub> | **114** | 106 | 2 | 0 | 0 |
-| 228 | [Nikola Dimitrov](https://github.com/noxiousmobile) <sub>&#64;noxiousmobile</sub> | **114** | 98 | 14 | 0 | 0 |
-| 229 | [Monika Jovevska](https://github.com/MonikaJov) <sub>&#64;MonikaJov</sub> | **114** | 88 | 16 | 0 | 6 |
-| 230 | [Enes Ago](https://github.com/EnesAgo) <sub>&#64;EnesAgo</sub> | **113** | 98 | 4 | 0 | 0 |
-| 231 | [Mila Jovanovska](https://github.com/milajovanovska) <sub>&#64;milajovanovska</sub> | **113** | 97 | 9 | 0 | 1 |
-| 232 | [Stefan Gavrovski](https://github.com/stefangavrovski) <sub>&#64;stefangavrovski</sub> | **113** | 97 | 0 | 0 | 0 |
-| 233 | [DardanIseni](https://github.com/DardanIseni) <sub>&#64;DardanIseni</sub> | **112** | 84 | 3 | 22 | 0 |
-| 234 | [Pero Manchevski](https://github.com/pmancevski) <sub>&#64;pmancevski</sub> | **111** | 104 | 0 | 0 | 0 |
-| 235 | [Ivana Koceva](https://github.com/ivana-koceva) <sub>&#64;ivana-koceva</sub> | **109** | 99 | 4 | 0 | 0 |
-| 236 | [Blagoja Bozinovski](https://github.com/blagojabozinovski) <sub>&#64;blagojabozinovski</sub> | **108** | 72 | 22 | 8 | 5 |
-| 237 | [Angel Damcheski](https://github.com/angeldamcheski) <sub>&#64;angeldamcheski</sub> | **107** | 101 | 0 | 0 | 1 |
-| 238 | [Igor Ivanovski](https://github.com/mugren) <sub>&#64;mugren</sub> | **107** | 51 | 5 | 0 | 50 |
-| 239 | [Damjan Dimovski](https://github.com/Damianfate) <sub>&#64;Damianfate</sub> | **106** | 99 | 0 | 0 | 0 |
-| 240 | [StefanMarkoski](https://github.com/StefanMarkoski) <sub>&#64;StefanMarkoski</sub> | **106** | 99 | 1 | 0 | 0 |
+| 223 | [Darko Trajanov](https://github.com/trajanovd) <sub>&#64;trajanovd</sub> | **118** | 109 | 0 | 0 | 0 |
+| 224 | [Ervin Abedin](https://github.com/ErvinAB) <sub>&#64;ErvinAB</sub> | **116** | 50 | 6 | 0 | 47 |
+| 225 | [Sanela Nikodinoska](https://github.com/sanelanikodinoska) <sub>&#64;sanelanikodinoska</sub> | **115** | 101 | 0 | 0 | 0 |
+| 226 | [Muhterem Hoser](https://github.com/ewigelisse) <sub>&#64;ewigelisse</sub> | **114** | 106 | 2 | 0 | 0 |
+| 227 | [Nikola Dimitrov](https://github.com/noxiousmobile) <sub>&#64;noxiousmobile</sub> | **114** | 98 | 14 | 0 | 0 |
+| 228 | [Monika Jovevska](https://github.com/MonikaJov) <sub>&#64;MonikaJov</sub> | **114** | 88 | 16 | 0 | 6 |
+| 229 | [Enes Ago](https://github.com/EnesAgo) <sub>&#64;EnesAgo</sub> | **113** | 98 | 4 | 0 | 0 |
+| 230 | [Mila Jovanovska](https://github.com/milajovanovska) <sub>&#64;milajovanovska</sub> | **113** | 97 | 9 | 0 | 1 |
+| 231 | [Stefan Gavrovski](https://github.com/stefangavrovski) <sub>&#64;stefangavrovski</sub> | **113** | 97 | 0 | 0 | 0 |
+| 232 | [DardanIseni](https://github.com/DardanIseni) <sub>&#64;DardanIseni</sub> | **112** | 84 | 3 | 22 | 0 |
+| 233 | [Pero Manchevski](https://github.com/pmancevski) <sub>&#64;pmancevski</sub> | **111** | 104 | 0 | 0 | 0 |
+| 234 | [Ivana Koceva](https://github.com/ivana-koceva) <sub>&#64;ivana-koceva</sub> | **109** | 99 | 4 | 0 | 0 |
+| 235 | [Blagoja Bozinovski](https://github.com/blagojabozinovski) <sub>&#64;blagojabozinovski</sub> | **108** | 72 | 22 | 8 | 5 |
+| 236 | [Angel Damcheski](https://github.com/angeldamcheski) <sub>&#64;angeldamcheski</sub> | **107** | 101 | 0 | 0 | 1 |
+| 237 | [Igor Ivanovski](https://github.com/mugren) <sub>&#64;mugren</sub> | **107** | 51 | 5 | 0 | 50 |
+| 238 | [Damjan Dimovski](https://github.com/Damianfate) <sub>&#64;Damianfate</sub> | **106** | 99 | 0 | 0 | 0 |
+| 239 | [StefanMarkoski](https://github.com/StefanMarkoski) <sub>&#64;StefanMarkoski</sub> | **106** | 99 | 1 | 0 | 0 |
+| 240 | [Vladislav Angelovski](https://github.com/vladislavangelovski) <sub>&#64;vladislavangelovski</sub> | **105** | 100 | 2 | 0 | 1 |
 | 241 | [Omer Tairi](https://github.com/omertairi04) <sub>&#64;omertairi04</sub> | **105** | 92 | 0 | 0 | 0 |
 | 242 | [Vangel](https://github.com/Vangel22) <sub>&#64;Vangel22</sub> | **104** | 89 | 5 | 0 | 0 |
 | 243 | [Ema Pandilova](https://github.com/ema-pandilova) <sub>&#64;ema-pandilova</sub> | **103** | 94 | 0 | 0 | 0 |

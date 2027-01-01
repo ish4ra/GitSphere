@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Guerra24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Guerra24/LRReader"><b>Guerra24/LRReader</b></a><br><sub>A feature-complete reader and client for LANraragi</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
@@ -737,7 +737,7 @@
 | No language detected | 9 | ████▌ | 778 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
 | Java | 6 | ███ | 240 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
-| C# | 5 | ██▌ | 290 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
+| C# | 5 | ██▌ | 291 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | Swift | 4 | ██ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
 | TypeScript | 4 | ██ | 844 | #6 <a href="https://github.com/TaTo30/vue-pdf">TaTo30/vue-pdf</a> |
 | C++ | 4 | ██ | 197 | #35 <a href="https://github.com/siidney/Cpp-How-To-Program-9E">siidney/Cpp-How-To-Program-9E</a> |

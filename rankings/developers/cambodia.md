@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><a href="https://github.com/rinabuoy"><img src="https://avatars.githubusercontent.com/u/9147160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinabuoy"><b>Rina Buoy</b></a><br><sub>&#64;rinabuoy</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">71</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><a href="https://github.com/samchanpanha"><img src="https://avatars.githubusercontent.com/u/35171053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchanpanha"><b>samchanpanha</b></a><br><sub>&#64;samchanpanha</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">68</td>
 <td><sub>Phnom Penh</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><a href="https://github.com/rinabuoy"><img src="https://avatars.githubusercontent.com/u/9147160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinabuoy"><b>Rina Buoy</b></a><br><sub>&#64;rinabuoy</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">71</td>
-<td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,409 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 101 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

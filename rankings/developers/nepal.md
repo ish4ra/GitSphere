@@ -775,9 +775,9 @@
 | 141 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **121** | 22 | <sub>Nepal</sub> |
 | 142 | [yāλu](https://github.com/yalu) <sub>&#64;yalu</sub> | **121** | 8 | <sub>Kathmandu</sub> |
 | 143 | [Sachit Yadav](https://github.com/ASACHIT) <sub>&#64;ASACHIT</sub> | **120** | 34 | <sub>Nepal</sub> |
-| 144 | [Yugansu Rijal](https://github.com/yugansurijal) <sub>&#64;yugansurijal</sub> | **120** | 5 | <sub>Nepal</sub> |
-| 145 | [pradeeeeep&lt;3](https://github.com/pradipbhatt) <sub>&#64;pradipbhatt</sub> | **119** | 87 | <sub>Mahendranagr,Nepal</sub> |
-| 146 | [Dinesh Bhattarai](https://github.com/dineshdb) <sub>&#64;dineshdb</sub> | **119** | 24 | <sub>Kathmandu, Nepal</sub> |
+| 144 | [pradeeeeep&lt;3](https://github.com/pradipbhatt) <sub>&#64;pradipbhatt</sub> | **119** | 87 | <sub>Mahendranagr,Nepal</sub> |
+| 145 | [Dinesh Bhattarai](https://github.com/dineshdb) <sub>&#64;dineshdb</sub> | **119** | 24 | <sub>Kathmandu, Nepal</sub> |
+| 146 | [Yugansu Rijal](https://github.com/yugansurijal) <sub>&#64;yugansurijal</sub> | **119** | 5 | <sub>Nepal</sub> |
 | 147 | [Aditya Thebe](https://github.com/adityathebe) <sub>&#64;adityathebe</sub> | **117** | 89 | <sub>Kathmandu, Nepal</sub> |
 | 148 | [Rabindra Dhakal](https://github.com/QaidVoid) <sub>&#64;QaidVoid</sub> | **117** | 74 | <sub>Nepal</sub> |
 | 149 | [Awan](https://github.com/awanshrestha) <sub>&#64;awanshrestha</sub> | **117** | 34 | <sub>Nepal</sub> |

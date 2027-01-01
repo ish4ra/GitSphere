@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>504</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>504</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;78k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -107,15 +107,6 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/PicasoTheDeal"><img src="https://avatars.githubusercontent.com/u/85729145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a><br><sub>&#64;PicasoTheDeal · 15 followers</sub></td>
-<td align="right"><b>1,250</b></td>
-<td align="right">1,218</td>
-<td align="right">7</td>
-<td align="right">2</td>
-<td align="right">3</td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 18 followers</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">702</td>
@@ -124,7 +115,7 @@
 <td align="right">182</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">11</td>
 <td><a href="https://github.com/VilnisGrinbergs2000"><img src="https://avatars.githubusercontent.com/u/240248446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VilnisGrinbergs2000"><b>VilnisGrinbergs2000</b></a><br><sub>&#64;VilnisGrinbergs2000 · 2 followers</sub></td>
 <td align="right"><b>1,113</b></td>
 <td align="right">1,013</td>
@@ -133,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/nvk"><img src="https://avatars.githubusercontent.com/u/797193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvk"><b>nvk</b></a><br><sub>&#64;nvk · 536 followers</sub></td>
 <td align="right"><b>985</b></td>
 <td align="right">871</td>
@@ -142,7 +133,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn · 42 followers</sub></td>
 <td align="right"><b>902</b></td>
 <td align="right">871</td>
@@ -151,7 +142,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/tiagompita"><img src="https://avatars.githubusercontent.com/u/39419222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagompita"><b>Tiago Pita</b></a><br><sub>&#64;tiagompita · 3 followers</sub></td>
 <td align="right"><b>833</b></td>
 <td align="right">828</td>
@@ -160,7 +151,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">15</td>
 <td><a href="https://github.com/KrLite"><img src="https://avatars.githubusercontent.com/u/68179735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrLite"><b>KrLite</b></a><br><sub>&#64;KrLite · 123 followers</sub></td>
 <td align="right"><b>724</b></td>
 <td align="right">704</td>
@@ -169,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/MicrogarbageLabs"><img src="https://avatars.githubusercontent.com/u/278468630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MicrogarbageLabs"><b>MicrogarbageLabs</b></a><br><sub>&#64;MicrogarbageLabs · 0 followers</sub></td>
 <td align="right"><b>716</b></td>
 <td align="right">694</td>
@@ -178,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/RolandThsive"><img src="https://avatars.githubusercontent.com/u/17876058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RolandThsive"><b>RolandThsive</b></a><br><sub>&#64;RolandThsive · 5 followers</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">510</td>
@@ -187,12 +178,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/nicopancakes"><img src="https://avatars.githubusercontent.com/u/225037280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicopancakes"><b>niko</b></a><br><sub>&#64;nicopancakes · 1 followers</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">618</td>
 <td align="right">0</td>
 <td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/PicasoTheDeal"><img src="https://avatars.githubusercontent.com/u/85729145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a><br><sub>&#64;PicasoTheDeal · 15 followers</sub></td>
+<td align="right"><b>668</b></td>
+<td align="right">637</td>
+<td align="right">9</td>
+<td align="right">2</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -1370,8 +1370,8 @@
 | 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **507** | #1 |
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **390** | #2 |
 | 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **233** | #6 |
-| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #11 |
-| 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #18 |
+| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #10 |
+| 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #17 |
 | 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **127** | #25 |
 | 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #20 |
 
@@ -1386,12 +1386,12 @@
 | 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **120** | #1 |
 | 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **90** | #8 |
 | 4 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #25 |
-| 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #18 |
+| 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #17 |
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
 | 7 | [Washi](https://github.com/Washi1337) <sub>&#64;Washi1337</sub> | **19** | #56 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **17** | #63 |
 | 9 | [Pavel Kasila](https://github.com/pkasila) <sub>&#64;pkasila</sub> | **16** | #38 |
-| 10 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #13 |
+| 10 | [nvk](https://github.com/nvk) <sub>&#64;nvk</sub> | **14** | #12 |
 
 </details>
 
@@ -1401,7 +1401,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **447** | #9 |
-| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **182** | #11 |
+| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **182** | #10 |
 | 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **119** | #7 |
 | 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **73** | #8 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **64** | #6 |

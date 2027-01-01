@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun</sub></td>
-<td align="right"><b>5,641</b></td>
+<td align="right"><b>5,642</b></td>
 <td align="right">552</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/KittyGiraudel"><img src="https://avatars.githubusercontent.com/u/1889710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KittyGiraudel"><b>Kitty Giraudel</b></a><br><sub>&#64;KittyGiraudel</sub></td>
-<td align="right"><b>2,990</b></td>
+<td align="right"><b>2,991</b></td>
 <td align="right">56</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -810,9 +810,9 @@
 | 176 | [Tom Schimansky](https://github.com/TomSchimansky) <sub>&#64;TomSchimansky</sub> | **1,329** | 7 | <sub>Germany</sub> |
 | 177 | [ByJonas](https://github.com/builtbyjonas) <sub>&#64;builtbyjonas</sub> | **1,326** | 36 | <sub>Rudolstadt, Germany</sub> |
 | 178 | [Stefan Hritcu](https://github.com/StefanHritcu) <sub>&#64;StefanHritcu</sub> | **1,322** | 41 | <sub>Cologne - Germany</sub> |
-| 179 | [Lukas](https://github.com/matrizsistemas18) <sub>&#64;matrizsistemas18</sub> | **1,311** | 53 | <sub>Berlin, Germany</sub> |
-| 180 | [Dominick Baier](https://github.com/leastprivilege) <sub>&#64;leastprivilege</sub> | **1,311** | 31 | <sub>Germany</sub> |
-| 181 | [Mohamed Mesto, M. Sc. Ing. &#124; Doctoral R…](https://github.com/MohamedMesto) <sub>&#64;MohamedMesto</sub> | **1,309** | 113 | <sub>Berlin</sub> |
+| 179 | [Dominick Baier](https://github.com/leastprivilege) <sub>&#64;leastprivilege</sub> | **1,311** | 31 | <sub>Germany</sub> |
+| 180 | [Mohamed Mesto, M. Sc. Ing. &#124; Doctoral R…](https://github.com/MohamedMesto) <sub>&#64;MohamedMesto</sub> | **1,309** | 113 | <sub>Berlin</sub> |
+| 181 | [Lukas](https://github.com/matrizsistemas18) <sub>&#64;matrizsistemas18</sub> | **1,308** | 53 | <sub>Berlin, Germany</sub> |
 | 182 | [Björn Kimminich](https://github.com/bkimminich) <sub>&#64;bkimminich</sub> | **1,307** | 111 | <sub>Hamburg, Germany</sub> |
 | 183 | [Tiger Abrodi](https://github.com/tigerabrodi) <sub>&#64;tigerabrodi</sub> | **1,302** | 339 | <sub>Germany</sub> |
 | 184 | [Chong Guo](https://github.com/Armour) <sub>&#64;Armour</sub> | **1,300** | 111 | <sub>Munich</sub> |

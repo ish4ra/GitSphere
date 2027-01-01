@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;493k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;493k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TZ.json">JSON</a>
 
 </div>
 
@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation · 118 followers</sub></td>
+<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation · 120 followers</sub></td>
 <td align="right"><b>3,441</b></td>
 <td align="right">3,371</td>
 <td align="right">20</td>
@@ -486,8 +486,8 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/skibanga"><img src="https://avatars.githubusercontent.com/u/130065778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skibanga"><b>Sydney Kibanga</b></a><br><sub>&#64;skibanga · 25 followers</sub></td>
-<td align="right"><b>1,020</b></td>
-<td align="right">919</td>
+<td align="right"><b>1,017</b></td>
+<td align="right">917</td>
 <td align="right">95</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1050,7 +1050,7 @@
 | 214 | [Lukundo Kileha](https://github.com/kileha3) <sub>&#64;kileha3</sub> | **261** | 259 | 0 | 0 | 0 |
 | 215 | [RAJ LEE](https://github.com/RajleeGames) <sub>&#64;RajleeGames</sub> | **261** | 241 | 0 | 0 | 0 |
 | 216 | [Adam Mashaka](https://github.com/AdamMashaka) <sub>&#64;AdamMashaka</sub> | **259** | 248 | 0 | 0 | 0 |
-| 217 | [oswardmwambehile](https://github.com/oswardmwambehile) <sub>&#64;oswardmwambehile</sub> | **259** | 248 | 0 | 0 | 0 |
+| 217 | [oswardmwambehile](https://github.com/oswardmwambehile) <sub>&#64;oswardmwambehile</sub> | **258** | 247 | 0 | 0 | 0 |
 | 218 | [Fides Nyaisonga](https://github.com/Fab26-lous) <sub>&#64;Fab26-lous</sub> | **257** | 242 | 0 | 0 | 0 |
 | 219 | [Grace Mchomvu](https://github.com/GraceMchomvu) <sub>&#64;GraceMchomvu</sub> | **257** | 224 | 20 | 0 | 0 |
 | 220 | [Samwel Ngusa](https://github.com/ngusadeep) <sub>&#64;ngusadeep</sub> | **256** | 215 | 9 | 0 | 0 |

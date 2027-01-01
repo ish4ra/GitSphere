@@ -509,7 +509,7 @@
 <td align="right">70</td>
 <td><a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrubisic"><b>Marin Grubišić</b></a><br><sub>&#64;mgrubisic</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">421</td>
+<td align="right">422</td>
 <td><sub>Osijek, Croatia</sub></td>
 </tr>
 <tr>

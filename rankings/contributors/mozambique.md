@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MZ.json">JSON</a>
 
 </div>
 
@@ -261,11 +261,11 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/edwin-Marrima"><img src="https://avatars.githubusercontent.com/u/58696746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwin-Marrima"><b>Edwin Marrima</b></a><br><sub>&#64;edwin-Marrima · 10 followers</sub></td>
-<td align="right"><b>525</b></td>
+<td align="right"><b>527</b></td>
 <td align="right">396</td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td align="right">0</td>
-<td align="right">50</td>
+<td align="right">51</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1042,30 +1042,30 @@
 | 206 | [Ismael Valgy](https://github.com/LGYx2) <sub>&#64;LGYx2</sub> | **90** | 82 | 6 | 0 | 0 |
 | 207 | [Ernesto Jr. Pires](https://github.com/junior-pires) <sub>&#64;junior-pires</sub> | **89** | 87 | 0 | 0 | 1 |
 | 208 | [Isaias De Walter Paulo Palaço](https://github.com/IsaiasPalaco) <sub>&#64;IsaiasPalaco</sub> | **89** | 78 | 2 | 0 | 0 |
-| 209 | [Rachid Muleia](https://github.com/RachidMuleia) <sub>&#64;RachidMuleia</sub> | **88** | 82 | 1 | 0 | 0 |
-| 210 | [José Boné](https://github.com/jose-bone) <sub>&#64;jose-bone</sub> | **88** | 46 | 0 | 34 | 0 |
-| 211 | [Durao Junior](https://github.com/DuraoNhantumboJunior) <sub>&#64;DuraoNhantumboJunior</sub> | **87** | 83 | 0 | 0 | 1 |
-| 212 | [Hericles Chauca](https://github.com/Spl01tion) <sub>&#64;Spl01tion</sub> | **87** | 72 | 7 | 0 | 0 |
-| 213 | [Samuel Maculuve](https://github.com/SamuelMaculuve) <sub>&#64;SamuelMaculuve</sub> | **86** | 70 | 4 | 0 | 0 |
-| 214 | [Nelson Alexandre Mutane](https://github.com/inkomomutane) <sub>&#64;inkomomutane</sub> | **85** | 78 | 0 | 0 | 0 |
-| 215 | [Jay Ubisse](https://github.com/Jay-Ubisse) <sub>&#64;Jay-Ubisse</sub> | **85** | 65 | 10 | 1 | 1 |
-| 216 | [Shaquil Mahomed Hanif](https://github.com/Foximite) <sub>&#64;Foximite</sub> | **85** | 35 | 14 | 3 | 33 |
-| 217 | [Alberto Basilio](https://github.com/albertobasilio) <sub>&#64;albertobasilio</sub> | **84** | 77 | 0 | 0 | 0 |
-| 218 | [Khayllane Nyambir](https://github.com/nyambirkhayllane-svg) <sub>&#64;nyambirkhayllane-svg</sub> | **84** | 66 | 4 | 2 | 5 |
-| 219 | [ARNALDO JULIAO](https://github.com/arnaldojuliao) <sub>&#64;arnaldojuliao</sub> | **83** | 77 | 1 | 0 | 0 |
-| 220 | [Alberto Dgedge](https://github.com/albertodgedge) <sub>&#64;albertodgedge</sub> | **82** | 74 | 0 | 0 | 0 |
-| 221 | [Darken Machava](https://github.com/darkeny) <sub>&#64;darkeny</sub> | **82** | 55 | 23 | 0 | 0 |
-| 222 | [Arlindo Boa](https://github.com/bboa3) <sub>&#64;bboa3</sub> | **80** | 77 | 0 | 0 | 0 |
-| 223 | [Edilson Manjate](https://github.com/edilsonmanjate) <sub>&#64;edilsonmanjate</sub> | **80** | 71 | 7 | 0 | 0 |
-| 224 | [Tadeu Melembe](https://github.com/tadeumelembe) <sub>&#64;tadeumelembe</sub> | **80** | 65 | 13 | 1 | 0 |
-| 225 | [Kelvin Lamas](https://github.com/Kcrazy75) <sub>&#64;Kcrazy75</sub> | **80** | 62 | 17 | 0 | 0 |
-| 226 | [Maizer Aly de Oliveira Gomes](https://github.com/MaizerGomes) <sub>&#64;MaizerGomes</sub> | **79** | 73 | 0 | 0 | 0 |
-| 227 | [Idelio-Mata](https://github.com/Idelio-Mata) <sub>&#64;Idelio-Mata</sub> | **79** | 70 | 0 | 0 | 0 |
-| 228 | [Abubacar Ganesse](https://github.com/abubacarganesse) <sub>&#64;abubacarganesse</sub> | **79** | 61 | 0 | 0 | 0 |
-| 229 | [Estevão Novela Novela](https://github.com/Tengen2907) <sub>&#64;Tengen2907</sub> | **78** | 73 | 1 | 0 | 0 |
-| 230 | [Hagade](https://github.com/alexarlindo) <sub>&#64;alexarlindo</sub> | **78** | 55 | 2 | 2 | 0 |
-| 231 | [zJohn](https://github.com/iamzjohn) <sub>&#64;iamzjohn</sub> | **77** | 77 | 0 | 0 | 0 |
-| 232 | [Unesio Severino](https://github.com/Unesio-Severino) <sub>&#64;Unesio-Severino</sub> | **77** | 71 | 0 | 0 | 0 |
+| 209 | [José Boné](https://github.com/jose-bone) <sub>&#64;jose-bone</sub> | **88** | 46 | 0 | 34 | 0 |
+| 210 | [Durao Junior](https://github.com/DuraoNhantumboJunior) <sub>&#64;DuraoNhantumboJunior</sub> | **87** | 83 | 0 | 0 | 1 |
+| 211 | [Hericles Chauca](https://github.com/Spl01tion) <sub>&#64;Spl01tion</sub> | **87** | 72 | 7 | 0 | 0 |
+| 212 | [Samuel Maculuve](https://github.com/SamuelMaculuve) <sub>&#64;SamuelMaculuve</sub> | **86** | 70 | 4 | 0 | 0 |
+| 213 | [Nelson Alexandre Mutane](https://github.com/inkomomutane) <sub>&#64;inkomomutane</sub> | **85** | 78 | 0 | 0 | 0 |
+| 214 | [Jay Ubisse](https://github.com/Jay-Ubisse) <sub>&#64;Jay-Ubisse</sub> | **85** | 65 | 10 | 1 | 1 |
+| 215 | [Shaquil Mahomed Hanif](https://github.com/Foximite) <sub>&#64;Foximite</sub> | **85** | 35 | 14 | 3 | 33 |
+| 216 | [Alberto Basilio](https://github.com/albertobasilio) <sub>&#64;albertobasilio</sub> | **84** | 77 | 0 | 0 | 0 |
+| 217 | [Khayllane Nyambir](https://github.com/nyambirkhayllane-svg) <sub>&#64;nyambirkhayllane-svg</sub> | **84** | 66 | 4 | 2 | 5 |
+| 218 | [ARNALDO JULIAO](https://github.com/arnaldojuliao) <sub>&#64;arnaldojuliao</sub> | **83** | 77 | 1 | 0 | 0 |
+| 219 | [Alberto Dgedge](https://github.com/albertodgedge) <sub>&#64;albertodgedge</sub> | **82** | 74 | 0 | 0 | 0 |
+| 220 | [Darken Machava](https://github.com/darkeny) <sub>&#64;darkeny</sub> | **82** | 55 | 23 | 0 | 0 |
+| 221 | [Arlindo Boa](https://github.com/bboa3) <sub>&#64;bboa3</sub> | **80** | 77 | 0 | 0 | 0 |
+| 222 | [Edilson Manjate](https://github.com/edilsonmanjate) <sub>&#64;edilsonmanjate</sub> | **80** | 71 | 7 | 0 | 0 |
+| 223 | [Tadeu Melembe](https://github.com/tadeumelembe) <sub>&#64;tadeumelembe</sub> | **80** | 65 | 13 | 1 | 0 |
+| 224 | [Kelvin Lamas](https://github.com/Kcrazy75) <sub>&#64;Kcrazy75</sub> | **80** | 62 | 17 | 0 | 0 |
+| 225 | [Maizer Aly de Oliveira Gomes](https://github.com/MaizerGomes) <sub>&#64;MaizerGomes</sub> | **79** | 73 | 0 | 0 | 0 |
+| 226 | [Idelio-Mata](https://github.com/Idelio-Mata) <sub>&#64;Idelio-Mata</sub> | **79** | 70 | 0 | 0 | 0 |
+| 227 | [Abubacar Ganesse](https://github.com/abubacarganesse) <sub>&#64;abubacarganesse</sub> | **79** | 61 | 0 | 0 | 0 |
+| 228 | [Estevão Novela Novela](https://github.com/Tengen2907) <sub>&#64;Tengen2907</sub> | **78** | 73 | 1 | 0 | 0 |
+| 229 | [Hagade](https://github.com/alexarlindo) <sub>&#64;alexarlindo</sub> | **78** | 55 | 2 | 2 | 0 |
+| 230 | [zJohn](https://github.com/iamzjohn) <sub>&#64;iamzjohn</sub> | **77** | 77 | 0 | 0 | 0 |
+| 231 | [Unesio Severino](https://github.com/Unesio-Severino) <sub>&#64;Unesio-Severino</sub> | **77** | 71 | 0 | 0 | 0 |
+| 232 | [Rachid Muleia](https://github.com/RachidMuleia) <sub>&#64;RachidMuleia</sub> | **77** | 70 | 1 | 0 | 0 |
 | 233 | [M1ngos](https://github.com/M1ngos) <sub>&#64;M1ngos</sub> | **77** | 64 | 2 | 0 | 0 |
 | 234 | [Claudino Alexandre Nhantumbo](https://github.com/ClaudSystems) <sub>&#64;ClaudSystems</sub> | **77** | 54 | 15 | 0 | 0 |
 | 235 | [Agi Dev](https://github.com/agideev) <sub>&#64;agideev</sub> | **74** | 60 | 0 | 0 | 0 |
@@ -1893,7 +1893,7 @@
 | 5 | [Edmilson Muacigarro](https://github.com/iradoweck) <sub>&#64;iradoweck</sub> | **60** | #20 |
 | 6 | [Edmilson Nhabinde](https://github.com/Eddy-Nhabinde) <sub>&#64;Eddy-Nhabinde</sub> | **53** | #41 |
 | 7 | [Celso Octaviano De Carvalho](https://github.com/CelsoDeCarvalho) <sub>&#64;CelsoDeCarvalho</sub> | **41** | #90 |
-| 8 | [José Boné](https://github.com/jose-bone) <sub>&#64;jose-bone</sub> | **34** | #210 |
+| 8 | [José Boné](https://github.com/jose-bone) <sub>&#64;jose-bone</sub> | **34** | #209 |
 | 9 | [Estandar](https://github.com/EstandarMustaq) <sub>&#64;EstandarMustaq</sub> | **26** | #24 |
 | 10 | [Carsai Mozambique](https://github.com/carsaimz) <sub>&#64;carsaimz</sub> | **16** | #7 |
 
@@ -1911,7 +1911,7 @@
 | 5 | [Feliciano Mazoio](https://github.com/nozotrox) <sub>&#64;nozotrox</sub> | **60** | #165 |
 | 6 | [Michelle Evans](https://github.com/mvevans89) <sub>&#64;mvevans89</sub> | **56** | #55 |
 | 7 | [Alberto Cláudio Mandlate](https://github.com/albertomandlate) <sub>&#64;albertomandlate</sub> | **55** | #56 |
-| 8 | [Edwin Marrima](https://github.com/edwin-Marrima) <sub>&#64;edwin-Marrima</sub> | **50** | #27 |
+| 8 | [Edwin Marrima](https://github.com/edwin-Marrima) <sub>&#64;edwin-Marrima</sub> | **51** | #27 |
 | 9 | [Augusto Domingos](https://github.com/AghastyGD) <sub>&#64;AghastyGD</sub> | **46** | #38 |
 | 10 | [Arlindo Abdul](https://github.com/lizzyman04) <sub>&#64;lizzyman04</sub> | **43** | #8 |
 

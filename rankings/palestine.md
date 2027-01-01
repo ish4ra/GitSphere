@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/Defensive-Security-Hub"><b>MrM8BRH/Defensive-Security-Hub</b></a><br><sub>A curated collection of essential resources, tools, and references for Security Operations Center (SOC) analysts.</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">5</td>
+<td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;567k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;567k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RU.json">JSON</a>
 
 </div>
 
@@ -1412,14 +1412,14 @@
 | 560 | [John RaM](https://github.com/CyberSys) <sub>&#64;CyberSys</sub> | **114** | 12 | 1 | 0 | 2 |
 | 561 | [w-495](https://github.com/w495) <sub>&#64;w495</sub> | **113** | 110 | 0 | 0 | 0 |
 | 562 | [trolley813](https://github.com/trolley813) <sub>&#64;trolley813</sub> | **113** | 83 | 12 | 6 | 6 |
-| 563 | [Dmitriy Belyaev](https://github.com/dbelyaeff) <sub>&#64;dbelyaeff</sub> | **112** | 104 | 0 | 0 | 0 |
-| 564 | [Stanislav](https://github.com/sokolovstas) <sub>&#64;sokolovstas</sub> | **112** | 102 | 8 | 0 | 0 |
-| 565 | [Evgeny Cherkashin](https://github.com/eugeneai) <sub>&#64;eugeneai</sub> | **112** | 99 | 2 | 0 | 0 |
-| 566 | [Yura Averichev](https://github.com/Royal-Aver) <sub>&#64;Royal-Aver</sub> | **112** | 88 | 12 | 0 | 0 |
-| 567 | [Savinov Vasiliy](https://github.com/savinovvu) <sub>&#64;savinovvu</sub> | **111** | 102 | 0 | 0 | 0 |
-| 568 | [Alex](https://github.com/AlexGyver) <sub>&#64;AlexGyver</sub> | **111** | 99 | 0 | 0 | 0 |
-| 569 | [wearetyomsmnv](https://github.com/wearetyomsmnv) <sub>&#64;wearetyomsmnv</sub> | **111** | 99 | 3 | 0 | 0 |
-| 570 | [Artiom Neganov](https://github.com/OnkelTem) <sub>&#64;OnkelTem</sub> | **111** | 67 | 8 | 0 | 21 |
+| 563 | [Artiom Neganov](https://github.com/OnkelTem) <sub>&#64;OnkelTem</sub> | **113** | 68 | 8 | 0 | 21 |
+| 564 | [Dmitriy Belyaev](https://github.com/dbelyaeff) <sub>&#64;dbelyaeff</sub> | **112** | 104 | 0 | 0 | 0 |
+| 565 | [Stanislav](https://github.com/sokolovstas) <sub>&#64;sokolovstas</sub> | **112** | 102 | 8 | 0 | 0 |
+| 566 | [Evgeny Cherkashin](https://github.com/eugeneai) <sub>&#64;eugeneai</sub> | **112** | 99 | 2 | 0 | 0 |
+| 567 | [Yura Averichev](https://github.com/Royal-Aver) <sub>&#64;Royal-Aver</sub> | **112** | 88 | 12 | 0 | 0 |
+| 568 | [Savinov Vasiliy](https://github.com/savinovvu) <sub>&#64;savinovvu</sub> | **111** | 102 | 0 | 0 | 0 |
+| 569 | [Alex](https://github.com/AlexGyver) <sub>&#64;AlexGyver</sub> | **111** | 99 | 0 | 0 | 0 |
+| 570 | [wearetyomsmnv](https://github.com/wearetyomsmnv) <sub>&#64;wearetyomsmnv</sub> | **111** | 99 | 3 | 0 | 0 |
 | 571 | [Corvax](https://github.com/VladKalachev) <sub>&#64;VladKalachev</sub> | **110** | 107 | 0 | 0 | 1 |
 | 572 | [Paul Rozhkin](https://github.com/paulrozhkin) <sub>&#64;paulrozhkin</sub> | **110** | 101 | 6 | 0 | 0 |
 | 573 | [Sergey Kovalev](https://github.com/skvl) <sub>&#64;skvl</sub> | **109** | 102 | 0 | 0 | 1 |

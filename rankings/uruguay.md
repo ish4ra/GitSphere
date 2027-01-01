@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/neuralnoise"><b>leopiney/neuralnoise</b></a><br><sub>The AI Podcast Studio: generate podcasts scripts and their audio version with a team of AI workers in a Podcast Studio…</sub></td>
 <td align="right"><b>231</b></td>
-<td align="right">26</td>
+<td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>

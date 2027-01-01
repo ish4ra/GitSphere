@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/Sitraka17"><img src="https://avatars.githubusercontent.com/u/49253764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitraka17"><b>Sitraka Forler</b></a><br><sub>&#64;Sitraka17</sub></td>
 <td align="right"><b>118</b></td>
-<td align="right">129</td>
+<td align="right">130</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
 <tr>

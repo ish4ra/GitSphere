@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Kalebu"><img src="https://avatars.githubusercontent.com/u/41791983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kalebu"><b>Jordan Kalebu</b></a><br><sub>&#64;Kalebu</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>966</b></td>
 <td align="right">243</td>
 <td><sub>Dar es Salaam , Tanzania</sub></td>
 </tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">62</td>
+<td><sub>DODOMA -TANZANIA</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/gisacc54"><img src="https://avatars.githubusercontent.com/u/26409239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gisacc54"><b>Gift Msigwa</b></a><br><sub>&#64;gisacc54</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">63</td>
 <td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">62</td>
-<td><sub>DODOMA -TANZANIA</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>

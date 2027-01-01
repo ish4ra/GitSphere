@@ -768,8 +768,8 @@
 | 134 | [Bennacer Mohamed Akram](https://github.com/akramex-dz) <sub>&#64;akramex-dz</sub> | **122** | 23 | <sub>Blida , Algeria</sub> |
 | 135 | [KHALDOUN Mohsen](https://github.com/mohsenuss91) <sub>&#64;mohsenuss91</sub> | **121** | 469 | <sub>Algeria, El tarf, El kala</sub> |
 | 136 | [Yasser Messahli](https://github.com/yassermessahli) <sub>&#64;yassermessahli</sub> | **121** | 24 | <sub>Sétif</sub> |
-| 137 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **119** | 46 | <sub>Algeria, Tlemcen</sub> |
-| 138 | [ShininGami](https://github.com/ScriptSK) <sub>&#64;ScriptSK</sub> | **119** | 19 | <sub>Algeria</sub> |
+| 137 | [ShininGami](https://github.com/ScriptSK) <sub>&#64;ScriptSK</sub> | **119** | 19 | <sub>Algeria</sub> |
+| 138 | [Amine Mokeddem](https://github.com/MokeddemAmine) <sub>&#64;MokeddemAmine</sub> | **118** | 46 | <sub>Algeria, Tlemcen</sub> |
 | 139 | [ilies ouldmenouer](https://github.com/ilies-space) <sub>&#64;ilies-space</sub> | **117** | 100 | <sub>algeria</sub> |
 | 140 | [Yasser Null](https://github.com/YasserNull) <sub>&#64;YasserNull</sub> | **117** | 23 | <sub>Algeria</sub> |
 | 141 | [Mino](https://github.com/wanderman0) <sub>&#64;wanderman0</sub> | **116** | 1 | <sub>Algeria 🇩🇿</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
-- **Location discovery:** term 41 of 154 in round 1.
+- **Location discovery:** term 43 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

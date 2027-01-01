@@ -1629,7 +1629,7 @@
 | 971 | [Mammad Mammadli](https://github.com/memmed24) <sub>&#64;memmed24</sub> | **16** | 64 | <sub>Baku Azerbaijan</sub> |
 | 972 | [Aytaj](https://github.com/AytajVV) <sub>&#64;AytajVV</sub> | **16** | 63 | <sub>Baku</sub> |
 | 973 | [Orkhan](https://github.com/orkhand4) <sub>&#64;orkhand4</sub> | **16** | 59 | <sub>Baku, Azerbaijan</sub> |
-| 974 | [ayxan](https://github.com/ayxan20145-prog) <sub>&#64;ayxan20145-prog</sub> | **16** | 55 | <sub>Azerbaijan</sub> |
+| 974 | [ayxan](https://github.com/ayxan20145-prog) <sub>&#64;ayxan20145-prog</sub> | **16** | 57 | <sub>Azerbaijan</sub> |
 | 975 | [Javid Alakbarli](https://github.com/1javid) <sub>&#64;1javid</sub> | **16** | 48 | <sub>Baku, Azerbaijan</sub> |
 | 976 | [Elvin Aghalarov](https://github.com/elvinaqalarov99) <sub>&#64;elvinaqalarov99</sub> | **16** | 47 | <sub>Baku, Azerbaijan</sub> |
 | 977 | [Elchin Abdurahman](https://github.com/ElchinAbdurahman) <sub>&#64;ElchinAbdurahman</sub> | **16** | 45 | <sub>Baku</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 89 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

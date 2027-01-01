@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>961</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>961</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/HN.json">JSON</a>
 
 </div>
 
@@ -414,10 +414,10 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/DanDavD"><img src="https://avatars.githubusercontent.com/u/124285697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanDavD"><b>Daniel David</b></a><br><sub>&#64;DanDavD · 3 followers</sub></td>
-<td align="right"><b>717</b></td>
-<td align="right">479</td>
-<td align="right">210</td>
-<td align="right">8</td>
+<td align="right"><b>725</b></td>
+<td align="right">488</td>
+<td align="right">212</td>
+<td align="right">4</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1882,7 +1882,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,525 of 1,530 discovered developers (5 awaiting measurement).
+- **Measured:** 1,526 of 1,530 discovered developers (4 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

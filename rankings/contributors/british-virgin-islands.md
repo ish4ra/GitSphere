@@ -35,9 +35,9 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/justmoon"><img src="https://avatars.githubusercontent.com/u/53233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmoon"><b>Stefan Thomas</b></a><br><sub>&#64;justmoon · 560 followers</sub></td>
-<td align="right"><b>1,859</b></td>
-<td align="right">1,859</td>
+<td><a href="https://github.com/justmoon"><img src="https://avatars.githubusercontent.com/u/53233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justmoon"><b>Stefan Thomas</b></a><br><sub>&#64;justmoon · 561 followers</sub></td>
+<td align="right"><b>1,888</b></td>
+<td align="right">1,888</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

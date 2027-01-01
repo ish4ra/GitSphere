@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ELjayMedia"><img src="https://avatars.githubusercontent.com/u/150596482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ELjayMedia"><b>Lethukuthula Ndwandwe</b></a><br><sub>&#64;ELjayMedia · 0 followers</sub></td>
-<td align="right"><b>3,308</b></td>
-<td align="right">2,334</td>
-<td align="right">942</td>
+<td align="right"><b>3,196</b></td>
+<td align="right">2,224</td>
+<td align="right">940</td>
 <td align="right">0</td>
 <td align="right">30</td>
 </tr>
@@ -1005,7 +1005,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **942** | #1 |
+| 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **940** | #1 |
 | 🥈 | [Lindani Masuku GKA](https://github.com/masukundani-png) <sub>&#64;masukundani-png</sub> | **58** | #9 |
 | 🥉 | [Mayo](https://github.com/mayo23-06-02) <sub>&#64;mayo23-06-02</sub> | **36** | #5 |
 | 4 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **33** | #4 |

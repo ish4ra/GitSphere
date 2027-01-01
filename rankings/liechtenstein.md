@@ -628,7 +628,7 @@
 <td align="right">87</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/counterstake-sdk"><b>byteball/counterstake-sdk</b></a><br><sub>Counterstake SDK for integrating cross-chain transactions in your dapps https://counterstake.org</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">4</td>
+<td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>

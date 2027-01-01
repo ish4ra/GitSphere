@@ -841,11 +841,11 @@
 | 207 | [Ioannis Kokkinidis](https://github.com/SudoPlz) <sub>&#64;SudoPlz</sub> | **117** | 113 | <sub>Thessaloniki, Greece</sub> |
 | 208 | [Dimitris Zervas](https://github.com/dzervas) <sub>&#64;dzervas</sub> | **117** | 87 | <sub>Larissa, Greece</sub> |
 | 209 | [Anargyros Tsadimas](https://github.com/tsadimas) <sub>&#64;tsadimas</sub> | **117** | 76 | <sub>Athens, Greece</sub> |
-| 210 | [George Kargiotakis](https://github.com/kargig) <sub>&#64;kargig</sub> | **117** | 43 | <sub>Athens, Greece</sub> |
+| 210 | [George Kargiotakis](https://github.com/kargig) <sub>&#64;kargig</sub> | **117** | 44 | <sub>Athens, Greece</sub> |
 | 211 | [Nikitas I/O](https://github.com/Nikitas-io) <sub>&#64;Nikitas-io</sub> | **117** | 37 | <sub>Greece</sub> |
-| 212 | [Andy](https://github.com/AAndyProgram) <sub>&#64;AAndyProgram</sub> | **117** | 6 | <sub>Greece</sub> |
-| 213 | [Papapetrou Patroklos](https://github.com/ppapapetrou76) <sub>&#64;ppapapetrou76</sub> | **116** | 70 | <sub>Thessaloniki, Greece</sub> |
-| 214 | [Mariela Gutiérrez](https://github.com/MarieGutiz) <sub>&#64;MarieGutiz</sub> | **116** | 27 | <sub>Greece</sub> |
+| 212 | [Mariela Gutiérrez](https://github.com/MarieGutiz) <sub>&#64;MarieGutiz</sub> | **117** | 27 | <sub>Greece</sub> |
+| 213 | [Andy](https://github.com/AAndyProgram) <sub>&#64;AAndyProgram</sub> | **117** | 6 | <sub>Greece</sub> |
+| 214 | [Papapetrou Patroklos](https://github.com/ppapapetrou76) <sub>&#64;ppapapetrou76</sub> | **116** | 70 | <sub>Thessaloniki, Greece</sub> |
 | 215 | [Kirouane Ayoub](https://github.com/Kirouane-Ayoub) <sub>&#64;Kirouane-Ayoub</sub> | **115** | 143 | <sub>Greece</sub> |
 | 216 | [Orfeas Zafeiris](https://github.com/OrfeasZ) <sub>&#64;OrfeasZ</sub> | **115** | 103 | <sub>Greece</sub> |
 | 217 | [Demetri Efffthimiou](https://github.com/dftm) <sub>&#64;dftm</sub> | **115** | 22 | <sub>Athens, GR</sub> |

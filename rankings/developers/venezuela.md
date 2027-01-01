@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/kbtale"><img src="https://avatars.githubusercontent.com/u/36908755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbtale"><b>Carlos Bolívar</b></a><br><sub>&#64;kbtale</sub></td>
 <td align="right"><b>80</b></td>
-<td align="right">65</td>
+<td align="right">73</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>

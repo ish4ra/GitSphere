@@ -360,24 +360,24 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/bring-shrubbery"><img src="https://avatars.githubusercontent.com/u/29360707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bring-shrubbery"><b>Antoni Silvestrovič</b></a><br><sub>&#64;bring-shrubbery</sub></td>
+<td align="right"><b>120</b></td>
+<td align="right">70</td>
+<td><sub>Vilnius, Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/mvarnagiris"><img src="https://avatars.githubusercontent.com/u/1196127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvarnagiris"><b>Mantas Varnagiris</b></a><br><sub>&#64;mvarnagiris</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">29</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/savonarola"><img src="https://avatars.githubusercontent.com/u/4236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/savonarola"><b>Ilia Averianov</b></a><br><sub>&#64;savonarola</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">166</td>
 <td><sub>Vilnius</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><a href="https://github.com/bring-shrubbery"><img src="https://avatars.githubusercontent.com/u/29360707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bring-shrubbery"><b>Antoni Silvestrovič</b></a><br><sub>&#64;bring-shrubbery</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">70</td>
-<td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

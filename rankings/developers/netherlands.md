@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MaartenGr"><img src="https://avatars.githubusercontent.com/u/25746895?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaartenGr"><b>Maarten Grootendorst</b></a><br><sub>&#64;MaartenGr</sub></td>
-<td align="right"><b>3,158</b></td>
+<td align="right"><b>3,159</b></td>
 <td align="right">33</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **966** | 125 | <sub>Leiden, Netherlands</sub> |
+| 101 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **967** | 125 | <sub>Leiden, Netherlands</sub> |
 | 102 | [Alexander Overvoorde](https://github.com/Overv) <sub>&#64;Overv</sub> | **951** | 38 | <sub>Delft, The Netherlands</sub> |
 | 103 | [Hein Rutjes](https://github.com/IjzerenHein) <sub>&#64;IjzerenHein</sub> | **945** | 171 | <sub>The Netherlands</sub> |
 | 104 | [Adewale Abati](https://github.com/acekyd) <sub>&#64;acekyd</sub> | **934** | 167 | <sub>Amsterdam, Netherlands</sub> |
@@ -818,9 +818,9 @@
 | 184 | [Daniël de Kok](https://github.com/danieldk) <sub>&#64;danieldk</sub> | **559** | 125 | <sub>Groningen, The Netherlands</sub> |
 | 185 | [Frans Bouma](https://github.com/FransBouma) <sub>&#64;FransBouma</sub> | **558** | 40 | <sub>The Hague, The Netherlands</sub> |
 | 186 | [Roman Pronskiy](https://github.com/pronskiy) <sub>&#64;pronskiy</sub> | **557** | 112 | <sub>Amsterdam, The Netherlands</sub> |
-| 187 | [Diana Ungaro Arnos](https://github.com/dianaarnos) <sub>&#64;dianaarnos</sub> | **551** | 29 | <sub>Haarlem, Netherlands</sub> |
-| 188 | [Wesley](https://github.com/wslyvh) <sub>&#64;wslyvh</sub> | **550** | 129 | <sub>Amsterdam, NL</sub> |
-| 189 | [bert hubert](https://github.com/berthubert) <sub>&#64;berthubert</sub> | **550** | 43 | <sub>Nootdorp</sub> |
+| 187 | [bert hubert](https://github.com/berthubert) <sub>&#64;berthubert</sub> | **551** | 43 | <sub>Nootdorp</sub> |
+| 188 | [Diana Ungaro Arnos](https://github.com/dianaarnos) <sub>&#64;dianaarnos</sub> | **551** | 29 | <sub>Haarlem, Netherlands</sub> |
+| 189 | [Wesley](https://github.com/wslyvh) <sub>&#64;wslyvh</sub> | **550** | 129 | <sub>Amsterdam, NL</sub> |
 | 190 | [Kilian Valkhof](https://github.com/Kilian) <sub>&#64;Kilian</sub> | **549** | 139 | <sub>Zoetermeer, the netherlands</sub> |
 | 191 | [Rafael Dohms](https://github.com/rdohms) <sub>&#64;rdohms</sub> | **546** | 181 | <sub>Amsterdam, The Netherlands</sub> |
 | 192 | [Claudio Dekker](https://github.com/claudiodekker) <sub>&#64;claudiodekker</sub> | **545** | 54 | <sub>Amsterdam, The Netherlands</sub> |
@@ -1676,7 +1676,7 @@
 | Amersfoort | 10 | ▍ | #86 <a href="https://github.com/basdijkstra">&#64;basdijkstra</a> |
 | Den Haag | 9 | ▍ | #44 <a href="https://github.com/EgeBalci">&#64;EgeBalci</a> |
 | Leiden | 8 | ▎ | #27 <a href="https://github.com/yole">&#64;yole</a> |
-| Haarlem | 7 | ▎ | #187 <a href="https://github.com/dianaarnos">&#64;dianaarnos</a> |
+| Haarlem | 7 | ▎ | #188 <a href="https://github.com/dianaarnos">&#64;dianaarnos</a> |
 | Hilversum | 5 | ▏ | #84 <a href="https://github.com/lcobucci">&#64;lcobucci</a> |
 | Amstelveen | 5 | ▏ | #355 <a href="https://github.com/klaasnicolaas">&#64;klaasnicolaas</a> |
 | Wageningen | 4 | ▏ | #55 <a href="https://github.com/fonsp">&#64;fonsp</a> |

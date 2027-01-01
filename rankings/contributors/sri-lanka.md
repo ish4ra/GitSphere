@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;997k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;997k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
 
 </div>
 
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/ThilinaTLM"><img src="https://avatars.githubusercontent.com/u/41065538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThilinaTLM"><b>Thilina Lakshan</b></a><br><sub>&#64;ThilinaTLM · 28 followers</sub></td>
+<td align="right"><b>3,642</b></td>
+<td align="right">2,637</td>
+<td align="right">937</td>
+<td align="right">3</td>
+<td align="right">49</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/RAVEENSR"><img src="https://avatars.githubusercontent.com/u/19996612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RAVEENSR"><b>Raveen Savinda Rathnayake</b></a><br><sub>&#64;RAVEENSR · 14 followers</sub></td>
 <td align="right"><b>3,460</b></td>
 <td align="right">2,470</td>
@@ -277,7 +286,7 @@
 <td align="right">71</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Javitha080"><img src="https://avatars.githubusercontent.com/u/206020062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Javitha080"><b>Xen0n0</b></a><br><sub>&#64;Javitha080 · 3 followers</sub></td>
 <td align="right"><b>3,459</b></td>
 <td align="right">3,398</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/thathsarabandara"><img src="https://avatars.githubusercontent.com/u/155525565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thathsarabandara"><b>Thathsara Bandara</b></a><br><sub>&#64;thathsarabandara · 5 followers</sub></td>
 <td align="right"><b>3,458</b></td>
 <td align="right">3,296</td>
@@ -295,22 +304,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/dev-sandakelum"><img src="https://avatars.githubusercontent.com/u/194472796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-sandakelum"><b>Hasitha Sandakelum</b></a><br><sub>&#64;dev-sandakelum · 15 followers</sub></td>
 <td align="right"><b>3,446</b></td>
 <td align="right">3,241</td>
 <td align="right">111</td>
 <td align="right">9</td>
 <td align="right">37</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/ThilinaTLM"><img src="https://avatars.githubusercontent.com/u/41065538?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThilinaTLM"><b>Thilina Lakshan</b></a><br><sub>&#64;ThilinaTLM · 28 followers</sub></td>
-<td align="right"><b>3,443</b></td>
-<td align="right">2,552</td>
-<td align="right">825</td>
-<td align="right">3</td>
-<td align="right">46</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/nmdra"><img src="https://avatars.githubusercontent.com/u/73674803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmdra"><b>NIMENDRA</b></a><br><sub>&#64;nmdra · 69 followers</sub></td>
+<td align="right"><b>2,984</b></td>
+<td align="right">2,751</td>
+<td align="right">68</td>
+<td align="right">88</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/kaje94"><img src="https://avatars.githubusercontent.com/u/20398722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaje94"><b>Kajendran Alagaratnam</b></a><br><sub>&#64;kaje94 · 15 followers</sub></td>
 <td align="right"><b>2,966</b></td>
 <td align="right">2,151</td>
@@ -394,22 +403,13 @@
 <td align="right">245</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/heshanpadmasiri"><img src="https://avatars.githubusercontent.com/u/17991461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heshanpadmasiri"><b>Heshan Padmasiri</b></a><br><sub>&#64;heshanpadmasiri · 71 followers</sub></td>
 <td align="right"><b>2,929</b></td>
 <td align="right">1,294</td>
 <td align="right">510</td>
 <td align="right">170</td>
 <td align="right">936</td>
-</tr>
-<tr>
-<td align="right">43</td>
-<td><a href="https://github.com/nmdra"><img src="https://avatars.githubusercontent.com/u/73674803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nmdra"><b>NIMENDRA</b></a><br><sub>&#64;nmdra · 69 followers</sub></td>
-<td align="right"><b>2,924</b></td>
-<td align="right">2,691</td>
-<td align="right">69</td>
-<td align="right">88</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -934,11 +934,11 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Musab Mahmoodh](https://github.com/MusabMahmoodh) <sub>&#64;MusabMahmoodh</sub> | **1,488** | 473 | 412 | 259 | 330 |
-| 102 | [Ishara Sahan Kaushalya Weerathunga](https://github.com/Sahan-Kaushalya) <sub>&#64;Sahan-Kaushalya</sub> | **1,477** | 1,362 | 44 | 2 | 12 |
-| 103 | [Sithija Nelusha Silva](https://github.com/snelusha) <sub>&#64;snelusha</sub> | **1,476** | 1,026 | 269 | 27 | 132 |
-| 104 | [Chanuka Ranathunga](https://github.com/ChanukaUOJ) <sub>&#64;ChanukaUOJ</sub> | **1,464** | 959 | 142 | 172 | 169 |
-| 105 | [Thevakumar-Luheerathan](https://github.com/Thevakumar-Luheerathan) <sub>&#64;Thevakumar-Luheerathan</sub> | **1,451** | 597 | 636 | 106 | 47 |
+| 101 | [Ishara Sahan Kaushalya Weerathunga](https://github.com/Sahan-Kaushalya) <sub>&#64;Sahan-Kaushalya</sub> | **1,477** | 1,362 | 44 | 2 | 12 |
+| 102 | [Sithija Nelusha Silva](https://github.com/snelusha) <sub>&#64;snelusha</sub> | **1,476** | 1,026 | 269 | 27 | 132 |
+| 103 | [Chanuka Ranathunga](https://github.com/ChanukaUOJ) <sub>&#64;ChanukaUOJ</sub> | **1,464** | 959 | 142 | 172 | 169 |
+| 104 | [Thevakumar-Luheerathan](https://github.com/Thevakumar-Luheerathan) <sub>&#64;Thevakumar-Luheerathan</sub> | **1,451** | 597 | 636 | 106 | 47 |
+| 105 | [Musab Mahmoodh](https://github.com/MusabMahmoodh) <sub>&#64;MusabMahmoodh</sub> | **1,446** | 433 | 407 | 259 | 335 |
 | 106 | [Arshika Perera](https://github.com/aashikam) <sub>&#64;aashikam</sub> | **1,424** | 951 | 390 | 64 | 7 |
 | 107 | [Visal Rajapakse](https://github.com/v15a1) <sub>&#64;v15a1</sub> | **1,416** | 733 | 176 | 486 | 8 |
 | 108 | [Sasindu Alahakoon](https://github.com/SasinduDilshara) <sub>&#64;SasinduDilshara</sub> | **1,406** | 674 | 212 | 356 | 105 |
@@ -1147,18 +1147,18 @@
 | 303 | [Dinuka Lakmal](https://github.com/Dinuka0512) <sub>&#64;Dinuka0512</sub> | **504** | 450 | 13 | 0 | 0 |
 | 304 | [Iddhi Sulakshana](https://github.com/iddhi-sulakshana) <sub>&#64;iddhi-sulakshana</sub> | **503** | 429 | 42 | 4 | 5 |
 | 305 | [Nipuni Paaris](https://github.com/NipuniBhagya) <sub>&#64;NipuniBhagya</sub> | **503** | 263 | 104 | 95 | 24 |
-| 306 | [Darshana Ariyarathna](https://github.com/DarshanaUOP) <sub>&#64;DarshanaUOP</sub> | **500** | 301 | 68 | 53 | 73 |
-| 307 | [Janithpm](https://github.com/Janithpm) <sub>&#64;Janithpm</sub> | **497** | 452 | 38 | 0 | 0 |
-| 308 | [Pramitha Jayasooriya](https://github.com/PramithaMJ) <sub>&#64;PramithaMJ</sub> | **496** | 426 | 52 | 0 | 0 |
-| 309 | [Faij Ahamed](https://github.com/FaijAhamed-ML) <sub>&#64;FaijAhamed-ML</sub> | **496** | 413 | 12 | 0 | 0 |
-| 310 | [Hasaranga Samarakoon](https://github.com/HasarangaSam) <sub>&#64;HasarangaSam</sub> | **494** | 452 | 5 | 0 | 0 |
-| 311 | [Devin Dissanayaka](https://github.com/DiyRex) <sub>&#64;DiyRex</sub> | **494** | 398 | 39 | 25 | 0 |
-| 312 | [Tharusha Jayasooriya](https://github.com/Tharusha-dev) <sub>&#64;Tharusha-dev</sub> | **494** | 395 | 86 | 1 | 0 |
-| 313 | [Waruna](https://github.com/warunacds) <sub>&#64;warunacds</sub> | **493** | 411 | 60 | 0 | 1 |
-| 314 | [Gavindu achintha](https://github.com/Gavinduachintha) <sub>&#64;Gavinduachintha</sub> | **490** | 435 | 16 | 4 | 0 |
-| 315 | [Thusala Piyarisi](https://github.com/thusalapi) <sub>&#64;thusalapi</sub> | **489** | 443 | 29 | 2 | 1 |
-| 316 | [Dilmith Pathirana](https://github.com/dilmithp) <sub>&#64;dilmithp</sub> | **485** | 361 | 101 | 6 | 0 |
-| 317 | [Nimesh Akalanka Hettiarachchi](https://github.com/nimeshakalanka) <sub>&#64;nimeshakalanka</sub> | **484** | 390 | 37 | 41 | 2 |
+| 306 | [Nimesh Akalanka Hettiarachchi](https://github.com/nimeshakalanka) <sub>&#64;nimeshakalanka</sub> | **500** | 403 | 39 | 41 | 2 |
+| 307 | [Darshana Ariyarathna](https://github.com/DarshanaUOP) <sub>&#64;DarshanaUOP</sub> | **500** | 301 | 68 | 53 | 73 |
+| 308 | [Janithpm](https://github.com/Janithpm) <sub>&#64;Janithpm</sub> | **497** | 452 | 38 | 0 | 0 |
+| 309 | [Pramitha Jayasooriya](https://github.com/PramithaMJ) <sub>&#64;PramithaMJ</sub> | **496** | 426 | 52 | 0 | 0 |
+| 310 | [Faij Ahamed](https://github.com/FaijAhamed-ML) <sub>&#64;FaijAhamed-ML</sub> | **496** | 413 | 12 | 0 | 0 |
+| 311 | [Hasaranga Samarakoon](https://github.com/HasarangaSam) <sub>&#64;HasarangaSam</sub> | **494** | 452 | 5 | 0 | 0 |
+| 312 | [Devin Dissanayaka](https://github.com/DiyRex) <sub>&#64;DiyRex</sub> | **494** | 398 | 39 | 25 | 0 |
+| 313 | [Tharusha Jayasooriya](https://github.com/Tharusha-dev) <sub>&#64;Tharusha-dev</sub> | **494** | 395 | 86 | 1 | 0 |
+| 314 | [Waruna](https://github.com/warunacds) <sub>&#64;warunacds</sub> | **493** | 411 | 60 | 0 | 1 |
+| 315 | [Gavindu achintha](https://github.com/Gavinduachintha) <sub>&#64;Gavinduachintha</sub> | **490** | 435 | 16 | 4 | 0 |
+| 316 | [Thusala Piyarisi](https://github.com/thusalapi) <sub>&#64;thusalapi</sub> | **489** | 443 | 29 | 2 | 1 |
+| 317 | [Dilmith Pathirana](https://github.com/dilmithp) <sub>&#64;dilmithp</sub> | **485** | 361 | 101 | 6 | 0 |
 | 318 | [Gayashan](https://github.com/gayashan4lk) <sub>&#64;gayashan4lk</sub> | **483** | 401 | 55 | 2 | 7 |
 | 319 | [Tharindu Madhushan](https://github.com/tharinm) <sub>&#64;tharinm</sub> | **481** | 463 | 5 | 0 | 0 |
 | 320 | [Amandi Nimasha](https://github.com/nimashaklaa) <sub>&#64;nimashaklaa</sub> | **481** | 462 | 1 | 0 | 0 |
@@ -1870,14 +1870,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dr. M H B Ariyaratne](https://github.com/buddhika75) <sub>&#64;buddhika75</sub> | **3,809** | #4 |
 | 🥈 | [Rashmika Silva](https://github.com/Rashmika998) <sub>&#64;Rashmika998</sub> | **964** | #7 |
-| 🥉 | [Ayesh Almeida](https://github.com/ayeshLK) <sub>&#64;ayeshLK</sub> | **850** | #20 |
-| 4 | [Thilina Lakshan](https://github.com/ThilinaTLM) <sub>&#64;ThilinaTLM</sub> | **825** | #32 |
+| 🥉 | [Thilina Lakshan](https://github.com/ThilinaTLM) <sub>&#64;ThilinaTLM</sub> | **937** | #28 |
+| 4 | [Ayesh Almeida](https://github.com/ayeshLK) <sub>&#64;ayeshLK</sub> | **850** | #20 |
 | 5 | [Sajith Ekanayaka](https://github.com/rksk) <sub>&#64;rksk</sub> | **772** | #19 |
 | 6 | [sameerasw.com](https://github.com/sameerasw) <sub>&#64;sameerasw</sub> | **750** | #5 |
 | 7 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **703** | #21 |
 | 8 | [Kanushka Gayan](https://github.com/kanushka) <sub>&#64;kanushka</sub> | **639** | #8 |
 | 9 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **636** | #16 |
-| 10 | [Thevakumar-Luheerathan](https://github.com/Thevakumar-Luheerathan) <sub>&#64;Thevakumar-Luheerathan</sub> | **636** | #105 |
+| 10 | [Thevakumar-Luheerathan](https://github.com/Thevakumar-Luheerathan) <sub>&#64;Thevakumar-Luheerathan</sub> | **636** | #104 |
 
 </details>
 
@@ -1905,7 +1905,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dr. M H B Ariyaratne](https://github.com/buddhika75) <sub>&#64;buddhika75</sub> | **2,416** | #4 |
-| 🥈 | [Heshan Padmasiri](https://github.com/heshanpadmasiri) <sub>&#64;heshanpadmasiri</sub> | **936** | #42 |
+| 🥈 | [Heshan Padmasiri](https://github.com/heshanpadmasiri) <sub>&#64;heshanpadmasiri</sub> | **936** | #43 |
 | 🥉 | [Krishnananthalingam Tharmigan](https://github.com/TharmiganK) <sub>&#64;TharmiganK</sub> | **909** | #21 |
 | 4 | [Suseenthiran Arulraj Rumeasiyan](https://github.com/Rumeasiyan) <sub>&#64;Rumeasiyan</sub> | **706** | #70 |
 | 5 | [Kavindu Sachinthe](https://github.com/kavix) <sub>&#64;kavix</sub> | **409** | #49 |
@@ -1913,7 +1913,7 @@
 | 7 | [haxllo](https://github.com/haxllo) <sub>&#64;haxllo</sub> | **362** | #34 |
 | 8 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **355** | #16 |
 | 9 | [Trishan Fernando](https://github.com/Trishan0) <sub>&#64;Trishan0</sub> | **345** | #78 |
-| 10 | [Musab Mahmoodh](https://github.com/MusabMahmoodh) <sub>&#64;MusabMahmoodh</sub> | **330** | #101 |
+| 10 | [Musab Mahmoodh](https://github.com/MusabMahmoodh) <sub>&#64;MusabMahmoodh</sub> | **335** | #105 |
 
 </details>
 

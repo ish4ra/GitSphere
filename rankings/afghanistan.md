@@ -243,13 +243,13 @@
 <td align="right">32</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-crash-addon"><b>AntiCope/meteor-crash-addon</b></a><br><sub>Add-on that includes various server crashing methods</sub></td>
 <td align="right"><b>122</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/shahghasiadil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shahghasiadil/laravel-clean-architecture-ddd-cqrs"><b>shahghasiadil/laravel-clean-architecture-ddd-cqrs</b></a><br><sub>Explore Domain-Driven Design and CQRS in Laravel with this clean and scalable architecture template, ideal for complex…</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">28</td>
 <td>PHP</td>
 </tr>
@@ -735,7 +735,7 @@
 | Dart | 32 | ████████ | 6.5k | #3 <a href="https://github.com/afgprogrammer/Flutter-Complete-e-commerce">afgprogrammer/Flutter-Complete-e-commer…</a> |
 | JavaScript | 12 | ███ | 935 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
 | No language detected | 11 | ██▊ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
-| PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
+| PHP | 10 | ██▌ | 546 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | Go | 6 | █▌ | 941 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | Python | 6 | █▌ | 368 | #27 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 978 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |

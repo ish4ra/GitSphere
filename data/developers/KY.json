@@ -49,7 +49,7 @@
   {"rank":40,"id":"MDQ6VXNlcjUwODA2NjY1","login":"zetske","name":"Anzette","url":"https://github.com/zetske","avatarUrl":"https://avatars.githubusercontent.com/u/50806665?s=80&v=4","followers":5,"publicRepos":8,"location":"George Town, Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-29"},
   {"rank":41,"id":"MDQ6VXNlcjUwMDM5NjE0","login":"duckmoutain","name":"KAMOYAMA","url":"https://github.com/duckmoutain","avatarUrl":"https://avatars.githubusercontent.com/u/50039614?s=80&v=4","followers":5,"publicRepos":3,"location":"开曼群岛","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-26"},
   {"rank":42,"id":"MDQ6VXNlcjU5MDg2MDY=","login":"frank-yh-lin","name":"Frank Lin","url":"https://github.com/frank-yh-lin","avatarUrl":"https://avatars.githubusercontent.com/u/5908606?s=80&v=4","followers":5,"publicRepos":2,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":43,"id":"MDQ6VXNlcjE1ODgyMDI=","login":"krciga22","name":"Andrew Forster","url":"https://github.com/krciga22","avatarUrl":"https://avatars.githubusercontent.com/u/1588202?s=80&v=4","followers":5,"publicRepos":2,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":43,"id":"MDQ6VXNlcjE1ODgyMDI=","login":"krciga22","name":"Andrew Forster","url":"https://github.com/krciga22","avatarUrl":"https://avatars.githubusercontent.com/u/1588202?s=80&v=4","followers":5,"publicRepos":2,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":44,"id":"U_kgDOBd3GcQ","login":"RodneyAlison","name":"Rodney Alison","url":"https://github.com/RodneyAlison","avatarUrl":"https://avatars.githubusercontent.com/u/98420337?s=80&v=4","followers":5,"publicRepos":0,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-29"},
   {"rank":45,"id":"MDQ6VXNlcjI2MzQ2NDc5","login":"coolflameSLZ","name":"孙立中","url":"https://github.com/coolflameSLZ","avatarUrl":"https://avatars.githubusercontent.com/u/26346479?s=80&v=4","followers":4,"publicRepos":39,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":46,"id":"MDQ6VXNlcjU0NTExMzI4","login":"shinchann221","name":"Paras Jain","url":"https://github.com/shinchann221","avatarUrl":"https://avatars.githubusercontent.com/u/54511328?s=80&v=4","followers":4,"publicRepos":26,"location":"Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
@@ -314,8 +314,8 @@
   {"rank":305,"id":"U_kgDOB5iJkA","login":"yiojo","name":null,"url":"https://github.com/yiojo","avatarUrl":"https://avatars.githubusercontent.com/u/127437200?s=80&v=4","followers":0,"publicRepos":0,"location":"Bodden Town","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-25"},
   {"rank":306,"id":"U_kgDODptLQQ","login":"zcw7qgkj6p-a11y","name":"YldLock Wallet","url":"https://github.com/zcw7qgkj6p-a11y","avatarUrl":"https://avatars.githubusercontent.com/u/245058369?s=80&v=4","followers":0,"publicRepos":0,"location":"George Town, Midland, Cayman Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "ccd95bb773a5d703",
-"updatedAt": "2026-12-31T23:47:07.779Z",
+"contentHash": "e4a7edf4342ad46b",
+"updatedAt": "2027-01-01T02:36:26.249Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-31T23:47:07.779Z"
+"generatedAt": "2027-01-01T02:36:26.249Z"
 }

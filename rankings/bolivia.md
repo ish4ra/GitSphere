@@ -563,38 +563,38 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/qwen-image-local"><b>Mats2208/qwen-image-local</b></a><br><sub>Type a prompt or drop up to 10 photos: Qwen-Image-2.1 renders it on your 12 GB GPU in ~35 s. Desktop app + CLI, honest…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">20</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/freddxvill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freddxvill/Download-platzi"><b>freddxvill/Download-platzi</b></a><br><sub>Descarga automática Platzi usando Playwright</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Frosmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Frosmin/Frosmin"><b>Frosmin/Frosmin</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Alba070503-Official.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alba070503-Official/KoharuBot-MD"><b>Alba070503-Official/KoharuBot-MD</b></a></td>
 <td align="right"><b>24</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/andres-guzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andres-guzman/grayscale-graphite"><b>andres-guzman/grayscale-graphite</b></a><br><sub>A coordinated semantic grayscale theme for Arch Linux, GTK, KDE, Kitty, VSCodium, Quickshell, and other desktop applica…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/Mats2208.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mats2208/qwen-image-local"><b>Mats2208/qwen-image-local</b></a><br><sub>Type a prompt or drop up to 10 photos: Qwen-Image-2.1 renders it on your 12 GB GPU in ~35 s. Desktop app + CLI, honest…</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">20</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 24 | ████████ | 7.0k | #2 <a href="https://github.com/vitiko98/qobuz-dl">vitiko98/qobuz-dl</a> |
 | No language detected | 9 | ███ | 850 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
-| Rust | 8 | ██▋ | 463 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
+| Rust | 8 | ██▋ | 465 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | C | 5 | █▋ | 158 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |

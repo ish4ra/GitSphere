@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;950 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;951 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Ruby &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MQ.json">JSON</a>
 
 </div>
 
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/LLM-Lab"><b>blazux/LLM-Lab</b></a><br><sub>LLM-Lab for AI enthusiast</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/freepiment.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freepiment/Piment-Css"><b>freepiment/Piment-Css</b></a><br><sub>Piment is a css micro-framework made by Webmonster Community.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/LLM-Lab"><b>blazux/LLM-Lab</b></a><br><sub>LLM-Lab for AI enthusiast</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -739,10 +739,10 @@
 | Go | 7 | ███ | 38 | #7 <a href="https://github.com/blazux/prism">blazux/prism</a> |
 | HTML | 7 | ███ | 28 | #4 <a href="https://github.com/b1nj/b1njTimeline">b1nj/b1njTimeline</a> |
 | PHP | 6 | ██▌ | 33 | #3 <a href="https://github.com/thetispro/laravel5-setting">thetispro/laravel5-setting</a> |
-| TypeScript | 5 | ██▏ | 32 | #6 <a href="https://github.com/esrid/colorterm">esrid/colorterm</a> |
+| TypeScript | 5 | ██▏ | 33 | #6 <a href="https://github.com/esrid/colorterm">esrid/colorterm</a> |
 | Java | 4 | █▋ | 5 | #44 <a href="https://github.com/MaslowCorporation/ArduinoGPTHex">MaslowCorporation/ArduinoGPTHex</a> |
 | Emacs Lisp | 3 | █▎ | 26 | #11 <a href="https://github.com/diasjorge/emacs-load-env-vars">diasjorge/emacs-load-env-vars</a> |
-| CSS | 3 | █▎ | 15 | #8 <a href="https://github.com/freepiment/Piment-Css">freepiment/Piment-Css</a> |
+| CSS | 3 | █▎ | 15 | #9 <a href="https://github.com/freepiment/Piment-Css">freepiment/Piment-Css</a> |
 | Shell | 2 | ▉ | 3 | #32 <a href="https://github.com/blazux/omz-theme">blazux/omz-theme</a> |
 | Dockerfile | 2 | ▉ | 2 | #58 <a href="https://github.com/glefait/docker-nginx-geoip">glefait/docker-nginx-geoip</a> |
 | Astro | 1 | ▍ | 2 | #45 <a href="https://github.com/mattari97/space-tourism-astro">mattari97/space-tourism-astro</a> |

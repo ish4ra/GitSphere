@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/gram-vanity"><b>catchain/gram-vanity</b></a><br><sub>Local vanity address miner for Telegram Wallet</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>C</td>
 </tr>
 <tr>

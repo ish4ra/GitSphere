@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>670</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;83k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>670</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;83k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GD.json">JSON</a>
 
 </div>
 
@@ -935,7 +935,7 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Vicente](https://github.com/vicente914) <sub>&#64;vicente914</sub> | **176** | 157 | 4 | 0 | 0 |
-| 102 | [Luis](https://github.com/luisetelm) <sub>&#64;luisetelm</sub> | **175** | 167 | 6 | 0 | 0 |
+| 102 | [Luis](https://github.com/luisetelm) <sub>&#64;luisetelm</sub> | **174** | 166 | 6 | 0 | 0 |
 | 103 | [nightmafia895](https://github.com/elchupacabr) <sub>&#64;elchupacabr</sub> | **173** | 172 | 0 | 0 | 1 |
 | 104 | [José Luis París Reyes](https://github.com/XileonXL) <sub>&#64;XileonXL</sub> | **172** | 169 | 0 | 0 | 2 |
 | 105 | [Adam Bourbahh Romero](https://github.com/AdamBourbahh) <sub>&#64;AdamBourbahh</sub> | **172** | 150 | 10 | 0 | 7 |

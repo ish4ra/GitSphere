@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ilyamiro"><img src="https://avatars.githubusercontent.com/u/142908366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyamiro"><b>Illia Miroshnichenko</b></a><br><sub>&#64;ilyamiro</sub></td>
-<td align="right"><b>954</b></td>
+<td align="right"><b>957</b></td>
 <td align="right">43</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -966,7 +966,7 @@
 | 324 | [Erik Cederstrand](https://github.com/ecederstrand) <sub>&#64;ecederstrand</sub> | **123** | 12 | <sub>Copenhagen, DK</sub> |
 | 325 | [Diogo de Campos](https://github.com/campos-ddc) <sub>&#64;campos-ddc</sub> | **123** | 4 | <sub>København, Danmark</sub> |
 | 326 | [Martin Jensen](https://github.com/martinloesethjensen) <sub>&#64;martinloesethjensen</sub> | **122** | 147 | <sub>Denmark</sub> |
-| 327 | [Brian Juul Andersen](https://github.com/Brianmanden) <sub>&#64;Brianmanden</sub> | **122** | 143 | <sub>Denmark</sub> |
+| 327 | [Brian Juul Andersen](https://github.com/Brianmanden) <sub>&#64;Brianmanden</sub> | **122** | 144 | <sub>Denmark</sub> |
 | 328 | [Michael Jørgensen](https://github.com/MJoergen) <sub>&#64;MJoergen</sub> | **122** | 125 | <sub>Denmark</sub> |
 | 329 | [Daniel Hershcovich](https://github.com/danielhers) <sub>&#64;danielhers</sub> | **122** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 330 | [Mikkel Krautz](https://github.com/mkrautz) <sub>&#64;mkrautz</sub> | **122** | 76 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;311k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;311k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CM.json">JSON</a>
 
 </div>
 
@@ -1042,11 +1042,11 @@
 | 206 | [Ibrahim Talla](https://github.com/Brahimi-Talla01) <sub>&#64;Brahimi-Talla01</sub> | **359** | 195 | 90 | 0 | 65 |
 | 207 | [Simo Simo Gildas](https://github.com/lastrat) <sub>&#64;lastrat</sub> | **358** | 344 | 0 | 0 | 2 |
 | 208 | [Leonie Basil](https://github.com/le-arch) <sub>&#64;le-arch</sub> | **355** | 298 | 29 | 11 | 0 |
-| 209 | [Kunga Derick Abongho](https://github.com/Dericko681) <sub>&#64;Dericko681</sub> | **352** | 201 | 77 | 34 | 28 |
-| 210 | [Makirow-Makia Yengue](https://github.com/Makirow-MY) <sub>&#64;Makirow-MY</sub> | **346** | 336 | 0 | 0 | 0 |
-| 211 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **345** | 336 | 5 | 0 | 2 |
-| 212 | [NJIECHEU RAPHAËL](https://github.com/Njiecheu) <sub>&#64;Njiecheu</sub> | **344** | 321 | 0 | 19 | 0 |
-| 213 | [VOUKENG DONGMO FRANKY STEVE](https://github.com/voukengdongmofrankysteve) <sub>&#64;voukengdongmofrankysteve</sub> | **344** | 272 | 48 | 0 | 0 |
+| 209 | [VOUKENG DONGMO FRANKY STEVE](https://github.com/voukengdongmofrankysteve) <sub>&#64;voukengdongmofrankysteve</sub> | **352** | 281 | 48 | 0 | 0 |
+| 210 | [Kunga Derick Abongho](https://github.com/Dericko681) <sub>&#64;Dericko681</sub> | **352** | 201 | 77 | 34 | 28 |
+| 211 | [Makirow-Makia Yengue](https://github.com/Makirow-MY) <sub>&#64;Makirow-MY</sub> | **346** | 336 | 0 | 0 | 0 |
+| 212 | [ngdream](https://github.com/ngdream) <sub>&#64;ngdream</sub> | **345** | 336 | 5 | 0 | 2 |
+| 213 | [NJIECHEU RAPHAËL](https://github.com/Njiecheu) <sub>&#64;Njiecheu</sub> | **344** | 321 | 0 | 19 | 0 |
 | 214 | [Tata Stanley Mbajing](https://github.com/stanlee21) <sub>&#64;stanlee21</sub> | **343** | 308 | 19 | 0 | 0 |
 | 215 | [AVOM Brice](https://github.com/frckbrice) <sub>&#64;frckbrice</sub> | **343** | 254 | 80 | 0 | 0 |
 | 216 | [Irch Defluviaire](https://github.com/irchhjc) <sub>&#64;irchhjc</sub> | **341** | 312 | 0 | 0 | 0 |
@@ -1753,13 +1753,13 @@
 | 893 | [Leumeni Lionel](https://github.com/LEUMENI) <sub>&#64;LEUMENI</sub> | **36** | 34 | 0 | 0 | 0 |
 | 894 | [LoïcDev](https://github.com/takamdev) <sub>&#64;takamdev</sub> | **36** | 34 | 0 | 0 | 0 |
 | 895 | [Benoit Oussoumanou](https://github.com/OsmanBn) <sub>&#64;OsmanBn</sub> | **36** | 33 | 0 | 0 | 0 |
-| 896 | [Aubin SIAHA](https://github.com/Aubin9) <sub>&#64;Aubin9</sub> | **36** | 31 | 0 | 0 | 0 |
-| 897 | [lewiston](https://github.com/Lewiston) <sub>&#64;Lewiston</sub> | **36** | 27 | 4 | 0 | 0 |
-| 898 | [Brandstart.com](https://github.com/brandbase01958) <sub>&#64;brandbase01958</sub> | **36** | 23 | 0 | 0 | 0 |
-| 899 | [Roberto05-cpu](https://github.com/Roberto05-cpu) <sub>&#64;Roberto05-cpu</sub> | **36** | 19 | 0 | 0 | 0 |
-| 900 | [Bruce Guenkam](https://github.com/sand97) <sub>&#64;sand97</sub> | **36** | 17 | 17 | 0 | 1 |
-| 901 | [EMAGA NGAMO ALAIN CESAR](https://github.com/zuno04) <sub>&#64;zuno04</sub> | **35** | 32 | 1 | 0 | 0 |
-| 902 | [Guy Asong](https://github.com/guyasong7) <sub>&#64;guyasong7</sub> | **35** | 31 | 2 | 0 | 0 |
+| 896 | [Guy Asong](https://github.com/guyasong7) <sub>&#64;guyasong7</sub> | **36** | 32 | 2 | 0 | 0 |
+| 897 | [Aubin SIAHA](https://github.com/Aubin9) <sub>&#64;Aubin9</sub> | **36** | 31 | 0 | 0 | 0 |
+| 898 | [lewiston](https://github.com/Lewiston) <sub>&#64;Lewiston</sub> | **36** | 27 | 4 | 0 | 0 |
+| 899 | [Brandstart.com](https://github.com/brandbase01958) <sub>&#64;brandbase01958</sub> | **36** | 23 | 0 | 0 | 0 |
+| 900 | [Roberto05-cpu](https://github.com/Roberto05-cpu) <sub>&#64;Roberto05-cpu</sub> | **36** | 19 | 0 | 0 | 0 |
+| 901 | [Bruce Guenkam](https://github.com/sand97) <sub>&#64;sand97</sub> | **36** | 17 | 17 | 0 | 1 |
+| 902 | [EMAGA NGAMO ALAIN CESAR](https://github.com/zuno04) <sub>&#64;zuno04</sub> | **35** | 32 | 1 | 0 | 0 |
 | 903 | [NFOYE DJOMO DARYL DEWILDE](https://github.com/daryldewilde) <sub>&#64;daryldewilde</sub> | **35** | 30 | 0 | 0 | 0 |
 | 904 | [Laure Obaya](https://github.com/Laureoby) <sub>&#64;Laureoby</sub> | **35** | 28 | 0 | 0 | 0 |
 | 905 | [Tantoh Telmah](https://github.com/tantohtelmah) <sub>&#64;tantohtelmah</sub> | **35** | 27 | 2 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,541 of 2,397 discovered developers (856 awaiting measurement).
+- **Measured:** 1,542 of 2,397 discovered developers (855 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 85 of 115 in round 1.
+- **Location discovery:** term 88 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

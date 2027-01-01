@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/igstan"><img src="https://avatars.githubusercontent.com/u/49002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igstan"><b>Ionuț G. Stan</b></a><br><sub>&#64;igstan</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">79</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -808,8 +808,8 @@
 | 174 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **122** | 87 | <sub>Cluj-Napoca, Romania</sub> |
 | 175 | [Marius-Constantin Melemciuc](https://github.com/marius92mc) <sub>&#64;marius92mc</sub> | **121** | 190 | <sub>Bucharest, Romania</sub> |
 | 176 | [Adrian M. Peticila](https://github.com/adrianpeticila) <sub>&#64;adrianpeticila</sub> | **121** | 42 | <sub>Bucharest, Romania</sub> |
-| 177 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **120** | 166 | <sub>Romania</sub> |
-| 178 | [Daniel-Ioan Dinu](https://github.com/danieldyn) <sub>&#64;danieldyn</sub> | **120** | 23 | <sub>Bucharest</sub> |
+| 177 | [Daniel-Ioan Dinu](https://github.com/danieldyn) <sub>&#64;danieldyn</sub> | **121** | 23 | <sub>Bucharest</sub> |
+| 178 | [Bogdan Ungureanu](https://github.com/ubogdan) <sub>&#64;ubogdan</sub> | **120** | 169 | <sub>Romania</sub> |
 | 179 | [Mihail Feraru](https://github.com/JustBeYou) <sub>&#64;JustBeYou</sub> | **119** | 90 | <sub>Romania</sub> |
 | 180 | [Alexandru Pavaloi](https://github.com/iampava) <sub>&#64;iampava</sub> | **119** | 53 | <sub>Iasi</sub> |
 | 181 | [Maria Sfiraiala](https://github.com/mariasfiraiala) <sub>&#64;mariasfiraiala</sub> | **118** | 77 | <sub>Bucharest, Romania</sub> |

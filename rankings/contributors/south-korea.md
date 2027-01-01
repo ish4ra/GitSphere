@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.6M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.6M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KR.json">JSON</a>
 
 </div>
 
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/hslcrb"><img src="https://avatars.githubusercontent.com/u/175705366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hslcrb"><b>Rheehose</b></a><br><sub>&#64;hslcrb · 122 followers</sub></td>
+<td><a href="https://github.com/hslcrb"><img src="https://avatars.githubusercontent.com/u/175705366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hslcrb"><b>Rheehose</b></a><br><sub>&#64;hslcrb · 119 followers</sub></td>
 <td align="right"><b>8,630</b></td>
 <td align="right">7,894</td>
 <td align="right">490</td>
@@ -710,7 +710,7 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/jyje"><img src="https://avatars.githubusercontent.com/u/109659358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyje"><b>jyje</b></a><br><sub>&#64;jyje · 120 followers</sub></td>
+<td><a href="https://github.com/jyje"><img src="https://avatars.githubusercontent.com/u/109659358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jyje"><b>jyje</b></a><br><sub>&#64;jyje · 121 followers</sub></td>
 <td align="right"><b>4,712</b></td>
 <td align="right">3,375</td>
 <td align="right">943</td>
@@ -1022,8 +1022,8 @@
 | 186 | [Jonathan Jeon](https://github.com/hollobit) <sub>&#64;hollobit</sub> | **1,977** | 1,948 | 3 | 0 | 0 |
 | 187 | [Tae Hwan Jung](https://github.com/graykode) <sub>&#64;graykode</sub> | **1,947** | 1,768 | 83 | 69 | 17 |
 | 188 | [Yoon Kyong Sik](https://github.com/KyongSik-Yoon) <sub>&#64;KyongSik-Yoon</sub> | **1,920** | 1,599 | 243 | 0 | 21 |
-| 189 | [Peter Suh](https://github.com/PeterSuh-Q3) <sub>&#64;PeterSuh-Q3</sub> | **1,917** | 1,833 | 31 | 0 | 23 |
-| 190 | [Yongmin Yoo 유용민](https://github.com/yymin1022) <sub>&#64;yymin1022</sub> | **1,915** | 1,679 | 148 | 63 | 1 |
+| 189 | [Yongmin Yoo 유용민](https://github.com/yymin1022) <sub>&#64;yymin1022</sub> | **1,915** | 1,679 | 148 | 63 | 1 |
+| 190 | [Peter Suh](https://github.com/PeterSuh-Q3) <sub>&#64;PeterSuh-Q3</sub> | **1,914** | 1,820 | 35 | 0 | 24 |
 | 191 | [Howon Lee](https://github.com/airtaxi) <sub>&#64;airtaxi</sub> | **1,900** | 1,834 | 11 | 1 | 6 |
 | 192 | [Changseo Jang](https://github.com/BeLeap) <sub>&#64;BeLeap</sub> | **1,881** | 1,302 | 558 | 0 | 5 |
 | 193 | [Jeong Ha Seung](https://github.com/HA-SEUNG-JEONG) <sub>&#64;HA-SEUNG-JEONG</sub> | **1,871** | 1,580 | 264 | 4 | 9 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,357 of 2,491 discovered developers (1,134 awaiting measurement).
+- **Measured:** 1,357 of 2,497 discovered developers (1,140 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

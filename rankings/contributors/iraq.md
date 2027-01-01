@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;143k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;143k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/IQ.json">JSON</a>
 
 </div>
 
@@ -35,11 +35,11 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/pageton"><img src="https://avatars.githubusercontent.com/u/90288810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pageton"><b>Sadiq</b></a><br><sub>&#64;pageton · 22 followers</sub></td>
-<td align="right"><b>4,406</b></td>
-<td align="right">3,611</td>
-<td align="right">463</td>
-<td align="right">10</td>
+<td><a href="https://github.com/pageton"><img src="https://avatars.githubusercontent.com/u/90288810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pageton"><b>Sadiq</b></a><br><sub>&#64;pageton · 20 followers</sub></td>
+<td align="right"><b>4,337</b></td>
+<td align="right">3,535</td>
+<td align="right">464</td>
+<td align="right">15</td>
 <td align="right">298</td>
 </tr>
 <tr>
@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/amoree-code"><img src="https://avatars.githubusercontent.com/u/193831744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoree-code"><b>Ameer Abdulkareem Jabbar Lami</b></a><br><sub>&#64;amoree-code · 5 followers</sub></td>
+<td align="right"><b>2,101</b></td>
+<td align="right">1,513</td>
+<td align="right">566</td>
+<td align="right">1</td>
+<td align="right">7</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/sufyanaser"><img src="https://avatars.githubusercontent.com/u/166199800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sufyanaser"><b>Sufyan Nasser</b></a><br><sub>&#64;sufyanaser · 0 followers</sub></td>
 <td align="right"><b>2,030</b></td>
 <td align="right">1,612</td>
@@ -106,22 +115,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/hamodybr"><img src="https://avatars.githubusercontent.com/u/78080184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamodybr"><b>HaMoDyBr</b></a><br><sub>&#64;hamodybr · 2 followers</sub></td>
 <td align="right"><b>1,980</b></td>
 <td align="right">1,788</td>
 <td align="right">171</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/amoree-code"><img src="https://avatars.githubusercontent.com/u/193831744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amoree-code"><b>Ameer Abdulkareem Jabbar Lami</b></a><br><sub>&#64;amoree-code · 5 followers</sub></td>
-<td align="right"><b>1,934</b></td>
-<td align="right">1,405</td>
-<td align="right">508</td>
-<td align="right">1</td>
-<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1869,11 +1869,11 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Shaheen K. Farjo](https://github.com/shaheenfarjo) <sub>&#64;shaheenfarjo</sub> | **1,209** | #3 |
-| 🥈 | [Ameer Abdulkareem Jabbar Lami](https://github.com/amoree-code) <sub>&#64;amoree-code</sub> | **508** | #11 |
-| 🥉 | [Sadiq](https://github.com/pageton) <sub>&#64;pageton</sub> | **463** | #2 |
+| 🥈 | [Ameer Abdulkareem Jabbar Lami](https://github.com/amoree-code) <sub>&#64;amoree-code</sub> | **566** | #9 |
+| 🥉 | [Sadiq](https://github.com/pageton) <sub>&#64;pageton</sub> | **464** | #2 |
 | 4 | [Ali Hashim Al-Rikabi](https://github.com/alialrikabi313) <sub>&#64;alialrikabi313</sub> | **430** | #24 |
 | 5 | [Haider Raed](https://github.com/haydercyber) <sub>&#64;haydercyber</sub> | **416** | #20 |
-| 6 | [Sufyan Nasser](https://github.com/sufyanaser) <sub>&#64;sufyanaser</sub> | **371** | #9 |
+| 6 | [Sufyan Nasser](https://github.com/sufyanaser) <sub>&#64;sufyanaser</sub> | **371** | #10 |
 | 7 | [Dr. Zaid Rahhawi](https://github.com/the-braveknight) <sub>&#64;the-braveknight</sub> | **287** | #22 |
 | 8 | [HASHIM WISAM SAMI](https://github.com/hashimwisamsami-arch) <sub>&#64;hashimwisamsami-arch</sub> | **243** | #57 |
 | 9 | [Osama Muhammed](https://github.com/osama1998H) <sub>&#64;osama1998H</sub> | **198** | #13 |
@@ -1891,7 +1891,7 @@
 | 🥉 | [Sako Ranj](https://github.com/sako-ranj) <sub>&#64;sako-ranj</sub> | **65** | #73 |
 | 4 | [Zainab Alnajjar](https://github.com/ZainabAlnajjar) <sub>&#64;ZainabAlnajjar</sub> | **44** | #181 |
 | 5 | [Makan Sulaiman](https://github.com/schiz0x00) <sub>&#64;schiz0x00</sub> | **27** | #37 |
-| 6 | [Sadiq](https://github.com/pageton) <sub>&#64;pageton</sub> | **10** | #2 |
+| 6 | [Sadiq](https://github.com/pageton) <sub>&#64;pageton</sub> | **15** | #2 |
 | 7 | [Islam Raad](https://github.com/Islam-Raad-dev) <sub>&#64;Islam-Raad-dev</sub> | **9** | #1 |
 | 8 | [Ren Tatsumoto](https://github.com/tatsumoto-ren) <sub>&#64;tatsumoto-ren</sub> | **9** | #4 |
 | 9 | [Muzaffer Dler Rashad](https://github.com/jellywiz) <sub>&#64;jellywiz</sub> | **6** | #243 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,362 of 2,397 discovered developers (1,035 awaiting measurement).
+- **Measured:** 1,362 of 2,396 discovered developers (1,034 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 72 of 149 in round 2.

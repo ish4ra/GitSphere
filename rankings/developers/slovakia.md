@@ -458,31 +458,31 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/MartinBucko"><img src="https://avatars.githubusercontent.com/u/1089302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinBucko"><b>Martin Bučko</b></a><br><sub>&#64;MartinBucko</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">46</td>
-<td><sub>Slovakia, Košice</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/michalkvasnicak"><img src="https://avatars.githubusercontent.com/u/174716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalkvasnicak"><b>Michal Kvasničák</b></a><br><sub>&#64;michalkvasnicak</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">43</td>
 <td><sub>Trnava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/danielkucera"><img src="https://avatars.githubusercontent.com/u/1734256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkucera"><b>Daniel Kucera</b></a><br><sub>&#64;danielkucera</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">261</td>
 <td><sub>Trnava, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ostrolucky"><img src="https://avatars.githubusercontent.com/u/496233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ostrolucky"><b>Gabriel Ostrolucký</b></a><br><sub>&#64;ostrolucky</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">70</td>
 <td><sub>Brezno, Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/MartinBucko"><img src="https://avatars.githubusercontent.com/u/1089302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinBucko"><b>Martin Bučko</b></a><br><sub>&#64;MartinBucko</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">46</td>
+<td><sub>Slovakia, Košice</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/tomaskovacik"><img src="https://avatars.githubusercontent.com/u/4346464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomaskovacik"><b>Tomáš Kováčik</b></a><br><sub>&#64;tomaskovacik</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">96</td>
 <td><sub>Slovakia</sub></td>
 </tr>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/Kin69"><img src="https://avatars.githubusercontent.com/u/109698804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kin69"><b>Kin</b></a><br><sub>&#64;Kin69</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">3</td>
+<td><sub>Slovakia, Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/bbaronSVK"><img src="https://avatars.githubusercontent.com/u/2004936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bbaronSVK"><b>MBP</b></a><br><sub>&#64;bbaronSVK</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">93</td>
 <td><sub>Bratislava</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/JakubVojvoda"><img src="https://avatars.githubusercontent.com/u/15220932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JakubVojvoda"><b>Jakub Vojvoda</b></a><br><sub>&#64;JakubVojvoda</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">20</td>
 <td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/Kin69"><img src="https://avatars.githubusercontent.com/u/109698804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kin69"><b>Kin</b></a><br><sub>&#64;Kin69</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">3</td>
-<td><sub>Slovakia, Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -771,8 +771,8 @@
 | 137 | [Peter Šándor](https://github.com/petersandor) <sub>&#64;petersandor</sub> | **61** | 45 | <sub>Slovakia</sub> |
 | 138 | [Juraj Bubniak](https://github.com/jbub) <sub>&#64;jbub</sub> | **61** | 27 | <sub>Slovakia</sub> |
 | 139 | [Jan Gondol](https://github.com/jangondol) <sub>&#64;jangondol</sub> | **61** | 4 | <sub>Bratislava, Slovakia</sub> |
-| 140 | [Matúš Koprda](https://github.com/bladeSk) <sub>&#64;bladeSk</sub> | **60** | 13 | <sub>Bratislava</sub> |
-| 141 | [vlad saling](https://github.com/vlad-saling) <sub>&#64;vlad-saling</sub> | **59** | 44 | <sub>Bratislava, Slovakia</sub> |
+| 140 | [vlad saling](https://github.com/vlad-saling) <sub>&#64;vlad-saling</sub> | **60** | 44 | <sub>Bratislava, Slovakia</sub> |
+| 141 | [Matúš Koprda](https://github.com/bladeSk) <sub>&#64;bladeSk</sub> | **60** | 13 | <sub>Bratislava</sub> |
 | 142 | [Evangelos](https://github.com/estamos) <sub>&#64;estamos</sub> | **59** | 20 | <sub>BC, KI</sub> |
 | 143 | [Peter Plevko](https://github.com/PeterPlevko) <sub>&#64;PeterPlevko</sub> | **59** | 6 | <sub>Slovakia</sub> |
 | 144 | [Silver Zachara](https://github.com/silverqx) <sub>&#64;silverqx</sub> | **57** | 78 | <sub>Slovakia</sub> |
@@ -1669,7 +1669,7 @@
 | Bratislava | 363 | ████████ | #3 <a href="https://github.com/MartinHeinz">&#64;MartinHeinz</a> |
 | Košice | 25 | ▌ | #4 <a href="https://github.com/ResoDev">&#64;ResoDev</a> |
 | Kosice | 15 | ▍ | #22 <a href="https://github.com/mareksuscak">&#64;mareksuscak</a> |
-| Trnava | 7 | ▏ | #64 <a href="https://github.com/michalkvasnicak">&#64;michalkvasnicak</a> |
+| Trnava | 7 | ▏ | #63 <a href="https://github.com/michalkvasnicak">&#64;michalkvasnicak</a> |
 | Žilina | 7 | ▏ | #158 <a href="https://github.com/satano">&#64;satano</a> |
 | Nitra | 7 | ▏ | #419 <a href="https://github.com/Gmod4phun">&#64;Gmod4phun</a> |
 | Zilina | 5 | ▏ | #276 <a href="https://github.com/martinadamek">&#64;martinadamek</a> |

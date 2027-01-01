@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>788</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;147k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>788</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;147k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/PR.json">JSON</a>
 
 </div>
 
@@ -125,7 +125,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator · 2,206 followers</sub></td>
+<td><a href="https://github.com/darkoperator"><img src="https://avatars.githubusercontent.com/u/521246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkoperator"><b>Carlos Perez</b></a><br><sub>&#64;darkoperator · 2,207 followers</sub></td>
 <td align="right"><b>1,955</b></td>
 <td align="right">1,943</td>
 <td align="right">2</td>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/panchi64"><img src="https://avatars.githubusercontent.com/u/34542704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panchi64"><b>Francisco Casiano</b></a><br><sub>&#64;panchi64 · 16 followers</sub></td>
-<td align="right"><b>890</b></td>
-<td align="right">872</td>
-<td align="right">14</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/TTMPR"><img src="https://avatars.githubusercontent.com/u/245949508?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TTMPR"><b>Joel Vega</b></a><br><sub>&#64;TTMPR · 1 followers</sub></td>
 <td align="right"><b>890</b></td>
 <td align="right">547</td>
@@ -331,12 +322,21 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/KarenPNavarro"><img src="https://avatars.githubusercontent.com/u/105132068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarenPNavarro"><b>Karen Navarro</b></a><br><sub>&#64;KarenPNavarro · 14 followers</sub></td>
 <td align="right"><b>889</b></td>
 <td align="right">869</td>
 <td align="right">1</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/panchi64"><img src="https://avatars.githubusercontent.com/u/34542704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panchi64"><b>Francisco Casiano</b></a><br><sub>&#64;panchi64 · 16 followers</sub></td>
+<td align="right"><b>884</b></td>
+<td align="right">869</td>
+<td align="right">12</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1665,7 +1665,7 @@
 | 7 | [Théophile Delmas](https://github.com/thdelmas) <sub>&#64;thdelmas</sub> | **446** | #16 |
 | 8 | [Justin Handley](https://github.com/justinhandley) <sub>&#64;justinhandley</sub> | **431** | #7 |
 | 9 | [Axel Flores](https://github.com/floresaxel) <sub>&#64;floresaxel</sub> | **347** | #17 |
-| 10 | [Joel Vega](https://github.com/TTMPR) <sub>&#64;TTMPR</sub> | **337** | #34 |
+| 10 | [Joel Vega](https://github.com/TTMPR) <sub>&#64;TTMPR</sub> | **337** | #33 |
 
 </details>
 

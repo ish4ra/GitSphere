@@ -5,9 +5,9 @@
 "country": {"code":"GA","name":"Gabon","slug":"gabon"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":385,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":45,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":385,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":14,"terms":45,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjQ1NDA3MDIz","login":"yvan-ngoahitsi","name":"Yvan A. Ngoahitsi","url":"https://github.com/yvan-ngoahitsi","avatarUrl":"https://avatars.githubusercontent.com/u/45407023?s=80&v=4","followers":120,"publicRepos":38,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":1,"id":"MDQ6VXNlcjQ1NDA3MDIz","login":"yvan-ngoahitsi","name":"Yvan A. Ngoahitsi","url":"https://github.com/yvan-ngoahitsi","avatarUrl":"https://avatars.githubusercontent.com/u/45407023?s=80&v=4","followers":120,"publicRepos":38,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjEzODczOTc0","login":"Mantas-2155X","name":"2155X","url":"https://github.com/Mantas-2155X","avatarUrl":"https://avatars.githubusercontent.com/u/13873974?s=80&v=4","followers":110,"publicRepos":58,"location":"ayaya?","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-31"},
   {"rank":3,"id":"U_kgDOCMK6nQ","login":"davcode92","name":"Davy Methe Nzeng","url":"https://github.com/davcode92","avatarUrl":"https://avatars.githubusercontent.com/u/146979485?s=80&v=4","followers":107,"publicRepos":23,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":4,"id":"MDQ6VXNlcjE5OTEyNTUx","login":"mendoc","name":"Dimitri ONGOUA","url":"https://github.com/mendoc","avatarUrl":"https://avatars.githubusercontent.com/u/19912551?s=80&v=4","followers":65,"publicRepos":83,"location":"Libreville, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -111,7 +111,7 @@
   {"rank":102,"id":"U_kgDOCU2KNA","login":"IngridGit24","name":"ingrid-github","url":"https://github.com/IngridGit24","avatarUrl":"https://avatars.githubusercontent.com/u/156076596?s=80&v=4","followers":2,"publicRepos":22,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":103,"id":"U_kgDOB4UQ4A","login":"cruz-welandi","name":"ODZOUNALO OFOU Hance Welandi Cruz","url":"https://github.com/cruz-welandi","avatarUrl":"https://avatars.githubusercontent.com/u/126161120?s=80&v=4","followers":2,"publicRepos":21,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":104,"id":"U_kgDOC8xDDQ","login":"jennigs241","name":null,"url":"https://github.com/jennigs241","avatarUrl":"https://avatars.githubusercontent.com/u/197935885?s=80&v=4","followers":2,"publicRepos":20,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":105,"id":"MDQ6VXNlcjgxNjEzNTQ=","login":"SunnyPRO","name":"AV","url":"https://github.com/SunnyPRO","avatarUrl":"https://avatars.githubusercontent.com/u/8161354?s=80&v=4","followers":2,"publicRepos":15,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
+  {"rank":105,"id":"MDQ6VXNlcjgxNjEzNTQ=","login":"SunnyPRO","name":"AV","url":"https://github.com/SunnyPRO","avatarUrl":"https://avatars.githubusercontent.com/u/8161354?s=80&v=4","followers":2,"publicRepos":15,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":106,"id":"MDQ6VXNlcjU1NzQ0Nzcy","login":"rhamsesfa","name":"MBONGO ESSINGONE Ghandy Steeve","url":"https://github.com/rhamsesfa","avatarUrl":"https://avatars.githubusercontent.com/u/55744772?s=80&v=4","followers":2,"publicRepos":14,"location":"GABON","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":107,"id":"MDQ6VXNlcjU3ODM1MDMw","login":"alfran-wei","name":"alfran-wei","url":"https://github.com/alfran-wei","avatarUrl":"https://avatars.githubusercontent.com/u/57835030?s=80&v=4","followers":2,"publicRepos":13,"location":"Libreville,Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
   {"rank":108,"id":"MDQ6VXNlcjI4NDgxNjY3","login":"onuegbo","name":"Onuegbo Oliver","url":"https://github.com/onuegbo","avatarUrl":"https://avatars.githubusercontent.com/u/28481667?s=80&v=4","followers":2,"publicRepos":13,"location":"Libreville Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
@@ -393,8 +393,8 @@
   {"rank":384,"id":"U_kgDOBlMRTQ","login":"ynous28","name":"Ynous Djida","url":"https://github.com/ynous28","avatarUrl":"https://avatars.githubusercontent.com/u/106107213?s=80&v=4","followers":0,"publicRepos":0,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":385,"id":"U_kgDOEKOqrg","login":"ZeusAmorin","name":"ZeusAmorin","url":"https://github.com/ZeusAmorin","avatarUrl":"https://avatars.githubusercontent.com/u/279161518?s=80&v=4","followers":0,"publicRepos":0,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "2cf765c1fcb38b0b",
-"updatedAt": "2026-12-31T23:47:07.779Z",
+"contentHash": "709424c8449c2e81",
+"updatedAt": "2027-01-01T02:36:26.249Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2026-12-31T23:47:07.779Z"
+"generatedAt": "2027-01-01T02:36:26.249Z"
 }

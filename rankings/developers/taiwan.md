@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/yvchen"><img src="https://avatars.githubusercontent.com/u/2268109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvchen"><b>Yun-Nung Vivian Chen</b></a><br><sub>&#64;yvchen</sub></td>
-<td align="right"><b>614</b></td>
+<td align="right"><b>615</b></td>
 <td align="right">13</td>
 <td><sub>Taipei</sub></td>
 </tr>
@@ -1353,10 +1353,10 @@
 | 703 | [DA-XIA](https://github.com/DaxiaK) <sub>&#64;DaxiaK</sub> | **97** | 17 | <sub>Kaohsiung , Taiwan</sub> |
 | 704 | [En-Tsai Kao](https://github.com/heinricitorgau) <sub>&#64;heinricitorgau</sub> | **97** | 9 | <sub>New Taipei, Taiwan</sub> |
 | 705 | [李進興 Vulcan](https://github.com/vulcanlee) <sub>&#64;vulcanlee</sub> | **96** | 168 | <sub>Kaohsiung, Taiwan</sub> |
-| 706 | [ChiChieh Huang](https://github.com/wsxqaza12) <sub>&#64;wsxqaza12</sub> | **96** | 49 | <sub>Taipei, Taiwan</sub> |
-| 707 | [abjutus](https://github.com/abjutus) <sub>&#64;abjutus</sub> | **96** | 8 | <sub>Taiwan</sub> |
-| 708 | [James Futhey](https://github.com/kidGodzilla) <sub>&#64;kidGodzilla</sub> | **95** | 587 | <sub>Seattle, WA &#124; Taipei, Taiwan</sub> |
-| 709 | [ckaznable](https://github.com/ckaznable) <sub>&#64;ckaznable</sub> | **95** | 103 | <sub>Taiwan</sub> |
+| 706 | [ckaznable](https://github.com/ckaznable) <sub>&#64;ckaznable</sub> | **96** | 103 | <sub>Taiwan</sub> |
+| 707 | [ChiChieh Huang](https://github.com/wsxqaza12) <sub>&#64;wsxqaza12</sub> | **96** | 49 | <sub>Taipei, Taiwan</sub> |
+| 708 | [abjutus](https://github.com/abjutus) <sub>&#64;abjutus</sub> | **96** | 8 | <sub>Taiwan</sub> |
+| 709 | [James Futhey](https://github.com/kidGodzilla) <sub>&#64;kidGodzilla</sub> | **95** | 587 | <sub>Seattle, WA &#124; Taipei, Taiwan</sub> |
 | 710 | [Newyellow](https://github.com/newyellow) <sub>&#64;newyellow</sub> | **95** | 85 | <sub>Taiwan</sub> |
 | 711 | [shuhung](https://github.com/shhyou) <sub>&#64;shhyou</sub> | **95** | 77 | <sub>Taipei, Taiwan</sub> |
 | 712 | [KwanHua Lee](https://github.com/lincolnhard) <sub>&#64;lincolnhard</sub> | **95** | 28 | <sub>Taiwan</sub> |

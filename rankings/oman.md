@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Open-Essential"><b>X0D4N/Open-Essential</b></a><br><sub>Local-first Android capture space with on-device AI for voice notes, screenshots, documents and links.</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">3</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/pylover.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pylover/pymlconf"><b>pylover/pymlconf</b></a><br><sub>Python high level configuration library</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Open-Essential"><b>X0D4N/Open-Essential</b></a><br><sub>Local-first Android capture space with on-device AI for voice notes, screenshots, documents and links.</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">3</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -416,24 +416,24 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Bmax"><b>X0D4N/Bmax</b></a><br><sub>A native Android app that makes tiny single-task models from Cactus and Desert Ant ready to use on your phone - for dev…</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">3</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/prp-e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prp-e/leetflix-cli"><b>prp-e/leetflix-cli</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/hilarak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilarak/odoo_community_addons"><b>hilarak/odoo&#95;community&#95;addons</b></a><br><sub>Odoo Community Addons (My works) Hilar AK</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">23</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><img src="https://github.com/X0D4N.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X0D4N/Bmax"><b>X0D4N/Bmax</b></a><br><sub>A native Android app that makes tiny single-task models from Cactus and Desert Ant ready to use on your phone - for dev…</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">3</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">60</td>

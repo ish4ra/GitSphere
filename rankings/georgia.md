@@ -647,16 +647,16 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
-<td align="right"><b>220</b></td>
-<td align="right">49</td>
+<td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">91</td>
-<td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">13</td>
+<td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -762,7 +762,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 198 stars; 145 attributed candidates are tracked.
 - 78 multi-repository owners are queued for expansion.
-- **Location discovery:** term 131 of 166 in round 2.
+- **Location discovery:** term 134 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

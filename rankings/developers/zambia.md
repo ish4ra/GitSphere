@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">60</td>
-<td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/geraldmaboshe"><img src="https://avatars.githubusercontent.com/u/41299580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geraldmaboshe"><b>Gerald Maboshe</b></a><br><sub>&#64;geraldmaboshe</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">94</td>
 <td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">60</td>
+<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

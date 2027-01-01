@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/Ping-2o"><img src="https://avatars.githubusercontent.com/u/131540958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ping-2o"><b>Pauyedin Yedil</b></a><br><sub>&#64;Ping-2o</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">45</td>
+<td><sub>Astana</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/rzaripov1990"><img src="https://avatars.githubusercontent.com/u/19903273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rzaripov1990"><b>Ravil (ZuBy) Zaripov</b></a><br><sub>&#64;rzaripov1990</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">43</td>
 <td><sub>Kazakhstan, Almaty</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/chillqoder"><img src="https://avatars.githubusercontent.com/u/256945164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chillqoder"><b>Constantine</b></a><br><sub>&#64;chillqoder</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">74</td>
 <td><sub>Kostanay</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/Ping-2o"><img src="https://avatars.githubusercontent.com/u/131540958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ping-2o"><b>Pauyedin Yedil</b></a><br><sub>&#64;Ping-2o</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">45</td>
-<td><sub>Astana</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/Skobeltsyn"><img src="https://avatars.githubusercontent.com/u/8578451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skobeltsyn"><b>Konstantin Skobeltsyn</b></a><br><sub>&#64;Skobeltsyn</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">15</td>
+<td><sub>Shymkent, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/shinovon"><img src="https://avatars.githubusercontent.com/u/43963888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shinovon"><b>Arman Jussupgaliyev</b></a><br><sub>&#64;shinovon</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">70</td>
 <td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><a href="https://github.com/Skobeltsyn"><img src="https://avatars.githubusercontent.com/u/8578451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skobeltsyn"><b>Konstantin Skobeltsyn</b></a><br><sub>&#64;Skobeltsyn</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">15</td>
-<td><sub>Shymkent, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1673,7 +1673,7 @@
 | Kazahstan | 7 | ▏ | #165 <a href="https://github.com/Vova-Venom">&#64;Vova-Venom</a> |
 | Kazakstan | 5 | ▏ | #70 <a href="https://github.com/Kirill8805">&#64;Kirill8805</a> |
 | Kostanay | 4 | ▏ | #44 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
-| Shymkent | 4 | ▏ | #57 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
+| Shymkent | 4 | ▏ | #56 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
 | Atyrau | 4 | ▏ | #58 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
 | Kazakhstan Astana | 3 | ▏ | #372 <a href="https://github.com/maratbekovaidar">&#64;maratbekovaidar</a> |
 

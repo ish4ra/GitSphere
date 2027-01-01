@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/darula-hpp"><img src="https://avatars.githubusercontent.com/u/24443769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darula-hpp"><b>Olebogeng Mbedzi</b></a><br><sub>&#64;darula-hpp</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">20</td>
 <td><sub>Gaborone</sub></td>
 </tr>
@@ -423,58 +423,58 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/whoiskay404"><img src="https://avatars.githubusercontent.com/u/173536940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whoiskay404"><b>Kay &#124; Cybersecurity</b></a><br><sub>&#64;whoiskay404</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">15</td>
+<td><sub>Gaborone</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/TafadzwaMC"><img src="https://avatars.githubusercontent.com/u/101449633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TafadzwaMC"><b>Tafadzwa Mary-Anne Chigwada</b></a><br><sub>&#64;TafadzwaMC</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Kenneth-29"><img src="https://avatars.githubusercontent.com/u/54361276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kenneth-29"><b>Kenneth Phatsimo Mogopodi</b></a><br><sub>&#64;Kenneth-29</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">95</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/MoffatMore"><img src="https://avatars.githubusercontent.com/u/12894381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoffatMore"><b>MoffatMore</b></a><br><sub>&#64;MoffatMore</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">68</td>
 <td><sub>Gaborone Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ChinyangaTL"><img src="https://avatars.githubusercontent.com/u/78881380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChinyangaTL"><b>Les Chinyanga</b></a><br><sub>&#64;ChinyangaTL</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">54</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/tumiemosweu"><img src="https://avatars.githubusercontent.com/u/11519360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tumiemosweu"><b>Itumeleng Mosweu</b></a><br><sub>&#64;tumiemosweu</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">38</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/GovanDBT"><img src="https://avatars.githubusercontent.com/u/62579660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GovanDBT"><b>Thembi Dibotelo</b></a><br><sub>&#64;GovanDBT</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">25</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Lawizzy"><img src="https://avatars.githubusercontent.com/u/20065311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lawizzy"><b>Luxor</b></a><br><sub>&#64;Lawizzy</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">16</td>
-<td><sub>Gaborone</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/whoiskay404"><img src="https://avatars.githubusercontent.com/u/173536940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whoiskay404"><b>Kay &#124; Cybersecurity</b></a><br><sub>&#64;whoiskay404</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">15</td>
 <td><sub>Gaborone</sub></td>
 </tr>
 <tr>

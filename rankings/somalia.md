@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;27&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;28&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
 
 </div>
 
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/machine-learning-projects"><b>somastllc/machine-learning-projects</b></a><br><sub>Hands-on machine learning projects by Somast covering regression, classification, and clustering, with practical workfl…</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/madeinsomalia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madeinsomalia/ethereumCLI"><b>madeinsomalia/ethereumCLI</b></a><br><sub>ethereumCLI - Your Gateway to the Ethereum Blockchain Universe, Right from Your CLI! 🚀🌐</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/somastllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somastllc/machine-learning-projects"><b>somastllc/machine-learning-projects</b></a><br><sub>Hands-on machine learning projects by Somast covering regression, classification, and clustering, with practical workfl…</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 280 | #17 <a href="https://github.com/ahmedibra28/MERN-Stack-Boilerplate">ahmedibra28/MERN-Stack-Boilerplate</a> |
 | No language detected | 17 | ███████▏ | 594 | #4 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
-| Python | 16 | ██████▊ | 791 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| Python | 16 | ██████▊ | 792 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
 | TypeScript | 11 | ████▋ | 276 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Dart | 11 | ████▋ | 160 | #20 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
 | Rust | 9 | ███▊ | 564 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |

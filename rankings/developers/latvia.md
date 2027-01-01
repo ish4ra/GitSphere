@@ -779,7 +779,7 @@
 | 145 | [Markuss Demidovs](https://github.com/MarkDemidovs) <sub>&#64;MarkDemidovs</sub> | **38** | 29 | <sub>latvia, valmiera</sub> |
 | 146 | [Triassic](https://github.com/RealTriassic) <sub>&#64;RealTriassic</sub> | **38** | 12 | <sub>Riga, Latvia</sub> |
 | 147 | [Artem Smirnov](https://github.com/urpylka) <sub>&#64;urpylka</sub> | **37** | 182 | <sub>Riga, Latvia</sub> |
-| 148 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **37** | 40 | <sub>Riga, Latvia</sub> |
+| 148 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **37** | 41 | <sub>Riga, Latvia</sub> |
 | 149 | [Rihards Paskausks](https://github.com/paskausks) <sub>&#64;paskausks</sub> | **37** | 27 | <sub>Riga, Latvia</sub> |
 | 150 | [Oleg Anastasyev](https://github.com/m0nstermind) <sub>&#64;m0nstermind</sub> | **37** | 2 | <sub>Riga</sub> |
 | 151 | [ncla](https://github.com/ncla) <sub>&#64;ncla</sub> | **36** | 47 | <sub>Latvia</sub> |

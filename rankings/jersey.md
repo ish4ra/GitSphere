@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/JsyPhil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JsyPhil/paper-2-data"><b>JsyPhil/paper-2-data</b></a></td>
 <td align="right"><b>19</b></td>
-<td align="right">12</td>
+<td align="right">11</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

@@ -577,7 +577,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/abdoufermat5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoufermat5/bayesian-ssh"><b>abdoufermat5/bayesian-ssh</b></a><br><sub>SSH session manager for the terminal and the desktop: fuzzy, usage-ranked search, bastions, Kerberos, file transfer, an…</sub></td>
+<td><img src="https://github.com/abdoufermat5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoufermat5/bayesian-ssh"><b>abdoufermat5/bayesian-ssh</b></a><br><sub>Native Rust SSH workstation (GPUI) &amp; CLI: Bayesian search, cloud bastions, SFTP, unattended Scheduler, policy-governed…</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">0</td>
 <td>Rust</td>

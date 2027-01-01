@@ -192,24 +192,24 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/cosmas-webdev"><img src="https://avatars.githubusercontent.com/u/265793002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmas-webdev"><b>Cosmas MUSAFIRI MUGONGO</b></a><br><sub>&#64;cosmas-webdev</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">7</td>
-<td><sub>DRC</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/deoel"><img src="https://avatars.githubusercontent.com/u/11627363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deoel"><b>Deoel MWANAKAHAMBO</b></a><br><sub>&#64;deoel</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">20</td>
 <td><sub>Lubumbashi</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/jlmbaka"><img src="https://avatars.githubusercontent.com/u/3709092?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlmbaka"><b>Jean-Louis Mbaka</b></a><br><sub>&#64;jlmbaka</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">37</td>
 <td><sub>Kinshasa, DRC</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><a href="https://github.com/cosmas-webdev"><img src="https://avatars.githubusercontent.com/u/265793002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmas-webdev"><b>Cosmas MUSAFIRI MUGONGO</b></a><br><sub>&#64;cosmas-webdev</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">7</td>
+<td><sub>DRC</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

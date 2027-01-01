@@ -743,13 +743,13 @@
 | 109 | [Nikoloz Chitashvili](https://github.com/NikolozCh) <sub>&#64;NikolozCh</sub> | **75** | 37 | <sub>Tbilisi, Georgia</sub> |
 | 110 | [Sandro Dzneladze](https://github.com/sandrodz) <sub>&#64;sandrodz</sub> | **75** | 15 | <sub>Georgia, Tbilisi</sub> |
 | 111 | [Dan Onoshko](https://github.com/dangreen) <sub>&#64;dangreen</sub> | **75** | 7 | <sub>Tbilisi</sub> |
-| 112 | [Egor Ternovoi](https://github.com/cofob) <sub>&#64;cofob</sub> | **74** | 145 | <sub>Georgia, Tbilisi</sub> |
-| 113 | [Aleksandr Smyshliaev](https://github.com/asmyshlyaev177) <sub>&#64;asmyshlyaev177</sub> | **74** | 41 | <sub>Tbilisi</sub> |
+| 112 | [Egor Ternovoi](https://github.com/cofob) <sub>&#64;cofob</sub> | **74** | 156 | <sub>Georgia, Tbilisi</sub> |
+| 113 | [Aleksandr Smyshliaev](https://github.com/asmyshlyaev177) <sub>&#64;asmyshlyaev177</sub> | **74** | 42 | <sub>Tbilisi</sub> |
 | 114 | [Sergo Saiyan](https://github.com/sergey-sw) <sub>&#64;sergey-sw</sub> | **74** | 11 | <sub>Tbilisi</sub> |
 | 115 | [Aleksey Cheusov](https://github.com/cheusov) <sub>&#64;cheusov</sub> | **72** | 38 | <sub>Kutaisi</sub> |
 | 116 | [Guseyn Ismayylov](https://github.com/Guseyn) <sub>&#64;Guseyn</sub> | **71** | 193 | <sub>Tbilisi, Georgia</sub> |
 | 117 | [Giga](https://github.com/Gkhundadze) <sub>&#64;Gkhundadze</sub> | **71** | 154 | <sub>Georgia, Tbilisi</sub> |
-| 118 | [PowMowWow](https://github.com/sepivip) <sub>&#64;sepivip</sub> | **71** | 59 | <sub>Tbilisi</sub> |
+| 118 | [PowMowWow](https://github.com/sepivip) <sub>&#64;sepivip</sub> | **71** | 60 | <sub>Tbilisi</sub> |
 | 119 | [0xMushow](https://github.com/0xMushow) <sub>&#64;0xMushow</sub> | **71** | 57 | <sub>Tbilisi, Georgia</sub> |
 | 120 | [Demur Nodia](https://github.com/demonno) <sub>&#64;demonno</sub> | **71** | 42 | <sub>Tbilisi, Georgia</sub> |
 | 121 | [AleXoundOS](https://github.com/AleXoundOS) <sub>&#64;AleXoundOS</sub> | **70** | 81 | <sub>Tbilisi, Georgia</sub> |
@@ -758,7 +758,7 @@
 | 124 | [Giorgi Okruadze](https://github.com/GiorgiOkruadze) <sub>&#64;GiorgiOkruadze</sub> | **68** | 39 | <sub>Tbilisi</sub> |
 | 125 | [Aleksei Sviridkin](https://github.com/lexfrei) <sub>&#64;lexfrei</sub> | **67** | 156 | <sub>Tbilisi</sub> |
 | 126 | [Matt Malishev](https://github.com/darwinanddavis) <sub>&#64;darwinanddavis</sub> | **67** | 77 | <sub>Tbilisi, GE</sub> |
-| 127 | [Giorgi Shalvashvili](https://github.com/shalva97) <sub>&#64;shalva97</sub> | **66** | 75 | <sub>Tbilisi</sub> |
+| 127 | [Giorgi Shalvashvili](https://github.com/shalva97) <sub>&#64;shalva97</sub> | **66** | 76 | <sub>Tbilisi</sub> |
 | 128 | [Klim Kostiuk](https://github.com/malbiruk) <sub>&#64;malbiruk</sub> | **66** | 35 | <sub>Tbilisi, Georgia</sub> |
 | 129 | [German Khokhlov](https://github.com/gekh) <sub>&#64;gekh</sub> | **66** | 27 | <sub>Tbilisi</sub> |
 | 130 | [Vsevolod Romashov](https://github.com/7even) <sub>&#64;7even</sub> | **65** | 77 | <sub>Tbilisi, Georgia</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 131 of 166 in round 2.
+- **Location discovery:** term 134 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

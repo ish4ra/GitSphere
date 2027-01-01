@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../central-african-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 33</sub> | <a href="../contributors/central-african-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟢 12</sub></a> |
+| <a href="../central-african-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 34</sub> | <a href="../contributors/central-african-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟢 13</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>33</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;139 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;29&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>34</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;139 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CF.json">JSON</a>
 
 </div>
 
@@ -94,160 +94,167 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/joasmette"><img src="https://avatars.githubusercontent.com/u/228939970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joasmette"><b>Joas METTE</b></a><br><sub>&#64;joasmette</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Bangui, République centrafricaine</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/neliscoet"><img src="https://avatars.githubusercontent.com/u/53996642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neliscoet"><b>Nelis Coetzee</b></a><br><sub>&#64;neliscoet</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/yourbatredrashinn"><img src="https://avatars.githubusercontent.com/u/183275322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yourbatredrashinn"><b>yourbatredrashinn</b></a><br><sub>&#64;yourbatredrashinn</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Centraal-Afrikaanse Republiek (CF)</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/elmomrjustkraft"><img src="https://avatars.githubusercontent.com/u/183180616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmomrjustkraft"><b>elmomrjustkraft</b></a><br><sub>&#64;elmomrjustkraft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Central African Republic (CF)</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/kelchnerapln"><img src="https://avatars.githubusercontent.com/u/182723814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kelchnerapln"><b>kelchnerapln</b></a><br><sub>&#64;kelchnerapln</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Centraal-Afrikaanse Republiek (CF)</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/PhiSIBS"><img src="https://avatars.githubusercontent.com/u/104598314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PhiSIBS"><b>Philippe Junior SIBIRO</b></a><br><sub>&#64;PhiSIBS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Bangui - Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/bertasso"><img src="https://avatars.githubusercontent.com/u/4189309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertasso"><b>Alain Bertrand YONSO</b></a><br><sub>&#64;bertasso</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Bangui, Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/blossombuttborough"><img src="https://avatars.githubusercontent.com/u/183320108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blossombuttborough"><b>blossombuttborough</b></a><br><sub>&#64;blossombuttborough</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Centraal-Afrikaanse Republiek (CF)</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/prostobossyzbekaye"><img src="https://avatars.githubusercontent.com/u/183167204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prostobossyzbekaye"><b>prostobossyzbekaye</b></a><br><sub>&#64;prostobossyzbekaye</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Centraal-Afrikaanse Republiek (CF)</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/drcheryl-ia"><img src="https://avatars.githubusercontent.com/u/12886436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drcheryl-ia"><b>Cheryl Lorenzi</b></a><br><sub>&#64;drcheryl-ia</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/francklin0"><img src="https://avatars.githubusercontent.com/u/343246434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francklin0"><b>Francklin YAWILI</b></a><br><sub>&#64;francklin0</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bangui, Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/b-kranthireddy23"><img src="https://avatars.githubusercontent.com/u/69736305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-kranthireddy23"><b>Kranthi Reddy</b></a><br><sub>&#64;b-kranthireddy23</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bangui, Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/badalkibienvenu300"><img src="https://avatars.githubusercontent.com/u/323709937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/badalkibienvenu300"><b>Badalki bienvenu</b></a><br><sub>&#64;badalkibienvenu300</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>République centrafricaine</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/curtisgallo44-sketch"><img src="https://avatars.githubusercontent.com/u/308767022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curtisgallo44-sketch"><b>Curtis</b></a><br><sub>&#64;curtisgallo44-sketch</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>République centrafricaine</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/delmaskevinromuald-debug"><img src="https://avatars.githubusercontent.com/u/295764676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delmaskevinromuald-debug"><b>Delmas Kévin romuald DONGOBADA</b></a><br><sub>&#64;delmaskevinromuald-debug</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/E15Match"><img src="https://avatars.githubusercontent.com/u/204820927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/E15Match"><b>Emmanuel MATCHINDJI</b></a><br><sub>&#64;E15Match</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bangui République Centrafricaine</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Elsoldat"><img src="https://avatars.githubusercontent.com/u/276307872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elsoldat"><b>NERY CHANEL</b></a><br><sub>&#64;Elsoldat</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>République Centrafricaine - Bangui</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/ExoticTraveler"><img src="https://avatars.githubusercontent.com/u/217196749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExoticTraveler"><b>Fueling Central African Republic🇨🇫</b></a><br><sub>&#64;ExoticTraveler</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bangui, Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Nfirmin236"><img src="https://avatars.githubusercontent.com/u/223770542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nfirmin236"><b>Firmin Martial NDAO</b></a><br><sub>&#64;Nfirmin236</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bossangoa</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/nguerekamba"><img src="https://avatars.githubusercontent.com/u/130383475?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguerekamba"><b>NGUEREKAMBA Berenger Pestige</b></a><br><sub>&#64;nguerekamba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bangui, République Centrafricaine</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/esinamangare-reiluce"><img src="https://avatars.githubusercontent.com/u/227786037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esinamangare-reiluce"><b>Exaucées Reï SINAMANGARE</b></a><br><sub>&#64;esinamangare-reiluce</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>République centrafricaine</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Juny-RMD"><img src="https://avatars.githubusercontent.com/u/227151318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juny-RMD"><b>Juny</b></a><br><sub>&#64;Juny-RMD</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>République Centrafricaine</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/madomi1madmy"><img src="https://avatars.githubusercontent.com/u/221837486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madomi1madmy"><b>madomi1madmy</b></a><br><sub>&#64;madomi1madmy</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Central African Republic</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/sergeboda-cloud"><img src="https://avatars.githubusercontent.com/u/240913811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergeboda-cloud"><b>Serge Etiennovitch BODA</b></a><br><sub>&#64;sergeboda-cloud</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -263,8 +270,8 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Bangui | 9 | ████████ | #3 <a href="https://github.com/yadiOs-a-darel">&#64;yadiOs-a-darel</a> |
-| République centrafricaine | 4 | ███▌ | #22 <a href="https://github.com/badalkibienvenu300">&#64;badalkibienvenu300</a> |
+| Bangui | 10 | ████████ | #3 <a href="https://github.com/yadiOs-a-darel">&#64;yadiOs-a-darel</a> |
+| République centrafricaine | 4 | ███▎ | #23 <a href="https://github.com/badalkibienvenu300">&#64;badalkibienvenu300</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -275,7 +282,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 33 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 34 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

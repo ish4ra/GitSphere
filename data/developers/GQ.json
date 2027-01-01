@@ -5,7 +5,7 @@
 "country": {"code":"GQ","name":"Equatorial Guinea","slug":"equatorial-guinea"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":88,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":23,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":88,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":26,"terms":47,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCPD0Sg","login":"gracycode","name":"Chidimma Grace","url":"https://github.com/gracycode","avatarUrl":"https://avatars.githubusercontent.com/u/150008906?s=80&v=4","followers":55,"publicRepos":10,"location":"Malabo, Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"U_kgDOBZpuew","login":"Owono2001","name":"Pedro Fabian Owono","url":"https://github.com/Owono2001","avatarUrl":"https://avatars.githubusercontent.com/u/94006907?s=80&v=4","followers":30,"publicRepos":25,"location":"Malabo, Equatorial Guinea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
@@ -94,10 +94,10 @@
   {"rank":85,"id":"U_kgDOEch2pg","login":"micha-codePHP","name":"Aarón Mariano Micha Micha Nfono","url":"https://github.com/micha-codePHP","avatarUrl":"https://avatars.githubusercontent.com/u/298350246?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":86,"id":"U_kgDOC27ibQ","login":"OndoMangue","name":"Sammy","url":"https://github.com/OndoMangue","avatarUrl":"https://avatars.githubusercontent.com/u/191816301?s=80&v=4","followers":0,"publicRepos":0,"location":"Equatorial Guinea (Malabo)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-30"},
   {"rank":87,"id":"U_kgDOBlq8nQ","login":"Sima899","name":"Anacleto Sima","url":"https://github.com/Sima899","avatarUrl":"https://avatars.githubusercontent.com/u/106609821?s=80&v=4","followers":0,"publicRepos":0,"location":"Malabo/ Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-31"},
-  {"rank":88,"id":"U_kgDOFP5yCg","login":"yohnsue","name":"YoH-LaTHe","url":"https://github.com/yohnsue","avatarUrl":"https://avatars.githubusercontent.com/u/352219658?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
+  {"rank":88,"id":"U_kgDOFP5yCg","login":"yohnsue","name":"YoH-LaTHe","url":"https://github.com/yohnsue","avatarUrl":"https://avatars.githubusercontent.com/u/352219658?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinea Ecuatorial","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "6f8b66e94a107c4a",
-"updatedAt": "2026-12-31T23:47:07.779Z",
+"contentHash": "672d5e437a45fc23",
+"updatedAt": "2027-01-01T02:36:26.249Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2026-12-31T23:47:07.779Z"
+"generatedAt": "2027-01-01T02:36:26.249Z"
 }

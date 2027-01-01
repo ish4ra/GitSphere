@@ -881,7 +881,7 @@
 | 247 | [Chrysovalantis Constantinou](https://github.com/cconsta1) <sub>&#64;cconsta1</sub> | **36** | 19 | <sub>Cyprus, open to relocation</sub> |
 | 248 | [Alexander Bolshakov](https://github.com/spacepatcher) <sub>&#64;spacepatcher</sub> | **36** | 16 | <sub>Limassol, Cyprus</sub> |
 | 249 | [Eugene Pakhomov](https://github.com/p-himik) <sub>&#64;p-himik</sub> | **35** | 59 | <sub>Cyprus</sub> |
-| 250 | [Nicolas Savvides](https://github.com/MakeItEzzz555) <sub>&#64;MakeItEzzz555</sub> | **35** | 41 | <sub>Cyprus</sub> |
+| 250 | [Dmitrii Valuev](https://github.com/divalue) <sub>&#64;divalue</sub> | **35** | 14 | <sub>Cyprus</sub> |
 
 </details>
 
@@ -890,11 +890,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Dmitrii Valuev](https://github.com/divalue) <sub>&#64;divalue</sub> | **35** | 14 | <sub>Cyprus</sub> |
-| 252 | [Alexander Alashkin](https://github.com/alashkin) <sub>&#64;alashkin</sub> | **35** | 4 | <sub>Limassol, Cyprus</sub> |
-| 253 | [Ivan Borisov](https://github.com/PillarDevelopment) <sub>&#64;PillarDevelopment</sub> | **34** | 108 | <sub>Cyprus</sub> |
-| 254 | [Michael Poirazi](https://github.com/poirazis) <sub>&#64;poirazis</sub> | **34** | 79 | <sub>Nicosia, Cyprus</sub> |
-| 255 | [dfizzkruah93](https://github.com/dfizzkruah93) <sub>&#64;dfizzkruah93</sub> | **34** | 44 | <sub>Cyprus</sub> |
+| 251 | [Alexander Alashkin](https://github.com/alashkin) <sub>&#64;alashkin</sub> | **35** | 4 | <sub>Limassol, Cyprus</sub> |
+| 252 | [Ivan Borisov](https://github.com/PillarDevelopment) <sub>&#64;PillarDevelopment</sub> | **34** | 108 | <sub>Cyprus</sub> |
+| 253 | [Michael Poirazi](https://github.com/poirazis) <sub>&#64;poirazis</sub> | **34** | 79 | <sub>Nicosia, Cyprus</sub> |
+| 254 | [dfizzkruah93](https://github.com/dfizzkruah93) <sub>&#64;dfizzkruah93</sub> | **34** | 44 | <sub>Cyprus</sub> |
+| 255 | [Nicolas Savvides](https://github.com/MakeItEzzz555) <sub>&#64;MakeItEzzz555</sub> | **34** | 41 | <sub>Cyprus</sub> |
 | 256 | [jackysano](https://github.com/jackysano) <sub>&#64;jackysano</sub> | **34** | 32 | <sub>Cyprus</sub> |
 | 257 | [Simba](https://github.com/StNz12) <sub>&#64;StNz12</sub> | **34** | 14 | <sub>Cyprus</sub> |
 | 258 | [Nicos](https://github.com/nkasenides) <sub>&#64;nkasenides</sub> | **33** | 80 | <sub>Cyprus</sub> |

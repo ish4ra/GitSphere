@@ -647,17 +647,17 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
+<td align="right"><b>127</b></td>
+<td align="right">10</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/slimani-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slimani-dev/muraqib"><b>slimani-dev/muraqib</b></a><br><sub>A unified, developer-first homelab dashboard. Monitor and orchestrate your infrastructure, containers, and media from a…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">10</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 115 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 41 of 154 in round 1.
+- **Location discovery:** term 43 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

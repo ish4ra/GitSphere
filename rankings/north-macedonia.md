@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/kbajalc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kbajalc/parquets"><b>kbajalc/parquets</b></a> <sub>archived</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>

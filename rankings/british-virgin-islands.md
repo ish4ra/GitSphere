@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/justmoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justmoon/dassie"><b>justmoon/dassie</b></a></td>
-<td align="right"><b>42</b></td>
-<td align="right">9</td>
+<td align="right"><b>43</b></td>
+<td align="right">10</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 25 | ████████ | 410 | #8 <a href="https://github.com/hot-dao/hot-sdk-js">hot-dao/hot-sdk-js</a> |
 | JavaScript | 16 | █████▏ | 1.0k | #1 <a href="https://github.com/justmoon/node-bignum">justmoon/node-bignum</a> |
-| Rust | 14 | ████▌ | 330 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
+| Rust | 14 | ████▌ | 331 | #4 <a href="https://github.com/ForetagInc/alchemy">ForetagInc/alchemy</a> |
 | No language detected | 9 | ██▉ | 268 | #6 <a href="https://github.com/Galxe/protocol-whitepaper">Galxe/protocol-whitepaper</a> |
 | Solidity | 7 | ██▎ | 279 | #3 <a href="https://github.com/Galxe/galxe-contracts">Galxe/galxe-contracts</a> |
 | Shell | 5 | █▋ | 101 | #9 <a href="https://github.com/OmniFlix/testnets">OmniFlix/testnets</a> |

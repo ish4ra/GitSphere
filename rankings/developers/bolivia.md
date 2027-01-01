@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauforonda"><b>Mau Foronda</b></a><br><sub>&#64;mauforonda</sub></td>
 <td align="right"><b>120</b></td>
-<td align="right">122</td>
+<td align="right">123</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>

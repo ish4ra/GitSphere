@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/rknastenka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rknastenka/obsidian-mini-notes"><b>rknastenka/obsidian-mini-notes</b></a><br><sub>Your quick thoughts, beautifully displayed, with a Google Keep-style colorful card-based view.</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>

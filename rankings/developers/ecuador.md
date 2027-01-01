@@ -744,7 +744,7 @@
 | 110 | [Clay Aldas](https://github.com/clayaldas) <sub>&#64;clayaldas</sub> | **52** | 22 | <sub>Ecuador</sub> |
 | 111 | [Wladimir Coka](https://github.com/dimirc) <sub>&#64;dimirc</sub> | **52** | 1 | <sub>Guayaquil, Ecuador</sub> |
 | 112 | [Felix Centeno](https://github.com/fjch100) <sub>&#64;fjch100</sub> | **51** | 150 | <sub>Quito, EC</sub> |
-| 113 | [Roberto Patiño](https://github.com/RobertoPatino1) <sub>&#64;RobertoPatino1</sub> | **51** | 65 | <sub>Guayaquil, Ecuador</sub> |
+| 113 | [Roberto Patiño](https://github.com/RobertoPatino1) <sub>&#64;RobertoPatino1</sub> | **51** | 66 | <sub>Guayaquil, Ecuador</sub> |
 | 114 | [David Vera Castillo](https://github.com/indigodavid) <sub>&#64;indigodavid</sub> | **51** | 56 | <sub>Quito, Ecuador</sub> |
 | 115 | [Kevin Morales](https://github.com/KevinhoMorales) <sub>&#64;KevinhoMorales</sub> | **50** | 169 | <sub>Quito, EC</sub> |
 | 116 | [Juan Sebastian Sotomayor](https://github.com/Juanse7793) <sub>&#64;Juanse7793</sub> | **50** | 63 | <sub>Quito, Ecuador</sub> |
@@ -836,16 +836,16 @@
 | 202 | [Édgar Sánchez Gordón](https://github.com/edgarsanchez) <sub>&#64;edgarsanchez</sub> | **33** | 35 | <sub>Quito, Ecuador</sub> |
 | 203 | [Salvador Ortega](https://github.com/SalvadorOrt) <sub>&#64;SalvadorOrt</sub> | **33** | 27 | <sub>Ecuador</sub> |
 | 204 | [Artificial Intelligence Group from UTPL](https://github.com/VAUTPL) <sub>&#64;VAUTPL</sub> | **33** | 27 | <sub>Loja, Ecuador</sub> |
-| 205 | [Pedro Palau](https://github.com/pedropalau) <sub>&#64;pedropalau</sub> | **33** | 21 | <sub>Quito, Ecuador</sub> |
-| 206 | [Camejo Yomar](https://github.com/Yomalex) <sub>&#64;Yomalex</sub> | **33** | 19 | <sub>Ecuador</sub> |
-| 207 | [EDISON MENESES](https://github.com/EMENESES86) <sub>&#64;EMENESES86</sub> | **33** | 18 | <sub>ECUADOR</sub> |
-| 208 | [Washington Yandún Morales](https://github.com/WashingtonYandun) <sub>&#64;WashingtonYandun</sub> | **33** | 13 | <sub>Quito, Ecuador</sub> |
-| 209 | [Vinicio Borja](https://github.com/Vinici0) <sub>&#64;Vinici0</sub> | **32** | 132 | <sub>Ecuador</sub> |
-| 210 | [Said Ruíz](https://github.com/JunLovin) <sub>&#64;JunLovin</sub> | **32** | 72 | <sub>Ecuador</sub> |
-| 211 | [Peter](https://github.com/pedrodcsjostrom) <sub>&#64;pedrodcsjostrom</sub> | **32** | 59 | <sub>Quito, Ecuador</sub> |
-| 212 | [Oscar Montero](https://github.com/XaviMontero) <sub>&#64;XaviMontero</sub> | **32** | 56 | <sub>Cuenca Ecuador</sub> |
-| 213 | [Luis Abarca](https://github.com/TheLuisAbarca) <sub>&#64;TheLuisAbarca</sub> | **32** | 51 | <sub>Guayaquil, Ecuador</sub> |
-| 214 | [Joseline Franco](https://github.com/JossFranco) <sub>&#64;JossFranco</sub> | **32** | 21 | <sub>Quito, Ecuador</sub> |
+| 205 | [Camejo Yomar](https://github.com/Yomalex) <sub>&#64;Yomalex</sub> | **33** | 19 | <sub>Ecuador</sub> |
+| 206 | [EDISON MENESES](https://github.com/EMENESES86) <sub>&#64;EMENESES86</sub> | **33** | 18 | <sub>ECUADOR</sub> |
+| 207 | [Washington Yandún Morales](https://github.com/WashingtonYandun) <sub>&#64;WashingtonYandun</sub> | **33** | 13 | <sub>Quito, Ecuador</sub> |
+| 208 | [Vinicio Borja](https://github.com/Vinici0) <sub>&#64;Vinici0</sub> | **32** | 132 | <sub>Ecuador</sub> |
+| 209 | [Said Ruíz](https://github.com/JunLovin) <sub>&#64;JunLovin</sub> | **32** | 72 | <sub>Ecuador</sub> |
+| 210 | [Peter](https://github.com/pedrodcsjostrom) <sub>&#64;pedrodcsjostrom</sub> | **32** | 59 | <sub>Quito, Ecuador</sub> |
+| 211 | [Oscar Montero](https://github.com/XaviMontero) <sub>&#64;XaviMontero</sub> | **32** | 56 | <sub>Cuenca Ecuador</sub> |
+| 212 | [Luis Abarca](https://github.com/TheLuisAbarca) <sub>&#64;TheLuisAbarca</sub> | **32** | 51 | <sub>Guayaquil, Ecuador</sub> |
+| 213 | [Joseline Franco](https://github.com/JossFranco) <sub>&#64;JossFranco</sub> | **32** | 21 | <sub>Quito, Ecuador</sub> |
+| 214 | [Pedro Palau](https://github.com/pedropalau) <sub>&#64;pedropalau</sub> | **32** | 21 | <sub>Quito, Ecuador</sub> |
 | 215 | [AngelJumbo](https://github.com/AngelJumbo) <sub>&#64;AngelJumbo</sub> | **32** | 12 | <sub>Ecuador</sub> |
 | 216 | [Taws](https://github.com/TawsEspol) <sub>&#64;TawsEspol</sub> | **32** | 11 | <sub>Guayaquil, Ecuador</sub> |
 | 217 | [Carlos David Taipe](https://github.com/CarlosTaipe) <sub>&#64;CarlosTaipe</sub> | **32** | 8 | <sub>From Quito - Ecuador</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 27 of 117 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
