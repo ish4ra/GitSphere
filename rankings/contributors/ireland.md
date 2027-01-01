@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed · 2,946 followers</sub></td>
+<td><a href="https://github.com/tashfeenahmed"><img src="https://avatars.githubusercontent.com/u/9307356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tashfeenahmed"><b>Tashfeen</b></a><br><sub>&#64;tashfeenahmed · 2,953 followers</sub></td>
 <td align="right"><b>4,894</b></td>
 <td align="right">3,685</td>
 <td align="right">1,146</td>
@@ -1018,10 +1018,10 @@
 | 182 | [Niall Maher](https://github.com/NiallJoeMaher) <sub>&#64;NiallJoeMaher</sub> | **892** | 496 | 390 | 1 | 0 |
 | 183 | [Hamza Masood](https://github.com/hamza-m-masood) <sub>&#64;hamza-m-masood</sub> | **864** | 529 | 135 | 131 | 58 |
 | 184 | [Shane O&#39;Sullivan](https://github.com/shaneosullivan) <sub>&#64;shaneosullivan</sub> | **862** | 847 | 3 | 0 | 2 |
-| 185 | [Brian Carey](https://github.com/brianmcarey) <sub>&#64;brianmcarey</sub> | **856** | 553 | 116 | 164 | 3 |
-| 186 | [Filipe Silva](https://github.com/filipesilva) <sub>&#64;filipesilva</sub> | **851** | 635 | 138 | 31 | 26 |
-| 187 | [Mikey Fennelly](https://github.com/mikeyfennelly1) <sub>&#64;mikeyfennelly1</sub> | **849** | 702 | 68 | 0 | 65 |
-| 188 | [Blagoy Simandoff](https://github.com/blagoySimandov) <sub>&#64;blagoySimandov</sub> | **846** | 609 | 132 | 80 | 1 |
+| 185 | [Filipe Silva](https://github.com/filipesilva) <sub>&#64;filipesilva</sub> | **851** | 635 | 138 | 31 | 26 |
+| 186 | [Mikey Fennelly](https://github.com/mikeyfennelly1) <sub>&#64;mikeyfennelly1</sub> | **849** | 702 | 68 | 0 | 65 |
+| 187 | [Blagoy Simandoff](https://github.com/blagoySimandov) <sub>&#64;blagoySimandov</sub> | **846** | 609 | 132 | 80 | 1 |
+| 188 | [Brian Carey](https://github.com/brianmcarey) <sub>&#64;brianmcarey</sub> | **842** | 544 | 111 | 164 | 2 |
 | 189 | [Miguel Grinberg](https://github.com/miguelgrinberg) <sub>&#64;miguelgrinberg</sub> | **837** | 485 | 95 | 219 | 30 |
 | 190 | [Leandro Lisboa Penz](https://github.com/lpenz) <sub>&#64;lpenz</sub> | **822** | 805 | 0 | 0 | 11 |
 | 191 | [Donal Devine](https://github.com/donaldevine) <sub>&#64;donaldevine</sub> | **818** | 782 | 3 | 1 | 2 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,399 of 2,497 discovered developers (1,098 awaiting measurement).
+- **Measured:** 1,399 of 2,499 discovered developers (1,100 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 135 in round 1.

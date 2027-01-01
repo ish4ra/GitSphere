@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/mrexodia"><img src="https://avatars.githubusercontent.com/u/2458265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrexodia"><b>Duncan Ogilvie</b></a><br><sub>&#64;mrexodia</sub></td>
-<td align="right"><b>4,103</b></td>
-<td align="right">711</td>
+<td align="right"><b>4,104</b></td>
+<td align="right">712</td>
 <td><sub>Poland</sub></td>
 </tr>
 <tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Daynlight"><img src="https://avatars.githubusercontent.com/u/62157770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daynlight"><b>Rai Ives</b></a><br><sub>&#64;Daynlight</sub></td>
-<td align="right"><b>3,153</b></td>
+<td align="right"><b>3,150</b></td>
 <td align="right">42</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/chipnertkj"><img src="https://avatars.githubusercontent.com/u/32001812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chipnertkj"><b>Piotr Wyszomirski</b></a><br><sub>&#64;chipnertkj</sub></td>
-<td align="right"><b>2,729</b></td>
+<td align="right"><b>2,730</b></td>
 <td align="right">9</td>
 <td><sub>Poland</sub></td>
 </tr>
@@ -1561,13 +1561,13 @@
 | 903 | [Wojciech Fiołka](https://github.com/Kabanosk) <sub>&#64;Kabanosk</sub> | **101** | 37 | <sub>Wrocław, Poland</sub> |
 | 904 | [Tomasz Grabiec](https://github.com/tgrabiec) <sub>&#64;tgrabiec</sub> | **101** | 37 | <sub>Krakow/Poland</sub> |
 | 905 | [Woj Kulikowski](https://github.com/wojkuli) <sub>&#64;wojkuli</sub> | **101** | 30 | <sub>Warsaw</sub> |
-| 906 | [Greg Kasprowicz](https://github.com/gkasprow) <sub>&#64;gkasprow</sub> | **101** | 15 | <sub>Warsaw</sub> |
-| 907 | [Lukas](https://github.com/0fca) <sub>&#64;0fca</sub> | **100** | 101 | <sub>Lublin, Poland</sub> |
-| 908 | [Geodecki 4P gr.1](https://github.com/1p22geo) <sub>&#64;1p22geo</sub> | **100** | 71 | <sub>Zabrze, Poland</sub> |
-| 909 | [Kyiro](https://github.com/Kyiro) <sub>&#64;Kyiro</sub> | **100** | 42 | <sub>Poland</sub> |
-| 910 | [Krzyhau](https://github.com/Krzyhau) <sub>&#64;Krzyhau</sub> | **100** | 29 | <sub>Poland</sub> |
-| 911 | [Paweł Tymczuk](https://github.com/LetItRock) <sub>&#64;LetItRock</sub> | **100** | 28 | <sub>Kraków, Poland</sub> |
-| 912 | [OlegUshakov](https://github.com/OlegUshakov-pl) <sub>&#64;OlegUshakov-pl</sub> | **100** | 22 | <sub>Kraków, Poland</sub> |
+| 906 | [OlegUshakov](https://github.com/OlegUshakov-pl) <sub>&#64;OlegUshakov-pl</sub> | **101** | 22 | <sub>Kraków, Poland</sub> |
+| 907 | [Greg Kasprowicz](https://github.com/gkasprow) <sub>&#64;gkasprow</sub> | **101** | 15 | <sub>Warsaw</sub> |
+| 908 | [Lukas](https://github.com/0fca) <sub>&#64;0fca</sub> | **100** | 101 | <sub>Lublin, Poland</sub> |
+| 909 | [Geodecki 4P gr.1](https://github.com/1p22geo) <sub>&#64;1p22geo</sub> | **100** | 71 | <sub>Zabrze, Poland</sub> |
+| 910 | [Kyiro](https://github.com/Kyiro) <sub>&#64;Kyiro</sub> | **100** | 42 | <sub>Poland</sub> |
+| 911 | [Krzyhau](https://github.com/Krzyhau) <sub>&#64;Krzyhau</sub> | **100** | 29 | <sub>Poland</sub> |
+| 912 | [Paweł Tymczuk](https://github.com/LetItRock) <sub>&#64;LetItRock</sub> | **100** | 28 | <sub>Kraków, Poland</sub> |
 | 913 | [Maciej Maj](https://github.com/maclaw) <sub>&#64;maclaw</sub> | **100** | 18 | <sub>Cracow, Poland</sub> |
 | 914 | [Marcin Szczygliński](https://github.com/szczyglis-dev) <sub>&#64;szczyglis-dev</sub> | **100** | 17 | <sub>Poland</sub> |
 | 915 | [Alexander Kalenik](https://github.com/kalenikaliaksandr) <sub>&#64;kalenikaliaksandr</sub> | **100** | 15 | <sub>Krakow, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

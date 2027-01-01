@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>Ismaël Ladjohounlou</b></a><br><sub>&#64;GeneralTradingSarl</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">37</td>
 <td><sub>Benin</sub></td>
 </tr>

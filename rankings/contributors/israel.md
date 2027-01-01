@@ -818,21 +818,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/vega113"><img src="https://avatars.githubusercontent.com/u/230802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vega113"><b>Yuri Z.</b></a><br><sub>&#64;vega113 · 19 followers</sub></td>
+<td align="right"><b>2,099</b></td>
+<td align="right">466</td>
+<td align="right">1,181</td>
+<td align="right">20</td>
+<td align="right">422</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/johnib"><img src="https://avatars.githubusercontent.com/u/5327862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnib"><b>Jonathan Barazany</b></a><br><sub>&#64;johnib · 10 followers</sub></td>
 <td align="right"><b>2,087</b></td>
 <td align="right">1,240</td>
 <td align="right">344</td>
 <td align="right">0</td>
 <td align="right">487</td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/vega113"><img src="https://avatars.githubusercontent.com/u/230802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vega113"><b>Yuri Z.</b></a><br><sub>&#64;vega113 · 19 followers</sub></td>
-<td align="right"><b>2,064</b></td>
-<td align="right">457</td>
-<td align="right">1,160</td>
-<td align="right">20</td>
-<td align="right">417</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1449,13 +1449,13 @@
 | 597 | [Boris Dinkevich](https://github.com/borisd) <sub>&#64;borisd</sub> | **149** | 68 | 60 | 21 | 0 |
 | 598 | [Nofar](https://github.com/nofaralfasi) <sub>&#64;nofaralfasi</sub> | **149** | 29 | 32 | 86 | 0 |
 | 599 | [Ilai Fallach](https://github.com/ilaif) <sub>&#64;ilaif</sub> | **147** | 133 | 7 | 0 | 2 |
-| 600 | [Boris Kozorovitzky](https://github.com/BorisKozo) <sub>&#64;BorisKozo</sub> | **147** | 128 | 11 | 0 | 0 |
-| 601 | [Shaked Zychlinski](https://github.com/shakedzy) <sub>&#64;shakedzy</sub> | **147** | 125 | 3 | 1 | 4 |
-| 602 | [Idan Levian](https://github.com/eidan66) <sub>&#64;eidan66</sub> | **147** | 113 | 24 | 1 | 4 |
-| 603 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **147** | 111 | 8 | 5 | 17 |
-| 604 | [eugen horowitz](https://github.com/euhoro) <sub>&#64;euhoro</sub> | **147** | 47 | 50 | 0 | 46 |
-| 605 | [Rotem Tamir](https://github.com/rotemtam) <sub>&#64;rotemtam</sub> | **146** | 67 | 64 | 1 | 9 |
-| 606 | [Adiel](https://github.com/adielbm) <sub>&#64;adielbm</sub> | **145** | 136 | 0 | 0 | 3 |
+| 600 | [Shaked Zychlinski](https://github.com/shakedzy) <sub>&#64;shakedzy</sub> | **147** | 125 | 3 | 1 | 4 |
+| 601 | [Idan Levian](https://github.com/eidan66) <sub>&#64;eidan66</sub> | **147** | 113 | 24 | 1 | 4 |
+| 602 | [Beni Cherniavsky-Paskin](https://github.com/cben) <sub>&#64;cben</sub> | **147** | 111 | 8 | 5 | 17 |
+| 603 | [eugen horowitz](https://github.com/euhoro) <sub>&#64;euhoro</sub> | **147** | 47 | 50 | 0 | 46 |
+| 604 | [Rotem Tamir](https://github.com/rotemtam) <sub>&#64;rotemtam</sub> | **146** | 67 | 64 | 1 | 9 |
+| 605 | [Adiel](https://github.com/adielbm) <sub>&#64;adielbm</sub> | **145** | 136 | 0 | 0 | 3 |
+| 606 | [Boris Kozorovitzky](https://github.com/BorisKozo) <sub>&#64;BorisKozo</sub> | **145** | 126 | 11 | 0 | 0 |
 | 607 | [Yoni Zohar](https://github.com/yoni206) <sub>&#64;yoni206</sub> | **145** | 46 | 24 | 60 | 0 |
 | 608 | [Nadav Tasher](https://github.com/NadavTasher) <sub>&#64;NadavTasher</sub> | **144** | 133 | 1 | 0 | 3 |
 | 609 | [Gili Nachum](https://github.com/gilinachum) <sub>&#64;gilinachum</sub> | **143** | 134 | 3 | 0 | 1 |
@@ -1849,15 +1849,15 @@
 | 989 | [Yoni Levy](https://github.com/yonilevy) <sub>&#64;yonilevy</sub> | **30** | 22 | 3 | 0 | 0 |
 | 990 | [Etai Hatuel](https://github.com/Etai89) <sub>&#64;Etai89</sub> | **30** | 22 | 0 | 0 | 0 |
 | 991 | [Maor Nissan](https://github.com/maornissan) <sub>&#64;maornissan</sub> | **30** | 21 | 0 | 0 | 0 |
-| 992 | [Alex Dvoretsky](https://github.com/advoretsky) <sub>&#64;advoretsky</sub> | **30** | 15 | 4 | 0 | 4 |
-| 993 | [Regev Brody](https://github.com/regevbr) <sub>&#64;regevbr</sub> | **30** | 13 | 14 | 2 | 1 |
-| 994 | [Shlomi Assaf](https://github.com/shlomiassaf) <sub>&#64;shlomiassaf</sub> | **30** | 9 | 2 | 0 | 14 |
-| 995 | [Ariel Ben-Yehuda](https://github.com/arielb1) <sub>&#64;arielb1</sub> | **30** | 8 | 10 | 7 | 5 |
-| 996 | [Shay Zeevi](https://github.com/shay360) <sub>&#64;shay360</sub> | **30** | 0 | 0 | 0 | 0 |
-| 997 | [Igor Ziselman](https://github.com/constructor-igor) <sub>&#64;constructor-igor</sub> | **29** | 27 | 0 | 0 | 0 |
-| 998 | [Tomer Ofer](https://github.com/tomerof) <sub>&#64;tomerof</sub> | **29** | 25 | 0 | 0 | 0 |
-| 999 | [Omri Ben-Bassat](https://github.com/betab0t) <sub>&#64;betab0t</sub> | **29** | 24 | 0 | 0 | 1 |
-| 1000 | [Ran Hassid](https://github.com/ranhsd) <sub>&#64;ranhsd</sub> | **29** | 21 | 5 | 0 | 0 |
+| 992 | [Anat Miller](https://github.com/anatmiller) <sub>&#64;anatmiller</sub> | **30** | 17 | 0 | 0 | 0 |
+| 993 | [Alex Dvoretsky](https://github.com/advoretsky) <sub>&#64;advoretsky</sub> | **30** | 15 | 4 | 0 | 4 |
+| 994 | [Regev Brody](https://github.com/regevbr) <sub>&#64;regevbr</sub> | **30** | 13 | 14 | 2 | 1 |
+| 995 | [Shlomi Assaf](https://github.com/shlomiassaf) <sub>&#64;shlomiassaf</sub> | **30** | 9 | 2 | 0 | 14 |
+| 996 | [Ariel Ben-Yehuda](https://github.com/arielb1) <sub>&#64;arielb1</sub> | **30** | 8 | 10 | 7 | 5 |
+| 997 | [Shay Zeevi](https://github.com/shay360) <sub>&#64;shay360</sub> | **30** | 0 | 0 | 0 | 0 |
+| 998 | [Igor Ziselman](https://github.com/constructor-igor) <sub>&#64;constructor-igor</sub> | **29** | 27 | 0 | 0 | 0 |
+| 999 | [Tomer Ofer](https://github.com/tomerof) <sub>&#64;tomerof</sub> | **29** | 25 | 0 | 0 | 0 |
+| 1000 | [Omri Ben-Bassat](https://github.com/betab0t) <sub>&#64;betab0t</sub> | **29** | 24 | 0 | 0 | 1 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,406 of 2,499 discovered developers (1,093 awaiting measurement).
+- **Measured:** 1,407 of 2,500 discovered developers (1,093 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

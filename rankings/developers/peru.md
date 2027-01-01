@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DanielArturoAlejoAlvarez"><img src="https://avatars.githubusercontent.com/u/18106359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielArturoAlejoAlvarez"><b>Daniel Arturo Alejo Álvarez</b></a><br><sub>&#64;DanielArturoAlejoAlvarez</sub></td>
-<td align="right"><b>2,758</b></td>
+<td align="right"><b>2,757</b></td>
 <td align="right">97</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -781,9 +781,9 @@
 | 147 | [Jheyson Eduardo Galvis Valencia](https://github.com/JheysonGalvis) <sub>&#64;JheysonGalvis</sub> | **100** | 271 | <sub>Perú</sub> |
 | 148 | [Mariano Crowe](https://github.com/merunga) <sub>&#64;merunga</sub> | **100** | 78 | <sub>Lima, Peru</sub> |
 | 149 | [Bregy Malpartida](https://github.com/bregydoc) <sub>&#64;bregydoc</sub> | **99** | 130 | <sub>Peru</sub> |
-| 150 | [Edgar Marca](https://github.com/matiskay) <sub>&#64;matiskay</sub> | **99** | 61 | <sub>Arequipa, Perú</sub> |
-| 151 | [Raymi Saldomando](https://github.com/raymi-sm) <sub>&#64;raymi-sm</sub> | **99** | 40 | <sub>Lima, Peru</sub> |
-| 152 | [Nikole](https://github.com/MistyBlunch) <sub>&#64;MistyBlunch</sub> | **98** | 71 | <sub>Peru</sub> |
+| 150 | [Nikole](https://github.com/MistyBlunch) <sub>&#64;MistyBlunch</sub> | **99** | 71 | <sub>Peru</sub> |
+| 151 | [Edgar Marca](https://github.com/matiskay) <sub>&#64;matiskay</sub> | **99** | 61 | <sub>Arequipa, Perú</sub> |
+| 152 | [Raymi Saldomando](https://github.com/raymi-sm) <sub>&#64;raymi-sm</sub> | **99** | 40 | <sub>Lima, Peru</sub> |
 | 153 | [Jhony Vega](https://github.com/jhony-v) <sub>&#64;jhony-v</sub> | **95** | 163 | <sub>Peru</sub> |
 | 154 | [Carlos Igreda](https://github.com/CarlosIgreda) <sub>&#64;CarlosIgreda</sub> | **95** | 32 | <sub>Peru</sub> |
 | 155 | [Italo Lon kan](https://github.com/storres20) <sub>&#64;storres20</sub> | **94** | 109 | <sub>PERU</sub> |

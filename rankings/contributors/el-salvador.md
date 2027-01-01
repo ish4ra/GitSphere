@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;232k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;233k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SV.json">JSON</a>
 
 </div>
 
@@ -126,11 +126,11 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Forte11Cuba"><img src="https://avatars.githubusercontent.com/u/113469736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Forte11Cuba"><b>Forte11</b></a><br><sub>&#64;Forte11Cuba · 41 followers</sub></td>
-<td align="right"><b>2,140</b></td>
-<td align="right">1,549</td>
-<td align="right">468</td>
-<td align="right">19</td>
-<td align="right">75</td>
+<td align="right"><b>2,280</b></td>
+<td align="right">1,641</td>
+<td align="right">480</td>
+<td align="right">35</td>
+<td align="right">95</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -368,6 +368,15 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/rodrigofez"><img src="https://avatars.githubusercontent.com/u/37187963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigofez"><b>Rodrigo López</b></a><br><sub>&#64;rodrigofez · 1 followers</sub></td>
+<td align="right"><b>1,083</b></td>
+<td align="right">199</td>
+<td align="right">281</td>
+<td align="right">565</td>
+<td align="right">34</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><a href="https://github.com/GerardoAmaya"><img src="https://avatars.githubusercontent.com/u/62672927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GerardoAmaya"><b>Gerardo Amaya</b></a><br><sub>&#64;GerardoAmaya · 5 followers</sub></td>
 <td align="right"><b>1,081</b></td>
 <td align="right">921</td>
@@ -376,22 +385,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/ronirgp"><img src="https://avatars.githubusercontent.com/u/214370416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronirgp"><b>RONALD PINEDA</b></a><br><sub>&#64;ronirgp · 9 followers</sub></td>
 <td align="right"><b>1,079</b></td>
 <td align="right">1,066</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/rodrigofez"><img src="https://avatars.githubusercontent.com/u/37187963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigofez"><b>Rodrigo López</b></a><br><sub>&#64;rodrigofez · 1 followers</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">194</td>
-<td align="right">274</td>
-<td align="right">552</td>
-<td align="right">33</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1259,23 +1259,23 @@
 | 415 | [Byron Jimenez](https://github.com/bydavid1) <sub>&#64;bydavid1</sub> | **84** | 82 | 0 | 0 | 0 |
 | 416 | [Adrian Castillo](https://github.com/adrnull06) <sub>&#64;adrnull06</sub> | **84** | 66 | 1 | 0 | 1 |
 | 417 | [Ruben Lopez](https://github.com/blen7777) <sub>&#64;blen7777</sub> | **84** | 63 | 10 | 2 | 0 |
-| 418 | [Julio Armando Quintanilla Acosta](https://github.com/JayArch97) <sub>&#64;JayArch97</sub> | **84** | 61 | 3 | 0 | 0 |
-| 419 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **84** | 9 | 25 | 48 | 0 |
-| 420 | [Frann Avila](https://github.com/Frann-Avila1411) <sub>&#64;Frann-Avila1411</sub> | **83** | 76 | 0 | 0 | 0 |
-| 421 | [Javier Rivera](https://github.com/RFJavier) <sub>&#64;RFJavier</sub> | **83** | 65 | 0 | 0 | 0 |
-| 422 | [Erick Fuentes](https://github.com/ErickfuentesIT) <sub>&#64;ErickfuentesIT</sub> | **83** | 43 | 13 | 1 | 19 |
-| 423 | [Josué Mercadillo](https://github.com/Mercally) <sub>&#64;Mercally</sub> | **82** | 56 | 1 | 0 | 8 |
-| 424 | [Marcela Rosales](https://github.com/KMarceR) <sub>&#64;KMarceR</sub> | **81** | 78 | 0 | 0 | 0 |
-| 425 | [Carlos Juárez](https://github.com/cjuarezramos) <sub>&#64;cjuarezramos</sub> | **81** | 75 | 0 | 0 | 0 |
-| 426 | [Anderson](https://github.com/13Anderson13) <sub>&#64;13Anderson13</sub> | **81** | 73 | 2 | 0 | 1 |
-| 427 | [Mario Isaac Lopez Guevara](https://github.com/Marlpzg) <sub>&#64;Marlpzg</sub> | **80** | 77 | 1 | 0 | 0 |
-| 428 | [Rafael Monge](https://github.com/fafamonge) <sub>&#64;fafamonge</sub> | **80** | 76 | 0 | 0 | 0 |
-| 429 | [Isidro Alexander Marroquin](https://github.com/marroquin9953) <sub>&#64;marroquin9953</sub> | **80** | 70 | 4 | 0 | 0 |
-| 430 | [Mario Carranza](https://github.com/Carranza32) <sub>&#64;Carranza32</sub> | **80** | 68 | 1 | 0 | 0 |
-| 431 | [Miguel Amaya](https://github.com/miguelxDd) <sub>&#64;miguelxDd</sub> | **79** | 76 | 0 | 0 | 0 |
-| 432 | [Josue Martinez](https://github.com/josuepalaci) <sub>&#64;josuepalaci</sub> | **79** | 75 | 1 | 0 | 0 |
-| 433 | [William Martínez](https://github.com/Pendragon503) <sub>&#64;Pendragon503</sub> | **79** | 65 | 5 | 0 | 0 |
-| 434 | [Luis Bonilla](https://github.com/luisbodev) <sub>&#64;luisbodev</sub> | **79** | 60 | 12 | 1 | 0 |
+| 418 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **84** | 9 | 25 | 48 | 0 |
+| 419 | [Frann Avila](https://github.com/Frann-Avila1411) <sub>&#64;Frann-Avila1411</sub> | **83** | 76 | 0 | 0 | 0 |
+| 420 | [Javier Rivera](https://github.com/RFJavier) <sub>&#64;RFJavier</sub> | **83** | 65 | 0 | 0 | 0 |
+| 421 | [Erick Fuentes](https://github.com/ErickfuentesIT) <sub>&#64;ErickfuentesIT</sub> | **83** | 43 | 13 | 1 | 19 |
+| 422 | [Josué Mercadillo](https://github.com/Mercally) <sub>&#64;Mercally</sub> | **82** | 56 | 1 | 0 | 8 |
+| 423 | [Marcela Rosales](https://github.com/KMarceR) <sub>&#64;KMarceR</sub> | **81** | 78 | 0 | 0 | 0 |
+| 424 | [Carlos Juárez](https://github.com/cjuarezramos) <sub>&#64;cjuarezramos</sub> | **81** | 75 | 0 | 0 | 0 |
+| 425 | [Anderson](https://github.com/13Anderson13) <sub>&#64;13Anderson13</sub> | **81** | 73 | 2 | 0 | 1 |
+| 426 | [Mario Isaac Lopez Guevara](https://github.com/Marlpzg) <sub>&#64;Marlpzg</sub> | **80** | 77 | 1 | 0 | 0 |
+| 427 | [Rafael Monge](https://github.com/fafamonge) <sub>&#64;fafamonge</sub> | **80** | 76 | 0 | 0 | 0 |
+| 428 | [Isidro Alexander Marroquin](https://github.com/marroquin9953) <sub>&#64;marroquin9953</sub> | **80** | 70 | 4 | 0 | 0 |
+| 429 | [Mario Carranza](https://github.com/Carranza32) <sub>&#64;Carranza32</sub> | **80** | 68 | 1 | 0 | 0 |
+| 430 | [Miguel Amaya](https://github.com/miguelxDd) <sub>&#64;miguelxDd</sub> | **79** | 76 | 0 | 0 | 0 |
+| 431 | [Josue Martinez](https://github.com/josuepalaci) <sub>&#64;josuepalaci</sub> | **79** | 75 | 1 | 0 | 0 |
+| 432 | [William Martínez](https://github.com/Pendragon503) <sub>&#64;Pendragon503</sub> | **79** | 65 | 5 | 0 | 0 |
+| 433 | [Luis Bonilla](https://github.com/luisbodev) <sub>&#64;luisbodev</sub> | **79** | 60 | 12 | 1 | 0 |
+| 434 | [Julio Armando Quintanilla Acosta](https://github.com/JayArch97) <sub>&#64;JayArch97</sub> | **79** | 56 | 3 | 0 | 0 |
 | 435 | [Ana Pérez](https://github.com/anaperezzz) <sub>&#64;anaperezzz</sub> | **78** | 73 | 0 | 0 | 0 |
 | 436 | [TotoroLala](https://github.com/jiazechen) <sub>&#64;jiazechen</sub> | **78** | 70 | 7 | 0 | 0 |
 | 437 | [Emerson Humberto Carpaño Granados](https://github.com/Eme005humberto) <sub>&#64;Eme005humberto</sub> | **78** | 69 | 0 | 0 | 0 |
@@ -1875,7 +1875,7 @@
 | 5 | [Carlos Cativo](https://github.com/cativo23) <sub>&#64;cativo23</sub> | **1,070** | #3 |
 | 6 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **759** | #17 |
 | 7 | [Simon](https://github.com/Androz2091) <sub>&#64;Androz2091</sub> | **515** | #29 |
-| 8 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **468** | #12 |
+| 8 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **480** | #12 |
 | 9 | [Marvin Amador Campos](https://github.com/MarvinAmador7) <sub>&#64;MarvinAmador7</sub> | **460** | #19 |
 | 10 | [Honghao](https://github.com/honghaoz) <sub>&#64;honghaoz</sub> | **458** | #24 |
 
@@ -1888,14 +1888,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Kazuaki Matsuo](https://github.com/KazuCocoa) <sub>&#64;KazuCocoa</sub> | **1,362** | #6 |
 | 🥈 | [Kevin Aleman](https://github.com/KevLehman) <sub>&#64;KevLehman</sub> | **576** | #20 |
-| 🥉 | [Rodrigo López](https://github.com/rodrigofez) <sub>&#64;rodrigofez</sub> | **552** | #41 |
+| 🥉 | [Rodrigo López](https://github.com/rodrigofez) <sub>&#64;rodrigofez</sub> | **565** | #39 |
 | 4 | [Alfredo España](https://github.com/alfespa17) <sub>&#64;alfespa17</sub> | **391** | #32 |
 | 5 | [Esun Kim](https://github.com/veblush) <sub>&#64;veblush</sub> | **125** | #54 |
 | 6 | [Ever Morales](https://github.com/TheBlackBit) <sub>&#64;TheBlackBit</sub> | **100** | #94 |
 | 7 | [Mario Calderon](https://github.com/marcalwestf) <sub>&#64;marcalwestf</sub> | **70** | #86 |
 | 8 | [Mike Jumper](https://github.com/mike-jumper) <sub>&#64;mike-jumper</sub> | **52** | #204 |
 | 9 | [Luis Navarro](https://github.com/lu1tr0n) <sub>&#64;lu1tr0n</sub> | **51** | #112 |
-| 10 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **48** | #419 |
+| 10 | [Ricardo Merino](https://github.com/masmerino13) <sub>&#64;masmerino13</sub> | **48** | #418 |
 
 </details>
 
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,565 of 1,774 discovered developers (209 awaiting measurement).
+- **Measured:** 1,567 of 1,774 discovered developers (207 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 24 Dec 2026.

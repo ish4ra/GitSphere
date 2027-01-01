@@ -1028,7 +1028,7 @@
 | 386 | [Mara Sophie Grosch](https://github.com/LittleFox94) <sub>&#64;LittleFox94</sub> | **103** | 71 | <sub>Vantaa, Finland</sub> |
 | 387 | [Carl Nysten](https://github.com/crl-n) <sub>&#64;crl-n</sub> | **103** | 31 | <sub>Helsinki</sub> |
 | 388 | [Henri Tuhola](https://github.com/cheery) <sub>&#64;cheery</sub> | **102** | 148 | <sub>Finland</sub> |
-| 389 | [Jarno Elovirta](https://github.com/jelovirt) <sub>&#64;jelovirt</sub> | **102** | 36 | <sub>Helsinki, Finland</sub> |
+| 389 | [Jarno Elovirta](https://github.com/jelovirt) <sub>&#64;jelovirt</sub> | **102** | 37 | <sub>Helsinki, Finland</sub> |
 | 390 | [Tero Lindeman](https://github.com/kometbomb) <sub>&#64;kometbomb</sub> | **102** | 15 | <sub>Finland</sub> |
 | 391 | [Teppo Kurki](https://github.com/tkurki) <sub>&#64;tkurki</sub> | **101** | 143 | <sub>Helsinki</sub> |
 | 392 | [Ville Saukkonen](https://github.com/villesau) <sub>&#64;villesau</sub> | **101** | 73 | <sub>Helsinki, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

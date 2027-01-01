@@ -80,8 +80,8 @@
   {"rank":71,"id":"MDQ6VXNlcjQ5NjM2NQ==","login":"atiriri","name":"Daniel Löfström","url":"https://github.com/atiriri","avatarUrl":"https://avatars.githubusercontent.com/u/496365?s=80&v=4","followers":1,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":72,"id":"MDQ6VXNlcjc4MzIzODg2","login":"georg-tsonoulis","name":null,"url":"https://github.com/georg-tsonoulis","avatarUrl":"https://avatars.githubusercontent.com/u/78323886?s=80&v=4","followers":1,"publicRepos":0,"location":"Åland Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":73,"id":"MDQ6VXNlcjc4MjM3MDEx","login":"j-malmlund","name":"Joachim Malmlund","url":"https://github.com/j-malmlund","avatarUrl":"https://avatars.githubusercontent.com/u/78237011?s=80&v=4","followers":1,"publicRepos":0,"location":"Åland Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
-  {"rank":74,"id":"MDQ6VXNlcjQzNjAxMTUx","login":"janisjolund","name":"Jani Sjölund","url":"https://github.com/janisjolund","avatarUrl":"https://avatars.githubusercontent.com/u/43601151?s=80&v=4","followers":1,"publicRepos":0,"location":"Åland Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
-  {"rank":75,"id":"U_kgDOByyyVQ","login":"jesper-stara","name":"Jesper Stara","url":"https://github.com/jesper-stara","avatarUrl":"https://avatars.githubusercontent.com/u/120369749?s=80&v=4","followers":1,"publicRepos":0,"location":"Geta, Åland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-28"},
+  {"rank":74,"id":"MDQ6VXNlcjQzNjAxMTUx","login":"janisjolund","name":"Jani Sjölund","url":"https://github.com/janisjolund","avatarUrl":"https://avatars.githubusercontent.com/u/43601151?s=80&v=4","followers":1,"publicRepos":0,"location":"Åland Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
+  {"rank":75,"id":"U_kgDOByyyVQ","login":"jesper-stara","name":"Jesper Stara","url":"https://github.com/jesper-stara","avatarUrl":"https://avatars.githubusercontent.com/u/120369749?s=80&v=4","followers":1,"publicRepos":0,"location":"Geta, Åland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":76,"id":"MDQ6VXNlcjQ1MjYwNTQy","login":"NiklasGunnarSeverinBerlin","name":"Niklas Berlin","url":"https://github.com/NiklasGunnarSeverinBerlin","avatarUrl":"https://avatars.githubusercontent.com/u/45260542?s=80&v=4","followers":1,"publicRepos":0,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":77,"id":"U_kgDOBhymmA","login":"NiklasSoftbreeze","name":"Niklas Berlin","url":"https://github.com/NiklasSoftbreeze","avatarUrl":"https://avatars.githubusercontent.com/u/102540952?s=80&v=4","followers":1,"publicRepos":0,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":78,"id":"U_kgDOD7KqXA","login":"oleg-balandin-paf","name":"Oleg Balandin","url":"https://github.com/oleg-balandin-paf","avatarUrl":"https://avatars.githubusercontent.com/u/263367260?s=80&v=4","followers":1,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
@@ -144,8 +144,8 @@
   {"rank":135,"id":"MDQ6VXNlcjM3MzY4MzI3","login":"suvkum","name":"Suvesh Kumar","url":"https://github.com/suvkum","avatarUrl":"https://avatars.githubusercontent.com/u/37368327?s=80&v=4","followers":0,"publicRepos":0,"location":"Mariehamn","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-30"},
   {"rank":136,"id":"MDQ6VXNlcjMxMDYyMDY0","login":"TerriToniAX","name":"Toni Brandt","url":"https://github.com/TerriToniAX","avatarUrl":"https://avatars.githubusercontent.com/u/31062064?s=80&v=4","followers":0,"publicRepos":0,"location":"Åland","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "d568a97caf81cfde",
-"updatedAt": "2027-01-01T04:00:14.407Z",
+"contentHash": "b6d5f854a9e263d6",
+"updatedAt": "2027-01-01T04:43:14.795Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-01T04:00:14.407Z"
+"generatedAt": "2027-01-01T04:43:14.795Z"
 }

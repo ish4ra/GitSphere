@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Mjrovai"><img src="https://avatars.githubusercontent.com/u/17109416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mjrovai"><b>Marcelo Rovai</b></a><br><sub>&#64;Mjrovai</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,222</b></td>
 <td align="right">138</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -1279,34 +1279,34 @@
 | 629 | [Juan Pablo Bersezio](https://github.com/jpberse) <sub>&#64;jpberse</sub> | **42** | 9 | <sub>Santiago, chile</sub> |
 | 630 | [Victoria Rodriguez](https://github.com/toridoriv) <sub>&#64;toridoriv</sub> | **41** | 179 | <sub>Santiago, Chile.</sub> |
 | 631 | [Gregorio Litenstein](https://github.com/Lord-Kamina) <sub>&#64;Lord-Kamina</sub> | **41** | 89 | <sub>Santiago, Chile</sub> |
-| 632 | [Cristian Calderón Sanchez](https://github.com/Umbingelelo) <sub>&#64;Umbingelelo</sub> | **41** | 82 | <sub>Santiago, Chile</sub> |
-| 633 | [Abraham Barrera](https://github.com/a-bx) <sub>&#64;a-bx</sub> | **41** | 65 | <sub>Chile</sub> |
-| 634 | [Jorge Arias](https://github.com/joariasl) <sub>&#64;joariasl</sub> | **41** | 64 | <sub>Chile</sub> |
-| 635 | [Consuelo Gómez](https://github.com/Enchantress2100) <sub>&#64;Enchantress2100</sub> | **41** | 58 | <sub>Santiago, Chile</sub> |
-| 636 | [Osvaldo Yañez Osses](https://github.com/HumanOsv) <sub>&#64;HumanOsv</sub> | **41** | 40 | <sub>Chile</sub> |
-| 637 | [wolfiestyle](https://github.com/wolfiestyle) <sub>&#64;wolfiestyle</sub> | **41** | 40 | <sub>Chile</sub> |
-| 638 | [Rod](https://github.com/rvillablanca) <sub>&#64;rvillablanca</sub> | **41** | 39 | <sub>Santiago, Chile</sub> |
-| 639 | [Germán Larraín](https://github.com/glarrain) <sub>&#64;glarrain</sub> | **41** | 38 | <sub>Santiago, Chile</sub> |
-| 640 | [Alejandro Arancibia](https://github.com/ale0aranda) <sub>&#64;ale0aranda</sub> | **41** | 36 | <sub>Santiago, Chile</sub> |
-| 641 | [Ivan Abarca](https://github.com/quanticc) <sub>&#64;quanticc</sub> | **41** | 30 | <sub>Santiago, Chile</sub> |
-| 642 | [Konredus](https://github.com/Konredus) <sub>&#64;Konredus</sub> | **41** | 29 | <sub>Chile</sub> |
-| 643 | [Cristian Sepúlveda](https://github.com/airsoull) <sub>&#64;airsoull</sub> | **41** | 27 | <sub>Santiago, Chile</sub> |
-| 644 | [Irwing](https://github.com/geekhadev) <sub>&#64;geekhadev</sub> | **41** | 25 | <sub>Chile, San Pedro de la Paz</sub> |
-| 645 | [Luciano Revillod](https://github.com/MrRevillod) <sub>&#64;MrRevillod</sub> | **41** | 25 | <sub>Temuco, Chile</sub> |
-| 646 | [Tecnocriollo](https://github.com/tecnocriollo) <sub>&#64;tecnocriollo</sub> | **41** | 24 | <sub>Chile</sub> |
-| 647 | [Bastian Pavez Barrales](https://github.com/BNPB91) <sub>&#64;BNPB91</sub> | **41** | 22 | <sub>Chile - Melipilla</sub> |
-| 648 | [hegelpurplerain](https://github.com/hegelpurplerain) <sub>&#64;hegelpurplerain</sub> | **41** | 21 | <sub>Santiago de Chile</sub> |
-| 649 | [0wulf](https://github.com/0wulf) <sub>&#64;0wulf</sub> | **41** | 17 | <sub>Chile</sub> |
-| 650 | [Josefa Paz España H.](https://github.com/JosefaPaz) <sub>&#64;JosefaPaz</sub> | **41** | 14 | <sub>Chile</sub> |
-| 651 | [Belén Reyes Valenzuela](https://github.com/Bareyesv) <sub>&#64;Bareyesv</sub> | **41** | 11 | <sub>Santiago, Chile</sub> |
-| 652 | [Misoba](https://github.com/misobadev) <sub>&#64;misobadev</sub> | **41** | 10 | <sub>Puerto Montt, Chile</sub> |
-| 653 | [Alister MacCormack](https://github.com/a-maccormack) <sub>&#64;a-maccormack</sub> | **41** | 7 | <sub>Santiago, Chile</sub> |
-| 654 | [Ignacio Contreras](https://github.com/nachocontreras) <sub>&#64;nachocontreras</sub> | **41** | 7 | <sub>Chile</sub> |
-| 655 | [Sebastián Orellana](https://github.com/limcross) <sub>&#64;limcross</sub> | **41** | 3 | <sub>Santiago, Chile</sub> |
-| 656 | [ntber](https://github.com/ntber) <sub>&#64;ntber</sub> | **41** | 0 | <sub>Santiago, Chile</sub> |
-| 657 | [Felipe](https://github.com/felipejoq) <sub>&#64;felipejoq</sub> | **40** | 168 | <sub>Chile</sub> |
-| 658 | [Javier Palma-Espinosa](https://github.com/jpalma-espinosa) <sub>&#64;jpalma-espinosa</sub> | **40** | 95 | <sub>Viña del Mar, Chile</sub> |
-| 659 | [Leonardo Andrés Jofré Flor](https://github.com/ljofreflor) <sub>&#64;ljofreflor</sub> | **40** | 81 | <sub>Santiago de Chile</sub> |
+| 632 | [Leonardo Andrés Jofré Flor](https://github.com/ljofreflor) <sub>&#64;ljofreflor</sub> | **41** | 82 | <sub>Santiago de Chile</sub> |
+| 633 | [Cristian Calderón Sanchez](https://github.com/Umbingelelo) <sub>&#64;Umbingelelo</sub> | **41** | 82 | <sub>Santiago, Chile</sub> |
+| 634 | [Abraham Barrera](https://github.com/a-bx) <sub>&#64;a-bx</sub> | **41** | 65 | <sub>Chile</sub> |
+| 635 | [Jorge Arias](https://github.com/joariasl) <sub>&#64;joariasl</sub> | **41** | 64 | <sub>Chile</sub> |
+| 636 | [Consuelo Gómez](https://github.com/Enchantress2100) <sub>&#64;Enchantress2100</sub> | **41** | 58 | <sub>Santiago, Chile</sub> |
+| 637 | [Osvaldo Yañez Osses](https://github.com/HumanOsv) <sub>&#64;HumanOsv</sub> | **41** | 40 | <sub>Chile</sub> |
+| 638 | [wolfiestyle](https://github.com/wolfiestyle) <sub>&#64;wolfiestyle</sub> | **41** | 40 | <sub>Chile</sub> |
+| 639 | [Rod](https://github.com/rvillablanca) <sub>&#64;rvillablanca</sub> | **41** | 39 | <sub>Santiago, Chile</sub> |
+| 640 | [Germán Larraín](https://github.com/glarrain) <sub>&#64;glarrain</sub> | **41** | 38 | <sub>Santiago, Chile</sub> |
+| 641 | [Alejandro Arancibia](https://github.com/ale0aranda) <sub>&#64;ale0aranda</sub> | **41** | 36 | <sub>Santiago, Chile</sub> |
+| 642 | [Ivan Abarca](https://github.com/quanticc) <sub>&#64;quanticc</sub> | **41** | 30 | <sub>Santiago, Chile</sub> |
+| 643 | [Konredus](https://github.com/Konredus) <sub>&#64;Konredus</sub> | **41** | 29 | <sub>Chile</sub> |
+| 644 | [Cristian Sepúlveda](https://github.com/airsoull) <sub>&#64;airsoull</sub> | **41** | 27 | <sub>Santiago, Chile</sub> |
+| 645 | [Irwing](https://github.com/geekhadev) <sub>&#64;geekhadev</sub> | **41** | 25 | <sub>Chile, San Pedro de la Paz</sub> |
+| 646 | [Luciano Revillod](https://github.com/MrRevillod) <sub>&#64;MrRevillod</sub> | **41** | 25 | <sub>Temuco, Chile</sub> |
+| 647 | [Tecnocriollo](https://github.com/tecnocriollo) <sub>&#64;tecnocriollo</sub> | **41** | 24 | <sub>Chile</sub> |
+| 648 | [Bastian Pavez Barrales](https://github.com/BNPB91) <sub>&#64;BNPB91</sub> | **41** | 22 | <sub>Chile - Melipilla</sub> |
+| 649 | [hegelpurplerain](https://github.com/hegelpurplerain) <sub>&#64;hegelpurplerain</sub> | **41** | 21 | <sub>Santiago de Chile</sub> |
+| 650 | [0wulf](https://github.com/0wulf) <sub>&#64;0wulf</sub> | **41** | 17 | <sub>Chile</sub> |
+| 651 | [Josefa Paz España H.](https://github.com/JosefaPaz) <sub>&#64;JosefaPaz</sub> | **41** | 14 | <sub>Chile</sub> |
+| 652 | [Belén Reyes Valenzuela](https://github.com/Bareyesv) <sub>&#64;Bareyesv</sub> | **41** | 11 | <sub>Santiago, Chile</sub> |
+| 653 | [Misoba](https://github.com/misobadev) <sub>&#64;misobadev</sub> | **41** | 10 | <sub>Puerto Montt, Chile</sub> |
+| 654 | [Alister MacCormack](https://github.com/a-maccormack) <sub>&#64;a-maccormack</sub> | **41** | 7 | <sub>Santiago, Chile</sub> |
+| 655 | [Ignacio Contreras](https://github.com/nachocontreras) <sub>&#64;nachocontreras</sub> | **41** | 7 | <sub>Chile</sub> |
+| 656 | [Sebastián Orellana](https://github.com/limcross) <sub>&#64;limcross</sub> | **41** | 3 | <sub>Santiago, Chile</sub> |
+| 657 | [ntber](https://github.com/ntber) <sub>&#64;ntber</sub> | **41** | 0 | <sub>Santiago, Chile</sub> |
+| 658 | [Felipe](https://github.com/felipejoq) <sub>&#64;felipejoq</sub> | **40** | 168 | <sub>Chile</sub> |
+| 659 | [Javier Palma-Espinosa](https://github.com/jpalma-espinosa) <sub>&#64;jpalma-espinosa</sub> | **40** | 95 | <sub>Viña del Mar, Chile</sub> |
 | 660 | [Carlos Espinoza](https://github.com/armikhael) <sub>&#64;armikhael</sub> | **40** | 80 | <sub>Santiago de Chile</sub> |
 | 661 | [María-Fernanda V. L.](https://github.com/MariferVL) <sub>&#64;MariferVL</sub> | **40** | 70 | <sub>Viña del Mar, Chile</sub> |
 | 662 | [Ignacio Falk](https://github.com/flakolefluk) <sub>&#64;flakolefluk</sub> | **40** | 65 | <sub>Chile</sub> |

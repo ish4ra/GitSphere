@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/benhoyt"><img src="https://avatars.githubusercontent.com/u/999033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benhoyt"><b>Ben Hoyt</b></a><br><sub>&#64;benhoyt</sub></td>
-<td align="right"><b>1,095</b></td>
+<td align="right"><b>1,096</b></td>
 <td align="right">140</td>
 <td><sub>Christchurch, New Zealand</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

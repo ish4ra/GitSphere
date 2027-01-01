@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar</sub></td>
-<td align="right"><b>4,159</b></td>
+<td align="right"><b>4,160</b></td>
 <td align="right">138</td>
 <td><sub>Malta</sub></td>
 </tr>
@@ -825,13 +825,13 @@
 | 191 | [Pawlu Frendo](https://github.com/pfrendo) <sub>&#64;pfrendo</sub> | **17** | 26 | <sub>Malta</sub> |
 | 192 | [Kemal Ünal](https://github.com/kemalunal) <sub>&#64;kemalunal</sub> | **17** | 24 | <sub>Malta</sub> |
 | 193 | [Mohamed Ben Nouba](https://github.com/mohamed-benoba) <sub>&#64;mohamed-benoba</sub> | **17** | 22 | <sub>Malta</sub> |
-| 194 | [Stephan Galea](https://github.com/fairmutex) <sub>&#64;fairmutex</sub> | **17** | 18 | <sub>Malta</sub> |
-| 195 | [Verified Human](https://github.com/brumargues) <sub>&#64;brumargues</sub> | **17** | 5 | <sub>Malta</sub> |
-| 196 | [Luke Vassallo](https://github.com/LukeVassallo) <sub>&#64;LukeVassallo</sub> | **17** | 5 | <sub>Malta</sub> |
-| 197 | [Zim](https://github.com/zimejin) <sub>&#64;zimejin</sub> | **16** | 39 | <sub>Malta</sub> |
-| 198 | [Matthias Fenech](https://github.com/tiasmt) <sub>&#64;tiasmt</sub> | **16** | 38 | <sub>Malta</sub> |
-| 199 | [Hryhorii (Grig) Avcharov](https://github.com/Avcharov) <sub>&#64;Avcharov</sub> | **16** | 30 | <sub>Malta</sub> |
-| 200 | [Kiana Alessandra Villaera](https://github.com/K-Winkles) <sub>&#64;K-Winkles</sub> | **16** | 19 | <sub>Malta</sub> |
+| 194 | [Verified Human](https://github.com/brumargues) <sub>&#64;brumargues</sub> | **17** | 5 | <sub>Malta</sub> |
+| 195 | [Luke Vassallo](https://github.com/LukeVassallo) <sub>&#64;LukeVassallo</sub> | **17** | 5 | <sub>Malta</sub> |
+| 196 | [Zim](https://github.com/zimejin) <sub>&#64;zimejin</sub> | **16** | 39 | <sub>Malta</sub> |
+| 197 | [Matthias Fenech](https://github.com/tiasmt) <sub>&#64;tiasmt</sub> | **16** | 38 | <sub>Malta</sub> |
+| 198 | [Hryhorii (Grig) Avcharov](https://github.com/Avcharov) <sub>&#64;Avcharov</sub> | **16** | 30 | <sub>Malta</sub> |
+| 199 | [Kiana Alessandra Villaera](https://github.com/K-Winkles) <sub>&#64;K-Winkles</sub> | **16** | 19 | <sub>Malta</sub> |
+| 200 | [Stephan Galea](https://github.com/fairmutex) <sub>&#64;fairmutex</sub> | **16** | 18 | <sub>Malta</sub> |
 | 201 | [Joseph Portelli](https://github.com/lostsource) <sub>&#64;lostsource</sub> | **16** | 17 | <sub>Malta</sub> |
 | 202 | [Raúl Almeida](https://github.com/raulalmeidatarazona) <sub>&#64;raulalmeidatarazona</sub> | **16** | 13 | <sub>Malta</sub> |
 | 203 | [Emin Inanc Unlu](https://github.com/einancunlu) <sub>&#64;einancunlu</sub> | **16** | 10 | <sub>Malta</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,507 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,506 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -71,7 +71,7 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,159 followers</sub></td>
+<td><a href="https://github.com/ripienaar"><img src="https://avatars.githubusercontent.com/u/82342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ripienaar"><b>R.I.Pienaar</b></a><br><sub>&#64;ripienaar · 4,160 followers</sub></td>
 <td align="right"><b>3,844</b></td>
 <td align="right">2,579</td>
 <td align="right">643</td>
@@ -1002,12 +1002,12 @@
 | 166 | [max—os](https://github.com/m2ximus) <sub>&#64;m2ximus</sub> | **117** | 85 | 23 | 0 | 1 |
 | 167 | [exori](https://github.com/exori90) <sub>&#64;exori90</sub> | **116** | 114 | 0 | 0 | 0 |
 | 168 | [Angus Girvan](https://github.com/angusgee) <sub>&#64;angusgee</sub> | **116** | 113 | 0 | 0 | 0 |
-| 169 | [Marsim](https://github.com/Marsimio) <sub>&#64;Marsimio</sub> | **116** | 109 | 0 | 0 | 0 |
-| 170 | [Ahmet Bolat](https://github.com/bolatahmett) <sub>&#64;bolatahmett</sub> | **116** | 108 | 0 | 0 | 0 |
-| 171 | [Zachary Cauchi](https://github.com/zachary-cauchi) <sub>&#64;zachary-cauchi</sub> | **116** | 106 | 4 | 0 | 1 |
-| 172 | [JerryWang](https://github.com/jerrywang33) <sub>&#64;jerrywang33</sub> | **116** | 94 | 3 | 0 | 0 |
-| 173 | [William Muñoz](https://github.com/william62185) <sub>&#64;william62185</sub> | **115** | 108 | 0 | 0 | 0 |
-| 174 | [Bishoy Samaan](https://github.com/BISAM20) <sub>&#64;BISAM20</sub> | **113** | 98 | 9 | 0 | 0 |
+| 169 | [Ahmet Bolat](https://github.com/bolatahmett) <sub>&#64;bolatahmett</sub> | **116** | 108 | 0 | 0 | 0 |
+| 170 | [Zachary Cauchi](https://github.com/zachary-cauchi) <sub>&#64;zachary-cauchi</sub> | **116** | 106 | 4 | 0 | 1 |
+| 171 | [JerryWang](https://github.com/jerrywang33) <sub>&#64;jerrywang33</sub> | **116** | 94 | 3 | 0 | 0 |
+| 172 | [William Muñoz](https://github.com/william62185) <sub>&#64;william62185</sub> | **115** | 108 | 0 | 0 | 0 |
+| 173 | [Bishoy Samaan](https://github.com/BISAM20) <sub>&#64;BISAM20</sub> | **113** | 98 | 9 | 0 | 0 |
+| 174 | [Marsim](https://github.com/Marsimio) <sub>&#64;Marsimio</sub> | **111** | 104 | 0 | 0 | 0 |
 | 175 | [Juxhin](https://github.com/JuxhinDB) <sub>&#64;JuxhinDB</sub> | **110** | 60 | 34 | 15 | 1 |
 | 176 | [Giacomo Liberio](https://github.com/Jappomo) <sub>&#64;Jappomo</sub> | **109** | 88 | 16 | 0 | 0 |
 | 177 | [Gerry](https://github.com/Gerry-Malta) <sub>&#64;Gerry-Malta</sub> | **108** | 92 | 9 | 0 | 0 |
@@ -1635,8 +1635,8 @@
 | 775 | [Juan Xuereb](https://github.com/jpxue) <sub>&#64;jpxue</sub> | **1** | 0 | 0 | 0 | 0 |
 | 776 | [Jake Sant](https://github.com/jakesant) <sub>&#64;jakesant</sub> | **1** | 0 | 0 | 0 | 0 |
 | 777 | [James Farrugia](https://github.com/jamesfarrugia) <sub>&#64;jamesfarrugia</sub> | **1** | 0 | 0 | 0 | 1 |
-| 778 | [Stephan Galea](https://github.com/fairmutex) <sub>&#64;fairmutex</sub> | **1** | 0 | 0 | 0 | 0 |
-| 779 | [Luke Vassallo](https://github.com/LukeVassallo) <sub>&#64;LukeVassallo</sub> | **1** | 0 | 0 | 0 | 1 |
+| 778 | [Luke Vassallo](https://github.com/LukeVassallo) <sub>&#64;LukeVassallo</sub> | **1** | 0 | 0 | 0 | 1 |
+| 779 | [Stephan Galea](https://github.com/fairmutex) <sub>&#64;fairmutex</sub> | **1** | 0 | 0 | 0 | 0 |
 | 780 | [Bavly Morcos](https://github.com/bavly) <sub>&#64;bavly</sub> | **1** | 0 | 0 | 0 | 0 |
 | 781 | [Tolu Akinnubi](https://github.com/yish-mael) <sub>&#64;yish-mael</sub> | **1** | 0 | 0 | 0 | 0 |
 | 782 | [Michael George Attard](https://github.com/michaelgeorgeattard) <sub>&#64;michaelgeorgeattard</sub> | **1** | 0 | 0 | 0 | 1 |
@@ -1767,7 +1767,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,487 of 1,507 discovered developers (20 awaiting measurement).
+- **Measured:** 1,487 of 1,506 discovered developers (19 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

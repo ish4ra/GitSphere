@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/hilarl"><img src="https://avatars.githubusercontent.com/u/683555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilarl"><b>Hilal Agil</b></a><br><sub>&#64;hilarl · 25 followers</sub></td>
-<td align="right"><b>1,674</b></td>
-<td align="right">1,522</td>
-<td align="right">137</td>
+<td align="right"><b>1,837</b></td>
+<td align="right">1,670</td>
+<td align="right">152</td>
 <td align="right">0</td>
 <td align="right">14</td>
 </tr>
@@ -1224,8 +1224,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **238** | #6 |
 | 🥈 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **207** | #14 |
-| 🥉 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **140** | #21 |
-| 4 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **137** | #3 |
+| 🥉 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **152** | #3 |
+| 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **140** | #21 |
 | 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **133** | #7 |
 | 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **123** | #17 |
 | 7 | [Asadh Shujau](https://github.com/asadhshujau) <sub>&#64;asadhshujau</sub> | **73** | #29 |

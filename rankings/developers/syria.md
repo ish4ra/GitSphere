@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/brandnewdawn"><img src="https://avatars.githubusercontent.com/u/161104105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandnewdawn"><b>brandnewdawn</b></a><br><sub>&#64;brandnewdawn</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">0</td>
 <td><sub>hama</sub></td>
 </tr>

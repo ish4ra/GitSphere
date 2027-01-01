@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/YunusaBah"><img src="https://avatars.githubusercontent.com/u/268981761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YunusaBah"><b>Yunusa Bah</b></a><br><sub>&#64;YunusaBah · 0 followers</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">408</td>
-<td align="right">89</td>
+<td align="right"><b>515</b></td>
+<td align="right">412</td>
+<td align="right">91</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1030,7 +1030,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **89** | #6 |
+| 🥇 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **91** | #6 |
 | 🥈 | [Joofy JOOF](https://github.com/sansa) <sub>&#64;sansa</sub> | **80** | #17 |
 | 🥉 | [Alsainey Barry](https://github.com/Juniorbarry26) <sub>&#64;Juniorbarry26</sub> | **52** | #16 |
 | 4 | [Sully](https://github.com/colleysulayman914-sketch) <sub>&#64;colleysulayman914-sketch</sub> | **47** | #18 |

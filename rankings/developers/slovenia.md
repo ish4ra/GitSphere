@@ -753,7 +753,7 @@
 | 119 | [Matija Mazi](https://github.com/mmazi) <sub>&#64;mmazi</sub> | **60** | 47 | <sub>Ljubljana, Slovenia</sub> |
 | 120 | [Ziga Zajc](https://github.com/zigazajc007) <sub>&#64;zigazajc007</sub> | **60** | 43 | <sub>Slovenia</sub> |
 | 121 | [Alja Isakovic](https://github.com/ialja) <sub>&#64;ialja</sub> | **60** | 23 | <sub>Ljubljana, Slovenia</sub> |
-| 122 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **58** | 199 | <sub>Slovenia</sub> |
+| 122 | [Andrew Poženel](https://github.com/anderlli0053) <sub>&#64;anderlli0053</sub> | **59** | 199 | <sub>Slovenia</sub> |
 | 123 | [Miha Markič](https://github.com/MihaMarkic) <sub>&#64;MihaMarkic</sub> | **58** | 69 | <sub>Nova Gorica, Slovenia</sub> |
 | 124 | [Srđan Prodanović](https://github.com/some1else) <sub>&#64;some1else</sub> | **58** | 43 | <sub>Slovenia</sub> |
 | 125 | [Rok Češnovar](https://github.com/rok-cesnovar) <sub>&#64;rok-cesnovar</sub> | **58** | 18 | <sub>Cerknica, Slovenia</sub> |

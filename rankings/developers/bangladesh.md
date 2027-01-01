@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/NazmusSayad"><img src="https://avatars.githubusercontent.com/u/87106526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazmusSayad"><b>Nazmus Sayad</b></a><br><sub>&#64;NazmusSayad</sub></td>
-<td align="right"><b>9,066</b></td>
+<td align="right"><b>9,064</b></td>
 <td align="right">54</td>
 <td><sub>Khulna, Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/md-abu-kayser"><img src="https://avatars.githubusercontent.com/u/67516307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/md-abu-kayser"><b>Md Abu Kayser</b></a><br><sub>&#64;md-abu-kayser</sub></td>
-<td align="right"><b>8,619</b></td>
+<td align="right"><b>8,637</b></td>
 <td align="right">35</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/MdShawonForazi"><img src="https://avatars.githubusercontent.com/u/185961339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdShawonForazi"><b>𝙈𝙙. 𝙎𝙝𝙖𝙬𝙤𝙣 𝙁𝙤𝙧𝙖𝙯𝙞</b></a><br><sub>&#64;MdShawonForazi</sub></td>
-<td align="right"><b>7,321</b></td>
+<td align="right"><b>7,319</b></td>
 <td align="right">9</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sabbir-noyon"><img src="https://avatars.githubusercontent.com/u/100969574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sabbir-noyon"><b>Md. Sabbir Hossain</b></a><br><sub>&#64;sabbir-noyon</sub></td>
-<td align="right"><b>6,780</b></td>
+<td align="right"><b>6,800</b></td>
 <td align="right">47</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/JubayerRiyad"><img src="https://avatars.githubusercontent.com/u/81983264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JubayerRiyad"><b>Jubayer Riyad</b></a><br><sub>&#64;JubayerRiyad</sub></td>
-<td align="right"><b>5,603</b></td>
+<td align="right"><b>5,604</b></td>
 <td align="right">11</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
@@ -102,21 +102,21 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/nafiul-afk"><img src="https://avatars.githubusercontent.com/u/210251627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafiul-afk"><b>Nafiul Islam</b></a><br><sub>&#64;nafiul-afk</sub></td>
-<td align="right"><b>3,377</b></td>
+<td align="right"><b>3,375</b></td>
 <td align="right">38</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/mhhridoy7907"><img src="https://avatars.githubusercontent.com/u/230638080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhhridoy7907"><b>MH2 HRIDOY</b></a><br><sub>&#64;mhhridoy7907</sub></td>
-<td align="right"><b>3,324</b></td>
+<td align="right"><b>3,323</b></td>
 <td align="right">54</td>
 <td><sub>Bangladesh, Sylhet City</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rahmantamim11"><img src="https://avatars.githubusercontent.com/u/130222369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahmantamim11"><b>Rahman Tamim</b></a><br><sub>&#64;rahmantamim11</sub></td>
-<td align="right"><b>2,896</b></td>
+<td align="right"><b>2,895</b></td>
 <td align="right">35</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
@@ -1544,22 +1544,22 @@
 | 886 | [Hossain Mohd. Faysal](https://github.com/hmfaysal) <sub>&#64;hmfaysal</sub> | **102** | 37 | <sub>Dhaka, Bangladesh</sub> |
 | 887 | [Ruhul Amin](https://github.com/developerruhul) <sub>&#64;developerruhul</sub> | **102** | 18 | <sub>Dhaka, Bangladesh</sub> |
 | 888 | [Shahadat Hussain Ripon](https://github.com/deveripon) <sub>&#64;deveripon</sub> | **101** | 206 | <sub>Dhaka,Bangladesh</sub> |
-| 889 | [Shahed Mehbub](https://github.com/shahedex) <sub>&#64;shahedex</sub> | **101** | 119 | <sub>Chittagong, Bangladesh</sub> |
-| 890 | [Kazi Irfan](https://github.com/irfan-official) <sub>&#64;irfan-official</sub> | **101** | 111 | <sub>Bangladesh</sub> |
-| 891 | [K M H Mubin](https://github.com/kmhmubin) <sub>&#64;kmhmubin</sub> | **101** | 83 | <sub>Bangladesh</sub> |
-| 892 | [Shakil Shahadat](https://github.com/Shakil-Shahadat) <sub>&#64;Shakil-Shahadat</sub> | **101** | 74 | <sub>Dhaka, Bangladesh</sub> |
-| 893 | [Mahir Mahbub](https://github.com/MahirMahbub) <sub>&#64;MahirMahbub</sub> | **101** | 59 | <sub>Dhaka,Bangladesh</sub> |
-| 894 | [Sanjidul Hoque](https://github.com/sanjid133) <sub>&#64;sanjid133</sub> | **101** | 56 | <sub>Bangladesh</sub> |
-| 895 | [Md. Rishat Talukder](https://github.com/RishatTalukder) <sub>&#64;RishatTalukder</sub> | **101** | 46 | <sub>Dhaka</sub> |
+| 889 | [Adib Sakhawat](https://github.com/sakhadib) <sub>&#64;sakhadib</sub> | **101** | 132 | <sub>Bangladesh</sub> |
+| 890 | [Shahed Mehbub](https://github.com/shahedex) <sub>&#64;shahedex</sub> | **101** | 119 | <sub>Chittagong, Bangladesh</sub> |
+| 891 | [Kazi Irfan](https://github.com/irfan-official) <sub>&#64;irfan-official</sub> | **101** | 111 | <sub>Bangladesh</sub> |
+| 892 | [K M H Mubin](https://github.com/kmhmubin) <sub>&#64;kmhmubin</sub> | **101** | 83 | <sub>Bangladesh</sub> |
+| 893 | [Shakil Shahadat](https://github.com/Shakil-Shahadat) <sub>&#64;Shakil-Shahadat</sub> | **101** | 74 | <sub>Dhaka, Bangladesh</sub> |
+| 894 | [Mahir Mahbub](https://github.com/MahirMahbub) <sub>&#64;MahirMahbub</sub> | **101** | 59 | <sub>Dhaka,Bangladesh</sub> |
+| 895 | [Sanjidul Hoque](https://github.com/sanjid133) <sub>&#64;sanjid133</sub> | **101** | 56 | <sub>Bangladesh</sub> |
 | 896 | [Nazmul Hossain](https://github.com/bilashcse) <sub>&#64;bilashcse</sub> | **101** | 45 | <sub>Dhaka, Bangladesh</sub> |
-| 897 | [Md Al Mamun](https://github.com/fusismamun) <sub>&#64;fusismamun</sub> | **101** | 44 | <sub>Dhaka,Bangladesh</sub> |
-| 898 | [Md. Shirajul Islam Mamun](https://github.com/shirajulmamun) <sub>&#64;shirajulmamun</sub> | **101** | 44 | <sub>Dhaka, Bangladesh</sub> |
-| 899 | [Zannatul Naim](https://github.com/zannatul-naim-024) <sub>&#64;zannatul-naim-024</sub> | **101** | 38 | <sub>Dhaka, Bangladesh</sub> |
-| 900 | [Md. Abedur Rahman](https://github.com/D4rk-B0y) <sub>&#64;D4rk-B0y</sub> | **101** | 32 | <sub>Kishoreganj, Dhaka, Bangladesh</sub> |
-| 901 | [Tarikul Nayem](https://github.com/tarikulnayem94) <sub>&#64;tarikulnayem94</sub> | **101** | 25 | <sub>Dhaka, Bangladesh</sub> |
-| 902 | [Khadiza Akter](https://github.com/khadizasarkar25-kss) <sub>&#64;khadizasarkar25-kss</sub> | **101** | 15 | <sub>Bangladesh</sub> |
-| 903 | [Sagar](https://github.com/sagar290) <sub>&#64;sagar290</sub> | **100** | 190 | <sub>Dhaka,Bangladesh</sub> |
-| 904 | [Adib Sakhawat](https://github.com/sakhadib) <sub>&#64;sakhadib</sub> | **100** | 131 | <sub>Bangladesh</sub> |
+| 897 | [Md. Rishat Talukder](https://github.com/RishatTalukder) <sub>&#64;RishatTalukder</sub> | **101** | 45 | <sub>Dhaka</sub> |
+| 898 | [Md Al Mamun](https://github.com/fusismamun) <sub>&#64;fusismamun</sub> | **101** | 44 | <sub>Dhaka,Bangladesh</sub> |
+| 899 | [Md. Shirajul Islam Mamun](https://github.com/shirajulmamun) <sub>&#64;shirajulmamun</sub> | **101** | 44 | <sub>Dhaka, Bangladesh</sub> |
+| 900 | [Zannatul Naim](https://github.com/zannatul-naim-024) <sub>&#64;zannatul-naim-024</sub> | **101** | 38 | <sub>Dhaka, Bangladesh</sub> |
+| 901 | [Md. Abedur Rahman](https://github.com/D4rk-B0y) <sub>&#64;D4rk-B0y</sub> | **101** | 32 | <sub>Kishoreganj, Dhaka, Bangladesh</sub> |
+| 902 | [Tarikul Nayem](https://github.com/tarikulnayem94) <sub>&#64;tarikulnayem94</sub> | **101** | 25 | <sub>Dhaka, Bangladesh</sub> |
+| 903 | [Khadiza Akter](https://github.com/khadizasarkar25-kss) <sub>&#64;khadizasarkar25-kss</sub> | **101** | 15 | <sub>Bangladesh</sub> |
+| 904 | [Sagar](https://github.com/sagar290) <sub>&#64;sagar290</sub> | **100** | 190 | <sub>Dhaka,Bangladesh</sub> |
 | 905 | [Alif Bin Hossain](https://github.com/alifbinhossain) <sub>&#64;alifbinhossain</sub> | **100** | 124 | <sub>Dhaka, Bangladesh.</sub> |
 | 906 | [AZRAF AL MONZIM](https://github.com/monzim) <sub>&#64;monzim</sub> | **100** | 95 | <sub>Bangladesh</sub> |
 | 907 | [ADNAN MIM](https://github.com/adnan-mim) <sub>&#64;adnan-mim</sub> | **100** | 75 | <sub>bangladesh</sub> |

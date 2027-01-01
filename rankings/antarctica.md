@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/toolboxes"><b>ublue-os/toolboxes</b></a><br><sub>Centralized repository of containers designed for Toolbox/Distrobox</sub></td>
 <td align="right"><b>183</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td>—</td>
 </tr>
 <tr>

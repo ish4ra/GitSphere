@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Zainab Sadat](https://github.com/Zainab1sadat) <sub>&#64;Zainab1sadat</sub> | **45** | 23 | <sub>Herat, Afghanistan</sub> |
+| 101 | [Zainab Sadat](https://github.com/Zainab1sadat) <sub>&#64;Zainab1sadat</sub> | **45** | 22 | <sub>Herat, Afghanistan</sub> |
 | 102 | [A L I](https://github.com/alihussainzada) <sub>&#64;alihussainzada</sub> | **45** | 17 | <sub>Afghanistan</sub> |
 | 103 | [Ehsan Azizi](https://github.com/esnz) <sub>&#64;esnz</sub> | **45** | 11 | <sub>Herat, Afghanistan</sub> |
 | 104 | [Mohammad Ehsan Ehrari](https://github.com/EhsanEhrari) <sub>&#64;EhsanEhrari</sub> | **44** | 84 | <sub>Herat Afghanistan</sub> |
@@ -929,7 +929,7 @@
 | 287 | [Nazila Faizzadah](https://github.com/nazilaF2002) <sub>&#64;nazilaF2002</sub> | **16** | 28 | <sub>Herat Afghanistan</sub> |
 | 288 | [Abdul Baes Walizadah](https://github.com/Walizada300) <sub>&#64;Walizada300</sub> | **16** | 27 | <sub>Kabul, Afghanistan</sub> |
 | 289 | [Ali Zuhoot Bayat](https://github.com/zuhoor12) <sub>&#64;zuhoor12</sub> | **16** | 25 | <sub>Afghanistan</sub> |
-| 290 | [Soghra Azizi](https://github.com/soghar-azizi) <sub>&#64;soghar-azizi</sub> | **16** | 23 | <sub>Afghanistan</sub> |
+| 290 | [Soghra Azizi](https://github.com/soghar-azizi) <sub>&#64;soghar-azizi</sub> | **16** | 24 | <sub>Afghanistan</sub> |
 | 291 | [Faezah Ahmadi](https://github.com/faezahahmadi) <sub>&#64;faezahahmadi</sub> | **16** | 21 | <sub>Afghanistan</sub> |
 | 292 | [Hussain](https://github.com/AukTo1380) <sub>&#64;AukTo1380</sub> | **16** | 19 | <sub>Kabule afghanistan</sub> |
 | 293 | [bahir arazhar](https://github.com/bahirbarak) <sub>&#64;bahirbarak</sub> | **16** | 17 | <sub>afghanistan</sub> |

@@ -1426,9 +1426,9 @@
 | 768 | [Soy Chanratana](https://github.com/Zorina69) <sub>&#64;Zorina69</sub> | **7** | 63 | <sub>Phnom Penh, CAMBODIA</sub> |
 | 769 | [Kry Senghort](https://github.com/KrySenghort) <sub>&#64;KrySenghort</sub> | **7** | 61 | <sub>Cambodia</sub> |
 | 770 | [Randolph Ipnu Hill](https://github.com/rdhillbb) <sub>&#64;rdhillbb</sub> | **7** | 57 | <sub>Phnom Penh</sub> |
-| 771 | [Chorn Chhunly](https://github.com/chhunly03) <sub>&#64;chhunly03</sub> | **7** | 51 | <sub>Phnom Penh</sub> |
-| 772 | [LONH RAKSMEY](https://github.com/stupiqqsmey) <sub>&#64;stupiqqsmey</sub> | **7** | 51 | <sub>Cambodia</sub> |
-| 773 | [Try Limhai](https://github.com/Limhai12-OB) <sub>&#64;Limhai12-OB</sub> | **7** | 50 | <sub>Phnom Penh</sub> |
+| 771 | [Try Limhai](https://github.com/Limhai12-OB) <sub>&#64;Limhai12-OB</sub> | **7** | 52 | <sub>Phnom Penh</sub> |
+| 772 | [Chorn Chhunly](https://github.com/chhunly03) <sub>&#64;chhunly03</sub> | **7** | 51 | <sub>Phnom Penh</sub> |
+| 773 | [LONH RAKSMEY](https://github.com/stupiqqsmey) <sub>&#64;stupiqqsmey</sub> | **7** | 51 | <sub>Cambodia</sub> |
 | 774 | [AN Souphorn](https://github.com/souphorn) <sub>&#64;souphorn</sub> | **7** | 49 | <sub>Phnom Penh, Cambodia</sub> |
 | 775 | [HeakMeng](https://github.com/HeakMeng) <sub>&#64;HeakMeng</sub> | **7** | 46 | <sub>Phnom Penh, Cambodia</sub> |
 | 776 | [Longcharmroeun](https://github.com/longcharmroeun) <sub>&#64;longcharmroeun</sub> | **7** | 44 | <sub>Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,407 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,406 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 104 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

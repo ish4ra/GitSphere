@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,041</b></td>
+<td align="right"><b>3,042</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -935,7 +935,7 @@
 | 293 | [ARMXY](https://github.com/Armxy) <sub>&#64;Armxy</sub> | **102** | 33 | <sub>Bangkok Thailand</sub> |
 | 294 | [M](https://github.com/mancreative) <sub>&#64;mancreative</sub> | **102** | 25 | <sub>Bangkok, Thailand</sub> |
 | 295 | [Kittichai Sangthong](https://github.com/mohamedaljazeera) <sub>&#64;mohamedaljazeera</sub> | **102** | 15 | <sub>Bangkok, Thailand</sub> |
-| 296 | [wk-j](https://github.com/wk-j) <sub>&#64;wk-j</sub> | **101** | 995 | <sub>Bangkok, Thailand</sub> |
+| 296 | [wk-j](https://github.com/wk-j) <sub>&#64;wk-j</sub> | **101** | 996 | <sub>Bangkok, Thailand</sub> |
 | 297 | [June](https://github.com/thuraaungjune) <sub>&#64;thuraaungjune</sub> | **101** | 208 | <sub>Bangkok</sub> |
 | 298 | [Jan Poonthong](https://github.com/JanPoonthong) <sub>&#64;JanPoonthong</sub> | **101** | 140 | <sub>Bangkok, Thailand</sub> |
 | 299 | [Sirisak Lueangsaksri](https://github.com/spywhere) <sub>&#64;spywhere</sub> | **101** | 107 | <sub>Bangkok, Thailand</sub> |

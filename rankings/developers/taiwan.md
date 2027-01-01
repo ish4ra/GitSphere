@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topjohnwu"><b>John Wu</b></a><br><sub>&#64;topjohnwu</sub></td>
-<td align="right"><b>12,509</b></td>
+<td align="right"><b>12,508</b></td>
 <td align="right">52</td>
 <td><sub>US / Taiwan</sub></td>
 </tr>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/audreyt"><img src="https://avatars.githubusercontent.com/u/20723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audreyt"><b>唐鳳</b></a><br><sub>&#64;audreyt</sub></td>
 <td align="right"><b>9,024</b></td>
-<td align="right">444</td>
+<td align="right">445</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088</sub></td>
 <td align="right"><b>4,643</b></td>
-<td align="right">877</td>
+<td align="right">878</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ikatyang"><img src="https://avatars.githubusercontent.com/u/8341033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikatyang"><b>Ika</b></a><br><sub>&#64;ikatyang</sub></td>
-<td align="right"><b>3,595</b></td>
+<td align="right"><b>3,596</b></td>
 <td align="right">70</td>
 <td><sub>Hsinchu, Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/FongMi"><img src="https://avatars.githubusercontent.com/u/3471963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FongMi"><b>FongMi</b></a><br><sub>&#64;FongMi</sub></td>
-<td align="right"><b>2,788</b></td>
+<td align="right"><b>2,790</b></td>
 <td align="right">26</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -1331,14 +1331,14 @@
 | 681 | [Mosil](https://github.com/mosil) <sub>&#64;mosil</sub> | **101** | 39 | <sub>Taipei, Taiwan</sub> |
 | 682 | [Ernest Chiang](https://github.com/dwchiang) <sub>&#64;dwchiang</sub> | **101** | 20 | <sub>Taipei, Taiwan</sub> |
 | 683 | [chiu](https://github.com/mingchiuli) <sub>&#64;mingchiuli</sub> | **101** | 11 | <sub>Republic of China</sub> |
-| 684 | [whitglint](https://github.com/whitglint) <sub>&#64;whitglint</sub> | **101** | 9 | <sub>Taiwan</sub> |
-| 685 | [kang chih lun](https://github.com/kangchihlun) <sub>&#64;kangchihlun</sub> | **100** | 112 | <sub>Taiwan</sub> |
-| 686 | [FuYaoDe](https://github.com/FuYaoDe) <sub>&#64;FuYaoDe</sub> | **100** | 91 | <sub>Taiwan</sub> |
+| 684 | [kang chih lun](https://github.com/kangchihlun) <sub>&#64;kangchihlun</sub> | **100** | 112 | <sub>Taiwan</sub> |
+| 685 | [FuYaoDe](https://github.com/FuYaoDe) <sub>&#64;FuYaoDe</sub> | **100** | 91 | <sub>Taiwan</sub> |
+| 686 | [Lin Yu-Chieh (Victor)](https://github.com/lin-ycv) <sub>&#64;lin-ycv</sub> | **100** | 50 | <sub>Taipei, Taiwan</sub> |
 | 687 | [Chih-Mao Chen](https://github.com/PkmX) <sub>&#64;PkmX</sub> | **100** | 36 | <sub>Taipei, Taiwan</sub> |
-| 688 | [Dino Wang](https://github.com/dinowang) <sub>&#64;dinowang</sub> | **99** | 95 | <sub>Taipei, Taiwan</sub> |
-| 689 | [GPT01](https://github.com/ChatGPT3a01) <sub>&#64;ChatGPT3a01</sub> | **99** | 91 | <sub>Taiwan</sub> |
-| 690 | [Kewang](https://github.com/kewang) <sub>&#64;kewang</sub> | **99** | 80 | <sub>Taiwan</sub> |
-| 691 | [Lin Yu-Chieh (Victor)](https://github.com/lin-ycv) <sub>&#64;lin-ycv</sub> | **99** | 49 | <sub>Taipei, Taiwan</sub> |
+| 688 | [whitglint](https://github.com/whitglint) <sub>&#64;whitglint</sub> | **100** | 9 | <sub>Taiwan</sub> |
+| 689 | [Dino Wang](https://github.com/dinowang) <sub>&#64;dinowang</sub> | **99** | 95 | <sub>Taipei, Taiwan</sub> |
+| 690 | [GPT01](https://github.com/ChatGPT3a01) <sub>&#64;ChatGPT3a01</sub> | **99** | 91 | <sub>Taiwan</sub> |
+| 691 | [Kewang](https://github.com/kewang) <sub>&#64;kewang</sub> | **99** | 80 | <sub>Taiwan</sub> |
 | 692 | [Liang-Ting Chen](https://github.com/L-TChen) <sub>&#64;L-TChen</sub> | **99** | 48 | <sub>Taiwan</sub> |
 | 693 | [Marsan](https://github.com/Marsan-Ma-zz) <sub>&#64;Marsan-Ma-zz</sub> | **99** | 23 | <sub>Taipei, Taiwan</sub> |
 | 694 | [CHAO ZI YUE](https://github.com/zi-yue-1129) <sub>&#64;zi-yue-1129</sub> | **99** | 0 | <sub>Taipei</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,467 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

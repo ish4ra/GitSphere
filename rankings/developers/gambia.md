@@ -760,8 +760,8 @@
 | 126 | [Mustapha Jaiteh](https://github.com/mustapha-jaiteh) <sub>&#64;mustapha-jaiteh</sub> | **1** | 14 | <sub>Banjul, The Gambia</sub> |
 | 127 | [Muhammed O Njie](https://github.com/ONjie) <sub>&#64;ONjie</sub> | **1** | 13 | <sub>Banjul, The Gambia</sub> |
 | 128 | [Dominion](https://github.com/westbrookDomz) <sub>&#64;westbrookDomz</sub> | **1** | 12 | <sub>Gambia</sub> |
-| 129 | [Ousman Kassama](https://github.com/oskassama) <sub>&#64;oskassama</sub> | **1** | 10 | <sub>Gambia</sub> |
-| 130 | [Ousman Jallow](https://github.com/Ous39) <sub>&#64;Ous39</sub> | **1** | 10 | <sub>Banjul, The Gambia</sub> |
+| 129 | [Ousman Jallow](https://github.com/Ous39) <sub>&#64;Ous39</sub> | **1** | 11 | <sub>Banjul, The Gambia</sub> |
+| 130 | [Ousman Kassama](https://github.com/oskassama) <sub>&#64;oskassama</sub> | **1** | 10 | <sub>Gambia</sub> |
 | 131 | [Malick Senghore](https://github.com/PamaSeng00) <sub>&#64;PamaSeng00</sub> | **1** | 10 | <sub>kololi, The Gambia</sub> |
 | 132 | [Paul Sanyang](https://github.com/sanyang12) <sub>&#64;sanyang12</sub> | **1** | 10 | <sub>Brikama Sanneh kunda, Brikama,…</sub> |
 | 133 | [Abdoulie Feller Nyang](https://github.com/feller23) <sub>&#64;feller23</sub> | **1** | 9 | <sub>Serrekunda ,The Gambia</sub> |
@@ -831,10 +831,10 @@
 | 197 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
 | 198 | [sulayman kinteh](https://github.com/Kinterious69) <sub>&#64;Kinterious69</sub> | **0** | 11 | <sub>The Gambia</sub> |
 | 199 | [Abubacarr Keita](https://github.com/kTron-beep) <sub>&#64;kTron-beep</sub> | **0** | 11 | <sub>Gambia</sub> |
-| 200 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **0** | 10 | <sub>Gambia</sub> |
-| 201 | [Sarah Shuman](https://github.com/SarahShumann) <sub>&#64;SarahShumann</sub> | **0** | 10 | <sub>The Gambia</sub> |
-| 202 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **0** | 10 | <sub>Gambia</sub> |
-| 203 | [Alagie Bah](https://github.com/alas2026) <sub>&#64;alas2026</sub> | **0** | 9 | <sub>Brufut</sub> |
+| 200 | [Yunusa Bah](https://github.com/YunusaBah) <sub>&#64;YunusaBah</sub> | **0** | 11 | <sub>Gambia</sub> |
+| 201 | [Alagie Bah](https://github.com/alas2026) <sub>&#64;alas2026</sub> | **0** | 10 | <sub>Brufut</sub> |
+| 202 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **0** | 10 | <sub>Gambia</sub> |
+| 203 | [Sarah Shuman](https://github.com/SarahShumann) <sub>&#64;SarahShumann</sub> | **0** | 10 | <sub>The Gambia</sub> |
 | 204 | [Lamin kinteh](https://github.com/Laminkinteh746) <sub>&#64;Laminkinteh746</sub> | **0** | 9 | <sub>Gambia, west coast region</sub> |
 | 205 | [mamfatou](https://github.com/mamfatou-drammeh) <sub>&#64;mamfatou-drammeh</sub> | **0** | 9 | <sub>The Gambia</sub> |
 | 206 | [Aisha Njie](https://github.com/njieisatoume-cell) <sub>&#64;njieisatoume-cell</sub> | **0** | 9 | <sub>Gambia</sub> |

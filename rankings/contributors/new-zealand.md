@@ -504,9 +504,9 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/pakeke-constructor"><img src="https://avatars.githubusercontent.com/u/62230683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pakeke-constructor"><b>Oli Garrett</b></a><br><sub>&#64;pakeke-constructor · 38 followers</sub></td>
-<td align="right"><b>3,006</b></td>
-<td align="right">2,934</td>
-<td align="right">58</td>
+<td align="right"><b>3,000</b></td>
+<td align="right">2,929</td>
+<td align="right">57</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -959,8 +959,8 @@
 | 123 | [Wesley Coetzee](https://github.com/wezzcoetzee) <sub>&#64;wezzcoetzee</sub> | **1,382** | 912 | 325 | 4 | 110 |
 | 124 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **1,366** | 1,335 | 6 | 0 | 16 |
 | 125 | [Nilegdev](https://github.com/Nilegdev) <sub>&#64;Nilegdev</sub> | **1,354** | 1,119 | 169 | 0 | 6 |
-| 126 | [Nick Johnson](https://github.com/Arachnid) <sub>&#64;Arachnid</sub> | **1,344** | 738 | 473 | 125 | 1 |
-| 127 | [Sean McGrath](https://github.com/wipash) <sub>&#64;wipash</sub> | **1,338** | 1,136 | 113 | 2 | 74 |
+| 126 | [Sean McGrath](https://github.com/wipash) <sub>&#64;wipash</sub> | **1,352** | 1,124 | 138 | 2 | 74 |
+| 127 | [Nick Johnson](https://github.com/Arachnid) <sub>&#64;Arachnid</sub> | **1,344** | 738 | 473 | 125 | 1 |
 | 128 | [Josh (Castawhat)](https://github.com/heycastawhat) <sub>&#64;heycastawhat</sub> | **1,326** | 1,131 | 110 | 43 | 0 |
 | 129 | [Scott Murray](https://github.com/scott-the-programmer) <sub>&#64;scott-the-programmer</sub> | **1,323** | 1,156 | 118 | 6 | 26 |
 | 130 | [Ben Burns](https://github.com/benjamincburns) <sub>&#64;benjamincburns</sub> | **1,316** | 1,217 | 74 | 6 | 12 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,396 of 2,499 discovered developers (1,103 awaiting measurement).
+- **Measured:** 1,396 of 2,498 discovered developers (1,102 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 123 in round 1.

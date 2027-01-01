@@ -1011,8 +1011,8 @@
 | 175 | [Nicolás Montiel](https://github.com/nicolasmontielf) <sub>&#64;nicolasmontielf</sub> | **188** | 171 | 2 | 0 | 14 |
 | 176 | [William Zarza](https://github.com/williamzarza2003) <sub>&#64;williamzarza2003</sub> | **188** | 154 | 24 | 0 | 0 |
 | 177 | [Rodrigo](https://github.com/romagal13) <sub>&#64;romagal13</sub> | **187** | 183 | 0 | 0 | 0 |
-| 178 | [Dante Rivarola Dinatale](https://github.com/Dantelo04) <sub>&#64;Dantelo04</sub> | **186** | 177 | 2 | 0 | 0 |
-| 179 | [Fabrizio Villar](https://github.com/favillar16) <sub>&#64;favillar16</sub> | **185** | 181 | 1 | 0 | 0 |
+| 178 | [Fabrizio Villar](https://github.com/favillar16) <sub>&#64;favillar16</sub> | **185** | 181 | 1 | 0 | 0 |
+| 179 | [Dante Rivarola Dinatale](https://github.com/Dantelo04) <sub>&#64;Dantelo04</sub> | **185** | 176 | 2 | 0 | 0 |
 | 180 | [貝莉雅 Cecilia](https://github.com/ch1llc0d3) <sub>&#64;ch1llc0d3</sub> | **185** | 124 | 32 | 9 | 0 |
 | 181 | [Hermann D. Schimpf](https://github.com/hschimpf) <sub>&#64;hschimpf</sub> | **183** | 148 | 13 | 3 | 13 |
 | 182 | [Angel Oliver](https://github.com/netoya) <sub>&#64;netoya</sub> | **183** | 147 | 3 | 0 | 25 |
@@ -1300,22 +1300,22 @@
 | 456 | [Jorge Zárate](https://github.com/Zarateee15) <sub>&#64;Zarateee15</sub> | **52** | 49 | 1 | 1 | 0 |
 | 457 | [Fernando Vera](https://github.com/fershio20) <sub>&#64;fershio20</sub> | **52** | 48 | 1 | 0 | 0 |
 | 458 | [Vladimir Espinola Lezcano](https://github.com/vespinola) <sub>&#64;vespinola</sub> | **52** | 47 | 4 | 0 | 0 |
-| 459 | [Alfredo Kaleniuszka](https://github.com/akaleniuszka) <sub>&#64;akaleniuszka</sub> | **52** | 44 | 0 | 0 | 0 |
-| 460 | [Enrique Benitez](https://github.com/apatuka) <sub>&#64;apatuka</sub> | **52** | 42 | 1 | 0 | 1 |
-| 461 | [Ivan Martinez](https://github.com/pr4zka) <sub>&#64;pr4zka</sub> | **52** | 41 | 5 | 0 | 0 |
-| 462 | [Matias Sebastian Ramirez Brizuela](https://github.com/ramirezsebas) <sub>&#64;ramirezsebas</sub> | **52** | 39 | 6 | 1 | 0 |
-| 463 | [Natalia Delgado](https://github.com/natdelgado1) <sub>&#64;natdelgado1</sub> | **51** | 39 | 5 | 0 | 0 |
-| 464 | [Jesús Ayala](https://github.com/jayala) <sub>&#64;jayala</sub> | **51** | 32 | 14 | 0 | 1 |
-| 465 | [NicoQuintanaPy](https://github.com/nicoquintanapy) <sub>&#64;nicoquintanapy</sub> | **51** | 7 | 1 | 0 | 0 |
-| 466 | [Almada2021](https://github.com/Almada2021) <sub>&#64;Almada2021</sub> | **50** | 46 | 0 | 0 | 0 |
-| 467 | [Ale Feltes Quenhan](https://github.com/alefq) <sub>&#64;alefq</sub> | **50** | 44 | 3 | 0 | 0 |
-| 468 | [Mathias Enzler](https://github.com/Mathias-Ezler) <sub>&#64;Mathias-Ezler</sub> | **50** | 36 | 0 | 0 | 0 |
-| 469 | [Edgar Spelt](https://github.com/edspelt) <sub>&#64;edspelt</sub> | **49** | 47 | 1 | 0 | 0 |
-| 470 | [Adrian Grahl](https://github.com/adriangrahldev) <sub>&#64;adriangrahldev</sub> | **49** | 45 | 0 | 0 | 1 |
-| 471 | [Jose Ferreira](https://github.com/IvanSmir) <sub>&#64;IvanSmir</sub> | **49** | 45 | 1 | 0 | 0 |
-| 472 | [Federico Verón](https://github.com/Fedeva1996) <sub>&#64;Fedeva1996</sub> | **49** | 45 | 1 | 0 | 1 |
-| 473 | [Gerardo Cáceres](https://github.com/geercaceres) <sub>&#64;geercaceres</sub> | **49** | 43 | 0 | 1 | 2 |
-| 474 | [Juan Ardissone](https://github.com/micayael) <sub>&#64;micayael</sub> | **49** | 42 | 2 | 0 | 0 |
+| 459 | [Juan Ardissone](https://github.com/micayael) <sub>&#64;micayael</sub> | **52** | 45 | 2 | 0 | 0 |
+| 460 | [Alfredo Kaleniuszka](https://github.com/akaleniuszka) <sub>&#64;akaleniuszka</sub> | **52** | 44 | 0 | 0 | 0 |
+| 461 | [Enrique Benitez](https://github.com/apatuka) <sub>&#64;apatuka</sub> | **52** | 42 | 1 | 0 | 1 |
+| 462 | [Ivan Martinez](https://github.com/pr4zka) <sub>&#64;pr4zka</sub> | **52** | 41 | 5 | 0 | 0 |
+| 463 | [Matias Sebastian Ramirez Brizuela](https://github.com/ramirezsebas) <sub>&#64;ramirezsebas</sub> | **52** | 39 | 6 | 1 | 0 |
+| 464 | [Natalia Delgado](https://github.com/natdelgado1) <sub>&#64;natdelgado1</sub> | **51** | 39 | 5 | 0 | 0 |
+| 465 | [Jesús Ayala](https://github.com/jayala) <sub>&#64;jayala</sub> | **51** | 32 | 14 | 0 | 1 |
+| 466 | [NicoQuintanaPy](https://github.com/nicoquintanapy) <sub>&#64;nicoquintanapy</sub> | **51** | 7 | 1 | 0 | 0 |
+| 467 | [Almada2021](https://github.com/Almada2021) <sub>&#64;Almada2021</sub> | **50** | 46 | 0 | 0 | 0 |
+| 468 | [Ale Feltes Quenhan](https://github.com/alefq) <sub>&#64;alefq</sub> | **50** | 44 | 3 | 0 | 0 |
+| 469 | [Mathias Enzler](https://github.com/Mathias-Ezler) <sub>&#64;Mathias-Ezler</sub> | **50** | 36 | 0 | 0 | 0 |
+| 470 | [Edgar Spelt](https://github.com/edspelt) <sub>&#64;edspelt</sub> | **49** | 47 | 1 | 0 | 0 |
+| 471 | [Adrian Grahl](https://github.com/adriangrahldev) <sub>&#64;adriangrahldev</sub> | **49** | 45 | 0 | 0 | 1 |
+| 472 | [Jose Ferreira](https://github.com/IvanSmir) <sub>&#64;IvanSmir</sub> | **49** | 45 | 1 | 0 | 0 |
+| 473 | [Federico Verón](https://github.com/Fedeva1996) <sub>&#64;Fedeva1996</sub> | **49** | 45 | 1 | 0 | 1 |
+| 474 | [Gerardo Cáceres](https://github.com/geercaceres) <sub>&#64;geercaceres</sub> | **49** | 43 | 0 | 1 | 2 |
 | 475 | [Martin Medina](https://github.com/MacroHEX) <sub>&#64;MacroHEX</sub> | **49** | 41 | 1 | 0 | 0 |
 | 476 | [metakeule](https://github.com/metakeule) <sub>&#64;metakeule</sub> | **48** | 48 | 0 | 0 | 0 |
 | 477 | [Mario Gueyraud](https://github.com/mgueyraud) <sub>&#64;mgueyraud</sub> | **48** | 45 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,505 of 1,645 discovered developers (140 awaiting measurement).
+- **Measured:** 1,506 of 1,645 discovered developers (139 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 27 Dec 2026.

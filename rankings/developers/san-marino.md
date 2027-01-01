@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>

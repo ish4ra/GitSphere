@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mohamedelmougy"><img src="https://avatars.githubusercontent.com/u/160643822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedelmougy"><b>Mohamed Elmougy</b></a><br><sub>&#64;mohamedelmougy</sub></td>
-<td align="right"><b>6,034</b></td>
+<td align="right"><b>6,035</b></td>
 <td align="right">20</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Maher-Elmair"><img src="https://avatars.githubusercontent.com/u/139779947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maher-Elmair"><b>Maher</b></a><br><sub>&#64;Maher-Elmair</sub></td>
-<td align="right"><b>5,727</b></td>
+<td align="right"><b>5,726</b></td>
 <td align="right">72</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/OsamaElzero"><img src="https://avatars.githubusercontent.com/u/3822745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsamaElzero"><b>Osama</b></a><br><sub>&#64;OsamaElzero</sub></td>
-<td align="right"><b>3,505</b></td>
+<td align="right"><b>3,507</b></td>
 <td align="right">0</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -1646,16 +1646,16 @@
 | 988 | [marwan hussein](https://github.com/Marwan-Hussein) <sub>&#64;Marwan-Hussein</sub> | **79** | 14 | <sub>Giza-Egypt</sub> |
 | 989 | [Malak Al-Aabiad](https://github.com/Malak-Alaabiad) <sub>&#64;Malak-Alaabiad</sub> | **78** | 86 | <sub>Cairo, Egypt</sub> |
 | 990 | [Hamdy Saad](https://github.com/Hamdysaad20) <sub>&#64;Hamdysaad20</sub> | **78** | 71 | <sub>Egypt</sub> |
-| 991 | [Mohamed Badr](https://github.com/mob2dr) <sub>&#64;mob2dr</sub> | **78** | 60 | <sub>Egypt , Damietta</sub> |
-| 992 | [Just Mahmoud](https://github.com/justmahmoud31) <sub>&#64;justmahmoud31</sub> | **78** | 52 | <sub>Cairo,Egypt</sub> |
-| 993 | [mohamed shahat](https://github.com/shiky8) <sub>&#64;shiky8</sub> | **78** | 50 | <sub>Egypt</sub> |
-| 994 | [Jack Lham](https://github.com/jacklham) <sub>&#64;jacklham</sub> | **78** | 48 | <sub>Cairo, Egypt</sub> |
-| 995 | [Abdelrahman Farid](https://github.com/bytesiz3d) <sub>&#64;bytesiz3d</sub> | **78** | 47 | <sub>Maadi, Cairo, Egypt</sub> |
-| 996 | [Ahmed Barakat](https://github.com/ahmedbarakat2007) <sub>&#64;ahmedbarakat2007</sub> | **78** | 41 | <sub>Egypt</sub> |
-| 997 | [Ahmed Adel](https://github.com/Deffo0) <sub>&#64;Deffo0</sub> | **78** | 40 | <sub>Alexandria, Egypt</sub> |
-| 998 | [MohamedSameh](https://github.com/MohamedSamehMohamed) <sub>&#64;MohamedSamehMohamed</sub> | **78** | 37 | <sub>Egypt - Menofia</sub> |
-| 999 | [Waleed El-Badry](https://github.com/wbadry) <sub>&#64;wbadry</sub> | **78** | 28 | <sub>Egypt</sub> |
-| 1000 | [Youssef Ayman](https://github.com/ELJoOker2004) <sub>&#64;ELJoOker2004</sub> | **78** | 22 | <sub>Egypt</sub> |
+| 991 | [Yahia](https://github.com/YahiaAngelo) <sub>&#64;YahiaAngelo</sub> | **78** | 61 | <sub>Egypt</sub> |
+| 992 | [Mohamed Badr](https://github.com/mob2dr) <sub>&#64;mob2dr</sub> | **78** | 60 | <sub>Egypt , Damietta</sub> |
+| 993 | [Just Mahmoud](https://github.com/justmahmoud31) <sub>&#64;justmahmoud31</sub> | **78** | 52 | <sub>Cairo,Egypt</sub> |
+| 994 | [mohamed shahat](https://github.com/shiky8) <sub>&#64;shiky8</sub> | **78** | 50 | <sub>Egypt</sub> |
+| 995 | [Jack Lham](https://github.com/jacklham) <sub>&#64;jacklham</sub> | **78** | 48 | <sub>Cairo, Egypt</sub> |
+| 996 | [Abdelrahman Farid](https://github.com/bytesiz3d) <sub>&#64;bytesiz3d</sub> | **78** | 47 | <sub>Maadi, Cairo, Egypt</sub> |
+| 997 | [Ahmed Barakat](https://github.com/ahmedbarakat2007) <sub>&#64;ahmedbarakat2007</sub> | **78** | 41 | <sub>Egypt</sub> |
+| 998 | [Ahmed Adel](https://github.com/Deffo0) <sub>&#64;Deffo0</sub> | **78** | 40 | <sub>Alexandria, Egypt</sub> |
+| 999 | [MohamedSameh](https://github.com/MohamedSamehMohamed) <sub>&#64;MohamedSamehMohamed</sub> | **78** | 37 | <sub>Egypt - Menofia</sub> |
+| 1000 | [Waleed El-Badry](https://github.com/wbadry) <sub>&#64;wbadry</sub> | **78** | 28 | <sub>Egypt</sub> |
 
 </details>
 
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

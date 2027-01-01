@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/LuisReinoso"><img src="https://avatars.githubusercontent.com/u/7484215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisReinoso"><b>Luis Reinoso</b></a><br><sub>&#64;LuisReinoso</sub></td>
 <td align="right"><b>100</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><sub>Quito, Ecuador</sub></td>
 </tr>
 <tr>
@@ -1293,7 +1293,7 @@
 | 643 | [Xavi](https://github.com/Sh4d0wC0ll3ct0r) <sub>&#64;Sh4d0wC0ll3ct0r</sub> | **12** | 111 | <sub>Guayaquil,Ecuador</sub> |
 | 644 | [Cristian Ronda](https://github.com/CrisRonda) <sub>&#64;CrisRonda</sub> | **12** | 90 | <sub>Quito - Ecuador</sub> |
 | 645 | [Daniel Unapanta](https://github.com/dunapanta) <sub>&#64;dunapanta</sub> | **12** | 78 | <sub>Quito, Ecuador</sub> |
-| 646 | [Alejandro Anchundia](https://github.com/anchundiatech) <sub>&#64;anchundiatech</sub> | **12** | 66 | <sub>Ecuador</sub> |
+| 646 | [Alejandro Anchundia](https://github.com/anchundiatech) <sub>&#64;anchundiatech</sub> | **12** | 68 | <sub>Ecuador</sub> |
 | 647 | [gilberto9312](https://github.com/gilberto9312) <sub>&#64;gilberto9312</sub> | **12** | 65 | <sub>Ecuador-Quito</sub> |
 | 648 | [Christopher Villamarín](https://github.com/xeland314) <sub>&#64;xeland314</sub> | **12** | 63 | <sub>Quito, Ecuador</sub> |
 | 649 | [Corina Acosta](https://github.com/Corinaast) <sub>&#64;Corinaast</sub> | **12** | 57 | <sub>Quito, Ecuador</sub> |

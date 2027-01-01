@@ -1273,8 +1273,8 @@
 | 429 | [Jeong-Yun Ryan Yang](https://github.com/wickedev) <sub>&#64;wickedev</sub> | **512** | 435 | 23 | 0 | 32 |
 | 430 | [kokodak](https://github.com/kokodak) <sub>&#64;kokodak</sub> | **505** | 455 | 17 | 3 | 21 |
 | 431 | [Ahn JungMin](https://github.com/minsOne) <sub>&#64;minsOne</sub> | **504** | 413 | 58 | 0 | 20 |
-| 432 | [Hwan Soo Kang](https://github.com/ai7dnn) <sub>&#64;ai7dnn</sub> | **501** | 492 | 0 | 0 | 0 |
-| 433 | [MinSup Kim](https://github.com/br4c3) <sub>&#64;br4c3</sub> | **500** | 456 | 0 | 0 | 0 |
+| 432 | [MinSup Kim](https://github.com/br4c3) <sub>&#64;br4c3</sub> | **500** | 456 | 0 | 0 | 0 |
+| 433 | [Hwan Soo Kang](https://github.com/ai7dnn) <sub>&#64;ai7dnn</sub> | **498** | 490 | 0 | 0 | 0 |
 | 434 | [Jang Haemin](https://github.com/jhaemin) <sub>&#64;jhaemin</sub> | **496** | 494 | 0 | 0 | 0 |
 | 435 | [Kim Jong Won](https://github.com/Dobuzi) <sub>&#64;Dobuzi</sub> | **496** | 453 | 23 | 1 | 0 |
 | 436 | [Covenant](https://github.com/KoEonYack) <sub>&#64;KoEonYack</sub> | **489** | 420 | 3 | 65 | 0 |
@@ -1339,9 +1339,9 @@
 | 495 | [hyesung oh](https://github.com/hyesungoh) <sub>&#64;hyesungoh</sub> | **388** | 156 | 74 | 117 | 34 |
 | 496 | [yanay](https://github.com/godpeny) <sub>&#64;godpeny</sub> | **387** | 385 | 0 | 0 | 0 |
 | 497 | [kyounghwan Noh](https://github.com/Kyounghwan01) <sub>&#64;Kyounghwan01</sub> | **386** | 379 | 1 | 0 | 0 |
-| 498 | [pluulove](https://github.com/Pluu) <sub>&#64;Pluu</sub> | **385** | 383 | 0 | 0 | 0 |
-| 499 | [Yakhyokhuja Valikhujaev](https://github.com/yakhyo) <sub>&#64;yakhyo</sub> | **384** | 230 | 112 | 1 | 14 |
-| 500 | [요술토끼](https://github.com/wzrabbit) <sub>&#64;wzrabbit</sub> | **383** | 183 | 103 | 30 | 64 |
+| 498 | [Yakhyokhuja Valikhujaev](https://github.com/yakhyo) <sub>&#64;yakhyo</sub> | **384** | 230 | 112 | 1 | 14 |
+| 499 | [요술토끼](https://github.com/wzrabbit) <sub>&#64;wzrabbit</sub> | **383** | 183 | 103 | 30 | 64 |
+| 500 | [SeongTae Jeong](https://github.com/stjeong) <sub>&#64;stjeong</sub> | **382** | 363 | 1 | 1 | 0 |
 
 </details>
 
@@ -1350,9 +1350,9 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 501 | [SeongTae Jeong](https://github.com/stjeong) <sub>&#64;stjeong</sub> | **382** | 363 | 1 | 1 | 0 |
-| 502 | [Donghee Na](https://github.com/corona10) <sub>&#64;corona10</sub> | **381** | 99 | 89 | 167 | 16 |
-| 503 | [happyprg](https://github.com/happyprg) <sub>&#64;happyprg</sub> | **379** | 372 | 0 | 0 | 0 |
+| 501 | [Donghee Na](https://github.com/corona10) <sub>&#64;corona10</sub> | **381** | 99 | 89 | 167 | 16 |
+| 502 | [happyprg](https://github.com/happyprg) <sub>&#64;happyprg</sub> | **379** | 372 | 0 | 0 | 0 |
+| 503 | [pluulove](https://github.com/Pluu) <sub>&#64;Pluu</sub> | **376** | 374 | 0 | 0 | 0 |
 | 504 | [MooYeol Prescott Lee](https://github.com/mooyoul) <sub>&#64;mooyoul</sub> | **374** | 366 | 2 | 0 | 4 |
 | 505 | [fabyday](https://github.com/fabyday) <sub>&#64;fabyday</sub> | **373** | 359 | 0 | 2 | 0 |
 | 506 | [Soongyu Kwon](https://github.com/s8ngyu) <sub>&#64;s8ngyu</sub> | **373** | 238 | 101 | 31 | 0 |
@@ -1363,15 +1363,15 @@
 | 511 | [김승우](https://github.com/stevenkim18) <sub>&#64;stevenkim18</sub> | **366** | 296 | 15 | 28 | 8 |
 | 512 | [Pakxe](https://github.com/pakxe) <sub>&#64;pakxe</sub> | **365** | 257 | 48 | 0 | 56 |
 | 513 | [DJDrama](https://github.com/DJDrama) <sub>&#64;DJDrama</sub> | **365** | 253 | 110 | 0 | 0 |
-| 514 | [웹스토리보이](https://github.com/webstoryboy) <sub>&#64;webstoryboy</sub> | **360** | 359 | 0 | 0 | 0 |
-| 515 | [Changhyun Kwon](https://github.com/chkwon) <sub>&#64;chkwon</sub> | **359** | 271 | 67 | 2 | 6 |
-| 516 | [Jinseob Kim](https://github.com/jinseob2kim) <sub>&#64;jinseob2kim</sub> | **357** | 347 | 2 | 2 | 0 |
-| 517 | [Daco](https://github.com/Daco2020) <sub>&#64;Daco2020</sub> | **357** | 325 | 20 | 7 | 0 |
-| 518 | [Daekeun Kim](https://github.com/daekeun-ml) <sub>&#64;daekeun-ml</sub> | **354** | 343 | 1 | 0 | 0 |
-| 519 | [literate](https://github.com/literate-t) <sub>&#64;literate-t</sub> | **354** | 337 | 0 | 0 | 0 |
-| 520 | [Simon Park (박성범)](https://github.com/parksb) <sub>&#64;parksb</sub> | **354** | 333 | 9 | 1 | 3 |
-| 521 | [Riey](https://github.com/Riey) <sub>&#64;Riey</sub> | **351** | 276 | 46 | 18 | 10 |
-| 522 | [Joongi Kim](https://github.com/achimnol) <sub>&#64;achimnol</sub> | **351** | 186 | 114 | 8 | 38 |
+| 514 | [Changhyun Kwon](https://github.com/chkwon) <sub>&#64;chkwon</sub> | **359** | 271 | 67 | 2 | 6 |
+| 515 | [Jinseob Kim](https://github.com/jinseob2kim) <sub>&#64;jinseob2kim</sub> | **357** | 347 | 2 | 2 | 0 |
+| 516 | [Daco](https://github.com/Daco2020) <sub>&#64;Daco2020</sub> | **357** | 325 | 20 | 7 | 0 |
+| 517 | [Daekeun Kim](https://github.com/daekeun-ml) <sub>&#64;daekeun-ml</sub> | **354** | 343 | 1 | 0 | 0 |
+| 518 | [literate](https://github.com/literate-t) <sub>&#64;literate-t</sub> | **354** | 337 | 0 | 0 | 0 |
+| 519 | [Simon Park (박성범)](https://github.com/parksb) <sub>&#64;parksb</sub> | **354** | 333 | 9 | 1 | 3 |
+| 520 | [Riey](https://github.com/Riey) <sub>&#64;Riey</sub> | **351** | 276 | 46 | 18 | 10 |
+| 521 | [Joongi Kim](https://github.com/achimnol) <sub>&#64;achimnol</sub> | **351** | 186 | 114 | 8 | 38 |
+| 522 | [웹스토리보이](https://github.com/webstoryboy) <sub>&#64;webstoryboy</sub> | **349** | 348 | 0 | 0 | 0 |
 | 523 | [Najoan](https://github.com/najoan125) <sub>&#64;najoan125</sub> | **349** | 342 | 3 | 0 | 1 |
 | 524 | [이강욱 (Kangwook Lee)](https://github.com/pbzweihander) <sub>&#64;pbzweihander</sub> | **347** | 321 | 5 | 0 | 7 |
 | 525 | [jplee](https://github.com/mazelines) <sub>&#64;mazelines</sub> | **345** | 216 | 40 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,357 of 2,499 discovered developers (1,142 awaiting measurement).
+- **Measured:** 1,357 of 2,498 discovered developers (1,141 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

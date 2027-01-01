@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/visualGravitySense"><img src="https://avatars.githubusercontent.com/u/26278690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visualGravitySense"><b>Dmitri Gornakov</b></a><br><sub>&#64;visualGravitySense</sub></td>
-<td align="right"><b>3,902</b></td>
+<td align="right"><b>3,904</b></td>
 <td align="right">365</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
@@ -793,14 +793,14 @@
 | 159 | [Nicolai Antiferov](https://github.com/Nklya) <sub>&#64;Nklya</sub> | **69** | 33 | <sub>Tallinn, Estonia</sub> |
 | 160 | [Pavel Grigorenko](https://github.com/MastaP) <sub>&#64;MastaP</sub> | **69** | 29 | <sub>Tallinn, Estonia</sub> |
 | 161 | [Priit Kallas](https://github.com/kallaspriit) <sub>&#64;kallaspriit</sub> | **68** | 111 | <sub>Tartu, Estonia</sub> |
-| 162 | [Artyom M.](https://github.com/ScarletKuro) <sub>&#64;ScarletKuro</sub> | **68** | 42 | <sub>Estonia, Tallinn</sub> |
-| 163 | [Serj Ardovic](https://github.com/ardovic) <sub>&#64;ardovic</sub> | **67** | 57 | <sub>Tallinn / Estonia</sub> |
-| 164 | [Mikk Mihkel Nurges](https://github.com/rebing) <sub>&#64;rebing</sub> | **67** | 12 | <sub>Estonia</sub> |
-| 165 | [Sander Soots](https://github.com/sala91) <sub>&#64;sala91</sub> | **67** | 7 | <sub>Tallinn, Estonia</sub> |
-| 166 | [Maido Käära](https://github.com/v3rm0n) <sub>&#64;v3rm0n</sub> | **66** | 77 | <sub>Tallinn</sub> |
-| 167 | [Ini Etienam](https://github.com/ietienam) <sub>&#64;ietienam</sub> | **66** | 74 | <sub>Tallinn, Estonia</sub> |
-| 168 | [Anton Siniorg](https://github.com/speedupmate) <sub>&#64;speedupmate</sub> | **66** | 70 | <sub>Estonia</sub> |
-| 169 | [Nyabsi](https://github.com/Nyabsi) <sub>&#64;Nyabsi</sub> | **66** | 58 | <sub>Sauna</sub> |
+| 162 | [Nyabsi](https://github.com/Nyabsi) <sub>&#64;Nyabsi</sub> | **68** | 58 | <sub>Sauna</sub> |
+| 163 | [Artyom M.](https://github.com/ScarletKuro) <sub>&#64;ScarletKuro</sub> | **68** | 42 | <sub>Estonia, Tallinn</sub> |
+| 164 | [Serj Ardovic](https://github.com/ardovic) <sub>&#64;ardovic</sub> | **67** | 57 | <sub>Tallinn / Estonia</sub> |
+| 165 | [Mikk Mihkel Nurges](https://github.com/rebing) <sub>&#64;rebing</sub> | **67** | 12 | <sub>Estonia</sub> |
+| 166 | [Sander Soots](https://github.com/sala91) <sub>&#64;sala91</sub> | **67** | 7 | <sub>Tallinn, Estonia</sub> |
+| 167 | [Maido Käära](https://github.com/v3rm0n) <sub>&#64;v3rm0n</sub> | **66** | 77 | <sub>Tallinn</sub> |
+| 168 | [Ini Etienam](https://github.com/ietienam) <sub>&#64;ietienam</sub> | **66** | 74 | <sub>Tallinn, Estonia</sub> |
+| 169 | [Anton Siniorg](https://github.com/speedupmate) <sub>&#64;speedupmate</sub> | **66** | 70 | <sub>Estonia</sub> |
 | 170 | [Gbemi Kadri](https://github.com/KadriGbemi) <sub>&#64;KadriGbemi</sub> | **66** | 22 | <sub>Tallinn, Estonia</sub> |
 | 171 | [Berat Gökberk İşler](https://github.com/beratgisler) <sub>&#64;beratgisler</sub> | **66** | 7 | <sub>Tallinn</sub> |
 | 172 | [Ilja Livenson](https://github.com/livenson) <sub>&#64;livenson</sub> | **65** | 98 | <sub>Estonia</sub> |
@@ -1260,7 +1260,7 @@
 | 610 | [Hamed Torki](https://github.com/hamedtorky) <sub>&#64;hamedtorky</sub> | **21** | 90 | <sub>Estonia</sub> |
 | 611 | [Tõnu Samuel](https://github.com/tonuonu) <sub>&#64;tonuonu</sub> | **21** | 84 | <sub>Tallinn, Estonia</sub> |
 | 612 | [Danila Sukharev](https://github.com/ddanila) <sub>&#64;ddanila</sub> | **21** | 80 | <sub>Tallinn, Estonia</sub> |
-| 613 | [O. Promise Temitope](https://github.com/topsinoty) <sub>&#64;topsinoty</sub> | **21** | 73 | <sub>Tallinn, Estonia</sub> |
+| 613 | [O. Promise Temitope](https://github.com/topsinoty) <sub>&#64;topsinoty</sub> | **21** | 74 | <sub>Tallinn, Estonia</sub> |
 | 614 | [Anton Smirnov](https://github.com/arokettu) <sub>&#64;arokettu</sub> | **21** | 60 | <sub>Tallinn</sub> |
 | 615 | [n0umen0n](https://github.com/n0umen0n) <sub>&#64;n0umen0n</sub> | **21** | 43 | <sub>Estonia</sub> |
 | 616 | [DemonessMari](https://github.com/DemonessMari) <sub>&#64;DemonessMari</sub> | **21** | 33 | <sub>Tartu, Estonia</sub> |

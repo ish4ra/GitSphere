@@ -269,9 +269,9 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 537 followers</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">58</td>
+<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 536 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -288,8 +288,8 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/engrammed"><img src="https://avatars.githubusercontent.com/u/178596485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engrammed"><b>v (17- dni)</b></a><br><sub>&#64;engrammed · 116 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">56</td>
+<td align="right"><b>53</b></td>
+<td align="right">53</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

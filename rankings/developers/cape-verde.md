@@ -759,7 +759,7 @@
 | 125 | [Angelo Semedo](https://github.com/asemedo9715654) <sub>&#64;asemedo9715654</sub> | **4** | 34 | <sub>Praia - Cabo Verde</sub> |
 | 126 | [Dalton](https://github.com/DJNBats) <sub>&#64;DJNBats</sub> | **4** | 20 | <sub>Cabo Verde, São Vicente</sub> |
 | 127 | [António Canto](https://github.com/antoniodocanto5) <sub>&#64;antoniodocanto5</sub> | **4** | 14 | <sub>Praia, Cabo Verde</sub> |
-| 128 | [RodyDaCruz](https://github.com/rodydacruz) <sub>&#64;rodydacruz</sub> | **4** | 13 | <sub>Praia, Cabo Verde</sub> |
+| 128 | [RodyDaCruz](https://github.com/rodydacruz) <sub>&#64;rodydacruz</sub> | **4** | 14 | <sub>Praia, Cabo Verde</sub> |
 | 129 | [Alfredo Jorge Monteiro](https://github.com/7-AM) <sub>&#64;7-AM</sub> | **4** | 12 | <sub>Cape Verde</sub> |
 | 130 | [DarkFZ](https://github.com/DarkFZ) <sub>&#64;DarkFZ</sub> | **4** | 12 | <sub>Cabo Verde</sub> |
 | 131 | [Clovis Tavares](https://github.com/clovistavares) <sub>&#64;clovistavares</sub> | **4** | 7 | <sub>Praia, Cabo Verde</sub> |
@@ -905,8 +905,8 @@
 | 263 | [Hilaria Jesus](https://github.com/hilariaj) <sub>&#64;hilariaj</sub> | **0** | 18 | <sub>Cape Verde</sub> |
 | 264 | [Jota935](https://github.com/Jota935) <sub>&#64;Jota935</sub> | **0** | 16 | <sub>Cabo Verde</sub> |
 | 265 | [Malik Alves](https://github.com/Alves1) <sub>&#64;Alves1</sub> | **0** | 15 | <sub>Praia, Cape Verde</sub> |
-| 266 | [Arilson do Rosário](https://github.com/arilsonjorge1-lang) <sub>&#64;arilsonjorge1-lang</sub> | **0** | 12 | <sub>Mindelo, Cabo Verde</sub> |
-| 267 | [Ruben Brito](https://github.com/R4ben) <sub>&#64;R4ben</sub> | **0** | 12 | <sub>Cabo Verde</sub> |
+| 266 | [Ruben Brito](https://github.com/R4ben) <sub>&#64;R4ben</sub> | **0** | 13 | <sub>Cabo Verde</sub> |
+| 267 | [Arilson do Rosário](https://github.com/arilsonjorge1-lang) <sub>&#64;arilsonjorge1-lang</sub> | **0** | 12 | <sub>Mindelo, Cabo Verde</sub> |
 | 268 | [Gabriel Portugal](https://github.com/GabrielPTuga) <sub>&#64;GabrielPTuga</sub> | **0** | 11 | <sub>Cape Verde</sub> |
 | 269 | [Danildo Silva](https://github.com/Homexoe) <sub>&#64;Homexoe</sub> | **0** | 10 | <sub>Cape Verde</sub> |
 | 270 | [Somos.Cv](https://github.com/SomosCv) <sub>&#64;SomosCv</sub> | **0** | 10 | <sub>Praia, Cabo Verde</sub> |

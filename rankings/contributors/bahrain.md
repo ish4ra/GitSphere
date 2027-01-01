@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/hussain-alsaibai"><img src="https://avatars.githubusercontent.com/u/261726991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hussain-alsaibai"><b>Hussain Alsaibai</b></a><br><sub>&#64;hussain-alsaibai · 1 followers</sub></td>
-<td align="right"><b>1,603</b></td>
-<td align="right">1,363</td>
-<td align="right">122</td>
+<td align="right"><b>1,676</b></td>
+<td align="right">1,421</td>
+<td align="right">137</td>
 <td align="right">1</td>
 <td align="right">16</td>
 </tr>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/AkramAldahyani"><img src="https://avatars.githubusercontent.com/u/170953733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkramAldahyani"><b>Akram Aldahyni</b></a><br><sub>&#64;AkramAldahyani · 1 followers</sub></td>
+<td><a href="https://github.com/AkramAldahyani"><img src="https://avatars.githubusercontent.com/u/170953733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkramAldahyani"><b>Akram Aldahyni</b></a><br><sub>&#64;AkramAldahyani · 2 followers</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">198</td>
 <td align="right">1</td>

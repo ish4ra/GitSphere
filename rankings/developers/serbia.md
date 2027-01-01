@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/djvelimir"><img src="https://avatars.githubusercontent.com/u/20823832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djvelimir"><b>Velimir Đurković</b></a><br><sub>&#64;djvelimir</sub></td>
-<td align="right"><b>11,038</b></td>
+<td align="right"><b>11,031</b></td>
 <td align="right">33</td>
 <td><sub>Novi Sad, Vojvodina, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-jovanovic"><b>Milan Jovanović</b></a><br><sub>&#64;m-jovanovic</sub></td>
-<td align="right"><b>5,182</b></td>
+<td align="right"><b>5,183</b></td>
 <td align="right">46</td>
 <td><sub>Niš, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ancaferro"><img src="https://avatars.githubusercontent.com/u/287352285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ancaferro"><b>Anca Kovach</b></a><br><sub>&#64;ancaferro</sub></td>
-<td align="right"><b>3,170</b></td>
+<td align="right"><b>3,167</b></td>
 <td align="right">7</td>
 <td><sub>Beograd, Srbija</sub></td>
 </tr>
@@ -802,12 +802,12 @@
 | 168 | [Vladimir Stanković](https://github.com/svlada) <sub>&#64;svlada</sub> | **102** | 11 | <sub>Serbia, Belgrade</sub> |
 | 169 | [cryptoniknik](https://github.com/cryptoniknik) <sub>&#64;cryptoniknik</sub> | **102** | 1 | <sub>Belgrad</sub> |
 | 170 | [Dmitry Shibanov](https://github.com/dmitry-shibanov) <sub>&#64;dmitry-shibanov</sub> | **101** | 104 | <sub>Serbia, Belgrade</sub> |
-| 171 | [Ferenc Koler](https://github.com/fkoler) <sub>&#64;fkoler</sub> | **101** | 30 | <sub>Earth/Europe/Serbia/Novi&#95;Sad</sub> |
-| 172 | [vavilichev](https://github.com/vavilichev) <sub>&#64;vavilichev</sub> | **101** | 15 | <sub>Belgrade, Serbia</sub> |
-| 173 | [Marko Anić](https://github.com/anicmarko9) <sub>&#64;anicmarko9</sub> | **101** | 4 | <sub>Belgrade</sub> |
-| 174 | [melonges](https://github.com/melonges) <sub>&#64;melonges</sub> | **100** | 90 | <sub>Serbia</sub> |
-| 175 | [Igor Morozov](https://github.com/Morozzzko) <sub>&#64;Morozzzko</sub> | **100** | 84 | <sub>Beograd, Srbija</sub> |
-| 176 | [Miloš Živković](https://github.com/zivkovicmilos) <sub>&#64;zivkovicmilos</sub> | **100** | 31 | <sub>Belgrade, Serbia</sub> |
+| 171 | [vavilichev](https://github.com/vavilichev) <sub>&#64;vavilichev</sub> | **101** | 15 | <sub>Belgrade, Serbia</sub> |
+| 172 | [Marko Anić](https://github.com/anicmarko9) <sub>&#64;anicmarko9</sub> | **101** | 4 | <sub>Belgrade</sub> |
+| 173 | [melonges](https://github.com/melonges) <sub>&#64;melonges</sub> | **100** | 90 | <sub>Serbia</sub> |
+| 174 | [Igor Morozov](https://github.com/Morozzzko) <sub>&#64;Morozzzko</sub> | **100** | 84 | <sub>Beograd, Srbija</sub> |
+| 175 | [Miloš Živković](https://github.com/zivkovicmilos) <sub>&#64;zivkovicmilos</sub> | **100** | 31 | <sub>Belgrade, Serbia</sub> |
+| 176 | [Ferenc Koler](https://github.com/fkoler) <sub>&#64;fkoler</sub> | **100** | 30 | <sub>Earth/Europe/Serbia/Novi&#95;Sad</sub> |
 | 177 | [Dusan Malusev](https://github.com/CodeLieutenant) <sub>&#64;CodeLieutenant</sub> | **100** | 18 | <sub>Serbia</sub> |
 | 178 | [Boris Momčilović](https://github.com/kornrunner) <sub>&#64;kornrunner</sub> | **99** | 112 | <sub>Belgrade, Serbia</sub> |
 | 179 | [Sasha Bogicevic](https://github.com/v0d1ch) <sub>&#64;v0d1ch</sub> | **98** | 171 | <sub>Belgrade, Serbia</sub> |

@@ -1196,11 +1196,11 @@
 | 352 | [Jafar Albadarneh](https://github.com/jafar-albadarneh) <sub>&#64;jafar-albadarneh</sub> | **73** | 63 | 4 | 2 | 0 |
 | 353 | [Abdallah Mustafa Qasem](https://github.com/AbdallahMustafaQasem) <sub>&#64;AbdallahMustafaQasem</sub> | **73** | 51 | 0 | 0 | 0 |
 | 354 | [Eyad Aqrabawi](https://github.com/eyadaq) <sub>&#64;eyadaq</sub> | **72** | 43 | 12 | 11 | 0 |
-| 355 | [Nedal Erekat](https://github.com/Nedal-Erekat) <sub>&#64;Nedal-Erekat</sub> | **72** | 32 | 31 | 0 | 0 |
-| 356 | [Dana](https://github.com/Dana-MO) <sub>&#64;Dana-MO</sub> | **71** | 63 | 7 | 0 | 0 |
-| 357 | [Hussein AL Mohamad](https://github.com/Hussien-LTS) <sub>&#64;Hussien-LTS</sub> | **71** | 49 | 15 | 0 | 0 |
-| 358 | [Hamza Alattili](https://github.com/Hamza-Alattili) <sub>&#64;Hamza-Alattili</sub> | **71** | 43 | 0 | 0 | 0 |
-| 359 | [Ahmad Swedani](https://github.com/ahmad-swedani) <sub>&#64;ahmad-swedani</sub> | **70** | 67 | 0 | 0 | 0 |
+| 355 | [Dana](https://github.com/Dana-MO) <sub>&#64;Dana-MO</sub> | **71** | 63 | 7 | 0 | 0 |
+| 356 | [Hussein AL Mohamad](https://github.com/Hussien-LTS) <sub>&#64;Hussien-LTS</sub> | **71** | 49 | 15 | 0 | 0 |
+| 357 | [Hamza Alattili](https://github.com/Hamza-Alattili) <sub>&#64;Hamza-Alattili</sub> | **71** | 43 | 0 | 0 | 0 |
+| 358 | [Ahmad Swedani](https://github.com/ahmad-swedani) <sub>&#64;ahmad-swedani</sub> | **70** | 67 | 0 | 0 | 0 |
+| 359 | [Nedal Erekat](https://github.com/Nedal-Erekat) <sub>&#64;Nedal-Erekat</sub> | **70** | 31 | 31 | 0 | 0 |
 | 360 | [Eman](https://github.com/eman185sh) <sub>&#64;eman185sh</sub> | **69** | 48 | 0 | 0 | 0 |
 | 361 | [Farah Elaydi](https://github.com/farahaydi) <sub>&#64;farahaydi</sub> | **69** | 47 | 3 | 0 | 0 |
 | 362 | [Saeed Badran](https://github.com/s-badran) <sub>&#64;s-badran</sub> | **68** | 62 | 1 | 0 | 0 |
@@ -1860,7 +1860,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,300 of 2,366 discovered developers (1,066 awaiting measurement).
+- **Measured:** 1,300 of 2,365 discovered developers (1,065 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 52 of 106 in round 1.

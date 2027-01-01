@@ -306,7 +306,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/caynetic"><img src="https://avatars.githubusercontent.com/u/230409794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caynetic"><b>Caynetic</b></a><br><sub>&#64;caynetic · 2 followers</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">19</td>
 <td align="right">17</td>
 <td align="right">0</td>

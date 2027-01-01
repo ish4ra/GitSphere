@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/ismailsouleymane252-rgb"><img src="https://avatars.githubusercontent.com/u/348025699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailsouleymane252-rgb"><b>Ismail souleymane</b></a><br><sub>&#64;ismailsouleymane252-rgb · 0 followers</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">142</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/Bachirou06"><img src="https://avatars.githubusercontent.com/u/101606423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bachirou06"><b>DJIBO BOUBE Bachirou</b></a><br><sub>&#64;Bachirou06 · 1 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">118</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/tahirou-hama"><img src="https://avatars.githubusercontent.com/u/258407001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tahirou-hama"><b>Junior Full-Stack Developer &#124; React &#124; Node.js &#124; Express &#124; MySQL &#124; JavaScript</b></a><br><sub>&#64;tahirou-hama · 1 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">110</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Phnix01"><img src="https://avatars.githubusercontent.com/u/87599129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Phnix01"><b>Omar Farouk</b></a><br><sub>&#64;Phnix01 · 1 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">127</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/feyroozecode"><img src="https://avatars.githubusercontent.com/u/43380715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feyroozecode"><b>Ibrahim Ahmad (feyroozecode)</b></a><br><sub>&#64;feyroozecode · 113 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">89</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/MahamadouG0"><img src="https://avatars.githubusercontent.com/u/116963400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahamadouG0"><b>Mahamadou GARBA</b></a><br><sub>&#64;MahamadouG0 · 5 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">110</td>
@@ -241,20 +250,11 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/F3T1W"><img src="https://avatars.githubusercontent.com/u/45319119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/F3T1W"><b>Vlad Matiushin</b></a><br><sub>&#64;F3T1W · 8 followers</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">107</td>
 <td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/ismailsouleymane252-rgb"><img src="https://avatars.githubusercontent.com/u/348025699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismailsouleymane252-rgb"><b>Ismail souleymane</b></a><br><sub>&#64;ismailsouleymane252-rgb · 0 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">107</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

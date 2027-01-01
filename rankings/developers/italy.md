@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><a href="https://github.com/mcollina"><img src="https://avatars.githubusercontent.com/u/52195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcollina"><b>Matteo Collina</b></a><br><sub>&#64;mcollina</sub></td>
 <td align="right"><b>11,536</b></td>
-<td align="right">670</td>
+<td align="right">671</td>
 <td><sub>Forlì, Italy</sub></td>
 </tr>
 <tr>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Magicianred"><img src="https://avatars.githubusercontent.com/u/4624113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magicianred"><b>Simone Paolucci</b></a><br><sub>&#64;Magicianred</sub></td>
-<td align="right"><b>5,829</b></td>
+<td align="right"><b>5,828</b></td>
 <td align="right">1,726</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/somekindofwallflower"><img src="https://avatars.githubusercontent.com/u/90985750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somekindofwallflower"><b>Mbarsila Kadiu</b></a><br><sub>&#64;somekindofwallflower</sub></td>
-<td align="right"><b>4,485</b></td>
+<td align="right"><b>4,489</b></td>
 <td align="right">47</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
@@ -74,21 +74,21 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Berserk-hub150"><img src="https://avatars.githubusercontent.com/u/89993099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berserk-hub150"><b>BerserkTime</b></a><br><sub>&#64;Berserk-hub150</sub></td>
-<td align="right"><b>4,039</b></td>
+<td align="right"><b>4,040</b></td>
 <td align="right">134</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/x3ric"><img src="https://avatars.githubusercontent.com/u/93117440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x3ric"><b>x3ric</b></a><br><sub>&#64;x3ric</sub></td>
-<td align="right"><b>3,983</b></td>
+<td align="right"><b>3,982</b></td>
 <td align="right">20</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/formidablae"><img src="https://avatars.githubusercontent.com/u/81068781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/formidablae"><b>Andi Ferhati</b></a><br><sub>&#64;formidablae</sub></td>
-<td align="right"><b>3,322</b></td>
+<td align="right"><b>3,323</b></td>
 <td align="right">175</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/mudler"><img src="https://avatars.githubusercontent.com/u/2420543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mudler"><b>Ettore Di Giacinto</b></a><br><sub>&#64;mudler</sub></td>
 <td align="right"><b>2,703</b></td>
-<td align="right">311</td>
+<td align="right">312</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
@@ -1622,14 +1622,14 @@
 | 964 | [Maurizio Bonani](https://github.com/mauricius) <sub>&#64;mauricius</sub> | **101** | 44 | <sub>Italy</sub> |
 | 965 | [Nicola Bonelli](https://github.com/awgn) <sub>&#64;awgn</sub> | **101** | 40 | <sub>Italy</sub> |
 | 966 | [Alessio Koci](https://github.com/alewin) <sub>&#64;alewin</sub> | **101** | 34 | <sub>Italy</sub> |
-| 967 | [Leonardo Taccari](https://github.com/iamleot) <sub>&#64;iamleot</sub> | **101** | 33 | <sub>Pollenza, Macerata, Italy</sub> |
-| 968 | [Fausto Spoto](https://github.com/spoto) <sub>&#64;spoto</sub> | **101** | 26 | <sub>Verona, Italy</sub> |
-| 969 | [Frideos](https://github.com/frideosapps) <sub>&#64;frideosapps</sub> | **101** | 17 | <sub>Italy</sub> |
-| 970 | [Oliver Lee Chachou](https://github.com/condatek) <sub>&#64;condatek</sub> | **101** | 8 | <sub>Italy</sub> |
-| 971 | [Il Sole 24 ORE](https://github.com/IlSole24ORE) <sub>&#64;IlSole24ORE</sub> | **101** | 7 | <sub>Milano, Italy</sub> |
-| 972 | [Paolo Cole](https://github.com/paolocole) <sub>&#64;paolocole</sub> | **101** | 5 | <sub>Italy</sub> |
-| 973 | [Rosario Borgesi](https://github.com/rosarioborgesi) <sub>&#64;rosarioborgesi</sub> | **100** | 83 | <sub>Italy</sub> |
-| 974 | [Francesco Chicchiriccò](https://github.com/ilgrosso) <sub>&#64;ilgrosso</sub> | **100** | 53 | <sub>Pescara, Italy</sub> |
+| 967 | [Fausto Spoto](https://github.com/spoto) <sub>&#64;spoto</sub> | **101** | 26 | <sub>Verona, Italy</sub> |
+| 968 | [Frideos](https://github.com/frideosapps) <sub>&#64;frideosapps</sub> | **101** | 17 | <sub>Italy</sub> |
+| 969 | [Oliver Lee Chachou](https://github.com/condatek) <sub>&#64;condatek</sub> | **101** | 8 | <sub>Italy</sub> |
+| 970 | [Il Sole 24 ORE](https://github.com/IlSole24ORE) <sub>&#64;IlSole24ORE</sub> | **101** | 7 | <sub>Milano, Italy</sub> |
+| 971 | [Paolo Cole](https://github.com/paolocole) <sub>&#64;paolocole</sub> | **101** | 5 | <sub>Italy</sub> |
+| 972 | [Rosario Borgesi](https://github.com/rosarioborgesi) <sub>&#64;rosarioborgesi</sub> | **100** | 83 | <sub>Italy</sub> |
+| 973 | [Francesco Chicchiriccò](https://github.com/ilgrosso) <sub>&#64;ilgrosso</sub> | **100** | 53 | <sub>Pescara, Italy</sub> |
+| 974 | [Leonardo Taccari](https://github.com/iamleot) <sub>&#64;iamleot</sub> | **100** | 33 | <sub>Pollenza, Macerata, Italy</sub> |
 | 975 | [Yannick Jadoul](https://github.com/YannickJadoul) <sub>&#64;YannickJadoul</sub> | **100** | 30 | <sub>Rome, Italy</sub> |
 | 976 | [Michel Murabito](https://github.com/akelity) <sub>&#64;akelity</sub> | **100** | 25 | <sub>Milan, Italy</sub> |
 | 977 | [Luca Pette](https://github.com/lucapette) <sub>&#64;lucapette</sub> | **100** | 20 | <sub>Napoli, Italy</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

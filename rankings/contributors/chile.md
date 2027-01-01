@@ -934,24 +934,24 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Ernesto García](https://github.com/gnapse) <sub>&#64;gnapse</sub> | **1,158** | 583 | 448 | 101 | 20 |
-| 102 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **1,157** | 812 | 294 | 36 | 4 |
-| 103 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **1,147** | 910 | 150 | 66 | 4 |
-| 104 | [Anghelo Alva Quispe](https://github.com/AngheloAlva) <sub>&#64;AngheloAlva</sub> | **1,142** | 1,090 | 26 | 0 | 0 |
-| 105 | [Keber Flores](https://github.com/keber) <sub>&#64;keber</sub> | **1,142** | 920 | 137 | 9 | 47 |
-| 106 | [Marcelo Andrés ॐ](https://github.com/MARSFOREVER472) <sub>&#64;MARSFOREVER472</sub> | **1,115** | 1,099 | 13 | 0 | 0 |
-| 107 | [Josbert Hernandez](https://github.com/josbert2) <sub>&#64;josbert2</sub> | **1,115** | 1,077 | 0 | 0 | 0 |
-| 108 | [Seba Breguel](https://github.com/sebastianbreguel) <sub>&#64;sebastianbreguel</sub> | **1,109** | 624 | 454 | 2 | 19 |
-| 109 | [Felipe Reyes](https://github.com/freyes) <sub>&#64;freyes</sub> | **1,089** | 826 | 87 | 126 | 12 |
-| 110 | [Juan Vargas](https://github.com/v4rgas) <sub>&#64;v4rgas</sub> | **1,083** | 888 | 138 | 22 | 7 |
-| 111 | [Juan Duran](https://github.com/JuanDuran85) <sub>&#64;JuanDuran85</sub> | **1,075** | 907 | 161 | 1 | 3 |
-| 112 | [Víctor Villalobos](https://github.com/viktorvillalobos) <sub>&#64;viktorvillalobos</sub> | **1,074** | 898 | 155 | 0 | 14 |
-| 113 | [Italo](https://github.com/DarkGhostHunter) <sub>&#64;DarkGhostHunter</sub> | **1,073** | 791 | 166 | 0 | 96 |
-| 114 | [Cucholambreta](https://github.com/Cucholambr3ta) <sub>&#64;Cucholambr3ta</sub> | **1,072** | 795 | 246 | 17 | 0 |
-| 115 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **1,071** | 311 | 136 | 577 | 5 |
-| 116 | [Felipe](https://github.com/fegome90-cmd) <sub>&#64;fegome90-cmd</sub> | **1,056** | 611 | 355 | 17 | 34 |
-| 117 | [Javier Darkona](https://github.com/Darkona) <sub>&#64;Darkona</sub> | **1,054** | 1,016 | 14 | 0 | 5 |
-| 118 | [Leonardo Andrés Jofré Flor](https://github.com/ljofreflor) <sub>&#64;ljofreflor</sub> | **1,048** | 487 | 296 | 0 | 257 |
+| 101 | [Leonardo Andrés Jofré Flor](https://github.com/ljofreflor) <sub>&#64;ljofreflor</sub> | **1,171** | 560 | 330 | 0 | 271 |
+| 102 | [Ernesto García](https://github.com/gnapse) <sub>&#64;gnapse</sub> | **1,158** | 583 | 448 | 101 | 20 |
+| 103 | [Juan Ignacio Donoso](https://github.com/blackjid) <sub>&#64;blackjid</sub> | **1,157** | 812 | 294 | 36 | 4 |
+| 104 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **1,147** | 910 | 150 | 66 | 4 |
+| 105 | [Anghelo Alva Quispe](https://github.com/AngheloAlva) <sub>&#64;AngheloAlva</sub> | **1,142** | 1,090 | 26 | 0 | 0 |
+| 106 | [Keber Flores](https://github.com/keber) <sub>&#64;keber</sub> | **1,142** | 920 | 137 | 9 | 47 |
+| 107 | [Marcelo Andrés ॐ](https://github.com/MARSFOREVER472) <sub>&#64;MARSFOREVER472</sub> | **1,115** | 1,099 | 13 | 0 | 0 |
+| 108 | [Josbert Hernandez](https://github.com/josbert2) <sub>&#64;josbert2</sub> | **1,115** | 1,077 | 0 | 0 | 0 |
+| 109 | [Seba Breguel](https://github.com/sebastianbreguel) <sub>&#64;sebastianbreguel</sub> | **1,109** | 624 | 454 | 2 | 19 |
+| 110 | [Felipe Reyes](https://github.com/freyes) <sub>&#64;freyes</sub> | **1,089** | 826 | 87 | 126 | 12 |
+| 111 | [Juan Vargas](https://github.com/v4rgas) <sub>&#64;v4rgas</sub> | **1,083** | 888 | 138 | 22 | 7 |
+| 112 | [Juan Duran](https://github.com/JuanDuran85) <sub>&#64;JuanDuran85</sub> | **1,075** | 907 | 161 | 1 | 3 |
+| 113 | [Víctor Villalobos](https://github.com/viktorvillalobos) <sub>&#64;viktorvillalobos</sub> | **1,074** | 898 | 155 | 0 | 14 |
+| 114 | [Italo](https://github.com/DarkGhostHunter) <sub>&#64;DarkGhostHunter</sub> | **1,073** | 791 | 166 | 0 | 96 |
+| 115 | [Cucholambreta](https://github.com/Cucholambr3ta) <sub>&#64;Cucholambr3ta</sub> | **1,072** | 795 | 246 | 17 | 0 |
+| 116 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **1,071** | 311 | 136 | 577 | 5 |
+| 117 | [Felipe](https://github.com/fegome90-cmd) <sub>&#64;fegome90-cmd</sub> | **1,056** | 611 | 355 | 17 | 34 |
+| 118 | [Javier Darkona](https://github.com/Darkona) <sub>&#64;Darkona</sub> | **1,054** | 1,016 | 14 | 0 | 5 |
 | 119 | [Rodrigo Valladares](https://github.com/rodrvc) <sub>&#64;rodrvc</sub> | **1,023** | 627 | 275 | 0 | 102 |
 | 120 | [Benjamín Isasmendi C.](https://github.com/Mapacheee) <sub>&#64;Mapacheee</sub> | **1,013** | 907 | 68 | 2 | 10 |
 | 121 | [Pedro](https://github.com/Doc94) <sub>&#64;Doc94</sub> | **1,006** | 473 | 144 | 329 | 52 |
@@ -1886,7 +1886,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **577** | #115 |
+| 🥇 | [Nicolás Georger](https://github.com/ngeorger) <sub>&#64;ngeorger</sub> | **577** | #116 |
 | 🥈 | [Felipe Santibáñez-Leal](https://github.com/fsantibanezleal) <sub>&#64;fsantibanezleal</sub> | **447** | #2 |
 | 🥉 | [aarón montoya-moraga](https://github.com/montoyamoraga) <sub>&#64;montoyamoraga</sub> | **414** | #8 |
 | 4 | [Pedro](https://github.com/Doc94) <sub>&#64;Doc94</sub> | **329** | #121 |

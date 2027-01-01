@@ -1014,30 +1014,30 @@
 | 178 | [Mansour Baioumi](https://github.com/ClxuDDy1) <sub>&#64;ClxuDDy1</sub> | **39** | 34 | 0 | 0 | 0 |
 | 179 | [Mogtaba Fathelrahmanmf](https://github.com/abomeme) <sub>&#64;abomeme</sub> | **39** | 33 | 0 | 0 | 1 |
 | 180 | [Mohammed Hatim](https://github.com/mohammedhatim-dev) <sub>&#64;mohammedhatim-dev</sub> | **39** | 31 | 0 | 0 | 0 |
-| 181 | [Asim Abdelgadir](https://github.com/asimsharf) <sub>&#64;asimsharf</sub> | **39** | 8 | 25 | 0 | 0 |
-| 182 | [Abobaker Altaif](https://github.com/Bakrialtaif) <sub>&#64;Bakrialtaif</sub> | **38** | 38 | 0 | 0 | 0 |
-| 183 | [Abdallah Mahmoud](https://github.com/abdallah-mahmoud) <sub>&#64;abdallah-mahmoud</sub> | **38** | 37 | 0 | 0 | 0 |
-| 184 | [Mohammed Mahjoub](https://github.com/Mohammed-Mah) <sub>&#64;Mohammed-Mah</sub> | **38** | 32 | 0 | 0 | 0 |
-| 185 | [Reem Mustafa El-bashir Dafaalla](https://github.com/bambi2100) <sub>&#64;bambi2100</sub> | **38** | 32 | 0 | 0 | 1 |
-| 186 | [Awad](https://github.com/Awadyisif) <sub>&#64;Awadyisif</sub> | **37** | 23 | 1 | 0 | 3 |
-| 187 | [MoKa204](https://github.com/MoKa204) <sub>&#64;MoKa204</sub> | **37** | 13 | 2 | 0 | 14 |
-| 188 | [Mohammed Hisham](https://github.com/Mho99-Code) <sub>&#64;Mho99-Code</sub> | **36** | 30 | 0 | 0 | 0 |
-| 189 | [Ayman Tarig](https://github.com/0xayman) <sub>&#64;0xayman</sub> | **36** | 27 | 3 | 0 | 0 |
-| 190 | [Mhadi Ahmed](https://github.com/mhadiahmed) <sub>&#64;mhadiahmed</sub> | **35** | 33 | 0 | 0 | 0 |
-| 191 | [Nadir Ahmed](https://github.com/NadirAhmedMohamed) <sub>&#64;NadirAhmedMohamed</sub> | **35** | 33 | 0 | 0 | 0 |
-| 192 | [Mohamed Abdallateef](https://github.com/mo7-mad) <sub>&#64;mo7-mad</sub> | **35** | 32 | 0 | 0 | 1 |
-| 193 | [Mohamed Anter](https://github.com/mhmdanter) <sub>&#64;mhmdanter</sub> | **35** | 27 | 0 | 0 | 0 |
-| 194 | [Almoiz Mohamed](https://github.com/almoizsaad) <sub>&#64;almoizsaad</sub> | **35** | 24 | 0 | 0 | 0 |
-| 195 | [motwakel kola](https://github.com/MotwakilAbdalgadir) <sub>&#64;MotwakilAbdalgadir</sub> | **35** | 24 | 4 | 0 | 0 |
-| 196 | [MohamedAli099](https://github.com/ma0993526275) <sub>&#64;ma0993526275</sub> | **35** | 21 | 0 | 0 | 0 |
-| 197 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **34** | 23 | 0 | 0 | 0 |
-| 198 | [Bashar Muneer](https://github.com/basharmuneer2020-ops) <sub>&#64;basharmuneer2020-ops</sub> | **34** | 3 | 1 | 0 | 0 |
-| 199 | [Hazem Babiker](https://github.com/hazembabiker-2004) <sub>&#64;hazembabiker-2004</sub> | **32** | 27 | 0 | 0 | 1 |
-| 200 | [Remah Ramadan](https://github.com/Remah-data) <sub>&#64;Remah-data</sub> | **31** | 28 | 0 | 0 | 0 |
-| 201 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **31** | 22 | 0 | 8 | 0 |
-| 202 | [Anas Ahmed](https://github.com/AnasSlah) <sub>&#64;AnasSlah</sub> | **31** | 22 | 0 | 0 | 0 |
-| 203 | [Hassan Kotti](https://github.com/hassankotti) <sub>&#64;hassankotti</sub> | **30** | 20 | 7 | 1 | 0 |
-| 204 | [Mahmoud Mohammed](https://github.com/mahamoud199) <sub>&#64;mahamoud199</sub> | **30** | 19 | 1 | 0 | 0 |
+| 181 | [Mahmoud Mohammed](https://github.com/mahamoud199) <sub>&#64;mahamoud199</sub> | **39** | 29 | 1 | 0 | 0 |
+| 182 | [Asim Abdelgadir](https://github.com/asimsharf) <sub>&#64;asimsharf</sub> | **39** | 8 | 25 | 0 | 0 |
+| 183 | [Abobaker Altaif](https://github.com/Bakrialtaif) <sub>&#64;Bakrialtaif</sub> | **38** | 38 | 0 | 0 | 0 |
+| 184 | [Abdallah Mahmoud](https://github.com/abdallah-mahmoud) <sub>&#64;abdallah-mahmoud</sub> | **38** | 37 | 0 | 0 | 0 |
+| 185 | [Mohammed Mahjoub](https://github.com/Mohammed-Mah) <sub>&#64;Mohammed-Mah</sub> | **38** | 32 | 0 | 0 | 0 |
+| 186 | [Reem Mustafa El-bashir Dafaalla](https://github.com/bambi2100) <sub>&#64;bambi2100</sub> | **38** | 32 | 0 | 0 | 1 |
+| 187 | [Awad](https://github.com/Awadyisif) <sub>&#64;Awadyisif</sub> | **37** | 23 | 1 | 0 | 3 |
+| 188 | [MoKa204](https://github.com/MoKa204) <sub>&#64;MoKa204</sub> | **37** | 13 | 2 | 0 | 14 |
+| 189 | [Mohammed Hisham](https://github.com/Mho99-Code) <sub>&#64;Mho99-Code</sub> | **36** | 30 | 0 | 0 | 0 |
+| 190 | [Ayman Tarig](https://github.com/0xayman) <sub>&#64;0xayman</sub> | **36** | 27 | 3 | 0 | 0 |
+| 191 | [Mhadi Ahmed](https://github.com/mhadiahmed) <sub>&#64;mhadiahmed</sub> | **35** | 33 | 0 | 0 | 0 |
+| 192 | [Nadir Ahmed](https://github.com/NadirAhmedMohamed) <sub>&#64;NadirAhmedMohamed</sub> | **35** | 33 | 0 | 0 | 0 |
+| 193 | [Mohamed Abdallateef](https://github.com/mo7-mad) <sub>&#64;mo7-mad</sub> | **35** | 32 | 0 | 0 | 1 |
+| 194 | [Mohamed Anter](https://github.com/mhmdanter) <sub>&#64;mhmdanter</sub> | **35** | 27 | 0 | 0 | 0 |
+| 195 | [Almoiz Mohamed](https://github.com/almoizsaad) <sub>&#64;almoizsaad</sub> | **35** | 24 | 0 | 0 | 0 |
+| 196 | [motwakel kola](https://github.com/MotwakilAbdalgadir) <sub>&#64;MotwakilAbdalgadir</sub> | **35** | 24 | 4 | 0 | 0 |
+| 197 | [MohamedAli099](https://github.com/ma0993526275) <sub>&#64;ma0993526275</sub> | **35** | 21 | 0 | 0 | 0 |
+| 198 | [Hamza Banga](https://github.com/hamzoooz) <sub>&#64;hamzoooz</sub> | **34** | 23 | 0 | 0 | 0 |
+| 199 | [Bashar Muneer](https://github.com/basharmuneer2020-ops) <sub>&#64;basharmuneer2020-ops</sub> | **34** | 3 | 1 | 0 | 0 |
+| 200 | [Hazem Babiker](https://github.com/hazembabiker-2004) <sub>&#64;hazembabiker-2004</sub> | **32** | 27 | 0 | 0 | 1 |
+| 201 | [Remah Ramadan](https://github.com/Remah-data) <sub>&#64;Remah-data</sub> | **31** | 28 | 0 | 0 | 0 |
+| 202 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **31** | 22 | 0 | 8 | 0 |
+| 203 | [Anas Ahmed](https://github.com/AnasSlah) <sub>&#64;AnasSlah</sub> | **31** | 22 | 0 | 0 | 0 |
+| 204 | [Hassan Kotti](https://github.com/hassankotti) <sub>&#64;hassankotti</sub> | **30** | 20 | 7 | 1 | 0 |
 | 205 | [YOUSIF ANI](https://github.com/yousifyou) <sub>&#64;yousifyou</sub> | **30** | 13 | 5 | 3 | 1 |
 | 206 | [Ani1966](https://github.com/yousifani16-source) <sub>&#64;yousifani16-source</sub> | **30** | 6 | 5 | 2 | 0 |
 | 207 | [محمود عبدالسميع التوم](https://github.com/obaaa8) <sub>&#64;obaaa8</sub> | **29** | 28 | 0 | 0 | 0 |
@@ -1498,7 +1498,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Omar](https://github.com/oovaa) <sub>&#64;oovaa</sub> | **10** | #5 |
-| 🥈 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **8** | #201 |
+| 🥈 | [Siddig Salahaldin](https://github.com/siddigsalahaldin) <sub>&#64;siddigsalahaldin</sub> | **8** | #202 |
 | 🥉 | [Mohamed](https://github.com/mohamedmelsayed) <sub>&#64;mohamedmelsayed</sub> | **7** | #216 |
 | 4 | [MutwakilX](https://github.com/Wadamzmail) <sub>&#64;Wadamzmail</sub> | **6** | #17 |
 | 5 | [Ali Alhashimi](https://github.com/alilibx) <sub>&#64;alilibx</sub> | **5** | #2 |
@@ -1532,7 +1532,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,436 of 1,468 discovered developers (32 awaiting measurement).
+- **Measured:** 1,437 of 1,468 discovered developers (31 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

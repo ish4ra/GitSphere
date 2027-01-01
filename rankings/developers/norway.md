@@ -738,7 +738,7 @@
 | 104 | [Olle Fredriksson](https://github.com/ollef) <sub>&#64;ollef</sub> | **340** | 80 | <sub>Oslo, Norway</sub> |
 | 105 | [Edvin Syse](https://github.com/edvin) <sub>&#64;edvin</sub> | **340** | 60 | <sub>Tønsberg, Norway</sub> |
 | 106 | [Radovan Bast](https://github.com/bast) <sub>&#64;bast</sub> | **339** | 212 | <sub>Tromsø, Norway</sub> |
-| 107 | [Vadym Makohon](https://github.com/VadymMakohon) <sub>&#64;VadymMakohon</sub> | **338** | 74 | <sub>Norway</sub> |
+| 107 | [Vadym Makohon](https://github.com/VadymMakohon) <sub>&#64;VadymMakohon</sub> | **337** | 74 | <sub>Norway</sub> |
 | 108 | [Eivind Lindbråten](https://github.com/eivindml) <sub>&#64;eivindml</sub> | **335** | 39 | <sub>Nesodden</sub> |
 | 109 | [Liang Qi](https://github.com/liangqi) <sub>&#64;liangqi</sub> | **334** | 61 | <sub>Oslo, Norway</sub> |
 | 110 | [Sven Nilsen](https://github.com/bvssvni) <sub>&#64;bvssvni</sub> | **332** | 381 | <sub>Norway</sub> |
@@ -1056,7 +1056,7 @@
 | 414 | [Francesco Frassinelli](https://github.com/frafra) <sub>&#64;frafra</sub> | **102** | 147 | <sub>Trondheim, Norway</sub> |
 | 415 | [Sigurd Gartmann](https://github.com/sigurdga) <sub>&#64;sigurdga</sub> | **102** | 53 | <sub>Trondheim, Norway</sub> |
 | 416 | [Amund Tveit](https://github.com/atveit) <sub>&#64;atveit</sub> | **101** | 173 | <sub>Trondheim, Norway</sub> |
-| 417 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **101** | 150 | <sub>Sandefjord, Norway</sub> |
+| 417 | [Einar Ingebrigtsen](https://github.com/einari) <sub>&#64;einari</sub> | **101** | 151 | <sub>Sandefjord, Norway</sub> |
 | 418 | [Ole-André](https://github.com/rodlie) <sub>&#64;rodlie</sub> | **101** | 104 | <sub>Norway</sub> |
 | 419 | [Emir Cem Gezer](https://github.com/incebellipipo) <sub>&#64;incebellipipo</sub> | **101** | 93 | <sub>Trondheim, Norway</sub> |
 | 420 | [Morten Johan Sørvig](https://github.com/msorvig) <sub>&#64;msorvig</sub> | **101** | 85 | <sub>Norway</sub> |
@@ -1164,7 +1164,7 @@
 | 514 | [Jungwon Seo](https://github.com/thejungwon) <sub>&#64;thejungwon</sub> | **81** | 38 | <sub>Stavanger, Norway</sub> |
 | 515 | [Jonas Hals](https://github.com/boxhock) <sub>&#64;boxhock</sub> | **81** | 32 | <sub>Norway</sub> |
 | 516 | [Erik Kusch](https://github.com/ErikKusch) <sub>&#64;ErikKusch</sub> | **81** | 24 | <sub>Oslo, Norway</sub> |
-| 517 | [Jørgen Kalsnes Hagen](https://github.com/Snailedlt) <sub>&#64;Snailedlt</sub> | **80** | 86 | <sub>Norway</sub> |
+| 517 | [Jørgen Kalsnes Hagen](https://github.com/Snailedlt) <sub>&#64;Snailedlt</sub> | **80** | 87 | <sub>Norway</sub> |
 | 518 | [Christoffer Tønnessen](https://github.com/cristeahub) <sub>&#64;cristeahub</sub> | **80** | 84 | <sub>Oslo, Norway</sub> |
 | 519 | [Benjamin Ricaud](https://github.com/bricaud) <sub>&#64;bricaud</sub> | **80** | 58 | <sub>Tromsø Norway</sub> |
 | 520 | [Olav Møyner](https://github.com/moyner) <sub>&#64;moyner</sub> | **80** | 44 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

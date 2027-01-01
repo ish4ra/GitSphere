@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rasidi3112"><img src="https://avatars.githubusercontent.com/u/129738392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasidi3112"><b>Ahmad-Rasidi</b></a><br><sub>&#64;rasidi3112</sub></td>
-<td align="right"><b>6,828</b></td>
+<td align="right"><b>6,824</b></td>
 <td align="right">89</td>
 <td><sub>Lombok, Indonesia</sub></td>
 </tr>
@@ -738,9 +738,9 @@
 | 104 | [Lintang Wisesa](https://github.com/LintangWisesa) <sub>&#64;LintangWisesa</sub> | **578** | 217 | <sub>Jakarta, Indonesia</sub> |
 | 105 | [Ammar Faizi](https://github.com/ammarfaizi2) <sub>&#64;ammarfaizi2</sub> | **577** | 532 | <sub>Jakarta, Indonesia</sub> |
 | 106 | [Septiawan Aji Pradana](https://github.com/SeptiawanAjiP) <sub>&#64;SeptiawanAjiP</sub> | **567** | 80 | <sub>Indonesia</sub> |
-| 107 | [Alvalen Shafel](https://github.com/Alvalens) <sub>&#64;Alvalens</sub> | **567** | 67 | <sub>Indonesia</sub> |
-| 108 | [Pratama Nur Wijaya](https://github.com/pratamawijaya) <sub>&#64;pratamawijaya</sub> | **564** | 375 | <sub>Yogyakarta</sub> |
-| 109 | [Gading Nasution](https://github.com/gadingnst) <sub>&#64;gadingnst</sub> | **564** | 107 | <sub>Palembang, Indonesia</sub> |
+| 107 | [Pratama Nur Wijaya](https://github.com/pratamawijaya) <sub>&#64;pratamawijaya</sub> | **564** | 375 | <sub>Yogyakarta</sub> |
+| 108 | [Gading Nasution](https://github.com/gadingnst) <sub>&#64;gadingnst</sub> | **564** | 107 | <sub>Palembang, Indonesia</sub> |
+| 109 | [Alvalen Shafel](https://github.com/Alvalens) <sub>&#64;Alvalens</sub> | **564** | 67 | <sub>Indonesia</sub> |
 | 110 | [Dimas Maulana Dwi Saputra](https://github.com/dimasmds) <sub>&#64;dimasmds</sub> | **561** | 93 | <sub>Bandung</sub> |
 | 111 | [Gede Lumbung](https://github.com/gedelumbung) <sub>&#64;gedelumbung</sub> | **554** | 202 | <sub>Denpasar</sub> |
 | 112 | [Sean Matheson](https://github.com/ctrlplusb) <sub>&#64;ctrlplusb</sub> | **546** | 130 | <sub>Bali, Indonesia</sub> |
@@ -822,7 +822,7 @@
 | 188 | [Ryan Yudantara](https://github.com/yudantara99r) <sub>&#64;yudantara99r</sub> | **380** | 45 | <sub>Indonesia</sub> |
 | 189 | [YUTIX](https://github.com/Yutix) <sub>&#64;Yutix</sub> | **377** | 45 | <sub>Subang, Indonesia</sub> |
 | 190 | [Dimas Maulana](https://github.com/dimasma0305) <sub>&#64;dimasma0305</sub> | **376** | 68 | <sub>Indonesia, Bali, Denpasar</sub> |
-| 191 | [Faisal Salman](https://github.com/faisalman) <sub>&#64;faisalman</sub> | **375** | 38 | <sub>Bandung, Indonesia</sub> |
+| 191 | [Faisal Salman](https://github.com/faisalman) <sub>&#64;faisalman</sub> | **376** | 38 | <sub>Bandung, Indonesia</sub> |
 | 192 | [Deny Prasetyo](https://github.com/jasoet) <sub>&#64;jasoet</sub> | **374** | 58 | <sub>Kotagede, Yogyakarta, Indonesia</sub> |
 | 193 | [Lathif Ramadhan](https://github.com/LatiefDataVisionary) <sub>&#64;LatiefDataVisionary</sub> | **372** | 87 | <sub>Bantul, Special Region of Yogya…</sub> |
 | 194 | [Koba](https://github.com/DevKob) <sub>&#64;DevKob</sub> | **371** | 60 | <sub>Jakarta, Indonesia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 120 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 120 followers.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

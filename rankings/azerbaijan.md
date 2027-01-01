@@ -206,31 +206,31 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/Devsil08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devsil08/fl-studio-21-signature-bundle"><b>Devsil08/fl-studio-21-signature-bundle</b></a><br><sub>Sequences beats, arranges patterns and mixes multitrack sessions with native instruments and effects in FL Studio 21 Si…</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/Devlaner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlaner/devlane"><b>Devlaner/devlane</b></a><br><sub>Open-source Jira, Linear, Monday, ClickUp and Plane alternative. Devlane is a modern project management platform to man…</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">69</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/mearashadowfax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mearashadowfax/DataNova"><b>mearashadowfax/DataNova</b></a><br><sub>Open-source Astro website template with TailwindCSS, Keystatic CMS, and Astro DB support</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">29</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/nicefaa6waa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicefaa6waa/genshin-sddm-theme"><b>nicefaa6waa/genshin-sddm-theme</b></a><br><sub>Animated Genshin Log in screen theme for SDMM</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">11</td>
 <td>QML</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/Devsil08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devsil08/fl-studio-21-signature-bundle"><b>Devsil08/fl-studio-21-signature-bundle</b></a><br><sub>Sequences beats, arranges patterns and mixes multitrack sessions with native instruments and effects in FL Studio 21 Si…</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -747,7 +747,7 @@
 | Java | 3 | █ | 319 | #23 <a href="https://github.com/EminYahyayev/udacity-popular-movies">EminYahyayev/udacity-popular-movies</a> |
 | PHP | 1 | ▍ | 385 | #17 <a href="https://github.com/azerioid/azerioid-stack-manager">azerioid/azerioid-stack-manager</a> |
 | HTML | 1 | ▍ | 301 | #20 <a href="https://github.com/tomipiriyev/Loko">tomipiriyev/Loko</a> |
-| QML | 1 | ▍ | 165 | #29 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
+| QML | 1 | ▍ | 165 | #30 <a href="https://github.com/nicefaa6waa/genshin-sddm-theme">nicefaa6waa/genshin-sddm-theme</a> |
 | CSS | 1 | ▍ | 63 | #66 <a href="https://github.com/MuradIsazade777/Portfolio-website">MuradIsazade777/Portfolio-website</a> |
 | Shell | 1 | ▍ | 59 | #72 <a href="https://github.com/TraftG/opencode-game-studio">TraftG/opencode-game-studio</a> |
 | EJS | 1 | ▍ | 52 | #85 <a href="https://github.com/nihaddev/hastebin-site">nihaddev/hastebin-site</a> |

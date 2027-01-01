@@ -465,51 +465,51 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/ahmadrahimdev"><img src="https://avatars.githubusercontent.com/u/325159998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadrahimdev"><b>Nana Kagwa</b></a><br><sub>&#64;ahmadrahimdev</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">15</td>
-<td><sub>Kampala, Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/mozzy11"><img src="https://avatars.githubusercontent.com/u/29783151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mozzy11"><b>Mutesasira Moses</b></a><br><sub>&#64;mozzy11</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">174</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">99</td>
 <td><sub>Kampala,Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Debas-31"><img src="https://avatars.githubusercontent.com/u/65129228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Debas-31"><b>Debas Gebreslasie</b></a><br><sub>&#64;Debas-31</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">66</td>
 <td><sub>Kampala-Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/mtvbrianking"><img src="https://avatars.githubusercontent.com/u/5412360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtvbrianking"><b>Brian Matovu</b></a><br><sub>&#64;mtvbrianking</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">65</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/skapeyi"><img src="https://avatars.githubusercontent.com/u/3304659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skapeyi"><b>Samson Kapeyi</b></a><br><sub>&#64;skapeyi</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">33</td>
 <td><sub>Uganda</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/trekab"><img src="https://avatars.githubusercontent.com/u/8253667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trekab"><b>Treasure Kabareebe</b></a><br><sub>&#64;trekab</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">82</td>
+<td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/ahmadrahimdev"><img src="https://avatars.githubusercontent.com/u/325159998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadrahimdev"><b>Nana Kagwa</b></a><br><sub>&#64;ahmadrahimdev</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">15</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
 <tr>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Kampala | 517 | ████████ | #1 <a href="https://github.com/Arison99">&#64;Arison99</a> |
 | Kampala Uganda | 74 | █▏ | #45 <a href="https://github.com/Hussseinkizz">&#64;Hussseinkizz</a> |
-| Kampala-Uganda | 18 | ▎ | #67 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
+| Kampala-Uganda | 18 | ▎ | #66 <a href="https://github.com/Debas-31">&#64;Debas-31</a> |
 | Kampala - Uganda | 16 | ▎ | #82 <a href="https://github.com/Ernestbent">&#64;Ernestbent</a> |
 | Mbarara | 9 | ▏ | #26 <a href="https://github.com/kimrichies">&#64;kimrichies</a> |
 | Entebbe | 8 | ▏ | #162 <a href="https://github.com/francis951">&#64;francis951</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,417 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,416 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 43 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

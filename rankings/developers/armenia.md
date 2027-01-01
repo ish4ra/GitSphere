@@ -493,23 +493,23 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/dmitryravilov"><img src="https://avatars.githubusercontent.com/u/55440339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitryravilov"><b>Dmitry Ravilov</b></a><br><sub>&#64;dmitryravilov</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">6</td>
-<td><sub>Yerevan, Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/Vagr9K"><img src="https://avatars.githubusercontent.com/u/5121786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vagr9K"><b>Ruben Harutyunyan</b></a><br><sub>&#64;Vagr9K</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">23</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/mfvanek"><img src="https://avatars.githubusercontent.com/u/37612014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfvanek"><b>Ivan Vakhrushev</b></a><br><sub>&#64;mfvanek</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">18</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/dmitryravilov"><img src="https://avatars.githubusercontent.com/u/55440339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitryravilov"><b>Dmitry Ravilov</b></a><br><sub>&#64;dmitryravilov</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">6</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>

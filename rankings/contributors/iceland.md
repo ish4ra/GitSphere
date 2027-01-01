@@ -845,6 +845,15 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/eirikur-ari"><img src="https://avatars.githubusercontent.com/u/1254589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eirikur-ari"><b>Eiríkur Ari Pétursson</b></a><br><sub>&#64;eirikur-ari · 23 followers</sub></td>
+<td align="right"><b>643</b></td>
+<td align="right">591</td>
+<td align="right">42</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/plmfacanha"><img src="https://avatars.githubusercontent.com/u/62481472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/plmfacanha"><b>Pedro Facanha</b></a><br><sub>&#64;plmfacanha · 3 followers</sub></td>
 <td align="right"><b>639</b></td>
 <td align="right">616</td>
@@ -853,22 +862,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/aron5109"><img src="https://avatars.githubusercontent.com/u/84966498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aron5109"><b>AronG</b></a><br><sub>&#64;aron5109 · 1 followers</sub></td>
 <td align="right"><b>636</b></td>
 <td align="right">457</td>
 <td align="right">127</td>
 <td align="right">2</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/eirikur-ari"><img src="https://avatars.githubusercontent.com/u/1254589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eirikur-ari"><b>Eiríkur Ari Pétursson</b></a><br><sub>&#64;eirikur-ari · 23 followers</sub></td>
-<td align="right"><b>632</b></td>
-<td align="right">581</td>
-<td align="right">41</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,317 of 2,263 discovered developers (946 awaiting measurement).
+- **Measured:** 1,317 of 2,261 discovered developers (944 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 01 Jan 2027.

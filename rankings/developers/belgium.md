@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/JanDeDobbeleer"><img src="https://avatars.githubusercontent.com/u/2492783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JanDeDobbeleer"><b>Jan De Dobbeleer</b></a><br><sub>&#64;JanDeDobbeleer</sub></td>
-<td align="right"><b>4,102</b></td>
+<td align="right"><b>4,103</b></td>
 <td align="right">120</td>
 <td><sub>Diest, Belgium</sub></td>
 </tr>
@@ -1082,7 +1082,7 @@
 | 440 | [Glenn Hermans](https://github.com/ghermans) <sub>&#64;ghermans</sub> | **101** | 181 | <sub>Belgium</sub> |
 | 441 | [Dominique Vilain](https://github.com/dominiquevilain) <sub>&#64;dominiquevilain</sub> | **101** | 45 | <sub>Seraing, BE</sub> |
 | 442 | [Jerome Renaux](https://github.com/Jerenaux) <sub>&#64;Jerenaux</sub> | **101** | 14 | <sub>Belgium</sub> |
-| 443 | [Sébastien Dubois](https://github.com/sedubois) <sub>&#64;sedubois</sub> | **101** | 6 | <sub>Brussels, Belgium</sub> |
+| 443 | [Sébastien Dubois](https://github.com/sedubois) <sub>&#64;sedubois</sub> | **101** | 7 | <sub>Brussels, Belgium</sub> |
 | 444 | [Helen](https://github.com/on-os) <sub>&#64;on-os</sub> | **101** | 4 | <sub>Brussels, Belgium</sub> |
 | 445 | [Hans Ott](https://github.com/hansott) <sub>&#64;hansott</sub> | **100** | 41 | <sub>Belgium</sub> |
 | 446 | [Alexandre Lamberty](https://github.com/alexandrelamberty) <sub>&#64;alexandrelamberty</sub> | **100** | 22 | <sub>Chastre, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

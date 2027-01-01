@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/OracleBrain"><img src="https://avatars.githubusercontent.com/u/121432807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OracleBrain"><b>Aashis Jha</b></a><br><sub>&#64;OracleBrain</sub></td>
-<td align="right"><b>15,939</b></td>
+<td align="right"><b>15,936</b></td>
 <td align="right">52</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jrohitofficial"><img src="https://avatars.githubusercontent.com/u/84499372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrohitofficial"><b>Rohit Jha</b></a><br><sub>&#64;jrohitofficial</sub></td>
-<td align="right"><b>12,368</b></td>
+<td align="right"><b>12,367</b></td>
 <td align="right">134</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/hemantapkh"><img src="https://avatars.githubusercontent.com/u/58947310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hemantapkh"><b>Hemanta Pokharel</b></a><br><sub>&#64;hemantapkh</sub></td>
-<td align="right"><b>2,669</b></td>
+<td align="right"><b>2,670</b></td>
 <td align="right">37</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

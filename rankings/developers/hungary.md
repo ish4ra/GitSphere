@@ -767,11 +767,11 @@
 | 133 | [Sono](https://github.com/SonoSooS) <sub>&#64;SonoSooS</sub> | **104** | 21 | <sub>Hungary</sub> |
 | 134 | [Soma Szelpal](https://github.com/shakahl) <sub>&#64;shakahl</sub> | **103** | 3,344 | <sub>Budapest, Hungary</sub> |
 | 135 | [T](https://github.com/valamidev) <sub>&#64;valamidev</sub> | **103** | 57 | <sub>Hungary</sub> |
-| 136 | [JS](https://github.com/Suleyman001) <sub>&#64;Suleyman001</sub> | **103** | 19 | <sub>Hungary</sub> |
-| 137 | [OSVALD LÁSZLÓ](https://github.com/osvaldlaszlo) <sub>&#64;osvaldlaszlo</sub> | **102** | 545 | <sub>Budapest, Hungary</sub> |
-| 138 | [Martin Joo](https://github.com/mmartinjoo) <sub>&#64;mmartinjoo</sub> | **102** | 36 | <sub>Hungary</sub> |
-| 139 | [Marton Tasnadi](https://github.com/kistasi) <sub>&#64;kistasi</sub> | **102** | 31 | <sub>Budapest, Hungary</sub> |
-| 140 | [Dávid Balatoni](https://github.com/balcsida) <sub>&#64;balcsida</sub> | **101** | 372 | <sub>Budapest, Hungary</sub> |
+| 136 | [OSVALD LÁSZLÓ](https://github.com/osvaldlaszlo) <sub>&#64;osvaldlaszlo</sub> | **102** | 550 | <sub>Budapest, Hungary</sub> |
+| 137 | [Martin Joo](https://github.com/mmartinjoo) <sub>&#64;mmartinjoo</sub> | **102** | 36 | <sub>Hungary</sub> |
+| 138 | [Marton Tasnadi](https://github.com/kistasi) <sub>&#64;kistasi</sub> | **102** | 31 | <sub>Budapest, Hungary</sub> |
+| 139 | [JS](https://github.com/Suleyman001) <sub>&#64;Suleyman001</sub> | **102** | 19 | <sub>Hungary</sub> |
+| 140 | [Dávid Balatoni](https://github.com/balcsida) <sub>&#64;balcsida</sub> | **101** | 373 | <sub>Budapest, Hungary</sub> |
 | 141 | [Attila Magyar](https://github.com/attilammagyar) <sub>&#64;attilammagyar</sub> | **101** | 25 | <sub>Hungary, Budapest</sub> |
 | 142 | [Rafael Keramidas](https://github.com/keraf) <sub>&#64;keraf</sub> | **101** | 23 | <sub>Budapest, Hungary</sub> |
 | 143 | [Varga Andrea](https://github.com/magroandi28-lang) <sub>&#64;magroandi28-lang</sub> | **101** | 9 | <sub>HUNGARY</sub> |
@@ -1091,7 +1091,7 @@
 | 449 | [Antares](https://github.com/MrAntares) <sub>&#64;MrAntares</sub> | **37** | 12 | <sub>Hungary</sub> |
 | 450 | [MatyiFKBT](https://github.com/MatyiFKBT) <sub>&#64;MatyiFKBT</sub> | **36** | 111 | <sub>Hungary</sub> |
 | 451 | [TheClashFruit](https://github.com/TheClashFruit) <sub>&#64;TheClashFruit</sub> | **36** | 79 | <sub>Hungary</sub> |
-| 452 | [Snowy](https://github.com/SSnowly) <sub>&#64;SSnowly</sub> | **36** | 61 | <sub>Budapest - Hungary</sub> |
+| 452 | [Snowy](https://github.com/SSnowly) <sub>&#64;SSnowly</sub> | **36** | 63 | <sub>Budapest - Hungary</sub> |
 | 453 | [Balázs Németh](https://github.com/zsilbi) <sub>&#64;zsilbi</sub> | **36** | 58 | <sub>Budapest, Hungary</sub> |
 | 454 | [Gergely Szabó (Schámi)](https://github.com/Gerviba) <sub>&#64;Gerviba</sub> | **36** | 55 | <sub>Budapest, Hungary</sub> |
 | 455 | [Kornel Lugosi](https://github.com/Coornail) <sub>&#64;Coornail</sub> | **36** | 37 | <sub>Hungary</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 17 followers.
-- **Location discovery:** term 7 of 153 in round 1.
+- Organizations are excluded. 2,420 attributed developers are tracked; the cutoff is 17 followers.
+- **Location discovery:** term 8 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

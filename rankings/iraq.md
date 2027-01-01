@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/MohamadOday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MohamadOday/iris-gallery"><b>MohamadOday/iris-gallery</b></a><br><sub>Modern, fluid, 100% offline gallery app for Android built with Material You 3 and Jetpack Compose</sub></td>
-<td align="right"><b>186</b></td>
+<td align="right"><b>189</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
@@ -741,7 +741,7 @@
 | JavaScript | 6 | ██▎ | 312 | #48 <a href="https://github.com/husseinphp/web-archive">husseinphp/web-archive</a> |
 | PHP | 5 | █▉ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C++ | 5 | █▉ | 461 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
-| Kotlin | 5 | █▉ | 392 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
+| Kotlin | 5 | █▉ | 395 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 262 | #34 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 301 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 34 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 75 of 149 in round 2.
+- **Location discovery:** term 78 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

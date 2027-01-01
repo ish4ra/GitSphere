@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mrpaziresh"><img src="https://avatars.githubusercontent.com/u/90142173?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrpaziresh"><b>Ali Reza Paziresh</b></a><br><sub>&#64;mrpaziresh</sub></td>
-<td align="right"><b>3,112</b></td>
+<td align="right"><b>3,111</b></td>
 <td align="right">20</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/thm-msror"><img src="https://avatars.githubusercontent.com/u/91428847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thm-msror"><b>Tehreem Masroor</b></a><br><sub>&#64;thm-msror</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">25</td>
 <td><sub>Al-Rayyan, Qatar</sub></td>
 </tr>
@@ -1039,7 +1039,7 @@
 | 397 | [Benyamin Mokhtarpour](https://github.com/benjimkh) <sub>&#64;benjimkh</sub> | **4** | 22 | <sub>Tehran-Qatar</sub> |
 | 398 | [Ibrahim I. N.](https://github.com/ibrncfe) <sub>&#64;ibrncfe</sub> | **4** | 22 | <sub>Qatar - Doha</sub> |
 | 399 | [Mark Albert D. Makondo](https://github.com/mark-makondo) <sub>&#64;mark-makondo</sub> | **4** | 22 | <sub>Doha, Qatar</sub> |
-| 400 | [Ubaid Ismail](https://github.com/ubaidismail) <sub>&#64;ubaidismail</sub> | **4** | 19 | <sub>Qatar</sub> |
+| 400 | [Ubaid Ismail](https://github.com/ubaidismail) <sub>&#64;ubaidismail</sub> | **4** | 20 | <sub>Qatar</sub> |
 | 401 | [Abd El-Rahman Seada](https://github.com/Aboodseada1) <sub>&#64;Aboodseada1</sub> | **4** | 17 | <sub>Doha, Qatar</sub> |
 | 402 | [Hari Govind](https://github.com/harigovind-m) <sub>&#64;harigovind-m</sub> | **4** | 17 | <sub>Qatar, Doha</sub> |
 | 403 | [Muhammad Noman](https://github.com/nomankhan1012) <sub>&#64;nomankhan1012</sub> | **4** | 16 | <sub>Doha, Qatar</sub> |

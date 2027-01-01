@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/leeyuanzhang"><img src="https://avatars.githubusercontent.com/u/22285205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leeyuanzhang"><b>Sammy</b></a><br><sub>&#64;leeyuanzhang</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><sub>Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>

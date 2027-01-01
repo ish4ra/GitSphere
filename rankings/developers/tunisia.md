@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/chahe-dridi"><img src="https://avatars.githubusercontent.com/u/91032735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chahe-dridi"><b>chaher dridi</b></a><br><sub>&#64;chahe-dridi</sub></td>
-<td align="right"><b>3,630</b></td>
+<td align="right"><b>3,629</b></td>
 <td align="right">57</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -781,7 +781,7 @@
 | 147 | [bettaieb](https://github.com/medalibettaieb) <sub>&#64;medalibettaieb</sub> | **103** | 251 | <sub>Tunis</sub> |
 | 148 | [Mohamed Yassine Kallel](https://github.com/YassWorks) <sub>&#64;YassWorks</sub> | **102** | 43 | <sub>Tunis, Tunisia</sub> |
 | 149 | [Hamza Boulahia](https://github.com/Hmzbo) <sub>&#64;Hmzbo</sub> | **102** | 33 | <sub>Tunisia, Tunis</sub> |
-| 150 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 517 | <sub>Tunisia</sub> |
+| 150 | [Bedis Nbiba](https://github.com/sigmaSd) <sub>&#64;sigmaSd</sub> | **101** | 518 | <sub>Tunisia</sub> |
 | 151 | [Kira Aziz](https://github.com/kiraaziz) <sub>&#64;kiraaziz</sub> | **101** | 43 | <sub>Tunisia</sub> |
 | 152 | [Skander Blaiti](https://github.com/blaiti) <sub>&#64;blaiti</sub> | **101** | 14 | <sub>Tunisia</sub> |
 | 153 | [AhmedGrati](https://github.com/AhmedGrati) <sub>&#64;AhmedGrati</sub> | **100** | 81 | <sub>Tunisia</sub> |

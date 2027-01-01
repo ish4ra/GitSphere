@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Madbug1401"><img src="https://avatars.githubusercontent.com/u/88629373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Madbug1401"><b>Nicolay Santos</b></a><br><sub>&#64;Madbug1401 · 1 followers</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">239</td>
+<td align="right"><b>287</b></td>
+<td align="right">241</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">37</td>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/marcosmbbrito"><img src="https://avatars.githubusercontent.com/u/8974462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosmbbrito"><b>Marcos M. B. Brito</b></a><br><sub>&#64;marcosmbbrito · 8 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">184</td>
+<td align="right"><b>185</b></td>
+<td align="right">185</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

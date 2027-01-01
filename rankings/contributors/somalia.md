@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/amiinabdalla"><img src="https://avatars.githubusercontent.com/u/294376756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiinabdalla"><b>Amiin Abdalla</b></a><br><sub>&#64;amiinabdalla · 0 followers</sub></td>
+<td align="right"><b>342</b></td>
+<td align="right">324</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/Naima-89"><img src="https://avatars.githubusercontent.com/u/302584919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Naima-89"><b>Naima sugal Mohamud</b></a><br><sub>&#64;Naima-89 · 0 followers</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">324</td>
@@ -367,7 +376,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/mhbaando"><img src="https://avatars.githubusercontent.com/u/85341288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhbaando"><b>kamaal Abshir</b></a><br><sub>&#64;mhbaando · 39 followers</sub></td>
 <td align="right"><b>333</b></td>
 <td align="right">326</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Ali-Salad"><img src="https://avatars.githubusercontent.com/u/194050976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ali-Salad"><b>Ali-Salad</b></a><br><sub>&#64;Ali-Salad · 1 followers</sub></td>
 <td align="right"><b>317</b></td>
 <td align="right">283</td>
@@ -385,20 +394,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Hamza-Idiris"><img src="https://avatars.githubusercontent.com/u/166815975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza-Idiris"><b>Hamza-Mohamed</b></a><br><sub>&#64;Hamza-Idiris · 1 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">276</td>
 <td align="right">14</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/amiinabdalla"><img src="https://avatars.githubusercontent.com/u/294376756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amiinabdalla"><b>Amiin Abdalla</b></a><br><sub>&#64;amiinabdalla · 0 followers</sub></td>
-<td align="right"><b>307</b></td>
-<td align="right">289</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1870,7 +1870,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,431 of 1,532 discovered developers (101 awaiting measurement).
+- **Measured:** 1,431 of 1,531 discovered developers (100 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟢 963</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -765,7 +765,7 @@
 | 131 | [Ángel René Álvarez](https://github.com/aalvarezb9) <sub>&#64;aalvarezb9</sub> | **15** | 38 | <sub>Tegucigalpa, Honduras</sub> |
 | 132 | [sarah](https://github.com/sarahcastelar) <sub>&#64;sarahcastelar</sub> | **15** | 34 | <sub>Honduras</sub> |
 | 133 | [Franklin Castellanos](https://github.com/CastellarFrank) <sub>&#64;CastellarFrank</sub> | **15** | 27 | <sub>San Pedro Sula</sub> |
-| 134 | [deylin&#95;eliac](https://github.com/eliac-d) <sub>&#64;eliac-d</sub> | **15** | 6 | <sub>Honduras</sub> |
+| 134 | [deylin&#95;eliac](https://github.com/eliac-d) <sub>&#64;eliac-d</sub> | **15** | 9 | <sub>Honduras</sub> |
 | 135 | [Mauricio J Flores](https://github.com/majoflosa) <sub>&#64;majoflosa</sub> | **14** | 87 | <sub>Tegucigalpa, Honduras</sub> |
 | 136 | [Jimmy Ramos](https://github.com/jimmybanegas) <sub>&#64;jimmybanegas</sub> | **14** | 68 | <sub>San Pedro Sula</sub> |
 | 137 | [Mario Guillermo Flores Enamorado](https://github.com/marioxe301) <sub>&#64;marioxe301</sub> | **14** | 62 | <sub>Honduras</sub> |
@@ -1000,7 +1000,7 @@
 | 358 | [Enrique Madrid](https://github.com/nervesscat) <sub>&#64;nervesscat</sub> | **7** | 34 | <sub>Tegucigalpa</sub> |
 | 359 | [Juan Carlos Hernandez Reyes](https://github.com/JCHR14) <sub>&#64;JCHR14</sub> | **7** | 32 | <sub>Goascorán Valle, Honduras</sub> |
 | 360 | [Daniel Padilla](https://github.com/Ezy01v1) <sub>&#64;Ezy01v1</sub> | **7** | 27 | <sub>Honduras</sub> |
-| 361 | [Antonio Izaguirre](https://github.com/Antoniza) <sub>&#64;Antoniza</sub> | **7** | 26 | <sub>Honduras</sub> |
+| 361 | [Antoniza](https://github.com/Antoniza) <sub>&#64;Antoniza</sub> | **7** | 26 | <sub>Honduras</sub> |
 | 362 | [dduboncr](https://github.com/dduboncr) <sub>&#64;dduboncr</sub> | **7** | 26 | <sub>Honduras</sub> |
 | 363 | [Paul Barahona](https://github.com/pauldvlp) <sub>&#64;pauldvlp</sub> | **7** | 26 | <sub>Tegucigalpa, Honduras</sub> |
 | 364 | [César Coello](https://github.com/cesarcoello) <sub>&#64;cesarcoello</sub> | **7** | 22 | <sub>Honduras</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,529 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,528 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">12</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/syibrahima31"><img src="https://avatars.githubusercontent.com/u/57324028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syibrahima31"><b>Ibrahima SY</b></a><br><sub>&#64;syibrahima31</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">64</td>
 <td><sub>Dakar, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">12</td>
-<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,698 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,697 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AmbitiousJun"><img src="https://avatars.githubusercontent.com/u/82942584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmbitiousJun"><b>小陈</b></a><br><sub>&#64;AmbitiousJun · 19 followers</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">287</td>
-<td align="right">81</td>
+<td align="right"><b>380</b></td>
+<td align="right">290</td>
+<td align="right">84</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>
@@ -1051,7 +1051,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **353** | #2 |
-| 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **81** | #10 |
+| 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **84** | #10 |
 | 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **71** | #13 |
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #11 |
 | 5 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **39** | #14 |

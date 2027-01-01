@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/WS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/WS.json">JSON</a>
 
 </div>
 
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Planeshiffhter"><img src="https://avatars.githubusercontent.com/u/202428910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Planeshiffhter"><b>Philipp Burckhardt</b></a><br><sub>&#64;Planeshiffhter · 0 followers</sub></td>
-<td align="right"><b>571</b></td>
-<td align="right">118</td>
+<td align="right"><b>677</b></td>
+<td align="right">223</td>
 <td align="right">419</td>
 <td align="right">0</td>
-<td align="right">11</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -229,7 +229,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **31** | #7 |
-| 🥈 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **11** | #2 |
+| 🥈 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **12** | #2 |
 | 🥉 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **4** | #4 |
 | 4 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **1** | #1 |
 | 5 | [Radr](https://github.com/Radr443) <sub>&#64;Radr443</sub> | **1** | #6 |

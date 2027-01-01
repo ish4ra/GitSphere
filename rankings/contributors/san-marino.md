@@ -188,19 +188,19 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni · 0 followers</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">24</td>
-<td align="right">0</td>
+<td><a href="https://github.com/v1rx"><img src="https://avatars.githubusercontent.com/u/19215260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1rx"><b>v1r</b></a><br><sub>&#64;v1rx · 16 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">20</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/v1rx"><img src="https://avatars.githubusercontent.com/u/19215260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v1rx"><b>v1r</b></a><br><sub>&#64;v1rx · 16 followers</sub></td>
-<td align="right"><b>25</b></td>
+<td><a href="https://github.com/robertgasperoni"><img src="https://avatars.githubusercontent.com/u/38502586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertgasperoni"><b>Robert Gasperoni</b></a><br><sub>&#64;robertgasperoni · 0 followers</sub></td>
+<td align="right"><b>24</b></td>
 <td align="right">20</td>
-<td align="right">4</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -580,7 +580,7 @@
 | 4 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **22** | #12 |
 | 5 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **8** | #8 |
 | 6 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #14 |
-| 7 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #20 |
+| 7 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #19 |
 | 8 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #34 |
 | 9 | [Vladimir](https://github.com/NiykeeMoore) <sub>&#64;NiykeeMoore</sub> | **3** | #31 |
 | 10 | [GioeEng](https://github.com/GioeEng) <sub>&#64;GioeEng</sub> | **3** | #36 |

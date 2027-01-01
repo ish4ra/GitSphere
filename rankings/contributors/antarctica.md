@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 5 followers</sub></td>
+<td align="right"><b>498</b></td>
+<td align="right">485</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/PenguinDOOM"><img src="https://avatars.githubusercontent.com/u/50603637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PenguinDOOM"><b>Penguin</b></a><br><sub>&#64;PenguinDOOM · 3 followers</sub></td>
 <td align="right"><b>461</b></td>
 <td align="right">322</td>
 <td align="right">68</td>
 <td align="right">4</td>
 <td align="right">47</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 5 followers</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">432</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1408,7 +1408,7 @@
 | 6 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #83 |
 | 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **53** | #53 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **48** | #63 |
-| 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #27 |
+| 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #28 |
 | 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **37** | #1 |
 
 </details>

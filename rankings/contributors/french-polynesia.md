@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea · 0 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">77</td>
+<td align="right"><b>99</b></td>
+<td align="right">75</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/dbelrose"><img src="https://avatars.githubusercontent.com/u/36456663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbelrose"><b>Didier Belrose</b></a><br><sub>&#64;dbelrose · 0 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">74</td>
+<td align="right"><b>77</b></td>
+<td align="right">73</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

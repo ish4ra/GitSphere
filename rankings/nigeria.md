@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/commitdev5458.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/commitdev5458/smartdraw-standalone-business"><b>commitdev5458/smartdraw-standalone-business</b></a><br><sub>For small businesses diagramming processes, Smartdraw Standalone Business is the Windows app that builds flowcharts, or…</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><img src="https://github.com/Lsemenov7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lsemenov7/ninja-download-manager"><b>Lsemenov7/ninja-download-manager</b></a><br><sub>Ninja Download Manager is a download manager for Windows that pauses, resumes, and accelerates large file downloads acr…</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><img src="https://github.com/codehakase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codehakase/golang-gin"><b>codehakase/golang-gin</b></a><br><sub>Build a Golang app with the Gin framework, and authenticate with Auth0 + JWT</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">63</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><img src="https://github.com/bolorundurowb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bolorundurowb/Open-Exam-Suite"><b>bolorundurowb/Open-Exam-Suite</b></a><br><sub>🎓 Open-source exam creator &amp; simulator - design, build, and take computer-based practice tests. A free alternative to…</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">55</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/ayodelekehinde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayodelekehinde/Kicks"><b>ayodelekehinde/Kicks</b></a><br><sub>A Kotlin Multiplatform Mobile simple music streaming app</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">10</td>
-<td>Kotlin</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/filament-jetstream"><b>stephenjude/filament-jetstream</b></a><br><sub>A Laravel starter kit built with Filament inspired by Jetstream.</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">33</td>
-<td>PHP</td>
+<td><img src="https://github.com/k4vya-mukherjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k4vya-mukherjee/smcfancontrol-portable-mac"><b>k4vya-mukherjee/smcfancontrol-portable-mac</b></a><br><sub>For Mac users managing thermal load, Smcfancontrol Portable is the menu bar app that sets fan RPM curves and monitors t…</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">0</td>
+<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -735,20 +735,20 @@
 | TypeScript | 17 | ████████ | 13k | #7 <a href="https://github.com/AIEraDev/Clypra">AIEraDev/Clypra</a> |
 | No language detected | 13 | ██████▏ | 19k | #4 <a href="https://github.com/appcypher/awesome-mcp-servers">appcypher/awesome-mcp-servers</a> |
 | JavaScript | 13 | ██████▏ | 6.3k | #13 <a href="https://github.com/panshak/accountill">panshak/accountill</a> |
-| PHP | 11 | █████▏ | 15k | #3 <a href="https://github.com/tennc/webshell">tennc/webshell</a> |
+| PHP | 10 | ████▊ | 15k | #3 <a href="https://github.com/tennc/webshell">tennc/webshell</a> |
 | Python | 9 | ████▎ | 4.6k | #19 <a href="https://github.com/FeezyHendrix/Insta-mass-account-creator">FeezyHendrix/Insta-mass-account-creator</a> |
 | Go | 8 | ███▊ | 44k | #1 <a href="https://github.com/abiosoft/colima">abiosoft/colima</a> |
+| Rust | 8 | ███▊ | 24k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
 | HTML | 7 | ███▎ | 7.0k | #8 <a href="https://github.com/calistus-igwilo/nitda-blockchain-scholarship">calistus-igwilo/nitda-blockchain-schola…</a> |
-| Rust | 5 | ██▍ | 23k | #2 <a href="https://github.com/libracoder/kiri">libracoder/kiri</a> |
-| C# | 5 | ██▍ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
+| C# | 4 | █▉ | 1.8k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
 | C | 2 | █ | 519 | #66 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
-| Kotlin | 2 | █ | 417 | #87 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 | Dart | 1 | ▌ | 480 | #46 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
 | Vue | 1 | ▌ | 346 | #58 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
 | Assembly | 1 | ▌ | 276 | #70 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
 | Pascal | 1 | ▌ | 270 | #72 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |
 | Java | 1 | ▌ | 239 | #83 <a href="https://github.com/timigod/android-chat-ui">timigod/android-chat-ui</a> |
+| Kotlin | 1 | ▌ | 236 | #87 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 
 </details>
 
@@ -757,7 +757,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 178 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 183 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

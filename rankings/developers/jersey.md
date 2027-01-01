@@ -740,8 +740,8 @@
 | 106 | [Sharal Stanley](https://github.com/5hars) <sub>&#64;5hars</sub> | **6** | 5 | <sub>Central New Jersey</sub> |
 | 107 | [ScooterAmerica](https://github.com/ScooterAmerica) <sub>&#64;ScooterAmerica</sub> | **6** | 5 | <sub>Southern New Jersey</sub> |
 | 108 | [Shah Mohammed](https://github.com/shazmoh) <sub>&#64;shazmoh</sub> | **6** | 5 | <sub>Central New Jersey</sub> |
-| 109 | [Matthew King](https://github.com/kingm8) <sub>&#64;kingm8</sub> | **6** | 3 | <sub>The College of New Jersey</sub> |
-| 110 | [Conor](https://github.com/Corgiii) <sub>&#64;Corgiii</sub> | **6** | 2 | <sub>Jersey</sub> |
+| 109 | [Conor](https://github.com/Corgiii) <sub>&#64;Corgiii</sub> | **6** | 3 | <sub>Jersey</sub> |
+| 110 | [Matthew King](https://github.com/kingm8) <sub>&#64;kingm8</sub> | **6** | 3 | <sub>The College of New Jersey</sub> |
 | 111 | [Robert Eby](https://github.com/robert-eby) <sub>&#64;robert-eby</sub> | **6** | 2 | <sub>Somewhere in New Jersey</sub> |
 | 112 | [Ariel Barclay](https://github.com/ayo3able) <sub>&#64;ayo3able</sub> | **5** | 204 | <sub>Clementon New Jersey</sub> |
 | 113 | [James Stewart Miller](https://github.com/millerthegorilla) <sub>&#64;millerthegorilla</sub> | **5** | 75 | <sub>Jersey, Channel Islands</sub> |
@@ -1395,7 +1395,7 @@
 | Dirty Jersey | 7 | ▊ | #10 <a href="https://github.com/Sun-Wukong">&#64;Sun-Wukong</a> |
 | Edison New Jersey | 7 | ▊ | #132 <a href="https://github.com/AswathyMohan89">&#64;AswathyMohan89</a> |
 | Newark New Jersey | 7 | ▊ | #356 <a href="https://github.com/jason-devslopes">&#64;jason-devslopes</a> |
-| The College of New Jersey | 6 | ▋ | #109 <a href="https://github.com/kingm8">&#64;kingm8</a> |
+| The College of New Jersey | 6 | ▋ | #110 <a href="https://github.com/kingm8">&#64;kingm8</a> |
 | St Helier | 5 | ▌ | #65 <a href="https://github.com/jordanwright">&#64;jordanwright</a> |
 | Somewhere in New Jersey | 5 | ▌ | #111 <a href="https://github.com/robert-eby">&#64;robert-eby</a> |
 | Hoboken New Jersey | 5 | ▌ | #163 <a href="https://github.com/JettHiggins">&#64;JettHiggins</a> |

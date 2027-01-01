@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/Lagilava"><img src="https://avatars.githubusercontent.com/u/182584353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lagilava"><b>Lagilava Paulo</b></a><br><sub>&#64;Lagilava · 4 followers</sub></td>
+<td align="right"><b>435</b></td>
+<td align="right">420</td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/SMani0547"><img src="https://avatars.githubusercontent.com/u/166791610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SMani0547"><b>Shiva Mani Goundar</b></a><br><sub>&#64;SMani0547 · 19 followers</sub></td>
 <td align="right"><b>432</b></td>
 <td align="right">365</td>
@@ -70,7 +79,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/v-i-s-h-a-n-t"><img src="https://avatars.githubusercontent.com/u/163496021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/v-i-s-h-a-n-t"><b>Vishant Kumar</b></a><br><sub>&#64;v-i-s-h-a-n-t · 10 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">401</td>
@@ -79,19 +88,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><a href="https://github.com/Lagilava"><img src="https://avatars.githubusercontent.com/u/182584353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lagilava"><b>Lagilava Paulo</b></a><br><sub>&#64;Lagilava · 4 followers</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">376</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">8</td>
 <td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79 · 4 followers</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">332</td>
+<td align="right"><b>371</b></td>
+<td align="right">352</td>
 <td align="right">1</td>
 <td align="right">2</td>
 <td align="right">1</td>
@@ -1248,7 +1248,7 @@
 | 🥈 | [Pew](https://github.com/Geekmaxxer) <sub>&#64;Geekmaxxer</sub> | **89** | #4 |
 | 🥉 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **82** | #17 |
 | 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #32 |
-| 5 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #5 |
+| 5 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #6 |
 | 6 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **44** | #26 |
 | 7 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #21 |
 | 8 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **32** | #3 |

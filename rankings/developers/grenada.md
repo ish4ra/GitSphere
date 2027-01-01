@@ -938,8 +938,8 @@
 | 296 | [Jesús García Sánchez](https://github.com/JesusGarSan) <sub>&#64;JesusGarSan</sub> | **8** | 21 | <sub>Granada</sub> |
 | 297 | [Alejandro Gómez Alanís](https://github.com/alexgomezalanis) <sub>&#64;alexgomezalanis</sub> | **8** | 20 | <sub>Granada</sub> |
 | 298 | [Javier Ortiz-Tudela](https://github.com/ortiztudela) <sub>&#64;ortiztudela</sub> | **8** | 20 | <sub>Granada</sub> |
-| 299 | [Jose Manuel Osuna](https://github.com/JosuZx13) <sub>&#64;JosuZx13</sub> | **8** | 19 | <sub>Granada</sub> |
-| 300 | [Jorge Soler](https://github.com/gorgueugr) <sub>&#64;gorgueugr</sub> | **8** | 18 | <sub>Granada</sub> |
+| 299 | [Jorge Soler](https://github.com/gorgueugr) <sub>&#64;gorgueugr</sub> | **8** | 19 | <sub>Granada</sub> |
+| 300 | [Jose Manuel Osuna](https://github.com/JosuZx13) <sub>&#64;JosuZx13</sub> | **8** | 19 | <sub>Granada</sub> |
 | 301 | [Juan Manuel](https://github.com/jmlopezt) <sub>&#64;jmlopezt</sub> | **8** | 18 | <sub>Granada</sub> |
 | 302 | [Manuel Guerrero Mesías](https://github.com/Manu8G) <sub>&#64;Manu8G</sub> | **8** | 17 | <sub>Granada</sub> |
 | 303 | [salva&#95;robles](https://github.com/Salvarobles) <sub>&#64;Salvarobles</sub> | **8** | 17 | <sub>Granada</sub> |
@@ -967,10 +967,10 @@
 | 325 | [Carlos Márquez Lorente](https://github.com/carlos-computer) <sub>&#64;carlos-computer</sub> | **8** | 5 | <sub>Granada</sub> |
 | 326 | [Drey1](https://github.com/Drey1) <sub>&#64;Drey1</sub> | **8** | 5 | <sub>Granada</sub> |
 | 327 | [Gonzalo Borrego-Yaniz](https://github.com/goboru) <sub>&#64;goboru</sub> | **8** | 5 | <sub>Granada</sub> |
-| 328 | [David Lopez Pretel](https://github.com/davidLPretel) <sub>&#64;davidLPretel</sub> | **8** | 3 | <sub>Granada</sub> |
-| 329 | [Michaëlle López Eudaric](https://github.com/Eudaric) <sub>&#64;Eudaric</sub> | **8** | 3 | <sub>Granada</sub> |
-| 330 | [María Orgaz](https://github.com/MariaOrgaz) <sub>&#64;MariaOrgaz</sub> | **8** | 3 | <sub>Granada</sub> |
-| 331 | [Daniel García Martos](https://github.com/daaanigm) <sub>&#64;daaanigm</sub> | **8** | 2 | <sub>Granada</sub> |
+| 328 | [Daniel García Martos](https://github.com/daaanigm) <sub>&#64;daaanigm</sub> | **8** | 3 | <sub>Granada</sub> |
+| 329 | [David Lopez Pretel](https://github.com/davidLPretel) <sub>&#64;davidLPretel</sub> | **8** | 3 | <sub>Granada</sub> |
+| 330 | [Michaëlle López Eudaric](https://github.com/Eudaric) <sub>&#64;Eudaric</sub> | **8** | 3 | <sub>Granada</sub> |
+| 331 | [María Orgaz](https://github.com/MariaOrgaz) <sub>&#64;MariaOrgaz</sub> | **8** | 3 | <sub>Granada</sub> |
 | 332 | [David Castellón](https://github.com/divadcr) <sub>&#64;divadcr</sub> | **8** | 2 | <sub>Granada</sub> |
 | 333 | [Juan Carlos Rodríguez](https://github.com/juankaromo) <sub>&#64;juankaromo</sub> | **8** | 2 | <sub>Granada</sub> |
 | 334 | [Álvaro Martínez Novo](https://github.com/Novotendo) <sub>&#64;Novotendo</sub> | **8** | 1 | <sub>Granada</sub> |

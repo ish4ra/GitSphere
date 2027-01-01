@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:21bebcf3"},
 "termIndex": 1,
 "specIndex": 1,
-"active": {"term":"Czech Republic","kind":"organizations","queue":[{"metric":[0,3051],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T13:15:19.493Z","stats":{"splits":15,"leaves":15,"pages":15}},
+"active": {"term":"Czech Republic","kind":"organizations","queue":[{"metric":[0,381],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T13:15:19.493Z","stats":{"splits":18,"leaves":18,"pages":18}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":570,"pages":480,"accounts":20269},
+"stats": {"requests":576,"pages":483,"accounts":20271},
 "updatedAt": "2026-12-31T11:05:45.512Z"
 }

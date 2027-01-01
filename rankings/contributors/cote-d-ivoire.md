@@ -1032,9 +1032,9 @@
 | 196 | [Yann Clovis Assiri](https://github.com/Yann-26) <sub>&#64;Yann-26</sub> | **139** | 112 | 9 | 0 | 0 |
 | 197 | [Auceps-digital Dev](https://github.com/aucepsdev) <sub>&#64;aucepsdev</sub> | **139** | 98 | 39 | 0 | 0 |
 | 198 | [Didier Lobognon](https://github.com/didier-lobognon) <sub>&#64;didier-lobognon</sub> | **138** | 111 | 15 | 0 | 0 |
-| 199 | [IDRISS OLIVIER BADO](https://github.com/idrissbado) <sub>&#64;idrissbado</sub> | **136** | 89 | 13 | 0 | 1 |
-| 200 | [RoyalDev](https://github.com/AngeRoyal20) <sub>&#64;AngeRoyal20</sub> | **134** | 130 | 0 | 0 | 0 |
-| 201 | [Amos N&#39;cho](https://github.com/nchoamos216-cell) <sub>&#64;nchoamos216-cell</sub> | **132** | 122 | 0 | 0 | 0 |
+| 199 | [Amos N&#39;cho](https://github.com/nchoamos216-cell) <sub>&#64;nchoamos216-cell</sub> | **136** | 126 | 0 | 0 | 0 |
+| 200 | [IDRISS OLIVIER BADO](https://github.com/idrissbado) <sub>&#64;idrissbado</sub> | **136** | 89 | 13 | 0 | 1 |
+| 201 | [RoyalDev](https://github.com/AngeRoyal20) <sub>&#64;AngeRoyal20</sub> | **134** | 130 | 0 | 0 | 0 |
 | 202 | [Eudes Koffi](https://github.com/eudisville) <sub>&#64;eudisville</sub> | **132** | 121 | 0 | 0 | 0 |
 | 203 | [emmadal](https://github.com/emmadal) <sub>&#64;emmadal</sub> | **132** | 106 | 19 | 0 | 1 |
 | 204 | [Essoh Joel Othniel](https://github.com/joelessoh2006-hue) <sub>&#64;joelessoh2006-hue</sub> | **129** | 126 | 0 | 0 | 0 |
@@ -1142,9 +1142,9 @@
 | 298 | [Maxime](https://github.com/Conanyobi) <sub>&#64;Conanyobi</sub> | **80** | 78 | 0 | 0 | 0 |
 | 299 | [Jean lahoban](https://github.com/jeaneudes-lang) <sub>&#64;jeaneudes-lang</sub> | **80** | 63 | 14 | 0 | 0 |
 | 300 | [Koua Wilfried elvire](https://github.com/WillElvire) <sub>&#64;WillElvire</sub> | **80** | 52 | 0 | 0 | 0 |
-| 301 | [Samuel-Romaric](https://github.com/Samuel-Romaric) <sub>&#64;Samuel-Romaric</sub> | **79** | 76 | 0 | 0 | 0 |
-| 302 | [Hans Ariel Doh](https://github.com/HansDoh2404) <sub>&#64;HansDoh2404</sub> | **79** | 72 | 0 | 0 | 0 |
-| 303 | [BigZ2000](https://github.com/BigZ2000) <sub>&#64;BigZ2000</sub> | **79** | 38 | 39 | 0 | 0 |
+| 301 | [Hans Ariel Doh](https://github.com/HansDoh2404) <sub>&#64;HansDoh2404</sub> | **79** | 72 | 0 | 0 | 0 |
+| 302 | [BigZ2000](https://github.com/BigZ2000) <sub>&#64;BigZ2000</sub> | **79** | 38 | 39 | 0 | 0 |
+| 303 | [Samuel-Romaric](https://github.com/Samuel-Romaric) <sub>&#64;Samuel-Romaric</sub> | **78** | 75 | 0 | 0 | 0 |
 | 304 | [Zoumandrey Ange Désiré Boua](https://github.com/angedesire-boua) <sub>&#64;angedesire-boua</sub> | **78** | 69 | 0 | 0 | 0 |
 | 305 | [AGBA ODESSI RAOUL](https://github.com/CYBERAGBA) <sub>&#64;CYBERAGBA</sub> | **77** | 73 | 0 | 0 | 0 |
 | 306 | [Siaka Siahoue](https://github.com/siaka-s) <sub>&#64;siaka-s</sub> | **77** | 72 | 1 | 0 | 0 |
@@ -1216,20 +1216,20 @@
 | 372 | [GENIUS GROUPS](https://github.com/Genius-Groupsgit) <sub>&#64;Genius-Groupsgit</sub> | **56** | 36 | 9 | 0 | 0 |
 | 373 | [mooz king](https://github.com/moozkean) <sub>&#64;moozkean</sub> | **56** | 9 | 0 | 0 | 0 |
 | 374 | [Guy Roland Kalou Djollo](https://github.com/RosleStores) <sub>&#64;RosleStores</sub> | **56** | 0 | 0 | 0 | 0 |
-| 375 | [Ambroise Koffi](https://github.com/sabio27) <sub>&#64;sabio27</sub> | **55** | 43 | 0 | 0 | 0 |
-| 376 | [Mister G](https://github.com/Gerardtheeagle) <sub>&#64;Gerardtheeagle</sub> | **55** | 38 | 15 | 0 | 0 |
-| 377 | [Olivia Kouakou](https://github.com/ma-liv) <sub>&#64;ma-liv</sub> | **54** | 49 | 0 | 0 | 0 |
-| 378 | [Venceslas Malepoh Gore](https://github.com/venceslasgore52-cloud) <sub>&#64;venceslasgore52-cloud</sub> | **54** | 48 | 0 | 0 | 0 |
-| 379 | [Kehi Franck Hervé Wilfried](https://github.com/haldebarhan) <sub>&#64;haldebarhan</sub> | **54** | 36 | 16 | 0 | 0 |
-| 380 | [Jean David Gobey](https://github.com/hbdaz) <sub>&#64;hbdaz</sub> | **54** | 33 | 0 | 0 | 0 |
-| 381 | [Sunday OYENIYI](https://github.com/sunday-oyeniyi6) <sub>&#64;sunday-oyeniyi6</sub> | **54** | 30 | 9 | 0 | 11 |
-| 382 | [Patrick Adou](https://github.com/kanian) <sub>&#64;kanian</sub> | **53** | 50 | 1 | 0 | 0 |
-| 383 | [Touré Aboubakar](https://github.com/AboubakarT13) <sub>&#64;AboubakarT13</sub> | **53** | 50 | 0 | 0 | 0 |
-| 384 | [King Naej](https://github.com/kingnaej) <sub>&#64;kingnaej</sub> | **53** | 49 | 0 | 0 | 0 |
-| 385 | [Samuel Japhet Agoua](https://github.com/JaphetSamuel) <sub>&#64;JaphetSamuel</sub> | **53** | 48 | 0 | 0 | 0 |
-| 386 | [BEUGRE](https://github.com/shadowgarden-123) <sub>&#64;shadowgarden-123</sub> | **53** | 48 | 0 | 0 | 0 |
-| 387 | [Projets du Groupe PIGIER CI](https://github.com/projetpigier) <sub>&#64;projetpigier</sub> | **53** | 43 | 6 | 0 | 0 |
-| 388 | [Rodrigue S. Gandema](https://github.com/rodriguegandema) <sub>&#64;rodriguegandema</sub> | **53** | 43 | 0 | 0 | 0 |
+| 375 | [souna](https://github.com/qobxx) <sub>&#64;qobxx</sub> | **55** | 45 | 0 | 0 | 0 |
+| 376 | [Ambroise Koffi](https://github.com/sabio27) <sub>&#64;sabio27</sub> | **55** | 43 | 0 | 0 | 0 |
+| 377 | [Mister G](https://github.com/Gerardtheeagle) <sub>&#64;Gerardtheeagle</sub> | **55** | 38 | 15 | 0 | 0 |
+| 378 | [Olivia Kouakou](https://github.com/ma-liv) <sub>&#64;ma-liv</sub> | **54** | 49 | 0 | 0 | 0 |
+| 379 | [Venceslas Malepoh Gore](https://github.com/venceslasgore52-cloud) <sub>&#64;venceslasgore52-cloud</sub> | **54** | 48 | 0 | 0 | 0 |
+| 380 | [Kehi Franck Hervé Wilfried](https://github.com/haldebarhan) <sub>&#64;haldebarhan</sub> | **54** | 36 | 16 | 0 | 0 |
+| 381 | [Jean David Gobey](https://github.com/hbdaz) <sub>&#64;hbdaz</sub> | **54** | 33 | 0 | 0 | 0 |
+| 382 | [Sunday OYENIYI](https://github.com/sunday-oyeniyi6) <sub>&#64;sunday-oyeniyi6</sub> | **54** | 30 | 9 | 0 | 11 |
+| 383 | [Patrick Adou](https://github.com/kanian) <sub>&#64;kanian</sub> | **53** | 50 | 1 | 0 | 0 |
+| 384 | [Touré Aboubakar](https://github.com/AboubakarT13) <sub>&#64;AboubakarT13</sub> | **53** | 50 | 0 | 0 | 0 |
+| 385 | [King Naej](https://github.com/kingnaej) <sub>&#64;kingnaej</sub> | **53** | 49 | 0 | 0 | 0 |
+| 386 | [Samuel Japhet Agoua](https://github.com/JaphetSamuel) <sub>&#64;JaphetSamuel</sub> | **53** | 48 | 0 | 0 | 0 |
+| 387 | [BEUGRE](https://github.com/shadowgarden-123) <sub>&#64;shadowgarden-123</sub> | **53** | 48 | 0 | 0 | 0 |
+| 388 | [Projets du Groupe PIGIER CI](https://github.com/projetpigier) <sub>&#64;projetpigier</sub> | **53** | 43 | 6 | 0 | 0 |
 | 389 | [ZanaSiaka](https://github.com/ZanaSiaka) <sub>&#64;ZanaSiaka</sub> | **53** | 40 | 3 | 0 | 2 |
 | 390 | [Kamate Drissa Epitech](https://github.com/kamate-drissa-epitech) <sub>&#64;kamate-drissa-epitech</sub> | **52** | 44 | 0 | 0 | 1 |
 | 391 | [Joseph FRI](https://github.com/frijoseph) <sub>&#64;frijoseph</sub> | **52** | 41 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,527 of 1,686 discovered developers (159 awaiting measurement).
+- **Measured:** 1,529 of 1,686 discovered developers (157 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/JEscalanteGT"><img src="https://avatars.githubusercontent.com/u/6580850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JEscalanteGT"><b>Jorge Escalante</b></a><br><sub>&#64;JEscalanteGT</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">28</td>
 <td><sub>Quetzaltenango, Guatemala</sub></td>
 </tr>
@@ -839,7 +839,7 @@
 | 205 | [AlvaroGarcia1318](https://github.com/AlvaroG13191704) <sub>&#64;AlvaroG13191704</sub> | **23** | 53 | <sub>Guatemala</sub> |
 | 206 | [Hugo Estrada S.](https://github.com/hugoestradas) <sub>&#64;hugoestradas</sub> | **23** | 48 | <sub>Guatemala City</sub> |
 | 207 | [Pablo Andres Rodriguez Lima](https://github.com/PabloR03) <sub>&#64;PabloR03</sub> | **23** | 30 | <sub>Guatemala</sub> |
-| 208 | [Hugo Arias](https://github.com/shigerudev) <sub>&#64;shigerudev</sub> | **23** | 28 | <sub>Guatemala</sub> |
+| 208 | [Hugo Arias](https://github.com/shigerudev) <sub>&#64;shigerudev</sub> | **23** | 29 | <sub>Guatemala</sub> |
 | 209 | [Angel Cajas](https://github.com/angelboxes) <sub>&#64;angelboxes</sub> | **23** | 21 | <sub>Guatemala</sub> |
 | 210 | [Alexander Ramos](https://github.com/alxndrdiaz) <sub>&#64;alxndrdiaz</sub> | **23** | 14 | <sub>Guatemala</sub> |
 | 211 | [Régimen FEL SAT](https://github.com/fel-sat-gob-gt) <sub>&#64;fel-sat-gob-gt</sub> | **23** | 1 | <sub>Ciudad de Guatemala</sub> |

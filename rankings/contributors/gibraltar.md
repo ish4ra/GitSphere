@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/seo-saas-b2b"><img src="https://avatars.githubusercontent.com/u/258333426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seo-saas-b2b"><b>SEO SaaS B2B</b></a><br><sub>&#64;seo-saas-b2b · 1 followers</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/mcarlos137"><img src="https://avatars.githubusercontent.com/u/85806824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcarlos137"><b>Carlos Daniel Molina</b></a><br><sub>&#64;mcarlos137 · 0 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">20</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Vinnetou"><img src="https://avatars.githubusercontent.com/u/50320746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vinnetou"><b>Lukas Kloucek</b></a><br><sub>&#64;Vinnetou · 3 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">16</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth · 2 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
@@ -304,7 +313,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/0xJB-dev"><img src="https://avatars.githubusercontent.com/u/304675799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xJB-dev"><b>JB</b></a><br><sub>&#64;0xJB-dev · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
@@ -313,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/ZB3Z-Gibraltar"><img src="https://avatars.githubusercontent.com/u/250412024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZB3Z-Gibraltar"><b>Steve</b></a><br><sub>&#64;ZB3Z-Gibraltar · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/marcoscholz"><img src="https://avatars.githubusercontent.com/u/46316366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcoscholz"><b>Marco Scholz</b></a><br><sub>&#64;marcoscholz · 2 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">6</td>
@@ -331,7 +340,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/nutmix"><img src="https://avatars.githubusercontent.com/u/5080942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nutmix"><b>Simon</b></a><br><sub>&#64;nutmix · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
@@ -340,7 +349,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/vishco"><img src="https://avatars.githubusercontent.com/u/209035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vishco"><b>Vishal Patel</b></a><br><sub>&#64;vishco · 11 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">5</td>
@@ -349,7 +358,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/CaiLiKun-x"><img src="https://avatars.githubusercontent.com/u/102935253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CaiLiKun-x"><b>CaiLiKun-x</b></a><br><sub>&#64;CaiLiKun-x · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/riffdr"><img src="https://avatars.githubusercontent.com/u/4801218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riffdr"><b>riffdr</b></a><br><sub>&#64;riffdr · 0 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Fenicio"><img src="https://avatars.githubusercontent.com/u/3343187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fenicio"><b>Guillermo G C</b></a><br><sub>&#64;Fenicio · 31 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
@@ -376,19 +385,10 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Ahidlop"><img src="https://avatars.githubusercontent.com/u/145803894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahidlop"><b>Ahidlop</b></a><br><sub>&#64;Ahidlop · 1 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/seo-saas-b2b"><img src="https://avatars.githubusercontent.com/u/258333426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seo-saas-b2b"><b>SEO SaaS B2B</b></a><br><sub>&#64;seo-saas-b2b · 1 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -785,8 +785,8 @@
 | 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |
 | 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #16 |
 | 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **6** | #9 |
-| 9 | [Marco Scholz](https://github.com/marcoscholz) <sub>&#64;marcoscholz</sub> | **5** | #34 |
-| 10 | [Simon](https://github.com/nutmix) <sub>&#64;nutmix</sub> | **4** | #35 |
+| 9 | [Marco Scholz](https://github.com/marcoscholz) <sub>&#64;marcoscholz</sub> | **5** | #35 |
+| 10 | [Simon](https://github.com/nutmix) <sub>&#64;nutmix</sub> | **4** | #36 |
 
 </details>
 

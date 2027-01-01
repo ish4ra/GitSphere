@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/vantablade-ai"><img src="https://avatars.githubusercontent.com/u/227054941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vantablade-ai"><b>McCallum Clarke</b></a><br><sub>&#64;vantablade-ai · 0 followers</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">101</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/AdamVWood"><img src="https://avatars.githubusercontent.com/u/79604223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamVWood"><b>Adam Wood</b></a><br><sub>&#64;AdamVWood · 0 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">103</td>
@@ -223,19 +232,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/kernrocke"><img src="https://avatars.githubusercontent.com/u/44078438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kernrocke"><b>Kern Rocke</b></a><br><sub>&#64;kernrocke · 9 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">101</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><a href="https://github.com/vantablade-ai"><img src="https://avatars.githubusercontent.com/u/227054941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vantablade-ai"><b>McCallum Clarke</b></a><br><sub>&#64;vantablade-ai · 0 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">96</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

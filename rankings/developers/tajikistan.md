@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Abubakr7"><img src="https://avatars.githubusercontent.com/u/33040137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abubakr7"><b>Abubakr Juraev</b></a><br><sub>&#64;Abubakr7</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">19</td>
 <td><sub>Dushanbe Tajikistan</sub></td>
 </tr>

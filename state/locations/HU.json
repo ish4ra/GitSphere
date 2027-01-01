@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:00:43.942Z",
 "terms": {"count":153,"fingerprint":"153:398facee"},
-"termIndex": 7,
-"specIndex": 0,
-"active": {"term":"Magyarország","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2027-01-01T02:13:59.847Z","stats":{"pages":2}},
+"termIndex": 8,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":564,"pages":487,"accounts":20839},
-"updatedAt": "2027-01-01T02:13:59.847Z"
+"stats": {"requests":570,"pages":493,"accounts":21057},
+"updatedAt": "2027-01-01T04:20:22.541Z"
 }
