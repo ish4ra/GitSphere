@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/lepture"><img src="https://avatars.githubusercontent.com/u/290496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lepture"><b>Hsiaoming Yang</b></a><br><sub>&#64;lepture</sub></td>
-<td align="right"><b>8,838</b></td>
+<td align="right"><b>8,839</b></td>
 <td align="right">192</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/TaroYamada08"><img src="https://avatars.githubusercontent.com/u/26717838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaroYamada08"><b>Taro Yamada</b></a><br><sub>&#64;TaroYamada08</sub></td>
-<td align="right"><b>3,943</b></td>
+<td align="right"><b>3,941</b></td>
 <td align="right">194</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -913,7 +913,7 @@
 | 271 | [Dream Hunter](https://github.com/dreamhunter2333) <sub>&#64;dreamhunter2333</sub> | **628** | 123 | <sub>Tokyo</sub> |
 | 272 | [Shunsuke Suzuki](https://github.com/suzuki-shunsuke) <sub>&#64;suzuki-shunsuke</sub> | **627** | 515 | <sub>Tokyo, Japan</sub> |
 | 273 | [CJ](https://github.com/cj1128) <sub>&#64;cj1128</sub> | **627** | 85 | <sub>Tokyo, Japan</sub> |
-| 274 | [JF Bastien](https://github.com/jfbastien) <sub>&#64;jfbastien</sub> | **626** | 71 | <sub>Tokyo, Japan</sub> |
+| 274 | [JF Bastien](https://github.com/jfbastien) <sub>&#64;jfbastien</sub> | **627** | 71 | <sub>Tokyo, Japan</sub> |
 | 275 | [Yusuke Yamamoto](https://github.com/yusuke) <sub>&#64;yusuke</sub> | **625** | 174 | <sub>Tokyo, Japan</sub> |
 | 276 | [Soichiro Kashima](https://github.com/ksoichiro) <sub>&#64;ksoichiro</sub> | **625** | 114 | <sub>Japan</sub> |
 | 277 | [Jamie Birch](https://github.com/shirakaba) <sub>&#64;shirakaba</sub> | **623** | 211 | <sub>Tokyo, Japan</sub> |
@@ -954,9 +954,9 @@
 | 312 | [Koudai Aono](https://github.com/koxudaxi) <sub>&#64;koxudaxi</sub> | **573** | 87 | <sub>Tokyo, Japan</sub> |
 | 313 | [Christian Oliff](https://github.com/coliff) <sub>&#64;coliff</sub> | **568** | 316 | <sub>Osaka, Japan</sub> |
 | 314 | [Elle Kasai](https://github.com/ellekasai) <sub>&#64;ellekasai</sub> | **568** | 17 | <sub>Ehime, Japan</sub> |
-| 315 | [Astro&#95;Dev](https://github.com/AstroLogics) <sub>&#64;AstroLogics</sub> | **565** | 22 | <sub>Japan</sub> |
-| 316 | [mio-dokuhaki](https://github.com/mio-dokuhaki) <sub>&#64;mio-dokuhaki</sub> | **565** | 18 | <sub>Kurume city , Fukuoka Pref. , J…</sub> |
-| 317 | [Yuichi Tateno (secon)](https://github.com/hotchpotch) <sub>&#64;hotchpotch</sub> | **564** | 189 | <sub>Japan</sub> |
+| 315 | [Yuichi Tateno (secon)](https://github.com/hotchpotch) <sub>&#64;hotchpotch</sub> | **565** | 189 | <sub>Japan</sub> |
+| 316 | [Astro&#95;Dev](https://github.com/AstroLogics) <sub>&#64;AstroLogics</sub> | **565** | 22 | <sub>Japan</sub> |
+| 317 | [mio-dokuhaki](https://github.com/mio-dokuhaki) <sub>&#64;mio-dokuhaki</sub> | **565** | 18 | <sub>Kurume city , Fukuoka Pref. , J…</sub> |
 | 318 | [Yusuke Konishi](https://github.com/konifar) <sub>&#64;konifar</sub> | **564** | 153 | <sub>Tokyo Japan</sub> |
 | 319 | [shirou](https://github.com/shirou) <sub>&#64;shirou</sub> | **560** | 175 | <sub>Tokyo</sub> |
 | 320 | [TopDev](https://github.com/top0910) <sub>&#64;top0910</sub> | **560** | 14 | <sub>Tokyo, Japan</sub> |
@@ -1441,9 +1441,9 @@
 | 783 | [Yii](https://github.com/forehalo) <sub>&#64;forehalo</sub> | **278** | 3 | <sub>Tokyo</sub> |
 | 784 | [Hibariya](https://github.com/hibariya) <sub>&#64;hibariya</sub> | **277** | 120 | <sub>Tokyo, Japan</sub> |
 | 785 | [kaizen&#95;nagoya](https://github.com/kaizen-nagoya) <sub>&#64;kaizen-nagoya</sub> | **277** | 83 | <sub>Nagoya, Japan</sub> |
-| 786 | [Masayuki Iwai](https://github.com/miyabi) <sub>&#64;miyabi</sub> | **277** | 68 | <sub>Tokyo</sub> |
-| 787 | [Satoki](https://github.com/satoki) <sub>&#64;satoki</sub> | **277** | 29 | <sub>Japan</sub> |
-| 788 | [dai](https://github.com/dai) <sub>&#64;dai</sub> | **276** | 315 | <sub>IKEBUKURO tokyo</sub> |
+| 786 | [Satoki](https://github.com/satoki) <sub>&#64;satoki</sub> | **277** | 29 | <sub>Japan</sub> |
+| 787 | [dai](https://github.com/dai) <sub>&#64;dai</sub> | **276** | 315 | <sub>IKEBUKURO tokyo</sub> |
+| 788 | [Masayuki Iwai](https://github.com/miyabi) <sub>&#64;miyabi</sub> | **276** | 68 | <sub>Tokyo</sub> |
 | 789 | [Hiroyuki Sato](https://github.com/shspage) <sub>&#64;shspage</sub> | **276** | 13 | <sub>Tokyo</sub> |
 | 790 | [Kenji Urushima](https://github.com/kjur) <sub>&#64;kjur</sub> | **275** | 41 | <sub>Tokyo, Japan</sub> |
 | 791 | [Tadashi Amano](https://github.com/shinobi8894) <sub>&#64;shinobi8894</sub> | **275** | 16 | <sub>Japan</sub> |

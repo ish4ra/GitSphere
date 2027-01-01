@@ -346,22 +346,22 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/theodevrwanda"><img src="https://avatars.githubusercontent.com/u/225082050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodevrwanda"><b>Theogene Iradukunda</b></a><br><sub>&#64;theodevrwanda</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">10</td>
+<td><sub>Kigali, Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/gabayae"><img src="https://avatars.githubusercontent.com/u/18553208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabayae"><b>Yaé Ulrich Gaba</b></a><br><sub>&#64;gabayae</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">42</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><a href="https://github.com/theodevrwanda"><img src="https://avatars.githubusercontent.com/u/225082050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theodevrwanda"><b>Theogene Iradukunda</b></a><br><sub>&#64;theodevrwanda</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">10</td>
-<td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
 <td align="right">49</td>
 <td><a href="https://github.com/BreyeFoka"><img src="https://avatars.githubusercontent.com/u/69438102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BreyeFoka"><b>Breye Foka Lagloire</b></a><br><sub>&#64;BreyeFoka</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">34</td>
 <td><sub>Rwanda</sub></td>
 </tr>
@@ -852,7 +852,7 @@
 | 218 | [Kwitonda Sam Divin](https://github.com/SamDivin) <sub>&#64;SamDivin</sub> | **50** | 24 | <sub>Kigali City, Rwanda</sub> |
 | 219 | [NDE HURICH DILAN](https://github.com/Nde-Dilan) <sub>&#64;Nde-Dilan</sub> | **49** | 136 | <sub>Kigali, Rwanda</sub> |
 | 220 | [Bahati zirimwabagabo](https://github.com/zbahati) <sub>&#64;zbahati</sub> | **49** | 120 | <sub>RWANDA, GISENYI CITY</sub> |
-| 221 | [Samuel Mbabhazi](https://github.com/samuelmbabhazi) <sub>&#64;samuelmbabhazi</sub> | **49** | 74 | <sub>Rwanda</sub> |
+| 221 | [Samuel Mbabhazi](https://github.com/samuelmbabhazi) <sub>&#64;samuelmbabhazi</sub> | **49** | 84 | <sub>Rwanda</sub> |
 | 222 | [Don Tresor](https://github.com/Don-tresor05) <sub>&#64;Don-tresor05</sub> | **49** | 53 | <sub>Kigali</sub> |
 | 223 | [Ephraim Mulilo](https://github.com/ephraim17) <sub>&#64;ephraim17</sub> | **49** | 39 | <sub>Kigali, Rwanda</sub> |
 | 224 | [Igor IHIMBAZWE](https://github.com/igorihimbazwe) <sub>&#64;igorihimbazwe</sub> | **49** | 12 | <sub>Rwanda</sub> |

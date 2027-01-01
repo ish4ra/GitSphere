@@ -404,7 +404,7 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/ifarbod"><img src="https://avatars.githubusercontent.com/u/4181752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifarbod"><b>iFarbod</b></a><br><sub>&#64;ifarbod · 133 followers</sub></td>
+<td><a href="https://github.com/ifarbod"><img src="https://avatars.githubusercontent.com/u/4181752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ifarbod"><b>iFarbod</b></a><br><sub>&#64;ifarbod · 132 followers</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">274</td>
 <td align="right">10</td>

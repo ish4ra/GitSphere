@@ -458,121 +458,121 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/kwanganton"><img src="https://avatars.githubusercontent.com/u/55817102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwanganton"><b>Anton Kwang</b></a><br><sub>&#64;kwanganton</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">21</td>
+<td><sub>Guyana</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/nickelcy"><img src="https://avatars.githubusercontent.com/u/103332853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nickelcy"><b>Nickelcy Francois</b></a><br><sub>&#64;nickelcy</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/somenewbie17"><img src="https://avatars.githubusercontent.com/u/171102343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/somenewbie17"><b>Damethri George</b></a><br><sub>&#64;somenewbie17</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">16</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/christulsi"><img src="https://avatars.githubusercontent.com/u/7409482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christulsi"><b>Chris Tulsi</b></a><br><sub>&#64;christulsi</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/le-travie"><img src="https://avatars.githubusercontent.com/u/30028610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/le-travie"><b>Jaime Kingston</b></a><br><sub>&#64;le-travie</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Georgetown, Guyana, S.A.</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/davidkothapally"><img src="https://avatars.githubusercontent.com/u/51866673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidkothapally"><b>David Kothapally</b></a><br><sub>&#64;davidkothapally</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/scaple99"><img src="https://avatars.githubusercontent.com/u/26511109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scaple99"><b>Shemroy Caple</b></a><br><sub>&#64;scaple99</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Soesdyke, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/basudevsingh18"><img src="https://avatars.githubusercontent.com/u/44095091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/basudevsingh18"><b>Basudev Singh</b></a><br><sub>&#64;basudevsingh18</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Philmojii"><img src="https://avatars.githubusercontent.com/u/43653952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philmojii"><b>Phil</b></a><br><sub>&#64;Philmojii</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Geo, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/tygacutting"><img src="https://avatars.githubusercontent.com/u/44910363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tygacutting"><b>Jonathan Cutting</b></a><br><sub>&#64;tygacutting</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>Georgetown, Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/DeadPixelInc"><img src="https://avatars.githubusercontent.com/u/47705156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeadPixelInc"><b>Dead Pixel Inc.</b></a><br><sub>&#64;DeadPixelInc</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/yuhuhb"><img src="https://avatars.githubusercontent.com/u/49786786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuhuhb"><b>Nidiquim Nukidu</b></a><br><sub>&#64;yuhuhb</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/mrLinks"><img src="https://avatars.githubusercontent.com/u/47941734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrLinks"><b>Mr.Links</b></a><br><sub>&#64;mrLinks</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/zer0bytz"><img src="https://avatars.githubusercontent.com/u/37600794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zer0bytz"><b>Nash Ragoobeer</b></a><br><sub>&#64;zer0bytz</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>Anna Regina, Essequibo, Region #2, Guyana, SA</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/craig-sul"><img src="https://avatars.githubusercontent.com/u/105022805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craig-sul"><b>Craig Sullivan</b></a><br><sub>&#64;craig-sul</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/wastelandcyberpunk"><img src="https://avatars.githubusercontent.com/u/211016288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wastelandcyberpunk"><b>alleycatto</b></a><br><sub>&#64;wastelandcyberpunk</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>cookie run area or party island if not w/ frien…</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/aG00Dtime"><img src="https://avatars.githubusercontent.com/u/77511476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aG00Dtime"><b>David Henry</b></a><br><sub>&#64;aG00Dtime</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">42</td>
-<td><sub>Guyana</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/kwanganton"><img src="https://avatars.githubusercontent.com/u/55817102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwanganton"><b>Anton Kwang</b></a><br><sub>&#64;kwanganton</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">21</td>
 <td><sub>Guyana</sub></td>
 </tr>
 <tr>

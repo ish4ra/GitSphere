@@ -757,7 +757,7 @@
 | 123 | [Shehab Ali Tweel](https://github.com/shahoob) <sub>&#64;shahoob</sub> | **19** | 52 | <sub>Tripoli, Libya</sub> |
 | 124 | [sufyan belhaj](https://github.com/sufyanbel) <sub>&#64;sufyanbel</sub> | **19** | 20 | <sub>Libya</sub> |
 | 125 | [Faisal Faraj](https://github.com/FaisalFaraj) <sub>&#64;FaisalFaraj</sub> | **19** | 12 | <sub>Libya</sub> |
-| 126 | [Ramadan Osama Swedik](https://github.com/Ramadan-Swedik) <sub>&#64;Ramadan-Swedik</sub> | **19** | 12 | <sub>Libya, Benghazi</sub> |
+| 126 | [Ramadan Osama Swedik](https://github.com/Ramadan-Swedik) <sub>&#64;Ramadan-Swedik</sub> | **19** | 11 | <sub>Libya, Benghazi</sub> |
 | 127 | [malek awedan](https://github.com/malekaweden) <sub>&#64;malekaweden</sub> | **19** | 9 | <sub>Tripoli- Libya</sub> |
 | 128 | [Reema Omar](https://github.com/rema17) <sub>&#64;rema17</sub> | **19** | 8 | <sub>Libya</sub> |
 | 129 | [Saif-Alislam Dekna](https://github.com/sdekna) <sub>&#64;sdekna</sub> | **19** | 6 | <sub>Janzur, Libya</sub> |
@@ -788,7 +788,7 @@
 | 154 | [Emad Bushofa](https://github.com/EmadAbushofa) <sub>&#64;EmadAbushofa</sub> | **16** | 4 | <sub>Tripoli, Libya</sub> |
 | 155 | [Murad AlBarki](https://github.com/MuradAlBarki) <sub>&#64;MuradAlBarki</sub> | **16** | 1 | <sub>Tripoli - Libya</sub> |
 | 156 | [Salem Aljebaly](https://github.com/salemaljebaly) <sub>&#64;salemaljebaly</sub> | **15** | 57 | <sub>Libya</sub> |
-| 157 | [Makhlwf](https://github.com/makhlwf) <sub>&#64;makhlwf</sub> | **15** | 45 | <sub>Libya</sub> |
+| 157 | [Makhlwf](https://github.com/makhlwf) <sub>&#64;makhlwf</sub> | **15** | 46 | <sub>Libya</sub> |
 | 158 | [Mohamed Zawi](https://github.com/ZaaWi) <sub>&#64;ZaaWi</sub> | **15** | 32 | <sub>Tripoli, Libya</sub> |
 | 159 | [Hamza Hamruni](https://github.com/hamzahamruni) <sub>&#64;hamzahamruni</sub> | **15** | 12 | <sub>Libya - Tripoli</sub> |
 | 160 | [Moatasem La Kremed](https://github.com/Kremed) <sub>&#64;Kremed</sub> | **15** | 12 | <sub>libya</sub> |

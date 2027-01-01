@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/dannote"><img src="https://avatars.githubusercontent.com/u/2206583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannote"><b>Danila Poyarkov</b></a><br><sub>&#64;dannote</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>430</b></td>
 <td align="right">127</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/MkrtichSargsyan"><img src="https://avatars.githubusercontent.com/u/31889642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MkrtichSargsyan"><b>Mkrtich Sargsyan</b></a><br><sub>&#64;MkrtichSargsyan</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">68</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -747,7 +747,7 @@
 | 113 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **65** | 1 | <sub>Yerevan, Armenia</sub> |
 | 114 | [Pavel Makarenko](https://github.com/m1ome) <sub>&#64;m1ome</sub> | **64** | 165 | <sub>Armenia, Yerevan</sub> |
 | 115 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **62** | 55 | <sub>Armenia, Yerevan</sub> |
-| 116 | [Sergey Volnushkin](https://github.com/sergeywave) <sub>&#64;sergeywave</sub> | **62** | 19 | <sub>Armenia, Yerevan</sub> |
+| 116 | [Sergey Volnushkin](https://github.com/sergeywave) <sub>&#64;sergeywave</sub> | **60** | 19 | <sub>Armenia, Yerevan</sub> |
 | 117 | [Gurgen Rubinyan](https://github.com/armjscom) <sub>&#64;armjscom</sub> | **60** | 1 | <sub>Yerevan, Armenia</sub> |
 | 118 | [Sergey Koshelev](https://github.com/skoshelev) <sub>&#64;skoshelev</sub> | **59** | 7 | <sub>Armenia</sub> |
 | 119 | [Denis Savitskiy](https://github.com/sadfuzzy) <sub>&#64;sadfuzzy</sub> | **58** | 112 | <sub>Yerevan, Armenia</sub> |
@@ -1337,10 +1337,10 @@
 | 687 | [Vahe Barseghyan](https://github.com/vaahe) <sub>&#64;vaahe</sub> | **13** | 37 | <sub>Yerevan, Armenia</sub> |
 | 688 | [Ashot Gharakeshishyan](https://github.com/Ashot1995) <sub>&#64;Ashot1995</sub> | **13** | 36 | <sub>Yerevan</sub> |
 | 689 | [Babken Vardanyan](https://github.com/axper) <sub>&#64;axper</sub> | **13** | 35 | <sub>Yerevan, Armenia</sub> |
-| 690 | [Tigran Yavroyan](https://github.com/TigranYavroyan) <sub>&#64;TigranYavroyan</sub> | **13** | 35 | <sub>Yerevan, Armenia</sub> |
-| 691 | [Evgeniy Ilinykh](https://github.com/Jarlosh) <sub>&#64;Jarlosh</sub> | **13** | 34 | <sub>Armenia, Yerevan</sub> |
-| 692 | [Edward Stepainan](https://github.com/EdwardStepanian) <sub>&#64;EdwardStepanian</sub> | **13** | 33 | <sub>Armenia</sub> |
-| 693 | [Pavel Bragin](https://github.com/pabragin) <sub>&#64;pabragin</sub> | **13** | 32 | <sub>Armenia, Yerevan</sub> |
+| 690 | [Pavel Bragin](https://github.com/pabragin) <sub>&#64;pabragin</sub> | **13** | 35 | <sub>Armenia, Yerevan</sub> |
+| 691 | [Tigran Yavroyan](https://github.com/TigranYavroyan) <sub>&#64;TigranYavroyan</sub> | **13** | 35 | <sub>Yerevan, Armenia</sub> |
+| 692 | [Evgeniy Ilinykh](https://github.com/Jarlosh) <sub>&#64;Jarlosh</sub> | **13** | 34 | <sub>Armenia, Yerevan</sub> |
+| 693 | [Edward Stepainan](https://github.com/EdwardStepanian) <sub>&#64;EdwardStepanian</sub> | **13** | 33 | <sub>Armenia</sub> |
 | 694 | [Mane Stepanyan](https://github.com/ManeStepanyan) <sub>&#64;ManeStepanyan</sub> | **13** | 31 | <sub>Yerevan, Armenia</sub> |
 | 695 | [Arthur Sahakyan](https://github.com/Feghal) <sub>&#64;Feghal</sub> | **13** | 30 | <sub>Yerevan, Armenia</sub> |
 | 696 | [Aram Vardanyan](https://github.com/Aram-Vn) <sub>&#64;Aram-Vn</sub> | **13** | 29 | <sub>Yerevan, Armenia</sub> |

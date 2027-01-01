@@ -783,12 +783,12 @@
 | 149 | [Jean Carlos Reyes Encarnación](https://github.com/Z3r0J) <sub>&#64;Z3r0J</sub> | **39** | 60 | <sub>Dominican Republic</sub> |
 | 150 | [William Marcel Cabrera Santana](https://github.com/williamcabrera4) <sub>&#64;williamcabrera4</sub> | **39** | 18 | <sub>Dominican Republic</sub> |
 | 151 | [Edward Brito Diaz](https://github.com/Edwardb11) <sub>&#64;Edwardb11</sub> | **38** | 82 | <sub>Cutupu, La Vega, Dominican Repu…</sub> |
-| 152 | [Cristal Tavárez](https://github.com/CristalpyC) <sub>&#64;CristalpyC</sub> | **38** | 35 | <sub>Dominican Republic</sub> |
-| 153 | [Flainn](https://github.com/Starmapo) <sub>&#64;Starmapo</sub> | **38** | 34 | <sub>Dominican Republic</sub> |
-| 154 | [Pablo Oyarzo](https://github.com/PabloOyarzo) <sub>&#64;PabloOyarzo</sub> | **38** | 17 | <sub>Dominican Republic</sub> |
-| 155 | [Manuel Cepeda](https://github.com/mecm1993) <sub>&#64;mecm1993</sub> | **38** | 8 | <sub>Dominican Republic</sub> |
-| 156 | [Amelia](https://github.com/amycatgirl) <sub>&#64;amycatgirl</sub> | **37** | 52 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 157 | [Roberto](https://github.com/errrzarrr) <sub>&#64;errrzarrr</sub> | **37** | 39 | <sub>Dominican Republic</sub> |
+| 152 | [Flainn](https://github.com/Starmapo) <sub>&#64;Starmapo</sub> | **38** | 34 | <sub>Dominican Republic</sub> |
+| 153 | [Pablo Oyarzo](https://github.com/PabloOyarzo) <sub>&#64;PabloOyarzo</sub> | **38** | 17 | <sub>Dominican Republic</sub> |
+| 154 | [Manuel Cepeda](https://github.com/mecm1993) <sub>&#64;mecm1993</sub> | **38** | 8 | <sub>Dominican Republic</sub> |
+| 155 | [Amelia](https://github.com/amycatgirl) <sub>&#64;amycatgirl</sub> | **37** | 52 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 156 | [Roberto](https://github.com/errrzarrr) <sub>&#64;errrzarrr</sub> | **37** | 39 | <sub>Dominican Republic</sub> |
+| 157 | [Cristal Tavárez](https://github.com/CristalpyC) <sub>&#64;CristalpyC</sub> | **37** | 35 | <sub>Dominican Republic</sub> |
 | 158 | [Marcos Susaña](https://github.com/socram03) <sub>&#64;socram03</sub> | **37** | 24 | <sub>Dominican Republic</sub> |
 | 159 | [Sinver Vladimir Aguilo Flores](https://github.com/savaf) <sub>&#64;savaf</sub> | **37** | 21 | <sub>Dominican Republic</sub> |
 | 160 | [Christopher Jr. Vivieca Ramos](https://github.com/cvivieca) <sub>&#64;cvivieca</sub> | **37** | 1 | <sub>Dominican Republic</sub> |

@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Aseelkhanfar19"><img src="https://avatars.githubusercontent.com/u/57755284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aseelkhanfar19"><b>ASEEL</b></a><br><sub>&#64;Aseelkhanfar19</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">9</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -1461,10 +1461,10 @@
 | 803 | [HalaAlmomanii](https://github.com/HalaAlmomanii) <sub>&#64;HalaAlmomanii</sub> | **12** | 43 | <sub>Jordan-Amman</sub> |
 | 804 | [Ali Mohammad](https://github.com/AliMohammad420) <sub>&#64;AliMohammad420</sub> | **12** | 41 | <sub>Jordan</sub> |
 | 805 | [Ahmad Alawneh](https://github.com/Ahmad-Alawneh99) <sub>&#64;Ahmad-Alawneh99</sub> | **12** | 39 | <sub>Amman, Jordan</sub> |
-| 806 | [Mohammed Alzoubi](https://github.com/Alz3bi) <sub>&#64;Alz3bi</sub> | **12** | 36 | <sub>Jordan</sub> |
-| 807 | [Farah Yasin](https://github.com/FarrahYasin) <sub>&#64;FarrahYasin</sub> | **12** | 36 | <sub>Jordan</sub> |
-| 808 | [Djnd](https://github.com/voanhbendjnd) <sub>&#64;voanhbendjnd</sub> | **12** | 36 | <sub>Amazon in Amman, Jordan</sub> |
-| 809 | [Abdelrahman Shaheen](https://github.com/abdarahman-shaheen) <sub>&#64;abdarahman-shaheen</sub> | **12** | 35 | <sub>Amman</sub> |
+| 806 | [Abdelrahman Shaheen](https://github.com/abdarahman-shaheen) <sub>&#64;abdarahman-shaheen</sub> | **12** | 36 | <sub>Amman</sub> |
+| 807 | [Mohammed Alzoubi](https://github.com/Alz3bi) <sub>&#64;Alz3bi</sub> | **12** | 36 | <sub>Jordan</sub> |
+| 808 | [Farah Yasin](https://github.com/FarrahYasin) <sub>&#64;FarrahYasin</sub> | **12** | 36 | <sub>Jordan</sub> |
+| 809 | [Djnd](https://github.com/voanhbendjnd) <sub>&#64;voanhbendjnd</sub> | **12** | 36 | <sub>Amazon in Amman, Jordan</sub> |
 | 810 | [Osama AlQudah](https://github.com/BasicPixel) <sub>&#64;BasicPixel</sub> | **12** | 33 | <sub>Amman, Jordan</sub> |
 | 811 | [Bashar Ayyash](https://github.com/yabasha) <sub>&#64;yabasha</sub> | **12** | 32 | <sub>Amman</sub> |
 | 812 | [Omar Abed](https://github.com/OmarAbed16) <sub>&#64;OmarAbed16</sub> | **12** | 30 | <sub>Amman, Jordan</sub> |
@@ -1593,8 +1593,8 @@
 | 935 | [Abbas Al Khalifa](https://github.com/info-devf5r) <sub>&#64;info-devf5r</sub> | **10** | 40 | <sub>Jordan</sub> |
 | 936 | [AlOrayb](https://github.com/Orayb-AlSmadi) <sub>&#64;Orayb-AlSmadi</sub> | **10** | 40 | <sub>Jordan - Amman</sub> |
 | 937 | [Yazeed Mshayekh](https://github.com/yazeedmshayekh2) <sub>&#64;yazeedmshayekh2</sub> | **10** | 40 | <sub>Amman, Jordan</sub> |
-| 938 | [Ali Herzalla](https://github.com/AliHerzalla) <sub>&#64;AliHerzalla</sub> | **10** | 38 | <sub>Amman-Jordan</sub> |
-| 939 | [Talal Jaber](https://github.com/Talaljaber) <sub>&#64;Talaljaber</sub> | **10** | 38 | <sub>amman</sub> |
+| 938 | [Talal Jaber](https://github.com/Talaljaber) <sub>&#64;Talaljaber</sub> | **10** | 39 | <sub>amman</sub> |
+| 939 | [Ali Herzalla](https://github.com/AliHerzalla) <sub>&#64;AliHerzalla</sub> | **10** | 38 | <sub>Amman-Jordan</sub> |
 | 940 | [Zaid Sallam](https://github.com/zaidsallam10) <sub>&#64;zaidsallam10</sub> | **10** | 34 | <sub>Jordan-Amman</sub> |
 | 941 | [Rami Abu Kishk](https://github.com/Sherlock-holmes1029) <sub>&#64;Sherlock-holmes1029</sub> | **10** | 33 | <sub>Amman, Jordan</sub> |
 | 942 | [Yasser Kassem](https://github.com/YasserKassem989979) <sub>&#64;YasserKassem989979</sub> | **10** | 33 | <sub>Jordan</sub> |
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,345 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 64 of 106 in round 1.
+- **Location discovery:** term 67 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

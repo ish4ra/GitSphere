@@ -6,11 +6,11 @@
 "terms": {"count":32,"fingerprint":"32:8f1379ee"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Fiji","kind":"users","queue":[{"metric":[0,1562500],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:10:43.185Z","stats":{"splits":6,"leaves":6,"pages":6}},
+"active": {"term":"Fiji","kind":"users","queue":[{"metric":[0,195312],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:10:43.185Z","stats":{"splits":9,"leaves":9,"pages":9}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T22:05:01.853Z","completedAt":"2026-12-18T11:09:13.073Z","terms":32,"unresolved":0}
 ],
-"stats": {"requests":153,"pages":120,"accounts":1378},
+"stats": {"requests":159,"pages":123,"accounts":1378},
 "updatedAt": "2026-12-18T11:09:13.073Z"
 }

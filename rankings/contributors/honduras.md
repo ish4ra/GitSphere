@@ -991,23 +991,23 @@
 | 155 | [Javier Flores](https://github.com/Javier-Eduardo-Flores) <sub>&#64;Javier-Eduardo-Flores</sub> | **183** | 126 | 53 | 0 | 0 |
 | 156 | [nelson-ricardo](https://github.com/nelson-ricardo) <sub>&#64;nelson-ricardo</sub> | **182** | 176 | 3 | 0 | 0 |
 | 157 | [EDUARDO MAURICIO AVILA BONILLA](https://github.com/Emavilab) <sub>&#64;Emavilab</sub> | **174** | 171 | 0 | 0 | 0 |
-| 158 | [Thais Alvarenga](https://github.com/ThaisAlvarenga) <sub>&#64;ThaisAlvarenga</sub> | **174** | 126 | 6 | 0 | 36 |
-| 159 | [Allan Villatoro](https://github.com/allanvillatoro) <sub>&#64;allanvillatoro</sub> | **173** | 141 | 31 | 0 | 0 |
-| 160 | [Carlos Sorto](https://github.com/SortOmega) <sub>&#64;SortOmega</sub> | **172** | 163 | 0 | 0 | 2 |
-| 161 | [Marcelo Martínez](https://github.com/marcelomrtnz) <sub>&#64;marcelomrtnz</sub> | **172** | 131 | 36 | 0 | 0 |
-| 162 | [José Miguel](https://github.com/josemiguel28) <sub>&#64;josemiguel28</sub> | **171** | 164 | 1 | 0 | 0 |
-| 163 | [Victor Ramirez](https://github.com/Vicra) <sub>&#64;Vicra</sub> | **170** | 162 | 0 | 0 | 0 |
-| 164 | [Serlis Maldonado](https://github.com/serlismaldonado) <sub>&#64;serlismaldonado</sub> | **167** | 142 | 11 | 0 | 0 |
-| 165 | [AE9](https://github.com/SevenDogsNTwoCats) <sub>&#64;SevenDogsNTwoCats</sub> | **166** | 165 | 0 | 0 | 0 |
-| 166 | [Diego Montoya](https://github.com/DiegoMD4) <sub>&#64;DiegoMD4</sub> | **165** | 156 | 4 | 0 | 0 |
-| 167 | [Controlador de Inventarios](https://github.com/BiaHonduras) <sub>&#64;BiaHonduras</sub> | **164** | 157 | 0 | 0 | 0 |
-| 168 | [Gabriel S. L](https://github.com/gaboelnuevo) <sub>&#64;gaboelnuevo</sub> | **164** | 131 | 33 | 0 | 0 |
-| 169 | [Jesuar López](https://github.com/jesdav18) <sub>&#64;jesdav18</sub> | **164** | 114 | 48 | 0 | 0 |
-| 170 | [Manuel Avelar](https://github.com/mavelar) <sub>&#64;mavelar</sub> | **163** | 117 | 45 | 0 | 0 |
-| 171 | [Salvatore Josue Trimarchi Pinto](https://github.com/salvatoretrimarchi) <sub>&#64;salvatoretrimarchi</sub> | **161** | 103 | 26 | 0 | 0 |
-| 172 | [Nahun Flores](https://github.com/NahunFlores) <sub>&#64;NahunFlores</sub> | **159** | 156 | 0 | 0 | 0 |
-| 173 | [DJCC](https://github.com/DJCC006) <sub>&#64;DJCC006</sub> | **159** | 142 | 0 | 0 | 0 |
-| 174 | [Roberto Ramírez](https://github.com/robertraf) <sub>&#64;robertraf</sub> | **159** | 79 | 61 | 0 | 4 |
+| 158 | [Allan Villatoro](https://github.com/allanvillatoro) <sub>&#64;allanvillatoro</sub> | **173** | 141 | 31 | 0 | 0 |
+| 159 | [Carlos Sorto](https://github.com/SortOmega) <sub>&#64;SortOmega</sub> | **172** | 163 | 0 | 0 | 2 |
+| 160 | [Marcelo Martínez](https://github.com/marcelomrtnz) <sub>&#64;marcelomrtnz</sub> | **172** | 131 | 36 | 0 | 0 |
+| 161 | [José Miguel](https://github.com/josemiguel28) <sub>&#64;josemiguel28</sub> | **171** | 164 | 1 | 0 | 0 |
+| 162 | [Victor Ramirez](https://github.com/Vicra) <sub>&#64;Vicra</sub> | **170** | 162 | 0 | 0 | 0 |
+| 163 | [Serlis Maldonado](https://github.com/serlismaldonado) <sub>&#64;serlismaldonado</sub> | **167** | 142 | 11 | 0 | 0 |
+| 164 | [AE9](https://github.com/SevenDogsNTwoCats) <sub>&#64;SevenDogsNTwoCats</sub> | **166** | 165 | 0 | 0 | 0 |
+| 165 | [Diego Montoya](https://github.com/DiegoMD4) <sub>&#64;DiegoMD4</sub> | **165** | 156 | 4 | 0 | 0 |
+| 166 | [Controlador de Inventarios](https://github.com/BiaHonduras) <sub>&#64;BiaHonduras</sub> | **164** | 157 | 0 | 0 | 0 |
+| 167 | [Gabriel S. L](https://github.com/gaboelnuevo) <sub>&#64;gaboelnuevo</sub> | **164** | 131 | 33 | 0 | 0 |
+| 168 | [Jesuar López](https://github.com/jesdav18) <sub>&#64;jesdav18</sub> | **164** | 114 | 48 | 0 | 0 |
+| 169 | [Manuel Avelar](https://github.com/mavelar) <sub>&#64;mavelar</sub> | **163** | 117 | 45 | 0 | 0 |
+| 170 | [Salvatore Josue Trimarchi Pinto](https://github.com/salvatoretrimarchi) <sub>&#64;salvatoretrimarchi</sub> | **161** | 103 | 26 | 0 | 0 |
+| 171 | [Nahun Flores](https://github.com/NahunFlores) <sub>&#64;NahunFlores</sub> | **159** | 156 | 0 | 0 | 0 |
+| 172 | [DJCC](https://github.com/DJCC006) <sub>&#64;DJCC006</sub> | **159** | 142 | 0 | 0 | 0 |
+| 173 | [Roberto Ramírez](https://github.com/robertraf) <sub>&#64;robertraf</sub> | **159** | 79 | 61 | 0 | 4 |
+| 174 | [Thais Alvarenga](https://github.com/ThaisAlvarenga) <sub>&#64;ThaisAlvarenga</sub> | **158** | 111 | 6 | 0 | 36 |
 | 175 | [Lester Barahona](https://github.com/lbarahona) <sub>&#64;lbarahona</sub> | **158** | 100 | 51 | 1 | 0 |
 | 176 | [Keny Lopez](https://github.com/keny-lopez) <sub>&#64;keny-lopez</sub> | **157** | 141 | 2 | 0 | 0 |
 | 177 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **153** | 59 | 51 | 38 | 1 |

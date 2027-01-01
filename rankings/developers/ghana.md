@@ -689,17 +689,17 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/kojowiafe-dev"><img src="https://avatars.githubusercontent.com/u/214446241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kojowiafe-dev"><b>𐌊ꝊᏝꝊ...〄</b></a><br><sub>&#64;kojowiafe-dev</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">31</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/MoQuayson"><img src="https://avatars.githubusercontent.com/u/39814542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoQuayson"><b>Moses Quayson</b></a><br><sub>&#64;MoQuayson</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">26</td>
 <td><sub>Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/kojowiafe-dev"><img src="https://avatars.githubusercontent.com/u/214446241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kojowiafe-dev"><b>𐌊ꝊᏝꝊ...〄</b></a><br><sub>&#64;kojowiafe-dev</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">31</td>
-<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Daniel Adeabah](https://github.com/danieladeabah) <sub>&#64;danieladeabah</sub> | **130** | 2 | <sub>Takoradi, Western Region, Ghana.</sub> |
-| 102 | [Manasseh Kabutey](https://github.com/Qharny) <sub>&#64;Qharny</sub> | **129** | 205 | <sub>Tema - Ghana</sub> |
-| 103 | [Akwa](https://github.com/siegfriedmaier) <sub>&#64;siegfriedmaier</sub> | **129** | 1 | <sub>Accra, Ghana</sub> |
-| 104 | [Darkwa](https://github.com/codewithdarkwa) <sub>&#64;codewithdarkwa</sub> | **128** | 90 | <sub>Ghana</sub> |
-| 105 | [Habiba Adam Salisu](https://github.com/habibaadam) <sub>&#64;habibaadam</sub> | **128** | 52 | <sub>Accra,Ghana</sub> |
-| 106 | [Blessman Newton](https://github.com/Blessman-Newton) <sub>&#64;Blessman-Newton</sub> | **127** | 82 | <sub>Ghana</sub> |
-| 107 | [Godfred Awusi](https://github.com/cosbyDeveloper) <sub>&#64;cosbyDeveloper</sub> | **126** | 10 | <sub>Accra-Ghana</sub> |
+| 101 | [Godfred Awusi](https://github.com/cosbyDeveloper) <sub>&#64;cosbyDeveloper</sub> | **130** | 10 | <sub>Accra-Ghana</sub> |
+| 102 | [Daniel Adeabah](https://github.com/danieladeabah) <sub>&#64;danieladeabah</sub> | **130** | 2 | <sub>Takoradi, Western Region, Ghana.</sub> |
+| 103 | [Manasseh Kabutey](https://github.com/Qharny) <sub>&#64;Qharny</sub> | **129** | 205 | <sub>Tema - Ghana</sub> |
+| 104 | [Akwa](https://github.com/siegfriedmaier) <sub>&#64;siegfriedmaier</sub> | **129** | 1 | <sub>Accra, Ghana</sub> |
+| 105 | [Darkwa](https://github.com/codewithdarkwa) <sub>&#64;codewithdarkwa</sub> | **128** | 90 | <sub>Ghana</sub> |
+| 106 | [Habiba Adam Salisu](https://github.com/habibaadam) <sub>&#64;habibaadam</sub> | **128** | 52 | <sub>Accra,Ghana</sub> |
+| 107 | [Blessman Newton](https://github.com/Blessman-Newton) <sub>&#64;Blessman-Newton</sub> | **127** | 82 | <sub>Ghana</sub> |
 | 108 | [kekeli](https://github.com/db-keli) <sub>&#64;db-keli</sub> | **123** | 39 | <sub>Ghana</sub> |
 | 109 | [Julius](https://github.com/juliusmarkwei) <sub>&#64;juliusmarkwei</sub> | **121** | 94 | <sub>Accra, Ghana</sub> |
 | 110 | [ASUBONTENG VINCENT](https://github.com/SirRoll93) <sub>&#64;SirRoll93</sub> | **121** | 14 | <sub>GHANA</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Accra | 408 | ████████ | #3 <a href="https://github.com/iamEtornam">&#64;iamEtornam</a> |
 | Accra Ghana | 30 | ▋ | #1 <a href="https://github.com/ortonb110">&#64;ortonb110</a> |
-| Accra-Ghana | 29 | ▋ | #107 <a href="https://github.com/cosbyDeveloper">&#64;cosbyDeveloper</a> |
+| Accra-Ghana | 29 | ▋ | #101 <a href="https://github.com/cosbyDeveloper">&#64;cosbyDeveloper</a> |
 | Kumasi | 28 | ▌ | #9 <a href="https://github.com/Williano">&#64;Williano</a> |
 | Accra - Ghana | 22 | ▍ | #2 <a href="https://github.com/Netcode-Hub">&#64;Netcode-Hub</a> |
 | Tema | 15 | ▎ | #45 <a href="https://github.com/duhowise">&#64;duhowise</a> |

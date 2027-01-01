@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst</sub></td>
-<td align="right"><b>5,745</b></td>
+<td align="right"><b>5,744</b></td>
 <td align="right">330</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -807,8 +807,8 @@
 | 173 | [pkotsorgios](https://github.com/PanagiotisKotsorgios) <sub>&#64;PanagiotisKotsorgios</sub> | **135** | 8 | <sub>GREECE</sub> |
 | 174 | [Nikos Koukis](https://github.com/bergercookie) <sub>&#64;bergercookie</sub> | **134** | 200 | <sub>Thessaloniki, Greece</sub> |
 | 175 | [George Stavrinos](https://github.com/gstavrinos) <sub>&#64;gstavrinos</sub> | **133** | 213 | <sub>Athens, Greece</sub> |
-| 176 | [Nikolaos Passalis](https://github.com/passalis) <sub>&#64;passalis</sub> | **132** | 39 | <sub>Thessaloniki, Greece</sub> |
-| 177 | [Paris Oplopoios](https://github.com/OFFTKP) <sub>&#64;OFFTKP</sub> | **132** | 10 | <sub>Greece</sub> |
+| 176 | [Paris Oplopoios](https://github.com/OFFTKP) <sub>&#64;OFFTKP</sub> | **133** | 10 | <sub>Greece</sub> |
+| 177 | [Nikolaos Passalis](https://github.com/passalis) <sub>&#64;passalis</sub> | **132** | 39 | <sub>Thessaloniki, Greece</sub> |
 | 178 | [George Raptis](https://github.com/georapbox) <sub>&#64;georapbox</sub> | **131** | 225 | <sub>Greece</sub> |
 | 179 | [Foteini Savvidou](https://github.com/sfoteini) <sub>&#64;sfoteini</sub> | **131** | 31 | <sub>Greece</sub> |
 | 180 | [Dimitris](https://github.com/Cranot) <sub>&#64;Cranot</sub> | **130** | 62 | <sub>Greece</sub> |
@@ -906,10 +906,10 @@
 | 264 | [Giorgos Tsiftsis](https://github.com/chief) <sub>&#64;chief</sub> | **95** | 16 | <sub>Athens, Greece</sub> |
 | 265 | [Pantelis Peslis](https://github.com/pespantelis) <sub>&#64;pespantelis</sub> | **95** | 13 | <sub>Athens, Greece</sub> |
 | 266 | [Tilemachos Zoitsas](https://github.com/tilemachoscfu) <sub>&#64;tilemachoscfu</sub> | **94** | 21 | <sub>Athens,Greece</sub> |
-| 267 | [Ioannis Anifantakis](https://github.com/ioannisa) <sub>&#64;ioannisa</sub> | **93** | 77 | <sub>Heraklion, Crete, Greece</sub> |
-| 268 | [Noel Koutlis](https://github.com/noelkoutlis) <sub>&#64;noelkoutlis</sub> | **93** | 15 | <sub>Athens, Greece</sub> |
-| 269 | [Petros Bountis](https://github.com/petrosbountis) <sub>&#64;petrosbountis</sub> | **93** | 0 | <sub>Athens, Greece</sub> |
-| 270 | [Stefanos Stefanidis](https://github.com/calmsacibis995) <sub>&#64;calmsacibis995</sub> | **92** | 160 | <sub>Thessaloniki, Greece</sub> |
+| 267 | [Stefanos Stefanidis](https://github.com/calmsacibis995) <sub>&#64;calmsacibis995</sub> | **93** | 160 | <sub>Thessaloniki, Greece</sub> |
+| 268 | [Ioannis Anifantakis](https://github.com/ioannisa) <sub>&#64;ioannisa</sub> | **93** | 77 | <sub>Heraklion, Crete, Greece</sub> |
+| 269 | [Noel Koutlis](https://github.com/noelkoutlis) <sub>&#64;noelkoutlis</sub> | **93** | 15 | <sub>Athens, Greece</sub> |
+| 270 | [Petros Bountis](https://github.com/petrosbountis) <sub>&#64;petrosbountis</sub> | **93** | 0 | <sub>Athens, Greece</sub> |
 | 271 | [Alexandros Peteinaris](https://github.com/AlexPeti) <sub>&#64;AlexPeti</sub> | **92** | 18 | <sub>Athens, Greece</sub> |
 | 272 | [Mr. Φίλιππος](https://github.com/d3vilh) <sub>&#64;d3vilh</sub> | **92** | 0 | <sub>Grece</sub> |
 | 273 | [Ioannis Cherouvim](https://github.com/cherouvim) <sub>&#64;cherouvim</sub> | **91** | 129 | <sub>Athens, Greece</sub> |
@@ -1068,13 +1068,13 @@
 | 426 | [Stratos Theodorou](https://github.com/eeVoskos) <sub>&#64;eeVoskos</sub> | **63** | 24 | <sub>Athens, Greece</sub> |
 | 427 | [George Tomzaridis](https://github.com/georgetomzaridis) <sub>&#64;georgetomzaridis</sub> | **63** | 19 | <sub>Thessaloniki, Greece</sub> |
 | 428 | [Alexandros Panagiotakopoulos](https://github.com/AlexandrosPanag) <sub>&#64;AlexandrosPanag</sub> | **63** | 16 | <sub>Heraklion, Crete. Greece</sub> |
-| 429 | [Aleksei Aleinikov](https://github.com/LF3551) <sub>&#64;LF3551</sub> | **62** | 133 | <sub>Greece</sub> |
-| 430 | [Nikos Kastellanos](https://github.com/nkast) <sub>&#64;nkast</sub> | **62** | 105 | <sub>Greece</sub> |
-| 431 | [Elias Karakoulakis](https://github.com/ekarak) <sub>&#64;ekarak</sub> | **62** | 59 | <sub>Athens, Greece</sub> |
-| 432 | [Alexandros Koufatzis](https://github.com/akoufa) <sub>&#64;akoufa</sub> | **62** | 24 | <sub>Thessaloniki</sub> |
-| 433 | [Nikolaos Avouris](https://github.com/navouris) <sub>&#64;navouris</sub> | **62** | 24 | <sub>Greece</sub> |
-| 434 | [Themos Stafylakis](https://github.com/tstafylakis) <sub>&#64;tstafylakis</sub> | **62** | 9 | <sub>Athens, Greece</sub> |
-| 435 | [Elias Kouskoumvekakis](https://github.com/eliaskousk) <sub>&#64;eliaskousk</sub> | **61** | 148 | <sub>Athens, Greece</sub> |
+| 429 | [Elias Kouskoumvekakis](https://github.com/eliaskousk) <sub>&#64;eliaskousk</sub> | **62** | 148 | <sub>Athens, Greece</sub> |
+| 430 | [Aleksei Aleinikov](https://github.com/LF3551) <sub>&#64;LF3551</sub> | **62** | 133 | <sub>Greece</sub> |
+| 431 | [Nikos Kastellanos](https://github.com/nkast) <sub>&#64;nkast</sub> | **62** | 105 | <sub>Greece</sub> |
+| 432 | [Elias Karakoulakis](https://github.com/ekarak) <sub>&#64;ekarak</sub> | **62** | 59 | <sub>Athens, Greece</sub> |
+| 433 | [Alexandros Koufatzis](https://github.com/akoufa) <sub>&#64;akoufa</sub> | **62** | 24 | <sub>Thessaloniki</sub> |
+| 434 | [Nikolaos Avouris](https://github.com/navouris) <sub>&#64;navouris</sub> | **62** | 24 | <sub>Greece</sub> |
+| 435 | [Themos Stafylakis](https://github.com/tstafylakis) <sub>&#64;tstafylakis</sub> | **62** | 9 | <sub>Athens, Greece</sub> |
 | 436 | [Giannis Koutsaftakis](https://github.com/kouts) <sub>&#64;kouts</sub> | **61** | 112 | <sub>Greece</sub> |
 | 437 | [Panagiotis Kalatzantonakis](https://github.com/CodedK) <sub>&#64;CodedK</sub> | **61** | 92 | <sub>Greece, Thessaloniki</sub> |
 | 438 | [xqtr](https://github.com/xqtr) <sub>&#64;xqtr</sub> | **61** | 53 | <sub>Athens, Greece</sub> |

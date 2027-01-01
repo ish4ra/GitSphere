@@ -964,14 +964,14 @@
 | 322 | [Oguntuase Afolabi](https://github.com/dmzinc) <sub>&#64;dmzinc</sub> | **9** | 57 | <sub>Malta</sub> |
 | 323 | [Aldric Gaudinot](https://github.com/aldric) <sub>&#64;aldric</sub> | **9** | 52 | <sub>Malta</sub> |
 | 324 | [Alejandro Cazorla](https://github.com/alecos008) <sub>&#64;alecos008</sub> | **9** | 47 | <sub>St. Paul&#39;s Bay, Malta</sub> |
-| 325 | [spark8899](https://github.com/spark8899) <sub>&#64;spark8899</sub> | **9** | 40 | <sub>Republic of Malta</sub> |
-| 326 | [David Stellini](https://github.com/davidstellini) <sub>&#64;davidstellini</sub> | **9** | 36 | <sub>Malta</sub> |
-| 327 | [Ahmet Bolat](https://github.com/bolatahmett) <sub>&#64;bolatahmett</sub> | **9** | 29 | <sub>Malta</sub> |
-| 328 | [Daniel Micallef](https://github.com/danielMicallef) <sub>&#64;danielMicallef</sub> | **9** | 26 | <sub>Malta</sub> |
-| 329 | [Zied Ben Othman](https://github.com/benothmen) <sub>&#64;benothmen</sub> | **9** | 23 | <sub>Malta</sub> |
-| 330 | [Dave Galea](https://github.com/davgal27) <sub>&#64;davgal27</sub> | **9** | 23 | <sub>Malta</sub> |
-| 331 | [Aiden Williams](https://github.com/AidenWilliams) <sub>&#64;AidenWilliams</sub> | **9** | 21 | <sub>Zabbar, Malta</sub> |
-| 332 | [Marcel Spatz](https://github.com/nexuslinkproductions) <sub>&#64;nexuslinkproductions</sub> | **9** | 20 | <sub>Malta</sub> |
+| 325 | [Marcel Spatz](https://github.com/nexuslinkproductions) <sub>&#64;nexuslinkproductions</sub> | **9** | 40 | <sub>Malta</sub> |
+| 326 | [spark8899](https://github.com/spark8899) <sub>&#64;spark8899</sub> | **9** | 40 | <sub>Republic of Malta</sub> |
+| 327 | [David Stellini](https://github.com/davidstellini) <sub>&#64;davidstellini</sub> | **9** | 36 | <sub>Malta</sub> |
+| 328 | [Ahmet Bolat](https://github.com/bolatahmett) <sub>&#64;bolatahmett</sub> | **9** | 29 | <sub>Malta</sub> |
+| 329 | [Daniel Micallef](https://github.com/danielMicallef) <sub>&#64;danielMicallef</sub> | **9** | 26 | <sub>Malta</sub> |
+| 330 | [Zied Ben Othman](https://github.com/benothmen) <sub>&#64;benothmen</sub> | **9** | 23 | <sub>Malta</sub> |
+| 331 | [Dave Galea](https://github.com/davgal27) <sub>&#64;davgal27</sub> | **9** | 23 | <sub>Malta</sub> |
+| 332 | [Aiden Williams](https://github.com/AidenWilliams) <sub>&#64;AidenWilliams</sub> | **9** | 21 | <sub>Zabbar, Malta</sub> |
 | 333 | [Bruno Di Giuseppe](https://github.com/bgcc93) <sub>&#64;bgcc93</sub> | **9** | 19 | <sub>Malta</sub> |
 | 334 | [Davide](https://github.com/DavideLaManna) <sub>&#64;DavideLaManna</sub> | **9** | 19 | <sub>Sliema</sub> |
 | 335 | [firepro20](https://github.com/firepro20) <sub>&#64;firepro20</sub> | **9** | 18 | <sub>Malta</sub> |

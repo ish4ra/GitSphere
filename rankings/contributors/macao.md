@@ -197,7 +197,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boom5426"><b>Bo li (李波)</b></a><br><sub>&#64;Boom5426 · 78 followers</sub></td>
+<td><a href="https://github.com/Boom5426"><img src="https://avatars.githubusercontent.com/u/83391363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boom5426"><b>Bo li (李波)</b></a><br><sub>&#64;Boom5426 · 79 followers</sub></td>
 <td align="right"><b>841</b></td>
 <td align="right">759</td>
 <td align="right">65</td>
@@ -620,7 +620,7 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/sudanl"><img src="https://avatars.githubusercontent.com/u/57032474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudanl"><b>Shudong Liu</b></a><br><sub>&#64;sudanl · 56 followers</sub></td>
+<td><a href="https://github.com/sudanl"><img src="https://avatars.githubusercontent.com/u/57032474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudanl"><b>Shudong Liu</b></a><br><sub>&#64;sudanl · 57 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">142</td>
 <td align="right">3</td>

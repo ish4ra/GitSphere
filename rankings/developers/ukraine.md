@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/dbunt1tled"><img src="https://avatars.githubusercontent.com/u/16355486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbunt1tled"><b>deni</b></a><br><sub>&#64;dbunt1tled</sub></td>
-<td align="right"><b>13,243</b></td>
+<td align="right"><b>13,242</b></td>
 <td align="right">54</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
 </tr>
@@ -977,10 +977,10 @@
 | 335 | [Oleh Aldekein](https://github.com/Aldekein) <sub>&#64;Aldekein</sub> | **135** | 21 | <sub>Stand With Ukraine</sub> |
 | 336 | [veva](https://github.com/veragloo) <sub>&#64;veragloo</sub> | **135** | 13 | <sub>Ukraine</sub> |
 | 337 | [Ivan Puzanov](https://github.com/ivapuz) <sub>&#64;ivapuz</sub> | **134** | 5 | <sub>Kyiv, Ukraine</sub> |
-| 338 | [Oleksandr Brezhniev](https://github.com/OBrezhniev) <sub>&#64;OBrezhniev</sub> | **133** | 19 | <sub>Ukraine</sub> |
-| 339 | [Oleh Kuchuk](https://github.com/hzlmn) <sub>&#64;hzlmn</sub> | **132** | 146 | <sub>Kyiv, Ukraine</sub> |
-| 340 | [Oleksandr](https://github.com/sashkinbro) <sub>&#64;sashkinbro</sub> | **132** | 33 | <sub>Ukraine</sub> |
-| 341 | [Dmytro Manchynskyi](https://github.com/xtrafrancyz) <sub>&#64;xtrafrancyz</sub> | **132** | 31 | <sub>Ukraine, Kharkiv</sub> |
+| 338 | [Oleh Kuchuk](https://github.com/hzlmn) <sub>&#64;hzlmn</sub> | **132** | 146 | <sub>Kyiv, Ukraine</sub> |
+| 339 | [Oleksandr](https://github.com/sashkinbro) <sub>&#64;sashkinbro</sub> | **132** | 33 | <sub>Ukraine</sub> |
+| 340 | [Dmytro Manchynskyi](https://github.com/xtrafrancyz) <sub>&#64;xtrafrancyz</sub> | **132** | 31 | <sub>Ukraine, Kharkiv</sub> |
+| 341 | [Oleksandr Brezhniev](https://github.com/OBrezhniev) <sub>&#64;OBrezhniev</sub> | **132** | 19 | <sub>Ukraine</sub> |
 | 342 | [elena](https://github.com/elenagalun) <sub>&#64;elenagalun</sub> | **132** | 15 | <sub>Ukraine</sub> |
 | 343 | [Dmytro Denysenko](https://github.com/dmytroDenysenko) <sub>&#64;dmytroDenysenko</sub> | **132** | 8 | <sub>Kyiv</sub> |
 | 344 | [Vyacheslav Demidyuk](https://github.com/vdemydiuk) <sub>&#64;vdemydiuk</sub> | **132** | 3 | <sub>Kiev, Ukraine</sub> |

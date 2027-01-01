@@ -1459,14 +1459,14 @@
 | 607 | [CJ Montero](https://github.com/CJ-Montero) <sub>&#64;CJ-Montero</sub> | **43** | 31 | 0 | 0 | 3 |
 | 608 | [Braynell R.](https://github.com/BraynellRijo) <sub>&#64;BraynellRijo</sub> | **43** | 31 | 7 | 0 | 0 |
 | 609 | [David De La Rosa](https://github.com/D-Rosa99) <sub>&#64;D-Rosa99</sub> | **43** | 28 | 9 | 1 | 0 |
-| 610 | [Gustavo Tejeda](https://github.com/GhostGto) <sub>&#64;GhostGto</sub> | **43** | 21 | 8 | 4 | 0 |
-| 611 | [Francisco A. Ramirez](https://github.com/fardl) <sub>&#64;fardl</sub> | **42** | 34 | 0 | 0 | 0 |
-| 612 | [Kelvin Vidal](https://github.com/Kelvinvida99) <sub>&#64;Kelvinvida99</sub> | **42** | 33 | 0 | 0 | 0 |
-| 613 | [Emmanuel Jimenez](https://github.com/manuhazen) <sub>&#64;manuhazen</sub> | **41** | 40 | 0 | 0 | 0 |
-| 614 | [Enmanuel Avilez](https://github.com/Enmanuel1) <sub>&#64;Enmanuel1</sub> | **41** | 37 | 0 | 0 | 0 |
-| 615 | [Anibal Ventura](https://github.com/anibalventura) <sub>&#64;anibalventura</sub> | **41** | 31 | 10 | 0 | 0 |
-| 616 | [Luis López](https://github.com/enmanuellopez02) <sub>&#64;enmanuellopez02</sub> | **41** | 29 | 6 | 0 | 0 |
-| 617 | [Junior Felix](https://github.com/juniorfelixgb) <sub>&#64;juniorfelixgb</sub> | **41** | 24 | 2 | 0 | 0 |
+| 610 | [Francisco A. Ramirez](https://github.com/fardl) <sub>&#64;fardl</sub> | **42** | 34 | 0 | 0 | 0 |
+| 611 | [Kelvin Vidal](https://github.com/Kelvinvida99) <sub>&#64;Kelvinvida99</sub> | **42** | 33 | 0 | 0 | 0 |
+| 612 | [Emmanuel Jimenez](https://github.com/manuhazen) <sub>&#64;manuhazen</sub> | **41** | 40 | 0 | 0 | 0 |
+| 613 | [Enmanuel Avilez](https://github.com/Enmanuel1) <sub>&#64;Enmanuel1</sub> | **41** | 37 | 0 | 0 | 0 |
+| 614 | [Anibal Ventura](https://github.com/anibalventura) <sub>&#64;anibalventura</sub> | **41** | 31 | 10 | 0 | 0 |
+| 615 | [Luis López](https://github.com/enmanuellopez02) <sub>&#64;enmanuellopez02</sub> | **41** | 29 | 6 | 0 | 0 |
+| 616 | [Junior Felix](https://github.com/juniorfelixgb) <sub>&#64;juniorfelixgb</sub> | **41** | 24 | 2 | 0 | 0 |
+| 617 | [Gustavo Tejeda](https://github.com/GhostGto) <sub>&#64;GhostGto</sub> | **41** | 20 | 8 | 4 | 0 |
 | 618 | [Sócrates Díaz](https://github.com/SocratesDz) <sub>&#64;SocratesDz</sub> | **41** | 4 | 32 | 3 | 0 |
 | 619 | [Miguel Ángel González](https://github.com/Miguel-Gonzalez18) <sub>&#64;Miguel-Gonzalez18</sub> | **40** | 35 | 0 | 0 | 0 |
 | 620 | [Jhenry Sierra](https://github.com/JhenrySierra) <sub>&#64;JhenrySierra</sub> | **40** | 35 | 0 | 0 | 0 |

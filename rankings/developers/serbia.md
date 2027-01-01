@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-jovanovic"><b>Milan Jovanović</b></a><br><sub>&#64;m-jovanovic</sub></td>
-<td align="right"><b>5,183</b></td>
+<td align="right"><b>5,184</b></td>
 <td align="right">46</td>
 <td><sub>Niš, Serbia</sub></td>
 </tr>
@@ -743,10 +743,10 @@
 | 109 | [Mladen Jovanović](https://github.com/mladenjovanovic) <sub>&#64;mladenjovanovic</sub> | **134** | 16 | <sub>Belgrade, Serbia</sub> |
 | 110 | [Igor Dejanović](https://github.com/igordejanovic) <sub>&#64;igordejanovic</sub> | **133** | 56 | <sub>Novi Sad, Serbia</sub> |
 | 111 | [Marko Jocić](https://github.com/jocicmarko) <sub>&#64;jocicmarko</sub> | **133** | 2 | <sub>Novi Sad, Serbia</sub> |
-| 112 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **131** | 281 | <sub>Beograd</sub> |
-| 113 | [Stanislav Zmiev](https://github.com/zmievsa) <sub>&#64;zmievsa</sub> | **131** | 73 | <sub>Serbia</sub> |
-| 114 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **131** | 45 | <sub>Novi Sad, Serbia</sub> |
-| 115 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **131** | 32 | <sub>Belgrade, Serbia</sub> |
+| 112 | [Stanislav Zmiev](https://github.com/zmievsa) <sub>&#64;zmievsa</sub> | **131** | 73 | <sub>Serbia</sub> |
+| 113 | [Marko Njegomir](https://github.com/njmarko) <sub>&#64;njmarko</sub> | **131** | 45 | <sub>Novi Sad, Serbia</sub> |
+| 114 | [Aleksandar Goševski](https://github.com/aleksandargosevski) <sub>&#64;aleksandargosevski</sub> | **131** | 32 | <sub>Belgrade, Serbia</sub> |
+| 115 | [Branko Vukmirovic](https://github.com/rastabrane) <sub>&#64;rastabrane</sub> | **130** | 281 | <sub>Beograd</sub> |
 | 116 | [Leodanis Pozo Ramos](https://github.com/lpozo) <sub>&#64;lpozo</sub> | **130** | 11 | <sub>Belgrade, Serbia</sub> |
 | 117 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 226 | <sub>Novi Sad, Serbia</sub> |
 | 118 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **127** | 70 | <sub>Belgrade</sub> |

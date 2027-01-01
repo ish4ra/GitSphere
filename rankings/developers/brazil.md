@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,939</b></td>
+<td align="right"><b>5,940</b></td>
 <td align="right">331</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -1106,8 +1106,8 @@
 | 464 | [Adriel Café](https://github.com/adrielcafe) <sub>&#64;adrielcafe</sub> | **656** | 94 | <sub>Bahia, Brazil</sub> |
 | 465 | [Mr. Cl0wn - H4ck1ng C0d3r](https://github.com/MrCl0wnLab) <sub>&#64;MrCl0wnLab</sub> | **656** | 49 | <sub>Brasil</sub> |
 | 466 | [Davidson Gomes](https://github.com/DavidsonGomes) <sub>&#64;DavidsonGomes</sub> | **655** | 39 | <sub>Belo Horizonte, Minas Gerais, B…</sub> |
-| 467 | [Lucas Mazza](https://github.com/lucasmazza) <sub>&#64;lucasmazza</sub> | **654** | 42 | <sub>São Paulo - SP / Brazil</sub> |
-| 468 | [Guillaume Falourd](https://github.com/GuillaumeFalourd) <sub>&#64;GuillaumeFalourd</sub> | **653** | 139 | <sub>Uberlândia, MG - BR</sub> |
+| 467 | [Guillaume Falourd](https://github.com/GuillaumeFalourd) <sub>&#64;GuillaumeFalourd</sub> | **654** | 139 | <sub>Uberlândia, MG - BR</sub> |
+| 468 | [Lucas Mazza](https://github.com/lucasmazza) <sub>&#64;lucasmazza</sub> | **654** | 42 | <sub>São Paulo - SP / Brazil</sub> |
 | 469 | [CJ Patoilo](https://github.com/cjpatoilo) <sub>&#64;cjpatoilo</sub> | **653** | 62 | <sub>Brazil</sub> |
 | 470 | [Anderson Alves](https://github.com/andersonalvesdosreis) <sub>&#64;andersonalvesdosreis</sub> | **653** | 13 | <sub>Minas Gerais-Brasil</sub> |
 | 471 | [Lyssa Cavalcanti Backschat](https://github.com/lyssacavalcanti) <sub>&#64;lyssacavalcanti</sub> | **652** | 40 | <sub>São Paulo &#124; Brazil</sub> |
@@ -1180,9 +1180,9 @@
 | 530 | [Daniel Obara](https://github.com/DanielObara) <sub>&#64;DanielObara</sub> | **607** | 67 | <sub>Brazil</sub> |
 | 531 | [Amélia Liao](https://github.com/plt-amy) <sub>&#64;plt-amy</sub> | **607** | 8 | <sub>Brazil</sub> |
 | 532 | [Gerivan Costa](https://github.com/gerivanc) <sub>&#64;gerivanc</sub> | **606** | 12 | <sub>Brazil</sub> |
-| 533 | [Keit Ollé](https://github.com/k8adev) <sub>&#64;k8adev</sub> | **605** | 56 | <sub>Sao Paulo, Brazil</sub> |
-| 534 | [Elvis Leite da Silva](https://github.com/elvis7t) <sub>&#64;elvis7t</sub> | **605** | 10 | <sub>Guarulhos - São Paulo - Brasil</sub> |
-| 535 | [Lucas Yudi Ganeko](https://github.com/YudiG12) <sub>&#64;YudiG12</sub> | **605** | 9 | <sub>Brazil · Remote</sub> |
+| 533 | [Lucas Yudi Ganeko](https://github.com/YudiG12) <sub>&#64;YudiG12</sub> | **606** | 9 | <sub>Brazil · Remote</sub> |
+| 534 | [Keit Ollé](https://github.com/k8adev) <sub>&#64;k8adev</sub> | **605** | 56 | <sub>Sao Paulo, Brazil</sub> |
+| 535 | [Elvis Leite da Silva](https://github.com/elvis7t) <sub>&#64;elvis7t</sub> | **605** | 10 | <sub>Guarulhos - São Paulo - Brasil</sub> |
 | 536 | [Daniel Farias](https://github.com/danieldsf) <sub>&#64;danieldsf</sub> | **604** | 6 | <sub>Parnaíba - PI - Brazil</sub> |
 | 537 | [Andre](https://github.com/andredelima92) <sub>&#64;andredelima92</sub> | **603** | 61 | <sub>Marilia - SP</sub> |
 | 538 | [Mauricio David](https://github.com/mbdavid) <sub>&#64;mbdavid</sub> | **603** | 25 | <sub>Porto Alegre / Brazil</sub> |

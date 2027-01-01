@@ -772,10 +772,10 @@
 | 138 | [Lawson Matutu](https://github.com/LawMashira) <sub>&#64;LawMashira</sub> | **145** | 28 | <sub>South Africa</sub> |
 | 139 | [Bilel Khlaifia](https://github.com/khlaifiabilel) <sub>&#64;khlaifiabilel</sub> | **144** | 270 | <sub>Cape Town, South Africa</sub> |
 | 140 | [Mukwevho](https://github.com/GeredaDotNet) <sub>&#64;GeredaDotNet</sub> | **143** | 2 | <sub>Johannesburg</sub> |
-| 141 | [Thabo Moyo](https://github.com/karimbrahim) <sub>&#64;karimbrahim</sub> | **141** | 2 | <sub>Johannesburg, South Africa</sub> |
-| 142 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **140** | 28 | <sub>uMhlanga, Durban.</sub> |
-| 143 | [Kevin Kotze](https://github.com/KevinKotze) <sub>&#64;KevinKotze</sub> | **139** | 66 | <sub>Cape Town</sub> |
-| 144 | [Minenhle Nkosi](https://github.com/MinenhleNkosi) <sub>&#64;MinenhleNkosi</sub> | **139** | 60 | <sub>Midrand, Gauteng</sub> |
+| 141 | [Siyabulela Mathe](https://github.com/SiyaMathe) <sub>&#64;SiyaMathe</sub> | **140** | 28 | <sub>uMhlanga, Durban.</sub> |
+| 142 | [Kevin Kotze](https://github.com/KevinKotze) <sub>&#64;KevinKotze</sub> | **139** | 66 | <sub>Cape Town</sub> |
+| 143 | [Minenhle Nkosi](https://github.com/MinenhleNkosi) <sub>&#64;MinenhleNkosi</sub> | **139** | 60 | <sub>Midrand, Gauteng</sub> |
+| 144 | [Thabo Moyo](https://github.com/karimbrahim) <sub>&#64;karimbrahim</sub> | **139** | 2 | <sub>Johannesburg, South Africa</sub> |
 | 145 | [Jon Calder](https://github.com/jonmcalder) <sub>&#64;jonmcalder</sub> | **138** | 167 | <sub>Cape Town, South Africa</sub> |
 | 146 | [dunxen](https://github.com/dunxen) <sub>&#64;dunxen</sub> | **138** | 142 | <sub>South Africa</sub> |
 | 147 | [Silindile Comfort Mashele](https://github.com/mashelesc) <sub>&#64;mashelesc</sub> | **138** | 5 | <sub>JHB, South Africa</sub> |
@@ -787,14 +787,14 @@
 | 153 | [Lawrence Afriyie](https://github.com/LorryAfriyie) <sub>&#64;LorryAfriyie</sub> | **135** | 27 | <sub>South Africa</sub> |
 | 154 | [teboo.dev](https://github.com/tebohonthako) <sub>&#64;tebohonthako</sub> | **134** | 62 | <sub>South Africa</sub> |
 | 155 | [Mfumu Wealth Mabunda](https://github.com/TheOptimisticDev) <sub>&#64;TheOptimisticDev</sub> | **134** | 59 | <sub>Johannesburg</sub> |
-| 156 | [SSIMBWA BASHIR](https://github.com/bashirssimbwa) <sub>&#64;bashirssimbwa</sub> | **134** | 30 | <sub>Johannesburg, South Africa</sub> |
-| 157 | [Mathabathe Tokelo](https://github.com/MathabatheTokelo) <sub>&#64;MathabatheTokelo</sub> | **134** | 13 | <sub>South Africa</sub> |
-| 158 | [Petrus Theron](https://github.com/theronic) <sub>&#64;theronic</sub> | **133** | 167 | <sub>Cape Town, South Africa</sub> |
-| 159 | [Keith Makan](https://github.com/k3170makan) <sub>&#64;k3170makan</sub> | **132** | 32 | <sub>Cape Town</sub> |
-| 160 | [Gift](https://github.com/GiftMothusi) <sub>&#64;GiftMothusi</sub> | **131** | 49 | <sub>South Africa</sub> |
+| 156 | [Mathabathe Tokelo](https://github.com/MathabatheTokelo) <sub>&#64;MathabatheTokelo</sub> | **134** | 13 | <sub>South Africa</sub> |
+| 157 | [Petrus Theron](https://github.com/theronic) <sub>&#64;theronic</sub> | **133** | 167 | <sub>Cape Town, South Africa</sub> |
+| 158 | [Keith Makan](https://github.com/k3170makan) <sub>&#64;k3170makan</sub> | **132** | 32 | <sub>Cape Town</sub> |
+| 159 | [Gift](https://github.com/GiftMothusi) <sub>&#64;GiftMothusi</sub> | **131** | 49 | <sub>South Africa</sub> |
+| 160 | [SSIMBWA BASHIR](https://github.com/bashirssimbwa) <sub>&#64;bashirssimbwa</sub> | **131** | 30 | <sub>Johannesburg, South Africa</sub> |
 | 161 | [Ben Nortier](https://github.com/bjnortier) <sub>&#64;bjnortier</sub> | **130** | 140 | <sub>Cape Town</sub> |
-| 162 | [Lloyd Hughes](https://github.com/system123) <sub>&#64;system123</sub> | **130** | 46 | <sub>Cape Town</sub> |
-| 163 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **129** | 113 | <sub>Pretoria</sub> |
+| 162 | [Telmon Maluleka](https://github.com/telmon95) <sub>&#64;telmon95</sub> | **130** | 113 | <sub>Pretoria</sub> |
+| 163 | [Lloyd Hughes](https://github.com/system123) <sub>&#64;system123</sub> | **130** | 46 | <sub>Cape Town</sub> |
 | 164 | [Daniel Lochner](https://github.com/daniellochner) <sub>&#64;daniellochner</sub> | **129** | 13 | <sub>South Africa</sub> |
 | 165 | [David Cramer](https://github.com/DavidCramer) <sub>&#64;DavidCramer</sub> | **128** | 100 | <sub>Hilton, South Africa</sub> |
 | 166 | [Duane Scheepers](https://github.com/DuaneScheepersWebDeveloper) <sub>&#64;DuaneScheepersWebDeveloper</sub> | **128** | 84 | <sub>Alberton Johannessburg Gauteng…</sub> |

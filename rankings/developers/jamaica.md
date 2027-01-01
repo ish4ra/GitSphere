@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/chadstewart"><img src="https://avatars.githubusercontent.com/u/11777161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chadstewart"><b>Chad Rhonan Stewart</b></a><br><sub>&#64;chadstewart</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">90</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
@@ -979,7 +979,7 @@
 | 337 | [curtis watts](https://github.com/jackdiamond) <sub>&#64;jackdiamond</sub> | **4** | 0 | <sub>Jamaica</sub> |
 | 338 | [Saskia J. Milson](https://github.com/SaskiaMilson) <sub>&#64;SaskiaMilson</sub> | **4** | 0 | <sub>Jamaica</sub> |
 | 339 | [stephen browne](https://github.com/yardbritishmusicnetwork) <sub>&#64;yardbritishmusicnetwork</sub> | **4** | 0 | <sub>liverpool uk &amp; ocho rios jamaica</sub> |
-| 340 | [Amaztech Web Services](https://github.com/amaztechcloudservices-a11y) <sub>&#64;amaztechcloudservices-a11y</sub> | **3** | 130 | <sub>Portmore, Jamaica</sub> |
+| 340 | [Amaztech Web Services](https://github.com/amaztechcloudservices-a11y) <sub>&#64;amaztechcloudservices-a11y</sub> | **3** | 140 | <sub>Portmore, Jamaica</sub> |
 | 341 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **3** | 123 | <sub>Jamaica</sub> |
 | 342 | [Antonio Fuller](https://github.com/Cybertron-Ant) <sub>&#64;Cybertron-Ant</sub> | **3** | 93 | <sub>Jamaica</sub> |
 | 343 | [PatrizioTheDev](https://github.com/Patrizio-programs) <sub>&#64;Patrizio-programs</sub> | **3** | 92 | <sub>Jamaica</sub> |

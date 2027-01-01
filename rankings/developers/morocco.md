@@ -875,13 +875,13 @@
 | 241 | [Moncef khafif 🔻](https://github.com/ELMERIKH) <sub>&#64;ELMERIKH</sub> | **138** | 46 | <sub>morocco</sub> |
 | 242 | [Hamza Mellahi 🇵🇸](https://github.com/hmellahi) <sub>&#64;hmellahi</sub> | **138** | 44 | <sub>Rabat</sub> |
 | 243 | [y0ung&#95;dst](https://github.com/Y0ung-DST) <sub>&#64;Y0ung-DST</sub> | **138** | 34 | <sub>Morocco</sub> |
-| 244 | [Mohamed Anas Fikhi](https://github.com/anasfik) <sub>&#64;anasfik</sub> | **137** | 90 | <sub>Casablanca, Morocco</sub> |
-| 245 | [Mohammed Mehdi Boudir](https://github.com/mohammedmehdio) <sub>&#64;mohammedmehdio</sub> | **137** | 44 | <sub>Morocco</sub> |
-| 246 | [pix3l&#95;p33p3r](https://github.com/pix3l-p33p3r) <sub>&#64;pix3l-p33p3r</sub> | **137** | 32 | <sub>benguerir</sub> |
+| 244 | [pix3l&#95;p33p3r](https://github.com/pix3l-p33p3r) <sub>&#64;pix3l-p33p3r</sub> | **138** | 32 | <sub>benguerir</sub> |
+| 245 | [Mohamed Anas Fikhi](https://github.com/anasfik) <sub>&#64;anasfik</sub> | **137** | 90 | <sub>Casablanca, Morocco</sub> |
+| 246 | [Mohammed Mehdi Boudir](https://github.com/mohammedmehdio) <sub>&#64;mohammedmehdio</sub> | **137** | 44 | <sub>Morocco</sub> |
 | 247 | [fatimazahraben-alla](https://github.com/fatimazahraben-alla) <sub>&#64;fatimazahraben-alla</sub> | **137** | 15 | <sub>Rabat, Morocco</sub> |
 | 248 | [mohamed hilli](https://github.com/mohamedhill) <sub>&#64;mohamedhill</sub> | **136** | 55 | <sub>Morocco</sub> |
 | 249 | [Aya&#95;S.](https://github.com/ay0788) <sub>&#64;ay0788</sub> | **136** | 40 | <sub>Rabat, Morocco</sub> |
-| 250 | [Rida Rakman](https://github.com/rrakman) <sub>&#64;rrakman</sub> | **136** | 9 | <sub>Morocco</sub> |
+| 250 | [blalyassine](https://github.com/blalyassine) <sub>&#64;blalyassine</sub> | **135** | 96 | <sub>Maroc</sub> |
 
 </details>
 
@@ -890,11 +890,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [blalyassine](https://github.com/blalyassine) <sub>&#64;blalyassine</sub> | **135** | 96 | <sub>Maroc</sub> |
-| 252 | [Reda Elmarhouch](https://github.com/RedaElmar) <sub>&#64;RedaElmar</sub> | **135** | 93 | <sub>Rabat, Morocco</sub> |
-| 253 | [Bahae Eddine Halim](https://github.com/halimbahae) <sub>&#64;halimbahae</sub> | **135** | 66 | <sub>Rabat, Morocco</sub> |
-| 254 | [Houssain Amrani](https://github.com/amranidev) <sub>&#64;amranidev</sub> | **135** | 49 | <sub>Tangier Morocco</sub> |
-| 255 | [hossin529](https://github.com/hossin529) <sub>&#64;hossin529</sub> | **135** | 24 | <sub>rabat, morocco</sub> |
+| 251 | [Reda Elmarhouch](https://github.com/RedaElmar) <sub>&#64;RedaElmar</sub> | **135** | 93 | <sub>Rabat, Morocco</sub> |
+| 252 | [Bahae Eddine Halim](https://github.com/halimbahae) <sub>&#64;halimbahae</sub> | **135** | 66 | <sub>Rabat, Morocco</sub> |
+| 253 | [Houssain Amrani](https://github.com/amranidev) <sub>&#64;amranidev</sub> | **135** | 49 | <sub>Tangier Morocco</sub> |
+| 254 | [hossin529](https://github.com/hossin529) <sub>&#64;hossin529</sub> | **135** | 24 | <sub>rabat, morocco</sub> |
+| 255 | [Rida Rakman](https://github.com/rrakman) <sub>&#64;rrakman</sub> | **135** | 9 | <sub>Morocco</sub> |
 | 256 | [airan](https://github.com/haarperr) <sub>&#64;haarperr</sub> | **134** | 875 | <sub>around</sub> |
 | 257 | [0x8D](https://github.com/reblox01) <sub>&#64;reblox01</sub> | **134** | 76 | <sub>Casablanca, Morocco</sub> |
 | 258 | [Yassin AJDI](https://github.com/YassinAJDI) <sub>&#64;YassinAJDI</sub> | **134** | 59 | <sub>Marrakech, Morocco</sub> |
@@ -903,13 +903,13 @@
 | 261 | [Abdellah](https://github.com/abdellahbellakrim) <sub>&#64;abdellahbellakrim</sub> | **133** | 24 | <sub>Morocco</sub> |
 | 262 | [ARCANEDEV](https://github.com/arcanedev-maroc) <sub>&#64;arcanedev-maroc</sub> | **133** | 20 | <sub>Casablanca, Morocco</sub> |
 | 263 | [Abderrahmane Amraoui](https://github.com/abderrahmaneamraoui) <sub>&#64;abderrahmaneamraoui</sub> | **132** | 16 | <sub>maroc,oujda</sub> |
-| 264 | [amine habchi](https://github.com/aminehabchi) <sub>&#64;aminehabchi</sub> | **130** | 56 | <sub>Casablanca / Oujda / Rabat</sub> |
-| 265 | [Hamza Makraz](https://github.com/makraz) <sub>&#64;makraz</sub> | **130** | 51 | <sub>Marrakech, Morocco</sub> |
-| 266 | [Wahib El Khadiri](https://github.com/WAHIB-EL-KHADIRI) <sub>&#64;WAHIB-EL-KHADIRI</sub> | **130** | 19 | <sub>Morocco 🇲🇦</sub> |
-| 267 | [Aya Mouate](https://github.com/Ayamouate) <sub>&#64;Ayamouate</sub> | **130** | 16 | <sub>Safi-Morocco</sub> |
-| 268 | [Saad el kelkha](https://github.com/Saadelkelkha) <sub>&#64;Saadelkelkha</sub> | **129** | 215 | <sub>Marrakech</sub> |
-| 269 | [Mohamed KARIM](https://github.com/themkarim) <sub>&#64;themkarim</sub> | **129** | 49 | <sub>Casablanca, Morocco</sub> |
-| 270 | [ayoub ahnaou](https://github.com/ayoub-ahnaou) <sub>&#64;ayoub-ahnaou</sub> | **128** | 58 | <sub>Morocco</sub> |
+| 264 | [Saad el kelkha](https://github.com/Saadelkelkha) <sub>&#64;Saadelkelkha</sub> | **131** | 215 | <sub>Marrakech</sub> |
+| 265 | [amine habchi](https://github.com/aminehabchi) <sub>&#64;aminehabchi</sub> | **130** | 56 | <sub>Casablanca / Oujda / Rabat</sub> |
+| 266 | [Hamza Makraz](https://github.com/makraz) <sub>&#64;makraz</sub> | **130** | 51 | <sub>Marrakech, Morocco</sub> |
+| 267 | [Wahib El Khadiri](https://github.com/WAHIB-EL-KHADIRI) <sub>&#64;WAHIB-EL-KHADIRI</sub> | **130** | 19 | <sub>Morocco 🇲🇦</sub> |
+| 268 | [Aya Mouate](https://github.com/Ayamouate) <sub>&#64;Ayamouate</sub> | **130** | 16 | <sub>Safi-Morocco</sub> |
+| 269 | [ayoub ahnaou](https://github.com/ayoub-ahnaou) <sub>&#64;ayoub-ahnaou</sub> | **129** | 58 | <sub>Morocco</sub> |
+| 270 | [Mohamed KARIM](https://github.com/themkarim) <sub>&#64;themkarim</sub> | **129** | 49 | <sub>Casablanca, Morocco</sub> |
 | 271 | [Aissa BOUGUERN](https://github.com/aissa-bouguern) <sub>&#64;aissa-bouguern</sub> | **128** | 19 | <sub>Agadir, Morocco</sub> |
 | 272 | [Serge Hallyn](https://github.com/hallyn) <sub>&#64;hallyn</sub> | **127** | 112 | <sub>Around</sub> |
 | 273 | [Mouad Boulahdoud](https://github.com/MouadBH) <sub>&#64;MouadBH</sub> | **127** | 55 | <sub>Casablanca, Morocco</sub> |

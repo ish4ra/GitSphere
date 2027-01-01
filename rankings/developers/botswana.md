@@ -848,12 +848,12 @@
 | 214 | [Victor Shimane](https://github.com/VictorShimane24) <sub>&#64;VictorShimane24</sub> | **4** | 12 | <sub>Gaborone, Botswana</sub> |
 | 215 | [Kabo Sekoto](https://github.com/iamskottk) <sub>&#64;iamskottk</sub> | **4** | 10 | <sub>Francistown</sub> |
 | 216 | [Loago Montsho](https://github.com/loagoMov) <sub>&#64;loagoMov</sub> | **4** | 10 | <sub>Gaborone Botswana</sub> |
-| 217 | [Phazha Chakalisa](https://github.com/PhazhaChakalisa) <sub>&#64;PhazhaChakalisa</sub> | **4** | 9 | <sub>Gaborone</sub> |
-| 218 | [Thato Matjologwe](https://github.com/thatochocks) <sub>&#64;thatochocks</sub> | **4** | 9 | <sub>Gaborone, Botswana</sub> |
-| 219 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 8 | <sub>Botswana</sub> |
-| 220 | [Timothy Monyake](https://github.com/timothymonyake) <sub>&#64;timothymonyake</sub> | **4** | 8 | <sub>Gaborone, Botswana</sub> |
-| 221 | [TrixusCode](https://github.com/TrixusCode) <sub>&#64;TrixusCode</sub> | **4** | 8 | <sub>Gaborone</sub> |
-| 222 | [Keletso Joy Ditlhotlhole](https://github.com/KeletsoJoyDitlhotlhole) <sub>&#64;KeletsoJoyDitlhotlhole</sub> | **4** | 7 | <sub>Gaborone, Botswana</sub> |
+| 217 | [Thato Matjologwe](https://github.com/thatochocks) <sub>&#64;thatochocks</sub> | **4** | 9 | <sub>Gaborone, Botswana</sub> |
+| 218 | [Ofentse Nglazi](https://github.com/prosperincode) <sub>&#64;prosperincode</sub> | **4** | 8 | <sub>Botswana</sub> |
+| 219 | [Timothy Monyake](https://github.com/timothymonyake) <sub>&#64;timothymonyake</sub> | **4** | 8 | <sub>Gaborone, Botswana</sub> |
+| 220 | [TrixusCode](https://github.com/TrixusCode) <sub>&#64;TrixusCode</sub> | **4** | 8 | <sub>Gaborone</sub> |
+| 221 | [Keletso Joy Ditlhotlhole](https://github.com/KeletsoJoyDitlhotlhole) <sub>&#64;KeletsoJoyDitlhotlhole</sub> | **4** | 7 | <sub>Gaborone, Botswana</sub> |
+| 222 | [Phazha Chakalisa](https://github.com/PhazhaChakalisa) <sub>&#64;PhazhaChakalisa</sub> | **4** | 7 | <sub>Gaborone</sub> |
 | 223 | [Barson, Valentine T](https://github.com/SirBarson) <sub>&#64;SirBarson</sub> | **4** | 7 | <sub>Botswana, Gaborone</sub> |
 | 224 | [Leslie](https://github.com/LesGit-dev) <sub>&#64;LesGit-dev</sub> | **4** | 6 | <sub>Botswana</sub> |
 | 225 | [SADC Climate Services Centre](https://github.com/sadccsc) <sub>&#64;sadccsc</sub> | **4** | 6 | <sub>Gaborone, Botswana</sub> |

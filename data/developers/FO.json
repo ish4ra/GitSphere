@@ -5,7 +5,7 @@
 "country": {"code":"FO","name":"Faroe Islands","slug":"faroe-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":139,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":29,"terms":50,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":139,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":32,"terms":50,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ2Nzk5NTUx","login":"kruseio","name":"Ragnar Kruse","url":"https://github.com/kruseio","avatarUrl":"https://avatars.githubusercontent.com/u/46799551?s=80&v=4","followers":187,"publicRepos":22,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjg2OTExNTE=","login":"TimonPeng","name":"Timon Peng","url":"https://github.com/TimonPeng","avatarUrl":"https://avatars.githubusercontent.com/u/8691151?s=80&v=4","followers":125,"publicRepos":37,"location":"Føroyar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -147,8 +147,8 @@
   {"rank":138,"id":"MDQ6VXNlcjIyNDE0MzU0","login":"shadhahn","name":"Joanny","url":"https://github.com/shadhahn","avatarUrl":"https://avatars.githubusercontent.com/u/22414354?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"},
   {"rank":139,"id":"MDQ6VXNlcjE4NzE3MzU4","login":"TorbjornN","name":"Torbjörn Nyström","url":"https://github.com/TorbjornN","avatarUrl":"https://avatars.githubusercontent.com/u/18717358?s=80&v=4","followers":0,"publicRepos":0,"location":"Faroe Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "459508f625957bfb",
-"updatedAt": "2027-01-01T17:26:14.043Z",
+"contentHash": "8702df7811c8a743",
+"updatedAt": "2027-01-01T19:36:03.900Z",
 "verifiedOn": "2026-12-30",
-"generatedAt": "2027-01-01T17:26:14.043Z"
+"generatedAt": "2027-01-01T19:36:03.900Z"
 }

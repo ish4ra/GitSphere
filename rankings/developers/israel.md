@@ -1548,8 +1548,8 @@
 | 890 | [Artem Nova](https://github.com/artemn0va) <sub>&#64;artemn0va</sub> | **31** | 53 | <sub>Israel</sub> |
 | 891 | [Yuval Goldberg](https://github.com/YuviGold) <sub>&#64;YuviGold</sub> | **31** | 46 | <sub>Israel</sub> |
 | 892 | [Eliahu Garcia Lozano](https://github.com/eligarlo) <sub>&#64;eligarlo</sub> | **31** | 44 | <sub>Israel</sub> |
-| 893 | [Amit Netanel](https://github.com/Abbabon) <sub>&#64;Abbabon</sub> | **31** | 42 | <sub>Tel Aviv, Israel</sub> |
-| 894 | [Eliel Haouzi](https://github.com/elielhaouzi) <sub>&#64;elielhaouzi</sub> | **31** | 42 | <sub>Israel</sub> |
+| 893 | [Eliel Haouzi](https://github.com/elielhaouzi) <sub>&#64;elielhaouzi</sub> | **31** | 42 | <sub>Israel</sub> |
+| 894 | [Amit Netanel](https://github.com/Abbabon) <sub>&#64;Abbabon</sub> | **31** | 41 | <sub>Tel Aviv, Israel</sub> |
 | 895 | [Sapir Dahan](https://github.com/SapirDahan) <sub>&#64;SapirDahan</sub> | **31** | 38 | <sub>Israel</sub> |
 | 896 | [Omri Grossman](https://github.com/OmriGM) <sub>&#64;OmriGM</sub> | **31** | 35 | <sub>Israel</sub> |
 | 897 | [Rami Yushuvaev](https://github.com/rami-elementor) <sub>&#64;rami-elementor</sub> | **31** | 34 | <sub>Israel</sub> |

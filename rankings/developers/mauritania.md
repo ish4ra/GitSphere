@@ -360,66 +360,66 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/hmd0x1"><img src="https://avatars.githubusercontent.com/u/171612825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmd0x1"><b>Hamoud</b></a><br><sub>&#64;hmd0x1</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">12</td>
-<td><sub>Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsabbar"><b>Mohamed Sabbar</b></a><br><sub>&#64;medsabbar</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">12</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/va0000ll"><img src="https://avatars.githubusercontent.com/u/16548209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/va0000ll"><b>mohamedvall ibrahim</b></a><br><sub>&#64;va0000ll</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">12</td>
 <td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/FOFANA12"><img src="https://avatars.githubusercontent.com/u/31351331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FOFANA12"><b>FOFANA BAKARY</b></a><br><sub>&#64;FOFANA12</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">67</td>
 <td><sub>NOUAKCHOT, MAURITANIE</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/bayedieng"><img src="https://avatars.githubusercontent.com/u/58934805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayedieng"><b>Baye Dieng</b></a><br><sub>&#64;bayedieng</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">28</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Dedahi-SDH"><img src="https://avatars.githubusercontent.com/u/192400375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dedahi-SDH"><b>Dedahi Sid’ahmed Heillahi</b></a><br><sub>&#64;Dedahi-SDH</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">18</td>
 <td><sub>Nouakchott</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/ahmedouvadel"><img src="https://avatars.githubusercontent.com/u/100805939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedouvadel"><b>Ahmedou Vadel</b></a><br><sub>&#64;ahmedouvadel</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">61</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/SheikhElMoctarG"><img src="https://avatars.githubusercontent.com/u/80722891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SheikhElMoctarG"><b>Sheikh El-Moctar</b></a><br><sub>&#64;SheikhElMoctarG</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">57</td>
 <td><sub>Mauritania</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/medmahmoudhdaya"><img src="https://avatars.githubusercontent.com/u/192469611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medmahmoudhdaya"><b>med mahmoud hdaya</b></a><br><sub>&#64;medmahmoudhdaya</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td><sub>nouakchott mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/hmd0x1"><img src="https://avatars.githubusercontent.com/u/171612825?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmd0x1"><b>Hamoud</b></a><br><sub>&#64;hmd0x1</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">12</td>
+<td><sub>Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -1132,7 +1132,7 @@
 | موريتانيا | 6 | ▎ | #178 <a href="https://github.com/Tourad-App">&#64;Tourad-App</a> |
 | Nouakchott Mauritania | 5 | ▎ | #2 <a href="https://github.com/AymanMady">&#64;AymanMady</a> |
 | Nouakchott - Mauritanie | 3 | ▏ | #9 <a href="https://github.com/ErgeibiMed">&#64;ErgeibiMed</a> |
-| NOUAKCHOT | 3 | ▏ | #52 <a href="https://github.com/FOFANA12">&#64;FOFANA12</a> |
+| NOUAKCHOT | 3 | ▏ | #51 <a href="https://github.com/FOFANA12">&#64;FOFANA12</a> |
 | Nouakchott Mauritanie | 3 | ▏ | #255 <a href="https://github.com/abdallahisouvi">&#64;abdallahisouvi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

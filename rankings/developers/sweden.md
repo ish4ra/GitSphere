@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/pontusab"><img src="https://avatars.githubusercontent.com/u/655158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pontusab"><b>Pontus Abrahamsson</b></a><br><sub>&#64;pontusab</sub></td>
-<td align="right"><b>1,371</b></td>
+<td align="right"><b>1,372</b></td>
 <td align="right">107</td>
 <td><sub>Stockholm</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/dejwid"><img src="https://avatars.githubusercontent.com/u/4366518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dejwid"><b>Dawid Paszko</b></a><br><sub>&#64;dejwid</sub></td>
-<td align="right"><b>1,302</b></td>
+<td align="right"><b>1,301</b></td>
 <td align="right">67</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -1363,13 +1363,13 @@
 | 713 | [Kim Hallberg](https://github.com/thinkverse) <sub>&#64;thinkverse</sub> | **132** | 284 | <sub>Stockholm, Sweden</sub> |
 | 714 | [Tobbe Lundberg](https://github.com/Tobbe) <sub>&#64;Tobbe</sub> | **132** | 204 | <sub>Sweden</sub> |
 | 715 | [Kokchun Giang](https://github.com/kokchun) <sub>&#64;kokchun</sub> | **132** | 88 | <sub>Göteborg</sub> |
-| 716 | [Alessandro Gasparini](https://github.com/ellessenne) <sub>&#64;ellessenne</sub> | **132** | 65 | <sub>Stockholm, Sweden</sub> |
-| 717 | [Tobias Almén](https://github.com/almenscorner) <sub>&#64;almenscorner</sub> | **132** | 37 | <sub>Sweden</sub> |
-| 718 | [Cesar Talén](https://github.com/cesartalen) <sub>&#64;cesartalen</sub> | **132** | 22 | <sub>Sweden, Västerås</sub> |
-| 719 | [Mattias](https://github.com/lassekongo83) <sub>&#64;lassekongo83</sub> | **132** | 21 | <sub>Sweden</sub> |
-| 720 | [Carl Hörberg](https://github.com/carlhoerberg) <sub>&#64;carlhoerberg</sub> | **131** | 134 | <sub>Sweden</sub> |
+| 716 | [Tobias Almén](https://github.com/almenscorner) <sub>&#64;almenscorner</sub> | **132** | 37 | <sub>Sweden</sub> |
+| 717 | [Cesar Talén](https://github.com/cesartalen) <sub>&#64;cesartalen</sub> | **132** | 22 | <sub>Sweden, Västerås</sub> |
+| 718 | [Mattias](https://github.com/lassekongo83) <sub>&#64;lassekongo83</sub> | **132** | 21 | <sub>Sweden</sub> |
+| 719 | [Carl Hörberg](https://github.com/carlhoerberg) <sub>&#64;carlhoerberg</sub> | **131** | 134 | <sub>Sweden</sub> |
+| 720 | [Alessandro Gasparini](https://github.com/ellessenne) <sub>&#64;ellessenne</sub> | **131** | 65 | <sub>Stockholm, Sweden</sub> |
 | 721 | [Gunnar Grosch](https://github.com/gunnargrosch) <sub>&#64;gunnargrosch</sub> | **131** | 65 | <sub>Karlstad, Sweden</sub> |
-| 722 | [Alek Åström](https://github.com/MrAlek) <sub>&#64;MrAlek</sub> | **131** | 51 | <sub>Stockholm, Sweden</sub> |
+| 722 | [Alek Åström](https://github.com/MrAlek) <sub>&#64;MrAlek</sub> | **131** | 52 | <sub>Stockholm, Sweden</sub> |
 | 723 | [Tobias Blomberg](https://github.com/sm0svx) <sub>&#64;sm0svx</sub> | **131** | 19 | <sub>Sweden</sub> |
 | 724 | [ßalazs €lhart](https://github.com/elh-art) <sub>&#64;elh-art</sub> | **131** | 13 | <sub>Jönköping</sub> |
 | 725 | [Leonard Gram](https://github.com/xlson) <sub>&#64;xlson</sub> | **131** | 13 | <sub>Stockholm, Sweden</sub> |

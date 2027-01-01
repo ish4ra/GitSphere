@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>139</b></td>
 <td align="right">25</td>
 <td><sub>Tashkent</sub></td>
 </tr>
@@ -606,8 +606,8 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/nafderlin"><img src="https://avatars.githubusercontent.com/u/216635476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nafderlin"><b>Abubakr</b></a><br><sub>&#64;nafderlin</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">49</td>
+<td align="right"><b>134</b></td>
+<td align="right">48</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
@@ -1056,7 +1056,7 @@
 | 414 | [Abduvoitov](https://github.com/Muhammadqodir) <sub>&#64;Muhammadqodir</sub> | **37** | 72 | <sub>Fergana, Uzbekistan</sub> |
 | 415 | [Omonullo Raimkulov](https://github.com/omon212) <sub>&#64;omon212</sub> | **37** | 69 | <sub>Uzbekistan, Tashkent</sub> |
 | 416 | [Husan](https://github.com/hwandev12) <sub>&#64;hwandev12</sub> | **37** | 49 | <sub>Andijan</sub> |
-| 417 | [Firdavs Normurodov](https://github.com/firdavsdev07) <sub>&#64;firdavsdev07</sub> | **37** | 45 | <sub>Tashkent, Uzbekistan</sub> |
+| 417 | [Firdavs Normurodov](https://github.com/firdavsdev07) <sub>&#64;firdavsdev07</sub> | **37** | 46 | <sub>Tashkent, Uzbekistan</sub> |
 | 418 | [Otabek Abdiraimov](https://github.com/abdiraimov-otabek) <sub>&#64;abdiraimov-otabek</sub> | **37** | 42 | <sub>Tashkent, Uzbekistan</sub> |
 | 419 | [Iqboljon Raimjanov](https://github.com/developer-iraimjanov) <sub>&#64;developer-iraimjanov</sub> | **37** | 38 | <sub>Fergana, Uzbekistan</sub> |
 | 420 | [Shukhrat Utaboev](https://github.com/shukhratutaboev) <sub>&#64;shukhratutaboev</sub> | **37** | 37 | <sub>Tashkent Uzbekistan</sub> |

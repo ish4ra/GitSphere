@@ -761,7 +761,7 @@
 | 127 | [Lynan Thon](https://github.com/LynanThon) <sub>&#64;LynanThon</sub> | **35** | 10 | <sub>Cambodia</sub> |
 | 128 | [Vudthi](https://github.com/Vudthi) <sub>&#64;Vudthi</sub> | **35** | 5 | <sub>Cambodia</sub> |
 | 129 | [Oeng Mengthong](https://github.com/oengmengthong) <sub>&#64;oengmengthong</sub> | **34** | 110 | <sub>phnom penh</sub> |
-| 130 | [LY ChhayThean](https://github.com/chhaytheanly) <sub>&#64;chhaytheanly</sub> | **34** | 44 | <sub>Phnom Penh, Cambodia</sub> |
+| 130 | [LY ChhayThean](https://github.com/chhaytheanly) <sub>&#64;chhaytheanly</sub> | **34** | 45 | <sub>Phnom Penh, Cambodia</sub> |
 | 131 | [Pheng Tola](https://github.com/phengtola) <sub>&#64;phengtola</sub> | **34** | 32 | <sub>Cambodia</sub> |
 | 132 | [MUTHBoravy](https://github.com/muthboravy007) <sub>&#64;muthboravy007</sub> | **34** | 12 | <sub>Phnom Penh, Cambodia</sub> |
 | 133 | [Chetra Seng](https://github.com/chetra-seng) <sub>&#64;chetra-seng</sub> | **33** | 84 | <sub>Phnom Penh, Cambodia</sub> |
@@ -771,12 +771,12 @@
 | 137 | [Touch Sek](https://github.com/TouchSek) <sub>&#64;TouchSek</sub> | **33** | 10 | <sub>Phnom Penh</sub> |
 | 138 | [Channa Ly](https://github.com/channainfo) <sub>&#64;channainfo</sub> | **32** | 322 | <sub>Phnom Penh</sub> |
 | 139 | [President Alien](https://github.com/Choeng-Rayu) <sub>&#64;Choeng-Rayu</sub> | **32** | 88 | <sub>Cambodia</sub> |
-| 140 | [Hanritheasen Sreng](https://github.com/ritheasen) <sub>&#64;ritheasen</sub> | **32** | 18 | <sub>Cambodia</sub> |
-| 141 | [Socret Lee](https://github.com/Socret360) <sub>&#64;Socret360</sub> | **32** | 17 | <sub>Phnom Penh, Cambodia</sub> |
-| 142 | [Sreyphea Sin](https://github.com/sreypheasin) <sub>&#64;sreypheasin</sub> | **32** | 6 | <sub>Cambodia</sub> |
-| 143 | [Taing PengSreng](https://github.com/taingp) <sub>&#64;taingp</sub> | **32** | 0 | <sub>Phnom Penh, Cambodia</sub> |
-| 144 | [Nalen Srin](https://github.com/NalenSrin123) <sub>&#64;NalenSrin123</sub> | **31** | 154 | <sub>Phnom Penh</sub> |
-| 145 | [srun-sochettra](https://github.com/srun-sochettra) <sub>&#64;srun-sochettra</sub> | **31** | 47 | <sub>Phnom Penh, Cambodia</sub> |
+| 140 | [srun-sochettra](https://github.com/srun-sochettra) <sub>&#64;srun-sochettra</sub> | **32** | 47 | <sub>Phnom Penh, Cambodia</sub> |
+| 141 | [Hanritheasen Sreng](https://github.com/ritheasen) <sub>&#64;ritheasen</sub> | **32** | 18 | <sub>Cambodia</sub> |
+| 142 | [Socret Lee](https://github.com/Socret360) <sub>&#64;Socret360</sub> | **32** | 17 | <sub>Phnom Penh, Cambodia</sub> |
+| 143 | [Sreyphea Sin](https://github.com/sreypheasin) <sub>&#64;sreypheasin</sub> | **32** | 6 | <sub>Cambodia</sub> |
+| 144 | [Taing PengSreng](https://github.com/taingp) <sub>&#64;taingp</sub> | **32** | 0 | <sub>Phnom Penh, Cambodia</sub> |
+| 145 | [Nalen Srin](https://github.com/NalenSrin123) <sub>&#64;NalenSrin123</sub> | **31** | 154 | <sub>Phnom Penh</sub> |
 | 146 | [vutpov](https://github.com/vutpov) <sub>&#64;vutpov</sub> | **31** | 31 | <sub>Phnom Penh</sub> |
 | 147 | [Mingthean Lay](https://github.com/mingtheanlay) <sub>&#64;mingtheanlay</sub> | **31** | 17 | <sub>Phnom Penh, Cambodia</sub> |
 | 148 | [Heng Vathanak](https://github.com/hengvathanak) <sub>&#64;hengvathanak</sub> | **31** | 6 | <sub>Cambodia</sub> |
@@ -1681,7 +1681,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,395 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 116 of 174 in round 2.
+- **Location discovery:** term 119 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -1229,7 +1229,7 @@
 | 579 | [Diego Fleitas](https://github.com/DiegoFleitas) <sub>&#64;DiegoFleitas</sub> | **18** | 64 | <sub>Montevideo</sub> |
 | 580 | [guidodinello](https://github.com/guidodinello) <sub>&#64;guidodinello</sub> | **18** | 62 | <sub>Canelones, Uruguay</sub> |
 | 581 | [Marcelo Rodriguez](https://github.com/chelorope) <sub>&#64;chelorope</sub> | **18** | 52 | <sub>Montevideo, Uruguay</sub> |
-| 582 | [Jesus Aguiar](https://github.com/JesusGerardoAguiar) <sub>&#64;JesusGerardoAguiar</sub> | **18** | 39 | <sub>Uruguay</sub> |
+| 582 | [Jesus Aguiar](https://github.com/JesusGerardoAguiar) <sub>&#64;JesusGerardoAguiar</sub> | **18** | 40 | <sub>Uruguay</sub> |
 | 583 | [Gerardo Marset](https://github.com/ideka) <sub>&#64;ideka</sub> | **18** | 38 | <sub>Montevideo, Uruguay</sub> |
 | 584 | [Sebastián Meljem](https://github.com/0x5abe) <sub>&#64;0x5abe</sub> | **18** | 37 | <sub>Uruguay</sub> |
 | 585 | [Ignacio Montero](https://github.com/IGMontero) <sub>&#64;IGMontero</sub> | **18** | 37 | <sub>Montevideo, Uruguay</sub> |
@@ -1413,9 +1413,9 @@
 | 755 | [Diego Cotelo](https://github.com/dcotelo) <sub>&#64;dcotelo</sub> | **14** | 46 | <sub>Uruguay</sub> |
 | 756 | [Emanuel Lopez](https://github.com/emalopezperez) <sub>&#64;emalopezperez</sub> | **14** | 45 | <sub>Uruguay</sub> |
 | 757 | [Juan Rodríguez](https://github.com/JuanAndresRodriguez) <sub>&#64;JuanAndresRodriguez</sub> | **14** | 41 | <sub>Uruguay</sub> |
-| 758 | [Darío Macchi](https://github.com/dariomac) <sub>&#64;dariomac</sub> | **14** | 40 | <sub>Montevideo, Uruguay</sub> |
-| 759 | [Guido Dizioli](https://github.com/guidodizi) <sub>&#64;guidodizi</sub> | **14** | 40 | <sub>Montevideo, Uruguay</sub> |
-| 760 | [Cloud Bridge UY](https://github.com/cloudbridgeuy) <sub>&#64;cloudbridgeuy</sub> | **14** | 39 | <sub>Montevideo, Uruguay</sub> |
+| 758 | [Cloud Bridge UY](https://github.com/cloudbridgeuy) <sub>&#64;cloudbridgeuy</sub> | **14** | 40 | <sub>Montevideo, Uruguay</sub> |
+| 759 | [Darío Macchi](https://github.com/dariomac) <sub>&#64;dariomac</sub> | **14** | 40 | <sub>Montevideo, Uruguay</sub> |
+| 760 | [Guido Dizioli](https://github.com/guidodizi) <sub>&#64;guidodizi</sub> | **14** | 40 | <sub>Montevideo, Uruguay</sub> |
 | 761 | [Joaquin Segovia](https://github.com/joasegovia9427) <sub>&#64;joasegovia9427</sub> | **14** | 39 | <sub>Montevideo, Uruguay.</sub> |
 | 762 | [German Prostakov](https://github.com/GProst) <sub>&#64;GProst</sub> | **14** | 29 | <sub>Montevideo, Uruguay</sub> |
 | 763 | [Eduardo](https://github.com/edos21) <sub>&#64;edos21</sub> | **14** | 27 | <sub>Uruguay</sub> |

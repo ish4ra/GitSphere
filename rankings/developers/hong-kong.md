@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/SummerSec"><img src="https://avatars.githubusercontent.com/u/47944478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SummerSec"><b>SummerSec</b></a><br><sub>&#64;SummerSec</sub></td>
-<td align="right"><b>1,773</b></td>
+<td align="right"><b>1,774</b></td>
 <td align="right">156</td>
 <td><sub>HongKong</sub></td>
 </tr>
@@ -948,7 +948,7 @@
 | 306 | [WhiteNoise](https://github.com/davidqw) <sub>&#64;davidqw</sub> | **139** | 73 | <sub>HongKong</sub> |
 | 307 | [VoldeSec](https://github.com/VoldeSec) <sub>&#64;VoldeSec</sub> | **139** | 18 | <sub>Hong Kong</sub> |
 | 308 | [Louis Law, louiscklaw](https://github.com/louiscklaw) <sub>&#64;louiscklaw</sub> | **138** | 1,137 | <sub>Hong Kong</sub> |
-| 309 | [Philip R. Zhang](https://github.com/rphilipzhang) <sub>&#64;rphilipzhang</sub> | **138** | 128 | <sub>Hong Kong, Beijing, Shenzhen</sub> |
+| 309 | [Philip R. Zhang](https://github.com/rphilipzhang) <sub>&#64;rphilipzhang</sub> | **138** | 129 | <sub>Hong Kong, Beijing, Shenzhen</sub> |
 | 310 | [Tianhe Wu](https://github.com/TianheWu) <sub>&#64;TianheWu</sub> | **138** | 51 | <sub>Hong Kong</sub> |
 | 311 | [Kevin Leung](https://github.com/kevinresol) <sub>&#64;kevinresol</sub> | **137** | 393 | <sub>Sydney / Hong Kong</sub> |
 | 312 | [Zj-BinXia](https://github.com/Zj-BinXia) <sub>&#64;Zj-BinXia</sub> | **137** | 19 | <sub>Hong Kong</sub> |

@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T02:58:49.321Z",
 "terms": {"count":149,"fingerprint":"149:4575e20"},
 "termIndex": 0,
-"specIndex": 0,
-"active": {"term":"Greece","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:44:42Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:58:49.321Z","stats":{"splits":58,"leaves":58,"pages":536}},
+"specIndex": 1,
+"active": {"term":"Greece","kind":"organizations","queue":[{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T19:08:38.713Z","stats":{"splits":2,"leaves":2,"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":594,"pages":536,"accounts":24889},
-"updatedAt": "2026-11-23T02:58:49.321Z"
+"stats": {"requests":600,"pages":540,"accounts":24978},
+"updatedAt": "2027-01-01T19:08:38.713Z"
 }

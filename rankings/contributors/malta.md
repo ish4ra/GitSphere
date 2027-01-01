@@ -539,6 +539,15 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/nexuslinkproductions"><img src="https://avatars.githubusercontent.com/u/273246263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nexuslinkproductions"><b>Marcel Spatz</b></a><br><sub>&#64;nexuslinkproductions · 9 followers</sub></td>
+<td align="right"><b>540</b></td>
+<td align="right">336</td>
+<td align="right">143</td>
+<td align="right">18</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/stephenlautier"><img src="https://avatars.githubusercontent.com/u/3908723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stephenlautier"><b>Stephen Lautier</b></a><br><sub>&#64;stephenlautier · 46 followers</sub></td>
 <td align="right"><b>528</b></td>
 <td align="right">286</td>
@@ -547,7 +556,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/costa911"><img src="https://avatars.githubusercontent.com/u/102555905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/costa911"><b>Costa</b></a><br><sub>&#64;costa911 · 10 followers</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">494</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/martinbartolo"><img src="https://avatars.githubusercontent.com/u/89867443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinbartolo"><b>Martin Bartolo</b></a><br><sub>&#64;martinbartolo · 1 followers</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">399</td>
@@ -565,7 +574,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/alexportelli12"><img src="https://avatars.githubusercontent.com/u/27212202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexportelli12"><b>Alex Portelli</b></a><br><sub>&#64;alexportelli12 · 5 followers</sub></td>
 <td align="right"><b>502</b></td>
 <td align="right">394</td>
@@ -574,22 +583,13 @@
 <td align="right">12</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/XairRrR"><img src="https://avatars.githubusercontent.com/u/171828179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XairRrR"><b>ntautorithy</b></a><br><sub>&#64;XairRrR · 0 followers</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">109</td>
 <td align="right">91</td>
 <td align="right">288</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/nexuslinkproductions"><img src="https://avatars.githubusercontent.com/u/273246263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nexuslinkproductions"><b>Marcel Spatz</b></a><br><sub>&#64;nexuslinkproductions · 9 followers</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">179</td>
-<td align="right">199</td>
-<td align="right">18</td>
-<td align="right">76</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -693,8 +693,8 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/mecha"><img src="https://avatars.githubusercontent.com/u/5425482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mecha"><b>Miguel Muscat</b></a><br><sub>&#64;mecha · 18 followers</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">379</td>
+<td align="right"><b>384</b></td>
+<td align="right">378</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -1738,7 +1738,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Camila Macedo](https://github.com/camilamacedo86) <sub>&#64;camilamacedo86</sub> | **804** | #12 |
 | 🥈 | [R.I.Pienaar](https://github.com/ripienaar) <sub>&#64;ripienaar</sub> | **427** | #6 |
-| 🥉 | [ntautorithy](https://github.com/XairRrR) <sub>&#64;XairRrR</sub> | **288** | #62 |
+| 🥉 | [ntautorithy](https://github.com/XairRrR) <sub>&#64;XairRrR</sub> | **288** | #63 |
 | 4 | [Kevin Busuttil](https://github.com/KevinBusuttil) <sub>&#64;KevinBusuttil</sub> | **250** | #8 |
 | 5 | [Sergei Romanchuk](https://github.com/GefMar) <sub>&#64;GefMar</sub> | **203** | #26 |
 | 6 | [Filippo Sallemi](https://github.com/tonyputi) <sub>&#64;tonyputi</sub> | **199** | #37 |

@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:1400dde9"},
 "termIndex": 63,
 "specIndex": 0,
-"active": {"term":"Vilnius","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T11:49:46.416Z","stats":{"splits":24,"leaves":23,"pages":36}},
+"active": {"term":"Vilnius","kind":"users","queue":[{"metric":[3,5],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-31T11:49:46.416Z","stats":{"splits":25,"leaves":24,"pages":41}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":586,"pages":475,"accounts":13258},
+"stats": {"requests":592,"pages":480,"accounts":13505},
 "updatedAt": "2026-12-31T03:35:20.309Z"
 }

@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/jonathanmuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonathanmuk/Kylie"><b>jonathanmuk/Kylie</b></a><br><sub>Whatsap Agent</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>

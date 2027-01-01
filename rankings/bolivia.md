@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/SergioRibera.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergioRibera/cmp-dotenv"><b>SergioRibera/cmp-dotenv</b></a><br><sub>cmp import and use all environment variables from .env.&#42; and system</sub></td>
-<td align="right"><b>92</b></td>
+<td align="right"><b>93</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
@@ -736,7 +736,7 @@
 | No language detected | 9 | ███ | 850 | #8 <a href="https://github.com/ospfranco/react-native-quick-sqlite">ospfranco/react-native-quick-sqlite</a> |
 | Rust | 8 | ██▋ | 466 | #14 <a href="https://github.com/SergioRibera/sss">SergioRibera/sss</a> |
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
-| Lua | 6 | ██ | 341 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
+| Lua | 6 | ██ | 342 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | C | 5 | █▋ | 158 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
 | JavaScript | 5 | █▋ | 156 | #43 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
 | Dart | 4 | █▍ | 368 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |

@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/arikon"><img src="https://avatars.githubusercontent.com/u/75247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arikon"><b>Sergey Belov</b></a><br><sub>&#64;arikon</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Tivat, Montenegro</sub></td>
 </tr>
 <tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/potapenko"><img src="https://avatars.githubusercontent.com/u/612926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/potapenko"><b>Eugene Potapenko</b></a><br><sub>&#64;potapenko</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
@@ -1046,7 +1046,7 @@
 | 404 | [Milica Savović](https://github.com/milicasavovic) <sub>&#64;milicasavovic</sub> | **4** | 1 | <sub>Montenegro, Podgorica</sub> |
 | 405 | [Viacheslav Bida](https://github.com/Bedismo) <sub>&#64;Bedismo</sub> | **4** | 0 | <sub>Montenegro, Bar</sub> |
 | 406 | [Ljubomir Djurovic](https://github.com/ljubodjuro) <sub>&#64;ljubodjuro</sub> | **4** | 0 | <sub>Podgorica, Montenegro</sub> |
-| 407 | [Kirill Lakhtachev](https://github.com/lacodda) <sub>&#64;lacodda</sub> | **3** | 75 | <sub>Montenegro</sub> |
+| 407 | [Kirill Lakhtachev](https://github.com/lacodda) <sub>&#64;lacodda</sub> | **3** | 78 | <sub>Montenegro</sub> |
 | 408 | [Leo K](https://github.com/leokotman) <sub>&#64;leokotman</sub> | **3** | 68 | <sub>Montenegro</sub> |
 | 409 | [Danila Minustin](https://github.com/dminustin) <sub>&#64;dminustin</sub> | **3** | 60 | <sub>Montenegro, Tivat</sub> |
 | 410 | [npetyaeva](https://github.com/npetyaeva) <sub>&#64;npetyaeva</sub> | **3** | 56 | <sub>Montenegro</sub> |

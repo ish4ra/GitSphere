@@ -954,7 +954,7 @@
 | 312 | [Carlos Soto](https://github.com/Desconocido502) <sub>&#64;Desconocido502</sub> | **17** | 67 | <sub>Guatemala City, Guatemala</sub> |
 | 313 | [Roberto SLopez](https://github.com/roberto-slopez) <sub>&#64;roberto-slopez</sub> | **17** | 63 | <sub>Guatemala</sub> |
 | 314 | [Ruldin Ayala](https://github.com/ruldin) <sub>&#64;ruldin</sub> | **17** | 63 | <sub>Guatemala</sub> |
-| 315 | [Enner Mendizabal](https://github.com/ennero) <sub>&#64;ennero</sub> | **17** | 55 | <sub>Guatemala, Guatemala city</sub> |
+| 315 | [Enner Mendizabal](https://github.com/ennero) <sub>&#64;ennero</sub> | **17** | 57 | <sub>Guatemala, Guatemala city</sub> |
 | 316 | [Pablo Muralles](https://github.com/PabloMuralles) <sub>&#64;PabloMuralles</sub> | **17** | 41 | <sub>Guatemala City</sub> |
 | 317 | [Luis Ramos](https://github.com/guicho0601) <sub>&#64;guicho0601</sub> | **17** | 39 | <sub>Guatemala</sub> |
 | 318 | [Fidel Esteban Morales Cifuentes](https://github.com/fidmor89) <sub>&#64;fidmor89</sub> | **17** | 36 | <sub>Guatemala</sub> |

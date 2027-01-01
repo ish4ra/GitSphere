@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/IvanBila"><img src="https://avatars.githubusercontent.com/u/13482373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IvanBila"><b>Connoisseur</b></a><br><sub>&#64;IvanBila</sub></td>
 <td align="right"><b>136</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Uanela"><img src="https://avatars.githubusercontent.com/u/104281989?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uanela"><b>Uanela Como</b></a><br><sub>&#64;Uanela</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">88</td>
 <td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>

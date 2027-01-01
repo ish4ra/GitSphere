@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy</sub></td>
+<td align="right"><b>137</b></td>
+<td align="right">55</td>
+<td><sub>Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/vmiklos"><img src="https://avatars.githubusercontent.com/u/13838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmiklos"><b>Miklos Vajna</b></a><br><sub>&#64;vmiklos</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">96</td>
 <td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/kissgyorgy"><img src="https://avatars.githubusercontent.com/u/244203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kissgyorgy"><b>György Kiss</b></a><br><sub>&#64;kissgyorgy</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">55</td>
-<td><sub>Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -1634,28 +1634,28 @@
 | 976 | [Banszky](https://github.com/banszkyy) <sub>&#64;banszkyy</sub> | **17** | 61 | <sub>Hungary</sub> |
 | 977 | [Péter Szabados](https://github.com/petersohn) <sub>&#64;petersohn</sub> | **17** | 60 | <sub>Hungary</sub> |
 | 978 | [Adam Haris](https://github.com/harisadam) <sub>&#64;harisadam</sub> | **17** | 58 | <sub>Budapest, Hungary</sub> |
-| 979 | [Peter Karakas](https://github.com/peti2001) <sub>&#64;peti2001</sub> | **17** | 51 | <sub>Debrecen, Hungary</sub> |
-| 980 | [Laci Szűcs](https://github.com/ifroz) <sub>&#64;ifroz</sub> | **17** | 42 | <sub>Hungary</sub> |
-| 981 | [Sonkoly Bence](https://github.com/shie1) <sub>&#64;shie1</sub> | **17** | 42 | <sub>Hungary</sub> |
-| 982 | [László Baráth](https://github.com/Sasszem) <sub>&#64;Sasszem</sub> | **17** | 41 | <sub>Szolnok, Hungary</sub> |
-| 983 | [Adam Vajda](https://github.com/vjdad4m) <sub>&#64;vjdad4m</sub> | **17** | 40 | <sub>Hungary</sub> |
-| 984 | [Balag Bálint](https://github.com/datwalkerv) <sub>&#64;datwalkerv</sub> | **17** | 39 | <sub>Debrecen, Hungary</sub> |
-| 985 | [Sivadinesh](https://github.com/SivadineshPonrajan) <sub>&#64;SivadineshPonrajan</sub> | **17** | 39 | <sub>Budapest, Hungary</sub> |
-| 986 | [Papp Krisztián](https://github.com/Tacsiazuma) <sub>&#64;Tacsiazuma</sub> | **17** | 39 | <sub>Magyarország</sub> |
-| 987 | [Marouane Skandaji](https://github.com/marouenes) <sub>&#64;marouenes</sub> | **17** | 38 | <sub>Budapest, Hungary</sub> |
-| 988 | [Tarnay Kálmán](https://github.com/kalmi) <sub>&#64;kalmi</sub> | **17** | 37 | <sub>Budapest, Hungary</sub> |
-| 989 | [notisrac](https://github.com/notisrac) <sub>&#64;notisrac</sub> | **17** | 35 | <sub>Budapest, HUNGARY</sub> |
-| 990 | [Ákos Szabó](https://github.com/heunetik) <sub>&#64;heunetik</sub> | **17** | 32 | <sub>Debrecen, Hungary</sub> |
-| 991 | [Tamas Csizmadia](https://github.com/tcsizmadia) <sub>&#64;tcsizmadia</sub> | **17** | 30 | <sub>Kaposvár, Hungary</sub> |
-| 992 | [zsotroav](https://github.com/zsotroav) <sub>&#64;zsotroav</sub> | **17** | 30 | <sub>Budapest, Hungary</sub> |
-| 993 | [Avi Charlop](https://github.com/acharlop) <sub>&#64;acharlop</sub> | **17** | 26 | <sub>Hungary (CET)</sub> |
-| 994 | [Zalán](https://github.com/tothzalan) <sub>&#64;tothzalan</sub> | **17** | 26 | <sub>Hungary</sub> |
-| 995 | [Zayar Htet](https://github.com/zayarhtet) <sub>&#64;zayarhtet</sub> | **17** | 26 | <sub>Hungary</sub> |
-| 996 | [Mohammed Salah Al-Radhi](https://github.com/malradhi) <sub>&#64;malradhi</sub> | **17** | 24 | <sub>Budapest, Hungary</sub> |
-| 997 | [Peter Bartha](https://github.com/peterbartha) <sub>&#64;peterbartha</sub> | **17** | 23 | <sub>Hungary</sub> |
-| 998 | [Bence Hagymási](https://github.com/hb3nce04) <sub>&#64;hb3nce04</sub> | **17** | 21 | <sub>Hungary, Nyíregyháza</sub> |
-| 999 | [Tibor Simon](https://github.com/tiborsimon) <sub>&#64;tiborsimon</sub> | **17** | 21 | <sub>Hungary</sub> |
-| 1000 | [Viktor Honti](https://github.com/jamonserrano) <sub>&#64;jamonserrano</sub> | **17** | 20 | <sub>Budapest, Hungary</sub> |
+| 979 | [Bennour Mohamed Hsin](https://github.com/bennour007) <sub>&#64;bennour007</sub> | **17** | 54 | <sub>Hungary</sub> |
+| 980 | [Peter Karakas](https://github.com/peti2001) <sub>&#64;peti2001</sub> | **17** | 51 | <sub>Debrecen, Hungary</sub> |
+| 981 | [Laci Szűcs](https://github.com/ifroz) <sub>&#64;ifroz</sub> | **17** | 42 | <sub>Hungary</sub> |
+| 982 | [Sonkoly Bence](https://github.com/shie1) <sub>&#64;shie1</sub> | **17** | 42 | <sub>Hungary</sub> |
+| 983 | [László Baráth](https://github.com/Sasszem) <sub>&#64;Sasszem</sub> | **17** | 41 | <sub>Szolnok, Hungary</sub> |
+| 984 | [Adam Vajda](https://github.com/vjdad4m) <sub>&#64;vjdad4m</sub> | **17** | 40 | <sub>Hungary</sub> |
+| 985 | [Balag Bálint](https://github.com/datwalkerv) <sub>&#64;datwalkerv</sub> | **17** | 39 | <sub>Debrecen, Hungary</sub> |
+| 986 | [Sivadinesh](https://github.com/SivadineshPonrajan) <sub>&#64;SivadineshPonrajan</sub> | **17** | 39 | <sub>Budapest, Hungary</sub> |
+| 987 | [Papp Krisztián](https://github.com/Tacsiazuma) <sub>&#64;Tacsiazuma</sub> | **17** | 39 | <sub>Magyarország</sub> |
+| 988 | [Marouane Skandaji](https://github.com/marouenes) <sub>&#64;marouenes</sub> | **17** | 38 | <sub>Budapest, Hungary</sub> |
+| 989 | [Tarnay Kálmán](https://github.com/kalmi) <sub>&#64;kalmi</sub> | **17** | 37 | <sub>Budapest, Hungary</sub> |
+| 990 | [notisrac](https://github.com/notisrac) <sub>&#64;notisrac</sub> | **17** | 35 | <sub>Budapest, HUNGARY</sub> |
+| 991 | [Ákos Szabó](https://github.com/heunetik) <sub>&#64;heunetik</sub> | **17** | 32 | <sub>Debrecen, Hungary</sub> |
+| 992 | [Tamas Csizmadia](https://github.com/tcsizmadia) <sub>&#64;tcsizmadia</sub> | **17** | 30 | <sub>Kaposvár, Hungary</sub> |
+| 993 | [zsotroav](https://github.com/zsotroav) <sub>&#64;zsotroav</sub> | **17** | 30 | <sub>Budapest, Hungary</sub> |
+| 994 | [Avi Charlop](https://github.com/acharlop) <sub>&#64;acharlop</sub> | **17** | 26 | <sub>Hungary (CET)</sub> |
+| 995 | [Zalán](https://github.com/tothzalan) <sub>&#64;tothzalan</sub> | **17** | 26 | <sub>Hungary</sub> |
+| 996 | [Zayar Htet](https://github.com/zayarhtet) <sub>&#64;zayarhtet</sub> | **17** | 26 | <sub>Hungary</sub> |
+| 997 | [Mohammed Salah Al-Radhi](https://github.com/malradhi) <sub>&#64;malradhi</sub> | **17** | 24 | <sub>Budapest, Hungary</sub> |
+| 998 | [Peter Bartha](https://github.com/peterbartha) <sub>&#64;peterbartha</sub> | **17** | 23 | <sub>Hungary</sub> |
+| 999 | [Bence Hagymási](https://github.com/hb3nce04) <sub>&#64;hb3nce04</sub> | **17** | 21 | <sub>Hungary, Nyíregyháza</sub> |
+| 1000 | [Tibor Simon](https://github.com/tiborsimon) <sub>&#64;tiborsimon</sub> | **17** | 21 | <sub>Hungary</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Budapest | 453 | ████████ | #1 <a href="https://github.com/Jones-6199">&#64;Jones-6199</a> |
+| Budapest | 452 | ████████ | #1 <a href="https://github.com/Jones-6199">&#64;Jones-6199</a> |
 | Szeged | 26 | ▌ | #88 <a href="https://github.com/renatahodovan">&#64;renatahodovan</a> |
 | Debrecen | 20 | ▍ | #38 <a href="https://github.com/kocsismate">&#64;kocsismate</a> |
 | Pécs | 5 | ▏ | #323 <a href="https://github.com/wpmed92">&#64;wpmed92</a> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,408 attributed developers are tracked; the cutoff is 17 followers.
-- **Location discovery:** term 17 of 153 in round 1.
+- Organizations are excluded. 2,409 attributed developers are tracked; the cutoff is 17 followers.
+- **Location discovery:** term 20 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

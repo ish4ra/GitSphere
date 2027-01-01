@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/tiemma"><img src="https://avatars.githubusercontent.com/u/14789630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiemma"><b>Bakman</b></a><br><sub>&#64;tiemma</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">76</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -907,11 +907,11 @@
 | 265 | [Rónán Carrigan](https://github.com/rcarriga) <sub>&#64;rcarriga</sub> | **138** | 40 | <sub>Dublin</sub> |
 | 266 | [Badhan Sen](https://github.com/Badhansen) <sub>&#64;Badhansen</sub> | **137** | 183 | <sub>Dublin, Ireland</sub> |
 | 267 | [Brian McGee](https://github.com/brianmcgee) <sub>&#64;brianmcgee</sub> | **137** | 74 | <sub>Ireland</sub> |
-| 268 | [niqdev](https://github.com/niqdev) <sub>&#64;niqdev</sub> | **137** | 57 | <sub>Dublin</sub> |
-| 269 | [Dave Earley](https://github.com/daveearley) <sub>&#64;daveearley</sub> | **137** | 38 | <sub>Dublin, Ireland</sub> |
-| 270 | [Adrian Rossouw](https://github.com/AdrianRossouw) <sub>&#64;AdrianRossouw</sub> | **136** | 84 | <sub>Dublin, Ireland</sub> |
-| 271 | [Moses Esan](https://github.com/MosesEsan) <sub>&#64;MosesEsan</sub> | **136** | 35 | <sub>Dublin, Ireland</sub> |
-| 272 | [Arijit](https://github.com/idontknowjs) <sub>&#64;idontknowjs</sub> | **136** | 27 | <sub>Dublin, Ireland</sub> |
+| 268 | [Dave Earley](https://github.com/daveearley) <sub>&#64;daveearley</sub> | **137** | 38 | <sub>Dublin, Ireland</sub> |
+| 269 | [Adrian Rossouw](https://github.com/AdrianRossouw) <sub>&#64;AdrianRossouw</sub> | **136** | 84 | <sub>Dublin, Ireland</sub> |
+| 270 | [Moses Esan](https://github.com/MosesEsan) <sub>&#64;MosesEsan</sub> | **136** | 35 | <sub>Dublin, Ireland</sub> |
+| 271 | [Arijit](https://github.com/idontknowjs) <sub>&#64;idontknowjs</sub> | **136** | 27 | <sub>Dublin, Ireland</sub> |
+| 272 | [niqdev](https://github.com/niqdev) <sub>&#64;niqdev</sub> | **135** | 58 | <sub>Dublin</sub> |
 | 273 | [Arash Mousavi](https://github.com/arashm) <sub>&#64;arashm</sub> | **135** | 56 | <sub>Dublin, Ireland</sub> |
 | 274 | [Isabella Souzas](https://github.com/isabellasouzas) <sub>&#64;isabellasouzas</sub> | **135** | 23 | <sub>Dublin</sub> |
 | 275 | [Derek Greene](https://github.com/derekgreene) <sub>&#64;derekgreene</sub> | **135** | 12 | <sub>Ireland</sub> |
@@ -928,8 +928,8 @@
 | 286 | [Stephen Finucane](https://github.com/stephenfin) <sub>&#64;stephenfin</sub> | **132** | 180 | <sub>Ireland</sub> |
 | 287 | [Glen Keane](https://github.com/GlenTiki) <sub>&#64;GlenTiki</sub> | **132** | 127 | <sub>Ireland</sub> |
 | 288 | [Krinkin, Mike](https://github.com/krinkinmu) <sub>&#64;krinkinmu</sub> | **132** | 72 | <sub>Dublin</sub> |
-| 289 | [Diona Rodrigues](https://github.com/dionarodrigues) <sub>&#64;dionarodrigues</sub> | **131** | 21 | <sub>Dublin / Ireland</sub> |
-| 290 | [Sven Sackers](https://github.com/gridhawk) <sub>&#64;gridhawk</sub> | **131** | 8 | <sub>Ireland</sub> |
+| 289 | [Sven Sackers](https://github.com/gridhawk) <sub>&#64;gridhawk</sub> | **132** | 8 | <sub>Ireland</sub> |
+| 290 | [Diona Rodrigues](https://github.com/dionarodrigues) <sub>&#64;dionarodrigues</sub> | **131** | 21 | <sub>Dublin / Ireland</sub> |
 | 291 | [Matheus Pimenta](https://github.com/matheuscscp) <sub>&#64;matheuscscp</sub> | **130** | 126 | <sub>Dublin, Ireland</sub> |
 | 292 | [Noah S-C](https://github.com/Strum355) <sub>&#64;Strum355</sub> | **130** | 87 | <sub>Ireland</sub> |
 | 293 | [Jalal azimi](https://github.com/jalalazimi) <sub>&#64;jalalazimi</sub> | **130** | 51 | <sub>Dublin, Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/AnukarOP"><img src="https://avatars.githubusercontent.com/u/124155412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnukarOP"><b>Anukar</b></a><br><sub>&#64;AnukarOP</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">26</td>
-<td><sub>Terra</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chromealex"><b>Alex Silaev</b></a><br><sub>&#64;chromealex</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">90</td>
 <td><sub>Paphos, Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/AnukarOP"><img src="https://avatars.githubusercontent.com/u/124155412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnukarOP"><b>Anukar</b></a><br><sub>&#64;AnukarOP</sub></td>
+<td align="right"><b>215</b></td>
+<td align="right">26</td>
+<td><sub>Terra</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

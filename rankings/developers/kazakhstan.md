@@ -849,15 +849,15 @@
 | 215 | [mfhonley](https://github.com/mfhonley) <sub>&#64;mfhonley</sub> | **43** | 32 | <sub>Kazakhstan</sub> |
 | 216 | [yu.lexa](https://github.com/Yuliya-Shamshiyeva) <sub>&#64;Yuliya-Shamshiyeva</sub> | **43** | 23 | <sub>Kazakhstan</sub> |
 | 217 | [TensorForger](https://github.com/tensorforger) <sub>&#64;tensorforger</sub> | **43** | 11 | <sub>Astana, Kazakhstan</sub> |
-| 218 | [tektology](https://github.com/mduisenov) <sub>&#64;mduisenov</sub> | **43** | 0 | <sub>Alma-ata</sub> |
-| 219 | [Nurmukhammed](https://github.com/nuromirzak) <sub>&#64;nuromirzak</sub> | **42** | 53 | <sub>Kazakhstan</sub> |
-| 220 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **42** | 49 | <sub>Almaty, Kazakhstan</sub> |
-| 221 | [Vladislav](https://github.com/Lazynx) <sub>&#64;Lazynx</sub> | **42** | 39 | <sub>Almaty Kazakhstan</sub> |
-| 222 | [Anuar Suleimenov](https://github.com/treoa) <sub>&#64;treoa</sub> | **42** | 37 | <sub>Kazakhstan</sub> |
-| 223 | [Binur Konarbai](https://github.com/binchik) <sub>&#64;binchik</sub> | **42** | 36 | <sub>Kazakhstan, Almaty</sub> |
-| 224 | [Mikhail Saidov](https://github.com/mikhailsdv) <sub>&#64;mikhailsdv</sub> | **42** | 23 | <sub>Almaty, Kazakhstan</sub> |
-| 225 | [Amir](https://github.com/baza04) <sub>&#64;baza04</sub> | **42** | 12 | <sub>Almaty</sub> |
-| 226 | [Adilzhan](https://github.com/LoLrD) <sub>&#64;LoLrD</sub> | **42** | 6 | <sub>Kazakhstan</sub> |
+| 218 | [Adilzhan](https://github.com/LoLrD) <sub>&#64;LoLrD</sub> | **43** | 6 | <sub>Kazakhstan</sub> |
+| 219 | [tektology](https://github.com/mduisenov) <sub>&#64;mduisenov</sub> | **43** | 0 | <sub>Alma-ata</sub> |
+| 220 | [Nurmukhammed](https://github.com/nuromirzak) <sub>&#64;nuromirzak</sub> | **42** | 53 | <sub>Kazakhstan</sub> |
+| 221 | [Satbaldiyev Turarbek](https://github.com/elitekbtu) <sub>&#64;elitekbtu</sub> | **42** | 49 | <sub>Almaty, Kazakhstan</sub> |
+| 222 | [Vladislav](https://github.com/Lazynx) <sub>&#64;Lazynx</sub> | **42** | 39 | <sub>Almaty Kazakhstan</sub> |
+| 223 | [Anuar Suleimenov](https://github.com/treoa) <sub>&#64;treoa</sub> | **42** | 37 | <sub>Kazakhstan</sub> |
+| 224 | [Binur Konarbai](https://github.com/binchik) <sub>&#64;binchik</sub> | **42** | 36 | <sub>Kazakhstan, Almaty</sub> |
+| 225 | [Mikhail Saidov](https://github.com/mikhailsdv) <sub>&#64;mikhailsdv</sub> | **42** | 23 | <sub>Almaty, Kazakhstan</sub> |
+| 226 | [Amir](https://github.com/baza04) <sub>&#64;baza04</sub> | **42** | 12 | <sub>Almaty</sub> |
 | 227 | [Yerassyl](https://github.com/yeunikey) <sub>&#64;yeunikey</sub> | **41** | 74 | <sub>Kazakhstan, Astana</sub> |
 | 228 | [Yerassyl Saiman](https://github.com/yerass11) <sub>&#64;yerass11</sub> | **41** | 58 | <sub>Almaty, Kazakhstan</sub> |
 | 229 | [Beknur](https://github.com/mrbelka12000) <sub>&#64;mrbelka12000</sub> | **41** | 46 | <sub>Kazakhstan/Astana</sub> |

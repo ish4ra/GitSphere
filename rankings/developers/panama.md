@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/muniter"><img src="https://avatars.githubusercontent.com/u/9699804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muniter"><b>Javier Lopez</b></a><br><sub>&#64;muniter</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">69</td>
+<td><sub>Panama, Panama City</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/DottieDot"><img src="https://avatars.githubusercontent.com/u/22892293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DottieDot"><b>Taran</b></a><br><sub>&#64;DottieDot</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">43</td>
 <td><sub>Panama</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/muniter"><img src="https://avatars.githubusercontent.com/u/9699804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muniter"><b>Javier Lopez</b></a><br><sub>&#64;muniter</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">69</td>
-<td><sub>Panama, Panama City</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

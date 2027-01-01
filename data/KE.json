@@ -5,7 +5,7 @@
 "country": {"code":"KE","name":"Kenya","slug":"kenya"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":191,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":191,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":101,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTc1NzkxNw==","name":"vivus","nameWithOwner":"maxwellito/vivus","url":"https://github.com/maxwellito/vivus","description":"JavaScript library to make drawing animation on SVG","stars":15513,"forks":1130,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-05-13T22:22:18Z","pushedAt":"2022-07-06T22:16:59Z","archived":false,"owner":{"login":"maxwellito","name":"maxwellito","type":"User","url":"https://github.com/maxwellito","location":"Kuku Lama","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"R_kgDOMaHYuw","name":"FREE-openai-api-keys","nameWithOwner":"dan1471/FREE-openai-api-keys","url":"https://github.com/dan1471/FREE-openai-api-keys","description":"collection for free openai keys to use in your projects","stars":6001,"forks":610,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2024-07-23T14:23:54Z","pushedAt":"2024-07-23T14:32:10Z","archived":false,"owner":{"login":"dan1471","name":"Dancan","type":"User","url":"https://github.com/dan1471","location":"Nairobi","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOMk3VCA","name":"ninecommerce","nameWithOwner":"renoxvi/ninecommerce","url":"https://github.com/renoxvi/ninecommerce","description":null,"stars":192,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2024-08-18T00:20:13Z","pushedAt":"2024-09-30T12:48:19Z","archived":false,"owner":{"login":"renoxvi","name":"Victor Reno","type":"User","url":"https://github.com/renoxvi","location":"Nairobi, Kenya.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-27"},
   {"rank":100,"id":"R_kgDOHN5PNA","name":"Infosec-and-Hacking-Scripts","nameWithOwner":"alvin-tosh/Infosec-and-Hacking-Scripts","url":"https://github.com/alvin-tosh/Infosec-and-Hacking-Scripts","description":"🚀 This is a collection of hacking🔥 and pentesting 🧐 scripts to help with enumeration, OSINT, exploitation and post exploitation automated scripts to make ha…","stars":191,"forks":47,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2022-04-22T07:06:23Z","pushedAt":"2024-03-23T14:53:54Z","archived":false,"owner":{"login":"alvin-tosh","name":"Palpatine","type":"User","url":"https://github.com/alvin-tosh","location":"Nairobi, Kenya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "3dad19972eb20f18",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "b8b73a84fcc8dd8b",
+"updatedAt": "2027-01-01T19:36:03.900Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T19:36:03.900Z"
 }

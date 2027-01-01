@@ -866,9 +866,9 @@
 | 232 | [Jerry Peng](https://github.com/jerrypnz) <sub>&#64;jerrypnz</sub> | **134** | 53 | <sub>Auckland, New Zealand</sub> |
 | 233 | [Irene Wallis](https://github.com/ICWallis) <sub>&#64;ICWallis</sub> | **134** | 24 | <sub>New Zealand</sub> |
 | 234 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **133** | 151 | <sub>Auckland</sub> |
-| 235 | [Caleb Woodbine](https://github.com/BobyMCbobs) <sub>&#64;BobyMCbobs</sub> | **131** | 124 | <sub>Wellington, New Zealand</sub> |
-| 236 | [Fu Cheng](https://github.com/alexcheng1982) <sub>&#64;alexcheng1982</sub> | **131** | 97 | <sub>Auckland, New Zealand</sub> |
-| 237 | [Gardner Bickford](https://github.com/gardner) <sub>&#64;gardner</sub> | **130** | 437 | <sub>New Zealand</sub> |
+| 235 | [Fu Cheng](https://github.com/alexcheng1982) <sub>&#64;alexcheng1982</sub> | **131** | 97 | <sub>Auckland, New Zealand</sub> |
+| 236 | [Gardner Bickford](https://github.com/gardner) <sub>&#64;gardner</sub> | **130** | 437 | <sub>New Zealand</sub> |
+| 237 | [Caleb Woodbine](https://github.com/BobyMCbobs) <sub>&#64;BobyMCbobs</sub> | **130** | 124 | <sub>Wellington, New Zealand</sub> |
 | 238 | [Charles F. Munat](https://github.com/chasm) <sub>&#64;chasm</sub> | **130** | 3 | <sub>New Zealand</sub> |
 | 239 | [AJ Christensen](https://github.com/fujin) <sub>&#64;fujin</sub> | **128** | 143 | <sub>Rotorua, New Zealand</sub> |
 | 240 | [Azriel Hoh](https://github.com/azriel91) <sub>&#64;azriel91</sub> | **127** | 223 | <sub>New Zealand</sub> |
@@ -982,7 +982,7 @@
 | 340 | [Jason Ryan](https://github.com/jasonwryan) <sub>&#64;jasonwryan</sub> | **95** | 11 | <sub>New Zealand</sub> |
 | 341 | [Liam Bigelow](https://github.com/bglw) <sub>&#64;bglw</sub> | **94** | 137 | <sub>New Zealand</sub> |
 | 342 | [Rustam](https://github.com/rusq) <sub>&#64;rusq</sub> | **94** | 112 | <sub>New Zealand</sub> |
-| 343 | [Tane Morgan](https://github.com/tanem) <sub>&#64;tanem</sub> | **94** | 78 | <sub>New Zealand</sub> |
+| 343 | [Tane Morgan](https://github.com/tanem) <sub>&#64;tanem</sub> | **94** | 80 | <sub>New Zealand</sub> |
 | 344 | [David Lu](https://github.com/davidlu1001) <sub>&#64;davidlu1001</sub> | **94** | 73 | <sub>Auckland, New Zealand</sub> |
 | 345 | [Jason Shen](https://github.com/jason-shen) <sub>&#64;jason-shen</sub> | **94** | 72 | <sub>Auckland, New Zealand</sub> |
 | 346 | [Danial](https://github.com/RedSparr0w) <sub>&#64;RedSparr0w</sub> | **93** | 155 | <sub>New Zealand</sub> |
@@ -1349,7 +1349,7 @@
 | 699 | [Regan McEntyre](https://github.com/maknz) <sub>&#64;maknz</sub> | **48** | 8 | <sub>New Zealand</sub> |
 | 700 | [Michael McKenna](https://github.com/myquay) <sub>&#64;myquay</sub> | **48** | 0 | <sub>Hawke&#39;s Bay</sub> |
 | 701 | [Tito](https://github.com/mynameistito) <sub>&#64;mynameistito</sub> | **47** | 117 | <sub>New Zealand</sub> |
-| 702 | [Alex Henderson](https://github.com/bittercoder) <sub>&#64;bittercoder</sub> | **47** | 78 | <sub>Auckland, New Zealand</sub> |
+| 702 | [Alex Henderson](https://github.com/bittercoder) <sub>&#64;bittercoder</sub> | **47** | 79 | <sub>Auckland, New Zealand</sub> |
 | 703 | [Chris Pearce](https://github.com/cpearce) <sub>&#64;cpearce</sub> | **47** | 57 | <sub>Auckland, New Zealand</sub> |
 | 704 | [the Irises](https://github.com/u1f408) <sub>&#64;u1f408</sub> | **47** | 55 | <sub>Aotearoa New Zealand</sub> |
 | 705 | [Brett Taylor](https://github.com/Glutnix) <sub>&#64;Glutnix</sub> | **47** | 42 | <sub>Wellington, New Zealand</sub> |

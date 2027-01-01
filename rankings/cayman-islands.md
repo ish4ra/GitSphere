@@ -26,14 +26,14 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/web"><b>gitcoinco/web</b></a><br><sub>Grow Open Source</sub></td>
 <td align="right"><b>1,825</b></td>
-<td align="right">770</td>
+<td align="right">769</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/paean-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paean-ai/deeptide"><b>paean-ai/deeptide</b></a><br><sub>Built by DeepSeek, for DeepSeek — a Swift-native macOS coding agent</sub></td>
 <td align="right"><b>1,112</b></td>
-<td align="right">141</td>
+<td align="right">140</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/superfluid-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/superfluid-org/protocol-monorepo"><b>superfluid-org/protocol-monorepo</b></a><br><sub>Superfluid Protocol Monorepo: the specification, implementations, peripherals and development kits.</sub></td>
-<td align="right"><b>903</b></td>
+<td align="right"><b>902</b></td>
 <td align="right">270</td>
 <td>TypeScript</td>
 </tr>

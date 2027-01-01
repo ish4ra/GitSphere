@@ -5,7 +5,7 @@
 "country": {"code":"LR","name":"Liberia","slug":"liberia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":19,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":42,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":1,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":19,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":42,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGLA3vg","name":"biliDownloader_GUI","nameWithOwner":"JimmyLiang-lzm/biliDownloader_GUI","url":"https://github.com/JimmyLiang-lzm/biliDownloader_GUI","description":"B站视频下载程序，BiliBili视频下载器，支持下载B站视频、交互\\互动视频，支持下载区域限制视频资源。Bili Downloader GUI Program for Stable.😊","stars":868,"forks":73,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-10-06T12:24:40Z","pushedAt":"2023-04-07T00:34:09Z","archived":false,"owner":{"login":"JimmyLiang-lzm","name":"Jimmy Liang","type":"User","url":"https://github.com/JimmyLiang-lzm","location":"BUAA","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3MjU2MDY1","name":"livingstyleguide","nameWithOwner":"livingstyleguide/livingstyleguide","url":"https://github.com/livingstyleguide/livingstyleguide","description":"Easily create front-end style guides with Markdown and Sass/SCSS.","stars":866,"forks":81,"primaryLanguage":"Ruby","license":{"spdxId":"NOASSERTION"},"createdAt":"2012-12-20T10:38:38Z","pushedAt":"2019-10-24T16:57:44Z","archived":false,"owner":{"login":"livingstyleguide","name":"LivingStyleGuide","type":"Organization","url":"https://github.com/livingstyleguide","location":"Sasstown","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMDA2MDkwNjg=","name":"ipachecksetup","nameWithOwner":"ddolo/ipachecksetup","url":"https://github.com/ddolo/ipachecksetup","description":"Stata code to automatically setup IPA DMS excel input file for HFC using HFC template","stars":1,"forks":1,"primaryLanguage":"Stata","license":{"spdxId":"MIT"},"createdAt":"2020-10-02T12:34:54Z","pushedAt":"2020-10-02T12:36:23Z","archived":false,"owner":{"login":"ddolo","name":"G. Dackermue Dolo","type":"User","url":"https://github.com/ddolo","location":"Liberia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOK336Qg","name":"room_designer_gpt","nameWithOwner":"Deviskalo/room_designer_gpt","url":"https://github.com/Deviskalo/room_designer_gpt","description":null,"stars":1,"forks":1,"primaryLanguage":"TypeScript","license":null,"createdAt":"2023-12-10T01:29:58Z","pushedAt":"2023-12-10T01:31:19Z","archived":false,"owner":{"login":"Deviskalo","name":"Dev Iskalo","type":"User","url":"https://github.com/Deviskalo","location":"Monrovia, Liberia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "5d093604008a895c",
-"updatedAt": "2027-01-01T17:26:14.043Z",
+"contentHash": "9278dd6ef5829763",
+"updatedAt": "2027-01-01T19:36:03.900Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-01T17:26:14.043Z"
+"generatedAt": "2027-01-01T19:36:03.900Z"
 }

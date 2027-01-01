@@ -6,9 +6,9 @@
 "terms": {"count":108,"fingerprint":"108:7de98d05"},
 "termIndex": 17,
 "specIndex": 0,
-"active": {"term":"Kumasi","kind":"users","queue":[{"metric":[0,3125000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:11:34.196Z","stats":{"splits":5,"leaves":5,"pages":5}},
+"active": {"term":"Kumasi","kind":"users","queue":[{"metric":[0,390625],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T11:11:34.196Z","stats":{"splits":8,"leaves":8,"pages":8}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":548,"pages":472,"accounts":19136},
+"stats": {"requests":554,"pages":475,"accounts":19136},
 "updatedAt": "2027-01-01T11:11:34.196Z"
 }

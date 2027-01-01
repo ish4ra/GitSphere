@@ -782,8 +782,8 @@
 | 148 | [Vasil Arnaudov](https://github.com/npocmaka) <sub>&#64;npocmaka</sub> | **135** | 11 | <sub>Sofia,Bulgaria</sub> |
 | 149 | [Viktor Aleksandrov](https://github.com/Mandarin0016) <sub>&#64;Mandarin0016</sub> | **133** | 26 | <sub>Sofia, Bulgaria</sub> |
 | 150 | [Yanko Rashkov](https://github.com/qceka88) <sub>&#64;qceka88</sub> | **132** | 36 | <sub>Varna, Bulgaria</sub> |
-| 151 | [Ivaylo Jelev](https://github.com/DCay) <sub>&#64;DCay</sub> | **132** | 14 | <sub>Sofia, Bulgaria</sub> |
-| 152 | [Muksin Muksin](https://github.com/muki01) <sub>&#64;muki01</sub> | **131** | 35 | <sub>Haskovo, Bulgaria</sub> |
+| 151 | [Muksin Muksin](https://github.com/muki01) <sub>&#64;muki01</sub> | **132** | 35 | <sub>Haskovo, Bulgaria</sub> |
+| 152 | [Ivaylo Jelev](https://github.com/DCay) <sub>&#64;DCay</sub> | **132** | 14 | <sub>Sofia, Bulgaria</sub> |
 | 153 | [Alexander Vakrilov](https://github.com/vakrilov) <sub>&#64;vakrilov</sub> | **130** | 101 | <sub>Sofia, Bulgaria</sub> |
 | 154 | [Nikolay Tsenkov](https://github.com/nicroto) <sub>&#64;nicroto</sub> | **130** | 72 | <sub>Bulgaria</sub> |
 | 155 | [Andrey Stoev](https://github.com/andy489) <sub>&#64;andy489</sub> | **130** | 49 | <sub>Sofia, Bulgaria</sub> |

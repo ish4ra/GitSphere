@@ -1032,21 +1032,21 @@
 | 390 | [Min Thant](https://github.com/JasontheOmnivorous) <sub>&#64;JasontheOmnivorous</sub> | **19** | 33 | <sub>Yangon</sub> |
 | 391 | [Aung Khant Myat](https://github.com/aungkhantmyat) <sub>&#64;aungkhantmyat</sub> | **19** | 31 | <sub>yangon</sub> |
 | 392 | [Moh Moh Thein Zaw](https://github.com/mohmohtheinzaw) <sub>&#64;mohmohtheinzaw</sub> | **19** | 27 | <sub>Yangon</sub> |
-| 393 | [Naing Win](https://github.com/naingwin01) <sub>&#64;naingwin01</sub> | **19** | 22 | <sub>Yangon, Myanmar</sub> |
-| 394 | [Thandar Lin](https://github.com/Thandar-Lin11) <sub>&#64;Thandar-Lin11</sub> | **19** | 22 | <sub>Yangon</sub> |
-| 395 | [Kaung Paing Hein](https://github.com/kaungpainghein-dev) <sub>&#64;kaungpainghein-dev</sub> | **19** | 21 | <sub>Myanmar</sub> |
-| 396 | [Pyae Nyein Chan](https://github.com/PyaeNyeinChann) <sub>&#64;PyaeNyeinChann</sub> | **19** | 7 | <sub>Yangon</sub> |
-| 397 | [Hsu Shwe Yee Myat](https://github.com/hsushweyeemyat) <sub>&#64;hsushweyeemyat</sub> | **19** | 3 | <sub>Yangon, Myanmar</sub> |
-| 398 | [Code Obsessed](https://github.com/zaw-htun-naing) <sub>&#64;zaw-htun-naing</sub> | **19** | 2 | <sub>Rakhine State</sub> |
-| 399 | [Aye Aye Aung](https://github.com/aaaung) <sub>&#64;aaaung</sub> | **19** | 1 | <sub>Yangon,Myanmar</sub> |
-| 400 | [ThetNaingTun](https://github.com/thetnaingtunerp) <sub>&#64;thetnaingtunerp</sub> | **18** | 160 | <sub>Myanmar</sub> |
-| 401 | [La Yaung Htut](https://github.com/LayaungHtut) <sub>&#64;LayaungHtut</sub> | **18** | 48 | <sub>Yangon</sub> |
-| 402 | [Robin Glory](https://github.com/robinglory) <sub>&#64;robinglory</sub> | **18** | 48 | <sub>Yangon</sub> |
-| 403 | [Zaw Linn Htet](https://github.com/zawlinnhtet03) <sub>&#64;zawlinnhtet03</sub> | **18** | 36 | <sub>Yangon, Myanmar</sub> |
-| 404 | [Chit Ye Aung](https://github.com/chitgyi) <sub>&#64;chitgyi</sub> | **18** | 29 | <sub>Myanmar</sub> |
-| 405 | [HEIN HTUT AUNG](https://github.com/hanetooth) <sub>&#64;hanetooth</sub> | **18** | 29 | <sub>Myanmar</sub> |
-| 406 | [Zin Lin Phyo](https://github.com/zinlinphyo) <sub>&#64;zinlinphyo</sub> | **18** | 28 | <sub>Yangon, Myanmar</sub> |
-| 407 | [KTT](https://github.com/tunspecial) <sub>&#64;tunspecial</sub> | **18** | 23 | <sub>Yangon</sub> |
+| 393 | [KTT](https://github.com/tunspecial) <sub>&#64;tunspecial</sub> | **19** | 23 | <sub>Yangon</sub> |
+| 394 | [Naing Win](https://github.com/naingwin01) <sub>&#64;naingwin01</sub> | **19** | 22 | <sub>Yangon, Myanmar</sub> |
+| 395 | [Thandar Lin](https://github.com/Thandar-Lin11) <sub>&#64;Thandar-Lin11</sub> | **19** | 22 | <sub>Yangon</sub> |
+| 396 | [Kaung Paing Hein](https://github.com/kaungpainghein-dev) <sub>&#64;kaungpainghein-dev</sub> | **19** | 21 | <sub>Myanmar</sub> |
+| 397 | [Pyae Nyein Chan](https://github.com/PyaeNyeinChann) <sub>&#64;PyaeNyeinChann</sub> | **19** | 7 | <sub>Yangon</sub> |
+| 398 | [Hsu Shwe Yee Myat](https://github.com/hsushweyeemyat) <sub>&#64;hsushweyeemyat</sub> | **19** | 3 | <sub>Yangon, Myanmar</sub> |
+| 399 | [Code Obsessed](https://github.com/zaw-htun-naing) <sub>&#64;zaw-htun-naing</sub> | **19** | 2 | <sub>Rakhine State</sub> |
+| 400 | [Aye Aye Aung](https://github.com/aaaung) <sub>&#64;aaaung</sub> | **19** | 1 | <sub>Yangon,Myanmar</sub> |
+| 401 | [ThetNaingTun](https://github.com/thetnaingtunerp) <sub>&#64;thetnaingtunerp</sub> | **18** | 160 | <sub>Myanmar</sub> |
+| 402 | [La Yaung Htut](https://github.com/LayaungHtut) <sub>&#64;LayaungHtut</sub> | **18** | 48 | <sub>Yangon</sub> |
+| 403 | [Robin Glory](https://github.com/robinglory) <sub>&#64;robinglory</sub> | **18** | 48 | <sub>Yangon</sub> |
+| 404 | [Zaw Linn Htet](https://github.com/zawlinnhtet03) <sub>&#64;zawlinnhtet03</sub> | **18** | 36 | <sub>Yangon, Myanmar</sub> |
+| 405 | [Chit Ye Aung](https://github.com/chitgyi) <sub>&#64;chitgyi</sub> | **18** | 29 | <sub>Myanmar</sub> |
+| 406 | [HEIN HTUT AUNG](https://github.com/hanetooth) <sub>&#64;hanetooth</sub> | **18** | 29 | <sub>Myanmar</sub> |
+| 407 | [Zin Lin Phyo](https://github.com/zinlinphyo) <sub>&#64;zinlinphyo</sub> | **18** | 28 | <sub>Yangon, Myanmar</sub> |
 | 408 | [Htet Win Khant](https://github.com/D-Gar27) <sub>&#64;D-Gar27</sub> | **18** | 19 | <sub>Hmawbi, Yangon, Myanmar</sub> |
 | 409 | [Paing Thet Ko](https://github.com/paingthetko11) <sub>&#64;paingthetko11</sub> | **18** | 17 | <sub>Yangon Myanmar</sub> |
 | 410 | [Thiha Tun](https://github.com/alt332) <sub>&#64;alt332</sub> | **18** | 16 | <sub>Yangon, Myanmar</sub> |
@@ -1363,8 +1363,8 @@
 | 713 | [NinjaStrikers](https://github.com/ninjastrikers) <sub>&#64;ninjastrikers</sub> | **10** | 42 | <sub>Myanmar</sub> |
 | 714 | [Phone Waiyam Hein](https://github.com/pwhb) <sub>&#64;pwhb</sub> | **10** | 41 | <sub>Yangon</sub> |
 | 715 | [hako &#64;Saimon](https://github.com/mghako) <sub>&#64;mghako</sub> | **10** | 37 | <sub>yangon, myanmar</sub> |
-| 716 | [Han Win Aung](https://github.com/Han-WA) <sub>&#64;Han-WA</sub> | **10** | 36 | <sub>Yangon</sub> |
-| 717 | [Nyan Min Htet](https://github.com/NyanMinHtet) <sub>&#64;NyanMinHtet</sub> | **10** | 36 | <sub>Myanmar</sub> |
+| 716 | [Nyan Min Htet](https://github.com/NyanMinHtet) <sub>&#64;NyanMinHtet</sub> | **10** | 37 | <sub>Myanmar</sub> |
+| 717 | [Han Win Aung](https://github.com/Han-WA) <sub>&#64;Han-WA</sub> | **10** | 36 | <sub>Yangon</sub> |
 | 718 | [Yan Linn Aung](https://github.com/yladev) <sub>&#64;yladev</sub> | **10** | 36 | <sub>Yangon, Myanmar</sub> |
 | 719 | [Chris](https://github.com/ChristC9) <sub>&#64;ChristC9</sub> | **10** | 35 | <sub>Yangon</sub> |
 | 720 | [Htet Oo Ko](https://github.com/HtetO2Ko) <sub>&#64;HtetO2Ko</sub> | **10** | 35 | <sub>Mandalay, Myanmar</sub> |
@@ -1687,8 +1687,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,292 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 133 of 161 in round 1.
+- Organizations are excluded. 2,293 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 136 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

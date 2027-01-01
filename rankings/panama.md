@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/muniter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/muniter/halinuxcompanion"><b>muniter/halinuxcompanion</b></a><br><sub>HomeAssistant Linux Companion</sub></td>
 <td align="right"><b>92</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>

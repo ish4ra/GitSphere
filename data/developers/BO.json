@@ -915,8 +915,8 @@
   {"rank":906,"id":"MDQ6VXNlcjI2MzE0ODU3","login":"adrorodri","name":"Adrián Rodríguez","url":"https://github.com/adrorodri","avatarUrl":"https://avatars.githubusercontent.com/u/26314857?s=80&v=4","followers":4,"publicRepos":45,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":907,"id":"MDQ6VXNlcjkwMTYwMDE2","login":"H-daniel00","name":"Héctor Daniel","url":"https://github.com/H-daniel00","avatarUrl":"https://avatars.githubusercontent.com/u/90160016?s=80&v=4","followers":4,"publicRepos":45,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":908,"id":"MDQ6VXNlcjQyMDcyODk2","login":"McAlvaro","name":"Alvaro Molina","url":"https://github.com/McAlvaro","avatarUrl":"https://avatars.githubusercontent.com/u/42072896?s=80&v=4","followers":4,"publicRepos":44,"location":"Santa Cruz - Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
-  {"rank":909,"id":"MDQ6VXNlcjg0MjE5MQ==","login":"froilanq","name":"Froilan Quispe Gutierrez","url":"https://github.com/froilanq","avatarUrl":"https://avatars.githubusercontent.com/u/842191?s=80&v=4","followers":4,"publicRepos":43,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
-  {"rank":910,"id":"U_kgDOBuKJvQ","login":"Huarachi2002","name":"Yeferson Adrian Huarachi Aleman","url":"https://github.com/Huarachi2002","avatarUrl":"https://avatars.githubusercontent.com/u/115509693?s=80&v=4","followers":4,"publicRepos":43,"location":"Bolivia, Santa Cruz","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
+  {"rank":909,"id":"MDQ6VXNlcjg0MjE5MQ==","login":"froilanq","name":"Froilan Quispe Gutierrez","url":"https://github.com/froilanq","avatarUrl":"https://avatars.githubusercontent.com/u/842191?s=80&v=4","followers":4,"publicRepos":43,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
+  {"rank":910,"id":"U_kgDOBuKJvQ","login":"Huarachi2002","name":"Yeferson Adrian Huarachi Aleman","url":"https://github.com/Huarachi2002","avatarUrl":"https://avatars.githubusercontent.com/u/115509693?s=80&v=4","followers":4,"publicRepos":43,"location":"Bolivia, Santa Cruz","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":911,"id":"MDQ6VXNlcjEyOTU4NTQ2","login":"dospuntos","name":"Johan Wagenheim","url":"https://github.com/dospuntos","avatarUrl":"https://avatars.githubusercontent.com/u/12958546?s=80&v=4","followers":4,"publicRepos":42,"location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":912,"id":"MDQ6VXNlcjI2ODgyNDE1","login":"Mauro8500","name":"Mauricio Illanes","url":"https://github.com/Mauro8500","avatarUrl":"https://avatars.githubusercontent.com/u/26882415?s=80&v=4","followers":4,"publicRepos":42,"location":"La Paz (Bolivia)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":913,"id":"MDQ6VXNlcjI3NDY2MDU3","login":"GatoJustiniano","name":null,"url":"https://github.com/GatoJustiniano","avatarUrl":"https://avatars.githubusercontent.com/u/27466057?s=80&v=4","followers":4,"publicRepos":41,"location":"Santa Cruz - Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCpNqOw","login":"Leo-garnica","name":"Leonardo Garnica","url":"https://github.com/Leo-garnica","avatarUrl":"https://avatars.githubusercontent.com/u/177433147?s=80&v=4","followers":4,"publicRepos":11,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"},
   {"rank":1000,"id":"U_kgDOBdsKYA","login":"PaulAndia","name":"Paul","url":"https://github.com/PaulAndia","avatarUrl":"https://avatars.githubusercontent.com/u/98241120?s=80&v=4","followers":4,"publicRepos":11,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-28"}
 ],
-"contentHash": "b2781ce05c4aed32",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "7b7ae5e3a988eb5f",
+"updatedAt": "2027-01-01T19:36:03.900Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T19:36:03.900Z"
 }

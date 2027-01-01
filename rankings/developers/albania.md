@@ -1217,9 +1217,9 @@
 | 567 | [Oleg Drobina](https://github.com/OlegDrobina) <sub>&#64;OlegDrobina</sub> | **4** | 11 | <sub>Vlore, Albania</sub> |
 | 568 | [Taulant Spahiu](https://github.com/taulantspahiu) <sub>&#64;taulantspahiu</sub> | **4** | 11 | <sub>Tirana, Albania</sub> |
 | 569 | [Ardit Hunçi](https://github.com/ardithunci) <sub>&#64;ardithunci</sub> | **4** | 10 | <sub>Tirana, Albania</sub> |
-| 570 | [Endrik Lelo](https://github.com/EndrikLelo) <sub>&#64;EndrikLelo</sub> | **4** | 10 | <sub>Tirana, Albania</sub> |
-| 571 | [Jurgen Xhihani](https://github.com/jxhihani24-cloud) <sub>&#64;jxhihani24-cloud</sub> | **4** | 10 | <sub>Tirana,Albania</sub> |
-| 572 | [Besian Sherifaj](https://github.com/BesianSherifaj-AI) <sub>&#64;BesianSherifaj-AI</sub> | **4** | 9 | <sub>Fier,Albania</sub> |
+| 570 | [Besian Sherifaj](https://github.com/BesianSherifaj-AI) <sub>&#64;BesianSherifaj-AI</sub> | **4** | 10 | <sub>Fier,Albania</sub> |
+| 571 | [Endrik Lelo](https://github.com/EndrikLelo) <sub>&#64;EndrikLelo</sub> | **4** | 10 | <sub>Tirana, Albania</sub> |
+| 572 | [Jurgen Xhihani](https://github.com/jxhihani24-cloud) <sub>&#64;jxhihani24-cloud</sub> | **4** | 10 | <sub>Tirana,Albania</sub> |
 | 573 | [Kristi Mita](https://github.com/Kristi47) <sub>&#64;Kristi47</sub> | **4** | 9 | <sub>Tirane, Albania</sub> |
 | 574 | [Loren Meta](https://github.com/LorenMeta) <sub>&#64;LorenMeta</sub> | **4** | 9 | <sub>Albania</sub> |
 | 575 | [Sirena Ahmet](https://github.com/sirenaahmet) <sub>&#64;sirenaahmet</sub> | **4** | 9 | <sub>Albania</sub> |

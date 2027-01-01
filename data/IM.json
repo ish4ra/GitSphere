@@ -5,7 +5,7 @@
 "country": {"code":"IM","name":"Isle of Man","slug":"isle-of-man"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":21,"terms":39,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":3,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":103,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":24,"terms":39,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0OTAwOTk1MA==","name":"HowToBeAProgrammer","nameWithOwner":"braydie/HowToBeAProgrammer","url":"https://github.com/braydie/HowToBeAProgrammer","description":"A guide on how to be a Programmer - originally published by Robert L Read","stars":16333,"forks":1348,"primaryLanguage":null,"license":null,"createdAt":"2016-01-04T16:47:54Z","pushedAt":"2025-09-28T17:08:19Z","archived":false,"owner":{"login":"braydie","name":"Braydie Grove","type":"User","url":"https://github.com/braydie","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzIxNzYx","name":"autosize","nameWithOwner":"jackmoore/autosize","url":"https://github.com/jackmoore/autosize","description":"Autosize is a small, stand-alone script to automatically adjust textarea height to fit text.","stars":5072,"forks":689,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2011-11-06T19:21:21Z","pushedAt":"2023-02-15T07:30:24Z","archived":true,"owner":{"login":"jackmoore","name":"Jack Moore","type":"User","url":"https://github.com/jackmoore","location":"Florida, man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDONgR9Eg","name":"loayr","nameWithOwner":"Manx-forge/loayr","url":"https://github.com/Manx-forge/loayr","description":"Speech transcription datasets for the evaluation of Manx speech technologies","stars":3,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2024-12-20T14:07:31Z","pushedAt":"2026-10-05T09:33:19Z","archived":true,"owner":{"login":"Manx-forge","name":"The Manx Forge","type":"Organization","url":"https://github.com/Manx-forge","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzMzkzMzY2MjA=","name":"distroscript","nameWithOwner":"observium/distroscript","url":"https://github.com/observium/distroscript","description":null,"stars":3,"forks":0,"primaryLanguage":"Shell","license":{"spdxId":"NOASSERTION"},"createdAt":"2021-02-16T08:51:00Z","pushedAt":"2026-08-06T11:13:13Z","archived":false,"owner":{"login":"observium","name":"Observium Limited","type":"Organization","url":"https://github.com/observium","location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "e383089c423e95d4",
-"updatedAt": "2027-01-01T17:26:14.043Z",
+"contentHash": "319dd70b2e5ec359",
+"updatedAt": "2027-01-01T19:36:03.900Z",
 "verifiedOn": "2026-12-27",
-"generatedAt": "2027-01-01T17:26:14.043Z"
+"generatedAt": "2027-01-01T19:36:03.900Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"NG","name":"Nigeria","slug":"nigeria"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":182,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":182,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":147,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk0MDMwMjA1MzE=","name":"colima","nameWithOwner":"abiosoft/colima","url":"https://github.com/abiosoft/colima","description":"Container runtimes on macOS (and Linux) with minimal setup","stars":32197,"forks":676,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2021-09-04T09:52:22Z","pushedAt":"2026-10-13T21:49:45Z","archived":false,"owner":{"login":"abiosoft","name":"Abiola Ibrahim","type":"User","url":"https://github.com/abiosoft","location":"Nigeria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-29"},
   {"rank":2,"id":"R_kgDOVgVHyQ","name":"kiri","nameWithOwner":"libracoder/kiri","url":"https://github.com/libracoder/kiri","description":"A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS,…","stars":19811,"forks":998,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-11-02T16:11:30Z","pushedAt":"2026-12-30T23:14:31Z","archived":false,"owner":{"login":"libracoder","name":"Precious Okwu","type":"User","url":"https://github.com/libracoder","location":"Abuja, Nigeria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOWjE_Og","name":"smcfancontrol-portable-mac","nameWithOwner":"k4vya-mukherjee/smcfancontrol-portable-mac","url":"https://github.com/k4vya-mukherjee/smcfancontrol-portable-mac","description":"For Mac users managing thermal load, Smcfancontrol Portable is the menu bar app that sets fan RPM curves and monitors temperature sensors.","stars":183,"forks":0,"primaryLanguage":"Rust","license":{"spdxId":"NOASSERTION"},"createdAt":"2026-12-27T00:40:17Z","pushedAt":"2027-01-01T00:27:11Z","archived":false,"owner":{"login":"k4vya-mukherjee","name":null,"type":"User","url":"https://github.com/k4vya-mukherjee","location":"Lagos","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2027-01-01"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyOTU2NTQyNA==","name":"Open-Exam-Suite","nameWithOwner":"bolorundurowb/Open-Exam-Suite","url":"https://github.com/bolorundurowb/Open-Exam-Suite","description":"🎓 Open-source exam creator & simulator - design, build, and take computer-based practice tests. A free alternative to Visual CertExam Suite, built on .NET 10.","stars":182,"forks":55,"primaryLanguage":"C#","license":{"spdxId":"GPL-3.0"},"createdAt":"2015-01-21T01:48:12Z","pushedAt":"2026-12-11T12:28:06Z","archived":false,"owner":{"login":"bolorundurowb","name":"Winner-Timothy Bolorunduro","type":"User","url":"https://github.com/bolorundurowb","location":"Lagos, Nigeria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-31"}
 ],
-"contentHash": "57dacaf9edec50d3",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "90388f0decf856f9",
+"updatedAt": "2027-01-01T19:36:03.900Z",
 "verifiedOn": "2026-12-29",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T19:36:03.900Z"
 }

@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/Shiva108"><img src="https://avatars.githubusercontent.com/u/13223532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shiva108"><b>Shiv4x6c</b></a><br><sub>&#64;Shiva108</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">74</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -912,11 +912,11 @@
 | 270 | [Juha Hellén](https://github.com/jshellen) <sub>&#64;jshellen</sub> | **141** | 8 | <sub>Copenhagen</sub> |
 | 271 | [Martin Juhl](https://github.com/MrMEEE) <sub>&#64;MrMEEE</sub> | **140** | 248 | <sub>Denmark</sub> |
 | 272 | [Luke W. Johnston](https://github.com/lwjohnst86) <sub>&#64;lwjohnst86</sub> | **140** | 109 | <sub>Copenhagen, Denmark</sub> |
-| 273 | [Jonas Drewsen](https://github.com/jcd) <sub>&#64;jcd</sub> | **139** | 43 | <sub>Copenhagen, Denmark</sub> |
-| 274 | [Jesper Schulz-Wedde](https://github.com/JesperSchulz) <sub>&#64;JesperSchulz</sub> | **139** | 3 | <sub>MDCC, Lyngby, Denmark</sub> |
-| 275 | [Mathias Lykkegaard Lorenzen](https://github.com/ffMathy) <sub>&#64;ffMathy</sub> | **138** | 258 | <sub>Aarhus, Denmark</sub> |
-| 276 | [Martin Høst Normark](https://github.com/martinnormark) <sub>&#64;martinnormark</sub> | **138** | 121 | <sub>Denmark</sub> |
-| 277 | [Nikola Irinchev](https://github.com/nirinchev) <sub>&#64;nirinchev</sub> | **138** | 52 | <sub>Copenhagen</sub> |
+| 273 | [Jesper Schulz-Wedde](https://github.com/JesperSchulz) <sub>&#64;JesperSchulz</sub> | **139** | 3 | <sub>MDCC, Lyngby, Denmark</sub> |
+| 274 | [Mathias Lykkegaard Lorenzen](https://github.com/ffMathy) <sub>&#64;ffMathy</sub> | **138** | 258 | <sub>Aarhus, Denmark</sub> |
+| 275 | [Martin Høst Normark](https://github.com/martinnormark) <sub>&#64;martinnormark</sub> | **138** | 121 | <sub>Denmark</sub> |
+| 276 | [Nikola Irinchev](https://github.com/nirinchev) <sub>&#64;nirinchev</sub> | **138** | 52 | <sub>Copenhagen</sub> |
+| 277 | [Jonas Drewsen](https://github.com/jcd) <sub>&#64;jcd</sub> | **138** | 43 | <sub>Copenhagen, Denmark</sub> |
 | 278 | [Prayson Wilfred Daniel](https://github.com/Proteusiq) <sub>&#64;Proteusiq</sub> | **138** | 27 | <sub>Copenhagen, DK</sub> |
 | 279 | [Tommy Mikkelsen](https://github.com/ukdtom) <sub>&#64;ukdtom</sub> | **138** | 27 | <sub>Denmark</sub> |
 | 280 | [Daniel Eggert](https://github.com/danieleggert) <sub>&#64;danieleggert</sub> | **138** | 25 | <sub>Copenhagen, Denmark</sub> |

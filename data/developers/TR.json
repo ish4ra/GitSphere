@@ -5,7 +5,7 @@
 "country": {"code":"TR","name":"Türkiye","slug":"turkiye"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":166,"candidates":2481,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":166,"candidates":2488,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBo3kmA","login":"metatimeofficial","name":"Metatime","url":"https://github.com/metatimeofficial","avatarUrl":"https://avatars.githubusercontent.com/u/109962392?s=80&v=4","followers":17840,"publicRepos":2,"location":"İstanbul, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjc4NjU2MDAz","login":"helallao","name":"Ali Yaşar","url":"https://github.com/helallao","avatarUrl":"https://avatars.githubusercontent.com/u/78656003?s=80&v=4","followers":17293,"publicRepos":4,"location":"Adana, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
@@ -15,7 +15,7 @@
   {"rank":6,"id":"MDQ6VXNlcjgzNjUwODc4","login":"bahattinyunus","name":"Bahattin Yunus ÇETİN","url":"https://github.com/bahattinyunus","avatarUrl":"https://avatars.githubusercontent.com/u/83650878?s=80&v=4","followers":10083,"publicRepos":461,"location":"Ankara","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-01"},
   {"rank":7,"id":"MDQ6VXNlcjQzODkyMA==","login":"fatih","name":"Fatih Arslan","url":"https://github.com/fatih","avatarUrl":"https://avatars.githubusercontent.com/u/438920?s=80&v=4","followers":9176,"publicRepos":66,"location":"Ankara, TR","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2027-01-01"},
   {"rank":8,"id":"U_kgDOCMnupQ","login":"seniorvuejsdeveloper","name":"Senior Vue.js Developer","url":"https://github.com/seniorvuejsdeveloper","avatarUrl":"https://avatars.githubusercontent.com/u/147451557?s=80&v=4","followers":9065,"publicRepos":8,"location":"Istanbul","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
-  {"rank":9,"id":"MDQ6VXNlcjE5NDkyNTkx","login":"sadikturan","name":"Sadık TURAN","url":"https://github.com/sadikturan","avatarUrl":"https://avatars.githubusercontent.com/u/19492591?s=80&v=4","followers":7330,"publicRepos":37,"location":"Türkiye","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
+  {"rank":9,"id":"MDQ6VXNlcjE5NDkyNTkx","login":"sadikturan","name":"Sadık TURAN","url":"https://github.com/sadikturan","avatarUrl":"https://avatars.githubusercontent.com/u/19492591?s=80&v=4","followers":7331,"publicRepos":37,"location":"Türkiye","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":10,"id":"MDQ6VXNlcjE1MDY0ODQ3","login":"mustafamuratcoskun","name":"Mustafa Murat Coşkun","url":"https://github.com/mustafamuratcoskun","avatarUrl":"https://avatars.githubusercontent.com/u/15064847?s=80&v=4","followers":6993,"publicRepos":32,"location":"Ankara","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2027-01-01"},
   {"rank":11,"id":"U_kgDOCT6ikg","login":"emirkaanozdemr","name":"Emir Kaan Özdemir","url":"https://github.com/emirkaanozdemr","avatarUrl":"https://avatars.githubusercontent.com/u/155099794?s=80&v=4","followers":5575,"publicRepos":139,"location":"Istanbul, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"},
   {"rank":12,"id":"MDQ6VXNlcjMzMTA1NjI=","login":"hakanyalcinkaya","name":"Hakan Yalcinkaya","url":"https://github.com/hakanyalcinkaya","avatarUrl":"https://avatars.githubusercontent.com/u/3310562?s=80&v=4","followers":4834,"publicRepos":12,"location":"Istanbul","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg1MTAwMDQy","login":"1zerolog","name":"zerolog.eth","url":"https://github.com/1zerolog","avatarUrl":"https://avatars.githubusercontent.com/u/85100042?s=80&v=4","followers":166,"publicRepos":66,"location":"Turkey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":1000,"id":"MDQ6VXNlcjE1OTE0MTE=","login":"kemalersin","name":"Kemal Ersin YILMAZ","url":"https://github.com/kemalersin","avatarUrl":"https://avatars.githubusercontent.com/u/1591411?s=80&v=4","followers":166,"publicRepos":54,"location":"Adana, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "2ea033b8810ec7b4",
-"updatedAt": "2027-01-01T18:52:57.404Z",
+"contentHash": "a3723c39eb8092ef",
+"updatedAt": "2027-01-01T19:36:03.900Z",
 "verifiedOn": "2027-01-01",
-"generatedAt": "2027-01-01T18:52:57.404Z"
+"generatedAt": "2027-01-01T19:36:03.900Z"
 }

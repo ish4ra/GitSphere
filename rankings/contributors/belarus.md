@@ -323,21 +323,21 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Rozioi"><img src="https://avatars.githubusercontent.com/u/102540397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rozioi"><b>Ivan Zhelezny</b></a><br><sub>&#64;Rozioi · 5 followers</sub></td>
+<td align="right"><b>1,032</b></td>
+<td align="right">922</td>
+<td align="right">98</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Kickoman"><img src="https://avatars.githubusercontent.com/u/5512118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kickoman"><b>Kastuś Novikaŭ</b></a><br><sub>&#64;Kickoman · 14 followers</sub></td>
 <td align="right"><b>1,024</b></td>
 <td align="right">462</td>
 <td align="right">205</td>
 <td align="right">144</td>
 <td align="right">198</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Rozioi"><img src="https://avatars.githubusercontent.com/u/102540397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rozioi"><b>Ivan Zhelezny</b></a><br><sub>&#64;Rozioi · 5 followers</sub></td>
-<td align="right"><b>1,019</b></td>
-<td align="right">912</td>
-<td align="right">98</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1331,8 +1331,8 @@
 | 487 | [Siarhei Sudakou](https://github.com/SeGeGha) <sub>&#64;SeGeGha</sub> | **16** | 10 | 4 | 0 | 0 |
 | 488 | [Vasya](https://github.com/darthvasya) <sub>&#64;darthvasya</sub> | **16** | 8 | 7 | 0 | 0 |
 | 489 | [Boris Mossounov](https://github.com/chayka) <sub>&#64;chayka</sub> | **15** | 14 | 0 | 0 | 0 |
-| 490 | [Andrei Tanana](https://github.com/atanana) <sub>&#64;atanana</sub> | **15** | 14 | 0 | 0 | 1 |
-| 491 | [Aliaksandr Rudzin](https://github.com/RudikAleksandr) <sub>&#64;RudikAleksandr</sub> | **15** | 14 | 0 | 0 | 0 |
+| 490 | [Aliaksandr Rudzin](https://github.com/RudikAleksandr) <sub>&#64;RudikAleksandr</sub> | **15** | 14 | 0 | 0 | 0 |
+| 491 | [Andrei Tanana](https://github.com/atanana) <sub>&#64;atanana</sub> | **15** | 14 | 0 | 0 | 1 |
 | 492 | [Алексей](https://github.com/Alexey1994) <sub>&#64;Alexey1994</sub> | **15** | 12 | 0 | 0 | 1 |
 | 493 | [Mikhail Chachkouski](https://github.com/doctorrokter) <sub>&#64;doctorrokter</sub> | **15** | 11 | 1 | 0 | 0 |
 | 494 | [Aleksej Voroneckij](https://github.com/s0rd3s) <sub>&#64;s0rd3s</sub> | **15** | 10 | 3 | 0 | 0 |
@@ -1631,7 +1631,7 @@
 | 🥇 | [Dmitry Kurochkin](https://github.com/kudima03) <sub>&#64;kudima03</sub> | **4,916** | #1 |
 | 🥈 | [Pavel Pikta](https://github.com/pavelpikta) <sub>&#64;pavelpikta</sub> | **782** | #15 |
 | 🥉 | [Nikita Bulai](https://github.com/nbulaj) <sub>&#64;nbulaj</sub> | **338** | #51 |
-| 4 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **144** | #34 |
+| 4 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **144** | #35 |
 | 5 | [fxpw](https://github.com/fxpw) <sub>&#64;fxpw</sub> | **110** | #78 |
 | 6 | [Andrei](https://github.com/Intrstng) <sub>&#64;Intrstng</sub> | **96** | #69 |
 | 7 | [Alexander Gramovich](https://github.com/ggramal) <sub>&#64;ggramal</sub> | **83** | #80 |
@@ -1652,7 +1652,7 @@
 | 4 | [Mikalai Kryvusha](https://github.com/MikalaiKryvusha) <sub>&#64;MikalaiKryvusha</sub> | **552** | #2 |
 | 5 | [Vitaly Zdanevich](https://github.com/vitaly-zdanevich) <sub>&#64;vitaly-zdanevich</sub> | **214** | #11 |
 | 6 | [Bandarenka Yura](https://github.com/bndby) <sub>&#64;bndby</sub> | **205** | #46 |
-| 7 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **198** | #34 |
+| 7 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **198** | #35 |
 | 8 | [Astralcircle](https://github.com/Astralcircle) <sub>&#64;Astralcircle</sub> | **116** | #28 |
 | 9 | [Миша](https://github.com/mixa1334) <sub>&#64;mixa1334</sub> | **106** | #229 |
 | 10 | [Maksim Nasalevich](https://github.com/DoTheMonkeyBusiness) <sub>&#64;DoTheMonkeyBusiness</sub> | **104** | #121 |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>196</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;470 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>196</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;471 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;30&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/PandaVPN"><img src="https://avatars.githubusercontent.com/u/49056551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PandaVPN"><b>PandaVPN®</b></a><br><sub>&#64;PandaVPN</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">1</td>
 <td><sub>Seychelles</sub></td>
 </tr>
