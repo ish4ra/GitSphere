@@ -318,31 +318,31 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordPhenixDeNetra"><b>MOUSSA THIOR</b></a><br><sub>&#64;LordPhenixDeNetra</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">189</td>
+<td><sub>Dakar - Sénégal</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/wilane"><img src="https://avatars.githubusercontent.com/u/122930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilane"><b>Ousmane Wilane</b></a><br><sub>&#64;wilane</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">100</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/lodjim"><img src="https://avatars.githubusercontent.com/u/60322462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lodjim"><b>Djim Momar Lo</b></a><br><sub>&#64;lodjim</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">69</td>
 <td><sub>senegal</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Mouhamadane"><img src="https://avatars.githubusercontent.com/u/62217411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mouhamadane"><b>Mouhamadane</b></a><br><sub>&#64;Mouhamadane</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">37</td>
 <td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordPhenixDeNetra"><b>MOUSSA THIOR</b></a><br><sub>&#64;LordPhenixDeNetra</sub></td>
-<td align="right"><b>73</b></td>
-<td align="right">189</td>
-<td><sub>Dakar - Sénégal</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/honorableCon"><img src="https://avatars.githubusercontent.com/u/34490054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honorableCon"><b>Honorable Con</b></a><br><sub>&#64;honorableCon</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">162</td>
+<td align="right">163</td>
 <td><sub>Dakar, SN</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,689 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,688 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

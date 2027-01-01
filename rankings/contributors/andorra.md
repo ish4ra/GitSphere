@@ -557,30 +557,30 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/FredericLatour"><img src="https://avatars.githubusercontent.com/u/1407847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FredericLatour"><b>Frederic</b></a><br><sub>&#64;FredericLatour · 4 followers</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">47</td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">9</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/nodex0"><img src="https://avatars.githubusercontent.com/u/1660910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nodex0"><b>Axel</b></a><br><sub>&#64;nodex0 · 2 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">31</td>
+<td align="right"><b>68</b></td>
+<td align="right">32</td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/roboticswithjulia"><img src="https://avatars.githubusercontent.com/u/16271579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roboticswithjulia"><b>Júlia Marsal Perendreu</b></a><br><sub>&#64;roboticswithjulia · 88 followers</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">47</td>
 <td align="right">10</td>
 <td align="right">4</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/FredericLatour"><img src="https://avatars.githubusercontent.com/u/1407847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FredericLatour"><b>Frederic</b></a><br><sub>&#64;FredericLatour · 4 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">41</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">8</td>
 </tr>
 <tr>
 <td align="right">63</td>

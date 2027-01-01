@@ -378,17 +378,17 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/greggstyle"><img src="https://avatars.githubusercontent.com/u/20646607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greggstyle"><b>greggstyle</b></a><br><sub>&#64;greggstyle · 6 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">101</td>
-<td align="right">50</td>
+<td align="right"><b>160</b></td>
+<td align="right">102</td>
+<td align="right">52</td>
 <td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/fvsch"><img src="https://avatars.githubusercontent.com/u/243601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fvsch"><b>Florens Verschelde</b></a><br><sub>&#64;fvsch · 163 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">78</td>
+<td align="right"><b>154</b></td>
+<td align="right">76</td>
 <td align="right">52</td>
 <td align="right">0</td>
 <td align="right">25</td>

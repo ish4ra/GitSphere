@@ -786,11 +786,11 @@
 | 152 | [mbongoelvis](https://github.com/mbongoelvis) <sub>&#64;mbongoelvis</sub> | **41** | 80 | <sub>cameroon</sub> |
 | 153 | [Yvan Julius KANA](https://github.com/Yvan2XEro) <sub>&#64;Yvan2XEro</sub> | **41** | 67 | <sub>Dschang, Cameroon</sub> |
 | 154 | [Daniel Kombou](https://github.com/Danielkombou) <sub>&#64;Danielkombou</sub> | **41** | 35 | <sub>Cameroon - Yaounde</sub> |
-| 155 | [Clément BOUNI](https://github.com/clementbouni-arch) <sub>&#64;clementbouni-arch</sub> | **41** | 14 | <sub>Yaounde, Cameroon</sub> |
-| 156 | [LYNK Lonko](https://github.com/lynklonko-creator) <sub>&#64;lynklonko-creator</sub> | **41** | 4 | <sub>Cameroun</sub> |
-| 157 | [Menekam Kenmogne Rudy](https://github.com/Rudy-Menekam) <sub>&#64;Rudy-Menekam</sub> | **40** | 107 | <sub>Yaounde, Cameroon</sub> |
-| 158 | [Ndorrh Oswald Ebu](https://github.com/ndorrh) <sub>&#64;ndorrh</sub> | **40** | 63 | <sub>Douala, Cameroon</sub> |
-| 159 | [Cyrille MBIA](https://github.com/mbia1378) <sub>&#64;mbia1378</sub> | **40** | 40 | <sub>Yaoundé Cameroun</sub> |
+| 155 | [LYNK Lonko](https://github.com/lynklonko-creator) <sub>&#64;lynklonko-creator</sub> | **41** | 4 | <sub>Cameroun</sub> |
+| 156 | [Menekam Kenmogne Rudy](https://github.com/Rudy-Menekam) <sub>&#64;Rudy-Menekam</sub> | **40** | 107 | <sub>Yaounde, Cameroon</sub> |
+| 157 | [Ndorrh Oswald Ebu](https://github.com/ndorrh) <sub>&#64;ndorrh</sub> | **40** | 63 | <sub>Douala, Cameroon</sub> |
+| 158 | [Cyrille MBIA](https://github.com/mbia1378) <sub>&#64;mbia1378</sub> | **40** | 40 | <sub>Yaoundé Cameroun</sub> |
+| 159 | [Clément BOUNI](https://github.com/clementbouni-arch) <sub>&#64;clementbouni-arch</sub> | **40** | 14 | <sub>Yaounde, Cameroon</sub> |
 | 160 | [Ngenge Senior](https://github.com/ngengesenior) <sub>&#64;ngengesenior</sub> | **39** | 219 | <sub>Buea</sub> |
 | 161 | [Kemar](https://github.com/enzomarc) <sub>&#64;enzomarc</sub> | **39** | 33 | <sub>Yaoundé, Cameroon</sub> |
 | 162 | [Daniel Djakam](https://github.com/danieldjakam) <sub>&#64;danieldjakam</sub> | **39** | 27 | <sub>Douala - Cameroon</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,383 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 97 of 115 in round 1.
+- Organizations are excluded. 2,382 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 100 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

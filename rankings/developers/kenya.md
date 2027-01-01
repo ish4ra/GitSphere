@@ -910,33 +910,33 @@
 | 268 | [Joyce Echessa](https://github.com/echessa) <sub>&#64;echessa</sub> | **198** | 81 | <sub>Nairobi, Kenya</sub> |
 | 269 | [Ezrqn Kemboi](https://github.com/ezkemboi) <sub>&#64;ezkemboi</sub> | **197** | 350 | <sub>Nairobi, Kenya</sub> |
 | 270 | [DevRoy](https://github.com/Roy538) <sub>&#64;Roy538</sub> | **197** | 34 | <sub>Nairobi</sub> |
-| 271 | [James Nyakundi](https://github.com/jamesnyakush) <sub>&#64;jamesnyakush</sub> | **196** | 59 | <sub>Nairobi ,Kenya</sub> |
-| 272 | [Khwilo Kabaka](https://github.com/khwilo) <sub>&#64;khwilo</sub> | **195** | 255 | <sub>Nairobi, Kenya</sub> |
+| 271 | [Khwilo Kabaka](https://github.com/khwilo) <sub>&#64;khwilo</sub> | **196** | 255 | <sub>Nairobi, Kenya</sub> |
+| 272 | [James Nyakundi](https://github.com/jamesnyakush) <sub>&#64;jamesnyakush</sub> | **196** | 59 | <sub>Nairobi ,Kenya</sub> |
 | 273 | [Software Engineer &#124; Code Alchemist &#124; Te…](https://github.com/GloryAkinyi) <sub>&#64;GloryAkinyi</sub> | **195** | 170 | <sub>Westlands,Nairobi</sub> |
 | 274 | [Edwin](https://github.com/eduinw) <sub>&#64;eduinw</sub> | **194** | 168 | <sub>Nairobi,Kenya</sub> |
 | 275 | [Jack Siro](https://github.com/JacksiroKe) <sub>&#64;JacksiroKe</sub> | **193** | 133 | <sub>Nairobi, Kenya</sub> |
 | 276 | [William Majanja](https://github.com/WilliamMajanja) <sub>&#64;WilliamMajanja</sub> | **192** | 78 | <sub>Nairobi, Kenya</sub> |
-| 277 | [Sherrick](https://github.com/derro75) <sub>&#64;derro75</sub> | **192** | 15 | <sub>Nairobi, Kenya</sub> |
-| 278 | [Anthony Mwaura](https://github.com/Anthony11-hub) <sub>&#64;Anthony11-hub</sub> | **191** | 35 | <sub>Nairobi</sub> |
+| 277 | [Anthony Mwaura](https://github.com/Anthony11-hub) <sub>&#64;Anthony11-hub</sub> | **191** | 35 | <sub>Nairobi</sub> |
+| 278 | [Sherrick](https://github.com/derro75) <sub>&#64;derro75</sub> | **191** | 15 | <sub>Nairobi, Kenya</sub> |
 | 279 | [Clency Christine](https://github.com/clencyc) <sub>&#64;clencyc</sub> | **190** | 171 | <sub>Nairobi, Kenya</sub> |
 | 280 | [Collins Ruto](https://github.com/Collins-Ruto) <sub>&#64;Collins-Ruto</sub> | **190** | 78 | <sub>Nairobi, Kenya</sub> |
 | 281 | [Brandy Odhiambo](https://github.com/brandyodhiambo) <sub>&#64;brandyodhiambo</sub> | **190** | 71 | <sub>Nairobi&#95;kenya</sub> |
 | 282 | [Titus Njiru](https://github.com/njirutitus) <sub>&#64;njirutitus</sub> | **190** | 70 | <sub>Nairobi, Kenya</sub> |
 | 283 | [&#64;Ben Mugambi](https://github.com/Benmuriuki) <sub>&#64;Benmuriuki</sub> | **190** | 13 | <sub>Nairobi</sub> |
 | 284 | [Vincent Eliezer](https://github.com/Vincenteliezer) <sub>&#64;Vincenteliezer</sub> | **189** | 5 | <sub>Nairobi, Kenya</sub> |
-| 285 | [Joseph N. Karomo](https://github.com/ProfKaromo) <sub>&#64;ProfKaromo</sub> | **188** | 20 | <sub>Kenya</sub> |
-| 286 | [Michael Bukachi](https://github.com/michaelbukachi) <sub>&#64;michaelbukachi</sub> | **187** | 89 | <sub>Nairobi</sub> |
-| 287 | [John Kagunda](https://github.com/RafaelJohn9) <sub>&#64;RafaelJohn9</sub> | **187** | 84 | <sub>Nairobi, Kenya</sub> |
+| 285 | [John Kagunda](https://github.com/RafaelJohn9) <sub>&#64;RafaelJohn9</sub> | **188** | 84 | <sub>Nairobi, Kenya</sub> |
+| 286 | [Joseph N. Karomo](https://github.com/ProfKaromo) <sub>&#64;ProfKaromo</sub> | **188** | 20 | <sub>Kenya</sub> |
+| 287 | [Michael Bukachi](https://github.com/michaelbukachi) <sub>&#64;michaelbukachi</sub> | **187** | 89 | <sub>Nairobi</sub> |
 | 288 | [Anthony Nandaa](https://github.com/andela-anandaa) <sub>&#64;andela-anandaa</sub> | **186** | 85 | <sub>Nairobi, KE</sub> |
 | 289 | [Michael Wanyoike](https://github.com/brandiqa) <sub>&#64;brandiqa</sub> | **184** | 128 | <sub>Nairobi</sub> |
 | 290 | [Diana nyamai](https://github.com/Diana-nyamai) <sub>&#64;Diana-nyamai</sub> | **184** | 76 | <sub>Nairobi</sub> |
 | 291 | [Bonface Maina &#124; TechWithTwin](https://github.com/bonface221) <sub>&#64;bonface221</sub> | **183** | 150 | <sub>kenya</sub> |
 | 292 | [William Achuchi](https://github.com/DeveloperWilliams) <sub>&#64;DeveloperWilliams</sub> | **183** | 74 | <sub>Kenya</sub> |
-| 293 | [Roy Otieno &#124; Energy &amp; Mobility Systems](https://github.com/rauell1) <sub>&#64;rauell1</sub> | **183** | 47 | <sub>Nairobi, Kenya</sub> |
-| 294 | [Alfrick Opidi](https://github.com/Alfrick) <sub>&#64;Alfrick</sub> | **181** | 45 | <sub>Nairobi, Kenya</sub> |
+| 293 | [Roy Otieno &#124; Energy &amp; Mobility Systems](https://github.com/rauell1) <sub>&#64;rauell1</sub> | **181** | 47 | <sub>Nairobi, Kenya</sub> |
+| 294 | [Alfrick Opidi](https://github.com/Alfrick) <sub>&#64;Alfrick</sub> | **181** | 44 | <sub>Nairobi, Kenya</sub> |
 | 295 | [Fred](https://github.com/fredesgn) <sub>&#64;fredesgn</sub> | **181** | 25 | <sub>Kenya</sub> |
-| 296 | [kimaiyo](https://github.com/meshackkiplimo) <sub>&#64;meshackkiplimo</sub> | **180** | 133 | <sub>Kenya</sub> |
-| 297 | [DerrickKirimi](https://github.com/DerrickKirimi) <sub>&#64;DerrickKirimi</sub> | **180** | 78 | <sub>Nairobi</sub> |
+| 296 | [DerrickKirimi](https://github.com/DerrickKirimi) <sub>&#64;DerrickKirimi</sub> | **180** | 78 | <sub>Nairobi</sub> |
+| 297 | [kimaiyo](https://github.com/meshackkiplimo) <sub>&#64;meshackkiplimo</sub> | **179** | 133 | <sub>Kenya</sub> |
 | 298 | [Stephen Mwangi](https://github.com/st3v3nmw) <sub>&#64;st3v3nmw</sub> | **179** | 73 | <sub>Nairobi, Kenya</sub> |
 | 299 | [Mavine Naaman](https://github.com/mavine4512) <sub>&#64;mavine4512</sub> | **179** | 72 | <sub>Nairobi Kenya</sub> |
 | 300 | [Elvis](https://github.com/elvis-kimutai) <sub>&#64;elvis-kimutai</sub> | **179** | 58 | <sub>Kenya</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 75 followers.
+- Organizations are excluded. 2,493 attributed developers are tracked; the cutoff is 75 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

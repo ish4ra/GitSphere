@@ -1097,8 +1097,8 @@
 | 455 | [Tommy Brunn](https://github.com/Nevon) <sub>&#64;Nevon</sub> | **193** | 176 | <sub>Stockholm, Sweden</sub> |
 | 456 | [Petter Strandmark](https://github.com/PetterS) <sub>&#64;PetterS</sub> | **193** | 57 | <sub>Sweden</sub> |
 | 457 | [Furqan Ullah](https://github.com/furqanullah717) <sub>&#64;furqanullah717</sub> | **193** | 54 | <sub>Stockholm</sub> |
-| 458 | [Alexander Myshov](https://github.com/myshov) <sub>&#64;myshov</sub> | **192** | 98 | <sub>Stockholm, Sweden</sub> |
-| 459 | [Anders Hovmöller](https://github.com/boxed) <sub>&#64;boxed</sub> | **191** | 188 | <sub>Sollentuna, Sweden</sub> |
+| 458 | [Anders Hovmöller](https://github.com/boxed) <sub>&#64;boxed</sub> | **192** | 188 | <sub>Sollentuna, Sweden</sub> |
+| 459 | [Alexander Myshov](https://github.com/myshov) <sub>&#64;myshov</sub> | **192** | 98 | <sub>Stockholm, Sweden</sub> |
 | 460 | [Lars Holmberg](https://github.com/cyberw) <sub>&#64;cyberw</sub> | **191** | 17 | <sub>Stockholm</sub> |
 | 461 | [Stefano Azzolini](https://github.com/lastguest) <sub>&#64;lastguest</sub> | **190** | 74 | <sub>Stockholm, Sweden</sub> |
 | 462 | [Leonardo Laguna Ruiz](https://github.com/modlfo) <sub>&#64;modlfo</sub> | **190** | 48 | <sub>Sweden</sub> |
@@ -1109,12 +1109,12 @@
 | 467 | [Christian Brueffer](https://github.com/cbrueffer) <sub>&#64;cbrueffer</sub> | **188** | 76 | <sub>Lund, Sweden</sub> |
 | 468 | [Jonas Rapp](https://github.com/rappen) <sub>&#64;rappen</sub> | **188** | 64 | <sub>Sverige</sub> |
 | 469 | [Niklas Gray](https://github.com/niklasfrykholm) <sub>&#64;niklasfrykholm</sub> | **188** | 11 | <sub>Stockholm</sub> |
-| 470 | [Camilo](https://github.com/CamiloCod3) <sub>&#64;CamiloCod3</sub> | **188** | 7 | <sub>Sweden</sub> |
-| 471 | [Matthías Páll Gissurarson](https://github.com/Tritlo) <sub>&#64;Tritlo</sub> | **187** | 183 | <sub>Gothenburg, Sweden</sub> |
-| 472 | [Nouman Ahmad](https://github.com/noumannahmad) <sub>&#64;noumannahmad</sub> | **187** | 44 | <sub>Sweden</sub> |
-| 473 | [Sayeh Ghaderi](https://github.com/sayeh92) <sub>&#64;sayeh92</sub> | **187** | 38 | <sub>Sweden</sub> |
-| 474 | [Mark Samman](https://github.com/marksamman) <sub>&#64;marksamman</sub> | **187** | 27 | <sub>Sweden</sub> |
-| 475 | [Emil Tholin](https://github.com/EmilTholin) <sub>&#64;EmilTholin</sub> | **187** | 9 | <sub>Sweden</sub> |
+| 470 | [Matthías Páll Gissurarson](https://github.com/Tritlo) <sub>&#64;Tritlo</sub> | **187** | 183 | <sub>Gothenburg, Sweden</sub> |
+| 471 | [Nouman Ahmad](https://github.com/noumannahmad) <sub>&#64;noumannahmad</sub> | **187** | 44 | <sub>Sweden</sub> |
+| 472 | [Sayeh Ghaderi](https://github.com/sayeh92) <sub>&#64;sayeh92</sub> | **187** | 38 | <sub>Sweden</sub> |
+| 473 | [Mark Samman](https://github.com/marksamman) <sub>&#64;marksamman</sub> | **187** | 27 | <sub>Sweden</sub> |
+| 474 | [Emil Tholin](https://github.com/EmilTholin) <sub>&#64;EmilTholin</sub> | **187** | 9 | <sub>Sweden</sub> |
+| 475 | [Camilo](https://github.com/CamiloCod3) <sub>&#64;CamiloCod3</sub> | **187** | 7 | <sub>Sweden</sub> |
 | 476 | [Tony Thomas](https://github.com/tonythomas01) <sub>&#64;tonythomas01</sub> | **186** | 105 | <sub>Stockholm</sub> |
 | 477 | [Emil Stenström](https://github.com/EmilStenstrom) <sub>&#64;EmilStenstrom</sub> | **186** | 58 | <sub>Stockholm, Sweden</sub> |
 | 478 | [Daniel Lundin](https://github.com/daniel-lundin) <sub>&#64;daniel-lundin</sub> | **184** | 71 | <sub>Stockholm</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

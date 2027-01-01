@@ -841,15 +841,15 @@
 | 207 | [Imran Abdulmalik](https://github.com/isoteriksoftware) <sub>&#64;isoteriksoftware</sub> | **196** | 130 | <sub>Kaduna Nigeria</sub> |
 | 208 | [Femi](https://github.com/femi0911) <sub>&#64;femi0911</sub> | **195** | 57 | <sub>Lagos-Nigeria</sub> |
 | 209 | [Adefemi Adeoye](https://github.com/opeolluwa) <sub>&#64;opeolluwa</sub> | **194** | 122 | <sub>Abeokuta, Nigeria</sub> |
-| 210 | [Olalekan Bello](https://github.com/OlaOluwalekan) <sub>&#64;OlaOluwalekan</sub> | **194** | 25 | <sub>Lagos, Nigeria</sub> |
-| 211 | [Pama Integrated Business](https://github.com/pama-01) <sub>&#64;pama-01</sub> | **194** | 1 | <sub>Nigeria</sub> |
-| 212 | [Mubarak Usman](https://github.com/mubarakumn) <sub>&#64;mubarakumn</sub> | **193** | 32 | <sub>Nigeria</sub> |
+| 210 | [Mubarak Usman](https://github.com/mubarakumn) <sub>&#64;mubarakumn</sub> | **194** | 32 | <sub>Nigeria</sub> |
+| 211 | [Olalekan Bello](https://github.com/OlaOluwalekan) <sub>&#64;OlaOluwalekan</sub> | **194** | 25 | <sub>Lagos, Nigeria</sub> |
+| 212 | [Pama Integrated Business](https://github.com/pama-01) <sub>&#64;pama-01</sub> | **194** | 1 | <sub>Nigeria</sub> |
 | 213 | [Bamidele Kazeem](https://github.com/drkazy) <sub>&#64;drkazy</sub> | **192** | 4 | <sub>Kwara</sub> |
 | 214 | [Daniel Tunde Ojediran](https://github.com/tundeojediran) <sub>&#64;tundeojediran</sub> | **191** | 92 | <sub>Lagos</sub> |
 | 215 | [Abolaji Femi](https://github.com/femisystems) <sub>&#64;femisystems</sub> | **191** | 70 | <sub>Lagos, Nigeria.</sub> |
 | 216 | [Temitope Douglas](https://github.com/TDgraph) <sub>&#64;TDgraph</sub> | **191** | 69 | <sub>Nigeria</sub> |
-| 217 | [Maugost (MG)](https://github.com/mtellect) <sub>&#64;mtellect</sub> | **190** | 159 | <sub>Nigeria</sub> |
-| 218 | [Nwagba Okechukwu Martin](https://github.com/Enigma-I-am) <sub>&#64;Enigma-I-am</sub> | **190** | 65 | <sub>Enugu</sub> |
+| 217 | [Nwagba Okechukwu Martin](https://github.com/Enigma-I-am) <sub>&#64;Enigma-I-am</sub> | **191** | 65 | <sub>Enugu</sub> |
+| 218 | [Maugost (MG)](https://github.com/mtellect) <sub>&#64;mtellect</sub> | **190** | 159 | <sub>Nigeria</sub> |
 | 219 | [Temitope Ogunleye](https://github.com/topeogunleye) <sub>&#64;topeogunleye</sub> | **188** | 219 | <sub>Lagos, Nigeria</sub> |
 | 220 | [bumie](https://github.com/bumie-e) <sub>&#64;bumie-e</sub> | **188** | 150 | <sub>Lagos, Nigeria</sub> |
 | 221 | [Vera Chioma Nkanmuo](https://github.com/chiomavera) <sub>&#64;chiomavera</sub> | **188** | 31 | <sub>Nigeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -937,11 +937,11 @@
 | 101 | [Abdourahamane Saley Haougui](https://github.com/ramanesdr) <sub>&#64;ramanesdr</sub> | **12** | 10 | 0 | 0 | 0 |
 | 102 | [Joie Couture](https://github.com/jeremie-adj) <sub>&#64;jeremie-adj</sub> | **12** | 10 | 0 | 0 | 0 |
 | 103 | [Mohamed](https://github.com/Moudysolutions) <sub>&#64;Moudysolutions</sub> | **12** | 8 | 0 | 0 | 0 |
-| 104 | [Abdoul Razak Moubarak](https://github.com/Mounba-j) <sub>&#64;Mounba-j</sub> | **12** | 8 | 1 | 0 | 0 |
-| 105 | [Dodzi AHNERT](https://github.com/dodziahnert) <sub>&#64;dodziahnert</sub> | **12** | 7 | 1 | 0 | 0 |
-| 106 | [Ibrahim Boubacar](https://github.com/sinediss) <sub>&#64;sinediss</sub> | **11** | 4 | 0 | 0 | 0 |
-| 107 | [Issoufa](https://github.com/issoufaao) <sub>&#64;issoufaao</sub> | **10** | 8 | 1 | 0 | 0 |
-| 108 | [Nura jibrin](https://github.com/jibzmx1) <sub>&#64;jibzmx1</sub> | **10** | 7 | 0 | 0 | 0 |
+| 104 | [Dodzi AHNERT](https://github.com/dodziahnert) <sub>&#64;dodziahnert</sub> | **12** | 7 | 1 | 0 | 0 |
+| 105 | [Ibrahim Boubacar](https://github.com/sinediss) <sub>&#64;sinediss</sub> | **11** | 4 | 0 | 0 | 0 |
+| 106 | [Issoufa](https://github.com/issoufaao) <sub>&#64;issoufaao</sub> | **10** | 8 | 1 | 0 | 0 |
+| 107 | [Nura jibrin](https://github.com/jibzmx1) <sub>&#64;jibzmx1</sub> | **10** | 7 | 0 | 0 | 0 |
+| 108 | [Abdoul Razak Moubarak](https://github.com/Mounba-j) <sub>&#64;Mounba-j</sub> | **10** | 7 | 1 | 0 | 0 |
 | 109 | [Ibrahim Boubacar](https://github.com/ibkhall) <sub>&#64;ibkhall</sub> | **10** | 6 | 0 | 0 | 1 |
 | 110 | [PVI](https://github.com/pvizinder) <sub>&#64;pvizinder</sub> | **10** | 4 | 0 | 0 | 0 |
 | 111 | [Siradji Ali Musa Officiall](https://github.com/airadjialimusa) <sub>&#64;airadjialimusa</sub> | **10** | 3 | 2 | 0 | 1 |

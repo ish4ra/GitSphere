@@ -777,7 +777,7 @@
 | 143 | [Daniel Marbach](https://github.com/danielmarbach) <sub>&#64;danielmarbach</sub> | **486** | 373 | <sub>Switzerland</sub> |
 | 144 | [Roger Dudler](https://github.com/rogerdudler) <sub>&#64;rogerdudler</sub> | **486** | 38 | <sub>St. Gallen, Switzerland</sub> |
 | 145 | [Skyentific](https://github.com/SkyentificGit) <sub>&#64;SkyentificGit</sub> | **486** | 6 | <sub>Switzerland</sub> |
-| 146 | [jonathanmuller](https://github.com/jonathanmuller) <sub>&#64;jonathanmuller</sub> | **482** | 6 | <sub>Lausanne</sub> |
+| 146 | [jonathanmuller](https://github.com/jonathanmuller) <sub>&#64;jonathanmuller</sub> | **483** | 6 | <sub>Lausanne</sub> |
 | 147 | [Martin Aeschlimann](https://github.com/aeschli) <sub>&#64;aeschli</sub> | **478** | 87 | <sub>Switzerland</sub> |
 | 148 | [Gion Kunz](https://github.com/gionkunz) <sub>&#64;gionkunz</sub> | **477** | 105 | <sub>Zurich, Switzerland</sub> |
 | 149 | [Junpeng Lao](https://github.com/junpenglao) <sub>&#64;junpenglao</sub> | **477** | 43 | <sub>Zurich, Switzerland</sub> |
@@ -1049,18 +1049,18 @@
 | 407 | [Felix Wechsler](https://github.com/roflmaostc) <sub>&#64;roflmaostc</sub> | **198** | 100 | <sub>EPFL, Lausanne, Switzerland</sub> |
 | 408 | [Raoul Collenteur](https://github.com/raoulcollenteur) <sub>&#64;raoulcollenteur</sub> | **198** | 25 | <sub>Spiez, Switzerland</sub> |
 | 409 | [Martijn de Vos](https://github.com/devos50) <sub>&#64;devos50</sub> | **197** | 120 | <sub>Lausanne</sub> |
-| 410 | [HiFiBerry](https://github.com/hifiberry) <sub>&#64;hifiberry</sub> | **197** | 89 | <sub>Switzerland</sub> |
+| 410 | [HiFiBerry](https://github.com/hifiberry) <sub>&#64;hifiberry</sub> | **197** | 90 | <sub>Switzerland</sub> |
 | 411 | [Patrick Louys](https://github.com/PatrickLouys) <sub>&#64;PatrickLouys</sub> | **197** | 10 | <sub>Switzerland</sub> |
-| 412 | [someoneschild](https://github.com/someoneschild) <sub>&#64;someoneschild</sub> | **197** | 0 | <sub>Switzerland</sub> |
-| 413 | [Max Penet](https://github.com/mpenet) <sub>&#64;mpenet</sub> | **196** | 213 | <sub>Switzerland</sub> |
-| 414 | [Patrick Lauber](https://github.com/digi604) <sub>&#64;digi604</sub> | **196** | 43 | <sub>Zürich, Switzerland</sub> |
-| 415 | [Charlotte Bunne](https://github.com/bunnech) <sub>&#64;bunnech</sub> | **196** | 10 | <sub>Lausanne</sub> |
+| 412 | [Max Penet](https://github.com/mpenet) <sub>&#64;mpenet</sub> | **196** | 213 | <sub>Switzerland</sub> |
+| 413 | [Patrick Lauber](https://github.com/digi604) <sub>&#64;digi604</sub> | **196** | 43 | <sub>Zürich, Switzerland</sub> |
+| 414 | [Charlotte Bunne](https://github.com/bunnech) <sub>&#64;bunnech</sub> | **196** | 10 | <sub>Lausanne</sub> |
+| 415 | [someoneschild](https://github.com/someoneschild) <sub>&#64;someoneschild</sub> | **196** | 0 | <sub>Switzerland</sub> |
 | 416 | [Diego Antognini](https://github.com/diegoantognini) <sub>&#64;diegoantognini</sub> | **195** | 85 | <sub>Switzerland</sub> |
 | 417 | [Christoph Ruegg](https://github.com/cdrnet) <sub>&#64;cdrnet</sub> | **195** | 51 | <sub>Switzerland</sub> |
 | 418 | [Elias Schneider](https://github.com/stonith404) <sub>&#64;stonith404</sub> | **195** | 17 | <sub>Switzerland</sub> |
 | 419 | [Daren Thomas](https://github.com/daren-thomas) <sub>&#64;daren-thomas</sub> | **194** | 38 | <sub>Switzerland</sub> |
 | 420 | [Lukas Hoyer](https://github.com/lhoyer) <sub>&#64;lhoyer</sub> | **194** | 10 | <sub>Switzerland</sub> |
-| 421 | [Lucas Bremgartner](https://github.com/breml) <sub>&#64;breml</sub> | **193** | 174 | <sub>Switzerland</sub> |
+| 421 | [Lucas Bremgartner](https://github.com/breml) <sub>&#64;breml</sub> | **193** | 175 | <sub>Switzerland</sub> |
 | 422 | [Jakob Odersky](https://github.com/jodersky) <sub>&#64;jodersky</sub> | **193** | 96 | <sub>Lausanne</sub> |
 | 423 | [Attila Szegedi](https://github.com/szegedi) <sub>&#64;szegedi</sub> | **193** | 25 | <sub>Zug, Switzerland</sub> |
 | 424 | [Felix Wilhelm](https://github.com/felixwilhelm) <sub>&#64;felixwilhelm</sub> | **193** | 17 | <sub>Switzerland</sub> |
@@ -1154,10 +1154,10 @@
 | 504 | [Samuel Tonini](https://github.com/tonini) <sub>&#64;tonini</sub> | **167** | 98 | <sub>Bern, Switzerland</sub> |
 | 505 | [Martin Schrimpf](https://github.com/mschrimpf) <sub>&#64;mschrimpf</sub> | **167** | 57 | <sub>Lausanne, Switzerland</sub> |
 | 506 | [Fabian Vogler](https://github.com/fabian) <sub>&#64;fabian</sub> | **167** | 30 | <sub>Baden, Switzerland</sub> |
-| 507 | [Kelson](https://github.com/kelson42) <sub>&#64;kelson42</sub> | **166** | 17 | <sub>St. Gallen</sub> |
-| 508 | [Zeus](https://github.com/nicolastinkl) <sub>&#64;nicolastinkl</sub> | **165** | 214 | <sub>Switzerland</sub> |
-| 509 | [Felix Fontein](https://github.com/felixfontein) <sub>&#64;felixfontein</sub> | **165** | 139 | <sub>Switzerland</sub> |
-| 510 | [DataComputerSecurity](https://github.com/DataComputerSecurity) <sub>&#64;DataComputerSecurity</sub> | **165** | 106 | <sub>🇨🇭 Swiss 🇨🇭</sub> |
+| 507 | [DataComputerSecurity](https://github.com/DataComputerSecurity) <sub>&#64;DataComputerSecurity</sub> | **166** | 106 | <sub>🇨🇭 Swiss 🇨🇭</sub> |
+| 508 | [Kelson](https://github.com/kelson42) <sub>&#64;kelson42</sub> | **166** | 17 | <sub>St. Gallen</sub> |
+| 509 | [Zeus](https://github.com/nicolastinkl) <sub>&#64;nicolastinkl</sub> | **165** | 214 | <sub>Switzerland</sub> |
+| 510 | [Felix Fontein](https://github.com/felixfontein) <sub>&#64;felixfontein</sub> | **165** | 139 | <sub>Switzerland</sub> |
 | 511 | [Antoine Bosselut](https://github.com/atcbosselut) <sub>&#64;atcbosselut</sub> | **165** | 34 | <sub>Lausanne</sub> |
 | 512 | [Marco Sero](https://github.com/MarcoSero) <sub>&#64;MarcoSero</sub> | **164** | 44 | <sub>Zürich, Switzerland</sub> |
 | 513 | [Andreas Schempp](https://github.com/aschempp) <sub>&#64;aschempp</sub> | **163** | 117 | <sub>Lyss, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

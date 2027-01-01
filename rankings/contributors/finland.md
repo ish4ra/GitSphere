@@ -1152,13 +1152,13 @@
 | 308 | [KAI - Trung Nguyen](https://github.com/trungnguyen1221999) <sub>&#64;trungnguyen1221999</sub> | **597** | 576 | 0 | 0 | 0 |
 | 309 | [Jorge Esteban Quilcate Otoya](https://github.com/jeqo) <sub>&#64;jeqo</sub> | **596** | 206 | 244 | 146 | 0 |
 | 310 | [Jouni K. Seppänen](https://github.com/jkseppan) <sub>&#64;jkseppan</sub> | **595** | 533 | 41 | 1 | 9 |
-| 311 | [Pedro J. Aphalo](https://github.com/aphalo) <sub>&#64;aphalo</sub> | **593** | 525 | 1 | 0 | 62 |
-| 312 | [Robert Silén](https://github.com/robertsilen) <sub>&#64;robertsilen</sub> | **593** | 450 | 70 | 6 | 4 |
-| 313 | [Tuomo](https://github.com/tuokri) <sub>&#64;tuokri</sub> | **593** | 394 | 2 | 190 | 1 |
-| 314 | [Janne Snabb](https://github.com/snabb) <sub>&#64;snabb</sub> | **589** | 494 | 53 | 0 | 13 |
-| 315 | [Python1320](https://github.com/Python1320) <sub>&#64;Python1320</sub> | **587** | 553 | 11 | 0 | 14 |
-| 316 | [Joonas Kykkänen](https://github.com/jonaskay) <sub>&#64;jonaskay</sub> | **586** | 455 | 57 | 19 | 46 |
-| 317 | [Jacob](https://github.com/yudjinn) <sub>&#64;yudjinn</sub> | **585** | 567 | 8 | 0 | 0 |
+| 311 | [Robert Silén](https://github.com/robertsilen) <sub>&#64;robertsilen</sub> | **593** | 450 | 70 | 6 | 4 |
+| 312 | [Tuomo](https://github.com/tuokri) <sub>&#64;tuokri</sub> | **593** | 394 | 2 | 190 | 1 |
+| 313 | [Janne Snabb](https://github.com/snabb) <sub>&#64;snabb</sub> | **589** | 494 | 53 | 0 | 13 |
+| 314 | [Python1320](https://github.com/Python1320) <sub>&#64;Python1320</sub> | **587** | 553 | 11 | 0 | 14 |
+| 315 | [Joonas Kykkänen](https://github.com/jonaskay) <sub>&#64;jonaskay</sub> | **586** | 455 | 57 | 19 | 46 |
+| 316 | [Jacob](https://github.com/yudjinn) <sub>&#64;yudjinn</sub> | **585** | 567 | 8 | 0 | 0 |
+| 317 | [Pedro J. Aphalo](https://github.com/aphalo) <sub>&#64;aphalo</sub> | **584** | 520 | 1 | 0 | 58 |
 | 318 | [pyllyukko](https://github.com/pyllyukko) <sub>&#64;pyllyukko</sub> | **584** | 466 | 108 | 1 | 3 |
 | 319 | [Simon Jagoe](https://github.com/sjagoe) <sub>&#64;sjagoe</sub> | **583** | 498 | 74 | 2 | 1 |
 | 320 | [Ville Penttinen](https://github.com/vipentti) <sub>&#64;vipentti</sub> | **582** | 337 | 226 | 1 | 7 |
@@ -1365,12 +1365,12 @@
 | 513 | [Juha Tauriainen](https://github.com/JuhQ) <sub>&#64;JuhQ</sub> | **298** | 237 | 27 | 3 | 0 |
 | 514 | [Point-SimoSiren](https://github.com/Point-SimoSiren) <sub>&#64;Point-SimoSiren</sub> | **297** | 267 | 1 | 0 | 0 |
 | 515 | [jamestthompson3](https://github.com/jamestthompson3) <sub>&#64;jamestthompson3</sub> | **296** | 288 | 4 | 0 | 0 |
-| 516 | [Baris DINC](https://github.com/barisdinc) <sub>&#64;barisdinc</sub> | **296** | 270 | 15 | 0 | 0 |
-| 517 | [Tom Hoglund](https://github.com/infrapale) <sub>&#64;infrapale</sub> | **296** | 256 | 0 | 0 | 0 |
-| 518 | [Aaro Luomanen](https://github.com/aarol) <sub>&#64;aarol</sub> | **295** | 274 | 7 | 2 | 4 |
-| 519 | [Long Pham](https://github.com/phamduylong) <sub>&#64;phamduylong</sub> | **295** | 257 | 3 | 0 | 33 |
-| 520 | [Haben](https://github.com/haben-ai) <sub>&#64;haben-ai</sub> | **295** | 254 | 1 | 0 | 0 |
-| 521 | [Juha Hinkula](https://github.com/juhahinkula) <sub>&#64;juhahinkula</sub> | **294** | 280 | 2 | 2 | 0 |
+| 516 | [Tom Hoglund](https://github.com/infrapale) <sub>&#64;infrapale</sub> | **296** | 256 | 0 | 0 | 0 |
+| 517 | [Aaro Luomanen](https://github.com/aarol) <sub>&#64;aarol</sub> | **295** | 274 | 7 | 2 | 4 |
+| 518 | [Long Pham](https://github.com/phamduylong) <sub>&#64;phamduylong</sub> | **295** | 257 | 3 | 0 | 33 |
+| 519 | [Haben](https://github.com/haben-ai) <sub>&#64;haben-ai</sub> | **295** | 254 | 1 | 0 | 0 |
+| 520 | [Juha Hinkula](https://github.com/juhahinkula) <sub>&#64;juhahinkula</sub> | **294** | 280 | 2 | 2 | 0 |
+| 521 | [Baris DINC](https://github.com/barisdinc) <sub>&#64;barisdinc</sub> | **292** | 265 | 15 | 0 | 0 |
 | 522 | [Mika Hänninen](https://github.com/mikahanninen) <sub>&#64;mikahanninen</sub> | **292** | 213 | 61 | 4 | 9 |
 | 523 | [Rifat Bin Monsur](https://github.com/rifatshampod) <sub>&#64;rifatshampod</sub> | **289** | 273 | 7 | 0 | 0 |
 | 524 | [Francesco Iapicca](https://github.com/iapicca) <sub>&#64;iapicca</sub> | **289** | 190 | 58 | 1 | 26 |
@@ -1668,10 +1668,10 @@
 | 808 | [Vladimir Beliakov](https://github.com/Ermegilius) <sub>&#64;Ermegilius</sub> | **96** | 92 | 0 | 0 | 0 |
 | 809 | [Md. Sadidur Rahman](https://github.com/shaikat1993) <sub>&#64;shaikat1993</sub> | **96** | 88 | 0 | 0 | 1 |
 | 810 | [Lasse Haverinen](https://github.com/lassehav-oamk) <sub>&#64;lassehav-oamk</sub> | **96** | 85 | 1 | 0 | 0 |
-| 811 | [Kimmo Puputti](https://github.com/kpuputti) <sub>&#64;kpuputti</sub> | **96** | 74 | 9 | 11 | 1 |
-| 812 | [Trinh Quoc Huy](https://github.com/huyquoctrinh) <sub>&#64;huyquoctrinh</sub> | **96** | 69 | 9 | 0 | 0 |
-| 813 | [Sudarshan Koirala](https://github.com/sudarshan-koirala) <sub>&#64;sudarshan-koirala</sub> | **95** | 74 | 1 | 0 | 0 |
-| 814 | [Luca Ferranti](https://github.com/lucaferranti) <sub>&#64;lucaferranti</sub> | **95** | 73 | 8 | 8 | 1 |
+| 811 | [Luca Ferranti](https://github.com/lucaferranti) <sub>&#64;lucaferranti</sub> | **96** | 74 | 8 | 8 | 1 |
+| 812 | [Kimmo Puputti](https://github.com/kpuputti) <sub>&#64;kpuputti</sub> | **96** | 74 | 9 | 11 | 1 |
+| 813 | [Trinh Quoc Huy](https://github.com/huyquoctrinh) <sub>&#64;huyquoctrinh</sub> | **96** | 69 | 9 | 0 | 0 |
+| 814 | [Sudarshan Koirala](https://github.com/sudarshan-koirala) <sub>&#64;sudarshan-koirala</sub> | **95** | 74 | 1 | 0 | 0 |
 | 815 | [Vadim Kaushan](https://github.com/Disasm) <sub>&#64;Disasm</sub> | **95** | 42 | 26 | 22 | 4 |
 | 816 | [Andrey Starodubtsev](https://github.com/andrey-starodubtsev) <sub>&#64;andrey-starodubtsev</sub> | **95** | 42 | 33 | 0 | 6 |
 | 817 | [Joonas Javanainen](https://github.com/Gekkio) <sub>&#64;Gekkio</sub> | **94** | 90 | 0 | 1 | 1 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,421 of 2,498 discovered developers (1,077 awaiting measurement).
+- **Measured:** 1,422 of 2,497 discovered developers (1,075 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 176 in round 1.

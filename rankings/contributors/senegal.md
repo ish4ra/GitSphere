@@ -188,9 +188,9 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordPhenixDeNetra"><b>MOUSSA THIOR</b></a><br><sub>&#64;LordPhenixDeNetra · 73 followers</sub></td>
-<td align="right"><b>1,400</b></td>
-<td align="right">1,108</td>
+<td><a href="https://github.com/LordPhenixDeNetra"><img src="https://avatars.githubusercontent.com/u/69590712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordPhenixDeNetra"><b>MOUSSA THIOR</b></a><br><sub>&#64;LordPhenixDeNetra · 74 followers</sub></td>
+<td align="right"><b>1,403</b></td>
+<td align="right">1,111</td>
 <td align="right">223</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1014,7 +1014,7 @@
 | 178 | [Al hussein Khouma/Full Stack Developper](https://github.com/moustapha96) <sub>&#64;moustapha96</sub> | **231** | 220 | 1 | 0 | 0 |
 | 179 | [Moussa Sow](https://github.com/Sow221) <sub>&#64;Sow221</sub> | **230** | 206 | 15 | 0 | 0 |
 | 180 | [Baye Lahad Dia](https://github.com/baye333) <sub>&#64;baye333</sub> | **230** | 180 | 3 | 0 | 0 |
-| 181 | [seydou sow](https://github.com/seydousoow) <sub>&#64;seydousoow</sub> | **229** | 198 | 28 | 0 | 1 |
+| 181 | [seydou sow](https://github.com/seydousoow) <sub>&#64;seydousoow</sub> | **227** | 196 | 28 | 0 | 0 |
 | 182 | [Boladé MAMADOU](https://github.com/BoladeMmd) <sub>&#64;BoladeMmd</sub> | **226** | 217 | 0 | 0 | 0 |
 | 183 | [Papa Seydou WANE](https://github.com/SeydouWane) <sub>&#64;SeydouWane</sub> | **225** | 208 | 2 | 0 | 0 |
 | 184 | [Djibril Mouhamad TRAORÉ](https://github.com/Djibsonbecks19) <sub>&#64;Djibsonbecks19</sub> | **222** | 205 | 3 | 0 | 0 |
@@ -1549,16 +1549,16 @@
 | 697 | [Ba](https://github.com/azizbaucad) <sub>&#64;azizbaucad</sub> | **26** | 19 | 0 | 0 | 0 |
 | 698 | [El Hadji Birane Cisse Thiam](https://github.com/BiraneThiam2) <sub>&#64;BiraneThiam2</sub> | **26** | 17 | 0 | 0 | 0 |
 | 699 | [Djè Mama Rucky Hasna TRAORE](https://github.com/hasnadjetraore-max) <sub>&#64;hasnadjetraore-max</sub> | **26** | 17 | 0 | 0 | 0 |
-| 700 | [DEIVIED](https://github.com/DEIVIED) <sub>&#64;DEIVIED</sub> | **26** | 15 | 1 | 0 | 0 |
-| 701 | [Mouhamadou alpha DIALLO](https://github.com/diallo-charo) <sub>&#64;diallo-charo</sub> | **26** | 15 | 0 | 0 | 0 |
-| 702 | [Nivernand Clavel KALLA DIELE](https://github.com/Mouhamedclavel) <sub>&#64;Mouhamedclavel</sub> | **26** | 13 | 0 | 0 | 0 |
-| 703 | [Cheikh Babacar GOUDIABY](https://github.com/cbag1) <sub>&#64;cbag1</sub> | **25** | 24 | 0 | 0 | 0 |
-| 704 | [Talla Ndiaye](https://github.com/talla-ndiaye) <sub>&#64;talla-ndiaye</sub> | **25** | 21 | 1 | 1 | 0 |
-| 705 | [Mamadou Faye](https://github.com/faye2003) <sub>&#64;faye2003</sub> | **25** | 20 | 0 | 0 | 0 |
-| 706 | [Cheikh Tidiane Diop Focus](https://github.com/cheikhatdiop00) <sub>&#64;cheikhatdiop00</sub> | **25** | 18 | 0 | 0 | 0 |
-| 707 | [Moussa Niasse](https://github.com/musaniasse) <sub>&#64;musaniasse</sub> | **25** | 17 | 0 | 0 | 0 |
-| 708 | [Fapap](https://github.com/lesmarmitonsn-hub) <sub>&#64;lesmarmitonsn-hub</sub> | **25** | 17 | 0 | 0 | 0 |
-| 709 | [Honorable Con](https://github.com/honorableCon) <sub>&#64;honorableCon</sub> | **25** | 15 | 0 | 0 | 0 |
+| 700 | [Honorable Con](https://github.com/honorableCon) <sub>&#64;honorableCon</sub> | **26** | 15 | 0 | 0 | 0 |
+| 701 | [DEIVIED](https://github.com/DEIVIED) <sub>&#64;DEIVIED</sub> | **26** | 15 | 1 | 0 | 0 |
+| 702 | [Mouhamadou alpha DIALLO](https://github.com/diallo-charo) <sub>&#64;diallo-charo</sub> | **26** | 15 | 0 | 0 | 0 |
+| 703 | [Nivernand Clavel KALLA DIELE](https://github.com/Mouhamedclavel) <sub>&#64;Mouhamedclavel</sub> | **26** | 13 | 0 | 0 | 0 |
+| 704 | [Cheikh Babacar GOUDIABY](https://github.com/cbag1) <sub>&#64;cbag1</sub> | **25** | 24 | 0 | 0 | 0 |
+| 705 | [Talla Ndiaye](https://github.com/talla-ndiaye) <sub>&#64;talla-ndiaye</sub> | **25** | 21 | 1 | 1 | 0 |
+| 706 | [Mamadou Faye](https://github.com/faye2003) <sub>&#64;faye2003</sub> | **25** | 20 | 0 | 0 | 0 |
+| 707 | [Cheikh Tidiane Diop Focus](https://github.com/cheikhatdiop00) <sub>&#64;cheikhatdiop00</sub> | **25** | 18 | 0 | 0 | 0 |
+| 708 | [Moussa Niasse](https://github.com/musaniasse) <sub>&#64;musaniasse</sub> | **25** | 17 | 0 | 0 | 0 |
+| 709 | [Fapap](https://github.com/lesmarmitonsn-hub) <sub>&#64;lesmarmitonsn-hub</sub> | **25** | 17 | 0 | 0 | 0 |
 | 710 | [Mamadou GNING](https://github.com/GNING221) <sub>&#64;GNING221</sub> | **25** | 13 | 0 | 0 | 0 |
 | 711 | [Konan Jean-Michel NABI](https://github.com/nabikonan) <sub>&#64;nabikonan</sub> | **25** | 13 | 0 | 0 | 0 |
 | 712 | [Saliou THIAW](https://github.com/zeus8497) <sub>&#64;zeus8497</sub> | **25** | 12 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,481 of 1,689 discovered developers (208 awaiting measurement).
+- **Measured:** 1,482 of 1,688 discovered developers (206 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.

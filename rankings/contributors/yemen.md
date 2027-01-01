@@ -1135,10 +1135,10 @@
 | 291 | [Ziad Abdu Qaid Alasadi.](https://github.com/ziad94774-hub) <sub>&#64;ziad94774-hub</sub> | **88** | 73 | 3 | 0 | 0 |
 | 292 | [Naif Alqubalee](https://github.com/nq001) <sub>&#64;nq001</sub> | **88** | 70 | 1 | 0 | 0 |
 | 293 | [ابن آوى](https://github.com/Jackals-work) <sub>&#64;Jackals-work</sub> | **87** | 77 | 0 | 0 | 0 |
-| 294 | [Eng Waleed Mohsen Al-Ansi](https://github.com/Waleed310426) <sub>&#64;Waleed310426</sub> | **87** | 63 | 1 | 0 | 0 |
-| 295 | [Abdulrahman Kamal](https://github.com/Senku-San101) <sub>&#64;Senku-San101</sub> | **86** | 75 | 1 | 0 | 1 |
-| 296 | [Omar Sami Niyazi Al-maqtari](https://github.com/AureusBlaze) <sub>&#64;AureusBlaze</sub> | **86** | 74 | 0 | 0 | 0 |
-| 297 | [Hamza Balala](https://github.com/HamzaBlala49) <sub>&#64;HamzaBlala49</sub> | **86** | 71 | 11 | 0 | 0 |
+| 294 | [Abdulrahman Kamal](https://github.com/Senku-San101) <sub>&#64;Senku-San101</sub> | **86** | 75 | 1 | 0 | 1 |
+| 295 | [Omar Sami Niyazi Al-maqtari](https://github.com/AureusBlaze) <sub>&#64;AureusBlaze</sub> | **86** | 74 | 0 | 0 | 0 |
+| 296 | [Hamza Balala](https://github.com/HamzaBlala49) <sub>&#64;HamzaBlala49</sub> | **86** | 71 | 11 | 0 | 0 |
+| 297 | [Eng Waleed Mohsen Al-Ansi](https://github.com/Waleed310426) <sub>&#64;Waleed310426</sub> | **86** | 63 | 1 | 0 | 0 |
 | 298 | [Abdulaziz K. A. Hatem, B.Eng.](https://github.com/Abdulaziz-kh-Hatem) <sub>&#64;Abdulaziz-kh-Hatem</sub> | **84** | 77 | 0 | 0 | 0 |
 | 299 | [SALAH AL-WAFI](https://github.com/salah619) <sub>&#64;salah619</sub> | **83** | 72 | 1 | 0 | 0 |
 | 300 | [Mohammed Ameen Saleh AL:Bareda](https://github.com/mohammed-albareda) <sub>&#64;mohammed-albareda</sub> | **83** | 71 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,458 of 1,677 discovered developers (219 awaiting measurement).
+- **Measured:** 1,460 of 1,677 discovered developers (217 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 28 Dec 2026.

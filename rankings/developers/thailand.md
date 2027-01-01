@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,042</b></td>
+<td align="right"><b>3,044</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -756,7 +756,7 @@
 | 122 | [Jittagorn Pitakmetagoon](https://github.com/jittagornp) <sub>&#64;jittagornp</sub> | **189** | 117 | <sub>bangkok thailand</sub> |
 | 123 | [Thada Wangthammang](https://github.com/mildronize) <sub>&#64;mildronize</sub> | **187** | 278 | <sub>Hatyai, Songkhla, Thailand</sub> |
 | 124 | [Anuchit Prasertsang](https://github.com/AnuchitO) <sub>&#64;AnuchitO</sub> | **186** | 553 | <sub>Kalasin, Thailand</sub> |
-| 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 422 | <sub>Bangkok</sub> |
+| 125 | [Kai jiang](https://github.com/jiangqizheng) <sub>&#64;jiangqizheng</sub> | **186** | 432 | <sub>Bangkok</sub> |
 | 126 | [Denis Smirnov](https://github.com/densmirnov) <sub>&#64;densmirnov</sub> | **185** | 225 | <sub>Chiang Mai, Thailand</sub> |
 | 127 | [Artem Zubkov](https://github.com/artzub) <sub>&#64;artzub</sub> | **185** | 99 | <sub>Koh Samui, Thailand</sub> |
 | 128 | [Thammarat Thamma](https://github.com/thammarat-ai) <sub>&#64;thammarat-ai</sub> | **185** | 91 | <sub>Phayao, Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

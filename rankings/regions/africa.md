@@ -46,7 +46,7 @@
 | 6 | <img src="https://avatars.githubusercontent.com/u/139779947?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Maher-Elmair"><b>Maher</b></a> <sub>&#64;Maher-Elmair</sub> | <b>5,726</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/91037972?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Davidevlops"><b>David</b></a> <sub>&#64;Davidevlops</sub> | <b>5,254</b> | 🇳🇬 <a href="../developers/nigeria.md">Nigeria</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/42798758?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/dirambora"><b>Diram</b></a> <sub>&#64;dirambora</sub> | <b>5,192</b> | 🇰🇪 <a href="../developers/kenya.md">Kenya</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/20604835?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci"><b>Karim shoair</b></a> <sub>&#64;D4Vinci</sub> | <b>4,297</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/20604835?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci"><b>Karim shoair</b></a> <sub>&#64;D4Vinci</sub> | <b>4,298</b> | 🇪🇬 <a href="../developers/egypt.md">Egypt</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/128975433?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/alaesic"><b>Alae-Eddine</b></a> <sub>&#64;alaesic</sub> | <b>4,096</b> | 🇲🇦 <a href="../developers/morocco.md">Morocco</a> |
 
 ### 🔥 Top contributors in Africa
@@ -77,7 +77,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | 🇹🇳 <a href="../tunisia.md">Tunisia</a> | 🟢 <a href="../tunisia.md">100</a> | 54k | 🟡 <a href="../developers/tunisia.md">1,000</a> | 🟡 <a href="../contributors/tunisia.md">1,000</a> |
 | 🇩🇿 <a href="../algeria.md">Algeria</a> | 🟢 <a href="../algeria.md">100</a> | 54k | 🟡 <a href="../developers/algeria.md">1,000</a> | 🟡 <a href="../contributors/algeria.md">1,000</a> |
 | 🇱🇾 <a href="../libya.md">Libya</a> | 🟡 <a href="../libya.md">100</a> | 3.6k | 🟢 <a href="../developers/libya.md">1,000</a> | 🟢 <a href="../contributors/libya.md">676</a> |
-| 🇸🇩 <a href="../sudan.md">Sudan</a> | 🟡 <a href="../sudan.md">100</a> | 2.9k | 🟢 <a href="../developers/sudan.md">1,000</a> | 🟡 <a href="../contributors/sudan.md">626</a> |
+| 🇸🇩 <a href="../sudan.md">Sudan</a> | 🟡 <a href="../sudan.md">100</a> | 2.9k | 🟢 <a href="../developers/sudan.md">1,000</a> | 🟡 <a href="../contributors/sudan.md">627</a> |
 | 🇪🇭 <a href="../western-sahara.md">Western Sahara</a> | 🟢 <a href="../western-sahara.md">100</a> | 150 | 🟢 <a href="../developers/western-sahara.md">22</a> | 🟢 <a href="../contributors/western-sahara.md">4</a> |
 
 ### Western Africa
@@ -148,7 +148,7 @@ Every country of Africa side by side. Select a count to open that ranking; the d
 | :-- | --: | --: | --: | --: |
 | 🇿🇦 <a href="../south-africa.md">South Africa</a> | 🟢 <a href="../south-africa.md">100</a> | 128k | 🟡 <a href="../developers/south-africa.md">1,000</a> | 🟡 <a href="../contributors/south-africa.md">1,000</a> |
 | 🇳🇦 <a href="../namibia.md">Namibia</a> | 🟡 <a href="../namibia.md">100</a> | 4.4k | 🟢 <a href="../developers/namibia.md">1,000</a> | 🟢 <a href="../contributors/namibia.md">665</a> |
-| 🇧🇼 <a href="../botswana.md">Botswana</a> | 🟡 <a href="../botswana.md">100</a> | 2.1k | 🟢 <a href="../developers/botswana.md">1,000</a> | 🟢 <a href="../contributors/botswana.md">606</a> |
+| 🇧🇼 <a href="../botswana.md">Botswana</a> | 🟡 <a href="../botswana.md">100</a> | 2.1k | 🟢 <a href="../developers/botswana.md">1,000</a> | 🟢 <a href="../contributors/botswana.md">605</a> |
 | 🇱🇸 <a href="../lesotho.md">Lesotho</a> | 🟡 <a href="../lesotho.md">100</a> | 584 | 🟢 <a href="../developers/lesotho.md">574</a> | 🟢 <a href="../contributors/lesotho.md">235</a> |
 | 🇸🇿 <a href="../eswatini.md">Eswatini</a> | 🟡 <a href="../eswatini.md">100</a> | 281 | 🟢 <a href="../developers/eswatini.md">380</a> | 🟢 <a href="../contributors/eswatini.md">161</a> |
 

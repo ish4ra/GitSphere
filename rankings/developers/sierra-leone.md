@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicOT"><b>Dominic Oladapo-Tonade</b></a><br><sub>&#64;dominicOT</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">28</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>

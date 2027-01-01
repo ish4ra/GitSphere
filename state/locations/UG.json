@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
 "termIndex": 43,
 "specIndex": 0,
-"active": {"term":"Kampala","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T22:26:13.674Z","stats":{"splits":27,"leaves":26,"pages":80}},
+"active": {"term":"Kampala","kind":"users","queue":[{"metric":[0,0],"created":["2025-10-16T13:32:06Z","2026-12-29T22:26:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2024-08-03T04:37:58Z","2025-10-16T13:32:05Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-03-08T10:49:41Z","2024-08-03T04:37:57Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-15T23:13:07Z","2022-03-08T10:49:40Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-15T23:13:06Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-29T22:26:13.674Z","stats":{"splits":31,"leaves":27,"pages":82}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":577,"pages":461,"accounts":14299},
+"stats": {"requests":583,"pages":463,"accounts":14350},
 "updatedAt": "2026-12-29T22:26:13.674Z"
 }

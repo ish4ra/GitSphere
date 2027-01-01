@@ -1154,8 +1154,8 @@
 | 310 | [Munir Kabir](https://github.com/black12-ag) <sub>&#64;black12-ag</sub> | **363** | 296 | 6 | 0 | 1 |
 | 311 | [Temesgen Marie](https://github.com/Temsegn) <sub>&#64;Temsegn</sub> | **362** | 351 | 0 | 0 | 0 |
 | 312 | [Natnael Eskinder](https://github.com/natnaelesk) <sub>&#64;natnaelesk</sub> | **362** | 285 | 53 | 0 | 0 |
-| 313 | [Yohans Kasaw](https://github.com/yohans-kasaw) <sub>&#64;yohans-kasaw</sub> | **361** | 333 | 16 | 0 | 4 |
-| 314 | [Edmealem.k](https://github.com/edmealem-k) <sub>&#64;edmealem-k</sub> | **358** | 351 | 0 | 0 | 0 |
+| 313 | [Edmealem.k](https://github.com/edmealem-k) <sub>&#64;edmealem-k</sub> | **361** | 354 | 0 | 0 | 0 |
+| 314 | [Yohans Kasaw](https://github.com/yohans-kasaw) <sub>&#64;yohans-kasaw</sub> | **361** | 333 | 16 | 0 | 4 |
 | 315 | [BonaTolasa](https://github.com/bonatolasa) <sub>&#64;bonatolasa</sub> | **357** | 336 | 5 | 0 | 0 |
 | 316 | [PenielY](https://github.com/Pequanta) <sub>&#64;Pequanta</sub> | **355** | 249 | 66 | 9 | 17 |
 | 317 | [Abdurahim .M](https://github.com/UbdaNam) <sub>&#64;UbdaNam</sub> | **353** | 295 | 46 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,332 of 2,500 discovered developers (1,168 awaiting measurement).
+- **Measured:** 1,332 of 2,498 discovered developers (1,166 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 15 of 142 in round 1.

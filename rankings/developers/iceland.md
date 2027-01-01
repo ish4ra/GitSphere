@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">1</td>
-<td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/omg-xtao"><img src="https://avatars.githubusercontent.com/u/100690902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omg-xtao"><b>omg-xtao</b></a><br><sub>&#64;omg-xtao</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">77</td>
 <td><sub>Island</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/LooIsSleeping"><img src="https://avatars.githubusercontent.com/u/261083356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LooIsSleeping"><b>Half Asleep Loo</b></a><br><sub>&#64;LooIsSleeping</sub></td>
+<td align="right"><b>181</b></td>
+<td align="right">1</td>
+<td><sub>Bakery, Library, Island, literally anywhere els…</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1671,7 +1671,7 @@
 | Null Island | 33 | █▋ | #2 <a href="https://github.com/jh3y">&#64;jh3y</a> |
 | Vancouver Island | 18 | ▉ | #33 <a href="https://github.com/AdamWhitcroft">&#64;AdamWhitcroft</a> |
 | Dynamic Island | 10 | ▌ | #4 <a href="https://github.com/mecid">&#64;mecid</a> |
-| Island | 10 | ▌ | #49 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
+| Island | 10 | ▌ | #48 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
 | Akureyri | 8 | ▍ | #300 <a href="https://github.com/juanre">&#64;juanre</a> |
 | Whidbey Island | 7 | ▍ | #62 <a href="https://github.com/schmmd">&#64;schmmd</a> |
 | docks | 6 | ▎ | #6 <a href="https://github.com/eggchann">&#64;eggchann</a> |

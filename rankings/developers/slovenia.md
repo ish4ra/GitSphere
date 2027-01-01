@@ -793,7 +793,7 @@
 | 159 | [Lenart Rudel](https://github.com/lenart) <sub>&#64;lenart</sub> | **46** | 31 | <sub>Ljubljana, Slovenia</sub> |
 | 160 | [Domen Lanišnik](https://github.com/landomen) <sub>&#64;landomen</sub> | **46** | 21 | <sub>Slovenia</sub> |
 | 161 | [Dražen Perić](https://github.com/peric) <sub>&#64;peric</sub> | **45** | 30 | <sub>Ljubljana, Slovenia</sub> |
-| 162 | [Martin Jagodic](https://github.com/martinjagodic) <sub>&#64;martinjagodic</sub> | **45** | 14 | <sub>Slovenia</sub> |
+| 162 | [Martin Jagodic](https://github.com/martinjagodic) <sub>&#64;martinjagodic</sub> | **45** | 15 | <sub>Slovenia</sub> |
 | 163 | [MarcS](https://github.com/markosorec) <sub>&#64;markosorec</sub> | **45** | 1 | <sub>Slovenia</sub> |
 | 164 | [Miha Stopar](https://github.com/miha-stopar) <sub>&#64;miha-stopar</sub> | **44** | 48 | <sub>Slovenia</sub> |
 | 165 | [Aljo](https://github.com/Aljoberg) <sub>&#64;Aljoberg</sub> | **44** | 18 | <sub>Slovenia</sub> |

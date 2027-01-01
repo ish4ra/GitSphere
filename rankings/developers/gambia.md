@@ -325,52 +325,52 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/Amadou-Jallow"><img src="https://avatars.githubusercontent.com/u/60195765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadou-Jallow"><b>Amadou S Jallow</b></a><br><sub>&#64;Amadou-Jallow</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">12</td>
+<td><sub>Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/molaminJabbi"><img src="https://avatars.githubusercontent.com/u/178023784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molaminJabbi"><b>Muhammed Lamin Jabbi</b></a><br><sub>&#64;molaminJabbi</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">8</td>
 <td><sub>Faraba, WCR, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Sissoho4pf"><img src="https://avatars.githubusercontent.com/u/110915552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sissoho4pf"><b>Ismail sissoho</b></a><br><sub>&#64;Sissoho4pf</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">1</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/C-Jalloh"><img src="https://avatars.githubusercontent.com/u/100509637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C-Jalloh"><b>Ebrima S Jallow</b></a><br><sub>&#64;C-Jalloh</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">64</td>
 <td><sub>the Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/kebba-philip"><img src="https://avatars.githubusercontent.com/u/191925900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kebba-philip"><b>KEBBA NJIE</b></a><br><sub>&#64;kebba-philip</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">31</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/hassanjallow"><img src="https://avatars.githubusercontent.com/u/6446663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassanjallow"><b>Hassan Y Jallow</b></a><br><sub>&#64;hassanjallow</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">15</td>
 <td><sub>Kotu West Layout, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/AjiFama8"><img src="https://avatars.githubusercontent.com/u/54692725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AjiFama8"><b>Aji Fama Jobe</b></a><br><sub>&#64;AjiFama8</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">12</td>
 <td><sub>Banjul, The Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/Amadou-Jallow"><img src="https://avatars.githubusercontent.com/u/60195765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amadou-Jallow"><b>Amadou S Jallow</b></a><br><sub>&#64;Amadou-Jallow</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">12</td>
-<td><sub>Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

@@ -872,6 +872,15 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/segfahlt"><img src="https://avatars.githubusercontent.com/u/753384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/segfahlt"><b>Bill Long</b></a><br><sub>&#64;segfahlt · 4 followers</sub></td>
+<td align="right"><b>300</b></td>
+<td align="right">286</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/kevgom018"><img src="https://avatars.githubusercontent.com/u/157429350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevgom018"><b>Kevin J. Gomez</b></a><br><sub>&#64;kevgom018 · 4 followers</sub></td>
 <td align="right"><b>296</b></td>
 <td align="right">211</td>
@@ -880,7 +889,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/fluorine"><img src="https://avatars.githubusercontent.com/u/1832604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fluorine"><b>Joseph Anglada</b></a><br><sub>&#64;fluorine · 11 followers</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">183</td>
@@ -889,7 +898,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/luisantonio1493"><img src="https://avatars.githubusercontent.com/u/13144482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisantonio1493"><b>Luis Antonio Suarez Roque</b></a><br><sub>&#64;luisantonio1493 · 1 followers</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">271</td>
@@ -898,7 +907,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/pologram1"><img src="https://avatars.githubusercontent.com/u/179970091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pologram1"><b>MIGUEL A DE JESUS</b></a><br><sub>&#64;pologram1 · 0 followers</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">281</td>
@@ -907,22 +916,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/maxjbarfuss"><img src="https://avatars.githubusercontent.com/u/13053317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxjbarfuss"><b>Max Barfuss</b></a><br><sub>&#64;maxjbarfuss · 0 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">274</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/cipherwell"><img src="https://avatars.githubusercontent.com/u/25090180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cipherwell"><b>Cipherwell</b></a><br><sub>&#64;cipherwell · 0 followers</sub></td>
-<td align="right"><b>281</b></td>
-<td align="right">268</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 </tbody>
 </table>
@@ -934,16 +934,16 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Angel Suarez](https://github.com/Suareza1992) <sub>&#64;Suareza1992</sub> | **267** | 261 | 0 | 0 | 0 |
-| 102 | [Elvis Nieves](https://github.com/gabynevada) <sub>&#64;gabynevada</sub> | **262** | 66 | 178 | 6 | 8 |
-| 103 | [Leandro De la cruz](https://github.com/leandrocitygear) <sub>&#64;leandrocitygear</sub> | **261** | 257 | 0 | 0 | 0 |
-| 104 | [𖤐 Melody H. Song 𖤐](https://github.com/MelodyHSong) <sub>&#64;MelodyHSong</sub> | **255** | 238 | 5 | 0 | 1 |
-| 105 | [Matt Van](https://github.com/mattvv) <sub>&#64;mattvv</sub> | **255** | 191 | 53 | 0 | 1 |
-| 106 | [Guillermo](https://github.com/GuillermoCasanova) <sub>&#64;GuillermoCasanova</sub> | **251** | 248 | 1 | 0 | 0 |
-| 107 | [Alex Amin](https://github.com/alexgqh) <sub>&#64;alexgqh</sub> | **248** | 238 | 0 | 0 | 0 |
-| 108 | [Carlos Leyva](https://github.com/Cleyva2020) <sub>&#64;Cleyva2020</sub> | **245** | 239 | 0 | 1 | 0 |
-| 109 | [Ian Sánchez](https://github.com/iansanriv) <sub>&#64;iansanriv</sub> | **240** | 235 | 0 | 0 | 0 |
-| 110 | [Bill Long](https://github.com/segfahlt) <sub>&#64;segfahlt</sub> | **239** | 227 | 0 | 0 | 1 |
+| 101 | [Cipherwell](https://github.com/cipherwell) <sub>&#64;cipherwell</sub> | **281** | 268 | 6 | 0 | 1 |
+| 102 | [Angel Suarez](https://github.com/Suareza1992) <sub>&#64;Suareza1992</sub> | **267** | 261 | 0 | 0 | 0 |
+| 103 | [Elvis Nieves](https://github.com/gabynevada) <sub>&#64;gabynevada</sub> | **262** | 66 | 178 | 6 | 8 |
+| 104 | [Leandro De la cruz](https://github.com/leandrocitygear) <sub>&#64;leandrocitygear</sub> | **261** | 257 | 0 | 0 | 0 |
+| 105 | [𖤐 Melody H. Song 𖤐](https://github.com/MelodyHSong) <sub>&#64;MelodyHSong</sub> | **255** | 238 | 5 | 0 | 1 |
+| 106 | [Matt Van](https://github.com/mattvv) <sub>&#64;mattvv</sub> | **255** | 191 | 53 | 0 | 1 |
+| 107 | [Guillermo](https://github.com/GuillermoCasanova) <sub>&#64;GuillermoCasanova</sub> | **251** | 248 | 1 | 0 | 0 |
+| 108 | [Alex Amin](https://github.com/alexgqh) <sub>&#64;alexgqh</sub> | **248** | 238 | 0 | 0 | 0 |
+| 109 | [Carlos Leyva](https://github.com/Cleyva2020) <sub>&#64;Cleyva2020</sub> | **245** | 239 | 0 | 1 | 0 |
+| 110 | [Ian Sánchez](https://github.com/iansanriv) <sub>&#64;iansanriv</sub> | **240** | 235 | 0 | 0 | 0 |
 | 111 | [Armando Jimenez](https://github.com/armandojimenez) <sub>&#64;armandojimenez</sub> | **238** | 213 | 0 | 0 | 0 |
 | 112 | [Isaac Lopez](https://github.com/ih1d) <sub>&#64;ih1d</sub> | **229** | 216 | 7 | 0 | 0 |
 | 113 | [JOSE RODRIGUEZ](https://github.com/jorodriguezpr) <sub>&#64;jorodriguezpr</sub> | **226** | 209 | 0 | 0 | 0 |
@@ -1709,7 +1709,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,454 of 1,498 discovered developers (44 awaiting measurement).
+- **Measured:** 1,456 of 1,498 discovered developers (42 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

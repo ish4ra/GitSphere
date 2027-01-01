@@ -807,12 +807,12 @@
 | 173 | [Jorge Barba](https://github.com/barba99) <sub>&#64;barba99</sub> | **197** | 64 | <sub>México</sub> |
 | 174 | [J. Christian Romero Hernández](https://github.com/jcromerohdz) <sub>&#64;jcromerohdz</sub> | **196** | 275 | <sub>Tijuana, Baja California, México</sub> |
 | 175 | [Abe Estrada](https://github.com/AbeEstrada) <sub>&#64;AbeEstrada</sub> | **192** | 63 | <sub>México</sub> |
-| 176 | [Angel Santiago Jaime Zavala](https://github.com/AnhellO) <sub>&#64;AnhellO</sub> | **191** | 69 | <sub>Coahuila, México</sub> |
-| 177 | [Maria Teresa Ortiz](https://github.com/tereom) <sub>&#64;tereom</sub> | **191** | 68 | <sub>Mexico</sub> |
-| 178 | [Carlos C Soto](https://github.com/eclipxe13) <sub>&#64;eclipxe13</sub> | **191** | 66 | <sub>Toluca Mexico</sub> |
-| 179 | [Luis Novelo](https://github.com/PhinanceScientist) <sub>&#64;PhinanceScientist</sub> | **191** | 12 | <sub>Merida, México</sub> |
-| 180 | [Vicente Guzmán](https://github.com/LucioD3v) <sub>&#64;LucioD3v</sub> | **190** | 148 | <sub>México City</sub> |
-| 181 | [Luis Bocanegra](https://github.com/luisbocanegra) <sub>&#64;luisbocanegra</sub> | **190** | 74 | <sub>México</sub> |
+| 176 | [Maria Teresa Ortiz](https://github.com/tereom) <sub>&#64;tereom</sub> | **191** | 68 | <sub>Mexico</sub> |
+| 177 | [Carlos C Soto](https://github.com/eclipxe13) <sub>&#64;eclipxe13</sub> | **191** | 66 | <sub>Toluca Mexico</sub> |
+| 178 | [Luis Novelo](https://github.com/PhinanceScientist) <sub>&#64;PhinanceScientist</sub> | **191** | 12 | <sub>Merida, México</sub> |
+| 179 | [Vicente Guzmán](https://github.com/LucioD3v) <sub>&#64;LucioD3v</sub> | **190** | 148 | <sub>México City</sub> |
+| 180 | [Luis Bocanegra](https://github.com/luisbocanegra) <sub>&#64;luisbocanegra</sub> | **190** | 74 | <sub>México</sub> |
+| 181 | [Angel Santiago Jaime Zavala](https://github.com/AnhellO) <sub>&#64;AnhellO</sub> | **190** | 69 | <sub>Coahuila, México</sub> |
 | 182 | [Isaac Gonzalez Gamas](https://github.com/IsaacHoreb) <sub>&#64;IsaacHoreb</sub> | **189** | 27 | <sub>Tabasco, México</sub> |
 | 183 | [Rodolfo González González](https://github.com/rgglez) <sub>&#64;rgglez</sub> | **188** | 99 | <sub>México</sub> |
 | 184 | [Erick Camacho](https://github.com/ecamacho) <sub>&#64;ecamacho</sub> | **187** | 63 | <sub>Mexico city</sub> |
@@ -826,7 +826,7 @@
 | 192 | [Miguel Bernal Marin](https://github.com/miguelinux) <sub>&#64;miguelinux</sub> | **180** | 122 | <sub>Guadalajara, Mexico</sub> |
 | 193 | [Diana Nerd](https://github.com/diananerd) <sub>&#64;diananerd</sub> | **180** | 91 | <sub>México</sub> |
 | 194 | [Felipe de Jesús Maqueda](https://github.com/FelipeMG-16) <sub>&#64;FelipeMG-16</sub> | **180** | 78 | <sub>México</sub> |
-| 195 | [Alvaro Cabrera Durán](https://github.com/pateketrueke) <sub>&#64;pateketrueke</sub> | **180** | 59 | <sub>Guadalajara Jalisco</sub> |
+| 195 | [Alvaro Cabrera Durán](https://github.com/pateketrueke) <sub>&#64;pateketrueke</sub> | **180** | 60 | <sub>Guadalajara Jalisco</sub> |
 | 196 | [Pixelaspin](https://github.com/Pixelaspin) <sub>&#64;Pixelaspin</sub> | **180** | 54 | <sub>Mexico</sub> |
 | 197 | [Oscar Mier](https://github.com/voscarmv) <sub>&#64;voscarmv</sub> | **178** | 169 | <sub>Mexico</sub> |
 | 198 | [Leonardo Espinoza](https://github.com/LeoCode0) <sub>&#64;LeoCode0</sub> | **178** | 70 | <sub>MX</sub> |

@@ -1107,7 +1107,7 @@
 | 263 | [Andrei Ionita](https://github.com/Andrei-Ionita) <sub>&#64;Andrei-Ionita</sub> | **403** | 395 | 7 | 0 | 0 |
 | 264 | [CatNowBlue](https://github.com/raluvy95) <sub>&#64;raluvy95</sub> | **402** | 365 | 17 | 0 | 7 |
 | 265 | [Adrian Sevcenco](https://github.com/adriansev) <sub>&#64;adriansev</sub> | **402** | 363 | 8 | 8 | 10 |
-| 266 | [Claudiu Hojda](https://github.com/djhojd) <sub>&#64;djhojd</sub> | **395** | 375 | 7 | 0 | 0 |
+| 266 | [Claudiu Hojda](https://github.com/djhojd) <sub>&#64;djhojd</sub> | **399** | 379 | 7 | 0 | 0 |
 | 267 | [Serban Ghita](https://github.com/serbanghita) <sub>&#64;serbanghita</sub> | **395** | 334 | 42 | 2 | 11 |
 | 268 | [Irimia David](https://github.com/INDavid04) <sub>&#64;INDavid04</sub> | **392** | 369 | 1 | 0 | 1 |
 | 269 | [Razvan Stan](https://github.com/S-IR) <sub>&#64;S-IR</sub> | **391** | 381 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,390 of 2,499 discovered developers (1,109 awaiting measurement).
+- **Measured:** 1,390 of 2,497 discovered developers (1,107 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

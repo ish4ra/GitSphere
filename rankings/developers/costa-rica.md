@@ -811,11 +811,11 @@
 | 177 | [Marcos González](https://github.com/Coderoostr) <sub>&#64;Coderoostr</sub> | **31** | 25 | <sub>Costa Rica</sub> |
 | 178 | [Diego Hurtado](https://github.com/ocelotl) <sub>&#64;ocelotl</sub> | **31** | 19 | <sub>San José, Costa Rica</sub> |
 | 179 | [Alemar](https://github.com/darkguy2008) <sub>&#64;darkguy2008</sub> | **30** | 100 | <sub>Costa Rica</sub> |
-| 180 | [Tyler Gannon](https://github.com/tylergannon) <sub>&#64;tylergannon</sub> | **30** | 88 | <sub>Santa Ana, Costa Rica</sub> |
-| 181 | [Snow!!](https://github.com/KatIsCoding) <sub>&#64;KatIsCoding</sub> | **30** | 61 | <sub>Costa Rica</sub> |
-| 182 | [Diego Dompe](https://github.com/ddompe) <sub>&#64;ddompe</sub> | **30** | 46 | <sub>Costa Rica</sub> |
-| 183 | [ravazquez](https://github.com/ravazquez) <sub>&#64;ravazquez</sub> | **30** | 15 | <sub>Costa Rica</sub> |
-| 184 | [Eduardo Oviedo-Blanco](https://github.com/eduardo-xyz) <sub>&#64;eduardo-xyz</sub> | **29** | 166 | <sub>Costa Rica</sub> |
+| 180 | [Snow!!](https://github.com/KatIsCoding) <sub>&#64;KatIsCoding</sub> | **30** | 61 | <sub>Costa Rica</sub> |
+| 181 | [Diego Dompe](https://github.com/ddompe) <sub>&#64;ddompe</sub> | **30** | 46 | <sub>Costa Rica</sub> |
+| 182 | [ravazquez](https://github.com/ravazquez) <sub>&#64;ravazquez</sub> | **30** | 15 | <sub>Costa Rica</sub> |
+| 183 | [Eduardo Oviedo-Blanco](https://github.com/eduardo-xyz) <sub>&#64;eduardo-xyz</sub> | **29** | 166 | <sub>Costa Rica</sub> |
+| 184 | [Tyler Gannon](https://github.com/tylergannon) <sub>&#64;tylergannon</sub> | **29** | 88 | <sub>Santa Ana, Costa Rica</sub> |
 | 185 | [Kesymaru](https://github.com/Kesymaru) <sub>&#64;Kesymaru</sub> | **29** | 87 | <sub>Costa Rica</sub> |
 | 186 | [Casey R](https://github.com/caser) <sub>&#64;caser</sub> | **29** | 45 | <sub>Costa Rica</sub> |
 | 187 | [Marcelo Retana](https://github.com/m-ret) <sub>&#64;m-ret</sub> | **29** | 36 | <sub>Costa Rica</sub> |
@@ -1675,7 +1675,7 @@
 | Mallorca | 7 | ▋ | #23 <a href="https://github.com/afgsanchez">&#64;afgsanchez</a> |
 | Andromeda | 3 | ▎ | #27 <a href="https://github.com/Arikatsu">&#64;Arikatsu</a> |
 | Puntarenas | 3 | ▎ | #147 <a href="https://github.com/armandocodecr">&#64;armandocodecr</a> |
-| Santa Ana | 3 | ▎ | #180 <a href="https://github.com/tylergannon">&#64;tylergannon</a> |
+| Santa Ana | 3 | ▎ | #184 <a href="https://github.com/tylergannon">&#64;tylergannon</a> |
 | SJ | 3 | ▎ | #227 <a href="https://github.com/nekramste">&#64;nekramste</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1688,7 +1688,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,478 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 54 of 58 in round 1.
+- **Location discovery:** term 57 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

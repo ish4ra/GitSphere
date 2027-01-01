@@ -1240,30 +1240,30 @@
 | 396 | [Gi0rgiMakharadze](https://github.com/GiorgiMakharadze) <sub>&#64;GiorgiMakharadze</sub> | **150** | 143 | 0 | 0 | 0 |
 | 397 | [Akaki Titberidze](https://github.com/shkippppper) <sub>&#64;shkippppper</sub> | **150** | 135 | 5 | 1 | 2 |
 | 398 | [Evhenii Nahornyi](https://github.com/Zheka-GGS) <sub>&#64;Zheka-GGS</sub> | **150** | 120 | 0 | 0 | 0 |
-| 399 | [Dmitrii Novikov](https://github.com/breathx) <sub>&#64;breathx</sub> | **146** | 16 | 19 | 77 | 31 |
-| 400 | [Giorgi Meskhidze](https://github.com/meskhidzeg4-design) <sub>&#64;meskhidzeg4-design</sub> | **146** | 15 | 9 | 11 | 8 |
-| 401 | [VPavliashvili](https://github.com/VPavliashvili) <sub>&#64;VPavliashvili</sub> | **144** | 140 | 2 | 0 | 0 |
-| 402 | [Artem Belkov](https://github.com/bestK1ngArthur) <sub>&#64;bestK1ngArthur</sub> | **144** | 112 | 26 | 6 | 0 |
-| 403 | [Eugene Dementjev](https://github.com/drdaemos) <sub>&#64;drdaemos</sub> | **144** | 99 | 24 | 13 | 0 |
-| 404 | [Giorgi Chakhidze](https://github.com/0xfeeddeadbeef) <sub>&#64;0xfeeddeadbeef</sub> | **143** | 113 | 17 | 2 | 3 |
-| 405 | [Oleg Krasavin](https://github.com/okwinza) <sub>&#64;okwinza</sub> | **142** | 122 | 6 | 0 | 3 |
-| 406 | [c6](https://github.com/c6-dev) <sub>&#64;c6-dev</sub> | **140** | 130 | 6 | 1 | 0 |
-| 407 | [Nikoloz Natenadze](https://github.com/nikanatenaze) <sub>&#64;nikanatenaze</sub> | **140** | 128 | 0 | 0 | 0 |
-| 408 | [Nikita Trenin](https://github.com/Fargo02) <sub>&#64;Fargo02</sub> | **139** | 135 | 1 | 0 | 0 |
-| 409 | [megi jabanashvili](https://github.com/megi-j) <sub>&#64;megi-j</sub> | **138** | 104 | 10 | 0 | 0 |
-| 410 | [Davit Darjania](https://github.com/DavitDarjania) <sub>&#64;DavitDarjania</sub> | **138** | 101 | 23 | 0 | 0 |
-| 411 | [Andrey Demenev](https://github.com/ademenev) <sub>&#64;ademenev</sub> | **136** | 129 | 2 | 0 | 3 |
-| 412 | [Платон](https://github.com/Platon61633) <sub>&#64;Platon61633</sub> | **136** | 128 | 0 | 0 | 0 |
-| 413 | [Danila](https://github.com/katokdoescode) <sub>&#64;katokdoescode</sub> | **136** | 111 | 20 | 0 | 0 |
-| 414 | [Aghyad ghziel](https://github.com/Aghyadghziel) <sub>&#64;Aghyadghziel</sub> | **135** | 129 | 0 | 0 | 0 |
-| 415 | [Ivan Gavrilin](https://github.com/Ivan-Gav) <sub>&#64;Ivan-Gav</sub> | **135** | 129 | 4 | 0 | 0 |
-| 416 | [Mark](https://github.com/marqueewinq) <sub>&#64;marqueewinq</sub> | **134** | 133 | 0 | 0 | 0 |
-| 417 | [Tamara Kalkhitashvili](https://github.com/Tamarae) <sub>&#64;Tamarae</sub> | **134** | 128 | 0 | 0 | 0 |
-| 418 | [giorgigagnidze16](https://github.com/giorgigagnidze16) <sub>&#64;giorgigagnidze16</sub> | **133** | 115 | 14 | 0 | 1 |
-| 419 | [GreedyAI](https://github.com/GreedyA1) <sub>&#64;GreedyA1</sub> | **133** | 106 | 17 | 3 | 4 |
-| 420 | [Luka Babunadze](https://github.com/LukaBabunadze) <sub>&#64;LukaBabunadze</sub> | **133** | 101 | 12 | 0 | 0 |
-| 421 | [Artem Povaliaev](https://github.com/Gevernus) <sub>&#64;Gevernus</sub> | **133** | 48 | 63 | 0 | 2 |
-| 422 | [Saba Shavidze](https://github.com/shavidze) <sub>&#64;shavidze</sub> | **131** | 99 | 19 | 0 | 0 |
+| 399 | [Saba Shavidze](https://github.com/shavidze) <sub>&#64;shavidze</sub> | **150** | 108 | 29 | 0 | 0 |
+| 400 | [Dmitrii Novikov](https://github.com/breathx) <sub>&#64;breathx</sub> | **146** | 16 | 19 | 77 | 31 |
+| 401 | [Giorgi Meskhidze](https://github.com/meskhidzeg4-design) <sub>&#64;meskhidzeg4-design</sub> | **146** | 15 | 9 | 11 | 8 |
+| 402 | [VPavliashvili](https://github.com/VPavliashvili) <sub>&#64;VPavliashvili</sub> | **144** | 140 | 2 | 0 | 0 |
+| 403 | [Artem Belkov](https://github.com/bestK1ngArthur) <sub>&#64;bestK1ngArthur</sub> | **144** | 112 | 26 | 6 | 0 |
+| 404 | [Eugene Dementjev](https://github.com/drdaemos) <sub>&#64;drdaemos</sub> | **144** | 99 | 24 | 13 | 0 |
+| 405 | [Giorgi Chakhidze](https://github.com/0xfeeddeadbeef) <sub>&#64;0xfeeddeadbeef</sub> | **143** | 113 | 17 | 2 | 3 |
+| 406 | [Oleg Krasavin](https://github.com/okwinza) <sub>&#64;okwinza</sub> | **142** | 122 | 6 | 0 | 3 |
+| 407 | [c6](https://github.com/c6-dev) <sub>&#64;c6-dev</sub> | **140** | 130 | 6 | 1 | 0 |
+| 408 | [Nikoloz Natenadze](https://github.com/nikanatenaze) <sub>&#64;nikanatenaze</sub> | **140** | 128 | 0 | 0 | 0 |
+| 409 | [Nikita Trenin](https://github.com/Fargo02) <sub>&#64;Fargo02</sub> | **139** | 135 | 1 | 0 | 0 |
+| 410 | [megi jabanashvili](https://github.com/megi-j) <sub>&#64;megi-j</sub> | **138** | 104 | 10 | 0 | 0 |
+| 411 | [Davit Darjania](https://github.com/DavitDarjania) <sub>&#64;DavitDarjania</sub> | **138** | 101 | 23 | 0 | 0 |
+| 412 | [Andrey Demenev](https://github.com/ademenev) <sub>&#64;ademenev</sub> | **136** | 129 | 2 | 0 | 3 |
+| 413 | [Платон](https://github.com/Platon61633) <sub>&#64;Platon61633</sub> | **136** | 128 | 0 | 0 | 0 |
+| 414 | [Danila](https://github.com/katokdoescode) <sub>&#64;katokdoescode</sub> | **136** | 111 | 20 | 0 | 0 |
+| 415 | [Aghyad ghziel](https://github.com/Aghyadghziel) <sub>&#64;Aghyadghziel</sub> | **135** | 129 | 0 | 0 | 0 |
+| 416 | [Ivan Gavrilin](https://github.com/Ivan-Gav) <sub>&#64;Ivan-Gav</sub> | **135** | 129 | 4 | 0 | 0 |
+| 417 | [Mark](https://github.com/marqueewinq) <sub>&#64;marqueewinq</sub> | **134** | 133 | 0 | 0 | 0 |
+| 418 | [Tamara Kalkhitashvili](https://github.com/Tamarae) <sub>&#64;Tamarae</sub> | **134** | 128 | 0 | 0 | 0 |
+| 419 | [giorgigagnidze16](https://github.com/giorgigagnidze16) <sub>&#64;giorgigagnidze16</sub> | **133** | 115 | 14 | 0 | 1 |
+| 420 | [GreedyAI](https://github.com/GreedyA1) <sub>&#64;GreedyA1</sub> | **133** | 106 | 17 | 3 | 4 |
+| 421 | [Luka Babunadze](https://github.com/LukaBabunadze) <sub>&#64;LukaBabunadze</sub> | **133** | 101 | 12 | 0 | 0 |
+| 422 | [Artem Povaliaev](https://github.com/Gevernus) <sub>&#64;Gevernus</sub> | **133** | 48 | 63 | 0 | 2 |
 | 423 | [coreglitch](https://github.com/glitchcore) <sub>&#64;glitchcore</sub> | **130** | 125 | 4 | 1 | 0 |
 | 424 | [Irakli Skhirtladze](https://github.com/irakliskhirtladze) <sub>&#64;irakliskhirtladze</sub> | **130** | 125 | 2 | 0 | 0 |
 | 425 | [Sergei Miroshnichenko](https://github.com/orionchik182) <sub>&#64;orionchik182</sub> | **130** | 105 | 24 | 0 | 0 |
@@ -1641,9 +1641,9 @@
 | 781 | [Levan Revazashvili](https://github.com/Revazashvili) <sub>&#64;Revazashvili</sub> | **27** | 26 | 0 | 0 | 0 |
 | 782 | [Alexander Moshnitsky](https://github.com/pitonoff) <sub>&#64;pitonoff</sub> | **27** | 24 | 0 | 0 | 0 |
 | 783 | [Sandro Mirianashvili](https://github.com/sandromirr) <sub>&#64;sandromirr</sub> | **27** | 23 | 2 | 0 | 0 |
-| 784 | [Nika Chaduneli](https://github.com/NikaChaduneli2001) <sub>&#64;NikaChaduneli2001</sub> | **26** | 24 | 0 | 0 | 0 |
-| 785 | [Pavel](https://github.com/PashaKlybik) <sub>&#64;PashaKlybik</sub> | **26** | 17 | 8 | 0 | 0 |
-| 786 | [Tornike Despotashvili](https://github.com/Desp0o) <sub>&#64;Desp0o</sub> | **25** | 25 | 0 | 0 | 0 |
+| 784 | [Tornike Despotashvili](https://github.com/Desp0o) <sub>&#64;Desp0o</sub> | **26** | 25 | 0 | 0 | 0 |
+| 785 | [Nika Chaduneli](https://github.com/NikaChaduneli2001) <sub>&#64;NikaChaduneli2001</sub> | **26** | 24 | 0 | 0 | 0 |
+| 786 | [Pavel](https://github.com/PashaKlybik) <sub>&#64;PashaKlybik</sub> | **26** | 17 | 8 | 0 | 0 |
 | 787 | [Irakli Botchorishvili](https://github.com/ibotchori) <sub>&#64;ibotchori</sub> | **25** | 24 | 0 | 0 | 0 |
 | 788 | [Rezi Gelenidze](https://github.com/rezi-gelenidze) <sub>&#64;rezi-gelenidze</sub> | **25** | 23 | 0 | 0 | 0 |
 | 789 | [Luka](https://github.com/Cx3n1) <sub>&#64;Cx3n1</sub> | **25** | 22 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,320 of 2,197 discovered developers (877 awaiting measurement).
+- **Measured:** 1,322 of 2,198 discovered developers (876 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 143 of 166 in round 2.

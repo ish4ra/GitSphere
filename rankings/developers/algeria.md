@@ -892,12 +892,12 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Maker Ka](https://github.com/Aissat-Kamel) <sub>&#64;Aissat-Kamel</sub> | **72** | 16 | <sub>Algeria</sub> |
 | 252 | [Abderraouf Benbellat](https://github.com/raoufb3n) <sub>&#64;raoufb3n</sub> | **72** | 13 | <sub>Algeria</sub> |
-| 253 | [Youcef Hammadi](https://github.com/ucfx) <sub>&#64;ucfx</sub> | **71** | 22 | <sub>Algeria</sub> |
-| 254 | [Mehdi Koceir](https://github.com/MehdiKoceir) <sub>&#64;MehdiKoceir</sub> | **71** | 17 | <sub>algeria</sub> |
-| 255 | [ghris](https://github.com/shemissou) <sub>&#64;shemissou</sub> | **71** | 0 | <sub>Algérie</sub> |
-| 256 | [Lyes Boudjabout](https://github.com/0xkryvon) <sub>&#64;0xkryvon</sub> | **70** | 57 | <sub>Tizi Ouzou, Algeria</sub> |
-| 257 | [Zouyed Hafed](https://github.com/7afde) <sub>&#64;7afde</sub> | **70** | 51 | <sub>Algeria , Constantine</sub> |
-| 258 | [Raid Abderrezak Ouahioune](https://github.com/RaidOuahioune) <sub>&#64;RaidOuahioune</sub> | **70** | 48 | <sub>Algeria</sub> |
+| 253 | [Raid Abderrezak Ouahioune](https://github.com/RaidOuahioune) <sub>&#64;RaidOuahioune</sub> | **71** | 48 | <sub>Algeria</sub> |
+| 254 | [Youcef Hammadi](https://github.com/ucfx) <sub>&#64;ucfx</sub> | **71** | 22 | <sub>Algeria</sub> |
+| 255 | [Mehdi Koceir](https://github.com/MehdiKoceir) <sub>&#64;MehdiKoceir</sub> | **71** | 17 | <sub>algeria</sub> |
+| 256 | [ghris](https://github.com/shemissou) <sub>&#64;shemissou</sub> | **71** | 0 | <sub>Algérie</sub> |
+| 257 | [Lyes Boudjabout](https://github.com/0xkryvon) <sub>&#64;0xkryvon</sub> | **70** | 57 | <sub>Tizi Ouzou, Algeria</sub> |
+| 258 | [Zouyed Hafed](https://github.com/7afde) <sub>&#64;7afde</sub> | **70** | 51 | <sub>Algeria , Constantine</sub> |
 | 259 | [Meriem benhaik](https://github.com/meriembenhaik1) <sub>&#64;meriembenhaik1</sub> | **70** | 47 | <sub>algeria</sub> |
 | 260 | [Hxuu](https://github.com/hxuu) <sub>&#64;hxuu</sub> | **70** | 40 | <sub>Algeria</sub> |
 | 261 | [Mahmoudi Mohamed Amine](https://github.com/MAMahmoudi) <sub>&#64;MAMahmoudi</sub> | **70** | 30 | <sub>Algeria</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 20 followers.
-- **Location discovery:** term 49 of 154 in round 1.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 20 followers.
+- **Location discovery:** term 52 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

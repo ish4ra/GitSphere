@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeachan-Heo"><b>Bellman</b></a><br><sub>&#64;Yeachan-Heo · 4,870 followers</sub></td>
+<td><a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeachan-Heo"><b>Bellman</b></a><br><sub>&#64;Yeachan-Heo · 4,869 followers</sub></td>
 <td align="right"><b>32,942</b></td>
 <td align="right">17,830</td>
 <td align="right">9,219</td>
@@ -818,21 +818,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/mym0404"><img src="https://avatars.githubusercontent.com/u/33388801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mym0404"><b>MJ Studio</b></a><br><sub>&#64;mym0404 · 245 followers</sub></td>
-<td align="right"><b>4,229</b></td>
-<td align="right">3,857</td>
-<td align="right">315</td>
-<td align="right">18</td>
-<td align="right">11</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/serithemage"><img src="https://avatars.githubusercontent.com/u/3435720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serithemage"><b>Jung Do Hyun</b></a><br><sub>&#64;serithemage · 379 followers</sub></td>
 <td align="right"><b>4,223</b></td>
 <td align="right">3,613</td>
 <td align="right">233</td>
 <td align="right">12</td>
 <td align="right">333</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/mym0404"><img src="https://avatars.githubusercontent.com/u/33388801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mym0404"><b>MJ Studio</b></a><br><sub>&#64;mym0404 · 245 followers</sub></td>
+<td align="right"><b>4,221</b></td>
+<td align="right">3,849</td>
+<td align="right">315</td>
+<td align="right">18</td>
+<td align="right">11</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -993,22 +993,22 @@
 | 157 | [Junghwan Park](https://github.com/9bow) <sub>&#64;9bow</sub> | **2,393** | 1,311 | 89 | 7 | 947 |
 | 158 | [kimjunhyeong](https://github.com/junhyeongkim2) <sub>&#64;junhyeongkim2</sub> | **2,375** | 2,322 | 47 | 0 | 0 |
 | 159 | [Hyunwoo](https://github.com/jhyunwoo) <sub>&#64;jhyunwoo</sub> | **2,351** | 2,056 | 246 | 0 | 0 |
-| 160 | [빌런](https://github.com/villainscode) <sub>&#64;villainscode</sub> | **2,294** | 2,046 | 217 | 0 | 0 |
-| 161 | [Sungmin Han](https://github.com/KennethanCeyer) <sub>&#64;KennethanCeyer</sub> | **2,278** | 2,229 | 16 | 0 | 1 |
-| 162 | [bbdyno](https://github.com/bbdyno) <sub>&#64;bbdyno</sub> | **2,277** | 2,085 | 75 | 6 | 68 |
-| 163 | [Soon9 (SoonGu Hong)](https://github.com/soongu) <sub>&#64;soongu</sub> | **2,274** | 2,184 | 42 | 8 | 12 |
-| 164 | [Juunini](https://github.com/juunini) <sub>&#64;juunini</sub> | **2,257** | 1,801 | 443 | 3 | 2 |
-| 165 | [Hyungsuk Kang](https://github.com/hskang9) <sub>&#64;hskang9</sub> | **2,198** | 1,788 | 397 | 0 | 1 |
-| 166 | [Jiseong](https://github.com/KimJiSeong1994) <sub>&#64;KimJiSeong1994</sub> | **2,174** | 1,539 | 628 | 0 | 0 |
-| 167 | [JellyBrick](https://github.com/JellyBrick) <sub>&#64;JellyBrick</sub> | **2,167** | 2,107 | 9 | 22 | 5 |
-| 168 | [probe](https://github.com/probepark) <sub>&#64;probepark</sub> | **2,158** | 1,503 | 434 | 1 | 206 |
-| 169 | [HEOJUNFO](https://github.com/HEOJUNFO) <sub>&#64;HEOJUNFO</sub> | **2,154** | 1,668 | 365 | 0 | 22 |
-| 170 | [Subin An](https://github.com/subinium) <sub>&#64;subinium</sub> | **2,130** | 987 | 235 | 0 | 867 |
-| 171 | [Jaehoon You](https://github.com/teslamint) <sub>&#64;teslamint</sub> | **2,126** | 1,551 | 398 | 2 | 148 |
-| 172 | [Jung Hyun Nam](https://github.com/rkttu) <sub>&#64;rkttu</sub> | **2,107** | 1,748 | 147 | 52 | 136 |
-| 173 | [Neuw15611cbox](https://github.com/neuwcodebox) <sub>&#64;neuwcodebox</sub> | **2,099** | 1,949 | 105 | 0 | 15 |
-| 174 | [yujonglee](https://github.com/yujonglee) <sub>&#64;yujonglee</sub> | **2,085** | 1,757 | 228 | 11 | 82 |
-| 175 | [Ara Park](https://github.com/siyul-park) <sub>&#64;siyul-park</sub> | **2,048** | 1,514 | 281 | 9 | 236 |
+| 160 | [Ara Park](https://github.com/siyul-park) <sub>&#64;siyul-park</sub> | **2,338** | 1,645 | 416 | 9 | 260 |
+| 161 | [빌런](https://github.com/villainscode) <sub>&#64;villainscode</sub> | **2,294** | 2,046 | 217 | 0 | 0 |
+| 162 | [Sungmin Han](https://github.com/KennethanCeyer) <sub>&#64;KennethanCeyer</sub> | **2,278** | 2,229 | 16 | 0 | 1 |
+| 163 | [bbdyno](https://github.com/bbdyno) <sub>&#64;bbdyno</sub> | **2,277** | 2,085 | 75 | 6 | 68 |
+| 164 | [Soon9 (SoonGu Hong)](https://github.com/soongu) <sub>&#64;soongu</sub> | **2,274** | 2,184 | 42 | 8 | 12 |
+| 165 | [Juunini](https://github.com/juunini) <sub>&#64;juunini</sub> | **2,257** | 1,801 | 443 | 3 | 2 |
+| 166 | [Hyungsuk Kang](https://github.com/hskang9) <sub>&#64;hskang9</sub> | **2,198** | 1,788 | 397 | 0 | 1 |
+| 167 | [Jiseong](https://github.com/KimJiSeong1994) <sub>&#64;KimJiSeong1994</sub> | **2,174** | 1,539 | 628 | 0 | 0 |
+| 168 | [JellyBrick](https://github.com/JellyBrick) <sub>&#64;JellyBrick</sub> | **2,167** | 2,107 | 9 | 22 | 5 |
+| 169 | [probe](https://github.com/probepark) <sub>&#64;probepark</sub> | **2,158** | 1,503 | 434 | 1 | 206 |
+| 170 | [HEOJUNFO](https://github.com/HEOJUNFO) <sub>&#64;HEOJUNFO</sub> | **2,154** | 1,668 | 365 | 0 | 22 |
+| 171 | [Subin An](https://github.com/subinium) <sub>&#64;subinium</sub> | **2,130** | 987 | 235 | 0 | 867 |
+| 172 | [Jaehoon You](https://github.com/teslamint) <sub>&#64;teslamint</sub> | **2,126** | 1,551 | 398 | 2 | 148 |
+| 173 | [Jung Hyun Nam](https://github.com/rkttu) <sub>&#64;rkttu</sub> | **2,107** | 1,748 | 147 | 52 | 136 |
+| 174 | [Neuw15611cbox](https://github.com/neuwcodebox) <sub>&#64;neuwcodebox</sub> | **2,099** | 1,949 | 105 | 0 | 15 |
+| 175 | [yujonglee](https://github.com/yujonglee) <sub>&#64;yujonglee</sub> | **2,085** | 1,757 | 228 | 11 | 82 |
 | 176 | [tae.virus](https://github.com/greekr4) <sub>&#64;greekr4</sub> | **2,041** | 1,582 | 375 | 3 | 16 |
 | 177 | [mcpads](https://github.com/mcpads) <sub>&#64;mcpads</sub> | **2,030** | 1,970 | 9 | 1 | 0 |
 | 178 | [Gyeongjae Choi](https://github.com/ryanking13) <sub>&#64;ryanking13</sub> | **2,021** | 804 | 613 | 522 | 35 |
@@ -1065,9 +1065,9 @@
 | 229 | [jexists](https://github.com/jexists) <sub>&#64;jexists</sub> | **1,394** | 1,178 | 159 | 1 | 23 |
 | 230 | [Kyungwon Chun](https://github.com/ruddyscent) <sub>&#64;ruddyscent</sub> | **1,394** | 852 | 270 | 6 | 245 |
 | 231 | [Pega](https://github.com/jehyunlee) <sub>&#64;jehyunlee</sub> | **1,385** | 1,344 | 4 | 1 | 0 |
-| 232 | [Kanghyun A. Kim](https://github.com/kimgh06) <sub>&#64;kimgh06</sub> | **1,373** | 1,234 | 100 | 3 | 16 |
-| 233 | [JkhTV](https://github.com/NewLandTV) <sub>&#64;NewLandTV</sub> | **1,371** | 1,279 | 29 | 0 | 8 |
-| 234 | [Chungsub Kim](https://github.com/subicura) <sub>&#64;subicura</sub> | **1,362** | 1,355 | 0 | 0 | 0 |
+| 232 | [Chungsub Kim](https://github.com/subicura) <sub>&#64;subicura</sub> | **1,374** | 1,365 | 0 | 0 | 0 |
+| 233 | [Kanghyun A. Kim](https://github.com/kimgh06) <sub>&#64;kimgh06</sub> | **1,373** | 1,234 | 100 | 3 | 16 |
+| 234 | [JkhTV](https://github.com/NewLandTV) <sub>&#64;NewLandTV</sub> | **1,371** | 1,279 | 29 | 0 | 8 |
 | 235 | [PleahMaCaka](https://github.com/pleahmacaka) <sub>&#64;pleahmacaka</sub> | **1,350** | 1,290 | 24 | 0 | 0 |
 | 236 | [Dongho Jang](https://github.com/JangDongHo) <sub>&#64;JangDongHo</sub> | **1,337** | 955 | 157 | 89 | 121 |
 | 237 | [Seo, Jang-won](https://github.com/nanpuhaha) <sub>&#64;nanpuhaha</sub> | **1,330** | 999 | 178 | 7 | 117 |
@@ -1811,12 +1811,12 @@
 | 951 | [Dongcheol Choe(Scott)](https://github.com/dc7303) <sub>&#64;dc7303</sub> | **50** | 38 | 10 | 0 | 0 |
 | 952 | [devstone](https://github.com/Nahee-Park) <sub>&#64;Nahee-Park</sub> | **50** | 18 | 10 | 0 | 15 |
 | 953 | [Harry Yoo](https://github.com/hygoni) <sub>&#64;hygoni</sub> | **49** | 49 | 0 | 0 | 0 |
-| 954 | [Sujeong Krystal Yoo](https://github.com/sujeongy) <sub>&#64;sujeongy</sub> | **49** | 45 | 0 | 0 | 0 |
-| 955 | [Junsok Huhh](https://github.com/anarinsk) <sub>&#64;anarinsk</sub> | **49** | 44 | 4 | 0 | 0 |
-| 956 | [Boseong Jeon](https://github.com/icsl-Jeon) <sub>&#64;icsl-Jeon</sub> | **49** | 43 | 1 | 0 | 1 |
-| 957 | [asadal](https://github.com/asadal) <sub>&#64;asadal</sub> | **49** | 21 | 1 | 0 | 0 |
-| 958 | [Seunghwan&#95;Lee](https://github.com/shwan-goofy) <sub>&#64;shwan-goofy</sub> | **49** | 10 | 4 | 11 | 0 |
-| 959 | [Brad(이정현)](https://github.com/leejh903) <sub>&#64;leejh903</sub> | **48** | 46 | 0 | 0 | 1 |
+| 954 | [Junsok Huhh](https://github.com/anarinsk) <sub>&#64;anarinsk</sub> | **49** | 44 | 4 | 0 | 0 |
+| 955 | [Boseong Jeon](https://github.com/icsl-Jeon) <sub>&#64;icsl-Jeon</sub> | **49** | 43 | 1 | 0 | 1 |
+| 956 | [asadal](https://github.com/asadal) <sub>&#64;asadal</sub> | **49** | 21 | 1 | 0 | 0 |
+| 957 | [Seunghwan&#95;Lee](https://github.com/shwan-goofy) <sub>&#64;shwan-goofy</sub> | **49** | 10 | 4 | 11 | 0 |
+| 958 | [Brad(이정현)](https://github.com/leejh903) <sub>&#64;leejh903</sub> | **48** | 46 | 0 | 0 | 1 |
+| 959 | [Sujeong Krystal Yoo](https://github.com/sujeongy) <sub>&#64;sujeongy</sub> | **48** | 45 | 0 | 0 | 0 |
 | 960 | [inhwan.jung](https://github.com/jungfrau70) <sub>&#64;jungfrau70</sub> | **48** | 40 | 0 | 0 | 0 |
 | 961 | [송은주](https://github.com/Song-EunJu) <sub>&#64;Song-EunJu</sub> | **48** | 33 | 0 | 0 | 7 |
 | 962 | [Jaemin Jo](https://github.com/e-) <sub>&#64;e-</sub> | **47** | 46 | 0 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,357 of 2,496 discovered developers (1,139 awaiting measurement).
+- **Measured:** 1,357 of 2,494 discovered developers (1,137 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 152 in round 1.

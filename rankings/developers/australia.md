@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/nicknochnack"><img src="https://avatars.githubusercontent.com/u/5948934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a><br><sub>&#64;nicknochnack</sub></td>
-<td align="right"><b>13,146</b></td>
+<td align="right"><b>13,147</b></td>
 <td align="right">221</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/DonJayamanne"><img src="https://avatars.githubusercontent.com/u/1948812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonJayamanne"><b>Don Jayamanne</b></a><br><sub>&#64;DonJayamanne</sub></td>
-<td align="right"><b>2,158</b></td>
+<td align="right"><b>2,159</b></td>
 <td align="right">229</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -1450,7 +1450,7 @@
 | 792 | [Stephen Sherratt](https://github.com/gridbugs) <sub>&#64;gridbugs</sub> | **187** | 400 | <sub>Sydney</sub> |
 | 793 | [Thanh Ba Nguyen](https://github.com/btnguyen2k) <sub>&#64;btnguyen2k</sub> | **187** | 163 | <sub>Sydney, Australia</sub> |
 | 794 | [Russ Weakley](https://github.com/russmaxdesign) <sub>&#64;russmaxdesign</sub> | **187** | 88 | <sub>Sydney</sub> |
-| 795 | [Avi Miller](https://github.com/Djelibeybi) <sub>&#64;Djelibeybi</sub> | **187** | 50 | <sub>Melbourne, Australia</sub> |
+| 795 | [Avi Miller](https://github.com/Djelibeybi) <sub>&#64;Djelibeybi</sub> | **187** | 51 | <sub>Melbourne, Australia</sub> |
 | 796 | [Rhyse Simpson](https://github.com/skittles9823) <sub>&#64;skittles9823</sub> | **187** | 41 | <sub>Australia</sub> |
 | 797 | [Ben Sabic](https://github.com/bensabic) <sub>&#64;bensabic</sub> | **187** | 22 | <sub>Melbourne, Australia</sub> |
 | 798 | [Blender Sushi](https://github.com/enzyme69) <sub>&#64;enzyme69</sub> | **187** | 10 | <sub>Sydney, Australia</sub> |
@@ -1460,14 +1460,14 @@
 | 802 | [Amit Saha](https://github.com/amitsaha) <sub>&#64;amitsaha</sub> | **185** | 456 | <sub>Sydney, Australia</sub> |
 | 803 | [Neekey](https://github.com/neekey) <sub>&#64;neekey</sub> | **185** | 167 | <sub>Melbourne, Australia</sub> |
 | 804 | [Hesam Asadollahzadeh](https://github.com/HesamAsad) <sub>&#64;HesamAsad</sub> | **185** | 71 | <sub>Melbourne, VIC, Australia</sub> |
-| 805 | [Ben Swift](https://github.com/benswift) <sub>&#64;benswift</sub> | **185** | 68 | <sub>Ngunnuwal Country (Canberra)</sub> |
-| 806 | [Jin Wang](https://github.com/KelvinJin) <sub>&#64;KelvinJin</sub> | **184** | 68 | <sub>Melbourne</sub> |
-| 807 | [Thien Nguyen](https://github.com/thien94) <sub>&#64;thien94</sub> | **184** | 47 | <sub>Australia</sub> |
-| 808 | [Behdad Jamshidi](https://github.com/MBJamshidi) <sub>&#64;MBJamshidi</sub> | **184** | 42 | <sub>Perth, Australia</sub> |
-| 809 | [DeFi Vandelay](https://github.com/defi-vandelay) <sub>&#64;defi-vandelay</sub> | **184** | 17 | <sub>Perth, Australia</sub> |
-| 810 | [Natraj Yegnaraman](https://github.com/rajyraman) <sub>&#64;rajyraman</sub> | **183** | 111 | <sub>Melbourne, Australia</sub> |
-| 811 | [Thomas Marrec](https://github.com/Gomah) <sub>&#64;Gomah</sub> | **183** | 105 | <sub>Sydney, Australia</sub> |
-| 812 | [Ash](https://github.com/ashquarky) <sub>&#64;ashquarky</sub> | **183** | 100 | <sub>Sydney, Australia</sub> |
+| 805 | [Ben Swift](https://github.com/benswift) <sub>&#64;benswift</sub> | **185** | 69 | <sub>Ngunnuwal Country (Canberra)</sub> |
+| 806 | [Ash](https://github.com/ashquarky) <sub>&#64;ashquarky</sub> | **184** | 100 | <sub>Sydney, Australia</sub> |
+| 807 | [Jin Wang](https://github.com/KelvinJin) <sub>&#64;KelvinJin</sub> | **184** | 68 | <sub>Melbourne</sub> |
+| 808 | [Thien Nguyen](https://github.com/thien94) <sub>&#64;thien94</sub> | **184** | 47 | <sub>Australia</sub> |
+| 809 | [Behdad Jamshidi](https://github.com/MBJamshidi) <sub>&#64;MBJamshidi</sub> | **184** | 42 | <sub>Perth, Australia</sub> |
+| 810 | [DeFi Vandelay](https://github.com/defi-vandelay) <sub>&#64;defi-vandelay</sub> | **184** | 17 | <sub>Perth, Australia</sub> |
+| 811 | [Natraj Yegnaraman](https://github.com/rajyraman) <sub>&#64;rajyraman</sub> | **183** | 111 | <sub>Melbourne, Australia</sub> |
+| 812 | [Thomas Marrec](https://github.com/Gomah) <sub>&#64;Gomah</sub> | **183** | 107 | <sub>Sydney, Australia</sub> |
 | 813 | [Conrad Parker](https://github.com/kfish) <sub>&#64;kfish</sub> | **183** | 95 | <sub>Sydney</sub> |
 | 814 | [Adam Smith](https://github.com/ScriptSmith) <sub>&#64;ScriptSmith</sub> | **183** | 69 | <sub>Brisbane, Australia</sub> |
 | 815 | [Gourab Saha](https://github.com/gourab98) <sub>&#64;gourab98</sub> | **183** | 49 | <sub>Perth, Australia</sub> |
@@ -1490,7 +1490,7 @@
 | 832 | [Gavin Clayton](https://github.com/Interkarma) <sub>&#64;Interkarma</sub> | **181** | 5 | <sub>Australia</sub> |
 | 833 | [Jerome](https://github.com/jtblin) <sub>&#64;jtblin</sub> | **180** | 63 | <sub>Sydney, Australia</sub> |
 | 834 | [Nilu Kulasingham](https://github.com/NiluK) <sub>&#64;NiluK</sub> | **180** | 58 | <sub>Aartamon, Sydney, NSW</sub> |
-| 835 | [Peter Prevos](https://github.com/pprevos) <sub>&#64;pprevos</sub> | **180** | 44 | <sub>Kangaroo Flat, Australia</sub> |
+| 835 | [Peter Prevos](https://github.com/pprevos) <sub>&#64;pprevos</sub> | **180** | 45 | <sub>Kangaroo Flat, Australia</sub> |
 | 836 | [Hugh Lashbrooke](https://github.com/hlashbrooke) <sub>&#64;hlashbrooke</sub> | **180** | 42 | <sub>Sydney, Asutralia</sub> |
 | 837 | [Andrew Pollock](https://github.com/andrewpollock) <sub>&#64;andrewpollock</sub> | **180** | 38 | <sub>Brisbane</sub> |
 | 838 | [Christopher Hunt](https://github.com/huntc) <sub>&#64;huntc</sub> | **179** | 217 | <sub>Bulli, NSW, Australia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 155 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 155 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

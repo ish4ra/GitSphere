@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/clawfire"><img src="https://avatars.githubusercontent.com/u/1178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawfire"><b>Thibault Milan</b></a><br><sub>&#64;clawfire</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">73</td>
+<td><sub>Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/romarioarruda"><img src="https://avatars.githubusercontent.com/u/35845386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romarioarruda"><b>Romário Arruda</b></a><br><sub>&#64;romarioarruda</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">87</td>
 <td><sub>Luxemburg</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/clawfire"><img src="https://avatars.githubusercontent.com/u/1178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawfire"><b>Thibault Milan</b></a><br><sub>&#64;clawfire</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">73</td>
-<td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,694 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,692 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -1589,7 +1589,7 @@
 | 931 | [Predrag Jevtic](https://github.com/designbyheart) <sub>&#64;designbyheart</sub> | **21** | 73 | <sub>Belgrade Serbia</sub> |
 | 932 | [Anna Artemova](https://github.com/annaindistress) <sub>&#64;annaindistress</sub> | **21** | 63 | <sub>Belgrade, Serbia</sub> |
 | 933 | [Andrei Karushev](https://github.com/infodusha) <sub>&#64;infodusha</sub> | **21** | 55 | <sub>Novi Sad, Serbia</sub> |
-| 934 | [Eugeny Fomin](https://github.com/jekill) <sub>&#64;jekill</sub> | **21** | 52 | <sub>Serbia, Belgrade</sub> |
+| 934 | [Eugeny Fomin](https://github.com/jekill) <sub>&#64;jekill</sub> | **21** | 53 | <sub>Serbia, Belgrade</sub> |
 | 935 | [Elena Gireva ✌️](https://github.com/elena-gireva) <sub>&#64;elena-gireva</sub> | **21** | 48 | <sub>Serbia</sub> |
 | 936 | [Ivan Batić](https://github.com/ivanbatic) <sub>&#64;ivanbatic</sub> | **21** | 43 | <sub>Belgrade, Serbia</sub> |
 | 937 | [Melnikov Sergei](https://github.com/peplxx) <sub>&#64;peplxx</sub> | **21** | 43 | <sub>Serbia, Belgrade</sub> |

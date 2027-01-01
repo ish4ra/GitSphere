@@ -847,7 +847,7 @@
 | 213 | [Carabineiro](https://github.com/carabina) <sub>&#64;carabina</sub> | **195** | 11,991 | <sub>Montijo - Portugal</sub> |
 | 214 | [joaovarelas](https://github.com/joaovarelas) <sub>&#64;joaovarelas</sub> | **194** | 42 | <sub>Portugal</sub> |
 | 215 | [Pedro Sousa](https://github.com/pedrosousa) <sub>&#64;pedrosousa</sub> | **194** | 13 | <sub>Portugal</sub> |
-| 216 | [Iury Figueredo](https://github.com/IuryFigueredo) <sub>&#64;IuryFigueredo</sub> | **193** | 1 | <sub>Ovar, Portugal</sub> |
+| 216 | [Iury Figueredo](https://github.com/IuryFigueredo) <sub>&#64;IuryFigueredo</sub> | **191** | 1 | <sub>Ovar, Portugal</sub> |
 | 217 | [Alex Southgate](https://github.com/southgate) <sub>&#64;southgate</sub> | **190** | 57 | <sub>Lisbon, PT</sub> |
 | 218 | [DaOfficialWizard](https://github.com/ZanzyTHEbar) <sub>&#64;ZanzyTHEbar</sub> | **189** | 223 | <sub>Portugal</sub> |
 | 219 | [Luís Couto](https://github.com/couto) <sub>&#64;couto</sub> | **189** | 139 | <sub>Aveiro, Portugal</sub> |
@@ -868,7 +868,7 @@
 | 234 | [Gonçalo Mendes Cabrita](https://github.com/gmcabrita) <sub>&#64;gmcabrita</sub> | **182** | 59 | <sub>Portugal</sub> |
 | 235 | [Anton Biliaiev](https://github.com/amdj15) <sub>&#64;amdj15</sub> | **182** | 16 | <sub>Lisbon, Portugal</sub> |
 | 236 | [Marttins](https://github.com/Marttins011) <sub>&#64;Marttins011</sub> | **182** | 9 | <sub>Portugal</sub> |
-| 237 | [Bruno Paz](https://github.com/brpaz) <sub>&#64;brpaz</sub> | **181** | 104 | <sub>Portugal</sub> |
+| 237 | [Bruno Paz](https://github.com/brpaz) <sub>&#64;brpaz</sub> | **181** | 97 | <sub>Portugal</sub> |
 | 238 | [roll](https://github.com/roll) <sub>&#64;roll</sub> | **181** | 96 | <sub>Loulé, Faro, Portugal</sub> |
 | 239 | [ulucasfraga](https://github.com/uLucasFraga) <sub>&#64;uLucasFraga</sub> | **181** | 59 | <sub>Lisbon - PT</sub> |
 | 240 | [Rafael Marmelo](https://github.com/marmelo) <sub>&#64;marmelo</sub> | **181** | 21 | <sub>Lisbon, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

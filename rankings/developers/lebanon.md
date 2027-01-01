@@ -1199,14 +1199,14 @@
 | 549 | [Ali Houmani](https://github.com/Ali-Homany) <sub>&#64;Ali-Homany</sub> | **9** | 17 | <sub>Lebanon, Beirut</sub> |
 | 550 | [Ali Al-Obaji](https://github.com/AliObaji) <sub>&#64;AliObaji</sub> | **9** | 17 | <sub>Beirut, Lebanon.</sub> |
 | 551 | [Jihad Mahfouz](https://github.com/Jihadmz) <sub>&#64;Jihadmz</sub> | **9** | 16 | <sub>Lebanon</sub> |
-| 552 | [Elias Abou Jaoude](https://github.com/eliasaj92) <sub>&#64;eliasaj92</sub> | **9** | 15 | <sub>Beirut</sub> |
-| 553 | [Mahmoud Joumaa](https://github.com/mahmoud-joumaa) <sub>&#64;mahmoud-joumaa</sub> | **9** | 15 | <sub>Beirut, Lebanon</sub> |
-| 554 | [Marc Hamamji](https://github.com/MarcHamamji) <sub>&#64;MarcHamamji</sub> | **9** | 15 | <sub>Beirut, Lebanon</sub> |
-| 555 | [Rami Tayba](https://github.com/ramitayba) <sub>&#64;ramitayba</sub> | **9** | 15 | <sub>Lebanon</sub> |
-| 556 | [abdkad123](https://github.com/Abdulrahman-Kaddoura) <sub>&#64;Abdulrahman-Kaddoura</sub> | **9** | 13 | <sub>Lebanon</sub> |
-| 557 | [Ahmad Freijeh](https://github.com/ahmadfreijeh) <sub>&#64;ahmadfreijeh</sub> | **9** | 13 | <sub>Beirut, Lebanon</sub> |
-| 558 | [Charbel Estephan](https://github.com/charbel-j-estephan) <sub>&#64;charbel-j-estephan</sub> | **9** | 13 | <sub>Keserwan, Lebanon</sub> |
-| 559 | [Marcelino](https://github.com/marcelino-abou-haidar) <sub>&#64;marcelino-abou-haidar</sub> | **9** | 13 | <sub>Lebanon</sub> |
+| 552 | [Ahmad Freijeh](https://github.com/ahmadfreijeh) <sub>&#64;ahmadfreijeh</sub> | **9** | 15 | <sub>Beirut, Lebanon</sub> |
+| 553 | [Elias Abou Jaoude](https://github.com/eliasaj92) <sub>&#64;eliasaj92</sub> | **9** | 15 | <sub>Beirut</sub> |
+| 554 | [Mahmoud Joumaa](https://github.com/mahmoud-joumaa) <sub>&#64;mahmoud-joumaa</sub> | **9** | 15 | <sub>Beirut, Lebanon</sub> |
+| 555 | [Marc Hamamji](https://github.com/MarcHamamji) <sub>&#64;MarcHamamji</sub> | **9** | 15 | <sub>Beirut, Lebanon</sub> |
+| 556 | [Rami Tayba](https://github.com/ramitayba) <sub>&#64;ramitayba</sub> | **9** | 15 | <sub>Lebanon</sub> |
+| 557 | [abdkad123](https://github.com/Abdulrahman-Kaddoura) <sub>&#64;Abdulrahman-Kaddoura</sub> | **9** | 13 | <sub>Lebanon</sub> |
+| 558 | [Marcelino](https://github.com/marcelino-abou-haidar) <sub>&#64;marcelino-abou-haidar</sub> | **9** | 13 | <sub>Lebanon</sub> |
+| 559 | [Charbel Estephan](https://github.com/charbel-j-estephan) <sub>&#64;charbel-j-estephan</sub> | **9** | 12 | <sub>Keserwan, Lebanon</sub> |
 | 560 | [Hassan AL ACHEK](https://github.com/hassan-alachek) <sub>&#64;hassan-alachek</sub> | **9** | 11 | <sub>Lebanon, Beirut</sub> |
 | 561 | [Jamil Awada](https://github.com/JamilAwada) <sub>&#64;JamilAwada</sub> | **9** | 11 | <sub>Beirut</sub> |
 | 562 | [Jana Kassab](https://github.com/JanaKassab) <sub>&#64;JanaKassab</sub> | **9** | 11 | <sub>Beirut,Lebanon</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,012 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,011 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 27 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

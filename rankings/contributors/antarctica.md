@@ -936,14 +936,14 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Zachary Brandt](https://github.com/zbrandt) <sub>&#64;zbrandt</sub> | **108** | 107 | 0 | 0 | 0 |
 | 102 | [K](https://github.com/blipk) <sub>&#64;blipk</sub> | **104** | 100 | 0 | 0 | 0 |
-| 103 | [ExcaliBeaR](https://github.com/rpxgit) <sub>&#64;rpxgit</sub> | **102** | 92 | 2 | 0 | 0 |
-| 104 | [Muhammadamin](https://github.com/Mr-Muhammadamin) <sub>&#64;Mr-Muhammadamin</sub> | **101** | 87 | 0 | 1 | 0 |
+| 103 | [Muhammadamin](https://github.com/Mr-Muhammadamin) <sub>&#64;Mr-Muhammadamin</sub> | **104** | 90 | 0 | 1 | 0 |
+| 104 | [ExcaliBeaR](https://github.com/rpxgit) <sub>&#64;rpxgit</sub> | **102** | 92 | 2 | 0 | 0 |
 | 105 | [千山万径](https://github.com/10086ggqq) <sub>&#64;10086ggqq</sub> | **101** | 82 | 0 | 0 | 2 |
 | 106 | [Alex](https://github.com/tastydata0) <sub>&#64;tastydata0</sub> | **97** | 96 | 0 | 0 | 0 |
 | 107 | [pipl](https://github.com/piplup7575) <sub>&#64;piplup7575</sub> | **97** | 95 | 0 | 1 | 0 |
 | 108 | [Avesta Molaei](https://github.com/avmolaei) <sub>&#64;avmolaei</sub> | **96** | 93 | 1 | 0 | 0 |
-| 109 | [SUBFROST霜](https://github.com/subfrostdev) <sub>&#64;subfrostdev</sub> | **95** | 90 | 3 | 0 | 0 |
-| 110 | [ೀ fynn 。 ( ˶°ㅁ°) !!](https://github.com/afurrydoingcodingbecauseyes) <sub>&#64;afurrydoingcodingbecauseyes</sub> | **94** | 93 | 0 | 0 | 0 |
+| 109 | [ೀ fynn 。 ( ˶°ㅁ°) !!](https://github.com/afurrydoingcodingbecauseyes) <sub>&#64;afurrydoingcodingbecauseyes</sub> | **94** | 93 | 0 | 0 | 0 |
+| 110 | [SUBFROST霜](https://github.com/subfrostdev) <sub>&#64;subfrostdev</sub> | **94** | 90 | 3 | 0 | 0 |
 | 111 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **93** | 86 | 1 | 0 | 2 |
 | 112 | [CJ-Cate](https://github.com/CJ-Cate) <sub>&#64;CJ-Cate</sub> | **93** | 83 | 4 | 0 | 1 |
 | 113 | [Catrious](https://github.com/Catrious) <sub>&#64;Catrious</sub> | **93** | 74 | 0 | 0 | 8 |

@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/aaschmid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaschmid/gradle-cpd-plugin"><b>aaschmid/gradle-cpd-plugin</b></a><br><sub>Gradle plugin to find duplicate code using PMDs copy/paste detection (= CPD).</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">16</td>
 <td>Java</td>
 </tr>
@@ -742,7 +742,7 @@
 | CSS | 3 | █▎ | 79 | #51 <a href="https://github.com/ibrahima92/react-styled-tailwind">ibrahima92/react-styled-tailwind</a> |
 | R | 3 | █▎ | 71 | #55 <a href="https://github.com/dickoa/rhdx">dickoa/rhdx</a> |
 | Shell | 2 | ▉ | 547 | #3 <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes">abdoufermat5/unix-and-linux-sysadmin-no…</a> |
-| Java | 2 | ▉ | 149 | #9 <a href="https://github.com/aaschmid/gradle-cpd-plugin">aaschmid/gradle-cpd-plugin</a> |
+| Java | 2 | ▉ | 150 | #9 <a href="https://github.com/aaschmid/gradle-cpd-plugin">aaschmid/gradle-cpd-plugin</a> |
 | Kotlin | 2 | ▉ | 87 | #14 <a href="https://github.com/rygelouv/networkcall-sample">rygelouv/networkcall-sample</a> |
 | Astro | 2 | ▉ | 70 | #21 <a href="https://github.com/takanome-dev/astro.go.blog">takanome-dev/astro.go.blog</a> |
 | PHP | 2 | ▉ | 55 | #31 <a href="https://github.com/ngorseckframework/samanemvc">ngorseckframework/samanemvc</a> |

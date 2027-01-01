@@ -1125,7 +1125,7 @@
 | 281 | [Mouahanye Ndenga Franck Simonet](https://github.com/ndengafranck) <sub>&#64;ndengafranck</sub> | **255** | 218 | 15 | 0 | 0 |
 | 282 | [Brandon Ichami](https://github.com/Ichami630) <sub>&#64;Ichami630</sub> | **254** | 206 | 31 | 8 | 0 |
 | 283 | [SIMO TSEBO BORIS AUBIN](https://github.com/boris2442) <sub>&#64;boris2442</sub> | **253** | 225 | 9 | 0 | 0 |
-| 284 | [Fouda Aime Emmanuel Kalvin](https://github.com/Fouda-Emmanuel) <sub>&#64;Fouda-Emmanuel</sub> | **252** | 197 | 26 | 1 | 0 |
+| 284 | [Fouda Aime Emmanuel Kalvin](https://github.com/Fouda-Emmanuel) <sub>&#64;Fouda-Emmanuel</sub> | **253** | 199 | 26 | 1 | 0 |
 | 285 | [donald programmeur](https://github.com/donaldte) <sub>&#64;donaldte</sub> | **251** | 218 | 12 | 2 | 1 |
 | 286 | [Mebune](https://github.com/mebune24) <sub>&#64;mebune24</sub> | **251** | 218 | 7 | 0 | 1 |
 | 287 | [Ameah tem chelsy](https://github.com/chelsynew72) <sub>&#64;chelsynew72</sub> | **251** | 190 | 36 | 6 | 0 |
@@ -1838,26 +1838,26 @@
 | 978 | [Steve Djumo](https://github.com/yayolande) <sub>&#64;yayolande</sub> | **27** | 24 | 0 | 0 | 1 |
 | 979 | [NDOUM Saïd](https://github.com/NdSaid) <sub>&#64;NdSaid</sub> | **27** | 23 | 0 | 1 | 0 |
 | 980 | [Isabelle Nishimwe](https://github.com/Isabelle-Nishimwe) <sub>&#64;Isabelle-Nishimwe</sub> | **27** | 17 | 0 | 0 | 0 |
-| 981 | [Lauraine Djilo Fotso](https://github.com/lauraine93) <sub>&#64;lauraine93</sub> | **27** | 16 | 1 | 0 | 0 |
-| 982 | [OUSMANE MERIGA](https://github.com/Agirem) <sub>&#64;Agirem</sub> | **27** | 13 | 1 | 0 | 0 |
-| 983 | [djikam](https://github.com/Djikam) <sub>&#64;Djikam</sub> | **27** | 13 | 2 | 0 | 0 |
-| 984 | [Kingsley Leshey](https://github.com/KingsleyLeshey) <sub>&#64;KingsleyLeshey</sub> | **27** | 5 | 4 | 0 | 0 |
-| 985 | [Musong Ernest Akeh](https://github.com/ernestmusong) <sub>&#64;ernestmusong</sub> | **26** | 25 | 0 | 0 | 0 |
-| 986 | [Christian Kiyong](https://github.com/krisbobo) <sub>&#64;krisbobo</sub> | **26** | 21 | 1 | 0 | 0 |
-| 987 | [Kamga Simo Junior](https://github.com/kamgasimo) <sub>&#64;kamgasimo</sub> | **26** | 20 | 0 | 0 | 0 |
-| 988 | [FOTSO TEKAM Valdez Wilsons](https://github.com/Elemintrix82) <sub>&#64;Elemintrix82</sub> | **26** | 19 | 0 | 0 | 0 |
-| 989 | [Cabrel Kemfang](https://github.com/cabrelkemfang) <sub>&#64;cabrelkemfang</sub> | **26** | 16 | 0 | 0 | 0 |
-| 990 | [Karl](https://github.com/GDev-Karl) <sub>&#64;GDev-Karl</sub> | **25** | 24 | 1 | 0 | 0 |
-| 991 | [Mbungai Michael bernard](https://github.com/MbungaiMichael) <sub>&#64;MbungaiMichael</sub> | **25** | 22 | 0 | 0 | 0 |
-| 992 | [Anne Barbara Tebu](https://github.com/Barbie237) <sub>&#64;Barbie237</sub> | **25** | 22 | 0 | 0 | 0 |
-| 993 | [gazambey](https://github.com/gazambey) <sub>&#64;gazambey</sub> | **25** | 21 | 0 | 0 | 0 |
-| 994 | [Faris Kouetessa](https://github.com/farisbrandone) <sub>&#64;farisbrandone</sub> | **25** | 21 | 0 | 0 | 0 |
-| 995 | [Eric Lorryl SOBZE](https://github.com/LrnzGit2004) <sub>&#64;LrnzGit2004</sub> | **25** | 20 | 0 | 0 | 0 |
-| 996 | [Mbaapoh](https://github.com/Mbaapoh) <sub>&#64;Mbaapoh</sub> | **25** | 17 | 1 | 0 | 0 |
-| 997 | [ndipsamuel](https://github.com/synthetico) <sub>&#64;synthetico</sub> | **25** | 16 | 0 | 0 | 0 |
-| 998 | [Pierre Tibokbe](https://github.com/Tibokbe) <sub>&#64;Tibokbe</sub> | **25** | 0 | 0 | 0 | 0 |
-| 999 | [Yann Kamche](https://github.com/YannKamche) <sub>&#64;YannKamche</sub> | **24** | 18 | 5 | 0 | 0 |
-| 1000 | [SonaCodeur](https://github.com/Brughth) <sub>&#64;Brughth</sub> | **24** | 18 | 2 | 0 | 0 |
+| 981 | [BerengeDev1. 0](https://github.com/Ngaffo) <sub>&#64;Ngaffo</sub> | **27** | 17 | 0 | 0 | 0 |
+| 982 | [Lauraine Djilo Fotso](https://github.com/lauraine93) <sub>&#64;lauraine93</sub> | **27** | 16 | 1 | 0 | 0 |
+| 983 | [OUSMANE MERIGA](https://github.com/Agirem) <sub>&#64;Agirem</sub> | **27** | 13 | 1 | 0 | 0 |
+| 984 | [djikam](https://github.com/Djikam) <sub>&#64;Djikam</sub> | **27** | 13 | 2 | 0 | 0 |
+| 985 | [Kingsley Leshey](https://github.com/KingsleyLeshey) <sub>&#64;KingsleyLeshey</sub> | **27** | 5 | 4 | 0 | 0 |
+| 986 | [Musong Ernest Akeh](https://github.com/ernestmusong) <sub>&#64;ernestmusong</sub> | **26** | 25 | 0 | 0 | 0 |
+| 987 | [Christian Kiyong](https://github.com/krisbobo) <sub>&#64;krisbobo</sub> | **26** | 21 | 1 | 0 | 0 |
+| 988 | [Kamga Simo Junior](https://github.com/kamgasimo) <sub>&#64;kamgasimo</sub> | **26** | 20 | 0 | 0 | 0 |
+| 989 | [FOTSO TEKAM Valdez Wilsons](https://github.com/Elemintrix82) <sub>&#64;Elemintrix82</sub> | **26** | 19 | 0 | 0 | 0 |
+| 990 | [Cabrel Kemfang](https://github.com/cabrelkemfang) <sub>&#64;cabrelkemfang</sub> | **26** | 16 | 0 | 0 | 0 |
+| 991 | [Karl](https://github.com/GDev-Karl) <sub>&#64;GDev-Karl</sub> | **25** | 24 | 1 | 0 | 0 |
+| 992 | [Mbungai Michael bernard](https://github.com/MbungaiMichael) <sub>&#64;MbungaiMichael</sub> | **25** | 22 | 0 | 0 | 0 |
+| 993 | [Anne Barbara Tebu](https://github.com/Barbie237) <sub>&#64;Barbie237</sub> | **25** | 22 | 0 | 0 | 0 |
+| 994 | [gazambey](https://github.com/gazambey) <sub>&#64;gazambey</sub> | **25** | 21 | 0 | 0 | 0 |
+| 995 | [Faris Kouetessa](https://github.com/farisbrandone) <sub>&#64;farisbrandone</sub> | **25** | 21 | 0 | 0 | 0 |
+| 996 | [Eric Lorryl SOBZE](https://github.com/LrnzGit2004) <sub>&#64;LrnzGit2004</sub> | **25** | 20 | 0 | 0 | 0 |
+| 997 | [Mbaapoh](https://github.com/Mbaapoh) <sub>&#64;Mbaapoh</sub> | **25** | 17 | 1 | 0 | 0 |
+| 998 | [ndipsamuel](https://github.com/synthetico) <sub>&#64;synthetico</sub> | **25** | 16 | 0 | 0 | 0 |
+| 999 | [Pierre Tibokbe](https://github.com/Tibokbe) <sub>&#64;Tibokbe</sub> | **25** | 0 | 0 | 0 | 0 |
+| 1000 | [Yann Kamche](https://github.com/YannKamche) <sub>&#64;YannKamche</sub> | **24** | 18 | 5 | 0 | 0 |
 
 </details>
 
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,549 of 2,383 discovered developers (834 awaiting measurement).
+- **Measured:** 1,551 of 2,382 discovered developers (831 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 97 of 115 in round 1.
+- **Location discovery:** term 100 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>42</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GQ.json">JSON</a>
 
 </div>
 
@@ -63,9 +63,9 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cdoaweb"><img src="https://avatars.githubusercontent.com/u/78503384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdoaweb"><b>Carlos Daniel Ondo Angue</b></a><br><sub>&#64;cdoaweb · 2 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">74</td>
-<td align="right">2</td>
+<td align="right"><b>73</b></td>
+<td align="right">70</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -416,7 +416,7 @@
 | 🥈 | [Tranquilino Mba Ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **18** | #1 |
 | 🥉 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **7** | #4 |
 | 4 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
-| 5 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #5 |
+| 5 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **1** | #5 |
 | 6 | [Adrian Fernando](https://github.com/Adrian-sami) <sub>&#64;Adrian-sami</sub> | **1** | #9 |
 | 7 | [Jose Alejandro Nuñez Andeme](https://github.com/alterte) <sub>&#64;alterte</sub> | **1** | #14 |
 | 8 | [Dorac](https://github.com/belsa) <sub>&#64;belsa</sub> | **1** | #25 |

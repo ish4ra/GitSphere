@@ -5,7 +5,7 @@
 "country": {"code":"BS","name":"Bahamas","slug":"bahamas"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":420,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":1,"terms":61,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":420,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":4,"terms":61,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0NzUwMjM5","login":"lorant-one","name":"Lorant","url":"https://github.com/lorant-one","avatarUrl":"https://avatars.githubusercontent.com/u/34750239?s=80&v=4","followers":128,"publicRepos":3,"location":"Bp","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2027-01-01"},
   {"rank":2,"id":"MDQ6VXNlcjgxNjM1ODM5","login":"steveWDamesJr","name":"Steve","url":"https://github.com/steveWDamesJr","avatarUrl":"https://avatars.githubusercontent.com/u/81635839?s=80&v=4","followers":119,"publicRepos":77,"location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
@@ -428,8 +428,8 @@
   {"rank":419,"id":"U_kgDOC2xNuA","login":"zebraTesterAI","name":"Juan M Zatarain","url":"https://github.com/zebraTesterAI","avatarUrl":"https://avatars.githubusercontent.com/u/191647160?s=80&v=4","followers":0,"publicRepos":0,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2027-01-01"},
   {"rank":420,"id":"U_kgDODrUs6Q","login":"ZYoung-CBL","name":"Zhivon M Young","url":"https://github.com/ZYoung-CBL","avatarUrl":"https://avatars.githubusercontent.com/u/246754537?s=80&v=4","followers":0,"publicRepos":0,"location":"Nassau, The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "4f7bd119b708b64b",
-"updatedAt": "2027-01-01T11:37:51.304Z",
+"contentHash": "d7c6baef536940c8",
+"updatedAt": "2027-01-01T12:56:58.789Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T11:37:51.304Z"
+"generatedAt": "2027-01-01T12:56:58.789Z"
 }

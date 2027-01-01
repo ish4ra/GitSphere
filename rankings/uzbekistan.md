@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/drygdryg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drygdryg/netbox-device-autodiscovery"><b>drygdryg/netbox-device-autodiscovery</b></a><br><sub>Script for network scanning and automatic device discovery for NetBox</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/davidmonterocrespo24"><img src="https://avatars.githubusercontent.com/u/47928504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidmonterocrespo24"><b>David Montero Crespo</b></a><br><sub>&#64;davidmonterocrespo24</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">241</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -754,9 +754,9 @@
 | 120 | [Richard Ramírez](https://github.com/rr69sport) <sub>&#64;rr69sport</sub> | **61** | 16 | <sub>Uruguay</sub> |
 | 121 | [Javier Valenzani](https://github.com/jvalenzani-hbtn) <sub>&#64;jvalenzani-hbtn</sub> | **60** | 80 | <sub>Montevideo, Uruguay</sub> |
 | 122 | [Santiago](https://github.com/santiagofm) <sub>&#64;santiagofm</sub> | **60** | 25 | <sub>Uruguay</sub> |
-| 123 | [Álvaro C](https://github.com/midned) <sub>&#64;midned</sub> | **59** | 7 | <sub>Montevideo</sub> |
-| 124 | [Luis Felipe Dominguez Vega](https://github.com/lfdominguez) <sub>&#64;lfdominguez</sub> | **58** | 123 | <sub>Uruguay</sub> |
-| 125 | [Diego Mascheroni](https://github.com/MaskeZen) <sub>&#64;MaskeZen</sub> | **58** | 78 | <sub>San José de Mayo, Uruguay</sub> |
+| 123 | [Diego Mascheroni](https://github.com/MaskeZen) <sub>&#64;MaskeZen</sub> | **59** | 78 | <sub>San José de Mayo, Uruguay</sub> |
+| 124 | [Álvaro C](https://github.com/midned) <sub>&#64;midned</sub> | **59** | 7 | <sub>Montevideo</sub> |
+| 125 | [Luis Felipe Dominguez Vega](https://github.com/lfdominguez) <sub>&#64;lfdominguez</sub> | **58** | 123 | <sub>Uruguay</sub> |
 | 126 | [Bettina Carrizo](https://github.com/3ettilina) <sub>&#64;3ettilina</sub> | **58** | 31 | <sub>Montevideo, UY</sub> |
 | 127 | [rbg](https://github.com/ricardoGrando) <sub>&#64;ricardoGrando</sub> | **57** | 67 | <sub>Rivera, Uruguay</sub> |
 | 128 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **56** | 75 | <sub>Montevideo, Uruguay</sub> |
@@ -911,7 +911,7 @@
 | 269 | [German Hoffman](https://github.com/gerhc) <sub>&#64;gerhc</sub> | **34** | 14 | <sub>Montevideo</sub> |
 | 270 | [Juan Manuel Silveira](https://github.com/juanmasilf) <sub>&#64;juanmasilf</sub> | **34** | 9 | <sub>Uruguay</sub> |
 | 271 | [jgnacio](https://github.com/jgnacio) <sub>&#64;jgnacio</sub> | **33** | 57 | <sub>Uruguay</sub> |
-| 272 | [Gustavo Rodríguez](https://github.com/gustavguez) <sub>&#64;gustavguez</sub> | **33** | 43 | <sub>Montevideo, Uruguay</sub> |
+| 272 | [Gustavo Rodríguez](https://github.com/gustavguez) <sub>&#64;gustavguez</sub> | **33** | 45 | <sub>Montevideo, Uruguay</sub> |
 | 273 | [Frank Corona Prendes](https://github.com/frankdavidcorona) <sub>&#64;frankdavidcorona</sub> | **33** | 33 | <sub>Montevideo, Uruguay</sub> |
 | 274 | [Micaela Picco](https://github.com/micaelapicco) <sub>&#64;micaelapicco</sub> | **33** | 31 | <sub>Montevideo, Uruguay</sub> |
 | 275 | [RaimundoGallino](https://github.com/RaimundoGallino) <sub>&#64;RaimundoGallino</sub> | **33** | 28 | <sub>Montevideo</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 11 followers.
-- **Location discovery:** term 15 of 80 in round 1.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 11 followers.
+- **Location discovery:** term 18 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

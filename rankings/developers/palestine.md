@@ -570,16 +570,16 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/SwAt1563"><img src="https://avatars.githubusercontent.com/u/79475839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SwAt1563"><b>Qutaiba Olayyan</b></a><br><sub>&#64;SwAt1563</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">41</td>
+<td><a href="https://github.com/Batoul-Shaheen"><img src="https://avatars.githubusercontent.com/u/124446183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batoul-Shaheen"><b>Batool Shaheen</b></a><br><sub>&#64;Batoul-Shaheen</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">19</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Batoul-Shaheen"><img src="https://avatars.githubusercontent.com/u/124446183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batoul-Shaheen"><b>Batool Shaheen</b></a><br><sub>&#64;Batoul-Shaheen</sub></td>
+<td><a href="https://github.com/SwAt1563"><img src="https://avatars.githubusercontent.com/u/79475839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SwAt1563"><b>Qutaiba Olayyan</b></a><br><sub>&#64;SwAt1563</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">19</td>
+<td align="right">41</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>

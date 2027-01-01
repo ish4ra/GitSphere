@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/jskeet"><img src="https://avatars.githubusercontent.com/u/17011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jskeet"><b>Jon Skeet</b></a><br><sub>&#64;jskeet</sub></td>
-<td align="right"><b>7,138</b></td>
+<td align="right"><b>7,139</b></td>
 <td align="right">35</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/wez"><img src="https://avatars.githubusercontent.com/u/117777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wez"><b>Wez Furlong</b></a><br><sub>&#64;wez</sub></td>
-<td align="right"><b>4,002</b></td>
+<td align="right"><b>4,003</b></td>
 <td align="right">133</td>
 <td><sub>UK</sub></td>
 </tr>
@@ -742,7 +742,7 @@
 | 108 | [Robin Cole](https://github.com/robmarkcole) <sub>&#64;robmarkcole</sub> | **2,134** | 137 | <sub>London, UK</sub> |
 | 109 | [Oliver](https://github.com/whitakeroliver) <sub>&#64;whitakeroliver</sub> | **2,107** | 78 | <sub>Manchester, United Kingdom</sub> |
 | 110 | [Praveen Kumar Purushothaman](https://github.com/praveenscience) <sub>&#64;praveenscience</sub> | **2,106** | 664 | <sub>London, England, United Kingdom</sub> |
-| 111 | [Dan Harrin](https://github.com/danharrin) <sub>&#64;danharrin</sub> | **2,058** | 11 | <sub>Cardiff, UK</sub> |
+| 111 | [Dan Harrin](https://github.com/danharrin) <sub>&#64;danharrin</sub> | **2,059** | 11 | <sub>Cardiff, UK</sub> |
 | 112 | [mohammad](https://github.com/VagrantStory) <sub>&#64;VagrantStory</sub> | **2,058** | 9 | <sub>London, UK</sub> |
 | 113 | [Ben Trevett](https://github.com/bentrevett) <sub>&#64;bentrevett</sub> | **2,052** | 74 | <sub>UK</sub> |
 | 114 | [Sam Aaron](https://github.com/samaaron) <sub>&#64;samaaron</sub> | **2,049** | 122 | <sub>Sheffield, UK</sub> |
@@ -943,8 +943,8 @@
 | 301 | [Daniela Petruzalek](https://github.com/danicat) <sub>&#64;danicat</sub> | **1,035** | 55 | <sub>London, UK</sub> |
 | 302 | [Shubheksha](https://github.com/shubheksha) <sub>&#64;shubheksha</sub> | **1,035** | 32 | <sub>London, England</sub> |
 | 303 | [Terence Eden](https://github.com/edent) <sub>&#64;edent</sub> | **1,034** | 84 | <sub>UK</sub> |
-| 304 | [Osanda Malith Jayathissa](https://github.com/OsandaMalith) <sub>&#64;OsandaMalith</sub> | **1,027** | 74 | <sub>London</sub> |
-| 305 | [Ivan](https://github.com/yfgeek) <sub>&#64;yfgeek</sub> | **1,027** | 51 | <sub>Birmingham, United Kingdom</sub> |
+| 304 | [Ivan](https://github.com/yfgeek) <sub>&#64;yfgeek</sub> | **1,028** | 51 | <sub>Birmingham, United Kingdom</sub> |
+| 305 | [Osanda Malith Jayathissa](https://github.com/OsandaMalith) <sub>&#64;OsandaMalith</sub> | **1,027** | 74 | <sub>London</sub> |
 | 306 | [Arul Cornelious](https://github.com/Arul1998) <sub>&#64;Arul1998</sub> | **1,026** | 28 | <sub>London, UK</sub> |
 | 307 | [Leo Ostera](https://github.com/leostera) <sub>&#64;leostera</sub> | **1,025** | 536 | <sub>London, UK</sub> |
 | 308 | [Sam](https://github.com/conaticus) <sub>&#64;conaticus</sub> | **1,017** | 42 | <sub>United Kingdom</sub> |
@@ -1017,7 +1017,7 @@
 | 375 | [Henry Ndubuaku](https://github.com/HenryNdubuaku) <sub>&#64;HenryNdubuaku</sub> | **878** | 4 | <sub>London</sub> |
 | 376 | [Filip Grebowski](https://github.com/FilipGrebowski) <sub>&#64;FilipGrebowski</sub> | **872** | 22 | <sub>London, United Kingdom</sub> |
 | 377 | [Marlene](https://github.com/marlenezw) <sub>&#64;marlenezw</sub> | **869** | 173 | <sub>London</sub> |
-| 378 | [Lyall](https://github.com/Lyall) <sub>&#64;Lyall</sub> | **868** | 71 | <sub>United Kingdom</sub> |
+| 378 | [Lyall](https://github.com/Lyall) <sub>&#64;Lyall</sub> | **869** | 71 | <sub>United Kingdom</sub> |
 | 379 | [Ashley Jeffs](https://github.com/Jeffail) <sub>&#64;Jeffail</sub> | **867** | 18 | <sub>Reading, UK</sub> |
 | 380 | [Samuel Pattuzzi](https://github.com/sampattuzzi) <sub>&#64;sampattuzzi</sub> | **864** | 29 | <sub>Cambridge UK</sub> |
 | 381 | [Roberto Tyley](https://github.com/rtyley) <sub>&#64;rtyley</sub> | **861** | 191 | <sub>London, United Kingdom</sub> |
@@ -1673,7 +1673,7 @@
 | Bristol | 13 | ▎ | #39 <a href="https://github.com/surma">&#64;surma</a> |
 | Oxford | 12 | ▎ | #41 <a href="https://github.com/iamtrask">&#64;iamtrask</a> |
 | Brighton | 9 | ▏ | #20 <a href="https://github.com/remy">&#64;remy</a> |
-| Birmingham | 7 | ▏ | #305 <a href="https://github.com/yfgeek">&#64;yfgeek</a> |
+| Birmingham | 7 | ▏ | #304 <a href="https://github.com/yfgeek">&#64;yfgeek</a> |
 | London UK | 6 | ▏ | #54 <a href="https://github.com/Soldy">&#64;Soldy</a> |
 | Bath | 5 | ▏ | #7 <a href="https://github.com/chrisbanes">&#64;chrisbanes</a> |
 | Norwich | 5 | ▏ | #191 <a href="https://github.com/phalt">&#64;phalt</a> |

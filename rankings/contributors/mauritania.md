@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-abdat"><b>Ahmed Abdellahi Abdat</b></a><br><sub>&#64;ahmed-abdat · 33 followers</sub></td>
-<td align="right"><b>1,233</b></td>
-<td align="right">1,201</td>
+<td align="right"><b>1,151</b></td>
+<td align="right">1,119</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">20</td>
@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Hashimi01"><img src="https://avatars.githubusercontent.com/u/175608995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hashimi01"><b>Hashimi El Hashimi</b></a><br><sub>&#64;Hashimi01 · 6 followers</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">331</td>
-<td align="right">0</td>
+<td align="right"><b>368</b></td>
+<td align="right">353</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

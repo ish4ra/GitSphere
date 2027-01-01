@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/CH-SOF-GITHUB"><img src="https://avatars.githubusercontent.com/u/64431487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CH-SOF-GITHUB"><b>Chaker Ben Said</b></a><br><sub>&#64;CH-SOF-GITHUB · 2 followers</sub></td>
+<td align="right"><b>734</b></td>
+<td align="right">721</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/ademhmercha"><img src="https://avatars.githubusercontent.com/u/148502021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ademhmercha"><b>Adem Hmercha</b></a><br><sub>&#64;ademhmercha · 0 followers</sub></td>
 <td align="right"><b>728</b></td>
 <td align="right">671</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/abdelmalekzaafouri43-commits"><img src="https://avatars.githubusercontent.com/u/302125495?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdelmalekzaafouri43-commits"><b>Zaafouri Abdelmalek</b></a><br><sub>&#64;abdelmalekzaafouri43-commits · 1 followers</sub></td>
 <td align="right"><b>727</b></td>
 <td align="right">625</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Mohamed-Ben-Naima"><img src="https://avatars.githubusercontent.com/u/138458903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Ben-Naima"><b>Mohamed Ben Naima</b></a><br><sub>&#64;Mohamed-Ben-Naima · 16 followers</sub></td>
 <td align="right"><b>722</b></td>
 <td align="right">622</td>
@@ -727,7 +736,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Kirazul"><img src="https://avatars.githubusercontent.com/u/188903630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirazul"><b>Mohamed Aziz Mansour</b></a><br><sub>&#64;Kirazul · 29 followers</sub></td>
 <td align="right"><b>721</b></td>
 <td align="right">681</td>
@@ -736,20 +745,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/souhaiel11"><img src="https://avatars.githubusercontent.com/u/131708236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/souhaiel11"><b>Souhaiel Amri</b></a><br><sub>&#64;souhaiel11 · 0 followers</sub></td>
 <td align="right"><b>718</b></td>
 <td align="right">519</td>
 <td align="right">183</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/CH-SOF-GITHUB"><img src="https://avatars.githubusercontent.com/u/64431487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CH-SOF-GITHUB"><b>Chaker Ben Said</b></a><br><sub>&#64;CH-SOF-GITHUB · 2 followers</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">701</td>
-<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -836,7 +836,7 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae · 184 followers</sub></td>
+<td><a href="https://github.com/KvRae"><img src="https://avatars.githubusercontent.com/u/58667227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KvRae"><b>Karam Mannai</b></a><br><sub>&#64;KvRae · 185 followers</sub></td>
 <td align="right"><b>634</b></td>
 <td align="right">466</td>
 <td align="right">162</td>
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,346 of 2,494 discovered developers (1,148 awaiting measurement).
+- **Measured:** 1,347 of 2,493 discovered developers (1,146 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 6 of 154 in round 1.

@@ -1137,9 +1137,9 @@
 | 495 | [Superxwolf](https://github.com/Superxwolf) <sub>&#64;Superxwolf</sub> | **4** | 22 | <sub>Puerto Rico</sub> |
 | 496 | [ardelgado](https://github.com/Albith) <sub>&#64;Albith</sub> | **4** | 20 | <sub>Puerto Rico</sub> |
 | 497 | [Jose Nieves](https://github.com/jnieves2177) <sub>&#64;jnieves2177</sub> | **4** | 20 | <sub>Puerto Rico</sub> |
-| 498 | [Alex Guadalupe](https://github.com/AlexGuadalupe) <sub>&#64;AlexGuadalupe</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
-| 499 | [Angel Vázquez](https://github.com/avazquezpr) <sub>&#64;avazquezpr</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
-| 500 | [Greg-466](https://github.com/Greg-CS) <sub>&#64;Greg-CS</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
+| 498 | [Bill Long](https://github.com/segfahlt) <sub>&#64;segfahlt</sub> | **4** | 20 | <sub>Puerto Rico</sub> |
+| 499 | [Alex Guadalupe](https://github.com/AlexGuadalupe) <sub>&#64;AlexGuadalupe</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
+| 500 | [Angel Vázquez](https://github.com/avazquezpr) <sub>&#64;avazquezpr</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
 
 </details>
 
@@ -1148,8 +1148,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Elvin O. Ortiz Collazo](https://github.com/elvinortiz3) <sub>&#64;elvinortiz3</sub> | **4** | 18 | <sub>Cidra Puerto Rico</sub> |
-| 502 | [Bill Long](https://github.com/segfahlt) <sub>&#64;segfahlt</sub> | **4** | 18 | <sub>Puerto Rico</sub> |
+| 501 | [Greg-466](https://github.com/Greg-CS) <sub>&#64;Greg-CS</sub> | **4** | 19 | <sub>Puerto Rico</sub> |
+| 502 | [Elvin O. Ortiz Collazo](https://github.com/elvinortiz3) <sub>&#64;elvinortiz3</sub> | **4** | 18 | <sub>Cidra Puerto Rico</sub> |
 | 503 | [AbigailCastroFigueroa](https://github.com/AbigailCastroFigueroa) <sub>&#64;AbigailCastroFigueroa</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
 | 504 | [Edwin J. Estrella Ayala](https://github.com/pdeguayaba) <sub>&#64;pdeguayaba</sub> | **4** | 17 | <sub>Puerto Rico</sub> |
 | 505 | [Ronaldo Flores Nazario](https://github.com/ronaldoflores9) <sub>&#64;ronaldoflores9</sub> | **4** | 17 | <sub>Puerto Rico</sub> |

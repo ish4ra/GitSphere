@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>596</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;75k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>596</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;76k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Frulko"><img src="https://avatars.githubusercontent.com/u/1645157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frulko"><b>Guillaume Dumoulin</b></a><br><sub>&#64;Frulko · 171 followers</sub></td>
-<td align="right"><b>5,008</b></td>
-<td align="right">4,986</td>
+<td align="right"><b>5,005</b></td>
+<td align="right">4,983</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/craole-cc"><img src="https://avatars.githubusercontent.com/u/134658831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craole-cc"><b>Craig &quot;Craole&#39; Cole</b></a><br><sub>&#64;craole-cc · 1 followers</sub></td>
-<td align="right"><b>2,963</b></td>
-<td align="right">2,880</td>
-<td align="right">71</td>
+<td align="right"><b>4,118</b></td>
+<td align="right">3,964</td>
+<td align="right">127</td>
 <td align="right">1</td>
-<td align="right">7</td>
+<td align="right">21</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -1462,10 +1462,10 @@
 | 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **224** | #10 |
 | 5 | [Jobsy](https://github.com/Machell1) <sub>&#64;Machell1</sub> | **160** | #12 |
 | 6 | [Willy London](https://github.com/willylondon) <sub>&#64;willylondon</sub> | **134** | #9 |
-| 7 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **121** | #18 |
-| 8 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **118** | #19 |
-| 9 | [Kevin Leyow](https://github.com/kleyow) <sub>&#64;kleyow</sub> | **106** | #47 |
-| 10 | [Daryn Brown](https://github.com/daryn-brown) <sub>&#64;daryn-brown</sub> | **92** | #24 |
+| 7 | [Craig &quot;Craole&#39; Cole](https://github.com/craole-cc) <sub>&#64;craole-cc</sub> | **127** | #4 |
+| 8 | [JonCooperWorks](https://github.com/JonCooperWorks) <sub>&#64;JonCooperWorks</sub> | **121** | #18 |
+| 9 | [Romario Fitzgerald](https://github.com/SirFitz) <sub>&#64;SirFitz</sub> | **118** | #19 |
+| 10 | [Kevin Leyow](https://github.com/kleyow) <sub>&#64;kleyow</sub> | **106** | #47 |
 
 </details>
 

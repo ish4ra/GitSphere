@@ -997,7 +997,7 @@
 | 161 | [Salah Yuusuf Sharafdin](https://github.com/salahsharafdin) <sub>&#64;salahsharafdin</sub> | **97** | 77 | 14 | 0 | 0 |
 | 162 | [Eng Hassan BIlle Hassan](https://github.com/hassankahie) <sub>&#64;hassankahie</sub> | **97** | 69 | 11 | 0 | 1 |
 | 163 | [Asayr](https://github.com/cadnaanahmed1) <sub>&#64;cadnaanahmed1</sub> | **96** | 87 | 0 | 0 | 0 |
-| 164 | [Hassanmahad](https://github.com/Hassanmahad) <sub>&#64;Hassanmahad</sub> | **94** | 80 | 0 | 0 | 0 |
+| 164 | [Hassanmahad](https://github.com/Hassanmahad) <sub>&#64;Hassanmahad</sub> | **96** | 82 | 0 | 0 | 0 |
 | 165 | [Nasteho Abdi](https://github.com/nasteho-abdi) <sub>&#64;nasteho-abdi</sub> | **92** | 55 | 24 | 2 | 1 |
 | 166 | [Ahmed Abdikarim](https://github.com/TariqAbdi) <sub>&#64;TariqAbdi</sub> | **91** | 75 | 5 | 0 | 0 |
 | 167 | [Mohamed Osman](https://github.com/mohaaosman) <sub>&#64;mohaaosman</sub> | **91** | 64 | 11 | 0 | 12 |
@@ -1870,7 +1870,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,439 of 1,525 discovered developers (86 awaiting measurement).
+- **Measured:** 1,441 of 1,525 discovered developers (84 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 25 Dec 2026.

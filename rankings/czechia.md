@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/dbgate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbgate/dbgate"><b>dbgate/dbgate</b></a><br><sub>Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as we…</sub></td>
-<td align="right"><b>7,433</b></td>
+<td align="right"><b>7,435</b></td>
 <td align="right">523</td>
 <td>JavaScript</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/madebysource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madebysource/lesshat"><b>madebysource/lesshat</b></a><br><sub>Smart LESS CSS mixins library.</sub></td>
-<td align="right"><b>2,162</b></td>
+<td align="right"><b>2,161</b></td>
 <td align="right">244</td>
 <td>JavaScript</td>
 </tr>
@@ -768,7 +768,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 1,480 stars; 150 attributed candidates are tracked.
-- 95 multi-repository owners are queued for expansion.
+- 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

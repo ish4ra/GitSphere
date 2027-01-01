@@ -6,9 +6,9 @@
 "terms": {"count":102,"fingerprint":"102:b30da6ce"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Canada","kind":"users","queue":[{"metric":[8,8],"created":null,"cursor":null,"page":1},{"metric":[6,7],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:33:16.357Z","stats":{"splits":53,"leaves":51,"pages":492}},
+"active": {"term":"Canada","kind":"users","queue":[{"metric":[8,8],"created":["2022-02-22T13:09:58Z","2026-12-11T09:33:16Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[8,8],"created":["2017-05-06T16:46:39Z","2022-02-22T13:09:57Z"],"cursor":null,"page":1},{"metric":[8,8],"created":["2007-10-01T00:00:00Z","2017-05-06T16:46:38Z"],"cursor":null,"page":1},{"metric":[6,7],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:33:16.357Z","stats":{"splits":55,"leaves":51,"pages":496}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":545,"pages":492,"accounts":23156},
+"stats": {"requests":551,"pages":496,"accounts":23356},
 "updatedAt": "2026-12-11T09:33:16.357Z"
 }

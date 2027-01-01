@@ -297,8 +297,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/Hadesalive"><img src="https://avatars.githubusercontent.com/u/198830848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadesalive"><b>Alpha Amadu Bah</b></a><br><sub>&#64;Hadesalive · 5 followers</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">221</td>
+<td align="right"><b>236</b></td>
+<td align="right">219</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicOT"><b>Dominic Oladapo-Tonade</b></a><br><sub>&#64;dominicOT · 65 followers</sub></td>
+<td><a href="https://github.com/dominicOT"><img src="https://avatars.githubusercontent.com/u/110516773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicOT"><b>Dominic Oladapo-Tonade</b></a><br><sub>&#64;dominicOT · 64 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">128</td>
 <td align="right">21</td>

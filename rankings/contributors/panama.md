@@ -1016,8 +1016,8 @@
 | 180 | [Henry A. Moreno De La Espriella](https://github.com/HenryMorenodataphysics-web) <sub>&#64;HenryMorenodataphysics-web</sub> | **109** | 76 | 28 | 0 | 0 |
 | 181 | [Jean Carlos Nuñez](https://github.com/jeann2013) <sub>&#64;jeann2013</sub> | **109** | 33 | 54 | 0 | 2 |
 | 182 | [Eduardo Chong](https://github.com/bocchidayo) <sub>&#64;bocchidayo</sub> | **108** | 69 | 25 | 10 | 0 |
-| 183 | [Justin Jones](https://github.com/JustinJones416) <sub>&#64;JustinJones416</sub> | **102** | 99 | 0 | 0 | 0 |
-| 184 | [Jeremy Nobel](https://github.com/NobelC) <sub>&#64;NobelC</sub> | **102** | 87 | 3 | 0 | 10 |
+| 183 | [Jeremy Nobel](https://github.com/NobelC) <sub>&#64;NobelC</sub> | **104** | 89 | 3 | 0 | 10 |
+| 184 | [Justin Jones](https://github.com/JustinJones416) <sub>&#64;JustinJones416</sub> | **102** | 99 | 0 | 0 | 0 |
 | 185 | [Eynar Morales](https://github.com/Eynarr) <sub>&#64;Eynarr</sub> | **101** | 97 | 0 | 0 | 0 |
 | 186 | [Abelardo Carcamo](https://github.com/AbelardoCarcamo) <sub>&#64;AbelardoCarcamo</sub> | **101** | 90 | 0 | 0 | 0 |
 | 187 | [Jose Felix Coronado](https://github.com/jfcoronado) <sub>&#64;jfcoronado</sub> | **101** | 55 | 30 | 0 | 0 |
@@ -1096,10 +1096,10 @@
 | 252 | [Jamkeatesis Sarmiento](https://github.com/JamSwiftDev) <sub>&#64;JamSwiftDev</sub> | **66** | 50 | 0 | 0 | 16 |
 | 253 | [Gorka Llona](https://github.com/gllona) <sub>&#64;gllona</sub> | **66** | 42 | 17 | 0 | 1 |
 | 254 | [Abaham Tardencilla](https://github.com/MementoMori2323) <sub>&#64;MementoMori2323</sub> | **66** | 32 | 32 | 1 | 0 |
-| 255 | [Brandyn Hamilton](https://github.com/BrandynHamilton) <sub>&#64;BrandynHamilton</sub> | **65** | 57 | 7 | 0 | 0 |
-| 256 | [Joaquín Porsella](https://github.com/porsellaj) <sub>&#64;porsellaj</sub> | **65** | 53 | 2 | 0 | 0 |
-| 257 | [Michael Portela](https://github.com/miketela) <sub>&#64;miketela</sub> | **65** | 28 | 11 | 2 | 17 |
-| 258 | [Andy Gonzalez](https://github.com/andygonzalezhp) <sub>&#64;andygonzalezhp</sub> | **64** | 59 | 0 | 0 | 0 |
+| 255 | [Joaquín Porsella](https://github.com/porsellaj) <sub>&#64;porsellaj</sub> | **65** | 53 | 2 | 0 | 0 |
+| 256 | [Michael Portela](https://github.com/miketela) <sub>&#64;miketela</sub> | **65** | 28 | 11 | 2 | 17 |
+| 257 | [Andy Gonzalez](https://github.com/andygonzalezhp) <sub>&#64;andygonzalezhp</sub> | **64** | 59 | 0 | 0 | 0 |
+| 258 | [Brandyn Hamilton](https://github.com/BrandynHamilton) <sub>&#64;BrandynHamilton</sub> | **64** | 56 | 7 | 0 | 0 |
 | 259 | [Juan Rafael V. Baloyes](https://github.com/PoligamerYT) <sub>&#64;PoligamerYT</sub> | **64** | 54 | 1 | 0 | 0 |
 | 260 | [Dan &#124; Zorin](https://github.com/Dan-Zorin) <sub>&#64;Dan-Zorin</sub> | **63** | 63 | 0 | 0 | 0 |
 | 261 | [Miguel Escobar](https://github.com/migueesc123) <sub>&#64;migueesc123</sub> | **63** | 61 | 0 | 0 | 0 |
@@ -1529,8 +1529,8 @@
 | 677 | [Milton Solano](https://github.com/mjss25) <sub>&#64;mjss25</sub> | **4** | 3 | 0 | 0 | 0 |
 | 678 | [Gared Gonzalez](https://github.com/Ovangs) <sub>&#64;Ovangs</sub> | **4** | 3 | 0 | 0 | 0 |
 | 679 | [Efrain Lay Castillo](https://github.com/EfrainLayCastillo) <sub>&#64;EfrainLayCastillo</sub> | **4** | 2 | 0 | 0 | 0 |
-| 680 | [Elias Rangel](https://github.com/erangel) <sub>&#64;erangel</sub> | **4** | 2 | 0 | 0 | 0 |
-| 681 | [Javier Llinares](https://github.com/jllinares) <sub>&#64;jllinares</sub> | **4** | 2 | 0 | 0 | 0 |
+| 680 | [Javier Llinares](https://github.com/jllinares) <sub>&#64;jllinares</sub> | **4** | 2 | 0 | 0 | 0 |
+| 681 | [Elias Rangel](https://github.com/erangel) <sub>&#64;erangel</sub> | **4** | 2 | 0 | 0 | 0 |
 | 682 | [Javier Sandrea](https://github.com/jsandrea) <sub>&#64;jsandrea</sub> | **4** | 2 | 2 | 0 | 0 |
 | 683 | [Nicolas Alviarez](https://github.com/NA-56) <sub>&#64;NA-56</sub> | **4** | 2 | 0 | 0 | 1 |
 | 684 | [BP Gaming 507](https://github.com/Bladimir507) <sub>&#64;Bladimir507</sub> | **4** | 1 | 0 | 0 | 0 |

@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/WindySha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WindySha/xposed-tool-app"><b>WindySha/xposed-tool-app</b></a><br><sub>This is the app based on Xpatch.</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>—</td>
 </tr>
 <tr>

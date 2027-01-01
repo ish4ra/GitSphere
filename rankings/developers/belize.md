@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 378</sub> | <a href="../contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟢 135</sub></a> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 379</sub> | <a href="../contributors/belize.md">🔥<br><sub>Contributors</sub><br><sub>🟢 136</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>378</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;644 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;31&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>379</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;644 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;31&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BZ.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–378
+### Ranks 101–379
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -886,7 +886,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–378</b></summary>
+<summary><b>Ranks 251–379</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
@@ -1003,21 +1003,22 @@
 | 361 | [Dwayne Scott](https://github.com/scottylad501) <sub>&#64;scottylad501</sub> | **0** | 0 | <sub>Belize</sub> |
 | 362 | [&#91;email&#93;](https://github.com/shaiibze) <sub>&#64;shaiibze</sub> | **0** | 0 | <sub>Belize</sub> |
 | 363 | [Shamar Tray Patnett](https://github.com/shamarpatnett) <sub>&#64;shamarpatnett</sub> | **0** | 0 | <sub>Belize</sub> |
-| 364 | [Dvrasin ✰](https://github.com/SimplyYumi) <sub>&#64;SimplyYumi</sub> | **0** | 0 | <sub>Belize</sub> |
-| 365 | [Ornel Garcia](https://github.com/sinfulone) <sub>&#64;sinfulone</sub> | **0** | 0 | <sub>Santa Elena, Belize</sub> |
-| 366 | [Spartans](https://github.com/SpartansBetting) <sub>&#64;SpartansBetting</sub> | **0** | 0 | <sub>9 Barrack Road, Belize City, Be…</sub> |
-| 367 | [Sunogard](https://github.com/sunogard) <sub>&#64;sunogard</sub> | **0** | 0 | <sub>Corozal, Belize</sub> |
-| 368 | [terencesmith](https://github.com/terencesmith) <sub>&#64;terencesmith</sub> | **0** | 0 | <sub>Belize</sub> |
-| 369 | [Tony](https://github.com/tonyjackzz) <sub>&#64;tonyjackzz</sub> | **0** | 0 | <sub>Belize</sub> |
-| 370 | [UCore Technologies](https://github.com/UCore-Technologies) <sub>&#64;UCore-Technologies</sub> | **0** | 0 | <sub>Belize</sub> |
-| 371 | [VANTAGE](https://github.com/VantageTech) <sub>&#64;VantageTech</sub> | **0** | 0 | <sub>San Ignacio, Belize</sub> |
-| 372 | [VIP Exchange](https://github.com/vipex-co) <sub>&#64;vipex-co</sub> | **0** | 0 | <sub>BELIZE</sub> |
-| 373 | [Vladimir Cowo](https://github.com/Vlad5107) <sub>&#64;Vlad5107</sub> | **0** | 0 | <sub>Belize, C.A.</sub> |
-| 374 | [Jesse Rose](https://github.com/wildrose-jesse) <sub>&#64;wildrose-jesse</sub> | **0** | 0 | <sub>Placencia, Belize</sub> |
-| 375 | [Jonny Giesbrecht](https://github.com/winwithjon) <sub>&#64;winwithjon</sub> | **0** | 0 | <sub>Belize, Central America</sub> |
-| 376 | [Cashe Digital](https://github.com/worlpromo-jpg) <sub>&#64;worlpromo-jpg</sub> | **0** | 0 | <sub>Belize City, Belize</sub> |
-| 377 | [Willian Sanches](https://github.com/wsanches-crncy) <sub>&#64;wsanches-crncy</sub> | **0** | 0 | <sub>Belize</sub> |
-| 378 | [Ximbalo](https://github.com/Ximbalo) <sub>&#64;Ximbalo</sub> | **0** | 0 | <sub>San Ignacio, Belize</sub> |
+| 364 | [Shifu](https://github.com/shifu-plotline) <sub>&#64;shifu-plotline</sub> | **0** | 0 | <sub>Valley of Peace</sub> |
+| 365 | [Dvrasin ✰](https://github.com/SimplyYumi) <sub>&#64;SimplyYumi</sub> | **0** | 0 | <sub>Belize</sub> |
+| 366 | [Ornel Garcia](https://github.com/sinfulone) <sub>&#64;sinfulone</sub> | **0** | 0 | <sub>Santa Elena, Belize</sub> |
+| 367 | [Spartans](https://github.com/SpartansBetting) <sub>&#64;SpartansBetting</sub> | **0** | 0 | <sub>9 Barrack Road, Belize City, Be…</sub> |
+| 368 | [Sunogard](https://github.com/sunogard) <sub>&#64;sunogard</sub> | **0** | 0 | <sub>Corozal, Belize</sub> |
+| 369 | [terencesmith](https://github.com/terencesmith) <sub>&#64;terencesmith</sub> | **0** | 0 | <sub>Belize</sub> |
+| 370 | [Tony](https://github.com/tonyjackzz) <sub>&#64;tonyjackzz</sub> | **0** | 0 | <sub>Belize</sub> |
+| 371 | [UCore Technologies](https://github.com/UCore-Technologies) <sub>&#64;UCore-Technologies</sub> | **0** | 0 | <sub>Belize</sub> |
+| 372 | [VANTAGE](https://github.com/VantageTech) <sub>&#64;VantageTech</sub> | **0** | 0 | <sub>San Ignacio, Belize</sub> |
+| 373 | [VIP Exchange](https://github.com/vipex-co) <sub>&#64;vipex-co</sub> | **0** | 0 | <sub>BELIZE</sub> |
+| 374 | [Vladimir Cowo](https://github.com/Vlad5107) <sub>&#64;Vlad5107</sub> | **0** | 0 | <sub>Belize, C.A.</sub> |
+| 375 | [Jesse Rose](https://github.com/wildrose-jesse) <sub>&#64;wildrose-jesse</sub> | **0** | 0 | <sub>Placencia, Belize</sub> |
+| 376 | [Jonny Giesbrecht](https://github.com/winwithjon) <sub>&#64;winwithjon</sub> | **0** | 0 | <sub>Belize, Central America</sub> |
+| 377 | [Cashe Digital](https://github.com/worlpromo-jpg) <sub>&#64;worlpromo-jpg</sub> | **0** | 0 | <sub>Belize City, Belize</sub> |
+| 378 | [Willian Sanches](https://github.com/wsanches-crncy) <sub>&#64;wsanches-crncy</sub> | **0** | 0 | <sub>Belize</sub> |
+| 379 | [Ximbalo](https://github.com/Ximbalo) <sub>&#64;Ximbalo</sub> | **0** | 0 | <sub>San Ignacio, Belize</sub> |
 
 </details>
 
@@ -1045,7 +1046,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 378 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 379 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

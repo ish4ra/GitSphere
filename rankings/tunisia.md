@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as…</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">357</td>
+<td align="right">360</td>
 <td>Astro</td>
 </tr>
 <tr>

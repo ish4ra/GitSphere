@@ -507,73 +507,73 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/AndrejAngelovski"><img src="https://avatars.githubusercontent.com/u/37050374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrejAngelovski"><b>Andrej Angelovski</b></a><br><sub>&#64;AndrejAngelovski</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">21</td>
-<td><sub>Skopje, North Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/yoshimkd"><img src="https://avatars.githubusercontent.com/u/3770381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yoshimkd"><b>Jovan Jovanovski</b></a><br><sub>&#64;yoshimkd</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">5</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><a href="https://github.com/gjorgjivasileski"><img src="https://avatars.githubusercontent.com/u/295952758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjorgjivasileski"><b>Gjorgji Vasileski</b></a><br><sub>&#64;gjorgjivasileski</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">4</td>
-<td><sub>Skopje, Ohrid</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
+<td align="right">71</td>
 <td><a href="https://github.com/skechboy"><img src="https://avatars.githubusercontent.com/u/399599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skechboy"><b>Trajche Petrov</b></a><br><sub>&#64;skechboy</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">1</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">72</td>
+<td><a href="https://github.com/AndrejAngelovski"><img src="https://avatars.githubusercontent.com/u/37050374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndrejAngelovski"><b>Andrej Angelovski</b></a><br><sub>&#64;AndrejAngelovski</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">21</td>
+<td><sub>Skopje, North Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><a href="https://github.com/ivokostovski"><img src="https://avatars.githubusercontent.com/u/33513659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivokostovski"><b>Ivo Kostovski</b></a><br><sub>&#64;ivokostovski</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">2</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/gerazov"><img src="https://avatars.githubusercontent.com/u/15214418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerazov"><b>Branislav Gerazov</b></a><br><sub>&#64;gerazov</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">61</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/FlamurL"><img src="https://avatars.githubusercontent.com/u/75123450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FlamurL"><b>Flamur Limani</b></a><br><sub>&#64;FlamurL</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td><sub>Kumanovo, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/glisha"><img src="https://avatars.githubusercontent.com/u/47188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/glisha"><b>Georgi Stanojevski</b></a><br><sub>&#64;glisha</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td><sub>Skopje</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/kondinskis"><img src="https://avatars.githubusercontent.com/u/7606608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kondinskis"><b>Stefan Kondinski</b></a><br><sub>&#64;kondinskis</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td><sub>Bitola, Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/vetonshabani0"><img src="https://avatars.githubusercontent.com/u/68129513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vetonshabani0"><b>Veton Shabani</b></a><br><sub>&#64;vetonshabani0</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">7</td>
 <td><sub>Skopje</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/gjorgjivasileski"><img src="https://avatars.githubusercontent.com/u/295952758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjorgjivasileski"><b>Gjorgji Vasileski</b></a><br><sub>&#64;gjorgjivasileski</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">4</td>
+<td><sub>Skopje, Ohrid</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -750,18 +750,18 @@
 | 116 | [Dushko Jordanovski](https://github.com/skid) <sub>&#64;skid</sub> | **30** | 24 | <sub>Skopje, Macedonia</sub> |
 | 117 | [Andrej Naumovski](https://github.com/andrej-naumovski) <sub>&#64;andrej-naumovski</sub> | **30** | 22 | <sub>Skopje</sub> |
 | 118 | [Gligor Gudjevski](https://github.com/gudgl) <sub>&#64;gudgl</sub> | **30** | 7 | <sub>Skopje, Macedonia</sub> |
-| 119 | [Ivan Zindl](https://github.com/izindl) <sub>&#64;izindl</sub> | **30** | 2 | <sub>Skopje</sub> |
-| 120 | [Filip Gavrilovski](https://github.com/gavro081) <sub>&#64;gavro081</sub> | **29** | 25 | <sub>Skopje, North Macedonia</sub> |
-| 121 | [Egecan Akıncıoğlu](https://github.com/egecanakincioglu) <sub>&#64;egecanakincioglu</sub> | **29** | 16 | <sub>Macedonia, Tetovo</sub> |
-| 122 | [Zero Science Lab](https://github.com/zeroscience) <sub>&#64;zeroscience</sub> | **29** | 12 | <sub>Macedonia</sub> |
+| 119 | [Filip Gavrilovski](https://github.com/gavro081) <sub>&#64;gavro081</sub> | **29** | 26 | <sub>Skopje, North Macedonia</sub> |
+| 120 | [Egecan Akıncıoğlu](https://github.com/egecanakincioglu) <sub>&#64;egecanakincioglu</sub> | **29** | 16 | <sub>Macedonia, Tetovo</sub> |
+| 121 | [Zero Science Lab](https://github.com/zeroscience) <sub>&#64;zeroscience</sub> | **29** | 12 | <sub>Macedonia</sub> |
+| 122 | [Ivan Zindl](https://github.com/izindl) <sub>&#64;izindl</sub> | **29** | 2 | <sub>Skopje</sub> |
 | 123 | [Omer Tairi](https://github.com/omertairi04) <sub>&#64;omertairi04</sub> | **28** | 74 | <sub>Kumanovo , North Macedonia</sub> |
 | 124 | [Boris Barbulovski](https://github.com/bokic) <sub>&#64;bokic</sub> | **28** | 53 | <sub>North Macedonia</sub> |
 | 125 | [Kristijan Gjoshev](https://github.com/Crypter) <sub>&#64;Crypter</sub> | **28** | 53 | <sub>Skopje, Macedonia</sub> |
 | 126 | [Haled Odat](https://github.com/HalidOdat) <sub>&#64;HalidOdat</sub> | **28** | 38 | <sub>North Macedonia</sub> |
-| 127 | [Bojan Milevski](https://github.com/bojanmilevski) <sub>&#64;bojanmilevski</sub> | **28** | 2 | <sub>Skopje, Macedonia</sub> |
+| 127 | [Luka Krstikj](https://github.com/lukakrstik) <sub>&#64;lukakrstik</sub> | **28** | 16 | <sub>Skopje Statistical Region, Nort…</sub> |
 | 128 | [xhevo](https://github.com/xhevatibraimi) <sub>&#64;xhevatibraimi</sub> | **27** | 25 | <sub>Skopje(North Macedonia)</sub> |
-| 129 | [Luka Krstikj](https://github.com/lukakrstik) <sub>&#64;lukakrstik</sub> | **27** | 16 | <sub>Skopje Statistical Region, Nort…</sub> |
-| 130 | [Vladimir Conev](https://github.com/vladimirconev) <sub>&#64;vladimirconev</sub> | **27** | 10 | <sub>Skopje Macedonia</sub> |
+| 129 | [Vladimir Conev](https://github.com/vladimirconev) <sub>&#64;vladimirconev</sub> | **27** | 10 | <sub>Skopje Macedonia</sub> |
+| 130 | [Bojan Milevski](https://github.com/bojanmilevski) <sub>&#64;bojanmilevski</sub> | **27** | 1 | <sub>Skopje, Macedonia</sub> |
 | 131 | [Bojan Gagaleski](https://github.com/gagal18) <sub>&#64;gagal18</sub> | **26** | 59 | <sub>Struga, Macedonia</sub> |
 | 132 | [Blagojce Bill Kolicoski](https://github.com/bkolicoski) <sub>&#64;bkolicoski</sub> | **26** | 43 | <sub>Macedonia</sub> |
 | 133 | [Jovan](https://github.com/Petkoski) <sub>&#64;Petkoski</sub> | **26** | 37 | <sub>Ohrid, Macedonia</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Skopje | 577 | ████████ | #8 <a href="https://github.com/Shekswess">&#64;Shekswess</a> |
 | Bitola | 47 | ▋ | #2 <a href="https://github.com/ZoranPandovski">&#64;ZoranPandovski</a> |
-| Kumanovo | 13 | ▏ | #76 <a href="https://github.com/FlamurL">&#64;FlamurL</a> |
+| Kumanovo | 13 | ▏ | #75 <a href="https://github.com/FlamurL">&#64;FlamurL</a> |
 | Tetovo | 11 | ▏ | #200 <a href="https://github.com/DardanIseni">&#64;DardanIseni</a> |
 | Struga | 10 | ▏ | #17 <a href="https://github.com/eritislami">&#64;eritislami</a> |
 | Ohrid | 9 | ▏ | #133 <a href="https://github.com/Petkoski">&#64;Petkoski</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,127 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,125 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 31 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

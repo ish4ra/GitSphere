@@ -710,16 +710,16 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/phyuphyuthin-coding"><img src="https://avatars.githubusercontent.com/u/100819208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phyuphyuthin-coding"><b>Phyu Phyu Thin</b></a><br><sub>&#64;phyuphyuthin-coding</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">27</td>
-<td><sub>Yangon</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/lizzy-km"><img src="https://avatars.githubusercontent.com/u/74085442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizzy-km"><b>Kaung Myat Soe &#124; Quix</b></a><br><sub>&#64;lizzy-km</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">127</td>
+<td><sub>Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/nyeinkokoaung404"><img src="https://avatars.githubusercontent.com/u/146018190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyeinkokoaung404"><b>i AM 404</b></a><br><sub>&#64;nyeinkokoaung404</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">111</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 </tbody>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **59** | 111 | <sub>Myanmar</sub> |
-| 102 | [Soe Minn Minn](https://github.com/soeminnminn) <sub>&#64;soeminnminn</sub> | **59** | 49 | <sub>Yangon, Myanmar.</sub> |
-| 103 | [Aung Ko Ko](https://github.com/aungkoko-coding) <sub>&#64;aungkoko-coding</sub> | **59** | 38 | <sub>Yangon, Myanmar</sub> |
+| 101 | [Soe Minn Minn](https://github.com/soeminnminn) <sub>&#64;soeminnminn</sub> | **59** | 49 | <sub>Yangon, Myanmar.</sub> |
+| 102 | [Aung Ko Ko](https://github.com/aungkoko-coding) <sub>&#64;aungkoko-coding</sub> | **59** | 38 | <sub>Yangon, Myanmar</sub> |
+| 103 | [Phyu Phyu Thin](https://github.com/phyuphyuthin-coding) <sub>&#64;phyuphyuthin-coding</sub> | **59** | 27 | <sub>Yangon</sub> |
 | 104 | [MyoThet](https://github.com/mrmyothet) <sub>&#64;mrmyothet</sub> | **58** | 155 | <sub>Yangon, Myanmar</sub> |
 | 105 | [Seo Min](https://github.com/jhon-Min) <sub>&#64;jhon-Min</sub> | **56** | 59 | <sub>Yangon</sub> |
 | 106 | [SMN666](https://github.com/smn666) <sub>&#64;smn666</sub> | **56** | 42 | <sub>Yangon</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,293 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,291 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 130 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

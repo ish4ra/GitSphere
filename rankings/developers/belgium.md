@@ -842,8 +842,8 @@
 | 208 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **196** | 63 | <sub>Belgium</sub> |
 | 209 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **195** | 179 | <sub>Belgium</sub> |
 | 210 | [Wouter](https://github.com/wouterds) <sub>&#64;wouterds</sub> | **194** | 147 | <sub>Ghent, Belgium</sub> |
-| 211 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **194** | 94 | <sub>Evergem</sub> |
-| 212 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **194** | 52 | <sub>Brussels</sub> |
+| 211 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **194** | 52 | <sub>Brussels</sub> |
+| 212 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **193** | 94 | <sub>Evergem</sub> |
 | 213 | [Stéphan Tulkens](https://github.com/stephantul) <sub>&#64;stephantul</sub> | **193** | 43 | <sub>Antwerp, Belgium</sub> |
 | 214 | [Frank Delporte](https://github.com/FDelporte) <sub>&#64;FDelporte</sub> | **189** | 91 | <sub>Belgium</sub> |
 | 215 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **189** | 24 | <sub>Brussels</sub> |
@@ -852,9 +852,9 @@
 | 218 | [BILLXZY1215](https://github.com/BILLXZY1215) <sub>&#64;BILLXZY1215</sub> | **187** | 146 | <sub>Leuven, Belgium</sub> |
 | 219 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **187** | 14 | <sub>Brussels</sub> |
 | 220 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **186** | 244 | <sub>Leuven, Belgium</sub> |
-| 221 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **186** | 19 | <sub>Belgium</sub> |
-| 222 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
-| 223 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **185** | 13 | <sub>Belgium</sub> |
+| 221 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
+| 222 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **185** | 13 | <sub>Belgium</sub> |
+| 223 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **184** | 19 | <sub>Belgium</sub> |
 | 224 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **183** | 280 | <sub>Belgium</sub> |
 | 225 | [Andreas Creten](https://github.com/andreascreten) <sub>&#64;andreascreten</sub> | **183** | 55 | <sub>Belgium</sub> |
 | 226 | [Koen Vervloesem](https://github.com/koenvervloesem) <sub>&#64;koenvervloesem</sub> | **183** | 42 | <sub>Belgium</sub> |
@@ -1459,7 +1459,7 @@
 | 801 | [Clément Rigo](https://github.com/mydnic) <sub>&#64;mydnic</sub> | **58** | 69 | <sub>Belgique</sub> |
 | 802 | [Antoine Cailliau](https://github.com/ancailliau) <sub>&#64;ancailliau</sub> | **58** | 68 | <sub>Brussels</sub> |
 | 803 | [Antoine Doeraene](https://github.com/sherpal) <sub>&#64;sherpal</sub> | **58** | 60 | <sub>Belgium</sub> |
-| 804 | [Thomas Bouve](https://github.com/crahan) <sub>&#64;crahan</sub> | **58** | 39 | <sub>Belgium</sub> |
+| 804 | [Thomas Bouve](https://github.com/crahan) <sub>&#64;crahan</sub> | **58** | 40 | <sub>Belgium</sub> |
 | 805 | [Tim Vandermeersch](https://github.com/timvdm) <sub>&#64;timvdm</sub> | **58** | 32 | <sub>Belgium</sub> |
 | 806 | [Grippa Tais](https://github.com/tgrippa) <sub>&#64;tgrippa</sub> | **58** | 30 | <sub>Belgium</sub> |
 | 807 | [Sergey Paramonov](https://github.com/SergeyParamonov) <sub>&#64;SergeyParamonov</sub> | **58** | 25 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

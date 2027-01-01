@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/FareedKhan-dev"><img src="https://avatars.githubusercontent.com/u/63067900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FareedKhan-dev"><b>Fareed Khan</b></a><br><sub>&#64;FareedKhan-dev</sub></td>
-<td align="right"><b>3,346</b></td>
+<td align="right"><b>3,348</b></td>
 <td align="right">199</td>
 <td><sub>Karachi, Pakistan</sub></td>
 </tr>
@@ -960,26 +960,26 @@
 | 318 | [Sohaib Ilyas](https://github.com/sohaibilyas) <sub>&#64;sohaibilyas</sub> | **201** | 40 | <sub>Pakistan</sub> |
 | 319 | [Muhammad Ahmad](https://github.com/iammuhammadahmad) <sub>&#64;iammuhammadahmad</sub> | **201** | 20 | <sub>Pakistan</sub> |
 | 320 | [Saud Afzal](https://github.com/saudafzal25) <sub>&#64;saudafzal25</sub> | **201** | 11 | <sub>Faisalabad (Pakistan)</sub> |
-| 321 | [Meharma Arif](https://github.com/meharma-arif-developer) <sub>&#64;meharma-arif-developer</sub> | **198** | 20 | <sub>Lahore, Punjab, Pakistan</sub> |
-| 322 | [Kiran Amin Panjwani](https://github.com/KiranAminPanjwani) <sub>&#64;KiranAminPanjwani</sub> | **197** | 64 | <sub>Karachi, Pakistan</sub> |
-| 323 | [Touseef Haider](https://github.com/Touseef-haider) <sub>&#64;Touseef-haider</sub> | **196** | 47 | <sub>karachi, Pakistan</sub> |
-| 324 | [Ishrat](https://github.com/ishratumar) <sub>&#64;ishratumar</sub> | **196** | 38 | <sub>Pakistan</sub> |
-| 325 | [RED-MAFIA](https://github.com/Red-Mafia) <sub>&#64;Red-Mafia</sub> | **195** | 228 | <sub>pakistan</sub> |
-| 326 | [HusnainAnwar](https://github.com/HusnainAnwar) <sub>&#64;HusnainAnwar</sub> | **195** | 39 | <sub>Pakistan</sub> |
-| 327 | [Alok Kumar](https://github.com/alokkr11) <sub>&#64;alokkr11</sub> | **195** | 21 | <sub>Mandi Govindgarh, Punjab</sub> |
-| 328 | [Ali Sharjeel](https://github.com/AliSharjeell) <sub>&#64;AliSharjeell</sub> | **194** | 60 | <sub>Karachi, Pakistan</sub> |
-| 329 | [Anas](https://github.com/Anasa1i) <sub>&#64;Anasa1i</sub> | **194** | 52 | <sub>Karachi, Pakistan</sub> |
-| 330 | [Mohsin Raza](https://github.com/Mohsinraza23) <sub>&#64;Mohsinraza23</sub> | **193** | 150 | <sub>Pakistan</sub> |
-| 331 | [Muhammad Umar Waseem](https://github.com/umarwaseeem) <sub>&#64;umarwaseeem</sub> | **193** | 111 | <sub>Islamabad, Pakistan</sub> |
+| 321 | [Ali Sharjeel](https://github.com/AliSharjeell) <sub>&#64;AliSharjeell</sub> | **199** | 60 | <sub>Karachi, Pakistan</sub> |
+| 322 | [Meharma Arif](https://github.com/meharma-arif-developer) <sub>&#64;meharma-arif-developer</sub> | **198** | 21 | <sub>Lahore, Punjab, Pakistan</sub> |
+| 323 | [Kiran Amin Panjwani](https://github.com/KiranAminPanjwani) <sub>&#64;KiranAminPanjwani</sub> | **197** | 64 | <sub>Karachi, Pakistan</sub> |
+| 324 | [Touseef Haider](https://github.com/Touseef-haider) <sub>&#64;Touseef-haider</sub> | **196** | 47 | <sub>karachi, Pakistan</sub> |
+| 325 | [Ishrat](https://github.com/ishratumar) <sub>&#64;ishratumar</sub> | **196** | 38 | <sub>Pakistan</sub> |
+| 326 | [RED-MAFIA](https://github.com/Red-Mafia) <sub>&#64;Red-Mafia</sub> | **195** | 228 | <sub>pakistan</sub> |
+| 327 | [HusnainAnwar](https://github.com/HusnainAnwar) <sub>&#64;HusnainAnwar</sub> | **195** | 39 | <sub>Pakistan</sub> |
+| 328 | [Alok Kumar](https://github.com/alokkr11) <sub>&#64;alokkr11</sub> | **195** | 21 | <sub>Mandi Govindgarh, Punjab</sub> |
+| 329 | [Muhammad Umar Waseem](https://github.com/umarwaseeem) <sub>&#64;umarwaseeem</sub> | **194** | 111 | <sub>Islamabad, Pakistan</sub> |
+| 330 | [Anas](https://github.com/Anasa1i) <sub>&#64;Anasa1i</sub> | **194** | 52 | <sub>Karachi, Pakistan</sub> |
+| 331 | [Mohsin Raza](https://github.com/Mohsinraza23) <sub>&#64;Mohsinraza23</sub> | **193** | 150 | <sub>Pakistan</sub> |
 | 332 | [Ahmed Rizwan](https://github.com/ahmedrizwan) <sub>&#64;ahmedrizwan</sub> | **193** | 35 | <sub>Islamabad, Pakistan</sub> |
 | 333 | [Shakeel Ahmad](https://github.com/ShakeelAhmad18) <sub>&#64;ShakeelAhmad18</sub> | **192** | 66 | <sub>Lahore</sub> |
 | 334 | [Mehmood-Ul-Haq](https://github.com/mehmoodulhaq570) <sub>&#64;mehmoodulhaq570</sub> | **191** | 63 | <sub>UET, Lahore: PK</sub> |
-| 335 | [Muhammad Ahmad](https://github.com/ahmadexe) <sub>&#64;ahmadexe</sub> | **190** | 101 | <sub>Islamabad, Pakistan</sub> |
-| 336 | [Ali Akbar Khan](https://github.com/ali-e-n) <sub>&#64;ali-e-n</sub> | **190** | 38 | <sub>Gilgit Baltistan, Pakistan</sub> |
-| 337 | [Mian Asad Ali](https://github.com/mianasadali1) <sub>&#64;mianasadali1</sub> | **190** | 23 | <sub>Lahore, Pakistan</sub> |
-| 338 | [Saim Raza](https://github.com/SaimRaza885) <sub>&#64;SaimRaza885</sub> | **190** | 17 | <sub>Karachi</sub> |
-| 339 | [Ravener](https://github.com/ravener) <sub>&#64;ravener</sub> | **185** | 144 | <sub>Quetta, Pakistan</sub> |
-| 340 | [Malik Hamza](https://github.com/maliekhamza) <sub>&#64;maliekhamza</sub> | **185** | 8 | <sub>Rawalpindi, Pakistan</sub> |
+| 335 | [Saim Raza](https://github.com/SaimRaza885) <sub>&#64;SaimRaza885</sub> | **191** | 17 | <sub>Karachi</sub> |
+| 336 | [Muhammad Ahmad](https://github.com/ahmadexe) <sub>&#64;ahmadexe</sub> | **190** | 101 | <sub>Islamabad, Pakistan</sub> |
+| 337 | [Ali Akbar Khan](https://github.com/ali-e-n) <sub>&#64;ali-e-n</sub> | **190** | 38 | <sub>Gilgit Baltistan, Pakistan</sub> |
+| 338 | [Mian Asad Ali](https://github.com/mianasadali1) <sub>&#64;mianasadali1</sub> | **190** | 23 | <sub>Lahore, Pakistan</sub> |
+| 339 | [Malik Hamza](https://github.com/maliekhamza) <sub>&#64;maliekhamza</sub> | **186** | 8 | <sub>Rawalpindi, Pakistan</sub> |
+| 340 | [Ravener](https://github.com/ravener) <sub>&#64;ravener</sub> | **185** | 144 | <sub>Quetta, Pakistan</sub> |
 | 341 | [Khaled Alshehri](https://github.com/i5xx) <sub>&#64;i5xx</sub> | **185** | 3 | <sub>Tando Bago, Pakistan</sub> |
 | 342 | [HAIDER ALI](https://github.com/HAIDERALiiii01) <sub>&#64;HAIDERALiiii01</sub> | **184** | 3 | <sub>Karachi, Pakistan</sub> |
 | 343 | [Rana Umair](https://github.com/R-jee) <sub>&#64;R-jee</sub> | **183** | 243 | <sub>Office # C-506 5th Floor City T…</sub> |

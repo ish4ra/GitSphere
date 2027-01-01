@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>198</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">18</td>
 <td><sub>Johannesburg</sub></td>
 </tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/iiwiiInsider"><img src="https://avatars.githubusercontent.com/u/163913868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iiwiiInsider"><b>Kyle Darrell Blackburn</b></a><br><sub>&#64;iiwiiInsider</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">25</td>
 <td><sub>Cape Town</sub></td>
 </tr>
@@ -689,37 +689,37 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">50</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/micah5"><img src="https://avatars.githubusercontent.com/u/40206415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micah5"><b>micah5</b></a><br><sub>&#64;micah5</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">66</td>
 <td><sub>cape town</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
-<td><a href="https://github.com/mathew-jones-za"><img src="https://avatars.githubusercontent.com/u/92756446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathew-jones-za"><b>Mathew Jones</b></a><br><sub>&#64;mathew-jones-za</sub></td>
+<td align="right">97</td>
+<td><a href="https://github.com/Darrenvandervelde"><img src="https://avatars.githubusercontent.com/u/241697224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Darrenvandervelde"><b>Darren van der Velde</b></a><br><sub>&#64;Darrenvandervelde</sub></td>
 <td align="right"><b>190</b></td>
-<td align="right">6</td>
+<td align="right">50</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/akserg"><img src="https://avatars.githubusercontent.com/u/1400409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akserg"><b>akserg</b></a><br><sub>&#64;akserg</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">69</td>
 <td><sub>Cape Town, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/dlodeprojuicer"><img src="https://avatars.githubusercontent.com/u/2291356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlodeprojuicer"><b>Simo Mafuxwana</b></a><br><sub>&#64;dlodeprojuicer</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">36</td>
+<td><sub>South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/mathew-jones-za"><img src="https://avatars.githubusercontent.com/u/92756446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathew-jones-za"><b>Mathew Jones</b></a><br><sub>&#64;mathew-jones-za</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">6</td>
 <td><sub>South Africa</sub></td>
 </tr>
 </tbody>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

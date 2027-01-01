@@ -798,7 +798,7 @@
 | 164 | [David Frnoch](https://github.com/dfrnoch) <sub>&#64;dfrnoch</sub> | **192** | 57 | <sub>Czech Republic</sub> |
 | 165 | [Pavel Stehule](https://github.com/okbob) <sub>&#64;okbob</sub> | **192** | 42 | <sub>Benesov, Czech Republic</sub> |
 | 166 | [Martin Cohen](https://github.com/martincohen) <sub>&#64;martincohen</sub> | **192** | 13 | <sub>Prague, Czech republic</sub> |
-| 167 | [Fabiano Fidêncio](https://github.com/fidencio) <sub>&#64;fidencio</sub> | **189** | 146 | <sub>Brno, Czech Republic</sub> |
+| 167 | [Fabiano Fidêncio](https://github.com/fidencio) <sub>&#64;fidencio</sub> | **190** | 146 | <sub>Brno, Czech Republic</sub> |
 | 168 | [Riki Fridrich](https://github.com/fczbkk) <sub>&#64;fczbkk</sub> | **188** | 153 | <sub>Prague</sub> |
 | 169 | [Marek Posolda](https://github.com/mposolda) <sub>&#64;mposolda</sub> | **188** | 92 | <sub>Brno, Czech republic</sub> |
 | 170 | [Jakub Kadlčík](https://github.com/FrostyX) <sub>&#64;FrostyX</sub> | **186** | 143 | <sub>Czech Republic</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

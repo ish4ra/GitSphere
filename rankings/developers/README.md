@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,595** developers ranked
+**250** countries and territories · **168,596** developers ranked
 
 <sub>🟢 177 published · 🟡 73 provisional</sub>
 
@@ -258,7 +258,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 85 | 885 | <sub>&#64;BalusC · 446</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 279 | 779 | <sub>&#64;iamcryptoki · 141</sub> |
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 87 | 735 | <sub>&#64;justmoon · 561</sub> |
-| 25 | 🇧🇿 [Belize](./belize.md) | 🟢 378 | 631 | <sub>&#64;AlexDev404 · 106</sub> |
+| 25 | 🇧🇿 [Belize](./belize.md) | 🟢 379 | 631 | <sub>&#64;AlexDev404 · 106</sub> |
 | 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 209 | 494 | <sub>&#64;johnsBeharry · 141</sub> |
 | 27 | 🇲🇶 [Martinique](./martinique.md) | 🟢 186 | 436 | <sub>&#64;diasjorge · 84</sub> |
 | 28 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 60 | 297 | <sub>&#64;Allisterh · 67</sub> |

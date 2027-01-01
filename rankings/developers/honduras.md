@@ -1160,8 +1160,8 @@
 | 510 | [Sarah Handal](https://github.com/Seri-han) <sub>&#64;Seri-han</sub> | **5** | 15 | <sub>Honduras</sub> |
 | 511 | [Josue Daniel Euceda](https://github.com/eucedajosue) <sub>&#64;eucedajosue</sub> | **5** | 14 | <sub>Honduras</sub> |
 | 512 | [José Di Gregorio](https://github.com/JDiGregorio) <sub>&#64;JDiGregorio</sub> | **5** | 14 | <sub>La Ceiba, Honduras</sub> |
-| 513 | [lionkanzen](https://github.com/lionkanzen) <sub>&#64;lionkanzen</sub> | **5** | 13 | <sub>Honduras</sub> |
-| 514 | [Tulio Tercero AKA NerdyPunkDev](https://github.com/nerdypunk) <sub>&#64;nerdypunk</sub> | **5** | 13 | <sub>Tegucigalpa, Honduras</sub> |
+| 513 | [Tulio Tercero AKA NerdyPunkDev](https://github.com/nerdypunk) <sub>&#64;nerdypunk</sub> | **5** | 14 | <sub>Tegucigalpa, Honduras</sub> |
+| 514 | [lionkanzen](https://github.com/lionkanzen) <sub>&#64;lionkanzen</sub> | **5** | 13 | <sub>Honduras</sub> |
 | 515 | [Oscar Mejia](https://github.com/StrScr) <sub>&#64;StrScr</sub> | **5** | 13 | <sub>Honduras</sub> |
 | 516 | [Roque Castillo](https://github.com/chryosun) <sub>&#64;chryosun</sub> | **5** | 12 | <sub>Honduras</sub> |
 | 517 | [Kristopher López](https://github.com/Equinox984) <sub>&#64;Equinox984</sub> | **5** | 12 | <sub>Honduras</sub> |

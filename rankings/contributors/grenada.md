@@ -180,11 +180,11 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/MarcelKemp"><img src="https://avatars.githubusercontent.com/u/37207742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcelKemp"><b>Marcel Kemp Muñoz</b></a><br><sub>&#64;MarcelKemp · 13 followers</sub></td>
-<td align="right"><b>754</b></td>
-<td align="right">340</td>
+<td align="right"><b>781</b></td>
+<td align="right">351</td>
 <td align="right">41</td>
-<td align="right">318</td>
-<td align="right">55</td>
+<td align="right">335</td>
+<td align="right">54</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1551,7 +1551,7 @@
 | 🥇 | [Álex Ruiz Becerra](https://github.com/AlexRuiz7) <sub>&#64;AlexRuiz7</sub> | **678** | #6 |
 | 🥈 | [Jorge Sánchez](https://github.com/Jorgesnchz) <sub>&#64;Jorgesnchz</sub> | **488** | #7 |
 | 🥉 | [Daniel Barranquero](https://github.com/danibarranqueroo) <sub>&#64;danibarranqueroo</sub> | **401** | #11 |
-| 4 | [Marcel Kemp Muñoz](https://github.com/MarcelKemp) <sub>&#64;MarcelKemp</sub> | **318** | #18 |
+| 4 | [Marcel Kemp Muñoz](https://github.com/MarcelKemp) <sub>&#64;MarcelKemp</sub> | **335** | #18 |
 | 5 | [Fero Jiménez](https://github.com/ferooo23) <sub>&#64;ferooo23</sub> | **275** | #34 |
 | 6 | [Fernando Castilla](https://github.com/FernandoCastilla) <sub>&#64;FernandoCastilla</sub> | **228** | #65 |
 | 7 | [Ángel Oreste](https://github.com/alpargatagazer) <sub>&#64;alpargatagazer</sub> | **140** | #54 |

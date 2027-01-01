@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a> <sub>archived</sub><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
 <td align="right"><b>104</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>C</td>
 </tr>
 <tr>

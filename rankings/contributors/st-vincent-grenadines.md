@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/st-vincent-grenadines.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 16</sub> |
+| <a href="../st-vincent-grenadines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/st-vincent-grenadines.md">👥<br><sub>Developers</sub><br><sub>🟢 43</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;881 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;882 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
 
 </div>
 
@@ -134,7 +134,7 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/3rdeye784"><img src="https://avatars.githubusercontent.com/u/59089577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3rdeye784"><b>3rdEye784</b></a><br><sub>&#64;3rdeye784 · 0 followers</sub></td>
+<td><a href="https://github.com/ScubaSourceCode"><img src="https://avatars.githubusercontent.com/u/79027847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScubaSourceCode"><b>Noel Adams</b></a><br><sub>&#64;ScubaSourceCode · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/corenodesvc-cyber"><img src="https://avatars.githubusercontent.com/u/268216784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corenodesvc-cyber"><b>CoreNodes.vc</b></a><br><sub>&#64;corenodesvc-cyber · 0 followers</sub></td>
+<td><a href="https://github.com/3rdeye784"><img src="https://avatars.githubusercontent.com/u/59089577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3rdeye784"><b>3rdEye784</b></a><br><sub>&#64;3rdeye784 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/knathwani-hue"><img src="https://avatars.githubusercontent.com/u/298909069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knathwani-hue"><b>Krisha Nathwani</b></a><br><sub>&#64;knathwani-hue · 0 followers</sub></td>
+<td><a href="https://github.com/corenodesvc-cyber"><img src="https://avatars.githubusercontent.com/u/268216784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corenodesvc-cyber"><b>CoreNodes.vc</b></a><br><sub>&#64;corenodesvc-cyber · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -161,6 +161,15 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/knathwani-hue"><img src="https://avatars.githubusercontent.com/u/298909069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knathwani-hue"><b>Krisha Nathwani</b></a><br><sub>&#64;knathwani-hue · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/m5os1owemt2e"><img src="https://avatars.githubusercontent.com/u/321617006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m5os1owemt2e"><b>Eric Lopez</b></a><br><sub>&#64;m5os1owemt2e · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

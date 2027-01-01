@@ -692,6 +692,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/nicole774"><img src="https://avatars.githubusercontent.com/u/190371360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicole774"><b>Nicole</b></a><br><sub>&#64;nicole774 · 2 followers</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">115</td>
+<td align="right">22</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/Franck-Sawadogo77"><img src="https://avatars.githubusercontent.com/u/266111242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Franck-Sawadogo77"><b>Franck-Sawadogo</b></a><br><sub>&#64;Franck-Sawadogo77 · 1 followers</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">144</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ouedraogojudicael227-blip"><img src="https://avatars.githubusercontent.com/u/230753714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedraogojudicael227-blip"><b>Judicaël OUEDRAOGO</b></a><br><sub>&#64;ouedraogojudicael227-blip · 12 followers</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">130</td>
@@ -709,7 +718,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/SABF226"><img src="https://avatars.githubusercontent.com/u/208259631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SABF226"><b>SANON Ben</b></a><br><sub>&#64;SABF226 · 21 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">114</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/abouattara"><img src="https://avatars.githubusercontent.com/u/183659151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abouattara"><b>Abdoulaye Ouattara</b></a><br><sub>&#64;abouattara · 2 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">134</td>
@@ -727,7 +736,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/zong57"><img src="https://avatars.githubusercontent.com/u/261260174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zong57"><b>Abdoulk Diodoi</b></a><br><sub>&#64;zong57 · 1 followers</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">122</td>
@@ -736,7 +745,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/en-999"><img src="https://avatars.githubusercontent.com/u/170377784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/en-999"><b>BITIBALY Marc enzo</b></a><br><sub>&#64;en-999 · 2 followers</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">135</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/hkatoze"><img src="https://avatars.githubusercontent.com/u/141915215?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkatoze"><b>Harouna Kinda</b></a><br><sub>&#64;hkatoze · 4 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">130</td>
@@ -754,20 +763,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/MannoBak"><img src="https://avatars.githubusercontent.com/u/142823204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MannoBak"><b>Hermann Bakouan</b></a><br><sub>&#64;MannoBak · 40 followers</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">115</td>
 <td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/nicole774"><img src="https://avatars.githubusercontent.com/u/190371360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nicole774"><b>Nicole</b></a><br><sub>&#64;nicole774 · 2 followers</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">106</td>
-<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

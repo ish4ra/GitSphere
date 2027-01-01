@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 378</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 135</sub> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 379</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 136</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>136</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–135
+### Ranks 101–136
 
 <details>
-<summary><b>Ranks 101–135</b></summary>
+<summary><b>Ranks 101–136</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -963,12 +963,13 @@
 | 127 | [Niri Centeno](https://github.com/niri-tech) <sub>&#64;niri-tech</sub> | **1** | 0 | 0 | 0 | 0 |
 | 128 | [Reef Haven Belize](https://github.com/reefhavenbelize) <sub>&#64;reefhavenbelize</sub> | **1** | 0 | 0 | 0 | 0 |
 | 129 | [Rolando Santos](https://github.com/rsantosbze) <sub>&#64;rsantosbze</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
-| 131 | [Spartans](https://github.com/SpartansBetting) <sub>&#64;SpartansBetting</sub> | **1** | 0 | 0 | 0 | 1 |
-| 132 | [Sunogard](https://github.com/sunogard) <sub>&#64;sunogard</sub> | **1** | 0 | 0 | 0 | 0 |
-| 133 | [UCore Technologies](https://github.com/UCore-Technologies) <sub>&#64;UCore-Technologies</sub> | **1** | 0 | 0 | 0 | 0 |
-| 134 | [Jesse Rose](https://github.com/wildrose-jesse) <sub>&#64;wildrose-jesse</sub> | **1** | 0 | 0 | 0 | 0 |
-| 135 | [Cashe Digital](https://github.com/worlpromo-jpg) <sub>&#64;worlpromo-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 130 | [Shifu](https://github.com/shifu-plotline) <sub>&#64;shifu-plotline</sub> | **1** | 0 | 0 | 0 | 0 |
+| 131 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
+| 132 | [Spartans](https://github.com/SpartansBetting) <sub>&#64;SpartansBetting</sub> | **1** | 0 | 0 | 0 | 1 |
+| 133 | [Sunogard](https://github.com/sunogard) <sub>&#64;sunogard</sub> | **1** | 0 | 0 | 0 | 0 |
+| 134 | [UCore Technologies](https://github.com/UCore-Technologies) <sub>&#64;UCore-Technologies</sub> | **1** | 0 | 0 | 0 | 0 |
+| 135 | [Jesse Rose](https://github.com/wildrose-jesse) <sub>&#64;wildrose-jesse</sub> | **1** | 0 | 0 | 0 | 0 |
+| 136 | [Cashe Digital](https://github.com/worlpromo-jpg) <sub>&#64;worlpromo-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1028,7 +1029,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 378 of 378 discovered developers (0 awaiting measurement).
+- **Measured:** 379 of 379 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

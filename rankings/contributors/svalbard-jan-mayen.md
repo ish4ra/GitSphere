@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;26&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 
@@ -108,11 +108,11 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/PeterBetlem"><img src="https://avatars.githubusercontent.com/u/28719452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PeterBetlem"><b>Peter</b></a><br><sub>&#64;PeterBetlem · 12 followers</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -340,10 +340,10 @@
 | 4 | [encrize](https://github.com/encrize) <sub>&#64;encrize</sub> | **2** | #4 |
 | 5 | [SimplyHero-dev](https://github.com/SimplyHero-dev) <sub>&#64;SimplyHero-dev</sub> | **2** | #6 |
 | 6 | [bue8](https://github.com/bue8) <sub>&#64;bue8</sub> | **1** | #9 |
-| 7 | [Rowan Dayton-Oxland](https://github.com/r-daytonoxland) <sub>&#64;r-daytonoxland</sub> | **1** | #21 |
-| 8 | [Pavel](https://github.com/slipeer) <sub>&#64;slipeer</sub> | **1** | #22 |
-| 9 | [Adam Joseph Zinafrazi](https://github.com/orderlychaos) <sub>&#64;orderlychaos</sub> | **1** | #27 |
-| 10 | [Mute](https://github.com/codename-mute) <sub>&#64;codename-mute</sub> | **1** | #30 |
+| 7 | [Peter](https://github.com/PeterBetlem) <sub>&#64;PeterBetlem</sub> | **1** | #10 |
+| 8 | [Rowan Dayton-Oxland](https://github.com/r-daytonoxland) <sub>&#64;r-daytonoxland</sub> | **1** | #21 |
+| 9 | [Pavel](https://github.com/slipeer) <sub>&#64;slipeer</sub> | **1** | #22 |
+| 10 | [Adam Joseph Zinafrazi](https://github.com/orderlychaos) <sub>&#64;orderlychaos</sub> | **1** | #27 |
 
 </details>
 

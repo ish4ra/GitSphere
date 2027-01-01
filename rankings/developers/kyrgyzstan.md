@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,24 +353,24 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/alxnko"><img src="https://avatars.githubusercontent.com/u/89140687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alxnko"><b>Alex Neko</b></a><br><sub>&#64;alxnko</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">17</td>
-<td><sub>Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/teimurjan"><img src="https://avatars.githubusercontent.com/u/17337276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teimurjan"><b>Teimur Gasanov</b></a><br><sub>&#64;teimurjan</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">137</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/umidzhondev"><img src="https://avatars.githubusercontent.com/u/81963255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/umidzhondev"><b>Umidjon Karabaev</b></a><br><sub>&#64;umidzhondev</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">83</td>
 <td><sub>Kyrgystan, Bishkek</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
+<td><a href="https://github.com/alxnko"><img src="https://avatars.githubusercontent.com/u/89140687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alxnko"><b>Alex Neko</b></a><br><sub>&#64;alxnko</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">17</td>
+<td><sub>Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -772,7 +772,7 @@
 | 138 | [Nurmatov](https://github.com/Matraim) <sub>&#64;Matraim</sub> | **27** | 8 | <sub>Kyrgyzstan Bishkek</sub> |
 | 139 | [Mr.Zhavlon](https://github.com/zhavlon-khamidov) <sub>&#64;zhavlon-khamidov</sub> | **26** | 27 | <sub>Kyrgyzstan</sub> |
 | 140 | [Rauf Alibakhshov](https://github.com/Alibakhshov) <sub>&#64;Alibakhshov</sub> | **26** | 21 | <sub>Naryn, Kyrgyzstan</sub> |
-| 141 | [Nurmukhammed Kalmamatov](https://github.com/chalshik) <sub>&#64;chalshik</sub> | **26** | 18 | <sub>Kyrgyzstan</sub> |
+| 141 | [Nurmukhammed Kalmamatov](https://github.com/chalshik) <sub>&#64;chalshik</sub> | **26** | 19 | <sub>Kyrgyzstan</sub> |
 | 142 | [Arzybek](https://github.com/arzybekb) <sub>&#64;arzybekb</sub> | **26** | 14 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 143 | [Omurbek Dulatov](https://github.com/oma256) <sub>&#64;oma256</sub> | **26** | 0 | <sub>Bishkek</sub> |
 | 144 | [Asadov Ahmed](https://github.com/Zoxon470) <sub>&#64;Zoxon470</sub> | **25** | 55 | <sub>Kyrgyzstan</sub> |
@@ -1669,7 +1669,7 @@
 | Bishkek | 549 | ████████ | #1 <a href="https://github.com/temirovazat">&#64;temirovazat</a> |
 | Kyrgyzstan Bishkek | 12 | ▏ | #138 <a href="https://github.com/Matraim">&#64;Matraim</a> |
 | Osh | 9 | ▏ | #7 <a href="https://github.com/nasirovx">&#64;nasirovx</a> |
-| Kyrgystan | 8 | ▏ | #50 <a href="https://github.com/umidzhondev">&#64;umidzhondev</a> |
+| Kyrgystan | 8 | ▏ | #49 <a href="https://github.com/umidzhondev">&#64;umidzhondev</a> |
 | Naryn | 6 | ▏ | #140 <a href="https://github.com/Alibakhshov">&#64;Alibakhshov</a> |
 | Bishkek Kyrgyzstan | 6 | ▏ | #365 <a href="https://github.com/mansurmabo">&#64;mansurmabo</a> |
 | Karakol | 4 | ▏ | #15 <a href="https://github.com/zhanybekovich">&#64;zhanybekovich</a> |

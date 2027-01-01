@@ -1121,10 +1121,10 @@
 | 277 | [Danil Shaymurzin](https://github.com/murka) <sub>&#64;murka</sub> | **62** | 44 | 8 | 1 | 4 |
 | 278 | [Godfrey Livumbazi](https://github.com/godfreyw53) <sub>&#64;godfreyw53</sub> | **62** | 34 | 8 | 1 | 0 |
 | 279 | [Abdulaziz Al Khater](https://github.com/abdulaziz-alkhater) <sub>&#64;abdulaziz-alkhater</sub> | **61** | 59 | 0 | 0 | 1 |
-| 280 | [Abd El-Rahman Seada](https://github.com/Aboodseada1) <sub>&#64;Aboodseada1</sub> | **61** | 53 | 0 | 0 | 1 |
-| 281 | [Akinwunmi Lateef](https://github.com/latakin) <sub>&#64;latakin</sub> | **61** | 49 | 0 | 0 | 0 |
-| 282 | [Skryvon](https://github.com/Skryvon) <sub>&#64;Skryvon</sub> | **60** | 56 | 0 | 0 | 1 |
-| 283 | [Usman Sikander](https://github.com/Offensive-Panda) <sub>&#64;Offensive-Panda</sub> | **60** | 53 | 0 | 0 | 1 |
+| 280 | [Akinwunmi Lateef](https://github.com/latakin) <sub>&#64;latakin</sub> | **61** | 49 | 0 | 0 | 0 |
+| 281 | [Skryvon](https://github.com/Skryvon) <sub>&#64;Skryvon</sub> | **60** | 56 | 0 | 0 | 1 |
+| 282 | [Usman Sikander](https://github.com/Offensive-Panda) <sub>&#64;Offensive-Panda</sub> | **60** | 53 | 0 | 0 | 1 |
+| 283 | [Abd El-Rahman Seada](https://github.com/Aboodseada1) <sub>&#64;Aboodseada1</sub> | **60** | 52 | 0 | 0 | 1 |
 | 284 | [Mohammad Sojib Hossain](https://github.com/sojibcreates-maker) <sub>&#64;sojibcreates-maker</sub> | **60** | 50 | 2 | 0 | 0 |
 | 285 | [Thouseef Hamza T P](https://github.com/thouseef-hamza) <sub>&#64;thouseef-hamza</sub> | **60** | 39 | 17 | 0 | 1 |
 | 286 | [Ameen Abdul Salam](https://github.com/ameenclick) <sub>&#64;ameenclick</sub> | **60** | 38 | 18 | 0 | 0 |
