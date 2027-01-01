@@ -1266,16 +1266,16 @@
 | 616 | [Gita Street](https://github.com/GitaStreet) <sub>&#64;GitaStreet</sub> | **68** | 0 | <sub>Denmark</sub> |
 | 617 | [Niklas Jordan](https://github.com/NiklasJordan) <sub>&#64;NiklasJordan</sub> | **67** | 103 | <sub>Denmark</sub> |
 | 618 | [Petter A. Urkedal](https://github.com/paurkedal) <sub>&#64;paurkedal</sub> | **67** | 85 | <sub>Denmark</sub> |
-| 619 | [Attila Sukosd](https://github.com/atiti) <sub>&#64;atiti</sub> | **67** | 82 | <sub>Copenhagen, Denmark</sub> |
-| 620 | [Morten Siebuhr](https://github.com/msiebuhr) <sub>&#64;msiebuhr</sub> | **67** | 66 | <sub>Denmark</sub> |
-| 621 | [Robin Madsen](https://github.com/superrob) <sub>&#64;superrob</sub> | **67** | 31 | <sub>Denmark</sub> |
-| 622 | [Prasad Talasila](https://github.com/prasadtalasila) <sub>&#64;prasadtalasila</sub> | **67** | 29 | <sub>Aarhus, Denmark</sub> |
-| 623 | [Panagiotis Antoniadis](https://github.com/PanosAntoniadis) <sub>&#64;PanosAntoniadis</sub> | **67** | 22 | <sub>Copenhagen, Denmark</sub> |
-| 624 | [Kristian Evers](https://github.com/kbevers) <sub>&#64;kbevers</sub> | **67** | 15 | <sub>Copenhagen, Denmark</sub> |
-| 625 | [Tobee&#95;GG](https://github.com/Tobee1406) <sub>&#64;Tobee1406</sub> | **67** | 14 | <sub>Denmark</sub> |
-| 626 | [Kenny Erleben](https://github.com/erleben) <sub>&#64;erleben</sub> | **67** | 13 | <sub>Denmark</sub> |
-| 627 | [Jonas Ellehauge](https://github.com/ellvtr) <sub>&#64;ellvtr</sub> | **67** | 2 | <sub>Denmark</sub> |
-| 628 | [Frede H](https://github.com/fhdk) <sub>&#64;fhdk</sub> | **66** | 303 | <sub>Denmark</sub> |
+| 619 | [Morten Siebuhr](https://github.com/msiebuhr) <sub>&#64;msiebuhr</sub> | **67** | 66 | <sub>Denmark</sub> |
+| 620 | [Robin Madsen](https://github.com/superrob) <sub>&#64;superrob</sub> | **67** | 31 | <sub>Denmark</sub> |
+| 621 | [Prasad Talasila](https://github.com/prasadtalasila) <sub>&#64;prasadtalasila</sub> | **67** | 29 | <sub>Aarhus, Denmark</sub> |
+| 622 | [Panagiotis Antoniadis](https://github.com/PanosAntoniadis) <sub>&#64;PanosAntoniadis</sub> | **67** | 22 | <sub>Copenhagen, Denmark</sub> |
+| 623 | [Kristian Evers](https://github.com/kbevers) <sub>&#64;kbevers</sub> | **67** | 15 | <sub>Copenhagen, Denmark</sub> |
+| 624 | [Tobee&#95;GG](https://github.com/Tobee1406) <sub>&#64;Tobee1406</sub> | **67** | 14 | <sub>Denmark</sub> |
+| 625 | [Kenny Erleben](https://github.com/erleben) <sub>&#64;erleben</sub> | **67** | 13 | <sub>Denmark</sub> |
+| 626 | [Jonas Ellehauge](https://github.com/ellvtr) <sub>&#64;ellvtr</sub> | **67** | 2 | <sub>Denmark</sub> |
+| 627 | [Frede H](https://github.com/fhdk) <sub>&#64;fhdk</sub> | **66** | 303 | <sub>Denmark</sub> |
+| 628 | [Attila Sukosd](https://github.com/atiti) <sub>&#64;atiti</sub> | **66** | 82 | <sub>Copenhagen, Denmark</sub> |
 | 629 | [Ratish Puduppully](https://github.com/ratishsp) <sub>&#64;ratishsp</sub> | **66** | 40 | <sub>Denmark</sub> |
 | 630 | [Martin Sohn Christensen](https://github.com/martinsohn) <sub>&#64;martinsohn</sub> | **66** | 36 | <sub>Denmark</sub> |
 | 631 | [Adam R. Jensen](https://github.com/AdamRJensen) <sub>&#64;AdamRJensen</sub> | **66** | 33 | <sub>Copenhagen, Denmark</sub> |
@@ -1479,27 +1479,27 @@
 | 821 | [Kim de Vos](https://github.com/kimdv) <sub>&#64;kimdv</sub> | **52** | 63 | <sub>Aarhus, Denmark</sub> |
 | 822 | [Peter Krull](https://github.com/peterkrull) <sub>&#64;peterkrull</sub> | **52** | 56 | <sub>Denmark</sub> |
 | 823 | [Sherry List](https://github.com/sazimi) <sub>&#64;sazimi</sub> | **52** | 51 | <sub>Copenhagen, Denmark</sub> |
-| 824 | [Ioannis Siglidis](https://github.com/ysig) <sub>&#64;ysig</sub> | **52** | 42 | <sub>Copenhagen</sub> |
-| 825 | [MadsRH](https://github.com/madsrh) <sub>&#64;madsrh</sub> | **52** | 25 | <sub>Denmark</sub> |
-| 826 | [Vlad](https://github.com/vladsandulescu) <sub>&#64;vladsandulescu</sub> | **52** | 24 | <sub>Copenhagen</sub> |
-| 827 | [Dan Okkels Brendstrup](https://github.com/bewildergeist) <sub>&#64;bewildergeist</sub> | **52** | 20 | <sub>Aarhus, Denmark</sub> |
-| 828 | [Sebastian Lauwers](https://github.com/teotwaki) <sub>&#64;teotwaki</sub> | **52** | 17 | <sub>Copenhagen, Denmark</sub> |
-| 829 | [Filipe Rodrigues](https://github.com/fmpr) <sub>&#64;fmpr</sub> | **52** | 14 | <sub>Denmark</sub> |
-| 830 | [Mads Jon Nielsen](https://github.com/firecow) <sub>&#64;firecow</sub> | **52** | 12 | <sub>Denmark</sub> |
-| 831 | [Sebastian Sbirna](https://github.com/seby-sbirna) <sub>&#64;seby-sbirna</sub> | **52** | 12 | <sub>Copenhagen, Denmark</sub> |
-| 832 | [Morten Vistisen](https://github.com/MBvisti) <sub>&#64;MBvisti</sub> | **52** | 9 | <sub>Copenhagen, Denmark</sub> |
-| 833 | [Brian Estrada](https://github.com/BrianEstrada) <sub>&#64;BrianEstrada</sub> | **52** | 6 | <sub>Copenhagen</sub> |
-| 834 | [Niklas Johansson](https://github.com/Raphexion) <sub>&#64;Raphexion</sub> | **51** | 193 | <sub>Denmark</sub> |
-| 835 | [Lars Christensen](https://github.com/larsch) <sub>&#64;larsch</sub> | **51** | 120 | <sub>Aalborg, Denmark</sub> |
-| 836 | [olebeck](https://github.com/olebeck) <sub>&#64;olebeck</sub> | **51** | 109 | <sub>Denmark</sub> |
-| 837 | [Anders Hansen](https://github.com/xiplias) <sub>&#64;xiplias</sub> | **51** | 103 | <sub>Copenhagen, Denmark</sub> |
-| 838 | [Márton Kardos](https://github.com/x-tabdeveloping) <sub>&#64;x-tabdeveloping</sub> | **51** | 86 | <sub>Aarhus, Denmark</sub> |
-| 839 | [Steffen Mogensen](https://github.com/Silverbaq) <sub>&#64;Silverbaq</sub> | **51** | 74 | <sub>Odense, Denmark</sub> |
-| 840 | [Mark Ruvald Pedersen](https://github.com/eisbaw) <sub>&#64;eisbaw</sub> | **51** | 70 | <sub>Copenhagen, Denmark</sub> |
-| 841 | [Simon Sessingø](https://github.com/skipperbent) <sub>&#64;skipperbent</sub> | **51** | 70 | <sub>Denmark</sub> |
-| 842 | [Tales Pinheiro](https://github.com/talesp) <sub>&#64;talesp</sub> | **51** | 67 | <sub>Copenhagen, Denmark</sub> |
-| 843 | [Nikolaj Løvenhardt](https://github.com/nikolajlovenhardt) <sub>&#64;nikolajlovenhardt</sub> | **51** | 61 | <sub>Copenhagen, Denmark</sub> |
-| 844 | [Michael Mortensen](https://github.com/gimlichael) <sub>&#64;gimlichael</sub> | **51** | 47 | <sub>Denmark</sub> |
+| 824 | [Michael Mortensen](https://github.com/gimlichael) <sub>&#64;gimlichael</sub> | **52** | 47 | <sub>Denmark</sub> |
+| 825 | [Ioannis Siglidis](https://github.com/ysig) <sub>&#64;ysig</sub> | **52** | 42 | <sub>Copenhagen</sub> |
+| 826 | [MadsRH](https://github.com/madsrh) <sub>&#64;madsrh</sub> | **52** | 25 | <sub>Denmark</sub> |
+| 827 | [Vlad](https://github.com/vladsandulescu) <sub>&#64;vladsandulescu</sub> | **52** | 24 | <sub>Copenhagen</sub> |
+| 828 | [Dan Okkels Brendstrup](https://github.com/bewildergeist) <sub>&#64;bewildergeist</sub> | **52** | 20 | <sub>Aarhus, Denmark</sub> |
+| 829 | [Sebastian Lauwers](https://github.com/teotwaki) <sub>&#64;teotwaki</sub> | **52** | 17 | <sub>Copenhagen, Denmark</sub> |
+| 830 | [Filipe Rodrigues](https://github.com/fmpr) <sub>&#64;fmpr</sub> | **52** | 14 | <sub>Denmark</sub> |
+| 831 | [Mads Jon Nielsen](https://github.com/firecow) <sub>&#64;firecow</sub> | **52** | 12 | <sub>Denmark</sub> |
+| 832 | [Sebastian Sbirna](https://github.com/seby-sbirna) <sub>&#64;seby-sbirna</sub> | **52** | 12 | <sub>Copenhagen, Denmark</sub> |
+| 833 | [Morten Vistisen](https://github.com/MBvisti) <sub>&#64;MBvisti</sub> | **52** | 9 | <sub>Copenhagen, Denmark</sub> |
+| 834 | [Brian Estrada](https://github.com/BrianEstrada) <sub>&#64;BrianEstrada</sub> | **52** | 6 | <sub>Copenhagen</sub> |
+| 835 | [Niklas Johansson](https://github.com/Raphexion) <sub>&#64;Raphexion</sub> | **51** | 193 | <sub>Denmark</sub> |
+| 836 | [Lars Christensen](https://github.com/larsch) <sub>&#64;larsch</sub> | **51** | 120 | <sub>Aalborg, Denmark</sub> |
+| 837 | [olebeck](https://github.com/olebeck) <sub>&#64;olebeck</sub> | **51** | 109 | <sub>Denmark</sub> |
+| 838 | [Anders Hansen](https://github.com/xiplias) <sub>&#64;xiplias</sub> | **51** | 103 | <sub>Copenhagen, Denmark</sub> |
+| 839 | [Márton Kardos](https://github.com/x-tabdeveloping) <sub>&#64;x-tabdeveloping</sub> | **51** | 86 | <sub>Aarhus, Denmark</sub> |
+| 840 | [Steffen Mogensen](https://github.com/Silverbaq) <sub>&#64;Silverbaq</sub> | **51** | 74 | <sub>Odense, Denmark</sub> |
+| 841 | [Mark Ruvald Pedersen](https://github.com/eisbaw) <sub>&#64;eisbaw</sub> | **51** | 70 | <sub>Copenhagen, Denmark</sub> |
+| 842 | [Simon Sessingø](https://github.com/skipperbent) <sub>&#64;skipperbent</sub> | **51** | 70 | <sub>Denmark</sub> |
+| 843 | [Tales Pinheiro](https://github.com/talesp) <sub>&#64;talesp</sub> | **51** | 67 | <sub>Copenhagen, Denmark</sub> |
+| 844 | [Nikolaj Løvenhardt](https://github.com/nikolajlovenhardt) <sub>&#64;nikolajlovenhardt</sub> | **51** | 61 | <sub>Copenhagen, Denmark</sub> |
 | 845 | [Martin Hejnfelt](https://github.com/skumlos) <sub>&#64;skumlos</sub> | **51** | 45 | <sub>Denmark</sub> |
 | 846 | [Cauli Ziani](https://github.com/cauli) <sub>&#64;cauli</sub> | **51** | 40 | <sub>Denmark</sub> |
 | 847 | [Kenneth Rose](https://github.com/krose) <sub>&#64;krose</sub> | **51** | 39 | <sub>Copenhagen, Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

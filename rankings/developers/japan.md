@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/hoshinolina"><img src="https://avatars.githubusercontent.com/u/102031928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoshinolina"><b>Hoshino Lina</b></a><br><sub>&#64;hoshinolina</sub></td>
-<td align="right"><b>4,170</b></td>
+<td align="right"><b>4,169</b></td>
 <td align="right">54</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -909,7 +909,7 @@
 | 267 | [Sutou Kouhei](https://github.com/kou) <sub>&#64;kou</sub> | **644** | 449 | <sub>Tokyo, Japan</sub> |
 | 268 | [hadashiA](https://github.com/hadashiA) <sub>&#64;hadashiA</sub> | **642** | 136 | <sub>Japan</sub> |
 | 269 | [uhyo](https://github.com/uhyo) <sub>&#64;uhyo</sub> | **639** | 233 | <sub>Tokyo</sub> |
-| 270 | [lovyan03](https://github.com/lovyan03) <sub>&#64;lovyan03</sub> | **634** | 51 | <sub>Japan</sub> |
+| 270 | [lovyan03](https://github.com/lovyan03) <sub>&#64;lovyan03</sub> | **635** | 51 | <sub>Japan</sub> |
 | 271 | [Dream Hunter](https://github.com/dreamhunter2333) <sub>&#64;dreamhunter2333</sub> | **628** | 123 | <sub>Tokyo</sub> |
 | 272 | [CJ](https://github.com/cj1128) <sub>&#64;cj1128</sub> | **627** | 85 | <sub>Tokyo, Japan</sub> |
 | 273 | [Shunsuke Suzuki](https://github.com/suzuki-shunsuke) <sub>&#64;suzuki-shunsuke</sub> | **626** | 515 | <sub>Tokyo, Japan</sub> |
@@ -1348,9 +1348,9 @@
 | 698 | [masarakki](https://github.com/masarakki) <sub>&#64;masarakki</sub> | **302** | 84 | <sub>Tokyo, JP</sub> |
 | 699 | [MizuhoAOKI](https://github.com/MizuhoAOKI) <sub>&#64;MizuhoAOKI</sub> | **302** | 33 | <sub>Tsukuba, Japan</sub> |
 | 700 | [Kengo Nakajima](https://github.com/kengonakajima) <sub>&#64;kengonakajima</sub> | **301** | 246 | <sub>Toyama</sub> |
-| 701 | [Akinori Nakajima](https://github.com/atyenoria) <sub>&#64;atyenoria</sub> | **301** | 222 | <sub>Tokyo</sub> |
-| 702 | [Arisu Tachibana](https://github.com/aliceinwire) <sub>&#64;aliceinwire</sub> | **301** | 202 | <sub>Tokyo,Japan</sub> |
-| 703 | [Seth Robinson](https://github.com/SethRobinson) <sub>&#64;SethRobinson</sub> | **301** | 44 | <sub>Japan</sub> |
+| 701 | [Arisu Tachibana](https://github.com/aliceinwire) <sub>&#64;aliceinwire</sub> | **301** | 202 | <sub>Tokyo,Japan</sub> |
+| 702 | [Seth Robinson](https://github.com/SethRobinson) <sub>&#64;SethRobinson</sub> | **301** | 44 | <sub>Japan</sub> |
+| 703 | [Akinori Nakajima](https://github.com/atyenoria) <sub>&#64;atyenoria</sub> | **300** | 222 | <sub>Tokyo</sub> |
 | 704 | [Mark Karpelès](https://github.com/MagicalTux) <sub>&#64;MagicalTux</sub> | **300** | 109 | <sub>Tokyo, Japan</sub> |
 | 705 | [Mounir IDRASSI](https://github.com/idrassi) <sub>&#64;idrassi</sub> | **300** | 80 | <sub>Japan</sub> |
 | 706 | [Rine Amakawa](https://github.com/Misaka13514) <sub>&#64;Misaka13514</sub> | **300** | 43 | <sub>Asia/Tokyo</sub> |

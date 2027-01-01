@@ -1049,8 +1049,8 @@
 | 407 | [Zakaria Ahmed Mahad](https://github.com/ENG-MAXAAD) <sub>&#64;ENG-MAXAAD</sub> | **5** | 23 | <sub>Mogadishu-somalia</sub> |
 | 408 | [ibrahim ahmed abdirahman](https://github.com/ibrahim-ahmed-5280) <sub>&#64;ibrahim-ahmed-5280</sub> | **5** | 23 | <sub>Somalia</sub> |
 | 409 | [Mohamed Jayte](https://github.com/maxamedjayte) <sub>&#64;maxamedjayte</sub> | **5** | 23 | <sub>Mogadishu</sub> |
-| 410 | [Mohamed Bashir Ali](https://github.com/mohabashir17) <sub>&#64;mohabashir17</sub> | **5** | 20 | <sub>Mogadishu, Somalia</sub> |
-| 411 | [Deko Ahmed Mohamed](https://github.com/Deeqa-goodax) <sub>&#64;Deeqa-goodax</sub> | **5** | 19 | <sub>mogadishu somalia</sub> |
+| 410 | [Deko Ahmed Mohamed](https://github.com/Deeqa-goodax) <sub>&#64;Deeqa-goodax</sub> | **5** | 20 | <sub>mogadishu somalia</sub> |
+| 411 | [Mohamed Bashir Ali](https://github.com/mohabashir17) <sub>&#64;mohabashir17</sub> | **5** | 20 | <sub>Mogadishu, Somalia</sub> |
 | 412 | [Ahmed Adam Isak](https://github.com/engisak) <sub>&#64;engisak</sub> | **5** | 19 | <sub>Somalia</sub> |
 | 413 | [murtesa](https://github.com/Murtesa-developer) <sub>&#64;Murtesa-developer</sub> | **5** | 19 | <sub>somalia</sub> |
 | 414 | [Ahmed Buubiye](https://github.com/Buubiye) <sub>&#64;Buubiye</sub> | **5** | 18 | <sub>Somalia</sub> |
@@ -1204,9 +1204,9 @@
 | 554 | [Brahim](https://github.com/braahimow) <sub>&#64;braahimow</sub> | **3** | 19 | <sub>Somalia</sub> |
 | 555 | [Mohamed Abdullahi Mohamed](https://github.com/MohamedJowhar) <sub>&#64;MohamedJowhar</sub> | **3** | 19 | <sub>Mogadisho-Somalia</sub> |
 | 556 | [Ayman Tech](https://github.com/aymantech1) <sub>&#64;aymantech1</sub> | **3** | 18 | <sub>Street Number 2 252 Hargeisa, S…</sub> |
-| 557 | [Abdinasir Abdalla Tamhiid](https://github.com/Tamhiid) <sub>&#64;Tamhiid</sub> | **3** | 18 | <sub>Somalia</sub> |
-| 558 | [Amed](https://github.com/amed-elmi-dev) <sub>&#64;amed-elmi-dev</sub> | **3** | 17 | <sub>Mogadishu, Somalia</sub> |
-| 559 | [Musab digale](https://github.com/digale252) <sub>&#64;digale252</sub> | **3** | 17 | <sub>somalia/mogadisho</sub> |
+| 557 | [Musab digale](https://github.com/digale252) <sub>&#64;digale252</sub> | **3** | 18 | <sub>somalia/mogadisho</sub> |
+| 558 | [Abdinasir Abdalla Tamhiid](https://github.com/Tamhiid) <sub>&#64;Tamhiid</sub> | **3** | 18 | <sub>Somalia</sub> |
+| 559 | [Amed](https://github.com/amed-elmi-dev) <sub>&#64;amed-elmi-dev</sub> | **3** | 17 | <sub>Mogadishu, Somalia</sub> |
 | 560 | [Yakub Ahmed Yakub](https://github.com/yakubahmed) <sub>&#64;yakubahmed</sub> | **3** | 17 | <sub>Somalia</sub> |
 | 561 | [Mohamed Yousuf Hussein](https://github.com/6302Mohamed) <sub>&#64;6302Mohamed</sub> | **3** | 16 | <sub>Hargeisa, Somalia</sub> |
 | 562 | [Eng Abdirahman Dahir](https://github.com/Abdirahman-git) <sub>&#64;Abdirahman-git</sub> | **3** | 16 | <sub>Bakaaro, Banadir, Mogadishu, So…</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,533 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,532 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

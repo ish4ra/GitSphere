@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/spin311"><img src="https://avatars.githubusercontent.com/u/79504899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spin311"><b>Svit Spindler</b></a><br><sub>&#64;spin311</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">26</td>
+<td><sub>Ljubljana, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/KrofDrakula"><img src="https://avatars.githubusercontent.com/u/112161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrofDrakula"><b>Klemen Slavič</b></a><br><sub>&#64;KrofDrakula</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">32</td>
 <td><sub>Ljubljana, SI</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/spin311"><img src="https://avatars.githubusercontent.com/u/79504899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spin311"><b>Svit Spindler</b></a><br><sub>&#64;spin311</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">26</td>
-<td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -1350,10 +1350,10 @@
 | 700 | [Ivan Ivashnev](https://github.com/ivashnyov) <sub>&#64;ivashnyov</sub> | **11** | 20 | <sub>Slovenia</sub> |
 | 701 | [Jan Vasiljevič](https://github.com/janvasiljevic) <sub>&#64;janvasiljevic</sub> | **11** | 20 | <sub>Tolmin, Slovenia</sub> |
 | 702 | [Rene Potočnik](https://github.com/RenePotocnik) <sub>&#64;RenePotocnik</sub> | **11** | 20 | <sub>Slovenia</sub> |
-| 703 | [Mitja Šlenc](https://github.com/mslenc) <sub>&#64;mslenc</sub> | **11** | 18 | <sub>Ljubljana, Slovenia</sub> |
-| 704 | [Uros Trebec](https://github.com/failedguidedog) <sub>&#64;failedguidedog</sub> | **11** | 16 | <sub>Slovenia</sub> |
-| 705 | [Urban Krepel](https://github.com/urbankrepel) <sub>&#64;urbankrepel</sub> | **11** | 16 | <sub>Slovenija</sub> |
-| 706 | [Matej Škvarč](https://github.com/mskvarc) <sub>&#64;mskvarc</sub> | **11** | 15 | <sub>Ljubljana, Slovenia</sub> |
+| 703 | [Matej Škvarč](https://github.com/mskvarc) <sub>&#64;mskvarc</sub> | **11** | 19 | <sub>Ljubljana, Slovenia</sub> |
+| 704 | [Mitja Šlenc](https://github.com/mslenc) <sub>&#64;mslenc</sub> | **11** | 18 | <sub>Ljubljana, Slovenia</sub> |
+| 705 | [Uros Trebec](https://github.com/failedguidedog) <sub>&#64;failedguidedog</sub> | **11** | 16 | <sub>Slovenia</sub> |
+| 706 | [Urban Krepel](https://github.com/urbankrepel) <sub>&#64;urbankrepel</sub> | **11** | 16 | <sub>Slovenija</sub> |
 | 707 | [Marko](https://github.com/marko-medvesek) <sub>&#64;marko-medvesek</sub> | **11** | 14 | <sub>Slovenija, Ljubljana</sub> |
 | 708 | [Jure Stepišnik](https://github.com/Sahtair) <sub>&#64;Sahtair</sub> | **11** | 14 | <sub>Slovenia</sub> |
 | 709 | [Matic Vrenko](https://github.com/vrenko007) <sub>&#64;vrenko007</sub> | **11** | 14 | <sub>Ljubljana, Slovenia</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,248 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 161 of 220 in round 1.
+- Organizations are excluded. 2,247 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 164 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

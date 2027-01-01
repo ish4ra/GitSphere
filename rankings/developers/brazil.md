@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/arthurspk"><img src="https://avatars.githubusercontent.com/u/70382532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurspk"><b>Arthur Coutinho</b></a><br><sub>&#64;arthurspk</sub></td>
-<td align="right"><b>10,082</b></td>
+<td align="right"><b>10,080</b></td>
 <td align="right">176</td>
 <td><sub>Alagoas, Brazil</sub></td>
 </tr>
@@ -896,7 +896,7 @@
 | 254 | [Diogo Moretti](https://github.com/diogomoretti) <sub>&#64;diogomoretti</sub> | **1,038** | 38 | <sub>Brazil</sub> |
 | 255 | [kaue](https://github.com/kaue) <sub>&#64;kaue</sub> | **1,037** | 91 | <sub>São Paulo - Brazil</sub> |
 | 256 | [L. Pereira](https://github.com/lpereira) <sub>&#64;lpereira</sub> | **1,029** | 97 | <sub>Brazil</sub> |
-| 257 | [Daiane Santos](https://github.com/wh0isdxk) <sub>&#64;wh0isdxk</sub> | **1,027** | 82 | <sub>Brazil</sub> |
+| 257 | [Daiane Santos](https://github.com/wh0isdxk) <sub>&#64;wh0isdxk</sub> | **1,026** | 82 | <sub>Brazil</sub> |
 | 258 | [Jhonatan de Souza](https://github.com/Jhonatan-de-Souza) <sub>&#64;Jhonatan-de-Souza</sub> | **1,025** | 23 | <sub>SC, Brasil</sub> |
 | 259 | [Jackson Pires](https://github.com/jacksonpires) <sub>&#64;jacksonpires</sub> | **1,019** | 128 | <sub>Recife / PE</sub> |
 | 260 | [William Oliveira](https://github.com/gnuwilliam) <sub>&#64;gnuwilliam</sub> | **1,016** | 114 | <sub>Brazil</sub> |

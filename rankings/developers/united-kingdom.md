@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/ept"><img src="https://avatars.githubusercontent.com/u/27544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ept"><b>Martin Kleppmann</b></a><br><sub>&#64;ept</sub></td>
-<td align="right"><b>6,821</b></td>
+<td align="right"><b>6,823</b></td>
 <td align="right">102</td>
 <td><sub>Cambridge, UK</sub></td>
 </tr>
@@ -959,7 +959,7 @@
 | 317 | [Tom White](https://github.com/tomwhite) <sub>&#64;tomwhite</sub> | **994** | 247 | <sub>Wales, UK</sub> |
 | 318 | [Jeremy Ruston](https://github.com/Jermolene) <sub>&#64;Jermolene</sub> | **990** | 32 | <sub>Oxford, UK</sub> |
 | 319 | [David Burns](https://github.com/AutomatedTester) <sub>&#64;AutomatedTester</sub> | **989** | 163 | <sub>Bournemouth, England</sub> |
-| 320 | [Alfie CG](https://github.com/alfiecg24) <sub>&#64;alfiecg24</sub> | **987** | 34 | <sub>United Kingdom</sub> |
+| 320 | [Alfie CG](https://github.com/alfiecg24) <sub>&#64;alfiecg24</sub> | **989** | 34 | <sub>United Kingdom</sub> |
 | 321 | [Scott Spence](https://github.com/spences10) <sub>&#64;spences10</sub> | **984** | 291 | <sub>London, United Kingdom</sub> |
 | 322 | [Miles Sabin](https://github.com/milessabin) <sub>&#64;milessabin</sub> | **984** | 91 | <sub>Brighton, UK</sub> |
 | 323 | [Alex McLean](https://github.com/yaxu) <sub>&#64;yaxu</sub> | **980** | 152 | <sub>Sheffield, UK</sub> |
@@ -1542,8 +1542,8 @@
 | 884 | [Sangiorgio](https://github.com/sangiorgiovba) <sub>&#64;sangiorgiovba</sub> | **427** | 66 | <sub>UK</sub> |
 | 885 | [Jamie Matthews](https://github.com/j4mie) <sub>&#64;j4mie</sub> | **427** | 56 | <sub>Sussex, UK</sub> |
 | 886 | [Matthew Brett](https://github.com/matthew-brett) <sub>&#64;matthew-brett</sub> | **426** | 598 | <sub>Birmingham, UK</sub> |
-| 887 | [Tammie Lister](https://github.com/karmatosed) <sub>&#64;karmatosed</sub> | **426** | 35 | <sub>United Kingdom</sub> |
-| 888 | [Jeremy Yallop](https://github.com/yallop) <sub>&#64;yallop</sub> | **425** | 218 | <sub>Cambridge, UK</sub> |
+| 887 | [Jeremy Yallop](https://github.com/yallop) <sub>&#64;yallop</sub> | **426** | 218 | <sub>Cambridge, UK</sub> |
+| 888 | [Tammie Lister](https://github.com/karmatosed) <sub>&#64;karmatosed</sub> | **426** | 35 | <sub>United Kingdom</sub> |
 | 889 | [Paul Blundell](https://github.com/blundell) <sub>&#64;blundell</sub> | **425** | 121 | <sub>UK</sub> |
 | 890 | [Luo Mai](https://github.com/luomai) <sub>&#64;luomai</sub> | **425** | 13 | <sub>United Kingdom</sub> |
 | 891 | [Jukka Lehtosalo](https://github.com/JukkaL) <sub>&#64;JukkaL</sub> | **425** | 10 | <sub>Cambridge, UK</sub> |

@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/bitomaxsp"><img src="https://avatars.githubusercontent.com/u/866806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bitomaxsp"><b>Dmitry</b></a><br><sub>&#64;bitomaxsp · 15 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">54</td>
+<td align="right"><b>189</b></td>
+<td align="right">53</td>
 <td align="right">43</td>
-<td align="right">92</td>
+<td align="right">91</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -171,7 +171,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Dmitry](https://github.com/bitomaxsp) <sub>&#64;bitomaxsp</sub> | **92** | #4 |
+| 🥇 | [Dmitry](https://github.com/bitomaxsp) <sub>&#64;bitomaxsp</sub> | **91** | #4 |
 
 </details>
 

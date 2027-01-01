@@ -1384,13 +1384,13 @@
 | 532 | [Nikola](https://github.com/NikolaM4) <sub>&#64;NikolaM4</sub> | **64** | 45 | 5 | 4 | 7 |
 | 533 | [Klemen Plestenjak](https://github.com/KlemenPl) <sub>&#64;KlemenPl</sub> | **62** | 60 | 0 | 0 | 1 |
 | 534 | [Taja Kuzman Pungeršek](https://github.com/TajaKuzman) <sub>&#64;TajaKuzman</sub> | **62** | 56 | 0 | 1 | 0 |
-| 535 | [k.et](https://github.com/etiank) <sub>&#64;etiank</sub> | **61** | 59 | 0 | 0 | 0 |
-| 536 | [Neža Pajek Arambašič](https://github.com/nezapajek) <sub>&#64;nezapajek</sub> | **61** | 57 | 0 | 0 | 1 |
-| 537 | [Red Mamba](https://github.com/rmamba) <sub>&#64;rmamba</sub> | **61** | 52 | 5 | 0 | 0 |
-| 538 | [Rok Mohar](https://github.com/rokmohar) <sub>&#64;rokmohar</sub> | **61** | 51 | 5 | 2 | 1 |
-| 539 | [Barbara Pušnar](https://github.com/barbarapusnar) <sub>&#64;barbarapusnar</sub> | **61** | 50 | 4 | 0 | 0 |
-| 540 | [Shadrach Mensah](https://github.com/codesworth) <sub>&#64;codesworth</sub> | **61** | 50 | 5 | 0 | 0 |
-| 541 | [Klemen Skerbiš](https://github.com/aha999) <sub>&#64;aha999</sub> | **61** | 1 | 0 | 0 | 60 |
+| 535 | [Klemen Skerbiš](https://github.com/aha999) <sub>&#64;aha999</sub> | **62** | 1 | 0 | 0 | 61 |
+| 536 | [k.et](https://github.com/etiank) <sub>&#64;etiank</sub> | **61** | 59 | 0 | 0 | 0 |
+| 537 | [Neža Pajek Arambašič](https://github.com/nezapajek) <sub>&#64;nezapajek</sub> | **61** | 57 | 0 | 0 | 1 |
+| 538 | [Red Mamba](https://github.com/rmamba) <sub>&#64;rmamba</sub> | **61** | 52 | 5 | 0 | 0 |
+| 539 | [Rok Mohar](https://github.com/rokmohar) <sub>&#64;rokmohar</sub> | **61** | 51 | 5 | 2 | 1 |
+| 540 | [Barbara Pušnar](https://github.com/barbarapusnar) <sub>&#64;barbarapusnar</sub> | **61** | 50 | 4 | 0 | 0 |
+| 541 | [Shadrach Mensah](https://github.com/codesworth) <sub>&#64;codesworth</sub> | **61** | 50 | 5 | 0 | 0 |
 | 542 | [Miha Čančula](https://github.com/Noughmad) <sub>&#64;Noughmad</sub> | **60** | 59 | 0 | 0 | 0 |
 | 543 | [Mitja Pagon](https://github.com/sect2k) <sub>&#64;sect2k</sub> | **60** | 54 | 6 | 0 | 0 |
 | 544 | [DarkDaVinci](https://github.com/DarkDaVinci) <sub>&#64;DarkDaVinci</sub> | **60** | 39 | 15 | 0 | 0 |
@@ -1586,13 +1586,13 @@
 | 734 | [Demir Halilbašić](https://github.com/demirhalilbasic) <sub>&#64;demirhalilbasic</sub> | **26** | 19 | 0 | 0 | 0 |
 | 735 | [Matevz Leskovsek](https://github.com/mleskovsek) <sub>&#64;mleskovsek</sub> | **26** | 18 | 0 | 0 | 2 |
 | 736 | [Davor Ornik](https://github.com/davorornik) <sub>&#64;davorornik</sub> | **26** | 2 | 13 | 3 | 2 |
-| 737 | [Jernej Jevšenak](https://github.com/jernejjevsenak) <sub>&#64;jernejjevsenak</sub> | **25** | 24 | 0 | 0 | 0 |
-| 738 | [vvidmar](https://github.com/vidmarv) <sub>&#64;vidmarv</sub> | **25** | 24 | 0 | 0 | 0 |
-| 739 | [Miha Lukšič](https://github.com/mluksic) <sub>&#64;mluksic</sub> | **25** | 23 | 0 | 0 | 0 |
-| 740 | [Urban Županić](https://github.com/urbanAspect) <sub>&#64;urbanAspect</sub> | **25** | 21 | 0 | 0 | 0 |
-| 741 | [Peter Valencic](https://github.com/petervalencic) <sub>&#64;petervalencic</sub> | **25** | 19 | 0 | 0 | 0 |
-| 742 | [Igor Milavec](https://github.com/IgorMilavec) <sub>&#64;IgorMilavec</sub> | **25** | 3 | 9 | 0 | 7 |
-| 743 | [Gregor Alič](https://github.com/gregora) <sub>&#64;gregora</sub> | **24** | 24 | 0 | 0 | 0 |
+| 737 | [Gregor Alič](https://github.com/gregora) <sub>&#64;gregora</sub> | **25** | 25 | 0 | 0 | 0 |
+| 738 | [Jernej Jevšenak](https://github.com/jernejjevsenak) <sub>&#64;jernejjevsenak</sub> | **25** | 24 | 0 | 0 | 0 |
+| 739 | [vvidmar](https://github.com/vidmarv) <sub>&#64;vidmarv</sub> | **25** | 24 | 0 | 0 | 0 |
+| 740 | [Miha Lukšič](https://github.com/mluksic) <sub>&#64;mluksic</sub> | **25** | 23 | 0 | 0 | 0 |
+| 741 | [Urban Županić](https://github.com/urbanAspect) <sub>&#64;urbanAspect</sub> | **25** | 21 | 0 | 0 | 0 |
+| 742 | [Peter Valencic](https://github.com/petervalencic) <sub>&#64;petervalencic</sub> | **25** | 19 | 0 | 0 | 0 |
+| 743 | [Igor Milavec](https://github.com/IgorMilavec) <sub>&#64;IgorMilavec</sub> | **25** | 3 | 9 | 0 | 7 |
 | 744 | [Tikei Radovac](https://github.com/t1k3i) <sub>&#64;t1k3i</sub> | **24** | 24 | 0 | 0 | 0 |
 | 745 | [Jovana Jovanovska](https://github.com/jovanovskajovana) <sub>&#64;jovanovskajovana</sub> | **24** | 23 | 0 | 0 | 0 |
 | 746 | [Ziga Besal](https://github.com/ekranac) <sub>&#64;ekranac</sub> | **24** | 22 | 0 | 0 | 0 |
@@ -1921,10 +1921,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,441 of 2,248 discovered developers (807 awaiting measurement).
+- **Measured:** 1,441 of 2,247 discovered developers (806 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 161 of 220 in round 1.
+- **Location discovery:** term 164 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

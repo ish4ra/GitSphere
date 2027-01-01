@@ -1467,11 +1467,11 @@
 | 809 | [Helio](https://github.com/Helio2007) <sub>&#64;Helio2007</sub> | **2** | 14 | <sub>Tirana</sub> |
 | 810 | [Klevis Dervishi](https://github.com/klevi05) <sub>&#64;klevi05</sub> | **2** | 14 | <sub>Albania, Tirana</sub> |
 | 811 | [Sara Petro](https://github.com/sarapetro) <sub>&#64;sarapetro</sub> | **2** | 14 | <sub>Tirana, Albania</sub> |
-| 812 | [Denald Metuku](https://github.com/DenaldM) <sub>&#64;DenaldM</sub> | **2** | 13 | <sub>Albania</sub> |
-| 813 | [Misen Kashari](https://github.com/kashari) <sub>&#64;kashari</sub> | **2** | 13 | <sub>Tirana</sub> |
-| 814 | [Kristi](https://github.com/kristi000) <sub>&#64;kristi000</sub> | **2** | 13 | <sub>Tirana, Albania</sub> |
-| 815 | [Parjon Terpollari](https://github.com/oniwebdesigner) <sub>&#64;oniwebdesigner</sub> | **2** | 13 | <sub>Tirana, Albania</sub> |
-| 816 | [xhuliodo](https://github.com/xhuliodo) <sub>&#64;xhuliodo</sub> | **2** | 13 | <sub>Albania</sub> |
+| 812 | [xhuliodo](https://github.com/xhuliodo) <sub>&#64;xhuliodo</sub> | **2** | 14 | <sub>Albania</sub> |
+| 813 | [Denald Metuku](https://github.com/DenaldM) <sub>&#64;DenaldM</sub> | **2** | 13 | <sub>Albania</sub> |
+| 814 | [Misen Kashari](https://github.com/kashari) <sub>&#64;kashari</sub> | **2** | 13 | <sub>Tirana</sub> |
+| 815 | [Kristi](https://github.com/kristi000) <sub>&#64;kristi000</sub> | **2** | 13 | <sub>Tirana, Albania</sub> |
+| 816 | [Parjon Terpollari](https://github.com/oniwebdesigner) <sub>&#64;oniwebdesigner</sub> | **2** | 13 | <sub>Tirana, Albania</sub> |
 | 817 | [Brus Hoxha](https://github.com/bhoxha21) <sub>&#64;bhoxha21</sub> | **2** | 12 | <sub>Tirana</sub> |
 | 818 | [Erald Haklaj](https://github.com/eraldhaklaj) <sub>&#64;eraldhaklaj</sub> | **2** | 12 | <sub>Albania, Tirane</sub> |
 | 819 | [Jared Fontaine](https://github.com/jaredfontaine2002) <sub>&#64;jaredfontaine2002</sub> | **2** | 12 | <sub>Saranda, Albania</sub> |

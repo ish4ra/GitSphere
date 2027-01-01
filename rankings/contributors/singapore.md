@@ -990,19 +990,19 @@
 | 154 | [Chris Owen](https://github.com/chrisjowen) <sub>&#64;chrisjowen</sub> | **1,527** | 830 | 610 | 1 | 56 |
 | 155 | [Tan Yeong Sheng](https://github.com/yeongsheng-tan) <sub>&#64;yeongsheng-tan</sub> | **1,489** | 1,480 | 6 | 0 | 1 |
 | 156 | [Pinardy](https://github.com/pinardy) <sub>&#64;pinardy</sub> | **1,472** | 1,104 | 335 | 3 | 0 |
-| 157 | [Hu Bowen](https://github.com/notbowen) <sub>&#64;notbowen</sub> | **1,462** | 1,438 | 3 | 0 | 0 |
-| 158 | [Chuong Ho](https://github.com/chuongmep) <sub>&#64;chuongmep</sub> | **1,456** | 1,036 | 373 | 0 | 30 |
-| 159 | [Khoa Le](https://github.com/ldakhoa) <sub>&#64;ldakhoa</sub> | **1,450** | 1,105 | 332 | 5 | 0 |
-| 160 | [CMLiussss](https://github.com/cmliu) <sub>&#64;cmliu</sub> | **1,438** | 1,206 | 217 | 0 | 1 |
-| 161 | [Auxten Wang](https://github.com/auxten) <sub>&#64;auxten</sub> | **1,431** | 1,219 | 80 | 7 | 114 |
-| 162 | [缘生](https://github.com/ysicing) <sub>&#64;ysicing</sub> | **1,428** | 1,386 | 22 | 1 | 10 |
-| 163 | [Denis Kopyrin](https://github.com/aglab2) <sub>&#64;aglab2</sub> | **1,425** | 1,317 | 64 | 16 | 5 |
-| 164 | [irfan](https://github.com/irfancode) <sub>&#64;irfancode</sub> | **1,418** | 1,367 | 0 | 0 | 0 |
-| 165 | [U-Zyn Chua](https://github.com/uzyn) <sub>&#64;uzyn</sub> | **1,410** | 950 | 263 | 178 | 13 |
-| 166 | [Peter Lee](https://github.com/peterxcli) <sub>&#64;peterxcli</sub> | **1,408** | 555 | 356 | 257 | 205 |
-| 167 | [t0saki](https://github.com/t0saki) <sub>&#64;t0saki</sub> | **1,405** | 616 | 388 | 321 | 24 |
-| 168 | [Bach Le](https://github.com/bullno1) <sub>&#64;bullno1</sub> | **1,387** | 1,239 | 122 | 4 | 3 |
-| 169 | [Duc Mai](https://github.com/maitrungduc1410) <sub>&#64;maitrungduc1410</sub> | **1,385** | 1,328 | 10 | 0 | 5 |
+| 157 | [Duc Mai](https://github.com/maitrungduc1410) <sub>&#64;maitrungduc1410</sub> | **1,470** | 1,412 | 11 | 0 | 4 |
+| 158 | [Hu Bowen](https://github.com/notbowen) <sub>&#64;notbowen</sub> | **1,462** | 1,438 | 3 | 0 | 0 |
+| 159 | [Chuong Ho](https://github.com/chuongmep) <sub>&#64;chuongmep</sub> | **1,456** | 1,036 | 373 | 0 | 30 |
+| 160 | [Khoa Le](https://github.com/ldakhoa) <sub>&#64;ldakhoa</sub> | **1,450** | 1,105 | 332 | 5 | 0 |
+| 161 | [CMLiussss](https://github.com/cmliu) <sub>&#64;cmliu</sub> | **1,438** | 1,206 | 217 | 0 | 1 |
+| 162 | [Auxten Wang](https://github.com/auxten) <sub>&#64;auxten</sub> | **1,431** | 1,219 | 80 | 7 | 114 |
+| 163 | [缘生](https://github.com/ysicing) <sub>&#64;ysicing</sub> | **1,428** | 1,386 | 22 | 1 | 10 |
+| 164 | [Denis Kopyrin](https://github.com/aglab2) <sub>&#64;aglab2</sub> | **1,425** | 1,317 | 64 | 16 | 5 |
+| 165 | [irfan](https://github.com/irfancode) <sub>&#64;irfancode</sub> | **1,418** | 1,367 | 0 | 0 | 0 |
+| 166 | [U-Zyn Chua](https://github.com/uzyn) <sub>&#64;uzyn</sub> | **1,410** | 950 | 263 | 178 | 13 |
+| 167 | [Peter Lee](https://github.com/peterxcli) <sub>&#64;peterxcli</sub> | **1,408** | 555 | 356 | 257 | 205 |
+| 168 | [t0saki](https://github.com/t0saki) <sub>&#64;t0saki</sub> | **1,405** | 616 | 388 | 321 | 24 |
+| 169 | [Bach Le](https://github.com/bullno1) <sub>&#64;bullno1</sub> | **1,387** | 1,239 | 122 | 4 | 3 |
 | 170 | [Agrim Singh](https://github.com/agrimsingh) <sub>&#64;agrimsingh</sub> | **1,377** | 1,265 | 54 | 0 | 20 |
 | 171 | [xXValhallaXx](https://github.com/xXValhallaCoderXx) <sub>&#64;xXValhallaCoderXx</sub> | **1,371** | 1,186 | 157 | 10 | 0 |
 | 172 | [Daniel A.](https://github.com/dreth) <sub>&#64;dreth</sub> | **1,361** | 1,223 | 126 | 0 | 1 |
@@ -1262,16 +1262,16 @@
 | 418 | [Joshua Le](https://github.com/joshuavaple) <sub>&#64;joshuavaple</sub> | **368** | 340 | 17 | 0 | 0 |
 | 419 | [Manuel Rigger](https://github.com/mrigger) <sub>&#64;mrigger</sub> | **368** | 281 | 42 | 35 | 9 |
 | 420 | [IoTThinks](https://github.com/IoTThinks) <sub>&#64;IoTThinks</sub> | **366** | 278 | 35 | 23 | 3 |
-| 421 | [sheng gao](https://github.com/aigaosheng) <sub>&#64;aigaosheng</sub> | **364** | 337 | 8 | 0 | 0 |
-| 422 | [Yanlong Wang](https://github.com/nomagick) <sub>&#64;nomagick</sub> | **362** | 327 | 10 | 12 | 2 |
-| 423 | [Fuchun Zhang](https://github.com/ahfuzhang) <sub>&#64;ahfuzhang</sub> | **361** | 325 | 5 | 0 | 7 |
-| 424 | [Thet Pine](https://github.com/Thet9354) <sub>&#64;Thet9354</sub> | **360** | 318 | 20 | 7 | 1 |
-| 425 | [SakuraEntropia](https://github.com/SakuraEntropia) <sub>&#64;SakuraEntropia</sub> | **360** | 276 | 5 | 1 | 0 |
-| 426 | [George Ng](https://github.com/just4jc) <sub>&#64;just4jc</sub> | **360** | 4 | 355 | 0 | 0 |
-| 427 | [dipesh&#95;sukhani](https://github.com/amateur-dev) <sub>&#64;amateur-dev</sub> | **357** | 332 | 7 | 0 | 6 |
-| 428 | [Antonio Yang](https://github.com/yanganto) <sub>&#64;yanganto</sub> | **357** | 238 | 88 | 11 | 4 |
-| 429 | [Ashley Ignatius Yeo](https://github.com/AshIgnYeo) <sub>&#64;AshIgnYeo</sub> | **356** | 339 | 12 | 0 | 0 |
-| 430 | [undefeated&#95;](https://github.com/boyboi86) <sub>&#64;boyboi86</sub> | **356** | 233 | 42 | 7 | 65 |
+| 421 | [undefeated&#95;](https://github.com/boyboi86) <sub>&#64;boyboi86</sub> | **366** | 235 | 44 | 7 | 71 |
+| 422 | [sheng gao](https://github.com/aigaosheng) <sub>&#64;aigaosheng</sub> | **364** | 337 | 8 | 0 | 0 |
+| 423 | [Yanlong Wang](https://github.com/nomagick) <sub>&#64;nomagick</sub> | **362** | 327 | 10 | 12 | 2 |
+| 424 | [Fuchun Zhang](https://github.com/ahfuzhang) <sub>&#64;ahfuzhang</sub> | **361** | 325 | 5 | 0 | 7 |
+| 425 | [Thet Pine](https://github.com/Thet9354) <sub>&#64;Thet9354</sub> | **360** | 318 | 20 | 7 | 1 |
+| 426 | [SakuraEntropia](https://github.com/SakuraEntropia) <sub>&#64;SakuraEntropia</sub> | **360** | 276 | 5 | 1 | 0 |
+| 427 | [George Ng](https://github.com/just4jc) <sub>&#64;just4jc</sub> | **360** | 4 | 355 | 0 | 0 |
+| 428 | [dipesh&#95;sukhani](https://github.com/amateur-dev) <sub>&#64;amateur-dev</sub> | **357** | 332 | 7 | 0 | 6 |
+| 429 | [Antonio Yang](https://github.com/yanganto) <sub>&#64;yanganto</sub> | **357** | 238 | 88 | 11 | 4 |
+| 430 | [Ashley Ignatius Yeo](https://github.com/AshIgnYeo) <sub>&#64;AshIgnYeo</sub> | **356** | 339 | 12 | 0 | 0 |
 | 431 | [Jason Rich Darmawan](https://github.com/jasonrichdarmawan) <sub>&#64;jasonrichdarmawan</sub> | **355** | 231 | 25 | 6 | 57 |
 | 432 | [Paul Datta](https://github.com/pauldatta) <sub>&#64;pauldatta</sub> | **353** | 323 | 1 | 5 | 7 |
 | 433 | [Shunpu Tang](https://github.com/tangshunpu) <sub>&#64;tangshunpu</sub> | **350** | 305 | 12 | 2 | 0 |
@@ -1669,22 +1669,22 @@
 | 809 | [Bernardo Rittmeyer](https://github.com/rittme) <sub>&#64;rittme</sub> | **77** | 63 | 9 | 0 | 0 |
 | 810 | [momika233](https://github.com/momika233) <sub>&#64;momika233</sub> | **76** | 28 | 2 | 0 | 1 |
 | 811 | [Junhua LIU, PhD](https://github.com/junhua) <sub>&#64;junhua</sub> | **75** | 69 | 3 | 0 | 0 |
-| 812 | [Chow Loong Jin](https://github.com/hyperair) <sub>&#64;hyperair</sub> | **75** | 23 | 17 | 5 | 9 |
-| 813 | [Jin](https://github.com/jin) <sub>&#64;jin</sub> | **74** | 72 | 0 | 0 | 0 |
-| 814 | [Akarsh Ashok](https://github.com/Akchy) <sub>&#64;Akchy</sub> | **73** | 68 | 1 | 0 | 0 |
-| 815 | [Harish Navnit](https://github.com/tinvaan) <sub>&#64;tinvaan</sub> | **73** | 63 | 8 | 1 | 0 |
-| 816 | [Xin Zhe Khooi](https://github.com/khooi8913) <sub>&#64;khooi8913</sub> | **72** | 60 | 6 | 0 | 0 |
-| 817 | [Tongyao Zhu](https://github.com/tongyao-zhu) <sub>&#64;tongyao-zhu</sub> | **72** | 59 | 5 | 0 | 0 |
-| 818 | [Gajendrasinh Zala](https://github.com/Gajendrasinh) <sub>&#64;Gajendrasinh</sub> | **72** | 57 | 0 | 0 | 0 |
-| 819 | [WannαFly](https://github.com/if1y) <sub>&#64;if1y</sub> | **72** | 41 | 8 | 0 | 0 |
-| 820 | [Bharathkumar](https://github.com/Bharathkumarraju) <sub>&#64;Bharathkumarraju</sub> | **72** | 38 | 12 | 0 | 1 |
-| 821 | [Vinh-Thuyen](https://github.com/ntvthuyen) <sub>&#64;ntvthuyen</sub> | **71** | 68 | 0 | 0 | 0 |
-| 822 | [Samuel Huang](https://github.com/upieez) <sub>&#64;upieez</sub> | **71** | 66 | 0 | 0 | 0 |
-| 823 | [Kento](https://github.com/Kento555) <sub>&#64;Kento555</sub> | **71** | 55 | 1 | 0 | 1 |
-| 824 | [tabudz](https://github.com/tabudz) <sub>&#64;tabudz</sub> | **71** | 10 | 42 | 0 | 0 |
-| 825 | [Ng Heng Khai](https://github.com/nhkhai) <sub>&#64;nhkhai</sub> | **71** | 0 | 0 | 0 | 5 |
-| 826 | [Mohamed Ragab](https://github.com/mohamedr002) <sub>&#64;mohamedr002</sub> | **70** | 68 | 0 | 0 | 0 |
-| 827 | [Victor Wibisono](https://github.com/devacto) <sub>&#64;devacto</sub> | **70** | 60 | 4 | 0 | 0 |
+| 812 | [Victor Wibisono](https://github.com/devacto) <sub>&#64;devacto</sub> | **75** | 65 | 4 | 0 | 0 |
+| 813 | [Chow Loong Jin](https://github.com/hyperair) <sub>&#64;hyperair</sub> | **75** | 23 | 17 | 5 | 9 |
+| 814 | [Jin](https://github.com/jin) <sub>&#64;jin</sub> | **74** | 72 | 0 | 0 | 0 |
+| 815 | [Akarsh Ashok](https://github.com/Akchy) <sub>&#64;Akchy</sub> | **73** | 68 | 1 | 0 | 0 |
+| 816 | [Harish Navnit](https://github.com/tinvaan) <sub>&#64;tinvaan</sub> | **73** | 63 | 8 | 1 | 0 |
+| 817 | [Xin Zhe Khooi](https://github.com/khooi8913) <sub>&#64;khooi8913</sub> | **72** | 60 | 6 | 0 | 0 |
+| 818 | [Tongyao Zhu](https://github.com/tongyao-zhu) <sub>&#64;tongyao-zhu</sub> | **72** | 59 | 5 | 0 | 0 |
+| 819 | [Gajendrasinh Zala](https://github.com/Gajendrasinh) <sub>&#64;Gajendrasinh</sub> | **72** | 57 | 0 | 0 | 0 |
+| 820 | [WannαFly](https://github.com/if1y) <sub>&#64;if1y</sub> | **72** | 41 | 8 | 0 | 0 |
+| 821 | [Bharathkumar](https://github.com/Bharathkumarraju) <sub>&#64;Bharathkumarraju</sub> | **72** | 38 | 12 | 0 | 1 |
+| 822 | [Vinh-Thuyen](https://github.com/ntvthuyen) <sub>&#64;ntvthuyen</sub> | **71** | 68 | 0 | 0 | 0 |
+| 823 | [Samuel Huang](https://github.com/upieez) <sub>&#64;upieez</sub> | **71** | 66 | 0 | 0 | 0 |
+| 824 | [Kento](https://github.com/Kento555) <sub>&#64;Kento555</sub> | **71** | 55 | 1 | 0 | 1 |
+| 825 | [tabudz](https://github.com/tabudz) <sub>&#64;tabudz</sub> | **71** | 10 | 42 | 0 | 0 |
+| 826 | [Ng Heng Khai](https://github.com/nhkhai) <sub>&#64;nhkhai</sub> | **71** | 0 | 0 | 0 | 5 |
+| 827 | [Mohamed Ragab](https://github.com/mohamedr002) <sub>&#64;mohamedr002</sub> | **70** | 68 | 0 | 0 | 0 |
 | 828 | [Trung Nguyen](https://github.com/trung1704ptit) <sub>&#64;trung1704ptit</sub> | **70** | 58 | 2 | 0 | 0 |
 | 829 | [Huynh Khac Tam](https://github.com/hkt456) <sub>&#64;hkt456</sub> | **70** | 44 | 9 | 1 | 11 |
 | 830 | [Md Tahsin Rahman](https://github.com/tahsinrahman) <sub>&#64;tahsinrahman</sub> | **70** | 19 | 29 | 0 | 9 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,367 of 2,500 discovered developers (1,133 awaiting measurement).
+- **Measured:** 1,367 of 2,499 discovered developers (1,132 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 109 in round 1.

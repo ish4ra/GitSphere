@@ -5,7 +5,7 @@
 "country": {"code":"SS","name":"South Sudan","slug":"south-sudan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":47,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":8,"terms":47,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5NTMzMTI2Mw==","name":"bundle-buddy","nameWithOwner":"samccone/bundle-buddy","url":"https://github.com/samccone/bundle-buddy","description":"A tool to understand your bundle size and why files are in your bundle","stars":2875,"forks":58,"primaryLanguage":"TypeScript","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-06-25T01:15:25Z","pushedAt":"2026-12-26T03:39:34Z","archived":false,"owner":{"login":"samccone","name":"Sam Saccone","type":"User","url":"https://github.com/samccone","location":"∆∆∆<script>alert(prompt('why'))</script>","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-30"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4NzIwNzc=","name":"SanAndreasUnity","nameWithOwner":"in0finite/SanAndreasUnity","url":"https://github.com/in0finite/SanAndreasUnity","description":"Open source reimplementation of GTA San Andreas game engine in Unity","stars":2757,"forks":494,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2018-05-17T21:51:27Z","pushedAt":"2023-06-16T14:51:41Z","archived":false,"owner":{"login":"in0finite","name":null,"type":"User","url":"https://github.com/in0finite","location":"/opt/Unity/Editor/","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHmsKEA","name":"reviewing-skills","nameWithOwner":"AlierPM/reviewing-skills","url":"https://github.com/AlierPM/reviewing-skills","description":"This project is to implement reviewing skills in my previous project","stars":2,"forks":0,"primaryLanguage":"HTML","license":null,"createdAt":"2022-07-04T11:28:12Z","pushedAt":"2022-07-04T17:40:52Z","archived":false,"owner":{"login":"AlierPM","name":"Alier Philip Maguet","type":"User","url":"https://github.com/AlierPM","location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"},
   {"rank":100,"id":"R_kgDOHxI3AA","name":"thekingdom.github.io","nameWithOwner":"AlierPM/thekingdom.github.io","url":"https://github.com/AlierPM/thekingdom.github.io","description":null,"stars":2,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2022-08-04T13:56:34Z","pushedAt":"2022-08-04T13:56:35Z","archived":false,"owner":{"login":"AlierPM","name":"Alier Philip Maguet","type":"User","url":"https://github.com/AlierPM","location":"Juba, South Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-29"}
 ],
-"contentHash": "5eb748cae8c2f205",
-"updatedAt": "2027-01-01T01:52:56.490Z",
+"contentHash": "4c9552a13bfe59a7",
+"updatedAt": "2027-01-01T04:00:14.407Z",
 "verifiedOn": "2026-12-28",
-"generatedAt": "2027-01-01T01:52:56.490Z"
+"generatedAt": "2027-01-01T04:00:14.407Z"
 }

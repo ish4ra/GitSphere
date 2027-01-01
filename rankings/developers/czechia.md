@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/catalinmiron"><img src="https://avatars.githubusercontent.com/u/2805320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catalinmiron"><b>Catalin Miron</b></a><br><sub>&#64;catalinmiron</sub></td>
-<td align="right"><b>2,858</b></td>
+<td align="right"><b>2,857</b></td>
 <td align="right">537</td>
 <td><sub>Prague, CZ</sub></td>
 </tr>
@@ -984,20 +984,20 @@
 | 342 | [Burny](https://github.com/BurnyCoder) <sub>&#64;BurnyCoder</sub> | **109** | 300 | <sub>Czechia</sub> |
 | 343 | [Amaury Levé](https://github.com/Evangelink) <sub>&#64;Evangelink</sub> | **109** | 120 | <sub>Prague</sub> |
 | 344 | [Milan Lajtoš](https://github.com/mlajtos) <sub>&#64;mlajtos</sub> | **109** | 49 | <sub>Prague, Czechia</sub> |
-| 345 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **108** | 175 | <sub>Prague, Czech Republic</sub> |
+| 345 | [Petr Šťastný](https://github.com/SoptikHa2) <sub>&#64;SoptikHa2</sub> | **108** | 62 | <sub>Prague</sub> |
 | 346 | [Abigiya Tadesse](https://github.com/AbigiyaTY) <sub>&#64;AbigiyaTY</sub> | **108** | 53 | <sub>Zlín, Czech Republic</sub> |
 | 347 | [Jan Gaura](https://github.com/geordi) <sub>&#64;geordi</sub> | **108** | 52 | <sub>Ostrava</sub> |
 | 348 | [Martin Hassman](https://github.com/met) <sub>&#64;met</sub> | **108** | 37 | <sub>Prague, Czech Republic</sub> |
 | 349 | [Jindrich Faborsky](https://github.com/faborsky) <sub>&#64;faborsky</sub> | **108** | 17 | <sub>Brno</sub> |
-| 350 | [Ondrej Kokes](https://github.com/kokes) <sub>&#64;kokes</sub> | **107** | 124 | <sub>Prague, Czech Republic</sub> |
-| 351 | [Petr Šťastný](https://github.com/SoptikHa2) <sub>&#64;SoptikHa2</sub> | **107** | 62 | <sub>Prague</sub> |
+| 350 | [mkol5222](https://github.com/mkol5222) <sub>&#64;mkol5222</sub> | **107** | 175 | <sub>Prague, Czech Republic</sub> |
+| 351 | [Ondrej Kokes](https://github.com/kokes) <sub>&#64;kokes</sub> | **107** | 124 | <sub>Prague, Czech Republic</sub> |
 | 352 | [Eri](https://github.com/Noxyntious) <sub>&#64;Noxyntious</sub> | **107** | 43 | <sub>Czechia</sub> |
 | 353 | [Petr Skoda](https://github.com/skodak) <sub>&#64;skodak</sub> | **107** | 27 | <sub>Czech Republic</sub> |
 | 354 | [Martin Lapiš](https://github.com/lapism) <sub>&#64;lapism</sub> | **107** | 8 | <sub>Ostrava, Czech Republic</sub> |
 | 355 | [Otavio Rodolfo Piske](https://github.com/orpiske) <sub>&#64;orpiske</sub> | **106** | 117 | <sub>Brno, Czech Republic</sub> |
 | 356 | [Karel Vesely](https://github.com/KarelVesely84) <sub>&#64;KarelVesely84</sub> | **106** | 60 | <sub>Brno, Czech Republic</sub> |
 | 357 | [Martin Sikora](https://github.com/martinsik) <sub>&#64;martinsik</sub> | **106** | 25 | <sub>Czech Republic</sub> |
-| 358 | [Tomáš Mach](https://github.com/tomasmach) <sub>&#64;tomasmach</sub> | **106** | 10 | <sub>Czech Republic</sub> |
+| 358 | [Tomáš Mach](https://github.com/tomasmach) <sub>&#64;tomasmach</sub> | **106** | 12 | <sub>Czech Republic</sub> |
 | 359 | [Petr Sedlacek](https://github.com/piit79) <sub>&#64;piit79</sub> | **105** | 119 | <sub>Prague, Czech Republic</sub> |
 | 360 | [Nick Jennings](https://github.com/silverbucket) <sub>&#64;silverbucket</sub> | **105** | 93 | <sub>Prague, Czech Republic</sub> |
 | 361 | [Jaroslav Tulach](https://github.com/jtulach) <sub>&#64;jtulach</sub> | **104** | 58 | <sub>Praha</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

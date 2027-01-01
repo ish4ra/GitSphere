@@ -857,10 +857,10 @@
 | 223 | [Nikolas Andreou](https://github.com/Codeh4ck) <sub>&#64;Codeh4ck</sub> | **111** | 25 | <sub>Greece</sub> |
 | 224 | [John Deliyiannis](https://github.com/johndel) <sub>&#64;johndel</sub> | **110** | 28 | <sub>Athens, Greece</sub> |
 | 225 | [Connor A.](https://github.com/elajnabe) <sub>&#64;elajnabe</sub> | **110** | 12 | <sub>Athens, Greece</sub> |
-| 226 | [Theodore Chaikalis](https://github.com/teohaik) <sub>&#64;teohaik</sub> | **109** | 101 | <sub>Greece</sub> |
-| 227 | [Christos Trochalakis](https://github.com/ctrochalakis) <sub>&#64;ctrochalakis</sub> | **109** | 60 | <sub>Athens, Greece</sub> |
-| 228 | [Theodore Papamarkou](https://github.com/papamarkou) <sub>&#64;papamarkou</sub> | **109** | 41 | <sub>Athens, Greece</sub> |
-| 229 | [Dimitris &quot;Jimi&quot; Charalampidis](https://github.com/JimiC) <sub>&#64;JimiC</sub> | **109** | 24 | <sub>Athens, Greece</sub> |
+| 226 | [Christos Trochalakis](https://github.com/ctrochalakis) <sub>&#64;ctrochalakis</sub> | **109** | 60 | <sub>Athens, Greece</sub> |
+| 227 | [Theodore Papamarkou](https://github.com/papamarkou) <sub>&#64;papamarkou</sub> | **109** | 41 | <sub>Athens, Greece</sub> |
+| 228 | [Dimitris &quot;Jimi&quot; Charalampidis](https://github.com/JimiC) <sub>&#64;JimiC</sub> | **109** | 24 | <sub>Athens, Greece</sub> |
+| 229 | [Theodore Chaikalis](https://github.com/teohaik) <sub>&#64;teohaik</sub> | **108** | 101 | <sub>Greece</sub> |
 | 230 | [Antonios Chalkiopoulos](https://github.com/Antwnis) <sub>&#64;Antwnis</sub> | **108** | 18 | <sub>Athens, GR</sub> |
 | 231 | [Vassilis Sioros](https://github.com/billsioros) <sub>&#64;billsioros</sub> | **107** | 58 | <sub>Athens, Greece</sub> |
 | 232 | [Dimitris Kontokostas](https://github.com/jimkont) <sub>&#64;jimkont</sub> | **107** | 35 | <sub>Greece</sub> |
@@ -868,11 +868,11 @@
 | 234 | [Shresth Agrawal](https://github.com/shresthagrawal) <sub>&#64;shresthagrawal</sub> | **105** | 49 | <sub>Greece</sub> |
 | 235 | [Mark Papadakis](https://github.com/markpapadakis) <sub>&#64;markpapadakis</sub> | **105** | 20 | <sub>Crete, Greece</sub> |
 | 236 | [Vassilis Serasidis](https://github.com/Serasidis) <sub>&#64;Serasidis</sub> | **105** | 20 | <sub>Thessaloniki, Greece</sub> |
-| 237 | [Nikos Katrakoulis](https://github.com/NikosKatrakoulis) <sub>&#64;NikosKatrakoulis</sub> | **104** | 5 | <sub>Athens, Greece</sub> |
-| 238 | [Thanos Valimitis](https://github.com/Reckonyd) <sub>&#64;Reckonyd</sub> | **104** | 3 | <sub>Athens, Greece</sub> |
-| 239 | [Konstantinos Margaritis](https://github.com/margaritis) <sub>&#64;margaritis</sub> | **103** | 121 | <sub>Greece</sub> |
-| 240 | [Giorgos Iliopoulos](https://github.com/gioiliop7) <sub>&#64;gioiliop7</sub> | **103** | 50 | <sub>Athens,Greece</sub> |
-| 241 | [Michael Michailidis](https://github.com/mmick66) <sub>&#64;mmick66</sub> | **103** | 29 | <sub>Athens, Greece</sub> |
+| 237 | [Thanos Valimitis](https://github.com/Reckonyd) <sub>&#64;Reckonyd</sub> | **104** | 3 | <sub>Athens, Greece</sub> |
+| 238 | [Konstantinos Margaritis](https://github.com/margaritis) <sub>&#64;margaritis</sub> | **103** | 121 | <sub>Greece</sub> |
+| 239 | [Giorgos Iliopoulos](https://github.com/gioiliop7) <sub>&#64;gioiliop7</sub> | **103** | 50 | <sub>Athens,Greece</sub> |
+| 240 | [Michael Michailidis](https://github.com/mmick66) <sub>&#64;mmick66</sub> | **103** | 29 | <sub>Athens, Greece</sub> |
+| 241 | [Nikos Katrakoulis](https://github.com/NikosKatrakoulis) <sub>&#64;NikosKatrakoulis</sub> | **103** | 5 | <sub>Athens, Greece</sub> |
 | 242 | [George Kastrinis](https://github.com/gkastrinis) <sub>&#64;gkastrinis</sub> | **102** | 18 | <sub>Athens, Greece</sub> |
 | 243 | [Panagiotis Simakis](https://github.com/sp1thas) <sub>&#64;sp1thas</sub> | **102** | 13 | <sub>Athens, Greece</sub> |
 | 244 | [John](https://github.com/johncodeos) <sub>&#64;johncodeos</sub> | **102** | 6 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

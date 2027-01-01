@@ -771,12 +771,12 @@
 | 137 | [Benneth Yankey](https://github.com/papayankey) <sub>&#64;papayankey</sub> | **107** | 56 | <sub>Ghana</sub> |
 | 138 | [Joel Adjetey Komieter](https://github.com/JKomieter) <sub>&#64;JKomieter</sub> | **107** | 43 | <sub>Ghana</sub> |
 | 139 | [Siaw A. Nicholas](https://github.com/ayequill) <sub>&#64;ayequill</sub> | **107** | 25 | <sub>Tema, Ghana</sub> |
-| 140 | [Racheal Kuranchie](https://github.com/Racheal777) <sub>&#64;Racheal777</sub> | **106** | 115 | <sub>Accra, Ghana</sub> |
-| 141 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **106** | 82 | <sub>Accra, Ghana</sub> |
-| 142 | [Dominic Bluawofogbe](https://github.com/Dominic2000code) <sub>&#64;Dominic2000code</sub> | **106** | 57 | <sub>Accra, Ghana</sub> |
-| 143 | [Jephthah Essel](https://github.com/jevisexcell024) <sub>&#64;jevisexcell024</sub> | **106** | 24 | <sub>Ghana Accra</sub> |
-| 144 | [Developer Majesty](https://github.com/majestyjnr) <sub>&#64;majestyjnr</sub> | **105** | 45 | <sub>Accra, Ghana.</sub> |
-| 145 | [Richard Korbla Adzido](https://github.com/oneadzido) <sub>&#64;oneadzido</sub> | **105** | 3 | <sub>Ghana</sub> |
+| 140 | [Richard Korbla Adzido](https://github.com/oneadzido) <sub>&#64;oneadzido</sub> | **107** | 3 | <sub>Ghana</sub> |
+| 141 | [Racheal Kuranchie](https://github.com/Racheal777) <sub>&#64;Racheal777</sub> | **106** | 115 | <sub>Accra, Ghana</sub> |
+| 142 | [Austin Bediako](https://github.com/austinbediako) <sub>&#64;austinbediako</sub> | **106** | 82 | <sub>Accra, Ghana</sub> |
+| 143 | [Dominic Bluawofogbe](https://github.com/Dominic2000code) <sub>&#64;Dominic2000code</sub> | **106** | 57 | <sub>Accra, Ghana</sub> |
+| 144 | [Jephthah Essel](https://github.com/jevisexcell024) <sub>&#64;jevisexcell024</sub> | **106** | 24 | <sub>Ghana Accra</sub> |
+| 145 | [Developer Majesty](https://github.com/majestyjnr) <sub>&#64;majestyjnr</sub> | **105** | 45 | <sub>Accra, Ghana.</sub> |
 | 146 | [Samuel Twumasi](https://github.com/samtuga1) <sub>&#64;samtuga1</sub> | **104** | 106 | <sub>Ghana</sub> |
 | 147 | [Braswell Kenneth Azu Junior](https://github.com/braswelljr) <sub>&#64;braswelljr</sub> | **104** | 57 | <sub>Ghana</sub> |
 | 148 | [Richard Nii Lante Lawson](https://github.com/niilante) <sub>&#64;niilante</sub> | **103** | 2,286 | <sub>Accra, Ghana</sub> |
@@ -1677,7 +1677,7 @@
 | Kumasi - Ghana | 6 | ▏ | #287 <a href="https://github.com/ellaboevans">&#64;ellaboevans</a> |
 | Kumasi-Ghana | 4 | ▏ | #199 <a href="https://github.com/codingbagh">&#64;codingbagh</a> |
 | Cape Coast | 4 | ▏ | #307 <a href="https://github.com/georgeankumensah">&#64;georgeankumensah</a> |
-| Ghana Accra | 3 | ▏ | #143 <a href="https://github.com/jevisexcell024">&#64;jevisexcell024</a> |
+| Ghana Accra | 3 | ▏ | #144 <a href="https://github.com/jevisexcell024">&#64;jevisexcell024</a> |
 | Wa | 3 | ▏ | #222 <a href="https://github.com/yussifm">&#64;yussifm</a> |
 | Ghana - Accra | 3 | ▏ | #432 <a href="https://github.com/kwadw0">&#64;kwadw0</a> |
 | Greater Accra | 3 | ▏ | #644 <a href="https://github.com/Senam-Kudjo">&#64;Senam-Kudjo</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 15 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

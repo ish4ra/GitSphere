@@ -6,11 +6,11 @@
 "terms": {"count":18,"fingerprint":"18:53f953fa"},
 "termIndex": 0,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Bahrain","kind":"users","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:38:12.805Z","stats":{"splits":3,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [
   {"round":1,"startedAt":"2026-11-22T10:51:00.813Z","completedAt":"2026-12-18T02:32:57.558Z","terms":18,"unresolved":0}
 ],
-"stats": {"requests":131,"pages":103,"accounts":2227},
+"stats": {"requests":137,"pages":106,"accounts":2227},
 "updatedAt": "2026-12-18T02:32:57.558Z"
 }

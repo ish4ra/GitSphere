@@ -278,21 +278,21 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/CalCloudSolutions"><img src="https://avatars.githubusercontent.com/u/77448142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CalCloudSolutions"><b>Cal</b></a><br><sub>&#64;CalCloudSolutions · 1 followers</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">37</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/martin-saldinger"><img src="https://avatars.githubusercontent.com/u/312612051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martin-saldinger"><b>martin-saldinger</b></a><br><sub>&#64;martin-saldinger · 0 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">19</td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">3</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/CalCloudSolutions"><img src="https://avatars.githubusercontent.com/u/77448142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CalCloudSolutions"><b>Cal</b></a><br><sub>&#64;CalCloudSolutions · 1 followers</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">35</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -871,7 +871,7 @@
 | 7 | [Kryptonian](https://github.com/0xKryptonian) <sub>&#64;0xKryptonian</sub> | **10** | #16 |
 | 8 | [James Tarr](https://github.com/tarrific) <sub>&#64;tarrific</sub> | **8** | #48 |
 | 9 | [Adam Masters](https://github.com/AdamMasters) <sub>&#64;AdamMasters</sub> | **6** | #32 |
-| 10 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **3** | #29 |
+| 10 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **3** | #30 |
 
 </details>
 

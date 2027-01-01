@@ -1148,12 +1148,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Armin Ruech](https://github.com/arminru) <sub>&#64;arminru</sub> | **107** | 19 | <sub>Vienna, Austria</sub> |
-| 502 | [Felix De Montis](https://github.com/dervondenbergen) <sub>&#64;dervondenbergen</sub> | **106** | 81 | <sub>Vienna, Austria</sub> |
-| 503 | [Peb Ruswono Aryan](https://github.com/pebbie) <sub>&#64;pebbie</sub> | **106** | 78 | <sub>Vienna, Austria</sub> |
-| 504 | [David Schreiber-Ranner](https://github.com/davidschreiber) <sub>&#64;davidschreiber</sub> | **106** | 50 | <sub>Vienna, Austria</sub> |
-| 505 | [Wolfgang Kreminger](https://github.com/r4pt0s) <sub>&#64;r4pt0s</sub> | **106** | 48 | <sub>Austria</sub> |
-| 506 | [Konrad Pozniak](https://github.com/connyduck) <sub>&#64;connyduck</sub> | **106** | 46 | <sub>Vienna</sub> |
+| 501 | [Felix De Montis](https://github.com/dervondenbergen) <sub>&#64;dervondenbergen</sub> | **106** | 81 | <sub>Vienna, Austria</sub> |
+| 502 | [Peb Ruswono Aryan](https://github.com/pebbie) <sub>&#64;pebbie</sub> | **106** | 78 | <sub>Vienna, Austria</sub> |
+| 503 | [David Schreiber-Ranner](https://github.com/davidschreiber) <sub>&#64;davidschreiber</sub> | **106** | 50 | <sub>Vienna, Austria</sub> |
+| 504 | [Wolfgang Kreminger](https://github.com/r4pt0s) <sub>&#64;r4pt0s</sub> | **106** | 48 | <sub>Austria</sub> |
+| 505 | [Konrad Pozniak](https://github.com/connyduck) <sub>&#64;connyduck</sub> | **106** | 46 | <sub>Vienna</sub> |
+| 506 | [Armin Ruech](https://github.com/arminru) <sub>&#64;arminru</sub> | **106** | 19 | <sub>Vienna, Austria</sub> |
 | 507 | [Vadim Smakhtin](https://github.com/smakhtin) <sub>&#64;smakhtin</sub> | **105** | 63 | <sub>Innsbruck</sub> |
 | 508 | [Ograh Joshua Oghenerukevwe](https://github.com/JasperMyles) <sub>&#64;JasperMyles</sub> | **105** | 35 | <sub>Graz, Austria.</sub> |
 | 509 | [Miguel Ángel Moreno](https://github.com/nitrico) <sub>&#64;nitrico</sub> | **105** | 13 | <sub>Vienna, Austria</sub> |
@@ -1208,13 +1208,13 @@
 | 558 | [Nico Riedmann](https://github.com/UnseenWizzard) <sub>&#64;UnseenWizzard</sub> | **96** | 29 | <sub>Austria</sub> |
 | 559 | [Karl Rupp](https://github.com/karlrupp) <sub>&#64;karlrupp</sub> | **96** | 20 | <sub>Vienna, Austria</sub> |
 | 560 | [Himbeer](https://github.com/HimbeersaftLP) <sub>&#64;HimbeersaftLP</sub> | **95** | 52 | <sub>Austria</sub> |
-| 561 | [Riccardo Busetti](https://github.com/iambriccardo) <sub>&#64;iambriccardo</sub> | **95** | 43 | <sub>Vienna, Austria</sub> |
-| 562 | [Zhihao Dai](https://github.com/daidahao) <sub>&#64;daidahao</sub> | **95** | 41 | <sub>Linz, Austria</sub> |
-| 563 | [Francesco Foscarin](https://github.com/fosfrancesco) <sub>&#64;fosfrancesco</sub> | **95** | 18 | <sub>Vienna</sub> |
-| 564 | [Wolfgang Ziegler](https://github.com/fago) <sub>&#64;fago</sub> | **95** | 0 | <sub>Vienna</sub> |
-| 565 | [Günther Foidl](https://github.com/gfoidl) <sub>&#64;gfoidl</sub> | **95** | 0 | <sub>Waidring / Tyrol</sub> |
-| 566 | [Dominik Sumer](https://github.com/dsumer) <sub>&#64;dsumer</sub> | **94** | 45 | <sub>Vienna, Austria</sub> |
-| 567 | [Martin Lang](https://github.com/gitmachtl) <sub>&#64;gitmachtl</sub> | **94** | 45 | <sub>Austria</sub> |
+| 561 | [Zhihao Dai](https://github.com/daidahao) <sub>&#64;daidahao</sub> | **95** | 41 | <sub>Linz, Austria</sub> |
+| 562 | [Francesco Foscarin](https://github.com/fosfrancesco) <sub>&#64;fosfrancesco</sub> | **95** | 18 | <sub>Vienna</sub> |
+| 563 | [Wolfgang Ziegler](https://github.com/fago) <sub>&#64;fago</sub> | **95** | 0 | <sub>Vienna</sub> |
+| 564 | [Günther Foidl](https://github.com/gfoidl) <sub>&#64;gfoidl</sub> | **95** | 0 | <sub>Waidring / Tyrol</sub> |
+| 565 | [Dominik Sumer](https://github.com/dsumer) <sub>&#64;dsumer</sub> | **94** | 45 | <sub>Vienna, Austria</sub> |
+| 566 | [Martin Lang](https://github.com/gitmachtl) <sub>&#64;gitmachtl</sub> | **94** | 45 | <sub>Austria</sub> |
+| 567 | [Riccardo Busetti](https://github.com/iambriccardo) <sub>&#64;iambriccardo</sub> | **94** | 43 | <sub>Vienna, Austria</sub> |
 | 568 | [Jana Lasser](https://github.com/JanaLasser) <sub>&#64;JanaLasser</sub> | **94** | 31 | <sub>Austria</sub> |
 | 569 | [Esmaeil Bahrani Fard](https://github.com/esmaeilbahrani) <sub>&#64;esmaeilbahrani</sub> | **94** | 15 | <sub>Austria</sub> |
 | 570 | [Alfred Bach](https://github.com/alfbach) <sub>&#64;alfbach</sub> | **94** | 11 | <sub>Langenrohr / Austria</sub> |

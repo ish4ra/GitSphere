@@ -835,7 +835,7 @@
 | 201 | [Mario Guerra](https://github.com/MarioGuerra21008) <sub>&#64;MarioGuerra21008</sub> | **23** | 81 | <sub>Guatemala City, Guatemala</sub> |
 | 202 | [Francisco Castillo](https://github.com/FranzCastillo) <sub>&#64;FranzCastillo</sub> | **23** | 80 | <sub>Guatemala</sub> |
 | 203 | [Andrés Alonzo](https://github.com/aalonzolu) <sub>&#64;aalonzolu</sub> | **23** | 72 | <sub>Huehuetenango, Guatemala</sub> |
-| 204 | [Fernando Martínez](https://github.com/Frnn4268) <sub>&#64;Frnn4268</sub> | **23** | 64 | <sub>Guatemala (GT)</sub> |
+| 204 | [Fernando Martínez](https://github.com/Frnn4268) <sub>&#64;Frnn4268</sub> | **23** | 65 | <sub>Guatemala (GT)</sub> |
 | 205 | [AlvaroGarcia1318](https://github.com/AlvaroG13191704) <sub>&#64;AlvaroG13191704</sub> | **23** | 53 | <sub>Guatemala</sub> |
 | 206 | [Hugo Estrada S.](https://github.com/hugoestradas) <sub>&#64;hugoestradas</sub> | **23** | 48 | <sub>Guatemala City</sub> |
 | 207 | [Pablo Andres Rodriguez Lima](https://github.com/PabloR03) <sub>&#64;PabloR03</sub> | **23** | 30 | <sub>Guatemala</sub> |
@@ -1633,7 +1633,7 @@
 | 975 | [LouisGonzalez](https://github.com/LouisGonzalez) <sub>&#64;LouisGonzalez</sub> | **6** | 71 | <sub>Guatemala</sub> |
 | 976 | [Chris](https://github.com/csaponp1) <sub>&#64;csaponp1</sub> | **6** | 69 | <sub>Guatemala</sub> |
 | 977 | [César Tzoc](https://github.com/cesar9401) <sub>&#64;cesar9401</sub> | **6** | 67 | <sub>Guatemala City</sub> |
-| 978 | [Poposit](https://github.com/Dcextrim) <sub>&#64;Dcextrim</sub> | **6** | 64 | <sub>Guatemala</sub> |
+| 978 | [Poposit](https://github.com/Dcextrim) <sub>&#64;Dcextrim</sub> | **6** | 66 | <sub>Guatemala</sub> |
 | 979 | [Jessica Ortiz](https://github.com/JessicaOI) <sub>&#64;JessicaOI</sub> | **6** | 60 | <sub>Guatemala</sub> |
 | 980 | [Ruth de León](https://github.com/Anaru03) <sub>&#64;Anaru03</sub> | **6** | 58 | <sub>Guatemala, Guatemala</sub> |
 | 981 | [Michele Benvenuto](https://github.com/michelebenvenuto) <sub>&#64;michelebenvenuto</sub> | **6** | 58 | <sub>Guatemala</sub> |

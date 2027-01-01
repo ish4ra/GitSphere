@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/KWIZERA-CALEB"><img src="https://avatars.githubusercontent.com/u/146452204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KWIZERA-CALEB"><b>KWIZERA-CALEB</b></a><br><sub>&#64;KWIZERA-CALEB</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">64</td>
-<td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/irisakellia"><img src="https://avatars.githubusercontent.com/u/149322062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irisakellia"><b>kellia</b></a><br><sub>&#64;irisakellia</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">48</td>
 <td><sub>Nyabihu</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/KWIZERA-CALEB"><img src="https://avatars.githubusercontent.com/u/146452204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KWIZERA-CALEB"><b>KWIZERA-CALEB</b></a><br><sub>&#64;KWIZERA-CALEB</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">64</td>
+<td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1674,7 +1674,7 @@
 | Rwanda - Kigali | 6 | ▏ | #78 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
 | Kigali- Rwanda | 6 | ▏ | #211 <a href="https://github.com/Best-Verie">&#64;Best-Verie</a> |
 | Rwanda-Kigali | 5 | ▏ | #16 <a href="https://github.com/Goal651">&#64;Goal651</a> |
-| Nyabihu | 5 | ▏ | #72 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
+| Nyabihu | 5 | ▏ | #71 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
 | Rwanda Kigali | 5 | ▏ | #154 <a href="https://github.com/ZLouisMiguel">&#64;ZLouisMiguel</a> |
 | Muhanga | 3 | ▏ | #348 <a href="https://github.com/UNYUZIMFURA">&#64;UNYUZIMFURA</a> |
 

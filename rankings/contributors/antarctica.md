@@ -144,9 +144,9 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/tiagompita"><img src="https://avatars.githubusercontent.com/u/39419222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagompita"><b>Tiago Pita</b></a><br><sub>&#64;tiagompita · 3 followers</sub></td>
-<td align="right"><b>833</b></td>
-<td align="right">828</td>
-<td align="right">4</td>
+<td align="right"><b>840</b></td>
+<td align="right">839</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -269,15 +269,6 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/JAJM2006"><img src="https://avatars.githubusercontent.com/u/178592637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAJM2006"><b>Geordie Mac</b></a><br><sub>&#64;JAJM2006 · 0 followers</sub></td>
-<td align="right"><b>450</b></td>
-<td align="right">436</td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 5 followers</sub></td>
 <td align="right"><b>440</b></td>
 <td align="right">432</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/touero"><img src="https://avatars.githubusercontent.com/u/61647484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touero"><b>Ensong Wei</b></a><br><sub>&#64;touero · 50 followers</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">372</td>
@@ -295,7 +286,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/healingdrawing"><img src="https://avatars.githubusercontent.com/u/39751647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/healingdrawing"><b>Healing Drawing</b></a><br><sub>&#64;healingdrawing · 13 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">403</td>
@@ -304,7 +295,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/chimmus"><img src="https://avatars.githubusercontent.com/u/181723130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chimmus"><b>chimmus</b></a><br><sub>&#64;chimmus · 4 followers</sub></td>
 <td align="right"><b>416</b></td>
 <td align="right">391</td>
@@ -313,13 +304,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/lildengzi"><img src="https://avatars.githubusercontent.com/u/115568350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lildengzi"><b>lil&#95;dengzi</b></a><br><sub>&#64;lildengzi · 23 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">330</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">24</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/JAJM2006"><img src="https://avatars.githubusercontent.com/u/178592637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JAJM2006"><b>Geordie Mac</b></a><br><sub>&#64;JAJM2006 · 0 followers</sub></td>
+<td align="right"><b>388</b></td>
+<td align="right">375</td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">34</td>

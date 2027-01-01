@@ -1389,9 +1389,9 @@
 | 739 | [Oleksii Orlenko](https://github.com/aqrln) <sub>&#64;aqrln</sub> | **436** | 97 | <sub>Berlin, Germany</sub> |
 | 740 | [Miella Selene](https://github.com/HerXayah) <sub>&#64;HerXayah</sub> | **436** | 78 | <sub>Germany</sub> |
 | 741 | [Axel Fuhrmann](https://github.com/afuh) <sub>&#64;afuh</sub> | **436** | 52 | <sub>Berlin</sub> |
-| 742 | [Dan Wilcox](https://github.com/danomatika) <sub>&#64;danomatika</sub> | **436** | 38 | <sub>Karlsruhe, Germany</sub> |
-| 743 | [Jan Heinrich Merker](https://github.com/janheinrichmerker) <sub>&#64;janheinrichmerker</sub> | **435** | 98 | <sub>Braunschweig, Germany</sub> |
-| 744 | [Wolfgang Hönig](https://github.com/whoenig) <sub>&#64;whoenig</sub> | **435** | 42 | <sub>Berlin, Germany</sub> |
+| 742 | [Wolfgang Hönig](https://github.com/whoenig) <sub>&#64;whoenig</sub> | **436** | 42 | <sub>Berlin, Germany</sub> |
+| 743 | [Dan Wilcox](https://github.com/danomatika) <sub>&#64;danomatika</sub> | **436** | 38 | <sub>Karlsruhe, Germany</sub> |
+| 744 | [Jan Heinrich Merker](https://github.com/janheinrichmerker) <sub>&#64;janheinrichmerker</sub> | **435** | 98 | <sub>Braunschweig, Germany</sub> |
 | 745 | [4gray](https://github.com/4gray) <sub>&#64;4gray</sub> | **435** | 36 | <sub>Germany</sub> |
 | 746 | [Gwenan Spearing](https://github.com/gwens) <sub>&#64;gwens</sub> | **434** | 0 | <sub>Berlin</sub> |
 | 747 | [Mike Fährmann](https://github.com/mikf) <sub>&#64;mikf</sub> | **433** | 11 | <sub>Germany</sub> |
@@ -1530,10 +1530,10 @@
 | 872 | [Mariano Guerra](https://github.com/marianoguerra) <sub>&#64;marianoguerra</sub> | **388** | 232 | <sub>Stuttgart, Germany</sub> |
 | 873 | [Oliver Letterer](https://github.com/OliverLetterer) <sub>&#64;OliverLetterer</sub> | **388** | 111 | <sub>Germany</sub> |
 | 874 | [Kilian Koeltzsch](https://github.com/kiliankoe) <sub>&#64;kiliankoe</sub> | **387** | 274 | <sub>Dresden, Germany</sub> |
-| 875 | [Djordje Atlialp](https://github.com/rhazdon) <sub>&#64;rhazdon</sub> | **387** | 15 | <sub>Cologne</sub> |
-| 876 | [Hendrik Liebau](https://github.com/unstubbable) <sub>&#64;unstubbable</sub> | **386** | 111 | <sub>Germany</sub> |
-| 877 | [Benjamin Bossan](https://github.com/BenjaminBossan) <sub>&#64;BenjaminBossan</sub> | **386** | 59 | <sub>Berlin</sub> |
-| 878 | [Elias Kotlyar](https://github.com/EliasKotlyar) <sub>&#64;EliasKotlyar</sub> | **386** | 47 | <sub>Munich</sub> |
+| 875 | [Elias Kotlyar](https://github.com/EliasKotlyar) <sub>&#64;EliasKotlyar</sub> | **387** | 47 | <sub>Munich</sub> |
+| 876 | [Djordje Atlialp](https://github.com/rhazdon) <sub>&#64;rhazdon</sub> | **387** | 15 | <sub>Cologne</sub> |
+| 877 | [Hendrik Liebau](https://github.com/unstubbable) <sub>&#64;unstubbable</sub> | **386** | 111 | <sub>Germany</sub> |
+| 878 | [Benjamin Bossan](https://github.com/BenjaminBossan) <sub>&#64;BenjaminBossan</sub> | **386** | 59 | <sub>Berlin</sub> |
 | 879 | [André Müller](https://github.com/muellan) <sub>&#64;muellan</sub> | **386** | 38 | <sub>Wiesbaden, Germany</sub> |
 | 880 | [Moritz Bechler](https://github.com/mbechler) <sub>&#64;mbechler</sub> | **385** | 5 | <sub>Germany</sub> |
 | 881 | [Georg Ledermann](https://github.com/ledermann) <sub>&#64;ledermann</sub> | **384** | 81 | <sub>Jülich, Germany</sub> |

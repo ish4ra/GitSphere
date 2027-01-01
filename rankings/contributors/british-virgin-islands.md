@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>20</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VG.json">JSON</a>
 
 </div>
 
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/dlichota"><img src="https://avatars.githubusercontent.com/u/8918442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dlichota"><b>Dietmar Lichota</b></a><br><sub>&#64;dlichota · 1 followers</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">48</td>
+<td align="right"><b>50</b></td>
+<td align="right">41</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

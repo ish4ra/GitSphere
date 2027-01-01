@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;94 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MS.json">JSON</a>
 
 </div>
 
@@ -53,18 +53,18 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/wake-up-sluts"><img src="https://avatars.githubusercontent.com/u/295654581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wake-up-sluts"><b>Cosmosnaut</b></a><br><sub>&#64;wake-up-sluts · 0 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/copcaress"><img src="https://avatars.githubusercontent.com/u/78507270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copcaress"><b>Nikita Copcar</b></a><br><sub>&#64;copcaress · 0 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/copcaress"><img src="https://avatars.githubusercontent.com/u/78507270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/copcaress"><b>Nikita Copcar</b></a><br><sub>&#64;copcaress · 0 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/wake-up-sluts"><img src="https://avatars.githubusercontent.com/u/295654581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wake-up-sluts"><b>Cosmosnaut</b></a><br><sub>&#64;wake-up-sluts · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

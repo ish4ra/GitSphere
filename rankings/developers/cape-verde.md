@@ -458,66 +458,66 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Mohamed-Sll"><img src="https://avatars.githubusercontent.com/u/253965853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Sll"><b>Mohamed sillah</b></a><br><sub>&#64;Mohamed-Sll</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">8</td>
-<td><sub>Mindelo, Cabo Verde</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/Yannick-Martins"><img src="https://avatars.githubusercontent.com/u/106596993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yannick-Martins"><b>Yannick Martins</b></a><br><sub>&#64;Yannick-Martins</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">4</td>
 <td><sub>Cape Verde</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Steven-J-Alves"><img src="https://avatars.githubusercontent.com/u/38396164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steven-J-Alves"><b>Steven Alves</b></a><br><sub>&#64;Steven-J-Alves</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">45</td>
 <td><sub>Cabo Verde - Mindelo</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/TiagoDongo"><img src="https://avatars.githubusercontent.com/u/167580464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TiagoDongo"><b>Tiago</b></a><br><sub>&#64;TiagoDongo</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">19</td>
 <td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Ronz97"><img src="https://avatars.githubusercontent.com/u/82000117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ronz97"><b>Ronaldo Guilherme</b></a><br><sub>&#64;Ronz97</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">17</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/DsK-David"><img src="https://avatars.githubusercontent.com/u/89320886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DsK-David"><b>David Silva</b></a><br><sub>&#64;DsK-David</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">89</td>
 <td><sub>Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Rikinshah787"><img src="https://avatars.githubusercontent.com/u/87516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rikinshah787"><b>RIKIN SHAH , CSM</b></a><br><sub>&#64;Rikinshah787</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">73</td>
+<td align="right">76</td>
 <td><sub>SF, CA</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Adhenrique12"><img src="https://avatars.githubusercontent.com/u/58235074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adhenrique12"><b>Adélio Fonseca</b></a><br><sub>&#64;Adhenrique12</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Praia, Cabo Verde</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Saturnino1"><img src="https://avatars.githubusercontent.com/u/99210803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Saturnino1"><b>Saturnino Moreira Mendes</b></a><br><sub>&#64;Saturnino1</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">18</td>
 <td><sub>Praia, Cape Verde</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/Mohamed-Sll"><img src="https://avatars.githubusercontent.com/u/253965853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Sll"><b>Mohamed sillah</b></a><br><sub>&#64;Mohamed-Sll</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">10</td>
+<td><sub>Mindelo, Cabo Verde</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>

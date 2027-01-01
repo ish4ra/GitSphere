@@ -5,7 +5,7 @@
 "country": {"code":"VE","name":"Venezuela","slug":"venezuela"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":47,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":85,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":127,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":47,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":85,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":127,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMTk2MDk1ODM=","name":"vuesax","nameWithOwner":"lusaxweb/vuesax","url":"https://github.com/lusaxweb/vuesax","description":"New Framework Components for Vue.js 2","stars":5559,"forks":710,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2018-01-30T23:53:19Z","pushedAt":"2024-08-03T22:51:51Z","archived":false,"owner":{"login":"lusaxweb","name":"Lusaxweb","type":"Organization","url":"https://github.com/lusaxweb","location":"venezuela","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-26"},
   {"rank":2,"id":"R_kgDOG3_YGg","name":"lsp-zero.nvim","nameWithOwner":"VonHeikemen/lsp-zero.nvim","url":"https://github.com/VonHeikemen/lsp-zero.nvim","description":"A starting point to setup some lsp related features in neovim.","stars":3957,"forks":88,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2022-02-20T02:19:37Z","pushedAt":"2025-07-11T12:12:32Z","archived":false,"owner":{"login":"VonHeikemen","name":"Heiker","type":"User","url":"https://github.com/VonHeikemen","location":"Venezuela","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-30"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHZwmOQ","name":"filament-rating-field","nameWithOwner":"yepsua/filament-rating-field","url":"https://github.com/yepsua/filament-rating-field","description":"Rating field for the Filament forms.","stars":47,"forks":14,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2022-05-26T21:09:24Z","pushedAt":"2025-07-01T00:39:17Z","archived":false,"owner":{"login":"yepsua","name":"yepsua","type":"Organization","url":"https://github.com/yepsua","location":"Venezuela.","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-31"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzODc5MzY2NTM=","name":"color-converter.nvim","nameWithOwner":"NTBBloodbath/color-converter.nvim","url":"https://github.com/NTBBloodbath/color-converter.nvim","description":"Easily convert your CSS colors without leaving your favorite editor.","stars":47,"forks":5,"primaryLanguage":"Lua","license":null,"createdAt":"2021-07-20T23:23:21Z","pushedAt":"2025-02-11T21:19:08Z","archived":false,"owner":{"login":"NTBBloodbath","name":"Alejandro","type":"User","url":"https://github.com/NTBBloodbath","location":"Caracas, Venezuela","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2027-01-01"}
 ],
-"contentHash": "8dc36840b0e53f3f",
-"updatedAt": "2027-01-01T02:36:26.249Z",
+"contentHash": "c9efbe0a94fc9fed",
+"updatedAt": "2027-01-01T04:00:14.407Z",
 "verifiedOn": "2026-12-25",
-"generatedAt": "2027-01-01T02:36:26.249Z"
+"generatedAt": "2027-01-01T04:00:14.407Z"
 }

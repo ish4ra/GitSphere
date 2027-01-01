@@ -207,11 +207,11 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/NOMINJIN3"><img src="https://avatars.githubusercontent.com/u/242965016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOMINJIN3"><b>Nominjin Tsogtbayar</b></a><br><sub>&#64;NOMINJIN3 · 1 followers</sub></td>
-<td align="right"><b>871</b></td>
-<td align="right">802</td>
-<td align="right">55</td>
+<td align="right"><b>878</b></td>
+<td align="right">807</td>
+<td align="right">56</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -1126,19 +1126,19 @@
 | 282 | [Dulguun](https://github.com/dulgx) <sub>&#64;dulgx</sub> | **49** | 43 | 2 | 0 | 0 |
 | 283 | [jonon&#95;tugu](https://github.com/mgljonon123) <sub>&#64;mgljonon123</sub> | **49** | 37 | 0 | 0 | 1 |
 | 284 | [Bill Bilguun](https://github.com/BilguunTs) <sub>&#64;BilguunTs</sub> | **48** | 44 | 1 | 0 | 0 |
-| 285 | [Lkhagvadorj Amarkhuu](https://github.com/Lkhagvadorj-3) <sub>&#64;Lkhagvadorj-3</sub> | **48** | 18 | 14 | 0 | 14 |
-| 286 | [Dorjnyam](https://github.com/Dorjnyam) <sub>&#64;Dorjnyam</sub> | **47** | 39 | 1 | 0 | 0 |
-| 287 | [Batmunkh Kharchin](https://github.com/batmunkh8969) <sub>&#64;batmunkh8969</sub> | **47** | 39 | 0 | 0 | 0 |
-| 288 | [Kai Uuganbadrakh](https://github.com/baaska23) <sub>&#64;baaska23</sub> | **47** | 25 | 3 | 0 | 0 |
-| 289 | [DulguunSt](https://github.com/DulguunOdgiiv123) <sub>&#64;DulguunOdgiiv123</sub> | **45** | 42 | 0 | 0 | 0 |
-| 290 | [Batkhuyag Enkhtuvshin](https://github.com/Batkhuyg) <sub>&#64;Batkhuyg</sub> | **45** | 42 | 0 | 0 | 0 |
-| 291 | [Batsoyombo Khishigbaatar](https://github.com/batsoyombo-dev) <sub>&#64;batsoyombo-dev</sub> | **45** | 41 | 0 | 0 | 0 |
-| 292 | [Dulbayar Galbadrakh](https://github.com/Dulbayar) <sub>&#64;Dulbayar</sub> | **45** | 38 | 1 | 0 | 0 |
-| 293 | [Tuguldur](https://github.com/tuudug) <sub>&#64;tuudug</sub> | **45** | 34 | 4 | 0 | 0 |
-| 294 | [ccc](https://github.com/code-Caesar-king) <sub>&#64;code-Caesar-king</sub> | **45** | 32 | 10 | 0 | 0 |
-| 295 | [Javkhaa](https://github.com/javhaakimo) <sub>&#64;javhaakimo</sub> | **45** | 30 | 8 | 0 | 2 |
-| 296 | [Begu](https://github.com/begunew) <sub>&#64;begunew</sub> | **45** | 29 | 0 | 0 | 4 |
-| 297 | [Nyambuyan](https://github.com/Nyambuyan) <sub>&#64;Nyambuyan</sub> | **45** | 21 | 21 | 0 | 0 |
+| 285 | [Dorjnyam](https://github.com/Dorjnyam) <sub>&#64;Dorjnyam</sub> | **47** | 39 | 1 | 0 | 0 |
+| 286 | [Batmunkh Kharchin](https://github.com/batmunkh8969) <sub>&#64;batmunkh8969</sub> | **47** | 39 | 0 | 0 | 0 |
+| 287 | [Kai Uuganbadrakh](https://github.com/baaska23) <sub>&#64;baaska23</sub> | **47** | 25 | 3 | 0 | 0 |
+| 288 | [DulguunSt](https://github.com/DulguunOdgiiv123) <sub>&#64;DulguunOdgiiv123</sub> | **45** | 42 | 0 | 0 | 0 |
+| 289 | [Batkhuyag Enkhtuvshin](https://github.com/Batkhuyg) <sub>&#64;Batkhuyg</sub> | **45** | 42 | 0 | 0 | 0 |
+| 290 | [Batsoyombo Khishigbaatar](https://github.com/batsoyombo-dev) <sub>&#64;batsoyombo-dev</sub> | **45** | 41 | 0 | 0 | 0 |
+| 291 | [Dulbayar Galbadrakh](https://github.com/Dulbayar) <sub>&#64;Dulbayar</sub> | **45** | 38 | 1 | 0 | 0 |
+| 292 | [Tuguldur](https://github.com/tuudug) <sub>&#64;tuudug</sub> | **45** | 34 | 4 | 0 | 0 |
+| 293 | [ccc](https://github.com/code-Caesar-king) <sub>&#64;code-Caesar-king</sub> | **45** | 32 | 10 | 0 | 0 |
+| 294 | [Javkhaa](https://github.com/javhaakimo) <sub>&#64;javhaakimo</sub> | **45** | 30 | 8 | 0 | 2 |
+| 295 | [Begu](https://github.com/begunew) <sub>&#64;begunew</sub> | **45** | 29 | 0 | 0 | 4 |
+| 296 | [Nyambuyan](https://github.com/Nyambuyan) <sub>&#64;Nyambuyan</sub> | **45** | 21 | 21 | 0 | 0 |
+| 297 | [Lkhagvadorj Amarkhuu](https://github.com/Lkhagvadorj-3) <sub>&#64;Lkhagvadorj-3</sub> | **45** | 18 | 12 | 0 | 12 |
 | 298 | [Sergelen Nyamdorj](https://github.com/Cafet007) <sub>&#64;Cafet007</sub> | **44** | 40 | 0 | 0 | 0 |
 | 299 | [Tsetseglen Batjargal](https://github.com/tsetseglenb0310-spec) <sub>&#64;tsetseglenb0310-spec</sub> | **44** | 31 | 2 | 0 | 0 |
 | 300 | [Anu-Ujin Bat-Ulzii](https://github.com/Anu-Ujin) <sub>&#64;Anu-Ujin</sub> | **44** | 27 | 17 | 0 | 0 |
@@ -1762,7 +1762,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,388 of 1,621 discovered developers (233 awaiting measurement).
+- **Measured:** 1,388 of 1,620 discovered developers (232 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 30 Dec 2026.

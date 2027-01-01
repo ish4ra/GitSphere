@@ -800,8 +800,8 @@
 | 166 | [Esteban Delaf](https://github.com/estebandelaf) <sub>&#64;estebandelaf</sub> | **107** | 35 | <sub>Chile</sub> |
 | 167 | [Juan Puelpan](https://github.com/Jpuelpan) <sub>&#64;Jpuelpan</sub> | **107** | 27 | <sub>Santiago, Chile</sub> |
 | 168 | [Benjamin](https://github.com/bglamadrid) <sub>&#64;bglamadrid</sub> | **107** | 22 | <sub>Chile</sub> |
-| 169 | [Nicolás Parada](https://github.com/nicolasparada) <sub>&#64;nicolasparada</sub> | **105** | 25 | <sub>Los Ángeles, Chile</sub> |
-| 170 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **104** | 144 | <sub>Chile</sub> |
+| 169 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **105** | 144 | <sub>Chile</sub> |
+| 170 | [Nicolás Parada](https://github.com/nicolasparada) <sub>&#64;nicolasparada</sub> | **105** | 25 | <sub>Los Ángeles, Chile</sub> |
 | 171 | [Gonzalo Fernández](https://github.com/VadokDev) <sub>&#64;VadokDev</sub> | **104** | 55 | <sub>Santiago, Chile</sub> |
 | 172 | [Sebastián A.](https://github.com/etra0) <sub>&#64;etra0</sub> | **103** | 109 | <sub>Chile</sub> |
 | 173 | [Claudio Bustos](https://github.com/clbustos) <sub>&#64;clbustos</sub> | **103** | 60 | <sub>Chile</sub> |
@@ -896,7 +896,7 @@
 | 254 | [Alejandro Heredia](https://github.com/AleIHC) <sub>&#64;AleIHC</sub> | **77** | 19 | <sub>Santiago de Chile</sub> |
 | 255 | [Daniel Campos](https://github.com/dacamposk) <sub>&#64;dacamposk</sub> | **77** | 6 | <sub>Chile</sub> |
 | 256 | [Jose Germán Martínez](https://github.com/JoseGermanx) <sub>&#64;JoseGermanx</sub> | **76** | 201 | <sub>Chile</sub> |
-| 257 | [David Quezada](https://github.com/DvdQzd) <sub>&#64;DvdQzd</sub> | **76** | 81 | <sub>Valparaíso, Chile.</sub> |
+| 257 | [David Quezada](https://github.com/DvdQzd) <sub>&#64;DvdQzd</sub> | **76** | 80 | <sub>Valparaíso, Chile.</sub> |
 | 258 | [Nebil Kawas](https://github.com/nebil) <sub>&#64;nebil</sub> | **76** | 12 | <sub>Santiago, Chile</sub> |
 | 259 | [Marco A. Hernández Riquelme](https://github.com/MarcoHRIACC) <sub>&#64;MarcoHRIACC</sub> | **76** | 4 | <sub>Caldera, Atacama, Chile</sub> |
 | 260 | [Camilo Vera Vidales](https://github.com/caverav) <sub>&#64;caverav</sub> | **75** | 55 | <sub>Chile</sub> |
@@ -1232,19 +1232,19 @@
 | 582 | [Estefanía Osses Vera](https://github.com/Niennis) <sub>&#64;Niennis</sub> | **44** | 114 | <sub>Valparaíso, Chile</sub> |
 | 583 | [Pablo Sepúlveda](https://github.com/Psep) <sub>&#64;Psep</sub> | **44** | 56 | <sub>Santiago, Chile</sub> |
 | 584 | [Saul Muñoz](https://github.com/Not-Minimal) <sub>&#64;Not-Minimal</sub> | **44** | 46 | <sub>Chile</sub> |
-| 585 | [Andrés](https://github.com/a-chacon) <sub>&#64;a-chacon</sub> | **44** | 45 | <sub>Chile</sub> |
-| 586 | [César Astudillo](https://github.com/castudil) <sub>&#64;castudil</sub> | **44** | 40 | <sub>Chile</sub> |
-| 587 | [Sergei Ionin](https://github.com/SergeiIonin) <sub>&#64;SergeiIonin</sub> | **44** | 38 | <sub>Chile</sub> |
-| 588 | [Raúl Montes](https://github.com/raulmt) <sub>&#64;raulmt</sub> | **44** | 16 | <sub>Chile</sub> |
-| 589 | [claunicole](https://github.com/claunicole) <sub>&#64;claunicole</sub> | **44** | 10 | <sub>Chile</sub> |
-| 590 | [Cristóbal Sepúlveda](https://github.com/elcobalto) <sub>&#64;elcobalto</sub> | **44** | 7 | <sub>Santiago, Chile</sub> |
-| 591 | [Álvaro Tobar](https://github.com/ankaph) <sub>&#64;ankaph</sub> | **44** | 2 | <sub>Santiago, Chile</sub> |
-| 592 | [Axel Sepúlveda](https://github.com/chepo92) <sub>&#64;chepo92</sub> | **43** | 448 | <sub>Chile</sub> |
-| 593 | [Francisco Solis](https://github.com/Im-Fran) <sub>&#64;Im-Fran</sub> | **43** | 138 | <sub>Chile</sub> |
-| 594 | [Boris Belmar](https://github.com/borisbelmar) <sub>&#64;borisbelmar</sub> | **43** | 122 | <sub>Santiago, Chile</sub> |
-| 595 | [Isabel Palacios](https://github.com/zuki2610) <sub>&#64;zuki2610</sub> | **43** | 89 | <sub>Chile</sub> |
-| 596 | [Benjamín Ubilla](https://github.com/MathItYT) <sub>&#64;MathItYT</sub> | **43** | 62 | <sub>Chile</sub> |
-| 597 | [pisanvs](https://github.com/pisanvs) <sub>&#64;pisanvs</sub> | **43** | 48 | <sub>Santiago, Chile</sub> |
+| 585 | [César Astudillo](https://github.com/castudil) <sub>&#64;castudil</sub> | **44** | 40 | <sub>Chile</sub> |
+| 586 | [Sergei Ionin](https://github.com/SergeiIonin) <sub>&#64;SergeiIonin</sub> | **44** | 38 | <sub>Chile</sub> |
+| 587 | [Raúl Montes](https://github.com/raulmt) <sub>&#64;raulmt</sub> | **44** | 16 | <sub>Chile</sub> |
+| 588 | [claunicole](https://github.com/claunicole) <sub>&#64;claunicole</sub> | **44** | 10 | <sub>Chile</sub> |
+| 589 | [Cristóbal Sepúlveda](https://github.com/elcobalto) <sub>&#64;elcobalto</sub> | **44** | 7 | <sub>Santiago, Chile</sub> |
+| 590 | [Álvaro Tobar](https://github.com/ankaph) <sub>&#64;ankaph</sub> | **44** | 2 | <sub>Santiago, Chile</sub> |
+| 591 | [Axel Sepúlveda](https://github.com/chepo92) <sub>&#64;chepo92</sub> | **43** | 448 | <sub>Chile</sub> |
+| 592 | [Francisco Solis](https://github.com/Im-Fran) <sub>&#64;Im-Fran</sub> | **43** | 138 | <sub>Chile</sub> |
+| 593 | [Boris Belmar](https://github.com/borisbelmar) <sub>&#64;borisbelmar</sub> | **43** | 122 | <sub>Santiago, Chile</sub> |
+| 594 | [Isabel Palacios](https://github.com/zuki2610) <sub>&#64;zuki2610</sub> | **43** | 89 | <sub>Chile</sub> |
+| 595 | [Benjamín Ubilla](https://github.com/MathItYT) <sub>&#64;MathItYT</sub> | **43** | 62 | <sub>Chile</sub> |
+| 596 | [pisanvs](https://github.com/pisanvs) <sub>&#64;pisanvs</sub> | **43** | 48 | <sub>Santiago, Chile</sub> |
+| 597 | [Andrés](https://github.com/a-chacon) <sub>&#64;a-chacon</sub> | **43** | 45 | <sub>Chile</sub> |
 | 598 | [Julio Cesar Hernandez Garcia](https://github.com/julioh) <sub>&#64;julioh</sub> | **43** | 41 | <sub>Chile</sub> |
 | 599 | [felipeinf](https://github.com/felipeinf) <sub>&#64;felipeinf</sub> | **43** | 39 | <sub>Chile</sub> |
 | 600 | [Sebastián Nicolás Salazar Pulgar](https://github.com/Walaleitor) <sub>&#64;Walaleitor</sub> | **43** | 38 | <sub>Santiago - Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,498 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

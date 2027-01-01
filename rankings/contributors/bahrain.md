@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>722</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;96k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>722</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;97k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -54,19 +54,19 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/UnbreakableMJ"><img src="https://avatars.githubusercontent.com/u/34196588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnbreakableMJ"><b>Mohamed Hammad</b></a><br><sub>&#64;UnbreakableMJ · 16 followers</sub></td>
-<td align="right"><b>3,754</b></td>
-<td align="right">2,427</td>
-<td align="right">1,212</td>
+<td align="right"><b>3,973</b></td>
+<td align="right">2,518</td>
+<td align="right">1,340</td>
 <td align="right">1</td>
 <td align="right">30</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/SalehAbdulla"><img src="https://avatars.githubusercontent.com/u/144586926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalehAbdulla"><b>SalehAbdulla</b></a><br><sub>&#64;SalehAbdulla · 3 followers</sub></td>
-<td align="right"><b>3,173</b></td>
-<td align="right">2,971</td>
-<td align="right">156</td>
-<td align="right">9</td>
+<td align="right"><b>3,577</b></td>
+<td align="right">3,325</td>
+<td align="right">198</td>
+<td align="right">17</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/3mm2ry"><img src="https://avatars.githubusercontent.com/u/235348581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3mm2ry"><b>Ammar Yaser</b></a><br><sub>&#64;3mm2ry · 1 followers</sub></td>
+<td><a href="https://github.com/3mm2ry"><img src="https://avatars.githubusercontent.com/u/235348581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3mm2ry"><b>Ammar Yaser</b></a><br><sub>&#64;3mm2ry · 2 followers</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">188</td>
 <td align="right">35</td>
@@ -1582,15 +1582,15 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mohamed Hammad](https://github.com/UnbreakableMJ) <sub>&#64;UnbreakableMJ</sub> | **1,212** | #4 |
+| 🥇 | [Mohamed Hammad](https://github.com/UnbreakableMJ) <sub>&#64;UnbreakableMJ</sub> | **1,340** | #4 |
 | 🥈 | [Abdullah Mohammed Salman](https://github.com/wacns) <sub>&#64;wacns</sub> | **695** | #3 |
 | 🥉 | [Sameh Foulad](https://github.com/sfoulad) <sub>&#64;sfoulad</sub> | **628** | #11 |
 | 4 | [Fatema Maitham](https://github.com/fatema-maitham) <sub>&#64;fatema-maitham</sub> | **282** | #6 |
 | 5 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **247** | #9 |
-| 6 | [Mahmood Alhawaj](https://github.com/Ma-hawaj) <sub>&#64;Ma-hawaj</sub> | **194** | #47 |
-| 7 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **182** | #8 |
-| 8 | [Ali Almahoozi](https://github.com/mahoozi97) <sub>&#64;mahoozi97</sub> | **161** | #20 |
-| 9 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **156** | #5 |
+| 6 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **198** | #5 |
+| 7 | [Mahmood Alhawaj](https://github.com/Ma-hawaj) <sub>&#64;Ma-hawaj</sub> | **194** | #47 |
+| 8 | [Baker](https://github.com/masterde) <sub>&#64;masterde</sub> | **182** | #8 |
+| 9 | [Ali Almahoozi](https://github.com/mahoozi97) <sub>&#64;mahoozi97</sub> | **161** | #20 |
 | 10 | [Omix01](https://github.com/Omix01) <sub>&#64;Omix01</sub> | **143** | #12 |
 
 </details>
@@ -1605,9 +1605,9 @@
 | 🥉 | [Ahmed Tarek](https://github.com/ctarek2015-wq) <sub>&#64;ctarek2015-wq</sub> | **21** | #13 |
 | 4 | [Fatima Alansari](https://github.com/falansari) <sub>&#64;falansari</sub> | **18** | #37 |
 | 5 | [r3](https://github.com/Rohin333) <sub>&#64;Rohin333</sub> | **18** | #281 |
-| 6 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **16** | #17 |
-| 7 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **11** | #9 |
-| 8 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **9** | #5 |
+| 6 | [SalehAbdulla](https://github.com/SalehAbdulla) <sub>&#64;SalehAbdulla</sub> | **17** | #5 |
+| 7 | [Hasan AlDoy](https://github.com/aldoyh) <sub>&#64;aldoyh</sub> | **16** | #17 |
+| 8 | [meshahid.973](https://github.com/meshahid973) <sub>&#64;meshahid973</sub> | **11** | #9 |
 | 9 | [Ali M.](https://github.com/xCuzSkillz) <sub>&#64;xCuzSkillz</sub> | **8** | #75 |
 | 10 | [Sameh Foulad](https://github.com/sfoulad) <sub>&#64;sfoulad</sub> | **5** | #11 |
 

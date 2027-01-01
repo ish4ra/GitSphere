@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>376</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>376</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;33k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ML.json">JSON</a>
 
 </div>
 
@@ -89,6 +89,15 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/Professor-minta"><img src="https://avatars.githubusercontent.com/u/318115288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Professor-minta"><b>Professor Issa Minta</b></a><br><sub>&#64;Professor-minta · 0 followers</sub></td>
+<td align="right"><b>530</b></td>
+<td align="right">308</td>
+<td align="right">213</td>
+<td align="right">1</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/skypper109"><img src="https://avatars.githubusercontent.com/u/119601338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skypper109"><b>SKYPPER</b></a><br><sub>&#64;skypper109 · 1 followers</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">409</td>
@@ -97,7 +106,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><a href="https://github.com/Abbv75"><img src="https://avatars.githubusercontent.com/u/69138625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abbv75"><b>Younouss Boré</b></a><br><sub>&#64;Abbv75 · 12 followers</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">393</td>
@@ -106,21 +115,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/LeoAz"><img src="https://avatars.githubusercontent.com/u/18053804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeoAz"><b>Lionel AZ</b></a><br><sub>&#64;LeoAz · 4 followers</sub></td>
 <td align="right"><b>408</b></td>
 <td align="right">388</td>
 <td align="right">9</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/Professor-minta"><img src="https://avatars.githubusercontent.com/u/318115288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Professor-minta"><b>Professor Issa Minta</b></a><br><sub>&#64;Professor-minta · 0 followers</sub></td>
-<td align="right"><b>397</b></td>
-<td align="right">243</td>
-<td align="right">148</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1115,11 +1115,11 @@
 | 271 | [Aboubacar DJENIKA](https://github.com/geekdjenika) <sub>&#64;geekdjenika</sub> | **3** | 2 | 0 | 1 | 0 |
 | 272 | [Abasse Maiga](https://github.com/RootAba) <sub>&#64;RootAba</sub> | **3** | 2 | 0 | 0 | 0 |
 | 273 | [Amagaraï Guindo](https://github.com/Amagarai) <sub>&#64;Amagarai</sub> | **3** | 2 | 0 | 0 | 0 |
-| 274 | [Fatimah-Dembele](https://github.com/Fatimah-Dembele) <sub>&#64;Fatimah-Dembele</sub> | **3** | 2 | 0 | 0 | 0 |
-| 275 | [Kondjiri Fané](https://github.com/kondjiri) <sub>&#64;kondjiri</sub> | **3** | 2 | 1 | 0 | 0 |
-| 276 | [Med](https://github.com/Mohamedtoure-moh) <sub>&#64;Mohamedtoure-moh</sub> | **3** | 2 | 0 | 0 | 0 |
-| 277 | [NOUHOUN KANTE](https://github.com/nouhounkante) <sub>&#64;nouhounkante</sub> | **3** | 2 | 0 | 0 | 0 |
-| 278 | [Sory](https://github.com/berthesory) <sub>&#64;berthesory</sub> | **3** | 2 | 0 | 0 | 0 |
+| 274 | [Sory](https://github.com/berthesory) <sub>&#64;berthesory</sub> | **3** | 2 | 0 | 0 | 0 |
+| 275 | [Fatimah-Dembele](https://github.com/Fatimah-Dembele) <sub>&#64;Fatimah-Dembele</sub> | **3** | 2 | 0 | 0 | 0 |
+| 276 | [Kondjiri Fané](https://github.com/kondjiri) <sub>&#64;kondjiri</sub> | **3** | 2 | 1 | 0 | 0 |
+| 277 | [Med](https://github.com/Mohamedtoure-moh) <sub>&#64;Mohamedtoure-moh</sub> | **3** | 2 | 0 | 0 | 0 |
+| 278 | [NOUHOUN KANTE](https://github.com/nouhounkante) <sub>&#64;nouhounkante</sub> | **3** | 2 | 0 | 0 | 0 |
 | 279 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **3** | 2 | 0 | 0 | 0 |
 | 280 | [Boulby](https://github.com/togolabrehima) <sub>&#64;togolabrehima</sub> | **3** | 2 | 0 | 0 | 0 |
 | 281 | [Zeze Lamar](https://github.com/Zezelamar) <sub>&#64;Zezelamar</sub> | **3** | 2 | 0 | 0 | 0 |
@@ -1229,7 +1229,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dioman Keïta](https://github.com/Dioman-Keita) <sub>&#64;Dioman-Keita</sub> | **273** | #3 |
-| 🥈 | [Professor Issa Minta](https://github.com/Professor-minta) <sub>&#64;Professor-minta</sub> | **148** | #11 |
+| 🥈 | [Professor Issa Minta](https://github.com/Professor-minta) <sub>&#64;Professor-minta</sub> | **213** | #8 |
 | 🥉 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **99** | #5 |
 | 4 | [Boureima MAIGA](https://github.com/Babasky) <sub>&#64;Babasky</sub> | **72** | #20 |
 | 5 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **67** | #7 |
@@ -1255,7 +1255,7 @@
 | 7 | [Victor ZUGADI](https://github.com/bamatic) <sub>&#64;bamatic</sub> | **3** | #49 |
 | 8 | [Aken](https://github.com/abdelkane-dev) <sub>&#64;abdelkane-dev</sub> | **3** | #51 |
 | 9 | [कोनेके](https://github.com/koneke55) <sub>&#64;koneke55</sub> | **2** | #1 |
-| 10 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **2** | #8 |
+| 10 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **2** | #9 |
 
 </details>
 

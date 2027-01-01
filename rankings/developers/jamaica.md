@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">134</td>
 <td><sub>kingston, JM</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Tajcore"><img src="https://avatars.githubusercontent.com/u/45900878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tajcore"><b>Tahjyei Thompson</b></a><br><sub>&#64;Tajcore</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">55</td>
 <td><sub>Portmore, Jamaica</sub></td>
 </tr>

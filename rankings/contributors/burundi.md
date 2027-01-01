@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 695</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 344</sub> |
+| <a href="../burundi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burundi.md">👥<br><sub>Developers</sub><br><sub>🟢 696</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 344</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -188,6 +188,15 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/francoisrigo9-oss"><img src="https://avatars.githubusercontent.com/u/306826517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francoisrigo9-oss"><b>francoisrigo9-oss</b></a><br><sub>&#64;francoisrigo9-oss · 0 followers</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">225</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/luckson-dev"><img src="https://avatars.githubusercontent.com/u/164260676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luckson-dev"><b>Luckson</b></a><br><sub>&#64;luckson-dev · 6 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">213</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/Expendadeur"><img src="https://avatars.githubusercontent.com/u/184646559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Expendadeur"><b>NZAMBIMANA Janvier</b></a><br><sub>&#64;Expendadeur · 1 followers</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">203</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/miguelandy875"><img src="https://avatars.githubusercontent.com/u/102045298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miguelandy875"><b>Habyarimana Andy Miguel</b></a><br><sub>&#64;miguelandy875 · 6 followers</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">155</td>
@@ -214,19 +223,10 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/NiBienvenu"><img src="https://avatars.githubusercontent.com/u/106779334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiBienvenu"><b>Bienvenu Nicimpaye</b></a><br><sub>&#64;NiBienvenu · 11 followers</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">214</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/francoisrigo9-oss"><img src="https://avatars.githubusercontent.com/u/306826517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francoisrigo9-oss"><b>francoisrigo9-oss</b></a><br><sub>&#64;francoisrigo9-oss · 0 followers</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">209</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1201,7 +1201,7 @@
 | 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **56** | #6 |
 | 4 | [IdrissM](https://github.com/IdrissMulenga) <sub>&#64;IdrissMulenga</sub> | **44** | #12 |
 | 5 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **34** | #5 |
-| 6 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **30** | #21 |
+| 6 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **30** | #22 |
 | 7 | [Franck Nsabimana](https://github.com/sgenlecroyant) <sub>&#64;sgenlecroyant</sub> | **29** | #58 |
 | 8 | [Jubu Niyoko Dev](https://github.com/JubuNiyokoDev) <sub>&#64;JubuNiyokoDev</sub> | **23** | #14 |
 | 9 | [Sameer HASHAM](https://github.com/sameerkapour1) <sub>&#64;sameerkapour1</sub> | **17** | #44 |
@@ -1215,7 +1215,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Allan Stockman RUGANO](https://github.com/srugano) <sub>&#64;srugano</sub> | **57** | #7 |
-| 🥈 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **25** | #21 |
+| 🥈 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **25** | #22 |
 | 🥉 | [Fleury](https://github.com/butofleury) <sub>&#64;butofleury</sub> | **22** | #6 |
 | 4 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **7** | #5 |
 | 5 | [Dahl NDAYISENGA](https://github.com/Dahl23) <sub>&#64;Dahl23</sub> | **4** | #60 |
@@ -1235,7 +1235,7 @@
 | 🥇 | [calvinDev](https://github.com/Mutimanwa) <sub>&#64;Mutimanwa</sub> | **61** | #5 |
 | 🥈 | [Burundi Optimization &amp; Intelligence (BO…](https://github.com/Boi2026) <sub>&#64;Boi2026</sub> | **11** | #28 |
 | 🥉 | [Trésor Muco](https://github.com/muco-rolle) <sub>&#64;muco-rolle</sub> | **11** | #96 |
-| 4 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | #21 |
+| 4 | [Habyarimana Andy Miguel](https://github.com/miguelandy875) <sub>&#64;miguelandy875</sub> | **6** | #22 |
 | 5 | [MrSimon](https://github.com/SI-tech-bit) <sub>&#64;SI-tech-bit</sub> | **2** | #110 |
 | 6 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **2** | #136 |
 | 7 | [ALi Golden](https://github.com/danichatup-stack) <sub>&#64;danichatup-stack</sub> | **2** | #204 |
@@ -1249,7 +1249,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 695 of 695 discovered developers (0 awaiting measurement).
+- **Measured:** 696 of 696 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 16 Dec 2026.

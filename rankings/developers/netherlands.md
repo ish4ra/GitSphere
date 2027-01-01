@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/m-ou-se"><img src="https://avatars.githubusercontent.com/u/783247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-ou-se"><b>Mara Bos</b></a><br><sub>&#64;m-ou-se</sub></td>
-<td align="right"><b>3,852</b></td>
+<td align="right"><b>3,853</b></td>
 <td align="right">108</td>
 <td><sub>Delft, Netherlands</sub></td>
 </tr>
@@ -797,7 +797,7 @@
 | 163 | [Coder Shiyar](https://github.com/codershiyar) <sub>&#64;codershiyar</sub> | **638** | 41 | <sub>Netherlands</sub> |
 | 164 | [Pascal Baljet](https://github.com/pascalbaljet) <sub>&#64;pascalbaljet</sub> | **636** | 175 | <sub>The Netherlands</sub> |
 | 165 | [Danny van Kooten](https://github.com/dannyvankooten) <sub>&#64;dannyvankooten</sub> | **631** | 57 | <sub>Nijmegen, The Netherlands</sub> |
-| 166 | [Caio Delgado](https://github.com/caiodelgadonew) <sub>&#64;caiodelgadonew</sub> | **627** | 41 | <sub>Amsterdam - Netherlands</sub> |
+| 166 | [Caio Delgado](https://github.com/caiodelgadonew) <sub>&#64;caiodelgadonew</sub> | **628** | 41 | <sub>Amsterdam - Netherlands</sub> |
 | 167 | [Matthew Little](https://github.com/zone117x) <sub>&#64;zone117x</sub> | **616** | 162 | <sub>Amsterdam, Netherlands</sub> |
 | 168 | [Willem Melching](https://github.com/pd0wm) <sub>&#64;pd0wm</sub> | **614** | 29 | <sub>The Netherlands</sub> |
 | 169 | [Rik](https://github.com/rikschennink) <sub>&#64;rikschennink</sub> | **607** | 70 | <sub>The Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

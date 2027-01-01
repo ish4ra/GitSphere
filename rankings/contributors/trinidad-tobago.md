@@ -63,11 +63,11 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mreid-tt"><img src="https://avatars.githubusercontent.com/u/943378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mreid-tt"><b>Michael Reid</b></a><br><sub>&#64;mreid-tt · 10 followers</sub></td>
-<td align="right"><b>1,389</b></td>
-<td align="right">655</td>
-<td align="right">627</td>
-<td align="right">90</td>
-<td align="right">15</td>
+<td align="right"><b>1,414</b></td>
+<td align="right">667</td>
+<td align="right">640</td>
+<td align="right">91</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -1179,7 +1179,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **2,549** | #1 |
 | 🥈 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **667** | #2 |
-| 🥉 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **627** | #5 |
+| 🥉 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **640** | #5 |
 | 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **149** | #27 |
 | 5 | [Moses](https://github.com/MosesXD) <sub>&#64;MosesXD</sub> | **116** | #18 |
 | 6 | [Somi](https://github.com/Somi-Project) <sub>&#64;Somi-Project</sub> | **90** | #23 |
@@ -1195,7 +1195,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **90** | #5 |
+| 🥇 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **91** | #5 |
 | 🥈 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **50** | #1 |
 | 🥉 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **38** | #2 |
 | 4 | [Liann Maicoo](https://github.com/LiannMaicoo) <sub>&#64;LiannMaicoo</sub> | **33** | #47 |
@@ -1222,7 +1222,7 @@
 | 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #15 |
 | 8 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **19** | #113 |
 | 9 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **18** | #39 |
-| 10 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **15** | #5 |
+| 10 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **14** | #5 |
 
 </details>
 

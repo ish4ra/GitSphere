@@ -813,7 +813,7 @@
 | 179 | [Ousmane KA](https://github.com/Ousoka) <sub>&#64;Ousoka</sub> | **26** | 48 | <sub>Diamniadio - Dakar/Senegal</sub> |
 | 180 | [Babacar NDONG](https://github.com/babstrap) <sub>&#64;babstrap</sub> | **26** | 43 | <sub>Dakar, Sénégal</sub> |
 | 181 | [Amadou SALL](https://github.com/Amady01) <sub>&#64;Amady01</sub> | **26** | 35 | <sub>Dakar</sub> |
-| 182 | [paolo](https://github.com/ruskovin) <sub>&#64;ruskovin</sub> | **26** | 20 | <sub>Senegal</sub> |
+| 182 | [paolo](https://github.com/ruskovin) <sub>&#64;ruskovin</sub> | **26** | 21 | <sub>Senegal</sub> |
 | 183 | [moussa sow dieme](https://github.com/Mafieuu) <sub>&#64;Mafieuu</sub> | **26** | 18 | <sub>senegal</sub> |
 | 184 | [Pablo Genius](https://github.com/Pabocha) <sub>&#64;Pabocha</sub> | **26** | 14 | <sub>Dakar, Liberté 6</sub> |
 | 185 | [ReddingCode](https://github.com/asseBadiane) <sub>&#64;asseBadiane</sub> | **25** | 112 | <sub>Senegal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,699 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,698 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

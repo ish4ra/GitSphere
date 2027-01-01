@@ -984,12 +984,12 @@
 | 342 | [Soufian ALJAOUI](https://github.com/saljaoui) <sub>&#64;saljaoui</sub> | **106** | 43 | <sub>Oujda, Morocco</sub> |
 | 343 | [Soufian Bouktaib](https://github.com/sofexbk) <sub>&#64;sofexbk</sub> | **106** | 40 | <sub>Tangier</sub> |
 | 344 | [&#95;&#95;mo&#95;san&#95;&#95;](https://github.com/m0saan) <sub>&#64;m0saan</sub> | **105** | 165 | <sub>Morocco Benguerir</sub> |
-| 345 | [Arafat Bouchafra](https://github.com/arafat877) <sub>&#64;arafat877</sub> | **104** | 2,669 | <sub>Nador (Morocco)</sub> |
-| 346 | [Adil Marghadi](https://github.com/adilmarghadi1) <sub>&#64;adilmarghadi1</sub> | **104** | 239 | <sub>Rabat</sub> |
-| 347 | [Hamza Maach](https://github.com/hmaach) <sub>&#64;hmaach</sub> | **104** | 58 | <sub>Oujda, Morocco</sub> |
-| 348 | [Mohamed Achaq](https://github.com/chaqchase) <sub>&#64;chaqchase</sub> | **104** | 44 | <sub>Morocco</sub> |
-| 349 | [zakaria tabati](https://github.com/zakariatabati) <sub>&#64;zakariatabati</sub> | **104** | 43 | <sub>Marroc</sub> |
-| 350 | [Abdelkader ALLAM](https://github.com/aallamaa) <sub>&#64;aallamaa</sub> | **104** | 24 | <sub>Marrakesh, Morocco</sub> |
+| 345 | [zakaria tabati](https://github.com/zakariatabati) <sub>&#64;zakariatabati</sub> | **105** | 43 | <sub>Marroc</sub> |
+| 346 | [Abdelkader ALLAM](https://github.com/aallamaa) <sub>&#64;aallamaa</sub> | **105** | 24 | <sub>Marrakesh, Morocco</sub> |
+| 347 | [Arafat Bouchafra](https://github.com/arafat877) <sub>&#64;arafat877</sub> | **104** | 2,669 | <sub>Nador (Morocco)</sub> |
+| 348 | [Adil Marghadi](https://github.com/adilmarghadi1) <sub>&#64;adilmarghadi1</sub> | **104** | 239 | <sub>Rabat</sub> |
+| 349 | [Hamza Maach](https://github.com/hmaach) <sub>&#64;hmaach</sub> | **104** | 58 | <sub>Oujda, Morocco</sub> |
+| 350 | [Mohamed Achaq](https://github.com/chaqchase) <sub>&#64;chaqchase</sub> | **104** | 44 | <sub>Morocco</sub> |
 | 351 | [Yuuuuuri01](https://github.com/Yuuuri01) <sub>&#64;Yuuuri01</sub> | **104** | 19 | <sub>khouribga/Morocco</sub> |
 | 352 | [sounny](https://github.com/sounny) <sub>&#64;sounny</sub> | **103** | 374 | <sub>Dreaming of Morocco</sub> |
 | 353 | [anas elmakhloufi](https://github.com/anasmak03) <sub>&#64;anasmak03</sub> | **103** | 65 | <sub>morocco rabat</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,415 attributed developers are tracked; the cutoff is 41 followers.
+- Organizations are excluded. 2,414 attributed developers are tracked; the cutoff is 41 followers.
 - **Location discovery:** term 2 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

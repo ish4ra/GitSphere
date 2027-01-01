@@ -815,15 +815,15 @@
 | 181 | [douglas nyabasa](https://github.com/DouglaNyabasa) <sub>&#64;DouglaNyabasa</sub> | **22** | 61 | <sub>Zimbabwe, Harare</sub> |
 | 182 | [Chengetanai Mukanhairi](https://github.com/Chengetanaim) <sub>&#64;Chengetanaim</sub> | **22** | 47 | <sub>Harare, Zimbabwe</sub> |
 | 183 | [Sicelo Sitsha](https://github.com/sicelo17) <sub>&#64;sicelo17</sub> | **22** | 40 | <sub>Zimbabwe</sub> |
-| 184 | [Leslie Nyahwa](https://github.com/leslieongit) <sub>&#64;leslieongit</sub> | **22** | 28 | <sub>Harare, Zimbabwe</sub> |
-| 185 | [Loyd Tafireyi](https://github.com/Loydtafireyi) <sub>&#64;Loydtafireyi</sub> | **22** | 17 | <sub>Harare, Zimbabwe</sub> |
-| 186 | [Bezy427](https://github.com/Bezy427) <sub>&#64;Bezy427</sub> | **22** | 16 | <sub>Harare, Zimbabwe</sub> |
-| 187 | [Kuda Zafevere](https://github.com/trixxmanaty) <sub>&#64;trixxmanaty</sub> | **22** | 15 | <sub>Harare</sub> |
-| 188 | [Shewart](https://github.com/Shewart) <sub>&#64;Shewart</sub> | **21** | 302 | <sub>Harare</sub> |
-| 189 | [Promise Kudzai Makufa](https://github.com/KudzaiMakufa) <sub>&#64;KudzaiMakufa</sub> | **21** | 58 | <sub>Harare ,Zimbabwe</sub> |
-| 190 | [Munyaradzi Matindike](https://github.com/devMunyaradziMatindike) <sub>&#64;devMunyaradziMatindike</sub> | **21** | 45 | <sub>Harare,Zimbabwe</sub> |
-| 191 | [Abigirl Muchineripi](https://github.com/AbigirlMuchineripi) <sub>&#64;AbigirlMuchineripi</sub> | **21** | 37 | <sub>Zimbabwe</sub> |
-| 192 | [TERRENCE CHUWE](https://github.com/PAPA-CHUWE) <sub>&#64;PAPA-CHUWE</sub> | **21** | 34 | <sub>HARARE,ZIMBABWE</sub> |
+| 184 | [TERRENCE CHUWE](https://github.com/PAPA-CHUWE) <sub>&#64;PAPA-CHUWE</sub> | **22** | 34 | <sub>HARARE,ZIMBABWE</sub> |
+| 185 | [Leslie Nyahwa](https://github.com/leslieongit) <sub>&#64;leslieongit</sub> | **22** | 28 | <sub>Harare, Zimbabwe</sub> |
+| 186 | [Loyd Tafireyi](https://github.com/Loydtafireyi) <sub>&#64;Loydtafireyi</sub> | **22** | 17 | <sub>Harare, Zimbabwe</sub> |
+| 187 | [Bezy427](https://github.com/Bezy427) <sub>&#64;Bezy427</sub> | **22** | 16 | <sub>Harare, Zimbabwe</sub> |
+| 188 | [Kuda Zafevere](https://github.com/trixxmanaty) <sub>&#64;trixxmanaty</sub> | **22** | 15 | <sub>Harare</sub> |
+| 189 | [Shewart](https://github.com/Shewart) <sub>&#64;Shewart</sub> | **21** | 302 | <sub>Harare</sub> |
+| 190 | [Promise Kudzai Makufa](https://github.com/KudzaiMakufa) <sub>&#64;KudzaiMakufa</sub> | **21** | 58 | <sub>Harare ,Zimbabwe</sub> |
+| 191 | [Munyaradzi Matindike](https://github.com/devMunyaradziMatindike) <sub>&#64;devMunyaradziMatindike</sub> | **21** | 45 | <sub>Harare,Zimbabwe</sub> |
+| 192 | [Abigirl Muchineripi](https://github.com/AbigirlMuchineripi) <sub>&#64;AbigirlMuchineripi</sub> | **21** | 37 | <sub>Zimbabwe</sub> |
 | 193 | [Job Gwese](https://github.com/jbgwese) <sub>&#64;jbgwese</sub> | **21** | 23 | <sub>Harare</sub> |
 | 194 | [Lincoln Tawanda Dausi](https://github.com/WandaDausi) <sub>&#64;WandaDausi</sub> | **21** | 9 | <sub>Harare, Zimbabwe</sub> |
 | 195 | [Bruce Chigwa](https://github.com/BruceIC) <sub>&#64;BruceIC</sub> | **21** | 7 | <sub>Harare, Zimbabwe</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 2,035 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,034 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** round completed 28 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

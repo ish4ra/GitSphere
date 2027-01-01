@@ -794,7 +794,7 @@
 | 160 | [Adrián Lomas](https://github.com/glomadrian) <sub>&#64;glomadrian</sub> | **601** | 23 | <sub>Barcelona, Spain</sub> |
 | 161 | [Paolo Di Tommaso](https://github.com/pditommaso) <sub>&#64;pditommaso</sub> | **595** | 206 | <sub>Barcelona, Spain</sub> |
 | 162 | [Rafael de Oleza](https://github.com/rafeca) <sub>&#64;rafeca</sub> | **593** | 80 | <sub>Barcelona, Spain</sub> |
-| 163 | [Daniel Estévez](https://github.com/daniestevez) <sub>&#64;daniestevez</sub> | **591** | 134 | <sub>Madrid, Spain</sub> |
+| 163 | [Daniel Estévez](https://github.com/daniestevez) <sub>&#64;daniestevez</sub> | **592** | 134 | <sub>Madrid, Spain</sub> |
 | 164 | [Vadim Markovtsev](https://github.com/vmarkovtsev) <sub>&#64;vmarkovtsev</sub> | **587** | 235 | <sub>Madrid</sub> |
 | 165 | [Pablo Hoffman](https://github.com/pablohoffman) <sub>&#64;pablohoffman</sub> | **578** | 15 | <sub>Madrid, Spain</sub> |
 | 166 | [Pedro Plasencia](https://github.com/pedrovelasquez9) <sub>&#64;pedrovelasquez9</sub> | **577** | 147 | <sub>España</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

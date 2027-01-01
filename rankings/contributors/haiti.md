@@ -116,6 +116,15 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/samoentrepreneur"><img src="https://avatars.githubusercontent.com/u/235780786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoentrepreneur"><b>samoentrepreneur</b></a><br><sub>&#64;samoentrepreneur · 1 followers</sub></td>
+<td align="right"><b>360</b></td>
+<td align="right">337</td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/ritchartconcept"><img src="https://avatars.githubusercontent.com/u/93392448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritchartconcept"><b>Fritzner Richard</b></a><br><sub>&#64;ritchartconcept · 1 followers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">353</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/Feddy509"><img src="https://avatars.githubusercontent.com/u/210743359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Feddy509"><b>Fednel&#95;Charite</b></a><br><sub>&#64;Feddy509 · 0 followers</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">236</td>
@@ -133,20 +142,11 @@
 <td align="right">34</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/FoundationAAKLAMActionede509"><img src="https://avatars.githubusercontent.com/u/290597575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FoundationAAKLAMActionede509"><b>FoundationAAKLAMActionede509</b></a><br><sub>&#64;FoundationAAKLAMActionede509 · 0 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">331</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/samoentrepreneur"><img src="https://avatars.githubusercontent.com/u/235780786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samoentrepreneur"><b>samoentrepreneur</b></a><br><sub>&#64;samoentrepreneur · 1 followers</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">320</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1183,7 +1183,7 @@
 | 4 | [Exe Natanael](https://github.com/Natanael-Exe) <sub>&#64;Natanael-Exe</sub> | **115** | #5 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **81** | #2 |
 | 6 | [Pierre Robentz CASSION](https://github.com/thecassion) <sub>&#64;thecassion</sub> | **61** | #18 |
-| 7 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #12 |
+| 7 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **53** | #13 |
 | 8 | [Odilson W. Italis](https://github.com/odilson-dev) <sub>&#64;odilson-dev</sub> | **41** | #17 |
 | 9 | [Beaudry Jean Sauvenel](https://github.com/jsbeaudry) <sub>&#64;jsbeaudry</sub> | **34** | #31 |
 | 10 | [Bendy SERVILUS](https://github.com/bendy2509) <sub>&#64;bendy2509</sub> | **32** | #20 |
@@ -1215,7 +1215,7 @@
 | 🥉 | [Celo-HaiTi &amp; FreClean](https://github.com/CeloHaiTiFreClean) <sub>&#64;CeloHaiTiFreClean</sub> | **68** | #9 |
 | 4 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #19 |
 | 5 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |
-| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **34** | #12 |
+| 6 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **34** | #13 |
 | 7 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **5** | #26 |
 | 8 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #73 |
 | 9 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #60 |

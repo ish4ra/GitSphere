@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 
@@ -62,21 +62,21 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/weyert"><img src="https://avatars.githubusercontent.com/u/7049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weyert"><b>Weyert de Boer</b></a><br><sub>&#64;weyert · 43 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">88</td>
+<td align="right">20</td>
+<td align="right">6</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/theowlsden"><img src="https://avatars.githubusercontent.com/u/38991581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theowlsden"><b>Shaquil Maria</b></a><br><sub>&#64;theowlsden · 4 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">93</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
-<td><a href="https://github.com/weyert"><img src="https://avatars.githubusercontent.com/u/7049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weyert"><b>Weyert de Boer</b></a><br><sub>&#64;weyert · 43 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">69</td>
-<td align="right">7</td>
-<td align="right">6</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -379,12 +379,12 @@
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **652** | #1 |
 | 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **143** | #2 |
 | 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **91** | #3 |
-| 4 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **7** | #6 |
+| 4 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **20** | #5 |
 | 5 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #15 |
 | 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **6** | #8 |
 | 7 | [Richard Scoop](https://github.com/rscoopcur) <sub>&#64;rscoopcur</sub> | **4** | #10 |
 | 8 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **3** | #4 |
-| 9 | [Shaquil Maria](https://github.com/theowlsden) <sub>&#64;theowlsden</sub> | **3** | #5 |
+| 9 | [Shaquil Maria](https://github.com/theowlsden) <sub>&#64;theowlsden</sub> | **3** | #6 |
 | 10 | [Jentan Bernardus](https://github.com/jentanbernardus) <sub>&#64;jentanbernardus</sub> | **2** | #24 |
 
 </details>
@@ -395,7 +395,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **45** | #1 |
-| 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
+| 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #5 |
 | 🥉 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **1** | #2 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **1** | #7 |
 
@@ -410,7 +410,7 @@
 | 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **82** | #2 |
 | 🥉 | [schroef](https://github.com/schroef) <sub>&#64;schroef</sub> | **19** | #9 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **11** | #7 |
-| 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **2** | #6 |
+| 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **2** | #5 |
 | 6 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **1** | #4 |
 | 7 | [Vlad Verheij](https://github.com/05v) <sub>&#64;05v</sub> | **1** | #18 |
 | 8 | [Joscelin Trouwborst](https://github.com/JoscTr) <sub>&#64;JoscTr</sub> | **1** | #33 |

@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/louisedesadeleer"><img src="https://avatars.githubusercontent.com/u/54376811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/louisedesadeleer"><b>Louise de Sadeleer</b></a><br><sub>&#64;louisedesadeleer</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">14</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -770,7 +770,7 @@
 | 136 | [Rafael Costa](https://github.com/raamcosta) <sub>&#64;raamcosta</sub> | **293** | 19 | <sub>Leiria, Portugal</sub> |
 | 137 | [Rui Marinho](https://github.com/ruimarinho) <sub>&#64;ruimarinho</sub> | **292** | 81 | <sub>Portugal</sub> |
 | 138 | [José Mota](https://github.com/josemotanet) <sub>&#64;josemotanet</sub> | **292** | 1 | <sub>Aveiro, Portugal</sub> |
-| 139 | [dfdx047](https://github.com/dfdx047) <sub>&#64;dfdx047</sub> | **286** | 39 | <sub>Portugal</sub> |
+| 139 | [dfdx047](https://github.com/dfdx047) <sub>&#64;dfdx047</sub> | **287** | 39 | <sub>Portugal</sub> |
 | 140 | [Sofia Santos](https://github.com/RisingFisan) <sub>&#64;RisingFisan</sub> | **286** | 39 | <sub>Braga, Portugal</sub> |
 | 141 | [Paulo Ribeiro](https://github.com/paulinho-16) <sub>&#64;paulinho-16</sub> | **284** | 48 | <sub>Portugal</sub> |
 | 142 | [Alix Axel](https://github.com/alixaxel) <sub>&#64;alixaxel</sub> | **279** | 22 | <sub>Portugal</sub> |
@@ -1122,7 +1122,7 @@
 | 480 | [Natália Oliveira](https://github.com/nfo94) <sub>&#64;nfo94</sub> | **105** | 76 | <sub>Porto, Portugal</sub> |
 | 481 | [Duarte Morais](https://github.com/duarte3333) <sub>&#64;duarte3333</sub> | **105** | 34 | <sub>Lisbon, Portugal</sub> |
 | 482 | [Ebenézer Marquezine](https://github.com/ebmarque) <sub>&#64;ebmarque</sub> | **105** | 16 | <sub>Porto, Portugal</sub> |
-| 483 | [joaquim.org](https://github.com/joaquimorg) <sub>&#64;joaquimorg</sub> | **104** | 116 | <sub>Lisbon, Portugal</sub> |
+| 483 | [joaquim.org](https://github.com/joaquimorg) <sub>&#64;joaquimorg</sub> | **104** | 117 | <sub>Lisbon, Portugal</sub> |
 | 484 | [Manuel Afonso](https://github.com/ManuelPauloAfonso) <sub>&#64;ManuelPauloAfonso</sub> | **104** | 21 | <sub>Portugal</sub> |
 | 485 | [Resende](https://github.com/ZePedroResende) <sub>&#64;ZePedroResende</sub> | **103** | 111 | <sub>Portugal</sub> |
 | 486 | [Patrícia Gomes dos Santos Silva](https://github.com/gss-patricia) <sub>&#64;gss-patricia</sub> | **103** | 81 | <sub>Braga - Portugal</sub> |
@@ -1148,14 +1148,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Leonel Dias](https://github.com/leoneljdias) <sub>&#64;leoneljdias</sub> | **102** | 10 | <sub>Portugal</sub> |
-| 502 | [Marcus Derencius](https://github.com/derencius) <sub>&#64;derencius</sub> | **102** | 8 | <sub>Viana do Castelo, Portugal</sub> |
-| 503 | [Elton Santos](https://github.com/eltonsantos) <sub>&#64;eltonsantos</sub> | **101** | 406 | <sub>Covilhã/Portugal</sub> |
-| 504 | [Stuart Farmer](https://github.com/StuartFarmer) <sub>&#64;StuartFarmer</sub> | **101** | 77 | <sub>Lisbon, Portugal</sub> |
-| 505 | [Alberto Simões](https://github.com/ambs) <sub>&#64;ambs</sub> | **101** | 71 | <sub>Braga, Portugal</sub> |
-| 506 | [Tiago Costa](https://github.com/mistic) <sub>&#64;mistic</sub> | **101** | 60 | <sub>Porto, Portugal</sub> |
-| 507 | [Júlio](https://github.com/JulioJPinto) <sub>&#64;JulioJPinto</sub> | **101** | 39 | <sub>Braga, Portugal</sub> |
-| 508 | [Jacqueline](https://github.com/jacqueqa) <sub>&#64;jacqueqa</sub> | **101** | 22 | <sub>Porto - Portugal</sub> |
+| 501 | [Marcus Derencius](https://github.com/derencius) <sub>&#64;derencius</sub> | **102** | 8 | <sub>Viana do Castelo, Portugal</sub> |
+| 502 | [Elton Santos](https://github.com/eltonsantos) <sub>&#64;eltonsantos</sub> | **101** | 406 | <sub>Covilhã/Portugal</sub> |
+| 503 | [Stuart Farmer](https://github.com/StuartFarmer) <sub>&#64;StuartFarmer</sub> | **101** | 77 | <sub>Lisbon, Portugal</sub> |
+| 504 | [Alberto Simões](https://github.com/ambs) <sub>&#64;ambs</sub> | **101** | 71 | <sub>Braga, Portugal</sub> |
+| 505 | [Tiago Costa](https://github.com/mistic) <sub>&#64;mistic</sub> | **101** | 60 | <sub>Porto, Portugal</sub> |
+| 506 | [Júlio](https://github.com/JulioJPinto) <sub>&#64;JulioJPinto</sub> | **101** | 39 | <sub>Braga, Portugal</sub> |
+| 507 | [Jacqueline](https://github.com/jacqueqa) <sub>&#64;jacqueqa</sub> | **101** | 22 | <sub>Porto - Portugal</sub> |
+| 508 | [Leonel Dias](https://github.com/leoneljdias) <sub>&#64;leoneljdias</sub> | **101** | 10 | <sub>Portugal</sub> |
 | 509 | [Pedro Polisenso](https://github.com/pedropolisenso) <sub>&#64;pedropolisenso</sub> | **101** | 4 | <sub>Lisbon, Portugal</sub> |
 | 510 | [José Augusto Guimarães](https://github.com/JAugustoGuimaraes) <sub>&#64;JAugustoGuimaraes</sub> | **100** | 688 | <sub>Portugal</sub> |
 | 511 | [José Simões](https://github.com/josesimoes) <sub>&#64;josesimoes</sub> | **100** | 170 | <sub>Leiria, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

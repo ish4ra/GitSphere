@@ -19,25 +19,25 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/rasali535"><img src="https://avatars.githubusercontent.com/u/222586583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasali535"><b>Alpheaus Chiwaze</b></a><br><sub>&#64;rasali535 · 6 followers</sub></td>
-<td align="right"><b>2,964</b></td>
-<td align="right">2,621</td>
-<td align="right">298</td>
+<td><a href="https://github.com/rasali535"><img src="https://avatars.githubusercontent.com/u/222586583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasali535"><b>Alpheaus Chiwaze</b></a><br><sub>&#64;rasali535 · 7 followers</sub></td>
+<td align="right"><b>3,012</b></td>
+<td align="right">2,666</td>
+<td align="right">301</td>
 <td align="right">0</td>
 <td align="right">6</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mwmiller"><img src="https://avatars.githubusercontent.com/u/6280000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwmiller"><b>Matt Miller</b></a><br><sub>&#64;mwmiller · 47 followers</sub></td>
-<td align="right"><b>1,619</b></td>
-<td align="right">1,601</td>
+<td align="right"><b>1,644</b></td>
+<td align="right">1,626</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -1467,7 +1467,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Alpheaus Chiwaze](https://github.com/rasali535) <sub>&#64;rasali535</sub> | **298** | #1 |
+| 🥇 | [Alpheaus Chiwaze](https://github.com/rasali535) <sub>&#64;rasali535</sub> | **301** | #1 |
 | 🥈 | [Olebogeng Mbedzi](https://github.com/darula-hpp) <sub>&#64;darula-hpp</sub> | **265** | #5 |
 | 🥉 | [Arnold Tyvern Madamombe](https://github.com/arnold1990-cell) <sub>&#64;arnold1990-cell</sub> | **202** | #8 |
 | 4 | [Mooketsi Vincent Magwaza](https://github.com/MooketsiMagwaza) <sub>&#64;MooketsiMagwaza</sub> | **164** | #6 |

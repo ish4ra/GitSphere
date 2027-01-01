@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Espoir-Loem"><img src="https://avatars.githubusercontent.com/u/108950035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Espoir-Loem"><b>Espoir LOEMBA</b></a><br><sub>&#64;Espoir-Loem · 14 followers</sub></td>
-<td align="right"><b>7,765</b></td>
-<td align="right">5,932</td>
-<td align="right">895</td>
-<td align="right">61</td>
-<td align="right">817</td>
+<td align="right"><b>8,146</b></td>
+<td align="right">6,178</td>
+<td align="right">961</td>
+<td align="right">66</td>
+<td align="right">880</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -1408,7 +1408,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **895** | #1 |
+| 🥇 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **961** | #1 |
 | 🥈 | [JihrelDev](https://github.com/gedeon2306) <sub>&#64;gedeon2306</sub> | **482** | #5 |
 | 🥉 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **451** | #4 |
 | 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **269** | #6 |
@@ -1427,7 +1427,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **267** | #6 |
-| 🥈 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **61** | #1 |
+| 🥈 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **66** | #1 |
 | 🥉 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #49 |
 | 4 | [HIRWA Jean Baptiste](https://github.com/JBixx) <sub>&#64;JBixx</sub> | **33** | #50 |
 | 5 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **32** | #23 |
@@ -1444,7 +1444,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **817** | #1 |
+| 🥇 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **880** | #1 |
 | 🥈 | [Josue Kouka](https://github.com/josuebrunel) <sub>&#64;josuebrunel</sub> | **377** | #7 |
 | 🥉 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **294** | #4 |
 | 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **261** | #6 |

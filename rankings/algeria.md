@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/svoboda18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svoboda18/magiskboot"><b>svoboda18/magiskboot</b></a><br><sub>(dirty) MagiskBoot - Boot Image Modification Tool (Windows)</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>197</b></td>
 <td align="right">36</td>
 <td>C++</td>
 </tr>
@@ -751,7 +751,7 @@
 | Pascal | 1 | ▎ | 320 | #35 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | Rust | 1 | ▎ | 287 | #40 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
 | C# | 1 | ▎ | 250 | #43 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
-| C++ | 1 | ▎ | 196 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
+| C++ | 1 | ▎ | 197 | #54 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 167 | #65 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
 | Lua | 1 | ▎ | 146 | #75 <a href="https://github.com/bkader/Skada-WoTLK">bkader/Skada-WoTLK</a> |
 | Ruby | 1 | ▎ | 138 | #80 <a href="https://github.com/M4sc3r4n0/avoidz">M4sc3r4n0/avoidz</a> |

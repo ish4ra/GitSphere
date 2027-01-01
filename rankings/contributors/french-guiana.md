@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>34</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>34</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi · 448 followers</sub></td>
+<td align="right"><b>563</b></td>
+<td align="right">519</td>
+<td align="right">35</td>
+<td align="right">3</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/highotutorn"><img src="https://avatars.githubusercontent.com/u/7944604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/highotutorn"><b>Dawn Alexander</b></a><br><sub>&#64;highotutorn · 4 followers</sub></td>
 <td align="right"><b>351</b></td>
 <td align="right">349</td>
@@ -43,7 +52,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/jasonberger2002"><img src="https://avatars.githubusercontent.com/u/338621377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasonberger2002"><b>Jason Berger</b></a><br><sub>&#64;jasonberger2002 · 0 followers</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">270</td>
@@ -52,7 +61,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/fredericguiose"><img src="https://avatars.githubusercontent.com/u/277449443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredericguiose"><b>Frédéric Guiose</b></a><br><sub>&#64;fredericguiose · 1 followers</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">193</td>
@@ -61,7 +70,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/Shyrka973"><img src="https://avatars.githubusercontent.com/u/5006726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shyrka973"><b>Shyrka973</b></a><br><sub>&#64;Shyrka973 · 4 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">60</td>
@@ -70,22 +79,13 @@
 <td align="right">67</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00 · 3 followers</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">108</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">8</td>
-</tr>
-<tr>
-<td align="right">7</td>
-<td><a href="https://github.com/Hanaasagi"><img src="https://avatars.githubusercontent.com/u/9482395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hanaasagi"><b>Hanaasagi</b></a><br><sub>&#64;Hanaasagi · 448 followers</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">81</td>
-<td align="right">35</td>
-<td align="right">3</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -341,13 +341,13 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Alban R3nR](https://github.com/R3n1er) <sub>&#64;R3n1er</sub> | **129** | #1 |
-| 🥈 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **35** | #7 |
-| 🥉 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **16** | #5 |
+| 🥈 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **35** | #2 |
+| 🥉 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **16** | #6 |
 | 4 | [Enzo ATTICOT](https://github.com/Nzox973) <sub>&#64;Nzox973</sub> | **16** | #9 |
-| 5 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **13** | #6 |
+| 5 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **13** | #7 |
 | 6 | [Carlteck](https://github.com/carlteck) <sub>&#64;carlteck</sub> | **6** | #8 |
 | 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #23 |
-| 8 | [Dawn Alexander](https://github.com/highotutorn) <sub>&#64;highotutorn</sub> | **2** | #2 |
+| 8 | [Dawn Alexander](https://github.com/highotutorn) <sub>&#64;highotutorn</sub> | **2** | #3 |
 | 9 | [Pierre Lacombe](https://github.com/portonaute) <sub>&#64;portonaute</sub> | **2** | #13 |
 | 10 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #27 |
 
@@ -358,7 +358,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **3** | #7 |
+| 🥇 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **3** | #2 |
 
 </details>
 
@@ -367,10 +367,10 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **67** | #5 |
-| 🥈 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **8** | #6 |
-| 🥉 | [Frédéric Guiose](https://github.com/fredericguiose) <sub>&#64;fredericguiose</sub> | **1** | #4 |
-| 4 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **1** | #7 |
+| 🥇 | [Shyrka973](https://github.com/Shyrka973) <sub>&#64;Shyrka973</sub> | **67** | #6 |
+| 🥈 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **8** | #7 |
+| 🥉 | [Hanaasagi](https://github.com/Hanaasagi) <sub>&#64;Hanaasagi</sub> | **1** | #2 |
+| 4 | [Frédéric Guiose](https://github.com/fredericguiose) <sub>&#64;fredericguiose</sub> | **1** | #5 |
 | 5 | [ItzCapy](https://github.com/Itz-Capy) <sub>&#64;Itz-Capy</sub> | **1** | #20 |
 
 </details>

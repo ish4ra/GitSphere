@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/shalaka-silva"><img src="https://avatars.githubusercontent.com/u/60376231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shalaka-silva"><b>Shalaka Deshan Silva</b></a><br><sub>&#64;shalaka-silva</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">59</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -990,14 +990,14 @@
 | 348 | [Ralph Rallion Laynes](https://github.com/rallion90) <sub>&#64;rallion90</sub> | **106** | 17 | <sub>Dubai, United Arab Emirates</sub> |
 | 349 | [Jair Peña](https://github.com/lnx1337) <sub>&#64;lnx1337</sub> | **105** | 174 | <sub>United Arab Emirates, Dubai</sub> |
 | 350 | [Yasser](https://github.com/ahmdyasser) <sub>&#64;ahmdyasser</sub> | **105** | 125 | <sub>Dubai</sub> |
-| 351 | [Steven W. Saad](https://github.com/Stevenwaheed) <sub>&#64;Stevenwaheed</sub> | **105** | 37 | <sub>Abu Dhani - UAE</sub> |
-| 352 | [Blanchon Vincent](https://github.com/blanchonvincent) <sub>&#64;blanchonvincent</sub> | **105** | 2 | <sub>Dubai</sub> |
-| 353 | [MH.Kovich](https://github.com/mkovich) <sub>&#64;mkovich</sub> | **105** | 1 | <sub>dubai</sub> |
-| 354 | [Stan](https://github.com/Testudinate) <sub>&#64;Testudinate</sub> | **104** | 74 | <sub>Dubai</sub> |
-| 355 | [Serhat Bolsu](https://github.com/serhatbolsu) <sub>&#64;serhatbolsu</sub> | **104** | 47 | <sub>Dubai</sub> |
-| 356 | [Haneef Ansari](https://github.com/ahaneef29) <sub>&#64;ahaneef29</sub> | **104** | 44 | <sub>UAE</sub> |
-| 357 | [Ahmad Wijaya](https://github.com/cibofdevs) <sub>&#64;cibofdevs</sub> | **104** | 44 | <sub>Dubai, United Arab Emirates</sub> |
-| 358 | [Muhammed Asharaf K V](https://github.com/winash1618) <sub>&#64;winash1618</sub> | **104** | 39 | <sub>United Arab Emirates</sub> |
+| 351 | [Blanchon Vincent](https://github.com/blanchonvincent) <sub>&#64;blanchonvincent</sub> | **105** | 2 | <sub>Dubai</sub> |
+| 352 | [MH.Kovich](https://github.com/mkovich) <sub>&#64;mkovich</sub> | **105** | 1 | <sub>dubai</sub> |
+| 353 | [Stan](https://github.com/Testudinate) <sub>&#64;Testudinate</sub> | **104** | 74 | <sub>Dubai</sub> |
+| 354 | [Serhat Bolsu](https://github.com/serhatbolsu) <sub>&#64;serhatbolsu</sub> | **104** | 47 | <sub>Dubai</sub> |
+| 355 | [Haneef Ansari](https://github.com/ahaneef29) <sub>&#64;ahaneef29</sub> | **104** | 44 | <sub>UAE</sub> |
+| 356 | [Ahmad Wijaya](https://github.com/cibofdevs) <sub>&#64;cibofdevs</sub> | **104** | 44 | <sub>Dubai, United Arab Emirates</sub> |
+| 357 | [Muhammed Asharaf K V](https://github.com/winash1618) <sub>&#64;winash1618</sub> | **104** | 39 | <sub>United Arab Emirates</sub> |
+| 358 | [Steven W. Saad](https://github.com/Stevenwaheed) <sub>&#64;Stevenwaheed</sub> | **104** | 37 | <sub>Abu Dhani - UAE</sub> |
 | 359 | [Thiha Aung](https://github.com/thihathiha) <sub>&#64;thihathiha</sub> | **104** | 32 | <sub>Dubai</sub> |
 | 360 | [Muzammal Naseer](https://github.com/Muzammal-Naseer) <sub>&#64;Muzammal-Naseer</sub> | **104** | 20 | <sub>Abu Dhabi, UAE</sub> |
 | 361 | [Siamak Rostami](https://github.com/siamakrostami) <sub>&#64;siamakrostami</sub> | **103** | 33 | <sub>Dubai, United Arab Emirates</sub> |
@@ -1193,7 +1193,7 @@
 | 543 | [Nidal Al](https://github.com/level09) <sub>&#64;level09</sub> | **64** | 115 | <sub>Dubai</sub> |
 | 544 | [Cyyber Ttechno](https://github.com/cyyber) <sub>&#64;cyyber</sub> | **64** | 93 | <sub>United Arab Emirates</sub> |
 | 545 | [Rahul Gopathi](https://github.com/RahulGopathi) <sub>&#64;RahulGopathi</sub> | **64** | 60 | <sub>Dubai, UAE</sub> |
-| 546 | [Anton Yakutovich](https://github.com/drakulavich) <sub>&#64;drakulavich</sub> | **64** | 50 | <sub>Abu Dhabi, UAE</sub> |
+| 546 | [Anton Yakutovich](https://github.com/drakulavich) <sub>&#64;drakulavich</sub> | **64** | 51 | <sub>Abu Dhabi, UAE</sub> |
 | 547 | [Sheiban](https://github.com/hamedsheibani) <sub>&#64;hamedsheibani</sub> | **64** | 31 | <sub>UAE</sub> |
 | 548 | [Akif khan](https://github.com/akifkhan) <sub>&#64;akifkhan</sub> | **64** | 21 | <sub>Dubai, UAE</sub> |
 | 549 | [BEDERRAR Allaeddine](https://github.com/BBEDERRAR) <sub>&#64;BBEDERRAR</sub> | **64** | 7 | <sub>Abu Dhabi, UAE</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 31 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 31 followers.
 - **Location discovery:** term 1 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

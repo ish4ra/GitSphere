@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:7b9879"},
 "termIndex": 6,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Tunisie","kind":"users","queue":[{"metric":[0,12500000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2027-01-01T03:33:23.959Z","stats":{"splits":3,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":561,"pages":465,"accounts":19013},
+"stats": {"requests":567,"pages":468,"accounts":19013},
 "updatedAt": "2027-01-01T01:26:45.761Z"
 }

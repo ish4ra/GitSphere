@@ -6,9 +6,9 @@
 "terms": {"count":185,"fingerprint":"185:1a1188e8"},
 "termIndex": 89,
 "specIndex": 0,
-"active": {"term":"Baku","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-06T03:51:23Z","2024-07-31T12:29:56Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,0],"created":["2017-05-14T10:34:15Z","2022-03-06T03:51:22Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:34:14Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:08:29.278Z","stats":{"splits":31,"leaves":29,"pages":145}},
+"active": {"term":"Baku","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-14T10:34:15Z","2022-03-06T03:51:22Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-14T10:34:14Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-26T21:08:29.278Z","stats":{"splits":31,"leaves":30,"pages":151}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":570,"pages":508,"accounts":14549},
+"stats": {"requests":576,"pages":514,"accounts":14841},
 "updatedAt": "2026-12-26T21:08:29.278Z"
 }

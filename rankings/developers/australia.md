@@ -783,7 +783,7 @@
 | 149 | [Greg Davill](https://github.com/gregdavill) <sub>&#64;gregdavill</sub> | **715** | 143 | <sub>Australia</sub> |
 | 150 | [Graham Dumpleton](https://github.com/GrahamDumpleton) <sub>&#64;GrahamDumpleton</sub> | **715** | 45 | <sub>Sydney, Australia</sub> |
 | 151 | [Vasilios](https://github.com/cetanu) <sub>&#64;cetanu</sub> | **713** | 39 | <sub>Sydney</sub> |
-| 152 | [Jichao Ouyang](https://github.com/jcouyang) <sub>&#64;jcouyang</sub> | **706** | 182 | <sub>Melbourne, AU</sub> |
+| 152 | [Jichao Ouyang](https://github.com/jcouyang) <sub>&#64;jcouyang</sub> | **705** | 182 | <sub>Melbourne, AU</sub> |
 | 153 | [Sam Thorogood](https://github.com/samthor) <sub>&#64;samthor</sub> | **703** | 114 | <sub>Sydney, Australia</sub> |
 | 154 | [Danny Ma](https://github.com/datawithdanny) <sub>&#64;datawithdanny</sub> | **703** | 22 | <sub>Sydney, Australia</sub> |
 | 155 | [WizardOfOzzie](https://github.com/wizardofozzie) <sub>&#64;wizardofozzie</sub> | **698** | 186 | <sub>Vienna, Australia</sub> |

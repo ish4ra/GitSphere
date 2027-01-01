@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Dreykovic"><img src="https://avatars.githubusercontent.com/u/122552210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dreykovic"><b>Birewa Audrey AMONA</b></a><br><sub>&#64;Dreykovic · 38 followers</sub></td>
-<td align="right"><b>1,640</b></td>
-<td align="right">1,476</td>
+<td align="right"><b>1,611</b></td>
+<td align="right">1,447</td>
 <td align="right">85</td>
 <td align="right">0</td>
 <td align="right">74</td>
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Rikinshah787"><img src="https://avatars.githubusercontent.com/u/87516554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rikinshah787"><b>RIKIN SHAH , CSM</b></a><br><sub>&#64;Rikinshah787 · 14 followers</sub></td>
-<td align="right"><b>904</b></td>
-<td align="right">634</td>
-<td align="right">191</td>
+<td align="right"><b>921</b></td>
+<td align="right">645</td>
+<td align="right">197</td>
 <td align="right">13</td>
 <td align="right">7</td>
 </tr>
@@ -548,7 +548,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Mohamed-Sll"><img src="https://avatars.githubusercontent.com/u/253965853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Sll"><b>Mohamed sillah</b></a><br><sub>&#64;Mohamed-Sll · 17 followers</sub></td>
+<td><a href="https://github.com/Mohamed-Sll"><img src="https://avatars.githubusercontent.com/u/253965853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Sll"><b>Mohamed sillah</b></a><br><sub>&#64;Mohamed-Sll · 14 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">39</td>
 <td align="right">9</td>
@@ -1059,7 +1059,7 @@
 | 🥇 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **1,018** | #3 |
 | 🥈 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **815** | #2 |
 | 🥉 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **565** | #1 |
-| 4 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **191** | #6 |
+| 4 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **197** | #6 |
 | 5 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **145** | #11 |
 | 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **85** | #4 |
 | 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **78** | #16 |

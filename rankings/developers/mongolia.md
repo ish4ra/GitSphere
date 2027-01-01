@@ -955,60 +955,60 @@
 | 313 | [Uuganaa](https://github.com/uuganaa01) <sub>&#64;uuganaa01</sub> | **6** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 314 | [Javkhlantugs Batmanlai](https://github.com/Jvkhlntgs) <sub>&#64;Jvkhlntgs</sub> | **6** | 3 | <sub>Ulaanbaatar Mongolia</sub> |
 | 315 | [Soyol-Orgil](https://github.com/Soyol) <sub>&#64;Soyol</sub> | **6** | 3 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 316 | [Tugsbayar B](https://github.com/Tugsbayar) <sub>&#64;Tugsbayar</sub> | **6** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 317 | [Jargalsaikhan Erdenetsetseg](https://github.com/2khan) <sub>&#64;2khan</sub> | **6** | 1 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 318 | [KyOuz](https://github.com/kyouz) <sub>&#64;kyouz</sub> | **6** | 1 | <sub>Mongolia</sub> |
-| 319 | [nmdv&#95;24](https://github.com/nmdv24) <sub>&#64;nmdv24</sub> | **6** | 1 | <sub>Mongolia</sub> |
-| 320 | [Sukhtumur Narantuya](https://github.com/Sukhtumur) <sub>&#64;Sukhtumur</sub> | **6** | 1 | <sub>Ulaanbaatar</sub> |
-| 321 | [Enkhkhuslen Boldbayar](https://github.com/Xvclenn) <sub>&#64;Xvclenn</sub> | **5** | 68 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 322 | [Batdemberel](https://github.com/dembee111) <sub>&#64;dembee111</sub> | **5** | 53 | <sub>Mongolia</sub> |
-| 323 | [Yondonjamts Ganzorig](https://github.com/yondonjamts1) <sub>&#64;yondonjamts1</sub> | **5** | 53 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 324 | [Nyambayar Ochir](https://github.com/nyambayar0118) <sub>&#64;nyambayar0118</sub> | **5** | 52 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 325 | [Bilguun](https://github.com/beku8) <sub>&#64;beku8</sub> | **5** | 47 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 326 | [Mungunkhishig Tumenbayar](https://github.com/mnglei0124) <sub>&#64;mnglei0124</sub> | **5** | 42 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 327 | [Saruulbuyan Munkhtur](https://github.com/Saruulbuyan-Munkhtur) <sub>&#64;Saruulbuyan-Munkhtur</sub> | **5** | 39 | <sub>Ulaanbaatar</sub> |
-| 328 | [Guba](https://github.com/Bagasanchi) <sub>&#64;Bagasanchi</sub> | **5** | 36 | <sub>Ulaanbaatar</sub> |
-| 329 | [duk](https://github.com/dgduksict) <sub>&#64;dgduksict</sub> | **5** | 35 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 330 | [Enkhtuvshin](https://github.com/tuvshuu1211) <sub>&#64;tuvshuu1211</sub> | **5** | 31 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 331 | [Tergel Munkhdelger](https://github.com/mtergel) <sub>&#64;mtergel</sub> | **5** | 30 | <sub>Mongolia</sub> |
-| 332 | [Erkhes](https://github.com/Erxsss) <sub>&#64;Erxsss</sub> | **5** | 26 | <sub>Mongolia , UB</sub> |
-| 333 | [Ulziimunkh](https://github.com/Ulziimunkh) <sub>&#64;Ulziimunkh</sub> | **5** | 24 | <sub>Mongolia</sub> |
-| 334 | [Yondonjamts Ganzorig](https://github.com/nxic) <sub>&#64;nxic</sub> | **5** | 23 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 335 | [Саруулмаа Баяржаргал](https://github.com/saruul-c) <sub>&#64;saruul-c</sub> | **5** | 22 | <sub>Монгол Улс</sub> |
-| 336 | [Munkhdelger.D](https://github.com/saanagai) <sub>&#64;saanagai</sub> | **5** | 21 | <sub>Mongolia</sub> |
-| 337 | [Otgonbaatar](https://github.com/ook-cloud) <sub>&#64;ook-cloud</sub> | **5** | 19 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 338 | [Turuu](https://github.com/turuuschs) <sub>&#64;turuuschs</sub> | **5** | 17 | <sub>UB, Mongolia</sub> |
-| 339 | [Bilguun B](https://github.com/bil9uun) <sub>&#64;bil9uun</sub> | **5** | 16 | <sub>Mongolia, Ulaanbaatar</sub> |
-| 340 | [HelenZaya](https://github.com/HelenZaya) <sub>&#64;HelenZaya</sub> | **5** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 341 | [Usukhbayar Ganbaatar](https://github.com/Fr099y) <sub>&#64;Fr099y</sub> | **5** | 15 | <sub>Mongolia</sub> |
-| 342 | [Cuz D&#39;cuy](https://github.com/x1aomei) <sub>&#64;x1aomei</sub> | **5** | 15 | <sub>mongolia,ulaanbaator</sub> |
-| 343 | [Bilguun.G](https://github.com/Bilguungantogos) <sub>&#64;Bilguungantogos</sub> | **5** | 13 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 344 | [Bindertsetseg](https://github.com/Binderya0623) <sub>&#64;Binderya0623</sub> | **5** | 13 | <sub>Mongolia</sub> |
-| 345 | [tsngl](https://github.com/tsngl) <sub>&#64;tsngl</sub> | **5** | 13 | <sub>Mongolia</sub> |
-| 346 | [uchralganbat](https://github.com/uchralganbat) <sub>&#64;uchralganbat</sub> | **5** | 13 | <sub>Mongolia</sub> |
-| 347 | [Mergengerel Dashzeveg](https://github.com/mergengerel) <sub>&#64;mergengerel</sub> | **5** | 11 | <sub>Mongolia</sub> |
-| 348 | [Tsetsuukhei Delgerbaatar](https://github.com/tsetsuukhei) <sub>&#64;tsetsuukhei</sub> | **5** | 11 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 349 | [ᠮᠥᠩᢈᠡᠮᠠᠩᠯᠠᠢ](https://github.com/manlaingelo) <sub>&#64;manlaingelo</sub> | **5** | 10 | <sub>Ulaanbaatar</sub> |
-| 350 | [BilguunTu](https://github.com/BilguunTu) <sub>&#64;BilguunTu</sub> | **5** | 9 | <sub>Erdenet, Mongolia</sub> |
-| 351 | [Ebo](https://github.com/ebokoo) <sub>&#64;ebokoo</sub> | **5** | 9 | <sub>Mongolia</sub> |
-| 352 | [dksiyue21](https://github.com/dksiyue21) <sub>&#64;dksiyue21</sub> | **5** | 8 | <sub>Ulaanbaatar/ Mongolia</sub> |
-| 353 | [Erdenebileg Byambadorj](https://github.com/ebinomial) <sub>&#64;ebinomial</sub> | **5** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 354 | [Otgonchuluu Nathanael](https://github.com/margusoe) <sub>&#64;margusoe</sub> | **5** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 355 | [Oyunbldd](https://github.com/Oyunbldd) <sub>&#64;Oyunbldd</sub> | **5** | 8 | <sub>Mongolia</sub> |
-| 356 | [Х.Тэмүүжин](https://github.com/roriau0422) <sub>&#64;roriau0422</sub> | **5** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 357 | [Tselmeg](https://github.com/tselmegkh) <sub>&#64;tselmegkh</sub> | **5** | 8 | <sub>Mongolia</sub> |
-| 358 | [Bayarjavkhlan](https://github.com/Bayarjawkhlan) <sub>&#64;Bayarjawkhlan</sub> | **5** | 7 | <sub>ulaanbaatar</sub> |
-| 359 | [khuslen](https://github.com/khuslen02) <sub>&#64;khuslen02</sub> | **5** | 7 | <sub>UlaanBaatar</sub> |
-| 360 | [Munkh-orgil](https://github.com/Munkhorgilb) <sub>&#64;Munkhorgilb</sub> | **5** | 6 | <sub>Mongolia</sub> |
-| 361 | [softexim](https://github.com/softexim) <sub>&#64;softexim</sub> | **5** | 6 | <sub>Mongolia</sub> |
-| 362 | [Munkhsaikhan](https://github.com/Little01Giant) <sub>&#64;Little01Giant</sub> | **5** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 363 | [khuslen](https://github.com/batnyamhuslen) <sub>&#64;batnyamhuslen</sub> | **5** | 4 | <sub>Ulaanbaatar</sub> |
-| 364 | [Bolormaa Uugnabayar](https://github.com/blrmau) <sub>&#64;blrmau</sub> | **5** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 365 | [tugscode](https://github.com/tugscode) <sub>&#64;tugscode</sub> | **5** | 3 | <sub>Ulaanbaatar</sub> |
-| 366 | [Uuganjargal](https://github.com/uuganjargal) <sub>&#64;uuganjargal</sub> | **5** | 3 | <sub>Mongolia</sub> |
-| 367 | [Ariunbold13](https://github.com/Ariunbold13) <sub>&#64;Ariunbold13</sub> | **5** | 2 | <sub>Mongolia</sub> |
-| 368 | [Буянбат](https://github.com/Buyanbat) <sub>&#64;Buyanbat</sub> | **5** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 369 | [GeorgeMendbayar](https://github.com/GeorgeMendbayar) <sub>&#64;GeorgeMendbayar</sub> | **5** | 2 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 316 | [GeorgeMendbayar](https://github.com/GeorgeMendbayar) <sub>&#64;GeorgeMendbayar</sub> | **6** | 2 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 317 | [Tugsbayar B](https://github.com/Tugsbayar) <sub>&#64;Tugsbayar</sub> | **6** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 318 | [Jargalsaikhan Erdenetsetseg](https://github.com/2khan) <sub>&#64;2khan</sub> | **6** | 1 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 319 | [KyOuz](https://github.com/kyouz) <sub>&#64;kyouz</sub> | **6** | 1 | <sub>Mongolia</sub> |
+| 320 | [nmdv&#95;24](https://github.com/nmdv24) <sub>&#64;nmdv24</sub> | **6** | 1 | <sub>Mongolia</sub> |
+| 321 | [Sukhtumur Narantuya](https://github.com/Sukhtumur) <sub>&#64;Sukhtumur</sub> | **6** | 1 | <sub>Ulaanbaatar</sub> |
+| 322 | [Enkhkhuslen Boldbayar](https://github.com/Xvclenn) <sub>&#64;Xvclenn</sub> | **5** | 68 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 323 | [Batdemberel](https://github.com/dembee111) <sub>&#64;dembee111</sub> | **5** | 53 | <sub>Mongolia</sub> |
+| 324 | [Yondonjamts Ganzorig](https://github.com/yondonjamts1) <sub>&#64;yondonjamts1</sub> | **5** | 53 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 325 | [Nyambayar Ochir](https://github.com/nyambayar0118) <sub>&#64;nyambayar0118</sub> | **5** | 52 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 326 | [Bilguun](https://github.com/beku8) <sub>&#64;beku8</sub> | **5** | 47 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 327 | [Mungunkhishig Tumenbayar](https://github.com/mnglei0124) <sub>&#64;mnglei0124</sub> | **5** | 42 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 328 | [Saruulbuyan Munkhtur](https://github.com/Saruulbuyan-Munkhtur) <sub>&#64;Saruulbuyan-Munkhtur</sub> | **5** | 39 | <sub>Ulaanbaatar</sub> |
+| 329 | [Guba](https://github.com/Bagasanchi) <sub>&#64;Bagasanchi</sub> | **5** | 36 | <sub>Ulaanbaatar</sub> |
+| 330 | [duk](https://github.com/dgduksict) <sub>&#64;dgduksict</sub> | **5** | 35 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 331 | [Enkhtuvshin](https://github.com/tuvshuu1211) <sub>&#64;tuvshuu1211</sub> | **5** | 31 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 332 | [Tergel Munkhdelger](https://github.com/mtergel) <sub>&#64;mtergel</sub> | **5** | 30 | <sub>Mongolia</sub> |
+| 333 | [Erkhes](https://github.com/Erxsss) <sub>&#64;Erxsss</sub> | **5** | 26 | <sub>Mongolia , UB</sub> |
+| 334 | [Ulziimunkh](https://github.com/Ulziimunkh) <sub>&#64;Ulziimunkh</sub> | **5** | 24 | <sub>Mongolia</sub> |
+| 335 | [Yondonjamts Ganzorig](https://github.com/nxic) <sub>&#64;nxic</sub> | **5** | 23 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 336 | [Саруулмаа Баяржаргал](https://github.com/saruul-c) <sub>&#64;saruul-c</sub> | **5** | 22 | <sub>Монгол Улс</sub> |
+| 337 | [Munkhdelger.D](https://github.com/saanagai) <sub>&#64;saanagai</sub> | **5** | 21 | <sub>Mongolia</sub> |
+| 338 | [Otgonbaatar](https://github.com/ook-cloud) <sub>&#64;ook-cloud</sub> | **5** | 19 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 339 | [Turuu](https://github.com/turuuschs) <sub>&#64;turuuschs</sub> | **5** | 17 | <sub>UB, Mongolia</sub> |
+| 340 | [Bilguun B](https://github.com/bil9uun) <sub>&#64;bil9uun</sub> | **5** | 16 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 341 | [HelenZaya](https://github.com/HelenZaya) <sub>&#64;HelenZaya</sub> | **5** | 16 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 342 | [Usukhbayar Ganbaatar](https://github.com/Fr099y) <sub>&#64;Fr099y</sub> | **5** | 15 | <sub>Mongolia</sub> |
+| 343 | [Cuz D&#39;cuy](https://github.com/x1aomei) <sub>&#64;x1aomei</sub> | **5** | 15 | <sub>mongolia,ulaanbaator</sub> |
+| 344 | [Bilguun.G](https://github.com/Bilguungantogos) <sub>&#64;Bilguungantogos</sub> | **5** | 13 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 345 | [Bindertsetseg](https://github.com/Binderya0623) <sub>&#64;Binderya0623</sub> | **5** | 13 | <sub>Mongolia</sub> |
+| 346 | [tsngl](https://github.com/tsngl) <sub>&#64;tsngl</sub> | **5** | 13 | <sub>Mongolia</sub> |
+| 347 | [uchralganbat](https://github.com/uchralganbat) <sub>&#64;uchralganbat</sub> | **5** | 13 | <sub>Mongolia</sub> |
+| 348 | [Mergengerel Dashzeveg](https://github.com/mergengerel) <sub>&#64;mergengerel</sub> | **5** | 11 | <sub>Mongolia</sub> |
+| 349 | [Tsetsuukhei Delgerbaatar](https://github.com/tsetsuukhei) <sub>&#64;tsetsuukhei</sub> | **5** | 11 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 350 | [ᠮᠥᠩᢈᠡᠮᠠᠩᠯᠠᠢ](https://github.com/manlaingelo) <sub>&#64;manlaingelo</sub> | **5** | 10 | <sub>Ulaanbaatar</sub> |
+| 351 | [BilguunTu](https://github.com/BilguunTu) <sub>&#64;BilguunTu</sub> | **5** | 9 | <sub>Erdenet, Mongolia</sub> |
+| 352 | [Ebo](https://github.com/ebokoo) <sub>&#64;ebokoo</sub> | **5** | 9 | <sub>Mongolia</sub> |
+| 353 | [dksiyue21](https://github.com/dksiyue21) <sub>&#64;dksiyue21</sub> | **5** | 8 | <sub>Ulaanbaatar/ Mongolia</sub> |
+| 354 | [Erdenebileg Byambadorj](https://github.com/ebinomial) <sub>&#64;ebinomial</sub> | **5** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 355 | [Otgonchuluu Nathanael](https://github.com/margusoe) <sub>&#64;margusoe</sub> | **5** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 356 | [Oyunbldd](https://github.com/Oyunbldd) <sub>&#64;Oyunbldd</sub> | **5** | 8 | <sub>Mongolia</sub> |
+| 357 | [Х.Тэмүүжин](https://github.com/roriau0422) <sub>&#64;roriau0422</sub> | **5** | 8 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 358 | [Tselmeg](https://github.com/tselmegkh) <sub>&#64;tselmegkh</sub> | **5** | 8 | <sub>Mongolia</sub> |
+| 359 | [Bayarjavkhlan](https://github.com/Bayarjawkhlan) <sub>&#64;Bayarjawkhlan</sub> | **5** | 7 | <sub>ulaanbaatar</sub> |
+| 360 | [khuslen](https://github.com/khuslen02) <sub>&#64;khuslen02</sub> | **5** | 7 | <sub>UlaanBaatar</sub> |
+| 361 | [Munkh-orgil](https://github.com/Munkhorgilb) <sub>&#64;Munkhorgilb</sub> | **5** | 6 | <sub>Mongolia</sub> |
+| 362 | [softexim](https://github.com/softexim) <sub>&#64;softexim</sub> | **5** | 6 | <sub>Mongolia</sub> |
+| 363 | [Munkhsaikhan](https://github.com/Little01Giant) <sub>&#64;Little01Giant</sub> | **5** | 5 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 364 | [khuslen](https://github.com/batnyamhuslen) <sub>&#64;batnyamhuslen</sub> | **5** | 4 | <sub>Ulaanbaatar</sub> |
+| 365 | [Bolormaa Uugnabayar](https://github.com/blrmau) <sub>&#64;blrmau</sub> | **5** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 366 | [tugscode](https://github.com/tugscode) <sub>&#64;tugscode</sub> | **5** | 3 | <sub>Ulaanbaatar</sub> |
+| 367 | [Uuganjargal](https://github.com/uuganjargal) <sub>&#64;uuganjargal</sub> | **5** | 3 | <sub>Mongolia</sub> |
+| 368 | [Ariunbold13](https://github.com/Ariunbold13) <sub>&#64;Ariunbold13</sub> | **5** | 2 | <sub>Mongolia</sub> |
+| 369 | [Буянбат](https://github.com/Buyanbat) <sub>&#64;Buyanbat</sub> | **5** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 370 | [Erdenepurev](https://github.com/Erdenepurev) <sub>&#64;Erdenepurev</sub> | **5** | 1 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 371 | [Temuulen.P](https://github.com/mgl813) <sub>&#64;mgl813</sub> | **5** | 1 | <sub>mongolia</sub> |
 | 372 | [Batgerelt](https://github.com/batgerelt) <sub>&#64;batgerelt</sub> | **5** | 0 | <sub>Mongolia, Ublaanbaatar</sub> |
@@ -1421,20 +1421,20 @@
 | 763 | [MAyorla](https://github.com/mayorla247) <sub>&#64;mayorla247</sub> | **1** | 14 | <sub>Ulaanbaatar</sub> |
 | 764 | [Jiigee](https://github.com/Amgaa88) <sub>&#64;Amgaa88</sub> | **1** | 13 | <sub>Ulaanbaatar</sub> |
 | 765 | [Erdenebulgan Boldsaikhan](https://github.com/eBu14) <sub>&#64;eBu14</sub> | **1** | 13 | <sub>Mongolia</sub> |
-| 766 | [sukhochird](https://github.com/sukhochird) <sub>&#64;sukhochird</sub> | **1** | 13 | <sub>Ulaanbaatar</sub> |
-| 767 | [Tsengel](https://github.com/Tsengel1129) <sub>&#64;Tsengel1129</sub> | **1** | 13 | <sub>UB, Mongolia, MN tower, 9th flo…</sub> |
-| 768 | [Munkhtogtokh](https://github.com/Tuuduu) <sub>&#64;Tuuduu</sub> | **1** | 13 | <sub>Mongolia</sub> |
-| 769 | [UMIRSYERIK Bazarkhan](https://github.com/Umi3031) <sub>&#64;Umi3031</sub> | **1** | 13 | <sub>Mongolia</sub> |
-| 770 | [Bat-Enkh Badarch](https://github.com/21-5Savage) <sub>&#64;21-5Savage</sub> | **1** | 12 | <sub>Mongolia</sub> |
-| 771 | [Aabii](https://github.com/Ariuk810) <sub>&#64;Ariuk810</sub> | **1** | 12 | <sub>Mongolia</sub> |
-| 772 | [Batmagnai](https://github.com/Baatar-line) <sub>&#64;Baatar-line</sub> | **1** | 12 | <sub>ulaanbaatar</sub> |
-| 773 | [Erdenetsogt](https://github.com/erdenetsogt-d) <sub>&#64;erdenetsogt-d</sub> | **1** | 12 | <sub>Ulaanbaatar</sub> |
-| 774 | [Ganaa](https://github.com/gantulgao) <sub>&#64;gantulgao</sub> | **1** | 12 | <sub>UB, Mongolia</sub> |
-| 775 | [Z.Jamsran](https://github.com/Jamsran-FS) <sub>&#64;Jamsran-FS</sub> | **1** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 776 | [Kureha](https://github.com/Kureha0104) <sub>&#64;Kureha0104</sub> | **1** | 12 | <sub>Mongolia</sub> |
-| 777 | [Ashid Tsetseg-Ulzii](https://github.com/MisterAshid) <sub>&#64;MisterAshid</sub> | **1** | 12 | <sub>Mongolia</sub> |
-| 778 | [Namuun](https://github.com/Namuun0521) <sub>&#64;Namuun0521</sub> | **1** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 779 | [Nominjin Tsogtbayar](https://github.com/NOMINJIN3) <sub>&#64;NOMINJIN3</sub> | **1** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 766 | [Nominjin Tsogtbayar](https://github.com/NOMINJIN3) <sub>&#64;NOMINJIN3</sub> | **1** | 13 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 767 | [sukhochird](https://github.com/sukhochird) <sub>&#64;sukhochird</sub> | **1** | 13 | <sub>Ulaanbaatar</sub> |
+| 768 | [Tsengel](https://github.com/Tsengel1129) <sub>&#64;Tsengel1129</sub> | **1** | 13 | <sub>UB, Mongolia, MN tower, 9th flo…</sub> |
+| 769 | [Munkhtogtokh](https://github.com/Tuuduu) <sub>&#64;Tuuduu</sub> | **1** | 13 | <sub>Mongolia</sub> |
+| 770 | [UMIRSYERIK Bazarkhan](https://github.com/Umi3031) <sub>&#64;Umi3031</sub> | **1** | 13 | <sub>Mongolia</sub> |
+| 771 | [Bat-Enkh Badarch](https://github.com/21-5Savage) <sub>&#64;21-5Savage</sub> | **1** | 12 | <sub>Mongolia</sub> |
+| 772 | [Aabii](https://github.com/Ariuk810) <sub>&#64;Ariuk810</sub> | **1** | 12 | <sub>Mongolia</sub> |
+| 773 | [Batmagnai](https://github.com/Baatar-line) <sub>&#64;Baatar-line</sub> | **1** | 12 | <sub>ulaanbaatar</sub> |
+| 774 | [Erdenetsogt](https://github.com/erdenetsogt-d) <sub>&#64;erdenetsogt-d</sub> | **1** | 12 | <sub>Ulaanbaatar</sub> |
+| 775 | [Ganaa](https://github.com/gantulgao) <sub>&#64;gantulgao</sub> | **1** | 12 | <sub>UB, Mongolia</sub> |
+| 776 | [Z.Jamsran](https://github.com/Jamsran-FS) <sub>&#64;Jamsran-FS</sub> | **1** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 777 | [Kureha](https://github.com/Kureha0104) <sub>&#64;Kureha0104</sub> | **1** | 12 | <sub>Mongolia</sub> |
+| 778 | [Ashid Tsetseg-Ulzii](https://github.com/MisterAshid) <sub>&#64;MisterAshid</sub> | **1** | 12 | <sub>Mongolia</sub> |
+| 779 | [Namuun](https://github.com/Namuun0521) <sub>&#64;Namuun0521</sub> | **1** | 12 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 780 | [YOKO](https://github.com/yoko0122) <sub>&#64;yoko0122</sub> | **1** | 12 | <sub>Mongolia</sub> |
 | 781 | [Baljaa1996](https://github.com/Baljaa411) <sub>&#64;Baljaa411</sub> | **1** | 11 | <sub>Mongolia</sub> |
 | 782 | [T.usukhbayr](https://github.com/Baysaass) <sub>&#64;Baysaass</sub> | **1** | 11 | <sub>mongolia</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,621 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,620 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 30 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/StarSheriff2"><img src="https://avatars.githubusercontent.com/u/61250665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StarSheriff2"><b>Arturo Alvarez</b></a><br><sub>&#64;StarSheriff2</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">85</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -1130,7 +1130,7 @@
 | 488 | [morghan](https://github.com/morghan) <sub>&#64;morghan</sub> | **5** | 30 | <sub>Honduras</sub> |
 | 489 | [Michael Galdamez](https://github.com/MichaelGald) <sub>&#64;MichaelGald</sub> | **5** | 29 | <sub>San Pedro Sula</sub> |
 | 490 | [Amilcar Rodriguez](https://github.com/mkhi33) <sub>&#64;mkhi33</sub> | **5** | 28 | <sub>Tegucigalpa, Honduras</sub> |
-| 491 | [Alexander](https://github.com/alexreyes091) <sub>&#64;alexreyes091</sub> | **5** | 25 | <sub>San Pedro Sula, Honduras</sub> |
+| 491 | [Alexander](https://github.com/alexreyes091) <sub>&#64;alexreyes091</sub> | **5** | 26 | <sub>San Pedro Sula, Honduras</sub> |
 | 492 | [Andragon](https://github.com/andragon31) <sub>&#64;andragon31</sub> | **5** | 25 | <sub>Honduras</sub> |
 | 493 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **5** | 25 | <sub>Honduras</sub> |
 | 494 | [Carlos Duarte](https://github.com/CarDuarte) <sub>&#64;CarDuarte</sub> | **5** | 24 | <sub>Honduras</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,530 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,529 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

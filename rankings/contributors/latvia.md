@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/mjasnikovs"><img src="https://avatars.githubusercontent.com/u/12757881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjasnikovs"><b>Edgars Mjasnikovs</b></a><br><sub>&#64;mjasnikovs · 7 followers</sub></td>
+<td align="right"><b>3,125</b></td>
+<td align="right">3,069</td>
+<td align="right">20</td>
+<td align="right">1</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/Vilsol"><img src="https://avatars.githubusercontent.com/u/1759390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vilsol"><b>Vilsol</b></a><br><sub>&#64;Vilsol · 96 followers</sub></td>
 <td align="right"><b>3,101</b></td>
 <td align="right">2,994</td>
 <td align="right">62</td>
 <td align="right">19</td>
 <td align="right">5</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/mjasnikovs"><img src="https://avatars.githubusercontent.com/u/12757881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjasnikovs"><b>Edgars Mjasnikovs</b></a><br><sub>&#64;mjasnikovs · 8 followers</sub></td>
-<td align="right"><b>3,099</b></td>
-<td align="right">3,044</td>
-<td align="right">20</td>
-<td align="right">1</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -495,8 +495,8 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/Amixx"><img src="https://avatars.githubusercontent.com/u/26713658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amixx"><b>Amixx</b></a><br><sub>&#64;Amixx · 5 followers</sub></td>
-<td align="right"><b>1,097</b></td>
-<td align="right">866</td>
+<td align="right"><b>1,100</b></td>
+<td align="right">869</td>
 <td align="right">155</td>
 <td align="right">0</td>
 <td align="right">53</td>
@@ -1149,7 +1149,7 @@
 | 305 | [Nikolai](https://github.com/badkaktus) <sub>&#64;badkaktus</sub> | **140** | 107 | 30 | 0 | 0 |
 | 306 | [Valters](https://github.com/valters-tomsons) <sub>&#64;valters-tomsons</sub> | **139** | 133 | 4 | 0 | 2 |
 | 307 | [Ruslan](https://github.com/ruslanty) <sub>&#64;ruslanty</sub> | **138** | 94 | 17 | 2 | 3 |
-| 308 | [Kevins Markuss Kanalis](https://github.com/KevinTheSome) <sub>&#64;KevinTheSome</sub> | **137** | 131 | 2 | 0 | 0 |
+| 308 | [Kevins Markuss Kanalis](https://github.com/KevinTheSome) <sub>&#64;KevinTheSome</sub> | **136** | 131 | 2 | 0 | 0 |
 | 309 | [Valda B.](https://github.com/Valda1) <sub>&#64;Valda1</sub> | **136** | 131 | 0 | 0 | 0 |
 | 310 | [Renārs Kudiņš](https://github.com/retriku) <sub>&#64;retriku</sub> | **136** | 32 | 32 | 1 | 59 |
 | 311 | [Akg](https://github.com/Razgals) <sub>&#64;Razgals</sub> | **135** | 122 | 1 | 0 | 0 |
@@ -1921,7 +1921,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,356 of 2,430 discovered developers (1,074 awaiting measurement).
+- **Measured:** 1,356 of 2,429 discovered developers (1,073 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 85 of 136 in round 1.

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 797</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 320</sub> |
+| <a href="../bhutan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bhutan.md">👥<br><sub>Developers</sub><br><sub>🟢 797</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 321</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>320</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–320
+### Ranks 101–321
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–320</b></summary>
+<summary><b>Ranks 251–321</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1101,67 +1101,68 @@
 | 257 | [Drukden Wangchuk Dorji](https://github.com/drukdenWD) <sub>&#64;drukdenWD</sub> | **2** | 0 | 0 | 0 | 0 |
 | 258 | [Bhutan Singh](https://github.com/glen2chc3sd) <sub>&#64;glen2chc3sd</sub> | **2** | 0 | 0 | 0 | 0 |
 | 259 | [ivorygblyt](https://github.com/ivorygblyt) <sub>&#64;ivorygblyt</sub> | **2** | 0 | 0 | 0 | 0 |
-| 260 | [jasperm0ka21](https://github.com/jasperm0ka21) <sub>&#64;jasperm0ka21</sub> | **2** | 0 | 0 | 0 | 0 |
-| 261 | [Jesan Rai](https://github.com/jesanrai-web) <sub>&#64;jesanrai-web</sub> | **2** | 0 | 0 | 0 | 0 |
-| 262 | [Mukti Nath Chhetri](https://github.com/muktitcc) <sub>&#64;muktitcc</sub> | **2** | 0 | 0 | 0 | 0 |
-| 263 | [owen17y5p](https://github.com/owen17y5p) <sub>&#64;owen17y5p</sub> | **2** | 0 | 0 | 0 | 0 |
-| 264 | [Kuenga Wangdue](https://github.com/quengas8cykk-bot) <sub>&#64;quengas8cykk-bot</sub> | **2** | 0 | 0 | 0 | 0 |
-| 265 | [Jyoti Sharma](https://github.com/ravawstnd5k6) <sub>&#64;ravawstnd5k6</sub> | **2** | 0 | 0 | 0 | 0 |
-| 266 | [Mohit](https://github.com/rhys-tenzin8gzr7up) <sub>&#64;rhys-tenzin8gzr7up</sub> | **2** | 0 | 0 | 0 | 0 |
-| 267 | [runtimeterror](https://github.com/runtimeterror1997) <sub>&#64;runtimeterror1997</sub> | **2** | 0 | 0 | 0 | 0 |
-| 268 | [Tashi Phuntsho](https://github.com/tphuntsho777) <sub>&#64;tphuntsho777</sub> | **2** | 0 | 0 | 0 | 0 |
-| 269 | [Fahad Ali](https://github.com/truelcqfof) <sub>&#64;truelcqfof</sub> | **2** | 0 | 0 | 0 | 0 |
-| 270 | [Damcho](https://github.com/UltimateDamcho) <sub>&#64;UltimateDamcho</sub> | **2** | 0 | 0 | 0 | 0 |
-| 271 | [Hussain Ali](https://github.com/wren8o9lf) <sub>&#64;wren8o9lf</sub> | **2** | 0 | 0 | 0 | 0 |
-| 272 | [Jyoti Sharma](https://github.com/yorke-keatonrc1pks9) <sub>&#64;yorke-keatonrc1pks9</sub> | **2** | 0 | 0 | 0 | 0 |
-| 273 | [yorkelqs0mbz3](https://github.com/yorkelqs0mbz3) <sub>&#64;yorkelqs0mbz3</sub> | **2** | 0 | 0 | 0 | 0 |
-| 274 | [Sonam Tashi](https://github.com/sonamtaa) <sub>&#64;sonamtaa</sub> | **1** | 1 | 0 | 0 | 0 |
-| 275 | [Namgay Tenzin](https://github.com/Namgay19) <sub>&#64;Namgay19</sub> | **1** | 1 | 0 | 0 | 0 |
-| 276 | [Suraj Mukhia](https://github.com/sumukus) <sub>&#64;sumukus</sub> | **1** | 1 | 0 | 0 | 0 |
-| 277 | [Pema Chozom](https://github.com/pemachozom) <sub>&#64;pemachozom</sub> | **1** | 1 | 0 | 0 | 0 |
-| 278 | [Tashi Yangchen](https://github.com/tashi-yangchen) <sub>&#64;tashi-yangchen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 279 | [Dorji Gyeltshen](https://github.com/cybertronbaka) <sub>&#64;cybertronbaka</sub> | **1** | 0 | 0 | 1 | 0 |
-| 280 | [Kinley Tshering](https://github.com/kxt5258) <sub>&#64;kxt5258</sub> | **1** | 0 | 0 | 0 | 0 |
-| 281 | [chimi wangchuk](https://github.com/chimiwangchuk) <sub>&#64;chimiwangchuk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 282 | [Douglas Sim](https://github.com/douglasswmcst) <sub>&#64;douglasswmcst</sub> | **1** | 0 | 0 | 0 | 0 |
-| 283 | [bishalneopaney](https://github.com/bishalneopaney) <sub>&#64;bishalneopaney</sub> | **1** | 0 | 0 | 0 | 0 |
-| 284 | [Kinley Wangmo](https://github.com/Kinleywangmo1777) <sub>&#64;Kinleywangmo1777</sub> | **1** | 0 | 0 | 0 | 0 |
-| 285 | [Binku Kumar Sinha](https://github.com/binkukumarsinha) <sub>&#64;binkukumarsinha</sub> | **1** | 0 | 0 | 0 | 0 |
-| 286 | [KEKHUNTER](https://github.com/meem1977) <sub>&#64;meem1977</sub> | **1** | 0 | 0 | 0 | 0 |
-| 287 | [Pema Wangyel](https://github.com/pemawangyel) <sub>&#64;pemawangyel</sub> | **1** | 0 | 0 | 0 | 0 |
-| 288 | [Yogesh Sharma](https://github.com/Y0geshsharma) <sub>&#64;Y0geshsharma</sub> | **1** | 0 | 0 | 0 | 0 |
-| 289 | [soanm wangda](https://github.com/20100330160007-web) <sub>&#64;20100330160007-web</sub> | **1** | 0 | 0 | 0 | 0 |
-| 290 | [Authentic Bhutan Tours](https://github.com/authenticbhutantours) <sub>&#64;authenticbhutantours</sub> | **1** | 0 | 0 | 0 | 0 |
-| 291 | [Brajesh Mishra](https://github.com/brajesh4uc) <sub>&#64;brajesh4uc</sub> | **1** | 0 | 0 | 0 | 0 |
-| 292 | [Cyber Next Bhutan](https://github.com/cybernextbhutan86) <sub>&#64;cybernextbhutan86</sub> | **1** | 0 | 0 | 0 | 0 |
-| 293 | [Dawa&#95;Yangzy&#95;Phurba](https://github.com/datsherps486) <sub>&#64;datsherps486</sub> | **1** | 0 | 0 | 0 | 0 |
-| 294 | [Deki Lhadon](https://github.com/dekilhaden2003-tech) <sub>&#64;dekilhaden2003-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 295 | [Krishna Acharya](https://github.com/FiomaOrg) <sub>&#64;FiomaOrg</sub> | **1** | 0 | 0 | 0 | 0 |
-| 296 | [Sonam Wangchuk](https://github.com/Gaybo77jr) <sub>&#64;Gaybo77jr</sub> | **1** | 0 | 0 | 0 | 0 |
-| 297 | [Karma Drukpa](https://github.com/Kardruk) <sub>&#64;Kardruk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 298 | [Kinley wangdi](https://github.com/kinleywang123) <sub>&#64;kinleywang123</sub> | **1** | 0 | 0 | 0 | 0 |
-| 299 | [Kinzang Namgay](https://github.com/kinxang2020-netizen) <sub>&#64;kinxang2020-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 300 | [Krishna K Acharya](https://github.com/KRiS-Na1) <sub>&#64;KRiS-Na1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 301 | [Krishna Kumar Karki](https://github.com/krishnabtkarki69-ops) <sub>&#64;krishnabtkarki69-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Kuzu Eats](https://github.com/KuzuEats) <sub>&#64;KuzuEats</sub> | **1** | 0 | 0 | 0 | 0 |
-| 303 | [Lhatsho Melam](https://github.com/lhatshokss) <sub>&#64;lhatshokss</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [Jigme lepcha](https://github.com/ljigem) <sub>&#64;ljigem</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [NeedrupTCOSMEOW](https://github.com/needruk007-beep) <sub>&#64;needruk007-beep</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Norbu Samdrup](https://github.com/ntsamdrup) <sub>&#64;ntsamdrup</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [Parjeet Mongar](https://github.com/parjeet-mongar) <sub>&#64;parjeet-mongar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [Surekha Subba](https://github.com/R4DAR03) <sub>&#64;R4DAR03</sub> | **1** | 0 | 0 | 0 | 0 |
-| 309 | [retr0n1te](https://github.com/retr0n1te) <sub>&#64;retr0n1te</sub> | **1** | 0 | 0 | 0 | 0 |
-| 310 | [Rushad Razib](https://github.com/rushad-abit) <sub>&#64;rushad-abit</sub> | **1** | 0 | 0 | 0 | 0 |
-| 311 | [Singye Dorji](https://github.com/Singye-D0rji) <sub>&#64;Singye-D0rji</sub> | **1** | 0 | 0 | 0 | 0 |
-| 312 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
-| 313 | [Sonam Phuntsho](https://github.com/sphuntsho088-glitch) <sub>&#64;sphuntsho088-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 314 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
-| 315 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
-| 316 | [Tandin wangchuk](https://github.com/tandinwangs77-BIG) <sub>&#64;tandinwangs77-BIG</sub> | **1** | 0 | 0 | 0 | 0 |
-| 317 | [TLF Bhutan](https://github.com/tlfbhutan1-arch) <sub>&#64;tlfbhutan1-arch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 318 | [Dechen Tshomo](https://github.com/tshocst) <sub>&#64;tshocst</sub> | **1** | 0 | 0 | 0 | 0 |
-| 319 | [udit](https://github.com/uditbaraily-cmyk) <sub>&#64;uditbaraily-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 320 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
+| 260 | [jamdtsho-droid](https://github.com/jamdtsho-droid) <sub>&#64;jamdtsho-droid</sub> | **2** | 0 | 0 | 0 | 0 |
+| 261 | [jasperm0ka21](https://github.com/jasperm0ka21) <sub>&#64;jasperm0ka21</sub> | **2** | 0 | 0 | 0 | 0 |
+| 262 | [Jesan Rai](https://github.com/jesanrai-web) <sub>&#64;jesanrai-web</sub> | **2** | 0 | 0 | 0 | 0 |
+| 263 | [Mukti Nath Chhetri](https://github.com/muktitcc) <sub>&#64;muktitcc</sub> | **2** | 0 | 0 | 0 | 0 |
+| 264 | [owen17y5p](https://github.com/owen17y5p) <sub>&#64;owen17y5p</sub> | **2** | 0 | 0 | 0 | 0 |
+| 265 | [Kuenga Wangdue](https://github.com/quengas8cykk-bot) <sub>&#64;quengas8cykk-bot</sub> | **2** | 0 | 0 | 0 | 0 |
+| 266 | [Jyoti Sharma](https://github.com/ravawstnd5k6) <sub>&#64;ravawstnd5k6</sub> | **2** | 0 | 0 | 0 | 0 |
+| 267 | [Mohit](https://github.com/rhys-tenzin8gzr7up) <sub>&#64;rhys-tenzin8gzr7up</sub> | **2** | 0 | 0 | 0 | 0 |
+| 268 | [runtimeterror](https://github.com/runtimeterror1997) <sub>&#64;runtimeterror1997</sub> | **2** | 0 | 0 | 0 | 0 |
+| 269 | [Tashi Phuntsho](https://github.com/tphuntsho777) <sub>&#64;tphuntsho777</sub> | **2** | 0 | 0 | 0 | 0 |
+| 270 | [Fahad Ali](https://github.com/truelcqfof) <sub>&#64;truelcqfof</sub> | **2** | 0 | 0 | 0 | 0 |
+| 271 | [Damcho](https://github.com/UltimateDamcho) <sub>&#64;UltimateDamcho</sub> | **2** | 0 | 0 | 0 | 0 |
+| 272 | [Hussain Ali](https://github.com/wren8o9lf) <sub>&#64;wren8o9lf</sub> | **2** | 0 | 0 | 0 | 0 |
+| 273 | [Jyoti Sharma](https://github.com/yorke-keatonrc1pks9) <sub>&#64;yorke-keatonrc1pks9</sub> | **2** | 0 | 0 | 0 | 0 |
+| 274 | [yorkelqs0mbz3](https://github.com/yorkelqs0mbz3) <sub>&#64;yorkelqs0mbz3</sub> | **2** | 0 | 0 | 0 | 0 |
+| 275 | [Sonam Tashi](https://github.com/sonamtaa) <sub>&#64;sonamtaa</sub> | **1** | 1 | 0 | 0 | 0 |
+| 276 | [Namgay Tenzin](https://github.com/Namgay19) <sub>&#64;Namgay19</sub> | **1** | 1 | 0 | 0 | 0 |
+| 277 | [Suraj Mukhia](https://github.com/sumukus) <sub>&#64;sumukus</sub> | **1** | 1 | 0 | 0 | 0 |
+| 278 | [Pema Chozom](https://github.com/pemachozom) <sub>&#64;pemachozom</sub> | **1** | 1 | 0 | 0 | 0 |
+| 279 | [Tashi Yangchen](https://github.com/tashi-yangchen) <sub>&#64;tashi-yangchen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 280 | [Dorji Gyeltshen](https://github.com/cybertronbaka) <sub>&#64;cybertronbaka</sub> | **1** | 0 | 0 | 1 | 0 |
+| 281 | [Kinley Tshering](https://github.com/kxt5258) <sub>&#64;kxt5258</sub> | **1** | 0 | 0 | 0 | 0 |
+| 282 | [chimi wangchuk](https://github.com/chimiwangchuk) <sub>&#64;chimiwangchuk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 283 | [Douglas Sim](https://github.com/douglasswmcst) <sub>&#64;douglasswmcst</sub> | **1** | 0 | 0 | 0 | 0 |
+| 284 | [bishalneopaney](https://github.com/bishalneopaney) <sub>&#64;bishalneopaney</sub> | **1** | 0 | 0 | 0 | 0 |
+| 285 | [Kinley Wangmo](https://github.com/Kinleywangmo1777) <sub>&#64;Kinleywangmo1777</sub> | **1** | 0 | 0 | 0 | 0 |
+| 286 | [Binku Kumar Sinha](https://github.com/binkukumarsinha) <sub>&#64;binkukumarsinha</sub> | **1** | 0 | 0 | 0 | 0 |
+| 287 | [KEKHUNTER](https://github.com/meem1977) <sub>&#64;meem1977</sub> | **1** | 0 | 0 | 0 | 0 |
+| 288 | [Pema Wangyel](https://github.com/pemawangyel) <sub>&#64;pemawangyel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 289 | [Yogesh Sharma](https://github.com/Y0geshsharma) <sub>&#64;Y0geshsharma</sub> | **1** | 0 | 0 | 0 | 0 |
+| 290 | [soanm wangda](https://github.com/20100330160007-web) <sub>&#64;20100330160007-web</sub> | **1** | 0 | 0 | 0 | 0 |
+| 291 | [Authentic Bhutan Tours](https://github.com/authenticbhutantours) <sub>&#64;authenticbhutantours</sub> | **1** | 0 | 0 | 0 | 0 |
+| 292 | [Brajesh Mishra](https://github.com/brajesh4uc) <sub>&#64;brajesh4uc</sub> | **1** | 0 | 0 | 0 | 0 |
+| 293 | [Cyber Next Bhutan](https://github.com/cybernextbhutan86) <sub>&#64;cybernextbhutan86</sub> | **1** | 0 | 0 | 0 | 0 |
+| 294 | [Dawa&#95;Yangzy&#95;Phurba](https://github.com/datsherps486) <sub>&#64;datsherps486</sub> | **1** | 0 | 0 | 0 | 0 |
+| 295 | [Deki Lhadon](https://github.com/dekilhaden2003-tech) <sub>&#64;dekilhaden2003-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 296 | [Krishna Acharya](https://github.com/FiomaOrg) <sub>&#64;FiomaOrg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 297 | [Sonam Wangchuk](https://github.com/Gaybo77jr) <sub>&#64;Gaybo77jr</sub> | **1** | 0 | 0 | 0 | 0 |
+| 298 | [Karma Drukpa](https://github.com/Kardruk) <sub>&#64;Kardruk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 299 | [Kinley wangdi](https://github.com/kinleywang123) <sub>&#64;kinleywang123</sub> | **1** | 0 | 0 | 0 | 0 |
+| 300 | [Kinzang Namgay](https://github.com/kinxang2020-netizen) <sub>&#64;kinxang2020-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 301 | [Krishna K Acharya](https://github.com/KRiS-Na1) <sub>&#64;KRiS-Na1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 302 | [Krishna Kumar Karki](https://github.com/krishnabtkarki69-ops) <sub>&#64;krishnabtkarki69-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Kuzu Eats](https://github.com/KuzuEats) <sub>&#64;KuzuEats</sub> | **1** | 0 | 0 | 0 | 0 |
+| 304 | [Lhatsho Melam](https://github.com/lhatshokss) <sub>&#64;lhatshokss</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [Jigme lepcha](https://github.com/ljigem) <sub>&#64;ljigem</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [NeedrupTCOSMEOW](https://github.com/needruk007-beep) <sub>&#64;needruk007-beep</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Norbu Samdrup](https://github.com/ntsamdrup) <sub>&#64;ntsamdrup</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [Parjeet Mongar](https://github.com/parjeet-mongar) <sub>&#64;parjeet-mongar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 309 | [Surekha Subba](https://github.com/R4DAR03) <sub>&#64;R4DAR03</sub> | **1** | 0 | 0 | 0 | 0 |
+| 310 | [retr0n1te](https://github.com/retr0n1te) <sub>&#64;retr0n1te</sub> | **1** | 0 | 0 | 0 | 0 |
+| 311 | [Rushad Razib](https://github.com/rushad-abit) <sub>&#64;rushad-abit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 312 | [Singye Dorji](https://github.com/Singye-D0rji) <sub>&#64;Singye-D0rji</sub> | **1** | 0 | 0 | 0 | 0 |
+| 313 | [Tara Acharja](https://github.com/Sleepyy911) <sub>&#64;Sleepyy911</sub> | **1** | 0 | 0 | 0 | 0 |
+| 314 | [Sonam Phuntsho](https://github.com/sphuntsho088-glitch) <sub>&#64;sphuntsho088-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 315 | [Tandin Pelmo](https://github.com/tandin282) <sub>&#64;tandin282</sub> | **1** | 0 | 0 | 0 | 0 |
+| 316 | [Tandin](https://github.com/tandinw77) <sub>&#64;tandinw77</sub> | **1** | 0 | 0 | 0 | 1 |
+| 317 | [Tandin wangchuk](https://github.com/tandinwangs77-BIG) <sub>&#64;tandinwangs77-BIG</sub> | **1** | 0 | 0 | 0 | 0 |
+| 318 | [TLF Bhutan](https://github.com/tlfbhutan1-arch) <sub>&#64;tlfbhutan1-arch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 319 | [Dechen Tshomo](https://github.com/tshocst) <sub>&#64;tshocst</sub> | **1** | 0 | 0 | 0 | 0 |
+| 320 | [udit](https://github.com/uditbaraily-cmyk) <sub>&#64;uditbaraily-cmyk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 321 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1225,7 +1226,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 792 of 797 discovered developers (5 awaiting measurement).
+- **Measured:** 794 of 797 discovered developers (3 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

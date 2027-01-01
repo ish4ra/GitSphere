@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 227</sub> | <a href="../contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 78</sub></a> |
+| <a href="../timor-leste.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 227</sub> | <a href="../contributors/timor-leste.md">🔥<br><sub>Contributors</sub><br><sub>🟡 79</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,14 +542,14 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/aersida"><img src="https://avatars.githubusercontent.com/u/1767870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aersida"><b>Aersida</b></a><br><sub>&#64;aersida</sub></td>
+<td><a href="https://github.com/zovoranexia"><img src="https://avatars.githubusercontent.com/u/356854391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zovoranexia"><b>Zovoranexia, Lda</b></a><br><sub>&#64;zovoranexia</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/zovoranexia"><img src="https://avatars.githubusercontent.com/u/356854391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zovoranexia"><b>Zovoranexia, Lda</b></a><br><sub>&#64;zovoranexia</sub></td>
+<td><a href="https://github.com/aersida"><img src="https://avatars.githubusercontent.com/u/1767870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aersida"><b>Aersida</b></a><br><sub>&#64;aersida</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Dili, Timor-Leste</sub></td>

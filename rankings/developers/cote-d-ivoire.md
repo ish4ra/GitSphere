@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/brian-rainard"><img src="https://avatars.githubusercontent.com/u/252242288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-rainard"><b>📡 — noah.</b></a><br><sub>&#64;brian-rainard</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">0</td>
 <td><sub>chilling nearby docks / mafia / rping</sub></td>
 </tr>

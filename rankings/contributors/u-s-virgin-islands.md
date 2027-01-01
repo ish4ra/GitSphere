@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;25&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>01 Jan 2026</b> to <b>01 Jan 2027</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/blakeg83"><img src="https://avatars.githubusercontent.com/u/12187927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blakeg83"><b>Blake Gauthier</b></a><br><sub>&#64;blakeg83 · 3 followers</sub></td>
-<td align="right"><b>669</b></td>
+<td align="right"><b>670</b></td>
 <td align="right">574</td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -151,7 +151,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Blake Gauthier](https://github.com/blakeg83) <sub>&#64;blakeg83</sub> | **94** | #1 |
+| 🥇 | [Blake Gauthier](https://github.com/blakeg83) <sub>&#64;blakeg83</sub> | **95** | #1 |
 | 🥈 | [John Orr](https://github.com/JahNorr) <sub>&#64;JahNorr</sub> | **3** | #3 |
 | 🥉 | [Richard Callwood III](https://github.com/CousinRicky) <sub>&#64;CousinRicky</sub> | **2** | #8 |
 | 4 | [Daniel Hill](https://github.com/nnLabs-io) <sub>&#64;nnLabs-io</sub> | **2** | #9 |

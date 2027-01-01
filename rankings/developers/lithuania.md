@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/YaroST12"><img src="https://avatars.githubusercontent.com/u/26440429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YaroST12"><b>Yaroslav Furman</b></a><br><sub>&#64;YaroST12</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
@@ -746,9 +746,9 @@
 | 112 | [Erikas](https://github.com/erkexzcx) <sub>&#64;erkexzcx</sub> | **67** | 29 | <sub>Lithuania, Vilnius</sub> |
 | 113 | [Aurimas Gasiulis](https://github.com/aurimasg) <sub>&#64;aurimasg</sub> | **67** | 3 | <sub>Vilnius, Lithuania</sub> |
 | 114 | [Jurgis](https://github.com/chemicstry) <sub>&#64;chemicstry</sub> | **66** | 103 | <sub>Lithuania</sub> |
-| 115 | [Yevhenii Holubovych](https://github.com/Riksev) <sub>&#64;Riksev</sub> | **66** | 45 | <sub>Lithuania, Vilnius</sub> |
-| 116 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **66** | 33 | <sub>Vilnius, Lithuania</sub> |
-| 117 | [Evaldas L.](https://github.com/piratuks) <sub>&#64;piratuks</sub> | **66** | 5 | <sub>Klaipėda</sub> |
+| 115 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **66** | 33 | <sub>Vilnius, Lithuania</sub> |
+| 116 | [Evaldas L.](https://github.com/piratuks) <sub>&#64;piratuks</sub> | **66** | 5 | <sub>Klaipėda</sub> |
+| 117 | [Yevhenii Holubovych](https://github.com/Riksev) <sub>&#64;Riksev</sub> | **65** | 45 | <sub>Lithuania, Vilnius</sub> |
 | 118 | [Mofesola Banjo](https://github.com/mofesolapaul) <sub>&#64;mofesolapaul</sub> | **65** | 32 | <sub>Lithuania</sub> |
 | 119 | [Artūras Šlajus](https://github.com/arturaz) <sub>&#64;arturaz</sub> | **64** | 128 | <sub>Lithuania</sub> |
 | 120 | [Linas Valiukas](https://github.com/pypt) <sub>&#64;pypt</sub> | **64** | 42 | <sub>Vilnius, Lithuania</sub> |
@@ -767,7 +767,7 @@
 | 133 | [Echo J.](https://github.com/TheComputerGuy96) <sub>&#64;TheComputerGuy96</sub> | **57** | 132 | <sub>Lithuania</sub> |
 | 134 | [Vaidotas Zemlys-Balevičius](https://github.com/vzemlys) <sub>&#64;vzemlys</sub> | **57** | 24 | <sub>Lithuania</sub> |
 | 135 | [Justas Brazauskas](https://github.com/jutaz) <sub>&#64;jutaz</sub> | **56** | 138 | <sub>Kaunas, Lithuania</sub> |
-| 136 | [Dainius Jocas](https://github.com/dainiusjocas) <sub>&#64;dainiusjocas</sub> | **55** | 97 | <sub>Vilnius</sub> |
+| 136 | [Dainius Jocas](https://github.com/dainiusjocas) <sub>&#64;dainiusjocas</sub> | **56** | 97 | <sub>Vilnius</sub> |
 | 137 | [Ali Amini](https://github.com/AliAmini93) <sub>&#64;AliAmini93</sub> | **55** | 43 | <sub>Kaunas, Lithuania</sub> |
 | 138 | [Alan Mendelevich](https://github.com/ailon) <sub>&#64;ailon</sub> | **55** | 37 | <sub>Vilnius, Lithuania</sub> |
 | 139 | [Nikas Praninskas](https://github.com/nikaspran) <sub>&#64;nikaspran</sub> | **54** | 59 | <sub>Vilnius, Lithuania</sub> |
@@ -1372,7 +1372,7 @@
 | 722 | [Aivaras Voveris](https://github.com/farico) <sub>&#64;farico</sub> | **12** | 53 | <sub>Vilnius, Lithuania</sub> |
 | 723 | [Aze](https://github.com/azegas) <sub>&#64;azegas</sub> | **12** | 49 | <sub>Lithuania</sub> |
 | 724 | [Martynas Kadiša](https://github.com/martynaskadisa) <sub>&#64;martynaskadisa</sub> | **12** | 49 | <sub>Lithuania</sub> |
-| 725 | [Evgeniy Terekhin](https://github.com/verrchu) <sub>&#64;verrchu</sub> | **12** | 47 | <sub>Vilnius, Lithuania</sub> |
+| 725 | [Evgeniy Terekhin](https://github.com/verrchu) <sub>&#64;verrchu</sub> | **12** | 48 | <sub>Vilnius, Lithuania</sub> |
 | 726 | [Marius](https://github.com/Dissimilis) <sub>&#64;Dissimilis</sub> | **12** | 43 | <sub>Vilnius, Lithuania</sub> |
 | 727 | [Yury Zhykharka](https://github.com/YuryHouse) <sub>&#64;YuryHouse</sub> | **12** | 42 | <sub>Vilnius, Lithuania</sub> |
 | 728 | [Kostas Manionis](https://github.com/kostasmanionis) <sub>&#64;kostasmanionis</sub> | **12** | 41 | <sub>Vilnius, Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,352 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,351 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 63 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

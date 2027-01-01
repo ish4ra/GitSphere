@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Kanika-Lmnt"><img src="https://avatars.githubusercontent.com/u/258555509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kanika-Lmnt"><b>Kar&#39;s Tech zone</b></a><br><sub>&#64;Kanika-Lmnt · 1 followers</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">480</td>
-<td align="right">50</td>
+<td align="right"><b>568</b></td>
+<td align="right">502</td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1135,8 +1135,8 @@
 | 🥇 | [Andrew Dunbar](https://github.com/hippietrail) <sub>&#64;hippietrail</sub> | **742** | #1 |
 | 🥈 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **241** | #3 |
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #10 |
-| 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #22 |
-| 5 | [Kar&#39;s Tech zone](https://github.com/Kanika-Lmnt) <sub>&#64;Kanika-Lmnt</sub> | **50** | #8 |
+| 4 | [Kar&#39;s Tech zone](https://github.com/Kanika-Lmnt) <sub>&#64;Kanika-Lmnt</sub> | **61** | #8 |
+| 5 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #22 |
 | 6 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #26 |
 | 7 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **32** | #21 |
 | 8 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **30** | #5 |

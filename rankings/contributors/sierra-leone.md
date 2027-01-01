@@ -89,21 +89,21 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjox"><b>Ben</b></a><br><sub>&#64;bnjox · 64 followers</sub></td>
+<td align="right"><b>979</b></td>
+<td align="right">889</td>
+<td align="right">65</td>
+<td align="right">11</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/ElktrumElk"><img src="https://avatars.githubusercontent.com/u/131537619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElktrumElk"><b>Elktrum Elk</b></a><br><sub>&#64;ElktrumElk · 2 followers</sub></td>
 <td align="right"><b>977</b></td>
 <td align="right">900</td>
 <td align="right">41</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/bnjox"><img src="https://avatars.githubusercontent.com/u/61359802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bnjox"><b>Ben</b></a><br><sub>&#64;bnjox · 64 followers</sub></td>
-<td align="right"><b>971</b></td>
-<td align="right">879</td>
-<td align="right">67</td>
-<td align="right">11</td>
-<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1275,7 +1275,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **18** | #2 |
-| 🥈 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **11** | #9 |
+| 🥈 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **11** | #8 |
 | 🥉 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **8** | #7 |
 | 4 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **8** | #27 |
 | 5 | [Chinedum Roland Eke](https://github.com/rolandeke) <sub>&#64;rolandeke</sub> | **3** | #124 |
@@ -1297,7 +1297,7 @@
 | 🥉 | [Mitch](https://github.com/stElmitchay) <sub>&#64;stElmitchay</sub> | **30** | #10 |
 | 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **27** | #5 |
 | 5 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #26 |
-| 6 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **12** | #9 |
+| 6 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **12** | #8 |
 | 7 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **9** | #7 |
 | 8 | [Emmanuel Keifala](https://github.com/EmmanuelKeifala) <sub>&#64;EmmanuelKeifala</sub> | **9** | #22 |
 | 9 | [Karim Sawaneh](https://github.com/ksawaneh) <sub>&#64;ksawaneh</sub> | **7** | #111 |
